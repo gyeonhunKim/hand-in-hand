@@ -1744,5 +1744,100 @@
       "romanization": "i jangmyeon neomu seolle!",
       "en": "This scene gives me butterflies!"
     }
+  },
+  {
+    "id": "yeonmal",
+    "korean": "연말",
+    "romanization": "yeonmal",
+    "meaning": {
+      "en": "the end of the year (holiday season)",
+      "ko": "연말"
+    },
+    "explanation": {
+      "en": "December in Korea is 연말: year-end parties, award shows, lights and lots of plans.",
+      "ko": "12월은 연말. 모임, 시상식, 약속이 가득한 시기."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-korean-year-end-new-year"
+    ],
+    "example": {
+      "ko": "연말에 뭐 해?",
+      "romanization": "yeonmare mwo hae?",
+      "en": "What are you doing over the holidays?"
+    }
+  },
+  {
+    "id": "songnyeonhoe",
+    "korean": "송년회",
+    "romanization": "songnyeonhoe",
+    "meaning": {
+      "en": "year-end party",
+      "ko": "송년회"
+    },
+    "explanation": {
+      "en": "A party to \"send off the year\" with friends or coworkers. December calendars in Korea fill up with them.",
+      "ko": "한 해를 보내는 모임. 12월 달력이 송년회로 가득 차요."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-korean-year-end-new-year"
+    ],
+    "example": {
+      "ko": "이번 주에 송년회만 세 개야.",
+      "romanization": "ibeon jue songnyeonhoeman se gaeya.",
+      "en": "I have three year-end parties this week."
+    }
+  },
+  {
+    "id": "saehae-bok",
+    "korean": "새해 복 많이 받으세요",
+    "romanization": "saehae bok mani badeuseyo",
+    "meaning": {
+      "en": "Happy New Year (lit. receive lots of luck)",
+      "ko": "새해 인사"
+    },
+    "explanation": {
+      "en": "The Korean New Year greeting: \"Please receive a lot of blessings in the new year\". Casual version for friends: 새해 복 많이 받아!",
+      "ko": "새해 인사. 친구에게는 \"새해 복 많이 받아!\""
+    },
+    "level": "beginner",
+    "from": [
+      "top5-korean-year-end-new-year"
+    ]
+  },
+  {
+    "id": "tteokguk",
+    "korean": "떡국",
+    "romanization": "tteokguk",
+    "meaning": {
+      "en": "rice cake soup (New Year's dish)",
+      "ko": "떡국"
+    },
+    "explanation": {
+      "en": "Soup with sliced rice cakes eaten on New Year's. Tradition says one bowl makes you a year older, so Korean kids joke about eating two.",
+      "ko": "새해에 먹는 떡국. 한 그릇 먹으면 한 살 더 먹는다는 말이 있죠."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-korean-year-end-new-year"
+    ]
+  },
+  {
+    "id": "haedoji",
+    "korean": "해돋이",
+    "romanization": "haedoji",
+    "meaning": {
+      "en": "sunrise (watching the first sunrise of the year)",
+      "ko": "해돋이"
+    },
+    "explanation": {
+      "en": "Many Koreans travel to the east coast to watch the first sunrise of the year on 1 January and make a wish.",
+      "ko": "1월 1일 첫 해돋이를 보며 소원 빌기. 동해로 많이 가요."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-korean-year-end-new-year"
+    ]
   }
 ]

@@ -120,7 +120,8 @@ if __name__ == '__main__':
     args = sys.argv[1:]
     site = '--site' in args
     args = [a for a in args if a != '--site']
-    slugs = args or sorted(p.name for p in (ROOT / 'src/content/posts').iterdir() if 'series: top5' in (p / 'en.md').read_text(encoding='utf-8'))
+    has_words = lambda p: re.search(r'^words:\s*\[\s*"', (p / 'en.md').read_text(encoding='utf-8'), re.M)
+    slugs = args or sorted(p.name for p in (ROOT / 'src/content/posts').iterdir() if (p / 'en.md').exists() and has_words(p))
     for slug in slugs:
         if site:
             # Only already-published posts: scheduled ones must not appear on the site early.

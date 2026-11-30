@@ -1,5 +1,7 @@
 ---
 import { render, getCollection } from 'astro:content';
+import fs from 'node:fs';
+import path from 'node:path';
 import Base from '../layouts/Base.astro';
 import WordCard from './WordCard.astro';
 import SpeakScript from './SpeakScript.astro';
@@ -15,13 +17,17 @@ const translated = await postHasTranslation(slug, lang);
 const more = (await getPosts(lang, (x) => x.category === d.category)).filter((p) => postSlug(p.id) !== slug).slice(0, 3);
 const fmt = (x: Date) => x.toLocaleDateString(lang === 'en' ? 'en-GB' : 'ko-KR', { year: 'numeric', month: 'long', day: 'numeric' });
 const topicHref = d.series === 'top5' ? href(lang, 'top5/') : d.category === 'learn' ? href(lang, 'learn/') : d.category === 'dramas' ? href(lang, 'dramas/') : href(lang, `topics/${d.category}/`);
+// Card slides made by tools/make_cards.py --site (public/ig/<slug>/01.jpg …)
+const cardDir = path.join(process.cwd(), 'public', 'ig', slug);
+const cards = fs.existsSync(cardDir) ? fs.readdirSync(cardDir).filter((f) => f.endsWith('.jpg')).sort() : [];
+const cardUrl = (f: string) => `${import.meta.env.BASE_URL}ig/${slug}/${f}`;
 const jsonLd = {
   '@context': 'https://schema.org', '@type': 'BlogPosting', headline: d.title, description: d.description,
   datePublished: d.pubDate.toISOString(), dateModified: (d.updatedDate ?? d.pubDate).toISOString(), inLanguage: lang,
   author: { '@type': 'Person', name: AUTHOR }, publisher: { '@type': 'Organization', name: SITE_NAME },
 };
 ---
-<Base lang={lang} title={d.title} description={d.description} altPath={translated ? `posts/${slug}/` : null} jsonLd={jsonLd} image={`${import.meta.env.BASE_URL}stickers/${d.sticker}.webp`}>
+<Base lang={lang} title={d.title} description={d.description} altPath={translated ? `posts/${slug}/` : null} jsonLd={jsonLd} image={cards.length ? cardUrl(cards[0]) : `${import.meta.env.BASE_URL}stickers/${d.sticker}.webp`}>
   <article class="post">
     <header class={`phead ${d.category}`}>
       <div>
@@ -31,6 +37,12 @@ const jsonLd = {
       </div>
       <img src={`${import.meta.env.BASE_URL}stickers/${d.sticker}.webp`} alt="" width="150" />
     </header>
+    {cards.length > 1 && (
+      <section class="cards" aria-label={lang === 'en' ? 'Swipe the cards' : '카드로 보기'}>
+        <p class="swipe">{lang === 'en' ? '👉 Swipe the cards' : '👉 카드로 넘겨 보기'}</p>
+        <div class="strip">{cards.map((f, i) => <img src={cardUrl(f)} alt={`${d.title} — ${i + 1}/${cards.length}`} width="1080" height="1350" loading={i < 2 ? 'eager' : 'lazy'} />)}</div>
+      </section>
+    )}
     <div class="content"><Content /></div>
 
     {words.length > 0 && (
@@ -68,6 +80,10 @@ const jsonLd = {
   .content :global(table) { border-collapse:collapse; width:100%; background:#fff; border-radius:12px; overflow:hidden; }
   .content :global(th), .content :global(td) { border:1px solid var(--line); padding:8px 10px; text-align:left; }
   .content :global(th) { background: var(--accent-soft); }
+  .cards { margin: 18px 0 8px; }
+  .swipe { margin: 0 0 6px; font-weight: 800; color: var(--accent); font-size: .9rem; }
+  .strip { display:flex; gap:12px; overflow-x:auto; scroll-snap-type:x mandatory; padding-bottom:10px; }
+  .strip img { flex: 0 0 auto; width: min(300px, 72vw); height: auto; border-radius: 18px; scroll-snap-align: start; box-shadow: var(--shadow); }
   .corner { margin-top: 32px; }
   .words, .grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap:14px; }
   .sources { font-size:.85rem; color: var(--muted); margin-top: 28px; }
