@@ -100,6 +100,24 @@ app.MapPost("/api/comments/{id:long}/delete", (long id, CommentEdit input, HttpC
     return Results.Ok(new { ok = true });
 });
 
+// Visitor stats without cookies or stored IPs: the visitor code changes every day,
+// so a person can't be followed from one day to the next.
+app.MapPost("/api/hit", (HitIn input, HttpContext http) =>
+{
+    var path = input.Path ?? "";
+    if (path.Length > 200 || !Regex.IsMatch(path, @"^/[a-z0-9/_\-]*$") || path.StartsWith("/admin")) return Results.NoContent();
+    var ua = http.Request.Headers.UserAgent.ToString();
+    if (Regex.IsMatch(ua, "bot|crawl|spider|preview|headless", RegexOptions.IgnoreCase)) return Results.NoContent();
+    string? refHost = null;
+    if (Uri.TryCreate(input.Ref ?? "", UriKind.Absolute, out var r) && !r.Host.EndsWith("kchingu.net")) refHost = r.Host.ToLowerInvariant();
+    var day = DateTime.UtcNow.ToString("yyyy-MM-dd");
+    var visitor = Convert.ToHexString(SHA256.HashData(Encoding.UTF8.GetBytes($"{salt}|{day}|{http.Connection.RemoteIpAddress}|{ua}")))[..24];
+    db.AddHit(day, path, refHost, visitor);
+    return Results.NoContent();
+});
+
+app.MapGet("/api/admin/stats", (HttpRequest req) => IsAdmin(req) ? Results.Ok(db.Stats(30)) : Results.Unauthorized());
+
 // Most loved pages (reactions + comments), for the "popular" box on the home page.
 app.MapGet("/api/popular", (int? limit) => Results.Ok(db.Popular(Math.Clamp(limit ?? 6, 1, 20))));
 
@@ -119,6 +137,7 @@ app.MapPost("/api/admin/comments/{id:long}/show", (long id, HttpRequest req) =>
 app.Run();
 
 record ReactionIn(string Page, string Kind);
+record HitIn(string? Path, string? Ref);
 record CommentIn(string Page, string? Name, string? Text, string? Website, string? Password);
 record CommentEdit(string? Password, string? Text);
 record CommentOut(long Id, string Name, string Text, DateTime CreatedAt, bool Editable, bool Edited);
@@ -177,6 +196,11 @@ sealed class Db
               PRIMARY KEY (page, kind, voter));
             """);
         // Migrations for databases created by older versions.
+        Exec("""
+            CREATE TABLE IF NOT EXISTS hits (day TEXT NOT NULL, path TEXT NOT NULL, ref TEXT NOT NULL DEFAULT '', views INTEGER NOT NULL DEFAULT 0, PRIMARY KEY (day, path, ref));
+            CREATE TABLE IF NOT EXISTS visitors (day TEXT NOT NULL, visitor TEXT NOT NULL, PRIMARY KEY (day, visitor));
+            CREATE TABLE IF NOT EXISTS daily (day TEXT PRIMARY KEY, visitors INTEGER NOT NULL DEFAULT 0);
+            """);
         var cols = Query("PRAGMA table_info(comments)", r => r.GetString(1)).ToHashSet();
         if (!cols.Contains("pw_hash")) Exec("ALTER TABLE comments ADD COLUMN pw_hash TEXT");
         if (!cols.Contains("edited_at")) Exec("ALTER TABLE comments ADD COLUMN edited_at TEXT");
@@ -261,6 +285,31 @@ sealed class Db
     public List<AdminComment> RecentComments(int limit) =>
         Query("SELECT id, page, name, text, created_at, hidden FROM comments ORDER BY id DESC LIMIT $l",
             r => new AdminComment(r.GetInt64(0), r.GetString(1), r.GetString(2), r.GetString(3), When(r, 4), r.GetInt64(5) == 1), ("$l", limit));
+
+    public void AddHit(string day, string path, string? refHost, string visitor)
+    {
+        Exec("INSERT INTO hits(day, path, ref, views) VALUES($d,$p,$r,1) ON CONFLICT(day, path, ref) DO UPDATE SET views = views + 1",
+            ("$d", day), ("$p", path), ("$r", refHost ?? ""));
+        Exec("INSERT OR IGNORE INTO visitors(day, visitor) VALUES($d,$v)", ("$d", day), ("$v", visitor));
+        // Visitor codes are only needed for today's unique count; older ones are dropped.
+        Exec("DELETE FROM visitors WHERE day < $old", ("$old", DateTime.UtcNow.AddDays(-2).ToString("yyyy-MM-dd")));
+        Exec("INSERT INTO daily(day, visitors) VALUES($d, (SELECT COUNT(*) FROM visitors WHERE day=$d)) ON CONFLICT(day) DO UPDATE SET visitors = excluded.visitors", ("$d", day));
+    }
+
+    public object Stats(int days)
+    {
+        var since = DateTime.UtcNow.AddDays(-days).ToString("yyyy-MM-dd");
+        var daily = Query("""
+            SELECT h.day, SUM(h.views), COALESCE((SELECT visitors FROM daily d WHERE d.day = h.day), 0)
+            FROM hits h WHERE h.day >= $s GROUP BY h.day ORDER BY h.day DESC
+            """,
+            r => new { day = r.GetString(0), views = r.GetInt64(1), visitors = r.GetInt64(2) }, ("$s", since));
+        var pages = Query("SELECT path, SUM(views) v FROM hits WHERE day >= $s GROUP BY path ORDER BY v DESC LIMIT 20",
+            r => new { path = r.GetString(0), views = r.GetInt64(1) }, ("$s", since));
+        var refs = Query("SELECT ref, SUM(views) v FROM hits WHERE day >= $s AND ref <> '' GROUP BY ref ORDER BY v DESC LIMIT 20",
+            r => new { source = r.GetString(0), views = r.GetInt64(1) }, ("$s", since));
+        return new { daily, pages, referrers = refs };
+    }
 
     public void SetHidden(long id, bool hidden) => Exec("UPDATE comments SET hidden=$h WHERE id=$id", ("$h", hidden ? 1 : 0), ("$id", id));
 }

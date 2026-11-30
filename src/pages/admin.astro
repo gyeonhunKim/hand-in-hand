@@ -13,10 +13,13 @@
     li.hidden { opacity: .45; }
     small { color: #777; } p { white-space: pre-wrap; margin: 6px 0; }
     button { cursor: pointer; }
+    table { border-collapse: collapse; margin: 6px 0 16px; } td, th { border: 1px solid #ddd; padding: 4px 10px; text-align: left; }
   </style>
 </head>
 <body>
-  <h1>KChingu comments</h1>
+  <h1>KChingu admin</h1>
+  <section id="stats"></section>
+  <h2>Comments</h2>
   <form id="login"><input id="token" type="password" placeholder="Admin token" size="40" /> <button>Load</button></form>
   <p id="msg"></p>
   <ul id="list" style="padding:0"></ul>
@@ -24,8 +27,23 @@
     const tokenInput = document.getElementById('token') as HTMLInputElement;
     tokenInput.value = sessionStorage.getItem('kchingu-admin') || '';
     const msg = document.getElementById('msg')!; const list = document.getElementById('list')!;
+    async function loadStats(token) {
+      const r = await fetch('/api/admin/stats', { headers: { 'X-Admin-Token': token } }); if (!r.ok) return;
+      const s = await r.json(); const box = document.getElementById('stats')!; box.replaceChildren();
+      const table = (title, rows, cols) => {
+        const h = document.createElement('h2'); h.textContent = title; const t = document.createElement('table');
+        t.innerHTML = '<tr>' + cols.map((c) => `<th>${c}</th>`).join('') + '</tr>';
+        rows.forEach((row) => { const tr = document.createElement('tr'); cols.forEach((c) => { const td = document.createElement('td'); td.textContent = String(row[c]); tr.append(td); }); t.append(tr); });
+        box.append(h, t);
+      };
+      const total = s.daily.reduce((a, d) => a + d.views, 0);
+      const h = document.createElement('p'); h.textContent = `Last 30 days: ${total} page views`; box.append(h);
+      table('Daily', s.daily, ['day', 'views', 'visitors']);
+      table('Top pages', s.pages, ['path', 'views']);
+      table('Where visitors came from', s.referrers, ['source', 'views']);
+    }
     async function load() {
-      const token = tokenInput.value.trim(); sessionStorage.setItem('kchingu-admin', token);
+      const token = tokenInput.value.trim(); sessionStorage.setItem('kchingu-admin', token); loadStats(token);
       const r = await fetch('/api/admin/comments', { headers: { 'X-Admin-Token': token } });
       if (!r.ok) { msg.textContent = r.status === 401 ? 'Wrong token.' : 'Error ' + r.status; return; }
       const rows = await r.json(); list.replaceChildren(); msg.textContent = rows.length + ' comments';

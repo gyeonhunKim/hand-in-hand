@@ -41,6 +41,13 @@ const nav = [
   <link rel="icon" href={`${import.meta.env.BASE_URL}favicon.svg`} type="image/svg+xml" />
   {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
   {import.meta.env.PROD && <script async is:inline src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT}`} crossorigin="anonymous"></script>}
+  {import.meta.env.PROD && (
+    <script is:inline>
+      // Cookie-free page view count (no IP stored; see /privacy/)
+      try { fetch('/api/hit', { method: 'POST', keepalive: true, headers: { 'content-type': 'application/json' },
+        body: JSON.stringify({ path: location.pathname, ref: document.referrer }) }); } catch (e) {}
+    </script>
+  )}
 </head>
 <body>
   <header class="site-header">
