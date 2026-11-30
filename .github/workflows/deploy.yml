@@ -46,3 +46,12 @@ jobs:
 
       - name: Install and start
         run: ssh root@"$SERVER_IP" "bash /opt/hand-in-hand/setup.sh '$DOMAIN' '$RELEASE'"
+
+      - name: Check the public HTTPS address
+        run: |
+          # Caddy may need a few seconds to get the certificate on the first deploy.
+          for i in $(seq 1 20); do
+            if curl -fsS -o /dev/null "https://$DOMAIN/"; then echo "Live with a valid HTTPS certificate: https://$DOMAIN"; exit 0; fi
+            sleep 6
+          done
+          echo "::error::https://$DOMAIN is not reachable"; curl -v "https://$DOMAIN/" || true; exit 1
