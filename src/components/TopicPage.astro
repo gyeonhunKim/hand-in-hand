@@ -6,7 +6,7 @@ import { getPosts } from '../lib/posts';
 interface Props { lang: Lang; topic: 'beauty' | 'idols' | 'music' | 'top5' }
 const { lang, topic } = Astro.props; const t = ui[lang];
 const posts = await getPosts(lang, (d) => topic === 'top5' ? d.series === 'top5' : d.category === topic);
-const sticker = { beauty: 'hanbok', idols: 'tiger', music: 'bubbletea', top5: 'flag' }[topic];
+const sticker = { beauty: 'beauty/kbeauty-heart', idols: 'tiger', music: 'bubbletea', top5: 'flag' }[topic];
 const title = topic === 'top5' ? t.top5Title : t.topics[topic];
 const lead = topic === 'top5' ? t.top5Lead : t.topicLeads[topic];
 const path = topic === 'top5' ? 'top5/' : `topics/${topic}/`;

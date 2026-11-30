@@ -2,7 +2,7 @@
 title: "K-Beauty Devices Everyone's Talking About in 2026 (Not an Ad): Medicube Booster Pro, LED Masks & More"
 description: "Which Korean beauty devices are popular in 2026? An honest, non-sponsored overview by a Korean: Medicube AGE-R Booster Pro, Booster Pro X2, Amorepacific's LED mask, plus what to check before buying in Europe."
 category: beauty
-sticker: hanbok
+sticker: beauty/sheet-mask
 pubDate: 2026-12-05T05:00:00Z
 words: ["homecare", "oliveyoung", "mulgwang"]
 sources:
@@ -18,6 +18,8 @@ In Korea, **홈케어** (*homkeeo*, "home care") is huge: salon-style skincare a
 
 ## The one everyone mentions: Medicube AGE-R Booster Pro
 
+<img class="inline-sticker" src="/stickers/beauty/stick-balm.webp" alt="" loading="lazy" />
+
 Medicube's Booster Pro line dominates K-beauty device talk in 2026. It's a handheld, multi-mode device, and reviewers often mention the "Booster" and "Derma Shot" modes. It appears on **Olive Young** (올리브영, Korea's biggest beauty chain) bestseller lists, and the brand says it has sold millions of devices worldwide.
 
 | Model | What reviewers say | Listed price (US, may differ in Europe) |
@@ -28,9 +30,13 @@ Medicube's Booster Pro line dominates K-beauty device talk in 2026. It's a handh
 
 ## LED masks: Korea's big beauty companies are in
 
+<img class="inline-sticker" src="/stickers/beauty/sheet-mask.webp" alt="" loading="lazy" />
+
 LED masks are everywhere in Korea. Amorepacific (the group behind brands like Sulwhasoo and Laneige) launched the **ONFACE LED Mask** under its device brand **Makeon** in late 2025.
 
 ## Before you buy (Europe edition)
+
+<img class="inline-sticker" src="/stickers/beauty/shopping-bag.webp" alt="" loading="lazy" />
 
 - **Plug and voltage:** buy a version sold for Europe (EU plug, CE marking) rather than importing a Korean one.
 - **Price check:** prices vary a lot by country and shop. Compare official stores.

@@ -19,7 +19,7 @@ const kinds = [['heart', '❤️'], ['laugh', '😂'], ['useful', '💡']] as co
 
   <h2>💬 {t.comments} <span class="ccount" data-ccount></span></h2>
   <ol class="comments" data-list></ol>
-  <p class="muted empty" data-empty>{t.noComments}</p>
+  <p class="muted empty" data-empty><img src="/stickers/beauty/cat.webp" alt="" width="54" height="54" loading="lazy" /> {t.noComments}</p>
 
   <form class="cform" data-form>
     <input name="name" maxlength="30" placeholder={t.yourName} autocomplete="nickname" />
@@ -117,4 +117,6 @@ const kinds = [['heart', '❤️'], ['laugh', '😂'], ['useful', '💡']] as co
   .btn { background: var(--accent); color: #fff; border: 0; border-radius: 999px; padding: 10px 20px; font: inherit; font-weight: 800; cursor: pointer; }
   .btn:disabled { opacity: .5; }
   .status { color: #c0392b; margin: 0; min-height: 1em; }
+  .empty { display:flex; align-items:center; gap:10px; }
+  .empty img { width:54px; height:auto; }
 </style>

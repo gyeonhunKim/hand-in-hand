@@ -12,7 +12,7 @@ const ogImage = new URL(image ?? `${import.meta.env.BASE_URL}stickers/hanbok.web
 const path = Astro.url.pathname;
 const nav = [
   { key: 'dramas', to: 'dramas/', sticker: 'squid' },
-  { key: 'beauty', to: 'topics/beauty/', sticker: 'hanbok' },
+  { key: 'beauty', to: 'topics/beauty/', sticker: 'beauty/beauty-girl' },
   { key: 'idols', to: 'topics/idols/', sticker: 'tiger' },
   { key: 'music', to: 'topics/music/', sticker: 'bubbletea' },
   { key: 'top5', to: 'top5/', sticker: 'flag' },
@@ -94,6 +94,9 @@ const nav = [
   .topic { display:flex; align-items:center; gap:6px; white-space:nowrap; padding:6px 12px 6px 8px; border-radius:999px; background:#fff; border:1.5px solid var(--line);
     color:var(--text); text-decoration:none; font-weight:700; font-size:.88rem; transition: transform .15s, border-color .15s; }
   .topic img { width:26px; height:26px; object-fit:contain; }
+  /* small stickers inside articles: <img class="inline-sticker" src="/stickers/…"> */
+  .inline-sticker { float:right; width:96px; height:auto; margin:0 0 8px 14px; transform: rotate(4deg); filter: drop-shadow(0 4px 8px rgba(80,40,80,.12)); }
+  @media (max-width: 560px) { .inline-sticker { width:72px; } }
   .topic:hover { transform: translateY(-1px); border-color: var(--accent); }
   .topic.active { background: var(--accent-soft); border-color: var(--accent); }
   .site-footer { margin-top:72px; padding:28px 0 48px; background: var(--bg2); color:var(--muted); font-size:.88rem; text-align:center; }

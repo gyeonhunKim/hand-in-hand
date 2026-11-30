@@ -2,7 +2,7 @@
 title: "2026 요즘 핫한 K-뷰티 디바이스 정리 (광고 아님): 메디큐브 부스터 프로, LED 마스크"
 description: "광고 아님! 2026년 화제의 K-뷰티 디바이스를 솔직하게 정리했어요. 유럽에서 살 때 체크할 것까지."
 category: beauty
-sticker: hanbok
+sticker: beauty/sheet-mask
 pubDate: 2026-12-05T05:00:00Z
 words: ["homecare", "oliveyoung", "mulgwang"]
 sources:
@@ -17,6 +17,8 @@ sources:
 
 ## 다들 말하는 그것: 메디큐브 에이지알 부스터 프로
 
+<img class="inline-sticker" src="/stickers/beauty/stick-balm.webp" alt="" loading="lazy" />
+
 2026년 K-뷰티 디바이스 하면 메디큐브. **올리브영** 베스트셀러에도 오르고, 후기에서는 '부스터'와 '더마샷' 모드가 자주 언급돼요.
 
 | 모델 | 특징 | 미국 정가 기준 |
@@ -27,9 +29,13 @@ sources:
 
 ## LED 마스크
 
+<img class="inline-sticker" src="/stickers/beauty/sheet-mask.webp" alt="" loading="lazy" />
+
 아모레퍼시픽이 디바이스 브랜드 **메이크온**으로 2025년 말 **온페이스 LED 마스크**를 출시했어요.
 
 ## 유럽에서 살 때 체크
+
+<img class="inline-sticker" src="/stickers/beauty/shopping-bag.webp" alt="" loading="lazy" />
 
 - **유럽용 정품**(EU 플러그, CE 마크)으로
 - 나라, 쇼핑몰마다 가격 차이가 커요
