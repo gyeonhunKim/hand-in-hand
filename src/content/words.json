@@ -1666,5 +1666,83 @@
     "from": [
       "culture-clash-who-pays"
     ]
+  },
+  {
+    "id": "jalsaenggyeotda",
+    "korean": "잘생겼다",
+    "romanization": "jalsaenggyeotda",
+    "meaning": {
+      "en": "handsome / good-looking",
+      "ko": "잘생겼다"
+    },
+    "explanation": {
+      "en": "The word you'll say most while watching these dramas. To someone's face, politely: 잘생기셨어요 (jalsaenggisyeosseoyo). Among friends: 진짜 잘생겼다!",
+      "ko": "드라마 보면서 제일 많이 할 말. 친구끼리는 \"진짜 잘생겼다!\""
+    },
+    "level": "beginner",
+    "from": [
+      "kdramas-with-idol-actors"
+    ],
+    "example": {
+      "ko": "이 배우 진짜 잘생겼다!",
+      "romanization": "i baeu jinjja jalsaenggyeotda!",
+      "en": "This actor is so handsome!"
+    }
+  },
+  {
+    "id": "yeongidol",
+    "korean": "연기돌",
+    "romanization": "yeongidol",
+    "meaning": {
+      "en": "idol-actor (an idol who also acts)",
+      "ko": "연기하는 아이돌"
+    },
+    "explanation": {
+      "en": "연기 (acting) + 아이돌 (idol): K-pop idols who act in dramas. Some became so good that people forget they started as singers.",
+      "ko": "연기 + 아이돌. 연기를 너무 잘해서 가수였다는 걸 잊게 만드는 경우도 있죠."
+    },
+    "level": "beginner",
+    "from": [
+      "kdramas-with-idol-actors"
+    ]
+  },
+  {
+    "id": "bijueol",
+    "korean": "비주얼",
+    "romanization": "bijueol",
+    "meaning": {
+      "en": "the \"visual\" (the member famous for looks)",
+      "ko": "비주얼 멤버"
+    },
+    "explanation": {
+      "en": "In K-pop, the \"visual\" is the member known for their looks. Saying someone's 비주얼 is 미쳤다 (\"insane\") is a big compliment.",
+      "ko": "그룹에서 외모 담당 멤버. \"비주얼 미쳤다\"는 최고의 칭찬."
+    },
+    "level": "beginner",
+    "from": [
+      "kdramas-with-idol-actors"
+    ]
+  },
+  {
+    "id": "seolleda",
+    "korean": "설레다",
+    "romanization": "seolleda",
+    "meaning": {
+      "en": "to have butterflies, to feel a flutter",
+      "ko": "설레다"
+    },
+    "explanation": {
+      "en": "That fluttery, excited feeling when something romantic happens. K-drama fans live for 설렘 (seollem). \"설렌다!\" = \"I have butterflies!\"",
+      "ko": "로맨스 드라마의 핵심. \"설렌다!\""
+    },
+    "level": "beginner",
+    "from": [
+      "kdramas-with-idol-actors"
+    ],
+    "example": {
+      "ko": "이 장면 너무 설레!",
+      "romanization": "i jangmyeon neomu seolle!",
+      "en": "This scene gives me butterflies!"
+    }
   }
 ]

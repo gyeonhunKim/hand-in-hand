@@ -5,11 +5,14 @@ import { ui, type Lang } from '../i18n/ui';
 import { countries } from '../data/services';
 import { getTitles, getAvailability, slugOf } from '../lib/titles';
 import { getUpcomingEvents } from '../lib/events';
+import { getPosts } from '../lib/posts';
+import PostCard from './PostCard.astro';
 import EventList from './EventList.astro';
 import { href } from '../i18n/ui';
 interface Props { lang: Lang }
 const { lang } = Astro.props; const t = ui[lang];
 const titles = await getTitles(lang);
+const dramaPosts = await getPosts(lang, (d) => d.category === 'dramas');
 const events = (await getUpcomingEvents()).slice(0, 3);
 const cards = await Promise.all(titles.map(async (e) => {
   const a = await getAvailability(slugOf(e.id));
@@ -23,6 +26,8 @@ const cards = await Promise.all(titles.map(async (e) => {
     <h1>🎬 {t.topics.dramas}</h1>
     <p class="lead">{lang === 'en' ? 'Reviews by a Korean: where to watch legally in your country, what the subtitles miss, and how Korea reacted.' : '한국인의 리뷰: 내 나라에서 합법적으로 보는 곳, 자막이 놓친 것, 한국 반응까지.'}</p>
   </section>
+
+  {dramaPosts.length > 0 && <div class="grid posts">{dramaPosts.map((p) => <PostCard lang={lang} post={p} />)}</div>}
 
   <div class="controls">
     <input type="search" id="q" placeholder={t.searchPlaceholder} aria-label={t.searchPlaceholder} />
@@ -76,5 +81,6 @@ const cards = await Promise.all(titles.map(async (e) => {
   .controls { display:flex; flex-wrap:wrap; gap:10px; margin: 20px 0; }
   .controls input { flex: 1 1 260px; }
   .upcoming h2 a { text-decoration:none; }
+  .grid.posts { margin-bottom: 8px; }
   .grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap:16px; }
 </style>

@@ -14,7 +14,7 @@ const words = (await getCollection('words')).filter((w) => d.words.includes(w.id
 const translated = await postHasTranslation(slug, lang);
 const more = (await getPosts(lang, (x) => x.category === d.category)).filter((p) => postSlug(p.id) !== slug).slice(0, 3);
 const fmt = (x: Date) => x.toLocaleDateString(lang === 'en' ? 'en-GB' : 'ko-KR', { year: 'numeric', month: 'long', day: 'numeric' });
-const topicHref = d.series === 'top5' ? href(lang, 'top5/') : d.category === 'learn' ? href(lang, 'learn/') : href(lang, `topics/${d.category}/`);
+const topicHref = d.series === 'top5' ? href(lang, 'top5/') : d.category === 'learn' ? href(lang, 'learn/') : d.category === 'dramas' ? href(lang, 'dramas/') : href(lang, `topics/${d.category}/`);
 const jsonLd = {
   '@context': 'https://schema.org', '@type': 'BlogPosting', headline: d.title, description: d.description,
   datePublished: d.pubDate.toISOString(), dateModified: (d.updatedDate ?? d.pubDate).toISOString(), inLanguage: lang,

@@ -1,0 +1,11 @@
+{
+  "name": "K-Pop Party",
+  "kind": "party",
+  "city": "Madrid",
+  "country": "ES",
+  "venue": "Independance Club",
+  "start": "2027-01-15T23:30:00+01:00",
+  "end": "2027-01-16T06:00:00+01:00",
+  "url": "https://ma.to/event/k-pop-party-15-jan-2027",
+  "note": { "en": "All-night K-pop party with K-pop DJ sets.", "ko": "K-pop DJ들과 함께하는 밤샘 K-pop 파티." }
+}

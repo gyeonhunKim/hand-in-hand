@@ -90,7 +90,7 @@ const posts = defineCollection({
   schema: z.object({
     title: z.string(),
     description: z.string(),
-    category: z.enum(['beauty', 'idols', 'music', 'learn']),
+    category: z.enum(['beauty', 'idols', 'music', 'learn', 'dramas']),
     series: z.enum(['top5']).optional(),
     sticker: z.string().default('hanguk'),     // file in public/stickers (without .webp)
     pubDate: z.coerce.date(),
