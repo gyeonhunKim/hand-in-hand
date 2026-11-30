@@ -77,8 +77,28 @@ const words = defineCollection({
     explanation: z.object({ en: z.string(), ko: z.string() }),
     example: z.object({ ko: z.string(), romanization: z.string(), en: z.string() }).optional(),
     level: z.enum(['beginner', 'intermediate']).default('beginner'),
-    from: z.array(z.string()).default([]), // title slugs
+    from: z.array(z.string()).default([]), // title or post slugs
   }),
 });
 
-export const collections = { titles, availability, events, words };
+/**
+ * Articles: K-beauty, idols, music, Top 5 lists...
+ *   src/content/posts/<slug>/en.md and ko.md
+ */
+const posts = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/posts' }),
+  schema: z.object({
+    title: z.string(),
+    description: z.string(),
+    category: z.enum(['beauty', 'idols', 'music', 'learn']),
+    series: z.enum(['top5']).optional(),
+    sticker: z.string().default('hanguk'),     // file in public/stickers (without .webp)
+    pubDate: z.coerce.date(),
+    updatedDate: z.coerce.date().optional(),
+    words: z.array(z.string()).default([]),    // Korean corner: ids from words.json
+    sources: z.array(z.object({ title: z.string(), url: z.string().url() })).default([]),
+    draft: z.boolean().default(false),
+  }),
+});
+
+export const collections = { titles, availability, events, words, posts };

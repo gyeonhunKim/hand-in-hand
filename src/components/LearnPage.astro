@@ -3,14 +3,18 @@ import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import WordCard from './WordCard.astro';
 import SpeakScript from './SpeakScript.astro';
+import PostCard from './PostCard.astro';
+import { getPosts } from '../lib/posts';
 import { ui, type Lang } from '../i18n/ui';
 interface Props { lang: Lang }
 const { lang } = Astro.props; const t = ui[lang];
 const words = await getCollection('words');
 const levels = ['beginner', 'intermediate'] as const;
+const posts = await getPosts(lang, (d) => d.category === 'learn');
 ---
 <Base lang={lang} title={t.learnTitle} description={t.learnLead} altPath="learn/">
-  <section class="hero"><h1>{t.learnTitle}</h1><p class="lead">{t.learnLead}</p></section>
+  <section class="hero"><h1>📚 {t.learnTitle}</h1><p class="lead">{t.learnLead}</p></section>
+  {posts.length > 0 && <div class="grid posts">{posts.map((p) => <PostCard lang={lang} post={p} />)}</div>}
   {levels.map((lv) => {
     const list = words.filter((w) => w.data.level === lv);
     return list.length > 0 && (
@@ -26,4 +30,5 @@ const levels = ['beginner', 'intermediate'] as const;
   .hero { padding: 36px 0 0; }
   .lead { color: var(--muted); font-size: 1.1rem; max-width: 680px; }
   .grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap:12px; }
+  .grid.posts { grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap:16px; margin-bottom:12px; }
 </style>

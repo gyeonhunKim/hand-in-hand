@@ -22,11 +22,11 @@ const time = (d: Date) => d.toLocaleTimeString('en-GB', { hour: '2-digit', minut
 </ul>
 <style>
   .events { list-style:none; padding:0; display:grid; gap:12px; }
-  .events li { display:grid; grid-template-columns: 96px 1fr; gap:16px; background:var(--panel); border:1px solid var(--line); border-radius:16px; padding:16px; }
-  .date { display:flex; flex-direction:column; align-items:center; justify-content:center; background:#ff6b5a1a; border-radius:12px; color:var(--accent); text-align:center; }
+  .events li { display:grid; grid-template-columns: 96px 1fr; gap:16px; background:var(--panel); border:1.5px solid var(--line); border-radius:var(--radius); padding:16px; box-shadow:var(--shadow); }
+  .date { display:flex; flex-direction:column; align-items:center; justify-content:center; background:var(--accent-soft); border-radius:14px; color:var(--accent); text-align:center; }
   .date span { font-size:.85rem; color:var(--muted); }
   .info h3 { margin:6px 0 2px; }
   .info p { margin:4px 0; }
-  .kind { font-size:.72rem; text-transform:uppercase; letter-spacing:.08em; padding:2px 8px; border-radius:999px; background:#ffffff12; color:var(--gold); }
-  .kind.party { color:#ff7ad9; } .kind.concert { color:#7ad0ff; } .kind.film { color:var(--gold); }
+  .kind { font-size:.72rem; text-transform:uppercase; letter-spacing:.08em; padding:2px 8px; border-radius:999px; background:var(--bg2); color:var(--lilac); font-weight:700; }
+  .kind.party { color:var(--accent); } .kind.concert { color:#2b8fd6; } .kind.film { color:#c98400; }
 </style>

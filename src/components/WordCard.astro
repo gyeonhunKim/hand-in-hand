@@ -13,11 +13,11 @@ const { lang, word, link = true } = Astro.props; const t = ui[lang]; const w = w
   {link && <a class="more" href={href(lang, `learn/${word.id}/`)}>{lang === 'en' ? `What does ${w.korean} mean? →` : `자세히 보기 →`}</a>}
 </div>
 <style>
-  .word { background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:14px 16px; }
+  .word { background:var(--panel); border:1.5px solid var(--line); border-radius:var(--radius); padding:14px 16px; box-shadow:var(--shadow); }
   .top { display:flex; justify-content:space-between; align-items:center; gap:8px; }
   .ko { font-size:1.5rem; font-weight:800; }
-  .say { background:#ff6b5a22; color:var(--accent); border:0; border-radius:999px; padding:4px 10px; font:inherit; font-size:.8rem; cursor:pointer; }
-  .rom { margin:2px 0; color:var(--gold); font-size:.9rem; }
+  .say { background:var(--accent-soft); color:var(--accent); border:0; border-radius:999px; padding:4px 10px; font:inherit; font-size:.8rem; cursor:pointer; }
+  .rom { margin:2px 0; color:var(--lilac); font-size:.9rem; font-weight:600; }
   .mean { margin:4px 0 6px; }
   .more { font-size:.85rem; }
 </style>

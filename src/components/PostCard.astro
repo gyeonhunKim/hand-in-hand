@@ -1,0 +1,32 @@
+---
+import { ui, href, type Lang } from '../i18n/ui';
+import { postSlug } from '../lib/posts';
+interface Props { lang: Lang; post: any }
+const { lang, post } = Astro.props; const t = ui[lang]; const d = post.data;
+const fmt = (x: Date) => x.toLocaleDateString(lang === 'en' ? 'en-GB' : 'ko-KR', { month: 'short', day: 'numeric' });
+---
+<a class={`pcard ${d.category}`} href={href(lang, `posts/${postSlug(post.id)}/`)}>
+  <div class="art"><img src={`${import.meta.env.BASE_URL}stickers/${d.sticker}.webp`} alt="" loading="lazy" /></div>
+  <div class="body">
+    <span class="cat">{d.series === 'top5' ? t.topics.top5 : t.topics[d.category as 'beauty']}</span>
+    <h3>{d.title}</h3>
+    <p class="muted">{d.description}</p>
+    <span class="date muted">{fmt(d.pubDate)}{d.draft && ' · draft'}</span>
+  </div>
+</a>
+<style>
+  .pcard { display:flex; flex-direction:column; background:#fff; border:1.5px solid var(--line); border-radius:var(--radius); overflow:hidden; color:var(--text); text-decoration:none; box-shadow:var(--shadow); transition: transform .15s; }
+  .pcard:hover { transform: translateY(-3px) rotate(-.3deg); }
+  .art { height:150px; display:grid; place-items:center; background: linear-gradient(135deg, #ffe3ec, #efe9ff); }
+  .beauty .art { background: linear-gradient(135deg, #ffe3ec, #ffd6e7); }
+  .idols .art { background: linear-gradient(135deg, #fff1d6, #ffe3ec); }
+  .music .art { background: linear-gradient(135deg, #e6f7ff, #efe9ff); }
+  .learn .art { background: linear-gradient(135deg, #e3f7ef, #f7f0ff); }
+  .art img { height:110px; width:auto; transition: transform .2s; }
+  .pcard:hover .art img { transform: scale(1.08) rotate(4deg); }
+  .body { padding: 12px 16px 16px; display:flex; flex-direction:column; flex:1; }
+  .cat { font-size:.75rem; font-weight:800; color:var(--accent); text-transform:uppercase; letter-spacing:.06em; }
+  h3 { margin:4px 0 6px; font-size:1.1rem; line-height:1.35; font-weight:800; }
+  p { margin:0 0 8px; font-size:.9rem; line-height:1.5; flex:1; display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden; }
+  .date { font-size:.8rem; }
+</style>

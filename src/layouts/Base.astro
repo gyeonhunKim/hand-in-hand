@@ -1,12 +1,24 @@
 ---
+import 'pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css';
 import { SITE_NAME, ui, href, type Lang } from '../i18n/ui';
-interface Props { lang: Lang; title?: string; description?: string; altPath?: string | null; jsonLd?: object }
-const { lang, title, description = ui[lang].tagline, altPath = '', jsonLd } = Astro.props;
+interface Props { lang: Lang; title?: string; description?: string; altPath?: string | null; jsonLd?: object; image?: string }
+const { lang, title, description = ui[lang].tagline, altPath = '', jsonLd, image } = Astro.props;
 const t = ui[lang];
-const fullTitle = title ? `${title} | ${SITE_NAME}` : `${SITE_NAME} — ${lang === 'en' ? 'your Korean friend for K-dramas, where to watch & K-pop parties' : '유럽 사는 한국인 친구의 K-콘텐츠 & K-파티'}`;
+const fullTitle = title ? `${title} | ${SITE_NAME}` : `${SITE_NAME} — ${lang === 'en' ? 'K-dramas, idols, K-beauty & Korean, from your Korean friend' : '한국인 친구가 알려주는 K-드라마, 아이돌, K-뷰티, 한국어'}`;
 const other: Lang = lang === 'en' ? 'ko' : 'en';
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const altUrl = altPath === null ? null : new URL(href(other, altPath ?? ''), Astro.site);
+const ogImage = new URL(image ?? `${import.meta.env.BASE_URL}stickers/hanbok.webp`, Astro.site);
+const path = Astro.url.pathname;
+const nav = [
+  { key: 'dramas', to: 'dramas/', sticker: 'squid' },
+  { key: 'beauty', to: 'topics/beauty/', sticker: 'hanbok' },
+  { key: 'idols', to: 'topics/idols/', sticker: 'tiger' },
+  { key: 'music', to: 'topics/music/', sticker: 'bubbletea' },
+  { key: 'top5', to: 'top5/', sticker: 'flag' },
+  { key: 'learn', to: 'learn/', sticker: 'hanguk' },
+  { key: 'events', to: 'events/', sticker: 'pouch' },
+] as const;
 ---
 <!doctype html>
 <html lang={lang}>
@@ -15,6 +27,7 @@ const altUrl = altPath === null ? null : new URL(href(other, altPath ?? ''), Ast
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>{fullTitle}</title>
   <meta name="description" content={description} />
+  <meta name="theme-color" content="#fff5f8" />
   <link rel="canonical" href={canonical} />
   <link rel="alternate" hreflang={lang} href={canonical} />
   {altUrl && <link rel="alternate" hreflang={other} href={altUrl} />}
@@ -22,49 +35,77 @@ const altUrl = altPath === null ? null : new URL(href(other, altPath ?? ''), Ast
   <meta property="og:description" content={description} />
   <meta property="og:type" content="website" />
   <meta property="og:url" content={canonical} />
+  <meta property="og:image" content={ogImage} />
+  <meta name="twitter:card" content="summary" />
   <link rel="icon" href={`${import.meta.env.BASE_URL}favicon.svg`} type="image/svg+xml" />
   {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
 </head>
 <body>
   <header class="site-header">
-    <div class="wrap">
-      <a class="logo" href={href(lang)}><span class="k">K</span>chingu</a>
-      <nav>
-        <a href={href(lang)}>{t.reviews}</a>
-        <a href={href(lang, 'events/')}>{t.events}</a>
-        <a href={href(lang, 'learn/')}>{t.learn}</a>
-        <a href={href(lang, 'about/')}>{t.about}</a>
-        {altUrl && <a class="lang" href={altUrl.pathname} hreflang={other}>{t.switchLang}</a>}
-      </nav>
+    <div class="wrap bar">
+      <a class="logo" href={href(lang)}><span class="k">K</span>chingu<span class="heart">💖</span></a>
+      {altUrl && <a class="lang" href={altUrl.pathname} hreflang={other}>{t.switchLang}</a>}
     </div>
+    <nav class="wrap topics" aria-label="Topics">
+      {nav.map((n) => {
+        const to = href(lang, n.to);
+        return (
+          <a href={to} class:list={['topic', { active: path.startsWith(to) }]}>
+            <img src={`${import.meta.env.BASE_URL}stickers/${n.sticker}.webp`} alt="" width="26" height="26" loading="lazy" />
+            {t.topics[n.key]}
+          </a>
+        );
+      })}
+    </nav>
   </header>
   <main class="wrap"><slot /></main>
-  <footer class="wrap site-footer"><p>{t.footer}</p><p>© {new Date().getFullYear()} {SITE_NAME}</p></footer>
+  <footer class="site-footer">
+    <div class="wrap">
+      <img src={`${import.meta.env.BASE_URL}stickers/tiger.webp`} alt="" width="56" height="49" loading="lazy" />
+      <p>{t.footer}</p>
+      <p><a href={href(lang, 'about/')}>{t.about}</a> · © {new Date().getFullYear()} {SITE_NAME}</p>
+    </div>
+  </footer>
 </body>
 </html>
 <style is:global>
-  :root { --bg:#0f1115; --panel:#171a21; --text:#eceae6; --muted:#9a9ca3; --line:#262a33; --accent:#ff6b5a; --gold:#ffc857; }
-  * { box-sizing: border-box; }
-  body { margin:0; background:var(--bg); color:var(--text); font-family: Inter, -apple-system, "Segoe UI", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; line-height:1.65; }
-  a { color: var(--accent); }
-  .wrap { max-width: 980px; margin: 0 auto; padding: 0 20px; }
-  .site-header { border-bottom:1px solid var(--line); position:sticky; top:0; background:rgba(15,17,21,.92); backdrop-filter: blur(8px); z-index:10; }
-  .site-header .wrap { display:flex; justify-content:space-between; align-items:center; padding-top:14px; padding-bottom:14px; }
-  .logo .k { display:inline-block; background:var(--accent); color:#0f1115; border-radius:8px; padding:0 7px; margin-right:3px; }
-  .logo { white-space:nowrap; font-weight:800; font-size:1.15rem; color:var(--text); text-decoration:none; letter-spacing:-.02em; }
-    nav a { margin-left:18px; color:var(--muted); text-decoration:none; font-size:.95rem; }
-  nav a:hover { color: var(--text); }
-  nav .lang { border:1px solid var(--line); padding:4px 10px; border-radius:999px; }
-  .site-footer { color:var(--muted); font-size:.85rem; border-top:1px solid var(--line); margin-top:64px; padding-top:20px; padding-bottom:40px; }
-  h1 { font-size: clamp(1.6rem, 4vw, 2.4rem); line-height:1.25; letter-spacing:-.02em; }
-  h2 { font-size:1.35rem; margin-top:2.2em; }
-  .muted { color: var(--muted); }
-  .chip { display:inline-block; font-size:.78rem; padding:2px 10px; border-radius:999px; border:1px solid var(--line); color:var(--muted); margin:0 6px 6px 0; }
-  .stars { color: var(--gold); letter-spacing:2px; }
-  select, input[type=search] { background:var(--panel); color:var(--text); border:1px solid var(--line); border-radius:10px; padding:10px 12px; font:inherit; }
-  @media (max-width: 560px) {
-    .site-header .wrap { flex-wrap: wrap; gap: 6px; }
-    nav { width: 100%; display: flex; gap: 14px; overflow-x: auto; }
-    nav a { margin-left: 0; font-size: .9rem; white-space: nowrap; }
+  :root {
+    --bg:#fff5f8; --bg2:#f7f0ff; --panel:#ffffff; --text:#2b2233; --muted:#8b7f93; --line:#f1e2ea;
+    --accent:#ff4f86; --accent-soft:#ffe3ec; --lilac:#8b7bff; --mint:#2fc3a0; --gold:#ffb21e;
+    --shadow: 0 6px 24px rgba(255, 79, 134, .10);
+    --radius: 20px;
   }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin:0; background: var(--bg); color:var(--text);
+    font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+    line-height:1.7; word-break: keep-all; overflow-wrap: break-word; }
+  a { color: var(--accent); }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+  .site-header { position:sticky; top:0; z-index:20; background:rgba(255,245,248,.88); backdrop-filter: blur(10px); border-bottom:1px solid var(--line); }
+  .bar { display:flex; justify-content:space-between; align-items:center; padding-top:12px; padding-bottom:6px; }
+  .logo { white-space:nowrap; font-weight:900; font-size:1.35rem; color:var(--text); text-decoration:none; letter-spacing:-.03em; }
+  .logo .k { display:inline-block; background:linear-gradient(135deg, var(--accent), var(--lilac)); color:#fff; border-radius:10px; padding:0 8px; margin-right:2px; transform: rotate(-6deg); }
+  .logo .heart { font-size:.8em; margin-left:2px; }
+  .lang { border:1.5px solid var(--line); background:#fff; padding:4px 12px; border-radius:999px; color:var(--text); text-decoration:none; font-size:.85rem; font-weight:600; }
+  .topics { display:flex; gap:8px; overflow-x:auto; padding-bottom:10px; scrollbar-width:none; }
+  .topics::-webkit-scrollbar { display:none; }
+  .topic { display:flex; align-items:center; gap:6px; white-space:nowrap; padding:6px 12px 6px 8px; border-radius:999px; background:#fff; border:1.5px solid var(--line);
+    color:var(--text); text-decoration:none; font-weight:700; font-size:.88rem; transition: transform .15s, border-color .15s; }
+  .topic img { width:26px; height:26px; object-fit:contain; }
+  .topic:hover { transform: translateY(-1px); border-color: var(--accent); }
+  .topic.active { background: var(--accent-soft); border-color: var(--accent); }
+  .site-footer { margin-top:72px; padding:28px 0 48px; background: var(--bg2); color:var(--muted); font-size:.88rem; text-align:center; }
+  .site-footer img { width:56px; height:auto; }
+  h1 { font-size: clamp(1.7rem, 4.2vw, 2.6rem); line-height:1.25; letter-spacing:-.03em; font-weight:900; }
+  h2 { font-size:1.4rem; margin-top:2.2em; letter-spacing:-.02em; font-weight:800; }
+  .muted { color: var(--muted); }
+  .chip { display:inline-block; font-size:.78rem; padding:2px 10px; border-radius:999px; background:var(--bg2); color:var(--lilac); font-weight:600; margin:0 6px 6px 0; }
+  .stars { color: var(--gold); letter-spacing:2px; }
+  select, input[type=search] { background:#fff; color:var(--text); border:1.5px solid var(--line); border-radius:14px; padding:11px 14px; font:inherit; }
+  select:focus, input:focus { outline: 3px solid var(--accent-soft); border-color: var(--accent); }
+  /* Korean corner box usable inside any markdown post: <div class="kcorner">…</div> */
+  .kcorner { background: linear-gradient(135deg, #fff, var(--bg2)); border:2px dashed #d9d0ff; border-radius: var(--radius); padding: 6px 18px 10px; margin: 24px 0; }
+  .kcorner::before { content: "📚 Korean corner · 한국어 한 스푼"; display:block; font-weight:800; color: var(--lilac); font-size:.85rem; margin-top:10px; }
+  .kcorner strong[lang="ko"], .kcorner b { font-size:1.15em; }
 </style>

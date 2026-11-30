@@ -3,128 +3,476 @@
     "id": "gganbu",
     "korean": "깐부",
     "romanization": "kkanbu (often written gganbu)",
-    "meaning": { "en": "a partner who shares everything with you", "ko": "네 것 내 것 없이 다 나누는 단짝" },
+    "meaning": {
+      "en": "a partner who shares everything with you",
+      "ko": "네 것 내 것 없이 다 나누는 단짝"
+    },
     "explanation": {
       "en": "A childhood word from playing marbles and ddakji: your gganbu shares your marbles, your wins and your losses, with no \"mine\" and \"yours\". It's much stronger than \"friend\", which is why the marbles episode of Squid Game hits Korean viewers so hard.",
       "ko": "구슬치기, 딱지치기 하던 시절의 말이에요. 구슬도, 이긴 것도, 진 것도 다 같이 나누는 사이. 그냥 \"친구\"보다 훨씬 깊은 말이라, 오징어 게임 구슬치기 편이 한국 시청자에게 유독 아팠어요."
     },
-    "example": { "ko": "우리는 깐부잖아.", "romanization": "urineun kkanbujana.", "en": "We're gganbu, aren't we?" },
+    "example": {
+      "ko": "우리는 깐부잖아.",
+      "romanization": "urineun kkanbujana.",
+      "en": "We're gganbu, aren't we?"
+    },
     "level": "intermediate",
-    "from": ["squid-game"]
+    "from": [
+      "squid-game"
+    ]
   },
   {
     "id": "mugunghwa",
     "korean": "무궁화 꽃이 피었습니다",
     "romanization": "mugunghwa kkochi pieotseumnida",
-    "meaning": { "en": "\"The rose of Sharon has bloomed\" (the Korean Red Light, Green Light)", "ko": "한국판 \"Red Light, Green Light\" 놀이" },
+    "meaning": {
+      "en": "\"The rose of Sharon has bloomed\" (the Korean Red Light, Green Light)",
+      "ko": "한국판 \"Red Light, Green Light\" 놀이"
+    },
     "explanation": {
       "en": "The chant from the first game in Squid Game. The mugunghwa (rose of Sharon) is South Korea's national flower, so the very first game quietly carries a layer about Korea itself. The English name \"Red Light, Green Light\" loses all of that.",
       "ko": "오징어 게임 첫 번째 게임의 구호예요. 무궁화는 한국의 국화라서, 첫 게임부터 나라에 대한 은유가 숨어 있어요. 영어 이름 \"Red Light, Green Light\"로는 이 의미가 전부 사라져요."
     },
     "level": "intermediate",
-    "from": ["squid-game"]
+    "from": [
+      "squid-game"
+    ]
   },
   {
     "id": "hyeong",
     "korean": "형",
     "romanization": "hyeong (often written hyung)",
-    "meaning": { "en": "older brother (said by a male to an older male)", "ko": "남자가 나이 많은 남자를 부르는 말" },
+    "meaning": {
+      "en": "older brother (said by a male to an older male)",
+      "ko": "남자가 나이 많은 남자를 부르는 말"
+    },
     "explanation": {
       "en": "Men call an older man \"hyeong\", even if they're not related. Starting to call someone hyeong means you've become close. In survival shows, who calls whom hyeong tells you a lot about alliances.",
       "ko": "남자가 나이 많은 남자를 부를 때 써요. 친형이 아니어도 가까워지면 \"형\"이라고 불러요. 서바이벌 예능에서는 누가 누구를 형이라고 부르는지가 연합 관계를 보여 주기도 해요."
     },
-    "example": { "ko": "형, 우리 같이 가요.", "romanization": "hyeong, uri gachi gayo.", "en": "Hyung, let's go together." },
-    "from": ["squid-game", "the-devils-plan-dead-again"]
+    "example": {
+      "ko": "형, 우리 같이 가요.",
+      "romanization": "hyeong, uri gachi gayo.",
+      "en": "Hyung, let's go together."
+    },
+    "from": [
+      "squid-game",
+      "the-devils-plan-dead-again"
+    ]
   },
   {
     "id": "nuna",
     "korean": "누나",
     "romanization": "nuna (often written noona)",
-    "meaning": { "en": "older sister (said by a male to an older female)", "ko": "남자가 나이 많은 여자를 부르는 말" },
+    "meaning": {
+      "en": "older sister (said by a male to an older female)",
+      "ko": "남자가 나이 많은 여자를 부르는 말"
+    },
     "explanation": {
       "en": "What a man calls an older woman he's close to. Women use \"eonni\" for older women and \"oppa\" for older men.",
       "ko": "남자가 친한 누나를 부를 때 써요. 여자는 나이 많은 여자를 \"언니\", 나이 많은 남자를 \"오빠\"라고 불러요."
     },
-    "from": ["the-devils-plan-dead-again"]
+    "from": [
+      "the-devils-plan-dead-again"
+    ]
   },
   {
     "id": "sajangnim",
     "korean": "사장님",
     "romanization": "sajangnim",
-    "meaning": { "en": "boss / sir (literally \"company president\")", "ko": "사장님 (가게 주인이나 상대를 높여 부르는 말)" },
+    "meaning": {
+      "en": "boss / sir (literally \"company president\")",
+      "ko": "사장님 (가게 주인이나 상대를 높여 부르는 말)"
+    },
     "explanation": {
       "en": "Literally \"company president\", but Koreans use it for shop owners, bosses, or anyone they want to address politely. In Squid Game, Ali calls Sang-woo \"sajangnim\", which shows the respect and power gap between them.",
       "ko": "원래는 회사 대표를 뜻하지만, 가게 주인이나 상대를 높여 부를 때 두루 써요. 오징어 게임에서 알리가 상우를 \"사장님\"이라고 부르는 건 두 사람 사이의 존중과 힘의 차이를 보여 줘요."
     },
-    "from": ["squid-game"]
+    "from": [
+      "squid-game"
+    ]
   },
   {
     "id": "banmal",
     "korean": "반말",
     "romanization": "banmal",
-    "meaning": { "en": "casual (informal) speech", "ko": "친구끼리 쓰는 편한 말투" },
+    "meaning": {
+      "en": "casual (informal) speech",
+      "ko": "친구끼리 쓰는 편한 말투"
+    },
     "explanation": {
       "en": "Korean has polite speech (jondaenmal) and casual speech (banmal). Switching to banmal can mean \"we're close now\"... or be rude, if the other person didn't agree. Subtitles almost never show this, but Korean viewers notice every switch.",
       "ko": "한국어에는 존댓말과 반말이 있어요. 반말로 바꾸는 건 \"우리 이제 친하지?\"라는 뜻일 수도, 상대가 원하지 않으면 무례함일 수도 있어요. 자막으로는 거의 안 보이지만 한국 시청자는 다 알아채요."
     },
-    "example": { "ko": "우리 이제 말 놓을까?", "romanization": "uri ije mal noeulkka?", "en": "Shall we drop the formalities now?" },
+    "example": {
+      "ko": "우리 이제 말 놓을까?",
+      "romanization": "uri ije mal noeulkka?",
+      "en": "Shall we drop the formalities now?"
+    },
     "level": "intermediate",
-    "from": ["the-devils-plan-dead-again", "squid-game"]
+    "from": [
+      "the-devils-plan-dead-again",
+      "squid-game"
+    ]
   },
   {
     "id": "baesin",
     "korean": "배신",
     "romanization": "baesin",
-    "meaning": { "en": "betrayal", "ko": "배신" },
+    "meaning": {
+      "en": "betrayal",
+      "ko": "배신"
+    },
     "explanation": {
       "en": "You'll hear it a lot in The Devil's Plan. \"Baesinhaetda\" means \"(someone) betrayed\". A survival show without baesin is no survival show.",
       "ko": "데블스 플랜에서 정말 자주 나오는 말이에요. 배신 없는 서바이벌은 서바이벌이 아니죠."
     },
-    "example": { "ko": "나를 배신했어?", "romanization": "nareul baesinhaesseo?", "en": "You betrayed me?" },
-    "from": ["the-devils-plan-dead-again", "squid-game"]
+    "example": {
+      "ko": "나를 배신했어?",
+      "romanization": "nareul baesinhaesseo?",
+      "en": "You betrayed me?"
+    },
+    "from": [
+      "the-devils-plan-dead-again",
+      "squid-game"
+    ]
   },
   {
     "id": "daebak",
     "korean": "대박",
     "romanization": "daebak",
-    "meaning": { "en": "awesome! / jackpot! / no way!", "ko": "대박" },
+    "meaning": {
+      "en": "awesome! / jackpot! / no way!",
+      "ko": "대박"
+    },
     "explanation": {
       "en": "Probably the most famous Korean slang word. It works for great news (\"daebak!\"), shock (\"daebak...\") or a big success. Tone of voice tells you which.",
       "ko": "해외 팬들이 가장 많이 아는 한국어 중 하나예요. 좋은 소식, 놀라운 일, 큰 성공 모두에 써요. 말투로 뜻이 갈려요."
     },
-    "example": { "ko": "와, 대박!", "romanization": "wa, daebak!", "en": "Wow, amazing!" }
+    "example": {
+      "ko": "와, 대박!",
+      "romanization": "wa, daebak!",
+      "en": "Wow, amazing!"
+    }
   },
   {
     "id": "jinjja",
     "korean": "진짜",
     "romanization": "jinjja",
-    "meaning": { "en": "really / for real", "ko": "진짜" },
+    "meaning": {
+      "en": "really / for real",
+      "ko": "진짜"
+    },
     "explanation": {
       "en": "Use it as a question (\"jinjja?\" = really?) or to make something stronger (\"jinjja jaemisseo\" = it's really fun).",
       "ko": "\"진짜?\"처럼 되묻거나, \"진짜 재밌어\"처럼 강조할 때 써요."
     },
-    "example": { "ko": "이거 진짜 재밌어!", "romanization": "igeo jinjja jaemisseo!", "en": "This is really fun!" }
+    "example": {
+      "ko": "이거 진짜 재밌어!",
+      "romanization": "igeo jinjja jaemisseo!",
+      "en": "This is really fun!"
+    }
   },
   {
     "id": "chingu",
     "korean": "친구",
     "romanization": "chingu",
-    "meaning": { "en": "friend", "ko": "친구" },
+    "meaning": {
+      "en": "friend",
+      "ko": "친구"
+    },
     "explanation": {
       "en": "The word in our name! In Korea, \"chingu\" usually means someone your own age; friends who are older become hyeong, nuna, oppa or eonni.",
       "ko": "우리 사이트 이름에 들어간 단어예요! 한국에서 \"친구\"는 보통 동갑을 말하고, 나이가 많으면 형, 누나, 오빠, 언니가 돼요."
     },
-    "example": { "ko": "우리 친구 하자!", "romanization": "uri chingu haja!", "en": "Let's be friends!" }
+    "example": {
+      "ko": "우리 친구 하자!",
+      "romanization": "uri chingu haja!",
+      "en": "Let's be friends!"
+    }
   },
   {
     "id": "dalgona",
     "korean": "달고나",
     "romanization": "dalgona",
-    "meaning": { "en": "honeycomb toffee candy", "ko": "달고나" },
+    "meaning": {
+      "en": "honeycomb toffee candy",
+      "ko": "달고나"
+    },
     "explanation": {
       "en": "Melted sugar and baking soda pressed flat with a shape stamped in the middle. Kids tried to cut out the shape without breaking it to win another one. Squid Game made it famous worldwide.",
       "ko": "설탕과 소다로 만들고 가운데 모양을 찍은 과자예요. 모양대로 깨지 않고 떼어 내면 하나 더 받는 놀이였죠. 오징어 게임 덕분에 전 세계에서 유행했어요."
     },
-    "from": ["squid-game"]
+    "from": [
+      "squid-game"
+    ]
+  },
+  {
+    "id": "bamti",
+    "korean": "밤티",
+    "romanization": "bamti",
+    "meaning": {
+      "en": "ugly, tacky, meh",
+      "ko": "못생겼다, 촌스럽다, 별로다"
+    },
+    "explanation": {
+      "en": "Gen-Z slang for anything ugly, tacky or just \"meh\": an outfit, a haircut, a photo. It reportedly started as a meme about a game player called Bamti with a hilariously odd avatar. Its joke opposite is \"Jang Wonyoung\": something gorgeous is \"so Jang Wonyoung\".",
+      "ko": "옷, 머리, 사진 등 못생기거나 촌스럽거나 별로인 걸 말하는 요즘 말. 한 게임에서 '밤티'라는 닉네임 유저의 아바타를 놀리던 짤에서 시작됐다고 알려져 있어요. 반대말 밈은 '장원영'(예쁘고 좋은 것)."
+    },
+    "example": {
+      "ko": "내 증명사진 완전 밤티야.",
+      "romanization": "nae jeungmyeongsajin wanjeon bamtiya.",
+      "en": "My ID photo is so bamti."
+    },
+    "from": [
+      "top5-korean-slang-2026"
+    ],
+    "level": "beginner"
+  },
+  {
+    "id": "jiji",
+    "korean": "ㅈㅈ (지지)",
+    "romanization": "jiji",
+    "meaning": {
+      "en": "GG (good game), I give up",
+      "ko": "GG, 졌다, 포기"
+    },
+    "explanation": {
+      "en": "ㅈㅈ is the first consonants of 지지, the Korean way of writing \"GG\". In games, \"ㅈㅈ 치다\" means to type GG and give up. In real life Koreans say it jokingly when they lose at anything, from rock-paper-scissors to a diet.",
+      "ko": "'지지(GG)'의 초성이에요. 게임에서 'ㅈㅈ 친다'는 GG를 치고 항복한다는 뜻. 일상에서도 가위바위보든 다이어트든 졌을 때 장난처럼 써요."
+    },
+    "example": {
+      "ko": "오늘 다이어트 ㅈㅈ.",
+      "romanization": "oneul daieoteu jiji.",
+      "en": "Diet's over for today. GG."
+    },
+    "from": [
+      "top5-korean-slang-2026"
+    ],
+    "level": "beginner"
+  },
+  {
+    "id": "ajaseu",
+    "korean": "아자스",
+    "romanization": "ajaseu",
+    "meaning": {
+      "en": "thanks! (casual)",
+      "ko": "고마워 (가볍게)"
+    },
+    "explanation": {
+      "en": "A super casual \"thanks\" borrowed from the Japanese slang azasu (short for arigatou gozaimasu). Use it with friends only, never with your boss.",
+      "ko": "일본어 '아리가토 고자이마스'를 줄인 '아자스'에서 온 가벼운 \"고마워\". 친구끼리만 쓰고, 윗사람에게는 쓰지 마세요."
+    },
+    "example": {
+      "ko": "커피 사 줘서 아자스!",
+      "romanization": "keopi sa jwoseo ajaseu!",
+      "en": "Thanks for the coffee!"
+    },
+    "from": [
+      "top5-korean-slang-2026"
+    ],
+    "level": "beginner"
+  },
+  {
+    "id": "kingbatda",
+    "korean": "킹받네",
+    "romanization": "kingbanne (from kingbatda)",
+    "meaning": {
+      "en": "so annoying! / that's infuriating (in a funny way)",
+      "ko": "엄청 열받네 (장난스럽게)"
+    },
+    "explanation": {
+      "en": "\"King\" + 열받다 (to get angry). It's annoyance turned up to king level, but said with a smile. Perfect when a friend teases you.",
+      "ko": "'킹(King)'과 '열받다'를 합친 말. 엄청 짜증 나는데 웃으면서 하는 말이에요. 친구가 놀릴 때 딱."
+    },
+    "example": {
+      "ko": "아 진짜 킹받네 ㅋㅋ",
+      "romanization": "a jinjja kingbanne kk",
+      "en": "Ugh, that's SO annoying lol"
+    },
+    "from": [
+      "top5-korean-slang-2026"
+    ],
+    "level": "beginner"
+  },
+  {
+    "id": "lucky-vicky",
+    "korean": "럭키비키",
+    "romanization": "reokki biki (Lucky Vicky)",
+    "meaning": {
+      "en": "lucky me! (turning anything into good luck)",
+      "ko": "오히려 좋아! 다 행운이야"
+    },
+    "explanation": {
+      "en": "From IVE's Jang Wonyoung, whose English name is Vicky. In 2024 her ultra-positive way of seeing things (\"Wonyoung-style thinking\") became a meme: missed the bus? The next one is emptier. Lucky Vicky!",
+      "ko": "영어 이름이 비키(Vicky)인 아이브 장원영에게서 나온 말. 무슨 일이든 행운으로 바꿔 생각하는 '원영적 사고'가 2024년 밈이 됐어요. 버스 놓쳤어? 다음 버스는 더 한가하겠네. 럭키비키!"
+    },
+    "example": {
+      "ko": "비 와서 약속 취소됐어. 집에서 쉬니까 완전 럭키비키잖아!",
+      "romanization": "bi waseo yaksok chwisodwaesseo. jibeseo swinikka wanjeon reokkibikijana!",
+      "en": "Plans got cancelled by the rain. I get to rest at home, so lucky Vicky!"
+    },
+    "from": [
+      "top5-korean-slang-2026"
+    ],
+    "level": "beginner"
+  },
+  {
+    "id": "comeback",
+    "korean": "컴백",
+    "romanization": "keombaek",
+    "meaning": {
+      "en": "comeback (new release)",
+      "ko": "컴백, 신곡 활동"
+    },
+    "explanation": {
+      "en": "In K-pop, a comeback isn't a return after years away. It means any new release and the promotion period around it, even a few months after the last one.",
+      "ko": "K-pop에서 컴백은 오랜만의 복귀가 아니라, 새 앨범을 내고 활동하는 것 자체를 말해요. 몇 달 만이어도 컴백."
+    },
+    "from": [
+      "kpop-november-2026-recap"
+    ],
+    "level": "beginner"
+  },
+  {
+    "id": "choeae",
+    "korean": "최애",
+    "romanization": "choeae",
+    "meaning": {
+      "en": "bias, your favourite member",
+      "ko": "가장 좋아하는 멤버"
+    },
+    "explanation": {
+      "en": "최 (most) + 애 (love): your number one. Your second favourite is your 차애 (chaae). International fans say \"bias\"; Korean fans say choeae.",
+      "ko": "가장(최) 사랑하는(애) 사람. 두 번째는 '차애'. 해외 팬들은 \"bias\"라고 해요."
+    },
+    "example": {
+      "ko": "너 최애 누구야?",
+      "romanization": "neo choeae nuguya?",
+      "en": "Who's your bias?"
+    },
+    "from": [
+      "kpop-november-2026-recap"
+    ],
+    "level": "beginner"
+  },
+  {
+    "id": "maknae",
+    "korean": "막내",
+    "romanization": "mangnae (often written maknae)",
+    "meaning": {
+      "en": "the youngest member",
+      "ko": "가장 어린 멤버"
+    },
+    "explanation": {
+      "en": "The youngest in any group: a family, an office team or a K-pop group. It's pronounced \"mang-nae\", which is why you'll see both spellings.",
+      "ko": "가족, 회사 팀, 아이돌 그룹에서 가장 어린 사람. 발음은 [망내]라서 영어로는 maknae, mangnae 둘 다 보여요."
+    },
+    "from": [
+      "kpop-november-2026-recap"
+    ],
+    "level": "beginner"
+  },
+  {
+    "id": "aegyosal",
+    "korean": "애교살",
+    "romanization": "aegyosal",
+    "meaning": {
+      "en": "the little puffy line under your eyes",
+      "ko": "눈 밑 볼록한 살"
+    },
+    "explanation": {
+      "en": "The small puffy fold right under the lower lash line. In Korea it's considered cute and youthful, so Korean makeup often highlights it with a light shimmer and a soft shadow line.",
+      "ko": "눈 바로 아래 볼록한 살. 귀엽고 어려 보인다고 여겨서, 한국 메이크업에서는 밝은 펄과 연한 음영으로 강조해요."
+    },
+    "from": [
+      "korean-makeup-2026"
+    ],
+    "level": "beginner"
+  },
+  {
+    "id": "mulgwang",
+    "korean": "물광",
+    "romanization": "mulgwang",
+    "meaning": {
+      "en": "\"water glow\" dewy skin",
+      "ko": "촉촉하게 빛나는 피부"
+    },
+    "explanation": {
+      "en": "물 (water) + 광 (shine): skin that looks fresh and dewy, like it just drank a glass of water. Its cousin is 윤광 (yungwang), a softer, satin glow.",
+      "ko": "물(water)과 광(shine): 막 물 마신 것처럼 촉촉하게 빛나는 피부. 은은한 광은 '윤광'이라고 해요."
+    },
+    "from": [
+      "korean-makeup-2026"
+    ],
+    "level": "beginner"
+  },
+  {
+    "id": "cushion",
+    "korean": "쿠션",
+    "romanization": "kusyeon",
+    "meaning": {
+      "en": "cushion foundation",
+      "ko": "쿠션 파운데이션"
+    },
+    "explanation": {
+      "en": "A compact with liquid foundation soaked into a sponge, tapped on with a puff. A Korean invention and still the base of most Korean everyday makeup.",
+      "ko": "스펀지에 파운데이션을 적셔 퍼프로 두드려 바르는 팩트. 한국에서 시작됐고 지금도 데일리 메이크업의 기본이에요."
+    },
+    "from": [
+      "korean-makeup-2026"
+    ],
+    "level": "beginner"
+  },
+  {
+    "id": "bomnal",
+    "korean": "봄날",
+    "romanization": "bomnal",
+    "meaning": {
+      "en": "spring day",
+      "ko": "봄날"
+    },
+    "explanation": {
+      "en": "봄 (spring) + 날 (day). Also the title of BTS's 2017 song \"Spring Day\", a song about missing someone and waiting for spring.",
+      "ko": "봄 + 날. 방탄소년단의 2017년 곡 제목이기도 해요."
+    },
+    "from": [
+      "songs-that-teach-korean"
+    ],
+    "level": "beginner"
+  },
+  {
+    "id": "sinhodeung",
+    "korean": "신호등",
+    "romanization": "sinhodeung",
+    "meaning": {
+      "en": "traffic light",
+      "ko": "신호등"
+    },
+    "explanation": {
+      "en": "A useful everyday word, and the title of Lee Mu-jin's 2021 hit \"Traffic light\", about feeling stuck between red and green in your early twenties.",
+      "ko": "일상에서 자주 쓰는 단어이자, 이무진의 2021년 히트곡 제목."
+    },
+    "from": [
+      "songs-that-teach-korean"
+    ],
+    "level": "beginner"
+  },
+  {
+    "id": "kwinka",
+    "korean": "퀸카",
+    "romanization": "kwinka",
+    "meaning": {
+      "en": "the most popular, prettiest girl",
+      "ko": "가장 인기 많은 여자"
+    },
+    "explanation": {
+      "en": "From \"queen card\": the girl everyone wants to be friends with. The male version is 킹카 (kingka). (G)I-DLE's 2023 hit \"Queencard\" plays with the idea that everyone can feel like one.",
+      "ko": "'퀸 카드'에서 온 말로 인기 많은 여자를 뜻해요. 남자는 '킹카'. (여자)아이들의 2023년 곡 '퀸카'는 누구나 퀸카라는 메시지예요."
+    },
+    "from": [
+      "songs-that-teach-korean"
+    ],
+    "level": "beginner"
   }
 ]
