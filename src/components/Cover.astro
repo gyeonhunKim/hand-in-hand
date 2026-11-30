@@ -10,7 +10,9 @@ const hue = h % 360, hue2 = (hue + 40 + (h % 80)) % 360;
 // Fit the Korean title to the cover width: Hangul ≈ 1em, Latin ≈ 0.6em, space ≈ 0.3em.
 const units = [...originalTitle].reduce((n, ch) => n + (/\s/.test(ch) ? 0.3 : /[\u3131-\uD79D]/.test(ch) ? 1 : 0.6), 0);
 const krSize = Math.max(22, Math.min(60, Math.floor(250 / Math.max(units, 1))));
-const enSize = title.length > 22 ? 16 : 20;
+// On the cover, drop "(Season 3)"-style suffixes and shrink long titles to fit.
+const coverTitle = title.replace(/\s*\([^)]*\)\s*$/, '');
+const enSize = Math.max(11, Math.min(20, Math.floor(250 / (coverTitle.length * 0.55))));
 ---
 <svg class={`cover ${size}`} viewBox="0 0 300 420" role="img" aria-label={`${title} (${originalTitle})`}>
   <defs>
@@ -24,7 +26,7 @@ const enSize = title.length > 22 ? 16 : 20;
   <circle cx="40" cy="380" r="90" fill={`hsl(${hue} 90% 60% / .10)`} />
   <text x="24" y="44" fill="rgba(255,255,255,.65)" font-size="13" letter-spacing="3" font-family="Inter, sans-serif">{type.toUpperCase()} · {year}</text>
   <text x="24" y="250" fill="#fff" font-size={krSize} font-weight="800" font-family="'Apple SD Gothic Neo','Noto Sans KR',sans-serif">{originalTitle}</text>
-  <text x="24" y="292" fill="rgba(255,255,255,.85)" font-size={enSize} font-weight="600" font-family="Inter, sans-serif">{title}</text>
+  <text x="24" y="292" fill="rgba(255,255,255,.85)" font-size={enSize} font-weight="600" font-family="Inter, sans-serif">{coverTitle}</text>
   <rect x="24" y="372" width="56" height="5" rx="2.5" fill="#ff6b5a" />
 </svg>
 <style>
