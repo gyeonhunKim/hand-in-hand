@@ -1,0 +1,28 @@
+name: Instagram
+
+on:
+  schedule:
+    # Once a day: 12:41 UTC = evening in Southeast Asia, early afternoon in Europe.
+    - cron: '41 12 * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Only show what would be posted'
+        type: boolean
+        default: true
+
+concurrency:
+  group: instagram
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publish the next Top 5 carousel
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          DRY_RUN: ${{ inputs.dry_run && '1' || '0' }}
+        run: python3 tools/instagram_post.py

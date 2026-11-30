@@ -2,6 +2,8 @@
 Make Instagram carousel cards (1080x1350) for every Top 5 post.
 
   python3 tools/make_cards.py            -> social/<post-slug>/01.png … + caption.txt
+  python3 tools/make_cards.py --site     -> public/ig/<post-slug>/01.jpg … + caption.txt
+                                            (served on kchingu.net so Instagram's API can fetch them)
 
 Each carousel: cover slide, one slide per Korean word, closing slide with the site address.
 """
@@ -60,14 +62,15 @@ def frontmatter(md):
     fm = md.split('---')[1]
     get = lambda k: (re.search(rf'^{k}:\s*"?(.*?)"?\s*$', fm, re.M) or [None, ''])[1]
     words = re.search(r'^words:\s*\[(.*)\]', fm, re.M)
-    return {'title': get('title').replace('\\"', '"'), 'sticker': get('sticker') or 'hanguk', 'series': get('series'),
+    return {'title': get('title').replace('\\"', '"'), 'sticker': get('sticker') or 'hanguk', 'series': get('series'), 'pubDate': get('pubDate'), 'draft': get('draft') == 'true',
             'words': [w.strip().strip('"') for w in words.group(1).split(',')] if words else []}
 
-def make(slug):
+def make(slug, out_root=None, ext='png'):
     post = frontmatter((ROOT / 'src/content/posts' / slug / 'en.md').read_text(encoding='utf-8'))
     words = {w['id']: w for w in json.loads((ROOT / 'src/content/words.json').read_text(encoding='utf-8'))}
     items = [words[w] for w in post['words'] if w in words]
-    out = ROOT / 'social' / slug; out.mkdir(parents=True, exist_ok=True)
+    out = (out_root or ROOT / 'social') / slug; out.mkdir(parents=True, exist_ok=True)
+    save = lambda im, name: (im.convert('RGB').save(out / f'{name}.jpg', 'JPEG', quality=90) if ext == 'jpg' else im.convert('RGB').save(out / f'{name}.png'))
     total = len(items) + 2
 
     # 1. cover
@@ -76,7 +79,7 @@ def make(slug):
     y = text_block(d, (110, 260), title, font(BLACK, 92), INK, W - 220, 16)
     d.text((110, y + 30), 'Swipe to learn  →', font=font(BOLD, 44), fill=PINK)
     s = sticker(post['sticker'], 420); im.alpha_composite(s, ((W - s.width) // 2, H - 150 - s.height))
-    im.convert('RGB').save(out / '01.png')
+    save(im, '01')
 
     # 2. one slide per word
     for i, w in enumerate(items, start=2):
@@ -93,7 +96,7 @@ def make(slug):
             d.rounded_rectangle((100, y, W - 100, y + 190), radius=28, fill=(255, 227, 236))
             d.text((130, y + 30), w['example']['ko'], font=font(BOLD, 44), fill=INK)
             text_block(d, (130, y + 100), w['example']['en'], font(SEMI, 34), MUTED, W - 260, 8)
-        im.convert('RGB').save(out / f'{i:02d}.png')
+        save(im, f'{i:02d}')
 
     # 3. closing slide
     im, d = card(BGS[1]); brand(d, total, total)
@@ -103,17 +106,27 @@ def make(slug):
     d.text((W // 2, 620), 'kchingu.net', font=font(BLACK, 64), fill='white', anchor='mm')
     d.text((W // 2, 740), 'Follow for daily Korean words 💖'.replace(' 💖', ''), font=font(BOLD, 40), fill=MUTED, anchor='mm')
     s = sticker('tiger', 380); im.alpha_composite(s, ((W - s.width) // 2, H - 140 - s.height))
-    im.convert('RGB').save(out / f'{total:02d}.png')
+    save(im, f'{total:02d}')
 
     # caption
     tags = '#learnkorean #koreanlanguage #studykorean #koreanslang #한국어 #kpop #kdrama #korea #kchingu'
     lines = [f"{post['title']}", '', 'Save this for later and send it to your K-pop friend 💖', '']
     lines += [f"{n}. {w['korean']} ({w['romanization'].split(' (')[0]}): {w['meaning']['en']}" for n, w in enumerate(items, 1)]
-    lines += ['', 'Which one will you use first? 👇', '', 'Full guide with pronunciation 🔊 → link in bio (kchingu.net)', '', tags]
+    lines += ['', 'Which one will you use first? 👇', '', f'Full guide with pronunciation 🔊 → kchingu.net/posts/{slug}/ (link in bio)', '', tags]
     (out / 'caption.txt').write_text('\n'.join(lines), encoding='utf-8')
     return out, total
 
 if __name__ == '__main__':
-    slugs = sys.argv[1:] or sorted(p.name for p in (ROOT / 'src/content/posts').iterdir() if 'series: top5' in (p / 'en.md').read_text(encoding='utf-8'))
+    args = sys.argv[1:]
+    site = '--site' in args
+    args = [a for a in args if a != '--site']
+    slugs = args or sorted(p.name for p in (ROOT / 'src/content/posts').iterdir() if 'series: top5' in (p / 'en.md').read_text(encoding='utf-8'))
     for slug in slugs:
-        out, n = make(slug); print(f'{slug}: {n} cards')
+        if site:
+            # Only already-published posts: scheduled ones must not appear on the site early.
+            from datetime import datetime, timezone
+            fm = frontmatter((ROOT / 'src/content/posts' / slug / 'en.md').read_text(encoding='utf-8'))
+            when = datetime.fromisoformat(fm['pubDate'].replace('Z', '+00:00'))
+            if when.tzinfo is None: when = when.replace(tzinfo=timezone.utc)
+            if fm['draft'] or when > datetime.now(timezone.utc): print(f'{slug}: not published yet, skipped'); continue
+        out, n = make(slug, ROOT / 'public/ig', 'jpg') if site else make(slug); print(f'{slug}: {n} cards')

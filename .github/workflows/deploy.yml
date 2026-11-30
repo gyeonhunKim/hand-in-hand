@@ -33,6 +33,8 @@ jobs:
       - name: Build the site
         run: |
           npm ci
+          python3 -m pip install --quiet pillow
+          python3 tools/make_cards.py --site   # Instagram cards for published Top 5 posts
           SITE_URL="https://$DOMAIN" BASE_PATH=/ npm run build
 
       - name: Set up SSH
