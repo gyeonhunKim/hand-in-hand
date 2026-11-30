@@ -1,0 +1,26 @@
+import { getCollection, getEntry } from 'astro:content';
+import type { Lang } from '../i18n/ui';
+
+/** Entry ids look like "squid-game/en". */
+export const slugOf = (id: string) => id.split('/')[0];
+export const langOf = (id: string) => id.split('/')[1] as Lang;
+
+/** Published reviews in one language (drafts show only in `npm run dev`). */
+export async function getTitles(lang: Lang) {
+  const all = await getCollection('titles', ({ id, data }) =>
+    langOf(id) === lang && (import.meta.env.DEV || !data.draft));
+  return all.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+}
+
+export async function getAvailability(slug: string) {
+  return (await getEntry('availability', slug))?.data;
+}
+
+/** True when the same title exists (and is published) in the other language. */
+export async function hasTranslation(slug: string, lang: Lang) {
+  const other = await getTitles(lang === 'en' ? 'ko' : 'en');
+  return other.some((t) => slugOf(t.id) === slug);
+}
+
+export const stars = (rating: number) =>
+  '★'.repeat(Math.floor(rating)) + (rating % 1 >= 0.5 ? '½' : '') + '☆'.repeat(5 - Math.ceil(rating));

@@ -4,6 +4,9 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  schedule:
+    # Rebuild daily so past events disappear and scheduled reviews go live (05:17 UTC).
+    - cron: '17 5 * * *'
 
 concurrency:
   group: deploy
@@ -11,7 +14,6 @@ concurrency:
 
 env:
   SERVER_IP: 116.203.177.11
-  # Free hostname that points to the server IP, so HTTPS works without buying a domain.
   DOMAIN: 116-203-177-11.sslip.io
 
 jobs:
@@ -21,41 +23,41 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - uses: actions/setup-dotnet@v4
+      - uses: actions/setup-node@v4
         with:
-          dotnet-version: 10.0.x
+          node-version: 22
+          cache: npm
 
-      - name: Build (self-contained, no .NET needed on the server)
-        run: dotnet publish src/HandInHand -c Release -r linux-x64 --self-contained true -o out
+      - name: Build the site
+        run: |
+          npm ci
+          SITE_URL="https://$DOMAIN" BASE_PATH=/ npm run build
 
       - name: Set up SSH
         env:
           DEPLOY_SSH_KEY: ${{ secrets.DEPLOY_SSH_KEY }}
         run: |
-          if [ -z "$DEPLOY_SSH_KEY" ]; then echo "::error::Add the DEPLOY_SSH_KEY repository secret first."; exit 1; fi
           mkdir -p ~/.ssh
           printf '%s\n' "$DEPLOY_SSH_KEY" > ~/.ssh/id_ed25519
           chmod 600 ~/.ssh/id_ed25519
           ssh-keyscan -T 15 "$SERVER_IP" >> ~/.ssh/known_hosts
-          # Give up quickly instead of hanging if the connection drops.
           printf 'Host *\n  ConnectTimeout 20\n  ServerAliveInterval 15\n  ServerAliveCountMax 4\n' > ~/.ssh/config
 
-      - name: Upload release
+      - name: Upload
         timeout-minutes: 5
         run: |
           RELEASE=$(date -u +%Y%m%d%H%M%S)-${GITHUB_SHA::7}
           echo "RELEASE=$RELEASE" >> "$GITHUB_ENV"
-          tar -C out -czf - . | ssh root@"$SERVER_IP" "mkdir -p /opt/hand-in-hand/releases/$RELEASE && tar -xzf - -C /opt/hand-in-hand/releases/$RELEASE"
-          scp deploy/setup.sh root@"$SERVER_IP":/opt/hand-in-hand/setup.sh
+          tar -C dist -czf - . | ssh root@"$SERVER_IP" "mkdir -p /var/www/koreakorean/releases/$RELEASE && tar -xzf - -C /var/www/koreakorean/releases/$RELEASE"
+          scp deploy/setup.sh root@"$SERVER_IP":/var/www/koreakorean/setup.sh
 
-      - name: Install and start
-        run: ssh root@"$SERVER_IP" "bash /opt/hand-in-hand/setup.sh '$DOMAIN' '$RELEASE'"
+      - name: Switch to the new version
+        run: ssh root@"$SERVER_IP" "bash /var/www/koreakorean/setup.sh '$DOMAIN' '$RELEASE'"
 
-      - name: Check the public HTTPS address
+      - name: Check the public address
         run: |
-          # Caddy may need a few seconds to get the certificate on the first deploy.
           for i in $(seq 1 20); do
-            if curl -fsS -o /dev/null "https://$DOMAIN/"; then echo "Live with a valid HTTPS certificate: https://$DOMAIN"; exit 0; fi
+            if curl -fsS "https://$DOMAIN/" | grep -q KoreaKorean; then echo "Live: https://$DOMAIN"; exit 0; fi
             sleep 6
           done
-          echo "::error::https://$DOMAIN is not reachable"; curl -v "https://$DOMAIN/" || true; exit 1
+          echo "::error::https://$DOMAIN is not serving the site"; exit 1

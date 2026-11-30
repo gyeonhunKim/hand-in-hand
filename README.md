@@ -1,31 +1,19 @@
-# Hand in Hand
+# KoreaKorean
 
-A dating app where looks come last: **words first, hands next, faces last.**
+K-dramas, films and K-culture from a Korean living in Europe:
+where to watch legally (by country), reviews, what the subtitles miss, Korea vs. the world,
+and K-pop parties & K-culture events in Europe. English and Korean.
 
-## How it works
-1. **Words** — people meet through their answers to three questions.
-2. **Hands** — after at least 6 messages, both people must agree to show their hands.
-3. **Faces** — both people must agree again to show their faces.
-
-Photos are never public files. Every photo request is checked against the pair's stage,
-and every upload is re-encoded to remove metadata such as GPS location.
+## Add content
+- Review: `src/content/titles/<slug>/en.md` and `ko.md` (copy the Squid Game template; remove `draft: true` to publish)
+- Where to watch: `src/content/availability/<slug>.json`
+- Event: `src/content/events/<id>.json` (always with the official link)
 
 ## Run locally
-Requires the .NET 10 SDK.
-
 ```bash
-cd src/HandInHand
-ASPNETCORE_ENVIRONMENT=Development dotnet run
+npm install
+npm run dev
 ```
 
-In Development, demo members are created (e.g. `luca@demo.handinhand`, password `Demo123!`)
-and they like every new member, so you can try matching and chat on your own.
-
-## Stack
-ASP.NET Core / Blazor (Interactive Server), ASP.NET Core Identity, EF Core + SQLite, SkiaSharp.
-
-## Before a public launch
-- Real email confirmation (`RequireConfirmedAccount = true`) and an email sender
-- Privacy policy and terms (GDPR), account deletion that also removes photos
-- Photo moderation, rate limiting, admin view for reports
-- Production database and photo storage with backups
+Every push to `main` deploys to the server; the site also rebuilds daily.
+The previous Hand in Hand dating app is kept in git history (tag `hand-in-hand-final`).

@@ -1,0 +1,32 @@
+---
+import { ui, href, type Lang } from '../i18n/ui';
+import { slugOf, stars } from '../lib/titles';
+import Cover from './Cover.astro';
+interface Props { lang: Lang; entry: any; services: string[] }
+const { lang, entry, services } = Astro.props;
+const d = entry.data; const t = ui[lang];
+const slug = slugOf(entry.id);
+---
+<a class="card" href={href(lang, `title/${slug}/`)}
+   data-search={`${d.title} ${d.originalTitle} ${d.genres.join(' ')}`.toLowerCase()}
+   data-type={d.type} data-services={services.join(' ')}>
+  <Cover slug={slug} title={d.title} originalTitle={d.originalTitle} year={d.year} type={t[d.type]} />
+  <div class="card-top">
+    <span class="type">{t[d.type]}</span><span class="year">{d.year}</span>
+  </div>
+  <h3>{d.title}</h3>
+  <p class="original">{d.originalTitle}</p>
+  <p class="stars" aria-label={`${d.rating} / 5`}>{stars(d.rating)}</p>
+  <p class="verdict">{d.verdict}</p>
+  {d.draft && <span class="chip">draft</span>}
+  <span class="more">{t.readReview}</span>
+</a>
+<style>
+  .card { display:flex; flex-direction:column; background:var(--panel); border:1px solid var(--line); border-radius:16px; padding:18px; color:var(--text); text-decoration:none; transition: transform .15s, border-color .15s; }
+  .card:hover { transform: translateY(-2px); border-color: var(--accent); }
+  .card-top { margin-top:14px; display:flex; justify-content:space-between; font-size:.78rem; color:var(--muted); text-transform:uppercase; letter-spacing:.06em; }
+  h3 { margin:8px 0 0; font-size:1.15rem; }
+  .original { margin:0; color:var(--muted); font-size:.9rem; }
+  .verdict { flex:1; font-size:.95rem; }
+  .more { color:var(--accent); font-size:.9rem; }
+</style>

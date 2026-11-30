@@ -1,0 +1,80 @@
+---
+import Base from '../layouts/Base.astro';
+import TitleCard from './TitleCard.astro';
+import { ui, SITE_NAME, type Lang } from '../i18n/ui';
+import { countries } from '../data/services';
+import { getTitles, getAvailability, slugOf } from '../lib/titles';
+import { getUpcomingEvents } from '../lib/events';
+import EventList from './EventList.astro';
+import { href } from '../i18n/ui';
+interface Props { lang: Lang }
+const { lang } = Astro.props; const t = ui[lang];
+const titles = await getTitles(lang);
+const events = (await getUpcomingEvents()).slice(0, 3);
+const cards = await Promise.all(titles.map(async (e) => {
+  const a = await getAvailability(slugOf(e.id));
+  // "US:netflix KR:tving ..." lets the page filter by the visitor's country
+  const services = a ? Object.entries(a.regions).flatMap(([c, list]) => list.map((s) => `${c}:${s.service}`)) : [];
+  return { e, services };
+}));
+---
+<Base lang={lang}>
+  <section class="hero">
+    <h1>{SITE_NAME}</h1>
+    <p class="lead">{t.tagline}</p>
+  </section>
+
+  <div class="controls">
+    <input type="search" id="q" placeholder={t.searchPlaceholder} aria-label={t.searchPlaceholder} />
+    <select id="type" aria-label="type">
+      <option value="">{t.allTypes}</option>
+      <option value="drama">{t.drama}</option>
+      <option value="movie">{t.movie}</option>
+      <option value="variety">{t.variety}</option>
+    </select>
+    <select id="country" aria-label={t.myCountry}>
+      {Object.entries(countries).map(([code, c]) => <option value={code}>{c.flag} {c[lang]}</option>)}
+    </select>
+  </div>
+
+  <div class="grid" id="grid">
+    {cards.map(({ e, services }) => <TitleCard lang={lang} entry={e} services={services} />)}
+  </div>
+  <p id="empty" class="muted" hidden>{t.noResults}</p>
+
+  {events.length > 0 && (
+    <section class="upcoming">
+      <h2>{t.upcoming} <a href={href(lang, 'events/')}>→</a></h2>
+      <EventList lang={lang} events={events} />
+    </section>
+  )}
+</Base>
+
+<script>
+  import { initCountry } from '../lib/country';
+  const q = document.getElementById('q') as HTMLInputElement;
+  const type = document.getElementById('type') as HTMLSelectElement;
+  const cards = [...document.querySelectorAll<HTMLElement>('#grid .card')];
+  const empty = document.getElementById('empty')!;
+  initCountry(document.getElementById('country') as HTMLSelectElement);
+  function apply() {
+    const words = q.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
+    let shown = 0;
+    for (const c of cards) {
+      const ok = words.every((w) => c.dataset.search!.includes(w)) && (!type.value || c.dataset.type === type.value);
+      c.hidden = !ok; if (ok) shown++;
+    }
+    empty.hidden = shown > 0;
+  }
+  q.addEventListener('input', apply); type.addEventListener('change', apply);
+</script>
+
+<style>
+  .hero { padding: 40px 0 12px; }
+  .hero h1 { margin-bottom: 4px; }
+  .lead { color: var(--muted); font-size: 1.1rem; max-width: 640px; }
+  .controls { display:flex; flex-wrap:wrap; gap:10px; margin: 20px 0; }
+  .controls input { flex: 1 1 260px; }
+  .upcoming h2 a { text-decoration:none; }
+  .grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap:16px; }
+</style>

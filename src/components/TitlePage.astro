@@ -1,0 +1,101 @@
+---
+import { render } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import Cover from './Cover.astro';
+import { ui, AUTHOR, SITE_NAME, href, type Lang } from '../i18n/ui';
+import { services, countries } from '../data/services';
+import { getAvailability, hasTranslation, slugOf, stars } from '../lib/titles';
+interface Props { lang: Lang; entry: any }
+const { lang, entry } = Astro.props; const t = ui[lang]; const d = entry.data;
+const slug = slugOf(entry.id);
+const { Content } = await render(entry);
+const avail = await getAvailability(slug);
+const translated = await hasTranslation(slug, lang);
+const fmt = (x: Date) => x.toLocaleDateString(lang === 'en' ? 'en-GB' : 'ko-KR', { year: 'numeric', month: 'long', day: 'numeric' });
+
+// Structured data so search engines can show the score as a review snippet.
+const jsonLd = {
+  '@context': 'https://schema.org', '@type': 'Review',
+  name: d.title, reviewBody: d.verdict, datePublished: d.pubDate.toISOString().slice(0, 10), inLanguage: lang,
+  author: { '@type': 'Person', name: AUTHOR },
+  publisher: { '@type': 'Organization', name: SITE_NAME },
+  reviewRating: { '@type': 'Rating', ratingValue: d.rating, bestRating: 5, worstRating: 0 },
+  itemReviewed: { '@type': d.type === 'movie' ? 'Movie' : 'TVSeries', name: d.title, alternateName: d.originalTitle, dateCreated: String(d.year) },
+};
+---
+<Base lang={lang} title={`${d.title} (${d.originalTitle}) — ${lang === 'en' ? 'where to watch & review' : '어디서 보나 & 리뷰'}`}
+      description={d.description} altPath={translated ? `title/${slug}/` : null} jsonLd={jsonLd}>
+  <article>
+    <p class="crumbs"><a href={href(lang)}>{t.reviews}</a> / {t[d.type]}</p>
+    <div class="head">
+    <Cover slug={slug} title={d.title} originalTitle={d.originalTitle} year={d.year} type={t[d.type]} size="hero" />
+    <div>
+    <h1>{d.title} <span class="original">{d.originalTitle}</span></h1>
+    <p class="meta">
+      {d.year}{d.episodes && <> · {d.episodes} {t.episodes}</>}
+      {d.genres.map((g: string) => <span class="chip">{g}</span>)}
+    </p>
+    <div class="score"><span class="stars">{stars(d.rating)}</span> <strong>{d.rating}/5</strong> <span class="muted">— {t.myScore}, {AUTHOR}</span></div>
+    <p class="verdict">“{d.verdict}”</p>
+    </div>
+    </div>
+
+    <section class="watch" id="watch">
+      <div class="watch-head">
+        <h2>{t.whereToWatch}</h2>
+        <select id="country" aria-label={t.myCountry}>
+          {Object.entries(countries).map(([code, c]) => <option value={code}>{c.flag} {c[lang]}</option>)}
+        </select>
+      </div>
+      {Object.keys(countries).map((code) => {
+        const list = avail?.regions[code] ?? [];
+        return (
+          <div class="region" data-country={code}>
+            {list.length === 0
+              ? <p class="muted">{t.notAvailable}</p>
+              : <ul>{list.map((s: any) => (
+                  <li><a href={services[s.service]?.url} rel="noopener" target="_blank" style={`--c:${services[s.service]?.color}`}>
+                    {services[s.service]?.name ?? s.service}</a> <span class="muted">{t.access[s.access as 'subscription']}</span></li>))}
+                </ul>}
+          </div>
+        );
+      })}
+      {avail && <p class="note">{t.checked} {fmt(avail.checkedAt)}. {t.availabilityNote}</p>}
+    </section>
+
+    <div class="review"><Content /></div>
+
+    <p class="byline muted">— {AUTHOR}, {fmt(d.pubDate)}{d.updatedDate && <> · {fmt(d.updatedDate)}</>}</p>
+  </article>
+</Base>
+
+<script>
+  import { initCountry } from '../lib/country';
+  const regions = [...document.querySelectorAll<HTMLElement>('.region')];
+  initCountry(document.getElementById('country') as HTMLSelectElement, (c) => {
+    for (const r of regions) r.hidden = r.dataset.country !== c;
+  });
+</script>
+
+<style>
+  .crumbs { color: var(--muted); font-size:.9rem; margin-top: 28px; }
+  .crumbs a { color: var(--muted); }
+  h1 { margin: 6px 0; }
+  .head { display:grid; grid-template-columns: 220px 1fr; gap: 28px; align-items: start; margin-top: 12px; }
+  @media (max-width: 640px) { .head { grid-template-columns: 1fr; } .head :global(.cover) { max-width: 200px; } }
+  .original { color: var(--muted); font-weight: 500; font-size: .7em; margin-left: 6px; }
+  .meta { color: var(--muted); }
+  .score { font-size: 1.1rem; }
+  .verdict { font-size: 1.25rem; font-style: italic; border-left: 3px solid var(--accent); padding-left: 14px; }
+  .watch { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 4px 20px 16px; margin: 28px 0; }
+  .watch-head { display:flex; justify-content:space-between; align-items:center; gap: 12px; flex-wrap: wrap; }
+  .watch h2 { margin: 16px 0; }
+  .watch ul { list-style: none; padding: 0; display:flex; flex-wrap:wrap; gap: 10px; }
+  .watch li a { display:inline-block; padding: 8px 14px; border-radius: 10px; background: var(--c); color: #fff; text-decoration: none; font-weight: 700; }
+  .note { font-size: .8rem; color: var(--muted); }
+  .review { font-size: 1.05rem; max-width: 720px; }
+  .review :global(h2) { border-bottom: 1px solid var(--line); padding-bottom: 6px; }
+  .review :global(blockquote) { margin: 1em 0; padding: 10px 16px; background: var(--panel); border-left: 3px solid var(--gold); border-radius: 8px; }
+  .review :global(table) { border-collapse: collapse; width: 100%; }
+  .review :global(th), .review :global(td) { border: 1px solid var(--line); padding: 8px 10px; text-align: left; }
+</style>

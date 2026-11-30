@@ -1,0 +1,66 @@
+import { defineCollection, z } from 'astro:content';
+import { glob } from 'astro/loaders';
+
+/**
+ * One review per title per language:
+ *   src/content/titles/<slug>/en.md   (English, the main language)
+ *   src/content/titles/<slug>/ko.md   (Korean)
+ */
+const titles = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/titles' }),
+  schema: z.object({
+    title: z.string(),                 // title in this language
+    originalTitle: z.string(),         // Korean title
+    year: z.number(),
+    type: z.enum(['drama', 'movie', 'variety']),
+    episodes: z.number().optional(),
+    genres: z.array(z.string()).default([]),
+    rating: z.number().min(0).max(5),  // my score out of 5 (halves allowed)
+    verdict: z.string(),               // one-line verdict shown on cards
+    description: z.string(),           // for search engines
+    pubDate: z.coerce.date(),
+    updatedDate: z.coerce.date().optional(),
+    draft: z.boolean().default(false),
+  }),
+});
+
+/**
+ * Where a title can be watched legally, per country. Checked by hand.
+ *   src/content/availability/<slug>.json
+ */
+const availability = defineCollection({
+  loader: glob({ pattern: '*.json', base: './src/content/availability' }),
+  schema: z.object({
+    checkedAt: z.coerce.date(),
+    regions: z.record(
+      z.string().length(2), // ISO country code, e.g. "US"
+      z.array(z.object({
+        service: z.string(), // key in src/data/services.ts
+        access: z.enum(['subscription', 'free', 'rent', 'buy']).default('subscription'),
+      })),
+    ),
+  }),
+});
+
+/**
+ * Real K-culture events in Europe (K-pop parties, concerts, film festivals...).
+ *   src/content/events/<id>.json   — always with the official link.
+ */
+const events = defineCollection({
+  loader: glob({ pattern: '*.json', base: './src/content/events' }),
+  schema: z.object({
+    name: z.string(),
+    kind: z.enum(['party', 'concert', 'film', 'festival', 'culture']),
+    city: z.string(),
+    country: z.string().length(2),
+    venue: z.string().optional(),
+    start: z.coerce.date(),
+    end: z.coerce.date().optional(),
+    url: z.string().url(),          // official page or ticket link
+    organizer: z.string().optional(),
+    note: z.object({ en: z.string(), ko: z.string() }).optional(),
+    draft: z.boolean().default(false),
+  }),
+});
+
+export const collections = { titles, availability, events };

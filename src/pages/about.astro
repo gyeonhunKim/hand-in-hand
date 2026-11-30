@@ -1,0 +1,45 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITE_NAME, AUTHOR } from '../i18n/ui';
+const lang = 'en';
+---
+<Base lang={lang} title={lang === 'en' ? 'About' : '소개'} altPath="about/">
+  {lang === 'en' ? (
+    <article class="about">
+      <h1>About {SITE_NAME}</h1>
+      <p>Hi, I'm {AUTHOR}, a Korean software developer living in Hungary. Watching K-dramas abroad, I kept running into the same problems my European friends had: <em>where can I actually watch this here?</em> and <em>what did that line really mean?</em></p>
+      <h2>What you'll find here</h2>
+      <ul>
+        <li><strong>Where to watch, legally</strong>: official services, country by country.</li>
+        <li><strong>Reviews by a native Korean</strong>: honest scores and opinions.</li>
+        <li><strong>What the subtitles miss</strong>: wordplay, honorifics, slang and cultural context.</li>
+        <li><strong>Korea vs. the world</strong>: how Korean audiences reacted compared to international fans.</li>
+      </ul>
+      <h2>Our rules</h2>
+      <ul>
+        <li>We never host or link to unofficial streams.</li>
+        <li>Streaming catalogues change often; each title shows the date we last checked.</li>
+        <li>If we ever use affiliate links, we will say so clearly.</li>
+      </ul>
+    </article>
+  ) : (
+    <article class="about">
+      <h1>{SITE_NAME} 소개</h1>
+      <p>안녕하세요, 헝가리에 사는 한국인 개발자 {AUTHOR}입니다. 유럽에서 K-드라마를 보다 보니, 현지 친구들과 똑같은 고민을 하게 되더라고요. <em>"여기서는 어디서 볼 수 있지?"</em>, <em>"저 대사는 원래 무슨 뜻이지?"</em></p>
+      <h2>이 사이트에서 볼 수 있는 것</h2>
+      <ul>
+        <li><strong>합법 시청처</strong>: 나라별 공식 서비스 안내</li>
+        <li><strong>한국인의 리뷰</strong>: 솔직한 점수와 감상</li>
+        <li><strong>자막이 놓친 것</strong>: 말장난, 존댓말, 신조어, 문화적 배경</li>
+        <li><strong>한국 반응 vs 해외 반응</strong></li>
+      </ul>
+      <h2>운영 원칙</h2>
+      <ul>
+        <li>불법 스트리밍은 올리거나 링크하지 않습니다.</li>
+        <li>서비스 목록은 자주 바뀌니, 작품마다 마지막 확인 날짜를 표시합니다.</li>
+        <li>제휴 링크를 쓰게 되면 분명하게 알립니다.</li>
+      </ul>
+    </article>
+  )}
+</Base>
+<style>.about { max-width: 720px; font-size: 1.05rem; }</style>

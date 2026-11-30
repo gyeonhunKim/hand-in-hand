@@ -1,0 +1,41 @@
+---
+import Base from '../layouts/Base.astro';
+import EventList from './EventList.astro';
+import { ui, CONTACT_EMAIL, type Lang } from '../i18n/ui';
+import { getUpcomingEvents } from '../lib/events';
+interface Props { lang: Lang }
+const { lang } = Astro.props; const t = ui[lang];
+const events = await getUpcomingEvents();
+const cities = [...new Set(events.map((e) => e.data.city))].sort();
+const mail = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent('Event submission')}&body=${encodeURIComponent('Event name:\nCity:\nDate and time:\nVenue:\nOfficial link:\n')}`;
+---
+<Base lang={lang} title={t.eventsTitle} description={t.eventsLead} altPath="events/">
+  <section class="hero">
+    <h1>{t.eventsTitle}</h1>
+    <p class="lead">{t.eventsLead}</p>
+    <div class="row">
+      {cities.length > 1 && (
+        <select id="city" aria-label={t.allCities}>
+          <option value="">{t.allCities}</option>
+          {cities.map((c) => <option value={c}>{c}</option>)}
+        </select>
+      )}
+      <a class="submit" href={mail}>{t.submitEvent}</a>
+    </div>
+  </section>
+  {events.length ? <EventList lang={lang} events={events} /> : <p class="muted">{t.noEvents}</p>}
+  <p class="muted small">{t.eventsNote}</p>
+</Base>
+<script>
+  const city = document.getElementById('city') as HTMLSelectElement | null;
+  city?.addEventListener('change', () => {
+    document.querySelectorAll<HTMLElement>('.events li').forEach((li) => { li.hidden = !!city.value && li.dataset.city !== city.value; });
+  });
+</script>
+<style>
+  .hero { padding: 36px 0 8px; }
+  .lead { color: var(--muted); font-size: 1.1rem; max-width: 680px; }
+  .row { display:flex; gap:10px; flex-wrap:wrap; align-items:center; margin:16px 0; }
+  .submit { border:1px solid var(--accent); padding:9px 16px; border-radius:999px; text-decoration:none; }
+  .small { font-size:.85rem; }
+</style>

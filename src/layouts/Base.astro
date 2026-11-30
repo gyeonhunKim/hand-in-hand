@@ -1,0 +1,68 @@
+---
+import { SITE_NAME, ui, href, type Lang } from '../i18n/ui';
+interface Props { lang: Lang; title?: string; description?: string; altPath?: string | null; jsonLd?: object }
+const { lang, title, description = ui[lang].tagline, altPath = '', jsonLd } = Astro.props;
+const t = ui[lang];
+const fullTitle = title ? `${title} | ${SITE_NAME}` : `${SITE_NAME} — ${lang === 'en' ? 'K-dramas, where to watch & K-pop parties in Europe' : '유럽 사는 한국인의 K-콘텐츠 & K-파티'}`;
+const other: Lang = lang === 'en' ? 'ko' : 'en';
+const canonical = new URL(Astro.url.pathname, Astro.site);
+const altUrl = altPath === null ? null : new URL(href(other, altPath ?? ''), Astro.site);
+---
+<!doctype html>
+<html lang={lang}>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{fullTitle}</title>
+  <meta name="description" content={description} />
+  <link rel="canonical" href={canonical} />
+  <link rel="alternate" hreflang={lang} href={canonical} />
+  {altUrl && <link rel="alternate" hreflang={other} href={altUrl} />}
+  <meta property="og:title" content={fullTitle} />
+  <meta property="og:description" content={description} />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content={canonical} />
+  <link rel="icon" href={`${import.meta.env.BASE_URL}favicon.svg`} type="image/svg+xml" />
+  {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href={href(lang)}>{SITE_NAME}</a>
+      <nav>
+        <a href={href(lang)}>{t.reviews}</a>
+        <a href={href(lang, 'events/')}>{t.events}</a>
+        <a href={href(lang, 'about/')}>{t.about}</a>
+        {altUrl && <a class="lang" href={altUrl.pathname} hreflang={other}>{t.switchLang}</a>}
+      </nav>
+    </div>
+  </header>
+  <main class="wrap"><slot /></main>
+  <footer class="wrap site-footer"><p>{t.footer}</p><p>© {new Date().getFullYear()} {SITE_NAME}</p></footer>
+</body>
+</html>
+<style is:global>
+  :root { --bg:#0f1115; --panel:#171a21; --text:#eceae6; --muted:#9a9ca3; --line:#262a33; --accent:#ff6b5a; --gold:#ffc857; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font-family: Inter, -apple-system, "Segoe UI", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; line-height:1.65; }
+  a { color: var(--accent); }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 0 20px; }
+  .site-header { border-bottom:1px solid var(--line); position:sticky; top:0; background:rgba(15,17,21,.92); backdrop-filter: blur(8px); z-index:10; }
+  .site-header .wrap { display:flex; justify-content:space-between; align-items:center; padding-top:14px; padding-bottom:14px; }
+  .logo { white-space:nowrap; font-weight:800; font-size:1.15rem; color:var(--text); text-decoration:none; letter-spacing:-.02em; }
+    nav a { margin-left:18px; color:var(--muted); text-decoration:none; font-size:.95rem; }
+  nav a:hover { color: var(--text); }
+  nav .lang { border:1px solid var(--line); padding:4px 10px; border-radius:999px; }
+  .site-footer { color:var(--muted); font-size:.85rem; border-top:1px solid var(--line); margin-top:64px; padding-top:20px; padding-bottom:40px; }
+  h1 { font-size: clamp(1.6rem, 4vw, 2.4rem); line-height:1.25; letter-spacing:-.02em; }
+  h2 { font-size:1.35rem; margin-top:2.2em; }
+  .muted { color: var(--muted); }
+  .chip { display:inline-block; font-size:.78rem; padding:2px 10px; border-radius:999px; border:1px solid var(--line); color:var(--muted); margin:0 6px 6px 0; }
+  .stars { color: var(--gold); letter-spacing:2px; }
+  select, input[type=search] { background:var(--panel); color:var(--text); border:1px solid var(--line); border-radius:10px; padding:10px 12px; font:inherit; }
+  @media (max-width: 560px) {
+    .site-header .wrap { flex-wrap: wrap; gap: 6px; }
+    nav { width: 100%; display: flex; gap: 14px; overflow-x: auto; }
+    nav a { margin-left: 0; font-size: .9rem; white-space: nowrap; }
+  }
+</style>

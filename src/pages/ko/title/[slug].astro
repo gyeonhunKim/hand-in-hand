@@ -1,0 +1,9 @@
+---
+import TitlePage from '../../../components/TitlePage.astro';
+import { getTitles, slugOf } from '../../../lib/titles';
+export async function getStaticPaths() {
+  return (await getTitles('ko')).map((entry) => ({ params: { slug: slugOf(entry.id) }, props: { entry } }));
+}
+const { entry } = Astro.props;
+---
+<TitlePage lang="ko" entry={entry} />

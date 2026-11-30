@@ -1,0 +1,32 @@
+---
+import { ui, type Lang } from '../i18n/ui';
+import { countries } from '../data/services';
+interface Props { lang: Lang; events: any[] }
+const { lang, events } = Astro.props; const t = ui[lang];
+const day = (d: Date) => d.toLocaleDateString(lang === 'en' ? 'en-GB' : 'ko-KR', { weekday: 'short', day: 'numeric', month: 'short', timeZone: 'Europe/Budapest' });
+const time = (d: Date) => d.toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Budapest' });
+---
+<ul class="events">
+  {events.map(({ data: e }) => (
+    <li data-city={e.city}>
+      <div class="date"><strong>{day(e.start)}</strong><span>{time(e.start)}</span></div>
+      <div class="info">
+        <span class={`kind ${e.kind}`}>{t.kinds[e.kind as 'party']}</span>
+        <h3>{e.name}</h3>
+        <p class="muted">{countries[e.country]?.flag ?? '📍'} {e.city}{e.venue && <> · {e.venue}</>}{e.organizer && <> · {e.organizer}</>}</p>
+        {e.note && <p>{e.note[lang]}</p>}
+        <a href={e.url} target="_blank" rel="noopener">{t.officialLink}</a>
+      </div>
+    </li>
+  ))}
+</ul>
+<style>
+  .events { list-style:none; padding:0; display:grid; gap:12px; }
+  .events li { display:grid; grid-template-columns: 96px 1fr; gap:16px; background:var(--panel); border:1px solid var(--line); border-radius:16px; padding:16px; }
+  .date { display:flex; flex-direction:column; align-items:center; justify-content:center; background:#ff6b5a1a; border-radius:12px; color:var(--accent); text-align:center; }
+  .date span { font-size:.85rem; color:var(--muted); }
+  .info h3 { margin:6px 0 2px; }
+  .info p { margin:4px 0; }
+  .kind { font-size:.72rem; text-transform:uppercase; letter-spacing:.08em; padding:2px 8px; border-radius:999px; background:#ffffff12; color:var(--gold); }
+  .kind.party { color:#ff7ad9; } .kind.concert { color:#7ad0ff; } .kind.film { color:var(--gold); }
+</style>
