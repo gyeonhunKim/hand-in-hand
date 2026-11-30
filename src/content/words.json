@@ -474,5 +474,420 @@
       "songs-that-teach-korean"
     ],
     "level": "beginner"
+  },
+  {
+    "id": "sseom",
+    "korean": "썸",
+    "romanization": "sseom",
+    "meaning": {
+      "en": "\"something\": the stage before dating",
+      "ko": "사귀기 전 미묘한 관계"
+    },
+    "explanation": {
+      "en": "From the English \"something\": when two people clearly like each other but aren't officially together yet. \"We're in a sseom\" = there's something going on.",
+      "ko": "영어 something에서 온 말. 서로 좋아하는 게 보이지만 아직 사귀는 건 아닌 단계."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-korean-dating-slang"
+    ],
+    "example": {
+      "ko": "우리 그냥 썸 타는 중이야.",
+      "romanization": "uri geunyang sseom taneun jungiya.",
+      "en": "We're just in the 'something' stage."
+    }
+  },
+  {
+    "id": "mildang",
+    "korean": "밀당",
+    "romanization": "mildang",
+    "meaning": {
+      "en": "push and pull (playing hard to get)",
+      "ko": "밀고 당기기"
+    },
+    "explanation": {
+      "en": "Short for 밀고 당기기, \"pushing and pulling\": acting interested, then distant, then interested again to keep someone hooked.",
+      "ko": "'밀고 당기기'의 줄임말. 관심 있는 척했다가 멀어졌다가 하면서 상대를 애태우는 것."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-korean-dating-slang"
+    ],
+    "example": {
+      "ko": "밀당 그만하고 그냥 고백해!",
+      "romanization": "mildang geumanhago geunyang gobaekae!",
+      "en": "Stop playing games and just confess!"
+    }
+  },
+  {
+    "id": "mossol",
+    "korean": "모쏠",
+    "romanization": "mossol",
+    "meaning": {
+      "en": "someone who has never dated",
+      "ko": "한 번도 연애 안 해 본 사람"
+    },
+    "explanation": {
+      "en": "Short for 모태솔로, \"single since birth\". Koreans use it jokingly about themselves all the time.",
+      "ko": "'모태솔로'의 줄임말. 태어나서 한 번도 연애를 안 해 본 사람. 스스로 장난스럽게 많이 써요."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-korean-dating-slang"
+    ],
+    "example": {
+      "ko": "나 모쏠이야, 연애 조언은 못 해.",
+      "romanization": "na mossoriya, yeonae joeoneun mot hae.",
+      "en": "I've never dated, so no dating advice from me."
+    }
+  },
+  {
+    "id": "ikssip",
+    "korean": "읽씹",
+    "romanization": "ikssip (ilgssip)",
+    "meaning": {
+      "en": "\"read and ignored\" (left on read)",
+      "ko": "읽고 답장 안 함"
+    },
+    "explanation": {
+      "en": "읽다 (read) + 씹다 (to chew, slang for ignoring): you read the message and didn't reply. The KakaoTalk \"1\" disappeared, but no answer came. Painful.",
+      "ko": "'읽고 씹다'의 줄임말. 카톡 숫자 1은 사라졌는데 답장이 없는 상태."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-korean-dating-slang"
+    ],
+    "example": {
+      "ko": "또 읽씹 당했어.",
+      "romanization": "tto ikssip danghaesseo.",
+      "en": "I got left on read again."
+    }
+  },
+  {
+    "id": "simkung",
+    "korean": "심쿵",
+    "romanization": "simkung",
+    "meaning": {
+      "en": "heart-thump (when something is so cute or romantic)",
+      "ko": "심장이 쿵"
+    },
+    "explanation": {
+      "en": "심장 (heart) + 쿵 (thump): that sudden heart-drop when someone does something unbearably cute or romantic.",
+      "ko": "'심장이 쿵'의 줄임말. 너무 귀엽거나 설레서 심장이 쿵 내려앉는 느낌."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-korean-dating-slang"
+    ],
+    "example": {
+      "ko": "방금 그 미소에 심쿵했어.",
+      "romanization": "banggeum geu misoe simkunghaesseo.",
+      "en": "That smile just made my heart thump."
+    }
+  },
+  {
+    "id": "heol",
+    "korean": "헐",
+    "romanization": "heol",
+    "meaning": {
+      "en": "OMG / what?! / no way",
+      "ko": "헐 (놀람)"
+    },
+    "explanation": {
+      "en": "The all-purpose shock sound. Good news, bad news, unbelievable gossip: 헐. Say it with a long breath for extra drama: 허얼.",
+      "ko": "놀랐을 때 나오는 만능 감탄사. 좋은 일, 나쁜 일, 믿기지 않는 소식 모두 '헐'."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-kdrama-words"
+    ],
+    "example": {
+      "ko": "헐, 진짜?",
+      "romanization": "heol, jinjja?",
+      "en": "OMG, really?"
+    }
+  },
+  {
+    "id": "aigo",
+    "korean": "아이고",
+    "romanization": "aigo",
+    "meaning": {
+      "en": "oh dear / oof / goodness",
+      "ko": "아이고"
+    },
+    "explanation": {
+      "en": "A sigh of tiredness, sympathy, surprise or exasperation. Grandmas say it when sitting down; dramas use it when everything goes wrong.",
+      "ko": "힘들 때, 안타까울 때, 놀랐을 때 나오는 말. 할머니가 앉을 때도, 드라마에서 일이 꼬일 때도 '아이고'."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-kdrama-words"
+    ],
+    "example": {
+      "ko": "아이고, 허리야.",
+      "romanization": "aigo, heoriya.",
+      "en": "Oof, my back."
+    }
+  },
+  {
+    "id": "eotteokae",
+    "korean": "어떡해",
+    "romanization": "eotteokae",
+    "meaning": {
+      "en": "what do I do?! / oh no",
+      "ko": "어떻게 해"
+    },
+    "explanation": {
+      "en": "Short for 어떻게 해 (\"how do I do it?\"), but it really means \"oh no, what now?!\". The most-screamed line in K-drama history.",
+      "ko": "'어떻게 해'가 줄어든 말. 당황했을 때 \"이제 어떡해!\". 드라마에서 가장 많이 외치는 대사 중 하나."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-kdrama-words"
+    ],
+    "example": {
+      "ko": "어떡해, 지갑을 두고 왔어!",
+      "romanization": "eotteokae, jigabeul dugo wasseo!",
+      "en": "Oh no, I left my wallet!"
+    }
+  },
+  {
+    "id": "jamkkanman",
+    "korean": "잠깐만",
+    "romanization": "jamkkanman",
+    "meaning": {
+      "en": "wait a moment!",
+      "ko": "잠깐만"
+    },
+    "explanation": {
+      "en": "\"Just a moment!\" The line right before someone grabs a wrist in a K-drama.",
+      "ko": "\"잠깐만!\" 드라마에서 손목 잡기 직전에 꼭 나오는 말."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-kdrama-words"
+    ],
+    "example": {
+      "ko": "잠깐만, 가지 마.",
+      "romanization": "jamkkanman, gaji ma.",
+      "en": "Wait, don't go."
+    }
+  },
+  {
+    "id": "gwaenchana",
+    "korean": "괜찮아",
+    "romanization": "gwaenchana",
+    "meaning": {
+      "en": "it's okay / are you okay?",
+      "ko": "괜찮아"
+    },
+    "explanation": {
+      "en": "Statement or question depending on tone: \"It's fine\" or \"Are you okay?\". In dramas, the person saying \"괜찮아\" is usually not okay at all.",
+      "ko": "말투에 따라 \"괜찮아\"도 되고 \"괜찮아?\"도 돼요. 드라마에서 \"괜찮아\"라고 하는 사람은 대부분 안 괜찮아요."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-kdrama-words"
+    ],
+    "example": {
+      "ko": "괜찮아? 많이 아파?",
+      "romanization": "gwaenchana? mani apa?",
+      "en": "Are you okay? Does it hurt a lot?"
+    }
+  },
+  {
+    "id": "ipdeok",
+    "korean": "입덕",
+    "romanization": "ipdeok",
+    "meaning": {
+      "en": "falling into a fandom",
+      "ko": "팬이 되기 시작함"
+    },
+    "explanation": {
+      "en": "입 (enter) + 덕 (from 오덕, fan): the moment you become a fan. Fans love sharing their \"입덕 영상\", the video that made them fall.",
+      "ko": "'들어갈 입' + '덕후'. 팬이 되는 순간. 나를 팬으로 만든 영상은 '입덕 영상'."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-kpop-fan-words"
+    ],
+    "example": {
+      "ko": "이 무대 보고 입덕했어.",
+      "romanization": "i mudae bogo ipdeokaesseo.",
+      "en": "This stage made me a fan."
+    }
+  },
+  {
+    "id": "deokjil",
+    "korean": "덕질",
+    "romanization": "deokjil",
+    "meaning": {
+      "en": "being a fan (fan activities)",
+      "ko": "팬 활동"
+    },
+    "explanation": {
+      "en": "Everything you do as a fan: streaming, buying albums, watching every fancam at 3am. Your hobby, but make it intense.",
+      "ko": "팬으로서 하는 모든 활동. 스트리밍, 앨범 사기, 새벽 3시에 직캠 보기까지."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-kpop-fan-words"
+    ],
+    "example": {
+      "ko": "요즘 덕질하느라 바빠.",
+      "romanization": "yojeum deokjilhaneura bappa.",
+      "en": "I'm busy being a fan these days."
+    }
+  },
+  {
+    "id": "jikkaem",
+    "korean": "직캠",
+    "romanization": "jikkaem",
+    "meaning": {
+      "en": "fancam (camera on one member)",
+      "ko": "한 멤버만 찍은 영상"
+    },
+    "explanation": {
+      "en": "직접 (directly) + 캠 (cam): a video focused on one member during a performance. Music shows post official ones; fans film their own at concerts.",
+      "ko": "'직접 찍은 캠'. 무대에서 한 멤버만 따라가며 찍은 영상."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-kpop-fan-words"
+    ],
+    "example": {
+      "ko": "최애 직캠 백 번 봤어.",
+      "romanization": "choeae jikkaem baek beon bwasseo.",
+      "en": "I've watched my bias's fancam a hundred times."
+    }
+  },
+  {
+    "id": "ttechang",
+    "korean": "떼창",
+    "romanization": "ttechang",
+    "meaning": {
+      "en": "the whole crowd singing along",
+      "ko": "관객 모두 함께 노래하기"
+    },
+    "explanation": {
+      "en": "떼 (crowd) + 창 (singing): when the entire audience sings the song back to the artist. Korean concerts are famous for it.",
+      "ko": "관객이 다 같이 따라 부르는 것. 한국 콘서트의 자랑."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-kpop-fan-words"
+    ],
+    "example": {
+      "ko": "떼창 소리에 소름 돋았어.",
+      "romanization": "ttechang sorie soreum dodasseo.",
+      "en": "The crowd singing gave me goosebumps."
+    }
+  },
+  {
+    "id": "bonjin",
+    "korean": "본진",
+    "romanization": "bonjin",
+    "meaning": {
+      "en": "your main fandom (home base)",
+      "ko": "가장 메인으로 좋아하는 그룹"
+    },
+    "explanation": {
+      "en": "Borrowed from StarCraft, where it means your main base. Your 본진 is your number-one group; other groups you like are side fandoms.",
+      "ko": "스타크래프트 용어 '본진'에서 왔어요. 가장 메인으로 좋아하는 그룹."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-kpop-fan-words"
+    ],
+    "example": {
+      "ko": "본진은 따로 있어.",
+      "romanization": "bonjineun ttaro isseo.",
+      "en": "I have a different main group."
+    }
+  },
+  {
+    "id": "eungeung",
+    "korean": "ㅇㅇ",
+    "romanization": "eung eung (응응)",
+    "meaning": {
+      "en": "yeah / ok",
+      "ko": "응응"
+    },
+    "explanation": {
+      "en": "The first consonants of 응응, \"yeah yeah\". The laziest, most common reply in Korean texting.",
+      "ko": "'응응'의 초성. 가장 흔한 대답."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-korean-texting-abbreviations"
+    ]
+  },
+  {
+    "id": "okei",
+    "korean": "ㅇㅋ",
+    "romanization": "okei (오케이)",
+    "meaning": {
+      "en": "OK",
+      "ko": "오케이"
+    },
+    "explanation": {
+      "en": "The first consonants of 오케이, \"okay\". Often written ㅇㅋㅇㅋ.",
+      "ko": "'오케이'의 초성. ㅇㅋㅇㅋ로도 써요."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-korean-texting-abbreviations"
+    ]
+  },
+  {
+    "id": "rieol",
+    "korean": "ㄹㅇ",
+    "romanization": "rieol (리얼)",
+    "meaning": {
+      "en": "for real / literally",
+      "ko": "리얼, 진짜"
+    },
+    "explanation": {
+      "en": "The first consonants of 리얼, \"real\". Used to agree hard: \"ㄹㅇ\" = \"so true\".",
+      "ko": "'리얼'의 초성. \"ㄹㅇ\" = \"인정, 진짜 그래\"."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-korean-texting-abbreviations"
+    ]
+  },
+  {
+    "id": "gamsa",
+    "korean": "ㄱㅅ",
+    "romanization": "gamsa (감사)",
+    "meaning": {
+      "en": "thanks",
+      "ko": "감사"
+    },
+    "explanation": {
+      "en": "The first consonants of 감사, \"thanks\". Casual; with someone older, type the full 감사합니다.",
+      "ko": "'감사'의 초성. 가볍게 쓰는 말이라 어른에게는 '감사합니다'라고 다 쓰세요."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-korean-texting-abbreviations"
+    ]
+  },
+  {
+    "id": "yuyu",
+    "korean": "ㅠㅠ",
+    "romanization": "(crying eyes)",
+    "meaning": {
+      "en": "crying, sad (or happy tears)",
+      "ko": "눈물"
+    },
+    "explanation": {
+      "en": "Not a word but a face: two eyes with tears streaming down. More ㅠ = more tears. Also written ㅜㅜ.",
+      "ko": "단어가 아니라 우는 얼굴. ㅠ가 많을수록 더 울어요. ㅜㅜ도 같은 뜻."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-korean-texting-abbreviations"
+    ]
   }
 ]
