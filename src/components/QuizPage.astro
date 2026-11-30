@@ -1,0 +1,140 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import SpeakScript from './SpeakScript.astro';
+import { ui, href, type Lang } from '../i18n/ui';
+interface Props { lang: Lang }
+const { lang } = Astro.props; const t = ui[lang];
+// The question is picked in the browser from the date, so it changes daily without a rebuild.
+const words = (await getCollection('words')).map((w) => ({ id: w.id, ko: w.data.korean, rom: w.data.romanization.split(' (')[0], mean: w.data.meaning[lang] }));
+---
+<Base lang={lang} title={t.quiz.title} description={t.quiz.lead} altPath="quiz/">
+  <section class="quiz" data-quiz data-lang={lang} data-learn={href(lang, 'learn/')} data-t={JSON.stringify(t.quiz)}>
+    <div class="qhead">
+      <div><h1>{t.quiz.title}</h1><p class="muted">{t.quiz.lead}</p></div>
+      <img src="/stickers/beauty/cat.webp" alt="" width="110" />
+    </div>
+    <div class="stats">
+      <div class="stat"><b data-streak>0</b><span>🔥 {t.quiz.streak}</span></div>
+      <div class="stat"><b data-best>0</b><span>🏆 {t.quiz.best}</span></div>
+      <div class="stat"><b data-solved>0</b><span>✅ {t.quiz.solved}</span></div>
+    </div>
+    <div class="card">
+      <p class="day" data-day></p>
+      <p class="ask" data-ask></p>
+      <p class="big" data-question></p>
+      <div class="options" data-options></div>
+      <div class="result" data-result hidden>
+        <p class="verdict" data-verdict></p>
+        <p data-explain></p>
+        <a data-learnlink>{t.quiz.learnMore}</a>
+        <div class="actions">
+          <button type="button" class="btn" data-share>📤 {t.quiz.share}</button>
+          <button type="button" class="btn ghost" data-practice>🔁 {t.quiz.practice}</button>
+        </div>
+        <p class="muted" data-next></p>
+      </div>
+    </div>
+    <script type="application/json" data-words set:html={JSON.stringify(words)} />
+  </section>
+  <SpeakScript />
+</Base>
+
+<script>
+  const root = document.querySelector<HTMLElement>('[data-quiz]')!;
+  const T = JSON.parse(root.dataset.t!);
+  const words: { id: string; ko: string; rom: string; mean: string }[] = JSON.parse(root.querySelector('[data-words]')!.textContent!);
+  const $ = (s: string) => root.querySelector<HTMLElement>(s)!;
+  const KEY = 'kchingu-quiz';
+  const DAY = 86_400_000, START = Date.UTC(2026, 10, 30);   // Day 1 = 30 Nov 2026
+  const dayNum = Math.floor(Date.now() / DAY);
+  const todayStr = new Date().toISOString().slice(0, 10);
+  const yesterdayStr = new Date(Date.now() - DAY).toISOString().slice(0, 10);
+  const state = JSON.parse(localStorage.getItem(KEY) || '{"last":"","streak":0,"best":0,"solved":0,"today":null}');
+
+  // Same question for everyone on the same (UTC) day.
+  const rng = (seed: number) => () => { seed |= 0; seed = (seed + 0x6D2B79F5) | 0; let x = Math.imul(seed ^ (seed >>> 15), 1 | seed); x = (x + Math.imul(x ^ (x >>> 7), 61 | x)) ^ x; return ((x ^ (x >>> 14)) >>> 0) / 4294967296; };
+  function makeQuestion(seed: number) {
+    const r = rng(seed); const word = words[Math.floor(r() * words.length)];
+    const others = words.filter((w) => w.id !== word.id && w.mean !== word.mean);
+    const picks = new Set<number>(); while (picks.size < 2) picks.add(Math.floor(r() * others.length));
+    const options = [word, ...[...picks].map((i) => others[i])].sort(() => r() - 0.5);
+    return { word, options, reverse: seed % 2 === 1 };   // alternate: meaning ↔ Korean
+  }
+
+  const render = () => {
+    $('[data-streak]').textContent = String(state.last === todayStr || state.last === yesterdayStr ? state.streak : 0);
+    $('[data-best]').textContent = String(state.best); $('[data-solved]').textContent = String(state.solved);
+  };
+
+  function show(q: ReturnType<typeof makeQuestion>, daily: boolean) {
+    $('[data-day]').textContent = daily ? `${T.day} ${Math.floor((Date.now() - START) / DAY) + 1}` : `🔁 ${T.practice}`;
+    $('[data-ask]').textContent = q.reverse ? T.howToSay : T.meaning;
+    const qEl = $('[data-question]'); qEl.textContent = q.reverse ? `“${q.word.mean}”` : q.word.ko; qEl.lang = q.reverse ? '' : 'ko';
+    const box = $('[data-options]'); box.replaceChildren(); $('[data-result]').hidden = true;
+    q.options.forEach((o) => {
+      const b = document.createElement('button'); b.type = 'button'; b.className = 'opt';
+      b.textContent = q.reverse ? `${o.ko}  (${o.rom})` : o.mean;
+      b.onclick = () => answer(q, o.id === q.word.id, b, daily);
+      box.append(b);
+    });
+    if (daily && state.today?.date === todayStr) answer(q, state.today.ok, null, true, true);
+  }
+
+  function answer(q: ReturnType<typeof makeQuestion>, ok: boolean, clicked: HTMLButtonElement | null, daily: boolean, replay = false) {
+    root.querySelectorAll<HTMLButtonElement>('.opt').forEach((b, i) => {
+      b.disabled = true;
+      if (q.options[i].id === q.word.id) b.classList.add('right');
+      else if (b === clicked) b.classList.add('wrong');
+    });
+    if (daily && !replay) {
+      state.streak = state.last === yesterdayStr ? state.streak + 1 : state.last === todayStr ? state.streak : 1;
+      state.best = Math.max(state.best, state.streak); if (ok) state.solved++;
+      state.last = todayStr; state.today = { date: todayStr, ok };
+      localStorage.setItem(KEY, JSON.stringify(state)); render();
+    } else if (!daily && ok) { state.solved++; localStorage.setItem(KEY, JSON.stringify(state)); render(); }
+    $('[data-verdict]').textContent = (replay ? T.done + ' ' : '') + (ok ? T.correct : T.wrong);
+    $('[data-explain]').textContent = `${q.word.ko} (${q.word.rom}) = ${q.word.mean}`;
+    const link = $('[data-learnlink]') as HTMLAnchorElement; link.href = `${root.dataset.learn}${q.word.id}/`;
+    $('[data-result]').hidden = false;
+    $('[data-share]').hidden = !daily;
+    $('[data-share]').onclick = async () => {
+      const text = `KChingu Korean quiz 🇰🇷 ${$('[data-day]').textContent} ${state.today?.ok ? '✅' : '❌'}\n🔥 ${state.streak} ${T.streak}\nkchingu.net/quiz/`;
+      if (navigator.share) { try { await navigator.share({ text }); return; } catch {} }
+      await navigator.clipboard?.writeText(text); $('[data-next]').textContent = T.copied;
+    };
+    const ms = (Math.floor(Date.now() / DAY) + 1) * DAY - Date.now();
+    if (daily) $('[data-next]').textContent = `⏰ ${T.next} ${Math.floor(ms / 3_600_000)}h ${Math.floor(ms / 60_000) % 60}m`;
+  }
+
+  let practiceSeed = Math.floor(Math.random() * 1e9);
+  $('[data-practice]').onclick = () => show(makeQuestion(practiceSeed++), false);
+  render(); show(makeQuestion(dayNum), true);
+</script>
+
+<style>
+  .qhead { display:flex; justify-content:space-between; align-items:center; gap:16px; margin-top:20px; }
+  .qhead h1 { margin:0 0 4px; }
+  .qhead img { width:110px; height:auto; transform: rotate(6deg); }
+  .stats { display:grid; grid-template-columns: repeat(3, 1fr); gap:10px; margin:16px 0; }
+  .stat { background:#fff; border:1.5px solid var(--line); border-radius:18px; padding:10px; text-align:center; box-shadow: var(--shadow); }
+  .stat b { display:block; font-size:1.8rem; font-weight:900; color: var(--accent); line-height:1.1; }
+  .stat span { font-size:.85rem; color: var(--muted); }
+  .card { background: linear-gradient(135deg, #fff, #f7f0ff); border:1.5px solid var(--line); border-radius:28px; padding:22px; box-shadow: var(--shadow); }
+  .day { margin:0; color: var(--lilac); font-weight:800; }
+  .ask { margin:4px 0; color: var(--muted); }
+  .big { font-size: clamp(2rem, 9vw, 3.4rem); font-weight:900; margin:6px 0 16px; line-height:1.2; }
+  .options { display:grid; gap:10px; }
+  .options :global(.opt) { color: var(--text); text-align:left; font:inherit; font-size:1.05rem; font-weight:700; background:#fff; border:2px solid var(--line); border-radius:16px; padding:14px 16px; cursor:pointer; transition: transform .1s, border-color .1s; }
+  .options :global(.opt:hover:not(:disabled)) { border-color: var(--accent); transform: translateY(-1px); }
+  .options :global(.opt.right) { background:#e3f7ef; border-color:#2fc3a0; }
+  .options :global(.opt:disabled) { cursor: default; opacity: .75; }
+  .options :global(.opt.right), .options :global(.opt.wrong) { opacity: 1; }
+  .options :global(.opt.wrong) { background:#ffe3e3; border-color:#ff6b6b; }
+  .result { margin-top:16px; }
+  .verdict { font-size:1.3rem; font-weight:900; margin:0 0 4px; }
+  .actions { display:flex; gap:10px; flex-wrap:wrap; margin:12px 0 6px; }
+  .btn { background: var(--accent); color:#fff; border:0; border-radius:999px; padding:10px 16px; font:inherit; font-weight:800; cursor:pointer; text-decoration:none; }
+  .btn.ghost { background:#fff; color: var(--text); border:1.5px solid var(--line); }
+  [hidden] { display:none !important; }
+</style>

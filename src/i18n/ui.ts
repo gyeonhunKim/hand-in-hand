@@ -12,7 +12,8 @@ export const ui = {
   en: {
     tagline: 'Your Korean chingu (friend) for everything K 💖 K-dramas, idols, K-beauty and music, explained by a real Korean in Europe. Plus a little Korean along the way.',
     heroTitle: 'Everything K, from your Korean chingu',
-    topics: { dramas: 'K-Dramas', beauty: 'K-Beauty', idols: 'Idols', music: 'Music', top5: 'Top 5', learn: 'Learn Korean', events: 'K-Events' },
+    topics: { dramas: 'K-Dramas', beauty: 'K-Beauty', idols: 'Idols', music: 'Music', top5: 'Top 5', quiz: 'Quiz', learn: 'Learn Korean', events: 'K-Events' },
+    quiz: { title: 'Daily Korean Quiz', lead: 'One new question every day. Keep your 🔥 streak alive!', meaning: 'What does this mean?', howToSay: 'How do you say this in Korean?', correct: 'Correct! 🎉', wrong: 'Not quite!', answer: 'Answer', streak: 'day streak', best: 'best', solved: 'solved', next: 'Next quiz in', share: 'Share my result', copied: 'Copied! Paste it anywhere 💖', practice: 'Practice more', learnMore: 'Learn this word →', day: 'Day', done: 'You did today\'s quiz!' },
     top5Title: 'Top 5, by a Korean',
     top5Lead: 'Short lists a real Korean would give you: slang, phrases and things to try. Use them on your Korean friends and watch them laugh.',
     topicLeads: {
@@ -30,7 +31,8 @@ export const ui = {
     comments: 'Comments', noComments: 'No comments yet. Be the first chingu to say something! 👋',
     yourName: 'Name (optional)', yourComment: 'Say something nice… (in any language)', post: 'Post',
     commentNote: 'Comments are public. Be kind, and please don\'t share personal information.',
-    commentErrors: { slow: 'Please wait a few seconds before posting again.', limit: 'You have posted a lot today. Please come back tomorrow!', links: 'Please include at most one link.', length: 'Your comment is too short or too long.', page: 'Something went wrong.', network: 'Could not post. Please try again.' },
+    password: 'Password (to edit or delete later)', editBtn: 'Edit', deleteBtn: 'Delete', save: 'Save', cancel: 'Cancel', confirmDelete: 'Delete', edited: 'edited',
+    commentErrors: { password: 'Please set a password of at least 4 characters.', wrongpw: 'Wrong password.', tries: 'Too many tries. Please wait an hour.', slow: 'Please wait a few seconds before posting again.', limit: 'You have posted a lot today. Please come back tomorrow!', links: 'Please include at most one link.', length: 'Your comment is too short or too long.', page: 'Something went wrong.', network: 'Could not post. Please try again.' },
     popular: 'Most loved by chingus',
     searchPlaceholder: 'Search a title (English or Korean)…',
     myCountry: 'My country',
@@ -70,7 +72,8 @@ export const ui = {
   ko: {
     tagline: '한국인 친구가 알려주는 K-모든 것 💖 K-드라마, 아이돌, K-뷰티, 음악까지. 유럽 사는 진짜 한국인이 설명하고, 중간중간 한국어도 한 스푼.',
     heroTitle: '한국인 친구가 알려주는 K‑모든 것',
-    topics: { dramas: 'K-드라마', beauty: 'K-뷰티', idols: '아이돌', music: '음악', top5: 'TOP 5', learn: '한국어', events: 'K-이벤트' },
+    topics: { dramas: 'K-드라마', beauty: 'K-뷰티', idols: '아이돌', music: '음악', top5: 'TOP 5', quiz: '퀴즈', learn: '한국어', events: 'K-이벤트' },
+    quiz: { title: '오늘의 한국어 퀴즈', lead: '매일 새 문제 하나. 🔥 연속 기록을 이어가세요!', meaning: '이 말의 뜻은?', howToSay: '한국어로 뭐라고 할까요?', correct: '정답! 🎉', wrong: '아쉬워요!', answer: '정답', streak: '일 연속', best: '최고', solved: '맞힌 문제', next: '다음 퀴즈까지', share: '결과 공유하기', copied: '복사했어요! 어디든 붙여넣기 💖', practice: '더 풀어 보기', learnMore: '이 단어 배우기 →', day: 'Day', done: '오늘의 퀴즈 완료!' },
     top5Title: '한국인이 알려주는 TOP 5',
     top5Lead: '진짜 한국인이 골라 주는 짧은 리스트. 요즘 슬랭, 표현, 해 볼 만한 것들. 한국인 친구한테 써 보면 빵 터질걸요?',
     topicLeads: {
@@ -88,7 +91,8 @@ export const ui = {
     comments: '댓글', noComments: '아직 댓글이 없어요. 첫 댓글을 남겨 주세요! 👋',
     yourName: '이름 (선택)', yourComment: '따뜻한 한마디… (어떤 언어든 좋아요)', post: '등록',
     commentNote: '댓글은 모두에게 공개돼요. 서로 배려해 주시고, 개인정보는 적지 말아 주세요.',
-    commentErrors: { slow: '몇 초 뒤에 다시 등록해 주세요.', limit: '오늘은 댓글을 많이 남기셨어요. 내일 또 만나요!', links: '링크는 하나까지만 넣을 수 있어요.', length: '댓글이 너무 짧거나 길어요.', page: '문제가 생겼어요.', network: '등록하지 못했어요. 다시 시도해 주세요.' },
+    password: '비밀번호 (수정·삭제할 때 필요해요)', editBtn: '수정', deleteBtn: '삭제', save: '저장', cancel: '취소', confirmDelete: '삭제하기', edited: '수정됨',
+    commentErrors: { password: '비밀번호를 4자 이상 정해 주세요.', wrongpw: '비밀번호가 틀렸어요.', tries: '시도 횟수가 너무 많아요. 1시간 뒤에 다시 해 주세요.', slow: '몇 초 뒤에 다시 등록해 주세요.', limit: '오늘은 댓글을 많이 남기셨어요. 내일 또 만나요!', links: '링크는 하나까지만 넣을 수 있어요.', length: '댓글이 너무 짧거나 길어요.', page: '문제가 생겼어요.', network: '등록하지 못했어요. 다시 시도해 주세요.' },
     popular: '친구들이 가장 좋아한 글',
     searchPlaceholder: '작품 검색 (한국어 또는 영어)…',
     myCountry: '내 나라',

@@ -8,7 +8,8 @@ interface Props { lang: Lang }
 const { lang } = Astro.props; const t = ui[lang];
 const kinds = [['heart', '❤️'], ['laugh', '😂'], ['useful', '💡']] as const;
 ---
-<section class="engage" data-engage data-errors={JSON.stringify(t.commentErrors)} data-locale={lang === 'en' ? 'en-GB' : 'ko-KR'}>
+<section class="engage" data-engage data-errors={JSON.stringify(t.commentErrors)} data-locale={lang === 'en' ? 'en-GB' : 'ko-KR'}
+  data-labels={JSON.stringify({ edit: t.editBtn, del: t.deleteBtn, save: t.save, cancel: t.cancel, confirmDelete: t.confirmDelete, edited: t.edited, password: t.password })}>
   <div class="reactions">
     {kinds.map(([k, e]) => (
       <button type="button" class="react" data-kind={k} aria-pressed="false">
@@ -22,7 +23,10 @@ const kinds = [['heart', '❤️'], ['laugh', '😂'], ['useful', '💡']] as co
   <p class="muted empty" data-empty><img src="/stickers/beauty/cat.webp" alt="" width="54" height="54" loading="lazy" /> {t.noComments}</p>
 
   <form class="cform" data-form>
-    <input name="name" maxlength="30" placeholder={t.yourName} autocomplete="nickname" />
+    <div class="two">
+      <input name="name" maxlength="30" placeholder={t.yourName} autocomplete="nickname" />
+      <input name="password" type="password" minlength="4" maxlength="64" required placeholder={t.password} autocomplete="new-password" />
+    </div>
     <textarea name="text" maxlength="1000" rows="3" required placeholder={t.yourComment}></textarea>
     <!-- honeypot: invisible to people, bots fill it in -->
     <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" />
@@ -50,15 +54,56 @@ const kinds = [['heart', '❤️'], ['laugh', '😂'], ['useful', '💡']] as co
     const markMine = () => root.querySelectorAll<HTMLButtonElement>('.react').forEach((b) =>
       b.setAttribute('aria-pressed', String((mine[page] || []).includes(b.dataset.kind!))));
 
-    const addComment = (c: { name: string; text: string; createdAt: string }) => {
-      const li = document.createElement('li');
-      const head = document.createElement('div'); head.className = 'chead';
-      const name = document.createElement('strong'); name.textContent = c.name;
-      const when = document.createElement('span'); when.className = 'muted'; when.textContent = fmt.format(new Date(c.createdAt));
-      head.append(name, when);
-      const body = document.createElement('p'); body.textContent = c.text;   // plain text only
-      li.append(head, body); list.append(li);
-      empty.hidden = true; ccount.textContent = String(list.children.length);
+    const L = JSON.parse(root.dataset.labels!);
+    const el = <K extends keyof HTMLElementTagNameMap>(tag: K, cls = '', text = '') => {
+      const e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e;
+    };
+    const refreshCount = () => { ccount.textContent = String(list.children.length); empty.hidden = list.children.length > 0; };
+
+    type C = { id: number; name: string; text: string; createdAt: string; editable: boolean; edited: boolean };
+    const addComment = (c: C) => {
+      const li = el('li');
+      const head = el('div', 'chead');
+      const when = el('span', 'muted', fmt.format(new Date(c.createdAt)) + (c.edited ? ` · ${L.edited}` : ''));
+      head.append(el('strong', '', c.name), when);
+      const body = el('p', '', c.text);   // plain text only
+      li.append(head, body);
+
+      if (c.editable) {
+        const tools = el('div', 'ctools');
+        const editBtn = el('button', 'link', L.edit); const delBtn = el('button', 'link', L.del);
+        editBtn.type = delBtn.type = 'button';
+        tools.append(editBtn, delBtn); li.append(tools);
+
+        // Inline panel: password (+ new text when editing) and a confirm button.
+        const open = (mode: 'edit' | 'delete') => {
+          li.querySelector('.cpanel')?.remove();
+          const panel = el('div', 'cpanel');
+          const area = el('textarea') as HTMLTextAreaElement; area.value = body.textContent || ''; area.rows = 3; area.maxLength = 1000;
+          const pw = el('input') as HTMLInputElement; pw.type = 'password'; pw.placeholder = L.password; pw.autocomplete = 'current-password';
+          const ok = el('button', 'btn small', mode === 'edit' ? L.save : L.confirmDelete); ok.type = 'button';
+          const no = el('button', 'link', L.cancel); no.type = 'button';
+          const msg = el('p', 'status');
+          if (mode === 'edit') panel.append(area);
+          panel.append(pw, el('div', 'row'), msg); panel.querySelector('.row')!.append(no, ok);
+          li.append(panel); pw.focus();
+          no.onclick = () => panel.remove();
+          ok.onclick = async () => {
+            ok.disabled = true; msg.textContent = '';
+            try {
+              const r = await fetch(`/api/comments/${c.id}/${mode}`, { method: 'POST', headers: { 'content-type': 'application/json' },
+                body: JSON.stringify({ password: pw.value, text: area.value }) });
+              const d = await r.json().catch(() => ({}));
+              if (r.ok && mode === 'edit') { body.textContent = d.text; when.textContent = fmt.format(new Date(c.createdAt)) + ` · ${L.edited}`; panel.remove(); }
+              else if (r.ok) { li.remove(); refreshCount(); }
+              else msg.textContent = errors[d.error] || errors.network;
+            } catch { msg.textContent = errors.network; }
+            ok.disabled = false;
+          };
+        };
+        editBtn.onclick = () => open('edit'); delBtn.onclick = () => open('delete');
+      }
+      list.append(li); refreshCount();
     };
 
     fetch(`/api/engagement?page=${encodeURIComponent(page)}`).then((r) => r.ok ? r.json() : null).then((d) => {
@@ -86,7 +131,7 @@ const kinds = [['heart', '❤️'], ['laugh', '😂'], ['useful', '💡']] as co
       const btn = form.querySelector('button')!; btn.disabled = true; status.textContent = '';
       try {
         const r = await fetch('/api/comments', { method: 'POST', headers: { 'content-type': 'application/json' },
-          body: JSON.stringify({ page, name: f.get('name'), text: f.get('text'), website: f.get('website') }) });
+          body: JSON.stringify({ page, name: f.get('name'), text: f.get('text'), website: f.get('website'), password: f.get('password') }) });
         const d = await r.json().catch(() => ({}));
         if (r.ok && d.id) { addComment(d); form.reset(); }
         else if (!r.ok) status.textContent = errors[d.error] || errors.network;
@@ -112,6 +157,15 @@ const kinds = [['heart', '❤️'], ['laugh', '😂'], ['useful', '💡']] as co
   .comments :global(p) { margin: 4px 0 0; white-space: pre-wrap; }
   .cform { display: grid; gap: 8px; margin-top: 14px; }
   .cform input, .cform textarea { font: inherit; border: 1.5px solid var(--line); border-radius: 14px; padding: 10px 12px; background: #fff; }
+  .two { display:grid; grid-template-columns: 1fr 1fr; gap:8px; }
+  @media (max-width: 520px) { .two { grid-template-columns: 1fr; } }
+  .comments :global(.ctools) { display:flex; gap:12px; justify-content:flex-end; }
+  .comments :global(.link) { background:none; border:0; color:var(--muted); font:inherit; font-size:.82rem; cursor:pointer; padding:2px 0; }
+  .comments :global(.link:hover) { color: var(--accent); }
+  .comments :global(.cpanel) { display:grid; gap:6px; margin-top:8px; }
+  .comments :global(.cpanel input), .comments :global(.cpanel textarea) { font:inherit; border:1.5px solid var(--line); border-radius:12px; padding:8px 10px; }
+  .comments :global(.cpanel .row) { display:flex; justify-content:flex-end; gap:12px; align-items:center; }
+  .comments :global(.btn.small) { background: var(--accent); color:#fff; border:0; border-radius:999px; padding:6px 14px; font:inherit; font-weight:800; cursor:pointer; }
   .cform .hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
   .row { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
   .btn { background: var(--accent); color: #fff; border: 0; border-radius: 999px; padding: 10px 20px; font: inherit; font-weight: 800; cursor: pointer; }

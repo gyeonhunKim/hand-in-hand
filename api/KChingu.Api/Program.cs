@@ -22,6 +22,17 @@ var db = new Db(Path.Combine(dataDir, "kchingu.db"));
 var salt = Db.LoadOrCreateSalt(Path.Combine(dataDir, "salt"));
 var adminToken = builder.Configuration["AdminToken"];
 var lastComment = new ConcurrentDictionary<string, DateTime>();
+var pwAttempts = new ConcurrentDictionary<string, (int Count, DateTime Since)>();
+
+// Max 10 password tries per person per hour, so nobody can guess other people's passwords.
+bool TooManyTries(string voter)
+{
+    var now = DateTime.UtcNow;
+    var (count, since) = pwAttempts.GetValueOrDefault(voter, (0, now));
+    if (now - since > TimeSpan.FromHours(1)) (count, since) = (0, now);
+    pwAttempts[voter] = (count + 1, since);
+    return count >= 10;
+}
 
 string Voter(HttpContext http)
 {
@@ -62,8 +73,31 @@ app.MapPost("/api/comments", (CommentIn input, HttpContext http) =>
         return Results.Json(new { error = "slow" }, statusCode: 429);
     if (db.CommentsToday(voter) >= 20) return Results.Json(new { error = "limit" }, statusCode: 429);
 
+    var password = (input.Password ?? "").Trim();
+    if (password.Length is < 4 or > 64) return Results.BadRequest(new { error = "password" });  // 4–64 characters, required
+
     lastComment[voter] = DateTime.UtcNow;
-    return Results.Ok(db.AddComment(p, name, text, voter));
+    return Results.Ok(db.AddComment(p, name, text, voter, Passwords.Hash(password)));
+});
+
+// Edit or delete your own comment with the password you set when posting.
+app.MapPost("/api/comments/{id:long}/edit", (long id, CommentEdit input, HttpContext http) =>
+{
+    if (TooManyTries(Voter(http))) return Results.Json(new { error = "tries" }, statusCode: 429);
+    var text = (input.Text ?? "").Trim();
+    if (text.Length is < 2 or > 1000) return Results.BadRequest(new { error = "length" });
+    if (Regex.Matches(text, @"https?://|www\.", RegexOptions.IgnoreCase).Count > 1) return Results.BadRequest(new { error = "links" });
+    if (!db.CheckPassword(id, input.Password)) return Results.Json(new { error = "wrongpw" }, statusCode: 403);
+    db.EditComment(id, text);
+    return Results.Ok(new { ok = true, text });
+});
+
+app.MapPost("/api/comments/{id:long}/delete", (long id, CommentEdit input, HttpContext http) =>
+{
+    if (TooManyTries(Voter(http))) return Results.Json(new { error = "tries" }, statusCode: 429);
+    if (!db.CheckPassword(id, input.Password)) return Results.Json(new { error = "wrongpw" }, statusCode: 403);
+    db.DeleteComment(id);
+    return Results.Ok(new { ok = true });
 });
 
 // Most loved pages (reactions + comments), for the "popular" box on the home page.
@@ -85,10 +119,30 @@ app.MapPost("/api/admin/comments/{id:long}/show", (long id, HttpRequest req) =>
 app.Run();
 
 record ReactionIn(string Page, string Kind);
-record CommentIn(string Page, string? Name, string? Text, string? Website);
-record CommentOut(long Id, string Name, string Text, DateTime CreatedAt);
+record CommentIn(string Page, string? Name, string? Text, string? Website, string? Password);
+record CommentEdit(string? Password, string? Text);
+record CommentOut(long Id, string Name, string Text, DateTime CreatedAt, bool Editable, bool Edited);
 record AdminComment(long Id, string Page, string Name, string Text, DateTime CreatedAt, bool Hidden);
 record PopularOut(string Page, long Score, long Reactions, long Comments);
+
+static class Passwords
+{
+    // PBKDF2-SHA256, random salt per comment. Stored as "iterations.salt.hash" (base64).
+    const int Iterations = 100_000;
+    public static string Hash(string password)
+    {
+        var salt = RandomNumberGenerator.GetBytes(16);
+        var hash = Rfc2898DeriveBytes.Pbkdf2(password, salt, Iterations, HashAlgorithmName.SHA256, 32);
+        return $"{Iterations}.{Convert.ToBase64String(salt)}.{Convert.ToBase64String(hash)}";
+    }
+    public static bool Verify(string password, string stored)
+    {
+        var parts = stored.Split('.');
+        if (parts.Length != 3 || !int.TryParse(parts[0], out var it)) return false;
+        var hash = Rfc2898DeriveBytes.Pbkdf2(password, Convert.FromBase64String(parts[1]), it, HashAlgorithmName.SHA256, 32);
+        return CryptographicOperations.FixedTimeEquals(hash, Convert.FromBase64String(parts[2]));
+    }
+}
 
 static class Rules
 {
@@ -122,6 +176,10 @@ sealed class Db
               page TEXT NOT NULL, kind TEXT NOT NULL, voter TEXT NOT NULL, created_at TEXT NOT NULL,
               PRIMARY KEY (page, kind, voter));
             """);
+        // Migrations for databases created by older versions.
+        var cols = Query("PRAGMA table_info(comments)", r => r.GetString(1)).ToHashSet();
+        if (!cols.Contains("pw_hash")) Exec("ALTER TABLE comments ADD COLUMN pw_hash TEXT");
+        if (!cols.Contains("edited_at")) Exec("ALTER TABLE comments ADD COLUMN edited_at TEXT");
     }
 
     public static string LoadOrCreateSalt(string path)
@@ -165,20 +223,32 @@ sealed class Db
             ("$p", page), ("$k", kind), ("$v", voter), ("$t", DateTime.UtcNow.ToString("O")));
 
     public List<CommentOut> Comments(string page) =>
-        Query("SELECT id, name, text, created_at FROM comments WHERE page=$p AND hidden=0 ORDER BY created_at LIMIT 500",
-            r => new CommentOut(r.GetInt64(0), r.GetString(1), r.GetString(2), When(r, 3)), ("$p", page));
+        Query("SELECT id, name, text, created_at, pw_hash IS NOT NULL, edited_at IS NOT NULL FROM comments WHERE page=$p AND hidden=0 ORDER BY created_at LIMIT 500",
+            r => new CommentOut(r.GetInt64(0), r.GetString(1), r.GetString(2), When(r, 3), r.GetBoolean(4), r.GetBoolean(5)), ("$p", page));
 
     public long CommentsToday(string voter) =>
         Query("SELECT COUNT(*) FROM comments WHERE voter=$v AND created_at >= $since", r => r.GetInt64(0),
             ("$v", voter), ("$since", DateTime.UtcNow.AddDays(-1).ToString("O")))[0];
 
-    public CommentOut AddComment(string page, string name, string text, string voter)
+    public CommentOut AddComment(string page, string name, string text, string voter, string? pwHash)
     {
         var now = DateTime.UtcNow;
-        var id = Query("INSERT INTO comments(page, name, text, voter, created_at) VALUES($p,$n,$x,$v,$t) RETURNING id", r => r.GetInt64(0),
-            ("$p", page), ("$n", name), ("$x", text), ("$v", voter), ("$t", now.ToString("O")))[0];
-        return new CommentOut(id, name, text, now);
+        var id = Query("INSERT INTO comments(page, name, text, voter, created_at, pw_hash) VALUES($p,$n,$x,$v,$t,$h) RETURNING id", r => r.GetInt64(0),
+            ("$p", page), ("$n", name), ("$x", text), ("$v", voter), ("$t", now.ToString("O")), ("$h", (object?)pwHash ?? DBNull.Value))[0];
+        return new CommentOut(id, name, text, now, pwHash is not null, false);
     }
+
+    public bool CheckPassword(long id, string? password)
+    {
+        if (string.IsNullOrEmpty(password)) return false;
+        var stored = Query("SELECT pw_hash FROM comments WHERE id=$id AND hidden=0 AND pw_hash IS NOT NULL", r => r.GetString(0), ("$id", id));
+        return stored.Count == 1 && Passwords.Verify(password, stored[0]);
+    }
+
+    public void EditComment(long id, string text) =>
+        Exec("UPDATE comments SET text=$x, edited_at=$t WHERE id=$id", ("$x", text), ("$t", DateTime.UtcNow.ToString("O")), ("$id", id));
+
+    public void DeleteComment(long id) => Exec("DELETE FROM comments WHERE id=$id", ("$id", id));
 
     public List<PopularOut> Popular(int limit) => Query("""
         SELECT page, SUM(r) + 2 * SUM(c) AS score, SUM(r), SUM(c) FROM (

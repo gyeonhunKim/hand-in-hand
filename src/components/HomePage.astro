@@ -49,6 +49,7 @@ for (const r of await getTitles(lang)) index[href(lang, `title/${r.id.split('/')
     <section class="wotd">
       <h2>✨ {t.wordOfDay}</h2>
       <WordCard lang={lang} word={word} />
+      <a class="btn quizbtn" href={href(lang, 'quiz/')}>🔥 {t.quiz.title} →</a>
     </section>
   )}
 
@@ -122,6 +123,7 @@ for (const r of await getTitles(lang)) index[href(lang, `title/${r.id.split('/')
   @keyframes bob { 0%,100% { transform: translateY(0) rotate(-2deg); } 50% { transform: translateY(-8px) rotate(2deg); } }
   @media (prefers-reduced-motion: reduce) { .stickers img { animation: none; } }
   .wotd { max-width: 420px; }
+  .quizbtn { display:inline-block; margin-top:14px; }
   .popular ol { padding-left: 1.3em; margin: 0; display: grid; gap: 8px; }
   .popular li { font-weight: 700; }
   .popular a { color: var(--text); text-decoration: none; }
