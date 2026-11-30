@@ -1459,5 +1459,212 @@
     "from": [
       "top5-kpop-fandom-culture"
     ]
+  },
+  {
+    "id": "tiketing",
+    "korean": "티켓팅",
+    "romanization": "tiketing",
+    "meaning": {
+      "en": "ticketing (the race to buy concert tickets)",
+      "ko": "티켓팅"
+    },
+    "explanation": {
+      "en": "Buying concert tickets the second sales open, refreshing at full speed. When it's brutally competitive, Koreans call it 피켓팅 (piketing): 피 (blood) + 티켓팅, \"bloody ticketing\".",
+      "ko": "예매 오픈 순간 새로고침 전쟁. 너무 치열하면 피(blood) + 티켓팅 = '피켓팅'."
+    },
+    "level": "beginner",
+    "from": [
+      "kpop-concerts-europe-2027"
+    ],
+    "example": {
+      "ko": "이번 티켓팅 완전 피켓팅이었어.",
+      "romanization": "ibeon tiketing wanjeon piketingieosseo.",
+      "en": "This ticketing was a bloodbath."
+    }
+  },
+  {
+    "id": "homecare",
+    "korean": "홈케어",
+    "romanization": "homkeeo",
+    "meaning": {
+      "en": "at-home skincare (\"home care\")",
+      "ko": "집에서 하는 관리"
+    },
+    "explanation": {
+      "en": "Konglish for doing salon-style skincare at home, often with a beauty device. Very popular in Korea.",
+      "ko": "집에서 피부 관리를 하는 것. 뷰티 디바이스와 함께 많이 써요."
+    },
+    "level": "beginner",
+    "from": [
+      "kbeauty-devices-2026"
+    ]
+  },
+  {
+    "id": "oliveyoung",
+    "korean": "올리브영",
+    "romanization": "ollibeuyeong",
+    "meaning": {
+      "en": "Olive Young (Korea's biggest beauty store chain)",
+      "ko": "올리브영"
+    },
+    "explanation": {
+      "en": "The health and beauty store chain you'll find everywhere in Korea. Its bestseller rankings are where many K-beauty trends start.",
+      "ko": "한국 어디에나 있는 헬스&뷰티 스토어. K-뷰티 유행이 시작되는 곳."
+    },
+    "level": "beginner",
+    "from": [
+      "kbeauty-devices-2026"
+    ]
+  },
+  {
+    "id": "teuroteu",
+    "korean": "트로트",
+    "romanization": "teuroteu",
+    "meaning": {
+      "en": "trot (a classic Korean pop genre)",
+      "ko": "트로트"
+    },
+    "explanation": {
+      "en": "Korea's oldest pop genre, with a distinctive rhythm and vibrato. Once \"grandparents' music\", it exploded again in the 2020s thanks to TV audition shows.",
+      "ko": "한국에서 가장 오래된 대중가요 장르. 2020년대 오디션 프로그램으로 다시 큰 인기를 얻었어요."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-singers-every-korean-knows"
+    ]
+  },
+  {
+    "id": "gungmin",
+    "korean": "국민 가수",
+    "romanization": "gungmin gasu",
+    "meaning": {
+      "en": "\"the nation's singer\" (a singer everyone knows)",
+      "ko": "국민 가수"
+    },
+    "explanation": {
+      "en": "국민 (the nation, the people) + 가수 (singer). Koreans put 국민 in front of anything everyone loves: 국민 가수, 국민 간식 (the nation's snack), 국민 MC.",
+      "ko": "누구나 아는 가수. '국민'은 모두가 사랑하는 것 앞에 붙여요. 국민 간식, 국민 MC."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-singers-every-korean-knows"
+    ]
+  },
+  {
+    "id": "baegil",
+    "korean": "백일",
+    "romanization": "baegil",
+    "meaning": {
+      "en": "100 days (a couple's anniversary)",
+      "ko": "백일 (100일)"
+    },
+    "explanation": {
+      "en": "Korean couples celebrate every 100 days: 100일, 200일, 300일, and then yearly. Apps count the days for you. Forgetting is not an option.",
+      "ko": "커플은 100일, 200일, 300일을 챙기고, 그다음엔 1주년. 까먹으면 큰일."
+    },
+    "level": "beginner",
+    "from": [
+      "culture-clash-100-days"
+    ],
+    "example": {
+      "ko": "우리 내일 백일이야!",
+      "romanization": "uri naeil baegiriya!",
+      "en": "Tomorrow is our 100 days!"
+    }
+  },
+  {
+    "id": "keopeultem",
+    "korean": "커플템",
+    "romanization": "keopeultem",
+    "meaning": {
+      "en": "couple items (matching stuff)",
+      "ko": "커플 아이템"
+    },
+    "explanation": {
+      "en": "Short for couple items: matching rings, hoodies, phone cases, even matching outfits on a date (커플룩, couple look).",
+      "ko": "커플 아이템. 커플링, 커플티, 커플룩까지."
+    },
+    "level": "beginner",
+    "from": [
+      "culture-clash-100-days"
+    ]
+  },
+  {
+    "id": "bogo-sipeo",
+    "korean": "보고 싶어",
+    "romanization": "bogo sipeo",
+    "meaning": {
+      "en": "I miss you",
+      "ko": "보고 싶어"
+    },
+    "explanation": {
+      "en": "Literally \"I want to see you\". The most important three words after 사랑해 (I love you).",
+      "ko": "말 그대로 '보고 싶다'. 사랑해 다음으로 중요한 말."
+    },
+    "level": "beginner",
+    "from": [
+      "culture-clash-100-days"
+    ],
+    "example": {
+      "ko": "벌써 보고 싶어.",
+      "romanization": "beolsseo bogo sipeo.",
+      "en": "I miss you already."
+    }
+  },
+  {
+    "id": "naega-naelge",
+    "korean": "내가 낼게",
+    "romanization": "naega naelge",
+    "meaning": {
+      "en": "I'll pay",
+      "ko": "내가 낼게"
+    },
+    "explanation": {
+      "en": "The start of a classic Korean battle at the counter. Often followed by: \"아니야, 내가 낼게!\" (No, I'll pay!)",
+      "ko": "계산대 앞 전쟁의 시작. \"아니야, 내가 낼게!\""
+    },
+    "level": "beginner",
+    "from": [
+      "culture-clash-who-pays"
+    ],
+    "example": {
+      "ko": "오늘은 내가 낼게.",
+      "romanization": "oneureun naega naelge.",
+      "en": "I've got it today."
+    }
+  },
+  {
+    "id": "myeot-sal",
+    "korean": "몇 살이에요?",
+    "romanization": "myeot sarieyo?",
+    "meaning": {
+      "en": "how old are you?",
+      "ko": "나이 묻기"
+    },
+    "explanation": {
+      "en": "Asking someone's age soon after meeting is normal in Korea. It's not rude: age decides how you speak to each other (polite or casual, hyeong or chingu).",
+      "ko": "한국에서는 처음 만나고 나이를 묻는 게 자연스러워요. 나이에 따라 말투와 호칭이 정해지니까요."
+    },
+    "level": "beginner",
+    "from": [
+      "culture-clash-who-pays"
+    ]
+  },
+  {
+    "id": "deochipei",
+    "korean": "더치페이",
+    "romanization": "deochipei",
+    "meaning": {
+      "en": "splitting the bill (\"Dutch pay\")",
+      "ko": "각자 계산"
+    },
+    "explanation": {
+      "en": "Konglish from \"going Dutch\": everyone pays their share. More common among young Koreans now, especially with friends.",
+      "ko": "각자 내는 것. 요즘 젊은 사람들 사이에서는 더 흔해졌어요."
+    },
+    "level": "beginner",
+    "from": [
+      "culture-clash-who-pays"
+    ]
   }
 ]
