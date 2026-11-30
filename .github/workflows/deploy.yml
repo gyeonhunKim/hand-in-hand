@@ -17,6 +17,7 @@ env:
 jobs:
   deploy:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
 
@@ -36,8 +37,11 @@ jobs:
           printf '%s\n' "$DEPLOY_SSH_KEY" > ~/.ssh/id_ed25519
           chmod 600 ~/.ssh/id_ed25519
           ssh-keyscan -T 15 "$SERVER_IP" >> ~/.ssh/known_hosts
+          # Give up quickly instead of hanging if the connection drops.
+          printf 'Host *\n  ConnectTimeout 20\n  ServerAliveInterval 15\n  ServerAliveCountMax 4\n' > ~/.ssh/config
 
       - name: Upload release
+        timeout-minutes: 5
         run: |
           RELEASE=$(date -u +%Y%m%d%H%M%S)-${GITHUB_SHA::7}
           echo "RELEASE=$RELEASE" >> "$GITHUB_ENV"
