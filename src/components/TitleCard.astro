@@ -18,6 +18,7 @@ const slug = slugOf(entry.id);
   <p class="original">{d.originalTitle}</p>
   <p class="stars" aria-label={`${d.rating} / 5`}>{stars(d.rating)}</p>
   <p class="verdict">{d.verdict}</p>
+  <span class="spoil">{d.spoilers === 'none' ? '✅' : '⚠️'} {t.spoilers[d.spoilers as 'none']}</span>
   {d.draft && <span class="chip">draft</span>}
   <span class="more">{t.readReview}</span>
 </a>
@@ -29,4 +30,5 @@ const slug = slugOf(entry.id);
   .original { margin:0; color:var(--muted); font-size:.9rem; }
   .verdict { flex:1; font-size:.95rem; }
   .more { color:var(--accent); font-size:.9rem; }
+  .spoil { font-size:.8rem; color:var(--muted); margin-bottom:8px; }
 </style>

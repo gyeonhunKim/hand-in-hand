@@ -17,6 +17,7 @@ const titles = defineCollection({
     genres: z.array(z.string()).default([]),
     rating: z.number().min(0).max(5),  // my score out of 5 (halves allowed)
     verdict: z.string(),               // one-line verdict shown on cards
+    spoilers: z.enum(['none', 'light', 'full']).default('none'), // shown in the page title
     description: z.string(),           // for search engines
     pubDate: z.coerce.date(),
     updatedDate: z.coerce.date().optional(),
