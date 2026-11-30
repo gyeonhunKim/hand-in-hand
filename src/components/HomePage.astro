@@ -22,6 +22,10 @@ const words = await getCollection('words');
 const day = Math.floor(Date.now() / 86_400_000);
 const word = words[day % words.length];
 const S = (n: string) => `${import.meta.env.BASE_URL}stickers/${n}.webp`;
+// Titles of every page that can receive reactions, so the popular box can label them.
+const index: Record<string, string> = {};
+for (const p of posts) index[href(lang, `posts/${p.id.split('/')[0]}/`)] = p.data.title;
+for (const r of await getTitles(lang)) index[href(lang, `title/${r.id.split('/')[0]}/`)] = r.data.title;
 ---
 <Base lang={lang} altPath="">
   <section class="hero">
@@ -47,6 +51,12 @@ const S = (n: string) => `${import.meta.env.BASE_URL}stickers/${n}.webp`;
       <WordCard lang={lang} word={word} />
     </section>
   )}
+
+  <section class="popular" data-popular hidden>
+    <h2>🔥 {t.popular}</h2>
+    <ol data-popular-list></ol>
+    <script type="application/json" data-index set:html={JSON.stringify(index)} />
+  </section>
 
   {top5.length > 0 && (
     <section>
@@ -77,6 +87,24 @@ const S = (n: string) => `${import.meta.env.BASE_URL}stickers/${n}.webp`;
   )}
   <SpeakScript />
 </Base>
+
+<script>
+  // Fill "most loved" from the engagement API (hidden until there is data).
+  const box = document.querySelector<HTMLElement>('[data-popular]');
+  if (box) {
+    const index: Record<string, string> = JSON.parse(box.querySelector('[data-index]')!.textContent || '{}');
+    fetch('/api/popular?limit=20').then((r) => r.ok ? r.json() : []).then((rows: { page: string; reactions: number; comments: number }[]) => {
+      const list = box.querySelector('[data-popular-list]')!;
+      rows.filter((r) => index[r.page]).slice(0, 5).forEach((r) => {
+        const li = document.createElement('li');
+        const a = document.createElement('a'); a.href = r.page; a.textContent = index[r.page];
+        const meta = document.createElement('span'); meta.className = 'pmeta'; meta.textContent = ` ❤️ ${r.reactions} · 💬 ${r.comments}`;
+        li.append(a, meta); list.append(li);
+      });
+      if (list.children.length) box.hidden = false;
+    }).catch(() => {});
+  }
+</script>
 <style>
   .hero { position:relative; display:grid; grid-template-columns: 1.2fr 1fr; gap:10px; align-items:center; margin:24px 0 8px; padding:34px; border-radius:32px;
     background: radial-gradient(circle at 85% 20%, #fff 0, transparent 40%), linear-gradient(135deg, #ffd9e6 0%, #e9e1ff 55%, #d9f5ee 100%); overflow:hidden; }
@@ -94,6 +122,11 @@ const S = (n: string) => `${import.meta.env.BASE_URL}stickers/${n}.webp`;
   @keyframes bob { 0%,100% { transform: translateY(0) rotate(-2deg); } 50% { transform: translateY(-8px) rotate(2deg); } }
   @media (prefers-reduced-motion: reduce) { .stickers img { animation: none; } }
   .wotd { max-width: 420px; }
+  .popular ol { padding-left: 1.3em; margin: 0; display: grid; gap: 8px; }
+  .popular li { font-weight: 700; }
+  .popular a { color: var(--text); text-decoration: none; }
+  .popular a:hover { color: var(--accent); }
+  .popular :global(.pmeta) { color: var(--muted); font-weight: 500; font-size: .9rem; }
   .see { font-size:.9rem; font-weight:700; margin-left:8px; text-decoration:none; }
   .grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap:16px; }
   @media (max-width: 760px) { .hero { grid-template-columns: 1fr; padding:24px; } .stickers { height:200px; } }

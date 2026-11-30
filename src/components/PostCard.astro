@@ -1,12 +1,16 @@
 ---
 import { ui, href, type Lang } from '../i18n/ui';
 import { postSlug } from '../lib/posts';
+import fs from 'node:fs';
+import path from 'node:path';
 interface Props { lang: Lang; post: any }
 const { lang, post } = Astro.props; const t = ui[lang]; const d = post.data;
+const slug = postSlug(post.id);
+const cover = fs.existsSync(path.join(process.cwd(), 'public', 'ig', slug, '01.jpg')) ? `${import.meta.env.BASE_URL}ig/${slug}/01.jpg` : null;
 const fmt = (x: Date) => x.toLocaleDateString(lang === 'en' ? 'en-GB' : 'ko-KR', { month: 'short', day: 'numeric' });
 ---
 <a class={`pcard ${d.category}`} href={href(lang, `posts/${postSlug(post.id)}/`)}>
-  <div class="art"><img src={`${import.meta.env.BASE_URL}stickers/${d.sticker}.webp`} alt="" loading="lazy" /></div>
+  <div class={`art ${cover ? 'has-cover' : ''}`}>{cover ? <img class="cover" src={cover} alt="" loading="lazy" /> : <img src={`${import.meta.env.BASE_URL}stickers/${d.sticker}.webp`} alt="" loading="lazy" />}</div>
   <div class="body">
     <span class="cat">{d.series === 'top5' ? t.topics.top5 : t.topics[d.category as 'beauty']}</span>
     <h3>{d.title}</h3>
@@ -23,6 +27,9 @@ const fmt = (x: Date) => x.toLocaleDateString(lang === 'en' ? 'en-GB' : 'ko-KR',
   .music .art { background: linear-gradient(135deg, #e6f7ff, #efe9ff); }
   .learn .art { background: linear-gradient(135deg, #e3f7ef, #f7f0ff); }
   .art img { height:110px; width:auto; transition: transform .2s; }
+  .art.has-cover { height:190px; padding:0; overflow:hidden; place-items:start center; }
+  .art img.cover { width:100%; height:auto; object-fit:cover; }
+  .pcard:hover .art img.cover { transform: scale(1.04); }
   .pcard:hover .art img { transform: scale(1.08) rotate(4deg); }
   .body { padding: 12px 16px 16px; display:flex; flex-direction:column; flex:1; }
   .cat { font-size:.75rem; font-weight:800; color:var(--accent); text-transform:uppercase; letter-spacing:.06em; }

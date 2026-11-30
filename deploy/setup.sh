@@ -20,6 +20,7 @@ MY_IP=$(curl -fsS -4 --max-time 5 https://ifconfig.me 2>/dev/null || hostname -I
 DNS_IP=$(getent ahostsv4 "$DOMAIN" | awk 'NR==1{print $1}' || true)
 
 SITE_BLOCK="    encode gzip
+    reverse_proxy /api/* 127.0.0.1:5100
     root * $ROOT/current
     file_server
     handle_errors {

@@ -1,0 +1,120 @@
+---
+/**
+ * Reactions + comments under a post or review. Talks to the KChingu API (/api/...).
+ * Comments are always rendered as plain text (textContent), never as HTML.
+ */
+import { ui, href, type Lang } from '../i18n/ui';
+interface Props { lang: Lang }
+const { lang } = Astro.props; const t = ui[lang];
+const kinds = [['heart', '❤️'], ['laugh', '😂'], ['useful', '💡']] as const;
+---
+<section class="engage" data-engage data-errors={JSON.stringify(t.commentErrors)} data-locale={lang === 'en' ? 'en-GB' : 'ko-KR'}>
+  <div class="reactions">
+    {kinds.map(([k, e]) => (
+      <button type="button" class="react" data-kind={k} aria-pressed="false">
+        <span class="emoji">{e}</span><span class="label">{t.react[k]}</span><span class="count" data-count={k}>0</span>
+      </button>
+    ))}
+  </div>
+
+  <h2>💬 {t.comments} <span class="ccount" data-ccount></span></h2>
+  <ol class="comments" data-list></ol>
+  <p class="muted empty" data-empty>{t.noComments}</p>
+
+  <form class="cform" data-form>
+    <input name="name" maxlength="30" placeholder={t.yourName} autocomplete="nickname" />
+    <textarea name="text" maxlength="1000" rows="3" required placeholder={t.yourComment}></textarea>
+    <!-- honeypot: invisible to people, bots fill it in -->
+    <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" />
+    <div class="row">
+      <small class="muted">{t.commentNote} <a href={href(lang, 'privacy/')}>{lang === 'en' ? 'Privacy' : '개인정보처리방침'}</a></small>
+      <button type="submit" class="btn">{t.post}</button>
+    </div>
+    <p class="status" data-status role="status"></p>
+  </form>
+</section>
+
+<script>
+  const MINE = 'kchingu-reactions';
+  document.querySelectorAll<HTMLElement>('[data-engage]').forEach((root) => {
+    const page = location.pathname.endsWith('/') ? location.pathname : location.pathname + '/';
+    const errors = JSON.parse(root.dataset.errors!);
+    const fmt = new Intl.DateTimeFormat(root.dataset.locale, { year: 'numeric', month: 'short', day: 'numeric' });
+    const list = root.querySelector<HTMLOListElement>('[data-list]')!;
+    const empty = root.querySelector<HTMLElement>('[data-empty]')!;
+    const ccount = root.querySelector<HTMLElement>('[data-ccount]')!;
+    const mine: Record<string, string[]> = JSON.parse(localStorage.getItem(MINE) || '{}');
+
+    const setCounts = (r: Record<string, number>) =>
+      Object.entries(r).forEach(([k, n]) => { const el = root.querySelector(`[data-count="${k}"]`); if (el) el.textContent = String(n); });
+    const markMine = () => root.querySelectorAll<HTMLButtonElement>('.react').forEach((b) =>
+      b.setAttribute('aria-pressed', String((mine[page] || []).includes(b.dataset.kind!))));
+
+    const addComment = (c: { name: string; text: string; createdAt: string }) => {
+      const li = document.createElement('li');
+      const head = document.createElement('div'); head.className = 'chead';
+      const name = document.createElement('strong'); name.textContent = c.name;
+      const when = document.createElement('span'); when.className = 'muted'; when.textContent = fmt.format(new Date(c.createdAt));
+      head.append(name, when);
+      const body = document.createElement('p'); body.textContent = c.text;   // plain text only
+      li.append(head, body); list.append(li);
+      empty.hidden = true; ccount.textContent = String(list.children.length);
+    };
+
+    fetch(`/api/engagement?page=${encodeURIComponent(page)}`).then((r) => r.ok ? r.json() : null).then((d) => {
+      if (!d) return;
+      setCounts(d.reactions); d.comments.forEach(addComment);
+    }).catch(() => {});
+    markMine();
+
+    root.querySelectorAll<HTMLButtonElement>('.react').forEach((b) => b.addEventListener('click', async () => {
+      const kind = b.dataset.kind!;
+      if ((mine[page] || []).includes(kind)) return;
+      mine[page] = [...(mine[page] || []), kind]; localStorage.setItem(MINE, JSON.stringify(mine)); markMine();
+      b.classList.add('pop'); setTimeout(() => b.classList.remove('pop'), 400);
+      try {
+        const r = await fetch('/api/reactions', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ page, kind }) });
+        if (r.ok) setCounts((await r.json()).reactions);
+      } catch {}
+    }));
+
+    const form = root.querySelector<HTMLFormElement>('[data-form]')!;
+    const status = root.querySelector<HTMLElement>('[data-status]')!;
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const f = new FormData(form);
+      const btn = form.querySelector('button')!; btn.disabled = true; status.textContent = '';
+      try {
+        const r = await fetch('/api/comments', { method: 'POST', headers: { 'content-type': 'application/json' },
+          body: JSON.stringify({ page, name: f.get('name'), text: f.get('text'), website: f.get('website') }) });
+        const d = await r.json().catch(() => ({}));
+        if (r.ok && d.id) { addComment(d); form.reset(); }
+        else if (!r.ok) status.textContent = errors[d.error] || errors.network;
+      } catch { status.textContent = errors.network; }
+      btn.disabled = false;
+    });
+  });
+</script>
+
+<style>
+  .engage { margin-top: 40px; padding-top: 8px; border-top: 2px dashed var(--line); max-width: 720px; }
+  .reactions { display: flex; gap: 10px; flex-wrap: wrap; margin: 18px 0 8px; }
+  .react { display: inline-flex; align-items: center; gap: 6px; border: 1.5px solid var(--line); background: #fff; border-radius: 999px; padding: 8px 14px; font: inherit; font-weight: 700; cursor: pointer; transition: transform .15s, border-color .15s; }
+  .react:hover { border-color: var(--accent); }
+  .react[aria-pressed="true"] { background: var(--accent-soft); border-color: var(--accent); }
+  .react.pop { transform: scale(1.15); }
+  .emoji { font-size: 1.2rem; }
+  .count { color: var(--accent); }
+  .ccount { color: var(--muted); font-weight: 600; font-size: 1rem; }
+  .comments { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+  .comments :global(li) { background: #fff; border: 1.5px solid var(--line); border-radius: 16px; padding: 10px 14px; }
+  .comments :global(.chead) { display: flex; justify-content: space-between; gap: 8px; font-size: .9rem; }
+  .comments :global(p) { margin: 4px 0 0; white-space: pre-wrap; }
+  .cform { display: grid; gap: 8px; margin-top: 14px; }
+  .cform input, .cform textarea { font: inherit; border: 1.5px solid var(--line); border-radius: 14px; padding: 10px 12px; background: #fff; }
+  .cform .hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+  .row { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+  .btn { background: var(--accent); color: #fff; border: 0; border-radius: 999px; padding: 10px 20px; font: inherit; font-weight: 800; cursor: pointer; }
+  .btn:disabled { opacity: .5; }
+  .status { color: #c0392b; margin: 0; min-height: 1em; }
+</style>

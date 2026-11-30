@@ -25,6 +25,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 10.0.x
+
+      - name: Build the API (self-contained, no .NET needed on the server)
+        run: dotnet publish api/KChingu.Api -c Release -r linux-x64 --self-contained true -o api-out
+
       - uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -55,6 +62,19 @@ jobs:
           tar -C dist -czf - . | ssh root@"$SERVER_IP" "mkdir -p /var/www/koreakorean/releases/$RELEASE && tar -xzf - -C /var/www/koreakorean/releases/$RELEASE"
           scp deploy/setup.sh root@"$SERVER_IP":/var/www/koreakorean/setup.sh
 
+      - name: Install the API (comments, reactions)
+        timeout-minutes: 5
+        env:
+          ADMIN_TOKEN: ${{ secrets.KCHINGU_ADMIN_TOKEN }}
+        run: |
+          tar -C api-out -czf - . | ssh root@"$SERVER_IP" "mkdir -p /opt/kchingu-api/releases/$RELEASE && tar -xzf - -C /opt/kchingu-api/releases/$RELEASE"
+          scp deploy/setup-api.sh root@"$SERVER_IP":/opt/kchingu-api/setup-api.sh
+          if [ -n "$ADMIN_TOKEN" ]; then
+            # sent over stdin so it never appears in a command line or log
+            printf 'AdminToken=%s\n' "$ADMIN_TOKEN" | ssh root@"$SERVER_IP" 'umask 077; cat > /etc/kchingu-api.env'
+          fi
+          ssh root@"$SERVER_IP" "bash /opt/kchingu-api/setup-api.sh '$RELEASE'"
+
       - name: Switch to the new version
         run: ssh root@"$SERVER_IP" "bash /var/www/koreakorean/setup.sh '$DOMAIN' '$RELEASE' '$FALLBACK'"
 
@@ -70,3 +90,11 @@ jobs:
             exit 0
           fi
           echo "::error::Site is not reachable"; exit 1
+
+      - name: Check the API through the public address
+        run: |
+          for i in $(seq 1 10); do
+            if curl -fsS "https://$DOMAIN/api/health"; then echo " <- API reachable"; exit 0; fi
+            sleep 5
+          done
+          echo "::error::https://$DOMAIN/api/health is not answering"; exit 1

@@ -2,6 +2,7 @@
 import { render } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import Cover from './Cover.astro';
+import Engagement from './Engagement.astro';
 import WordCard from './WordCard.astro';
 import SpeakScript from './SpeakScript.astro';
 import { getCollection } from 'astro:content';
@@ -79,6 +80,7 @@ const jsonLd = {
     )}
 
     <p class="byline muted">— {AUTHOR}, {fmt(d.pubDate)}{d.updatedDate && <> · {fmt(d.updatedDate)}</>}</p>
+    <Engagement lang={lang} />
   </article>
   <SpeakScript />
 </Base>
