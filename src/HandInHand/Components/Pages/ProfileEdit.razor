@@ -22,7 +22,7 @@
         <label>Name to show <InputText @bind-Value="form.DisplayName" maxlength="30" /></label>
         <ValidationMessage For="() => form.DisplayName" />
 
-        <div class="row">
+        <div class="two-col">
             <label>Year of birth <InputNumber @bind-Value="form.BirthYear" /></label>
             <label>
                 I am
@@ -46,7 +46,7 @@
             </InputSelect>
         </label>
 
-        <div class="row">
+        <div class="two-col">
             <label>City <InputText @bind-Value="form.City" maxlength="60" /></label>
             <label>Country <InputText @bind-Value="form.Country" maxlength="60" /></label>
         </div>
@@ -113,6 +113,7 @@
     <section class="card">
         <h2>Account</h2>
         <p class="muted"><a href="Account/Manage">Email and password</a> · <a href="privacy">Privacy</a></p>
+        <p class="tip">📱 Use Hand in Hand like an app: on iPhone, tap Share → <strong>Add to Home Screen</strong>. On Android, tap ⋮ → <strong>Install app</strong>.</p>
         <a class="btn-ghost wide" href="Account/Manage/DeletePersonalData">Delete my account and all my data</a>
     </section>
 }
