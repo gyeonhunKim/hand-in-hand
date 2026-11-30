@@ -1,5 +1,5 @@
 import { defineCollection, z } from 'astro:content';
-import { glob } from 'astro/loaders';
+import { glob, file } from 'astro/loaders';
 
 /**
  * One review per title per language:
@@ -64,4 +64,21 @@ const events = defineCollection({
   }),
 });
 
-export const collections = { titles, availability, events };
+/**
+ * Korean words and phrases from the shows we review (all in one file).
+ *   src/content/words.json
+ */
+const words = defineCollection({
+  loader: file('src/content/words.json'),
+  schema: z.object({
+    korean: z.string(),
+    romanization: z.string(),           // Revised Romanization (+ common spelling)
+    meaning: z.object({ en: z.string(), ko: z.string() }),
+    explanation: z.object({ en: z.string(), ko: z.string() }),
+    example: z.object({ ko: z.string(), romanization: z.string(), en: z.string() }).optional(),
+    level: z.enum(['beginner', 'intermediate']).default('beginner'),
+    from: z.array(z.string()).default([]), // title slugs
+  }),
+});
+
+export const collections = { titles, availability, events, words };

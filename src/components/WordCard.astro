@@ -1,0 +1,23 @@
+---
+import { ui, href, type Lang } from '../i18n/ui';
+interface Props { lang: Lang; word: any; link?: boolean }
+const { lang, word, link = true } = Astro.props; const t = ui[lang]; const w = word.data;
+---
+<div class="word">
+  <div class="top">
+    <span class="ko" lang="ko">{w.korean}</span>
+    <button class="say" type="button" data-say={w.korean} hidden aria-label={`${t.listen}: ${w.korean}`}>🔊 {t.listen}</button>
+  </div>
+  <p class="rom">{w.romanization}</p>
+  <p class="mean">{w.meaning[lang]}</p>
+  {link && <a class="more" href={href(lang, `learn/${word.id}/`)}>{lang === 'en' ? `What does ${w.korean} mean? →` : `자세히 보기 →`}</a>}
+</div>
+<style>
+  .word { background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:14px 16px; }
+  .top { display:flex; justify-content:space-between; align-items:center; gap:8px; }
+  .ko { font-size:1.5rem; font-weight:800; }
+  .say { background:#ff6b5a22; color:var(--accent); border:0; border-radius:999px; padding:4px 10px; font:inherit; font-size:.8rem; cursor:pointer; }
+  .rom { margin:2px 0; color:var(--gold); font-size:.9rem; }
+  .mean { margin:4px 0 6px; }
+  .more { font-size:.85rem; }
+</style>

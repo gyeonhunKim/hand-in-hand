@@ -1,0 +1,54 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import WordCard from './WordCard.astro';
+import SpeakScript from './SpeakScript.astro';
+import { ui, href, SITE_NAME, type Lang } from '../i18n/ui';
+import { getTitles, slugOf } from '../lib/titles';
+interface Props { lang: Lang; word: any }
+const { lang, word } = Astro.props; const t = ui[lang]; const w = word.data;
+const shows = (await getTitles(lang)).filter((e) => w.from.includes(slugOf(e.id)));
+const related = (await getCollection('words')).filter((x) => x.id !== word.id && x.data.from.some((f: string) => w.from.includes(f))).slice(0, 6);
+const title = lang === 'en'
+  ? `What does ${w.korean} (${w.romanization.split(' ')[0]}) mean in Korean?`
+  : `${w.korean} 뜻과 쓰임새`;
+const jsonLd = {
+  '@context': 'https://schema.org', '@type': 'DefinedTerm', name: w.korean, alternateName: w.romanization,
+  description: w.meaning[lang], inDefinedTermSet: { '@type': 'DefinedTermSet', name: `${SITE_NAME} — ${t.learnTitle}` },
+};
+---
+<Base lang={lang} title={title} description={`${w.korean} (${w.romanization}): ${w.meaning[lang]}. ${w.explanation[lang].slice(0, 110)}…`} altPath={`learn/${word.id}/`} jsonLd={jsonLd}>
+  <p class="crumbs"><a href={href(lang, 'learn/')}>{t.learnTitle}</a></p>
+  <h1>{title}</h1>
+  <div class="main"><WordCard lang={lang} word={word} link={false} /></div>
+  <p class="explain">{w.explanation[lang]}</p>
+  {w.example && (
+    <div class="example">
+      <h2>{t.example}</h2>
+      <p class="ex-ko" lang="ko">{w.example.ko} <button class="say" type="button" data-say={w.example.ko} hidden>🔊</button></p>
+      <p class="rom">{w.example.romanization}</p>
+      <p>{w.example.en}</p>
+    </div>
+  )}
+  {shows.length > 0 && (
+    <section><h2>{t.heardIn}</h2>
+      <ul>{shows.map((s) => <li><a href={href(lang, `title/${slugOf(s.id)}/`)}>{s.data.title}</a></li>)}</ul>
+    </section>
+  )}
+  {related.length > 0 && (
+    <section><h2>{lang === 'en' ? 'More words from the same shows' : '같은 작품의 다른 표현'}</h2>
+      <div class="grid">{related.map((r) => <WordCard lang={lang} word={r} />)}</div>
+    </section>
+  )}
+  <SpeakScript />
+</Base>
+<style>
+  .crumbs { margin-top: 28px; font-size:.9rem; } .crumbs a { color: var(--muted); }
+  .main { max-width: 420px; }
+  .explain { font-size: 1.1rem; max-width: 720px; }
+  .example { background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:4px 18px 10px; max-width:720px; }
+  .ex-ko { font-size:1.3rem; font-weight:700; margin-bottom:0; }
+  .rom { color: var(--gold); margin: 2px 0; }
+  .say { background:#ff6b5a22; color:var(--accent); border:0; border-radius:999px; padding:2px 8px; cursor:pointer; }
+  .grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap:12px; }
+</style>

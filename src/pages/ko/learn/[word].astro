@@ -1,0 +1,9 @@
+---
+import { getCollection } from 'astro:content';
+import WordPage from '../../../components/WordPage.astro';
+export async function getStaticPaths() {
+  return (await getCollection('words')).map((word) => ({ params: { word: word.id }, props: { word } }));
+}
+const { word } = Astro.props;
+---
+<WordPage lang="ko" word={word} />

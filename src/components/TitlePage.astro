@@ -2,6 +2,9 @@
 import { render } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import Cover from './Cover.astro';
+import WordCard from './WordCard.astro';
+import SpeakScript from './SpeakScript.astro';
+import { getCollection } from 'astro:content';
 import { ui, AUTHOR, SITE_NAME, href, type Lang } from '../i18n/ui';
 import { services, countries } from '../data/services';
 import { getAvailability, hasTranslation, slugOf, stars } from '../lib/titles';
@@ -11,6 +14,7 @@ const slug = slugOf(entry.id);
 const { Content } = await render(entry);
 const avail = await getAvailability(slug);
 const translated = await hasTranslation(slug, lang);
+const words = (await getCollection('words')).filter((w) => w.data.from.includes(slug));
 const fmt = (x: Date) => x.toLocaleDateString(lang === 'en' ? 'en-GB' : 'ko-KR', { year: 'numeric', month: 'long', day: 'numeric' });
 
 // Structured data so search engines can show the score as a review snippet.
@@ -66,8 +70,17 @@ const jsonLd = {
 
     <div class="review"><Content /></div>
 
+    {words.length > 0 && (
+      <section class="learn">
+        <h2>🇰🇷 {t.learnFromShow}</h2>
+        <div class="words">{words.map((w) => <WordCard lang={lang} word={w} />)}</div>
+        <p><a href={href(lang, 'learn/')}>{t.allWords}</a></p>
+      </section>
+    )}
+
     <p class="byline muted">— {AUTHOR}, {fmt(d.pubDate)}{d.updatedDate && <> · {fmt(d.updatedDate)}</>}</p>
   </article>
+  <SpeakScript />
 </Base>
 
 <script>
@@ -96,6 +109,8 @@ const jsonLd = {
   .watch ul { list-style: none; padding: 0; display:flex; flex-wrap:wrap; gap: 10px; }
   .watch li a { display:inline-block; padding: 8px 14px; border-radius: 10px; background: var(--c); color: #fff; text-decoration: none; font-weight: 700; }
   .note { font-size: .8rem; color: var(--muted); }
+  .learn { margin-top: 36px; }
+  .words { display:grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap:12px; }
   .review { font-size: 1.05rem; max-width: 720px; }
   .review :global(h2) { border-bottom: 1px solid var(--line); padding-bottom: 6px; }
   .review :global(blockquote) { margin: 1em 0; padding: 10px 16px; background: var(--panel); border-left: 3px solid var(--gold); border-radius: 8px; }

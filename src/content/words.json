@@ -1,0 +1,130 @@
+[
+  {
+    "id": "gganbu",
+    "korean": "깐부",
+    "romanization": "kkanbu (often written gganbu)",
+    "meaning": { "en": "a partner who shares everything with you", "ko": "네 것 내 것 없이 다 나누는 단짝" },
+    "explanation": {
+      "en": "A childhood word from playing marbles and ddakji: your gganbu shares your marbles, your wins and your losses, with no \"mine\" and \"yours\". It's much stronger than \"friend\", which is why the marbles episode of Squid Game hits Korean viewers so hard.",
+      "ko": "구슬치기, 딱지치기 하던 시절의 말이에요. 구슬도, 이긴 것도, 진 것도 다 같이 나누는 사이. 그냥 \"친구\"보다 훨씬 깊은 말이라, 오징어 게임 구슬치기 편이 한국 시청자에게 유독 아팠어요."
+    },
+    "example": { "ko": "우리는 깐부잖아.", "romanization": "urineun kkanbujana.", "en": "We're gganbu, aren't we?" },
+    "level": "intermediate",
+    "from": ["squid-game"]
+  },
+  {
+    "id": "mugunghwa",
+    "korean": "무궁화 꽃이 피었습니다",
+    "romanization": "mugunghwa kkochi pieotseumnida",
+    "meaning": { "en": "\"The rose of Sharon has bloomed\" (the Korean Red Light, Green Light)", "ko": "한국판 \"Red Light, Green Light\" 놀이" },
+    "explanation": {
+      "en": "The chant from the first game in Squid Game. The mugunghwa (rose of Sharon) is South Korea's national flower, so the very first game quietly carries a layer about Korea itself. The English name \"Red Light, Green Light\" loses all of that.",
+      "ko": "오징어 게임 첫 번째 게임의 구호예요. 무궁화는 한국의 국화라서, 첫 게임부터 나라에 대한 은유가 숨어 있어요. 영어 이름 \"Red Light, Green Light\"로는 이 의미가 전부 사라져요."
+    },
+    "level": "intermediate",
+    "from": ["squid-game"]
+  },
+  {
+    "id": "hyeong",
+    "korean": "형",
+    "romanization": "hyeong (often written hyung)",
+    "meaning": { "en": "older brother (said by a male to an older male)", "ko": "남자가 나이 많은 남자를 부르는 말" },
+    "explanation": {
+      "en": "Men call an older man \"hyeong\", even if they're not related. Starting to call someone hyeong means you've become close. In survival shows, who calls whom hyeong tells you a lot about alliances.",
+      "ko": "남자가 나이 많은 남자를 부를 때 써요. 친형이 아니어도 가까워지면 \"형\"이라고 불러요. 서바이벌 예능에서는 누가 누구를 형이라고 부르는지가 연합 관계를 보여 주기도 해요."
+    },
+    "example": { "ko": "형, 우리 같이 가요.", "romanization": "hyeong, uri gachi gayo.", "en": "Hyung, let's go together." },
+    "from": ["squid-game", "the-devils-plan-dead-again"]
+  },
+  {
+    "id": "nuna",
+    "korean": "누나",
+    "romanization": "nuna (often written noona)",
+    "meaning": { "en": "older sister (said by a male to an older female)", "ko": "남자가 나이 많은 여자를 부르는 말" },
+    "explanation": {
+      "en": "What a man calls an older woman he's close to. Women use \"eonni\" for older women and \"oppa\" for older men.",
+      "ko": "남자가 친한 누나를 부를 때 써요. 여자는 나이 많은 여자를 \"언니\", 나이 많은 남자를 \"오빠\"라고 불러요."
+    },
+    "from": ["the-devils-plan-dead-again"]
+  },
+  {
+    "id": "sajangnim",
+    "korean": "사장님",
+    "romanization": "sajangnim",
+    "meaning": { "en": "boss / sir (literally \"company president\")", "ko": "사장님 (가게 주인이나 상대를 높여 부르는 말)" },
+    "explanation": {
+      "en": "Literally \"company president\", but Koreans use it for shop owners, bosses, or anyone they want to address politely. In Squid Game, Ali calls Sang-woo \"sajangnim\", which shows the respect and power gap between them.",
+      "ko": "원래는 회사 대표를 뜻하지만, 가게 주인이나 상대를 높여 부를 때 두루 써요. 오징어 게임에서 알리가 상우를 \"사장님\"이라고 부르는 건 두 사람 사이의 존중과 힘의 차이를 보여 줘요."
+    },
+    "from": ["squid-game"]
+  },
+  {
+    "id": "banmal",
+    "korean": "반말",
+    "romanization": "banmal",
+    "meaning": { "en": "casual (informal) speech", "ko": "친구끼리 쓰는 편한 말투" },
+    "explanation": {
+      "en": "Korean has polite speech (jondaenmal) and casual speech (banmal). Switching to banmal can mean \"we're close now\"... or be rude, if the other person didn't agree. Subtitles almost never show this, but Korean viewers notice every switch.",
+      "ko": "한국어에는 존댓말과 반말이 있어요. 반말로 바꾸는 건 \"우리 이제 친하지?\"라는 뜻일 수도, 상대가 원하지 않으면 무례함일 수도 있어요. 자막으로는 거의 안 보이지만 한국 시청자는 다 알아채요."
+    },
+    "example": { "ko": "우리 이제 말 놓을까?", "romanization": "uri ije mal noeulkka?", "en": "Shall we drop the formalities now?" },
+    "level": "intermediate",
+    "from": ["the-devils-plan-dead-again", "squid-game"]
+  },
+  {
+    "id": "baesin",
+    "korean": "배신",
+    "romanization": "baesin",
+    "meaning": { "en": "betrayal", "ko": "배신" },
+    "explanation": {
+      "en": "You'll hear it a lot in The Devil's Plan. \"Baesinhaetda\" means \"(someone) betrayed\". A survival show without baesin is no survival show.",
+      "ko": "데블스 플랜에서 정말 자주 나오는 말이에요. 배신 없는 서바이벌은 서바이벌이 아니죠."
+    },
+    "example": { "ko": "나를 배신했어?", "romanization": "nareul baesinhaesseo?", "en": "You betrayed me?" },
+    "from": ["the-devils-plan-dead-again", "squid-game"]
+  },
+  {
+    "id": "daebak",
+    "korean": "대박",
+    "romanization": "daebak",
+    "meaning": { "en": "awesome! / jackpot! / no way!", "ko": "대박" },
+    "explanation": {
+      "en": "Probably the most famous Korean slang word. It works for great news (\"daebak!\"), shock (\"daebak...\") or a big success. Tone of voice tells you which.",
+      "ko": "해외 팬들이 가장 많이 아는 한국어 중 하나예요. 좋은 소식, 놀라운 일, 큰 성공 모두에 써요. 말투로 뜻이 갈려요."
+    },
+    "example": { "ko": "와, 대박!", "romanization": "wa, daebak!", "en": "Wow, amazing!" }
+  },
+  {
+    "id": "jinjja",
+    "korean": "진짜",
+    "romanization": "jinjja",
+    "meaning": { "en": "really / for real", "ko": "진짜" },
+    "explanation": {
+      "en": "Use it as a question (\"jinjja?\" = really?) or to make something stronger (\"jinjja jaemisseo\" = it's really fun).",
+      "ko": "\"진짜?\"처럼 되묻거나, \"진짜 재밌어\"처럼 강조할 때 써요."
+    },
+    "example": { "ko": "이거 진짜 재밌어!", "romanization": "igeo jinjja jaemisseo!", "en": "This is really fun!" }
+  },
+  {
+    "id": "chingu",
+    "korean": "친구",
+    "romanization": "chingu",
+    "meaning": { "en": "friend", "ko": "친구" },
+    "explanation": {
+      "en": "The word in our name! In Korea, \"chingu\" usually means someone your own age; friends who are older become hyeong, nuna, oppa or eonni.",
+      "ko": "우리 사이트 이름에 들어간 단어예요! 한국에서 \"친구\"는 보통 동갑을 말하고, 나이가 많으면 형, 누나, 오빠, 언니가 돼요."
+    },
+    "example": { "ko": "우리 친구 하자!", "romanization": "uri chingu haja!", "en": "Let's be friends!" }
+  },
+  {
+    "id": "dalgona",
+    "korean": "달고나",
+    "romanization": "dalgona",
+    "meaning": { "en": "honeycomb toffee candy", "ko": "달고나" },
+    "explanation": {
+      "en": "Melted sugar and baking soda pressed flat with a shape stamped in the middle. Kids tried to cut out the shape without breaking it to win another one. Squid Game made it famous worldwide.",
+      "ko": "설탕과 소다로 만들고 가운데 모양을 찍은 과자예요. 모양대로 깨지 않고 떼어 내면 하나 더 받는 놀이였죠. 오징어 게임 덕분에 전 세계에서 유행했어요."
+    },
+    "from": ["squid-game"]
+  }
+]

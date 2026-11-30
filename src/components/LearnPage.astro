@@ -1,0 +1,29 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import WordCard from './WordCard.astro';
+import SpeakScript from './SpeakScript.astro';
+import { ui, type Lang } from '../i18n/ui';
+interface Props { lang: Lang }
+const { lang } = Astro.props; const t = ui[lang];
+const words = await getCollection('words');
+const levels = ['beginner', 'intermediate'] as const;
+---
+<Base lang={lang} title={t.learnTitle} description={t.learnLead} altPath="learn/">
+  <section class="hero"><h1>{t.learnTitle}</h1><p class="lead">{t.learnLead}</p></section>
+  {levels.map((lv) => {
+    const list = words.filter((w) => w.data.level === lv);
+    return list.length > 0 && (
+      <section>
+        <h2>{t.levels[lv]}</h2>
+        <div class="grid">{list.map((w) => <WordCard lang={lang} word={w} />)}</div>
+      </section>
+    );
+  })}
+  <SpeakScript />
+</Base>
+<style>
+  .hero { padding: 36px 0 0; }
+  .lead { color: var(--muted); font-size: 1.1rem; max-width: 680px; }
+  .grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap:12px; }
+</style>

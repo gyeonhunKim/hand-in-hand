@@ -32,6 +32,7 @@ const altUrl = altPath === null ? null : new URL(href(other, altPath ?? ''), Ast
       <nav>
         <a href={href(lang)}>{t.reviews}</a>
         <a href={href(lang, 'events/')}>{t.events}</a>
+        <a href={href(lang, 'learn/')}>{t.learn}</a>
         <a href={href(lang, 'about/')}>{t.about}</a>
         {altUrl && <a class="lang" href={altUrl.pathname} hreflang={other}>{t.switchLang}</a>}
       </nav>
