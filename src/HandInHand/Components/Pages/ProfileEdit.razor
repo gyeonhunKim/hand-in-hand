@@ -1,0 +1,185 @@
+@page "/profile"
+@attribute [Authorize]
+@inherits UserPageBase
+@inject MatchService Matches
+@using System.ComponentModel.DataAnnotations
+
+<PageTitle>My profile — Hand in Hand</PageTitle>
+
+<h1>@(isNew ? "Tell us who you are" : "My profile")</h1>
+<p class="muted">People will read this before they ever see you. Write like you talk.</p>
+
+@if (message is not null)
+{
+    <div class="notice @(messageIsError ? "error" : "")">@message</div>
+}
+
+<EditForm Model="form" OnValidSubmit="SaveAsync" FormName="profile">
+    <DataAnnotationsValidator />
+
+    <section class="card">
+        <h2>About you</h2>
+        <label>Name to show <InputText @bind-Value="form.DisplayName" maxlength="30" /></label>
+        <ValidationMessage For="() => form.DisplayName" />
+
+        <div class="row">
+            <label>Year of birth <InputNumber @bind-Value="form.BirthYear" /></label>
+            <label>
+                I am
+                <InputSelect @bind-Value="form.Gender">
+                    <option value="0">Choose…</option>
+                    <option value="@Gender.Woman">a woman</option>
+                    <option value="@Gender.Man">a man</option>
+                    <option value="@Gender.NonBinary">non-binary</option>
+                </InputSelect>
+            </label>
+        </div>
+        <ValidationMessage For="() => form.BirthYear" />
+        <ValidationMessage For="() => form.Gender" />
+
+        <label>
+            Show me
+            <InputSelect @bind-Value="form.ShowMe">
+                <option value="@ShowMe.Women">women</option>
+                <option value="@ShowMe.Men">men</option>
+                <option value="@ShowMe.Everyone">everyone</option>
+            </InputSelect>
+        </label>
+
+        <div class="row">
+            <label>City <InputText @bind-Value="form.City" maxlength="60" /></label>
+            <label>Country <InputText @bind-Value="form.Country" maxlength="60" /></label>
+        </div>
+
+        <label>A few words about you <InputTextArea @bind-Value="form.About" maxlength="500" rows="3" /></label>
+    </section>
+
+    <section class="card">
+        <h2>Your answers</h2>
+        <p class="muted">This is what people see first. There are no wrong answers, only honest ones.</p>
+        <label>@Profile.Prompts[0] <InputTextArea @bind-Value="form.Answer1" maxlength="300" rows="3" /></label>
+        <ValidationMessage For="() => form.Answer1" />
+        <label>@Profile.Prompts[1] <InputTextArea @bind-Value="form.Answer2" maxlength="300" rows="3" /></label>
+        <ValidationMessage For="() => form.Answer2" />
+        <label>@Profile.Prompts[2] <InputTextArea @bind-Value="form.Answer3" maxlength="300" rows="3" /></label>
+        <ValidationMessage For="() => form.Answer3" />
+    </section>
+
+    @if (isNew)
+    {
+        <label class="check">
+            <InputCheckbox @bind-Value="form.Agree" />
+            I am 18 or older, and I will treat people with respect.
+        </label>
+        <ValidationMessage For="() => form.Agree" />
+    }
+
+    <button type="submit" class="btn-primary wide" disabled="@busy">Save</button>
+</EditForm>
+
+@if (!isNew)
+{
+    <section class="card">
+        <h2>Your photos</h2>
+        <p class="muted">Nobody sees these until you both agree to show them. Hands come after a real conversation; your face comes last.</p>
+
+        <div class="photo-grid">
+            <div>
+                <h3>🤚 Your hand</h3>
+                <PhotoPreview OwnerId="@UserId" Kind="PhotoKind.Hand" HasPhoto="@(profile?.HandPhoto is not null)" Version="@version" />
+                <InputFile OnChange="e => UploadAsync(e, PhotoKind.Hand)" accept="image/*" />
+                <p class="tip">Tip: show the back of your hand, or your hands doing something you love: holding a pen, a cup, a guitar. Avoid close-ups of your palm and fingertips.</p>
+            </div>
+            <div>
+                <h3>🙂 Your face</h3>
+                <PhotoPreview OwnerId="@UserId" Kind="PhotoKind.Face" HasPhoto="@(profile?.FacePhoto is not null)" Version="@version" />
+                <InputFile OnChange="e => UploadAsync(e, PhotoKind.Face)" accept="image/*" />
+            </div>
+        </div>
+
+        @if (profile?.IsComplete == true)
+        {
+            <a class="btn-primary wide" href="discover">Start discovering →</a>
+        }
+        else
+        {
+            <p class="muted">Add both photos to appear in Discover.</p>
+        }
+    </section>
+}
+
+@code {
+    private ProfileForm form = new();
+    private Profile? profile;
+    private bool isNew = true, busy, messageIsError;
+    private string? message;
+    private int version;
+
+    protected override async Task LoadAsync()
+    {
+        profile = await Matches.GetProfileAsync(UserId);
+        isNew = profile is null;
+        if (profile is not null) form = ProfileForm.From(profile);
+    }
+
+    private async Task SaveAsync()
+    {
+        if (isNew && !form.Agree) { Show("Please confirm you are 18 or older.", true); return; }
+        busy = true;
+        try
+        {
+            await Matches.SaveProfileAsync(form.ToProfile(UserId));
+            var wasNew = isNew;
+            await LoadAsync();
+            Show(wasNew ? "Saved. Now add your photos below." : "Saved.", false);
+        }
+        catch (InvalidOperationException ex) { Show(ex.Message, true); }
+        finally { busy = false; }
+    }
+
+    private async Task UploadAsync(InputFileChangeEventArgs e, PhotoKind kind)
+    {
+        busy = true;
+        try
+        {
+            await using var stream = e.File.OpenReadStream(PhotoStore.MaxUploadBytes);
+            await Matches.SetPhotoAsync(UserId, kind, stream);
+            profile = await Matches.GetProfileAsync(UserId);
+            version++;
+            Show("Photo saved. It stays private until you both agree.", false);
+        }
+        catch (IOException) { Show("That photo is too large. Please use one under 10 MB.", true); }
+        catch (InvalidDataException ex) { Show(ex.Message, true); }
+        finally { busy = false; }
+    }
+
+    private void Show(string text, bool error) => (message, messageIsError) = (text, error);
+
+    private class ProfileForm
+    {
+        [Required(ErrorMessage = "Choose a name to show."), StringLength(30)] public string DisplayName { get; set; } = "";
+        [Range(1900, 2100, ErrorMessage = "Enter your year of birth.")] public int BirthYear { get; set; }
+        [Range(1, 3, ErrorMessage = "Please choose one.")] public Gender Gender { get; set; }
+        public ShowMe ShowMe { get; set; } = ShowMe.Everyone;
+        [StringLength(60)] public string City { get; set; } = "";
+        [StringLength(60)] public string Country { get; set; } = "";
+        [StringLength(500)] public string About { get; set; } = "";
+        [Required(ErrorMessage = "Please answer this one."), StringLength(300)] public string Answer1 { get; set; } = "";
+        [Required(ErrorMessage = "Please answer this one."), StringLength(300)] public string Answer2 { get; set; } = "";
+        [Required(ErrorMessage = "Please answer this one."), StringLength(300)] public string Answer3 { get; set; } = "";
+        public bool Agree { get; set; }
+
+        public static ProfileForm From(Profile p) => new()
+        {
+            DisplayName = p.DisplayName, BirthYear = p.BirthYear, Gender = p.Gender, ShowMe = p.ShowMe,
+            City = p.City, Country = p.Country, About = p.About, Answer1 = p.Answer1, Answer2 = p.Answer2, Answer3 = p.Answer3,
+        };
+
+        public Profile ToProfile(string userId) => new()
+        {
+            UserId = userId, DisplayName = DisplayName.Trim(), BirthYear = BirthYear, Gender = Gender, ShowMe = ShowMe,
+            City = City.Trim(), Country = Country.Trim(), About = About.Trim(),
+            Answer1 = Answer1.Trim(), Answer2 = Answer2.Trim(), Answer3 = Answer3.Trim(),
+        };
+    }
+}

@@ -1,0 +1,35 @@
+@page "/"
+@inject NavigationManager Nav
+@inject MatchService Matches
+
+<PageTitle>Hand in Hand — words first, faces last</PageTitle>
+
+<section class="hero">
+    <h1>Get to know someone<br />before you see their face.</h1>
+    <p class="lead">Hand in Hand is a dating app where looks come last.</p>
+
+    <ol class="steps">
+        <li><strong>Words</strong><span>Meet through what you think, love and believe.</span></li>
+        <li><strong>Hands</strong><span>After a real conversation, you both choose to show your hands.</span></li>
+        <li><strong>Faces</strong><span>Only when you both feel ready.</span></li>
+    </ol>
+
+    <div class="actions">
+        <a class="btn-primary" href="Account/Register">Create an account</a>
+        <a class="btn-ghost" href="Account/Login">I already have one</a>
+    </div>
+    <p class="fine">For adults 18+. Every step forward needs both people to agree.</p>
+</section>
+
+@code {
+    [CascadingParameter] private Task<Microsoft.AspNetCore.Components.Authorization.AuthenticationState>? AuthState { get; set; }
+
+    protected override async Task OnInitializedAsync()
+    {
+        var user = (await AuthState!).User;
+        if (user.Identity?.IsAuthenticated != true) return;
+        var id = user.FindFirst(System.Security.Claims.ClaimTypes.NameIdentifier)?.Value ?? "";
+        var profile = await Matches.GetProfileAsync(id);
+        Nav.NavigateTo(profile?.IsComplete == true ? "discover" : "profile");
+    }
+}

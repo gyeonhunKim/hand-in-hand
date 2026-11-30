@@ -1,0 +1,95 @@
+@page "/discover"
+@attribute [Authorize]
+@inherits UserPageBase
+@inject MatchService Matches
+
+<PageTitle>Discover — Hand in Hand</PageTitle>
+
+@if (loading)
+{
+    <p class="muted">Loading…</p>
+}
+else if (me?.IsComplete != true)
+{
+    <section class="card center">
+        <h2>Finish your profile first</h2>
+        <p class="muted">Answer the three questions and add your photos (they stay private) to start meeting people.</p>
+        <a class="btn-primary" href="profile">Complete my profile</a>
+    </section>
+}
+else
+{
+    @if (newMatchId is not null)
+    {
+        <div class="notice match">
+            💞 <strong>You both want to talk!</strong>
+            <a href="@($"chat/{newMatchId}")">Say hello →</a>
+        </div>
+    }
+
+    @if (candidate is null)
+    {
+        <section class="card center">
+            <h2>That's everyone for now</h2>
+            <p class="muted">New people join every day. Check your talks in the meantime.</p>
+            <a class="btn-ghost" href="matches">Go to my talks</a>
+        </section>
+    }
+    else
+    {
+        <article class="card person">
+            <header>
+                <h2>@candidate.DisplayName, @candidate.Age</h2>
+                <p class="muted">@Location(candidate)</p>
+            </header>
+
+            @if (!string.IsNullOrWhiteSpace(candidate.About))
+            {
+                <p class="about">@candidate.About</p>
+            }
+
+            @for (var i = 0; i < Profile.Prompts.Length; i++)
+            {
+                <div class="answer">
+                    <h3>@Profile.Prompts[i]</h3>
+                    <p>@Answer(candidate, i)</p>
+                </div>
+            }
+
+            <div class="locked">
+                <span>🤚 Hands appear after you talk</span>
+                <span>🙂 Face comes last</span>
+            </div>
+
+            <div class="actions split">
+                <button class="btn-ghost" disabled="@busy" @onclick="() => DecideAsync(false)">Not for me</button>
+                <button class="btn-primary" disabled="@busy" @onclick="() => DecideAsync(true)">I'd like to talk</button>
+            </div>
+        </article>
+    }
+}
+
+@code {
+    private Profile? me, candidate;
+    private bool loading = true, busy;
+    private int? newMatchId;
+
+    protected override async Task LoadAsync()
+    {
+        me = await Matches.GetProfileAsync(UserId);
+        candidate = await Matches.NextCandidateAsync(UserId);
+        loading = false;
+    }
+
+    private async Task DecideAsync(bool liked)
+    {
+        if (candidate is null) return;
+        busy = true;
+        newMatchId = await Matches.SwipeAsync(UserId, candidate.UserId, liked) ?? newMatchId;
+        candidate = await Matches.NextCandidateAsync(UserId);
+        busy = false;
+    }
+
+    private static string Location(Profile p) => string.Join(", ", new[] { p.City, p.Country }.Where(s => s.Length > 0));
+    private static string Answer(Profile p, int i) => i switch { 0 => p.Answer1, 1 => p.Answer2, _ => p.Answer3 };
+}

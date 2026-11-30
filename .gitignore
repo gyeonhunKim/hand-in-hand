@@ -1,0 +1,7 @@
+bin/
+obj/
+*.user
+.vs/
+# Local database and uploaded photos never go to git
+src/HandInHand/Data/app.db*
+src/HandInHand/Data/photos/

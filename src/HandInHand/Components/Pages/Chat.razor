@@ -1,0 +1,178 @@
+@page "/chat/{MatchId:int}"
+@attribute [Authorize]
+@inherits UserPageBase
+@implements IDisposable
+@inject MatchService Matches
+@inject ChatNotifier Notifier
+@inject NavigationManager Nav
+@inject IJSRuntime JS
+
+<PageTitle>@(other?.DisplayName ?? "Talk") — Hand in Hand</PageTitle>
+
+@if (match is null || other is null)
+{
+    <section class="card center">
+        <p class="muted">@(loaded ? "This talk is no longer available." : "Loading…")</p>
+        <a class="btn-ghost" href="matches">Back to my talks</a>
+    </section>
+}
+else
+{
+    <header class="chat-head">
+        <a href="matches" class="back">←</a>
+        <div>
+            <h1>@other.DisplayName, @other.Age</h1>
+            <ol class="stages">
+                <li class="@StageClass(RevealStage.Words)">Words</li>
+                <li class="@StageClass(RevealStage.Hands)">Hands</li>
+                <li class="@StageClass(RevealStage.Faces)">Faces</li>
+            </ol>
+        </div>
+        <button class="link-button" @onclick="() => showMenu = !showMenu">⋯</button>
+    </header>
+
+    @if (showMenu)
+    {
+        <section class="card menu">
+            <button class="btn-ghost wide" @onclick="UnmatchAsync">End this talk</button>
+            <label>Something wrong? Tell us (optional)
+                <textarea @bind="reportReason" maxlength="500" rows="2"></textarea>
+            </label>
+            <button class="btn-danger wide" @onclick="BlockAsync">Block and report</button>
+        </section>
+    }
+
+    @if (match.Stage >= RevealStage.Hands)
+    {
+        <div class="revealed">
+            <figure>
+                <PhotoPreview OwnerId="@other.UserId" Kind="PhotoKind.Hand" HasPhoto="true" />
+                <figcaption>@other.DisplayName's hand</figcaption>
+            </figure>
+            @if (match.Stage >= RevealStage.Faces)
+            {
+                <figure>
+                    <PhotoPreview OwnerId="@other.UserId" Kind="PhotoKind.Face" HasPhoto="true" />
+                    <figcaption>@other.DisplayName</figcaption>
+                </figure>
+            }
+        </div>
+    }
+
+    @if (match.Stage < RevealStage.Faces)
+    {
+        <div class="reveal-bar">
+            @if (match.IsReady(UserId))
+            {
+                <span>⏳ Waiting for @other.DisplayName to feel ready too.</span>
+            }
+            else
+            {
+                @if (match.IsReady(other.UserId))
+                {
+                    <span>💌 @other.DisplayName is ready to show @TheirThing.</span>
+                }
+                <button class="btn-primary" @onclick="RevealAsync">I'm ready to show @NextThing</button>
+            }
+            @if (revealHint is not null)
+            {
+                <small class="muted">@revealHint</small>
+            }
+        </div>
+    }
+
+    <section class="messages" id="messages">
+        @if (match.Messages.Count == 0)
+        {
+            <p class="muted center">Start with something from their answers. What made you curious?</p>
+        }
+        @foreach (var m in match.Messages)
+        {
+            <div class="bubble @(m.SenderId == UserId ? "mine" : "theirs")">
+                @m.Body
+                <time>@m.SentAt.ToLocalTime().ToString("HH:mm")</time>
+            </div>
+        }
+    </section>
+
+    <form class="composer" @onsubmit="SendAsync">
+        <input @bind="draft" @bind:event="oninput" placeholder="Write something real…" maxlength="1000" autocomplete="off" />
+        <button type="submit" class="btn-primary" disabled="@string.IsNullOrWhiteSpace(draft)">Send</button>
+    </form>
+}
+
+@code {
+    [Parameter] public int MatchId { get; set; }
+
+    private Match? match;
+    private Profile? other;
+    private bool loaded, showMenu;
+    private string draft = "", reportReason = "";
+    private string? revealHint;
+
+    private string NextThing => match?.Stage == RevealStage.Words ? "my hands" : "my face";
+    private string TheirThing => match?.Stage == RevealStage.Words ? "their hands" : "their face";
+
+    protected override async Task LoadAsync()
+    {
+        Notifier.MatchChanged += OnMatchChanged;
+        await RefreshAsync();
+    }
+
+    private async Task RefreshAsync()
+    {
+        match = await Matches.GetMatchAsync(MatchId, UserId);
+        if (match is { Closed: true }) match = null;
+        other = match is null ? null : await Matches.GetProfileAsync(match.OtherOf(UserId));
+        loaded = true;
+    }
+
+    private async Task OnMatchChanged(int changedId)
+    {
+        if (changedId != MatchId) return;
+        await InvokeAsync(async () =>
+        {
+            await RefreshAsync();
+            revealHint = null;
+            StateHasChanged();
+        });
+    }
+
+    private async Task SendAsync()
+    {
+        var text = draft;
+        draft = "";
+        await Matches.SendMessageAsync(MatchId, UserId, text);
+    }
+
+    private async Task RevealAsync() => revealHint = await Matches.RequestNextStageAsync(MatchId, UserId);
+
+    private async Task UnmatchAsync()
+    {
+        await Matches.UnmatchAsync(MatchId, UserId);
+        Nav.NavigateTo("matches");
+    }
+
+    private async Task BlockAsync()
+    {
+        await Matches.BlockAndReportAsync(MatchId, UserId, reportReason);
+        Nav.NavigateTo("matches");
+    }
+
+    private int renderedMessages = -1;
+
+    protected override async Task OnAfterRenderAsync(bool firstRender)
+    {
+        // Jump to the newest message when the chat opens or a message arrives.
+        var count = match?.Messages.Count ?? 0;
+        if (count != renderedMessages)
+        {
+            renderedMessages = count;
+            try { await JS.InvokeVoidAsync("hih.scrollToEnd"); } catch (JSDisconnectedException) { }
+        }
+    }
+
+    private string StageClass(RevealStage s) => match!.Stage == s ? "current" : match.Stage > s ? "done" : "";
+
+    public void Dispose() => Notifier.MatchChanged -= OnMatchChanged;
+}

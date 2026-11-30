@@ -1,0 +1,39 @@
+@inherits LayoutComponentBase
+
+<div class="shell">
+    <header class="topbar">
+        <a class="brand" href="">🤝 Hand in Hand</a>
+        <AuthorizeView>
+            <Authorized>
+                <form action="Account/Logout" method="post">
+                    <AntiforgeryToken />
+                    <input type="hidden" name="ReturnUrl" value="" />
+                    <button type="submit" class="link-button">Log out</button>
+                </form>
+            </Authorized>
+            <NotAuthorized>
+                <a href="Account/Login">Log in</a>
+            </NotAuthorized>
+        </AuthorizeView>
+    </header>
+
+    <main class="content">
+        @Body
+    </main>
+
+    <AuthorizeView>
+        <Authorized>
+            <nav class="tabbar">
+                <NavLink href="discover"><span>✨</span>Discover</NavLink>
+                <NavLink href="matches"><span>💬</span>Talks</NavLink>
+                <NavLink href="profile"><span>✍️</span>Me</NavLink>
+            </nav>
+        </Authorized>
+    </AuthorizeView>
+</div>
+
+<div id="blazor-error-ui" data-nosnippet>
+    Something went wrong.
+    <a href="." class="reload">Reload</a>
+    <span class="dismiss">🗙</span>
+</div>

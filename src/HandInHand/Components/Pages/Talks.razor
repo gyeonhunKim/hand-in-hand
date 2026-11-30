@@ -1,0 +1,50 @@
+@page "/matches"
+@attribute [Authorize]
+@inherits UserPageBase
+@inject MatchService Matches
+
+<PageTitle>Talks — Hand in Hand</PageTitle>
+
+<h1>Your talks</h1>
+
+@if (talks is null)
+{
+    <p class="muted">Loading…</p>
+}
+else if (talks.Count == 0)
+{
+    <section class="card center">
+        <p class="muted">No talks yet. When you and someone else both want to talk, they'll show up here.</p>
+        <a class="btn-primary" href="discover">Discover people</a>
+    </section>
+}
+else
+{
+    <ul class="talks">
+        @foreach (var t in talks)
+        {
+            <li>
+                <a href="@($"chat/{t.MatchId}")">
+                    <span class="avatar">@StageIcon(t.Stage)</span>
+                    <span class="talk-text">
+                        <strong>@t.Other.DisplayName</strong>
+                        <span class="muted">@(t.LastMessage ?? "Say hello 👋")</span>
+                    </span>
+                </a>
+            </li>
+        }
+    </ul>
+}
+
+@code {
+    private List<MatchSummary>? talks;
+
+    protected override async Task LoadAsync() => talks = await Matches.GetMatchesAsync(UserId);
+
+    private static string StageIcon(RevealStage s) => s switch
+    {
+        RevealStage.Words => "✍️",
+        RevealStage.Hands => "🤚",
+        _ => "🙂",
+    };
+}
