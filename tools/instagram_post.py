@@ -52,6 +52,13 @@ def main():
     if not TOKEN:
         print('::notice::IG_ACCESS_TOKEN is not set yet; nothing to do. See tools/INSTAGRAM-SETUP.md'); return
 
+    # Diagnose obviously wrong tokens without printing them (only the 4-letter type prefix and length).
+    kind = TOKEN[:4]
+    hint = {'IGAA': 'Instagram user token (correct type)', 'EAA': 'Facebook token (wrong type: need an Instagram-login token starting with IGAA)'}
+    print(f"Token check: starts with '{kind}', {len(TOKEN)} characters -> {hint.get(kind, hint.get(TOKEN[:3], 'unknown type'))}")
+    if any(c.isspace() for c in TOKEN) or TOKEN[:1] in '\'"':
+        print('::warning::The token contains spaces, line breaks or quotes. Paste only the token itself.')
+
     # Keep the 60-day token alive (works once the token is at least 24h old).
     try:
         r = urllib.request.urlopen(f'https://graph.instagram.com/refresh_access_token?grant_type=ig_refresh_token&access_token={TOKEN}', timeout=30)
