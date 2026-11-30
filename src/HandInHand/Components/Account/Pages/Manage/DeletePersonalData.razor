@@ -4,6 +4,7 @@
 @using Microsoft.AspNetCore.Identity
 @using HandInHand.Data
 
+@inject HandInHand.Services.MatchService Matches
 @inject UserManager<ApplicationUser> UserManager
 @inject SignInManager<ApplicationUser> SignInManager
 @inject IdentityRedirectManager RedirectManager
@@ -75,6 +76,8 @@
             return;
         }
 
+        // Remove photos, profile, matches and messages before the login itself.
+        await Matches.DeleteAllUserDataAsync(await UserManager.GetUserIdAsync(user));
         var result = await UserManager.DeleteAsync(user);
         if (!result.Succeeded)
         {

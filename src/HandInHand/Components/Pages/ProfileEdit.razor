@@ -108,6 +108,15 @@
     </section>
 }
 
+@if (!isNew)
+{
+    <section class="card">
+        <h2>Account</h2>
+        <p class="muted"><a href="Account/Manage">Email and password</a> · <a href="privacy">Privacy</a></p>
+        <a class="btn-ghost wide" href="Account/Manage/DeletePersonalData">Delete my account and all my data</a>
+    </section>
+}
+
 @code {
     private ProfileForm form = new();
     private Profile? profile;

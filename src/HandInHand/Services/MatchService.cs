@@ -231,5 +231,31 @@ public class MatchService(IDbContextFactory<ApplicationDbContext> dbFactory, Pho
         await notifier.NotifyAsync(matchId);
     }
 
+    /// <summary>
+    /// Right to erasure (GDPR): removes the member's photos, profile, likes, matches,
+    /// messages, blocks and reports. Called just before the login account is deleted.
+    /// </summary>
+    public async Task DeleteAllUserDataAsync(string userId)
+    {
+        await using var db = await dbFactory.CreateDbContextAsync();
+        var profile = await db.Profiles.FindAsync(userId);
+        if (profile is not null)
+        {
+            photos.Delete(profile.HandPhoto);
+            photos.Delete(profile.FacePhoto);
+            db.Profiles.Remove(profile);
+        }
+
+        var matchIds = await db.Matches.Where(m => m.UserAId == userId || m.UserBId == userId).Select(m => m.Id).ToListAsync();
+        await db.Messages.Where(m => matchIds.Contains(m.MatchId)).ExecuteDeleteAsync();
+        await db.Matches.Where(m => matchIds.Contains(m.Id)).ExecuteDeleteAsync();
+        await db.Swipes.Where(x => x.FromUserId == userId || x.ToUserId == userId).ExecuteDeleteAsync();
+        await db.Blocks.Where(b => b.BlockerId == userId || b.BlockedId == userId).ExecuteDeleteAsync();
+        await db.Reports.Where(r => r.ReporterId == userId || r.ReportedId == userId).ExecuteDeleteAsync();
+        await db.SaveChangesAsync();
+
+        foreach (var id in matchIds) await notifier.NotifyAsync(id);
+    }
+
     private static (string A, string B) Order(string x, string y) => string.CompareOrdinal(x, y) < 0 ? (x, y) : (y, x);
 }

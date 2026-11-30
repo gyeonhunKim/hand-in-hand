@@ -6,6 +6,8 @@ using HandInHand.Components.Account;
 using HandInHand.Data;
 using HandInHand.Services;
 using System.Security.Claims;
+using Microsoft.AspNetCore.DataProtection;
+using Microsoft.AspNetCore.HttpOverrides;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -43,6 +45,13 @@ builder.Services.AddIdentityCore<ApplicationUser>(options =>
 
 builder.Services.AddSingleton<IEmailSender<ApplicationUser>, IdentityNoOpEmailSender>();
 
+// Keep login cookies valid across restarts and deploys.
+if (builder.Configuration["DataProtection:KeysFolder"] is { Length: > 0 } keysFolder)
+    builder.Services.AddDataProtection().PersistKeysToFileSystem(new DirectoryInfo(keysFolder)).SetApplicationName("HandInHand");
+
+// Behind the Caddy reverse proxy: trust its X-Forwarded-Proto so the app knows requests are HTTPS.
+builder.Services.Configure<ForwardedHeadersOptions>(o => o.ForwardedHeaders = ForwardedHeaders.XForwardedFor | ForwardedHeaders.XForwardedProto);
+
 builder.Services.AddSingleton<PhotoStore>();
 builder.Services.AddSingleton<ChatNotifier>();
 builder.Services.AddScoped<MatchService>();
@@ -55,6 +64,8 @@ using (var scope = app.Services.CreateScope())
     if (app.Environment.IsDevelopment())
         await DevSeed.RunAsync(scope.ServiceProvider);
 }
+
+app.UseForwardedHeaders();
 
 // Configure the HTTP request pipeline.
 if (app.Environment.IsDevelopment())

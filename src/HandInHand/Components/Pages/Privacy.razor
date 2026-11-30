@@ -1,0 +1,48 @@
+@page "/privacy"
+@inject IConfiguration Config
+
+<PageTitle>Privacy — Hand in Hand</PageTitle>
+
+<h1>Privacy</h1>
+<p class="muted">Last updated: @Updated</p>
+
+<section class="card">
+    <h2>Who runs Hand in Hand</h2>
+    <p>Hand in Hand is run by @(Config["Operator:Name"] ?? "the Hand in Hand team"), based in Hungary (EU).
+       Contact: @if (Config["Operator:ContactEmail"] is { Length: > 0 } email) { <a href="mailto:@email">@email</a> } else { <span>see the account page</span> }</p>
+</section>
+
+<section class="card">
+    <h2>What we store, and why</h2>
+    <ul>
+        <li><strong>Your login</strong>: email address and a securely hashed password, to let you sign in.</li>
+        <li><strong>Your profile</strong>: name, year of birth, gender, who you want to meet, city, country, and your answers. Other members can read these, so they can decide whether to talk to you.</li>
+        <li><strong>Your photos</strong>: one hand photo and one face photo. Nobody else can see them until you and a match both agree. We remove location and camera data from every photo when you upload it.</li>
+        <li><strong>Your activity</strong>: who you chose to talk to, your matches and your messages, so the app can work.</li>
+        <li><strong>Safety reports and blocks</strong>, to keep members safe.</li>
+    </ul>
+    <p>We use this data only to run Hand in Hand. We do not sell it, and we do not show ads.</p>
+</section>
+
+<section class="card">
+    <h2>Where it is stored</h2>
+    <p>On a server in Germany (EU). Your data is processed under the EU General Data Protection Regulation (GDPR).</p>
+</section>
+
+<section class="card">
+    <h2>Your rights</h2>
+    <ul>
+        <li><strong>Delete everything</strong>: from <a href="profile">your profile</a>, choose "Delete my account and all my data". Your profile, photos, matches and messages are removed.</li>
+        <li><strong>Download your account data</strong> from <a href="Account/Manage/PersonalData">account settings</a>.</li>
+        <li>You can also ask us to see, correct or delete your data, and you can complain to your national data protection authority.</li>
+    </ul>
+</section>
+
+<section class="card">
+    <h2>Age</h2>
+    <p>Hand in Hand is only for people aged 18 or older.</p>
+</section>
+
+@code {
+    private const string Updated = "30 November 2026";
+}
