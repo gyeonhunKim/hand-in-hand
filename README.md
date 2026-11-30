@@ -16,4 +16,4 @@ npm run dev
 ```
 
 Every push to `main` deploys to the server; the site also rebuilds daily.
-The previous Hand in Hand dating app is kept in git history (tag `hand-in-hand-final`).
+The previous Hand in Hand dating app is kept on the `hand-in-hand-final` branch.
