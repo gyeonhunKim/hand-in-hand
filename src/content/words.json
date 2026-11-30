@@ -889,5 +889,575 @@
     "from": [
       "top5-korean-texting-abbreviations"
     ]
+  },
+  {
+    "id": "pyeonuijeom",
+    "korean": "편의점",
+    "romanization": "pyeonuijeom",
+    "meaning": {
+      "en": "convenience store",
+      "ko": "편의점"
+    },
+    "explanation": {
+      "en": "CU, GS25, 7-Eleven, emart24: Korea has a convenience store on almost every corner, many open 24 hours, often with tables and hot water for instant noodles.",
+      "ko": "거의 모든 골목에 있는 편의점. 24시간 여는 곳이 많고, 라면 먹을 테이블과 뜨거운 물도 있어요."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-korean-convenience-store"
+    ],
+    "example": {
+      "ko": "편의점 갈래?",
+      "romanization": "pyeonuijeom gallae?",
+      "en": "Wanna go to the convenience store?"
+    }
+  },
+  {
+    "id": "one-plus-one",
+    "korean": "원플러스원 (1+1)",
+    "romanization": "won peulleoseu won",
+    "meaning": {
+      "en": "buy one, get one free",
+      "ko": "하나 사면 하나 더"
+    },
+    "explanation": {
+      "en": "The most exciting sign in a Korean convenience store. 2+1 means buy two, get one free. Koreans plan snack runs around these deals.",
+      "ko": "편의점에서 가장 설레는 표시. 2+1은 두 개 사면 하나 더."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-korean-convenience-store"
+    ],
+    "example": {
+      "ko": "이거 원플러스원이야!",
+      "romanization": "igeo won peulleoseu woniya!",
+      "en": "This one's buy-one-get-one!"
+    }
+  },
+  {
+    "id": "samgakgimbap",
+    "korean": "삼각김밥",
+    "romanization": "samgakgimbap",
+    "meaning": {
+      "en": "triangle kimbap (rice ball wrapped in seaweed)",
+      "ko": "삼각김밥"
+    },
+    "explanation": {
+      "en": "A triangle of rice with a filling, wrapped in seaweed. The wrapper has numbered tabs: pull 1, then 2 and 3, and the seaweed stays crispy.",
+      "ko": "포장지의 1, 2, 3 순서대로 뜯으면 김이 바삭하게 남아요."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-korean-convenience-store"
+    ]
+  },
+  {
+    "id": "keomnamyeon",
+    "korean": "컵라면",
+    "romanization": "keomnamyeon",
+    "meaning": {
+      "en": "cup noodles",
+      "ko": "컵라면"
+    },
+    "explanation": {
+      "en": "Instant noodles in a cup. Pronounced \"keom-na-myeon\". Korean convenience stores have hot water dispensers so you can eat them right there.",
+      "ko": "발음은 [컴나면]. 편의점 온수기로 바로 먹을 수 있어요."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-korean-convenience-store"
+    ]
+  },
+  {
+    "id": "banana-uyu",
+    "korean": "바나나우유",
+    "romanization": "banana uyu",
+    "meaning": {
+      "en": "banana milk",
+      "ko": "바나나우유"
+    },
+    "explanation": {
+      "en": "The iconic banana-flavoured milk in the little round bottle, sold in Korea since the 1970s. Koreans drink it with a straw, often after a public bath.",
+      "ko": "1970년대부터 팔아 온 단지 모양 병의 바나나맛 우유. 목욕탕 다녀와서 마시는 게 국룰."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-korean-convenience-store"
+    ]
+  },
+  {
+    "id": "yeogiyo",
+    "korean": "여기요",
+    "romanization": "yeogiyo",
+    "meaning": {
+      "en": "excuse me! (calling staff)",
+      "ko": "여기요 (직원 부를 때)"
+    },
+    "explanation": {
+      "en": "Literally \"over here!\". In Korean restaurants you call the staff over; nobody will be offended. Raise your hand and say it clearly.",
+      "ko": "직원을 부를 때 쓰는 말. 한국 식당에서는 직원을 부르는 게 자연스러워요."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-korean-restaurant-phrases"
+    ],
+    "example": {
+      "ko": "여기요! 물 좀 주세요.",
+      "romanization": "yeogiyo! mul jom juseyo.",
+      "en": "Excuse me! Some water, please."
+    }
+  },
+  {
+    "id": "imo",
+    "korean": "이모",
+    "romanization": "imo",
+    "meaning": {
+      "en": "aunt (also: the lady running a restaurant)",
+      "ko": "이모"
+    },
+    "explanation": {
+      "en": "Literally your mother's sister, but Koreans also call the middle-aged women who run small restaurants \"이모\". It's warm and friendly.",
+      "ko": "원래 엄마의 자매지만, 식당 사장님이나 직원분을 친근하게 부를 때도 써요."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-korean-restaurant-phrases"
+    ],
+    "example": {
+      "ko": "이모, 여기 김치 좀 더 주세요!",
+      "romanization": "imo, yeogi gimchi jom deo juseyo!",
+      "en": "Imo, more kimchi please!"
+    }
+  },
+  {
+    "id": "masisseoyo",
+    "korean": "맛있어요",
+    "romanization": "masisseoyo",
+    "meaning": {
+      "en": "it's delicious",
+      "ko": "맛있어요"
+    },
+    "explanation": {
+      "en": "The phrase that makes Korean restaurant owners smile. Casual version: 맛있어 (masisseo). Super delicious: 진짜 맛있어요.",
+      "ko": "식당 사장님을 웃게 만드는 말. 친구끼리는 '맛있어'."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-korean-restaurant-phrases"
+    ],
+    "example": {
+      "ko": "진짜 맛있어요!",
+      "romanization": "jinjja masisseoyo!",
+      "en": "It's really delicious!"
+    }
+  },
+  {
+    "id": "gyesan",
+    "korean": "계산해 주세요",
+    "romanization": "gyesanhae juseyo",
+    "meaning": {
+      "en": "the bill, please",
+      "ko": "계산해 주세요"
+    },
+    "explanation": {
+      "en": "\"Please calculate it\". In many Korean restaurants you pay at the counter by the door, so you can also just walk up and say it there.",
+      "ko": "많은 한국 식당은 문 옆 카운터에서 계산해요."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-korean-restaurant-phrases"
+    ]
+  },
+  {
+    "id": "deol-maepge",
+    "korean": "덜 맵게 해 주세요",
+    "romanization": "deol maepge hae juseyo",
+    "meaning": {
+      "en": "make it less spicy, please",
+      "ko": "덜 맵게 해 주세요"
+    },
+    "explanation": {
+      "en": "덜 (less) + 맵게 (spicy). A lifesaver. \"Not spicy at all\" is 안 맵게 (an maepge).",
+      "ko": "덜(less) + 맵게. 아예 안 맵게는 '안 맵게'."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-korean-restaurant-phrases"
+    ]
+  },
+  {
+    "id": "kaltoe",
+    "korean": "칼퇴",
+    "romanization": "kaltoe",
+    "meaning": {
+      "en": "leaving work exactly on time",
+      "ko": "정시 퇴근"
+    },
+    "explanation": {
+      "en": "칼 (knife, as in \"sharp\") + 퇴근 (leaving work): leaving the second your shift ends. A small victory in Korean office culture.",
+      "ko": "칼같이 정시에 퇴근하는 것."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-korean-office-slang"
+    ],
+    "example": {
+      "ko": "오늘은 무조건 칼퇴!",
+      "romanization": "oneureun mujogeon kaltoe!",
+      "en": "I'm leaving right on time today, no matter what!"
+    }
+  },
+  {
+    "id": "yageun",
+    "korean": "야근",
+    "romanization": "yageun",
+    "meaning": {
+      "en": "overtime, working late",
+      "ko": "야근"
+    },
+    "explanation": {
+      "en": "Working late into the evening. The opposite of 칼퇴.",
+      "ko": "밤늦게까지 일하는 것. 칼퇴의 반대."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-korean-office-slang"
+    ],
+    "example": {
+      "ko": "오늘도 야근이야…",
+      "romanization": "oneuldo yageuniya…",
+      "en": "Working late again today…"
+    }
+  },
+  {
+    "id": "hoesik",
+    "korean": "회식",
+    "romanization": "hoesik",
+    "meaning": {
+      "en": "team dinner (with coworkers)",
+      "ko": "회식"
+    },
+    "explanation": {
+      "en": "A team dinner, often Korean BBQ, sometimes followed by 2차 (round two) and 3차 (round three): drinks, then karaoke.",
+      "ko": "팀 저녁 식사. 고기 먹고 2차, 3차까지 가기도 해요."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-korean-office-slang"
+    ],
+    "example": {
+      "ko": "오늘 회식 있어.",
+      "romanization": "oneul hoesik isseo.",
+      "en": "We have a team dinner today."
+    }
+  },
+  {
+    "id": "wolgeup-rupang",
+    "korean": "월급루팡",
+    "romanization": "wolgeup rupang",
+    "meaning": {
+      "en": "someone who gets paid but barely works",
+      "ko": "월급만 받아 가는 사람"
+    },
+    "explanation": {
+      "en": "월급 (salary) + 루팡 (Lupin, the famous thief): someone who \"steals\" their salary by doing very little. Usually said as a joke about yourself.",
+      "ko": "월급 + 루팡(괴도 뤼팽). 일은 안 하고 월급만 훔쳐 간다는 농담."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-korean-office-slang"
+    ]
+  },
+  {
+    "id": "bulgeum",
+    "korean": "불금",
+    "romanization": "bulgeum",
+    "meaning": {
+      "en": "\"fire Friday\": Friday night out",
+      "ko": "불타는 금요일"
+    },
+    "explanation": {
+      "en": "Short for 불타는 금요일, \"burning Friday\". The weekend has started and the night is young.",
+      "ko": "'불타는 금요일'의 줄임말."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-korean-office-slang"
+    ],
+    "example": {
+      "ko": "불금인데 뭐 해?",
+      "romanization": "bulgeuminde mwo hae?",
+      "en": "It's Friday night, what are you doing?"
+    }
+  },
+  {
+    "id": "seukin",
+    "korean": "스킨",
+    "romanization": "seukin",
+    "meaning": {
+      "en": "toner (in Korean, \"skin\")",
+      "ko": "스킨 (토너)"
+    },
+    "explanation": {
+      "en": "Confusing but true: Koreans often call toner \"스킨\" (skin). And lotion is often \"로션\". So \"스킨로션\" means toner + lotion, the classic basic set.",
+      "ko": "한국에서는 토너를 흔히 '스킨'이라고 불러요. 스킨로션은 토너+로션 세트."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-korean-skincare-label-words"
+    ]
+  },
+  {
+    "id": "aempeul",
+    "korean": "앰플",
+    "romanization": "aempeul",
+    "meaning": {
+      "en": "ampoule (concentrated serum)",
+      "ko": "앰플"
+    },
+    "explanation": {
+      "en": "A small, highly concentrated treatment, usually stronger than a serum. You use only a few drops.",
+      "ko": "세럼보다 농축된 고농도 제품. 몇 방울만 써요."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-korean-skincare-label-words"
+    ]
+  },
+  {
+    "id": "seonkeurim",
+    "korean": "선크림",
+    "romanization": "seonkeurim",
+    "meaning": {
+      "en": "sunscreen",
+      "ko": "선크림"
+    },
+    "explanation": {
+      "en": "Korean for sunscreen (\"sun cream\"). Koreans wear it every day, even in winter. Look for SPF and PA++++ on the label.",
+      "ko": "매일, 겨울에도 바르는 자외선 차단제. 라벨의 SPF와 PA 지수 확인."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-korean-skincare-label-words"
+    ]
+  },
+  {
+    "id": "subun",
+    "korean": "수분",
+    "romanization": "subun",
+    "meaning": {
+      "en": "moisture, hydration",
+      "ko": "수분"
+    },
+    "explanation": {
+      "en": "On a label, 수분 means the product is about hydration. 수분크림 (subun keurim) = moisturising cream.",
+      "ko": "라벨에 '수분'이 있으면 보습 제품. 수분크림."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-korean-skincare-label-words"
+    ]
+  },
+  {
+    "id": "mibaek",
+    "korean": "미백",
+    "romanization": "mibaek",
+    "meaning": {
+      "en": "brightening (for dark spots)",
+      "ko": "미백"
+    },
+    "explanation": {
+      "en": "Usually translated as \"whitening\", but on Korean products it means a brightening function: evening out dark spots and dullness.",
+      "ko": "보통 '화이트닝'으로 번역되지만, 기미나 칙칙함을 개선하는 '브라이트닝' 기능을 말해요."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-korean-skincare-label-words"
+    ]
+  },
+  {
+    "id": "noraebang",
+    "korean": "노래방",
+    "romanization": "noraebang",
+    "meaning": {
+      "en": "karaoke room",
+      "ko": "노래방"
+    },
+    "explanation": {
+      "en": "노래 (song) + 방 (room): a private karaoke room for you and your friends. A core part of Korean nightlife.",
+      "ko": "노래 + 방. 친구끼리 들어가는 개인 노래방."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-noraebang-korean"
+    ],
+    "example": {
+      "ko": "노래방 가자!",
+      "romanization": "noraebang gaja!",
+      "en": "Let's go to karaoke!"
+    }
+  },
+  {
+    "id": "coin-noraebang",
+    "korean": "코인노래방",
+    "romanization": "koin noraebang",
+    "meaning": {
+      "en": "coin karaoke (pay per song)",
+      "ko": "코인노래방"
+    },
+    "explanation": {
+      "en": "A tiny booth where you pay per song instead of per hour. Perfect for one or two people, or for singing alone.",
+      "ko": "시간이 아니라 곡당 결제하는 작은 노래방. 혼코노(혼자 코인노래방)도 많아요."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-noraebang-korean"
+    ]
+  },
+  {
+    "id": "aechanggok",
+    "korean": "애창곡",
+    "romanization": "aechanggok",
+    "meaning": {
+      "en": "your go-to karaoke song",
+      "ko": "자주 부르는 노래"
+    },
+    "explanation": {
+      "en": "The song you always sing at karaoke, the one you can nail. Koreans will ask: \"애창곡이 뭐야?\"",
+      "ko": "노래방에서 늘 부르는 나만의 노래."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-noraebang-korean"
+    ],
+    "example": {
+      "ko": "네 애창곡 뭐야?",
+      "romanization": "ne aechanggok mwoya?",
+      "en": "What's your go-to karaoke song?"
+    }
+  },
+  {
+    "id": "goeum",
+    "korean": "고음",
+    "romanization": "goeum",
+    "meaning": {
+      "en": "high notes",
+      "ko": "고음"
+    },
+    "explanation": {
+      "en": "The high note everyone waits for. Hitting it gets cheers; missing it gets even louder laughter.",
+      "ko": "모두가 기다리는 고음. 성공하면 박수, 실패하면 더 큰 웃음."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-noraebang-korean"
+    ]
+  },
+  {
+    "id": "taembeorin",
+    "korean": "탬버린",
+    "romanization": "taembeorin",
+    "meaning": {
+      "en": "tambourine",
+      "ko": "탬버린"
+    },
+    "explanation": {
+      "en": "Every Korean karaoke room has tambourines. If you don't want to sing, you're on tambourine duty.",
+      "ko": "노래 안 부르는 사람은 탬버린 담당."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-noraebang-korean"
+    ]
+  },
+  {
+    "id": "eungwonbong",
+    "korean": "응원봉",
+    "romanization": "eungwonbong",
+    "meaning": {
+      "en": "official lightstick",
+      "ko": "응원봉"
+    },
+    "explanation": {
+      "en": "Each K-pop group has its own official lightstick with a unique design. At concerts they light up and change colour together.",
+      "ko": "그룹마다 디자인이 다른 공식 응원봉. 콘서트에서 다 같이 색이 바뀌어요."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-kpop-fandom-culture"
+    ]
+  },
+  {
+    "id": "eungwonbeop",
+    "korean": "응원법",
+    "romanization": "eungwonbeop",
+    "meaning": {
+      "en": "official fan chant",
+      "ko": "응원법"
+    },
+    "explanation": {
+      "en": "The official chant fans shout during songs, often the members' names in order. Agencies release a guide before comebacks.",
+      "ko": "노래 중간에 멤버 이름 등을 외치는 공식 응원 구호."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-kpop-fandom-culture"
+    ]
+  },
+  {
+    "id": "poka",
+    "korean": "포카",
+    "romanization": "poka",
+    "meaning": {
+      "en": "photocard",
+      "ko": "포토카드"
+    },
+    "explanation": {
+      "en": "Short for 포토카드 (photocard): a random member card inside albums. Fans trade them to get their bias.",
+      "ko": "앨범에 랜덤으로 들어 있는 멤버 카드. 최애 포카를 얻으려고 교환해요."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-kpop-fandom-culture"
+    ],
+    "example": {
+      "ko": "최애 포카 나왔어!",
+      "romanization": "choeae poka nawasseo!",
+      "en": "I got my bias's photocard!"
+    }
+  },
+  {
+    "id": "saengil-cafe",
+    "korean": "생일카페",
+    "romanization": "saengil kape (saengka)",
+    "meaning": {
+      "en": "birthday café event",
+      "ko": "생일카페 (생카)"
+    },
+    "explanation": {
+      "en": "Fans decorate a café for an idol's birthday with photos and banners and hand out free goodies. Short form: 생카.",
+      "ko": "팬들이 아이돌 생일에 카페를 꾸미고 굿즈를 나눠 주는 이벤트. 줄여서 생카."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-kpop-fandom-culture"
+    ]
+  },
+  {
+    "id": "fandom-name",
+    "korean": "팬덤명",
+    "romanization": "paendeommyeong",
+    "meaning": {
+      "en": "official fandom name",
+      "ko": "팬덤 이름"
+    },
+    "explanation": {
+      "en": "Every K-pop group's fans have an official name: ARMY for BTS, BLINK for BLACKPINK, ONCE for TWICE.",
+      "ko": "그룹마다 공식 팬덤 이름이 있어요. 방탄은 아미, 블랙핑크는 블링크, 트와이스는 원스."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-kpop-fandom-culture"
+    ]
   }
 ]

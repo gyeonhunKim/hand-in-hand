@@ -6,7 +6,8 @@ const langOf = (id: string) => id.split('/')[1] as Lang;
 
 /** Published posts in one language, newest first (drafts only in `npm run dev`). */
 export async function getPosts(lang: Lang, filter: (d: any) => boolean = () => true) {
-  const now = new Date();
+  // SITE_NOW lets you preview the site as of a future date (e.g. SITE_NOW=2026-12-05).
+  const now = process.env.SITE_NOW ? new Date(process.env.SITE_NOW) : new Date();
   const all = await getCollection('posts', ({ id, data }) =>
     langOf(id) === lang && (import.meta.env.DEV || (!data.draft && data.pubDate <= now)) && filter(data));
   return all.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
