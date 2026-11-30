@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 # Runs ON THE SERVER (as root) on every deploy. Safe to run repeatedly.
-# Usage: setup.sh <domain> <release-folder-name>
+# Usage: setup.sh <domain> <release-folder-name> [fallback-domain]
 set -euo pipefail
-DOMAIN="$1"; RELEASE="$2"; ROOT=/var/www/koreakorean
+DOMAIN="$1"; RELEASE="$2"; FALLBACK="${3:-}"; ROOT=/var/www/koreakorean
 export DEBIAN_FRONTEND=noninteractive
 
 command -v caddy >/dev/null || { apt-get update -q && apt-get install -y -q caddy; }
@@ -15,19 +15,39 @@ fi
 ln -sfn "$ROOT/releases/$RELEASE" "$ROOT/current"
 chmod -R a+rX "$ROOT/releases/$RELEASE"
 
-cat > /etc/caddy/Caddyfile <<CADDY
-$DOMAIN {
-    encode gzip
+# Does DOMAIN already point at this server? Then the old address can redirect to it.
+MY_IP=$(curl -fsS -4 --max-time 5 https://ifconfig.me 2>/dev/null || hostname -I | awk '{print $1}')
+DNS_IP=$(getent ahostsv4 "$DOMAIN" | awk 'NR==1{print $1}' || true)
+
+SITE_BLOCK="    encode gzip
     root * $ROOT/current
     file_server
     handle_errors {
         rewrite * /404.html
         file_server
     }
-    header /_astro/* Cache-Control "public, max-age=31536000, immutable"
-}
-CADDY
+    header /_astro/* Cache-Control \"public, max-age=31536000, immutable\""
+
+{
+  echo "$DOMAIN {"
+  echo "$SITE_BLOCK"
+  echo "}"
+  echo "www.$DOMAIN {"
+  echo "    redir https://$DOMAIN{uri} permanent"
+  echo "}"
+  if [ -n "$FALLBACK" ]; then
+    echo "$FALLBACK {"
+    if [ -n "$DNS_IP" ] && [ "$DNS_IP" = "$MY_IP" ]; then
+      echo "    redir https://$DOMAIN{uri} permanent"
+    else
+      echo "$SITE_BLOCK"
+    fi
+    echo "}"
+  fi
+} > /etc/caddy/Caddyfile
+
+caddy validate --config /etc/caddy/Caddyfile --adapter caddyfile >/dev/null
 systemctl reload caddy 2>/dev/null || systemctl restart caddy
 
 ls -1dt "$ROOT"/releases/*/ | tail -n +4 | xargs -r rm -rf
-echo "Deployed $RELEASE to https://$DOMAIN"
+echo "Deployed $RELEASE. $DOMAIN resolves to: ${DNS_IP:-nothing yet} (this server: $MY_IP)"

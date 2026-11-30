@@ -1,4 +1,4 @@
-# KoreaKorean
+# KChingu (kchingu.net)
 
 K-dramas, films and K-culture from a Korean living in Europe:
 where to watch legally (by country), reviews, what the subtitles miss, Korea vs. the world,

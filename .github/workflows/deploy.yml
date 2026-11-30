@@ -14,7 +14,9 @@ concurrency:
 
 env:
   SERVER_IP: 116.203.177.11
-  DOMAIN: 116-203-177-11.sslip.io
+  DOMAIN: kchingu.net
+  # Old numeric address: keeps working until kchingu.net is live, then redirects there.
+  FALLBACK: 116-203-177-11.sslip.io
 
 jobs:
   deploy:
@@ -52,12 +54,17 @@ jobs:
           scp deploy/setup.sh root@"$SERVER_IP":/var/www/koreakorean/setup.sh
 
       - name: Switch to the new version
-        run: ssh root@"$SERVER_IP" "bash /var/www/koreakorean/setup.sh '$DOMAIN' '$RELEASE'"
+        run: ssh root@"$SERVER_IP" "bash /var/www/koreakorean/setup.sh '$DOMAIN' '$RELEASE' '$FALLBACK'"
 
       - name: Check the public address
         run: |
           for i in $(seq 1 20); do
-            if curl -fsS "https://$DOMAIN/" | grep -q KoreaKorean; then echo "Live: https://$DOMAIN"; exit 0; fi
+            if curl -fsS "https://$DOMAIN/" | grep -q KChingu; then echo "Live: https://$DOMAIN"; exit 0; fi
             sleep 6
           done
-          echo "::error::https://$DOMAIN is not serving the site"; exit 1
+          # The new domain may still be waiting for DNS; the old address must still work.
+          if curl -fsS "https://$FALLBACK/" | grep -q KChingu; then
+            echo "::warning::https://$DOMAIN is not reachable yet (DNS not set or certificate pending). Site is live on https://$FALLBACK"
+            exit 0
+          fi
+          echo "::error::Site is not reachable"; exit 1

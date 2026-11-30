@@ -1,13 +1,14 @@
 export type Lang = 'en' | 'ko';
 
 // Working name: change it here and it changes everywhere.
-export const SITE_NAME = 'KoreaKorean';
+export const SITE_NAME = 'KChingu';
+export const SITE_DOMAIN = 'kchingu.net';
 export const AUTHOR = 'Gyeonghun Kim';
 export const CONTACT_EMAIL = 'gyeonghun657@gmail.com';
 
 export const ui = {
   en: {
-    tagline: 'K-dramas, films and K-culture, from a Korean living in Europe. Where to watch legally, what the subtitles miss, and how Korea really reacted.',
+    tagline: 'Your Korean chingu (friend) in Europe 👋 K-dramas, shows & K-culture: where to watch legally, what the subtitles miss, how Korea really reacted, and K-pop parties near you.',
     searchPlaceholder: 'Search a title (English or Korean)…',
     myCountry: 'My country',
     allTypes: 'All', drama: 'Drama', movie: 'Movie', variety: 'Variety',
@@ -35,7 +36,7 @@ export const ui = {
     eventsNote: 'Dates and details can change. Always check the official page before you go.',
   },
   ko: {
-    tagline: '유럽에 사는 한국인이 소개하는 K-드라마, 영화, K-컬처. 합법적으로 어디서 보는지, 자막이 놓친 것, 그리고 한국의 진짜 반응까지.',
+    tagline: '유럽 사는 한국인 친구가 알려주는 K-드라마, 예능, K-컬처 👋 합법적으로 어디서 보는지, 자막이 놓친 것, 한국의 진짜 반응, 그리고 근처 K-pop 파티까지.',
     searchPlaceholder: '작품 검색 (한국어 또는 영어)…',
     myCountry: '내 나라',
     allTypes: '전체', drama: '드라마', movie: '영화', variety: '예능',
