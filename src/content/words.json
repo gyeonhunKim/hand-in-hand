@@ -1839,5 +1839,484 @@
     "from": [
       "top5-korean-year-end-new-year"
     ]
+  },
+  {
+    "id": "yeokgwon",
+    "korean": "여권",
+    "romanization": "yeokgwon",
+    "meaning": {
+      "en": "passport",
+      "ko": "여권"
+    },
+    "explanation": {
+      "en": "You'll need it at the airport, at hotels, and for tax-free shopping in Korea.",
+      "ko": "공항, 호텔, 면세 쇼핑할 때 필요해요."
+    },
+    "level": "beginner",
+    "from": [
+      "korea-travel-k-eta-2027"
+    ],
+    "example": {
+      "ko": "여권 보여 주세요.",
+      "romanization": "yeokgwon boyeo juseyo.",
+      "en": "Please show your passport."
+    }
+  },
+  {
+    "id": "ipguk",
+    "korean": "입국",
+    "romanization": "ipguk",
+    "meaning": {
+      "en": "entry (into a country)",
+      "ko": "입국"
+    },
+    "explanation": {
+      "en": "입 (enter) + 국 (country). The sign you follow after landing at Incheon Airport. The opposite, leaving, is 출국 (chulguk).",
+      "ko": "들어올 입 + 나라 국. 나갈 때는 '출국'."
+    },
+    "level": "beginner",
+    "from": [
+      "korea-travel-k-eta-2027"
+    ]
+  },
+  {
+    "id": "gonghang",
+    "korean": "공항",
+    "romanization": "gonghang",
+    "meaning": {
+      "en": "airport",
+      "ko": "공항"
+    },
+    "explanation": {
+      "en": "Seoul's main airport is 인천국제공항 (Incheon International Airport). 김포공항 (Gimpo) is closer to the city.",
+      "ko": "서울의 대표 공항은 인천국제공항, 시내와 가까운 곳은 김포공항."
+    },
+    "level": "beginner",
+    "from": [
+      "korea-travel-k-eta-2027"
+    ],
+    "example": {
+      "ko": "공항까지 얼마나 걸려요?",
+      "romanization": "gonghangkkaji eolmana geollyeoyo?",
+      "en": "How long does it take to the airport?"
+    }
+  },
+  {
+    "id": "daesang",
+    "korean": "대상",
+    "romanization": "daesang",
+    "meaning": {
+      "en": "grand prize (the top award)",
+      "ko": "대상"
+    },
+    "explanation": {
+      "en": "The biggest award at Korean music and drama award shows, like Artist of the Year. Winning a 대상 is the dream of every K-pop group.",
+      "ko": "시상식의 가장 큰 상. 모든 그룹의 꿈."
+    },
+    "level": "beginner",
+    "from": [
+      "korean-music-award-shows-explained"
+    ]
+  },
+  {
+    "id": "bonsang",
+    "korean": "본상",
+    "romanization": "bonsang",
+    "meaning": {
+      "en": "main award (given to several artists)",
+      "ko": "본상"
+    },
+    "explanation": {
+      "en": "Usually given to around ten artists each year. A 본상 says \"you were one of the year's best\"; the 대상 goes to the best of the best.",
+      "ko": "해마다 여러 팀이 받는 상. 대상은 그중 최고."
+    },
+    "level": "beginner",
+    "from": [
+      "korean-music-award-shows-explained"
+    ]
+  },
+  {
+    "id": "sininsang",
+    "korean": "신인상",
+    "romanization": "sininsang",
+    "meaning": {
+      "en": "rookie of the year",
+      "ko": "신인상"
+    },
+    "explanation": {
+      "en": "The award for the best new artist. Every group can only win it once, in their debut year.",
+      "ko": "그해 데뷔한 팀만 받을 수 있는 상."
+    },
+    "level": "beginner",
+    "from": [
+      "korean-music-award-shows-explained"
+    ]
+  },
+  {
+    "id": "hangeul",
+    "korean": "한글",
+    "romanization": "hangeul",
+    "meaning": {
+      "en": "the Korean alphabet",
+      "ko": "한글"
+    },
+    "explanation": {
+      "en": "Created in the 15th century under King Sejong so that everyone could read and write. Korea celebrates it on 9 October, Hangul Day (한글날).",
+      "ko": "세종대왕이 백성 누구나 읽고 쓸 수 있게 만든 글자. 10월 9일은 한글날."
+    },
+    "level": "beginner",
+    "from": [
+      "learn-hangul-30-minutes"
+    ]
+  },
+  {
+    "id": "jaeum",
+    "korean": "자음",
+    "romanization": "jaeum",
+    "meaning": {
+      "en": "consonant",
+      "ko": "자음"
+    },
+    "explanation": {
+      "en": "Korean has 14 basic consonants, like ㄱ, ㄴ, ㄷ. Their shapes copy the shape of your mouth and tongue when you say them.",
+      "ko": "기본 자음은 14개. 소리 낼 때 입과 혀 모양을 본떴어요."
+    },
+    "level": "beginner",
+    "from": [
+      "learn-hangul-30-minutes"
+    ]
+  },
+  {
+    "id": "moeum",
+    "korean": "모음",
+    "romanization": "moeum",
+    "meaning": {
+      "en": "vowel",
+      "ko": "모음"
+    },
+    "explanation": {
+      "en": "Basic vowels are built from three ideas: a dot (the sky), a flat line (the earth) and a vertical line (a person).",
+      "ko": "하늘(·), 땅(ㅡ), 사람(ㅣ)을 본떠 만든 모음."
+    },
+    "level": "beginner",
+    "from": [
+      "learn-hangul-30-minutes"
+    ]
+  },
+  {
+    "id": "keullenjing",
+    "korean": "클렌징",
+    "romanization": "keullenjing",
+    "meaning": {
+      "en": "cleansing",
+      "ko": "클렌징"
+    },
+    "explanation": {
+      "en": "Korean routines often start with \"double cleansing\": an oil cleanser to melt makeup and sunscreen, then a foam cleanser.",
+      "ko": "오일로 한 번, 폼으로 한 번. '이중 세안'으로 시작해요."
+    },
+    "level": "beginner",
+    "from": [
+      "korean-skincare-routine-order"
+    ]
+  },
+  {
+    "id": "esenseu",
+    "korean": "에센스",
+    "romanization": "esenseu",
+    "meaning": {
+      "en": "essence (a light, watery skincare layer)",
+      "ko": "에센스"
+    },
+    "explanation": {
+      "en": "A lightweight layer between toner and serum. Many Koreans say it's the heart of the routine.",
+      "ko": "토너와 세럼 사이에 바르는 가벼운 제품."
+    },
+    "level": "beginner",
+    "from": [
+      "korean-skincare-routine-order"
+    ]
+  },
+  {
+    "id": "mogong",
+    "korean": "모공",
+    "romanization": "mogong",
+    "meaning": {
+      "en": "pores",
+      "ko": "모공"
+    },
+    "explanation": {
+      "en": "You'll see 모공 on many Korean products, especially toners and pads that promise to make pores look smaller.",
+      "ko": "모공 케어 제품이 정말 많아요."
+    },
+    "level": "beginner",
+    "from": [
+      "korean-skincare-routine-order"
+    ]
+  },
+  {
+    "id": "ssi",
+    "korean": "씨",
+    "romanization": "ssi",
+    "meaning": {
+      "en": "Mr./Ms. (polite, after a name)",
+      "ko": "~씨"
+    },
+    "explanation": {
+      "en": "Add 씨 after someone's full name or first name to be polite: 지민 씨. Never use it with your own name, and not for your boss (use 님 instead).",
+      "ko": "이름 뒤에 붙이는 존칭. 자기 이름이나 윗사람에게는 쓰지 않아요."
+    },
+    "level": "beginner",
+    "from": [
+      "korean-honorifics-oppa-unnie-ssi"
+    ],
+    "example": {
+      "ko": "민지 씨, 안녕하세요!",
+      "romanization": "minji ssi, annyeonghaseyo!",
+      "en": "Hello, Minji!"
+    }
+  },
+  {
+    "id": "seonbae",
+    "korean": "선배",
+    "romanization": "seonbae",
+    "meaning": {
+      "en": "senior (at school or work)",
+      "ko": "선배"
+    },
+    "explanation": {
+      "en": "Someone who started school or work before you. The person who started after you is your 후배 (hubae). Very common in school K-dramas.",
+      "ko": "나보다 먼저 학교나 회사에 들어온 사람. 반대는 후배."
+    },
+    "level": "beginner",
+    "from": [
+      "korean-honorifics-oppa-unnie-ssi"
+    ]
+  },
+  {
+    "id": "eonni",
+    "korean": "언니",
+    "romanization": "eonni",
+    "meaning": {
+      "en": "older sister (said by a female)",
+      "ko": "언니"
+    },
+    "explanation": {
+      "en": "What a woman calls an older woman she's close to. Also used for friendly shop staff or influencers.",
+      "ko": "여자가 친한 언니를 부를 때. 친근하게 점원에게도 써요."
+    },
+    "level": "beginner",
+    "from": [
+      "korean-honorifics-oppa-unnie-ssi"
+    ]
+  },
+  {
+    "id": "oppa",
+    "korean": "오빠",
+    "romanization": "oppa",
+    "meaning": {
+      "en": "older brother (said by a female)",
+      "ko": "오빠"
+    },
+    "explanation": {
+      "en": "What a woman calls an older man she's close to: a brother, a friend, a boyfriend, or a favourite idol.",
+      "ko": "여자가 나이 많은 남자를 부를 때. 친오빠, 남자친구, 최애까지."
+    },
+    "level": "beginner",
+    "from": [
+      "korean-honorifics-oppa-unnie-ssi"
+    ]
+  },
+  {
+    "id": "seongji",
+    "korean": "성지순례",
+    "romanization": "seongji sullye",
+    "meaning": {
+      "en": "pilgrimage (to places linked to your favourite artist)",
+      "ko": "성지순례"
+    },
+    "explanation": {
+      "en": "Literally a religious pilgrimage, but fans use it for visiting places from music videos, dramas or idols' favourite cafés.",
+      "ko": "원래 종교 용어지만, 팬들은 아이돌과 관련된 장소를 찾아가는 걸 이렇게 불러요."
+    },
+    "level": "beginner",
+    "from": [
+      "seoul-kpop-places-guide"
+    ]
+  },
+  {
+    "id": "gutjeu",
+    "korean": "굿즈",
+    "romanization": "gutjeu",
+    "meaning": {
+      "en": "goods (official merchandise)",
+      "ko": "굿즈"
+    },
+    "explanation": {
+      "en": "Official merch: photocards, lightsticks, plushies. Pop-up stores sell limited 굿즈 that fans queue for.",
+      "ko": "공식 상품. 팝업스토어 한정 굿즈는 줄 서서 사요."
+    },
+    "level": "beginner",
+    "from": [
+      "seoul-kpop-places-guide"
+    ]
+  },
+  {
+    "id": "papeop",
+    "korean": "팝업스토어",
+    "romanization": "papeop seuteo",
+    "meaning": {
+      "en": "pop-up store",
+      "ko": "팝업스토어"
+    },
+    "explanation": {
+      "en": "Temporary shops for an album, a drama or a brand. Seoul (especially Seongsu-dong) is full of them.",
+      "ko": "앨범, 드라마, 브랜드의 임시 매장. 성수동에 특히 많아요."
+    },
+    "level": "beginner",
+    "from": [
+      "seoul-kpop-places-guide"
+    ]
+  },
+  {
+    "id": "gwanse",
+    "korean": "관세",
+    "romanization": "gwanse",
+    "meaning": {
+      "en": "customs duty",
+      "ko": "관세"
+    },
+    "explanation": {
+      "en": "The tax you may pay when goods come in from another country. Since mid-2026 the EU charges it even on small parcels.",
+      "ko": "해외에서 물건이 들어올 때 내는 세금."
+    },
+    "level": "beginner",
+    "from": [
+      "buy-kbeauty-in-europe-customs-2026"
+    ]
+  },
+  {
+    "id": "baesong",
+    "korean": "배송",
+    "romanization": "baesong",
+    "meaning": {
+      "en": "delivery, shipping",
+      "ko": "배송"
+    },
+    "explanation": {
+      "en": "무료 배송 (muryo baesong) = free shipping. 해외 배송 (haeoe baesong) = international shipping.",
+      "ko": "무료 배송, 해외 배송."
+    },
+    "level": "beginner",
+    "from": [
+      "buy-kbeauty-in-europe-customs-2026"
+    ]
+  },
+  {
+    "id": "jeongpum",
+    "korean": "정품",
+    "romanization": "jeongpum",
+    "meaning": {
+      "en": "genuine product (not fake)",
+      "ko": "정품"
+    },
+    "explanation": {
+      "en": "Fake K-beauty products exist. Look for 정품 and buy from official stores.",
+      "ko": "가짜 화장품도 있어요. 공식 판매처에서 사세요."
+    },
+    "level": "beginner",
+    "from": [
+      "buy-kbeauty-in-europe-customs-2026"
+    ]
+  },
+  {
+    "id": "chimaek",
+    "korean": "치맥",
+    "romanization": "chimaek",
+    "meaning": {
+      "en": "chicken and beer",
+      "ko": "치맥"
+    },
+    "explanation": {
+      "en": "치킨 (chicken) + 맥주 (beer). Korea's favourite night-time combo, especially during football matches.",
+      "ko": "치킨 + 맥주. 축구 볼 때 국룰."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-korean-food-words"
+    ],
+    "example": {
+      "ko": "오늘 치맥 어때?",
+      "romanization": "oneul chimaek eottae?",
+      "en": "How about chicken and beer tonight?"
+    }
+  },
+  {
+    "id": "honbap",
+    "korean": "혼밥",
+    "romanization": "honbap",
+    "meaning": {
+      "en": "eating alone",
+      "ko": "혼자 밥 먹기"
+    },
+    "explanation": {
+      "en": "혼자 (alone) + 밥 (meal). Once awkward in Korea, now totally normal, with restaurants made for solo diners.",
+      "ko": "혼자 + 밥. 요즘은 1인 식당도 많아요."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-korean-food-words"
+    ]
+  },
+  {
+    "id": "meokbang",
+    "korean": "먹방",
+    "romanization": "meokbang",
+    "meaning": {
+      "en": "mukbang (eating broadcast)",
+      "ko": "먹방"
+    },
+    "explanation": {
+      "en": "먹다 (to eat) + 방송 (broadcast): videos of people eating, often huge amounts. A Korean word the whole world now uses.",
+      "ko": "먹는 방송. 전 세계가 쓰는 한국어."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-korean-food-words"
+    ]
+  },
+  {
+    "id": "somaek",
+    "korean": "소맥",
+    "romanization": "somaek",
+    "meaning": {
+      "en": "soju mixed with beer",
+      "ko": "소맥"
+    },
+    "explanation": {
+      "en": "소주 (soju) + 맥주 (beer). The classic Korean party drink. Drink responsibly!",
+      "ko": "소주 + 맥주. 적당히!"
+    },
+    "level": "beginner",
+    "from": [
+      "top5-korean-food-words"
+    ]
+  },
+  {
+    "id": "ramyeon-gallae",
+    "korean": "라면 먹고 갈래?",
+    "romanization": "ramyeon meokgo gallae?",
+    "meaning": {
+      "en": "\"want to come up for some ramen?\" (a flirty invitation)",
+      "ko": "라면 먹고 갈래?"
+    },
+    "explanation": {
+      "en": "A famous line from the 2001 film One Fine Spring Day. Ever since, it has been Korea's most famous (and cheesy) way to invite someone in.",
+      "ko": "영화 '봄날은 간다'(2001)의 명대사. 이후 가장 유명한 '들어갈래?'의 표현."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-korean-food-words"
+    ]
   }
 ]
