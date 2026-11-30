@@ -1,0 +1,54 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITE_NAME, AUTHOR, CONTACT_EMAIL } from '../i18n/ui';
+const lang = 'en';
+const updated = '30 November 2026';
+---
+<Base lang={lang} title={lang === 'en' ? 'Privacy policy' : '개인정보처리방침'} altPath="privacy/">
+  {lang === 'en' ? (
+    <article class="doc">
+      <h1>Privacy policy</h1>
+      <p class="muted">Last updated: {updated}</p>
+      <h2>Who runs {SITE_NAME}</h2>
+      <p>{SITE_NAME} (kchingu.net) is run by {AUTHOR}, based in Hungary (EU). Contact: <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a></p>
+      <h2>No accounts, no forms</h2>
+      <p>You can read everything without signing up. We don't ask for your name or email. If you email us (for example to submit an event), we use your message only to reply.</p>
+      <h2>Advertising and cookies (Google AdSense)</h2>
+      <p>We show ads from Google AdSense to keep the site free. Google and its partners may use cookies or similar technologies to show ads and measure them, and, if you agree, to personalise them based on your visits to this and other websites.</p>
+      <ul>
+        <li>Visitors in the EU, EEA, UK and Switzerland are asked for consent through Google's consent message before personalised ads are used. You can change your choice at any time from that message.</li>
+        <li>You can manage personalised ads in <a href="https://adssettings.google.com" rel="noopener" target="_blank">Google's Ad Settings</a>.</li>
+        <li>How Google uses data: <a href="https://policies.google.com/technologies/partner-sites" rel="noopener" target="_blank">How Google uses information from sites that use its services</a>.</li>
+      </ul>
+      <h2>Things stored in your browser by us</h2>
+      <p>We remember the country you pick for "where to watch" in your browser's local storage, so you don't have to choose it again. It never leaves your device.</p>
+      <h2>Hosting</h2>
+      <p>The site is hosted on a server in Germany (EU). Like any web server, it technically receives your IP address to deliver pages; we don't use it to identify you.</p>
+      <h2>Your rights</h2>
+      <p>Under the GDPR you can ask what data we have about you, and ask us to correct or delete it, by emailing us. You can also complain to your national data protection authority.</p>
+    </article>
+  ) : (
+    <article class="doc">
+      <h1>개인정보처리방침</h1>
+      <p class="muted">최종 수정: 2026년 11월 30일</p>
+      <h2>운영자</h2>
+      <p>{SITE_NAME}(kchingu.net)은 헝가리(EU)에 사는 {AUTHOR}가 운영합니다. 연락처: <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a></p>
+      <h2>회원가입, 입력 양식 없음</h2>
+      <p>가입 없이 모든 내용을 볼 수 있고, 이름이나 이메일을 받지 않아요. 행사 제보 등으로 이메일을 보내 주시면, 답장하는 데만 사용합니다.</p>
+      <h2>광고와 쿠키 (구글 애드센스)</h2>
+      <p>사이트를 무료로 운영하기 위해 구글 애드센스 광고를 보여 줍니다. 구글과 파트너는 광고 표시와 측정을 위해 쿠키 등을 사용할 수 있고, 동의한 경우 방문 기록을 바탕으로 맞춤 광고를 보여 줄 수 있어요.</p>
+      <ul>
+        <li>EU, EEA, 영국, 스위스 방문자에게는 맞춤 광고 전에 구글의 동의 메시지가 표시되며, 언제든 선택을 바꿀 수 있어요.</li>
+        <li>맞춤 광고 설정: <a href="https://adssettings.google.com" rel="noopener" target="_blank">구글 광고 설정</a></li>
+        <li>구글의 데이터 사용 방식: <a href="https://policies.google.com/technologies/partner-sites" rel="noopener" target="_blank">구글 서비스를 사용하는 사이트의 정보 이용</a></li>
+      </ul>
+      <h2>브라우저에 저장하는 것</h2>
+      <p>"어디서 보나"에서 고른 나라를 브라우저에 저장해, 다음에 다시 고르지 않아도 되게 해요. 이 정보는 기기 밖으로 나가지 않아요.</p>
+      <h2>서버</h2>
+      <p>사이트는 독일(EU) 서버에서 운영돼요. 페이지를 보내기 위해 서버가 IP 주소를 기술적으로 받지만, 개인을 식별하는 데 사용하지 않아요.</p>
+      <h2>권리</h2>
+      <p>GDPR에 따라 이메일로 내 정보의 열람, 수정, 삭제를 요청할 수 있고, 각국 개인정보 보호 기관에 민원을 제기할 수 있어요.</p>
+    </article>
+  )}
+</Base>
+<style>.doc { max-width: 760px; font-size: 1.02rem; }</style>

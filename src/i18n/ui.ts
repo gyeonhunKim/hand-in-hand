@@ -5,6 +5,8 @@ export const SITE_NAME = 'KChingu';
 export const SITE_DOMAIN = 'kchingu.net';
 export const AUTHOR = 'Gyeonghun Kim';
 export const CONTACT_EMAIL = 'gyeonghun657@gmail.com';
+// Google AdSense publisher ID (public). Ads load only in the production build.
+export const ADSENSE_CLIENT = 'ca-pub-8008642036768846';
 
 export const ui = {
   en: {

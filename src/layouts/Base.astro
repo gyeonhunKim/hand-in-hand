@@ -1,6 +1,6 @@
 ---
 import 'pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css';
-import { SITE_NAME, ui, href, type Lang } from '../i18n/ui';
+import { SITE_NAME, ADSENSE_CLIENT, ui, href, type Lang } from '../i18n/ui';
 interface Props { lang: Lang; title?: string; description?: string; altPath?: string | null; jsonLd?: object; image?: string }
 const { lang, title, description = ui[lang].tagline, altPath = '', jsonLd, image } = Astro.props;
 const t = ui[lang];
@@ -39,6 +39,7 @@ const nav = [
   <meta name="twitter:card" content="summary" />
   <link rel="icon" href={`${import.meta.env.BASE_URL}favicon.svg`} type="image/svg+xml" />
   {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
+  {import.meta.env.PROD && <script async is:inline src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT}`} crossorigin="anonymous"></script>}
 </head>
 <body>
   <header class="site-header">
@@ -63,7 +64,7 @@ const nav = [
     <div class="wrap">
       <img src={`${import.meta.env.BASE_URL}stickers/tiger.webp`} alt="" width="56" height="49" loading="lazy" />
       <p>{t.footer}</p>
-      <p><a href={href(lang, 'about/')}>{t.about}</a> · © {new Date().getFullYear()} {SITE_NAME}</p>
+      <p><a href={href(lang, 'about/')}>{t.about}</a> · <a href={href(lang, 'privacy/')}>{lang === 'en' ? 'Privacy' : '개인정보처리방침'}</a> · © {new Date().getFullYear()} {SITE_NAME}</p>
     </div>
   </footer>
 </body>
