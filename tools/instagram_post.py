@@ -15,7 +15,8 @@ import json, os, re, sys, time, pathlib, urllib.parse, urllib.request, urllib.er
 from datetime import datetime, timezone
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-API = 'https://graph.instagram.com/' + os.environ.get('IG_API_VERSION', 'v23.0')
+VERSION = os.environ.get('IG_API_VERSION', 'v23.0')
+API = f'https://graph.instagram.com/{VERSION}'
 SITE = os.environ.get('SITE', 'https://kchingu.net').rstrip('/')
 TOKEN = os.environ.get('IG_ACCESS_TOKEN', '').strip()
 DRY = os.environ.get('DRY_RUN') == '1'
@@ -54,23 +55,41 @@ def main():
 
     # Diagnose obviously wrong tokens without printing them (only the 4-letter type prefix and length).
     kind = TOKEN[:4]
-    hint = {'IGAA': 'Instagram user token (correct type)', 'EAA': 'Facebook token (wrong type: need an Instagram-login token starting with IGAA)'}
+    hint = {'IGAA': 'Instagram-login token', 'EAA': 'Facebook-login token (uses the linked Facebook Page)'}
     print(f"Token check: starts with '{kind}', {len(TOKEN)} characters -> {hint.get(kind, hint.get(TOKEN[:3], 'unknown type'))}")
     if any(c.isspace() for c in TOKEN) or TOKEN[:1] in '\'"':
         print('::warning::The token contains spaces, line breaks or quotes. Paste only the token itself.')
 
-    # Keep the 60-day token alive (works once the token is at least 24h old).
-    try:
-        r = urllib.request.urlopen(f'https://graph.instagram.com/refresh_access_token?grant_type=ig_refresh_token&access_token={TOKEN}', timeout=30)
-        days = json.load(r).get('expires_in', 0) // 86400
-        print(f'Token refreshed, valid for about {days} more days.')
-    except Exception:
-        print('::warning::Token refresh skipped (normal during the first 24 hours of a new token).')
+    global API
+    if TOKEN.startswith('EAA'):
+        # Facebook-login token: the Instagram account is reached through its linked Facebook Page.
+        API = f'https://graph.facebook.com/{VERSION}'
+        who = call('GET', f'{API}/me', {'fields': 'id,name'})
+        print(f"Facebook user: {who.get('name')}")
+        perms = call('GET', f'{API}/me/permissions').get('data', [])
+        granted = sorted(p['permission'] for p in perms if p.get('status') == 'granted')
+        print('Granted permissions:', ', '.join(granted) or 'none')
+        need = {'instagram_basic', 'instagram_content_publish', 'pages_show_list'}
+        if need - set(granted): print(f"::warning::Missing permissions: {', '.join(sorted(need - set(granted)))}")
+        pages = call('GET', f'{API}/me/accounts', {'fields': 'name,instagram_business_account{id,username}'}).get('data', [])
+        ig = [(p['name'], p['instagram_business_account']) for p in pages if p.get('instagram_business_account')]
+        print('Facebook Pages:', ', '.join(p['name'] for p in pages) or 'none')
+        if not ig: sys.exit('::error::No Instagram professional account is linked to a Facebook Page this token can see.')
+        page_name, acct = ig[0]; user_id = acct['id']
+        print(f"Instagram account: @{acct.get('username')} (via Page '{page_name}')")
+        media_path = f'{API}/{user_id}/media'
+    else:
+        # Instagram-login token (IGAA…). Keep the 60-day token alive (works once it is 24h old).
+        try:
+            r = urllib.request.urlopen(f'https://graph.instagram.com/refresh_access_token?grant_type=ig_refresh_token&access_token={TOKEN}', timeout=30)
+            print(f"Token refreshed, valid for about {json.load(r).get('expires_in', 0) // 86400} more days.")
+        except Exception:
+            print('::warning::Token refresh skipped (normal during the first 24 hours of a new token).')
+        me = call('GET', f'{API}/me', {'fields': 'user_id,username'})
+        user_id = me['user_id']; print(f"Instagram account: @{me['username']}")
+        media_path = f'{API}/me/media'
 
-    me = call('GET', f'{API}/me', {'fields': 'user_id,username'})
-    user_id = me['user_id']; print(f"Instagram account: @{me['username']}")
-
-    captions = ' '.join(m.get('caption', '') for m in call('GET', f'{API}/me/media', {'fields': 'caption', 'limit': 50}).get('data', []))
+    captions = ' '.join(m.get('caption', '') for m in call('GET', media_path, {'fields': 'caption', 'limit': 50}).get('data', []))
     todo = [s for s in published_top5() if f'kchingu.net/posts/{s}/' not in captions]
     if not todo: print('Everything is already on Instagram. 🎉'); return
     slug = todo[0]; print(f'Next post: {slug} ({len(todo) - 1} more waiting)')
