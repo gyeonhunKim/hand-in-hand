@@ -44,7 +44,7 @@ const nav = [
   {import.meta.env.PROD && (
     <script is:inline>
       // Cookie-free page view count (no IP stored; see /privacy/)
-      try { fetch('/api/hit', { method: 'POST', keepalive: true, headers: { 'content-type': 'application/json' },
+      try { if (!localStorage.getItem('kchingu-me')) fetch('/api/hit', { method: 'POST', keepalive: true, headers: { 'content-type': 'application/json' },
         body: JSON.stringify({ path: location.pathname, ref: document.referrer }) }); } catch (e) {}
     </script>
   )}

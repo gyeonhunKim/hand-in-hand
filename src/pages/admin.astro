@@ -46,7 +46,8 @@
       const token = tokenInput.value.trim(); sessionStorage.setItem('kchingu-admin', token); loadStats(token);
       const r = await fetch('/api/admin/comments', { headers: { 'X-Admin-Token': token } });
       if (!r.ok) { msg.textContent = r.status === 401 ? 'Wrong token.' : 'Error ' + r.status; return; }
-      const rows = await r.json(); list.replaceChildren(); msg.textContent = rows.length + ' comments';
+      localStorage.setItem('kchingu-me', '1'); // the owner's own visits are not counted from now on (this browser)
+      const rows = await r.json(); list.replaceChildren(); msg.textContent = rows.length + ' comments · this browser is excluded from visitor stats';
       for (const c of rows) {
         const li = document.createElement('li'); if (c.hidden) li.className = 'hidden';
         const head = document.createElement('small'); head.textContent = `#${c.id} · ${c.page} · ${c.name} · ${new Date(c.createdAt).toLocaleString()}`;
