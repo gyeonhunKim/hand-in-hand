@@ -3,7 +3,7 @@ title: "Korean Sunscreen Guide: SPF50+ PA++++, Tone-Up & the Korean Words on the
 description: "Why are Korean sunscreens so popular in Europe? A Korean explains PA ratings, tone-up creams, sun sticks and the Korean words on the label."
 category: beauty
 sticker: pouch
-pubDate: 2026-12-29T05:00:00Z
+pubDate: 2026-12-01T10:11:00Z
 ---
 Korean sunscreen (**선크림**, *seon-keurim*) is one of the most-bought K-beauty products in Europe. Here's how to read it. ☀️
 

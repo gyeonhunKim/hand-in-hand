@@ -3,7 +3,7 @@ title: "외국인 팬을 위한 K-pop 콘서트 가이드: 응원법, 응원봉,
 description: "유럽에서 첫 K-pop 콘서트에 가는 외국인 친구에게 알려 줄 응원법과 무대 위 한국어."
 category: idols
 sticker: tiger
-pubDate: 2027-01-12T05:00:00Z
+pubDate: 2026-12-01T10:14:00Z
 ---
 외국인 친구의 첫 K-pop 콘서트를 위한 가이드. 💡
 

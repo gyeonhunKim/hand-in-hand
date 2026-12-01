@@ -3,7 +3,7 @@ title: "Korean Skincare Ingredients Explained: Cica, Snail, Rice, Mugwort, Ginse
 description: "What is cica? Why snail mucin? A Korean explains the most popular K-beauty ingredients and the Korean words on the label: 병풀, 달팽이, 쌀, 쑥, 인삼, 프로폴리스."
 category: beauty
 sticker: beauty/beauty-girl
-pubDate: 2026-12-28T05:00:00Z
+pubDate: 2026-12-01T10:13:00Z
 ---
 K-beauty labels love a hero ingredient. Here's what they are and the Korean you'll see on the bottle. 🧴 (This is a guide to words, not medical advice. Patch test new products.)
 

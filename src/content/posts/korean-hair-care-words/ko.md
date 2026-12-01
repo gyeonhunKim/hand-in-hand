@@ -3,7 +3,7 @@ title: "외국인 친구에게 설명하는 K-헤어 케어: 두피 케어, 시�
 description: "한국식 헤어 케어와 유행 헤어스타일, 미용실에서 쓰는 한국어를 정리했어요."
 category: beauty
 sticker: beauty/beauty-girl
-pubDate: 2027-01-20T05:00:00Z
+pubDate: 2026-12-01T10:12:00Z
 ---
 외국인 친구들이 놀라는 한국의 **두피 케어** 문화. 💇
 

@@ -3,7 +3,7 @@ title: "Korean Hair Care: Scalp Care, Hair Essence, See-Through Bangs & Salon Ko
 description: "Koreans take scalp care seriously. A Korean explains K-beauty hair care, popular Korean hairstyles and the Korean you need at a hair salon."
 category: beauty
 sticker: beauty/beauty-girl
-pubDate: 2027-01-20T05:00:00Z
+pubDate: 2026-12-01T10:12:00Z
 ---
 K-beauty isn't just skin. Korean hair care starts at the **scalp**. 💇
 
