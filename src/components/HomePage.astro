@@ -54,6 +54,7 @@ for (const r of await getTitles(lang)) index[href(lang, `title/${r.id.split('/')
       <p class="lead">{t.tagline}</p>
       <div class="cta">
         {pillars.map((p, i) => <a class:list={['btn', { ghost: i > 0 }]} href={href(lang, p.to)}>{t.topics[p.key]}</a>)}
+        <a class="btn ghost" href={href(lang, 'free/')}>🎁 {t.topics.free}</a>
       </div>
     </div>
     <aside class="me">

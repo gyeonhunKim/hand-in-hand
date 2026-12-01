@@ -8,3 +8,4 @@ api/**/obj/
 __pycache__/
 *.zip
 public/covers/
+public/downloads/

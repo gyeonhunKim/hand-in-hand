@@ -46,6 +46,7 @@ jobs:
           python3 -m pip install --quiet pillow
           python3 tools/make_cards.py --site   # Instagram cards for published Top 5 posts
           python3 tools/make_covers.py         # editorial cover image for every post
+          python3 tools/make_downloads.py      # free PDFs/ZIPs for /free/
           python3 tools/fetch_news.py || true   # latest K-news headlines (links only)
           SITE_URL="https://$DOMAIN" BASE_PATH=/ npm run build
 

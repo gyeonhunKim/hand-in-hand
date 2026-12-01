@@ -1,0 +1,37 @@
+---
+// Share buttons (no tracking scripts: plain links + the browser's own share sheet).
+import type { Lang } from '../i18n/ui';
+interface Props { lang: Lang; title: string; image?: string }
+const { lang, title, image } = Astro.props;
+const url = new URL(Astro.url.pathname, Astro.site).toString();
+const img = image ? new URL(image, Astro.site).toString() : '';
+const e = encodeURIComponent;
+const links = [
+  { n: 'WhatsApp', u: `https://wa.me/?text=${e(`${title} ${url}`)}` },
+  { n: 'Facebook', u: `https://www.facebook.com/sharer/sharer.php?u=${e(url)}` },
+  { n: 'X', u: `https://twitter.com/intent/tweet?text=${e(title)}&url=${e(url)}` },
+  { n: 'Pinterest', u: `https://pinterest.com/pin/create/button/?url=${e(url)}&description=${e(title)}${img ? `&media=${e(img)}` : ''}` },
+  { n: 'Telegram', u: `https://t.me/share/url?url=${e(url)}&text=${e(title)}` },
+];
+const en = lang === 'en';
+---
+<div class="share" data-url={url} data-title={title}>
+  <span class="lbl">{en ? 'Share with a friend' : '친구에게 공유하기'}</span>
+  <button type="button" class="native" hidden>📤 {en ? 'Share' : '공유'}</button>
+  {links.map((l) => <a href={l.u} target="_blank" rel="noopener nofollow">{l.n}</a>)}
+  <button type="button" class="copy">🔗 {en ? 'Copy link' : '링크 복사'}</button>
+</div>
+<script>
+  for (const box of document.querySelectorAll<HTMLElement>('.share')) {
+    const url = box.dataset.url!, title = box.dataset.title!;
+    const native = box.querySelector<HTMLButtonElement>('.native')!, copy = box.querySelector<HTMLButtonElement>('.copy')!;
+    if (navigator.share) { native.hidden = false; native.onclick = () => navigator.share({ title, url }).catch(() => {}); }
+    copy.onclick = async () => { try { await navigator.clipboard.writeText(url); copy.textContent = '✅'; setTimeout(() => (copy.textContent = '🔗'), 1500); } catch {} };
+  }
+</script>
+<style>
+  .share { display:flex; flex-wrap:wrap; align-items:center; gap:6px; margin: 24px 0; padding: 12px 14px; background:#fff; border:1px solid var(--line); border-radius: var(--radius); }
+  .lbl { font-weight:800; font-size:.88rem; margin-right:4px; }
+  .share a, .share button { font: inherit; font-size:.82rem; font-weight:700; color: var(--text); text-decoration:none; background: var(--bg2); border:0; border-radius:6px; padding:5px 10px; cursor:pointer; }
+  .share a:hover, .share button:hover { background: var(--accent-soft); }
+</style>
