@@ -32,6 +32,6 @@ words: ["pyeonuijeom", "one-plus-one", "samgakgimbap", "keomnamyeon", "banana-uy
 
 <div class="kcorner">
 
-계산대에서 직원이 **"봉투 필요하세요?"**라고 물어볼 수 있어요. **네** 또는 **괜찮아요**(아니요, 괜찮아요)라고 답하면 돼요.
+계산대에서 직원이 <b>"봉투 필요하세요?"</b>라고 물어볼 수 있어요. **네** 또는 **괜찮아요**(아니요, 괜찮아요)라고 답하면 돼요.
 
 </div>

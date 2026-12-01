@@ -124,6 +124,22 @@ const jsonLd = {
   })();
 </script>
 
+
+<script is:inline define:vars={{ ko: lang === 'ko' }}>
+  // Music cards: draw our own key art; official videos only load from YouTube (no-cookie) after a click.
+  document.querySelectorAll('.content .yt').forEach((el) => {
+    el.style.setProperty('--h', el.dataset.hue || '330');
+    const label = el.dataset.id ? (ko ? '공식 영상' : 'OFFICIAL VIDEO') : (ko ? '유튜브에서 보기' : 'WATCH ON YOUTUBE');
+    el.innerHTML = `<span class="yt-k">K</span><span class="yt-l">${label}</span><span class="yt-a"></span><span class="yt-s"></span><span class="yt-p"></span>`;
+    el.querySelector('.yt-a').textContent = el.dataset.artist || ''; el.querySelector('.yt-s').textContent = el.dataset.song || '';
+    el.setAttribute('aria-label', `${el.dataset.artist} – ${el.dataset.song}`);
+    if (el.tagName === 'A') { el.target = '_blank'; el.rel = 'noopener'; return; }
+    el.setAttribute('role', 'button'); el.tabIndex = 0;
+    const play = () => { el.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(el.dataset.id)}?autoplay=1&rel=0" title="${(el.dataset.artist || '').replace(/"/g, '')}" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`; };
+    el.addEventListener('click', play, { once: true }); el.addEventListener('keydown', (e) => { if (e.key === 'Enter') play(); });
+  });
+</script>
+
 <style>
   .phead { margin:28px 0 8px; padding:0 0 18px; border-bottom:1px solid var(--line); }
   .phead h1 { margin: 6px 0; }

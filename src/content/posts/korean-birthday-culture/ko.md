@@ -25,7 +25,7 @@ words: ["saengil", "miyeokguk", "dol", "saengil-cafe"]
 | 생일 축하해요! | saengil chukahaeyo! | 공손하게 |
 | 생일 축하드려요! | saengil chukadeuryeoyo! | 아주 공손하게 (어른께) |
 
-생일 노래는 익숙한 멜로디에 **"생일 축하합니다"**를 부르면 돼요.
+생일 노래는 익숙한 멜로디에 <b>"생일 축하합니다"</b>를 부르면 돼요.
 
 ## 아이돌 생일
 

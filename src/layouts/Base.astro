@@ -188,6 +188,18 @@ const nav = [
   .sti { display:inline-block; width:1.35em; height:1.35em; object-fit:contain; vertical-align:-0.3em; margin-right:.35em; }
   .topic .sti { width:1.15em; height:1.15em; margin-right:.25em; vertical-align:-0.22em; }
   .illus { display:block; width:100%; max-width:380px; height:auto; border-radius:16px; margin:16px 0 4px; box-shadow: var(--shadow); }
+  /* Music cards in posts: <div class="yt" data-id="VIDEO_ID" data-artist=".." data-song=".." data-hue="330"></div> (click-to-play, privacy-friendly)
+     or <a class="yt" href="https://www.youtube.com/results?search_query=..." data-artist=".." data-song=".." data-hue="200"></a> (opens YouTube) */
+  .yt { position:relative; display:block; aspect-ratio:16/9; max-width:560px; margin:14px 0 18px; border-radius:14px; overflow:hidden; cursor:pointer; text-decoration:none; color:#fff;
+    background: radial-gradient(circle at 85% 15%, hsl(var(--h,330) 75% 42%), transparent 60%), radial-gradient(circle at 5% 95%, hsl(calc(var(--h,330) + 140) 70% 30%), transparent 60%), #0a0a0f; box-shadow: var(--shadow); }
+  .yt .yt-k { position:absolute; left:18px; top:16px; background:#e50914; color:#fff; font-weight:900; font-size:.8rem; border-radius:4px; padding:1px 6px; }
+  .yt .yt-l { position:absolute; left:48px; top:18px; font-size:.7rem; letter-spacing:.2em; font-weight:700; opacity:.85; }
+  .yt .yt-a { position:absolute; left:18px; bottom:46px; font-size:clamp(1.4rem,5vw,2.2rem); font-weight:900; line-height:1.1; }
+  .yt .yt-s { position:absolute; left:18px; bottom:20px; font-size:.95rem; font-weight:700; opacity:.9; letter-spacing:.04em; }
+  .yt .yt-p { position:absolute; right:18px; bottom:18px; width:58px; height:58px; border-radius:50%; background:#fff; display:grid; place-items:center; transition: transform .15s; }
+  .yt .yt-p::before { content:''; margin-left:5px; border-left:18px solid #e50914; border-top:11px solid transparent; border-bottom:11px solid transparent; }
+  .yt:hover .yt-p { transform:scale(1.08); }
+  .yt iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
   /* small stickers inside articles: <img class="inline-sticker" src="/stickers/…"> */
   .inline-sticker { float:right; width:110px; height:auto; margin:0 0 8px 14px; transform: rotate(4deg); filter: drop-shadow(0 4px 8px rgba(80,40,80,.12)); }
   @media (max-width: 560px) { .inline-sticker { width:72px; } }
