@@ -4,8 +4,8 @@ import { SITE_NAME, CONTACT_EMAIL } from '../i18n/ui';
 const lang = 'en';
 const updated = '30 November 2026';
 ---
-<Base lang={lang} title={lang === 'en' ? 'Privacy policy' : '개인정보처리방침'} altPath="privacy/">
-  {lang === 'en' ? (
+<Base lang={lang} title={lang !== 'ko' ? 'Privacy policy' : '개인정보처리방침'} altPath="privacy/">
+  {lang !== 'ko' ? (
     <article class="doc">
       <h1>Privacy policy</h1>
       <p class="muted">Last updated: {updated}</p>

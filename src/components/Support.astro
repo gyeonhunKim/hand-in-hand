@@ -2,7 +2,7 @@
 import { SUPPORT_URL, type Lang } from '../i18n/ui';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
-const t = lang === 'en'
+const t = lang !== 'ko'
   ? { title: 'Enjoying KChingu?', text: 'KChingu is made by one Korean in Europe, in my free time. If it helped you, you can buy me a coffee. Totally optional, and thank you! 💖', btn: '☕ Buy me a coffee' }
   : { title: 'KChingu가 도움이 됐나요?', text: '유럽 사는 한국인 한 명이 퇴근 후에 만드는 사이트예요. 도움이 됐다면 커피 한 잔으로 응원해 주세요. 부담 없이, 고마워요! 💖', btn: '☕ 커피 한 잔 후원하기' };
 ---

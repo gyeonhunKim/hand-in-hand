@@ -3,12 +3,12 @@
  * Reactions + comments under a post or review. Talks to the KChingu API (/api/...).
  * Comments are always rendered as plain text (textContent), never as HTML.
  */
-import { ui, href, type Lang } from '../i18n/ui';
+import { ui, href, locale, type Lang } from '../i18n/ui';
 interface Props { lang: Lang }
 const { lang } = Astro.props; const t = ui[lang];
 const kinds = [['heart', '❤️'], ['laugh', '😂'], ['useful', '💡']] as const;
 ---
-<section class="engage" data-engage data-errors={JSON.stringify(t.commentErrors)} data-locale={lang === 'en' ? 'en-GB' : 'ko-KR'}
+<section class="engage" data-engage data-errors={JSON.stringify(t.commentErrors)} data-locale={locale(lang)}
   data-labels={JSON.stringify({ edit: t.editBtn, del: t.deleteBtn, save: t.save, cancel: t.cancel, confirmDelete: t.confirmDelete, edited: t.edited, password: t.password })}>
   <div class="reactions">
     {kinds.map(([k, e]) => (
@@ -31,7 +31,7 @@ const kinds = [['heart', '❤️'], ['laugh', '😂'], ['useful', '💡']] as co
     <!-- honeypot: invisible to people, bots fill it in -->
     <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" />
     <div class="row">
-      <small class="muted">{t.commentNote} <a href={href(lang, 'privacy/')}>{lang === 'en' ? 'Privacy' : '개인정보처리방침'}</a></small>
+      <small class="muted">{t.commentNote} <a href={href(lang, 'privacy/')}>{lang !== 'ko' ? 'Privacy' : '개인정보처리방침'}</a></small>
       <button type="submit" class="btn">{t.post}</button>
     </div>
     <p class="status" data-status role="status"></p>

@@ -2,11 +2,11 @@
 import Base from '../layouts/Base.astro';
 import NewsList from './NewsList.astro';
 import NewsKorean from './NewsKorean.astro';
-import { href, type Lang } from '../i18n/ui';
+import { href, type Lang, locale } from '../i18n/ui';
 import { newsDays, type NewsDay } from '../lib/news';
 interface Props { lang: Lang; day?: NewsDay }
-const { lang, day } = Astro.props; const en = lang === 'en';
-const fmt = (d: string) => new Date(d + 'T12:00:00Z').toLocaleDateString(en ? 'en-GB' : 'ko-KR', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
+const { lang, day } = Astro.props; const en = lang !== 'ko';
+const fmt = (d: string) => new Date(d + 'T12:00:00Z').toLocaleDateString(locale(lang), { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
 const title = day
   ? (en ? `K-News, ${fmt(day.date)}: K-drama & K-pop headlines + Korean words` : `${fmt(day.date)} K-뉴스: 연예 헤드라인과 한국어 단어`)
   : (en ? 'K-News: latest K-drama, K-pop & Korea headlines' : 'K-뉴스: 오늘의 K-드라마, K-pop, 한국 소식');

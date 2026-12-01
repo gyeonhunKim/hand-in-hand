@@ -1,4 +1,19 @@
-export type Lang = 'en' | 'ko';
+export type Lang = 'en' | 'ko' | 'es' | 'pt' | 'id' | 'vi' | 'th' | 'hu' | 'ru';
+
+/** Languages of the site. Extra languages (not en/ko) only appear once they have translated posts. */
+export const LANGS: { code: Lang; name: string; locale: string }[] = [
+  { code: 'en', name: 'English', locale: 'en-GB' },
+  { code: 'ko', name: '한국어', locale: 'ko-KR' },
+  { code: 'es', name: 'Español', locale: 'es-ES' },
+  { code: 'pt', name: 'Português', locale: 'pt-BR' },
+  { code: 'id', name: 'Bahasa Indonesia', locale: 'id-ID' },
+  { code: 'vi', name: 'Tiếng Việt', locale: 'vi-VN' },
+  { code: 'th', name: 'ไทย', locale: 'th-TH' },
+  { code: 'hu', name: 'Magyar', locale: 'hu-HU' },
+  { code: 'ru', name: 'Русский', locale: 'ru-RU' },
+];
+export const EXTRA_LANGS = LANGS.filter((l) => l.code !== 'en' && l.code !== 'ko').map((l) => l.code);
+export const locale = (lang: Lang) => LANGS.find((l) => l.code === lang)?.locale ?? 'en-GB';
 
 // Working name: change it here and it changes everywhere.
 export const SITE_NAME = 'KChingu';
@@ -10,7 +25,7 @@ export const CONTACT_EMAIL = 'gyeonghun657@gmail.com';
 export const SUPPORT_URL = '';
 export const ADSENSE_CLIENT = 'ca-pub-8008642036768846';
 
-export const ui = {
+const baseUi = {
   en: {
     tagline: 'Korean language, K-pop, K-dramas and Korea travel tips, from a real Korean living in Europe. Like asking your Korean friend (chingu).',
     heroTitle: 'Korea, explained by a Korean',
@@ -139,10 +154,24 @@ export const ui = {
   },
 } as const;
 
+import extraUi from './extra-ui.json';
+const merge = (a: any, b: any): any => Object.fromEntries(Object.keys(a).map((k) =>
+  [k, a[k] && typeof a[k] === 'object' && !Array.isArray(a[k]) ? merge(a[k], b?.[k] ?? {}) : (b?.[k] ?? a[k])]));
+/** UI strings per language: extra languages fall back to English for anything not translated yet. */
+export const ui: Record<Lang, any> = { ...baseUi, ...Object.fromEntries(EXTRA_LANGS.map((l) => [l, merge(baseUi.en, (extraUi as any)[l] ?? {})])) } as any;
+
 /** Builds a link inside the site for a language, respecting the base path. */
+// Which posts exist in which language (file names only, nothing is loaded).
+const postFiles = new Set(Object.keys(import.meta.glob('../content/posts/*/*.md')).map((k) => k.split('/').slice(-2).join('/').replace(/\.md$/, '')));
+
 export function href(lang: Lang, path = '') {
   const base = import.meta.env.BASE_URL.replace(/\/$/, '');
-  const prefix = lang === 'en' ? '' : '/ko';
+  // Extra languages only have a home page and translated posts; everything else links to the English page.
+  if (lang !== 'en' && lang !== 'ko' && path.replace(/^\//, '') !== '') {
+    const m = path.match(/^\/?posts\/([^/]+)\/?$/);
+    if (!m || !postFiles.has(`${m[1]}/${lang}`)) lang = 'en';
+  }
+  const prefix = lang === 'en' ? '' : `/${lang}`;
   const clean = path.replace(/^\//, '');
   return `${base}${prefix}/${clean}`;
 }

@@ -13,7 +13,7 @@ const links = [
   { n: 'Pinterest', u: `https://pinterest.com/pin/create/button/?url=${e(url)}&description=${e(title)}${img ? `&media=${e(img)}` : ''}` },
   { n: 'Telegram', u: `https://t.me/share/url?url=${e(url)}&text=${e(title)}` },
 ];
-const en = lang === 'en';
+const en = lang !== 'ko';
 ---
 <div class="share" data-url={url} data-title={title}>
   <span class="lbl">{en ? 'Share with a friend' : '친구에게 공유하기'}</span>

@@ -6,9 +6,9 @@ import type { Lang } from '../i18n/ui';
 interface Props { lang: Lang; items?: NewsItem[]; limit?: number }
 const { lang, limit = 5 } = Astro.props;
 const items = Astro.props.items ?? liveNews('ko');
-const en = lang === 'en';
+const en = lang !== 'ko';
 ---
-{lang === 'en' && items.length > 0 && (
+{lang !== 'ko' && items.length > 0 && (
   <section class="nk">
     <h2>{en ? '📰 Learn Korean from today\'s headlines' : '📰 뉴스로 배우는 한국어'}</h2>
     <p class="muted">{en

@@ -9,12 +9,12 @@ import SpeakScript from './SpeakScript.astro';
 import NewsList from './NewsList.astro';
 import NewsKorean from './NewsKorean.astro';
 import news from '../data/news.json';
-import { ui, href, type Lang } from '../i18n/ui';
+import { ui, href, type Lang, locale } from '../i18n/ui';
 import { getPosts } from '../lib/posts';
 import { getTitles } from '../lib/titles';
 import { getUpcomingEvents } from '../lib/events';
 interface Props { lang: Lang }
-const { lang } = Astro.props; const t = ui[lang]; const en = lang === 'en';
+const { lang } = Astro.props; const t = ui[lang]; const en = lang !== 'ko';
 const posts = await getPosts(lang);
 const pick = (f: (d: any) => boolean, n = 3) => posts.filter((p) => f(p.data)).slice(0, n);
 const learn = pick((d) => d.category === 'learn' && d.series !== 'top5');
@@ -30,7 +30,7 @@ const P = (n: string) => `${import.meta.env.BASE_URL}photos/${n}.webp`;
 const now = process.env.SITE_NOW ? new Date(process.env.SITE_NOW) : new Date();
 const fresh = [...posts, ...reviews].filter((p) => now.getTime() - p.data.pubDate.getTime() < 86_400_000).length;
 const hasNews = ((news as any)[lang]?.length || (news as any).en?.length) > 0;
-const today = now.toLocaleDateString(en ? 'en-GB' : 'ko-KR', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'Europe/Budapest' });
+const today = now.toLocaleDateString(locale(lang), { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'Europe/Budapest' });
 const pillars = [
   { key: 'learn', to: 'learn/', img: P('learn-korean'), ko: '한국어',
     text: en ? 'The Korean people really use: slang, phrases, free word charts and a daily quiz.' : '외국인 친구에게 알려 줄 진짜 한국어: 슬랭, 표현, 단어표, 매일 퀴즈.' },

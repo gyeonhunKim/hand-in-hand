@@ -18,7 +18,7 @@ const hangul = /[가-힣]/;
           <a href={i.link} target="_blank" rel="noopener nofollow">{i.title}</a>
           <span class="meta"><b>{i.source}</b> · <time datetime={i.date} data-ago>{i.date.slice(0, 10)}</time></span>
           {words.length > 0 && (
-            <span class="chips">{words.map((w) => <span class="chip-w" title={w.en}><b lang="ko">{w.ko}</b> {w.rom} · {lang === 'en' ? w.en : w.en}</span>)}</span>
+            <span class="chips">{words.map((w) => <span class="chip-w" title={w.en}><b lang="ko">{w.ko}</b> {w.rom} · {lang !== 'ko' ? w.en : w.en}</span>)}</span>
           )}
         </li>
       );

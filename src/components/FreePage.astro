@@ -3,7 +3,7 @@ import Base from '../layouts/Base.astro';
 import ShareBar from './ShareBar.astro';
 import { href, type Lang } from '../i18n/ui';
 interface Props { lang: Lang }
-const { lang } = Astro.props; const en = lang === 'en';
+const { lang } = Astro.props; const en = lang !== 'ko';
 const B = import.meta.env.BASE_URL;
 const langs = [['en', '🇬🇧 English'], ['es', '🇪🇸 Español'], ['pt', '🇧🇷 Português'], ['fr', '🇫🇷 Français'], ['de', '🇩🇪 Deutsch'], ['hu', '🇭🇺 Magyar'], ['id', '🇮🇩 Bahasa Indonesia']];
 const title = en ? 'Free Korean learning resources: printable Hangul chart & word charts (PDF)' : '무료 한국어 자료: 한글표, 단어표 PDF (7개 언어)';

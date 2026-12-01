@@ -9,7 +9,7 @@ interface Props { lang: Lang; word: any }
 const { lang, word } = Astro.props; const t = ui[lang]; const w = word.data;
 const shows = (await getTitles(lang)).filter((e) => w.from.includes(slugOf(e.id)));
 const related = (await getCollection('words')).filter((x) => x.id !== word.id && x.data.from.some((f: string) => w.from.includes(f))).slice(0, 6);
-const title = lang === 'en'
+const title = lang !== 'ko'
   ? `What does ${w.korean} (${w.romanization.split(' ')[0]}) mean in Korean?`
   : `${w.korean} 뜻과 쓰임새`;
 const jsonLd = {
@@ -36,7 +36,7 @@ const jsonLd = {
     </section>
   )}
   {related.length > 0 && (
-    <section><h2>{lang === 'en' ? 'More words from the same shows' : '같은 작품의 다른 표현'}</h2>
+    <section><h2>{lang !== 'ko' ? 'More words from the same shows' : '같은 작품의 다른 표현'}</h2>
       <div class="grid">{related.map((r) => <WordCard lang={lang} word={r} />)}</div>
     </section>
   )}

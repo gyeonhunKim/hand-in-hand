@@ -6,7 +6,7 @@ import PlanTrip from './PlanTrip.astro';
 import { ui, href, type Lang } from '../i18n/ui';
 import { getPosts, postSlug } from '../lib/posts';
 interface Props { lang: Lang }
-const { lang } = Astro.props; const t = ui[lang]; const en = lang === 'en';
+const { lang } = Astro.props; const t = ui[lang]; const en = lang !== 'ko';
 const posts = await getPosts(lang, (d) => d.category === 'travel');
 const live = new Set(posts.map((p) => postSlug(p.id)));
 const P = (n: string) => `${import.meta.env.BASE_URL}photos/${n}.webp`;

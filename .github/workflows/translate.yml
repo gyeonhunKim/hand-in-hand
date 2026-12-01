@@ -1,0 +1,49 @@
+name: Translate posts
+
+# Translates posts into the extra site languages with Claude, a few per day, and commits them.
+# Needs the ANTHROPIC_API_KEY repository secret (does nothing without it).
+# The next scheduled deploy (every 3 hours) publishes the new pages.
+on:
+  schedule:
+    - cron: '43 2 * * *'
+  workflow_dispatch:
+    inputs:
+      langs:
+        description: 'Languages (comma separated): es,pt,id,vi,th,hu,ru'
+        default: 'es,pt,id,vi,th,hu,ru'
+      max:
+        description: 'Max translations in this run'
+        default: '30'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: translate
+  cancel-in-progress: false
+
+jobs:
+  translate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Translate
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          pip install --quiet anthropic
+          python3 tools/translate_posts.py --langs "${{ github.event.inputs.langs || 'es,pt,id,vi,th,hu,ru' }}" --max "${{ github.event.inputs.max || '30' }}"
+      - name: Commit translations
+        run: |
+          if [ -n "$(git status --porcelain src/content/posts)" ]; then
+            git config user.name "kchingu-bot"; git config user.email "actions@users.noreply.github.com"
+            git add src/content/posts
+            git commit -m "Translations $(date -u +%F)"
+            git pull --rebase --autostash origin main && git push origin HEAD:main
+          else
+            echo "nothing new"
+          fi

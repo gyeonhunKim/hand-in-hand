@@ -3,8 +3,8 @@ import Base from '../../layouts/Base.astro';
 import { SITE_NAME } from '../../i18n/ui';
 const lang = 'ko';
 ---
-<Base lang={lang} title={lang === 'en' ? 'About' : '소개'} altPath="about/">
-  {lang === 'en' ? (
+<Base lang={lang} title={lang !== 'ko' ? 'About' : '소개'} altPath="about/">
+  {lang !== 'ko' ? (
     <article class="about">
       <h1>About {SITE_NAME}</h1>
       <p>{SITE_NAME} is made by a Korean living in Europe. Friends here keep asking the same things: <em>what does this Korean word really mean?</em>, <em>which K-drama next?</em>, <em>where should I go in Korea?</em> The answers are collected here, explained the way you'd explain them to a friend.</p>

@@ -7,7 +7,7 @@ import ShareBar from './ShareBar.astro';
 import WordCard from './WordCard.astro';
 import SpeakScript from './SpeakScript.astro';
 import { getCollection } from 'astro:content';
-import { ui, AUTHOR, SITE_NAME, href, type Lang } from '../i18n/ui';
+import { ui, AUTHOR, SITE_NAME, href, type Lang, locale } from '../i18n/ui';
 import { services, countries } from '../data/services';
 import { getAvailability, hasTranslation, slugOf, stars } from '../lib/titles';
 interface Props { lang: Lang; entry: any }
@@ -17,7 +17,7 @@ const { Content } = await render(entry);
 const avail = await getAvailability(slug);
 const translated = await hasTranslation(slug, lang);
 const words = (await getCollection('words')).filter((w) => w.data.from.includes(slug));
-const fmt = (x: Date) => x.toLocaleDateString(lang === 'en' ? 'en-GB' : 'ko-KR', { year: 'numeric', month: 'long', day: 'numeric' });
+const fmt = (x: Date) => x.toLocaleDateString(locale(lang), { year: 'numeric', month: 'long', day: 'numeric' });
 
 // Structured data so search engines can show the score as a review snippet.
 const jsonLd = {
@@ -29,7 +29,7 @@ const jsonLd = {
   itemReviewed: { '@type': d.type === 'movie' ? 'Movie' : 'TVSeries', name: d.title, alternateName: d.originalTitle, dateCreated: String(d.year) },
 };
 ---
-<Base lang={lang} title={`${d.title.startsWith(d.originalTitle) ? d.title : `${d.title} (${d.originalTitle})`} ${lang === 'en' ? 'Review' : '리뷰'} [${t.spoilers[d.spoilers as 'none']}] — ${lang === 'en' ? 'where to watch' : '어디서 보나'}`}
+<Base lang={lang} title={`${d.title.startsWith(d.originalTitle) ? d.title : `${d.title} (${d.originalTitle})`} ${lang !== 'ko' ? 'Review' : '리뷰'} [${t.spoilers[d.spoilers as 'none']}] — ${lang !== 'ko' ? 'where to watch' : '어디서 보나'}`}
       description={d.description} altPath={translated ? `title/${slug}/` : null} jsonLd={jsonLd}>
   <article>
     <p class="crumbs"><a href={href(lang)}>{t.reviews}</a> / {t[d.type]}</p>

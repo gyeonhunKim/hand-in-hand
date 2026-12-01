@@ -11,8 +11,8 @@ import Support from './Support.astro';
 import ShareBar from './ShareBar.astro';
 import PlanTrip from './PlanTrip.astro';
 import AffiliateBox from './AffiliateBox.astro';
-import { ui, href, AUTHOR, SITE_NAME, type Lang } from '../i18n/ui';
-import { postSlug, postHasTranslation, getPosts } from '../lib/posts';
+import { ui, href, AUTHOR, SITE_NAME, type Lang, locale } from '../i18n/ui';
+import { postSlug, postHasTranslation, getPosts, postLangs } from '../lib/posts';
 interface Props { lang: Lang; post: any }
 const { lang, post } = Astro.props; const t = ui[lang]; const d = post.data;
 const slug = postSlug(post.id);
@@ -21,7 +21,7 @@ const toc = headings.filter((h) => h.depth === 2);
 const words = (await getCollection('words')).filter((w) => d.words.includes(w.id));
 const translated = await postHasTranslation(slug, lang);
 const more = (await getPosts(lang, (x) => x.category === d.category)).filter((p) => postSlug(p.id) !== slug).slice(0, 3);
-const fmt = (x: Date) => x.toLocaleDateString(lang === 'en' ? 'en-GB' : 'ko-KR', { year: 'numeric', month: 'long', day: 'numeric' });
+const fmt = (x: Date) => x.toLocaleDateString(locale(lang), { year: 'numeric', month: 'long', day: 'numeric' });
 const topicHref = d.series === 'top5' ? href(lang, 'top5/') : d.category === 'learn' ? href(lang, 'learn/') : d.category === 'dramas' ? href(lang, 'dramas/') : href(lang, `topics/${d.category}/`);
 // Card slides made by tools/make_cards.py --site (public/ig/<slug>/01.jpg …)
 const cardDir = path.join(process.cwd(), 'public', 'ig', slug);
@@ -33,7 +33,7 @@ const jsonLd = {
   author: { '@type': 'Organization', name: AUTHOR }, publisher: { '@type': 'Organization', name: SITE_NAME },
 };
 ---
-<Base lang={lang} title={d.title} description={d.description} altPath={translated ? `posts/${slug}/` : null} jsonLd={jsonLd} image={d.image ?? `${import.meta.env.BASE_URL}covers/${slug}-${lang}.jpg`}>
+<Base lang={lang} title={d.title} description={d.description} altPath={`posts/${slug}/`} langs={await postLangs(slug)} jsonLd={jsonLd} image={d.image ?? `${import.meta.env.BASE_URL}covers/${slug}-${lang}.jpg`}>
   <article class="post">
     <header class={`phead ${d.category}`}>
       <div>
@@ -44,14 +44,14 @@ const jsonLd = {
     </header>
     {d.image && <img class:list={['hero-image', { wide: d.category === 'travel' }]} src={d.image} alt={d.title} />}
     {toc.length >= 4 && (
-      <nav class="toc" aria-label={lang === 'en' ? 'Contents' : '목차'}>
-        <p>{lang === 'en' ? 'In this guide' : '목차'}</p>
+      <nav class="toc" aria-label={lang !== 'ko' ? 'Contents' : '목차'}>
+        <p>{lang !== 'ko' ? 'In this guide' : '목차'}</p>
         <ol>{toc.map((h) => <li><a href={`#${h.slug}`}>{h.text.replace(/^\d+\s*/, '')}</a></li>)}</ol>
       </nav>
     )}
     {!d.image && cards.length > 1 && (
-      <section class="cards" aria-label={lang === 'en' ? 'Swipe the cards' : '카드로 보기'}>
-        <p class="swipe">{lang === 'en' ? '👉 Swipe the cards' : '👉 카드로 넘겨 보기'}</p>
+      <section class="cards" aria-label={lang !== 'ko' ? 'Swipe the cards' : '카드로 보기'}>
+        <p class="swipe">{lang !== 'ko' ? '👉 Swipe the cards' : '👉 카드로 넘겨 보기'}</p>
         <div class="strip">{cards.map((f, i) => <img src={cardUrl(f)} alt={`${d.title} — ${i + 1}/${cards.length}`} width="1080" height="1350" loading={i < 2 ? 'eager' : 'lazy'} />)}</div>
       </section>
     )}

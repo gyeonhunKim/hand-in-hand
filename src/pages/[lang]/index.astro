@@ -1,0 +1,50 @@
+---
+// Home page of an extra language: translated posts + links to the English sections.
+import Base from '../../layouts/Base.astro';
+import PostCard from '../../components/PostCard.astro';
+import { ui, href, EXTRA_LANGS, type Lang } from '../../i18n/ui';
+import { getPosts, activeExtraLangs } from '../../lib/posts';
+import freePages from '../../data/free-pages.json';
+export async function getStaticPaths() { return (await activeExtraLangs()).filter((l) => EXTRA_LANGS.includes(l)).map((lang) => ({ params: { lang } })); }
+const lang = Astro.params.lang as Lang; const t = ui[lang];
+const posts = await getPosts(lang);
+const travel = posts.filter((p) => p.data.category === 'travel');
+const other = posts.filter((p) => p.data.category !== 'travel');
+const free = (freePages as any)[lang];
+---
+<Base lang={lang} altPath="">
+  <section class="hero">
+    <p class="hi">안녕하세요 · Made by a Korean</p>
+    <h1>{t.heroTitle}</h1>
+    <p class="lead">{t.tagline}</p>
+    <div class="cta">
+      {travel.length > 0 && <a class="btn" href="#travel">{t.topics.travel}</a>}
+      {free && <a class="btn ghost" href={`${import.meta.env.BASE_URL}free/${lang}/`}>🎁 {t.topics.free}</a>}
+      <a class="btn ghost" href={href('en', 'correct/')}>✍️ {t.topics.correct}</a>
+    </div>
+  </section>
+  {travel.length > 0 && (
+    <section id="travel"><h2>{t.topics.travel}</h2><div class="grid">{travel.map((p) => <PostCard lang={lang} post={p} />)}</div></section>
+  )}
+  {other.length > 0 && (
+    <section><h2>{t.topics.learn}</h2><div class="grid">{other.map((p) => <PostCard lang={lang} post={p} />)}</div></section>
+  )}
+  <section class="more">
+    <h2>English · {t.seeAll}</h2>
+    <p>
+      <a href={href('en', 'topics/travel/')}>Korea Travel</a> · <a href={href('en', 'learn/')}>Learn Korean</a> ·
+      <a href={href('en', 'dramas/')}>K-Dramas</a> · <a href={href('en', 'topics/kpop/')}>K-Pop</a> · <a href={href('en', 'quiz/')}>Daily quiz</a>
+    </p>
+  </section>
+</Base>
+<style>
+  .hero { margin: 32px 0 10px; max-width: 760px; }
+  .hi { font-weight:800; color: var(--accent); margin:0; font-size:.88rem; }
+  .hero h1 { margin: 8px 0 12px; }
+  .lead { color: var(--muted); font-size: 1.08rem; }
+  .cta { display:flex; flex-wrap:wrap; gap:8px; margin-top: 16px; }
+  .btn { background: var(--text); color:#fff; text-decoration:none; font-weight:700; padding:10px 16px; border-radius:8px; }
+  .btn.ghost { background:#fff; color: var(--text); border:1px solid var(--line); }
+  .grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap:16px; }
+  .more a { font-weight: 700; }
+</style>

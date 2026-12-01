@@ -4,7 +4,7 @@ import trip from '../data/trip-links.json';
 import AffiliateBox from './AffiliateBox.astro';
 import { href, type Lang } from '../i18n/ui';
 interface Props { lang: Lang }
-const { lang } = Astro.props; const en = lang === 'en';
+const { lang } = Astro.props; const en = lang !== 'ko';
 const B = import.meta.env.BASE_URL;
 const hasAffiliate = trip.links.some((l) => l.affiliate);
 const guides = [

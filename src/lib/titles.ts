@@ -21,7 +21,7 @@ export async function getAvailability(slug: string) {
 
 /** True when the same title exists (and is published) in the other language. */
 export async function hasTranslation(slug: string, lang: Lang) {
-  const other = await getTitles(lang === 'en' ? 'ko' : 'en');
+  const other = await getTitles(lang !== 'ko' ? 'ko' : 'en');
   return other.some((t) => slugOf(t.id) === slug);
 }
 

@@ -1,5 +1,5 @@
 ---
-import { ui, href, type Lang } from '../i18n/ui';
+import { ui, href, type Lang, locale } from '../i18n/ui';
 import { postSlug } from '../lib/posts';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -10,7 +10,7 @@ const gen = `covers/${slug}-${lang}-card.jpg`;
 const cover = d.image ?? (fs.existsSync(path.join(process.cwd(), 'public', gen)) ? `${import.meta.env.BASE_URL}${gen}` : null);
 const now = process.env.SITE_NOW ? new Date(process.env.SITE_NOW) : new Date();
 const isNew = now.getTime() - d.pubDate.getTime() < 3 * 86_400_000;
-const fmt = (x: Date) => x.toLocaleDateString(lang === 'en' ? 'en-GB' : 'ko-KR', { month: 'short', day: 'numeric' });
+const fmt = (x: Date) => x.toLocaleDateString(locale(lang), { month: 'short', day: 'numeric' });
 ---
 <a class={`pcard ${d.category}`} href={href(lang, `posts/${postSlug(post.id)}/`)}>
   <div class={`art ${cover ? 'has-cover' : ''}`}>{cover ? <img class="cover" src={cover} alt="" loading="lazy" /> : <img src={`${import.meta.env.BASE_URL}stickers/${d.sticker}.webp`} alt="" loading="lazy" />}</div>

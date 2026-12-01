@@ -3,7 +3,7 @@
 import Base from '../layouts/Base.astro';
 import { href, type Lang } from '../i18n/ui';
 interface Props { lang: Lang }
-const { lang } = Astro.props; const en = lang === 'en';
+const { lang } = Astro.props; const en = lang !== 'ko';
 const T = en ? {
   title: 'Check my Korean: free corrections by a native Korean',
   h1: 'Check my Korean ✍️',

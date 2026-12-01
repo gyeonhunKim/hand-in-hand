@@ -1,11 +1,19 @@
 ---
 import 'pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css';
-import { SITE_NAME, ADSENSE_CLIENT, ui, href, type Lang } from '../i18n/ui';
-interface Props { lang: Lang; title?: string; description?: string; altPath?: string | null; jsonLd?: object; image?: string; noindex?: boolean; htmlLang?: string }
-const { lang, title, description = ui[lang].tagline, altPath = '', jsonLd, image, noindex = false, htmlLang } = Astro.props;
+import { SITE_NAME, ADSENSE_CLIENT, ui, href, LANGS, type Lang } from '../i18n/ui';
+import { activeExtraLangs } from '../lib/posts';
+interface Props { lang: Lang; title?: string; description?: string; altPath?: string | null; jsonLd?: object; image?: string; noindex?: boolean; htmlLang?: string; langs?: Lang[] }
+const { lang, title, description = ui[lang].tagline, altPath = '', jsonLd, image, noindex = false, htmlLang, langs } = Astro.props;
 const t = ui[lang];
-const fullTitle = title ? `${title} | ${SITE_NAME}` : `${SITE_NAME} — ${lang === 'en' ? 'Learn Korean, K-pop, K-dramas & Korea travel, from a Korean' : '한국인이 알려 주는 한국어, K-pop, K-드라마, 한국 여행'}`;
-const other: Lang = lang === 'en' ? 'ko' : 'en';
+const fullTitle = title ? `${title} | ${SITE_NAME}` : `${SITE_NAME} — ${lang !== 'ko' ? 'Learn Korean, K-pop, K-dramas & Korea travel, from a Korean' : '한국인이 알려 주는 한국어, K-pop, K-드라마, 한국 여행'}`;
+const other: Lang = lang === 'ko' ? 'en' : lang === 'en' ? 'ko' : 'en';
+// Languages this page exists in (alternates). Default: this language, plus the other of en/ko when altPath is given.
+const pageLangs: Lang[] = langs ?? (altPath === null ? [lang] : lang === 'en' || lang === 'ko' ? [lang, other] : [lang]);
+const active = new Set<Lang>(['en', 'ko', lang, ...(await activeExtraLangs())]);
+// Sections exist in English and Korean; extra languages link to the English sections.
+const navLang: Lang = lang === 'ko' ? 'ko' : 'en';
+const menu = LANGS.filter((l) => active.has(l.code)).map((l) => ({ ...l,
+  url: pageLangs.includes(l.code) && altPath !== null ? href(l.code, altPath ?? '') : href(l.code) }));
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const altUrl = altPath === null ? null : new URL(href(other, altPath ?? ''), Astro.site);
 const ogImage = new URL(image ?? `${import.meta.env.BASE_URL}stickers/hanbok.webp`, Astro.site);
@@ -35,14 +43,14 @@ const nav = [
   {noindex && <meta name="robots" content="noindex" />}
   <link rel="canonical" href={canonical} />
   <link rel="alternate" hreflang={htmlLang ?? lang} href={canonical} />
-  {altUrl && <link rel="alternate" hreflang={other} href={altUrl} />}
+  {altPath !== null && pageLangs.filter((l) => l !== lang).map((l) => <link rel="alternate" hreflang={l} href={new URL(href(l, altPath ?? ''), Astro.site)} />)}
   <meta property="og:title" content={fullTitle} />
   <meta property="og:description" content={description} />
   <meta property="og:type" content="website" />
   <meta property="og:url" content={canonical} />
   <meta property="og:image" content={ogImage} />
   <meta name="twitter:card" content="summary_large_image" />
-  <link rel="alternate" type="application/rss+xml" title={SITE_NAME} href={`${import.meta.env.BASE_URL}${lang === 'en' ? '' : 'ko/'}rss.xml`} />
+  <link rel="alternate" type="application/rss+xml" title={SITE_NAME} href={`${import.meta.env.BASE_URL}${lang !== 'ko' ? '' : 'ko/'}rss.xml`} />
   <link rel="icon" href={`${import.meta.env.BASE_URL}favicon.svg`} type="image/svg+xml" />
   {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
   {import.meta.env.PROD && <script async is:inline src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT}`} crossorigin="anonymous"></script>}
@@ -60,18 +68,21 @@ const nav = [
       <a class="logo" href={href(lang)}><span class="k">K</span>chingu</a>
       <div class="right">
         <div class="search" id="search">
-          <button type="button" class="sbtn" aria-label={lang === 'en' ? 'Search' : '검색'} aria-expanded="false">🔍</button>
+          <button type="button" class="sbtn" aria-label={lang !== 'ko' ? 'Search' : '검색'} aria-expanded="false">🔍</button>
           <div class="spanel" hidden>
-            <input type="search" placeholder={lang === 'en' ? 'Search posts, dramas, Korean words…' : '글, 드라마, 한국어 단어 검색…'} autocomplete="off" />
+            <input type="search" placeholder={lang !== 'ko' ? 'Search posts, dramas, Korean words…' : '글, 드라마, 한국어 단어 검색…'} autocomplete="off" />
             <ul class="sresults"></ul>
           </div>
         </div>
-        {altUrl && <a class="lang" href={altUrl.pathname} hreflang={other}>{t.switchLang}</a>}
+        <details class="langs">
+          <summary class="lang">🌐 {LANGS.find((l) => l.code === lang)?.name}</summary>
+          <ul>{menu.map((l) => <li><a href={l.url} hreflang={l.code} class:list={{ cur: l.code === lang }}>{l.name}</a></li>)}</ul>
+        </details>
       </div>
     </div>
     <nav class="wrap topics" aria-label="Topics">
       {nav.map((n) => {
-        const to = href(lang, n.to);
+        const to = href(navLang, n.to);
         return (
           <a href={to} class:list={['topic', { active: path.startsWith(to) }]}>{t.topics[n.key]}</a>
         );
@@ -79,7 +90,7 @@ const nav = [
     </nav>
   </header>
   <main class="wrap"><slot /></main>
-  <script is:inline define:vars={{ indexUrl: `${import.meta.env.BASE_URL}search/${lang}.json`, noHits: lang === 'en' ? 'Nothing found. Try another word!' : '검색 결과가 없어요. 다른 단어로 찾아보세요!' }}>
+  <script is:inline define:vars={{ indexUrl: `${import.meta.env.BASE_URL}search/${lang === 'ko' ? 'ko' : 'en'}.json`, noHits: lang !== 'ko' ? 'Nothing found. Try another word!' : '검색 결과가 없어요. 다른 단어로 찾아보세요!' }}>
     (() => {
       const box = document.getElementById('search'); if (!box) return;
       const btn = box.querySelector('.sbtn'), panel = box.querySelector('.spanel'), input = panel.querySelector('input'), list = panel.querySelector('.sresults');
@@ -110,7 +121,7 @@ const nav = [
   <footer class="site-footer">
     <div class="wrap">
       <p>{t.footer}</p>
-      <p><a href={href(lang, 'about/')}>{t.about}</a> · <a href={href(lang, 'privacy/')}>{lang === 'en' ? 'Privacy' : '개인정보처리방침'}</a> · © {new Date().getFullYear()} {SITE_NAME}</p>
+      <p><a href={href(navLang, 'about/')}>{t.about}</a> · <a href={href(navLang, 'privacy/')}>{lang !== 'ko' ? 'Privacy' : '개인정보처리방침'}</a> · © {new Date().getFullYear()} {SITE_NAME}</p>
     </div>
   </footer>
 </body>
@@ -147,6 +158,10 @@ const nav = [
   .sresults span { display:block; color:var(--muted); font-size:.8rem; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
   @media (max-width: 560px) { .spanel { position:fixed; left:12px; right:12px; top:58px; width:auto; } }
   .sresults .none { padding:10px; color:var(--muted); font-size:.9rem; }
+  .langs { position:relative; } .langs summary { list-style:none; cursor:pointer; } .langs summary::-webkit-details-marker { display:none; }
+  .langs ul { position:absolute; right:0; top:38px; z-index:60; list-style:none; margin:0; padding:6px; background:#fff; border:1px solid var(--line); border-radius:12px; box-shadow: var(--shadow); min-width:170px; }
+  .langs li a { display:block; padding:6px 10px; border-radius:8px; color:var(--text); text-decoration:none; font-weight:600; font-size:.9rem; }
+  .langs li a:hover { background: var(--bg2); } .langs li a.cur { color: var(--accent); }
   .lang { border:1px solid var(--line); background:#fff; padding:4px 12px; border-radius:999px; color:var(--text); text-decoration:none; font-size:.85rem; font-weight:600; }
   .topics { display:flex; gap:0; overflow-x:auto; padding-bottom:4px; scrollbar-width:none; }
   .topics::-webkit-scrollbar { display:none; }

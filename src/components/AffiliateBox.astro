@@ -3,7 +3,7 @@
 import aff from '../data/affiliates.json';
 import type { Lang } from '../i18n/ui';
 interface Props { lang: Lang; group: 'travel' | 'learn' }
-const { lang, group } = Astro.props; const en = lang === 'en';
+const { lang, group } = Astro.props; const en = lang !== 'ko';
 const items = (aff as any)[group].filter((i: any) => i.link);
 ---
 {items.length > 0 && (

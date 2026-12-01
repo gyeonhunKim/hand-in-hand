@@ -2,7 +2,7 @@
 import Base from '../layouts/Base.astro';
 import { href, type Lang } from '../i18n/ui';
 interface Props { lang: Lang }
-const { lang } = Astro.props; const en = lang === 'en';
+const { lang } = Astro.props; const en = lang !== 'ko';
 const T = en
   ? { title: 'Your Korean correction', you: 'You wrote', q: 'Your question', corrected: 'Corrected', natural: 'More natural', points: 'What changed', wait: 'Your text is waiting for correction. Please check back soon (we will email you).', none: 'This link is not valid or has expired (corrections are kept for 60 days).', again: 'Send another text →' }
   : { title: '한국어 첨삭 결과', you: '내가 쓴 글', q: '질문', corrected: '고친 문장', natural: '더 자연스럽게', points: '바뀐 부분', wait: '아직 첨삭 중이에요. 조금만 기다려 주세요 (준비되면 메일로 알려 드려요).', none: '링크가 올바르지 않거나 만료됐어요 (첨삭은 60일 동안 보관돼요).', again: '다른 글 보내기 →' };

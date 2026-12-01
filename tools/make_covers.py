@@ -1,6 +1,6 @@
 """Editorial cover image for every post and language: public/covers/<slug>-<lang>.jpg (1200x675).
 Used on post cards and as the social-share image. Run before `npm run build`."""
-import pathlib, re, sys
+import pathlib, re, shutil, sys
 from PIL import Image, ImageDraw, ImageFont
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -38,6 +38,7 @@ def wrap(d, text, f, width):
 
 def cover(fm, lang, out, thumb=False):
     cat = 'top5' if fm.get('series') == 'top5' else fm.get('category', 'learn')
+    lang = lang if lang in LABEL else 'en'  # extra languages use the English section labels
     c1, c2 = PAL.get(cat, PAL['learn'])
     im = Image.new('RGB', (W, H)); px = im.load()
     for y in range(H):
@@ -78,6 +79,11 @@ def main():
     n = 0
     for md in sorted((ROOT / 'src/content/posts').glob('*/*.md')):
         slug, lang = md.parent.name, md.stem
+        if lang == 'th':  # the cover font has no Thai glyphs: reuse the English covers
+            for suffix in ('', '-card'):
+                src = outdir / f'{slug}-en{suffix}.jpg'
+                if src.exists(): shutil.copyfile(src, outdir / f'{slug}-th{suffix}.jpg')
+            continue
         for name, thumb in ((f'{slug}-{lang}.jpg', False), (f'{slug}-{lang}-card.jpg', True)):
             out = outdir / name
             if out.exists() and out.stat().st_mtime > md.stat().st_mtime and '--force' not in sys.argv: continue

@@ -14,5 +14,19 @@ export async function getPosts(lang: Lang, filter: (d: any) => boolean = () => t
 }
 
 export async function postHasTranslation(slug: string, lang: Lang) {
-  return (await getPosts(lang === 'en' ? 'ko' : 'en')).some((p) => postSlug(p.id) === slug);
+  return (await getPosts(lang !== 'ko' ? 'ko' : 'en')).some((p) => postSlug(p.id) === slug);
+}
+
+/** Languages in which a post is published. */
+export async function postLangs(slug: string): Promise<Lang[]> {
+  const now = process.env.SITE_NOW ? new Date(process.env.SITE_NOW) : new Date();
+  const all = await getCollection('posts', ({ id, data }) => postSlug(id) === slug && (import.meta.env.DEV || (!data.draft && data.pubDate <= now)));
+  return all.map((p) => langOf(p.id));
+}
+
+/** Extra languages (beyond en/ko) that have at least one published post. */
+export async function activeExtraLangs(): Promise<Lang[]> {
+  const now = process.env.SITE_NOW ? new Date(process.env.SITE_NOW) : new Date();
+  const all = await getCollection('posts', ({ id, data }) => !['en', 'ko'].includes(langOf(id)) && !data.draft && data.pubDate <= now);
+  return [...new Set(all.map((p) => langOf(p.id)))];
 }
