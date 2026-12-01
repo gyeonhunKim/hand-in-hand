@@ -19,8 +19,9 @@ const canonical = new URL(canonicalPath ?? Astro.url.pathname, Astro.site);
 const altUrl = altPath === null ? null : new URL(href(other, altPath ?? ''), Astro.site);
 const ogImage = new URL(image ?? `${import.meta.env.BASE_URL}stickers/hanbok.webp`, Astro.site);
 const path = Astro.url.pathname;
-const NAV_ICON: Record<string, string> = { travel: 'plane', learn: 'flag', free: 'map', kpop: 'headphones', dramas: 'clapper', top5: 'popcorn', quiz: 'camera', news: 'tv', beauty: 'lipstick', events: 'signpost' };
+const NAV_ICON: Record<string, string> = { filming: 'clapper', travel: 'plane', learn: 'flag', free: 'map', kpop: 'headphones', dramas: 'tv', top5: 'popcorn', quiz: 'camera', news: 'tv', beauty: 'lipstick', events: 'signpost' };
 const nav = [
+  { key: 'filming', to: 'filming-locations/' },
   { key: 'travel', to: 'topics/travel/' },
   { key: 'learn', to: 'learn/' },
   { key: 'free', to: 'free/' },

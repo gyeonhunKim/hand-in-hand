@@ -3,6 +3,7 @@ import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import PostCard from './PostCard.astro';
 import TitleCard from './TitleCard.astro';
+import films from '../data/filming.json';
 import WordCard from './WordCard.astro';
 import EventList from './EventList.astro';
 import SpeakScript from './SpeakScript.astro';
@@ -22,6 +23,8 @@ const kpop = pick((d) => ['idols', 'music'].includes(d.category));
 const travel = pick((d) => d.category === 'travel');
 const top5 = pick((d) => d.series === 'top5');
 const reviews = (await getTitles(lang)).slice(0, 3);
+const liveSlugs = new Set(posts.map((p) => p.id.split('/')[0]));
+const filming = films.filter((f) => liveSlugs.has(f.guide)).slice(0, 6);
 // "This week's debate": the newest published A-or-B debate post (a new one goes live every week).
 const debate = (await getPosts(lang, (d) => d.series === 'debate'))[0];
 const poll = debate && (() => { const m = /<div class="poll" data-q="([^"]*)" data-a="([^"]*)" data-b="([^"]*)"/.exec(debate.body ?? ''); return m ? { q: m[1], a: m[2], b: m[3], url: href(lang, `posts/${debate.id.split('/')[0]}/`) } : null; })();
@@ -60,11 +63,25 @@ for (const r of await getTitles(lang)) index[href(lang, `title/${r.id.split('/')
     <h1>{t.heroTitle}</h1>
     <p class="lead">{t.tagline}</p>
     <div class="cta">
-      <a class="btn" href={href(lang, 'topics/travel/')}>{t.topics.travel}</a>
-      <a class="btn ghost" href={href(lang, 'learn/')}>{t.topics.learn}</a>
+      <a class="btn" href={href(lang, 'filming-locations/')}>🎬 {t.topics.filming}</a>
+      <a class="btn ghost" href={href(lang, 'topics/travel/')}>{t.topics.travel}</a>
       <a class="btn ghost" href={href(lang, 'trip-quiz/')}>{en ? 'Which Korean city are you?' : '나랑 맞는 한국 여행지'}</a>
     </div>
   </section>
+
+  {filming.length > 0 && (
+    <section class="films">
+      <h2><img class="sti" src="/stickers/v2/clapper.webp" alt="" width="40" height="40" loading="lazy" />{en ? 'K-Drama Filming Locations' : 'K-드라마 촬영지'} <a class="see" href={href(lang, 'filming-locations/')}>{en ? 'Map & all guides →' : '지도와 전체 보기 →'}</a></h2>
+      <div class="frow">
+        {filming.map((f) => (
+          <a class="fcard" href={href(lang, `posts/${f.guide}/`)}>
+            <img src={`/covers/title-${f.review}.jpg`} alt="" loading="lazy" width="1200" height="630" />
+            <span><strong>{en ? f.en : f.ko}</strong><small>📍 {en ? f.region_en : f.region_ko}</small></span>
+          </a>
+        ))}
+      </div>
+    </section>
+  )}
 
   <section class="pillars">
     {pillars.map((p) => (
@@ -103,7 +120,6 @@ for (const r of await getTitles(lang)) index[href(lang, `title/${r.id.split('/')
           <p class="label">{t.wordOfDay}</p>
           <WordCard lang={lang} word={word} />
           <a class="btn quizbtn" href={href(lang, 'quiz/')}>{t.quiz.title} →</a>
-          <a class="minilink" href={href(lang, 'correct/')}>✍️ {t.topics.correct}</a>
         </div>
       )}
       <div class="grid g2">{learn.slice(0, 2).map((p) => <PostCard lang={lang} post={p} />)}</div>
@@ -163,6 +179,13 @@ for (const r of await getTitles(lang)) index[href(lang, `title/${r.id.split('/')
   .debate .dq { flex:1; font-weight:700; min-width:200px; }
   .debate .dgo { color:var(--accent); font-weight:700; font-size:.9rem; white-space:nowrap; }
   .hero { margin:36px 0 22px; max-width:760px; }
+  .films { margin-top:10px; }
+  .frow { display:grid; grid-template-columns:repeat(auto-fill,minmax(250px,1fr)); gap:14px; }
+  .fcard { display:block; border-radius:14px; overflow:hidden; background:#0a0a0f; color:#fff; text-decoration:none; position:relative; transition: transform .15s; }
+  .fcard:hover { transform:translateY(-3px); }
+  .fcard img { width:100%; height:auto; aspect-ratio:1200/630; object-fit:cover; display:block; }
+  .fcard span { display:flex; justify-content:space-between; align-items:center; gap:8px; padding:10px 14px; }
+  .fcard strong { font-size:.98rem; } .fcard small { color:#ffb3c0; font-weight:700; white-space:nowrap; }
   .hi { font-weight:800; color: var(--accent); margin:0; letter-spacing:.03em; font-size:.88rem; }
   .hero h1 { margin: 8px 0 12px; font-size: clamp(2rem, 5vw, 3rem); }
   .lead { color: var(--muted); font-size:1.08rem; margin:0; }

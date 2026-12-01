@@ -1,0 +1,339 @@
+[
+ {
+  "key": "goblin",
+  "review": "goblin",
+  "guide": "goblin-filming-locations",
+  "en": "Goblin",
+  "ko": "도깨비",
+  "year": 2016,
+  "hue": 330,
+  "pin": [
+   37.892,
+   128.828
+  ],
+  "region_en": "Gangneung & Seoul",
+  "region_ko": "강릉 · 서울",
+  "time_en": "Half a day in Gangneung (+1 hour in Seoul)",
+  "time_ko": "강릉 반나절 (+서울 1시간)",
+  "get_en": "KTX from Seoul to Gangneung (about 2 hours), then a local bus or taxi north to Jumunjin (about 30 minutes).",
+  "get_ko": "서울에서 KTX로 강릉(약 2시간), 시내버스나 택시로 주문진까지 북쪽으로 약 30분.",
+  "intro_en": "Gong Yoo's 939-year-old goblin made a small breakwater on the east coast one of the most photographed spots in Korea. Bring a red scarf.",
+  "intro_ko": "공유의 939살 도깨비 덕분에 동해안의 작은 방파제가 한국에서 가장 많이 사진 찍히는 곳 중 하나가 됐어요. 빨간 목도리 챙기세요.",
+  "spots": [
+   {
+    "en": "Jumunjin Breakwater",
+    "ko": "주문진 방파제 (도깨비 촬영지)",
+    "area_en": "Jumunjin, Gangneung",
+    "area_ko": "강릉 주문진",
+    "addr": "1609 Haean-ro, Jumunjin-eup, Gangneung-si (강릉시 주문진읍 해안로 1609)",
+    "scene_en": "The most famous scene of the drama: the breakwater, the sea and a red scarf. Fans recreate it every day.",
+    "scene_ko": "드라마에서 가장 유명한 장면이 나온 곳. 방파제, 바다, 그리고 빨간 목도리. 매일 팬들이 장면을 재현해요.",
+    "tip_en": "It is just before Jumunjin Port, not at the main beach. Go early in the morning or on a weekday: there is often a photo queue, and the light over the sea is softer.",
+    "tip_ko": "주문진 해수욕장이 아니라 주문진항 가기 전에 있어요. 사진 줄이 생기니 이른 아침이나 평일에 가세요. 바다 위 빛도 더 부드러워요."
+   },
+   {
+    "en": "Deoksugung Stone Wall Road",
+    "ko": "덕수궁 돌담길",
+    "area_en": "Jung-gu, Seoul",
+    "area_ko": "서울 중구",
+    "addr": "Deoksugung-gil, Jung-gu, Seoul (서울 중구 덕수궁길)",
+    "scene_en": "Seoul’s most romantic walk, along the palace wall, where the drama’s city scenes come to life.",
+    "scene_ko": "궁궐 돌담을 따라 걷는 서울에서 가장 로맨틱한 길. 드라마의 서울 장면 분위기를 그대로 느낄 수 있어요.",
+    "tip_en": "Combine it with Deoksugung palace (open in the evening) and City Hall Station. Beautiful in autumn.",
+    "tip_ko": "저녁에도 여는 덕수궁, 시청역과 함께 묶으세요. 가을에 특히 아름다워요."
+   }
+  ],
+  "also_en": "Some of the most romantic scenes were filmed in **Quebec City, Canada** (Château Frontenac and the old town).",
+  "also_ko": "가장 로맨틱한 장면 일부는 **캐나다 퀘벡시티**(샤토 프롱트낙과 구시가지)에서 촬영됐어요."
+ },
+ {
+  "key": "hometown",
+  "review": "hometown-cha-cha-cha",
+  "guide": "hometown-cha-cha-cha-filming-locations",
+  "en": "Hometown Cha-Cha-Cha",
+  "ko": "갯마을 차차차",
+  "year": 2021,
+  "hue": 190,
+  "pin": [
+   36.1,
+   129.47
+  ],
+  "region_en": "Pohang (Cheongha & Guryongpo)",
+  "region_ko": "포항 (청하 · 구룡포)",
+  "time_en": "A full day from Pohang",
+  "time_ko": "포항에서 하루",
+  "get_en": "KTX from Seoul to Pohang (about 2.5 hours). Cheongha is north of the city and Guryongpo is south-east, so a taxi or a taxi tour is the easiest way to see both in a day.",
+  "get_ko": "서울에서 KTX로 포항(약 2시간 반). 청하는 포항 북쪽, 구룡포는 남동쪽이라 하루에 둘 다 보려면 택시나 택시 투어가 가장 편해요.",
+  "intro_en": "Gongjin, the seaside village of the drama, doesn't exist. But almost everything you saw was filmed in two real places near Pohang: Cheongha and Guryongpo.",
+  "intro_ko": "드라마의 바닷가 마을 \"공진\"은 실제로는 없어요. 하지만 화면 속 거의 모든 곳이 포항의 두 동네, 청하와 구룡포에서 촬영됐어요.",
+  "spots": [
+   {
+    "en": "Cheongha Gongjin Market",
+    "ko": "청하 공진시장",
+    "area_en": "Cheongha-myeon, Pohang",
+    "area_ko": "포항 청하면",
+    "addr": "Haean-ro 2308beon-gil, Cheongha-myeon, Buk-gu, Pohang (포항시 북구 청하면 해안로2308번길 일대)",
+    "scene_en": "The village square and market at the heart of Gongjin, where the neighbours gather.",
+    "scene_ko": "이웃들이 모이는 공진 마을의 중심 시장과 광장.",
+    "tip_en": "It is a real market in a quiet town: buy a snack or a coffee and keep your voice down near homes.",
+    "tip_ko": "조용한 동네의 진짜 시장이에요. 간식이나 커피라도 하나 사고, 집 근처에선 조용히."
+   },
+   {
+    "en": "Wolpo Beach",
+    "ko": "월포해수욕장",
+    "area_en": "Cheongha, Pohang",
+    "area_ko": "포항 청하",
+    "addr": "Wolpo-ri, Cheongha-myeon, Buk-gu, Pohang (포항시 북구 청하면 월포리)",
+    "scene_en": "One of the most important beach scenes of the series.",
+    "scene_ko": "시리즈의 가장 중요한 해변 장면 중 하나가 촬영된 곳.",
+    "tip_en": "Sunset here is gorgeous and the beach is far quieter than Busan’s.",
+    "tip_ko": "노을이 아름답고, 부산 해변보다 훨씬 한적해요."
+   },
+   {
+    "en": "Chief Hong’s & Hye-jin’s houses",
+    "ko": "홍반장 집 · 혜진 집",
+    "area_en": "Guryongpo, Pohang",
+    "area_ko": "포항 구룡포",
+    "addr": "Ilchul-ro 204/210beon-gil, Guryongpo-eup, Nam-gu, Pohang (포항시 남구 구룡포읍 일출로)",
+    "scene_en": "The two houses facing the sea where the leads live.",
+    "scene_ko": "두 주인공이 사는, 바다를 마주한 집들.",
+    "tip_en": "These are private houses: take photos from the street only.",
+    "tip_ko": "개인 주택이에요. 길에서 사진만 찍으세요."
+   },
+   {
+    "en": "The Red Lighthouse",
+    "ko": "빨간 등대",
+    "area_en": "Seokbyeong-ri, Guryongpo",
+    "area_ko": "구룡포 석병리",
+    "addr": "745-2 Seokbyeong-ri, Guryongpo-eup, Nam-gu, Pohang (포항시 남구 구룡포읍 석병리 745-2)",
+    "scene_en": "The little red lighthouse at the end of the harbour wall.",
+    "scene_ko": "방파제 끝의 작은 빨간 등대.",
+    "tip_en": "Nearby Guryongpo is famous for gwamegi (dried fish) in winter and has a Japanese-era street worth a walk.",
+    "tip_ko": "근처 구룡포는 겨울 과메기로 유명하고, 근대 거리도 걸어 볼 만해요."
+   }
+  ],
+  "also_en": "",
+  "also_ko": ""
+ },
+ {
+  "key": "tangerines",
+  "review": "when-life-gives-you-tangerines",
+  "guide": "when-life-gives-you-tangerines-filming-locations",
+  "en": "When Life Gives You Tangerines",
+  "ko": "폭싹 속았수다",
+  "year": 2025,
+  "hue": 25,
+  "pin": [
+   33.5,
+   126.8
+  ],
+  "region_en": "Jeju Island",
+  "region_ko": "제주",
+  "time_en": "1–2 days on Jeju’s east coast",
+  "time_ko": "제주 동쪽 1~2일",
+  "get_en": "Fly to Jeju (about 1 hour from Seoul or Busan). The east-coast spots are easiest by rental car or taxi.",
+  "get_ko": "제주까지 비행기(서울·부산에서 약 1시간). 동쪽 해안 명소들은 렌터카나 택시가 가장 편해요.",
+  "intro_en": "IU and Park Bo-gum’s Jeju life story sent fans to the island’s east coast. One honest note: many scenes were filmed on a set in Andong and elsewhere, but the sea, the haenyeo and the island light are real Jeju.",
+  "intro_ko": "아이유와 박보검의 제주 인생 이야기 덕분에 팬들이 제주 동쪽 해안을 찾아요. 솔직하게 하나 말하면, 많은 장면은 안동 세트장 등에서 찍었어요. 하지만 바다, 해녀, 섬의 빛은 진짜 제주예요.",
+  "spots": [
+   {
+    "en": "Gimnyeong Beach",
+    "ko": "김녕해수욕장",
+    "area_en": "Gujwa-eup, Jeju",
+    "area_ko": "제주 구좌읍",
+    "addr": "Gimnyeong-ri, Gujwa-eup, Jeju-si (제주시 구좌읍 김녕리)",
+    "scene_en": "The turquoise sea of the leads’ childhood and their mothers’ haenyeo world.",
+    "scene_ko": "주인공들의 어린 시절과 해녀 엄마들의 바다.",
+    "tip_en": "Clear water and black rocks: come on a sunny day around midday for the brightest colours.",
+    "tip_ko": "맑은 물과 검은 바위. 맑은 날 한낮에 오면 색이 가장 예뻐요."
+   },
+   {
+    "en": "Jeju Haenyeo Museum",
+    "ko": "해녀박물관",
+    "area_en": "Hado-ri, Jeju",
+    "area_ko": "제주 하도리",
+    "addr": "Hado-ri, Gujwa-eup, Jeju-si (제주시 구좌읍 하도리)",
+    "scene_en": "Learn the real story behind the drama: Jeju’s women divers, a UNESCO-listed culture.",
+    "scene_ko": "드라마의 진짜 배경 이야기. 유네스코 무형유산인 제주 해녀 문화를 배울 수 있어요.",
+    "tip_en": "Go before the beach: the drama hits harder once you know how hard the haenyeo’s life was.",
+    "tip_ko": "해변 가기 전에 들르세요. 해녀의 삶을 알고 나면 드라마가 더 깊게 와닿아요."
+   },
+   {
+    "en": "Seongsan Ilchulbong",
+    "ko": "성산일출봉",
+    "area_en": "Seongsan, Jeju",
+    "area_ko": "제주 성산",
+    "addr": "Seongsan-eup, Seogwipo-si (서귀포시 성산읍)",
+    "scene_en": "Jeju’s iconic volcanic crater, part of the island scenery in the series.",
+    "scene_ko": "드라마 속 제주 풍경의 일부인 상징적인 화산 분화구.",
+    "tip_en": "Climb at sunrise, then drive the coastal road north to Gimnyeong.",
+    "tip_ko": "일출에 오르고, 해안도로를 따라 북쪽 김녕까지 드라이브하세요."
+   }
+  ],
+  "also_en": "Coastal roads like the **Sinchang Windmill Coastal Road** also appear in fan guides.",
+  "also_ko": "**신창 풍차해안도로** 같은 해안도로도 팬 가이드에 자주 나와요."
+ },
+ {
+  "key": "woo",
+  "review": "extraordinary-attorney-woo",
+  "guide": "extraordinary-attorney-woo-filming-locations",
+  "en": "Extraordinary Attorney Woo",
+  "ko": "이상한 변호사 우영우",
+  "year": 2022,
+  "hue": 210,
+  "pin": [
+   35.35,
+   128.7
+  ],
+  "region_en": "Changwon, Suwon & Seoul",
+  "region_ko": "창원 · 수원 · 서울",
+  "time_en": "Seoul + Suwon in a day; Changwon as a separate trip",
+  "time_ko": "서울+수원 하루, 창원은 따로",
+  "get_en": "Suwon is about 1 hour from Seoul by subway Line 1 or train. Changwon is in the south: KTX to Changwon Station (about 3 hours), then a taxi to the village.",
+  "get_ko": "수원은 서울에서 지하철 1호선이나 기차로 약 1시간. 창원은 남쪽이라 KTX로 창원역(약 3시간), 마을까지 택시.",
+  "intro_en": "Woo Young-woo, whales and kimbap: the gentle legal drama turned an old village tree into a national celebrity.",
+  "intro_ko": "우영우, 고래, 김밥. 따뜻한 법정 드라마가 시골 마을의 오래된 나무를 전국구 스타로 만들었어요.",
+  "spots": [
+   {
+    "en": "The Hackberry Tree of Dongbu Village",
+    "ko": "동부마을 팽나무",
+    "area_en": "Changwon",
+    "area_ko": "창원",
+    "addr": "Dongbu Village, Daesan-myeon, Uichang-gu, Changwon (창원시 의창구 대산면 북부리 동부마을)",
+    "scene_en": "The 500-year-old tree on the hill that the village fights to protect.",
+    "scene_ko": "마을이 지키려 하는 언덕 위 500살 팽나무.",
+    "tip_en": "After the drama aired, visitors left rubbish and locals complained. Take your trash home and respect the village.",
+    "tip_ko": "방송 후 쓰레기 때문에 주민들이 힘들어했어요. 쓰레기는 꼭 가져가고 마을을 존중해 주세요."
+   },
+   {
+    "en": "“Woo Young-woo Kimbap”",
+    "ko": "우영우 김밥집",
+    "area_en": "Haenggung-dong, Suwon",
+    "area_ko": "수원 행궁동",
+    "addr": "61 Sinpung-ro 23beon-gil, Paldal-gu, Suwon (수원시 팔달구 신풍로23번길 61)",
+    "scene_en": "The exterior of her father’s kimbap shop.",
+    "scene_ko": "아빠의 김밥집 외관.",
+    "tip_en": "Plot twist: it’s actually a Japanese restaurant and doesn’t sell kimbap! Combine it with the Hwaseong Fortress walls and the cafés of Haenggung-dong.",
+    "tip_ko": "반전: 실제로는 일식집이라 김밥은 안 팔아요! 수원 화성과 행궁동 카페 거리와 함께 묶으세요."
+   },
+   {
+    "en": "Hanbada Law Firm building",
+    "ko": "한바다 로펌 건물",
+    "area_en": "Gangnam, Seoul",
+    "area_ko": "서울 강남",
+    "addr": "Centerfield, 231 Teheran-ro, Gangnam-gu (강남구 테헤란로 231 센터필드)",
+    "scene_en": "The glass office tower of the fictional law firm, near Yeoksam Station.",
+    "scene_ko": "가상의 로펌이 있는 유리 빌딩, 역삼역 근처.",
+    "tip_en": "It’s an office building: photos from outside, and visit on a weekday to see the drama’s “office worker” Gangnam.",
+    "tip_ko": "업무용 빌딩이라 밖에서만 사진을. 평일에 가면 드라마 속 직장인 강남 분위기를 볼 수 있어요."
+   }
+  ],
+  "also_en": "",
+  "also_ko": ""
+ },
+ {
+  "key": "2521",
+  "review": "twenty-five-twenty-one",
+  "guide": "twenty-five-twenty-one-filming-locations",
+  "en": "Twenty-Five Twenty-One",
+  "ko": "스물다섯 스물하나",
+  "year": 2022,
+  "hue": 280,
+  "pin": [
+   35.811,
+   127.159
+  ],
+  "region_en": "Jeonju & Gangneung",
+  "region_ko": "전주 · 강릉",
+  "time_en": "Half a day in Jeonju; Gangneung as a separate trip",
+  "time_ko": "전주 반나절, 강릉은 따로",
+  "get_en": "KTX from Yongsan to Jeonju (about 1.5–2 hours); the spots are a short taxi or walk from the Hanok Village.",
+  "get_ko": "용산에서 KTX로 전주(약 1.5~2시간). 명소들은 한옥마을에서 걷거나 택시로 가까워요.",
+  "intro_en": "The fencing, the pagers, the 1998 summer: this coming-of-age drama made a small tunnel in Jeonju a pilgrimage site.",
+  "intro_ko": "펜싱, 삐삐, 1998년 여름. 이 청춘 드라마가 전주의 작은 터널을 성지로 만들었어요.",
+  "spots": [
+   {
+    "en": "Hanbyeok Tunnel",
+    "ko": "한벽굴",
+    "area_en": "Jeonju",
+    "area_ko": "전주",
+    "addr": "2 Girin-daero, Wansan-gu, Jeonju (전주시 완산구 기린대로 2 일대)",
+    "scene_en": "The old railway tunnel under the Hanbyeokdang pavilion, home to one of the most emotional scenes of the series.",
+    "scene_ko": "한벽당 아래 옛 철도 터널. 시리즈에서 가장 감정적인 장면 중 하나가 촬영됐어요.",
+    "tip_en": "It sits by a busy road fork: take photos carefully and watch for bikes.",
+    "tip_ko": "차가 많은 갈림길 옆이에요. 사진 찍을 때 자전거와 차 조심하세요."
+   },
+   {
+    "en": "Na Hee-do’s house",
+    "ko": "나희도 집",
+    "area_en": "Jeonju",
+    "area_ko": "전주",
+    "addr": "5-19 Omokdae-gil, Wansan-gu, Jeonju (전주시 완산구 오목대길 5-19)",
+    "scene_en": "Hee-do’s family home, right by the Hanok Village.",
+    "scene_ko": "한옥마을 바로 옆, 희도네 집.",
+    "tip_en": "It’s in a residential lane: quick photo, quiet voices.",
+    "tip_ko": "주택가 골목이라 사진만 빠르게, 조용히."
+   },
+   {
+    "en": "Geumjin Beach",
+    "ko": "금진해변",
+    "area_en": "Okgye-myeon, Gangneung",
+    "area_ko": "강릉 옥계면",
+    "addr": "Geumjin-ri, Okgye-myeon, Gangneung (강릉시 옥계면 금진리)",
+    "scene_en": "Where the friends take their group photo by the sea.",
+    "scene_ko": "친구들이 바다 앞에서 단체 사진을 찍은 곳.",
+    "tip_en": "A quiet surf beach south of Gangneung: pair it with the Goblin breakwater for a K-drama east-coast day.",
+    "tip_ko": "강릉 남쪽의 조용한 서핑 해변. 도깨비 방파제와 묶어 동해안 드라마 투어를 하세요."
+   }
+  ],
+  "also_en": "",
+  "also_ko": ""
+ },
+ {
+  "key": "itaewon",
+  "review": "itaewon-class",
+  "guide": "itaewon-class-filming-locations",
+  "en": "Itaewon Class",
+  "ko": "이태원 클라쓰",
+  "year": 2020,
+  "hue": 355,
+  "pin": [
+   37.536,
+   126.988
+  ],
+  "region_en": "Itaewon, Seoul",
+  "region_ko": "서울 이태원",
+  "time_en": "An evening in Itaewon",
+  "time_ko": "이태원에서 저녁 한나절",
+  "get_en": "Subway Line 6 to Noksapyeong Station (exit 3) or Itaewon Station.",
+  "get_ko": "지하철 6호선 녹사평역 3번 출구나 이태원역.",
+  "intro_en": "Park Seo-joon’s revenge story put a pedestrian bridge with a Namsan view on every K-drama fan’s list.",
+  "intro_ko": "박서준의 복수극 덕분에 남산이 보이는 육교가 모든 드라마 팬의 리스트에 올랐어요.",
+  "spots": [
+   {
+    "en": "Noksapyeong Pedestrian Bridge",
+    "ko": "녹사평 육교",
+    "area_en": "Yongsan-gu, Seoul",
+    "area_ko": "서울 용산구",
+    "addr": "195 Noksapyeong-daero, Yongsan-gu (용산구 녹사평대로 195)",
+    "scene_en": "The overpass with the view of N Seoul Tower, where the hero looks over the city and dreams big.",
+    "scene_ko": "N서울타워가 보이는 육교. 주인공이 도시를 내려다보며 꿈을 키우는 곳.",
+    "tip_en": "Right out of Noksapyeong Station exit 3. Go at sunset for the tower and the city lights.",
+    "tip_ko": "녹사평역 3번 출구 바로 앞. 노을 질 때 가면 타워와 도시 불빛을 함께 볼 수 있어요."
+   },
+   {
+    "en": "The original “DanBam” pub",
+    "ko": "초기 단밤 촬영지",
+    "area_en": "Itaewon",
+    "area_ko": "이태원",
+    "addr": "Around Noksapyeong-daero 40-gil, Itaewon-dong (이태원동 녹사평대로40길 일대)",
+    "scene_en": "The first DanBam, the small pub where the story starts.",
+    "scene_ko": "이야기가 시작되는 첫 단밤 포차.",
+    "tip_en": "Businesses here change often: check the current shop on Naver Map before you go.",
+    "tip_ko": "가게가 자주 바뀌니 네이버 지도로 현재 상호를 확인하고 가세요."
+   }
+  ],
+  "also_en": "",
+  "also_ko": ""
+ }
+]

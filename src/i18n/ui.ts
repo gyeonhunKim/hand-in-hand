@@ -26,7 +26,7 @@ const baseUi = {
   en: {
     tagline: 'Korean language, K-pop, K-dramas and Korea travel tips, from a real Korean living in Europe. Like asking your Korean friend (chingu).',
     heroTitle: 'Korea, explained by a Korean',
-    topics: { free: 'Free PDFs', correct: 'Check my Korean', kpop: 'K-Pop', news: 'K-News', dramas: 'K-Dramas', beauty: 'K-Beauty', idols: 'Idols', music: 'Music', top5: 'Top 5', quiz: 'Quiz', learn: 'Learn Korean', travel: 'Korea Travel', events: 'K-Events' },
+    topics: { filming: 'Filming Locations', free: 'Free PDFs', correct: 'Check my Korean', kpop: 'K-Pop', news: 'K-News', dramas: 'K-Dramas', beauty: 'K-Beauty', idols: 'Idols', music: 'Music', top5: 'Top 5', quiz: 'Quiz', learn: 'Learn Korean', travel: 'Korea Travel', events: 'K-Events' },
     quiz: { title: 'Daily Korean Quiz', lead: 'One new question every day. Keep your 🔥 streak alive!', meaning: 'What does this mean?', howToSay: 'How do you say this in Korean?', correct: 'Correct! 🎉', wrong: 'Not quite!', answer: 'Answer', streak: 'day streak', best: 'best', solved: 'solved', next: 'Next quiz in', share: 'Share my result', copied: 'Copied! Paste it anywhere 💖', practice: 'Practice more', learnMore: 'Learn this word →', day: 'Day', done: 'You did today\'s quiz!' },
     top5Title: 'Top 5, by a Korean',
     top5Lead: 'Short lists a real Korean would give you: slang, phrases and things to try. Use them on your Korean friends and watch them laugh.',
@@ -89,7 +89,7 @@ const baseUi = {
   ko: {
     tagline: '한국어, K-pop, K-드라마, 한국 여행까지. 유럽 사는 한국인이 외국인 친구에게 알려 주듯 정리합니다.',
     heroTitle: '한국인이 직접 알려 주는 한국',
-    topics: { free: '무료 자료', correct: '한국어 첨삭', kpop: 'K-POP', news: 'K-뉴스', dramas: 'K-드라마', beauty: 'K-뷰티', idols: '아이돌', music: '음악', top5: 'TOP 5', quiz: '퀴즈', learn: '한국어', travel: '한국 여행', events: 'K-이벤트' },
+    topics: { filming: '드라마 촬영지', free: '무료 자료', correct: '한국어 첨삭', kpop: 'K-POP', news: 'K-뉴스', dramas: 'K-드라마', beauty: 'K-뷰티', idols: '아이돌', music: '음악', top5: 'TOP 5', quiz: '퀴즈', learn: '한국어', travel: '한국 여행', events: 'K-이벤트' },
     quiz: { title: '오늘의 한국어 퀴즈', lead: '매일 새 문제 하나. 🔥 연속 기록을 이어가세요!', meaning: '이 말의 뜻은?', howToSay: '한국어로 뭐라고 할까요?', correct: '정답! 🎉', wrong: '아쉬워요!', answer: '정답', streak: '일 연속', best: '최고', solved: '맞힌 문제', next: '다음 퀴즈까지', share: '결과 공유하기', copied: '복사했어요! 어디든 붙여넣기 💖', practice: '더 풀어 보기', learnMore: '이 단어 배우기 →', day: 'Day', done: '오늘의 퀴즈 완료!' },
     top5Title: '한국인이 알려주는 TOP 5',
     top5Lead: '진짜 한국인이 골라 주는 짧은 리스트. 요즘 슬랭, 표현, 해 볼 만한 것들. 한국인 친구한테 써 보면 빵 터질걸요?',
