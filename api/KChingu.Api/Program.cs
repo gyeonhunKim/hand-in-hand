@@ -137,7 +137,7 @@ app.MapPost("/api/admin/comments/{id:long}/show", (long id, HttpRequest req) =>
 // ---- "Check my Korean" (첨삭) ----
 var corrections = new CorrectionStore(Path.Combine(dataDir, "kchingu.db"));
 corrections.DeleteOld();
-var ai = new CorrectionAi(builder.Configuration["AnthropicApiKey"], app.Logger);
+var ai = new CorrectionAi(builder.Configuration["AnthropicApiKey"], builder.Configuration["CorrectionModel"], app.Logger);
 var mailer = new Mailer(builder.Configuration, app.Logger);
 var autoSend = builder.Configuration["CorrectionAuto"] == "true";
 var siteUrl = builder.Configuration["SiteUrl"] ?? "https://kchingu.net";

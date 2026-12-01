@@ -49,13 +49,12 @@ def translate(client, slug, lang):
     schema = {'type': 'object', 'additionalProperties': False, 'required': ['title', 'description', 'body'],
               'properties': {'title': {'type': 'string'}, 'description': {'type': 'string'}, 'body': {'type': 'string'}}}
     article = json.dumps({'title': field(fm, 'title'), 'description': field(fm, 'description'), 'body': body}, ensure_ascii=False)
-    with client.beta.messages.stream(
-        model='claude-opus-5-5',
+    model = os.environ.get('TRANSLATE_MODEL', 'claude-haiku-5-5')  # cheapest; set to claude-sonnet-5-5 for higher quality
+    with client.messages.stream(
+        model=model,
         max_tokens=32000,
-        betas=['server-side-fallback-2026-07-01'],
-        fallbacks='default',
         system=SYSTEM.format(lang=NAMES[lang]),
-        output_config={'effort': 'medium', 'format': {'type': 'json_schema', 'schema': schema}},
+        output_config={'effort': 'low', 'format': {'type': 'json_schema', 'schema': schema}},
         messages=[{'role': 'user', 'content': f'Translate this article (JSON with title, description, body):\n\n<article>\n{article}\n</article>'}],
     ) as stream:
         response = stream.get_final_message()

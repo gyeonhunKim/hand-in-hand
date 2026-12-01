@@ -9,7 +9,7 @@ using System.Security.Cryptography;
 using System.Text.Json;
 using System.Text.RegularExpressions;
 using Anthropic;
-using Anthropic.Models.Beta.Messages;
+using Anthropic.Models.Messages;
 using Microsoft.Data.Sqlite;
 
 record CorrectionIn(string? Name, string? Email, string? Text, string? Question, string? Lang, string? Website);
@@ -98,7 +98,7 @@ static class CorrectionRules
 }
 
 /// Writes a draft correction with Claude (only when an Anthropic API key is configured).
-sealed class CorrectionAi(string? apiKey, ILogger log)
+sealed class CorrectionAi(string? apiKey, string? model, ILogger log)
 {
     public bool Enabled => !string.IsNullOrWhiteSpace(apiKey);
 
@@ -142,18 +142,16 @@ sealed class CorrectionAi(string? apiKey, ILogger log)
                     },
                 }),
             };
-            var response = await client.Beta.Messages.Create(new MessageCreateParams
+            var response = await client.Messages.Create(new MessageCreateParams
             {
-                Model = "claude-opus-5-5",
-                MaxTokens = 16000,
-                Betas = ["server-side-fallback-2026-07-01"],
-                Fallbacks = new Default(),
+                Model = string.IsNullOrWhiteSpace(model) ? "claude-haiku-5-5" : model,  // cheapest; CorrectionModel=claude-sonnet-5-5 for higher quality
+                MaxTokens = 8000,
                 System = System,
-                OutputConfig = new BetaOutputConfig { Effort = Effort.Medium, Format = new BetaJsonOutputFormat { Schema = schema } },
-                Messages = [new BetaUserMessageParam { Content = user }],
+                OutputConfig = new OutputConfig { Effort = Effort.Low, Format = new JsonOutputFormat { Schema = schema } },
+                Messages = [new UserMessageParam { Content = user }],
             });
             if (response.StopReason == "refusal") { log.LogWarning("Correction draft refused"); return null; }
-            var json = string.Concat(response.Content.Select(b => b.Value).OfType<BetaTextBlock>().Select(t => t.Text));
+            var json = string.Concat(response.Content.Select(b => b.Value).OfType<TextBlock>().Select(t => t.Text));
             return JsonSerializer.Deserialize<CorrectionResult>(json, new JsonSerializerOptions(JsonSerializerDefaults.Web));
         }
         catch (Exception e)
