@@ -46,7 +46,12 @@ const index: Record<string, string> = {};
 for (const p of posts) index[href(lang, `posts/${p.id.split('/')[0]}/`)] = p.data.title;
 for (const r of await getTitles(lang)) index[href(lang, `title/${r.id.split('/')[0]}/`)] = r.data.title;
 ---
-<Base lang={lang} altPath="">
+<Base lang={lang} altPath="" jsonLd={{ '@context': 'https://schema.org', '@graph': [
+  { '@type': 'WebSite', '@id': 'https://kchingu.net/#website', url: 'https://kchingu.net/', name: 'KChingu', inLanguage: ['en', 'ko', 'es', 'id', 'vi'],
+    description: 'Korea travel guides, learning Korean, K-pop and K-drama reviews, explained by a native Korean living in Europe.' },
+  { '@type': 'Organization', '@id': 'https://kchingu.net/#org', name: 'KChingu', url: 'https://kchingu.net/', logo: 'https://kchingu.net/favicon.svg',
+    knowsAbout: ['Korea travel', 'Korean language', 'Hangul', 'K-pop', 'K-dramas', 'K-beauty'] },
+] }}>
   <section class="hero">
     <div class="copy">
       <p class="hi">{en ? '안녕하세요 · Made by a Korean' : '안녕하세요 · 한국인이 직접 만드는 사이트'}</p>

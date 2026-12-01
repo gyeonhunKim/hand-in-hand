@@ -11,6 +11,7 @@ import Support from './Support.astro';
 import ShareBar from './ShareBar.astro';
 import PlanTrip from './PlanTrip.astro';
 import KoreaMap from './KoreaMap.astro';
+import QuickAnswer from './QuickAnswer.astro';
 import places from '../data/places.json';
 import AffiliateBox from './AffiliateBox.astro';
 import { ui, href, AUTHOR, SITE_NAME, type Lang, locale } from '../i18n/ui';
@@ -46,6 +47,7 @@ const jsonLd = {
       </div>
     </header>
     {d.image && <img class:list={['hero-image', { wide: d.category === 'travel' }]} src={d.image} alt={d.title} />}
+    {lang === 'en' && <QuickAnswer slug={slug} part="summary" />}
     {place && (
       <aside class="where">
         <KoreaMap lang={lang} highlight={slug} small />
@@ -66,6 +68,7 @@ const jsonLd = {
       </section>
     )}
     <div class="content"><Content /></div>
+    {lang === 'en' && <QuickAnswer slug={slug} part="faq" />}
     {d.category === 'travel' && <PlanTrip lang={lang} />}
     {d.category === 'learn' && <AffiliateBox lang={lang} group="learn" />}
     {(d.category === 'beauty' || ['what-to-buy-in-korea', 'daiso-korea-guide', 'korean-snacks-to-bring-home', 'olive-young-must-buys', 'daiso-korea-best-items', 'kpop-merch-shopping-guide'].includes(slug)) && <AffiliateBox lang={lang} group="shopping" />}

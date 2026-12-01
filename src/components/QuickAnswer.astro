@@ -1,0 +1,28 @@
+---
+// "Quick answer" + FAQ for key guides (src/data/faqs.json), with FAQPage structured data.
+// Clear, self-contained answers are what search engines and AI assistants quote.
+import faqs from '../data/faqs.json';
+interface Props { slug: string; part: 'summary' | 'faq' }
+const { slug, part } = Astro.props;
+const f = (faqs as any)[slug];
+const ld = f?.faq ? { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: f.faq.map((x: any) => ({ '@type': 'Question', name: x.q, acceptedAnswer: { '@type': 'Answer', text: x.a } })) } : null;
+---
+{f && part === 'summary' && f.summary && (
+  <div class="qa"><p class="h">⚡ Quick answer</p><p>{f.summary}</p></div>
+)}
+{f && part === 'faq' && f.faq && (
+  <section class="faq">
+    <h2>FAQ</h2>
+    {f.faq.map((x: any) => <details><summary>{x.q}</summary><p>{x.a}</p></details>)}
+    <script type="application/ld+json" set:html={JSON.stringify(ld)} />
+  </section>
+)}
+<style>
+  .qa { background:#fff; border:1px solid var(--line); border-left:4px solid var(--gold); border-radius: var(--radius); padding: 12px 18px; margin: 16px 0; max-width: 720px; }
+  .qa .h { margin:0 0 4px; font-weight:800; font-size:.8rem; text-transform:uppercase; letter-spacing:.06em; color: var(--muted); }
+  .qa p { margin:0; }
+  .faq { max-width: 720px; margin: 28px 0; }
+  .faq details { background:#fff; border:1px solid var(--line); border-radius: 10px; padding: 10px 14px; margin: 8px 0; }
+  .faq summary { font-weight: 700; cursor: pointer; }
+  .faq details p { margin: 8px 0 0; color: var(--text); }
+</style>

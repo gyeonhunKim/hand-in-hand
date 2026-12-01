@@ -21,6 +21,8 @@ export const CONTACT_EMAIL = 'gyeonghun657@gmail.com';
 export const SUPPORT_URL = '';
 // Pinterest site verification code (the content of the p:domain_verify meta tag). Empty = no tag.
 export const PINTEREST_VERIFY = '';
+// Bing Webmaster Tools verification (content of the msvalidate.01 meta tag). Empty = no tag.
+export const BING_VERIFY = '';
 export const ADSENSE_CLIENT = 'ca-pub-8008642036768846';
 
 const baseUi = {
