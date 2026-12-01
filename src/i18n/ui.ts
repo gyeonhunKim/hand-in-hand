@@ -161,15 +161,19 @@ const merge = (a: any, b: any): any => Object.fromEntries(Object.keys(a).map((k)
 export const ui: Record<Lang, any> = { ...baseUi, ...Object.fromEntries(EXTRA_LANGS.map((l) => [l, merge(baseUi.en, (extraUi as any)[l] ?? {})])) } as any;
 
 /** Builds a link inside the site for a language, respecting the base path. */
-// Which posts exist in which language (file names only, nothing is loaded).
-const postFiles = new Set(Object.keys(import.meta.glob('../content/posts/*/*.md')).map((k) => k.split('/').slice(-2).join('/').replace(/\.md$/, '')));
+/** Paths that exist in the extra languages (es/id/vi): home, every post, the main topic pages and Top 5. */
+export function existsInExtra(path: string) {
+  const p = path.replace(/^\//, '');
+  return p === '' || /^posts\/[^/]+\/?$/.test(p) || /^topics\/(travel|kpop|beauty|idols|music)\/?$/.test(p) || p === 'top5/';
+}
+// Free downloads have their own per-language pages.
+const FREE_PAGES = ['es', 'id'];
 
 export function href(lang: Lang, path = '') {
   const base = import.meta.env.BASE_URL.replace(/\/$/, '');
-  // Extra languages only have a home page and translated posts; everything else links to the English page.
-  if (lang !== 'en' && lang !== 'ko' && path.replace(/^\//, '') !== '') {
-    const m = path.match(/^\/?posts\/([^/]+)\/?$/);
-    if (!m || !postFiles.has(`${m[1]}/${lang}`)) lang = 'en';
+  if (lang !== 'en' && lang !== 'ko') {
+    if (path.replace(/^\//, '') === 'free/' && FREE_PAGES.includes(lang)) return `${base}/free/${lang}/`;
+    if (!existsInExtra(path)) lang = 'en';  // everything else is English-only for now
   }
   const prefix = lang === 'en' ? '' : `/${lang}`;
   const clean = path.replace(/^\//, '');

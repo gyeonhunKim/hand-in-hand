@@ -9,7 +9,7 @@ const { lang, word, link = true } = Astro.props; const t = ui[lang]; const w = w
     <button class="say" type="button" data-say={w.korean} hidden aria-label={`${t.listen}: ${w.korean}`}>🔊 {t.listen}</button>
   </div>
   <p class="rom">{w.romanization}</p>
-  <p class="mean">{w.meaning[lang]}</p>
+  <p class="mean">{w.meaning[lang] ?? w.meaning.en}</p>
   {link && <a class="more" href={href(lang, `learn/${word.id}/`)}>{lang !== 'ko' ? `What does ${w.korean} mean? →` : `자세히 보기 →`}</a>}
 </div>
 <style>

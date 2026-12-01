@@ -18,6 +18,9 @@ import { ui, href, AUTHOR, SITE_NAME, type Lang, locale } from '../i18n/ui';
 import { postSlug, postHasTranslation, getPosts, postLangs } from '../lib/posts';
 interface Props { lang: Lang; post: any }
 const { lang, post } = Astro.props; const t = ui[lang]; const d = post.data;
+const contentLang = post.id.split('/')[1];
+const fallback = contentLang !== lang;  // extra language without a translation yet: English text
+const NOTE: Record<string, string> = { es: 'Este artículo aún no está traducido al español. Mientras tanto, aquí lo tienes en inglés.', id: 'Artikel ini belum diterjemahkan ke Bahasa Indonesia. Sementara ini, silakan baca versi bahasa Inggris.', vi: 'Bài viết này chưa được dịch sang tiếng Việt. Trong lúc chờ, bạn có thể đọc bản tiếng Anh.' };
 const slug = postSlug(post.id);
 const { Content, headings } = await render(post);
 const toc = headings.filter((h) => h.depth === 2);
@@ -37,7 +40,7 @@ const jsonLd = {
   author: { '@type': 'Organization', name: AUTHOR }, publisher: { '@type': 'Organization', name: SITE_NAME },
 };
 ---
-<Base lang={lang} title={d.title} description={d.description} altPath={`posts/${slug}/`} langs={await postLangs(slug)} article={{ published: d.pubDate, section: d.category }} jsonLd={jsonLd} image={d.image ?? `${import.meta.env.BASE_URL}covers/${slug}-${lang}.jpg`}>
+<Base lang={lang} title={d.title} description={d.description} altPath={`posts/${slug}/`} langs={await postLangs(slug)} canonicalPath={fallback ? href('en', `posts/${slug}/`) : undefined} article={{ published: d.pubDate, section: d.category }} jsonLd={jsonLd} image={d.image ?? `${import.meta.env.BASE_URL}covers/${slug}-${contentLang}.jpg`}>
   <article class="post">
     <header class={`phead ${d.category}`}>
       <div>
@@ -67,7 +70,8 @@ const jsonLd = {
         <div class="strip">{cards.map((f, i) => <img src={cardUrl(f)} alt={`${d.title} — ${i + 1}/${cards.length}`} width="1080" height="1350" loading={i < 2 ? 'eager' : 'lazy'} />)}</div>
       </section>
     )}
-    <div class="content"><Content /></div>
+    {fallback && <p class="fallback">🌐 {NOTE[lang]}</p>}
+    <div class="content" lang={contentLang}><Content /></div>
     {lang === 'en' && <QuickAnswer slug={slug} part="faq" />}
     {d.category === 'travel' && <PlanTrip lang={lang} />}
     {d.category === 'learn' && <AffiliateBox lang={lang} group="learn" />}
@@ -86,7 +90,7 @@ const jsonLd = {
         <ul>{d.sources.map((s: any) => <li><a href={s.url} target="_blank" rel="noopener">{s.title}</a></li>)}</ul>
       </section>
     )}
-    <ShareBar lang={lang} title={d.title} image={d.image ?? `${import.meta.env.BASE_URL}covers/${slug}-${lang}.jpg`} />
+    <ShareBar lang={lang} title={d.title} image={d.image ?? `${import.meta.env.BASE_URL}covers/${slug}-${contentLang}.jpg`} />
     <Support lang={lang} />
     <Engagement lang={lang} />
   </article>
@@ -111,6 +115,7 @@ const jsonLd = {
   .where { display:flex; gap:16px; align-items:center; background:#fff; border:1px solid var(--line); border-radius: var(--radius); padding: 10px 16px; margin: 16px 0; max-width: 640px; }
   .where p { margin:0; } .where a { font-weight:700; text-decoration:none; }
   .where :global(.kmap.small) { width: 120px; flex-shrink:0; }
+  .fallback { background: var(--bg2); border-radius: 10px; padding: 10px 14px; font-size: .9rem; color: var(--muted); max-width: 720px; }
   .toc { background:#fff; border:1px solid var(--line); border-radius: var(--radius); padding: 12px 18px; margin: 16px 0; max-width: 640px; }
   .toc p { margin: 0 0 4px; font-weight: 800; font-size: .85rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
   .toc ol { margin: 0; padding-left: 1.2em; } .toc li { margin: 2px 0; } .toc a { text-decoration: none; font-weight: 600; }

@@ -237,7 +237,7 @@ static class Passwords
 static class Rules
 {
     public static readonly HashSet<string> Kinds = ["heart", "laugh", "useful"];
-    static readonly Regex PagePattern = new(@"^/(ko/)?(posts|title)/[a-z0-9-]{1,80}/$", RegexOptions.Compiled);
+    static readonly Regex PagePattern = new(@"^/((ko|es|id|vi)/)?(posts|title)/[a-z0-9-]{1,80}/$", RegexOptions.Compiled);
 
     public static string? ValidPage(string? page) => page is not null && PagePattern.IsMatch(page) ? page : null;
 

@@ -1,0 +1,10 @@
+---
+import TravelHub from '../../../components/TravelHub.astro';
+import TopicPage from '../../../components/TopicPage.astro';
+import { EXTRA_LANGS } from '../../../i18n/ui';
+export function getStaticPaths() {
+  return EXTRA_LANGS.flatMap((lang) => ['travel', 'kpop', 'beauty', 'idols', 'music'].map((topic) => ({ params: { lang, topic } })));
+}
+const { lang, topic } = Astro.params as any;
+---
+{topic === 'travel' ? <TravelHub lang={lang} /> : <TopicPage lang={lang} topic={topic} />}

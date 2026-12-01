@@ -1,20 +1,21 @@
 ---
 import 'pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css';
-import { SITE_NAME, ADSENSE_CLIENT, PINTEREST_VERIFY, BING_VERIFY, ui, href, LANGS, type Lang } from '../i18n/ui';
-import { activeExtraLangs } from '../lib/posts';
-interface Props { lang: Lang; title?: string; description?: string; altPath?: string | null; jsonLd?: object; image?: string; noindex?: boolean; htmlLang?: string; langs?: Lang[]; article?: { published: Date; section?: string } }
-const { lang, title, description = ui[lang].tagline, altPath = '', jsonLd, image, noindex = false, htmlLang, langs, article } = Astro.props;
+import { SITE_NAME, ADSENSE_CLIENT, PINTEREST_VERIFY, BING_VERIFY, ui, href, LANGS, EXTRA_LANGS, existsInExtra, type Lang } from '../i18n/ui';
+interface Props { lang: Lang; title?: string; description?: string; altPath?: string | null; jsonLd?: object; image?: string; noindex?: boolean; htmlLang?: string; langs?: Lang[]; canonicalPath?: string; article?: { published: Date; section?: string } }
+const { lang, title, description = ui[lang].tagline, altPath = '', jsonLd, image, noindex = false, htmlLang, langs, canonicalPath, article } = Astro.props;
 const t = ui[lang];
 const fullTitle = title ? `${title} | ${SITE_NAME}` : `${SITE_NAME} — ${lang !== 'ko' ? 'Learn Korean, K-pop, K-dramas & Korea travel, from a Korean' : '한국인이 알려 주는 한국어, K-pop, K-드라마, 한국 여행'}`;
 const other: Lang = lang === 'ko' ? 'en' : lang === 'en' ? 'ko' : 'en';
 // Languages this page exists in (alternates). Default: this language, plus the other of en/ko when altPath is given.
 const pageLangs: Lang[] = langs ?? (altPath === null ? [lang] : lang === 'en' || lang === 'ko' ? [lang, other] : [lang]);
-const active = new Set<Lang>(['en', 'ko', lang, ...(await activeExtraLangs())]);
-// Sections exist in English and Korean; extra languages link to the English sections.
-const navLang: Lang = lang === 'ko' ? 'ko' : 'en';
-const menu = LANGS.filter((l) => active.has(l.code)).map((l) => ({ ...l,
-  url: pageLangs.includes(l.code) && altPath !== null ? href(l.code, altPath ?? '') : href(l.code) }));
-const canonical = new URL(Astro.url.pathname, Astro.site);
+// Language menu: stay on the same page when it exists in that language, otherwise go to that language's home.
+const menu = LANGS.map((l) => {
+  const same = altPath !== null && (EXTRA_LANGS.includes(l.code) ? existsInExtra(altPath ?? '') : pageLangs.includes(l.code) || l.code === lang);
+  return { ...l, url: same ? href(l.code, altPath ?? '') : href(l.code) };
+});
+// Menu and footer links: in this language where the page exists (href() falls back to English otherwise).
+const navLang: Lang = lang;
+const canonical = new URL(canonicalPath ?? Astro.url.pathname, Astro.site);
 const altUrl = altPath === null ? null : new URL(href(other, altPath ?? ''), Astro.site);
 const ogImage = new URL(image ?? `${import.meta.env.BASE_URL}stickers/hanbok.webp`, Astro.site);
 const path = Astro.url.pathname;

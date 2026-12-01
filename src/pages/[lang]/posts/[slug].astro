@@ -1,12 +1,13 @@
 ---
-// Posts in the extra languages (es, pt, id, vi, th, hu, ru): only those that have been translated.
-import { getCollection } from 'astro:content';
+// Every post under /es/, /id/ and /vi/: the translation when there is one, otherwise the English text
+// with this language's menus and a "not translated yet" note (canonical points to the English page).
 import PostPage from '../../../components/PostPage.astro';
 import { EXTRA_LANGS } from '../../../i18n/ui';
+import { getPosts, postSlug } from '../../../lib/posts';
 export async function getStaticPaths() {
-  const now = process.env.SITE_NOW ? new Date(process.env.SITE_NOW) : new Date();
-  const posts = await getCollection('posts', ({ id, data }) => EXTRA_LANGS.includes(id.split('/')[1] as any) && !data.draft && data.pubDate <= now);
-  return posts.map((post) => ({ params: { lang: post.id.split('/')[1], slug: post.id.split('/')[0] }, props: { post } }));
+  const paths = [];
+  for (const lang of EXTRA_LANGS) for (const post of await getPosts(lang)) paths.push({ params: { lang, slug: postSlug(post.id) }, props: { post } });
+  return paths;
 }
 const { post } = Astro.props;
 ---

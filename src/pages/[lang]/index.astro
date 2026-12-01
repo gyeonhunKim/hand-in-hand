@@ -4,12 +4,12 @@
 import Base from '../../layouts/Base.astro';
 import PostCard from '../../components/PostCard.astro';
 import { ui, href, EXTRA_LANGS, type Lang } from '../../i18n/ui';
-import { getPosts, postSlug, activeExtraLangs } from '../../lib/posts';
+import { getPosts } from '../../lib/posts';
 import freePages from '../../data/free-pages.json';
-export async function getStaticPaths() { return (await activeExtraLangs()).filter((l) => EXTRA_LANGS.includes(l)).map((lang) => ({ params: { lang } })); }
+export function getStaticPaths() { return EXTRA_LANGS.map((lang) => ({ params: { lang } })); }
 const lang = Astro.params.lang as Lang; const t = ui[lang];
-const own = new Map((await getPosts(lang)).map((p) => [postSlug(p.id), p]));
-const all = (await getPosts('en')).map((p) => own.has(postSlug(p.id)) ? { post: own.get(postSlug(p.id))!, l: lang } : { post: p, l: 'en' as Lang });
+const all = (await getPosts(lang)).map((p) => ({ post: p, l: (p.id.endsWith(`/${lang}`) ? lang : 'en') as Lang }));
+const own = { size: all.filter((x) => x.l === lang).length };
 // translated posts first within each section
 const section = (f: (d: any) => boolean) => all.filter((x) => f(x.post.data)).sort((a, b) => (a.l === lang ? 0 : 1) - (b.l === lang ? 0 : 1));
 const groups = [
@@ -36,7 +36,7 @@ const free = (freePages as any)[lang];
   {groups.map((g) => (
     <section>
       <h2>{g.title}</h2>
-      <div class="grid">{g.items.slice(0, 12).map((x) => <PostCard lang={x.l} post={x.post} badge={x.l === 'en' ? 'EN' : undefined} />)}</div>
+      <div class="grid">{g.items.slice(0, 12).map((x) => <PostCard lang={lang} post={x.post} badge={x.l === 'en' ? 'EN' : undefined} />)}</div>
     </section>
   ))}
 </Base>
