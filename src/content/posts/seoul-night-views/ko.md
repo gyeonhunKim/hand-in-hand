@@ -3,7 +3,7 @@ title: "외국인 친구에게 추천하는 서울 야경 명소 8곳 (무료부
 description: "남산과 N서울타워, 성곽길 낙산공원, 반포대교 달빛무지개분수, 북악스카이웨이, 한강 다리, 롯데월드타워까지. 한국인이 고른 서울 야경 명소를 무료부터 정리했어요."
 category: travel
 sticker: tower
-pubDate: 2026-12-03T08:00:00Z
+pubDate: 2026-12-01T20:30:00Z
 ---
 <img class="inline-sticker" src="/stickers/cat/camera.webp" alt="" width="110" height="110" />
 

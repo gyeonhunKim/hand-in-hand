@@ -3,7 +3,7 @@ title: "외국인 친구에게 추천하는 비 오는 날 서울: 실내에서 
 description: "서울에 비가 온다면? 코엑스 별마당 도서관, 무료 국립중앙박물관, 찜질방, 롯데월드, 노래방, 쿠킹 클래스, 지하상가, 아늑한 카페까지 한국인이 고른 실내 코스예요."
 category: travel
 sticker: bubbletea
-pubDate: 2026-12-02T08:00:00Z
+pubDate: 2026-12-01T20:06:00Z
 ---
 <img class="inline-sticker" src="/stickers/cat/umbrella.webp" alt="" width="110" height="110" />
 

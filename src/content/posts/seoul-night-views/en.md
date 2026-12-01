@@ -3,7 +3,7 @@ title: "Best Night Views in Seoul: 8 Spots a Korean Loves (Free and Paid)"
 description: "Where to see Seoul at night: Namsan and N Seoul Tower, Naksan Park on the old city wall, the Banpo Moonlight Rainbow Fountain, Bugaksan, Han River bridges, Lotte World Tower and more. A Korean's honest picks, free spots first."
 category: travel
 sticker: tower
-pubDate: 2026-12-03T08:00:00Z
+pubDate: 2026-12-01T20:30:00Z
 ---
 <img class="inline-sticker" src="/stickers/cat/camera.webp" alt="" width="110" height="110" />
 

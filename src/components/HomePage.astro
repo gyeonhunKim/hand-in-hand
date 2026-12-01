@@ -22,6 +22,9 @@ const kpop = pick((d) => ['idols', 'music'].includes(d.category));
 const travel = pick((d) => d.category === 'travel');
 const top5 = pick((d) => d.series === 'top5');
 const reviews = (await getTitles(lang)).slice(0, 3);
+// "This week's debate": the newest published A-or-B debate post (a new one goes live every week).
+const debate = (await getPosts(lang, (d) => d.series === 'debate'))[0];
+const poll = debate && (() => { const m = /<div class="poll" data-q="([^"]*)" data-a="([^"]*)" data-b="([^"]*)"/.exec(debate.body ?? ''); return m ? { q: m[1], a: m[2], b: m[3], url: href(lang, `posts/${debate.id.split('/')[0]}/`) } : null; })();
 const events = (await getUpcomingEvents()).slice(0, 3);
 // Word of the day changes every day (the site rebuilds several times a day).
 const words = await getCollection('words');
@@ -81,6 +84,19 @@ for (const r of await getTitles(lang)) index[href(lang, `title/${r.id.split('/')
     <a href={href(lang, 'trip-quiz/')}>{en ? 'Which Korean city are you? →' : '나랑 맞는 한국 여행지 →'}</a>
     {hasNews && <a href={href(lang, 'news/')}>{t.topics.news} →</a>}
   </div>
+
+  {poll && (
+    <section class="debate">
+      <p class="dk">🔥 {en ? "This week's debate" : '이번 주 논쟁'}</p>
+      <h2>{poll.q}</h2>
+      <div class="dbtns">
+        <a class="da" href={`${poll.url}?vote=a`}>A · {poll.a}</a>
+        <span class="vs">VS</span>
+        <a class="db" href={`${poll.url}?vote=b`}>B · {poll.b}</a>
+      </div>
+      <a class="dmore" href={poll.url}>{en ? 'Why Koreans argue about it →' : '한국 사람들이 싸우는 이유 →'}</a>
+    </section>
+  )}
 
   <section class="pillars">
     {pillars.map((p) => (
@@ -186,6 +202,14 @@ for (const r of await getTitles(lang)) index[href(lang, `title/${r.id.split('/')
   @media (prefers-reduced-motion: reduce) { .stickers img { animation:none; } }
   @media (max-width: 560px) { .stickers img { width:44px; height:44px; } }
   .mecat { float:right; width:84px; height:auto; margin:-6px -4px 0 8px; }
+  .debate { margin:18px 0; padding:18px 20px; border-radius:18px; background:linear-gradient(135deg,#fff0f3,#eef5ff); border:2px solid var(--line); text-align:center; }
+  .debate .dk { margin:0; font-weight:800; color:var(--accent); font-size:.85rem; letter-spacing:.04em; }
+  .debate h2 { margin:6px 0 14px; font-size:clamp(1.15rem,3vw,1.5rem); }
+  .dbtns { display:grid; grid-template-columns:1fr auto 1fr; gap:10px; align-items:center; max-width:640px; margin:0 auto; }
+  .dbtns a { display:block; padding:14px 10px; border-radius:14px; background:#fff; font-weight:800; text-decoration:none; color:var(--text); border:2px solid var(--line); }
+  .dbtns a.da:hover { border-color:#e0344f; } .dbtns a.db:hover { border-color:#257de0; }
+  .dbtns .vs { font-weight:900; color:var(--muted); }
+  .dmore { display:inline-block; margin-top:10px; font-size:.9rem; }
   .hero { display:grid; grid-template-columns: 1.25fr 1fr; gap:32px; align-items:center; margin:32px 0 14px; }
   .hi { font-weight:800; color: var(--accent); margin:0; letter-spacing:.03em; font-size:.88rem; }
   .hero h1 { margin: 8px 0 12px; font-size: clamp(2rem, 5vw, 3rem); }

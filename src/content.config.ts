@@ -93,7 +93,7 @@ const posts = defineCollection({
     title: z.string(),
     description: z.string(),
     category: z.enum(['beauty', 'idols', 'music', 'learn', 'dramas', 'travel']),
-    series: z.enum(['top5']).optional(),
+    series: z.enum(['top5', 'debate']).optional(),
     sticker: z.string().default('hanguk'),     // file in public/stickers (without .webp)
     image: z.string().optional(),              // e.g. /infographics/korean-colors.png (hero, share image, thumbnail)
     pubDate: z.coerce.date(),

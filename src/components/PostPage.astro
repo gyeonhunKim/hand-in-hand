@@ -140,11 +140,50 @@ const jsonLd = {
   });
 </script>
 
+
+<script is:inline define:vars={{ ko: lang === 'ko', slug }}>
+  // A-or-B polls: <div class="poll" data-q="question" data-a="option A" data-b="option B"></div>. Votes are shared between languages.
+  document.querySelectorAll('.content .poll').forEach((el) => {
+    const page = `/posts/${slug}/`, key = 'kchingu-poll-' + slug;
+    const render = (counts, mine) => {
+      const a = counts?.['vote-a'] || 0, b = counts?.['vote-b'] || 0, t = a + b, pa = t ? Math.round((100 * a) / t) : 50;
+      el.innerHTML = `<p class="pq"></p><div class="pbtns"><button data-k="vote-a" class="pa"></button><span class="vs">VS</span><button data-k="vote-b" class="pb"></button></div>` +
+        (mine ? `<div class="pbar"><span style="width:${pa}%"></span></div><p class="pres"><b>A ${pa}%</b> · <b>B ${100 - pa}%</b> · ${t} ${ko ? '표' : 'votes'}</p>` : `<p class="pres">${ko ? '골라야 결과가 보여요 👀' : 'Pick one to see the results 👀'}</p>`);
+      el.querySelector('.pq').textContent = el.dataset.q || '';
+      el.querySelector('.pa').textContent = 'A · ' + el.dataset.a; el.querySelector('.pb').textContent = 'B · ' + el.dataset.b;
+      el.querySelectorAll('button').forEach((btn) => {
+        if (mine) { btn.disabled = true; if (btn.dataset.k === mine) btn.classList.add('mine'); return; }
+        btn.onclick = async () => {
+          localStorage.setItem(key, btn.dataset.k); let c = counts;
+          try { const r = await fetch('/api/reactions', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ page, kind: btn.dataset.k }) }); if (r.ok) c = (await r.json()).reactions; } catch (e) {}
+          render(c, btn.dataset.k);
+        };
+      });
+    };
+    const mine = localStorage.getItem(key); render({}, mine);
+    const pre = new URLSearchParams(location.search).get('vote');
+    if (!mine && (pre === 'a' || pre === 'b')) { el.scrollIntoView({ block: 'center' }); setTimeout(() => el.querySelector(pre === 'a' ? '.pa' : '.pb')?.click(), 400); }
+    fetch('/api/engagement?page=' + encodeURIComponent(page)).then((r) => r.ok ? r.json() : null).then((d) => d && render(d.reactions, localStorage.getItem(key))).catch(() => {});
+  });
+</script>
+
 <style>
   .phead { margin:28px 0 8px; padding:0 0 18px; border-bottom:1px solid var(--line); }
   .phead h1 { margin: 6px 0; }
   .cat { font-weight:800; font-size:.8rem; text-transform:uppercase; letter-spacing:.06em; text-decoration:none; }
   .content { max-width: 720px; font-size: 1.07rem; }
+  .content :global(.poll) { background:#fff; border:2px solid var(--line); border-radius:18px; padding:16px; margin:20px 0; }
+  .content :global(.poll .pq) { font-weight:800; font-size:1.1rem; margin:0 0 12px; text-align:center; }
+  .content :global(.poll .pbtns) { display:grid; grid-template-columns:1fr auto 1fr; gap:10px; align-items:center; }
+  .content :global(.poll button) { border:2px solid var(--line); background:var(--bg); border-radius:14px; padding:14px 10px; font:inherit; font-weight:800; cursor:pointer; min-height:64px; }
+  .content :global(.poll button.pa:hover), .content :global(.poll button.pa.mine) { border-color:#e0344f; background:#fff0f3; }
+  .content :global(.poll button.pb:hover), .content :global(.poll button.pb.mine) { border-color:#257de0; background:#eef5ff; }
+  .content :global(.poll button:disabled) { cursor:default; color:var(--text); }
+  .content :global(.poll button:disabled:not(.mine)) { opacity:.5; }
+  .content :global(.poll .vs) { font-weight:900; color:var(--muted); }
+  .content :global(.poll .pbar) { height:10px; border-radius:5px; background:#257de0; overflow:hidden; margin:14px 0 6px; }
+  .content :global(.poll .pbar span) { display:block; height:100%; background:#e0344f; }
+  .content :global(.poll .pres) { text-align:center; color:var(--muted); font-size:.9rem; margin:8px 0 0; }
   .content :global(.checkbar) { position:sticky; top:96px; z-index:2; display:flex; gap:10px; align-items:center; flex-wrap:wrap; background:#fff; border:1px solid var(--line); border-radius:12px; padding:8px 12px; margin:12px 0; font-size:.9rem; }
   .content :global(.checkbar .cb) { flex:1; min-width:80px; height:8px; background:var(--line); border-radius:4px; overflow:hidden; }
   .content :global(.checkbar .cb span) { display:block; height:100%; background:var(--accent); }

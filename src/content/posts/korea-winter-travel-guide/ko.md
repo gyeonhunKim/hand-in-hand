@@ -3,7 +3,7 @@ title: "외국인 친구를 위한 한국 겨울 여행: 옷차림, 갈 곳, 먹
 description: "서울은 영하 10도도 흔한 한국의 겨울. 옷 챙기는 법, 스키장, 얼음낚시 축제, 제주 귤 따기, 길거리 간식과 따뜻한 실내 명소까지 한국인이 정리했어요."
 category: travel
 sticker: tiger
-pubDate: 2026-12-02T07:00:00Z
+pubDate: 2026-12-01T20:05:00Z
 ---
 <img class="inline-sticker" src="/stickers/cat/sleeping.webp" alt="" width="110" height="110" />
 

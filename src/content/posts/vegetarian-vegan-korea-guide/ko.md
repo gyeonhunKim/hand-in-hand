@@ -3,7 +3,7 @@ title: "외국인 친구에게 알려 주는 한국 채식·비건 여행 (보�
 description: "한국에서 채식이나 비건은 어려울까? 숨어 있는 고기와 생선(멸치 육수, 김치 속 젓갈), 비교적 안전한 메뉴, 사찰음식, 도움 되는 앱, 식당에서 보여 줄 한국어 문장까지 한국인이 정리했어요."
 category: travel
 sticker: bibimbap
-pubDate: 2026-12-02T10:00:00Z
+pubDate: 2026-12-10T12:00:00Z
 ---
 <img class="inline-sticker" src="/stickers/cat/tteokbokki.webp" alt="" width="110" height="110" />
 

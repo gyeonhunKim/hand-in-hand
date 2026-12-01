@@ -3,7 +3,7 @@ title: "Vegetarian and Vegan in Korea: A Korean's Honest Guide (with Phrases to 
 description: "Is it hard to be vegetarian or vegan in Korea? A Korean explains the hidden fish and meat (anchovy broth, fish sauce in kimchi), the safest dishes, temple food, apps that help, and Korean phrases you can show at restaurants."
 category: travel
 sticker: bibimbap
-pubDate: 2026-12-02T10:00:00Z
+pubDate: 2026-12-10T12:00:00Z
 ---
 <img class="inline-sticker" src="/stickers/cat/tteokbokki.webp" alt="" width="110" height="110" />
 

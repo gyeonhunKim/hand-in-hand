@@ -3,7 +3,7 @@ title: "2026 서울 크리스마스: 불빛, 마켓, 그리고 한국인이 진�
 description: "2026년 크리스마스를 서울에서 보낸다면? 서울윈터페스타와 광화문 크리스마스마켓 일정, 청계천 등불, 명동 백화점 미디어 파사드, 잠실 크리스마스 마켓, 그리고 한국 크리스마스가 커플의 날인 이유."
 category: travel
 sticker: palace
-pubDate: 2026-12-01T20:40:00Z
+pubDate: 2026-12-01T20:15:00Z
 sources:
   - { title: "HapsKorea: Everything to expect at the 2026 Seoul Winter Festival", url: "https://www.hapskorea.com/everything-to-expect-at-the-2026-seoul-winter-festival/" }
   - { title: "Korea Bestie: Seoul Christmas Market 2026", url: "https://koreabestie.com/seoul-christmas-market-2026/" }

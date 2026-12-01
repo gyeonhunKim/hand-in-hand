@@ -3,7 +3,7 @@ title: "Christmas in Seoul 2026: Lights, Markets and What Koreans Actually Do"
 description: "Spending Christmas 2026 in Seoul? The Seoul Winter Festa and Gwanghwamun Christmas market dates, the Cheonggyecheon lanterns, Myeongdong's giant light shows, the Jamsil Christmas market, and why Christmas in Korea is a couples' holiday."
 category: travel
 sticker: palace
-pubDate: 2026-12-01T20:40:00Z
+pubDate: 2026-12-01T20:15:00Z
 sources:
   - { title: "HapsKorea: Everything to expect at the 2026 Seoul Winter Festival", url: "https://www.hapskorea.com/everything-to-expect-at-the-2026-seoul-winter-festival/" }
   - { title: "Korea Bestie: Seoul Christmas Market 2026", url: "https://koreabestie.com/seoul-christmas-market-2026/" }
