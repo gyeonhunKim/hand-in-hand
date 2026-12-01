@@ -35,6 +35,10 @@ Gongjin, the seaside village of the drama, doesn't exist. But almost everything 
 
 ### 2. Wolpo Beach (월포해수욕장)
 
+<img class="illus wide" src="/photos/kto-wolpo-beach.webp" alt="Wolpo Beach from above" width="940" height="704" loading="lazy" />
+
+*Wolpo Beach from above. Photo: Korea Tourism Organization / 이원직 (KOGL Type 1).*
+
 📍 **Cheongha, Pohang** · Wolpo-ri, Cheongha-myeon, Buk-gu, Pohang (포항시 북구 청하면 월포리)
 
 🎬 One of the most important beach scenes of the series.
@@ -42,6 +46,10 @@ Gongjin, the seaside village of the drama, doesn't exist. But almost everything 
 💡 Sunset here is gorgeous and the beach is far quieter than Busan’s.
 
 ### 3. Chief Hong’s & Hye-jin’s houses (홍반장 집 · 혜진 집)
+
+<img class="illus wide" src="/photos/kto-guryongpo-street.webp" alt="Guryongpo Modern History Street, in the same town as the leads’ houses" width="940" height="705" loading="lazy" />
+
+*Guryongpo Modern History Street, in the same town as the leads’ houses. Photo: Korea Tourism Organization / 앙지뉴 필름 (KOGL Type 1).*
 
 📍 **Guryongpo, Pohang** · Ilchul-ro 204/210beon-gil, Guryongpo-eup, Nam-gu, Pohang (포항시 남구 구룡포읍 일출로)
 
@@ -58,6 +66,10 @@ Gongjin, the seaside village of the drama, doesn't exist. But almost everything 
 💡 Nearby Guryongpo is famous for gwamegi (dried fish) in winter and has a Japanese-era street worth a walk.
 
 ## A one-day route
+
+<img class="illus wide" src="/photos/kto-homigot-hand.webp" alt="Homigot’s “Hand of Harmony”, an easy add-on to the Pohang day" width="940" height="626" loading="lazy" />
+
+*Homigot’s “Hand of Harmony”, an easy add-on to the Pohang day. Photo: Korea Tourism Organization / 윤석운 (KOGL Type 1).*
 
 Morning KTX to Pohang → taxi to Cheongha (market and Wolpo Beach) → lunch → taxi south to Guryongpo (the houses and the red lighthouse) → sunset at Homigot, then back to Pohang.
 

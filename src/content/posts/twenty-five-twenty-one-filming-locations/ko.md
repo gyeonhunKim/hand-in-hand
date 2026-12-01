@@ -27,6 +27,10 @@ sources:
 
 ### 1. 한벽굴
 
+<img class="illus wide" src="/photos/kto-hanbyeokdang.webp" alt="Hanbyeokdang pavilion, right above the Hanbyeok Tunnel" width="680" height="453" loading="lazy" />
+
+*한벽굴 바로 위에 있는 한벽당. 사진: 한국관광공사 / 이범수 (공공누리 제1유형).*
+
 📍 **전주** · 2 Girin-daero, Wansan-gu, Jeonju (전주시 완산구 기린대로 2 일대)
 
 🎬 한벽당 아래 옛 철도 터널. 시리즈에서 가장 감정적인 장면 중 하나가 촬영됐어요.
@@ -43,6 +47,10 @@ sources:
 
 ### 3. 금진해변
 
+<img class="illus wide" src="/photos/kto-heonhwaro-coast.webp" alt="Heonhwa-ro, the coastal road that starts at Geumjin" width="940" height="705" loading="lazy" />
+
+*금진에서 시작되는 해안도로 헌화로. 사진: 한국관광공사 / 황성훈 (공공누리 제1유형).*
+
 📍 **강릉 옥계면** · Geumjin-ri, Okgye-myeon, Gangneung (강릉시 옥계면 금진리)
 
 🎬 친구들이 바다 앞에서 단체 사진을 찍은 곳.
@@ -50,6 +58,10 @@ sources:
 💡 강릉 남쪽의 조용한 서핑 해변. 도깨비 방파제와 묶어 동해안 드라마 투어를 하세요.
 
 ## 하루 코스
+
+<img class="illus wide" src="/photos/kto-jeonju-hanok.webp" alt="Jeonju Hanok Village rooftops" width="940" height="627" loading="lazy" />
+
+*전주한옥마을 지붕들. 사진: 한국관광공사 / 김찬영 (공공누리 제1유형).*
 
 아침 KTX로 전주 → 한옥마을 → 나희도 집 → 한벽굴 → 비빔밥 → 서울로. 강릉 금진해변은 도깨비와 묶어 동해안 하루로.
 

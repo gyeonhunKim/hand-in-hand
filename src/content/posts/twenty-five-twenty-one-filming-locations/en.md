@@ -27,6 +27,10 @@ The fencing, the pagers, the 1998 summer: this coming-of-age drama made a small 
 
 ### 1. Hanbyeok Tunnel (한벽굴)
 
+<img class="illus wide" src="/photos/kto-hanbyeokdang.webp" alt="Hanbyeokdang pavilion, right above the Hanbyeok Tunnel" width="680" height="453" loading="lazy" />
+
+*Hanbyeokdang pavilion, right above the Hanbyeok Tunnel. Photo: Korea Tourism Organization / 이범수 (KOGL Type 1).*
+
 📍 **Jeonju** · 2 Girin-daero, Wansan-gu, Jeonju (전주시 완산구 기린대로 2 일대)
 
 🎬 The old railway tunnel under the Hanbyeokdang pavilion, home to one of the most emotional scenes of the series.
@@ -43,6 +47,10 @@ The fencing, the pagers, the 1998 summer: this coming-of-age drama made a small 
 
 ### 3. Geumjin Beach (금진해변)
 
+<img class="illus wide" src="/photos/kto-heonhwaro-coast.webp" alt="Heonhwa-ro, the coastal road that starts at Geumjin" width="940" height="705" loading="lazy" />
+
+*Heonhwa-ro, the coastal road that starts at Geumjin. Photo: Korea Tourism Organization / 황성훈 (KOGL Type 1).*
+
 📍 **Okgye-myeon, Gangneung** · Geumjin-ri, Okgye-myeon, Gangneung (강릉시 옥계면 금진리)
 
 🎬 Where the friends take their group photo by the sea.
@@ -50,6 +58,10 @@ The fencing, the pagers, the 1998 summer: this coming-of-age drama made a small 
 💡 A quiet surf beach south of Gangneung: pair it with the Goblin breakwater for a K-drama east-coast day.
 
 ## A one-day route
+
+<img class="illus wide" src="/photos/kto-jeonju-hanok.webp" alt="Jeonju Hanok Village rooftops" width="940" height="627" loading="lazy" />
+
+*Jeonju Hanok Village rooftops. Photo: Korea Tourism Organization / 김찬영 (KOGL Type 1).*
 
 Morning KTX to Jeonju → Hanok Village → Na Hee-do’s house → Hanbyeok Tunnel → bibimbap → back to Seoul. Gangneung’s Geumjin Beach fits a separate east-coast day with Goblin.
 

@@ -44,7 +44,8 @@
    }
   ],
   "also_en": "Some of the most romantic scenes were filmed in **Quebec City, Canada** (Château Frontenac and the old town).",
-  "also_ko": "가장 로맨틱한 장면 일부는 **캐나다 퀘벡시티**(샤토 프롱트낙과 구시가지)에서 촬영됐어요."
+  "also_ko": "가장 로맨틱한 장면 일부는 **캐나다 퀘벡시티**(샤토 프롱트낙과 구시가지)에서 촬영됐어요.",
+  "photo": "/photos/kto-goblin-breakwater.webp"
  },
  {
   "key": "hometown",
@@ -113,7 +114,8 @@
    }
   ],
   "also_en": "",
-  "also_ko": ""
+  "also_ko": "",
+  "photo": "/photos/kto-wolpo-beach.webp"
  },
  {
   "key": "tangerines",
@@ -171,7 +173,8 @@
    }
   ],
   "also_en": "Coastal roads like the **Sinchang Windmill Coastal Road** also appear in fan guides.",
-  "also_ko": "**신창 풍차해안도로** 같은 해안도로도 팬 가이드에 자주 나와요."
+  "also_ko": "**신창 풍차해안도로** 같은 해안도로도 팬 가이드에 자주 나와요.",
+  "photo": "/photos/kto-seongsan.webp"
  },
  {
   "key": "woo",
@@ -229,7 +232,8 @@
    }
   ],
   "also_en": "",
-  "also_ko": ""
+  "also_ko": "",
+  "photo": "/photos/kto-woo-hackberry.webp"
  },
  {
   "key": "2521",
@@ -287,7 +291,8 @@
    }
   ],
   "also_en": "",
-  "also_ko": ""
+  "also_ko": "",
+  "photo": "/photos/kto-hanbyeokdang.webp"
  },
  {
   "key": "itaewon",
@@ -334,6 +339,7 @@
    }
   ],
   "also_en": "",
-  "also_ko": ""
+  "also_ko": "",
+  "photo": "/photos/kto-itaewon-street.webp"
  }
 ]

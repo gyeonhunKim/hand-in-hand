@@ -27,6 +27,10 @@ sources:
 
 ### 1. 동부마을 팽나무
 
+<img class="illus wide" src="/photos/kto-woo-hackberry.webp" alt="The hackberry tree of Dongbu Village, Changwon" width="940" height="627" loading="lazy" />
+
+*창원 동부마을의 우영우 팽나무. 사진: 한국관광공사 / 김영수 (공공누리 제1유형).*
+
 📍 **창원** · Dongbu Village, Daesan-myeon, Uichang-gu, Changwon (창원시 의창구 대산면 북부리 동부마을)
 
 🎬 마을이 지키려 하는 언덕 위 500살 팽나무.
@@ -34,6 +38,10 @@ sources:
 💡 방송 후 쓰레기 때문에 주민들이 힘들어했어요. 쓰레기는 꼭 가져가고 마을을 존중해 주세요.
 
 ### 2. 우영우 김밥집
+
+<img class="illus wide" src="/photos/kto-hwaseong-night.webp" alt="Hwaseong Haenggung palace at night, a short walk from the kimbap shop street" width="940" height="627" loading="lazy" />
+
+*김밥집 골목에서 걸어갈 수 있는 화성행궁의 밤. 사진: 한국관광공사 / 고요한 (공공누리 제1유형).*
 
 📍 **수원 행궁동** · 61 Sinpung-ro 23beon-gil, Paldal-gu, Suwon (수원시 팔달구 신풍로23번길 61)
 

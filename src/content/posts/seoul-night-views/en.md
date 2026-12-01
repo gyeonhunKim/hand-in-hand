@@ -10,6 +10,10 @@ pubDate: 2026-12-01T20:30:00Z
 Koreans travel for **야경** (*yagyeong*, night views), and Seoul is made for it: mountains in the middle of the city, a wide river and millions of lights. Here are my favourite spots, free ones first. 🌃
 
 ## 🆓 Free
+
+<img class="illus wide" src="/photos/kto-seoul-night-river.webp" alt="Seoul by night along the Han River" width="940" height="627" loading="lazy" />
+
+*Seoul by night along the Han River. Photo: Korea Tourism Organization / 정규진 (KOGL Type 1).*
 1. **Naksan Park** (낙산공원): walk along the 600-year-old city wall above Ihwa village. My favourite: romantic, free, and far fewer people than Namsan.
 2. **Namsan** (남산): walk up or take the bus to the base of N Seoul Tower. The **terrace view is free**; only the top deck is paid.
 3. **Banpo Bridge Moonlight Rainbow Fountain** (반포대교 달빛무지개분수): the bridge "shoots" coloured water with music on evenings from spring to autumn. Check the season and show times.
@@ -18,6 +22,10 @@ Koreans travel for **야경** (*yagyeong*, night views), and Seoul is made for i
 6. **Cheonggyecheon** (청계천): an evening walk along the lit-up stream in the city centre.
 
 ## 💳 Paid
+
+<img class="illus wide" src="/photos/kto-seoul-sunset-tower.webp" alt="Sunset over Seoul and N Seoul Tower, seen from Ansan" width="940" height="627" loading="lazy" />
+
+*Sunset over Seoul and N Seoul Tower, seen from Ansan. Photo: Korea Tourism Organization / 안영관 (KOGL Type 1).*
 7. **N Seoul Tower observatory**: higher, with a 360° view. Nice, but the free terrace is 80% as good.
 8. **Seoul Sky, Lotte World Tower**: one of the tallest buildings in the world, with a glass floor. Expensive but spectacular on a clear night.
 

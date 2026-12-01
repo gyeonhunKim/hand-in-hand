@@ -26,6 +26,10 @@ sources:
 
 ### 1. 녹사평 육교
 
+<img class="illus wide" src="/photos/kto-itaewon-street.webp" alt="Itaewon’s main street, a few minutes from the Noksapyeong bridge" width="1200" height="800" loading="lazy" />
+
+*녹사평 육교에서 몇 분 거리의 이태원 거리. 사진: 한국관광공사 / 라이브스튜디오 김학리 (공공누리 제1유형).*
+
 📍 **서울 용산구** · 195 Noksapyeong-daero, Yongsan-gu (용산구 녹사평대로 195)
 
 🎬 N서울타워가 보이는 육교. 주인공이 도시를 내려다보며 꿈을 키우는 곳.

@@ -44,7 +44,7 @@ const lead = en ? 'Where your favourite K-dramas were really filmed, how to get 
     <div class="cards">
       {list.map((f) => (
         <a class="card" href={href(lang, `posts/${f.guide}/`)}>
-          <img src={`/covers/title-${f.review}.jpg`} alt="" loading="lazy" width="1200" height="630" />
+          <span class="pic"><img src={f.photo} alt="" loading="lazy" width="1200" height="630" /><img class="ka" src={`/covers/title-${f.review}.jpg`} alt="" loading="lazy" width="1200" height="630" /></span>
           <span class="body">
             <small>{en ? f.region_en : f.region_ko} · {f.spots.length} {en ? 'spots' : '곳'}</small>
             <strong>{en ? f.en : f.ko}</strong>
@@ -53,6 +53,7 @@ const lead = en ? 'Where your favourite K-dramas were really filmed, how to get 
         </a>
       ))}
     </div>
+    <p class="credit">{en ? 'Location photos: Korea Tourism Organization (KOGL Type 1). Title art: KChingu.' : '촬영지 사진: 한국관광공사 (공공누리 제1유형). 타이틀 아트: KChingu.'}</p>
   </section>
 
   <section class="tips">
@@ -88,6 +89,9 @@ const lead = en ? 'Where your favourite K-dramas were really filmed, how to get 
   .card img { width:100%; height:auto; aspect-ratio:1200/630; object-fit:cover; display:block; background:#0a0a0f; }
   .card .body { padding:14px 16px 16px; display:flex; flex-direction:column; gap:4px; }
   .card small { color:var(--accent); font-weight:700; } .card strong { font-size:1.15rem; } .card .body > span { color:var(--muted); font-size:.92rem; }
+  .card .pic { position:relative; display:block; }
+  .card .pic .ka { position:absolute; right:10px; bottom:10px; width:38%; border-radius:8px; box-shadow:0 4px 14px rgba(0,0,0,.5); }
+  .credit { color: var(--muted); font-size:.8rem; margin-top:10px; }
   .tips ul { padding-left:1.1em; } .tips li { margin:6px 0; }
   @media (max-width:720px) { .fmap { grid-template-columns:1fr; } .fmap svg { max-width:360px; margin:0 auto; } }
 </style>

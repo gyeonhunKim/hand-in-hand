@@ -35,6 +35,10 @@ sources:
 
 ### 2. 월포해수욕장
 
+<img class="illus wide" src="/photos/kto-wolpo-beach.webp" alt="Wolpo Beach from above" width="940" height="704" loading="lazy" />
+
+*하늘에서 본 월포해수욕장. 사진: 한국관광공사 / 이원직 (공공누리 제1유형).*
+
 📍 **포항 청하** · Wolpo-ri, Cheongha-myeon, Buk-gu, Pohang (포항시 북구 청하면 월포리)
 
 🎬 시리즈의 가장 중요한 해변 장면 중 하나가 촬영된 곳.
@@ -42,6 +46,10 @@ sources:
 💡 노을이 아름답고, 부산 해변보다 훨씬 한적해요.
 
 ### 3. 홍반장 집 · 혜진 집
+
+<img class="illus wide" src="/photos/kto-guryongpo-street.webp" alt="Guryongpo Modern History Street, in the same town as the leads’ houses" width="940" height="705" loading="lazy" />
+
+*주인공 집과 같은 동네에 있는 구룡포 근대문화역사거리. 사진: 한국관광공사 / 앙지뉴 필름 (공공누리 제1유형).*
 
 📍 **포항 구룡포** · Ilchul-ro 204/210beon-gil, Guryongpo-eup, Nam-gu, Pohang (포항시 남구 구룡포읍 일출로)
 
@@ -58,6 +66,10 @@ sources:
 💡 근처 구룡포는 겨울 과메기로 유명하고, 근대 거리도 걸어 볼 만해요.
 
 ## 하루 코스
+
+<img class="illus wide" src="/photos/kto-homigot-hand.webp" alt="Homigot’s “Hand of Harmony”, an easy add-on to the Pohang day" width="940" height="626" loading="lazy" />
+
+*포항 하루 코스에 넣기 좋은 호미곶 상생의 손. 사진: 한국관광공사 / 윤석운 (공공누리 제1유형).*
 
 아침 KTX로 포항 → 택시로 청하(시장, 월포해수욕장) → 점심 → 택시로 남쪽 구룡포(두 집, 빨간 등대) → 호미곶 노을 → 포항으로.
 

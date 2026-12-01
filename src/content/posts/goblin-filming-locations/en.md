@@ -27,6 +27,10 @@ Gong Yoo's 939-year-old goblin made a small breakwater on the east coast one of 
 
 ### 1. Jumunjin Breakwater (주문진 방파제 (도깨비 촬영지))
 
+<img class="illus wide" src="/photos/kto-goblin-breakwater.webp" alt="The breakwater at Yeongjin Beach, Jumunjin, where the red-scarf scene was filmed" width="940" height="627" loading="lazy" />
+
+*The breakwater at Yeongjin Beach, Jumunjin, where the red-scarf scene was filmed. Photo: Korea Tourism Organization / 김지호 (KOGL Type 1).*
+
 📍 **Jumunjin, Gangneung** · 1609 Haean-ro, Jumunjin-eup, Gangneung-si (강릉시 주문진읍 해안로 1609)
 
 🎬 The most famous scene of the drama: the breakwater, the sea and a red scarf. Fans recreate it every day.
@@ -34,6 +38,10 @@ Gong Yoo's 939-year-old goblin made a small breakwater on the east coast one of 
 💡 It is just before Jumunjin Port, not at the main beach. Go early in the morning or on a weekday: there is often a photo queue, and the light over the sea is softer.
 
 ### 2. Deoksugung Stone Wall Road (덕수궁 돌담길)
+
+<img class="illus wide" src="/photos/kto-deoksugung-wall.webp" alt="Deoksugung stone wall road in autumn" width="492" height="738" loading="lazy" />
+
+*Deoksugung stone wall road in autumn. Photo: Korea Tourism Organization / 이범수 (KOGL Type 1).*
 
 📍 **Jung-gu, Seoul** · Deoksugung-gil, Jung-gu, Seoul (서울 중구 덕수궁길)
 

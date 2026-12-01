@@ -27,6 +27,10 @@ sources:
 
 ### 1. 김녕해수욕장
 
+<img class="illus wide" src="/photos/kto-gimnyeong-coast.webp" alt="Cheonggulmul, a lava-rock spring pool on the Gimnyeong coast" width="940" height="627" loading="lazy" />
+
+*김녕 바닷가의 용천수 청굴물. 사진: 한국관광공사 / 이정수 (공공누리 제1유형).*
+
 📍 **제주 구좌읍** · Gimnyeong-ri, Gujwa-eup, Jeju-si (제주시 구좌읍 김녕리)
 
 🎬 주인공들의 어린 시절과 해녀 엄마들의 바다.
@@ -42,6 +46,10 @@ sources:
 💡 해변 가기 전에 들르세요. 해녀의 삶을 알고 나면 드라마가 더 깊게 와닿아요.
 
 ### 3. 성산일출봉
+
+<img class="illus wide" src="/photos/kto-seongsan.webp" alt="Seongsan Ilchulbong from the shore" width="940" height="627" loading="lazy" />
+
+*바닷가에서 본 성산일출봉. 사진: 한국관광공사 / 이정수 (공공누리 제1유형).*
 
 📍 **제주 성산** · Seongsan-eup, Seogwipo-si (서귀포시 성산읍)
 

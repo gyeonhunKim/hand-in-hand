@@ -27,6 +27,10 @@ Woo Young-woo, whales and kimbap: the gentle legal drama turned an old village t
 
 ### 1. The Hackberry Tree of Dongbu Village (동부마을 팽나무)
 
+<img class="illus wide" src="/photos/kto-woo-hackberry.webp" alt="The hackberry tree of Dongbu Village, Changwon" width="940" height="627" loading="lazy" />
+
+*The hackberry tree of Dongbu Village, Changwon. Photo: Korea Tourism Organization / 김영수 (KOGL Type 1).*
+
 📍 **Changwon** · Dongbu Village, Daesan-myeon, Uichang-gu, Changwon (창원시 의창구 대산면 북부리 동부마을)
 
 🎬 The 500-year-old tree on the hill that the village fights to protect.
@@ -34,6 +38,10 @@ Woo Young-woo, whales and kimbap: the gentle legal drama turned an old village t
 💡 After the drama aired, visitors left rubbish and locals complained. Take your trash home and respect the village.
 
 ### 2. “Woo Young-woo Kimbap” (우영우 김밥집)
+
+<img class="illus wide" src="/photos/kto-hwaseong-night.webp" alt="Hwaseong Haenggung palace at night, a short walk from the kimbap shop street" width="940" height="627" loading="lazy" />
+
+*Hwaseong Haenggung palace at night, a short walk from the kimbap shop street. Photo: Korea Tourism Organization / 고요한 (KOGL Type 1).*
 
 📍 **Haenggung-dong, Suwon** · 61 Sinpung-ro 23beon-gil, Paldal-gu, Suwon (수원시 팔달구 신풍로23번길 61)
 

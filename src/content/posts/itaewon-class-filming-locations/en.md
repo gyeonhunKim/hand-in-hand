@@ -26,6 +26,10 @@ Park Seo-joon’s revenge story put a pedestrian bridge with a Namsan view on ev
 
 ### 1. Noksapyeong Pedestrian Bridge (녹사평 육교)
 
+<img class="illus wide" src="/photos/kto-itaewon-street.webp" alt="Itaewon’s main street, a few minutes from the Noksapyeong bridge" width="1200" height="800" loading="lazy" />
+
+*Itaewon’s main street, a few minutes from the Noksapyeong bridge. Photo: Korea Tourism Organization / 라이브스튜디오 김학리 (KOGL Type 1).*
+
 📍 **Yongsan-gu, Seoul** · 195 Noksapyeong-daero, Yongsan-gu (용산구 녹사평대로 195)
 
 🎬 The overpass with the view of N Seoul Tower, where the hero looks over the city and dreams big.

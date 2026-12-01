@@ -27,6 +27,10 @@ sources:
 
 ### 1. 주문진 방파제 (도깨비 촬영지)
 
+<img class="illus wide" src="/photos/kto-goblin-breakwater.webp" alt="The breakwater at Yeongjin Beach, Jumunjin, where the red-scarf scene was filmed" width="940" height="627" loading="lazy" />
+
+*주문진 영진해변 방파제. 빨간 목도리 장면을 찍은 바로 그곳이에요. 사진: 한국관광공사 / 김지호 (공공누리 제1유형).*
+
 📍 **강릉 주문진** · 1609 Haean-ro, Jumunjin-eup, Gangneung-si (강릉시 주문진읍 해안로 1609)
 
 🎬 드라마에서 가장 유명한 장면이 나온 곳. 방파제, 바다, 그리고 빨간 목도리. 매일 팬들이 장면을 재현해요.
@@ -34,6 +38,10 @@ sources:
 💡 주문진 해수욕장이 아니라 주문진항 가기 전에 있어요. 사진 줄이 생기니 이른 아침이나 평일에 가세요. 바다 위 빛도 더 부드러워요.
 
 ### 2. 덕수궁 돌담길
+
+<img class="illus wide" src="/photos/kto-deoksugung-wall.webp" alt="Deoksugung stone wall road in autumn" width="492" height="738" loading="lazy" />
+
+*가을의 덕수궁 돌담길. 사진: 한국관광공사 / 이범수 (공공누리 제1유형).*
 
 📍 **서울 중구** · Deoksugung-gil, Jung-gu, Seoul (서울 중구 덕수궁길)
 

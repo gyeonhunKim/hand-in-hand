@@ -27,6 +27,10 @@ IU and Park Bo-gum’s Jeju life story sent fans to the island’s east coast. O
 
 ### 1. Gimnyeong Beach (김녕해수욕장)
 
+<img class="illus wide" src="/photos/kto-gimnyeong-coast.webp" alt="Cheonggulmul, a lava-rock spring pool on the Gimnyeong coast" width="940" height="627" loading="lazy" />
+
+*Cheonggulmul, a lava-rock spring pool on the Gimnyeong coast. Photo: Korea Tourism Organization / 이정수 (KOGL Type 1).*
+
 📍 **Gujwa-eup, Jeju** · Gimnyeong-ri, Gujwa-eup, Jeju-si (제주시 구좌읍 김녕리)
 
 🎬 The turquoise sea of the leads’ childhood and their mothers’ haenyeo world.
@@ -42,6 +46,10 @@ IU and Park Bo-gum’s Jeju life story sent fans to the island’s east coast. O
 💡 Go before the beach: the drama hits harder once you know how hard the haenyeo’s life was.
 
 ### 3. Seongsan Ilchulbong (성산일출봉)
+
+<img class="illus wide" src="/photos/kto-seongsan.webp" alt="Seongsan Ilchulbong from the shore" width="940" height="627" loading="lazy" />
+
+*Seongsan Ilchulbong from the shore. Photo: Korea Tourism Organization / 이정수 (KOGL Type 1).*
 
 📍 **Seongsan, Jeju** · Seongsan-eup, Seogwipo-si (서귀포시 성산읍)
 
