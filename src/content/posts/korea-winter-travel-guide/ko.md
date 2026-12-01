@@ -5,6 +5,8 @@ category: travel
 sticker: tiger
 pubDate: 2026-12-02T07:00:00Z
 ---
+<img class="inline-sticker" src="/stickers/cat/sleeping.webp" alt="" width="110" height="110" />
+
 한국의 겨울은 **춥고, 건조하고, 맑아요**. 솔직히 제가 가장 좋아하는 여행 시기 중 하나예요. 관광객은 적고, 호텔은 싸고, 크리스마스 불빛과 뜨거운 길거리 간식, 김이 나는 국밥이 어디에나 있어요. 옷만 잘 챙기면 돼요. ❄️
 
 ## 얼마나 추울까?

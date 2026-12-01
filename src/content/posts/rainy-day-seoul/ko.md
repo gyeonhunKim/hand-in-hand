@@ -5,6 +5,8 @@ category: travel
 sticker: bubbletea
 pubDate: 2026-12-02T08:00:00Z
 ---
+<img class="inline-sticker" src="/stickers/cat/umbrella.webp" alt="" width="110" height="110" />
+
 비는 오기 마련이에요. 특히 여름 **장마**(보통 6월 말~7월)엔요. 다행히 서울은 반쯤이 실내와 지하로 이어져 있어서 비 오는 날 여행하기 세계 최고 수준의 도시예요. 외국인 친구와 함께라면 이렇게 보낼 거예요. ☔
 
 ## 🏛️ 박물관 (무료도 있어요!)

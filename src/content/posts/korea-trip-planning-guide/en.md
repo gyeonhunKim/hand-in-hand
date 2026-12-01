@@ -5,6 +5,8 @@ category: travel
 sticker: palace
 pubDate: 2026-12-01T05:30:00Z
 ---
+<img class="inline-sticker" src="/stickers/cat/waving.webp" alt="" width="110" height="110" />
+
 Your Korean chingu's checklist for a first trip to Korea. Save it! ✈️🇰🇷
 
 ## 1. When to go

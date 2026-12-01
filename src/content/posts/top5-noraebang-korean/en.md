@@ -7,6 +7,7 @@ sticker: bubbletea
 pubDate: 2026-12-03T05:00:00Z
 words: ["noraebang", "coin-noraebang", "aechanggok", "goeum", "taembeorin"]
 ---
+<img class="inline-sticker" src="/stickers/cat/singing.webp" alt="" width="110" height="110" />
 
 Karaoke in Korea isn't singing in front of strangers in a bar. It's a **private room just for your group**. Here's how to survive your first night. 🎤
 

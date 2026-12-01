@@ -5,6 +5,8 @@ category: travel
 sticker: tiger
 pubDate: 2026-12-02T07:00:00Z
 ---
+<img class="inline-sticker" src="/stickers/cat/sleeping.webp" alt="" width="110" height="110" />
+
 Winter in Korea is **cold, dry and sunny**, and honestly one of my favourite times to travel: fewer tourists, cheaper hotels, Christmas lights, hot street snacks and steaming bowls of soup everywhere. You just need to dress for it. ❄️
 
 ## How cold is it?

@@ -5,6 +5,8 @@ category: travel
 sticker: hanguk
 pubDate: 2026-12-04T08:00:00Z
 ---
+<img class="inline-sticker" src="/stickers/cat/suitcase.webp" alt="" width="110" height="110" />
+
 한국은 세계에서 혼자 여행하기 가장 쉬운 나라 중 하나예요. 한국 사람들은 혼자 하는 것에 아예 이름을 붙였어요. **혼밥**, **혼술**, **혼행**. 혼자 여행하는 외국인 친구에게 알려 주면 좋은 것들을 정리했어요. 🧳
 
 ## 한국은 안전할까?

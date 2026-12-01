@@ -5,6 +5,7 @@ category: learn
 sticker: hanbok
 pubDate: 2026-12-01T04:42:00Z
 ---
+<img class="inline-sticker" src="/stickers/cat/hanbok.webp" alt="" width="110" height="110" />
 
 **한복**은 한국의 전통 옷이에요. 사극 K-드라마에서 한 번쯤 꼭 보셨을 거예요. 👘
 

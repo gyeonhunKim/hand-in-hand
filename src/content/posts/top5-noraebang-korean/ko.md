@@ -7,6 +7,7 @@ sticker: bubbletea
 pubDate: 2026-12-03T05:00:00Z
 words: ["noraebang", "coin-noraebang", "aechanggok", "goeum", "taembeorin"]
 ---
+<img class="inline-sticker" src="/stickers/cat/singing.webp" alt="" width="110" height="110" />
 
 외국인 친구들은 노래방이 **우리끼리만 쓰는 방**이라는 것부터 신기해해요. 🎤
 

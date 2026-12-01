@@ -5,6 +5,7 @@ category: learn
 sticker: tower
 pubDate: 2026-12-01T04:43:00Z
 ---
+<img class="inline-sticker" src="/stickers/cat/sauna.webp" alt="" width="110" height="110" />
 
 **찜질방**은 한국식 스파예요. 뜨거운 탕, 사우나, 누워서 자는 따뜻한 바닥, 간식과 TV까지. 24시간 여는 곳도 많아요. 외국인 친구를 데려가면 거의 100% 좋아해요. ♨️
 

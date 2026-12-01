@@ -5,6 +5,8 @@ category: learn
 sticker: skewers
 pubDate: 2026-12-01T04:44:00Z
 ---
+<img class="inline-sticker" src="/stickers/cat/tteokbokki.webp" alt="" width="110" height="110" />
+
 Korean street food is cheap, fast and very good. Here are 10 to try, with the Korean names so you can order. 🍢
 
 | Korean | Pronunciation | What it is |

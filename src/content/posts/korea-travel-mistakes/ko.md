@@ -5,6 +5,8 @@ category: travel
 sticker: flag
 pubDate: 2026-12-01T14:45:00Z
 ---
+<img class="inline-sticker" src="/stickers/cat/confused.webp" alt="" width="110" height="110" />
+
 유럽 친구들의 한국 여행을 많이 도와줬는데, 같은 작은 실수가 계속 반복돼요. 여행을 망칠 정도는 아니지만, 하나하나가 시간이나 돈, 아니면 약간의 민망함을 만들어요. 외국인 친구에게 미리 알려 주면 좋은 솔직한 목록이에요. 🙈
 
 ## 1. 구글 지도만 믿기

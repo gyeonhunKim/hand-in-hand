@@ -5,6 +5,8 @@ category: travel
 sticker: flag
 pubDate: 2026-12-01T14:45:00Z
 ---
+<img class="inline-sticker" src="/stickers/cat/confused.webp" alt="" width="110" height="110" />
+
 I've helped a lot of European friends plan trips to Korea, and the same small mistakes come up again and again. None of them ruin a trip, but each one costs you time, money or a little embarrassment. Here's the honest list. 🙈
 
 ## 1. Relying on Google Maps

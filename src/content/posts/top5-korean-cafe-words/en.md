@@ -6,6 +6,8 @@ series: top5
 sticker: bubbletea
 pubDate: 2026-12-26T05:00:00Z
 ---
+<img class="inline-sticker" src="/stickers/cat/coffee.webp" alt="" width="110" height="110" />
+
 Korea has more cafés than you can imagine, and its own café language. ☕
 
 ## <span class="num">1</span> 아아 (a-a): iced americano

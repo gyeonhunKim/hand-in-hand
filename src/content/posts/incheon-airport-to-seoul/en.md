@@ -5,6 +5,8 @@ category: travel
 sticker: tower
 pubDate: 2026-12-01T13:00:00Z
 ---
+<img class="inline-sticker" src="/stickers/cat/suitcase.webp" alt="" width="110" height="110" />
+
 You've landed at **Incheon** (인천공항), Korea's main airport. Seoul is about 50 km away. There are four good ways into the city, and the best one depends on **where your hotel is** and **how much luggage you have**. ✈️
 
 > Prices below are approximate (late 2026) and change. Check the official sites or the ticket machine on the day.

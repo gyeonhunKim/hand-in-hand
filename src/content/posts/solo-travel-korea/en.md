@@ -5,6 +5,8 @@ category: travel
 sticker: hanguk
 pubDate: 2026-12-04T08:00:00Z
 ---
+<img class="inline-sticker" src="/stickers/cat/suitcase.webp" alt="" width="110" height="110" />
+
 Korea is one of the easiest countries in the world to travel alone. Koreans even have a word for doing things solo, **혼** (*hon*, from 혼자 "alone"): **혼밥** (eating alone), **혼술** (drinking alone), **혼행** (travelling alone). Here's what you need to know. 🧳
 
 ## Is Korea safe?

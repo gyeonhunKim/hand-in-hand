@@ -5,6 +5,8 @@ category: learn
 sticker: tower
 pubDate: 2026-12-01T04:43:00Z
 ---
+<img class="inline-sticker" src="/stickers/cat/sauna.webp" alt="" width="110" height="110" />
+
 A **찜질방** (*jjimjilbang*) is a Korean spa: hot baths, saunas, a big warm floor to nap on, snacks and TV. Many are open 24 hours. ♨️
 
 ## How it works

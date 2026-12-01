@@ -66,13 +66,14 @@ const desc = L('Seoul, Busan, Jeju, Gyeongju, Jeonju or Gangneung? Answer 6 quic
       };
       const result = () => {
         const order = Object.keys(data.cities); const best = order.sort((a, b) => (score[b] || 0) - (score[a] || 0))[0]; const c = data.cities[best];
+        document.querySelector('.cq .hero').src = '/stickers/cat/party.webp';
         const msg = data.share.replace('{c}', c.name) + ' ' + quizUrl;
         box.innerHTML = `<div class="res"><img src="/stickers/v2/${c.st}.webp" alt="" width="120" height="120" />
           ${c.ko !== c.name ? `<p class="small">${c.ko}</p>` : ""}<h2>${esc(c.name)}</h2><p>${esc(c.text)}</p>
           <div class="row"><a class="btn" href="${c.url}">${esc(document.documentElement.lang === 'ko' ? '여행 가이드 보기 →' : 'Read the travel guide →')}</a>
           <button class="btn ghost" id="cq-share">${document.documentElement.lang === 'ko' ? '결과 공유하기' : 'Share my result'}</button>
           <button class="btn ghost" id="cq-again">${document.documentElement.lang === 'ko' ? '다시 하기' : 'Try again'}</button></div><p class="small" id="cq-msg"></p></div>`;
-        document.getElementById('cq-again').onclick = () => { i = 0; for (const k in score) delete score[k]; show(); };
+        document.getElementById('cq-again').onclick = () => { document.querySelector('.cq .hero').src = '/stickers/v2/cat-traveler.webp'; i = 0; for (const k in score) delete score[k]; show(); };
         document.getElementById('cq-share').onclick = async () => {
           try { if (navigator.share) { await navigator.share({ text: msg }); return; } } catch (e) { return; }
           await navigator.clipboard.writeText(msg); document.getElementById('cq-msg').textContent = data.copied;

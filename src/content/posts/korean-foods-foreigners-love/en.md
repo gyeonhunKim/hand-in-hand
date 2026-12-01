@@ -5,6 +5,8 @@ category: travel
 sticker: bibimbap
 pubDate: 2026-12-01T15:40:00Z
 ---
+<img class="inline-sticker" src="/stickers/cat/tteokbokki.webp" alt="" width="110" height="110" />
+
 I've taken a lot of foreign friends out to eat in Korea, and their favourites are surprisingly consistent. Here's the list of what they love most, from "first bite and hooked" to "I need this every day", plus a few dishes that are... an adventure. 😋
 
 ## 🍗 The instant favourites

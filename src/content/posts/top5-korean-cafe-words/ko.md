@@ -6,6 +6,7 @@ series: top5
 sticker: bubbletea
 pubDate: 2026-12-26T05:00:00Z
 ---
+<img class="inline-sticker" src="/stickers/cat/coffee.webp" alt="" width="110" height="110" />
 
 한국에는 상상 이상으로 카페가 많고, 카페만의 언어도 있어요. ☕
 

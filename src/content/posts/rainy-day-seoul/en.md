@@ -5,6 +5,8 @@ category: travel
 sticker: bubbletea
 pubDate: 2026-12-02T08:00:00Z
 ---
+<img class="inline-sticker" src="/stickers/cat/umbrella.webp" alt="" width="110" height="110" />
+
 Rain happens, especially during the summer monsoon (**장마**, *jangma*, usually late June to July). The good news: Seoul is one of the best cities in the world for a rainy day, because half of it is indoors and underground. Here's what I'd do with a friend. ☔
 
 ## 🏛️ Museums (some are free!)

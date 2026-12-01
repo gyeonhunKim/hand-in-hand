@@ -5,6 +5,8 @@ category: travel
 sticker: bibimbap
 pubDate: 2026-12-01T15:40:00Z
 ---
+<img class="inline-sticker" src="/stickers/cat/tteokbokki.webp" alt="" width="110" height="110" />
+
 외국인 친구들을 데리고 한국에서 정말 많이 먹으러 다녔는데, 좋아하는 음식이 놀라울 만큼 비슷해요. "한 입 먹고 반함"부터 "매일 먹고 싶어"까지, 외국인이 가장 좋아하는 음식과 몇 가지 모험 같은 음식을 정리했어요. 😋
 
 ## 🍗 바로 반하는 음식

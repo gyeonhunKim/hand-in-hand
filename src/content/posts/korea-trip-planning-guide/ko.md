@@ -5,6 +5,7 @@ category: travel
 sticker: palace
 pubDate: 2026-12-01T05:30:00Z
 ---
+<img class="inline-sticker" src="/stickers/cat/waving.webp" alt="" width="110" height="110" />
 
 한국 여행을 처음 오는 외국인 친구에게 그대로 보내 줄 수 있는 체크리스트예요. 저장해 두세요! ✈️🇰🇷
 

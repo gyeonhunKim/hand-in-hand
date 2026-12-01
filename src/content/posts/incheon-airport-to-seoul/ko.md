@@ -5,6 +5,8 @@ category: travel
 sticker: tower
 pubDate: 2026-12-01T13:00:00Z
 ---
+<img class="inline-sticker" src="/stickers/cat/suitcase.webp" alt="" width="110" height="110" />
+
 **인천공항**에 도착했다면 서울까지는 약 50km예요. 시내로 가는 좋은 방법은 네 가지이고, 어떤 게 제일 좋은지는 **숙소 위치**와 **짐의 양**에 따라 달라요. ✈️
 
 > 아래 요금은 대략적인 금액(2026년 말 기준)이고 바뀔 수 있어요. 당일 공식 사이트나 발권기에서 확인하세요.

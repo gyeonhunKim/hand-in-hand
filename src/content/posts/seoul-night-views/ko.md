@@ -5,6 +5,8 @@ category: travel
 sticker: tower
 pubDate: 2026-12-03T08:00:00Z
 ---
+<img class="inline-sticker" src="/stickers/cat/camera.webp" alt="" width="110" height="110" />
+
 한국 사람들은 **야경** 보러 여행을 가요. 서울은 도심 한가운데 산, 넓은 강, 수백만 개의 불빛까지 야경을 위해 만들어진 도시예요. 외국인 친구에게 추천하는 제 최애 명소를 무료부터 정리했어요. 🌃
 
 ## 🆓 무료

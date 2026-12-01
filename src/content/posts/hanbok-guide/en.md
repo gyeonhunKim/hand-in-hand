@@ -5,6 +5,8 @@ category: learn
 sticker: hanbok
 pubDate: 2026-12-01T04:42:00Z
 ---
+<img class="inline-sticker" src="/stickers/cat/hanbok.webp" alt="" width="110" height="110" />
+
 **한복** (*hanbok*) is Korean traditional clothing. You've seen it in every historical K-drama. 👘
 
 ## The parts

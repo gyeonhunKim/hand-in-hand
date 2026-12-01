@@ -8,6 +8,11 @@ pubDate: 2026-12-01T14:20:00Z
 ---
 Most visitors only see Seoul, and that's a shame. Korea is small (the KTX crosses it in under three hours), and each city feels completely different. Here are the five I'd send any friend to, in order. 🇰🇷
 
+
+<img class="illus" src="/photos/korea-illustrated-map.webp" alt="Illustrated map of Korea" width="864" height="1152" loading="lazy" />
+
+*Korea at a glance: Seoul, the east coast, Gyeongju, Jeonju, Busan and Jeju.*
+
 ## <span class="num">1</span> Seoul (서울): the capital that never sleeps
 Royal palaces next to glass towers, K-pop agencies, night markets, the Han River and the best food in the country. **Stay 4–5 days.**
 - **Don't miss:** Gyeongbokgung in hanbok, a Han River picnic, Seongsu cafés, a night at Gwangjang Market.

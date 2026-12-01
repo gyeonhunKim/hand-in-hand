@@ -5,6 +5,7 @@ category: learn
 sticker: skewers
 pubDate: 2026-12-01T04:44:00Z
 ---
+<img class="inline-sticker" src="/stickers/cat/tteokbokki.webp" alt="" width="110" height="110" />
 
 한국 길거리 음식은 싸고, 빠르고, 정말 맛있어요. 외국인 친구에게 추천할 10가지를, 주문할 수 있게 한국어 이름과 함께 정리했어요. 🍢
 

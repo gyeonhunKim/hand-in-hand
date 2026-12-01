@@ -6,6 +6,8 @@ series: top5
 sticker: palace
 pubDate: 2026-12-01T14:15:00Z
 ---
+<img class="inline-sticker" src="/stickers/cat/camera.webp" alt="" width="110" height="110" />
+
 Every list says "visit Gyeongbokgung". True, but *how* you do things in Seoul matters more than ticking boxes. These are the five experiences I'd plan for any friend visiting Seoul for the first time. 🏙️
 
 ## <span class="num">1</span> A palace morning in hanbok

@@ -5,6 +5,8 @@ category: travel
 sticker: tower
 pubDate: 2026-12-03T08:00:00Z
 ---
+<img class="inline-sticker" src="/stickers/cat/camera.webp" alt="" width="110" height="110" />
+
 Koreans travel for **야경** (*yagyeong*, night views), and Seoul is made for it: mountains in the middle of the city, a wide river and millions of lights. Here are my favourite spots, free ones first. 🌃
 
 ## 🆓 Free

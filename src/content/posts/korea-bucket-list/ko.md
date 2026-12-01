@@ -5,6 +5,8 @@ category: travel
 sticker: flag
 pubDate: 2026-12-11T07:00:00Z
 ---
+<img class="inline-sticker" src="/stickers/cat/party.webp" alt="" width="110" height="110" />
+
 인쇄하거나 캡처해서 하나씩 체크해 보세요. 외국인 친구가 한국에서 꼭 한 번은 해 봤으면 하는 25가지예요. 명소, 음식, 문화, 그리고 아주 평범한 한국의 순간들이 섞여 있어요. ✅
 
 ## 🍗 먹고 마시기

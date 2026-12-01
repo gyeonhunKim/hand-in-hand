@@ -5,6 +5,8 @@ category: travel
 sticker: flag
 pubDate: 2026-12-11T07:00:00Z
 ---
+<img class="inline-sticker" src="/stickers/cat/party.webp" alt="" width="110" height="110" />
+
 Print it, screenshot it, tick it off. These are the 25 things I'd want every friend to do in Korea at least once: a mix of sights, food, culture and very ordinary Korean moments. ✅
 
 ## 🍗 Eat & drink

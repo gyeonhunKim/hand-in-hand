@@ -6,6 +6,8 @@ series: top5
 sticker: palace
 pubDate: 2026-12-01T14:15:00Z
 ---
+<img class="inline-sticker" src="/stickers/cat/camera.webp" alt="" width="110" height="110" />
+
 어느 여행 리스트에나 "경복궁 가기"가 있어요. 맞는 말이지만, 서울에서는 어디를 가느냐보다 **어떻게** 즐기느냐가 더 중요해요. 처음 서울에 오는 외국인 친구에게 제가 꼭 계획해 주는 다섯 가지예요. 🏙️
 
 ## <span class="num">1</span> 한복 입고 고궁에서 보내는 아침
