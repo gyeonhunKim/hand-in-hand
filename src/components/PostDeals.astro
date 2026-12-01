@@ -1,0 +1,22 @@
+---
+// Post-specific booking links (Klook etc.; converted to affiliate links by Travelpayouts Drive).
+import deals from '../data/post-deals.json';
+import type { Lang } from '../i18n/ui';
+interface Props { lang: Lang; slug: string }
+const { lang, slug } = Astro.props; const en = lang !== 'ko';
+const items = ((deals as any)[slug] ?? []) as { icon: string; en: string; ko: string; link: string }[];
+---
+{items.length > 0 && (
+  <aside class="deals">
+    <p class="h">{en ? '🧳 Book what this guide mentions' : '🧳 이 글에 나온 것 예약하기'}</p>
+    <ul>{items.map((i) => <li><span>{i.icon}</span> <a href={i.link} target="_blank" rel="sponsored noopener">{en ? i.en : i.ko}</a></li>)}</ul>
+    <p class="disc">{en ? 'Ad · Affiliate links: if you book through them we may earn a small commission, at no extra cost to you. Prices and availability change, so check before you book.' : '광고 · 제휴 링크: 이 링크로 예약하면 추가 비용 없이 사이트에 소정의 수수료가 지급돼요. 가격과 운영 여부는 바뀔 수 있으니 예약 전에 확인하세요.'}</p>
+  </aside>
+)}
+<style>
+  .deals { margin: 22px 0; padding: 14px 16px; border: 1px solid var(--line); border-radius: 14px; background: var(--card, #fff); }
+  .h { font-weight: 800; margin: 0 0 6px; }
+  ul { list-style: none; margin: 0; padding: 0; } li { margin: 6px 0; } span { display: inline-block; width: 1.4em; }
+  a { font-weight: 700; }
+  .disc { font-size: .75rem; color: var(--muted); margin: 8px 0 0; }
+</style>

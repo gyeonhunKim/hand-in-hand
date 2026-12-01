@@ -14,6 +14,7 @@ import KoreaMap from './KoreaMap.astro';
 import QuickAnswer from './QuickAnswer.astro';
 import places from '../data/places.json';
 import AffiliateBox from './AffiliateBox.astro';
+import PostDeals from './PostDeals.astro';
 import { ui, href, AUTHOR, SITE_NAME, type Lang, locale } from '../i18n/ui';
 import { postSlug, postHasTranslation, getPosts, postLangs } from '../lib/posts';
 interface Props { lang: Lang; post: any }
@@ -72,6 +73,7 @@ const jsonLd = {
     )}
     {fallback && <p class="fallback">🌐 {NOTE[lang]}</p>}
     <div class="content" lang={contentLang}><Content /></div>
+    <PostDeals lang={lang} slug={slug} />
     {lang === 'en' && <QuickAnswer slug={slug} part="faq" />}
     {d.category === 'travel' && <PlanTrip lang={lang} />}
     {d.category === 'learn' && <AffiliateBox lang={lang} group="learn" />}

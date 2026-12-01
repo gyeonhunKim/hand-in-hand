@@ -6,16 +6,16 @@
    "icon": "🏨",
    "en": "Find a hotel in Korea",
    "ko": "한국 숙소 찾기",
-   "program": "Agoda or Booking.com",
-   "link": ""
+   "program": "Agoda",
+   "link": "https://www.agoda.com/city/seoul-kr.html"
   },
   {
    "key": "tours",
    "icon": "🎟️",
    "en": "Tours, DMZ trips & attraction tickets",
    "ko": "투어·DMZ·입장권",
-   "program": "Klook or GetYourGuide",
-   "link": ""
+   "program": "Klook",
+   "link": "https://www.klook.com/destination/c13-seoul/1-things-to-do/"
   },
   {
    "key": "esim",
@@ -23,7 +23,7 @@
    "en": "Korea eSIM (mobile data)",
    "ko": "한국 eSIM",
    "program": "Airalo or Klook",
-   "link": ""
+   "link": "https://www.airalo.com/south-korea-esim"
   },
   {
    "key": "insurance",
@@ -39,7 +39,7 @@
    "en": "Flights to Korea",
    "ko": "한국행 항공권",
    "program": "Trip.com or Skyscanner",
-   "link": ""
+   "link": "https://www.trip.com/flights/"
   }
  ],
  "learn": [
