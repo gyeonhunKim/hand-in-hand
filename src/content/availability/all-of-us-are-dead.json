@@ -1,0 +1,115 @@
+{
+ "checkedAt": "2026-12-01",
+ "regions": {
+  "US": [
+   {
+    "service": "netflix"
+   }
+  ],
+  "GB": [
+   {
+    "service": "netflix"
+   }
+  ],
+  "CA": [
+   {
+    "service": "netflix"
+   }
+  ],
+  "AU": [
+   {
+    "service": "netflix"
+   }
+  ],
+  "DE": [
+   {
+    "service": "netflix"
+   }
+  ],
+  "FR": [
+   {
+    "service": "netflix"
+   }
+  ],
+  "ES": [
+   {
+    "service": "netflix"
+   }
+  ],
+  "HU": [
+   {
+    "service": "netflix"
+   }
+  ],
+  "NL": [
+   {
+    "service": "netflix"
+   }
+  ],
+  "IT": [
+   {
+    "service": "netflix"
+   }
+  ],
+  "PT": [
+   {
+    "service": "netflix"
+   }
+  ],
+  "BR": [
+   {
+    "service": "netflix"
+   }
+  ],
+  "MX": [
+   {
+    "service": "netflix"
+   }
+  ],
+  "ID": [
+   {
+    "service": "netflix"
+   }
+  ],
+  "PH": [
+   {
+    "service": "netflix"
+   }
+  ],
+  "TH": [
+   {
+    "service": "netflix"
+   }
+  ],
+  "VN": [
+   {
+    "service": "netflix"
+   }
+  ],
+  "MY": [
+   {
+    "service": "netflix"
+   }
+  ],
+  "SG": [
+   {
+    "service": "netflix"
+   }
+  ],
+  "IN": [
+   {
+    "service": "netflix"
+   }
+  ],
+  "JP": [
+   {
+    "service": "netflix"
+   }
+  ],
+  "KR": [
+   {
+    "service": "netflix"
+   }
+  ]
+ }
+}
