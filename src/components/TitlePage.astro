@@ -49,11 +49,14 @@ const jsonLd = {
     <section class="watch" id="watch">
       <div class="watch-head">
         <h2>{t.whereToWatch}</h2>
-        <select id="country" aria-label={t.myCountry}>
+        {avail && <select id="country" aria-label={t.myCountry}>
           {Object.entries(countries).map(([code, c]) => <option value={code}>{c.flag} {c[lang]}</option>)}
-        </select>
+        </select>}
       </div>
-      {Object.keys(countries).map((code) => {
+      {!avail && (
+        <p class="muted">{t.notChecked} <a href={`https://www.justwatch.com/us/search?q=${encodeURIComponent(d.title.replace(/\s*\(.*$/, ''))}`} rel="noopener" target="_blank">JustWatch →</a></p>
+      )}
+      {avail && Object.keys(countries).map((code) => {
         const list = avail?.regions[code] ?? [];
         return (
           <div class="region" data-country={code}>
@@ -88,7 +91,8 @@ const jsonLd = {
 <script>
   import { initCountry } from '../lib/country';
   const regions = [...document.querySelectorAll<HTMLElement>('.region')];
-  initCountry(document.getElementById('country') as HTMLSelectElement, (c) => {
+  const select = document.getElementById('country') as HTMLSelectElement | null;
+  if (select) initCountry(select, (c) => {
     for (const r of regions) r.hidden = r.dataset.country !== c;
   });
 </script>

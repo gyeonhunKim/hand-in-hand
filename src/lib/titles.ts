@@ -5,10 +5,13 @@ import type { Lang } from '../i18n/ui';
 export const slugOf = (id: string) => id.split('/')[0];
 export const langOf = (id: string) => id.split('/')[1] as Lang;
 
+/** Build time; SITE_NOW lets a preview build pretend to be in the future. */
+const now = () => (process.env.SITE_NOW ? new Date(process.env.SITE_NOW) : new Date());
+
 /** Published reviews in one language (drafts show only in `npm run dev`). */
 export async function getTitles(lang: Lang) {
   const all = await getCollection('titles', ({ id, data }) =>
-    langOf(id) === lang && (import.meta.env.DEV || !data.draft));
+    langOf(id) === lang && (import.meta.env.DEV || (!data.draft && data.pubDate <= now())));
   return all.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
 }
 
