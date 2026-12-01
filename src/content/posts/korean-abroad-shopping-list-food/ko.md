@@ -9,9 +9,12 @@ pubDate: 2026-12-01T18:50:00Z
 
 > 유럽(EU) 등 많은 나라는 식품 반입 규정이 엄격해요. 특히 **고기·유제품**이요. 짐 싸기 전에 맨 아래 세관 안내를 꼭 보세요.
 
+
+<p class="muted" style="font-size:.8rem">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+
 ## 🍜 해외에선 못 구하는 컵라면
 해외 아시안 마트엔 신라면은 있어도 재밌는 건 없어요.
-- [GS25 유어스 오모리 김치찌개 컵라면](https://www.coupang.com/vp/products/9783919969): 진짜 찌개 맛.
+- [GS25 유어스 오모리 김치찌개 컵라면](https://link.coupang.com/a/i8uRONVm6m): 진짜 찌개 맛.
 - [유어스 공화춘 짜장 컵라면](https://www.coupang.com/vp/products/7805401514): 컵으로 먹는 짜장.
 - [불닭볶음면 큰컵](https://www.coupang.com/vp/products/9499047464): 한국이 더 싸고, 유럽 친구들이 꼭 사 달라고 해요.
 
