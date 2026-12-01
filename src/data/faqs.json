@@ -426,5 +426,57 @@
     "a": "Chimaek by the Han River, a palace in hanbok, a night at a jjimjilbang, noraebang and the KTX to Busan."
    }
   ]
+ },
+ "rainy-day-seoul": {
+  "summary": "On a rainy day in Seoul: visit the free National Museum of Korea or War Memorial, COEX Mall and the Starfield Library, The Hyundai Seoul, underground shopping streets, Lotte World (indoor), noraebang, a cooking class, a jjimjilbang or a café crawl. Koreans eat pajeon (green-onion pancake) on rainy days.",
+  "faq": [
+   {
+    "q": "What can I do in Seoul when it rains?",
+    "a": "Museums (the National Museum of Korea is free), COEX and the Starfield Library, Lotte World's indoor park, noraebang, cooking classes, jjimjilbang and cafés."
+   },
+   {
+    "q": "When is the rainy season in Korea?",
+    "a": "The monsoon (jangma) usually runs from late June to July."
+   }
+  ]
+ },
+ "seoul-night-views": {
+  "summary": "The best night views in Seoul: Naksan Park on the old city wall (free), Namsan and the free terrace at N Seoul Tower, the Banpo Bridge Moonlight Rainbow Fountain (spring to autumn), Han River parks, Bugak Skyway, Cheonggyecheon, the N Seoul Tower observatory and Seoul Sky at Lotte World Tower (paid).",
+  "faq": [
+   {
+    "q": "Where is the best free night view in Seoul?",
+    "a": "Naksan Park along the old city wall and the terrace at the base of N Seoul Tower are both free."
+   }
+  ]
+ },
+ "solo-travel-korea": {
+  "summary": "Korea is very safe for solo travellers. Eating alone (honbap) is normal at gukbap, kimbap and noodle shops and convenience stores; many BBQ places need two portions. Stay in Hongdae to meet people. Save 112 (police), 119 (fire/ambulance) and 1330 (24-hour Korea Travel Hotline).",
+  "faq": [
+   {
+    "q": "Is Korea safe for solo female travellers?",
+    "a": "Korea is considered very safe: busy streets late at night, CCTV and reliable transport. Kakao T taxis record your ride, and many guesthouses have female-only dorms."
+   },
+   {
+    "q": "Can you eat Korean BBQ alone?",
+    "a": "Many BBQ restaurants require at least two portions; look for places marked 1인 (one person) or order two portions."
+   },
+   {
+    "q": "What is the tourist hotline in Korea?",
+    "a": "1330, the Korea Travel Hotline, available 24 hours in English and other languages."
+   }
+  ]
+ },
+ "korea-cherry-blossom-guide": {
+  "summary": "Cherry blossoms in Korea usually peak in late March on Jeju, late March to early April in Busan, Jinhae and Gyeongju, and early April in Seoul. Top spots: Yeouido and Seokchon Lake (Seoul), the Jinhae Gunhangje festival, Gyeongju's Bomun Lake and Jeju. Official forecasts come out in February–March.",
+  "faq": [
+   {
+    "q": "When is cherry blossom season in Seoul?",
+    "a": "Usually in early April, but it shifts a few days every year; check the official forecast in February–March."
+   },
+   {
+    "q": "Where is the most famous cherry blossom festival in Korea?",
+    "a": "The Jinhae Gunhangje festival near Busan, usually in late March to early April."
+   }
+  ]
  }
 }

@@ -576,5 +576,73 @@
    "ko": "경복궁 한복 대여",
    "link": "https://www.klook.com/en-CA/activity/24844-seohwa-hanbok-rental-gyeongbokgung-seoul/"
   }
+ ],
+ "rainy-day-seoul": [
+  {
+   "icon": "🎫",
+   "en": "Discover Seoul Pass (Lotte World, N Tower & more)",
+   "ko": "디스커버 서울 패스 (롯데월드·N서울타워 등)",
+   "link": "https://www.klook.com/en-US/activity/3819-discover-seoul-pass-seoul/"
+  },
+  {
+   "icon": "✨",
+   "en": "Seoul experiences & classes",
+   "ko": "서울 체험·클래스",
+   "link": "https://www.klook.com/en-US/destination/c13-seoul/1001-tours/"
+  }
+ ],
+ "seoul-night-views": [
+  {
+   "icon": "🗼",
+   "en": "N Seoul Tower tickets",
+   "ko": "N서울타워 입장권",
+   "link": "https://www.klook.com/destination/p50001428-n-seoul-tower/"
+  },
+  {
+   "icon": "🎫",
+   "en": "Discover Seoul Pass (Lotte World, N Tower & more)",
+   "ko": "디스커버 서울 패스 (롯데월드·N서울타워 등)",
+   "link": "https://www.klook.com/en-US/activity/3819-discover-seoul-pass-seoul/"
+  }
+ ],
+ "solo-travel-korea": [
+  {
+   "icon": "💳",
+   "en": "WOWPASS: prepaid card + T-money for transport",
+   "ko": "WOWPASS 선불카드 (교통카드 겸용)",
+   "link": "https://www.klook.com/en-US/activity/86208-wowpass-card-seoul/"
+  },
+  {
+   "icon": "🚆",
+   "en": "AREX airport train ticket (Incheon ↔ Seoul Station)",
+   "ko": "공항철도(AREX) 직통열차 티켓",
+   "link": "https://www.klook.com/activity/1163-airport-to-seoul-city-center-arex-train-incheon/"
+  },
+  {
+   "icon": "📶",
+   "en": "Korea eSIM (Airalo)",
+   "ko": "한국 eSIM (Airalo)",
+   "link": "https://www.airalo.com/south-korea-esim"
+  }
+ ],
+ "korea-cherry-blossom-guide": [
+  {
+   "icon": "🚄",
+   "en": "KTX & Korail tickets / KORAIL PASS",
+   "ko": "KTX·코레일 승차권 / 코레일 패스",
+   "link": "https://www.klook.com/korea-rail/"
+  },
+  {
+   "icon": "🏯",
+   "en": "Gyeongju tours & tickets",
+   "ko": "경주 투어·입장권",
+   "link": "https://www.klook.com/en-US/destination/c8928-gyeongju/1-things-to-do/"
+  },
+  {
+   "icon": "🏝️",
+   "en": "Jeju tours & tickets",
+   "ko": "제주 투어·입장권",
+   "link": "https://www.klook.com/en-CA/destination/c20544-jeju/1-things-to-do/"
+  }
  ]
 }
