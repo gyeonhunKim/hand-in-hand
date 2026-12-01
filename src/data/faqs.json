@@ -500,5 +500,57 @@
     "a": "Korea uses 220V and round two-pin type C/F plugs, like most of Europe, so small appliances usually work without an adapter. Always check the label."
    }
   ]
+ },
+ "christmas-in-seoul-2026": {
+  "summary": "Christmas 2026 in Seoul: the Seoul Winter Festa (reported 11 December 2026 to 31 January 2027), the Gwanghwamun Christmas Market (reported 11 December to 10 January), free lanterns on Cheonggyecheon, Myeongdong's department-store light shows and the Lotte Christmas market in Jamsil. Christmas is a couples' holiday in Korea; 25 December is a public holiday but most shops are open.",
+  "faq": [
+   {
+    "q": "Is Christmas a holiday in Korea?",
+    "a": "Yes, 25 December is a public holiday, but most shops, cafés and restaurants stay open. It's mainly celebrated as a couples' holiday."
+   },
+   {
+    "q": "When is the Gwanghwamun Christmas Market 2026?",
+    "a": "It was reported to run from 11 December 2026 to 10 January 2027 in the evenings; check the official Seoul Winter Festa site."
+   }
+  ]
+ },
+ "new-years-eve-in-seoul": {
+  "summary": "On New Year's Eve in Seoul, the Bosingak bell in Jongno is struck 33 times at midnight before huge crowds; in past years subways and buses ran until about 2 a.m. Koreans watch the first sunrise on 1 January at Achasan, Namsan, Jeongdongjin, Haeundae or Seongsan Ilchulbong, and eat tteokguk.",
+  "faq": [
+   {
+    "q": "What happens at Bosingak on New Year's Eve?",
+    "a": "The bronze bell at Bosingak pavilion is struck 33 times at midnight in a public ceremony with performances; tens of thousands attend."
+   },
+   {
+    "q": "Does the Seoul subway run late on New Year's Eve?",
+    "a": "In past years Seoul extended subway and bus service to around 2 a.m. on New Year's Eve; check the city's announcement each year."
+   }
+  ]
+ },
+ "vegetarian-vegan-korea-guide": {
+  "summary": "Being vegetarian or vegan in Korea takes care: anchovy broth, fish sauce in kimchi and meat in side dishes are common. Safer choices include bibimbap without meat and egg, temple food, made-to-order kimbap and tofu dishes; HappyCow helps find vegan places, mostly in Itaewon, Hongdae and Seongsu. Show phrases like 고기 빼 주세요 (no meat, please).",
+  "faq": [
+   {
+    "q": "Is it hard to be vegan in Korea?",
+    "a": "It can be, because fish sauce and anchovy broth are used widely, but temple food, vegan restaurants in Seoul and clear Korean phrases make it manageable."
+   },
+   {
+    "q": "Is kimchi vegan?",
+    "a": "Usually not: most kimchi contains fish sauce or salted shrimp. Look for vegan or temple-style kimchi."
+   }
+  ]
+ },
+ "how-to-book-ktx-foreigner": {
+  "summary": "Foreigners can book KTX tickets on Korail's English website or the Korail Talk app with a passport name and an overseas card, or through Klook and Trip.com. A KORAIL PASS pays off only for three or more long trips. Busan trains leave from Seoul Station, many southwest trains from Yongsan, and SRT trains from Suseo.",
+  "faq": [
+   {
+    "q": "Can foreigners book KTX online?",
+    "a": "Yes, on Korail's English site or app with your passport name and an overseas credit card, or through booking sites like Klook and Trip.com."
+   },
+   {
+    "q": "Is the KORAIL PASS worth it?",
+    "a": "Only if you take three or more long train trips; for a single Seoul–Busan return, regular tickets are usually cheaper."
+   }
+  ]
  }
 }

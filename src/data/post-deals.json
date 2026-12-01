@@ -644,5 +644,55 @@
    "ko": "제주 투어·입장권",
    "link": "https://www.klook.com/en-CA/destination/c20544-jeju/1-things-to-do/"
   }
+ ],
+ "christmas-in-seoul-2026": [
+  {
+   "icon": "🏨",
+   "en": "Compare Seoul hotels for Christmas",
+   "ko": "크리스마스 서울 숙소 비교",
+   "link": "https://www.agoda.com/city/seoul-kr.html"
+  },
+  {
+   "icon": "🎫",
+   "en": "Discover Seoul Pass (Lotte World, N Tower & more)",
+   "ko": "디스커버 서울 패스 (롯데월드·N서울타워 등)",
+   "link": "https://www.klook.com/en-US/activity/3819-discover-seoul-pass-seoul/"
+  }
+ ],
+ "new-years-eve-in-seoul": [
+  {
+   "icon": "🚄",
+   "en": "KTX & Korail tickets / KORAIL PASS",
+   "ko": "KTX·코레일 승차권 / 코레일 패스",
+   "link": "https://www.klook.com/korea-rail/"
+  },
+  {
+   "icon": "🏔️",
+   "en": "Gangwon (Gangneung, Sokcho) tours",
+   "ko": "강원도(강릉·속초) 투어",
+   "link": "https://www.klook.com/en-US/destination/c156-gangwon-do/"
+  }
+ ],
+ "vegetarian-vegan-korea-guide": [
+  {
+   "icon": "🥬",
+   "en": "Temple food & cooking classes in Seoul",
+   "ko": "서울 사찰음식·쿠킹 클래스",
+   "link": "https://www.klook.com/en-US/destination/c13-seoul/1001-tours/"
+  }
+ ],
+ "how-to-book-ktx-foreigner": [
+  {
+   "icon": "🚄",
+   "en": "KTX & Korail tickets / KORAIL PASS",
+   "ko": "KTX·코레일 승차권 / 코레일 패스",
+   "link": "https://www.klook.com/korea-rail/"
+  },
+  {
+   "icon": "🚆",
+   "en": "AREX airport train ticket (Incheon ↔ Seoul Station)",
+   "ko": "공항철도(AREX) 직통열차 티켓",
+   "link": "https://www.klook.com/activity/1163-airport-to-seoul-city-center-arex-train-incheon/"
+  }
  ]
 }
