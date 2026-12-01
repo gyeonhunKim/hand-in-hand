@@ -15,7 +15,7 @@ export const AUTHOR = 'KChingu';   // shown as the author: the site name, no per
 export const CONTACT_EMAIL = 'gyeonghun657@gmail.com';
 // Google AdSense publisher ID (public). Ads load only in the production build.
 // Donation page (e.g. https://ko-fi.com/yourname). Empty = the support box stays hidden.
-export const SUPPORT_URL = '';
+export const SUPPORT_URL = 'https://ko-fi.com/kchingu';
 // Pinterest site verification code (the content of the p:domain_verify meta tag). Empty = no tag.
 export const PINTEREST_VERIFY = '';
 // Bing Webmaster Tools verification (content of the msvalidate.01 meta tag). Empty = no tag.
