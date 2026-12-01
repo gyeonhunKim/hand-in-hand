@@ -9,3 +9,4 @@ __pycache__/
 *.zip
 public/covers/
 public/downloads/
+public/social/

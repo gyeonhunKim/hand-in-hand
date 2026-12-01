@@ -1,0 +1,33 @@
+name: Social posts
+
+# Posts the day's KChingu article to Telegram and Bluesky.
+# Each channel runs only when its secrets are set:
+#   Telegram: TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID (e.g. @kchingu)
+#   Bluesky:  BLUESKY_HANDLE (e.g. kchingu.bsky.social), BLUESKY_APP_PASSWORD
+on:
+  schedule:
+    - cron: '23 11 * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Only print what would be posted'
+        type: boolean
+        default: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Telegram
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python3 tools/post_telegram.py ${{ github.event.inputs.dry_run == 'true' && '--dry-run' || '' }}
+      - name: Bluesky
+        if: always()
+        env:
+          BLUESKY_HANDLE: ${{ secrets.BLUESKY_HANDLE }}
+          BLUESKY_APP_PASSWORD: ${{ secrets.BLUESKY_APP_PASSWORD }}
+        run: python3 tools/post_bluesky.py ${{ github.event.inputs.dry_run == 'true' && '--dry-run' || '' }}

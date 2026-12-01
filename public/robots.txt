@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /social/
+Disallow: /correct/result/
+
+Sitemap: https://kchingu.net/sitemap-index.xml
