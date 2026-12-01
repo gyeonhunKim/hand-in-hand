@@ -21,7 +21,7 @@ After military service and a long break, all seven members returned with their 5
 
 On Billboard's year-end charts, BTS topped **Top Artists – Duo/Group** for a record third time, and ARIRANG led the year-end **Top Album Sales** chart.
 
-<div class="yt" data-id="AHuh2VGYfdo" data-artist="BTS" data-song="SWIM" data-hue="210"></div>
+<a class="yt" href="https://www.youtube.com/results?search_query=BTS+%28%EB%B0%A9%ED%83%84%EC%86%8C%EB%85%84%EB%8B%A8%29+%27SWIM%27+Official+MV+HYBE+LABELS" data-artist="BTS" data-song="SWIM" data-hue="210"></a>
 
 ## 2. Stray Kids: the album kings
 Stray Kids became the **first K-pop act to top Billboard's year-end Top Album Sales Artists chart**, with two albums in the year's top sellers.

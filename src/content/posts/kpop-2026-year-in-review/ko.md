@@ -21,7 +21,7 @@ sources:
 
 빌보드 연말 차트에서 BTS는 **톱 아티스트 듀오/그룹** 부문 1위를 역대 세 번째로 차지했고, ARIRANG은 연말 **톱 앨범 세일즈** 1위였어요.
 
-<div class="yt" data-id="AHuh2VGYfdo" data-artist="BTS" data-song="SWIM" data-hue="210"></div>
+<a class="yt" href="https://www.youtube.com/results?search_query=BTS+%28%EB%B0%A9%ED%83%84%EC%86%8C%EB%85%84%EB%8B%A8%29+%27SWIM%27+Official+MV+HYBE+LABELS" data-artist="BTS" data-song="SWIM" data-hue="210"></a>
 
 ## 2. 스트레이 키즈: 앨범 왕
 스트레이 키즈는 **K-pop 최초로 빌보드 연말 톱 앨범 세일즈 아티스트 차트 1위**에 올랐어요. 올해 가장 많이 팔린 앨범에 두 장이 들어갔어요.
