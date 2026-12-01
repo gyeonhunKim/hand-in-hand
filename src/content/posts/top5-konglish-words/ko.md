@@ -6,18 +6,29 @@ series: top5
 sticker: flag
 pubDate: 2027-01-10T05:00:00Z
 ---
-외국인 친구들이 "그거 영어 아니야?" 하는 콩글리시. 😄
 
-1. **핸드폰**: 영어로는 cell phone / mobile phone.
-2. **아이쇼핑**: window shopping. 외국인들이 오히려 더 좋다고 해요.
-3. **셀카**: selfie.
-4. **노트북**: laptop. 공책은 notebook.
-5. **원룸**: studio apartment.
+한국 사람들은 영어를 많이 쓰지만, 그중 일부는 한국에서 만들어졌어요. 이걸 **콩글리시**라고 해요. 😄
 
-보너스: **파이팅, 서비스, SNS**.
+## <span class="num">1</span> 핸드폰: 휴대전화
+"Hand phone". **휴대폰**이라고도 해요. 한국에서 "cell phone"이라고 하면 알아듣긴 하지만 아무도 안 써요.
+
+## <span class="num">2</span> 아이쇼핑: 윈도 쇼핑
+"Eye shopping", 눈으로만 하는 쇼핑. 솔직히 영어보다 낫죠.
+
+## <span class="num">3</span> 셀카: 셀피
+"Self camera"에서 왔어요. **셀카 찍자!**
+
+## <span class="num">4</span> 노트북: 랩톱
+한국에서 "notebook"은 노트북 컴퓨터예요. 종이 노트는 **공책**이에요.
+
+## <span class="num">5</span> 원룸: 스튜디오 아파트
+"One room". 혼자 사는 한국 청년들이 보통 처음 사는 집이에요.
+
+## 보너스
+**파이팅**(힘내!), **서비스**(식당에서 공짜로 주는 것), **SNS**(소셜 미디어).
 
 <div class="kcorner">
 
-외국인 친구에게 **"서비스예요!"**의 기쁨을 알려 주세요.
+**서비스예요!** = 이건 공짜예요! 한국 식당에서 가장 행복한 말이에요.
 
 </div>
