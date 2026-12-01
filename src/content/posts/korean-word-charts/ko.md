@@ -6,27 +6,105 @@ sticker: hanguk
 pubDate: 2026-11-30T23:30:00Z
 ---
 
-외국인 친구가 한국어를 배운다면 이 이미지를 그대로 보내 주세요. **한국인이 직접 만들고 확인한** 단어표예요. 💖
+외국인 친구가 한국어를 배운다면 이 이미지를 그대로 보내 주세요. **한국인이 직접 만들고 확인한** 단어표 다섯 장이에요. 휴대폰에 저장하거나, 인쇄하거나, 스터디 그룹에 공유하세요. 💖
 
-## Korean Feelings
+> 자유롭게 공유하세요. 이미지의 KChingu 로고는 지워지지 않게 해 주세요.
 
-![Korean Feelings](/infographics/korean-feelings.png)
+## 감정 표현 (Korean Feelings)
 
-## K-Drama Reactions
+*오늘 기분이 어때요?*
 
-![K-Drama Reactions](/infographics/kdrama-reactions.png)
+![Korean Feelings: Korean word chart by KChingu](/infographics/korean-feelings.png)
 
-## Survival Korean
+| 한국어 | 발음 | 뜻 |
+|---|---|---|
+| 기뻐요 | gippeoyo | 기쁨 |
+| 슬퍼요 | seulpeoyo | 슬픔 |
+| 화나요 | hwanayo | 화남 |
+| 피곤해요 | pigonhaeyo | 피곤함 |
+| 배고파요 | baegopayo | 배고픔 |
+| 졸려요 | jollyeoyo | 졸림 |
+| 설레요 | seolleyo | 설렘 |
+| 놀랐어요 | nollasseoyo | 놀람 |
+| 심심해요 | simsimhaeyo | 심심함 |
 
-![Survival Korean](/infographics/survival-korean.png)
+## K-드라마 리액션 (K-Drama Reactions)
 
-## Korean Food Words
+*매회 나오는 말*
 
-![Korean Food Words](/infographics/korean-food.png)
+![K-Drama Reactions: Korean word chart by KChingu](/infographics/kdrama-reactions.png)
 
-## K-pop Fan Words
+| 한국어 | 발음 | 뜻 |
+|---|---|---|
+| 헐 | heol | 헐, 말도 안 돼 |
+| 대박 | daebak | 대단해! |
+| 아이고 | aigo | 아이고 |
+| 진짜? | jinjja? | 정말? |
+| 어떡해 | eotteokae | 큰일 났다, 어쩌지?! |
+| 미쳤다 | michyeotda | 미쳤다! (좋든 나쁘든) |
+| 짜증나 | jjajeungna | 짜증 나 |
+| 괜찮아 | gwaenchana | 괜찮아 |
+| 잠깐만 | jamkkanman | 잠깐만! |
 
-![K-pop Fan Words](/infographics/kpop-fan-words.png)
+## 여행 생존 한국어 (Survival Korean)
+
+*첫 한국 여행을 위한 9문장*
+
+![Survival Korean: Korean word chart by KChingu](/infographics/survival-korean.png)
+
+| 한국어 | 발음 | 뜻 |
+|---|---|---|
+| 안녕하세요 | annyeonghaseyo | 안녕하세요 |
+| 감사합니다 | gamsahamnida | 감사합니다 |
+| 죄송합니다 | joesonghamnida | 죄송합니다 |
+| 네 / 아니요 | ne / aniyo | 네 / 아니요 |
+| 얼마예요? | eolmayeyo? | 얼마예요? |
+| 이거 주세요 | igeo juseyo | 이거 주세요 |
+| 맛있어요 | masisseoyo | 맛있어요 |
+| 화장실 어디예요? | hwajangsil eodiyeyo? | 화장실이 어디예요? |
+| 사랑해요 | saranghaeyo | 사랑해요 |
+
+## 음식 단어 (Korean Food Words)
+
+*한국에서 주문하기*
+
+![Korean Food Words: Korean word chart by KChingu](/infographics/korean-food.png)
+
+| 한국어 | 발음 | 뜻 |
+|---|---|---|
+| 김치 | gimchi | 김치 |
+| 비빔밥 | bibimbap | 비빔밥 |
+| 떡볶이 | tteokbokki | 매운 떡볶이 |
+| 라면 | ramyeon | 라면 |
+| 치킨 | chikin | 치킨 |
+| 삼겹살 | samgyeopsal | 구운 삼겹살 |
+| 김밥 | gimbap | 김밥 |
+| 불고기 | bulgogi | 양념 소고기 |
+| 호떡 | hotteok | 달콤한 호떡 |
+
+## K-pop 팬 용어 (K-pop Fan Words)
+
+*한국 팬처럼 말하기*
+
+![K-pop Fan Words: Korean word chart by KChingu](/infographics/kpop-fan-words.png)
+
+| 한국어 | 발음 | 뜻 |
+|---|---|---|
+| 최애 | choeae | 가장 좋아하는 멤버 |
+| 입덕 | ipdeok | 팬이 되는 것 |
+| 덕질 | deokjil | 팬 활동 |
+| 직캠 | jikkaem | 개인 직캠 |
+| 떼창 | ttechang | 관객 합창 |
+| 응원봉 | eungwonbong | 응원봉 |
+| 포카 | poka | 포토카드 |
+| 컴백 | keombaek | 컴백 (신곡 발표) |
+| 막내 | mangnae | 막내 멤버 |
+
+<div class="kcorner">
+
+하루에 한 장씩 연습하고, **[매일 한국어 퀴즈](/ko/quiz/)**로 실력을 확인해 보세요 🔥
+
+</div>
 
 ## 🌍 7개 언어 단어표 전체
 
