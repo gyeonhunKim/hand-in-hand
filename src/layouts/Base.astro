@@ -198,6 +198,10 @@ const nav = [
   .stars { color: var(--gold); letter-spacing:2px; }
   select, input[type=search] { background:#fff; color:var(--text); border:1.5px solid var(--line); border-radius:14px; padding:11px 14px; font:inherit; }
   select:focus, input:focus { outline: 3px solid var(--accent-soft); border-color: var(--accent); }
+  /* "A Korean's pick" box for travel posts: <div class="localtip">…</div> */
+  .localtip { background: #fff; border:1px solid var(--line); border-left:4px solid var(--accent); border-radius: var(--radius); padding: 6px 18px 10px; margin: 24px 0; }
+  .localtip::before { content: "🇰🇷 A Korean's pick"; display:block; font-weight:800; color: var(--accent); font-size:.85rem; margin-top:10px; }
+  [lang="ko"] .localtip::before { content: "🇰🇷 한국인 추천"; }
   /* Korean corner box usable inside any markdown post: <div class="kcorner">…</div> */
   .kcorner { background: #fff; border:1px solid var(--line); border-left:4px solid var(--lilac); border-radius: var(--radius); padding: 6px 18px 10px; margin: 24px 0; }
   .kcorner::before { content: "📚 Korean corner · 한국어 한 스푼"; display:block; font-weight:800; color: var(--lilac); font-size:.85rem; margin-top:10px; }

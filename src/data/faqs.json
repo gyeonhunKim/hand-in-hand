@@ -1,38 +1,247 @@
 {
- "korea-trip-planning-guide": {"summary": "For a first trip to Korea: go in April or October, plan 5 days for Seoul or 7–10 days for Seoul + Busan, check K-ETA/visa rules for your passport, buy an eSIM, use Naver Map or KakaoMap (not Google Maps), get a T-money card for transport, and don't tip.", "faq": [
-   {"q": "When is the best time to visit Korea for the first time?", "a": "April (cherry blossoms) and mid-October to early November (autumn leaves) have the best weather. Avoid the Seollal and Chuseok holidays, when trains sell out."},
-   {"q": "How many days do I need in Korea?", "a": "About 5 days for Seoul with one day trip, 7–10 days for Seoul and Busan, and 12–14 days if you add Jeju or Gyeongju."},
-   {"q": "Does Google Maps work in Korea?", "a": "Only partly: it shows places but not full walking or driving directions. Use Naver Map or KakaoMap instead."},
-   {"q": "Do you tip in Korea?", "a": "No. Tipping is not expected in restaurants, taxis or hotels."},
-   {"q": "Do I need a plug adapter in Korea?", "a": "Korea uses 220V and round two-pin plugs (type C/F), the same as most of Europe, so Europeans don't need an adapter."}]},
- "korea-travel-budget": {"summary": "Korea costs roughly ₩80,000–100,000 per person per day for backpackers, ₩180,000–250,000 for mid-range travellers and ₩350,000+ for comfortable travel (2026, without flights). Public transport (about ₩1,500 per ride) and everyday food are cheap; Seoul hotels are the main cost.", "faq": [
-   {"q": "Is Korea expensive to visit?", "a": "Less than many people expect. Public transport and everyday food are cheap; hotels in Seoul are the biggest cost. A mid-range trip costs about ₩180,000–250,000 per person per day."},
-   {"q": "How much is a meal in Korea?", "a": "A casual meal such as a stew, noodles or bibimbap costs about ₩9,000–15,000. Korean BBQ is about ₩20,000–35,000 per person."},
-   {"q": "How much is the KTX from Seoul to Busan?", "a": "About ₩60,000 for a standard seat, and the trip takes about 2.5 hours."}]},
- "korea-7-day-itinerary": {"summary": "A good first week in Korea: 3 days in Seoul, 1 night in Gyeongju (KTX about 2 hours) and 2 days in Busan, flying into Incheon and out of Gimhae (Busan) so you never backtrack.", "faq": [
-   {"q": "What is a good 7-day itinerary for Korea?", "a": "Seoul for 3 days, then KTX to Gyeongju for a night, then Busan for 2 days. Fly into Incheon and out of Busan's Gimhae airport."},
-   {"q": "Is it worth going to Gyeongju?", "a": "Yes: it was the capital of the Silla kingdom for almost 1,000 years, with Bulguksa temple, royal tombs and Wolji Pond, which is beautiful at night."}]},
- "best-time-to-visit-korea": {"summary": "The best time to visit Korea is April (cherry blossoms) or mid-October to early November (autumn leaves). Summer is hot and rainy (monsoon in late June–July); winter is cold and dry but cheaper.", "faq": [
-   {"q": "When do cherry blossoms bloom in Korea?", "a": "Usually from late March to early April, depending on the region and the year."},
-   {"q": "When is the rainy season in Korea?", "a": "The monsoon (jangma) usually runs from late June to July."},
-   {"q": "When are the autumn leaves in Korea?", "a": "Usually from late October to mid-November."}]},
- "korea-travel-apps": {"summary": "Download Naver Map or KakaoMap for directions (Google Maps is limited in Korea), Papago for translation, Kakao T for taxis, Korail Talk for KTX trains and KakaoTalk for messaging.", "faq": [
-   {"q": "What is the best map app for Korea?", "a": "Naver Map or KakaoMap. Both give full public-transport and walking directions; Naver Map has an English mode."},
-   {"q": "Which translation app works best for Korean?", "a": "Papago, made by Naver, is popular for Korean. Its camera mode is useful for menus."}]},
- "getting-around-korea": {"summary": "From Incheon Airport take the AREX train (express about 45 minutes) or an airport bus to Seoul. Use a T-money card for subway and buses (tap in and out), KTX trains between cities (Seoul–Busan about 2.5 hours) and taxis, which are cheap by European standards.", "faq": [
-   {"q": "How do I get from Incheon Airport to Seoul?", "a": "Take the AREX airport railway (the express goes to Seoul Station in about 45 minutes), an airport limousine bus, or a taxi."},
-   {"q": "What is a T-money card?", "a": "A rechargeable transport card sold at convenience stores. Tap it when you get on and off subways and buses; it also works in many taxis and shops."}]},
- "what-to-buy-in-korea": {"summary": "The best things to buy in Korea are K-beauty (sunscreen, sheet masks, lip tints) from Olive Young, snacks like Honey Butter Chip and seasoned seaweed from supermarkets, character socks and stationery, Daiso finds (₩1,000–5,000) and traditional gifts like red ginseng. Show your passport for an instant tax refund.", "faq": [
-   {"q": "What should I buy in Korea?", "a": "K-beauty products (sunscreen, sheet masks, lip tints), Korean snacks, character socks and stationery, Daiso items, K-pop merch and traditional gifts such as red ginseng."},
-   {"q": "Can I get a tax refund in Korea?", "a": "Yes. Many shops give an instant tax refund when you show your passport at the till; keep your receipts."}]},
- "olive-young-must-buys": {"summary": "At Olive Young, Korea's biggest beauty chain, tourists usually buy sunscreen, hydrating toners and toner pads, cica or hyaluronic serums, lip tints, cushion foundation and sheet-mask multipacks. Look for 1+1 and 2+1 deals and ask for samples.", "faq": [
-   {"q": "What is Olive Young?", "a": "Korea's biggest health and beauty store chain, with shops on almost every busy street in Seoul and other cities."},
-   {"q": "What should I buy at Olive Young?", "a": "Sunscreen, toners or toner pads, serums (cica, hyaluronic acid), lip tints, cushion foundation and sheet masks. Check the 1+1 and 2+1 deals."}]},
- "learn-hangul-30-minutes": {"summary": "Hangul, the Korean alphabet, has 14 basic consonants and 10 basic vowels that combine into syllable blocks (ㅎ + ㅏ + ㄴ = 한). Most people can learn to read it in a few hours.", "faq": [
-   {"q": "How long does it take to learn Hangul?", "a": "Most people can learn to read Hangul in a few hours to a few days, because it has only 24 basic letters that combine into syllable blocks."},
-   {"q": "How many letters does the Korean alphabet have?", "a": "14 basic consonants and 10 basic vowels, plus double consonants and combined vowels."}]},
- "free-printable-hangul-chart": {"summary": "A free one-page A4 Hangul chart (PDF/PNG) with all 14 consonants, 5 double consonants, 10 vowels and 11 combined vowels with pronunciation, made by a Korean.", "faq": [
-   {"q": "Where can I download a free Hangul chart?", "a": "KChingu offers a free printable A4 Hangul chart with pronunciation as PDF and PNG at kchingu.net/free/."}]},
- "daiso-korea-best-items": {"summary": "Daiso Korea sells almost everything for ₩1,000–5,000. Popular buys: travel bottles and compression bags, budget skincare and makeup brushes, Korean chopsticks and side-dish bowls, photocard holders, stationery and character goods.", "faq": [
-   {"q": "How much do things cost at Daiso in Korea?", "a": "Almost everything costs ₩1,000, ₩2,000, ₩3,000 or ₩5,000."}]}
+ "korea-trip-planning-guide": {
+  "summary": "For a first trip to Korea: go in April or October, plan 5 days for Seoul or 7–10 days for Seoul + Busan, check K-ETA/visa rules for your passport, buy an eSIM, use Naver Map or KakaoMap (not Google Maps), get a T-money card for transport, and don't tip.",
+  "faq": [
+   {
+    "q": "When is the best time to visit Korea for the first time?",
+    "a": "April (cherry blossoms) and mid-October to early November (autumn leaves) have the best weather. Avoid the Seollal and Chuseok holidays, when trains sell out."
+   },
+   {
+    "q": "How many days do I need in Korea?",
+    "a": "About 5 days for Seoul with one day trip, 7–10 days for Seoul and Busan, and 12–14 days if you add Jeju or Gyeongju."
+   },
+   {
+    "q": "Does Google Maps work in Korea?",
+    "a": "Only partly: it shows places but not full walking or driving directions. Use Naver Map or KakaoMap instead."
+   },
+   {
+    "q": "Do you tip in Korea?",
+    "a": "No. Tipping is not expected in restaurants, taxis or hotels."
+   },
+   {
+    "q": "Do I need a plug adapter in Korea?",
+    "a": "Korea uses 220V and round two-pin plugs (type C/F), the same as most of Europe, so Europeans don't need an adapter."
+   }
+  ]
+ },
+ "korea-travel-budget": {
+  "summary": "Korea costs roughly ₩80,000–100,000 per person per day for backpackers, ₩180,000–250,000 for mid-range travellers and ₩350,000+ for comfortable travel (2026, without flights). Public transport (about ₩1,500 per ride) and everyday food are cheap; Seoul hotels are the main cost.",
+  "faq": [
+   {
+    "q": "Is Korea expensive to visit?",
+    "a": "Less than many people expect. Public transport and everyday food are cheap; hotels in Seoul are the biggest cost. A mid-range trip costs about ₩180,000–250,000 per person per day."
+   },
+   {
+    "q": "How much is a meal in Korea?",
+    "a": "A casual meal such as a stew, noodles or bibimbap costs about ₩9,000–15,000. Korean BBQ is about ₩20,000–35,000 per person."
+   },
+   {
+    "q": "How much is the KTX from Seoul to Busan?",
+    "a": "About ₩60,000 for a standard seat, and the trip takes about 2.5 hours."
+   }
+  ]
+ },
+ "korea-7-day-itinerary": {
+  "summary": "A good first week in Korea: 3 days in Seoul, 1 night in Gyeongju (KTX about 2 hours) and 2 days in Busan, flying into Incheon and out of Gimhae (Busan) so you never backtrack.",
+  "faq": [
+   {
+    "q": "What is a good 7-day itinerary for Korea?",
+    "a": "Seoul for 3 days, then KTX to Gyeongju for a night, then Busan for 2 days. Fly into Incheon and out of Busan's Gimhae airport."
+   },
+   {
+    "q": "Is it worth going to Gyeongju?",
+    "a": "Yes: it was the capital of the Silla kingdom for almost 1,000 years, with Bulguksa temple, royal tombs and Wolji Pond, which is beautiful at night."
+   }
+  ]
+ },
+ "best-time-to-visit-korea": {
+  "summary": "The best time to visit Korea is April (cherry blossoms) or mid-October to early November (autumn leaves). Summer is hot and rainy (monsoon in late June–July); winter is cold and dry but cheaper.",
+  "faq": [
+   {
+    "q": "When do cherry blossoms bloom in Korea?",
+    "a": "Usually from late March to early April, depending on the region and the year."
+   },
+   {
+    "q": "When is the rainy season in Korea?",
+    "a": "The monsoon (jangma) usually runs from late June to July."
+   },
+   {
+    "q": "When are the autumn leaves in Korea?",
+    "a": "Usually from late October to mid-November."
+   }
+  ]
+ },
+ "korea-travel-apps": {
+  "summary": "Download Naver Map or KakaoMap for directions (Google Maps is limited in Korea), Papago for translation, Kakao T for taxis, Korail Talk for KTX trains and KakaoTalk for messaging.",
+  "faq": [
+   {
+    "q": "What is the best map app for Korea?",
+    "a": "Naver Map or KakaoMap. Both give full public-transport and walking directions; Naver Map has an English mode."
+   },
+   {
+    "q": "Which translation app works best for Korean?",
+    "a": "Papago, made by Naver, is popular for Korean. Its camera mode is useful for menus."
+   }
+  ]
+ },
+ "getting-around-korea": {
+  "summary": "From Incheon Airport take the AREX train (express about 45 minutes) or an airport bus to Seoul. Use a T-money card for subway and buses (tap in and out), KTX trains between cities (Seoul–Busan about 2.5 hours) and taxis, which are cheap by European standards.",
+  "faq": [
+   {
+    "q": "How do I get from Incheon Airport to Seoul?",
+    "a": "Take the AREX airport railway (the express goes to Seoul Station in about 45 minutes), an airport limousine bus, or a taxi."
+   },
+   {
+    "q": "What is a T-money card?",
+    "a": "A rechargeable transport card sold at convenience stores. Tap it when you get on and off subways and buses; it also works in many taxis and shops."
+   }
+  ]
+ },
+ "what-to-buy-in-korea": {
+  "summary": "The best things to buy in Korea are K-beauty (sunscreen, sheet masks, lip tints) from Olive Young, snacks like Honey Butter Chip and seasoned seaweed from supermarkets, character socks and stationery, Daiso finds (₩1,000–5,000) and traditional gifts like red ginseng. Show your passport for an instant tax refund.",
+  "faq": [
+   {
+    "q": "What should I buy in Korea?",
+    "a": "K-beauty products (sunscreen, sheet masks, lip tints), Korean snacks, character socks and stationery, Daiso items, K-pop merch and traditional gifts such as red ginseng."
+   },
+   {
+    "q": "Can I get a tax refund in Korea?",
+    "a": "Yes. Many shops give an instant tax refund when you show your passport at the till; keep your receipts."
+   }
+  ]
+ },
+ "olive-young-must-buys": {
+  "summary": "At Olive Young, Korea's biggest beauty chain, tourists usually buy sunscreen, hydrating toners and toner pads, cica or hyaluronic serums, lip tints, cushion foundation and sheet-mask multipacks. Look for 1+1 and 2+1 deals and ask for samples.",
+  "faq": [
+   {
+    "q": "What is Olive Young?",
+    "a": "Korea's biggest health and beauty store chain, with shops on almost every busy street in Seoul and other cities."
+   },
+   {
+    "q": "What should I buy at Olive Young?",
+    "a": "Sunscreen, toners or toner pads, serums (cica, hyaluronic acid), lip tints, cushion foundation and sheet masks. Check the 1+1 and 2+1 deals."
+   }
+  ]
+ },
+ "learn-hangul-30-minutes": {
+  "summary": "Hangul, the Korean alphabet, has 14 basic consonants and 10 basic vowels that combine into syllable blocks (ㅎ + ㅏ + ㄴ = 한). Most people can learn to read it in a few hours.",
+  "faq": [
+   {
+    "q": "How long does it take to learn Hangul?",
+    "a": "Most people can learn to read Hangul in a few hours to a few days, because it has only 24 basic letters that combine into syllable blocks."
+   },
+   {
+    "q": "How many letters does the Korean alphabet have?",
+    "a": "14 basic consonants and 10 basic vowels, plus double consonants and combined vowels."
+   }
+  ]
+ },
+ "free-printable-hangul-chart": {
+  "summary": "A free one-page A4 Hangul chart (PDF/PNG) with all 14 consonants, 5 double consonants, 10 vowels and 11 combined vowels with pronunciation, made by a Korean.",
+  "faq": [
+   {
+    "q": "Where can I download a free Hangul chart?",
+    "a": "KChingu offers a free printable A4 Hangul chart with pronunciation as PDF and PNG at kchingu.net/free/."
+   }
+  ]
+ },
+ "daiso-korea-best-items": {
+  "summary": "Daiso Korea sells almost everything for ₩1,000–5,000. Popular buys: travel bottles and compression bags, budget skincare and makeup brushes, Korean chopsticks and side-dish bowls, photocard holders, stationery and character goods.",
+  "faq": [
+   {
+    "q": "How much do things cost at Daiso in Korea?",
+    "a": "Almost everything costs ₩1,000, ₩2,000, ₩3,000 or ₩5,000."
+   }
+  ]
+ },
+ "incheon-airport-to-seoul": {
+  "summary": "From Incheon Airport to Seoul, take the AREX Express (about 45–50 minutes to Seoul Station, around ₩11,000), the cheaper AREX All-stop (about 60 minutes, stops at Hongdae), an airport limousine bus to many hotels (about ₩17,000–18,000), or a taxi (₩60,000–100,000+).",
+  "faq": [
+   {
+    "q": "What is the fastest way from Incheon Airport to Seoul?",
+    "a": "The AREX Express train goes non-stop to Seoul Station in about 45–50 minutes with a reserved seat."
+   },
+   {
+    "q": "What is the cheapest way from Incheon Airport to Seoul?",
+    "a": "The AREX All-stop train, paid with a T-money card, costs around ₩4,000–5,000 to Seoul Station and stops at Hongik University (Hongdae)."
+   },
+   {
+    "q": "Is the airport bus or the train better?",
+    "a": "With big luggage and a hotel in Myeongdong, Jongno or Gangnam, the limousine bus is easiest. For Hongdae or light luggage, the AREX train is cheaper and avoids traffic."
+   }
+  ]
+ },
+ "where-to-stay-in-seoul": {
+  "summary": "For a first trip to Seoul, stay in Myeongdong or Jongno/Insadong (central, near palaces, airport buses). Hongdae suits young and budget travellers, Gangnam suits modern-city and K-pop agency plans, Seongsu is the trendy café area, and Dongdaemun offers value and night shopping.",
+  "faq": [
+   {
+    "q": "What is the best area to stay in Seoul for first-timers?",
+    "a": "Myeongdong or Jongno/Insadong: both are central, close to the palaces and shopping, and served by airport limousine buses."
+   },
+   {
+    "q": "Is Hongdae or Gangnam better to stay in?",
+    "a": "Hongdae is lively, cheaper and on the airport train line; Gangnam is modern and polished but about 30–40 minutes from the palaces."
+   }
+  ]
+ },
+ "korea-winter-travel-guide": {
+  "summary": "Korean winters (December–February) are cold, dry and sunny: Seoul nights are often −5 to −10°C. Pack a long padded coat, layers and hand warmers. Highlights include ski resorts in Gangwon, ice-fishing festivals in January, Christmas lights in Seoul, tangerine picking in Jeju and hot street snacks.",
+  "faq": [
+   {
+    "q": "How cold is Seoul in winter?",
+    "a": "Days are often around 0°C and nights −5 to −10°C; a few cold waves each winter go below −15°C. January is the coldest month."
+   },
+   {
+    "q": "Is winter a good time to visit Korea?",
+    "a": "Yes, if you dress warmly: there are fewer tourists, cheaper hotels, ski resorts, winter festivals and clear blue skies."
+   }
+  ]
+ },
+ "seoul-palaces-guide": {
+  "summary": "Seoul has five Joseon palaces. Start with Gyeongbokgung (closed Tuesdays; guard ceremony at Gwanghwamun usually 10:00 and 14:00), add Changdeokgung and its Secret Garden tour (closed Mondays). Wearing hanbok has given free entry, and an integrated ticket covers several palaces.",
+  "faq": [
+   {
+    "q": "Which palace should I visit in Seoul?",
+    "a": "Gyeongbokgung if you only have time for one; add Changdeokgung with the Secret Garden guided tour if you can do two."
+   },
+   {
+    "q": "Is palace entry free with hanbok?",
+    "a": "Yes, visitors wearing hanbok have been given free entry to Seoul's palaces. Check the current rules before you go."
+   },
+   {
+    "q": "When is the changing of the guard at Gyeongbokgung?",
+    "a": "Usually at 10:00 and 14:00 at Gwanghwamun gate, except on Tuesdays."
+   }
+  ]
+ },
+ "money-in-korea-cards-cash": {
+  "summary": "Cards (Visa, Mastercard) work almost everywhere in Korea, but keep ₩50,000–100,000 in cash for street food, markets and T-money top-ups. Exchange in Myeongdong, use Global ATMs, consider a WOWPASS prepaid card, don't tip, and show your passport for instant tax refunds.",
+  "faq": [
+   {
+    "q": "Do I need cash in Korea?",
+    "a": "A little. Cards work almost everywhere, but street food stalls, markets and T-money top-ups often need cash."
+   },
+   {
+    "q": "Where is the best place to exchange money in Seoul?",
+    "a": "Private exchange shops in Myeongdong usually offer good rates, often better than the airport."
+   },
+   {
+    "q": "What is WOWPASS?",
+    "a": "A prepaid card for visitors that you top up with foreign cash at WOWPASS machines; it works as a debit card in shops and as a T-money transport card."
+   }
+  ]
+ },
+ "seoul-day-trips": {
+  "summary": "The best day trips from Seoul are Suwon Hwaseong Fortress (about 1 hour), Nami Island and Gapyeong, the DMZ (guided tour only), Incheon's Chinatown and Songdo, Jeonju Hanok Village and Gangneung (both by KTX), and Everland theme park.",
+  "faq": [
+   {
+    "q": "What is the best day trip from Seoul?",
+    "a": "Suwon Hwaseong Fortress: a UNESCO World Heritage fortress about an hour away by subway or train, with a famous fried chicken street."
+   },
+   {
+    "q": "Can you visit the DMZ on your own?",
+    "a": "No. You need to join a guided tour and bring your passport."
+   }
+  ]
+ }
 }
