@@ -58,23 +58,23 @@ for (const r of await getTitles(lang)) index[href(lang, `title/${r.id.split('/')
       <h1>{t.heroTitle}</h1>
       <p class="lead">{t.tagline}</p>
       <div class="cta">
-        {pillars.map((p, i) => <a class:list={['btn', { ghost: i > 0 }]} href={href(lang, p.to)}>{t.topics[p.key]}</a>)}
-        <a class="btn ghost" href={href(lang, 'free/')}>🎁 {t.topics.free}</a>
+        <a class="btn" href={href(lang, 'topics/travel/')}>{t.topics.travel}</a>
+        <a class="btn ghost" href={href(lang, 'learn/')}>{t.topics.learn}</a>
+        <a class="btn ghost" href={href(lang, 'free/')}>{t.topics.free}</a>
       </div>
     </div>
     <aside class="me">
-      <p class="mehi">🇰🇷 {en ? 'Made by a Korean in Europe' : '유럽 사는 한국인이 만들어요'}</p>
+      <p class="mehi">{en ? 'Made by a Korean in Europe' : '유럽 사는 한국인이 만들어요'}</p>
       <ul>
-        <li>✅ {en ? 'Korean the way Koreans really speak' : '한국인이 실제로 쓰는 한국어'}</li>
-        <li>✅ {en ? 'Explained for people outside Korea' : '외국인 눈높이로 설명'}</li>
-        <li>✅ {en ? 'Free corrections of your Korean' : '무료 한국어 첨삭'}</li>
+        <li>{en ? 'Korean the way Koreans really speak' : '한국인이 실제로 쓰는 한국어'}</li>
+        <li>{en ? 'Explained for people outside Korea' : '외국인 눈높이로 설명'}</li>
+        <li>{en ? 'Free corrections of your Korean' : '무료 한국어 첨삭'}</li>
       </ul>
     </aside>
   </section>
 
   <div class="today">
     <span class="date">{today}</span>
-    <span>{en ? `${fresh} new today` : `오늘 새 글 ${fresh}개`}</span>
     <a href={href(lang, 'quiz/')}>{t.quiz.title} →</a>
     {hasNews && <a href={href(lang, 'news/')}>{t.topics.news} →</a>}
   </div>
@@ -187,7 +187,9 @@ for (const r of await getTitles(lang)) index[href(lang, `title/${r.id.split('/')
   .me { background:#fff; border:1px solid var(--line); border-radius: var(--radius); padding:20px 22px; font-size:.93rem; }
   .me p { margin: 0 0 10px; color: var(--muted); }
   .me .mehi { color: var(--text); font-weight:800; font-size:1.05rem; }
-  .me ul { list-style:none; padding:0; margin:0 0 12px; display:grid; gap:4px; }
+  .me ul { list-style:none; padding:0; margin:0; display:grid; gap:8px; }
+  .me li { padding-left: 22px; position:relative; }
+  .me li::before { content:''; position:absolute; left:2px; top:.55em; width:10px; height:10px; border-radius:3px; background: var(--accent); }
   .me a { font-weight:700; text-decoration:none; }
   .today { display:flex; flex-wrap:wrap; gap:6px 18px; align-items:center; padding:10px 14px; background:#fff; border:1px solid var(--line); border-radius:10px; font-size:.9rem; }
   .today .date { font-weight:800; }
@@ -197,9 +199,9 @@ for (const r of await getTitles(lang)) index[href(lang, `title/${r.id.split('/')
   .pillar img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; transition: transform .4s; }
   .pillar.learn img { object-position: top center; }
   .pillar:hover img { transform: scale(1.05); }
-  .shade { position:absolute; inset:0; background: linear-gradient(180deg, rgba(0,0,0,.05) 20%, rgba(10,8,14,.82) 100%); }
+  .shade { position:absolute; inset:0; background: linear-gradient(180deg, rgba(0,0,0,0) 35%, rgba(10,8,14,.75) 100%); }
   .ptext { position:absolute; left:16px; right:16px; bottom:14px; display:flex; flex-direction:column; gap:2px; }
-  .ptext small { font-weight:800; opacity:.8; letter-spacing:.05em; }
+  .ptext small { font-weight:800; opacity:.85; letter-spacing:.05em; font-size:1rem; }
   .ptext strong { font-size:1.35rem; font-weight:900; letter-spacing:-.02em; }
   .ptext span { font-size:.85rem; line-height:1.4; opacity:.9; }
   .learnrow { display:grid; grid-template-columns: 340px 1fr; gap:16px; align-items:start; }
@@ -214,5 +216,5 @@ for (const r of await getTitles(lang)) index[href(lang, `title/${r.id.split('/')
   .grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap:16px; }
   .grid.g2 { grid-template-columns: repeat(2, 1fr); }
   @media (max-width: 900px) { .pillars { grid-template-columns: repeat(2, 1fr); } .learnrow { grid-template-columns: 1fr; } }
-  @media (max-width: 760px) { .hero { grid-template-columns: 1fr; } .pillar { height:180px; } .grid.g2 { grid-template-columns: 1fr; } }
+  @media (max-width: 760px) { .me { display:none; } .btn { padding:9px 13px; font-size:.9rem; } .hero { grid-template-columns: 1fr; } .pillar { height:180px; } .grid.g2 { grid-template-columns: 1fr; } }
 </style>

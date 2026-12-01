@@ -36,6 +36,19 @@ def wrap(d, text, f, width):
     if cur: lines.append(cur)
     return lines
 
+HANGUL = re.compile('[\uAC00-\uD7A3]')
+def keywords(fm, lang, cat):
+    """1-2 Korean words that say what this post is about (from the English title, else the bold Korean in the text)."""
+    words = [w for w in re.findall(r'[\uAC00-\uD7A3]{2,}', fm['title'])] if lang == 'en' else []
+    if not words:
+        for b in re.findall(r'\*\*([^*\n]{1,14})\*\*', fm.get('_body', '')):
+            b = re.sub(r'[^\uAC00-\uD7A3 0-9]', '', b).strip()
+            if HANGUL.search(b) and len(b) <= 6 and b not in words and not any(b in w or w in b for w in words): words.append(b)
+            if len(words) == 2: break
+    if not words:
+        words = re.findall(r'[\uAC00-\uD7A3]{2,}', fm.get('_body', ''))[:1]
+    return ' · '.join(words[:2]) if words else {'dramas': '드라마', 'beauty': '뷰티', 'idols': '아이돌', 'music': '음악', 'learn': '한국어', 'travel': '여행', 'top5': 'TOP 5'}.get(cat, '한국')
+
 def cover(fm, lang, out, thumb=False):
     cat = 'top5' if fm.get('series') == 'top5' else fm.get('category', 'learn')
     lang = lang if lang in LABEL else 'en'  # extra languages use the English section labels
@@ -48,20 +61,20 @@ def cover(fm, lang, out, thumb=False):
             for dx in range(4): px[x + dx, y] = col
     d = ImageDraw.Draw(im)
     # big faint Korean characters from the title as texture on the right
+
+    if not thumb:
+        d.rectangle((70, 70, 76, 108), fill=(255, 92, 120))
+        d.text((92, 89), f"KCHINGU  ·  {LABEL[lang][cat]}", font=font(BOLD, 26), fill=(255, 255, 255), anchor='lm')
+    if thumb:  # card image: the post's own Korean keyword(s), clean and centred (the card shows the title text itself)
+        big = keywords(fm, lang, cat)
+        for size in (150, 130, 112, 96, 84, 72, 62):
+            f = font(BLACK, size)
+            if d.textlength(big, font=f) <= W - 200: break
+        d.text((W // 2, H // 2 + 10), big, font=f, fill=(255, 255, 255), anchor='mm')
+        d.text((W // 2, H // 2 + 10 + size // 2 + 50), LABEL['en'][cat], font=font(BOLD, 28), fill=(255, 190, 200), anchor='mm')
+        im.save(out, 'JPEG', quality=84, optimize=True); return
     ko = {'dramas': '드라마', 'beauty': '뷰티', 'idols': '아이돌', 'music': '음악', 'learn': '한국어', 'travel': '여행', 'top5': '5'}.get(cat, '한')
     d.text((W + 30, H // 2 - 20), ko, font=font(BLACK, 360), fill=tuple(min(255, v + 12) for v in c2), anchor='rm')
-    # header
-    d.rectangle((70, 70, 76, 108), fill=(255, 92, 120))
-    d.text((92, 89), f"KCHINGU  ·  {LABEL[lang][cat]}", font=font(BOLD, 26), fill=(255, 255, 255), anchor='lm')
-    if thumb:  # card image: the Korean words of the title, big (the card shows the title text itself)
-        kws = [w for w in re.findall(r'[\uAC00-\uD7A3]+', fm['title']) if len(w) > 1][:3] if lang == 'en' else []
-        big = ' · '.join(kws) if kws else {'dramas': 'K-드라마', 'beauty': 'K-뷰티', 'idols': '아이돌', 'music': '음악', 'learn': '한국어', 'travel': '한국 여행', 'top5': 'TOP 5'}.get(cat, '한국')
-        for size in (120, 104, 92, 80, 68, 58):
-            f = font(BLACK, size)
-            if d.textlength(big, font=f) <= W - 140: break
-        d.text((70, H - 120), big, font=f, fill=(255, 255, 255), anchor='ls')
-        d.text((70, H - 62), 'kchingu.net', font=font(SEMI, 24), fill=(255, 200, 210))
-        im.save(out, 'JPEG', quality=84, optimize=True); return
     # title
     title = EMOJI_RE.sub('', fm['title']).strip()
     for size in (74, 66, 58, 52, 46, 40):
@@ -87,7 +100,8 @@ def main():
         for name, thumb in ((f'{slug}-{lang}.jpg', False), (f'{slug}-{lang}-card.jpg', True)):
             out = outdir / name
             if out.exists() and out.stat().st_mtime > md.stat().st_mtime and '--force' not in sys.argv: continue
-            cover(front(md.read_text()), lang, out, thumb); n += 1
+            fm = front(md.read_text()); fm['_body'] = md.read_text().split('---', 2)[-1]
+            cover(fm, lang, out, thumb); n += 1
     print(f'covers: {n} made')
 
 if __name__ == '__main__':
