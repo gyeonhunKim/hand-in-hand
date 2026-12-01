@@ -7,6 +7,7 @@ import WordCard from './WordCard.astro';
 import SpeakScript from './SpeakScript.astro';
 import PostCard from './PostCard.astro';
 import Engagement from './Engagement.astro';
+import Support from './Support.astro';
 import { ui, href, AUTHOR, SITE_NAME, type Lang } from '../i18n/ui';
 import { postSlug, postHasTranslation, getPosts } from '../lib/posts';
 interface Props { lang: Lang; post: any }
@@ -60,6 +61,7 @@ const jsonLd = {
         <ul>{d.sources.map((s: any) => <li><a href={s.url} target="_blank" rel="noopener">{s.title}</a></li>)}</ul>
       </section>
     )}
+    <Support lang={lang} />
     <Engagement lang={lang} />
   </article>
 

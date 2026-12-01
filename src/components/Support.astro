@@ -1,0 +1,26 @@
+---
+import { SUPPORT_URL, type Lang } from '../i18n/ui';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = lang === 'en'
+  ? { title: 'Enjoying KChingu?', text: 'KChingu is made by one Korean in Europe, in my free time. If it helped you, you can buy me a coffee. Totally optional, and thank you! 💖', btn: '☕ Buy me a coffee' }
+  : { title: 'KChingu가 도움이 됐나요?', text: '유럽 사는 한국인 한 명이 퇴근 후에 만드는 사이트예요. 도움이 됐다면 커피 한 잔으로 응원해 주세요. 부담 없이, 고마워요! 💖', btn: '☕ 커피 한 잔 후원하기' };
+---
+{SUPPORT_URL && (
+  <aside class="support">
+    <img src={`${import.meta.env.BASE_URL}stickers/bubbletea.webp`} alt="" width="64" height="64" loading="lazy" />
+    <div>
+      <strong>{t.title}</strong>
+      <p>{t.text}</p>
+      <a class="btn" href={SUPPORT_URL} target="_blank" rel="noopener">{t.btn}</a>
+    </div>
+  </aside>
+)}
+<style>
+  .support { display:flex; gap:16px; align-items:center; margin:32px 0; padding:18px 20px; border-radius:var(--radius);
+    background:linear-gradient(135deg, #fff, var(--accent-soft)); border:2px solid var(--line); }
+  .support img { width:64px; height:auto; flex-shrink:0; }
+  .support p { margin:4px 0 10px; color:var(--muted); font-size:.95rem; }
+  .btn { display:inline-block; background:var(--accent); color:#fff; font-weight:800; padding:8px 18px; border-radius:999px; text-decoration:none; }
+  .btn:hover { filter:brightness(1.05); }
+</style>
