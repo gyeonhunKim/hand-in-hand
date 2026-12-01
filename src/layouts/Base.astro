@@ -84,7 +84,7 @@ const nav = [
     <div class="wrap bar">
       <a class="logo" href={href(lang)}><span class="k">K</span>chingu</a>
       <div class="right">
-        <span class="clock" id="clock" title={lang !== 'ko' ? 'Time in Seoul now' : '지금 서울 시간'} hidden><span class="cdot"></span>🇰🇷 <b data-seoul></b><span class="cme"> · {lang !== 'ko' ? 'you' : '내 시간'} <b data-me></b></span></span>
+        <span class="clock" id="clock" title={lang !== 'ko' ? 'Time in Seoul now' : '지금 서울 시간'} hidden><span class="cdot"></span>🇰🇷 <b data-seoul></b> <i class="cic" data-seoul-ic></i><span class="cme"> · {lang !== 'ko' ? 'you' : '내 시간'} <b data-me></b> <i class="cic" data-me-ic></i></span></span>
         <div class="search" id="search">
           <button type="button" class="sbtn" aria-label={lang !== 'ko' ? 'Search' : '검색'} aria-expanded="false">🔍</button>
           <div class="spanel" hidden>
@@ -143,8 +143,12 @@ const nav = [
       const box = document.getElementById('clock'); if (!box) return;
       const f = (tz) => new Intl.DateTimeFormat(ko ? 'ko-KR' : 'en-GB', { hour: '2-digit', minute: '2-digit', hour12: false, ...(tz ? { timeZone: tz } : {}) }).format(new Date());
       const diff = () => { const now = new Date(); const seoul = new Date(now.toLocaleString('en-US', { timeZone: 'Asia/Seoul' })); const me = new Date(now.toLocaleString('en-US')); return Math.round((seoul - me) / 36e5); };
+      const hr = (tz) => +new Intl.DateTimeFormat('en-GB', { hour: '2-digit', hour12: false, ...(tz ? { timeZone: tz } : {}) }).format(new Date()) % 24;
+      const icon = (h) => h < 5 ? '🌙' : h < 7 ? '🌅' : h < 11 ? '🌤️' : h < 16 ? '☀️' : h < 18 ? '⛅' : h < 20 ? '🌇' : h < 23 ? '🌆' : '🌃';
       const tick = () => {
         box.querySelector('[data-seoul]').textContent = f('Asia/Seoul');
+        box.querySelector('[data-seoul-ic]').textContent = icon(hr('Asia/Seoul'));
+        box.querySelector('[data-me-ic]').textContent = icon(hr());
         const meTz = Intl.DateTimeFormat().resolvedOptions().timeZone;
         const same = meTz === 'Asia/Seoul';
         box.querySelector('.cme').style.display = same ? 'none' : '';
@@ -234,6 +238,7 @@ const nav = [
   .yt:hover .yt-p { transform:scale(1.08); }
   .yt iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
   .clock { display:inline-flex; align-items:center; gap:4px; font-size:.82rem; color:var(--muted); background:#fff; border:1px solid var(--line); border-radius:999px; padding:5px 11px; white-space:nowrap; }
+  .clock .cic { font-style:normal; font-size:.95em; }
   .clock b { color:var(--text); font-variant-numeric: tabular-nums; }
   .cdot { width:7px; height:7px; border-radius:50%; background:#22c55e; margin-right:2px; animation: cpulse 2s infinite; }
   @keyframes cpulse { 50% { opacity:.3; } }
