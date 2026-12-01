@@ -3,7 +3,7 @@ title: "Seoul's 5 Palaces: Which to Visit, Free Hanbok Entry and Guard Ceremony 
 description: "Gyeongbokgung, Changdeokgung and its Secret Garden, Deoksugung, Changgyeonggung or Gyeonghuigung? A Korean explains which Seoul palace to pick, closing days, hanbok free entry and the best time to go."
 category: travel
 sticker: palace
-pubDate: 2026-12-03T07:00:00Z
+pubDate: 2026-12-01T13:10:00Z
 ---
 Seoul has **five royal palaces** from the **Joseon dynasty** (1392–1897), all within a few subway stops of each other. You don't need to see all five. Here's how to choose, and how to get the most out of a visit. 🏯
 

@@ -243,5 +243,66 @@
     "a": "No. You need to join a guided tour and bring your passport."
    }
   ]
+ },
+ "top5-cities-to-visit-in-korea": {
+  "summary": "The top 5 cities to visit in Korea are Seoul (4–5 days), Busan (2–3 days, 2.5 hours by KTX), Jeju island (3–4 days, 1-hour flight), Gyeongju (1–2 days, the old Silla capital) and Jeonju (hanok village and bibimbap). A good first week: Seoul, Gyeongju, then Busan.",
+  "faq": [
+   {
+    "q": "Which city should I visit in Korea besides Seoul?",
+    "a": "Busan: beaches, seafood and hillside villages, about 2.5 hours from Seoul by KTX."
+   },
+   {
+    "q": "Is Jeju worth visiting?",
+    "a": "Yes, if you have 10 days or more or love nature: volcanic peaks, beaches, hiking on Hallasan and tangerine farms, a 1-hour flight from Seoul."
+   }
+  ]
+ },
+ "top5-things-to-do-in-seoul": {
+  "summary": "The top things to do in Seoul: visit Gyeongbokgung palace in hanbok (free entry), have a Han River picnic with fried chicken and beer, eat at Gwangjang Market at night, explore Seongsu's cafés and pop-up stores, and watch the city lights from N Seoul Tower on Namsan.",
+  "faq": [
+   {
+    "q": "What should I not miss in Seoul?",
+    "a": "A palace visit in hanbok, a Han River picnic at sunset, Gwangjang Market's food stalls, the Seongsu neighbourhood and the night view from Namsan."
+   }
+  ]
+ },
+ "top5-things-to-do-in-busan": {
+  "summary": "The top things to do in Busan: the Haeundae coast and Blueline Park sky capsules, Gamcheon Culture Village, Haedong Yonggungsa temple by the sea, Jagalchi Fish Market and Gwangalli Beach with the lit-up Gwangan Bridge at night. Try dwaeji gukbap (pork soup).",
+  "faq": [
+   {
+    "q": "How many days do you need in Busan?",
+    "a": "Two to three days are enough for the main sights."
+   },
+   {
+    "q": "What food is Busan famous for?",
+    "a": "Dwaeji gukbap (pork and rice soup), milmyeon (cold noodles), fish cakes and ssiat hotteok."
+   }
+  ]
+ },
+ "top5-things-to-do-in-jeju": {
+  "summary": "The top things to do on Jeju: sunrise at Seongsan Ilchulbong, hiking Hallasan (summit routes need a reservation), a day on Udo island, walking part of the Jeju Olle trail and the west-coast beaches (Hyeopjae) and cafés (Aewol). Renting a car is easiest.",
+  "faq": [
+   {
+    "q": "Do I need a car in Jeju?",
+    "a": "It's the easiest way to get around. Buses exist but are slower; check whether you need an international driving permit."
+   },
+   {
+    "q": "Do I need to book Hallasan?",
+    "a": "The routes to the summit require an online reservation; shorter trails like Eorimok and Yeongsil do not."
+   }
+  ]
+ },
+ "top5-foods-to-eat-in-korea": {
+  "summary": "The top foods to eat in Korea: Korean BBQ (samgyeopsal, usually for 2+ people), chimaek (fried chicken and beer), tteokbokki and street food, a hot soup such as kimchi jjigae or gukbap (about ₩9,000–13,000) and bibimbap, best in a hot stone bowl or in Jeonju.",
+  "faq": [
+   {
+    "q": "What is the most popular food in Korea?",
+    "a": "Korean BBQ, fried chicken with beer (chimaek), tteokbokki, kimchi stew and bibimbap are among the most loved."
+   },
+   {
+    "q": "Can I eat Korean BBQ alone?",
+    "a": "Many BBQ restaurants require at least two portions, so it's easier with friends. Soup and noodle restaurants are perfect for solo diners."
+   }
+  ]
  }
 }
