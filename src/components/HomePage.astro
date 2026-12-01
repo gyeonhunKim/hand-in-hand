@@ -7,6 +7,7 @@ import WordCard from './WordCard.astro';
 import EventList from './EventList.astro';
 import SpeakScript from './SpeakScript.astro';
 import NewsList from './NewsList.astro';
+import NewsKorean from './NewsKorean.astro';
 import news from '../data/news.json';
 import { ui, href, AUTHOR, type Lang } from '../i18n/ui';
 import { getPosts } from '../lib/posts';
@@ -98,6 +99,7 @@ for (const r of await getTitles(lang)) index[href(lang, `title/${r.id.split('/')
           <p class="label">{t.wordOfDay}</p>
           <WordCard lang={lang} word={word} />
           <a class="btn quizbtn" href={href(lang, 'quiz/')}>{t.quiz.title} →</a>
+          <a class="btn ghost quizbtn" href={href(lang, 'correct/')}>✍️ {t.topics.correct} →</a>
         </div>
       )}
       <div class="grid g2">{learn.slice(0, 2).map((p) => <PostCard lang={lang} post={p} />)}</div>
@@ -129,6 +131,7 @@ for (const r of await getTitles(lang)) index[href(lang, `title/${r.id.split('/')
     <section>
       <h2>{en ? 'K-News today' : '오늘의 K-뉴스'} <a class="see" href={href(lang, 'news/')}>{t.seeAll}</a></h2>
       <NewsList lang={lang} limit={6} />
+      <NewsKorean lang={lang} limit={4} />
     </section>
   )}
 

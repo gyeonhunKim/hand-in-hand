@@ -1,0 +1,392 @@
+[
+{
+"ko": "뮤직비디오",
+"rom": "myujik bidio",
+"en": "music video"
+},
+{
+"ko": "월드투어",
+"rom": "woldeu tueo",
+"en": "world tour"
+},
+{
+"ko": "전속계약",
+"rom": "jeonsok gyeyak",
+"en": "exclusive contract"
+},
+{
+"ko": "홍보대사",
+"rom": "hongbo daesa",
+"en": "(promotional) ambassador"
+},
+{
+"ko": "콘서트",
+"rom": "konseoteu",
+"en": "concert"
+},
+{
+"ko": "팬미팅",
+"rom": "paen miting",
+"en": "fan meeting"
+},
+{
+"ko": "아이돌",
+"rom": "aidol",
+"en": "idol"
+},
+{
+"ko": "소속사",
+"rom": "sosoksa",
+"en": "(talent) agency"
+},
+{
+"ko": "재계약",
+"rom": "jaegyeyak",
+"en": "contract renewal"
+},
+{
+"ko": "드라마",
+"rom": "deurama",
+"en": "drama"
+},
+{
+"ko": "캐스팅",
+"rom": "kaeseuting",
+"en": "casting"
+},
+{
+"ko": "첫방송",
+"rom": "cheot bangsong",
+"en": "premiere (first episode)"
+},
+{
+"ko": "시청률",
+"rom": "sicheongnyul",
+"en": "TV ratings"
+},
+{
+"ko": "시상식",
+"rom": "sisangsik",
+"en": "award ceremony"
+},
+{
+"ko": "신인상",
+"rom": "sininsang",
+"en": "rookie of the year award"
+},
+{
+"ko": "글로벌",
+"rom": "geullobeol",
+"en": "global"
+},
+{
+"ko": "조회수",
+"rom": "johoesu",
+"en": "view count"
+},
+{
+"ko": "OST",
+"rom": "o-e-seu-ti",
+"en": "drama soundtrack"
+},
+{
+"ko": "컴백",
+"rom": "keombaek",
+"en": "comeback (new release)"
+},
+{
+"ko": "데뷔",
+"rom": "debwi",
+"en": "debut"
+},
+{
+"ko": "신곡",
+"rom": "singok",
+"en": "new song"
+},
+{
+"ko": "앨범",
+"rom": "aelbeom",
+"en": "album"
+},
+{
+"ko": "발매",
+"rom": "balmae",
+"en": "release (music)"
+},
+{
+"ko": "공개",
+"rom": "gonggae",
+"en": "release, reveal"
+},
+{
+"ko": "음원",
+"rom": "eumwon",
+"en": "digital track"
+},
+{
+"ko": "차트",
+"rom": "chateu",
+"en": "chart"
+},
+{
+"ko": "1위",
+"rom": "irwi",
+"en": "No. 1"
+},
+{
+"ko": "팬덤",
+"rom": "paendeom",
+"en": "fandom"
+},
+{
+"ko": "그룹",
+"rom": "geurup",
+"en": "group"
+},
+{
+"ko": "멤버",
+"rom": "membeo",
+"en": "member"
+},
+{
+"ko": "계약",
+"rom": "gyeyak",
+"en": "contract"
+},
+{
+"ko": "입대",
+"rom": "ipdae",
+"en": "military enlistment"
+},
+{
+"ko": "전역",
+"rom": "jeonyeok",
+"en": "military discharge"
+},
+{
+"ko": "제대",
+"rom": "jedae",
+"en": "military discharge"
+},
+{
+"ko": "열애",
+"rom": "yeorae",
+"en": "dating (relationship news)"
+},
+{
+"ko": "결혼",
+"rom": "gyeolhon",
+"en": "marriage, wedding"
+},
+{
+"ko": "득녀",
+"rom": "deungnyeo",
+"en": "having a baby girl"
+},
+{
+"ko": "득남",
+"rom": "deungnam",
+"en": "having a baby boy"
+},
+{
+"ko": "출산",
+"rom": "chulsan",
+"en": "giving birth"
+},
+{
+"ko": "이혼",
+"rom": "ihon",
+"en": "divorce"
+},
+{
+"ko": "부부",
+"rom": "bubu",
+"en": "married couple"
+},
+{
+"ko": "영화",
+"rom": "yeonghwa",
+"en": "movie"
+},
+{
+"ko": "예능",
+"rom": "yeneung",
+"en": "variety show"
+},
+{
+"ko": "배우",
+"rom": "baeu",
+"en": "actor, actress"
+},
+{
+"ko": "가수",
+"rom": "gasu",
+"en": "singer"
+},
+{
+"ko": "주연",
+"rom": "juyeon",
+"en": "lead role"
+},
+{
+"ko": "출연",
+"rom": "churyeon",
+"en": "appearing (on a show)"
+},
+{
+"ko": "촬영",
+"rom": "chwaryeong",
+"en": "filming"
+},
+{
+"ko": "방송",
+"rom": "bangsong",
+"en": "broadcast"
+},
+{
+"ko": "종영",
+"rom": "jongyeong",
+"en": "series finale"
+},
+{
+"ko": "흥행",
+"rom": "heunghaeng",
+"en": "box-office success"
+},
+{
+"ko": "관객",
+"rom": "gwangaek",
+"en": "audience, moviegoers"
+},
+{
+"ko": "개봉",
+"rom": "gaebong",
+"en": "(film) release"
+},
+{
+"ko": "수상",
+"rom": "susang",
+"en": "winning an award"
+},
+{
+"ko": "대상",
+"rom": "daesang",
+"en": "grand prize (top award)"
+},
+{
+"ko": "화제",
+"rom": "hwaje",
+"en": "buzz, talk of the town"
+},
+{
+"ko": "논란",
+"rom": "nollan",
+"en": "controversy"
+},
+{
+"ko": "사과",
+"rom": "sagwa",
+"en": "apology"
+},
+{
+"ko": "활동",
+"rom": "hwaldong",
+"en": "promotions, activities"
+},
+{
+"ko": "해외",
+"rom": "haeoe",
+"en": "overseas"
+},
+{
+"ko": "기록",
+"rom": "girok",
+"en": "record"
+},
+{
+"ko": "돌파",
+"rom": "dolpa",
+"en": "surpassing (a number)"
+},
+{
+"ko": "공연",
+"rom": "gongyeon",
+"en": "performance, show"
+},
+{
+"ko": "무대",
+"rom": "mudae",
+"en": "stage"
+},
+{
+"ko": "티저",
+"rom": "tijeo",
+"en": "teaser"
+},
+{
+"ko": "예고",
+"rom": "yego",
+"en": "preview, trailer"
+},
+{
+"ko": "협업",
+"rom": "hyeobeop",
+"en": "collaboration"
+},
+{
+"ko": "듀엣",
+"rom": "dyuet",
+"en": "duet"
+},
+{
+"ko": "솔로",
+"rom": "sollo",
+"en": "solo"
+},
+{
+"ko": "유닛",
+"rom": "yunit",
+"en": "sub-unit"
+},
+{
+"ko": "인수",
+"rom": "insu",
+"en": "acquisition (of a company)"
+},
+{
+"ko": "기부",
+"rom": "gibu",
+"en": "donation"
+},
+{
+"ko": "축하",
+"rom": "chukha",
+"en": "congratulations"
+},
+{
+"ko": "감동",
+"rom": "gamdong",
+"en": "moving, touching"
+},
+{
+"ko": "인기",
+"rom": "ingi",
+"en": "popularity"
+},
+{
+"ko": "신작",
+"rom": "sinjak",
+"en": "new work (drama/film)"
+},
+{
+"ko": "원작",
+"rom": "wonjak",
+"en": "original work (e.g. webtoon)"
+},
+{
+"ko": "웹툰",
+"rom": "wepttun",
+"en": "webtoon"
+}
+]

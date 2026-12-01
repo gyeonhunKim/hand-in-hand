@@ -55,6 +55,12 @@ def main():
     if total == 0 and OUT.exists():
         print('news: nothing fetched, keeping the previous file'); return
     OUT.write_text(json.dumps(out, ensure_ascii=False, indent=1)); print(f'news: {total} headlines')
+    # Daily archive: the first run of each (UTC) day keeps that day's headlines as a permanent page.
+    day = OUT.parent / 'news-archive' / f'{now:%Y-%m-%d}.json'
+    if not day.exists() and total:
+        day.parent.mkdir(exist_ok=True)
+        day.write_text(json.dumps({'date': f'{now:%Y-%m-%d}', 'en': out['en'][:15], 'ko': out['ko'][:15]}, ensure_ascii=False, indent=1))
+        print(f'news: archived {day.name}')
 
 if __name__ == '__main__':
     main()

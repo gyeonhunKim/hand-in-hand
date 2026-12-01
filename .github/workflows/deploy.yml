@@ -8,6 +8,9 @@ on:
     # Rebuild daily so past events disappear and scheduled reviews go live (05:17 UTC).
     - cron: '17 */3 * * *'   # every 3 hours: scheduled posts + fresh news
 
+permissions:
+  contents: write   # lets the daily news archive be committed back
+
 concurrency:
   group: deploy
   cancel-in-progress: false
@@ -68,17 +71,42 @@ jobs:
         timeout-minutes: 5
         env:
           ADMIN_TOKEN: ${{ secrets.KCHINGU_ADMIN_TOKEN || secrets.CHINGU_ADMIN_TOKEN }}
+          # optional, for "Check my Korean": AI first drafts and result emails (empty = off)
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          SMTP_FROM: ${{ secrets.SMTP_FROM }}
+          CORRECTION_AUTO: ${{ vars.CORRECTION_AUTO }}
         run: |
           tar -C api-out -czf - . | ssh root@"$SERVER_IP" "mkdir -p /opt/kchingu-api/releases/$RELEASE && tar -xzf - -C /opt/kchingu-api/releases/$RELEASE"
           scp deploy/setup-api.sh root@"$SERVER_IP":/opt/kchingu-api/setup-api.sh
           if [ -n "$ADMIN_TOKEN" ]; then
-            # sent over stdin so it never appears in a command line or log
-            printf 'AdminToken=%s\n' "$ADMIN_TOKEN" | ssh root@"$SERVER_IP" 'umask 077; cat > /etc/kchingu-api.env'
+            # sent over stdin so secrets never appear in a command line or log
+            {
+              printf 'AdminToken=%s\n' "$ADMIN_TOKEN"
+              [ -n "$ANTHROPIC_API_KEY" ] && printf 'AnthropicApiKey=%s\n' "$ANTHROPIC_API_KEY"
+              [ -n "$SMTP_HOST" ] && printf 'SmtpHost=%s\nSmtpPort=%s\nSmtpUser=%s\nSmtpPass=%s\nSmtpFrom=%s\n' "$SMTP_HOST" "${SMTP_PORT:-587}" "$SMTP_USER" "$SMTP_PASS" "${SMTP_FROM:-$SMTP_USER}"
+              [ "$CORRECTION_AUTO" = "true" ] && printf 'CorrectionAuto=true\n'
+              printf 'SiteUrl=https://%s\n' "$DOMAIN"
+            } | ssh root@"$SERVER_IP" 'umask 077; cat > /etc/kchingu-api.env'
+            echo "API settings: AI drafts=$([ -n "$ANTHROPIC_API_KEY" ] && echo on || echo off), email=$([ -n "$SMTP_HOST" ] && echo on || echo off), auto-send=${CORRECTION_AUTO:-false}"
           fi
           ssh root@"$SERVER_IP" "bash /opt/kchingu-api/setup-api.sh '$RELEASE'"
 
       - name: Switch to the new version
         run: ssh root@"$SERVER_IP" "bash /var/www/koreakorean/setup.sh '$DOMAIN' '$RELEASE' '$FALLBACK'"
+
+      - name: Save today's news archive
+        if: success()
+        run: |
+          if [ -n "$(git status --porcelain src/data/news-archive)" ]; then
+            git config user.name "kchingu-bot"; git config user.email "actions@users.noreply.github.com"
+            git add src/data/news-archive
+            git commit -m "News archive $(date -u +%F) [skip ci]"
+            git pull --rebase --quiet origin main && git push --quiet origin HEAD:main || echo "archive push skipped"
+          fi
 
       - name: Check the public address
         run: |

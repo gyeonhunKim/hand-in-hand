@@ -134,6 +134,77 @@ app.MapPost("/api/admin/comments/{id:long}/show", (long id, HttpRequest req) =>
     db.SetHidden(id, false); return Results.Ok();
 });
 
+// ---- "Check my Korean" (첨삭) ----
+var corrections = new CorrectionStore(Path.Combine(dataDir, "kchingu.db"));
+corrections.DeleteOld();
+var ai = new CorrectionAi(builder.Configuration["AnthropicApiKey"], app.Logger);
+var mailer = new Mailer(builder.Configuration, app.Logger);
+var autoSend = builder.Configuration["CorrectionAuto"] == "true";
+var siteUrl = builder.Configuration["SiteUrl"] ?? "https://kchingu.net";
+string ResultLink(string token, string lang) => $"{siteUrl}{(lang == "ko" ? "/ko" : "")}/correct/result/?t={token}";
+
+app.MapPost("/api/corrections", (CorrectionIn input, HttpContext http) =>
+{
+    if (!string.IsNullOrEmpty(input.Website)) return Results.Ok(new { token = "" }); // honeypot
+    var text = (input.Text ?? "").Trim();
+    var email = (input.Email ?? "").Trim();
+    var question = (input.Question ?? "").Trim();
+    var lang = input.Lang == "ko" ? "ko" : "en";
+    if (text.Length is < 5 or > 600) return Results.BadRequest(new { error = "length" });
+    if (!CorrectionRules.HasKorean(text)) return Results.BadRequest(new { error = "korean" });
+    if (!CorrectionRules.ValidEmail(email)) return Results.BadRequest(new { error = "email" });
+    if (question.Length > 300) return Results.BadRequest(new { error = "length" });
+    var voter = Voter(http);
+    if (corrections.TodayCount(voter) >= 3) return Results.Json(new { error = "limit" }, statusCode: 429);
+    var (id, token) = corrections.Add(voter, Rules.CleanName(input.Name), email, text, question.Length > 0 ? question : null, lang);
+
+    // Draft in the background so the visitor doesn't wait.
+    _ = Task.Run(async () =>
+    {
+        var draft = await ai.Draft(text, question, lang);
+        if (draft is null) return;
+        corrections.SaveResult(id, draft, "drafted");
+        if (autoSend)
+        {
+            corrections.MarkSent(id);
+            await mailer.SendCorrection(email, Rules.CleanName(input.Name), lang, ResultLink(token, lang), draft);
+        }
+    });
+    return Results.Ok(new { token });
+});
+
+app.MapGet("/api/corrections/{token}", (string token) =>
+    token.Length == 32 && corrections.Public(token) is { } c ? Results.Ok(c) : Results.NotFound());
+
+app.MapGet("/api/admin/corrections", (HttpRequest req) =>
+    IsAdmin(req) ? Results.Ok(new { items = corrections.Recent(100), ai = ai.Enabled, email = mailer.Enabled, auto = autoSend }) : Results.Unauthorized());
+
+app.MapPost("/api/admin/corrections/{id:long}/draft", async (long id, HttpRequest req) =>
+{
+    if (!IsAdmin(req)) return Results.Unauthorized();
+    if (corrections.Get(id) is not { } c) return Results.NotFound();
+    var draft = await ai.Draft(c.Text, c.Question, c.Lang);
+    if (draft is null) return Results.Json(new { error = ai.Enabled ? "ai-failed" : "ai-off" }, statusCode: 503);
+    corrections.SaveResult(id, draft, c.Status == "sent" ? "sent" : "drafted");
+    return Results.Ok(draft);
+});
+
+app.MapPost("/api/admin/corrections/{id:long}", async (long id, CorrectionReview input, HttpRequest req) =>
+{
+    if (!IsAdmin(req)) return Results.Unauthorized();
+    if (corrections.Get(id) is not { } c) return Results.NotFound();
+    var result = new CorrectionResult((input.Corrected ?? "").Trim(), (input.Natural ?? "").Trim(), (input.Overall ?? "").Trim(), input.Points ?? []);
+    if (result.Corrected.Length == 0) return Results.BadRequest(new { error = "empty" });
+    corrections.SaveResult(id, result, c.Status == "sent" ? "sent" : "drafted");
+    var emailed = false;
+    if (input.Send)
+    {
+        corrections.MarkSent(id);
+        emailed = await mailer.SendCorrection(c.Email, c.Name, c.Lang, ResultLink(c.Token, c.Lang), result);
+    }
+    return Results.Ok(new { ok = true, emailed, link = ResultLink(c.Token, c.Lang) });
+});
+
 app.Run();
 
 record ReactionIn(string Page, string Kind);

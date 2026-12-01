@@ -1,0 +1,6 @@
+---
+import NewsPage from '../../components/NewsPage.astro';
+import { newsDays } from '../../lib/news';
+export function getStaticPaths() { return newsDays().map((day) => ({ params: { date: day.date }, props: { day } })); }
+---
+<NewsPage lang="en" day={Astro.props.day} />

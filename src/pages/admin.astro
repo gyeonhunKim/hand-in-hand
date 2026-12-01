@@ -11,6 +11,8 @@
     body { font-family: system-ui, sans-serif; max-width: 900px; margin: 24px auto; padding: 0 16px; }
     li { border: 1px solid #ddd; border-radius: 10px; padding: 10px; margin: 8px 0; list-style: none; }
     li.hidden { opacity: .45; }
+    li.sent { background: #f4fbf7; } textarea, .cin { width: 100%; box-sizing: border-box; font: inherit; margin: 3px 0; }
+    .ko { font-size: 1.1rem; } #clist label { display: block; margin-top: 6px; font-size: .85rem; color: #555; }
     small { color: #777; } p { white-space: pre-wrap; margin: 6px 0; }
     button { cursor: pointer; }
     table { border-collapse: collapse; margin: 6px 0 16px; } td, th { border: 1px solid #ddd; padding: 4px 10px; text-align: left; }
@@ -19,6 +21,8 @@
 <body>
   <h1>KChingu admin</h1>
   <section id="stats"></section>
+  <h2>Korean corrections <small id="cflags"></small></h2>
+  <ul id="clist" style="padding:0"></ul>
   <h2>Comments</h2>
   <form id="login"><input id="token" type="password" placeholder="Admin token" size="40" /> <button>Load</button></form>
   <p id="msg"></p>
@@ -42,8 +46,45 @@
       table('Top pages', s.pages, ['path', 'views']);
       table('Where visitors came from', s.referrers, ['source', 'views']);
     }
+    async function loadCorrections(token) {
+      const r = await fetch('/api/admin/corrections', { headers: { 'X-Admin-Token': token } });
+      if (!r.ok) return;
+      const { items, ai, email, auto } = await r.json();
+      document.getElementById('cflags').textContent = `AI draft: ${ai ? 'on' : 'off'} · email: ${email ? 'on' : 'off'} · auto-send: ${auto ? 'on' : 'off'} · ${items.filter((c) => c.status !== 'sent').length} waiting`;
+      const clist = document.getElementById('clist'); clist.replaceChildren();
+      for (const c of items) {
+        const li = document.createElement('li'); if (c.status === 'sent') li.className = 'sent';
+        const r0 = c.result || { corrected: c.text, natural: '', overall: '', points: [] };
+        const head = document.createElement('small');
+        head.textContent = `#${c.id} · ${c.status} · ${c.lang} · ${c.name} <${c.email}> · ${new Date(c.createdAt).toLocaleString()}`;
+        const text = document.createElement('p'); text.className = 'ko'; text.textContent = c.text;
+        const q = document.createElement('p'); q.textContent = c.question ? `Q: ${c.question}` : '';
+        const mk = (label, value, rows) => { const l = document.createElement('label'); l.textContent = label; const t = document.createElement('textarea'); t.rows = rows; t.value = value || ''; l.append(t); return [l, t]; };
+        const [l1, corrected] = mk('Corrected', r0.corrected, 3);
+        const [l2, natural] = mk('More natural', r0.natural, 2);
+        const [l3, overall] = mk('Feedback (in the learner\'s language)', r0.overall, 2);
+        const [l4, points] = mk('Points: one per line "original | fix | why"', (r0.points || []).map((p) => `${p.original} | ${p.fix} | ${p.why}`).join('\n'), 4);
+        const out = document.createElement('small');
+        const body = (send) => JSON.stringify({ corrected: corrected.value, natural: natural.value, overall: overall.value, send,
+          points: points.value.split('\n').map((l) => l.split('|').map((x) => x.trim())).filter((p) => p.length >= 3 && p[0]).map(([original, fix, ...why]) => ({ original, fix, why: why.join(' | ') })) });
+        const save = async (send) => {
+          const res = await fetch(`/api/admin/corrections/${c.id}`, { method: 'POST', headers: { 'X-Admin-Token': token, 'content-type': 'application/json' }, body: body(send) });
+          const j = await res.json().catch(() => ({}));
+          out.textContent = res.ok ? (send ? (j.emailed ? '✅ sent + emailed · ' : '✅ published (no email configured) · ') + j.link : 'saved') : 'error ' + res.status;
+          if (send) loadCorrections(token);
+        };
+        const b1 = document.createElement('button'); b1.textContent = '🤖 AI draft'; b1.onclick = async () => {
+          out.textContent = 'drafting…'; const res = await fetch(`/api/admin/corrections/${c.id}/draft`, { method: 'POST', headers: { 'X-Admin-Token': token } });
+          if (!res.ok) { out.textContent = 'AI not available'; return; }
+          const d = await res.json(); corrected.value = d.corrected; natural.value = d.natural; overall.value = d.overall;
+          points.value = d.points.map((p) => `${p.original} | ${p.fix} | ${p.why}`).join('\n'); out.textContent = 'draft ready, check it ✍️'; };
+        const b2 = document.createElement('button'); b2.textContent = '💾 Save'; b2.onclick = () => save(false);
+        const b3 = document.createElement('button'); b3.textContent = c.status === 'sent' ? '📨 Update' : '📨 Save & send'; b3.onclick = () => save(true);
+        li.append(head, text, q, l1, l2, l3, l4, b1, ' ', b2, ' ', b3, ' ', out); clist.append(li);
+      }
+    }
     async function load() {
-      const token = tokenInput.value.trim(); sessionStorage.setItem('kchingu-admin', token); loadStats(token);
+      const token = tokenInput.value.trim(); sessionStorage.setItem('kchingu-admin', token); loadStats(token); loadCorrections(token);
       const r = await fetch('/api/admin/comments', { headers: { 'X-Admin-Token': token } });
       if (!r.ok) { msg.textContent = r.status === 401 ? 'Wrong token.' : 'Error ' + r.status; return; }
       localStorage.setItem('kchingu-me', '1'); // the owner's own visits are not counted from now on (this browser)

@@ -1,0 +1,23 @@
+---
+// "Learn Korean from today's headlines": Korean headlines with their key news words.
+import NewsList from './NewsList.astro';
+import { liveNews, type NewsItem } from '../lib/news';
+import type { Lang } from '../i18n/ui';
+interface Props { lang: Lang; items?: NewsItem[]; limit?: number }
+const { lang, limit = 5 } = Astro.props;
+const items = Astro.props.items ?? liveNews('ko');
+const en = lang === 'en';
+---
+{lang === 'en' && items.length > 0 && (
+  <section class="nk">
+    <h2>{en ? '📰 Learn Korean from today\'s headlines' : '📰 뉴스로 배우는 한국어'}</h2>
+    <p class="muted">{en
+      ? 'Real Korean entertainment headlines. Try to read each one, then check the key words below it. Tip: news headlines drop particles and verbs a lot (헤드라인체).'
+      : '오늘의 한국어 연예 뉴스 헤드라인과 핵심 단어예요. 외국인 친구와 같이 읽어 보세요. 뉴스 제목은 조사와 동사를 많이 생략해요 (헤드라인체).'}</p>
+    <NewsList lang="ko" items={items} limit={limit} />
+  </section>
+)}
+<style>
+  .nk { background:#fff; border:1px solid var(--line); border-left:4px solid var(--lilac); border-radius: var(--radius); padding: 4px 18px 12px; margin-top: 28px; }
+  .nk h2 { margin-top: 14px; }
+</style>
