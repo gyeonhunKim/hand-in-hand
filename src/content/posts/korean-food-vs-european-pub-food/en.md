@@ -40,6 +40,15 @@ European comfort food is often meat + potatoes. Korean comfort food is **a hot, 
 
 Jjamppong is Korean-Chinese food, usually ordered with **jjajangmyeon** (black bean noodles): Koreans' eternal dilemma is "jjajang or jjamppong?". Many restaurants sell a half-half bowl (**짬짜면**) for people who can't decide.
 
+## Sharing plates
+![A Korean-style tuna sashimi platter with side dishes](/photos/kc-tuna-hoe.webp)
+*Korean style: a **tuna sashimi platter** (참치회), served with side dishes and plenty of refills of conversation.*
+
+![A Spanish tapas board with chorizo, salami and bread](/photos/kc-tapas-board.webp)
+*Europe: a Spanish **tapas board** of chorizo, salami and bread in a little tapas bar.*
+
+Both are made for sharing and slow evenings with friends. In Korea, a **참치회** night is a classic way to celebrate: everyone picks from the same platter, wraps the fish in seaweed and toasts with soju.
+
 ## And to drink?
 ![A beer mug in a pub](/photos/kc-czech-beer-mug.webp)
 *Europe: beer is the main event.*

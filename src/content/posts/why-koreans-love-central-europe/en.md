@@ -25,6 +25,12 @@ Koreans love beer with fried chicken (**치맥**); Czechs love beer with everyth
 ![Buda Castle and the Danube at night](/photos/kc-budapest-night.webp)
 *Buda Castle and the Chain Bridge from the Danube at night.*
 
+![The Hungarian Parliament lit up at night on the Danube](/photos/kc-budapest-parliament.webp)
+*The Parliament building glowing over the Danube. The view most Koreans come for.*
+
+![The Chain Bridge lit up in purple at night, with Buda Castle and Matthias Church](/photos/kc-budapest-chain-bridge.webp)
+*The Chain Bridge, Buda Castle and Matthias Church from the riverside.*
+
 Koreans often call Budapest's night view one of the most beautiful in Europe, and a **Danube night cruise** is on almost every Korean itinerary. It reminds me of the Han River at night, just with a palace instead of apartment towers.
 
 ## Bratislava: an easy day trip
