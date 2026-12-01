@@ -478,5 +478,27 @@
     "a": "The Jinhae Gunhangje festival near Busan, usually in late March to early April."
    }
   ]
+ },
+ "korean-abroad-shopping-list-food": {
+  "summary": "Food a Korean living abroad brings back from Korea: cup noodles not sold abroad (kimchi-jjigae, jjajang, big Buldak), naengmyeon packs, shelf-stable tteokbokki rice cakes and sauce powder, freeze-dried block soups, dried seaweed, perilla leaves, jeotgal, travel-pack kimchi and chicken stock. Meat and dairy products are generally not allowed into the EU.",
+  "faq": [
+   {
+    "q": "Can I bring Korean food into the EU?",
+    "a": "Personal amounts of noodles without meat, rice cakes, seaweed, sauces and fish products are usually fine, but meat and dairy products from outside the EU are generally prohibited. Check your country's customs rules."
+   },
+   {
+    "q": "How do I pack kimchi in a suitcase?",
+    "a": "Only in sealed travel packs, inside a zip bag, ideally double-bagged."
+   }
+  ]
+ },
+ "korean-abroad-shopping-list-home": {
+  "summary": "Home, kitchen and beauty items a Korean abroad brings back from Korea: press-and-seal wrap, microwave rice containers, a rice-washing bowl, a handheld steamer, a no-drill shower holder, a Bluetooth karaoke mic, MagSafe accessories, cotton face towels and skincare basics. Korea uses 220V with type C/F plugs like most of Europe.",
+  "faq": [
+   {
+    "q": "Do Korean electronics work in Europe?",
+    "a": "Korea uses 220V and round two-pin type C/F plugs, like most of Europe, so small appliances usually work without an adapter. Always check the label."
+   }
+  ]
  }
 }
