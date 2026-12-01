@@ -334,5 +334,18 @@
     "a": "No. Tipping isn't part of Korean culture in restaurants, taxis or hotels."
    }
   ]
+ },
+ "things-europeans-find-strange-in-korea": {
+  "summary": "Things that surprise Europeans in Korea: call buttons on restaurant tables, meat cut with scissors, metal chopsticks, almost no public bins, people leaving laptops on café tables, being asked your age early, couple outfits, everything open late, free 'service' dishes, high-tech toilets, chicken delivered to parks, and quiet subways but loud restaurants.",
+  "faq": [
+   {
+    "q": "Why are there no bins on the streets in Seoul?",
+    "a": "Public bins are rare and household recycling is strict, so people usually take rubbish home or leave it at the convenience store where they bought it."
+   },
+   {
+    "q": "Why do Koreans ask your age?",
+    "a": "Age decides whether people use polite or casual speech and what they call each other, so it's a practical question, not a rude one."
+   }
+  ]
  }
 }
