@@ -3,7 +3,7 @@ title: "Money in Korea: Cards, Cash, WOWPASS and Tax Refunds (A Korean's Practic
 description: "Do you need cash in Korea? Where foreign cards work, when you still need won, the best places to exchange money, how WOWPASS and T-money work, ATMs, tipping and instant tax refunds."
 category: travel
 sticker: pouch
-pubDate: 2026-12-04T07:00:00Z
+pubDate: 2026-12-01T13:15:00Z
 ---
 Korea is one of the most **card-friendly** countries in the world. Koreans pay a ₩2,000 coffee by card without thinking. But there are still a few moments when you'll need **cash**, and a few traps for foreign cards. Here's how to handle money in Korea. 💳
 

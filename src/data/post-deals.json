@@ -478,5 +478,33 @@
    "ko": "서울 푸드 투어·쿠킹 클래스",
    "link": "https://www.klook.com/en-US/destination/c13-seoul/1001-tours/"
   }
+ ],
+ "seoul-overrated-vs-underrated": [
+  {
+   "icon": "🍜",
+   "en": "Seoul food tours & cooking classes",
+   "ko": "서울 푸드 투어·쿠킹 클래스",
+   "link": "https://www.klook.com/en-US/destination/c13-seoul/1001-tours/"
+  }
+ ],
+ "korea-travel-mistakes": [
+  {
+   "icon": "💳",
+   "en": "WOWPASS: prepaid card + T-money for transport",
+   "ko": "WOWPASS 선불카드 (교통카드 겸용)",
+   "link": "https://www.klook.com/en-US/activity/86208-wowpass-card-seoul/"
+  },
+  {
+   "icon": "🚆",
+   "en": "AREX airport train ticket (Incheon ↔ Seoul Station)",
+   "ko": "공항철도(AREX) 직통열차 티켓",
+   "link": "https://www.klook.com/activity/1163-airport-to-seoul-city-center-arex-train-incheon/"
+  },
+  {
+   "icon": "📶",
+   "en": "Korea eSIM (Airalo)",
+   "ko": "한국 eSIM (Airalo)",
+   "link": "https://www.airalo.com/south-korea-esim"
+  }
  ]
 }

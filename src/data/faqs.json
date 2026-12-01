@@ -304,5 +304,35 @@
     "a": "Many BBQ restaurants require at least two portions, so it's easier with friends. Soup and noodle restaurants are perfect for solo diners."
    }
   ]
+ },
+ "seoul-overrated-vs-underrated": {
+  "summary": "A Korean's honest take: Myeongdong street food, the paid N Seoul Tower deck, Insadong's main souvenir street, midday Bukchon and Gangnam Station are often overrated. Better alternatives: Gwangjang or Mangwon Market, Naksan Park's free night view, Ikseon-dong and Seochon, Seongsu, the Seoul City Wall trail and Bukhansan.",
+  "faq": [
+   {
+    "q": "Is Myeongdong street food worth it?",
+    "a": "It's fun to walk through once, but stalls are tourist-priced. Gwangjang Market and Mangwon Market are where locals eat."
+   },
+   {
+    "q": "Is the N Seoul Tower observatory worth paying for?",
+    "a": "The terrace at the base of the tower has a free view; the paid deck adds a little height. Naksan Park offers a free night view with fewer people."
+   },
+   {
+    "q": "What are underrated places in Seoul?",
+    "a": "The Seoul City Wall trail, Changgyeonggung's greenhouse, Seoul Forest and Ttukseom, Mangwon-dong, Seochon and Bukhansan National Park."
+   }
+  ]
+ },
+ "korea-travel-mistakes": {
+  "summary": "Common tourist mistakes in Korea: relying on Google Maps (use Naver Map or KakaoMap), not getting a T-money card, booking a hotel far from the subway, visiting too many cities, travelling during Seollal or Chuseok, tipping, only eating in tourist areas, wrong shoes, sitting in priority seats and being loud on the subway.",
+  "faq": [
+   {
+    "q": "Does Google Maps work in Korea?",
+    "a": "Only partly: it shows places but not reliable walking or driving directions. Use Naver Map or KakaoMap."
+   },
+   {
+    "q": "Should I tip in Korea?",
+    "a": "No. Tipping isn't part of Korean culture in restaurants, taxis or hotels."
+   }
+  ]
  }
 }
