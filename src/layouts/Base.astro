@@ -68,6 +68,15 @@ const nav = [
         body: JSON.stringify({ path: location.pathname, ref: document.referrer }) }); } catch (e) {}
     </script>
   )}
+  {import.meta.env.PROD && !noindex && <script is:inline data-cfasync="false" data-cmp-ab="2">
+    (function () {
+      var script = document.createElement("script");
+      script.async = 1;
+      script.setAttribute("data-cmp-ab", "2");
+      script.src = 'https://emrld.ltd/NjA5NzQx.js?t=609741';
+      document.head.appendChild(script);
+    })();
+  </script>}
 </head>
 <body>
   <header class="site-header">
