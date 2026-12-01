@@ -4,7 +4,7 @@ description: "명동, 홍대에서 쇼핑하는 외국인 친구에게 알려 �
 category: learn
 series: top5
 sticker: pouch
-pubDate: 2027-01-17T05:00:00Z
+pubDate: 2026-12-01T04:45:00Z
 ---
 외국인 친구 쇼핑 필수 문장 다섯 개. 🛍️
 

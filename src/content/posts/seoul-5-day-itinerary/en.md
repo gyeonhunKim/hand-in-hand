@@ -1,0 +1,47 @@
+---
+title: "5 Days in Seoul: A First-Timer's Itinerary by a Korean (Palaces, K-pop, Food, Han River)"
+description: "A 5-day Seoul itinerary from a Korean: palaces and hanok villages, Myeongdong and Namsan Tower, Hongdae, the Han River, Seongsu and a day trip. With food tips for every day."
+category: travel
+sticker: tower
+image: /photos/kingdom.webp
+pubDate: 2026-12-01T05:33:00Z
+---
+<p class="muted" style="font-size:.78rem">Photo: Cultural Heritage Administration of Korea, KOGL Type 1, via <a href="https://commons.wikimedia.org/wiki/File:%EC%B0%BD%EB%8D%95%EA%B6%81_%EC%A0%84%EA%B2%BD_(2012).jpg">Wikimedia Commons</a> (Changdeokgung)</p>
+
+Five days, the Seoul I'd show a friend. Mix and match! 🗺️
+
+## Day 1 · Old Seoul
+- **Gyeongbokgung** (경복궁) palace. Wear a **hanbok** and entry has often been free (check the current rules). 👉 [Hanbok guide](/posts/hanbok-guide/)
+- **Bukchon Hanok Village** (북촌): people live here, so be quiet, and check the **visiting hours** (parts of the village restrict tourist hours).
+- **Insadong** (인사동) for tea houses and souvenirs.
+- 🍽️ Dinner at **Gwangjang Market** (광장시장): bindaetteok (mung bean pancake) and gimbap. 👉 [Street food guide](/posts/korean-street-food-guide/)
+
+## Day 2 · Shopping and views
+- **Myeongdong** (명동): K-beauty shops and street food stalls in the evening. 👉 [Shopping phrases](/posts/top5-korean-shopping-phrases/)
+- **N Seoul Tower** on Namsan: walk up or take the cable car, go at sunset.
+
+## Day 3 · Young Seoul
+- **Hongdae** (홍대): street performers (버스킹), K-pop dance covers, cafés.
+- **Yeonnam-dong** (연남동): the cafés along the Gyeongui Line park.
+- Evening: **Han River picnic** at Yeouido Hangang Park. Order **치맥** (fried chicken + beer) like a local.
+
+## Day 4 · Trendy Seoul
+- **Seongsu-dong** (성수동): "Seoul's Brooklyn": pop-up stores, cafés in old factories.
+- **COEX / Starfield Library** in Gangnam: the giant bookshelves.
+- K-pop fans: 👉 [Seoul K-pop places](/posts/seoul-kpop-places-guide/)
+
+## Day 5 · Day trip (pick one)
+- **DMZ** (demilitarised zone): only with an official guided tour, bring your passport.
+- **Suwon Hwaseong** fortress (UNESCO), easy by subway/train.
+- **Nami Island** (남이섬): the classic K-drama island, beautiful in autumn.
+
+## Tips
+- Stay near a subway line (Myeongdong, Hongdae or around Seoul Station are easy).
+- End every night with a **convenience store** run. 👉 [Convenience store Top 5](/posts/top5-korean-convenience-store/)
+- Rainy day? A **jjimjilbang**! 👉 [Jjimjilbang guide](/posts/jjimjilbang-guide/)
+
+<div class="kcorner">
+
+**여기 어디예요?** (*yeogi eodiyeyo?*) = Where is this place? / **사진 찍어 주실 수 있어요?** = Could you take a photo of me?
+
+</div>

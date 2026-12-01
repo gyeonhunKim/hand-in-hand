@@ -1,7 +1,7 @@
 ---
 title: "유럽에서 한국 갈 때 K-ETA 필요할까? 2027년까지 면제 연장 소식 (내 나라 확인하기)"
 description: "외국인 친구가 한국에 간다면 꼭 알려 주세요. K-ETA 면제가 2027년 말까지 연장됐다는 소식과, 목록에 없는 나라(헝가리 등)는 어떻게 해야 하는지."
-category: learn
+category: travel
 sticker: tower
 pubDate: 2026-11-30T23:00:00Z
 words: ["yeokgwon", "ipguk", "gonghang"]

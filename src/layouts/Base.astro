@@ -17,6 +17,7 @@ const nav = [
   { key: 'music', to: 'topics/music/', sticker: 'bubbletea' },
   { key: 'top5', to: 'top5/', sticker: 'flag' },
   { key: 'quiz', to: 'quiz/', sticker: 'beauty/cat' },
+  { key: 'travel', to: 'topics/travel/', sticker: 'palace' },
   { key: 'learn', to: 'learn/', sticker: 'hanguk' },
   { key: 'events', to: 'events/', sticker: 'pouch' },
 ] as const;
@@ -53,7 +54,16 @@ const nav = [
   <header class="site-header">
     <div class="wrap bar">
       <a class="logo" href={href(lang)}><span class="k">K</span>chingu<span class="heart">💖</span></a>
-      {altUrl && <a class="lang" href={altUrl.pathname} hreflang={other}>{t.switchLang}</a>}
+      <div class="right">
+        <div class="search" id="search">
+          <button type="button" class="sbtn" aria-label={lang === 'en' ? 'Search' : '검색'} aria-expanded="false">🔍</button>
+          <div class="spanel" hidden>
+            <input type="search" placeholder={lang === 'en' ? 'Search posts, dramas, Korean words…' : '글, 드라마, 한국어 단어 검색…'} autocomplete="off" />
+            <ul class="sresults"></ul>
+          </div>
+        </div>
+        {altUrl && <a class="lang" href={altUrl.pathname} hreflang={other}>{t.switchLang}</a>}
+      </div>
     </div>
     <nav class="wrap topics" aria-label="Topics">
       {nav.map((n) => {
@@ -68,6 +78,34 @@ const nav = [
     </nav>
   </header>
   <main class="wrap"><slot /></main>
+  <script is:inline define:vars={{ indexUrl: `${import.meta.env.BASE_URL}search/${lang}.json`, noHits: lang === 'en' ? 'Nothing found. Try another word!' : '검색 결과가 없어요. 다른 단어로 찾아보세요!' }}>
+    (() => {
+      const box = document.getElementById('search'); if (!box) return;
+      const btn = box.querySelector('.sbtn'), panel = box.querySelector('.spanel'), input = panel.querySelector('input'), list = panel.querySelector('.sresults');
+      let index = null;
+      const norm = (s) => s.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, '');
+      async function load() { if (!index) index = await (await fetch(indexUrl)).json(); return index; }
+      function open(on) { panel.hidden = !on; btn.setAttribute('aria-expanded', String(on)); if (on) { load(); input.focus(); } }
+      btn.addEventListener('click', () => open(panel.hidden));
+      document.addEventListener('keydown', (e) => { if (e.key === 'Escape') open(false); if (e.key === '/' && document.activeElement.tagName !== 'INPUT' && document.activeElement.tagName !== 'TEXTAREA') { e.preventDefault(); open(true); } });
+      document.addEventListener('click', (e) => { if (!box.contains(e.target)) open(false); });
+      input.addEventListener('input', async () => {
+        const q = norm(input.value.trim()); list.replaceChildren(); if (q.length < 1) return;
+        const words = q.split(/\s+/); const items = await load();
+        const hits = items.map((it) => {
+          const t = norm(it.t), all = norm(`${it.t} ${it.d} ${it.x || ''}`);
+          if (!words.every((w) => all.includes(w))) return null;
+          return { it, score: words.reduce((n, w) => n + (t.includes(w) ? 3 : 1), 0) };
+        }).filter(Boolean).sort((a, b) => b.score - a.score).slice(0, 8);
+        if (!hits.length) { const li = document.createElement('li'); li.className = 'none'; li.textContent = noHits; list.append(li); return; }
+        for (const { it } of hits) {
+          const li = document.createElement('li'), a = document.createElement('a'), k = document.createElement('small'), b = document.createElement('strong'), d = document.createElement('span');
+          a.href = it.u; k.textContent = it.k; b.textContent = it.t; d.textContent = it.d; a.append(k, b, d); li.append(a); list.append(li);
+        }
+      });
+      input.addEventListener('keydown', (e) => { if (e.key === 'Enter') { const a = list.querySelector('a'); if (a) location.href = a.href; } });
+    })();
+  </script>
   <footer class="site-footer">
     <div class="wrap">
       <img src={`${import.meta.env.BASE_URL}stickers/tiger.webp`} alt="" width="56" height="49" loading="lazy" />
@@ -96,6 +134,20 @@ const nav = [
   .logo { white-space:nowrap; font-weight:900; font-size:1.35rem; color:var(--text); text-decoration:none; letter-spacing:-.03em; }
   .logo .k { display:inline-block; background:linear-gradient(135deg, var(--accent), var(--lilac)); color:#fff; border-radius:10px; padding:0 8px; margin-right:2px; transform: rotate(-6deg); }
   .logo .heart { font-size:.8em; margin-left:2px; }
+  .right { display:flex; align-items:center; gap:8px; }
+  .search { position:relative; }
+  .sbtn { border:1.5px solid var(--line); background:#fff; width:34px; height:34px; border-radius:999px; cursor:pointer; font-size:.95rem; line-height:1; }
+  .sbtn:hover { border-color: var(--accent); }
+  .spanel { position:absolute; right:0; top:42px; width:min(420px, calc(100vw - 32px)); background:#fff; border:1.5px solid var(--line); border-radius:18px; box-shadow: 0 12px 40px rgba(80,40,80,.16); padding:10px; z-index:50; }
+  .spanel input { width:100%; background:#fff; color:var(--text); border:1.5px solid var(--line); border-radius:12px; padding:10px 12px; font:inherit; }
+  .sresults { list-style:none; margin:6px 0 0; padding:0; max-height:60vh; overflow:auto; }
+  .sresults a { display:block; padding:8px 10px; border-radius:12px; text-decoration:none; color:var(--text); line-height:1.35; }
+  .sresults a:hover { background: var(--accent-soft); }
+  .sresults small { display:block; color:var(--lilac); font-weight:700; font-size:.72rem; }
+  .sresults strong { display:block; font-size:.95rem; }
+  .sresults span { display:block; color:var(--muted); font-size:.8rem; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  @media (max-width: 560px) { .spanel { position:fixed; left:12px; right:12px; top:58px; width:auto; } }
+  .sresults .none { padding:10px; color:var(--muted); font-size:.9rem; }
   .lang { border:1.5px solid var(--line); background:#fff; padding:4px 12px; border-radius:999px; color:var(--text); text-decoration:none; font-size:.85rem; font-weight:600; }
   .topics { display:flex; gap:8px; overflow-x:auto; padding-bottom:10px; scrollbar-width:none; }
   .topics::-webkit-scrollbar { display:none; }

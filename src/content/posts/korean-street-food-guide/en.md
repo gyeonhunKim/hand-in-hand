@@ -3,7 +3,7 @@ title: "Korean Street Food Guide: 10 Things to Eat at a Korean Market (with Kore
 description: "Tteokbokki, eomuk, hotteok, gyeranppang, tornado potato… A Korean lists 10 street foods to try in Korea, what they are and how to order them."
 category: learn
 sticker: skewers
-pubDate: 2027-01-16T05:00:00Z
+pubDate: 2026-12-01T04:44:00Z
 ---
 Korean street food is cheap, fast and very good. Here are 10 to try, with the Korean names so you can order. 🍢
 

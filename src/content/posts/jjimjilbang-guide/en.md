@@ -3,7 +3,7 @@ title: "Jjimjilbang Guide: How to Visit a Korean Spa (Rules, Words & the Lamb-He
 description: "What is a jjimjilbang? A Korean explains how Korean bathhouses and spas work, the rules, what to eat inside and the famous lamb-head towel."
 category: learn
 sticker: tower
-pubDate: 2027-01-21T05:00:00Z
+pubDate: 2026-12-01T04:43:00Z
 ---
 A **찜질방** (*jjimjilbang*) is a Korean spa: hot baths, saunas, a big warm floor to nap on, snacks and TV. Many are open 24 hours. ♨️
 

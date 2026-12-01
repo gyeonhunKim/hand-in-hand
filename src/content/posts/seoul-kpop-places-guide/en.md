@@ -1,9 +1,9 @@
 ---
 title: "Seoul for K-pop Fans: Agency Buildings, Pop-up Stores & Fan Etiquette (A Korean's Guide)"
 description: "Going to Seoul as a K-pop fan? Where HYBE, SM, JYP and YG are, the KWANGYA store, pop-up stores in Seongsu, a one-day route, and the etiquette Korean fans expect, from a Korean."
-category: idols
+category: travel
 sticker: tower
-pubDate: 2026-12-13T05:00:00Z
+pubDate: 2026-12-01T04:46:00Z
 words: ["seongji", "gutjeu", "papeop"]
 sources:
   - { title: "The Korea Times: Ultimate BTS pilgrimage guide (2026)", url: "https://www.koreatimes.co.kr/entertainment/k-pop/20260313/ultimate-bts-pilgrimage-guide-every-landmark-worth-visiting-before-after-gwanghwamun" }

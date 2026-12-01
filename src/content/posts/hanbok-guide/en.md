@@ -3,7 +3,7 @@ title: "Hanbok Guide: Korean Traditional Clothes, Names of Each Part & Wearing O
 description: "What is hanbok? What are jeogori and chima? A Korean explains traditional Korean clothes, modern hanbok, and the tip that saves you money at Seoul's palaces."
 category: learn
 sticker: hanbok
-pubDate: 2027-01-19T05:00:00Z
+pubDate: 2026-12-01T04:42:00Z
 ---
 **한복** (*hanbok*) is Korean traditional clothing. You've seen it in every historical K-drama. 👘
 

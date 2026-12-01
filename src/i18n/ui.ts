@@ -14,7 +14,7 @@ export const ui = {
   en: {
     tagline: 'Your Korean chingu (friend) for everything K 💖 K-dramas, idols, K-beauty and music, explained by a real Korean in Europe. Plus a little Korean along the way.',
     heroTitle: 'Everything K, from your Korean chingu',
-    topics: { dramas: 'K-Dramas', beauty: 'K-Beauty', idols: 'Idols', music: 'Music', top5: 'Top 5', quiz: 'Quiz', learn: 'Learn Korean', events: 'K-Events' },
+    topics: { dramas: 'K-Dramas', beauty: 'K-Beauty', idols: 'Idols', music: 'Music', top5: 'Top 5', quiz: 'Quiz', learn: 'Learn Korean', travel: 'Korea Travel', events: 'K-Events' },
     quiz: { title: 'Daily Korean Quiz', lead: 'One new question every day. Keep your 🔥 streak alive!', meaning: 'What does this mean?', howToSay: 'How do you say this in Korean?', correct: 'Correct! 🎉', wrong: 'Not quite!', answer: 'Answer', streak: 'day streak', best: 'best', solved: 'solved', next: 'Next quiz in', share: 'Share my result', copied: 'Copied! Paste it anywhere 💖', practice: 'Practice more', learnMore: 'Learn this word →', day: 'Day', done: 'You did today\'s quiz!' },
     top5Title: 'Top 5, by a Korean',
     top5Lead: 'Short lists a real Korean would give you: slang, phrases and things to try. Use them on your Korean friends and watch them laugh.',
@@ -22,6 +22,7 @@ export const ui = {
       beauty: 'Korean makeup and skincare the way Koreans actually do it, with the Korean words you will see on the packaging.',
       idols: 'K-pop news, comebacks and awards, summarised by a Korean, with the fan words you need to know.',
       music: 'Song picks and what the lyrics and titles really mean. Learn a Korean word with every song.',
+      travel: 'Planning a trip to Korea? Itineraries, costs, transport, apps and the Korean you need, from a Korean who knows what tourists get wrong.',
     },
     latest: 'Latest',
     wordOfDay: 'Korean word of the day',
@@ -75,7 +76,7 @@ export const ui = {
   ko: {
     tagline: '한국인 친구가 알려주는 K-모든 것 💖 K-드라마, 아이돌, K-뷰티, 음악까지. 유럽 사는 진짜 한국인이 설명하고, 중간중간 한국어도 한 스푼.',
     heroTitle: '한국인 친구가 알려주는 K‑모든 것',
-    topics: { dramas: 'K-드라마', beauty: 'K-뷰티', idols: '아이돌', music: '음악', top5: 'TOP 5', quiz: '퀴즈', learn: '한국어', events: 'K-이벤트' },
+    topics: { dramas: 'K-드라마', beauty: 'K-뷰티', idols: '아이돌', music: '음악', top5: 'TOP 5', quiz: '퀴즈', learn: '한국어', travel: '한국 여행', events: 'K-이벤트' },
     quiz: { title: '오늘의 한국어 퀴즈', lead: '매일 새 문제 하나. 🔥 연속 기록을 이어가세요!', meaning: '이 말의 뜻은?', howToSay: '한국어로 뭐라고 할까요?', correct: '정답! 🎉', wrong: '아쉬워요!', answer: '정답', streak: '일 연속', best: '최고', solved: '맞힌 문제', next: '다음 퀴즈까지', share: '결과 공유하기', copied: '복사했어요! 어디든 붙여넣기 💖', practice: '더 풀어 보기', learnMore: '이 단어 배우기 →', day: 'Day', done: '오늘의 퀴즈 완료!' },
     top5Title: '한국인이 알려주는 TOP 5',
     top5Lead: '진짜 한국인이 골라 주는 짧은 리스트. 요즘 슬랭, 표현, 해 볼 만한 것들. 한국인 친구한테 써 보면 빵 터질걸요?',
@@ -83,6 +84,7 @@ export const ui = {
       beauty: '한국 사람이 실제로 하는 메이크업과 스킨케어. 화장품에 적힌 한국어까지 같이 알려 드려요.',
       idols: 'K-pop 소식, 컴백, 시상식을 한국인이 정리해요. 팬이라면 알아야 할 단어도 함께.',
       music: '노래 추천과 제목, 가사에 담긴 진짜 뜻. 노래 한 곡에 한국어 단어 하나씩.',
+      travel: '외국인 친구가 한국 여행을 온다면? 일정, 비용, 교통, 앱, 필요한 한국어까지. 외국인 친구에게 그대로 보내 주세요.',
     },
     latest: '최신 글',
     wordOfDay: '오늘의 한국어',

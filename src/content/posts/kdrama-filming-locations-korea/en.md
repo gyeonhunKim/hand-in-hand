@@ -1,0 +1,39 @@
+---
+title: "K-Drama Filming Locations in Korea You Can Actually Visit"
+description: "A Korean's list of K-drama filming locations you can visit in Korea: Goblin's Jumunjin breakwater, Hometown Cha-Cha-Cha's seaside town, Jeju, palaces, Nami Island and more."
+category: travel
+sticker: squid
+image: /photos/hometown-cha-cha-cha.webp
+pubDate: 2026-12-15T05:40:00Z
+---
+<p class="muted" style="font-size:.78rem">Photo: @seungmia, CC BY 3.0, via <a href="https://commons.wikimedia.org/wiki/File:Cheongha_Market.jpg">Wikimedia Commons</a> (Cheongha, Pohang)</p>
+
+Want to stand where your favourite characters stood? Here are places you can really visit. 🎬
+
+## Jumunjin Breakwater, Gangneung (Goblin)
+The breakwater where the famous red-scarf and buckwheat-flower scene was filmed. Fans still line up for the same photo. Gangneung is about 2 hours from Seoul by KTX. 👉 [Goblin review](/title/goblin/)
+
+## Cheongha, Pohang (Hometown Cha-Cha-Cha)
+The seaside town that became "Gongjin". Walk the market and the harbour. 👉 [Review](/title/hometown-cha-cha-cha/)
+
+## Jeju Island (When Life Gives You Tangerines and many more)
+Stone walls, tangerine farms and the sea. 👉 [Jeju guide](/posts/jeju-travel-guide/)
+
+## Palaces of Seoul (historical dramas)
+Many sageuk (historical dramas) feel like **Gyeongbokgung** and **Changdeokgung**. Rent a hanbok and you're in Kingdom. 👉 [Kingdom review](/title/kingdom/)
+
+## Nami Island (Winter Sonata)
+The tree-lined paths from the 2002 classic *Winter Sonata* (겨울연가), the drama that started the Korean Wave in Japan. Beautiful in autumn.
+
+## Busan
+From *Train to Busan* to many crime films, Busan's streets and sea are everywhere on screen. 👉 [Busan guide](/posts/busan-travel-guide/)
+
+## Tips
+- Filming spots are often real homes, shops and schools. Be respectful and quiet.
+- Search the drama name + **촬영지** (*chwaryeongji*, filming location) in Naver Map.
+
+<div class="kcorner">
+
+**촬영지** (*chwaryeongji*) = filming location. **여기가 촬영지예요?** = Is this the filming location?
+
+</div>

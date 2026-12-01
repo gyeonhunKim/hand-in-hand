@@ -1,7 +1,7 @@
 ---
 title: "Do Europeans Need a K-ETA for Korea in 2027? The Exemption Was Extended (Check Your Country)"
 description: "Planning a trip to Korea from Europe? South Korea reportedly extended the K-ETA exemption to 31 December 2027 for some countries. Which European passports are covered, what to do if yours isn't, plus Korean words for the airport."
-category: learn
+category: travel
 sticker: tower
 pubDate: 2026-11-30T23:00:00Z
 words: ["yeokgwon", "ipguk", "gonghang"]

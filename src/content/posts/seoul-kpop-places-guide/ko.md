@@ -1,9 +1,9 @@
 ---
 title: "외국인 K-pop 팬 친구의 서울 성지순례 가이드: 소속사, 팝업스토어, 팬 에티켓"
 description: "외국인 팬 친구가 서울에 온다면? 하이브, SM, JYP, YG 위치와 성수동 팝업, 꼭 알려 줘야 할 팬 에티켓."
-category: idols
+category: travel
 sticker: tower
-pubDate: 2026-12-13T05:00:00Z
+pubDate: 2026-12-01T04:46:00Z
 words: ["seongji", "gutjeu", "papeop"]
 sources:
   - { title: "코리아타임스: BTS 성지순례 가이드 (2026)", url: "https://www.koreatimes.co.kr/entertainment/k-pop/20260313/ultimate-bts-pilgrimage-guide-every-landmark-worth-visiting-before-after-gwanghwamun" }

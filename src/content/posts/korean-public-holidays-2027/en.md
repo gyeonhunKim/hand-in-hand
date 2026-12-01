@@ -3,7 +3,7 @@ title: "Korean Public Holidays 2027: Seollal, Chuseok, Hangeul Day & When to Avo
 description: "Planning a Korea trip in 2027? A Korean lists the public holidays, what Koreans do on each one, and why you should avoid travelling on Seollal and Chuseok."
 category: learn
 sticker: flag
-pubDate: 2027-01-08T05:00:00Z
+pubDate: 2026-12-01T04:41:00Z
 ---
 Planning a trip to Korea? Holidays matter: on **Seollal** and **Chuseok** the whole country travels home. 🗓️ (Dates below are for 2027; lunar holidays move every year and substitute holidays can be added, so always check an official calendar.)
 

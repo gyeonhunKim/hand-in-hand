@@ -4,7 +4,7 @@ description: "Going shopping in Korea (or at a Korean store in Europe)? Five phr
 category: learn
 series: top5
 sticker: pouch
-pubDate: 2027-01-17T05:00:00Z
+pubDate: 2026-12-01T04:45:00Z
 ---
 Shopping in Myeongdong, Hongdae or a K-beauty store? These five phrases cover almost everything. 🛍️
 
