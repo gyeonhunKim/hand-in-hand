@@ -341,5 +341,182 @@
   "also_en": "",
   "also_ko": "",
   "photo": "/photos/kto-itaewon-street.webp"
+ },
+ {
+  "key": "lovely",
+  "review": "lovely-runner",
+  "guide": "lovely-runner-filming-locations",
+  "en": "Lovely Runner",
+  "ko": "선재 업고 튀어",
+  "year": 2024,
+  "hue": 200,
+  "pin": [
+   37.287,
+   127.016
+  ],
+  "region_en": "Suwon (Haenggung-dong)",
+  "region_ko": "수원 (행궁동)",
+  "time_en": "Half a day, easy day trip from Seoul",
+  "time_ko": "반나절, 서울에서 당일치기",
+  "get_en": "Subway Line 1 or the Sinbundang Line to Suwon, then a bus or a 10-minute taxi to Haenggung-dong. About 1 hour from central Seoul.",
+  "get_ko": "지하철 1호선이나 신분당선으로 수원, 버스나 택시 10분이면 행궁동. 서울 시내에서 약 1시간.",
+  "intro_en": "Sun-jae and Im Sol’s time-travel love story turned Suwon’s old fortress neighbourhood into a pilgrimage. The best part: almost every spot is a short walk from the next.",
+  "intro_ko": "선재와 솔이의 타임슬립 로맨스 덕분에 수원 화성 옆 행궁동이 성지가 됐어요. 가장 좋은 점은 촬영지가 거의 다 걸어서 몇 분 거리라는 거예요.",
+  "spots": [
+   {
+    "en": "Im Sol’s house: Café Monte de",
+    "ko": "솔이네 집 (카페 몽테드)",
+    "area_en": "Haenggung-dong, Suwon",
+    "area_ko": "수원 행궁동",
+    "addr": "14 Hwaseomun-ro 48beon-gil, Paldal-gu, Suwon (수원시 팔달구 화서문로48번길 14)",
+    "scene_en": "Sol’s family home in the drama is a real café you can sit in. Sun-jae’s house, the one with the blue gate, is right across the alley.",
+    "scene_ko": "드라마 속 솔이네 집은 실제로 영업하는 카페예요. 파란 대문의 선재네 집이 바로 맞은편 골목에 있어요.",
+    "tip_en": "The café welcomes visitors. The blue-gate house is a private home: take your photo from the alley and keep your voice down.",
+    "tip_ko": "카페는 손님을 반겨요. 파란 대문 집은 실제 사람이 사는 집이니 골목에서만 사진 찍고 조용히 해 주세요."
+   },
+   {
+    "en": "Hwahongmun Gate",
+    "ko": "화홍문",
+    "area_en": "Suwon Hwaseong Fortress",
+    "area_ko": "수원 화성",
+    "addr": "Bukdong, Paldal-gu, Suwon (수원시 팔달구 북동 419)",
+    "scene_en": "The arched floodgate over Suwoncheon stream where Sun-jae confesses to Sol.",
+    "scene_ko": "수원천 위 무지개 모양 수문. 선재가 솔이에게 고백한 곳이에요.",
+    "tip_en": "Part of the Hwaseong Fortress walls (UNESCO World Heritage), free to walk. Lovely when it is lit up at night.",
+    "tip_ko": "유네스코 세계유산 수원 화성 성곽의 일부라 무료로 걸을 수 있어요. 밤에 조명이 켜지면 더 예뻐요."
+   },
+   {
+    "en": "Banghwasuryujeong Pavilion",
+    "ko": "방화수류정",
+    "area_en": "Suwon Hwaseong Fortress",
+    "area_ko": "수원 화성",
+    "addr": "44-6 Suwoncheon-ro 392beon-gil, Paldal-gu, Suwon (수원시 팔달구 수원천로392번길 44-6)",
+    "scene_en": "The pavilion above Yongyeon pond, where Sun-jae teaches Sol to ride a bike.",
+    "scene_ko": "용연 연못 위 정자. 선재가 솔이에게 자전거 타는 법을 가르쳐 준 곳이에요.",
+    "tip_en": "Two minutes from Hwahongmun. Locals picnic on the grass by the pond at sunset: bring snacks and join them.",
+    "tip_ko": "화홍문에서 2분 거리예요. 해 질 녘 연못가 잔디에서 동네 사람들이 피크닉을 해요. 간식 챙겨서 같이 앉아 보세요."
+   }
+  ],
+  "also_en": "Many other scenes were filmed in the alleys of **Haenggung-dong** itself (the cafés of “Haengnidan-gil”). Walk around and you will recognise corners from the drama.",
+  "also_ko": "다른 장면들도 **행궁동** 골목(행리단길 카페 거리)에서 많이 찍었어요. 걷다 보면 드라마 속 골목이 계속 보여요.",
+  "photo": "/photos/kto-banghwasuryujeong-night.webp"
+ },
+ {
+  "key": "queen",
+  "review": "queen-of-tears",
+  "guide": "queen-of-tears-filming-locations",
+  "en": "Queen of Tears",
+  "ko": "눈물의 여왕",
+  "year": 2024,
+  "hue": 290,
+  "pin": [
+   36.68,
+   128.12
+  ],
+  "region_en": "Mungyeong (and Germany)",
+  "region_ko": "문경 (그리고 독일)",
+  "time_en": "One full day in Mungyeong",
+  "time_ko": "문경 하루",
+  "get_en": "Intercity bus from Seoul’s Dong Seoul Terminal to Mungyeong or Jeomchon (about 2 hours), then a taxi. A rental car makes it much easier.",
+  "get_ko": "동서울터미널에서 문경이나 점촌행 시외버스(약 2시간), 그다음 택시. 렌터카가 훨씬 편해요.",
+  "intro_en": "Baek Hyun-woo’s hometown “Yongdu-ri” is not a real village name: it was filmed around Yongyeon-ri in Mungyeong, a mountain town in North Gyeongsang. The honeymoon scenes were filmed in Germany.",
+  "intro_ko": "백현우의 고향 \"용두리\"는 실제 지명이 아니에요. 경북 산골 도시 문경의 용연리 일대에서 찍었어요. 신혼여행 장면은 독일에서 촬영했어요.",
+  "spots": [
+   {
+    "en": "Gurangri Rail Bike",
+    "ko": "구랑리역 철로자전거",
+    "area_en": "Maseong-myeon, Mungyeong",
+    "area_ko": "문경 마성면",
+    "addr": "20 Gurang-ro, Maseong-myeon, Mungyeong (문경시 마성면 구랑로 20)",
+    "scene_en": "Hyun-woo and Hae-in’s date on an old railway, in episodes 13 and 14.",
+    "scene_ko": "13·14회 현우와 해인의 철로자전거 데이트 장면.",
+    "tip_en": "About 3.3 km each way through the valley. Book online in advance and check the closing day before you go (the line is closed one weekday).",
+    "tip_ko": "계곡을 따라 편도 약 3.3km. 온라인으로 미리 예약하고 휴무일을 꼭 확인하세요(평일 하루 쉬어요)."
+   },
+   {
+    "en": "Mungyeong Ecoworld",
+    "ko": "문경에코월드",
+    "area_en": "Gaeun-eup, Mungyeong",
+    "area_ko": "문경 가은읍",
+    "addr": "Gaeun-eup, Mungyeong (문경시 가은읍, 옛 석탄박물관·가은오픈세트장)",
+    "scene_en": "The “amusement park” where Hong Su-cheol and Cheon Da-hye spend a bittersweet day with their son.",
+    "scene_ko": "홍수철·천다혜 부부가 아들과 달콤쌉싸름한 하루를 보낸 \"놀이공원\".",
+    "tip_en": "It combines the old Coal Museum and a historical-drama open set, so you get two K-drama experiences in one ticket.",
+    "tip_ko": "옛 석탄박물관과 사극 오픈세트장을 합친 곳이라 표 한 장으로 드라마 체험 두 가지를 할 수 있어요."
+   },
+   {
+    "en": "Yongyeon-ri (“Yongdu-ri”)",
+    "ko": "용연리 (\"용두리\")",
+    "area_en": "Mungyeong-eup, Mungyeong",
+    "area_ko": "문경 문경읍",
+    "addr": "Yongyeon-ri, Mungyeong-eup, Mungyeong (문경시 문경읍 용연리)",
+    "scene_en": "The countryside of Hyun-woo’s hometown, where Hae-in learns village life.",
+    "scene_ko": "해인이 시골살이를 배우는 현우의 고향 풍경.",
+    "tip_en": "The famous Yongdu-ri supermarket was built for the drama and is not a real shop, so don’t expect to buy anything. Enjoy the valley views instead.",
+    "tip_ko": "유명한 용두리 슈퍼는 드라마용으로 만든 세트라 실제 가게가 아니에요. 대신 계곡 풍경을 즐기세요."
+   }
+  ],
+  "also_en": "The honeymoon and reunion scenes were filmed in **Germany**: Sanssouci Palace in Potsdam, Berlin Cathedral and the Neptune Fountain in Berlin, and the Eiserner Steg footbridge in Frankfurt. See our [K-drama filming locations in Europe](/posts/kdrama-filming-locations-europe/).",
+  "also_ko": "신혼여행과 재회 장면은 **독일**에서 찍었어요. 포츠담 상수시 궁전, 베를린 대성당과 넵튠 분수, 프랑크푸르트 아이제르너 슈테크 다리. [유럽 속 K-드라마 촬영지](/ko/posts/kdrama-filming-locations-europe/)도 보세요.",
+  "photo": "/photos/kto-mungyeong-saejae.webp"
+ },
+ {
+  "key": "cloy",
+  "review": "crash-landing-on-you",
+  "guide": "crash-landing-on-you-filming-locations",
+  "en": "Crash Landing on You",
+  "ko": "사랑의 불시착",
+  "year": 2019,
+  "hue": 350,
+  "pin": [
+   37.1,
+   127.77
+  ],
+  "region_en": "Chungju (and Switzerland)",
+  "region_ko": "충주 (그리고 스위스)",
+  "time_en": "Half a day in Chungju",
+  "time_ko": "충주 반나절",
+  "get_en": "Bus from Seoul to Chungju (about 1 hour 40 minutes), then a taxi to Binaeseom. In Switzerland, Iseltwald is about 20 minutes by bus from Interlaken Ost.",
+  "get_ko": "서울에서 충주까지 버스 약 1시간 40분, 택시로 비내섬. 스위스 이젤발트는 인터라켄 동역에서 버스로 약 20분.",
+  "intro_en": "The drama set in North Korea could not be filmed there, of course. The army scenes used river landscapes in Korea, and the most romantic scenes were filmed in Switzerland, which is good news if you live in Europe.",
+  "intro_ko": "북한이 배경인 드라마지만 당연히 북한에서 찍을 수는 없었죠. 군부대 장면은 한국의 강변 풍경에서, 가장 로맨틱한 장면은 스위스에서 찍었어요. 유럽에 산다면 반가운 소식이에요.",
+  "spots": [
+   {
+    "en": "Binaeseom Island",
+    "ko": "비내섬",
+    "area_en": "Angseong-myeon, Chungju",
+    "area_ko": "충주 앙성면",
+    "addr": "Jocheon-ri, Angseong-myeon, Chungju (충주시 앙성면 조천리)",
+    "scene_en": "A river island on the Namhangang whose reeds and grasslands appeared in the drama.",
+    "scene_ko": "드라마에 나온 남한강 하천섬. 억새와 갈대 들판이 펼쳐져요.",
+    "tip_en": "It is a protected wetland: park in the car park and walk in. Autumn, when the silver grass turns gold, is the best time.",
+    "tip_ko": "국가 내륙습지보호지역이라 차량은 못 들어가요. 주차장에 세우고 걸어 들어가세요. 억새가 물드는 가을이 가장 좋아요."
+   },
+   {
+    "en": "Iseltwald pier, Lake Brienz",
+    "ko": "이젤발트 선착장 (브리엔츠 호수)",
+    "area_en": "Bernese Oberland, Switzerland",
+    "area_ko": "스위스 베르너 오버란트",
+    "addr": "Iseltwald, Canton of Bern, Switzerland",
+    "scene_en": "Ri Jeong-hyeok plays the piano on the pier and Yoon Se-ri listens: the drama’s most famous scene.",
+    "scene_ko": "리정혁이 선착장에서 피아노를 치고 윤세리가 듣는, 드라마에서 가장 유명한 장면.",
+    "tip_en": "Since 2023 the village charges CHF 5 per person to walk on the pier (the village itself is free). Go early: tour groups arrive by late morning.",
+    "tip_ko": "2023년부터 선착장 입장료가 1인 5스위스프랑이에요(마을은 무료). 단체 관광객이 오전 늦게 몰려오니 일찍 가세요."
+   },
+   {
+    "en": "Sigriswil Panorama Bridge",
+    "ko": "시그리스빌 파노라마 다리",
+    "area_en": "Lake Thun, Switzerland",
+    "area_ko": "스위스 툰 호수",
+    "addr": "Sigriswil, Canton of Bern, Switzerland",
+    "scene_en": "The suspension bridge where Se-ri stands alone, years before she meets Jeong-hyeok.",
+    "scene_ko": "정혁을 만나기 몇 년 전, 세리가 홀로 서 있던 현수교.",
+    "tip_en": "Combine it with Iseltwald and the Grandhotel Giessbach (episode 9) for a one-day CLOY tour from Interlaken.",
+    "tip_ko": "이젤발트, 기스바흐 그랜드호텔(9회)과 묶으면 인터라켄에서 하루짜리 사랑의 불시착 투어가 돼요."
+   }
+  ],
+  "also_en": "Other Swiss locations include **Grandhotel Giessbach** and **Lake Lungern**. If you live in Europe, see our [K-drama filming locations in Europe](/posts/kdrama-filming-locations-europe/).",
+  "also_ko": "스위스의 다른 촬영지로 **기스바흐 그랜드호텔**과 **룽게른 호수**도 있어요. 유럽에 산다면 [유럽 속 K-드라마 촬영지](/ko/posts/kdrama-filming-locations-europe/)도 보세요.",
+  "photo": "/covers/title-crash-landing-on-you.jpg"
  }
 ]

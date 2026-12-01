@@ -784,5 +784,67 @@
    "ko": "디스커버 서울 패스 (롯데월드·N서울타워 등)",
    "link": "https://www.klook.com/en-US/activity/3819-discover-seoul-pass-seoul/"
   }
+ ],
+ "lovely-runner-filming-locations": [
+  {
+   "icon": "💳",
+   "en": "WOWPASS: prepaid card + T-money for transport",
+   "ko": "WOWPASS 선불카드 (교통카드 겸용)",
+   "link": "https://www.klook.com/en-US/activity/86208-wowpass-card-seoul/"
+  },
+  {
+   "icon": "🚄",
+   "en": "KTX & Korail tickets / KORAIL PASS",
+   "ko": "KTX·코레일 승차권 / 코레일 패스",
+   "link": "https://www.klook.com/korea-rail/"
+  }
+ ],
+ "queen-of-tears-filming-locations": [
+  {
+   "icon": "🚄",
+   "en": "KTX & Korail tickets / KORAIL PASS",
+   "ko": "KTX·코레일 승차권 / 코레일 패스",
+   "link": "https://www.klook.com/korea-rail/"
+  },
+  {
+   "icon": "💳",
+   "en": "WOWPASS: prepaid card + T-money for transport",
+   "ko": "WOWPASS 선불카드 (교통카드 겸용)",
+   "link": "https://www.klook.com/en-US/activity/86208-wowpass-card-seoul/"
+  }
+ ],
+ "crash-landing-on-you-filming-locations": [
+  {
+   "icon": "🇨🇭",
+   "en": "Crash Landing on You filming locations tour in Switzerland",
+   "ko": "스위스 사랑의 불시착 촬영지 투어",
+   "link": "https://www.klook.com/activity/133527-crash-landing-on-you-guided-private-tour-in-switzerland/"
+  },
+  {
+   "icon": "🚄",
+   "en": "KTX & Korail tickets / KORAIL PASS",
+   "ko": "KTX·코레일 승차권 / 코레일 패스",
+   "link": "https://www.klook.com/korea-rail/"
+  }
+ ],
+ "kdrama-filming-locations-europe": [
+  {
+   "icon": "🇨🇭",
+   "en": "Crash Landing on You filming locations tour in Switzerland",
+   "ko": "스위스 사랑의 불시착 촬영지 투어",
+   "link": "https://www.klook.com/activity/133527-crash-landing-on-you-guided-private-tour-in-switzerland/"
+  },
+  {
+   "icon": "🎬",
+   "en": "Goblin filming location tours & tickets",
+   "ko": "도깨비 촬영지 투어·입장권",
+   "link": "https://www.klook.com/destination/p60019401-drama-dokkaebi-filming-location"
+  },
+  {
+   "icon": "🚄",
+   "en": "KTX & Korail tickets / KORAIL PASS",
+   "ko": "KTX·코레일 승차권 / 코레일 패스",
+   "link": "https://www.klook.com/korea-rail/"
+  }
  ]
 }

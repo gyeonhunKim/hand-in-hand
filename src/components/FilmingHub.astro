@@ -44,7 +44,7 @@ const lead = en ? 'Where your favourite K-dramas were really filmed, how to get 
     <div class="cards">
       {list.map((f) => (
         <a class="card" href={href(lang, `posts/${f.guide}/`)}>
-          <span class="pic"><img src={f.photo} alt="" loading="lazy" width="1200" height="630" /><img class="ka" src={`/covers/title-${f.review}.jpg`} alt="" loading="lazy" width="1200" height="630" /></span>
+          <span class="pic"><img src={f.photo} alt="" loading="lazy" width="1200" height="630" />{!f.photo.startsWith('/covers/') && <img class="ka" src={`/covers/title-${f.review}.jpg`} alt="" loading="lazy" width="1200" height="630" />}</span>
           <span class="body">
             <small>{en ? f.region_en : f.region_ko} · {f.spots.length} {en ? 'spots' : '곳'}</small>
             <strong>{en ? f.en : f.ko}</strong>
@@ -53,6 +53,7 @@ const lead = en ? 'Where your favourite K-dramas were really filmed, how to get 
         </a>
       ))}
     </div>
+    <a class="eu" href={href(lang, 'posts/kdrama-filming-locations-europe/')}>🇪🇺 {en ? 'Live in Europe? Crash Landing on You and Queen of Tears were filmed in Switzerland and Germany →' : '유럽에 산다면? 사랑의 불시착은 스위스, 눈물의 여왕은 독일에서 찍었어요 →'}</a>
     <p class="credit">{en ? 'Location photos: Korea Tourism Organization (KOGL Type 1). Title art: KChingu.' : '촬영지 사진: 한국관광공사 (공공누리 제1유형). 타이틀 아트: KChingu.'}</p>
   </section>
 
@@ -91,6 +92,8 @@ const lead = en ? 'Where your favourite K-dramas were really filmed, how to get 
   .card small { color:var(--accent); font-weight:700; } .card strong { font-size:1.15rem; } .card .body > span { color:var(--muted); font-size:.92rem; }
   .card .pic { position:relative; display:block; }
   .card .pic .ka { position:absolute; right:10px; bottom:10px; width:38%; border-radius:8px; box-shadow:0 4px 14px rgba(0,0,0,.5); }
+  .eu { display:block; margin-top:16px; padding:12px 16px; border-radius:14px; background:#eef3ff; border:1px solid #cfdcff; font-weight:700; color:#1d3fa3; text-decoration:none; }
+  .eu:hover { border-color:#1d3fa3; }
   .credit { color: var(--muted); font-size:.8rem; margin-top:10px; }
   .tips ul { padding-left:1.1em; } .tips li { margin:6px 0; }
   @media (max-width:720px) { .fmap { grid-template-columns:1fr; } .fmap svg { max-width:360px; margin:0 auto; } }
