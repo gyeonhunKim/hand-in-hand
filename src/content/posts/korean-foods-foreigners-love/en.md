@@ -19,6 +19,9 @@ I've taken a lot of foreign friends out to eat in Korea, and their favourites ar
 | **잡채** (japchae) | glass noodles with vegetables | sweet, savoury and not spicy |
 
 ## 🍲 The "I didn't expect to love this"
+![Kimchi jjigae with tofu and spam in a stone pot](/photos/kc-kimchi-jjigae.webp)
+*Kimchi jjigae, the stew Koreans miss most abroad. Photo: KChingu.*
+
 - **순두부찌개** (soft tofu stew): arrives boiling, with an egg you crack in yourself.
 - **삼계탕** (ginseng chicken soup): a whole small chicken stuffed with rice; gentle and comforting.
 - **비빔밥** (bibimbap), especially **돌솥** (in a hot stone bowl) with the crispy rice at the bottom.

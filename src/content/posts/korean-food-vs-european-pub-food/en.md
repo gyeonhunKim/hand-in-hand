@@ -1,0 +1,65 @@
+---
+title: "Korean Food vs European Pub Food: A Korean's Honest Photo Comparison"
+description: "Bossam vs Czech ribs, kimchi jjigae vs a German pork chop, jjamppong vs a burger: a Korean living in Europe compares real meals from both sides, with photos, and explains what Europeans should try first in Korea."
+category: travel
+sticker: hanguk
+image: /photos/kc-bossam.webp
+pubDate: 2026-12-01T15:41:00Z
+---
+Living in Europe, I eat a lot of pub food. Going back to Korea, I eat everything I've missed. Here's an honest, photo-by-photo comparison of the two, and what I'd tell a European friend to order first in Korea. 🍽️
+
+*All photos were taken by KChingu.*
+
+## Pork, two ways
+![Korean bossam: sliced boiled pork with kimchi and sauce](/photos/kc-bossam.webp)
+*Korea: **bossam** (보쌈), soft boiled pork with fresh kimchi and a spicy sauce, plus a soju glass.*
+
+![Czech-style roasted pork ribs on a wooden board](/photos/kc-czech-ribs.webp)
+*Europe: roasted pork ribs in a Prague pub, with pickles, horseradish and mustard.*
+
+Both are pork with something sour on the side: kimchi in Korea, pickles and cabbage in Central Europe. The big difference: in Korea you **wrap** the pork in a leaf or with kimchi and eat it in one bite. Many Europeans love bossam because it's **not spicy unless you add the sauce**.
+
+![A Korean bossam delivery set with pork, garlic, chives, white kimchi and radish](/photos/kc-bossam-delivery.webp)
+*And in Korea, it can be **delivered**: a full set with roasted garlic, chives, white kimchi and pickled radish.*
+
+## Comfort food
+![Kimchi jjigae with tofu and spam](/photos/kc-kimchi-jjigae.webp)
+*Korea: **kimchi jjigae** (김치찌개) with tofu and spam, bubbling in a stone pot.*
+
+![A German pork chop with potato salad](/photos/kc-german-pork-potato-salad.webp)
+*Germany: a pork chop with potato salad and a cold beer.*
+
+European comfort food is often meat + potatoes. Korean comfort food is **a hot, spicy stew + rice**. Kimchi jjigae is what Koreans crave after a long trip abroad. Including me.
+
+## Noodles vs burgers
+![Jjamppong: spicy seafood noodle soup with prawns](/photos/kc-jjamppong.webp)
+*Korea: **jjamppong** (짬뽕), spicy seafood noodle soup with prawns and vegetables.*
+
+![A cheeseburger with fries](/photos/kc-prague-burger.webp)
+*Europe: a classic pub burger and fries.*
+
+Jjamppong is Korean-Chinese food, usually ordered with **jjajangmyeon** (black bean noodles): Koreans' eternal dilemma is "jjajang or jjamppong?". Many restaurants sell a half-half bowl (**짬짜면**) for people who can't decide.
+
+## And to drink?
+![A beer mug in a pub](/photos/kc-czech-beer-mug.webp)
+*Europe: beer is the main event.*
+
+In Europe, beer is the star. In Korea, drinks come **with food**: beer with fried chicken, soju with BBQ, makgeolli with pancakes on a rainy day. 👉 [Korean drinking etiquette](/posts/korean-drinking-etiquette/)
+
+<div class="localtip">
+
+What I'd tell a European friend to order first in Korea, based on what they already like:
+- **Love pub ribs and roast pork?** Try **bossam** or **Korean BBQ** (samgyeopsal).
+- **Love a cosy stew?** Try **kimchi jjigae** or **sundubu jjigae**.
+- **Love burgers and fries?** You'll love **Korean fried chicken** with beer.
+- **Love seafood?** Try **jjamppong**, then ganjang gejang if you're brave.
+
+👉 [15 Korean foods foreigners love](/posts/korean-foods-foreigners-love/)
+
+</div>
+
+<div class="kcorner">
+
+**짜장이냐 짬뽕이냐** (*jjajang-inya jjamppong-inya*) = jjajang or jjamppong? Koreans use it for any hard choice in life. 😄
+
+</div>
