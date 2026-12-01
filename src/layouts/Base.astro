@@ -20,12 +20,11 @@ const altUrl = altPath === null ? null : new URL(href(other, altPath ?? ''), Ast
 const ogImage = new URL(image ?? `${import.meta.env.BASE_URL}stickers/hanbok.webp`, Astro.site);
 const path = Astro.url.pathname;
 const nav = [
+  { key: 'travel', to: 'topics/travel/' },
   { key: 'learn', to: 'learn/' },
-  { key: 'correct', to: 'correct/' },
   { key: 'free', to: 'free/' },
   { key: 'kpop', to: 'topics/kpop/' },
   { key: 'dramas', to: 'dramas/' },
-  { key: 'travel', to: 'topics/travel/' },
   { key: 'top5', to: 'top5/' },
   { key: 'quiz', to: 'quiz/' },
   { key: 'news', to: 'news/' },
@@ -137,7 +136,7 @@ const nav = [
   <footer class="site-footer">
     <div class="wrap">
       <p>{t.footer}</p>
-      <p><a href={href(navLang, 'about/')}>{t.about}</a> · <a href={href(navLang, 'privacy/')}>{lang !== 'ko' ? 'Privacy' : '개인정보처리방침'}</a> · © {new Date().getFullYear()} {SITE_NAME}</p>
+      <p><a href={href(navLang, 'about/')}>{t.about}</a> · <a href={href(navLang, 'correct/')}>✍️ {t.topics.correct}</a> · <a href={href(navLang, 'privacy/')}>{lang !== 'ko' ? 'Privacy' : '개인정보처리방침'}</a> · © {new Date().getFullYear()} {SITE_NAME}</p>
     </div>
   </footer>
 </body>

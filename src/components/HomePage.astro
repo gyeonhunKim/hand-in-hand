@@ -68,7 +68,7 @@ for (const r of await getTitles(lang)) index[href(lang, `title/${r.id.split('/')
       <ul>
         <li>{en ? 'Korean the way Koreans really speak' : '한국인이 실제로 쓰는 한국어'}</li>
         <li>{en ? 'Explained for people outside Korea' : '외국인 눈높이로 설명'}</li>
-        <li>{en ? 'Free corrections of your Korean' : '무료 한국어 첨삭'}</li>
+        <li>{en ? 'Honest travel tips from a local' : '현지인의 솔직한 여행 팁'}</li>
       </ul>
     </aside>
   </section>
@@ -101,7 +101,7 @@ for (const r of await getTitles(lang)) index[href(lang, `title/${r.id.split('/')
           <p class="label">{t.wordOfDay}</p>
           <WordCard lang={lang} word={word} />
           <a class="btn quizbtn" href={href(lang, 'quiz/')}>{t.quiz.title} →</a>
-          <a class="btn ghost quizbtn" href={href(lang, 'correct/')}>✍️ {t.topics.correct} →</a>
+          <a class="minilink" href={href(lang, 'correct/')}>✍️ {t.topics.correct}</a>
         </div>
       )}
       <div class="grid g2">{learn.slice(0, 2).map((p) => <PostCard lang={lang} post={p} />)}</div>
@@ -207,6 +207,7 @@ for (const r of await getTitles(lang)) index[href(lang, `title/${r.id.split('/')
   .learnrow { display:grid; grid-template-columns: 340px 1fr; gap:16px; align-items:start; }
   .label { font-weight:800; margin:0 0 8px; color: var(--muted); font-size:.85rem; text-transform:uppercase; letter-spacing:.06em; }
   .quizbtn { display:inline-block; margin-top:12px; }
+  .minilink { display:block; margin-top:10px; font-size:.82rem; color: var(--muted); }
   .popular ol { padding-left: 1.3em; margin: 0; display: grid; gap: 8px; }
   .popular li { font-weight: 700; }
   .popular a { color: var(--text); text-decoration: none; }
