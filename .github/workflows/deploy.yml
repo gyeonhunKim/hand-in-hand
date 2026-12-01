@@ -122,6 +122,17 @@ jobs:
           fi
           echo "::error::Site is not reachable"; exit 1
 
+      - name: Report HTTPS status (www and certificates)
+        continue-on-error: true
+        run: |
+          for host in "$DOMAIN" "www.$DOMAIN"; do
+            echo "== $host"
+            getent hosts "$host" || echo "no DNS record for $host"
+            curl -sS -o /dev/null -m 15 -w "http  -> %{http_code} %{redirect_url}\n" "http://$host/" || true
+            curl -sS -o /dev/null -m 15 -w "https -> %{http_code} %{redirect_url}\n" "https://$host/" || true
+            echo | timeout 15 openssl s_client -connect "$host:443" -servername "$host" 2>/dev/null | openssl x509 -noout -subject -issuer -enddate 2>/dev/null || echo "no certificate for $host"
+          done
+
       - name: Check the API through the public address
         run: |
           for i in $(seq 1 10); do
