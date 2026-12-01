@@ -7,6 +7,9 @@
 2. https://developers.facebook.com → 내 앱 → 앱 만들기 → 인스타그램 관련 사용 사례 선택
 3. 앱 대시보드 → Instagram → "Instagram 로그인을 사용한 API 설정" → **액세스 토큰 생성** → 계정 추가 → 로그인 → 토큰 복사
    - 권한: instagram_business_basic, instagram_business_content_publish
+   - 토큰은 반드시 **IGAA**로 시작해야 해요. EAA로 시작하면 페이스북 토큰이라 안 돼요.
+   - "계정 추가"가 안 되면: 앱 역할 → 역할 → 사람 추가 → **Instagram 테스터**로 내 인스타 계정 추가 →
+     인스타 앱 → 설정 → 웹사이트 권한 → 앱 및 웹사이트 → **테스터 초대 수락** 후 다시 시도
 4. https://github.com/gyeonhunKim/hand-in-hand/settings/secrets/actions → New repository secret
    - Name: `IG_ACCESS_TOKEN` / Secret: 복사한 토큰
 
