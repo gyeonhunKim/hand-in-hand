@@ -7,3 +7,4 @@ api/**/bin/
 api/**/obj/
 __pycache__/
 *.zip
+public/covers/

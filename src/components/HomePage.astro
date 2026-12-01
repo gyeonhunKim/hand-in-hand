@@ -6,6 +6,8 @@ import TitleCard from './TitleCard.astro';
 import WordCard from './WordCard.astro';
 import EventList from './EventList.astro';
 import SpeakScript from './SpeakScript.astro';
+import NewsList from './NewsList.astro';
+import news from '../data/news.json';
 import { ui, href, type Lang } from '../i18n/ui';
 import { getPosts } from '../lib/posts';
 import { getTitles } from '../lib/titles';
@@ -21,7 +23,11 @@ const events = (await getUpcomingEvents()).slice(0, 3);
 const words = await getCollection('words');
 const day = Math.floor(Date.now() / 86_400_000);
 const word = words[day % words.length];
-const S = (n: string) => `${import.meta.env.BASE_URL}stickers/${n}.webp`;
+const P = (n: string) => `${import.meta.env.BASE_URL}photos/${n}.webp`;
+const now = process.env.SITE_NOW ? new Date(process.env.SITE_NOW) : new Date();
+const fresh = [...posts, ...reviews].filter((p) => now.getTime() - p.data.pubDate.getTime() < 86_400_000).length;
+const hasNews = ((news as any)[lang]?.length || (news as any).en?.length) > 0;
+const today = now.toLocaleDateString(lang === 'en' ? 'en-GB' : 'ko-KR', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'Europe/Budapest' });
 // Titles of every page that can receive reactions, so the popular box can label them.
 const index: Record<string, string> = {};
 for (const p of posts) index[href(lang, `posts/${p.id.split('/')[0]}/`)] = p.data.title;
@@ -30,59 +36,74 @@ for (const r of await getTitles(lang)) index[href(lang, `title/${r.id.split('/')
 <Base lang={lang} altPath="">
   <section class="hero">
     <div class="copy">
-      <p class="hi">{lang === 'en' ? '안녕! 👋 annyeong!' : '안녕! 👋 반가워요'}</p>
+      <p class="hi">{lang === 'en' ? '안녕 · annyeong' : '안녕 · 반가워요'}</p>
       <h1>{t.heroTitle}</h1>
       <p class="lead">{t.tagline}</p>
       <div class="cta">
-        <a class="btn" href={href(lang, 'top5/')}>🔥 {t.topics.top5}</a>
-        <a class="btn ghost" href={href(lang, 'learn/')}>📚 {t.topics.learn}</a>
+        <a class="btn" href={href(lang, 'dramas/')}>{t.topics.dramas}</a>
+        <a class="btn ghost" href={href(lang, 'topics/travel/')}>{t.topics.travel}</a>
+        <a class="btn ghost" href={href(lang, 'learn/')}>{t.topics.learn}</a>
       </div>
     </div>
-    <div class="stickers" aria-hidden="true">
-      <img class="s1" src={S('hanbok')} alt="" /><img class="s2" src={S('tower')} alt="" />
-      <img class="s3" src={S('tiger')} alt="" /><img class="s4" src={S('bibimbap')} alt="" />
-      <img class="s5" src={S('flag')} alt="" />
+    <div class="mosaic" aria-hidden="true">
+      <img class="m1" src={P('business-proposal')} alt="" />
+      <img class="m2" src={P('kingdom')} alt="" />
+      <img class="m3" src={P('when-life-gives-you-tangerines')} alt="" />
     </div>
   </section>
 
+  <div class="today">
+    <span class="date">{today}</span>
+    <span>{lang === 'en' ? `${fresh} new today` : `오늘 새 글 ${fresh}개`}</span>
+    <a href={href(lang, 'quiz/')}>{t.quiz.title} →</a>
+    {hasNews && <a href={href(lang, 'news/')}>{lang === 'en' ? 'K-News' : 'K-뉴스'} →</a>}
+  </div>
+
   {word && (
     <section class="wotd">
-      <h2>✨ {t.wordOfDay}</h2>
+      <h2>{t.wordOfDay}</h2>
       <WordCard lang={lang} word={word} />
-      <a class="btn quizbtn" href={href(lang, 'quiz/')}>🔥 {t.quiz.title} →</a>
+      <a class="btn quizbtn" href={href(lang, 'quiz/')}>{t.quiz.title} →</a>
     </section>
   )}
 
   <section class="popular" data-popular hidden>
-    <h2>🔥 {t.popular}</h2>
+    <h2>{t.popular}</h2>
     <ol data-popular-list></ol>
     <script type="application/json" data-index set:html={JSON.stringify(index)} />
   </section>
 
   {top5.length > 0 && (
     <section>
-      <h2>🔥 {t.top5Title} <a class="see" href={href(lang, 'top5/')}>{t.seeAll}</a></h2>
+      <h2>{t.top5Title} <a class="see" href={href(lang, 'top5/')}>{t.seeAll}</a></h2>
       <div class="grid">{top5.map((p) => <PostCard lang={lang} post={p} />)}</div>
     </section>
   )}
 
   {latest.length > 0 && (
     <section>
-      <h2>💖 {t.latest}</h2>
+      <h2>{t.latest}</h2>
       <div class="grid">{latest.map((p) => <PostCard lang={lang} post={p} />)}</div>
+    </section>
+  )}
+
+  {hasNews && (
+    <section>
+      <h2>{lang === 'en' ? 'K-News today' : '오늘의 K-뉴스'} <a class="see" href={href(lang, 'news/')}>{t.seeAll}</a></h2>
+      <NewsList lang={lang} limit={6} />
     </section>
   )}
 
   {reviews.length > 0 && (
     <section>
-      <h2>🎬 {t.topics.dramas} <a class="see" href={href(lang, 'dramas/')}>{t.seeAll}</a></h2>
+      <h2>{lang === 'en' ? 'Latest reviews' : '최신 리뷰'} <a class="see" href={href(lang, 'dramas/')}>{t.seeAll}</a></h2>
       <div class="grid">{reviews.map((e) => <TitleCard lang={lang} entry={e} services={[]} />)}</div>
     </section>
   )}
 
   {events.length > 0 && (
     <section>
-      <h2>🎉 {t.upcoming} <a class="see" href={href(lang, 'events/')}>{t.seeAll}</a></h2>
+      <h2>{t.upcoming} <a class="see" href={href(lang, 'events/')}>{t.seeAll}</a></h2>
       <EventList lang={lang} events={events} />
     </section>
   )}
@@ -107,21 +128,19 @@ for (const r of await getTitles(lang)) index[href(lang, `title/${r.id.split('/')
   }
 </script>
 <style>
-  .hero { position:relative; display:grid; grid-template-columns: 1.2fr 1fr; gap:10px; align-items:center; margin:24px 0 8px; padding:34px; border-radius:32px;
-    background: radial-gradient(circle at 85% 20%, #fff 0, transparent 40%), linear-gradient(135deg, #ffd9e6 0%, #e9e1ff 55%, #d9f5ee 100%); overflow:hidden; }
-  .hi { font-weight:800; color: var(--accent); margin:0; }
+  .hero { display:grid; grid-template-columns: 1.1fr 1fr; gap:28px; align-items:center; margin:28px 0 12px; }
+  .hi { font-weight:800; color: var(--accent); margin:0; letter-spacing:.04em; font-size:.9rem; }
   .hero h1 { margin: 6px 0 10px; }
-  .lead { color:#5b4f66; font-size:1.08rem; margin:0; }
-  .cta { display:flex; gap:10px; flex-wrap:wrap; margin-top:18px; }
-  .btn { background: var(--accent); color:#fff; text-decoration:none; font-weight:800; padding:11px 18px; border-radius:999px; box-shadow: 0 6px 18px rgba(255,79,134,.3); }
-  .btn.ghost { background:#fff; color: var(--text); box-shadow:none; border:1.5px solid var(--line); }
-  .stickers { position:relative; height:280px; }
-  .stickers img { position:absolute; height:auto; filter: drop-shadow(0 6px 10px rgba(80,40,80,.12)); animation: bob 4s ease-in-out infinite; }
-  .s1 { width:42%; left:30%; top:12%; } .s2 { width:28%; left:2%; top:0; animation-delay:.6s !important; }
-  .s3 { width:32%; right:0; top:2%; animation-delay:1.2s !important; } .s4 { width:28%; left:4%; bottom:0; animation-delay:1.8s !important; }
-  .s5 { width:30%; right:4%; bottom:2%; animation-delay:.9s !important; }
-  @keyframes bob { 0%,100% { transform: translateY(0) rotate(-2deg); } 50% { transform: translateY(-8px) rotate(2deg); } }
-  @media (prefers-reduced-motion: reduce) { .stickers img { animation: none; } }
+  .lead { color: var(--muted); font-size:1.05rem; margin:0; }
+  .cta { display:flex; gap:8px; flex-wrap:wrap; margin-top:18px; }
+  .btn { background: var(--text); color:#fff; text-decoration:none; font-weight:700; padding:10px 16px; border-radius:8px; font-size:.95rem; }
+  .btn.ghost { background:#fff; color: var(--text); border:1px solid var(--line); }
+  .mosaic { display:grid; grid-template-columns: 1.3fr 1fr; grid-template-rows: 1fr 1fr; gap:8px; height:300px; }
+  .mosaic img { width:100%; height:100%; object-fit:cover; border-radius:10px; }
+  .m1 { grid-row: span 2; }
+  .today { display:flex; flex-wrap:wrap; gap:6px 18px; align-items:center; padding:10px 14px; margin: 8px 0 0; background:#fff; border:1px solid var(--line); border-radius:10px; font-size:.9rem; }
+  .today .date { font-weight:800; }
+  .today a { font-weight:700; text-decoration:none; }
   .wotd { max-width: 420px; }
   .quizbtn { display:inline-block; margin-top:14px; }
   .popular ol { padding-left: 1.3em; margin: 0; display: grid; gap: 8px; }
@@ -131,5 +150,5 @@ for (const r of await getTitles(lang)) index[href(lang, `title/${r.id.split('/')
   .popular :global(.pmeta) { color: var(--muted); font-weight: 500; font-size: .9rem; }
   .see { font-size:.9rem; font-weight:700; margin-left:8px; text-decoration:none; }
   .grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap:16px; }
-  @media (max-width: 760px) { .hero { grid-template-columns: 1fr; padding:24px; } .stickers { height:200px; } }
+  @media (max-width: 760px) { .hero { grid-template-columns: 1fr; } .mosaic { height:200px; } }
 </style>

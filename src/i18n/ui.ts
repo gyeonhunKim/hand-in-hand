@@ -12,7 +12,7 @@ export const ADSENSE_CLIENT = 'ca-pub-8008642036768846';
 
 export const ui = {
   en: {
-    tagline: 'Your Korean chingu (friend) for everything K 💖 K-dramas, idols, K-beauty and music, explained by a real Korean in Europe. Plus a little Korean along the way.',
+    tagline: 'Your Korean chingu (friend) for everything K: K-dramas, idols, K-beauty and music, explained by a real Korean in Europe. Plus a little Korean along the way.',
     heroTitle: 'Everything K, from your Korean chingu',
     topics: { dramas: 'K-Dramas', beauty: 'K-Beauty', idols: 'Idols', music: 'Music', top5: 'Top 5', quiz: 'Quiz', learn: 'Learn Korean', travel: 'Korea Travel', events: 'K-Events' },
     quiz: { title: 'Daily Korean Quiz', lead: 'One new question every day. Keep your 🔥 streak alive!', meaning: 'What does this mean?', howToSay: 'How do you say this in Korean?', correct: 'Correct! 🎉', wrong: 'Not quite!', answer: 'Answer', streak: 'day streak', best: 'best', solved: 'solved', next: 'Next quiz in', share: 'Share my result', copied: 'Copied! Paste it anywhere 💖', practice: 'Practice more', learnMore: 'Learn this word →', day: 'Day', done: 'You did today\'s quiz!' },
@@ -74,7 +74,7 @@ export const ui = {
     eventsNote: 'Dates and details can change. Always check the official page before you go.',
   },
   ko: {
-    tagline: '한국인 친구가 알려주는 K-모든 것 💖 K-드라마, 아이돌, K-뷰티, 음악까지. 유럽 사는 진짜 한국인이 설명하고, 중간중간 한국어도 한 스푼.',
+    tagline: '한국인 친구가 알려주는 K-모든 것. K-드라마, 아이돌, K-뷰티, 음악까지. 유럽 사는 진짜 한국인이 설명하고, 중간중간 한국어도 한 스푼.',
     heroTitle: '한국인 친구가 알려주는 K‑모든 것',
     topics: { dramas: 'K-드라마', beauty: 'K-뷰티', idols: '아이돌', music: '음악', top5: 'TOP 5', quiz: '퀴즈', learn: '한국어', travel: '한국 여행', events: 'K-이벤트' },
     quiz: { title: '오늘의 한국어 퀴즈', lead: '매일 새 문제 하나. 🔥 연속 기록을 이어가세요!', meaning: '이 말의 뜻은?', howToSay: '한국어로 뭐라고 할까요?', correct: '정답! 🎉', wrong: '아쉬워요!', answer: '정답', streak: '일 연속', best: '최고', solved: '맞힌 문제', next: '다음 퀴즈까지', share: '결과 공유하기', copied: '복사했어요! 어디든 붙여넣기 💖', practice: '더 풀어 보기', learnMore: '이 단어 배우기 →', day: 'Day', done: '오늘의 퀴즈 완료!' },

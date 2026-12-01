@@ -1,0 +1,35 @@
+---
+// Latest K-entertainment headlines (fetched at build time, see tools/fetch_news.py).
+// We only show the headline and link to the original article.
+import news from '../data/news.json';
+import type { Lang } from '../i18n/ui';
+interface Props { lang: Lang; limit?: number }
+const { lang, limit = 6 } = Astro.props;
+const n = news as any;
+const items: { title: string; link: string; source: string; date: string }[] = ((n[lang]?.length ? n[lang] : n.en) ?? []).slice(0, limit);
+---
+{items.length > 0 && (
+  <ul class="news">
+    {items.map((i) => (
+      <li>
+        <a href={i.link} target="_blank" rel="noopener nofollow">{i.title}</a>
+        <span class="meta"><b>{i.source}</b> · <time datetime={i.date} data-ago>{i.date.slice(0, 10)}</time></span>
+      </li>
+    ))}
+  </ul>
+)}
+<script>
+  const rtf = new Intl.RelativeTimeFormat(document.documentElement.lang, { numeric: 'auto' });
+  for (const el of document.querySelectorAll<HTMLTimeElement>('time[data-ago]')) {
+    const mins = Math.round((Date.parse(el.dateTime) - Date.now()) / 60000);
+    el.textContent = Math.abs(mins) < 60 ? rtf.format(mins, 'minute') : Math.abs(mins) < 1440 ? rtf.format(Math.round(mins / 60), 'hour') : rtf.format(Math.round(mins / 1440), 'day');
+  }
+</script>
+<style>
+  .news { list-style:none; margin:0; padding:0; border-top:1px solid var(--line); }
+  .news li { padding:12px 0; border-bottom:1px solid var(--line); display:flex; flex-direction:column; gap:2px; }
+  .news a { color: var(--text); text-decoration:none; font-weight:700; line-height:1.4; }
+  .news a:hover { color: var(--accent); }
+  .meta { color: var(--muted); font-size:.8rem; }
+  .meta b { color: var(--lilac); font-weight:700; }
+</style>

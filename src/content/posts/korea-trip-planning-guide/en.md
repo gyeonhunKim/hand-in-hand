@@ -3,11 +3,8 @@ title: "First Trip to Korea: The Complete Planning Guide (from a Korean)"
 description: "Planning your first trip to Korea? A Korean explains when to go, how many days you need, entry (K-ETA), money, phone data, transport, apps, etiquette and the mistakes tourists make."
 category: travel
 sticker: palace
-image: /photos/business-proposal.webp
 pubDate: 2026-12-01T05:30:00Z
 ---
-<p class="muted" style="font-size:.78rem">Photo: mauveine.kim (edited by Ox1997cow), CC0, via <a href="https://commons.wikimedia.org/wiki/File:Cyberpunk_Seoul_View.jpg">Wikimedia Commons</a></p>
-
 Your Korean chingu's checklist for a first trip to Korea. Save it! ✈️🇰🇷
 
 ## 1. When to go

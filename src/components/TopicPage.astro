@@ -14,20 +14,14 @@ const path = topic === 'top5' ? 'top5/' : `topics/${topic}/`;
 <Base lang={lang} title={title} description={lead} altPath={path}>
   <section class={`thero ${topic}`}>
     <div><h1>{title}</h1><p>{lead}</p></div>
-    <img src={`${import.meta.env.BASE_URL}stickers/${sticker}.webp`} alt="" width="150" />
   </section>
   {posts.length
     ? <div class="grid">{posts.map((p) => <PostCard lang={lang} post={p} />)}</div>
     : <p class="muted">{lang === 'en' ? 'New posts are coming soon!' : '곧 새 글이 올라와요!'}</p>}
 </Base>
 <style>
-  .thero { display:grid; grid-template-columns: 1fr 150px; gap:20px; align-items:center; margin:24px 0; padding:26px; border-radius:28px; background: linear-gradient(135deg, #ffe3ec, #efe9ff); }
-  .thero.music { background: linear-gradient(135deg, #e6f7ff, #efe9ff); }
-  .thero.idols { background: linear-gradient(135deg, #fff1d6, #ffe3ec); }
-  .thero.travel { background: linear-gradient(135deg, #dff6ee, #e6f0ff); }
-  .thero.top5 { background: linear-gradient(135deg, #e6f0ff, #ffe3ec); }
+  .thero { margin:28px 0 20px; padding:0 0 18px; border-bottom:1px solid var(--line); }
   .thero h1 { margin: 0 0 6px; } .thero p { margin:0; color: var(--muted); font-size:1.05rem; }
-  .thero img { width:150px; height:auto; transform: rotate(-5deg); }
   .grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap:16px; }
   @media (max-width: 640px) { .thero { grid-template-columns: 1fr 90px; padding:18px; } .thero img { width:90px; } }
 </style>

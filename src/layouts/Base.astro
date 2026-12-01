@@ -29,7 +29,7 @@ const nav = [
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>{fullTitle}</title>
   <meta name="description" content={description} />
-  <meta name="theme-color" content="#fff5f8" />
+  <meta name="theme-color" content="#faf8f6" />
   <link rel="canonical" href={canonical} />
   <link rel="alternate" hreflang={lang} href={canonical} />
   {altUrl && <link rel="alternate" hreflang={other} href={altUrl} />}
@@ -38,7 +38,7 @@ const nav = [
   <meta property="og:type" content="website" />
   <meta property="og:url" content={canonical} />
   <meta property="og:image" content={ogImage} />
-  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" href={`${import.meta.env.BASE_URL}favicon.svg`} type="image/svg+xml" />
   {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
   {import.meta.env.PROD && <script async is:inline src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT}`} crossorigin="anonymous"></script>}
@@ -53,7 +53,7 @@ const nav = [
 <body>
   <header class="site-header">
     <div class="wrap bar">
-      <a class="logo" href={href(lang)}><span class="k">K</span>chingu<span class="heart">💖</span></a>
+      <a class="logo" href={href(lang)}><span class="k">K</span>chingu</a>
       <div class="right">
         <div class="search" id="search">
           <button type="button" class="sbtn" aria-label={lang === 'en' ? 'Search' : '검색'} aria-expanded="false">🔍</button>
@@ -69,10 +69,7 @@ const nav = [
       {nav.map((n) => {
         const to = href(lang, n.to);
         return (
-          <a href={to} class:list={['topic', { active: path.startsWith(to) }]}>
-            <img src={`${import.meta.env.BASE_URL}stickers/${n.sticker}.webp`} alt="" width="26" height="26" loading="lazy" />
-            {t.topics[n.key]}
-          </a>
+          <a href={to} class:list={['topic', { active: path.startsWith(to) }]}>{t.topics[n.key]}</a>
         );
       })}
     </nav>
@@ -108,7 +105,6 @@ const nav = [
   </script>
   <footer class="site-footer">
     <div class="wrap">
-      <img src={`${import.meta.env.BASE_URL}stickers/tiger.webp`} alt="" width="56" height="49" loading="lazy" />
       <p>{t.footer}</p>
       <p><a href={href(lang, 'about/')}>{t.about}</a> · <a href={href(lang, 'privacy/')}>{lang === 'en' ? 'Privacy' : '개인정보처리방침'}</a> · © {new Date().getFullYear()} {SITE_NAME}</p>
     </div>
@@ -117,10 +113,10 @@ const nav = [
 </html>
 <style is:global>
   :root {
-    --bg:#fff5f8; --bg2:#f7f0ff; --panel:#ffffff; --text:#2b2233; --muted:#8b7f93; --line:#f1e2ea;
-    --accent:#ff4f86; --accent-soft:#ffe3ec; --lilac:#8b7bff; --mint:#2fc3a0; --gold:#ffb21e;
-    --shadow: 0 6px 24px rgba(255, 79, 134, .10);
-    --radius: 20px;
+    --bg:#faf8f6; --bg2:#f1eeea; --panel:#ffffff; --text:#1c1a1f; --muted:#726c76; --line:#e6e1dc;
+    --accent:#e0344f; --accent-soft:#fbe6e9; --lilac:#4f55c9; --mint:#1f9e80; --gold:#e8a316;
+    --shadow: 0 8px 28px rgba(20, 16, 24, .08);
+    --radius: 12px;
   }
   * { box-sizing: border-box; }
   html { -webkit-text-size-adjust: 100%; }
@@ -129,11 +125,10 @@ const nav = [
     line-height:1.7; word-break: keep-all; overflow-wrap: break-word; }
   a { color: var(--accent); }
   .wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
-  .site-header { position:sticky; top:0; z-index:20; background:rgba(255,245,248,.88); backdrop-filter: blur(10px); border-bottom:1px solid var(--line); }
+  .site-header { position:sticky; top:0; z-index:20; background:rgba(250,248,246,.92); backdrop-filter: blur(10px); border-bottom:1px solid var(--line); }
   .bar { display:flex; justify-content:space-between; align-items:center; padding-top:12px; padding-bottom:6px; }
   .logo { white-space:nowrap; font-weight:900; font-size:1.35rem; color:var(--text); text-decoration:none; letter-spacing:-.03em; }
-  .logo .k { display:inline-block; background:linear-gradient(135deg, var(--accent), var(--lilac)); color:#fff; border-radius:10px; padding:0 8px; margin-right:2px; transform: rotate(-6deg); }
-  .logo .heart { font-size:.8em; margin-left:2px; }
+  .logo .k { display:inline-block; background: var(--accent); color:#fff; border-radius:6px; padding:0 7px; margin-right:3px; }
   .right { display:flex; align-items:center; gap:8px; }
   .search { position:relative; }
   .sbtn { border:1.5px solid var(--line); background:#fff; width:34px; height:34px; border-radius:999px; cursor:pointer; font-size:.95rem; line-height:1; }
@@ -148,17 +143,15 @@ const nav = [
   .sresults span { display:block; color:var(--muted); font-size:.8rem; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
   @media (max-width: 560px) { .spanel { position:fixed; left:12px; right:12px; top:58px; width:auto; } }
   .sresults .none { padding:10px; color:var(--muted); font-size:.9rem; }
-  .lang { border:1.5px solid var(--line); background:#fff; padding:4px 12px; border-radius:999px; color:var(--text); text-decoration:none; font-size:.85rem; font-weight:600; }
-  .topics { display:flex; gap:8px; overflow-x:auto; padding-bottom:10px; scrollbar-width:none; }
+  .lang { border:1px solid var(--line); background:#fff; padding:4px 12px; border-radius:999px; color:var(--text); text-decoration:none; font-size:.85rem; font-weight:600; }
+  .topics { display:flex; gap:0; overflow-x:auto; padding-bottom:4px; scrollbar-width:none; }
   .topics::-webkit-scrollbar { display:none; }
-  .topic { display:flex; align-items:center; gap:6px; white-space:nowrap; padding:6px 12px 6px 8px; border-radius:999px; background:#fff; border:1.5px solid var(--line);
-    color:var(--text); text-decoration:none; font-weight:700; font-size:.88rem; transition: transform .15s, border-color .15s; }
-  .topic img { width:26px; height:26px; object-fit:contain; }
+  .topic { white-space:nowrap; padding:6px 2px; margin-right:14px; color:var(--muted); text-decoration:none; font-weight:700; font-size:.92rem; border-bottom:2px solid transparent; }
   /* small stickers inside articles: <img class="inline-sticker" src="/stickers/…"> */
   .inline-sticker { float:right; width:96px; height:auto; margin:0 0 8px 14px; transform: rotate(4deg); filter: drop-shadow(0 4px 8px rgba(80,40,80,.12)); }
   @media (max-width: 560px) { .inline-sticker { width:72px; } }
-  .topic:hover { transform: translateY(-1px); border-color: var(--accent); }
-  .topic.active { background: var(--accent-soft); border-color: var(--accent); }
+  .topic:hover { color: var(--text); }
+  .topic.active { color: var(--text); border-bottom-color: var(--accent); }
   .site-footer { margin-top:72px; padding:28px 0 48px; background: var(--bg2); color:var(--muted); font-size:.88rem; text-align:center; }
   .site-footer img { width:56px; height:auto; }
   h1 { font-size: clamp(1.7rem, 4.2vw, 2.6rem); line-height:1.25; letter-spacing:-.03em; font-weight:900; }
@@ -169,7 +162,7 @@ const nav = [
   select, input[type=search] { background:#fff; color:var(--text); border:1.5px solid var(--line); border-radius:14px; padding:11px 14px; font:inherit; }
   select:focus, input:focus { outline: 3px solid var(--accent-soft); border-color: var(--accent); }
   /* Korean corner box usable inside any markdown post: <div class="kcorner">…</div> */
-  .kcorner { background: linear-gradient(135deg, #fff, var(--bg2)); border:2px dashed #d9d0ff; border-radius: var(--radius); padding: 6px 18px 10px; margin: 24px 0; }
+  .kcorner { background: #fff; border:1px solid var(--line); border-left:4px solid var(--lilac); border-radius: var(--radius); padding: 6px 18px 10px; margin: 24px 0; }
   .kcorner::before { content: "📚 Korean corner · 한국어 한 스푼"; display:block; font-weight:800; color: var(--lilac); font-size:.85rem; margin-top:10px; }
   .kcorner strong[lang="ko"], .kcorner b { font-size:1.15em; }
 </style>

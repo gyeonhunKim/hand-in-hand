@@ -1,0 +1,16 @@
+---
+import Base from '../layouts/Base.astro';
+import NewsList from './NewsList.astro';
+import type { Lang } from '../i18n/ui';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const title = lang === 'en' ? 'K-News: latest K-drama, K-pop & Korea headlines' : 'K-뉴스: 오늘의 K-드라마, K-pop, 한국 소식';
+const lead = lang === 'en'
+  ? 'The latest headlines from Korean and K-entertainment news sites, updated several times a day. Click a headline to read the full story on the original site.'
+  : '한국 연예·문화 뉴스 헤드라인을 하루 여러 번 모아요. 제목을 누르면 원문 기사로 이동해요.';
+---
+<Base lang={lang} title={title} description={lead} altPath="news/">
+  <h1>{title}</h1>
+  <p class="muted">{lead}</p>
+  <NewsList lang={lang} limit={30} />
+</Base>

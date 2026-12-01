@@ -3,11 +3,8 @@ title: "외국인 친구에게 보내 주는 첫 한국 여행 가이드"
 description: "한국 여행을 처음 오는 외국인 친구에게 그대로 보내 주세요. 시기, 일정, 입국(K-ETA), 돈, 데이터, 교통, 앱, 예절까지."
 category: travel
 sticker: palace
-image: /photos/business-proposal.webp
 pubDate: 2026-12-01T05:30:00Z
 ---
-<p class="muted" style="font-size:.78rem">사진: mauveine.kim (edited by Ox1997cow), CC0, via <a href="https://commons.wikimedia.org/wiki/File:Cyberpunk_Seoul_View.jpg">Wikimedia Commons</a></p>
-
 외국인 친구가 한국에 온다고 하면 이 글 하나만 보내 주세요. ✈️🇰🇷
 
 - **시기**: 4월(벚꽃), 10월~11월 초(단풍)가 최고. 여름은 덥고 장마, 겨울은 춥지만 길거리 음식의 계절. **설날과 추석**은 피하기.
