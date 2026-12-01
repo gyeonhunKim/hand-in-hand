@@ -4,7 +4,7 @@ description: "Body Parts in Korean: a free chart by a native Korean with Hangul,
 category: learn
 sticker: hanguk
 image: /infographics/korean-body-parts.png
-pubDate: 2026-12-01T06:00:00Z
+pubDate: 2026-12-01T05:01:00Z
 ---
 
 Point and say it in Korean! Save the chart, share it with your study group, and practise out loud. 🔊

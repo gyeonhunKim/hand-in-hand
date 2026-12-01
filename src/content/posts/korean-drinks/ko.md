@@ -4,7 +4,7 @@ description: "한국인이 직접 만든 무료 단어표: Drinks in Korean. 외
 category: learn
 sticker: bubbletea
 image: /infographics/korean-drinks.png
-pubDate: 2026-12-01T06:20:00Z
+pubDate: 2026-12-01T05:03:00Z
 ---
 
 외국인 친구에게 이 단어표를 그대로 보내 주세요. 💖

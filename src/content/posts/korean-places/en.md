@@ -4,7 +4,7 @@ description: "Places in Korean: a free chart by a native Korean with Hangul, pro
 category: learn
 sticker: tower
 image: /infographics/korean-places.png
-pubDate: 2026-12-01T06:40:00Z
+pubDate: 2026-12-01T05:05:00Z
 ---
 
 Where are you going? Save the chart, share it with your study group, and practise out loud. 🔊

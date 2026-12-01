@@ -4,7 +4,7 @@ description: "Drinks in Korean: a free chart by a native Korean with Hangul, pro
 category: learn
 sticker: bubbletea
 image: /infographics/korean-drinks.png
-pubDate: 2026-12-01T06:20:00Z
+pubDate: 2026-12-01T05:03:00Z
 ---
 
 Order your drink in Korean Save the chart, share it with your study group, and practise out loud. 🔊

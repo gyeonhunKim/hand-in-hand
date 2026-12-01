@@ -4,7 +4,7 @@ description: "Animals in Korean: a free chart by a native Korean with Hangul, pr
 category: learn
 sticker: tiger
 image: /infographics/korean-animals.png
-pubDate: 2026-12-01T06:10:00Z
+pubDate: 2026-12-01T05:02:00Z
 ---
 
 Which one is your favourite? Save the chart, share it with your study group, and practise out loud. 🔊

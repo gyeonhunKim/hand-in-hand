@@ -4,7 +4,7 @@ description: "한국인이 직접 만든 무료 단어표: Places in Korean. 외
 category: learn
 sticker: tower
 image: /infographics/korean-places.png
-pubDate: 2026-12-01T06:40:00Z
+pubDate: 2026-12-01T05:05:00Z
 ---
 
 외국인 친구에게 이 단어표를 그대로 보내 주세요. 💖

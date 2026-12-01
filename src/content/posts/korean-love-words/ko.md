@@ -4,7 +4,7 @@ description: "한국인이 직접 만든 무료 단어표: Love Words in Korean.
 category: learn
 sticker: beauty/cat
 image: /infographics/korean-love-words.png
-pubDate: 2026-12-01T06:50:00Z
+pubDate: 2026-12-01T05:06:00Z
 ---
 
 외국인 친구에게 이 단어표를 그대로 보내 주세요. 💖

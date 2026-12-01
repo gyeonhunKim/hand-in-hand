@@ -4,7 +4,7 @@ description: "Love Words in Korean: a free chart by a native Korean with Hangul,
 category: learn
 sticker: beauty/cat
 image: /infographics/korean-love-words.png
-pubDate: 2026-12-01T06:50:00Z
+pubDate: 2026-12-01T05:06:00Z
 ---
 
 For your crush, your partner, your bias Save the chart, share it with your study group, and practise out loud. 🔊

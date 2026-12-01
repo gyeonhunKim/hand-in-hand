@@ -4,7 +4,7 @@ description: "한국인이 직접 만든 무료 단어표: Body Parts in Korean.
 category: learn
 sticker: hanguk
 image: /infographics/korean-body-parts.png
-pubDate: 2026-12-01T06:00:00Z
+pubDate: 2026-12-01T05:01:00Z
 ---
 
 외국인 친구에게 이 단어표를 그대로 보내 주세요. 💖

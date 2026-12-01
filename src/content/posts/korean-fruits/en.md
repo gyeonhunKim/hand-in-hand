@@ -4,7 +4,7 @@ description: "Fruits in Korean: a free chart by a native Korean with Hangul, pro
 category: learn
 sticker: bibimbap
 image: /infographics/korean-fruits.png
-pubDate: 2026-12-01T06:30:00Z
+pubDate: 2026-12-01T05:04:00Z
 ---
 
 Sweet words for sweet chingus Save the chart, share it with your study group, and practise out loud. 🔊
