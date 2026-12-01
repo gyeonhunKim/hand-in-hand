@@ -20,13 +20,13 @@ pubDate: 2026-12-01T18:50:00Z
 
 ## ❄️ 냉면
 - <a href="https://link.coupang.com/a/i8u2ZnbyBU" rel="sponsored nofollow noopener" target="_blank">둥지냉면 비빔냉면</a>
-- <a href="https://www.coupang.com/vp/products/2439939" rel="sponsored nofollow noopener" target="_blank">둥지냉면 동치미 물냉면</a>
+- <a href="https://link.coupang.com/a/i8u4aqGNAy" rel="sponsored nofollow noopener" target="_blank">둥지냉면 동치미 물냉면</a>
 
 해외에서 여름에 한국 냉면만 한 게 없어요. 가볍기도 하고요.
 
 ## 🌶️ 떡볶이 세트
 - <a href="https://www.coupang.com/vp/products/8411110424" rel="sponsored nofollow noopener" target="_blank">국대떡볶이 실온보관 밀떡</a>: 냉장 안 해도 돼서 캐리어에 딱이에요.
-- <a href="https://www.coupang.com/vp/products/8926243401" rel="sponsored nofollow noopener" target="_blank">엽떡 스타일 떡볶이 분말 소스</a>: 물과 떡만 넣으면 집에서 그 맛.
+- <a href="https://link.coupang.com/a/i8u6g8UZ6y" rel="sponsored nofollow noopener" target="_blank">엽떡 스타일 떡볶이 분말 소스</a>: 물과 떡만 넣으면 집에서 그 맛.
 
 ## 🥣 즉석국 (비장의 무기)
 - <a href="https://www.coupang.com/vp/products/9067739113" rel="sponsored nofollow noopener" target="_blank">오뚜기 블럭국 3종 세트</a>: 미역국, 북엇국, 시래기된장국. 뜨거운 물만 부으면 끝.
