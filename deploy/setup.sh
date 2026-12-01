@@ -27,11 +27,16 @@ SITE_BLOCK="    encode gzip
         rewrite * /404.html
         file_server
     }
+    header Strict-Transport-Security \"max-age=31536000\"
     header /_astro/* Cache-Control \"public, max-age=31536000, immutable\""
 
 {
   echo "$DOMAIN {"
   echo "$SITE_BLOCK"
+  echo "}"
+  # Someone typing the bare server IP gets sent to the real (HTTPS) address.
+  echo "http://$MY_IP {"
+  echo "    redir https://$DOMAIN{uri} permanent"
   echo "}"
   echo "www.$DOMAIN {"
   echo "    redir https://$DOMAIN{uri} permanent"
