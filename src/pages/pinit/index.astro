@@ -1,0 +1,37 @@
+---
+// Owner tool: pin any post to Pinterest right now. Each button opens Pinterest's own "create Pin" dialog
+// with the 2:3 pin image, link and description filled in; you only choose the board and press Save.
+import Base from '../../layouts/Base.astro';
+import { getPosts, postSlug } from '../../lib/posts';
+import { href } from '../../i18n/ui';
+const site = 'https://kchingu.net';
+const BOARD: Record<string, string> = { travel: 'Korea Travel Tips', learn: 'Learn Korean' };
+const posts = (await getPosts('en')).map((p) => {
+  const slug = postSlug(p.id);
+  const url = `${site}${href('en', `posts/${slug}/`)}?utm_source=pinterest&utm_medium=social`;
+  const media = `${site}/pins/${slug}.jpg`;
+  const pin = `https://www.pinterest.com/pin/create/button/?url=${encodeURIComponent(url)}&media=${encodeURIComponent(media)}&description=${encodeURIComponent(p.data.title + ' | ' + p.data.description)}`;
+  return { slug, title: p.data.title, media, pin, board: BOARD[p.data.category] ?? 'K-Pop, K-Drama & K-Beauty' };
+});
+---
+<Base lang="en" title="Pin to Pinterest" noindex>
+  <h1>📌 Pin to Pinterest</h1>
+  <p class="muted">Press <b>Pin it</b>, choose the board shown, press <b>Save</b>. Start with the travel ones. (Only for you; this page is hidden from search.)</p>
+  <div class="pins">
+    {posts.map((p) => (
+      <div class="pin">
+        <img src={`/pins/${p.slug}.jpg`} alt="" loading="lazy" width="200" height="300" />
+        <p class="t">{p.title}</p>
+        <p class="b">→ {p.board}</p>
+        <a class="go" href={p.pin} target="_blank" rel="noopener">📌 Pin it</a>
+      </div>
+    ))}
+  </div>
+</Base>
+<style>
+  .pins { display:grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap:14px; margin-top:16px; }
+  .pin { background:#fff; border:1px solid var(--line); border-radius:14px; padding:10px; display:flex; flex-direction:column; }
+  .pin img { width:100%; height:auto; border-radius:10px; background:#eee; aspect-ratio:2/3; object-fit:cover; }
+  .t { font-size:.85rem; font-weight:700; margin:8px 0 2px; flex:1; } .b { font-size:.75rem; color:var(--muted); margin:0 0 8px; }
+  .go { text-align:center; background:#e60023; color:#fff; font-weight:800; border-radius:999px; padding:7px; text-decoration:none; }
+</style>

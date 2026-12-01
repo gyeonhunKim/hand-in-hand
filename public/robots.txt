@@ -2,6 +2,7 @@ User-agent: *
 Allow: /
 Disallow: /admin/
 Disallow: /social/
+Disallow: /pinit/
 Disallow: /correct/result/
 
 # AI assistants and AI search are welcome (they help people find KChingu)
