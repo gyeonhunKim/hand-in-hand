@@ -36,7 +36,8 @@ const lead = en
         {langs.map(([l, name]) => (
           <tr><td>{name}</td>
             <td><a href={`${B}downloads/korean-word-charts-${l}.pdf`} download>PDF</a></td>
-            <td><a href={`${B}downloads/korean-word-charts-${l}.zip`} download>ZIP (PNG)</a></td></tr>
+            <td><a href={`${B}downloads/korean-word-charts-${l}.zip`} download>ZIP (PNG)</a></td>
+            <td>{l !== 'en' && <a href={`${B}free/${l}/`}>{en ? 'Page →' : '페이지 →'}</a>}</td></tr>
         ))}
       </table>
       <p><a href={href(lang, 'posts/korean-word-charts/')}>{en ? 'See every chart online →' : '온라인으로 모두 보기 →'}</a></p>

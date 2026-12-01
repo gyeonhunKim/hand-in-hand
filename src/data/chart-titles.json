@@ -1,0 +1,520 @@
+{
+"en": {
+"korean-feelings": {
+"title": "Korean Feelings",
+"sub": "How are you feeling today?"
+},
+"kdrama-reactions": {
+"title": "K-Drama Reactions",
+"sub": "You hear these in every episode"
+},
+"survival-korean": {
+"title": "Survival Korean",
+"sub": "9 phrases for your first trip to Korea"
+},
+"korean-food": {
+"title": "Korean Food Words",
+"sub": "What to order in Korea"
+},
+"kpop-fan-words": {
+"title": "K-pop Fan Words",
+"sub": "Talk like a Korean fan"
+},
+"korean-numbers-sino": {
+"title": "Korean Numbers (1)",
+"sub": "Sino-Korean: prices, dates, phone numbers"
+},
+"korean-numbers-native": {
+"title": "Korean Numbers (2)",
+"sub": "Native Korean: counting things & age"
+},
+"korean-days-of-the-week": {
+"title": "Days of the Week",
+"sub": "Each day is named after an element!"
+},
+"korean-family-words": {
+"title": "Korean Family Words",
+"sub": "Who is who in a Korean family"
+},
+"korean-colors": {
+"title": "Korean Colours",
+"sub": "What is your favourite colour?"
+},
+"korean-weather": {
+"title": "Korean Weather Words",
+"sub": "How's the weather where you are?"
+},
+"korean-slang-2026": {
+"title": "Korean Slang 2026",
+"sub": "What young Koreans actually say"
+},
+"korean-body-parts": {
+"title": "Body Parts in Korean",
+"sub": "Point and say it in Korean!"
+},
+"korean-animals": {
+"title": "Animals in Korean",
+"sub": "Which one is your favourite?"
+},
+"korean-drinks": {
+"title": "Drinks in Korean",
+"sub": "Order your drink in Korean"
+},
+"korean-fruits": {
+"title": "Fruits in Korean",
+"sub": "Sweet words for sweet chingus"
+},
+"korean-places": {
+"title": "Places in Korean",
+"sub": "Where are you going?"
+},
+"korean-love-words": {
+"title": "Love Words in Korean",
+"sub": "For your crush, your partner, your bias 💕"
+}
+},
+"es": {
+"korean-feelings": {
+"title": "Emociones en coreano",
+"sub": "¿Cómo te sientes hoy?"
+},
+"kdrama-reactions": {
+"title": "Reacciones de K-drama",
+"sub": "Las oyes en cada episodio"
+},
+"survival-korean": {
+"title": "Coreano para viajar",
+"sub": "9 frases para tu primer viaje a Corea"
+},
+"korean-food": {
+"title": "Comida coreana",
+"sub": "Qué pedir en Corea"
+},
+"kpop-fan-words": {
+"title": "Palabras de fans del K-pop",
+"sub": "Habla como un fan coreano"
+},
+"korean-numbers-sino": {
+"title": "Números coreanos (1)",
+"sub": "Sino-coreanos: precios, fechas, teléfonos"
+},
+"korean-numbers-native": {
+"title": "Números coreanos (2)",
+"sub": "Coreanos nativos: contar cosas y la edad"
+},
+"korean-days-of-the-week": {
+"title": "Días de la semana",
+"sub": "¡Cada día lleva el nombre de un elemento!"
+},
+"korean-family-words": {
+"title": "La familia en coreano",
+"sub": "Quién es quién en una familia coreana"
+},
+"korean-colors": {
+"title": "Colores en coreano",
+"sub": "¿Cuál es tu color favorito?"
+},
+"korean-weather": {
+"title": "El tiempo en coreano",
+"sub": "¿Qué tiempo hace donde estás?"
+},
+"korean-slang-2026": {
+"title": "Jerga coreana 2026",
+"sub": "Lo que de verdad dicen los jóvenes coreanos"
+},
+"korean-body-parts": {
+"title": "Partes del cuerpo",
+"sub": "¡Señala y dilo en coreano!"
+},
+"korean-animals": {
+"title": "Animales en coreano",
+"sub": "¿Cuál es tu favorito?"
+},
+"korean-drinks": {
+"title": "Bebidas en coreano",
+"sub": "Pide tu bebida en coreano"
+},
+"korean-fruits": {
+"title": "Frutas en coreano",
+"sub": "Palabras dulces para chingus dulces"
+},
+"korean-places": {
+"title": "Lugares en coreano",
+"sub": "¿A dónde vas?"
+},
+"korean-love-words": {
+"title": "Palabras de amor en coreano",
+"sub": "Para tu crush, tu pareja o tu bias 💕"
+}
+},
+"id": {
+"korean-feelings": {
+"title": "Perasaan dalam Bahasa Korea",
+"sub": "Bagaimana perasaanmu hari ini?"
+},
+"kdrama-reactions": {
+"title": "Reaksi K-Drama",
+"sub": "Selalu muncul di setiap episode"
+},
+"survival-korean": {
+"title": "Bahasa Korea untuk Traveling",
+"sub": "9 kalimat untuk perjalanan pertamamu ke Korea"
+},
+"korean-food": {
+"title": "Makanan Korea",
+"sub": "Apa yang dipesan di Korea"
+},
+"kpop-fan-words": {
+"title": "Kosakata Fans K-pop",
+"sub": "Ngobrol seperti fans Korea"
+},
+"korean-numbers-sino": {
+"title": "Angka Korea (1)",
+"sub": "Sino-Korea: harga, tanggal, nomor telepon"
+},
+"korean-numbers-native": {
+"title": "Angka Korea (2)",
+"sub": "Korea asli: menghitung benda & umur"
+},
+"korean-days-of-the-week": {
+"title": "Nama Hari",
+"sub": "Setiap hari dinamai dari unsur alam!"
+},
+"korean-family-words": {
+"title": "Keluarga dalam Bahasa Korea",
+"sub": "Siapa siapa di keluarga Korea"
+},
+"korean-colors": {
+"title": "Warna dalam Bahasa Korea",
+"sub": "Apa warna favoritmu?"
+},
+"korean-weather": {
+"title": "Cuaca dalam Bahasa Korea",
+"sub": "Bagaimana cuaca di tempatmu?"
+},
+"korean-slang-2026": {
+"title": "Slang Korea 2026",
+"sub": "Yang benar-benar diucapkan anak muda Korea"
+},
+"korean-body-parts": {
+"title": "Anggota Tubuh",
+"sub": "Tunjuk dan sebut dalam bahasa Korea!"
+},
+"korean-animals": {
+"title": "Hewan dalam Bahasa Korea",
+"sub": "Mana favoritmu?"
+},
+"korean-drinks": {
+"title": "Minuman dalam Bahasa Korea",
+"sub": "Pesan minuman dalam bahasa Korea"
+},
+"korean-fruits": {
+"title": "Buah dalam Bahasa Korea",
+"sub": "Kata manis untuk chingu manis"
+},
+"korean-places": {
+"title": "Tempat dalam Bahasa Korea",
+"sub": "Mau ke mana?"
+},
+"korean-love-words": {
+"title": "Kata Cinta dalam Bahasa Korea",
+"sub": "Untuk gebetan, pasangan, atau bias-mu 💕"
+}
+},
+"pt": {
+"korean-feelings": {
+"title": "Sentimentos em coreano",
+"sub": "Como você está se sentindo hoje?"
+},
+"kdrama-reactions": {
+"title": "Reações de K-drama",
+"sub": "Você ouve em todo episódio"
+},
+"survival-korean": {
+"title": "Coreano para viagem",
+"sub": "9 frases para sua primeira viagem à Coreia"
+},
+"korean-food": {
+"title": "Comida coreana",
+"sub": "O que pedir na Coreia"
+},
+"kpop-fan-words": {
+"title": "Palavras de fã de K-pop",
+"sub": "Fale como um fã coreano"
+},
+"korean-numbers-sino": {
+"title": "Números coreanos (1)",
+"sub": "Sino-coreanos: preços, datas, telefones"
+},
+"korean-numbers-native": {
+"title": "Números coreanos (2)",
+"sub": "Coreanos nativos: contar coisas e idade"
+},
+"korean-days-of-the-week": {
+"title": "Dias da semana",
+"sub": "Cada dia tem o nome de um elemento!"
+},
+"korean-family-words": {
+"title": "Família em coreano",
+"sub": "Quem é quem numa família coreana"
+},
+"korean-colors": {
+"title": "Cores em coreano",
+"sub": "Qual é a sua cor favorita?"
+},
+"korean-weather": {
+"title": "O tempo em coreano",
+"sub": "Como está o tempo aí?"
+},
+"korean-slang-2026": {
+"title": "Gírias coreanas 2026",
+"sub": "O que os jovens coreanos realmente dizem"
+},
+"korean-body-parts": {
+"title": "Partes do corpo",
+"sub": "Aponte e diga em coreano!"
+},
+"korean-animals": {
+"title": "Animais em coreano",
+"sub": "Qual é o seu favorito?"
+},
+"korean-drinks": {
+"title": "Bebidas em coreano",
+"sub": "Peça sua bebida em coreano"
+},
+"korean-fruits": {
+"title": "Frutas em coreano",
+"sub": "Palavras doces para chingus doces"
+},
+"korean-places": {
+"title": "Lugares em coreano",
+"sub": "Aonde você vai?"
+},
+"korean-love-words": {
+"title": "Palavras de amor em coreano",
+"sub": "Para o crush, o mozão ou o bias 💕"
+}
+},
+"hu": {
+"korean-feelings": {
+"title": "Érzelmek koreaiul",
+"sub": "Hogy érzed magad ma?"
+},
+"kdrama-reactions": {
+"title": "K-dráma reakciók",
+"sub": "Minden részben hallod őket"
+},
+"survival-korean": {
+"title": "Túlélő koreai",
+"sub": "9 mondat az első koreai utadhoz"
+},
+"korean-food": {
+"title": "Koreai ételek",
+"sub": "Mit rendelj Koreában"
+},
+"kpop-fan-words": {
+"title": "K-pop rajongói szavak",
+"sub": "Beszélj úgy, mint egy koreai rajongó"
+},
+"korean-numbers-sino": {
+"title": "Koreai számok (1)",
+"sub": "Kínai eredetű: árak, dátumok, telefonszámok"
+},
+"korean-numbers-native": {
+"title": "Koreai számok (2)",
+"sub": "Koreai eredetű: számolás és életkor"
+},
+"korean-days-of-the-week": {
+"title": "A hét napjai",
+"sub": "Minden nap egy elemről kapta a nevét!"
+},
+"korean-family-words": {
+"title": "Család koreaiul",
+"sub": "Ki kicsoda egy koreai családban"
+},
+"korean-colors": {
+"title": "Színek koreaiul",
+"sub": "Mi a kedvenc színed?"
+},
+"korean-weather": {
+"title": "Időjárás koreaiul",
+"sub": "Milyen az idő nálad?"
+},
+"korean-slang-2026": {
+"title": "Koreai szleng 2026",
+"sub": "Amit a fiatal koreaiak tényleg mondanak"
+},
+"korean-body-parts": {
+"title": "Testrészek koreaiul",
+"sub": "Mutasd és mondd koreaiul!"
+},
+"korean-animals": {
+"title": "Állatok koreaiul",
+"sub": "Melyik a kedvenced?"
+},
+"korean-drinks": {
+"title": "Italok koreaiul",
+"sub": "Rendelj koreaiul!"
+},
+"korean-fruits": {
+"title": "Gyümölcsök koreaiul",
+"sub": "Édes szavak édes chinguknak"
+},
+"korean-places": {
+"title": "Helyek koreaiul",
+"sub": "Hová mész?"
+},
+"korean-love-words": {
+"title": "Szerelmes szavak koreaiul",
+"sub": "A crushodnak, a párodnak, a biasodnak 💕"
+}
+},
+"de": {
+"korean-feelings": {
+"title": "Gefühle auf Koreanisch",
+"sub": "Wie fühlst du dich heute?"
+},
+"kdrama-reactions": {
+"title": "K-Drama-Reaktionen",
+"sub": "Die hörst du in jeder Folge"
+},
+"survival-korean": {
+"title": "Koreanisch für die Reise",
+"sub": "9 Sätze für deine erste Korea-Reise"
+},
+"korean-food": {
+"title": "Koreanisches Essen",
+"sub": "Was du in Korea bestellen solltest"
+},
+"kpop-fan-words": {
+"title": "K-Pop-Fan-Wörter",
+"sub": "Sprich wie koreanische Fans"
+},
+"korean-numbers-sino": {
+"title": "Koreanische Zahlen (1)",
+"sub": "Sino-koreanisch: Preise, Daten, Telefonnummern"
+},
+"korean-numbers-native": {
+"title": "Koreanische Zahlen (2)",
+"sub": "Rein koreanisch: Dinge zählen & Alter"
+},
+"korean-days-of-the-week": {
+"title": "Wochentage",
+"sub": "Jeder Tag ist nach einem Element benannt!"
+},
+"korean-family-words": {
+"title": "Familie auf Koreanisch",
+"sub": "Wer ist wer in einer koreanischen Familie"
+},
+"korean-colors": {
+"title": "Farben auf Koreanisch",
+"sub": "Was ist deine Lieblingsfarbe?"
+},
+"korean-weather": {
+"title": "Wetter auf Koreanisch",
+"sub": "Wie ist das Wetter bei dir?"
+},
+"korean-slang-2026": {
+"title": "Koreanischer Slang 2026",
+"sub": "Was junge Leute in Korea wirklich sagen"
+},
+"korean-body-parts": {
+"title": "Körperteile auf Koreanisch",
+"sub": "Zeig drauf und sag es auf Koreanisch!"
+},
+"korean-animals": {
+"title": "Tiere auf Koreanisch",
+"sub": "Welches ist dein Lieblingstier?"
+},
+"korean-drinks": {
+"title": "Getränke auf Koreanisch",
+"sub": "Bestell dein Getränk auf Koreanisch"
+},
+"korean-fruits": {
+"title": "Obst auf Koreanisch",
+"sub": "Süße Wörter für süße Chingus"
+},
+"korean-places": {
+"title": "Orte auf Koreanisch",
+"sub": "Wohin gehst du?"
+},
+"korean-love-words": {
+"title": "Liebeswörter auf Koreanisch",
+"sub": "Für deinen Crush, Partner oder Bias 💕"
+}
+},
+"fr": {
+"korean-feelings": {
+"title": "Les émotions en coréen",
+"sub": "Comment tu te sens aujourd'hui ?"
+},
+"kdrama-reactions": {
+"title": "Réactions de K-drama",
+"sub": "Tu les entends à chaque épisode"
+},
+"survival-korean": {
+"title": "Le coréen de survie",
+"sub": "9 phrases pour ton premier voyage en Corée"
+},
+"korean-food": {
+"title": "La cuisine coréenne",
+"sub": "Quoi commander en Corée"
+},
+"kpop-fan-words": {
+"title": "Le vocabulaire des fans de K-pop",
+"sub": "Parle comme les fans coréens"
+},
+"korean-numbers-sino": {
+"title": "Les nombres coréens (1)",
+"sub": "Sino-coréens : prix, dates, téléphones"
+},
+"korean-numbers-native": {
+"title": "Les nombres coréens (2)",
+"sub": "Coréens natifs : compter et dire son âge"
+},
+"korean-days-of-the-week": {
+"title": "Les jours de la semaine",
+"sub": "Chaque jour porte le nom d'un élément !"
+},
+"korean-family-words": {
+"title": "La famille en coréen",
+"sub": "Qui est qui dans une famille coréenne"
+},
+"korean-colors": {
+"title": "Les couleurs en coréen",
+"sub": "Quelle est ta couleur préférée ?"
+},
+"korean-weather": {
+"title": "La météo en coréen",
+"sub": "Quel temps fait-il chez toi ?"
+},
+"korean-slang-2026": {
+"title": "L'argot coréen 2026",
+"sub": "Ce que disent vraiment les jeunes en Corée"
+},
+"korean-body-parts": {
+"title": "Les parties du corps",
+"sub": "Montre du doigt et dis-le en coréen !"
+},
+"korean-animals": {
+"title": "Les animaux en coréen",
+"sub": "Lequel est ton préféré ?"
+},
+"korean-drinks": {
+"title": "Les boissons en coréen",
+"sub": "Commande ta boisson en coréen"
+},
+"korean-fruits": {
+"title": "Les fruits en coréen",
+"sub": "Des mots doux pour des chingus doux"
+},
+"korean-places": {
+"title": "Les lieux en coréen",
+"sub": "Tu vas où ?"
+},
+"korean-love-words": {
+"title": "Les mots d'amour en coréen",
+"sub": "Pour ton crush, ton chéri ou ton bias 💕"
+}
+}
+}

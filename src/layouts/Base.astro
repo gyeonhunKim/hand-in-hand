@@ -1,8 +1,8 @@
 ---
 import 'pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css';
 import { SITE_NAME, ADSENSE_CLIENT, ui, href, type Lang } from '../i18n/ui';
-interface Props { lang: Lang; title?: string; description?: string; altPath?: string | null; jsonLd?: object; image?: string; noindex?: boolean }
-const { lang, title, description = ui[lang].tagline, altPath = '', jsonLd, image, noindex = false } = Astro.props;
+interface Props { lang: Lang; title?: string; description?: string; altPath?: string | null; jsonLd?: object; image?: string; noindex?: boolean; htmlLang?: string }
+const { lang, title, description = ui[lang].tagline, altPath = '', jsonLd, image, noindex = false, htmlLang } = Astro.props;
 const t = ui[lang];
 const fullTitle = title ? `${title} | ${SITE_NAME}` : `${SITE_NAME} — ${lang === 'en' ? 'Learn Korean, K-pop, K-dramas & Korea travel, from a Korean' : '한국인이 알려 주는 한국어, K-pop, K-드라마, 한국 여행'}`;
 const other: Lang = lang === 'en' ? 'ko' : 'en';
@@ -25,7 +25,7 @@ const nav = [
 ] as const;
 ---
 <!doctype html>
-<html lang={lang}>
+<html lang={htmlLang ?? lang}>
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -34,7 +34,7 @@ const nav = [
   <meta name="theme-color" content="#faf8f6" />
   {noindex && <meta name="robots" content="noindex" />}
   <link rel="canonical" href={canonical} />
-  <link rel="alternate" hreflang={lang} href={canonical} />
+  <link rel="alternate" hreflang={htmlLang ?? lang} href={canonical} />
   {altUrl && <link rel="alternate" hreflang={other} href={altUrl} />}
   <meta property="og:title" content={fullTitle} />
   <meta property="og:description" content={description} />

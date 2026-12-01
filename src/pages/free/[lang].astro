@@ -1,0 +1,46 @@
+---
+// Landing page per language for the free word charts (Spanish, Portuguese, French, German, Hungarian, Indonesian).
+import Base from '../../layouts/Base.astro';
+import ShareBar from '../../components/ShareBar.astro';
+import pages from '../../data/free-pages.json';
+import titles from '../../data/chart-titles.json';
+export function getStaticPaths() { return Object.keys(pages).map((lang) => ({ params: { lang } })); }
+const l = Astro.params.lang as keyof typeof pages;
+const P = pages[l]; const T = (titles as any)[l] as Record<string, { title: string; sub: string }>;
+const B = import.meta.env.BASE_URL;
+---
+<Base lang="en" htmlLang={l} title={P.title} description={P.lead} altPath={null} image={`${B}infographics/${l}/korean-feelings.png`}>
+  <h1>{P.h1}</h1>
+  <p class="lead">{P.lead}</p>
+  <div class="dl">
+    <a class="btn" href={`${B}downloads/korean-word-charts-${l}.pdf`} download>⬇️ {P.pdf}</a>
+    <a class="btn ghost" href={`${B}downloads/korean-word-charts-${l}.zip`} download>{P.zip}</a>
+    <a class="btn ghost" href={`${B}downloads/hangul-chart.pdf`} download>{P.hangul}</a>
+  </div>
+  <div class="grid">
+    {Object.entries(T).map(([key, c]) => (
+      <figure>
+        <a href={`${B}infographics/${l}/${key}.png`} target="_blank"><img src={`${B}infographics/${l}/${key}.png`} alt={`${c.title}: ${c.sub}`} loading="lazy" width="1080" height="1350" /></a>
+        <figcaption>{c.title}</figcaption>
+      </figure>
+    ))}
+  </div>
+  <ShareBar lang="en" title={P.title} image={`${B}infographics/${l}/korean-feelings.png`} />
+  <h2>{P.more}</h2>
+  <ul class="more">
+    <li><a href={`${B}quiz/`}>🔥 {P.quiz}</a></li>
+    <li><a href={`${B}correct/`}>✍️ {P.correct}</a></li>
+    <li><a href={`${B}free/`}>🎁 kchingu.net/free</a></li>
+  </ul>
+</Base>
+<style>
+  .lead { color: var(--muted); font-size: 1.05rem; max-width: 760px; }
+  .dl { display:flex; flex-wrap:wrap; gap:8px; margin: 16px 0 24px; }
+  .btn { background: var(--text); color:#fff; text-decoration:none; font-weight:700; padding:10px 16px; border-radius:8px; }
+  .btn.ghost { background:#fff; color: var(--text); border:1px solid var(--line); }
+  .grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 14px; }
+  figure { margin:0; }
+  figure img { width:100%; height:auto; border-radius:8px; border:1px solid var(--line); display:block; }
+  figcaption { font-weight:700; font-size:.88rem; margin-top:6px; }
+  .more { padding-left: 1.1em; }
+</style>
