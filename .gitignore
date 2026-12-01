@@ -6,3 +6,4 @@ public/ig/
 api/**/bin/
 api/**/obj/
 __pycache__/
+*.zip
