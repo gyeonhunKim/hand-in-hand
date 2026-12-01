@@ -1,15 +1,24 @@
 ---
-// Home page of an extra language: translated posts + links to the English sections.
+// Home page of an extra language (es, id, vi). Shows the SAME posts as the English site:
+// translated ones in this language, the rest in English (marked "EN") until they are translated.
 import Base from '../../layouts/Base.astro';
 import PostCard from '../../components/PostCard.astro';
 import { ui, href, EXTRA_LANGS, type Lang } from '../../i18n/ui';
-import { getPosts, activeExtraLangs } from '../../lib/posts';
+import { getPosts, postSlug, activeExtraLangs } from '../../lib/posts';
 import freePages from '../../data/free-pages.json';
 export async function getStaticPaths() { return (await activeExtraLangs()).filter((l) => EXTRA_LANGS.includes(l)).map((lang) => ({ params: { lang } })); }
 const lang = Astro.params.lang as Lang; const t = ui[lang];
-const posts = await getPosts(lang);
-const travel = posts.filter((p) => p.data.category === 'travel');
-const other = posts.filter((p) => p.data.category !== 'travel');
+const own = new Map((await getPosts(lang)).map((p) => [postSlug(p.id), p]));
+const all = (await getPosts('en')).map((p) => own.has(postSlug(p.id)) ? { post: own.get(postSlug(p.id))!, l: lang } : { post: p, l: 'en' as Lang });
+// translated posts first within each section
+const section = (f: (d: any) => boolean) => all.filter((x) => f(x.post.data)).sort((a, b) => (a.l === lang ? 0 : 1) - (b.l === lang ? 0 : 1));
+const groups = [
+  { title: t.topics.travel, items: section((d) => d.category === 'travel') },
+  { title: t.topics.learn, items: section((d) => d.category === 'learn') },
+  { title: `${t.topics.kpop} · ${t.topics.dramas}`, items: section((d) => ['idols', 'music', 'dramas'].includes(d.category)) },
+  { title: t.topics.beauty, items: section((d) => d.category === 'beauty') },
+].filter((g) => g.items.length);
+const translated = own.size;
 const free = (freePages as any)[lang];
 ---
 <Base lang={lang} altPath="">
@@ -18,24 +27,18 @@ const free = (freePages as any)[lang];
     <h1>{t.heroTitle}</h1>
     <p class="lead">{t.tagline}</p>
     <div class="cta">
-      {travel.length > 0 && <a class="btn" href="#travel">{t.topics.travel}</a>}
-      {free && <a class="btn ghost" href={`${import.meta.env.BASE_URL}free/${lang}/`}>🎁 {t.topics.free}</a>}
+      {free && <a class="btn" href={`${import.meta.env.BASE_URL}free/${lang}/`}>🎁 {t.topics.free}</a>}
+      <a class="btn ghost" href={href('en', 'topics/travel/')}>{t.topics.travel}</a>
       <a class="btn ghost" href={href('en', 'correct/')}>✍️ {t.topics.correct}</a>
     </div>
+    <p class="note">🌐 {translated} / {all.length} · <span>EN</span> = English</p>
   </section>
-  {travel.length > 0 && (
-    <section id="travel"><h2>{t.topics.travel}</h2><div class="grid">{travel.map((p) => <PostCard lang={lang} post={p} />)}</div></section>
-  )}
-  {other.length > 0 && (
-    <section><h2>{t.topics.learn}</h2><div class="grid">{other.map((p) => <PostCard lang={lang} post={p} />)}</div></section>
-  )}
-  <section class="more">
-    <h2>English · {t.seeAll}</h2>
-    <p>
-      <a href={href('en', 'topics/travel/')}>Korea Travel</a> · <a href={href('en', 'learn/')}>Learn Korean</a> ·
-      <a href={href('en', 'dramas/')}>K-Dramas</a> · <a href={href('en', 'topics/kpop/')}>K-Pop</a> · <a href={href('en', 'quiz/')}>Daily quiz</a>
-    </p>
-  </section>
+  {groups.map((g) => (
+    <section>
+      <h2>{g.title}</h2>
+      <div class="grid">{g.items.slice(0, 12).map((x) => <PostCard lang={x.l} post={x.post} badge={x.l === 'en' ? 'EN' : undefined} />)}</div>
+    </section>
+  ))}
 </Base>
 <style>
   .hero { margin: 32px 0 10px; max-width: 760px; }
@@ -45,6 +48,7 @@ const free = (freePages as any)[lang];
   .cta { display:flex; flex-wrap:wrap; gap:8px; margin-top: 16px; }
   .btn { background: var(--text); color:#fff; text-decoration:none; font-weight:700; padding:10px 16px; border-radius:8px; }
   .btn.ghost { background:#fff; color: var(--text); border:1px solid var(--line); }
+  .note { color: var(--muted); font-size: .82rem; margin-top: 12px; }
+  .note span { background: var(--bg2); border-radius: 4px; padding: 1px 6px; font-weight: 700; font-size: .7rem; }
   .grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap:16px; }
-  .more a { font-weight: 700; }
 </style>

@@ -1,5 +1,5 @@
 import { getCollection } from 'astro:content';
-import type { Lang } from '../i18n/ui';
+import { EXTRA_LANGS, type Lang } from '../i18n/ui';
 
 export const postSlug = (id: string) => id.split('/')[0];
 const langOf = (id: string) => id.split('/')[1] as Lang;
@@ -27,6 +27,6 @@ export async function postLangs(slug: string): Promise<Lang[]> {
 /** Extra languages (beyond en/ko) that have at least one published post. */
 export async function activeExtraLangs(): Promise<Lang[]> {
   const now = process.env.SITE_NOW ? new Date(process.env.SITE_NOW) : new Date();
-  const all = await getCollection('posts', ({ id, data }) => !['en', 'ko'].includes(langOf(id)) && !data.draft && data.pubDate <= now);
+  const all = await getCollection('posts', ({ id, data }) => EXTRA_LANGS.includes(langOf(id)) && !data.draft && data.pubDate <= now);
   return [...new Set(all.map((p) => langOf(p.id)))];
 }

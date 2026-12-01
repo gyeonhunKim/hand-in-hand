@@ -8,7 +8,7 @@ import argparse, json, os, pathlib, re, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 POSTS = ROOT / 'src/content/posts'
-NAMES = {'es': 'Spanish', 'pt': 'Brazilian Portuguese', 'id': 'Indonesian', 'vi': 'Vietnamese', 'th': 'Thai', 'hu': 'Hungarian', 'ru': 'Russian'}
+NAMES = {'es': 'Spanish', 'id': 'Indonesian', 'vi': 'Vietnamese'}
 # Translate the most useful sections first.
 PRIORITY = {'travel': 0, 'learn': 1, 'idols': 2, 'music': 2, 'dramas': 3, 'beauty': 4}
 

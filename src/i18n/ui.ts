@@ -1,16 +1,12 @@
-export type Lang = 'en' | 'ko' | 'es' | 'pt' | 'id' | 'vi' | 'th' | 'hu' | 'ru';
+export type Lang = 'en' | 'ko' | 'es' | 'id' | 'vi';
 
 /** Languages of the site. Extra languages (not en/ko) only appear once they have translated posts. */
 export const LANGS: { code: Lang; name: string; locale: string; flag: string }[] = [
   { code: 'en', name: 'English', locale: 'en-GB', flag: 'gb' },
   { code: 'ko', name: '한국어', locale: 'ko-KR', flag: 'kr' },
   { code: 'es', name: 'Español', locale: 'es-ES', flag: 'es' },
-  { code: 'pt', name: 'Português', locale: 'pt-BR', flag: 'br' },
   { code: 'id', name: 'Bahasa Indonesia', locale: 'id-ID', flag: 'id' },
   { code: 'vi', name: 'Tiếng Việt', locale: 'vi-VN', flag: 'vn' },
-  { code: 'th', name: 'ไทย', locale: 'th-TH', flag: 'th' },
-  { code: 'hu', name: 'Magyar', locale: 'hu-HU', flag: 'hu' },
-  { code: 'ru', name: 'Русский', locale: 'ru-RU', flag: 'ru' },
 ];
 export const EXTRA_LANGS = LANGS.filter((l) => l.code !== 'en' && l.code !== 'ko').map((l) => l.code);
 export const locale = (lang: Lang) => LANGS.find((l) => l.code === lang)?.locale ?? 'en-GB';

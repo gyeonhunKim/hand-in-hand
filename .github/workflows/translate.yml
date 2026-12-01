@@ -9,8 +9,8 @@ on:
   workflow_dispatch:
     inputs:
       langs:
-        description: 'Languages (comma separated): es,pt,id,vi,th,hu,ru'
-        default: 'es,pt,id,vi,th,hu,ru'
+        description: 'Languages (comma separated): es,id,vi'
+        default: 'es,id,vi'
       max:
         description: 'Max translations in this run'
         default: '30'
@@ -36,7 +36,7 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: |
           pip install --quiet anthropic
-          python3 tools/translate_posts.py --langs "${{ github.event.inputs.langs || 'es,pt,id,vi,th,hu,ru' }}" --max "${{ github.event.inputs.max || '30' }}"
+          python3 tools/translate_posts.py --langs "${{ github.event.inputs.langs || 'es,id,vi' }}" --max "${{ github.event.inputs.max || '30' }}"
       - name: Commit translations
         run: |
           if [ -n "$(git status --porcelain src/content/posts)" ]; then
