@@ -62,6 +62,7 @@ for (const r of await getTitles(lang)) index[href(lang, `title/${r.id.split('/')
         <a class="btn ghost" href={href(lang, 'learn/')}>{t.topics.learn}</a>
         <a class="btn ghost" href={href(lang, 'free/')}>{t.topics.free}</a>
       </div>
+      <div class="stickers" aria-hidden="true"><img src="/stickers/v2/suitcase.webp" alt="" width="64" height="64" style="--r:-8deg;--d:0s" /><img src="/stickers/v2/namsan-tower.webp" alt="" width="64" height="64" style="--r:5deg;--d:0.4s" /><img src="/stickers/v2/bibimbap.webp" alt="" width="64" height="64" style="--r:-4deg;--d:0.8s" /><img src="/stickers/v2/hanbok.webp" alt="" width="64" height="64" style="--r:6deg;--d:1.2s" /><img src="/stickers/v2/chicken.webp" alt="" width="64" height="64" style="--r:-6deg;--d:1.6s" /><img src="/stickers/v2/cat-traveler.webp" alt="" width="64" height="64" style="--r:4deg;--d:2s" /></div>
     </div>
     <aside class="me">
       <p class="mehi">{en ? 'Made by a Korean in Europe' : '유럽 사는 한국인이 만들어요'}</p>
@@ -94,7 +95,7 @@ for (const r of await getTitles(lang)) index[href(lang, `title/${r.id.split('/')
   </section>
 
   <section>
-    <h2>{t.topics.learn} <a class="see" href={href(lang, 'learn/')}>{t.seeAll}</a></h2>
+    <h2><img class="sti" src="/stickers/v2/flag.webp" alt="" width="40" height="40" loading="lazy" />{t.topics.learn} <a class="see" href={href(lang, 'learn/')}>{t.seeAll}</a></h2>
     <div class="learnrow">
       {word && (
         <div class="wotd">
@@ -110,49 +111,49 @@ for (const r of await getTitles(lang)) index[href(lang, `title/${r.id.split('/')
 
   {kpop.length > 0 && (
     <section>
-      <h2>{t.topics.kpop} <a class="see" href={href(lang, 'topics/kpop/')}>{t.seeAll}</a></h2>
+      <h2><img class="sti" src="/stickers/v2/headphones.webp" alt="" width="40" height="40" loading="lazy" />{t.topics.kpop} <a class="see" href={href(lang, 'topics/kpop/')}>{t.seeAll}</a></h2>
       <div class="grid">{kpop.map((p) => <PostCard lang={lang} post={p} />)}</div>
     </section>
   )}
 
   {reviews.length > 0 && (
     <section>
-      <h2>{t.topics.dramas} <a class="see" href={href(lang, 'dramas/')}>{t.seeAll}</a></h2>
+      <h2><img class="sti" src="/stickers/v2/clapper.webp" alt="" width="40" height="40" loading="lazy" />{t.topics.dramas} <a class="see" href={href(lang, 'dramas/')}>{t.seeAll}</a></h2>
       <div class="grid">{reviews.map((e) => <TitleCard lang={lang} entry={e} services={[]} />)}</div>
     </section>
   )}
 
   {travel.length > 0 && (
     <section>
-      <h2>{t.topics.travel} <a class="see" href={href(lang, 'topics/travel/')}>{t.seeAll}</a></h2>
+      <h2><img class="sti" src="/stickers/v2/suitcase.webp" alt="" width="40" height="40" loading="lazy" />{t.topics.travel} <a class="see" href={href(lang, 'topics/travel/')}>{t.seeAll}</a></h2>
       <div class="grid">{travel.map((p) => <PostCard lang={lang} post={p} />)}</div>
     </section>
   )}
 
   {hasNews && (
     <section>
-      <h2>{en ? 'K-News today' : '오늘의 K-뉴스'} <a class="see" href={href(lang, 'news/')}>{t.seeAll}</a></h2>
+      <h2><img class="sti" src="/stickers/v2/tv.webp" alt="" width="40" height="40" loading="lazy" />{en ? 'K-News today' : '오늘의 K-뉴스'} <a class="see" href={href(lang, 'news/')}>{t.seeAll}</a></h2>
       <NewsList lang={lang} limit={6} />
       <NewsKorean lang={lang} limit={4} />
     </section>
   )}
 
   <section class="popular" data-popular hidden>
-    <h2>{t.popular}</h2>
+    <h2><img class="sti" src="/stickers/v2/camera.webp" alt="" width="40" height="40" loading="lazy" />{t.popular}</h2>
     <ol data-popular-list></ol>
     <script type="application/json" data-index set:html={JSON.stringify(index)} />
   </section>
 
   {top5.length > 0 && (
     <section>
-      <h2>{t.top5Title} <a class="see" href={href(lang, 'top5/')}>{t.seeAll}</a></h2>
+      <h2><img class="sti" src="/stickers/v2/popcorn.webp" alt="" width="40" height="40" loading="lazy" />{t.top5Title} <a class="see" href={href(lang, 'top5/')}>{t.seeAll}</a></h2>
       <div class="grid">{top5.map((p) => <PostCard lang={lang} post={p} />)}</div>
     </section>
   )}
 
   {events.length > 0 && (
     <section>
-      <h2>{t.upcoming} <a class="see" href={href(lang, 'events/')}>{t.seeAll}</a></h2>
+      <h2><img class="sti" src="/stickers/v2/signpost.webp" alt="" width="40" height="40" loading="lazy" />{t.upcoming} <a class="see" href={href(lang, 'events/')}>{t.seeAll}</a></h2>
       <EventList lang={lang} events={events} />
     </section>
   )}
@@ -177,6 +178,11 @@ for (const r of await getTitles(lang)) index[href(lang, `title/${r.id.split('/')
   }
 </script>
 <style>
+  .stickers { display:flex; flex-wrap:wrap; gap:6px; margin-top:18px; }
+  .stickers img { width:58px; height:58px; object-fit:contain; transform: rotate(var(--r)); animation: bob 4s ease-in-out var(--d) infinite; filter: drop-shadow(0 3px 6px rgba(60,30,60,.12)); }
+  @keyframes bob { 50% { transform: rotate(var(--r)) translateY(-5px); } }
+  @media (prefers-reduced-motion: reduce) { .stickers img { animation:none; } }
+  @media (max-width: 560px) { .stickers img { width:44px; height:44px; } }
   .hero { display:grid; grid-template-columns: 1.25fr 1fr; gap:32px; align-items:center; margin:32px 0 14px; }
   .hi { font-weight:800; color: var(--accent); margin:0; letter-spacing:.03em; font-size:.88rem; }
   .hero h1 { margin: 8px 0 12px; font-size: clamp(2rem, 5vw, 3rem); }

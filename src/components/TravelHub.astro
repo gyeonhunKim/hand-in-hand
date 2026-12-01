@@ -49,18 +49,18 @@ const lead = t.topicLeads.travel;
 
   {start.length > 0 && (
     <section>
-      <h2>{x?.start ?? (en ? 'Start here' : '여기서 시작하세요')}</h2>
+      <h2><img class="sti" src="/stickers/v2/signpost.webp" alt="" width="40" height="40" loading="lazy" />{x?.start ?? (en ? 'Start here' : '여기서 시작하세요')}</h2>
       <ol class="start">{start.map(([s, label], i) => <li><a href={href(lang, `posts/${s}/`)}><span>{i + 1}</span>{label}</a></li>)}</ol>
     </section>
   )}
 
   <section>
-    <h2>{x?.map ?? (en ? 'Map: where to go in Korea' : '지도로 보는 한국 여행지')}</h2>
+    <h2><img class="sti" src="/stickers/v2/map.webp" alt="" width="40" height="40" loading="lazy" />{x?.map ?? (en ? 'Map: where to go in Korea' : '지도로 보는 한국 여행지')}</h2>
     <KoreaMap lang={lang} live={[...live]} />
   </section>
 
   <section>
-    <h2>{x?.dest ?? (en ? 'Destinations' : '여행지')}</h2>
+    <h2><img class="sti" src="/stickers/v2/plane.webp" alt="" width="40" height="40" loading="lazy" />{x?.dest ?? (en ? 'Destinations' : '여행지')}</h2>
     <div class="dest">
       {dest.map((d) => (
         <a class="d" href={href(lang, `posts/${d.slug}/`)}>
@@ -75,7 +75,7 @@ const lead = t.topicLeads.travel;
   <PlanTrip lang={lang} />
 
   <section>
-    <h2>{x?.all ?? (en ? 'All travel guides' : '여행 글 전체')}</h2>
+    <h2><img class="sti" src="/stickers/v2/suitcase.webp" alt="" width="40" height="40" loading="lazy" />{x?.all ?? (en ? 'All travel guides' : '여행 글 전체')}</h2>
     <div class="grid">{posts.map((p) => <PostCard lang={lang} post={p} />)}</div>
   </section>
 </Base>

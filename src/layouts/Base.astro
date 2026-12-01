@@ -19,6 +19,7 @@ const canonical = new URL(canonicalPath ?? Astro.url.pathname, Astro.site);
 const altUrl = altPath === null ? null : new URL(href(other, altPath ?? ''), Astro.site);
 const ogImage = new URL(image ?? `${import.meta.env.BASE_URL}stickers/hanbok.webp`, Astro.site);
 const path = Astro.url.pathname;
+const NAV_ICON: Record<string, string> = { travel: 'plane', learn: 'flag', free: 'map', kpop: 'headphones', dramas: 'clapper', top5: 'popcorn', quiz: 'camera', news: 'tv', beauty: 'lipstick', events: 'signpost' };
 const nav = [
   { key: 'travel', to: 'topics/travel/' },
   { key: 'learn', to: 'learn/' },
@@ -99,7 +100,7 @@ const nav = [
       {nav.map((n) => {
         const to = href(navLang, n.to);
         return (
-          <a href={to} class:list={['topic', { active: path.startsWith(to) }]}>{t.topics[n.key]}</a>
+          <a href={to} class:list={['topic', { active: path.startsWith(to) }]}><img class="sti" src={`/stickers/v2/${NAV_ICON[n.key]}.webp`} alt="" width="20" height="20" />{t.topics[n.key]}</a>
         );
       })}
     </nav>
@@ -183,6 +184,9 @@ const nav = [
   .topics { display:flex; gap:0; overflow-x:auto; padding-bottom:4px; scrollbar-width:none; }
   .topics::-webkit-scrollbar { display:none; }
   .topic { white-space:nowrap; padding:6px 2px; margin-right:14px; color:var(--muted); text-decoration:none; font-weight:700; font-size:.92rem; border-bottom:2px solid transparent; }
+  /* sticker icons (public/stickers/v2) next to headings and menu items */
+  .sti { display:inline-block; width:1.35em; height:1.35em; object-fit:contain; vertical-align:-0.3em; margin-right:.35em; }
+  .topic .sti { width:1.15em; height:1.15em; margin-right:.25em; vertical-align:-0.22em; }
   /* small stickers inside articles: <img class="inline-sticker" src="/stickers/…"> */
   .inline-sticker { float:right; width:96px; height:auto; margin:0 0 8px 14px; transform: rotate(4deg); filter: drop-shadow(0 4px 8px rgba(80,40,80,.12)); }
   @media (max-width: 560px) { .inline-sticker { width:72px; } }
