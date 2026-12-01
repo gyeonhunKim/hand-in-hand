@@ -15,7 +15,7 @@ pubDate: 2026-12-01T18:50:00Z
 ## 🍜 해외에선 못 구하는 컵라면
 해외 아시안 마트엔 신라면은 있어도 재밌는 건 없어요.
 - <a href="https://link.coupang.com/a/i8uRONVm6m" rel="sponsored nofollow noopener" target="_blank">GS25 유어스 오모리 김치찌개 컵라면</a>: 진짜 찌개 맛.
-- <a href="https://www.coupang.com/vp/products/7805401514" rel="sponsored nofollow noopener" target="_blank">유어스 공화춘 짜장 컵라면</a>: 컵으로 먹는 짜장.
+- <a href="https://link.coupang.com/a/i8uXL5LpF6" rel="sponsored nofollow noopener" target="_blank">유어스 공화춘 짜장 컵라면</a>: 컵으로 먹는 짜장.
 - <a href="https://www.coupang.com/vp/products/9499047464" rel="sponsored nofollow noopener" target="_blank">불닭볶음면 큰컵</a>: 한국이 더 싸고, 유럽 친구들이 꼭 사 달라고 해요.
 
 ## ❄️ 냉면
