@@ -4,9 +4,6 @@ export type Lang = 'en' | 'ko' | 'es' | 'id' | 'vi';
 export const LANGS: { code: Lang; name: string; locale: string; flag: string }[] = [
   { code: 'en', name: 'English', locale: 'en-GB', flag: 'gb' },
   { code: 'ko', name: '한국어', locale: 'ko-KR', flag: 'kr' },
-  { code: 'es', name: 'Español', locale: 'es-ES', flag: 'es' },
-  { code: 'id', name: 'Bahasa Indonesia', locale: 'id-ID', flag: 'id' },
-  { code: 'vi', name: 'Tiếng Việt', locale: 'vi-VN', flag: 'vn' },
 ];
 export const EXTRA_LANGS = LANGS.filter((l) => l.code !== 'en' && l.code !== 'ko').map((l) => l.code);
 export const locale = (lang: Lang) => LANGS.find((l) => l.code === lang)?.locale ?? 'en-GB';

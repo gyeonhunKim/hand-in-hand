@@ -4,8 +4,6 @@ name: Translate posts
 # Needs the ANTHROPIC_API_KEY repository secret (does nothing without it).
 # The next scheduled deploy (every 3 hours) publishes the new pages.
 on:
-  schedule:
-    - cron: '43 2 * * *'
   workflow_dispatch:
     inputs:
       langs:
