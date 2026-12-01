@@ -3,7 +3,7 @@ title: "Daiso Korea Guide: What to Buy for ₩1,000–5,000 (a Korean's Favourit
 description: "Daiso in Korea sells almost everything for ₩1,000 to ₩5,000. A Korean shares what's worth buying: beauty, kitchen, travel items, stationery and gifts, plus the Korean words on the price tags."
 category: travel
 sticker: pouch
-pubDate: 2026-12-01T10:51:00Z
+pubDate: 2026-12-01T10:21:00Z
 ---
 **다이소** (*Daiso*) in Korea is a giant everything-store where almost every item costs **₩1,000, ₩2,000, ₩3,000 or ₩5,000**. Koreans go there weekly. Tourists leave with bags. 🧺
 
