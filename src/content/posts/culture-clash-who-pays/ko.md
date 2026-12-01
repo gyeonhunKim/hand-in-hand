@@ -3,7 +3,7 @@ title: "문화 충돌 상황극 #2: 한국 남자 × 유럽 여자, 계산대 �
 description: "베를린 사는 부산 남자 민호와 베를린 여자 레나의 두 번째 데이트. 나이 묻기, 가위, 계산 전쟁까지."
 category: learn
 sticker: bibimbap
-pubDate: 2026-12-07T05:00:00Z
+pubDate: 2026-12-01T10:57:00Z
 words: ["naega-naelge", "myeot-sal", "deochipei", "hyeong"]
 ---
 

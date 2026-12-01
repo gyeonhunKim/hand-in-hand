@@ -10,6 +10,8 @@ import Engagement from './Engagement.astro';
 import Support from './Support.astro';
 import ShareBar from './ShareBar.astro';
 import PlanTrip from './PlanTrip.astro';
+import KoreaMap from './KoreaMap.astro';
+import places from '../data/places.json';
 import AffiliateBox from './AffiliateBox.astro';
 import { ui, href, AUTHOR, SITE_NAME, type Lang, locale } from '../i18n/ui';
 import { postSlug, postHasTranslation, getPosts, postLangs } from '../lib/posts';
@@ -18,6 +20,7 @@ const { lang, post } = Astro.props; const t = ui[lang]; const d = post.data;
 const slug = postSlug(post.id);
 const { Content, headings } = await render(post);
 const toc = headings.filter((h) => h.depth === 2);
+const place = d.category === 'travel' ? places.find((p) => p.slug === slug) : undefined;
 const words = (await getCollection('words')).filter((w) => d.words.includes(w.id));
 const translated = await postHasTranslation(slug, lang);
 const more = (await getPosts(lang, (x) => x.category === d.category)).filter((p) => postSlug(p.id) !== slug).slice(0, 3);
@@ -43,6 +46,13 @@ const jsonLd = {
       </div>
     </header>
     {d.image && <img class:list={['hero-image', { wide: d.category === 'travel' }]} src={d.image} alt={d.title} />}
+    {place && (
+      <aside class="where">
+        <KoreaMap lang={lang} highlight={slug} small />
+        <p>📍 {lang !== 'ko' ? 'Where it is' : '위치'}: <b>{places.filter((p) => p.slug === slug).map((p) => lang !== 'ko' ? p.en : p.ko).join(' · ')}</b><br />
+        <a href={href(lang, 'topics/travel/')}>{lang !== 'ko' ? 'See all destinations on the map →' : '지도에서 모든 여행지 보기 →'}</a></p>
+      </aside>
+    )}
     {toc.length >= 4 && (
       <nav class="toc" aria-label={lang !== 'ko' ? 'Contents' : '목차'}>
         <p>{lang !== 'ko' ? 'In this guide' : '목차'}</p>
@@ -95,6 +105,9 @@ const jsonLd = {
   .content :global(th), .content :global(td) { border:1px solid var(--line); padding:8px 10px; text-align:left; }
   .content :global(th) { background: var(--accent-soft); }
   .hero-image.wide { max-width: 100%; max-height: 440px; object-fit: cover; border-radius: 12px; }
+  .where { display:flex; gap:16px; align-items:center; background:#fff; border:1px solid var(--line); border-radius: var(--radius); padding: 10px 16px; margin: 16px 0; max-width: 640px; }
+  .where p { margin:0; } .where a { font-weight:700; text-decoration:none; }
+  .where :global(.kmap.small) { width: 120px; flex-shrink:0; }
   .toc { background:#fff; border:1px solid var(--line); border-radius: var(--radius); padding: 12px 18px; margin: 16px 0; max-width: 640px; }
   .toc p { margin: 0 0 4px; font-weight: 800; font-size: .85rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
   .toc ol { margin: 0; padding-left: 1.2em; } .toc li { margin: 2px 0; } .toc a { text-decoration: none; font-weight: 600; }

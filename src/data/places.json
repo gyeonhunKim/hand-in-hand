@@ -1,0 +1,103 @@
+[
+ {
+  "key": "seoul",
+  "slug": "seoul-5-day-itinerary",
+  "lat": 37.5665,
+  "lon": 126.978,
+  "en": "Seoul",
+  "ko": "서울",
+  "anchor": "end",
+  "blurbEn": "Palaces, K-pop, food and the Han River",
+  "blurbKo": "고궁, K-pop, 맛집, 한강"
+ },
+ {
+  "key": "dmz",
+  "slug": "dmz-tour-guide",
+  "lat": 37.89,
+  "lon": 126.74,
+  "en": "DMZ",
+  "ko": "DMZ",
+  "anchor": "end",
+  "dy": -6,
+  "blurbEn": "A day trip to the border",
+  "blurbKo": "분단의 현장, 당일치기"
+ },
+ {
+  "key": "sokcho",
+  "slug": "gangneung-sokcho-travel-guide",
+  "lat": 38.207,
+  "lon": 128.5918,
+  "en": "Sokcho",
+  "ko": "속초",
+  "anchor": "end",
+  "blurbEn": "Granite peaks and a seafood market",
+  "blurbKo": "설악산과 수산시장"
+ },
+ {
+  "key": "gangneung",
+  "slug": "gangneung-sokcho-travel-guide",
+  "lat": 37.7519,
+  "lon": 128.8761,
+  "en": "Gangneung",
+  "ko": "강릉",
+  "anchor": "end",
+  "blurbEn": "Coffee street and beaches",
+  "blurbKo": "커피거리와 바다"
+ },
+ {
+  "key": "jeonju",
+  "slug": "jeonju-travel-guide",
+  "lat": 35.8242,
+  "lon": 127.148,
+  "en": "Jeonju",
+  "ko": "전주",
+  "anchor": "end",
+  "blurbEn": "Hanok village and bibimbap",
+  "blurbKo": "한옥마을과 비빔밥"
+ },
+ {
+  "key": "gyeongju",
+  "slug": "gyeongju-travel-guide",
+  "lat": 35.8562,
+  "lon": 129.2247,
+  "en": "Gyeongju",
+  "ko": "경주",
+  "anchor": "end",
+  "blurbEn": "The thousand-year-old capital",
+  "blurbKo": "천년 고도"
+ },
+ {
+  "key": "pohang",
+  "slug": "kdrama-filming-locations-korea",
+  "lat": 36.19,
+  "lon": 129.34,
+  "en": "Pohang (K-drama town)",
+  "ko": "포항 (드라마 촬영지)",
+  "anchor": "end",
+  "blurbEn": "Hometown Cha-Cha-Cha's seaside village",
+  "blurbKo": "갯마을 차차차의 바닷가 마을"
+ },
+ {
+  "key": "busan",
+  "slug": "busan-travel-guide",
+  "lat": 35.1796,
+  "lon": 129.0756,
+  "en": "Busan",
+  "ko": "부산",
+  "anchor": "start",
+  "blurbEn": "Beaches, fish market, Gamcheon village",
+  "blurbKo": "해운대, 자갈치, 감천문화마을"
+ },
+ {
+  "key": "jeju",
+  "slug": "jeju-travel-guide",
+  "lat": 33.38,
+  "lon": 126.55,
+  "en": "Jeju Island",
+  "ko": "제주도",
+  "anchor": "start",
+  "dy": -16,
+  "blurbEn": "Volcanoes, black pork, tangerines",
+  "blurbKo": "화산섬, 흑돼지, 귤"
+ }
+]
