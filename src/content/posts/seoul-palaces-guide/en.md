@@ -7,6 +7,11 @@ pubDate: 2026-12-01T13:10:00Z
 ---
 Seoul has **five royal palaces** from the **Joseon dynasty** (1392–1897), all within a few subway stops of each other. You don't need to see all five. Here's how to choose, and how to get the most out of a visit. 🏯
 
+
+<img class="illus" src="/photos/pb-palace-halls.webp" alt="Joseon palace halls in Seoul" width="1280" height="853" loading="lazy" />
+
+*The wooden halls of a Joseon palace in Seoul, the kind of place historical K-dramas are filmed. Photo: Pixabay.*
+
 ## The five palaces at a glance
 
 | Palace | Highlight | Usually closed |

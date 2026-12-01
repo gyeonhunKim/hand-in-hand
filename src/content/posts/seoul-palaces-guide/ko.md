@@ -7,6 +7,11 @@ pubDate: 2026-12-01T13:10:00Z
 ---
 서울에는 **조선 왕조**(1392~1897)의 **궁궐 다섯 곳**이 지하철 몇 정거장 거리에 모여 있어요. 다섯 곳을 다 볼 필요는 없어요. 어떻게 고르고, 어떻게 하면 제대로 즐길 수 있는지 알려 드릴게요. 🏯
 
+
+<img class="illus" src="/photos/pb-palace-halls.webp" alt="Joseon palace halls in Seoul" width="1280" height="853" loading="lazy" />
+
+*서울 조선 궁궐의 전각. 사극 드라마가 촬영되는 바로 그런 곳이에요. 사진: Pixabay.*
+
 ## 한눈에 보는 5대 궁
 
 | 궁 | 볼거리 | 보통 쉬는 날 |
