@@ -123,6 +123,10 @@ jobs:
           fi
           echo "::error::Site is not reachable"; exit 1
 
+      - name: Notify search engines (IndexNow)
+        continue-on-error: true
+        run: cd tools && python3 indexnow.py
+
       - name: Report HTTPS status (www and certificates)
         continue-on-error: true
         run: |
