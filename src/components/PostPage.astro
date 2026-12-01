@@ -58,6 +58,7 @@ const jsonLd = {
     <div class="content"><Content /></div>
     {d.category === 'travel' && <PlanTrip lang={lang} />}
     {d.category === 'learn' && <AffiliateBox lang={lang} group="learn" />}
+    {(d.category === 'beauty' || ['what-to-buy-in-korea', 'daiso-korea-guide', 'korean-snacks-to-bring-home'].includes(slug)) && <AffiliateBox lang={lang} group="shopping" />}
 
     {words.length > 0 && (
       <section class="corner">

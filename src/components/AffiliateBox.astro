@@ -2,13 +2,13 @@
 // Recommended services (affiliate links from src/data/affiliates.json). Renders nothing until a link is set.
 import aff from '../data/affiliates.json';
 import type { Lang } from '../i18n/ui';
-interface Props { lang: Lang; group: 'travel' | 'learn' }
+interface Props { lang: Lang; group: 'travel' | 'learn' | 'shopping' }
 const { lang, group } = Astro.props; const en = lang !== 'ko';
 const items = (aff as any)[group].filter((i: any) => i.link);
 ---
 {items.length > 0 && (
   <div class="aff">
-    <p class="h">{en ? (group === 'travel' ? 'Book your trip' : 'Keep learning') : (group === 'travel' ? '예약하기' : '더 배우기')}</p>
+    <p class="h">{en ? (group === 'travel' ? 'Book your trip' : group === 'shopping' ? 'Shop online' : 'Keep learning') : (group === 'travel' ? '예약하기' : group === 'shopping' ? '온라인 구매' : '더 배우기')}</p>
     <ul>{items.map((i: any) => <li>{i.icon} <a href={i.link} target="_blank" rel="sponsored noopener">{en ? i.en : i.ko}</a></li>)}</ul>
     <p class="disc">{en ? 'Ad · Affiliate links: if you book or buy through them we may earn a small commission, at no extra cost to you. It helps keep KChingu free.' : '광고 · 제휴 링크: 이 링크로 예약·구매하면 추가 비용 없이 사이트에 소정의 수수료가 지급돼요. KChingu를 무료로 운영하는 데 도움이 돼요.'}</p>
   </div>
