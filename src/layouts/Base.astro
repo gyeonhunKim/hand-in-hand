@@ -75,8 +75,8 @@ const nav = [
           </div>
         </div>
         <details class="langs">
-          <summary class="lang">🌐 {LANGS.find((l) => l.code === lang)?.name}</summary>
-          <ul>{menu.map((l) => <li><a href={l.url} hreflang={l.code} class:list={{ cur: l.code === lang }}>{l.name}</a></li>)}</ul>
+          <summary class="lang"><img class="flag" src={`${import.meta.env.BASE_URL}flags/${LANGS.find((l) => l.code === lang)?.flag}.svg`} alt="" width="20" height="15" />{LANGS.find((l) => l.code === lang)?.name}<span class="caret">▾</span></summary>
+          <ul>{menu.map((l) => <li><a href={l.url} hreflang={l.code} class:list={{ cur: l.code === lang }}><img class="flag" src={`${import.meta.env.BASE_URL}flags/${l.flag}.svg`} alt="" width="20" height="15" loading="lazy" />{l.name}</a></li>)}</ul>
         </details>
       </div>
     </div>
@@ -159,8 +159,10 @@ const nav = [
   @media (max-width: 560px) { .spanel { position:fixed; left:12px; right:12px; top:58px; width:auto; } }
   .sresults .none { padding:10px; color:var(--muted); font-size:.9rem; }
   .langs { position:relative; } .langs summary { list-style:none; cursor:pointer; } .langs summary::-webkit-details-marker { display:none; }
-  .langs ul { position:absolute; right:0; top:38px; z-index:60; list-style:none; margin:0; padding:6px; background:#fff; border:1px solid var(--line); border-radius:12px; box-shadow: var(--shadow); min-width:170px; }
-  .langs li a { display:block; padding:6px 10px; border-radius:8px; color:var(--text); text-decoration:none; font-weight:600; font-size:.9rem; }
+  .langs ul { position:absolute; right:0; top:38px; z-index:60; list-style:none; margin:0; padding:6px; background:#fff; border:1px solid var(--line); border-radius:12px; box-shadow: var(--shadow); min-width:200px; white-space:nowrap; }
+  .flag { width:20px; height:15px; border-radius:3px; box-shadow: 0 0 0 1px rgba(0,0,0,.08); vertical-align:-2px; margin-right:7px; object-fit:cover; }
+  .langs summary { display:flex; align-items:center; } .caret { margin-left:6px; font-size:.7rem; color: var(--muted); }
+  .langs li a { display:flex; align-items:center; padding:6px 10px; border-radius:8px; color:var(--text); text-decoration:none; font-weight:600; font-size:.9rem; }
   .langs li a:hover { background: var(--bg2); } .langs li a.cur { color: var(--accent); }
   .lang { border:1px solid var(--line); background:#fff; padding:4px 12px; border-radius:999px; color:var(--text); text-decoration:none; font-size:.85rem; font-weight:600; }
   .topics { display:flex; gap:0; overflow-x:auto; padding-bottom:4px; scrollbar-width:none; }

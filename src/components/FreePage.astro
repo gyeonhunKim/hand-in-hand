@@ -5,7 +5,7 @@ import { href, type Lang } from '../i18n/ui';
 interface Props { lang: Lang }
 const { lang } = Astro.props; const en = lang !== 'ko';
 const B = import.meta.env.BASE_URL;
-const langs = [['en', '🇬🇧 English'], ['es', '🇪🇸 Español'], ['pt', '🇧🇷 Português'], ['fr', '🇫🇷 Français'], ['de', '🇩🇪 Deutsch'], ['hu', '🇭🇺 Magyar'], ['id', '🇮🇩 Bahasa Indonesia']];
+const langs = [['en', 'English', 'gb'], ['es', 'Español', 'es'], ['pt', 'Português', 'br'], ['fr', 'Français', 'fr'], ['de', 'Deutsch', 'de'], ['hu', 'Magyar', 'hu'], ['id', 'Bahasa Indonesia', 'id']];
 const title = en ? 'Free Korean learning resources: printable Hangul chart & word charts (PDF)' : '무료 한국어 자료: 한글표, 단어표 PDF (7개 언어)';
 const lead = en
   ? 'Free, printable Korean learning materials made by a Korean: a Hangul alphabet chart and 18 vocabulary charts in 7 languages. Download, print, share with your study group or class. No sign-up.'
@@ -33,8 +33,8 @@ const lead = en
       <h2>{en ? '18 Korean word charts, in your language' : '단어표 18종, 7개 언어'}</h2>
       <p class="muted">{en ? 'Feelings, food, travel phrases, K-pop fan words, numbers, family, colours, weather, slang and more. 162 words with emoji, Hangul and pronunciation.' : '감정, 음식, 여행, K-pop 팬 용어, 숫자, 가족, 색깔, 날씨, 슬랭 등 162개 단어를 이모지, 한글, 발음과 함께.'}</p>
       <table class="packs">
-        {langs.map(([l, name]) => (
-          <tr><td>{name}</td>
+        {langs.map(([l, name, flag]) => (
+          <tr><td><img class="flag" src={`${B}flags/${flag}.svg`} alt="" width="20" height="15" /> {name}</td>
             <td><a href={`${B}downloads/korean-word-charts-${l}.pdf`} download>PDF</a></td>
             <td><a href={`${B}downloads/korean-word-charts-${l}.zip`} download>ZIP (PNG)</a></td>
             <td>{l !== 'en' && <a href={`${B}free/${l}/`}>{en ? 'Page →' : '페이지 →'}</a>}</td></tr>
@@ -74,6 +74,7 @@ const lead = en
   .btn.ghost { background:#fff; color: var(--text); border:1px solid var(--line); }
   .packs { border-collapse: collapse; margin: 8px 0; }
   .packs td { padding: 6px 14px 6px 0; border-bottom: 1px solid var(--line); font-weight: 600; }
+  .flag { width:20px; height:15px; border-radius:3px; box-shadow: 0 0 0 1px rgba(0,0,0,.08); vertical-align:-2px; margin-right:4px; }
   .packs a { font-weight: 800; text-decoration: none; }
   .more { display:grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; }
   .more a { display:flex; flex-direction:column; gap:4px; background:#fff; border:1px solid var(--line); border-radius: var(--radius); padding: 14px; text-decoration:none; color: var(--text); }
