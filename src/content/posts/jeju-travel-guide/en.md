@@ -15,6 +15,11 @@ pubDate: 2026-12-01T09:07:00Z
 - **Rent a car** if you can (you need an **international driving permit**). Buses exist but are slow between sights.
 
 ## What to see
+
+<img class="illus wide" src="/photos/kto-hyeopjae.webp" alt="Hyeopjae Beach from above" width="940" height="627" loading="lazy" />
+
+*Hyeopjae Beach from above. Photo: Korea Tourism Organization / 이범수 (KOGL Type 1).*
+
 - **Seongsan Ilchulbong** (성산일출봉): "Sunrise Peak", a volcanic crater by the sea (UNESCO). Go for sunrise.
 - **Hallasan** (한라산): the highest mountain in South Korea. The summit trails need an early start (and sometimes a reservation, check first).
 - **Udo** (우도): a small island by ferry. Try the peanut ice cream.
@@ -22,12 +27,22 @@ pubDate: 2026-12-01T09:07:00Z
 - Waterfalls like **Cheonjiyeon** and **Jeongbang** (which falls straight into the sea).
 
 ## What to eat
+
+<img class="illus wide" src="/photos/kto-jeju-black-pork.webp" alt="Jeju black pork, grilled" width="940" height="627" loading="lazy" />
+
+*Jeju black pork, grilled. Photo: Korea Tourism Organization / 이창훈 (KOGL Type 1).*
+
 - **흑돼지** (*heukdwaeji*): Jeju black pork BBQ.
 - **귤** (*gyul*): tangerines, especially in winter. 👉 [Fruits in Korean chart](/posts/korean-fruits/)
 - **고기국수** (*gogi guksu*): noodle soup with pork.
 - Fresh seafood from the **haenyeo**.
 
 ## Jeju culture
+
+<img class="illus wide" src="/photos/kto-gimnyeong-coast.webp" alt="Cheonggulmul on the Gimnyeong coast" width="940" height="627" loading="lazy" />
+
+*Cheonggulmul on the Gimnyeong coast. Photo: Korea Tourism Organization / 이정수 (KOGL Type 1).*
+
 - **해녀** (*haenyeo*): women divers who free-dive for seafood, some well into old age.
 - **돌하르방** (*dolhareubang*): the "stone grandfathers", Jeju's symbol.
 - Watch *When Life Gives You Tangerines* before you go.

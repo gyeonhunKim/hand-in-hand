@@ -12,6 +12,11 @@ Every Seoul list has the same ten places. Some are worth it, some… less so. Th
 ## 😐 Overrated (and what to do instead)
 
 ### 1. Myeongdong street food
+
+<img class="illus wide" src="/photos/kto-hotteok.webp" alt="Hotteok, the sweet pancake of Korean street food" width="1200" height="800" loading="lazy" />
+
+*Hotteok, the sweet pancake of Korean street food. Photo: Korea Tourism Organization / 전형준 (KOGL Type 1).*
+
 Fun to walk through once, but the stalls are aimed at tourists: small portions, high prices, lots of photo-friendly food that isn't really what Koreans eat.
 👉 **Instead:** **Gwangjang Market** (mung-bean pancakes, gimbap) or **Mangwon Market** near Hongdae, where locals actually shop and snack.
 
@@ -24,6 +29,11 @@ Famous for "traditional Korea", but the main street is now mostly souvenir shops
 👉 **Instead:** the hanok alleys of **Ikseon-dong** next door (tiny cafés and restaurants in old houses), and go to Insadong's **side alleys** for real tea houses and galleries.
 
 ### 4. Bukchon Hanok Village at midday
+
+<img class="illus wide" src="/photos/kto-bukchon-alley.webp" alt="A quiet Bukchon alley" width="592" height="627" loading="lazy" />
+
+*A quiet Bukchon alley. Photo: Korea Tourism Organization / 서문교 (KOGL Type 1).*
+
 Beautiful houses, but it's a **residential neighbourhood**, packed with tour groups in the middle of the day, and some lanes now have **limited visiting hours** for tourists.
 👉 **Instead:** go early in the morning, or visit **Seochon** (west of Gyeongbokgung): hanok, small galleries and local restaurants, without the crowds.
 
@@ -36,6 +46,10 @@ Seoul has several paid skyscraper views. They're impressive, but pricey for a 30
 👉 **Instead:** watch the sunset from a **Han River bridge** or a riverside park, or climb **Inwangsan** (an easy 1-hour hike) for a view over the palaces and the city.
 
 ## 💎 Underrated (go here!)
+
+<img class="illus wide" src="/photos/kto-ikseondong.webp" alt="Ikseon-dong’s hanok alleys" width="940" height="627" loading="lazy" />
+
+*Ikseon-dong’s hanok alleys. Photo: Korea Tourism Organization / 김지호 (KOGL Type 1).*
 
 - **The Seoul City Wall trail** (한양도성): walk sections of the 600-year-old wall over the hills, especially from Naksan Park or Inwangsan. Free, beautiful, and almost no foreigners.
 - **Changgyeonggung's glass greenhouse**: a quiet palace with a 1909 greenhouse that looks like it's from a fairy tale.

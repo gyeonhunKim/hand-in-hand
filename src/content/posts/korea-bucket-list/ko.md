@@ -34,6 +34,11 @@ pubDate: 2026-12-11T07:00:00Z
 - [ ] **올리브영**과 **다이소** 1+1 쇼핑 👉 [다이소 가이드](/ko/posts/daiso-korea-guide/)
 
 ## 🌊 장소와 풍경
+
+<img class="illus wide" src="/photos/kto-banpo-bridge.webp" alt="Banpo Bridge on the Han River" width="940" height="528" loading="lazy" />
+
+*한강 반포대교. 사진: 한국관광공사 / 서문교 (공공누리 제1유형).*
+
 - [ ] **남산**이나 **낙산공원**에서 야경
 - [ ] 서울에서 부산까지 **KTX**
 - [ ] 불 켜진 광안대교 아래 **광안리 해변** 걷기 👉 [부산 Top 5](/ko/posts/top5-things-to-do-in-busan/)

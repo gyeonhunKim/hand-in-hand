@@ -8,12 +8,22 @@ pubDate: 2026-12-01T09:04:00Z
 The **DMZ** (비무장지대, Demilitarized Zone) is the border area between South and North Korea. It's one of the most popular day trips from Seoul, and one of the most emotional places in Korea. 🇰🇷
 
 ## How to visit
+
+<img class="illus wide" src="/photos/kto-imjingak.webp" alt="Ribbons of wishes at Imjingak" width="940" height="627" loading="lazy" />
+
+*Ribbons of wishes at Imjingak. Photo: Korea Tourism Organization / 이지윤 (KOGL Type 1).*
+
 - You can't just drive in. Most visitors join a **guided tour** from Seoul (about 1 hour by bus).
 - **Bring your passport.** It's checked at military checkpoints.
 - Tours can be **changed or cancelled at short notice** for security reasons. Keep your plans flexible.
 - Follow the photo rules: in some spots photos are not allowed.
 
 ## What tours usually include
+
+<img class="illus wide" src="/photos/kto-dora-observatory.webp" alt="Dora Observatory near the border" width="940" height="627" loading="lazy" />
+
+*Dora Observatory near the border. Photo: Korea Tourism Organization / 이지윤 (KOGL Type 1).*
+
 - **Imjingak** (임진각): a park near the border with memorials and the "Freedom Bridge".
 - **An infiltration tunnel**: tunnels dug from the North, discovered in the 1970s, which you can walk into.
 - **An observatory**, such as **Dora Observatory** (도라전망대), from where you can look across into North Korea.

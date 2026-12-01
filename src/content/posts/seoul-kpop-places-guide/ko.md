@@ -26,6 +26,10 @@ sources:
 
 ## 팝업스토어와 굿즈
 
+<img class="illus wide" src="/photos/kto-coex-library.webp" alt="Starfield Library at COEX Mall, Gangnam" width="680" height="453" loading="lazy" />
+
+*강남 코엑스몰 별마당도서관. 사진: 한국관광공사 / 이범수 (공공누리 제1유형).*
+
 **성수동**은 서울 팝업의 수도예요. 앨범, 드라마, 브랜드의 한정 **굿즈**가 나와요. 인기 **팝업스토어**는 온라인 사전 예약이 필요한 경우가 많으니 공식 계정을 팔로우하세요. 👉 [서울 K-pop 쇼핑](/ko/posts/kpop-merch-shopping-guide/)
 
 ## 한국 팬들이 기대하는 예절

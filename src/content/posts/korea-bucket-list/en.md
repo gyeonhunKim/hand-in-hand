@@ -34,6 +34,11 @@ Print it, screenshot it, tick it off. These are the 25 things I'd want every fri
 - [ ] Shop the 1+1 deals at **Olive Young** and **Daiso** 👉 [Daiso guide](/posts/daiso-korea-guide/)
 
 ## 🌊 Places & views
+
+<img class="illus wide" src="/photos/kto-banpo-bridge.webp" alt="Banpo Bridge on the Han River" width="940" height="528" loading="lazy" />
+
+*Banpo Bridge on the Han River. Photo: Korea Tourism Organization / 서문교 (KOGL Type 1).*
+
 - [ ] Watch the city lights from **Namsan** or **Naksan Park**
 - [ ] Ride the **KTX** from Seoul to Busan
 - [ ] Walk **Gwangalli Beach** under the lit-up bridge 👉 [Busan Top 5](/posts/top5-things-to-do-in-busan/)

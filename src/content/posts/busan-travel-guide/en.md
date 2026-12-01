@@ -15,6 +15,7 @@ Busan (부산) is Korea's second city: sea, mountains, seafood and attitude. �
 <img class="illus wide" src="/photos/kto-gamcheon.webp" alt="Gamcheon Culture Village" width="940" height="627" loading="lazy" />
 
 *Gamcheon Culture Village. Photo: Korea Tourism Organization / 신민정 (KOGL Type 1).*
+
 **KTX** from Seoul in about 2.5 hours. 👉 [Getting around Korea](/posts/getting-around-korea/)
 
 ## What to see
@@ -22,6 +23,7 @@ Busan (부산) is Korea's second city: sea, mountains, seafood and attitude. �
 <img class="illus wide" src="/photos/kto-haeundae-capsule.webp" alt="The Haeundae Blue Line Park sky capsule" width="502" height="627" loading="lazy" />
 
 *The Haeundae Blue Line Park sky capsule. Photo: Korea Tourism Organization / 송현우 (KOGL Type 1).*
+
 - **Haeundae Beach** (해운대): the famous city beach.
 - **Gwangalli Beach** (광안리): go at night for the lit-up **Gwangan Bridge**.
 - **Gamcheon Culture Village** (감천문화마을): colourful houses on a hillside.

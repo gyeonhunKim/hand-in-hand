@@ -22,6 +22,11 @@ pubDate: 2026-12-01T09:05:00Z
 | 7 | 부산 → 귀국 | 김해공항 출국, 또는 KTX로 서울(약 2시간 30분) |
 
 ## 일정별 가이드
+
+<img class="illus wide" src="/photos/kto-gyeongbokgung.webp" alt="Gwanghwamun, the main gate of Gyeongbokgung" width="940" height="627" loading="lazy" />
+
+*경복궁 정문 광화문. 사진: 한국관광공사 / 김창수 (공공누리 제1유형).*
+
 - **서울(1~3일)**: [서울 5일 코스](/ko/posts/seoul-5-day-itinerary/)에서 마음에 드는 것만 골라요.
 - **경주(4~5일)**: [경주 가이드](/ko/posts/gyeongju-travel-guide/). 하룻밤 자야 불 켜진 동궁과 월지를 볼 수 있어요.
 - **부산(5~7일)**: [부산 가이드](/ko/posts/busan-travel-guide/).

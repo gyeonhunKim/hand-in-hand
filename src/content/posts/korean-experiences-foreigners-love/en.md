@@ -8,6 +8,11 @@ pubDate: 2026-12-04T07:00:00Z
 Sights are great, but what foreign friends talk about years later are the **experiences**: the night in a Korean sauna, the karaoke room at 2 a.m., the moment someone told them their "season colour". Here are the 15 they love most. ✨
 
 ## 👘 Culture
+
+<img class="illus wide" src="/photos/kto-hanbok-spring.webp" alt="A spring walk in hanbok" width="940" height="627" loading="lazy" />
+
+*A spring walk in hanbok. Photo: Korea Tourism Organization / 양성영 (KOGL Type 1).*
+
 1. **Hanbok rental**: wear traditional clothes around the palaces (and get free palace entry). 👉 [Hanbok guide](/posts/hanbok-guide/)
 2. **Temple stay** (템플스테이): sleep in a Buddhist temple, join a morning ceremony, eat temple food. Many temples offer English programmes; book on the official Templestay site.
 3. **Hanok stay**: a night in a traditional wooden house with a heated floor, in Seoul's Bukchon or Jeonju.

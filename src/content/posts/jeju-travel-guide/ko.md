@@ -16,6 +16,11 @@ pubDate: 2026-12-01T09:07:00Z
 - 가능하면 **렌터카**를 추천해요(외국인은 **국제운전면허증** 필요). 버스도 있지만 관광지 사이 이동이 느려요.
 
 ## 볼거리
+
+<img class="illus wide" src="/photos/kto-hyeopjae.webp" alt="Hyeopjae Beach from above" width="940" height="627" loading="lazy" />
+
+*하늘에서 본 협재해수욕장. 사진: 한국관광공사 / 이범수 (공공누리 제1유형).*
+
 - **성산일출봉**: 바닷가에 솟은 분화구(유네스코 세계유산). 일출 시간에 가 보세요.
 - **한라산**: 남한에서 가장 높은 산. 정상 코스는 일찍 출발해야 하고, 예약이 필요할 때도 있으니 미리 확인하세요.
 - **우도**: 배를 타고 가는 작은 섬. 땅콩 아이스크림은 필수.
@@ -23,12 +28,22 @@ pubDate: 2026-12-01T09:07:00Z
 - **천지연폭포**, 그리고 바다로 바로 떨어지는 **정방폭포**.
 
 ## 먹거리
+
+<img class="illus wide" src="/photos/kto-jeju-black-pork.webp" alt="Jeju black pork, grilled" width="940" height="627" loading="lazy" />
+
+*제주 흑돼지 석쇠구이. 사진: 한국관광공사 / 이창훈 (공공누리 제1유형).*
+
 - **흑돼지**: 제주 흑돼지 구이.
 - **귤**: 특히 겨울에. 👉 [과일 단어표](/ko/posts/korean-fruits/)
 - **고기국수**: 돼지고기 국물 국수.
 - **해녀**들이 잡은 신선한 해산물.
 
 ## 제주 문화
+
+<img class="illus wide" src="/photos/kto-gimnyeong-coast.webp" alt="Cheonggulmul on the Gimnyeong coast" width="940" height="627" loading="lazy" />
+
+*김녕 바닷가의 청굴물. 사진: 한국관광공사 / 이정수 (공공누리 제1유형).*
+
 - **해녀**: 맨몸으로 잠수해 해산물을 채취하는 여성들. 나이가 많아서도 일하는 분들이 많아요.
 - **돌하르방**: 제주의 상징인 '돌 할아버지'.
 - 가기 전에 드라마 *폭싹 속았수다*를 보면 훨씬 재밌어요.

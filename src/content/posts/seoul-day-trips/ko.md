@@ -20,21 +20,51 @@ pubDate: 2026-12-05T07:00:00Z
 | **에버랜드** | 버스로 약 1시간 | 놀이공원, 가족, 판다 |
 
 ## 1. 수원 화성
+
+<img class="illus wide" src="/photos/kto-hwaseong-night.webp" alt="Hwaseong Haenggung palace in Suwon at night" width="940" height="627" loading="lazy" />
+
+*밤의 수원 화성행궁. 사진: 한국관광공사 / 고요한 (공공누리 제1유형).*
+
 1700년대 말에 지어진 **유네스코 세계유산** 성곽이에요. 도심을 둘러싼 약 6km 성벽을 따라 걸을 수 있어요. 성문, 망루, 수원 시내 전망. 마무리는 **수원 통닭거리**에서. 지하철 1호선이나 기차로 수원역까지 쉽게 가요.
 
 ## 2. 남이섬과 가평
+
+<img class="illus wide" src="/photos/kto-nami-island-snow.webp" alt="Nami Island in winter" width="680" height="453" loading="lazy" />
+
+*겨울의 남이섬. 사진: 한국관광공사 / 김지호 (공공누리 제1유형).*
+
 드라마 *겨울연가*로 유명해진, 가로수길이 아름다운 강 위의 섬이에요. **아침고요수목원**이나 **쁘띠프랑스**와 묶어 보세요. ITX로 가평역에 가거나 직행 셔틀버스, 여러 묶음 투어를 이용하면 돼요. 가을 단풍과 눈 온 겨울에 특히 멋져요.
 
 ## 3. DMZ (비무장지대)
+
+<img class="illus wide" src="/photos/kto-imjingak.webp" alt="Ribbons of wishes at Imjingak" width="940" height="627" loading="lazy" />
+
+*임진각의 소원 리본. 사진: 한국관광공사 / 이지윤 (공공누리 제1유형).*
+
 남북한의 경계예요. **가이드 투어**로만 갈 수 있고 여권이 필요해요. 즐거운 하루는 아니지만 오래 기억에 남는 하루예요. 👉 [DMZ 투어 가이드](/ko/posts/dmz-tour-guide/)
 
 ## 4. 인천
+
+<img class="illus wide" src="/photos/kto-incheon-chinatown.webp" alt="Incheon Chinatown’s mural street" width="680" height="453" loading="lazy" />
+
+*인천 차이나타운 벽화거리. 사진: 한국관광공사 / 김지호 (공공누리 제1유형).*
+
 **짜장면**이 탄생한 한국 유일의 공식 **차이나타운**, 바로 옆의 알록달록한 **동화마을**, 그리고 미래 도시 같은 **송도 센트럴파크**. 지하철 1호선 인천역에서 내려요.
 
 ## 5. 전주
+
+<img class="illus wide" src="/photos/kto-jeonju-hanok.webp" alt="Jeonju Hanok Village rooftops" width="940" height="627" loading="lazy" />
+
+*전주한옥마을 지붕들. 사진: 한국관광공사 / 김찬영 (공공누리 제1유형).*
+
 700채가 넘는 **한옥**, 어디서나 빌릴 수 있는 한복, 그리고 한국 최고의 **비빔밥**. KTX로 가면 길지만 충분히 가능한 하루예요. 1박이면 더 좋아요. 👉 [전주 여행 가이드](/ko/posts/jeonju-travel-guide/)
 
 ## 6. 강릉
+
+<img class="illus wide" src="/photos/kto-gangneung-coast.webp" alt="Gangneung’s coast and the Anmok coffee street from above" width="940" height="627" loading="lazy" />
+
+*하늘에서 본 강릉 해안과 안목 커피거리. 사진: 한국관광공사 / 디엔에이스튜디오 (공공누리 제1유형).*
+
 KTX로 약 2시간이면 **동해안**이에요. 모래사장, **안목 커피거리**, K-드라마 촬영지까지. 한국 사람들은 **새해 첫 해돋이**를 보러 여기 가요. 👉 [강릉·속초 가이드](/ko/posts/gangneung-sokcho-travel-guide/)
 
 ## 7. 에버랜드

@@ -9,6 +9,10 @@ pubDate: 2026-12-03T07:00:00Z
 
 ## 서울
 
+<img class="illus wide" src="/photos/kto-bukchon-roofs.webp" alt="Bukchon Hanok Village" width="940" height="627" loading="lazy" />
+
+*북촌한옥마을. 사진: 한국관광공사 / 김창수 (공공누리 제1유형).*
+
 | 장소 | 외국인이 좋아하는 이유 | 가 볼 만할까? |
 |---|---|---|
 | **경복궁** | 웅장한 궁궐, 수문장 교대식, 한복 사진 | ⭐⭐⭐ 개장 시간에 |
@@ -23,6 +27,10 @@ pubDate: 2026-12-03T07:00:00Z
 
 ## 서울 근교
 
+<img class="illus wide" src="/photos/kto-nami-island-snow.webp" alt="Nami Island in winter" width="680" height="453" loading="lazy" />
+
+*겨울의 남이섬. 사진: 한국관광공사 / 김지호 (공공누리 제1유형).*
+
 | 장소 | 이유 | 가 볼 만할까? |
 |---|---|---|
 | **남이섬** | *겨울연가*의 가로수길 | ⭐⭐ 가을이나 눈 올 때 |
@@ -30,6 +38,10 @@ pubDate: 2026-12-03T07:00:00Z
 | **수원 화성** | 유네스코 성곽 | ⭐⭐⭐ 외국인에게 과소평가된 곳 |
 
 ## 서울 밖
+
+<img class="illus wide" src="/photos/kto-haedong-yonggungsa.webp" alt="Haedong Yonggungsa, a temple by the sea in Busan" width="940" height="627" loading="lazy" />
+
+*바닷가 절, 부산 해동용궁사. 사진: 한국관광공사 / 부산관광공사 (공공누리 제1유형).*
 
 | 장소 | 이유 | 가 볼 만할까? |
 |---|---|---|

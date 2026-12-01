@@ -10,6 +10,11 @@ pubDate: 2026-12-05T08:00:00Z
 > 2027년 공식 개화 예보는 보통 2~3월에 나와요. 아래는 매년 비슷한 범위일 뿐 약속은 아니에요. 해마다 며칠씩 빨라지거나 늦어져요.
 
 ## 언제 필까?
+
+<img class="illus wide" src="/photos/kto-yeouido-cherry.webp" alt="Cherry blossoms along Yeouido" width="678" height="452" loading="lazy" />
+
+*여의도 벚꽃길. 사진: 한국관광공사 / 라이브스튜디오 (공공누리 제1유형).*
+
 벚꽃은 보통 2주 정도에 걸쳐 남쪽에서 북쪽으로 올라가요:
 
 | 지역 | 보통 절정 |
@@ -22,6 +27,11 @@ pubDate: 2026-12-05T08:00:00Z
 나무 한 그루가 가장 예쁜 기간은 **일주일 정도**뿐이고, 비바람 부는 하루면 꽃잎이 다 떨어질 수 있어요. 일정에 여유를 두세요.
 
 ## 명소
+
+<img class="illus wide" src="/photos/kto-jinhae-yeojwacheon.webp" alt="Yeojwacheon stream in Jinhae, the cherry blossom capital" width="680" height="453" loading="lazy" />
+
+*벚꽃 도시 진해의 여좌천. 사진: 한국관광공사 / 김지호 (공공누리 제1유형).*
+
 - **서울 여의도 윤중로**: 국회 옆 벚꽃길의 정석, 봄꽃 축제도 열려요.
 - **서울 석촌호수**: 롯데월드타워를 배경으로 호수를 둘러싼 벚꽃.
 - **진해**(부산 근처): 한국에서 가장 유명한 벚꽃 축제 **군항제**. 여좌천과 경화역 철길이 유명해요.
@@ -39,6 +49,11 @@ pubDate: 2026-12-05T08:00:00Z
 </div>
 
 ## 계획 세우기
+
+<img class="illus wide" src="/photos/kto-seokchon-lake.webp" alt="Seokchon Lake in spring, with Lotte World Tower" width="940" height="627" loading="lazy" />
+
+*롯데월드타워가 보이는 봄의 석촌호수. 사진: 한국관광공사 / 송승욱 (공공누리 제1유형).*
+
 - [한국 여행 언제 가면 좋을까](/ko/posts/best-time-to-visit-korea/)
 - [한국에서 가 봐야 할 도시 Top 5](/ko/posts/top5-cities-to-visit-in-korea/)
 

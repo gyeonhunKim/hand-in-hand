@@ -9,6 +9,10 @@ These are the places that appear in almost every foreign visitor's photos. Most 
 
 ## Seoul
 
+<img class="illus wide" src="/photos/kto-bukchon-roofs.webp" alt="Bukchon Hanok Village" width="940" height="627" loading="lazy" />
+
+*Bukchon Hanok Village. Photo: Korea Tourism Organization / 김창수 (KOGL Type 1).*
+
 | Place | Why foreigners love it | Worth it? |
 |---|---|---|
 | **Gyeongbokgung** (경복궁) | the grand palace, guard ceremony, hanbok photos | ⭐⭐⭐ go at opening time |
@@ -23,6 +27,10 @@ These are the places that appear in almost every foreign visitor's photos. Most 
 
 ## Day trips from Seoul
 
+<img class="illus wide" src="/photos/kto-nami-island-snow.webp" alt="Nami Island in winter" width="680" height="453" loading="lazy" />
+
+*Nami Island in winter. Photo: Korea Tourism Organization / 김지호 (KOGL Type 1).*
+
 | Place | Why | Worth it? |
 |---|---|---|
 | **Nami Island** (남이섬) | tree-lined paths from *Winter Sonata* | ⭐⭐ in autumn or snow |
@@ -30,6 +38,10 @@ These are the places that appear in almost every foreign visitor's photos. Most 
 | **Suwon Hwaseong** (수원 화성) | UNESCO fortress walls | ⭐⭐⭐ underrated by foreigners |
 
 ## Beyond Seoul
+
+<img class="illus wide" src="/photos/kto-haedong-yonggungsa.webp" alt="Haedong Yonggungsa, a temple by the sea in Busan" width="940" height="627" loading="lazy" />
+
+*Haedong Yonggungsa, a temple by the sea in Busan. Photo: Korea Tourism Organization / 부산관광공사 (KOGL Type 1).*
 
 | Place | Why | Worth it? |
 |---|---|---|

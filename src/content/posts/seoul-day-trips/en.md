@@ -20,21 +20,51 @@ After three or four days in Seoul, a day out of the city shows you a completely 
 | **Everland** | about 1 hour by bus | theme park, families, pandas |
 
 ## 1. Suwon Hwaseong Fortress (수원 화성)
+
+<img class="illus wide" src="/photos/kto-hwaseong-night.webp" alt="Hwaseong Haenggung palace in Suwon at night" width="940" height="627" loading="lazy" />
+
+*Hwaseong Haenggung palace in Suwon at night. Photo: Korea Tourism Organization / 고요한 (KOGL Type 1).*
+
 A **UNESCO World Heritage** fortress from the late 1700s, with nearly 6 km of walls you can walk around the city centre. Gates, watchtowers and views over Suwon. Finish at **Suwon's famous fried chicken street** (통닭거리). Easy by subway Line 1 or train to Suwon Station.
 
 ## 2. Nami Island and Gapyeong (남이섬·가평)
+
+<img class="illus wide" src="/photos/kto-nami-island-snow.webp" alt="Nami Island in winter" width="680" height="453" loading="lazy" />
+
+*Nami Island in winter. Photo: Korea Tourism Organization / 김지호 (KOGL Type 1).*
+
 A tree-lined island on the river, made famous by the drama *Winter Sonata*. Combine it with **the Garden of Morning Calm** or **Petite France**. Take the ITX train to Gapyeong or a direct shuttle bus, or join one of the many combo tours. Stunning in autumn and snowy winter.
 
 ## 3. The DMZ (비무장지대)
+
+<img class="illus wide" src="/photos/kto-imjingak.webp" alt="Ribbons of wishes at Imjingak" width="940" height="627" loading="lazy" />
+
+*Ribbons of wishes at Imjingak. Photo: Korea Tourism Organization / 이지윤 (KOGL Type 1).*
+
 The border between South and North Korea. You can only visit on a **guided tour**, and you need your passport. It's not a fun day, but it's one you'll remember. 👉 [DMZ tour guide](/posts/dmz-tour-guide/)
 
 ## 4. Incheon (인천)
+
+<img class="illus wide" src="/photos/kto-incheon-chinatown.webp" alt="Incheon Chinatown’s mural street" width="680" height="453" loading="lazy" />
+
+*Incheon Chinatown’s mural street. Photo: Korea Tourism Organization / 김지호 (KOGL Type 1).*
+
 Korea's only official **Chinatown**, where **jjajangmyeon** (black bean noodles) was born, the colourful **Fairy Tale Village** next door, and the futuristic skyline of **Songdo Central Park**. Subway Line 1 to Incheon Station.
 
 ## 5. Jeonju (전주)
+
+<img class="illus wide" src="/photos/kto-jeonju-hanok.webp" alt="Jeonju Hanok Village rooftops" width="940" height="627" loading="lazy" />
+
+*Jeonju Hanok Village rooftops. Photo: Korea Tourism Organization / 김찬영 (KOGL Type 1).*
+
 More than 700 **hanok** houses, hanbok rental everywhere, and Korea's best **bibimbap**. The KTX makes it a long but very doable day; one night is even better. 👉 [Jeonju travel guide](/posts/jeonju-travel-guide/)
 
 ## 6. Gangneung (강릉)
+
+<img class="illus wide" src="/photos/kto-gangneung-coast.webp" alt="Gangneung’s coast and the Anmok coffee street from above" width="940" height="627" loading="lazy" />
+
+*Gangneung’s coast and the Anmok coffee street from above. Photo: Korea Tourism Organization / 디엔에이스튜디오 (KOGL Type 1).*
+
 The KTX gets you to the **east coast** in about two hours: sandy beaches, the **Anmok coffee street**, and filming spots from K-dramas. Koreans go here for the **first sunrise of the year**. 👉 [Gangneung & Sokcho guide](/posts/gangneung-sokcho-travel-guide/)
 
 ## 7. Everland (에버랜드)

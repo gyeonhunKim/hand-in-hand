@@ -15,6 +15,11 @@ pubDate: 2026-12-01T09:02:00Z
 서울(용산역)에서 **KTX**로 약 2시간, 또는 고속버스.
 
 ## 꼭 볼 곳
+
+<img class="illus wide" src="/photos/kto-jeonju-hanok.webp" alt="Jeonju Hanok Village rooftops" width="940" height="627" loading="lazy" />
+
+*전주한옥마을 지붕들. 사진: 한국관광공사 / 김찬영 (공공누리 제1유형).*
+
 - **전주 한옥마을**: 수백 채의 한옥, 찻집, 게스트하우스. 한복을 빌려 입고 걸어 보세요. 👉 [한복 가이드](/ko/posts/hanbok-guide/)
 - **경기전**: 조선을 세운 태조의 어진(초상화)을 모신 곳.
 - **전동성당**: 바로 길 건너편의 아름다운 붉은 벽돌 성당.
@@ -22,6 +27,11 @@ pubDate: 2026-12-01T09:02:00Z
 - **남부시장**: 주말 야시장.
 
 ## 먹거리
+
+<img class="illus wide" src="/photos/kto-jeonju-bibimbap.webp" alt="Jeonju bibimbap with a full spread of side dishes" width="940" height="627" loading="lazy" />
+
+*반찬이 한 상 나오는 전주비빔밥. 사진: 한국관광공사 / 디엔에이스튜디오 (공공누리 제1유형).*
+
 - **전주비빔밥**: 알록달록한 고명이 가득한 그 유명한 비빔밥.
 - **콩나물국밥**: 전주 사람들의 해장 아침밥.
 - **막걸리 골목**: 막걸리 주전자를 시키면 안주가 계속 나와요.

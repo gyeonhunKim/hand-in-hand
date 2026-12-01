@@ -28,6 +28,10 @@ Korean fans call visiting places linked to their idols **성지순례** (*seongj
 
 ## Pop-up stores and goods
 
+<img class="illus wide" src="/photos/kto-coex-library.webp" alt="Starfield Library at COEX Mall, Gangnam" width="680" height="453" loading="lazy" />
+
+*Starfield Library at COEX Mall, Gangnam. Photo: Korea Tourism Organization / 이범수 (KOGL Type 1).*
+
 **Seongsu-dong** is Seoul's pop-up capital: limited **굿즈** (*gutjeu*, goods) from albums, dramas and brands. Popular **팝업스토어** (*papeop seuteo*) often need online reservations, so follow the official accounts.
 
 ## Etiquette Korean fans expect

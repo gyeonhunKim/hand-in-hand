@@ -21,6 +21,11 @@ Near **Gyeongbokgung**, and one of the most famous restaurants in Seoul for **sa
 Open since the **1940s** and in the Michelin Guide, it's a classic for **Pyongyang-style naengmyeon**: cold buckwheat noodles in a clear, subtle broth. Many foreigners find it surprisingly mild; that's the point. Locals also come for the **bulgogi**.
 
 ### 4. Gwangjang Market (광장시장): the food alleys
+
+<img class="illus wide" src="/photos/kto-gwangjang-market.webp" alt="Inside Gwangjang Market" width="680" height="453" loading="lazy" />
+
+*Inside Gwangjang Market. Photo: Korea Tourism Organization / IR 스튜디오 (KOGL Type 1).*
+
 One of Seoul's oldest markets, made world-famous by food TV. Sit at a stall and order **bindaetteok** (crispy mung-bean pancakes), **mayak gimbap** (mini rolls), **yukhoe** (Korean beef tartare) and **kalguksu**. Bring cash and go in the evening for the best atmosphere.
 
 ### 5. Goryeo Samgyetang (고려삼계탕)

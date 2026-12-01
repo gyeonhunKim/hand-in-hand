@@ -10,6 +10,11 @@ Spring in Korea means **벚꽃** (*beotkkot*, cherry blossoms): pink streets, pi
 > Official 2027 forecasts usually come out in February–March. The dates below are typical ranges, not promises: blossoms move a few days earlier or later every year.
 
 ## When do they bloom?
+
+<img class="illus wide" src="/photos/kto-yeouido-cherry.webp" alt="Cherry blossoms along Yeouido" width="678" height="452" loading="lazy" />
+
+*Cherry blossoms along Yeouido. Photo: Korea Tourism Organization / 라이브스튜디오 (KOGL Type 1).*
+
 Blossoms move from south to north, usually over about two weeks:
 
 | Region | Typical peak |
@@ -22,6 +27,11 @@ Blossoms move from south to north, usually over about two weeks:
 Each tree is at its best for only **about a week**, and one rainy, windy day can bring the petals down. Leave some flexibility.
 
 ## Best spots
+
+<img class="illus wide" src="/photos/kto-jinhae-yeojwacheon.webp" alt="Yeojwacheon stream in Jinhae, the cherry blossom capital" width="680" height="453" loading="lazy" />
+
+*Yeojwacheon stream in Jinhae, the cherry blossom capital. Photo: Korea Tourism Organization / 김지호 (KOGL Type 1).*
+
 - **Yeouido, Seoul** (여의도 윤중로): the classic avenue of cherry trees by the National Assembly, with a spring festival.
 - **Seokchon Lake, Seoul** (석촌호수): blossoms around a lake with Lotte World Tower behind them.
 - **Jinhae** (진해), near Busan: Korea's most famous cherry blossom festival (**군항제**), with the Yeojwacheon stream and the Gyeonghwa station railway.
@@ -39,6 +49,11 @@ How I'd plan a spring trip:
 </div>
 
 ## Plan it
+
+<img class="illus wide" src="/photos/kto-seokchon-lake.webp" alt="Seokchon Lake in spring, with Lotte World Tower" width="940" height="627" loading="lazy" />
+
+*Seokchon Lake in spring, with Lotte World Tower. Photo: Korea Tourism Organization / 송승욱 (KOGL Type 1).*
+
 - [Best time to visit Korea](/posts/best-time-to-visit-korea/)
 - [Top 5 cities to visit in Korea](/posts/top5-cities-to-visit-in-korea/)
 

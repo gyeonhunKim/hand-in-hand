@@ -14,6 +14,11 @@ Ask Koreans which city has the best food and many will say **Jeonju** (전주). 
 **KTX** from Seoul (Yongsan station) in about 2 hours, or an express bus.
 
 ## Must-see
+
+<img class="illus wide" src="/photos/kto-jeonju-hanok.webp" alt="Jeonju Hanok Village rooftops" width="940" height="627" loading="lazy" />
+
+*Jeonju Hanok Village rooftops. Photo: Korea Tourism Organization / 김찬영 (KOGL Type 1).*
+
 - **Jeonju Hanok Village** (전주 한옥마을): hundreds of traditional houses, tea houses and guesthouses. Rent a hanbok and walk around. 👉 [Hanbok guide](/posts/hanbok-guide/)
 - **Gyeonggijeon** (경기전): a shrine with the portrait of King Taejo, founder of the Joseon dynasty.
 - **Jeondong Cathedral** (전동성당): a beautiful red-brick church right across the street.
@@ -21,6 +26,11 @@ Ask Koreans which city has the best food and many will say **Jeonju** (전주). 
 - **Nambu Market** (남부시장): the night market on weekends.
 
 ## What to eat
+
+<img class="illus wide" src="/photos/kto-jeonju-bibimbap.webp" alt="Jeonju bibimbap with a full spread of side dishes" width="940" height="627" loading="lazy" />
+
+*Jeonju bibimbap with a full spread of side dishes. Photo: Korea Tourism Organization / 디엔에이스튜디오 (KOGL Type 1).*
+
 - **전주비빔밥** (*Jeonju bibimbap*): the famous one, with many colourful toppings.
 - **콩나물국밥** (*kongnamul gukbap*): bean sprout soup with rice, the local hangover breakfast.
 - **막걸리 골목** (*makgeolli golmok*): order a kettle of rice wine and the side dishes keep coming.

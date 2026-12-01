@@ -12,26 +12,51 @@ pubDate: 2026-12-01T05:33:00Z
 5일 동안, 친구에게 보여 주고 싶은 서울. 마음에 드는 것만 골라 섞어도 돼요. 🗺️
 
 ## 1일차 · 옛 서울
+
+<img class="illus wide" src="/photos/kto-gyeongbokgung.webp" alt="Gwanghwamun, the main gate of Gyeongbokgung" width="940" height="627" loading="lazy" />
+
+*경복궁 정문 광화문. 사진: 한국관광공사 / 김창수 (공공누리 제1유형).*
+
 - **경복궁**. **한복**을 입으면 입장료가 무료인 경우가 많았어요(현재 규정은 꼭 확인). 👉 [한복 가이드](/ko/posts/hanbok-guide/)
 - **북촌 한옥마을**: 실제로 사람이 사는 동네라 조용히 다니고, **관광 허용 시간**을 확인하세요(일부 구역은 관광객 출입 시간이 제한돼요).
 - **인사동**: 전통 찻집과 기념품.
 - 🍽️ 저녁은 **광장시장**: 빈대떡과 김밥. 👉 [길거리 음식 가이드](/ko/posts/korean-street-food-guide/)
 
 ## 2일차 · 쇼핑과 야경
+
+<img class="illus wide" src="/photos/kto-seoul-sunset-tower.webp" alt="Sunset over Seoul and N Seoul Tower, seen from Ansan" width="940" height="627" loading="lazy" />
+
+*안산에서 본 서울 노을과 N서울타워. 사진: 한국관광공사 / 안영관 (공공누리 제1유형).*
+
 - **명동**: 화장품 가게와 저녁 노점.
 - 남산 **N서울타워**: 걸어 올라가거나 케이블카, 해 질 녘이 최고.
 
 ## 3일차 · 젊은 서울
+
+<img class="illus wide" src="/photos/kto-hongdae.webp" alt="Hongdae’s busy streets" width="849" height="1200" loading="lazy" />
+
+*활기찬 홍대 거리. 사진: 한국관광공사 / 라이브스튜디오 김학리 (공공누리 제1유형).*
+
 - **홍대**: 버스킹, K-pop 커버 댄스, 카페.
 - **연남동**: 경의선숲길을 따라 있는 카페들.
 - 저녁: 여의도 한강공원에서 **한강 피크닉**. 현지인처럼 **치맥** 배달 주문!
 
 ## 4일차 · 트렌디 서울
+
+<img class="illus wide" src="/photos/kto-ikseondong.webp" alt="Ikseon-dong’s hanok alleys" width="940" height="627" loading="lazy" />
+
+*익선동 한옥 골목. 사진: 한국관광공사 / 김지호 (공공누리 제1유형).*
+
 - **성수동**: "서울의 브루클린". 옛 공장을 개조한 카페와 팝업스토어.
 - 강남 **코엑스 별마당 도서관**: 거대한 책장.
 - K-pop 팬이라면: 👉 [서울 K-pop 명소](/ko/posts/seoul-kpop-places-guide/)
 
 ## 5일차 · 당일치기 (하나 선택)
+
+<img class="illus wide" src="/photos/kto-hwaseong-night.webp" alt="Hwaseong Haenggung palace in Suwon at night" width="940" height="627" loading="lazy" />
+
+*밤의 수원 화성행궁. 사진: 한국관광공사 / 고요한 (공공누리 제1유형).*
+
 - **DMZ**: 공식 가이드 투어로만 가능, 여권 지참. 👉 [DMZ 투어](/ko/posts/dmz-tour-guide/)
 - **수원 화성**(유네스코): 지하철·기차로 쉽게.
 - **남이섬**: K-드라마의 고전 같은 섬, 가을에 특히 예뻐요.

@@ -16,11 +16,21 @@ pubDate: 2026-12-01T05:34:00Z
 | 12~2월 (겨울) | 건조하고 추움, 서울 영하 10도 가능 | 스키, 겨울 길거리 음식, 크리스마스 조명, 저렴한 숙소 |
 
 ## 알아 두면 좋은 것
+
+<img class="illus wide" src="/photos/kto-naejangsan.webp" alt="Naejangsan in autumn" width="940" height="627" loading="lazy" />
+
+*가을의 내장산. 사진: 한국관광공사 / 하남기 (공공누리 제1유형).*
+
 - **미세먼지**: 봄에는 공기가 나쁜 날이 있어요. 한국 사람들은 대기질 앱을 확인하고, 나쁜 날엔 마스크를 써요.
 - **장마**: 여름 장마철엔 우산 필수.
 - **명절**: **설날**과 **추석** 전후로는 기차표가 매진되고, 문 닫는 가게도 있어요.
 
 ## 일정을 맞춰 볼 만한 축제
+
+<img class="illus wide" src="/photos/kto-jinhae-yeojwacheon.webp" alt="Yeojwacheon stream in Jinhae, the cherry blossom capital" width="680" height="453" loading="lazy" />
+
+*벚꽃 도시 진해의 여좌천. 사진: 한국관광공사 / 김지호 (공공누리 제1유형).*
+
 - **벚꽃 시즌**: 서울 여의도, 그리고 가장 유명한 진해.
 - **부산국제영화제(BIFF)**: 보통 10월.
 - **서울빛초롱축제**: 11~12월 무렵, 청계천을 따라.

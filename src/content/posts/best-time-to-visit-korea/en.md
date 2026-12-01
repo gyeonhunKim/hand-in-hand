@@ -15,11 +15,21 @@ The short answer: **April** or **mid-October to early November**. The long answe
 | Dec–Feb (winter) | dry and cold, -10°C in Seoul possible | skiing, winter street food, Christmas lights, cheaper hotels |
 
 ## Things to know
+
+<img class="illus wide" src="/photos/kto-naejangsan.webp" alt="Naejangsan in autumn" width="940" height="627" loading="lazy" />
+
+*Naejangsan in autumn. Photo: Korea Tourism Organization / 하남기 (KOGL Type 1).*
+
 - **미세먼지** (*misemeonji*, fine dust): some spring days have poor air. Koreans check an air-quality app and wear masks on bad days.
 - **장마** (*jangma*): the summer monsoon. Pack an umbrella.
 - **Holidays**: around **Seollal** (Lunar New Year) and **Chuseok**, trains sell out and some places close.
 
 ## Festivals worth planning around
+
+<img class="illus wide" src="/photos/kto-jinhae-yeojwacheon.webp" alt="Yeojwacheon stream in Jinhae, the cherry blossom capital" width="680" height="453" loading="lazy" />
+
+*Yeojwacheon stream in Jinhae, the cherry blossom capital. Photo: Korea Tourism Organization / 김지호 (KOGL Type 1).*
+
 - **Cherry blossom season**: Yeouido (Seoul), Jinhae (the most famous).
 - **Busan International Film Festival** (BIFF): usually October.
 - **Seoul Lantern Festival**: around November–December, along Cheonggyecheon stream.

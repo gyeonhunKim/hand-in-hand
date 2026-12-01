@@ -21,6 +21,11 @@ One week, three cities, no stress. This is the route I'd plan for a friend's fir
 | 7 | Busan → home | Fly out of Gimhae, or KTX back to Seoul (~2.5 h) |
 
 ## Day by day
+
+<img class="illus wide" src="/photos/kto-gyeongbokgung.webp" alt="Gwanghwamun, the main gate of Gyeongbokgung" width="940" height="627" loading="lazy" />
+
+*Gwanghwamun, the main gate of Gyeongbokgung. Photo: Korea Tourism Organization / 김창수 (KOGL Type 1).*
+
 - **Seoul (days 1–3)**: follow the [5-day Seoul itinerary](/posts/seoul-5-day-itinerary/) and pick your favourites.
 - **Gyeongju (day 4–5)**: [Gyeongju guide](/posts/gyeongju-travel-guide/). Stay one night so you see Wolji Pond lit up.
 - **Busan (days 5–7)**: [Busan guide](/posts/busan-travel-guide/).

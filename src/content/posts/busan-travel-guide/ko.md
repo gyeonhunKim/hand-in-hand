@@ -16,6 +16,7 @@ pubDate: 2026-12-01T09:08:00Z
 <img class="illus wide" src="/photos/kto-gamcheon.webp" alt="Gamcheon Culture Village" width="940" height="627" loading="lazy" />
 
 *부산 감천문화마을. 사진: 한국관광공사 / 신민정 (공공누리 제1유형).*
+
 서울에서 **KTX**로 약 2시간 30분. 👉 [한국 교통 총정리](/ko/posts/getting-around-korea/)
 
 ## 볼거리
@@ -23,6 +24,7 @@ pubDate: 2026-12-01T09:08:00Z
 <img class="illus wide" src="/photos/kto-haeundae-capsule.webp" alt="The Haeundae Blue Line Park sky capsule" width="502" height="627" loading="lazy" />
 
 *해운대 블루라인파크 스카이캡슐. 사진: 한국관광공사 / 송현우 (공공누리 제1유형).*
+
 - **해운대**: 가장 유명한 도심 해변.
 - **광안리**: 밤에 불 켜진 **광안대교**를 꼭 보세요.
 - **감천문화마을**: 산비탈을 따라 알록달록한 집들.

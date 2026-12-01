@@ -24,16 +24,31 @@ Right in the centre, with **direct airport limousine buses**, a huge choice of h
 - **Less good:** touristy and crowded; restaurants aimed at tourists.
 
 ## Hongdae: young and lively
+
+<img class="illus wide" src="/photos/kto-hongdae.webp" alt="Hongdae’s busy streets" width="849" height="1200" loading="lazy" />
+
+*Hongdae’s busy streets. Photo: Korea Tourism Organization / 라이브스튜디오 김학리 (KOGL Type 1).*
+
 The area around **Hongik University** is full of buskers, indie music, cheap eats, bars and karaoke. The **AREX airport train stops here**, so it's great if you arrive at Incheon.
 - **Good:** fun nights, budget hotels and guesthouses, airport access.
 - **Less good:** loud on weekend nights; about 30–40 minutes from Gangnam.
 
 ## Jongno and Insadong: old Seoul
+
+<img class="illus wide" src="/photos/kto-insadong.webp" alt="Ssamziegil in Insadong" width="680" height="453" loading="lazy" />
+
+*Ssamziegil in Insadong. Photo: Korea Tourism Organization / 이범수 (KOGL Type 1).*
+
 Stay here and **Gyeongbokgung, Changdeokgung and Bukchon Hanok Village** are a walk away. Some hotels are traditional **hanok** houses with floor heating.
 - **Good:** the most "Korean" atmosphere, quiet nights, great for palaces.
 - **Less good:** quiet after 10 p.m.; hanok rooms can be small.
 
 ## Gangnam: modern Seoul
+
+<img class="illus wide" src="/photos/kto-gangnam.webp" alt="Gangnam’s skyline" width="1200" height="800" loading="lazy" />
+
+*Gangnam’s skyline. Photo: Korea Tourism Organization / 카멜프레스 (KOGL Type 1).*
+
 South of the river: wide streets, glass towers, department stores, **COEX mall and Starfield Library**, beauty clinics and several entertainment company buildings.
 - **Good:** clean, modern, great if your plans are mostly south of the river.
 - **Less good:** less charm; 30–40 minutes from the palaces.
@@ -44,6 +59,11 @@ Old factories turned into cafés, concept stores and **brand pop-ups**. Seoul Fo
 - **Less good:** fewer big hotels; better as a second or third trip base.
 
 ## Dongdaemun: value and night shopping
+
+<img class="illus wide" src="/photos/kto-ddp-night.webp" alt="Dongdaemun Design Plaza (DDP) at night" width="680" height="454" loading="lazy" />
+
+*Dongdaemun Design Plaza (DDP) at night. Photo: Korea Tourism Organization / 윤성환 (KOGL Type 1).*
+
 Fashion malls open until late, the futuristic **DDP** building, and **several subway lines** (1, 2, 4, 5) for easy connections.
 - **Good:** good-value hotels, great transport.
 - **Less good:** busy and a little chaotic.

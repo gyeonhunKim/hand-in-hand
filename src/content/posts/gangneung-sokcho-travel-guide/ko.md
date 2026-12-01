@@ -12,6 +12,11 @@ pubDate: 2026-12-01T09:03:00Z
 바다, 산, 싱싱한 해산물을 한 번에 보고 싶다면 **동쪽**으로 가세요. 강릉과 속초는 서울 사람들이 주말에 바다 보러 가는 곳이에요. 🌊⛰️
 
 ## 강릉
+
+<img class="illus wide" src="/photos/kto-gangneung-coast.webp" alt="Gangneung’s coast and the Anmok coffee street from above" width="940" height="627" loading="lazy" />
+
+*하늘에서 본 강릉 해안과 안목 커피거리. 사진: 한국관광공사 / 디엔에이스튜디오 (공공누리 제1유형).*
+
 - **가는 법**: 서울에서 KTX로 약 2시간.
 - **안목 커피거리**: 바다를 마주한 카페 거리. 강릉은 한국의 "커피 도시"예요.
 - **경포해변**과 경포호.
@@ -20,12 +25,22 @@ pubDate: 2026-12-01T09:03:00Z
 - 🍽️ **초당순두부**: 바닷물로 만든 부드러운 순두부.
 
 ## 속초
+
+<img class="illus wide" src="/photos/kto-sokcho-yeonggeumjeong.webp" alt="Yeonggeumjeong pavilion over the sea, Sokcho" width="680" height="453" loading="lazy" />
+
+*속초 영금정 바다 위 정자. 사진: 한국관광공사 / 강원지사 (공공누리 제1유형).*
+
 - **가는 법**: 서울에서 고속버스로 약 2시간 30분~3시간.
 - **설악산 국립공원**: 화강암 봉우리와 절, 그리고 권금성까지 올라가는 케이블카. 가을이 특히 멋져요.
 - **아바이마을**: 손으로 줄을 당겨 건너는 배 **갯배**를 타 보세요.
 - **속초중앙시장**: 달콤바삭한 **닭강정**으로 유명해요.
 
 ## 일정
+
+<img class="illus wide" src="/photos/kto-seoraksan-autumn.webp" alt="Seoraksan in autumn colours" width="940" height="627" loading="lazy" />
+
+*단풍 든 설악산. 사진: 한국관광공사 / 김금덕 (공공누리 제1유형).*
+
 1박 2일: 첫날 강릉, 둘째 날 속초와 설악산. 두 도시는 버스로 약 1시간이에요.
 
 <div class="localtip">
