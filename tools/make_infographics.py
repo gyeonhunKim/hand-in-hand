@@ -36,6 +36,34 @@ SETS = {
     ('💖', '최애', 'choeae', 'bias (favourite member)'), ('🥰', '입덕', 'ipdeok', 'becoming a fan'), ('📸', '덕질', 'deokjil', 'fan life'),
     ('🎥', '직캠', 'jikkaem', 'fancam'), ('🎤', '떼창', 'ttechang', 'crowd sing-along'), ('💡', '응원봉', 'eungwonbong', 'lightstick'),
     ('🃏', '포카', 'poka', 'photocard'), ('💿', '컴백', 'keombaek', 'comeback (new release)'), ('👶', '막내', 'mangnae', 'youngest member')]),
+  'korean-numbers-sino': ('Korean Numbers (1)', 'Sino-Korean: prices, dates, phone numbers', ((232, 236, 255), (255, 228, 236)), [
+    ('1', '일', 'il', 'one'), ('2', '이', 'i', 'two'), ('3', '삼', 'sam', 'three'),
+    ('4', '사', 'sa', 'four'), ('5', '오', 'o', 'five'), ('6', '육', 'yuk', 'six'),
+    ('7', '칠', 'chil', 'seven'), ('8', '팔', 'pal', 'eight'), ('9', '구', 'gu', 'nine')]),
+  'korean-numbers-native': ('Korean Numbers (2)', 'Native Korean: counting things & age', ((255, 236, 214), (232, 236, 255)), [
+    ('1', '하나', 'hana', 'one'), ('2', '둘', 'dul', 'two'), ('3', '셋', 'set', 'three'),
+    ('4', '넷', 'net', 'four'), ('5', '다섯', 'daseot', 'five'), ('6', '여섯', 'yeoseot', 'six'),
+    ('7', '일곱', 'ilgop', 'seven'), ('8', '여덟', 'yeodeol', 'eight'), ('9', '아홉', 'ahop', 'nine')]),
+  'korean-days-of-the-week': ('Days of the Week', 'Each day is named after an element!', ((224, 244, 236), (255, 241, 214)), [
+    ('🌙', '월요일', 'woryoil', 'Monday (moon)'), ('🔥', '화요일', 'hwayoil', 'Tuesday (fire)'), ('💧', '수요일', 'suyoil', 'Wednesday (water)'),
+    ('🌳', '목요일', 'mogyoil', 'Thursday (wood)'), ('💰', '금요일', 'geumyoil', 'Friday (metal/gold)'), ('🌏', '토요일', 'toyoil', 'Saturday (earth)'),
+    ('☀️', '일요일', 'iryoil', 'Sunday (sun)'), ('📅', '오늘', 'oneul', 'today'), ('⏭️', '내일', 'naeil', 'tomorrow')]),
+  'korean-family-words': ('Korean Family Words', 'Who is who in a Korean family', ((255, 228, 236), (255, 241, 214)), [
+    ('👩', '엄마', 'eomma', 'mom'), ('👨', '아빠', 'appa', 'dad'), ('👵', '할머니', 'halmeoni', 'grandma'),
+    ('👴', '할아버지', 'harabeoji', 'grandpa'), ('👧', '언니', 'eonni', 'older sister (said by a girl)'), ('👦', '오빠', 'oppa', 'older brother (said by a girl)'),
+    ('👩', '누나', 'nuna', 'older sister (said by a boy)'), ('🧑', '형', 'hyeong', 'older brother (said by a boy)'), ('🧒', '동생', 'dongsaeng', 'younger sibling')]),
+  'korean-colors': ('Korean Colours', 'What is your favourite colour?', ((255, 241, 214), (224, 244, 236)), [
+    ('🔴', '빨간색', 'ppalgansaek', 'red'), ('🟠', '주황색', 'juhwangsaek', 'orange'), ('🟡', '노란색', 'noransaek', 'yellow'),
+    ('🟢', '초록색', 'choroksaek', 'green'), ('🔵', '파란색', 'paransaek', 'blue'), ('🟣', '보라색', 'borasaek', 'purple'),
+    ('🌸', '분홍색', 'bunhongsaek', 'pink'), ('⚫', '검은색', 'geomeunsaek', 'black'), ('⚪', '하얀색', 'hayansaek', 'white')]),
+  'korean-weather': ('Korean Weather Words', "How's the weather where you are?", ((224, 238, 255), (236, 228, 255)), [
+    ('☀️', '맑아요', 'malgayo', "it's sunny / clear"), ('☁️', '흐려요', 'heuryeoyo', "it's cloudy"), ('🌧️', '비가 와요', 'biga wayo', "it's raining"),
+    ('❄️', '눈이 와요', 'nuni wayo', "it's snowing"), ('🥵', '더워요', 'deowoyo', "it's hot"), ('🥶', '추워요', 'chuwoyo', "it's cold"),
+    ('💨', '바람이 불어요', 'barami bureoyo', "it's windy"), ('🌤️', '따뜻해요', 'ttatteutaeyo', "it's warm"), ('🍃', '시원해요', 'siwonhaeyo', "it's cool / refreshing")]),
+  'korean-slang-2026': ('Korean Slang 2026', 'What young Koreans actually say', ((236, 228, 255), (255, 224, 236)), [
+    ('😬', '밤티', 'bamti', 'ugly / tacky / meh'), ('🍀', '럭키비키', 'reokkibiki', 'lucky me!'), ('😤', '킹받네', 'kingbanne', 'sooo annoying'),
+    ('🙏', '아자스', 'ajaseu', 'thanks! (friends only)'), ('🎮', 'ㅈㅈ', 'jiji', 'GG, I give up'), ('💞', '썸', 'sseom', 'the stage before dating'),
+    ('📱', '읽씹', 'ikssip', 'left on read'), ('💘', '심쿵', 'simkung', 'heart-thump'), ('💪', '갓생', 'gatsaeng', 'a super productive life')]),
 }
 
 def font(p, s): return ImageFont.truetype(p, s)
@@ -77,7 +105,10 @@ def make(key):
     for i, (emo, ko, rom, en) in enumerate(items):
         x = gx + (i % 3) * (cw + gap); y = gy + (i // 3) * (chh + gap)
         d.rounded_rectangle((x, y, x + cw, y + chh), radius=32, fill=(255, 255, 255, 240))
-        e = emoji(emo, 84); im.alpha_composite(e, (x + (cw - e.width) // 2, y + 22))
+        if emo.isdigit():
+            d.text((x + cw // 2, y + 66), emo, font=font(BLACK, 84), fill=PINK, anchor='mm')
+        else:
+            e = emoji(emo, 84); im.alpha_composite(e, (x + (cw - e.width) // 2, y + 22))
         d.text((x + cw // 2, y + 136), rom, font=fit(d, rom, SEMI, 28, cw - 24), fill=LILAC, anchor='mm')
         d.text((x + cw // 2, y + 188), ko, font=fit(d, ko, BLACK, 58, cw - 24), fill=INK, anchor='mm')
         d.text((x + cw // 2, y + 245), en, font=fit(d, en, BOLD, 28, cw - 24), fill=MUTED, anchor='mm')

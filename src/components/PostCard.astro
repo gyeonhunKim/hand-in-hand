@@ -6,7 +6,7 @@ import path from 'node:path';
 interface Props { lang: Lang; post: any }
 const { lang, post } = Astro.props; const t = ui[lang]; const d = post.data;
 const slug = postSlug(post.id);
-const cover = fs.existsSync(path.join(process.cwd(), 'public', 'ig', slug, '01.jpg')) ? `${import.meta.env.BASE_URL}ig/${slug}/01.jpg` : null;
+const cover = d.image ?? (fs.existsSync(path.join(process.cwd(), 'public', 'ig', slug, '01.jpg')) ? `${import.meta.env.BASE_URL}ig/${slug}/01.jpg` : null);
 const fmt = (x: Date) => x.toLocaleDateString(lang === 'en' ? 'en-GB' : 'ko-KR', { month: 'short', day: 'numeric' });
 ---
 <a class={`pcard ${d.category}`} href={href(lang, `posts/${postSlug(post.id)}/`)}>

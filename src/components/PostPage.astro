@@ -28,7 +28,7 @@ const jsonLd = {
   author: { '@type': 'Person', name: AUTHOR }, publisher: { '@type': 'Organization', name: SITE_NAME },
 };
 ---
-<Base lang={lang} title={d.title} description={d.description} altPath={translated ? `posts/${slug}/` : null} jsonLd={jsonLd} image={cards.length ? cardUrl(cards[0]) : `${import.meta.env.BASE_URL}stickers/${d.sticker}.webp`}>
+<Base lang={lang} title={d.title} description={d.description} altPath={translated ? `posts/${slug}/` : null} jsonLd={jsonLd} image={d.image ?? (cards.length ? cardUrl(cards[0]) : `${import.meta.env.BASE_URL}stickers/${d.sticker}.webp`)}>
   <article class="post">
     <header class={`phead ${d.category}`}>
       <div>
@@ -38,7 +38,8 @@ const jsonLd = {
       </div>
       <img src={`${import.meta.env.BASE_URL}stickers/${d.sticker}.webp`} alt="" width="150" />
     </header>
-    {cards.length > 1 && (
+    {d.image && <img class="hero-image" src={d.image} alt={d.title} width="1080" height="1350" />}
+    {!d.image && cards.length > 1 && (
       <section class="cards" aria-label={lang === 'en' ? 'Swipe the cards' : '카드로 보기'}>
         <p class="swipe">{lang === 'en' ? '👉 Swipe the cards' : '👉 카드로 넘겨 보기'}</p>
         <div class="strip">{cards.map((f, i) => <img src={cardUrl(f)} alt={`${d.title} — ${i + 1}/${cards.length}`} width="1080" height="1350" loading={i < 2 ? 'eager' : 'lazy'} />)}</div>
@@ -82,6 +83,7 @@ const jsonLd = {
   .content :global(table) { border-collapse:collapse; width:100%; background:#fff; border-radius:12px; overflow:hidden; }
   .content :global(th), .content :global(td) { border:1px solid var(--line); padding:8px 10px; text-align:left; }
   .content :global(th) { background: var(--accent-soft); }
+  .hero-image { display:block; width:100%; max-width:540px; height:auto; margin:18px 0; border-radius:24px; box-shadow: var(--shadow); }
   .cards { margin: 18px 0 8px; }
   .swipe { margin: 0 0 6px; font-weight: 800; color: var(--accent); font-size: .9rem; }
   .strip { display:flex; gap:12px; overflow-x:auto; scroll-snap-type:x mandatory; padding-bottom:10px; }

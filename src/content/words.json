@@ -2318,5 +2318,127 @@
     "from": [
       "top5-korean-food-words"
     ]
+  },
+  {
+    "id": "saranghae",
+    "korean": "사랑해",
+    "romanization": "saranghae",
+    "meaning": {
+      "en": "I love you",
+      "ko": "사랑해"
+    },
+    "explanation": {
+      "en": "The casual form, for partners, close friends and family. Polite: 사랑해요 (saranghaeyo). Very formal or on stage: 사랑합니다 (saranghamnida).",
+      "ko": "반말 '사랑해', 존댓말 '사랑해요', 아주 공손하게 '사랑합니다'."
+    },
+    "level": "beginner",
+    "from": [
+      "how-to-say-i-love-you-in-korean"
+    ],
+    "example": {
+      "ko": "엄마, 사랑해!",
+      "romanization": "eomma, saranghae!",
+      "en": "Mom, I love you!"
+    }
+  },
+  {
+    "id": "gobaek",
+    "korean": "고백",
+    "romanization": "gobaek",
+    "meaning": {
+      "en": "confession (of love)",
+      "ko": "고백"
+    },
+    "explanation": {
+      "en": "In Korea you usually \"confess\" (고백하다) before officially dating. Many couples count their anniversaries from the day of the 고백.",
+      "ko": "사귀기 전에 하는 고백. 커플은 고백한 날부터 날짜를 세요."
+    },
+    "level": "beginner",
+    "from": [
+      "how-to-say-i-love-you-in-korean"
+    ],
+    "example": {
+      "ko": "나 오늘 고백할 거야.",
+      "romanization": "na oneul gobaekal geoya.",
+      "en": "I'm going to confess today."
+    }
+  },
+  {
+    "id": "saengil",
+    "korean": "생일",
+    "romanization": "saengil",
+    "meaning": {
+      "en": "birthday",
+      "ko": "생일"
+    },
+    "explanation": {
+      "en": "생일 축하해! (saengil chukahae!) = Happy birthday! Polite: 생일 축하해요 / 생일 축하드려요.",
+      "ko": "생일 축하해! 공손하게는 생일 축하드려요."
+    },
+    "level": "beginner",
+    "from": [
+      "korean-birthday-culture"
+    ],
+    "example": {
+      "ko": "생일 축하해!",
+      "romanization": "saengil chukahae!",
+      "en": "Happy birthday!"
+    }
+  },
+  {
+    "id": "miyeokguk",
+    "korean": "미역국",
+    "romanization": "miyeokguk",
+    "meaning": {
+      "en": "seaweed soup (birthday soup)",
+      "ko": "미역국"
+    },
+    "explanation": {
+      "en": "Mothers eat seaweed soup after giving birth, so Koreans eat it on their birthday to remember their mum. \"Did you eat seaweed soup?\" = \"Was it your birthday?\"",
+      "ko": "출산 후 엄마가 먹는 미역국을, 생일마다 먹으며 엄마를 생각해요."
+    },
+    "level": "beginner",
+    "from": [
+      "korean-birthday-culture"
+    ]
+  },
+  {
+    "id": "dol",
+    "korean": "돌",
+    "romanization": "dol",
+    "meaning": {
+      "en": "a baby's first birthday",
+      "ko": "돌"
+    },
+    "explanation": {
+      "en": "A big party (돌잔치) for a baby's first birthday. At 돌잡이 the baby picks an object, like a pencil, money or a microphone, which jokingly \"predicts\" their future.",
+      "ko": "아기 첫 생일 돌잔치. 돌잡이로 미래를 점쳐요."
+    },
+    "level": "beginner",
+    "from": [
+      "korean-birthday-culture"
+    ]
+  },
+  {
+    "id": "man-nai",
+    "korean": "만 나이",
+    "romanization": "man nai",
+    "meaning": {
+      "en": "international age (age counted from 0)",
+      "ko": "만 나이"
+    },
+    "explanation": {
+      "en": "Since 28 June 2023, Korea officially uses international age (만 나이) in law and administration. The old \"Korean age\" made everyone one or two years older.",
+      "ko": "2023년 6월 28일부터 법과 행정에서 만 나이를 써요."
+    },
+    "level": "beginner",
+    "from": [
+      "korean-age-explained"
+    ],
+    "example": {
+      "ko": "저는 만으로 스물아홉이에요.",
+      "romanization": "jeoneun maneuro seumulahobieyo.",
+      "en": "I'm 29 in international age."
+    }
   }
 ]

@@ -93,6 +93,7 @@ const posts = defineCollection({
     category: z.enum(['beauty', 'idols', 'music', 'learn', 'dramas']),
     series: z.enum(['top5']).optional(),
     sticker: z.string().default('hanguk'),     // file in public/stickers (without .webp)
+    image: z.string().optional(),              // e.g. /infographics/korean-colors.png (hero, share image, thumbnail)
     pubDate: z.coerce.date(),
     updatedDate: z.coerce.date().optional(),
     words: z.array(z.string()).default([]),    // Korean corner: ids from words.json
