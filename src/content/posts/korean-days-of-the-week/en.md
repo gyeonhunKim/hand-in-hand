@@ -1,13 +1,13 @@
 ---
 title: "Days of the Week in Korean (월요일 to 일요일): Each One Is Named After an Element"
-description: "Days of the Week: a free chart by a native Korean with Hangul, pronunciation and meaning. Each day is named after an element!."
+description: "Days of the Week: a free chart by a native Korean with Hangul, pronunciation and meaning. Each day is named after an element!"
 category: learn
 sticker: tower
 image: /infographics/korean-days-of-the-week.png
 pubDate: 2026-12-18T05:00:00Z
 ---
 
-Each day is named after an element!. Save the chart, share it with your study group, and practise out loud. 🔊
+Each day is named after an element! Save the chart, share it with your study group, and practise out loud. 🔊
 
 | Korean | Pronunciation | Meaning |
 |---|---|---|

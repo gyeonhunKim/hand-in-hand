@@ -1,0 +1,28 @@
+---
+title: "외국인 친구에게 알려 주는 한국어 신체 부위 이름"
+description: "한국인이 직접 만든 무료 단어표: Body Parts in Korean. 외국인 친구에게 그대로 보내 주세요."
+category: learn
+sticker: hanguk
+image: /infographics/korean-body-parts.png
+pubDate: 2026-12-01T06:00:00Z
+---
+
+외국인 친구에게 이 단어표를 그대로 보내 주세요. 💖
+
+| 한국어 | 발음 | 뜻 |
+|---|---|---|
+| 머리 | meori | head / hair |
+| 얼굴 | eolgul | face |
+| 눈 | nun | eyes |
+| 코 | ko | nose |
+| 입 | ip | mouth |
+| 귀 | gwi | ear |
+| 손 | son | hand |
+| 다리 | dari | leg |
+| 발 | bal | foot |
+
+## 외국인 친구에게 알려 줄 팁
+
+한국 아이들은 **머리 어깨 무릎 발** 노래로 배워요. 외국인 친구에게 **눈**이 '눈(eye)'과 '눈(snow)' 둘 다라는 것도 알려 주세요.
+
+**다른 언어 버전:** [Español](/infographics/es/korean-body-parts.png) · [Português](/infographics/pt/korean-body-parts.png) · [Français](/infographics/fr/korean-body-parts.png) · [Deutsch](/infographics/de/korean-body-parts.png) · [Magyar](/infographics/hu/korean-body-parts.png) · [Bahasa Indonesia](/infographics/id/korean-body-parts.png)

@@ -1,13 +1,13 @@
 ---
 title: "Colours in Korean: 빨간색, 파란색, 노란색… with Pronunciation"
-description: "Korean Colours: a free chart by a native Korean with Hangul, pronunciation and meaning. What is your favourite colour?."
+description: "Korean Colours: a free chart by a native Korean with Hangul, pronunciation and meaning. What is your favourite colour?"
 category: learn
 sticker: flag
 image: /infographics/korean-colors.png
 pubDate: 2026-12-20T05:00:00Z
 ---
 
-What is your favourite colour?. Save the chart, share it with your study group, and practise out loud. 🔊
+What is your favourite colour? Save the chart, share it with your study group, and practise out loud. 🔊
 
 | Korean | Pronunciation | Meaning |
 |---|---|---|

@@ -64,6 +64,30 @@ SETS = {
     ('😬', '밤티', 'bamti', 'ugly / tacky / meh'), ('🍀', '럭키비키', 'reokkibiki', 'lucky me!'), ('😤', '킹받네', 'kingbanne', 'sooo annoying'),
     ('🙏', '아자스', 'ajaseu', 'thanks! (friends only)'), ('🎮', 'ㅈㅈ', 'jiji', 'GG, I give up'), ('💞', '썸', 'sseom', 'the stage before dating'),
     ('📱', '읽씹', 'ikssip', 'left on read'), ('💘', '심쿵', 'simkung', 'heart-thump'), ('💪', '갓생', 'gatsaeng', 'a super productive life')]),
+  'korean-body-parts': ('Body Parts in Korean', 'Point and say it in Korean!', ((255, 232, 222), (255, 244, 214)), [
+    ('💆', '머리', 'meori', 'head / hair'), ('🙂', '얼굴', 'eolgul', 'face'), ('👀', '눈', 'nun', 'eyes'),
+    ('👃', '코', 'ko', 'nose'), ('👄', '입', 'ip', 'mouth'), ('👂', '귀', 'gwi', 'ear'),
+    ('✋', '손', 'son', 'hand'), ('🦵', '다리', 'dari', 'leg'), ('🦶', '발', 'bal', 'foot')]),
+  'korean-animals': ('Animals in Korean', 'Which one is your favourite?', ((222, 245, 232), (232, 238, 255)), [
+    ('🐶', '개 / 강아지', 'gae / gangaji', 'dog / puppy'), ('🐱', '고양이', 'goyangi', 'cat'), ('🐯', '호랑이', 'horangi', 'tiger'),
+    ('🐰', '토끼', 'tokki', 'rabbit'), ('🐻', '곰', 'gom', 'bear'), ('🐷', '돼지', 'dwaeji', 'pig'),
+    ('🐦', '새', 'sae', 'bird'), ('🐟', '물고기', 'mulgogi', 'fish'), ('🐴', '말', 'mal', 'horse')]),
+  'korean-drinks': ('Drinks in Korean', 'Order your drink in Korean', ((255, 236, 222), (240, 230, 255)), [
+    ('☕', '커피', 'keopi', 'coffee'), ('🍵', '차', 'cha', 'tea'), ('💧', '물', 'mul', 'water'),
+    ('🥛', '우유', 'uyu', 'milk'), ('🧃', '주스', 'juseu', 'juice'), ('🧋', '버블티', 'beobeulti', 'bubble tea'),
+    ('🥤', '콜라', 'kolla', 'cola'), ('🍺', '맥주', 'maekju', 'beer'), ('🍶', '소주', 'soju', 'soju')]),
+  'korean-fruits': ('Fruits in Korean', 'Sweet words for sweet chingus', ((255, 228, 232), (255, 246, 214)), [
+    ('🍎', '사과', 'sagwa', 'apple'), ('🍌', '바나나', 'banana', 'banana'), ('🍓', '딸기', 'ttalgi', 'strawberry'),
+    ('🍇', '포도', 'podo', 'grapes'), ('🍉', '수박', 'subak', 'watermelon'), ('🍊', '귤', 'gyul', 'mandarin'),
+    ('🍑', '복숭아', 'boksunga', 'peach'), ('🍐', '배', 'bae', 'pear'), ('🍋', '레몬', 'remon', 'lemon')]),
+  'korean-places': ('Places in Korean', 'Where are you going?', ((226, 240, 255), (236, 255, 240)), [
+    ('🏪', '편의점', 'pyeonuijeom', 'convenience store'), ('🏥', '병원', 'byeongwon', 'hospital'), ('🏫', '학교', 'hakgyo', 'school'),
+    ('🏦', '은행', 'eunhaeng', 'bank'), ('🚇', '지하철역', 'jihacheollyeok', 'subway station'), ('☕', '카페', 'kape', 'café'),
+    ('🍜', '식당', 'sikdang', 'restaurant'), ('🛫', '공항', 'gonghang', 'airport'), ('🏨', '호텔', 'hotel', 'hotel')]),
+  'korean-love-words': ('Love Words in Korean', 'For your crush, your partner, your bias 💕', ((255, 226, 238), (246, 232, 255)), [
+    ('💕', '사랑해', 'saranghae', 'I love you'), ('😊', '좋아해', 'joahae', 'I like you'), ('🥺', '보고 싶어', 'bogo sipeo', 'I miss you'),
+    ('🍯', '자기야', 'jagiya', 'honey / babe'), ('👦', '남자친구', 'namja chingu', 'boyfriend'), ('👧', '여자친구', 'yeoja chingu', 'girlfriend'),
+    ('🌹', '데이트', 'deiteu', 'date'), ('💌', '고백', 'gobaek', 'confession'), ('💍', '결혼', 'gyeolhon', 'marriage')]),
 }
 
 def font(p, s): return ImageFont.truetype(p, s)
@@ -103,6 +127,7 @@ def make(key, lang='en'):
     d.text((W - 60, 85), by, font=fit(d, by, BOLD, 30, 520), fill=MUTED, anchor='rm')
     tf = fit(d, title, BLACK, 92, W - 120)
     d.text((W // 2, 200), title, font=tf, fill=INK, anchor='mm')
+    sub = ''.join(c for c in sub if ord(c) < 0x2600).strip()  # the text font has no emoji
     d.text((W // 2, 272), sub, font=fit(d, sub, SEMI, 38, W - 120), fill=PINK, anchor='mm')
     # 3x3 grid
     gx, gy, gap = 60, 330, 20

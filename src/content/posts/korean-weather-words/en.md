@@ -1,13 +1,13 @@
 ---
 title: "Weather in Korean: How to Say It's Cold, Hot, Raining or Snowing"
-description: "Korean Weather Words: a free chart by a native Korean with Hangul, pronunciation and meaning. How's the weather where you are?."
+description: "Korean Weather Words: a free chart by a native Korean with Hangul, pronunciation and meaning. How's the weather where you are?"
 category: learn
 sticker: tower
 image: /infographics/korean-weather.png
 pubDate: 2026-12-21T05:00:00Z
 ---
 
-How's the weather where you are?. Save the chart, share it with your study group, and practise out loud. 🔊
+How's the weather where you are? Save the chart, share it with your study group, and practise out loud. 🔊
 
 | Korean | Pronunciation | Meaning |
 |---|---|---|
