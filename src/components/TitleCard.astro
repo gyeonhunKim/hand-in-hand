@@ -11,7 +11,7 @@ const slug = slugOf(entry.id);
    data-search={`${d.title} ${d.originalTitle} ${d.genres.join(' ')}`.toLowerCase()}
    data-type={d.type} data-services={services.join(' ')}>
   <div class="art">
-    {d.photo ? <img src={d.photo.src} alt="" loading="lazy" /> : <Cover slug={slug} title={d.title} originalTitle={d.originalTitle} year={d.year} type={t[d.type]} />}
+    {d.photo ? <img src={d.photo.src} alt="" loading="lazy" /> : <Cover slug={slug} title={d.title} originalTitle={d.originalTitle} year={d.year} type={t[d.type]} rating={d.rating} genres={d.genres} />}
   </div>
   <div class="card-top">
     <span class="type">{t[d.type]}</span><span class="year">{d.year}</span>
@@ -25,9 +25,9 @@ const slug = slugOf(entry.id);
   <span class="more">{t.readReview}</span>
 </a>
 <style>
-  .art { aspect-ratio: 16 / 10; overflow:hidden; border-radius:10px; background:#222; }
+  .art { aspect-ratio: 8 / 5; overflow:hidden; border-radius:10px; background:#222; }
   .art img { width:100%; height:100%; object-fit:cover; display:block; }
-  .art :global(svg) { margin-top:-26%; border-radius:0; }
+  .art :global(svg) { width:100%; height:100%; border-radius:0; }
   .card { display:flex; flex-direction:column; background:var(--panel); border:1px solid var(--line); border-radius:var(--radius); padding:12px; color:var(--text); text-decoration:none; transition: transform .15s, border-color .15s; }
   .card:hover { transform: translateY(-2px); border-color: var(--accent); }
   .card-top { margin-top:14px; display:flex; justify-content:space-between; font-size:.78rem; color:var(--muted); text-transform:uppercase; letter-spacing:.06em; }
