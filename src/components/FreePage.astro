@@ -44,6 +44,15 @@ const lead = en
     </div>
   </section>
 
+  <section class="res">
+    <img src={`${B}downloads/korea-trip-checklist.png`} alt="" loading="lazy" />
+    <div>
+      <h2>{en ? 'Korea trip checklist (A4)' : '한국 여행 체크리스트 (A4)'}</h2>
+      <p class="muted">{en ? 'Everything to check before you book, before you fly, when you pack and when you land.' : '예약 전, 출발 전, 짐 쌀 때, 도착 후 확인할 것들을 한 장에.'}</p>
+      <div class="dl"><a class="btn" href={`${B}downloads/korea-trip-checklist.pdf`} download>PDF</a> <a class="btn ghost" href={href(lang, 'topics/travel/')}>{en ? 'Travel guides →' : '여행 가이드 →'}</a></div>
+    </div>
+  </section>
+
   <h2>{en ? 'Free practice' : '무료 연습'}</h2>
   <div class="more">
     <a href={href(lang, 'quiz/')}><b>🔥 {en ? 'Daily Korean Quiz' : '오늘의 한국어 퀴즈'}</b><span>{en ? 'One question a day. Keep your streak.' : '매일 한 문제, 연속 기록 도전.'}</span></a>

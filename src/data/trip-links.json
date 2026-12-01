@@ -1,0 +1,8 @@
+{
+ "_note": "Practical links in the 'Plan your trip' box. Set affiliate: true when a link becomes an affiliate link: it then gets rel=sponsored and the disclosure line is shown.",
+ "links": [
+  {"icon": "🛂", "en": "Check entry rules (K-ETA / visa)", "ko": "입국 규정 확인 (K-ETA/비자)", "url": "https://www.k-eta.go.kr", "affiliate": false},
+  {"icon": "🚄", "en": "Book KTX trains (Korail)", "ko": "KTX 예매 (코레일)", "url": "https://www.letskorail.com", "affiliate": false},
+  {"icon": "🗺️", "en": "Official tourism info (Visit Korea)", "ko": "공식 관광 정보 (Visit Korea)", "url": "https://english.visitkorea.or.kr", "affiliate": false}
+ ]
+}

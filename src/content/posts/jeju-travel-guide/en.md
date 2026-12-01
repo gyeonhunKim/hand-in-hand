@@ -4,7 +4,7 @@ description: "Planning a trip to Jeju? A Korean explains how to get there, why y
 category: travel
 sticker: bibimbap
 image: /photos/when-life-gives-you-tangerines.webp
-pubDate: 2026-12-09T05:40:00Z
+pubDate: 2026-12-01T09:07:00Z
 ---
 <p class="muted" style="font-size:.78rem">Photo: Korea.net / KOCIS, CC BY-SA 2.0, via <a href="https://commons.wikimedia.org/wiki/File:Seongsan_Ilchulbong_from_the_air.jpg">Wikimedia Commons</a> (Seongsan Ilchulbong)</p>
 
@@ -30,7 +30,7 @@ pubDate: 2026-12-09T05:40:00Z
 ## Jeju culture
 - **해녀** (*haenyeo*): women divers who free-dive for seafood, some well into old age.
 - **돌하르방** (*dolhareubang*): the "stone grandfathers", Jeju's symbol.
-- Watch *When Life Gives You Tangerines* before you go. 👉 [Review](/title/when-life-gives-you-tangerines/)
+- Watch *When Life Gives You Tangerines* before you go.
 
 <div class="kcorner">
 

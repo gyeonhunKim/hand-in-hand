@@ -4,7 +4,7 @@ description: "Visiting Busan? A Korean explains what to see (Haeundae, Gwangalli
 category: travel
 sticker: skewers
 image: /photos/train-to-busan.webp
-pubDate: 2026-12-03T05:40:00Z
+pubDate: 2026-12-01T09:08:00Z
 ---
 <p class="muted" style="font-size:.78rem">Photo: Justin Holzworth, CC BY 2.0, via <a href="https://commons.wikimedia.org/wiki/File:Busan_View.jpg">Wikimedia Commons</a></p>
 

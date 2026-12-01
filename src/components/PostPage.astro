@@ -9,12 +9,15 @@ import PostCard from './PostCard.astro';
 import Engagement from './Engagement.astro';
 import Support from './Support.astro';
 import ShareBar from './ShareBar.astro';
+import PlanTrip from './PlanTrip.astro';
+import AffiliateBox from './AffiliateBox.astro';
 import { ui, href, AUTHOR, SITE_NAME, type Lang } from '../i18n/ui';
 import { postSlug, postHasTranslation, getPosts } from '../lib/posts';
 interface Props { lang: Lang; post: any }
 const { lang, post } = Astro.props; const t = ui[lang]; const d = post.data;
 const slug = postSlug(post.id);
-const { Content } = await render(post);
+const { Content, headings } = await render(post);
+const toc = headings.filter((h) => h.depth === 2);
 const words = (await getCollection('words')).filter((w) => d.words.includes(w.id));
 const translated = await postHasTranslation(slug, lang);
 const more = (await getPosts(lang, (x) => x.category === d.category)).filter((p) => postSlug(p.id) !== slug).slice(0, 3);
@@ -39,7 +42,13 @@ const jsonLd = {
         <p class="muted">{fmt(d.pubDate)}{d.updatedDate && <> · {fmt(d.updatedDate)}</>}</p>
       </div>
     </header>
-    {d.image && <img class="hero-image" src={d.image} alt={d.title} width="1080" height="1350" />}
+    {d.image && <img class:list={['hero-image', { wide: d.category === 'travel' }]} src={d.image} alt={d.title} />}
+    {toc.length >= 4 && (
+      <nav class="toc" aria-label={lang === 'en' ? 'Contents' : '목차'}>
+        <p>{lang === 'en' ? 'In this guide' : '목차'}</p>
+        <ol>{toc.map((h) => <li><a href={`#${h.slug}`}>{h.text.replace(/^\d+\s*/, '')}</a></li>)}</ol>
+      </nav>
+    )}
     {!d.image && cards.length > 1 && (
       <section class="cards" aria-label={lang === 'en' ? 'Swipe the cards' : '카드로 보기'}>
         <p class="swipe">{lang === 'en' ? '👉 Swipe the cards' : '👉 카드로 넘겨 보기'}</p>
@@ -47,6 +56,8 @@ const jsonLd = {
       </section>
     )}
     <div class="content"><Content /></div>
+    {d.category === 'travel' && <PlanTrip lang={lang} />}
+    {d.category === 'learn' && <AffiliateBox lang={lang} group="learn" />}
 
     {words.length > 0 && (
       <section class="corner">
@@ -82,6 +93,10 @@ const jsonLd = {
   .content :global(table) { border-collapse:collapse; width:100%; background:#fff; border-radius:12px; overflow:hidden; }
   .content :global(th), .content :global(td) { border:1px solid var(--line); padding:8px 10px; text-align:left; }
   .content :global(th) { background: var(--accent-soft); }
+  .hero-image.wide { max-width: 100%; max-height: 440px; object-fit: cover; border-radius: 12px; }
+  .toc { background:#fff; border:1px solid var(--line); border-radius: var(--radius); padding: 12px 18px; margin: 16px 0; max-width: 640px; }
+  .toc p { margin: 0 0 4px; font-weight: 800; font-size: .85rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+  .toc ol { margin: 0; padding-left: 1.2em; } .toc li { margin: 2px 0; } .toc a { text-decoration: none; font-weight: 600; }
   .hero-image { display:block; width:100%; max-width:540px; height:auto; margin:18px 0; border-radius:24px; box-shadow: var(--shadow); }
   .cards { margin: 18px 0 8px; }
   .swipe { margin: 0 0 6px; font-weight: 800; color: var(--accent); font-size: .9rem; }

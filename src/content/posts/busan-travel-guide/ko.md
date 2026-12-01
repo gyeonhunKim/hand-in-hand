@@ -4,7 +4,7 @@ description: "부산에 가는 외국인 친구에게 볼거리, 먹거리, 부�
 category: travel
 sticker: skewers
 image: /photos/train-to-busan.webp
-pubDate: 2026-12-03T05:40:00Z
+pubDate: 2026-12-01T09:08:00Z
 ---
 <p class="muted" style="font-size:.78rem">사진: Justin Holzworth, CC BY 2.0, via <a href="https://commons.wikimedia.org/wiki/File:Busan_View.jpg">Wikimedia Commons</a></p>
 

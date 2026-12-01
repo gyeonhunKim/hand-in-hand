@@ -1,0 +1,14 @@
+{
+ "_how": "Paste your affiliate link (from the program's dashboard) into 'link'. Empty = not shown. Every filled link is marked rel=sponsored and the page shows a disclosure line.",
+ "travel": [
+  {"key": "hotels", "icon": "🏨", "en": "Find a hotel in Korea", "ko": "한국 숙소 찾기", "program": "Agoda or Booking.com", "link": ""},
+  {"key": "tours", "icon": "🎟️", "en": "Tours, DMZ trips & attraction tickets", "ko": "투어·DMZ·입장권", "program": "Klook or GetYourGuide", "link": ""},
+  {"key": "esim", "icon": "📶", "en": "Korea eSIM (mobile data)", "ko": "한국 eSIM", "program": "Airalo or Klook", "link": ""},
+  {"key": "insurance", "icon": "🩺", "en": "Travel insurance", "ko": "여행자 보험", "program": "SafetyWing or similar", "link": ""},
+  {"key": "flights", "icon": "✈️", "en": "Flights to Korea", "ko": "한국행 항공권", "program": "Trip.com or Skyscanner", "link": ""}
+ ],
+ "learn": [
+  {"key": "tutor", "icon": "🧑‍🏫", "en": "Practise with a Korean tutor online", "ko": "온라인 한국어 과외", "program": "italki or Preply", "link": ""},
+  {"key": "books", "icon": "📘", "en": "Korean textbooks we recommend", "ko": "추천 한국어 교재", "program": "Amazon Associates", "link": ""}
+ ]
+}

@@ -47,6 +47,33 @@ def hangul_chart():
     im.save(OUT / 'hangul-chart.png', optimize=True)
     im.save(OUT / 'hangul-chart.pdf', 'PDF', resolution=300)
 
+CHECK = [
+    ('Before you book', ['Check K-ETA / visa rules for your passport (k-eta.go.kr)', 'Avoid Seollal and Chuseok dates (trains sell out)', 'Plan your route: fly into Seoul, out of Busan if you can', 'Book accommodation near a subway line']),
+    ('Before you fly', ['Travel insurance', 'eSIM or SIM card for data', 'Download Naver Map or KakaoMap, Papago, Kakao T', 'Visa/Mastercard + a little cash (won)', 'Save your hotel address in Korean', 'Book KTX trains for weekends (letskorail.com)']),
+    ('Packing', ['Passport (+ a copy)', 'Plug: Korea uses 220V, type C/F (same as most of Europe)', 'Comfortable walking shoes', 'Socks you are happy to show (shoes off indoors!)', 'Umbrella (summer) or padded coat (winter)']),
+    ('In Korea', ['T-money card at a convenience store', 'Tax refund: show your passport when shopping', 'Tap in AND tap out on the subway and bus', 'No tipping', 'Learn: 안녕하세요 · 감사합니다 · 이거 주세요']),
+]
+
+def checklist():
+    W, H = 2480, 3508
+    im = Image.new('RGB', (W, H), 'white'); d = ImageDraw.Draw(im)
+    d.rounded_rectangle((150, 150, 250, 250), radius=22, fill=ACCENT)
+    d.text((200, 200), 'K', font=f(BLACK, 70), fill='white', anchor='mm')
+    d.text((275, 200), 'chingu', font=f(BLACK, 70), fill=INK, anchor='lm')
+    d.text((W - 150, 200), 'kchingu.net', font=f(BOLD, 52), fill=MUTED, anchor='rm')
+    d.text((150, 330), 'Korea Trip Checklist', font=f(BLACK, 130), fill=INK)
+    d.text((150, 500), 'Made by a Korean · print it, tick it, enjoy Korea 🇰🇷'.replace(' 🇰🇷', ''), font=f(SEMI, 56), fill=ACCENT)
+    y = 660
+    for title, items in CHECK:
+        d.text((150, y), title, font=f(BLACK, 72), fill=INK); y += 115
+        for it in items:
+            d.rounded_rectangle((170, y + 6, 230, y + 66), radius=10, outline=LILAC, width=6)
+            d.text((270, y + 36), it, font=f(SEMI, 52), fill=INK, anchor='lm'); y += 95
+        y += 45
+    d.text((150, H - 170), 'More guides: kchingu.net/topics/travel', font=f(SEMI, 46), fill=MUTED)
+    im.save(OUT / 'korea-trip-checklist.png', optimize=True)
+    im.save(OUT / 'korea-trip-checklist.pdf', 'PDF', resolution=300)
+
 def chart_packs():
     base = ROOT / 'public/infographics'
     for lang in LANGS:
@@ -62,4 +89,4 @@ def chart_packs():
 
 if __name__ == '__main__':
     OUT.mkdir(parents=True, exist_ok=True)
-    hangul_chart(); chart_packs()
+    hangul_chart(); checklist(); chart_packs()

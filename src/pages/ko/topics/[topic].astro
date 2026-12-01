@@ -1,6 +1,7 @@
 ---
+import TravelHub from '../../../components/TravelHub.astro';
 import TopicPage from '../../../components/TopicPage.astro';
 export function getStaticPaths() { return ['beauty', 'idols', 'music', 'travel', 'kpop'].map((topic) => ({ params: { topic } })); }
 const { topic } = Astro.params;
 ---
-<TopicPage lang="ko" topic={topic as 'beauty'} />
+{topic === 'travel' ? <TravelHub lang="ko" /> : <TopicPage lang="ko" topic={topic as 'beauty'} />}

@@ -4,7 +4,7 @@ description: "제주에 가는 외국인 친구에게 교통, 볼거리, 먹거�
 category: travel
 sticker: bibimbap
 image: /photos/when-life-gives-you-tangerines.webp
-pubDate: 2026-12-09T05:40:00Z
+pubDate: 2026-12-01T09:07:00Z
 ---
 <p class="muted" style="font-size:.78rem">사진: Korea.net / KOCIS, CC BY-SA 2.0, via <a href="https://commons.wikimedia.org/wiki/File:Seongsan_Ilchulbong_from_the_air.jpg">Wikimedia Commons</a> (Seongsan Ilchulbong)</p>
 

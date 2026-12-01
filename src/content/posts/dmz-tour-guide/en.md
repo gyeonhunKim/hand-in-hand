@@ -1,0 +1,29 @@
+---
+title: "Visiting the DMZ from Seoul: What to Expect on a DMZ Tour (by a Korean)"
+description: "Can you visit the DMZ? A Korean explains how DMZ tours from Seoul work, what you'll see (Imjingak, tunnels, observatories), the rules, and what Koreans think about it."
+category: travel
+sticker: flag
+pubDate: 2026-12-01T09:04:00Z
+---
+The **DMZ** (비무장지대, Demilitarized Zone) is the border area between South and North Korea. It's one of the most popular day trips from Seoul, and one of the most emotional places in Korea. 🇰🇷
+
+## How to visit
+- You can't just drive in. Most visitors join a **guided tour** from Seoul (about 1 hour by bus).
+- **Bring your passport.** It's checked at military checkpoints.
+- Tours can be **changed or cancelled at short notice** for security reasons. Keep your plans flexible.
+- Follow the photo rules: in some spots photos are not allowed.
+
+## What tours usually include
+- **Imjingak** (임진각): a park near the border with memorials and the "Freedom Bridge".
+- **An infiltration tunnel**: tunnels dug from the North, discovered in the 1970s, which you can walk into.
+- **An observatory**, such as **Dora Observatory** (도라전망대), from where you can look across into North Korea.
+- **Dorasan station** (도라산역): a train station built for a future railway to the North.
+
+## How Koreans feel about it
+For many Korean families the division is personal: there are still people with relatives in the North. It's a place to be respectful, not a theme park.
+
+<div class="kcorner">
+
+**통일** (*tongil*) = reunification. **분단** (*bundan*) = division. You'll see both words everywhere at the DMZ.
+
+</div>
