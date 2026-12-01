@@ -1,6 +1,6 @@
 ---
 import TopicPage from '../../components/TopicPage.astro';
-export function getStaticPaths() { return ['beauty', 'idols', 'music', 'travel'].map((topic) => ({ params: { topic } })); }
+export function getStaticPaths() { return ['beauty', 'idols', 'music', 'travel', 'kpop'].map((topic) => ({ params: { topic } })); }
 const { topic } = Astro.params;
 ---
 <TopicPage lang="en" topic={topic as 'beauty'} />

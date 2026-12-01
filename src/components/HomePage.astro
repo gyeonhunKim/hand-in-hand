@@ -8,26 +8,38 @@ import EventList from './EventList.astro';
 import SpeakScript from './SpeakScript.astro';
 import NewsList from './NewsList.astro';
 import news from '../data/news.json';
-import { ui, href, type Lang } from '../i18n/ui';
+import { ui, href, AUTHOR, type Lang } from '../i18n/ui';
 import { getPosts } from '../lib/posts';
 import { getTitles } from '../lib/titles';
 import { getUpcomingEvents } from '../lib/events';
 interface Props { lang: Lang }
-const { lang } = Astro.props; const t = ui[lang];
+const { lang } = Astro.props; const t = ui[lang]; const en = lang === 'en';
 const posts = await getPosts(lang);
-const top5 = posts.filter((p) => p.data.series === 'top5').slice(0, 3);
-const latest = posts.filter((p) => p.data.series !== 'top5').slice(0, 6);
+const pick = (f: (d: any) => boolean, n = 3) => posts.filter((p) => f(p.data)).slice(0, n);
+const learn = pick((d) => d.category === 'learn' && d.series !== 'top5');
+const kpop = pick((d) => ['idols', 'music'].includes(d.category));
+const travel = pick((d) => d.category === 'travel');
+const top5 = pick((d) => d.series === 'top5');
 const reviews = (await getTitles(lang)).slice(0, 3);
 const events = (await getUpcomingEvents()).slice(0, 3);
-// Word of the day changes every day (the site rebuilds daily).
+// Word of the day changes every day (the site rebuilds several times a day).
 const words = await getCollection('words');
-const day = Math.floor(Date.now() / 86_400_000);
-const word = words[day % words.length];
+const word = words[Math.floor(Date.now() / 86_400_000) % words.length];
 const P = (n: string) => `${import.meta.env.BASE_URL}photos/${n}.webp`;
 const now = process.env.SITE_NOW ? new Date(process.env.SITE_NOW) : new Date();
 const fresh = [...posts, ...reviews].filter((p) => now.getTime() - p.data.pubDate.getTime() < 86_400_000).length;
 const hasNews = ((news as any)[lang]?.length || (news as any).en?.length) > 0;
-const today = now.toLocaleDateString(lang === 'en' ? 'en-GB' : 'ko-KR', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'Europe/Budapest' });
+const today = now.toLocaleDateString(en ? 'en-GB' : 'ko-KR', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'Europe/Budapest' });
+const pillars = [
+  { key: 'learn', to: 'learn/', img: P('learn-korean'), ko: '한국어',
+    text: en ? 'The Korean people really use: slang, phrases, free word charts and a daily quiz.' : '외국인 친구에게 알려 줄 진짜 한국어: 슬랭, 표현, 단어표, 매일 퀴즈.' },
+  { key: 'kpop', to: 'topics/kpop/', img: P('business-proposal'), ko: '케이팝',
+    text: en ? 'Idols, comebacks, music shows, concerts and fan culture, explained.' : '아이돌, 컴백, 음악방송, 콘서트, 팬 문화.' },
+  { key: 'dramas', to: 'dramas/', img: P('kingdom'), ko: '드라마',
+    text: en ? 'Honest reviews, what the subtitles miss, and where to watch legally.' : '솔직한 리뷰, 자막이 놓친 것, 합법 시청처.' },
+  { key: 'travel', to: 'topics/travel/', img: P('when-life-gives-you-tangerines'), ko: '여행',
+    text: en ? 'Itineraries, transport, apps and tips I would give a friend visiting Korea.' : '한국에 놀러 오는 친구에게 짜 주는 일정, 교통, 앱, 꿀팁.' },
+] as const;
 // Titles of every page that can receive reactions, so the popular box can label them.
 const index: Record<string, string> = {};
 for (const p of posts) index[href(lang, `posts/${p.id.split('/')[0]}/`)] = p.data.title;
@@ -36,34 +48,87 @@ for (const r of await getTitles(lang)) index[href(lang, `title/${r.id.split('/')
 <Base lang={lang} altPath="">
   <section class="hero">
     <div class="copy">
-      <p class="hi">{lang === 'en' ? '안녕 · annyeong' : '안녕 · 반가워요'}</p>
+      <p class="hi">{en ? '안녕하세요 · Made by a Korean' : '안녕하세요 · 한국인이 직접 만드는 사이트'}</p>
       <h1>{t.heroTitle}</h1>
       <p class="lead">{t.tagline}</p>
       <div class="cta">
-        <a class="btn" href={href(lang, 'dramas/')}>{t.topics.dramas}</a>
-        <a class="btn ghost" href={href(lang, 'topics/travel/')}>{t.topics.travel}</a>
-        <a class="btn ghost" href={href(lang, 'learn/')}>{t.topics.learn}</a>
+        {pillars.map((p, i) => <a class:list={['btn', { ghost: i > 0 }]} href={href(lang, p.to)}>{t.topics[p.key]}</a>)}
       </div>
     </div>
-    <div class="mosaic" aria-hidden="true">
-      <img class="m1" src={P('business-proposal')} alt="" />
-      <img class="m2" src={P('kingdom')} alt="" />
-      <img class="m3" src={P('when-life-gives-you-tangerines')} alt="" />
-    </div>
+    <aside class="me">
+      <p class="mehi">👋 {en ? `Hi, I'm ${AUTHOR.split(' ')[0]}` : `안녕하세요, ${AUTHOR === 'Gyeonghun Kim' ? '김경훈' : AUTHOR}입니다`}</p>
+      <p>{en
+        ? 'A Korean software developer living in Hungary. My European friends keep asking me about Korean words, K-pop, dramas and where to go in Korea, so I write it all down here, the way I would explain it to a friend.'
+        : '헝가리에 사는 한국인 개발자예요. 유럽 친구들이 한국어, K-pop, 드라마, 한국 여행을 자꾸 물어봐서, 친구에게 설명하듯 여기에 정리하고 있어요.'}</p>
+      <ul>
+        <li>🇰🇷 {en ? 'Native Korean, born and raised in Korea' : '한국에서 나고 자란 한국인'}</li>
+        <li>🇪🇺 {en ? 'Living in Europe, so I know what confuses foreigners' : '유럽에 살아서 외국인이 헷갈리는 걸 알아요'}</li>
+        <li>✍️ {en ? 'Every post written and checked by me' : '모든 글을 직접 쓰고 확인해요'}</li>
+      </ul>
+      <a href={href(lang, 'about/')}>{en ? 'About me →' : '소개 보기 →'}</a>
+    </aside>
   </section>
 
   <div class="today">
     <span class="date">{today}</span>
-    <span>{lang === 'en' ? `${fresh} new today` : `오늘 새 글 ${fresh}개`}</span>
+    <span>{en ? `${fresh} new today` : `오늘 새 글 ${fresh}개`}</span>
     <a href={href(lang, 'quiz/')}>{t.quiz.title} →</a>
-    {hasNews && <a href={href(lang, 'news/')}>{lang === 'en' ? 'K-News' : 'K-뉴스'} →</a>}
+    {hasNews && <a href={href(lang, 'news/')}>{t.topics.news} →</a>}
   </div>
 
-  {word && (
-    <section class="wotd">
-      <h2>{t.wordOfDay}</h2>
-      <WordCard lang={lang} word={word} />
-      <a class="btn quizbtn" href={href(lang, 'quiz/')}>{t.quiz.title} →</a>
+  <section class="pillars">
+    {pillars.map((p) => (
+      <a class={`pillar ${p.key}`} href={href(lang, p.to)}>
+        <img src={p.img} alt="" loading="lazy" />
+        <span class="shade"></span>
+        <span class="ptext">
+          <small>{p.ko}</small>
+          <strong>{t.topics[p.key]}</strong>
+          <span>{p.text}</span>
+        </span>
+      </a>
+    ))}
+  </section>
+
+  <section>
+    <h2>{t.topics.learn} <a class="see" href={href(lang, 'learn/')}>{t.seeAll}</a></h2>
+    <div class="learnrow">
+      {word && (
+        <div class="wotd">
+          <p class="label">{t.wordOfDay}</p>
+          <WordCard lang={lang} word={word} />
+          <a class="btn quizbtn" href={href(lang, 'quiz/')}>{t.quiz.title} →</a>
+        </div>
+      )}
+      <div class="grid g2">{learn.slice(0, 2).map((p) => <PostCard lang={lang} post={p} />)}</div>
+    </div>
+  </section>
+
+  {kpop.length > 0 && (
+    <section>
+      <h2>{t.topics.kpop} <a class="see" href={href(lang, 'topics/kpop/')}>{t.seeAll}</a></h2>
+      <div class="grid">{kpop.map((p) => <PostCard lang={lang} post={p} />)}</div>
+    </section>
+  )}
+
+  {reviews.length > 0 && (
+    <section>
+      <h2>{t.topics.dramas} <a class="see" href={href(lang, 'dramas/')}>{t.seeAll}</a></h2>
+      <div class="grid">{reviews.map((e) => <TitleCard lang={lang} entry={e} services={[]} />)}</div>
+    </section>
+  )}
+
+  {travel.length > 0 && (
+    <section>
+      <h2>{t.topics.travel} <a class="see" href={href(lang, 'topics/travel/')}>{t.seeAll}</a></h2>
+      <div class="grid">{travel.map((p) => <PostCard lang={lang} post={p} />)}</div>
+    </section>
+  )}
+
+  {hasNews && (
+    <section>
+      <h2>{en ? 'K-News today' : '오늘의 K-뉴스'} <a class="see" href={href(lang, 'news/')}>{t.seeAll}</a></h2>
+      <NewsList lang={lang} limit={6} />
     </section>
   )}
 
@@ -77,27 +142,6 @@ for (const r of await getTitles(lang)) index[href(lang, `title/${r.id.split('/')
     <section>
       <h2>{t.top5Title} <a class="see" href={href(lang, 'top5/')}>{t.seeAll}</a></h2>
       <div class="grid">{top5.map((p) => <PostCard lang={lang} post={p} />)}</div>
-    </section>
-  )}
-
-  {latest.length > 0 && (
-    <section>
-      <h2>{t.latest}</h2>
-      <div class="grid">{latest.map((p) => <PostCard lang={lang} post={p} />)}</div>
-    </section>
-  )}
-
-  {hasNews && (
-    <section>
-      <h2>{lang === 'en' ? 'K-News today' : '오늘의 K-뉴스'} <a class="see" href={href(lang, 'news/')}>{t.seeAll}</a></h2>
-      <NewsList lang={lang} limit={6} />
-    </section>
-  )}
-
-  {reviews.length > 0 && (
-    <section>
-      <h2>{lang === 'en' ? 'Latest reviews' : '최신 리뷰'} <a class="see" href={href(lang, 'dramas/')}>{t.seeAll}</a></h2>
-      <div class="grid">{reviews.map((e) => <TitleCard lang={lang} entry={e} services={[]} />)}</div>
     </section>
   )}
 
@@ -128,21 +172,34 @@ for (const r of await getTitles(lang)) index[href(lang, `title/${r.id.split('/')
   }
 </script>
 <style>
-  .hero { display:grid; grid-template-columns: 1.1fr 1fr; gap:28px; align-items:center; margin:28px 0 12px; }
-  .hi { font-weight:800; color: var(--accent); margin:0; letter-spacing:.04em; font-size:.9rem; }
-  .hero h1 { margin: 6px 0 10px; }
-  .lead { color: var(--muted); font-size:1.05rem; margin:0; }
-  .cta { display:flex; gap:8px; flex-wrap:wrap; margin-top:18px; }
+  .hero { display:grid; grid-template-columns: 1.25fr 1fr; gap:32px; align-items:center; margin:32px 0 14px; }
+  .hi { font-weight:800; color: var(--accent); margin:0; letter-spacing:.03em; font-size:.88rem; }
+  .hero h1 { margin: 8px 0 12px; font-size: clamp(2rem, 5vw, 3rem); }
+  .lead { color: var(--muted); font-size:1.08rem; margin:0; }
+  .cta { display:flex; gap:8px; flex-wrap:wrap; margin-top:20px; }
   .btn { background: var(--text); color:#fff; text-decoration:none; font-weight:700; padding:10px 16px; border-radius:8px; font-size:.95rem; }
   .btn.ghost { background:#fff; color: var(--text); border:1px solid var(--line); }
-  .mosaic { display:grid; grid-template-columns: 1.3fr 1fr; grid-template-rows: 1fr 1fr; gap:8px; height:300px; }
-  .mosaic img { width:100%; height:100%; object-fit:cover; border-radius:10px; }
-  .m1 { grid-row: span 2; }
-  .today { display:flex; flex-wrap:wrap; gap:6px 18px; align-items:center; padding:10px 14px; margin: 8px 0 0; background:#fff; border:1px solid var(--line); border-radius:10px; font-size:.9rem; }
+  .me { background:#fff; border:1px solid var(--line); border-radius: var(--radius); padding:20px 22px; font-size:.93rem; }
+  .me p { margin: 0 0 10px; color: var(--muted); }
+  .me .mehi { color: var(--text); font-weight:800; font-size:1.05rem; }
+  .me ul { list-style:none; padding:0; margin:0 0 12px; display:grid; gap:4px; }
+  .me a { font-weight:700; text-decoration:none; }
+  .today { display:flex; flex-wrap:wrap; gap:6px 18px; align-items:center; padding:10px 14px; background:#fff; border:1px solid var(--line); border-radius:10px; font-size:.9rem; }
   .today .date { font-weight:800; }
   .today a { font-weight:700; text-decoration:none; }
-  .wotd { max-width: 420px; }
-  .quizbtn { display:inline-block; margin-top:14px; }
+  .pillars { display:grid; grid-template-columns: repeat(4, 1fr); gap:12px; margin-top:22px; }
+  .pillar { position:relative; display:block; height:230px; border-radius: var(--radius); overflow:hidden; text-decoration:none; color:#fff; background:#222; }
+  .pillar img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; transition: transform .4s; }
+  .pillar.learn img { object-position: top center; }
+  .pillar:hover img { transform: scale(1.05); }
+  .shade { position:absolute; inset:0; background: linear-gradient(180deg, rgba(0,0,0,.05) 20%, rgba(10,8,14,.82) 100%); }
+  .ptext { position:absolute; left:16px; right:16px; bottom:14px; display:flex; flex-direction:column; gap:2px; }
+  .ptext small { font-weight:800; opacity:.8; letter-spacing:.05em; }
+  .ptext strong { font-size:1.35rem; font-weight:900; letter-spacing:-.02em; }
+  .ptext span { font-size:.85rem; line-height:1.4; opacity:.9; }
+  .learnrow { display:grid; grid-template-columns: 340px 1fr; gap:16px; align-items:start; }
+  .label { font-weight:800; margin:0 0 8px; color: var(--muted); font-size:.85rem; text-transform:uppercase; letter-spacing:.06em; }
+  .quizbtn { display:inline-block; margin-top:12px; }
   .popular ol { padding-left: 1.3em; margin: 0; display: grid; gap: 8px; }
   .popular li { font-weight: 700; }
   .popular a { color: var(--text); text-decoration: none; }
@@ -150,5 +207,7 @@ for (const r of await getTitles(lang)) index[href(lang, `title/${r.id.split('/')
   .popular :global(.pmeta) { color: var(--muted); font-weight: 500; font-size: .9rem; }
   .see { font-size:.9rem; font-weight:700; margin-left:8px; text-decoration:none; }
   .grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap:16px; }
-  @media (max-width: 760px) { .hero { grid-template-columns: 1fr; } .mosaic { height:200px; } }
+  .grid.g2 { grid-template-columns: repeat(2, 1fr); }
+  @media (max-width: 900px) { .pillars { grid-template-columns: repeat(2, 1fr); } .learnrow { grid-template-columns: 1fr; } }
+  @media (max-width: 760px) { .hero { grid-template-columns: 1fr; } .pillar { height:180px; } .grid.g2 { grid-template-columns: 1fr; } }
 </style>

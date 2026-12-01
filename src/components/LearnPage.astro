@@ -13,7 +13,7 @@ const levels = ['beginner', 'intermediate'] as const;
 const posts = await getPosts(lang, (d) => d.category === 'learn');
 ---
 <Base lang={lang} title={t.learnTitle} description={t.learnLead} altPath="learn/">
-  <section class="hero"><h1>📚 {t.learnTitle}</h1><p class="lead">{t.learnLead}</p></section>
+  <section class="hero"><h1>{t.learnTitle}</h1><p class="lead">{t.learnLead}</p></section>
   {posts.length > 0 && <div class="grid posts">{posts.map((p) => <PostCard lang={lang} post={p} />)}</div>}
   {levels.map((lv) => {
     const list = words.filter((w) => w.data.level === lv);

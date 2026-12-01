@@ -4,22 +4,22 @@ import { SITE_NAME, ADSENSE_CLIENT, ui, href, type Lang } from '../i18n/ui';
 interface Props { lang: Lang; title?: string; description?: string; altPath?: string | null; jsonLd?: object; image?: string }
 const { lang, title, description = ui[lang].tagline, altPath = '', jsonLd, image } = Astro.props;
 const t = ui[lang];
-const fullTitle = title ? `${title} | ${SITE_NAME}` : `${SITE_NAME} — ${lang === 'en' ? 'K-dramas, idols, K-beauty & Korean, from your Korean friend' : '한국인 친구가 알려주는 K-드라마, 아이돌, K-뷰티, 한국어'}`;
+const fullTitle = title ? `${title} | ${SITE_NAME}` : `${SITE_NAME} — ${lang === 'en' ? 'Learn Korean, K-pop, K-dramas & Korea travel, from a Korean' : '한국인이 알려 주는 한국어, K-pop, K-드라마, 한국 여행'}`;
 const other: Lang = lang === 'en' ? 'ko' : 'en';
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const altUrl = altPath === null ? null : new URL(href(other, altPath ?? ''), Astro.site);
 const ogImage = new URL(image ?? `${import.meta.env.BASE_URL}stickers/hanbok.webp`, Astro.site);
 const path = Astro.url.pathname;
 const nav = [
-  { key: 'dramas', to: 'dramas/', sticker: 'squid' },
-  { key: 'beauty', to: 'topics/beauty/', sticker: 'beauty/beauty-girl' },
-  { key: 'idols', to: 'topics/idols/', sticker: 'tiger' },
-  { key: 'music', to: 'topics/music/', sticker: 'bubbletea' },
-  { key: 'top5', to: 'top5/', sticker: 'flag' },
-  { key: 'quiz', to: 'quiz/', sticker: 'beauty/cat' },
-  { key: 'travel', to: 'topics/travel/', sticker: 'palace' },
-  { key: 'learn', to: 'learn/', sticker: 'hanguk' },
-  { key: 'events', to: 'events/', sticker: 'pouch' },
+  { key: 'learn', to: 'learn/' },
+  { key: 'kpop', to: 'topics/kpop/' },
+  { key: 'dramas', to: 'dramas/' },
+  { key: 'travel', to: 'topics/travel/' },
+  { key: 'top5', to: 'top5/' },
+  { key: 'quiz', to: 'quiz/' },
+  { key: 'news', to: 'news/' },
+  { key: 'beauty', to: 'topics/beauty/' },
+  { key: 'events', to: 'events/' },
 ] as const;
 ---
 <!doctype html>
