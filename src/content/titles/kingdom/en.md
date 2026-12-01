@@ -10,11 +10,6 @@ spoilers: none
 verdict: "Zombies in Joseon-era Korea, with politics, hunger and the best hats on TV. Brilliant."
 description: "Spoiler-free Kingdom review by a Korean: Netflix's Joseon zombie thriller with Ju Ji-hoon and Bae Doona, why the hats went viral, and the Korean history behind it."
 pubDate: 2026-12-14T05:30:00Z
-photo:
-  src: /photos/kingdom.webp
-  caption: "Changdeokgung Palace in Seoul: a real Joseon palace, like the ones where Kingdom is set"
-  credit: "Cultural Heritage Administration of Korea, KOGL Type 1, via Wikimedia Commons"
-  url: https://commons.wikimedia.org/wiki/File:%EC%B0%BD%EB%8D%95%EA%B6%81_%EC%A0%84%EA%B2%BD_(2012).jpg
 ---
 ## My review
 

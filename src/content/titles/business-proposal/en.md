@@ -10,11 +10,6 @@ spoilers: none
 verdict: "Pure rom-com fun. Short, silly, sweet, and perfect for a weekend binge."
 description: "Spoiler-free Business Proposal review by a Korean: Ahn Hyo-seop and Kim Se-jeong in the fake blind-date rom-com, Korean blind date (matseon) culture, and the rom-com clichés it plays with."
 pubDate: 2026-12-10T05:30:00Z
-photo:
-  src: /photos/business-proposal.webp
-  caption: "Seoul at night: the city of CEOs, office romance and blind dates"
-  credit: "mauveine.kim (edited by Ox1997cow), CC0, via Wikimedia Commons"
-  url: https://commons.wikimedia.org/wiki/File:Cyberpunk_Seoul_View.jpg
 ---
 ## My review
 

@@ -10,11 +10,6 @@ spoilers: none
 verdict: "The perfect first K-drama. Romantic, funny, and it made half of Europe want to visit a Swiss lake."
 description: "Spoiler-free Crash Landing on You review by a Korean in Europe: Hyun Bin and Son Ye-jin, the North Korea setting, the Swiss filming locations, and the North Korean words Koreans found funny."
 pubDate: 2026-12-01T05:20:00Z
-photo:
-  src: /photos/crash-landing-on-you.webp
-  caption: "Iseltwald on Lake Brienz, Switzerland: the lakeside pier from the drama became a pilgrimage spot for fans"
-  credit: "Andrew Bossi, CC BY-SA 2.5, via Wikimedia Commons"
-  url: https://commons.wikimedia.org/wiki/File:5902_-_Iseltwald.JPG
 ---
 ## My review
 

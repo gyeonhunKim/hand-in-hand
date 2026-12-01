@@ -10,11 +10,6 @@ spoilers: none
 verdict: "코미디, 멜로, 재벌가 난리, 김수현의 눈물. 기대한 그대로인데, 정말 잘 만들었어요."
 description: "유럽 사는 한국인의 눈물의 여왕 리뷰 (스포 없음). 외국인 친구에게 설명해 줄 재벌, 용두리, tvN 최고 시청률."
 pubDate: 2026-12-04T05:30:00Z
-photo:
-  src: /photos/queen-of-tears.webp
-  caption: "위에서 본 서울: 용두리와는 너무 다른 재벌가의 세상"
-  credit: "Republic of Korea (Korea.net), CC BY-SA 2.0, via Wikimedia Commons"
-  url: https://commons.wikimedia.org/wiki/File:Lotte_World_Tower_11_(32750045143).jpg
 ---
 ## 내 리뷰
 

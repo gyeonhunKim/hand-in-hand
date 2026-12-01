@@ -3,7 +3,7 @@ export type Lang = 'en' | 'ko';
 // Working name: change it here and it changes everywhere.
 export const SITE_NAME = 'KChingu';
 export const SITE_DOMAIN = 'kchingu.net';
-export const AUTHOR = 'Gyeonghun Kim';
+export const AUTHOR = 'KChingu';   // shown as the author: the site name, no personal name
 export const CONTACT_EMAIL = 'gyeonghun657@gmail.com';
 // Google AdSense publisher ID (public). Ads load only in the production build.
 // Donation page (e.g. https://ko-fi.com/yourname). Empty = the support box stays hidden.

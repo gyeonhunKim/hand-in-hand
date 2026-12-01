@@ -10,11 +10,6 @@ spoilers: none
 verdict: "16부작에 담긴 한 사람의 인생. 부모님 생각에 울었고, 보고 나서 전화했어요."
 description: "유럽 사는 한국인의 폭싹 속았수다 리뷰 (스포 없음). 외국인 친구에게 설명해 줄 제주 사투리 제목, 해녀, 귤."
 pubDate: 2026-12-08T05:30:00Z
-photo:
-  src: /photos/when-life-gives-you-tangerines.webp
-  caption: "애순이와 관식이의 고향, 제주 성산일출봉"
-  credit: "Korea.net / KOCIS, CC BY-SA 2.0, via Wikimedia Commons"
-  url: https://commons.wikimedia.org/wiki/File:Seongsan_Ilchulbong_from_the_air.jpg
 ---
 ## 내 리뷰
 

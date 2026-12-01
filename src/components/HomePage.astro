@@ -9,7 +9,7 @@ import SpeakScript from './SpeakScript.astro';
 import NewsList from './NewsList.astro';
 import NewsKorean from './NewsKorean.astro';
 import news from '../data/news.json';
-import { ui, href, AUTHOR, type Lang } from '../i18n/ui';
+import { ui, href, type Lang } from '../i18n/ui';
 import { getPosts } from '../lib/posts';
 import { getTitles } from '../lib/titles';
 import { getUpcomingEvents } from '../lib/events';
@@ -34,9 +34,9 @@ const today = now.toLocaleDateString(en ? 'en-GB' : 'ko-KR', { weekday: 'long', 
 const pillars = [
   { key: 'learn', to: 'learn/', img: P('learn-korean'), ko: '한국어',
     text: en ? 'The Korean people really use: slang, phrases, free word charts and a daily quiz.' : '외국인 친구에게 알려 줄 진짜 한국어: 슬랭, 표현, 단어표, 매일 퀴즈.' },
-  { key: 'kpop', to: 'topics/kpop/', img: P('business-proposal'), ko: '케이팝',
+  { key: 'kpop', to: 'topics/kpop/', img: P('pillar-kpop'), ko: '케이팝',
     text: en ? 'Idols, comebacks, music shows, concerts and fan culture, explained.' : '아이돌, 컴백, 음악방송, 콘서트, 팬 문화.' },
-  { key: 'dramas', to: 'dramas/', img: P('kingdom'), ko: '드라마',
+  { key: 'dramas', to: 'dramas/', img: P('pillar-dramas'), ko: '드라마',
     text: en ? 'Honest reviews, what the subtitles miss, and where to watch legally.' : '솔직한 리뷰, 자막이 놓친 것, 합법 시청처.' },
   { key: 'travel', to: 'topics/travel/', img: P('when-life-gives-you-tangerines'), ko: '여행',
     text: en ? 'Itineraries, transport, apps and tips I would give a friend visiting Korea.' : '한국에 놀러 오는 친구에게 짜 주는 일정, 교통, 앱, 꿀팁.' },
@@ -57,16 +57,12 @@ for (const r of await getTitles(lang)) index[href(lang, `title/${r.id.split('/')
       </div>
     </div>
     <aside class="me">
-      <p class="mehi">👋 {en ? `Hi, I'm ${AUTHOR.split(' ')[0]}` : `안녕하세요, ${AUTHOR === 'Gyeonghun Kim' ? '김경훈' : AUTHOR}입니다`}</p>
-      <p>{en
-        ? 'A Korean software developer living in Hungary. My European friends keep asking me about Korean words, K-pop, dramas and where to go in Korea, so I write it all down here, the way I would explain it to a friend.'
-        : '헝가리에 사는 한국인 개발자예요. 유럽 친구들이 한국어, K-pop, 드라마, 한국 여행을 자꾸 물어봐서, 친구에게 설명하듯 여기에 정리하고 있어요.'}</p>
+      <p class="mehi">🇰🇷 {en ? 'Made by a Korean in Europe' : '유럽 사는 한국인이 만들어요'}</p>
       <ul>
-        <li>🇰🇷 {en ? 'Native Korean, born and raised in Korea' : '한국에서 나고 자란 한국인'}</li>
-        <li>🇪🇺 {en ? 'Living in Europe, so I know what confuses foreigners' : '유럽에 살아서 외국인이 헷갈리는 걸 알아요'}</li>
-        <li>✍️ {en ? 'Every post written and checked by me' : '모든 글을 직접 쓰고 확인해요'}</li>
+        <li>✅ {en ? 'Korean the way Koreans really speak' : '한국인이 실제로 쓰는 한국어'}</li>
+        <li>✅ {en ? 'Explained for people outside Korea' : '외국인 눈높이로 설명'}</li>
+        <li>✅ {en ? 'Free corrections of your Korean' : '무료 한국어 첨삭'}</li>
       </ul>
-      <a href={href(lang, 'about/')}>{en ? 'About me →' : '소개 보기 →'}</a>
     </aside>
   </section>
 

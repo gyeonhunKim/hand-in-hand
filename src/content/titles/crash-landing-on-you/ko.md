@@ -10,11 +10,6 @@ spoilers: none
 verdict: "첫 K-드라마로 완벽. 로맨틱하고 웃기고, 유럽 사람 절반을 스위스 호수로 보내 버린 드라마."
 description: "유럽 사는 한국인의 사랑의 불시착 리뷰 (스포 없음). 스위스 촬영지, 북한 말, 외국인 친구에게 추천하는 이유."
 pubDate: 2026-12-01T05:20:00Z
-photo:
-  src: /photos/crash-landing-on-you.webp
-  caption: "스위스 브리엔츠 호수의 이젤트발트: 드라마 속 호숫가 선착장은 팬들의 성지가 됐어요"
-  credit: "Andrew Bossi, CC BY-SA 2.5, via Wikimedia Commons"
-  url: https://commons.wikimedia.org/wiki/File:5902_-_Iseltwald.JPG
 ---
 ## 내 리뷰
 

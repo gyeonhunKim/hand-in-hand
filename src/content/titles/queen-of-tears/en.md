@@ -10,11 +10,6 @@ spoilers: none
 verdict: "Comedy, melodrama, chaebol chaos and Kim Soo-hyun crying. Exactly what you expect, done really well."
 description: "Spoiler-free Queen of Tears review by a Korean: Kim Soo-hyun and Kim Ji-won as a married couple in crisis, the chaebol family, Yongdu-ri, and why it broke tvN's ratings record."
 pubDate: 2026-12-04T05:30:00Z
-photo:
-  src: /photos/queen-of-tears.webp
-  caption: "Seoul from above: the world of chaebol families, far from the countryside village of Yongdu-ri"
-  credit: "Republic of Korea (Korea.net), CC BY-SA 2.0, via Wikimedia Commons"
-  url: https://commons.wikimedia.org/wiki/File:Lotte_World_Tower_11_(32750045143).jpg
 ---
 ## My review
 

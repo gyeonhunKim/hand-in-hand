@@ -10,11 +10,6 @@ spoilers: none
 verdict: "내가 본 가장 통쾌한 복수극. 차갑고, 인내심 있고, 멈출 수가 없어요."
 description: "유럽 사는 한국인의 더 글로리 리뷰 (스포 없음). 외국인 친구에게 설명해 줄 학폭, 바둑, 연진아 밈."
 pubDate: 2026-12-01T05:21:00Z
-photo:
-  src: /photos/the-glory.webp
-  caption: "바둑: 동은의 복수를 상징하는 게임"
-  credit: "Donarreiskoffer, CC BY-SA 3.0, via Wikimedia Commons"
-  url: https://commons.wikimedia.org/wiki/File:Go_board.jpg
 ---
 ## 내 리뷰
 

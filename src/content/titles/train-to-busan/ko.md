@@ -9,11 +9,6 @@ spoilers: none
 verdict: "내가 아는 최고의 좀비 영화이자, 나를 울린 유일한 좀비 영화."
 description: "유럽 사는 한국인의 부산행 리뷰 (스포 없음). 외국인 친구에게 추천하기 좋은 이유와 KTX, 마동석 이야기."
 pubDate: 2026-12-01T05:11:00Z
-photo:
-  src: /photos/train-to-busan.webp
-  caption: "부산행 열차의 목적지, 부산"
-  credit: "Justin Holzworth, CC BY 2.0, via Wikimedia Commons"
-  url: https://commons.wikimedia.org/wiki/File:Busan_View.jpg
 ---
 ## 내 리뷰
 

@@ -10,11 +10,6 @@ spoilers: none
 verdict: "순도 100% 로코. 짧고, 유치하고, 달달해서 주말 정주행에 딱."
 description: "유럽 사는 한국인의 사내맞선 리뷰 (스포 없음). 외국인 친구에게 설명해 줄 맞선과 소개팅 차이."
 pubDate: 2026-12-10T05:30:00Z
-photo:
-  src: /photos/business-proposal.webp
-  caption: "밤의 서울: 사장님, 사내 연애, 맞선의 도시"
-  credit: "mauveine.kim (edited by Ox1997cow), CC0, via Wikimedia Commons"
-  url: https://commons.wikimedia.org/wiki/File:Cyberpunk_Seoul_View.jpg
 ---
 ## 내 리뷰
 

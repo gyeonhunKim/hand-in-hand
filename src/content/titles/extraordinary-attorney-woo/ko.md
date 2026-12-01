@@ -10,11 +10,6 @@ spoilers: none
 verdict: "내가 아는 가장 따뜻한 드라마. 인사할 때마다 '우투더영투더우' 하게 돼요."
 description: "유럽 사는 한국인의 이상한 변호사 우영우 리뷰 (스포 없음). 외국인 친구에게 설명해 줄 고래, 김밥, 회문 이름."
 pubDate: 2026-12-02T05:30:00Z
-photo:
-  src: /photos/extraordinary-attorney-woo.webp
-  caption: "김밥: 안에 뭐가 들었는지 다 보여서 영우가 매일 먹는 음식"
-  credit: "changupn, Pixabay licence, via Wikimedia Commons"
-  url: https://commons.wikimedia.org/wiki/File:Gimbap_(pixabay).jpg
 ---
 ## 내 리뷰
 

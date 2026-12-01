@@ -10,11 +10,6 @@ spoilers: none
 verdict: "A whole life in 16 episodes. I cried for my parents. Then I called them."
 description: "Spoiler-free When Life Gives You Tangerines review by a Korean: IU and Park Bo-gum in Jeju from the 1950s, what the Jeju dialect title means, and why every Korean family cried watching it."
 pubDate: 2026-12-08T05:30:00Z
-photo:
-  src: /photos/when-life-gives-you-tangerines.webp
-  caption: "Seongsan Ilchulbong on Jeju Island, the home of Ae-sun and Gwan-sik"
-  credit: "Korea.net / KOCIS, CC BY-SA 2.0, via Wikimedia Commons"
-  url: https://commons.wikimedia.org/wiki/File:Seongsan_Ilchulbong_from_the_air.jpg
 ---
 ## My review
 

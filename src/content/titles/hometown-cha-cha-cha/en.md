@@ -10,11 +10,6 @@ spoilers: none
 verdict: "A warm hug of a drama. You'll want to move to a Korean seaside village."
 description: "Spoiler-free Hometown Cha-Cha-Cha review by a Korean: Shin Min-a and Kim Seon-ho in a seaside village, Korean small-town life, the Pohang filming location, and the dialect."
 pubDate: 2026-12-12T05:30:00Z
-photo:
-  src: /photos/hometown-cha-cha-cha.webp
-  caption: "Cheongha in Pohang, the seaside town where the fictional village of Gongjin was filmed"
-  credit: "@seungmia, CC BY 3.0, via Wikimedia Commons"
-  url: https://commons.wikimedia.org/wiki/File:Cheongha_Market.jpg
 ---
 ## My review
 

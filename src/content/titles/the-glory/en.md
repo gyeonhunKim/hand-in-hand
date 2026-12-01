@@ -10,11 +10,6 @@ spoilers: none
 verdict: "The most satisfying revenge story I've ever watched. Cold, patient and impossible to stop."
 description: "Spoiler-free The Glory review by a Korean: Song Hye-kyo's Netflix revenge drama about school bullying, the meaning of baduk (Go), the '연진아' meme, and why it hit Korea so hard."
 pubDate: 2026-12-01T05:21:00Z
-photo:
-  src: /photos/the-glory.webp
-  caption: "A game of Go (baduk, 바둑): the board game at the heart of Dong-eun's revenge"
-  credit: "Donarreiskoffer, CC BY-SA 3.0, via Wikimedia Commons"
-  url: https://commons.wikimedia.org/wiki/File:Go_board.jpg
 ---
 ## My review
 

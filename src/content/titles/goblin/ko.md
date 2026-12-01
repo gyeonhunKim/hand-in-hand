@@ -10,11 +10,6 @@ spoilers: none
 verdict: "939살 도깨비, 저승사자 룸메이트, 그리고 역대급 OST. 현대의 고전."
 description: "유럽 사는 한국인의 도깨비 리뷰 (스포 없음). 외국인 친구에게 설명해 줄 도깨비, 저승사자, 퀘벡과 주문진."
 pubDate: 2026-12-06T05:30:00Z
-photo:
-  src: /photos/goblin.webp
-  caption: "도깨비의 명장면을 찍은 캐나다 퀘벡의 샤토 프롱트낙"
-  credit: "Bernard Gagnon, CC BY-SA 3.0, via Wikimedia Commons"
-  url: https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_Frontenac01.jpg
 ---
 ## 내 리뷰
 

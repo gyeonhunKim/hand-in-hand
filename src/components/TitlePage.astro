@@ -22,7 +22,7 @@ const fmt = (x: Date) => x.toLocaleDateString(lang === 'en' ? 'en-GB' : 'ko-KR',
 const jsonLd = {
   '@context': 'https://schema.org', '@type': 'Review',
   name: d.title, reviewBody: d.verdict, datePublished: d.pubDate.toISOString().slice(0, 10), inLanguage: lang,
-  author: { '@type': 'Person', name: AUTHOR },
+  author: { '@type': 'Organization', name: AUTHOR },
   publisher: { '@type': 'Organization', name: SITE_NAME },
   reviewRating: { '@type': 'Rating', ratingValue: d.rating, bestRating: 5, worstRating: 0 },
   itemReviewed: { '@type': d.type === 'movie' ? 'Movie' : 'TVSeries', name: d.title, alternateName: d.originalTitle, dateCreated: String(d.year) },
@@ -41,7 +41,7 @@ const jsonLd = {
       {d.year}{d.episodes && <> · {d.episodes} {t.episodes}</>}
       {d.genres.map((g: string) => <span class="chip">{g}</span>)}
     </p>
-    <div class="score"><span class="stars">{stars(d.rating)}</span> <strong>{d.rating}/5</strong> <span class="muted">— {t.myScore}, {AUTHOR}</span></div>
+    <div class="score"><span class="stars">{stars(d.rating)}</span> <strong>{d.rating}/5</strong> <span class="muted">— {t.myScore}</span></div>
     <p class="verdict">“{d.verdict}”</p>
     </div>
     </div>
@@ -89,7 +89,7 @@ const jsonLd = {
       </section>
     )}
 
-    <p class="byline muted">— {AUTHOR}, {fmt(d.pubDate)}{d.updatedDate && <> · {fmt(d.updatedDate)}</>}</p>
+    <p class="byline muted">{fmt(d.pubDate)}{d.updatedDate && <> · {fmt(d.updatedDate)}</>}</p>
     <Engagement lang={lang} />
   </article>
   <SpeakScript />

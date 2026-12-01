@@ -10,11 +10,6 @@ spoilers: none
 verdict: "조선 시대 좀비, 정치, 굶주림, 그리고 TV 최고의 모자. 명작."
 description: "유럽 사는 한국인의 킹덤 리뷰 (스포 없음). 외국인 친구에게 설명해 줄 갓 열풍과 조선 시대 이야기."
 pubDate: 2026-12-14T05:30:00Z
-photo:
-  src: /photos/kingdom.webp
-  caption: "서울 창덕궁: 킹덤의 배경인 조선 궁궐"
-  credit: "Cultural Heritage Administration of Korea, KOGL Type 1, via Wikimedia Commons"
-  url: https://commons.wikimedia.org/wiki/File:%EC%B0%BD%EB%8D%95%EA%B6%81_%EC%A0%84%EA%B2%BD_(2012).jpg
 ---
 ## 내 리뷰
 
