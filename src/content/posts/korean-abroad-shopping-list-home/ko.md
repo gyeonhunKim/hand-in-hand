@@ -8,25 +8,25 @@ pubDate: 2026-12-03T09:00:00Z
 유럽으로 돌아가기 전 실제 장바구니 2편이에요. 1편이 음식이었다면, 이번엔 **한국이 그냥 더 잘 만드는 작고 기발한 물건들**이에요. 🧳🏠
 
 ## 🍳 주방
-- [글래드 프레스앤씰 매직랩](https://www.coupang.com/vp/products/9445273260): 어떤 그릇에도 착 붙어요. 유럽 마트에선 찾기 어려워요.
-- [락앤락 바로한끼 밥용기](https://www.coupang.com/vp/products/8080894932): 밥을 한 솥 해서 1인분씩 얼려 두고 전자레인지에. 해외 사는 한국인은 다 이렇게 살아요.
-- [스테인리스 쌀 세척볼](https://www.coupang.com/vp/products/7937222227): 거름망 달린 쌀 씻는 볼. 별거 아닌 것 같지만 매일 밥 먹으면 삶이 달라져요.
+- <a href="https://www.coupang.com/vp/products/9445273260" rel="sponsored nofollow noopener" target="_blank">글래드 프레스앤씰 매직랩</a>: 어떤 그릇에도 착 붙어요. 유럽 마트에선 찾기 어려워요.
+- <a href="https://www.coupang.com/vp/products/8080894932" rel="sponsored nofollow noopener" target="_blank">락앤락 바로한끼 밥용기</a>: 밥을 한 솥 해서 1인분씩 얼려 두고 전자레인지에. 해외 사는 한국인은 다 이렇게 살아요.
+- <a href="https://www.coupang.com/vp/products/7937222227" rel="sponsored nofollow noopener" target="_blank">스테인리스 쌀 세척볼</a>: 거름망 달린 쌀 씻는 볼. 별거 아닌 것 같지만 매일 밥 먹으면 삶이 달라져요.
 
 ## 🏠 생활
-- [혼스 핸디 스팀다리미](https://www.coupang.com/vp/products/9619450568): 한국 제품은 작고 강력하고 세일 때 싸요.
-- [글라스터 무타공 샤워기걸이](https://www.coupang.com/vp/products/9501090272): 타일에 붙이는 거라 월세집에 딱이에요.
-- [먼지제거 슬라임](https://www.coupang.com/vp/products/8397200713): 키보드, 차 송풍구 청소용. 이상하게 중독돼요.
-- [로이체 블루투스 마이크](https://www.coupang.com/vp/products/9049848181): 노래방 없는 한국인은 슬퍼요. 🎤 👉 [노래방 한국어](/ko/posts/top5-noraebang-korean/)
+- <a href="https://www.coupang.com/vp/products/9619450568" rel="sponsored nofollow noopener" target="_blank">혼스 핸디 스팀다리미</a>: 한국 제품은 작고 강력하고 세일 때 싸요.
+- <a href="https://www.coupang.com/vp/products/9501090272" rel="sponsored nofollow noopener" target="_blank">글라스터 무타공 샤워기걸이</a>: 타일에 붙이는 거라 월세집에 딱이에요.
+- <a href="https://www.coupang.com/vp/products/8397200713" rel="sponsored nofollow noopener" target="_blank">먼지제거 슬라임</a>: 키보드, 차 송풍구 청소용. 이상하게 중독돼요.
+- <a href="https://www.coupang.com/vp/products/9049848181" rel="sponsored nofollow noopener" target="_blank">로이체 블루투스 마이크</a>: 노래방 없는 한국인은 슬퍼요. 🎤 👉 [노래방 한국어](/ko/posts/top5-noraebang-korean/)
 
 ## 📱 가젯
-- [신지모루 맥세이프 차량용 거치대](https://www.coupang.com/vp/products/9179593205), [슈피겐 듀얼팝 맥핏 폰홀더](https://www.coupang.com/vp/products/9673569065): 디자인 좋고 한국이 훨씬 싸요.
+- <a href="https://www.coupang.com/vp/products/9179593205" rel="sponsored nofollow noopener" target="_blank">신지모루 맥세이프 차량용 거치대</a>, <a href="https://www.coupang.com/vp/products/9673569065" rel="sponsored nofollow noopener" target="_blank">슈피겐 듀얼팝 맥핏 폰홀더</a>: 디자인 좋고 한국이 훨씬 싸요.
 
 ## 💄 뷰티·건강
-- [순면 일회용 페이스타올](https://www.coupang.com/vp/products/8810054168): 위생적이고 부드러워요. 한국식 스킨케어 습관.
-- [보나메두사 모공 프라이머](https://www.coupang.com/vp/products/5796973037)
-- [고탄력 헤어밴드](https://www.coupang.com/vp/products/5079386127): 스킨케어할 때.
-- [플랙커스 치실 대용량](https://www.coupang.com/vp/products/3201074): 한국이 싸요.
-- [차전자피 식이섬유](https://www.coupang.com/vp/products/6382162430): 한국에서 인기 있는 장 건강 보조제.
+- <a href="https://www.coupang.com/vp/products/8810054168" rel="sponsored nofollow noopener" target="_blank">순면 일회용 페이스타올</a>: 위생적이고 부드러워요. 한국식 스킨케어 습관.
+- <a href="https://www.coupang.com/vp/products/5796973037" rel="sponsored nofollow noopener" target="_blank">보나메두사 모공 프라이머</a>
+- <a href="https://www.coupang.com/vp/products/5079386127" rel="sponsored nofollow noopener" target="_blank">고탄력 헤어밴드</a>: 스킨케어할 때.
+- <a href="https://www.coupang.com/vp/products/3201074" rel="sponsored nofollow noopener" target="_blank">플랙커스 치실 대용량</a>: 한국이 싸요.
+- <a href="https://www.coupang.com/vp/products/6382162430" rel="sponsored nofollow noopener" target="_blank">차전자피 식이섬유</a>: 한국에서 인기 있는 장 건강 보조제.
 
 <div class="localtip">
 
