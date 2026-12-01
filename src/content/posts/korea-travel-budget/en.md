@@ -36,6 +36,16 @@ Korea is cheaper than many people expect: public transport and everyday food are
 - Many museums and parks are free; palaces are cheap.
 - **Tax refund**: show your passport when shopping. 👉 [First trip guide](/posts/korea-trip-planning-guide/)
 
+<div class="localtip">
+
+What I tell my friends:
+
+- **Lunch is the cheapest good meal.** Many restaurants have lunch sets (점심 특선) for much less than dinner.
+- **Convenience stores save money** on breakfast and drinks, and the quality is surprisingly good.
+- **Hotels are the main cost**, so stay a little outside the most famous streets but near a subway line.
+
+</div>
+
 <div class="kcorner">
 
 **얼마예요?** (*eolmayeyo?*) = How much is it? **비싸요** (*bissayo*) = It's expensive. **싸요** (*ssayo*) = It's cheap.

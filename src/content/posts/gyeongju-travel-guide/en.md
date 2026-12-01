@@ -31,6 +31,16 @@ One full day is enough for the highlights; two days if you want Bulguksa in the 
 
 👉 Combine it with Busan: [Busan guide](/posts/busan-travel-guide/) · [7-day Korea itinerary](/posts/korea-7-day-itinerary/)
 
+<div class="localtip">
+
+What I tell my friends:
+
+- **Rent a bike or e-bike.** The main sights (tombs, Cheomseongdae, Wolji Pond, Gyochon) are close together and flat.
+- **See Wolji Pond (Donggung) after dark.** The reflections are unforgettable.
+- **Hwangnidan-gil** has the best cafés and bakeries. Try **Gyeongju bread (경주빵)** as a souvenir.
+
+</div>
+
 <div class="kcorner">
 
 **신라** (*Silla*) is pronounced "shil-la". Koreans will be impressed if you know that **천년 고도** (*cheonnyeon godo*) means "thousand-year-old capital".

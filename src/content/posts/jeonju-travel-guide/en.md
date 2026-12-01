@@ -29,6 +29,16 @@ Ask Koreans which city has the best food and many will say **Jeonju** (전주). 
 ## Tip
 Stay one night in a **hanok guesthouse** (한옥 스테이): sleeping on a heated floor (온돌, *ondol*) is an experience.
 
+<div class="localtip">
+
+What I tell my friends:
+
+- **Stay one night in a hanok guesthouse.** The village is magical early in the morning, before the day-trippers arrive.
+- **Bibimbap is the famous one, but try kongnamul gukbap** (bean sprout soup) for breakfast: that's what locals eat.
+- **Nambu Market's night market** (weekend evenings) is great for snacks.
+
+</div>
+
 <div class="kcorner">
 
 **한옥** (*hanok*) = traditional Korean house. **한옥마을** (*hanok maeul*) = hanok village.

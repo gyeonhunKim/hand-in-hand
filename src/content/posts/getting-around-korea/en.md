@@ -34,6 +34,16 @@ Buses are cheaper; KTX is faster. Book trains early on weekends and holidays.
 ## Taxis
 Regular taxis are cheap compared with Europe. Have your destination written in **Korean** (copy from Naver Map) to show the driver.
 
+<div class="localtip">
+
+What I tell my friends:
+
+- **Get a T-money card on day one** and always tap out when you leave a bus: transfers within 30 minutes are discounted or free.
+- **Avoid the subway between 8 and 9 a.m.** on weekdays if you can. It's packed.
+- **Use Kakao T for taxis.** You can see the price and route, and the driver gets your destination in Korean automatically.
+
+</div>
+
 <div class="kcorner">
 
 Taxi Korean: **여기로 가 주세요** (*yeogiro ga juseyo*) = Please go here. Show the address and say it!

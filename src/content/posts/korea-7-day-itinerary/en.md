@@ -31,6 +31,16 @@ One week, three cities, no stress. This is the route I'd plan for a friend's fir
 - Book KTX tickets a few days ahead on weekends. 👉 [Getting around Korea](/posts/getting-around-korea/)
 - Have more days? Add **Jeju** (fly from Busan or Seoul) or **Jeonju**. 👉 [Jeju](/posts/jeju-travel-guide/) · [Jeonju](/posts/jeonju-travel-guide/)
 
+<div class="localtip">
+
+What I tell my friends:
+
+- **Fly into Incheon and out of Busan (Gimhae)** if you can. It saves you a 2.5-hour trip back to Seoul on your last day.
+- **Book the KTX a few days ahead**, especially for Friday and Sunday afternoons.
+- **Gyeongju deserves a night.** Wolji Pond lit up after dark is one of the most beautiful things in Korea.
+
+</div>
+
 <div class="kcorner">
 
 **여행** (*yeohaeng*) = trip. **일정** (*iljeong*) = itinerary. **좋은 여행 되세요!** = Have a great trip!

@@ -30,6 +30,16 @@ Every Korean uses **KakaoTalk** (카카오톡). If you make Korean friends, they
 - **Subway apps** (search "Korea subway") for offline subway maps.
 - **Visit Korea** (the official tourism app/website) for events and info.
 
+<div class="localtip">
+
+What I tell my friends:
+
+- **Naver Map + Papago + Kakao T** are the three I'd install before the flight. That's 90% of what you need.
+- **Turn on Papago's camera mode** for menus with no pictures.
+- **Save addresses in Korean** (copy from the map app) to show taxi drivers.
+
+</div>
+
 <div class="kcorner">
 
 **길 좀 알려 주세요** (*gil jom allyeo juseyo*) = Can you show me the way, please? Koreans will often open Naver Map and show you!

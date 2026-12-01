@@ -24,6 +24,16 @@ The short answer: **April** or **mid-October to early November**. The long answe
 - **Busan International Film Festival** (BIFF): usually October.
 - **Seoul Lantern Festival**: around November–December, along Cheonggyecheon stream.
 
+<div class="localtip">
+
+What I tell my friends:
+
+- **My favourite month is October.** Clear skies, comfortable temperatures and autumn colours everywhere.
+- **Cherry blossoms in early April** are beautiful but crowded; go to the flower spots on a weekday morning.
+- **Avoid long trips during Seollal and Chuseok.** Trains sell out and many family-run shops close.
+
+</div>
+
 <div class="kcorner">
 
 Seasons in Korean: **봄** (spring), **여름** (summer), **가을** (autumn), **겨울** (winter). **벚꽃** (*beotkkot*) = cherry blossom, **단풍** (*danpung*) = autumn leaves.

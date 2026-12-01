@@ -32,6 +32,17 @@ pubDate: 2026-12-01T09:07:00Z
 - **돌하르방** (*dolhareubang*): the "stone grandfathers", Jeju's symbol.
 - Watch *When Life Gives You Tangerines* before you go.
 
+<div class="localtip">
+
+What I tell my friends:
+
+- **Rent a car if you can drive.** Buses exist, but Jeju is built for driving, and the best spots are spread out.
+- **Split your stay between the east and west**, or pick one side. Driving around the whole island in a day is exhausting.
+- **Try black pork (흑돼지) BBQ** and a bowl of hallabong or tangerine juice from a roadside stand.
+- **Check the weather daily.** Jeju changes fast; keep Hallasan for the clearest day.
+
+</div>
+
 <div class="kcorner">
 
 Jeju dialect is famously hard even for Koreans: **혼저 옵서예** (*honjeo opseoye*) = Welcome! You'll see it on signs at the airport.

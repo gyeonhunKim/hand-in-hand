@@ -50,6 +50,17 @@ Korea uses **220V and the same round two-pin plugs (type C/F)** as most of Europ
 - Stand on the right on escalators; be quiet on the subway.
 - Priority seats on the subway are for elderly and pregnant people: leave them empty.
 
+<div class="localtip">
+
+What I tell my friends:
+
+- **Don't try to see everything.** First-timers who do Seoul + one other city have a much better trip than those who rush through five.
+- **Download Naver Map before you land** and save your hotel in it. Google Maps won't give you walking directions here.
+- **Stay near a subway station** and travel light: lots of stairs in older stations.
+- **Eat where office workers eat at lunchtime.** A queue of Koreans in suits at 12:10 means it's good and fairly priced.
+
+</div>
+
 <div class="kcorner">
 
 The 3 phrases you'll use most: **안녕하세요** (hello), **감사합니다** (thank you), **이거 주세요** (this one, please). 👉 [Survival Korean chart](/posts/korean-word-charts/)

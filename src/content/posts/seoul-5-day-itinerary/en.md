@@ -40,6 +40,16 @@ Five days, the Seoul I'd show a friend. Mix and match! 🗺️
 - End every night with a **convenience store** run. 👉 [Convenience store Top 5](/posts/top5-korean-convenience-store/)
 - Rainy day? A **jjimjilbang**! 👉 [Jjimjilbang guide](/posts/jjimjilbang-guide/)
 
+<div class="localtip">
+
+What I tell my friends:
+
+- **Group your days by area** (palaces + Bukchon one day, Hongdae + Mangwon another) so you aren't crossing the city three times a day.
+- **Do the Han River at sunset**: buy chicken and a drink at a convenience store near Yeouido Hangang Park and sit on the grass. It's what Seoulites do on a nice evening.
+- **Keep one evening free.** Your best Seoul memory will probably be an unplanned night in a small bar or noraebang.
+
+</div>
+
 <div class="kcorner">
 
 **여기 어디예요?** (*yeogi eodiyeyo?*) = Where is this place? / **사진 찍어 주실 수 있어요?** = Could you take a photo of me?

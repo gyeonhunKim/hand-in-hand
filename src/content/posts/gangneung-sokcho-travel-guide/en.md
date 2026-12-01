@@ -27,6 +27,16 @@ Want sea, mountains and fresh seafood in one trip? Go **east**. Gangneung and So
 ## Plan
 Two days: Gangneung on day one, Sokcho and Seoraksan on day two. Buses connect them in about an hour.
 
+<div class="localtip">
+
+What I tell my friends:
+
+- **Gangneung in one day, Sokcho the next** is the perfect east-coast weekend.
+- **Grab a coffee on Anmok coffee street** and drink it on the beach. Gangneung is Korea's coffee city.
+- **In Sokcho, eat at the fish market** and try **squid sundae (오징어순대)**. Seoraksan in autumn is breathtaking.
+
+</div>
+
 <div class="kcorner">
 
 **바다** (*bada*) = sea, **산** (*san*) = mountain. **설악산** = Seorak mountain. Many Korean place names end in **산**!

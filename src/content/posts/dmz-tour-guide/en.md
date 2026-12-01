@@ -22,6 +22,16 @@ The **DMZ** (비무장지대, Demilitarized Zone) is the border area between Sou
 ## How Koreans feel about it
 For many Korean families the division is personal: there are still people with relatives in the North. It's a place to be respectful, not a theme park.
 
+<div class="localtip">
+
+What I tell my friends:
+
+- **Book a tour that includes the Third Infiltration Tunnel and Dora Observatory.** Those two are the most memorable.
+- **Bring your passport**, wear comfortable shoes (the tunnel is steep) and keep your plans flexible: tours can be cancelled at short notice.
+- **Visit with respect.** For many Korean families, the division is still very personal.
+
+</div>
+
 <div class="kcorner">
 
 **통일** (*tongil*) = reunification. **분단** (*bundan*) = division. You'll see both words everywhere at the DMZ.

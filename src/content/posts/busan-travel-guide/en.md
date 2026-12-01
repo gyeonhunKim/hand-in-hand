@@ -29,6 +29,17 @@ Busan (부산) is Korea's second city: sea, mountains, seafood and attitude. �
 ## For film fans
 The **Busan International Film Festival** is usually in October. And yes, you can take the train from Seoul to Busan like in *Train to Busan* (no zombies). 👉 [Train to Busan review](/title/train-to-busan/)
 
+<div class="localtip">
+
+What I tell my friends:
+
+- **Stay near Haeundae or Seomyeon.** Haeundae for the beach, Seomyeon for food, nightlife and transport.
+- **Eat dwaeji gukbap (pork soup) for breakfast or lunch.** It's Busan's soul food, and every local has a favourite place.
+- **Take the Blueline Park sky capsule** along the coast at least once, but book ahead on weekends.
+- **Gwangalli Beach at night**, with the lit-up Gwangan Bridge, is better than any rooftop bar.
+
+</div>
+
 <div class="kcorner">
 
 Busan dialect (**부산 사투리**) sounds strong and fast. The famous one: **"마! 니 뭐 하노?"** (*ma! ni mwo hano?*) = Hey! What are you doing? Koreans from Seoul love imitating it.

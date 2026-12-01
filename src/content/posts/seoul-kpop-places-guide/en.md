@@ -36,6 +36,16 @@ Korean fans call visiting places linked to their idols **성지순례** (*seongj
 - Don't follow idols, take photos of their private life, or go to their homes. Korean fans call this **사생** (*sasaeng*) behaviour, and real fans hate it.
 - Be quiet in residential areas. People live and work there.
 
+<div class="localtip">
+
+What I tell my friends:
+
+- **Agency buildings are workplaces.** Take photos from the street, don't wait at the doors, and never follow anyone.
+- **Pop-up stores sell out fast.** Check the official social accounts for dates and go early on the first days.
+- **Seongsu and Hongdae** are where most pop-ups and K-pop cafés are now.
+
+</div>
+
 <div class="kcorner">
 
 At a pop-up store you'll hear **"품절"** (*pumjeol*): sold out. 😭 Arrive early!

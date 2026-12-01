@@ -32,6 +32,16 @@ From *Train to Busan* to many crime films, Busan's streets and sea are everywher
 - Filming spots are often real homes, shops and schools. Be respectful and quiet.
 - Search the drama name + **촬영지** (*chwaryeongji*, filming location) in Naver Map.
 
+<div class="localtip">
+
+What I tell my friends:
+
+- **Combine filming spots with real sights**: Nami Island with Gapyeong, Busan spots with Haeundae and Gwangalli.
+- **Go on weekdays.** Famous drama spots get very crowded on weekends.
+- **Some locations are private homes or cafés.** Be quiet and buy something if you take photos inside.
+
+</div>
+
 <div class="kcorner">
 
 **촬영지** (*chwaryeongji*) = filming location. **여기가 촬영지예요?** = Is this the filming location?
