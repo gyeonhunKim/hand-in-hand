@@ -5,3 +5,4 @@ social/
 public/ig/
 api/**/bin/
 api/**/obj/
+__pycache__/

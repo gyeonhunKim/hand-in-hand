@@ -88,17 +88,22 @@ def fit(draw, text, path, size, width):
     while size > 20 and draw.textlength(text, font=font(path, size)) > width: size -= 2
     return font(path, size)
 
-def make(key):
+def make(key, lang='en'):
     title, sub, bg, items = SETS[key]
+    by, more = 'by a native Korean', 'Learn more at kchingu.net'
+    if lang != 'en':
+        from infographics_i18n import I18N
+        tr = I18N[lang]; title, sub, means = tr['sets'][key]; by, more = tr['by'], tr['more']
+        items = [(e, ko, rom, means[i]) for i, (e, ko, rom, _) in enumerate(items)]
     im = gradient(*bg); d = ImageDraw.Draw(im)
     # header
     d.rounded_rectangle((60, 56, 118, 114), radius=16, fill=PINK)
     d.text((89, 85), 'K', font=font(BLACK, 40), fill='white', anchor='mm')
     d.text((130, 85), 'chingu', font=font(BLACK, 40), fill=INK, anchor='lm')
-    d.text((W - 60, 85), 'by a native Korean 🇰🇷'.replace(' 🇰🇷', ''), font=font(BOLD, 30), fill=MUTED, anchor='rm')
+    d.text((W - 60, 85), by, font=fit(d, by, BOLD, 30, 520), fill=MUTED, anchor='rm')
     tf = fit(d, title, BLACK, 92, W - 120)
     d.text((W // 2, 200), title, font=tf, fill=INK, anchor='mm')
-    d.text((W // 2, 272), sub, font=font(SEMI, 38), fill=PINK, anchor='mm')
+    d.text((W // 2, 272), sub, font=fit(d, sub, SEMI, 38, W - 120), fill=PINK, anchor='mm')
     # 3x3 grid
     gx, gy, gap = 60, 330, 20
     cw = (W - 2 * gx - 2 * gap) // 3; chh = 285
@@ -111,15 +116,29 @@ def make(key):
             e = emoji(emo, 84); im.alpha_composite(e, (x + (cw - e.width) // 2, y + 22))
         d.text((x + cw // 2, y + 136), rom, font=fit(d, rom, SEMI, 28, cw - 24), fill=LILAC, anchor='mm')
         d.text((x + cw // 2, y + 188), ko, font=fit(d, ko, BLACK, 58, cw - 24), fill=INK, anchor='mm')
-        d.text((x + cw // 2, y + 245), en, font=fit(d, en, BOLD, 28, cw - 24), fill=MUTED, anchor='mm')
+        f = fit(d, en, BOLD, 28, cw - 24)
+        if f.size >= 24 or ' ' not in en:
+            d.text((x + cw // 2, y + 245), en, font=f, fill=MUTED, anchor='mm')
+        else:  # long meaning: wrap onto two lines at the space closest to the middle
+            sp = min((i for i, c in enumerate(en) if c == ' '), key=lambda i: abs(i - len(en) / 2))
+            l1, l2 = en[:sp], en[sp + 1:]
+            f = font(BOLD, min(fit(d, l1, BOLD, 26, cw - 24).size, fit(d, l2, BOLD, 26, cw - 24).size))
+            d.text((x + cw // 2, y + 232), l1, font=f, fill=MUTED, anchor='mm')
+            d.text((x + cw // 2, y + 262), l2, font=f, fill=MUTED, anchor='mm')
     # footer
-    d.rounded_rectangle((W // 2 - 250, H - 112, W // 2 + 250, H - 52), radius=30, fill=PINK)
-    d.text((W // 2, H - 82), 'Learn more at kchingu.net', font=font(BLACK, 32), fill='white', anchor='mm')
-    out = ROOT / 'public/infographics'; out.mkdir(parents=True, exist_ok=True)
+    bw = max(500, int(d.textlength(more, font=font(BLACK, 32))) + 80)
+    d.rounded_rectangle((W // 2 - bw // 2, H - 112, W // 2 + bw // 2, H - 52), radius=30, fill=PINK)
+    d.text((W // 2, H - 82), more, font=font(BLACK, 32), fill='white', anchor='mm')
+    out = ROOT / 'public/infographics' / ('' if lang == 'en' else lang); out.mkdir(parents=True, exist_ok=True)
     im.convert('RGB').save(out / f'{key}.png', optimize=True)
     return out / f'{key}.png'
 
 if __name__ == '__main__':
     import sys
-    for k in (sys.argv[1:] or SETS):
-        print(make(k))
+    sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+    args = sys.argv[1:]
+    langs = ['en', 'es', 'id', 'pt', 'hu', 'de', 'fr'] if '--all-langs' in args else ['en']
+    keys = [a for a in args if not a.startswith('--')] or list(SETS)
+    for lang in langs:
+        for k in keys:
+            print(make(k, lang))
