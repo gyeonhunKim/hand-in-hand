@@ -347,5 +347,84 @@
     "a": "Age decides whether people use polite or casual speech and what they call each other, so it's a practical question, not a rude one."
    }
   ]
+ },
+ "korean-foods-foreigners-love": {
+  "summary": "The Korean foods foreigners love most are Korean fried chicken, samgyeopsal (pork belly BBQ), bulgogi, tteokbokki, gimbap, japchae, sundubu jjigae, samgyetang, bibimbap, bingsu, hotteok and banana milk. Mild choices include bulgogi, japchae, samgyetang and soy-garlic chicken.",
+  "faq": [
+   {
+    "q": "What Korean food do foreigners like most?",
+    "a": "Korean fried chicken, Korean BBQ (samgyeopsal), bulgogi, tteokbokki, gimbap and bingsu are consistent favourites."
+   },
+   {
+    "q": "What Korean food is not spicy?",
+    "a": "Bulgogi, japchae, samgyetang, gimbap, soy-garlic fried chicken and gomtang are mild."
+   }
+  ]
+ },
+ "seoul-restaurants-foreigners-love": {
+  "summary": "Seoul restaurants foreign visitors love include Myeongdong Kyoja (kalguksu, Michelin Bib Gourmand, since 1966), Tosokchon (samgyetang near Gyeongbokgung), Woo Lae Oak (Pyongyang naengmyeon), Gwangjang Market's food stalls, Goryeo Samgyetang, Hadongkwan (gomtang), the Dongdaemun dakhanmari alley and the ganjang gejang restaurants near Sinsa.",
+  "faq": [
+   {
+    "q": "What is the most famous restaurant in Myeongdong?",
+    "a": "Myeongdong Kyoja, a kalguksu (knife-cut noodle) restaurant open since 1966 with a Michelin Bib Gourmand."
+   },
+   {
+    "q": "Where can I eat samgyetang in Seoul?",
+    "a": "Tosokchon near Gyeongbokgung and Goryeo Samgyetang near City Hall are two of the best-known places."
+   }
+  ]
+ },
+ "korea-places-foreigners-love": {
+  "summary": "Places foreigners love in Korea include Gyeongbokgung, Bukchon, Namsan/N Seoul Tower, Hongdae, Seongsu, the Han River parks, Nami Island, the DMZ, Suwon Hwaseong, Gamcheon Culture Village in Busan, Seongsan Ilchulbong on Jeju and Gyeongju's Bulguksa and Wolji Pond.",
+  "faq": [
+   {
+    "q": "What are the most popular tourist attractions in Korea?",
+    "a": "Gyeongbokgung palace, Bukchon Hanok Village, N Seoul Tower, Myeongdong, Hongdae, Nami Island, the DMZ, Busan's Gamcheon Village and Jeju's Seongsan Ilchulbong."
+   }
+  ]
+ },
+ "korean-experiences-foreigners-love": {
+  "summary": "Korean experiences foreigners love: hanbok rental, temple stays, hanok stays, cooking classes, jjimjilbang, head spas, personal color analysis, Olive Young shopping, noraebang, Korean BBQ with soju, four-cut photo booths, K-pop dance classes, baseball games, Han River picnics and night markets.",
+  "faq": [
+   {
+    "q": "What should I experience in Korea?",
+    "a": "A jjimjilbang night, noraebang, Korean BBQ with soju, hanbok at a palace, a temple stay and personal color analysis are among the most popular."
+   }
+  ]
+ },
+ "personal-color-analysis-seoul": {
+  "summary": "Personal color analysis in Seoul: a consultant drapes coloured fabrics under your face to find your best season (spring warm, summer cool, autumn warm, winter cool) for clothes and makeup. Sessions often take 1–2 hours; many studios in Hongdae, Gangnam and Seongsu offer English. Book ahead.",
+  "faq": [
+   {
+    "q": "Is personal color analysis in Seoul worth it?",
+    "a": "If you enjoy fashion or makeup, yes. It's fun, especially with a friend, and you get a palette to shop with."
+   },
+   {
+    "q": "Do personal color studios in Seoul speak English?",
+    "a": "Many studios in Hongdae, Gangnam and Seongsu offer English sessions; check when booking."
+   }
+  ]
+ },
+ "temple-stay-korea-guide": {
+  "summary": "A Korean temple stay lets anyone sleep in a Buddhist temple, join the evening and pre-dawn ceremonies, eat temple food, meditate and do 108 bows. Day programmes take a few hours; overnight stays are usually one night. Book through the official Templestay website.",
+  "faq": [
+   {
+    "q": "Do you have to be Buddhist to do a temple stay?",
+    "a": "No. Temple stays are open to everyone."
+   },
+   {
+    "q": "How do I book a temple stay in Korea?",
+    "a": "Through the official Templestay website, which lists English programmes, dates and prices."
+   }
+  ]
+ },
+ "korea-bucket-list": {
+  "summary": "A Korea bucket list: chimaek at a Han River park, Korean BBQ, Gwangjang Market, bingsu, a palace in hanbok, the DMZ, a temple stay, a jjimjilbang night, noraebang, personal color analysis, the KTX to Busan, Gwangalli Beach at night, sunrise at Seongsan Ilchulbong and ordering a meal in Korean.",
+  "faq": [
+   {
+    "q": "What should I not miss in Korea?",
+    "a": "Chimaek by the Han River, a palace in hanbok, a night at a jjimjilbang, noraebang and the KTX to Busan."
+   }
+  ]
  }
 }

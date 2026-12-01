@@ -506,5 +506,75 @@
    "ko": "한국 eSIM (Airalo)",
    "link": "https://www.airalo.com/south-korea-esim"
   }
+ ],
+ "korean-foods-foreigners-love": [
+  {
+   "icon": "🍜",
+   "en": "Seoul food tours & cooking classes",
+   "ko": "서울 푸드 투어·쿠킹 클래스",
+   "link": "https://www.klook.com/en-US/destination/c13-seoul/1001-tours/"
+  }
+ ],
+ "seoul-restaurants-foreigners-love": [
+  {
+   "icon": "🍜",
+   "en": "Seoul food tours & cooking classes",
+   "ko": "서울 푸드 투어·쿠킹 클래스",
+   "link": "https://www.klook.com/en-US/destination/c13-seoul/1001-tours/"
+  }
+ ],
+ "korea-places-foreigners-love": [
+  {
+   "icon": "🍜",
+   "en": "Seoul food tours & cooking classes",
+   "ko": "서울 푸드 투어·쿠킹 클래스",
+   "link": "https://www.klook.com/en-US/destination/c13-seoul/1001-tours/"
+  },
+  {
+   "icon": "🪖",
+   "en": "DMZ tour from Seoul (the most-booked one)",
+   "ko": "서울 출발 DMZ 투어 (예약 1위)",
+   "link": "https://www.klook.com/en-US/activity/29601-dmz-tour-seoul/"
+  },
+  {
+   "icon": "🚄",
+   "en": "KTX & Korail tickets / KORAIL PASS",
+   "ko": "KTX·코레일 승차권 / 코레일 패스",
+   "link": "https://www.klook.com/korea-rail/"
+  }
+ ],
+ "korean-experiences-foreigners-love": [
+  {
+   "icon": "👘",
+   "en": "Hanbok rental near Gyeongbokgung",
+   "ko": "경복궁 한복 대여",
+   "link": "https://www.klook.com/en-CA/activity/24844-seohwa-hanbok-rental-gyeongbokgung-seoul/"
+  },
+  {
+   "icon": "✨",
+   "en": "Seoul experiences & classes",
+   "ko": "서울 체험·클래스",
+   "link": "https://www.klook.com/en-US/destination/c13-seoul/1001-tours/"
+  }
+ ],
+ "korea-bucket-list": [
+  {
+   "icon": "🎫",
+   "en": "Discover Seoul Pass (Lotte World, N Tower & more)",
+   "ko": "디스커버 서울 패스 (롯데월드·N서울타워 등)",
+   "link": "https://www.klook.com/en-US/activity/3819-discover-seoul-pass-seoul/"
+  },
+  {
+   "icon": "🚄",
+   "en": "KTX & Korail tickets / KORAIL PASS",
+   "ko": "KTX·코레일 승차권 / 코레일 패스",
+   "link": "https://www.klook.com/korea-rail/"
+  },
+  {
+   "icon": "👘",
+   "en": "Hanbok rental near Gyeongbokgung",
+   "ko": "경복궁 한복 대여",
+   "link": "https://www.klook.com/en-CA/activity/24844-seohwa-hanbok-rental-gyeongbokgung-seoul/"
+  }
  ]
 }
