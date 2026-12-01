@@ -65,7 +65,7 @@ jobs:
       - name: Install the API (comments, reactions)
         timeout-minutes: 5
         env:
-          ADMIN_TOKEN: ${{ secrets.KCHINGU_ADMIN_TOKEN }}
+          ADMIN_TOKEN: ${{ secrets.KCHINGU_ADMIN_TOKEN || secrets.CHINGU_ADMIN_TOKEN }}
         run: |
           tar -C api-out -czf - . | ssh root@"$SERVER_IP" "mkdir -p /opt/kchingu-api/releases/$RELEASE && tar -xzf - -C /opt/kchingu-api/releases/$RELEASE"
           scp deploy/setup-api.sh root@"$SERVER_IP":/opt/kchingu-api/setup-api.sh
