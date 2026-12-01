@@ -10,6 +10,11 @@ spoilers: none
 verdict: "솔직히? 그냥 진짜 재밌어요. 새벽 3시까지 보게 되는 그런 재미."
 description: "유럽 사는 한국인의 오징어 게임 시즌 1~3 리뷰 (스포 없음). 해외에서 합법적으로 보는 곳, 영어 자막이 놓친 것, 한국과 해외 반응 비교."
 pubDate: 2026-11-30T20:00:00Z
+photo:
+  src: /photos/squid-game.webp
+  caption: "달고나(뽑기): 두 번째 게임에 나온 진짜 추억의 간식"
+  credit: "도자놀자, CC BY 4.0, via Wikimedia Commons"
+  url: https://commons.wikimedia.org/wiki/File:Dalgona.jpg
 ---
 
 ## 내 리뷰

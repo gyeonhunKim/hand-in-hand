@@ -9,6 +9,11 @@ spoilers: none
 verdict: "The best zombie film I know, and the only one that made me cry."
 description: "Spoiler-free Train to Busan review by a Korean: why this zombie film works, the KTX train from Seoul to Busan, Ma Dong-seok, and what the Korean dialogue adds."
 pubDate: 2026-12-01T05:11:00Z
+photo:
+  src: /photos/train-to-busan.webp
+  caption: "Busan, the destination of the train"
+  credit: "Justin Holzworth, CC BY 2.0, via Wikimedia Commons"
+  url: https://commons.wikimedia.org/wiki/File:Busan_View.jpg
 ---
 ## My review
 

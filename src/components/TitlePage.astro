@@ -46,6 +46,13 @@ const jsonLd = {
     </div>
     </div>
 
+    {d.photo && (
+      <figure class="photo">
+        <img src={d.photo.src} alt={d.photo.caption} loading="lazy" />
+        <figcaption>{d.photo.caption} · <a href={d.photo.url} rel="noopener" target="_blank">{d.photo.credit}</a></figcaption>
+      </figure>
+    )}
+
     <section class="watch" id="watch">
       <div class="watch-head">
         <h2>{t.whereToWatch}</h2>
@@ -98,6 +105,10 @@ const jsonLd = {
 </script>
 
 <style>
+  .photo { margin: 24px 0 8px; }
+  .photo img { width:100%; max-height:460px; object-fit:cover; border-radius: var(--radius); display:block; box-shadow: var(--shadow); }
+  .photo figcaption { font-size:.78rem; color: var(--muted); margin-top:6px; }
+  .photo figcaption a { color: var(--muted); }
   .crumbs { color: var(--muted); font-size:.9rem; margin-top: 28px; }
   .crumbs a { color: var(--muted); }
   h1 { margin: 6px 0; }

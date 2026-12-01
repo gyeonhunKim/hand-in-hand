@@ -18,6 +18,8 @@ const titles = defineCollection({
     rating: z.number().min(0).max(5),  // my score out of 5 (halves allowed)
     verdict: z.string(),               // one-line verdict shown on cards
     spoilers: z.enum(['none', 'light', 'full']).default('none'), // shown in the page title
+    // A free-licensed photo (e.g. Wikimedia Commons) shown on the review, always with credit.
+    photo: z.object({ src: z.string(), caption: z.string(), credit: z.string(), url: z.string().url() }).optional(),
     description: z.string(),           // for search engines
     pubDate: z.coerce.date(),
     updatedDate: z.coerce.date().optional(),

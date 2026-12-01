@@ -4,9 +4,9 @@ originalTitle: "길복순"
 year: 2023
 type: movie
 genres: ["Action", "Crime", "Drama"]
-rating: 3.5
+rating: 4
 spoilers: none
-verdict: "John Wick, but she also has to deal with her teenage daughter. The fights are great; the mom drama is the best part."
+verdict: "John Wick, but she also has to survive her teenage daughter. Stylish, fun, and the mom-daughter story is the best part."
 description: "Spoiler-free Kill Boksoon review by a Korean: Netflix's action film with Jeon Do-yeon as a top assassin and single mom, where to watch it, and the Korean mom-daughter details."
 pubDate: 2026-12-17T05:30:00Z
 ---
@@ -16,10 +16,10 @@ pubDate: 2026-12-17T05:30:00Z
 
 **Jeon Do-yeon** (전도연), one of Korea's most respected actresses (she won Best Actress at Cannes in 2007), is brilliant as both a killing machine and a worried mom. The action is stylish, with a fun "imagined fight" trick before every real fight.
 
-The story of the assassin company is a bit familiar if you've seen John Wick. The **mother-daughter** scenes are what make it Korean and special.
+The assassin-company world will feel familiar if you have seen John Wick, but it is a lot of fun, and the **mother-daughter** scenes make it Korean and special.
 
 **Watch it if:** you want a stylish action film for the weekend.
-**Skip it if:** you want a deep plot.
+**Skip it if:** you dislike violent action.
 
 ## What the subtitles miss
 - The daughter's cold **"어"** (*eo*, "yeah") and Bok-soon's nervous, too-casual questions: every Korean mom and teen will recognise the dynamic.

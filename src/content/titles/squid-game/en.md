@@ -10,6 +10,11 @@ spoilers: none
 verdict: "Honestly? It's just really, really fun. The kind of show you finish at 3am."
 description: "Spoiler-free Squid Game review (seasons 1–3) by a Korean living in Europe: where to watch it legally, what the English subtitles miss, and how Korea reacted compared to the rest of the world."
 pubDate: 2026-11-30T20:00:00Z
+photo:
+  src: /photos/squid-game.webp
+  caption: "Dalgona (ppopgi) candy: the honeycomb candy from the second game, and a real Korean childhood snack"
+  credit: "도자놀자, CC BY 4.0, via Wikimedia Commons"
+  url: https://commons.wikimedia.org/wiki/File:Dalgona.jpg
 ---
 
 ## My review
