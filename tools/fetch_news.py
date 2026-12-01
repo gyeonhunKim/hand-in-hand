@@ -30,7 +30,8 @@ def fetch(source, url):
         tag = it.tag.split('}')[-1]
         if tag not in ('item', 'entry'): continue
         get = lambda n: next((c for c in it if c.tag.split('}')[-1] == n), None)
-        t = get('title'); l = get('link'); d = get('pubDate') or get('published') or get('updated') or get('date')
+        t = get('title'); l = get('link')
+        d = next((e for e in (get('pubDate'), get('published'), get('updated'), get('date')) if e is not None), None)  # (Elements without children are falsy)
         link = (l.get('href') or l.text) if l is not None else None
         title = re.sub(r'\s+', ' ', re.sub('<[^>]+>', '', (t.text or '') if t is not None else '')).strip()
         when = parse_date(d.text if d is not None else None)
