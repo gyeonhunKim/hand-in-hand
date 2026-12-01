@@ -110,13 +110,16 @@ app.MapPost("/api/hit", (HitIn input, HttpContext http) =>
     if (Regex.IsMatch(ua, "bot|crawl|spider|preview|headless", RegexOptions.IgnoreCase)) return Results.NoContent();
     string? refHost = null;
     if (Uri.TryCreate(input.Ref ?? "", UriKind.Absolute, out var r) && !r.Host.EndsWith("kchingu.net")) refHost = r.Host.ToLowerInvariant();
+    // Apps (Telegram, Instagram...) often hide the referrer; a utm_source tag still tells us where the visit came from.
+    var utm = (input.Utm ?? "").Trim().ToLowerInvariant();
+    if (refHost is null && Regex.IsMatch(utm, @"^[a-z0-9_.\-]{1,40}$")) refHost = "utm:" + utm;
     var day = DateTime.UtcNow.ToString("yyyy-MM-dd");
     var visitor = Convert.ToHexString(SHA256.HashData(Encoding.UTF8.GetBytes($"{salt}|{day}|{http.Connection.RemoteIpAddress}|{ua}")))[..24];
     db.AddHit(day, path, refHost, visitor);
     return Results.NoContent();
 });
 
-app.MapGet("/api/admin/stats", (HttpRequest req) => IsAdmin(req) ? Results.Ok(db.Stats(30)) : Results.Unauthorized());
+app.MapGet("/api/admin/stats", (HttpRequest req, int? days) => IsAdmin(req) ? Results.Ok(db.Stats(Math.Clamp(days ?? 30, 1, 365))) : Results.Unauthorized());
 
 // Most loved pages (reactions + comments), for the "popular" box on the home page.
 app.MapGet("/api/popular", (int? limit) => Results.Ok(db.Popular(Math.Clamp(limit ?? 6, 1, 20))));
@@ -208,7 +211,7 @@ app.MapPost("/api/admin/corrections/{id:long}", async (long id, CorrectionReview
 app.Run();
 
 record ReactionIn(string Page, string Kind);
-record HitIn(string? Path, string? Ref);
+record HitIn(string? Path, string? Ref, string? Utm);
 record CommentIn(string Page, string? Name, string? Text, string? Website, string? Password);
 record CommentEdit(string? Password, string? Text);
 record CommentOut(long Id, string Name, string Text, DateTime CreatedAt, bool Editable, bool Edited);
@@ -369,17 +372,26 @@ sealed class Db
 
     public object Stats(int days)
     {
-        var since = DateTime.UtcNow.AddDays(-days).ToString("yyyy-MM-dd");
+        // "days" includes today: days=7 means today and the 6 days before it.
+        var since = DateTime.UtcNow.AddDays(-(days - 1)).ToString("yyyy-MM-dd");
+        var prevSince = DateTime.UtcNow.AddDays(-(2 * days - 1)).ToString("yyyy-MM-dd");
         var daily = Query("""
             SELECT h.day, SUM(h.views), COALESCE((SELECT visitors FROM daily d WHERE d.day = h.day), 0)
             FROM hits h WHERE h.day >= $s GROUP BY h.day ORDER BY h.day DESC
             """,
             r => new { day = r.GetString(0), views = r.GetInt64(1), visitors = r.GetInt64(2) }, ("$s", since));
-        var pages = Query("SELECT path, SUM(views) v FROM hits WHERE day >= $s GROUP BY path ORDER BY v DESC LIMIT 20",
+        var pages = Query("SELECT path, SUM(views) v FROM hits WHERE day >= $s GROUP BY path ORDER BY v DESC LIMIT 30",
             r => new { path = r.GetString(0), views = r.GetInt64(1) }, ("$s", since));
-        var refs = Query("SELECT ref, SUM(views) v FROM hits WHERE day >= $s AND ref <> '' GROUP BY ref ORDER BY v DESC LIMIT 20",
+        var refs = Query("SELECT ref, SUM(views) v FROM hits WHERE day >= $s AND ref <> '' GROUP BY ref ORDER BY v DESC LIMIT 40",
             r => new { source = r.GetString(0), views = r.GetInt64(1) }, ("$s", since));
-        return new { daily, pages, referrers = refs };
+        long Scalar(string sql, params (string, object)[] ps) => Query(sql, r => r.IsDBNull(0) ? 0 : r.GetInt64(0), ps).FirstOrDefault();
+        var direct = Scalar("SELECT SUM(views) FROM hits WHERE day >= $s AND ref = ''", ("$s", since));
+        var prev = Query("""
+            SELECT COALESCE(SUM(views), 0), COALESCE((SELECT SUM(visitors) FROM daily WHERE day >= $p AND day < $s), 0)
+            FROM hits WHERE day >= $p AND day < $s
+            """, r => new { views = r.GetInt64(0), visitors = r.GetInt64(1) }, ("$p", prevSince), ("$s", since)).First();
+        var ko = Scalar("SELECT SUM(views) FROM hits WHERE day >= $s AND (path = '/ko' OR path LIKE '/ko/%')", ("$s", since));
+        return new { days, daily, pages, referrers = refs, direct, previous = prev, langs = new { ko } };
     }
 
     public void SetHidden(long id, bool hidden) => Exec("UPDATE comments SET hidden=$h WHERE id=$id", ("$h", hidden ? 1 : 0), ("$id", id));

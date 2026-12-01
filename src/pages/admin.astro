@@ -7,7 +7,7 @@
   <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="robots" content="noindex, nofollow" />
   <title>KChingu admin</title>
-  <style>
+  <style is:global>
     body { font-family: system-ui, sans-serif; max-width: 900px; margin: 24px auto; padding: 0 16px; }
     li { border: 1px solid #ddd; border-radius: 10px; padding: 10px; margin: 8px 0; list-style: none; }
     li.hidden { opacity: .45; }
@@ -16,11 +16,51 @@
     small { color: #777; } p { white-space: pre-wrap; margin: 6px 0; }
     button { cursor: pointer; }
     table { border-collapse: collapse; margin: 6px 0 16px; } td, th { border: 1px solid #ddd; padding: 4px 10px; text-align: left; }
+    body { max-width: 1040px; background: #f6f6f8; color: #191919; }
+    .dash { --s1: #257de0; --s2: #f47230; --muted: #666; --line: #e6e6ea; }
+    .dash .row { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); margin: 12px 0; }
+    .dash .card { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; }
+    .dash .card h3 { margin: 0 0 8px; font-size: .95rem; }
+    .dash .card p.note { color: var(--muted); font-size: .8rem; margin: 6px 0 0; white-space: normal; }
+    .tile .k { font-size: .8rem; color: var(--muted); } .tile .v { font-size: 1.9rem; font-weight: 800; line-height: 1.2; }
+    .tile .d { font-size: .8rem; color: var(--muted); }
+    .grid2 { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); }
+    .tabs button { border: 1px solid var(--line); background: #fff; border-radius: 999px; padding: 5px 14px; margin-right: 4px; }
+    .tabs button[aria-pressed="true"] { background: #191919; color: #fff; border-color: #191919; }
+    .legend { display: flex; gap: 14px; font-size: .8rem; color: var(--muted); margin-bottom: 4px; }
+    .legend i { display: inline-block; width: 14px; height: 3px; border-radius: 2px; vertical-align: middle; margin-right: 5px; }
+    .chart { position: relative; } .chart svg { display: block; width: 100%; height: auto; overflow: visible; }
+    .tip { position: absolute; pointer-events: none; background: #191919; color: #fff; font-size: .78rem; padding: 6px 9px; border-radius: 8px; white-space: nowrap; display: none; z-index: 2; }
+    .bars { list-style: none; padding: 0; margin: 0; } .bars li { border: 0; padding: 0; margin: 7px 0; }
+    .bars .lbl { display: flex; justify-content: space-between; gap: 8px; font-size: .84rem; }
+    .bars .lbl span:last-child { white-space: nowrap; } .bars .lbl span:first-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .bars .track { height: 8px; background: #efeff3; border-radius: 4px; margin-top: 3px; }
+    .bars .fill { height: 8px; background: var(--s1); border-radius: 4px; min-width: 2px; }
+    .split { display: flex; height: 12px; border-radius: 6px; overflow: hidden; gap: 2px; margin: 8px 0; }
+    details summary { cursor: pointer; color: var(--muted); font-size: .85rem; margin-top: 8px; }
   </style>
 </head>
 <body>
   <h1>KChingu admin</h1>
-  <section id="stats"></section>
+  <section id="stats" class="dash" hidden>
+    <div class="tabs" id="range"><button data-d="7">7 days</button><button data-d="30" aria-pressed="true">30 days</button><button data-d="90">90 days</button></div>
+    <div class="row" id="tiles"></div>
+    <div class="card"><h3>Daily visitors and page views</h3>
+      <div class="legend"><span><i style="background:var(--s2)"></i>Visitors</span><span><i style="background:var(--s1)"></i>Page views</span></div>
+      <div class="chart" id="trend"></div>
+      <details><summary>Show as table</summary><div id="trendTable"></div></details>
+    </div>
+    <div class="grid2" style="margin-top:12px">
+      <div class="card"><h3>Where visitors come from</h3><ul class="bars" id="groups"></ul>
+        <p class="note">Search = Google, Bing, Naver… · AI = ChatGPT, Perplexity, Claude… · Campaign = links with a utm_source tag · Direct = typed URL, bookmarks or apps that hide the source.</p>
+        <details><summary>All referring sites</summary><ul class="bars" id="refs"></ul></details></div>
+      <div class="card"><h3>Top pages</h3><ul class="bars" id="pages"></ul></div>
+    </div>
+    <div class="grid2" style="margin-top:12px">
+      <div class="card"><h3>Language</h3><div id="langs"></div></div>
+      <div class="card"><h3>Sections <small>(from the top 30 pages)</small></h3><ul class="bars" id="sections"></ul></div>
+    </div>
+  </section>
   <h2>Korean corrections <small id="cflags"></small></h2>
   <ul id="clist" style="padding:0"></ul>
   <h2>Comments</h2>
@@ -31,21 +71,94 @@
     const tokenInput = document.getElementById('token') as HTMLInputElement;
     tokenInput.value = sessionStorage.getItem('kchingu-admin') || '';
     const msg = document.getElementById('msg')!; const list = document.getElementById('list')!;
-    async function loadStats(token) {
-      const r = await fetch('/api/admin/stats', { headers: { 'X-Admin-Token': token } }); if (!r.ok) return;
-      const s = await r.json(); const box = document.getElementById('stats')!; box.replaceChildren();
-      const table = (title, rows, cols) => {
-        const h = document.createElement('h2'); h.textContent = title; const t = document.createElement('table');
-        t.innerHTML = '<tr>' + cols.map((c) => `<th>${c}</th>`).join('') + '</tr>';
-        rows.forEach((row) => { const tr = document.createElement('tr'); cols.forEach((c) => { const td = document.createElement('td'); td.textContent = String(row[c]); tr.append(td); }); t.append(tr); });
-        box.append(h, t);
-      };
-      const total = s.daily.reduce((a, d) => a + d.views, 0);
-      const h = document.createElement('p'); h.textContent = `Last 30 days: ${total} page views`; box.append(h);
-      table('Daily', s.daily, ['day', 'views', 'visitors']);
-      table('Top pages', s.pages, ['path', 'views']);
-      table('Where visitors came from', s.referrers, ['source', 'views']);
+    let statsDays = 30; let titles = null;
+    const fmt = (n) => Number(n).toLocaleString('en-US');
+    const esc = (x) => String(x).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+    const GROUPS = [
+      ['Search', /(^|\.)(google\.|bing\.com|duckduckgo|yahoo\.|naver\.com|daum\.net|ecosia|yandex|baidu|search\.brave|qwant|startpage)/],
+      ['AI assistants', /(chatgpt\.com|openai\.com|perplexity|claude\.ai|gemini\.google|copilot\.microsoft|you\.com|phind)/],
+      ['Social', /(^|\.)(t\.co|x\.com|twitter|facebook|fb\.|instagram|pinterest|pin\.it|reddit|bsky|threads\.net|tiktok|youtube|telegram|t\.me|linkedin|kakao|discord)/],
+      ['Blog', /gyeonhunkim\.github\.io|^utm:blog$/],
+    ];
+    const groupOf = (src) => src.startsWith('utm:') && src !== 'utm:blog' ? 'Campaign (utm)' : (GROUPS.find(([, re]) => re.test(src)) || ['Other sites'])[0];
+    async function loadTitles() {
+      if (titles) return titles; titles = {};
+      for (const l of ['en', 'ko']) { try { const r = await fetch(`/search/${l}.json`); for (const p of await r.json()) titles[p.u] = p.t; } catch (e) {} }
+      return titles;
     }
+    function bars(el, rows, total) {
+      const max = Math.max(1, ...rows.map((r) => r.v));
+      el.innerHTML = rows.length ? rows.map((r) => `<li title="${esc(r.title || r.k)}"><div class="lbl"><span>${esc(r.k)}</span><span>${fmt(r.v)}${total ? ` · ${Math.round(100 * r.v / total)}%` : ''}</span></div><div class="track"><div class="fill" style="width:${(100 * r.v / max).toFixed(1)}%"></div></div></li>`).join('') : '<li class="note">No data yet</li>';
+    }
+    function trend(days, daily) {
+      const by = Object.fromEntries(daily.map((d) => [d.day, d]));
+      const pts = []; const now = new Date();
+      for (let i = days - 1; i >= 0; i--) { const d = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate() - i)).toISOString().slice(0, 10); const r = by[d] || { views: 0, visitors: 0 }; pts.push({ day: d, views: r.views, visitors: r.visitors }); }
+      const W = 920, H = 260, L = 40, R = 70, T = 12, B = 28, iw = W - L - R, ih = H - T - B;
+      const maxV = Math.max(4, ...pts.map((p) => p.views)); const step = Math.pow(10, Math.floor(Math.log10(maxV))); const top = Math.ceil(maxV / step) * step;
+      const x = (i) => L + (pts.length === 1 ? iw / 2 : (i * iw) / (pts.length - 1)); const y = (v) => T + ih - (v / top) * ih;
+      const line = (k) => pts.map((p, i) => `${i ? 'L' : 'M'}${x(i).toFixed(1)},${y(p[k]).toFixed(1)}`).join('');
+      let g = '';
+      for (let t = 0; t <= 4; t++) { const v = (top * t) / 4; g += `<line x1="${L}" x2="${W - R}" y1="${y(v)}" y2="${y(v)}" stroke="#ececf0"/><text x="${L - 6}" y="${y(v) + 4}" text-anchor="end" font-size="11" fill="#666">${fmt(Math.round(v))}</text>`; }
+      const every = Math.ceil(pts.length / 8);
+      pts.forEach((p, i) => { if (i % every === 0 || (i === pts.length - 1 && i % every >= every / 2)) g += `<text x="${x(i)}" y="${H - 8}" text-anchor="middle" font-size="11" fill="#666">${p.day.slice(5).replace('-', '/')}</text>`; });
+      const last = pts[pts.length - 1]; const ly1 = y(last.views), ly2 = y(last.visitors); const sep = Math.abs(ly1 - ly2) < 14 ? (ly1 < ly2 ? -7 : 7) : 0;
+      const area = `${line('views')}L${x(pts.length - 1)},${T + ih}L${x(0)},${T + ih}Z`;
+      const svg = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Daily visitors and page views">
+        ${g}<path d="${area}" fill="var(--s1)" opacity=".08"/>
+        <path d="${line('views')}" fill="none" stroke="var(--s1)" stroke-width="2" stroke-linejoin="round"/>
+        <path d="${line('visitors')}" fill="none" stroke="var(--s2)" stroke-width="2" stroke-linejoin="round"/>
+        <circle cx="${x(pts.length - 1)}" cy="${ly1}" r="4" fill="var(--s1)" stroke="#fff" stroke-width="2"/><circle cx="${x(pts.length - 1)}" cy="${ly2}" r="4" fill="var(--s2)" stroke="#fff" stroke-width="2"/>
+        <text x="${W - R + 8}" y="${ly1 + 4 + sep}" font-size="11" fill="#191919">Views ${fmt(last.views)}</text>
+        <text x="${W - R + 8}" y="${ly2 + 4 - sep}" font-size="11" fill="#191919">Visitors ${fmt(last.visitors)}</text>
+        <line id="xh" y1="${T}" y2="${T + ih}" stroke="#999" stroke-dasharray="3 3" visibility="hidden"/>
+        <rect x="${L}" y="${T}" width="${iw}" height="${ih}" fill="transparent" id="hit"/></svg><div class="tip" id="tip"></div>`;
+      const box = document.getElementById('trend'); box.innerHTML = svg;
+      const sv = box.querySelector('svg'), xh = box.querySelector('#xh'), tip = box.querySelector('#tip');
+      box.querySelector('#hit').addEventListener('pointermove', (e) => {
+        const r = sv.getBoundingClientRect(); const px = ((e.clientX - r.left) / r.width) * W;
+        const i = Math.max(0, Math.min(pts.length - 1, Math.round(((px - L) / iw) * (pts.length - 1)))); const p = pts[i];
+        xh.setAttribute('x1', x(i)); xh.setAttribute('x2', x(i)); xh.setAttribute('visibility', 'visible');
+        tip.innerHTML = `<b>${p.day}</b><br>Visitors ${fmt(p.visitors)}<br>Page views ${fmt(p.views)}`; tip.style.display = 'block';
+        const left = (x(i) / W) * r.width; tip.style.left = Math.min(r.width - tip.offsetWidth, Math.max(0, left - tip.offsetWidth / 2)) + 'px'; tip.style.top = '0px';
+      });
+      box.querySelector('#hit').addEventListener('pointerleave', () => { xh.setAttribute('visibility', 'hidden'); tip.style.display = 'none'; });
+      document.getElementById('trendTable').innerHTML = '<table><tr><th>Day</th><th>Visitors</th><th>Page views</th></tr>' + pts.slice().reverse().map((p) => `<tr><td>${p.day}</td><td>${fmt(p.visitors)}</td><td>${fmt(p.views)}</td></tr>`).join('') + '</table>';
+      return pts;
+    }
+    async function loadStats(token) {
+      const r = await fetch(`/api/admin/stats?days=${statsDays}`, { headers: { 'X-Admin-Token': token } }); if (!r.ok) return;
+      const s = await r.json(); const box = document.getElementById('stats'); box.hidden = false;
+      document.querySelectorAll('#range button').forEach((b) => b.setAttribute('aria-pressed', String(+b.dataset.d === statsDays)));
+      const pts = trend(statsDays, s.daily);
+      const views = pts.reduce((a, p) => a + p.views, 0), visitors = pts.reduce((a, p) => a + p.visitors, 0), today = pts[pts.length - 1];
+      const prev = s.previous || { views: 0, visitors: 0 };
+      const delta = (cur, old) => (old ? `${cur >= old ? '▲' : '▼'} ${Math.abs(Math.round((100 * (cur - old)) / old))}% vs previous ${statsDays} days` : `previous ${statsDays} days: no data`);
+      const tile = (k, v, d) => `<div class="card tile"><div class="k">${k}</div><div class="v">${v}</div><div class="d">${d}</div></div>`;
+      document.getElementById('tiles').innerHTML =
+        tile('Visitors today', fmt(today.visitors), `${fmt(today.views)} page views today`) +
+        tile(`Visitors · ${statsDays} days`, fmt(visitors), delta(visitors, prev.visitors)) +
+        tile(`Page views · ${statsDays} days`, fmt(views), delta(views, prev.views)) +
+        tile('Pages per visitor', visitors ? (views / visitors).toFixed(1) : '–', 'higher = people read more than one page');
+      // Sources
+      const grouped = {}; for (const x of s.referrers) { const g = groupOf(x.source); grouped[g] = (grouped[g] || 0) + x.views; }
+      grouped['Direct / unknown'] = s.direct || 0;
+      const totalSrc = Object.values(grouped).reduce((a, b) => a + b, 0);
+      bars(document.getElementById('groups'), Object.entries(grouped).filter(([, v]) => v > 0).sort((a, b) => b[1] - a[1]).map(([k, v]) => ({ k, v })), totalSrc);
+      bars(document.getElementById('refs'), s.referrers.map((x) => ({ k: x.source.replace(/^utm:/, 'utm_source=') + ` (${groupOf(x.source)})`, v: x.views })), 0);
+      // Pages
+      const t = await loadTitles();
+      bars(document.getElementById('pages'), s.pages.slice(0, 15).map((p) => ({ k: t[p.path] ? `${p.path.startsWith('/ko/') ? '🇰🇷 ' : ''}${t[p.path]}` : (p.path === '/' ? 'Home (English)' : p.path === '/ko/' ? '🇰🇷 Home (Korean)' : p.path), title: p.path, v: p.views })), views);
+      // Language
+      const ko = s.langs?.ko || 0, en = Math.max(0, views - ko), tot = Math.max(1, ko + en);
+      document.getElementById('langs').innerHTML = `<div class="split"><div style="width:${(100 * en) / tot}%;background:var(--s1)"></div><div style="width:${(100 * ko) / tot}%;background:var(--s2)"></div></div>
+        <div class="legend"><span><i style="background:var(--s1)"></i>English ${fmt(en)} (${Math.round((100 * en) / tot)}%)</span><span><i style="background:var(--s2)"></i>Korean ${fmt(ko)} (${Math.round((100 * ko) / tot)}%)</span></div>`;
+      // Sections
+      const sec = {}; const name = (p) => { const q = p.replace(/^\/ko(?=\/|$)/, '') || '/'; if (q === '/' ) return 'Home'; const m = q.split('/')[1]; return { posts: 'Articles', topics: 'Topic pages', free: 'Free downloads', quiz: 'Daily quiz', news: 'News', learn: 'Learn', top5: 'Top 5', dramas: 'Dramas', events: 'Events', correct: 'Corrections' }[m] || m; };
+      for (const p of s.pages) sec[name(p.path)] = (sec[name(p.path)] || 0) + p.views;
+      bars(document.getElementById('sections'), Object.entries(sec).sort((a, b) => b[1] - a[1]).map(([k, v]) => ({ k, v })), 0);
+    }
+    document.querySelectorAll('#range button').forEach((b) => b.addEventListener('click', () => { statsDays = +b.dataset.d; loadStats(tokenInput.value.trim()); }));
     async function loadCorrections(token) {
       const r = await fetch('/api/admin/corrections', { headers: { 'X-Admin-Token': token } });
       if (!r.ok) return;
