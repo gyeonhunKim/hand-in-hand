@@ -51,6 +51,11 @@ def keywords(fm, lang, cat):
 
 def cover(fm, lang, out, thumb=False):
     cat = 'top5' if fm.get('series') == 'top5' else fm.get('category', 'learn')
+    if cat == 'dramas':  # K-drama posts use the same streaming-style key art as the reviews
+        from keyart import keyart
+        en = '' if thumb else EMOJI_RE.sub('', fm['title']).strip()
+        en = en if len(en) <= 46 else en[:44].rsplit(' ', 1)[0] + '…'
+        keyart(out, out.stem, keywords(fm, lang, cat), en, 'K-Drama', W=W, H=H); return
     lang = lang if lang in LABEL else 'en'  # extra languages use the English section labels
     c1, c2 = PAL.get(cat, PAL['learn'])
     im = Image.new('RGB', (W, H)); px = im.load()

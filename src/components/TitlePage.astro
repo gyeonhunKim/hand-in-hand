@@ -30,7 +30,7 @@ const jsonLd = {
 };
 ---
 <Base lang={lang} title={`${d.title.startsWith(d.originalTitle) ? d.title : `${d.title} (${d.originalTitle})`} ${lang !== 'ko' ? 'Review' : '리뷰'} [${t.spoilers[d.spoilers as 'none']}] — ${lang !== 'ko' ? 'where to watch' : '어디서 보나'}`}
-      description={d.description} altPath={translated ? `title/${slug}/` : null} jsonLd={jsonLd}>
+      description={d.description} altPath={translated ? `title/${slug}/` : null} jsonLd={jsonLd} image={`/covers/title-${slug}.jpg`}>
   <article>
     <p class="crumbs"><a href={href(lang)}>{t.reviews}</a> / {t[d.type]}</p>
     <div class="head">

@@ -46,6 +46,7 @@ jobs:
           python3 -m pip install --quiet pillow
           python3 tools/make_cards.py --site   # Instagram cards for published Top 5 posts
           python3 tools/make_covers.py         # editorial cover image for every post
+          python3 tools/keyart.py              # streaming-style share image for every review
           python3 tools/make_downloads.py      # free PDFs/ZIPs for /free/
           (cd tools && python3 make_social_pack.py)  # weekly Instagram/TikTok pack at /social/
           (cd tools && python3 make_pins.py)         # 2:3 Pinterest images for /pinterest.xml
