@@ -47,6 +47,11 @@ const lead = t.topicLeads.travel;
     </div>
   </section>
 
+  <a class="quizcta" href={href(lang, 'trip-quiz/')}>
+    <img src="/stickers/v2/cat-traveler.webp" alt="" width="64" height="64" />
+    <span><strong>{en ? 'Which Korean city matches you?' : '나랑 어울리는 한국 여행지는?'}</strong><small>{en ? 'Take the 6-question quiz →' : '6문항 테스트 해 보기 →'}</small></span>
+  </a>
+
   {start.length > 0 && (
     <section>
       <h2><img class="sti" src="/stickers/v2/signpost.webp" alt="" width="40" height="40" loading="lazy" />{x?.start ?? (en ? 'Start here' : '여기서 시작하세요')}</h2>
@@ -80,6 +85,10 @@ const lead = t.topicLeads.travel;
   </section>
 </Base>
 <style>
+  .quizcta { display:flex; align-items:center; gap:14px; margin:18px 0 8px; padding:12px 18px; border-radius:16px; background:linear-gradient(135deg,#fff,var(--accent-soft)); border:2px solid var(--line); color:var(--text); text-decoration:none; }
+  .quizcta:hover { border-color:var(--accent); }
+  .quizcta img { width:64px; height:auto; }
+  .quizcta strong { display:block; font-size:1.1rem; } .quizcta small { color:var(--accent); font-weight:700; }
   .thero { position:relative; margin: 24px 0 8px; border-radius: 14px; overflow:hidden; min-height: 300px; display:flex; align-items:flex-end; }
   .thero img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
   .thero::after { content:''; position:absolute; inset:0; background: linear-gradient(180deg, rgba(0,0,0,.05), rgba(10,8,14,.78)); }

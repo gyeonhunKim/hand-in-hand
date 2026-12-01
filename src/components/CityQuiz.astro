@@ -1,0 +1,100 @@
+---
+// "Which Korean city matches you?" — a 6-question personality quiz (all in the browser, nothing stored on the server).
+import Base from '../layouts/Base.astro';
+import { href, type Lang } from '../i18n/ui';
+interface Props { lang: Lang }
+const { lang } = Astro.props; const en = lang !== 'ko';
+const L = (e: string, k: string) => (en ? e : k);
+const CITIES = {
+  seoul: { name: L('Seoul', '서울'), ko: '서울', st: 'namsan-tower', slug: 'top5-things-to-do-in-seoul',
+    text: L('You love energy, cafés, shopping and late nights. Palaces by day, karaoke by night: Seoul never gets boring.', '에너지, 카페, 쇼핑, 늦은 밤을 사랑하는 당신. 낮엔 고궁, 밤엔 노래방. 서울은 절대 지루하지 않아요.') },
+  busan: { name: L('Busan', '부산'), ko: '부산', st: 'eomuk', slug: 'busan-travel-guide',
+    text: L('Sea views, seafood and a city that knows how to relax. Beach by day, the lit-up bridge by night.', '바다, 해산물, 그리고 쉴 줄 아는 도시. 낮엔 해변, 밤엔 불 켜진 광안대교.') },
+  jeju: { name: L('Jeju Island', '제주'), ko: '제주', st: 'plane', slug: 'jeju-travel-guide',
+    text: L('Nature first: volcanoes, ocean roads, tangerines and quiet nights under the stars.', '자연이 먼저인 당신: 화산, 해안 도로, 귤, 별이 보이는 조용한 밤.') },
+  gyeongju: { name: L('Gyeongju', '경주'), ko: '경주', st: 'palace', slug: 'gyeongju-travel-guide',
+    text: L('History lover: 1,000-year-old royal tombs, temples and a palace pond that glows at night.', '역사를 사랑하는 당신: 천 년 된 왕릉, 사찰, 밤에 빛나는 궁궐 연못.') },
+  jeonju: { name: L('Jeonju', '전주'), ko: '전주', st: 'bibimbap', slug: 'jeonju-travel-guide',
+    text: L('Foodie with a soft spot for tradition: hanok streets, hanbok photos and the best bibimbap in Korea.', '전통을 좋아하는 미식가: 한옥 골목, 한복 사진, 한국 최고의 비빔밥.') },
+  gangneung: { name: L('Gangneung', '강릉'), ko: '강릉', st: 'bubbletea', slug: 'gangneung-sokcho-travel-guide',
+    text: L('Slow mornings, coffee by the sea and sunrise walks on the beach. Your perfect day is calm and beautiful.', '느긋한 아침, 바다 앞 커피, 해변 일출 산책. 조용하고 아름다운 하루가 딱이에요.') },
+};
+type C = keyof typeof CITIES;
+const Q: { q: string; a: [string, C[]][] }[] = [
+  { q: L('Your ideal morning in Korea?', '한국에서의 완벽한 아침은?'), a: [
+    [L('A latte in a trendy café', '감성 카페에서 라떼 한 잔'), ['seoul', 'gangneung']], [L('Sunrise by the sea', '바다에서 보는 일출'), ['busan', 'gangneung']],
+    [L('A walk in nature', '자연 속 산책'), ['jeju']], [L('Quiet old streets', '조용한 옛 골목'), ['gyeongju', 'jeonju']] ] },
+  { q: L('Pick a meal', '먹고 싶은 건?'), a: [
+    [L('Fried chicken and beer', '치킨에 맥주'), ['seoul']], [L('Fresh seafood at a market', '시장의 싱싱한 해산물'), ['busan']],
+    [L('Black-pork BBQ', '흑돼지 구이'), ['jeju']], [L('Bibimbap in a hanok', '한옥에서 비빔밥'), ['jeonju']] ] },
+  { q: L('Your travel style?', '여행 스타일은?'), a: [
+    [L('Non-stop city energy', '쉴 틈 없는 도시 에너지'), ['seoul']], [L('Beach days and nightlife', '해변과 밤 문화'), ['busan']],
+    [L('Road trips and hiking', '드라이브와 등산'), ['jeju']], [L('History and slow walks', '역사와 느린 산책'), ['gyeongju']] ] },
+  { q: L('What do you bring home?', '집에 가져갈 기념품은?'), a: [
+    [L('A big K-beauty haul', 'K-뷰티 한가득'), ['seoul']], [L('Fish cake snacks', '어묵 간식'), ['busan']],
+    [L('A box of tangerines', '귤 한 박스'), ['jeju']], [L('Photos in hanbok', '한복 사진'), ['jeonju', 'gyeongju']] ] },
+  { q: L('Your perfect evening?', '완벽한 저녁은?'), a: [
+    [L('Karaoke until 2 a.m.', '새벽 2시까지 노래방'), ['seoul']], [L('A beach under a lit-up bridge', '불 켜진 다리 아래 해변'), ['busan']],
+    [L('Stars and silence', '별과 고요함'), ['jeju', 'gangneung']], [L('A palace pond glowing at night', '밤에 빛나는 궁궐 연못'), ['gyeongju']] ] },
+  { q: L('Pick a K-drama mood', '끌리는 K-드라마 분위기는?'), a: [
+    [L('City office romance', '도시의 오피스 로맨스'), ['seoul']], [L('Small seaside town', '바닷가 작은 마을'), ['gangneung', 'busan']],
+    [L('Island healing story', '섬마을 힐링 이야기'), ['jeju']], [L('Historical drama', '사극'), ['gyeongju', 'jeonju']] ] },
+];
+const data = { cities: Object.fromEntries(Object.entries(CITIES).map(([k, c]) => [k, { ...c, url: href(lang, `posts/${c.slug}/`) }])), q: Q,
+  share: L('I got {c}! Which Korean city matches you? 🇰🇷', '나는 {c}! 나랑 어울리는 한국 도시는? 🇰🇷'), copied: L('Copied! Paste it anywhere 💖', '복사했어요! 어디든 붙여넣기 💖') };
+const title = L('Which Korean City Matches You? (6-Question Quiz)', '나랑 어울리는 한국 여행지는? (6문항 테스트)');
+const desc = L('Seoul, Busan, Jeju, Gyeongju, Jeonju or Gangneung? Answer 6 quick questions and find the Korean city that fits your travel style, made by a Korean.', '서울, 부산, 제주, 경주, 전주, 강릉 중 나와 맞는 곳은? 6문항으로 알아보는 한국 여행지 테스트.');
+---
+<Base lang={lang} title={title} description={desc} altPath="trip-quiz/">
+  <section class="cq">
+    <img class="hero" src="/stickers/v2/cat-traveler.webp" alt="" width="110" height="110" />
+    <h1>{L('Which Korean city matches you?', '나랑 어울리는 한국 여행지는?')}</h1>
+    <p class="muted">{L('6 quick questions. No sign-up, nothing saved.', '6문항, 가입 없이 바로. 저장되는 건 없어요.')}</p>
+    <div id="cq-box"></div>
+  </section>
+  <script is:inline define:vars={{ data, quizUrl: `https://kchingu.net${href(lang, 'trip-quiz/')}` }}>
+    (() => {
+      const box = document.getElementById('cq-box'); let i = 0; const score = {};
+      const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+      const show = () => {
+        if (i >= data.q.length) return result();
+        const q = data.q[i];
+        box.innerHTML = `<div class="bar"><span style="width:${(i / data.q.length) * 100}%"></span></div>
+          <p class="n">${i + 1} / ${data.q.length}</p><h2>${esc(q.q)}</h2>
+          <div class="opts">${q.a.map((a, j) => `<button data-j="${j}">${esc(a[0])}</button>`).join('')}</div>`;
+        box.querySelectorAll('button').forEach((b) => b.onclick = () => { q.a[+b.dataset.j][1].forEach((c, k) => score[c] = (score[c] || 0) + (k ? 1 : 2)); i++; show(); });
+      };
+      const result = () => {
+        const order = Object.keys(data.cities); const best = order.sort((a, b) => (score[b] || 0) - (score[a] || 0))[0]; const c = data.cities[best];
+        const msg = data.share.replace('{c}', c.name) + ' ' + quizUrl;
+        box.innerHTML = `<div class="res"><img src="/stickers/v2/${c.st}.webp" alt="" width="120" height="120" />
+          ${c.ko !== c.name ? `<p class="small">${c.ko}</p>` : ""}<h2>${esc(c.name)}</h2><p>${esc(c.text)}</p>
+          <div class="row"><a class="btn" href="${c.url}">${esc(document.documentElement.lang === 'ko' ? '여행 가이드 보기 →' : 'Read the travel guide →')}</a>
+          <button class="btn ghost" id="cq-share">${document.documentElement.lang === 'ko' ? '결과 공유하기' : 'Share my result'}</button>
+          <button class="btn ghost" id="cq-again">${document.documentElement.lang === 'ko' ? '다시 하기' : 'Try again'}</button></div><p class="small" id="cq-msg"></p></div>`;
+        document.getElementById('cq-again').onclick = () => { i = 0; for (const k in score) delete score[k]; show(); };
+        document.getElementById('cq-share').onclick = async () => {
+          try { if (navigator.share) { await navigator.share({ text: msg }); return; } } catch (e) { return; }
+          await navigator.clipboard.writeText(msg); document.getElementById('cq-msg').textContent = data.copied;
+        };
+      };
+      show();
+    })();
+  </script>
+</Base>
+<style>
+  .cq { max-width:620px; margin:28px auto; text-align:center; }
+  .hero { width:110px; height:auto; }
+  .cq :global(.bar) { height:8px; background:var(--line); border-radius:4px; overflow:hidden; margin:18px 0 6px; }
+  .cq :global(.bar span) { display:block; height:100%; background:var(--accent); transition:width .3s; }
+  .cq :global(.n) { color:var(--muted); font-size:.85rem; margin:0; }
+  .cq :global(.opts) { display:grid; gap:10px; margin-top:16px; }
+  .cq :global(.opts button) { padding:14px 16px; border:2px solid var(--line); background:#fff; border-radius:14px; font:inherit; font-weight:700; cursor:pointer; text-align:left; }
+  .cq :global(.opts button:hover) { border-color:var(--accent); }
+  .cq :global(.res img) { width:120px; height:auto; }
+  .cq :global(.res h2) { font-size:2.2rem; margin:0 0 8px; }
+  .cq :global(.small) { color:var(--muted); margin:0; }
+  .cq :global(.row) { display:flex; gap:8px; justify-content:center; flex-wrap:wrap; margin-top:14px; }
+  .cq :global(.btn) { display:inline-block; padding:10px 16px; border-radius:999px; background:var(--accent); color:#fff; font-weight:800; text-decoration:none; border:0; font:inherit; cursor:pointer; }
+  .cq :global(.btn.ghost) { background:#fff; color:var(--text); border:2px solid var(--line); }
+</style>

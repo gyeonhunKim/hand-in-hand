@@ -77,6 +77,7 @@ for (const r of await getTitles(lang)) index[href(lang, `title/${r.id.split('/')
   <div class="today">
     <span class="date">{today}</span>
     <a href={href(lang, 'quiz/')}>{t.quiz.title} →</a>
+    <a href={href(lang, 'trip-quiz/')}>{en ? 'Which Korean city are you? →' : '나랑 맞는 한국 여행지 →'}</a>
     {hasNews && <a href={href(lang, 'news/')}>{t.topics.news} →</a>}
   </div>
 

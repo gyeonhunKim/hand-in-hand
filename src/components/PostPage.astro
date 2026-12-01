@@ -102,11 +102,39 @@ const jsonLd = {
   )}
   <SpeakScript />
 </Base>
+
+<script is:inline define:vars={{ slug, ko: lang === 'ko' }}>
+  // Checklists in posts (markdown "- [ ]"): tick them off; progress is saved in this browser only.
+  (() => {
+    const boxes = [...document.querySelectorAll('.content input[type=checkbox]')]; if (!boxes.length) return;
+    const key = 'kchingu-check-' + slug; let saved = {}; try { saved = JSON.parse(localStorage.getItem(key) || '{}'); } catch (e) {}
+    const bar = document.createElement('div'); bar.className = 'checkbar';
+    boxes[0].closest('ul').before(bar);
+    const update = () => {
+      const n = boxes.filter((b) => b.checked).length;
+      bar.innerHTML = `<b>${n} / ${boxes.length}</b> ${ko ? '완료' : 'done'} <span class="cb"><span style="width:${(100 * n) / boxes.length}%"></span></span> <button type="button">${ko ? '내 결과 공유' : 'Share my score'}</button>`;
+      bar.querySelector('button').onclick = async () => {
+        const t = (ko ? `한국 버킷리스트 ${n}/${boxes.length} 완료! ` : `I've done ${n}/${boxes.length} on my Korea bucket list! `) + location.href.split('?')[0];
+        try { if (navigator.share) return await navigator.share({ text: t }); } catch (e) { return; }
+        await navigator.clipboard.writeText(t); bar.querySelector('button').textContent = ko ? '복사했어요 💖' : 'Copied 💖';
+      };
+    };
+    boxes.forEach((b, i) => { b.disabled = false; b.checked = !!saved[i]; b.onchange = () => { saved[i] = b.checked; localStorage.setItem(key, JSON.stringify(saved)); update(); }; });
+    update();
+  })();
+</script>
+
 <style>
   .phead { margin:28px 0 8px; padding:0 0 18px; border-bottom:1px solid var(--line); }
   .phead h1 { margin: 6px 0; }
   .cat { font-weight:800; font-size:.8rem; text-transform:uppercase; letter-spacing:.06em; text-decoration:none; }
   .content { max-width: 720px; font-size: 1.07rem; }
+  .content :global(.checkbar) { position:sticky; top:96px; z-index:2; display:flex; gap:10px; align-items:center; flex-wrap:wrap; background:#fff; border:1px solid var(--line); border-radius:12px; padding:8px 12px; margin:12px 0; font-size:.9rem; }
+  .content :global(.checkbar .cb) { flex:1; min-width:80px; height:8px; background:var(--line); border-radius:4px; overflow:hidden; }
+  .content :global(.checkbar .cb span) { display:block; height:100%; background:var(--accent); }
+  .content :global(.checkbar button) { border:0; background:var(--accent); color:#fff; font-weight:700; border-radius:999px; padding:5px 12px; cursor:pointer; }
+  .content :global(li:has(> input[type=checkbox])) { list-style:none; margin-left:-1.2em; }
+  .content :global(input[type=checkbox]) { width:18px; height:18px; accent-color: var(--accent); vertical-align:-3px; margin-right:6px; cursor:pointer; }
   /* Our own photos inside posts: small and calm, not full-width */
   .content :global(img[src^="/photos/kc-"]) { display:block; width:auto; height:auto; max-width:min(100%, 320px); max-height:260px; object-fit:cover; margin:14px 0 2px; border-radius:12px; }
   .content :global(p:has(> img[src^="/photos/kc-"]) em) { display:block; font-size:.85rem; color:var(--muted); margin-top:4px; }
