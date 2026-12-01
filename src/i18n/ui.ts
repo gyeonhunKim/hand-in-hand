@@ -23,6 +23,8 @@ export const CONTACT_EMAIL = 'gyeonghun657@gmail.com';
 // Google AdSense publisher ID (public). Ads load only in the production build.
 // Donation page (e.g. https://ko-fi.com/yourname). Empty = the support box stays hidden.
 export const SUPPORT_URL = '';
+// Pinterest site verification code (the content of the p:domain_verify meta tag). Empty = no tag.
+export const PINTEREST_VERIFY = '';
 export const ADSENSE_CLIENT = 'ca-pub-8008642036768846';
 
 const baseUi = {

@@ -36,7 +36,7 @@ const jsonLd = {
   author: { '@type': 'Organization', name: AUTHOR }, publisher: { '@type': 'Organization', name: SITE_NAME },
 };
 ---
-<Base lang={lang} title={d.title} description={d.description} altPath={`posts/${slug}/`} langs={await postLangs(slug)} jsonLd={jsonLd} image={d.image ?? `${import.meta.env.BASE_URL}covers/${slug}-${lang}.jpg`}>
+<Base lang={lang} title={d.title} description={d.description} altPath={`posts/${slug}/`} langs={await postLangs(slug)} article={{ published: d.pubDate, section: d.category }} jsonLd={jsonLd} image={d.image ?? `${import.meta.env.BASE_URL}covers/${slug}-${lang}.jpg`}>
   <article class="post">
     <header class={`phead ${d.category}`}>
       <div>
