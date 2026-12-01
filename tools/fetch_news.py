@@ -1,7 +1,7 @@
 """Fetch the latest K-entertainment headlines from public RSS feeds into src/data/news.json.
 Only headline, link, source and time are kept: we link to the original article and never copy it.
 Runs in the deploy workflow before the build; if every feed fails, the previous file is kept."""
-import json, pathlib, re, sys, urllib.request, email.utils, datetime as dt
+import html, json, pathlib, re, sys, urllib.request, email.utils, datetime as dt
 import xml.etree.ElementTree as ET
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -11,8 +11,7 @@ FEEDS = {
            ('Yonhap', 'https://en.yna.co.kr/RSS/culture.xml'),
            ('The Korea Times', 'https://www.koreatimes.co.kr/www/rss/entertainment.xml'),
            ('Korea.net', 'https://www.korea.net/koreanet/rss/news/2')],
-    'ko': [('연합뉴스', 'https://www.yna.co.kr/rss/entertainment.xml'),
-           ('연합뉴스', 'https://www.yna.co.kr/rss/culture.xml')],
+    'ko': [('연합뉴스', 'https://www.yna.co.kr/rss/entertainment.xml')],
 }
 UA = {'User-Agent': 'Mozilla/5.0 (compatible; KChinguNews/1.0; +https://kchingu.net)'}
 
@@ -33,8 +32,9 @@ def fetch(source, url):
         t = get('title'); l = get('link')
         d = next((e for e in (get('pubDate'), get('published'), get('updated'), get('date')) if e is not None), None)  # (Elements without children are falsy)
         link = (l.get('href') or l.text) if l is not None else None
-        title = re.sub(r'\s+', ' ', re.sub('<[^>]+>', '', (t.text or '') if t is not None else '')).strip()
+        title = html.unescape(html.unescape(re.sub(r'\s+', ' ', re.sub('<[^>]+>', '', (t.text or '') if t is not None else '')))).strip()
         when = parse_date(d.text if d is not None else None)
+        if title.startswith(('[인사]', '[부고]', '[게시판]')): continue
         if title and link and when: items.append({'title': title[:160], 'link': link.strip(), 'source': source, 'date': when.isoformat()})
     return items
 
