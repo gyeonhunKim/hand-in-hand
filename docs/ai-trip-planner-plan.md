@@ -4,7 +4,16 @@ Order:
 1. **Seoul neighbourhood guides** (data + pages), below
 2. **AI trip planner v1**, using that neighbourhood data, below
 3. **Must-do experiences in Korea** hub, below
-4. Same neighbourhood format for Busan and Jeju
+4. **Trip budget calculator** (small, client-side): days, city, travel style (budget/mid/comfort) →
+   stay, food, transport, activities per day in KRW and the visitor's currency (reuse the From Europe
+   ECB rate fetch). Put it inside `korea-travel-budget` and on `/trip-planner/`. Ranges, not promises:
+   "check before you go". Link the booking boxes (stays, passes, eSIM).
+5. **Interactive map upgrade**: filters (sights, food, cafés, filming spots, free spots, festivals) and
+   "save to my list" (localStorage, no account), built on the neighbourhood + filming + festival data.
+6. Same neighbourhood format for Busan and Jeju
+7. Later, only if the owner joins an affiliate for it (e.g. Creatrip): K-beauty booking guide
+   (personal colour, hair, skincare; foreigner-friendly, English support, price ranges). No medical
+   procedures. Low priority because beauty is not the site's core.
 
 ## 1. Seoul neighbourhood guides
 - Data file `src/data/seoul-areas.json` (EN + KO), pages `/seoul/<area>/` and `/ko/seoul/<area>/`, linked from `/seoul/`.
