@@ -918,5 +918,75 @@
    "ko": "WOWPASS 선불카드 (교통카드 겸용)",
    "link": "https://www.klook.com/en-US/activity/86208-wowpass-card-seoul/"
   }
+ ],
+ "korea-esim-sim-pocket-wifi": [
+  {
+   "icon": "📶",
+   "en": "Korea eSIM (Airalo)",
+   "ko": "한국 eSIM (Airalo)",
+   "link": "https://www.airalo.com/south-korea-esim"
+  },
+  {
+   "icon": "🚆",
+   "en": "AREX airport train ticket (Incheon ↔ Seoul Station)",
+   "ko": "공항철도(AREX) 직통열차 티켓",
+   "link": "https://www.klook.com/activity/1163-airport-to-seoul-city-center-arex-train-incheon/"
+  }
+ ],
+ "tmoney-vs-wowpass": [
+  {
+   "icon": "💳",
+   "en": "WOWPASS card (pick up in Seoul)",
+   "ko": "와우패스 카드 (서울 수령)",
+   "link": "https://www.klook.com/en-US/activity/86208-wowpass-card-seoul/"
+  },
+  {
+   "icon": "📶",
+   "en": "Korea eSIM (Airalo)",
+   "ko": "한국 eSIM (Airalo)",
+   "link": "https://www.airalo.com/south-korea-esim"
+  }
+ ],
+ "nami-island-day-trip": [
+  {
+   "icon": "🌲",
+   "en": "Nami Island day tour from Seoul (most booked)",
+   "ko": "서울 출발 남이섬 당일 투어 (예약 1위)",
+   "link": "https://www.klook.com/en-US/activity/10245-alpaca-pasture-nami-island-garden-of-morning-calm-day-tour-seoul/"
+  },
+  {
+   "icon": "❄️",
+   "en": "Nami + Rail Bike + Garden of Morning Calm tour",
+   "ko": "남이섬 + 레일바이크 + 아침고요수목원 투어",
+   "link": "https://www.klook.com/en-US/activity/8962-nami-island-petite-france-railbike-garden-of-morning-calm-day-tour-seoul/"
+  }
+ ],
+ "ski-resorts-near-seoul": [
+  {
+   "icon": "⛷️",
+   "en": "Ski tours from Seoul (Klook guide & deals)",
+   "ko": "서울 출발 스키 투어 (Klook)",
+   "link": "https://www.klook.com/blog/seoul-ski"
+  },
+  {
+   "icon": "🎟️",
+   "en": "More day trips from Seoul",
+   "ko": "서울 출발 당일 투어 더 보기",
+   "link": "https://www.klook.com/en-US/destination/c13-seoul/1-things-to-do/"
+  }
+ ],
+ "jeju-car-rental-guide": [
+  {
+   "icon": "🚗",
+   "en": "Jeju car rentals: compare & book",
+   "ko": "제주 렌터카 비교·예약",
+   "link": "https://www.klook.com/en-US/car-rentals/city/20544-jeju-car-rentals/"
+  },
+  {
+   "icon": "🏨",
+   "en": "Hotels in Jeju",
+   "ko": "제주 숙소",
+   "link": "https://www.klook.com/en-US/destination/c20544-jeju/3-hotel/"
+  }
  ]
 }
