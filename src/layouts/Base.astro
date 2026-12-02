@@ -150,16 +150,8 @@ const nav = [
         box.querySelector('[data-me]').textContent = f();
         const h = diff(); const line = document.querySelector('[data-timeline]');
         if (line) {
-          const hourSeoul = +new Intl.DateTimeFormat('en-GB', { hour: '2-digit', hour12: false, timeZone: 'Asia/Seoul' }).format(new Date());
-          const mood = hourSeoul < 5 ? (ko ? '서울은 지금 한밤중 🌙 편의점만 불 켜져 있어요' : 'Seoul is asleep 🌙 (except the convenience stores)')
-            : hourSeoul < 9 ? (ko ? '서울은 지금 출근길 🚇' : 'Seoul is on the morning commute 🚇')
-            : hourSeoul < 12 ? (ko ? '서울은 지금 오전, 카페가 붐벼요 ☕' : 'Morning in Seoul: cafés are filling up ☕')
-            : hourSeoul < 14 ? (ko ? '서울은 지금 점심시간 🍜' : 'Lunchtime in Seoul 🍜')
-            : hourSeoul < 18 ? (ko ? '서울은 지금 오후 🌤️' : 'Afternoon in Seoul 🌤️')
-            : hourSeoul < 22 ? (ko ? '서울은 지금 저녁, 고깃집이 시끌벅적 🍖' : 'Evening in Seoul: BBQ time 🍖')
-            : (ko ? '서울은 지금 밤, 노래방 시간 🎤' : 'Night in Seoul: noraebang time 🎤');
           const ahead = same ? '' : h === 0 ? (ko ? ' · 나와 같은 시간대' : ' · same time as you') : h > 0 ? (ko ? ` · 나보다 ${h}시간 빠름` : ` · ${h}h ahead of you`) : (ko ? ` · 나보다 ${-h}시간 느림` : ` · ${-h}h behind you`);
-          line.textContent = `🇰🇷 ${f('Asia/Seoul')} · ${mood}${ahead}`;
+          line.textContent = `🇰🇷 ${f('Asia/Seoul')}${ahead}`;
         }
       };
       tick(); box.hidden = false; setInterval(tick, 15000);
