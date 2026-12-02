@@ -46,9 +46,9 @@ image: /photos/kto-hongdae.webp
 
 ## 강남: 현대적인 서울
 
-<img class="illus wide" src="/photos/kto-gangnam.webp" alt="Gangnam’s skyline" width="1200" height="800" loading="lazy" />
+<img class="illus wide" src="/photos/kto-gangnam.webp" alt="Seoul’s skyline" width="1200" height="800" loading="lazy" />
 
-*강남 스카이라인. 사진: 한국관광공사 / 카멜프레스 (공공누리 제1유형).*
+*서울 도심 스카이라인. 사진: 한국관광공사 / 카멜프레스 (공공누리 제1유형).*
 
 한강 남쪽. 넓은 길, 유리 빌딩, 백화점, **코엑스와 별마당 도서관**, 피부과, 그리고 연예 기획사 건물 몇 곳이 있어요.
 - **장점:** 깨끗하고 현대적이에요. 일정이 주로 강남 쪽이라면 좋아요.

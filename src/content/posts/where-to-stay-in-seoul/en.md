@@ -46,9 +46,9 @@ Stay here and **Gyeongbokgung, Changdeokgung and Bukchon Hanok Village** are a w
 
 ## Gangnam: modern Seoul
 
-<img class="illus wide" src="/photos/kto-gangnam.webp" alt="Gangnam’s skyline" width="1200" height="800" loading="lazy" />
+<img class="illus wide" src="/photos/kto-gangnam.webp" alt="Seoul’s skyline" width="1200" height="800" loading="lazy" />
 
-*Gangnam’s skyline. Photo: Korea Tourism Organization / 카멜프레스 (KOGL Type 1).*
+*Seoul’s skyline. Photo: Korea Tourism Organization / 카멜프레스 (KOGL Type 1).*
 
 South of the river: wide streets, glass towers, department stores, **COEX mall and Starfield Library**, beauty clinics and several entertainment company buildings.
 - **Good:** clean, modern, great if your plans are mostly south of the river.

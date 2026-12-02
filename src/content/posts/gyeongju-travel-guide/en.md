@@ -17,9 +17,9 @@ pubDate: 2026-12-01T09:01:00Z
 
 ## Must-see
 
-<img class="illus wide" src="/photos/kto-bulguksa.webp" alt="Bulguksa Temple, Gyeongju" width="940" height="627" loading="lazy" />
+<img class="illus wide" src="/photos/kto-bulguksa.webp" alt="Around Bulguksa Temple, Gyeongju" width="940" height="627" loading="lazy" />
 
-*Bulguksa Temple, Gyeongju. Photo: Korea Tourism Organization / 윤석운 (KOGL Type 1).*
+*Around Bulguksa Temple, Gyeongju. Photo: Korea Tourism Organization / 윤석운 (KOGL Type 1).*
 
 - **Bulguksa** (불국사) and **Seokguram** (석굴암): a temple and a stone Buddha grotto, together a UNESCO World Heritage Site.
 - **Daereungwon** (대릉원): giant grass-covered royal tombs right in town. You can go inside one, **Cheonmachong** (천마총).

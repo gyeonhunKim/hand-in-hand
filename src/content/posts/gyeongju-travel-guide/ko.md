@@ -18,9 +18,9 @@ pubDate: 2026-12-01T09:01:00Z
 
 ## 꼭 볼 곳
 
-<img class="illus wide" src="/photos/kto-bulguksa.webp" alt="Bulguksa Temple, Gyeongju" width="940" height="627" loading="lazy" />
+<img class="illus wide" src="/photos/kto-bulguksa.webp" alt="Around Bulguksa Temple, Gyeongju" width="940" height="627" loading="lazy" />
 
-*경주 불국사. 사진: 한국관광공사 / 윤석운 (공공누리 제1유형).*
+*경주 불국사 일대. 사진: 한국관광공사 / 윤석운 (공공누리 제1유형).*
 
 - **불국사**와 **석굴암**: 절과 돌부처 석굴, 함께 유네스코 세계유산이에요.
 - **대릉원**: 도심 한가운데 있는 거대한 풀 덮인 왕릉들. **천마총**은 안에 들어가 볼 수 있어요.
