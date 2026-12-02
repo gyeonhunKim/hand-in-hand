@@ -59,6 +59,11 @@ Scope (v1):
 
 
 ## Extra ideas from the owner's research (2026-12-02), not yet scheduled
+- New post: **What's cheaper in Korea than in Europe (and what isn't)**: verify every price claim by search.
+  Likely worth it: glasses, K-beauty/Olive Young sales, pharmacy basics, Korean fashion, Daiso. A "looks cheap
+  but don't" section: phones/electronics (not clearly cheaper, Korean-model camera shutter sound, network/eSIM
+  and warranty issues, EU customs allowance and VAT on arrival). Add tax refund basics; link
+  what-to-buy-in-korea, korean-pharmacy-must-buys, korean-snacks-to-bring-home, daiso-korea-best-items.
 - New posts: **Free things to do in Seoul** (high-search, ads + planner data); **Korean hair salons for
   foreigners** only once a Creatrip (or similar) affiliate is approved.
 - Seasonal calendar: refresh `korea-cherry-blossom-guide` for 2027 in early Feb; write an **autumn foliage
