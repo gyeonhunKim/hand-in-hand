@@ -1,0 +1,190 @@
+---
+/**
+ * K-drama trip planner: pick the dramas you love → a day-by-day route grouped by region,
+ * with how to get there, every spot, links to the full guides and a "taxi card"
+ * (the Korean address in big letters to show a taxi driver). Shareable with ?d=goblin,lovely.
+ */
+import Base from '../layouts/Base.astro';
+import films from '../data/filming.json';
+import { getPosts } from '../lib/posts';
+import { href, type Lang } from '../i18n/ui';
+interface Props { lang: Lang }
+const { lang } = Astro.props; const en = lang !== 'ko';
+const live = new Set((await getPosts(lang)).map((p: any) => p.id.split('/')[0]));
+const list = (films as any[]).filter((f) => live.has(f.guide));
+
+// Regions in a sensible travel order, with how to get there from Seoul.
+const ZONES: Record<string, { en: string; ko: string; city: string; how_en: string; how_ko: string; deal?: string }> = {
+  seoul: { en: 'Seoul', ko: '서울', city: '서울', how_en: 'Subway and buses with a T-money or WOWPASS card.', how_ko: '티머니나 WOWPASS로 지하철, 버스.', deal: 'wow' },
+  suwon: { en: 'Suwon', ko: '수원', city: '경기도', how_en: 'Subway Line 1 or the Sinbundang Line to Suwon (about 1 hour), then a short taxi to Haenggung-dong.', how_ko: '지하철 1호선이나 신분당선으로 수원(약 1시간), 택시로 행궁동.', deal: 'wow' },
+  cheongju: { en: 'Cheongju', ko: '청주', city: '충청북도', how_en: 'Express bus from Seoul (about 1 h 40) or KTX to Osong, then a taxi.', how_ko: '서울에서 고속버스(약 1시간 40분)나 KTX 오송역에서 택시.', deal: 'rail' },
+  chungju: { en: 'Chungju', ko: '충주', city: '충청북도', how_en: 'Bus from Seoul to Chungju (about 1 h 40), then a taxi.', how_ko: '서울에서 충주까지 버스(약 1시간 40분), 택시.' },
+  gangneung: { en: 'Gangneung', ko: '강릉', city: '강원특별자치도', how_en: 'KTX from Seoul Station or Cheongnyangni (about 2 hours), then taxis along the coast.', how_ko: '서울역이나 청량리역에서 KTX(약 2시간), 해안은 택시로.', deal: 'rail' },
+  mungyeong: { en: 'Mungyeong', ko: '문경', city: '경상북도', how_en: 'Intercity bus from Dong Seoul Terminal (about 2 hours). A rental car is easiest.', how_ko: '동서울터미널에서 시외버스(약 2시간). 렌터카가 가장 편해요.' },
+  pohang: { en: 'Pohang', ko: '포항', city: '경상북도', how_en: 'KTX to Pohang (about 2 h 30), then taxis between Cheongha and Guryongpo.', how_ko: 'KTX로 포항(약 2시간 30분), 청하와 구룡포는 택시로.', deal: 'rail' },
+  changwon: { en: 'Changwon', ko: '창원', city: '경상남도', how_en: 'KTX to Changwon (about 3 hours), then a taxi to the village.', how_ko: 'KTX로 창원(약 3시간), 택시로 마을까지.', deal: 'rail' },
+  jeonju: { en: 'Jeonju', ko: '전주', city: '전북특별자치도', how_en: 'KTX to Jeonju (about 1 h 40), then walk or taxi.', how_ko: 'KTX로 전주(약 1시간 40분), 걷거나 택시.', deal: 'rail' },
+  jeju: { en: 'Jeju', ko: '제주', city: '제주특별자치도', how_en: 'Fly from Gimpo (about 1 hour). Rent a car or use taxis on the east coast.', how_ko: '김포에서 비행기(약 1시간). 동쪽 해안은 렌터카나 택시.' },
+};
+const ORDER = Object.keys(ZONES);
+const zoneOf = (s: any) => {
+  const a = `${s.area_en} ${s.addr}`.toLowerCase();
+  if (/switzerland/.test(a)) return 'abroad';
+  for (const [k, re] of [['suwon', /suwon/], ['gangneung', /gangneung/], ['pohang', /pohang|guryongpo/], ['jeju', /jeju|seongsan|hado/], ['changwon', /changwon/], ['jeonju', /jeonju/], ['mungyeong', /mungyeong/], ['chungju', /chungju/], ['cheongju', /cheongju/]] as [string, RegExp][]) if (re.test(a)) return k;
+  return 'seoul';
+};
+const koAddr = (s: any, zone: string) => {
+  const m = /\(([^()]*[가-힣][^()]*)\)\s*$/.exec(s.addr); if (!m) return '';
+  let k = m[1].trim();
+  if (zone === 'seoul' && !k.startsWith('서울')) k = `서울 ${k}`;
+  return k;
+};
+const data = list.map((f) => ({
+  key: f.key, name: en ? f.en : f.ko, cover: `/covers/title-${f.review}.jpg`, photo: f.photo, guide: href(lang, `posts/${f.guide}/`),
+  spots: f.spots.map((s: any) => { const z = zoneOf(s); return { name: en ? `${s.en}` : s.ko, ko: s.ko, area: en ? s.area_en : s.area_ko, zone: z, addr: koAddr(s, z), scene: en ? s.scene_en : s.scene_ko, tip: en ? s.tip_en : s.tip_ko }; }),
+}));
+const zones = Object.fromEntries(ORDER.map((k) => [k, { name: en ? ZONES[k].en : ZONES[k].ko, how: en ? ZONES[k].how_en : ZONES[k].how_ko, deal: ZONES[k].deal ?? '' }]));
+const DEALS = {
+  rail: { label: en ? '🚄 KTX & KORAIL PASS tickets' : '🚄 KTX·코레일 패스 예매', url: 'https://www.klook.com/korea-rail/' },
+  wow: { label: en ? '💳 WOWPASS transport + payment card' : '💳 WOWPASS 교통·결제 카드', url: 'https://www.klook.com/en-US/activity/86208-wowpass-card-seoul/' },
+};
+const T = en ? {
+  title: 'K-Drama Trip Planner: Build Your Filming-Location Itinerary', desc: 'Pick the K-dramas you love and get a day-by-day route to their real filming locations in Korea, with how to get there, tips from a Korean and taxi cards with the Korean address.',
+  kicker: 'K-DRAMA TRIP PLANNER', h1: 'Plan your K-drama trip', lead: 'Pick the dramas you love. You get a day-by-day route to their real filming locations, grouped by region, with taxi cards in Korean.',
+  pick: '1. Pick your dramas', all: 'Select all', none: 'Clear', go: 'Make my plan →', plan: '2. Your plan', empty: 'Pick at least one drama above.',
+  day: 'Day', how: 'Getting there', taxi: '🚕 Taxi card', guide: 'Full guide →', share: '🔗 Share my plan', copied: 'Link copied 💖', print: '🖨️ Print',
+  abroad: 'Also filmed in Switzerland: see the guide for the European spots.', show: 'Show this to the driver', go2: '이 주소로 가 주세요 (Please take me to this address)', close: 'Close',
+  note: 'Addresses and opening hours can change. Check Naver Map or KakaoMap before you go; some spots are homes or working places.', days: (n: number) => `${n} day${n > 1 ? 's' : ''}`, spots: 'spots',
+} : {
+  title: 'K-드라마 여행 플래너: 촬영지 일정 짜기', desc: '좋아하는 K-드라마를 고르면 실제 촬영지 하루하루 코스가 나와요. 가는 법, 한국인 팁, 한국어 주소 택시 카드까지.',
+  kicker: 'K-드라마 여행 플래너', h1: 'K-드라마 여행 일정 짜기', lead: '좋아하는 드라마를 고르세요. 지역별로 묶은 하루하루 촬영지 코스와 한국어 택시 카드가 나와요. 외국인 친구에게 링크로 보내 주세요.',
+  pick: '1. 드라마 고르기', all: '전체 선택', none: '지우기', go: '일정 만들기 →', plan: '2. 내 일정', empty: '위에서 드라마를 하나 이상 골라 주세요.',
+  day: '일차', how: '가는 법', taxi: '🚕 택시 카드', guide: '전체 가이드 →', share: '🔗 일정 공유', copied: '링크 복사됨 💖', print: '🖨️ 인쇄',
+  abroad: '스위스에서도 촬영했어요. 유럽 촬영지는 가이드를 보세요.', show: '기사님께 보여 주세요', go2: '이 주소로 가 주세요', close: '닫기',
+  note: '주소와 운영 시간은 바뀔 수 있어요. 가기 전에 네이버 지도나 카카오맵을 확인하고, 일부는 주민이 사는 집이나 영업장이에요.', days: (n: number) => `${n}일`, spots: '곳',
+};
+---
+<Base lang={lang} title={T.title} description={T.desc} altPath="trip-planner/" image="/photos/kto-goblin-breakwater.webp">
+  <section class="tp-hero">
+    <p class="k">🎬 {T.kicker}</p>
+    <h1>{T.h1}</h1>
+    <p>{T.lead}</p>
+  </section>
+
+  <h2>{T.pick}</h2>
+  <div class="tp-tools"><button type="button" data-all>{T.all}</button><button type="button" data-none>{T.none}</button></div>
+  <div class="tp-picks">
+    {data.map((f) => (
+      <label class="tp-pick">
+        <input type="checkbox" value={f.key} />
+        <img src={f.cover} alt="" loading="lazy" width="1200" height="630" />
+        <span>{f.name}</span>
+      </label>
+    ))}
+  </div>
+  <button type="button" class="tp-go" data-go>{T.go}</button>
+
+  <h2 id="plan">{T.plan}</h2>
+  <div class="tp-summary" data-summary></div>
+  <div data-plan><p class="muted">{T.empty}</p></div>
+  <div class="tp-actions" data-actions hidden><button type="button" data-share>{T.share}</button><button type="button" data-print>{T.print}</button></div>
+  <p class="muted tp-note">{T.note}</p>
+
+  <div class="tp-taxi" data-taxi hidden role="dialog" aria-modal="true">
+    <div><p class="tk">{T.show}</p><p class="tn" data-tn></p><p class="ta" data-ta></p><p class="tg">{T.go2}</p><button type="button" data-close>{T.close}</button></div>
+  </div>
+</Base>
+
+<script is:inline define:vars={{ data, zones, ORDER, DEALS, T: { ...T, days: undefined }, en }}>
+  (() => {
+    const $ = (s) => document.querySelector(s);
+    const boxes = [...document.querySelectorAll('.tp-pick input')];
+    const plan = $('[data-plan]'), summary = $('[data-summary]'), actions = $('[data-actions]');
+    const esc = (x) => String(x ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+    const days = (n) => en ? `${n} day${n > 1 ? 's' : ''}` : `${n}일`;
+    const build = (scroll) => {
+      const keys = boxes.filter((b) => b.checked).map((b) => b.value);
+      const url = new URL(location.href); if (keys.length) url.searchParams.set('d', keys.join(',')); else url.searchParams.delete('d');
+      history.replaceState(null, '', url);
+      if (!keys.length) { plan.innerHTML = `<p class="muted">${esc(T.empty)}</p>`; summary.textContent = ''; actions.hidden = true; return; }
+      const chosen = data.filter((f) => keys.includes(f.key));
+      const byZone = {}; let abroad = false;
+      chosen.forEach((f) => f.spots.forEach((s) => { if (s.zone === 'abroad') { abroad = true; return; } (byZone[s.zone] ??= []).push({ ...s, drama: f.name, guide: f.guide }); }));
+      // Seoul can have many spots: split it into days of up to 4.
+      const dayList = [];
+      ORDER.forEach((z) => { const sp = byZone[z]; if (!sp) return; for (let i = 0; i < sp.length; i += 4) dayList.push({ z, spots: sp.slice(i, i + 4) }); });
+      const nSpots = dayList.reduce((n, d) => n + d.spots.length, 0);
+      summary.innerHTML = `<strong>${days(dayList.length)}</strong> · ${nSpots} ${esc(T.spots)} · ${chosen.map((f) => esc(f.name)).join(', ')}`;
+      plan.innerHTML = dayList.map((d, i) => {
+        const zn = zones[d.z]; const deal = zn.deal ? DEALS[zn.deal] : null;
+        return `<article class="tp-day">
+          <header><span class="dn">${en ? `${esc(T.day)} ${i + 1}` : `${i + 1}${esc(T.day)}`}</span><h3>📍 ${esc(zn.name)}</h3></header>
+          <p class="how"><b>${esc(T.how)}:</b> ${esc(zn.how)}${deal ? ` <a href="${deal.url}" target="_blank" rel="sponsored nofollow noopener">${esc(deal.label)}</a>` : ''}</p>
+          <ol>${d.spots.map((s) => `<li>
+            <div class="sh"><strong>${esc(s.name)}</strong><small>${esc(s.drama)} · ${esc(s.area)}</small></div>
+            <p>🎬 ${esc(s.scene)}</p><p>💡 ${esc(s.tip)}</p>
+            <div class="sb">${s.addr ? `<button type="button" class="taxi" data-n="${esc(s.ko)}" data-a="${esc(s.addr)}">${esc(T.taxi)}</button>` : ''}<a href="${s.guide}">${esc(T.guide)}</a></div>
+          </li>`).join('')}</ol>
+        </article>`;
+      }).join('') + (abroad ? `<p class="tp-abroad">🇨🇭 ${esc(T.abroad)}</p>` : '');
+      actions.hidden = false;
+      plan.querySelectorAll('.taxi').forEach((b) => b.onclick = () => { $('[data-tn]').textContent = b.dataset.n; $('[data-ta]').textContent = b.dataset.a; $('[data-taxi]').hidden = false; });
+      if (scroll) $('#plan').scrollIntoView({ behavior: 'smooth' });
+    };
+    const pre = new URLSearchParams(location.search).get('d');
+    if (pre) { const k = pre.split(','); boxes.forEach((b) => b.checked = k.includes(b.value)); build(false); }
+    boxes.forEach((b) => b.onchange = () => build(false));
+    $('[data-go]').onclick = () => build(true);
+    $('[data-all]').onclick = () => { boxes.forEach((b) => b.checked = true); build(false); };
+    $('[data-none]').onclick = () => { boxes.forEach((b) => b.checked = false); build(false); };
+    $('[data-close]').onclick = () => $('[data-taxi]').hidden = true;
+    $('[data-taxi]').onclick = (e) => { if (e.target === e.currentTarget) e.currentTarget.hidden = true; };
+    $('[data-print]').onclick = () => print();
+    $('[data-share]').onclick = async (e) => {
+      const u = location.href; try { if (navigator.share) return await navigator.share({ title: document.title, url: u }); } catch (err) { return; }
+      await navigator.clipboard.writeText(u); e.target.textContent = T.copied;
+    };
+  })();
+</script>
+
+<style is:global>
+  .tp-hero { margin:18px 0 8px; padding:28px 26px; border-radius:22px; color:#fff;
+    background: linear-gradient(90deg, rgba(10,10,15,.9), rgba(10,10,15,.55)), url(/photos/kto-goblin-breakwater.webp) center/cover, #0a0a0f; }
+  .tp-hero .k { margin:0; font-weight:800; letter-spacing:.06em; color:#ffb3c0; font-size:.85rem; }
+  .tp-hero h1 { margin:8px 0 10px; font-size:clamp(1.8rem,5vw,2.6rem); }
+  .tp-hero p { margin:0; max-width:620px; color:#e8e8e8; }
+  .tp-tools { display:flex; gap:8px; margin:-4px 0 12px; }
+  .tp-tools button, .tp-actions button { border:1px solid var(--line); background:#fff; border-radius:999px; padding:6px 14px; font-weight:700; cursor:pointer; }
+  .tp-picks { display:grid; grid-template-columns:repeat(auto-fill,minmax(160px,1fr)); gap:12px; }
+  .tp-pick { position:relative; display:block; border-radius:14px; overflow:hidden; background:#0a0a0f; color:#fff; cursor:pointer; border:3px solid transparent; }
+  .tp-pick input { position:absolute; top:8px; left:8px; width:20px; height:20px; accent-color: var(--accent); z-index:1; }
+  .tp-pick img { width:100%; height:auto; aspect-ratio:1200/630; object-fit:cover; display:block; opacity:.75; }
+  .tp-pick span { display:block; padding:8px 10px; font-weight:800; font-size:.92rem; }
+  .tp-pick:has(input:checked) { border-color: var(--accent); } .tp-pick:has(input:checked) img { opacity:1; }
+  .tp-go { display:block; margin:16px 0 8px; padding:14px 24px; border:0; border-radius:14px; background:var(--accent); color:#fff; font-weight:800; font-size:1.05rem; cursor:pointer; }
+  .tp-summary { margin:0 0 12px; font-size:1.05rem; }
+  .tp-day { margin:14px 0; padding:16px 18px; border-radius:18px; background:#fff; border:1px solid var(--line); box-shadow: var(--shadow); }
+  .tp-day header { display:flex; align-items:center; gap:10px; }
+  .tp-day .dn { background:var(--accent); color:#fff; font-weight:800; border-radius:999px; padding:3px 12px; font-size:.85rem; }
+  .tp-day h3 { margin:0; }
+  .tp-day .how { color:var(--muted); font-size:.92rem; }
+  .tp-day .how a { font-weight:700; color:var(--accent); white-space:nowrap; }
+  .tp-day ol { padding-left:1.2em; margin:6px 0 0; }
+  .tp-day li { margin:12px 0; } .tp-day li p { margin:4px 0; font-size:.94rem; }
+  .tp-day .sh { display:flex; flex-direction:column; } .tp-day .sh small { color:var(--accent); font-weight:700; }
+  .tp-day .sb { display:flex; gap:10px; align-items:center; margin-top:6px; }
+  .tp-day .taxi { border:0; background:#ffd84d; color:#222; font-weight:800; border-radius:10px; padding:6px 12px; cursor:pointer; }
+  .tp-day .sb a { font-weight:700; font-size:.9rem; }
+  .tp-actions { display:flex; gap:8px; margin:10px 0; }
+  .tp-abroad { padding:10px 14px; border-radius:12px; background:#eef3ff; }
+  .tp-note { font-size:.85rem; }
+  .tp-taxi { position:fixed; inset:0; background:rgba(0,0,0,.75); display:flex; align-items:center; justify-content:center; z-index:100; padding:16px; }
+  .tp-taxi[hidden] { display:none; }
+  .tp-taxi > div { background:#ffd84d; color:#111; border-radius:22px; padding:26px 22px; max-width:560px; width:100%; text-align:center; }
+  .tp-taxi .tk { margin:0; font-weight:700; font-size:.9rem; }
+  .tp-taxi .tn { margin:8px 0 0; font-weight:800; font-size:1.2rem; }
+  .tp-taxi .ta { margin:10px 0; font-weight:900; font-size:clamp(1.6rem,7vw,2.4rem); line-height:1.3; word-break:keep-all; }
+  .tp-taxi .tg { margin:0 0 16px; font-weight:800; font-size:1.2rem; }
+  .tp-taxi button { border:0; background:#111; color:#fff; border-radius:999px; padding:10px 22px; font-weight:800; cursor:pointer; }
+  @media print { .tp-hero, .tp-picks, .tp-tools, .tp-go, .tp-actions, .tp-taxi, .site-header, .site-footer, .taxi { display:none !important; } .tp-day { box-shadow:none; break-inside:avoid; } }
+</style>

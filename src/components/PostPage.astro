@@ -15,6 +15,7 @@ import QuickAnswer from './QuickAnswer.astro';
 import places from '../data/places.json';
 import AffiliateBox from './AffiliateBox.astro';
 import PostDeals from './PostDeals.astro';
+import filmData from '../data/filming.json';
 import { ui, href, AUTHOR, SITE_NAME, type Lang, locale } from '../i18n/ui';
 import { postSlug, postHasTranslation, getPosts, postLangs } from '../lib/posts';
 interface Props { lang: Lang; post: any }
@@ -22,6 +23,7 @@ const { lang, post } = Astro.props; const t = ui[lang]; const d = post.data;
 // Don't repeat the cover photo at the top when the article already shows it (with its credit) in the body.
 const showHero = d.image && !(post.body ?? '').includes(`src="${d.image}"`);
 const contentLang = post.id.split('/')[1];
+const filmKey = (filmData as any[]).find((f) => f.guide === postSlug(post.id))?.key;
 const fallback = contentLang !== lang;  // extra language without a translation yet: English text
 const NOTE: Record<string, string> = { es: 'Este artículo aún no está traducido al español. Mientras tanto, aquí lo tienes en inglés.', id: 'Artikel ini belum diterjemahkan ke Bahasa Indonesia. Sementara ini, silakan baca versi bahasa Inggris.', vi: 'Bài viết này chưa được dịch sang tiếng Việt. Trong lúc chờ, bạn có thể đọc bản tiếng Anh.' };
 const slug = postSlug(post.id);
@@ -100,6 +102,9 @@ const jsonLd = {
         <h3>{t.sources}</h3>
         <ul>{d.sources.map((s: any) => <li><a href={s.url} target="_blank" rel="noopener">{s.title}</a></li>)}</ul>
       </section>
+    )}
+    {filmKey && (
+      <a class="hubcta" href={`${href(lang, 'trip-planner/')}?d=${filmKey}`}>🗺️ <span><strong>{lang === 'ko' ? '이 드라마로 여행 일정 짜기' : 'Plan a trip around this drama'}</strong><small>{lang === 'ko' ? '다른 드라마도 추가하면 하루하루 코스와 한국어 택시 카드가 나와요' : 'Add more dramas and get a day-by-day route with taxi cards in Korean'}</small></span> →</a>
     )}
     {['dramas', 'idols', 'music'].includes(d.category) && (
       <a class="hubcta" href={href(lang, 'filming-locations/')}>🎬 <span><strong>{lang === 'ko' ? 'K-드라마 실제 촬영지 지도' : 'Visit the real K-drama filming locations'}</strong><small>{lang === 'ko' ? '도깨비, 선재 업고 튀어, 눈물의 여왕… 주소와 가는 법' : 'Goblin, Lovely Runner, Queen of Tears… addresses and how to get there'}</small></span> →</a>

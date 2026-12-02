@@ -81,6 +81,7 @@ for (const r of await getTitles(lang)) index[href(lang, `title/${r.id.split('/')
           </a>
         ))}
       </div>
+      <a class="planlink" href={href(lang, 'trip-planner/')}>🗺️ <span><strong>{en ? 'Plan your K-drama trip' : 'K-드라마 여행 플래너'}</strong><small>{en ? 'Pick your dramas → get a day-by-day route with taxi cards in Korean' : '드라마를 고르면 하루하루 코스와 한국어 택시 카드가 나와요'}</small></span> →</a>
     </section>
   )}
 
@@ -236,4 +237,7 @@ for (const r of await getTitles(lang)) index[href(lang, `title/${r.id.split('/')
   .grid.g2 { grid-template-columns: repeat(2, 1fr); }
   @media (max-width: 900px) { .pillars { grid-template-columns: repeat(2, 1fr); } .learnrow { grid-template-columns: 1fr; } }
   @media (max-width: 760px) { .me { display:none; } .btn { padding:9px 13px; font-size:.9rem; } .hero { grid-template-columns: 1fr; } .pillar { height:180px; } .grid.g2 { grid-template-columns: 1fr; } }
+  .planlink { display:flex; align-items:center; gap:12px; margin-top:12px; padding:12px 16px; border-radius:14px; background:#fff0f3; border:1px solid #ffc9d4; color:var(--text); text-decoration:none; font-size:1.3rem; }
+  .planlink span { display:flex; flex-direction:column; flex:1; } .planlink strong { font-size:1rem; } .planlink small { color:var(--muted); font-size:.85rem; }
+  .planlink:hover { border-color:var(--accent); }
 </style>

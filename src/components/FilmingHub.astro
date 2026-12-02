@@ -19,6 +19,7 @@ const lead = en ? 'Where your favourite K-dramas were really filmed, how to get 
     <p class="k"><span>K</span> {en ? 'K-DRAMA TRIPS' : 'K-드라마 여행'}</p>
     <h1>{en ? 'Visit the real K-drama locations' : '드라마 속 그곳, 진짜로 가 보기'}</h1>
     <p>{lead}</p>
+    <a class="plan-btn" href={href(lang, 'trip-planner/')}>🗺️ {en ? 'Plan my K-drama trip →' : '내 드라마 여행 일정 짜기 →'}</a>
   </section>
 
   <section class="fmap">
@@ -97,4 +98,6 @@ const lead = en ? 'Where your favourite K-dramas were really filmed, how to get 
   .credit { color: var(--muted); font-size:.8rem; margin-top:10px; }
   .tips ul { padding-left:1.1em; } .tips li { margin:6px 0; }
   @media (max-width:720px) { .fmap { grid-template-columns:1fr; } .fmap svg { max-width:360px; margin:0 auto; } }
+  .plan-btn { display:inline-block; margin-top:16px; padding:12px 20px; border-radius:14px; background:var(--accent); color:#fff; font-weight:800; text-decoration:none; }
+  .plan-btn:hover { filter:brightness(1.1); }
 </style>
