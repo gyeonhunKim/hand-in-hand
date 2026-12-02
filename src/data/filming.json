@@ -518,5 +518,64 @@
   "also_en": "Other Swiss locations include **Grandhotel Giessbach** and **Lake Lungern**. If you live in Europe, see our [K-drama filming locations in Europe](/posts/kdrama-filming-locations-europe/).",
   "also_ko": "스위스의 다른 촬영지로 **기스바흐 그랜드호텔**과 **룽게른 호수**도 있어요. 유럽에 산다면 [유럽 속 K-드라마 촬영지](/ko/posts/kdrama-filming-locations-europe/)도 보세요.",
   "photo": "/covers/title-crash-landing-on-you.jpg"
+ },
+ {
+  "key": "squid",
+  "review": "squid-game",
+  "guide": "squid-game-filming-locations",
+  "en": "Squid Game",
+  "ko": "오징어 게임",
+  "year": 2021,
+  "hue": 340,
+  "pin": [
+   37.65,
+   127.023
+  ],
+  "region_en": "Ssangmun-dong, Seoul",
+  "region_ko": "서울 쌍문동",
+  "time_en": "2–3 hours",
+  "time_ko": "2~3시간",
+  "get_en": "Subway Line 4 to Ssangmun Station, or the Ui-Sinseol LRT for the market side. About 40 minutes from central Seoul.",
+  "get_ko": "지하철 4호선 쌍문역, 시장 쪽은 우이신설선 경전철. 서울 시내에서 약 40분.",
+  "intro_en": "The games were filmed on sets, but Gi-hun and Sang-woo’s home turf is a real place: Ssangmun-dong in northern Seoul, where director Hwang Dong-hyuk grew up. It is ordinary, working-class Seoul, which is exactly why it’s fascinating.",
+  "intro_ko": "게임 장면은 세트에서 찍었지만 기훈과 상우의 동네는 진짜예요. 황동혁 감독이 나고 자란 서울 북쪽 쌍문동이에요. 평범한 서울 서민 동네라서 오히려 더 흥미로워요.",
+  "spots": [
+   {
+    "en": "Sang-woo’s mother’s fish shop, Baegun Market",
+    "ko": "상우네 생선가게 (백운시장)",
+    "area_en": "Ssangmun-dong, Dobong-gu",
+    "area_ko": "도봉구 쌍문동",
+    "addr": "Baegun Market, Ssangmun-dong, Dobong-gu, Seoul (서울 도봉구 쌍문동 백운시장)",
+    "scene_en": "The small market stall run by Sang-woo’s mother, where Gi-hun drops by. It is a real dried-fish shop in a real neighbourhood market of about 60 shops.",
+    "scene_ko": "기훈이 들르는 상우 어머니의 생선가게. 60여 개 점포가 있는 진짜 동네 시장의 실제 건어물 가게예요.",
+    "tip_en": "This is a working market, not an attraction. Buy a snack or some dried fish, ask before taking close-up photos, and don’t block the aisle.",
+    "tip_ko": "관광지가 아니라 장사하는 시장이에요. 간식이나 건어물이라도 하나 사고, 가까이서 찍을 땐 먼저 물어보고, 통로를 막지 마세요."
+   },
+   {
+    "en": "The convenience store by Duksung Women’s University",
+    "ko": "덕성여대 기숙사 근처 편의점",
+    "area_en": "Ssangmun-dong, Dobong-gu",
+    "area_ko": "도봉구 쌍문동",
+    "addr": "CU convenience store near the Duksung Women’s University dormitory (덕성여대 기숙사 근처 CU)",
+    "scene_en": "The lonely convenience store where Gi-hun and Sang-woo sit outside with soju and talk.",
+    "scene_ko": "기훈과 상우가 편의점 앞에 앉아 소주를 마시며 이야기하는 장면.",
+    "tip_en": "Recreate it properly: buy a cup ramyeon and a drink and sit at the plastic table outside, like every Korean has done at some point.",
+    "tip_ko": "제대로 재현하려면 컵라면과 음료를 사서 밖 플라스틱 테이블에 앉으세요. 한국 사람이라면 누구나 해 본 그거요."
+   },
+   {
+    "en": "The alleys of Ssangmun-dong",
+    "ko": "쌍문동 골목",
+    "area_en": "Ssangmun-dong, Dobong-gu",
+    "area_ko": "도봉구 쌍문동",
+    "addr": "Around Ssangmun Station, Dobong-gu, Seoul (서울 도봉구 쌍문역 일대)",
+    "scene_en": "Gi-hun’s neighbourhood: steep alleys, small houses, the local church that appears in the series. It is also the neighbourhood where Reply 1988 is set.",
+    "scene_ko": "기훈의 동네. 가파른 골목, 작은 집들, 극 중에 나오는 동네 교회. 응답하라 1988의 배경 동네이기도 해요.",
+    "tip_en": "Two Korean classics share this neighbourhood: walk it with both in mind. Residents live here, so keep it quiet.",
+    "tip_ko": "한국 명작 두 편이 같은 동네를 배경으로 해요. 두 작품을 떠올리며 걸어 보세요. 주민들이 사는 곳이니 조용히."
+   }
+  ],
+  "also_en": "The game arenas were built on sets, so you can’t visit them. Squid Game-themed experiences and pop-ups appear in Seoul from time to time: check what’s on during your trip.",
+  "also_ko": "게임장은 세트라 갈 수 없어요. 서울에 오징어 게임 체험 공간이나 팝업이 가끔 열리니 여행 시기에 확인해 보세요.",
+  "photo": "/covers/title-squid-game.jpg"
  }
 ]
