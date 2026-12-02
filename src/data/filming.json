@@ -684,5 +684,75 @@
   "also_en": "The opening scenes are set in Italy. The rest of the drama is very Seoul: Sewoon Sangga is the one place every fan visits.",
   "also_ko": "첫 장면은 이탈리아가 배경이에요. 나머지는 지극히 서울이고, 팬이라면 세운상가는 꼭 가요.",
   "photo": "/covers/title-vincenzo.jpg"
+ },
+ {
+  "key": "parasite",
+  "review": "parasite",
+  "guide": "parasite-filming-locations",
+  "en": "Parasite",
+  "ko": "기생충",
+  "year": 2019,
+  "hue": 150,
+  "pin": [
+   37.556,
+   126.957
+  ],
+  "region_en": "Seoul",
+  "region_ko": "서울",
+  "time_en": "Half a day (three neighbourhoods)",
+  "time_ko": "반나절 (동네 세 곳)",
+  "get_en": "All in Seoul by subway and a short taxi: Ahyeon (Line 2), Buam-dong near Gyeongbokgung (bus from Gyeongbokgung Station), Noryangjin (Line 1/9).",
+  "get_ko": "모두 서울 시내. 아현(2호선), 경복궁 근처 부암동(경복궁역에서 버스), 노량진(1·9호선).",
+  "intro_en": "Bong Joon-ho’s Oscar winner tells its story of rich and poor with Seoul’s hills: the rich live up, the poor live down, and the stairs in between are the whole film. Seoul’s city government even promoted the locations as a tour. They are ordinary neighbourhoods, which is exactly the point.",
+  "intro_ko": "봉준호 감독의 오스카 수상작은 빈부의 이야기를 서울의 언덕으로 보여 줘요. 부자는 위에, 가난한 사람은 아래에, 그 사이의 계단이 곧 영화예요. 서울시가 촬영지를 관광 코스로 홍보하기도 했어요. 평범한 동네라는 게 바로 핵심이에요.",
+  "spots": [
+   {
+    "en": "“Woori Super”: Dwaeji Ssal Super",
+    "ko": "우리슈퍼 (돼지쌀슈퍼)",
+    "area_en": "Ahyeon-dong, Mapo-gu",
+    "area_ko": "마포구 아현동",
+    "addr": "32 Songijeong-ro, Mapo-gu, Seoul (서울 마포구 손기정로 32)",
+    "scene_en": "The small neighbourhood shop where the story begins, and where Min-hyuk brings the scholar’s stone.",
+    "scene_ko": "이야기가 시작되는 동네 가게. 민혁이 산수경석을 들고 오는 곳.",
+    "tip_en": "It is a real, working corner shop in a residential area. Buy a drink, say hello and keep your voice down. The neighbourhood is changing with redevelopment: check before you go.",
+    "tip_ko": "주택가에서 실제 영업하는 동네 가게예요. 음료라도 하나 사고, 인사하고, 조용히. 재개발로 동네가 바뀌고 있으니 가기 전에 확인하세요."
+   },
+   {
+    "en": "The Kim family’s neighbourhood stairs",
+    "ko": "기택네 동네 계단",
+    "area_en": "Ahyeon-dong, Mapo-gu",
+    "area_ko": "마포구 아현동",
+    "addr": "Songijeong-ro 6-gil, Mapo-gu, Seoul (서울 마포구 손기정로6길)",
+    "scene_en": "The steep stairs of the Kim family’s neighbourhood, a minute from the shop.",
+    "scene_ko": "슈퍼에서 1분 거리, 기택네 동네의 가파른 계단.",
+    "tip_en": "Turn right around the corner of the shop. People live on these stairs: photos only, no sitting on doorsteps.",
+    "tip_ko": "슈퍼 모퉁이를 돌아 오른쪽. 사람들이 사는 계단이니 사진만, 남의 집 문 앞에 앉지 마세요."
+   },
+   {
+    "en": "Jahamun Tunnel stairs",
+    "ko": "자하문터널 계단",
+    "area_en": "Buam-dong, Jongno-gu",
+    "area_ko": "종로구 부암동",
+    "addr": "219 Jahamun-ro, Jongno-gu, Seoul (서울 종로구 자하문로 219)",
+    "scene_en": "The family runs down these stairs in the pouring rain, from the rich hill back down to their flooded basement: the most famous shot of the film.",
+    "scene_ko": "폭우 속에서 부자 동네 언덕에서 물에 잠긴 반지하 집으로 뛰어 내려가는, 영화에서 가장 유명한 장면.",
+    "tip_en": "There is a photo zone by the tunnel entrance. Combine it with Buam-dong’s cafés and the Seoul City Wall trail, a quiet, beautiful corner of Seoul.",
+    "tip_ko": "터널 입구 옆에 포토존이 있어요. 부암동 카페와 한양도성 순성길과 묶으면 조용하고 예쁜 서울을 볼 수 있어요."
+   },
+   {
+    "en": "“Pizza Generation”: Sky Pizza",
+    "ko": "피자시대 (스카이피자)",
+    "area_en": "Noryangjin, Dongjak-gu",
+    "area_ko": "동작구 노량진",
+    "addr": "86 Noryangjin-ro 6-gil, Dongjak-gu, Seoul (서울 동작구 노량진로6길 86)",
+    "scene_en": "The pizza shop whose boxes the Kim family folds for a little money.",
+    "scene_ko": "기택 가족이 돈을 벌려고 피자 박스를 접던 피자집.",
+    "tip_en": "It is a working pizza shop: order something. Then walk to the Noryangjin Fish Market nearby for the freshest seafood in Seoul.",
+    "tip_ko": "영업 중인 피자집이니 뭐라도 주문하세요. 그다음 근처 노량진 수산시장에서 서울에서 가장 신선한 회를."
+   }
+  ],
+  "also_en": "The rich Park family’s house was a set built for the film, so you can’t visit it.",
+  "also_ko": "박 사장 집은 영화를 위해 지은 세트라 방문할 수 없어요.",
+  "photo": "/covers/title-parasite.jpg"
  }
 ]
