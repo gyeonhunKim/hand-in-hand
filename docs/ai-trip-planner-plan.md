@@ -3,7 +3,8 @@
 Order:
 1. **Seoul neighbourhood guides** (data + pages), below
 2. **AI trip planner v1**, using that neighbourhood data, below
-3. Same neighbourhood format for Busan and Jeju
+3. **Must-do experiences in Korea** hub, below
+4. Same neighbourhood format for Busan and Jeju
 
 ## 1. Seoul neighbourhood guides
 - Data file `src/data/seoul-areas.json` (EN + KO), pages `/seoul/<area>/` and `/ko/seoul/<area>/`, linked from `/seoul/`.
@@ -20,6 +21,16 @@ Order:
   - Nearby K-drama filming spots (from `filming.json`) and what to eat
   - Where to stay + Klook hotel link, travel times to the airport and to Myeongdong/Gangnam (checked)
 - KTO KOGL Type 1 photos with credits; "check before you go".
+
+## 3. Must-do experiences in Korea
+- Existing posts `korean-experiences-foreigners-love` and `korea-bucket-list` overlap: turn them into one
+  strong hub (keep both URLs; one links to the other) instead of a third similar post.
+- Each experience: what it is, a Korean's view (how Koreans actually do it), where in Seoul/Busan/Jeju,
+  price range ("check before you go"), how to book, and a Klook link when one exists.
+- Candidates: hanbok + palace (free palace entry in hanbok), jjimjilbang, noraebang, temple stay,
+  Korean cooking class, K-pop dance class, personal colour analysis, Han River picnic + delivery chicken,
+  night markets, baseball game, DMZ tour, Nami Island, ski day (link the existing guides).
+- Feed the same data to the AI planner ("add one experience per day").
 
 ## 2. AI trip planner — first version
 
