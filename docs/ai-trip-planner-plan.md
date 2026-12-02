@@ -56,3 +56,15 @@ Scope (v1):
   and the "Ad · Affiliate link" label on booking links.
 - Limits: 3 plans per IP per day, input max ~500 chars, log only counts (no personal data stored).
 - Measure for 2–3 weeks: plans per day, clicks on guide/booking links from plans. Then decide whether to grow it.
+
+
+## Extra ideas from the owner's research (2026-12-02), not yet scheduled
+- New posts: **Free things to do in Seoul** (high-search, ads + planner data); **Korean hair salons for
+  foreigners** only once a Creatrip (or similar) affiliate is approved.
+- Seasonal calendar: refresh `korea-cherry-blossom-guide` for 2027 in early Feb; write an **autumn foliage
+  guide** by Aug 2027; K-pop concerts in Korea (Seoul) next to the Europe concerts post.
+- Owner actions: apply to **Creatrip** affiliate (beauty/experiences, up to 8% or 40% of deposits) and check
+  whether **KKday** is available via Travelpayouts.
+- Later, only if the AI planner shows demand: a paid "plan checked by a Korean" option.
+- Already done / in place: keyword titles for Seoul 5 days, where to stay, KTX, eSIM, budget, mistakes,
+  7 days; festival calendar; affiliate-first model (no own booking/payment, no accounts/community yet).
