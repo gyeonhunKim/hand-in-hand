@@ -1,0 +1,160 @@
+---
+/**
+ * "Korea from Europe" travel hub: pick your country → flights from there, live time difference,
+ * currency converter (ECB rates via frankfurter.app, in the visitor's browser), plugs, entry (K-ETA).
+ * Written by a Korean living in Europe; the part of the market most Korea sites ignore.
+ */
+import Base from '../layouts/Base.astro';
+import { getPosts } from '../lib/posts';
+import { href, type Lang } from '../i18n/ui';
+interface Props { lang: Lang }
+const { lang } = Astro.props; const en = lang !== 'ko';
+const live = new Set((await getPosts(lang)).map((p: any) => p.id.split('/')[0]));
+const link = (slug: string, label: string) => live.has(slug) ? { href: href(lang, `posts/${slug}/`), label } : null;
+
+// fly: reported direct routes (2026). "check" = seasonal or not confirmed. keta: reported exemption until end of 2027.
+const C = [
+  { c: 'gb', en: 'United Kingdom', ko: '영국', cur: 'GBP', tz: 'Europe/London', plug: true, keta: true, fly: 'London Heathrow: Korean Air, Asiana, Virgin Atlantic (from 2026)' },
+  { c: 'ie', en: 'Ireland', ko: '아일랜드', cur: 'EUR', tz: 'Europe/Dublin', plug: true, keta: false, fly: '' },
+  { c: 'fr', en: 'France', ko: '프랑스', cur: 'EUR', tz: 'Europe/Paris', plug: false, keta: true, fly: 'Paris CDG: Air France, Korean Air' },
+  { c: 'de', en: 'Germany', ko: '독일', cur: 'EUR', tz: 'Europe/Berlin', plug: false, keta: true, fly: 'Frankfurt: Lufthansa, Korean Air · Munich: Lufthansa' },
+  { c: 'nl', en: 'Netherlands', ko: '네덜란드', cur: 'EUR', tz: 'Europe/Amsterdam', plug: false, keta: true, fly: 'Amsterdam: KLM' },
+  { c: 'be', en: 'Belgium', ko: '벨기에', cur: 'EUR', tz: 'Europe/Brussels', plug: false, keta: true, fly: '' },
+  { c: 'ch', en: 'Switzerland', ko: '스위스', cur: 'CHF', tz: 'Europe/Zurich', plug: false, keta: false, fly: 'Zurich: SWISS' },
+  { c: 'at', en: 'Austria', ko: '오스트리아', cur: 'EUR', tz: 'Europe/Vienna', plug: false, keta: true, fly: 'check' },
+  { c: 'it', en: 'Italy', ko: '이탈리아', cur: 'EUR', tz: 'Europe/Rome', plug: false, keta: true, fly: 'Milan Malpensa: Asiana (from 2026) · Rome: check' },
+  { c: 'es', en: 'Spain', ko: '스페인', cur: 'EUR', tz: 'Europe/Madrid', plug: false, keta: true, fly: 'check' },
+  { c: 'pt', en: 'Portugal', ko: '포르투갈', cur: 'EUR', tz: 'Europe/Lisbon', plug: false, keta: false, fly: '' },
+  { c: 'dk', en: 'Denmark', ko: '덴마크', cur: 'DKK', tz: 'Europe/Copenhagen', plug: false, keta: true, fly: 'Copenhagen: SAS (announced for 2026)' },
+  { c: 'se', en: 'Sweden', ko: '스웨덴', cur: 'SEK', tz: 'Europe/Stockholm', plug: false, keta: true, fly: '' },
+  { c: 'no', en: 'Norway', ko: '노르웨이', cur: 'NOK', tz: 'Europe/Oslo', plug: false, keta: true, fly: '' },
+  { c: 'fi', en: 'Finland', ko: '핀란드', cur: 'EUR', tz: 'Europe/Helsinki', plug: false, keta: true, fly: 'Helsinki: Finnair' },
+  { c: 'pl', en: 'Poland', ko: '폴란드', cur: 'PLN', tz: 'Europe/Warsaw', plug: false, keta: true, fly: 'Warsaw: LOT' },
+  { c: 'hu', en: 'Hungary', ko: '헝가리', cur: 'HUF', tz: 'Europe/Budapest', plug: false, keta: false, fly: 'Budapest: LOT, Asiana (from 2026)' },
+  { c: 'cz', en: 'Czechia', ko: '체코', cur: 'CZK', tz: 'Europe/Prague', plug: false, keta: false, fly: 'check' },
+  { c: 'tr', en: 'Türkiye', ko: '튀르키예', cur: 'TRY', tz: 'Europe/Istanbul', plug: false, keta: false, fly: 'Istanbul: Turkish Airlines' },
+  { c: 'eu', en: 'Other EU country', ko: '그 밖의 EU 국가', cur: 'EUR', tz: 'Europe/Brussels', plug: false, keta: false, fly: '' },
+];
+const L = en ? {
+  title: 'Korea from Europe: Flights, Time Difference, Money, Plugs & K-ETA by Country', desc: 'Travelling to Korea from Europe? Pick your country: direct flights to Seoul, the live time difference, a euro/forint/zloty to won converter, plugs and whether you need a K-ETA. By a Korean living in Europe.',
+  kicker: 'KOREA FROM EUROPE', h1: 'Going to Korea from Europe?', lead: 'Most Korea travel sites are written for Americans. This one is for you: pick your country and get what changes for a European, from a Korean who lives here.',
+  pick: 'I’m travelling from', fly: '✈️ Flights to Seoul', direct: 'Direct flights (reported for 2026)', check: 'Seasonal or limited routes have run: check with the airlines.', none: 'No direct flight: connect via Helsinki, Istanbul, Frankfurt, Paris, Amsterdam, London or the Gulf.', flynote: 'A direct flight takes roughly 11–14 hours (flights avoid Russian airspace); with one stop, plan 15–20 hours. Routes change: always check the airline.',
+  time: '🕐 Time difference', now: 'Now in Seoul', yours: 'at home', ahead: (h: number) => `Seoul is ${h} hours ahead.`, jet: 'Flying east is the hard direction. Sleep on the plane, go out in daylight on day 1, and don’t nap after 3 p.m.',
+  money: '💶 Money', conv: 'Converter', rate: 'ECB reference rate', fail: 'Rate unavailable right now: check your bank app.', moneytip: 'Cards work almost everywhere. Use a card without foreign fees, or a prepaid travel card. Keep some cash for markets and street food.',
+  plug: '🔌 Plugs', plugno: 'Good news: Korea uses the same plugs as you (type C/F, 220 V). No adapter needed.', plugyes: 'You need an adapter: Korea uses type C/F plugs (220 V), like continental Europe.',
+  entry: '🛂 Entry', exempt: 'Reported exempt from the K-ETA until 31 December 2027. Visa-free, but check before booking.', need: 'You most likely need a K-ETA (online, a few days before flying). Apply only on the official site, k-eta.go.kr.', ketalink: 'Full K-ETA explanation',
+  more: 'Made for Europeans', tips: 'A Korean in Europe’s tips',
+  t1: '**Best time to fly from Europe:** April–May and September–October. Avoid Korean holidays (Seollal, Chuseok) and late July–August, when European school holidays push prices up.',
+  t2: '**Your phone works:** EU roaming doesn’t cover Korea. Get an eSIM before you fly.',
+  t3: '**What surprises Europeans:** no tipping, no bins in the street, everything open late, and delivery for everything.',
+  t4: '**Bring back:** K-beauty is much cheaper in Korea, but check your country’s customs allowance on the way home.',
+} : {
+  title: '유럽에서 한국 가기: 나라별 항공편, 시차, 환율, 플러그, K-ETA', desc: '유럽에서 한국에 오는 외국인 친구에게. 나라를 고르면 서울 직항, 실시간 시차, 유로·포린트·즐로티 → 원 환율 계산기, 플러그, K-ETA 필요 여부가 나와요. 유럽 사는 한국인이 만들었어요.',
+  kicker: '유럽에서 한국 가기', h1: '유럽에서 한국 가는 친구에게', lead: '한국 여행 사이트 대부분은 미국 사람 기준이에요. 이건 유럽 사람을 위한 페이지예요. 나라를 고르면 유럽 사람에게 달라지는 것만 보여 줘요. 유럽 사는 한국인이 만들었어요.',
+  pick: '출발 나라', fly: '✈️ 서울행 항공편', direct: '직항 (2026년 보도 기준)', check: '시즌·제한 노선이 운항된 적 있어요. 항공사에서 확인하세요.', none: '직항 없음: 헬싱키, 이스탄불, 프랑크푸르트, 파리, 암스테르담, 런던이나 중동 경유.', flynote: '직항은 대략 11~14시간(러시아 영공 우회), 1회 경유는 15~20시간. 노선은 바뀌니 항공사에서 꼭 확인하세요.',
+  time: '🕐 시차', now: '지금 서울', yours: '현지', ahead: (h: number) => `서울이 ${h}시간 빨라요.`, jet: '동쪽으로 가는 비행이 시차 적응이 더 힘들어요. 기내에서 자고, 첫날 햇빛을 보고, 오후 3시 이후엔 낮잠 금지.',
+  money: '💶 환율', conv: '계산기', rate: 'ECB 기준 환율', fail: '지금은 환율을 불러올 수 없어요. 은행 앱을 확인하세요.', moneytip: '카드는 거의 어디서나 돼요. 해외 수수료 없는 카드나 선불 여행 카드를 쓰고, 시장과 길거리 음식용 현금은 조금 챙기세요.',
+  plug: '🔌 플러그', plugno: '좋은 소식: 한국은 같은 플러그예요(C/F 타입, 220V). 어댑터 필요 없어요.', plugyes: '어댑터가 필요해요. 한국은 유럽 대륙과 같은 C/F 타입(220V)이에요.',
+  entry: '🛂 입국', exempt: '2027년 12월 31일까지 K-ETA 면제로 보도됐어요. 무비자지만 예약 전 확인하세요.', need: 'K-ETA가 필요할 가능성이 높아요(출발 며칠 전 온라인 신청). 공식 사이트 k-eta.go.kr에서만 신청하세요.', ketalink: 'K-ETA 자세히',
+  more: '유럽 사람을 위한 글', tips: '유럽 사는 한국인의 팁',
+  t1: '**유럽에서 출발하기 좋은 때:** 4~5월, 9~10월. 설날·추석, 유럽 여름방학인 7월 말~8월은 비싸요.',
+  t2: '**휴대폰:** EU 로밍은 한국에서 안 돼요. 출발 전에 eSIM을 준비하세요.',
+  t3: '**유럽 사람들이 놀라는 것:** 팁 없음, 길에 쓰레기통 없음, 늦게까지 여는 가게, 모든 게 배달.',
+  t4: '**사 갈 것:** K-뷰티는 한국이 훨씬 싸지만, 돌아갈 때 나라별 면세 한도를 확인하세요.',
+};
+const md = (s: string) => s.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+const more = [
+  link('kdrama-filming-locations-europe', en ? 'K-drama filming locations in Europe' : '유럽 속 K-드라마 촬영지'),
+  link('korea-travel-k-eta-2027', en ? 'K-ETA for Europeans in 2027' : '2027 유럽인 K-ETA'),
+  link('things-europeans-find-strange-in-korea', en ? 'Things Europeans find strange in Korea' : '유럽 사람들이 한국에서 신기해하는 것'),
+  link('kpop-concerts-europe-2027', en ? 'K-pop concerts in Europe 2027' : '2027 유럽 K-pop 콘서트'),
+  link('money-in-korea-cards-cash', en ? 'Money in Korea: cards and cash' : '한국에서 돈 쓰기'),
+  link('incheon-airport-to-seoul', en ? 'Incheon Airport to Seoul' : '인천공항에서 서울 가기'),
+].filter(Boolean) as { href: string; label: string }[];
+const ketaHref = live.has('korea-travel-k-eta-2027') ? href(lang, 'posts/korea-travel-k-eta-2027/') : 'https://www.k-eta.go.kr';
+---
+<Base lang={lang} title={L.title} description={L.desc} altPath="from-europe/" image="/photos/kto-gyeongbokgung.webp">
+  <section class="fe-hero">
+    <p class="k">🇪🇺 → 🇰🇷 {L.kicker}</p>
+    <h1>{L.h1}</h1>
+    <p>{L.lead}</p>
+    <label class="fe-pick">{L.pick}
+      <select data-country>{C.map((c) => <option value={c.c}>{en ? c.en : c.ko}</option>)}</select>
+    </label>
+  </section>
+
+  <div class="fe-grid">
+    <section class="fe-card"><h2>{L.fly}</h2><p data-fly></p><p class="muted small">{L.flynote}</p></section>
+    <section class="fe-card"><h2>{L.time}</h2><p class="fe-big"><span>🇰🇷 <b data-fe-seoul></b></span><span data-home></span></p><p data-ahead></p><p class="muted small">{L.jet}</p></section>
+    <section class="fe-card"><h2>{L.money}</h2>
+      <div class="fe-conv"><input type="number" min="0" value="100" data-amt aria-label={L.conv} /><b data-cur>EUR</b> = <b data-krw>…</b> <span>KRW</span></div>
+      <p class="muted small" data-rate></p><p class="small">{L.moneytip}</p></section>
+    <section class="fe-card"><h2>{L.plug}</h2><p data-plug></p></section>
+    <section class="fe-card"><h2>{L.entry}</h2><p data-entry></p><a href={ketaHref}>{L.ketalink} →</a></section>
+  </div>
+
+  <section class="fe-tips"><h2>{L.tips}</h2><ul>{[L.t1, L.t2, L.t3, L.t4].map((x) => <li set:html={md(x)} />)}</ul></section>
+
+  {more.length > 0 && <section><h2>{L.more}</h2><ul class="fe-more">{more.map((m) => <li><a href={m.href}>{m.label} →</a></li>)}</ul></section>}
+  <p class="muted small">{en ? 'Flight and entry information comes from news reports and changes often. Always check the airline and k-eta.go.kr before booking.' : '항공편과 입국 정보는 보도를 바탕으로 했고 자주 바뀌어요. 예약 전에 항공사와 k-eta.go.kr을 꼭 확인하세요.'}</p>
+</Base>
+
+<script is:inline define:vars={{ C, en, S: { direct: L.direct, check: L.check, none: L.none, yours: L.yours, rate: L.rate, fail: L.fail, plugno: L.plugno, plugyes: L.plugyes, exempt: L.exempt, need: L.need } }}>
+  (() => {
+    const $ = (s) => document.querySelector(s);
+    const sel = $('[data-country]'); const rates = {};
+    // Guess the visitor's country from their time zone; remember their choice.
+    const tz = Intl.DateTimeFormat().resolvedOptions().timeZone;
+    const saved = localStorage.getItem('kchingu-from'); const guess = C.find((c) => c.tz === tz);
+    sel.value = saved || (guess ? guess.c : 'de');
+    const fmt = (z) => new Intl.DateTimeFormat(en ? 'en-GB' : 'ko-KR', { hour: '2-digit', minute: '2-digit', hour12: false, timeZone: z }).format(new Date());
+    const offset = (z) => { const d = new Date(); return (new Date(d.toLocaleString('en-US', { timeZone: z })) - new Date(d.toLocaleString('en-US', { timeZone: 'UTC' }))) / 36e5; };
+    const conv = () => {
+      const c = C.find((x) => x.c === sel.value); const r = rates[c.cur]; const a = +$('[data-amt]').value || 0;
+      $('[data-cur]').textContent = c.cur;
+      $('[data-krw]').textContent = r ? Math.round(a * r).toLocaleString(en ? 'en-GB' : 'ko-KR') : '…';
+    };
+    const loadRate = async (cur) => {
+      if (rates[cur]) return conv();
+      try {
+        const j = await (await fetch(`https://api.frankfurter.app/latest?from=${cur}&to=KRW`)).json();
+        rates[cur] = j.rates.KRW; $('[data-rate]').textContent = `${S.rate} (${j.date}): 1 ${cur} = ${j.rates.KRW.toLocaleString()} KRW`;
+      } catch (e) { $('[data-rate]').textContent = S.fail; }
+      conv();
+    };
+    const render = () => {
+      const c = C.find((x) => x.c === sel.value); localStorage.setItem('kchingu-from', c.c);
+      $('[data-fly]').innerHTML = c.fly === 'check' ? S.check : c.fly ? `<b>${S.direct}:</b> ${c.fly.replace(' · Rome: check', '')}` + (c.fly.includes('check') ? `<br>${S.check}` : '') : S.none;
+      const h = Math.round(9 - offset(c.tz));
+      $("[data-fe-seoul]").textContent = fmt('Asia/Seoul'); $('[data-home]').textContent = `· ${S.yours} ${fmt(c.tz)}`;
+      $('[data-ahead]').textContent = en ? `Seoul is ${h} hours ahead.` : `서울이 ${h}시간 빨라요.`;
+      $('[data-plug]').textContent = c.plug ? S.plugyes : S.plugno;
+      $('[data-entry]').textContent = c.keta ? S.exempt : S.need;
+      $('[data-rate]').textContent = ''; loadRate(c.cur);
+    };
+    sel.onchange = render; $('[data-amt]').oninput = conv; render(); setInterval(render, 60000);
+  })();
+</script>
+
+<style>
+  .fe-hero { margin:18px 0; padding:28px 26px; border-radius:22px; color:#fff;
+    background: linear-gradient(90deg, rgba(14,26,64,.92), rgba(14,26,64,.6)), url(/photos/kto-gyeongbokgung.webp) center/cover, #0e1a40; }
+  .fe-hero .k { margin:0; font-weight:800; letter-spacing:.06em; color:#ffd84d; font-size:.85rem; }
+  .fe-hero h1 { margin:8px 0 10px; font-size:clamp(1.8rem,5vw,2.6rem); }
+  .fe-hero > p { margin:0; max-width:640px; color:#e8e8f0; }
+  .fe-pick { display:flex; flex-wrap:wrap; align-items:center; gap:10px; margin-top:18px; font-weight:800; }
+  .fe-pick select { font-size:1.05rem; padding:10px 14px; border-radius:12px; border:0; font-weight:700; }
+  .fe-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:14px; }
+  .fe-card { padding:16px 18px; border-radius:18px; background:#fff; border:1px solid var(--line); box-shadow: var(--shadow); }
+  .fe-card.wide { grid-column:1/-1; }
+  .fe-card h2 { margin:0 0 8px; font-size:1.1rem; }
+  .fe-big { display:flex; flex-wrap:wrap; gap:8px; align-items:baseline; font-size:1.25rem; margin:4px 0; }
+  .fe-big b { font-variant-numeric: tabular-nums; } .fe-big span:last-child { color:var(--muted); font-size:1rem; }
+  .fe-conv { display:flex; flex-wrap:wrap; align-items:center; gap:8px; font-size:1.15rem; }
+  .fe-conv input { width:120px; font-size:1.1rem; padding:6px 10px; border:1px solid var(--line); border-radius:10px; }
+  .fe-conv b:nth-of-type(2) { color:var(--accent); }
+  .small { font-size:.88rem; }
+  .fe-tips ul { padding-left:1.1em; } .fe-tips li { margin:8px 0; }
+  .fe-more { list-style:none; padding:0; display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:8px; }
+  .fe-more a { display:block; padding:10px 14px; border-radius:12px; background:#eef3ff; font-weight:700; text-decoration:none; color:#1d3fa3; }
+</style>

@@ -66,6 +66,7 @@ for (const r of await getTitles(lang)) index[href(lang, `title/${r.id.split('/')
     <div class="cta">
       <a class="btn" href={href(lang, 'filming-locations/')}>🎬 {t.topics.filming}</a>
       <a class="btn ghost" href={href(lang, 'topics/travel/')}>{t.topics.travel}</a>
+      <a class="btn ghost" href={href(lang, 'from-europe/')}>🇪🇺 {en ? 'Coming from Europe?' : '유럽에서 오는 친구'}</a>
       <a class="btn ghost" href={href(lang, 'trip-quiz/')}>{en ? 'Which Korean city are you?' : '나랑 맞는 한국 여행지'}</a>
     </div>
   </section>
