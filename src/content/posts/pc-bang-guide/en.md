@@ -4,6 +4,7 @@ description: "What is a PC bang? A Korean explains Korea's gaming cafés: how to
 category: travel
 sticker: hanguk
 pubDate: 2026-12-02T07:40:00Z
+updatedDate: 2026-12-02T08:00:00Z
 ---
 <img class="inline-sticker" src="/stickers/v2/headphones.webp" alt="" width="110" height="110" />
 
@@ -17,12 +18,18 @@ If you want to see how young Koreans really spend a Friday night, skip the bar f
 | **Where** | Everywhere, often on the 2nd floor or the basement: look for the “PC” sign |
 | **Good for** | A rainy day, a late night, or just to see a very Korean thing |
 
-## How it works
+## Do I need to book? No.
 
-1. **Get a seat card or login.** At the counter or a self-service kiosk, you buy time. Many PC bangs use membership with a Korean phone number, so as a visitor ask for a **guest card**: say **비회원이요** (*bihoewoniyo*, “non-member, please”). Some kiosks have an English mode.
-2. **Find your seat number** and log in. Games are already installed and logged in through the PC bang’s licence, so you can play many games without buying them.
-3. **Your time counts down** on the screen. Top up at the kiosk or counter when it runs out.
-4. **Order food from your PC.** There’s an ordering menu on the screen: pay, and staff bring it to your seat.
+This surprises many visitors: **PC bangs and noraebangs don’t take reservations.** You just walk in, any time of day or night. On a busy Friday night you may wait a few minutes for a seat, that’s all.
+
+## How it works, step by step
+
+1. **Walk in and pick any free seat.** Free PCs usually show a login screen. In some places the kiosk at the entrance shows a seat map.
+2. **Sign up or log in on the screen.** Regulars have a membership (often with a Korean phone number). As a visitor, use the kiosk or ask at the counter for a **guest/non-member card**: say **비회원이요** (*bihoewoniyo*). Some kiosks have English.
+3. **Top up money at the kiosk or counter** with cash or a card. Your money turns into time, and the time counts down on your screen.
+4. **Play.** Games are installed and licensed by the PC bang, so you can play many of them without buying them. Your own Steam or Battle.net account works too.
+5. **Order food from the screen.** Pay in the menu, and staff bring it to your seat.
+6. **Log out when you leave.** Unused time stays on your card or account for next time.
 
 ## The food is half the reason
 
