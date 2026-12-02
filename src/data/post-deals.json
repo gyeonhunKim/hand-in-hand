@@ -862,5 +862,53 @@
    "ko": "WOWPASS 선불카드 (교통카드 겸용)",
    "link": "https://www.klook.com/en-US/activity/86208-wowpass-card-seoul/"
   }
+ ],
+ "gangneung-kdrama-day-trip": [
+  {
+   "icon": "🚄",
+   "en": "KTX & Korail tickets / KORAIL PASS",
+   "ko": "KTX·코레일 승차권 / 코레일 패스",
+   "link": "https://www.klook.com/korea-rail/"
+  },
+  {
+   "icon": "🎬",
+   "en": "Goblin filming location tours & tickets",
+   "ko": "도깨비 촬영지 투어·입장권",
+   "link": "https://www.klook.com/destination/p60019401-drama-dokkaebi-filming-location"
+  },
+  {
+   "icon": "🏔️",
+   "en": "Gangwon (Gangneung, Sokcho) tours",
+   "ko": "강원도(강릉·속초) 투어",
+   "link": "https://www.klook.com/en-US/destination/c156-gangwon-do/"
+  }
+ ],
+ "suwon-kdrama-day-trip": [
+  {
+   "icon": "💳",
+   "en": "WOWPASS: prepaid card + T-money for transport",
+   "ko": "WOWPASS 선불카드 (교통카드 겸용)",
+   "link": "https://www.klook.com/en-US/activity/86208-wowpass-card-seoul/"
+  },
+  {
+   "icon": "🚄",
+   "en": "KTX & Korail tickets / KORAIL PASS",
+   "ko": "KTX·코레일 승차권 / 코레일 패스",
+   "link": "https://www.klook.com/korea-rail/"
+  }
+ ],
+ "historical-kdrama-places-korea": [
+  {
+   "icon": "🚄",
+   "en": "KTX & Korail tickets / KORAIL PASS",
+   "ko": "KTX·코레일 승차권 / 코레일 패스",
+   "link": "https://www.klook.com/korea-rail/"
+  },
+  {
+   "icon": "💳",
+   "en": "WOWPASS: prepaid card + T-money for transport",
+   "ko": "WOWPASS 선불카드 (교통카드 겸용)",
+   "link": "https://www.klook.com/en-US/activity/86208-wowpass-card-seoul/"
+  }
  ]
 }

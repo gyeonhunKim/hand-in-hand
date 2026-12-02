@@ -2,7 +2,7 @@
 title: "What a Korean Living Abroad Brings Back from Korea: Food Edition (My Real Cart)"
 description: "My real shopping cart before flying back to Europe: cup noodles you can't get abroad, naengmyeon, tteokbokki rice cakes and sauce, instant soups, jeotgal, perilla leaves and kimchi, and what is and isn't allowed through EU customs."
 category: travel
-sticker: chicken
+sticker: skewers
 pubDate: 2026-12-01T18:50:00Z
 ---
 Every time I go back to Korea, my suitcase comes home heavy. This isn't a "tourist shopping list": it's **my real cart**, the things I can't find (or can't afford) in Europe. Episode 1: food. 🧳🍜
