@@ -1,0 +1,75 @@
+---
+/** About page (EN/KO): who makes the site and how, written to be transparent about AI, public data and photos. No owner name. */
+import Base from '../layouts/Base.astro';
+import { SITE_NAME, href, type Lang } from '../i18n/ui';
+interface Props { lang: Lang }
+const { lang } = Astro.props; const en = lang !== 'ko';
+---
+<Base lang={lang} title={en ? `About ${SITE_NAME}: who makes it and how` : `${SITE_NAME} 소개: 누가, 어떻게 만드나요`} altPath="about/">
+  {en ? (
+    <article class="about">
+      <h1>About {SITE_NAME}</h1>
+      <p class="lead">{SITE_NAME} is made by a <strong>Korean developer living in Budapest</strong>. Friends in Europe keep asking the same things: <em>where was that K-drama filmed?</em>, <em>how do I get around Korea?</em>, <em>what's on when I'm there?</em> This site is my answer, explained the way I'd explain it to a friend (친구, <em>chingu</em>).</p>
+
+      <h2>How this site is made</h2>
+      <ul>
+        <li><strong>Built with AI, run by a person.</strong> I'm a developer, and I use AI (Claude) to help write drafts, translate between Korean and English, and build features like the trip planner. I decide what goes on the site, and I fix anything readers point out.</li>
+        <li><strong>Official public data.</strong> The <a href={href(lang, 'festivals/')}>festival calendar</a> comes straight from the Korea Tourism Organization's open data (TourAPI) and updates automatically.</li>
+        <li><strong>Facts are checked against official sources.</strong> Addresses, transport and opening times are checked before publishing, and each guide lists its sources. Prices and hours change, so always check before you go.</li>
+        <li><strong>Every photo has a credit.</strong> Korea Tourism Organization photos under Korea's public licence (KOGL), free-licence photos (Pixabay, Unsplash, Pexels), or photos I took myself. No posters, no screenshots from shows.</li>
+        <li><strong>Honest about experience.</strong> When a tip comes from my own life in Korea or Europe, I say so. The rest is researched, and I won't pretend otherwise.</li>
+      </ul>
+
+      <h2>What you'll find here</h2>
+      <ul>
+        <li><a href={href(lang, 'filming-locations/')}><strong>K-drama filming locations</strong></a>: where scenes were shot and how to get there.</li>
+        <li><a href={href(lang, 'topics/travel/')}><strong>Korea travel guides</strong></a> and a <a href={href(lang, 'trip-planner/')}>trip planner</a> for Seoul, Busan, Jeju and beyond.</li>
+        <li><a href={href(lang, 'festivals/')}><strong>Festivals in Korea</strong></a>, now and coming up.</li>
+        <li><a href={href(lang, 'from-europe/')}><strong>Korea from Europe</strong></a>: flights, time difference, money and entry rules for your country.</li>
+        <li><a href={href(lang, 'dramas/')}><strong>Drama reviews by a native Korean</strong></a>, including what the subtitles miss.</li>
+      </ul>
+
+      <h2>Our rules</h2>
+      <ul>
+        <li>We never host or link to unofficial streams.</li>
+        <li>Some links are affiliate links (Klook, Airalo and others). They're always marked <em>Ad · Affiliate link</em>; booking through them costs you nothing extra and keeps the site free.</li>
+        <li>Spotted a mistake? Leave a comment under the guide and I'll fix it.</li>
+      </ul>
+    </article>
+  ) : (
+    <article class="about">
+      <h1>{SITE_NAME} 소개</h1>
+      <p class="lead">{SITE_NAME}는 <strong>부다페스트에 사는 한국인 개발자</strong>가 만들어요. 유럽 친구들이 늘 묻는 "그 드라마 어디서 찍었어?", "한국에서 어떻게 다녀?", "가는 동안 뭐 열려?"에 대한 답을, 친구에게 설명하듯 정리하고 있어요.</p>
+
+      <h2>이 사이트를 만드는 방법</h2>
+      <ul>
+        <li><strong>AI로 만들고, 사람이 운영해요.</strong> 개발자로서 AI(Claude)를 활용해 글 초안, 한국어·영어 번역, 여행 플래너 같은 기능을 만들어요. 무엇을 올릴지는 제가 정하고, 독자가 알려 준 오류는 제가 고쳐요.</li>
+        <li><strong>공공데이터를 써요.</strong> <a href={href(lang, 'festivals/')}>축제 캘린더</a>는 한국관광공사 공공데이터(TourAPI)에서 바로 가져와 자동으로 업데이트돼요.</li>
+        <li><strong>사실은 공식 자료로 확인해요.</strong> 주소, 교통, 운영 시간은 올리기 전에 확인하고, 글마다 출처를 적어요. 가격과 시간은 바뀌니 가기 전에 꼭 확인하세요.</li>
+        <li><strong>모든 사진에 출처를 적어요.</strong> 한국관광공사 공공누리 사진, 무료 라이선스 사진(Pixabay, Unsplash, Pexels), 또는 제가 직접 찍은 사진이에요. 포스터나 방송 캡처는 쓰지 않아요.</li>
+        <li><strong>경험은 정직하게.</strong> 한국이나 유럽에서 직접 겪은 팁이면 그렇다고 밝히고, 나머지는 조사한 정보라는 걸 숨기지 않아요.</li>
+      </ul>
+
+      <h2>이 사이트에서 볼 수 있는 것</h2>
+      <ul>
+        <li><a href={href(lang, 'filming-locations/')}><strong>K-드라마 촬영지</strong></a>: 어디서 찍었고 어떻게 가는지</li>
+        <li><a href={href(lang, 'topics/travel/')}><strong>한국 여행 가이드</strong></a>와 서울·부산·제주 <a href={href(lang, 'trip-planner/')}>여행 플래너</a></li>
+        <li><a href={href(lang, 'festivals/')}><strong>한국 축제 캘린더</strong></a>: 지금 열리는 축제와 곧 열릴 축제</li>
+        <li><a href={href(lang, 'from-europe/')}><strong>유럽에서 한국 가기</strong></a>: 나라별 항공편, 시차, 환율, 입국</li>
+        <li><a href={href(lang, 'dramas/')}><strong>한국인의 드라마 리뷰</strong></a>: 자막이 놓친 것까지</li>
+      </ul>
+
+      <h2>운영 원칙</h2>
+      <ul>
+        <li>불법 스트리밍은 올리거나 링크하지 않아요.</li>
+        <li>일부 링크는 제휴 링크(Klook, Airalo 등)예요. 항상 "광고 · 제휴 링크"로 표시하고, 이 링크로 예약해도 추가 비용은 없어요. 사이트를 무료로 운영하는 데 쓰여요.</li>
+        <li>틀린 내용을 발견하면 글 아래 댓글로 알려 주세요. 바로 고칠게요.</li>
+      </ul>
+    </article>
+  )}
+</Base>
+<style>
+  .about { max-width: 720px; font-size: 1.05rem; }
+  .about .lead { font-size: 1.12rem; }
+  .about li { margin-bottom: .5em; }
+</style>
