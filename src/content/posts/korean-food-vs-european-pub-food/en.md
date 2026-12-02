@@ -1,6 +1,6 @@
 ---
 title: "Korean Food vs European Pub Food: A Korean's Honest Photo Comparison"
-description: "Bossam vs Czech ribs, kimchi jjigae vs a German pork chop, jjamppong vs a burger: a Korean living in Europe compares real meals from both sides, with photos, and explains what Europeans should try first in Korea."
+description: "Bossam vs Czech ribs, kimchi jjigae vs a German pork chop, a chicken-mayo rice bowl vs a burger: a Korean living in Europe compares real meals from both sides, with photos, and explains what Europeans should try first in Korea."
 category: travel
 sticker: hanguk
 image: /photos/kc-bossam.webp
@@ -31,14 +31,14 @@ Both are pork with something sour on the side: kimchi in Korea, pickles and cabb
 
 European comfort food is often meat + potatoes. Korean comfort food is **a hot, spicy stew + rice**. Kimchi jjigae is what Koreans crave after a long trip abroad. Including me.
 
-## Noodles vs burgers
-![Jjamppong: spicy seafood noodle soup with prawns](/photos/kc-jjamppong.webp)
-*Korea: **jjamppong** (짬뽕), spicy seafood noodle soup with prawns and vegetables.*
+## Rice bowl vs burger
+![Chicken-mayo rice bowl with fried chicken, mayonnaise, seaweed, spring onion and pickled ginger](/photos/kc-chicken-mayo-don.webp)
+*Korea: a **chicken-mayo rice bowl** (치킨마요덮밥): crispy fried chicken on rice with mayonnaise, shredded seaweed, spring onion and pickled ginger.*
 
 ![A cheeseburger with fries](/photos/kc-prague-burger.webp)
 *Europe: a classic pub burger and fries.*
 
-Jjamppong is Korean-Chinese food, usually ordered with **jjajangmyeon** (black bean noodles): Koreans' eternal dilemma is "jjajang or jjamppong?". Many restaurants sell a half-half bowl (**짬짜면**) for people who can't decide.
+The burger is Europe’s quick, filling pub meal. Korea’s equivalent is the **rice bowl** (덮밥, *deopbap*). Chicken-mayo is the student and office-worker classic: you’ll find it at cheap lunchbox chains for the price of a coffee in Europe, and it disappears in five minutes.
 
 ## Sharing plates
 ![A Korean-style tuna sashimi platter with side dishes](/photos/kc-tuna-hoe.webp)
