@@ -17,6 +17,12 @@ import { getUpcomingEvents } from '../lib/events';
 interface Props { lang: Lang }
 const { lang } = Astro.props; const t = ui[lang]; const en = lang !== 'ko';
 const posts = await getPosts(lang);
+// "This week on KChingu": shows that the site moves every week (scheduled posts go live on their own).
+const NOW = process.env.SITE_NOW ? new Date(process.env.SITE_NOW) : new Date();
+const monday = new Date(Date.UTC(NOW.getUTCFullYear(), NOW.getUTCMonth(), NOW.getUTCDate() - ((NOW.getUTCDay() + 6) % 7)));
+const weekNew = posts.filter((p: any) => p.data.pubDate >= monday);
+const weekUpd = posts.filter((p: any) => p.data.pubDate < monday && p.data.updatedDate && p.data.updatedDate >= monday);
+const weekNo = Math.ceil((NOW.getUTCDate() + ((new Date(Date.UTC(NOW.getUTCFullYear(), NOW.getUTCMonth(), 1)).getUTCDay() + 6) % 7)) / 7);
 const pick = (f: (d: any) => boolean, n = 3) => posts.filter((p) => f(p.data)).slice(0, n);
 const learn = pick((d) => d.category === 'learn' && d.series !== 'top5');
 const kpop = pick((d) => ['idols', 'music'].includes(d.category));
@@ -72,6 +78,20 @@ for (const r of await getTitles(lang)) index[href(lang, `title/${r.id.split('/')
       <a class="btn ghost" href={href(lang, 'from-europe/')}>🇪🇺 {en ? 'Coming from Europe?' : '유럽에서 오는 친구'}</a>
     </div>
   </section>
+
+  {(weekNew.length + weekUpd.length) > 0 && (
+    <section class="week">
+      <div class="wk-head">
+        <span class="wk-tag">🗓️ {en ? `This week on KChingu · ${NOW.toLocaleDateString('en-GB', { month: 'long', timeZone: 'UTC' })}, week ${weekNo}` : `이번 주 KChingu · ${NOW.getUTCMonth() + 1}월 ${weekNo}주차`}</span>
+        <span class="wk-count">{(() => { const n = weekNew.length > 20 ? '20+' : String(weekNew.length); return en ? `${n} new · ${weekUpd.length} updated` : `새 글 ${n}개 · 업데이트 ${weekUpd.length}개`; })()}</span>
+      </div>
+      <ul class="wk-list">
+        {weekNew.slice(0, 4).map((p: any) => <li><b class="n">NEW</b><a href={href(lang, `posts/${p.id.split('/')[0]}/`)}>{p.data.title}</a></li>)}
+        {weekUpd.slice(0, Math.max(0, 5 - Math.min(4, weekNew.length))).map((p: any) => <li><b class="n u">{en ? 'UPDATED' : '업데이트'}</b><a href={href(lang, `posts/${p.id.split('/')[0]}/`)}>{p.data.title}</a></li>)}
+      </ul>
+      <p class="wk-foot">{en ? 'New guides go live every few days. Come back next week!' : '새 가이드가 며칠마다 올라와요. 다음 주에도 들러 주세요!'}</p>
+    </section>
+  )}
 
   {filming.length > 0 && (
     <section class="films">
@@ -265,4 +285,13 @@ for (const r of await getTitles(lang)) index[href(lang, `title/${r.id.split('/')
   .planlink:hover { border-color:var(--accent); }
   .ownerstats { position:fixed; left:14px; bottom:14px; z-index:50; padding:8px 14px; border-radius:999px; background:#111; color:#fff; font-size:.88rem; text-decoration:none; box-shadow:0 6px 18px rgba(0,0,0,.25); }
   .ownerstats b { color:#ffd84d; } .ownerstats small { color:#bbb; margin-left:6px; }
+  .week { margin:18px 0 6px; padding:16px 18px; border-radius:18px; background:#fff; border:1px solid var(--line); box-shadow: var(--shadow); }
+  .wk-head { display:flex; flex-wrap:wrap; justify-content:space-between; gap:6px 12px; align-items:center; }
+  .wk-tag { font-weight:800; } .wk-count { font-weight:700; color:var(--accent); font-size:.92rem; }
+  .wk-list { list-style:none; padding:0; margin:10px 0 4px; }
+  .wk-list li { display:flex; gap:8px; align-items:baseline; margin:6px 0; }
+  .wk-list a { font-weight:700; color:var(--text); text-decoration:none; } .wk-list a:hover { color:var(--accent); }
+  .wk-list .n { flex-shrink:0; font-size:.7rem; padding:2px 7px; border-radius:6px; background:var(--accent); color:#fff; }
+  .wk-list .n.u { background:#1d3fa3; }
+  .wk-foot { margin:6px 0 0; font-size:.85rem; color:var(--muted); }
 </style>

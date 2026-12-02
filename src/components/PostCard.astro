@@ -11,12 +11,13 @@ const gen = `covers/${slug}-${contentLang}-card.jpg`;
 const cover = localCover(d.image, lang) ?? (fs.existsSync(path.join(process.cwd(), 'public', gen)) ? `${import.meta.env.BASE_URL}${gen}` : null);
 const now = process.env.SITE_NOW ? new Date(process.env.SITE_NOW) : new Date();
 const isNew = now.getTime() - d.pubDate.getTime() < 3 * 86_400_000;
+const isUpdated = !isNew && d.updatedDate && now.getTime() - d.updatedDate.getTime() < 7 * 86_400_000;
 const fmt = (x: Date) => x.toLocaleDateString(locale(lang), { month: 'short', day: 'numeric' });
 ---
 <a class={`pcard ${d.category}`} href={href(lang, `posts/${postSlug(post.id)}/`)}>
   <div class={`art ${cover ? 'has-cover' : ''}`}>{cover ? <img class="cover" src={cover} alt="" loading="lazy" /> : <img src={`${import.meta.env.BASE_URL}stickers/${d.sticker}.webp`} alt="" loading="lazy" />}</div>
   <div class="body">
-    <span class="cat">{d.series === 'top5' ? t.topics.top5 : t.topics[d.category as 'beauty']}{isNew && <b class="new">NEW</b>}{badge && <b class="badge">{badge}</b>}</span>
+    <span class="cat">{d.series === 'top5' ? t.topics.top5 : t.topics[d.category as 'beauty']}{isNew && <b class="new">NEW</b>}{isUpdated && <b class="new upd">{lang === 'ko' ? '업데이트' : 'UPDATED'}</b>}{badge && <b class="badge">{badge}</b>}</span>
     <h3>{d.title}</h3>
     <p class="muted">{d.description}</p>
     <span class="date muted">{fmt(d.pubDate)}{d.draft && ' · draft'}</span>
@@ -36,4 +37,5 @@ const fmt = (x: Date) => x.toLocaleDateString(locale(lang), { month: 'short', da
   h3 { margin:4px 0 6px; font-size:1.05rem; line-height:1.38; font-weight:800; }
   p { margin:0 0 8px; font-size:.88rem; line-height:1.5; flex:1; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
   .date { font-size:.78rem; }
+  .upd { background:#1d3fa3 !important; }
 </style>
