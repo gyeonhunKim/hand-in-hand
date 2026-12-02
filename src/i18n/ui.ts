@@ -20,6 +20,8 @@ export const SUPPORT_URL = 'https://ko-fi.com/kchingu';
 export const PINTEREST_VERIFY = '6d814e9c9c29687a2e319c3fd31cb921';
 // Bing Webmaster Tools verification (content of the msvalidate.01 meta tag). Empty = no tag.
 export const BING_VERIFY = '';
+// Google Search Console HTML-tag verification code (the content="..." value). Public, not a secret.
+export const GOOGLE_VERIFY = '';
 export const ADSENSE_CLIENT = 'ca-pub-8008642036768846';
 
 const baseUi = {

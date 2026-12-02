@@ -1,6 +1,6 @@
 ---
 import 'pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css';
-import { SITE_NAME, ADSENSE_CLIENT, PINTEREST_VERIFY, BING_VERIFY, ui, href, LANGS, EXTRA_LANGS, existsInExtra, type Lang } from '../i18n/ui';
+import { SITE_NAME, ADSENSE_CLIENT, PINTEREST_VERIFY, BING_VERIFY, GOOGLE_VERIFY, ui, href, LANGS, EXTRA_LANGS, existsInExtra, type Lang } from '../i18n/ui';
 interface Props { lang: Lang; title?: string; description?: string; altPath?: string | null; jsonLd?: object; image?: string; noindex?: boolean; htmlLang?: string; langs?: Lang[]; canonicalPath?: string; article?: { published: Date; section?: string } }
 const { lang, title, description = ui[lang].tagline, altPath = '', jsonLd, image, noindex = false, htmlLang, langs, canonicalPath, article } = Astro.props;
 const t = ui[lang];
@@ -48,6 +48,7 @@ const nav = [
   {article?.section && <meta property="article:section" content={article.section} />}
   {PINTEREST_VERIFY && <meta name="p:domain_verify" content={PINTEREST_VERIFY} />}
   {BING_VERIFY && <meta name="msvalidate.01" content={BING_VERIFY} />}
+  {GOOGLE_VERIFY && <meta name="google-site-verification" content={GOOGLE_VERIFY} />}
   <link rel="alternate" type="text/plain" title="llms.txt" href="/llms.txt" />
   <meta property="og:url" content={canonical} />
   <meta property="og:image" content={ogImage} />
