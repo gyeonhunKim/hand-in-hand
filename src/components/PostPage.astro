@@ -30,7 +30,14 @@ const toc = headings.filter((h) => h.depth === 2);
 const place = d.category === 'travel' ? places.find((p) => p.slug === slug) : undefined;
 const words = (await getCollection('words')).filter((w) => d.words.includes(w.id));
 const translated = await postHasTranslation(slug, lang);
-const more = (await getPosts(lang, (x) => x.category === d.category)).filter((p) => postSlug(p.id) !== slug).slice(0, 3);
+// "Read next": the most related posts (same series, shared title words, same category), not just the newest ones.
+const STOP = new Set('the a an and or of in to for on with your you how what why is are from by at korea korean koreans guide best top 5 2026 2027 explained words'.split(' '));
+const toks = (x: any) => new Set(`${x.title} ${x.description ?? ''}`.toLowerCase().replace(/[^a-z0-9가-힣\s-]/g, ' ').split(/\s+/).filter((w) => w.length > 2 && !STOP.has(w)));
+const mine = toks(d);
+const more = (await getPosts(lang)).filter((p) => postSlug(p.id) !== slug)
+  .map((p) => { const o = toks(p.data); let sc = 0; for (const w of o) if (mine.has(w)) sc += 1;
+    if (p.data.category === d.category) sc += 2; if (d.series && p.data.series === d.series) sc += 3; return { p, sc }; })
+  .filter((x) => x.sc >= 2).sort((a, b) => b.sc - a.sc || +b.p.data.pubDate - +a.p.data.pubDate).slice(0, 3).map((x) => x.p);
 const fmt = (x: Date) => x.toLocaleDateString(locale(lang), { year: 'numeric', month: 'long', day: 'numeric' });
 const topicHref = d.series === 'top5' ? href(lang, 'top5/') : d.category === 'learn' ? href(lang, 'learn/') : d.category === 'dramas' ? href(lang, 'dramas/') : href(lang, `topics/${d.category}/`);
 // Card slides made by tools/make_cards.py --site (public/ig/<slug>/01.jpg …)
@@ -94,13 +101,16 @@ const jsonLd = {
         <ul>{d.sources.map((s: any) => <li><a href={s.url} target="_blank" rel="noopener">{s.title}</a></li>)}</ul>
       </section>
     )}
+    {['dramas', 'idols', 'music'].includes(d.category) && (
+      <a class="hubcta" href={href(lang, 'filming-locations/')}>🎬 <span><strong>{lang === 'ko' ? 'K-드라마 실제 촬영지 지도' : 'Visit the real K-drama filming locations'}</strong><small>{lang === 'ko' ? '도깨비, 선재 업고 튀어, 눈물의 여왕… 주소와 가는 법' : 'Goblin, Lovely Runner, Queen of Tears… addresses and how to get there'}</small></span> →</a>
+    )}
     <ShareBar lang={lang} title={d.title} image={d.image ?? `${import.meta.env.BASE_URL}covers/${slug}-${contentLang}.jpg`} />
     <Support lang={lang} />
     <Engagement lang={lang} />
   </article>
 
   {more.length > 0 && (
-    <section><h2>{t.latest}</h2><div class="grid">{more.map((p) => <PostCard lang={lang} post={p} />)}</div></section>
+    <section><h2>{lang === 'ko' ? '이어서 읽기' : 'Read next'}</h2><div class="grid">{more.map((p) => <PostCard lang={lang} post={p} />)}</div></section>
   )}
   <SpeakScript />
 </Base>
@@ -219,4 +229,7 @@ const jsonLd = {
   .words, .grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap:14px; }
   .sources { font-size:.85rem; color: var(--muted); margin-top: 28px; }
   .sources h3 { margin-bottom: 4px; }
+  .hubcta { display:flex; align-items:center; gap:12px; margin:22px 0; padding:14px 18px; border-radius:16px; background:#0a0a0f; color:#fff; text-decoration:none; font-size:1.3rem; }
+  .hubcta span { display:flex; flex-direction:column; flex:1; } .hubcta strong { font-size:1rem; } .hubcta small { color:#ccc; font-size:.85rem; }
+  .hubcta:hover { outline:2px solid var(--accent); }
 </style>
