@@ -59,7 +59,7 @@ for (const r of await getTitles(lang)) index[href(lang, `title/${r.id.split('/')
 ] }}>
   <section class="hero">
     <h1>{en ? <>Travel the Korea you saw in <span class="nw">K-dramas</span></> : <><span class="nw">K-드라마</span> 속 한국, <span class="nw">직접 가 보기</span></>}</h1>
-    <p class="lead">{en ? 'Filming locations, trip plans and local tips from a Korean in Europe.' : '촬영지 · 여행 코스 · 현지 꿀팁, 외국인 친구에게 보내는 한국 여행 가이드'}</p>
+    <p class="lead">{en ? 'Your Korean friend for the trip: filming locations, local tips and smart trip tools, built by a Korean developer in Budapest.' : '한국 가는 외국인 친구를 위한 한국인 친구. 부다페스트 사는 한국인 개발자가 촬영지, 현지 꿀팁, 여행 도구를 만들어요.'}</p>
     <p class="timeline" data-timeline></p>
     <div class="cta">
       <a class="btn" href={href(lang, 'filming-locations/')}>🎬 {t.topics.filming}</a>
