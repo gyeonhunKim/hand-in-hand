@@ -15,6 +15,7 @@ import QuickAnswer from './QuickAnswer.astro';
 import places from '../data/places.json';
 import AffiliateBox from './AffiliateBox.astro';
 import PostDeals from './PostDeals.astro';
+import LocalPicks from './LocalPicks.astro';
 import filmData from '../data/filming.json';
 import { ui, href, AUTHOR, SITE_NAME, type Lang, locale } from '../i18n/ui';
 import { postSlug, postHasTranslation, getPosts, postLangs } from '../lib/posts';
@@ -23,6 +24,18 @@ const { lang, post } = Astro.props; const t = ui[lang]; const d = post.data;
 // Don't repeat the cover photo at the top when the article already shows it (with its credit) in the body.
 const showHero = d.image && !(post.body ?? '').includes(`src="${d.image}"`);
 const contentLang = post.id.split('/')[1];
+// Which regions' food & souvenirs to show under the article.
+const REGIONS: Record<string, string[]> = {
+  'goblin-filming-locations': ['gangneung'], 'hometown-cha-cha-cha-filming-locations': ['pohang'], 'when-life-gives-you-tangerines-filming-locations': ['jeju'],
+  'extraordinary-attorney-woo-filming-locations': ['suwon', 'changwon'], 'twenty-five-twenty-one-filming-locations': ['jeonju', 'gangneung'], 'itaewon-class-filming-locations': ['itaewon'],
+  'lovely-runner-filming-locations': ['suwon'], 'queen-of-tears-filming-locations': ['mungyeong'], 'crash-landing-on-you-filming-locations': ['chungju'],
+  'the-glory-filming-locations': ['gangneung'], 'vincenzo-filming-locations': ['euljiro'], 'parasite-filming-locations': ['noryangjin'],
+  'gangneung-kdrama-day-trip': ['gangneung'], 'suwon-kdrama-day-trip': ['suwon'], 'historical-kdrama-places-korea': ['mungyeong', 'suwon'],
+  'gyeongju-travel-guide': ['gyeongju'], 'jeonju-travel-guide': ['jeonju'], 'gangneung-sokcho-travel-guide': ['gangneung', 'sokcho'],
+  'busan-travel-guide': ['busan'], 'top5-things-to-do-in-busan': ['busan'], 'jeju-travel-guide': ['jeju'], 'top5-things-to-do-in-jeju': ['jeju'],
+  'seoul-day-trips': ['suwon', 'incheon', 'jeonju', 'gangneung'], 'top5-cities-to-visit-in-korea': ['busan', 'gyeongju', 'jeonju', 'gangneung', 'jeju'],
+};
+const localRegions = REGIONS[postSlug(post.id)] ?? [];
 const filmKey = (filmData as any[]).find((f) => f.guide === postSlug(post.id))?.key;
 const fallback = contentLang !== lang;  // extra language without a translation yet: English text
 const NOTE: Record<string, string> = { es: 'Este artículo aún no está traducido al español. Mientras tanto, aquí lo tienes en inglés.', id: 'Artikel ini belum diterjemahkan ke Bahasa Indonesia. Sementara ini, silakan baca versi bahasa Inggris.', vi: 'Bài viết này chưa được dịch sang tiếng Việt. Trong lúc chờ, bạn có thể đọc bản tiếng Anh.' };
@@ -84,6 +97,7 @@ const jsonLd = {
     )}
     {fallback && <p class="fallback">🌐 {NOTE[lang]}</p>}
     <div class="content" lang={contentLang}><Content /></div>
+    <LocalPicks lang={lang} regions={localRegions} />
     <PostDeals lang={lang} slug={slug} />
     {lang === 'en' && <QuickAnswer slug={slug} part="faq" />}
     {d.category === 'travel' && <PlanTrip lang={lang} />}

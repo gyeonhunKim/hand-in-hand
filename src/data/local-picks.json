@@ -1,0 +1,91 @@
+{
+ "gangneung": { "en": "Gangneung", "ko": "강릉",
+  "eat": [
+   { "en": "**Chodang soft tofu** (초당순두부): tofu made with seawater in Chodang village. Try it with spicy jjamppong broth (짬뽕순두부).", "ko": "**초당순두부**: 바닷물로 만든 초당마을 두부. 매콤한 짬뽕순두부도 강릉 명물이에요." },
+   { "en": "**Jumunjin fish market**: grilled fish set meals, squid and, in winter, 곰치국 (soft-fish soup).", "ko": "**주문진 수산시장**: 생선구이 정식, 오징어, 겨울엔 곰치국." },
+   { "en": "**Anmok coffee street**: a window seat facing the sea. Gangneung is Korea’s coffee city.", "ko": "**안목 커피거리**: 바다 보이는 창가 자리. 강릉은 한국의 커피 도시예요." }
+  ],
+  "buy": [
+   { "en": "**Coffee beans** from a local Gangneung roaster.", "ko": "강릉 로스터리의 **원두**." },
+   { "en": "**커피콩빵** (coffee-bean bread): little coffee-bean-shaped cakes, a Gangneung snack.", "ko": "**커피콩빵**: 커피콩 모양 빵, 강릉 간식." }
+  ] },
+ "sokcho": { "en": "Sokcho", "ko": "속초",
+  "eat": [
+   { "en": "**Dakgangjeong** (sweet-spicy fried chicken) from Sokcho Jungang Market: Koreans queue for it.", "ko": "**속초중앙시장 닭강정**: 한국 사람들도 줄 서는 메뉴." },
+   { "en": "**Ojingeo sundae** (stuffed squid) in Abai Village, reached by a tiny hand-pulled ferry.", "ko": "**아바이마을 오징어순대**, 갯배 타고 가요." }
+  ],
+  "buy": [ { "en": "A **box of dakgangjeong**: it travels well (eat it on the bus back).", "ko": "**닭강정 한 박스**: 들고 가기 좋아요 (보통 버스에서 다 먹지만요)." } ] },
+ "suwon": { "en": "Suwon", "ko": "수원",
+  "eat": [
+   { "en": "**Suwon galbi** (수원 왕갈비): famous marinated beef short ribs, Suwon’s signature dish.", "ko": "**수원 왕갈비**: 수원을 대표하는 양념 소갈비." },
+   { "en": "**Fried chicken street** (통닭거리) by Paldalmun gate: whole chickens fried in big pots.", "ko": "팔달문 **통닭거리**: 큰 솥에 튀기는 통닭." }
+  ],
+  "buy": [ { "en": "Small **crafts and stationery** from the shops of Haenggung-dong.", "ko": "행궁동 공방과 소품숍의 **수공예 소품, 문구**." } ] },
+ "jeonju": { "en": "Jeonju", "ko": "전주",
+  "eat": [
+   { "en": "**Jeonju bibimbap**, the original, with a full spread of side dishes.", "ko": "**전주비빔밥**: 반찬 한 상과 함께 먹는 원조." },
+   { "en": "**Kongnamul gukbap** (bean sprout soup with rice): the Jeonju breakfast and hangover cure.", "ko": "**콩나물국밥**: 전주식 아침이자 해장." },
+   { "en": "**Nambu Market night market** (weekends): street food and small bars.", "ko": "**남부시장 야시장** (주말): 길거리 음식과 작은 술집." }
+  ],
+  "buy": [
+   { "en": "**Handmade choco pies** from the famous Jeonju bakeries (PNB Pungnyeon Bakery is the classic). Every Korean brings a box home.", "ko": "**수제 초코파이** (풍년제과가 원조). 한국 사람들도 한 박스씩 사 가요." },
+   { "en": "**Hanji** (Korean paper) crafts from the Hanok Village.", "ko": "한옥마을의 **한지** 공예품." }
+  ] },
+ "pohang": { "en": "Pohang", "ko": "포항",
+  "eat": [
+   { "en": "**Mulhoe** (물회): cold, spicy raw-fish soup, Pohang’s summer dish.", "ko": "**물회**: 포항의 여름 별미." },
+   { "en": "**Gwamegi** (과메기): half-dried herring or saury, a Guryongpo winter speciality (Nov–Feb).", "ko": "**과메기**: 구룡포 겨울 별미 (11~2월)." },
+   { "en": "**Jukdo Market**: one of the biggest fish markets on the east coast.", "ko": "**죽도시장**: 동해안 최대 규모 수산시장 중 하나." }
+  ],
+  "buy": [ { "en": "Vacuum-packed **gwamegi** in winter (check your country’s food rules first).", "ko": "겨울엔 진공 포장 **과메기** (외국인 친구라면 자기 나라 반입 규정 먼저 확인)." } ] },
+ "changwon": { "en": "Changwon", "ko": "창원",
+  "eat": [ { "en": "**Masan agujjim** (마산 아귀찜): spicy braised monkfish with bean sprouts, born in Masan, now part of Changwon.", "ko": "**마산 아귀찜**: 지금은 창원이 된 마산이 원조." } ],
+  "buy": [] },
+ "jeju": { "en": "Jeju", "ko": "제주",
+  "eat": [
+   { "en": "**Black pork** (흑돼지) BBQ: the Jeju dinner.", "ko": "**흑돼지** 구이: 제주 저녁의 정석." },
+   { "en": "**Gogi guksu** (고기국수): noodles in rich pork broth.", "ko": "**고기국수**: 진한 돼지 육수 국수." },
+   { "en": "**Abalone porridge** (전복죽) on the east coast, near the haenyeo villages.", "ko": "해녀 마을 근처 동쪽 해안의 **전복죽**." }
+  ],
+  "buy": [
+   { "en": "**Hallabong** (Jeju’s big, sweet citrus) and hallabong chocolate.", "ko": "**한라봉**과 한라봉 초콜릿." },
+   { "en": "**Omegi tteok** (오메기떡): Jeju millet rice cakes.", "ko": "**오메기떡**: 제주 차조 떡." }
+  ] },
+ "mungyeong": { "en": "Mungyeong", "ko": "문경",
+  "eat": [
+   { "en": "**Omija** (five-flavour berry) drinks: Mungyeong is Korea’s omija capital.", "ko": "**오미자** 음료: 문경은 오미자의 고장." },
+   { "en": "**Yakdol pork** (약돌돼지): Mungyeong’s local pork, grilled.", "ko": "문경 **약돌돼지** 구이." }
+  ],
+  "buy": [ { "en": "A bottle of **omija syrup** (오미자청): mix with sparkling water at home.", "ko": "**오미자청**: 탄산수에 타 마시면 끝." } ] },
+ "chungju": { "en": "Chungju", "ko": "충주",
+  "eat": [],
+  "buy": [ { "en": "**Chungju apples** (충주 사과), famous across Korea, in autumn.", "ko": "가을엔 전국에서 유명한 **충주 사과**." } ] },
+ "gyeongju": { "en": "Gyeongju", "ko": "경주",
+  "eat": [
+   { "en": "**Ssambap** (쌈밥): rice with a basket of leaves to wrap, near Daereungwon.", "ko": "대릉원 근처 **쌈밥**." },
+   { "en": "**Hwangnidan-gil** cafés and bakeries in hanok buildings.", "ko": "한옥 건물의 **황리단길** 카페와 빵집." }
+  ],
+  "buy": [ { "en": "**Hwangnam bread** (황남빵) or Gyeongju bread: red-bean pastries, the classic Gyeongju gift.", "ko": "**황남빵**이나 경주빵: 경주 선물의 정석." } ] },
+ "busan": { "en": "Busan", "ko": "부산",
+  "eat": [
+   { "en": "**Dwaeji gukbap** (돼지국밥): pork and rice soup, the soul food of Busan.", "ko": "**돼지국밥**: 부산의 소울푸드." },
+   { "en": "**Milmyeon** (밀면): Busan’s cold wheat noodles.", "ko": "**밀면**: 부산식 냉면." },
+   { "en": "**Ssiat hotteok** (seed-filled pancake) near BIFF Square.", "ko": "BIFF 광장 **씨앗호떡**." }
+  ],
+  "buy": [ { "en": "**Busan eomuk** (fish cake) gift boxes from the famous fish-cake shops.", "ko": "유명 어묵집의 **부산 어묵** 선물 세트." } ] },
+ "incheon": { "en": "Incheon", "ko": "인천",
+  "eat": [ { "en": "**Jjajangmyeon** in Incheon Chinatown, where the dish was born in Korea.", "ko": "한국 짜장면이 태어난 **인천 차이나타운**의 짜장면." } ],
+  "buy": [] },
+ "euljiro": { "en": "Euljiro", "ko": "을지로",
+  "eat": [
+   { "en": "**Nogari Alley**: dried pollack and cheap draft beer at plastic tables, after work.", "ko": "**노가리 골목**: 플라스틱 테이블에 노가리와 생맥주." },
+   { "en": "**Gwangjang Market**, 10 minutes away: bindaetteok and mayak gimbap.", "ko": "10분 거리 **광장시장**: 빈대떡과 마약김밥." }
+  ],
+  "buy": [] },
+ "noryangjin": { "en": "Noryangjin", "ko": "노량진",
+  "eat": [ { "en": "**Noryangjin Fish Market**: pick your fish downstairs, eat it as sashimi upstairs.", "ko": "**노량진 수산시장**: 아래층에서 고르고 위층에서 회로." } ],
+  "buy": [] },
+ "itaewon": { "en": "Itaewon", "ko": "이태원",
+  "eat": [ { "en": "Seoul’s most international food street, plus rooftop bars in **Haebangchon** next door.", "ko": "서울에서 가장 국제적인 음식 거리, 바로 옆 **해방촌** 루프탑 바." } ],
+  "buy": [] }
+}

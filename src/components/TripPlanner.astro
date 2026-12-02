@@ -6,6 +6,7 @@
  */
 import Base from '../layouts/Base.astro';
 import films from '../data/filming.json';
+import picks from '../data/local-picks.json';
 import { getPosts } from '../lib/posts';
 import { href, type Lang } from '../i18n/ui';
 interface Props { lang: Lang }
@@ -43,12 +44,16 @@ const data = list.map((f) => ({
   key: f.key, name: en ? f.en : f.ko, cover: `/covers/title-${f.review}.jpg`, photo: f.photo, guide: href(lang, `posts/${f.guide}/`),
   spots: f.spots.map((s: any) => { const z = zoneOf(s); return { name: en ? `${s.en}` : s.ko, ko: s.ko, area: en ? s.area_en : s.area_ko, zone: z, addr: koAddr(s, z), scene: en ? s.scene_en : s.scene_ko, tip: en ? s.tip_en : s.tip_ko }; }),
 }));
-const zones = Object.fromEntries(ORDER.map((k) => [k, { name: en ? ZONES[k].en : ZONES[k].ko, how: en ? ZONES[k].how_en : ZONES[k].how_ko, deal: ZONES[k].deal ?? '' }]));
+const bold = (x: any) => (/\*\*(.+?)\*\*/.exec(en ? x.en : x.ko)?.[1] ?? '').replace(/\s*\(.*?\)\s*/g, ' ').trim();
+const PK = picks as Record<string, any>;
+const zones = Object.fromEntries(ORDER.map((k) => [k, { name: en ? ZONES[k].en : ZONES[k].ko, how: en ? ZONES[k].how_en : ZONES[k].how_ko, deal: ZONES[k].deal ?? '',
+  eat: (PK[k]?.eat ?? []).map(bold).filter(Boolean), buy: (PK[k]?.buy ?? []).map(bold).filter(Boolean) }]));
 const DEALS = {
   rail: { label: en ? '🚄 KTX & KORAIL PASS tickets' : '🚄 KTX·코레일 패스 예매', url: 'https://www.klook.com/korea-rail/' },
   wow: { label: en ? '💳 WOWPASS transport + payment card' : '💳 WOWPASS 교통·결제 카드', url: 'https://www.klook.com/en-US/activity/86208-wowpass-card-seoul/' },
 };
 const T = en ? {
+  eat: '🍜 Eat', buy: '🎁 Bring home',
   title: 'K-Drama Trip Planner: Build Your Filming-Location Itinerary', desc: 'Pick the K-dramas you love and get a day-by-day route to their real filming locations in Korea, with how to get there, tips from a Korean and taxi cards with the Korean address.',
   kicker: 'K-DRAMA TRIP PLANNER', h1: 'Plan your K-drama trip', lead: 'Pick the dramas you love. You get a day-by-day route to their real filming locations, grouped by region, with taxi cards in Korean.',
   pick: '1. Pick your dramas', all: 'Select all', none: 'Clear', go: 'Make my plan →', plan: '2. Your plan', empty: 'Pick at least one drama above.',
@@ -56,6 +61,7 @@ const T = en ? {
   abroad: 'Also filmed in Switzerland: see the guide for the European spots.', show: 'Show this to the driver', go2: '이 주소로 가 주세요 (Please take me to this address)', close: 'Close',
   note: 'Addresses and opening hours can change. Check Naver Map or KakaoMap before you go; some spots are homes or working places.', days: (n: number) => `${n} day${n > 1 ? 's' : ''}`, spots: 'spots',
 } : {
+  eat: '🍜 먹을 것', buy: '🎁 사 갈 것',
   title: 'K-드라마 여행 플래너: 촬영지 일정 짜기', desc: '좋아하는 K-드라마를 고르면 실제 촬영지 하루하루 코스가 나와요. 가는 법, 한국인 팁, 한국어 주소 택시 카드까지.',
   kicker: 'K-드라마 여행 플래너', h1: 'K-드라마 여행 일정 짜기', lead: '좋아하는 드라마를 고르세요. 지역별로 묶은 하루하루 촬영지 코스와 한국어 택시 카드가 나와요. 외국인 친구에게 링크로 보내 주세요.',
   pick: '1. 드라마 고르기', all: '전체 선택', none: '지우기', go: '일정 만들기 →', plan: '2. 내 일정', empty: '위에서 드라마를 하나 이상 골라 주세요.',
@@ -120,6 +126,7 @@ const T = en ? {
         return `<article class="tp-day">
           <header><span class="dn">${en ? `${esc(T.day)} ${i + 1}` : `${i + 1}${esc(T.day)}`}</span><h3>📍 ${esc(zn.name)}</h3></header>
           <p class="how"><b>${esc(T.how)}:</b> ${esc(zn.how)}${deal ? ` <a href="${deal.url}" target="_blank" rel="sponsored nofollow noopener">${esc(deal.label)}</a>` : ''}</p>
+          ${zn.eat.length || zn.buy.length ? `<p class="lp-line">${zn.eat.length ? `<b>${esc(T.eat)}:</b> ${zn.eat.map(esc).join(' · ')}` : ''}${zn.eat.length && zn.buy.length ? '<br>' : ''}${zn.buy.length ? `<b>${esc(T.buy)}:</b> ${zn.buy.map(esc).join(' · ')}` : ''}</p>` : ''}
           <ol>${d.spots.map((s) => `<li>
             <div class="sh"><strong>${esc(s.name)}</strong><small>${esc(s.drama)} · ${esc(s.area)}</small></div>
             <p>🎬 ${esc(s.scene)}</p><p>💡 ${esc(s.tip)}</p>
@@ -169,6 +176,7 @@ const T = en ? {
   .tp-day h3 { margin:0; }
   .tp-day .how { color:var(--muted); font-size:.92rem; }
   .tp-day .how a { font-weight:700; color:var(--accent); white-space:nowrap; }
+  .tp-day .lp-line { margin:6px 0; padding:8px 12px; border-radius:10px; background:#fff8ec; font-size:.9rem; }
   .tp-day ol { padding-left:1.2em; margin:6px 0 0; }
   .tp-day li { margin:12px 0; } .tp-day li p { margin:4px 0; font-size:.94rem; }
   .tp-day .sh { display:flex; flex-direction:column; } .tp-day .sh small { color:var(--accent); font-weight:700; }
