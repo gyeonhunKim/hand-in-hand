@@ -10,9 +10,9 @@ The **DMZ** (비무장지대, Demilitarized Zone) is the border area between Sou
 
 ## How to visit
 
-<img class="illus wide" src="/photos/kto-imjingak.webp" alt="Ribbons of wishes at Imjingak" width="940" height="627" loading="lazy" />
+<img class="illus wide" src="/photos/kto-imjingak.webp" alt="Colourful wish padlocks on a fence at Imjingak" width="940" height="627" loading="lazy" />
 
-*Ribbons of wishes at Imjingak. Photo: Korea Tourism Organization / 이지윤 (KOGL Type 1).*
+*Colourful wish padlocks on a fence at Imjingak. Photo: Korea Tourism Organization / 이지윤 (KOGL Type 1).*
 
 - You can't just drive in. Most visitors join a **guided tour** from Seoul (about 1 hour by bus).
 - **Bring your passport.** It's checked at military checkpoints.

@@ -1,7 +1,7 @@
-// Hotel links (Booking.com search and Agoda city pages). Travelpayouts Drive turns them into affiliate links
+// Hotel links (Klook city hotel pages first, then Booking.com search and Agoda). Travelpayouts Drive turns them into affiliate links
 // for the programs this site has joined. Edit src/data/stays.json to change places or neighbourhoods.
 import stays from '../data/stays.json';
-export const STAYS = stays as Record<string, { en: string; ko: string; q: string; agoda?: string; areas: { en: string; ko: string; q: string; why_en: string; why_ko: string }[] }>;
+export const STAYS = stays as Record<string, { en: string; ko: string; q: string; klook?: string; agoda?: string; areas: { en: string; ko: string; q: string; why_en: string; why_ko: string }[] }>;
 export const bookingUrl = (q: string, lang: string) => `https://www.booking.com/searchresults.html?ss=${encodeURIComponent(q)}&lang=${lang === 'ko' ? 'ko' : 'en-gb'}`;
 // Which places each post should offer hotels for.
 export const POST_STAYS: Record<string, string[]> = {

@@ -3,6 +3,7 @@
   "en": "Seoul",
   "ko": "서울",
   "q": "Seoul",
+  "klook": "https://www.klook.com/en-US/destination/c13-seoul/3-hotel/",
   "agoda": "https://www.agoda.com/city/seoul-kr.html",
   "areas": [
    {
@@ -53,6 +54,7 @@
   "en": "Busan",
   "ko": "부산",
   "q": "Busan",
+  "klook": "https://www.klook.com/en-US/destination/c46-busan/3-hotel/",
   "agoda": "https://www.agoda.com/city/busan-kr.html",
   "areas": [
    {
@@ -89,6 +91,7 @@
   "en": "Jeju",
   "ko": "제주",
   "q": "Jeju",
+  "klook": "https://www.klook.com/en-US/destination/c20544-jeju/3-hotel/",
   "agoda": "https://www.agoda.com/city/jeju-island-kr.html",
   "areas": [
    {
@@ -180,6 +183,7 @@
   "en": "Gyeongju",
   "ko": "경주",
   "q": "Gyeongju",
+  "klook": "https://www.klook.com/en-US/destination/c8928-gyeongju/3-hotel/",
   "areas": []
  },
  "pohang": {

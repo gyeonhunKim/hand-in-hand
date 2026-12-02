@@ -11,9 +11,9 @@ image: /photos/kto-imjingak.webp
 
 ## 방문 방법
 
-<img class="illus wide" src="/photos/kto-imjingak.webp" alt="Ribbons of wishes at Imjingak" width="940" height="627" loading="lazy" />
+<img class="illus wide" src="/photos/kto-imjingak.webp" alt="임진각 철망에 걸린 소원 자물쇠" width="940" height="627" loading="lazy" />
 
-*임진각의 소원 리본. 사진: 한국관광공사 / 이지윤 (공공누리 제1유형).*
+*임진각 철망에 걸린 알록달록한 소원 자물쇠. 사진: 한국관광공사 / 이지윤 (공공누리 제1유형).*
 
 - 개인 차량으로 그냥 들어갈 수는 없어요. 대부분 서울에서 출발하는 **가이드 투어**(버스로 약 1시간)를 이용해요.
 - **여권 필수.** 군 검문소에서 확인해요.

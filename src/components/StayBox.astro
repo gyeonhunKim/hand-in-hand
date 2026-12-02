@@ -1,5 +1,5 @@
 ---
-// "Where to stay": hotel links per place and neighbourhood (Booking.com search + Agoda), affiliate via Travelpayouts Drive.
+// "Where to stay": hotel links per place and neighbourhood (Klook city pages + Booking.com search), affiliate via Travelpayouts Drive.
 import { STAYS, bookingUrl } from '../lib/stays';
 import type { Lang } from '../i18n/ui';
 interface Props { lang: Lang; places: string[]; title?: string }
@@ -13,8 +13,8 @@ const list = places.map((k) => STAYS[k]).filter(Boolean);
       <div class="p">
         <div class="row">
           <strong>{en ? p.en : p.ko}</strong>
+          {p.klook && <a class="b" href={p.klook} target="_blank" rel="sponsored noopener">{en ? 'Hotels on Klook' : 'Klook 숙소'}</a>}
           <a class="b" href={bookingUrl(p.q, lang)} target="_blank" rel="sponsored noopener">{en ? 'Hotels on Booking.com' : 'Booking.com 숙소'}</a>
-          {p.agoda && <a class="b" href={p.agoda} target="_blank" rel="sponsored noopener">{en ? 'Compare on Agoda' : 'Agoda 비교'}</a>}
         </div>
         {p.areas.length > 0 && (
           <ul>{p.areas.map((a) => <li><a href={bookingUrl(a.q, lang)} target="_blank" rel="sponsored noopener">{en ? a.en : a.ko}</a> <small>{en ? a.why_en : a.why_ko}</small></li>)}</ul>

@@ -4,10 +4,10 @@
   {
    "key": "hotels",
    "icon": "🏨",
-   "en": "Find a hotel in Korea",
-   "ko": "한국 숙소 찾기",
-   "program": "Agoda",
-   "link": "https://www.agoda.com/city/seoul-kr.html"
+   "en": "Find a hotel in Seoul",
+   "ko": "서울 숙소 찾기",
+   "program": "Klook",
+   "link": "https://www.klook.com/en-US/destination/c13-seoul/3-hotel/"
   },
   {
    "key": "tours",

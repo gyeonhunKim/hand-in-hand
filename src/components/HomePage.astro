@@ -4,7 +4,6 @@ import Base from '../layouts/Base.astro';
 import PostCard from './PostCard.astro';
 import TitleCard from './TitleCard.astro';
 import films from '../data/filming.json';
-import WordCard from './WordCard.astro';
 import EventList from './EventList.astro';
 import SpeakScript from './SpeakScript.astro';
 import NewsList from './NewsList.astro';
@@ -20,38 +19,31 @@ const posts = await getPosts(lang);
 // "This week on KChingu": shows that the site moves every week (scheduled posts go live on their own).
 const NOW = process.env.SITE_NOW ? new Date(process.env.SITE_NOW) : new Date();
 const monday = new Date(Date.UTC(NOW.getUTCFullYear(), NOW.getUTCMonth(), NOW.getUTCDate() - ((NOW.getUTCDay() + 6) % 7)));
-const weekNew = posts.filter((p: any) => p.data.pubDate >= monday);
-const weekUpd = posts.filter((p: any) => p.data.pubDate < monday && p.data.updatedDate && p.data.updatedDate >= monday);
+const focus = (d: any) => ['travel', 'dramas'].includes(d.category);
+const weekNew = posts.filter((p: any) => p.data.pubDate >= monday && focus(p.data));
+const weekUpd = posts.filter((p: any) => p.data.pubDate < monday && p.data.updatedDate && p.data.updatedDate >= monday && focus(p.data));
 const weekNo = Math.ceil((NOW.getUTCDate() + ((new Date(Date.UTC(NOW.getUTCFullYear(), NOW.getUTCMonth(), 1)).getUTCDay() + 6) % 7)) / 7);
 const pick = (f: (d: any) => boolean, n = 3) => posts.filter((p) => f(p.data)).slice(0, n);
-const learn = pick((d) => d.category === 'learn' && d.series !== 'top5');
-const kpop = pick((d) => ['idols', 'music'].includes(d.category));
 const travel = pick((d) => d.category === 'travel');
 const top5 = pick((d) => d.series === 'top5');
 const reviews = (await getTitles(lang)).slice(0, 3);
 const liveSlugs = new Set(posts.map((p) => p.id.split('/')[0]));
 const filming = films.filter((f) => liveSlugs.has(f.guide)).slice(0, 6);
-// "This week's debate": the newest published A-or-B debate post (a new one goes live every week).
-const debate = (await getPosts(lang, (d) => d.series === 'debate'))[0];
-const poll = debate && (() => { const m = /<div class="poll" data-q="([^"]*)" data-a="([^"]*)" data-b="([^"]*)"/.exec(debate.body ?? ''); return m ? { q: m[1], a: m[2], b: m[3], url: href(lang, `posts/${debate.id.split('/')[0]}/`) } : null; })();
 const events = (await getUpcomingEvents()).slice(0, 3);
-// Word of the day changes every day (the site rebuilds several times a day).
-const words = await getCollection('words');
-const word = words[Math.floor(Date.now() / 86_400_000) % words.length];
 const P = (n: string) => `${import.meta.env.BASE_URL}photos/${n}.webp`;
 const now = process.env.SITE_NOW ? new Date(process.env.SITE_NOW) : new Date();
 const fresh = [...posts, ...reviews].filter((p) => now.getTime() - p.data.pubDate.getTime() < 86_400_000).length;
 const hasNews = ((news as any)[lang]?.length || (news as any).en?.length) > 0;
 const today = now.toLocaleDateString(locale(lang), { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'Europe/Budapest' });
 const pillars = [
-  { key: 'travel', to: 'topics/travel/', img: P('when-life-gives-you-tangerines'), ko: '여행',
-    text: en ? 'Itineraries, transport, apps and tips I would give a friend visiting Korea.' : '한국에 놀러 오는 친구에게 짜 주는 일정, 교통, 앱, 꿀팁.' },
-  { key: 'learn', to: 'learn/', img: P('learn-korean'), ko: '한국어',
-    text: en ? 'The Korean people really use: slang, phrases, free word charts and a daily quiz.' : '외국인 친구에게 알려 줄 진짜 한국어: 슬랭, 표현, 단어표, 매일 퀴즈.' },
-  { key: 'kpop', to: 'topics/kpop/', img: P('pillar-kpop'), ko: '케이팝',
-    text: en ? 'Idols, comebacks, music shows, concerts and fan culture, explained.' : '아이돌, 컴백, 음악방송, 콘서트, 팬 문화.' },
-  { key: 'dramas', to: 'dramas/', img: P('pillar-dramas'), ko: '드라마',
-    text: en ? 'Honest reviews, what the subtitles miss, and where to watch legally.' : '솔직한 리뷰, 자막이 놓친 것, 합법 시청처.' },
+  { key: 'seoul', to: 'seoul/', img: P('travel-bukchon'), ko: '서울', name: en ? 'Seoul' : '서울',
+    text: en ? 'Palaces, Han River, food streets and drama spots.' : '고궁, 한강, 먹자골목, 드라마 촬영지.' },
+  { key: 'busan', to: 'busan/', img: P('travel-gamcheon'), ko: '부산', name: en ? 'Busan' : '부산',
+    text: en ? 'Beaches, Gamcheon village and the fish market.' : '바다, 감천문화마을, 자갈치시장.' },
+  { key: 'jeju', to: 'jeju/', img: P('when-life-gives-you-tangerines'), ko: '제주', name: en ? 'Jeju' : '제주',
+    text: en ? 'Volcanoes, tangerines and island drama scenes.' : '화산섬, 귤밭, 섬 배경 드라마.' },
+  { key: 'europe', to: 'from-europe/', img: P('kc-budapest-chain-bridge'), ko: '유럽에서', name: t.topics.europe,
+    text: en ? 'Flights, visas, money and jet lag when you fly in from Europe.' : '유럽에서 출발할 때 항공, 입국, 환전, 시차.' },
 ] as const;
 // Titles of every page that can receive reactions, so the popular box can label them.
 const index: Record<string, string> = {};
@@ -60,9 +52,9 @@ for (const r of await getTitles(lang)) index[href(lang, `title/${r.id.split('/')
 ---
 <Base lang={lang} altPath="" jsonLd={{ '@context': 'https://schema.org', '@graph': [
   { '@type': 'WebSite', '@id': 'https://kchingu.net/#website', url: 'https://kchingu.net/', name: 'KChingu', inLanguage: ['en', 'ko', 'es', 'id', 'vi'],
-    description: 'Korea travel guides, learning Korean, K-pop and K-drama reviews, explained by a native Korean living in Europe.' },
+    description: 'K-drama filming locations and Korea travel guides, explained by a native Korean living in Europe.' },
   { '@type': 'Organization', '@id': 'https://kchingu.net/#org', name: 'KChingu', url: 'https://kchingu.net/', logo: 'https://kchingu.net/favicon.svg',
-    knowsAbout: ['Korea travel', 'Korean language', 'Hangul', 'K-pop', 'K-dramas', 'K-beauty'] },
+    knowsAbout: ['Korea travel', 'K-drama filming locations', 'K-dramas', 'Seoul', 'Busan', 'Jeju'] },
 ] }}>
   <section class="hero">
     <h1>{en ? <>Travel the Korea you saw in <span class="nw">K-dramas</span></> : <><span class="nw">K-드라마</span> 속 한국, <span class="nw">직접 가 보기</span></>}</h1>
@@ -107,19 +99,6 @@ for (const r of await getTitles(lang)) index[href(lang, `title/${r.id.split('/')
     </section>
   )}
 
-  {poll && (
-    <section class="debate">
-      <p class="dk">🔥 {en ? "This week's debate" : '이번 주 논쟁'}</p>
-      <h2>{poll.q}</h2>
-      <div class="dbtns">
-        <a class="da" href={`${poll.url}?vote=a`}>A · {poll.a}</a>
-        <span class="vs">VS</span>
-        <a class="db" href={`${poll.url}?vote=b`}>B · {poll.b}</a>
-      </div>
-      <a class="dmore" href={poll.url}>{en ? 'Why Koreans argue about it →' : '한국 사람들이 싸우는 이유 →'}</a>
-    </section>
-  )}
-
   <section class="pillars">
     {pillars.map((p) => (
       <a class={`pillar ${p.key}`} href={href(lang, p.to)}>
@@ -127,7 +106,7 @@ for (const r of await getTitles(lang)) index[href(lang, `title/${r.id.split('/')
         <span class="shade"></span>
         <span class="ptext">
           <small>{p.ko}</small>
-          <strong>{t.topics[p.key]}</strong>
+          <strong>{p.name}</strong>
           <span>{p.text}</span>
         </span>
       </a>
@@ -141,31 +120,10 @@ for (const r of await getTitles(lang)) index[href(lang, `title/${r.id.split('/')
     </section>
   )}
 
-  <section>
-    <h2><img class="sti" src="/stickers/v2/flag.webp" alt="" width="40" height="40" loading="lazy" />{t.topics.learn} <a class="see" href={href(lang, 'learn/')}>{t.seeAll}</a></h2>
-    <div class="learnrow">
-      {word && (
-        <div class="wotd">
-          <p class="label">{t.wordOfDay}</p>
-          <WordCard lang={lang} word={word} />
-          <a class="btn quizbtn" href={href(lang, 'quiz/')}>{t.quiz.title} →</a>
-        </div>
-      )}
-      <div class="grid g2">{learn.slice(0, 2).map((p) => <PostCard lang={lang} post={p} />)}</div>
-    </div>
-  </section>
-
   {reviews.length > 0 && (
     <section>
       <h2><img class="sti" src="/stickers/v2/clapper.webp" alt="" width="40" height="40" loading="lazy" />{t.topics.dramas} <a class="see" href={href(lang, 'dramas/')}>{t.seeAll}</a></h2>
       <div class="grid">{reviews.map((e) => <TitleCard lang={lang} entry={e} services={[]} />)}</div>
-    </section>
-  )}
-
-  {kpop.length > 0 && (
-    <section>
-      <h2><img class="sti" src="/stickers/v2/headphones.webp" alt="" width="40" height="40" loading="lazy" />{t.topics.kpop} <a class="see" href={href(lang, 'topics/kpop/')}>{t.seeAll}</a></h2>
-      <div class="grid">{kpop.map((p) => <PostCard lang={lang} post={p} />)}</div>
     </section>
   )}
 
