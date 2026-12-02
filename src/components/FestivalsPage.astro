@@ -2,14 +2,16 @@
 /**
  * "Festivals in Korea" page: what's on now and coming up, from the Korea Tourism Organization's TourAPI.
  * Data: src/data/festivals.json, refreshed on every deploy by tools/fetch_festivals.py (needs the TOURAPI_KEY secret).
- * Photos are shown only when TourAPI marks them KOGL Type 1. With no data yet the page is noindex.
+ * Photos (KOGL Type 1 or 3) appear only inside an opened card, unaltered: scaled to fit, never cropped, never as thumbnails.
+ * With no data yet the page is noindex.
  */
 import Base from '../layouts/Base.astro';
 import { href, type Lang } from '../i18n/ui';
 import data from '../data/festivals.json';
 interface Props { lang: Lang }
 const { lang } = Astro.props; const en = lang !== 'ko';
-type F = { id: string; title: string; addr: string; start: string; end: string; img: string };
+type F = { id: string; title: string; addr: string; start: string; end: string; img: string; imgType?: string };
+const kogl = (t?: string) => { const n = (t ?? '').replace(/\D/g, '') || '1'; return en ? `KOGL Type ${n}` : `공공누리 제${n}유형`; };
 const list: F[] = ((data as any)[en ? 'en' : 'ko'] ?? []) as F[];
 const kst = new Date(Date.now() + 9 * 3600_000).toISOString().slice(0, 10);
 const now = list.filter((f) => f.start <= kst && f.end >= kst);
@@ -23,7 +25,7 @@ const L = en ? {
   h1: 'Festivals in Korea', lead: 'What’s on right now and what’s coming up, from the Korea Tourism Organization’s official data. Updated automatically.',
   now: '🎉 On now', soon: '🗓️ Coming up', empty: 'The festival list is being set up. Check back soon!',
   note: 'Dates come from the Korea Tourism Organization and can change: check the official festival site before you go.',
-  credit: 'Data and photos: Korea Tourism Organization (KOGL Type 1)', updatedL: 'Updated',
+  credit: 'Data and photos: Korea Tourism Organization (KOGL). Photos are shown unaltered.', updatedL: 'Updated',
   cta: 'Tours, tickets and day trips in Korea', planner: 'Plan your Korea trip →',
 } : {
   title: '지금 열리는 한국 축제와 다가오는 축제 (자동 업데이트) | KChingu',
@@ -31,7 +33,7 @@ const L = en ? {
   h1: '한국 축제 캘린더', lead: '지금 열리는 축제와 곧 열릴 축제. 한국관광공사 공식 데이터로 자동 업데이트돼요.',
   now: '🎉 지금 열리는 축제', soon: '🗓️ 곧 열리는 축제', empty: '축제 목록을 준비하고 있어요. 곧 다시 와 주세요!',
   note: '날짜는 한국관광공사 데이터이며 바뀔 수 있어요. 가기 전에 축제 공식 사이트에서 확인하세요.',
-  credit: '데이터·사진: 한국관광공사 (공공누리 제1유형)', updatedL: '업데이트',
+  credit: '데이터·사진: 한국관광공사 (공공누리). 사진은 원본 그대로 보여 줘요.', updatedL: '업데이트',
   cta: '한국 투어·입장권·당일 여행', planner: '한국 여행 계획하기 →',
 };
 ---
@@ -44,14 +46,23 @@ const L = en ? {
       <h2>{h as string}</h2>
       <div class="fgrid">
         {(items as F[]).map((f) => (
-          <article class="fcard">
-            {f.img && <img src={f.img} alt={f.title} loading="lazy" referrerpolicy="no-referrer" />}
-            <div class="fb">
+          <details class="fcard">
+            <summary class="fb">
               <p class="fd">{range(f)}</p>
               <h3>{f.title}</h3>
               {f.addr && <p class="fa">📍 {f.addr}</p>}
+              <span class="more">{f.img ? (en ? '📷 Photo & details' : '📷 사진·상세') : (en ? 'Details' : '상세')}</span>
+            </summary>
+            <div class="fx">
+              {f.img && (
+                <figure>
+                  <img src={f.img} alt={f.title} loading="lazy" referrerpolicy="no-referrer" />
+                  <figcaption>{en ? 'Photo: Korea Tourism Organization' : '사진: 한국관광공사'} ({kogl(f.imgType)})</figcaption>
+                </figure>
+              )}
+              <p class="small"><a href={`https://map.naver.com/p/search/${encodeURIComponent(f.title)}`} target="_blank" rel="noopener">{en ? 'Open in Naver Map →' : '네이버 지도에서 보기 →'}</a></p>
             </div>
-          </article>
+          </details>
         ))}
       </div>
     </section>
@@ -66,10 +77,17 @@ const L = en ? {
 </Base>
 <style>
   .lead { font-size:1.05rem; color: var(--muted); }
-  .fgrid { display:grid; grid-template-columns:repeat(auto-fill,minmax(240px,1fr)); gap:14px; }
+  .fgrid { display:grid; grid-template-columns:repeat(auto-fill,minmax(240px,1fr)); gap:14px; align-items:start; }
   .fcard { border-radius:16px; overflow:hidden; background:#fff; border:1px solid var(--line); box-shadow: var(--shadow); }
-  .fcard img { width:100%; aspect-ratio:4/3; object-fit:cover; display:block; }
-  .fb { padding:12px 14px; }
+  .fcard[open] { grid-column:1/-1; }
+  .fb { padding:12px 14px; cursor:pointer; list-style:none; }
+  .fb::-webkit-details-marker { display:none; }
+  .more { display:inline-block; margin-top:6px; font-size:.8rem; font-weight:700; color: var(--accent); }
+  .fx { padding:0 14px 12px; }
+  /* KOGL Type 3 allows no changes: scale only, keep the original ratio, never crop */
+  .fx figure { margin:0; }
+  .fx img { display:block; max-width:100%; width:auto; height:auto; max-height:70vh; margin:0 auto; border-radius:8px; }
+  .fx figcaption { font-size:.75rem; color: var(--muted); margin-top:6px; }
   .fd { margin:0; font-weight:700; color: var(--accent); font-size:.9rem; }
   .fcard h3 { margin:4px 0; font-size:1.02rem; line-height:1.35; }
   .fa { margin:0; font-size:.85rem; color: var(--muted); }
