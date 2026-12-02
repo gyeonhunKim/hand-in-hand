@@ -1,4 +1,27 @@
-# AI trip planner — first version (agreed 2026-12-02, start after Sat 2026-12-05)
+# Saturday plan (agreed 2026-12-02, start after Sat 2026-12-05)
+
+Order:
+1. **Seoul neighbourhood guides** (data + pages), below
+2. **AI trip planner v1**, using that neighbourhood data, below
+3. Same neighbourhood format for Busan and Jeju
+
+## 1. Seoul neighbourhood guides
+- Data file `src/data/seoul-areas.json` (EN + KO), pages `/seoul/<area>/` and `/ko/seoul/<area>/`, linked from `/seoul/`.
+- Areas (first batch): Myeongdong/Jung-gu, Hongdae/Yeonnam, Jongno-Insadong-Bukchon, Gangnam/Yeoksam, Seongsu,
+  Itaewon/Hannam, Jamsil, Konkuk Univ. (Kondae), Yeouido.
+- Each area:
+  - **A Korean's view** (the angle the owner wants): what this neighbourhood *means* to Koreans, e.g.
+    Yeoksam = office towers and startups, busy at lunch, quiet at weekends; Yeouido = finance district,
+    securities firms and the National Assembly, IFC Mall and the 63 Building, Hangang Park picnics and the
+    spring cherry blossom road; Kondae = student area, cheap food and bars by Konkuk Univ. station.
+    Opinions are fine, but facts (landmarks, stations) are verified by search. No invented personal stories.
+  - Who it suits (first trip, shopping, nightlife, quiet, families)
+  - Half-day / one-day walking route from a named subway station exit, in order
+  - Nearby K-drama filming spots (from `filming.json`) and what to eat
+  - Where to stay + Klook hotel link, travel times to the airport and to Myeongdong/Gangnam (checked)
+- KTO KOGL Type 1 photos with credits; "check before you go".
+
+## 2. AI trip planner — first version
 
 Goal: a visitor types a short plan ("Seoul 5 nights, staying in Konkuk Univ. area, likes K-drama spots")
 and gets a day-by-day plan built ONLY from KChingu's own content, with links to our guides and booking links.
