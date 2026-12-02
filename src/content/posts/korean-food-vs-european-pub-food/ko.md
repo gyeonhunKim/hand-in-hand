@@ -2,6 +2,7 @@
 title: "유럽 사는 한국인이 직접 먹고 비교해 봤어요: 한국 음식 vs 유럽 펍 음식"
 description: "보쌈과 체코 립, 김치찌개와 독일 돼지고기 요리, 치킨마요덮밥과 버거. 유럽에 사는 한국인이 직접 찍은 사진으로 양쪽 음식을 비교하고, 외국인 친구가 한국에서 처음 먹기 좋은 메뉴를 골라 봤어요."
 category: travel
+series: europe
 sticker: hanguk
 image: /photos/kc-bossam.webp
 pubDate: 2026-12-01T15:41:00Z

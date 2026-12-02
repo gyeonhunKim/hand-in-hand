@@ -2,6 +2,7 @@
 title: "Why Koreans Love Prague and Budapest: A Korean in Europe's Photo Diary"
 description: "Prague, Budapest, Bratislava and Cologne through the eyes of a Korean living in Europe: why Central Europe is a dream destination for Koreans, what feels familiar, what feels different, and real photos from each city."
 category: travel
+series: europe
 sticker: hanguk
 image: /photos/kc-prague-charles-bridge.webp
 pubDate: 2026-12-01T15:40:00Z

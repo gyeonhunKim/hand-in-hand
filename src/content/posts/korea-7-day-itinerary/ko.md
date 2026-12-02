@@ -3,11 +3,11 @@ title: "외국인 친구에게 짜 주는 한국 7일 여행: 서울·경주·�
 description: "서울 3일, 경주 1일, 부산 2일. 외국인 친구의 첫 한국 여행 일주일 코스를 정리했어요."
 category: travel
 sticker: tower
-image: /photos/travel-gamcheon.webp
+image: /photos/kto-bukchon-roofs.webp
 pubDate: 2026-12-01T09:05:00Z
 ---
 
-<p class="muted" style="font-size:.78rem">사진: Christophe95, CC BY-SA 4.0, via <a href="https://commons.wikimedia.org/wiki/File:Gamcheon_Culture_Village_1.jpg">Wikimedia Commons</a> (Gamcheon Culture Village, Busan)</p>
+<p class="muted" style="font-size:.78rem">사진: 한국관광공사 / 김창수 (공공누리 제1유형)</p>
 
 일주일, 도시 세 곳, 스트레스 없이. 친구의 첫 한국 여행이라면 저는 이 코스를 짜 줘요. 🗺️
 

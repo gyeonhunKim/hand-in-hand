@@ -2,6 +2,7 @@
 title: "Korean Food vs European Pub Food: A Korean's Honest Photo Comparison"
 description: "Bossam vs Czech ribs, kimchi jjigae vs a German pork chop, a chicken-mayo rice bowl vs a burger: a Korean living in Europe compares real meals from both sides, with photos, and explains what Europeans should try first in Korea."
 category: travel
+series: europe
 sticker: hanguk
 image: /photos/kc-bossam.webp
 pubDate: 2026-12-01T15:41:00Z

@@ -18,6 +18,7 @@ import PostDeals from './PostDeals.astro';
 import LocalPicks from './LocalPicks.astro';
 import StayBox from './StayBox.astro';
 import { POST_STAYS } from '../lib/stays';
+import postDeals from '../data/post-deals.json';
 import filmData from '../data/filming.json';
 import { ui, href, AUTHOR, SITE_NAME, type Lang, locale, localCover } from '../i18n/ui';
 import { postSlug, postHasTranslation, getPosts, postLangs } from '../lib/posts';
@@ -43,6 +44,8 @@ const filmKey = (filmData as any[]).find((f) => f.guide === postSlug(post.id))?.
 const fallback = contentLang !== lang;  // extra language without a translation yet: English text
 const NOTE: Record<string, string> = { es: 'Este artículo aún no está traducido al español. Mientras tanto, aquí lo tienes en inglés.', id: 'Artikel ini belum diterjemahkan ke Bahasa Indonesia. Sementara ini, silakan baca versi bahasa Inggris.', vi: 'Bài viết này chưa được dịch sang tiếng Việt. Trong lúc chờ, bạn có thể đọc bản tiếng Anh.' };
 const slug = postSlug(post.id);
+// Posts that already have their own booking boxes don't repeat the generic "Book your trip" list.
+const hasBooking = Boolean((postDeals as any)[slug]?.length || POST_STAYS[slug]?.length);
 const { Content, headings } = await render(post);
 const toc = headings.filter((h) => h.depth === 2);
 const place = d.category === 'travel' ? places.find((p) => p.slug === slug) : undefined;
@@ -62,7 +65,7 @@ const lastMod: Date = d.updatedDate ?? d.pubDate;
 const nowMs = (process.env.SITE_NOW ? new Date(process.env.SITE_NOW) : new Date()).getTime();
 const ageDays = Math.max(0, Math.floor((nowMs - lastMod.getTime()) / 86_400_000));
 const ago = lang === 'ko' ? (ageDays === 0 ? '오늘' : `${ageDays}일 전`) : (ageDays === 0 ? 'today' : ageDays === 1 ? 'yesterday' : `${ageDays} days ago`);
-const topicHref = d.series === 'top5' ? href(lang, 'top5/') : d.category === 'learn' ? href(lang, 'learn/') : d.category === 'dramas' ? href(lang, 'dramas/') : href(lang, `topics/${d.category}/`);
+const topicHref = d.series === 'top5' ? href(lang, 'top5/') : d.series === 'europe' ? href(lang, 'from-europe/') : d.category === 'learn' ? href(lang, 'learn/') : d.category === 'dramas' ? href(lang, 'dramas/') : href(lang, `topics/${d.category}/`);
 // Card slides made by tools/make_cards.py --site (public/ig/<slug>/01.jpg …)
 const cardDir = path.join(process.cwd(), 'public', 'ig', slug);
 const cards = fs.existsSync(cardDir) ? fs.readdirSync(cardDir).filter((f) => f.endsWith('.jpg')).sort() : [];
@@ -77,7 +80,7 @@ const jsonLd = {
   <article class="post">
     <header class={`phead ${d.category}`}>
       <div>
-        <a class="cat" href={topicHref}>{d.series === 'top5' ? t.topics.top5 : t.topics[d.category as 'beauty']}</a>
+        <a class="cat" href={topicHref}>{d.series === 'top5' ? t.topics.top5 : d.series === 'europe' ? t.topics.europe : t.topics[d.category as 'beauty']}</a>
         <h1>{d.title}</h1>
         <p class="muted dates">
           {lang === 'ko' ? '작성' : 'Published'} <time datetime={d.pubDate.toISOString()}>{fmt(d.pubDate)}</time>
@@ -110,10 +113,10 @@ const jsonLd = {
     {fallback && <p class="fallback">🌐 {NOTE[lang]}</p>}
     <div class="content" lang={contentLang}><Content /></div>
     <LocalPicks lang={lang} regions={localRegions} />
-    <StayBox lang={lang} places={POST_STAYS[slug] ?? []} />
     <PostDeals lang={lang} slug={slug} />
+    <StayBox lang={lang} places={POST_STAYS[slug] ?? []} />
     {lang === 'en' && <QuickAnswer slug={slug} part="faq" />}
-    {d.category === 'travel' && <PlanTrip lang={lang} />}
+    {d.category === 'travel' && d.series !== 'europe' && <PlanTrip lang={lang} book={!hasBooking} />}
     {d.category === 'learn' && <AffiliateBox lang={lang} group="learn" />}
     {(d.category === 'beauty' || ['what-to-buy-in-korea', 'korean-snacks-to-bring-home', 'olive-young-must-buys', 'daiso-korea-best-items', 'kpop-merch-shopping-guide'].includes(slug)) && <AffiliateBox lang={lang} group="shopping" />}
 
@@ -267,4 +270,17 @@ const jsonLd = {
   .hubcta:hover { outline:2px solid var(--accent); }
   .dates .fresh { display:inline-block; margin-left:8px; padding:1px 8px; border-radius:999px; background:#e7f8ee; color:#137a3a; font-size:.78rem; font-weight:800; }
   .lastmod { margin:22px 0 8px; font-size:.82rem; color:var(--muted); }
+  /* Phones: get to the article faster and keep the boxes compact */
+  @media (max-width: 640px) {
+    .hero-image, .hero-image.wide { border-radius: 14px; margin: 12px 0; max-height: 260px; object-fit: cover; }
+    .where { gap: 10px; padding: 8px 12px; margin: 10px 0; font-size: .88rem; }
+    .where :global(.kmap.small) { width: 56px; }
+    .toc { padding: 10px 14px; margin: 10px 0; }
+    .toc ol { display: flex; flex-wrap: wrap; gap: 6px; padding: 0; list-style: none; }
+    .toc li { margin: 0; }
+    .toc a { display: inline-block; padding: 4px 10px; border-radius: 999px; background: var(--bg2, #f4f1ee); font-size: .85rem; }
+    .content :global(h2) { margin-top: 1.4em; font-size: 1.3rem; }
+    .content :global(table) { display: block; overflow-x: auto; }
+    .hubcta { font-size: 1.1rem; padding: 12px 14px; }
+  }
 </style>

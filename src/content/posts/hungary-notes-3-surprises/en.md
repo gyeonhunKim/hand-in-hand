@@ -2,6 +2,7 @@
 title: "Hungary Notes #1: 3 Things That Surprised a Korean Living in Budapest"
 description: "A Korean living in Budapest on what surprised them most about Hungary: waiting for the waiter, the wonderful driving manners, and a climate that's colder and hotter than you'd expect."
 category: travel
+series: europe
 sticker: hanguk
 image: /photos/kc-budapest-parliament.webp
 pubDate: 2026-12-02T12:10:00Z

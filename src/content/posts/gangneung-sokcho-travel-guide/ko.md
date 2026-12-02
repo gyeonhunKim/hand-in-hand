@@ -3,11 +3,11 @@ title: "외국인 친구에게 추천하는 강릉·속초 여행: 설악산, �
 description: "서울 사람들의 주말 바다 여행지 강릉과 속초. 외국인 친구에게 가는 법과 볼거리를 알려 주세요."
 category: travel
 sticker: tower
-image: /photos/travel-seoraksan.webp
+image: /photos/kto-heonhwaro-coast.webp
 pubDate: 2026-12-01T09:03:00Z
 ---
 
-<p class="muted" style="font-size:.78rem">사진: kallerna, CC BY-SA 4.0, via <a href="https://commons.wikimedia.org/wiki/File:Seoraksan_National_Park_panorama_3.jpg">Wikimedia Commons</a> (Seoraksan)</p>
+<p class="muted" style="font-size:.78rem">사진: 한국관광공사 / 황성훈 (공공누리 제1유형)</p>
 
 바다, 산, 싱싱한 해산물을 한 번에 보고 싶다면 **동쪽**으로 가세요. 강릉과 속초는 서울 사람들이 주말에 바다 보러 가는 곳이에요. 🌊⛰️
 

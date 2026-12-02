@@ -3,11 +3,11 @@ title: "외국인 친구에게 알려 주는 한국 K-드라마 촬영지"
 description: "도깨비 주문진 방파제, 갯마을 차차차 포항 청하, 제주, 고궁, 남이섬까지 외국인 친구가 갈 수 있는 촬영지."
 category: travel
 sticker: squid
-image: /photos/hometown-cha-cha-cha.webp
+image: /photos/kto-woo-hackberry.webp
 pubDate: 2026-12-15T05:40:00Z
 ---
 
-<p class="muted" style="font-size:.78rem">사진: @seungmia, CC BY 3.0, via <a href="https://commons.wikimedia.org/wiki/File:Cheongha_Market.jpg">Wikimedia Commons</a> (Cheongha, Pohang)</p>
+<p class="muted" style="font-size:.78rem">사진: 한국관광공사 / 김영수 (공공누리 제1유형)</p>
 
 좋아하는 드라마 속 그 장면, 그 자리에 서 보고 싶다면? 외국인 친구들이 실제로 가 볼 수 있는 촬영지예요. 🎬
 

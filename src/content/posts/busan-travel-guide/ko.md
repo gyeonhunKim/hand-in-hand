@@ -3,11 +3,11 @@ title: "외국인 친구에게 알려 주는 부산 여행 가이드: 해운대,
 description: "부산에 가는 외국인 친구에게 볼거리, 먹거리, 부산 사투리까지 정리해 주세요."
 category: travel
 sticker: skewers
-image: /photos/train-to-busan.webp
+image: /photos/kto-gwangalli.webp
 pubDate: 2026-12-01T09:08:00Z
 ---
 
-<p class="muted" style="font-size:.78rem">사진: Justin Holzworth, CC BY 2.0, via <a href="https://commons.wikimedia.org/wiki/File:Busan_View.jpg">Wikimedia Commons</a></p>
+<p class="muted" style="font-size:.78rem">사진: 한국관광공사 / 박장용 (공공누리 제1유형)</p>
 
 부산은 한국 제2의 도시예요. 바다, 산, 해산물, 그리고 특유의 분위기. 외국인 친구에게 이렇게 소개해 주세요. 🌊
 

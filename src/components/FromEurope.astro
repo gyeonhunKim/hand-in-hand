@@ -9,7 +9,8 @@ import { getPosts } from '../lib/posts';
 import { href, type Lang } from '../i18n/ui';
 interface Props { lang: Lang }
 const { lang } = Astro.props; const en = lang !== 'ko';
-const live = new Set((await getPosts(lang)).map((p: any) => p.id.split('/')[0]));
+const all = await getPosts(lang);
+const live = new Set(all.map((p: any) => p.id.split('/')[0]));
 const link = (slug: string, label: string) => live.has(slug) ? { href: href(lang, `posts/${slug}/`), label } : null;
 
 // fly: reported direct routes (2026). "check" = seasonal or not confirmed. keta: reported exemption until end of 2027.
@@ -70,6 +71,8 @@ const more = [
   link('kpop-concerts-europe-2027', en ? 'K-pop concerts in Europe 2027' : '2027 유럽 K-pop 콘서트'),
   link('money-in-korea-cards-cash', en ? 'Money in Korea: cards and cash' : '한국에서 돈 쓰기'),
   link('incheon-airport-to-seoul', en ? 'Incheon Airport to Seoul' : '인천공항에서 서울 가기'),
+  // Stories from a Korean living in Europe (series: europe), newest first.
+  ...all.filter((p: any) => p.data.series === 'europe').map((p: any) => ({ href: href(lang, `posts/${p.id.split('/')[0]}/`), label: p.data.title })),
 ].filter(Boolean) as { href: string; label: string }[];
 const ketaHref = live.has('korea-travel-k-eta-2027') ? href(lang, 'posts/korea-travel-k-eta-2027/') : 'https://www.k-eta.go.kr';
 ---

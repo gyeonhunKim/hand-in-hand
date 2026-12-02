@@ -12,6 +12,7 @@ import news from '../data/news.json';
 import { ui, href, type Lang, locale } from '../i18n/ui';
 import { getPosts } from '../lib/posts';
 import { getTitles } from '../lib/titles';
+import { ktoCredit } from '../lib/credits';
 import { getUpcomingEvents } from '../lib/events';
 interface Props { lang: Lang }
 const { lang } = Astro.props; const t = ui[lang]; const en = lang !== 'ko';
@@ -19,12 +20,12 @@ const posts = await getPosts(lang);
 // "This week on KChingu": shows that the site moves every week (scheduled posts go live on their own).
 const NOW = process.env.SITE_NOW ? new Date(process.env.SITE_NOW) : new Date();
 const monday = new Date(Date.UTC(NOW.getUTCFullYear(), NOW.getUTCMonth(), NOW.getUTCDate() - ((NOW.getUTCDay() + 6) % 7)));
-const focus = (d: any) => ['travel', 'dramas'].includes(d.category);
+const focus = (d: any) => ['travel', 'dramas'].includes(d.category) && d.series !== 'europe';
 const weekNew = posts.filter((p: any) => p.data.pubDate >= monday && focus(p.data));
 const weekUpd = posts.filter((p: any) => p.data.pubDate < monday && p.data.updatedDate && p.data.updatedDate >= monday && focus(p.data));
 const weekNo = Math.ceil((NOW.getUTCDate() + ((new Date(Date.UTC(NOW.getUTCFullYear(), NOW.getUTCMonth(), 1)).getUTCDay() + 6) % 7)) / 7);
 const pick = (f: (d: any) => boolean, n = 3) => posts.filter((p) => f(p.data)).slice(0, n);
-const travel = pick((d) => d.category === 'travel');
+const travel = pick((d) => d.category === 'travel' && d.series !== 'europe');
 const top5 = pick((d) => d.series === 'top5');
 const reviews = (await getTitles(lang)).slice(0, 3);
 const liveSlugs = new Set(posts.map((p) => p.id.split('/')[0]));
@@ -36,11 +37,11 @@ const fresh = [...posts, ...reviews].filter((p) => now.getTime() - p.data.pubDat
 const hasNews = ((news as any)[lang]?.length || (news as any).en?.length) > 0;
 const today = now.toLocaleDateString(locale(lang), { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'Europe/Budapest' });
 const pillars = [
-  { key: 'seoul', to: 'seoul/', img: P('travel-bukchon'), ko: '서울', name: en ? 'Seoul' : '서울',
+  { key: 'seoul', to: 'seoul/', img: P('kto-bukchon-roofs'), ko: '서울', name: en ? 'Seoul' : '서울',
     text: en ? 'Palaces, Han River, food streets and drama spots.' : '고궁, 한강, 먹자골목, 드라마 촬영지.' },
-  { key: 'busan', to: 'busan/', img: P('travel-gamcheon'), ko: '부산', name: en ? 'Busan' : '부산',
+  { key: 'busan', to: 'busan/', img: P('kto-gamcheon'), ko: '부산', name: en ? 'Busan' : '부산',
     text: en ? 'Beaches, Gamcheon village and the fish market.' : '바다, 감천문화마을, 자갈치시장.' },
-  { key: 'jeju', to: 'jeju/', img: P('when-life-gives-you-tangerines'), ko: '제주', name: en ? 'Jeju' : '제주',
+  { key: 'jeju', to: 'jeju/', img: P('kto-seongsan'), ko: '제주', name: en ? 'Jeju' : '제주',
     text: en ? 'Volcanoes, tangerines and island drama scenes.' : '화산섬, 귤밭, 섬 배경 드라마.' },
   { key: 'europe', to: 'from-europe/', img: P('kc-budapest-chain-bridge'), ko: '유럽에서', name: t.topics.europe,
     text: en ? 'Flights, visas, money and jet lag when you fly in from Europe.' : '유럽에서 출발할 때 항공, 입국, 환전, 시차.' },
@@ -112,6 +113,7 @@ for (const r of await getTitles(lang)) index[href(lang, `title/${r.id.split('/')
       </a>
     ))}
   </section>
+  <p class="pcredit">{ktoCredit(pillars.map((p) => p.img), lang)}</p>
 
   {travel.length > 0 && (
     <section>
@@ -252,4 +254,5 @@ for (const r of await getTitles(lang)) index[href(lang, `title/${r.id.split('/')
   .wk-list .n.u { background:#1d3fa3; }
   .wk-foot { margin:6px 0 0; font-size:.85rem; color:var(--muted); }
   .nw { white-space:nowrap; }
+  .pcredit { margin:6px 0 0; font-size:.75rem; color:var(--muted); }
 </style>

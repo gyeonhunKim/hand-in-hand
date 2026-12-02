@@ -3,10 +3,10 @@ title: "Busan Travel Guide by a Korean: Beaches, Gamcheon Village, Fish Market &
 description: "Visiting Busan? A Korean explains what to see (Haeundae, Gwangalli, Gamcheon Culture Village, Jagalchi, Haedong Yonggungsa), what to eat and the Busan dialect you'll hear."
 category: travel
 sticker: skewers
-image: /photos/train-to-busan.webp
+image: /photos/kto-gwangalli.webp
 pubDate: 2026-12-01T09:08:00Z
 ---
-<p class="muted" style="font-size:.78rem">Photo: Justin Holzworth, CC BY 2.0, via <a href="https://commons.wikimedia.org/wiki/File:Busan_View.jpg">Wikimedia Commons</a></p>
+<p class="muted" style="font-size:.78rem">Photo: Korea Tourism Organization / 박장용 (KOGL Type 1)</p>
 
 Busan (부산) is Korea's second city: sea, mountains, seafood and attitude. 🌊
 

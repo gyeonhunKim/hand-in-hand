@@ -3,10 +3,10 @@ title: "Gangneung & Sokcho: Korea's East Coast (Seoraksan, Coffee Street, Beache
 description: "A Korean's guide to Korea's east coast: Gangneung's coffee street and beaches, Sokcho's market and Seoraksan National Park. How to get there from Seoul and what to eat."
 category: travel
 sticker: tower
-image: /photos/travel-seoraksan.webp
+image: /photos/kto-heonhwaro-coast.webp
 pubDate: 2026-12-01T09:03:00Z
 ---
-<p class="muted" style="font-size:.78rem">Photo: kallerna, CC BY-SA 4.0, via <a href="https://commons.wikimedia.org/wiki/File:Seoraksan_National_Park_panorama_3.jpg">Wikimedia Commons</a> (Seoraksan)</p>
+<p class="muted" style="font-size:.78rem">Photo: Korea Tourism Organization / 황성훈 (KOGL Type 1)</p>
 
 Want sea, mountains and fresh seafood in one trip? Go **east**. Gangneung and Sokcho are where Seoul people go for a weekend by the sea. 🌊⛰️
 

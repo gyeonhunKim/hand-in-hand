@@ -3,10 +3,10 @@ title: "Jeonju Travel Guide: Hanok Village, Bibimbap & the Best Food City in Kor
 description: "Jeonju is famous for its Hanok Village and the best bibimbap in Korea. A Korean explains how to get there, what to see, what to eat and a perfect one-day plan."
 category: travel
 sticker: bibimbap
-image: /photos/travel-jeonju.webp
+image: /photos/kto-hanbyeokdang.webp
 pubDate: 2026-12-01T09:02:00Z
 ---
-<p class="muted" style="font-size:.78rem">Photo: 최광모 (Kwangmo), CC BY-SA 4.0, via <a href="https://commons.wikimedia.org/wiki/File:140526%EC%A0%84%EC%A3%BC%ED%95%9C%EC%98%A5%EB%A7%88%EC%9D%84_10.jpg">Wikimedia Commons</a> (Jeonju Hanok Village)</p>
+<p class="muted" style="font-size:.78rem">Photo: Korea Tourism Organization / 이범수 (KOGL Type 1)</p>
 
 Ask Koreans which city has the best food and many will say **Jeonju** (전주). It's also home to one of the biggest traditional **hanok villages** in Korea. 🍚
 

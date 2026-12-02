@@ -3,11 +3,11 @@ title: "외국인 친구에게 추천하는 전주 여행: 한옥마을, 비빔�
 description: "한옥마을과 비빔밥의 도시 전주. 외국인 친구에게 볼거리와 먹거리를 알려 주세요."
 category: travel
 sticker: bibimbap
-image: /photos/travel-jeonju.webp
+image: /photos/kto-hanbyeokdang.webp
 pubDate: 2026-12-01T09:02:00Z
 ---
 
-<p class="muted" style="font-size:.78rem">사진: 최광모 (Kwangmo), CC BY-SA 4.0, via <a href="https://commons.wikimedia.org/wiki/File:140526%EC%A0%84%EC%A3%BC%ED%95%9C%EC%98%A5%EB%A7%88%EC%9D%84_10.jpg">Wikimedia Commons</a> (Jeonju Hanok Village)</p>
+<p class="muted" style="font-size:.78rem">사진: 한국관광공사 / 이범수 (공공누리 제1유형)</p>
 
 한국 사람에게 음식이 제일 맛있는 도시를 물으면 **전주**라고 답하는 사람이 많아요. 한국에서 가장 큰 전통 **한옥마을** 중 하나도 여기 있어요. 🍚
 

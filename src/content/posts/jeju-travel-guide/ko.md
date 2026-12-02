@@ -3,11 +3,11 @@ title: "외국인 친구에게 알려 주는 제주 여행 가이드: 성산일�
 description: "제주에 가는 외국인 친구에게 교통, 볼거리, 먹거리, 제주 문화를 정리해 주세요."
 category: travel
 sticker: bibimbap
-image: /photos/when-life-gives-you-tangerines.webp
+image: /photos/kto-seongsan.webp
 pubDate: 2026-12-01T09:07:00Z
 ---
 
-<p class="muted" style="font-size:.78rem">사진: Korea.net / KOCIS, CC BY-SA 2.0, via <a href="https://commons.wikimedia.org/wiki/File:Seongsan_Ilchulbong_from_the_air.jpg">Wikimedia Commons</a> (Seongsan Ilchulbong)</p>
+<p class="muted" style="font-size:.78rem">사진: 한국관광공사 / 이정수 (공공누리 제1유형)</p>
 
 **제주**는 한국의 화산섬이에요. 검은 돌담, 초록 들판, 바다, 그리고 곳곳의 귤밭. 한국 사람들이 가장 좋아하는 휴가지예요. 🍊
 

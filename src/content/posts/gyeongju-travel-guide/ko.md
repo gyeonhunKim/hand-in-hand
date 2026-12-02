@@ -3,11 +3,9 @@ title: "외국인 친구에게 추천하는 경주 여행: 불국사, 동궁과 
 description: "신라 천년 고도 경주. 외국인 친구에게 볼거리, 가는 법, 먹거리를 알려 주세요."
 category: travel
 sticker: palace
-image: /photos/travel-gyeongju-night.webp
+image: /photos/kto-bulguksa.webp
 pubDate: 2026-12-01T09:01:00Z
 ---
-
-<p class="muted" style="font-size:.78rem">사진: Cultural Heritage Administration of Korea, CC BY-SA 4.0, via <a href="https://commons.wikimedia.org/wiki/File:%EB%8F%99%EA%B6%81%EA%B3%BC_%EC%9B%94%EC%A7%80.jpg">Wikimedia Commons</a> (Donggung Palace and Wolji Pond)</p>
 
 **경주**는 "지붕 없는 박물관"이라고 불려요. 거의 천 년 동안 **신라**의 수도였고, 지금도 왕릉과 절, 궁궐터가 가득해요. 한국 사람이라면 다들 수학여행으로 가 본 곳이죠. 🏯
 

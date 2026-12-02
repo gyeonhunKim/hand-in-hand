@@ -3,8 +3,8 @@
 import trip from '../data/trip-links.json';
 import AffiliateBox from './AffiliateBox.astro';
 import { href, type Lang } from '../i18n/ui';
-interface Props { lang: Lang }
-const { lang } = Astro.props; const en = lang !== 'ko';
+interface Props { lang: Lang; book?: boolean }
+const { lang, book = true } = Astro.props; const en = lang !== 'ko';
 const B = import.meta.env.BASE_URL;
 const hasAffiliate = trip.links.some((l) => l.affiliate);
 const guides = [
@@ -28,7 +28,7 @@ const guides = [
       <ul>{trip.links.map((l) => <li>{l.icon} <a href={l.url} target="_blank" rel={l.affiliate ? 'sponsored noopener' : 'noopener'}>{en ? l.en : l.ko}</a></li>)}</ul>
     </div>
   </div>
-  <AffiliateBox lang={lang} group="travel" />
+  {book && <AffiliateBox lang={lang} group="travel" />}
   {hasAffiliate && <p class="disc">{en ? 'Some links are affiliate links: if you book through them we may earn a small commission, at no extra cost to you.' : '일부 링크는 제휴 링크로, 예약 시 사이트에 소정의 수수료가 지급될 수 있어요 (추가 비용 없음).'}</p>}
 </aside>
 <style>
@@ -40,5 +40,5 @@ const guides = [
   li { margin: 3px 0; }
   .pdf { font-weight: 800; }
   .disc { font-size: .78rem; color: var(--muted); margin: 8px 0 0; }
-  @media (max-width: 640px) { .cols { grid-template-columns: 1fr; } }
+  @media (max-width: 640px) { .cols { grid-template-columns: 1fr; gap: 6px; } .plan { padding: 14px 16px; margin: 20px 0; } }
 </style>

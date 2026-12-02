@@ -3,10 +3,10 @@ title: "7 Days in Korea: Seoul, Gyeongju & Busan Itinerary for First-Timers (by 
 description: "The perfect first week in Korea, planned by a Korean: 3 days in Seoul, a day in Gyeongju and 2 days in Busan, with transport between cities, where to stay and what to eat each day."
 category: travel
 sticker: tower
-image: /photos/travel-gamcheon.webp
+image: /photos/kto-bukchon-roofs.webp
 pubDate: 2026-12-01T09:05:00Z
 ---
-<p class="muted" style="font-size:.78rem">Photo: Christophe95, CC BY-SA 4.0, via <a href="https://commons.wikimedia.org/wiki/File:Gamcheon_Culture_Village_1.jpg">Wikimedia Commons</a> (Gamcheon Culture Village, Busan)</p>
+<p class="muted" style="font-size:.78rem">Photo: Korea Tourism Organization / 김창수 (KOGL Type 1)</p>
 
 One week, three cities, no stress. This is the route I'd plan for a friend's first trip. 🗺️
 

@@ -2,6 +2,7 @@
 title: "유럽 사는 한국인이 직접 찍은 프라하·부다페스트·브라티슬라바·쾰른"
 description: "한국인이 사랑하는 중부 유럽 여행지를 유럽에 사는 한국인이 직접 다녀와 찍은 사진으로 소개해요. 프라하 카를교 야경, 부다페스트 다뉴브 야경, 브라티슬라바, 쾰른 대성당까지."
 category: travel
+series: europe
 sticker: hanguk
 image: /photos/kc-prague-charles-bridge.webp
 pubDate: 2026-12-01T15:40:00Z

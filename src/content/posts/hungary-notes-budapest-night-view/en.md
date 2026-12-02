@@ -2,6 +2,7 @@
 title: "Hungary Notes #2: The Budapest Night Walk I Take Every Friend On"
 description: "A Korean living in Budapest on why its night view beats every other European city: a 2–3 hour walk from Fisherman's Bastion to Batthyány Square, the Chain Bridge and the Danube promenade, plus tips."
 category: travel
+series: europe
 sticker: hanguk
 image: /photos/kc-budapest-chain-bridge.webp
 pubDate: 2026-12-02T12:30:00Z

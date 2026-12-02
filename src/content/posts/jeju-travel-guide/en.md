@@ -3,10 +3,10 @@ title: "Jeju Island Travel Guide by a Korean: Hallasan, Seongsan, Udo, Black Por
 description: "Planning a trip to Jeju? A Korean explains how to get there, why you should rent a car, the must-see places (Seongsan Ilchulbong, Hallasan, Udo), what to eat and Jeju culture."
 category: travel
 sticker: bibimbap
-image: /photos/when-life-gives-you-tangerines.webp
+image: /photos/kto-seongsan.webp
 pubDate: 2026-12-01T09:07:00Z
 ---
-<p class="muted" style="font-size:.78rem">Photo: Korea.net / KOCIS, CC BY-SA 2.0, via <a href="https://commons.wikimedia.org/wiki/File:Seongsan_Ilchulbong_from_the_air.jpg">Wikimedia Commons</a> (Seongsan Ilchulbong)</p>
+<p class="muted" style="font-size:.78rem">Photo: Korea Tourism Organization / 이정수 (KOGL Type 1)</p>
 
 **Jeju** (제주) is Korea's volcanic island: black stone walls, green fields, the sea and tangerines everywhere. Koreans' favourite holiday spot. 🍊
 

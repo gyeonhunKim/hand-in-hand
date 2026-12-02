@@ -2,6 +2,7 @@
 title: "헝가리 노트 #2: 외국인 친구가 오면 무조건 데려가는 부다페스트 야경 코스"
 description: "부다페스트 사는 한국인이 유럽 야경 중 최고로 꼽는 부다페스트. 어부의 요새, 바차니 광장에서 보는 국회의사당, 세체니 다리, 다뉴브 강변까지 걸어서 도는 야경 코스와 팁."
 category: travel
+series: europe
 sticker: hanguk
 image: /photos/kc-budapest-chain-bridge.webp
 pubDate: 2026-12-02T12:30:00Z

@@ -3,10 +3,10 @@ title: "How Much Does a Trip to Korea Cost? A Korean's Daily Budget Guide (2026)
 description: "How expensive is Korea? A Korean breaks down typical prices for hotels, food, coffee, transport and sightseeing, with daily budgets for backpackers, mid-range and comfortable travellers."
 category: travel
 sticker: pouch
-image: /photos/travel-bukchon.webp
+image: /photos/kto-gwangjang-market.webp
 pubDate: 2026-12-01T09:06:00Z
 ---
-<p class="muted" style="font-size:.78rem">Photo: kallerna, CC BY-SA 4.0, via <a href="https://commons.wikimedia.org/wiki/File:Bukchon_Village_Seoul.jpg">Wikimedia Commons</a> (Bukchon Hanok Village)</p>
+<p class="muted" style="font-size:.78rem">Photo: Korea Tourism Organization / IR 스튜디오 (KOGL Type 1)</p>
 
 Korea is cheaper than many people expect: public transport and everyday food are very affordable, hotels in Seoul are the big cost. 💸 *Prices are approximate (2026) and change with the season and exchange rate.*
 

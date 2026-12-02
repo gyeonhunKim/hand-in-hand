@@ -3,11 +3,9 @@ title: "Gyeongju Travel Guide: Korea's Ancient Capital in 1–2 Days (Bulguksa, 
 description: "Gyeongju was the capital of the Silla kingdom for almost 1,000 years. A Korean explains what to see (Bulguksa, Seokguram, Daereungwon, Wolji Pond at night), how to get there and what to eat."
 category: travel
 sticker: palace
-image: /photos/travel-gyeongju-night.webp
+image: /photos/kto-bulguksa.webp
 pubDate: 2026-12-01T09:01:00Z
 ---
-<p class="muted" style="font-size:.78rem">Photo: Cultural Heritage Administration of Korea, CC BY-SA 4.0, via <a href="https://commons.wikimedia.org/wiki/File:%EB%8F%99%EA%B6%81%EA%B3%BC_%EC%9B%94%EC%A7%80.jpg">Wikimedia Commons</a> (Donggung Palace and Wolji Pond)</p>
-
 **Gyeongju** (경주) is called "the museum without walls". It was the capital of the **Silla** kingdom (신라) for almost a thousand years, and it's still full of royal tombs, temples and palaces. Every Korean went there on a school trip. 🏯
 
 ## Getting there

@@ -2,6 +2,7 @@
 title: "헝가리 노트 #1: 부다페스트 사는 한국인이 놀란 3가지 (식당, 운전, 날씨)"
 description: "부다페스트에 사는 한국인이 직접 겪은 헝가리. 한참 기다려야 오는 식당 점원, 정말 놀라운 운전 매너, 생각보다 추운 겨울과 생각보다 더운 여름. 헝가리 여행이나 생활 전에 알아 두면 좋은 것."
 category: travel
+series: europe
 sticker: hanguk
 image: /photos/kc-budapest-parliament.webp
 pubDate: 2026-12-02T12:10:00Z

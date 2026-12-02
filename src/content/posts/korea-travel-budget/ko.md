@@ -3,11 +3,11 @@ title: "외국인 친구에게 알려 주는 한국 여행 경비: 하루 얼마
 description: "숙소, 식비, 커피, 교통, 입장료까지. 외국인 친구에게 한국 여행 경비를 설명하기 좋게 정리했어요."
 category: travel
 sticker: pouch
-image: /photos/travel-bukchon.webp
+image: /photos/kto-gwangjang-market.webp
 pubDate: 2026-12-01T09:06:00Z
 ---
 
-<p class="muted" style="font-size:.78rem">사진: kallerna, CC BY-SA 4.0, via <a href="https://commons.wikimedia.org/wiki/File:Bukchon_Village_Seoul.jpg">Wikimedia Commons</a> (Bukchon Hanok Village)</p>
+<p class="muted" style="font-size:.78rem">사진: 한국관광공사 / IR 스튜디오 (공공누리 제1유형)</p>
 
 한국은 생각보다 저렴하다는 말을 외국인 친구들한테 많이 들어요. 대중교통과 일상적인 음식은 아주 싸고, 서울 숙소가 가장 큰 지출이에요. 💸 *가격은 2026년 기준 대략적인 금액이고, 시즌과 환율에 따라 달라져요.*
 

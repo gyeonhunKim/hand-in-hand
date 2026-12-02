@@ -6,6 +6,7 @@ import PlanTrip from './PlanTrip.astro';
 import KoreaMap from './KoreaMap.astro';
 import { ui, href, type Lang } from '../i18n/ui';
 import { getPosts, postSlug } from '../lib/posts';
+import { ktoCredit } from '../lib/credits';
 interface Props { lang: Lang }
 const { lang } = Astro.props; const t = ui[lang]; const en = lang !== 'ko';
 const posts = await getPosts(lang, (d) => d.category === 'travel');
@@ -18,14 +19,14 @@ const x = X[lang];
 const live = new Set(posts.map((p) => postSlug(p.id)));
 const P = (n: string) => `${import.meta.env.BASE_URL}photos/${n}.webp`;
 const dest = [
-  { slug: 'seoul-5-day-itinerary', img: P('travel-bukchon'), name: en ? 'Seoul' : '서울', ko: '서울', text: en ? 'Palaces, K-pop, food, the Han River' : '고궁, K-pop, 맛집, 한강' },
-  { slug: 'busan-travel-guide', img: P('travel-gamcheon'), name: en ? 'Busan' : '부산', ko: '부산', text: en ? 'Beaches, fish market, Gamcheon village' : '바다, 자갈치, 감천문화마을' },
-  { slug: 'jeju-travel-guide', img: P('when-life-gives-you-tangerines'), name: en ? 'Jeju Island' : '제주', ko: '제주', text: en ? 'Volcanoes, black pork, tangerines' : '화산섬, 흑돼지, 귤' },
-  { slug: 'gyeongju-travel-guide', img: P('travel-gyeongju-night'), name: en ? 'Gyeongju' : '경주', ko: '경주', text: en ? 'The thousand-year-old capital' : '천년 고도' },
-  { slug: 'jeonju-travel-guide', img: P('travel-jeonju'), name: en ? 'Jeonju' : '전주', ko: '전주', text: en ? 'Hanok village and the best bibimbap' : '한옥마을과 비빔밥' },
-  { slug: 'gangneung-sokcho-travel-guide', img: P('travel-seoraksan'), name: en ? 'Gangneung & Sokcho' : '강릉·속초', ko: '동해', text: en ? 'Sea, Seoraksan and coffee street' : '바다, 설악산, 커피거리' },
+  { slug: 'seoul-5-day-itinerary', img: P('kto-bukchon-roofs'), name: en ? 'Seoul' : '서울', ko: '서울', text: en ? 'Palaces, K-pop, food, the Han River' : '고궁, K-pop, 맛집, 한강' },
+  { slug: 'busan-travel-guide', img: P('kto-gamcheon'), name: en ? 'Busan' : '부산', ko: '부산', text: en ? 'Beaches, fish market, Gamcheon village' : '바다, 자갈치, 감천문화마을' },
+  { slug: 'jeju-travel-guide', img: P('kto-seongsan'), name: en ? 'Jeju Island' : '제주', ko: '제주', text: en ? 'Volcanoes, black pork, tangerines' : '화산섬, 흑돼지, 귤' },
+  { slug: 'gyeongju-travel-guide', img: P('kto-bulguksa'), name: en ? 'Gyeongju' : '경주', ko: '경주', text: en ? 'The thousand-year-old capital' : '천년 고도' },
+  { slug: 'jeonju-travel-guide', img: P('kto-jeonju-hanok'), name: en ? 'Jeonju' : '전주', ko: '전주', text: en ? 'Hanok village and the best bibimbap' : '한옥마을과 비빔밥' },
+  { slug: 'gangneung-sokcho-travel-guide', img: P('kto-seoraksan-autumn'), name: en ? 'Gangneung & Sokcho' : '강릉·속초', ko: '동해', text: en ? 'Sea, Seoraksan and coffee street' : '바다, 설악산, 커피거리' },
   { slug: 'dmz-tour-guide', img: '', name: 'DMZ', ko: '비무장지대', text: en ? 'A day trip to the border' : '분단의 현장, 당일치기' },
-  { slug: 'kdrama-filming-locations-korea', img: P('hometown-cha-cha-cha'), name: en ? 'K-drama locations' : 'K-드라마 촬영지', ko: '촬영지', text: en ? 'Stand where the scenes were filmed' : '명장면 속 그곳' },
+  { slug: 'kdrama-filming-locations-korea', img: P('kto-goblin-breakwater'), name: en ? 'K-drama locations' : 'K-드라마 촬영지', ko: '촬영지', text: en ? 'Stand where the scenes were filmed' : '명장면 속 그곳' },
 ].filter((d) => live.has(d.slug));
 const start = [
   ['korea-trip-planning-guide', en ? 'First trip to Korea: the complete checklist' : '첫 한국 여행 완벽 가이드'],
@@ -37,9 +38,9 @@ const start = [
 const title = en ? 'Korea Travel Guide by a Korean: Destinations, Itineraries, Budget & Tips' : '외국인 친구에게 보내는 한국 여행 가이드';
 const lead = t.topicLeads.travel;
 ---
-<Base lang={lang} title={title} description={lead} altPath="topics/travel/" image={P('travel-bukchon')}>
+<Base lang={lang} title={title} description={lead} altPath="topics/travel/" image={P('kto-bukchon-roofs')}>
   <section class="thero">
-    <img src={P('travel-bukchon')} alt="" />
+    <img src={P('kto-bukchon-roofs')} alt="" />
     <div class="ttext">
       <p class="kick">{t.topics.travel}</p>
       <h1>{x?.h1 ?? (en ? 'Visit Korea like you have a Korean friend' : '한국인 친구가 짜 주는 한국 여행')}</h1>
@@ -80,6 +81,7 @@ const lead = t.topicLeads.travel;
         </a>
       ))}
     </div>
+    <p class="credit">{ktoCredit([P('kto-bukchon-roofs'), ...dest.map((d) => d.img)], lang)}</p>
   </section>
 
   <PlanTrip lang={lang} />
@@ -115,4 +117,5 @@ const lead = t.topicLeads.travel;
   .dt strong { font-size:1.25rem; font-weight:900; }
   .dt span { font-size:.85rem; opacity:.9; }
   .grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap:16px; }
+  .credit { margin:8px 0 0; font-size:.75rem; color:var(--muted); }
 </style>
