@@ -1,7 +1,7 @@
 ---
 /**
  * "Korea from Europe" travel hub: pick your country → flights from there, live time difference,
- * currency converter (ECB rates via frankfurter.app, in the visitor's browser), plugs, entry (K-ETA).
+ * currency converter (ECB rates via api.frankfurter.dev, in the visitor's browser), plugs, entry (K-ETA).
  * Written by a Korean living in Europe; the part of the market most Korea sites ignore.
  */
 import Base from '../layouts/Base.astro';
@@ -120,7 +120,7 @@ const ketaHref = live.has('korea-travel-k-eta-2027') ? href(lang, 'posts/korea-t
     const loadRate = async (cur) => {
       if (rates[cur]) return conv();
       try {
-        const j = await (await fetch(`https://api.frankfurter.app/latest?from=${cur}&to=KRW`)).json();
+        const j = await (await fetch(`https://api.frankfurter.dev/v1/latest?from=${cur}&to=KRW`)).json();
         rates[cur] = j.rates.KRW; $('[data-rate]').textContent = `${S.rate} (${j.date}): 1 ${cur} = ${j.rates.KRW.toLocaleString()} KRW`;
       } catch (e) { $('[data-rate]').textContent = S.fail; }
       conv();
