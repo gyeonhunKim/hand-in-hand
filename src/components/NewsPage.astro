@@ -16,7 +16,7 @@ const lead = en
 const days = newsDays().filter((d) => d.date !== day?.date).slice(0, 14);
 const main = day ? (en ? day.en : day.ko) : undefined;
 ---
-<Base lang={lang} title={title} description={lead} altPath={day ? `news/${day.date}/` : 'news/'}>
+<Base lang={lang} title={title} description={lead} altPath={day ? `news/${day.date}/` : 'news/'} noindex>
   <h1>{title}</h1>
   <p class="muted">{lead}</p>
   <NewsList lang={lang} limit={30} items={main} />

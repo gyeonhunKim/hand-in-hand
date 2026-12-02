@@ -11,5 +11,5 @@ export default defineConfig({
     locales: ['en', 'ko'],
     routing: { prefixDefaultLocale: false },
   },
-  integrations: [sitemap({ filter: (page) => !page.includes('/admin'), i18n: { defaultLocale: 'en', locales: { en: 'en', ko: 'ko' } } })],
+  integrations: [sitemap({ filter: (page) => !page.includes('/admin') && !page.includes('/news/'), i18n: { defaultLocale: 'en', locales: { en: 'en', ko: 'ko' } } })],
 });

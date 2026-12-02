@@ -5,7 +5,7 @@ import WordCard from './WordCard.astro';
 import SpeakScript from './SpeakScript.astro';
 import PostCard from './PostCard.astro';
 import { getPosts } from '../lib/posts';
-import { ui, type Lang } from '../i18n/ui';
+import { ui, href, type Lang } from '../i18n/ui';
 interface Props { lang: Lang }
 const { lang } = Astro.props; const t = ui[lang];
 const words = await getCollection('words');
@@ -13,7 +13,8 @@ const levels = ['beginner', 'intermediate'] as const;
 const posts = await getPosts(lang, (d) => d.category === 'learn');
 ---
 <Base lang={lang} title={t.learnTitle} description={t.learnLead} altPath="learn/">
-  <section class="hero"><h1>{t.learnTitle}</h1><p class="lead">{t.learnLead}</p></section>
+  <section class="hero"><h1>{t.learnTitle}</h1><p class="lead">{t.learnLead}</p>
+    <nav class="lq"><a href={href(lang, 'quiz/')}>📝 {t.topics.quiz}</a><a href={href(lang, 'top5/')}>🍿 Top 5</a><a href={href(lang, 'free/')}>🗺️ {t.topics.free}</a></nav></section>
   {posts.length > 0 && <div class="grid posts">{posts.map((p) => <PostCard lang={lang} post={p} />)}</div>}
   {levels.map((lv) => {
     const list = words.filter((w) => w.data.level === lv);
@@ -31,4 +32,7 @@ const posts = await getPosts(lang, (d) => d.category === 'learn');
   .lead { color: var(--muted); font-size: 1.1rem; max-width: 680px; }
   .grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap:12px; }
   .grid.posts { grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap:16px; margin-bottom:12px; }
+  .lq { display:flex; flex-wrap:wrap; gap:8px; margin-top:14px; }
+  .lq a { padding:8px 14px; border-radius:999px; background:#fff; border:1px solid var(--line); font-weight:700; text-decoration:none; color:var(--text); }
+  .lq a:hover { border-color:var(--accent); }
 </style>
