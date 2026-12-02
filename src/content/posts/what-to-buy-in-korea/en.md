@@ -4,6 +4,8 @@ description: "Not sure what to bring home from Korea? A Korean lists the best so
 category: travel
 sticker: pouch
 pubDate: 2026-12-01T10:20:00Z
+updatedDate: 2026-12-02T07:40:00Z
+image: /photos/kto-insadong.webp
 ---
 The suitcase always comes home fuller than it left. Here's what I tell friends to buy in Korea. 🛍️
 
@@ -31,6 +33,22 @@ Where: any **supermarket** (cheaper than convenience stores). 👉 [Snacks to br
 13. **Mother-of-pearl** (자개) items and **hanji** (한지, Korean paper) crafts from **Insadong**.
 14. **Traditional teas** (유자차 yuja tea, 보리차 barley tea).
 15. **A small hanbok accessory**: a norigae (노리개) charm.
+
+## Gifts by person (and budget)
+
+| For | Gift | Budget | Where |
+|---|---|---|---|
+| Colleagues | Choco Pie, Pepero, sheet masks | Under ₩2,000 each | Supermarket, Olive Young |
+| Parents | Red ginseng, yuja tea, a hanji or mother-of-pearl item | ₩20,000–60,000 | Insadong, department store |
+| Best friend | Lip tint + sunscreen + character socks | ₩30,000 | Olive Young, Myeongdong stalls |
+| K-pop fan | Album or pop-up goods | ₩15,000–50,000 | Record shops, pop-ups |
+| Yourself | Whatever fits in the suitcase 😄 | | |
+
+<img class="illus wide" src="/photos/kto-insadong.webp" alt="Ssamziegil in Insadong" width="680" height="453" loading="lazy" />
+
+*Ssamziegil in Insadong. Photo: Korea Tourism Organization / 이범수 (KOGL Type 1).*
+
+**Insadong** is the place for traditional gifts in Seoul: hanji paper, ceramics, tea and calligraphy brushes, with **Ssamziegil** as its spiral-shaped craft mall.
 
 ## Before you go home
 - **Tax refund**: show your passport when you pay; many shops refund on the spot. Keep receipts.

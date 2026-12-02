@@ -4,6 +4,7 @@ description: "The best Daiso Korea finds by category: travel, beauty, kitchen, h
 category: travel
 sticker: pouch
 pubDate: 2026-12-01T10:24:00Z
+updatedDate: 2026-12-02T07:40:00Z
 ---
 Daiso Korea sells almost everything for **₩1,000–5,000**. Here are my 20 favourites, by category. 🧺 👉 [Daiso basics](/posts/daiso-korea-guide/)
 
@@ -41,6 +42,12 @@ Daiso Korea sells almost everything for **₩1,000–5,000**. Here are my 20 fav
 - Big stores in **Myeongdong** and **Hongdae** have many floors; smaller stores are calmer.
 - Items sell out fast: if you like it, buy it.
 - Prices: **천 원** 1,000 · **이천 원** 2,000 · **삼천 원** 3,000 · **오천 원** 5,000.
+
+<div class="localtip">
+
+If you only buy three things: **photocard holders** (even if you’re not a fan, someone you know is), **compression bags** (for everything else you bought) and the **metal chopsticks and spoon set** (the most Korean souvenir for under ₩5,000).
+
+</div>
 
 <div class="kcorner">
 

@@ -4,6 +4,7 @@ description: "Koreans take scalp care seriously. A Korean explains K-beauty hair
 category: beauty
 sticker: beauty/beauty-girl
 pubDate: 2026-12-01T10:12:00Z
+updatedDate: 2026-12-02T07:40:00Z
 ---
 K-beauty isn't just skin. Korean hair care starts at the **scalp**. 💇
 
@@ -29,6 +30,25 @@ Scalp scrubs, scalp tonics and scalp scaling at salons are very popular in Korea
 | 이 사진처럼 해 주세요 | Like this photo, please |
 | 염색 | hair dye |
 | 펌 | perm |
+
+## Try a Korean head spa
+
+The **head spa** (헤드스파) has become one of the most popular beauty experiences for visitors: a scalp check with a camera, deep cleansing, a long scalp and shoulder massage and a treatment. Many salons in Gangnam, Hongdae and Seongsu now offer it in English. Book ahead: popular places fill up.
+
+## Getting a haircut in Korea
+
+- Koreans book salons on **Naver** (네이버 예약) or Kakao. Many salons also take Instagram DMs from foreigners.
+- Bring **two or three photos** of the style you want. Korean stylists are very good at copying a picture.
+- A cut usually includes a **shampoo**, sometimes a scalp massage. Perms and colour take a long time: plan half a day.
+- Tipping is **not** expected.
+
+<div class="localtip">
+
+Korean’s tip: if you want a K-drama hairstyle, search the actor’s name + **헤어** (hair) on Instagram, save a few photos and show them. “이 사진처럼 해 주세요” does the rest.
+
+</div>
+
+👉 More K-beauty: [Olive Young guide](/posts/olive-young-must-buys/) (hair treatments and scalp care aisle)
 
 <div class="kcorner">
 
