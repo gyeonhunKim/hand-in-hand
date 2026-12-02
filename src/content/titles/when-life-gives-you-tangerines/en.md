@@ -8,6 +8,7 @@ genres: ["Family", "Romance", "Period"]
 rating: 5
 spoilers: none
 verdict: "A whole life in 16 episodes. I cried for my parents. Then I called them."
+trailer: "4ECAaQkNAbc"
 description: "Spoiler-free When Life Gives You Tangerines review by a Korean: IU and Park Bo-gum in Jeju from the 1950s, what the Jeju dialect title means, and why every Korean family cried watching it."
 pubDate: 2026-12-08T05:30:00Z
 ---

@@ -8,6 +8,7 @@ genres: ["Legal", "Drama", "Comedy"]
 rating: 4.5
 spoilers: none
 verdict: "The warmest drama I know. You'll start greeting friends with 'Woo to the Young to the Woo'."
+trailer: "MxeXECe2t-c"
 description: "Spoiler-free Extraordinary Attorney Woo review by a Korean: Park Eun-bin as an autistic genius lawyer, whales, gimbap, the palindrome name, and the Korean jokes subtitles can't translate."
 pubDate: 2026-12-02T05:30:00Z
 ---

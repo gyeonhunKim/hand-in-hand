@@ -20,6 +20,8 @@ const titles = defineCollection({
     spoilers: z.enum(['none', 'light', 'full']).default('none'), // shown in the page title
     // A free-licensed photo (e.g. Wikimedia Commons) shown on the review, always with credit.
     photo: z.object({ src: z.string(), caption: z.string(), credit: z.string(), url: z.string().url() }).optional(),
+    // YouTube video id of an OFFICIAL trailer (Netflix / broadcaster channel only), embedded instead of a poster.
+    trailer: z.string().regex(/^[\w-]{11}$/).optional(),
     description: z.string(),           // for search engines
     pubDate: z.coerce.date(),
     updatedDate: z.coerce.date().optional(),

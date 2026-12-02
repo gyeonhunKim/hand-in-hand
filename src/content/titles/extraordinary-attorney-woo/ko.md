@@ -8,6 +8,7 @@ genres: ["법정", "드라마", "코미디"]
 rating: 4.5
 spoilers: none
 verdict: "내가 아는 가장 따뜻한 드라마. 인사할 때마다 '우투더영투더우' 하게 돼요."
+trailer: "MxeXECe2t-c"
 description: "유럽 사는 한국인의 이상한 변호사 우영우 리뷰 (스포 없음). 외국인 친구에게 설명해 줄 고래, 김밥, 회문 이름."
 pubDate: 2026-12-02T05:30:00Z
 ---
