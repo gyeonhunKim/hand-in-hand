@@ -40,6 +40,13 @@ jobs:
           node-version: 22
           cache: npm
 
+      - name: Restore festival data (keeps the photo lookup cache between runs)
+        uses: actions/cache@v4
+        with:
+          path: src/data/festivals.json
+          key: festivals-${{ github.run_id }}
+          restore-keys: festivals-
+
       - name: Build the site
         run: |
           npm ci
@@ -51,7 +58,7 @@ jobs:
           (cd tools && python3 make_social_pack.py)  # weekly Instagram/TikTok pack at /social/
           (cd tools && python3 make_pins.py)         # 2:3 Pinterest images for /pinterest.xml
           python3 tools/fetch_news.py || true   # latest K-news headlines (links only)
-          TOURAPI_KEY="${{ secrets.TOURAPI_KEY }}" python3 tools/fetch_festivals.py || true   # festivals from KTO TourAPI
+          TOURAPI_KEY="${{ secrets.TOURAPI_KEY }}" TOURAPI_EN_KEY="${{ secrets.TOURAPI_EN_KEY }}" python3 tools/fetch_festivals.py || true   # festivals from KTO TourAPI
           SITE_URL="https://$DOMAIN" BASE_PATH=/ npm run build
 
       - name: Set up SSH
