@@ -176,6 +176,26 @@ for (const r of await getTitles(lang)) index[href(lang, `title/${r.id.split('/')
     }).catch(() => {});
   }
 </script>
+
+<!-- Owner-only: today's visitors. Shown only in a browser that has logged in to /admin/ (the token stays in that browser). -->
+<a id="ownerstats" class="ownerstats" href="/admin/" hidden></a>
+<script is:inline define:vars={{ ko: lang === 'ko' }}>
+  (async () => {
+    const token = localStorage.getItem('kchingu-admin-keep'); if (!token) return;
+    try {
+      const r = await fetch('/api/admin/stats?days=2', { headers: { 'X-Admin-Token': token } });
+      if (r.status === 401) { localStorage.removeItem('kchingu-admin-keep'); return; }
+      if (!r.ok) return;
+      const s = await r.json(); const day = (o) => new Date(Date.now() - o * 864e5).toISOString().slice(0, 10);
+      const by = Object.fromEntries((s.daily || []).map((d) => [d.day, d])); const t = by[day(0)] || { visitors: 0, views: 0 }, y = by[day(1)] || { visitors: 0, views: 0 };
+      const el = document.getElementById('ownerstats');
+      el.innerHTML = ko ? `👀 오늘 <b>${t.visitors}</b>명 · 조회 ${t.views} <small>어제 ${y.visitors}명</small>` : `👀 Today <b>${t.visitors}</b> visitors · ${t.views} views <small>yesterday ${y.visitors}</small>`;
+      el.title = ko ? '나만 보여요 (관리자 로그인한 브라우저)' : 'Only you can see this (browser logged in to admin)';
+      el.hidden = false;
+    } catch (e) {}
+  })();
+</script>
+
 <style>
   .stickers { display:flex; flex-wrap:wrap; gap:6px; margin-top:18px; }
   .stickers img { width:58px; height:58px; object-fit:contain; transform: rotate(var(--r)); animation: bob 4s ease-in-out var(--d) infinite; filter: drop-shadow(0 3px 6px rgba(60,30,60,.12)); }
@@ -243,4 +263,6 @@ for (const r of await getTitles(lang)) index[href(lang, `title/${r.id.split('/')
   .planlink { display:flex; align-items:center; gap:12px; margin-top:12px; padding:12px 16px; border-radius:14px; background:#fff0f3; border:1px solid #ffc9d4; color:var(--text); text-decoration:none; font-size:1.3rem; }
   .planlink span { display:flex; flex-direction:column; flex:1; } .planlink strong { font-size:1rem; } .planlink small { color:var(--muted); font-size:.85rem; }
   .planlink:hover { border-color:var(--accent); }
+  .ownerstats { position:fixed; left:14px; bottom:14px; z-index:50; padding:8px 14px; border-radius:999px; background:#111; color:#fff; font-size:.88rem; text-decoration:none; box-shadow:0 6px 18px rgba(0,0,0,.25); }
+  .ownerstats b { color:#ffd84d; } .ownerstats small { color:#bbb; margin-left:6px; }
 </style>
