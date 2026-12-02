@@ -41,7 +41,7 @@ const koAddr = (s: any, zone: string) => {
   return k;
 };
 const data = list.map((f) => ({
-  key: f.key, name: en ? f.en : f.ko, cover: `/covers/title-${f.review}.jpg`, photo: f.photo, guide: href(lang, `posts/${f.guide}/`),
+  key: f.key, name: en ? f.en : f.ko, cover: `/covers/title-${f.review}${en ? '' : '-ko'}.jpg`, photo: f.photo, guide: href(lang, `posts/${f.guide}/`),
   spots: f.spots.map((s: any) => { const z = zoneOf(s); return { name: en ? `${s.en}` : s.ko, ko: s.ko, area: en ? s.area_en : s.area_ko, zone: z, addr: koAddr(s, z), scene: en ? s.scene_en : s.scene_ko, tip: en ? s.tip_en : s.tip_ko }; }),
 }));
 const bold = (x: any) => (/\*\*(.+?)\*\*/.exec(en ? x.en : x.ko)?.[1] ?? '').replace(/\s*\(.*?\)\s*/g, ' ').trim();

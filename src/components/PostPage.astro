@@ -17,12 +17,13 @@ import AffiliateBox from './AffiliateBox.astro';
 import PostDeals from './PostDeals.astro';
 import LocalPicks from './LocalPicks.astro';
 import filmData from '../data/filming.json';
-import { ui, href, AUTHOR, SITE_NAME, type Lang, locale } from '../i18n/ui';
+import { ui, href, AUTHOR, SITE_NAME, type Lang, locale, localCover } from '../i18n/ui';
 import { postSlug, postHasTranslation, getPosts, postLangs } from '../lib/posts';
 interface Props { lang: Lang; post: any }
 const { lang, post } = Astro.props; const t = ui[lang]; const d = post.data;
 // Don't repeat the cover photo at the top when the article already shows it (with its credit) in the body.
 const showHero = d.image && !(post.body ?? '').includes(`src="${d.image}"`);
+const img = localCover(d.image, lang);
 const contentLang = post.id.split('/')[1];
 // Which regions' food & souvenirs to show under the article.
 const REGIONS: Record<string, string[]> = {
@@ -65,7 +66,7 @@ const jsonLd = {
   author: { '@type': 'Organization', name: AUTHOR }, publisher: { '@type': 'Organization', name: SITE_NAME },
 };
 ---
-<Base lang={lang} title={d.title} description={d.description} altPath={`posts/${slug}/`} langs={await postLangs(slug)} canonicalPath={fallback ? href('en', `posts/${slug}/`) : undefined} article={{ published: d.pubDate, section: d.category }} jsonLd={jsonLd} image={d.image ?? `${import.meta.env.BASE_URL}covers/${slug}-${contentLang}.jpg`}>
+<Base lang={lang} title={d.title} description={d.description} altPath={`posts/${slug}/`} langs={await postLangs(slug)} canonicalPath={fallback ? href('en', `posts/${slug}/`) : undefined} article={{ published: d.pubDate, section: d.category }} jsonLd={jsonLd} image={img ?? `${import.meta.env.BASE_URL}covers/${slug}-${contentLang}.jpg`}>
   <article class="post">
     <header class={`phead ${d.category}`}>
       <div>
@@ -74,7 +75,7 @@ const jsonLd = {
         <p class="muted">{fmt(d.pubDate)}{d.updatedDate && <> · {fmt(d.updatedDate)}</>}</p>
       </div>
     </header>
-    {showHero && <img class:list={['hero-image', { wide: d.category === 'travel' }]} src={d.image} alt={d.title} />}
+    {showHero && <img class:list={['hero-image', { wide: d.category === 'travel' }]} src={img} alt={d.title} />}
     {lang === 'en' && <QuickAnswer slug={slug} part="summary" />}
     {place && (
       <aside class="where">
@@ -123,7 +124,7 @@ const jsonLd = {
     {['dramas', 'idols', 'music'].includes(d.category) && (
       <a class="hubcta" href={href(lang, 'filming-locations/')}>🎬 <span><strong>{lang === 'ko' ? 'K-드라마 실제 촬영지 지도' : 'Visit the real K-drama filming locations'}</strong><small>{lang === 'ko' ? '도깨비, 선재 업고 튀어, 눈물의 여왕… 주소와 가는 법' : 'Goblin, Lovely Runner, Queen of Tears… addresses and how to get there'}</small></span> →</a>
     )}
-    <ShareBar lang={lang} title={d.title} image={d.image ?? `${import.meta.env.BASE_URL}covers/${slug}-${contentLang}.jpg`} />
+    <ShareBar lang={lang} title={d.title} image={img ?? `${import.meta.env.BASE_URL}covers/${slug}-${contentLang}.jpg`} />
     <Support lang={lang} />
     <Engagement lang={lang} />
   </article>

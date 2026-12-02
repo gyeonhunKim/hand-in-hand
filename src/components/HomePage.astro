@@ -79,7 +79,7 @@ for (const r of await getTitles(lang)) index[href(lang, `title/${r.id.split('/')
       <div class="frow">
         {filming.map((f) => (
           <a class="fcard" href={href(lang, `posts/${f.guide}/`)}>
-            <img src={`/covers/title-${f.review}.jpg`} alt="" loading="lazy" width="1200" height="630" />
+            <img src={`/covers/title-${f.review}${en ? '' : '-ko'}.jpg`} alt="" loading="lazy" width="1200" height="630" />
             <span><strong>{en ? f.en : f.ko}</strong><small>📍 {en ? f.region_en : f.region_ko}</small></span>
           </a>
         ))}

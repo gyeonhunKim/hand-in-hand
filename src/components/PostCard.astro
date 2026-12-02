@@ -1,5 +1,5 @@
 ---
-import { ui, href, type Lang, locale } from '../i18n/ui';
+import { ui, href, type Lang, locale, localCover } from '../i18n/ui';
 import { postSlug } from '../lib/posts';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -8,7 +8,7 @@ const { lang, post, badge } = Astro.props; const t = ui[lang]; const d = post.da
 const slug = postSlug(post.id);
 const contentLang = post.id.split('/')[1];
 const gen = `covers/${slug}-${contentLang}-card.jpg`;
-const cover = d.image ?? (fs.existsSync(path.join(process.cwd(), 'public', gen)) ? `${import.meta.env.BASE_URL}${gen}` : null);
+const cover = localCover(d.image, lang) ?? (fs.existsSync(path.join(process.cwd(), 'public', gen)) ? `${import.meta.env.BASE_URL}${gen}` : null);
 const now = process.env.SITE_NOW ? new Date(process.env.SITE_NOW) : new Date();
 const isNew = now.getTime() - d.pubDate.getTime() < 3 * 86_400_000;
 const fmt = (x: Date) => x.toLocaleDateString(locale(lang), { month: 'short', day: 'numeric' });

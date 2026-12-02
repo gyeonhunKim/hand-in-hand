@@ -32,7 +32,8 @@ def fit(d, text, path, maxw, hi, lo=28):
         if d.textlength(text, font=f) <= maxw: return f, s
     return ImageFont.truetype(path, lo), lo
 
-def keyart(out, slug, korean, english, label, genres=(), rating=None, year=None, W=1200, H=630):
+def keyart(out, slug, korean, english, label, genres=(), rating=None, year=None, W=1200, H=630, primary='ko'):
+    """primary='en': English title big, Korean small (English pages). primary='ko': Korean big, English small."""
     hue, hue2 = hues(slug, list(genres))
     im = Image.new('RGB', (W, H), (10, 10, 15))
     glow = Image.new('RGB', (W, H), (10, 10, 15)); g = ImageDraw.Draw(glow)
@@ -53,12 +54,18 @@ def keyart(out, slug, korean, english, label, genres=(), rating=None, year=None,
     d.rounded_rectangle((pad, pad, pad + 50, pad + 50), radius=9, fill=(229, 9, 20))
     d.text((pad + 25, pad + 26), 'K', font=ImageFont.truetype(BLACK, 36), fill='white', anchor='mm')
     d.text((pad + 68, pad + 26), '  '.join(label.upper()), font=ImageFont.truetype(BOLD, 22), fill=(255, 255, 255, 220), anchor='lm')
-    fk, sk = fit(d, korean, BLACK, W - 2 * pad, int(H * .26))
     ky = int(H * .64)
-    d.text((pad, ky), korean, font=fk, fill='white', anchor='ls')
-    if english:
-        fe, _ = fit(d, ' '.join(english.upper()), BOLD, W - 2 * pad, 34, 18)
-        d.text((pad, ky + 66), ' '.join(english.upper()), font=fe, fill=(255, 255, 255, 220), anchor='ls')
+    if primary == 'en' and english:
+        fe, _ = fit(d, english, BLACK, W - 2 * pad, int(H * .17), 40)
+        d.text((pad, ky), english, font=fe, fill='white', anchor='ls')
+        fk, _ = fit(d, korean, BOLD, W - 2 * pad, 44, 24)
+        d.text((pad, ky + 62), korean, font=fk, fill=(255, 255, 255, 225), anchor='ls')
+    else:
+        fk, sk = fit(d, korean, BLACK, W - 2 * pad, int(H * .21))
+        d.text((pad, ky), korean, font=fk, fill='white', anchor='ls')
+        if english:
+            fe, _ = fit(d, ' '.join(english.upper()), BOLD, W - 2 * pad, 38, 18)
+            d.text((pad, ky + 64), ' '.join(english.upper()), font=fe, fill=(255, 255, 255, 220), anchor='ls')
     x = pad; by = H - pad
     if rating is not None:
         r = f'★ {rating:g}'; fr = ImageFont.truetype(BLACK, 30); w = d.textlength(r, font=fr) + 32
@@ -76,14 +83,16 @@ def front(md):
 def titles():
     out = ROOT / 'public/covers'; out.mkdir(parents=True, exist_ok=True); n = 0
     for md in sorted((ROOT / 'src/content/titles').glob('*/en.md')):
-        slug = md.parent.name; dst = out / f'title-{slug}.jpg'
-        if dst.exists() and dst.stat().st_mtime > md.stat().st_mtime and '--force' not in sys.argv: continue
-        fm = front(md.read_text())
-        q = lambda k: fm.get(k, '').strip('"')
-        genres = re.findall(r'"([^"]+)"', fm.get('genres', ''))
-        en = re.sub(r'\s*\([^)]*\)\s*$', '', q('title'))
-        keyart(dst, slug, q('originalTitle'), en, {'drama': 'Drama', 'movie': 'Movie', 'variety': 'Variety'}.get(q('type'), q('type')),
-               genres, float(q('rating') or 0) if q('rating') else None, q('year')); n += 1
+        slug = md.parent.name
+        # title-<slug>.jpg: English title first (English pages); title-<slug>-ko.jpg: Korean title first (Korean pages)
+        for dst, primary in ((out / f'title-{slug}.jpg', 'en'), (out / f'title-{slug}-ko.jpg', 'ko')):
+            if dst.exists() and dst.stat().st_mtime > md.stat().st_mtime and '--force' not in sys.argv: continue
+            fm = front(md.read_text())
+            q = lambda k: fm.get(k, '').strip('"')
+            genres = re.findall(r'"([^"]+)"', fm.get('genres', ''))
+            en = re.sub(r'\s*\([^)]*\)\s*$', '', q('title'))
+            keyart(dst, slug, q('originalTitle'), en, {'drama': 'Drama', 'movie': 'Movie', 'variety': 'Variety'}.get(q('type'), q('type')),
+                   genres, float(q('rating') or 0) if q('rating') else None, q('year'), primary=primary); n += 1
     print(f'title key art: {n} made')
 
 if __name__ == '__main__':

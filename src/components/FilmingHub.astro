@@ -3,7 +3,7 @@
 import Base from '../layouts/Base.astro';
 import map from '../data/korea-map.json';
 import films from '../data/filming.json';
-import { href, type Lang } from '../i18n/ui';
+import { href, type Lang, localCover } from '../i18n/ui';
 import { getPosts } from '../lib/posts';
 interface Props { lang: Lang }
 const { lang } = Astro.props; const en = lang !== 'ko';
@@ -45,7 +45,7 @@ const lead = en ? 'Where your favourite K-dramas were really filmed, how to get 
     <div class="cards">
       {list.map((f) => (
         <a class="card" href={href(lang, `posts/${f.guide}/`)}>
-          <span class="pic"><img src={f.photo} alt="" loading="lazy" width="1200" height="630" />{!f.photo.startsWith('/covers/') && <img class="ka" src={`/covers/title-${f.review}.jpg`} alt="" loading="lazy" width="1200" height="630" />}</span>
+          <span class="pic"><img src={localCover(f.photo, lang)} alt="" loading="lazy" width="1200" height="630" />{!f.photo.startsWith('/covers/') && <img class="ka" src={`/covers/title-${f.review}${en ? '' : '-ko'}.jpg`} alt="" loading="lazy" width="1200" height="630" />}</span>
           <span class="body">
             <small>{en ? f.region_en : f.region_ko} · {f.spots.length} {en ? 'spots' : '곳'}</small>
             <strong>{en ? f.en : f.ko}</strong>

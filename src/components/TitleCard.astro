@@ -11,7 +11,7 @@ const slug = slugOf(entry.id);
    data-search={`${d.title} ${d.originalTitle} ${d.genres.join(' ')}`.toLowerCase()}
    data-type={d.type} data-services={services.join(' ')}>
   <div class="art">
-    {d.photo ? <img src={d.photo.src} alt="" loading="lazy" /> : <Cover slug={slug} title={d.title} originalTitle={d.originalTitle} year={d.year} type={t[d.type]} rating={d.rating} genres={d.genres} />}
+    {d.photo ? <img src={d.photo.src} alt="" loading="lazy" /> : <Cover lang={lang} slug={slug} title={d.title} originalTitle={d.originalTitle} year={d.year} type={t[d.type]} rating={d.rating} genres={d.genres} />}
   </div>
   <div class="card-top">
     <span class="type">{t[d.type]}</span><span class="year">{d.year}</span>

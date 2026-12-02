@@ -7,7 +7,7 @@ import ShareBar from './ShareBar.astro';
 import WordCard from './WordCard.astro';
 import SpeakScript from './SpeakScript.astro';
 import { getCollection } from 'astro:content';
-import { ui, AUTHOR, SITE_NAME, href, type Lang, locale } from '../i18n/ui';
+import { ui, AUTHOR, SITE_NAME, href, type Lang, locale, localCover } from '../i18n/ui';
 import { services, countries } from '../data/services';
 import { getAvailability, hasTranslation, slugOf, stars } from '../lib/titles';
 import films from '../data/filming.json';
@@ -34,11 +34,11 @@ const jsonLd = {
 };
 ---
 <Base lang={lang} title={`${d.title.startsWith(d.originalTitle) ? d.title : `${d.title} (${d.originalTitle})`} ${lang !== 'ko' ? 'Review' : '리뷰'} [${t.spoilers[d.spoilers as 'none']}] — ${lang !== 'ko' ? 'where to watch' : '어디서 보나'}`}
-      description={d.description} altPath={translated ? `title/${slug}/` : null} jsonLd={jsonLd} image={`/covers/title-${slug}.jpg`}>
+      description={d.description} altPath={translated ? `title/${slug}/` : null} jsonLd={jsonLd} image={`/covers/title-${slug}${lang === 'ko' ? '-ko' : ''}.jpg`}>
   <article>
     <p class="crumbs"><a href={href(lang)}>{t.reviews}</a> / {t[d.type]}</p>
     <div class="head">
-    <Cover slug={slug} title={d.title} originalTitle={d.originalTitle} year={d.year} type={t[d.type]} size="hero" rating={d.rating} genres={d.genres} />
+    <Cover lang={lang} slug={slug} title={d.title} originalTitle={d.originalTitle} year={d.year} type={t[d.type]} size="hero" rating={d.rating} genres={d.genres} />
     <div>
     <h1>{d.title} {!d.title.startsWith(d.originalTitle) && <span class="original">{d.originalTitle}</span>}</h1>
     <p class={`spoiler ${d.spoilers}`}>{d.spoilers === 'none' ? '✅' : '⚠️'} {t.spoilers[d.spoilers as 'none']}</p>
@@ -53,7 +53,7 @@ const jsonLd = {
 
     {filmLive && (
       <a class="filmlink" href={href(lang, `posts/${film.guide}/`)}>
-        <img src={film.photo} alt="" loading="lazy" width="160" height="100" />
+        <img src={localCover(film.photo, lang)} alt="" loading="lazy" width="160" height="100" />
         <span><small>🎬 {lang !== 'ko' ? 'Filming locations' : '촬영지'}</small><strong>{lang !== 'ko' ? `Visit the real ${d.title} locations` : `${d.originalTitle} 실제 촬영지 가는 법`}</strong><em>📍 {lang !== 'ko' ? film.region_en : film.region_ko} →</em></span>
       </a>
     )}

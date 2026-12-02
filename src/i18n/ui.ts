@@ -176,3 +176,7 @@ export function href(lang: Lang, path = '') {
   const clean = path.replace(/^\//, '');
   return `${base}${prefix}/${clean}`;
 }
+
+/** Title key art comes in two versions: English-first (title-<slug>.jpg) and Korean-first (title-<slug>-ko.jpg). */
+export const localCover = (src: string | undefined, lang: string) =>
+  src && lang === 'ko' && /^\/covers\/title-[^/]+\.jpg$/.test(src) && !src.endsWith('-ko.jpg') ? src.replace(/\.jpg$/, '-ko.jpg') : src;
