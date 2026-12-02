@@ -57,6 +57,11 @@ const more = (await getPosts(lang)).filter((p) => postSlug(p.id) !== slug)
     if (p.data.category === d.category) sc += 2; if (d.series && p.data.series === d.series) sc += 3; return { p, sc }; })
   .filter((x) => x.sc >= 2).sort((a, b) => b.sc - a.sc || +b.p.data.pubDate - +a.p.data.pubDate).slice(0, 3).map((x) => x.p);
 const fmt = (x: Date) => x.toLocaleDateString(locale(lang), { year: 'numeric', month: 'long', day: 'numeric' });
+// "Last updated": readers should see at a glance how fresh the information is (the site rebuilds every 3 hours).
+const lastMod: Date = d.updatedDate ?? d.pubDate;
+const nowMs = (process.env.SITE_NOW ? new Date(process.env.SITE_NOW) : new Date()).getTime();
+const ageDays = Math.max(0, Math.floor((nowMs - lastMod.getTime()) / 86_400_000));
+const ago = lang === 'ko' ? (ageDays === 0 ? '오늘' : `${ageDays}일 전`) : (ageDays === 0 ? 'today' : ageDays === 1 ? 'yesterday' : `${ageDays} days ago`);
 const topicHref = d.series === 'top5' ? href(lang, 'top5/') : d.category === 'learn' ? href(lang, 'learn/') : d.category === 'dramas' ? href(lang, 'dramas/') : href(lang, `topics/${d.category}/`);
 // Card slides made by tools/make_cards.py --site (public/ig/<slug>/01.jpg …)
 const cardDir = path.join(process.cwd(), 'public', 'ig', slug);
@@ -74,7 +79,11 @@ const jsonLd = {
       <div>
         <a class="cat" href={topicHref}>{d.series === 'top5' ? t.topics.top5 : t.topics[d.category as 'beauty']}</a>
         <h1>{d.title}</h1>
-        <p class="muted">{fmt(d.pubDate)}{d.updatedDate && <> · {fmt(d.updatedDate)}</>}</p>
+        <p class="muted dates">
+          {lang === 'ko' ? '작성' : 'Published'} <time datetime={d.pubDate.toISOString()}>{fmt(d.pubDate)}</time>
+          {d.updatedDate && <> · 🔄 {lang === 'ko' ? '업데이트' : 'Updated'} <time datetime={d.updatedDate.toISOString()}>{fmt(d.updatedDate)}</time></>}
+          {ageDays <= 14 && <span class="fresh">{lang === 'ko' ? `최신 · ${ago}` : `Fresh · ${ago}`}</span>}
+        </p>
       </div>
     </header>
     {showHero && <img class:list={['hero-image', { wide: d.category === 'travel' }]} src={img} alt={d.title} />}
@@ -127,6 +136,7 @@ const jsonLd = {
     {['dramas', 'idols', 'music'].includes(d.category) && (
       <a class="hubcta" href={href(lang, 'filming-locations/')}>🎬 <span><strong>{lang === 'ko' ? 'K-드라마 실제 촬영지 지도' : 'Visit the real K-drama filming locations'}</strong><small>{lang === 'ko' ? '도깨비, 선재 업고 튀어, 눈물의 여왕… 주소와 가는 법' : 'Goblin, Lovely Runner, Queen of Tears… addresses and how to get there'}</small></span> →</a>
     )}
+    <p class="lastmod">🕒 {lang === 'ko' ? '마지막 업데이트' : 'Last updated'}: <time datetime={lastMod.toISOString()}>{fmt(lastMod)}</time> ({ago}). {lang === 'ko' ? '가격, 운영 시간, 교통 정보는 바뀔 수 있으니 방문 전에 한 번 더 확인하세요.' : 'Prices, opening hours and transport can change, so double-check before you go.'}</p>
     <ShareBar lang={lang} title={d.title} image={img ?? `${import.meta.env.BASE_URL}covers/${slug}-${contentLang}.jpg`} />
     <Support lang={lang} />
     <Engagement lang={lang} />
@@ -255,4 +265,6 @@ const jsonLd = {
   .hubcta { display:flex; align-items:center; gap:12px; margin:22px 0; padding:14px 18px; border-radius:16px; background:#0a0a0f; color:#fff; text-decoration:none; font-size:1.3rem; }
   .hubcta span { display:flex; flex-direction:column; flex:1; } .hubcta strong { font-size:1rem; } .hubcta small { color:#ccc; font-size:.85rem; }
   .hubcta:hover { outline:2px solid var(--accent); }
+  .dates .fresh { display:inline-block; margin-left:8px; padding:1px 8px; border-radius:999px; background:#e7f8ee; color:#137a3a; font-size:.78rem; font-weight:800; }
+  .lastmod { margin:22px 0 8px; font-size:.82rem; color:var(--muted); }
 </style>
