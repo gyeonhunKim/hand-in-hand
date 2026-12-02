@@ -16,5 +16,6 @@ export const POST_STAYS: Record<string, string[]> = {
   'itaewon-class-filming-locations': ['seoul'], 'lovely-runner-filming-locations': ['suwon'], 'queen-of-tears-filming-locations': ['mungyeong'],
   'crash-landing-on-you-filming-locations': ['chungju'], 'squid-game-filming-locations': ['seoul'], 'the-glory-filming-locations': ['cheongju', 'gangneung'],
   'vincenzo-filming-locations': ['seoul'], 'parasite-filming-locations': ['seoul'], 'kdrama-filming-locations-korea': ['gangneung', 'jeju', 'busan'],
+  'hungary-notes-budapest-night-view': ['budapest'], 'hungary-notes-3-surprises': ['budapest'],
   'top5-cities-to-visit-in-korea': ['seoul', 'busan', 'gyeongju', 'jeonju', 'jeju'], 'korea-cherry-blossom-guide': ['seoul', 'busan'],
 };

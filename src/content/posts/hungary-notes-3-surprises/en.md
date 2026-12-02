@@ -62,7 +62,7 @@ I expected a mild European climate. No. Hungary is far from the sea, so **winter
 - At crossings, cars will stop for you, so walk with confidence, but **mind the trams**.
 - Check the **season** before packing. “It’s Europe, it’ll be mild” is a trap.
 
-Next Hungary Note: the places in Budapest I take my friends to.
+Next Hungary Note: [the Budapest night walk I take every friend on](/posts/hungary-notes-budapest-night-view/)
 
 ## More
 
