@@ -1,0 +1,22 @@
+# KChingu (kchingu.net) — notes for Claude
+
+Korea travel site for foreigners, EN + KO. Core: **K-drama filming locations**, Korea travel (Seoul/Busan/Jeju boards), trip planner, Europe angle (owner is a Korean living in Budapest). Owner talks in Korean; answer in Korean, short.
+
+## Stack
+- Astro static site. Posts: `src/content/posts/<slug>/{en,ko}.md` (both languages). Reviews: `src/content/titles/`.
+- Scheduling: posts with a future `pubDate` go live automatically (CI rebuilds every 3 h). Use a pubDate in the past to publish now.
+- Deploy: push to `main` → GitHub Actions → Hetzner (Caddy). API: `api/KChingu.Api` (.NET, SQLite: comments, reactions, stats).
+- CI generates `public/covers`, `public/pins` (gitignored): `tools/make_covers.py`, `tools/keyart.py` (title art: `title-<slug>.jpg` EN-first, `-ko.jpg` KO-first; use `localCover()`).
+- Data: `src/data/filming.json` (filming guides → hub, map, planner), `local-picks.json` (eat/buy), `stays.json` + `src/lib/stays.ts` (hotel links), `post-deals.json` (Klook etc.), `kto-credits.json` (photo credits).
+- Pages: `/filming-locations/`, `/trip-planner/`, `/seoul|busan|jeju/`, `/from-europe/`, `/admin/` (token).
+
+## Rules
+- Photos: only Korea Tourism Organization **KOGL Type 1** (credit "사진: 한국관광공사 / 이름 (공공누리 제1유형)" / "Photo: Korea Tourism Organization / name (KOGL Type 1)"), owner's own `kc-*` photos, Pixabay. No posters, stills, celebrity photos, watermarked stock. Check that photo matches caption.
+- Facts: verify locations/addresses by search; say "check before you go" for hours/prices. No invented personal experiences; fictional guides must be labelled.
+- No owner name on the site. Never put tokens/secrets in chat or code.
+- Affiliate links via Travelpayouts Drive (auto-converts joined programs); mark with "광고 · 제휴 링크" and rel="sponsored". Agoda/Booking not approved yet (traffic too low).
+- Before commit: `npm run build` + internal link check (no links to unpublished posts). Commit to `main`, `git pull --rebase && git push`.
+
+## Related
+- Owner's GitHub blog: `gyeonhunKim/hungary-dev-blo` (Astro, GitHub Pages, "부업 개발일지" + Hungary life). Short promo posts there link to KChingu with utm tags.
+- Promo assets: `tools/make_shorts.py` (vertical videos), `tools/make_carousels.py` (Instagram) → `social/` (gitignored).
