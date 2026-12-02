@@ -1,0 +1,80 @@
+---
+/**
+ * "Festivals in Korea" page: what's on now and coming up, from the Korea Tourism Organization's TourAPI.
+ * Data: src/data/festivals.json, refreshed on every deploy by tools/fetch_festivals.py (needs the TOURAPI_KEY secret).
+ * Photos are shown only when TourAPI marks them KOGL Type 1. With no data yet the page is noindex.
+ */
+import Base from '../layouts/Base.astro';
+import { href, type Lang } from '../i18n/ui';
+import data from '../data/festivals.json';
+interface Props { lang: Lang }
+const { lang } = Astro.props; const en = lang !== 'ko';
+type F = { id: string; title: string; addr: string; start: string; end: string; img: string };
+const list: F[] = ((data as any)[en ? 'en' : 'ko'] ?? []) as F[];
+const kst = new Date(Date.now() + 9 * 3600_000).toISOString().slice(0, 10);
+const now = list.filter((f) => f.start <= kst && f.end >= kst);
+const soon = list.filter((f) => f.start > kst);
+const fmt = (d: string) => new Date(d + 'T00:00:00Z').toLocaleDateString(en ? 'en-GB' : 'ko-KR', { day: 'numeric', month: 'short', timeZone: 'UTC' });
+const range = (f: F) => (f.start === f.end ? fmt(f.start) : `${fmt(f.start)} – ${fmt(f.end)}`);
+const updated = (data as any).updated ? String((data as any).updated).slice(0, 10) : '';
+const L = en ? {
+  title: 'Festivals in Korea Now and Coming Up (Updated Automatically) | KChingu',
+  desc: 'Festivals and events in Korea happening now and in the next two months: dates and places from the Korea Tourism Organization, updated automatically.',
+  h1: 'Festivals in Korea', lead: 'What’s on right now and what’s coming up, from the Korea Tourism Organization’s official data. Updated automatically.',
+  now: '🎉 On now', soon: '🗓️ Coming up', empty: 'The festival list is being set up. Check back soon!',
+  note: 'Dates come from the Korea Tourism Organization and can change: check the official festival site before you go.',
+  credit: 'Data and photos: Korea Tourism Organization (KOGL Type 1)', updatedL: 'Updated',
+  cta: 'Tours, tickets and day trips in Korea', planner: 'Plan your Korea trip →',
+} : {
+  title: '지금 열리는 한국 축제와 다가오는 축제 (자동 업데이트) | KChingu',
+  desc: '지금 열리고 있는 축제와 앞으로 두 달 안에 열리는 한국 축제. 한국관광공사 공식 데이터로 날짜와 장소를 자동 업데이트해요.',
+  h1: '한국 축제 캘린더', lead: '지금 열리는 축제와 곧 열릴 축제. 한국관광공사 공식 데이터로 자동 업데이트돼요.',
+  now: '🎉 지금 열리는 축제', soon: '🗓️ 곧 열리는 축제', empty: '축제 목록을 준비하고 있어요. 곧 다시 와 주세요!',
+  note: '날짜는 한국관광공사 데이터이며 바뀔 수 있어요. 가기 전에 축제 공식 사이트에서 확인하세요.',
+  credit: '데이터·사진: 한국관광공사 (공공누리 제1유형)', updatedL: '업데이트',
+  cta: '한국 투어·입장권·당일 여행', planner: '한국 여행 계획하기 →',
+};
+---
+<Base lang={lang} title={L.title} description={L.desc} altPath="festivals/" noindex={list.length === 0}>
+  <h1>{L.h1}</h1>
+  <p class="lead">{L.lead}</p>
+  {list.length === 0 && <p class="muted">{L.empty}</p>}
+  {[[L.now, now], [L.soon, soon]].map(([h, items]) => (items as F[]).length > 0 && (
+    <section>
+      <h2>{h as string}</h2>
+      <div class="fgrid">
+        {(items as F[]).map((f) => (
+          <article class="fcard">
+            {f.img && <img src={f.img} alt={f.title} loading="lazy" referrerpolicy="no-referrer" />}
+            <div class="fb">
+              <p class="fd">{range(f)}</p>
+              <h3>{f.title}</h3>
+              {f.addr && <p class="fa">📍 {f.addr}</p>}
+            </div>
+          </article>
+        ))}
+      </div>
+    </section>
+  ))}
+  <aside class="fcta">
+    <a href="https://www.klook.com/en-US/destination/co1010-south-korea/" target="_blank" rel="sponsored noopener">🎟️ {L.cta}</a>
+    <a href={href(lang, 'trip-planner/')}>{L.planner}</a>
+    <p class="small muted">{en ? 'Ad · Affiliate link' : '광고 · 제휴 링크'}</p>
+  </aside>
+  <p class="small muted">{L.note}</p>
+  <p class="small muted">{L.credit}{updated && ` · ${L.updatedL} ${updated}`}</p>
+</Base>
+<style>
+  .lead { font-size:1.05rem; color: var(--muted); }
+  .fgrid { display:grid; grid-template-columns:repeat(auto-fill,minmax(240px,1fr)); gap:14px; }
+  .fcard { border-radius:16px; overflow:hidden; background:#fff; border:1px solid var(--line); box-shadow: var(--shadow); }
+  .fcard img { width:100%; aspect-ratio:4/3; object-fit:cover; display:block; }
+  .fb { padding:12px 14px; }
+  .fd { margin:0; font-weight:700; color: var(--accent); font-size:.9rem; }
+  .fcard h3 { margin:4px 0; font-size:1.02rem; line-height:1.35; }
+  .fa { margin:0; font-size:.85rem; color: var(--muted); }
+  .fcta { margin:28px 0 12px; padding:14px 16px; border-radius:16px; background: var(--bg2, #f4f1ee); display:flex; flex-wrap:wrap; gap:10px 18px; align-items:center; }
+  .fcta a { font-weight:700; }
+  .fcta p { flex-basis:100%; margin:0; }
+  .small { font-size:.8rem; }
+</style>

@@ -8,10 +8,11 @@ Korea travel site for foreigners, EN + KO. Core: **K-drama filming locations**, 
 - Deploy: push to `main` → GitHub Actions → Hetzner (Caddy). API: `api/KChingu.Api` (.NET, SQLite: comments, reactions, stats).
 - CI generates `public/covers`, `public/pins` (gitignored): `tools/make_covers.py`, `tools/keyart.py` (title art: `title-<slug>.jpg` EN-first, `-ko.jpg` KO-first; use `localCover()`).
 - Data: `src/data/filming.json` (filming guides → hub, map, planner), `local-picks.json` (eat/buy), `stays.json` + `src/lib/stays.ts` (hotel links), `post-deals.json` (Klook etc.), `kto-credits.json` (photo credits).
+- Festivals: `/festivals/` from KTO TourAPI via `tools/fetch_festivals.py` (CI secret `TOURAPI_KEY`; only KOGL Type 1 images).
 - Pages: `/filming-locations/`, `/trip-planner/`, `/seoul|busan|jeju/`, `/from-europe/`, `/admin/` (token).
 
 ## Rules
-- Photos: only Korea Tourism Organization **KOGL Type 1** (credit "사진: 한국관광공사 / 이름 (공공누리 제1유형)" / "Photo: Korea Tourism Organization / name (KOGL Type 1)"), owner's own `kc-*` photos, Pixabay. No posters, stills, celebrity photos, watermarked stock. Check that photo matches caption.
+- Photos: only Korea Tourism Organization **KOGL Type 1** (credit "사진: 한국관광공사 / 이름 (공공누리 제1유형)" / "Photo: Korea Tourism Organization / name (KOGL Type 1)"), owner's own `kc-*` photos, Pixabay, Unsplash, Pexels (free licence; check each photo's licence page, no watermarks; credit the photographer anyway, e.g. "Photo: Name / Unsplash"). No posters, stills, celebrity photos, watermarked stock. Check that photo matches caption.
 - Facts: verify locations/addresses by search; say "check before you go" for hours/prices. No invented personal experiences; fictional guides must be labelled.
 - No owner name on the site. Never put tokens/secrets in chat or code.
 - Affiliate links via Travelpayouts Drive (auto-converts joined programs); mark with "광고 · 제휴 링크" and rel="sponsored". Agoda/Booking not approved yet (traffic too low).

@@ -51,6 +51,7 @@ jobs:
           (cd tools && python3 make_social_pack.py)  # weekly Instagram/TikTok pack at /social/
           (cd tools && python3 make_pins.py)         # 2:3 Pinterest images for /pinterest.xml
           python3 tools/fetch_news.py || true   # latest K-news headlines (links only)
+          TOURAPI_KEY="${{ secrets.TOURAPI_KEY }}" python3 tools/fetch_festivals.py || true   # festivals from KTO TourAPI
           SITE_URL="https://$DOMAIN" BASE_PATH=/ npm run build
 
       - name: Set up SSH
