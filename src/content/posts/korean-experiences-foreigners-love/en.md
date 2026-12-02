@@ -4,6 +4,7 @@ description: "The Korean experiences foreign visitors rave about: hanbok photos,
 category: travel
 sticker: hanbok
 pubDate: 2026-12-04T07:00:00Z
+image: /photos/kto-hanbok-spring.webp
 ---
 Sights are great, but what foreign friends talk about years later are the **experiences**: the night in a Korean sauna, the karaoke room at 2 a.m., the moment someone told them their "season colour". Here are the 15 they love most. ✨
 

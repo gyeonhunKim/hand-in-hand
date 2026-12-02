@@ -4,6 +4,7 @@ description: "The Seoul restaurants and food streets foreign visitors love most:
 category: travel
 sticker: skewers
 pubDate: 2026-12-01T15:45:00Z
+image: /photos/kto-gwangjang-market.webp
 ---
 These are the places my foreign friends ask about, and the ones that keep appearing in travel videos, plus a few food streets where you can just walk in anywhere. Many are decades old and still loved by Koreans too. 🍜
 

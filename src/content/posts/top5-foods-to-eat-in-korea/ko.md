@@ -5,6 +5,7 @@ category: travel
 series: top5
 sticker: bibimbap
 pubDate: 2026-12-08T07:00:00Z
+image: /photos/kto-samgyeopsal.webp
 ---
 유럽에서도 한식을 먹을 수 있지만, 밤 9시 시끌벅적한 서울 식당에서 지글지글 굽는 고기와는 비교가 안 돼요. 외국인 친구가 한국에 오면 꼭 먹게 해 주는 다섯 가지와, 현지인처럼 주문하는 법이에요. 🍚
 

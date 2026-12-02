@@ -4,6 +4,7 @@ description: "한강에서 치맥, 한복 입고 고궁, 찜질방에서 하룻�
 category: travel
 sticker: flag
 pubDate: 2026-12-11T07:00:00Z
+image: /photos/kto-banpo-bridge.webp
 ---
 <img class="inline-sticker" src="/stickers/cat/party.webp" alt="" width="110" height="110" />
 

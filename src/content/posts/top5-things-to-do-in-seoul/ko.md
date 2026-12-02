@@ -5,6 +5,7 @@ category: travel
 series: top5
 sticker: palace
 pubDate: 2026-12-01T14:15:00Z
+image: /photos/kto-gyeongbokgung.webp
 ---
 <img class="inline-sticker" src="/stickers/cat/camera.webp" alt="" width="110" height="110" />
 

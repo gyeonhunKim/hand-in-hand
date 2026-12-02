@@ -5,6 +5,7 @@ category: travel
 series: top5
 sticker: bubbletea
 pubDate: 2026-12-07T07:00:00Z
+image: /photos/kto-seongsan.webp
 ---
 **Jeju** (제주) is the volcanic island off Korea's south coast, and where Koreans go on holiday and honeymoon. It's bigger than people expect, so don't try to see everything. Here are my five favourites. 🏝️
 

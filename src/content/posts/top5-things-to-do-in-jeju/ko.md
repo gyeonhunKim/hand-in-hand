@@ -5,6 +5,7 @@ category: travel
 series: top5
 sticker: bubbletea
 pubDate: 2026-12-07T07:00:00Z
+image: /photos/kto-seongsan.webp
 ---
 **제주**는 한반도 남쪽의 화산섬이자, 한국 사람들이 휴가와 신혼여행을 가는 곳이에요. 생각보다 커서 다 보려고 하면 안 돼요. 외국인 친구에게 추천하는 제 최애 다섯 가지예요. 🏝️
 

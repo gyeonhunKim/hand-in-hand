@@ -38,6 +38,9 @@ for md in sorted((ROOT / 'src/content/posts').glob('*/en.md')):
     m_ = re.search(r'<p class="muted"[^>]*>(?:Photo|사진): (.*?)</p>', md.read_text())
     credit = re.sub(r'<[^>]+>', '', m_.group(1)).replace(', via Wikimedia Commons', ', Wikimedia Commons') if m_ else ''
     credit = re.sub(r'\s*\([^)]*\)\s*$', '', credit)
+    if not credit and photo:  # KTO photos: "*Caption. Photo: Korea Tourism Organization / Name (KOGL Type 1).*" for the cover photo
+        k = re.search(r'src="' + re.escape(img) + r'"[^\n]*\n\n\*[^*\n]*?Photo: (Korea Tourism Organization / [^(*]+?) \(KOGL Type 1\)', md.read_text())
+        if k: credit = k.group(1).replace('Korea Tourism Organization', 'KTO') + ' (KOGL Type 1)'
     if photo and photo.exists(): photo_pin(fm, photo, dst, credit)
     else: card(fm, 1000, 1500, dst)
     n += 1

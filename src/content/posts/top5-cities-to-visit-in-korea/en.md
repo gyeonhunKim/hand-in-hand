@@ -5,6 +5,7 @@ category: travel
 series: top5
 sticker: tower
 pubDate: 2026-12-01T14:20:00Z
+image: /photos/korea-illustrated-map.webp
 ---
 Most visitors only see Seoul, and that's a shame. Korea is small (the KTX crosses it in under three hours), and each city feels completely different. Here are the five I'd send any friend to, in order. 🇰🇷
 

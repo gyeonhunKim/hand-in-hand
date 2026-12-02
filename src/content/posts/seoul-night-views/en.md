@@ -4,6 +4,7 @@ description: "Where to see Seoul at night: Namsan and N Seoul Tower, Naksan Park
 category: travel
 sticker: tower
 pubDate: 2026-12-01T20:30:00Z
+image: /photos/kto-seoul-night-river.webp
 ---
 <img class="inline-sticker" src="/stickers/cat/camera.webp" alt="" width="110" height="110" />
 

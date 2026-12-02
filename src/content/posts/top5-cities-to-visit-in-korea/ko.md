@@ -5,6 +5,7 @@ category: travel
 series: top5
 sticker: tower
 pubDate: 2026-12-01T14:20:00Z
+image: /photos/korea-illustrated-map.webp
 ---
 대부분의 외국인은 서울만 보고 돌아가요. 정말 아까워요. 한국은 작은 나라라 KTX로 3시간이면 끝에서 끝까지 가는데, 도시마다 분위기가 완전히 달라요. 외국인 친구에게 순서대로 추천하는 다섯 도시예요. 🇰🇷
 

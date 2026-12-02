@@ -4,6 +4,7 @@ description: "The Korean travel spots foreign visitors love most, from Gyeongbok
 category: travel
 sticker: palace
 pubDate: 2026-12-03T07:00:00Z
+image: /photos/kto-bukchon-roofs.webp
 ---
 These are the places that appear in almost every foreign visitor's photos. Most deserve it; a few are better with the right timing. Here's the list with my honest rating: ⭐⭐⭐ = don't miss, ⭐⭐ = worth it, ⭐ = only if you have time. 📸
 

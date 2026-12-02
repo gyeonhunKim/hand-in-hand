@@ -4,6 +4,7 @@ description: "A Korean's honest take on Seoul's most overrated tourist spots, li
 category: travel
 sticker: tower
 pubDate: 2026-12-01T14:40:00Z
+image: /photos/kto-hotteok.webp
 ---
 Every Seoul list has the same ten places. Some are worth it, some… less so. This isn't about bad places: it's about where **your limited time** gives you the most. Here's what I honestly tell friends, with a better alternative for each. 🙊
 

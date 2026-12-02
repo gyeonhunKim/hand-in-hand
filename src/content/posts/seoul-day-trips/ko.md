@@ -4,6 +4,7 @@ description: "수원 화성, 남이섬·가평, DMZ, 인천, 전주, 강릉, 에
 category: travel
 sticker: hanguk
 pubDate: 2026-12-05T07:00:00Z
+image: /photos/kto-hwaseong-night.webp
 ---
 서울에서 3~4일을 보낸 뒤 하루쯤 도시 밖으로 나가면 완전히 다른 한국이 보여요. 성곽, 섬, 바닷가 도시, 한옥마을까지. 모두 **서울에서 당일치기**로 갈 수 있어요. 🚆
 

@@ -4,6 +4,7 @@ description: "What to buy at a Korean pharmacy (약국): scar ointments, cooling
 category: travel
 sticker: hanguk
 pubDate: 2026-12-01T10:25:00Z
+updatedDate: 2026-12-02T06:30:00Z
 ---
 A Korean **약국** (*yakguk*, pharmacy) has a green cross sign and sells some things every Korean home has. 💊 *This is a cultural guide, not medical advice: ask the pharmacist, read the labels, and check your home country's rules for bringing medicine back.*
 
@@ -28,6 +29,33 @@ A Korean **약국** (*yakguk*, pharmacy) has a green cross sign and sells some t
 - Many medicines in Korea need a pharmacist, even simple ones; pharmacists are helpful and some speak English.
 - **Convenience stores** sell a small range of basic medicines (painkillers, digestives, plasters).
 - Late at night, look for pharmacies with a **"공공심야약국"** (late-night pharmacy) sign, or go to a hospital emergency room for anything serious.
+
+## What to buy, by situation
+
+| Situation | Ask for | Korean |
+|---|---|---|
+| Sore feet after 20,000 steps | Blister plasters, cooling patches | 물집 밴드, 쿨파스 |
+| Too much Korean BBQ | A digestive | 소화제 |
+| Big night of soju | A hangover drink (before or after) | 숙취해소제 |
+| Small cut or scrape | Wound ointment, plasters | 연고, 밴드 |
+| Dry throat from the heating | Throat lozenges | 목캔디 |
+| A cold coming on | Cold medicine (ask the pharmacist) | 감기약 |
+
+## How to find a pharmacy
+
+- Search **약국** on Naver Map or KakaoMap: there’s one on almost every block in the city.
+- Most close in the evening and on Sundays. Search **공공심야약국** for late-night public pharmacies.
+- For anything serious, go to a hospital emergency room (응급실) or call **1330**, the 24-hour Korea Travel Hotline (English, it can also interpret for you), or **119** in an emergency.
+
+## Pharmacy or Olive Young?
+
+**Olive Young** sells beauty products, vitamins and some health snacks, but not real medicine. For anything you swallow that treats symptoms, go to a **약국**. 👉 [Olive Young guide](/posts/olive-young-must-buys/)
+
+<div class="localtip">
+
+Korean habit: we buy a box of small vitamin drinks at the pharmacy and hand them out as a “thank you” to a taxi driver, a landlord or the guesthouse owner. Try it: people will smile.
+
+</div>
 
 <div class="kcorner">
 

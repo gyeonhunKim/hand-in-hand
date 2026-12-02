@@ -4,6 +4,7 @@ description: "Myeongdong, Hongdae, Jongno/Insadong, Gangnam, Seongsu or Dongdaem
 category: travel
 sticker: palace
 pubDate: 2026-12-01T13:05:00Z
+image: /photos/kto-hongdae.webp
 ---
 Seoul is huge: 25 districts and over 9 million people. Where you sleep changes your whole trip, because it decides how many subway changes you'll make every day. Here are the six areas I'd actually recommend to a friend, and who each one is for. 🏨
 

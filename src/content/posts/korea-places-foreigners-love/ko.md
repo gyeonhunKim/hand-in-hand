@@ -4,6 +4,7 @@ description: "경복궁, 북촌, 남산부터 남이섬, DMZ, 감천문화마을
 category: travel
 sticker: palace
 pubDate: 2026-12-03T07:00:00Z
+image: /photos/kto-bukchon-roofs.webp
 ---
 거의 모든 외국인 여행자 사진에 나오는 곳들이에요. 대부분은 그럴 만하고, 몇 곳은 시간대만 잘 고르면 훨씬 좋아요. 제 솔직한 평가와 함께 정리했어요: ⭐⭐⭐ = 꼭, ⭐⭐ = 가 볼 만함, ⭐ = 시간 있으면. 📸
 

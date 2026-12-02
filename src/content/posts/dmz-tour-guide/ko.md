@@ -4,6 +4,7 @@ description: "서울에서 가는 DMZ 투어. 외국인 친구에게 준비물, 
 category: travel
 sticker: flag
 pubDate: 2026-12-01T09:04:00Z
+image: /photos/kto-imjingak.webp
 ---
 
 **DMZ**(비무장지대)는 남한과 북한 사이의 경계 지역이에요. 서울에서 가장 인기 있는 당일치기 코스 중 하나이고, 한국에서 가장 마음이 무거워지는 곳이기도 해요. 🇰🇷

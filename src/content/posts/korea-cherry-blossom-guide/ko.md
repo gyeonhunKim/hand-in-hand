@@ -4,6 +4,7 @@ description: "봄에 한국 여행을 계획한다면? 제주, 부산, 경주, �
 category: travel
 sticker: hanbok
 pubDate: 2026-12-05T08:00:00Z
+image: /photos/kto-yeouido-cherry.webp
 ---
 한국의 봄은 **벚꽃**이에요. 분홍빛 거리, 피크닉, 그리고 어디서나 흘러나오는 "벚꽃 엔딩". 2027년 봄 여행을 계획하는 외국인 친구에게 시기 맞추는 법을 알려 주세요. 🌸
 

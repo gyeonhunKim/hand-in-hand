@@ -4,6 +4,7 @@ description: "Planning a spring trip to Korea? When cherry blossoms usually bloo
 category: travel
 sticker: hanbok
 pubDate: 2026-12-05T08:00:00Z
+image: /photos/kto-yeouido-cherry.webp
 ---
 Spring in Korea means **벚꽃** (*beotkkot*, cherry blossoms): pink streets, picnics and the song "Cherry Blossom Ending" playing everywhere. If you're planning a spring 2027 trip, here's how to time it. 🌸
 

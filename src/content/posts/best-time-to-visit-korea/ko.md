@@ -4,6 +4,7 @@ description: "벚꽃, 장마, 단풍, 겨울까지 외국인 친구가 한국 �
 category: travel
 sticker: flag
 pubDate: 2026-12-01T05:34:00Z
+image: /photos/kto-naejangsan.webp
 ---
 
 짧은 답: **4월**, 아니면 **10월 중순~11월 초**. 긴 답은 아래에 있어요. 🌸☀️🍁❄️

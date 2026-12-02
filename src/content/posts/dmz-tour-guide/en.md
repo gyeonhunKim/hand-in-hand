@@ -4,6 +4,7 @@ description: "Can you visit the DMZ? A Korean explains how DMZ tours from Seoul 
 category: travel
 sticker: flag
 pubDate: 2026-12-01T09:04:00Z
+image: /photos/kto-imjingak.webp
 ---
 The **DMZ** (비무장지대, Demilitarized Zone) is the border area between South and North Korea. It's one of the most popular day trips from Seoul, and one of the most emotional places in Korea. 🇰🇷
 

@@ -4,6 +4,7 @@ description: "명동교자 칼국수, 토속촌 삼계탕, 우래옥 냉면, 광
 category: travel
 sticker: skewers
 pubDate: 2026-12-01T15:45:00Z
+image: /photos/kto-gwangjang-market.webp
 ---
 외국인 친구들이 물어보는 곳, 여행 영상에 계속 나오는 곳, 그리고 아무 집에나 들어가도 되는 먹자골목까지 정리했어요. 대부분 수십 년 된 곳이라 한국 사람들도 여전히 사랑하는 곳이에요. 🍜
 

@@ -4,6 +4,7 @@ description: "경복궁, 창덕궁과 후원, 덕수궁, 창경궁, 경희궁. �
 category: travel
 sticker: palace
 pubDate: 2026-12-01T13:10:00Z
+image: /photos/pb-palace-halls.webp
 ---
 서울에는 **조선 왕조**(1392~1897)의 **궁궐 다섯 곳**이 지하철 몇 정거장 거리에 모여 있어요. 다섯 곳을 다 볼 필요는 없어요. 어떻게 고르고, 어떻게 하면 제대로 즐길 수 있는지 알려 드릴게요. 🏯
 

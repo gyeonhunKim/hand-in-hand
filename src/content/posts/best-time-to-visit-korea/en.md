@@ -4,6 +4,7 @@ description: "When is the best time to visit Korea? A Korean explains every seas
 category: travel
 sticker: flag
 pubDate: 2026-12-01T05:34:00Z
+image: /photos/kto-naejangsan.webp
 ---
 The short answer: **April** or **mid-October to early November**. The long answer: 🌸☀️🍁❄️
 

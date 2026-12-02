@@ -19,6 +19,8 @@ import { ui, href, AUTHOR, SITE_NAME, type Lang, locale } from '../i18n/ui';
 import { postSlug, postHasTranslation, getPosts, postLangs } from '../lib/posts';
 interface Props { lang: Lang; post: any }
 const { lang, post } = Astro.props; const t = ui[lang]; const d = post.data;
+// Don't repeat the cover photo at the top when the article already shows it (with its credit) in the body.
+const showHero = d.image && !(post.body ?? '').includes(`src="${d.image}"`);
 const contentLang = post.id.split('/')[1];
 const fallback = contentLang !== lang;  // extra language without a translation yet: English text
 const NOTE: Record<string, string> = { es: 'Este artículo aún no está traducido al español. Mientras tanto, aquí lo tienes en inglés.', id: 'Artikel ini belum diterjemahkan ke Bahasa Indonesia. Sementara ini, silakan baca versi bahasa Inggris.', vi: 'Bài viết này chưa được dịch sang tiếng Việt. Trong lúc chờ, bạn có thể đọc bản tiếng Anh.' };
@@ -50,7 +52,7 @@ const jsonLd = {
         <p class="muted">{fmt(d.pubDate)}{d.updatedDate && <> · {fmt(d.updatedDate)}</>}</p>
       </div>
     </header>
-    {d.image && <img class:list={['hero-image', { wide: d.category === 'travel' }]} src={d.image} alt={d.title} />}
+    {showHero && <img class:list={['hero-image', { wide: d.category === 'travel' }]} src={d.image} alt={d.title} />}
     {lang === 'en' && <QuickAnswer slug={slug} part="summary" />}
     {place && (
       <aside class="where">

@@ -5,6 +5,7 @@ category: travel
 series: top5
 sticker: squid
 pubDate: 2026-12-06T07:00:00Z
+image: /photos/kto-haeundae-capsule.webp
 ---
 **Busan** (부산) is Korea's second city and its biggest port: beaches, mountains, seafood and a famously direct local dialect. Two or three days are perfect. Here's what I'd do with a friend. 🌊
 

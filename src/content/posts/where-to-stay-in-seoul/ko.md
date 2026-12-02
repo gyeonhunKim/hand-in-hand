@@ -4,6 +4,7 @@ description: "명동, 홍대, 종로·인사동, 강남, 성수, 동대문. 지�
 category: travel
 sticker: palace
 pubDate: 2026-12-01T13:05:00Z
+image: /photos/kto-hongdae.webp
 ---
 서울은 정말 넓어요. 25개 구에 900만 명 넘게 살아요. 어디서 자느냐에 따라 매일 갈아타는 지하철 횟수가 달라져서 여행 전체가 달라져요. 친구에게 실제로 추천하는 여섯 지역과, 각각 누구에게 맞는지 정리했어요. 🏨
 

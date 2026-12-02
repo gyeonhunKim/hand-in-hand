@@ -4,6 +4,7 @@ description: "Which apps do you need in Korea? A Korean explains why Google Maps
 category: travel
 sticker: hanguk
 pubDate: 2026-12-01T05:31:00Z
+updatedDate: 2026-12-02T06:30:00Z
 ---
 Download these **before** you land. Trust me. 📱
 
@@ -39,6 +40,33 @@ What I tell my friends:
 - **Save addresses in Korean** (copy from the map app) to show taxi drivers.
 
 </div>
+
+## The cheat sheet
+
+| App | What for | English? | My tip |
+|---|---|---|---|
+| **Naver Map** | Directions, subway, buses, reviews | Yes | Save places with the ☆ before the trip |
+| **KakaoMap** | Directions, bus arrival times | Partly | Use its review scores to find restaurants: Kakao ratings are strict, so 4+ is really good |
+| **Papago** | Translation, menus | Yes | Camera mode for menus; voice mode for taxis |
+| **Kakao T** | Taxis | Yes | Register a foreign card before you land |
+| **Korail Talk / Korail website** | KTX tickets | Yes (website) | Book weekend and holiday trains early |
+| **KakaoTalk** | Messaging | Yes | Korean friends, shops and guesthouses all use it |
+
+## Set up before your flight (10 minutes)
+
+1. **Mobile data**: an eSIM or a local SIM. Everything above needs data.
+2. **Naver Map**: switch to English, save your hotel and the places you want to visit.
+3. **Papago**: download the Korean offline pack.
+4. **Kakao T**: sign up and add your card.
+5. **Screenshots**: your hotel address *in Korean*, for taxi drivers.
+
+<div class="localtip">
+
+Honest note: food delivery apps like Baemin are hard to use without a Korean phone number and payment. Ask your hotel or guesthouse to order for you, or eat out: that’s more fun anyway.
+
+</div>
+
+👉 Read next: [how Koreans find good restaurants (Kakao Map ratings)](/posts/how-koreans-find-good-restaurants/) · [getting around Korea](/posts/getting-around-korea/)
 
 <div class="kcorner">
 

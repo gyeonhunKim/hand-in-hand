@@ -4,6 +4,7 @@ description: "The ultimate Korea bucket list from a Korean: eat chimaek by the H
 category: travel
 sticker: flag
 pubDate: 2026-12-11T07:00:00Z
+image: /photos/kto-banpo-bridge.webp
 ---
 <img class="inline-sticker" src="/stickers/cat/party.webp" alt="" width="110" height="110" />
 

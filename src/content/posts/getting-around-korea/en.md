@@ -4,6 +4,7 @@ description: "How do you get from Incheon Airport to Seoul? How does T-money wor
 category: travel
 sticker: tower
 pubDate: 2026-12-01T05:32:00Z
+updatedDate: 2026-12-02T06:30:00Z
 ---
 Korean public transport is fast, clean and cheap. Here's how it works. 🚇
 
@@ -43,6 +44,30 @@ What I tell my friends:
 - **Use Kakao T for taxis.** You can see the price and route, and the driver gets your destination in Korean automatically.
 
 </div>
+
+## Which card or pass should you get?
+
+| Your trip | Best choice | Why |
+|---|---|---|
+| A few days, mostly Seoul | **T-money** or **WOWPASS** | Pay as you go; WOWPASS also works as a prepaid payment card |
+| Lots of subway and bus rides in Seoul | **Climate Card** (기후동행카드) short-term pass | Seoul’s unlimited-ride card has 1–7 day versions for visitors. Check which lines it covers: it’s for Seoul, not the airport express |
+| Several cities by train | **KORAIL PASS** (foreigners only) | Unlimited KTX rides for a set number of days |
+| One trip to Busan or Gangneung | A normal **KTX ticket** | Cheaper than a pass for a single return trip |
+
+## Mistakes I see foreigners make
+
+- **Not tapping out of the bus.** You lose the transfer discount on your next ride.
+- **Taking the subway at midnight.** Most lines stop running around midnight. After that it’s taxis (with a late-night surcharge) or night buses (N-numbered).
+- **Booking long-distance trains at the last minute** on holidays like **Seollal** and **Chuseok**: Koreans book those weeks ahead.
+- **Dragging two big suitcases through the subway.** Many stations have long stairs and transfers: take the airport limousine bus or a taxi on arrival day.
+- **Using Google Maps for directions.** It shows places but not proper routes in Korea. 👉 [Korea travel apps](/posts/korea-travel-apps/)
+
+## More practical guides
+
+- [Incheon Airport to Seoul: every option](/posts/incheon-airport-to-seoul/)
+- [Money in Korea: cards and cash](/posts/money-in-korea-cards-cash/)
+- [Gangneung K-drama day trip by KTX](/posts/gangneung-kdrama-day-trip/)
+- [Suwon K-drama day trip by subway](/posts/suwon-kdrama-day-trip/)
 
 <div class="kcorner">
 

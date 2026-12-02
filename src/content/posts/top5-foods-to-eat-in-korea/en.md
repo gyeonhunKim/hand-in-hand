@@ -5,6 +5,7 @@ category: travel
 series: top5
 sticker: bibimbap
 pubDate: 2026-12-08T07:00:00Z
+image: /photos/kto-samgyeopsal.webp
 ---
 You can eat Korean food in Europe, but it's not the same as a sizzling grill in a noisy Seoul restaurant at 9 p.m. These are the five meals I'd make sure any friend tries in Korea, and how to order them like a local. 🍚
 
