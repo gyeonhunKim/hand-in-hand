@@ -4,6 +4,7 @@ description: "A Korean's guide to K-pop shopping in Seoul: where to buy albums a
 category: travel
 sticker: tiger
 pubDate: 2026-12-01T10:26:00Z
+updatedDate: 2026-12-02T07:20:00Z
 ---
 For K-pop fans, Seoul is the mothership. Here's where to shop. 💿 👉 [Seoul K-pop places](/posts/seoul-kpop-places-guide/)
 
@@ -29,6 +30,30 @@ Big agencies run official stores and frequent **pop-up stores** (팝업스토어
 | 응원봉 | lightstick |
 | 팝업 | pop-up store |
 | 최애 | your bias |
+
+## How much to budget
+
+| Item | Roughly |
+|---|---|
+| Album (one version) | ₩15,000–25,000 |
+| Official lightstick | ₩40,000–60,000 |
+| Photocard holders, toploaders | A few thousand won at Daiso |
+| Pop-up goods | ₩10,000–50,000 per item |
+
+Prices vary by group and edition: use these to plan, not as exact prices.
+
+## Avoid fakes and bad deals
+
+- Buy lightsticks and goods at **official stores, pop-ups or the venue booth**. Street stalls in tourist areas often sell unofficial goods.
+- Check for the **hologram sticker** or official tag on goods.
+- Unsealed albums in second-hand shops may be missing the photocard: ask before paying.
+
+## Getting it home safely
+
+- Put photocards in **toploaders**, then flat in your hand luggage.
+- Albums are heavy: 5 albums can be over 2 kg. Leave space in your suitcase.
+
+👉 Plan the trip: [Seoul K-pop pilgrimage guide](/posts/seoul-kpop-places-guide/) (agencies, KWANGYA, music shows)
 
 <div class="kcorner">
 

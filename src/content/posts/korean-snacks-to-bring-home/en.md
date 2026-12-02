@@ -4,6 +4,7 @@ description: "Which Korean snacks should you bring home? A Korean picks 12 favou
 category: travel
 sticker: bibimbap
 pubDate: 2026-12-01T10:22:00Z
+updatedDate: 2026-12-02T07:20:00Z
 ---
 Your friends back home will ask: "What did you bring me?" Here's the answer. 🍪
 
@@ -27,6 +28,21 @@ Your friends back home will ask: "What did you bring me?" Here's the answer. �
 
 ## Customs (EU)
 Packaged snacks, noodles (without meat), seaweed and tea are fine. **Products containing meat or milk** (some ramyeon soup packets, milk candies) can be restricted when entering the EU. Check before you pack.
+
+## Gift combos that always work
+
+- **For the office**: a big box of **Choco Pie** or **Pepero** multipacks. Easy to share, travels well.
+- **For your family**: **seasoned laver** (조미김) multipacks and **yakgwa**: light, and loved by all ages.
+- **For your spice-loving friend**: a 5-pack of **Buldak** noodles. Watch them suffer happily. 🔥
+- **For yourself**: Honey Butter Chip and Turtle Chips, which you’ll eat before you get home.
+
+## Packing tips
+
+- Crisps get crushed: pack them **on top**, or buy the boxed versions.
+- Liquids and jars (yuja tea, sauces) go in your **checked luggage**.
+- Supermarkets sell snacks in boxes of 10–20, much cheaper per piece than convenience stores.
+
+👉 More shopping: [What to buy in Korea](/posts/what-to-buy-in-korea/) · [Daiso guide](/posts/daiso-korea-guide/)
 
 <div class="kcorner">
 
