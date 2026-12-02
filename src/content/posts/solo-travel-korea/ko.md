@@ -3,7 +3,7 @@ title: "외국인 친구에게 알려 주는 한국 혼자 여행: 안전할까,
 description: "한국 혼자 여행, 안전할까? 혼밥하기 좋은 식당, 숙소, 혼자 하기 좋은 체험, 여성 혼자 여행 팁, 꼭 저장할 긴급 번호까지 한국인이 정리했어요."
 category: travel
 sticker: hanguk
-pubDate: 2026-12-04T08:00:00Z
+pubDate: 2026-12-02T08:30:00Z
 ---
 <img class="inline-sticker" src="/stickers/cat/suitcase.webp" alt="" width="110" height="110" />
 
