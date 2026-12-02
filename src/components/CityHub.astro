@@ -1,0 +1,161 @@
+---
+/**
+ * City boards for Seoul, Busan and Jeju: everything about one city in one place.
+ * Quick facts, a Korean's top picks, filming locations in the city, food & souvenirs,
+ * "live like a local" culture (PC bang, noraebang, jjimjilbang…) and every guide about the city.
+ */
+import Base from '../layouts/Base.astro';
+import PostCard from './PostCard.astro';
+import LocalPicks from './LocalPicks.astro';
+import films from '../data/filming.json';
+import { getPosts, postSlug } from '../lib/posts';
+import { href, type Lang } from '../i18n/ui';
+interface Props { lang: Lang; city: 'seoul' | 'busan' | 'jeju' }
+const { lang, city } = Astro.props; const en = lang !== 'ko';
+const posts = await getPosts(lang);
+const live = new Set(posts.map((p: any) => postSlug(p.id)));
+const md = (s: string) => s.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/\[(.+?)\]\((\/[^)]*)\)/g, (_, t, u) => `<a href="${href(lang, u.replace(/^\//, ''))}">${t}</a>`);
+
+const CITY = {
+  seoul: {
+    name: ['Seoul', '서울'], photo: '/photos/kto-seoul-sunset-tower.webp', match: /seoul|itaewon|hongdae|myeongdong|gangnam|seongsu|insadong/i, regions: ['euljiro', 'noryangjin', 'itaewon'],
+    tag: ['Palaces in the morning, K-pop in the afternoon, BBQ and the Han River at night.', '아침엔 고궁, 오후엔 K-pop, 밤엔 고기와 한강.'],
+    facts: [
+      ['From the airport', 'AREX train from Incheon: about 45–60 minutes', '공항에서', '인천공항에서 공항철도로 약 45~60분'],
+      ['How long', '3–5 days, plus day trips', '며칠', '3~5일, 근교 당일치기 추가'],
+      ['Best time', 'April–May and September–November', '좋은 시기', '4~5월, 9~11월'],
+      ['Getting around', 'Subway + T-money or WOWPASS', '이동', '지하철 + 티머니나 WOWPASS'],
+    ],
+    picks: [
+      ['A palace morning **in hanbok** (free entry). [Palaces guide](/posts/seoul-palaces-guide/)', '**한복 입고** 고궁 아침 산책 (무료입장). [궁궐 가이드](/posts/seoul-palaces-guide/)'],
+      ['**Chimaek on the Han River** at sunset: chicken and beer delivered to the grass.', '해 질 녘 **한강 치맥**: 잔디밭까지 배달.'],
+      ['**Gwangjang Market** at night for bindaetteok and mayak gimbap.', '밤의 **광장시장**에서 빈대떡과 마약김밥.'],
+      ['**Seongsu** for cafés, pop-ups and young Seoul. [K-pop guide](/posts/seoul-kpop-places-guide/)', '카페와 팝업, 요즘 서울의 **성수**. [K-pop 성지 가이드](/posts/seoul-kpop-places-guide/)'],
+      ['A night view from **Namsan** or a free observatory. [Night views](/posts/seoul-night-views/)', '**남산**이나 무료 전망대에서 야경. [서울 야경](/posts/seoul-night-views/)'],
+    ],
+  },
+  busan: {
+    name: ['Busan', '부산'], photo: '/photos/kto-gwangalli.webp', match: /busan|haeundae|gamcheon|jagalchi/i, regions: ['busan'],
+    tag: ['Beaches, mountains, fish markets and the most laid-back big city in Korea.', '바다, 산, 수산시장, 그리고 한국에서 가장 여유로운 대도시.'],
+    facts: [
+      ['From Seoul', 'KTX about 2 h 30, or fly to Gimhae', '서울에서', 'KTX 약 2시간 30분, 또는 김해공항'],
+      ['How long', '2–3 days', '며칠', '2~3일'],
+      ['Best time', 'May–June and September–October; July–August for beaches', '좋은 시기', '5~6월, 9~10월. 해수욕은 7~8월'],
+      ['Getting around', 'Subway, buses and taxis; T-money works here too', '이동', '지하철, 버스, 택시. 티머니 그대로 돼요'],
+    ],
+    picks: [
+      ['The **Haeundae coast** and the Blue Line Park sky capsule. [Top 5 in Busan](/posts/top5-things-to-do-in-busan/)', '**해운대 해안**과 블루라인파크 스카이캡슐. [부산 TOP 5](/posts/top5-things-to-do-in-busan/)'],
+      ['The colourful alleys of **Gamcheon Culture Village**.', '알록달록한 **감천문화마을** 골목.'],
+      ['**Jagalchi Market**: pick a fish, eat it upstairs.', '**자갈치시장**: 고르고 위층에서 먹기.'],
+      ['**Gwangalli Beach at night**, with the lit-up Gwangan Bridge.', '불 켜진 광안대교와 **밤의 광안리**.'],
+      ['**Haedong Yonggungsa**, a temple on the rocks by the sea.', '바닷가 바위 위의 절, **해동용궁사**.'],
+    ],
+  },
+  jeju: {
+    name: ['Jeju', '제주'], photo: '/photos/kto-seongsan.webp', match: /jeju|tangerines|udo|seongsan|hallasan/i, regions: ['jeju'],
+    tag: ['A volcanic island of black stone walls, haenyeo divers, tangerines and turquoise sea.', '검은 돌담, 해녀, 귤, 청록색 바다의 화산섬.'],
+    facts: [
+      ['From Seoul', 'About 1 hour by plane from Gimpo', '서울에서', '김포에서 비행기로 약 1시간'],
+      ['How long', '3–4 days', '며칠', '3~4일'],
+      ['Best time', 'April–June and September–November; tangerines in winter', '좋은 시기', '4~6월, 9~11월. 겨울엔 귤'],
+      ['Getting around', 'A rental car is easiest (bring an International Driving Permit); buses are slow', '이동', '렌터카가 가장 편해요 (국제운전면허증 필요), 버스는 느려요'],
+    ],
+    picks: [
+      ['**Sunrise at Seongsan Ilchulbong**. [Top 5 on Jeju](/posts/top5-things-to-do-in-jeju/)', '**성산일출봉 일출**. [제주 TOP 5](/posts/top5-things-to-do-in-jeju/)'],
+      ['A day on **Udo island** by bike.', '자전거로 **우도** 하루.'],
+      ['Walk a section of the **Olle trail** along the coast.', '해안 **올레길** 한 구간 걷기.'],
+      ['**Black pork BBQ** for dinner, every night if you like.', '저녁은 **흑돼지**, 매일이어도 좋아요.'],
+      ['The **Haenyeo Museum** and the east coast of *When Life Gives You Tangerines*. [Filming guide](/posts/when-life-gives-you-tangerines-filming-locations/)', '**해녀박물관**과 <폭싹 속았수다>의 동쪽 해안. [촬영지 가이드](/posts/when-life-gives-you-tangerines-filming-locations/)'],
+    ],
+  },
+}[city];
+const N = en ? CITY.name[0] : CITY.name[1];
+const cityPosts = posts.filter((p: any) => CITY.match.test(postSlug(p.id)) || CITY.match.test(p.data.title));
+const filmIn = (films as any[]).filter((f) => live.has(f.guide) && f.spots.some((s: any) => city === 'seoul' ? /seoul|서울/i.test(`${s.area_en} ${s.addr}`) && !/suwon/i.test(s.area_en) : city === 'jeju' ? /jeju|seongsan|hado/i.test(`${s.area_en} ${s.addr}`) : /busan/i.test(`${s.area_en} ${s.addr}`)));
+const LOCAL = [
+  { slug: 'pc-bang-guide', icon: '🎮', en: 'PC bang', ko: 'PC방', t: ['Gaming cafés with ramyeon delivered to your seat', '자리로 라면이 오는 게임 카페'] },
+  { slug: 'jjimjilbang-guide', icon: '🧖', en: 'Jjimjilbang', ko: '찜질방', t: ['The Korean spa where you can sleep for a few euros', '몇 유로에 잘 수도 있는 한국식 사우나'] },
+  { slug: 'top5-noraebang-korean', icon: '🎤', en: 'Noraebang', ko: '노래방', t: ['Private karaoke rooms, the end of every Korean night', '한국 밤의 마무리, 노래방'] },
+  { slug: 'korean-drinking-etiquette', icon: '🍻', en: 'Soju night', ko: '소주 한잔', t: ['How to drink with Koreans without embarrassing yourself', '한국 사람들과 술 마실 때 예절'] },
+  { slug: 'top5-korean-convenience-store', icon: '🏪', en: 'Convenience stores', ko: '편의점', t: ['The 24-hour heart of Korean life', '24시간 한국 생활의 중심'] },
+  { slug: 'korean-street-food-guide', icon: '🍢', en: 'Street food', ko: '길거리 음식', t: ['Tteokbokki, hotteok, eomuk and more', '떡볶이, 호떡, 어묵'] },
+].filter((x) => live.has(x.slug));
+const others = (['seoul', 'busan', 'jeju'] as const).filter((c) => c !== city);
+const ON = { seoul: ['Seoul', '서울'], busan: ['Busan', '부산'], jeju: ['Jeju', '제주'] };
+const title = en ? `${N} Travel Guide by a Korean: What to Do, Eat, Buy & K-Drama Spots` : `외국인 친구에게 보내는 ${N} 여행 게시판: 할 것, 먹을 것, 살 것, 촬영지`;
+const desc = en ? `Everything about ${N} in one place, from a Korean: quick facts, top picks, K-drama filming locations, local food and souvenirs, how to live like a local and every ${N} guide.` : `${N}의 모든 것을 한곳에. 한눈에 보는 정보, 한국인 추천, 촬영지, 먹을 것과 사 갈 것, 한국 사람처럼 놀기, ${N} 관련 글 전체.`;
+---
+<Base lang={lang} title={title} description={desc} altPath={`${city}/`} image={CITY.photo}>
+  <section class="ch-hero" style={`--img:url(${CITY.photo})`}>
+    <p class="k">{en ? 'CITY BOARD' : '도시 게시판'} · {CITY.name[1]}</p>
+    <h1>{N}</h1>
+    <p>{en ? CITY.tag[0] : CITY.tag[1]}</p>
+    <nav class="ch-tabs">{others.map((c) => <a href={href(lang, `${c}/`)}>{en ? ON[c][0] : ON[c][1]} →</a>)}</nav>
+  </section>
+
+  <section class="ch-facts">
+    {CITY.facts.map((f) => <div><small>{en ? f[0] : f[2]}</small><strong>{en ? f[1] : f[3]}</strong></div>)}
+  </section>
+
+  <section>
+    <h2>⭐ {en ? `A Korean’s top 5 in ${N}` : `한국인이 추천하는 ${N} 5가지`}</h2>
+    <ol class="ch-picks">{CITY.picks.map((p) => <li set:html={md(en ? p[0] : p[1])} />)}</ol>
+  </section>
+
+  {filmIn.length > 0 && (
+    <section>
+      <h2>🎬 {en ? `K-drama & movie locations in ${N}` : `${N}의 드라마·영화 촬영지`}</h2>
+      <div class="ch-films">
+        {filmIn.map((f) => (
+          <a href={href(lang, `posts/${f.guide}/`)}><img src={`/covers/title-${f.review}.jpg`} alt="" loading="lazy" width="1200" height="630" /><span>{en ? f.en : f.ko}</span></a>
+        ))}
+      </div>
+      <a class="ch-plan" href={`${href(lang, 'trip-planner/')}?d=${filmIn.map((f) => f.key).join(',')}`}>🗺️ {en ? `Plan a ${N} K-drama route →` : `${N} 촬영지 코스 짜기 →`}</a>
+    </section>
+  )}
+
+  <LocalPicks lang={lang} regions={CITY.regions} />
+
+  {LOCAL.length > 0 && (
+    <section>
+      <h2>🇰🇷 {en ? 'Live like a local' : '한국 사람처럼 놀기'}</h2>
+      <p class="muted">{en ? `Things every Korean does, and you can do in ${N} too.` : `한국 사람이면 다 하는 것, ${N}에서 외국인 친구도 해 볼 수 있어요.`}</p>
+      <div class="ch-local">
+        {LOCAL.map((x) => <a href={href(lang, `posts/${x.slug}/`)}><span class="i">{x.icon}</span><strong>{en ? x.en : x.ko}</strong><small>{en ? x.t[0] : x.t[1]}</small></a>)}
+      </div>
+    </section>
+  )}
+
+  {cityPosts.length > 0 && (
+    <section>
+      <h2>📚 {en ? `All ${N} guides` : `${N} 글 전체`}</h2>
+      <div class="grid">{cityPosts.map((p: any) => <PostCard lang={lang} post={p} />)}</div>
+    </section>
+  )}
+  <p class="muted small">{en ? 'Photos: Korea Tourism Organization (KOGL Type 1).' : '사진: 한국관광공사 (공공누리 제1유형).'}</p>
+</Base>
+
+<style>
+  .ch-hero { margin:18px 0 14px; padding:34px 26px; border-radius:22px; color:#fff; min-height:220px; display:flex; flex-direction:column; justify-content:flex-end;
+    background: linear-gradient(0deg, rgba(10,10,15,.85), rgba(10,10,15,.15)), var(--img) center/cover, #0a0a0f; }
+  .ch-hero .k { margin:0; font-weight:800; letter-spacing:.08em; color:#ffd84d; font-size:.8rem; }
+  .ch-hero h1 { margin:4px 0 6px; font-size:clamp(2.4rem,7vw,3.6rem); }
+  .ch-hero > p { margin:0; max-width:620px; color:#eee; font-size:1.05rem; }
+  .ch-tabs { display:flex; gap:8px; margin-top:14px; }
+  .ch-tabs a { padding:6px 14px; border-radius:999px; background:rgba(255,255,255,.18); color:#fff; font-weight:700; text-decoration:none; font-size:.9rem; }
+  .ch-tabs a:hover { background:rgba(255,255,255,.3); }
+  .ch-facts { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:10px; }
+  .ch-facts div { padding:12px 14px; border-radius:14px; background:#fff; border:1px solid var(--line); display:flex; flex-direction:column; gap:2px; }
+  .ch-facts small { color:var(--accent); font-weight:800; font-size:.78rem; letter-spacing:.03em; }
+  .ch-picks { padding-left:1.3em; } .ch-picks li { margin:8px 0; font-size:1.02rem; }
+  .ch-films { display:grid; grid-template-columns:repeat(auto-fill,minmax(180px,1fr)); gap:10px; }
+  .ch-films a { display:block; border-radius:12px; overflow:hidden; background:#0a0a0f; color:#fff; text-decoration:none; }
+  .ch-films img { width:100%; height:auto; aspect-ratio:1200/630; object-fit:cover; display:block; }
+  .ch-films span { display:block; padding:8px 10px; font-weight:800; font-size:.92rem; }
+  .ch-plan { display:inline-block; margin-top:12px; padding:10px 16px; border-radius:12px; background:var(--accent); color:#fff; font-weight:800; text-decoration:none; }
+  .ch-local { display:grid; grid-template-columns:repeat(auto-fill,minmax(200px,1fr)); gap:10px; }
+  .ch-local a { display:flex; flex-direction:column; gap:3px; padding:14px; border-radius:14px; background:#fff; border:1px solid var(--line); text-decoration:none; color:var(--text); }
+  .ch-local a:hover { border-color:var(--accent); }
+  .ch-local .i { font-size:1.8rem; } .ch-local small { color:var(--muted); }
+  .small { font-size:.85rem; }
+</style>

@@ -73,7 +73,7 @@ const lead = t.topicLeads.travel;
     <h2><img class="sti" src="/stickers/v2/plane.webp" alt="" width="40" height="40" loading="lazy" />{x?.dest ?? (en ? 'Destinations' : '여행지')}</h2>
     <div class="dest">
       {dest.map((d) => (
-        <a class="d" href={href(lang, `posts/${d.slug}/`)}>
+        <a class="d" href={href(lang, ({ 'seoul-5-day-itinerary': 'seoul/', 'busan-travel-guide': 'busan/', 'jeju-travel-guide': 'jeju/' } as Record<string, string>)[d.slug] ?? `posts/${d.slug}/`)}>
           {d.img ? <img src={d.img} alt="" loading="lazy" /> : <span class="noimg">{d.ko}</span>}
           <span class="shade"></span>
           <span class="dt"><small>{d.ko}</small><strong>{d.name}</strong><span>{d.text}</span></span>
