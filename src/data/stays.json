@@ -1,0 +1,37 @@
+{
+ "seoul": { "en": "Seoul", "ko": "서울", "q": "Seoul", "agoda": "https://www.agoda.com/city/seoul-kr.html",
+  "areas": [
+   { "en": "Myeongdong", "ko": "명동", "q": "Myeongdong, Seoul", "why_en": "central, easiest first time", "why_ko": "시내 중심, 첫 방문에 무난" },
+   { "en": "Hongdae", "ko": "홍대", "q": "Hongdae, Seoul", "why_en": "young, nightlife, airport train", "why_ko": "젊고 활기참, 공항철도" },
+   { "en": "Jongno & Insadong", "ko": "종로·인사동", "q": "Insadong, Seoul", "why_en": "palaces, quiet mornings", "why_ko": "궁궐 근처, 조용한 아침" },
+   { "en": "Seongsu", "ko": "성수", "q": "Seongsu-dong, Seoul", "why_en": "cafés, pop-ups", "why_ko": "카페, 팝업" },
+   { "en": "Gangnam", "ko": "강남", "q": "Gangnam, Seoul", "why_en": "modern Seoul, business hotels", "why_ko": "요즘 서울, 비즈니스 호텔" },
+   { "en": "Dongdaemun", "ko": "동대문", "q": "Dongdaemun, Seoul", "why_en": "good value, night shopping", "why_ko": "가성비, 밤 쇼핑" }
+  ] },
+ "busan": { "en": "Busan", "ko": "부산", "q": "Busan", "agoda": "https://www.agoda.com/city/busan-kr.html",
+  "areas": [
+   { "en": "Haeundae", "ko": "해운대", "q": "Haeundae, Busan", "why_en": "beach, first time", "why_ko": "해변, 첫 방문" },
+   { "en": "Gwangalli", "ko": "광안리", "q": "Gwangalli, Busan", "why_en": "bridge views at night", "why_ko": "광안대교 야경" },
+   { "en": "Seomyeon", "ko": "서면", "q": "Seomyeon, Busan", "why_en": "central, subway hub", "why_ko": "교통 중심" },
+   { "en": "Nampo-dong", "ko": "남포동", "q": "Nampo-dong, Busan", "why_en": "Jagalchi, Gamcheon nearby", "why_ko": "자갈치, 감천 근처" }
+  ] },
+ "jeju": { "en": "Jeju", "ko": "제주", "q": "Jeju", "agoda": "https://www.agoda.com/city/jeju-island-kr.html",
+  "areas": [
+   { "en": "Jeju City", "ko": "제주시", "q": "Jeju City", "why_en": "airport, first and last night", "why_ko": "공항, 첫날·마지막 날" },
+   { "en": "Seogwipo", "ko": "서귀포", "q": "Seogwipo", "why_en": "south coast, waterfalls", "why_ko": "남쪽 해안, 폭포" },
+   { "en": "Seongsan (east)", "ko": "성산 (동쪽)", "q": "Seongsan, Jeju", "why_en": "sunrise, Udo, haenyeo villages", "why_ko": "일출, 우도, 해녀 마을" },
+   { "en": "Aewol (west)", "ko": "애월 (서쪽)", "q": "Aewol, Jeju", "why_en": "sea-view cafés, sunsets", "why_ko": "바다 카페, 노을" }
+  ] },
+ "gangneung": { "en": "Gangneung", "ko": "강릉", "q": "Gangneung", "areas": [
+   { "en": "Gyeongpo Beach", "ko": "경포해변", "q": "Gyeongpo, Gangneung", "why_en": "by the sea", "why_ko": "바다 앞" },
+   { "en": "Gangneung Station", "ko": "강릉역", "q": "Gangneung Station", "why_en": "KTX, easy buses", "why_ko": "KTX, 버스 편함" } ] },
+ "sokcho": { "en": "Sokcho", "ko": "속초", "q": "Sokcho", "areas": [] },
+ "suwon": { "en": "Suwon", "ko": "수원", "q": "Suwon", "areas": [ { "en": "Haenggung-dong", "ko": "행궁동", "q": "Paldal-gu, Suwon", "why_en": "inside the fortress", "why_ko": "성곽 안" } ] },
+ "jeonju": { "en": "Jeonju", "ko": "전주", "q": "Jeonju", "areas": [ { "en": "Hanok Village", "ko": "한옥마을", "q": "Jeonju Hanok Village", "why_en": "sleep in a hanok", "why_ko": "한옥에서 하룻밤" } ] },
+ "gyeongju": { "en": "Gyeongju", "ko": "경주", "q": "Gyeongju", "areas": [] },
+ "pohang": { "en": "Pohang", "ko": "포항", "q": "Pohang", "areas": [] },
+ "changwon": { "en": "Changwon", "ko": "창원", "q": "Changwon", "areas": [] },
+ "mungyeong": { "en": "Mungyeong", "ko": "문경", "q": "Mungyeong", "areas": [] },
+ "chungju": { "en": "Chungju", "ko": "충주", "q": "Chungju", "areas": [] },
+ "cheongju": { "en": "Cheongju", "ko": "청주", "q": "Cheongju", "areas": [] }
+}

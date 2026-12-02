@@ -16,6 +16,8 @@ import places from '../data/places.json';
 import AffiliateBox from './AffiliateBox.astro';
 import PostDeals from './PostDeals.astro';
 import LocalPicks from './LocalPicks.astro';
+import StayBox from './StayBox.astro';
+import { POST_STAYS } from '../lib/stays';
 import filmData from '../data/filming.json';
 import { ui, href, AUTHOR, SITE_NAME, type Lang, locale, localCover } from '../i18n/ui';
 import { postSlug, postHasTranslation, getPosts, postLangs } from '../lib/posts';
@@ -99,6 +101,7 @@ const jsonLd = {
     {fallback && <p class="fallback">🌐 {NOTE[lang]}</p>}
     <div class="content" lang={contentLang}><Content /></div>
     <LocalPicks lang={lang} regions={localRegions} />
+    <StayBox lang={lang} places={POST_STAYS[slug] ?? []} />
     <PostDeals lang={lang} slug={slug} />
     {lang === 'en' && <QuickAnswer slug={slug} part="faq" />}
     {d.category === 'travel' && <PlanTrip lang={lang} />}

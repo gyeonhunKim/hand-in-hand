@@ -7,6 +7,7 @@
 import Base from '../layouts/Base.astro';
 import films from '../data/filming.json';
 import picks from '../data/local-picks.json';
+import { STAYS, bookingUrl } from '../lib/stays';
 import { getPosts } from '../lib/posts';
 import { href, type Lang } from '../i18n/ui';
 interface Props { lang: Lang }
@@ -47,7 +48,8 @@ const data = list.map((f) => ({
 const bold = (x: any) => (/\*\*(.+?)\*\*/.exec(en ? x.en : x.ko)?.[1] ?? '').replace(/\s*\(.*?\)\s*/g, ' ').trim();
 const PK = picks as Record<string, any>;
 const zones = Object.fromEntries(ORDER.map((k) => [k, { name: en ? ZONES[k].en : ZONES[k].ko, how: en ? ZONES[k].how_en : ZONES[k].how_ko, deal: ZONES[k].deal ?? '',
-  eat: (PK[k]?.eat ?? []).map(bold).filter(Boolean), buy: (PK[k]?.buy ?? []).map(bold).filter(Boolean) }]));
+  eat: (PK[k]?.eat ?? []).map(bold).filter(Boolean), buy: (PK[k]?.buy ?? []).map(bold).filter(Boolean),
+  stay: STAYS[k] ? bookingUrl(STAYS[k].q, lang) : '' }]));
 const DEALS = {
   rail: { label: en ? '🚄 KTX & KORAIL PASS tickets' : '🚄 KTX·코레일 패스 예매', url: 'https://www.klook.com/korea-rail/' },
   wow: { label: en ? '💳 WOWPASS transport + payment card' : '💳 WOWPASS 교통·결제 카드', url: 'https://www.klook.com/en-US/activity/86208-wowpass-card-seoul/' },
@@ -125,7 +127,7 @@ const T = en ? {
         const zn = zones[d.z]; const deal = zn.deal ? DEALS[zn.deal] : null;
         return `<article class="tp-day">
           <header><span class="dn">${en ? `${esc(T.day)} ${i + 1}` : `${i + 1}${esc(T.day)}`}</span><h3>📍 ${esc(zn.name)}</h3></header>
-          <p class="how"><b>${esc(T.how)}:</b> ${esc(zn.how)}${deal ? ` <a href="${deal.url}" target="_blank" rel="sponsored nofollow noopener">${esc(deal.label)}</a>` : ''}</p>
+          <p class="how"><b>${esc(T.how)}:</b> ${esc(zn.how)}${deal ? ` <a href="${deal.url}" target="_blank" rel="sponsored nofollow noopener">${esc(deal.label)}</a>` : ''}${zn.stay ? ` <a href="${zn.stay}" target="_blank" rel="sponsored nofollow noopener">🏨 ${esc(en ? `Hotels in ${zn.name}` : `${zn.name} 숙소`)}</a>` : ''}</p>
           ${zn.eat.length || zn.buy.length ? `<p class="lp-line">${zn.eat.length ? `<b>${esc(T.eat)}:</b> ${zn.eat.map(esc).join(' · ')}` : ''}${zn.eat.length && zn.buy.length ? '<br>' : ''}${zn.buy.length ? `<b>${esc(T.buy)}:</b> ${zn.buy.map(esc).join(' · ')}` : ''}</p>` : ''}
           <ol>${d.spots.map((s) => `<li>
             <div class="sh"><strong>${esc(s.name)}</strong><small>${esc(s.drama)} · ${esc(s.area)}</small></div>

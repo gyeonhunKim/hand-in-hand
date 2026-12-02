@@ -1,0 +1,20 @@
+// Hotel links (Booking.com search and Agoda city pages). Travelpayouts Drive turns them into affiliate links
+// for the programs this site has joined. Edit src/data/stays.json to change places or neighbourhoods.
+import stays from '../data/stays.json';
+export const STAYS = stays as Record<string, { en: string; ko: string; q: string; agoda?: string; areas: { en: string; ko: string; q: string; why_en: string; why_ko: string }[] }>;
+export const bookingUrl = (q: string, lang: string) => `https://www.booking.com/searchresults.html?ss=${encodeURIComponent(q)}&lang=${lang === 'ko' ? 'ko' : 'en-gb'}`;
+// Which places each post should offer hotels for.
+export const POST_STAYS: Record<string, string[]> = {
+  'where-to-stay-in-seoul': ['seoul'], 'seoul-5-day-itinerary': ['seoul'], 'top5-things-to-do-in-seoul': ['seoul'], 'seoul-night-views': ['seoul'],
+  'seoul-palaces-guide': ['seoul'], 'seoul-kpop-places-guide': ['seoul'], 'korea-trip-planning-guide': ['seoul', 'busan'], 'korea-7-day-itinerary': ['seoul', 'gyeongju', 'busan'],
+  'incheon-airport-to-seoul': ['seoul'], 'solo-travel-korea': ['seoul'], 'best-places-solo-travel-korea': ['seoul', 'busan', 'jeonju', 'gangneung', 'jeju'],
+  'busan-travel-guide': ['busan'], 'top5-things-to-do-in-busan': ['busan'], 'jeju-travel-guide': ['jeju'], 'top5-things-to-do-in-jeju': ['jeju'],
+  'gyeongju-travel-guide': ['gyeongju'], 'jeonju-travel-guide': ['jeonju'], 'gangneung-sokcho-travel-guide': ['gangneung', 'sokcho'],
+  'gangneung-kdrama-day-trip': ['gangneung'], 'suwon-kdrama-day-trip': ['suwon'], 'historical-kdrama-places-korea': ['seoul', 'mungyeong'],
+  'goblin-filming-locations': ['gangneung', 'seoul'], 'hometown-cha-cha-cha-filming-locations': ['pohang'], 'when-life-gives-you-tangerines-filming-locations': ['jeju'],
+  'extraordinary-attorney-woo-filming-locations': ['suwon', 'changwon'], 'twenty-five-twenty-one-filming-locations': ['jeonju', 'gangneung'],
+  'itaewon-class-filming-locations': ['seoul'], 'lovely-runner-filming-locations': ['suwon'], 'queen-of-tears-filming-locations': ['mungyeong'],
+  'crash-landing-on-you-filming-locations': ['chungju'], 'squid-game-filming-locations': ['seoul'], 'the-glory-filming-locations': ['cheongju', 'gangneung'],
+  'vincenzo-filming-locations': ['seoul'], 'parasite-filming-locations': ['seoul'], 'kdrama-filming-locations-korea': ['gangneung', 'jeju', 'busan'],
+  'top5-cities-to-visit-in-korea': ['seoul', 'busan', 'gyeongju', 'jeonju', 'jeju'], 'korea-cherry-blossom-guide': ['seoul', 'busan'],
+};

@@ -7,6 +7,7 @@
 import Base from '../layouts/Base.astro';
 import PostCard from './PostCard.astro';
 import LocalPicks from './LocalPicks.astro';
+import StayBox from './StayBox.astro';
 import films from '../data/filming.json';
 import { getPosts, postSlug } from '../lib/posts';
 import { href, type Lang } from '../i18n/ui';
@@ -116,6 +117,8 @@ const desc = en ? `Everything about ${N} in one place, from a Korean: quick fact
       <a class="ch-plan" href={`${href(lang, 'trip-planner/')}?d=${filmIn.map((f) => f.key).join(',')}`}>🗺️ {en ? `Plan a ${N} K-drama route →` : `${N} 촬영지 코스 짜기 →`}</a>
     </section>
   )}
+
+  <StayBox lang={lang} places={[city]} title={en ? `Where to stay in ${N}` : `${N} 어디서 묵을까`} />
 
   <LocalPicks lang={lang} regions={CITY.regions} />
 
