@@ -65,9 +65,8 @@ for (const r of await getTitles(lang)) index[href(lang, `title/${r.id.split('/')
     knowsAbout: ['Korea travel', 'Korean language', 'Hangul', 'K-pop', 'K-dramas', 'K-beauty'] },
 ] }}>
   <section class="hero">
-    <p class="hi">{en ? '안녕하세요 · Made by a Korean in Europe' : '안녕하세요 · 유럽 사는 한국인이 만들어요'}</p>
-    <h1>{t.heroTitle}</h1>
-    <p class="lead">{t.tagline}</p>
+    <h1>{en ? <>Travel the Korea you saw in <span class="nw">K-dramas</span></> : <><span class="nw">K-드라마</span> 속 한국, <span class="nw">직접 가 보기</span></>}</h1>
+    <p class="lead">{en ? 'Filming locations, trip plans and local tips from a Korean in Europe.' : '촬영지 · 여행 코스 · 현지 꿀팁, 외국인 친구에게 보내는 한국 여행 가이드'}</p>
     <p class="timeline" data-timeline></p>
     <div class="cta">
       <a class="btn" href={href(lang, 'filming-locations/')}>🎬 {t.topics.filming}</a>
@@ -294,4 +293,5 @@ for (const r of await getTitles(lang)) index[href(lang, `title/${r.id.split('/')
   .wk-list .n { flex-shrink:0; font-size:.7rem; padding:2px 7px; border-radius:6px; background:var(--accent); color:#fff; }
   .wk-list .n.u { background:#1d3fa3; }
   .wk-foot { margin:6px 0 0; font-size:.85rem; color:var(--muted); }
+  .nw { white-space:nowrap; }
 </style>
