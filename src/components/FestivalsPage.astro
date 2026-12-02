@@ -20,7 +20,7 @@ const fmt = (d: string) => new Date(d + 'T00:00:00Z').toLocaleDateString(en ? 'e
 const range = (f: F) => (f.start === f.end ? fmt(f.start) : `${fmt(f.start)} – ${fmt(f.end)}`);
 const updated = (data as any).updated ? String((data as any).updated).slice(0, 10) : '';
 const L = en ? {
-  title: 'Festivals in Korea Now and Coming Up (Updated Automatically) | KChingu',
+  title: 'Festivals in Korea Now and Coming Up (Updated Automatically)',
   desc: 'Festivals and events in Korea happening now and in the next two months: dates and places from the Korea Tourism Organization, updated automatically.',
   h1: 'Festivals in Korea', lead: 'What’s on right now and what’s coming up, from the Korea Tourism Organization’s official data. Updated automatically.',
   now: '🎉 On now', soon: '🗓️ Coming up', empty: 'The festival list is being set up. Check back soon!',
@@ -28,7 +28,7 @@ const L = en ? {
   credit: 'Data and photos: Korea Tourism Organization (KOGL). Photos are shown unaltered.', updatedL: 'Updated',
   cta: 'Tours, tickets and day trips in Korea', planner: 'Plan your Korea trip →',
 } : {
-  title: '지금 열리는 한국 축제와 다가오는 축제 (자동 업데이트) | KChingu',
+  title: '지금 열리는 한국 축제와 다가오는 축제 (자동 업데이트)',
   desc: '지금 열리고 있는 축제와 앞으로 두 달 안에 열리는 한국 축제. 한국관광공사 공식 데이터로 날짜와 장소를 자동 업데이트해요.',
   h1: '한국 축제 캘린더', lead: '지금 열리는 축제와 곧 열릴 축제. 한국관광공사 공식 데이터로 자동 업데이트돼요.',
   now: '🎉 지금 열리는 축제', soon: '🗓️ 곧 열리는 축제', empty: '축제 목록을 준비하고 있어요. 곧 다시 와 주세요!',
