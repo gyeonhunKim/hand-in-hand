@@ -13,6 +13,7 @@ OUT = ROOT / 'src/data/festivals.json'
 BASE = 'https://apis.data.go.kr/B551011'
 SERVICES = {'en': 'EngService2', 'ko': 'KorService2'}
 KST = dt.timezone(dt.timedelta(hours=9))
+SEEN = {}  # debug: licence codes and fields seen in API responses (printed once per run)
 AHEAD_DAYS = 75  # show what's on now and starting in the next ~2.5 months
 
 
@@ -35,6 +36,7 @@ def type1_image(lang, key, cid, cache, budget):
         items, _ = call(SERVICES[lang], key, {'contentId': cid, 'imageYN': 'Y', 'numOfRows': 20, 'pageNo': 1}, op='detailImage2')
     except Exception:
         return ''  # not cached: try again next run
+    if items: SEEN.setdefault('detailImage2 keys', sorted(items[0].keys())); SEEN.setdefault('detailImage2 codes', set()).update(str(i.get('cpyrhtDivCd')) for i in items)
     url = next((i.get('originimgurl', '') for i in items if str(i.get('cpyrhtDivCd', '')).lower() == 'type1' and i.get('originimgurl')), '')
     cache[cid] = url.replace('http://', 'https://')
     return cache[cid]
@@ -46,6 +48,7 @@ def fetch(lang, key, today, cache):
     while page <= 5:
         items, total = call(SERVICES[lang], key, {'eventStartDate': start, 'arrange': 'A', 'numOfRows': 200, 'pageNo': page})
         rows += items
+        if items: SEEN.setdefault('searchFestival2 keys', sorted(items[0].keys())); SEEN.setdefault('searchFestival2 codes', set()).update(str(i.get('cpyrhtDivCd')) for i in items)
         if len(rows) >= total or not items: break
         page += 1
     out, horizon, budget = [], today + dt.timedelta(days=AHEAD_DAYS), [40]
@@ -96,6 +99,7 @@ def main():
     if not result['en'] and not result['ko']:
         print('fetch_festivals: nothing fetched, keeping the previous file'); return
     OUT.write_text(json.dumps(result, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+    print('fetch_festivals debug:', {k: sorted(v) if isinstance(v, set) else v for k, v in SEEN.items()})
     print('fetch_festivals: ' + ', '.join(f"{l} {len(result[l])} ({sum(1 for f in result[l] if f['img'])} with KOGL Type 1 photo)" for l in SERVICES))
 
 
