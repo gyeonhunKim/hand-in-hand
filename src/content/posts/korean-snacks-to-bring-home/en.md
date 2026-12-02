@@ -42,7 +42,7 @@ Packaged snacks, noodles (without meat), seaweed and tea are fine. **Products co
 - Liquids and jars (yuja tea, sauces) go in your **checked luggage**.
 - Supermarkets sell snacks in boxes of 10–20, much cheaper per piece than convenience stores.
 
-👉 More shopping: [What to buy in Korea](/posts/what-to-buy-in-korea/) · [Daiso guide](/posts/daiso-korea-guide/)
+👉 More shopping: [What to buy in Korea](/posts/what-to-buy-in-korea/) · [Daiso guide](/posts/daiso-korea-best-items/)
 
 <div class="kcorner">
 

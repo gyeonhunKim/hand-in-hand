@@ -6,7 +6,7 @@ sticker: pouch
 pubDate: 2026-12-01T10:24:00Z
 updatedDate: 2026-12-02T07:40:00Z
 ---
-Daiso Korea sells almost everything for **₩1,000–5,000**. Here are my 20 favourites, by category. 🧺 👉 [Daiso basics](/posts/daiso-korea-guide/)
+Daiso Korea sells almost everything for **₩1,000–5,000**. Here are my 20 favourites, by category. 🧺
 
 ## Travel
 1. **Travel bottles and mini containers** for liquids
@@ -42,10 +42,31 @@ Daiso Korea sells almost everything for **₩1,000–5,000**. Here are my 20 fav
 - Big stores in **Myeongdong** and **Hongdae** have many floors; smaller stores are calmer.
 - Items sell out fast: if you like it, buy it.
 - Prices: **천 원** 1,000 · **이천 원** 2,000 · **삼천 원** 3,000 · **오천 원** 5,000.
+- Bring a bag: plastic bags cost extra.
 
 <div class="localtip">
 
 If you only buy three things: **photocard holders** (even if you’re not a fan, someone you know is), **compression bags** (for everything else you bought) and the **metal chopsticks and spoon set** (the most Korean souvenir for under ₩5,000).
+
+</div>
+
+## A Daiso basket by budget
+
+| Budget | What fits |
+|---|---|
+| **₩10,000** | Travel bottles, a phone strap, sheet masks and a pack of stickers |
+| **₩30,000** | Add metal chopsticks and spoons, a cute bowl, makeup sponges and photocard holders |
+| **₩50,000** | Gifts for the whole office: socks, character goods, snacks |
+
+## Daiso, Olive Young or the pharmacy?
+
+- **Daiso**: cheap, fun, everyday things and budget beauty.
+- **Olive Young**: proper K-beauty brands, testers, tax refund. 👉 [Olive Young guide](/posts/olive-young-must-buys/)
+- **Pharmacy (약국)**: medicine, patches, hangover drinks. 👉 [Pharmacy must-buys](/posts/korean-pharmacy-must-buys/)
+
+<div class="localtip">
+
+Do your Daiso run on the **last day**. You’ll know how much space is left in your suitcase, and Daiso sells the cheap foldable bag you’ll need for everything else. 😄
 
 </div>
 

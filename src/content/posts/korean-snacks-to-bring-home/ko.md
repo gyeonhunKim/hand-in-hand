@@ -43,7 +43,7 @@ updatedDate: 2026-12-02T07:20:00Z
 - 액체와 병(유자차, 소스)은 **위탁 수하물**에.
 - 마트는 10~20개 박스로 팔아서 편의점보다 개당 훨씬 싸요.
 
-👉 쇼핑 글 더 보기: [한국에서 사 갈 것](/ko/posts/what-to-buy-in-korea/) · [다이소 가이드](/ko/posts/daiso-korea-guide/)
+👉 쇼핑 글 더 보기: [한국에서 사 갈 것](/ko/posts/what-to-buy-in-korea/) · [다이소 가이드](/ko/posts/daiso-korea-best-items/)
 
 <div class="kcorner">
 

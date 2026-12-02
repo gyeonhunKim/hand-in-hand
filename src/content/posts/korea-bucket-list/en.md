@@ -32,7 +32,7 @@ Print it, screenshot it, tick it off. These are the 25 things I'd want every fri
 - [ ] Take a **four-cut photo** (인생네컷) with friends
 - [ ] Say **건배!** and follow the pouring rules 👉 [Drinking etiquette](/posts/korean-drinking-etiquette/)
 - [ ] Find your season at a **personal color analysis** 👉 [Personal color guide](/posts/personal-color-analysis-seoul/)
-- [ ] Shop the 1+1 deals at **Olive Young** and **Daiso** 👉 [Daiso guide](/posts/daiso-korea-guide/)
+- [ ] Shop the 1+1 deals at **Olive Young** and **Daiso** 👉 [Daiso guide](/posts/daiso-korea-best-items/)
 
 ## 🌊 Places & views
 

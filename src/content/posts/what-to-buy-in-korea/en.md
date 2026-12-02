@@ -25,7 +25,7 @@ Where: any **supermarket** (cheaper than convenience stores). 👉 [Snacks to br
 ## Cute & useful
 8. **Character socks** (캐릭터 양말): a few thousand won a pair at street stalls in Myeongdong.
 9. **Stationery**: pens, notebooks, stickers. Korea's stationery game is strong.
-10. **Daiso finds**: almost everything ₩1,000–5,000. 👉 [Daiso guide](/posts/daiso-korea-guide/)
+10. **Daiso finds**: almost everything ₩1,000–5,000. 👉 [Daiso guide](/posts/daiso-korea-best-items/)
 11. **K-pop albums & merch**: at record shops and agency stores.
 
 ## Traditional gifts

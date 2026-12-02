@@ -102,7 +102,7 @@ const jsonLd = {
     {lang === 'en' && <QuickAnswer slug={slug} part="faq" />}
     {d.category === 'travel' && <PlanTrip lang={lang} />}
     {d.category === 'learn' && <AffiliateBox lang={lang} group="learn" />}
-    {(d.category === 'beauty' || ['what-to-buy-in-korea', 'daiso-korea-guide', 'korean-snacks-to-bring-home', 'olive-young-must-buys', 'daiso-korea-best-items', 'kpop-merch-shopping-guide'].includes(slug)) && <AffiliateBox lang={lang} group="shopping" />}
+    {(d.category === 'beauty' || ['what-to-buy-in-korea', 'korean-snacks-to-bring-home', 'olive-young-must-buys', 'daiso-korea-best-items', 'kpop-merch-shopping-guide'].includes(slug)) && <AffiliateBox lang={lang} group="shopping" />}
 
     {words.length > 0 && (
       <section class="corner">

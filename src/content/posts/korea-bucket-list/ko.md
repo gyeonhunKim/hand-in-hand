@@ -32,7 +32,7 @@ image: /photos/kto-banpo-bridge.webp
 - [ ] 친구들과 **인생네컷**
 - [ ] **건배!** 하고 술 따르는 예절 지키기 👉 [술자리 예절](/ko/posts/korean-drinking-etiquette/)
 - [ ] **퍼스널 컬러 진단**으로 내 계절 찾기 👉 [퍼스널 컬러 가이드](/ko/posts/personal-color-analysis-seoul/)
-- [ ] **올리브영**과 **다이소** 1+1 쇼핑 👉 [다이소 가이드](/ko/posts/daiso-korea-guide/)
+- [ ] **올리브영**과 **다이소** 1+1 쇼핑 👉 [다이소 가이드](/ko/posts/daiso-korea-best-items/)
 
 ## 🌊 장소와 풍경
 

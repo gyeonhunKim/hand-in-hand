@@ -4,16 +4,13 @@ import TitleCard from './TitleCard.astro';
 import { ui, type Lang } from '../i18n/ui';
 import { countries } from '../data/services';
 import { getTitles, getAvailability, slugOf } from '../lib/titles';
-import { getUpcomingEvents } from '../lib/events';
 import { getPosts } from '../lib/posts';
 import PostCard from './PostCard.astro';
-import EventList from './EventList.astro';
 import { href } from '../i18n/ui';
 interface Props { lang: Lang }
 const { lang } = Astro.props; const t = ui[lang];
 const titles = await getTitles(lang);
 const dramaPosts = await getPosts(lang, (d) => d.category === 'dramas');
-const events = (await getUpcomingEvents()).slice(0, 3);
 const cards = await Promise.all(titles.map(async (e) => {
   const a = await getAvailability(slugOf(e.id));
   // "US:netflix KR:tving ..." lets the page filter by the visitor's country
@@ -47,12 +44,6 @@ const cards = await Promise.all(titles.map(async (e) => {
   </div>
   <p id="empty" class="muted" hidden>{t.noResults}</p>
 
-  {events.length > 0 && (
-    <section class="upcoming">
-      <h2>{t.upcoming} <a href={href(lang, 'events/')}>→</a></h2>
-      <EventList lang={lang} events={events} />
-    </section>
-  )}
 </Base>
 
 <script>
