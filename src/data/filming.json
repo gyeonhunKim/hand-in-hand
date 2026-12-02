@@ -577,5 +577,112 @@
   "also_en": "The game arenas were built on sets, so you can’t visit them. Squid Game-themed experiences and pop-ups appear in Seoul from time to time: check what’s on during your trip.",
   "also_ko": "게임장은 세트라 갈 수 없어요. 서울에 오징어 게임 체험 공간이나 팝업이 가끔 열리니 여행 시기에 확인해 보세요.",
   "photo": "/covers/title-squid-game.jpg"
+ },
+ {
+  "key": "glory",
+  "review": "the-glory",
+  "guide": "the-glory-filming-locations",
+  "en": "The Glory",
+  "ko": "더 글로리",
+  "year": 2022,
+  "hue": 355,
+  "pin": [
+   36.635,
+   127.49
+  ],
+  "region_en": "Cheongju (and Gangneung)",
+  "region_ko": "청주 (그리고 강릉)",
+  "time_en": "Half a day in Cheongju",
+  "time_ko": "청주 반나절",
+  "get_en": "Express bus from Seoul to Cheongju (about 1 hour 40 minutes), or KTX to Osong and a taxi. The park is in the old city centre.",
+  "get_ko": "서울에서 청주까지 고속버스 약 1시간 40분, 또는 KTX 오송역에서 택시. 중앙공원은 구도심에 있어요.",
+  "intro_en": "Moon Dong-eun’s cold, patient revenge needed quiet places: an old park where she learns baduk (Go) and a riverside temple. Most of them are in Cheongju, a calm city in the middle of Korea that few foreigners visit.",
+  "intro_ko": "문동은의 차갑고 끈질긴 복수에는 조용한 장소가 필요했어요. 바둑을 배우는 오래된 공원, 강변의 절. 대부분 외국인이 잘 안 가는 한국 한가운데의 조용한 도시 청주에 있어요.",
+  "spots": [
+   {
+    "en": "Cheongju Jungang Park",
+    "ko": "청주 중앙공원",
+    "area_en": "Sangdang-gu, Cheongju",
+    "area_ko": "청주 상당구",
+    "addr": "117 Namsa-ro, Sangdang-gu, Cheongju (청주시 상당구 남사로 117)",
+    "scene_en": "Where Dong-eun learns baduk from Joo Yeo-jeong, in front of an old ginkgo tree.",
+    "scene_ko": "동은이 주여정에게 바둑을 배우던 곳. 오래된 은행나무 앞이에요.",
+    "tip_en": "The scene was filmed in front of the protected ginkgo tree (압각수). Older men really do play baduk here: watch quietly, and don’t photograph them without asking.",
+    "tip_ko": "충북 기념물인 은행나무(압각수) 앞이 촬영 장소예요. 실제로 어르신들이 바둑을 두시니 조용히 구경하고, 허락 없이 찍지 마세요."
+   },
+   {
+    "en": "Yonghwasa Temple by Musimcheon stream",
+    "ko": "용화사 (무심천변)",
+    "area_en": "Cheongju",
+    "area_ko": "청주",
+    "addr": "Yonghwasa, beside Musimcheon stream, Cheongju (청주 무심천변 용화사)",
+    "scene_en": "The temple where Dong-eun meets Choi Hye-jeong.",
+    "scene_ko": "동은과 최혜정이 만나는 절.",
+    "tip_en": "Walk along Musimcheon stream to get there: in early April the banks are lined with cherry blossoms, one of the prettiest spring walks in the region.",
+    "tip_ko": "무심천을 따라 걸어가세요. 4월 초엔 벚꽃이 줄지어 피어서 지역에서 손꼽히는 봄 산책길이에요."
+   },
+   {
+    "en": "Sodol breakwater, Jumunjin",
+    "ko": "주문진 소돌 방파제",
+    "area_en": "Jumunjin, Gangneung",
+    "area_ko": "강릉 주문진",
+    "addr": "Sodol, Jumunjin-eup, Gangneung (강릉시 주문진읍 소돌)",
+    "scene_en": "The seaside trip Dong-eun and Yeo-jeong take together.",
+    "scene_ko": "동은과 여정이 함께 떠난 바닷가 여행 장면.",
+    "tip_en": "It is a few minutes from the Goblin breakwater: do both in one east-coast day.",
+    "tip_ko": "도깨비 방파제에서 몇 분 거리예요. 동해안 하루 코스로 같이 가세요."
+   }
+  ],
+  "also_en": "The baduk “square” in some scenes was a set built in **Cheongna Lake Park, Incheon**, and the gang’s hangout café is on **Ganghwa Island**.",
+  "also_ko": "일부 장면의 바둑 광장은 **인천 청라호수공원**에 만든 세트였고, 연진 무리의 아지트 카페는 **강화도**에 있어요.",
+  "photo": "/covers/title-the-glory.jpg"
+ },
+ {
+  "key": "vincenzo",
+  "review": "vincenzo",
+  "guide": "vincenzo-filming-locations",
+  "en": "Vincenzo",
+  "ko": "빈센조",
+  "year": 2021,
+  "hue": 22,
+  "pin": [
+   37.568,
+   126.995
+  ],
+  "region_en": "Euljiro, Seoul",
+  "region_ko": "서울 을지로",
+  "time_en": "2–3 hours (best in the evening)",
+  "time_ko": "2~3시간 (저녁 추천)",
+  "get_en": "Subway to Euljiro 3-ga or Jongno 3-ga Station. It’s in central Seoul, 10 minutes from Myeongdong.",
+  "get_ko": "지하철 을지로3가역이나 종로3가역. 서울 한가운데, 명동에서 10분.",
+  "intro_en": "“Geumga Plaza”, the shabby old building Vincenzo fights to protect, is a real place: Sewoon Sangga, a 1968 landmark in the middle of Seoul’s old electronics and print district. Today it is the heart of “Hipjiro”, Seoul’s retro-cool night-out area.",
+  "intro_ko": "빈센조가 지키려 싸운 낡은 건물 \"금가프라자\"는 실제 장소예요. 서울 한복판의 오래된 전자상가와 인쇄 골목에 있는 1968년 랜드마크, 세운상가. 지금은 레트로 감성 밤 문화의 중심 \"힙지로\"예요.",
+  "spots": [
+   {
+    "en": "Sewoon Sangga (“Geumga Plaza”)",
+    "ko": "세운상가 (\"금가프라자\")",
+    "area_en": "Jongno-gu, Seoul",
+    "area_ko": "서울 종로구",
+    "addr": "Sewoon Cheonggye Sangga, 159 Cheonggyecheon-ro, Jongno-gu (종로구 청계천로 159, 세운청계상가)",
+    "scene_en": "The exterior of Geumga Plaza, home to the tenants Vincenzo ends up defending.",
+    "scene_ko": "빈센조가 결국 지키게 되는 세입자들의 건물, 금가프라자의 외관.",
+    "tip_en": "Korea’s first mixed-use building, designed by Kim Swoo-geun. Go up to the rooftop deck for a free view over Jongmyo Shrine and the old city, then walk the elevated walkways between the buildings.",
+    "tip_ko": "김수근 건축가가 설계한 한국 최초의 주상복합 건물. 옥상 전망대에 올라가면 종묘와 구도심이 무료로 보이고, 건물 사이 공중 보행로도 걸어 보세요."
+   },
+   {
+    "en": "The Euljiro alleys (“Hipjiro”)",
+    "ko": "을지로 골목 (\"힙지로\")",
+    "area_en": "Jung-gu, Seoul",
+    "area_ko": "서울 중구",
+    "addr": "Around Euljiro 3-ga Station, Jung-gu (중구 을지로3가역 일대)",
+    "scene_en": "The gritty workshop-and-print-shop world around Geumga Plaza that gives the drama its atmosphere.",
+    "scene_ko": "금가프라자 주변, 드라마의 분위기를 만든 공업사와 인쇄소 골목.",
+    "tip_en": "In the evening, the Nogari Alley fills with plastic tables and beer: it’s the most “Seoul” night out there is. Hidden bars sit above workshops with no signs.",
+    "tip_ko": "저녁이면 노가리 골목이 플라스틱 테이블과 맥주로 가득 차요. 가장 \"서울다운\" 밤이에요. 간판 없는 공업사 위층에 숨은 바들이 있어요."
+   }
+  ],
+  "also_en": "The opening scenes are set in Italy. The rest of the drama is very Seoul: Sewoon Sangga is the one place every fan visits.",
+  "also_ko": "첫 장면은 이탈리아가 배경이에요. 나머지는 지극히 서울이고, 팬이라면 세운상가는 꼭 가요.",
+  "photo": "/covers/title-vincenzo.jpg"
  }
 ]

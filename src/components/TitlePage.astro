@@ -10,6 +10,8 @@ import { getCollection } from 'astro:content';
 import { ui, AUTHOR, SITE_NAME, href, type Lang, locale } from '../i18n/ui';
 import { services, countries } from '../data/services';
 import { getAvailability, hasTranslation, slugOf, stars } from '../lib/titles';
+import films from '../data/filming.json';
+import { getPosts } from '../lib/posts';
 interface Props { lang: Lang; entry: any }
 const { lang, entry } = Astro.props; const t = ui[lang]; const d = entry.data;
 const slug = slugOf(entry.id);
@@ -17,6 +19,8 @@ const { Content } = await render(entry);
 const avail = await getAvailability(slug);
 const translated = await hasTranslation(slug, lang);
 const words = (await getCollection('words')).filter((w) => w.data.from.includes(slug));
+const film = (films as any[]).find((f) => f.review === slug);
+const filmLive = film && (await getPosts(lang)).some((p: any) => p.id.split('/')[0] === film.guide);
 const fmt = (x: Date) => x.toLocaleDateString(locale(lang), { year: 'numeric', month: 'long', day: 'numeric' });
 
 // Structured data so search engines can show the score as a review snippet.
@@ -46,6 +50,13 @@ const jsonLd = {
     <p class="verdict">“{d.verdict}”</p>
     </div>
     </div>
+
+    {filmLive && (
+      <a class="filmlink" href={href(lang, `posts/${film.guide}/`)}>
+        <img src={film.photo} alt="" loading="lazy" width="160" height="100" />
+        <span><small>🎬 {lang !== 'ko' ? 'Filming locations' : '촬영지'}</small><strong>{lang !== 'ko' ? `Visit the real ${d.title} locations` : `${d.originalTitle} 실제 촬영지 가는 법`}</strong><em>📍 {lang !== 'ko' ? film.region_en : film.region_ko} →</em></span>
+      </a>
+    )}
 
     {d.photo && (
       <figure class="photo">
@@ -135,4 +146,10 @@ const jsonLd = {
   .review :global(blockquote) { margin: 1em 0; padding: 10px 16px; background: #fff; border-left: 4px solid var(--gold); border-radius: 12px; }
   .review :global(table) { border-collapse: collapse; width: 100%; }
   .review :global(th), .review :global(td) { border: 1px solid var(--line); padding: 8px 10px; text-align: left; }
+  .filmlink { display:flex; gap:14px; align-items:center; margin:18px 0; padding:10px; border-radius:16px; background:#0a0a0f; color:#fff; text-decoration:none; }
+  .filmlink img { width:160px; height:100px; object-fit:cover; border-radius:10px; flex-shrink:0; }
+  .filmlink span { display:flex; flex-direction:column; gap:3px; }
+  .filmlink small { color:#ffb3c0; font-weight:800; letter-spacing:.04em; }
+  .filmlink strong { font-size:1.05rem; } .filmlink em { font-style:normal; color:#ccc; font-size:.88rem; }
+  .filmlink:hover { outline:2px solid var(--accent); }
 </style>
