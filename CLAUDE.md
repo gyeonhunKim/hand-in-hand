@@ -12,6 +12,7 @@ Korea travel site for foreigners, EN + KO. Core: **K-drama filming locations**, 
 - Pages: `/filming-locations/`, `/trip-planner/`, `/seoul|busan|jeju/`, `/from-europe/`, `/admin/` (token).
 
 ## Rules
+- Traffic core = K-pop fans (mostly young women). Write people-first posts (who is X, their dramas/songs, birthdays, tours), including members who aren't the most famous but are popular overseas. Drama reviews are low priority.
 - Two AI accounts (A and B) share this repo: read `docs/worklog.md` first every session and stay in your lane.
 - Photos: only Korea Tourism Organization **KOGL Type 1** (credit "사진: 한국관광공사 / 이름 (공공누리 제1유형)" / "Photo: Korea Tourism Organization / name (KOGL Type 1)"), owner's own `kc-*` photos, Pixabay, Unsplash, Pexels (free licence; check each photo's licence page, no watermarks; credit the photographer anyway, e.g. "Photo: Name / Unsplash"). No posters, stills, celebrity photos, watermarked stock. Check that photo matches caption.
 - Facts: verify locations/addresses by search; say "check before you go" for hours/prices. No invented personal experiences; fictional guides must be labelled.
