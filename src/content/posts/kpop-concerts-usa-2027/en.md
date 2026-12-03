@@ -59,4 +59,4 @@ aespa's SYNK : COMPLÆXITY tour played North America in September–October 2026
 
 </div>
 
-More: [K-pop concerts in Europe 2027](/posts/kpop-concerts-europe-2027/) · [K-pop concert etiquette & fanchants](/posts/kpop-concert-etiquette-fanchant/) · Dreaming of a show in Seoul? [Seoul concert venues & where to stay](/posts/seoul-kpop-concert-venues-where-to-stay/).
+More: [K-pop concerts in Southeast Asia](/posts/kpop-concerts-southeast-asia-2027/) · [K-pop concerts in Europe 2027](/posts/kpop-concerts-europe-2027/) · [K-pop concert etiquette & fanchants](/posts/kpop-concert-etiquette-fanchant/) · Dreaming of a show in Seoul? [Seoul concert venues & where to stay](/posts/seoul-kpop-concert-venues-where-to-stay/).

@@ -59,4 +59,4 @@ sources:
 
 </div>
 
-더 보기: [2027 유럽 K-pop 콘서트](/ko/posts/kpop-concerts-europe-2027/) · [K-pop 콘서트 매너와 응원법](/ko/posts/kpop-concert-etiquette-fanchant/) · 서울 공연이 꿈이라면: [서울 콘서트장 가는 법과 숙소](/ko/posts/seoul-kpop-concert-venues-where-to-stay/)
+더 보기: [동남아 K-pop 콘서트](/ko/posts/kpop-concerts-southeast-asia-2027/) · [2027 유럽 K-pop 콘서트](/ko/posts/kpop-concerts-europe-2027/) · [K-pop 콘서트 매너와 응원법](/ko/posts/kpop-concert-etiquette-fanchant/) · 서울 공연이 꿈이라면: [서울 콘서트장 가는 법과 숙소](/ko/posts/seoul-kpop-concert-venues-where-to-stay/)
