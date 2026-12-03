@@ -53,6 +53,7 @@ const data = list.map((f) => ({
 }));
 const cityLabel = (f: any) => { const zs = [...new Set(f.spots.map((s: any) => zoneOf(s)))] as string[];
   return zs.sort((a, b) => (a === 'abroad' ? 99 : ORDER.indexOf(a)) - (b === 'abroad' ? 99 : ORDER.indexOf(b))).map((z) => z === 'abroad' ? (en ? 'Switzerland' : '스위스') : en ? ZONES[z].en : ZONES[z].ko).join(' · '); };
+const cityList = ORDER.map((z) => ({ z, name: en ? ZONES[z].en : ZONES[z].ko, n: data.filter((f) => f.spots.some((x: any) => x.zone === z)).length })).filter((c) => c.n > 0);
 const bold = (x: any) => (/\*\*(.+?)\*\*/.exec(en ? x.en : x.ko)?.[1] ?? '').replace(/\s*\(.*?\)\s*/g, ' ').trim();
 const PK = picks as Record<string, any>;
 const HRS: Record<string, number> = { seoul: 0, suwon: 1, cheongju: 1.5, chungju: 1.5, gangneung: 2, mungyeong: 2, pohang: 2.5, changwon: 3, jeonju: 1.5, jeju: 1 };
@@ -71,7 +72,6 @@ const T = en ? {
   day: 'Day', how: 'Getting there', taxi: '🚕 Taxi card', guide: 'Full guide →', share: '🔗 Share my plan', copied: 'Link copied 💖', print: '🖨️ Print / Save as PDF',
   opts: 'Trip length & budget', len: 'Trip length', auto: 'Auto', ppl: 'Travellers', style: 'Style', styles: ['Backpacker', 'Mid-range', 'Comfortable'],
   move: 'Move', back: 'Back to Seoul', from: 'From', fromTxt: 'intercity bus or train, about', hrs: 'h', check: 'check Naver Map for times', route: 'Route', flyJ: 'Fly to Jeju from Gimpo (about 1 h), or from Cheongju or Busan (Gimhae) airports.',
-  free: 'Free day', freeTxt: 'Explore like a local: pick a neighbourhood, a market or a day trip.', freeLinks: [['local/', 'If a Korean Took You'], ['area/', 'Neighbourhoods'], ['show-korean/', 'Korean cards']],
   short: (n: number) => `This route needs about ${n} days. Pick fewer dramas or a longer trip.`,
   budget: 'Estimated budget', perP: 'per person', total: 'total', stayL: 'Stay', foodL: 'Food & cafés', localL: 'Local transport', sightsL: 'Sights & fun', interL: 'Trains/flights between regions', airL: 'Airport transfers',
   bnote: 'A rough estimate in Korean won, flights to Korea and shopping not included. Trains and buses are estimated from the distance of each leg of your route. Prices change: check before you book.', stamp: 'Been here', stamped: '✅ Stamped', stamps: 'stamps collected',
@@ -85,7 +85,6 @@ const T = en ? {
   day: '일차', how: '가는 법', taxi: '🚕 택시 카드', guide: '전체 가이드 →', share: '🔗 일정 공유', copied: '링크 복사됨 💖', print: '🖨️ 인쇄 / PDF 저장',
   opts: '여행 기간과 예산', len: '여행 기간', auto: '자동', ppl: '인원', style: '스타일', styles: ['알뜰', '보통', '여유'],
   move: '이동', back: '서울로 복귀', from: '', fromTxt: '에서 시외버스나 기차로 약', hrs: '시간', check: '시간은 네이버 지도에서 확인', route: '동선', flyJ: '김포에서 비행기(약 1시간), 청주·김해공항에서도 출발해요.',
-  free: '자유 일정', freeTxt: '현지인처럼: 동네 하나, 시장, 근교 당일치기를 골라 보세요.', freeLinks: [['local/', '한국인이 데려간다면'], ['area/', '동네별 보기'], ['show-korean/', '한국어 카드']],
   short: (n: number) => `이 코스는 약 ${n}일이 필요해요. 드라마를 줄이거나 기간을 늘려 보세요.`,
   budget: '예상 경비', perP: '1인', total: '전체', stayL: '숙박', foodL: '식비·카페', localL: '시내 교통', sightsL: '관광·체험', interL: '지역 간 기차·비행기', airL: '공항 이동',
   bnote: '원화 기준 대략적인 추정이에요. 한국행 항공권과 쇼핑은 빠져 있고, 지역 간 교통비는 동선 구간별 거리로 추정했어요. 요금은 바뀌니 예약 전에 확인하세요.', stamp: '다녀왔어요', stamped: '✅ 스탬프', stamps: '스탬프 모음',
@@ -100,27 +99,32 @@ const T = en ? {
     <p>{T.lead}</p>
   </section>
 
-  <h2>{T.pick}</h2>
-  <div class="tp-tools"><button type="button" data-all>{T.all}</button><button type="button" data-none>{T.none}</button></div>
+  <h2>{en ? '1. How long is your trip?' : '1. 여행 기간'}</h2>
+  <div class="tp-optrow top">
+    <label>{T.len}<select data-len>{[3, 4, 5, 6, 7, 8, 10, 14].map((n) => <option value={n} selected={n === 5}>{T.days(n)}</option>)}</select></label>
+    <label>{T.ppl}<select data-ppl>{[1, 2, 3, 4].map((n) => <option value={n} selected={n === 2}>{n}</option>)}</select></label>
+    <label>{T.style}<select data-style>{T.styles.map((x: string, i: number) => <option value={i} selected={i === 1}>{x}</option>)}</select></label>
+  </div>
+
+  <h2>{en ? '2. Which cities? (optional)' : '2. 어느 도시에 갈까요? (선택)'}</h2>
+  <p class="muted small">{en ? 'Pick the cities you can visit. Only their filming locations go into your plan.' : '갈 수 있는 도시를 고르면 그 도시의 촬영지만 일정에 넣어요.'}</p>
+  <div class="tp-cities">
+    {cityList.map((c) => <button type="button" class="tp-cityb" data-city={c.z}>{c.name} <small>🎬{c.n}</small></button>)}
+  </div>
+
+  <h2>{en ? '3. Pick your dramas' : '3. 드라마 고르기'}</h2>
+  <div class="tp-tools"><button type="button" data-none>{T.none}</button></div>
+  <p class="tp-msg" data-msg hidden></p>
   <div class="tp-picks">
     {data.map((f) => (
-      <label class="tp-pick">
+      <label class="tp-pick" data-zones={[...new Set(f.spots.map((x: any) => x.zone))].join(',')}>
         <input type="checkbox" value={f.key} />
         <img src={f.cover} alt="" loading="lazy" width="1200" height="630" />
-        <span>{f.name}<small class="tp-city">📍 {cityLabel(list.find((x) => x.key === f.key))}</small></span>
+        <span>{f.name}<small class="tp-city">📍 {cityLabel(list.find((x) => x.key === f.key))}</small><small class="tp-need" hidden></small></span>
       </label>
     ))}
   </div>
   <button type="button" class="tp-go" data-go>{T.go}</button>
-
-  <details class="tp-opts" open>
-    <summary>💶 {T.opts}</summary>
-    <div class="tp-optrow">
-      <label>{T.len}<select data-len><option value="0">{T.auto}</option>{[3, 4, 5, 7, 10, 14].map((n) => <option value={n}>{T.days(n)}</option>)}</select></label>
-      <label>{T.ppl}<select data-ppl>{[1, 2, 3, 4].map((n) => <option value={n} selected={n === 2}>{n}</option>)}</select></label>
-      <label>{T.style}<select data-style>{T.styles.map((x: string, i: number) => <option value={i} selected={i === 1}>{x}</option>)}</select></label>
-    </div>
-  </details>
 
   <h2 id="plan">{T.plan}</h2>
   <div class="tp-summary" data-summary></div>
@@ -134,7 +138,7 @@ const T = en ? {
   </div>
 </Base>
 
-<script is:inline define:vars={{ data, zones, ORDER, DEALS, T: { ...T, days: undefined, short: undefined }, SHORT: en ? 'This route needs about N days. Pick fewer dramas or a longer trip.' : '이 코스는 약 N일이 필요해요. 드라마를 줄이거나 기간을 늘려 보세요.', BASE: href(lang, ''), en }}>
+<script is:inline define:vars={{ data, zones, ORDER, DEALS, T: { ...T, days: undefined, short: undefined }, BASE: href(lang, ''), en }}>
   (() => {
     const $ = (s) => document.querySelector(s);
     const boxes = [...document.querySelectorAll('.tp-pick input')];
@@ -149,44 +153,65 @@ const T = en ? {
     const legH = (a, b) => a === 'seoul' ? zones[b].hrs : b === 'seoul' ? zones[a].hrs : Math.max(1, Math.round((km(a, b) / 70 + 0.5) * 2) / 2);
     const legFare = (a, b) => (a === 'jeju' || b === 'jeju') ? 80000 : Math.round(km(a, b) * 110 / 1000) * 1000;
     const days = (n) => en ? `${n} day${n > 1 ? 's' : ''}` : `${n}일`;
+    const cityBtns = [...document.querySelectorAll('.tp-cityb')], msg = $('[data-msg]');
+    const nm = (z) => zones[z].name;
+    const selCities = () => cityBtns.filter((x) => x.classList.contains('on')).map((x) => x.dataset.city);
+    // Spots per region for a set of dramas, limited to the chosen cities (if any).
+    const gather = (keys, cities) => { const byZone = {}; let abroad = false;
+      data.filter((f) => keys.includes(f.key)).forEach((f) => f.spots.forEach((s, si) => { if (s.zone === 'abroad') { abroad = true; return; } if (cities.length && !cities.includes(s.zone)) return; (byZone[s.zone] ??= []).push({ ...s, key: `${f.key}:${si}`, drama: f.name, guide: f.guide }); }));
+      return { byZone, abroad }; };
+    // Days a set of regions really needs: Seoul ~4 spots a day; other regions at least a day (+½ if 2.5 h+ from Seoul); Jeju at least 2 days + the flight.
+    const needDays = (byZone) => { let d = 0; for (const [z, sp] of Object.entries(byZone)) { const n = sp.length;
+      d += z === 'seoul' ? Math.ceil(n / 4) : z === 'jeju' ? Math.max(2, Math.ceil(n / 3)) + 0.5 : Math.max(1, Math.ceil(n / 3)) + (zones[z].hrs >= 2.5 ? 0.5 : 0); }
+      return Math.ceil(d) + 1; };  // +1: arrival/departure day
+    const zoneNames = (byZone) => Object.keys(byZone).sort((a, b) => ORDER.indexOf(a) - ORDER.indexOf(b)).map(nm).join(' + ');
+    const tooShort = (byZone, len) => en ? `${len} days is too short for ${zoneNames(byZone)} (needs about ${needDays(byZone)} days). Choose a longer trip or fewer cities.` : `${len}일로는 ${zoneNames(byZone)}을(를) 다 돌기 어려워요(약 ${needDays(byZone)}일 필요). 기간을 늘리거나 도시를 줄여 주세요.`;
+    const say = (t) => { msg.textContent = t ? '⚠️ ' + t : ''; msg.hidden = !t; };
+    const keysNow = () => boxes.filter((b) => b.checked).map((b) => b.value);
+    // Mark drama cards that don't fit the trip length or the chosen cities.
+    const markCards = () => { const len = +$('[data-len]').value, cities = selCities(), keys = keysNow();
+      boxes.forEach((b) => { const card = b.closest('.tp-pick'), needEl = card.querySelector('.tp-need'); const zs = card.dataset.zones.split(',');
+        const off = cities.length && !zs.some((z) => cities.includes(z)); card.classList.toggle('off', !!off);
+        let nope = false; if (!b.checked && !off) { const g = gather([...keys, b.value], cities); const nd = needDays(g.byZone); nope = nd > len; needEl.textContent = nope ? (en ? `needs ${nd}+ days` : `${nd}일 이상 필요`) : ''; } else needEl.textContent = '';
+        needEl.hidden = !nope; card.classList.toggle('nope', nope); }); };
     const build = (scroll) => {
-      const keys = boxes.filter((b) => b.checked).map((b) => b.value);
+      const keys = keysNow(), cities = selCities();
       const len = +$('[data-len]').value, ppl = +$('[data-ppl]').value, sty = +$('[data-style]').value;
-      const url = new URL(location.href); if (keys.length) url.searchParams.set('d', keys.join(',')); else url.searchParams.delete('d');
-      len ? url.searchParams.set('len', len) : url.searchParams.delete('len'); url.searchParams.set('ppl', ppl); url.searchParams.set('style', sty);
+      const url = new URL(location.href); keys.length ? url.searchParams.set('d', keys.join(',')) : url.searchParams.delete('d');
+      cities.length ? url.searchParams.set('c', cities.join(',')) : url.searchParams.delete('c');
+      url.searchParams.set('len', len); url.searchParams.set('ppl', ppl); url.searchParams.set('style', sty);
       history.replaceState(null, '', url);
-      if (!keys.length) { plan.innerHTML = `<p class="muted">${esc(T.empty)}</p>`; summary.textContent = ''; actions.hidden = true; budgetEl.innerHTML = ''; return; }
-      const chosen = data.filter((f) => keys.includes(f.key));
-      const byZone = {}; let abroad = false;
-      chosen.forEach((f) => f.spots.forEach((s, si) => { if (s.zone === 'abroad') { abroad = true; return; } (byZone[s.zone] ??= []).push({ ...s, key: `${f.key}:${si}`, drama: f.name, guide: f.guide }); }));
-      // Seoul can have many spots: split it into days of up to 4.
-      const dayList = [];
+      cityBtns.forEach((x) => x.setAttribute('aria-pressed', x.classList.contains('on')));
+      markCards();
+      const { byZone, abroad } = gather(keys, cities);
+      const blank = (t) => { plan.innerHTML = `<p class="muted">${esc(t)}</p>`; summary.textContent = ''; actions.hidden = true; budgetEl.innerHTML = ''; };
+      if (!keys.length) return blank(T.empty);
+      if (!Object.keys(byZone).length) return blank(en ? 'None of these dramas were filmed in the cities you picked.' : '고른 도시에는 이 드라마 촬영지가 없어요.');
+      if (needDays(byZone) > len) { say(tooShort(byZone, len)); return blank(tooShort(byZone, len)); }
       // Route: Seoul first, then the mainland regions in the shortest loop back to Seoul, Jeju last (by plane).
       const main = Object.keys(byZone).filter((z) => z !== 'seoul' && z !== 'jeju');
-      const order = ['seoul', ...bestLoop(main), ...(byZone.jeju ? ['jeju'] : [])].filter((z) => byZone[z] || z === 'seoul');
+      const order = [...(byZone.seoul ? ['seoul'] : []), ...bestLoop(main), ...(byZone.jeju ? ['jeju'] : [])];
       if (byZone.seoul) byZone.seoul.sort((a, b) => a.sub - b.sub);
-      let prev = 'seoul';
-      order.forEach((z) => { const sp = byZone[z]; if (!sp) return; for (let i = 0; i < sp.length; i += 4) { dayList.push({ z, spots: sp.slice(i, i + 4), from: i === 0 && z !== prev ? prev : null }); } prev = z; });
+      // Days per region: the minimum, then spare days go to the busiest region (never a day without spots).
+      const zd = {}; order.forEach((z) => { const n = byZone[z].length; zd[z] = z === 'seoul' ? Math.ceil(n / 4) : z === 'jeju' ? Math.min(n, Math.max(2, Math.ceil(n / 3))) : Math.max(1, Math.ceil(n / 3)); });
+      let spare = len - 1 - Object.values(zd).reduce((a, b) => a + b, 0);
+      while (spare > 0) { const z = order.filter((x) => byZone[x].length > zd[x]).sort((a, b) => byZone[b].length / zd[b] - byZone[a].length / zd[a])[0]; if (!z) break; zd[z]++; spare--; }
+      const dayList = []; let prev = 'seoul';
+      order.forEach((z) => { const sp = byZone[z], n = zd[z]; let k = 0; for (let i = 0; i < n; i++) { const take = Math.ceil((sp.length - k) / (n - i)); dayList.push({ z, spots: sp.slice(k, k + take), from: i === 0 && z !== prev ? prev : null }); k += take; } prev = z; });
       const lastZ = prev;
-      // Route warnings: long legs, far-off regions with few spots, too much moving for the trip length, Jeju flight.
-      const W = []; const nm = (z) => zones[z].name;
-      const stopsW = ['seoul', ...order.filter((z) => byZone[z] && z !== 'seoul' && z !== 'jeju'), 'seoul'];
-      const loopKm = (zs) => { let d = 0, c = 'seoul'; for (const z of zs) { d += km(c, z); c = z; } return d + km(c, 'seoul'); };
-      const mainOrd = stopsW.slice(1, -1);
-      let moveH = 0; for (let i = 1; i < stopsW.length; i++) { const h = legH(stopsW[i - 1], stopsW[i]); moveH += h;
-        const a = stopsW[i - 1], b = stopsW[i]; if (h >= 3.5 && a !== 'seoul' && b !== 'seoul') { const via = zones[a].hrs + zones[b].hrs; const tip = via <= h + 0.5 ? (en ? ` Going back through Seoul by KTX (about ${via} h) is a good alternative.` : ` 서울을 거쳐 KTX로 가는 방법(약 ${via}시간)도 고려해 보세요.`) : '';
-          W.push((en ? `${nm(a)} → ${nm(b)} is a long ride (about ${h} h).` : `${nm(a)} → ${nm(b)} 구간이 길어요(약 ${h}시간).`) + tip); } }
-      mainOrd.forEach((z) => { const n = byZone[z].length; if (n > 1 || mainOrd.length < 2) return; const extra = (loopKm(mainOrd) - loopKm(mainOrd.filter((x) => x !== z))) / 80;
-        if (extra >= 2) W.push(en ? `${nm(z)} has only 1 spot (${byZone[z][0].drama}) but adds about ${Math.round(extra)} h of travel. Skip it if you're short on time.` : `${nm(z)}은(는) 촬영지가 1곳(${byZone[z][0].drama})뿐인데 이동이 약 ${Math.round(extra)}시간 늘어나요. 시간이 부족하면 빼는 걸 추천해요.`); });
-      if (byZone.jeju && mainOrd.length) W.push(en ? 'Jeju needs a flight. Give it at least 2 days, and book the flight early.' : '제주는 비행기로 가야 해요. 최소 2일은 잡고 항공권은 미리 예약하세요.');
-      const totalD = len || 0; if (mainOrd.length >= 3 && moveH > 0 && (totalD ? moveH > totalD * 2.5 : true)) W.push(en ? `You'll spend about ${Math.round(moveH)} h on buses and trains across ${mainOrd.length} regions. Consider fewer dramas or a longer trip.` : `${mainOrd.length}개 지역을 도느라 버스·기차에서 약 ${Math.round(moveH)}시간을 보내요. 드라마를 줄이거나 기간을 늘려 보세요.`);
+      const W = [];
+      const stopsW = ['seoul', ...order.filter((z) => z !== 'seoul' && z !== 'jeju'), 'seoul'];
+      for (let i = 1; i < stopsW.length - 1; i++) { const a2 = stopsW[i - 1], b2 = stopsW[i], h = legH(a2, b2);
+        if (h >= 3.5 && a2 !== 'seoul') { const via = zones[a2].hrs + zones[b2].hrs; W.push((en ? `${nm(a2)} → ${nm(b2)} is a long ride (about ${h} h).` : `${nm(a2)} → ${nm(b2)} 구간이 길어요(약 ${h}시간).`) + (via <= h + 0.5 ? (en ? ` Going back through Seoul by KTX (about ${via} h) is a good alternative.` : ` 서울을 거쳐 KTX로 가는 방법(약 ${via}시간)도 고려해 보세요.`) : '')); } }
+      if (byZone.jeju && order.length > 1) W.push(en ? 'Jeju needs a flight: book it early.' : '제주는 비행기로 가요. 항공권은 미리 예약하세요.');
+      const used = dayList.length + 1; let fill = '';
+      if (used < len) { const pickedZ = Object.keys(byZone); const sug = data.filter((f) => !keys.includes(f.key) && f.spots.some((x) => pickedZ.includes(x.zone))).map((f) => f.name).slice(0, 4);
+        fill = en ? `Your dramas fill about ${used} of ${len} days. ${sug.length ? `Also filmed nearby: ${sug.join(', ')}.` : 'Add another drama or city to fill the rest.'}` : `고른 드라마로 ${len}일 중 약 ${used}일이 채워져요. ${sug.length ? `근처에서 촬영한 드라마: ${sug.join(', ')}.` : '드라마나 도시를 더 골라 보세요.'}`; }
+      say('');
       const nSpots = dayList.reduce((n, d) => n + d.spots.length, 0);
-      const need = dayList.length; const warn = len && len < need;
-      if (len > need) for (let i = need; i < len; i++) dayList.push({ z: 'seoul', spots: [], free: true });
-      const others = order.filter((z) => byZone[z] && z !== 'seoul'); const routeTxt = others.length ? ['seoul', ...others, 'seoul'].map((z) => zones[z].name) : [zones.seoul.name];
-      summary.innerHTML = `<span class="route">🧭 ${esc(T.route)}: ${routeTxt.map(esc).join(' → ')}</span><br><strong>${days(dayList.length)}</strong> · ${nSpots} ${esc(T.spots)} · ${chosen.map((f) => esc(f.name)).join(', ')}`;
-      plan.innerHTML = (W.length ? `<div class="tp-route-warn"><b>⚠️ ${en ? 'Route check' : '동선 주의'}</b><ul>${W.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></div>` : '') + (warn ? `<p class="tp-warn">⚠️ ${esc(SHORT.replace('N', need))}</p>` : '') + dayList.map((d, i) => {
-        if (d.free) return `<article class="tp-day free"><header><span class="dn">${en ? `${esc(T.day)} ${i + 1}` : `${i + 1}${esc(T.day)}`}</span><h3>🌿 ${esc(T.free)}</h3></header><p>${esc(T.freeTxt)}</p><p class="sb">${T.freeLinks.map(([u, l]) => `<a href="${BASE}${u}">${esc(l)} →</a>`).join(' · ')}</p></article>`;
+      const others = order.filter((z) => z !== 'seoul'); const routeTxt = ['seoul', ...others, ...(others.length ? ['seoul'] : [])].map(nm);
+      summary.innerHTML = `<span class="route">🧭 ${esc(T.route)}: ${routeTxt.map(esc).join(' → ')}</span><br><strong>${days(len)}</strong> · ${nSpots} ${esc(T.spots)} · ${[...new Set(Object.values(byZone).flat().map((x) => x.drama))].map(esc).join(', ')}`;
+      plan.innerHTML = (fill ? `<p class="tp-fill">💡 ${esc(fill)}</p>` : '') + (W.length ? `<div class="tp-route-warn"><b>⚠️ ${en ? 'Route check' : '동선 주의'}</b><ul>${W.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></div>` : '') + dayList.map((d, i) => {
         const zn = zones[d.z]; const deal = zn.deal ? DEALS[zn.deal] : null;
         return `<article class="tp-day">
           <header><span class="dn">${en ? `${esc(T.day)} ${i + 1}` : `${i + 1}${esc(T.day)}`}</span><h3>📍 ${esc(zn.name)}</h3></header>
@@ -201,10 +226,10 @@ const T = en ? {
       }).join('') + (lastZ !== 'seoul' ? `<p class="leg">🚆 ${esc(T.back)}: ${esc(zones[lastZ].name)} → ${esc(zones.seoul.name)}</p>` : '') + (abroad ? `<p class="tp-abroad">🇨🇭 ${esc(T.abroad)}</p>` : '');
       actions.hidden = false;
       // Budget (per person, KRW). Rooms are shared by two in mid-range/comfortable; dorm beds are per person.
-      const nDays = Math.max(dayList.length, 1), nights = Math.max(nDays - 1, 1);
+      const nDays = len, nights = Math.max(len - 1, 1);
       const R = [{ room: 35000, perBed: true, food: 30000, local: 10000, sights: 10000 }, { room: 150000, food: 55000, local: 12000, sights: 25000 }, { room: 280000, food: 90000, local: 35000, sights: 50000 }][sty];
       const stay = R.perBed ? R.room * nights : Math.ceil(ppl / 2) * R.room * nights / ppl;
-      const stops = ['seoul', ...order.filter((z) => byZone[z] && z !== 'seoul'), 'seoul'];
+      const stops = ['seoul', ...order.filter((z) => z !== 'seoul'), 'seoul'];
       let inter = 0; for (let i = 1; i < stops.length; i++) if (stops[i] !== stops[i - 1]) inter += legFare(stops[i - 1], stops[i]);
       const rows = [[T.stayL, stay], [T.foodL, R.food * nDays], [T.localL, R.local * nDays], [T.sightsL, R.sights * nDays], [T.interL, inter], [T.airL, 10000]].filter((r) => r[1] > 0);
       const per = rows.reduce((n, r) => n + r[1], 0);
@@ -223,13 +248,18 @@ const T = en ? {
     };
     const qs = new URLSearchParams(location.search);
     for (const [k, sel] of [['len', '[data-len]'], ['ppl', '[data-ppl]'], ['style', '[data-style]']]) { const v = qs.get(k); if (v && [...$(sel).options].some((o) => o.value === v)) $(sel).value = v; }
-    document.querySelectorAll('.tp-opts select').forEach((x) => x.onchange = () => build(false));
-    const pre = qs.get('d');
-    if (pre) { const k = pre.split(','); boxes.forEach((b) => b.checked = k.includes(b.value)); build(false); }
-    boxes.forEach((b) => b.onchange = () => build(false));
+    (qs.get('c') || '').split(',').forEach((c) => cityBtns.find((x) => x.dataset.city === c)?.classList.add('on'));
+    (qs.get('d') || '').split(',').forEach((k) => { const b = boxes.find((x) => x.value === k); if (b) b.checked = true; });
+    // Refuse a pick that makes the trip impossible, and say why.
+    const tryChange = (apply, undo) => { apply(); const g = gather(keysNow(), selCities()); const len = +$('[data-len]').value;
+      if (keysNow().length && needDays(g.byZone) > len) { const t = tooShort(g.byZone, len); undo(); build(false); say(t); return; } build(false); };
+    boxes.forEach((b) => b.onchange = () => { const v = b.checked; tryChange(() => {}, () => { b.checked = !v; }); });
+    cityBtns.forEach((x) => x.onclick = () => tryChange(() => x.classList.toggle('on'), () => x.classList.toggle('on')));
+    $('[data-len]').onchange = () => build(false);
+    $('[data-ppl]').onchange = $('[data-style]').onchange = () => build(false);
     $('[data-go]').onclick = () => build(true);
-    $('[data-all]').onclick = () => { boxes.forEach((b) => b.checked = true); build(false); };
-    $('[data-none]').onclick = () => { boxes.forEach((b) => b.checked = false); build(false); };
+    $('[data-none]').onclick = () => { boxes.forEach((b) => b.checked = false); say(''); build(false); };
+    build(false);
     $('[data-close]').onclick = () => $('[data-taxi]').hidden = true;
     $('[data-taxi]').onclick = (e) => { if (e.target === e.currentTarget) e.currentTarget.hidden = true; };
     $('[data-print]').onclick = () => print();
@@ -279,11 +309,20 @@ const T = en ? {
   .tp-optrow select { padding:8px 10px; border:1px solid var(--line); border-radius:10px; font-size:1rem; background:#fff; color:var(--text); min-width:110px; }
   .tp-day .leg, .leg { margin:6px 0; font-weight:800; color:var(--accent); }
   .tp-summary .route { font-size:.92rem; color:var(--muted); font-weight:700; }
+  .tp-optrow.top { margin:0 0 6px; }
+  .tp-cities { display:flex; flex-wrap:wrap; gap:8px; margin:8px 0 4px; }
+  .tp-cityb { border:2px solid var(--line); background:#fff; border-radius:999px; padding:7px 14px; font-weight:700; cursor:pointer; font-size:.95rem; color:var(--text); }
+  .tp-cityb small { color:var(--muted); font-weight:600; margin-left:2px; }
+  .tp-cityb.on { background:var(--text); color:#fff; border-color:var(--text); } .tp-cityb.on small { color:#ddd; }
+  .tp-msg { padding:10px 14px; border-radius:12px; background:#ffe9e9; color:#a3122a; font-weight:700; margin:8px 0; }
+  .tp-pick.off { opacity:.35; } .tp-pick.nope img { filter: grayscale(1); opacity:.4; }
+  .tp-pick .tp-need { display:block; color:#ffb3c0; font-size:.78rem; font-weight:800; margin-top:2px; }
+  .tp-fill { padding:10px 14px; border-radius:12px; background:#eef6ff; margin:8px 0; }
+  .small { font-size:.88rem; }
   .tp-pick .tp-city { display:block; font-weight:600; font-size:.78rem; opacity:.85; margin-top:2px; }
   .tp-route-warn { padding:10px 14px; border-radius:12px; background:#fff4e0; border:1px solid #f3d29b; margin:8px 0 12px; }
   .tp-route-warn ul { margin:6px 0 0; padding-left:1.2em; } .tp-route-warn li { margin:4px 0; font-size:.93rem; }
   .tp-warn { padding:10px 14px; border-radius:12px; background:#fff4e0; font-weight:700; }
-  .tp-day.free { background:#f4fbf6; }
   .tp-budget { margin:16px 0; padding:16px 18px; border-radius:18px; background:#fff; border:2px solid var(--accent-soft, #ffd6de); }
   .tp-budget h3 { margin:0 0 8px; }
   .tp-budget table { width:100%; border-collapse:collapse; }
@@ -299,5 +338,5 @@ const T = en ? {
   .tp-taxi .ta { margin:10px 0; font-weight:900; font-size:clamp(1.6rem,7vw,2.4rem); line-height:1.3; word-break:keep-all; }
   .tp-taxi .tg { margin:0 0 16px; font-weight:800; font-size:1.2rem; }
   .tp-taxi button { border:0; background:#111; color:#fff; border-radius:999px; padding:10px 22px; font-weight:800; cursor:pointer; }
-  @media print { .tp-hero, .tp-picks, .tp-tools, .tp-go, .tp-actions, .tp-taxi, .site-header, .site-footer, .taxi, .stamp, .tp-opts { display:none !important; } .tp-day { box-shadow:none; break-inside:avoid; } }
+  @media print { .tp-hero, .tp-picks, .tp-tools, .tp-go, .tp-actions, .tp-taxi, .site-header, .site-footer, .taxi, .stamp, .tp-cities, .tp-optrow, .tp-msg { display:none !important; } .tp-day { box-shadow:none; break-inside:avoid; } }
 </style>
