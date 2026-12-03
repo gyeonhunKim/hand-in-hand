@@ -34,7 +34,7 @@ Ask international aespa fans who carries the high notes, and the answer comes fa
 - **Fashion.** She's a **Gucci global ambassador** and walked the 2026 LACMA Art+Film Gala in Los Angeles for the brand in November.
 - **Funny on variety shows.** She was one of the guests in the final season of Lee Young-ji's YouTube talk show *No Prepare* (차쥐뿔). More on that show: [No Prepare explained](/posts/lee-young-ji-talk-show-explained/).
 
-<div class="yt" data-id="jWQx2f-CErU" data-artist="aespa" data-song="Whiplash · Official MV" data-hue="300"></div>
+<div class="yt" data-img="/photos/cc-ningning-2026.webp" data-id="jWQx2f-CErU" data-artist="aespa" data-song="Whiplash · Official MV" data-hue="300"></div>
 
 ## aespa right now (December 2026)
 

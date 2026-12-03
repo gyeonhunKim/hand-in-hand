@@ -34,7 +34,7 @@ sources:
 - **패션.** **구찌 글로벌 앰배서더**로 11월 LA 'LACMA 아트+필름 갈라'에 참석했어요.
 - **예능.** 이영지의 '차린건 쥐뿔도 없지만' 마지막 시즌 게스트였어요. [차쥐뿔 정리](/ko/posts/lee-young-ji-talk-show-explained/)
 
-<div class="yt" data-id="jWQx2f-CErU" data-artist="aespa" data-song="Whiplash · 공식 뮤비" data-hue="300"></div>
+<div class="yt" data-img="/photos/cc-ningning-2026.webp" data-id="jWQx2f-CErU" data-artist="aespa" data-song="Whiplash · 공식 뮤비" data-hue="300"></div>
 
 ## 지금 에스파 (2026년 12월)
 

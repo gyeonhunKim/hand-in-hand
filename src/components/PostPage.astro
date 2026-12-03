@@ -234,8 +234,11 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [{ ...jsonLdPost, '
     const label = el.dataset.id ? (ko ? '공식 영상' : 'OFFICIAL VIDEO') : (ko ? '유튜브에서 보기' : 'WATCH ON YOUTUBE');
     el.innerHTML = `<span class="yt-k">K</span><span class="yt-l">${label}</span><span class="yt-a"></span><span class="yt-s"></span><span class="yt-p"></span>`;
     el.querySelector('.yt-a').textContent = el.dataset.artist || ''; el.querySelector('.yt-s').textContent = el.dataset.song || '';
-    // Official videos: show the channel's own YouTube thumbnail (served by YouTube, part of the embed) instead of our key art.
-    if (el.dataset.id && /^[\w-]{11}$/.test(el.dataset.id)) { el.classList.add('yt-thumb'); el.style.backgroundImage = `linear-gradient(180deg, rgba(0,0,0,.15), rgba(0,0,0,.65)), url(https://i.ytimg.com/vi/${el.dataset.id}/hqdefault.jpg)`; }
+    // Card background: our own copyright-free image (data-img: a cc-*/art-* photo of ours), never YouTube's thumbnail.
+    const arts = ['art-music-stage', 'art-lightstick-ocean', 'art-photocards', 'art-noraebang'];
+    const key = (el.dataset.id || el.dataset.artist || '').split('').reduce((a, c) => a + c.charCodeAt(0), 0);
+    const img = /^\/photos\/[\w-]+\.webp$/.test(el.dataset.img || '') ? el.dataset.img : `/photos/${arts[key % arts.length]}.webp`;
+    el.insertAdjacentHTML('afterbegin', `<img class="yt-bg" src="${img}" alt="" loading="lazy" decoding="async" /><span class="yt-shade"></span>`);
     el.setAttribute('aria-label', `${el.dataset.artist} – ${el.dataset.song}`);
     if (el.tagName === 'A') { el.target = '_blank'; el.rel = 'noopener'; return; }
     el.setAttribute('role', 'button'); el.tabIndex = 0;

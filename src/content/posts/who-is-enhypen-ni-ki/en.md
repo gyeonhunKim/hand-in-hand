@@ -60,7 +60,7 @@ Exact cafés and dates change every year, so **check fan accounts on X before yo
 
 ## Start here if you're new
 
-<div class="yt" data-id="K5SXamqxoio" data-artist="ENHYPEN" data-song="Checkmate · Official MV" data-hue="280"></div>
+<div class="yt" data-img="/photos/cc-niki-2022.webp" data-id="K5SXamqxoio" data-artist="ENHYPEN" data-song="Checkmate · Official MV" data-hue="280"></div>
 
 1. Watch his **solo fancams** from music shows (search "니키 직캠").
 2. Watch *I-LAND* clips to see where the group came from.

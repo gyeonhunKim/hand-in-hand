@@ -56,7 +56,7 @@ sources:
 
 ## 입문한다면 여기부터
 
-<div class="yt" data-id="nQ6wLuYvGd4" data-artist="ENHYPEN" data-song="Given-Taken · Official MV (데뷔곡)" data-hue="280"></div>
+<div class="yt" data-img="/photos/cc-jungwon-2024.webp" data-id="nQ6wLuYvGd4" data-artist="ENHYPEN" data-song="Given-Taken · Official MV (데뷔곡)" data-hue="280"></div>
 
 1. 위 데뷔곡 뮤비를 보고 *I-LAND* 파이널 영상을 보세요.
 2. "정원 직캠"으로 검색해 개인 직캠을 보세요.

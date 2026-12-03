@@ -56,7 +56,7 @@ If you're in Seoul around his birthday, look for **생일 카페** (*saengil kap
 
 ## Start here if you're new
 
-<div class="yt" data-id="nQ6wLuYvGd4" data-artist="ENHYPEN" data-song="Given-Taken · Official MV (debut)" data-hue="280"></div>
+<div class="yt" data-img="/photos/cc-jungwon-2024.webp" data-id="nQ6wLuYvGd4" data-artist="ENHYPEN" data-song="Given-Taken · Official MV (debut)" data-hue="280"></div>
 
 1. Watch the debut MV above, then the *I-LAND* finale clips.
 2. Search "정원 직캠" for his solo fancams.

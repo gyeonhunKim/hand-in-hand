@@ -12,7 +12,7 @@ image: /photos/cc-lee-jae-wook-2024.webp
 
 ## 첫 작품: 환혼 (2022–2023)
 
-<div class="yt" data-id="50kLmhGpt1s" data-artist="환혼" data-song="공식 예고편 · Netflix K-Content" data-hue="200"></div>
+<div class="yt" data-img="/photos/cc-lee-jae-wook-2024.webp" data-id="50kLmhGpt1s" data-artist="환혼" data-song="공식 예고편 · Netflix K-Content" data-hue="200"></div>
 
 하나만 본다면 이거예요. 술사들의 가상 나라 **대호국**을 배경으로 한 판타지, 홍자매(호텔 델루나) 작품.
 
