@@ -244,5 +244,117 @@
     "why_ko": "조용하고 전망 좋음"
    }
   ]
+ },
+ "london": {
+  "en": "London",
+  "ko": "런던",
+  "q": "London",
+  "areas": [
+   {
+    "en": "Greenwich Peninsula",
+    "ko": "그리니치 페닌슐라",
+    "q": "Greenwich Peninsula, London",
+    "why_en": "walk to The O2",
+    "why_ko": "O2까지 걸어서"
+   },
+   {
+    "en": "Canary Wharf",
+    "ko": "카나리 워프",
+    "q": "Canary Wharf, London",
+    "why_en": "one Jubilee line stop to The O2",
+    "why_ko": "O2까지 주빌리선 한 정거장"
+   },
+   {
+    "en": "Stratford",
+    "ko": "스트랫퍼드",
+    "q": "Stratford, London",
+    "why_en": "good value, Jubilee line",
+    "why_ko": "가성비, 주빌리선"
+   }
+  ]
+ },
+ "manchester": {
+  "en": "Manchester",
+  "ko": "맨체스터",
+  "q": "Manchester",
+  "areas": [
+   {
+    "en": "Around Victoria station",
+    "ko": "빅토리아역 주변",
+    "q": "Manchester Victoria",
+    "why_en": "the arena is next to the station",
+    "why_ko": "공연장이 역에 붙어 있음"
+   },
+   {
+    "en": "Northern Quarter",
+    "ko": "노던 쿼터",
+    "q": "Northern Quarter, Manchester",
+    "why_en": "cafés, 10 min walk",
+    "why_ko": "카페 많고 걸어서 10분"
+   }
+  ]
+ },
+ "milan": {
+  "en": "Milan",
+  "ko": "밀라노",
+  "q": "Milan",
+  "areas": [
+   {
+    "en": "Rogoredo / Porta Romana",
+    "ko": "로고레도 · 포르타 로마나",
+    "q": "Porta Romana, Milan",
+    "why_en": "M3 line, arena shuttle from Rogoredo",
+    "why_ko": "M3 노선, 로고레도에서 셔틀"
+   },
+   {
+    "en": "Duomo (city centre)",
+    "ko": "두오모 (시내)",
+    "q": "Duomo, Milan",
+    "why_en": "sightseeing, M3 straight to Rogoredo",
+    "why_ko": "관광, M3로 로고레도 직행"
+   }
+  ]
+ },
+ "barcelona": {
+  "en": "Barcelona",
+  "ko": "바르셀로나",
+  "q": "Barcelona",
+  "areas": [
+   {
+    "en": "Plaça d'Espanya",
+    "ko": "에스파냐 광장",
+    "q": "Plaça d'Espanya, Barcelona",
+    "why_en": "closest to Montjuïc",
+    "why_ko": "몬주익과 가장 가까움"
+   },
+   {
+    "en": "Poble-sec / Sant Antoni",
+    "ko": "포블섹 · 산 안토니",
+    "q": "Poble-sec, Barcelona",
+    "why_en": "tapas bars, walk or funicular up",
+    "why_ko": "타파스 바, 걸어서나 푸니쿨라로"
+   }
+  ]
+ },
+ "paris": {
+  "en": "Paris",
+  "ko": "파리",
+  "q": "Paris",
+  "areas": [
+   {
+    "en": "Bercy",
+    "ko": "베르시",
+    "q": "Bercy, Paris",
+    "why_en": "walk to Accor Arena",
+    "why_ko": "아코르 아레나까지 걸어서"
+   },
+   {
+    "en": "Gare de Lyon",
+    "ko": "리옹역",
+    "q": "Gare de Lyon, Paris",
+    "why_en": "M14 one stop, trains from all over",
+    "why_ko": "M14 한 정거장, 기차 편리"
+   }
+  ]
  }
 }

@@ -20,7 +20,7 @@ export const POST_STAYS: Record<string, string[]> = {
   'jeju-car-rental-guide': ['jeju'], 'seoul-kpop-concert-venues-where-to-stay': ['seoul'], 'korean-phrases-for-hotels': ['seoul', 'busan', 'jeonju'],  'seoul-kdrama-filming-locations': ['seoul'],
   'korean-pick-seochon-vs-bukchon': ['seoul'], 'korean-pick-ikseon-dong-vs-insadong': ['seoul'], 'korean-pick-seongsu-vs-gangnam': ['seoul'],
   'korean-pick-naksan-park-vs-namsan': ['seoul'], 'korean-pick-mangwon-market-vs-myeongdong': ['seoul'], 'korean-pick-huinnyeoul-vs-haeundae': ['busan'],
-  'kpop-fan-trip-seoul-3-days': ['seoul'], 'korean-menu-words': ['seoul'],
+  'kpop-fan-trip-seoul-3-days': ['seoul'], 'aespa-europe-tour-2027-where-to-stay': ['london', 'manchester', 'milan', 'barcelona', 'paris'], 'korean-menu-words': ['seoul'],
   'korean-fried-chicken-chimaek-guide': ['seoul', 'suwon'], 'kdrama-expressions-daebak-jinjja': ['seoul'],
   'korean-bbq-guide': ['seoul', 'jeju'], 'how-to-say-thank-you-in-korean': ['seoul'], 'how-to-say-sorry-in-korean': ['seoul'],
   'top5-korean-cafe-words': ['seoul'], 'korean-valentines-white-day-black-day': ['seoul'], 'korean-birthday-culture': ['seoul'], 'kpop-choreography-words': ['seoul'], 'korean-music-shows-explained': ['seoul'], 'merry-christmas-in-korean': ['seoul'], 'seollal-korean-lunar-new-year': ['seoul'], 'ski-resorts-near-seoul': ['seoul', 'gangneung'], 'nami-island-day-trip': ['seoul'], 'seoul-day-trips': ['seoul', 'suwon'], 'temple-stay-korea-guide': ['seoul', 'gyeongju'], 'korea-bucket-list': ['seoul', 'busan', 'jeju'],

@@ -50,8 +50,14 @@ const jsonLd = {
     </section>
   )}
   <aside class="bridge">
-    <p class="bt">{lang !== 'ko' ? '✈️ Thinking of visiting Korea?' : '✈️ 한국 여행도 생각 중이라면'}</p>
-    <p><a href={href(lang, 'filming-locations/')}>{lang !== 'ko' ? 'K-drama filming locations' : 'K-드라마 촬영지'}</a> · <a href={href(lang, 'trip-planner/')}>{lang !== 'ko' ? 'Trip planner' : '여행 플래너'}</a> · <a href={href(lang, 'festivals/')}>{lang !== 'ko' ? 'Festivals in Korea' : '한국 축제'}</a></p>
+    <p class="bt">{lang !== 'ko' ? '💜 Want to see your idols live?' : '💜 최애를 직접 보고 싶다면'}</p>
+    <ul class="blinks">
+      <li><a href={href(lang, 'posts/kpop-fan-trip-seoul-3-days/')}>{lang !== 'ko' ? 'K-pop fan trip to Seoul: a 3-day plan' : 'K-pop 팬 서울 여행 3일 코스'}</a></li>
+      <li><a href={href(lang, 'posts/seoul-kpop-concert-venues-where-to-stay/')}>{lang !== 'ko' ? 'Seoul concert venues & where to stay' : '서울 콘서트장 가는 법과 숙소'}</a></li>
+      <li><a href={href(lang, 'posts/kpop-concerts-europe-2027/')}>{lang !== 'ko' ? 'K-pop concerts in Europe 2027' : '2027 유럽 K-pop 콘서트'}</a></li>
+      <li><a href={href(lang, 'posts/aespa-europe-tour-2027-where-to-stay/')}>{lang !== 'ko' ? 'aespa Europe tour: arenas & where to stay' : '에스파 유럽 투어 공연장과 숙소'}</a></li>
+    </ul>
+    <p class="bsmall"><a href={href(lang, 'filming-locations/')}>{lang !== 'ko' ? 'K-drama filming locations' : 'K-드라마 촬영지'}</a> · <a href={href(lang, 'trip-planner/')}>{lang !== 'ko' ? 'Trip planner' : '여행 플래너'}</a></p>
   </aside>
   <SpeakScript />
 </Base>
@@ -64,6 +70,7 @@ const jsonLd = {
   .rom { color: var(--lilac); font-weight:600; margin: 2px 0; }
   .say { background:var(--accent-soft); color:var(--accent); border:0; border-radius:999px; padding:2px 8px; cursor:pointer; }
   .bridge { margin: 28px 0; padding: 14px 18px; border-radius: 14px; background: var(--accent-soft); max-width:720px; }
-  .bridge .bt { margin: 0 0 4px; font-weight: 800; } .bridge p { margin: 0; line-height: 1.8; } .bridge a { font-weight: 700; }
+  .bridge .bt { margin: 0 0 6px; font-weight: 800; font-size:1.05rem; } .bridge p { margin: 0; line-height: 1.8; } .bridge a { font-weight: 700; }
+  .blinks { margin: 0 0 8px; padding-left: 1.2em; line-height: 1.9; } .bsmall { font-size: .88rem; }
   .grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap:12px; }
 </style>
