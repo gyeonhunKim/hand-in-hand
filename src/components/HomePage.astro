@@ -1,4 +1,5 @@
 ---
+import LandmarkPicks from './LandmarkPicks.astro';
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import PostCard from './PostCard.astro';
@@ -75,22 +76,25 @@ for (const r of await getTitles(lang)) index[href(lang, `title/${r.id.split('/')
     knowsAbout: ['Korea travel', 'K-drama filming locations', 'K-dramas', 'Seoul', 'Busan', 'Jeju'] },
 ] }}>
   <section class="hero">
-    <h1>{en ? <>Travel the Korea you saw in <span class="nw">K-dramas</span></> : <><span class="nw">K-드라마</span> 속 한국, <span class="nw">직접 가 보기</span></>}</h1>
+    <h1>{en ? <>Visit the Korea you’ve seen <span class="nw">on screen</span></> : <><span class="nw">화면 속</span> 그 한국, <span class="nw">직접 가 보기</span></>}</h1>
     <p class="lead">{en ? 'Your Korean friend for the trip: filming locations, local tips and smart trip tools, built by a Korean developer in Budapest.' : '한국 가는 외국인 친구를 위한 한국인 친구. 부다페스트 사는 한국인 개발자가 촬영지, 현지 꿀팁, 여행 도구를 만들어요.'}</p>
     <p class="timeline" data-timeline></p>
     <a class="bigcta" href={href(lang, 'trip-planner/')}>{en ? 'Build my free K-drama trip →' : '무료 K-드라마 여행 일정 만들기 →'}</a>
     <p class="cta-note">{en ? 'No sign-up · Free itinerary · Taxi cards in Korean · Tips from a Korean' : '가입 없음 · 무료 일정 · 한국어 택시 카드 · 한국인 꿀팁'}</p>
-    <p class="dq">{en ? 'Which drama made you fall in love with Korea?' : '어떤 드라마 때문에 한국에 가고 싶어졌어요?'}</p>
-    <div class="dchips">
-      {heroDramas.map((f: any) => <a href={href(lang, `trip-planner/?d=${f.key}`)}>{en ? f.en : f.ko}</a>)}
-      <a class="more" href={href(lang, 'trip-planner/')}>{en ? 'More →' : '더 보기 →'}</a>
-    </div>
     {festive && (
       <a class="xmasbar" href={href(lang, 'posts/christmas-in-seoul-2026/')}>
         <span>🎄</span><span><strong>{en ? 'Christmas in Korea' : '한국의 크리스마스'}</strong> {en ? 'Seoul lights, Christmas markets and how Koreans really celebrate →' : '서울 불빛, 크리스마스 마켓, 한국인이 보내는 크리스마스 →'}</span>
       </a>
     )}
   </section>
+
+  <LandmarkPicks lang={lang}>
+    <p class="dq">{en ? 'Or start from a drama you loved:' : '좋아하는 드라마로 시작해도 돼요:'}</p>
+    <div class="dchips">
+      {heroDramas.map((f: any) => <a href={href(lang, `trip-planner/?d=${f.key}`)}>{en ? f.en : f.ko}</a>)}
+      <a class="more" href={href(lang, 'trip-planner/')}>{en ? 'More →' : '더 보기 →'}</a>
+    </div>
+  </LandmarkPicks>
 
   <section class="paths" aria-label={en ? 'Choose your path' : '관심사 고르기'}>
     <h2 class="ph">{en ? 'What are you interested in?' : '무엇이 궁금해요?'}</h2>

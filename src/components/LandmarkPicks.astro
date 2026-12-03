@@ -1,0 +1,106 @@
+---
+// Homepage: famous places first, the dramas/films shot there second ("You've seen this place in…").
+// Facts checked Dec 2026; animated films are marked "inspired by" (no real filming).
+import { href, type Lang } from '../i18n/ui';
+import { ktoCredit } from '../lib/credits';
+interface Props { lang: Lang }
+const { lang } = Astro.props; const en = lang !== 'ko';
+type Seen = [string, string, string];   // en, ko, year/type note
+type Spot = { photo: string; en: string; ko: string; area_en: string; area_ko: string; to: string; seen: Seen[] };
+const REGIONS: { key: string; en: string; ko: string; spots: Spot[] }[] = [
+  { key: 'seoul', en: 'Seoul', ko: '서울', spots: [
+    { photo: 'kto-seoul-sunset-tower', en: 'N Seoul Tower', ko: '남산서울타워', area_en: 'Namsan, central Seoul', area_ko: '서울 남산', to: 'posts/korean-pick-naksan-park-vs-namsan/',
+      seen: [['KPop Demon Hunters', '케이팝 데몬 헌터스', 'animated film 2025 · inspired'], ['Boys Over Flowers', '꽃보다 남자', '2009'], ['My Love from the Star', '별에서 온 그대', '2013']] },
+    { photo: 'kto-bukchon-roofs', en: 'Bukchon Hanok Village', ko: '북촌한옥마을', area_en: 'Jongno, Seoul', area_ko: '서울 종로', to: 'posts/korean-pick-seochon-vs-bukchon/',
+      seen: [['KPop Demon Hunters', '케이팝 데몬 헌터스', 'the hanok rooftop scene · inspired']] },
+    { photo: 'kto-deoksugung-wall', en: 'Deoksugung Stone Wall Road', ko: '덕수궁 돌담길', area_en: 'City Hall, Seoul', area_ko: '서울 시청', to: 'posts/goblin-filming-locations/',
+      seen: [['Goblin', '도깨비', '2016']] },
+    { photo: 'kto-itaewon-street', en: 'Itaewon', ko: '이태원', area_en: 'Yongsan, Seoul', area_ko: '서울 용산', to: 'posts/itaewon-class-filming-locations/',
+      seen: [['Itaewon Class', '이태원 클라쓰', '2020']] },
+    { photo: 'kto-seoul-night-river', en: 'Han River', ko: '한강', area_en: 'Through the middle of Seoul', area_ko: '서울 한가운데', to: 'posts/seoul-kdrama-filming-locations/',
+      seen: [['The Host', '괴물', 'film 2006'], ['Squid Game · Parasite · Vincenzo spots', '오징어 게임 · 기생충 · 빈센조 촬영지', 'more in Seoul']] },
+  ] },
+  { key: 'gyeonggi', en: 'Near Seoul', ko: '경기 · 근교', spots: [
+    { photo: 'kto-hwahongmun', en: 'Suwon Hwaseong Fortress', ko: '수원 화성', area_en: 'Suwon · 1 h from Seoul', area_ko: '수원 · 서울에서 1시간', to: 'posts/suwon-kdrama-day-trip/',
+      seen: [['Lovely Runner', '선재 업고 튀어', '2024'], ['Extraordinary Attorney Woo', '이상한 변호사 우영우', '2022']] },
+    { photo: 'kto-folk-village-autumn', en: 'Korean Folk Village', ko: '한국민속촌', area_en: 'Yongin · 1 h from Seoul', area_ko: '용인 · 서울에서 1시간', to: 'posts/seoul-day-trips/',
+      seen: [['The Moon Embracing the Sun', '해를 품은 달', '2012'], ['Many historical dramas', '수많은 사극', 'Joseon village set']] },
+    { photo: 'kto-nami-island-snow', en: 'Nami Island', ko: '남이섬', area_en: 'Chuncheon · 1.5 h from Seoul', area_ko: '춘천 · 서울에서 1시간 30분', to: 'posts/nami-island-day-trip/',
+      seen: [['Winter Sonata', '겨울연가', '2002']] },
+  ] },
+  { key: 'other', en: 'Other cities', ko: '다른 도시', spots: [
+    { photo: 'kto-goblin-breakwater', en: 'Jumunjin Breakwater', ko: '주문진 방파제', area_en: 'Gangneung · 2 h by KTX', area_ko: '강릉 · KTX 2시간', to: 'posts/gangneung-kdrama-day-trip/',
+      seen: [['Goblin', '도깨비', '2016'], ['The Glory', '더 글로리', '2022']] },
+    { photo: 'kto-seongsan', en: 'Seongsan Ilchulbong', ko: '성산일출봉', area_en: 'Jeju Island · 1 h flight', area_ko: '제주 · 비행기 1시간', to: 'posts/when-life-gives-you-tangerines-filming-locations/',
+      seen: [['When Life Gives You Tangerines', '폭싹 속았수다', '2025']] },
+    { photo: 'kto-guryongpo-street', en: 'Guryongpo & Cheongha', ko: '구룡포 · 청하', area_en: 'Pohang · east coast', area_ko: '포항 · 동해안', to: 'posts/hometown-cha-cha-cha-filming-locations/',
+      seen: [['Hometown Cha-Cha-Cha', '갯마을 차차차', '2021'], ['When the Camellia Blooms', '동백꽃 필 무렵', '2019']] },
+    { photo: 'kto-jeonju-hanok', en: 'Jeonju Hanok Village', ko: '전주한옥마을', area_en: 'Jeonju · 1.5 h by KTX', area_ko: '전주 · KTX 1시간 30분', to: 'posts/twenty-five-twenty-one-filming-locations/',
+      seen: [['Twenty-Five Twenty-One', '스물다섯 스물하나', '2022']] },
+    { photo: 'kto-mungyeong-saejae', en: 'Mungyeong', ko: '문경', area_en: 'North Gyeongsang · 2 h', area_ko: '경북 · 2시간', to: 'posts/queen-of-tears-filming-locations/',
+      seen: [['Queen of Tears', '눈물의 여왕', '2024'], ['Alchemy of Souls', '환혼', '2022']] },
+    { photo: 'kto-haeundae-capsule', en: 'Haeundae', ko: '해운대', area_en: 'Busan · 2.5 h by KTX', area_ko: '부산 · KTX 2시간 30분', to: 'posts/busan-travel-guide/',
+      seen: [['Haeundae', '해운대', 'film 2009']] },
+  ] },
+];
+const NOTE_KO: Record<string, string> = { 'animated film 2025 · inspired': '애니 영화 2025 · 모티브', 'the hanok rooftop scene · inspired': '한옥 지붕 장면 · 모티브', 'film 2006': '영화 2006', 'film 2009': '영화 2009', 'more in Seoul': '서울 곳곳', 'Joseon village set': '조선 마을 배경' };
+const photos = REGIONS.flatMap((r) => r.spots.map((s) => `/photos/${s.photo}.webp`));
+---
+<section class="lm" aria-label={en ? 'Famous places you have seen on screen' : '화면에서 본 그곳'}>
+  <h2>{en ? 'Places you’ve already seen on screen' : '화면에서 본 바로 그곳'}</h2>
+  <p class="lm-sub">{en ? 'Pick a place first. We’ll tell you which dramas and films were shot there.' : '장소부터 고르세요. 거기서 찍은 드라마와 영화를 알려 드려요.'}</p>
+  <div class="lm-tabs" role="tablist">
+    {REGIONS.map((r, i) => <button type="button" role="tab" aria-selected={i === 0 ? 'true' : 'false'} data-lm-tab={r.key}>{en ? r.en : r.ko}</button>)}
+  </div>
+  {REGIONS.map((r, i) => (
+    <div class="lm-row" data-lm-panel={r.key} hidden={i !== 0}>
+      {r.spots.map((s) => (
+        <a class="lm-card" href={href(lang, s.to)}>
+          <img src={`/photos/${s.photo}.webp`} alt={en ? s.en : s.ko} loading="lazy" width="600" height="400" />
+          <span class="lm-body">
+            <strong>{en ? s.en : s.ko}</strong>
+            <small>📍 {en ? s.area_en : s.area_ko}</small>
+            <span class="lm-seen">{en ? 'Seen in' : '등장 작품'}</span>
+            <ul>{s.seen.map(([e, k, n]) => <li>🎬 <b>{en ? e : k}</b> <i>{en ? n : (NOTE_KO[n] ?? n)}</i></li>)}</ul>
+          </span>
+        </a>
+      ))}
+    </div>
+  ))}
+  <p class="lm-credit">{ktoCredit(photos, lang)}{en ? ' · Animated films: places that inspired the scenes.' : ' · 애니메이션은 장면의 모티브가 된 장소예요.'}</p>
+  <slot />
+</section>
+<script>
+  document.querySelectorAll<HTMLElement>('.lm').forEach((root) => {
+    root.querySelectorAll<HTMLButtonElement>('[data-lm-tab]').forEach((b) => b.addEventListener('click', () => {
+      root.querySelectorAll('[data-lm-tab]').forEach((x) => x.setAttribute('aria-selected', String(x === b)));
+      root.querySelectorAll<HTMLElement>('[data-lm-panel]').forEach((p) => { p.hidden = p.dataset.lmPanel !== b.dataset.lmTab; });
+    }));
+  });
+</script>
+<style>
+  .lm { margin-top:26px; }
+  .lm h2 { font-size:1.35rem; margin:0; }
+  .lm-sub { margin:4px 0 12px; color: var(--muted); }
+  .lm-tabs { display:flex; gap:8px; flex-wrap:wrap; margin-bottom:12px; }
+  .lm-tabs button { font: inherit; font-weight:800; background:#fff; border:2px solid var(--line); border-radius:999px; padding:8px 16px; cursor:pointer; color: var(--text); }
+  .lm-tabs button[aria-selected="true"] { background: var(--accent); border-color: var(--accent); color:#fff; }
+  .lm-row { display:grid; grid-template-columns: repeat(3, 1fr); gap:12px; }
+  .lm-row[hidden] { display:none; }
+  .lm-card { display:flex; flex-direction:column; background:#fff; border:1px solid var(--line); border-radius: var(--radius); overflow:hidden; text-decoration:none; color: var(--text); transition: transform .15s; }
+  .lm-card:hover { transform: translateY(-2px); border-color: var(--accent); }
+  .lm-card img { width:100%; aspect-ratio: 3 / 2; height:auto; object-fit:cover; display:block; }
+  .lm-body { padding:10px 12px 12px; display:flex; flex-direction:column; gap:2px; }
+  .lm-body strong { font-size:1.05rem; font-weight:900; }
+  .lm-body small { color: var(--muted); font-size:.84rem; }
+  .lm-seen { margin-top:6px; font-size:.72rem; font-weight:800; letter-spacing:.06em; text-transform:uppercase; color: var(--accent); }
+  .lm-body ul { list-style:none; margin:2px 0 0; padding:0; display:grid; gap:2px; font-size:.88rem; }
+  .lm-body i { font-style:normal; color: var(--muted); font-size:.8rem; }
+  .lm-credit { font-size:.75rem; color: var(--muted); margin:8px 0 0; }
+  @media (max-width: 900px) { .lm-row { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 520px) {
+    .lm-row { display:flex; overflow-x:auto; scroll-snap-type:x mandatory; gap:10px; padding:0 0 6px; }
+    .lm-row[hidden] { display:none; }
+    .lm-card { flex:0 0 78%; scroll-snap-align:start; }
+  }
+</style>

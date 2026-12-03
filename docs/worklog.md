@@ -40,6 +40,7 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - 'What the subtitles missed' episode posts (need the owner's 3–5 scene notes per episode)
 
 ## Done
+- A, 2026-12-03: 홈 랜드마크 우선 섹션 `LandmarkPicks.astro` (서울 / 경기·근교 / 다른 도시 탭, 장소 카드 + 등장 작품: 남산타워=케데헌·꽃남·별그대 등). 드라마 칩은 그 아래 서브로 이동, 히어로 문구 "화면 속 그 한국".
 - A, 2026-12-03: 홈 히어로 아래 4갈래 선택 카드(한국 여행 / K-컬처 / 한국어 / 유럽 사는 한국인, 각 하위 링크), 기존 고스트 버튼 줄 대체.
 - A, 2026-12-03: 리뷰 `titles/dead-end-job`(꿀알바) + 글 `lee-jae-wook-dramas-guide`(환혼 추천·작품표·입대·환혼 촬영지). 환경에 Wikimedia Commons 허용(사진 출처 후보).
 - A, 2026-12-03: 직접 그린 K-pop/K-drama 무드 일러스트 8장 (`tools/make_art.py` → `public/photos/art-*.webp`, 사람·로고 없음) → 사진 없던 29개 글 카드 썸네일 (thumb-photos.json). make_covers: dramas도 art 썸네일 사용, thumb-photos 바뀌면 재생성.
