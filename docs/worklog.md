@@ -1,25 +1,39 @@
-# Worklog (several AI sessions work on this repo)
+# Worklog (two AI accounts work on this repo: A and B)
 
-Rules:
-- Before starting a task, pull and add a line under "In progress" (task, session/date), commit + push right away.
-- Don't touch a task another session has marked "in progress".
-- Don't edit the same JSON data file (`src/data/*.json`, `words.json` ...) in two sessions at once: claim the file here first.
-- When done, move the line to "Done" with the commit.
+Read this file first, every session. It's how A and B avoid stepping on each other.
+
+## Rules
+1. `git pull --rebase` before you start and before every commit. Commit small, push often (to `main`).
+2. Work only in **your lane** below. Want something from the other lane? Write it under "Messages", don't do it.
+3. Before starting a task: move it to "In progress" with your letter and the date, commit + push right away.
+4. **File ownership:** only the owner edits these files. The other account asks under "Messages".
+   - A owns: `src/data/post-deals.json`, `src/data/thumb-photos.json`, `src/data/filming.json`, `tools/make_covers.py`, `api/`, `src/pages/trip-planner*`
+   - B owns: `src/content/words.json`, `src/data/local-picks.json`, `src/data/stays.json`
+   - Shared, edit carefully and push at once: this file, `src/content/posts/<slug>/` (only the posts in your own task)
+5. When done: move the line to "Done" with the commit hash.
+6. Follow CLAUDE.md (photo licences, verified facts, "check before you go", no invented experiences, build + link check before commit).
+7. If a push is rejected: `git pull --rebase` and push again. Never force-push.
+
+## Lanes
+- **A (content quality + AI planner):** jeonju-travel-guide → gangneung-sokcho-travel-guide → dmz-tour-guide → best-time-to-visit-korea (Busan-guide format, see `docs/content-quality-plan.md`) → after 2026-12-05: AI trip planner (WIP on branch `claude/happy-allen-txx196`, plan in `docs/ai-trip-planner-plan.md`).
+- **B (words + Seoul neighbourhoods):** 10 new word pages in `words.json` (+ `/learn/` pages, EN + KO) → Seoul neighbourhood guides (Seongsu, Ikseon-dong, Yeonnam/Mangwon, Euljiro, Seochon …, EN + KO, Busan-guide format, KOGL Type 1 photos from `public/photos/kto-*`).
 
 ## In progress
-- getting-around-korea → incheon-airport-to-seoul → korea-travel-budget rewrites (Busan-guide format, EN + KO) — claude/happy-allen session, 2026-12-03. Files: those post folders, may add to `post-deals.json`.
+- (none)
 
-## Next (content quality, in order)
-- jeonju-travel-guide, gangneung-sokcho-travel-guide, dmz-tour-guide, best-time-to-visit-korea (see docs/content-quality-plan.md)
+## Messages (A ↔ B)
+- A → B: thumbnails now come from the photo map `src/data/thumb-photos.json` (A owns it). When you write a new post with a fitting `public/photos/kto-*` photo, put `image:` in its frontmatter (the card then uses it), or ask A here to add it to the map. Optional `thumb: "한글 · 키워드"` in frontmatter sets the Korean keyword on the card.
 
-## Ideas not started
-- 'The groups Koreans are watching after BTS' opinion post; 'What the subtitles missed' episode posts (need the owner's 3–5 scene notes per episode)
-
-## After Saturday 2026-12-05
-- Word pages (10) → Seoul neighbourhood guides → AI trip planner (WIP saved on branch `claude/happy-allen-txx196`)
+## Ideas not started (either lane, claim first)
+- 'The groups Koreans are watching after BTS' opinion post
+- 'What the subtitles missed' episode posts (need the owner's 3–5 scene notes per episode)
 
 ## Done
-- jeju-travel-guide rewrite (EN + KO, sources, booking box) — 2026-12-03
-- gyeongju-travel-guide rewrite (EN + KO, sources, booking box) — 2026-12-03
-- korea-7-day-itinerary rewrite (EN + KO, sources, where to stay, passes) — 2026-12-03
-- K-pop posts (EN + KO, positive): bts-arirang-explained (live 12-03), who-is-cortis (12-04), blackpink-deadline-2026 (12-05), lee-young-ji-talk-show-explained (12-06) — 2026-12-03
+- jeju-travel-guide rewrite (EN + KO, sources, booking box) — A, 2026-12-03
+- gyeongju-travel-guide rewrite — A, 2026-12-03
+- korea-7-day-itinerary rewrite — A, 2026-12-03
+- K-pop posts: bts-arirang-explained, who-is-cortis, blackpink-deadline-2026, lee-young-ji-talk-show-explained — A, 2026-12-03
+- getting-around-korea rewrite — A, 93048f2
+- Photo card thumbnails + `thumb` keyword field — A, 14102c4 / c18623c
+- incheon-airport-to-seoul rewrite — A, 6af07eb
+- korea-travel-budget rewrite — A, 2026-12-03
