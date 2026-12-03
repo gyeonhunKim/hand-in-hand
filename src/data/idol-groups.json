@@ -1,41 +1,475 @@
 {
   "_note": "Fan poll on /vote/. id = vote key (never rename once live). Facts: group name, fandom name, debut year only. post = a published KChingu post slug about the group (optional).",
   "boy-groups": [
-    { "id": "bts", "name": "BTS", "ko": "방탄소년단", "fandom": "ARMY", "debut": 2013 },
-    { "id": "seventeen", "name": "SEVENTEEN", "ko": "세븐틴", "fandom": "CARAT", "debut": 2015, "post": "seventeen-mingyu-military-service" },
-    { "id": "stray-kids", "name": "Stray Kids", "ko": "스트레이 키즈", "fandom": "STAY", "debut": 2018, "post": "who-are-stray-kids" },
-    { "id": "enhypen", "name": "ENHYPEN", "ko": "엔하이픈", "fandom": "ENGENE", "debut": 2020, "post": "who-is-enhypen-jungwon" },
-    { "id": "txt", "name": "TOMORROW X TOGETHER", "ko": "투모로우바이투게더", "fandom": "MOA", "debut": 2019 },
-    { "id": "ateez", "name": "ATEEZ", "ko": "에이티즈", "fandom": "ATINY", "debut": 2018 },
-    { "id": "nct-127", "name": "NCT 127", "ko": "엔시티 127", "fandom": "NCTzen", "debut": 2016 },
-    { "id": "nct-dream", "name": "NCT DREAM", "ko": "엔시티 드림", "fandom": "NCTzen", "debut": 2016 },
-    { "id": "treasure", "name": "TREASURE", "ko": "트레저", "fandom": "TEUME", "debut": 2020 },
-    { "id": "riize", "name": "RIIZE", "ko": "라이즈", "fandom": "BRIIZE", "debut": 2023 },
-    { "id": "boynextdoor", "name": "BOYNEXTDOOR", "ko": "보이넥스트도어", "fandom": "ONEDOOR", "debut": 2023 },
-    { "id": "tws", "name": "TWS", "ko": "투어스", "fandom": "42", "debut": 2024 },
-    { "id": "monsta-x", "name": "MONSTA X", "ko": "몬스타엑스", "fandom": "MONBEBE", "debut": 2015 },
-    { "id": "exo", "name": "EXO", "ko": "엑소", "fandom": "EXO-L", "debut": 2012 },
-    { "id": "shinee", "name": "SHINee", "ko": "샤이니", "fandom": "Shawol", "debut": 2008 },
-    { "id": "bigbang", "name": "BIGBANG", "ko": "빅뱅", "fandom": "VIP", "debut": 2006 },
-    { "id": "p1harmony", "name": "P1Harmony", "ko": "피원하모니", "fandom": "P1ece", "debut": 2020 }
+    {
+      "id": "bts",
+      "name": "BTS",
+      "ko": "방탄소년단",
+      "fandom": "ARMY",
+      "debut": 2013,
+      "photo": {
+        "src": "/photos/cc-grp-bts.webp",
+        "author": "Samsung Saudi Arabia",
+        "file": "https://commons.wikimedia.org/wiki/File:BTS_for_Samsung_Galaxy,_2022.jpg",
+        "licence": "CC BY 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "year": "2022"
+      }
+    },
+    {
+      "id": "seventeen",
+      "name": "SEVENTEEN",
+      "ko": "세븐틴",
+      "fandom": "CARAT",
+      "debut": 2015,
+      "post": "seventeen-mingyu-military-service",
+      "photo": {
+        "src": "/photos/cc-grp-seventeen.webp",
+        "author": "Seventeen",
+        "file": "https://commons.wikimedia.org/wiki/File:Seventeen_Carat_Land_24.jpg",
+        "licence": "CC BY 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "year": "2025"
+      }
+    },
+    {
+      "id": "stray-kids",
+      "name": "Stray Kids",
+      "ko": "스트레이 키즈",
+      "fandom": "STAY",
+      "debut": 2018,
+      "post": "who-are-stray-kids",
+      "photo": {
+        "src": "/photos/cc-grp-stray-kids.webp",
+        "author": "티비텐 TV10",
+        "file": "https://commons.wikimedia.org/wiki/File:Stray_Kids_in_2026.png",
+        "licence": "CC BY 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "year": "2026"
+      }
+    },
+    {
+      "id": "enhypen",
+      "name": "ENHYPEN",
+      "ko": "엔하이픈",
+      "fandom": "ENGENE",
+      "debut": 2020,
+      "post": "who-is-enhypen-jungwon",
+      "photo": {
+        "src": "/photos/cc-grp-enhypen.webp",
+        "author": "K-POPIT",
+        "file": "https://commons.wikimedia.org/wiki/File:Enhypen,_June_2026.jpg",
+        "licence": "CC BY 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "year": "2026"
+      }
+    },
+    {
+      "id": "txt",
+      "name": "TOMORROW X TOGETHER",
+      "ko": "투모로우바이투게더",
+      "fandom": "MOA",
+      "debut": 2019,
+      "photo": {
+        "src": "/photos/cc-grp-txt.webp",
+        "author": "K-POPIT 케이팝잇",
+        "file": "https://commons.wikimedia.org/wiki/File:Tomorrow_X_Together_at_a_Dior_event_in_2025_01.jpg",
+        "licence": "CC BY 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "year": "2025"
+      }
+    },
+    {
+      "id": "ateez",
+      "name": "ATEEZ",
+      "ko": "에이티즈",
+      "fandom": "ATINY",
+      "debut": 2018,
+      "photo": {
+        "src": "/photos/cc-grp-ateez.webp",
+        "author": "pinkllamanade",
+        "file": "https://commons.wikimedia.org/wiki/File:ATEEZ_in_August_2024_(cropped).jpg",
+        "licence": "CC BY-SA 2.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "year": "2024"
+      }
+    },
+    {
+      "id": "nct-127",
+      "name": "NCT 127",
+      "ko": "엔시티 127",
+      "fandom": "NCTzen",
+      "debut": 2016
+    },
+    {
+      "id": "nct-dream",
+      "name": "NCT DREAM",
+      "ko": "엔시티 드림",
+      "fandom": "NCTzen",
+      "debut": 2016,
+      "photo": {
+        "src": "/photos/cc-grp-nct-dream.webp",
+        "author": "K-POPIT 케이팝잇",
+        "file": "https://commons.wikimedia.org/wiki/File:NCT_DREAM_231202.png",
+        "licence": "CC BY 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "year": "2023"
+      }
+    },
+    {
+      "id": "treasure",
+      "name": "TREASURE",
+      "ko": "트레저",
+      "fandom": "TEUME",
+      "debut": 2020,
+      "photo": {
+        "src": "/photos/cc-grp-treasure.webp",
+        "author": "takatajeon",
+        "file": "https://commons.wikimedia.org/wiki/File:230415_트레저_Hello_Tour_in_Manila.jpg",
+        "licence": "CC BY-SA 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "year": "2023"
+      }
+    },
+    {
+      "id": "riize",
+      "name": "RIIZE",
+      "ko": "라이즈",
+      "fandom": "BRIIZE",
+      "debut": 2023,
+      "photo": {
+        "src": "/photos/cc-grp-riize.webp",
+        "author": "TenAsia",
+        "file": "https://commons.wikimedia.org/wiki/File:Riize_at_the_2024_Melon_Music_Awards-2.png",
+        "licence": "CC BY 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "year": "2024"
+      }
+    },
+    {
+      "id": "boynextdoor",
+      "name": "BOYNEXTDOOR",
+      "ko": "보이넥스트도어",
+      "fandom": "ONEDOOR",
+      "debut": 2023,
+      "photo": {
+        "src": "/photos/cc-grp-boynextdoor.webp",
+        "author": "K-POPIT 케이팝잇",
+        "file": "https://commons.wikimedia.org/wiki/File:230602_BOYNEXTDOOR_(보이넥스트도어).jpg",
+        "licence": "CC BY 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "year": "2023"
+      }
+    },
+    {
+      "id": "tws",
+      "name": "TWS",
+      "ko": "투어스",
+      "fandom": "42",
+      "debut": 2024,
+      "photo": {
+        "src": "/photos/cc-grp-tws.webp",
+        "author": "TenAsia",
+        "file": "https://commons.wikimedia.org/wiki/File:TWS_at_Music_Bank_20240202.jpg",
+        "licence": "CC BY 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "year": "2024"
+      }
+    },
+    {
+      "id": "monsta-x",
+      "name": "MONSTA X",
+      "ko": "몬스타엑스",
+      "fandom": "MONBEBE",
+      "debut": 2015
+    },
+    {
+      "id": "exo",
+      "name": "EXO",
+      "ko": "엑소",
+      "fandom": "EXO-L",
+      "debut": 2012,
+      "photo": {
+        "src": "/photos/cc-grp-exo.webp",
+        "author": "News in Star",
+        "file": "https://commons.wikimedia.org/wiki/File:EXO_at_KBS_Gayo_Daejun_on_December_28,_2018.png",
+        "licence": "CC BY 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "year": "2018"
+      }
+    },
+    {
+      "id": "shinee",
+      "name": "SHINee",
+      "ko": "샤이니",
+      "fandom": "Shawol",
+      "debut": 2008
+    },
+    {
+      "id": "bigbang",
+      "name": "BIGBANG",
+      "ko": "빅뱅",
+      "fandom": "VIP",
+      "debut": 2006
+    },
+    {
+      "id": "p1harmony",
+      "name": "P1Harmony",
+      "ko": "피원하모니",
+      "fandom": "P1ece",
+      "debut": 2020,
+      "photo": {
+        "src": "/photos/cc-grp-p1harmony.webp",
+        "author": "fortheSTARZ",
+        "file": "https://commons.wikimedia.org/wiki/File:P1Harmony_the_HallyuPopFest_London_2022_event.jpg",
+        "licence": "CC BY-SA 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "year": "2022"
+      }
+    }
   ],
   "girl-groups": [
-    { "id": "blackpink", "name": "BLACKPINK", "ko": "블랙핑크", "fandom": "BLINK", "debut": 2016 },
-    { "id": "twice", "name": "TWICE", "ko": "트와이스", "fandom": "ONCE", "debut": 2015 },
-    { "id": "aespa", "name": "aespa", "ko": "에스파", "fandom": "MY", "debut": 2020, "post": "who-is-aespa-ningning" },
-    { "id": "ive", "name": "IVE", "ko": "아이브", "fandom": "DIVE", "debut": 2021, "post": "who-are-ive" },
-    { "id": "le-sserafim", "name": "LE SSERAFIM", "ko": "르세라핌", "fandom": "FEARNOT", "debut": 2022 },
-    { "id": "newjeans", "name": "NewJeans", "ko": "뉴진스", "fandom": "Bunnies", "debut": 2022 },
-    { "id": "itzy", "name": "ITZY", "ko": "있지", "fandom": "MIDZY", "debut": 2019 },
-    { "id": "i-dle", "name": "i-dle", "ko": "아이들", "fandom": "Neverland", "debut": 2018 },
-    { "id": "illit", "name": "ILLIT", "ko": "아일릿", "fandom": "GLLIT", "debut": 2024, "post": "who-is-illit-wonhee" },
-    { "id": "babymonster", "name": "BABYMONSTER", "ko": "베이비몬스터", "fandom": "MONSTIEZ", "debut": 2024 },
-    { "id": "kiss-of-life", "name": "KISS OF LIFE", "ko": "키스오브라이프", "fandom": "KISSY", "debut": 2023 },
-    { "id": "nmixx", "name": "NMIXX", "ko": "엔믹스", "fandom": "NSWER", "debut": 2022 },
-    { "id": "red-velvet", "name": "Red Velvet", "ko": "레드벨벳", "fandom": "ReVeluv", "debut": 2014 },
-    { "id": "stayc", "name": "STAYC", "ko": "스테이씨", "fandom": "SWITH", "debut": 2020 },
-    { "id": "mamamoo", "name": "MAMAMOO", "ko": "마마무", "fandom": "MooMoo", "debut": 2014 },
-    { "id": "katseye", "name": "KATSEYE", "ko": "캣츠아이", "fandom": "EYEKONS", "debut": 2024 },
-    { "id": "girls-generation", "name": "Girls' Generation", "ko": "소녀시대", "fandom": "SONE", "debut": 2007 }
+    {
+      "id": "blackpink",
+      "name": "BLACKPINK",
+      "ko": "블랙핑크",
+      "fandom": "BLINK",
+      "debut": 2016,
+      "photo": {
+        "src": "/photos/cc-grp-blackpink.webp",
+        "author": "티비텐 TV10",
+        "file": "https://commons.wikimedia.org/wiki/File:Blackpink_Pink_Carpet_Event_4.jpg",
+        "licence": "CC BY 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "year": "2024"
+      }
+    },
+    {
+      "id": "twice",
+      "name": "TWICE",
+      "ko": "트와이스",
+      "fandom": "ONCE",
+      "debut": 2015,
+      "photo": {
+        "src": "/photos/cc-grp-twice.webp",
+        "author": "Steven Anthony Hammock",
+        "file": "https://commons.wikimedia.org/wiki/File:Twice_-_Dickies_Arena,_2022_(cropped).jpg",
+        "licence": "CC BY-SA 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "year": "2022"
+      }
+    },
+    {
+      "id": "aespa",
+      "name": "aespa",
+      "ko": "에스파",
+      "fandom": "MY",
+      "debut": 2020,
+      "post": "who-is-aespa-ningning",
+      "photo": {
+        "src": "/photos/cc-grp-aespa.webp",
+        "author": "이터널 리턴 Eternal Return",
+        "file": "https://commons.wikimedia.org/wiki/File:Aespa_eternal_return.jpg",
+        "licence": "CC BY 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "year": "2021"
+      }
+    },
+    {
+      "id": "ive",
+      "name": "IVE",
+      "ko": "아이브",
+      "fandom": "DIVE",
+      "debut": 2021,
+      "post": "who-are-ive"
+    },
+    {
+      "id": "le-sserafim",
+      "name": "LE SSERAFIM",
+      "ko": "르세라핌",
+      "fandom": "FEARNOT",
+      "debut": 2022,
+      "photo": {
+        "src": "/photos/cc-grp-le-sserafim.webp",
+        "author": "티비텐 TV10",
+        "file": "https://commons.wikimedia.org/wiki/File:Le_Sserafim_at_the_2026_Golden_Disc_Awards.png",
+        "licence": "CC BY 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "year": "2026"
+      }
+    },
+    {
+      "id": "newjeans",
+      "name": "NewJeans",
+      "ko": "뉴진스",
+      "fandom": "Bunnies",
+      "debut": 2022,
+      "photo": {
+        "src": "/photos/cc-grp-newjeans.webp",
+        "author": "티비텐 TV10",
+        "file": "https://commons.wikimedia.org/wiki/File:NewJeans_230905.jpg",
+        "licence": "CC BY 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "year": "2023"
+      }
+    },
+    {
+      "id": "itzy",
+      "name": "ITZY",
+      "ko": "있지",
+      "fandom": "MIDZY",
+      "debut": 2019,
+      "photo": {
+        "src": "/photos/cc-grp-itzy.webp",
+        "author": "티비텐 TV10",
+        "file": "https://commons.wikimedia.org/wiki/File:Itzy_241023.jpg",
+        "licence": "CC BY 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "year": "2024"
+      }
+    },
+    {
+      "id": "i-dle",
+      "name": "i-dle",
+      "ko": "아이들",
+      "fandom": "Neverland",
+      "debut": 2018,
+      "photo": {
+        "src": "/photos/cc-grp-i-dle.webp",
+        "author": "K-POPIT 케이팝잇",
+        "file": "https://commons.wikimedia.org/wiki/File:20241130_(G)I-dle_MMA_2024_Red_Carpet.jpg",
+        "licence": "CC BY 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "year": "2024"
+      }
+    },
+    {
+      "id": "illit",
+      "name": "ILLIT",
+      "ko": "아일릿",
+      "fandom": "GLLIT",
+      "debut": 2024,
+      "post": "who-is-illit-wonhee",
+      "photo": {
+        "src": "/photos/cc-grp-illit.webp",
+        "author": "티비텐 TV10",
+        "file": "https://commons.wikimedia.org/wiki/File:Illit_in_January_2026.png",
+        "licence": "CC BY 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "year": "2026"
+      }
+    },
+    {
+      "id": "babymonster",
+      "name": "BABYMONSTER",
+      "ko": "베이비몬스터",
+      "fandom": "MONSTIEZ",
+      "debut": 2024,
+      "photo": {
+        "src": "/photos/cc-grp-babymonster.webp",
+        "author": "SBS Radio",
+        "file": "https://commons.wikimedia.org/wiki/File:BabyMonster_at_SBS_Radio_on_20240428.png",
+        "licence": "CC BY 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "year": "2024"
+      }
+    },
+    {
+      "id": "kiss-of-life",
+      "name": "KISS OF LIFE",
+      "ko": "키스오브라이프",
+      "fandom": "KISSY",
+      "debut": 2023,
+      "photo": {
+        "src": "/photos/cc-grp-kiss-of-life.webp",
+        "author": "티비텐 TV10",
+        "file": "https://commons.wikimedia.org/wiki/File:KISS_OF_LIFE_at_Music_Bank_(4K)_20240705_01.png",
+        "licence": "CC BY 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "year": "2024"
+      }
+    },
+    {
+      "id": "nmixx",
+      "name": "NMIXX",
+      "ko": "엔믹스",
+      "fandom": "NSWER",
+      "debut": 2022
+    },
+    {
+      "id": "red-velvet",
+      "name": "Red Velvet",
+      "ko": "레드벨벳",
+      "fandom": "ReVeluv",
+      "debut": 2014,
+      "photo": {
+        "src": "/photos/cc-grp-red-velvet.webp",
+        "author": "티비텐 TV10",
+        "file": "https://commons.wikimedia.org/wiki/File:Red_Velvet_Music_Bank_Mini_Fan_Meeting_June_2024.jpg",
+        "licence": "CC BY 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "year": "2024"
+      }
+    },
+    {
+      "id": "stayc",
+      "name": "STAYC",
+      "ko": "스테이씨",
+      "fandom": "SWITH",
+      "debut": 2020,
+      "photo": {
+        "src": "/photos/cc-grp-stayc.webp",
+        "author": "티비텐 TV10",
+        "file": "https://commons.wikimedia.org/wiki/File:STAYC_Metamorphic_Showcase_240701.jpg",
+        "licence": "CC BY 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "year": "2024"
+      }
+    },
+    {
+      "id": "mamamoo",
+      "name": "MAMAMOO",
+      "ko": "마마무",
+      "fandom": "MooMoo",
+      "debut": 2014,
+      "photo": {
+        "src": "/photos/cc-grp-mamamoo.webp",
+        "author": "Galaxy Studio",
+        "file": "https://commons.wikimedia.org/wiki/File:Mamamoo_in_2023.png",
+        "licence": "CC BY 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "year": "2023"
+      }
+    },
+    {
+      "id": "katseye",
+      "name": "KATSEYE",
+      "ko": "캣츠아이",
+      "fandom": "EYEKONS",
+      "debut": 2024,
+      "photo": {
+        "src": "/photos/cc-grp-katseye.webp",
+        "author": "K-POPIT 케이팝잇",
+        "file": "https://commons.wikimedia.org/wiki/File:캣츠아이(KATSEYE)_뮤직뱅크_출근길,_분위기로_올킬.jpg",
+        "licence": "CC BY 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "year": "2024"
+      }
+    },
+    {
+      "id": "girls-generation",
+      "name": "Girls' Generation",
+      "ko": "소녀시대",
+      "fandom": "SONE",
+      "debut": 2007,
+      "photo": {
+        "src": "/photos/cc-grp-girls-generation.webp",
+        "author": "Pabian",
+        "file": "https://commons.wikimedia.org/wiki/File:Girls'_Generation_at_DMC_Festival_2015_MBC_Radio_DJ_Concert_02.jpg",
+        "licence": "CC BY 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "year": "2015"
+      }
+    }
   ]
 }

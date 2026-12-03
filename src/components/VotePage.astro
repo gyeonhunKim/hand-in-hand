@@ -25,6 +25,8 @@ const desc = en ? 'Vote for your favourite K-pop boy group and girl group: BTS, 
       {b.list.map((g: any) => (
         <li class="vrow" data-item={g.id} id={g.id}>
           <span class="rank">–</span>
+          {g.photo ? <a class="thumb" href={g.photo.src} title={`${g.name} (${g.photo.year}) · Photo: ${g.photo.author} / Wikimedia Commons, ${g.photo.licence}`}><img src={g.photo.src} alt={`${g.name} (${g.photo.year})`} width="96" height="64" loading="lazy" decoding="async" /></a>
+                   : <span class="thumb ph" aria-hidden="true">{g.name.slice(0, 1)}</span>}
           <span class="who">
             <strong>{g.name}</strong> <small>{g.ko}</small>
             <span class="meta">{en ? 'Fandom' : '팬덤'}: {g.fandom} · {en ? 'Debut' : '데뷔'} {g.debut}{g.post && <> · <a href={href(lang, `posts/${g.post}/`)}>{en ? 'Read more' : '더 보기'}</a></>}</span>
@@ -37,6 +39,15 @@ const desc = en ? 'Vote for your favourite K-pop boy group and girl group: BTS, 
   ))}
   <p class="vnote" data-vnote>{en ? 'Votes reset every day at 09:00 Korea time (00:00 UTC). This is a fun fan poll, not an official chart.' : '투표는 매일 한국 시간 오전 9시(UTC 0시)에 다시 할 수 있어요. 재미로 하는 팬 투표이며 공식 차트가 아니에요.'}</p>
   <div class="vshare"><button type="button" class="btn" data-share>{en ? '📣 Share with your fandom' : '📣 팬덤에 공유하기'}</button> <span data-copied hidden>{en ? 'Link copied!' : '링크 복사됨!'}</span></div>
+  <details class="vcred">
+    <summary>{en ? '📷 Photo credits' : '📷 사진 출처'}</summary>
+    <p>{en ? 'Free-licensed photos from Wikimedia Commons, shown with the year they were taken. Line-ups may have changed since.' : '위키미디어 커먼즈의 자유 라이선스 사진이며, 촬영 연도를 함께 적었어요. 이후 멤버 구성이 바뀌었을 수 있어요.'}</p>
+    <ul>
+      {boards.flatMap((b) => b.list).filter((g: any) => g.photo).map((g: any) => (
+        <li>{g.name} ({g.photo.year}): {g.photo.author} / <a href={g.photo.file} rel="nofollow">Wikimedia Commons</a>, <a href={g.photo.licenceUrl} rel="nofollow">{g.photo.licence}</a></li>
+      ))}
+    </ul>
+  </details>
   <section class="vmore">
     <h2>{en ? 'Going to see them live?' : '직접 보러 간다면'}</h2>
     <ul>
@@ -100,8 +111,12 @@ const desc = en ? 'Vote for your favourite K-pop boy group and girl group: BTS, 
   .vtabs button[aria-selected="true"] { background: var(--accent); border-color: var(--accent); color:#fff; }
   .vlist { list-style:none; margin:0; padding:0; display:grid; gap:8px; max-width: 760px; }
   .vlist[hidden] { display:none; }
-  .vrow { display:grid; grid-template-columns: 34px 1fr auto; gap:10px; align-items:center; background:#fff; border:1px solid var(--line); border-radius: var(--radius); padding:10px 12px; }
+  .vrow { display:grid; grid-template-columns: 34px 96px 1fr auto; gap:10px; align-items:center; background:#fff; border:1px solid var(--line); border-radius: var(--radius); padding:10px 12px; }
   .vrow.hl { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent-soft); }
+  .thumb { display:block; width:96px; height:64px; border-radius:10px; overflow:hidden; background: var(--bg2); }
+  .thumb img { width:100%; height:100%; object-fit:cover; object-position:50% 30%; display:block; }
+  .thumb.ph { display:grid; place-items:center; font-weight:900; font-size:1.6rem; color:#fff; background: linear-gradient(135deg, #8b5cf6, #ec4899); }
+  .vcred { max-width:760px; font-size:.82rem; color: var(--muted); margin: 6px 0 18px; } .vcred summary { cursor:pointer; font-weight:700; } .vcred ul { padding-left:1.1em; }
   .rank { font-weight:900; font-size:1.15rem; text-align:center; color: var(--accent); }
   .who strong { font-size:1.05rem; } .who small { color: var(--muted); }
   .meta { display:block; font-size:.82rem; color: var(--muted); }
@@ -113,5 +128,5 @@ const desc = en ? 'Vote for your favourite K-pop boy group and girl group: BTS, 
   .vbtn:disabled { background: var(--bg2); color: var(--muted); cursor: default; }
   .vnote { font-size:.85rem; color: var(--muted); max-width: 760px; }
   .vshare { margin: 10px 0 20px; }
-  @media (max-width: 520px) { .vrow { grid-template-columns: 26px 1fr auto; padding:9px 10px; } .who small { display:block; } }
+  @media (max-width: 520px) { .vrow { grid-template-columns: 22px 72px 1fr auto; gap:8px; padding:9px 10px; } .thumb { width:72px; height:54px; } .who small { display:block; } }
 </style>
