@@ -4,6 +4,7 @@ description: "외국인 친구에게 엔하이픈 니키(니시무라 리키)를
 category: idols
 sticker: cat/party
 pubDate: 2026-12-03T12:20:00Z
+image: /photos/cc-niki-2024.webp
 sources:
   - { title: "스포츠경향: 엔하이픈 4대 돔 투어 도쿄돔 개막", url: "https://sports.khan.co.kr/en/article/202612011156007/" }
   - { title: "allkpop: ENHYPEN Japan 4-dome tour", url: "https://www.allkpop.com/article/2026/12/enhypen-kick-off-first-japan-4-dome-tour-with-two-nights-at-tokyo-dome" }
@@ -11,6 +12,8 @@ sources:
   - { title: "코리아타임스: 희승 엔하이픈 탈퇴", url: "https://www.koreatimes.co.kr/entertainment/k-pop/20260310/enhypens-heeseung-announces-departure-from-group" }
 ---
 리더도, 맏형도 아니에요. **막내**인데, 해외 팬들 중엔 니키 때문에 엔하이픈을 보기 시작한 사람이 많아요. 이번 주 니키 이름이 계속 보이는 이유를 정리했어요. 💜
+
+<figure class="photo"><img src="/photos/cc-niki-2024.webp" alt="2024년 9월 행사에 참석한 엔하이픈 니키" width="900" height="1200" loading="eager" /><figcaption>2024년 9월 뷰티 브랜드 행사의 니키. 사진: K-POPIT 케이팝잇 티비텐 / <a href="https://commons.wikimedia.org/wiki/File:Ni-Ki_at_Love_Your_W_event_October_14_2024.png" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>
 
 ## 프로필
 
@@ -27,6 +30,9 @@ sources:
 연습생 기간이 약 8개월로 아주 짧았는데도 최종 데뷔조에 들었어요.
 
 ## 해외에서 인기 있는 이유
+
+<figure class="photo"><img src="/photos/cc-niki-2022.webp" alt="2022년 6월 뮤직뱅크 출근길의 니키" width="900" height="1056" loading="lazy" /><figcaption>2022년 6월 KBS 뮤직뱅크 출근길. 사진: mang2goon / <a href="https://commons.wikimedia.org/wiki/File:NI-KI_(ENHYPEN)_220624.jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>
+
 
 - **일본:** 일본인 멤버라 일본 팬들이 특히 많아요. 엔하이픈은 **첫 일본 4대 돔 투어**를 **도쿄돔(2026년 12월 1~2일)**에서 열었고, 일본 스포츠지 1면을 장식했어요.
 - **댄스 영상:** 솔로 무대와 안무 영상이 틱톡·쇼츠에서 빠르게 퍼져요.

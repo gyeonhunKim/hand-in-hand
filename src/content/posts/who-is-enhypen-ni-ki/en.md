@@ -4,6 +4,7 @@ description: "ENHYPEN's Ni-ki (니키, Nishimura Riki) explained by a Korean: fr
 category: idols
 sticker: cat/party
 pubDate: 2026-12-03T12:20:00Z
+image: /photos/cc-niki-2024.webp
 sources:
   - { title: "Sports Kyunghyang: ENHYPEN kick off four-dome tour at Tokyo Dome", url: "https://sports.khan.co.kr/en/article/202612011156007/" }
   - { title: "allkpop: ENHYPEN kick off first Japan 4-dome tour", url: "https://www.allkpop.com/article/2026/12/enhypen-kick-off-first-japan-4-dome-tour-with-two-nights-at-tokyo-dome" }
@@ -12,6 +13,8 @@ sources:
   - { title: "Wikipedia: Ni-Ki", url: "https://en.wikipedia.org/wiki/Ni-Ki" }
 ---
 He's not the leader and he's not the oldest. He's the **maknae** (막내, youngest), and for a lot of fans outside Korea he's the reason they started watching ENHYPEN. Here's who **Ni-ki** is, and why his name is everywhere this week. 💜
+
+<figure class="photo"><img src="/photos/cc-niki-2024.webp" alt="ENHYPEN's Ni-ki at a fashion event in September 2024" width="900" height="1200" loading="eager" /><figcaption>Ni-ki at a beauty brand event, September 2024. Photo: K-POPIT 케이팝잇 티비텐 / <a href="https://commons.wikimedia.org/wiki/File:Ni-Ki_at_Love_Your_W_event_October_14_2024.png" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>
 
 ## The quick profile
 
@@ -28,6 +31,9 @@ He's not the leader and he's not the oldest. He's the **maknae** (막내, younge
 He trained for only around eight months before *I-LAND*, which is very short for K-pop, and still made the final line-up.
 
 ## Why he's big overseas
+
+<figure class="photo"><img src="/photos/cc-niki-2022.webp" alt="Ni-ki on his way to Music Bank, June 2022" width="900" height="1056" loading="lazy" /><figcaption>On the way to KBS Music Bank, June 2022. Photo: mang2goon / <a href="https://commons.wikimedia.org/wiki/File:NI-KI_(ENHYPEN)_220624.jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>
+
 
 - **Japan:** he's the group's Japanese member, so Japanese fans follow him closely. ENHYPEN just opened their **first Japan four-dome tour** with two nights at **Tokyo Dome (1–2 December 2026)**, and the shows made the front pages of Japanese sports papers.
 - **The dance clips:** his solo performances and dance-practice videos travel fast on TikTok and Shorts, even among people who don't know the group yet.
