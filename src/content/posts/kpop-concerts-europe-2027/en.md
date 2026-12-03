@@ -52,4 +52,6 @@ At the concert you'll hear **떼창** (*ttechang*): the whole crowd singing alon
 
 </div>
 
+🇺🇸 In the US? [K-pop concerts in the USA 2027](/posts/kpop-concerts-usa-2027/)
+
 👉 Coming to Korea for a show? [K-pop concert venues in Seoul: how to get there and where to stay](/posts/seoul-kpop-concert-venues-where-to-stay/)

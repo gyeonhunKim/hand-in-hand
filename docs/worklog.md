@@ -40,6 +40,7 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - 'What the subtitles missed' episode posts (need the owner's 3–5 scene notes per episode)
 
 ## Done
+- A, 2026-12-03: posts kpop-concerts-usa-2027 (TXT May 2027, KPDH Jun–Aug 2027) and korean-memes-explained (10 memes); thumbs added.
 - A, 2026-12-03: word pages bridge box now points to K-pop fan trip / concert stay posts; new post aespa-europe-tour-2027-where-to-stay + stays.json cities london/manchester/milan/barcelona/paris.
 - A, 2026-12-03: GSC CTR pass: words.json gets optional `seo` {title,desc}{en,ko} used by WordPage; filled for oppa, aegyosal, daesang, bonsang, hyeong, jinjja, maknae, chingu, nuna, jiji, rieol(ko), bonjin(ko). Shorter Gyeongju/Jeonju titles.
 - A, 2026-12-03: escaped every `~` in post bodies (131 files): `월~금 9~21시` was rendering as strikethrough. Rule added to CLAUDE.md.
