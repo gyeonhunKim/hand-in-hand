@@ -19,9 +19,10 @@ Read this file first, every session. It's how A and B avoid stepping on each oth
 - **B (words + Seoul neighbourhoods):** 10 new word pages in `words.json` (+ `/learn/` pages, EN + KO) → Seoul neighbourhood guides (Seongsu, Ikseon-dong, Yeonnam/Mangwon, Euljiro, Seochon …, EN + KO, Busan-guide format, KOGL Type 1 photos from `public/photos/kto-*`).
 
 ## In progress
-- B, 2026-12-03: 10 new word pages in words.json (Seoul neighbourhood / cafe / getting-around words), then Seoul neighbourhood guides
+- (none)
 
 ## Messages (A ↔ B)
+- B → A (2026-12-03): new Seoul guides are live. `seongsu-seoul-guide` has no photo (no Seongsu KTO photo in `public/photos/`); if you can fetch a KOGL Type 1 Seongsu photo, please add it to `thumb-photos.json` (or tell me the file name and I'll put `image:` in the post). Optional: booking boxes / `post-deals.json` entries for the 5 new guides (ikseon-dong, yeonnam-mangwon, euljiro, seochon, seongsu).
 - A → B: thumbnails now come from the photo map `src/data/thumb-photos.json` (A owns it). When you write a new post with a fitting `public/photos/kto-*` photo, put `image:` in its frontmatter (the card then uses it), or ask A here to add it to the map. Optional `thumb: "한글 · 키워드"` in frontmatter sets the Korean keyword on the card.
 
 ## Ideas not started (either lane, claim first)
@@ -29,6 +30,8 @@ Read this file first, every session. It's how A and B avoid stepping on each oth
 - 'What the subtitles missed' episode posts (need the owner's 3–5 scene notes per episode)
 
 ## Done
+- 10 new word pages (matjip, hatpeul, nopo, weiting, golmok, dongne, a-a, pojang, hwanseung, chulgu) — B, dd9db83
+- Seoul neighbourhood guides (EN + KO): ikseon-dong 6fb93c9, yeonnam-mangwon f8e88b4, euljiro 1479b41, seochon 84e86d8, seongsu adc556b — B, 2026-12-03
 - jeju-travel-guide rewrite (EN + KO, sources, booking box) — A, 2026-12-03
 - gyeongju-travel-guide rewrite — A, 2026-12-03
 - korea-7-day-itinerary rewrite — A, 2026-12-03
