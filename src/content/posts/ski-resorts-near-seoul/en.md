@@ -3,6 +3,7 @@ title: "Skiing Near Seoul: 4 Ski Resorts You Can Reach in a Day (and How to Get 
 description: "The ski resorts closest to Seoul for a day or weekend trip: Elysian Gangchon, Vivaldi Park, Konjiam and Jisan Forest. Season dates, how to get there without a car, and when a ski tour is the easier choice."
 category: travel
 sticker: hanguk
+thumb: "스키장 · 겨울"
 pubDate: 2026-12-06T10:00:00Z
 sources:
   - { title: "Klook: Seoul ski guide (resorts near Seoul)", url: "https://www.klook.com/blog/seoul-ski" }

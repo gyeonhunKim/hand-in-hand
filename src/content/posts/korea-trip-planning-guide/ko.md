@@ -3,6 +3,7 @@ title: "외국인 친구에게 보내 주는 첫 한국 여행 가이드"
 description: "한국 여행을 처음 오는 외국인 친구에게 그대로 보내 주세요. 시기, 일정, 입국(K-ETA), 돈, 데이터, 교통, 앱, 예절까지."
 category: travel
 sticker: palace
+thumb: "첫 한국 여행"
 pubDate: 2026-12-01T05:30:00Z
 ---
 <img class="inline-sticker" src="/stickers/cat/waving.webp" alt="" width="110" height="110" />

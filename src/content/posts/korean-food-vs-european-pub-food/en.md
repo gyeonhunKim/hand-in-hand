@@ -4,6 +4,7 @@ description: "Bossam vs Czech ribs, kimchi jjigae vs a German pork chop, a chick
 category: travel
 series: europe
 sticker: hanguk
+thumb: "안주 · 펍"
 image: /photos/kc-bossam.webp
 pubDate: 2026-12-01T15:41:00Z
 ---

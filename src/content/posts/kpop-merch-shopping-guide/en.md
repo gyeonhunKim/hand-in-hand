@@ -3,6 +3,7 @@ title: "K-Pop Shopping in Seoul: Where to Buy Albums, Lightsticks & Photocards"
 description: "A Korean's guide to K-pop shopping in Seoul: where to buy albums and lightsticks, agency stores and pop-ups, photocard trading, and the Korean fan words you need."
 category: travel
 sticker: tiger
+thumb: "앨범 · 굿즈"
 pubDate: 2026-12-01T10:26:00Z
 updatedDate: 2026-12-02T07:20:00Z
 ---

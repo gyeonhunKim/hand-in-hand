@@ -4,6 +4,7 @@ description: "부다페스트 사는 한국인이 유럽 야경 중 최고로 �
 category: travel
 series: europe
 sticker: hanguk
+thumb: "부다페스트 · 야경"
 image: /photos/kc-budapest-chain-bridge.webp
 pubDate: 2026-12-02T12:30:00Z
 ---

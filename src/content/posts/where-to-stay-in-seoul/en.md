@@ -3,6 +3,7 @@ title: "Where to Stay in Seoul: 6 Best Areas for First-Timers (A Korean's Honest
 description: "Myeongdong, Hongdae, Jongno/Insadong, Gangnam, Seongsu or Dongdaemun? A Korean explains each Seoul neighbourhood, who it suits, and the area to pick for your first trip."
 category: travel
 sticker: palace
+thumb: "숙소 · 서울"
 pubDate: 2026-12-01T13:05:00Z
 image: /photos/kto-hongdae.webp
 ---

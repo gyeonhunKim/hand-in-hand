@@ -3,6 +3,7 @@ title: "Body Parts in Korean: 머리, 눈, 코, 입, 손, 발 with Pronunciation
 description: "Body Parts in Korean: a free chart by a native Korean with Hangul, pronunciation and meaning. Point and say it in Korean!"
 category: learn
 sticker: hanguk
+thumb: "머리 · 어깨"
 image: /infographics/korean-body-parts.png
 pubDate: 2026-12-01T05:01:00Z
 ---

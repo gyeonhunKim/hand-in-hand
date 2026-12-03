@@ -3,6 +3,7 @@ title: "인천공항에서 서울 가는 법: 공항철도, 리무진, 택시 �
 description: "인천공항에서 서울까지 공항철도 직통·일반, 공항 리무진 버스, 택시의 시간과 대략적인 요금, 숙소 위치별 추천을 정리했어요."
 category: travel
 sticker: tower
+thumb: "인천공항 · 공항철도"
 pubDate: 2026-12-01T13:00:00Z
 ---
 <img class="inline-sticker" src="/stickers/cat/suitcase.webp" alt="" width="110" height="110" />

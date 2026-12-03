@@ -3,6 +3,7 @@ title: "외국인 친구에게 알려 주는 한국 여행 최적의 시기"
 description: "벚꽃, 장마, 단풍, 겨울까지 외국인 친구가 한국 여행 시기를 고를 수 있게 정리했어요."
 category: travel
 sticker: flag
+thumb: "봄 · 가을"
 pubDate: 2026-12-01T05:34:00Z
 image: /photos/kto-naejangsan.webp
 ---

@@ -3,6 +3,7 @@ title: "15 Korean Experiences Foreigners Love (Hanbok, Jjimjilbang, Personal Col
 description: "The Korean experiences foreign visitors rave about: hanbok photos, jjimjilbang nights, noraebang, Korean BBQ with soju, personal color analysis, K-pop dance classes, temple stays, a baseball game, photo booths and more. What each is like and how to book."
 category: travel
 sticker: hanbok
+thumb: "경험 · 한국"
 pubDate: 2026-12-04T07:00:00Z
 image: /photos/kto-hanbok-spring.webp
 ---

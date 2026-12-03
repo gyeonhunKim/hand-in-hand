@@ -3,6 +3,7 @@ title: "문화충돌 상황극 #5: 유럽 인턴의 첫 회식 \"2차 가자!\""
 description: "수저 세팅, 팀장님께 두 손으로 받는 첫 잔, 노래방 2차, 그리고 마법의 단어 \"수고하셨습니다\"."
 category: learn
 sticker: tower
+thumb: "회식 · 막내"
 pubDate: 2026-12-06T05:20:00Z
 ---
 

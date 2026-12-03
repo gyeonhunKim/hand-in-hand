@@ -3,6 +3,7 @@ title: "남이섬 당일치기: 겨울연가 촬영지, 눈 오는 날, 가는 �
 description: "외국인 친구에게 남이섬 가는 법(ITX, 투어), 입장권, 겨울연가 이야기, 겨울 방문 팁을 정리해 주세요."
 category: travel
 sticker: hanguk
+thumb: "남이섬 · 가평"
 image: /photos/kto-nami-island-snow.webp
 pubDate: 2026-12-05T10:00:00Z
 sources:

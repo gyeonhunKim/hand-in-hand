@@ -3,6 +3,7 @@ title: "Solo Travel in Korea: Is It Safe, Where to Eat Alone and Tips from a Kor
 description: "Travelling Korea alone? A Korean explains safety, eating alone (honbap) and solo-friendly restaurants, where to stay, the best solo activities, tips for women travelling alone and the emergency numbers to save."
 category: travel
 sticker: hanguk
+thumb: "혼행 · 혼밥"
 pubDate: 2026-12-02T08:30:00Z
 ---
 <img class="inline-sticker" src="/stickers/cat/suitcase.webp" alt="" width="110" height="110" />

@@ -3,6 +3,7 @@ title: "외국인 친구에게 추천하는 다이소 꿀템 20 (천 원~오천 
 description: "여행, 뷰티, 주방, 문구, K-pop 팬 아이템까지. 외국인 친구에게 추천하기 좋은 다이소 꿀템 20가지."
 category: travel
 sticker: pouch
+thumb: "다이소 · 천 원"
 pubDate: 2026-12-01T10:24:00Z
 updatedDate: 2026-12-02T07:40:00Z
 ---

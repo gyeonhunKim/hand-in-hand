@@ -4,6 +4,7 @@ description: "A Korean living in Budapest on why its night view beats every othe
 category: travel
 series: europe
 sticker: hanguk
+thumb: "부다페스트 · 야경"
 image: /photos/kc-budapest-chain-bridge.webp
 pubDate: 2026-12-02T12:30:00Z
 ---

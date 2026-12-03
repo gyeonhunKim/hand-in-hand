@@ -3,6 +3,7 @@ title: "Best Time to Visit Korea: Month-by-Month Guide (Cherry Blossoms, Autumn 
 description: "When is the best time to visit Korea? A Korean explains every season: cherry blossoms, the rainy season, autumn foliage, winter, holidays to avoid and festivals worth planning for."
 category: travel
 sticker: flag
+thumb: "봄 · 가을"
 pubDate: 2026-12-01T05:34:00Z
 image: /photos/kto-naejangsan.webp
 ---

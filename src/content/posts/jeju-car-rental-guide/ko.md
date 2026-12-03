@@ -3,6 +3,7 @@ title: "외국인 친구의 제주 렌터카: 국제운전면허, 보험, 공항
 description: "외국인 친구가 제주에서 렌터카를 빌릴 때 필요한 것(국제운전면허, 자국 면허, 여권), 나이 조건, 공항 셔틀, 보험, 운전 팁을 정리했어요."
 category: travel
 sticker: hanguk
+thumb: "제주 · 렌터카"
 image: /photos/kto-saryeoni-forest.webp
 pubDate: 2026-12-07T10:00:00Z
 sources:

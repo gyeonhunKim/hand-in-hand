@@ -3,6 +3,7 @@ title: "외국인 친구에게 알려 주는 2027 한국 공휴일: 설날, 추�
 description: "한국 여행을 계획하는 외국인 친구에게 2027년 공휴일과 피해야 할 시기를 정리했어요."
 category: learn
 sticker: flag
+thumb: "공휴일 · 명절"
 pubDate: 2026-12-01T04:41:00Z
 ---
 

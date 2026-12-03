@@ -3,6 +3,7 @@ title: "ㅋㅋㅋ vs ㅎㅎ: How Koreans Laugh in Text (and What ㅠㅠ, ㄷㄷ,
 description: "What does ㅋㅋㅋ mean? Is ㅎㅎ different? A Korean explains Korean text laughter and the most common consonant-only reactions: ㅠㅠ, ㄷㄷ, ㅇㅇ, ㄱㄱ, ㅇㅋ."
 category: learn
 sticker: hanguk
+thumb: "ㅋㅋㅋ · ㅎㅎ"
 pubDate: 2026-12-30T05:00:00Z
 ---
 Koreans text with just consonants a lot. Here's the cheat sheet. 📱

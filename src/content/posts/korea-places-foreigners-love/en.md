@@ -3,6 +3,7 @@ title: "15 Places in Korea Foreigners Love Most (and Which Are Really Worth It)"
 description: "The Korean travel spots foreign visitors love most, from Gyeongbokgung, Bukchon and Namsan to Nami Island, the DMZ, Gamcheon Village, Jeju's Seongsan Ilchulbong and Gyeongju, with a Korean's honest 'worth it?' rating for each."
 category: travel
 sticker: palace
+thumb: "여행지 · 한국"
 pubDate: 2026-12-03T07:00:00Z
 image: /photos/kto-bukchon-roofs.webp
 ---

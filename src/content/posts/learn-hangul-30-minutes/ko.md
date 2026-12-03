@@ -3,6 +3,7 @@ title: "외국인 친구에게 30분 만에 한글 가르치는 법 (자음, 모
 description: "외국인 친구가 한글을 배우고 싶다고 하면? 자음, 모음, 글자 블록 원리를 30분 안에 설명하는 방법."
 category: learn
 sticker: hanguk
+thumb: "한글 · 30분"
 pubDate: 2026-12-01T09:09:00Z
 words: ["hangeul", "jaeum", "moeum", "chingu", "daebak"]
 ---

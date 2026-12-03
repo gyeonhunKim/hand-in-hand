@@ -3,6 +3,7 @@ title: "7 Days in Korea: Seoul, Gyeongju & Busan Itinerary for First-Timers (by 
 description: "The first week in Korea I'd plan for a friend: 3 days in Seoul, a night in Gyeongju and 2 days in Busan, with trains between the cities, where to stay each night, how to reach every stop, whether the KORAIL PASS is worth it and what to eat."
 category: travel
 sticker: tower
+thumb: "7일 · 일정"
 image: /photos/kto-bukchon-roofs.webp
 pubDate: 2026-12-01T09:05:00Z
 updatedDate: 2026-12-03T14:00:00Z

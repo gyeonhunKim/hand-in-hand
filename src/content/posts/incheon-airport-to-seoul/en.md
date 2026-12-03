@@ -3,6 +3,7 @@ title: "Incheon Airport to Seoul: AREX, Airport Bus or Taxi? (A Korean Compares)
 description: "How to get from Incheon Airport to Seoul: AREX express vs all-stop train, airport limousine bus and taxi, with times, rough prices and which one a Korean would pick for your hotel area."
 category: travel
 sticker: tower
+thumb: "인천공항 · 공항철도"
 pubDate: 2026-12-01T13:00:00Z
 ---
 <img class="inline-sticker" src="/stickers/cat/suitcase.webp" alt="" width="110" height="110" />

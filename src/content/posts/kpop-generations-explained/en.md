@@ -3,6 +3,7 @@ title: "K-Pop Generations Explained: 1st to 5th Gen, Simply (by a Korean)"
 description: "What do fans mean by 2nd gen, 3rd gen or 4th gen K-pop? A Korean explains the K-pop generations simply, with what changed in each era."
 category: idols
 sticker: tiger
+thumb: "1세대 · 5세대"
 pubDate: 2026-12-27T05:00:00Z
 ---
 Fans often say "a 3rd gen group" or "4th gen". Here's what that means, simply. 🎤 (Fans argue about the exact lines. These are the common ones.)

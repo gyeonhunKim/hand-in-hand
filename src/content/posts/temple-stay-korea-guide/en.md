@@ -3,6 +3,7 @@ title: "Temple Stay in Korea: What It's Really Like (A Korean's Guide for First-
 description: "A temple stay lets you sleep in a Korean Buddhist temple, join the dawn ceremony, try temple food and meditate. A Korean explains what happens, the rules, what to bring, day vs overnight programmes and how to book."
 category: travel
 sticker: hanguk
+thumb: "템플스테이 · 절"
 pubDate: 2026-12-10T07:00:00Z
 image: /photos/kto-templestay.webp
 ---

@@ -3,6 +3,7 @@ title: "Korea Travel Apps: Naver Map, KakaoMap, Papago, Kakao T & More (Why Goog
 description: "Which apps do you need in Korea? A Korean explains why Google Maps doesn't work well in Korea and which apps to download before your trip: maps, translation, taxis, trains."
 category: travel
 sticker: hanguk
+thumb: "앱 · 카카오"
 pubDate: 2026-12-01T05:31:00Z
 updatedDate: 2026-12-02T06:30:00Z
 ---

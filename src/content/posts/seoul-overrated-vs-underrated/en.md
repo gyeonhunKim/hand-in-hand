@@ -3,6 +3,7 @@ title: "Overrated vs Underrated in Seoul: A Korean's Honest Picks (and What to D
 description: "A Korean's honest take on Seoul's most overrated tourist spots, like Myeongdong street food, the paid N Seoul Tower deck and Insadong souvenirs, and the underrated places locals actually go instead."
 category: travel
 sticker: tower
+thumb: "서울 · 숨은 명소"
 pubDate: 2026-12-01T14:40:00Z
 image: /photos/kto-hotteok.webp
 ---

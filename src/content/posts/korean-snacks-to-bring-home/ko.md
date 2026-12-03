@@ -3,6 +3,7 @@ title: "외국인 친구에게 추천하는 한국 과자 선물 12가지 (세�
 description: "허니버터칩부터 약과까지, 외국인 친구가 사 가기 좋은 한국 과자와 저렴하게 사는 곳, EU 세관 팁."
 category: travel
 sticker: bibimbap
+thumb: "과자 · 선물"
 pubDate: 2026-12-01T10:22:00Z
 updatedDate: 2026-12-02T07:20:00Z
 ---

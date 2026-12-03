@@ -3,6 +3,7 @@ title: "외국인 친구에게 알려 주는 한국 술자리 예절: 건배, �
 description: "한국인 동료나 친구와 술자리에 가는 외국인에게 알려 주면 좋은 예절과 단어를 정리했어요."
 category: learn
 sticker: skewers
+thumb: "건배 · 술자리"
 pubDate: 2026-12-01T10:56:00Z
 ---
 

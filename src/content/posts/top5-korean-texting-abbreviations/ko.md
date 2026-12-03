@@ -4,6 +4,7 @@ description: "ㅇㅇ, ㅇㅋ, ㄹㅇ, ㄱㅅ, ㅠㅠ. 자음만 보내는 한국
 category: learn
 series: top5
 sticker: skewers
+thumb: "ㅇㅇ · ㅇㅋ"
 pubDate: 2026-11-30T20:43:00Z
 words: ["eungeung", "okei", "rieol", "gamsa", "yuyu"]
 ---

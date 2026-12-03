@@ -3,6 +3,7 @@ title: "외국인 친구 한국 여행, 10분 만에 짜 주는 법 (무료 도�
 description: "유럽 사는 한국인이 만든 무료 도구로 외국인 친구의 한국 여행을 짜 주세요. K-드라마 여행 플래너와 한국어 택시 카드, 서울·부산·제주 게시판, 유럽에서 한국 가기, 클릭 한 번이면 열리는 추천 일정 3개."
 category: travel
 sticker: tower
+thumb: "여행 계획"
 image: /photos/kto-goblin-breakwater.webp
 pubDate: 2026-12-02T08:25:00Z
 ---

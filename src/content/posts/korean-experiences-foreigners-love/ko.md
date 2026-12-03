@@ -3,6 +3,7 @@ title: "외국인이 가장 좋아하는 한국 체험 15가지 (한복, 찜질�
 description: "한복 사진, 찜질방, 노래방, 삼겹살에 소주, 퍼스널 컬러 진단, K-pop 댄스 클래스, 템플스테이, 야구 직관, 인생네컷까지. 외국인 여행자가 극찬하는 한국 체험과 예약 팁을 정리했어요."
 category: travel
 sticker: hanbok
+thumb: "경험 · 한국"
 pubDate: 2026-12-04T07:00:00Z
 image: /photos/kto-hanbok-spring.webp
 ---

@@ -3,6 +3,7 @@ title: "외국인 친구에게 짜 주는 한국 7일 일정: 서울, 경주, �
 description: "외국인 친구의 첫 한국 일주일: 서울 3일, 경주 1박, 부산 2일. 도시 간 기차, 날마다 묵을 곳, 각 장소 가는 법, 코레일 패스가 필요한지, 먹거리까지 정리했어요."
 category: travel
 sticker: tower
+thumb: "7일 · 일정"
 image: /photos/kto-bukchon-roofs.webp
 pubDate: 2026-12-01T09:05:00Z
 updatedDate: 2026-12-03T14:00:00Z

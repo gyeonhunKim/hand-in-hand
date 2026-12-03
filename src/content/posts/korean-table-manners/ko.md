@@ -3,6 +3,7 @@ title: "외국인에게 알려 주는 한국 식사 예절: 숟가락, 젓가락
 description: "한국 가정에 초대받은 외국인 친구에게 알려 주면 좋은 식사 예절을 정리했어요."
 category: learn
 sticker: bibimbap
+thumb: "식사 예절 · 반찬"
 pubDate: 2027-01-01T05:00:00Z
 ---
 

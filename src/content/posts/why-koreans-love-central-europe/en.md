@@ -4,6 +4,7 @@ description: "Prague, Budapest, Bratislava and Cologne through the eyes of a Kor
 category: travel
 series: europe
 sticker: hanguk
+thumb: "중부 유럽"
 image: /photos/kc-prague-charles-bridge.webp
 pubDate: 2026-12-01T15:40:00Z
 ---

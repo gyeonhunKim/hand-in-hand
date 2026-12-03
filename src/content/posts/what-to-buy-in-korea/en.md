@@ -3,6 +3,7 @@ title: "What to Buy in Korea: 15 Souvenirs Koreans Actually Recommend (and Where
 description: "Not sure what to bring home from Korea? A Korean lists the best souvenirs: K-beauty, snacks, cute character goods, socks, traditional gifts. Where to buy them, prices and tax-refund tips."
 category: travel
 sticker: pouch
+thumb: "쇼핑 · 선물"
 pubDate: 2026-12-01T10:20:00Z
 updatedDate: 2026-12-02T07:40:00Z
 image: /photos/kto-insadong.webp

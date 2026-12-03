@@ -3,6 +3,7 @@ title: "20 Best Things to Buy at Daiso Korea (₩1,000–5,000), Picked by a Kor
 description: "The best Daiso Korea finds by category: travel, beauty, kitchen, home, stationery and K-pop fan items, all ₩1,000–5,000. A Korean's personal list with shopping tips."
 category: travel
 sticker: pouch
+thumb: "다이소 · 천 원"
 pubDate: 2026-12-01T10:24:00Z
 updatedDate: 2026-12-02T07:40:00Z
 ---

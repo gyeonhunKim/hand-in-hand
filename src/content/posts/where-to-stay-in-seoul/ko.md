@@ -3,6 +3,7 @@ title: "서울 숙소 어디가 좋을까: 처음 오는 외국인 친구에게 
 description: "명동, 홍대, 종로·인사동, 강남, 성수, 동대문. 지역별 분위기와 어떤 여행자에게 맞는지, 첫 여행에 어디를 고르면 좋은지 한국인이 정리했어요."
 category: travel
 sticker: palace
+thumb: "숙소 · 서울"
 pubDate: 2026-12-01T13:05:00Z
 image: /photos/kto-hongdae.webp
 ---

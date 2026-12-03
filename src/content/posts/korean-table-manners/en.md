@@ -3,6 +3,7 @@ title: "Korean Table Manners: Chopsticks, Spoons, Elders First & What Not to Do"
 description: "Eating with a Korean family? A Korean explains table manners: wait for the eldest, never stick chopsticks upright in rice, the spoon is for rice, and what to say before and after a meal."
 category: learn
 sticker: bibimbap
+thumb: "식사 예절 · 반찬"
 pubDate: 2027-01-01T05:00:00Z
 ---
 Happy New Year, chingus! 🎉 If you visit a Korean family this year, these manners will make them love you. 🍚

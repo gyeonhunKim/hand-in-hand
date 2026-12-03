@@ -3,6 +3,7 @@ title: "How to Write Your Name in Korean (Hangul): Easy Rules + 30 Common Names"
 description: "How do you write Emma, Lukas, Sofia or Mateo in Korean? A Korean explains the simple rules for writing foreign names in Hangul, with 30 common European and Southeast Asian names."
 category: learn
 sticker: hanguk
+thumb: "내 이름 · 한글"
 pubDate: 2027-01-04T05:00:00Z
 ---
 Writing your name in Hangul is the best first step in Korean. ✍️ (There can be more than one spelling. These are common ones.)

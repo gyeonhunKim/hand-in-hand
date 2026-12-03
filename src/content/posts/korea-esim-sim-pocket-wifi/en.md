@@ -3,6 +3,7 @@ title: "Korea eSIM vs SIM Card vs Pocket Wi-Fi: Which Should You Get? (A Korean 
 description: "Staying connected in Korea: when an eSIM is the easy choice, when you need a physical SIM with a Korean 010 number, when pocket Wi-Fi makes sense for groups, and why roaming is usually the expensive option."
 category: travel
 sticker: hanguk
+thumb: "유심 · 이심"
 pubDate: 2026-12-03T10:00:00Z
 sources:
   - { title: "Trifa: Korea Pocket WiFi vs SIM vs eSIM (2026)", url: "https://www.trifa.co/column/overseas-internet/korea-wifi-vs-sim" }

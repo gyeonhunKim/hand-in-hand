@@ -3,6 +3,7 @@ title: "외국인 친구에게 알려 주는 경주 여행 가이드: 가는 법
 description: "신라 천년 고도 경주. 외국인 친구에게 가는 법(KTX, 부산에서), 숙소 지역, 지역별 볼거리(대릉원, 첨성대, 동궁과 월지 야경, 불국사, 석굴암), 2일 코스, 먹거리를 알려 주세요."
 category: travel
 sticker: palace
+thumb: "경주 · 불국사"
 image: /photos/kto-bulguksa.webp
 pubDate: 2026-12-01T09:01:00Z
 updatedDate: 2026-12-03T13:00:00Z

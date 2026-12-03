@@ -3,6 +3,7 @@ title: "Free Printable Hangul Chart (PDF): the Korean Alphabet with Pronunciatio
 description: "Download a free, printable Hangul chart made by a Korean: all 14 consonants, 5 double consonants, 10 vowels and 11 combined vowels with pronunciation, on one A4 page. PDF and PNG."
 category: learn
 sticker: hanguk
+thumb: "한글 · 표"
 image: /downloads/hangul-chart.png
 pubDate: 2026-12-01T09:00:00Z
 ---

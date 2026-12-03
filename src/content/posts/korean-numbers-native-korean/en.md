@@ -3,6 +3,7 @@ title: "Korean Numbers 1–10 (Native Korean): 하나, 둘, 셋… and When to U
 description: "Korean Numbers (2): a free chart by a native Korean with Hangul, pronunciation and meaning. Native Korean: counting things & age."
 category: learn
 sticker: hanguk
+thumb: "하나 · 둘"
 image: /infographics/korean-numbers-native.png
 pubDate: 2026-12-17T05:00:00Z
 ---

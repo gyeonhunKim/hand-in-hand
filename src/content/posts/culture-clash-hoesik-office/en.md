@@ -3,6 +3,7 @@ title: "Culture Clash #5: A European Intern's First Hoesik in Seoul — \"Round 
 description: "A funny skit: a European intern joins her first Korean team dinner (hoesik). Setting spoons for everyone, pouring for the boss, round two at karaoke, and the magic words 수고하셨습니다."
 category: learn
 sticker: tower
+thumb: "회식 · 막내"
 pubDate: 2026-12-06T05:20:00Z
 ---
 

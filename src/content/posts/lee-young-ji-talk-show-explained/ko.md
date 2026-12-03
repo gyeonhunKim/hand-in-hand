@@ -3,6 +3,7 @@ title: "외국인 친구에게 설명하는 이영지의 '차린건 쥐뿔도 �
 description: "K-팝 아이돌들은 왜 이영지의 유튜브 토크쇼에 나가고 싶어 할까요? 외국인 친구에게 차쥐뿔이 어떤 프로그램인지, 제목이 무슨 뜻인지, 한국 사람들이 왜 좋아하는지, 매 회 나오는 한국어와 술자리 표현을 설명해 주세요."
 category: music
 sticker: bubbletea
+thumb: "차쥐뿔 · 이영지"
 pubDate: 2026-12-06T09:00:00Z
 words: [banmal, jinjja, daebak, somaek]
 sources:

@@ -3,6 +3,7 @@ title: "Lee Young-ji's Talk Show \"차린건 쥐뿔도 없지만\" Explained: Th
 description: "Why do K-pop idols love going on rapper Lee Young-ji's YouTube talk show? A Korean explains the show (차쥐뿔), what its title really means, why Koreans love it, and the Korean words and drinking-table phrases you'll hear in every episode."
 category: music
 sticker: bubbletea
+thumb: "차쥐뿔 · 이영지"
 pubDate: 2026-12-06T09:00:00Z
 words: [banmal, jinjja, daebak, somaek]
 sources:

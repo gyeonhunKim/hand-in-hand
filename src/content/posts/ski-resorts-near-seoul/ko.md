@@ -3,6 +3,7 @@ title: "서울 근교 스키장 4곳: 외국인 친구와 당일치기로 가기
 description: "서울에서 당일로 갈 수 있는 스키장(엘리시안 강촌, 비발디파크, 곤지암, 지산)과 차 없이 가는 법, 스키 투어가 편한 경우를 정리했어요."
 category: travel
 sticker: hanguk
+thumb: "스키장 · 겨울"
 pubDate: 2026-12-06T10:00:00Z
 sources:
   - { title: "Klook: Seoul ski guide (resorts near Seoul)", url: "https://www.klook.com/blog/seoul-ski" }

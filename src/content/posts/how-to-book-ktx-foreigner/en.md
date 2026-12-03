@@ -3,6 +3,7 @@ title: "How to Book KTX Tickets as a Foreigner (2026 Guide from a Korean)"
 description: "Step by step: how foreigners book KTX trains in Korea with a passport and an overseas card, Korail's English site vs Klook and Trip.com, the KORAIL PASS, seats, luggage, which Seoul station to use and tips to avoid sold-out trains."
 category: travel
 sticker: hanguk
+thumb: "KTX · 예매"
 pubDate: 2026-12-02T11:00:00Z
 sources:
   - { title: "Korail (English): official global booking site", url: "https://www.korail.com/global/eng" }

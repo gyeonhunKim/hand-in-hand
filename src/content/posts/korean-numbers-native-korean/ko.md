@@ -3,6 +3,7 @@ title: "외국인 친구에게 알려 주는 한국어 숫자 (2): 하나, 둘, 
 description: "한국인이 직접 만든 무료 단어표: Korean Numbers (2). 외국인 친구에게 그대로 보내 주세요."
 category: learn
 sticker: hanguk
+thumb: "하나 · 둘"
 image: /infographics/korean-numbers-native.png
 pubDate: 2026-12-17T05:00:00Z
 ---

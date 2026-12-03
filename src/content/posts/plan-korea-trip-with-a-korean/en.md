@@ -3,6 +3,7 @@ title: "Plan Your Korea Trip in 10 Minutes with a Korean Friend’s Tools (Free)
 description: "Free tools made by a Korean living in Europe: a K-drama trip planner with taxi cards in Korean, Seoul, Busan and Jeju city boards, a 'Korea from Europe' page and three ready-made itineraries you can open in one click."
 category: travel
 sticker: tower
+thumb: "여행 계획"
 image: /photos/kto-goblin-breakwater.webp
 pubDate: 2026-12-02T08:25:00Z
 ---

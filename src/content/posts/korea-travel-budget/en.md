@@ -3,6 +3,7 @@ title: "How Much Does a Trip to Korea Cost? A Korean's Daily Budget Guide (2026)
 description: "How expensive is Korea? A Korean breaks down typical prices for hotels, food, coffee, transport and sightseeing, with daily budgets for backpackers, mid-range and comfortable travellers."
 category: travel
 sticker: pouch
+thumb: "여행 경비 · 얼마예요"
 image: /photos/kto-gwangjang-market.webp
 pubDate: 2026-12-01T09:06:00Z
 ---

@@ -3,6 +3,7 @@ title: "T-money vs WOWPASS: Which Card Do You Need in Korea? (A Korean Explains)
 description: "T-money is Korea's transport card; WOWPASS is a prepaid travel card for foreigners that also works as T-money. What each one does, where to get it, how to top up, and which one your trip needs."
 category: travel
 sticker: hanguk
+thumb: "티머니 · 와우패스"
 pubDate: 2026-12-04T10:00:00Z
 sources:
   - { title: "WOWPASS FAQ (official)", url: "https://wowpass.oopy.io/en" }

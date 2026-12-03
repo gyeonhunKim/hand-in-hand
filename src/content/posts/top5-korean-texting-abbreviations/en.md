@@ -4,6 +4,7 @@ description: "What does ㅇㅇ mean in Korean? Or ㄹㅇ, ㄱㅅ, ㅠㅠ? Korean
 category: learn
 series: top5
 sticker: skewers
+thumb: "ㅇㅇ · ㅇㅋ"
 pubDate: 2026-11-30T20:43:00Z
 words: ["eungeung", "okei", "rieol", "gamsa", "yuyu"]
 ---

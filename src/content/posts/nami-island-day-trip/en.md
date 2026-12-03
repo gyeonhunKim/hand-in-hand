@@ -3,6 +3,7 @@ title: "Nami Island Day Trip from Seoul: Winter Sonata, Snow and How to Get Ther
 description: "How to visit Nami Island from Seoul by ITX train or tour bus, what the ticket includes, why it's famous from the K-drama Winter Sonata, and tips for a snowy winter visit."
 category: travel
 sticker: hanguk
+thumb: "남이섬 · 가평"
 image: /photos/kto-nami-island-snow.webp
 pubDate: 2026-12-05T10:00:00Z
 sources:

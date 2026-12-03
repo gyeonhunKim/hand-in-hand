@@ -3,6 +3,7 @@ title: "제목만 알아도 한국어 단어가 늘어나는 노래 6곡"
 description: "아이유 밤편지부터 BTS 봄날까지, 제목으로 한국어 단어를 배울 수 있는 노래 6곡. 외국인 친구에게 추천하기 좋아요."
 category: music
 sticker: bubbletea
+thumb: "노래 · 한국어"
 pubDate: 2026-11-30T20:30:00Z
 words: ["bomnal", "sinhodeung", "kwinka"]
 ---

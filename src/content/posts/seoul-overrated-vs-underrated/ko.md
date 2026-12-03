@@ -3,6 +3,7 @@ title: "한국인의 솔직 평가: 서울 과대평가 vs 과소평가 명소 (
 description: "명동 길거리 음식, 유료 N서울타워 전망대, 인사동 기념품 거리처럼 외국인이 꼭 가는 과대평가 명소와, 대신 가면 좋은 현지인 장소를 솔직하게 정리했어요."
 category: travel
 sticker: tower
+thumb: "서울 · 숨은 명소"
 pubDate: 2026-12-01T14:40:00Z
 image: /photos/kto-hotteok.webp
 ---

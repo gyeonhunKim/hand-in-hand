@@ -3,6 +3,7 @@ title: "외국인 친구에게 알려 주는 한국 교통: 티머니, 지하철
 description: "외국인 친구에게 한국 교통을 설명해 주세요. 티머니와 WOWPASS, 지하철·버스 환승 규칙, 기후동행카드 단기권, 도시 간 KTX·SRT·고속버스, 카카오 T 택시, 자주 하는 실수, 어떤 패스가 이득인지까지."
 category: travel
 sticker: tower
+thumb: "교통 · 티머니"
 pubDate: 2026-12-01T05:32:00Z
 updatedDate: 2026-12-03T15:00:00Z
 sources:

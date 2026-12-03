@@ -3,6 +3,7 @@ title: "Culture Clash #2: When a Korean Guy Dates a European Girl — \"No, I'll
 description: "A funny skit about a Korean boyfriend and his European girlfriend: the battle at the counter, asking age on day one, and scissors in the restaurant. Learn the Korean phrases along the way."
 category: learn
 sticker: bibimbap
+thumb: "더치페이 · 내가 낼게"
 pubDate: 2026-12-01T10:57:00Z
 words: ["naega-naelge", "myeot-sal", "deochipei", "hyeong"]
 ---

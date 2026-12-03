@@ -4,6 +4,7 @@ description: "The 5 Korean cities every first-time visitor should consider: Seou
 category: travel
 series: top5
 sticker: tower
+thumb: "도시 · 여행"
 pubDate: 2026-12-01T14:20:00Z
 image: /photos/korea-illustrated-map.webp
 ---

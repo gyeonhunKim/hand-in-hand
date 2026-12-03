@@ -3,6 +3,7 @@ title: "문화충돌 상황극 #3: 한국인 여자친구 부모님을 처음 �
 description: "과일 선물세트, 처음 뵙겠습니다, 끝나지 않는 \"더 먹어\", 아버지와의 첫 소주. 외국인 친구에게 보내 주면 좋은 상황극."
 category: learn
 sticker: hanbok
+thumb: "부모님 · 인사"
 pubDate: 2026-12-01T10:58:00Z
 ---
 

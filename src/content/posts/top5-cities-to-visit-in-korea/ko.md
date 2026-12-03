@@ -4,6 +4,7 @@ description: "처음 한국에 오는 외국인 친구에게 추천하는 도시
 category: travel
 series: top5
 sticker: tower
+thumb: "도시 · 여행"
 pubDate: 2026-12-01T14:20:00Z
 image: /photos/korea-illustrated-map.webp
 ---

@@ -3,6 +3,7 @@ title: "외국인 친구에게 알려 주는 PC방 이용법: 가격, 음식, �
 description: "PC방이 뭐냐고 묻는 외국인 친구에게. 외국인이 결제하는 법(비회원), 시간당 가격, 자리로 시키는 라면과 볶음밥, 다들 하는 게임, 규칙, 필요한 한국어까지."
 category: travel
 sticker: hanguk
+thumb: "PC방 · 라면"
 pubDate: 2026-12-02T07:40:00Z
 updatedDate: 2026-12-02T08:00:00Z
 ---

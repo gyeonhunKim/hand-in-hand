@@ -3,6 +3,7 @@ title: "Getting Around Korea by a Korean: T-money, Subway, Buses, KTX, Taxis & W
 description: "How do you get around Korea? A Korean explains T-money and WOWPASS, the subway and bus transfer rules, the Climate Card tourist pass, KTX vs SRT vs express bus between cities, taxis with Kakao T, the mistakes to avoid and which pass is worth it."
 category: travel
 sticker: tower
+thumb: "교통 · 티머니"
 pubDate: 2026-12-01T05:32:00Z
 updatedDate: 2026-12-03T15:00:00Z
 sources:

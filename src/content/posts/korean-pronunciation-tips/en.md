@@ -3,6 +3,7 @@ title: "Korean Pronunciation: 5 Sounds Foreigners Find Hard (ㅓ vs ㅗ, ㄱ ㅋ
 description: "Why does 'eo' sound weird? What's the difference between ㄱ, ㅋ and ㄲ? A Korean explains the five hardest Korean sounds for Europeans and Southeast Asians, with practice words."
 category: learn
 sticker: hanguk
+thumb: "발음 · 어 오"
 pubDate: 2027-01-09T05:00:00Z
 ---
 Five sounds I hear foreign friends struggle with, and how to fix them. 🗣️

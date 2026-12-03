@@ -3,6 +3,7 @@ title: "외국인 친구에게 알려 줄 한국 여행 필수 앱: 네이버 �
 description: "구글맵이 한국에서 왜 불편한지, 외국인 친구가 여행 전에 깔아야 할 앱을 정리했어요."
 category: travel
 sticker: hanguk
+thumb: "앱 · 카카오"
 pubDate: 2026-12-01T05:31:00Z
 updatedDate: 2026-12-02T06:30:00Z
 ---

@@ -3,6 +3,7 @@ title: "Korean Drinking Etiquette: 건배, Two Hands, Turning Away & the Soju-Be
 description: "Going for drinks with Korean friends or colleagues? A Korean explains the drinking manners: pouring with two hands, turning your head, 건배, 원샷 and 소맥."
 category: learn
 sticker: skewers
+thumb: "건배 · 술자리"
 pubDate: 2026-12-01T10:56:00Z
 ---
 Drinks with Koreans can feel like a little ceremony. Here's what to know. 🍻 (Drink responsibly, and saying no is fine.)

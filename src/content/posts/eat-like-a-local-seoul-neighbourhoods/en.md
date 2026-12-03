@@ -3,6 +3,7 @@ title: "Eat Like a Local in Seoul: Neighbourhood Spots with No Tourists (Cheonho
 description: "Skip Myeongdong for a meal: a Korean's saved spots in Cheonho, Seongnae and Mangwon, where Seoul locals eat. Homemade curry, tonkatsu, gukbap and a grill, all near the subway, with how to find more like them."
 category: travel
 sticker: bibimbap
+thumb: "동네 맛집 · 서울"
 pubDate: 2026-12-03T12:00:00Z
 ---
 <img class="inline-sticker" src="/stickers/cat/coffee.webp" alt="" width="110" height="110" />

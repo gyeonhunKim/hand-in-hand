@@ -3,6 +3,7 @@ title: "외국인이 어려워하는 한국어 발음 5가지: ㅓ와 ㅗ, ㄱ �
 description: "외국인 친구에게 한국어 발음을 알려 줄 때 도움이 되는 다섯 가지 포인트."
 category: learn
 sticker: hanguk
+thumb: "발음 · 어 오"
 pubDate: 2027-01-09T05:00:00Z
 ---
 

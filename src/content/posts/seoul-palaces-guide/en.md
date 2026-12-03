@@ -3,6 +3,7 @@ title: "Seoul's 5 Palaces: Which to Visit, Free Hanbok Entry and Guard Ceremony 
 description: "Gyeongbokgung, Changdeokgung and its Secret Garden, Deoksugung, Changgyeonggung or Gyeonghuigung? A Korean explains which Seoul palace to pick, closing days, hanbok free entry and the best time to go."
 category: travel
 sticker: palace
+thumb: "궁궐 · 경복궁"
 pubDate: 2026-12-01T13:10:00Z
 image: /photos/pb-palace-halls.webp
 ---

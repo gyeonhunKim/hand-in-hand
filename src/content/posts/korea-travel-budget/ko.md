@@ -3,6 +3,7 @@ title: "외국인 친구에게 알려 주는 한국 여행 경비: 하루 얼마
 description: "숙소, 식비, 커피, 교통, 입장료까지. 외국인 친구에게 한국 여행 경비를 설명하기 좋게 정리했어요."
 category: travel
 sticker: pouch
+thumb: "여행 경비 · 얼마예요"
 image: /photos/kto-gwangjang-market.webp
 pubDate: 2026-12-01T09:06:00Z
 ---

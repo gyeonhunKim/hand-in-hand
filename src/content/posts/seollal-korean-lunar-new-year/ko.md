@@ -3,6 +3,7 @@ title: "외국인 친구에게 설명하는 설날: 떡국, 세배, 세뱃돈, �
 description: "2027년 설날은 2월 6일. 외국인 친구에게 설날 문화를 설명하기 좋게 정리했어요."
 category: learn
 sticker: hanbok
+thumb: "설날 · 세배"
 pubDate: 2027-01-13T05:00:00Z
 ---
 

@@ -4,6 +4,7 @@ description: "A Korean living in Budapest on what surprised them most about Hung
 category: travel
 series: europe
 sticker: hanguk
+thumb: "헝가리 · 부다페스트"
 image: /photos/kc-budapest-parliament.webp
 pubDate: 2026-12-02T12:10:00Z
 ---

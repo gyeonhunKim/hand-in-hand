@@ -3,6 +3,7 @@ title: "외국인 친구에게 짜 주는 서울 5일 여행 코스"
 description: "고궁, 한옥마을, 명동, 남산타워, 홍대, 한강 치맥, 성수동, 당일치기까지. 외국인 친구에게 그대로 보내 주세요."
 category: travel
 sticker: tower
+thumb: "서울 · 5일"
 image: /photos/kingdom.webp
 pubDate: 2026-12-01T05:33:00Z
 ---

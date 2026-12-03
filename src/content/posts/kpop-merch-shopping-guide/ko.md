@@ -3,6 +3,7 @@ title: "외국인 팬에게 알려 주는 서울 K-pop 쇼핑: 앨범, 응원봉
 description: "앨범, 응원봉, 팝업스토어, 포카 교환까지 외국인 K-pop 팬에게 알려 주면 좋은 서울 쇼핑 가이드."
 category: travel
 sticker: tiger
+thumb: "앨범 · 굿즈"
 pubDate: 2026-12-01T10:26:00Z
 updatedDate: 2026-12-02T07:20:00Z
 ---

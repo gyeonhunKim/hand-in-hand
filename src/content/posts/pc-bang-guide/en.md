@@ -3,6 +3,7 @@ title: "PC Bang Guide: How to Use a Korean PC Room Like a Local (Prices, Food, R
 description: "What is a PC bang? A Korean explains Korea's gaming cafés: how to pay as a foreigner, the hourly price, ordering ramyeon to your seat, the games everyone plays, the rules and the Korean words you need."
 category: travel
 sticker: hanguk
+thumb: "PC방 · 라면"
 pubDate: 2026-12-02T07:40:00Z
 updatedDate: 2026-12-02T08:00:00Z
 ---

@@ -3,6 +3,7 @@ title: "외국인 친구에게 추천하는 한국 쇼핑 리스트 15: 기념�
 description: "한국 여행 온 외국인 친구에게 추천할 기념품과 쇼핑 장소, 택스 리펀드, 세관 팁까지 정리했어요."
 category: travel
 sticker: pouch
+thumb: "쇼핑 · 선물"
 pubDate: 2026-12-01T10:20:00Z
 updatedDate: 2026-12-02T07:40:00Z
 image: /photos/kto-insadong.webp

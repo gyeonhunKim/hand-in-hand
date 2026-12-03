@@ -3,6 +3,7 @@ title: "Seollal: How Koreans Celebrate Lunar New Year (Tteokguk, Sebae & New Yea
 description: "What is Seollal? Why do Koreans eat rice cake soup and bow to their elders? A Korean explains Korean Lunar New Year traditions and what to say. Seollal 2027 is on February 6."
 category: learn
 sticker: hanbok
+thumb: "설날 · 세배"
 pubDate: 2027-01-13T05:00:00Z
 ---
 **설날** (*Seollal*), Korean Lunar New Year, is one of the two biggest holidays in Korea. In 2027 it falls on **February 6**. 🧧

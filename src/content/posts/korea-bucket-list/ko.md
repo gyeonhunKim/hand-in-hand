@@ -3,6 +3,7 @@ title: "한국 버킷리스트: 외국인 친구가 한국에서 꼭 한 번 해
 description: "한강에서 치맥, 한복 입고 고궁, 찜질방에서 하룻밤, 노래방, 성산일출봉 일출, KTX 타고 부산, 템플스테이까지. 한국인이 고른 외국인 친구용 한국 버킷리스트예요. 하나씩 체크해 보세요!"
 category: travel
 sticker: flag
+thumb: "버킷리스트"
 pubDate: 2026-12-11T07:00:00Z
 image: /photos/kto-banpo-bridge.webp
 ---

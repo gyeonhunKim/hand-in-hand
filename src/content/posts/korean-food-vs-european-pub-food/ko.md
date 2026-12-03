@@ -4,6 +4,7 @@ description: "보쌈과 체코 립, 김치찌개와 독일 돼지고기 요리, 
 category: travel
 series: europe
 sticker: hanguk
+thumb: "안주 · 펍"
 image: /photos/kc-bossam.webp
 pubDate: 2026-12-01T15:41:00Z
 ---

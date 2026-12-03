@@ -97,6 +97,7 @@ def wrap(d, text, f, width):
 HANGUL = re.compile('[\uAC00-\uD7A3]')
 def keywords(fm, lang, cat):
     """1-2 Korean words that say what this post is about (from the English title, else the bold Korean in the text)."""
+    if fm.get('thumb'): return fm['thumb']
     words = [w for w in re.findall(r'[\uAC00-\uD7A3]{2,}', fm['title'])] if lang == 'en' else []
     if not words:
         for b in re.findall(r'\*\*([^*\n]{1,14})\*\*', fm.get('_body', '')):

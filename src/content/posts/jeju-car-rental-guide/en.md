@@ -3,6 +3,7 @@ title: "Renting a Car in Jeju as a Foreigner: International Driving Permit, Insu
 description: "What you need to rent a car on Jeju Island: an International Driving Permit, your home licence and passport, age rules, how the airport rental shuttles work, insurance, and driving tips from a Korean."
 category: travel
 sticker: hanguk
+thumb: "제주 · 렌터카"
 image: /photos/kto-saryeoni-forest.webp
 pubDate: 2026-12-07T10:00:00Z
 sources:

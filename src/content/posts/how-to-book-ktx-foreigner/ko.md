@@ -3,6 +3,7 @@ title: "외국인 친구에게 알려 주는 KTX 예매 방법 (2026)"
 description: "외국인이 여권과 해외 카드로 KTX를 예매하는 방법을 단계별로 정리했어요. 코레일 영어 사이트와 클룩·트립닷컴 비교, 코레일 패스, 좌석, 짐, 서울역·용산역·수서역 구분, 매진 피하는 팁까지."
 category: travel
 sticker: hanguk
+thumb: "KTX · 예매"
 pubDate: 2026-12-02T11:00:00Z
 sources:
   - { title: "Korail (English): official global booking site", url: "https://www.korail.com/global/eng" }

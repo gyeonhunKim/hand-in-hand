@@ -3,6 +3,7 @@ title: "외국인 친구에게 보내기 좋은 한국어 단어표 5장: 감정
 description: "한국인이 직접 만든 무료 한국어 단어표 5장. 외국인 친구에게 그대로 보내 주세요."
 category: learn
 sticker: hanguk
+thumb: "단어표"
 pubDate: 2026-11-30T23:30:00Z
 ---
 

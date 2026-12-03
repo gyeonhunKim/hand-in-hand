@@ -3,6 +3,7 @@ title: "외국인 친구에게 추천하는 템플스테이: 실제로 어떤지
 description: "절에서 자고, 새벽 예불에 참여하고, 사찰 음식을 먹고 명상하는 템플스테이. 무엇을 하는지, 규칙, 준비물, 당일형과 숙박형 차이, 예약 방법까지 외국인 친구에게 설명하기 좋게 정리했어요."
 category: travel
 sticker: hanguk
+thumb: "템플스테이 · 절"
 pubDate: 2026-12-10T07:00:00Z
 image: /photos/kto-templestay.webp
 ---

@@ -3,6 +3,7 @@ title: "Gyeongju Travel Guide by a Korean: Getting There, Where to Stay, Bulguks
 description: "Gyeongju was the capital of the Silla kingdom for almost 1,000 years. A Korean explains how to get there (KTX, from Busan), where to stay, what to see area by area (tombs, Cheomseongdae, Wolji Pond at night, Bulguksa, Seokguram), a 2-day plan and what to eat."
 category: travel
 sticker: palace
+thumb: "경주 · 불국사"
 image: /photos/kto-bulguksa.webp
 pubDate: 2026-12-01T09:01:00Z
 updatedDate: 2026-12-03T13:00:00Z

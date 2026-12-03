@@ -3,6 +3,7 @@ title: "외국인 이름 한글로 쓰는 법: 쉬운 규칙 + 이름 30개"
 description: "엠마, 루카스, 소피아, 마테오… 외국인 친구 이름을 한글로 써 주는 쉬운 규칙과 예시."
 category: learn
 sticker: hanguk
+thumb: "내 이름 · 한글"
 pubDate: 2027-01-04T05:00:00Z
 ---
 

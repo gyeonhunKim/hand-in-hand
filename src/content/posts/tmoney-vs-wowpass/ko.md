@@ -3,6 +3,7 @@ title: "티머니 vs 와우패스: 외국인 친구에게 뭘 추천할까?"
 description: "티머니는 교통카드, 와우패스는 외국인용 선불 여행 카드예요. 차이점, 사는 곳, 충전 방법, 어떤 친구에게 뭐가 맞는지 정리했어요."
 category: travel
 sticker: hanguk
+thumb: "티머니 · 와우패스"
 pubDate: 2026-12-04T10:00:00Z
 sources:
   - { title: "WOWPASS FAQ (official)", url: "https://wowpass.oopy.io/en" }

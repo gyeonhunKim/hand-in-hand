@@ -3,6 +3,7 @@ title: "Korean Snacks to Bring Home: 12 Favourites from a Korean (and Customs Ti
 description: "Which Korean snacks should you bring home? A Korean picks 12 favourites (chips, cookies, ramyeon, seaweed, candy), where to buy them cheaply and what you can take through EU customs."
 category: travel
 sticker: bibimbap
+thumb: "과자 · 선물"
 pubDate: 2026-12-01T10:22:00Z
 updatedDate: 2026-12-02T07:20:00Z
 ---

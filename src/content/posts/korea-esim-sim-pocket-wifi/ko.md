@@ -3,6 +3,7 @@ title: "한국 여행 인터넷: eSIM, 유심, 포켓와이파이 중 뭐가 좋
 description: "외국인 친구가 한국에 올 때 eSIM, 유심, 포켓와이파이, 로밍 중 무엇을 고르면 좋을지 한국인이 정리했어요."
 category: travel
 sticker: hanguk
+thumb: "유심 · 이심"
 pubDate: 2026-12-03T10:00:00Z
 sources:
   - { title: "Trifa: Korea Pocket WiFi vs SIM vs eSIM (2026)", url: "https://www.trifa.co/column/overseas-internet/korea-wifi-vs-sim" }

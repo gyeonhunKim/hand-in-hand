@@ -3,6 +3,7 @@ title: "7 Best Day Trips from Seoul (and Which One a Korean Would Pick First)"
 description: "The best day trips from Seoul: Suwon Hwaseong Fortress, Nami Island and Gapyeong, the DMZ, Incheon, Jeonju by KTX, Gangneung by the sea and Everland. Travel times, how to get there and who each suits."
 category: travel
 sticker: hanguk
+thumb: "당일치기 · 수원"
 pubDate: 2026-12-05T07:00:00Z
 image: /photos/kto-hwaseong-night.webp
 ---

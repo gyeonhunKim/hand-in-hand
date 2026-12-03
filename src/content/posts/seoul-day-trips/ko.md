@@ -3,6 +3,7 @@ title: "외국인 친구에게 추천하는 서울 근교 당일치기 7곳 (한
 description: "수원 화성, 남이섬·가평, DMZ, 인천, 전주, 강릉, 에버랜드. 서울에서 걸리는 시간, 가는 법, 어떤 여행자에게 맞는지 정리했어요."
 category: travel
 sticker: hanguk
+thumb: "당일치기 · 수원"
 pubDate: 2026-12-05T07:00:00Z
 image: /photos/kto-hwaseong-night.webp
 ---

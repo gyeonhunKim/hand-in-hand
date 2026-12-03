@@ -3,6 +3,7 @@ title: "What a Korean Living Abroad Brings Back from Korea: Home, Kitchen & Beau
 description: "Episode 2 of my real shopping cart: Korean kitchen tools that are just better, clever home gadgets, a karaoke mic, and the beauty and health basics I stock up on in Korea, plus a note on plugs and voltage."
 category: travel
 sticker: suitcase
+thumb: "살림 · 가성비"
 pubDate: 2026-12-03T09:00:00Z
 ---
 Episode 2 of my real cart before flying back to Europe. Food was episode 1; this time it's the **small, clever things Korea simply does better**. 🧳🏠

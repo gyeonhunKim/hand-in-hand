@@ -3,6 +3,7 @@ title: "외국인이 가장 좋아하는 한국 여행지 15곳 (정말 가 볼 
 description: "경복궁, 북촌, 남산부터 남이섬, DMZ, 감천문화마을, 성산일출봉, 경주까지 외국인 여행자가 사랑하는 한국 여행지와 한국인의 솔직한 '가 볼 만한가' 평가를 정리했어요."
 category: travel
 sticker: palace
+thumb: "여행지 · 한국"
 pubDate: 2026-12-03T07:00:00Z
 image: /photos/kto-bukchon-roofs.webp
 ---

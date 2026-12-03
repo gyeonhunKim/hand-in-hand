@@ -3,6 +3,7 @@ title: "Korea Bucket List: 25 Things to Do in Korea at Least Once (Picked by a K
 description: "The ultimate Korea bucket list from a Korean: eat chimaek by the Han River, wear hanbok at a palace, sleep in a jjimjilbang, sing at noraebang, watch the sunrise at Seongsan, ride the KTX to Busan, stay at a temple and more. Tick them off!"
 category: travel
 sticker: flag
+thumb: "버킷리스트"
 pubDate: 2026-12-11T07:00:00Z
 image: /photos/kto-banpo-bridge.webp
 ---

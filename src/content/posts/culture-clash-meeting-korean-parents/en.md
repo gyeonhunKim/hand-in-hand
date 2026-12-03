@@ -3,6 +3,7 @@ title: "Culture Clash #3: Meeting Your Korean Partner's Parents — \"Eat More!\
 description: "A funny skit: a European boyfriend meets his Korean girlfriend's parents. The gift, the bow, the never-ending food and the first soju with Dad. Learn the Korean phrases that save the day."
 category: learn
 sticker: hanbok
+thumb: "부모님 · 인사"
 pubDate: 2026-12-01T10:58:00Z
 ---
 

@@ -3,6 +3,7 @@ title: "외국인 친구에게 추천하는 서울 5대 고궁: 어디부터, �
 description: "경복궁, 창덕궁과 후원, 덕수궁, 창경궁, 경희궁. 어느 궁을 고를지, 휴궁일, 한복 무료 입장, 가장 좋은 시간대까지 한국인이 정리했어요."
 category: travel
 sticker: palace
+thumb: "궁궐 · 경복궁"
 pubDate: 2026-12-01T13:10:00Z
 image: /photos/pb-palace-halls.webp
 ---

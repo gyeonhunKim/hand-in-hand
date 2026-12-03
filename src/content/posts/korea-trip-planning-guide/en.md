@@ -3,6 +3,7 @@ title: "First Trip to Korea: The Complete Planning Guide (from a Korean)"
 description: "Planning your first trip to Korea? A Korean explains when to go, how many days you need, entry (K-ETA), money, phone data, transport, apps, etiquette and the mistakes tourists make."
 category: travel
 sticker: palace
+thumb: "첫 한국 여행"
 pubDate: 2026-12-01T05:30:00Z
 ---
 <img class="inline-sticker" src="/stickers/cat/waving.webp" alt="" width="110" height="110" />

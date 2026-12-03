@@ -4,6 +4,7 @@ description: "한국인이 사랑하는 중부 유럽 여행지를 유럽에 사
 category: travel
 series: europe
 sticker: hanguk
+thumb: "중부 유럽"
 image: /photos/kc-prague-charles-bridge.webp
 pubDate: 2026-12-01T15:40:00Z
 ---

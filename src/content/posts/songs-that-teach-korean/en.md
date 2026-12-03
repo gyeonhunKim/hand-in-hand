@@ -3,6 +3,7 @@ title: "6 Korean Songs That Each Teach You One Korean Word"
 description: "Learn Korean with K-pop and K-ballads: six songs whose Korean titles teach you a useful word, from IU's 밤편지 to BTS's 봄날, explained by a Korean."
 category: music
 sticker: bubbletea
+thumb: "노래 · 한국어"
 pubDate: 2026-11-30T20:30:00Z
 words: ["bomnal", "sinhodeung", "kwinka"]
 ---

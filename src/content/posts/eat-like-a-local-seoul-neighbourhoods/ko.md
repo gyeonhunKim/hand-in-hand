@@ -3,6 +3,7 @@ title: "관광객 없는 서울 동네 맛집: 천호·망원 (한국인의 저�
 description: "명동 말고, 서울 사람들이 평일에 밥 먹는 동네로. 천호, 성내, 망원의 저장 맛집을 소개해요. 수제 카레, 돈가스, 국밥, 그릴까지 지하철 근처예요. 비슷한 집을 찾는 법도 외국인 친구에게 알려 주세요."
 category: travel
 sticker: bibimbap
+thumb: "동네 맛집 · 서울"
 pubDate: 2026-12-03T12:00:00Z
 ---
 <img class="inline-sticker" src="/stickers/cat/coffee.webp" alt="" width="110" height="110" />
