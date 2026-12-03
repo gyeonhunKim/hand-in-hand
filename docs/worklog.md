@@ -19,6 +19,7 @@ Read this file first, every session. It's how A and B avoid stepping on each oth
 - **B (words + Seoul neighbourhoods):** 10 new word pages in `words.json` (+ `/learn/` pages, EN + KO) → Seoul neighbourhood guides (Seongsu, Ikseon-dong, Yeonnam/Mangwon, Euljiro, Seochon …, EN + KO, Busan-guide format, KOGL Type 1 photos from `public/photos/kto-*`).
 
 ## In progress
+- B, 2026-12-03 (owner request): drama review pages: smaller thumbnails (`TitleCard.astro`, `TitlePage.astro`), 'watch next' + trip links on review pages, longer reviews in `src/content/titles/` (published ones first).
 - K-content → trip series (A): K-pop fan trip to Seoul (3 days) → K-drama fan trip to Seoul (3 days) → hotel Korean (check-in phrases) — A, 2026-12-03. Files: those posts, `post-deals.json`, `src/lib/stays.ts` (POST_STAYS lines).
 - Add `sources` + `updatedDate` to the remaining travel guides without sources (one post at a time, skipping any post another session is editing) — A, 2026-12-03.
 
