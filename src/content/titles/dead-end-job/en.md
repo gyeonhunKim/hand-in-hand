@@ -7,6 +7,7 @@ episodes: 8
 genres: ["Horror", "Dark comedy", "Fantasy"]
 rating: 3.5
 spoilers: none
+trailer: Pv9aII3wd5c
 verdict: "A broke young man takes 'easy money' gigs that turn out to involve monsters. Lee Jae-wook carries it; the effects and ending are shaky."
 description: "Spoiler-free review of Netflix's Dead-End Job (꿀알바, 2026) with Lee Jae-wook, Go Min-si, Kim Min-ha and Lee Hee-joon: the plot, what critics liked and didn't, what 꿀알바 means, and who should watch it."
 pubDate: 2026-12-03T12:20:00Z

@@ -8,6 +8,7 @@ sources:
   - { title: "Sports Kyunghyang: ENHYPEN kick off four-dome tour at Tokyo Dome", url: "https://sports.khan.co.kr/en/article/202612011156007/" }
   - { title: "allkpop: ENHYPEN kick off first Japan 4-dome tour", url: "https://www.allkpop.com/article/2026/12/enhypen-kick-off-first-japan-4-dome-tour-with-two-nights-at-tokyo-dome" }
   - { title: "Natalie: NI-KI press conference after Tokyo Dome", url: "https://natalie.mu/music/news/700953" }
+  - { title: "Korea Times: Heeseung announces departure from ENHYPEN", url: "https://www.koreatimes.co.kr/entertainment/k-pop/20260310/enhypens-heeseung-announces-departure-from-group" }
   - { title: "Wikipedia: Ni-Ki", url: "https://en.wikipedia.org/wiki/Ni-Ki" }
 ---
 He's not the leader and he's not the oldest. He's the **maknae** (막내, youngest), and for a lot of fans outside Korea he's the reason they started watching ENHYPEN. Here's who **Ni-ki** is, and why his name is everywhere this week. 💜
@@ -19,7 +20,7 @@ He's not the leader and he's not the oldest. He's the **maknae** (막내, younge
 | **Stage name** | Ni-ki (니키 / ニキ) |
 | **Real name** | Nishimura Riki (西村力) |
 | **Born** | 9 December 2005, Okayama, Japan |
-| **Group** | ENHYPEN (7 members), the youngest |
+| **Group** | ENHYPEN, the youngest. Six members since Heeseung left in March 2026: Jungwon, Jay, Jake, Sunghoon, Sunoo, Ni-ki |
 | **Debut** | 30 November 2020 |
 | **How he got in** | Mnet survival show *I-LAND* (2020), picked as the final member |
 | **Known for** | Dance, above all |
@@ -52,6 +53,8 @@ Exact cafés and dates change every year, so **check fan accounts on X before yo
 </div>
 
 ## Start here if you're new
+
+<div class="yt" data-id="K5SXamqxoio" data-artist="ENHYPEN" data-song="Checkmate · Official MV" data-hue="280"></div>
 
 1. Watch his **solo fancams** from music shows (search "니키 직캠").
 2. Watch *I-LAND* clips to see where the group came from.

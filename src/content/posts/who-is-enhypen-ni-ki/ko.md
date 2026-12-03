@@ -8,6 +8,7 @@ sources:
   - { title: "스포츠경향: 엔하이픈 4대 돔 투어 도쿄돔 개막", url: "https://sports.khan.co.kr/en/article/202612011156007/" }
   - { title: "allkpop: ENHYPEN Japan 4-dome tour", url: "https://www.allkpop.com/article/2026/12/enhypen-kick-off-first-japan-4-dome-tour-with-two-nights-at-tokyo-dome" }
   - { title: "나탈리: NI-KI 도쿄돔 후 인터뷰", url: "https://natalie.mu/music/news/700953" }
+  - { title: "코리아타임스: 희승 엔하이픈 탈퇴", url: "https://www.koreatimes.co.kr/entertainment/k-pop/20260310/enhypens-heeseung-announces-departure-from-group" }
 ---
 리더도, 맏형도 아니에요. **막내**인데, 해외 팬들 중엔 니키 때문에 엔하이픈을 보기 시작한 사람이 많아요. 이번 주 니키 이름이 계속 보이는 이유를 정리했어요. 💜
 
@@ -18,7 +19,7 @@ sources:
 | **활동명** | 니키 (NI-KI) |
 | **본명** | 니시무라 리키 (西村力) |
 | **생일** | 2005년 12월 9일, 일본 오카야마 |
-| **그룹** | 엔하이픈 (7인), 막내 |
+| **그룹** | 엔하이픈 막내. 2026년 3월 희승 탈퇴 후 6인: 정원, 제이, 제이크, 성훈, 선우, 니키 |
 | **데뷔** | 2020년 11월 30일 |
 | **데뷔 경로** | Mnet 'I-LAND' (2020), 마지막 멤버로 선발 |
 | **강점** | 무엇보다 춤 |
@@ -47,6 +48,8 @@ sources:
 외국인 친구에게 알려 줄 말: **막내**, **생일 축하해**, **생카**, **직캠**(한 멤버만 찍은 영상).
 
 ## 입문 순서
+
+<div class="yt" data-id="K5SXamqxoio" data-artist="ENHYPEN" data-song="Checkmate · 공식 뮤비" data-hue="280"></div>
 
 1. 음악방송 **니키 직캠** 보기
 2. 'I-LAND' 클립으로 그룹 시작 보기

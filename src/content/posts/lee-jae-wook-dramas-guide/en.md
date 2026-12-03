@@ -9,6 +9,8 @@ If you just finished Netflix's **Dead-End Job** (꿀알바) and thought "who is 
 
 ## Start here: Alchemy of Souls (환혼, 2022–2023)
 
+<div class="yt" data-id="50kLmhGpt1s" data-artist="Alchemy of Souls" data-song="Official Trailer · Netflix K-Content" data-hue="200"></div>
+
 If you watch only one, make it this. A fantasy epic set in **Daeho**, an imaginary kingdom of mages, from the Hong sisters (the writers of *Hotel del Luna*).
 
 **Jang Uk** (Lee Jae-wook) is a rich-kid troublemaker whose energy gates are blocked, so he can't learn magic. He secretly hires his servant **Mu-deok**, who is actually a famous assassin trapped in a weak body after a forbidden soul-swapping spell, to teach him. Training, banter, slow-burn romance, then things get very dark.
