@@ -4,6 +4,7 @@ import Base from '../layouts/Base.astro';
 import PostCard from './PostCard.astro';
 import TitleCard from './TitleCard.astro';
 import films from '../data/filming.json';
+import TopWeek from './TopWeek.astro';
 import EventList from './EventList.astro';
 import SpeakScript from './SpeakScript.astro';
 import NewsList from './NewsList.astro';
@@ -91,6 +92,8 @@ for (const r of await getTitles(lang)) index[href(lang, `title/${r.id.split('/')
       <p class="wk-foot">{en ? 'New guides go live every few days. Come back next week!' : '새 가이드가 며칠마다 올라와요. 다음 주에도 들러 주세요!'}</p>
     </section>
   )}
+
+  <TopWeek lang={lang} />
 
   {filming.length > 0 && (
     <section class="films">

@@ -1,0 +1,42 @@
+---
+/** "This week's Top 5": most read posts and reviews of the last 7 days (from /api/trending), titles from the search index. Hidden until there is data. */
+import type { Lang } from '../i18n/ui';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const ko = lang === 'ko';
+---
+<section class="topweek" data-topweek hidden>
+  <h2>🔥 {ko ? '이번 주 인기 TOP 5' : "This week's Top 5"}</h2>
+  <ol data-topweek-list></ol>
+</section>
+<script is:inline define:vars={{ lang, ko }}>
+  (function () {
+    var box = document.querySelector('[data-topweek]'); if (!box) return;
+    var here = location.pathname;
+    var mine = function (p) { return ko ? p.indexOf('/ko/') === 0 : p.indexOf('/ko/') !== 0; };
+    var run = function () {
+      Promise.all([
+        fetch('/api/trending?days=7').then(function (r) { return r.ok ? r.json() : []; }),
+        fetch('/search/' + (ko ? 'ko' : lang) + '.json').then(function (r) { return r.ok ? r.json() : []; })
+      ]).then(function (res) {
+        var titles = {}; res[1].forEach(function (x) { titles[x.u] = x.t; });
+        var list = box.querySelector('[data-topweek-list]');
+        res[0].filter(function (p) { return mine(p) && titles[p] && p !== here; }).slice(0, 5).forEach(function (p) {
+          var li = document.createElement('li'); var a = document.createElement('a'); a.href = p; a.textContent = titles[p]; li.append(a); list.append(li);
+        });
+        if (list.children.length >= 3) box.hidden = false;
+      }).catch(function () {});
+    };
+    if ('requestIdleCallback' in window) requestIdleCallback(run, { timeout: 2500 }); else setTimeout(run, 800);
+  })();
+</script>
+<style>
+  .topweek { margin: 28px 0; padding: 16px 20px; background: var(--panel); border: 1.5px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); }
+  .topweek h2 { margin: 4px 0 12px; font-size: 1.2rem; }
+  .topweek ol { margin: 0; padding: 0; list-style: none; counter-reset: tw; display: grid; gap: 10px; }
+  .topweek :global(li) { counter-increment: tw; display: flex; gap: 12px; align-items: baseline; font-weight: 700; }
+  .topweek :global(li)::before { content: counter(tw); flex: 0 0 26px; height: 26px; border-radius: 8px; display: inline-grid; place-items: center; background: var(--accent); color: #fff; font-size: .85rem; }
+  .topweek :global(li:nth-child(n+4))::before { background: #9aa0aa; }
+  .topweek :global(a) { color: var(--text); text-decoration: none; line-height: 1.35; }
+  .topweek :global(a:hover) { color: var(--accent); }
+</style>

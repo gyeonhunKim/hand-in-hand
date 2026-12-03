@@ -14,6 +14,7 @@ import films from '../data/filming.json';
 import { getPosts } from '../lib/posts';
 import ktoCredits from '../data/kto-credits.json';
 import TitleCard from './TitleCard.astro';
+import TopWeek from './TopWeek.astro';
 import { getTitles } from '../lib/titles';
 interface Props { lang: Lang; entry: any }
 const { lang, entry } = Astro.props; const t = ui[lang]; const d = entry.data;
@@ -141,6 +142,8 @@ const jsonLd = {
         <div class="morelist">{more.map((m: any) => <TitleCard lang={lang} entry={m} services={[]} />)}</div>
       </section>
     )}
+
+    <TopWeek lang={lang} />
 
     <p class="byline muted">{fmt(d.pubDate)}{d.updatedDate && <> · {fmt(d.updatedDate)}</>}</p>
     <ShareBar lang={lang} title={d.title} />

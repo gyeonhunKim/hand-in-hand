@@ -124,6 +124,9 @@ app.MapGet("/api/admin/stats", (HttpRequest req, int? days) => IsAdmin(req) ? Re
 // Most loved pages (reactions + comments), for the "popular" box on the home page.
 app.MapGet("/api/popular", (int? limit) => Results.Ok(db.Popular(Math.Clamp(limit ?? 6, 1, 20))));
 
+// Most read posts and reviews of the last N days (page paths only, in order; no counts are shared).
+app.MapGet("/api/trending", (int? days) => Results.Ok(db.Trending(Math.Clamp(days ?? 7, 1, 30))));
+
 // Moderation (needs the X-Admin-Token header; disabled when no token is configured).
 app.MapGet("/api/admin/comments", (HttpRequest req) => IsAdmin(req) ? Results.Ok(db.RecentComments(200)) : Results.Unauthorized());
 app.MapPost("/api/admin/comments/{id:long}/hide", (long id, HttpRequest req) =>
@@ -355,6 +358,11 @@ sealed class Db
           SELECT page, 0, COUNT(*) FROM comments WHERE hidden=0 GROUP BY page)
         GROUP BY page ORDER BY score DESC LIMIT $l
         """, r => new PopularOut(r.GetString(0), r.GetInt64(1), r.GetInt64(2), r.GetInt64(3)), ("$l", limit));
+
+    public List<string> Trending(int days) => Query("""
+        SELECT path FROM hits WHERE day >= $s AND (path LIKE '/posts/%' OR path LIKE '/ko/posts/%' OR path LIKE '/title/%' OR path LIKE '/ko/title/%')
+        GROUP BY path ORDER BY SUM(views) DESC LIMIT 60
+        """, r => r.GetString(0), ("$s", DateTime.UtcNow.AddDays(-days).ToString("yyyy-MM-dd")));
 
     public List<AdminComment> RecentComments(int limit) =>
         Query("SELECT id, page, name, text, created_at, hidden FROM comments ORDER BY id DESC LIMIT $l",
