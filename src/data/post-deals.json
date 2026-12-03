@@ -1018,5 +1018,111 @@
    "ko": "제주 숙소",
    "link": "https://www.klook.com/en-US/destination/c20544-jeju/3-hotel/"
   }
+ ],
+ "euljiro-seoul-guide": [
+  {
+   "icon": "🏨",
+   "en": "Hotels in Seoul",
+   "ko": "서울 호텔",
+   "link": "https://www.klook.com/en-US/destination/c13-seoul/3-hotel/"
+  },
+  {
+   "icon": "💳",
+   "en": "WOWPASS: prepaid card + T-money for transport",
+   "ko": "WOWPASS 선불카드 (교통카드 겸용)",
+   "link": "https://www.klook.com/en-US/activity/86208-wowpass-card-seoul/"
+  },
+  {
+   "icon": "📶",
+   "en": "Korea eSIM (Airalo)",
+   "ko": "한국 eSIM (Airalo)",
+   "link": "https://www.airalo.com/south-korea-esim"
+  }
+ ],
+ "ikseon-dong-seoul-guide": [
+  {
+   "icon": "🏨",
+   "en": "Hotels in Seoul",
+   "ko": "서울 호텔",
+   "link": "https://www.klook.com/en-US/destination/c13-seoul/3-hotel/"
+  },
+  {
+   "icon": "💳",
+   "en": "WOWPASS: prepaid card + T-money for transport",
+   "ko": "WOWPASS 선불카드 (교통카드 겸용)",
+   "link": "https://www.klook.com/en-US/activity/86208-wowpass-card-seoul/"
+  },
+  {
+   "icon": "📶",
+   "en": "Korea eSIM (Airalo)",
+   "ko": "한국 eSIM (Airalo)",
+   "link": "https://www.airalo.com/south-korea-esim"
+  }
+ ],
+ "seochon-seoul-guide": [
+  {
+   "icon": "👘",
+   "en": "Hanbok rental near Gyeongbokgung",
+   "ko": "경복궁 근처 한복 대여",
+   "link": "https://www.klook.com/en-CA/activity/24844-seohwa-hanbok-rental-gyeongbokgung-seoul/"
+  },
+  {
+   "icon": "🏨",
+   "en": "Hotels in Seoul",
+   "ko": "서울 호텔",
+   "link": "https://www.klook.com/en-US/destination/c13-seoul/3-hotel/"
+  },
+  {
+   "icon": "💳",
+   "en": "WOWPASS: prepaid card + T-money for transport",
+   "ko": "WOWPASS 선불카드 (교통카드 겸용)",
+   "link": "https://www.klook.com/en-US/activity/86208-wowpass-card-seoul/"
+  },
+  {
+   "icon": "📶",
+   "en": "Korea eSIM (Airalo)",
+   "ko": "한국 eSIM (Airalo)",
+   "link": "https://www.airalo.com/south-korea-esim"
+  }
+ ],
+ "seongsu-seoul-guide": [
+  {
+   "icon": "🏨",
+   "en": "Hotels in Seoul",
+   "ko": "서울 호텔",
+   "link": "https://www.klook.com/en-US/destination/c13-seoul/3-hotel/"
+  },
+  {
+   "icon": "💳",
+   "en": "WOWPASS: prepaid card + T-money for transport",
+   "ko": "WOWPASS 선불카드 (교통카드 겸용)",
+   "link": "https://www.klook.com/en-US/activity/86208-wowpass-card-seoul/"
+  },
+  {
+   "icon": "📶",
+   "en": "Korea eSIM (Airalo)",
+   "ko": "한국 eSIM (Airalo)",
+   "link": "https://www.airalo.com/south-korea-esim"
+  }
+ ],
+ "yeonnam-mangwon-seoul-guide": [
+  {
+   "icon": "🏨",
+   "en": "Hotels in Seoul",
+   "ko": "서울 호텔",
+   "link": "https://www.klook.com/en-US/destination/c13-seoul/3-hotel/"
+  },
+  {
+   "icon": "💳",
+   "en": "WOWPASS: prepaid card + T-money for transport",
+   "ko": "WOWPASS 선불카드 (교통카드 겸용)",
+   "link": "https://www.klook.com/en-US/activity/86208-wowpass-card-seoul/"
+  },
+  {
+   "icon": "📶",
+   "en": "Korea eSIM (Airalo)",
+   "ko": "한국 eSIM (Airalo)",
+   "link": "https://www.airalo.com/south-korea-esim"
+  }
  ]
 }
