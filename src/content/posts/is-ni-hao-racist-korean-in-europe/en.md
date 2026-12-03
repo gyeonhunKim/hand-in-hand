@@ -24,6 +24,9 @@ In **Germany**, a **group of young people** said "ching chang chong" at me. It m
 
 Both times, nobody wanted to know whether I was Korean or Chinese. **Being Asian was the joke.**
 
+### How I felt, and how I see it now
+At first I honestly **felt bad and thought, "So this is what racism feels like."** But living here sorted my thinking out a bit. Plenty of people say *ni hao* as **a plain greeting**, not a taunt: it's the only Asian word they know, and they mean it kindly. When it's a simple greeting like that, I **take it as having no bad intent** and let it go. Mockery like the two cases above is a different thing.
+
 ## Greeting or mockery?
 
 | | Ignorance / curiosity | Mockery / racism |
