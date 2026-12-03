@@ -17,7 +17,7 @@ export const POST_STAYS: Record<string, string[]> = {
   'crash-landing-on-you-filming-locations': ['chungju'], 'squid-game-filming-locations': ['seoul'], 'the-glory-filming-locations': ['cheongju', 'gangneung'],
   'vincenzo-filming-locations': ['seoul'], 'parasite-filming-locations': ['seoul'], 'kdrama-filming-locations-korea': ['gangneung', 'jeju', 'busan'],
   'hungary-notes-budapest-night-view': ['budapest'], 'hungary-notes-3-surprises': ['budapest'],
-  'jeju-car-rental-guide': ['jeju'], 'seoul-kpop-concert-venues-where-to-stay': ['seoul'], 'korean-phrases-for-hotels': ['seoul', 'busan', 'jeonju'],  'seoul-kdrama-filming-locations': ['seoul'],
+  'jeju-car-rental-guide': ['jeju'], 'jeju-in-winter-guide': ['jeju'], 'seoul-kpop-concert-venues-where-to-stay': ['seoul'], 'korean-phrases-for-hotels': ['seoul', 'busan', 'jeonju'],  'seoul-kdrama-filming-locations': ['seoul'],
   'korean-pick-seochon-vs-bukchon': ['seoul'], 'korean-pick-ikseon-dong-vs-insadong': ['seoul'], 'korean-pick-seongsu-vs-gangnam': ['seoul'],
   'korean-pick-naksan-park-vs-namsan': ['seoul'], 'korean-pick-mangwon-market-vs-myeongdong': ['seoul'], 'korean-pick-huinnyeoul-vs-haeundae': ['busan'],
   'kpop-fan-trip-seoul-3-days': ['seoul'], 'aespa-europe-tour-2027-where-to-stay': ['london', 'manchester', 'milan', 'barcelona', 'paris'], 'korean-menu-words': ['seoul'],
