@@ -5,6 +5,11 @@ category: travel
 sticker: palace
 thumb: "궁궐 · 경복궁"
 pubDate: 2026-12-01T13:10:00Z
+updatedDate: 2026-12-04T01:00:00Z
+sources:
+  - { title: "국가유산청 궁능유적본부(공식): 궁궐과 종묘", url: "https://royal.khs.go.kr/" }
+  - { title: "Seoul Tourism: 경복궁 안내 (관람 시간, 휴궁일, 통합관람권)", url: "https://www.seoultourism.org/gyeongbokgung-palace-guide/" }
+  - { title: "코리아타임스: 경복궁 가을 야간관람 (2026)", url: "https://www.koreatimes.co.kr/lifestyle/travel-food/20260818/gyeongbok-palace-opens-for-autumn-night-tours-starting-sept-2" }
 image: /photos/pb-palace-halls.webp
 ---
 서울에는 **조선 왕조**(1392~1897)의 **궁궐 다섯 곳**이 지하철 몇 정거장 거리에 모여 있어요. 다섯 곳을 다 볼 필요는 없어요. 어떻게 고르고, 어떻게 하면 제대로 즐길 수 있는지 알려 드릴게요. 🏯
@@ -25,6 +30,11 @@ image: /photos/pb-palace-halls.webp
 | **경희궁** | 작고 평화로움, 거의 비어 있을 때가 많음 | 월요일 |
 
 관람일과 시간은 명절 등에 바뀔 수 있으니 가기 전에 공식 사이트를 확인하세요.
+
+## 관람 시간과 야간 개장
+- 대부분 **오전 9시**에 열고 **겨울엔 오후 5시**, **여름엔 6~6시 30분**에 닫아요. 입장은 닫기 약 1시간 전까지.
+- **경복궁 야간 관람**과 **창덕궁 달빛기행**은 봄·가을 몇 주만 열리고 온라인 예매가 금방 끝나요. 덕수궁과 창경궁은 저녁까지 열어요.
+- 계절과 명절에 따라 시간이 바뀌니 가기 전에 궁능유적본부 공식 사이트를 확인하라고 하세요.
 
 ## 경복궁: 여기서 시작하세요
 1395년에 지어진 대표 궁궐로, 뒤로 산이 보이고 정전인 **근정전**이 있어요. 연못 위에 선 **경회루**도 놓치지 마세요.
@@ -69,3 +79,5 @@ image: /photos/pb-palace-halls.webp
 외국인 친구에게 알려 줄 단어: **궁** = palace. 그래서 **경복궁** = Gyeongbok Palace. 매표소에서: **어른 한 장 주세요.**
 
 </div>
+
+*관람 시간, 요금, 야간 개장은 바뀔 수 있어요. 가기 전에 꼭 확인하세요.*

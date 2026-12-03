@@ -5,6 +5,11 @@ category: travel
 sticker: palace
 thumb: "궁궐 · 경복궁"
 pubDate: 2026-12-01T13:10:00Z
+updatedDate: 2026-12-04T01:00:00Z
+sources:
+  - { title: "Korea Heritage Service (official): royal palaces and Jongmyo", url: "https://royal.khs.go.kr/" }
+  - { title: "Seoul Tourism: Gyeongbokgung guide (hours, closing day, integrated ticket)", url: "https://www.seoultourism.org/gyeongbokgung-palace-guide/" }
+  - { title: "Korea Times: Gyeongbok Palace autumn night tours (2026)", url: "https://www.koreatimes.co.kr/lifestyle/travel-food/20260818/gyeongbok-palace-opens-for-autumn-night-tours-starting-sept-2" }
 image: /photos/pb-palace-halls.webp
 ---
 Seoul has **five royal palaces** from the **Joseon dynasty** (1392–1897), all within a few subway stops of each other. You don't need to see all five. Here's how to choose, and how to get the most out of a visit. 🏯
@@ -25,6 +30,11 @@ Seoul has **five royal palaces** from the **Joseon dynasty** (1392–1897), all 
 | **Gyeonghuigung** (경희궁) | small, peaceful, often almost empty | Mondays |
 
 Opening days and hours can change, especially on holidays, so check the official palace site before you go.
+
+## Opening hours and night openings
+- Most palaces open at **9 a.m.** and close between **5 p.m. (winter)** and **6–6:30 p.m. (summer)**; last entry is about an hour before closing.
+- **Gyeongbokgung's night viewing** and **Changdeokgung's Moonlight Tour** run for a few weeks in spring and autumn and sell out fast online. Deoksugung and Changgyeonggung stay open into the evening.
+- Hours change by season and around holidays: check the official royal palaces site before you go.
 
 ## Gyeongbokgung: start here
 The main palace, built in 1395, with the mountains behind it and the throne hall **Geunjeongjeon**. Don't miss the **Gyeonghoeru** pavilion standing in its pond.
@@ -69,3 +79,5 @@ How I'd plan a palace day for a friend:
 **궁** (*gung*) = palace, so **경복궁** = Gyeongbok *Palace*. **어른 한 장 주세요** (*eoreun han jang juseyo*) = One adult ticket, please.
 
 </div>
+
+*Opening hours, prices and night openings change: check before you go.*
