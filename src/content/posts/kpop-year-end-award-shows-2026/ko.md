@@ -1,0 +1,54 @@
+---
+title: "2026–2027 K-팝 연말 시상식 일정 총정리: AAA, SBS 가요대전, 골든디스크"
+description: "K-팝 연말 무대 한눈에: MMA·MAMA 2026 정리, AAA 가오슝(12월 5–6일), SBS 가요대전 킨텍스(12월 24–25일), KBS·MBC 연말 무대, 골든디스크 하노이(2027년 1월 9–10일)."
+category: music
+sticker: cat/party
+thumb: "연말 시상식 · 가요대전"
+pubDate: 2026-12-03T01:00:00Z
+image: /photos/art-music-stage.webp
+sources:
+  - { title: "Soompi: 2026 연말 무대·시상식 가이드", url: "https://www.soompi.com/article/1882479wpp/guide-to-2026-year-end-shows-and-upcoming-awards-shows-schedules-lineups-nominees-and-more" }
+  - { title: "Soompi: 2026 MAMA 일정·장소 발표", url: "https://www.soompi.com/article/1828870wpp/2026-mama-awards-announces-dates-and-venue" }
+  - { title: "서울경제: MMA2026 첫 이틀 개최", url: "https://en.sedaily.com/culture/2026/06/09/mma2026-goes-two-days-for-first-time-connecting-k-pop-fans" }
+  - { title: "스포츠경향: 30주년 SBS 가요대전", url: "https://sports.khan.co.kr/en/article/202610201410007" }
+  - { title: "코리아중앙데일리: 제41회 골든디스크 하노이 이틀 개최", url: "https://www.koreajoongangdaily.com/entertainment/41st-golden-disc-awards-to-be-held-for-2-days-in-hanoi-in-january/12859862" }
+---
+12월은 K-팝에서 제일 바쁜 달이에요. 방송사와 음원 플랫폼마다 연말 무대를 열거든요. 2026\~2027 시즌을 한 표로 정리했어요. 🏆
+
+> 한 줄 요약: **AAA** 12월 5\~6일(가오슝) → **SBS 가요대전** 12월 24\~25일(킨텍스) → **KBS·MBC** 연말 무대(12월 말, 일정 미정) → **골든디스크** 2027년 1월 9\~10일(하노이).
+
+## 일정표
+
+| 행사 | 날짜 | 장소 | 종류 |
+|---|---|---|---|
+| **멜론뮤직어워드 (MMA2026)** | 2026년 11월 14\~15일 ✅ 종료 | 서울 고척스카이돔 | 시상식 |
+| **MAMA AWARDS** | 2026년 11월 20\~21일 ✅ 종료 | 일본 교세라돔 오사카 | 시상식 |
+| **AAA** | 2026년 12월 5\~6일 | 대만 가오슝 국가체육장 | 시상식 |
+| **SBS 가요대전** | 2026년 12월 24\~25일 | 고양 킨텍스 | 축제 (시상 없음) |
+| **KBS 가요대축제** | 12월 말 (미정) | 미정 | 축제 |
+| **MBC 가요대제전** | 보통 12월 31일 (미정) | 미정 | 축제 |
+| **골든디스크어워즈 (제41회)** | 2027년 1월 9\~10일 | 베트남 하노이 VEC | 시상식 |
+
+출처 기사의 주최 측 발표 기준이에요. 시작 시간과 최종 라인업은 공식 채널에서 확인하세요.
+
+## 시상식 vs 가요제
+
+- **시상식**(MMA, MAMA, AAA, 골든디스크)은 상을 줘요. 제일 큰 상은 **대상**. [대상 뜻](/ko/learn/daesang/) · [본상 뜻](/ko/learn/bonsang/).
+- **방송사 가요제**(SBS, KBS, MBC)는 **연말 음악 축제**라 수상자 없이 스페셜 무대, 콜라보, 커버를 보여 줘요.
+
+## 2026 하이라이트
+
+- **MMA2026**은 **처음으로 이틀** 개최, 첫날 I.O.I 재결합 무대(스포츠경향).
+- **SBS 가요대전**은 30주년, 킨텍스에서 **크리스마스 이틀** 개최는 처음(스포츠경향).
+- **골든디스크**는 **베트남 첫 개최**(코리아중앙데일리).
+
+## 보는 법
+
+- 대부분 주최 플랫폼이나 방송사 앱으로 생중계하고(MAMA는 Mnet Plus), 공식 유튜브에 클립이 올라와요.
+- 직접 가려면 공지에 나온 공식 예매처에서. 단계별 정리: [한국 K-팝 콘서트 예매 방법](/ko/posts/how-to-buy-kpop-concert-tickets-korea/).
+
+## 시상식 시즌 단어
+
+- **대상**, **본상**, **신인상**, **수상 소감**, **1위 축하해!** [축하 표현 정리](/ko/posts/how-to-say-congratulations-in-korean/)
+
+더 보기: [음악 시상식 정리](/ko/posts/korean-music-award-shows-explained/) · [2026 K-팝 결산](/ko/posts/kpop-2026-year-in-review/)
