@@ -1,7 +1,7 @@
 ---
 /** About page (EN/KO): who makes the site and how, written to be transparent about AI, public data and photos. No owner name. */
 import Base from '../layouts/Base.astro';
-import { SITE_NAME, href, type Lang } from '../i18n/ui';
+import { SITE_NAME, CONTACT_EMAIL, href, type Lang } from '../i18n/ui';
 interface Props { lang: Lang }
 const { lang } = Astro.props; const en = lang !== 'ko';
 ---
@@ -16,7 +16,7 @@ const { lang } = Astro.props; const en = lang !== 'ko';
         <li><strong>Built with AI, run by a person.</strong> I'm a developer, and I use AI (Claude) to help write drafts, translate between Korean and English, and build features like the trip planner. I decide what goes on the site, and I fix anything readers point out.</li>
         <li><strong>Official public data.</strong> The <a href={href(lang, 'festivals/')}>festival calendar</a> comes straight from the Korea Tourism Organization's open data (TourAPI) and updates automatically.</li>
         <li><strong>Facts are checked against official sources.</strong> Addresses, transport and opening times are checked before publishing, and each guide lists its sources. Prices and hours change, so always check before you go.</li>
-        <li><strong>Every photo has a credit.</strong> Korea Tourism Organization photos under Korea's public licence (KOGL), free-licence photos (Pixabay, Unsplash, Pexels), or photos I took myself. No posters, no screenshots from shows.</li>
+        <li><strong>Every photo has a credit.</strong> Korea Tourism Organization photos under Korea's public licence (KOGL), free-licence photos (Pixabay, Unsplash, Pexels), photos I took myself, and for people, free-licensed photos from Wikimedia Commons (credited with author and licence). No posters, stills or press photos.</li>
         <li><strong>Honest about experience.</strong> When a tip comes from my own life in Korea or Europe, I say so. The rest is researched, and I won't pretend otherwise.</li>
       </ul>
 
@@ -34,6 +34,7 @@ const { lang } = Astro.props; const en = lang !== 'ko';
         <li>We never host or link to unofficial streams.</li>
         <li>Some links are affiliate links (Klook, Airalo and others). They're always marked <em>Ad · Affiliate link</em>; booking through them costs you nothing extra and keeps the site free.</li>
         <li>Spotted a mistake? Leave a comment under the guide and I'll fix it.</li>
+        <li><strong>Rights holders and the people we write about:</strong> if a photo or sentence should be corrected or removed, email <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a> and it will be fixed or taken down promptly.</li>
       </ul>
     </article>
   ) : (
@@ -46,7 +47,7 @@ const { lang } = Astro.props; const en = lang !== 'ko';
         <li><strong>AI로 만들고, 사람이 운영해요.</strong> 개발자로서 AI(Claude)를 활용해 글 초안, 한국어·영어 번역, 여행 플래너 같은 기능을 만들어요. 무엇을 올릴지는 제가 정하고, 독자가 알려 준 오류는 제가 고쳐요.</li>
         <li><strong>공공데이터를 써요.</strong> <a href={href(lang, 'festivals/')}>축제 캘린더</a>는 한국관광공사 공공데이터(TourAPI)에서 바로 가져와 자동으로 업데이트돼요.</li>
         <li><strong>사실은 공식 자료로 확인해요.</strong> 주소, 교통, 운영 시간은 올리기 전에 확인하고, 글마다 출처를 적어요. 가격과 시간은 바뀌니 가기 전에 꼭 확인하세요.</li>
-        <li><strong>모든 사진에 출처를 적어요.</strong> 한국관광공사 공공누리 사진, 무료 라이선스 사진(Pixabay, Unsplash, Pexels), 또는 제가 직접 찍은 사진이에요. 포스터나 방송 캡처는 쓰지 않아요.</li>
+        <li><strong>모든 사진에 출처를 적어요.</strong> 한국관광공사 공공누리 사진, 무료 라이선스 사진(Pixabay, Unsplash, Pexels), 제가 직접 찍은 사진, 그리고 인물은 위키미디어 공용의 자유 라이선스 사진(작가·라이선스 표기)이에요. 포스터, 스틸, 보도 사진은 쓰지 않아요.</li>
         <li><strong>경험은 정직하게.</strong> 한국이나 유럽에서 직접 겪은 팁이면 그렇다고 밝히고, 나머지는 조사한 정보라는 걸 숨기지 않아요.</li>
       </ul>
 
@@ -64,6 +65,7 @@ const { lang } = Astro.props; const en = lang !== 'ko';
         <li>불법 스트리밍은 올리거나 링크하지 않아요.</li>
         <li>일부 링크는 제휴 링크(Klook, Airalo 등)예요. 항상 "광고 · 제휴 링크"로 표시하고, 이 링크로 예약해도 추가 비용은 없어요. 사이트를 무료로 운영하는 데 쓰여요.</li>
         <li>틀린 내용을 발견하면 글 아래 댓글로 알려 주세요. 바로 고칠게요.</li>
+        <li><strong>권리자·기사 속 당사자분께:</strong> 사진이나 문장의 수정·삭제가 필요하면 <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>로 연락 주세요. 빠르게 고치거나 내리겠습니다.</li>
       </ul>
     </article>
   )}
