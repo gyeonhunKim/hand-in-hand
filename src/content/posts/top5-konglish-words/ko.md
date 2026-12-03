@@ -4,31 +4,50 @@ description: "외국인 친구가 한국에서 헷갈려하는 콩글리시 다�
 category: learn
 series: top5
 sticker: flag
-pubDate: 2027-01-10T05:00:00Z
+pubDate: 2026-12-03T12:20:00Z
 ---
+한국 사람은 영어를 많이 쓰지만 일부는 한국에서 만들어졌어요. **콩글리시**. 😄 외국인 친구가 여행 첫날부터 듣게 될 단어들을 알려 주세요.
 
-한국 사람들은 영어를 많이 쓰지만, 그중 일부는 한국에서 만들어졌어요. 이걸 **콩글리시**라고 해요. 😄
+> 짧게: **핸드폰** = mobile phone, **아이쇼핑** = window shopping, **셀카** = selfie, **노트북** = laptop, **원룸** = studio flat. 그리고 **파이팅**, **서비스**.
 
-## <span class="num">1</span> 핸드폰: 휴대전화
-"Hand phone". **휴대폰**이라고도 해요. 한국에서 "cell phone"이라고 하면 알아듣긴 하지만 아무도 안 써요.
+## <span class="num">1</span> 핸드폰: mobile phone
+"cell phone"이라고 해도 알아듣지만 아무도 안 써요. 유심 살 때는 **유심**.
 
-## <span class="num">2</span> 아이쇼핑: 윈도 쇼핑
-"Eye shopping", 눈으로만 하는 쇼핑. 솔직히 영어보다 낫죠.
+## <span class="num">2</span> 아이쇼핑: window shopping
+눈으로만 하는 쇼핑. 영어보다 나아요. 👉 [성수 가이드](/ko/posts/seongsu-seoul-guide/)
 
-## <span class="num">3</span> 셀카: 셀피
-"Self camera"에서 왔어요. **셀카 찍자!**
+## <span class="num">3</span> 셀카: selfie
+**셀카 찍자!**, **셀카봉**.
 
-## <span class="num">4</span> 노트북: 랩톱
-한국에서 "notebook"은 노트북 컴퓨터예요. 종이 노트는 **공책**이에요.
+## <span class="num">4</span> 노트북: laptop
+종이 노트는 **공책**.
 
-## <span class="num">5</span> 원룸: 스튜디오 아파트
-"One room". 혼자 사는 한국 청년들이 보통 처음 사는 집이에요.
+## <span class="num">5</span> 원룸: studio flat
+혼자 사는 젊은 사람들의 시작, K-드라마 절반의 배경.
 
-## 보너스
-**파이팅**(힘내!), **서비스**(식당에서 공짜로 주는 것), **SNS**(소셜 미디어).
+## 여행에서 듣는 콩글리시
+
+| 콩글리시 | 뜻 |
+|---|---|
+| 파이팅 | You can do it! |
+| 서비스 | free extra |
+| 오픈런 | queueing before opening |
+| 알바 | part-time job |
+| 스킨십 | physical affection |
+| 원샷 | bottoms up |
+| 개그맨 | comedian |
+| 사이다 | lemon-lime soda / satisfying twist |
+| 아파트 | apartment complex |
+| 화이트닝 | brightening 👉 [화장품 라벨 단어](/ko/posts/top5-korean-skincare-label-words/) |
+
+## 왜 생겼을까
+일본어를 거쳐 오거나 한국식으로 줄인 말(**에어컨**, **리모컨**). 이제는 한국어라서 영어권 사람은 못 알아들을 수 있어요.
+
+## 다음 글
+👉 [쇼핑 표현](/ko/posts/top5-korean-shopping-phrases/) · [식당 표현](/ko/posts/top5-korean-restaurant-phrases/) · [2026 신조어](/ko/posts/top5-korean-slang-2026/)
 
 <div class="kcorner">
 
-**서비스예요!** = 이건 공짜예요! 한국 식당에서 가장 행복한 말이에요.
+외국인 친구에게: **서비스예요!** = It's on the house! 대답은 **감사합니다!**
 
 </div>
