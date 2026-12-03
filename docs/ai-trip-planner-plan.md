@@ -71,6 +71,16 @@ Scope (v1):
   no tipping, delivery fees, minimum order, "leave at the door"); Korean habits and opinions such as
   doubting that "one-order delivery" (한집배달) is really one order (label as opinion); alternatives for
   travellers (English delivery services, convenience-store food). Link korea-travel-apps and the planner.
+- **K-pop as a link hub** (owner's idea, avoids copyright problems): per group/topic, curated links to
+  OFFICIAL places only (official YouTube MV embeds, official sites/socials, Weverse, ticket sellers for
+  concerts in Korea and Europe), plus our own explanations (terms like daesang/bonsang/comeback). Never
+  re-host photos, lyrics or clips. Search Console already shows K-pop term queries as entry points.
+- **Foreigner-favourite hotels per destination** (owner's idea): 3–6 hotels per area (Seoul neighbourhoods,
+  Busan, Jeju, Gyeongju) that are well reviewed by international guests and easy for foreigners (near a
+  station, English at the desk, airport access). Check each hotel by search at writing time; describe in
+  our own words, no copied reviews or invented stays, ratings only as "well rated on booking sites, check
+  current reviews". Link Klook hotel detail pages (affiliate, labelled). Goes into the neighbourhood pages
+  and `where-to-stay-in-seoul`.
 - New posts: **Free things to do in Seoul** (high-search, ads + planner data); **Korean hair salons for
   foreigners** only once a Creatrip (or similar) affiliate is approved.
 - Seasonal calendar: refresh `korea-cherry-blossom-guide` for 2027 in early Feb; write an **autumn foliage
