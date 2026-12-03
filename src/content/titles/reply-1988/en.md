@@ -26,6 +26,3 @@ Like the other "Reply" dramas (응답하라 1997, 1994), there's a mystery runni
 - The **1988 Seoul Olympics** atmosphere, old TV ads, songs and fashion. Every Korean over 40 cries from nostalgia.
 - **Sharing side dishes** with the neighbours before dinner: kids run from house to house with plates. That was real life.
 - **바둑** (*baduk*): Taek is a Go champion, like many real Korean Go stars of that time.
-
-## Where to watch
-Availability depends on your country.

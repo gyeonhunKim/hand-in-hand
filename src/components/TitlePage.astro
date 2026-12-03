@@ -12,6 +12,9 @@ import { services, countries } from '../data/services';
 import { getAvailability, hasTranslation, slugOf, stars } from '../lib/titles';
 import films from '../data/filming.json';
 import { getPosts } from '../lib/posts';
+import ktoCredits from '../data/kto-credits.json';
+import TitleCard from './TitleCard.astro';
+import { getTitles } from '../lib/titles';
 interface Props { lang: Lang; entry: any }
 const { lang, entry } = Astro.props; const t = ui[lang]; const d = entry.data;
 const slug = slugOf(entry.id);
@@ -21,6 +24,23 @@ const translated = await hasTranslation(slug, lang);
 const words = (await getCollection('words')).filter((w) => w.data.from.includes(slug));
 const film = (films as any[]).find((f) => f.review === slug);
 const filmLive = film && (await getPosts(lang)).some((p: any) => p.id.split('/')[0] === film.guide);
+// A KOGL Type 1 photo of a real place from the title (filming location or setting), credited.
+const SETTING: Record<string, { key: string; en: string; ko: string }> = {
+  kingdom: { key: 'gyeongbokgung', en: 'Gyeongbokgung, the kind of Joseon palace Kingdom is set in', ko: '경복궁: 킹덤의 배경인 조선 궁궐' },
+  'train-to-busan': { key: 'gwangalli', en: 'Busan, where the train is heading', ko: '기차의 목적지, 부산' },
+  'reply-1988': { key: 'bukchon-alley', en: 'An old Seoul alley like the ones in Reply 1988', ko: '응답하라 1988 같은 서울 옛 골목' },
+};
+const ktoKey = (film?.photo?.match(/\/photos\/kto-([a-z0-9-]+)\.webp/) ?? [])[1] ?? SETTING[slug]?.key;
+const credit = ktoKey ? (ktoCredits as any)[ktoKey] : null;
+const locPhoto = !d.photo && ktoKey && credit ? {
+  src: `/photos/kto-${ktoKey}.webp`,
+  caption: film && !SETTING[slug] ? (lang !== 'ko' ? `${film.region_en}: a ${d.title.replace(/\s*\(.*$/, '')} filming location` : `${d.originalTitle} 촬영지: ${film.region_ko}`) : (lang !== 'ko' ? SETTING[slug].en : SETTING[slug].ko),
+  credit: lang !== 'ko' ? `Photo: Korea Tourism Organization / ${credit.by} (KOGL Type 1)` : `사진: 한국관광공사 / ${credit.by} (공공누리 제1유형)`,
+} : null;
+// More like this: other published titles sharing the most genres.
+const more = (await getTitles(lang)).filter((x: any) => slugOf(x.id) !== slug)
+  .map((x: any) => ({ x, n: x.data.genres.filter((g: string) => d.genres.includes(g)).length + (x.data.type === d.type ? 0.5 : 0) }))
+  .filter((o) => o.n >= 1).sort((a, b) => b.n - a.n || b.x.data.rating - a.x.data.rating).slice(0, 4).map((o) => o.x);
 const fmt = (x: Date) => x.toLocaleDateString(locale(lang), { year: 'numeric', month: 'long', day: 'numeric' });
 
 // Structured data so search engines can show the score as a review snippet.
@@ -53,7 +73,7 @@ const jsonLd = {
 
     {filmLive && (
       <a class="filmlink" href={href(lang, `posts/${film.guide}/`)}>
-        <img src={localCover(film.photo, lang)} alt="" loading="lazy" width="160" height="100" />
+        {!locPhoto && <img src={localCover(film.photo, lang)} alt="" loading="lazy" width="160" height="100" />}
         <span><small>🎬 {lang !== 'ko' ? 'Filming locations' : '촬영지'}</small><strong>{lang !== 'ko' ? `Visit the real ${d.title} locations` : `${d.originalTitle} 실제 촬영지 가는 법`}</strong><em>📍 {lang !== 'ko' ? film.region_en : film.region_ko} →</em></span>
       </a>
     )}
@@ -69,6 +89,13 @@ const jsonLd = {
       <figure class="photo">
         <img src={d.photo.src} alt={d.photo.caption} loading="lazy" />
         <figcaption>{d.photo.caption} · <a href={d.photo.url} rel="noopener" target="_blank">{d.photo.credit}</a></figcaption>
+      </figure>
+    )}
+
+    {locPhoto && (
+      <figure class="photo loc">
+        <img src={locPhoto.src} alt={locPhoto.caption} loading="lazy" />
+        <figcaption>📍 {locPhoto.caption} · {locPhoto.credit}</figcaption>
       </figure>
     )}
 
@@ -108,6 +135,13 @@ const jsonLd = {
       </section>
     )}
 
+    {more.length > 0 && (
+      <section class="morelike">
+        <h2>{lang !== 'ko' ? 'If you liked this, watch next' : '이 작품이 좋았다면'}</h2>
+        <div class="morelist">{more.map((m: any) => <TitleCard lang={lang} entry={m} services={[]} />)}</div>
+      </section>
+    )}
+
     <p class="byline muted">{fmt(d.pubDate)}{d.updatedDate && <> · {fmt(d.updatedDate)}</>}</p>
     <ShareBar lang={lang} title={d.title} />
     <Engagement lang={lang} />
@@ -136,8 +170,13 @@ const jsonLd = {
   .crumbs { color: var(--muted); font-size:.9rem; margin-top: 28px; }
   .crumbs a { color: var(--muted); }
   h1 { margin: 6px 0; }
-  .head { display:grid; grid-template-columns: 220px 1fr; gap: 28px; align-items: start; margin-top: 12px; }
-  @media (max-width: 640px) { .head { grid-template-columns: 1fr; } .head :global(.cover) { max-width: 200px; } }
+  .head { display:grid; grid-template-columns: 150px 1fr; gap: 24px; align-items: start; margin-top: 12px; }
+  .head :global(.cover) { max-width: 150px; }
+  @media (max-width: 640px) { .head { grid-template-columns: 96px 1fr; gap: 14px; } .head :global(.cover) { max-width: 96px; box-shadow: 0 6px 14px rgba(0,0,0,.2); } h1 { font-size: 1.35rem; } .verdict { font-size: 1.05rem; } }
+  .photo.loc img { max-height: 380px; }
+  .morelike { margin-top: 36px; }
+  @media (max-width: 640px) { .morelist { grid-template-columns: 1fr 1fr; gap: 10px; } .morelist :global(.verdict) { display:none; } }
+  .morelist { display:grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 14px; }
   .original { color: var(--muted); font-weight: 500; font-size: .7em; margin-left: 6px; }
   .meta { color: var(--muted); }
   .spoiler { display:inline-block; margin:4px 0; padding:3px 12px; border-radius:999px; font-size:.85rem; font-weight:600; background:#e3f7ef; color:#13895f; }
