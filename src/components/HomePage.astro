@@ -52,6 +52,17 @@ const pillars = [
   { key: 'europe', to: 'from-europe/', img: P('kc-budapest-chain-bridge'), ko: '유럽에서', name: t.topics.europe,
     text: en ? 'Flights, visas, money and jet lag when you fly in from Europe.' : '유럽에서 출발할 때 항공, 입국, 환전, 시차.' },
 ] as const;
+// The four ways into the site: the homepage sends each visitor down one path instead of a mixed feed.
+const paths: { key: string; icon: string; to: string; name: string; sub: string; links: [string, string][] }[] = [
+  { key: 'travel', icon: '🇰🇷', to: 'topics/travel/', name: en ? 'Explore Korea' : '한국 여행', sub: en ? 'Travel & K-drama spots' : '여행과 드라마 촬영지',
+    links: [['filming-locations/', en ? '🎬 Filming locations map' : '🎬 촬영지 지도'], ['seoul/', en ? '🏙️ Seoul · Busan · Jeju' : '🏙️ 서울 · 부산 · 제주'], ['korea-trip-cost-calculator/', en ? '💰 Trip cost calculator' : '💰 여행 경비 계산기'], ['show-korean/', en ? '📱 Korean cards to show' : '📱 보여 주는 한국어 카드']] },
+  { key: 'culture', icon: '🎧', to: 'dramas/', name: en ? 'K-Culture' : 'K-컬처', sub: en ? 'K-pop & K-drama' : 'K-pop과 K-드라마',
+    links: [['dramas/', en ? '📺 K-drama reviews' : '📺 K-드라마 리뷰'], ['topics/kpop/', en ? '🎤 K-pop explained' : '🎤 K-pop 이야기'], ['topics/beauty/', en ? '💄 K-beauty' : '💄 K-뷰티']] },
+  { key: 'learn', icon: '🗣️', to: 'learn/', name: en ? 'Learn Korean' : '한국어 배우기', sub: en ? 'Speak naturally' : '자연스럽게 말하기',
+    links: [['learn/', en ? '📖 Words Koreans really use' : '📖 진짜 쓰는 단어'], ['quiz/', en ? '❓ Quick quiz' : '❓ 퀴즈'], ['correct/', en ? '✍️ Get your Korean corrected' : '✍️ 한국어 첨삭']] },
+  { key: 'abroad', icon: '🇪🇺', to: 'from-europe/', name: en ? 'Korean Abroad' : '유럽 사는 한국인', sub: en ? 'My life in Europe' : '유럽 생활 이야기',
+    links: [['from-europe/', en ? '✈️ Flying in from Europe' : '✈️ 유럽에서 한국 가기'], ['posts/is-ni-hao-racist-korean-in-europe/', en ? '💬 Is "ni hao" racist?' : '💬 니하오는 인종차별일까?'], ['posts/budapest-christmas-market-guide/', en ? '🎄 Budapest guides' : '🎄 부다페스트 가이드']] },
+];
 // Titles of every page that can receive reactions, so the popular box can label them.
 const index: Record<string, string> = {};
 for (const p of posts) index[href(lang, `posts/${p.id.split('/')[0]}/`)] = p.data.title;
@@ -74,20 +85,23 @@ for (const r of await getTitles(lang)) index[href(lang, `title/${r.id.split('/')
       {heroDramas.map((f: any) => <a href={href(lang, `trip-planner/?d=${f.key}`)}>{en ? f.en : f.ko}</a>)}
       <a class="more" href={href(lang, 'trip-planner/')}>{en ? 'More →' : '더 보기 →'}</a>
     </div>
-    <div class="cta">
-      <a class="btn ghost" href={href(lang, 'filming-locations/')}>🎬 {t.topics.filming}</a>
-      <a class="btn ghost" href={href(lang, 'seoul/')}>🏙️ {en ? 'Seoul' : '서울'}</a>
-      <a class="btn ghost" href={href(lang, 'busan/')}>🌊 {en ? 'Busan' : '부산'}</a>
-      <a class="btn ghost" href={href(lang, 'jeju/')}>🍊 {en ? 'Jeju' : '제주'}</a>
-      <a class="btn ghost" href={href(lang, 'local/')}>🧭 {t.topics.local}</a>
-      <a class="btn ghost" href={href(lang, 'show-korean/')}>📱 {en ? 'Korean cards to show' : '보여 주는 한국어 카드'}</a>
-      <a class="btn ghost" href={href(lang, 'from-europe/')}>🇪🇺 {en ? 'Coming from Europe?' : '유럽에서 오는 친구'}</a>
-    </div>
     {festive && (
       <a class="xmasbar" href={href(lang, 'posts/christmas-in-seoul-2026/')}>
         <span>🎄</span><span><strong>{en ? 'Christmas in Korea' : '한국의 크리스마스'}</strong> {en ? 'Seoul lights, Christmas markets and how Koreans really celebrate →' : '서울 불빛, 크리스마스 마켓, 한국인이 보내는 크리스마스 →'}</span>
       </a>
     )}
+  </section>
+
+  <section class="paths" aria-label={en ? 'Choose your path' : '관심사 고르기'}>
+    <h2 class="ph">{en ? 'What are you interested in?' : '무엇이 궁금해요?'}</h2>
+    <div class="pgrid">
+      {paths.map((p) => (
+        <div class={`path ${p.key}`}>
+          <a class="pmain" href={href(lang, p.to)}><span class="pico">{p.icon}</span><span><strong>{p.name}</strong><small>{p.sub}</small></span><b>→</b></a>
+          <ul>{p.links.map(([to, label]) => <li><a href={href(lang, to)}>{label}</a></li>)}</ul>
+        </div>
+      ))}
+    </div>
   </section>
 
   {(weekNew.length + weekUpd.length) > 0 && (
@@ -254,6 +268,22 @@ for (const r of await getTitles(lang)) index[href(lang, `title/${r.id.split('/')
   .today { display:flex; flex-wrap:wrap; gap:6px 18px; align-items:center; padding:10px 14px; background:#fff; border:1px solid var(--line); border-radius:10px; font-size:.9rem; }
   .today .date { font-weight:800; }
   .today a { font-weight:700; text-decoration:none; }
+  .paths { margin-top:26px; }
+  .ph { font-size:1.25rem; margin:0 0 12px; }
+  .pgrid { display:grid; grid-template-columns: repeat(4, 1fr); gap:12px; }
+  .path { background:#fff; border:2px solid var(--line); border-radius: var(--radius); padding:14px; display:flex; flex-direction:column; gap:8px; }
+  .path:hover { border-color: var(--accent); }
+  .pmain { display:flex; align-items:center; gap:10px; text-decoration:none; color: var(--text); }
+  .pmain .pico { font-size:1.9rem; line-height:1; }
+  .pmain strong { display:block; font-size:1.08rem; font-weight:900; letter-spacing:.01em; }
+  .pmain small { display:block; color: var(--muted); font-size:.86rem; }
+  .pmain b { margin-left:auto; color: var(--accent); font-size:1.2rem; }
+  .path ul { list-style:none; margin:0; padding:8px 0 0; border-top:1px dashed var(--line); display:grid; gap:4px; }
+  .path li a { color: var(--text); text-decoration:none; font-size:.9rem; }
+  .path li a:hover { color: var(--accent); text-decoration:underline; }
+  .path.travel { border-color: var(--accent); }
+  @media (max-width: 900px) { .pgrid { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 520px) { .pgrid { grid-template-columns: 1fr; gap:10px; } .path { padding:12px; } .path ul { gap:2px; } }
   .pillars { display:grid; grid-template-columns: repeat(4, 1fr); gap:12px; margin-top:22px; }
   .pillar { position:relative; display:block; height:230px; border-radius: var(--radius); overflow:hidden; text-decoration:none; color:#fff; background:#222; }
   .pillar img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; transition: transform .4s; }
