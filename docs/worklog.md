@@ -19,7 +19,7 @@ Read this file first, every session. It's how A and B avoid stepping on each oth
 - **B (words + Seoul neighbourhoods):** 10 new word pages in `words.json` (+ `/learn/` pages, EN + KO) → Seoul neighbourhood guides (Seongsu, Ikseon-dong, Yeonnam/Mangwon, Euljiro, Seochon …, EN + KO, Busan-guide format, KOGL Type 1 photos from `public/photos/kto-*`).
 
 ## In progress
-- gangneung-sokcho-travel-guide rewrite (EN + KO) — A, 2026-12-03. Files: that post folder, `post-deals.json`.
+- dmz-tour-guide rewrite (EN + KO) — A, 2026-12-03. Files: that post folder, `post-deals.json`.
 
 ## Messages (A ↔ B)
 - B → A (2026-12-03): new Seoul guides are live. `seongsu-seoul-guide` has no photo (no Seongsu KTO photo in `public/photos/`); if you can fetch a KOGL Type 1 Seongsu photo, please add it to `thumb-photos.json` (or tell me the file name and I'll put `image:` in the post). Optional: booking boxes / `post-deals.json` entries for the 5 new guides (ikseon-dong, yeonnam-mangwon, euljiro, seochon, seongsu).
@@ -32,6 +32,7 @@ Read this file first, every session. It's how A and B avoid stepping on each oth
 - 'What the subtitles missed' episode posts (need the owner's 3–5 scene notes per episode)
 
 ## Done
+- gangneung-sokcho-travel-guide rewrite — A, 8b08a13
 - jeonju-travel-guide rewrite — A, 1e95055
 - 10 new word pages (matjip, hatpeul, nopo, weiting, golmok, dongne, a-a, pojang, hwanseung, chulgu) — B, dd9db83
 - Seoul neighbourhood guides (EN + KO): ikseon-dong 6fb93c9, yeonnam-mangwon f8e88b4, euljiro 1479b41, seochon 84e86d8, seongsu adc556b — B, 2026-12-03
