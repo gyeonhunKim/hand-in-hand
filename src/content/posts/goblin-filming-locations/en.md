@@ -55,6 +55,8 @@ Gong Yoo's 939-year-old goblin made a small breakwater on the east coast one of 
 
 Morning KTX to Gangneung → taxi to the breakwater → seafood lunch at Jumunjin Port → coffee on Anmok coffee street → back to Seoul. Next evening: Deoksugung Stone Wall Road.
 
+👉 More drama spots in Seoul, with a 2-day route and where to stay: [K-drama filming locations in Seoul](/posts/seoul-kdrama-filming-locations/)
+
 <div class="localtip">
 
 Bring (or buy) a red scarf and recreate the scene. Every Korean will recognise it instantly, and the photo is worth the trip.

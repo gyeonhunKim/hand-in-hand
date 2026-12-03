@@ -46,6 +46,8 @@ sources:
 
 Late afternoon: Jongmyo Shrine → Sewoon Sangga rooftop at sunset → the elevated walkway to Euljiro → dinner and beer in Nogari Alley → a hidden bar in Hipjiro.
 
+👉 More drama spots in Seoul, with a 2-day route and where to stay: [K-drama filming locations in Seoul](/posts/seoul-kdrama-filming-locations/)
+
 <div class="localtip">
 
 Order 노가리 (dried pollack) and a cold beer in Nogari Alley, like Seoul office workers after work. Cheap, loud and very Korean.

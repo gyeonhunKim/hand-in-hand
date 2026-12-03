@@ -48,6 +48,8 @@ Park Seo-joon’s revenge story put a pedestrian bridge with a Namsan view on ev
 
 Late afternoon: Noksapyeong Station → the bridge at sunset → dinner in Itaewon or Haebangchon → a drink in a small pub, DanBam style.
 
+👉 More drama spots in Seoul, with a 2-day route and where to stay: [K-drama filming locations in Seoul](/posts/seoul-kdrama-filming-locations/)
+
 <div class="localtip">
 
 Itaewon is one of Seoul’s most international neighbourhoods. After the bridge, explore Haebangchon’s small bars and rooftop views.

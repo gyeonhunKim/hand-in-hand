@@ -55,6 +55,8 @@ The games were filmed on sets, but Gi-hun and Sang-woo’s home turf is a real p
 
 Ssangmun Station → the alleys and the church → Baegun Market (the fish shop) → the convenience store for ramyeon → Dooly Museum nearby if you like Korean cartoons → dinner back in town.
 
+👉 More drama spots in Seoul, with a 2-day route and where to stay: [K-drama filming locations in Seoul](/posts/seoul-kdrama-filming-locations/)
+
 <div class="localtip">
 
 Play a round of 딱지치기 (ddakji) with your travel buddy at the market: it costs nothing and every Korean passer-by will smile.

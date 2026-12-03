@@ -63,6 +63,8 @@ Bong Joon-ho’s Oscar winner tells its story of rich and poor with Seoul’s hi
 
 Morning: Buam-dong, Jahamun Tunnel stairs and a café with a mountain view → lunch in Seochon → Ahyeon: the shop and the stairs → late afternoon: Sky Pizza in Noryangjin → dinner at Noryangjin Fish Market.
 
+👉 More drama spots in Seoul, with a 2-day route and where to stay: [K-drama filming locations in Seoul](/posts/seoul-kdrama-filming-locations/)
+
 <div class="localtip">
 
 Go on a rainy day. Walking down the Jahamun stairs in the rain, you suddenly understand the film in your body, not just your head.

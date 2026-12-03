@@ -37,6 +37,9 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - 'What the subtitles missed' episode posts (need the owner's 3–5 scene notes per episode)
 
 ## Done
+- seoul-kdrama-filming-locations (new hub: 2-day route, where to stay, hotel box, backlinks from 5 drama posts) — A, 2026-12-03
+- seoul-kpop-places-guide stay section — A, ba4194a
+- korean-phrases-for-hotels (new, hotel box) — A, ae86a5c
 - seoul-kpop-concert-venues-where-to-stay (new, hotel box, internal links) — A, ac84ecd
 - Booking boxes for B's 5 Seoul guides — A, 5a36d15
 - best-time-to-visit-korea rewrite — A, 89a04eb
