@@ -3,7 +3,7 @@ title: "Korean Music Award Shows Explained: MAMA, MMA, Golden Disc & the Year-En
 description: "What's the difference between MAMA, MMA and the Golden Disc Awards? What is a daesang? A Korean explains K-pop award season, with 2026 dates and the words you'll see on screen."
 category: idols
 sticker: tiger
-pubDate: 2026-12-09T05:00:00Z
+pubDate: 2026-12-03T08:00:00Z
 words: ["daesang", "bonsang", "sininsang"]
 sources:
   - { title: "Soompi: Melon Music Awards 2026 dates and details", url: "https://www.soompi.com/article/1846316wpp/melon-music-awards-2026-announces-dates-and-details" }

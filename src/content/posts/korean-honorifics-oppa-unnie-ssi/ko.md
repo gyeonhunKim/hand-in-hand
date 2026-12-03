@@ -3,7 +3,7 @@ title: "외국인 친구가 제일 헷갈려 하는 한국 호칭 정리: 오빠
 description: "오빠와 형의 차이, ~씨와 ~님은 언제? 외국인 친구에게 한 장으로 설명하는 한국 호칭."
 category: learn
 sticker: hanbok
-pubDate: 2026-12-12T05:00:00Z
+pubDate: 2026-12-03T08:00:00Z
 words: ["oppa", "eonni", "hyeong", "nuna", "ssi", "seonbae"]
 ---
 

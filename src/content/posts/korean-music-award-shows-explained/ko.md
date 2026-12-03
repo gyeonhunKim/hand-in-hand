@@ -3,7 +3,7 @@ title: "해외 팬에게 설명해 주는 K-pop 시상식: MAMA, MMA, 골든디�
 description: "MAMA, MMA, 골든디스크의 차이와 대상, 본상, 신인상의 뜻. 해외 팬 친구에게 설명하기 좋은 정리."
 category: idols
 sticker: tiger
-pubDate: 2026-12-09T05:00:00Z
+pubDate: 2026-12-03T08:00:00Z
 words: ["daesang", "bonsang", "sininsang"]
 sources:
   - { title: "Soompi: 멜론뮤직어워드 2026", url: "https://www.soompi.com/article/1846316wpp/melon-music-awards-2026-announces-dates-and-details" }
