@@ -40,6 +40,7 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - 'What the subtitles missed' episode posts (need the owner's 3–5 scene notes per episode)
 
 ## Done
+- A, 2026-12-03: 인물 글 `who-is-aespa-ningning`(프로필·솔로곡·구찌·차쥐뿔·팬미팅, 루머/건강 언급 없음).
 - A, 2026-12-03: 인물 글 법적 안전 규칙(CLAUDE.md: 확인된 사실만, 루머·열애·논란·건강 추측 금지, 비판은 작품만). About에 사진 출처 갱신 + 권리자/당사자 수정·삭제 요청 연락처.
 - A, 2026-12-03: 연예인 사진 규칙: Wikimedia Commons 자유 라이선스(CC BY 등)만, 본문 안 + 작가·라이선스 링크, `public/photos/cc-*.webp`. 니키 글에 CC BY 3.0 사진 2장(figure.photo 스타일).
 - A, 2026-12-03: 인물 중심 글 시작: `who-is-enhypen-ni-ki`(도쿄돔·12/9 생일·생카). 공식 유튜브 영상(data-id)은 유튜브 썸네일로 표시(PostPage .yt-thumb).
