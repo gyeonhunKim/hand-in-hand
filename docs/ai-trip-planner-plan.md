@@ -104,3 +104,15 @@ Scope (v1):
 - Translate only ~20 money pages first (From Europe, Seoul/Busan/Jeju, 7-day itinerary, where to stay,
   transport, eSIM, budget), not the whole site. The i18n setup already supports extra languages
   (`EXTRA_LANGS`, `[lang]` routes, `extra-ui.json`).
+
+## Weekly series: "What the subtitles missed" (decided 2026-12-03)
+- Shows: Lee Young-ji's "차린 건 쥐뿔도 없지만" (YouTube talk show), BLACKPINK's official YouTube content,
+  BTS's official YouTube content (BANGTANTV etc.). Aim for 1–2 posts a week in total, not 3 every week.
+- Format: Korean slang, wordplay, honorific/casual switches and cultural context from one episode,
+  explained by a Korean. Each term links to its `/learn/<word>/` page (add new words to `words.json`).
+- Copyright: embed the OFFICIAL YouTube video only; no screenshots, thumbnails, transcripts or long quotes;
+  paraphrase. No celebrity photos.
+- Workflow: owner watches and sends 3–5 lines ("this scene, this line"); Claude writes EN + KO, verifies
+  episode facts (title, guest, upload date) from the official video page or news.
+- Category `music`/`dramas` as fits; a hub page later if the series sticks. Revenue: AdSense + traffic,
+  bridge box to travel pages.
