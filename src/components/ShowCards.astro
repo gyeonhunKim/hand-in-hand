@@ -1,0 +1,222 @@
+---
+// "Show this in Korean": big phrase cards to show a taxi driver, waiter, pharmacist or police officer.
+// Tap a card → full-screen view; taxi card takes any destination (popular places or pasted address). No server, works offline once loaded.
+import Base from '../layouts/Base.astro';
+import StayBox from './StayBox.astro';
+import { href, type Lang } from '../i18n/ui';
+interface Props { lang: Lang }
+const { lang } = Astro.props; const en = lang !== 'ko';
+
+type Card = { ko: string; rom: string; en: string; kr: string };
+const C = (ko: string, rom: string, en_: string, kr: string): Card => ({ ko, rom, en: en_, kr });
+const groups: { id: string; icon: string; en: string; ko: string; cards: Card[] }[] = [
+  { id: 'taxi', icon: '🚕', en: 'Taxi', ko: '택시', cards: [
+    C('이 주소로 가 주세요.', 'i jusoro ga juseyo', 'Please go to this address.', '주소를 보여 줄 때'),
+    C('미터기 켜 주세요.', 'miteogi kyeo juseyo', 'Please turn on the meter.', '공항·관광지에서'),
+    C('카드로 결제할게요.', 'kadeuro gyeoljehalgeyo', "I'll pay by card.", '결제'),
+    C('여기서 세워 주세요.', 'yeogiseo sewo juseyo', 'Please stop here.', '내릴 때'),
+    C('트렁크 좀 열어 주세요.', 'teureongkeu jom yeoreo juseyo', 'Please open the trunk.', '짐'),
+    C('얼마나 걸려요?', 'eolmana geollyeoyo?', 'How long will it take?', '시간'),
+    C('영수증 주세요.', 'yeongsujeung juseyo', 'Receipt, please.', '영수증'),
+  ] },
+  { id: 'food', icon: '🍜', en: 'Restaurant', ko: '식당', cards: [
+    C('이거 하나 주세요.', 'igeo hana juseyo', 'One of this, please. (point at the menu)', '메뉴 가리키며'),
+    C('1인분도 주문 돼요?', 'irinbundo jumun dwaeyo?', 'Can I order a single portion?', '혼밥'),
+    C('안 맵게 해 주세요.', 'an maepge hae juseyo', 'Not spicy, please.', '매운맛'),
+    C('저는 고기를 못 먹어요.', 'jeoneun gogireul mot meogeoyo', "I can't eat meat.", '채식'),
+    C('땅콩 알레르기가 있어요.', 'ttangkong allereugiga isseoyo', 'I have a peanut allergy.', '알레르기'),
+    C('물 좀 주세요.', 'mul jom juseyo', 'Water, please.', '물'),
+    C('포장해 주세요.', 'pojanghae juseyo', 'To go, please.', '포장'),
+    C('계산할게요.', 'gyesanhalgeyo', "I'd like to pay.", '계산'),
+  ] },
+  { id: 'hotel', icon: '🏨', en: 'Hotel', ko: '호텔', cards: [
+    C('체크인할게요. 예약했어요.', 'chekeuinhalgeyo. yeyakaesseoyo', "I'd like to check in. I have a booking.", '체크인'),
+    C('짐 좀 맡겨도 될까요?', 'jim jom matgyeodo doelkkayo?', 'Can I leave my luggage here?', '짐 보관'),
+    C('와이파이 비밀번호가 뭐예요?', 'waipai bimilbeonhoga mwoyeyo?', "What's the Wi-Fi password?", '와이파이'),
+    C('수건 좀 더 주세요.', 'sugeon jom deo juseyo', 'More towels, please.', '수건'),
+    C('택시 좀 불러 주세요.', 'taeksi jom bulleo juseyo', 'Could you call me a taxi?', '택시'),
+  ] },
+  { id: 'health', icon: '💊', en: 'Pharmacy', ko: '약국', cards: [
+    C('머리가 아파요.', 'meoriga apayo', 'I have a headache.', '두통'),
+    C('배가 아파요.', 'baega apayo', 'I have a stomach ache.', '복통'),
+    C('열이 나요.', 'yeori nayo', 'I have a fever.', '열'),
+    C('감기약 주세요.', 'gamgiyak juseyo', 'Cold medicine, please.', '감기'),
+    C('근처에 병원이 있어요?', 'geuncheoe byeongwoni isseoyo?', 'Is there a clinic nearby?', '병원'),
+  ] },
+  { id: 'help', icon: '🆘', en: 'Help', ko: '도움', cards: [
+    C('도와주세요!', 'dowajuseyo!', 'Help me, please!', '긴급'),
+    C('길을 잃었어요.', 'gireul ireosseoyo', "I'm lost.", '길'),
+    C('여권을 잃어버렸어요.', 'yeogwoneul ireobeoryeosseoyo', "I've lost my passport.", '분실'),
+    C('경찰 불러 주세요.', 'gyeongchal bulleo juseyo', 'Please call the police. (112)', '경찰 112'),
+    C('구급차 불러 주세요.', 'gugeupcha bulleo juseyo', 'Please call an ambulance. (119)', '구급차 119'),
+    C('영어 할 수 있는 분 계세요?', 'yeongeo hal su inneun bun gyeseyo?', 'Is there anyone who speaks English?', '영어'),
+  ] },
+  { id: 'shop', icon: '🛍️', en: 'Shopping', ko: '쇼핑', cards: [
+    C('이거 얼마예요?', 'igeo eolmayeyo?', 'How much is this?', '가격'),
+    C('입어 봐도 돼요?', 'ibeo bwado dwaeyo?', 'Can I try it on?', '피팅'),
+    C('다른 색 있어요?', 'dareun saek isseoyo?', 'Do you have another colour?', '색'),
+    C('택스 리펀 돼요?', 'taekseu ripeon dwaeyo?', 'Can I get a tax refund?', '택스리펀'),
+    C('봉투 하나 주세요.', 'bongtu hana juseyo', 'One bag, please. (bags usually cost extra)', '봉투'),
+  ] },
+];
+// Popular destinations with their Korean names (what drivers type into navigation).
+const places: [string, string][] = [
+  ['인천국제공항 제1여객터미널', 'Incheon Airport Terminal 1'],
+  ['인천국제공항 제2여객터미널', 'Incheon Airport Terminal 2'],
+  ['김포공항', 'Gimpo Airport'],
+  ['서울역', 'Seoul Station'],
+  ['명동역', 'Myeongdong Station'],
+  ['홍대입구역', 'Hongik Univ. Station (Hongdae)'],
+  ['경복궁', 'Gyeongbokgung Palace'],
+  ['북촌한옥마을', 'Bukchon Hanok Village'],
+  ['N서울타워', 'N Seoul Tower'],
+  ['동대문디자인플라자', 'Dongdaemun Design Plaza (DDP)'],
+  ['성수역', 'Seongsu Station'],
+  ['강남역', 'Gangnam Station'],
+  ['코엑스', 'COEX'],
+  ['롯데월드타워', 'Lotte World Tower'],
+  ['이태원역', 'Itaewon Station'],
+  ['부산역', 'Busan Station'],
+  ['해운대해수욕장', 'Haeundae Beach'],
+  ['감천문화마을', 'Gamcheon Culture Village'],
+  ['김해국제공항', 'Gimhae Airport (Busan)'],
+  ['제주국제공항', 'Jeju Airport'],
+  ['성산일출봉', 'Seongsan Ilchulbong'],
+];
+const title = en ? 'Korean Phrase Cards to Show a Taxi Driver, Waiter or Pharmacist' : '보여 주는 한국어 카드: 택시·식당·약국에서 화면만 보여 주세요';
+const desc = en
+  ? 'Free full-screen Korean cards for your trip: tap a phrase and show your phone to the taxi driver, waiter, hotel or pharmacist. Make a taxi card for any address. Works offline once loaded.'
+  : '외국인 친구가 한국에서 화면만 보여 주면 되는 큰 글씨 한국어 카드. 택시 목적지 카드, 식당·호텔·약국·긴급 상황 문장, 발음과 영어 뜻까지.';
+const jsonLd = { '@context': 'https://schema.org', '@type': 'WebApplication', name: title, description: desc, applicationCategory: 'TravelApplication', operatingSystem: 'Any', offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, inLanguage: [lang, 'ko'] };
+---
+<Base lang={lang} title={title} description={desc} altPath="show-korean/" jsonLd={jsonLd}>
+  <h1>{en ? '📱 Show-this-in-Korean cards' : '📱 보여 주는 한국어 카드'}</h1>
+  <p class="lead">{en
+    ? "No need to pronounce anything. Tap a card, turn your phone to the driver or staff, and they read it. The big Korean is for them; the small line is for you."
+    : '발음할 필요 없어요. 카드를 누르고 화면을 기사님이나 직원에게 보여 주면 끝. 외국인 친구에게 이 페이지를 공유해 주세요.'}</p>
+
+  <section class="taxi">
+    <h2>🚕 {en ? 'Taxi destination card' : '택시 목적지 카드'}</h2>
+    <p class="muted">{en
+      ? 'Pick a place, or paste your hotel\'s Korean name, address or phone number (drivers can search a phone number in their navigation).'
+      : '장소를 고르거나, 숙소의 한국어 이름·주소·전화번호를 붙여 넣으세요. 기사님들은 전화번호로도 내비 검색을 해요.'}</p>
+    <div class="row">
+      <select id="place" aria-label={en ? 'Popular places' : '인기 장소'}>
+        <option value="">{en ? '— Popular places —' : '— 인기 장소 —'}</option>
+        {places.map(([k, e]) => <option value={k} data-en={e}>{en ? `${e} · ${k}` : `${k} (${e})`}</option>)}
+      </select>
+      <input id="dest" type="text" placeholder={en ? 'or paste a Korean address / phone number' : '또는 한국어 주소·전화번호 붙여 넣기'} />
+      <button id="go" class="btn" type="button">{en ? 'Show to driver' : '기사님께 보여 주기'}</button>
+    </div>
+    <p class="muted small" id="last"></p>
+  </section>
+
+  <nav class="tabs" aria-label="categories">
+    {groups.map((g, i) => <button type="button" class={i === 0 ? 'on' : ''} data-tab={g.id}>{g.icon} {en ? g.en : g.ko}</button>)}
+  </nav>
+  {groups.map((g, i) => (
+    <section class="grp" data-grp={g.id} hidden={i !== 0}>
+      <div class="cards">
+        {g.cards.map((c) => (
+          <button type="button" class="card" data-ko={c.ko} data-sub={en ? c.en : c.rom} data-rom={c.rom}>
+            <span class="ko">{c.ko}</span>
+            <span class="rom">{c.rom}</span>
+            <span class="en">{en ? c.en : `${c.kr} · ${c.en}`}</span>
+          </button>
+        ))}
+      </div>
+    </section>
+  ))}
+
+  <div class="tips">
+    <h2>💡 {en ? 'Good to know' : '알아 두면 좋은 것'}</h2>
+    <ul>{en ? (<>
+      <li><strong>Emergency numbers:</strong> 112 police, 119 fire and ambulance. The <strong>1330</strong> Korea Travel Hotline helps in English and other languages.</li>
+      <li>Most taxis take cards and T-money. Many travellers book with the Kakao T app; you still may need the Korean address.</li>
+      <li>Screenshot your hotel's Korean address before you land: it's the card you'll use most.</li>
+      <li>Want to say these out loud? 👉 <a href={href(lang, 'posts/top5-korean-restaurant-phrases/')}>restaurant phrases</a> · <a href={href(lang, 'posts/korean-phrases-for-hotels/')}>hotel phrases</a> · <a href={href(lang, 'posts/how-to-say-thank-you-in-korean/')}>how to say thank you</a></li>
+    </>) : (<>
+      <li><strong>긴급 번호:</strong> 경찰 112, 화재·구급 119. <strong>1330</strong> 관광통역안내전화는 영어 등 외국어로 도와줘요.</li>
+      <li>택시는 대부분 카드·티머니 결제가 돼요. 카카오 T 앱으로 부르는 여행자도 많지만, 한국어 주소는 있으면 편해요.</li>
+      <li>도착 전에 숙소 한국어 주소를 캡처해 두세요. 제일 많이 쓰는 카드예요.</li>
+      <li>소리 내서 말해 보고 싶다면 👉 <a href={href(lang, 'posts/top5-korean-restaurant-phrases/')}>식당 한국어</a> · <a href={href(lang, 'posts/korean-phrases-for-hotels/')}>호텔 한국어</a> · <a href={href(lang, 'posts/how-to-say-thank-you-in-korean/')}>감사합니다 말하기</a></li>
+    </>)}</ul>
+    <p class="muted small">{en ? 'Phone numbers and services can change; check official sources before you go.' : '번호와 서비스는 바뀔 수 있으니 가기 전에 확인하세요.'}</p>
+  </div>
+
+  <StayBox lang={lang} places={['seoul', 'busan', 'jeju']} />
+
+  <div id="full" class="full" hidden role="dialog" aria-modal="true">
+    <p class="who" id="fwho"></p>
+    <p class="fko" id="fko"></p>
+    <p class="fsub" id="fsub"></p>
+    <div class="fbtn">
+      <button type="button" id="speak">🔊 {en ? 'Play' : '듣기'}</button>
+      <button type="button" id="close">✕ {en ? 'Close' : '닫기'}</button>
+    </div>
+  </div>
+</Base>
+
+<script is:inline define:vars={{ en }}>
+  const $ = (s) => document.querySelector(s);
+  const full = $('#full'), fko = $('#fko'), fsub = $('#fsub'), fwho = $('#fwho');
+  function show(ko, sub, who) {
+    fko.textContent = ko; fsub.textContent = sub || ''; fwho.textContent = who || '';
+    fko.style.fontSize = ko.length > 30 ? '9vmin' : ko.length > 16 ? '11vmin' : '14vmin';
+    full.hidden = false; document.body.style.overflow = 'hidden';
+  }
+  function hide() { full.hidden = true; document.body.style.overflow = ''; }
+  document.querySelectorAll('.card').forEach((b) => b.addEventListener('click', () => show(b.dataset.ko, b.dataset.sub, '')));
+  document.querySelectorAll('.tabs button').forEach((b) => b.addEventListener('click', () => {
+    document.querySelectorAll('.tabs button').forEach((x) => x.classList.toggle('on', x === b));
+    document.querySelectorAll('.grp').forEach((g) => { g.hidden = g.dataset.grp !== b.dataset.tab; });
+  }));
+  $('#close').addEventListener('click', hide);
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') hide(); });
+  $('#speak').addEventListener('click', () => {
+    try { const u = new SpeechSynthesisUtterance(fko.textContent.replace(/\n/g, ' ')); u.lang = 'ko-KR'; u.rate = 0.9; speechSynthesis.cancel(); speechSynthesis.speak(u); } catch (e) {}
+  });
+  const sel = $('#place'), dest = $('#dest'), last = $('#last');
+  sel.addEventListener('change', () => { if (sel.value) dest.value = sel.value; });
+  $('#go').addEventListener('click', () => {
+    const d = dest.value.trim(); if (!d) { dest.focus(); return; }
+    show(d, en ? 'Please take me here.' : 'Please take me here. (여기로 가 주세요)', '기사님, 여기로 가 주세요 🙏');
+    try { localStorage.setItem('kc-taxi-last', d); } catch (e) {}
+    renderLast();
+  });
+  function renderLast() {
+    let d = null; try { d = localStorage.getItem('kc-taxi-last'); } catch (e) {}
+    if (!d) { last.textContent = ''; return; }
+    last.innerHTML = ''; const a = document.createElement('a'); a.href = '#'; a.textContent = (en ? 'Last card: ' : '최근 카드: ') + d;
+    a.addEventListener('click', (e) => { e.preventDefault(); show(d, 'Please take me here.', '기사님, 여기로 가 주세요 🙏'); });
+    last.appendChild(a);
+  }
+  renderLast();
+</script>
+
+<style>
+  .lead { color: var(--muted); font-size: 1.05rem; max-width: 760px; }
+  .taxi { background: linear-gradient(135deg,#fff,var(--accent-soft)); border:2px solid var(--line); border-radius:16px; padding:16px 18px; margin:18px 0; }
+  .taxi h2 { margin-top:0; }
+  .row { display:flex; flex-wrap:wrap; gap:8px; }
+  .row select, .row input { flex:1 1 220px; min-width:0; padding:10px 12px; border:1px solid var(--line); border-radius:10px; font-size:1rem; background:#fff; }
+  .btn { background: var(--text); color:#fff; border:0; font-weight:800; padding:10px 18px; border-radius:10px; cursor:pointer; font-size:1rem; }
+  .small { font-size:.85rem; }
+  .tabs { display:flex; flex-wrap:wrap; gap:6px; margin:22px 0 12px; }
+  .tabs button { border:1px solid var(--line); background:#fff; border-radius:999px; padding:8px 14px; font-weight:700; cursor:pointer; font-size:.95rem; }
+  .tabs button.on { background: var(--text); color:#fff; border-color: var(--text); }
+  .cards { display:grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap:10px; }
+  .card { text-align:left; display:flex; flex-direction:column; gap:4px; background:#fff; border:1px solid var(--line); border-radius:14px; padding:14px 16px; cursor:pointer; font:inherit; color:var(--text); }
+  .card:hover { border-color: var(--accent); }
+  .card .ko { font-size:1.35rem; font-weight:800; line-height:1.3; }
+  .card .rom { font-size:.82rem; color: var(--muted); font-style: italic; }
+  .card .en { font-size:.92rem; }
+  .tips { margin-top:28px; }
+  .full { position:fixed; inset:0; z-index:1000; background:#fff; color:#111; display:flex; flex-direction:column; justify-content:center; align-items:center; padding:24px 16px; text-align:center; }
+  .full[hidden] { display:none; }
+  .who { font-size:1rem; color:#666; margin:0 0 12px; }
+  .fko { font-weight:900; line-height:1.25; margin:0; white-space:pre-line; word-break:keep-all; overflow-wrap:anywhere; max-width:100%; }
+  .fsub { font-size:1.1rem; color:#555; margin:18px 0 0; }
+  .fbtn { position:absolute; bottom:24px; display:flex; gap:10px; }
+  .fbtn button { border:1px solid #ccc; background:#f4f4f4; border-radius:999px; padding:10px 18px; font-size:1rem; font-weight:700; cursor:pointer; color:#111; }
+</style>

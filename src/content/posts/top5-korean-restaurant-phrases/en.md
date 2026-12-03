@@ -47,3 +47,5 @@ In many Korean restaurants you **pay at the counter by the door**, not at the ta
 </div>
 
 👉 At the hotel: [Korean phrases for hotels: check-in, luggage and problems](/posts/korean-phrases-for-hotels/)
+
+> 📱 Too shy to say it? Tap and show it instead 👉 [Show-this-in-Korean cards](/show-korean/)

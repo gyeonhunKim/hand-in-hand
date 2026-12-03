@@ -96,3 +96,5 @@ words: [gamsa, jamkkanman, gwaenchana]
 외국인 친구에게: **저기요** = Excuse me. **감사합니다** = Thank you. **잠깐만요** = Just a moment. **괜찮아요** = It's OK / No thanks.
 
 </div>
+
+> 📱 말하기 어려우면 화면으로 보여 주세요 👉 [보여 주는 한국어 카드](/ko/show-korean/)

@@ -61,7 +61,7 @@ Book trains a few days ahead for Fridays, Sundays and holidays, and weeks ahead 
 
 ## Taxis
 - Regular taxis are cheap compared with Europe. **Kakao T** (the Korean taxi app) has an English interface; foreign Visa, Mastercard, JCB and Amex cards can be registered for normal taxi rides, though some cards are refused, so keep a backup. The driver gets your destination in Korean automatically.
-- No app? Show the address in **Korean** (copy it from Naver Map).
+- No app? Show the address in **Korean** (copy it from Naver Map), or make a full-screen card 👉 [Show-this-in-Korean cards](/show-korean/)
 - **Late-night surcharges** apply roughly from 10 p.m. to 4 a.m.
 - Most taxis take cards and T-money. No tipping.
 

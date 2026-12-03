@@ -47,3 +47,5 @@ words: ["yeogiyo", "imo", "masisseoyo", "gyesan", "deol-maepge"]
 </div>
 
 👉 호텔에서: [호텔 한국어: 체크인, 짐 맡기기, 문제 생겼을 때](/ko/posts/korean-phrases-for-hotels/)
+
+> 📱 말하기 어려우면 화면으로 보여 주세요 👉 [보여 주는 한국어 카드](/ko/show-korean/)

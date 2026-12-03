@@ -95,3 +95,5 @@ What I tell my friends:
 **저기요** (*jeogiyo*) = Excuse me. **감사합니다** (*gamsahamnida*) = Thank you. **잠깐만요** (*jamkkanmanyo*) = Just a moment. **괜찮아요** (*gwaenchanayo*) = It's OK / No thanks.
 
 </div>
+
+> 📱 Too shy to say it? Tap and show it instead 👉 [Show-this-in-Korean cards](/show-korean/)

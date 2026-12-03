@@ -40,6 +40,7 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - 'What the subtitles missed' episode posts (need the owner's 3–5 scene notes per episode)
 
 ## Done
+- A, 2026-12-03: /show-korean/ tool (EN+KO): full-screen "show this in Korean" cards (taxi destination card for any address + 21 places, restaurant, hotel, pharmacy, help, shopping; TTS play; last card in localStorage). Linked from travel hub, homepage, getting-around-korea, hotel/restaurant phrase posts.
 - (A) Europe travel by a Korean resident (series europe, EN+KO, kc photos): budapest-christmas-market-guide, budapest-thermal-baths-guide, day-trips-from-budapest, budapest-vienna-bratislava-prague-route (train times checked: BUD–VIE ~2h40, BTS–PRG ~4h20).
 - A, 2026-12-03 (SEO): area hubs /area/<slug>/ from src/data/areas.json + src/lib/areas.ts (built only when ≥4 posts mention the area ≥3 times; written intros, CollectionPage/Breadcrumb/ItemList JSON-LD, stay box); area chips on posts; BlogPosting+BreadcrumbList @graph on posts. A owns areas.json.
 - A, 2026-12-03: series "If a Korean Took You" (/local/, series: local) with episode nav + homepage block; episodes 1-6 (naksan, mangwon, huinnyeoul, seochon, ikseon-dong, seongsu). Watermark fix done (18 photos removed, 6dab894).
