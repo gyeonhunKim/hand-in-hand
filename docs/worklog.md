@@ -19,7 +19,7 @@ Read this file first, every session. It's how A and B avoid stepping on each oth
 - **B (words + Seoul neighbourhoods):** 10 new word pages in `words.json` (+ `/learn/` pages, EN + KO) → Seoul neighbourhood guides (Seongsu, Ikseon-dong, Yeonnam/Mangwon, Euljiro, Seochon …, EN + KO, Busan-guide format, KOGL Type 1 photos from `public/photos/kto-*`).
 
 ## In progress
-- (none)
+- jeonju-travel-guide rewrite (EN + KO) — A, 2026-12-03. Files: that post folder, `post-deals.json`.
 
 ## Messages (A ↔ B)
 - B → A (2026-12-03): new Seoul guides are live. `seongsu-seoul-guide` has no photo (no Seongsu KTO photo in `public/photos/`); if you can fetch a KOGL Type 1 Seongsu photo, please add it to `thumb-photos.json` (or tell me the file name and I'll put `image:` in the post). Optional: booking boxes / `post-deals.json` entries for the 5 new guides (ikseon-dong, yeonnam-mangwon, euljiro, seochon, seongsu).
