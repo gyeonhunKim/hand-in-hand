@@ -21,11 +21,36 @@ What makes it special is the heart. It's a story about selfishness vs. sacrifice
 **Watch it if:** you like action, horror-lite, or a good cry.
 **Skip it if:** you really can't handle zombies.
 
+## At a glance
+
+| | |
+|---|---|
+| **Released** | 2016 (premiered at the Cannes Film Festival, Midnight Screenings) |
+| **Running time** | about 2 hours |
+| **Director** | Yeon Sang-ho |
+| **Cast** | Gong Yoo, Jung Yu-mi, Ma Dong-seok, Kim Su-an, Choi Woo-shik, Ahn So-hee, Kim Eui-sung |
+
+## Why it still works
+- **Fast zombies in a tube.** The train is the perfect trap: narrow aisles, doors between carriages, stations you can't trust.
+- **Every character is a choice.** The dad who learns to share, the husband who protects, the businessman who pushes others out. You'll argue about them after.
+- **It made Ma Dong-seok a global name.** He later joined Marvel's *Eternals* as "Don Lee".
+- **Choi Woo-shik**, the student on the baseball team, went on to play the son in *Parasite*.
+
 ## What the subtitles miss
 
 - **KTX** is Korea's real high-speed train. Seoul to Busan takes about 2.5 hours. Every Korean who has taken it thinks of this film at least once.
 - **Ma Dong-seok's character** talks in a rough, warm, joking way to his pregnant wife. Koreans love this type: tough outside, soft inside.
 - The selfish businessman is a type Koreans know too well: the "갑" (*gap*), someone who uses power over others.
 
+## Take the real train (zombie-free)
+The **KTX** from **Seoul Station** to **Busan Station** takes about 2.5 hours and is the easiest way to add Busan to a Korea trip: beaches, markets and seafood at the end of the line.
+👉 [Getting around Korea (KTX tickets)](/posts/getting-around-korea/) · [Busan travel guide](/posts/busan-travel-guide/)
+
 ## After the film
 The animated prequel *Seoul Station* (서울역, 2016) and the sequel *Peninsula* (반도, 2020) are from the same director. Most people like the original best.
+
+<div class="kcorner">
+
+**좀비** (*jombi*) = zombie. **기차** (*gicha*) = train. **부산행** (*Busan-haeng*) = "bound for Busan", the word you'll see on real station boards.
+
+</div>

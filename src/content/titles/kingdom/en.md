@@ -20,6 +20,19 @@ It's a **zombie thriller**, but also a political drama about power, class and hu
 **Watch it if:** you liked Train to Busan, or want a historical drama with action.
 **Skip it if:** you hate gore. It's bloody.
 
+## At a glance
+
+| | |
+|---|---|
+| **Released** | Netflix: season 1 (2019), season 2 (2020), special *Ashin of the North* (2021) |
+| **Episodes** | 6 per season |
+| **Writer / director** | Kim Eun-hee / Kim Seong-hun |
+| **Cast** | Ju Ji-hoon, Bae Doona, Ryu Seung-ryong, Kim Sang-ho, Kim Hye-jun |
+| **Based on** | the webcomic *The Kingdom of the Gods* (신의 나라) by Kim Eun-hee and Yang Kyung-il |
+
+## Why it matters
+Kingdom was **Netflix's first Korean original series**, and it showed the world that a K-drama could be a big-budget genre show, years before Squid Game. Zombies + Joseon politics sounded strange on paper; on screen it works because the monsters come from **hunger**, and the hunger comes from the people in power.
+
 ## Why the hats went viral
 The tall traditional hats, **갓** (*gat*), became a global meme: "Kingdom is a show about hats (and zombies)". Online shops started selling them abroad.
 
@@ -28,8 +41,19 @@ The tall traditional hats, **갓** (*gat*), became a global meme: "Kingdom is a 
 - **세자** (*seja*): crown prince. **중전** (*jungjeon*): queen.
 - The palaces you see look like Seoul's real ones, like **경복궁** and **창덕궁**.
 
+## See Joseon for real
+You can't visit the zombies, but you can walk the world of the show:
+- **Gyeongbokgung** and **Changdeokgung** in Seoul: the throne halls, the gates, the courtyards. Rent a hanbok and entry is free. 👉 [Seoul palaces guide](/posts/seoul-palaces-guide/)
+- More real places from historical dramas, from palaces to fortresses and folk villages: 👉 [Historical K-drama places](/posts/historical-kdrama-places-korea/)
+
 ## After the series
 Watch the special episode **Kingdom: Ashin of the North** (킹덤: 아신전, 2021) with Jun Ji-hyun.
+
+<div class="kcorner">
+
+**갓** (*gat*) = traditional hat. **세자** (*seja*) = crown prince. **역병** (*yeokbyeong*) = plague. **조선** (*Joseon*) = Korea's last dynasty.
+
+</div>
 
 ## Where to watch
 It's a **Netflix** original, so it's on Netflix in most countries.

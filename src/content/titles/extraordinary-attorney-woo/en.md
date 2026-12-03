@@ -21,10 +21,40 @@ It started on a small cable channel (ENA) and became a **national phenomenon** i
 **Watch it if:** you want a feel-good drama with smart cases.
 **Skip it if:** you prefer dark thrillers.
 
+## At a glance
+
+| | |
+|---|---|
+| **Aired** | ENA, June to August 2022 |
+| **Episodes** | 16 |
+| **Writer / director** | Moon Ji-won / Yoo In-sik |
+| **Cast** | Park Eun-bin, Kang Tae-oh, Kang Ki-young, Ha Yoon-kyung, Joo Hyun-young |
+
+## From 0.9% to a national craze
+The first episode got under **1%** ratings on a channel many Koreans had never watched. By the finale it was around **17%**, a huge number for cable. For a summer, Korea talked about whales, gimbap and palindromes. Park Eun-bin later won the top TV prize (대상) at the **Baeksang Arts Awards**.
+
+## The friends you'll love
+- **Choi Su-yeon** (Ha Yoon-kyung): Young-woo calls her **"봄날의 햇살"** (*bomnarui haetsal*), "sunshine on a spring day". Koreans now use it for that one kind friend.
+- **Dong Geu-ra-mi** (Joo Hyun-young): her best friend, with the iconic greeting: **"우영우!" "동그라미!"**
+- **Jung Myung-seok** (Kang Ki-young): the boss who grows on you.
+
 ## What the subtitles miss
 - Her introduction: **"똑바로 읽어도 거꾸로 읽어도 우영우"** ("Woo Young-woo, the same forwards and backwards"), followed by Korean palindromes: **기러기, 토마토, 스위스, 인도인, 별똥별, 역삼역**. In English this becomes "kayak, deed, rotator…". In Korean it's even funnier.
 - **김밥** (*gimbap*): Young-woo likes it because you can see every ingredient. Her dad runs a gimbap restaurant.
 - The greeting **"우to the 영to the 우"** became a viral gesture in Korea.
+
+## Filming locations you can visit
+- The **hackberry tree** (팽나무) in **Dongbu Village, Changwon**, from the episode about a village and its old tree. It became so famous it was designated a natural monument.
+- **Suwon**: Young-woo's dad's gimbap restaurant is in Haenggung-dong, near Hwaseong Fortress.
+- **Seoul**: the glass tower that plays the Hanbada law firm, near Yeoksam Station (one of the palindromes: 역삼역!).
+
+👉 [Extraordinary Attorney Woo filming locations](/posts/extraordinary-attorney-woo-filming-locations/) · [Suwon K-drama day trip](/posts/suwon-kdrama-day-trip/) · [K-drama filming locations in Seoul](/posts/seoul-kdrama-filming-locations/)
+
+<div class="kcorner">
+
+**고래** (*gorae*) = whale. **김밥** (*gimbap*) = rice rolled in seaweed. **봄날의 햇살** (*bomnarui haetsal*) = sunshine on a spring day. **변호사** (*byeonhosa*) = lawyer.
+
+</div>
 
 ## Where to watch
 In many countries it streams on **Netflix**. Check your country.
