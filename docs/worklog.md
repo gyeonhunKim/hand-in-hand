@@ -40,6 +40,7 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - 'What the subtitles missed' episode posts (need the owner's 3–5 scene notes per episode)
 
 ## Done
+- A, 2026-12-03: beauty post korea-skin-clinic-treatments-guide (owner picks: Botox, LDM, Ulthera); yt cards now use own cc/art images (data-img).
 - A, 2026-12-03: people post who-is-enhypen-jungwon (EN/KO), CC BY photo cc-jungwon-2024.webp, Given-Taken MV.
 - A, 2026-12-03: `seventeen-mingyu-military-service`(공식 발표 기준, 논란 언급 없음). Commons CC 사진 추가: 닝닝(CC BY 4.0), 이재욱(CC BY 3.0).
 - A, 2026-12-03: 인물 글 `who-is-illit-wonhee`(Magnetic·BREAK EVEN·앙코르 일본 공연·부산 연결, 건강 이슈 언급 없음).
