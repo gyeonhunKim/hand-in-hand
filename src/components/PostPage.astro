@@ -8,6 +8,7 @@ import SpeakScript from './SpeakScript.astro';
 import PostCard from './PostCard.astro';
 import Engagement from './Engagement.astro';
 import Support from './Support.astro';
+import FanBox from './FanBox.astro';
 import ShareBar from './ShareBar.astro';
 import PlanTrip from './PlanTrip.astro';
 import KoreaMap from './KoreaMap.astro';
@@ -62,6 +63,7 @@ const more = (await getPosts(lang)).filter((p) => postSlug(p.id) !== slug)
     if (p.data.category === d.category) sc += 2; if (d.series && p.data.series === d.series) sc += 3; return { p, sc }; })
   .filter((x) => x.sc >= 2).sort((a, b) => b.sc - a.sc || +b.p.data.pubDate - +a.p.data.pubDate).slice(0, 3).map((x) => x.p);
 // "If a Korean took you" series: list every episode on each episode page.
+const livePosts = new Set((await getPosts(lang)).map((p: any) => postSlug(p.id)));
 const episodes = d.series === 'local' ? (await getPosts(lang, (x: any) => x.series === 'local')).sort((a: any, b: any) => +a.data.pubDate - +b.data.pubDate) : [];
 const fmt = (x: Date) => x.toLocaleDateString(locale(lang), { year: 'numeric', month: 'long', day: 'numeric' });
 // "Last updated": readers should see at a glance how fresh the information is (the site rebuilds every 3 hours).
@@ -140,6 +142,7 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [{ ...jsonLdPost, '
         <a class="all" href={href(lang, 'local/')}>{lang === 'ko' ? '시리즈 전체 보기 →' : 'See the whole series →'}</a>
       </nav>
     )}
+    {['idols', 'music'].includes(d.category) && <FanBox lang={lang} slug={slug} live={livePosts} />}
     <TopWeek lang={lang} postOnly />
     {more[1] && <a class="alsoread" href={href(lang, `posts/${postSlug(more[1].id)}/`)} hidden><small>{lang === 'ko' ? '함께 읽기' : 'Also read'}</small> {more[1].data.title} →</a>}
     {more[1] && <script is:inline>(function(){var a=document.querySelector('.alsoread');var hs=document.querySelectorAll('.content h2');if(a&&hs.length>=2){hs[Math.min(2,Math.floor(hs.length/2))].before(a);a.hidden=false}})();</script>}
@@ -154,7 +157,7 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [{ ...jsonLdPost, '
     )}
     {lang === 'en' && <QuickAnswer slug={slug} part="faq" />}
     {d.category === 'travel' && d.series !== 'europe' && <PlanTrip lang={lang} book={!hasBooking} />}
-    {['learn', 'idols', 'music', 'beauty'].includes(d.category) && (
+    {['learn', 'beauty'].includes(d.category) && (
       <aside class="bridge">
         <p class="bt">{lang !== 'ko' ? '✈️ Thinking of visiting Korea?' : '✈️ 한국 여행도 생각 중이라면'}</p>
         <p>

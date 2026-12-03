@@ -40,6 +40,7 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - 'What the subtitles missed' episode posts (need the owner's 3–5 scene notes per episode)
 
 ## Done
+- A, 2026-12-03: monetisation pass: Support.astro is now a card (photo, what coffees pay for, Ko-fi button, link to /from-europe/), also on /from-europe/; new FanBox.astro on idols/music posts (vote-for-this-group CTA with group photo + K-pop trip links); bridge box now only on learn/beauty.
 - A, 2026-12-03: vote page group photos (28 CC Commons photos, public/photos/cc-grp-*.webp, credits in idol-groups.json `photo` + credits box; skipped groups whose free photos show former members: nct-127, monsta-x, nmixx, shinee, bigbang). /from-europe/ is now "My Life in Europe" first (hero, Now box from src/data/now.json, kc-* snapshots, europe-series stories); Korea-trip tools moved into a closed details box.
 - A, 2026-12-03: group intro posts who-are-stray-kids + who-are-ive (EN/KO, CC photos cc-stray-kids-2026 / cc-ive-2023, official MVs); linked from vote page via idol-groups.json post.
 - A, 2026-12-03: fan vote /vote/ (EN/KO): src/data/idol-groups.json (17 boy + 17 girl groups), VotePage.astro, API `votes` table + GET/POST /api/votes (1 vote per group per voter per day, 60/day per IP). Home K-pop section links to it.

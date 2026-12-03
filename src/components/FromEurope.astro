@@ -8,6 +8,7 @@ import Base from '../layouts/Base.astro';
 import { getPosts } from '../lib/posts';
 import { href, type Lang } from '../i18n/ui';
 import PostCard from './PostCard.astro';
+import Support from './Support.astro';
 import now from '../data/now.json';
 interface Props { lang: Lang }
 const { lang } = Astro.props; const en = lang !== 'ko';
@@ -115,6 +116,8 @@ const ketaHref = live.has('korea-travel-k-eta-2027') ? href(lang, 'posts/korea-t
     <h2>{en ? '✍️ Stories from Europe' : '✍️ 유럽 이야기'}</h2>
     <div class="grid">{stories.map((p: any) => <PostCard lang={lang} post={p} />)}</div>
   </section>}
+
+  <Support lang={lang} compact />
 
   <details class="fe-tools">
   <summary>{en ? '🧳 Going to Korea from Europe? Flights, time difference, money, plugs & K-ETA' : '🧳 유럽에서 한국 가요? 항공편·시차·환율·플러그·K-ETA'}</summary>
