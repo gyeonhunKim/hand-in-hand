@@ -1,6 +1,6 @@
 """Editorial cover image for every post and language: public/covers/<slug>-<lang>.jpg (1200x675).
 Used on post cards and as the social-share image. Run before `npm run build`."""
-import pathlib, re, shutil, sys
+import json, pathlib, re, shutil, sys
 from PIL import Image, ImageDraw, ImageFont
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -18,6 +18,64 @@ LABEL = {'en': {'dramas': 'K-DRAMAS', 'beauty': 'K-BEAUTY', 'idols': 'IDOLS', 'm
 EMOJI_RE = re.compile('[\U0001F000-\U0001FAFF☀-➿️]')
 
 def font(p, s): return ImageFont.truetype(p, s)
+
+THUMB_PHOTOS = json.loads((ROOT / 'src/data/thumb-photos.json').read_text())
+CREDITS = json.loads((ROOT / 'src/data/kto-credits.json').read_text())
+
+def short_title(fm, lang):
+    """The hook of the title for the card image: 'Top 5 Korean Café Words', 'When a Korean Mom Visits Europe'."""
+    t = EMOJI_RE.sub('', fm['title']).strip()
+    head, sep, tail = t.partition(':')
+    if sep and re.search(r'#\d+$', head.strip()): t = tail
+    elif sep: t = head
+    t = re.split(r' [—–-] |\(|（', t)[0]
+    if lang == 'en': t = re.sub(r'\s+(by|from) a Korean.*$', '', t, flags=re.I)
+    else: t = re.sub(r'^.{0,14}?(에게|이) (알려 주는|설명하는|설명해 주는|추천하는|짜 주는) ', '', t)
+    if '?' in t: t = t[:t.index('?') + 1]
+    return t.strip(' ,.')
+
+def photo_for(fm, slug):
+    """A licensed photo for the card: the post's own KTO/kc photo image, else the hand-picked one."""
+    img = fm.get('image', '')
+    key = re.match(r'/photos/((?:kto|kc)-[a-z0-9-]+)\.webp$', img)
+    key = key.group(1) if key else THUMB_PHOTOS.get(slug)
+    p = ROOT / 'public/photos' / f'{key}.webp' if key else None
+    return (p, key) if p and p.exists() else (None, None)
+
+def credit(key, lang):
+    if not key.startswith('kto-') or key[4:] not in CREDITS: return ''
+    by = CREDITS[key[4:]]['by']
+    return f'사진: 한국관광공사 / {by} (공공누리 제1유형)' if lang == 'ko' else f'Photo: Korea Tourism Organization / {by} (KOGL Type 1)'
+
+def fit(d, text, sizes, width, max_lines):
+    for size in sizes:
+        f = font(BLACK, size); lines = wrap(d, text, f, width)
+        if len(lines) <= max_lines and all(d.textlength(l, font=f) <= width for l in lines): return f, size, lines
+    return f, size, lines[:max_lines]
+
+def pill(d, x, y, text):
+    f = font(BOLD, 26); w = d.textlength(text, font=f)
+    d.rounded_rectangle((x, y, x + w + 40, y + 48), 24, fill=(255, 92, 120))
+    d.text((x + 20, y + 24), text, font=f, fill='white', anchor='lm')
+
+def photo_thumb(fm, lang, cat, photo, key, out):
+    """Card image: the photo, darkened at the bottom, with the title's hook and the Korean keyword."""
+    im = Image.open(photo).convert('RGB')
+    s = max(W / im.width, H / im.height); im = im.resize((round(im.width * s), round(im.height * s)), Image.LANCZOS)
+    l, t = (im.width - W) // 2, (im.height - H) // 2; im = im.crop((l, t, l + W, t + H))
+    shade = Image.linear_gradient('L').resize((W, H)).point(lambda v: int(240 * max(0, (v / 255 - .3) / .7) ** 1.2))
+    im = Image.composite(Image.new('RGB', (W, H), (8, 8, 16)), im, shade)
+    d = ImageDraw.Draw(im)
+    pill(d, 56, 52, LABEL['en' if lang != 'ko' else 'ko'][cat])
+    kw = keywords(fm, lang, cat)
+    main, sub = short_title(fm, lang), (kw if lang != 'ko' else '')  # Korean cards: the title says it all
+    f, size, lines = fit(d, main, (100, 90, 80, 72, 64), W - 130, 2)
+    lh = int(size * 1.15); y = H - 120 - lh * len(lines)
+    for ln in lines: d.text((60, y), ln, font=f, fill='white'); y += lh
+    d.text((62, H - 100), sub, font=font(BOLD, 40), fill=(255, 196, 208))
+    c = credit(key, lang)
+    if c: d.text((W - 24, H - 22), c, font=font(SEMI, 18), fill=(220, 220, 228), anchor='rs')
+    im.save(out, 'JPEG', quality=84, optimize=True)
 
 def front(md):
     m = re.match(r'---\n(.*?)\n---', md, re.S); out = {}
@@ -57,6 +115,9 @@ def cover(fm, lang, out, thumb=False):
         en = en if len(en) <= 46 else en[:44].rsplit(' ', 1)[0] + '…'
         keyart(out, out.stem, keywords(fm, lang, cat), en, 'K-Drama', W=W, H=H); return
     lang = lang if lang in LABEL else 'en'  # extra languages use the English section labels
+    if thumb:
+        photo, key = photo_for(fm, out.name.rsplit('-', 2)[0] if out.name.endswith('-card.jpg') else '')
+        if photo: photo_thumb(fm, lang, cat, photo, key, out); return
     c1, c2 = PAL.get(cat, PAL['learn'])
     im = Image.new('RGB', (W, H)); px = im.load()
     for y in range(H):
@@ -70,13 +131,19 @@ def cover(fm, lang, out, thumb=False):
     if not thumb:
         d.rectangle((70, 70, 76, 108), fill=(255, 92, 120))
         d.text((92, 89), f"KCHINGU  ·  {LABEL[lang][cat]}", font=font(BOLD, 26), fill=(255, 255, 255), anchor='lm')
-    if thumb:  # card image: the post's own Korean keyword(s), clean and centred (the card shows the title text itself)
-        big = keywords(fm, lang, cat)
-        for size in (150, 130, 112, 96, 84, 72, 62):
-            f = font(BLACK, size)
-            if d.textlength(big, font=f) <= W - 200: break
-        d.text((W // 2, H // 2 + 10), big, font=f, fill=(255, 255, 255), anchor='mm')
-        d.text((W // 2, H // 2 + 10 + size // 2 + 50), LABEL['en'][cat], font=font(BOLD, 28), fill=(255, 190, 200), anchor='mm')
+    if thumb:  # card image (no photo): the title's hook in English, the Korean keyword big and faint behind it
+        kw = keywords(fm, lang, cat)
+        d.text((W + 30, H // 2), kw.split(' · ')[0], font=font(BLACK, 330), fill=tuple(min(255, v + 14) for v in c2), anchor='rm')
+        try:
+            st = Image.open(ROOT / 'public/stickers' / f"{fm.get('sticker', 'hanguk')}.webp").convert('RGBA'); st.thumbnail((210, 210))
+            im.paste(st, (W - 270, 56), st)
+        except Exception: pass
+        pill(d, 64, 60, LABEL['en' if lang != 'ko' else 'ko'][cat])
+        main, sub = short_title(fm, lang), (kw if lang != 'ko' else '')  # Korean cards: the title says it all
+        f, size, lines = fit(d, main, (104, 92, 82, 72, 64), W - 360, 3)
+        lh = int(size * 1.15); y = H // 2 - (lh * len(lines) + 60) // 2 + 30
+        for ln in lines: d.text((66, y), ln, font=f, fill='white'); y += lh
+        d.text((68, y + 18), sub, font=font(BOLD, 42), fill=(255, 196, 208))
         im.save(out, 'JPEG', quality=84, optimize=True); return
     ko = {'dramas': '드라마', 'beauty': '뷰티', 'idols': '아이돌', 'music': '음악', 'learn': '한국어', 'travel': '여행', 'top5': '5'}.get(cat, '한')
     d.text((W + 30, H // 2 - 20), ko, font=font(BLACK, 360), fill=tuple(min(255, v + 12) for v in c2), anchor='rm')
@@ -104,7 +171,7 @@ def main():
             continue
         for name, thumb in ((f'{slug}-{lang}.jpg', False), (f'{slug}-{lang}-card.jpg', True)):
             out = outdir / name
-            if out.exists() and out.stat().st_mtime > md.stat().st_mtime and '--force' not in sys.argv: continue
+            if out.exists() and out.stat().st_mtime > max(md.stat().st_mtime, pathlib.Path(__file__).stat().st_mtime) and '--force' not in sys.argv: continue
             fm = front(md.read_text()); fm['_body'] = md.read_text().split('---', 2)[-1]
             cover(fm, lang, out, thumb); n += 1
     print(f'covers: {n} made')

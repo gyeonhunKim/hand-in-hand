@@ -8,7 +8,9 @@ const { lang, post, badge } = Astro.props; const t = ui[lang]; const d = post.da
 const slug = postSlug(post.id);
 const contentLang = post.id.split('/')[1];
 const gen = `covers/${slug}-${contentLang}-card.jpg`;
-const cover = localCover(d.image, lang) ?? (fs.existsSync(path.join(process.cwd(), 'public', gen)) ? `${import.meta.env.BASE_URL}${gen}` : null);
+const genUrl = fs.existsSync(path.join(process.cwd(), 'public', gen)) ? `${import.meta.env.BASE_URL}${gen}` : null;
+// KTO / own photos get the generated card (photo + title hook); key art and infographics are shown as they are.
+const cover = (/^\/photos\/(kto|kc)-/.test(d.image ?? '') && genUrl) || (localCover(d.image, lang) ?? genUrl);
 const now = process.env.SITE_NOW ? new Date(process.env.SITE_NOW) : new Date();
 const isNew = now.getTime() - d.pubDate.getTime() < 3 * 86_400_000;
 const isUpdated = !isNew && d.updatedDate && now.getTime() - d.updatedDate.getTime() < 7 * 86_400_000;
