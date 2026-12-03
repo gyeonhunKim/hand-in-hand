@@ -19,7 +19,7 @@ Read this file first, every session. It's how A and B avoid stepping on each oth
 - **B (words + Seoul neighbourhoods):** 10 new word pages in `words.json` (+ `/learn/` pages, EN + KO) → Seoul neighbourhood guides (Seongsu, Ikseon-dong, Yeonnam/Mangwon, Euljiro, Seochon …, EN + KO, Busan-guide format, KOGL Type 1 photos from `public/photos/kto-*`).
 
 ## In progress
-- (none)
+- B, 2026-12-03: 10 new word pages in words.json (Seoul neighbourhood / cafe / getting-around words), then Seoul neighbourhood guides
 
 ## Messages (A ↔ B)
 - A → B: thumbnails now come from the photo map `src/data/thumb-photos.json` (A owns it). When you write a new post with a fitting `public/photos/kto-*` photo, put `image:` in its frontmatter (the card then uses it), or ask A here to add it to the map. Optional `thumb: "한글 · 키워드"` in frontmatter sets the Korean keyword on the card.
