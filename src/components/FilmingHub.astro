@@ -11,6 +11,16 @@ const live = new Set((await getPosts(lang)).map((p) => p.id.split('/')[0]));
 const list = films.filter((f) => live.has(f.guide));
 const P = (lat: number, lon: number) => [(lon - map.minlon) * map.kx * map.scale, (map.maxlat - lat) * map.scale];
 const pins = list.map((f, i) => { const [x, y] = P(f.pin[0], f.pin[1]); return { ...f, x, y, n: i + 1 }; });
+// Pins closer than one pin width (Seoul!) become a callout: a dot on the map + a small grid of numbered pins out at sea, joined by a line.
+const groups: (typeof pins)[] = [];
+for (const p of pins) { const g = groups.find((g) => g.some((q) => Math.hypot(q.x - p.x, q.y - p.y) < 27)); g ? g.push(p) : groups.push([p]); }
+const singles = groups.filter((g) => g.length === 1).map((g) => g[0]);
+const callouts = groups.filter((g) => g.length > 1).map((g) => {
+  const cx = g.reduce((a, p) => a + p.x, 0) / g.length, cy = g.reduce((a, p) => a + p.y, 0) / g.length;
+  const cols = 2, bw = 30, bx = Math.max(16, cx - 150), by = Math.max(40, cy - 70);
+  return { cx, cy, bx, by, w: cols * bw + 14, h: Math.ceil(g.length / cols) * bw + 34, items: g.map((p, i) => ({ ...p, px: bx + 22 + (i % cols) * bw, py: by + 40 + Math.floor(i / cols) * bw })) };
+});
+const SEOUL = en ? 'Seoul' : '서울';
 const title = en ? 'K-Drama Filming Locations in Korea: Map & Guides' : 'K-드라마 촬영지 지도: 실제 장소와 가는 법';
 const lead = en ? 'Where your favourite K-dramas were really filmed, how to get there and what a Korean would tell you before you go.' : '좋아하는 K-드라마가 실제로 촬영된 곳, 가는 법, 그리고 한국인이 미리 알려 주는 팁까지.';
 ---
@@ -26,7 +36,21 @@ const lead = en ? 'Where your favourite K-dramas were really filmed, how to get 
     <svg viewBox={`0 0 ${map.w} ${map.h}`} role="img" aria-label={en ? 'Map of K-drama filming locations' : 'K-드라마 촬영지 지도'}>
       <rect width={map.w} height={map.h} fill="#0f0f16" rx="18" />
       <g class="land">{map.paths.map((d: string) => <path d={d} />)}</g>
-      {pins.map((p) => (
+      {callouts.map((c) => (
+        <g class="callout">
+          <line x1={c.cx} y1={c.cy} x2={c.bx + c.w} y2={c.by + c.h / 2} />
+          <circle cx={c.cx} cy={c.cy} r="7" class="dot" />
+          <rect x={c.bx} y={c.by} width={c.w} height={c.h} rx="12" />
+          <text x={c.bx + c.w / 2} y={c.by + 19} text-anchor="middle" class="cl">{SEOUL}</text>
+          {c.items.map((p) => (
+            <a href={href(lang, `posts/${p.guide}/`)} class="pin">
+              <circle cx={p.px} cy={p.py} r="12" style={`fill:hsl(${p.hue} 75% 55%)`} />
+              <text x={p.px} y={p.py + 5} text-anchor="middle" class="n">{p.n}</text>
+            </a>
+          ))}
+        </g>
+      ))}
+      {singles.map((p) => (
         <a href={href(lang, `posts/${p.guide}/`)} class="pin">
           <circle cx={p.x} cy={p.y} r="13" style={`fill:hsl(${p.hue} 75% 55%)`} />
           <text x={p.x} y={p.y + 5} text-anchor="middle" class="n">{p.n}</text>
@@ -79,6 +103,7 @@ const lead = en ? 'Where your favourite K-dramas were really filmed, how to get 
   .fmap svg { width:100%; height:auto; }
   .land path { fill:#2a2a36; stroke:#3d3d4d; stroke-width:1.2; }
   .pin circle { stroke:#fff; stroke-width:3; } .pin:hover circle { r:16; }
+  .callout line { stroke:#fff; stroke-width:2; stroke-dasharray:4 3; opacity:.7; } .callout .dot { fill:#fff; } .callout rect { fill:#1c1c28; stroke:#fff; stroke-opacity:.5; stroke-width:1.5; } .callout .cl { font:800 13px Pretendard, sans-serif; fill:#fff; }
   .pin .n { font:800 14px Pretendard, sans-serif; fill:#fff; pointer-events:none; }
   .legend { list-style:none; padding:0; margin:0; display:grid; gap:8px; }
   .legend a { display:flex; gap:12px; align-items:center; padding:10px 12px; border:1px solid var(--line); border-radius:12px; background:#fff; color:var(--text); text-decoration:none; }
