@@ -40,7 +40,7 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - 'What the subtitles missed' episode posts (need the owner's 3–5 scene notes per episode)
 
 ## Done
-- A, 2026-12-03: vote photos added for ive (cc-ive-2023), nmixx (2023), shinee (2018, 4 members), bigbang (G-Dragon 2025, `photo.who`), nct-127 (Yuta 2025). monsta-x still missing (Commons rate-limited; candidate File:Monsta_X.jpg, Annariel 85, CC BY-SA 4.0, June 2022, check member count).
+- A, 2026-12-03: vote photos added for ive (cc-ive-2023), nmixx (2023), shinee (2018, 4 members), bigbang (G-Dragon 2025, `photo.who`), nct-127 (Yuta 2025). monsta-x: GDA 2019 photo (owner OK with former members in dated photos; still avoid convicted ex-members: no group photos with Seungri or Taeil).
 - A, 2026-12-03: monetisation pass: Support.astro is now a card (photo, what coffees pay for, Ko-fi button, link to /from-europe/), also on /from-europe/; new FanBox.astro on idols/music posts (vote-for-this-group CTA with group photo + K-pop trip links); bridge box now only on learn/beauty.
 - A, 2026-12-03: vote page group photos (28 CC Commons photos, public/photos/cc-grp-*.webp, credits in idol-groups.json `photo` + credits box; skipped groups whose free photos show former members: nct-127, monsta-x, nmixx, shinee, bigbang). /from-europe/ is now "My Life in Europe" first (hero, Now box from src/data/now.json, kc-* snapshots, europe-series stories); Korea-trip tools moved into a closed details box.
 - A, 2026-12-03: group intro posts who-are-stray-kids + who-are-ive (EN/KO, CC photos cc-stray-kids-2026 / cc-ive-2023, official MVs); linked from vote page via idol-groups.json post.

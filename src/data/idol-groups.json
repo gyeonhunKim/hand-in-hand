@@ -190,7 +190,15 @@
       "name": "MONSTA X",
       "ko": "몬스타엑스",
       "fandom": "MONBEBE",
-      "debut": 2015
+      "debut": 2015,
+      "photo": {
+        "src": "/photos/cc-grp-monsta-x.webp",
+        "author": "Newsen [뉴스엔 김기태 기자]",
+        "file": "https://commons.wikimedia.org/wiki/File:MonstaX_in_Golden_Disc_Awards_2019.jpg",
+        "licence": "CC BY 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "year": "2019"
+      }
     },
     {
       "id": "exo",
