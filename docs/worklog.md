@@ -40,6 +40,7 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - 'What the subtitles missed' episode posts (need the owner's 3–5 scene notes per episode)
 
 ## Done
+- A, 2026-12-03: owner decision: no es/id/vi translations for now; EN (+KO) only.
 - A, 2026-12-03: post kpop-concerts-southeast-asia-2027 (BTS Dec SEA, BIGBANG KL, ENHYPEN JKT/SG, TXT KL/JKT, Taeyeon BKK); cross-linked with USA post.
 - A, 2026-12-03: posts kpop-concerts-usa-2027 (TXT May 2027, KPDH Jun–Aug 2027) and korean-memes-explained (10 memes); thumbs added.
 - A, 2026-12-03: word pages bridge box now points to K-pop fan trip / concert stay posts; new post aespa-europe-tour-2027-where-to-stay + stays.json cities london/manchester/milan/barcelona/paris.
