@@ -123,6 +123,9 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [{ ...jsonLdPost, '
       </section>
     )}
     {fallback && <p class="fallback">🌐 {NOTE[lang]}</p>}
+    {filmKey && (
+      <a class="hubcta top" href={`${href(lang, 'trip-planner/')}?d=${filmKey}`}>🗺️ <span><strong>{lang === 'ko' ? '이 촬영지들로 무료 여행 일정 만들기' : 'Turn these locations into a free trip plan'}</strong><small>{lang === 'ko' ? '하루하루 코스 · 한국어 택시 카드 · 방문 스탬프' : 'Day-by-day route · Korean taxi cards · collect stamps'}</small></span> →</a>
+    )}
     <div class="bodygrid">
       <div class="content" lang={contentLang}><Content /></div>
       <aside class="side"><TopWeek lang={lang} variant="side" /></aside>
@@ -179,7 +182,7 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [{ ...jsonLdPost, '
       </section>
     )}
     {filmKey && (
-      <a class="hubcta" href={`${href(lang, 'trip-planner/')}?d=${filmKey}`}>🗺️ <span><strong>{lang === 'ko' ? '이 드라마로 여행 일정 짜기' : 'Plan a trip around this drama'}</strong><small>{lang === 'ko' ? '다른 드라마도 추가하면 하루하루 코스와 한국어 택시 카드가 나와요' : 'Add more dramas and get a day-by-day route with taxi cards in Korean'}</small></span> →</a>
+      <a class="hubcta" href={`${href(lang, 'trip-planner/')}?d=${filmKey}`}>🗺️ <span><strong>{lang === 'ko' ? '이 드라마로 여행 일정 짜기' : 'Plan a trip around this drama'}</strong><small>{lang === 'ko' ? '다른 드라마도 추가하면 하루하루 코스와 한국어 택시 카드가 나와요' : 'Add more dramas and get a day-by-day route with taxi cards in Korean and stamps for every spot you visit'}</small></span> →</a>
     )}
     {['dramas', 'idols', 'music'].includes(d.category) && (
       <a class="hubcta" href={href(lang, 'filming-locations/')}>🎬 <span><strong>{lang === 'ko' ? 'K-드라마 실제 촬영지 지도' : 'Visit the real K-drama filming locations'}</strong><small>{lang === 'ko' ? '도깨비, 선재 업고 튀어, 눈물의 여왕… 주소와 가는 법' : 'Goblin, Lovely Runner, Queen of Tears… addresses and how to get there'}</small></span> →</a>

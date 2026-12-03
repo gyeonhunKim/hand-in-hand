@@ -31,6 +31,8 @@ const pick = (f: (d: any) => boolean, n = 3) => posts.filter((p) => f(p.data)).s
 const travel = pick((d) => d.category === 'travel' && d.series !== 'europe');
 const top5 = pick((d) => d.series === 'top5');
 const local = pick((d) => d.series === 'local');
+const _liveSlugs = new Set(posts.map((p: any) => p.id.split('/')[0]));
+const heroDramas = ['goblin', 'tangerines', 'hometown', 'queen', 'lovely', 'cloy'].map((k) => (films as any[]).find((f) => f.key === k)).filter((f: any) => f && _liveSlugs.has(f.guide));
 const reviews = (await getTitles(lang)).slice(0, 3);
 const liveSlugs = new Set(posts.map((p) => p.id.split('/')[0]));
 const filming = films.filter((f) => liveSlugs.has(f.guide)).slice(0, 6);
@@ -65,12 +67,19 @@ for (const r of await getTitles(lang)) index[href(lang, `title/${r.id.split('/')
     <h1>{en ? <>Travel the Korea you saw in <span class="nw">K-dramas</span></> : <><span class="nw">K-드라마</span> 속 한국, <span class="nw">직접 가 보기</span></>}</h1>
     <p class="lead">{en ? 'Your Korean friend for the trip: filming locations, local tips and smart trip tools, built by a Korean developer in Budapest.' : '한국 가는 외국인 친구를 위한 한국인 친구. 부다페스트 사는 한국인 개발자가 촬영지, 현지 꿀팁, 여행 도구를 만들어요.'}</p>
     <p class="timeline" data-timeline></p>
+    <a class="bigcta" href={href(lang, 'trip-planner/')}>{en ? 'Build my free K-drama trip →' : '무료 K-드라마 여행 일정 만들기 →'}</a>
+    <p class="cta-note">{en ? 'No sign-up · Free itinerary · Taxi cards in Korean · Tips from a Korean' : '가입 없음 · 무료 일정 · 한국어 택시 카드 · 한국인 꿀팁'}</p>
+    <p class="dq">{en ? 'Which drama made you fall in love with Korea?' : '어떤 드라마 때문에 한국에 가고 싶어졌어요?'}</p>
+    <div class="dchips">
+      {heroDramas.map((f: any) => <a href={href(lang, `trip-planner/?d=${f.key}`)}>{en ? f.en : f.ko}</a>)}
+      <a class="more" href={href(lang, 'trip-planner/')}>{en ? 'More →' : '더 보기 →'}</a>
+    </div>
     <div class="cta">
-      <a class="btn" href={href(lang, 'filming-locations/')}>🎬 {t.topics.filming}</a>
-      <a class="btn ghost" href={href(lang, 'topics/travel/')}>{t.topics.travel}</a>
+      <a class="btn ghost" href={href(lang, 'filming-locations/')}>🎬 {t.topics.filming}</a>
       <a class="btn ghost" href={href(lang, 'seoul/')}>🏙️ {en ? 'Seoul' : '서울'}</a>
       <a class="btn ghost" href={href(lang, 'busan/')}>🌊 {en ? 'Busan' : '부산'}</a>
       <a class="btn ghost" href={href(lang, 'jeju/')}>🍊 {en ? 'Jeju' : '제주'}</a>
+      <a class="btn ghost" href={href(lang, 'local/')}>🧭 {t.topics.local}</a>
       <a class="btn ghost" href={href(lang, 'show-korean/')}>📱 {en ? 'Korean cards to show' : '보여 주는 한국어 카드'}</a>
       <a class="btn ghost" href={href(lang, 'from-europe/')}>🇪🇺 {en ? 'Coming from Europe?' : '유럽에서 오는 친구'}</a>
     </div>
@@ -224,6 +233,14 @@ for (const r of await getTitles(lang)) index[href(lang, `title/${r.id.split('/')
   .hi { font-weight:800; color: var(--accent); margin:0; letter-spacing:.03em; font-size:.88rem; }
   .hero h1 { margin: 8px 0 12px; font-size: clamp(2rem, 5vw, 3rem); }
   .lead { color: var(--muted); font-size:1.08rem; margin:0; }
+  .bigcta { display:inline-block; margin-top:20px; background: var(--accent); color:#fff; text-decoration:none; font-weight:900; font-size:1.15rem; padding:15px 26px; border-radius:14px; box-shadow: 0 6px 18px rgba(230,57,90,.28); }
+  .bigcta:hover { filter: brightness(1.05); }
+  .cta-note { margin:8px 0 0; font-size:.85rem; color: var(--muted); }
+  .dq { margin:22px 0 8px; font-weight:800; }
+  .dchips { display:flex; flex-wrap:wrap; gap:8px; }
+  .dchips a { background:#fff; border:2px solid var(--line); border-radius:999px; padding:7px 14px; font-weight:700; color: var(--text); text-decoration:none; font-size:.92rem; }
+  .dchips a:hover { border-color: var(--accent); color: var(--accent); }
+  .dchips a.more { border-style:dashed; color: var(--muted); }
   .cta { display:flex; gap:8px; flex-wrap:wrap; margin-top:20px; }
   .btn { background: var(--text); color:#fff; text-decoration:none; font-weight:700; padding:10px 16px; border-radius:8px; font-size:.95rem; }
   .btn.ghost { background:#fff; color: var(--text); border:1px solid var(--line); }
