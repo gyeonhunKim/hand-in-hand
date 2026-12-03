@@ -1,17 +1,21 @@
 ---
-title: "Lee Young-ji's Talk Show \"차린건 쥐뿔도 없지만\" Explained: The Funny Title, the Format and the Korean You'll Hear"
-description: "Why do K-pop idols love going on rapper Lee Young-ji's YouTube talk show? A Korean explains the show (차쥐뿔), what its title really means, why Koreans love it, and the Korean words and drinking-table phrases you'll hear in every episode."
+title: "Lee Young-ji's No Prepare (차쥐뿔) Ended: What the Show Was, the Final Season and the Korean You'll Hear"
+description: "Lee Young-ji's YouTube talk show 차린건 쥐뿔도 없지만 (No Prepare / Nothing Much Prepared) ended in September 2026 after four years. A Korean explains the show, its funny title, the final-season guests, the goodbye donation and the Korean words you hear in every episode."
 category: music
 sticker: bubbletea
 thumb: "차쥐뿔 · 이영지"
-pubDate: 2026-12-06T09:00:00Z
+pubDate: 2026-12-03T12:20:00Z
 words: [banmal, jinjja, daebak, somaek]
 sources:
+  - { title: "allkpop: Nothing Much Prepared ends after four years with a 100 million won donation", url: "https://www.allkpop.com/article/2026/09/lee-young-jis-nothing-much-prepared-ends-after-four-years-with-100-million-krw74000-usd-donation" }
+  - { title: "Tenasia: Lee Young-ji thanks 4.04 million subscribers ahead of the new season (April 2026)", url: "https://www.tenasia.com/entertainment/2026041782104" }
   - { title: "Star News: Lee Young-ji's talk show returns, first guest BLACKPINK's Lisa", url: "https://www.starnewskorea.com/broadcast-show/2024/08/09/2024080919034170802" }
   - { title: "Tenasia: Lisa on the first episode of the new season", url: "https://www.tenasia.co.kr/article/2024080947714" }
   - { title: "Sportskeeda: Lee Young-ji, first female winner of Show Me the Money", url: "https://sportskeeda.com/pop-culture/meet-rapper-lee-young-ji-4-facts-first-female-winner-show-me-the-money-must-know" }
 ---
 If you watch K-pop content on YouTube, you've probably seen an idol sitting at a small table with a loud, very funny young woman, laughing until they cry. That's rapper **Lee Young-ji** (이영지) and her talk show **"차린건 쥐뿔도 없지만"**, which Koreans shorten to **차쥐뿔** (*cha-jwi-ppul*). Here's what it is and why Koreans love it. 🍻
+
+> **2026 update:** the show **ended on 4 September 2026** with a final video, "Goodbye, My Old Friends", after about four years. The episodes stay on the channel, so you can still watch every one.
 
 ## Who is Lee Young-ji?
 - A rapper who won **High School Rapper 3** (2019) as a teenager.
@@ -29,6 +33,12 @@ Lee Young-ji's first show was called **"차린건 없지만"** ("I haven't prepa
 - No script feeling, no strict questions: just a conversation that goes wherever it goes.
 - The new season opened in **August 2024** with **BLACKPINK's LISA** as the first guest, a perfect episode to start with.
 
+## 2026: the last season and the goodbye
+- In **April 2026** Lee Young-ji announced a new season, thanking the channel's **4.04 million subscribers**, and asked fans to suggest guests.
+- Guests in that final season included **aespa's Ningning, figure skater Cha Jun-hwan, Park Ji-hoon, ILLIT's Wonhee, ENHYPEN's Jungwon, actor Shin Min-a and SEVENTEEN's Mingyu**.
+- The final video went up on **4 September 2026**, looking back at past guests, and she said goodbye with a **100 million won donation** (about 74,000 USD).
+- Over the years the table hosted everyone from **BTS's Jin** to **BLACKPINK** and **aespa**, plus international guests like actor **Kentaro Sakaguchi** and singer **Tyla**.
+
 ## Why Koreans love it
 Here's my view as a Korean: on most TV shows, idols are careful and polished. At Lee Young-ji's table, they **relax**. She's younger than many guests but treats them with the same mix of respect and teasing that Korean friends use, and her laugh is contagious. Viewers feel they're sitting at the table too. It's also a window into Korean **drinking-table culture** (술자리), where people open up.
 
@@ -43,7 +53,9 @@ Here's my view as a Korean: on most TV shows, idols are careful and polished. At
 Want the honorifics behind all this? 👉 [Oppa, unnie, -ssi: Korean honorifics explained](/posts/korean-honorifics-oppa-unnie-ssi/)
 
 ## How to watch
-Episodes are on Lee Young-ji's **official YouTube channel**, usually with English subtitles. Start with an idol you already like, then try a guest you don't know: the conversation is the fun part. Subtitles can't catch every joke, and that's exactly what our upcoming **"What the subtitles missed"** posts will explain.
+The show has ended, but the episodes are still on its **official YouTube channel**, usually with English subtitles. Start with an idol you already like, then try a guest you don't know: the conversation is the fun part. Subtitles can't catch every joke; the phrases above help.
+
+Missing it already? 👉 [Korean YouTube talk shows to watch next](/posts/korean-youtube-talk-shows-2026/)
 
 <div class="kcorner">
 
