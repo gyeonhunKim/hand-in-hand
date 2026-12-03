@@ -29,6 +29,6 @@ My vote? **찍먹**, crispy forever. But the best compromise is pouring sauce on
 
 <div class="kcorner">
 
-**부먹** = 부어 먹기 (pour and eat). **찍먹** = 찍어 먹기 (dip and eat). Koreans now use **~파** (*pa*, "team") for any side: **나는 찍먹파!** = I'm Team Dip!
+**부먹** = 부어 먹기 (pour and eat). **찍먹** = 찍어 먹기 (dip and eat). Koreans now use **\~파** (*pa*, "team") for any side: **나는 찍먹파!** = I'm Team Dip!
 
 </div>

@@ -8,16 +8,16 @@ pubDate: 2026-12-03T12:20:00Z
 ---
 **애교** (*aegyo*) = acting extra cute: a baby voice, pouting, little gestures. Idols get asked to do it on variety shows, and fans love watching them suffer through it. 🥺
 
-> Quick answer: aegyo is playful cuteness, mostly between couples, close friends and siblings, or idols and fans. Classic examples: **뿌잉뿌잉** (fists on cheeks), stretching words with **~잉**, and calling **오빠~** in a sing-song voice.
+> Quick answer: aegyo is playful cuteness, mostly between couples, close friends and siblings, or idols and fans. Classic examples: **뿌잉뿌잉** (fists on cheeks), stretching words with **\~잉**, and calling **오빠\~** in a sing-song voice.
 
 ## <span class="num">1</span> 뿌잉뿌잉 (ppuing ppuing)
 A nonsense cute sound with fists twisting on your cheeks. The most classic (and most cringe) aegyo.
 
-## <span class="num">2</span> 잉~ (ing~)
-A whiny "hmm~" at the end of a sentence. **배고파잉~** = I'm hungry~ **안 돼잉~** = Nooo~
+## <span class="num">2</span> 잉\~ (ing\~)
+A whiny "hmm\~" at the end of a sentence. **배고파잉\~** = I'm hungry\~ **안 돼잉\~** = Nooo\~
 
-## <span class="num">3</span> 오빠~ / 언니~ (with a long tone)
-Calling someone sweetly to ask for something: **오빠~ 이거 사 줘~** (Buy me this~). Every K-drama younger sibling does it. What these words really mean 👉 [oppa, unnie and ssi explained](/posts/korean-honorifics-oppa-unnie-ssi/)
+## <span class="num">3</span> 오빠\~ / 언니\~ (with a long tone)
+Calling someone sweetly to ask for something: **오빠\~ 이거 사 줘\~** (Buy me this\~). Every K-drama younger sibling does it. What these words really mean 👉 [oppa, unnie and ssi explained](/posts/korean-honorifics-oppa-unnie-ssi/)
 
 ## <span class="num">4</span> 귀여운 척 (gwiyeoun cheok)
 "Pretending to be cute". What friends say when you do aegyo: **귀여운 척하지 마!** = Stop acting cute! 

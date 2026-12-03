@@ -36,6 +36,6 @@ pubDate: 2026-12-03T12:20:00Z
 
 <div class="kcorner">
 
-외국인 친구에게: **하나, 둘, 셋!** 다음엔 **김치~**. **사진 찍어 주실 수 있어요?** = Could you take a photo for us?
+외국인 친구에게: **하나, 둘, 셋!** 다음엔 **김치\~**. **사진 찍어 주실 수 있어요?** = Could you take a photo for us?
 
 </div>

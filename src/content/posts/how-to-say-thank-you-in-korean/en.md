@@ -41,7 +41,7 @@ Koreans rarely say a word-for-word "you're welcome". Instead:
 - **아니에요** (*anieyo*) = "Not at all." The most common answer.
 - **별말씀을요** (*byeolmalsseumeullyo*) = "Don't mention it." Polite.
 - **천만에요** (*cheonmaneyo*) = "You're welcome." Textbook Korean; correct, but sounds a bit stiff.
-- With friends: **뭘~** (*mwol*, "what for~").
+- With friends: **뭘\~** (*mwol*, "what for\~").
 
 ## Thank you on a trip
 

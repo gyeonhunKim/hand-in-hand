@@ -46,7 +46,7 @@ On a packed Seoul subway, a quiet **잠시만요** gets people to let you off. M
 ## How Koreans answer
 - **괜찮아요** (*gwaenchanayo*) = "It's okay." The most common reply.
 - **아니에요** = "No, it's fine."
-- With friends: **괜찮아~** or **됐어** (forget it).
+- With friends: **괜찮아\~** or **됐어** (forget it).
 
 ## The bow
 A short nod or small bow with 죄송합니다 makes it sincere. For a bigger mistake, a deeper bow. Bumping someone lightly in a crowd? Most Koreans won't say anything, and that's not rude: it's a crowded city. More on bowing 👉 [Korean greetings](/posts/korean-greetings-beyond-annyeong/) · [gestures](/posts/korean-finger-heart-and-gestures/)

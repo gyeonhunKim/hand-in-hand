@@ -19,7 +19,7 @@ In Korea, liking or hating **mint chocolate** (민트초코, *minteu choko*, or 
 "It tastes like eating chocolate after brushing your teeth. Why would anyone do that?"
 
 ## Why it's a Korean thing
-Mint chocolate became a meme online, and Koreans love picking a **team** (~파). It's a safe, funny debate: perfect small talk with a Korean friend or a coworker.
+Mint chocolate became a meme online, and Koreans love picking a **team** (\~파). It's a safe, funny debate: perfect small talk with a Korean friend or a coworker.
 
 <div class="localtip">
 

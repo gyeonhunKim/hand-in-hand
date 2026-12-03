@@ -45,12 +45,12 @@ When you tap out and change to another bus or the subway within **30 minutes** (
 
 | Route | Best option | Time (approx.) |
 |---|---|---|
-| Seoul → Busan | KTX (Seoul Station) / SRT (Suseo) | ~2.5 h |
-| Seoul → Busan | Express bus | ~4–4.5 h |
-| Seoul → Gyeongju | KTX to Gyeongju Station | ~2 h |
-| Seoul → Gangneung | KTX (Seoul or Cheongnyangni) | ~2 h |
-| Seoul → Jeonju | KTX | ~1.5–2 h |
-| Seoul → Jeju | Flight from Gimpo | ~1 h |
+| Seoul → Busan | KTX (Seoul Station) / SRT (Suseo) | \~2.5 h |
+| Seoul → Busan | Express bus | \~4–4.5 h |
+| Seoul → Gyeongju | KTX to Gyeongju Station | \~2 h |
+| Seoul → Gangneung | KTX (Seoul or Cheongnyangni) | \~2 h |
+| Seoul → Jeonju | KTX | \~1.5–2 h |
+| Seoul → Jeju | Flight from Gimpo | \~1 h |
 
 - **KTX** (Korail) is the high-speed train from **Seoul Station** and **Yongsan**. 👉 [How to book KTX tickets as a foreigner](/posts/how-to-book-ktx-foreigner/)
 - **SRT** is a separate high-speed train from **Suseo** in south-east Seoul, handy if you stay in Gangnam. The **KORAIL PASS does not cover SRT**.

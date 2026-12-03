@@ -23,7 +23,7 @@ pubDate: 2026-12-02T08:25:00Z
 |---|---|---|---|
 | **클래식 코스** | 도깨비, 이태원 클라쓰, 우영우, 선재 업고 튀어 | 약 4일 | [일정 열기 →](/ko/trip-planner/?d=goblin,itaewon,woo,lovely) |
 | **바다 드라마 코스** | 도깨비, 스물다섯 스물하나, 갯마을 차차차, 더 글로리 | 약 5일 | [일정 열기 →](/ko/trip-planner/?d=goblin,2521,hometown,glory) |
-| **서울만 코스** | 이태원 클라쓰, 기생충, 빈센조, 오징어 게임 | 2~3일 | [일정 열기 →](/ko/trip-planner/?d=itaewon,parasite,vincenzo,squid) |
+| **서울만 코스** | 이태원 클라쓰, 기생충, 빈센조, 오징어 게임 | 2\~3일 | [일정 열기 →](/ko/trip-planner/?d=itaewon,parasite,vincenzo,squid) |
 
 드라마를 체크하거나 빼면 코스가 바로 바뀌어요. 다 짜면 **일정 공유**를 눌러 친구에게 보내세요.
 

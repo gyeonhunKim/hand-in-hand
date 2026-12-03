@@ -51,7 +51,7 @@ A small **nod or slight bow** goes with 안녕하세요, especially to older peo
 
 ## On the phone and in texts
 - **여보세요?** (*yeoboseyo?*) = Hello? (only on the phone)
-- Texts: **안뇽** (cute 안녕), **ㅎㅇ** (just the consonants, like "hi"), **ㅂㅂ** (bye bye), **수고~** (casual "good work").
+- Texts: **안뇽** (cute 안녕), **ㅎㅇ** (just the consonants, like "hi"), **ㅂㅂ** (bye bye), **수고\~** (casual "good work").
 
 ## Holiday greetings
 - New Year and Seollal: **새해 복 많이 받으세요!** (*saehae bok mani badeuseyo*, receive lots of luck in the new year)

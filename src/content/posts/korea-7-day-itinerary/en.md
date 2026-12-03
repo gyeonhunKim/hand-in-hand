@@ -25,10 +25,10 @@ One week, three cities, no stress. This is the route I'd plan for a friend's fir
 | 1 | Seoul | Arrive, Gwangjang Market dinner | Seoul |
 | 2 | Seoul | Gyeongbokgung, Bukchon, Insadong, N Seoul Tower at sunset | Seoul |
 | 3 | Seoul | Seongsu or a DMZ tour, Hongdae, Han River picnic | Seoul |
-| 4 | → Gyeongju | KTX (~2 h), royal tombs, Cheomseongdae, Wolji Pond at night | Gyeongju |
-| 5 | Gyeongju → Busan | Bulguksa in the morning, KTX to Busan (~30 min), Gwangalli at night | Busan |
+| 4 | → Gyeongju | KTX (\~2 h), royal tombs, Cheomseongdae, Wolji Pond at night | Gyeongju |
+| 5 | Gyeongju → Busan | Bulguksa in the morning, KTX to Busan (\~30 min), Gwangalli at night | Busan |
 | 6 | Busan | Gamcheon, Jagalchi Market, Haeundae, Blueline Park | Busan |
-| 7 | Busan → home | Haedong Yonggungsa, fly out of Gimhae (or KTX back to Seoul, ~2.5 h) | |
+| 7 | Busan → home | Haedong Yonggungsa, fly out of Gimhae (or KTX back to Seoul, \~2.5 h) | |
 
 ## Getting in, around and out
 

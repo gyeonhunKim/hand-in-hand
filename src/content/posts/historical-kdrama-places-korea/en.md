@@ -18,9 +18,9 @@ In Korea we call historical dramas **사극** (*sageuk*): kings, queens, court i
 |---|---|---|---|
 | **Gyeongbokgung** | Real palace | Central Seoul | The classic, free in hanbok |
 | **Changdeokgung & Secret Garden** | Real palace (UNESCO) | Central Seoul | The most beautiful palace |
-| **Mungyeong Saejae Open Set** | Drama set | ~2 hours | Where *Kingdom* and many sageuk were filmed |
-| **Korean Folk Village** | Recreated village | ~1 hour | Joseon village life, shows |
-| **Suwon Hwaseong** | Real fortress (UNESCO) | ~1 hour | Fortress walls and a royal villa |
+| **Mungyeong Saejae Open Set** | Drama set | \~2 hours | Where *Kingdom* and many sageuk were filmed |
+| **Korean Folk Village** | Recreated village | \~1 hour | Joseon village life, shows |
+| **Suwon Hwaseong** | Real fortress (UNESCO) | \~1 hour | Fortress walls and a royal villa |
 
 ## 1. Gyeongbokgung: the king’s main palace
 

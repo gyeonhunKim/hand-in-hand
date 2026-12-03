@@ -31,7 +31,7 @@ pubDate: 2026-12-01T10:58:00Z
 
 **Lukas:** *(bowing a little too much)* **처음 뵙겠습니다!** *(Nice to meet you, very polite)*
 
-**Dad:** *(surprised, smiling)* 오~ 한국어 잘하네!
+**Dad:** *(surprised, smiling)* 오\~ 한국어 잘하네!
 
 **Mom:** *(already in the kitchen)* 앉아, 앉아! 밥 먹자!
 

@@ -17,7 +17,7 @@ Two questions I get from Asian friends planning a trip: "Will I face racism in E
 ## What I've actually heard
 
 ### 1. A kid on a kick scooter: "Ni hao!"
-Walking down the street, a **young kid on a kick scooter** rode past and shouted "ni hao~" in a mocking voice. Not a greeting: the kind of thing you throw at someone and laugh.
+Walking down the street, a **young kid on a kick scooter** rode past and shouted "ni hao\~" in a mocking voice. Not a greeting: the kind of thing you throw at someone and laugh.
 
 ### 2. Germany, a group of young people: "Ching chang chong"
 In **Germany**, a **group of young people** said "ching chang chong" at me. It mimics Chinese sounds to mock Asian people. There's nothing ambiguous about it: it's a **racist slur**.

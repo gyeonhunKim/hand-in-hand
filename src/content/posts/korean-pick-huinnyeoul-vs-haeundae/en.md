@@ -55,7 +55,7 @@ Huinnyeoul is a **village where people live**. Keep your voice down, don't peek 
 |---|---|
 | **Nampo-dong** | Closest: Jagalchi, Gamcheon, buses to Yeongdo |
 | **Seomyeon** | Central subway hub, food and nightlife |
-| **Haeundae** | The beach base; Yeongdo is a longer ride (~1 hour) |
+| **Haeundae** | The beach base; Yeongdo is a longer ride (\~1 hour) |
 
 👉 [Busan travel guide: where to stay](/posts/busan-travel-guide/)
 

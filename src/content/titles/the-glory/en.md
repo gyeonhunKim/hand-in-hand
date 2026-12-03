@@ -40,7 +40,7 @@ It was released in two parts (December 2022 and March 2023), and both went to th
 **학교폭력** (*hakgyo pokryeok*), shortened to **학폭** (*hakpok*), school violence, is a huge topic in Korea. After the drama, many people spoke about their own experiences, and stories about celebrities' school days made headlines.
 
 ## The meme
-**"브라보! 멋지다 연진아!"** (*Bravo! Meotjida Yeonjin-a!*, "Bravo! Great job, Yeon-jin!") Dong-eun keeps talking to her bully, **Yeon-jin**, in her mind. Koreans started saying "**연진아~**" (*Yeonjin-a*) in every sarcastic situation.
+**"브라보! 멋지다 연진아!"** (*Bravo! Meotjida Yeonjin-a!*, "Bravo! Great job, Yeon-jin!") Dong-eun keeps talking to her bully, **Yeon-jin**, in her mind. Koreans started saying "**연진아\~**" (*Yeonjin-a*) in every sarcastic situation.
 
 ## Filming locations you can visit
 Much of it was shot in **Cheongju**, a calm city in the middle of Korea, about 1.5 hours from Seoul, with more scenes on the east coast near **Gangneung**.

@@ -9,7 +9,7 @@ pubDate: 2026-12-02T07:30:00Z
 When my European friends visit Korea, they send me the same surprised messages: "Why is there a button on the table?" "Where are all the bins?" Here are the 12 things that surprise Europeans most, and the reasons behind them. 🇰🇷
 
 ## 1. A call button on the restaurant table
-Press it and someone comes: **"네~!"** No waving, no waiting. It's not rude to call staff in Korea; it's how it works. If there's no button, say **여기요!** (*yeogiyo*, excuse me!).
+Press it and someone comes: **"네\~!"** No waving, no waiting. It's not rude to call staff in Korea; it's how it works. If there's no button, say **여기요!** (*yeogiyo*, excuse me!).
 
 ## 2. Scissors for meat (and noodles)
 At Korean BBQ, staff cut meat with **kitchen scissors** right at your table, and they'll cut cold noodles too. Faster than a knife, and totally normal.

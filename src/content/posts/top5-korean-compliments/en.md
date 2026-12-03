@@ -44,10 +44,10 @@ Not sure which to use? Polite is always safe 👉 [Korean honorifics explained](
 - **한국어 잘하시네요!** = Your Korean is good! You'll hear this after saying one word. 😄
 
 ## How Koreans react
-Koreans often reply with **아니에요~** (*anieyo*, "No no~"). It's modesty, not disagreement. Just smile and compliment them again.
+Koreans often reply with **아니에요\~** (*anieyo*, "No no\~"). It's modesty, not disagreement. Just smile and compliment them again.
 
 <div class="kcorner">
 
-**감사합니다!** (*gamsahamnida*) is a perfect answer when someone compliments you. Or play it cool: **알아요~** (*arayo*, "I know~") 😎 with friends only.
+**감사합니다!** (*gamsahamnida*) is a perfect answer when someone compliments you. Or play it cool: **알아요\~** (*arayo*, "I know\~") 😎 with friends only.
 
 </div>

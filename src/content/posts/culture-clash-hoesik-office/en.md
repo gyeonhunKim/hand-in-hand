@@ -41,7 +41,7 @@ pubDate: 2026-12-06T05:20:00Z
 
 **Clara:** *(remembering YouTube)* Two hands… turn my head… **건배!**
 
-**Everyone:** 오~~~!
+**Everyone:** 오\~\~\~!
 
 ---
 

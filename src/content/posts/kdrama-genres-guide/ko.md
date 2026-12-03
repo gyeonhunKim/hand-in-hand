@@ -7,7 +7,7 @@ pubDate: 2026-12-03T12:20:00Z
 ---
 다음에 볼 K-드라마를 고르는 외국인 친구에게 장르부터 알려 주세요. 📺 한국 사람들이 쓰는 짧은 장르 단어를 알면 한국 리뷰와 추천이 확 이해돼요.
 
-> 짧게: **로코** = rom-com, **사극** = historical, **막장** = outrageous melodrama, **장르물** = thriller, **학원물** = school. 단어 뒤 **-물**은 "~장르".
+> 짧게: **로코** = rom-com, **사극** = historical, **막장** = outrageous melodrama, **장르물** = thriller, **학원물** = school. 단어 뒤 **-물**은 "\~장르".
 
 ## 한눈에
 
@@ -44,7 +44,7 @@ pubDate: 2026-12-03T12:20:00Z
 출생의 비밀, 기억상실, 복수, 김치 싸대기. 저녁에 할머니가 보시는 긴 주말 드라마. 👉 [K-드라마 클리셰](/ko/posts/kdrama-cliches-explained/)
 
 ## 요일
-**월화, 수목, 금토, 주말** 드라마. 보통 12~16부, 주말 가족극은 50부 이상, OTT 오리지널은 6~12부.
+**월화, 수목, 금토, 주말** 드라마. 보통 12\~16부, 주말 가족극은 50부 이상, OTT 오리지널은 6\~12부.
 
 ## 촬영지로 떠나기
 👉 [서울 K-드라마 촬영지](/ko/posts/seoul-kdrama-filming-locations/) · [전체 촬영지](/ko/filming-locations/)

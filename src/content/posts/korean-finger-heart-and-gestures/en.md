@@ -45,6 +45,6 @@ Even better in hanbok at a palace 👉 [hanbok guide](/posts/hanbok-guide/)
 
 <div class="kcorner">
 
-Photographer says **하나, 둘, 셋!** (*hana, dul, set*) = One, two, three! Then **김치~** is the Korean "cheese". **사진 찍어 주실 수 있어요?** = Could you take a photo for us?
+Photographer says **하나, 둘, 셋!** (*hana, dul, set*) = One, two, three! Then **김치\~** is the Korean "cheese". **사진 찍어 주실 수 있어요?** = Could you take a photo for us?
 
 </div>

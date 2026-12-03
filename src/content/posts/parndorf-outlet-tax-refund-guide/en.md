@@ -21,8 +21,8 @@ sources:
 | | |
 |---|---|
 | **Where** | Parndorf, Burgenland, Austria, near the A4 motorway |
-| **From Vienna** | Shuttle from the State Opera, ~30–40 min; also train to Parndorf + local bus, or car |
-| **From Budapest** | Official shuttle on set days (e.g. Fridays and holiday dates); Flixbus; ~2–2.5 hours by car |
+| **From Vienna** | Shuttle from the State Opera, \~30–40 min; also train to Parndorf + local bus, or car |
+| **From Budapest** | Official shuttle on set days (e.g. Fridays and holiday dates); Flixbus; \~2–2.5 hours by car |
 | **Hours** | Mon–Fri 9:00–21:00, Sat 9:00–18:00, **closed Sunday** (special hours around holidays) |
 | **Tax refund** | Non-EU residents, over €75 per receipt, customs stamp when leaving the EU |
 | **Time needed** | Half a day minimum; a full day if you're serious |
@@ -32,7 +32,7 @@ Shuttle times and holiday hours change often, so check the official "Plan your v
 ## Getting there
 - **From Vienna:** the outlet's shuttle leaves from the **State Opera** (Staatsoper) several times a day on weekdays, with fixed return times. Book ahead in high season.
 - **From Budapest:** there's an official shuttle on specific days (recently Fridays and holiday dates), plus Flixbus options. By car it's around 2 hours via the M1/A4; you cross the border without stopping.
-- **From Bratislava:** very close (~40 minutes); shuttles run on some dates.
+- **From Bratislava:** very close (\~40 minutes); shuttles run on some dates.
 - **Remember: closed on Sundays.** Austria's shops close on Sunday, so don't plan Parndorf for your Sunday in Vienna.
 
 ## Tax-free refund: who can get it

@@ -18,10 +18,10 @@ Many first-time visitors to Europe head west. Living in Budapest, the route I re
 
 | Leg | Time | Note |
 |---|---|---|
-| Budapest → Vienna | ~2 h 40 min | Direct Railjet/EuroCity |
-| Vienna → Bratislava | ~1 h | Easy as a day trip too |
-| Bratislava → Prague | from ~4 h 20 min | Direct trains |
-| (Alt) Vienna → Prague | ~4 h | If you skip Bratislava |
+| Budapest → Vienna | \~2 h 40 min | Direct Railjet/EuroCity |
+| Vienna → Bratislava | \~1 h | Easy as a day trip too |
+| Bratislava → Prague | from \~4 h 20 min | Direct trains |
+| (Alt) Vienna → Prague | \~4 h | If you skip Bratislava |
 
 Times and fares vary by train. **Check** the national rail apps (MÁV, ÖBB, ČD and others).
 

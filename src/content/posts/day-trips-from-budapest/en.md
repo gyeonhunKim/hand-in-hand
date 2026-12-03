@@ -18,11 +18,11 @@ Staying in Budapest for more than two or three days? Take one day out of the cit
 
 | Place | Getting there (roughly) | Best for |
 |---|---|---|
-| **Szentendre** | HÉV suburban train, ~40 min | Half a day, pretty lanes |
+| **Szentendre** | HÉV suburban train, \~40 min | Half a day, pretty lanes |
 | **Visegrád** | Train/bus, boats in summer | Danube Bend views |
 | **Esztergom** | Train, a little over 1 h | Basilica, walk into Slovakia |
 | **Gödöllő** | HÉV | Empress Sisi's palace |
-| **Eger** | Train, ~2 h | Castle and wine |
+| **Eger** | Train, \~2 h | Castle and wine |
 | **Balaton** | Train, 1.5–3 h depending on the town | Summer lake |
 
 Check times and tickets in the **MÁV app**.

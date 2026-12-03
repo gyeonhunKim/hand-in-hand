@@ -49,7 +49,7 @@ Ulthera is the famous focused-ultrasound lifting treatment. Many people like the
 
 | Treatment | What it is | Rough price |
 |---|---|---|
-| **Rejuran** (리쥬란) | Injections for skin texture and "skin healing" | ~₩180,000–450,000 |
+| **Rejuran** (리쥬란) | Injections for skin texture and "skin healing" | \~₩180,000–450,000 |
 | **Pico toning** (피코토닝) | Laser for dull skin and pigmentation, usually several sessions | varies a lot |
 | **Aqua peel** (아쿠아필) | Cleansing peel, a cheap first try | low |
 

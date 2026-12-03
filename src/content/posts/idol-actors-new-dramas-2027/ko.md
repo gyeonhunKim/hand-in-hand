@@ -21,7 +21,7 @@ sources:
 <a class="yt" href="https://www.youtube.com/results?search_query=Portraits+of+Delusion+Disney%2B+official+trailer" data-artist="Suzy" data-song="Portraits of Delusion" data-hue="330"></a>
 
 ## 설현 (AOA) · 탄타라 · 넷플릭스, 2026년 12월 11일
-송혜교, 공유와 함께 1960~80년대 연예계 드라마에 나와요. 아이돌 출신이 한국 대중가요의 탄생 이야기에 나온다니 딱 맞는 캐스팅이죠. 👉 [탄타라 총정리](/ko/posts/tantara-netflix-guide/)
+송혜교, 공유와 함께 1960\~80년대 연예계 드라마에 나와요. 아이돌 출신이 한국 대중가요의 탄생 이야기에 나온다니 딱 맞는 캐스팅이죠. 👉 [탄타라 총정리](/ko/posts/tantara-netflix-guide/)
 <a class="yt" href="https://www.youtube.com/results?search_query=Tantara+Netflix+official+trailer" data-artist="Seolhyun" data-song="Tantara" data-hue="35"></a>
 
 ## 2027년 공개 예정 (보도 기준)

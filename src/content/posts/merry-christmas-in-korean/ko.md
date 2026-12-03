@@ -66,7 +66,7 @@ pubDate: 2026-12-03T11:15:00Z
 - 그리고 11월 말부터 모든 카페에서 머라이어 캐리.
 
 ## 한국에서 크리스마스를 보낸다면
-밤에는 **영하 5~10도** 👉 [한국 겨울 여행](/ko/posts/korea-winter-travel-guide/), 크리스마스 주말은 커플들로 호텔이 금방 차니 일찍 예약하라고 하세요. 👉 [서울 숙소 어디가 좋을까](/ko/posts/where-to-stay-in-seoul/)
+밤에는 **영하 5\~10도** 👉 [한국 겨울 여행](/ko/posts/korea-winter-travel-guide/), 크리스마스 주말은 커플들로 호텔이 금방 차니 일찍 예약하라고 하세요. 👉 [서울 숙소 어디가 좋을까](/ko/posts/where-to-stay-in-seoul/)
 
 <div class="kcorner">
 

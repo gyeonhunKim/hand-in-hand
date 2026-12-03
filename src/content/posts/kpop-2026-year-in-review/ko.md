@@ -45,7 +45,7 @@ sources:
 
 ## 6. 에이티즈, 리센느, 에스파 등
 - **에이티즈**는 *GOLDEN HOUR : Part.5*로 올해 가장 많이 팔린 앨범 목록에 이름을 올렸어요.
-- **리센느**는 5~9월 멜론의 새 글로벌-K 차트(한국·중국·일본 통합)에서 가장 자주 1위를 했어요.
+- **리센느**는 5\~9월 멜론의 새 글로벌-K 차트(한국·중국·일본 통합)에서 가장 자주 1위를 했어요.
 - **에스파, 르세라핌, 라이즈, 있지**도 이 차트 1위를 찍었어요.
 
 <a class="yt" href="https://www.youtube.com/results?search_query=ATEEZ+GOLDEN+HOUR+Part.5+official+MV" data-artist="ATEEZ" data-song="GOLDEN HOUR : Part.5" data-hue="20"></a>
