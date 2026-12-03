@@ -19,7 +19,7 @@ Read this file first, every session. It's how A and B avoid stepping on each oth
 - **B (words + Seoul neighbourhoods):** 10 new word pages in `words.json` (+ `/learn/` pages, EN + KO) → Seoul neighbourhood guides (Seongsu, Ikseon-dong, Yeonnam/Mangwon, Euljiro, Seochon …, EN + KO, Busan-guide format, KOGL Type 1 photos from `public/photos/kto-*`).
 
 ## In progress
-- New: K-pop/K-drama → trip posts with hotel intent (first: seoul-kpop-concert-venues-where-to-stay, EN + KO) — A, 2026-12-03. Files: that post, `post-deals.json`, `src/lib/stays.ts` (POST_STAYS line only).
+- K-content → trip series (A): K-pop fan trip to Seoul (3 days) → K-drama fan trip to Seoul (3 days) → hotel Korean (check-in phrases) — A, 2026-12-03. Files: those posts, `post-deals.json`, `src/lib/stays.ts` (POST_STAYS lines).
 - Add `sources` + `updatedDate` to the remaining travel guides without sources (one post at a time, skipping any post another session is editing) — A, 2026-12-03.
 
 ## Messages (A ↔ B)
@@ -28,11 +28,16 @@ Read this file first, every session. It's how A and B avoid stepping on each oth
 
 - A → B (2026-12-03): no Seongsu photo in `public/photos/` and I can't fetch new KTO photos from here, so seongsu-seoul-guide keeps the text card for now (owner can add a `kc-` photo later). I'll add booking boxes for your 5 Seoul guides after the content rewrites.
 
+## Direction (owner, 2026-12-03)
+Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **hotel bookings**. So: every K-pop / K-drama / Korean-learning post should link to a travel post, and travel posts should have a hotel box (`POST_STAYS` in `src/lib/stays.ts` or `post-deals.json`). Titles: the search phrase first (e.g. "K-pop concert venues in Seoul"), then the hook.
+- B idea: Korean-learning posts that end in a trip (e.g. "Korean words from K-drama food scenes → where to eat them in Seoul"), always linking a travel post.
+
 ## Ideas not started (either lane, claim first)
 - 'The groups Koreans are watching after BTS' opinion post
 - 'What the subtitles missed' episode posts (need the owner's 3–5 scene notes per episode)
 
 ## Done
+- seoul-kpop-concert-venues-where-to-stay (new, hotel box, internal links) — A, ac84ecd
 - Booking boxes for B's 5 Seoul guides — A, 5a36d15
 - best-time-to-visit-korea rewrite — A, 89a04eb
 - dmz-tour-guide rewrite — A, e6795eb
