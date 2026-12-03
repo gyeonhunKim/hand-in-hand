@@ -9,9 +9,12 @@ interface Props { lang: Lang; word: any }
 const { lang, word } = Astro.props; const t = ui[lang]; const w = word.data;
 const shows = (await getTitles(lang)).filter((e) => w.from.includes(slugOf(e.id)));
 const related = (await getCollection('words')).filter((x) => x.id !== word.id && x.data.from.some((f: string) => w.from.includes(f))).slice(0, 6);
+const rom = w.romanization.split(' ')[0]; const Rom = rom.charAt(0).toUpperCase() + rom.slice(1);
 const title = lang !== 'ko'
-  ? `What does ${w.korean} (${w.romanization.split(' ')[0]}) mean in Korean?`
-  : `${w.korean} 뜻과 쓰임새`;
+  ? `${Rom} (${w.korean}) meaning in Korean: ${w.meaning.en}`
+  : `${w.korean} 뜻과 쓰임새: ${w.meaning.ko}`;
+// Guides that use this word in their Korean corner, so a word-meaning visitor can go deeper.
+const guides = (await getCollection('posts')).filter((p: any) => p.id.endsWith(lang !== 'ko' ? '/en' : '/ko') && (p.data.words ?? []).includes(word.id) && !p.data.draft && p.data.pubDate <= new Date()).slice(0, 4);
 const jsonLd = {
   '@context': 'https://schema.org', '@type': 'DefinedTerm', name: w.korean, alternateName: w.romanization,
   description: w.meaning[lang], inDefinedTermSet: { '@type': 'DefinedTermSet', name: `${SITE_NAME} — ${t.learnTitle}` },
@@ -30,6 +33,11 @@ const jsonLd = {
       <p>{w.example.en}</p>
     </div>
   )}
+  {guides.length > 0 && (
+    <section><h2>{lang !== 'ko' ? 'Read more' : '더 읽어 보기'}</h2>
+      <ul>{guides.map((g: any) => <li><a href={href(lang, `posts/${g.id.split('/')[0]}/`)}>{g.data.title}</a></li>)}</ul>
+    </section>
+  )}
   {shows.length > 0 && (
     <section><h2>{t.heardIn}</h2>
       <ul>{shows.map((s) => <li><a href={href(lang, `title/${slugOf(s.id)}/`)}>{s.data.title}</a></li>)}</ul>
@@ -40,6 +48,10 @@ const jsonLd = {
       <div class="grid">{related.map((r) => <WordCard lang={lang} word={r} />)}</div>
     </section>
   )}
+  <aside class="bridge">
+    <p class="bt">{lang !== 'ko' ? '✈️ Thinking of visiting Korea?' : '✈️ 한국 여행도 생각 중이라면'}</p>
+    <p><a href={href(lang, 'filming-locations/')}>{lang !== 'ko' ? 'K-drama filming locations' : 'K-드라마 촬영지'}</a> · <a href={href(lang, 'trip-planner/')}>{lang !== 'ko' ? 'Trip planner' : '여행 플래너'}</a> · <a href={href(lang, 'festivals/')}>{lang !== 'ko' ? 'Festivals in Korea' : '한국 축제'}</a></p>
+  </aside>
   <SpeakScript />
 </Base>
 <style>
@@ -50,5 +62,7 @@ const jsonLd = {
   .ex-ko { font-size:1.3rem; font-weight:700; margin-bottom:0; }
   .rom { color: var(--lilac); font-weight:600; margin: 2px 0; }
   .say { background:var(--accent-soft); color:var(--accent); border:0; border-radius:999px; padding:2px 8px; cursor:pointer; }
+  .bridge { margin: 28px 0; padding: 14px 18px; border-radius: 14px; background: var(--accent-soft); max-width:720px; }
+  .bridge .bt { margin: 0 0 4px; font-weight: 800; } .bridge p { margin: 0; line-height: 1.8; } .bridge a { font-weight: 700; }
   .grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap:12px; }
 </style>
