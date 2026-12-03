@@ -40,6 +40,7 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - 'What the subtitles missed' episode posts (need the owner's 3–5 scene notes per episode)
 
 ## Done
+- A, 2026-12-03: 인물 중심 글 시작: `who-is-enhypen-ni-ki`(도쿄돔·12/9 생일·생카). 공식 유튜브 영상(data-id)은 유튜브 썸네일로 표시(PostPage .yt-thumb).
 - A, 2026-12-03: 홈 단순화: 히어로 + 4개 큰 타일(한국 여행 / K-컬처 / 한국어 / 나의 유럽 생활) + "K-pop & 스타" 6개 + 새 글 3개 + 인기. 상단 메뉴도 같은 4개. 랜드마크 섹션은 홈에서 빠짐(LandmarkPicks.astro 남겨 둠, 여행 허브용).
 - A, 2026-12-03: 홈 랜드마크 우선 섹션 `LandmarkPicks.astro` (서울 / 경기·근교 / 다른 도시 탭, 장소 카드 + 등장 작품: 남산타워=케데헌·꽃남·별그대 등). 드라마 칩은 그 아래 서브로 이동, 히어로 문구 "화면 속 그 한국".
 - A, 2026-12-03: 홈 히어로 아래 4갈래 선택 카드(한국 여행 / K-컬처 / 한국어 / 유럽 사는 한국인, 각 하위 링크), 기존 고스트 버튼 줄 대체.

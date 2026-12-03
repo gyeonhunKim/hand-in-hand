@@ -234,6 +234,8 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [{ ...jsonLdPost, '
     const label = el.dataset.id ? (ko ? '공식 영상' : 'OFFICIAL VIDEO') : (ko ? '유튜브에서 보기' : 'WATCH ON YOUTUBE');
     el.innerHTML = `<span class="yt-k">K</span><span class="yt-l">${label}</span><span class="yt-a"></span><span class="yt-s"></span><span class="yt-p"></span>`;
     el.querySelector('.yt-a').textContent = el.dataset.artist || ''; el.querySelector('.yt-s').textContent = el.dataset.song || '';
+    // Official videos: show the channel's own YouTube thumbnail (served by YouTube, part of the embed) instead of our key art.
+    if (el.dataset.id && /^[\w-]{11}$/.test(el.dataset.id)) { el.classList.add('yt-thumb'); el.style.backgroundImage = `linear-gradient(180deg, rgba(0,0,0,.15), rgba(0,0,0,.65)), url(https://i.ytimg.com/vi/${el.dataset.id}/hqdefault.jpg)`; }
     el.setAttribute('aria-label', `${el.dataset.artist} – ${el.dataset.song}`);
     if (el.tagName === 'A') { el.target = '_blank'; el.rel = 'noopener'; return; }
     el.setAttribute('role', 'button'); el.tabIndex = 0;
