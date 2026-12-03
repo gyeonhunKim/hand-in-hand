@@ -117,6 +117,17 @@ const jsonLd = {
     <StayBox lang={lang} places={POST_STAYS[slug] ?? []} />
     {lang === 'en' && <QuickAnswer slug={slug} part="faq" />}
     {d.category === 'travel' && d.series !== 'europe' && <PlanTrip lang={lang} book={!hasBooking} />}
+    {['learn', 'idols', 'music', 'beauty'].includes(d.category) && (
+      <aside class="bridge">
+        <p class="bt">{lang !== 'ko' ? '✈️ Thinking of visiting Korea?' : '✈️ 한국 여행도 생각 중이라면'}</p>
+        <p>
+          <a href={href(lang, 'filming-locations/')}>{lang !== 'ko' ? 'K-drama filming locations' : 'K-드라마 촬영지'}</a> ·
+          <a href={href(lang, 'trip-planner/')}>{lang !== 'ko' ? 'Trip planner' : '여행 플래너'}</a> ·
+          <a href={href(lang, 'festivals/')}>{lang !== 'ko' ? 'Festivals in Korea' : '한국 축제'}</a> ·
+          <a href={href(lang, 'from-europe/')}>{lang !== 'ko' ? 'From Europe' : '유럽에서 한국 가기'}</a>
+        </p>
+      </aside>
+    )}
     {d.category === 'learn' && <AffiliateBox lang={lang} group="learn" />}
     {(d.category === 'beauty' || ['what-to-buy-in-korea', 'korean-snacks-to-bring-home', 'olive-young-must-buys', 'daiso-korea-best-items', 'kpop-merch-shopping-guide'].includes(slug)) && <AffiliateBox lang={lang} group="shopping" />}
 
@@ -270,6 +281,10 @@ const jsonLd = {
   .hubcta:hover { outline:2px solid var(--accent); }
   .dates .fresh { display:inline-block; margin-left:8px; padding:1px 8px; border-radius:999px; background:#e7f8ee; color:#137a3a; font-size:.78rem; font-weight:800; }
   .lastmod { margin:22px 0 8px; font-size:.82rem; color:var(--muted); }
+  .bridge { margin: 24px 0; padding: 14px 18px; border-radius: 14px; background: var(--accent-soft); }
+  .bridge .bt { margin: 0 0 4px; font-weight: 800; }
+  .bridge p { margin: 0; line-height: 1.8; }
+  .bridge a { font-weight: 700; }
   /* Phones: get to the article faster and keep the boxes compact */
   @media (max-width: 640px) {
     .hero-image, .hero-image.wide { border-radius: 14px; margin: 12px 0; max-height: 260px; object-fit: cover; }
