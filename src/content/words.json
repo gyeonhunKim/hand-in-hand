@@ -58,7 +58,15 @@
     "from": [
       "squid-game",
       "the-devils-plan-dead-again"
-    ]
+    ],
+    "seo": {
+      "title": {
+        "en": "Hyung (형) Meaning: Why Korean Guys Call Older Men 'Hyung'"
+      },
+      "desc": {
+        "en": "Hyung or hyeong (형) means older brother, but men use it for any older man they're close to. When to say it, and how it differs from oppa, explained by a Korean."
+      }
+    }
   },
   {
     "id": "nuna",
@@ -74,7 +82,15 @@
     },
     "from": [
       "the-devils-plan-dead-again"
-    ]
+    ],
+    "seo": {
+      "title": {
+        "en": "Noona (누나) Meaning: What Korean Guys Call Older Women"
+      },
+      "desc": {
+        "en": "Noona or nuna (누나) means older sister, said by a man. When men use it and how it differs from unnie, explained by a Korean."
+      }
+    }
   },
   {
     "id": "sajangnim",
@@ -171,6 +187,14 @@
       "ko": "이거 진짜 재밌어!",
       "romanization": "igeo jinjja jaemisseo!",
       "en": "This is really fun!"
+    },
+    "seo": {
+      "title": {
+        "en": "Jinjja Meaning: How Koreans Say 'Really?' (진짜) in K-dramas"
+      },
+      "desc": {
+        "en": "Jinjja (진짜) means \"really\" or \"for real\". How to use jinjja? as a question and jinjja to make words stronger, with examples from K-dramas."
+      }
     }
   },
   {
@@ -189,6 +213,14 @@
       "ko": "우리 친구 하자!",
       "romanization": "uri chingu haja!",
       "en": "Let's be friends!"
+    },
+    "seo": {
+      "title": {
+        "en": "Chingu Meaning: Korean 'Friend' Is Not What You Think (친구)"
+      },
+      "desc": {
+        "en": "Chingu (친구) means friend, but in Korea it usually means someone born the same year as you. Why age matters so much in Korean friendships."
+      }
     }
   },
   {
@@ -249,7 +281,15 @@
     "from": [
       "top5-korean-slang-2026"
     ],
-    "level": "beginner"
+    "level": "beginner",
+    "seo": {
+      "title": {
+        "en": "ㅈㅈ (Jiji) Meaning in Korean: GG, I Give Up"
+      },
+      "desc": {
+        "en": "ㅈㅈ (jiji) is how Koreans type GG, \"good game\" or \"I give up\". Where you see it in games and chats, explained by a Korean."
+      }
+    }
   },
   {
     "id": "ajaseu",
@@ -371,7 +411,15 @@
     "from": [
       "kpop-november-2026-recap"
     ],
-    "level": "beginner"
+    "level": "beginner",
+    "seo": {
+      "title": {
+        "en": "Maknae Meaning: the Youngest Member in K-pop (막내)"
+      },
+      "desc": {
+        "en": "Maknae (막내) means the youngest member of a group, in K-pop and in Korean families and offices. How to pronounce it, with examples."
+      }
+    }
   },
   {
     "id": "aegyosal",
@@ -388,7 +436,15 @@
     "from": [
       "korean-makeup-2026"
     ],
-    "level": "beginner"
+    "level": "beginner",
+    "seo": {
+      "title": {
+        "en": "Aegyosal Meaning in English: the Under-Eye Puff Koreans Love"
+      },
+      "desc": {
+        "en": "What is aegyosal (애교살)? The small puffy line under the eyes that Koreans see as cute and youthful. What it means in English and how K-pop makeup makes it pop."
+      }
+    }
   },
   {
     "id": "mulgwang",
@@ -803,6 +859,14 @@
       "ko": "본진은 따로 있어.",
       "romanization": "bonjineun ttaro isseo.",
       "en": "I have a different main group."
+    },
+    "seo": {
+      "title": {
+        "ko": "본진 뜻: 덕질에서 '본진'과 '입덕'의 의미"
+      },
+      "desc": {
+        "ko": "본진은 가장 좋아하는 메인 그룹을 뜻하는 덕질 용어예요. 스타크래프트에서 온 말로, 쓰임새와 예문을 알려 드려요."
+      }
     }
   },
   {
@@ -854,7 +918,15 @@
     "level": "beginner",
     "from": [
       "top5-korean-texting-abbreviations"
-    ]
+    ],
+    "seo": {
+      "title": {
+        "ko": "ㄹㅇ 뜻: '리얼', 진짜라는 뜻의 초성 줄임말"
+      },
+      "desc": {
+        "ko": "ㄹㅇ은 '리얼'의 초성으로, '진짜', '인정'이라는 뜻이에요. 언제 어떻게 쓰는지 예문으로 알려 드려요."
+      }
+    }
   },
   {
     "id": "gamsa",
@@ -1916,7 +1988,15 @@
     "level": "beginner",
     "from": [
       "korean-music-award-shows-explained"
-    ]
+    ],
+    "seo": {
+      "title": {
+        "en": "Daesang Meaning: the Top Prize at K-pop Award Shows (vs Bonsang)"
+      },
+      "desc": {
+        "en": "Daesang (대상) is the grand prize, the biggest award at Korean music and drama awards. How it differs from bonsang, and why winning one matters so much to fans."
+      }
+    }
   },
   {
     "id": "bonsang",
@@ -1933,7 +2013,15 @@
     "level": "beginner",
     "from": [
       "korean-music-award-shows-explained"
-    ]
+    ],
+    "seo": {
+      "title": {
+        "en": "Bonsang Meaning: K-pop's Main Award, and How It Differs from Daesang"
+      },
+      "desc": {
+        "en": "Bonsang (본상) is the main award given to around ten artists a year at Korean award shows. What it means, how it differs from daesang, explained by a Korean."
+      }
+    }
   },
   {
     "id": "sininsang",
@@ -2125,7 +2213,15 @@
     "level": "beginner",
     "from": [
       "korean-honorifics-oppa-unnie-ssi"
-    ]
+    ],
+    "seo": {
+      "title": {
+        "en": "Oppa Meaning: What 오빠 Really Means (and Who Can Say It)"
+      },
+      "desc": {
+        "en": "Oppa (오빠) means \"older brother\", but only girls say it, to brothers, boyfriends, friends and idols. What it really means, who can say it, and how to say it right, explained by a Korean."
+      }
+    }
   },
   {
     "id": "seongji",

@@ -10,6 +10,7 @@ const { lang, word } = Astro.props; const t = ui[lang]; const w = word.data;
 const shows = (await getTitles(lang)).filter((e) => w.from.includes(slugOf(e.id)));
 const related = (await getCollection('words')).filter((x) => x.id !== word.id && x.data.from.some((f: string) => w.from.includes(f))).slice(0, 6);
 const rom = w.romanization.split(' ')[0]; const Rom = rom.charAt(0).toUpperCase() + rom.slice(1);
+const L = lang !== 'ko' ? 'en' : 'ko';
 const title = lang !== 'ko'
   ? `${Rom} (${w.korean}) meaning in Korean: ${w.meaning.en}`
   : `${w.korean} 뜻과 쓰임새: ${w.meaning.ko}`;
@@ -20,7 +21,7 @@ const jsonLd = {
   description: w.meaning[lang], inDefinedTermSet: { '@type': 'DefinedTermSet', name: `${SITE_NAME} — ${t.learnTitle}` },
 };
 ---
-<Base lang={lang} title={title} description={`${w.korean} (${w.romanization}): ${w.meaning[lang]}. ${w.explanation[lang].slice(0, 110)}…`} altPath={`learn/${word.id}/`} jsonLd={jsonLd}>
+<Base lang={lang} title={w.seo?.title?.[L] ?? title} description={w.seo?.desc?.[L] ?? `${w.korean} (${w.romanization}): ${w.meaning[lang]}. ${w.explanation[lang].slice(0, 110)}…`} altPath={`learn/${word.id}/`} jsonLd={jsonLd}>
   <p class="crumbs"><a href={href(lang, 'learn/')}>{t.learnTitle}</a></p>
   <h1>{title}</h1>
   <div class="main"><WordCard lang={lang} word={word} link={false} /></div>

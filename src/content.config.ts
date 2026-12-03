@@ -82,6 +82,8 @@ const words = defineCollection({
     example: z.object({ ko: z.string(), romanization: z.string(), en: z.string() }).optional(),
     level: z.enum(['beginner', 'intermediate']).default('beginner'),
     from: z.array(z.string()).default([]), // title or post slugs
+    // Optional search-result title/description (from Search Console: what people actually search).
+    seo: z.object({ title: z.object({ en: z.string().optional(), ko: z.string().optional() }).optional(), desc: z.object({ en: z.string().optional(), ko: z.string().optional() }).optional() }).optional(),
   }),
 });
 

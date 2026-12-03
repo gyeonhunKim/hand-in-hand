@@ -40,6 +40,7 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - 'What the subtitles missed' episode posts (need the owner's 3–5 scene notes per episode)
 
 ## Done
+- A, 2026-12-03: GSC CTR pass: words.json gets optional `seo` {title,desc}{en,ko} used by WordPage; filled for oppa, aegyosal, daesang, bonsang, hyeong, jinjja, maknae, chingu, nuna, jiji, rieol(ko), bonjin(ko). Shorter Gyeongju/Jeonju titles.
 - A, 2026-12-03: escaped every `~` in post bodies (131 files): `월~금 9~21시` was rendering as strikethrough. Rule added to CLAUDE.md.
 - A, 2026-12-03: beauty post korea-skin-clinic-treatments-guide (owner picks: Botox, LDM, Ulthera); yt cards now use own cc/art images (data-img).
 - A, 2026-12-03: people post who-is-enhypen-jungwon (EN/KO), CC BY photo cc-jungwon-2024.webp, Given-Taken MV.
