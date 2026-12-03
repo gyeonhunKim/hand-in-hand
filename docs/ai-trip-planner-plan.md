@@ -90,3 +90,10 @@ Scope (v1):
 - Later, only if the AI planner shows demand: a paid "plan checked by a Korean" option.
 - Already done / in place: keyword titles for Seoul 5 days, where to stay, KTX, eSIM, budget, mistakes,
   7 days; festival calendar; affiliate-first model (no own booking/payment, no accounts/community yet).
+
+## Languages (decided 2026-12-03)
+- No new languages now. In 1–2 months, check Search Console impressions by country; pick ONE of German or
+  French (whichever has more), not both; Japanese only if Japan shows up strongly.
+- Translate only ~20 money pages first (From Europe, Seoul/Busan/Jeju, 7-day itinerary, where to stay,
+  transport, eSIM, budget), not the whole site. The i18n setup already supports extra languages
+  (`EXTRA_LANGS`, `[lang]` routes, `extra-ui.json`).
