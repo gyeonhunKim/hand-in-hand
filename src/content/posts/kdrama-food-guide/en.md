@@ -59,6 +59,8 @@ Put it together in one day: tteokbokki at Gwangjang Market for lunch, samgyeopsa
 
 Order with confidence: 👉 [Top 5 Korean restaurant phrases](/posts/top5-korean-restaurant-phrases/)
 
+👉 The full how-to: [Korean BBQ guide](/posts/korean-bbq-guide/)
+
 <div class="kcorner">
 
 **밥 먹었어?** (*bap meogeosseo?*) = Did you eat? Koreans use it like "How are you?". The answer: **응, 먹었어!** And before eating: **잘 먹겠습니다!** (*jal meokgetseumnida*, thank you for the food).

@@ -61,6 +61,8 @@ A small **nod or slight bow** goes with 안녕하세요, especially to older peo
 ## The K-pop greeting
 Idol groups have a fixed group greeting: the leader says **"둘, 셋!"** (*dul, set!*, two, three!) and everyone says the group's slogan, then **"안녕하세요, ___입니다!"** (Hello, we are ___!). Fans can recite them all.
 
+👉 Next: [How to say thank you in Korean](/posts/how-to-say-thank-you-in-korean/) · [How to say sorry and excuse me](/posts/how-to-say-sorry-in-korean/)
+
 <div class="kcorner">
 
 **수고하셨습니다** is magic in Korean workplaces. Say it when you leave and everyone will love you. On your trip, **안녕하세요** + **감사합니다** will carry you through almost every day.

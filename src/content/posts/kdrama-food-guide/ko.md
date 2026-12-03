@@ -54,6 +54,8 @@ K-드라마 속 음식은 그냥 음식이 아니에요. 🍜 라면 한 그릇�
 ## 하루 코스로 먹기
 점심은 광장시장 떡볶이, 저녁은 을지로 삼겹살과 소주, 밤엔 한강 치맥. 👉 [서울 동네별 현지인 맛집](/ko/posts/eat-like-a-local-seoul-neighbourhoods/) · [서울 K-드라마 촬영지](/ko/posts/seoul-kdrama-filming-locations/) · [식당 한국어 TOP 5](/ko/posts/top5-korean-restaurant-phrases/)
 
+👉 고깃집 완전 정복: [고깃집 가이드](/ko/posts/korean-bbq-guide/)
+
 <div class="kcorner">
 
 외국인 친구에게: **밥 먹었어?** = How are you? (직역: Did you eat?) 대답은 **응, 먹었어!** 먹기 전엔 **잘 먹겠습니다!**

@@ -36,6 +36,8 @@ words: ["yeogiyo", "imo", "masisseoyo", "gyesan", "deol-maepge"]
 
 한국 식당은 테이블이 아니라 **입구 쪽 카운터에서 계산**하는 곳이 많아요. 카운터로 가서 이렇게 말하면 돼요. 한국에는 **팁 문화가 없어요**.
 
+👉 실전: [고깃집 가이드](/ko/posts/korean-bbq-guide/) · [감사합니다](/ko/posts/how-to-say-thank-you-in-korean/)
+
 <div class="kcorner">
 
 **주세요** = "~를 주세요". 어떤 명사든 부탁으로 바꿔 줘요. **물 주세요**, **이거 주세요**. 한 단어로 무한 활용!

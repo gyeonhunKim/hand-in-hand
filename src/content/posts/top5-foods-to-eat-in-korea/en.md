@@ -71,6 +71,8 @@ My food rules for friends visiting Korea:
 - 👉 [Top 5 restaurant phrases](/posts/top5-korean-restaurant-phrases/)
 - 👉 [Korean drinking etiquette](/posts/korean-drinking-etiquette/)
 
+👉 How to order, grill and wrap it: [Korean BBQ guide](/posts/korean-bbq-guide/)
+
 <div class="kcorner">
 
 Before eating: **잘 먹겠습니다** (*jal meokgesseumnida*). After: **잘 먹었습니다** (*jal meogeosseumnida*). And the most useful word of your trip: **맛있어요!** (*masisseoyo*) = It's delicious!

@@ -71,6 +71,8 @@ image: /photos/kto-samgyeopsal.webp
 - 👉 [식당 표현 Top 5](/ko/posts/top5-korean-restaurant-phrases/)
 - 👉 [한국 술자리 예절](/ko/posts/korean-drinking-etiquette/)
 
+👉 주문부터 쌈까지: [고깃집 가이드](/ko/posts/korean-bbq-guide/)
+
 <div class="kcorner">
 
 먹기 전에 **잘 먹겠습니다**, 먹은 후에 **잘 먹었습니다**. 그리고 여행에서 가장 유용한 말: **맛있어요!**
