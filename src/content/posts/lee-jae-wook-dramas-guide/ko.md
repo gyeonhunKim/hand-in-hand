@@ -4,8 +4,11 @@ description: "외국인 친구에게 이재욱 드라마를 추천한다면: 환
 category: dramas
 sticker: cat/party
 pubDate: 2026-12-03T12:20:00Z
+image: /photos/cc-lee-jae-wook-2024.webp
 ---
 넷플릭스 **꿀알바**를 보고 "이 배우 누구지?" 했다면, 답은 **이재욱**(1998년생). 한국 사람한테 '환혼' 하면 바로 떠오르는 배우예요. 다음에 볼 작품을 추천 순서대로 정리했어요. 🎬
+
+<figure class="photo"><img src="/photos/cc-lee-jae-wook-2024.webp" alt="2024년 7월 주얼리 브랜드 포토콜의 이재욱" width="900" height="1121" loading="eager" /><figcaption>2024년 7월 주얼리 브랜드 포토콜의 이재욱. 사진: K-POPIT 케이팝잇 / <a href="https://commons.wikimedia.org/wiki/File:Lee_Jae-wook_at_Chanel_Coco_Crush_Photocall_event.jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>
 
 ## 첫 작품: 환혼 (2022–2023)
 

@@ -4,6 +4,7 @@ description: "외국인 친구에게 에스파 닝닝(닝이줘)을 소개한다
 category: idols
 sticker: cat/party
 pubDate: 2026-12-03T12:20:00Z
+image: /photos/cc-ningning-2026.webp
 sources:
   - { title: "Wikipedia: Ningning (singer)", url: "https://en.wikipedia.org/wiki/Ningning_(singer)" }
   - { title: "코리아타임스: 에스파 멤버별 솔로곡 디지털 싱글", url: "https://www.koreatimes.co.kr/entertainment/k-pop/20260911/k-pop-girl-group-aespa-to-drop-digital-single-featuring-new-solo-pieces-from-each-member" }
@@ -12,6 +13,8 @@ sources:
   - { title: "allkpop: 차린건 쥐뿔도 없지만 4년 만에 종영", url: "https://www.allkpop.com/article/2026/09/lee-young-jis-nothing-much-prepared-ends-after-four-years-with-100-million-krw74000-usd-donation" }
 ---
 해외 에스파 팬에게 "고음은 누가?"라고 물으면 바로 **닝닝**이라고 해요. 에스파의 메인보컬이자 막내예요. 💜
+
+<figure class="photo"><img src="/photos/cc-ningning-2026.webp" alt="2026년 3월 서울 브랜드 행사의 에스파 닝닝" width="898" height="1350" loading="eager" /><figcaption>2026년 3월 서울 브랜드 행사의 닝닝. 사진: 티비텐 TV10 / <a href="https://commons.wikimedia.org/wiki/File:Ningning_at_Seoul_Discovery_Expedition_event_on_March_11,_2026_02.jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/" rel="nofollow">CC BY 4.0</a></figcaption></figure>
 
 ## 프로필
 

@@ -4,8 +4,11 @@ description: "A Korean's guide to Lee Jae-wook (이재욱) dramas: why Alchemy o
 category: dramas
 sticker: cat/party
 pubDate: 2026-12-03T12:20:00Z
+image: /photos/cc-lee-jae-wook-2024.webp
 ---
 If you just finished Netflix's **Dead-End Job** (꿀알바) and thought "who is this guy?", here's the short answer: **Lee Jae-wook** (이재욱, born 1998) is the actor Koreans picture when you say *Alchemy of Souls*. Here's what to watch next, in the order I'd recommend. 🎬
+
+<figure class="photo"><img src="/photos/cc-lee-jae-wook-2024.webp" alt="Lee Jae-wook at a jewellery brand photocall, July 2024" width="900" height="1121" loading="eager" /><figcaption>Lee Jae-wook at a jewellery brand photocall, July 2024. Photo: K-POPIT 케이팝잇 / <a href="https://commons.wikimedia.org/wiki/File:Lee_Jae-wook_at_Chanel_Coco_Crush_Photocall_event.jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>
 
 ## Start here: Alchemy of Souls (환혼, 2022–2023)
 

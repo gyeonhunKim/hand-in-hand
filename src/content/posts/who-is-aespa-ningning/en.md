@@ -4,6 +4,7 @@ description: "aespa's Ningning (닝닝, Ning Yizhuo) explained by a Korean: her 
 category: idols
 sticker: cat/party
 pubDate: 2026-12-03T12:20:00Z
+image: /photos/cc-ningning-2026.webp
 sources:
   - { title: "Wikipedia: Ningning (singer)", url: "https://en.wikipedia.org/wiki/Ningning_(singer)" }
   - { title: "Korea Times: aespa to drop digital single with new solo pieces from each member", url: "https://www.koreatimes.co.kr/entertainment/k-pop/20260911/k-pop-girl-group-aespa-to-drop-digital-single-featuring-new-solo-pieces-from-each-member" }
@@ -12,6 +13,8 @@ sources:
   - { title: "allkpop: Nothing Much Prepared ends after four years", url: "https://www.allkpop.com/article/2026/09/lee-young-jis-nothing-much-prepared-ends-after-four-years-with-100-million-krw74000-usd-donation" }
 ---
 Ask international aespa fans who carries the high notes, and the answer comes fast: **Ningning** (닝닝), the group's main vocalist and youngest member. Here's who she is. 💜
+
+<figure class="photo"><img src="/photos/cc-ningning-2026.webp" alt="aespa's Ningning at a brand event in Seoul, March 2026" width="898" height="1350" loading="eager" /><figcaption>Ningning at a brand event in Seoul, March 2026. Photo: 티비텐 TV10 / <a href="https://commons.wikimedia.org/wiki/File:Ningning_at_Seoul_Discovery_Expedition_event_on_March_11,_2026_02.jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/" rel="nofollow">CC BY 4.0</a></figcaption></figure>
 
 ## The quick profile
 
