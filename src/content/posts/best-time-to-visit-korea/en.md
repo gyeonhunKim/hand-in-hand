@@ -52,10 +52,6 @@ Temperatures are rough averages for Seoul; Busan and Jeju are milder in winter.
 - **Cherry blossoms** move north: **late March** in Jeju, Busan and Jinhae, **early April** in Seoul. The blossoms last only about a week, and the dates shift with the weather, so check the forecast that comes out in February–March.
 - **Autumn leaves** move south: the high mountains like **Seoraksan** turn in **mid-October**, Seoul in **late October to early November**, and the south (Naejangsan) in **early to mid-November**.
 
-<img class="illus wide" src="/photos/kto-jinhae-yeojwacheon.webp" alt="Yeojwacheon stream in Jinhae, the cherry blossom capital" width="680" height="453" loading="lazy" />
-
-*Yeojwacheon stream in Jinhae, the cherry blossom capital. Photo: Korea Tourism Organization / 김지호 (KOGL Type 1).*
-
 ## Things to know
 - **미세먼지** (*misemeonji*, fine dust): on some spring days the air is hazy. Koreans check an air-quality app and wear a mask on bad days. Have an indoor plan ready. 👉 [Rainy (and dusty) day in Seoul](/posts/rainy-day-seoul/)
 - **장마** (*jangma*, the rainy season): roughly late June to late July. It doesn't rain all day every day, but bring an umbrella and flexible plans.

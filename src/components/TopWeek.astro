@@ -1,33 +1,36 @@
 ---
 /** "This week's Top 5": most read posts and reviews of the last 7 days (from /api/trending), titles from the search index. Hidden until there is data. */
 import type { Lang } from '../i18n/ui';
-interface Props { lang: Lang }
-const { lang } = Astro.props;
+interface Props { lang: Lang; variant?: 'inline' | 'side'; postOnly?: boolean }
+const { lang, variant = 'inline' } = Astro.props;
 const ko = lang === 'ko';
 ---
-<section class="topweek" data-topweek hidden>
+<section class={`topweek ${variant}${Astro.props.postOnly ? " post-only" : ""}`} data-topweek hidden>
   <h2>🔥 {ko ? '이번 주 인기 TOP 5' : "This week's Top 5"}</h2>
   <ol data-topweek-list></ol>
 </section>
 <script is:inline define:vars={{ lang, ko }}>
   (function () {
-    var box = document.querySelector('[data-topweek]'); if (!box) return;
+    if (window.__kcTopWeek) return; window.__kcTopWeek = 1;
     var here = location.pathname;
     var mine = function (p) { return ko ? p.indexOf('/ko/') === 0 : p.indexOf('/ko/') !== 0; };
     var run = function () {
+      var boxes = document.querySelectorAll('[data-topweek]'); if (!boxes.length) return;
       Promise.all([
         fetch('/api/trending?days=7').then(function (r) { return r.ok ? r.json() : []; }),
         fetch('/search/' + (ko ? 'ko' : lang) + '.json').then(function (r) { return r.ok ? r.json() : []; })
       ]).then(function (res) {
         var titles = {}; res[1].forEach(function (x) { titles[x.u] = x.t; });
-        var list = box.querySelector('[data-topweek-list]');
-        res[0].filter(function (p) { return mine(p) && titles[p] && p !== here; }).slice(0, 5).forEach(function (p) {
-          var li = document.createElement('li'); var a = document.createElement('a'); a.href = p; a.textContent = titles[p]; li.append(a); list.append(li);
+        var top = res[0].filter(function (p) { return mine(p) && titles[p] && p !== here; }).slice(0, 5);
+        if (top.length < 3) return;
+        boxes.forEach(function (box) {
+          var list = box.querySelector('[data-topweek-list]');
+          top.forEach(function (p) { var li = document.createElement('li'); var a = document.createElement('a'); a.href = p; a.textContent = titles[p]; li.append(a); list.append(li); });
+          box.hidden = false;
         });
-        if (list.children.length >= 3) box.hidden = false;
       }).catch(function () {});
     };
-    if ('requestIdleCallback' in window) requestIdleCallback(run, { timeout: 2500 }); else setTimeout(run, 800);
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run); else run();
   })();
 </script>
 <style>
@@ -39,4 +42,9 @@ const ko = lang === 'ko';
   .topweek :global(li:nth-child(n+4))::before { background: #9aa0aa; }
   .topweek :global(a) { color: var(--text); text-decoration: none; line-height: 1.35; }
   .topweek :global(a:hover) { color: var(--accent); }
+  .topweek.side { margin: 0; position: sticky; top: 90px; padding: 14px 16px; }
+  .topweek.side h2 { font-size: 1.05rem; }
+  .topweek.side :global(li) { font-size: .92rem; }
+  @media (min-width: 1100px) { .topweek.inline.post-only { display: none; } }
+  @media (max-width: 1099px) { .topweek.side { display: none; } }
 </style>

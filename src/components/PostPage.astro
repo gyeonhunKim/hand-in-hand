@@ -112,7 +112,11 @@ const jsonLd = {
       </section>
     )}
     {fallback && <p class="fallback">🌐 {NOTE[lang]}</p>}
-    <div class="content" lang={contentLang}><Content /></div>
+    <div class="bodygrid">
+      <div class="content" lang={contentLang}><Content /></div>
+      <aside class="side"><TopWeek lang={lang} variant="side" /></aside>
+    </div>
+    <TopWeek lang={lang} postOnly />
     {more[1] && <a class="alsoread" href={href(lang, `posts/${postSlug(more[1].id)}/`)} hidden><small>{lang === 'ko' ? '함께 읽기' : 'Also read'}</small> {more[1].data.title} →</a>}
     {more[1] && <script is:inline>(function(){var a=document.querySelector('.alsoread');var hs=document.querySelectorAll('.content h2');if(a&&hs.length>=2){hs[Math.min(2,Math.floor(hs.length/2))].before(a);a.hidden=false}})();</script>}
     <LocalPicks lang={lang} regions={localRegions} />
@@ -124,7 +128,6 @@ const jsonLd = {
         <div class="grid">{more.map((p) => <PostCard lang={lang} post={p} />)}</div>
       </section>
     )}
-    <TopWeek lang={lang} />
     {lang === 'en' && <QuickAnswer slug={slug} part="faq" />}
     {d.category === 'travel' && d.series !== 'europe' && <PlanTrip lang={lang} book={!hasBooking} />}
     {['learn', 'idols', 'music', 'beauty'].includes(d.category) && (
@@ -257,6 +260,9 @@ const jsonLd = {
   .phead h1 { margin: 6px 0; }
   .cat { font-weight:800; font-size:.8rem; text-transform:uppercase; letter-spacing:.06em; text-decoration:none; }
   .content { max-width: 720px; font-size: 1.07rem; }
+  .bodygrid { display:block; }
+  .bodygrid > .side { display:none; }
+  @media (min-width: 1100px) { .bodygrid { display:grid; grid-template-columns: minmax(0, 720px) 270px; gap: 36px; align-items: start; } .bodygrid > .side { display:block; position: sticky; top: 90px; } }
   .content :global(.poll) { background:#fff; border:2px solid var(--line); border-radius:18px; padding:16px; margin:20px 0; }
   .content :global(.poll .pq) { font-weight:800; font-size:1.1rem; margin:0 0 12px; text-align:center; }
   .content :global(.poll .pbtns) { display:grid; grid-template-columns:1fr auto 1fr; gap:10px; align-items:center; }

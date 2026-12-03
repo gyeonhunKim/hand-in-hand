@@ -29,10 +29,6 @@ image: /photos/kto-yeouido-cherry.webp
 
 ## 명소
 
-<img class="illus wide" src="/photos/kto-jinhae-yeojwacheon.webp" alt="Yeojwacheon stream in Jinhae, the cherry blossom capital" width="680" height="453" loading="lazy" />
-
-*벚꽃 도시 진해의 여좌천. 사진: 한국관광공사 / 김지호 (공공누리 제1유형).*
-
 - **서울 여의도 윤중로**: 국회 옆 벚꽃길의 정석, 봄꽃 축제도 열려요.
 - **서울 석촌호수**: 롯데월드타워를 배경으로 호수를 둘러싼 벚꽃.
 - **진해**(부산 근처): 한국에서 가장 유명한 벚꽃 축제 **군항제**. 여좌천과 경화역 철길이 유명해요.

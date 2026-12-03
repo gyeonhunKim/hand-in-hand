@@ -29,10 +29,6 @@ Each tree is at its best for only **about a week**, and one rainy, windy day can
 
 ## Best spots
 
-<img class="illus wide" src="/photos/kto-jinhae-yeojwacheon.webp" alt="Yeojwacheon stream in Jinhae, the cherry blossom capital" width="680" height="453" loading="lazy" />
-
-*Yeojwacheon stream in Jinhae, the cherry blossom capital. Photo: Korea Tourism Organization / 김지호 (KOGL Type 1).*
-
 - **Yeouido, Seoul** (여의도 윤중로): the classic avenue of cherry trees by the National Assembly, with a spring festival.
 - **Seokchon Lake, Seoul** (석촌호수): blossoms around a lake with Lotte World Tower behind them.
 - **Jinhae** (진해), near Busan: Korea's most famous cherry blossom festival (**군항제**), with the Yeojwacheon stream and the Gyeonghwa station railway.
