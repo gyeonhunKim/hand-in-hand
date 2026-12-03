@@ -121,6 +121,19 @@ app.MapPost("/api/hit", (HitIn input, HttpContext http) =>
 
 app.MapGet("/api/admin/stats", (HttpRequest req, int? days) => IsAdmin(req) ? Results.Ok(db.Stats(Math.Clamp(days ?? 30, 1, 365))) : Results.Unauthorized());
 
+// Fan polls (/vote/): one vote per person, group and day; totals are public.
+string IpKey(HttpContext http) => Convert.ToHexString(SHA256.HashData(Encoding.UTF8.GetBytes($"{salt}|{http.Connection.RemoteIpAddress}")))[..32];
+app.MapGet("/api/votes", (string board, HttpContext http) =>
+    !Rules.Boards.Contains(board) ? Results.BadRequest() :
+    Results.Ok(new { counts = db.VoteCounts(board), today = db.VotedToday(board, Voter(http)) }));
+app.MapPost("/api/votes", (VoteIn input, HttpContext http) =>
+{
+    if (!Rules.Boards.Contains(input.Board) || !Rules.ItemPattern.IsMatch(input.Item ?? "")) return Results.BadRequest();
+    if (db.IpVotesToday(IpKey(http)) >= 60) return Results.StatusCode(429); // simple anti-spam per network
+    db.AddVote(input.Board, input.Item!, Voter(http), IpKey(http));
+    return Results.Ok(new { counts = db.VoteCounts(input.Board), today = db.VotedToday(input.Board, Voter(http)) });
+});
+
 // Most loved pages (reactions + comments), for the "popular" box on the home page.
 app.MapGet("/api/popular", (int? limit) => Results.Ok(db.Popular(Math.Clamp(limit ?? 6, 1, 20))));
 
@@ -214,6 +227,7 @@ app.MapPost("/api/admin/corrections/{id:long}", async (long id, CorrectionReview
 app.Run();
 
 record ReactionIn(string Page, string Kind);
+record VoteIn(string Board, string? Item);
 record HitIn(string? Path, string? Ref, string? Utm);
 record CommentIn(string Page, string? Name, string? Text, string? Website, string? Password);
 record CommentEdit(string? Password, string? Text);
@@ -242,6 +256,8 @@ static class Passwords
 
 static class Rules
 {
+    public static readonly HashSet<string> Boards = ["boy-groups", "girl-groups"];
+    public static readonly Regex ItemPattern = new(@"^[a-z0-9-]{1,40}$", RegexOptions.Compiled);
     public static readonly HashSet<string> Kinds = ["heart", "laugh", "useful", "vote-a", "vote-b"]; // vote-a/b: A-or-B polls in posts
     static readonly Regex PagePattern = new(@"^/((ko|es|id|vi)/)?(posts|title)/[a-z0-9-]{1,80}/$", RegexOptions.Compiled);
 
@@ -277,6 +293,8 @@ sealed class Db
             CREATE TABLE IF NOT EXISTS hits (day TEXT NOT NULL, path TEXT NOT NULL, ref TEXT NOT NULL DEFAULT '', views INTEGER NOT NULL DEFAULT 0, PRIMARY KEY (day, path, ref));
             CREATE TABLE IF NOT EXISTS visitors (day TEXT NOT NULL, visitor TEXT NOT NULL, PRIMARY KEY (day, visitor));
             CREATE TABLE IF NOT EXISTS daily (day TEXT PRIMARY KEY, visitors INTEGER NOT NULL DEFAULT 0);
+            CREATE TABLE IF NOT EXISTS votes (board TEXT NOT NULL, item TEXT NOT NULL, voter TEXT NOT NULL, ip TEXT NOT NULL, day TEXT NOT NULL, PRIMARY KEY (board, item, voter, day));
+            CREATE INDEX IF NOT EXISTS ix_votes_ip ON votes(ip, day);
             """);
         var cols = Query("PRAGMA table_info(comments)", r => r.GetString(1)).ToHashSet();
         if (!cols.Contains("pw_hash")) Exec("ALTER TABLE comments ADD COLUMN pw_hash TEXT");
@@ -318,6 +336,15 @@ sealed class Db
             counts[kind] = n;
         return counts;
     }
+
+    static string Today() => DateTime.UtcNow.ToString("yyyy-MM-dd");
+    public Dictionary<string, long> VoteCounts(string board) =>
+        Query("SELECT item, COUNT(*) FROM votes WHERE board=$b GROUP BY item", r => (r.GetString(0), r.GetInt64(1)), ("$b", board)).ToDictionary(x => x.Item1, x => x.Item2);
+    public List<string> VotedToday(string board, string voter) =>
+        Query("SELECT item FROM votes WHERE board=$b AND voter=$v AND day=$d", r => r.GetString(0), ("$b", board), ("$v", voter), ("$d", Today()));
+    public long IpVotesToday(string ip) => Query("SELECT COUNT(*) FROM votes WHERE ip=$i AND day=$d", r => r.GetInt64(0), ("$i", ip), ("$d", Today()))[0];
+    public void AddVote(string board, string item, string voter, string ip) =>
+        Exec("INSERT OR IGNORE INTO votes(board, item, voter, ip, day) VALUES($b,$i,$v,$ip,$d)", ("$b", board), ("$i", item), ("$v", voter), ("$ip", ip), ("$d", Today()));
 
     public void AddReaction(string page, string kind, string voter) =>
         Exec("INSERT OR IGNORE INTO reactions(page, kind, voter, created_at) VALUES($p,$k,$v,$t)",

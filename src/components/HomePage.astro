@@ -51,6 +51,7 @@ for (const r of await getTitles(lang)) index[href(lang, `title/${r.id.split('/')
   {stars.length > 0 && (
     <section>
       <h2>{en ? '💜 K-pop & stars' : '💜 K-pop & 스타'} <a class="see" href={href(lang, 'topics/kpop/')}>{t.seeAll}</a></h2>
+      <a class="votecta" href={href(lang, 'vote/')}>{en ? '🗳️ Vote for your favourite group, every day' : '🗳️ 최애 그룹에 매일 투표하기'} →</a>
       <div class="grid">{stars.map((p) => <PostCard lang={lang} post={p} />)}</div>
     </section>
   )}
@@ -123,6 +124,7 @@ for (const r of await getTitles(lang)) index[href(lang, `title/${r.id.split('/')
   .dtext span { font-size:.88rem; line-height:1.35; opacity:.92; }
   .pcredit { margin:6px 0 0; font-size:.72rem; color: var(--muted); }
   section h2 { margin-top:34px; }
+  .votecta { display:inline-block; margin:0 0 14px; padding:10px 16px; border-radius:999px; background: var(--accent); color:#fff; font-weight:800; text-decoration:none; }
   .see { font-size:.9rem; font-weight:700; margin-left:8px; text-decoration:none; }
   .grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap:16px; }
   .popular ol { padding-left: 1.3em; margin: 0; display: grid; gap: 8px; }

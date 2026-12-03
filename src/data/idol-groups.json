@@ -1,0 +1,41 @@
+{
+  "_note": "Fan poll on /vote/. id = vote key (never rename once live). Facts: group name, fandom name, debut year only. post = a published KChingu post slug about the group (optional).",
+  "boy-groups": [
+    { "id": "bts", "name": "BTS", "ko": "방탄소년단", "fandom": "ARMY", "debut": 2013 },
+    { "id": "seventeen", "name": "SEVENTEEN", "ko": "세븐틴", "fandom": "CARAT", "debut": 2015, "post": "seventeen-mingyu-military-service" },
+    { "id": "stray-kids", "name": "Stray Kids", "ko": "스트레이 키즈", "fandom": "STAY", "debut": 2018 },
+    { "id": "enhypen", "name": "ENHYPEN", "ko": "엔하이픈", "fandom": "ENGENE", "debut": 2020, "post": "who-is-enhypen-jungwon" },
+    { "id": "txt", "name": "TOMORROW X TOGETHER", "ko": "투모로우바이투게더", "fandom": "MOA", "debut": 2019 },
+    { "id": "ateez", "name": "ATEEZ", "ko": "에이티즈", "fandom": "ATINY", "debut": 2018 },
+    { "id": "nct-127", "name": "NCT 127", "ko": "엔시티 127", "fandom": "NCTzen", "debut": 2016 },
+    { "id": "nct-dream", "name": "NCT DREAM", "ko": "엔시티 드림", "fandom": "NCTzen", "debut": 2016 },
+    { "id": "treasure", "name": "TREASURE", "ko": "트레저", "fandom": "TEUME", "debut": 2020 },
+    { "id": "riize", "name": "RIIZE", "ko": "라이즈", "fandom": "BRIIZE", "debut": 2023 },
+    { "id": "boynextdoor", "name": "BOYNEXTDOOR", "ko": "보이넥스트도어", "fandom": "ONEDOOR", "debut": 2023 },
+    { "id": "tws", "name": "TWS", "ko": "투어스", "fandom": "42", "debut": 2024 },
+    { "id": "monsta-x", "name": "MONSTA X", "ko": "몬스타엑스", "fandom": "MONBEBE", "debut": 2015 },
+    { "id": "exo", "name": "EXO", "ko": "엑소", "fandom": "EXO-L", "debut": 2012 },
+    { "id": "shinee", "name": "SHINee", "ko": "샤이니", "fandom": "Shawol", "debut": 2008 },
+    { "id": "bigbang", "name": "BIGBANG", "ko": "빅뱅", "fandom": "VIP", "debut": 2006 },
+    { "id": "p1harmony", "name": "P1Harmony", "ko": "피원하모니", "fandom": "P1ece", "debut": 2020 }
+  ],
+  "girl-groups": [
+    { "id": "blackpink", "name": "BLACKPINK", "ko": "블랙핑크", "fandom": "BLINK", "debut": 2016 },
+    { "id": "twice", "name": "TWICE", "ko": "트와이스", "fandom": "ONCE", "debut": 2015 },
+    { "id": "aespa", "name": "aespa", "ko": "에스파", "fandom": "MY", "debut": 2020, "post": "who-is-aespa-ningning" },
+    { "id": "ive", "name": "IVE", "ko": "아이브", "fandom": "DIVE", "debut": 2021 },
+    { "id": "le-sserafim", "name": "LE SSERAFIM", "ko": "르세라핌", "fandom": "FEARNOT", "debut": 2022 },
+    { "id": "newjeans", "name": "NewJeans", "ko": "뉴진스", "fandom": "Bunnies", "debut": 2022 },
+    { "id": "itzy", "name": "ITZY", "ko": "있지", "fandom": "MIDZY", "debut": 2019 },
+    { "id": "i-dle", "name": "i-dle", "ko": "아이들", "fandom": "Neverland", "debut": 2018 },
+    { "id": "illit", "name": "ILLIT", "ko": "아일릿", "fandom": "GLLIT", "debut": 2024, "post": "who-is-illit-wonhee" },
+    { "id": "babymonster", "name": "BABYMONSTER", "ko": "베이비몬스터", "fandom": "MONSTIEZ", "debut": 2024 },
+    { "id": "kiss-of-life", "name": "KISS OF LIFE", "ko": "키스오브라이프", "fandom": "KISSY", "debut": 2023 },
+    { "id": "nmixx", "name": "NMIXX", "ko": "엔믹스", "fandom": "NSWER", "debut": 2022 },
+    { "id": "red-velvet", "name": "Red Velvet", "ko": "레드벨벳", "fandom": "ReVeluv", "debut": 2014 },
+    { "id": "stayc", "name": "STAYC", "ko": "스테이씨", "fandom": "SWITH", "debut": 2020 },
+    { "id": "mamamoo", "name": "MAMAMOO", "ko": "마마무", "fandom": "MooMoo", "debut": 2014 },
+    { "id": "katseye", "name": "KATSEYE", "ko": "캣츠아이", "fandom": "EYEKONS", "debut": 2024 },
+    { "id": "girls-generation", "name": "Girls' Generation", "ko": "소녀시대", "fandom": "SONE", "debut": 2007 }
+  ]
+}

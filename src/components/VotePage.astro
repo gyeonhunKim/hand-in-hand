@@ -1,0 +1,117 @@
+---
+// Fan poll: fans vote for their favourite boy group and girl group, once per group per day. Counts come from /api/votes.
+import Base from '../layouts/Base.astro';
+import { href, type Lang } from '../i18n/ui';
+import groups from '../data/idol-groups.json';
+interface Props { lang: Lang }
+const { lang } = Astro.props; const en = lang !== 'ko';
+const boards = [
+  { key: 'boy-groups', label: en ? '💙 Boy groups' : '💙 보이그룹', list: (groups as any)['boy-groups'] },
+  { key: 'girl-groups', label: en ? '💗 Girl groups' : '💗 걸그룹', list: (groups as any)['girl-groups'] },
+];
+const title = en ? 'K-pop Fan Vote: Best Boy Group & Girl Group (Vote Every Day)' : 'K-pop 팬 투표: 최고의 보이그룹 & 걸그룹 (매일 투표)';
+const desc = en ? 'Vote for your favourite K-pop boy group and girl group: BTS, SEVENTEEN, Stray Kids, ENHYPEN, BLACKPINK, TWICE, aespa, IVE and more. One vote per group every day. Rally your fandom!' : '좋아하는 K-pop 보이그룹과 걸그룹에 투표하세요. 그룹마다 하루 한 표, 매일 투표할 수 있어요. 팬덤을 모아 보세요!';
+---
+<Base lang={lang} title={title} description={desc} altPath="vote/">
+  <section class="vhero">
+    <h1>{en ? '🗳️ K-pop Fan Vote' : '🗳️ K-pop 팬 투표'}</h1>
+    <p class="lead">{en ? 'Who is the best? You decide. You can vote for every group you love, once per group, every day. Share it with your fandom!' : '최고는 누구? 여러분이 정해요. 좋아하는 그룹 모두에 그룹당 하루 한 표, 매일 투표할 수 있어요. 팬덤에 공유하세요!'}</p>
+  </section>
+  <div class="vtabs" role="tablist">
+    {boards.map((b, i) => <button type="button" role="tab" aria-selected={i === 0 ? 'true' : 'false'} data-vtab={b.key}>{b.label}</button>)}
+  </div>
+  {boards.map((b, i) => (
+    <ol class="vlist" data-board={b.key} hidden={i !== 0}>
+      {b.list.map((g: any) => (
+        <li class="vrow" data-item={g.id} id={g.id}>
+          <span class="rank">–</span>
+          <span class="who">
+            <strong>{g.name}</strong> <small>{g.ko}</small>
+            <span class="meta">{en ? 'Fandom' : '팬덤'}: {g.fandom} · {en ? 'Debut' : '데뷔'} {g.debut}{g.post && <> · <a href={href(lang, `posts/${g.post}/`)}>{en ? 'Read more' : '더 보기'}</a></>}</span>
+            <span class="bar"><span class="fill"></span></span>
+          </span>
+          <span class="act"><b class="n">0</b><button type="button" class="vbtn">{en ? 'Vote' : '투표'}</button></span>
+        </li>
+      ))}
+    </ol>
+  ))}
+  <p class="vnote" data-vnote>{en ? 'Votes reset every day at 09:00 Korea time (00:00 UTC). This is a fun fan poll, not an official chart.' : '투표는 매일 한국 시간 오전 9시(UTC 0시)에 다시 할 수 있어요. 재미로 하는 팬 투표이며 공식 차트가 아니에요.'}</p>
+  <div class="vshare"><button type="button" class="btn" data-share>{en ? '📣 Share with your fandom' : '📣 팬덤에 공유하기'}</button> <span data-copied hidden>{en ? 'Link copied!' : '링크 복사됨!'}</span></div>
+  <section class="vmore">
+    <h2>{en ? 'Going to see them live?' : '직접 보러 간다면'}</h2>
+    <ul>
+      <li><a href={href(lang, 'posts/kpop-concerts-usa-2027/')}>{en ? 'K-pop concerts in the USA 2027' : '2027 미국 K-pop 콘서트'}</a></li>
+      <li><a href={href(lang, 'posts/kpop-concerts-europe-2027/')}>{en ? 'K-pop concerts in Europe 2027' : '2027 유럽 K-pop 콘서트'}</a></li>
+      <li><a href={href(lang, 'posts/kpop-concerts-southeast-asia-2027/')}>{en ? 'K-pop concerts in Southeast Asia' : '동남아 K-pop 콘서트'}</a></li>
+      <li><a href={href(lang, 'posts/kpop-fan-trip-seoul-3-days/')}>{en ? 'K-pop fan trip to Seoul: 3 days' : 'K-pop 팬 서울 여행 3일 코스'}</a></li>
+    </ul>
+  </section>
+</Base>
+<script is:inline define:vars={{ en }}>
+  const T = en ? { voted: 'Voted ✓', vote: 'Vote', limit: 'Too many votes from your network today. Try tomorrow!', fail: 'Could not vote. Please try again.' }
+               : { voted: '투표 완료 ✓', vote: '투표', limit: '오늘 이 네트워크에서 투표가 너무 많아요. 내일 다시 해 주세요!', fail: '투표하지 못했어요. 다시 시도해 주세요.' };
+  const note = document.querySelector('[data-vnote]');
+  function render(board, data) {
+    const list = document.querySelector(`[data-board="${board}"]`);
+    const rows = [...list.querySelectorAll('.vrow')];
+    const max = Math.max(1, ...rows.map((r) => data.counts[r.dataset.item] || 0));
+    rows.sort((a, b) => (data.counts[b.dataset.item] || 0) - (data.counts[a.dataset.item] || 0));
+    rows.forEach((r, i) => {
+      const n = data.counts[r.dataset.item] || 0; list.append(r);
+      r.querySelector('.rank').textContent = String(i + 1);
+      r.querySelector('.n').textContent = n.toLocaleString();
+      r.querySelector('.fill').style.width = `${Math.round((n / max) * 100)}%`;
+      const done = data.today.includes(r.dataset.item); const btn = r.querySelector('.vbtn');
+      btn.disabled = done; btn.textContent = done ? T.voted : T.vote;
+    });
+  }
+  async function load(board) {
+    try { const r = await fetch(`/api/votes?board=${board}`); if (r.ok) render(board, await r.json()); } catch (e) {}
+  }
+  document.querySelectorAll('[data-board]').forEach((list) => {
+    const board = list.dataset.board; load(board);
+    list.addEventListener('click', async (e) => {
+      const btn = e.target.closest('.vbtn'); if (!btn || btn.disabled) return;
+      const item = btn.closest('.vrow').dataset.item; btn.disabled = true;
+      try {
+        const r = await fetch('/api/votes', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ board, item }) });
+        if (r.status === 429) { note.textContent = T.limit; btn.disabled = false; return; }
+        if (!r.ok) throw 0; render(board, await r.json());
+      } catch (err) { note.textContent = T.fail; btn.disabled = false; }
+    });
+  });
+  document.querySelectorAll('[data-vtab]').forEach((b) => b.addEventListener('click', () => {
+    document.querySelectorAll('[data-vtab]').forEach((x) => x.setAttribute('aria-selected', String(x === b)));
+    document.querySelectorAll('[data-board]').forEach((l) => { l.hidden = l.dataset.board !== b.dataset.vtab; });
+  }));
+  // Open the right tab when someone shares a link to a group (#enhypen).
+  const target = location.hash && document.getElementById(location.hash.slice(1));
+  if (target) { const board = target.closest('[data-board]').dataset.board; document.querySelector(`[data-vtab="${board}"]`).click(); target.classList.add('hl'); }
+  document.querySelector('[data-share]').addEventListener('click', async () => {
+    const url = location.href.split('#')[0]; const text = document.title;
+    if (navigator.share) { try { await navigator.share({ title: text, url }); } catch (e) {} return; }
+    try { await navigator.clipboard.writeText(url); document.querySelector('[data-copied]').hidden = false; } catch (e) {}
+  });
+</script>
+<style>
+  .vhero { margin: 30px 0 14px; max-width: 720px; } .vhero h1 { margin: 0 0 6px; } .lead { color: var(--muted); margin: 0; }
+  .vtabs { display:flex; gap:8px; margin: 10px 0 14px; }
+  .vtabs button { font: inherit; font-weight: 800; background:#fff; border:2px solid var(--line); border-radius:999px; padding:8px 16px; cursor:pointer; color: var(--text); }
+  .vtabs button[aria-selected="true"] { background: var(--accent); border-color: var(--accent); color:#fff; }
+  .vlist { list-style:none; margin:0; padding:0; display:grid; gap:8px; max-width: 760px; }
+  .vlist[hidden] { display:none; }
+  .vrow { display:grid; grid-template-columns: 34px 1fr auto; gap:10px; align-items:center; background:#fff; border:1px solid var(--line); border-radius: var(--radius); padding:10px 12px; }
+  .vrow.hl { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent-soft); }
+  .rank { font-weight:900; font-size:1.15rem; text-align:center; color: var(--accent); }
+  .who strong { font-size:1.05rem; } .who small { color: var(--muted); }
+  .meta { display:block; font-size:.82rem; color: var(--muted); }
+  .bar { display:block; height:6px; background: var(--bg2); border-radius:999px; margin-top:6px; overflow:hidden; }
+  .fill { display:block; height:100%; width:0; background: var(--accent); transition: width .4s; }
+  .act { display:flex; flex-direction:column; align-items:flex-end; gap:4px; }
+  .n { font-size:.95rem; }
+  .vbtn { font: inherit; font-weight:800; background: var(--accent); color:#fff; border:0; border-radius:999px; padding:7px 14px; cursor:pointer; white-space:nowrap; }
+  .vbtn:disabled { background: var(--bg2); color: var(--muted); cursor: default; }
+  .vnote { font-size:.85rem; color: var(--muted); max-width: 760px; }
+  .vshare { margin: 10px 0 20px; }
+  @media (max-width: 520px) { .vrow { grid-template-columns: 26px 1fr auto; padding:9px 10px; } .who small { display:block; } }
+</style>
