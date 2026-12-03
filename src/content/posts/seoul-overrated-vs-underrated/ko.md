@@ -73,6 +73,8 @@ image: /photos/kto-hotteok.webp
 - 숙소 고르기: [서울 숙소 지역 추천](/ko/posts/where-to-stay-in-seoul/)
 - 고궁 제대로 보기: [서울 5대 고궁](/ko/posts/seoul-palaces-guide/)
 
+👉 한 곳씩 자세히, 가는 법과 숙소까지: [한국인이 데려간다면 시리즈](/ko/local/)
+
 <div class="kcorner">
 
 외국인 친구에게 알려 줄 문장: **사람 너무 많아요.** / **현지인 맛집 어디예요?**

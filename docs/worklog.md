@@ -34,10 +34,13 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - B idea: Korean-learning posts that end in a trip (e.g. "Korean words from K-drama food scenes → where to eat them in Seoul"), always linking a travel post.
 
 ## Ideas not started (either lane, claim first)
+- E-book (owner idea, later): "K-Drama & K-Pop Seoul Trip Guide 2027" PDF via Gumroad/Payhip, built from site posts + printable maps; validate with a pre-order page first. Owner: traffic first.
+- Reader Q&A corner ("Ask a Korean"): question form → API → answers as posts. Proposed, not confirmed.
 - 'The groups Koreans are watching after BTS' opinion post
 - 'What the subtitles missed' episode posts (need the owner's 3–5 scene notes per episode)
 
 ## Done
+- A, 2026-12-03: series "If a Korean Took You" (/local/, series: local) with episode nav + homepage block; episodes 1-6 (naksan, mangwon, huinnyeoul, seochon, ikseon-dong, seongsu). Watermark fix done (18 photos removed, 6dab894).
 - A, 2026-12-03 (new posts): korean-bbq-guide, how-to-say-thank-you-in-korean, how-to-say-sorry-in-korean, korean-fried-chicken-chimaek-guide, kdrama-expressions-daebak-jinjja, kpop-fan-trip-seoul-3-days, korean-menu-words (all EN+KO, hotel boxes, backlinks).
 - A, 2026-12-03 (content push 2): expanded + published early with travel links: kdrama-food-guide, table manners, kpop generations, music shows, kdrama genres, OST, compliments, aegyo, Konglish, finger heart, dance words, gamer words, ㅋㅋㅋ vs ㅎㅎ, birthday, café words, love calendar; season/family sections on vocab charts (still scheduled). Hotel boxes for café/love/birthday/dance/music shows.
 - A, 2026-12-03 (traffic): expanded + published learning posts (I love you, write your name, numbers x2, age, names, greetings, pronunciation, seollal, merry-christmas new); expanded 9 reviews; review page photos + watch-next; weekly Top 5 (/api/trending); Read next moved up + inline/sticky next links; logo C; Christmas snow/banner (auto 1–26 Dec).

@@ -30,6 +30,7 @@ const weekNo = Math.ceil((NOW.getUTCDate() + ((new Date(Date.UTC(NOW.getUTCFullY
 const pick = (f: (d: any) => boolean, n = 3) => posts.filter((p) => f(p.data)).slice(0, n);
 const travel = pick((d) => d.category === 'travel' && d.series !== 'europe');
 const top5 = pick((d) => d.series === 'top5');
+const local = pick((d) => d.series === 'local');
 const reviews = (await getTitles(lang)).slice(0, 3);
 const liveSlugs = new Set(posts.map((p) => p.id.split('/')[0]));
 const filming = films.filter((f) => liveSlugs.has(f.guide)).slice(0, 6);
@@ -129,6 +130,14 @@ for (const r of await getTitles(lang)) index[href(lang, `title/${r.id.split('/')
     <section>
       <h2><img class="sti" src="/stickers/v2/suitcase.webp" alt="" width="40" height="40" loading="lazy" />{t.topics.travel} <a class="see" href={href(lang, 'topics/travel/')}>{t.seeAll}</a></h2>
       <div class="grid">{travel.map((p) => <PostCard lang={lang} post={p} />)}</div>
+    </section>
+  )}
+
+  {local.length > 0 && (
+    <section>
+      <h2><img class="sti" src="/stickers/v2/suitcase.webp" alt="" width="40" height="40" loading="lazy" />🧭 {t.topics.local} <a class="see" href={href(lang, 'local/')}>{t.seeAll}</a></h2>
+      <p class="muted">{t.localLead}</p>
+      <div class="grid">{local.map((p) => <PostCard lang={lang} post={p} />)}</div>
     </section>
   )}
 

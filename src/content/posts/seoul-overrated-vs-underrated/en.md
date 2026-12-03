@@ -73,6 +73,8 @@ And don't feel bad skipping something "everyone does". The best Seoul memories u
 - Where to base yourself: [Where to stay in Seoul](/posts/where-to-stay-in-seoul/)
 - The palaces, done right: [Seoul's 5 palaces](/posts/seoul-palaces-guide/)
 
+👉 One place at a time, with how to get there and where to stay: our series [If a Korean Took You](/local/)
+
 <div class="kcorner">
 
 **사람 너무 많아요** (*saram neomu manayo*) = There are too many people. **현지인 맛집 어디예요?** (*hyeonjiin matjip eodiyeyo?*) = Where do locals eat around here?
