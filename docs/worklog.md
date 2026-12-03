@@ -40,6 +40,7 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - 'What the subtitles missed' episode posts (need the owner's 3–5 scene notes per episode)
 
 ## Done
+- A, 2026-12-03: 직접 그린 K-pop/K-drama 무드 일러스트 8장 (`tools/make_art.py` → `public/photos/art-*.webp`, 사람·로고 없음) → 사진 없던 29개 글 카드 썸네일 (thumb-photos.json). make_covers: dramas도 art 썸네일 사용, thumb-photos 바뀌면 재생성.
 - A, 2026-12-03: lee-young-ji-talk-show-explained updated with the Sept 2026 ending (final season guests, 1억 donation) and published; new korean-youtube-talk-shows-2026 (Pinggyego show of the year + Yoo Jae-suk KCA award 12/2, Salon Drip, Jjanhanhyeong, Yojeong Jaehyeong), EN+KO, sourced.
 - A, 2026-12-03: /korea-trip-cost-calculator/ (EN+KO) "Korea trip cost simulator": days, cities (min days per city, too-short warning), travellers, style, add-ons → per-person/total/per-day + bars; "Play a day" spending timeline; FAQPage + WebApplication JSON-LD. Linked from travel hub + korea-travel-budget.
 - A, 2026-12-03: filming map: pins closer than one pin width (Seoul) grouped into a callout box at sea with a dashed leader line (FilmingHub.astro).

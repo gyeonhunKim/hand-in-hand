@@ -110,6 +110,9 @@ def keywords(fm, lang, cat):
 
 def cover(fm, lang, out, thumb=False):
     cat = 'top5' if fm.get('series') == 'top5' else fm.get('category', 'learn')
+    if thumb and cat == 'dramas' and THUMB_PHOTOS.get(out.name.rsplit('-', 2)[0], '').startswith('art-'):  # hand-picked mood illustration beats key art
+        photo, key = photo_for(fm, out.name.rsplit('-', 2)[0])
+        if photo: photo_thumb(fm, lang if lang in LABEL else 'en', cat, photo, key, out); return
     if cat == 'dramas':  # K-drama posts use the same streaming-style key art as the reviews
         from keyart import keyart
         en = '' if thumb else EMOJI_RE.sub('', fm['title']).strip()
@@ -172,7 +175,7 @@ def main():
             continue
         for name, thumb in ((f'{slug}-{lang}.jpg', False), (f'{slug}-{lang}-card.jpg', True)):
             out = outdir / name
-            if out.exists() and out.stat().st_mtime > max(md.stat().st_mtime, pathlib.Path(__file__).stat().st_mtime) and '--force' not in sys.argv: continue
+            if out.exists() and out.stat().st_mtime > max(md.stat().st_mtime, pathlib.Path(__file__).stat().st_mtime, (ROOT / 'src/data/thumb-photos.json').stat().st_mtime) and '--force' not in sys.argv: continue
             fm = front(md.read_text()); fm['_body'] = md.read_text().split('---', 2)[-1]
             cover(fm, lang, out, thumb); n += 1
     print(f'covers: {n} made')
