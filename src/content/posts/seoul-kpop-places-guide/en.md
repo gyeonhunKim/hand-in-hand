@@ -102,3 +102,5 @@ What I tell my friends: **pop-ups sell out on the first days**, so go early. And
 At a pop-up store you’ll hear **"품절"** (*pumjeol*): sold out. 😭 And at a music show: **"사전녹화"** (*sajeon nokhwa*) = pre-recording, **"응원법"** (*eungwonbeop*) = the official fan chant.
 
 </div>
+
+👉 Coming to Korea for a show? [K-pop concert venues in Seoul: how to get there and where to stay](/posts/seoul-kpop-concert-venues-where-to-stay/)

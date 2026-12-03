@@ -17,3 +17,5 @@ pubDate: 2026-12-01T10:14:00Z
 한국어 슬로건 추천: **사랑해 / 보고 싶었어 / 와 줘서 고마워**
 
 </div>
+
+👉 한국 공연을 보러 온다면? [서울 K-팝 콘서트장: 가는 법과 숙소](/ko/posts/seoul-kpop-concert-venues-where-to-stay/)

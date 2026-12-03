@@ -31,3 +31,5 @@ Follow the venue's rules on cameras, don't block others with big signs, and be k
 Make a sign in Korean! Easy ones: **사랑해** (I love you), **보고 싶었어** (I missed you), **와 줘서 고마워** (thanks for coming).
 
 </div>
+
+👉 Coming to Korea for a show? [K-pop concert venues in Seoul: how to get there and where to stay](/posts/seoul-kpop-concert-venues-where-to-stay/)

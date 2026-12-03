@@ -1124,5 +1124,25 @@
    "ko": "한국 eSIM (Airalo)",
    "link": "https://www.airalo.com/south-korea-esim"
   }
+ ],
+ "seoul-kpop-concert-venues-where-to-stay": [
+  {
+   "icon": "🏨",
+   "en": "Hotels in Seoul (book free cancellation as soon as you have tickets)",
+   "ko": "서울 호텔 (티켓 구하면 무료 취소로 바로 예약)",
+   "link": "https://www.klook.com/en-US/destination/c13-seoul/3-hotel/"
+  },
+  {
+   "icon": "🚆",
+   "en": "AREX airport train ticket (Incheon ↔ Seoul Station)",
+   "ko": "공항철도(AREX) 직통열차 티켓",
+   "link": "https://www.klook.com/activity/1163-airport-to-seoul-city-center-arex-train-incheon/"
+  },
+  {
+   "icon": "📶",
+   "en": "Korea eSIM (Airalo)",
+   "ko": "한국 eSIM (Airalo)",
+   "link": "https://www.airalo.com/south-korea-esim"
+  }
  ]
 }

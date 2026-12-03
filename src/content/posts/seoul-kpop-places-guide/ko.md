@@ -101,3 +101,5 @@ sources:
 외국인 친구에게 알려 줄 말: **품절** = sold out 😭 / **사전녹화** = pre-recording / **응원법** = 공식 응원 구호
 
 </div>
+
+👉 한국 공연을 보러 온다면? [서울 K-팝 콘서트장: 가는 법과 숙소](/ko/posts/seoul-kpop-concert-venues-where-to-stay/)

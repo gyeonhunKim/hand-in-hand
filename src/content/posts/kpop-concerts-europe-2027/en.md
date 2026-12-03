@@ -51,3 +51,5 @@ Fan listing sites also mention **ENHYPEN** (Milan and Paris, February 2027), **A
 At the concert you'll hear **떼창** (*ttechang*): the whole crowd singing along, even the Korean parts. Learn the chorus and join in. And don't forget your **응원봉** (*eungwonbong*, lightstick)!
 
 </div>
+
+👉 Coming to Korea for a show? [K-pop concert venues in Seoul: how to get there and where to stay](/posts/seoul-kpop-concert-venues-where-to-stay/)
