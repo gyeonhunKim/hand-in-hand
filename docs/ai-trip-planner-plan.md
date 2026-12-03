@@ -1,6 +1,13 @@
 # Saturday plan (agreed 2026-12-02, start after Sat 2026-12-05)
 
 Order:
+0. **Word pages that already get Google impressions** (Search Console, 2026-12-03): oppa, aegyosal,
+   daesang, chingu, honbap, jinjja, hyeong, maknae, nuna, bonsang. Add an optional `more` block to
+   `src/content/words.json` (EN + KO) and render it in `WordPage.astro`: one-line answer first, how
+   Koreans really use it, common mistakes, similar words and the difference, a K-drama/K-pop scene
+   explained in our words (no quotes/clips), short FAQ (FAQPage JSON-LD). Include a Korean's view
+   (e.g. how Koreans feel when a foreigner says "oppa"). Then: keep `kpop-concerts-europe-2027` fresh
+   (dates + official ticket links), and give `what-to-buy-in-korea` the Busan-style treatment.
 1. **Seoul neighbourhood guides** (data + pages), below
 2. **AI trip planner v1**, using that neighbourhood data, below
 3. **Must-do experiences in Korea** hub, below
