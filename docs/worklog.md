@@ -7,7 +7,7 @@ Rules:
 - When done, move the line to "Done" with the commit.
 
 ## In progress
-- korea-7-day-itinerary rewrite (Busan-guide format, EN + KO) — claude/happy-allen session, 2026-12-03. Files: `src/content/posts/korea-7-day-itinerary/`, may add to `post-deals.json`.
+- K-pop posts (owner request 2026-12-03, positive only): 'groups Koreans are watching after BTS', BTS military service explainer — claude/happy-allen session. Files: new `src/content/posts/<slug>/` folders only.
 
 ## Next (content quality, in order)
 - getting-around-korea, incheon-airport-to-seoul, korea-travel-budget (see docs/content-quality-plan.md)
@@ -18,3 +18,4 @@ Rules:
 ## Done
 - jeju-travel-guide rewrite (EN + KO, sources, booking box) — 2026-12-03
 - gyeongju-travel-guide rewrite (EN + KO, sources, booking box) — 2026-12-03
+- korea-7-day-itinerary rewrite (EN + KO, sources, where to stay, passes) — 2026-12-03
