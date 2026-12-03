@@ -1,0 +1,210 @@
+---
+// Korea trip cost simulator: days, cities, travellers, style → a day-by-day budget with a "simulated day" timeline.
+// Prices follow posts/korea-travel-budget (sourced there); everything is an estimate in KRW.
+import Base from '../layouts/Base.astro';
+import StayBox from './StayBox.astro';
+import { href, type Lang } from '../i18n/ui';
+interface Props { lang: Lang }
+const { lang } = Astro.props; const en = lang !== 'ko';
+
+const CITIES = [
+  { k: 'seoul', en: 'Seoul', ko: '서울', min: 2 },
+  { k: 'gangneung', en: 'Gangneung', ko: '강릉', min: 1 },
+  { k: 'jeonju', en: 'Jeonju', ko: '전주', min: 1 },
+  { k: 'gyeongju', en: 'Gyeongju', ko: '경주', min: 1 },
+  { k: 'busan', en: 'Busan', ko: '부산', min: 2 },
+  { k: 'jeju', en: 'Jeju', ko: '제주', min: 2 },
+].map((c) => ({ ...c, name: en ? c.en : c.ko }));
+// Rough one-way fares per person (KRW). Pairs not listed go via Seoul.
+const FARES: Record<string, number> = { 'seoul-busan': 60000, 'seoul-gyeongju': 50000, 'gyeongju-busan': 11000, 'seoul-jeonju': 34000, 'seoul-gangneung': 28000, 'seoul-jeju': 80000, 'busan-jeju': 70000, 'jeonju-gyeongju': 30000 };
+const L = en ? {
+  title: 'Korea Trip Cost Calculator: Simulate Your Budget Day by Day',
+  desc: 'How much does a trip to Korea cost? Pick your days, cities and travel style and simulate the budget day by day: hotels, food, transport, KTX and flights between cities, with real price examples from a Korean.',
+  h1: 'Korea trip cost simulator', lead: "Pick your days, cities and style. You get a day-by-day budget and a simulated day of spending, with prices a Korean would expect. No sign-up.",
+  days: 'Days', ppl: 'Travellers', style: 'Style', styles: ['Backpacker', 'Mid-range', 'Comfortable'], cities: 'Cities', extras: 'Add-ons',
+} : {
+  title: '한국 여행 경비 계산기: 하루하루 예산 시뮬레이션',
+  desc: '외국인 친구의 한국 여행, 얼마나 들까? 기간, 도시, 여행 스타일을 고르면 숙박·식비·교통·KTX·항공까지 하루하루 예산을 시뮬레이션해요.',
+  h1: '한국 여행 경비 시뮬레이터', lead: '기간, 도시, 스타일을 고르면 하루하루 예산과 "하루 지출 시뮬레이션"이 나와요. 외국인 친구에게 링크로 보내 주세요.',
+  days: '기간', ppl: '인원', style: '스타일', styles: ['알뜰', '보통', '여유'], cities: '도시', extras: '추가 체험',
+};
+const EXTRAS = [
+  { k: 'bbq', en: 'Korean BBQ night', ko: '삼겹살 저녁', p: 28000 },
+  { k: 'spa', en: 'Jjimjilbang (Korean spa)', ko: '찜질방', p: 15000 },
+  { k: 'hanbok', en: 'Hanbok rental + palace', ko: '한복 대여 + 고궁', p: 25000 },
+  { k: 'dmz', en: 'DMZ day tour', ko: 'DMZ 투어', p: 80000 },
+  { k: 'park', en: 'Theme park day', ko: '놀이공원', p: 60000 },
+  { k: 'show', en: 'K-pop / show ticket', ko: '공연 티켓', p: 110000 },
+].map((x) => ({ ...x, name: en ? x.en : x.ko }));
+const faq = en ? [
+  ['How much does a week in Korea cost?', 'Without flights, about ₩600,000–700,000 per person as a backpacker, ₩1.1–1.4 million mid-range (sharing a room) and ₩2.2 million+ comfortable. Use the simulator above for your own dates and cities.'],
+  ['Is Korea expensive compared with Europe?', 'Transport and casual food are usually cheaper than in Western Europe: a subway ride is ₩1,550 and a bowl of stew ₩9,000–15,000. Hotels in central Seoul and cafés can cost about the same.'],
+  ['Do I need cash in Korea?', 'Cards work almost everywhere. Keep a little cash for markets and street food, and a T-money or WOWPASS card for transport.'],
+  ['How much is the KTX from Seoul to Busan?', 'About ₩60,000 for a standard seat, one way. Book ahead at weekends and holidays.'],
+] : [
+  ['한국 일주일 여행 경비는?', '항공권 빼고 1인 기준 알뜰 약 60~70만 원, 보통(2인 1실) 110~140만 원, 여유 220만 원 이상이에요. 위 시뮬레이터로 날짜와 도시에 맞게 계산해 보세요.'],
+  ['유럽에 비해 한국 물가는?', '대중교통과 식사는 서유럽보다 저렴한 편이에요(지하철 1,550원, 찌개 9,000~15,000원). 서울 도심 호텔과 카페는 비슷할 수 있어요.'],
+  ['현금이 필요할까?', '카드는 거의 어디서나 돼요. 시장·노점용 현금 조금, 교통은 티머니나 WOWPASS.'],
+  ['서울–부산 KTX 요금은?', '일반실 편도 약 6만 원이에요. 주말과 연휴엔 미리 예매하세요.'],
+];
+const jsonLd = { '@context': 'https://schema.org', '@graph': [
+  { '@type': 'WebApplication', name: L.title, description: L.desc, applicationCategory: 'TravelApplication', operatingSystem: 'Any', offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' } },
+  { '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
+] };
+---
+<Base lang={lang} title={L.title} description={L.desc} altPath="korea-trip-cost-calculator/" jsonLd={jsonLd}>
+  <section class="tc-hero">
+    <p class="k">💶 {en ? 'KOREA TRIP SIMULATOR' : '한국 여행 시뮬레이터'}</p>
+    <h1>{L.h1}</h1>
+    <p>{L.lead}</p>
+  </section>
+
+  <div class="tc-form">
+    <div class="row">
+      <label>{L.days}<select data-days>{[3, 4, 5, 6, 7, 8, 9, 10, 12, 14].map((n) => <option value={n} selected={n === 7}>{n}</option>)}</select></label>
+      <label>{L.ppl}<select data-ppl>{[1, 2, 3, 4].map((n) => <option value={n} selected={n === 2}>{n}</option>)}</select></label>
+      <label>{L.style}<select data-style>{L.styles.map((x, i) => <option value={i} selected={i === 1}>{x}</option>)}</select></label>
+    </div>
+    <p class="lab">{L.cities}</p>
+    <div class="chips" data-cities>{CITIES.map((c) => <button type="button" data-c={c.k} class={c.k === 'seoul' || c.k === 'busan' ? 'on' : ''}>{c.name}</button>)}</div>
+    <p class="lab">{L.extras}</p>
+    <div class="chips" data-extras>{EXTRAS.map((x) => <button type="button" data-x={x.k}>{x.name}</button>)}</div>
+    <p class="msg" data-msg hidden></p>
+  </div>
+
+  <section class="tc-out" data-out aria-live="polite"></section>
+
+  <section class="tc-sim">
+    <h2>{en ? '🎮 Simulate a day' : '🎮 하루 지출 시뮬레이션'}</h2>
+    <p class="muted">{en ? 'A typical day with your style, minute by minute. Tap again for a different day.' : '고른 스타일로 보내는 하루. 다시 누르면 다른 하루가 나와요.'}</p>
+    <button type="button" class="go" data-sim>{en ? '▶ Play a day' : '▶ 하루 플레이'}</button>
+    <ol class="tc-tl" data-tl></ol>
+  </section>
+
+  <section class="tc-next">
+    <a class="cta" href={href(lang, 'trip-planner/')}>🎬 {en ? 'Going for K-drama locations? Build the route →' : 'K-드라마 촬영지 일정도 만들어 보기 →'}</a>
+    <a class="cta ghost" href={href(lang, 'posts/korea-travel-budget/')}>📊 {en ? 'Full price list & budget guide →' : '물가표와 여행 경비 가이드 →'}</a>
+  </section>
+
+  <StayBox lang={lang} places={['seoul', 'busan', 'jeju']} />
+
+  <section class="tc-faq">
+    <h2>{en ? 'How much does a trip to Korea cost?' : '한국 여행 경비, 자주 묻는 질문'}</h2>
+    {faq.map(([q, a]) => <details><summary>{q}</summary><p>{a}</p></details>)}
+    <p class="muted small">{en ? 'Estimates in Korean won, without flights to Korea and shopping. Prices change: check before you book.' : '원화 기준 추정치이며 한국행 항공권과 쇼핑은 빠져 있어요. 요금은 바뀌니 예약 전에 확인하세요.'}</p>
+  </section>
+</Base>
+
+<script is:inline define:vars={{ CITIES, FARES, EXTRAS, L, en }}>
+  (() => {
+    const $ = (s) => document.querySelector(s), $$ = (s) => [...document.querySelectorAll(s)];
+    const won = (n) => '₩' + (Math.round(n / 1000) * 1000).toLocaleString(en ? 'en-US' : 'ko-KR');
+    const wonX = (n) => '₩' + n.toLocaleString(en ? 'en-US' : 'ko-KR');
+    const esc = (x) => String(x).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+    const ORDER = CITIES.map((c) => c.k), C = Object.fromEntries(CITIES.map((c) => [c.k, c]));
+    const fare = (a, b) => FARES[`${a}-${b}`] ?? FARES[`${b}-${a}`] ?? ((FARES[`seoul-${a}`] ?? 0) + (FARES[`seoul-${b}`] ?? 0));
+    // Per person per day. Rooms shared by two (mid/comfortable); dorm beds per person.
+    const R = [{ room: 35000, bed: true, food: 30000, local: 10000, fun: 10000 }, { room: 150000, food: 55000, local: 12000, fun: 25000 }, { room: 280000, food: 90000, local: 35000, fun: 50000 }];
+    const on = (sel) => $$(sel + ' button.on').map((b) => b.dataset.c || b.dataset.x);
+    let stateCities = [];
+    const calc = () => {
+      const days = +$('[data-days]').value, ppl = +$('[data-ppl]').value, sty = +$('[data-style]').value;
+      let cities = on('[data-cities]').sort((a, b) => ORDER.indexOf(a) - ORDER.indexOf(b)); if (!cities.length) cities = ['seoul'];
+      stateCities = cities;
+      const need = cities.reduce((n, c) => n + C[c].min, 0), msg = $('[data-msg]');
+      if (need > days) { msg.hidden = false; msg.textContent = '⚠️ ' + (en ? `${days} days is too short for ${cities.map((c) => C[c].name).join(' + ')} (about ${need} days needed). Add days or drop a city.` : `${days}일로는 ${cities.map((c) => C[c].name).join(' + ')}을(를) 돌기 어려워요(약 ${need}일 필요). 기간을 늘리거나 도시를 줄여 주세요.`); }
+      else msg.hidden = true;
+      // Spread the days: each city its minimum, spare days to Seoul first, then Busan/Jeju.
+      const d = Object.fromEntries(cities.map((c) => [c, Math.min(C[c].min, days)]));
+      let spare = days - Object.values(d).reduce((a, b) => a + b, 0); const pref = [...new Set(['seoul', 'busan', 'jeju', ...cities])].filter((x) => cities.includes(x));
+      for (let i = 0; spare > 0; i++, spare--) d[pref[i % pref.length]]++;
+      const r = R[sty], nights = days - 1;
+      const stay = (r.bed ? r.room : Math.ceil(ppl / 2) * r.room / ppl) * nights;
+      const route = ['seoul', ...cities.filter((c) => c !== 'seoul'), 'seoul']; let moves = 0; for (let i = 1; i < route.length; i++) if (route[i] !== route[i - 1]) moves += fare(route[i - 1], route[i]);
+      const extras = EXTRAS.filter((x) => on('[data-extras]').includes(x.k)).reduce((n, x) => n + x.p, 0);
+      const rows = [[en ? 'Stay' : '숙박', stay], [en ? 'Food & cafés' : '식비·카페', r.food * days], [en ? 'Local transport' : '시내 교통', r.local * days], [en ? 'Sights & fun' : '관광·체험', r.fun * days], [en ? 'KTX / flights between cities' : '도시 간 KTX·항공', moves], [en ? 'Airport transfers & eSIM' : '공항 이동·eSIM', 50000], ...(extras ? [[en ? 'Add-ons' : '추가 체험', extras]] : [])];
+      const per = rows.reduce((n, x) => n + x[1], 0), max = Math.max(...rows.map((x) => x[1]));
+      const url = new URL(location.href); url.searchParams.set('days', days); url.searchParams.set('ppl', ppl); url.searchParams.set('style', sty); url.searchParams.set('cities', cities.join(',')); history.replaceState(null, '', url);
+      $('[data-out]').innerHTML = `<div class="tc-tot"><div><small>${en ? 'per person' : '1인'}</small><strong>${won(per)}</strong></div>${ppl > 1 ? `<div><small>${en ? `total for ${ppl}` : `${ppl}명 전체`}</small><strong>${won(per * ppl)}</strong></div>` : ''}<div><small>${en ? 'per day' : '하루 평균'}</small><strong>${won(per / days)}</strong></div></div>
+        <div class="tc-bars">${rows.map(([k, v]) => `<div class="tc-bar"><span>${esc(k)}</span><i style="width:${Math.max(4, v / max * 100)}%"></i><b>${won(v)}</b></div>`).join('')}</div>
+        <ol class="tc-days">${cities.map((c) => `<li><b>${esc(C[c].name)}</b> · ${d[c]}${en ? (d[c] > 1 ? ' days' : ' day') : '일'}</li>`).join('')}</ol>
+        <p class="muted small">${en ? 'Route' : '동선'}: ${route.map((c) => esc(C[c].name)).join(' → ')}. ${en ? 'Estimate without flights to Korea and shopping.' : '한국행 항공권·쇼핑 제외 추정치.'}</p>`;
+    };
+    // "Play a day": a timeline of what a day costs with this style.
+    const DAYS = [
+      [['08:30', 'breakfast'], ['09:30', 'subway'], ['10:00', 'palace'], ['12:30', 'lunch'], ['14:30', 'cafe'], ['16:00', 'subway'], ['16:30', 'market'], ['19:00', 'dinner'], ['21:00', 'night']],
+      [['09:00', 'breakfast'], ['10:00', 'bus'], ['11:00', 'museum'], ['13:00', 'lunch'], ['15:00', 'shopping'], ['17:00', 'cafe'], ['19:30', 'dinner'], ['21:30', 'store']],
+      [['08:00', 'breakfast'], ['09:00', 'subway'], ['10:00', 'walk'], ['12:00', 'lunch'], ['14:00', 'spa'], ['18:00', 'subway'], ['19:00', 'dinner'], ['22:00', 'store']],
+    ];
+    const ITEM = (k, s) => ({
+      breakfast: [[en ? 'Convenience-store breakfast' : '편의점 아침', 5000], [en ? 'Toast & coffee at a street stall' : '길거리 토스트와 커피', 8000], [en ? 'Hotel breakfast' : '호텔 조식', 25000]][s],
+      subway: [[en ? 'Subway with T-money' : '티머니로 지하철', 1550], [en ? 'Subway with T-money' : '티머니로 지하철', 1550], [en ? 'Taxi' : '택시', 9000]][s],
+      bus: [[en ? 'City bus' : '시내버스', 1500], [en ? 'City bus' : '시내버스', 1500], [en ? 'Taxi' : '택시', 9000]][s],
+      palace: [[en ? 'Palace entry' : '고궁 입장', 3000], [en ? 'Palace entry' : '고궁 입장', 3000], [en ? 'Palace with hanbok rental' : '한복 입고 고궁', 25000]][s],
+      museum: [[en ? 'Free museum or park' : '무료 박물관·공원', 0], [en ? 'Paid exhibition' : '유료 전시', 15000], [en ? 'Guided tour' : '가이드 투어', 60000]][s],
+      walk: [[en ? 'Hanok village walk' : '한옥마을 산책', 0], [en ? 'Hanok village walk' : '한옥마을 산책', 0], [en ? 'Private walking tour' : '프라이빗 투어', 70000]][s],
+      lunch: [[en ? 'Kimbap & ramyeon' : '김밥과 라면', 9000], [en ? 'Stew or bibimbap' : '찌개나 비빔밥', 12000], [en ? 'Set-menu lunch' : '한정식 점심', 35000]][s],
+      cafe: [[en ? 'Chain café americano' : '저가 커피', 2000], [en ? 'Café latte & cake' : '카페 라테와 케이크', 12000], [en ? 'Rooftop café' : '루프톱 카페', 18000]][s],
+      market: [[en ? 'Market snacks' : '시장 간식', 7000], [en ? 'Market snacks' : '시장 간식', 10000], [en ? 'Market food tour' : '시장 푸드 투어', 50000]][s],
+      shopping: [[en ? 'Window shopping' : '아이쇼핑', 0], [en ? 'K-beauty haul' : 'K-뷰티 쇼핑', 40000], [en ? 'Department store' : '백화점 쇼핑', 150000]][s],
+      spa: [[en ? 'Jjimjilbang' : '찜질방', 15000], [en ? 'Jjimjilbang' : '찜질방', 15000], [en ? 'Spa & massage' : '스파와 마사지', 90000]][s],
+      dinner: [[en ? 'Tteokbokki & fried snacks' : '떡볶이와 튀김', 10000], [en ? 'Korean BBQ' : '삼겹살', 28000], [en ? 'Hanwoo beef dinner' : '한우 저녁', 80000]][s],
+      night: [[en ? 'Han River walk' : '한강 산책', 0], [en ? 'Chimaek (chicken & beer, shared)' : '치맥(나눠서)', 20000], [en ? 'Cocktail bar' : '칵테일 바', 40000]][s],
+      store: [[en ? 'Convenience-store ice cream' : '편의점 아이스크림', 2000], [en ? 'Convenience-store snacks' : '편의점 간식', 5000], [en ? 'Night taxi home' : '심야 택시', 15000]][s],
+    })[k];
+    let simN = 0, timer;
+    const sim = () => {
+      clearInterval(timer); const sty = +$('[data-style]').value, tl = $('[data-tl]'); const city = C[stateCities[simN % stateCities.length] || 'seoul'].name;
+      const plan = DAYS[simN % DAYS.length]; simN++; tl.innerHTML = ''; let sum = 0, i = 0;
+      timer = setInterval(() => { if (i >= plan.length) { clearInterval(timer); tl.insertAdjacentHTML('beforeend', `<li class="end"><span></span><b>${en ? `Day total in ${esc(city)}` : `${esc(city)} 하루 합계`}</b><em>${wonX(sum)}</em></li>`); return; }
+        const [t, k] = plan[i++]; const [name, p] = ITEM(k, sty); sum += p;
+        tl.insertAdjacentHTML('beforeend', `<li><span>${t}</span><b>${esc(name)}</b><em>${p ? wonX(p) : (en ? 'free' : '무료')}</em><small>${wonX(sum)}</small></li>`); }, 260);
+    };
+    const qs = new URLSearchParams(location.search);
+    for (const [k, s] of [['days', '[data-days]'], ['ppl', '[data-ppl]'], ['style', '[data-style]']]) { const v = qs.get(k); if (v && [...$(s).options].some((o) => o.value === v)) $(s).value = v; }
+    if (qs.get('cities')) { const cs = qs.get('cities').split(','); $$('[data-cities] button').forEach((b) => b.classList.toggle('on', cs.includes(b.dataset.c))); }
+    $$('.chips button').forEach((b) => b.onclick = () => { b.classList.toggle('on'); calc(); });
+    $$('.tc-form select').forEach((s) => s.onchange = calc);
+    $('[data-sim]').onclick = sim;
+    calc();
+  })();
+</script>
+
+<style>
+  .tc-hero { margin:18px 0 8px; padding:26px; border-radius:22px; color:#fff; background: linear-gradient(135deg,#1b2a4a,#3a2a6a); }
+  .tc-hero .k { margin:0; font-weight:800; letter-spacing:.06em; color:#ffd166; font-size:.85rem; }
+  .tc-hero h1 { margin:8px 0 10px; color:#fff; font-size:clamp(1.8rem,5vw,2.5rem); } .tc-hero p { margin:0; color:#e8e8f4; max-width:640px; }
+  .tc-form { margin:16px 0; padding:16px 18px; border-radius:18px; background:#fff; border:1px solid var(--line); }
+  .row { display:flex; flex-wrap:wrap; gap:12px; }
+  .row label { display:flex; flex-direction:column; gap:4px; font-size:.85rem; font-weight:700; color:var(--muted); }
+  .row select { padding:8px 10px; border:1px solid var(--line); border-radius:10px; font-size:1rem; min-width:110px; background:#fff; color:var(--text); }
+  .lab { margin:14px 0 6px; font-size:.85rem; font-weight:800; color:var(--muted); }
+  .chips { display:flex; flex-wrap:wrap; gap:8px; }
+  .chips button { border:2px solid var(--line); background:#fff; border-radius:999px; padding:7px 14px; font-weight:700; cursor:pointer; color:var(--text); font-size:.93rem; }
+  .chips button.on { background:var(--text); color:#fff; border-color:var(--text); }
+  .msg { margin:12px 0 0; padding:10px 14px; border-radius:12px; background:#ffe9e9; color:#a3122a; font-weight:700; }
+  .tc-out { margin:8px 0 20px; }
+  .small { font-size:.85rem; }
+  .tc-sim { margin:22px 0; padding:16px 18px; border-radius:18px; background:#0f0f16; color:#fff; }
+  .tc-sim h2 { margin-top:0; color:#fff; } .tc-sim .muted { color:#b9b9c8; }
+  .go { border:0; background:#ffd166; color:#111; font-weight:900; border-radius:12px; padding:10px 18px; cursor:pointer; font-size:1rem; }
+  @keyframes pop { from { opacity:0; transform: translateY(6px); } to { opacity:1; transform:none; } }
+  .tc-next { display:flex; flex-wrap:wrap; gap:10px; margin:18px 0; }
+  .cta { background:var(--accent); color:#fff; text-decoration:none; font-weight:800; padding:12px 18px; border-radius:12px; } .cta.ghost { background:#fff; color:var(--text); border:1px solid var(--line); }
+  .tc-faq details { border-bottom:1px solid var(--line); padding:10px 0; } .tc-faq summary { font-weight:800; cursor:pointer; } .tc-faq p { margin:8px 0 0; }
+</style>
+<style is:global>
+  .tc-tot { display:grid; grid-template-columns:repeat(auto-fit,minmax(140px,1fr)); gap:10px; }
+  .tc-tot div { background:var(--text); color:#fff; border-radius:16px; padding:14px 16px; }
+  .tc-tot small { display:block; opacity:.75; font-weight:700; } .tc-tot strong { font-size:1.5rem; font-variant-numeric:tabular-nums; }
+  .tc-bars { margin:14px 0; display:grid; gap:8px; }
+  .tc-bar { display:grid; grid-template-columns: minmax(110px, 38%) 1fr auto; align-items:center; gap:10px; font-size:.92rem; }
+  .tc-bar i { display:block; height:12px; border-radius:6px; background:var(--accent); }
+  .tc-bar b { font-variant-numeric:tabular-nums; }
+  .tc-days { display:flex; flex-wrap:wrap; gap:6px; padding:0; list-style:none; margin:6px 0; } .tc-days li { background:#f4f4f8; border-radius:999px; padding:5px 12px; font-size:.9rem; }
+  .tc-tl { list-style:none; padding:0; margin:14px 0 0; }
+  .tc-tl li { display:grid; grid-template-columns:58px 1fr auto auto; gap:10px; align-items:baseline; padding:7px 0; border-bottom:1px solid #2a2a3a; animation: pop .25s ease-out; }
+  .tc-tl span { white-space:nowrap; color:#ffd166; font-weight:800; font-variant-numeric:tabular-nums; } .tc-tl em { font-style:normal; font-weight:800; } .tc-tl small { color:#8e8ea6; font-variant-numeric:tabular-nums; min-width:70px; text-align:right; }
+  .tc-tl li.end { border-bottom:0; grid-template-columns:52px 1fr auto; } .tc-tl li.end em { color:#ffd166; font-size:1.15rem; }
+  @media (max-width:520px) { .tc-tl li { grid-template-columns:58px 1fr auto; } .tc-tl small { display:none; } .tc-bar { grid-template-columns: 1fr auto; } .tc-bar i { grid-column: 1 / -1; order:3; } }
+</style>

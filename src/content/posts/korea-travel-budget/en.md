@@ -19,6 +19,9 @@ Korea is cheaper than many Europeans expect. Public transport and everyday food 
 
 > Prices are approximate (late 2026) and change with the season and the exchange rate. Check before you go.
 
+
+> 💶 Want your own number? Try the [Korea trip cost simulator](/korea-trip-cost-calculator/): pick your days, cities and style.
+
 ## Everyday prices
 
 | Item | Approx. price |
