@@ -40,6 +40,7 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - 'What the subtitles missed' episode posts (need the owner's 3–5 scene notes per episode)
 
 ## Done
+- A, 2026-12-03: group intro posts who-are-stray-kids + who-are-ive (EN/KO, CC photos cc-stray-kids-2026 / cc-ive-2023, official MVs); linked from vote page via idol-groups.json post.
 - A, 2026-12-03: fan vote /vote/ (EN/KO): src/data/idol-groups.json (17 boy + 17 girl groups), VotePage.astro, API `votes` table + GET/POST /api/votes (1 vote per group per voter per day, 60/day per IP). Home K-pop section links to it.
 - A, 2026-12-03: SEO push: 30 new word pages (annyeong, hwaiting, jagiya, aegyo, nunchi, jeong, omo, sasaeng...) + posts how-to-say-good-night / yes-and-no / i-miss-you-in-korean.
 - A, 2026-12-03: owner decision: no es/id/vi translations for now; EN (+KO) only.

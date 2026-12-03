@@ -3,7 +3,7 @@
   "boy-groups": [
     { "id": "bts", "name": "BTS", "ko": "방탄소년단", "fandom": "ARMY", "debut": 2013 },
     { "id": "seventeen", "name": "SEVENTEEN", "ko": "세븐틴", "fandom": "CARAT", "debut": 2015, "post": "seventeen-mingyu-military-service" },
-    { "id": "stray-kids", "name": "Stray Kids", "ko": "스트레이 키즈", "fandom": "STAY", "debut": 2018 },
+    { "id": "stray-kids", "name": "Stray Kids", "ko": "스트레이 키즈", "fandom": "STAY", "debut": 2018, "post": "who-are-stray-kids" },
     { "id": "enhypen", "name": "ENHYPEN", "ko": "엔하이픈", "fandom": "ENGENE", "debut": 2020, "post": "who-is-enhypen-jungwon" },
     { "id": "txt", "name": "TOMORROW X TOGETHER", "ko": "투모로우바이투게더", "fandom": "MOA", "debut": 2019 },
     { "id": "ateez", "name": "ATEEZ", "ko": "에이티즈", "fandom": "ATINY", "debut": 2018 },
@@ -23,7 +23,7 @@
     { "id": "blackpink", "name": "BLACKPINK", "ko": "블랙핑크", "fandom": "BLINK", "debut": 2016 },
     { "id": "twice", "name": "TWICE", "ko": "트와이스", "fandom": "ONCE", "debut": 2015 },
     { "id": "aespa", "name": "aespa", "ko": "에스파", "fandom": "MY", "debut": 2020, "post": "who-is-aespa-ningning" },
-    { "id": "ive", "name": "IVE", "ko": "아이브", "fandom": "DIVE", "debut": 2021 },
+    { "id": "ive", "name": "IVE", "ko": "아이브", "fandom": "DIVE", "debut": 2021, "post": "who-are-ive" },
     { "id": "le-sserafim", "name": "LE SSERAFIM", "ko": "르세라핌", "fandom": "FEARNOT", "debut": 2022 },
     { "id": "newjeans", "name": "NewJeans", "ko": "뉴진스", "fandom": "Bunnies", "debut": 2022 },
     { "id": "itzy", "name": "ITZY", "ko": "있지", "fandom": "MIDZY", "debut": 2019 },
