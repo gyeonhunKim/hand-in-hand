@@ -2764,5 +2764,771 @@
       "getting-around-korea",
       "tmoney-vs-wowpass"
     ]
+  },
+  {
+    "id": "annyeong",
+    "korean": "안녕",
+    "romanization": "annyeong",
+    "meaning": {
+      "en": "hi / bye (casual)",
+      "ko": "안녕 (반말 인사)"
+    },
+    "explanation": {
+      "en": "The casual hello and goodbye, for friends and people younger than you. To strangers or older people, say 안녕하세요 (annyeonghaseyo).",
+      "ko": "친구나 동생에게 하는 반말 인사. 처음 보는 사람이나 윗사람에게는 '안녕하세요'."
+    },
+    "level": "beginner",
+    "from": [
+      "korean-greetings-beyond-annyeong"
+    ],
+    "example": {
+      "ko": "안녕! 오랜만이야.",
+      "romanization": "annyeong! oraenmaniya.",
+      "en": "Hi! Long time no see."
+    },
+    "seo": {
+      "title": {
+        "en": "Annyeong Meaning: How to Say Hi (and Bye) in Korean"
+      },
+      "desc": {
+        "en": "Annyeong (안녕) means hi and bye in casual Korean. When to say annyeong vs annyeonghaseyo, with examples and pronunciation, explained by a Korean."
+      }
+    }
+  },
+  {
+    "id": "annyeonghaseyo",
+    "korean": "안녕하세요",
+    "romanization": "annyeonghaseyo",
+    "meaning": {
+      "en": "hello (polite)",
+      "ko": "안녕하세요"
+    },
+    "explanation": {
+      "en": "The standard polite hello for anyone you don't know well: shop staff, teachers, new people. It literally asks \"Are you at peace?\" but nobody answers it as a question.",
+      "ko": "모르는 사람, 가게 직원, 선생님 등 누구에게나 쓰는 기본 존댓말 인사."
+    },
+    "level": "beginner",
+    "from": [
+      "korean-greetings-beyond-annyeong"
+    ],
+    "example": {
+      "ko": "안녕하세요, 처음 뵙겠습니다.",
+      "romanization": "annyeonghaseyo, cheoeum boepgetseumnida.",
+      "en": "Hello, nice to meet you."
+    },
+    "seo": {
+      "title": {
+        "en": "Annyeonghaseyo Meaning & Pronunciation: the Polite Korean Hello"
+      },
+      "desc": {
+        "en": "Annyeonghaseyo (안녕하세요) is the polite way to say hello in Korean. What it literally means, how to pronounce it and when to use it, explained by a Korean."
+      }
+    }
+  },
+  {
+    "id": "mianhae",
+    "korean": "미안해",
+    "romanization": "mianhae",
+    "meaning": {
+      "en": "I'm sorry (casual)",
+      "ko": "미안해 (반말 사과)"
+    },
+    "explanation": {
+      "en": "Casual sorry for friends, partners and family. Polite: 미안해요 (mianhaeyo). Formal: 죄송합니다 (joesonghamnida), for strangers, customers and bosses.",
+      "ko": "친구·연인·가족에게 하는 반말 사과. 존댓말 '미안해요', 공식적으로는 '죄송합니다'."
+    },
+    "level": "beginner",
+    "from": [
+      "how-to-say-sorry-in-korean"
+    ],
+    "example": {
+      "ko": "늦어서 미안해!",
+      "romanization": "neujeoseo mianhae!",
+      "en": "Sorry I'm late!"
+    },
+    "seo": {
+      "title": {
+        "en": "Mianhae Meaning: How to Say Sorry in Korean (Mianhae vs Joesonghamnida)"
+      },
+      "desc": {
+        "en": "Mianhae (미안해) means \"I'm sorry\" in casual Korean. When to say mianhae, mianhaeyo or joesonghamnida, with examples from K-dramas."
+      }
+    }
+  },
+  {
+    "id": "hwaiting",
+    "korean": "화이팅",
+    "romanization": "hwaiting",
+    "meaning": {
+      "en": "you can do it! / go for it!",
+      "ko": "화이팅 (응원)"
+    },
+    "explanation": {
+      "en": "Konglish from the English \"fighting\", but it means \"go for it!\", not fighting. Said before exams, games and concerts, often with a fist in the air. Also spelled 파이팅 (paiting).",
+      "ko": "영어 fighting에서 온 콩글리시로 '힘내!', '잘해!'라는 응원. 파이팅이라고도 써요."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-kpop-fan-words"
+    ],
+    "example": {
+      "ko": "시험 화이팅!",
+      "romanization": "siheom hwaiting!",
+      "en": "Good luck on your exam!"
+    },
+    "seo": {
+      "title": {
+        "en": "Hwaiting (Fighting) Meaning in Korean: Why Koreans Say 'Fighting!'"
+      },
+      "desc": {
+        "en": "Hwaiting or fighting (화이팅) is how Koreans say \"you can do it!\". Where it comes from, how to use it and the fist pose, explained by a Korean."
+      }
+    }
+  },
+  {
+    "id": "jagiya",
+    "korean": "자기야",
+    "romanization": "jagiya",
+    "meaning": {
+      "en": "honey / babe",
+      "ko": "자기야 (연인 애칭)"
+    },
+    "explanation": {
+      "en": "What couples call each other, like \"honey\" or \"babe\". 자기 (jagi) alone also works. Married couples often use 여보 (yeobo) instead.",
+      "ko": "연인끼리 부르는 애칭. 부부는 '여보'를 많이 써요."
+    },
+    "level": "beginner",
+    "from": [
+      "korean-love-words"
+    ],
+    "example": {
+      "ko": "자기야, 뭐 먹고 싶어?",
+      "romanization": "jagiya, mwo meokgo sipeo?",
+      "en": "Babe, what do you want to eat?"
+    },
+    "seo": {
+      "title": {
+        "en": "Jagiya Meaning: What Korean Couples Call Each Other (자기야)"
+      },
+      "desc": {
+        "en": "Jagiya (자기야) means \"honey\" or \"babe\" in Korean. How couples use jagiya, jagi and yeobo, explained by a Korean with K-drama examples."
+      }
+    }
+  },
+  {
+    "id": "yeobo",
+    "korean": "여보",
+    "romanization": "yeobo",
+    "meaning": {
+      "en": "honey (between married couples)",
+      "ko": "여보 (부부 호칭)"
+    },
+    "explanation": {
+      "en": "How married couples call each other, like \"darling\". Dating couples usually say 자기야 (jagiya) instead.",
+      "ko": "부부끼리 부르는 말. 연애 중엔 보통 '자기야'."
+    },
+    "level": "beginner",
+    "from": [
+      "korean-love-words"
+    ],
+    "example": {
+      "ko": "여보, 나 왔어.",
+      "romanization": "yeobo, na wasseo.",
+      "en": "Honey, I'm home."
+    }
+  },
+  {
+    "id": "aegyo",
+    "korean": "애교",
+    "romanization": "aegyo",
+    "meaning": {
+      "en": "acting cute",
+      "ko": "애교"
+    },
+    "explanation": {
+      "en": "Cute baby-like talk, voice and gestures, like puffing your cheeks or speaking in a high voice. Idols are often asked to do aegyo on variety shows.",
+      "ko": "귀엽게 말하거나 행동하는 것. 예능에서 아이돌에게 자주 시키는 그것."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-korean-aegyo-phrases"
+    ],
+    "example": {
+      "ko": "애교 한 번만 해 줘!",
+      "romanization": "aegyo han beonman hae jwo!",
+      "en": "Do some aegyo just once!"
+    },
+    "seo": {
+      "title": {
+        "en": "Aegyo Meaning: What 'Acting Cute' Means in Korea (애교)"
+      },
+      "desc": {
+        "en": "Aegyo (애교) means acting cute: baby voice, cute gestures and expressions. What it is, why idols do it and common aegyo phrases, explained by a Korean."
+      }
+    }
+  },
+  {
+    "id": "dongsaeng",
+    "korean": "동생",
+    "romanization": "dongsaeng",
+    "meaning": {
+      "en": "younger sibling / younger friend",
+      "ko": "동생"
+    },
+    "explanation": {
+      "en": "Anyone younger than you: a little brother or sister, or a younger friend. 남동생 (namdongsaeng) is a younger brother, 여동생 (yeodongsaeng) a younger sister.",
+      "ko": "나보다 어린 사람. 남동생, 여동생, 아는 동생 모두."
+    },
+    "level": "beginner",
+    "from": [
+      "korean-family-words"
+    ],
+    "example": {
+      "ko": "제 동생이에요.",
+      "romanization": "je dongsaengieyo.",
+      "en": "This is my younger sibling."
+    },
+    "seo": {
+      "title": {
+        "en": "Dongsaeng Meaning: Younger Sibling and Younger Friends in Korean"
+      },
+      "desc": {
+        "en": "Dongsaeng (동생) means a younger sibling, and also any younger friend. How it works with oppa, unnie, hyung and noona, explained by a Korean."
+      }
+    }
+  },
+  {
+    "id": "hubae",
+    "korean": "후배",
+    "romanization": "hubae",
+    "meaning": {
+      "en": "junior (at school or work)",
+      "ko": "후배"
+    },
+    "explanation": {
+      "en": "Someone who started school, work or a career after you. The opposite is 선배 (seonbae). Idols call younger groups from the same agency their hubae.",
+      "ko": "나보다 늦게 학교나 회사에 들어온 사람. 반대는 선배."
+    },
+    "level": "beginner",
+    "from": [
+      "korean-honorifics-oppa-unnie-ssi"
+    ],
+    "example": {
+      "ko": "우리 회사 후배예요.",
+      "romanization": "uri hoesa hubaeyeyo.",
+      "en": "They're my junior at work."
+    }
+  },
+  {
+    "id": "ajussi",
+    "korean": "아저씨",
+    "romanization": "ajeossi",
+    "meaning": {
+      "en": "middle-aged man / mister",
+      "ko": "아저씨"
+    },
+    "explanation": {
+      "en": "A polite-ish way to call a middle-aged man you don't know, like \"mister\". Also romanised ahjussi. Calling a young man ajeossi can sting!",
+      "ko": "잘 모르는 중년 남성을 부르는 말. 젊은 남자에게 쓰면 실례가 될 수 있어요."
+    },
+    "level": "beginner",
+    "from": [
+      "korean-honorifics-oppa-unnie-ssi"
+    ],
+    "example": {
+      "ko": "아저씨, 여기 세워 주세요.",
+      "romanization": "ajeossi, yeogi sewo juseyo.",
+      "en": "Sir, please stop here."
+    },
+    "seo": {
+      "title": {
+        "en": "Ahjussi Meaning: What 아저씨 Means in Korean (and When It's Rude)"
+      },
+      "desc": {
+        "en": "Ahjussi or ajeossi (아저씨) means a middle-aged man, like \"mister\". When Koreans use it and why calling a young man ahjussi can hurt."
+      }
+    }
+  },
+  {
+    "id": "ajumma",
+    "korean": "아줌마",
+    "romanization": "ajumma",
+    "meaning": {
+      "en": "middle-aged woman / ma'am",
+      "ko": "아줌마"
+    },
+    "explanation": {
+      "en": "A middle-aged or married woman. It can sound rude to the person's face, so at restaurants Koreans often say 이모 (imo, \"auntie\") or 사장님 (sajangnim) instead.",
+      "ko": "중년 여성을 부르는 말. 직접 부르면 실례가 될 수 있어서 식당에서는 '이모'나 '사장님'을 많이 써요."
+    },
+    "level": "beginner",
+    "from": [
+      "korean-honorifics-oppa-unnie-ssi"
+    ],
+    "seo": {
+      "title": {
+        "en": "Ajumma Meaning: What 아줌마 Means in Korea (and What to Say Instead)"
+      },
+      "desc": {
+        "en": "Ajumma (아줌마) means a middle-aged woman. Why it can sound rude, and why Koreans call restaurant staff imo or sajangnim instead."
+      }
+    }
+  },
+  {
+    "id": "nunchi",
+    "korean": "눈치",
+    "romanization": "nunchi",
+    "meaning": {
+      "en": "reading the room",
+      "ko": "눈치"
+    },
+    "explanation": {
+      "en": "The skill of sensing what others think or feel without being told. Someone with good 눈치 knows when to talk, when to stay quiet and when to leave.",
+      "ko": "말하지 않아도 분위기와 상대 마음을 알아채는 능력."
+    },
+    "level": "intermediate",
+    "from": [
+      "top5-kdrama-words"
+    ],
+    "example": {
+      "ko": "눈치 좀 챙겨!",
+      "romanization": "nunchi jom chaenggyeo!",
+      "en": "Read the room!"
+    },
+    "seo": {
+      "title": {
+        "en": "Nunchi Meaning: the Korean Art of Reading the Room (눈치)"
+      },
+      "desc": {
+        "en": "Nunchi (눈치) is the Korean skill of reading the room: sensing what others feel without words. What it means and how it shows up in daily life."
+      }
+    }
+  },
+  {
+    "id": "jeong",
+    "korean": "정",
+    "romanization": "jeong",
+    "meaning": {
+      "en": "deep affection, attachment",
+      "ko": "정"
+    },
+    "explanation": {
+      "en": "A warm bond that grows over time between people (or even with a place), stronger than liking. Korea's Choco Pie ads are famous for it.",
+      "ko": "시간이 지나며 쌓이는 따뜻한 애착과 유대감."
+    },
+    "level": "intermediate",
+    "from": [
+      "top5-kdrama-words"
+    ],
+    "example": {
+      "ko": "정 들었나 봐.",
+      "romanization": "jeong deureonna bwa.",
+      "en": "I guess I've grown attached."
+    },
+    "seo": {
+      "title": {
+        "en": "Jeong Meaning: the Korean Feeling Without an English Word (정)"
+      },
+      "desc": {
+        "en": "Jeong (정) is a deep, warm attachment that grows over time between people. What it means, examples, and why Koreans say it has no English word."
+      }
+    }
+  },
+  {
+    "id": "ppalli-ppalli",
+    "korean": "빨리빨리",
+    "romanization": "ppalli ppalli",
+    "meaning": {
+      "en": "hurry, hurry!",
+      "ko": "빨리빨리"
+    },
+    "explanation": {
+      "en": "\"Quickly, quickly!\" The famous Korean love of speed: fast delivery, fast internet, fast service.",
+      "ko": "'빨리빨리' 문화. 빠른 배달, 빠른 인터넷, 빠른 서비스."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-kdrama-words"
+    ],
+    "example": {
+      "ko": "빨리빨리 해!",
+      "romanization": "ppalli ppalli hae!",
+      "en": "Hurry up!"
+    },
+    "seo": {
+      "title": {
+        "en": "Ppalli Ppalli Meaning: Korea's 'Hurry Hurry' Culture (빨리빨리)"
+      },
+      "desc": {
+        "en": "Ppalli ppalli (빨리빨리) means \"hurry, hurry\". What the phrase means and how Korea's love of speed shows up in daily life."
+      }
+    }
+  },
+  {
+    "id": "kkondae",
+    "korean": "꼰대",
+    "romanization": "kkondae",
+    "meaning": {
+      "en": "preachy older person",
+      "ko": "꼰대"
+    },
+    "explanation": {
+      "en": "Slang for someone (often older or senior) who lectures others and insists \"back in my day…\". Not a polite word, so use it carefully.",
+      "ko": "\"나 때는 말이야\"처럼 가르치려 드는 사람을 부르는 속어. 조심해서 써야 해요."
+    },
+    "level": "intermediate",
+    "from": [
+      "top5-kdrama-words"
+    ]
+  },
+  {
+    "id": "jebal",
+    "korean": "제발",
+    "romanization": "jebal",
+    "meaning": {
+      "en": "please! (begging)",
+      "ko": "제발"
+    },
+    "explanation": {
+      "en": "A strong \"please\", used when begging or hoping hard. For polite requests, Koreans say ~주세요 (juseyo) instead.",
+      "ko": "간절하게 부탁할 때. 공손한 부탁은 '~주세요'."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-kdrama-words"
+    ],
+    "example": {
+      "ko": "제발 티켓팅 성공하게 해 주세요!",
+      "romanization": "jebal tiketing seonggonghage hae juseyo!",
+      "en": "Please let me get tickets!"
+    }
+  },
+  {
+    "id": "molla",
+    "korean": "몰라",
+    "romanization": "molla",
+    "meaning": {
+      "en": "I don't know (casual)",
+      "ko": "몰라"
+    },
+    "explanation": {
+      "en": "Casual \"I don't know\". Polite: 몰라요 (mollayo) or 모르겠어요 (moreugesseoyo). Said with a pout, it means \"I'm not telling you!\"",
+      "ko": "반말 '몰라'. 존댓말은 '몰라요', '모르겠어요'."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-kdrama-words"
+    ],
+    "example": {
+      "ko": "몰라, 나도 처음 봐.",
+      "romanization": "molla, nado cheoeum bwa.",
+      "en": "I don't know, it's my first time seeing it too."
+    },
+    "seo": {
+      "title": {
+        "en": "Molla Meaning: How to Say 'I Don't Know' in Korean (몰라)"
+      },
+      "desc": {
+        "en": "Molla (몰라) means \"I don't know\" in casual Korean. Polite versions, K-drama examples and pronunciation, explained by a Korean."
+      }
+    }
+  },
+  {
+    "id": "mwoya",
+    "korean": "뭐야",
+    "romanization": "mwoya",
+    "meaning": {
+      "en": "what is it? / what the…?",
+      "ko": "뭐야"
+    },
+    "explanation": {
+      "en": "\"What?\" or \"What is this?\". Depending on the tone it can be curious, surprised or annoyed. Very common in K-dramas.",
+      "ko": "말투에 따라 궁금함, 놀람, 짜증까지. 드라마 단골 대사."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-kdrama-words"
+    ],
+    "example": {
+      "ko": "이거 뭐야?",
+      "romanization": "igeo mwoya?",
+      "en": "What is this?"
+    }
+  },
+  {
+    "id": "wae",
+    "korean": "왜",
+    "romanization": "wae",
+    "meaning": {
+      "en": "why?",
+      "ko": "왜"
+    },
+    "explanation": {
+      "en": "\"Why?\". Also used when someone calls you: \"왜?\" = \"What is it?\". Polite: 왜요? (waeyo?).",
+      "ko": "'왜?' 누가 부를 때 '응, 왜?'처럼도 써요."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-kdrama-words"
+    ],
+    "example": {
+      "ko": "왜 울어?",
+      "romanization": "wae ureo?",
+      "en": "Why are you crying?"
+    }
+  },
+  {
+    "id": "gaja",
+    "korean": "가자",
+    "romanization": "gaja",
+    "meaning": {
+      "en": "let's go!",
+      "ko": "가자"
+    },
+    "explanation": {
+      "en": "\"Let's go!\" Shouted by idols before stages and by fans before concerts. 가보자고 (gabojago) is the meme version.",
+      "ko": "'가자!' 무대 전, 공연 전 단골 외침. 밈 버전은 '가보자고'."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-kpop-fan-words"
+    ],
+    "example": {
+      "ko": "콘서트 가자!",
+      "romanization": "konseoteu gaja!",
+      "en": "Let's go to the concert!"
+    }
+  },
+  {
+    "id": "hajima",
+    "korean": "하지 마",
+    "romanization": "haji ma",
+    "meaning": {
+      "en": "don't (do it)!",
+      "ko": "하지 마"
+    },
+    "explanation": {
+      "en": "\"Don't!\" or \"Stop it!\". Famous from K-dramas and K-pop lyrics. Polite: 하지 마세요 (haji maseyo).",
+      "ko": "'하지 마!' 드라마와 노래 가사 단골. 존댓말은 '하지 마세요'."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-kdrama-words"
+    ],
+    "example": {
+      "ko": "가지 마, 하지 마.",
+      "romanization": "gaji ma, haji ma.",
+      "en": "Don't go, don't do it."
+    }
+  },
+  {
+    "id": "aish",
+    "korean": "아이씨",
+    "romanization": "aissi (aish)",
+    "meaning": {
+      "en": "ugh! / dammit",
+      "ko": "아이씨"
+    },
+    "explanation": {
+      "en": "An annoyed \"ugh!\" heard in K-dramas, often written aish. It's mildly rude, so don't say it to elders or strangers.",
+      "ko": "짜증 날 때 나오는 말. 약간 거친 표현이라 윗사람 앞에선 금지."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-kdrama-words"
+    ],
+    "seo": {
+      "title": {
+        "en": "Aish Meaning: What 'Aish' (아이씨) Means in K-dramas"
+      },
+      "desc": {
+        "en": "Aish (아이씨) is an annoyed \"ugh!\" you hear in K-dramas. What it means, how rude it is and when not to say it, explained by a Korean."
+      }
+    }
+  },
+  {
+    "id": "jjang",
+    "korean": "짱",
+    "romanization": "jjang",
+    "meaning": {
+      "en": "the best",
+      "ko": "짱"
+    },
+    "explanation": {
+      "en": "\"The best!\" or \"awesome\", usually with a thumbs-up. 짱이야 (jjangiya) = you're the best.",
+      "ko": "'최고!' 엄지척과 함께."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-kpop-fan-words"
+    ],
+    "example": {
+      "ko": "오늘 무대 진짜 짱이었어!",
+      "romanization": "oneul mudae jinjja jjangieosseo!",
+      "en": "Today's stage was the best!"
+    }
+  },
+  {
+    "id": "omo",
+    "korean": "어머",
+    "romanization": "eomeo",
+    "meaning": {
+      "en": "oh my!",
+      "ko": "어머"
+    },
+    "explanation": {
+      "en": "A surprised \"oh my!\", heard a lot in K-dramas. Also 어머나 (eomeona) and 오모 (omo), the way many fans write it.",
+      "ko": "놀랐을 때 '어머!', '어머나!'."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-kdrama-words"
+    ],
+    "example": {
+      "ko": "어머, 너무 예쁘다!",
+      "romanization": "eomeo, neomu yeppeuda!",
+      "en": "Oh my, so pretty!"
+    },
+    "seo": {
+      "title": {
+        "en": "Omo Meaning: What 'Omo' (어머) Means in K-dramas"
+      },
+      "desc": {
+        "en": "Omo or eomeo (어머) is a surprised \"oh my!\" in Korean. How to use omo, omona and aigoo, with K-drama examples."
+      }
+    }
+  },
+  {
+    "id": "selca",
+    "korean": "셀카",
+    "romanization": "selka",
+    "meaning": {
+      "en": "selfie",
+      "ko": "셀카"
+    },
+    "explanation": {
+      "en": "Konglish for \"self camera\": a selfie. Idols' 셀카 on social media make fans very happy.",
+      "ko": "셀프 카메라의 줄임말, 셀피."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-kpop-fan-words"
+    ],
+    "example": {
+      "ko": "같이 셀카 찍자!",
+      "romanization": "gachi selka jjikja!",
+      "en": "Let's take a selfie together!"
+    }
+  },
+  {
+    "id": "skinship",
+    "korean": "스킨십",
+    "romanization": "seukinsip",
+    "meaning": {
+      "en": "physical affection",
+      "ko": "스킨십"
+    },
+    "explanation": {
+      "en": "Konglish for touching, hugging and holding hands between couples or friends. Not an English word, but every Korean knows it.",
+      "ko": "연인이나 친구 사이의 신체 접촉. 영어엔 없는 콩글리시."
+    },
+    "level": "beginner",
+    "from": [
+      "korean-love-words"
+    ]
+  },
+  {
+    "id": "yeonseupsaeng",
+    "korean": "연습생",
+    "romanization": "yeonseupsaeng",
+    "meaning": {
+      "en": "trainee (K-pop)",
+      "ko": "연습생"
+    },
+    "explanation": {
+      "en": "Someone training at an entertainment agency to debut as an idol, often for years, with singing, dance and language lessons.",
+      "ko": "아이돌 데뷔를 준비하며 기획사에서 훈련받는 사람."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-kpop-fan-words"
+    ],
+    "example": {
+      "ko": "연습생 기간이 5년이었대.",
+      "romanization": "yeonseupsaeng gigani onyeonieotdae.",
+      "en": "They say they were a trainee for five years."
+    },
+    "seo": {
+      "title": {
+        "en": "Trainee Meaning in K-pop: What Is a Yeonseupsaeng (연습생)?"
+      },
+      "desc": {
+        "en": "A K-pop trainee (연습생, yeonseupsaeng) trains at an agency for years before debuting. What trainees do and how idols debut, explained by a Korean."
+      }
+    }
+  },
+  {
+    "id": "senteo",
+    "korean": "센터",
+    "romanization": "senteo",
+    "meaning": {
+      "en": "center (the member in the middle)",
+      "ko": "센터"
+    },
+    "explanation": {
+      "en": "The member who stands in the middle in key parts of a performance, often the face of a song.",
+      "ko": "무대에서 가운데에 서는 멤버."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-kpop-fan-words"
+    ]
+  },
+  {
+    "id": "sasaeng",
+    "korean": "사생팬",
+    "romanization": "sasaeng-paen",
+    "meaning": {
+      "en": "obsessive fan who invades privacy",
+      "ko": "사생팬"
+    },
+    "explanation": {
+      "en": "Fans who follow idols to their homes, flights or private places. Korean fans and agencies strongly condemn it. Respect idols' privacy: enjoy official schedules only.",
+      "ko": "아이돌의 사생활을 침해하는 팬. 공식 일정만 즐겨 주세요."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-kpop-fan-words"
+    ],
+    "seo": {
+      "title": {
+        "en": "Sasaeng Meaning in K-pop (사생팬) and Why Fans Reject It"
+      },
+      "desc": {
+        "en": "Sasaeng (사생팬) means fans who invade idols' privacy. What the word means and why Korean fans and agencies condemn it."
+      }
+    }
+  },
+  {
+    "id": "chaeae",
+    "korean": "차애",
+    "romanization": "chaeae",
+    "meaning": {
+      "en": "second-favourite member",
+      "ko": "차애"
+    },
+    "explanation": {
+      "en": "Your second bias: the member you love right after your 최애 (choeae, ultimate bias).",
+      "ko": "최애 다음으로 좋아하는 멤버."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-kpop-fan-words"
+    ],
+    "example": {
+      "ko": "최애는 정원, 차애는 니키!",
+      "romanization": "choeaeneun jeongwon, chaeaeneun niki!",
+      "en": "My bias is Jungwon, my second is Ni-ki!"
+    }
   }
 ]
