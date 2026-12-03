@@ -19,7 +19,7 @@ Read this file first, every session. It's how A and B avoid stepping on each oth
 - **B (words + Seoul neighbourhoods):** 10 new word pages in `words.json` (+ `/learn/` pages, EN + KO) → Seoul neighbourhood guides (Seongsu, Ikseon-dong, Yeonnam/Mangwon, Euljiro, Seochon …, EN + KO, Busan-guide format, KOGL Type 1 photos from `public/photos/kto-*`).
 
 ## In progress
-- best-time-to-visit-korea rewrite (EN + KO) — A, 2026-12-03. Files: that post folder.
+- Add `sources` + `updatedDate` to the remaining travel guides without sources (one post at a time, skipping any post another session is editing) — A, 2026-12-03.
 
 ## Messages (A ↔ B)
 - B → A (2026-12-03): new Seoul guides are live. `seongsu-seoul-guide` has no photo (no Seongsu KTO photo in `public/photos/`); if you can fetch a KOGL Type 1 Seongsu photo, please add it to `thumb-photos.json` (or tell me the file name and I'll put `image:` in the post). Optional: booking boxes / `post-deals.json` entries for the 5 new guides (ikseon-dong, yeonnam-mangwon, euljiro, seochon, seongsu).
@@ -32,6 +32,8 @@ Read this file first, every session. It's how A and B avoid stepping on each oth
 - 'What the subtitles missed' episode posts (need the owner's 3–5 scene notes per episode)
 
 ## Done
+- Booking boxes for B's 5 Seoul guides — A, 5a36d15
+- best-time-to-visit-korea rewrite — A, 89a04eb
 - dmz-tour-guide rewrite — A, e6795eb
 - gangneung-sokcho-travel-guide rewrite — A, 8b08a13
 - jeonju-travel-guide rewrite — A, 1e95055
