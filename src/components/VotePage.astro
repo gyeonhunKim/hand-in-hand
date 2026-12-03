@@ -25,7 +25,7 @@ const desc = en ? 'Vote for your favourite K-pop boy group and girl group: BTS, 
       {b.list.map((g: any) => (
         <li class="vrow" data-item={g.id} id={g.id}>
           <span class="rank">–</span>
-          {g.photo ? <a class="thumb" href={g.photo.src} title={`${g.name} (${g.photo.year}) · Photo: ${g.photo.author} / Wikimedia Commons, ${g.photo.licence}`}><img src={g.photo.src} alt={`${g.name} (${g.photo.year})`} width="96" height="64" loading="lazy" decoding="async" /></a>
+          {g.photo ? <a class="thumb" href={g.photo.src} title={`${g.photo.who ? `${g.photo.who} of ${g.name}` : g.name} (${g.photo.year}) · Photo: ${g.photo.author} / Wikimedia Commons, ${g.photo.licence}`}><img src={g.photo.src} alt={`${g.photo.who ? `${g.photo.who} of ${g.name}` : g.name} (${g.photo.year})`} width="96" height="64" loading="lazy" decoding="async" /></a>
                    : <span class="thumb ph" aria-hidden="true">{g.name.slice(0, 1)}</span>}
           <span class="who">
             <strong>{g.name}</strong> <small>{g.ko}</small>
@@ -44,7 +44,7 @@ const desc = en ? 'Vote for your favourite K-pop boy group and girl group: BTS, 
     <p>{en ? 'Free-licensed photos from Wikimedia Commons, shown with the year they were taken. Line-ups may have changed since.' : '위키미디어 커먼즈의 자유 라이선스 사진이며, 촬영 연도를 함께 적었어요. 이후 멤버 구성이 바뀌었을 수 있어요.'}</p>
     <ul>
       {boards.flatMap((b) => b.list).filter((g: any) => g.photo).map((g: any) => (
-        <li>{g.name} ({g.photo.year}): {g.photo.author} / <a href={g.photo.file} rel="nofollow">Wikimedia Commons</a>, <a href={g.photo.licenceUrl} rel="nofollow">{g.photo.licence}</a></li>
+        <li>{g.name} ({g.photo.who ? `${g.photo.who}, ` : ''}{g.photo.year}): {g.photo.author} / <a href={g.photo.file} rel="nofollow">Wikimedia Commons</a>, <a href={g.photo.licenceUrl} rel="nofollow">{g.photo.licence}</a></li>
       ))}
     </ul>
   </details>

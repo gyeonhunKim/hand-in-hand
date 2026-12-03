@@ -99,7 +99,16 @@
       "name": "NCT 127",
       "ko": "엔시티 127",
       "fandom": "NCTzen",
-      "debut": 2016
+      "debut": 2016,
+      "photo": {
+        "src": "/photos/cc-grp-nct-127.webp",
+        "author": "SammyJewel",
+        "file": "https://commons.wikimedia.org/wiki/File:Yuta_Nakamoto_NCT_127_Chain_2025.png",
+        "licence": "CC BY 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "year": "2025",
+        "who": "Yuta"
+      }
     },
     {
       "id": "nct-dream",
@@ -203,14 +212,31 @@
       "name": "SHINee",
       "ko": "샤이니",
       "fandom": "Shawol",
-      "debut": 2008
+      "debut": 2008,
+      "photo": {
+        "src": "/photos/cc-grp-shinee.webp",
+        "author": "Marie Claire Korea",
+        "file": "https://commons.wikimedia.org/wiki/File:(Marie_Claire_Korea)_We,_SHINee_-_Video_46s.jpg",
+        "licence": "CC BY 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "year": "2018"
+      }
     },
     {
       "id": "bigbang",
       "name": "BIGBANG",
       "ko": "빅뱅",
       "fandom": "VIP",
-      "debut": 2006
+      "debut": 2006,
+      "photo": {
+        "src": "/photos/cc-grp-bigbang.webp",
+        "author": "티비텐 TV10",
+        "file": "https://commons.wikimedia.org/wiki/File:G-Dragon_in_October_2025.jpg",
+        "licence": "CC BY 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "year": "2025",
+        "who": "G-Dragon"
+      }
     },
     {
       "id": "p1harmony",
@@ -281,7 +307,15 @@
       "ko": "아이브",
       "fandom": "DIVE",
       "debut": 2021,
-      "post": "who-are-ive"
+      "post": "who-are-ive",
+      "photo": {
+        "src": "/photos/cc-ive-2023.webp",
+        "author": "티비텐 TV10",
+        "file": "https://commons.wikimedia.org/wiki/File:2023_MMA_IVE.jpg",
+        "licence": "CC BY 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "year": "2023"
+      }
     },
     {
       "id": "le-sserafim",
@@ -394,7 +428,15 @@
       "name": "NMIXX",
       "ko": "엔믹스",
       "fandom": "NSWER",
-      "debut": 2022
+      "debut": 2022,
+      "photo": {
+        "src": "/photos/cc-grp-nmixx.webp",
+        "author": "K-POPIT 케이팝잇",
+        "file": "https://commons.wikimedia.org/wiki/File:20230414_NMIXX_(엔믹스).jpg",
+        "licence": "CC BY 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "year": "2023"
+      }
     },
     {
       "id": "red-velvet",
