@@ -2440,5 +2440,233 @@
       "romanization": "jeoneun maneuro seumulahobieyo.",
       "en": "I'm 29 in international age."
     }
+  },
+  {
+    "id": "matjip",
+    "korean": "맛집",
+    "romanization": "matjip",
+    "meaning": {
+      "en": "a restaurant (or café) known for being delicious",
+      "ko": "맛있기로 소문난 식당이나 카페"
+    },
+    "explanation": {
+      "en": "맛 (taste) + 집 (house). Koreans search \"[neighbourhood] 맛집\" before eating anywhere, and you'll see the word on signs, menus and every food post. A café famous for cake is a 디저트 맛집 (dessert matjip).",
+      "ko": "맛 + 집. 한국 사람은 어디서 먹기 전에 \"동네 이름 + 맛집\"부터 검색하죠. 간판, 메뉴판, 음식 게시물마다 보이는 말이에요. 케이크가 유명한 카페는 \"디저트 맛집\"."
+    },
+    "example": {
+      "ko": "여기 성수동 맛집이래요.",
+      "romanization": "yeogi seongsu-dong matjibiraeyo.",
+      "en": "They say this place is a matjip in Seongsu."
+    },
+    "level": "beginner",
+    "from": [
+      "how-koreans-find-good-restaurants",
+      "eat-like-a-local-seoul-neighbourhoods",
+      "top5-korean-cafe-words"
+    ]
+  },
+  {
+    "id": "hatpeul",
+    "korean": "핫플",
+    "romanization": "hatpeul (hot place)",
+    "meaning": {
+      "en": "a trendy place everyone is going to right now",
+      "ko": "요즘 사람들이 몰리는 인기 장소"
+    },
+    "explanation": {
+      "en": "Short for 핫플레이스, the Konglish \"hot place\". A new café, a pop-up or a whole neighbourhood can be a 핫플. Seongsu-dong and Euljiro are often called Seoul's 핫플. Expect queues and lots of photos.",
+      "ko": "\"핫플레이스\"의 줄임말이에요. 새로 생긴 카페, 팝업 스토어, 동네 전체도 핫플이 될 수 있어요. 성수동이나 을지로가 대표적인 서울 핫플이죠. 줄과 사진 찍는 사람은 기본."
+    },
+    "example": {
+      "ko": "요즘 핫플이 어디예요?",
+      "romanization": "yojeum hatpeuri eodiyeyo?",
+      "en": "Where's the hot place these days?"
+    },
+    "level": "beginner",
+    "from": [
+      "eat-like-a-local-seoul-neighbourhoods",
+      "seoul-overrated-vs-underrated"
+    ]
+  },
+  {
+    "id": "nopo",
+    "korean": "노포",
+    "romanization": "nopo",
+    "meaning": {
+      "en": "an old restaurant that has been open for decades",
+      "ko": "수십 년 한자리를 지켜 온 오래된 가게"
+    },
+    "explanation": {
+      "en": "From 老鋪 (old shop). A 노포 is a restaurant run for decades, often by the same family: plastic stools, a short menu, one dish done very well. Younger Koreans now seek them out, especially in Euljiro and around Jongno.",
+      "ko": "오래된 가게라는 뜻의 한자어(老鋪)예요. 플라스틱 의자, 짧은 메뉴, 한 가지 음식을 아주 잘하는 수십 년 된 식당. 요즘은 젊은 사람들이 일부러 찾아다니고, 을지로·종로 쪽에 많아요."
+    },
+    "example": {
+      "ko": "이 집은 40년 된 노포예요.",
+      "romanization": "i jibeun sasip nyeon doen nopoyeyo.",
+      "en": "This place is a 40-year-old nopo."
+    },
+    "level": "intermediate",
+    "from": [
+      "how-koreans-find-good-restaurants",
+      "eat-like-a-local-seoul-neighbourhoods"
+    ]
+  },
+  {
+    "id": "weiting",
+    "korean": "웨이팅",
+    "romanization": "weiting (waiting)",
+    "meaning": {
+      "en": "the queue or waiting list at a popular place",
+      "ko": "인기 있는 가게의 대기 줄, 대기 명단"
+    },
+    "explanation": {
+      "en": "The English word \"waiting\" used as a noun: the queue at a busy restaurant or café. Many places now use a tablet at the door or an app instead of a line, so you leave your phone number and get a text when it's your turn (a Korean number helps).",
+      "ko": "영어 waiting을 명사로 쓰는 말로, 인기 가게 앞 대기 줄을 뜻해요. 요즘은 문 앞 태블릿이나 앱으로 대기 등록을 하고 차례가 되면 문자가 오는 곳이 많아요(한국 번호가 있으면 편해요)."
+    },
+    "example": {
+      "ko": "웨이팅 몇 팀 있어요?",
+      "romanization": "weiting myeot tim isseoyo?",
+      "en": "How many groups are waiting?"
+    },
+    "level": "beginner",
+    "from": [
+      "how-koreans-find-good-restaurants"
+    ]
+  },
+  {
+    "id": "golmok",
+    "korean": "골목",
+    "romanization": "golmok",
+    "meaning": {
+      "en": "an alley, a narrow side street",
+      "ko": "좁은 뒷길, 골목길"
+    },
+    "explanation": {
+      "en": "The small lanes behind the main roads, where much of Seoul's best eating and wandering happens. Ikseon-dong's hanok alleys and the 골목 behind Seochon and Mangwon are good examples. 먹자골목 is an \"eating alley\" full of restaurants.",
+      "ko": "큰길 뒤 좁은 길이에요. 서울의 맛있는 가게와 산책할 만한 곳은 대부분 골목에 있죠. 익선동 한옥 골목, 서촌·망원 뒷골목이 좋은 예. 식당이 모인 길은 \"먹자골목\"."
+    },
+    "example": {
+      "ko": "골목 안쪽에 작은 카페가 있어요.",
+      "romanization": "golmok anjjoge jageun kapega isseoyo.",
+      "en": "There's a small café inside the alley."
+    },
+    "level": "beginner",
+    "from": [
+      "eat-like-a-local-seoul-neighbourhoods"
+    ]
+  },
+  {
+    "id": "dongne",
+    "korean": "동네",
+    "romanization": "dongne",
+    "meaning": {
+      "en": "neighbourhood, the local area",
+      "ko": "사는 곳 근처, 마을"
+    },
+    "explanation": {
+      "en": "Your local area, the streets around home. Koreans also use it for any neighbourhood: 동네 카페 is a small local café rather than a chain, and 동네 친구 is a friend who lives nearby. Seoul place names often end in -동 (dong), the official district.",
+      "ko": "사는 곳 주변을 말해요. \"동네 카페\"는 체인점이 아닌 작은 카페, \"동네 친구\"는 근처 사는 친구. 서울 지명 끝의 \"-동\"은 행정동 이름이에요."
+    },
+    "example": {
+      "ko": "우리 동네에 맛집이 많아요.",
+      "romanization": "uri dongne-e matjibi manayo.",
+      "en": "There are lots of good restaurants in my neighbourhood."
+    },
+    "level": "beginner",
+    "from": [
+      "eat-like-a-local-seoul-neighbourhoods",
+      "where-to-stay-in-seoul"
+    ]
+  },
+  {
+    "id": "a-a",
+    "korean": "아아",
+    "romanization": "a-a",
+    "meaning": {
+      "en": "iced americano",
+      "ko": "아이스 아메리카노"
+    },
+    "explanation": {
+      "en": "Short for 아이스 아메리카노, Korea's everyday café drink. Hot americano is 뜨아 (tteu-a). People who drink iced americano even in winter are 얼죽아: \"iced americano even if I freeze to death\".",
+      "ko": "아이스 아메리카노의 줄임말. 한국 카페의 국민 음료죠. 따뜻한 아메리카노는 \"뜨아\". 한겨울에도 아이스만 마시는 사람은 \"얼죽아\"(얼어 죽어도 아이스 아메리카노)."
+    },
+    "example": {
+      "ko": "아아 한 잔 주세요.",
+      "romanization": "a-a han jan juseyo.",
+      "en": "One iced americano, please."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-korean-cafe-words"
+    ]
+  },
+  {
+    "id": "pojang",
+    "korean": "포장",
+    "romanization": "pojang",
+    "meaning": {
+      "en": "takeaway, to go (also: packaging)",
+      "ko": "가져가기, 테이크아웃"
+    },
+    "explanation": {
+      "en": "What you say when you want food or coffee to go. The staff often ask 드시고 가세요? (Eating here?) and you answer 포장이요 (to go) or 먹고 갈게요 (for here). Some cafés charge a little less for 포장.",
+      "ko": "음식이나 커피를 가져갈 때 쓰는 말이에요. 직원이 \"드시고 가세요?\" 하고 물으면 \"포장이요\" 또는 \"먹고 갈게요\". 포장하면 조금 싸게 해 주는 카페도 있어요."
+    },
+    "example": {
+      "ko": "포장이요.",
+      "romanization": "pojang-iyo.",
+      "en": "To go, please."
+    },
+    "level": "beginner",
+    "from": [
+      "top5-korean-cafe-words",
+      "top5-korean-restaurant-phrases"
+    ]
+  },
+  {
+    "id": "hwanseung",
+    "korean": "환승",
+    "romanization": "hwanseung",
+    "meaning": {
+      "en": "transfer (between subway lines or buses)",
+      "ko": "갈아타기"
+    },
+    "explanation": {
+      "en": "You hear it on every Seoul subway announcement: \"갈아타실 분은…\" and see 환승 on the signs to other lines. With a T-money or other transport card, a transfer between subway and bus within about 30 minutes is free or cheap, but only if you tap your card when you get off the bus too.",
+      "ko": "서울 지하철 안내 방송과 표지판에서 계속 나오는 말이에요. 교통카드를 쓰면 지하철과 버스 사이 환승이 대략 30분 안이면 무료이거나 아주 싸요. 단, 버스에서 내릴 때도 카드를 꼭 찍어야 해요."
+    },
+    "example": {
+      "ko": "을지로3가역에서 환승하세요.",
+      "romanization": "euljiro-samga-yeogeseo hwanseunghaseyo.",
+      "en": "Transfer at Euljiro 3-ga Station."
+    },
+    "level": "beginner",
+    "from": [
+      "getting-around-korea",
+      "tmoney-vs-wowpass"
+    ]
+  },
+  {
+    "id": "chulgu",
+    "korean": "출구",
+    "romanization": "chulgu",
+    "meaning": {
+      "en": "exit (of a subway station)",
+      "ko": "나가는 곳, 지하철역 출구"
+    },
+    "explanation": {
+      "en": "Seoul subway stations have many numbered exits, sometimes over ten, and they can come out blocks apart. Directions in Korea almost always say which one: \"성수역 3번 출구\" (Seongsu Station Exit 3). Check the exit before you walk up the stairs.",
+      "ko": "서울 지하철역은 출구가 많고 번호가 있어요. 10개가 넘는 역도 있고 출구끼리 한참 떨어져 있기도 하죠. 그래서 길 안내는 거의 \"성수역 3번 출구\"처럼 출구 번호로 해요. 계단 올라가기 전에 번호부터 확인!"
+    },
+    "example": {
+      "ko": "3번 출구로 나오세요.",
+      "romanization": "sambeon chulguro naoseyo.",
+      "en": "Come out of Exit 3."
+    },
+    "level": "beginner",
+    "from": [
+      "getting-around-korea",
+      "tmoney-vs-wowpass"
+    ]
   }
 ]
