@@ -41,3 +41,5 @@ words: ["yeogiyo", "imo", "masisseoyo", "gyesan", "deol-maepge"]
 **주세요** = "~를 주세요". 어떤 명사든 부탁으로 바꿔 줘요. **물 주세요**, **이거 주세요**. 한 단어로 무한 활용!
 
 </div>
+
+👉 호텔에서: [호텔 한국어: 체크인, 짐 맡기기, 문제 생겼을 때](/ko/posts/korean-phrases-for-hotels/)

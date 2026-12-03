@@ -93,3 +93,5 @@ My other honest tips:
 At the hotel: **체크인할게요** (*chekeu-in halgeyo*) = I'd like to check in. **짐 맡길 수 있어요?** (*jim matgil su isseoyo?*) = Can I leave my luggage here?
 
 </div>
+
+👉 At the hotel: [Korean phrases for hotels: check-in, luggage and problems](/posts/korean-phrases-for-hotels/)

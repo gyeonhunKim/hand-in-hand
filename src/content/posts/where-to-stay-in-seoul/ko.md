@@ -93,3 +93,5 @@ image: /photos/kto-hongdae.webp
 외국인 친구에게 알려 줄 문장: **체크인할게요.** / **짐 맡길 수 있어요?**
 
 </div>
+
+👉 호텔에서: [호텔 한국어: 체크인, 짐 맡기기, 문제 생겼을 때](/ko/posts/korean-phrases-for-hotels/)

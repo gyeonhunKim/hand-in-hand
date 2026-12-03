@@ -31,3 +31,5 @@ A bag, please. Shopping bags often cost a little extra in Korea.
 **그냥 구경하는 거예요** (*geunyang gugyeonghaneun geoyeyo*) = I'm just looking. Useful when staff follow you around!
 
 </div>
+
+👉 At the hotel: [Korean phrases for hotels: check-in, luggage and problems](/posts/korean-phrases-for-hotels/)
