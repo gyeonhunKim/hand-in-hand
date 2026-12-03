@@ -42,6 +42,9 @@ The bridge between Buda and Pest. Look back for the castle, forward for the city
 **4. The Danube promenade on the Pest side**
 Walk along the river and now the castle and Fisherman’s Bastion glow across from you.
 
+![Buda Castle at sunset, seen from the Pest riverside with tram tracks in front](/photos/kc-budapest-sunset-castle.webp)
+*Buda Castle at sunset from the Pest riverside. Photo: taken by KChingu.*
+
 ![Buda Castle seen from the Danube at night](/photos/kc-budapest-night.webp)
 *Buda Castle from the Danube. Photo: KChingu.*
 
