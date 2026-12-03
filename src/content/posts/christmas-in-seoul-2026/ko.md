@@ -50,6 +50,7 @@ sources:
 </div>
 
 ## 더 보기
+- [한국어 메리 크리스마스](/ko/posts/merry-christmas-in-korean/)
 - [서울 야경 명소](/ko/posts/seoul-night-views/)
 - [서울에서 꼭 해야 할 것 Top 5](/ko/posts/top5-things-to-do-in-seoul/)
 

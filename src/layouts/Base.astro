@@ -4,6 +4,9 @@ import { SITE_NAME, ADSENSE_CLIENT, PINTEREST_VERIFY, BING_VERIFY, GOOGLE_VERIFY
 interface Props { lang: Lang; title?: string; description?: string; altPath?: string | null; jsonLd?: object; image?: string; noindex?: boolean; htmlLang?: string; langs?: Lang[]; canonicalPath?: string; article?: { published: Date; section?: string } }
 const { lang, title, description = ui[lang].tagline, altPath = '', jsonLd, image, noindex = false, htmlLang, langs, canonicalPath, article } = Astro.props;
 const t = ui[lang];
+// Christmas season (1–26 December, Korea time): light snow + a small tree on the logo. CI rebuilds every 3 h, so it turns itself off.
+const _kst = new Date((process.env.SITE_NOW ? new Date(process.env.SITE_NOW) : new Date()).getTime() + 9 * 3600e3);
+const festive = _kst.getUTCMonth() === 11 && _kst.getUTCDate() <= 26;
 const fullTitle = title ? `${title} | ${SITE_NAME}` : `${SITE_NAME} — ${lang !== 'ko' ? 'K-drama filming locations & Korea travel, from a Korean' : '한국인이 알려 주는 K-드라마 촬영지와 한국 여행'}`;
 const other: Lang = lang === 'ko' ? 'en' : lang === 'en' ? 'ko' : 'en';
 // Languages this page exists in (alternates). Default: this language, plus the other of en/ko when altPath is given.
@@ -74,10 +77,10 @@ const nav = [
   })();
 </script>`} />}
 </head>
-<body>
+<body class={festive ? 'xmas' : undefined}>
   <header class="site-header">
     <div class="wrap bar">
-      <a class="logo" href={href(lang)}><span class="k">K</span>chingu</a>
+      <a class="logo" href={href(lang)}><span class="k">K</span>chingu{festive && <span class="tree" aria-hidden="true">🎄</span>}</a>
       <div class="right">
         <span class="clock" id="clock" title={lang !== 'ko' ? 'Time in Seoul now' : '지금 서울 시간'} hidden><span class="cdot"></span>🇰🇷 <b data-seoul></b> <i class="cic" data-seoul-ic></i><span class="cme"> · {lang !== 'ko' ? 'you' : '내 시간'} <b data-me></b> <i class="cic" data-me-ic></i></span></span>
         <div class="search" id="search">
@@ -102,6 +105,7 @@ const nav = [
       })}
     </nav>
   </header>
+  {festive && <div class="snow" aria-hidden="true">{Array.from({ length: 18 }, (_, i) => <i style={`left:${(i * 37) % 100}%;animation-delay:-${(i * 1.7) % 9}s;animation-duration:${8 + (i % 5) * 2}s;font-size:${8 + (i % 4) * 3}px`}>❄</i>)}</div>}
   <main class="wrap"><slot /></main>
   <script is:inline define:vars={{ indexUrl: `${import.meta.env.BASE_URL}search/${lang === 'ko' ? 'ko' : 'en'}.json`, noHits: lang !== 'ko' ? 'Nothing found. Try another word!' : '검색 결과가 없어요. 다른 단어로 찾아보세요!' }}>
     (() => {
@@ -183,6 +187,11 @@ const nav = [
   .site-header { position:sticky; top:0; z-index:20; background:rgba(250,248,246,.92); backdrop-filter: blur(10px); border-bottom:1px solid var(--line); }
   .bar { display:flex; justify-content:space-between; align-items:center; padding-top:12px; padding-bottom:6px; }
   .logo { white-space:nowrap; font-weight:900; font-size:1.35rem; color:var(--text); text-decoration:none; letter-spacing:-.03em; }
+  .logo .tree { font-size:.8em; margin-left:3px; }
+  .snow { position:fixed; inset:0 0 auto 0; height:100vh; pointer-events:none; overflow:hidden; z-index:50; }
+  .snow i { position:absolute; top:-20px; color:#c9d6e8; opacity:.75; font-style:normal; animation-name:fall; animation-timing-function:linear; animation-iteration-count:infinite; }
+  @keyframes fall { to { transform: translate3d(30px, 105vh, 0) rotate(240deg); } }
+  @media (prefers-reduced-motion: reduce) { .snow { display:none; } }
   .logo .k { display:inline-block; background: var(--accent); color:#fff; border-radius:6px; padding:0 7px; margin-right:3px; }
   .right { display:flex; align-items:center; gap:8px; }
   .search { position:relative; }

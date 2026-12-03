@@ -4,7 +4,7 @@ description: "How do Koreans celebrate the end of the year and New Year? Five Ko
 category: learn
 series: top5
 sticker: pouch
-pubDate: 2026-12-08T05:00:00Z
+pubDate: 2026-12-03T11:00:00Z
 words: ["yeonmal", "songnyeonhoe", "saehae-bok", "tteokguk", "haedoji"]
 ---
 

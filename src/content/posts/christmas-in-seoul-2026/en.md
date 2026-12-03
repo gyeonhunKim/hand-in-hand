@@ -49,6 +49,7 @@ My honest tips:
 </div>
 
 ## More
+- [How to say Merry Christmas in Korean](/posts/merry-christmas-in-korean/)
 - [Best night views in Seoul](/posts/seoul-night-views/)
 - [Top 5 things to do in Seoul](/posts/top5-things-to-do-in-seoul/)
 

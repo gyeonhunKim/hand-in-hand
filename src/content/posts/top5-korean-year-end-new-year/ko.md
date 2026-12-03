@@ -4,7 +4,7 @@ description: "12월과 1월에 꼭 쓰는 한국어 다섯 개. 그리고 외국
 category: learn
 series: top5
 sticker: pouch
-pubDate: 2026-12-08T05:00:00Z
+pubDate: 2026-12-03T11:00:00Z
 words: ["yeonmal", "songnyeonhoe", "saehae-bok", "tteokguk", "haedoji"]
 ---
 

@@ -16,6 +16,8 @@ import { ktoCredit } from '../lib/credits';
 import { getUpcomingEvents } from '../lib/events';
 interface Props { lang: Lang }
 const { lang } = Astro.props; const t = ui[lang]; const en = lang !== 'ko';
+const _kst = new Date((process.env.SITE_NOW ? new Date(process.env.SITE_NOW) : new Date()).getTime() + 9 * 3600e3);
+const festive = _kst.getUTCMonth() === 11 && _kst.getUTCDate() <= 26;
 const posts = await getPosts(lang);
 // "This week on KChingu": shows that the site moves every week (scheduled posts go live on their own).
 const NOW = process.env.SITE_NOW ? new Date(process.env.SITE_NOW) : new Date();
@@ -69,6 +71,11 @@ for (const r of await getTitles(lang)) index[href(lang, `title/${r.id.split('/')
       <a class="btn ghost" href={href(lang, 'jeju/')}>🍊 {en ? 'Jeju' : '제주'}</a>
       <a class="btn ghost" href={href(lang, 'from-europe/')}>🇪🇺 {en ? 'Coming from Europe?' : '유럽에서 오는 친구'}</a>
     </div>
+    {festive && (
+      <a class="xmasbar" href={href(lang, 'posts/christmas-in-seoul-2026/')}>
+        <span>🎄</span><span><strong>{en ? 'Christmas in Korea' : '한국의 크리스마스'}</strong> {en ? 'Seoul lights, Christmas markets and how Koreans really celebrate →' : '서울 불빛, 크리스마스 마켓, 한국인이 보내는 크리스마스 →'}</span>
+      </a>
+    )}
   </section>
 
   {(weekNew.length + weekUpd.length) > 0 && (
@@ -191,6 +198,8 @@ for (const r of await getTitles(lang)) index[href(lang, `title/${r.id.split('/')
   .dbtns .vs { font-weight:900; color:var(--muted); }
   .debate .dmore { display:inline-block; margin-top:12px; font-weight:700; font-size:.9rem; color:var(--accent); }
   .hero { margin:36px 0 22px; max-width:760px; }
+  .xmasbar { display:flex; gap:10px; align-items:center; margin-top:16px; padding:12px 16px; border-radius:14px; background:linear-gradient(90deg,#0f5132,#b4232c); color:#fff; text-decoration:none; font-size:.95rem; box-shadow: var(--shadow); }
+  .xmasbar span:first-child { font-size:1.5rem; } .xmasbar:hover { filter:brightness(1.08); }
   .timeline { margin:-4px 0 14px; font-weight:700; color:var(--accent); min-height:1.4em; }
   .films { margin-top:10px; }
   .frow { display:grid; grid-template-columns:repeat(auto-fill,minmax(250px,1fr)); gap:14px; }
