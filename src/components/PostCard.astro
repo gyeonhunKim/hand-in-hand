@@ -10,6 +10,8 @@ const contentLang = post.id.split('/')[1];
 const gen = `covers/${slug}-${contentLang}-card.jpg`;
 const genUrl = fs.existsSync(path.join(process.cwd(), 'public', gen)) ? `${import.meta.env.BASE_URL}${gen}` : null;
 // KTO / own photos get the generated card (photo + title hook); key art and infographics are shown as they are.
+// Free-licensed celebrity photos (cc-*) are portraits: show the whole photo over a blurred copy, so faces are never cut off.
+const portrait = /^\/photos\/cc-/.test(d.image ?? '');
 const cover = (/^\/photos\/(kto|kc)-/.test(d.image ?? '') && genUrl) || (localCover(d.image, lang) ?? genUrl);
 const now = process.env.SITE_NOW ? new Date(process.env.SITE_NOW) : new Date();
 const isNew = now.getTime() - d.pubDate.getTime() < 3 * 86_400_000;
@@ -17,7 +19,7 @@ const isUpdated = !isNew && d.updatedDate && now.getTime() - d.updatedDate.getTi
 const fmt = (x: Date) => x.toLocaleDateString(locale(lang), { month: 'short', day: 'numeric' });
 ---
 <a class={`pcard ${d.category}`} href={href(lang, `posts/${postSlug(post.id)}/`)}>
-  <div class={`art ${cover ? 'has-cover' : ''}`}>{cover ? <img class="cover" src={cover} alt="" loading="lazy" /> : <img src={`${import.meta.env.BASE_URL}stickers/${d.sticker}.webp`} alt="" loading="lazy" />}</div>
+  <div class={`art ${cover ? 'has-cover' : ''} ${portrait ? 'portrait' : ''}`} style={portrait && cover ? `--bgimg:url(${cover})` : undefined}>{cover ? <img class="cover" src={cover} alt="" loading="lazy" /> : <img src={`${import.meta.env.BASE_URL}stickers/${d.sticker}.webp`} alt="" loading="lazy" />}</div>
   <div class="body">
     <span class="cat">{d.series === 'local' ? t.topics.local : d.series === 'top5' ? t.topics.top5 : d.series === 'europe' ? t.topics.europe : t.topics[d.category as 'beauty']}{isNew && <b class="new">NEW</b>}{isUpdated && <b class="new upd">{lang === 'ko' ? '업데이트' : 'UPDATED'}</b>}{badge && <b class="badge">{badge}</b>}</span>
     <h3>{d.title}</h3>
@@ -30,6 +32,9 @@ const fmt = (x: Date) => x.toLocaleDateString(locale(lang), { month: 'short', da
   .pcard:hover { box-shadow: var(--shadow); transform: translateY(-2px); }
   .art { aspect-ratio: 16 / 9; display:grid; place-items:center; background: var(--bg2); overflow:hidden; }
   .art img { height:60%; width:auto; }
+  .art.portrait { position:relative; }
+  .art.portrait::before { content:''; position:absolute; inset:-20px; background: var(--bgimg) center/cover; filter: blur(18px) brightness(.85); }
+  .art.portrait img.cover { position:absolute; inset:0; width:100%; height:100% !important; object-fit: contain !important; }
   .art.has-cover img.cover { width:100%; height:100%; object-fit:cover; object-position: top center; transition: transform .3s; }
   .pcard:hover .art img.cover { transform: scale(1.03); }
   .body { padding: 12px 16px 16px; display:flex; flex-direction:column; flex:1; }
