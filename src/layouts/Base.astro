@@ -80,7 +80,7 @@ const nav = [
 <body class={festive ? 'xmas' : undefined}>
   <header class="site-header">
     <div class="wrap bar">
-      <a class="logo" href={href(lang)}><span class="k">K</span>chingu{festive && <span class="tree" aria-hidden="true">🎄</span>}</a>
+      <a class="logo" href={href(lang)} aria-label="KChingu"><span class="k">K</span>ch<span class="li">ı<img src="/logo-tower.png" alt="" width="49" height="128" /></span>ngu{festive && <span class="tree" aria-hidden="true">🎄</span>}</a>
       <div class="right">
         <span class="clock" id="clock" title={lang !== 'ko' ? 'Time in Seoul now' : '지금 서울 시간'} hidden><span class="cdot"></span>🇰🇷 <b data-seoul></b> <i class="cic" data-seoul-ic></i><span class="cme"> · {lang !== 'ko' ? 'you' : '내 시간'} <b data-me></b> <i class="cic" data-me-ic></i></span></span>
         <div class="search" id="search">
@@ -188,6 +188,8 @@ const nav = [
   .site-header { position:sticky; top:0; z-index:20; background:rgba(250,248,246,.92); backdrop-filter: blur(10px); border-bottom:1px solid var(--line); }
   .bar { display:flex; justify-content:space-between; align-items:center; padding-top:12px; padding-bottom:6px; }
   .logo { white-space:nowrap; font-weight:900; font-size:1.35rem; color:var(--text); text-decoration:none; letter-spacing:-.03em; }
+  .logo .li { position:relative; display:inline-block; }
+  .logo .li img { position:absolute; left:50%; transform:translateX(-50%); bottom:74%; height:.62em; width:auto; }
   .logo .tree { font-size:.8em; margin-left:3px; }
   .snow { position:fixed; inset:0 0 auto 0; height:100vh; pointer-events:none; overflow:hidden; z-index:50; }
   .snow i { position:absolute; top:-20px; color:#c9d6e8; opacity:.75; font-style:normal; animation-name:fall; animation-timing-function:linear; animation-iteration-count:1; animation-fill-mode:forwards; }
