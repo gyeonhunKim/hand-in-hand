@@ -60,13 +60,15 @@ const more = (await getPosts(lang)).filter((p) => postSlug(p.id) !== slug)
   .map((p) => { const o = toks(p.data); let sc = 0; for (const w of o) if (mine.has(w)) sc += 1;
     if (p.data.category === d.category) sc += 2; if (d.series && p.data.series === d.series) sc += 3; return { p, sc }; })
   .filter((x) => x.sc >= 2).sort((a, b) => b.sc - a.sc || +b.p.data.pubDate - +a.p.data.pubDate).slice(0, 3).map((x) => x.p);
+// "If a Korean took you" series: list every episode on each episode page.
+const episodes = d.series === 'local' ? (await getPosts(lang, (x: any) => x.series === 'local')).sort((a: any, b: any) => +a.data.pubDate - +b.data.pubDate) : [];
 const fmt = (x: Date) => x.toLocaleDateString(locale(lang), { year: 'numeric', month: 'long', day: 'numeric' });
 // "Last updated": readers should see at a glance how fresh the information is (the site rebuilds every 3 hours).
 const lastMod: Date = d.updatedDate ?? d.pubDate;
 const nowMs = (process.env.SITE_NOW ? new Date(process.env.SITE_NOW) : new Date()).getTime();
 const ageDays = Math.max(0, Math.floor((nowMs - lastMod.getTime()) / 86_400_000));
 const ago = lang === 'ko' ? (ageDays === 0 ? '오늘' : `${ageDays}일 전`) : (ageDays === 0 ? 'today' : ageDays === 1 ? 'yesterday' : `${ageDays} days ago`);
-const topicHref = d.series === 'top5' ? href(lang, 'top5/') : d.series === 'europe' ? href(lang, 'from-europe/') : d.category === 'learn' ? href(lang, 'learn/') : d.category === 'dramas' ? href(lang, 'dramas/') : href(lang, `topics/${d.category}/`);
+const topicHref = d.series === 'local' ? href(lang, 'local/') : d.series === 'top5' ? href(lang, 'top5/') : d.series === 'europe' ? href(lang, 'from-europe/') : d.category === 'learn' ? href(lang, 'learn/') : d.category === 'dramas' ? href(lang, 'dramas/') : href(lang, `topics/${d.category}/`);
 // Card slides made by tools/make_cards.py --site (public/ig/<slug>/01.jpg …)
 const cardDir = path.join(process.cwd(), 'public', 'ig', slug);
 const cards = fs.existsSync(cardDir) ? fs.readdirSync(cardDir).filter((f) => f.endsWith('.jpg')).sort() : [];
@@ -81,7 +83,7 @@ const jsonLd = {
   <article class="post">
     <header class={`phead ${d.category}`}>
       <div>
-        <a class="cat" href={topicHref}>{d.series === 'top5' ? t.topics.top5 : d.series === 'europe' ? t.topics.europe : t.topics[d.category as 'beauty']}</a>
+        <a class="cat" href={topicHref}>{d.series === 'local' ? t.topics.local : d.series === 'top5' ? t.topics.top5 : d.series === 'europe' ? t.topics.europe : t.topics[d.category as 'beauty']}</a>
         <h1>{d.title}</h1>
         <p class="muted dates">
           {lang === 'ko' ? '작성' : 'Published'} <time datetime={d.pubDate.toISOString()}>{fmt(d.pubDate)}</time>
@@ -116,6 +118,13 @@ const jsonLd = {
       <div class="content" lang={contentLang}><Content /></div>
       <aside class="side"><TopWeek lang={lang} variant="side" /></aside>
     </div>
+    {episodes.length > 1 && (
+      <nav class="episodes" aria-label={t.topics.local}>
+        <h2>🧭 {t.topics.local}</h2>
+        <ol>{episodes.map((e: any) => <li>{postSlug(e.id) === slug ? <b>{e.data.thumb ?? e.data.title}</b> : <a href={href(lang, `posts/${postSlug(e.id)}/`)}>{e.data.thumb ?? e.data.title}</a>}</li>)}</ol>
+        <a class="all" href={href(lang, 'local/')}>{lang === 'ko' ? '시리즈 전체 보기 →' : 'See the whole series →'}</a>
+      </nav>
+    )}
     <TopWeek lang={lang} postOnly />
     {more[1] && <a class="alsoread" href={href(lang, `posts/${postSlug(more[1].id)}/`)} hidden><small>{lang === 'ko' ? '함께 읽기' : 'Also read'}</small> {more[1].data.title} →</a>}
     {more[1] && <script is:inline>(function(){var a=document.querySelector('.alsoread');var hs=document.querySelectorAll('.content h2');if(a&&hs.length>=2){hs[Math.min(2,Math.floor(hs.length/2))].before(a);a.hidden=false}})();</script>}
@@ -330,4 +339,8 @@ const jsonLd = {
     .content :global(table) { display: block; overflow-x: auto; }
     .hubcta { font-size: 1.1rem; padding: 12px 14px; }
   }
+  .episodes { margin:28px 0; padding:16px 18px; border:1px solid var(--line); border-radius:14px; background:var(--card, transparent); }
+  .episodes h2 { margin:0 0 8px; font-size:1.05rem; }
+  .episodes ol { margin:0 0 8px; padding-left:1.3em; } .episodes li { margin:4px 0; }
+  .episodes .all { font-size:.9rem; }
 </style>

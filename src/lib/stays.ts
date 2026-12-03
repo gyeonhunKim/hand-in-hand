@@ -18,6 +18,7 @@ export const POST_STAYS: Record<string, string[]> = {
   'vincenzo-filming-locations': ['seoul'], 'parasite-filming-locations': ['seoul'], 'kdrama-filming-locations-korea': ['gangneung', 'jeju', 'busan'],
   'hungary-notes-budapest-night-view': ['budapest'], 'hungary-notes-3-surprises': ['budapest'],
   'jeju-car-rental-guide': ['jeju'], 'seoul-kpop-concert-venues-where-to-stay': ['seoul'], 'korean-phrases-for-hotels': ['seoul', 'busan', 'jeonju'],  'seoul-kdrama-filming-locations': ['seoul'],
+  'korean-pick-naksan-park-vs-namsan': ['seoul'], 'korean-pick-mangwon-market-vs-myeongdong': ['seoul'], 'korean-pick-huinnyeoul-vs-haeundae': ['busan'],
   'kpop-fan-trip-seoul-3-days': ['seoul'], 'korean-menu-words': ['seoul'],
   'korean-fried-chicken-chimaek-guide': ['seoul', 'suwon'], 'kdrama-expressions-daebak-jinjja': ['seoul'],
   'korean-bbq-guide': ['seoul', 'jeju'], 'how-to-say-thank-you-in-korean': ['seoul'], 'how-to-say-sorry-in-korean': ['seoul'],
