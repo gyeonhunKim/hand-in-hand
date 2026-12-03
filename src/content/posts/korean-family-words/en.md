@@ -25,6 +25,9 @@ Who is who in a Korean family. Save the chart, share it with your study group, a
 
 The tricky part: **older siblings' names depend on your own gender**. A girl calls her older brother **오빠**, a boy calls him **형**. A girl calls her older sister **언니**, a boy calls her **누나**. Younger siblings are all **동생**. Koreans use these words for close friends too, not only family!
 
+## Family words outside the family
+Koreans call close friends **언니, 오빠, 누나, 형**, and strangers too: an older woman running a restaurant is **이모** (*imo*, auntie), an older man is **삼촌** (*samchon*, uncle). Call out **이모, 여기요!** in a small restaurant and you sound like a local. 👉 [oppa, unnie and ssi explained](/posts/korean-honorifics-oppa-unnie-ssi/) · [restaurant phrases](/posts/top5-korean-restaurant-phrases/)
+
 <div class="kcorner">
 
 Test yourself every day with the **[Daily Korean Quiz](/quiz/)** 🔥, or see all our **[free Korean word charts](/posts/korean-word-charts/)**.
