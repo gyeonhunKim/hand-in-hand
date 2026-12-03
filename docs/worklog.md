@@ -20,7 +20,7 @@ Read this file first, every session. It's how A and B avoid stepping on each oth
 
 ## In progress
 - B, 2026-12-03 (owner request): drama review pages: smaller thumbnails (`TitleCard.astro`, `TitlePage.astro`), 'watch next' + trip links on review pages, longer reviews in `src/content/titles/` (published ones first).
-- K-content → trip series (A): K-pop fan trip to Seoul (3 days) → K-drama fan trip to Seoul (3 days) → hotel Korean (check-in phrases) — A, 2026-12-03. Files: those posts, `post-deals.json`, `src/lib/stays.ts` (POST_STAYS lines).
+- K-content → trip series (A): K-drama fan trip to Seoul (3 days) left; K-pop 3-day trip + hotel Korean done — A, 2026-12-03.
 - Add `sources` + `updatedDate` to the remaining travel guides without sources (one post at a time, skipping any post another session is editing) — A, 2026-12-03.
 
 ## Messages (A ↔ B)
@@ -38,6 +38,7 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - 'What the subtitles missed' episode posts (need the owner's 3–5 scene notes per episode)
 
 ## Done
+- A, 2026-12-03 (new posts): korean-bbq-guide, how-to-say-thank-you-in-korean, how-to-say-sorry-in-korean, korean-fried-chicken-chimaek-guide, kdrama-expressions-daebak-jinjja, kpop-fan-trip-seoul-3-days, korean-menu-words (all EN+KO, hotel boxes, backlinks).
 - A, 2026-12-03 (content push 2): expanded + published early with travel links: kdrama-food-guide, table manners, kpop generations, music shows, kdrama genres, OST, compliments, aegyo, Konglish, finger heart, dance words, gamer words, ㅋㅋㅋ vs ㅎㅎ, birthday, café words, love calendar; season/family sections on vocab charts (still scheduled). Hotel boxes for café/love/birthday/dance/music shows.
 - A, 2026-12-03 (traffic): expanded + published learning posts (I love you, write your name, numbers x2, age, names, greetings, pronunciation, seollal, merry-christmas new); expanded 9 reviews; review page photos + watch-next; weekly Top 5 (/api/trending); Read next moved up + inline/sticky next links; logo C; Christmas snow/banner (auto 1–26 Dec).
 - Traffic push (A, 2026-12-03): published early 9 finished travel posts (ski, Nami, day trips, cherry blossom, temple stay, bucket list, top5 foods, kdrama-filming-locations-korea, vegan) + 4 posts / 3 title reviews they link to; hotel boxes added. Next: expand thin high-search learning posts (I love you, write your name, numbers, age) to ~1,000 words, then publish.
