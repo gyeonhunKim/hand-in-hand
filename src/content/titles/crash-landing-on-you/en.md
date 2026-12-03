@@ -22,12 +22,37 @@ Bonus: the two leads **married in real life in 2022**. Koreans went crazy.
 **Watch it if:** it's your first K-drama, or you want romance with comedy.
 **Skip it if:** you want realistic politics. This is a fairy tale.
 
+## At a glance
+
+| | |
+|---|---|
+| **Aired** | tvN, December 2019 to February 2020 |
+| **Episodes** | 16 (long ones, often 80+ minutes) |
+| **Writer / director** | Park Ji-eun / Lee Jeong-hyo |
+| **Cast** | Hyun Bin, Son Ye-jin, Seo Ji-hye, Kim Jung-hyun |
+
+## Why it became a phenomenon
+- The finale reached about **21.7%** ratings, at the time the **highest ever for tvN**.
+- It came out just before the pandemic, and on Netflix it became the "first K-drama" for a huge number of people around the world.
+- **Captain Ri's soldiers** (the 5th company) and the **village wives** in North Korea are the comedy engine: the gossip, the kimchi-making, the lookout who reports everything.
+- It shows ordinary daily life in a North Korean village (markets, power cuts, the communal TV) in a warm, imagined way that South Koreans found fascinating too.
+
 ## Why Europeans love it
 Part of the story was filmed in **Switzerland**: the Sigriswil panorama bridge and the little pier at **Iseltwald** on Lake Brienz. The pier became so popular with fans that the village introduced a fee to walk on it.
 
 ## What the subtitles miss
 - The North Korean characters speak **북한 말** (North Korean dialect and vocabulary). For South Koreans, words and accents are both cute and strange. Subtitles can't show it.
 - **동무** (*dongmu*, "comrade") and **간나** (a rough word) were repeated as jokes in South Korea for months.
+
+## Filming locations you can visit
+- **Switzerland**: Sigriswil's panorama bridge over Lake Thun and the pier at Iseltwald on Lake Brienz. Easy from anywhere in Europe. 👉 [Coming to Korea from Europe](/from-europe/)
+- **Korea**: the North Korean village scenes were filmed in the countryside of **Chungju**, North Chungcheong. 👉 [Crash Landing on You filming locations](/posts/crash-landing-on-you-filming-locations/)
+
+<div class="kcorner">
+
+**동무** (*dongmu*) = comrade. **불시착** (*bulsichak*) = crash landing, the title. **사랑의 불시착** (*sarangui bulsichak*) = "the crash landing of love".
+
+</div>
 
 ## Where to watch
 In many countries outside Korea it streams on **Netflix**, but catalogues differ: check your country.
