@@ -5,7 +5,7 @@ category: travel
 sticker: hanguk
 thumb: "남이섬 · 가평"
 image: /photos/kto-nami-island-snow.webp
-pubDate: 2026-12-05T10:00:00Z
+pubDate: 2026-12-03T09:05:00Z
 sources:
   - { title: "Trip.com: Nami Island guide (getting there, tickets)", url: "https://www.trip.com/guide/attraction/nami-island.html" }
   - { title: "Tripzilla: A guide to Nami Island in 2026", url: "https://www.tripzilla.com/guide-nami-island-best-day-trip-seoul/15457" }

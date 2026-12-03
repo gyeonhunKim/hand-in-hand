@@ -4,7 +4,7 @@ description: "절에서 자고, 새벽 예불에 참여하고, 사찰 음식을 
 category: travel
 sticker: hanguk
 thumb: "템플스테이 · 절"
-pubDate: 2026-12-10T07:00:00Z
+pubDate: 2026-12-03T09:20:00Z
 image: /photos/kto-templestay.webp
 ---
 **템플스테이**는 한국 불교 사찰에서 하룻밤(또는 하루)을 보내는 프로그램으로, 불교 신자가 아니어도 누구나 참여할 수 있어요. 많은 외국인이 여행에서 가장 평온하고 기억에 남는 시간이었다고 해요. 실제로 어떤지 정리했어요. 🪷

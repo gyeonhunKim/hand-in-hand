@@ -3,7 +3,7 @@ title: "Personal Color Analysis in Seoul: What It Is, How It Works and Is It Wor
 description: "Personal color analysis (퍼스널 컬러 진단) is one of the most booked experiences for visitors to Seoul. A Korean explains how a session works, the four seasons, what you get, how to book an English-speaking studio and whether it's worth it."
 category: travel
 sticker: beauty
-pubDate: 2026-12-09T07:00:00Z
+pubDate: 2026-12-03T08:30:00Z
 ---
 If your social media is full of people in Seoul holding coloured fabrics under their chin, that's **personal color analysis** (퍼스널 컬러 진단). It has become one of the most popular things for visitors to book in Seoul. Here's what to expect. 🎨
 

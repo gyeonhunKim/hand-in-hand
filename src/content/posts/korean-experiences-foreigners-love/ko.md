@@ -4,7 +4,7 @@ description: "한복 사진, 찜질방, 노래방, 삼겹살에 소주, 퍼스�
 category: travel
 sticker: hanbok
 thumb: "경험 · 한국"
-pubDate: 2026-12-04T07:00:00Z
+pubDate: 2026-12-03T08:30:00Z
 image: /photos/kto-hanbok-spring.webp
 ---
 명소도 좋지만, 외국인 친구들이 몇 년이 지나도 얘기하는 건 **체험**이에요. 찜질방에서 보낸 밤, 새벽 2시의 노래방, 자기 "계절 컬러"를 알게 된 순간 같은 거요. 외국인이 가장 좋아하는 15가지를 정리했어요. ✨

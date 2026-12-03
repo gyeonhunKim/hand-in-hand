@@ -4,7 +4,7 @@ description: "A Korean's list of K-drama filming locations you can visit in Kore
 category: travel
 sticker: squid
 image: /photos/kto-woo-hackberry.webp
-pubDate: 2026-12-15T05:40:00Z
+pubDate: 2026-12-03T09:35:00Z
 ---
 <p class="muted" style="font-size:.78rem">Photo: Korea Tourism Organization / 김영수 (KOGL Type 1)</p>
 

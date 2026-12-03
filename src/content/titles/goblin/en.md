@@ -9,7 +9,7 @@ rating: 4.5
 spoilers: none
 verdict: "A 939-year-old goblin, a grim reaper roommate and the best OST ever. A modern classic."
 description: "Spoiler-free Goblin review by a Korean: Gong Yoo as an immortal goblin, Lee Dong-wook as the grim reaper, Quebec City, the famous OST and the Korean folklore behind it."
-pubDate: 2026-12-06T05:30:00Z
+pubDate: 2026-12-03T08:30:00Z
 ---
 ## My review
 

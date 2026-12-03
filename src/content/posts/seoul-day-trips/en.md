@@ -4,7 +4,7 @@ description: "The best day trips from Seoul: Suwon Hwaseong Fortress, Nami Islan
 category: travel
 sticker: hanguk
 thumb: "당일치기 · 수원"
-pubDate: 2026-12-05T07:00:00Z
+pubDate: 2026-12-03T09:10:00Z
 image: /photos/kto-hwaseong-night.webp
 ---
 After three or four days in Seoul, a day out of the city shows you a completely different Korea: fortress walls, islands, seaside towns and hanok villages. All of these are doable **from Seoul in one day**. 🚆

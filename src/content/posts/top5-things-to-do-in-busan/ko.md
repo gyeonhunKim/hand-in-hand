@@ -4,7 +4,7 @@ description: "부산에서 꼭 해야 할 다섯 가지: 해운대와 블루라�
 category: travel
 series: top5
 sticker: squid
-pubDate: 2026-12-06T07:00:00Z
+pubDate: 2026-12-03T08:30:00Z
 image: /photos/kto-haeundae-capsule.webp
 ---
 **부산**은 한국 제2의 도시이자 가장 큰 항구예요. 해변, 산, 해산물, 그리고 정겨운 사투리까지. 2~3일이면 딱 좋아요. 외국인 친구와 함께라면 이렇게 할 거예요. 🌊

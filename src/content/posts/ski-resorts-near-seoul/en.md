@@ -4,7 +4,7 @@ description: "The ski resorts closest to Seoul for a day or weekend trip: Elysia
 category: travel
 sticker: hanguk
 thumb: "스키장 · 겨울"
-pubDate: 2026-12-06T10:00:00Z
+pubDate: 2026-12-03T09:00:00Z
 sources:
   - { title: "Klook: Seoul ski guide (resorts near Seoul)", url: "https://www.klook.com/blog/seoul-ski" }
   - { title: "SkiAsia: Guide to ski resorts near Seoul", url: "https://skiasia.com/guides/guide-to-ski-resorts-near-seoul/" }

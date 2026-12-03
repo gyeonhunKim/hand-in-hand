@@ -4,7 +4,7 @@ description: "A temple stay lets you sleep in a Korean Buddhist temple, join the
 category: travel
 sticker: hanguk
 thumb: "템플스테이 · 절"
-pubDate: 2026-12-10T07:00:00Z
+pubDate: 2026-12-03T09:20:00Z
 image: /photos/kto-templestay.webp
 ---
 A **temple stay** (템플스테이) is a night (or a day) in a Korean Buddhist temple, open to everyone, Buddhist or not. Many visitors say it was the calmest, most memorable part of their trip. Here's what really happens. 🪷

@@ -9,7 +9,7 @@ rating: 4.5
 spoilers: none
 verdict: "Zombies in Joseon-era Korea, with politics, hunger and the best hats on TV. Brilliant."
 description: "Spoiler-free Kingdom review by a Korean: Netflix's Joseon zombie thriller with Ju Ji-hoon and Bae Doona, why the hats went viral, and the Korean history behind it."
-pubDate: 2026-12-14T05:30:00Z
+pubDate: 2026-12-03T08:30:00Z
 ---
 ## My review
 

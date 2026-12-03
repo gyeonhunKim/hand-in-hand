@@ -4,7 +4,7 @@ description: "도깨비 주문진 방파제, 갯마을 차차차 포항 청하, 
 category: travel
 sticker: squid
 image: /photos/kto-woo-hackberry.webp
-pubDate: 2026-12-15T05:40:00Z
+pubDate: 2026-12-03T09:35:00Z
 ---
 
 <p class="muted" style="font-size:.78rem">사진: 한국관광공사 / 김영수 (공공누리 제1유형)</p>

@@ -37,6 +37,7 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - 'What the subtitles missed' episode posts (need the owner's 3–5 scene notes per episode)
 
 ## Done
+- Traffic push (A, 2026-12-03): published early 9 finished travel posts (ski, Nami, day trips, cherry blossom, temple stay, bucket list, top5 foods, kdrama-filming-locations-korea, vegan) + 4 posts / 3 title reviews they link to; hotel boxes added. Next: expand thin high-search learning posts (I love you, write your name, numbers, age) to ~1,000 words, then publish.
 - seoul-kdrama-filming-locations (new hub: 2-day route, where to stay, hotel box, backlinks from 5 drama posts) — A, 2026-12-03
 - seoul-kpop-places-guide stay section — A, ba4194a
 - korean-phrases-for-hotels (new, hotel box) — A, ae86a5c

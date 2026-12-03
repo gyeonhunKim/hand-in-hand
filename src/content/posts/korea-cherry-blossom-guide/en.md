@@ -3,7 +3,7 @@ title: "Cherry Blossoms in Korea: When and Where to See Them (Planning for Sprin
 description: "Planning a spring trip to Korea? When cherry blossoms usually bloom in Jeju, Busan, Gyeongju and Seoul, the best spots (Yeouido, Seokchon Lake, Jinhae, Gyeongju Bomun Lake), festivals and a Korean's tips to beat the crowds."
 category: travel
 sticker: hanbok
-pubDate: 2026-12-05T08:00:00Z
+pubDate: 2026-12-03T09:15:00Z
 image: /photos/kto-yeouido-cherry.webp
 ---
 Spring in Korea means **벚꽃** (*beotkkot*, cherry blossoms): pink streets, picnics and the song "Cherry Blossom Ending" playing everywhere. If you're planning a spring 2027 trip, here's how to time it. 🌸
