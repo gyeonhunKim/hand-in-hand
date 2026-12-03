@@ -29,6 +29,8 @@ const ZONES: Record<string, { en: string; ko: string; city: string; how_en: stri
   jeju: { en: 'Jeju', ko: '제주', city: '제주특별자치도', how_en: 'Fly from Gimpo (about 1 hour). Rent a car or use taxis on the east coast.', how_ko: '김포에서 비행기(약 1시간). 동쪽 해안은 렌터카나 택시.' },
 };
 const ORDER = Object.keys(ZONES);
+// Rough one-way fare per person from Seoul (KRW), for the budget estimate only. Check real fares before booking.
+const FARE: Record<string, number> = { seoul: 0, suwon: 3000, cheongju: 13000, chungju: 15000, gangneung: 28000, mungyeong: 18000, pohang: 53000, changwon: 53000, jeonju: 34000, jeju: 80000 };
 const zoneOf = (s: any) => {
   const a = `${s.area_en} ${s.addr}`.toLowerCase();
   if (/switzerland/.test(a)) return 'abroad';
@@ -47,7 +49,7 @@ const data = list.map((f) => ({
 }));
 const bold = (x: any) => (/\*\*(.+?)\*\*/.exec(en ? x.en : x.ko)?.[1] ?? '').replace(/\s*\(.*?\)\s*/g, ' ').trim();
 const PK = picks as Record<string, any>;
-const zones = Object.fromEntries(ORDER.map((k) => [k, { name: en ? ZONES[k].en : ZONES[k].ko, how: en ? ZONES[k].how_en : ZONES[k].how_ko, deal: ZONES[k].deal ?? '',
+const zones = Object.fromEntries(ORDER.map((k) => [k, { fare: FARE[k] ?? 0, name: en ? ZONES[k].en : ZONES[k].ko, how: en ? ZONES[k].how_en : ZONES[k].how_ko, deal: ZONES[k].deal ?? '',
   eat: (PK[k]?.eat ?? []).map(bold).filter(Boolean), buy: (PK[k]?.buy ?? []).map(bold).filter(Boolean),
   stay: STAYS[k] ? bookingUrl(STAYS[k].q, lang) : '' }]));
 const DEALS = {
@@ -59,7 +61,12 @@ const T = en ? {
   title: 'K-Drama Trip Planner: Build Your Filming-Location Itinerary', desc: 'Pick the K-dramas you love and get a day-by-day route to their real filming locations in Korea, with how to get there, tips from a Korean and taxi cards with the Korean address.',
   kicker: 'K-DRAMA TRIP PLANNER', h1: 'Plan your K-drama trip', lead: 'Pick the dramas you love. You get a day-by-day route to their real filming locations, grouped by region, with taxi cards in Korean.',
   pick: '1. Pick your dramas', all: 'Select all', none: 'Clear', go: 'Make my plan →', plan: '2. Your plan', empty: 'Pick at least one drama above.',
-  day: 'Day', how: 'Getting there', taxi: '🚕 Taxi card', guide: 'Full guide →', share: '🔗 Share my plan', copied: 'Link copied 💖', print: '🖨️ Print / Save as PDF', stamp: 'Been here', stamped: '✅ Stamped', stamps: 'stamps collected',
+  day: 'Day', how: 'Getting there', taxi: '🚕 Taxi card', guide: 'Full guide →', share: '🔗 Share my plan', copied: 'Link copied 💖', print: '🖨️ Print / Save as PDF',
+  opts: 'Trip length & budget', len: 'Trip length', auto: 'Auto', ppl: 'Travellers', style: 'Style', styles: ['Backpacker', 'Mid-range', 'Comfortable'],
+  free: 'Free day', freeTxt: 'Explore like a local: pick a neighbourhood, a market or a day trip.', freeLinks: [['local/', 'If a Korean Took You'], ['area/', 'Neighbourhoods'], ['show-korean/', 'Korean cards']],
+  short: (n: number) => `This route needs about ${n} days. Pick fewer dramas or a longer trip.`,
+  budget: 'Estimated budget', perP: 'per person', total: 'total', stayL: 'Stay', foodL: 'Food & cafés', localL: 'Local transport', sightsL: 'Sights & fun', interL: 'Trains/flights between regions', airL: 'Airport transfers',
+  bnote: 'A rough estimate in Korean won, flights to Korea and shopping not included. Train fares assume Seoul ↔ region round trips. Prices change: check before you book.', stamp: 'Been here', stamped: '✅ Stamped', stamps: 'stamps collected',
   abroad: 'Also filmed in Switzerland: see the guide for the European spots.', show: 'Show this to the driver', go2: '이 주소로 가 주세요 (Please take me to this address)', close: 'Close',
   note: 'Addresses and opening hours can change. Check Naver Map or KakaoMap before you go; some spots are homes or working places.', days: (n: number) => `${n} day${n > 1 ? 's' : ''}`, spots: 'spots',
 } : {
@@ -67,7 +74,12 @@ const T = en ? {
   title: 'K-드라마 여행 플래너: 촬영지 일정 짜기', desc: '좋아하는 K-드라마를 고르면 실제 촬영지 하루하루 코스가 나와요. 가는 법, 한국인 팁, 한국어 주소 택시 카드까지.',
   kicker: 'K-드라마 여행 플래너', h1: 'K-드라마 여행 일정 짜기', lead: '좋아하는 드라마를 고르세요. 지역별로 묶은 하루하루 촬영지 코스와 한국어 택시 카드가 나와요. 외국인 친구에게 링크로 보내 주세요.',
   pick: '1. 드라마 고르기', all: '전체 선택', none: '지우기', go: '일정 만들기 →', plan: '2. 내 일정', empty: '위에서 드라마를 하나 이상 골라 주세요.',
-  day: '일차', how: '가는 법', taxi: '🚕 택시 카드', guide: '전체 가이드 →', share: '🔗 일정 공유', copied: '링크 복사됨 💖', print: '🖨️ 인쇄 / PDF 저장', stamp: '다녀왔어요', stamped: '✅ 스탬프', stamps: '스탬프 모음',
+  day: '일차', how: '가는 법', taxi: '🚕 택시 카드', guide: '전체 가이드 →', share: '🔗 일정 공유', copied: '링크 복사됨 💖', print: '🖨️ 인쇄 / PDF 저장',
+  opts: '여행 기간과 예산', len: '여행 기간', auto: '자동', ppl: '인원', style: '스타일', styles: ['알뜰', '보통', '여유'],
+  free: '자유 일정', freeTxt: '현지인처럼: 동네 하나, 시장, 근교 당일치기를 골라 보세요.', freeLinks: [['local/', '한국인이 데려간다면'], ['area/', '동네별 보기'], ['show-korean/', '한국어 카드']],
+  short: (n: number) => `이 코스는 약 ${n}일이 필요해요. 드라마를 줄이거나 기간을 늘려 보세요.`,
+  budget: '예상 경비', perP: '1인', total: '전체', stayL: '숙박', foodL: '식비·카페', localL: '시내 교통', sightsL: '관광·체험', interL: '지역 간 기차·비행기', airL: '공항 이동',
+  bnote: '원화 기준 대략적인 추정이에요. 한국행 항공권과 쇼핑은 빠져 있고, 기차 요금은 서울 왕복 기준이에요. 요금은 바뀌니 예약 전에 확인하세요.', stamp: '다녀왔어요', stamped: '✅ 스탬프', stamps: '스탬프 모음',
   abroad: '스위스에서도 촬영했어요. 유럽 촬영지는 가이드를 보세요.', show: '기사님께 보여 주세요', go2: '이 주소로 가 주세요', close: '닫기',
   note: '주소와 운영 시간은 바뀔 수 있어요. 가기 전에 네이버 지도나 카카오맵을 확인하고, 일부는 주민이 사는 집이나 영업장이에요.', days: (n: number) => `${n}일`, spots: '곳',
 };
@@ -92,9 +104,19 @@ const T = en ? {
   </div>
   <button type="button" class="tp-go" data-go>{T.go}</button>
 
+  <details class="tp-opts" open>
+    <summary>💶 {T.opts}</summary>
+    <div class="tp-optrow">
+      <label>{T.len}<select data-len><option value="0">{T.auto}</option>{[3, 4, 5, 7, 10, 14].map((n) => <option value={n}>{T.days(n)}</option>)}</select></label>
+      <label>{T.ppl}<select data-ppl>{[1, 2, 3, 4].map((n) => <option value={n} selected={n === 2}>{n}</option>)}</select></label>
+      <label>{T.style}<select data-style>{T.styles.map((x: string, i: number) => <option value={i} selected={i === 1}>{x}</option>)}</select></label>
+    </div>
+  </details>
+
   <h2 id="plan">{T.plan}</h2>
   <div class="tp-summary" data-summary></div>
   <div data-plan><p class="muted">{T.empty}</p></div>
+  <div data-budget></div>
   <div class="tp-actions" data-actions hidden><button type="button" data-share>{T.share}</button><button type="button" data-print>{T.print}</button></div>
   <p class="muted tp-note">{T.note}</p>
 
@@ -103,19 +125,22 @@ const T = en ? {
   </div>
 </Base>
 
-<script is:inline define:vars={{ data, zones, ORDER, DEALS, T: { ...T, days: undefined }, en }}>
+<script is:inline define:vars={{ data, zones, ORDER, DEALS, T: { ...T, days: undefined, short: undefined }, SHORT: en ? 'This route needs about N days. Pick fewer dramas or a longer trip.' : '이 코스는 약 N일이 필요해요. 드라마를 줄이거나 기간을 늘려 보세요.', BASE: href(lang, ''), en }}>
   (() => {
     const $ = (s) => document.querySelector(s);
     const boxes = [...document.querySelectorAll('.tp-pick input')];
+    const budgetEl = $('[data-budget]');
     const plan = $('[data-plan]'), summary = $('[data-summary]'), actions = $('[data-actions]');
     const esc = (x) => String(x ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
     const getS = () => { try { return JSON.parse(localStorage.getItem('kc-stamps') || '{}') || {}; } catch (e) { return {}; } };
     const days = (n) => en ? `${n} day${n > 1 ? 's' : ''}` : `${n}일`;
     const build = (scroll) => {
       const keys = boxes.filter((b) => b.checked).map((b) => b.value);
+      const len = +$('[data-len]').value, ppl = +$('[data-ppl]').value, sty = +$('[data-style]').value;
       const url = new URL(location.href); if (keys.length) url.searchParams.set('d', keys.join(',')); else url.searchParams.delete('d');
+      len ? url.searchParams.set('len', len) : url.searchParams.delete('len'); url.searchParams.set('ppl', ppl); url.searchParams.set('style', sty);
       history.replaceState(null, '', url);
-      if (!keys.length) { plan.innerHTML = `<p class="muted">${esc(T.empty)}</p>`; summary.textContent = ''; actions.hidden = true; return; }
+      if (!keys.length) { plan.innerHTML = `<p class="muted">${esc(T.empty)}</p>`; summary.textContent = ''; actions.hidden = true; budgetEl.innerHTML = ''; return; }
       const chosen = data.filter((f) => keys.includes(f.key));
       const byZone = {}; let abroad = false;
       chosen.forEach((f) => f.spots.forEach((s, si) => { if (s.zone === 'abroad') { abroad = true; return; } (byZone[s.zone] ??= []).push({ ...s, key: `${f.key}:${si}`, drama: f.name, guide: f.guide }); }));
@@ -123,8 +148,11 @@ const T = en ? {
       const dayList = [];
       ORDER.forEach((z) => { const sp = byZone[z]; if (!sp) return; for (let i = 0; i < sp.length; i += 4) dayList.push({ z, spots: sp.slice(i, i + 4) }); });
       const nSpots = dayList.reduce((n, d) => n + d.spots.length, 0);
+      const need = dayList.length; const warn = len && len < need;
+      if (len > need) for (let i = need; i < len; i++) dayList.push({ z: 'seoul', spots: [], free: true });
       summary.innerHTML = `<strong>${days(dayList.length)}</strong> · ${nSpots} ${esc(T.spots)} · ${chosen.map((f) => esc(f.name)).join(', ')}`;
-      plan.innerHTML = dayList.map((d, i) => {
+      plan.innerHTML = (warn ? `<p class="tp-warn">⚠️ ${esc(SHORT.replace('N', need))}</p>` : '') + dayList.map((d, i) => {
+        if (d.free) return `<article class="tp-day free"><header><span class="dn">${en ? `${esc(T.day)} ${i + 1}` : `${i + 1}${esc(T.day)}`}</span><h3>🌿 ${esc(T.free)}</h3></header><p>${esc(T.freeTxt)}</p><p class="sb">${T.freeLinks.map(([u, l]) => `<a href="${BASE}${u}">${esc(l)} →</a>`).join(' · ')}</p></article>`;
         const zn = zones[d.z]; const deal = zn.deal ? DEALS[zn.deal] : null;
         return `<article class="tp-day">
           <header><span class="dn">${en ? `${esc(T.day)} ${i + 1}` : `${i + 1}${esc(T.day)}`}</span><h3>📍 ${esc(zn.name)}</h3></header>
@@ -138,6 +166,19 @@ const T = en ? {
         </article>`;
       }).join('') + (abroad ? `<p class="tp-abroad">🇨🇭 ${esc(T.abroad)}</p>` : '');
       actions.hidden = false;
+      // Budget (per person, KRW). Rooms are shared by two in mid-range/comfortable; dorm beds are per person.
+      const nDays = Math.max(dayList.length, 1), nights = Math.max(nDays - 1, 1);
+      const R = [{ room: 35000, perBed: true, food: 30000, local: 10000, sights: 10000 }, { room: 150000, food: 55000, local: 12000, sights: 25000 }, { room: 280000, food: 90000, local: 35000, sights: 50000 }][sty];
+      const stay = R.perBed ? R.room * nights : Math.ceil(ppl / 2) * R.room * nights / ppl;
+      const visited = [...new Set(dayList.map((d) => d.z))];
+      const inter = visited.reduce((n, z) => n + 2 * (zones[z].fare || 0), 0);
+      const rows = [[T.stayL, stay], [T.foodL, R.food * nDays], [T.localL, R.local * nDays], [T.sightsL, R.sights * nDays], [T.interL, inter], [T.airL, 10000]].filter((r) => r[1] > 0);
+      const per = rows.reduce((n, r) => n + r[1], 0);
+      const w = (n) => '₩' + (Math.round(n / 1000) * 1000).toLocaleString(en ? 'en-US' : 'ko-KR');
+      budgetEl.innerHTML = `<section class="tp-budget"><h3>💶 ${esc(T.budget)} · ${days(nDays)} · ${esc(T.styles[sty])}</h3>
+        <table>${rows.map((r) => `<tr><td>${esc(r[0])}</td><td>${w(r[1])}</td></tr>`).join('')}
+        <tr class="sum"><td>${esc(T.perP)}</td><td>${w(per)}</td></tr>${ppl > 1 ? `<tr class="sum"><td>${esc(T.total)} (${ppl})</td><td>${w(per * ppl)}</td></tr>` : ''}</table>
+        <p class="muted">${esc(T.bnote)} <a href="${BASE}posts/korea-travel-budget/">${en ? 'Full budget guide →' : '여행 경비 가이드 →'}</a></p></section>`;
       plan.querySelectorAll('.taxi').forEach((b) => b.onclick = () => { $('[data-tn]').textContent = b.dataset.n; $('[data-ta]').textContent = b.dataset.a; $('[data-taxi]').hidden = false; });
       const all = [...plan.querySelectorAll('.stamp')];
       const paint = () => { const st = getS(); let n = 0; all.forEach((b) => { const on = !!st[b.dataset.k]; if (on) n++; b.classList.toggle('on', on); b.textContent = on ? T.stamped : T.stamp; });
@@ -146,7 +187,10 @@ const T = en ? {
       paint();
       if (scroll) $('#plan').scrollIntoView({ behavior: 'smooth' });
     };
-    const pre = new URLSearchParams(location.search).get('d');
+    const qs = new URLSearchParams(location.search);
+    for (const [k, sel] of [['len', '[data-len]'], ['ppl', '[data-ppl]'], ['style', '[data-style]']]) { const v = qs.get(k); if (v && [...$(sel).options].some((o) => o.value === v)) $(sel).value = v; }
+    document.querySelectorAll('.tp-opts select').forEach((x) => x.onchange = () => build(false));
+    const pre = qs.get('d');
     if (pre) { const k = pre.split(','); boxes.forEach((b) => b.checked = k.includes(b.value)); build(false); }
     boxes.forEach((b) => b.onchange = () => build(false));
     $('[data-go]').onclick = () => build(true);
@@ -194,6 +238,18 @@ const T = en ? {
   .tp-day .stamp { border:1px dashed var(--line); background:#fff; border-radius:10px; padding:6px 12px; font-weight:700; cursor:pointer; }
   .tp-day .stamp.on { border:1px solid #2e9d5b; background:#e8f7ee; color:#1f7a45; }
   .tp-actions { display:flex; gap:8px; margin:10px 0; }
+  .tp-opts { margin:14px 0; padding:12px 16px; border:1px solid var(--line); border-radius:14px; background:#fff; }
+  .tp-opts summary { font-weight:800; cursor:pointer; }
+  .tp-optrow { display:flex; flex-wrap:wrap; gap:12px; margin-top:10px; }
+  .tp-optrow label { display:flex; flex-direction:column; gap:4px; font-size:.85rem; font-weight:700; color:var(--muted); }
+  .tp-optrow select { padding:8px 10px; border:1px solid var(--line); border-radius:10px; font-size:1rem; background:#fff; color:var(--text); min-width:110px; }
+  .tp-warn { padding:10px 14px; border-radius:12px; background:#fff4e0; font-weight:700; }
+  .tp-day.free { background:#f4fbf6; }
+  .tp-budget { margin:16px 0; padding:16px 18px; border-radius:18px; background:#fff; border:2px solid var(--accent-soft, #ffd6de); }
+  .tp-budget h3 { margin:0 0 8px; }
+  .tp-budget table { width:100%; border-collapse:collapse; }
+  .tp-budget td { padding:6px 0; border-bottom:1px solid var(--line); } .tp-budget td:last-child { text-align:right; font-variant-numeric: tabular-nums; }
+  .tp-budget tr.sum td { font-weight:900; font-size:1.05rem; border-bottom:0; }
   .tp-abroad { padding:10px 14px; border-radius:12px; background:#eef3ff; }
   .tp-note { font-size:.85rem; }
   .tp-taxi { position:fixed; inset:0; background:rgba(0,0,0,.75); display:flex; align-items:center; justify-content:center; z-index:100; padding:16px; }
@@ -204,5 +260,5 @@ const T = en ? {
   .tp-taxi .ta { margin:10px 0; font-weight:900; font-size:clamp(1.6rem,7vw,2.4rem); line-height:1.3; word-break:keep-all; }
   .tp-taxi .tg { margin:0 0 16px; font-weight:800; font-size:1.2rem; }
   .tp-taxi button { border:0; background:#111; color:#fff; border-radius:999px; padding:10px 22px; font-weight:800; cursor:pointer; }
-  @media print { .tp-hero, .tp-picks, .tp-tools, .tp-go, .tp-actions, .tp-taxi, .site-header, .site-footer, .taxi, .stamp { display:none !important; } .tp-day { box-shadow:none; break-inside:avoid; } }
+  @media print { .tp-hero, .tp-picks, .tp-tools, .tp-go, .tp-actions, .tp-taxi, .site-header, .site-footer, .taxi, .stamp, .tp-opts { display:none !important; } .tp-day { box-shadow:none; break-inside:avoid; } }
 </style>
