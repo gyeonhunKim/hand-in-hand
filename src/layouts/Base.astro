@@ -23,13 +23,13 @@ const altUrl = altPath === null ? null : new URL(href(other, altPath ?? ''), Ast
 const ogImage = new URL(image ?? `${import.meta.env.BASE_URL}stickers/hanbok.webp`, Astro.site);
 const path = Astro.url.pathname;
 const NAV_ICON: Record<string, string> = { filming: 'clapper', travel: 'plane', learn: 'flag', free: 'map', kpop: 'headphones', dramas: 'tv', top5: 'popcorn', quiz: 'camera', news: 'tv', beauty: 'lipstick', events: 'signpost', planner: 'map', europe: 'globe' };
-const nav = [
-  { key: 'filming', to: 'filming-locations/' },
+// The four main sections (same as the homepage doors).
+const nav: { key: string; to: string; en?: string; ko?: string }[] = [
   { key: 'travel', to: 'topics/travel/' },
-  { key: 'planner', to: 'trip-planner/' },
-  { key: 'dramas', to: 'dramas/' },
-  { key: 'europe', to: 'from-europe/' },
-] as const;
+  { key: 'kpop', to: 'topics/kpop/', en: 'K-Culture', ko: 'K-컬처' },
+  { key: 'learn', to: 'learn/' },
+  { key: 'europe', to: 'from-europe/', en: 'My Life in Europe', ko: '나의 유럽 생활' },
+];
 ---
 <!doctype html>
 <html lang={htmlLang ?? lang}>
@@ -100,7 +100,7 @@ const nav = [
       {nav.map((n) => {
         const to = href(navLang, n.to);
         return (
-          <a href={to} class:list={['topic', { active: path.startsWith(to) }]}><img class="sti" src={`/stickers/v2/${NAV_ICON[n.key]}.webp`} alt="" width="20" height="20" />{t.topics[n.key]}</a>
+          <a href={to} class:list={['topic', { active: path.startsWith(to) }]}><img class="sti" src={`/stickers/v2/${NAV_ICON[n.key]}.webp`} alt="" width="20" height="20" />{(lang === 'ko' ? n.ko : n.en) ?? (t.topics as any)[n.key]}</a>
         );
       })}
     </nav>
