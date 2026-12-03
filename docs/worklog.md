@@ -7,9 +7,10 @@ Rules:
 - When done, move the line to "Done" with the commit.
 
 ## In progress
+- getting-around-korea → incheon-airport-to-seoul → korea-travel-budget rewrites (Busan-guide format, EN + KO) — claude/happy-allen session, 2026-12-03. Files: those post folders, may add to `post-deals.json`.
 
 ## Next (content quality, in order)
-- getting-around-korea, incheon-airport-to-seoul, korea-travel-budget (see docs/content-quality-plan.md)
+- jeonju-travel-guide, gangneung-sokcho-travel-guide, dmz-tour-guide, best-time-to-visit-korea (see docs/content-quality-plan.md)
 
 ## Ideas not started
 - 'The groups Koreans are watching after BTS' opinion post; 'What the subtitles missed' episode posts (need the owner's 3–5 scene notes per episode)
