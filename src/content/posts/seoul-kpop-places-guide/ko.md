@@ -107,6 +107,8 @@ sources:
 - [서울 숙소 지역 추천](/ko/posts/where-to-stay-in-seoul/) (K-pop 팬이라면 홍대, 성수)
 - [K-드라마 촬영지 지도](/ko/filming-locations/)
 
+👉 일정으로 보기: [K-팝 팬 서울 3일 코스](/ko/posts/kpop-fan-trip-seoul-3-days/)
+
 <div class="kcorner">
 
 외국인 친구에게 알려 줄 말: **품절** = sold out 😭 / **사전녹화** = pre-recording / **응원법** = 공식 응원 구호

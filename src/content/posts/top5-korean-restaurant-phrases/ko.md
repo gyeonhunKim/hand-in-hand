@@ -38,6 +38,8 @@ words: ["yeogiyo", "imo", "masisseoyo", "gyesan", "deol-maepge"]
 
 👉 실전: [고깃집 가이드](/ko/posts/korean-bbq-guide/) · [감사합니다](/ko/posts/how-to-say-thank-you-in-korean/)
 
+👉 메뉴판 읽기: [한국 메뉴판 30단어](/ko/posts/korean-menu-words/)
+
 <div class="kcorner">
 
 **주세요** = "~를 주세요". 어떤 명사든 부탁으로 바꿔 줘요. **물 주세요**, **이거 주세요**. 한 단어로 무한 활용!

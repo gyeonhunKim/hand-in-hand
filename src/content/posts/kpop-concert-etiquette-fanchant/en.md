@@ -26,6 +26,8 @@ Many official lightsticks connect by Bluetooth at the venue, so the colours chan
 ## Etiquette
 Follow the venue's rules on cameras, don't block others with big signs, and be kind in the queue. 💖
 
+👉 Plan the whole trip: [K-pop fan trip to Seoul: 3 days](/posts/kpop-fan-trip-seoul-3-days/)
+
 <div class="kcorner">
 
 Make a sign in Korean! Easy ones: **사랑해** (I love you), **보고 싶었어** (I missed you), **와 줘서 고마워** (thanks for coming).

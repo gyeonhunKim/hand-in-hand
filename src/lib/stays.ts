@@ -18,6 +18,7 @@ export const POST_STAYS: Record<string, string[]> = {
   'vincenzo-filming-locations': ['seoul'], 'parasite-filming-locations': ['seoul'], 'kdrama-filming-locations-korea': ['gangneung', 'jeju', 'busan'],
   'hungary-notes-budapest-night-view': ['budapest'], 'hungary-notes-3-surprises': ['budapest'],
   'jeju-car-rental-guide': ['jeju'], 'seoul-kpop-concert-venues-where-to-stay': ['seoul'], 'korean-phrases-for-hotels': ['seoul', 'busan', 'jeonju'],  'seoul-kdrama-filming-locations': ['seoul'],
+  'kpop-fan-trip-seoul-3-days': ['seoul'], 'korean-menu-words': ['seoul'],
   'korean-fried-chicken-chimaek-guide': ['seoul', 'suwon'], 'kdrama-expressions-daebak-jinjja': ['seoul'],
   'korean-bbq-guide': ['seoul', 'jeju'], 'how-to-say-thank-you-in-korean': ['seoul'], 'how-to-say-sorry-in-korean': ['seoul'],
   'top5-korean-cafe-words': ['seoul'], 'korean-valentines-white-day-black-day': ['seoul'], 'korean-birthday-culture': ['seoul'], 'kpop-choreography-words': ['seoul'], 'korean-music-shows-explained': ['seoul'], 'merry-christmas-in-korean': ['seoul'], 'seollal-korean-lunar-new-year': ['seoul'], 'ski-resorts-near-seoul': ['seoul', 'gangneung'], 'nami-island-day-trip': ['seoul'], 'seoul-day-trips': ['seoul', 'suwon'], 'temple-stay-korea-guide': ['seoul', 'gyeongju'], 'korea-bucket-list': ['seoul', 'busan', 'jeju'],

@@ -38,6 +38,8 @@ In many Korean restaurants you **pay at the counter by the door**, not at the ta
 
 👉 Put them to use: [Korean BBQ guide](/posts/korean-bbq-guide/) · [How to say thank you](/posts/how-to-say-thank-you-in-korean/)
 
+👉 Read the menu too: [How to read a Korean menu](/posts/korean-menu-words/)
+
 <div class="kcorner">
 
 **주세요** (*juseyo*) = "please give me". It turns any noun into a request: **물 주세요** (water please), **이거 주세요** (this one please). One word, endless uses.

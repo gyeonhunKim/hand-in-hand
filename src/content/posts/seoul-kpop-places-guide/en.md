@@ -108,6 +108,8 @@ What I tell my friends: **pop-ups sell out on the first days**, so go early. And
 - [Where to stay in Seoul](/posts/where-to-stay-in-seoul/) (Hongdae and Seongsu are the K-pop picks)
 - [K-drama filming locations (map)](/filming-locations/)
 
+👉 Want it day by day? [K-pop fan trip to Seoul: 3-day itinerary](/posts/kpop-fan-trip-seoul-3-days/)
+
 <div class="kcorner">
 
 At a pop-up store you’ll hear **"품절"** (*pumjeol*): sold out. 😭 And at a music show: **"사전녹화"** (*sajeon nokhwa*) = pre-recording, **"응원법"** (*eungwonbeop*) = the official fan chant.
