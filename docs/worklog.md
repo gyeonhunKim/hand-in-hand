@@ -40,6 +40,7 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - 'What the subtitles missed' episode posts (need the owner's 3–5 scene notes per episode)
 
 ## Done
+- A, 2026-12-03 (SEO): area hubs /area/<slug>/ from src/data/areas.json + src/lib/areas.ts (built only when ≥4 posts mention the area ≥3 times; written intros, CollectionPage/Breadcrumb/ItemList JSON-LD, stay box); area chips on posts; BlogPosting+BreadcrumbList @graph on posts. A owns areas.json.
 - A, 2026-12-03: series "If a Korean Took You" (/local/, series: local) with episode nav + homepage block; episodes 1-6 (naksan, mangwon, huinnyeoul, seochon, ikseon-dong, seongsu). Watermark fix done (18 photos removed, 6dab894).
 - A, 2026-12-03 (new posts): korean-bbq-guide, how-to-say-thank-you-in-korean, how-to-say-sorry-in-korean, korean-fried-chicken-chimaek-guide, kdrama-expressions-daebak-jinjja, kpop-fan-trip-seoul-3-days, korean-menu-words (all EN+KO, hotel boxes, backlinks).
 - A, 2026-12-03 (content push 2): expanded + published early with travel links: kdrama-food-guide, table manners, kpop generations, music shows, kdrama genres, OST, compliments, aegyo, Konglish, finger heart, dance words, gamer words, ㅋㅋㅋ vs ㅎㅎ, birthday, café words, love calendar; season/family sections on vocab charts (still scheduled). Hotel boxes for café/love/birthday/dance/music shows.

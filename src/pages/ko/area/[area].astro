@@ -1,0 +1,6 @@
+---
+import AreaPage from '../../../components/AreaPage.astro';
+import { liveAreas } from '../../../lib/areas';
+export async function getStaticPaths() { return (await liveAreas('ko')).map(({ area }) => ({ params: { area: area.slug } })); }
+---
+<AreaPage lang="ko" slug={Astro.params.area} />

@@ -53,6 +53,11 @@ const lead = t.topicLeads.travel;
     <span><strong>{en ? 'Travelling from Europe?' : '유럽에서 출발한다면?'}</strong><small>{en ? 'Flights, time difference, money, plugs and K-ETA for your country →' : '나라별 항공편, 시차, 환율, 플러그, K-ETA →'}</small></span>
   </a>
 
+  <a class="quizcta" href={href(lang, 'area/')}>
+    <span style="font-size:2.4rem">📍</span>
+    <span><strong>{en ? 'Browse by neighbourhood' : '동네별로 보기'}</strong><small>{en ? 'Seongsu, Hongdae, Myeongdong, Jongno, Haeundae… every guide plus where to stay →' : '성수, 홍대, 명동, 종로, 해운대… 동네별 가이드와 숙소 →'}</small></span>
+  </a>
+
   <a class="quizcta" href={href(lang, 'trip-quiz/')}>
     <img src="/stickers/v2/cat-traveler.webp" alt="" width="64" height="64" />
     <span><strong>{en ? 'Which Korean city matches you?' : '나랑 어울리는 한국 여행지는?'}</strong><small>{en ? 'Take the 6-question quiz →' : '6문항 테스트 해 보기 →'}</small></span>

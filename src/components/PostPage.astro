@@ -23,6 +23,7 @@ import postDeals from '../data/post-deals.json';
 import filmData from '../data/filming.json';
 import { ui, href, AUTHOR, SITE_NAME, type Lang, locale, localCover } from '../i18n/ui';
 import { postSlug, postHasTranslation, getPosts, postLangs } from '../lib/posts';
+import { postAreas } from '../lib/areas';
 interface Props { lang: Lang; post: any }
 const { lang, post } = Astro.props; const t = ui[lang]; const d = post.data;
 // Don't repeat the cover photo at the top when the article already shows it (with its credit) in the body.
@@ -73,11 +74,19 @@ const topicHref = d.series === 'local' ? href(lang, 'local/') : d.series === 'to
 const cardDir = path.join(process.cwd(), 'public', 'ig', slug);
 const cards = fs.existsSync(cardDir) ? fs.readdirSync(cardDir).filter((f) => f.endsWith('.jpg')).sort() : [];
 const cardUrl = (f: string) => `${import.meta.env.BASE_URL}ig/${slug}/${f}`;
-const jsonLd = {
+const areasHere = (lang === 'en' || lang === 'ko') && d.series !== 'europe' ? await postAreas(lang, post) : [];
+const _url = new URL(href(lang, `posts/${slug}/`), Astro.site!).href;
+const crumbs = { '@type': 'BreadcrumbList', itemListElement: [
+  { '@type': 'ListItem', position: 1, name: SITE_NAME, item: new URL(href(lang, ''), Astro.site!).href },
+  { '@type': 'ListItem', position: 2, name: d.series === 'local' ? t.topics.local : d.series === 'top5' ? t.topics.top5 : d.series === 'europe' ? t.topics.europe : t.topics[d.category as 'beauty'], item: new URL(topicHref, Astro.site!).href },
+  { '@type': 'ListItem', position: 3, name: d.title } ] };
+const jsonLdPost = {
   '@context': 'https://schema.org', '@type': 'BlogPosting', headline: d.title, description: d.description,
   datePublished: d.pubDate.toISOString(), dateModified: (d.updatedDate ?? d.pubDate).toISOString(), inLanguage: lang,
   author: { '@type': 'Organization', name: AUTHOR }, publisher: { '@type': 'Organization', name: SITE_NAME },
+  mainEntityOfPage: _url, url: _url, ...(img ? { image: new URL(img, Astro.site!).href } : {}),
 };
+const jsonLd = { '@context': 'https://schema.org', '@graph': [{ ...jsonLdPost, '@context': undefined }, crumbs] };
 ---
 <Base lang={lang} title={d.title} description={d.description} altPath={`posts/${slug}/`} langs={await postLangs(slug)} canonicalPath={fallback ? href('en', `posts/${slug}/`) : undefined} article={{ published: d.pubDate, section: d.category }} jsonLd={jsonLd} image={img ?? `${import.meta.env.BASE_URL}covers/${slug}-${contentLang}.jpg`}>
   <article class="post">
@@ -118,6 +127,9 @@ const jsonLd = {
       <div class="content" lang={contentLang}><Content /></div>
       <aside class="side"><TopWeek lang={lang} variant="side" /></aside>
     </div>
+    {areasHere.length > 0 && (
+      <p class="areachips">📍 {lang === 'ko' ? '이 글의 동네' : 'Neighbourhoods in this guide'}: {areasHere.map((a: any) => <a href={href(lang, `area/${a.slug}/`)}>{lang === 'ko' ? a.ko : a.en}</a>)}</p>
+    )}
     {episodes.length > 1 && (
       <nav class="episodes" aria-label={t.topics.local}>
         <h2>🧭 {t.topics.local}</h2>
@@ -343,4 +355,5 @@ const jsonLd = {
   .episodes h2 { margin:0 0 8px; font-size:1.05rem; }
   .episodes ol { margin:0 0 8px; padding-left:1.3em; } .episodes li { margin:4px 0; }
   .episodes .all { font-size:.9rem; }
+  .areachips { margin:22px 0 0; font-size:.92rem; } .areachips a { display:inline-block; margin:4px 6px 0 0; padding:4px 10px; border:1px solid var(--line); border-radius:999px; text-decoration:none; }
 </style>
