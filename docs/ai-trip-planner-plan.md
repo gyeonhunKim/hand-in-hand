@@ -64,6 +64,13 @@ Scope (v1):
   but don't" section: phones/electronics (not clearly cheaper, Korean-model camera shutter sound, network/eSIM
   and warranty issues, EU customs allowance and VAT on arrival). Add tax refund basics; link
   what-to-buy-in-korea, korean-pharmacy-must-buys, korean-snacks-to-bring-home, daiso-korea-best-items.
+- New post: **Food delivery in Korea for travellers** (owner's idea, a Korean's view): the big three apps
+  (Baemin, Coupang Eats, Yogiyo); whether a foreigner can actually use them (Korean phone number, foreign
+  cards, English UI — verify by search, it changes); what Koreans order (chicken + beer, jjajangmyeon,
+  tteokbokki, jokbal/bossam, late-night food) and how (delivery to hotels/Airbnb, Han River delivery spots,
+  no tipping, delivery fees, minimum order, "leave at the door"); Korean habits and opinions such as
+  doubting that "one-order delivery" (한집배달) is really one order (label as opinion); alternatives for
+  travellers (English delivery services, convenience-store food). Link korea-travel-apps and the planner.
 - New posts: **Free things to do in Seoul** (high-search, ads + planner data); **Korean hair salons for
   foreigners** only once a Creatrip (or similar) affiliate is approved.
 - Seasonal calendar: refresh `korea-cherry-blossom-guide` for 2027 in early Feb; write an **autumn foliage
