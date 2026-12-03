@@ -119,10 +119,22 @@
  ],
  "jeju-travel-guide": [
   {
+   "icon": "🚗",
+   "en": "Jeju car rentals (pick up at the airport)",
+   "ko": "제주 렌터카 (공항 픽업)",
+   "link": "https://www.klook.com/en-US/car-rentals/city/20544-jeju-car-rentals/"
+  },
+  {
    "icon": "🏝️",
-   "en": "Jeju tours & tickets",
-   "ko": "제주 투어·입장권",
+   "en": "Jeju tours & tickets (east / west day tours, Udo)",
+   "ko": "제주 투어·입장권 (동부·서부 일일 투어, 우도)",
    "link": "https://www.klook.com/en-CA/destination/c20544-jeju/1-things-to-do/"
+  },
+  {
+   "icon": "🏨",
+   "en": "Hotels in Jeju",
+   "ko": "제주 숙소",
+   "link": "https://www.klook.com/en-US/destination/c20544-jeju/3-hotel/"
   },
   {
    "icon": "📶",
