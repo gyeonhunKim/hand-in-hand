@@ -145,16 +145,22 @@
  ],
  "gyeongju-travel-guide": [
   {
-   "icon": "🏯",
-   "en": "Gyeongju tours & tickets",
-   "ko": "경주 투어·입장권",
-   "link": "https://www.klook.com/en-US/destination/c8928-gyeongju/1-things-to-do/"
-  },
-  {
    "icon": "🚄",
    "en": "KTX & Korail tickets / KORAIL PASS",
    "ko": "KTX·코레일 승차권 / 코레일 패스",
    "link": "https://www.klook.com/korea-rail/"
+  },
+  {
+   "icon": "🏯",
+   "en": "Gyeongju tours & tickets (day tours from Busan)",
+   "ko": "경주 투어·입장권 (부산 출발 일일 투어)",
+   "link": "https://www.klook.com/en-US/destination/c8928-gyeongju/1-things-to-do/"
+  },
+  {
+   "icon": "🏨",
+   "en": "Hotels in Gyeongju",
+   "ko": "경주 숙소",
+   "link": "https://www.klook.com/en-US/destination/c8928-gyeongju/3-hotel/"
   }
  ],
  "gangneung-sokcho-travel-guide": [
