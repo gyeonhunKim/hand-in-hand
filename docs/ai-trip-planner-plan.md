@@ -116,3 +116,8 @@ Scope (v1):
   episode facts (title, guest, upload date) from the official video page or news.
 - Category `music`/`dramas` as fits; a hub page later if the series sticks. Revenue: AdSense + traffic,
   bridge box to travel pages.
+- Evergreen "background a Korean can explain" posts alongside the series (owner's idea): first
+  **Korean military service explained for K-pop fans (with BTS as the example)**: why idols serve, length,
+  boot camp, leave, discharge culture, fan words (입대, 전역, 군백기) linked to word pages; then
+  **What "Bangtan" (방탄) means** and a BTS/ARMY fandom glossary. Facts (service dates etc.) verified from
+  official announcements/news; no rumours, private life or member photos.
