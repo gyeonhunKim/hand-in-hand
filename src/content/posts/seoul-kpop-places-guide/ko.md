@@ -5,7 +5,7 @@ category: travel
 sticker: tower
 image: /photos/kto-hongdae.webp
 pubDate: 2026-12-01T04:46:00Z
-updatedDate: 2026-12-02T05:20:00Z
+updatedDate: 2026-12-03T11:00:00Z
 words: ["seongji", "gutjeu", "papeop"]
 sources:
   - { title: "코리아타임스: BTS 성지순례 가이드 (2026)", url: "https://www.koreatimes.co.kr/entertainment/k-pop/20260313/ultimate-bts-pilgrimage-guide-every-landmark-worth-visiting-before-after-gwanghwamun" }
@@ -78,6 +78,17 @@ sources:
 
 **2일차 · 서울 동쪽**: 성수 **광야@서울**(오픈 시간 확인) → 성수 팝업과 카페 → 서울숲 → 오후 JYP와 올림픽공원 → KSPO돔에 콘서트가 있으면 표가 없어도 밖에서 분위기 느끼기.
 
+## K-팝 여행 숙소는 어디로
+
+| 지역 | 팬들이 좋아하는 이유 |
+|---|---|
+| **성수** | SM 광야, 팝업스토어, 카페. 동쪽이라 JYP와 올림픽공원도 가까워요. 👉 [성수 가이드](/ko/posts/seongsu-seoul-guide/) |
+| **홍대·합정** | YG, 버스킹과 커버 댄스, 앨범 매장, 밤 문화. 공항철도로 공항에서 바로 |
+| **잠실** | 올림픽공원(KSPO돔) 바로 옆. 콘서트 티켓이 있다면 최고 |
+| **용산** | 하이브 근처, 시내 중심, 교통 편리 |
+
+계획에 맞춰 고르라고 하세요: 올림픽공원 콘서트 → 잠실, 쇼핑과 팝업 → 성수, 놀거리와 밤 → 홍대. 👉 [서울 K-팝 콘서트장: 가는 법과 숙소](/ko/posts/seoul-kpop-concert-venues-where-to-stay/)
+
 ## 한국 팬들이 기대하는 에티켓
 
 - **소속사 건물은 일터예요.** 길에서 사진 찍고 문 앞에서 기다리지 마세요. 어차피 아이돌은 거의 차로 다녀요.
@@ -101,5 +112,3 @@ sources:
 외국인 친구에게 알려 줄 말: **품절** = sold out 😭 / **사전녹화** = pre-recording / **응원법** = 공식 응원 구호
 
 </div>
-
-👉 한국 공연을 보러 온다면? [서울 K-팝 콘서트장: 가는 법과 숙소](/ko/posts/seoul-kpop-concert-venues-where-to-stay/)

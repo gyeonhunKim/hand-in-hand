@@ -5,7 +5,7 @@ category: travel
 sticker: tower
 image: /photos/kto-hongdae.webp
 pubDate: 2026-12-01T04:46:00Z
-updatedDate: 2026-12-02T05:20:00Z
+updatedDate: 2026-12-03T11:00:00Z
 words: ["seongji", "gutjeu", "papeop"]
 sources:
   - { title: "The Korea Times: Ultimate BTS pilgrimage guide (2026)", url: "https://www.koreatimes.co.kr/entertainment/k-pop/20260313/ultimate-bts-pilgrimage-guide-every-landmark-worth-visiting-before-after-gwanghwamun" }
@@ -79,6 +79,17 @@ This is the experience fans remember most. Every week Korean TV records live mus
 
 **Day 2 · East Seoul**: **KWANGYA@SEOUL** in Seongsu (check the opening time) → pop-ups and cafés in Seongsu → Seoul Forest → JYP and Olympic Park in the afternoon → if there’s a concert at KSPO Dome, feel the atmosphere outside even without a ticket.
 
+## Where to stay for a K-pop trip
+
+| Area | Why fans like it |
+|---|---|
+| **Seongsu** (성수) | SM's KWANGYA, the pop-ups, cafés; east side for JYP and Olympic Park. 👉 [Seongsu guide](/posts/seongsu-seoul-guide/) |
+| **Hongdae / Hapjeong** (홍대·합정) | YG, busking and dance covers, album shops, nightlife; easy from the airport by AREX |
+| **Jamsil** (잠실) | Next to Olympic Park (KSPO Dome); best if you have concert tickets |
+| **Yongsan** (용산) | Near HYBE, central, good transport |
+
+Pick by your plans: concert at Olympic Park → Jamsil; shopping and pop-ups → Seongsu; fun and nightlife → Hongdae. 👉 [K-pop concert venues in Seoul and where to stay](/posts/seoul-kpop-concert-venues-where-to-stay/)
+
 ## Etiquette Korean fans expect
 
 - **Agency buildings are workplaces.** Take photos from the street and don’t wait at the doors. Idols almost always travel by car anyway.
@@ -102,5 +113,3 @@ What I tell my friends: **pop-ups sell out on the first days**, so go early. And
 At a pop-up store you’ll hear **"품절"** (*pumjeol*): sold out. 😭 And at a music show: **"사전녹화"** (*sajeon nokhwa*) = pre-recording, **"응원법"** (*eungwonbeop*) = the official fan chant.
 
 </div>
-
-👉 Coming to Korea for a show? [K-pop concert venues in Seoul: how to get there and where to stay](/posts/seoul-kpop-concert-venues-where-to-stay/)
