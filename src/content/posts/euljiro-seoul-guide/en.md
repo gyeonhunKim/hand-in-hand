@@ -4,7 +4,6 @@ description: "A Korean's guide to Euljiro, Seoul's old print-shop district turne
 category: travel
 sticker: skewers
 thumb: "을지로 · 힙지로"
-image: /photos/kto-ddp-night.webp
 pubDate: 2026-12-03T09:50:00Z
 words: [nopo, hatpeul, golmok, chulgu, hwanseung]
 sources:
@@ -13,8 +12,6 @@ sources:
   - { title: "Korea Times: how Euljiro's alley workshops functioned", url: "https://www.koreatimes.co.kr/amp/southkorea/globalcommunity/20260710/how-euljiros-alley-workshops-functioned-like-a-brain" }
   - { title: "Korea JoongAng Daily: Sewoon redevelopment and heritage review (2026)", url: "https://www.koreajoongangdaily.com/lifestyle/sewoon-redevelopment-faces-fresh-heritage-review-after-twoyear-stalemate-near-jongmyo-shrine/12828339" }
 ---
-<p class="muted" style="font-size:.78rem">Photo: Korea Tourism Organization / 윤성환 (KOGL Type 1)</p>
-
 By day, **Euljiro** (을지로) is printing presses, lighting shops, tile stores and men pushing carts of metal parts through narrow alleys. By night, the shutters come down and the same alleys fill with young Seoulites drinking beer on plastic stools, or climbing dark stairways to bars with no sign. Koreans call it **힙지로** (*Hipjiro*), "hip" + Euljiro. 🍺 It's one of the best places to see the old and new Seoul side by side. Come for **one evening**, ideally after a day downtown.
 
 ## Getting there
@@ -56,10 +53,6 @@ The long 1960s electronics arcade crossing Euljiro at Euljiro 4-ga was Korea's f
 One street north, the **Cheonggyecheon** (청계천) stream runs parallel to Euljiro. It's a nice walk back towards Gwanghwamun, especially in the evening when it's lit up.
 
 ### DDP and Gwangjang Market (east end)
-
-<img class="illus wide" src="/photos/kto-ddp-night.webp" alt="Dongdaemun Design Plaza lit up at night" width="680" height="454" loading="lazy" />
-
-*Dongdaemun Design Plaza (DDP) at night. Photo: Korea Tourism Organization / 윤성환 (KOGL Type 1).*
 
 At the east end, **Dongdaemun Design Plaza** (DDP), designed by Zaha Hadid, looks like a silver spaceship; it's free to walk around and glows at night. **Gwangjang Market** is a 10-minute walk north of Euljiro 4-ga for bindaetteok and yukhoe. 👉 [Ikseon-dong & Jongno guide](/posts/ikseon-dong-seoul-guide/)
 

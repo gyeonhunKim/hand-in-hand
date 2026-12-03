@@ -4,8 +4,10 @@ description: "명동교자 칼국수, 토속촌 삼계탕, 우래옥 냉면, 광
 category: travel
 sticker: skewers
 pubDate: 2026-12-01T15:45:00Z
-image: /photos/kto-gwangjang-market.webp
+image: /photos/kto-samgyeopsal.webp
 ---
+<p class="muted" style="font-size:.78rem">사진: 한국관광공사 / 프레임스튜디오 (공공누리 제1유형)</p>
+
 외국인 친구들이 물어보는 곳, 여행 영상에 계속 나오는 곳, 그리고 아무 집에나 들어가도 되는 먹자골목까지 정리했어요. 대부분 수십 년 된 곳이라 한국 사람들도 여전히 사랑하는 곳이에요. 🍜
 
 > 영업시간, 가격, 대기는 바뀔 수 있어요. 가기 전에 **네이버 지도**에서 확인하세요.
@@ -22,10 +24,6 @@ image: /photos/kto-gwangjang-market.webp
 **1940년대**부터 이어진 미쉐린 가이드 맛집으로, **평양냉면**의 정석이에요. 맑고 은은한 국물의 메밀면이라 외국인들은 생각보다 심심하다고 하는데, 그게 매력이에요. **불고기**를 먹으러 오는 사람도 많아요.
 
 ### 4. 광장시장 먹자골목
-
-<img class="illus wide" src="/photos/kto-gwangjang-market.webp" alt="Inside Gwangjang Market" width="680" height="453" loading="lazy" />
-
-*광장시장 안 먹자골목. 사진: 한국관광공사 / IR 스튜디오 (공공누리 제1유형).*
 
 서울에서 가장 오래된 시장 중 하나로, 해외 음식 방송으로 세계적으로 유명해졌어요. 노점에 앉아 바삭한 **빈대떡**, **마약김밥**, **육회**, **칼국수**를 시키세요. 현금을 챙기고, 분위기는 저녁이 최고예요.
 

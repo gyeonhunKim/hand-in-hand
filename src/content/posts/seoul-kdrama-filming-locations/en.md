@@ -4,11 +4,11 @@ description: "K-drama filming locations in Seoul you can visit on the subway: Go
 category: travel
 sticker: hanbok
 thumb: "드라마 촬영지 · 서울"
-image: /photos/kto-deoksugung-wall.webp
+image: /photos/kto-seoul-sunset-tower.webp
 pubDate: 2026-12-03T10:45:00Z
 words: [daebak, gwaenchana]
 ---
-<p class="muted" style="font-size:.78rem">Photo: Korea Tourism Organization / 이범수 (KOGL Type 1)</p>
+<p class="muted" style="font-size:.78rem">Photo: Korea Tourism Organization / 안영관 (KOGL Type 1)</p>
 
 You don't need a tour bus to see K-drama Seoul. 🎬 The city's best-known filming locations are on the subway, and most sit in a few neighbourhoods. Here they are **grouped by area**, with a **2-day route** and **where to stay** so you're never more than 30 minutes from the next scene.
 

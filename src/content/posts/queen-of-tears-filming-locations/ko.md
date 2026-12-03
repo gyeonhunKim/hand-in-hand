@@ -35,10 +35,6 @@ sources:
 
 ### 2. 문경에코월드
 
-<img class="illus wide" src="/photos/kto-mungyeong-coal-museum.webp" alt="Mungyeong Coal Museum, now part of Mungyeong Ecoworld" width="680" height="453" loading="lazy" />
-
-*문경에코월드에 포함된 문경석탄박물관. 사진: 한국관광공사 / 김지호 (공공누리 제1유형).*
-
 📍 **문경 가은읍** · Gaeun-eup, Mungyeong (문경시 가은읍, 옛 석탄박물관·가은오픈세트장)
 
 🎬 홍수철·천다혜 부부가 아들과 달콤쌉싸름한 하루를 보낸 "놀이공원".
@@ -56,10 +52,6 @@ sources:
 **그 밖에:** 신혼여행과 재회 장면은 **독일**에서 찍었어요. 포츠담 상수시 궁전, 베를린 대성당과 넵튠 분수, 프랑크푸르트 아이제르너 슈테크 다리. [유럽 속 K-드라마 촬영지](/ko/posts/kdrama-filming-locations-europe/)도 보세요.
 
 ## 하루 코스
-
-<img class="illus wide" src="/photos/kto-mungyeong-saejae.webp" alt="Mungyeong Saejae Provincial Park" width="680" height="453" loading="lazy" />
-
-*문경새재도립공원. 사진: 한국관광공사 / 이범수 (공공누리 제1유형).*
 
 아침 버스로 문경 → 구랑리 철로자전거(예약) → 점심 → 문경에코월드 → 용연리 계곡 드라이브 → 서울로. 하룻밤 묵는다면 아침 문경새재 길이 정말 예뻐요.
 

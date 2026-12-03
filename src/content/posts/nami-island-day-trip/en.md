@@ -4,14 +4,11 @@ description: "How to visit Nami Island from Seoul by ITX train or tour bus, what
 category: travel
 sticker: hanguk
 thumb: "남이섬 · 가평"
-image: /photos/kto-nami-island-snow.webp
 pubDate: 2026-12-03T09:05:00Z
 sources:
   - { title: "Trip.com: Nami Island guide (getting there, tickets)", url: "https://www.trip.com/guide/attraction/nami-island.html" }
   - { title: "Tripzilla: A guide to Nami Island in 2026", url: "https://www.tripzilla.com/guide-nami-island-best-day-trip-seoul/15457" }
 ---
-<p class="muted" style="font-size:.78rem">Photo: Korea Tourism Organization / 김지호 (KOGL Type 1)</p>
-
 **Nami Island** (남이섬) is a small river island about an hour from Seoul, famous for its tree-lined paths. For K-drama fans it's the island from **Winter Sonata** (겨울연가, 2002), the drama that started the Korean wave in Japan and much of Asia. ❄️
 
 ## Getting there by train (cheapest)

@@ -57,19 +57,11 @@ Just west of Ikseon-dong is **Nakwon Arcade** (낙원상가), an old building fu
 ### Insadong (5–10 minutes' walk)
 Cross the main road to **Insadong** (인사동) for tea houses, galleries, calligraphy brushes and hanji paper. The main street is now mostly souvenir shops, so go into the **side alleys** for traditional tea houses, and visit **Ssamziegil** (쌈지길), a spiral shopping building with small craft shops.
 
-<img class="illus wide" src="/photos/kto-insadong.webp" alt="Ssamziegil in Insadong" width="680" height="453" loading="lazy" />
-
-*Ssamziegil in Insadong. Photo: Korea Tourism Organization / 이범수 (KOGL Type 1).*
-
 ### Changdeokgung and Jongmyo (10–15 minutes' walk)
 Walk north up **Donhwamun-ro** (돈화문로) to **Changdeokgung** (창덕궁), the palace with the famous Secret Garden (book the garden tour ahead; it's guided only). Changdeokgung is **closed on Mondays**. On the other side of the road is **Jongmyo** (종묘), the royal ancestral shrine and a UNESCO World Heritage site; it's **closed on Tuesdays**, and on most days you can only enter on a guided tour (Saturdays are free-roaming). 👉 [Seoul palaces guide](/posts/seoul-palaces-guide/)
 
 ### Gwangjang Market (15 minutes' walk)
 Walk east along Jongno to **Gwangjang Market** (광장시장), or take Line 1 one stop to **Jongno 5-ga** (Exit 7 or 8). Come hungry: bindaetteok (mung bean pancakes), mayak gimbap and yukhoe (Korean beef tartare).
-
-<img class="illus wide" src="/photos/kto-gwangjang-market.webp" alt="Food stalls inside Gwangjang Market" width="680" height="453" loading="lazy" />
-
-*Gwangjang Market. Photo: Korea Tourism Organization / IR 스튜디오 (KOGL Type 1).*
 
 ### Jongno 3-ga tent bars (evening)
 After dark, orange tents and plastic stools fill the pavement around **Jongno 3-ga Station Exits 5 and 6**. These **pojangmacha** (포장마차) serve grilled fish, stir-fried dishes and soju until late. It's loud, cheap and very Korean. 👉 [Korean drinking etiquette](/posts/korean-drinking-etiquette/)

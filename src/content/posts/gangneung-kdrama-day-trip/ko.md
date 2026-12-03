@@ -42,10 +42,6 @@ pubDate: 2026-12-02T06:06:00Z
 
 ### 안목 커피거리
 
-<img class="illus wide" src="/photos/kto-anmok-cafe.webp" alt="A seaside café on Gangneung’s coffee street" width="680" height="453" loading="lazy" />
-
-*강릉 커피거리 바닷가 카페. 사진: 한국관광공사 / 테마상품팀 IR 스튜디오 (공공누리 제1유형).*
-
 **안목해변**을 마주한 카페 거리 덕분에 강릉은 한국의 커피 수도가 됐어요. 창가 자리 있는 카페 아무 데나 들어가서 다리 좀 쉬라고 하세요. 한국 사람들도 이거 하러 와요.
 
 <div class="localtip">

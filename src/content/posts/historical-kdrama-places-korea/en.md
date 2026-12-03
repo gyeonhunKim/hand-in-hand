@@ -53,10 +53,6 @@ Go in **autumn** (late October to early November) or after the **first snow**. T
 
 ## 3. Mungyeong Saejae Open Set: where the dramas are really filmed
 
-<img class="illus wide" src="/photos/kto-mungyeong-saejae.webp" alt="Mungyeong Saejae Provincial Park" width="680" height="453" loading="lazy" />
-
-*Mungyeong Saejae Provincial Park. Photo: Korea Tourism Organization / 이범수 (KOGL Type 1).*
-
 This is the big one for drama fans. In the mountains of Mungyeong, the city built a Joseon-era town with replicas of **Gwanghwamun and Gyeongbokgung**. It has been used since the KBS epic *Taejo Wang Geon* (2000), and it is where **Kingdom** (seasons 1 and 2), **Moon Embracing the Sun** and **The Red Sleeve** were filmed.
 
 - It is inside **Mungyeong Saejae Provincial Park**, at the start of an old mountain pass road that is lovely to walk.
@@ -72,10 +68,6 @@ This is the big one for drama fans. In the mountains of Mungyeong, the city buil
 *The Korean Folk Village in autumn. Photo: Korea Tourism Organization / 김주원 (KOGL Type 1).*
 
 In Yongin, about an hour from Seoul, a whole Joseon-era village with thatched-roof houses, a market street and staff in period costume. Walking around feels like stepping into a historical drama, especially in autumn.
-
-<img class="illus wide" src="/photos/kto-folk-village-horse.webp" alt="Horseback acrobatics at the Korean Folk Village" width="680" height="453" loading="lazy" />
-
-*Horseback acrobatics at the Korean Folk Village. Photo: Korea Tourism Organization / 김지호 (KOGL Type 1).*
 
 Don’t miss the **horseback martial arts show** and the traditional farmers’ music. Kids and adults both love it.
 

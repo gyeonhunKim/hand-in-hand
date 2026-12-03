@@ -6,7 +6,7 @@ sticker: pouch
 thumb: "쇼핑 · 선물"
 pubDate: 2026-12-01T10:20:00Z
 updatedDate: 2026-12-02T07:40:00Z
-image: /photos/kto-insadong.webp
+
 ---
 
 여행 가방은 늘 올 때보다 갈 때 더 무거워지죠. 외국인 친구가 "한국에서 뭐 사 가면 좋아?" 하고 물으면 이렇게 알려 줘요. 🛍️
@@ -45,10 +45,6 @@ image: /photos/kto-insadong.webp
 | 친한 친구 | 틴트 + 선크림 + 캐릭터 양말 | 3만 원 | 올리브영, 명동 노점 |
 | K-pop 팬 | 앨범이나 팝업 굿즈 | 1만5천~5만 원 | 음반 매장, 팝업 |
 | 나 자신 | 캐리어에 들어가는 만큼 😄 | | |
-
-<img class="illus wide" src="/photos/kto-insadong.webp" alt="Ssamziegil in Insadong" width="680" height="453" loading="lazy" />
-
-*인사동 쌈지길. 사진: 한국관광공사 / 이범수 (공공누리 제1유형).*
 
 서울에서 전통 선물은 **인사동**이에요. 한지, 도자기, 차, 붓이 있고, 나선형 공예 쇼핑몰 **쌈지길**이 있어요.
 

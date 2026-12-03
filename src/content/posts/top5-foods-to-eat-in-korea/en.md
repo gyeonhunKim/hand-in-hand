@@ -47,10 +47,6 @@ Koreans eat soup with almost every meal. Try **김치찌개** (kimchi stew), **�
 
 ## <span class="num">5</span> Bibimbap (비빔밥)
 
-<img class="illus wide" src="/photos/kto-bibimbap.webp" alt="Bibimbap" width="680" height="453" loading="lazy" />
-
-*Bibimbap. Photo: Korea Tourism Organization / 김지호 (KOGL Type 1).*
-
 Rice topped with vegetables, meat, an egg and **gochujang**, mixed together just before you eat. Try **dolsot bibimbap** in a hot stone bowl: the rice at the bottom turns crispy. Jeonju is its hometown. 👉 [Jeonju travel guide](/posts/jeonju-travel-guide/)
 
 ## Bonus round

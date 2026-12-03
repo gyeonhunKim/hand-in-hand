@@ -4,7 +4,7 @@ description: "외국인 친구에게 한국 여행 경비를 설명해 주세요
 category: travel
 sticker: pouch
 thumb: "여행 경비 · 얼마예요"
-image: /photos/kto-gwangjang-market.webp
+image: /photos/kto-samgyeopsal.webp
 pubDate: 2026-12-01T09:06:00Z
 updatedDate: 2026-12-03T19:00:00Z
 sources:
@@ -13,8 +13,7 @@ sources:
   - { title: "서울신문: 궁·능 관람료 인상 논의 (2026년 8월)", url: "https://seoul.co.kr/news/life/2026/08/05/20260805500233" }
   - { title: "Klook: 서울–부산 기차 시간과 요금", url: "https://www.klook.com/korea-rail/13-seoul/46-busan/" }
 ---
-
-<p class="muted" style="font-size:.78rem">사진: 한국관광공사 / IR 스튜디오 (공공누리 제1유형)</p>
+<p class="muted" style="font-size:.78rem">사진: 한국관광공사 / 프레임스튜디오 (공공누리 제1유형)</p>
 
 한국은 많은 유럽 친구들이 생각하는 것보다 싸요. 대중교통과 일상 음식은 아주 저렴하고, **큰돈은 숙소**에서 나가요. 특히 서울이요. 💸 실제 물가, 여행 스타일별 하루 예산, 일주일 예시를 외국인 친구에게 이렇게 알려 주세요.
 

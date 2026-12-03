@@ -4,14 +4,11 @@ description: "외국인 친구에게 남이섬 가는 법(ITX, 투어), 입장�
 category: travel
 sticker: hanguk
 thumb: "남이섬 · 가평"
-image: /photos/kto-nami-island-snow.webp
 pubDate: 2026-12-03T09:05:00Z
 sources:
   - { title: "Trip.com: Nami Island guide (getting there, tickets)", url: "https://www.trip.com/guide/attraction/nami-island.html" }
   - { title: "Tripzilla: A guide to Nami Island in 2026", url: "https://www.tripzilla.com/guide-nami-island-best-day-trip-seoul/15457" }
 ---
-<p class="muted" style="font-size:.78rem">사진: 한국관광공사 / 김지호 (공공누리 제1유형)</p>
-
 **남이섬**은 서울에서 한 시간 남짓 거리의 강 위 섬이에요. 외국인 친구들에게는 일본과 아시아에 한류를 일으킨 드라마 **겨울연가**(2002) 촬영지로 유명해요. ❄️
 
 ## 기차로 가기 (가장 저렴)

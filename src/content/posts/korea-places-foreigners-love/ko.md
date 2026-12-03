@@ -29,10 +29,6 @@ image: /photos/kto-bukchon-roofs.webp
 
 ## 서울 근교
 
-<img class="illus wide" src="/photos/kto-nami-island-snow.webp" alt="Nami Island in winter" width="680" height="453" loading="lazy" />
-
-*겨울의 남이섬. 사진: 한국관광공사 / 김지호 (공공누리 제1유형).*
-
 | 장소 | 이유 | 가 볼 만할까? |
 |---|---|---|
 | **남이섬** | *겨울연가*의 가로수길 | ⭐⭐ 가을이나 눈 올 때 |

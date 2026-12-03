@@ -4,8 +4,10 @@ description: "The Seoul restaurants and food streets foreign visitors love most:
 category: travel
 sticker: skewers
 pubDate: 2026-12-01T15:45:00Z
-image: /photos/kto-gwangjang-market.webp
+image: /photos/kto-samgyeopsal.webp
 ---
+<p class="muted" style="font-size:.78rem">Photo: Korea Tourism Organization / 프레임스튜디오 (KOGL Type 1)</p>
+
 These are the places my foreign friends ask about, and the ones that keep appearing in travel videos, plus a few food streets where you can just walk in anywhere. Many are decades old and still loved by Koreans too. 🍜
 
 > Opening hours, prices and queues change. Check the restaurant on **Naver Map** before you go (search the Korean name).
@@ -22,10 +24,6 @@ Near **Gyeongbokgung**, and one of the most famous restaurants in Seoul for **sa
 Open since the **1940s** and in the Michelin Guide, it's a classic for **Pyongyang-style naengmyeon**: cold buckwheat noodles in a clear, subtle broth. Many foreigners find it surprisingly mild; that's the point. Locals also come for the **bulgogi**.
 
 ### 4. Gwangjang Market (광장시장): the food alleys
-
-<img class="illus wide" src="/photos/kto-gwangjang-market.webp" alt="Inside Gwangjang Market" width="680" height="453" loading="lazy" />
-
-*Inside Gwangjang Market. Photo: Korea Tourism Organization / IR 스튜디오 (KOGL Type 1).*
 
 One of Seoul's oldest markets, made world-famous by food TV. Sit at a stall and order **bindaetteok** (crispy mung-bean pancakes), **mayak gimbap** (mini rolls), **yukhoe** (Korean beef tartare) and **kalguksu**. Bring cash and go in the evening for the best atmosphere.
 

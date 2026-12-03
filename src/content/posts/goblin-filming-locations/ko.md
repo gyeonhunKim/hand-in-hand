@@ -39,10 +39,6 @@ sources:
 
 ### 2. 덕수궁 돌담길
 
-<img class="illus wide" src="/photos/kto-deoksugung-wall.webp" alt="Deoksugung stone wall road in autumn" width="492" height="738" loading="lazy" />
-
-*가을의 덕수궁 돌담길. 사진: 한국관광공사 / 이범수 (공공누리 제1유형).*
-
 📍 **서울 중구** · Deoksugung-gil, Jung-gu, Seoul (서울 중구 덕수궁길)
 
 🎬 궁궐 돌담을 따라 걷는 서울에서 가장 로맨틱한 길. 드라마의 서울 장면 분위기를 그대로 느낄 수 있어요.

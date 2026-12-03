@@ -35,10 +35,6 @@ Baek Hyun-woo’s hometown “Yongdu-ri” is not a real village name: it was fi
 
 ### 2. Mungyeong Ecoworld (문경에코월드)
 
-<img class="illus wide" src="/photos/kto-mungyeong-coal-museum.webp" alt="Mungyeong Coal Museum, now part of Mungyeong Ecoworld" width="680" height="453" loading="lazy" />
-
-*Mungyeong Coal Museum, now part of Mungyeong Ecoworld. Photo: Korea Tourism Organization / 김지호 (KOGL Type 1).*
-
 📍 **Gaeun-eup, Mungyeong** · Gaeun-eup, Mungyeong (문경시 가은읍, 옛 석탄박물관·가은오픈세트장)
 
 🎬 The “amusement park” where Hong Su-cheol and Cheon Da-hye spend a bittersweet day with their son.
@@ -56,10 +52,6 @@ Baek Hyun-woo’s hometown “Yongdu-ri” is not a real village name: it was fi
 **Also:** The honeymoon and reunion scenes were filmed in **Germany**: Sanssouci Palace in Potsdam, Berlin Cathedral and the Neptune Fountain in Berlin, and the Eiserner Steg footbridge in Frankfurt. See our [K-drama filming locations in Europe](/posts/kdrama-filming-locations-europe/).
 
 ## A one-day route
-
-<img class="illus wide" src="/photos/kto-mungyeong-saejae.webp" alt="Mungyeong Saejae Provincial Park" width="680" height="453" loading="lazy" />
-
-*Mungyeong Saejae Provincial Park. Photo: Korea Tourism Organization / 이범수 (KOGL Type 1).*
 
 Morning bus to Mungyeong → Gurangri Rail Bike (booked) → lunch → Mungyeong Ecoworld → a drive through Yongyeon-ri’s valley → back to Seoul. Staying the night? Mungyeong Saejae trail is beautiful in the morning.
 

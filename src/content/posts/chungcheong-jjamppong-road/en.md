@@ -4,7 +4,7 @@ description: "Off the tourist map: the Korean-Chinese restaurants on a Korean's 
 category: travel
 sticker: skewers
 pubDate: 2026-12-02T12:00:00Z
-image: /photos/kto-jjamppong.webp
+
 ---
 <img class="inline-sticker" src="/stickers/cat/tteokbokki.webp" alt="" width="110" height="110" />
 
@@ -13,10 +13,6 @@ Every Korean has a "saved" list in their map app. Mine is full of **Korean-Chine
 > These are from my saved list. Hours change and small restaurants close, so check **Naver Map** or **Kakao Map** before you go (and use the Kakao rating rule 👉 [how Koreans find good restaurants](/posts/how-koreans-find-good-restaurants/)).
 
 ## What to order
-
-<img class="illus wide" src="/photos/kto-jjamppong.webp" alt="A bowl of jjamppong, spicy seafood noodle soup" width="680" height="453" loading="lazy" />
-
-*A bowl of jjamppong, spicy seafood noodle soup. Photo: Korea Tourism Organization / 김지호 (KOGL Type 1).*
 
 - **짬뽕** (*jjamppong*): spicy red seafood noodle soup with mussels, squid and vegetables.
 - **짜장면** (*jjajangmyeon*): noodles in black bean sauce.

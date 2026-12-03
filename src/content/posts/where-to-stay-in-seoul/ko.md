@@ -37,10 +37,6 @@ image: /photos/kto-hongdae.webp
 
 ## 종로·인사동: 옛 서울
 
-<img class="illus wide" src="/photos/kto-insadong.webp" alt="Ssamziegil in Insadong" width="680" height="453" loading="lazy" />
-
-*인사동 쌈지길. 사진: 한국관광공사 / 이범수 (공공누리 제1유형).*
-
 여기 묵으면 **경복궁, 창덕궁, 북촌 한옥마을**이 걸어서 가까워요. 바닥 난방이 되는 전통 **한옥** 숙소도 있어요.
 - **장점:** 가장 "한국다운" 분위기, 조용한 밤, 고궁 여행에 최고.
 - **단점:** 밤 10시 이후엔 조용해요. 한옥 방은 작을 수 있어요.
@@ -61,10 +57,6 @@ image: /photos/kto-hongdae.webp
 - **단점:** 큰 호텔이 적어요. 두 번째, 세 번째 여행 숙소로 더 좋아요.
 
 ## 동대문: 가성비와 밤 쇼핑
-
-<img class="illus wide" src="/photos/kto-ddp-night.webp" alt="Dongdaemun Design Plaza (DDP) at night" width="680" height="454" loading="lazy" />
-
-*밤의 동대문디자인플라자(DDP). 사진: 한국관광공사 / 윤성환 (공공누리 제1유형).*
 
 늦게까지 여는 패션몰, 미래적인 **DDP** 건물, 그리고 **지하철 1·2·4·5호선**이 지나 이동이 편해요.
 - **장점:** 가성비 좋은 호텔, 좋은 교통.

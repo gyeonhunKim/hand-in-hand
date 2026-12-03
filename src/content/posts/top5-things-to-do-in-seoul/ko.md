@@ -30,10 +30,6 @@ image: /photos/kto-gyeongbokgung.webp
 
 ## <span class="num">3</span> 밤의 광장시장
 
-<img class="illus wide" src="/photos/kto-gwangjang-market.webp" alt="Inside Gwangjang Market" width="680" height="453" loading="lazy" />
-
-*광장시장 안 먹자골목. 사진: 한국관광공사 / IR 스튜디오 (공공누리 제1유형).*
-
 서울에서 가장 오래된 시장 중 하나가 저녁이면 거대한 푸드코트로 변해요. **빈대떡**, **마약김밥**, **육회**를 시장 사람들 옆 벤치에서 먹어요. 배고픈 상태로, 현금 조금 챙겨서 가세요.
 👉 [한국 길거리 음식](/ko/posts/korean-street-food-guide/)
 

@@ -37,10 +37,6 @@ The area around **Hongik University** is full of buskers, indie music, cheap eat
 
 ## Jongno and Insadong: old Seoul
 
-<img class="illus wide" src="/photos/kto-insadong.webp" alt="Ssamziegil in Insadong" width="680" height="453" loading="lazy" />
-
-*Ssamziegil in Insadong. Photo: Korea Tourism Organization / 이범수 (KOGL Type 1).*
-
 Stay here and **Gyeongbokgung, Changdeokgung and Bukchon Hanok Village** are a walk away. Some hotels are traditional **hanok** houses with floor heating.
 - **Good:** the most "Korean" atmosphere, quiet nights, great for palaces.
 - **Less good:** quiet after 10 p.m.; hanok rooms can be small.
@@ -61,10 +57,6 @@ Old factories turned into cafés, concept stores and **brand pop-ups**. Seoul Fo
 - **Less good:** fewer big hotels; better as a second or third trip base.
 
 ## Dongdaemun: value and night shopping
-
-<img class="illus wide" src="/photos/kto-ddp-night.webp" alt="Dongdaemun Design Plaza (DDP) at night" width="680" height="454" loading="lazy" />
-
-*Dongdaemun Design Plaza (DDP) at night. Photo: Korea Tourism Organization / 윤성환 (KOGL Type 1).*
 
 Fashion malls open until late, the futuristic **DDP** building, and **several subway lines** (1, 2, 4, 5) for easy connections.
 - **Good:** good-value hotels, great transport.

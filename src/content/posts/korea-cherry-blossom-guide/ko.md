@@ -4,17 +4,13 @@ description: "봄에 한국 여행을 계획한다면? 제주, 부산, 경주, �
 category: travel
 sticker: hanbok
 pubDate: 2026-12-03T09:15:00Z
-image: /photos/kto-yeouido-cherry.webp
+
 ---
 한국의 봄은 **벚꽃**이에요. 분홍빛 거리, 피크닉, 그리고 어디서나 흘러나오는 "벚꽃 엔딩". 2027년 봄 여행을 계획하는 외국인 친구에게 시기 맞추는 법을 알려 주세요. 🌸
 
 > 2027년 공식 개화 예보는 보통 2~3월에 나와요. 아래는 매년 비슷한 범위일 뿐 약속은 아니에요. 해마다 며칠씩 빨라지거나 늦어져요.
 
 ## 언제 필까?
-
-<img class="illus wide" src="/photos/kto-yeouido-cherry.webp" alt="Cherry blossoms along Yeouido" width="678" height="452" loading="lazy" />
-
-*여의도 벚꽃길. 사진: 한국관광공사 / 라이브스튜디오 (공공누리 제1유형).*
 
 벚꽃은 보통 2주 정도에 걸쳐 남쪽에서 북쪽으로 올라가요:
 

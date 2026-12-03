@@ -27,10 +27,6 @@ sources:
 
 ### 1. 한벽굴
 
-<img class="illus wide" src="/photos/kto-hanbyeokdang.webp" alt="Hanbyeokdang pavilion, right above the Hanbyeok Tunnel" width="680" height="453" loading="lazy" />
-
-*한벽굴 바로 위에 있는 한벽당. 사진: 한국관광공사 / 이범수 (공공누리 제1유형).*
-
 📍 **전주** · 2 Girin-daero, Wansan-gu, Jeonju (전주시 완산구 기린대로 2 일대)
 
 🎬 한벽당 아래 옛 철도 터널. 시리즈에서 가장 감정적인 장면 중 하나가 촬영됐어요.

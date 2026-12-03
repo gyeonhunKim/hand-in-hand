@@ -66,10 +66,6 @@ image: /photos/kto-bukchon-alley.webp
 
 ## 4. 강릉: 기차 한 번, 바다 하나, 커피 한 잔
 
-<img class="illus wide" src="/photos/kto-anmok-cafe.webp" alt="A seaside café on Gangneung’s coffee street" width="680" height="453" loading="lazy" />
-
-*강릉 커피거리 바닷가 카페. 사진: 한국관광공사 / 테마상품팀 IR 스튜디오 (공공누리 제1유형).*
-
 서울에서 KTX 2시간, 동해 보이는 카페에 혼자 앉아 책 읽기. 한국 사람들이 생각하는 완벽한 혼자만의 하루죠. 드라마 팬이면 도깨비 방파제까지.
 
 - **혼밥:** 초당 순두부는 1인분도 잘 돼요.

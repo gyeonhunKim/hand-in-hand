@@ -3,7 +3,6 @@ title: "Jeonju Travel Guide by a Korean: Hanok Village, Bibimbap & Korea's Best 
 description: "Visiting Jeonju? A Korean explains how to get there from Seoul (KTX or bus), getting from the station to the Hanok Village, what to see, a hanok stay, a 1-day and 2-day plan, what to eat (bibimbap, kongnamul gukbap, makgeolli, gamaek) and the mistakes to avoid."
 category: travel
 sticker: bibimbap
-image: /photos/kto-hanbyeokdang.webp
 pubDate: 2026-12-01T09:02:00Z
 updatedDate: 2026-12-03T21:00:00Z
 sources:
@@ -12,8 +11,6 @@ sources:
   - { title: "Gyeonggijeon main shrine repainting works, 2026 (visitor route)", url: "https://travelmapjourney.com/jeonju-gyeonggijeon-construction-visit-guide/" }
   - { title: "Yongsan → Jeonju KTX timetable", url: "https://info.koreacharts.com/traintime/10008/10216/contents.html?date=2026-11-02" }
 ---
-<p class="muted" style="font-size:.78rem">Photo: Korea Tourism Organization / 이범수 (KOGL Type 1)</p>
-
 Ask Koreans which city has the best food and many will say **Jeonju** (전주). It's also home to one of the biggest traditional **hanok villages** in Korea, with more than 700 tiled-roof houses in the middle of the city. 🍚 Most visitors come for a day trip from Seoul; **one night** is better.
 
 ## Getting to Jeonju

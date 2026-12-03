@@ -44,10 +44,6 @@ Many sageuk (historical dramas) feel like **Gyeongbokgung** and **Changdeokgung*
 
 ## Nami Island (Winter Sonata)
 
-<img class="illus wide" src="/photos/kto-nami-island-snow.webp" alt="Nami Island in winter" width="680" height="453" loading="lazy" />
-
-*Nami Island in winter. Photo: Korea Tourism Organization / 김지호 (KOGL Type 1).*
-
 The tree-lined paths from the 2002 classic *Winter Sonata* (겨울연가), the drama that started the Korean Wave in Japan. Beautiful in autumn.
 
 ## Busan

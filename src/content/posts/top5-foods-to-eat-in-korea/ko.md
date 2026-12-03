@@ -47,10 +47,6 @@ image: /photos/kto-samgyeopsal.webp
 
 ## <span class="num">5</span> 비빔밥
 
-<img class="illus wide" src="/photos/kto-bibimbap.webp" alt="Bibimbap" width="680" height="453" loading="lazy" />
-
-*비빔밥. 사진: 한국관광공사 / 김지호 (공공누리 제1유형).*
-
 밥 위에 나물, 고기, 달걀, **고추장**을 올리고 먹기 직전에 비벼요. 뜨거운 돌솥에 나오는 **돌솥비빔밥**은 바닥 밥이 바삭해져요. 고향은 전주예요. 👉 [전주 여행 가이드](/ko/posts/jeonju-travel-guide/)
 
 ## 보너스

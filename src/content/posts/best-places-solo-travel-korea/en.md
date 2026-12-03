@@ -66,10 +66,6 @@ Jeonju is the perfect 1–2 night solo trip: everything is walkable, and staying
 
 ## 4. Gangneung: one train, one sea, one coffee
 
-<img class="illus wide" src="/photos/kto-anmok-cafe.webp" alt="A seaside café on Gangneung’s coffee street" width="680" height="453" loading="lazy" />
-
-*A seaside café on Gangneung’s coffee street. Photo: Korea Tourism Organization / 테마상품팀 IR 스튜디오 (KOGL Type 1).*
-
 Two hours by KTX from Seoul, and you’re sitting alone in a café facing the East Sea with a book. It’s the Korean idea of a perfect solo day. Add the Goblin breakwater if you’re a drama fan.
 
 - **Eat alone:** Chodang soft tofu works perfectly for one.

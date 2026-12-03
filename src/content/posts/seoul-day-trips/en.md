@@ -31,10 +31,6 @@ A **UNESCO World Heritage** fortress from the late 1700s, with nearly 6 km of wa
 
 ## 2. Nami Island and Gapyeong (남이섬·가평)
 
-<img class="illus wide" src="/photos/kto-nami-island-snow.webp" alt="Nami Island in winter" width="680" height="453" loading="lazy" />
-
-*Nami Island in winter. Photo: Korea Tourism Organization / 김지호 (KOGL Type 1).*
-
 A tree-lined island on the river, made famous by the drama *Winter Sonata*. Combine it with **the Garden of Morning Calm** or **Petite France**. Take the ITX train to Gapyeong or a direct shuttle bus, or join one of the many combo tours. Stunning in autumn and snowy winter.
 
 ## 3. The DMZ (비무장지대)
@@ -46,10 +42,6 @@ A tree-lined island on the river, made famous by the drama *Winter Sonata*. Comb
 The border between South and North Korea. You can only visit on a **guided tour**, and you need your passport. It's not a fun day, but it's one you'll remember. 👉 [DMZ tour guide](/posts/dmz-tour-guide/)
 
 ## 4. Incheon (인천)
-
-<img class="illus wide" src="/photos/kto-incheon-chinatown.webp" alt="Incheon Chinatown’s mural street" width="680" height="453" loading="lazy" />
-
-*Incheon Chinatown’s mural street. Photo: Korea Tourism Organization / 김지호 (KOGL Type 1).*
 
 Korea's only official **Chinatown**, where **jjajangmyeon** (black bean noodles) was born, the colourful **Fairy Tale Village** next door, and the futuristic skyline of **Songdo Central Park**. Subway Line 1 to Incheon Station.
 

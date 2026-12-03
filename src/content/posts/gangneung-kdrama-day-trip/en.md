@@ -42,10 +42,6 @@ Jumunjin’s fish market is right there: grilled fish set meals, squid and, in w
 
 ### Anmok coffee street
 
-<img class="illus wide" src="/photos/kto-anmok-cafe.webp" alt="A seaside café on Gangneung’s coffee street" width="680" height="453" loading="lazy" />
-
-*A seaside café on Gangneung’s coffee street. Photo: Korea Tourism Organization / 테마상품팀 IR 스튜디오 (KOGL Type 1).*
-
 Gangneung became Korea’s coffee capital thanks to a row of cafés facing **Anmok Beach**. Pick any café with a window seat and rest your legs. Koreans come here just for this.
 
 <div class="localtip">

@@ -27,10 +27,6 @@ The fencing, the pagers, the 1998 summer: this coming-of-age drama made a small 
 
 ### 1. Hanbyeok Tunnel (한벽굴)
 
-<img class="illus wide" src="/photos/kto-hanbyeokdang.webp" alt="Hanbyeokdang pavilion, right above the Hanbyeok Tunnel" width="680" height="453" loading="lazy" />
-
-*Hanbyeokdang pavilion, right above the Hanbyeok Tunnel. Photo: Korea Tourism Organization / 이범수 (KOGL Type 1).*
-
 📍 **Jeonju** · 2 Girin-daero, Wansan-gu, Jeonju (전주시 완산구 기린대로 2 일대)
 
 🎬 The old railway tunnel under the Hanbyeokdang pavilion, home to one of the most emotional scenes of the series.

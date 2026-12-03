@@ -29,10 +29,6 @@ These are the places that appear in almost every foreign visitor's photos. Most 
 
 ## Day trips from Seoul
 
-<img class="illus wide" src="/photos/kto-nami-island-snow.webp" alt="Nami Island in winter" width="680" height="453" loading="lazy" />
-
-*Nami Island in winter. Photo: Korea Tourism Organization / 김지호 (KOGL Type 1).*
-
 | Place | Why | Worth it? |
 |---|---|---|
 | **Nami Island** (남이섬) | tree-lined paths from *Winter Sonata* | ⭐⭐ in autumn or snow |

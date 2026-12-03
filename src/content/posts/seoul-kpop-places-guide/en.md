@@ -60,10 +60,6 @@ This is the experience fans remember most. Every week Korean TV records live mus
 
 ## Pop-up stores and goods
 
-<img class="illus wide" src="/photos/kto-coex-library.webp" alt="Starfield Library at COEX Mall, Gangnam" width="680" height="453" loading="lazy" />
-
-*Starfield Library at COEX Mall, Gangnam. Photo: Korea Tourism Organization / 이범수 (KOGL Type 1).*
-
 - **Seongsu-dong** is Seoul’s pop-up capital: limited **굿즈** (*gutjeu*, goods) for albums, dramas and brands. Popular **팝업스토어** (*papeop seuteo*) often need online reservations: follow the official accounts.
 - **Hongdae** is the street-dance and busking district: on weekend evenings you’ll see dance crews covering the newest songs.
 - **COEX in Gangnam** has big K-pop screens, album shops and the Starfield Library, a classic photo spot.

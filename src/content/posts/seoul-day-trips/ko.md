@@ -31,10 +31,6 @@ image: /photos/kto-hwaseong-night.webp
 
 ## 2. 남이섬과 가평
 
-<img class="illus wide" src="/photos/kto-nami-island-snow.webp" alt="Nami Island in winter" width="680" height="453" loading="lazy" />
-
-*겨울의 남이섬. 사진: 한국관광공사 / 김지호 (공공누리 제1유형).*
-
 드라마 *겨울연가*로 유명해진, 가로수길이 아름다운 강 위의 섬이에요. **아침고요수목원**이나 **쁘띠프랑스**와 묶어 보세요. ITX로 가평역에 가거나 직행 셔틀버스, 여러 묶음 투어를 이용하면 돼요. 가을 단풍과 눈 온 겨울에 특히 멋져요.
 
 ## 3. DMZ (비무장지대)
@@ -46,10 +42,6 @@ image: /photos/kto-hwaseong-night.webp
 남북한의 경계예요. **가이드 투어**로만 갈 수 있고 여권이 필요해요. 즐거운 하루는 아니지만 오래 기억에 남는 하루예요. 👉 [DMZ 투어 가이드](/ko/posts/dmz-tour-guide/)
 
 ## 4. 인천
-
-<img class="illus wide" src="/photos/kto-incheon-chinatown.webp" alt="Incheon Chinatown’s mural street" width="680" height="453" loading="lazy" />
-
-*인천 차이나타운 벽화거리. 사진: 한국관광공사 / 김지호 (공공누리 제1유형).*
 
 **짜장면**이 탄생한 한국 유일의 공식 **차이나타운**, 바로 옆의 알록달록한 **동화마을**, 그리고 미래 도시 같은 **송도 센트럴파크**. 지하철 1호선 인천역에서 내려요.
 

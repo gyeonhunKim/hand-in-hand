@@ -4,7 +4,7 @@ description: "How expensive is Korea? A Korean breaks down 2026 prices for hotel
 category: travel
 sticker: pouch
 thumb: "여행 경비 · 얼마예요"
-image: /photos/kto-gwangjang-market.webp
+image: /photos/kto-samgyeopsal.webp
 pubDate: 2026-12-01T09:06:00Z
 updatedDate: 2026-12-03T19:00:00Z
 sources:
@@ -13,7 +13,7 @@ sources:
   - { title: "Seoul Shinmun: palace and royal tomb admission fees to be reviewed (Aug 2026)", url: "https://seoul.co.kr/news/life/2026/08/05/20260805500233" }
   - { title: "Klook: Seoul to Busan train times and fares", url: "https://www.klook.com/korea-rail/13-seoul/46-busan/" }
 ---
-<p class="muted" style="font-size:.78rem">Photo: Korea Tourism Organization / IR 스튜디오 (KOGL Type 1)</p>
+<p class="muted" style="font-size:.78rem">Photo: Korea Tourism Organization / 프레임스튜디오 (KOGL Type 1)</p>
 
 Korea is cheaper than many Europeans expect. Public transport and everyday food are very affordable; **the hotel is the big cost**, especially in Seoul. 💸 Here are real everyday prices, daily budgets for three travel styles and a sample week.
 

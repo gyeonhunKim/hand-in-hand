@@ -4,12 +4,11 @@ description: "지하철로 갈 수 있는 서울 드라마 촬영지를 외국�
 category: travel
 sticker: hanbok
 thumb: "드라마 촬영지 · 서울"
-image: /photos/kto-deoksugung-wall.webp
+image: /photos/kto-seoul-sunset-tower.webp
 pubDate: 2026-12-03T10:45:00Z
 words: [daebak, gwaenchana]
 ---
-
-<p class="muted" style="font-size:.78rem">사진: 한국관광공사 / 이범수 (공공누리 제1유형)</p>
+<p class="muted" style="font-size:.78rem">사진: 한국관광공사 / 안영관 (공공누리 제1유형)</p>
 
 서울 드라마 촬영지는 투어 버스 없이도 다닐 수 있어요. 🎬 유명한 곳은 대부분 지하철로 가고, 몇몇 동네에 모여 있어요. 외국인 친구에게 **지역별로 묶어서**, **이틀 코스**와 **숙소**까지 알려 주세요.
 

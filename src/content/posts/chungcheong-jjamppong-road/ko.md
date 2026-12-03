@@ -4,7 +4,7 @@ description: "관광지 밖의 진짜 맛집. 한국인의 지도 저장 목록�
 category: travel
 sticker: skewers
 pubDate: 2026-12-02T12:00:00Z
-image: /photos/kto-jjamppong.webp
+
 ---
 <img class="inline-sticker" src="/stickers/cat/tteokbokki.webp" alt="" width="110" height="110" />
 
@@ -13,10 +13,6 @@ image: /photos/kto-jjamppong.webp
 > 제 저장 목록에서 골랐어요. 영업시간은 바뀌고 작은 가게는 문을 닫기도 하니, 가기 전에 **네이버 지도**나 **카카오맵**을 확인하세요(카카오 별점 법칙도 함께 👉 [한국 사람만 아는 맛집 찾는 법](/ko/posts/how-koreans-find-good-restaurants/)).
 
 ## 뭘 시킬까
-
-<img class="illus wide" src="/photos/kto-jjamppong.webp" alt="A bowl of jjamppong, spicy seafood noodle soup" width="680" height="453" loading="lazy" />
-
-*해산물 가득한 짬뽕. 사진: 한국관광공사 / 김지호 (공공누리 제1유형).*
 
 - **짬뽕**: 홍합, 오징어, 채소가 들어간 얼큰한 해물 국수.
 - **짜장면**: 춘장 소스 국수.

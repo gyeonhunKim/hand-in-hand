@@ -3,7 +3,6 @@ title: "외국인 친구에게 추천하는 전주 여행: 한옥마을, 비빔�
 description: "외국인 친구에게 전주 여행을 알려 주세요. 서울에서 KTX·버스로 가는 법, 역에서 한옥마을 가는 법, 볼거리, 한옥 스테이, 1일·2일 코스, 비빔밥·콩나물국밥·막걸리·가맥, 자주 하는 실수까지."
 category: travel
 sticker: bibimbap
-image: /photos/kto-hanbyeokdang.webp
 pubDate: 2026-12-01T09:02:00Z
 updatedDate: 2026-12-03T21:00:00Z
 sources:
@@ -12,9 +11,6 @@ sources:
   - { title: "경기전 정전 단청 공사 중 관람 동선 (2026)", url: "https://travelmapjourney.com/jeonju-gyeonggijeon-construction-visit-guide/" }
   - { title: "용산 → 전주 KTX 시간표", url: "https://info.koreacharts.com/traintime/10008/10216/contents.html?date=2026-11-02" }
 ---
-
-<p class="muted" style="font-size:.78rem">사진: 한국관광공사 / 이범수 (공공누리 제1유형)</p>
-
 한국 사람에게 음식이 제일 맛있는 도시를 물으면 **전주**라고 답하는 사람이 많아요. 도심 한가운데 기와집 700여 채가 모인, 한국에서 손꼽히게 큰 **한옥마을**도 여기 있어요. 🍚 서울에서 당일치기로 많이 가지만, **하룻밤** 자면 훨씬 좋다고 외국인 친구에게 알려 주세요.
 
 ## 전주 가는 법

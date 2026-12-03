@@ -53,10 +53,6 @@ sources:
 
 ## 3. 문경새재 오픈세트장: 사극을 진짜로 찍는 곳
 
-<img class="illus wide" src="/photos/kto-mungyeong-saejae.webp" alt="Mungyeong Saejae Provincial Park" width="680" height="453" loading="lazy" />
-
-*문경새재도립공원. 사진: 한국관광공사 / 이범수 (공공누리 제1유형).*
-
 드라마 팬이라면 여기가 핵심이에요. 문경 산자락에 **광화문과 경복궁**을 재현한 조선 마을을 지었어요. 2000년 KBS 대하드라마 <태조 왕건>부터 쓰였고, **킹덤**(시즌 1·2), **해를 품은 달**, **옷소매 붉은 끝동**을 여기서 찍었어요.
 
 - **문경새재도립공원** 안, 걷기 좋은 옛 고갯길 입구에 있어요.
@@ -72,10 +68,6 @@ sources:
 *가을의 한국민속촌. 사진: 한국관광공사 / 김주원 (공공누리 제1유형).*
 
 서울에서 약 1시간, 용인에 있는 조선 마을. 초가집, 장터, 옛날 옷을 입은 직원들까지. 특히 가을에 걸으면 사극 속에 들어온 기분이에요.
-
-<img class="illus wide" src="/photos/kto-folk-village-horse.webp" alt="Horseback acrobatics at the Korean Folk Village" width="680" height="453" loading="lazy" />
-
-*한국민속촌 마상무예 공연. 사진: 한국관광공사 / 김지호 (공공누리 제1유형).*
 
 **마상무예 공연**과 풍물놀이는 꼭 보라고 하세요. 아이도 어른도 좋아해요.
 

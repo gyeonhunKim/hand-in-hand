@@ -39,10 +39,6 @@ Gong Yoo's 939-year-old goblin made a small breakwater on the east coast one of 
 
 ### 2. Deoksugung Stone Wall Road (덕수궁 돌담길)
 
-<img class="illus wide" src="/photos/kto-deoksugung-wall.webp" alt="Deoksugung stone wall road in autumn" width="492" height="738" loading="lazy" />
-
-*Deoksugung stone wall road in autumn. Photo: Korea Tourism Organization / 이범수 (KOGL Type 1).*
-
 📍 **Jung-gu, Seoul** · Deoksugung-gil, Jung-gu, Seoul (서울 중구 덕수궁길)
 
 🎬 Seoul’s most romantic walk, along the palace wall, where the drama’s city scenes come to life.

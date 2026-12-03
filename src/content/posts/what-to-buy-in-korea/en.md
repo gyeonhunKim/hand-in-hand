@@ -6,7 +6,7 @@ sticker: pouch
 thumb: "쇼핑 · 선물"
 pubDate: 2026-12-01T10:20:00Z
 updatedDate: 2026-12-02T07:40:00Z
-image: /photos/kto-insadong.webp
+
 ---
 The suitcase always comes home fuller than it left. Here's what I tell friends to buy in Korea. 🛍️
 
@@ -44,10 +44,6 @@ Where: any **supermarket** (cheaper than convenience stores). 👉 [Snacks to br
 | Best friend | Lip tint + sunscreen + character socks | ₩30,000 | Olive Young, Myeongdong stalls |
 | K-pop fan | Album or pop-up goods | ₩15,000–50,000 | Record shops, pop-ups |
 | Yourself | Whatever fits in the suitcase 😄 | | |
-
-<img class="illus wide" src="/photos/kto-insadong.webp" alt="Ssamziegil in Insadong" width="680" height="453" loading="lazy" />
-
-*Ssamziegil in Insadong. Photo: Korea Tourism Organization / 이범수 (KOGL Type 1).*
 
 **Insadong** is the place for traditional gifts in Seoul: hanji paper, ceramics, tea and calligraphy brushes, with **Ssamziegil** as its spiral-shaped craft mall.
 

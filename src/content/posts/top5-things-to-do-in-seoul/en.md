@@ -30,10 +30,6 @@ This is what Seoulites actually do on a nice evening. Go to **Yeouido** or **Ban
 
 ## <span class="num">3</span> Gwangjang Market at night
 
-<img class="illus wide" src="/photos/kto-gwangjang-market.webp" alt="Inside Gwangjang Market" width="680" height="453" loading="lazy" />
-
-*Inside Gwangjang Market. Photo: Korea Tourism Organization / IR 스튜디오 (KOGL Type 1).*
-
 One of Seoul's oldest markets turns into a giant food hall in the evening: **bindaetteok** (mung-bean pancakes), **mayak gimbap** and **yukhoe**, eaten on benches next to locals. Go hungry, bring some cash.
 👉 [Korean street food guide](/posts/korean-street-food-guide/)
 

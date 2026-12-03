@@ -56,10 +56,6 @@ Want sea, mountains and fresh seafood in one trip? Go **east**. **Gangneung** (�
 
 ## Sokcho: what to see
 
-<img class="illus wide" src="/photos/kto-sokcho-yeonggeumjeong.webp" alt="Yeonggeumjeong pavilion over the sea, Sokcho" width="680" height="453" loading="lazy" />
-
-*Yeonggeumjeong pavilion over the sea, Sokcho. Photo: Korea Tourism Organization / 강원지사 (KOGL Type 1).*
-
 - **Seoraksan National Park** (설악산): granite peaks, waterfalls and **Sinheungsa** temple. From central Sokcho take **city bus 7 or 7-1** to the last stop (Sogongwon, about 30–40 minutes). The **cable car** goes up towards **Gwongeumseong** fortress; tickets are sold on the day and queues get long in autumn, so arrive early. Easy walks: **Biseondae** (flat, about 1 hour each way) or the climb to **Ulsanbawi** (steep, half a day).
 - **Abai Village** (아바이마을): a neighbourhood founded by refugees from the north during the Korean War. Cross the harbour on the hand-pulled ferry (**갯배**, *gaetbae*), a few seconds and a few hundred won.
 - **Yeonggeumjeong** (영금정): a pavilion on the rocks by the lighthouse, great at sunrise.

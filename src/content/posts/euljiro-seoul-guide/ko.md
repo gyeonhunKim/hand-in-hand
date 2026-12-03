@@ -4,7 +4,6 @@ description: "인쇄 골목에서 '힙지로'가 된 을지로를 외국인 친�
 category: travel
 sticker: skewers
 thumb: "을지로 · 힙지로"
-image: /photos/kto-ddp-night.webp
 pubDate: 2026-12-03T09:50:00Z
 words: [nopo, hatpeul, golmok, chulgu, hwanseung]
 sources:
@@ -13,9 +12,6 @@ sources:
   - { title: "코리아타임스: 을지로 골목 공업사 이야기", url: "https://www.koreatimes.co.kr/amp/southkorea/globalcommunity/20260710/how-euljiros-alley-workshops-functioned-like-a-brain" }
   - { title: "코리아중앙데일리: 세운 재개발과 문화유산 심의 (2026)", url: "https://www.koreajoongangdaily.com/lifestyle/sewoon-redevelopment-faces-fresh-heritage-review-after-twoyear-stalemate-near-jongmyo-shrine/12828339" }
 ---
-
-<p class="muted" style="font-size:.78rem">사진: 한국관광공사 / 윤성환 (공공누리 제1유형)</p>
-
 낮의 **을지로**는 인쇄기, 조명 가게, 타일 가게, 쇳덩이 실은 수레가 좁은 골목을 오가는 동네예요. 밤이 되면 셔터가 내려가고, 같은 골목에 젊은 사람들이 플라스틱 의자에 앉아 맥주를 마시거나 간판 없는 어두운 계단을 올라 바를 찾아가요. 그래서 **힙지로**. 🍺 옛 서울과 요즘 서울을 한 번에 보여 주기 좋은 곳이라, 외국인 친구에게는 시내 구경 뒤 **저녁 한 번**을 추천해 주세요.
 
 ## 가는 법
@@ -57,10 +53,6 @@ sources:
 한 블록 북쪽에 을지로와 나란히 **청계천**이 흘러요. 저녁에 불이 켜지면 광화문 쪽으로 걸어가기 좋아요.
 
 ### DDP와 광장시장 (동쪽 끝)
-
-<img class="illus wide" src="/photos/kto-ddp-night.webp" alt="밤에 빛나는 동대문디자인플라자" width="680" height="454" loading="lazy" />
-
-*동대문디자인플라자(DDP)의 밤. 사진: 한국관광공사 / 윤성환 (공공누리 제1유형)*
 
 동쪽 끝의 **동대문디자인플라자(DDP)**는 자하 하디드가 설계한 은빛 우주선 같은 건물이에요. 바깥은 무료로 둘러볼 수 있고 밤에 빛나요. **광장시장**은 을지로4가에서 북쪽으로 10분쯤, 빈대떡과 육회를 먹으러. 👉 [익선동·종로 가이드](/ko/posts/ikseon-dong-seoul-guide/)
 

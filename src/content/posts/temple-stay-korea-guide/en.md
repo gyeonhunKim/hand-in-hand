@@ -5,15 +5,11 @@ category: travel
 sticker: hanguk
 thumb: "템플스테이 · 절"
 pubDate: 2026-12-03T09:20:00Z
-image: /photos/kto-templestay.webp
+
 ---
 A **temple stay** (템플스테이) is a night (or a day) in a Korean Buddhist temple, open to everyone, Buddhist or not. Many visitors say it was the calmest, most memorable part of their trip. Here's what really happens. 🪷
 
 ## What you'll do
-
-<img class="illus wide" src="/photos/kto-templestay.webp" alt="A temple programme at Daeheungsa, Haenam" width="679" height="512" loading="lazy" />
-
-*A temple programme at Daeheungsa, Haenam. Photo: Korea Tourism Organization / 김지호 (KOGL Type 1).*
 
 - **Temple tour** with a guide: halls, pagodas and the meaning of the symbols.
 - **Yebul** (예불): the evening and **pre-dawn ceremony** with chanting and the big temple drum and bell. Often around 4 a.m.!

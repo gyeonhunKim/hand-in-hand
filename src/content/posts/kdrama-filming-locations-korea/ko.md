@@ -45,10 +45,6 @@ pubDate: 2026-12-03T09:35:00Z
 
 ## 남이섬 (겨울연가)
 
-<img class="illus wide" src="/photos/kto-nami-island-snow.webp" alt="Nami Island in winter" width="680" height="453" loading="lazy" />
-
-*겨울의 남이섬. 사진: 한국관광공사 / 김지호 (공공누리 제1유형).*
-
 일본에 한류를 일으킨 2002년 명작 *겨울연가*의 가로수길. 가을에 특히 아름다워요.
 
 ## 부산

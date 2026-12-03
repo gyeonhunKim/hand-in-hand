@@ -4,17 +4,13 @@ description: "Planning a spring trip to Korea? When cherry blossoms usually bloo
 category: travel
 sticker: hanbok
 pubDate: 2026-12-03T09:15:00Z
-image: /photos/kto-yeouido-cherry.webp
+
 ---
 Spring in Korea means **벚꽃** (*beotkkot*, cherry blossoms): pink streets, picnics and the song "Cherry Blossom Ending" playing everywhere. If you're planning a spring 2027 trip, here's how to time it. 🌸
 
 > Official 2027 forecasts usually come out in February–March. The dates below are typical ranges, not promises: blossoms move a few days earlier or later every year.
 
 ## When do they bloom?
-
-<img class="illus wide" src="/photos/kto-yeouido-cherry.webp" alt="Cherry blossoms along Yeouido" width="678" height="452" loading="lazy" />
-
-*Cherry blossoms along Yeouido. Photo: Korea Tourism Organization / 라이브스튜디오 (KOGL Type 1).*
 
 Blossoms move from south to north, usually over about two weeks:
 
