@@ -121,3 +121,8 @@ Scope (v1):
   boot camp, leave, discharge culture, fan words (입대, 전역, 군백기) linked to word pages; then
   **What "Bangtan" (방탄) means** and a BTS/ARMY fandom glossary. Facts (service dates etc.) verified from
   official announcements/news; no rumours, private life or member photos.
+- Opinion post (owner's idea): **"The groups Koreans are watching after BTS"**: a Korean's view, positive
+  and warm about each group (CORTIS, ENHYPEN and a few others widely talked about; re-check current
+  activity at writing time). No ranking, no "the next BTS is X", no put-downs of other groups. Label as
+  opinion; facts (debut year, agency, achievements) verified by search; official YouTube embeds only,
+  no member photos.
