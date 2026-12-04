@@ -1,6 +1,6 @@
 ---
 title: "Hungary Notes #3: Learning English While Living Abroad: the Apps I Use (and the Ones I Quit)"
-description: "A Korean in Budapest on learning English: what I use now (a daily challenge, Duolingo, Praktika), what didn't work for me (Speak, Malhaeboca, phone lessons), and why talking to an AI felt so much easier than talking to a person. The same tips work for learning Korean."
+description: "A Korean in Budapest on learning English: what I use now (a daily challenge, Duolingo, Praktika), what didn't work for me (Speak, Malhaeboca, Preply, phone lessons), and why talking to an AI felt so much easier than talking to a person. The same tips work for learning Korean."
 category: learn
 series: europe
 sticker: hanguk
@@ -19,7 +19,7 @@ Living abroad, you use English every day. Hungary speaks Hungarian, but with oth
 ![Iced coffee at a café in Budapest](/photos/kc-budapest-cafe-iced-coffee.webp)
 *A café in Budapest. Photo: taken by KChingu.*
 
-> Short version: right now it's **a daily English challenge (by the Korean teacher Big Ssam) + Duolingo + Praktika**. **Speak** and **Malhaeboca** (popular Korean apps) didn't suit me. I also tried **phone lessons with a teacher (Properly)**, and the big lesson was: **talking to an AI felt far less stressful than talking to a person.**
+> Short version: right now it's **a daily English challenge (by the Korean teacher Big Ssam) + Duolingo + Praktika**. **Speak** and **Malhaeboca** (popular Korean apps) felt too repetitive for me. I also tried **Preply** and **phone lessons** with real teachers, and the big lesson was: **talking to an AI felt far less stressful than talking to a person.**
 
 ## What I use now
 
@@ -29,11 +29,15 @@ Living abroad, you use English every day. Hungary speaks Hungarian, but with oth
 | **Duolingo** | Game-like daily language app | The habit |
 | **Praktika** | Speaking practice with an AI tutor | Speaking without pressure |
 
+**About Praktika** (I've used it for a little over a month): you could just talk to ChatGPT, but Praktika has **themes and saves your progress**, so it's easy to pick up where you left off. Most of all, **you have to come up with your own sentences and say them**, and that's what actually seems to help.
+
 ## What didn't work for me
 
-- **Speak:** tried it before; it just wasn't for me.
-- **Malhaeboca:** also not for me.
-- **Phone lessons (Properly):** a real teacher on the phone. I tried it, and I preferred the AI.
+- **Speak and Malhaeboca:** they felt like **repeating the same things over and over**. Lots of repeating set sentences, but **not enough practice making my own sentences**.
+- **Preply:** online lessons with a human tutor.
+- **Phone lessons:** a teacher calls you and you talk.
+
+Both Preply and phone lessons are with real people, and I found the AI more comfortable.
 
 Everyone's different: an app that didn't work for me might be perfect for you. Use the free trials.
 
