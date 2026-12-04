@@ -50,7 +50,6 @@ These are the words dramas bleep or subtitles soften. We write them half-hidden 
 |---|---|---|
 | **시X** (shi-) | The strongest everyday swear word, like the f-word | 🔴 |
 | **개-** prefix (gae-, "dog") | Makes an insult much stronger: **개XX** is a serious insult | 🔴 |
-| **X발** variants on screen | Often bleeped or shown as "shi-" | 🔴 |
 
 Why never? Swearing in Korean feels **heavier** than in English, and a foreigner using it doesn't sound cool: it shocks people. Korean has a strong politeness system, so even friends react badly if you swear at someone older.
 
