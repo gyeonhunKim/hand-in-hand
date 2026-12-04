@@ -50,3 +50,5 @@ sources:
 더 보기: [생일카페 가이드](/ko/posts/kpop-birthday-cafe-guide/) · [K-pop 팬 용어](/ko/posts/top5-kpop-fan-words/) · [팬덤명 총정리](/ko/posts/kpop-fandom-names-list/)
 
 *소속사·판매처와 관계없는 글이에요. 가격과 이벤트는 앨범마다 바뀌어요.*
+
+팬 가이드 더 보기: [팬싸·영통팬싸](/ko/posts/kpop-fansign-fancall-guide/) · [위버스·버블](/ko/posts/weverse-bubble-explained/) · [응원봉](/ko/posts/kpop-lightstick-guide/)

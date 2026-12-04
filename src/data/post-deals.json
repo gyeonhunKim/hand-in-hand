@@ -1938,5 +1938,65 @@
    "ko": "디스커버 서울 패스 (롯데월드·N서울타워 등)",
    "link": "https://www.klook.com/en-US/activity/3819-discover-seoul-pass-seoul/"
   }
+ ],
+ "weverse-bubble-explained": [
+  {
+   "icon": "💳",
+   "en": "WOWPASS: prepaid card + T-money for transport",
+   "ko": "WOWPASS 선불카드 (교통카드 겸용)",
+   "link": "https://www.klook.com/en-US/activity/86208-wowpass-card-seoul/"
+  },
+  {
+   "icon": "📶",
+   "en": "Korea eSIM (Airalo)",
+   "ko": "한국 eSIM (Airalo)",
+   "link": "https://www.airalo.com/south-korea-esim"
+  },
+  {
+   "icon": "🏨",
+   "en": "Compare Seoul hotels",
+   "ko": "서울 숙소 비교",
+   "link": "https://www.klook.com/en-US/destination/c13-seoul/3-hotel/"
+  }
+ ],
+ "kpop-fansign-fancall-guide": [
+  {
+   "icon": "💳",
+   "en": "WOWPASS: prepaid card + T-money for transport",
+   "ko": "WOWPASS 선불카드 (교통카드 겸용)",
+   "link": "https://www.klook.com/en-US/activity/86208-wowpass-card-seoul/"
+  },
+  {
+   "icon": "📶",
+   "en": "Korea eSIM (Airalo)",
+   "ko": "한국 eSIM (Airalo)",
+   "link": "https://www.airalo.com/south-korea-esim"
+  },
+  {
+   "icon": "🏨",
+   "en": "Compare Seoul hotels",
+   "ko": "서울 숙소 비교",
+   "link": "https://www.klook.com/en-US/destination/c13-seoul/3-hotel/"
+  }
+ ],
+ "kpop-lightstick-guide": [
+  {
+   "icon": "💳",
+   "en": "WOWPASS: prepaid card + T-money for transport",
+   "ko": "WOWPASS 선불카드 (교통카드 겸용)",
+   "link": "https://www.klook.com/en-US/activity/86208-wowpass-card-seoul/"
+  },
+  {
+   "icon": "📶",
+   "en": "Korea eSIM (Airalo)",
+   "ko": "한국 eSIM (Airalo)",
+   "link": "https://www.airalo.com/south-korea-esim"
+  },
+  {
+   "icon": "🏨",
+   "en": "Compare Seoul hotels",
+   "ko": "서울 숙소 비교",
+   "link": "https://www.klook.com/en-US/destination/c13-seoul/3-hotel/"
+  }
  ]
 }

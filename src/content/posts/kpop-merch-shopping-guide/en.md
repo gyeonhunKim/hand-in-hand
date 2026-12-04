@@ -14,7 +14,7 @@ For K-pop fans, Seoul is the mothership. Here's where to shop. 💿 👉 [Seoul 
 - Albums come in several **versions** (버전) with random photocards inside. Collectors buy more than one. 😅
 
 ## Lightsticks (응원봉)
-Official lightsticks are sold at agency stores, concert venues (merch booths) and official online shops. Buy official: fakes don't connect to the concert Bluetooth system. 👉 [Concert guide](/posts/kpop-concert-etiquette-fanchant/)
+Official lightsticks are sold at agency stores, concert venues (merch booths) and official online shops. Buy official: fakes don't connect to the concert Bluetooth system. 👉 [Concert guide](/posts/kpop-concert-etiquette-fanchant/) · [Lightsticks explained](/posts/kpop-lightstick-guide/)
 
 ## Agency stores & pop-ups
 Big agencies run official stores and frequent **pop-up stores** (팝업스토어) for comebacks, especially in **Seongsu-dong**, **Hongdae** and big malls. Check the group's social media before your trip.

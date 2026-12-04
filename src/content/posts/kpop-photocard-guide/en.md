@@ -56,3 +56,5 @@ More: [Birthday café guide](/posts/kpop-birthday-cafe-guide/) · [K-pop fan wor
 </div>
 
 *Not affiliated with any agency or shop. Prices and events change with each release.*
+
+More fan guides: [Fansigns & video calls](/posts/kpop-fansign-fancall-guide/) · [Weverse vs Bubble](/posts/weverse-bubble-explained/) · [Lightsticks](/posts/kpop-lightstick-guide/)
