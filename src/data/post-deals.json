@@ -1998,5 +1998,13 @@
    "ko": "서울 숙소 비교",
    "link": "https://www.klook.com/en-US/destination/c13-seoul/3-hotel/"
   }
+ ],
+ "hanbok-guide": [
+  {
+   "icon": "👘",
+   "en": "Hanbok rental near Gyeongbokgung",
+   "ko": "경복궁 한복 대여",
+   "link": "https://www.klook.com/en-CA/activity/24844-seohwa-hanbok-rental-gyeongbokgung-seoul/"
+  }
  ]
 }

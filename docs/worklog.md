@@ -42,6 +42,7 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - 'What the subtitles missed' episode posts (need the owner's 3–5 scene notes per episode)
 
 ## Done
+- A, 2026-12-04: removed istanbul-layover post + photos (owner); expanded hanbok-guide, jjimjilbang-guide (EN + KO) + hanbok deal.
 - A, 2026-12-04: korean-swear-words-kdrama (learn, EN + KO, safety ratings, strong words masked).
 - A, 2026-12-04: new series "idoltrip" (/idol-trips/, 아이돌 따라 한국 여행); ep1 bts-in-the-soop-gangwon-trip.
 - A, 2026-12-04: new series "hot" (/hot/, 요즘 한국 핫한 것) + homepage series row; first post ai-singer-meomuru-adult-i-dreamed-of.

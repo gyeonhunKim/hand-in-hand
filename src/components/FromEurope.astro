@@ -93,8 +93,6 @@ const snaps = [
   ['rome-colosseum', 'The Colosseum, Rome', '로마 콜로세움'],
   ['rome-lemon-gelato', 'Lemon gelato served in a lemon, Rome', '레몬 속에 담긴 레몬 젤라토, 로마'],
   ['rome-courtyard', 'A yellow courtyard in Rome', '로마의 노란 안뜰'],
-  ['istanbul-new-mosque-night', 'New Mosque at night, Istanbul', '밤의 예니 자미, 이스탄불'],
-  ['istanbul-bosphorus-night', 'Bosphorus at dusk, Istanbul', '해 질 녘 보스포루스, 이스탄불'],
 ] as const;
 const nowDate = new Date(now.updated).toLocaleDateString(en ? 'en-GB' : 'ko-KR', { year: 'numeric', month: 'long', day: 'numeric' });
 const ketaHref = live.has('korea-travel-k-eta-2027') ? href(lang, 'posts/korea-travel-k-eta-2027/') : 'https://www.k-eta.go.kr';
