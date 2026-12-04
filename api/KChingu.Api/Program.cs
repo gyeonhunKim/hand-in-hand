@@ -285,6 +285,9 @@ app.MapGet("/api/flights", async (string? from, string? to, string? depart, stri
     return Results.Ok(await flights.Search(from!, to!, depart!, ret, FlightPrices.Cur(cur)));
 });
 
+// "My KChingu" accounts: Google sign-in, synced saved items / trip cart / Korean progress (see Accounts.cs).
+app.MapAccounts(new AccountStore(Path.Combine(dataDir, "kchingu.db"), salt), builder.Configuration["GoogleClientId"]);
+
 app.Run();
 
 record ReactionIn(string Page, string Kind);

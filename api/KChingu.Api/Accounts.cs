@@ -1,0 +1,169 @@
+// Accounts ("My KChingu"): sign in with Google to sync saved posts, the trip cart and Korean progress across devices.
+//
+// Privacy by design (GDPR data minimisation):
+// - We store only a one-way hash of the Google account id, a first name for the greeting, and the user's own saved data.
+//   No email address, no photo, no password.
+// - Sessions are random tokens sent in the Authorization header (no cookies). Only their SHA-256 hash is stored.
+// - Users can download (GET /api/me/export) or delete everything (DELETE /api/me) at any time.
+// - Accounts unused for 24 months are deleted automatically.
+// The Google ID token is checked with Google's tokeninfo endpoint; only the public OAuth client id is needed (no secret).
+
+using System.Security.Cryptography;
+using System.Text;
+using System.Text.Json;
+using Microsoft.Data.Sqlite;
+
+record GoogleLoginIn(string? Credential);
+record MeDataIn(JsonElement Data);
+
+sealed class AccountStore
+{
+    readonly string cs;
+    readonly string salt;
+    static readonly HttpClient Http = new() { Timeout = TimeSpan.FromSeconds(10) };
+    public const int MaxDataBytes = 64 * 1024;
+
+    public AccountStore(string path, string salt)
+    {
+        this.salt = salt;
+        cs = new SqliteConnectionStringBuilder { DataSource = path }.ToString();
+        Exec("""
+            CREATE TABLE IF NOT EXISTS users (
+              id TEXT PRIMARY KEY, name TEXT NOT NULL, data TEXT NOT NULL DEFAULT '{}',
+              created_at TEXT NOT NULL, seen_at TEXT NOT NULL);
+            CREATE TABLE IF NOT EXISTS sessions (
+              token_hash TEXT PRIMARY KEY, user_id TEXT NOT NULL, created_at TEXT NOT NULL);
+            CREATE INDEX IF NOT EXISTS ix_sessions_user ON sessions(user_id);
+            """);
+        // Housekeeping: old sessions (90 days) and idle accounts (24 months).
+        Exec("DELETE FROM sessions WHERE created_at < $t", ("$t", DateTime.UtcNow.AddDays(-90).ToString("o")));
+        var idle = DateTime.UtcNow.AddMonths(-24).ToString("o");
+        Exec("DELETE FROM sessions WHERE user_id IN (SELECT id FROM users WHERE seen_at < $t); DELETE FROM users WHERE seen_at < $t", ("$t", idle));
+    }
+
+    SqliteConnection Open() { var c = new SqliteConnection(cs); c.Open(); return c; }
+    void Exec(string sql, params (string, object?)[] args)
+    {
+        using var c = Open(); using var cmd = c.CreateCommand(); cmd.CommandText = sql;
+        foreach (var (k, v) in args) cmd.Parameters.AddWithValue(k, v ?? DBNull.Value);
+        cmd.ExecuteNonQuery();
+    }
+    T? Scalar<T>(string sql, params (string, object?)[] args)
+    {
+        using var c = Open(); using var cmd = c.CreateCommand(); cmd.CommandText = sql;
+        foreach (var (k, v) in args) cmd.Parameters.AddWithValue(k, v ?? DBNull.Value);
+        var o = cmd.ExecuteScalar(); return o is null or DBNull ? default : (T)o;
+    }
+
+    static string Sha(string s) => Convert.ToHexString(SHA256.HashData(Encoding.UTF8.GetBytes(s)));
+
+    /// Checks a Google ID token. Returns (google subject, first name) or null.
+    public static async Task<(string Sub, string Name)?> VerifyGoogle(string credential, string clientId)
+    {
+        if (string.IsNullOrEmpty(credential) || credential.Length > 4096) return null;
+        try
+        {
+            using var res = await Http.GetAsync("https://oauth2.googleapis.com/tokeninfo?id_token=" + Uri.EscapeDataString(credential));
+            if (!res.IsSuccessStatusCode) return null;
+            using var doc = JsonDocument.Parse(await res.Content.ReadAsStringAsync());
+            var j = doc.RootElement;
+            string S(string k) => j.TryGetProperty(k, out var v) ? v.ToString() : "";
+            if (S("aud") != clientId) return null;
+            if (S("iss") is not ("accounts.google.com" or "https://accounts.google.com")) return null;
+            if (!long.TryParse(S("exp"), out var exp) || DateTimeOffset.FromUnixTimeSeconds(exp) < DateTimeOffset.UtcNow) return null;
+            var sub = S("sub"); if (sub.Length == 0) return null;
+            var name = S("given_name"); if (name.Length == 0) name = S("name");
+            name = new string(name.Where(ch => !char.IsControl(ch)).Take(30).ToArray()).Trim();
+            return (sub, name.Length == 0 ? "friend" : name);
+        }
+        catch { return null; }
+    }
+
+    /// Creates the user if new, then a new session. Returns the session token (shown to the client once).
+    public (string Token, string Uid) Login(string googleSub, string name)
+    {
+        var id = Sha($"{salt}|google|{googleSub}")[..32];
+        var now = DateTime.UtcNow.ToString("o");
+        Exec("""
+            INSERT INTO users (id, name, created_at, seen_at) VALUES ($id, $n, $t, $t)
+            ON CONFLICT(id) DO UPDATE SET name = $n, seen_at = $t
+            """, ("$id", id), ("$n", name), ("$t", now));
+        var token = Convert.ToBase64String(RandomNumberGenerator.GetBytes(32)).Replace('+', '-').Replace('/', '_').TrimEnd('=');
+        Exec("INSERT INTO sessions (token_hash, user_id, created_at) VALUES ($h, $u, $t)", ("$h", Sha(token)), ("$u", id), ("$t", now));
+        return (token, id);
+    }
+
+    /// The user id for the request's Bearer token, or null.
+    public string? UserFor(HttpRequest req)
+    {
+        var h = req.Headers.Authorization.ToString();
+        if (!h.StartsWith("Bearer ") || h.Length > 200) return null;
+        var uid = Scalar<string>("SELECT user_id FROM sessions WHERE token_hash = $h AND created_at > $t",
+            ("$h", Sha(h[7..].Trim())), ("$t", DateTime.UtcNow.AddDays(-90).ToString("o")));
+        if (uid is not null) Exec("UPDATE users SET seen_at = $t WHERE id = $u", ("$t", DateTime.UtcNow.ToString("o")), ("$u", uid));
+        return uid;
+    }
+
+    public object? Me(string uid)
+    {
+        using var c = Open(); using var cmd = c.CreateCommand();
+        cmd.CommandText = "SELECT name, data, created_at FROM users WHERE id = $u"; cmd.Parameters.AddWithValue("$u", uid);
+        using var r = cmd.ExecuteReader(); if (!r.Read()) return null;
+        return new { name = r.GetString(0), data = JsonDocument.Parse(r.GetString(1)).RootElement.Clone(), createdAt = r.GetString(2) };
+    }
+
+    public bool SaveData(string uid, JsonElement data)
+    {
+        if (data.ValueKind != JsonValueKind.Object) return false;
+        var json = data.GetRawText();
+        if (Encoding.UTF8.GetByteCount(json) > MaxDataBytes) return false;
+        Exec("UPDATE users SET data = $d WHERE id = $u", ("$d", json), ("$u", uid));
+        return true;
+    }
+
+    public void Logout(HttpRequest req)
+    {
+        var h = req.Headers.Authorization.ToString();
+        if (h.StartsWith("Bearer ")) Exec("DELETE FROM sessions WHERE token_hash = $h", ("$h", Sha(h[7..].Trim())));
+    }
+
+    public void Delete(string uid) => Exec("DELETE FROM sessions WHERE user_id = $u; DELETE FROM users WHERE id = $u", ("$u", uid));
+}
+
+static class AccountEndpoints
+{
+    public static void MapAccounts(this WebApplication app, AccountStore store, string? googleClientId)
+    {
+        // The site asks this to decide whether to show "Sign in" (the OAuth client id is public by design).
+        app.MapGet("/api/auth/config", () => Results.Ok(new { google = string.IsNullOrEmpty(googleClientId) ? null : googleClientId }));
+
+        app.MapPost("/api/auth/google", async (GoogleLoginIn input) =>
+        {
+            if (string.IsNullOrEmpty(googleClientId)) return Results.NotFound();
+            if (await AccountStore.VerifyGoogle(input.Credential ?? "", googleClientId) is not { } g) return Results.Json(new { error = "invalid" }, statusCode: 401);
+            var (token, uid) = store.Login(g.Sub, g.Name);
+            return Results.Ok(new { token, me = store.Me(uid) });
+        });
+
+        app.MapGet("/api/me", (HttpRequest req) => store.UserFor(req) is { } uid && store.Me(uid) is { } me ? Results.Ok(me) : Results.Unauthorized());
+
+        app.MapPut("/api/me/data", (MeDataIn input, HttpRequest req) =>
+            store.UserFor(req) is not { } uid ? Results.Unauthorized() :
+            store.SaveData(uid, input.Data) ? Results.Ok(new { ok = true }) : Results.BadRequest(new { error = "data" }));
+
+        // GDPR: right of access (download everything we hold) and right to erasure.
+        app.MapGet("/api/me/export", (HttpRequest req) =>
+            store.UserFor(req) is { } uid && store.Me(uid) is { } me
+                ? Results.Json(me, contentType: "application/json", statusCode: 200)
+                : Results.Unauthorized());
+
+        app.MapPost("/api/auth/logout", (HttpRequest req) => { store.Logout(req); return Results.Ok(new { ok = true }); });
+
+        app.MapDelete("/api/me", (HttpRequest req) =>
+        {
+            if (store.UserFor(req) is not { } uid) return Results.Unauthorized();
+            store.Delete(uid);
+            return Results.Ok(new { ok = true });
+        });
+    }
+}

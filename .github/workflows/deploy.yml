@@ -94,6 +94,8 @@ jobs:
           CORRECTION_AUTO: ${{ vars.CORRECTION_AUTO }}
           # optional, for /my-trip/: real flight prices (Travelpayouts API token; empty = search links only)
           TRAVELPAYOUTS_TOKEN: ${{ secrets.TRAVELPAYOUTS_TOKEN }}
+          # optional, for "My KChingu" sign-in: Google OAuth web client id (public, not a secret; empty = sign-in hidden)
+          GOOGLE_CLIENT_ID: ${{ vars.GOOGLE_CLIENT_ID }}
         run: |
           tar -C api-out -czf - . | ssh root@"$SERVER_IP" "mkdir -p /opt/kchingu-api/releases/$RELEASE && tar -xzf - -C /opt/kchingu-api/releases/$RELEASE"
           scp deploy/setup-api.sh root@"$SERVER_IP":/opt/kchingu-api/setup-api.sh
@@ -105,9 +107,10 @@ jobs:
               [ -n "$SMTP_HOST" ] && printf 'SmtpHost=%s\nSmtpPort=%s\nSmtpUser=%s\nSmtpPass=%s\nSmtpFrom=%s\n' "$SMTP_HOST" "${SMTP_PORT:-587}" "$SMTP_USER" "$SMTP_PASS" "${SMTP_FROM:-$SMTP_USER}"
               [ "$CORRECTION_AUTO" = "true" ] && printf 'CorrectionAuto=true\n'
               [ -n "$TRAVELPAYOUTS_TOKEN" ] && printf 'TravelpayoutsToken=%s\n' "$TRAVELPAYOUTS_TOKEN"
+              [ -n "$GOOGLE_CLIENT_ID" ] && printf 'GoogleClientId=%s\n' "$GOOGLE_CLIENT_ID"
               printf 'SiteUrl=https://%s\n' "$DOMAIN"
             } | ssh root@"$SERVER_IP" 'umask 077; cat > /etc/kchingu-api.env'
-            echo "API settings: AI drafts=$([ -n "$ANTHROPIC_API_KEY" ] && echo on || echo off), email=$([ -n "$SMTP_HOST" ] && echo on || echo off), auto-send=${CORRECTION_AUTO:-false}, flight prices=$([ -n "$TRAVELPAYOUTS_TOKEN" ] && echo on || echo off)"
+            echo "API settings: AI drafts=$([ -n "$ANTHROPIC_API_KEY" ] && echo on || echo off), email=$([ -n "$SMTP_HOST" ] && echo on || echo off), auto-send=${CORRECTION_AUTO:-false}, flight prices=$([ -n "$TRAVELPAYOUTS_TOKEN" ] && echo on || echo off), google sign-in=$([ -n "$GOOGLE_CLIENT_ID" ] && echo on || echo off)"
           fi
           ssh root@"$SERVER_IP" "bash /opt/kchingu-api/setup-api.sh '$RELEASE'"
 

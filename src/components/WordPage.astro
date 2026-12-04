@@ -28,6 +28,7 @@ const jsonLd = w.faq?.length
   <p class="crumbs"><a href={href(lang, 'learn/')}>{t.learnTitle}</a></p>
   <h1>{title}</h1>
   <div class="main"><WordCard lang={lang} word={word} link={false} /></div>
+  <button type="button" class="learned" data-word={word.id} data-on={lang !== 'ko' ? '✅ I know this word' : '✅ 외웠어요'} data-off={lang !== 'ko' ? '☐ Mark as learned' : '☐ 외웠어요 체크'} aria-pressed="false">{lang !== 'ko' ? '☐ Mark as learned' : '☐ 외웠어요 체크'}</button>
   <p class="explain">{w.explanation[lang]}</p>
   {w.example && (
     <div class="example">
@@ -90,4 +91,15 @@ const jsonLd = w.faq?.length
   .exs { list-style:none; padding:0; display:grid; gap:10px; } .exs li { display:flex; flex-direction:column; gap:2px; background:var(--panel); border:1.5px solid var(--line); border-radius:12px; padding:10px 14px; } .exs .ex-ko { font-size:1.1rem; }
   .faq details { border-bottom:1px solid var(--line); padding:10px 0; } .faq summary { cursor:pointer; font-weight:700; } .faq details p { margin:8px 0 0; }
   .grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap:12px; }
+  .learned { margin:10px 0 0; border:1.5px solid var(--line); background:#fff; color:var(--text); border-radius:999px; padding:7px 15px; font:inherit; font-weight:700; cursor:pointer; }
+  .learned[aria-pressed="true"] { background:#1f9d55; border-color:#1f9d55; color:#fff; }
 </style>
+
+<script>
+  import { hasWord, toggleWord } from '../lib/me-client';
+  const b = document.querySelector<HTMLButtonElement>('.learned');
+  if (b) {
+    const paint = () => { const on = hasWord(b.dataset.word!); b.setAttribute('aria-pressed', String(on)); b.textContent = on ? b.dataset.on! : b.dataset.off!; };
+    paint(); window.addEventListener('kchingu-me', paint); b.addEventListener('click', () => { toggleWord(b.dataset.word!); paint(); });
+  }
+</script>
