@@ -163,7 +163,8 @@ for (const r of await getTitles(lang)) index[href(lang, `title/${r.id.split('/')
   (async () => {
     const token = localStorage.getItem('kchingu-admin-keep'); if (!token) return;
     try {
-      const r = await fetch('/api/admin/stats?days=2', { headers: { 'X-Admin-Token': token } });
+      const me = localStorage.getItem('kchingu-me-token');
+      const r = await fetch('/api/admin/stats?days=2', { headers: { ...(token !== 'google' ? { 'X-Admin-Token': token } : {}), ...(me ? { Authorization: 'Bearer ' + me } : {}) } });
       if (r.status === 401) { localStorage.removeItem('kchingu-admin-keep'); return; }
       if (!r.ok) return;
       const s = await r.json(); const day = (o) => new Date(Date.now() - o * 864e5).toISOString().slice(0, 10);

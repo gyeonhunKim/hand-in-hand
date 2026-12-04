@@ -90,6 +90,9 @@
   <ul id="list" style="padding:0"></ul>
   <script>
     const tokenInput = document.getElementById('token') as HTMLInputElement;
+    // Signed in with an admin Google account (My KChingu)? Then no token is needed.
+    let meTok = null; try { meTok = localStorage.getItem('kchingu-me-token'); } catch (e) {}
+    const H = (t, extra = {}) => ({ ...(t ? { 'X-Admin-Token': t } : {}), ...(meTok ? { Authorization: 'Bearer ' + meTok } : {}), ...extra });
     tokenInput.value = sessionStorage.getItem('kchingu-admin') || '';
     const msg = document.getElementById('msg')!; const list = document.getElementById('list')!;
     let statsDays = 30; let titles = null;
@@ -148,7 +151,7 @@
       return pts;
     }
     async function loadStats(token) {
-      const r = await fetch(`/api/admin/stats?days=${statsDays}`, { headers: { 'X-Admin-Token': token } }); if (!r.ok) return;
+      const r = await fetch(`/api/admin/stats?days=${statsDays}`, { headers: H(token) }); if (!r.ok) return;
       const s = await r.json(); const box = document.getElementById('stats'); box.hidden = false;
       document.querySelectorAll('#range button').forEach((b) => b.setAttribute('aria-pressed', String(+b.dataset.d === statsDays)));
       const pts = trend(statsDays, s.daily);
@@ -259,13 +262,13 @@
     document.getElementById('pct').addEventListener('change', sources);
     document.querySelectorAll('#range button').forEach((b) => b.addEventListener('click', () => { statsDays = +b.dataset.d; loadStats(tokenInput.value.trim()); }));
     async function loadSubscribers(token) {
-      const r = await fetch('/api/admin/subscribers', { headers: { 'X-Admin-Token': token } }); if (!r.ok) return;
+      const r = await fetch('/api/admin/subscribers', { headers: H(token) }); if (!r.ok) return;
       const list = await r.json(); document.getElementById('subcount').textContent = `(${list.length})`;
       const copy = (id, f) => { const b = document.getElementById(id); b.hidden = list.length === 0; b.onclick = async () => { const e = list.filter(f).map((x) => x.email).join(', '); await navigator.clipboard.writeText(e); document.getElementById('subout').textContent = 'copied ' + (e ? e.split(', ').length : 0); }; };
       copy('subcopy', () => true); copy('subcopyen', (x) => x.lang !== 'ko'); copy('subcopyko', (x) => x.lang === 'ko');
     }
     async function loadQuestions(token) {
-      const r = await fetch('/api/admin/questions', { headers: { 'X-Admin-Token': token } });
+      const r = await fetch('/api/admin/questions', { headers: H(token) });
       if (!r.ok) return;
       const items = await r.json();
       document.getElementById('qflags').textContent = `${items.filter((q) => q.status === 'new').length} new · answers show on /ask/`;
@@ -277,17 +280,17 @@
         const la = document.createElement('label'); la.textContent = `Answer (plain text, in ${q.lang === 'ko' ? 'Korean' : 'English'}; https links become links)`; const at = document.createElement('textarea'); at.rows = 5; at.value = q.answer || ''; la.append(at);
         const out = document.createElement('small');
         const save = async (status) => {
-          const res = await fetch(`/api/admin/questions/${q.id}`, { method: 'POST', headers: { 'X-Admin-Token': token, 'content-type': 'application/json' }, body: JSON.stringify({ status, answer: at.value, text: qt.value }) });
+          const res = await fetch(`/api/admin/questions/${q.id}`, { method: 'POST', headers: H(token, { 'content-type': 'application/json' }), body: JSON.stringify({ status, answer: at.value, text: qt.value }) });
           out.textContent = res.ok ? '✅ ' + status : res.status === 400 ? 'write an answer first' : 'error ' + res.status; if (res.ok) loadQuestions(token);
         };
         const mk = (t, fn) => { const b = document.createElement('button'); b.textContent = t; b.onclick = fn; return b; };
-        const del = mk('🗑️ Delete', async () => { if (!confirm('Delete this question?')) return; await fetch(`/api/admin/questions/${q.id}/delete`, { method: 'POST', headers: { 'X-Admin-Token': token } }); loadQuestions(token); });
+        const del = mk('🗑️ Delete', async () => { if (!confirm('Delete this question?')) return; await fetch(`/api/admin/questions/${q.id}/delete`, { method: 'POST', headers: H(token) }); loadQuestions(token); });
         li.append(head, lq, la, mk(q.status === 'answered' ? '📢 Update answer' : '📢 Publish answer', () => save('answered')), ' ', mk('🙈 Skip', () => save('skipped')), ' ', mk('↩️ Back to new', () => save('new')), ' ', del, ' ', out);
         qlist.append(li);
       }
     }
     async function loadCorrections(token) {
-      const r = await fetch('/api/admin/corrections', { headers: { 'X-Admin-Token': token } });
+      const r = await fetch('/api/admin/corrections', { headers: H(token) });
       if (!r.ok) return;
       const { items, ai, email, auto } = await r.json();
       document.getElementById('cflags').textContent = `AI draft: ${ai ? 'on' : 'off'} · email: ${email ? 'on' : 'off'} · auto-send: ${auto ? 'on' : 'off'} · ${items.filter((c) => c.status !== 'sent').length} waiting`;
@@ -308,13 +311,13 @@
         const body = (send) => JSON.stringify({ corrected: corrected.value, natural: natural.value, overall: overall.value, send,
           points: points.value.split('\n').map((l) => l.split('|').map((x) => x.trim())).filter((p) => p.length >= 3 && p[0]).map(([original, fix, ...why]) => ({ original, fix, why: why.join(' | ') })) });
         const save = async (send) => {
-          const res = await fetch(`/api/admin/corrections/${c.id}`, { method: 'POST', headers: { 'X-Admin-Token': token, 'content-type': 'application/json' }, body: body(send) });
+          const res = await fetch(`/api/admin/corrections/${c.id}`, { method: 'POST', headers: H(token, { 'content-type': 'application/json' }), body: body(send) });
           const j = await res.json().catch(() => ({}));
           out.textContent = res.ok ? (send ? (j.emailed ? '✅ sent + emailed · ' : '✅ published (no email configured) · ') + j.link : 'saved') : 'error ' + res.status;
           if (send) loadCorrections(token);
         };
         const b1 = document.createElement('button'); b1.textContent = '🤖 AI draft'; b1.onclick = async () => {
-          out.textContent = 'drafting…'; const res = await fetch(`/api/admin/corrections/${c.id}/draft`, { method: 'POST', headers: { 'X-Admin-Token': token } });
+          out.textContent = 'drafting…'; const res = await fetch(`/api/admin/corrections/${c.id}/draft`, { method: 'POST', headers: H(token) });
           if (!res.ok) { out.textContent = 'AI not available'; return; }
           const d = await res.json(); corrected.value = d.corrected; natural.value = d.natural; overall.value = d.overall;
           points.value = d.points.map((p) => `${p.original} | ${p.fix} | ${p.why}`).join('\n'); out.textContent = 'draft ready, check it ✍️'; };
@@ -325,22 +328,22 @@
     }
     async function load() {
       const token = tokenInput.value.trim(); sessionStorage.setItem('kchingu-admin', token); loadStats(token); loadSubscribers(token); loadQuestions(token); loadCorrections(token);
-      const r = await fetch('/api/admin/comments', { headers: { 'X-Admin-Token': token } });
-      if (!r.ok) { msg.textContent = r.status === 401 ? 'Wrong token.' : 'Error ' + r.status; return; }
+      const r = await fetch('/api/admin/comments', { headers: H(token) });
+      if (!r.ok) { msg.textContent = r.status === 401 ? (token ? 'Wrong token.' : 'Sign in at /me/ with the admin Google account, or enter the token.') : 'Error ' + r.status; return; }
       localStorage.setItem('kchingu-me', '1'); // the owner's own visits are not counted from now on (this browser)
-      localStorage.setItem('kchingu-admin-keep', token); // lets the home page show today's visitors to the owner only (this browser)
+      localStorage.setItem('kchingu-admin-keep', token || 'google'); // lets the home page show today's visitors to the owner only (this browser)
       const rows = await r.json(); list.replaceChildren(); msg.textContent = rows.length + ' comments · this browser is excluded from visitor stats';
       for (const c of rows) {
         const li = document.createElement('li'); if (c.hidden) li.className = 'hidden';
         const head = document.createElement('small'); head.textContent = `#${c.id} · ${c.page} · ${c.name} · ${new Date(c.createdAt).toLocaleString()}`;
         const body = document.createElement('p'); body.textContent = c.text;
         const btn = document.createElement('button'); btn.textContent = c.hidden ? 'Show again' : 'Hide';
-        btn.onclick = async () => { await fetch(`/api/admin/comments/${c.id}/${c.hidden ? 'show' : 'hide'}`, { method: 'POST', headers: { 'X-Admin-Token': token } }); load(); };
+        btn.onclick = async () => { await fetch(`/api/admin/comments/${c.id}/${c.hidden ? 'show' : 'hide'}`, { method: 'POST', headers: H(token) }); load(); };
         li.append(head, body, btn); list.append(li);
       }
     }
     document.getElementById('login')!.addEventListener('submit', (e) => { e.preventDefault(); load(); });
-    if (tokenInput.value) load();
+    if (tokenInput.value || meTok) load();
   </script>
 </body>
 </html>

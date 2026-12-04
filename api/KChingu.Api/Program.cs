@@ -41,9 +41,13 @@ string Voter(HttpContext http)
     return Convert.ToHexString(SHA256.HashData(Encoding.UTF8.GetBytes(raw)))[..32];
 }
 
+// Admin = the X-Admin-Token header, or a signed-in account whose Google email is in AdminEmails (comma-separated, server config only).
+var adminEmails = (builder.Configuration["AdminEmails"] ?? "").Split(',', StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries)
+    .Select(e => e.ToLowerInvariant()).ToHashSet();
 bool IsAdmin(HttpRequest req) =>
-    !string.IsNullOrEmpty(adminToken) &&
-    CryptographicOperations.FixedTimeEquals(Encoding.UTF8.GetBytes(req.Headers["X-Admin-Token"].ToString()), Encoding.UTF8.GetBytes(adminToken));
+    (!string.IsNullOrEmpty(adminToken) &&
+     CryptographicOperations.FixedTimeEquals(Encoding.UTF8.GetBytes(req.Headers["X-Admin-Token"].ToString()), Encoding.UTF8.GetBytes(adminToken)))
+    || (adminEmails.Count > 0 && accounts.UserFor(req) is { } uid && accounts.IsAdminUser(uid));
 
 app.MapGet("/api/health", () => Results.Ok(new { ok = true }));
 
@@ -294,7 +298,7 @@ app.MapGet("/api/flights", async (string? from, string? to, string? depart, stri
 });
 
 // "My KChingu" accounts: Google sign-in, synced saved items / trip cart / Korean progress (see Accounts.cs).
-app.MapAccounts(accounts, builder.Configuration["GoogleClientId"], IsAdmin);
+app.MapAccounts(accounts, builder.Configuration["GoogleClientId"], IsAdmin, adminEmails);
 
 app.Run();
 

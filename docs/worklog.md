@@ -42,6 +42,7 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - 'What the subtitles missed' episode posts (need the owner's 3–5 scene notes per episode)
 
 ## Done
+- A, 2026-12-04: ja translations batch 7 (music: 10 posts). Admin via Google sign-in: server setting AdminEmails (GitHub secret KCHINGU_ADMIN_EMAILS) marks that account admin at sign-in; /admin/ works without token, /me/ shows Admin link.
 - A, 2026-12-04: ja translations batch 6 (january guide, aespa europe, SEA concerts, seoul venues, europe 2027) — all idols-category posts now have ja.
 - A, 2026-12-04: ja translations batch 5 (tickets, generations, usa-2027, nov recap, dec guide, debut movie, 2026 review, mingyu, bts military, bts meal, arirang, blackpink).
 - A, 2026-12-04: ja translations batch 4 (fan culture: concert etiquette, birthday cafe, fandom culture top5, fandom names, photocards, fansign, weverse/bubble, lightstick, finger heart, choreography words, award shows, aegyo).

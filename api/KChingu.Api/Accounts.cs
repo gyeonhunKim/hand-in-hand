@@ -42,6 +42,8 @@ sealed class AccountStore
         var cols = new HashSet<string>();
         using (var c = Open()) { using var cmd = c.CreateCommand(); cmd.CommandText = "PRAGMA table_info(users)"; using var r = cmd.ExecuteReader(); while (r.Read()) cols.Add(r.GetString(1)); }
         if (!cols.Contains("email")) Exec("ALTER TABLE users ADD COLUMN email TEXT; ALTER TABLE users ADD COLUMN news_at TEXT; ALTER TABLE users ADD COLUMN lang TEXT");
+        // Site admin flag: set at sign-in when the verified Google email is in the server's AdminEmails setting (the email itself is not stored).
+        if (!cols.Contains("admin")) Exec("ALTER TABLE users ADD COLUMN admin INTEGER NOT NULL DEFAULT 0");
         // Housekeeping: old sessions (90 days) and idle accounts (24 months).
         Exec("DELETE FROM sessions WHERE created_at < $t", ("$t", DateTime.UtcNow.AddDays(-90).ToString("o")));
         var idle = DateTime.UtcNow.AddMonths(-24).ToString("o");
@@ -89,7 +91,7 @@ sealed class AccountStore
     /// Creates the user if new, then a new session. Returns the session token (shown to the client once).
     public string IdFor(string googleSub) => Sha($"{salt}|google|{googleSub}")[..32];
 
-    public (string Token, string Uid) Login(string googleSub, string name)
+    public (string Token, string Uid) Login(string googleSub, string name, bool admin = false)
     {
         var id = IdFor(googleSub);
         var now = DateTime.UtcNow.ToString("o");
@@ -97,6 +99,7 @@ sealed class AccountStore
             INSERT INTO users (id, name, created_at, seen_at) VALUES ($id, $n, $t, $t)
             ON CONFLICT(id) DO UPDATE SET name = $n, seen_at = $t
             """, ("$id", id), ("$n", name), ("$t", now));
+        Exec("UPDATE users SET admin = $a WHERE id = $id", ("$a", admin ? 1 : 0), ("$id", id));
         var token = Convert.ToBase64String(RandomNumberGenerator.GetBytes(32)).Replace('+', '-').Replace('/', '_').TrimEnd('=');
         Exec("INSERT INTO sessions (token_hash, user_id, created_at) VALUES ($h, $u, $t)", ("$h", Sha(token)), ("$u", id), ("$t", now));
         return (token, id);
@@ -113,15 +116,18 @@ sealed class AccountStore
         return uid;
     }
 
+    public bool IsAdminUser(string uid) => Scalar<long?>("SELECT admin FROM users WHERE id = $u", ("$u", uid)) == 1;
+
     public string NameOf(string uid) => Scalar<string>("SELECT name FROM users WHERE id = $u", ("$u", uid)) ?? "friend";
 
     public object? Me(string uid)
     {
         using var c = Open(); using var cmd = c.CreateCommand();
-        cmd.CommandText = "SELECT name, data, created_at, email, news_at FROM users WHERE id = $u"; cmd.Parameters.AddWithValue("$u", uid);
+        cmd.CommandText = "SELECT name, data, created_at, email, news_at, admin FROM users WHERE id = $u"; cmd.Parameters.AddWithValue("$u", uid);
         using var r = cmd.ExecuteReader(); if (!r.Read()) return null;
         return new { name = r.GetString(0), data = JsonDocument.Parse(r.GetString(1)).RootElement.Clone(), createdAt = r.GetString(2),
-            news = r.IsDBNull(3) ? null : new { email = r.GetString(3), since = r.IsDBNull(4) ? null : r.GetString(4) } };
+            news = r.IsDBNull(3) ? null : new { email = r.GetString(3), since = r.IsDBNull(4) ? null : r.GetString(4) },
+            admin = r.GetInt64(5) == 1 ? true : (bool?)null };
     }
 
     public bool SaveData(string uid, JsonElement data)
@@ -158,7 +164,7 @@ sealed class AccountStore
 
 static class AccountEndpoints
 {
-    public static void MapAccounts(this WebApplication app, AccountStore store, string? googleClientId, Func<HttpRequest, bool> isAdmin)
+    public static void MapAccounts(this WebApplication app, AccountStore store, string? googleClientId, Func<HttpRequest, bool> isAdmin, ISet<string>? adminEmails = null)
     {
         // The site asks this to decide whether to show "Sign in" (the OAuth client id is public by design).
         app.MapGet("/api/auth/config", () => Results.Ok(new { google = string.IsNullOrEmpty(googleClientId) ? null : googleClientId }));
@@ -167,7 +173,8 @@ static class AccountEndpoints
         {
             if (string.IsNullOrEmpty(googleClientId)) return Results.NotFound();
             if (await AccountStore.VerifyGoogle(input.Credential ?? "", googleClientId) is not { } g) return Results.Json(new { error = "invalid" }, statusCode: 401);
-            var (token, uid) = store.Login(g.Sub, g.Name);
+            var admin = g.EmailVerified && adminEmails is not null && adminEmails.Contains(g.Email.Trim().ToLowerInvariant());
+            var (token, uid) = store.Login(g.Sub, g.Name, admin);
             return Results.Ok(new { token, me = store.Me(uid) });
         });
 

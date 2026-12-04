@@ -62,6 +62,7 @@ const T = en ? {
       <div id="me-in" hidden>
         <b id="me-name"></b> <span class="ok">{T.synced}</span>
         <p id="me-back" hidden><a class="backlink" href="#"></a></p>
+        <p id="me-admin" hidden><a class="backlink" href="/admin/">🔧 Admin</a></p>
         <div class="news">
           <label><input type="checkbox" id="news-cb" /> <b>{T.news}</b></label>
           <p class="muted small">{T.newsNote}</p>
@@ -182,6 +183,7 @@ const T = en ? {
     const signed = !!token();
     $('me-out').hidden = signed; $('me-in').hidden = !signed; $('me-account').hidden = !signed;
     if (signed) $('me-name').textContent = `${T.hi}, ${userName() || ''} 👋`;
+    $('me-admin').hidden = !(signed && Me.lastMe?.admin);
     const news = Me.lastMe?.news; const cb = $('news-cb') as HTMLInputElement;
     cb.checked = !!news; $('news-state').textContent = news ? `${T.newsOn} ${news.email}` : '';
     // Came from a page that needs sign-in (e.g. voting): offer the way back.
