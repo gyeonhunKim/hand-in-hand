@@ -4,7 +4,7 @@ description: "광화문에서 출발하는 서울시티투어버스 야경코스
 category: travel
 sticker: cat/suitcase
 thumb: "밤에 타는 2층 버스"
-image: /photos/us-namsan-tower-cable-night.webp
+image: /photos/wc-seoul-city-tour-bus.webp
 pubDate: 2026-12-04T19:00:00Z
 sources:
   - { title: "Seoul City Tour Bus (official): Han River & Namsan Night Tour", url: "https://en.seoulcitybus.com/service/tour_course_view.php?code=2" }
@@ -14,13 +14,15 @@ sources:
   - { title: "Busan City Tour bus cost guide (night tour fares 2026)", url: "https://glasswallet.com/blog/busan-city-tour-bus-cost-guide/" }
   - { title: "Waug: Busan City Tour night tour", url: "https://www.waug.com/activities/104913" }
 ---
-<p class="muted" style="font-size:.78rem">사진: Harry Angara / Unsplash: 남산 케이블카와 N서울타워</p>
+<figure class="photo"><img src="/photos/wc-seoul-city-tour-bus.webp" alt="서울시티투어 2층 버스" width="960" height="645" loading="eager" /><figcaption>서울시티투어 2층 버스. 야경코스는 이런 2층 버스로 운행해요(차량은 바뀔 수 있어요). 사진: Minseong Kim / <a href="https://commons.wikimedia.org/wiki/File:Seoul_City_Tour_Bus_Bi-Level.jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="nofollow">CC BY-SA 4.0</a></figcaption></figure>
 
 서울 첫날 밤, 시차 때문에 잠은 안 오고 걸어 다니기엔 피곤할 때. **2층 시티투어버스 야경코스**가 딱이에요. 앉아서 90분 동안 청계천, 한강 다리, 남산 야경을 한 번에 봐요. 🌃
 
 > 한 줄 요약: **광화문**에서 매일 저녁 한 번 출발(보통 **19:00**, 여름 **19:30**), 약 **90분**. **반포대교**와 한강을 지나고 **N서울타워**에서 20\~25분 내려서 야경을 봐요. 어른 약 **2만 5천\~2만 7천 원**.
 
 ## 서울: 광화문 야경코스
+
+<figure class="photo"><img src="/photos/wc-seoul-city-tour-gwanghwamun.webp" alt="광화문 서울시티투어버스 매표소와 정류장" width="960" height="720" loading="lazy" /><figcaption>광화문 시티투어버스 매표소·정류장 (2020년 1월). 사진: Exj / <a href="https://commons.wikimedia.org/wiki/File:Seoul_City_Tour_Bus,_Gwanghwamun_Stop_20200115.jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="nofollow">CC BY-SA 4.0</a></figcaption></figure>
 
 | 항목 | 내용 |
 |---|---|
@@ -40,6 +42,7 @@ sources:
 2층이 지붕 없는 오픈형이면 한강 바람이 정말 차요. 패딩, 목도리, 장갑은 필수예요. 추위에 약하면 1층에 앉아도 돼요.
 
 <img class="illus wide" src="/photos/us-namsan-tower-cable-night.webp" alt="N Seoul Tower and the Namsan cable car at night" width="1400" height="788" loading="lazy" />
+<p class="muted" style="font-size:.78rem">사진: Harry Angara / Unsplash: 남산 케이블카와 N서울타워</p>
 
 ## 부산: 부산시티투어 야경투어
 

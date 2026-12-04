@@ -4,7 +4,7 @@ description: "The Seoul City Tour Bus night course from Gwanghwamun: departure t
 category: travel
 sticker: cat/suitcase
 thumb: "밤에 타는 2층 버스"
-image: /photos/us-namsan-tower-cable-night.webp
+image: /photos/wc-seoul-city-tour-bus.webp
 pubDate: 2026-12-04T19:00:00Z
 sources:
   - { title: "Seoul City Tour Bus (official): Han River & Namsan Night Tour", url: "https://en.seoulcitybus.com/service/tour_course_view.php?code=2" }
@@ -14,13 +14,15 @@ sources:
   - { title: "Busan City Tour bus cost guide (night tour fares 2026)", url: "https://glasswallet.com/blog/busan-city-tour-bus-cost-guide/" }
   - { title: "Waug: Busan City Tour night tour", url: "https://www.waug.com/activities/104913" }
 ---
-<p class="muted" style="font-size:.78rem">Photo: Harry Angara / Unsplash: Namsan cable car and N Seoul Tower</p>
+<figure class="photo"><img src="/photos/wc-seoul-city-tour-bus.webp" alt="A Seoul City Tour double-decker bus" width="960" height="645" loading="eager" /><figcaption>A Seoul City Tour double-decker. The night course runs on double-deckers like this (the vehicle can change). Photo: Minseong Kim / <a href="https://commons.wikimedia.org/wiki/File:Seoul_City_Tour_Bus_Bi-Level.jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="nofollow">CC BY-SA 4.0</a></figcaption></figure>
 
 Your first night in Seoul: jet-lagged, wide awake, too tired to walk. That is exactly when the **double-decker night tour bus** shines. You sit for 90 minutes and see downtown, the Han River bridges and the view from Namsan in one go. 🌃
 
 > In short: one departure every evening from **Gwanghwamun** (usually **19:00**, **19:30** in summer), about **90 minutes**. It passes **Banpo Bridge** and the Han River and stops for 20–25 minutes at **N Seoul Tower**. Adults roughly **₩25,000–27,000**.
 
 ## Seoul: the Gwanghwamun night course
+
+<figure class="photo"><img src="/photos/wc-seoul-city-tour-gwanghwamun.webp" alt="The Seoul City Tour Bus ticket booth and stop at Gwanghwamun" width="960" height="720" loading="lazy" /><figcaption>The City Tour Bus ticket booth and stop at Gwanghwamun (January 2020). Photo: Exj / <a href="https://commons.wikimedia.org/wiki/File:Seoul_City_Tour_Bus,_Gwanghwamun_Stop_20200115.jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="nofollow">CC BY-SA 4.0</a></figcaption></figure>
 
 | | |
 |---|---|
@@ -40,6 +42,7 @@ Your first night in Seoul: jet-lagged, wide awake, too tired to walk. That is ex
 If the top deck is open-air, the river wind is brutal. A padded coat, scarf and gloves are a must. If you hate the cold, sit downstairs.
 
 <img class="illus wide" src="/photos/us-namsan-tower-cable-night.webp" alt="N Seoul Tower and the Namsan cable car at night" width="1400" height="788" loading="lazy" />
+<p class="muted" style="font-size:.78rem">Photo: Harry Angara / Unsplash: Namsan cable car and N Seoul Tower</p>
 
 ## Busan: the Busan City Tour night tour
 
