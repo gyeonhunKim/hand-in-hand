@@ -11,11 +11,17 @@ const pins = places.filter((p) => !live || live.includes(p.slug)).map((p) => {
   const [x, y] = P(p.lon, p.lat);
   return { ...p, x, y, on: !highlight || p.key === highlight || p.slug === highlight };
 }).filter((p) => !small || p.on);
+const [ax, ay] = P(126.4407, 37.4602); // Incheon International Airport: where most visitors land
 ---
 <figure class:list={['kmap', { small }]}>
   <svg viewBox={`0 0 ${map.w} ${map.h}`} role="img" aria-label={en ? 'Map of South Korea with travel destinations' : '한국 여행지 지도'}>
     <rect width={map.w} height={map.h} fill="#eef3f7" rx="18" />
     <g class="land">{map.paths.map((d: string) => <path d={d} />)}</g>
+    <g class="airport" aria-label={en ? 'Incheon Airport' : '인천공항'}>
+      <circle cx={ax} cy={ay} r={small ? 15 : 12} />
+      <path transform={`translate(${ax} ${ay}) scale(${small ? 0.85 : 0.7}) rotate(45)`} d="M0-12c1.3 0 2 1 2 2.4V-4l9 5.2v2.4L2 1v6l3 2.2V11l-5-1.4L-5 11V9.2L-2 7V1l-9 2.6V1.2L-2-4v-5.6C-2-11-1.3-12 0-12z" />
+      {!small && <text x={ax - 17} y={ay + 6} text-anchor="end">{en ? 'Incheon Airport' : '인천공항'}</text>}
+    </g>
     {pins.map((p) => (
       <a href={href(lang, `posts/${p.slug}/`)} class:list={['pin', { on: p.on }]}>
         <circle cx={p.x} cy={p.y} r={small ? 11 : 8} />
@@ -38,6 +44,9 @@ const pins = places.filter((p) => !live || live.includes(p.slug)).map((p) => {
   .pin:not(.on) circle { fill:#b9b1a9; }
   .pin text { font: 800 17px "Pretendard Variable", sans-serif; fill: var(--text); paint-order: stroke; stroke:#eef3f7; stroke-width:5px; stroke-linejoin: round; }
   .pin:hover circle { r: 11; }
+  .airport circle { fill:#1f3b63; stroke:#fff; stroke-width:3; }
+  .airport path { fill:#fff; }
+  .airport text { font: 800 15px "Pretendard Variable", sans-serif; fill:#1f3b63; paint-order: stroke; stroke:#eef3f7; stroke-width:5px; stroke-linejoin: round; }
   .pin:hover text { fill: var(--accent); }
   figcaption ul { list-style:none; padding:0; margin:0; display:grid; gap:6px; }
   figcaption a { display:block; padding:8px 12px; background:#fff; border:1px solid var(--line); border-radius:10px; text-decoration:none; color: var(--text); }
