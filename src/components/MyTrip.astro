@@ -252,6 +252,7 @@ const jsonLd = { '@context': 'https://schema.org', '@type': 'WebApplication', na
     root.classList.remove('noapi');
     offers = j.offers || []; days = j.days || []; chosen = -1;
     status.textContent = offers.length ? '' : T.none;
+    if (!offers.length) await showEstimate(box); // no fares for these dates: fall back to the typical-fare estimate
     offers.forEach((o, i) => {
       const el = document.createElement('div'); el.className = 'offer';
       const h = Math.floor(o.duration / 60), m = o.duration % 60;
