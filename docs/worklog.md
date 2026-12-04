@@ -42,6 +42,7 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - 'What the subtitles missed' episode posts (need the owner's 3–5 scene notes per episode)
 
 ## Done
+- A, 2026-12-04: ja translations batch 1 (olive-young, personal-color, skin-clinic, tax-refund, naver-map, tmoney-wowpass, le-sserafim).
 - A, 2026-12-04: comments now require sign-in (API 401 "login" for anonymous new comments; old anonymous comments still editable with password); Engagement shows login prompt (en/ko/ja); privacy updated.
 - A, 2026-12-04: Japanese (ja) added as a site language: extra-ui.json ja strings, jp flag, nav/header/post chrome in ja; first translation who-is-enhypen-ni-ki/ja.md (translated by hand, no API)
 - A, 2026-12-04: signed-in comments (no password, own edit/delete, ✓ badge; deleted with account), /me/ flashcards (10 new / review), trip cart → planner link (?d=## Donec=)
