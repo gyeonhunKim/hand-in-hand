@@ -8,7 +8,7 @@ export const POST_STAYS: Record<string, string[]> = {
   'where-to-stay-in-seoul': ['seoul'], 'seoul-5-day-itinerary': ['seoul'], 'top5-things-to-do-in-seoul': ['seoul'], 'seoul-night-views': ['seoul'],
   'seoul-palaces-guide': ['seoul'], 'seoul-kpop-places-guide': ['seoul'], 'korea-trip-planning-guide': ['seoul', 'busan'], 'korea-7-day-itinerary': ['seoul', 'gyeongju', 'busan'],
   'incheon-airport-to-seoul': ['seoul'], 'solo-travel-korea': ['seoul'], 'best-places-solo-travel-korea': ['seoul', 'busan', 'jeonju', 'gangneung', 'jeju'],
-  'busan-travel-guide': ['busan'], 'top5-things-to-do-in-busan': ['busan'], 'jeju-travel-guide': ['jeju'], 'top5-things-to-do-in-jeju': ['jeju'],
+  'busan-travel-guide': ['busan'], 'where-to-stay-in-busan': ['busan'], 'top5-things-to-do-in-busan': ['busan'], 'jeju-travel-guide': ['jeju'], 'top5-things-to-do-in-jeju': ['jeju'],
   'gyeongju-travel-guide': ['gyeongju'], 'jeonju-travel-guide': ['jeonju'], 'gangneung-sokcho-travel-guide': ['gangneung', 'sokcho'],
   'gangneung-kdrama-day-trip': ['gangneung'], 'suwon-kdrama-day-trip': ['suwon'], 'historical-kdrama-places-korea': ['seoul', 'mungyeong'],
   'goblin-filming-locations': ['gangneung', 'seoul'], 'hometown-cha-cha-cha-filming-locations': ['pohang'], 'when-life-gives-you-tangerines-filming-locations': ['jeju'],

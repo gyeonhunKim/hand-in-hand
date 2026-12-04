@@ -42,6 +42,7 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - 'What the subtitles missed' episode posts (need the owner's 3–5 scene notes per episode)
 
 ## Done
+- A, 2026-12-04: new posts where-to-stay-in-busan, who-are-nmixx, who-are-babymonster (EN/KO, sourced, official MVs checked by oEmbed); idol-groups post links.
 - A, 2026-12-04: admin direction views: sources over time (day/week/month, %), source mix vs previous period, landing pages per source, rising/falling pages, 6-month/1-year ranges (API Stats extended).
 - A, 2026-12-04: free PDF "Seoul in 3 Days for K-Drama & K-Pop Fans" (public/guides/, generator tools/guide/make_guide_pdf.cjs, run locally), on /free/ + CTA on 14 posts.
 - A, 2026-12-04: monetization: post-deals for 32 more posts, POST_STAYS for concerts-europe/budapest/january, mid-article booking card (PostPage).

@@ -1718,5 +1718,31 @@
    "ko": "서울 숙소 비교",
    "link": "https://www.klook.com/en-US/destination/c13-seoul/3-hotel/"
   }
+ ],
+ "where-to-stay-in-busan": [
+  {
+   "icon": "🏨",
+   "en": "Hotels in Busan",
+   "ko": "부산 숙소",
+   "link": "https://www.klook.com/en-US/destination/c46-busan/3-hotel/"
+  },
+  {
+   "icon": "🎫",
+   "en": "Visit Busan Pass (24h / 48h / BIG3 / BIG5)",
+   "ko": "비짓부산패스 (24시간·48시간·BIG3·BIG5)",
+   "link": "https://www.klook.com/activity/81576-visit-busan-pass/"
+  },
+  {
+   "icon": "🚄",
+   "en": "KTX & Korail tickets / KORAIL PASS",
+   "ko": "KTX·코레일 승차권 / 코레일 패스",
+   "link": "https://www.klook.com/korea-rail/"
+  },
+  {
+   "icon": "🌊",
+   "en": "Busan tours & tickets",
+   "ko": "부산 투어·입장권",
+   "link": "https://www.klook.com/en-US/destination/c46-busan/1-things-to-do/"
+  }
  ]
 }
