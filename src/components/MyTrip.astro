@@ -212,7 +212,8 @@ const jsonLd = { '@context': 'https://schema.org', '@type': 'WebApplication', na
     status.textContent = T.loading; box.replaceChildren(); $('[data-days]').hidden = true;
     let j: any = null;
     try { const r = await fetch(`/api/flights?from=${st.from}&to=${st.to}&depart=${st.dep}&ret=${st.ret}&cur=${st.cur}`); if (r.ok) j = await r.json(); } catch {}
-    if (!j || !j.enabled) { status.textContent = T.noApi; offers = []; return; }
+    if (!j || !j.enabled) { status.textContent = T.noApi; offers = []; root.classList.add('noapi'); return; }
+    root.classList.remove('noapi');
     offers = j.offers || []; days = j.days || []; chosen = -1;
     status.textContent = offers.length ? '' : T.none;
     offers.forEach((o, i) => {
@@ -355,6 +356,9 @@ const jsonLd = { '@context': 'https://schema.org', '@type': 'WebApplication', na
   .links { display: flex; gap: 10px; flex-wrap: wrap; margin: 12px 0; }
   .ghost { display: inline-block; font-weight: 800; border: 1.5px solid var(--line); border-radius: 999px; padding: 9px 14px; text-decoration: none; color: var(--text); background: #fff; }
   .manual { margin-top: 4px; }
+  .noapi [data-fstatus] { color: var(--text); font-weight: 700; font-size: .95rem; }
+  .noapi .links .ghost { background: var(--text); color: #fff; border-color: var(--text); }
+  .noapi .manual input { border-color: var(--accent); }
   .disc { font-size: .75rem; color: var(--muted); margin: 10px 0 0; }
   .rows { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
   .rows :global(li) { display: grid; grid-template-columns: 1fr auto; gap: 0 10px; }
