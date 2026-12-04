@@ -1144,5 +1144,579 @@
    "ko": "한국 eSIM (Airalo)",
    "link": "https://www.airalo.com/south-korea-esim"
   }
+ ],
+ "best-places-solo-travel-korea": [
+  {
+   "icon": "🚄",
+   "en": "KTX & Korail tickets / KORAIL PASS",
+   "ko": "KTX·코레일 승차권 / 코레일 패스",
+   "link": "https://www.klook.com/korea-rail/"
+  },
+  {
+   "icon": "🏨",
+   "en": "Compare Seoul hotels",
+   "ko": "서울 숙소 비교",
+   "link": "https://www.klook.com/en-US/destination/c13-seoul/3-hotel/"
+  },
+  {
+   "icon": "📶",
+   "en": "Korea eSIM (Airalo)",
+   "ko": "한국 eSIM (Airalo)",
+   "link": "https://www.airalo.com/south-korea-esim"
+  }
+ ],
+ "chungcheong-jjamppong-road": [
+  {
+   "icon": "🚄",
+   "en": "KTX & Korail tickets / KORAIL PASS",
+   "ko": "KTX·코레일 승차권 / 코레일 패스",
+   "link": "https://www.klook.com/korea-rail/"
+  },
+  {
+   "icon": "🎟️",
+   "en": "More day trips from Seoul",
+   "ko": "서울 출발 당일 투어 더 보기",
+   "link": "https://www.klook.com/en-US/destination/c13-seoul/1-things-to-do/"
+  }
+ ],
+ "daiso-korea-best-items": [
+  {
+   "icon": "💳",
+   "en": "WOWPASS: prepaid card + T-money for transport",
+   "ko": "WOWPASS 선불카드 (교통카드 겸용)",
+   "link": "https://www.klook.com/en-US/activity/86208-wowpass-card-seoul/"
+  },
+  {
+   "icon": "📶",
+   "en": "Korea eSIM (Airalo)",
+   "ko": "한국 eSIM (Airalo)",
+   "link": "https://www.airalo.com/south-korea-esim"
+  }
+ ],
+ "eat-like-a-local-seoul-neighbourhoods": [
+  {
+   "icon": "🎟️",
+   "en": "Seoul tours & day trips",
+   "ko": "서울 투어·근교 당일치기",
+   "link": "https://www.klook.com/en-US/destination/c13-seoul/1001-tours/"
+  },
+  {
+   "icon": "🏨",
+   "en": "Compare Seoul hotels",
+   "ko": "서울 숙소 비교",
+   "link": "https://www.klook.com/en-US/destination/c13-seoul/3-hotel/"
+  },
+  {
+   "icon": "💳",
+   "en": "WOWPASS: prepaid card + T-money for transport",
+   "ko": "WOWPASS 선불카드 (교통카드 겸용)",
+   "link": "https://www.klook.com/en-US/activity/86208-wowpass-card-seoul/"
+  }
+ ],
+ "how-koreans-find-good-restaurants": [
+  {
+   "icon": "📶",
+   "en": "Korea eSIM (Airalo)",
+   "ko": "한국 eSIM (Airalo)",
+   "link": "https://www.airalo.com/south-korea-esim"
+  },
+  {
+   "icon": "💳",
+   "en": "WOWPASS: prepaid card + T-money for transport",
+   "ko": "WOWPASS 선불카드 (교통카드 겸용)",
+   "link": "https://www.klook.com/en-US/activity/86208-wowpass-card-seoul/"
+  }
+ ],
+ "jeju-in-winter-guide": [
+  {
+   "icon": "🚗",
+   "en": "Jeju car rentals (pick up at the airport)",
+   "ko": "제주 렌터카 (공항 픽업)",
+   "link": "https://www.klook.com/en-US/car-rentals/city/20544-jeju-car-rentals/"
+  },
+  {
+   "icon": "🏝️",
+   "en": "Jeju tours & tickets (east / west day tours, Udo)",
+   "ko": "제주 투어·입장권 (동부·서부 일일 투어, 우도)",
+   "link": "https://www.klook.com/en-CA/destination/c20544-jeju/1-things-to-do/"
+  },
+  {
+   "icon": "🏨",
+   "en": "Hotels in Jeju",
+   "ko": "제주 숙소",
+   "link": "https://www.klook.com/en-US/destination/c20544-jeju/3-hotel/"
+  }
+ ],
+ "korea-in-january-guide": [
+  {
+   "icon": "⛷️",
+   "en": "Ski tours from Seoul (Klook guide & deals)",
+   "ko": "서울 출발 스키 투어 (Klook)",
+   "link": "https://www.klook.com/blog/seoul-ski"
+  },
+  {
+   "icon": "🌲",
+   "en": "Nami Island day tour from Seoul (most booked)",
+   "ko": "서울 출발 남이섬 당일 투어 (예약 1위)",
+   "link": "https://www.klook.com/en-US/activity/10245-alpaca-pasture-nami-island-garden-of-morning-calm-day-tour-seoul/"
+  },
+  {
+   "icon": "🏨",
+   "en": "Compare Seoul hotels",
+   "ko": "서울 숙소 비교",
+   "link": "https://www.klook.com/en-US/destination/c13-seoul/3-hotel/"
+  },
+  {
+   "icon": "📶",
+   "en": "Korea eSIM (Airalo)",
+   "ko": "한국 eSIM (Airalo)",
+   "link": "https://www.airalo.com/south-korea-esim"
+  }
+ ],
+ "korea-luggage-storage-delivery": [
+  {
+   "icon": "🚆",
+   "en": "AREX airport train ticket (Incheon ↔ Seoul Station)",
+   "ko": "공항철도(AREX) 직통열차 티켓",
+   "link": "https://www.klook.com/activity/1163-airport-to-seoul-city-center-arex-train-incheon/"
+  },
+  {
+   "icon": "💳",
+   "en": "WOWPASS: prepaid card + T-money for transport",
+   "ko": "WOWPASS 선불카드 (교통카드 겸용)",
+   "link": "https://www.klook.com/en-US/activity/86208-wowpass-card-seoul/"
+  },
+  {
+   "icon": "📶",
+   "en": "Korea eSIM (Airalo)",
+   "ko": "한국 eSIM (Airalo)",
+   "link": "https://www.airalo.com/south-korea-esim"
+  }
+ ],
+ "korea-tax-refund-shopping-guide": [
+  {
+   "icon": "💳",
+   "en": "WOWPASS: prepaid card + T-money for transport",
+   "ko": "WOWPASS 선불카드 (교통카드 겸용)",
+   "link": "https://www.klook.com/en-US/activity/86208-wowpass-card-seoul/"
+  },
+  {
+   "icon": "📶",
+   "en": "Korea eSIM (Airalo)",
+   "ko": "한국 eSIM (Airalo)",
+   "link": "https://www.airalo.com/south-korea-esim"
+  },
+  {
+   "icon": "🏨",
+   "en": "Compare Seoul hotels",
+   "ko": "서울 숙소 비교",
+   "link": "https://www.klook.com/en-US/destination/c13-seoul/3-hotel/"
+  }
+ ],
+ "korean-bbq-guide": [
+  {
+   "icon": "🎟️",
+   "en": "Seoul tours & day trips",
+   "ko": "서울 투어·근교 당일치기",
+   "link": "https://www.klook.com/en-US/destination/c13-seoul/1001-tours/"
+  },
+  {
+   "icon": "🏨",
+   "en": "Compare Seoul hotels",
+   "ko": "서울 숙소 비교",
+   "link": "https://www.klook.com/en-US/destination/c13-seoul/3-hotel/"
+  }
+ ],
+ "korean-cafe-culture": [
+  {
+   "icon": "💳",
+   "en": "WOWPASS: prepaid card + T-money for transport",
+   "ko": "WOWPASS 선불카드 (교통카드 겸용)",
+   "link": "https://www.klook.com/en-US/activity/86208-wowpass-card-seoul/"
+  },
+  {
+   "icon": "👘",
+   "en": "Hanbok rental near Gyeongbokgung",
+   "ko": "경복궁 한복 대여",
+   "link": "https://www.klook.com/en-CA/activity/24844-seohwa-hanbok-rental-gyeongbokgung-seoul/"
+  },
+  {
+   "icon": "🏨",
+   "en": "Compare Seoul hotels",
+   "ko": "서울 숙소 비교",
+   "link": "https://www.klook.com/en-US/destination/c13-seoul/3-hotel/"
+  }
+ ],
+ "korean-fried-chicken-chimaek-guide": [
+  {
+   "icon": "🎟️",
+   "en": "Seoul tours & day trips",
+   "ko": "서울 투어·근교 당일치기",
+   "link": "https://www.klook.com/en-US/destination/c13-seoul/1001-tours/"
+  },
+  {
+   "icon": "💳",
+   "en": "WOWPASS: prepaid card + T-money for transport",
+   "ko": "WOWPASS 선불카드 (교통카드 겸용)",
+   "link": "https://www.klook.com/en-US/activity/86208-wowpass-card-seoul/"
+  }
+ ],
+ "korean-pharmacy-must-buys": [
+  {
+   "icon": "💳",
+   "en": "WOWPASS: prepaid card + T-money for transport",
+   "ko": "WOWPASS 선불카드 (교통카드 겸용)",
+   "link": "https://www.klook.com/en-US/activity/86208-wowpass-card-seoul/"
+  },
+  {
+   "icon": "📶",
+   "en": "Korea eSIM (Airalo)",
+   "ko": "한국 eSIM (Airalo)",
+   "link": "https://www.airalo.com/south-korea-esim"
+  }
+ ],
+ "korean-pick-huinnyeoul-vs-haeundae": [
+  {
+   "icon": "🌊",
+   "en": "Busan tours & tickets",
+   "ko": "부산 투어·입장권",
+   "link": "https://www.klook.com/en-US/destination/c46-busan/1-things-to-do/"
+  },
+  {
+   "icon": "🏨",
+   "en": "Hotels in Busan",
+   "ko": "부산 숙소",
+   "link": "https://www.klook.com/en-US/destination/c46-busan/3-hotel/"
+  },
+  {
+   "icon": "🚄",
+   "en": "KTX & Korail tickets / KORAIL PASS",
+   "ko": "KTX·코레일 승차권 / 코레일 패스",
+   "link": "https://www.klook.com/korea-rail/"
+  }
+ ],
+ "korean-pick-ikseon-dong-vs-insadong": [
+  {
+   "icon": "👘",
+   "en": "Hanbok rental near Gyeongbokgung",
+   "ko": "경복궁 한복 대여",
+   "link": "https://www.klook.com/en-CA/activity/24844-seohwa-hanbok-rental-gyeongbokgung-seoul/"
+  },
+  {
+   "icon": "🏨",
+   "en": "Compare Seoul hotels",
+   "ko": "서울 숙소 비교",
+   "link": "https://www.klook.com/en-US/destination/c13-seoul/3-hotel/"
+  },
+  {
+   "icon": "💳",
+   "en": "WOWPASS: prepaid card + T-money for transport",
+   "ko": "WOWPASS 선불카드 (교통카드 겸용)",
+   "link": "https://www.klook.com/en-US/activity/86208-wowpass-card-seoul/"
+  }
+ ],
+ "korean-pick-mangwon-market-vs-myeongdong": [
+  {
+   "icon": "🏨",
+   "en": "Compare Seoul hotels",
+   "ko": "서울 숙소 비교",
+   "link": "https://www.klook.com/en-US/destination/c13-seoul/3-hotel/"
+  },
+  {
+   "icon": "💳",
+   "en": "WOWPASS: prepaid card + T-money for transport",
+   "ko": "WOWPASS 선불카드 (교통카드 겸용)",
+   "link": "https://www.klook.com/en-US/activity/86208-wowpass-card-seoul/"
+  },
+  {
+   "icon": "📶",
+   "en": "Korea eSIM (Airalo)",
+   "ko": "한국 eSIM (Airalo)",
+   "link": "https://www.airalo.com/south-korea-esim"
+  }
+ ],
+ "korean-pick-naksan-park-vs-namsan": [
+  {
+   "icon": "🗼",
+   "en": "N Seoul Tower tickets",
+   "ko": "N서울타워 입장권",
+   "link": "https://www.klook.com/destination/p50001428-n-seoul-tower/"
+  },
+  {
+   "icon": "🎫",
+   "en": "Discover Seoul Pass (Lotte World, N Tower & more)",
+   "ko": "디스커버 서울 패스 (롯데월드·N서울타워 등)",
+   "link": "https://www.klook.com/en-US/activity/3819-discover-seoul-pass-seoul/"
+  },
+  {
+   "icon": "🏨",
+   "en": "Compare Seoul hotels",
+   "ko": "서울 숙소 비교",
+   "link": "https://www.klook.com/en-US/destination/c13-seoul/3-hotel/"
+  }
+ ],
+ "korean-pick-seochon-vs-bukchon": [
+  {
+   "icon": "👘",
+   "en": "Hanbok rental near Gyeongbokgung",
+   "ko": "경복궁 한복 대여",
+   "link": "https://www.klook.com/en-CA/activity/24844-seohwa-hanbok-rental-gyeongbokgung-seoul/"
+  },
+  {
+   "icon": "🏨",
+   "en": "Compare Seoul hotels",
+   "ko": "서울 숙소 비교",
+   "link": "https://www.klook.com/en-US/destination/c13-seoul/3-hotel/"
+  },
+  {
+   "icon": "💳",
+   "en": "WOWPASS: prepaid card + T-money for transport",
+   "ko": "WOWPASS 선불카드 (교통카드 겸용)",
+   "link": "https://www.klook.com/en-US/activity/86208-wowpass-card-seoul/"
+  }
+ ],
+ "korean-pick-seongsu-vs-gangnam": [
+  {
+   "icon": "🏨",
+   "en": "Compare Seoul hotels",
+   "ko": "서울 숙소 비교",
+   "link": "https://www.klook.com/en-US/destination/c13-seoul/3-hotel/"
+  },
+  {
+   "icon": "💳",
+   "en": "WOWPASS: prepaid card + T-money for transport",
+   "ko": "WOWPASS 선불카드 (교통카드 겸용)",
+   "link": "https://www.klook.com/en-US/activity/86208-wowpass-card-seoul/"
+  },
+  {
+   "icon": "🎫",
+   "en": "Discover Seoul Pass (Lotte World, N Tower & more)",
+   "ko": "디스커버 서울 패스 (롯데월드·N서울타워 등)",
+   "link": "https://www.klook.com/en-US/activity/3819-discover-seoul-pass-seoul/"
+  }
+ ],
+ "korean-snacks-to-bring-home": [
+  {
+   "icon": "💳",
+   "en": "WOWPASS: prepaid card + T-money for transport",
+   "ko": "WOWPASS 선불카드 (교통카드 겸용)",
+   "link": "https://www.klook.com/en-US/activity/86208-wowpass-card-seoul/"
+  },
+  {
+   "icon": "📶",
+   "en": "Korea eSIM (Airalo)",
+   "ko": "한국 eSIM (Airalo)",
+   "link": "https://www.airalo.com/south-korea-esim"
+  }
+ ],
+ "korean-winter-street-food": [
+  {
+   "icon": "🎟️",
+   "en": "Seoul tours & day trips",
+   "ko": "서울 투어·근교 당일치기",
+   "link": "https://www.klook.com/en-US/destination/c13-seoul/1001-tours/"
+  },
+  {
+   "icon": "💳",
+   "en": "WOWPASS: prepaid card + T-money for transport",
+   "ko": "WOWPASS 선불카드 (교통카드 겸용)",
+   "link": "https://www.klook.com/en-US/activity/86208-wowpass-card-seoul/"
+  },
+  {
+   "icon": "🏨",
+   "en": "Compare Seoul hotels",
+   "ko": "서울 숙소 비교",
+   "link": "https://www.klook.com/en-US/destination/c13-seoul/3-hotel/"
+  }
+ ],
+ "kpop-fan-trip-seoul-3-days": [
+  {
+   "icon": "🏨",
+   "en": "Compare Seoul hotels",
+   "ko": "서울 숙소 비교",
+   "link": "https://www.klook.com/en-US/destination/c13-seoul/3-hotel/"
+  },
+  {
+   "icon": "💳",
+   "en": "WOWPASS: prepaid card + T-money for transport",
+   "ko": "WOWPASS 선불카드 (교통카드 겸용)",
+   "link": "https://www.klook.com/en-US/activity/86208-wowpass-card-seoul/"
+  },
+  {
+   "icon": "📶",
+   "en": "Korea eSIM (Airalo)",
+   "ko": "한국 eSIM (Airalo)",
+   "link": "https://www.airalo.com/south-korea-esim"
+  },
+  {
+   "icon": "🚆",
+   "en": "AREX airport train ticket (Incheon ↔ Seoul Station)",
+   "ko": "공항철도(AREX) 직통열차 티켓",
+   "link": "https://www.klook.com/activity/1163-airport-to-seoul-city-center-arex-train-incheon/"
+  }
+ ],
+ "kpop-merch-shopping-guide": [
+  {
+   "icon": "💳",
+   "en": "WOWPASS: prepaid card + T-money for transport",
+   "ko": "WOWPASS 선불카드 (교통카드 겸용)",
+   "link": "https://www.klook.com/en-US/activity/86208-wowpass-card-seoul/"
+  },
+  {
+   "icon": "📶",
+   "en": "Korea eSIM (Airalo)",
+   "ko": "한국 eSIM (Airalo)",
+   "link": "https://www.airalo.com/south-korea-esim"
+  },
+  {
+   "icon": "🏨",
+   "en": "Compare Seoul hotels",
+   "ko": "서울 숙소 비교",
+   "link": "https://www.klook.com/en-US/destination/c13-seoul/3-hotel/"
+  }
+ ],
+ "naver-map-kakao-map-guide": [
+  {
+   "icon": "📶",
+   "en": "Korea eSIM (Airalo)",
+   "ko": "한국 eSIM (Airalo)",
+   "link": "https://www.airalo.com/south-korea-esim"
+  },
+  {
+   "icon": "💳",
+   "en": "WOWPASS: prepaid card + T-money for transport",
+   "ko": "WOWPASS 선불카드 (교통카드 겸용)",
+   "link": "https://www.klook.com/en-US/activity/86208-wowpass-card-seoul/"
+  }
+ ],
+ "noraebang-coin-noraebang-guide": [
+  {
+   "icon": "🎟️",
+   "en": "Seoul tours & day trips",
+   "ko": "서울 투어·근교 당일치기",
+   "link": "https://www.klook.com/en-US/destination/c13-seoul/1001-tours/"
+  },
+  {
+   "icon": "💳",
+   "en": "WOWPASS: prepaid card + T-money for transport",
+   "ko": "WOWPASS 선불카드 (교통카드 겸용)",
+   "link": "https://www.klook.com/en-US/activity/86208-wowpass-card-seoul/"
+  }
+ ],
+ "pc-bang-guide": [
+  {
+   "icon": "📶",
+   "en": "Korea eSIM (Airalo)",
+   "ko": "한국 eSIM (Airalo)",
+   "link": "https://www.airalo.com/south-korea-esim"
+  },
+  {
+   "icon": "💳",
+   "en": "WOWPASS: prepaid card + T-money for transport",
+   "ko": "WOWPASS 선불카드 (교통카드 겸용)",
+   "link": "https://www.klook.com/en-US/activity/86208-wowpass-card-seoul/"
+  }
+ ],
+ "personal-color-analysis-seoul": [
+  {
+   "icon": "🏨",
+   "en": "Compare Seoul hotels",
+   "ko": "서울 숙소 비교",
+   "link": "https://www.klook.com/en-US/destination/c13-seoul/3-hotel/"
+  },
+  {
+   "icon": "💳",
+   "en": "WOWPASS: prepaid card + T-money for transport",
+   "ko": "WOWPASS 선불카드 (교통카드 겸용)",
+   "link": "https://www.klook.com/en-US/activity/86208-wowpass-card-seoul/"
+  }
+ ],
+ "plan-korea-trip-with-a-korean": [
+  {
+   "icon": "🚄",
+   "en": "KTX & Korail tickets / KORAIL PASS",
+   "ko": "KTX·코레일 승차권 / 코레일 패스",
+   "link": "https://www.klook.com/korea-rail/"
+  },
+  {
+   "icon": "🏨",
+   "en": "Compare Seoul hotels",
+   "ko": "서울 숙소 비교",
+   "link": "https://www.klook.com/en-US/destination/c13-seoul/3-hotel/"
+  },
+  {
+   "icon": "📶",
+   "en": "Korea eSIM (Airalo)",
+   "ko": "한국 eSIM (Airalo)",
+   "link": "https://www.airalo.com/south-korea-esim"
+  }
+ ],
+ "seoul-kdrama-filming-locations": [
+  {
+   "icon": "🎟️",
+   "en": "Seoul tours & day trips",
+   "ko": "서울 투어·근교 당일치기",
+   "link": "https://www.klook.com/en-US/destination/c13-seoul/1001-tours/"
+  },
+  {
+   "icon": "👘",
+   "en": "Hanbok rental near Gyeongbokgung",
+   "ko": "경복궁 한복 대여",
+   "link": "https://www.klook.com/en-CA/activity/24844-seohwa-hanbok-rental-gyeongbokgung-seoul/"
+  },
+  {
+   "icon": "🏨",
+   "en": "Compare Seoul hotels",
+   "ko": "서울 숙소 비교",
+   "link": "https://www.klook.com/en-US/destination/c13-seoul/3-hotel/"
+  }
+ ],
+ "temple-stay-korea-guide": [
+  {
+   "icon": "🎟️",
+   "en": "Seoul tours & day trips",
+   "ko": "서울 투어·근교 당일치기",
+   "link": "https://www.klook.com/en-US/destination/c13-seoul/1001-tours/"
+  },
+  {
+   "icon": "🏯",
+   "en": "Gyeongju tours & tickets (day tours from Busan)",
+   "ko": "경주 투어·입장권 (부산 출발 일일 투어)",
+   "link": "https://www.klook.com/en-US/destination/c8928-gyeongju/1-things-to-do/"
+  }
+ ],
+ "things-europeans-find-strange-in-korea": [
+  {
+   "icon": "📶",
+   "en": "Korea eSIM (Airalo)",
+   "ko": "한국 eSIM (Airalo)",
+   "link": "https://www.airalo.com/south-korea-esim"
+  },
+  {
+   "icon": "💳",
+   "en": "WOWPASS: prepaid card + T-money for transport",
+   "ko": "WOWPASS 선불카드 (교통카드 겸용)",
+   "link": "https://www.klook.com/en-US/activity/86208-wowpass-card-seoul/"
+  }
+ ],
+ "what-to-buy-in-korea": [
+  {
+   "icon": "💳",
+   "en": "WOWPASS: prepaid card + T-money for transport",
+   "ko": "WOWPASS 선불카드 (교통카드 겸용)",
+   "link": "https://www.klook.com/en-US/activity/86208-wowpass-card-seoul/"
+  },
+  {
+   "icon": "📶",
+   "en": "Korea eSIM (Airalo)",
+   "ko": "한국 eSIM (Airalo)",
+   "link": "https://www.airalo.com/south-korea-esim"
+  },
+  {
+   "icon": "🏨",
+   "en": "Compare Seoul hotels",
+   "ko": "서울 숙소 비교",
+   "link": "https://www.klook.com/en-US/destination/c13-seoul/3-hotel/"
+  }
  ]
 }

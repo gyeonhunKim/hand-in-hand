@@ -20,7 +20,7 @@ import PostDeals from './PostDeals.astro';
 import LocalPicks from './LocalPicks.astro';
 import TopWeek from './TopWeek.astro';
 import StayBox from './StayBox.astro';
-import { POST_STAYS } from '../lib/stays';
+import { POST_STAYS, STAYS } from '../lib/stays';
 import postDeals from '../data/post-deals.json';
 import filmData from '../data/filming.json';
 import { ui, href, AUTHOR, SITE_NAME, type Lang, locale, localCover } from '../i18n/ui';
@@ -51,6 +51,10 @@ const slug = postSlug(post.id);
 // Posts that already have their own booking boxes don't repeat the generic "Book your trip" list.
 const hasBooking = Boolean((postDeals as any)[slug]?.length || POST_STAYS[slug]?.length);
 const { Content, headings } = await render(post);
+// Compact booking card placed inside the article (most readers never reach the boxes at the end).
+const midDeals = (((postDeals as any)[slug] ?? []) as any[]).slice(0, 2);
+const midStay = (POST_STAYS[slug] ?? []).map((k) => (STAYS as any)[k]).find((p: any) => p?.klook);
+const midItems = [...(midStay ? [{ icon: '🏨', en: `Hotels in ${midStay.en}`, ko: `${midStay.ko} 숙소 보기`, link: midStay.klook }] : []), ...midDeals.filter((x: any) => x.link !== midStay?.klook)].slice(0, 3);
 const toc = headings.filter((h) => h.depth === 2);
 const place = d.category === 'travel' ? places.find((p) => p.slug === slug) : undefined;
 const words = (await getCollection('words')).filter((w) => d.words.includes(w.id));
@@ -157,6 +161,13 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [{ ...jsonLdPost, '
     <TopWeek lang={lang} postOnly />
     {more[1] && <a class="alsoread" href={href(lang, `posts/${postSlug(more[1].id)}/`)} hidden><small>{lang === 'ko' ? '함께 읽기' : 'Also read'}</small> {more[1].data.title} →</a>}
     {more[1] && <script is:inline>(function(){var a=document.querySelector('.alsoread');var hs=document.querySelectorAll('.content h2');if(a&&hs.length>=2){hs[Math.min(2,Math.floor(hs.length/2))].before(a);a.hidden=false}})();</script>}
+    {midItems.length > 0 && (
+      <aside class="midbook" hidden>
+        <p><b>{lang === 'ko' ? '🧳 이 여행 준비하기' : '🧳 Planning this trip?'}</b> {midItems.map((i: any) => <a href={i.link} target="_blank" rel="sponsored noopener">{i.icon} {lang === 'ko' ? i.ko : i.en}</a>)}</p>
+        <small>{lang === 'ko' ? '광고 · 제휴 링크' : 'Ad · Affiliate links'}</small>
+      </aside>
+    )}
+    {midItems.length > 0 && <script is:inline>(function(){var a=document.querySelector('.midbook');var hs=document.querySelectorAll('.content h2');if(a&&hs.length>=3){hs[1].before(a);a.hidden=false}})();</script>}
     <LocalPicks lang={lang} regions={localRegions} />
     <PostDeals lang={lang} slug={slug} />
     <StayBox lang={lang} places={POST_STAYS[slug] ?? []} />
@@ -378,4 +389,8 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [{ ...jsonLdPost, '
   .episodes ol { margin:0 0 8px; padding-left:1.3em; } .episodes li { margin:4px 0; }
   .episodes .all { font-size:.9rem; }
   .areachips { margin:22px 0 0; font-size:.92rem; } .areachips a { display:inline-block; margin:4px 6px 0 0; padding:4px 10px; border:1px solid var(--line); border-radius:999px; text-decoration:none; }
+  .midbook { margin: 20px 0; padding: 12px 14px; border-radius: 12px; background: #f2f7ff; border: 1px solid #cfe0ff; }
+  .midbook p { margin: 0; display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; }
+  .midbook a { display: inline-block; padding: 4px 11px; border-radius: 999px; background: #fff; border: 1px solid #1d3fa3; color: #1d3fa3; font-weight: 700; font-size: .85rem; text-decoration: none; }
+  .midbook small { display: block; margin-top: 6px; font-size: .72rem; color: var(--muted); }
 </style>

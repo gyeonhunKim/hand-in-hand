@@ -42,6 +42,7 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - 'What the subtitles missed' episode posts (need the owner's 3–5 scene notes per episode)
 
 ## Done
+- A, 2026-12-04: monetization: post-deals for 32 more posts, POST_STAYS for concerts-europe/budapest/january, mid-article booking card (PostPage).
 - A, 2026-12-04: stats fix: same-site referrer now counted as "internal" (was inflating Direct); admin shows it separately.
 - A, 2026-12-04: europe post working-in-hungary-guide (EN/KO, sourced general info: permits, Blue Card, tax, Korean firms).
 - A, 2026-12-04: post kpop-december-2026-guide (releases, year-end shows, December birthdays, vote CTA); home: live "No.1 this month" strip from /api/votes (4 boards, photos).
