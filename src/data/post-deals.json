@@ -1862,5 +1862,53 @@
    "ko": "서울 숙소 비교",
    "link": "https://www.klook.com/en-US/destination/c13-seoul/3-hotel/"
   }
+ ],
+ "how-to-attend-kpop-music-show": [
+  {
+   "icon": "🎟️",
+   "en": "Seoul tours & day trips",
+   "ko": "서울 투어·근교 당일치기",
+   "link": "https://www.klook.com/en-US/destination/c13-seoul/1001-tours/"
+  },
+  {
+   "icon": "🎫",
+   "en": "Discover Seoul Pass (Lotte World, N Tower & more)",
+   "ko": "디스커버 서울 패스 (롯데월드·N서울타워 등)",
+   "link": "https://www.klook.com/en-US/activity/3819-discover-seoul-pass-seoul/"
+  }
+ ],
+ "kpop-birthday-cafe-guide": [
+  {
+   "icon": "🎟️",
+   "en": "Seoul tours & day trips",
+   "ko": "서울 투어·근교 당일치기",
+   "link": "https://www.klook.com/en-US/destination/c13-seoul/1001-tours/"
+  },
+  {
+   "icon": "🎫",
+   "en": "Discover Seoul Pass (Lotte World, N Tower & more)",
+   "ko": "디스커버 서울 패스 (롯데월드·N서울타워 등)",
+   "link": "https://www.klook.com/en-US/activity/3819-discover-seoul-pass-seoul/"
+  }
+ ],
+ "kpop-photocard-guide": [
+  {
+   "icon": "💳",
+   "en": "WOWPASS: prepaid card + T-money for transport",
+   "ko": "WOWPASS 선불카드 (교통카드 겸용)",
+   "link": "https://www.klook.com/en-US/activity/86208-wowpass-card-seoul/"
+  },
+  {
+   "icon": "📶",
+   "en": "Korea eSIM (Airalo)",
+   "ko": "한국 eSIM (Airalo)",
+   "link": "https://www.airalo.com/south-korea-esim"
+  },
+  {
+   "icon": "🏨",
+   "en": "Compare Seoul hotels",
+   "ko": "서울 숙소 비교",
+   "link": "https://www.klook.com/en-US/destination/c13-seoul/3-hotel/"
+  }
  ]
 }

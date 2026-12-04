@@ -37,7 +37,7 @@ words: ["saengil", "miyeokguk", "dol", "saengil-cafe"]
 👉 [사랑해 표현](/ko/posts/how-to-say-i-love-you-in-korean/)
 
 ## 아이돌 생일카페
-며칠 동안 아이돌 사진으로 꾸민 카페, 음료 주문하면 컵홀더와 포토카드. **홍대**, **성수**에 많고 SNS에서 "이름 + 생일카페"로 검색. 삼성역, 홍대입구역의 **지하철 생일 광고**도. 👉 [서울 K-팝 성지](/ko/posts/seoul-kpop-places-guide/) · [성수 가이드](/ko/posts/seongsu-seoul-guide/)
+며칠 동안 아이돌 사진으로 꾸민 카페, 음료 주문하면 컵홀더와 포토카드. **홍대**, **성수**에 많고 SNS에서 "이름 + 생일카페"로 검색. 삼성역, 홍대입구역의 **지하철 생일 광고**도. 👉 [서울 K-팝 성지](/ko/posts/seoul-kpop-places-guide/) · [성수 가이드](/ko/posts/seongsu-seoul-guide/) · [생일카페 가이드](/ko/posts/kpop-birthday-cafe-guide/)
 
 ## 선물
 올리브영 화장품 👉 [올리브영 추천템](/ko/posts/olive-young-must-buys/), 그리고 한국에서 가장 흔한 생일 선물 카톡 **기프티콘**.

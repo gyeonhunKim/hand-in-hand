@@ -20,7 +20,7 @@ Official lightsticks are sold at agency stores, concert venues (merch booths) an
 Big agencies run official stores and frequent **pop-up stores** (팝업스토어) for comebacks, especially in **Seongsu-dong**, **Hongdae** and big malls. Check the group's social media before your trip.
 
 ## Photocards
-- **Photocard trading** (포카 교환) is a whole culture. Fans meet up or trade online.
+- **Photocard trading** (포카 교환) is a whole culture. Fans meet up or trade online. 👉 [Photocards explained](/posts/kpop-photocard-guide/)
 - Get **toploaders and photocard holders** cheaply at Daiso. 👉 [Daiso picks](/posts/daiso-korea-best-items/)
 
 ## Fan words

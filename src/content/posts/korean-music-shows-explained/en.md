@@ -40,7 +40,7 @@ The winner sings again while holding the trophy. It's often gloriously messy: li
 - **음원 차트** (*eumwon chateu*): the digital music charts (Melon and others).
 
 ## Can you see one in Seoul?
-Sometimes, but it isn't like buying a ticket.
+Sometimes, but it isn't like buying a ticket. 👉 Full guide: [How to attend a K-pop music show as a foreigner](/posts/how-to-attend-kpop-music-show/)
 - Most audience spots go to **official fan club members** of the performing groups, organised through fan cafés.
 - Some shows occasionally open applications for **foreign fans** or the general public; follow the show's official social accounts and check close to your dates.
 - Many shows are filmed in **Sangam-dong (Digital Media City)** or **Yeouido**. Staying in **Hongdae/Mapo** keeps you close to Sangam. 👉 [K-pop concert venues and where to stay](/posts/seoul-kpop-concert-venues-where-to-stay/)
