@@ -91,7 +91,7 @@ const nav: { key: string; to: string; en?: string; ko?: string }[] = [
             <ul class="sresults"></ul>
           </div>
         </div>
-        <a class="mebtn" href={href(lang, 'me/')} aria-label={lang !== 'ko' ? 'My KChingu: saved posts, trip cart, Korean progress' : '내 KChingu: 저장한 글, 여행 장바구니, 한국어 진도'} title={lang !== 'ko' ? 'My KChingu' : '내 KChingu'}>👤</a>
+        <a class="mebtn" href={href(lang, 'me/')} data-guest={lang !== 'ko' ? 'Guest' : '게스트님'} data-named={lang !== 'ko' ? '{n}' : '{n}님'} aria-label={lang !== 'ko' ? 'My KChingu: saved posts, trip cart, Korean progress' : '내 KChingu: 저장한 글, 여행 장바구니, 한국어 진도'}><span aria-hidden="true">👤</span><span class="mename">{lang !== 'ko' ? 'Guest' : '게스트님'}</span></a>
         <details class="langs">
           <summary class="lang"><img class="flag" src={`${import.meta.env.BASE_URL}flags/${LANGS.find((l) => l.code === lang)?.flag}.svg`} alt="" width="20" height="15" />{LANGS.find((l) => l.code === lang)?.name}<span class="caret">▾</span></summary>
           <ul>{menu.map((l) => <li><a href={l.url} hreflang={l.code} class:list={{ cur: l.code === lang }}><img class="flag" src={`${import.meta.env.BASE_URL}flags/${l.flag}.svg`} alt="" width="20" height="15" loading="lazy" />{l.name}</a></li>)}</ul>
@@ -174,8 +174,15 @@ const nav: { key: string; to: string; en?: string; ko?: string }[] = [
   </footer>
   <script>
     // Signed-in visitors: pull and merge their synced saved items / Korean progress once per page view.
-    import { token, syncNow } from '../lib/me-client';
-    if (token()) { document.querySelector('.mebtn')?.classList.add('on'); syncNow(); }
+    import { token, userName, syncNow } from '../lib/me-client';
+    const me = document.querySelector<HTMLElement>('.mebtn');
+    const paintMe = () => {
+      if (!me) return; const n = token() ? userName() : null;
+      me.classList.toggle('on', !!n);
+      me.querySelector('.mename')!.textContent = n ? me.dataset.named!.replace('{n}', n) : me.dataset.guest!;
+    };
+    paintMe(); window.addEventListener('kchingu-me', paintMe);
+    if (token()) syncNow().then(paintMe);
   </script>
 </body>
 </html>
@@ -208,9 +215,11 @@ const nav: { key: string; to: string; en?: string; ko?: string }[] = [
   .search { position:relative; }
   .sbtn { border:1.5px solid var(--line); background:#fff; width:34px; height:34px; border-radius:999px; cursor:pointer; font-size:.95rem; line-height:1; }
   .sbtn:hover { border-color: var(--accent); }
-  .mebtn { position:relative; display:inline-grid; place-items:center; border:1.5px solid var(--line); background:#fff; width:34px; height:34px; border-radius:999px; font-size:.95rem; line-height:1; text-decoration:none; }
+  .mebtn { display:inline-flex; align-items:center; gap:5px; border:1.5px solid var(--line); background:#fff; height:34px; padding:0 12px 0 10px; border-radius:999px; font-size:.85rem; font-weight:700; color:var(--text); line-height:1; text-decoration:none; }
   .mebtn:hover { border-color: var(--accent); }
-  .mebtn.on { border-color: var(--accent); box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent) 25%, transparent); }
+  .mename { max-width:9em; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  .mebtn.on .mename { color: var(--accent); }
+  @media (max-width: 640px) { .mename { max-width:5.5em; } .mebtn { padding:0 9px 0 8px; } }
   .spanel { position:absolute; right:0; top:42px; width:min(420px, calc(100vw - 32px)); background:#fff; border:1.5px solid var(--line); border-radius:18px; box-shadow: 0 12px 40px rgba(80,40,80,.16); padding:10px; z-index:50; }
   .spanel input { width:100%; background:#fff; color:var(--text); border:1.5px solid var(--line); border-radius:12px; padding:10px 12px; font:inherit; }
   .sresults { list-style:none; margin:6px 0 0; padding:0; max-height:60vh; overflow:auto; }

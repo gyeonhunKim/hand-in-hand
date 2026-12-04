@@ -81,7 +81,7 @@ export async function login(credential: string): Promise<boolean> {
   return true;
 }
 
-function forget() { try { localStorage.removeItem(TOKEN); localStorage.removeItem(NAME); } catch {} }
+function forget() { try { localStorage.removeItem(TOKEN); localStorage.removeItem(NAME); } catch {} window.dispatchEvent(new CustomEvent('kchingu-me', { detail: load() })); }
 export async function logout() { try { await fetch(`${API}/auth/logout`, { method: 'POST', headers: auth() }); } catch {} forget(); }
 export async function deleteAccount(): Promise<boolean> {
   try { const r = await fetch(`${API}/me`, { method: 'DELETE', headers: auth() }); if (!r.ok) return false; } catch { return false; }
