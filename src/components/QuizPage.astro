@@ -30,7 +30,7 @@ const words = (await getCollection('words')).map((w) => ({ id: w.id, ko: w.data.
         <a data-learnlink>{t.quiz.learnMore}</a>
         <div class="actions">
           <button type="button" class="btn" data-share>📤 {t.quiz.share}</button>
-          <button type="button" class="btn ghost" data-practice>🔁 {t.quiz.practice}</button>
+          <a class="btn ghost" href="#challenge">🏁 {lang === 'ko' ? '10문제 챌린지 하기' : 'Try the 10-question challenge'}</a>
         </div>
         <p class="muted" data-next></p>
       </div>
@@ -108,8 +108,6 @@ const words = (await getCollection('words')).map((w) => ({ id: w.id, ko: w.data.
     if (daily) $('[data-next]').textContent = `⏰ ${T.next} ${Math.floor(ms / 3_600_000)}h ${Math.floor(ms / 60_000) % 60}m`;
   }
 
-  let practiceSeed = Math.floor(Math.random() * 1e9);
-  $('[data-practice]').onclick = () => show(makeQuestion(practiceSeed++), false);
   render(); show(makeQuestion(dayNum), true);
 </script>
 

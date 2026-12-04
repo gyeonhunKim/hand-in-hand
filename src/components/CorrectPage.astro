@@ -53,6 +53,10 @@ const T = en ? {
   const f = document.getElementById('cform');
   const ta = f.querySelector('textarea'), count = f.querySelector('.count'), err = f.querySelector('.err'), btn = f.querySelector('button');
   ta.addEventListener('input', () => { count.textContent = `${ta.value.length} / 600`; });
+  // Prefill from links like /correct/?q=... (e.g. from the expert quiz).
+  const sp = new URLSearchParams(location.search);
+  if (sp.get('text')) { ta.value = sp.get('text').slice(0, 600); count.textContent = `${ta.value.length} / 600`; }
+  if (sp.get('q')) f.querySelector('[name=question]').value = sp.get('q').slice(0, 300);
   f.addEventListener('submit', async (e) => {
     e.preventDefault(); err.textContent = ''; btn.disabled = true; btn.textContent = T.sending;
     const d = Object.fromEntries(new FormData(f));

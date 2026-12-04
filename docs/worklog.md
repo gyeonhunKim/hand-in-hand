@@ -42,6 +42,7 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - 'What the subtitles missed' episode posts (need the owner's 3–5 scene notes per episode)
 
 ## Done
+- A, 2026-12-04: quiz UI redo (bottom-sheet Next button, keys 1-4/Enter), 👑 expert level = sentence building + link to /correct/ (?q= prefill)
 - A, 2026-12-04: quiz challenge: fan topic removed, levels (easy/normal/hard), travel sentences topic
 - A, 2026-12-04: /quiz/ 10-question challenge (fan words, slang, drama lines, travel, Hangul reading; TTS, share score)
 - A, 2026-12-04: /ask/ "Ask a Korean" corner (API questions table + admin answer UI, privacy note)
