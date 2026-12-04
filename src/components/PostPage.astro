@@ -118,6 +118,7 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [{ ...jsonLdPost, '
         <p class="muted dates">
           {lang === 'ko' ? '작성' : 'Published'} <time datetime={d.pubDate.toISOString()}>{fmt(d.pubDate)}</time>
           {d.updatedDate && <> · 🔄 {lang === 'ko' ? '업데이트' : 'Updated'} <time datetime={d.updatedDate.toISOString()}>{fmt(d.updatedDate)}</time></>}
+          <span data-views hidden> · 👀 <b></b> {lang === 'ko' ? '조회' : 'views'}</span>
           {ageDays <= 14 && <span class="fresh">{lang === 'ko' ? `최신 · ${ago}` : `Fresh · ${ago}`}</span>}
         </p>
       </div>

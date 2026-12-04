@@ -49,7 +49,7 @@ app.MapGet("/api/health", () => Results.Ok(new { ok = true }));
 // Everything shown under a post or review: reaction counts + visible comments.
 app.MapGet("/api/engagement", (string page) =>
     Rules.ValidPage(page) is not { } p ? Results.BadRequest() :
-    Results.Ok(new { reactions = db.ReactionCounts(p), comments = db.Comments(p) }));
+    Results.Ok(new { reactions = db.ReactionCounts(p), comments = db.Comments(p), views = db.Views(p) }));
 
 app.MapPost("/api/reactions", (ReactionIn input, HttpContext http) =>
 {
@@ -339,6 +339,15 @@ sealed class Db
     }
 
     static DateTime When(SqliteDataReader r, int i) => DateTime.Parse(r.GetString(i), null, System.Globalization.DateTimeStyles.RoundtripKind);
+
+    // Total page views of a page in all languages (/posts/x/ and /ko/posts/x/), from the cookie-free hit counter.
+    public long Views(string page)
+    {
+        var p = page.StartsWith("/ko/") ? page[3..] : page;
+        var bare = p.TrimEnd('/');
+        return Query("SELECT COALESCE(SUM(views),0) FROM hits WHERE path IN ($a,$b,$c,$d)", r => r.GetInt64(0),
+            ("$a", p), ("$b", "/ko" + p), ("$c", bare), ("$d", "/ko" + bare)).FirstOrDefault();
+    }
 
     public Dictionary<string, long> ReactionCounts(string page)
     {
