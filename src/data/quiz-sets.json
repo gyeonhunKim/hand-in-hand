@@ -1,42 +1,5 @@
 {
- "_how": "10-question challenge on /quiz/. Word topics list ids from src/content/words.json; hangul = Korean names to read.",
- "fan": [
-  "comeback",
-  "choeae",
-  "chaeae",
-  "maknae",
-  "ipdeok",
-  "deokjil",
-  "jikkaem",
-  "ttechang",
-  "bonjin",
-  "eungwonbong",
-  "eungwonbeop",
-  "poka",
-  "saengil-cafe",
-  "fandom-name",
-  "tiketing",
-  "bijueol",
-  "yeongidol",
-  "daesang",
-  "bonsang",
-  "sininsang",
-  "yeonseupsaeng",
-  "senteo",
-  "selca",
-  "gutjeu",
-  "papeop",
-  "seongji",
-  "aegyo",
-  "oppa",
-  "eonni",
-  "simkung",
-  "daebak",
-  "hwaiting",
-  "saranghae",
-  "bogo-sipeo",
-  "jjang"
- ],
+ "_how": "10-question challenge on /quiz/. Word topics list ids from src/content/words.json; sentences = [Korean, romanization, English]; hangul = Korean names to read, by group.",
  "slang": [
   "eungeung",
   "okei",
@@ -138,6 +101,153 @@
   "nopo",
   "imo",
   "tteokguk"
+ ],
+ "sentences": [
+  [
+   "이거 얼마예요?",
+   "igeo eolmayeyo?",
+   "How much is this?"
+  ],
+  [
+   "화장실 어디예요?",
+   "hwajangsil eodiyeyo?",
+   "Where is the bathroom?"
+  ],
+  [
+   "카드 돼요?",
+   "kadeu dwaeyo?",
+   "Can I pay by card?"
+  ],
+  [
+   "영수증 주세요.",
+   "yeongsujeung juseyo.",
+   "A receipt, please."
+  ],
+  [
+   "물 좀 주세요.",
+   "mul jom juseyo.",
+   "Some water, please."
+  ],
+  [
+   "이거 하나 주세요.",
+   "igeo hana juseyo.",
+   "One of these, please."
+  ],
+  [
+   "포장해 주세요.",
+   "pojanghae juseyo.",
+   "To go, please."
+  ],
+  [
+   "여기서 먹을게요.",
+   "yeogiseo meogeulgeyo.",
+   "I'll eat here."
+  ],
+  [
+   "메뉴판 좀 주세요.",
+   "menyupan jom juseyo.",
+   "Can I have the menu, please?"
+  ],
+  [
+   "안 맵게 해 주세요.",
+   "an maepge hae juseyo.",
+   "Not spicy, please."
+  ],
+  [
+   "뭐가 맛있어요?",
+   "mwoga masisseoyo?",
+   "What's good here?"
+  ],
+  [
+   "계산해 주세요.",
+   "gyesanhae juseyo.",
+   "The bill, please."
+  ],
+  [
+   "명동역 어떻게 가요?",
+   "myeongdongyeok eotteoke gayo?",
+   "How do I get to Myeongdong Station?"
+  ],
+  [
+   "여기서 내려 주세요.",
+   "yeogiseo naeryeo juseyo.",
+   "Please drop me off here."
+  ],
+  [
+   "이 버스 서울역 가요?",
+   "i beoseu seoullyeok gayo?",
+   "Does this bus go to Seoul Station?"
+  ],
+  [
+   "몇 번 출구예요?",
+   "myeot beon chulguyeyo?",
+   "Which exit number is it?"
+  ],
+  [
+   "체크인할게요.",
+   "chekeuinhalgeyo.",
+   "I'd like to check in."
+  ],
+  [
+   "짐 좀 맡겨도 돼요?",
+   "jim jom matgyeodo dwaeyo?",
+   "Can I leave my bags here?"
+  ],
+  [
+   "와이파이 비밀번호가 뭐예요?",
+   "waipai bimilbeonhoga mwoyeyo?",
+   "What's the Wi-Fi password?"
+  ],
+  [
+   "사진 좀 찍어 주세요.",
+   "sajin jom jjigeo juseyo.",
+   "Could you take a photo of me?"
+  ],
+  [
+   "천천히 말해 주세요.",
+   "cheoncheonhi malhae juseyo.",
+   "Please speak slowly."
+  ],
+  [
+   "영어 메뉴 있어요?",
+   "yeongeo menyu isseoyo?",
+   "Do you have an English menu?"
+  ],
+  [
+   "입어 봐도 돼요?",
+   "ibeo bwado dwaeyo?",
+   "Can I try this on?"
+  ],
+  [
+   "다른 색 있어요?",
+   "dareun saek isseoyo?",
+   "Do you have another colour?"
+  ],
+  [
+   "택스 리펀드 돼요?",
+   "taekseu ripeondeu dwaeyo?",
+   "Can I get a tax refund?"
+  ],
+  [
+   "길을 잃었어요.",
+   "gireul ireosseoyo.",
+   "I'm lost."
+  ],
+  [
+   "예약했어요.",
+   "yeyakaesseoyo.",
+   "I have a reservation."
+  ],
+  [
+   "두 명이요.",
+   "du myeongiyo.",
+   "Two people, please."
+  ],
+  [
+   "이거 빼 주세요.",
+   "igeo ppae juseyo.",
+   "Please leave this out."
+  ]
  ],
  "hangul": {
   "groups": [
