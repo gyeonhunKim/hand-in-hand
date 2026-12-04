@@ -42,6 +42,7 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - 'What the subtitles missed' episode posts (need the owner's 3–5 scene notes per episode)
 
 ## Done
+- A, 2026-12-04: post devils-plan-best-season (S1-S3 comparison, spoilers in details)
 - A, 2026-12-04: /kpop-charts/ page (iTunes K-Pop genre chart, 17 countries + global top 30; tools/fetch_kpop_charts.py in deploy); footer link
 - A, 2026-12-04: post korean-restaurants-budapest (owner top 3: The Gangnam, Happy Time, The Ryu)
 - A, 2026-12-04: scheduled posts iced-americano-korea-vs-europe (12-05), go-youn-jung-dramas-guide (12-06), korea-food-delivery-guide (12-07), starbucks-korea-guide (12-08)
