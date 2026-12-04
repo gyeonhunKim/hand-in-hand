@@ -174,7 +174,7 @@ const nav: { key: string; to: string; en?: string; ko?: string }[] = [
   </footer>
   <script>
     // Signed-in visitors: pull and merge their synced saved items / Korean progress once per page view.
-    import { token, userName, syncNow } from '../lib/me-client';
+    import { token, userName, syncNow, touchVisit } from '../lib/me-client';
     const me = document.querySelector<HTMLElement>('.mebtn');
     const paintMe = () => {
       if (!me) return; const n = token() ? userName() : null;
@@ -182,7 +182,7 @@ const nav: { key: string; to: string; en?: string; ko?: string }[] = [
       me.querySelector('.mename')!.textContent = n ? me.dataset.named!.replace('{n}', n) : me.dataset.guest!;
     };
     paintMe(); window.addEventListener('kchingu-me', paintMe);
-    if (token()) syncNow().then(paintMe);
+    if (token()) syncNow().then(() => { touchVisit(); paintMe(); }); else touchVisit();
   </script>
 </body>
 </html>

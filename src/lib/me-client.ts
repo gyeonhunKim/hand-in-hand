@@ -3,7 +3,9 @@
 // No cookies: the session token lives in localStorage and is sent as a Bearer header.
 
 export type Saved = { u: string; t: string; c: string; img?: string; at: number };
-export type MeData = { v: 1; saved: Saved[]; words: string[]; seen: string[]; updated: number };
+export type Quiz = { last: string; streak: number; best: number; solved: number; today?: unknown };
+export type Visits = { last: string; streak: number; best: number; days: number };
+export type MeData = { v: 1; saved: Saved[]; words: string[]; seen: string[]; fav: string[]; quiz?: Quiz; visits: Visits; updated: number };
 
 const KEY = 'kchingu-me';
 const TOKEN = 'kchingu-me-token';
@@ -12,7 +14,10 @@ const CRED = 'kchingu-me-cred'; // the Google sign-in token, kept for this tab o
 export let lastMe: any = null;
 const API = '/api';
 
-const empty = (): MeData => ({ v: 1, saved: [], words: [], seen: [], updated: 0 });
+const QUIZ = 'kchingu-quiz'; // written by the daily quiz page
+const empty = (): MeData => ({ v: 1, saved: [], words: [], seen: [], fav: [], visits: { last: '', streak: 0, best: 0, days: 0 }, updated: 0 });
+const localQuiz = (): Quiz | undefined => { try { return JSON.parse(localStorage.getItem(QUIZ) || 'null') || undefined; } catch { return undefined; } };
+const today = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
 
 export function load(): MeData {
   try { const d = JSON.parse(localStorage.getItem(KEY) || 'null'); if (d && d.v === 1) return { ...empty(), ...d }; } catch {}
@@ -20,11 +25,16 @@ export function load(): MeData {
 }
 
 let timer: number | undefined;
+// Never push before this page has pulled the account copy: a stale device must not overwrite newer data.
+let synced = false; let pending = false;
 export function save(d: MeData, sync = true) {
   d.updated = Date.now();
   try { localStorage.setItem(KEY, JSON.stringify(d)); } catch {}
   window.dispatchEvent(new CustomEvent('kchingu-me', { detail: d }));
-  if (sync && token()) { clearTimeout(timer); timer = window.setTimeout(() => push(d), 800); }
+  if (sync && token()) {
+    if (!synced) { pending = true; return; }
+    clearTimeout(timer); timer = window.setTimeout(() => push(load()), 800);
+  }
 }
 
 export const token = () => { try { return localStorage.getItem(TOKEN); } catch { return null; } };
@@ -36,6 +46,19 @@ export function toggleSaved(item: Omit<Saved, 'at'>) {
   if (i >= 0) d.saved.splice(i, 1); else d.saved.unshift({ ...item, at: Date.now() });
   d.saved = d.saved.slice(0, 300); save(d); return i < 0;
 }
+export function toggleFav(id: string) {
+  const d = load(); const on = !d.fav.includes(id);
+  d.fav = on ? [...d.fav, id].slice(0, 20) : d.fav.filter((x) => x !== id); save(d); return on;
+}
+/** Counts visit days (local calendar). Saves at most once a day. */
+export function touchVisit() {
+  const d = load(); const t = today(); const v = d.visits;
+  if (v.last === t) return v;
+  const y = new Date(); y.setDate(y.getDate() - 1);
+  const yest = `${y.getFullYear()}-${String(y.getMonth() + 1).padStart(2, '0')}-${String(y.getDate()).padStart(2, '0')}`;
+  v.streak = v.last === yest ? v.streak + 1 : 1; v.best = Math.max(v.best, v.streak); v.days += 1; v.last = t;
+  save(d); return v;
+}
 export function hasWord(w: string) { return load().words.includes(w); }
 export function toggleWord(w: string) {
   const d = load(); const on = !d.words.includes(w);
@@ -43,7 +66,7 @@ export function toggleWord(w: string) {
 }
 
 const auth = (): HeadersInit => ({ Authorization: `Bearer ${token()}`, 'Content-Type': 'application/json' });
-async function push(d: MeData) { try { await fetch(`${API}/me/data`, { method: 'PUT', headers: auth(), body: JSON.stringify({ data: d }) }); } catch {} }
+async function push(d: MeData) { d.quiz = localQuiz() ?? d.quiz; try { await fetch(`${API}/me/data`, { method: 'PUT', headers: auth(), body: JSON.stringify({ data: d }) }); } catch {} }
 
 /** Union of both sides, so nothing saved on another device is lost. */
 function merge(a: MeData, b: Partial<MeData> | null): MeData {
@@ -55,6 +78,9 @@ function merge(a: MeData, b: Partial<MeData> | null): MeData {
     saved: [...by.values()].sort((x, y) => y.at - x.at).slice(0, 300),
     words: [...new Set([...a.words, ...(b.words || [])])].slice(0, 2000),
     seen: a.seen.length ? a.seen : b.seen || [],
+    fav: [...new Set([...a.fav, ...(b.fav || [])])].slice(0, 20),
+    quiz: (b.quiz?.solved ?? -1) > (a.quiz?.solved ?? -1) ? b.quiz : a.quiz,
+    visits: (b.visits?.days ?? 0) > a.visits.days ? { ...b.visits!, last: a.visits.last > b.visits!.last ? a.visits.last : b.visits!.last } : a.visits,
     updated: Math.max(a.updated, b.updated || 0),
   };
 }
@@ -67,9 +93,14 @@ export async function syncNow(): Promise<boolean> {
     if (r.status === 401) { forget(); return false; }
     if (!r.ok) return false;
     const me = await r.json(); lastMe = me; try { localStorage.setItem(NAME, me.name); } catch {}
-    const local = load(); const merged = merge(local, me.data);
-    save(merged, false);
-    if (JSON.stringify(merged.saved) !== JSON.stringify(me.data?.saved) || merged.words.length !== (me.data?.words || []).length) await push(merged);
+    const local = load(); local.quiz = localQuiz() ?? local.quiz; const merged = merge(local, me.data);
+    // Quiz progress from another device wins if it has more answers.
+    if (merged.quiz && (merged.quiz.solved ?? 0) > (localQuiz()?.solved ?? -1)) { try { localStorage.setItem(QUIZ, JSON.stringify(merged.quiz)); } catch {} }
+    save(merged, false); synced = true;
+    const md = me.data || {};
+    if (pending) { pending = false; await push(merged); return true; }
+    if (JSON.stringify(merged.saved) !== JSON.stringify(md.saved) || merged.words.length !== (md.words || []).length || merged.fav.join() !== (md.fav || []).join()
+        || (merged.quiz?.solved ?? 0) !== (md.quiz?.solved ?? 0) || merged.visits.days !== (md.visits?.days ?? 0)) await push(merged);
     return true;
   } catch { return false; }
 }
@@ -79,7 +110,7 @@ export async function login(credential: string): Promise<boolean> {
   if (!r.ok) return false;
   const j = await r.json();
   try { localStorage.setItem(TOKEN, j.token); localStorage.setItem(NAME, j.me?.name || ''); sessionStorage.setItem(CRED, JSON.stringify({ c: credential, t: Date.now() })); } catch {}
-  lastMe = j.me;
+  lastMe = j.me; synced = true;
   const merged = merge(load(), j.me?.data); save(merged, false); await push(merged);
   return true;
 }

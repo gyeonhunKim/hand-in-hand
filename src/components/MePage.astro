@@ -6,13 +6,15 @@
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import { href, type Lang } from '../i18n/ui';
+import groupsData from '../data/idol-groups.json';
 interface Props { lang: Lang }
 const { lang } = Astro.props; const en = lang !== 'ko';
+const groups = [...(groupsData as any)['boy-groups'], ...(groupsData as any)['girl-groups']].map((g: any) => ({ id: g.id, n: en ? g.name : g.ko, en: g.name, ko: g.ko, fandom: g.fandom || '', post: g.post || '' }));
 const words = (await getCollection('words')).map((w: any) => ({ id: w.id, ko: w.data.korean, rom: w.data.romanization, m: w.data.meaning[en ? 'en' : 'ko'] }));
 const T = en ? {
   title: 'My KChingu: saved posts, trip cart and Korean progress', desc: 'Your saved posts, Korea trip cart and Korean learning progress in one place. Sign in with Google to keep them on every device.',
   h1: 'My KChingu 👤', hi: 'Hi', lead: 'Your saved posts, trip cart and Korean progress. Tap 🤍 Save on any post, or ☐ Mark as learned on a word page.',
-  signin: 'Sign in to keep this on your phone and computer', signinNote: 'We only keep your first name and what you save here. No email, no password, no newsletters.', local: 'Not signed in: saved in this browser only.',
+  signin: 'Sign in to keep this on your phone and computer', signinNote: 'We keep only your first name and what you save here. No password. Your email only if you later tick “email me news”.', local: 'Not signed in: saved in this browser only.',
   synced: 'Synced to your account ✓', cart: '🧳 Trip cart', cartEmpty: 'Nothing yet. Open a travel guide and tap “🧳 Add to trip cart”.', toPlanner: 'Plan the days →', toCost: 'Trip cost from my city →',
   saved: '❤️ Saved posts', savedEmpty: 'Nothing saved yet. Tap “🤍 Save” at the top of any post.', remove: 'Remove',
   learn: '📚 My Korean', learned: 'words learned', streak: 'day quiz streak', solved: 'quiz answers', learnEmpty: 'No words yet. Browse the word list and mark the ones you know.', toWords: 'Word list →', toQuiz: 'Today’s quiz →',
@@ -21,11 +23,12 @@ const T = en ? {
   soon: 'Sign-in is coming soon. Your saves already work in this browser.', fail: 'Sign-in failed. Please try again.',
   news: '📬 Email me new guides and events', newsNote: '1–2 emails a month at most: new idol trips, festival season, Korean study packs. Unsubscribe here any time. Optional, and we never share your email.',
   newsOn: 'Sending to', newsConfirm: 'Confirm with Google to turn on emails:', newsFail: 'Could not save. Please try again.',
+  fav: '💜 My favourites', favLead: 'Pick your groups: we gather their posts and your vote links here.', favPosts: 'Posts about your favourites', favNone: 'No posts yet for these, but they are coming.', voteFor: 'Vote', profile: 'Profile', visits: 'day visit streak', more: 'Show all groups',
   voteHint: 'Signed in! You can vote now.', back: '← Back to where you were',
 } : {
   title: '내 KChingu: 저장한 글, 여행 장바구니, 한국어 진도', desc: '저장한 글, 한국 여행 장바구니, 한국어 공부 진도를 한곳에. 구글로 로그인하면 모든 기기에서 이어져요.',
   h1: '내 KChingu 👤', hi: '안녕하세요', lead: '저장한 글, 여행 장바구니, 한국어 진도를 모아 봐요. 글에서 🤍 저장하기, 단어 페이지에서 ☐ 외웠어요를 눌러 보세요.',
-  signin: '로그인하면 폰과 PC에서 이어져요', signinNote: '이름(이름만)과 여기 저장한 것만 보관해요. 이메일·비밀번호는 받지 않고 뉴스레터도 안 보내요.', local: '로그인 전: 이 브라우저에만 저장돼요.',
+  signin: '로그인하면 폰과 PC에서 이어져요', signinNote: '이름과 여기 저장한 것만 보관해요. 비밀번호는 받지 않고, 이메일은 나중에 "소식 받기"를 직접 체크할 때만 저장해요.', local: '로그인 전: 이 브라우저에만 저장돼요.',
   synced: '계정에 동기화됨 ✓', cart: '🧳 여행 장바구니', cartEmpty: '아직 비어 있어요. 여행 글에서 "🧳 여행 장바구니에 담기"를 눌러 보세요.', toPlanner: '일정 짜기 →', toCost: '내 도시 출발 경비 →',
   saved: '❤️ 저장한 글', savedEmpty: '아직 저장한 글이 없어요. 글 맨 위 "🤍 저장하기"를 눌러 보세요.', remove: '삭제',
   learn: '📚 내 한국어', learned: '개 단어 외움', streak: '일 연속 퀴즈', solved: '문제 풀었음', learnEmpty: '아직 없어요. 단어 목록에서 아는 단어를 체크해 보세요.', toWords: '단어 목록 →', toQuiz: '오늘의 퀴즈 →',
@@ -34,11 +37,12 @@ const T = en ? {
   soon: '로그인은 곧 열려요. 저장 기능은 지금도 이 브라우저에서 쓸 수 있어요.', fail: '로그인에 실패했어요. 다시 시도해 주세요.',
   news: '📬 새 글·이벤트 소식 이메일로 받기', newsNote: '많아야 한 달에 1~2번: 새 아이돌 여행 코스, 축제 시즌, 한국어 자료 소식. 여기서 언제든 해지할 수 있어요. 선택 사항이고, 이메일은 절대 공유하지 않아요.',
   newsOn: '받는 주소:', newsConfirm: '이메일 받기를 켜려면 구글로 한 번 확인해 주세요:', newsFail: '저장하지 못했어요. 다시 시도해 주세요.',
+  fav: '💜 내 최애', favLead: '좋아하는 그룹을 골라 두면, 관련 글과 투표 링크를 여기 모아 드려요.', favPosts: '최애 관련 글', favNone: '아직 관련 글이 없어요. 곧 올라와요.', voteFor: '투표', profile: '프로필', visits: '일 연속 방문', more: '전체 그룹 보기',
   voteHint: '로그인 완료! 이제 투표할 수 있어요.', back: '← 보던 곳으로 돌아가기',
 };
 ---
 <Base lang={lang} title={T.title} description={T.desc} altPath="me/">
-  <div id="me" data-lang={lang} data-t={JSON.stringify(T)} data-words={JSON.stringify(words)} data-index={`/search/${en ? 'en' : 'ko'}.json`} data-planner={href(lang, 'trip-planner/')} data-cost={href(lang, 'my-trip/')} data-wordsurl={href(lang, 'learn/')} data-quiz={href(lang, 'quiz/')} data-wordbase={href(lang, 'learn/')}>
+  <div id="me" data-lang={lang} data-t={JSON.stringify(T)} data-words={JSON.stringify(words)} data-index={`/search/${en ? 'en' : 'ko'}.json`} data-planner={href(lang, 'trip-planner/')} data-cost={href(lang, 'my-trip/')} data-wordsurl={href(lang, 'learn/')} data-quiz={href(lang, 'quiz/')} data-wordbase={href(lang, 'learn/')} data-groups={JSON.stringify(groups)} data-vote={href(lang, 'vote/')} data-postbase={href(lang, 'posts/')}>
     <h1>{T.h1}</h1>
     <p class="lead" id="me-hi">{T.lead}</p>
 
@@ -61,13 +65,17 @@ const T = en ? {
       </div>
     </section>
 
+    <section class="box"><h2>{T.fav}</h2><p class="muted small">{T.favLead}</p>
+      <div class="gchips" id="me-gchips"></div><button type="button" class="linkbtn" id="me-gmore">{T.more}</button>
+      <div id="me-favbox" hidden><div class="favlinks" id="me-favlinks"></div><h3>{T.favPosts}</h3><ul class="list" id="me-favposts"></ul></div></section>
+
     <section class="box"><h2>{T.cart}</h2><ul class="list" id="me-cart"></ul><p class="muted" id="me-cart-empty">{T.cartEmpty}</p>
       <p class="links"><a href={href(lang, 'trip-planner/')}>{T.toPlanner}</a> <a href={href(lang, 'my-trip/')}>{T.toCost}</a></p></section>
 
     <section class="box"><h2>{T.saved}</h2><ul class="list" id="me-saved"></ul><p class="muted" id="me-saved-empty">{T.savedEmpty}</p></section>
 
     <section class="box"><h2>{T.learn}</h2>
-      <div class="stats"><div><b id="me-wc">0</b><span>{T.learned}</span></div><div><b id="me-streak">0</b><span>🔥 {T.streak}</span></div><div><b id="me-solved">0</b><span>{T.solved}</span></div></div>
+      <div class="stats"><div><b id="me-wc">0</b><span>{T.learned}</span></div><div><b id="me-streak">0</b><span>🔥 {T.streak}</span></div><div><b id="me-solved">0</b><span>{T.solved}</span></div><div><b id="me-visits">1</b><span>📅 {T.visits}</span></div></div>
       <div class="chips" id="me-words"></div><p class="muted" id="me-words-empty">{T.learnEmpty}</p>
       <p class="links"><a href={href(lang, 'learn/')}>{T.toWords}</a> <a href={href(lang, 'quiz/')}>{T.toQuiz}</a></p></section>
 
@@ -96,10 +104,19 @@ const T = en ? {
   .list :global(li a:hover) { color: var(--accent); }
   .list :global(.x) { border:0; background:none; color:var(--muted); cursor:pointer; font-size:.85rem; flex:none; }
   .links { display:flex; flex-wrap:wrap; gap:14px; margin:10px 0 0; font-weight:700; }
-  .stats { display:grid; grid-template-columns: repeat(3, 1fr); gap:10px; margin-bottom:10px; }
+  .stats { display:grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap:10px; margin-bottom:10px; }
   .stats div { background: var(--bg2, #f7f4f1); border-radius:12px; padding:10px; text-align:center; display:flex; flex-direction:column; }
   .stats b { font-size:1.5rem; }
   .stats span { font-size:.8rem; color:var(--muted); }
+  .gchips { display:flex; flex-wrap:wrap; gap:6px; max-height:84px; overflow:hidden; }
+  .gchips.open { max-height:none; }
+  .gchips :global(button) { border:1.5px solid var(--line); background:#fff; color:var(--text); border-radius:999px; padding:5px 11px; font:inherit; font-size:.88rem; font-weight:700; cursor:pointer; }
+  .gchips :global(button[aria-pressed="true"]) { background:#6c3cc9; border-color:#6c3cc9; color:#fff; }
+  .linkbtn { border:0; background:none; color: var(--accent); font:inherit; font-weight:700; cursor:pointer; padding:6px 0; }
+  .favlinks { display:flex; flex-wrap:wrap; gap:8px; margin:10px 0; }
+  .favlinks :global(span) { display:inline-flex; gap:6px; align-items:center; background: var(--bg2, #f7f4f1); border-radius:12px; padding:6px 10px; font-size:.88rem; }
+  .favlinks :global(a) { font-weight:800; }
+  #me-favbox h3 { font-size:1rem; margin:12px 0 4px; }
   .chips { display:flex; flex-wrap:wrap; gap:6px; }
   .chips :global(a) { padding:5px 10px; border-radius:999px; border:1px solid var(--line); text-decoration:none; color:var(--text); font-size:.9rem; }
   .acts { display:flex; flex-wrap:wrap; gap:8px; }
@@ -107,6 +124,7 @@ const T = en ? {
   .acts .danger { color:#c0392b; border-color:#f0c2bd; }
 </style>
 <script>
+  import { toggleFav } from '../lib/me-client';
   import { load, save, token, userName, login, logout, deleteAccount, exportData, googleClientId, syncNow, freshCredential, setNews } from '../lib/me-client';
   import * as Me from '../lib/me-client';
   const root = document.getElementById('me')!;
@@ -125,6 +143,8 @@ const T = en ? {
     $('me-wc').textContent = `${known.length}/${WORDS.length}`;
     $('me-words').innerHTML = known.map((w) => `<a href="${root.dataset.wordbase}${w.id}/" title="${esc(w.m)}">${esc(w.ko)} · ${esc(w.rom)}</a>`).join('');
     $('me-words-empty').hidden = known.length > 0;
+    $('me-visits').textContent = String(Math.max(1, d.visits?.streak || 0));
+    renderFav(d);
     try { const q = JSON.parse(localStorage.getItem('kchingu-quiz') || '{}'); $('me-streak').textContent = String(q.streak || 0); $('me-solved').textContent = String(q.solved || 0); } catch {}
     const signed = !!token();
     $('me-out').hidden = signed; $('me-in').hidden = !signed; $('me-account').hidden = !signed;
@@ -141,10 +161,28 @@ const T = en ? {
   });
   window.addEventListener('kchingu-me', render);
 
+  // Favourites: groups -> their posts (title match in the search index), vote and profile links.
+  const GROUPS: { id: string; n: string; en: string; ko: string; fandom: string; post: string }[] = JSON.parse(root.dataset.groups!);
+  let IDX: { t: string; u: string }[] = [];
+  function renderFav(d: ReturnType<typeof load>) {
+    const fav = d.fav || [];
+    const order = [...GROUPS.filter((g) => fav.includes(g.id)), ...GROUPS.filter((g) => !fav.includes(g.id))];
+    $('me-gchips').innerHTML = order.map((g) => `<button type="button" data-g="${g.id}" aria-pressed="${fav.includes(g.id)}">${esc(g.n)}</button>`).join('');
+    const mine = GROUPS.filter((g) => fav.includes(g.id));
+    $('me-favbox').hidden = mine.length === 0;
+    $('me-favlinks').innerHTML = mine.map((g) => `<span>${esc(g.n)} · <a href="${root.dataset.vote}#${g.id}">🗳️ ${T.voteFor}</a>${g.post ? ` · <a href="${root.dataset.postbase}${g.post}/">${T.profile}</a>` : ''}</span>`).join('');
+    const re = mine.map((g) => new RegExp(`(^|[^a-z])(${[g.en, g.ko].map((x) => x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|')})([^a-z]|$)`, 'i'));
+    const posts = IDX.filter((p) => re.some((r) => r.test(p.t))).slice(0, 10);
+    $('me-favposts').innerHTML = posts.length ? posts.map((p) => `<li><a href="${esc(p.u)}">${esc(p.t)}</a></li>`).join('') : `<li class="muted">${T.favNone}</li>`;
+  }
+  $('me-gchips').addEventListener('click', (e) => { const b = (e.target as Element).closest<HTMLButtonElement>('[data-g]'); if (b) { toggleFav(b.dataset.g!); render(); } });
+  $('me-gmore').addEventListener('click', () => { $('me-gchips').classList.add('open'); $('me-gmore').hidden = true; });
+
   // New posts since the last time this page was opened.
   (async () => {
     try {
       const idx: { t: string; u: string }[] = await (await fetch(root.dataset.index!)).json();
+      IDX = idx; renderFav(load());
       const d = load(); const seen = new Set(d.seen); const fresh = d.seen.length ? idx.filter((p) => !seen.has(p.u)).slice(0, 8) : idx.slice(0, 5);
       $('me-fresh').innerHTML = fresh.length ? fresh.map((p) => `<li><a href="${esc(p.u)}">${esc(p.t)}</a></li>`).join('') : `<li class="muted">${T.freshNone}</li>`;
       d.seen = idx.slice(0, 60).map((p) => p.u); save(d, false);
