@@ -29,7 +29,7 @@ Koreans love to watch the **first sunrise** on 1 January and make a wish.
 ## New Year traditions
 - **Tteokguk** (rice cake soup): eating a bowl means you're one year older. 
 - **새해 복 많이 받으세요**: the New Year greeting you'll hear everywhere.
-- **1 January is a one-day holiday.** The big family holiday is **Seollal** (Lunar New Year), on **6 February 2027**. 👉 [Korean public holidays 2027](/posts/korean-public-holidays-2027/)
+- **1 January is a one-day holiday.** The big family holiday is **Seollal** (Lunar New Year), on **7 February 2027** (holiday 6–9 February). 👉 [Korean public holidays 2027](/posts/korean-public-holidays-2027/)
 
 <div class="localtip">
 

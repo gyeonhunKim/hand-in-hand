@@ -11,7 +11,7 @@ Planning a trip to Korea? Holidays matter: on **Seollal** and **Chuseok** the wh
 | Holiday | Korean | 2027 | What happens |
 |---|---|---|---|
 | New Year's Day | 신정 | Jan 1 | sunrise trips |
-| Lunar New Year | 설날 | Feb 6 (with days around it) | family, 떡국, bowing to elders |
+| Lunar New Year | 설날 | Feb 7 (holiday Feb 6–9, incl. substitute day) | family, 떡국, bowing to elders |
 | Independence Movement Day | 삼일절 | Mar 1 | national memorial day |
 | Children's Day | 어린이날 | May 5 | busy parks and amusement parks |
 | Buddha's Birthday | 부처님오신날 | May 13 | lantern festivals |

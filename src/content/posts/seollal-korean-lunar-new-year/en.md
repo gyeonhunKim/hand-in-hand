@@ -1,14 +1,14 @@
 ---
 title: "Seollal 2027: How Koreans Celebrate Lunar New Year (Tteokguk, Sebae, New Year Money) and Visiting Korea During Seollal"
-description: "What is Seollal? A Korean explains Korean Lunar New Year: tteokguk, the sebae bow, sebaetdon, charye, yunnori and what to say. Plus Seollal 2027 dates (6 February), and what is open in Seoul if you travel during the holiday."
+description: "What is Seollal? A Korean explains Korean Lunar New Year: tteokguk, the sebae bow, sebaetdon, charye, yunnori and what to say. Plus Seollal 2027 dates (7 February, holiday 6–9 February), and what is open in Seoul if you travel during the holiday."
 category: learn
 sticker: hanbok
 thumb: "설날 · 세배"
 pubDate: 2026-12-03T11:52:00Z
 ---
-**설날** (*Seollal*), Korean Lunar New Year, is one of the **two biggest holidays** in Korea (the other is Chuseok). In 2027 it falls on **Saturday 6 February**. 🧧 Here's what families do, what to say, and what it means if you're travelling in Korea that week.
+**설날** (*Seollal*), Korean Lunar New Year, is one of the **two biggest holidays** in Korea (the other is Chuseok). In 2027 it falls on **Sunday 7 February**. 🧧 Here's what families do, what to say, and what it means if you're travelling in Korea that week.
 
-> Quick answer: Seollal 2027 is **6 February**; the public holiday covers the day before and after, and because one day falls on a Sunday a substitute holiday is added, so expect roughly **5–8 February** off (check the official calendar). Families gather, eat **tteokguk**, bow to elders (**sebae**) and children get **New Year money**.
+> Quick answer: Seollal 2027 is **Sunday 7 February**; the holiday covers the day before and after, and because Seollal falls on a Sunday a substitute holiday is added, so Koreans have **6–9 February** off (Saturday to Tuesday; check the official calendar). Families gather, eat **tteokguk**, bow to elders (**sebae**) and children get **New Year money**.
 
 ## 떡국 (tteokguk): rice cake soup
 Sliced rice cakes in clear beef broth, topped with egg and seaweed. Eating a bowl on Seollal means you become **one year older**, so Koreans joke: "How many bowls of tteokguk have you eaten?" = "How old are you?" 👉 [Korean age explained](/posts/korean-age-explained/)

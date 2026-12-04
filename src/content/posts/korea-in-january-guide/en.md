@@ -12,7 +12,7 @@ sources:
 ---
 January is Korea's **coldest month**, but also cheap, uncrowded and beautiful: snowy palaces, ice festivals, ski slopes and hot soup everywhere. Here's what to expect. ❄️
 
-> Quick answer: Seoul is often **below 0°C**, with cold snaps around **−10°C or lower**. Pack a long padded coat, thermal layers and gloves. **Seollal 2027** (Lunar New Year) is in **early February**, so January itself is a normal working month.
+> Quick answer: Seoul is often **below 0°C**, with cold snaps around **−10°C or lower**. Pack a long padded coat, thermal layers and gloves. **Seollal 2027** (Lunar New Year) is on **7 February** (holiday 6–9 Feb), so January itself is a normal working month.
 
 ## Weather
 
@@ -40,7 +40,7 @@ Check the forecast before you go: [Korea Meteorological Administration](https://
 
 ## Seollal 2027: plan around it
 
-**Seollal (설날)**, the Lunar New Year, falls in **early February 2027**. Over the three-day holiday many Koreans travel to their hometowns: trains and buses sell out fast, and some small restaurants and markets close, while big malls, palaces and tourist spots mostly stay open. Exact dates: [Korean public holidays 2027](/posts/korean-public-holidays-2027/) · [Seollal explained](/posts/seollal-korean-lunar-new-year/).
+**Seollal (설날)**, the Lunar New Year, falls on **Sunday 7 February 2027**, with the holiday running **6–9 February**. Over the three-day holiday many Koreans travel to their hometowns: trains and buses sell out fast, and some small restaurants and markets close, while big malls, palaces and tourist spots mostly stay open. Exact dates: [Korean public holidays 2027](/posts/korean-public-holidays-2027/) · [Seollal explained](/posts/seollal-korean-lunar-new-year/).
 
 ## Is January a good time to visit?
 

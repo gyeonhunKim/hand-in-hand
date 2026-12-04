@@ -1744,5 +1744,31 @@
    "ko": "부산 투어·입장권",
    "link": "https://www.klook.com/en-US/destination/c46-busan/1-things-to-do/"
   }
+ ],
+ "korea-in-february-guide": [
+  {
+   "icon": "⛷️",
+   "en": "Ski tours from Seoul (Klook guide & deals)",
+   "ko": "서울 출발 스키 투어 (Klook)",
+   "link": "https://www.klook.com/blog/seoul-ski"
+  },
+  {
+   "icon": "🌲",
+   "en": "Nami Island day tour from Seoul (most booked)",
+   "ko": "서울 출발 남이섬 당일 투어 (예약 1위)",
+   "link": "https://www.klook.com/en-US/activity/10245-alpaca-pasture-nami-island-garden-of-morning-calm-day-tour-seoul/"
+  },
+  {
+   "icon": "🚄",
+   "en": "KTX & Korail tickets / KORAIL PASS",
+   "ko": "KTX·코레일 승차권 / 코레일 패스",
+   "link": "https://www.klook.com/korea-rail/"
+  },
+  {
+   "icon": "📶",
+   "en": "Korea eSIM (Airalo)",
+   "ko": "한국 eSIM (Airalo)",
+   "link": "https://www.airalo.com/south-korea-esim"
+  }
  ]
 }
