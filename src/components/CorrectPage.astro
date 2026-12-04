@@ -8,19 +8,19 @@ const T = en ? {
   title: 'Check my Korean: free corrections by a native Korean',
   h1: 'Check my Korean ✍️',
   lead: 'Write a few Korean sentences (a diary, a message to a Korean friend, homework…). You get it back corrected, with a more natural version and short explanations. Free.',
-  how: ['One free correction per day: write up to 600 characters in Korean.', 'An AI makes a first draft, then I (a native Korean) check it whenever I can.', 'You get an email and a private link with your correction.'],
-  name: 'Your name (optional)', email: 'Email (only used to send your correction)', text: 'Your Korean text', textPh: '예: 저는 한국어를 공부하고 있어요. 어제 친구를 만났어요…',
+  how: ['One free correction per day: write up to 600 characters in Korean.', 'An AI makes a first draft, then I (a native Korean) check it whenever I can.', 'Your corrections are saved in My KChingu (plus an email, if you leave one).'],
+  name: 'Your name (optional)', email: 'Email (optional: we email you when it is ready)', text: 'Your Korean text', textPh: '예: 저는 한국어를 공부하고 있어요. 어제 친구를 만났어요…',
   q: 'Anything you want to ask? (optional)', qPh: 'e.g. Is it 친구를 or 친구가 here?', consent: 'I agree that my text and email are stored for up to 60 days to make and send the correction (see the privacy page).',
-  send: 'Send for correction', sending: 'Sending…', okTitle: 'Got it! 🎉', okText: 'Save this private link. Your correction will appear there, and we will email you when it is ready:',
+  send: 'Send for correction', sending: 'Sending…', okTitle: 'Got it! 🎉', okText: 'Your correction will appear at this private link, and it is also saved in My KChingu:',
   errors: { korean: 'Please write in Korean (Hangul).', email: 'Please check your email address.', length: 'Please write between 5 and 600 characters.', limit: 'One free correction per day. Come back tomorrow!', network: 'Could not send. Please try again.' },
 } : {
   title: '한국어 첨삭: 한국인이 무료로 고쳐 드려요',
   h1: '한국어 첨삭 ✍️',
   lead: '한국어로 몇 문장 써 보세요 (일기, 한국 친구에게 보낼 메시지, 숙제…). 고친 문장, 더 자연스러운 표현, 짧은 설명을 보내 드려요. 무료예요. 외국인 친구에게 이 페이지를 알려 주세요!',
-  how: ['무료 첨삭은 하루 1번이에요. 한국어로 600자까지 써 주세요.', 'AI가 먼저 초안을 만들고, 한국인 운영자가 확인해요.', '메일과 비공개 링크로 결과를 받아요.'],
-  name: '이름 (선택)', email: '이메일 (첨삭 결과를 보낼 때만 사용)', text: '한국어 문장', textPh: '예: 저는 한국어를 공부하고 있어요. 어제 친구를 만났어요…',
+  how: ['무료 첨삭은 하루 1번이에요. 한국어로 600자까지 써 주세요.', 'AI가 먼저 초안을 만들고, 한국인 운영자가 확인해요.', '결과는 내 KChingu에 모여요 (이메일을 남기면 메일로도 알려 드려요).'],
+  name: '이름 (선택)', email: '이메일 (선택: 결과가 나오면 메일로 알려 드려요)', text: '한국어 문장', textPh: '예: 저는 한국어를 공부하고 있어요. 어제 친구를 만났어요…',
   q: '궁금한 점 (선택)', qPh: '예: 여기서 친구를/친구가 중 뭐가 맞아요?', consent: '첨삭을 만들고 보내기 위해 글과 이메일이 최대 60일 동안 저장되는 것에 동의합니다 (개인정보처리방침 참고).',
-  send: '첨삭 요청하기', sending: '보내는 중…', okTitle: '접수됐어요! 🎉', okText: '이 비공개 링크를 저장해 두세요. 첨삭 결과가 여기에 올라오고, 준비되면 메일로도 알려 드려요:',
+  send: '첨삭 요청하기', sending: '보내는 중…', okTitle: '접수됐어요! 🎉', okText: '첨삭 결과는 이 비공개 링크에 올라오고, 내 KChingu에도 저장돼요:',
   errors: { korean: '한글로 써 주세요.', email: '이메일 주소를 확인해 주세요.', length: '5자 이상 600자 이하로 써 주세요.', limit: '무료 첨삭은 하루 1번이에요. 내일 또 만나요!', network: '보내지 못했어요. 다시 시도해 주세요.' },
 };
 ---
@@ -34,10 +34,7 @@ const T = en ? {
   <form id="cform" class="box">
     <label>{T.text}<textarea name="text" rows="7" maxlength="600" required placeholder={T.textPh} lang="ko"></textarea><small class="count">0 / 600</small></label>
     <label>{T.q}<input name="question" maxlength="300" placeholder={T.qPh} /></label>
-    <div class="row">
-      <label>{T.name}<input name="name" maxlength="40" autocomplete="nickname" /></label>
-      <label>{T.email}<input name="email" type="email" required maxlength="200" autocomplete="email" /></label>
-    </div>
+    <label>{T.email}<input name="email" type="email" maxlength="200" autocomplete="email" /></label>
     <input name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
     <label class="consent"><input type="checkbox" name="consent" required /> <span>{T.consent} <a href={href(lang, 'privacy/')}>→</a></span></label>
     <button class="btn" type="submit">{T.send}</button>
@@ -52,6 +49,16 @@ const T = en ? {
 <script is:inline define:vars={{ T, lang, resultBase: href(lang, 'correct/result/') }}>
   const f = document.getElementById('cform');
   const ta = f.querySelector('textarea'), count = f.querySelector('.count'), err = f.querySelector('.err'), btn = f.querySelector('button');
+  // Needs a My KChingu account (Google sign-in popup; random nickname, no real names).
+  const who = document.createElement('p'); who.className = 'who'; f.prepend(who);
+  const meTok = () => { try { return localStorage.getItem('kchingu-me-token'); } catch { return null; } };
+  const showWho = () => { const n = (() => { try { return localStorage.getItem('kchingu-me-name'); } catch { return ''; } })();
+    who.textContent = meTok() ? (lang === 'ko' ? `✓ ${n} 님으로 보내요` : `✓ Sending as ${n}`) : (lang === 'ko' ? '🔒 보내려면 구글 로그인이 필요해요 (무료, 실명 대신 랜덤 닉네임).' : '🔒 Sending needs a free Google sign-in (random nickname, never your real name).'); };
+  showWho();
+  async function ensureSignedIn() {
+    if (meTok()) return true;
+    const ok = window.kcSignIn ? await window.kcSignIn(lang) : false; showWho(); return ok;
+  }
   ta.addEventListener('input', () => { count.textContent = `${ta.value.length} / 600`; });
   // Prefill from links like /correct/?q=... (e.g. from the expert quiz).
   const sp = new URLSearchParams(location.search);
@@ -60,12 +67,15 @@ const T = en ? {
   const bonus = sp.get('bonus') === '1';
   if (bonus) { const p = document.createElement('p'); p.className = 'bonus'; p.textContent = lang === 'ko' ? '👑 최상 퀴즈 통과 보너스: 오늘은 무료 첨삭을 1번 더 보낼 수 있어요!' : '👑 Expert quiz bonus: you can send one extra free correction today!'; f.prepend(p); }
   f.addEventListener('submit', async (e) => {
-    e.preventDefault(); err.textContent = ''; btn.disabled = true; btn.textContent = T.sending;
+    e.preventDefault(); err.textContent = '';
+    if (!(await ensureSignedIn())) return;
+    btn.disabled = true; btn.textContent = T.sending;
     const d = Object.fromEntries(new FormData(f));
     try {
-      const r = await fetch('/api/corrections', { method: 'POST', headers: { 'content-type': 'application/json' },
-        body: JSON.stringify({ name: d.name, email: d.email, text: d.text, question: d.question, website: d.website, lang, bonus }) });
+      const r = await fetch('/api/corrections', { method: 'POST', headers: { 'content-type': 'application/json', Authorization: `Bearer ${meTok()}` },
+        body: JSON.stringify({ email: d.email, text: d.text, question: d.question, website: d.website, lang, bonus }) });
       const j = await r.json().catch(() => ({}));
+      if (r.status === 401) { try { localStorage.removeItem('kchingu-me-token'); } catch {} showWho(); return; }
       if (!r.ok) { err.textContent = T.errors[j.error] || T.errors.network; return; }
       const url = `${location.origin}${resultBase}?t=${j.token}`;
       const a = document.getElementById('link'); a.href = url; a.textContent = url;
@@ -74,6 +84,10 @@ const T = en ? {
     } catch { err.textContent = T.errors.network; }
     finally { btn.disabled = false; btn.textContent = T.send; }
   });
+</script>
+<script>
+  import { requireSignIn } from '../lib/signin';
+  (window as any).kcSignIn = requireSignIn;
 </script>
 <style>
   .head { margin: 28px 0 16px; }
@@ -90,6 +104,7 @@ const T = en ? {
   .hp { position:absolute; left:-9999px; }
   .box :global(.bonus) { margin:0; padding:10px 14px; border-radius:12px; background:#f1edff; color:#5b34d6; font-weight:800; }
   [hidden] { display: none !important; }
+  .box :global(.who) { margin:0; font-weight:700; font-size:.9rem; color:#1f9d55; }
   .btn { justify-self:start; background: var(--text); color:#fff; border:0; font: inherit; font-weight:700; padding:11px 18px; border-radius:8px; cursor:pointer; }
   .btn:disabled { opacity:.6; }
   .err { color: var(--accent); margin:0; font-weight:700; }

@@ -37,6 +37,8 @@ sealed class CorrectionStore
             """);
         // "bonus" = sent with the extra daily correction unlocked by finishing the expert quiz.
         if (!Query("PRAGMA table_info(corrections)", r => r.GetString(1)).Contains("bonus")) Exec("ALTER TABLE corrections ADD COLUMN bonus INTEGER NOT NULL DEFAULT 0");
+        // Linked to a My KChingu account (corrections need sign-in since Dec 2026; email became optional).
+        if (!Query("PRAGMA table_info(corrections)", r => r.GetString(1)).Contains("user_id")) Exec("ALTER TABLE corrections ADD COLUMN user_id TEXT");
     }
 
     SqliteConnection Open() { var c = new SqliteConnection(cs); c.Open(); return c; }
@@ -59,11 +61,11 @@ sealed class CorrectionStore
         Query("SELECT COUNT(*) FROM corrections WHERE voter=$v AND created_at > $d", r => r.GetInt64(0),
             ("$v", voter), ("$d", DateTime.UtcNow.AddDays(-1).ToString("O")))[0];
 
-    public (long Id, string Token) Add(string voter, string name, string email, string text, string? question, string lang, bool bonus = false)
+    public (long Id, string Token) Add(string voter, string name, string email, string text, string? question, string lang, bool bonus = false, string? uid = null)
     {
         var token = Convert.ToHexString(RandomNumberGenerator.GetBytes(16)).ToLowerInvariant();
-        Exec("INSERT INTO corrections(token, voter, name, email, text, question, lang, status, created_at, bonus) VALUES ($t,$v,$n,$e,$x,$q,$l,'pending',$c,$b)",
-            ("$t", token), ("$v", voter), ("$n", name), ("$e", email), ("$x", text), ("$q", question), ("$l", lang), ("$c", DateTime.UtcNow.ToString("O")), ("$b", bonus ? 1 : 0));
+        Exec("INSERT INTO corrections(token, voter, name, email, text, question, lang, status, created_at, bonus, user_id) VALUES ($t,$v,$n,$e,$x,$q,$l,'pending',$c,$b,$u)",
+            ("$t", token), ("$v", voter), ("$n", name), ("$e", email), ("$x", text), ("$q", question), ("$l", lang), ("$c", DateTime.UtcNow.ToString("O")), ("$b", bonus ? 1 : 0), ("$u", uid));
         var id = Query("SELECT id FROM corrections WHERE token=$t", r => r.GetInt64(0), ("$t", token))[0];
         return (id, token);
     }
@@ -87,6 +89,11 @@ sealed class CorrectionStore
 
     static CorrectionAdmin Map(SqliteDataReader r) => new(r.GetInt64(0), r.GetString(1), r.GetString(2), r.GetString(3), r.GetString(4),
         r.IsDBNull(5) ? null : r.GetString(5), r.GetString(6), r.GetString(7), When(r.GetString(8)), Parse(r.GetValue(9)), r.IsDBNull(10) ? null : When(r.GetString(10)), r.GetInt64(11) == 1);
+
+    /// The signed-in user's own corrections (for My KChingu): link token + status.
+    public List<object> Mine(string uid) =>
+        Query("SELECT token, text, status, created_at FROM corrections WHERE user_id=$u ORDER BY id DESC LIMIT 50",
+            r => (object)new { token = r.GetString(0), text = r.GetString(1), status = r.GetString(2), createdAt = When(r.GetString(3)) }, ("$u", uid));
 
     public void DeleteOld() => Exec("DELETE FROM corrections WHERE created_at < $d", ("$d", DateTime.UtcNow.AddDays(-60).ToString("O")));
 }

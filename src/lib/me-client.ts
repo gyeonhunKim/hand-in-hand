@@ -152,3 +152,14 @@ export async function changeNick(name: string): Promise<string> {
     lastMe = { ...lastMe, ...j }; try { localStorage.setItem(NAME, j.name); } catch {} return 'ok';
   } catch { return 'fail'; }
 }
+
+export type Activity = { questions: { id: number; topic: string; text: string; status: string; answer: string | null; createdAt: string }[];
+  corrections: { token: string; text: string; status: string; createdAt: string }[] };
+let actCache: Promise<Activity | null> | null = null; let actFor = '';
+/** Your own questions and corrections (signed in only). Cached per page view. */
+export function activity(): Promise<Activity | null> {
+  const t = token(); if (!t) return Promise.resolve(null);
+  if (actCache && actFor === t) return actCache;
+  actFor = t;
+  return actCache = fetch(`${API}/me/activity`, { headers: auth() }).then((r) => r.ok ? r.json() : null).catch(() => null);
+}

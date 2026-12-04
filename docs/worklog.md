@@ -42,6 +42,7 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - 'What the subtitles missed' episode posts (need the owner's 3–5 scene notes per episode)
 
 ## Done
+- A, 2026-12-04: Questions (/ask/) and corrections (/correct/) now need sign-in (popup, src/lib/signin.ts), use the account nickname, email optional for corrections; /me/ shows "My questions & corrections" (/api/me/activity). Header 👤 opens a profile panel (avatar, stats, activity, sign-in/out, View profile) instead of jumping to /me/. Language menu opens on hover. Privacy texts updated.
 - A, 2026-12-04: Comments: Google sign-in popup right under posts (no trip to /me/). Accounts get a random nickname (Google name no longer stored; old names migrated, incl. their comments), changeable once on /me/. Privacy pages updated.
 - A, 2026-12-04: ja translations batch 7 (music: 10 posts). Admin via Google sign-in: server setting AdminEmails (GitHub secret KCHINGU_ADMIN_EMAILS) marks that account admin at sign-in; /admin/ works without token, /me/ shows Admin link.
 - A, 2026-12-04: ja translations batch 6 (january guide, aespa europe, SEA concerts, seoul venues, europe 2027) — all idols-category posts now have ja.

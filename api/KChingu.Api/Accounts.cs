@@ -133,6 +133,11 @@ sealed class AccountStore
 
     void SetName(string uid, string name) =>
         Exec("UPDATE users SET name = $n WHERE id = $u; UPDATE comments SET name = $n WHERE user_id = $u", ("$n", name), ("$u", uid));
+    void SetNameEverywhere(string uid, string name)
+    {
+        SetName(uid, name);
+        try { Exec("UPDATE questions SET name = $n WHERE user_id = $u; UPDATE corrections SET name = $n WHERE user_id = $u", ("$n", name), ("$u", uid)); } catch (SqliteException) { }
+    }
 
     /// Change the nickname (allowed once). Returns null on success, or an error code.
     public string? ChangeNick(string uid, string? raw)
@@ -143,7 +148,7 @@ sealed class AccountStore
         if (System.Text.RegularExpressions.Regex.IsMatch(n, @"admin|kchingu|운영자|관리자|official", System.Text.RegularExpressions.RegexOptions.IgnoreCase)) return "taken";
         if ((Scalar<long?>("SELECT nick_changes FROM users WHERE id = $u", ("$u", uid)) ?? 1) >= 1) return "once";
         if (Scalar<long?>("SELECT 1 FROM users WHERE lower(name) = lower($n) AND id <> $u", ("$n", n), ("$u", uid)) == 1) return "taken";
-        SetName(uid, n);
+        SetNameEverywhere(uid, n);
         Exec("UPDATE users SET nick_changes = nick_changes + 1 WHERE id = $u", ("$u", uid));
         return null;
     }
@@ -191,7 +196,7 @@ sealed class AccountStore
     }
 
     // Comments written while signed in are deleted with the account (they are personal data).
-    public void Delete(string uid) => Exec("DELETE FROM sessions WHERE user_id = $u; DELETE FROM users WHERE id = $u; DELETE FROM comments WHERE user_id = $u", ("$u", uid));
+    public void Delete(string uid) => Exec("DELETE FROM sessions WHERE user_id = $u; DELETE FROM users WHERE id = $u; DELETE FROM comments WHERE user_id = $u; DELETE FROM questions WHERE user_id = $u; DELETE FROM corrections WHERE user_id = $u", ("$u", uid));
 }
 
 static class AccountEndpoints

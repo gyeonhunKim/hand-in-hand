@@ -191,12 +191,14 @@ app.MapPost("/api/corrections", (CorrectionIn input, HttpContext http) =>
     var lang = input.Lang == "ko" ? "ko" : "en";
     if (text.Length is < 5 or > 600) return Results.BadRequest(new { error = "length" });
     if (!CorrectionRules.HasKorean(text)) return Results.BadRequest(new { error = "korean" });
-    if (!CorrectionRules.ValidEmail(email)) return Results.BadRequest(new { error = "email" });
+    if (email.Length > 0 && !CorrectionRules.ValidEmail(email)) return Results.BadRequest(new { error = "email" });
+    if (accounts.UserFor(http.Request) is not { } uid) return Results.Json(new { error = "login" }, statusCode: 401);
     if (question.Length > 300) return Results.BadRequest(new { error = "length" });
-    var voter = Voter(http);
+    var voter = "u:" + uid; // limits count per account
     // One free correction per person per day, plus one bonus for finishing the expert quiz (honour system: the quiz runs in the browser).
     if (corrections.TodayCount(voter) >= (input.Bonus ? 2 : 1)) return Results.Json(new { error = "limit" }, statusCode: 429);
-    var (id, token) = corrections.Add(voter, Rules.CleanName(input.Name), email, text, question.Length > 0 ? question : null, lang, input.Bonus);
+    var nick = Rules.CleanName(accounts.NameOf(uid));
+    var (id, token) = corrections.Add(voter, nick, email, text, question.Length > 0 ? question : null, lang, input.Bonus, uid);
 
     // Draft in the background so the visitor doesn't wait.
     _ = Task.Run(async () =>
@@ -207,7 +209,7 @@ app.MapPost("/api/corrections", (CorrectionIn input, HttpContext http) =>
         if (autoSend)
         {
             corrections.MarkSent(id);
-            await mailer.SendCorrection(email, Rules.CleanName(input.Name), lang, ResultLink(token, lang), draft);
+            if (email.Length > 0) await mailer.SendCorrection(email, nick, lang, ResultLink(token, lang), draft);
         }
     });
     return Results.Ok(new { token });
@@ -240,7 +242,7 @@ app.MapPost("/api/admin/corrections/{id:long}", async (long id, CorrectionReview
     if (input.Send)
     {
         corrections.MarkSent(id);
-        emailed = await mailer.SendCorrection(c.Email, c.Name, c.Lang, ResultLink(c.Token, c.Lang), result);
+        if (c.Email.Length > 0) emailed = await mailer.SendCorrection(c.Email, c.Name, c.Lang, ResultLink(c.Token, c.Lang), result);
     }
     return Results.Ok(new { ok = true, emailed, link = ResultLink(c.Token, c.Lang) });
 });
@@ -255,11 +257,16 @@ app.MapPost("/api/questions", (QuestionIn input, HttpContext http) =>
     var text = (input.Text ?? "").Trim();
     if (text.Length is < 10 or > 800) return Results.BadRequest(new { error = "length" });
     var topic = QuestionStore.Topics.Contains(input.Topic) ? input.Topic! : "other";
-    var voter = Voter(http);
+    if (accounts.UserFor(http.Request) is not { } uid) return Results.Json(new { error = "login" }, statusCode: 401);
+    var voter = "u:" + uid;
     if (questions.TodayCount(voter) >= 3) return Results.Json(new { error = "limit" }, statusCode: 429);
-    questions.Add(voter, Rules.CleanName(input.Name), topic, text, input.Lang == "ko" ? "ko" : "en");
+    questions.Add(voter, Rules.CleanName(accounts.NameOf(uid)), topic, text, input.Lang == "ko" ? "ko" : "en", uid);
     return Results.Ok(new { ok = true });
 });
+
+// My KChingu: your own questions and corrections.
+app.MapGet("/api/me/activity", (HttpRequest req) =>
+    accounts.UserFor(req) is { } uid ? Results.Ok(new { questions = questions.Mine(uid), corrections = corrections.Mine(uid) }) : Results.Unauthorized());
 
 app.MapGet("/api/questions", (int? limit) => Results.Ok(questions.Answered(Math.Clamp(limit ?? 50, 1, 200))));
 

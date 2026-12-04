@@ -25,20 +25,20 @@ const T = en ? {
   title: 'Ask a Korean: questions about Korea, answered by a Korean in Hungary',
   desc: 'Send your question about Korea travel, Korean, K-pop, K-dramas or going from Europe to Korea. A Korean living in Hungary (who also builds this site) picks questions and answers them here.',
   h1: 'Ask a Korean 🙋', lead: 'Curious about Korea? Travel, Korean words, fan life, food, or going from Europe: ask anything. I’m a Korean developer living in Hungary 🇭🇺 and I build this site. I can’t answer every question, but I read them all and answer the ones that help the most people here.',
-  rules: ['No email needed. Answers appear on this page.', 'Questions about idols’ private lives, dating or rumours won’t be answered.', 'Hours and prices change: answers are a starting point, so check before you go.'],
+  rules: ['Sign in with Google (free, random nickname). Answers appear on this page and in My KChingu.', 'Questions about idols’ private lives, dating or rumours won’t be answered.', 'Hours and prices change: answers are a starting point, so check before you go.'],
   topic: 'Topic', q: 'Your question', qPh: 'e.g. Which area in Seoul is best for a first trip?', name: 'Nickname (optional, shown with the answer)',
   consent: 'I agree that my question and nickname may be shown on this page with the answer. Unanswered questions are deleted after 90 days.',
-  send: 'Send my question', sending: 'Sending…', ok: 'Thank you! 🙏 Your question has arrived. If I pick it, the answer will appear on this page.',
+  send: 'Send my question', sending: 'Sending…', ok: 'Thank you! 🙏 Your question has arrived. If I pick it, the answer will appear on this page and in My KChingu.',
   answered: 'Answered questions', examples: 'Questions people often have (examples)', exNote: 'Example questions written by us to show how answers look.', none: '', by: 'asked by',
   errors: { length: 'Please write between 10 and 800 characters.', limit: 'You can send 3 questions per day. Come back tomorrow!', network: 'Could not send. Please try again.' },
 } : {
   title: '한국인에게 물어보세요: 헝가리 사는 한국인이 답해요',
   desc: '한국 여행, 한국어, 케이팝, 드라마, 유럽에서 한국 가기까지. 궁금한 걸 남기면 헝가리 사는 한국인 개발자(이 사이트 운영자)가 골라서 답해요.',
   h1: '한국인에게 물어보세요 🙋', lead: '한국이 궁금하세요? 여행, 한국어 단어, 덕질, 음식, 유럽에서 한국 가기까지 뭐든 물어보세요. 저는 헝가리 사는 한국인 개발자 🇭🇺이고 이 사이트를 만들고 있어요. 모든 질문에 답하진 못하지만 전부 읽고, 많은 분께 도움이 될 질문부터 여기에 답해요.',
-  rules: ['이메일은 필요 없어요. 답변은 이 페이지에 올라와요.', '연예인 사생활·열애·루머 관련 질문에는 답하지 않아요.', '운영 시간과 가격은 바뀔 수 있어요. 답변은 참고용이니 가기 전에 확인하세요.'],
+  rules: ['구글 로그인만 하면 돼요 (무료, 랜덤 닉네임). 답변은 이 페이지와 내 KChingu에 올라와요.', '연예인 사생활·열애·루머 관련 질문에는 답하지 않아요.', '운영 시간과 가격은 바뀔 수 있어요. 답변은 참고용이니 가기 전에 확인하세요.'],
   topic: '주제', q: '질문', qPh: '예: 처음 서울 가면 어느 동네에 묵는 게 좋아요?', name: '닉네임 (선택, 답변과 함께 표시돼요)',
   consent: '질문과 닉네임이 답변과 함께 이 페이지에 공개될 수 있다는 것에 동의합니다. 답하지 않은 질문은 90일 뒤 삭제돼요.',
-  send: '질문 보내기', sending: '보내는 중…', ok: '고마워요! 🙏 질문이 잘 도착했어요. 골라서 답하면 이 페이지에 올라와요.',
+  send: '질문 보내기', sending: '보내는 중…', ok: '고마워요! 🙏 질문이 잘 도착했어요. 골라서 답하면 이 페이지와 내 KChingu에 올라와요.',
   answered: '답변한 질문', examples: '자주 궁금해하는 것들 (예시)', exNote: '답변 형식을 보여 드리려고 저희가 쓴 예시 질문이에요.', none: '', by: '질문:',
   errors: { length: '10자 이상 800자 이하로 써 주세요.', limit: '하루에 3개까지 보낼 수 있어요. 내일 또 만나요!', network: '보내지 못했어요. 다시 시도해 주세요.' },
 };
@@ -52,7 +52,6 @@ const T = en ? {
   <form id="qform" class="box">
     <label>{T.topic}<select name="topic">{topics.map(([k, e, ko]) => <option value={k}>{en ? e : ko}</option>)}</select></label>
     <label>{T.q}<textarea name="text" rows="5" maxlength="800" required placeholder={T.qPh}></textarea><small class="count">0 / 800</small></label>
-    <label>{T.name}<input name="name" maxlength="40" autocomplete="nickname" /></label>
     <input name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
     <label class="consent"><input type="checkbox" name="consent" required /> <span>{T.consent} <a href={href(lang, 'privacy/')}>→</a></span></label>
     <button class="btn" type="submit">{T.send}</button>
@@ -79,14 +78,27 @@ const T = en ? {
 <script is:inline define:vars={{ T, lang, topicLabel }}>
   const f = document.getElementById('qform');
   const ta = f.querySelector('textarea'), count = f.querySelector('.count'), err = f.querySelector('.err'), btn = f.querySelector('button');
+  // Needs a My KChingu account (Google sign-in popup; random nickname, no real names).
+  const who = document.createElement('p'); who.className = 'who'; f.prepend(who);
+  const meTok = () => { try { return localStorage.getItem('kchingu-me-token'); } catch { return null; } };
+  const showWho = () => { const n = (() => { try { return localStorage.getItem('kchingu-me-name'); } catch { return ''; } })();
+    who.textContent = meTok() ? (lang === 'ko' ? `✓ ${n} 님으로 보내요` : `✓ Sending as ${n}`) : (lang === 'ko' ? '🔒 보내려면 구글 로그인이 필요해요 (무료, 실명 대신 랜덤 닉네임).' : '🔒 Sending needs a free Google sign-in (random nickname, never your real name).'); };
+  showWho();
+  async function ensureSignedIn() {
+    if (meTok()) return true;
+    const ok = window.kcSignIn ? await window.kcSignIn(lang) : false; showWho(); return ok;
+  }
   ta.addEventListener('input', () => { count.textContent = `${ta.value.length} / 800`; });
   f.addEventListener('submit', async (e) => {
-    e.preventDefault(); err.textContent = ''; btn.disabled = true; btn.textContent = T.sending;
+    e.preventDefault(); err.textContent = '';
+    if (!(await ensureSignedIn())) return;
+    btn.disabled = true; btn.textContent = T.sending;
     const d = Object.fromEntries(new FormData(f));
     try {
-      const r = await fetch('/api/questions', { method: 'POST', headers: { 'content-type': 'application/json' },
-        body: JSON.stringify({ name: d.name, topic: d.topic, text: d.text, website: d.website, lang }) });
+      const r = await fetch('/api/questions', { method: 'POST', headers: { 'content-type': 'application/json', Authorization: `Bearer ${meTok()}` },
+        body: JSON.stringify({ topic: d.topic, text: d.text, website: d.website, lang }) });
       const j = await r.json().catch(() => ({}));
+      if (r.status === 401) { try { localStorage.removeItem('kchingu-me-token'); } catch {} showWho(); return; }
       if (!r.ok) { err.textContent = T.errors[j.error] || T.errors.network; return; }
       f.hidden = true; document.getElementById('qdone').hidden = false;
     } catch { err.textContent = T.errors.network; }
@@ -112,6 +124,10 @@ const T = en ? {
     document.getElementById('answered').hidden = false;
   }).catch(() => {});
 </script>
+<script>
+  import { requireSignIn } from '../lib/signin';
+  (window as any).kcSignIn = requireSignIn;
+</script>
 <style>
   .head { margin: 28px 0 16px; }
   .lead { color: var(--muted); font-size: 1.05rem; max-width: 720px; }
@@ -127,6 +143,7 @@ const T = en ? {
   .err { color: var(--accent); margin:0; font-weight:700; }
   .done { font-weight: 700; }
   [hidden] { display: none !important; }
+  .box :global(.who) { margin:0; font-weight:700; font-size:.9rem; color:#1f9d55; }
   section h2 { margin-top: 32px; }
   .qa { max-width: 760px; background:#fff; border:1px solid var(--line); border-radius: 14px; padding: 12px 16px; margin: 10px 0; }
   .qa summary { cursor: pointer; font-weight: 700; }

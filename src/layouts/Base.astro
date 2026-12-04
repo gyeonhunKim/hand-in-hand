@@ -24,6 +24,18 @@ const altUrl = altPath === null ? null : new URL(href(other, altPath ?? ''), Ast
 const ogImage = new URL(image ?? `${import.meta.env.BASE_URL}stickers/hanbok.webp`, Astro.site);
 const path = Astro.url.pathname;
 const NAV_ICON: Record<string, string> = { filming: 'clapper', travel: 'plane', learn: 'flag', free: 'map', kpop: 'headphones', dramas: 'tv', top5: 'popcorn', quiz: 'camera', news: 'tv', beauty: 'lipstick', events: 'signpost', planner: 'map', europe: 'globe' };
+// Header profile panel (click 👤): short summary + way into the full My KChingu page.
+const ME_T = {
+  en: { guest: 'Guest', named: '{n}', sub: 'Synced on all your devices', subGuest: 'Saved in this browser only', saved: 'Saved', words: 'Words', streak: 'Day streak',
+        q: 'My questions', c: 'My corrections', answered: '{n} answered', ready: '{n} ready', none: 'none yet', signin: 'Sign in with Google', signinNote: 'Free · random nickname, never your real name',
+        full: 'View my profile', logout: 'Sign out', admin: 'Admin', label: 'My KChingu' },
+  ko: { guest: '게스트님', named: '{n}님', sub: '모든 기기에서 이어져요', subGuest: '이 브라우저에만 저장돼요', saved: '저장한 글', words: '외운 단어', streak: '연속 방문',
+        q: '내 질문', c: '내 첨삭', answered: '답변 {n}개', ready: '완료 {n}개', none: '아직 없어요', signin: '구글로 로그인', signinNote: '무료 · 실명 대신 랜덤 닉네임',
+        full: '프로필 상세 보기', logout: '로그아웃', admin: '관리자', label: '내 KChingu' },
+  ja: { guest: 'ゲスト', named: '{n}さん', sub: 'すべての端末で同期中', subGuest: 'このブラウザにだけ保存', saved: '保存', words: '覚えた単語', streak: '連続訪問',
+        q: '私の質問', c: '私の添削', answered: '回答 {n}件', ready: '完了 {n}件', none: 'まだありません', signin: 'Googleでログイン', signinNote: '無料・本名ではなくランダムなニックネーム',
+        full: 'プロフィールを見る', logout: 'ログアウト', admin: '管理', label: 'マイKChingu' },
+}[lang === 'ko' ? 'ko' : lang === 'ja' ? 'ja' : 'en'];
 // The four main sections (same as the homepage doors).
 const nav: { key: string; to: string; en?: string; ko?: string; ja?: string }[] = [
   { key: 'travel', to: 'topics/travel/' },
@@ -91,7 +103,24 @@ const nav: { key: string; to: string; en?: string; ko?: string; ja?: string }[] 
             <ul class="sresults"></ul>
           </div>
         </div>
-        <a class="mebtn" href={href(lang, 'me/')} data-guest={lang === 'ko' ? '게스트님' : lang === 'ja' ? 'ゲスト' : 'Guest'} data-named={lang === 'ko' ? '{n}님' : lang === 'ja' ? '{n}さん' : '{n}'} aria-label={lang !== 'ko' ? 'My KChingu: saved posts, trip cart, Korean progress' : '내 KChingu: 저장한 글, 여행 장바구니, 한국어 진도'}><span aria-hidden="true">👤</span><span class="mename">{lang === 'ko' ? '게스트님' : lang === 'ja' ? 'ゲスト' : 'Guest'}</span></a>
+        <div class="mewrap" id="mewrap" data-t={JSON.stringify(ME_T)} data-lang={lang}>
+          <a class="mebtn" href={href(lang, 'me/')} aria-haspopup="dialog" aria-expanded="false" aria-controls="mepanel" aria-label={ME_T.label}><span class="meav" aria-hidden="true">👤</span><span class="mename">{ME_T.guest}</span><span class="medot" hidden></span></a>
+          <div class="mepanel" id="mepanel" role="dialog" aria-label={ME_T.label} hidden>
+            <div class="mp-head"><span class="mp-av" aria-hidden="true">👤</span><div class="mp-who"><b class="mp-name">{ME_T.guest}</b><small class="mp-sub">{ME_T.subGuest}</small></div></div>
+            <div class="mp-stats">
+              <a href={href(lang, 'me/') + '#saved'}><b data-st="saved">0</b><span>{ME_T.saved}</span></a>
+              <a href={href(lang, 'me/') + '#learn'}><b data-st="words">0</b><span>{ME_T.words}</span></a>
+              <a href={href(lang, 'me/') + '#learn'}><b data-st="streak">0</b><span>🔥 {ME_T.streak}</span></a>
+            </div>
+            <div class="mp-act" hidden>
+              <a href={href(lang, 'me/') + '#activity'}><span>💬 {ME_T.q}</span><em data-act="q">{ME_T.none}</em></a>
+              <a href={href(lang, 'me/') + '#activity'}><span>✍️ {ME_T.c}</span><em data-act="c">{ME_T.none}</em></a>
+            </div>
+            <div class="mp-signin" hidden><button type="button" class="mp-gbtn"><svg width="18" height="18" viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg>{ME_T.signin}</button><small>{ME_T.signinNote}</small></div>
+            <a class="mp-full" href={href(lang, 'me/')}>{ME_T.full} <span aria-hidden="true">→</span></a>
+            <div class="mp-foot"><a class="mp-admin" href="/admin/" hidden>🔧 {ME_T.admin}</a><button type="button" class="mp-logout" hidden>{ME_T.logout}</button></div>
+          </div>
+        </div>
         <details class="langs">
           <summary class="lang"><img class="flag" src={`${import.meta.env.BASE_URL}flags/${LANGS.find((l) => l.code === lang)?.flag}.svg`} alt="" width="20" height="15" />{LANGS.find((l) => l.code === lang)?.name}<span class="caret">▾</span></summary>
           <ul>{menu.map((l) => <li><a href={l.url} hreflang={l.code} class:list={{ cur: l.code === lang }}><img class="flag" src={`${import.meta.env.BASE_URL}flags/${l.flag}.svg`} alt="" width="20" height="15" loading="lazy" />{l.name}</a></li>)}</ul>
@@ -174,15 +203,77 @@ const nav: { key: string; to: string; en?: string; ko?: string; ja?: string }[] 
   </footer>
   <script>
     // Signed-in visitors: pull and merge their synced saved items / Korean progress once per page view.
-    import { token, userName, syncNow, touchVisit } from '../lib/me-client';
-    const me = document.querySelector<HTMLElement>('.mebtn');
-    const paintMe = () => {
-      if (!me) return; const n = token() ? userName() : null;
-      me.classList.toggle('on', !!n);
-      me.querySelector('.mename')!.textContent = n ? me.dataset.named!.replace('{n}', n) : me.dataset.guest!;
+    import { token, userName, syncNow, touchVisit, load, logout, activity } from '../lib/me-client';
+    import * as MeClient from '../lib/me-client';
+    const wrap = document.getElementById('mewrap');
+    const me = wrap?.querySelector<HTMLAnchorElement>('.mebtn');
+    const panel = document.getElementById('mepanel');
+    const MT = wrap ? JSON.parse(wrap.dataset.t!) : {};
+    // Avatar: first letter of the nickname on a colour picked from the nickname, so it stays the same everywhere.
+    const HUES = [340, 268, 205, 160, 28, 8, 300, 190];
+    const avatar = (el: HTMLElement, n: string | null) => {
+      if (!n) { el.textContent = '👤'; el.style.background = ''; el.classList.remove('lt'); return; }
+      let h = 0; for (const ch of n) h = (h * 31 + ch.codePointAt(0)!) >>> 0;
+      const hue = HUES[h % HUES.length]; el.textContent = [...n.trim()][0]?.toUpperCase() || '🙂';
+      el.style.background = `linear-gradient(135deg, hsl(${hue} 80% 62%), hsl(${(hue + 40) % 360} 75% 55%))`; el.classList.add('lt');
     };
+    const SEEN = 'kchingu-act-seen';
+    let actDone = 0;
+    async function paintActivity() {
+      if (!panel || !token()) return;
+      const a = await activity(); if (!a) return;
+      const ans = a.questions.filter((q) => q.status === 'answered').length, ready = a.corrections.filter((c) => c.status === 'sent').length;
+      actDone = ans + ready;
+      const q = panel.querySelector<HTMLElement>('[data-act=q]')!, c = panel.querySelector<HTMLElement>('[data-act=c]')!;
+      q.textContent = a.questions.length ? `${a.questions.length} · ${MT.answered.replace('{n}', ans)}` : MT.none;
+      c.textContent = a.corrections.length ? `${a.corrections.length} · ${MT.ready.replace('{n}', ready)}` : MT.none;
+      q.classList.toggle('ok', ans > 0); c.classList.toggle('ok', ready > 0);
+      let seen = 0; try { seen = Number(localStorage.getItem(SEEN) || 0); } catch {}
+      // A small dot on the header button when an answer or a correction arrived since you last opened the panel.
+      me!.querySelector<HTMLElement>('.medot')!.hidden = actDone <= seen;
+    }
+    const paintMe = () => {
+      if (!me || !panel) return; const n = token() ? userName() : null;
+      me.classList.toggle('on', !!n);
+      me.querySelector('.mename')!.textContent = n ? MT.named.replace('{n}', n) : MT.guest;
+      avatar(me.querySelector('.meav')!, n); avatar(panel.querySelector('.mp-av')!, n);
+      panel.querySelector('.mp-name')!.textContent = n || MT.guest;
+      panel.querySelector('.mp-sub')!.textContent = n ? MT.sub : MT.subGuest;
+      const d = load(); const st = (k: string, v: number) => { panel.querySelector(`[data-st=${k}]`)!.textContent = String(v); };
+      st('saved', d.saved.length); st('words', d.words.length); st('streak', d.visits.streak || 0);
+      panel.querySelector<HTMLElement>('.mp-act')!.hidden = !n;
+      panel.querySelector<HTMLElement>('.mp-signin')!.hidden = !!n;
+      panel.querySelector<HTMLElement>('.mp-logout')!.hidden = !n;
+      panel.querySelector<HTMLElement>('.mp-admin')!.hidden = !(n && MeClient.lastMe?.admin);
+    };
+    const openPanel = (open: boolean) => {
+      if (!panel || !me) return;
+      panel.hidden = !open; me.setAttribute('aria-expanded', String(open));
+      if (open) {
+        paintMe(); paintActivity().then(() => { try { localStorage.setItem(SEEN, String(actDone)); } catch {} me.querySelector<HTMLElement>('.medot')!.hidden = true; });
+        document.querySelector<HTMLDetailsElement>('.langs')?.removeAttribute('open');
+      }
+    };
+    me?.addEventListener('click', (e) => { e.preventDefault(); openPanel(!!panel?.hidden); });
+    document.addEventListener('click', (e) => { if (panel && !panel.hidden && !wrap!.contains(e.target as Node)) openPanel(false); });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && panel && !panel.hidden) { openPanel(false); me?.focus(); } });
+    panel?.querySelector('.mp-logout')?.addEventListener('click', async () => { await logout(); paintMe(); openPanel(false); });
+    panel?.querySelector('.mp-gbtn')?.addEventListener('click', async () => {
+      openPanel(false);
+      const { requireSignIn } = await import('../lib/signin');
+      if (await requireSignIn(wrap!.dataset.lang!)) { await syncNow(); paintMe(); location.reload(); }
+    });
     paintMe(); window.addEventListener('kchingu-me', paintMe);
-    if (token()) syncNow().then(() => { touchVisit(); paintMe(); }); else touchVisit();
+    if (token()) syncNow().then(() => { touchVisit(); paintMe(); paintActivity(); }); else touchVisit();
+
+    // Language menu: opens on hover with a mouse (click/tap still works everywhere).
+    const langs = document.querySelector<HTMLDetailsElement>('.langs');
+    if (langs && matchMedia('(hover: hover) and (pointer: fine)').matches) {
+      let t: number | undefined;
+      langs.addEventListener('mouseenter', () => { clearTimeout(t); langs.open = true; openPanel(false); });
+      langs.addEventListener('mouseleave', () => { t = window.setTimeout(() => { langs.open = false; }, 180); });
+    }
+    document.addEventListener('click', (e) => { if (langs?.open && !langs.contains(e.target as Node)) langs.open = false; });
   </script>
 </body>
 </html>
@@ -219,6 +310,45 @@ const nav: { key: string; to: string; en?: string; ko?: string; ja?: string }[] 
   .mebtn:hover { border-color: var(--accent); }
   .mename { max-width:9em; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
   .mebtn.on .mename { color: var(--accent); }
+  .mebtn { position:relative; cursor:pointer; }
+  .mebtn[aria-expanded="true"] { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+  .meav { display:inline-grid; place-items:center; width:22px; height:22px; border-radius:50%; font-size:.8rem; margin-left:-4px; }
+  .meav.lt, .mp-av.lt { color:#fff; font-weight:900; text-shadow:0 1px 2px rgba(0,0,0,.15); }
+  .medot { position:absolute; top:-2px; right:-2px; width:10px; height:10px; border-radius:50%; background: var(--accent); border:2px solid #fff; }
+  .mewrap { position:relative; }
+  .mepanel { position:absolute; right:0; top:44px; width:300px; background:#fff; border:1px solid var(--line); border-radius:18px; box-shadow: 0 16px 44px rgba(40,20,50,.18); padding:16px; z-index:70;
+    transform-origin: top right; animation: mpin .16s ease-out; }
+  @keyframes mpin { from { opacity:0; transform: translateY(-6px) scale(.98); } to { opacity:1; transform:none; } }
+  @media (prefers-reduced-motion: reduce) { .mepanel { animation:none; } }
+  .mepanel[hidden] { display:none; }
+  .mp-head { display:flex; align-items:center; gap:12px; padding-bottom:12px; border-bottom:1px solid var(--line); }
+  .mp-av { flex:none; display:grid; place-items:center; width:48px; height:48px; border-radius:50%; background: var(--bg2); font-size:1.4rem; }
+  .mp-who { min-width:0; line-height:1.3; }
+  .mp-name { display:block; font-size:1.02rem; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  .mp-sub { color: var(--muted); font-size:.78rem; }
+  .mp-stats { display:grid; grid-template-columns: repeat(3, 1fr); gap:6px; margin:12px 0; }
+  .mp-stats a { display:flex; flex-direction:column; align-items:center; padding:9px 4px; border-radius:12px; background: var(--bg); text-decoration:none; color: var(--text); line-height:1.25; transition: background .15s; }
+  .mp-stats a:hover { background: var(--accent-soft); }
+  .mp-stats b { font-size:1.15rem; font-weight:900; }
+  .mp-stats span { font-size:.7rem; color: var(--muted); font-weight:600; text-align:center; }
+  .mp-act { display:grid; gap:2px; margin:0 0 10px; }
+  .mp-act a { display:flex; justify-content:space-between; align-items:center; gap:8px; padding:8px 10px; border-radius:10px; text-decoration:none; color: var(--text); font-size:.86rem; font-weight:700; }
+  .mp-act a:hover { background: var(--bg); }
+  .mp-act em { font-style:normal; font-weight:600; font-size:.78rem; color: var(--muted); white-space:nowrap; }
+  .mp-act em.ok { color:#1f7a45; }
+  .mp-signin { display:grid; gap:6px; justify-items:center; margin:0 0 10px; }
+  .mp-signin[hidden], .mp-act[hidden] { display:none; }
+  .mp-gbtn { display:flex; align-items:center; justify-content:center; gap:8px; width:100%; border:1.5px solid var(--line); background:#fff; border-radius:999px; padding:9px 12px; font:inherit; font-weight:700; font-size:.9rem; cursor:pointer; color: var(--text); }
+  .mp-gbtn:hover { border-color:#4285f4; }
+  .mp-signin small { color: var(--muted); font-size:.74rem; }
+  .mp-full { display:flex; justify-content:center; gap:6px; background: var(--text); color:#fff; border-radius:12px; padding:10px; text-decoration:none; font-weight:800; font-size:.92rem; }
+  .mp-full:hover { background: var(--accent); color:#fff; }
+  .mp-foot { display:flex; justify-content:space-between; align-items:center; margin-top:8px; min-height:4px; }
+  .mp-foot a, .mp-foot button { font:inherit; font-size:.8rem; color: var(--muted); background:none; border:0; padding:4px 2px; cursor:pointer; text-decoration:none; font-weight:600; }
+  .mp-foot a:hover, .mp-foot button:hover { color: var(--accent); }
+  .mp-logout { margin-left:auto; }
+  @media (max-width: 560px) { .mename { display:none; } .mebtn { width:34px; padding:0; justify-content:center; } .meav { margin:0; } }
+  @media (max-width: 560px) { .mepanel { position:fixed; left:12px; right:12px; top:58px; width:auto; } }
   @media (max-width: 640px) { .mename { max-width:5.5em; } .mebtn { padding:0 9px 0 8px; } }
   .spanel { position:absolute; right:0; top:42px; width:min(420px, calc(100vw - 32px)); background:#fff; border:1.5px solid var(--line); border-radius:18px; box-shadow: 0 12px 40px rgba(80,40,80,.16); padding:10px; z-index:50; }
   .spanel input { width:100%; background:#fff; color:var(--text); border:1.5px solid var(--line); border-radius:12px; padding:10px 12px; font:inherit; }
@@ -231,6 +361,7 @@ const nav: { key: string; to: string; en?: string; ko?: string; ja?: string }[] 
   @media (max-width: 560px) { .spanel { position:fixed; left:12px; right:12px; top:58px; width:auto; } }
   .sresults .none { padding:10px; color:var(--muted); font-size:.9rem; }
   .langs { position:relative; } .langs summary { list-style:none; cursor:pointer; } .langs summary::-webkit-details-marker { display:none; }
+  .langs ul::before { content:''; position:absolute; left:0; right:0; top:-10px; height:10px; }
   .langs ul { position:absolute; right:0; top:38px; z-index:60; list-style:none; margin:0; padding:6px; background:#fff; border:1px solid var(--line); border-radius:12px; box-shadow: var(--shadow); min-width:200px; white-space:nowrap; }
   .flag { width:20px; height:15px; border-radius:3px; box-shadow: 0 0 0 1px rgba(0,0,0,.08); vertical-align:-2px; margin-right:7px; object-fit:cover; }
   .langs summary { display:flex; align-items:center; } .caret { margin-left:6px; font-size:.7rem; color: var(--muted); }

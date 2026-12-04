@@ -23,6 +23,8 @@ sealed class QuestionStore
               text TEXT NOT NULL, lang TEXT NOT NULL, status TEXT NOT NULL, answer TEXT, created_at TEXT NOT NULL, answered_at TEXT);
             CREATE INDEX IF NOT EXISTS ix_questions_voter ON questions(voter, created_at);
             """);
+        // Linked to a My KChingu account (questions need sign-in since Dec 2026).
+        if (!Query("PRAGMA table_info(questions)", r => r.GetString(1)).Contains("user_id")) Exec("ALTER TABLE questions ADD COLUMN user_id TEXT");
     }
 
     SqliteConnection Open() { var c = new SqliteConnection(cs); c.Open(); return c; }
@@ -44,9 +46,14 @@ sealed class QuestionStore
         Query("SELECT COUNT(*) FROM questions WHERE voter=$v AND created_at > $d", r => r.GetInt64(0),
             ("$v", voter), ("$d", DateTime.UtcNow.AddDays(-1).ToString("O")))[0];
 
-    public void Add(string voter, string name, string topic, string text, string lang) =>
-        Exec("INSERT INTO questions(voter, name, topic, text, lang, status, created_at) VALUES ($v,$n,$t,$x,$l,'new',$c)",
-            ("$v", voter), ("$n", name), ("$t", topic), ("$x", text), ("$l", lang), ("$c", DateTime.UtcNow.ToString("O")));
+    public void Add(string voter, string name, string topic, string text, string lang, string? uid = null) =>
+        Exec("INSERT INTO questions(voter, name, topic, text, lang, status, created_at, user_id) VALUES ($v,$n,$t,$x,$l,'new',$c,$u)",
+            ("$v", voter), ("$n", name), ("$t", topic), ("$x", text), ("$l", lang), ("$c", DateTime.UtcNow.ToString("O")), ("$u", uid));
+
+    /// The signed-in user's own questions (for My KChingu).
+    public List<object> Mine(string uid) =>
+        Query("SELECT id, topic, text, status, answer, created_at FROM questions WHERE user_id=$u ORDER BY id DESC LIMIT 50",
+            r => (object)new { id = r.GetInt64(0), topic = r.GetString(1), text = r.GetString(2), status = r.GetString(3), answer = r.IsDBNull(4) ? null : r.GetString(4), createdAt = When(r.GetString(5)) }, ("$u", uid));
 
     public List<QuestionPublic> Answered(int limit) =>
         Query("SELECT id, name, topic, text, answer, lang, answered_at FROM questions WHERE status='answered' ORDER BY answered_at DESC LIMIT $n",
