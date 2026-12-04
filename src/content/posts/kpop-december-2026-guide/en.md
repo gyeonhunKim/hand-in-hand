@@ -71,3 +71,5 @@ The fan vote now runs as a **monthly season**, with groups and individual stars 
 Christmas lights, markets and year-end shows: [Christmas in Seoul 2026](/posts/christmas-in-seoul-2026/) · Plan the K-pop parts: [K-pop fan trip to Seoul: 3 days](/posts/kpop-fan-trip-seoul-3-days/) · [Seoul concert venues & where to stay](/posts/seoul-kpop-concert-venues-where-to-stay/)
 
 Missed last month? [K-pop November 2026 recap](/posts/kpop-november-2026-recap/)
+
+Coming up: [K-pop January 2027](/posts/kpop-january-2027-guide/)

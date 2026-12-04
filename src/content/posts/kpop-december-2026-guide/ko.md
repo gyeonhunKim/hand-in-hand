@@ -70,3 +70,5 @@ sources:
 [2026 서울 크리스마스](/ko/posts/christmas-in-seoul-2026/) · [K-pop 팬 서울 3일 코스](/ko/posts/kpop-fan-trip-seoul-3-days/) · [서울 콘서트장과 숙소](/ko/posts/seoul-kpop-concert-venues-where-to-stay/)
 
 지난달: [2026년 11월 K-pop 정리](/ko/posts/kpop-november-2026-recap/)
+
+다음 달: [2027년 1월 K-pop 총정리](/ko/posts/kpop-january-2027-guide/)
