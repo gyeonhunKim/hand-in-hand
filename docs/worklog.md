@@ -41,6 +41,7 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - 'What the subtitles missed' episode posts (need the owner's 3–5 scene notes per episode)
 
 ## Done
+- A, 2026-12-04: removed the 15 KTO photos with a www.visitkorea.or.kr text watermark (files + kto-credits entries); none was shown on live pages. LandmarkPicks (currently unused) now uses Unsplash photos us-nami-island-lane (Fidel Fernando) and us-mungyeong-saejae (adamara); shorts/carousels use gangneung-coast and jeonju-hanok instead.
 - A, 2026-12-04: home page: "New" picks max 2 per section + compact shelves (travel / learn / beauty / Europe, `MiniCard.astro`); hand-picked "Read next" links via `src/data/see-also.json` (A owns, newest first); swapped watermarked KTO photos in korean-cafe-culture and korea-in-january-guide. Note: 15 KTO photos have a visible www.visitkorea.or.kr text watermark (anmok-cafe, bibimbap, ddp-night, folk-village-horse, hanbyeokdang, incheon-chinatown, insadong, jinhae-yeojwacheon, jjamppong, mungyeong-coal-museum, mungyeong-saejae, nami-island-snow, sokcho-yeonggeumjeong, templestay, yeouido-cherry): replace when possible.
 - A, 2026-12-04: /from-europe/ snapshots open in a lightbox (dialog) on click.
 - A, 2026-12-03: overnight batch 4 (11 posts: congratulations, Korea in January, Naver/Kakao Map, tax refund, luggage storage, haircut, winter skincare, Christmas EU vs KR, café culture, wedding guest, winter street food). Slug what-does-yuyu-mean dropped → how-to-say-congratulations-in-korean.

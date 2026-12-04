@@ -25,7 +25,7 @@ const REGIONS: { key: string; en: string; ko: string; spots: Spot[] }[] = [
       seen: [['Lovely Runner', '선재 업고 튀어', '2024'], ['Extraordinary Attorney Woo', '이상한 변호사 우영우', '2022']] },
     { photo: 'kto-folk-village-autumn', en: 'Korean Folk Village', ko: '한국민속촌', area_en: 'Yongin · 1 h from Seoul', area_ko: '용인 · 서울에서 1시간', to: 'posts/seoul-day-trips/',
       seen: [['The Moon Embracing the Sun', '해를 품은 달', '2012'], ['Many historical dramas', '수많은 사극', 'Joseon village set']] },
-    { photo: 'kto-nami-island-snow', en: 'Nami Island', ko: '남이섬', area_en: 'Chuncheon · 1.5 h from Seoul', area_ko: '춘천 · 서울에서 1시간 30분', to: 'posts/nami-island-day-trip/',
+    { photo: 'us-nami-island-lane', en: 'Nami Island', ko: '남이섬', area_en: 'Chuncheon · 1.5 h from Seoul', area_ko: '춘천 · 서울에서 1시간 30분', to: 'posts/nami-island-day-trip/',
       seen: [['Winter Sonata', '겨울연가', '2002']] },
   ] },
   { key: 'other', en: 'Other cities', ko: '다른 도시', spots: [
@@ -37,7 +37,7 @@ const REGIONS: { key: string; en: string; ko: string; spots: Spot[] }[] = [
       seen: [['Hometown Cha-Cha-Cha', '갯마을 차차차', '2021'], ['When the Camellia Blooms', '동백꽃 필 무렵', '2019']] },
     { photo: 'kto-jeonju-hanok', en: 'Jeonju Hanok Village', ko: '전주한옥마을', area_en: 'Jeonju · 1.5 h by KTX', area_ko: '전주 · KTX 1시간 30분', to: 'posts/twenty-five-twenty-one-filming-locations/',
       seen: [['Twenty-Five Twenty-One', '스물다섯 스물하나', '2022']] },
-    { photo: 'kto-mungyeong-saejae', en: 'Mungyeong', ko: '문경', area_en: 'North Gyeongsang · 2 h', area_ko: '경북 · 2시간', to: 'posts/queen-of-tears-filming-locations/',
+    { photo: 'us-mungyeong-saejae', en: 'Mungyeong', ko: '문경', area_en: 'North Gyeongsang · 2 h', area_ko: '경북 · 2시간', to: 'posts/queen-of-tears-filming-locations/',
       seen: [['Queen of Tears', '눈물의 여왕', '2024'], ['Alchemy of Souls', '환혼', '2022']] },
     { photo: 'kto-haeundae-capsule', en: 'Haeundae', ko: '해운대', area_en: 'Busan · 2.5 h by KTX', area_ko: '부산 · KTX 2시간 30분', to: 'posts/busan-travel-guide/',
       seen: [['Haeundae', '해운대', 'film 2009']] },
@@ -67,7 +67,7 @@ const photos = REGIONS.flatMap((r) => r.spots.map((s) => `/photos/${s.photo}.web
       ))}
     </div>
   ))}
-  <p class="lm-credit">{ktoCredit(photos, lang)}{en ? ' · Animated films: places that inspired the scenes.' : ' · 애니메이션은 장면의 모티브가 된 장소예요.'}</p>
+  <p class="lm-credit">{ktoCredit(photos, lang)}{en ? ' · Nami Island: Fidel Fernando / Unsplash · Mungyeong: adamara / Unsplash' : ' · 남이섬: Fidel Fernando / Unsplash · 문경: adamara / Unsplash'}{en ? ' · Animated films: places that inspired the scenes.' : ' · 애니메이션은 장면의 모티브가 된 장소예요.'}</p>
   <slot />
 </section>
 <script>

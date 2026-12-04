@@ -82,12 +82,12 @@ C = {
   'end': {'en': 'Full route + taxi cards in Korean', 'ko': '전체 코스 + 한국어 택시 카드'},
  },
  'solo-korea-best-places': {
-  'cover': {'photo': 'anmok-cafe', 'kicker': {'en': 'TRAVELLING ALONE?', 'ko': '혼자 여행이라면'}, 'en': 'The 5 best places in Korea to travel solo', 'ko': '혼자 가기 좋은 한국 여행지 5곳'},
+  'cover': {'photo': 'gangneung-coast', 'kicker': {'en': 'TRAVELLING ALONE?', 'ko': '혼자 여행이라면'}, 'en': 'The 5 best places in Korea to travel solo', 'ko': '혼자 가기 좋은 한국 여행지 5곳'},
   'tips': [
    {'photo': 'bukchon-alley', 'en': ('1. Seoul', 'Everything works for one. Stay in Hongdae to meet people.'), 'ko': ('1. 서울', '모든 게 1인 기준으로 돼요. 사람 만나려면 홍대.')},
    {'photo': 'gwangalli', 'en': ('2. Busan', 'Long seaside walks. Dwaeji gukbap is the perfect solo meal.'), 'ko': ('2. 부산', '바다 따라 오래 걷기. 혼밥은 돼지국밥.')},
    {'photo': 'jeonju-hanok', 'en': ('3. Jeonju', 'Small, walkable, and hanok guesthouses full of travellers.'), 'ko': ('3. 전주', '작고 걷기 좋고, 여행자 많은 한옥 게스트하우스.')},
-   {'photo': 'anmok-cafe', 'en': ('4. Gangneung', 'One KTX ride, one sea, one coffee by the window.'), 'ko': ('4. 강릉', 'KTX 한 번, 바다 하나, 창가 커피 한 잔.')},
+   {'photo': 'gangneung-coast', 'en': ('4. Gangneung', 'One KTX ride, one sea, one coffee by the window.'), 'ko': ('4. 강릉', 'KTX 한 번, 바다 하나, 창가 커피 한 잔.')},
    {'photo': 'olle-songaksan', 'en': ('5. Jeju', 'The Olle trail is full of solo walkers. Walk it in daylight.'), 'ko': ('5. 제주', '올레길엔 혼자 걷는 사람이 많아요. 해 있을 때.')},
   ],
   'end': {'en': 'Solo traps and how to beat them', 'ko': '혼행 함정과 피하는 법'},

@@ -94,7 +94,7 @@ V = {
   {'photo': 'goblin-breakwater', 'focus': (0.3, 0.5), 'zoom': (1.15, 1.3), 'en': 'It’s NOT Jumunjin Beach', 'ko': '주문진 해수욕장 아니에요'},
   {'photo': 'goblin-breakwater', 'focus': (0.6, 0.6), 'zoom': (1.1, 1.0), 'en': 'It’s the breakwater at Yeongjin Beach, just before Jumunjin Port', 'ko': '주문진항 가기 전, 영진해변 방파제예요'},
   {'photo': 'gangneung-coast', 'en': 'KTX Seoul to Gangneung (2 h), then a 30-min taxi', 'ko': '서울에서 KTX 2시간, 택시 30분'},
-  {'photo': 'anmok-cafe', 'en': 'Then coffee by the sea. Full guide: kchingu.net', 'ko': '끝나면 바다 보며 커피 한 잔. 가이드: kchingu.net'},
+  {'photo': 'gangneung-coast', 'en': 'Then coffee by the sea. Full guide: kchingu.net', 'ko': '끝나면 바다 보며 커피 한 잔. 가이드: kchingu.net'},
  ],
  'suwon-two-dramas': [
   {'photo': 'banghwasuryujeong-night', 'en': 'Lovely Runner AND Attorney Woo were filmed in the same neighbourhood', 'ko': '선재 업고 튀어랑 우영우, 같은 동네에서 찍었어요'},
@@ -118,8 +118,8 @@ V = {
   {'photo': 'samgyeopsal', 'zoom': (1.05, 1.2), 'en': 'Or just order two and be happy. Solo tips: kchingu.net', 'ko': '아니면 2인분 시키고 행복하기. 혼행 팁: kchingu.net'},
  ],
  'jeonju-2521': [
-  {'photo': 'hanbyeokdang', 'en': 'The Twenty-Five Twenty-One tunnel is real', 'ko': '스물다섯 스물하나 그 터널, 진짜 있어요'},
-  {'photo': 'hanbyeokdang', 'focus': (0.5, 0.6), 'zoom': (1.15, 1.0), 'en': 'Hanbyeok Tunnel in Jeonju, right below this pavilion', 'ko': '전주 한벽굴, 바로 이 정자 아래예요'},
+  {'photo': 'jeonju-hanok', 'en': 'The Twenty-Five Twenty-One tunnel is real', 'ko': '스물다섯 스물하나 그 터널, 진짜 있어요'},
+  {'photo': 'jeonju-hanok', 'en': 'Hanbyeok Tunnel is in Jeonju, near the hanok village', 'ko': '전주 한벽굴, 한옥마을 근처예요'},
   {'photo': 'jeonju-hanok', 'en': 'Jeonju: 1 h 40 from Seoul by KTX', 'ko': '전주: 서울에서 KTX 1시간 40분'},
   {'photo': 'jeonju-bibimbap', 'en': 'Stay for the original bibimbap. Route: kchingu.net', 'ko': '원조 전주비빔밥까지. 코스: kchingu.net'},
  ],

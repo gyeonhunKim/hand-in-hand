@@ -1,8 +1,4 @@
 {
- "anmok-cafe": {
-  "title": "강릉커피거리",
-  "by": "테마상품팀 IR 스튜디오"
- },
  "banghwasuryujeong-night": {
   "title": "용연과 방화수류정",
   "by": "임영록"
@@ -10,10 +6,6 @@
  "banpo-bridge": {
   "title": "반포대교",
   "by": "서문교"
- },
- "bibimbap": {
-  "title": "비빔밥",
-  "by": "김지호"
  },
  "bukchon-alley": {
   "title": "북촌한옥마을",
@@ -47,10 +39,6 @@
   "title": "스타필드 코엑스몰",
   "by": "이범수"
  },
- "ddp-night": {
-  "title": "도심 속 빛나는 동대문디자인플라자(DDP)",
-  "by": "윤성환"
- },
  "deoksugung-wall": {
   "title": "덕수궁 돌담길",
   "by": "이범수"
@@ -62,10 +50,6 @@
  "folk-village-autumn": {
   "title": "한국민속촌",
   "by": "김주원"
- },
- "folk-village-horse": {
-  "title": "마상곡예",
-  "by": "김지호"
  },
  "gamcheon": {
   "title": "부산 감천문화마을",
@@ -123,10 +107,6 @@
   "title": "요정의 봄나들이",
   "by": "양성영"
  },
- "hanbyeokdang": {
-  "title": "한벽당",
-  "by": "이범수"
- },
  "heonhwaro-coast": {
   "title": "헌화로",
   "by": "황성훈"
@@ -163,14 +143,6 @@
   "title": "임진각 관광지",
   "by": "이지윤"
  },
- "incheon-chinatown": {
-  "title": "인천 차이나타운",
-  "by": "김지호"
- },
- "insadong": {
-  "title": "인사동 거리",
-  "by": "이범수"
- },
  "itaewon-street": {
   "title": "이태원거리",
   "by": "라이브스튜디오 김학리"
@@ -195,29 +167,9 @@
   "title": "전주한옥마을",
   "by": "김찬영"
  },
- "jinhae-yeojwacheon": {
-  "title": "여좌천",
-  "by": "김지호"
- },
- "jjamppong": {
-  "title": "짬뽕",
-  "by": "김지호"
- },
- "mungyeong-coal-museum": {
-  "title": "문경석탄박물관",
-  "by": "김지호"
- },
- "mungyeong-saejae": {
-  "title": "문경새재도립공원",
-  "by": "이범수"
- },
  "naejangsan": {
   "title": "내장산 가을풍경",
   "by": "하남기"
- },
- "nami-island-snow": {
-  "title": "남이섬",
-  "by": "김지호"
  },
  "olle-songaksan": {
   "title": "올레길 송악산 빛내림",
@@ -251,14 +203,6 @@
   "title": "안산",
   "by": "안영관"
  },
- "sokcho-yeonggeumjeong": {
-  "title": "영금정",
-  "by": "강원지사"
- },
- "templestay": {
-  "title": "해남 대흥사",
-  "by": "김지호"
- },
  "tteokbokki": {
   "title": "부산 해운대시장",
   "by": "송현우"
@@ -274,9 +218,5 @@
  "woo-hackberry": {
   "title": "우영우 팽나무",
   "by": "김영수"
- },
- "yeouido-cherry": {
-  "title": "2019 영등포 여의도 봄꽃축제",
-  "by": "라이브스튜디오"
  }
 }
