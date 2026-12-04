@@ -2,6 +2,8 @@
 import Base from '../layouts/Base.astro';
 import PostCard from './PostCard.astro';
 import MiniCard from './MiniCard.astro';
+import groupsData from '../data/idol-groups.json';
+import starsData from '../data/stars.json';
 import SpeakScript from './SpeakScript.astro';
 import { ui, href, type Lang } from '../i18n/ui';
 import { getPosts } from '../lib/posts';
@@ -19,6 +21,14 @@ const doors = [
   { key: 'learn', to: 'learn/', img: P('art-noraebang'), name: en ? 'Learn Korean' : '한국어', text: en ? 'The words Koreans really use' : '한국인이 진짜 쓰는 말' },
   { key: 'europe', to: 'from-europe/', img: P('kc-budapest-chain-bridge'), name: en ? 'My Life in Europe' : '나의 유럽 생활', text: en ? 'A Korean living in Budapest' : '부다페스트 사는 한국인' },
 ];
+// Live "this month's no.1" strip: names + photos for every vote item, filled from /api/votes on the client.
+const voteBoards = [
+  { key: 'boy-groups', label: en ? 'Boy group' : '보이그룹', list: (groupsData as any)['boy-groups'] },
+  { key: 'girl-groups', label: en ? 'Girl group' : '걸그룹', list: (groupsData as any)['girl-groups'] },
+  { key: 'male-stars', label: en ? 'Male star' : '남자 스타', list: (starsData as any)['male-stars'] },
+  { key: 'female-stars', label: en ? 'Female star' : '여자 스타', list: (starsData as any)['female-stars'] },
+];
+const voteItems = Object.fromEntries(voteBoards.map((b) => [b.key, Object.fromEntries(b.list.map((g: any) => [g.id, { n: en ? g.name : g.ko, img: g.photo?.src ?? '', a: g.type ? `star-${g.id}` : g.id }]))]));
 // Traffic comes from K-pop fans: idols, music and "who's in it" drama posts (not filming guides).
 const stars = posts.filter((p: any) => ['idols', 'music'].includes(p.data.category) || (p.data.category === 'dramas' && !/filming-locations|day-trip/.test(slugOf(p)))).slice(0, 6);
 // "New": the newest posts, at most 2 per section, so one busy day in one section can't push everything else off the page.
@@ -64,7 +74,12 @@ for (const r of await getTitles(lang)) index[href(lang, `title/${r.id.split('/')
   {stars.length > 0 && (
     <section>
       <h2>{en ? '💜 K-pop & stars' : '💜 K-pop & 스타'} <a class="see" href={href(lang, 'topics/kpop/')}>{t.seeAll}</a></h2>
-      <a class="votecta" href={href(lang, 'vote/')}>{en ? '🗳️ Vote for your favourite group, every day' : '🗳️ 최애 그룹에 매일 투표하기'} →</a>
+      <a class="votecta" href={href(lang, 'vote/')}>{en ? '🗳️ Vote for your favourite group & star, every day' : '🗳️ 최애 그룹·스타에 매일 투표하기'} →</a>
+      <div class="vleaders" data-vleaders hidden>
+        <p class="vl-t">{en ? '🏆 No.1 this month (live)' : '🏆 이번 달 1위 (실시간)'}</p>
+        <div class="vl-row">{voteBoards.map((b) => <a class="vl" data-vl={b.key} href={href(lang, 'vote/')} hidden><img alt="" loading="lazy" /><span><small>{b.label}</small><b></b></span></a>)}</div>
+      </div>
+      <script type="application/json" data-vitems set:html={JSON.stringify(voteItems)} />
       <div class="grid">{stars.map((p) => <PostCard lang={lang} post={p} />)}</div>
     </section>
   )}
@@ -93,6 +108,21 @@ for (const r of await getTitles(lang)) index[href(lang, `title/${r.id.split('/')
 </Base>
 
 <script>
+  // "No.1 this month": top item per vote board (hidden until a board has votes).
+  const vl = document.querySelector<HTMLElement>('[data-vleaders]');
+  if (vl) {
+    const items = JSON.parse(document.querySelector('[data-vitems]')!.textContent || '{}');
+    vl.querySelectorAll<HTMLAnchorElement>('[data-vl]').forEach((a) => {
+      const board = a.dataset.vl!;
+      fetch(`/api/votes?board=${board}`).then((r) => r.ok ? r.json() : null).then((d) => {
+        if (!d) return; const top = Object.entries(d.counts as Record<string, number>).sort((x, y) => y[1] - x[1])[0];
+        const it = top && items[board]?.[top[0]]; if (!it || !top[1]) return;
+        a.querySelector('b')!.textContent = it.n; const img = a.querySelector('img')!;
+        if (it.img) img.src = it.img; else img.remove();
+        a.href = `${a.getAttribute('href')}#${it.a}`; a.hidden = false; vl.hidden = false;
+      }).catch(() => {});
+    });
+  }
   // Fill "most loved" from the engagement API (hidden until there is data).
   const box = document.querySelector<HTMLElement>('[data-popular]');
   if (box) {
@@ -145,6 +175,11 @@ for (const r of await getTitles(lang)) index[href(lang, `title/${r.id.split('/')
   .pcredit { margin:6px 0 0; font-size:.72rem; color: var(--muted); }
   section h2 { margin-top:34px; }
   .votecta { display:inline-block; margin:0 0 14px; padding:10px 16px; border-radius:999px; background: var(--accent); color:#fff; font-weight:800; text-decoration:none; }
+  .vleaders { margin: 0 0 16px; } .vl-t { margin:0 0 8px; font-weight:800; font-size:.95rem; }
+  .vl-row { display:grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap:8px; }
+  .vl { display:flex; align-items:center; gap:8px; padding:6px 10px 6px 6px; border-radius:14px; background:#fff; border:1px solid var(--line); text-decoration:none; color:var(--text); }
+  .vl[hidden] { display:none; } .vl img { width:44px; height:44px; border-radius:50%; object-fit:cover; object-position:50% 25%; flex:none; }
+  .vl span { display:flex; flex-direction:column; min-width:0; } .vl small { color:var(--muted); font-size:.72rem; } .vl b { font-size:.92rem; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
   .see { font-size:.9rem; font-weight:700; margin-left:8px; text-decoration:none; }
   .grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap:16px; }
   .minis { display:grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap:10px; }

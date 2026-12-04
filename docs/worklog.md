@@ -42,6 +42,7 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - 'What the subtitles missed' episode posts (need the owner's 3–5 scene notes per episode)
 
 ## Done
+- A, 2026-12-04: post kpop-december-2026-guide (releases, year-end shows, December birthdays, vote CTA); home: live "No.1 this month" strip from /api/votes (4 boards, photos).
 - A, 2026-12-04 (owner OK): richer word pages (more/examples/faq + seo) for eonni, hyeong, nuna, daebak, saranghae, aigo, hwaiting, maknae, choeae.
 - A, 2026-12-04 (owner OK to edit words.json): word pages support `more` / `examples` / `faq` (FAQPage JSON-LD); /learn/oppa/ filled (Search Console: 132 impressions, 0 clicks). see-also groups for kpop-concerts-europe-2027 and what-to-buy-in-korea.
 - A, 2026-12-04: photos for all 44 stars on /vote/ (cc-star-*.webp, Commons CC BY / BY-SA, credited in the photo credits list).
