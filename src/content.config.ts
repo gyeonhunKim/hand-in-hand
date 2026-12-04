@@ -84,6 +84,10 @@ const words = defineCollection({
     from: z.array(z.string()).default([]), // title or post slugs
     // Optional search-result title/description (from Search Console: what people actually search).
     seo: z.object({ title: z.object({ en: z.string().optional(), ko: z.string().optional() }).optional(), desc: z.object({ en: z.string().optional(), ko: z.string().optional() }).optional() }).optional(),
+    // Optional deeper guide for words people search a lot: extra sections, more examples and an FAQ (also sent as FAQPage data).
+    more: z.array(z.object({ h: z.object({ en: z.string(), ko: z.string() }), p: z.object({ en: z.string(), ko: z.string() }) })).optional(),
+    examples: z.array(z.object({ ko: z.string(), romanization: z.string(), en: z.string() })).optional(),
+    faq: z.array(z.object({ q: z.object({ en: z.string(), ko: z.string() }), a: z.object({ en: z.string(), ko: z.string() }) })).optional(),
   }),
 });
 

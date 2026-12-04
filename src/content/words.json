@@ -2216,12 +2216,145 @@
     ],
     "seo": {
       "title": {
-        "en": "Oppa Meaning: What 오빠 Really Means (and Who Can Say It)"
+        "en": "Oppa Meaning: What 오빠 Really Means (and Who Can Say It)",
+        "ko": "오빠 뜻: 누가, 누구에게 쓰는 말일까 (외국인용 설명)"
       },
       "desc": {
-        "en": "Oppa (오빠) means \"older brother\", but only girls say it, to brothers, boyfriends, friends and idols. What it really means, who can say it, and how to say it right, explained by a Korean."
+        "en": "Oppa (오빠) means \"older brother\", but only girls and women say it, to brothers, boyfriends, older friends and idols. Who can say it, when it's weird, oppa vs hyung, and examples, explained by a Korean.",
+        "ko": "오빠는 여자가 나이 많은 남자를 부르는 말이에요. 친오빠, 남자친구, 친한 선배, 아이돌까지. 외국인 친구에게 설명하기 좋은 오빠 뜻과 쓰임, 형과의 차이, 예문."
       }
-    }
+    },
+    "example": {
+      "ko": "오빠, 이거 같이 먹을래?",
+      "romanization": "oppa, igeo gachi meogeullae?",
+      "en": "Oppa, want to share this with me?"
+    },
+    "more": [
+      {
+        "h": {
+          "en": "Who can say oppa?",
+          "ko": "누가 '오빠'라고 할 수 있어요?"
+        },
+        "p": {
+          "en": "Only girls and women. A woman calls an older man oppa: her real older brother, an older male friend, a boyfriend or husband, or an idol she loves. A man never calls anyone oppa; he says hyeong (형) to older men instead. The man has to be older than her, even by a year.",
+          "ko": "여자만 써요. 여자가 나이 많은 남자를 부를 때: 친오빠, 친한 남자 선배·친구, 남자친구나 남편, 좋아하는 아이돌. 남자는 '오빠'라고 하지 않고, 나이 많은 남자에게 '형'이라고 해요. 한 살이라도 많아야 오빠예요."
+        }
+      },
+      {
+        "h": {
+          "en": "Is oppa romantic?",
+          "ko": "오빠는 연애 느낌이 있는 말이에요?"
+        },
+        "p": {
+          "en": "It can be, but it isn't always. Between siblings and old friends it's simply warm and friendly. Between a couple it sounds sweet, which is why K-dramas use it so much. If a woman you just met starts calling you oppa, it usually means she feels comfortable with you, not that she's flirting, so don't read too much into it.",
+          "ko": "그럴 수도, 아닐 수도 있어요. 남매나 오래된 친구 사이에선 그냥 친근한 말이고, 연인 사이에선 다정하게 들려서 드라마에 자주 나와요. 처음 만난 사람이 오빠라고 부르기 시작했다면 보통 편해졌다는 뜻이지, 꼭 호감 표시는 아니에요."
+        }
+      },
+      {
+        "h": {
+          "en": "When oppa sounds strange",
+          "ko": "'오빠'가 어색할 때"
+        },
+        "p": {
+          "en": "At work or with someone much older, oppa is too casual: use their title (like 선배님 seonbaenim or 팀장님 timjangnim) or name + ssi. Calling a stranger oppa can also feel too familiar. With idols it's fine: fans calling idols oppa is completely normal in Korea.",
+          "ko": "회사나 나이 차이가 많이 나는 사람에게는 너무 편한 말이에요. 직함(선배님, 팀장님)이나 이름+씨를 써요. 모르는 사람에게 오빠라고 하면 지나치게 친한 척처럼 들릴 수 있어요. 아이돌에게 팬이 오빠라고 하는 건 아주 자연스러워요."
+        }
+      },
+      {
+        "h": {
+          "en": "Oppa, hyeong, eonni, nuna: the four words",
+          "ko": "오빠·형·언니·누나 정리"
+        },
+        "p": {
+          "en": "It depends on who is speaking. A woman says oppa (older man) and eonni/unnie (older woman). A man says hyeong/hyung (older man) and nuna/noona (older woman). So the same older guy is oppa to his younger sister and hyung to his younger brother.",
+          "ko": "말하는 사람에 따라 달라요. 여자는 나이 많은 남자에게 오빠, 여자에게 언니. 남자는 나이 많은 남자에게 형, 여자에게 누나. 그래서 같은 사람이 여동생에게는 오빠, 남동생에게는 형이에요."
+        }
+      },
+      {
+        "h": {
+          "en": "Oppa in K-pop: 'Oppan Gangnam Style'",
+          "ko": "K-pop 속 오빠: '오빤 강남스타일'"
+        },
+        "p": {
+          "en": "The most famous oppa in the world is in PSY's \"Gangnam Style\" (2012): \"oppan\" is a short form of \"oppa-neun\", so the line means roughly \"Oppa is Gangnam style\". PSY is calling himself oppa, the way an older guy might show off to a younger woman, which is part of the joke.",
+          "ko": "세계에서 가장 유명한 오빠는 싸이의 '강남스타일'(2012)이에요. '오빤'은 '오빠는'의 준말이라 '오빠는 강남스타일'이라는 뜻이에요. 싸이가 스스로를 오빠라고 부르며 허세를 부리는 게 웃음 포인트예요."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "ko": "오빠! 여기야!",
+        "romanization": "oppa! yeogiya!",
+        "en": "Oppa! Over here!"
+      },
+      {
+        "ko": "우리 오빠는 대학생이에요.",
+        "romanization": "uri oppaneun daehaksaengieyo.",
+        "en": "My older brother is a university student."
+      },
+      {
+        "ko": "오빠, 생일 축하해!",
+        "romanization": "oppa, saengil chukahae!",
+        "en": "Happy birthday, oppa!"
+      },
+      {
+        "ko": "오빠들 사랑해요!",
+        "romanization": "oppadeul saranghaeyo!",
+        "en": "We love you, oppas! (fans to a boy group)"
+      }
+    ],
+    "faq": [
+      {
+        "q": {
+          "en": "What does oppa mean?",
+          "ko": "오빠는 무슨 뜻이에요?"
+        },
+        "a": {
+          "en": "Oppa (오빠) means \"older brother\". Girls and women use it for their real older brother and also for older male friends, boyfriends and idols.",
+          "ko": "'나이 많은 남자 형제'라는 뜻이에요. 여자가 친오빠뿐 아니라 나이 많은 남자 친구·선배, 남자친구, 아이돌에게도 써요."
+        }
+      },
+      {
+        "q": {
+          "en": "Can a boy say oppa?",
+          "ko": "남자도 오빠라고 할 수 있어요?"
+        },
+        "a": {
+          "en": "No. Boys and men say hyeong (형, often written hyung) to an older man. Oppa is only used by girls and women.",
+          "ko": "아니요. 남자는 나이 많은 남자에게 '형'이라고 해요. 오빠는 여자만 써요."
+        }
+      },
+      {
+        "q": {
+          "en": "Can I call my boyfriend oppa if he's younger?",
+          "ko": "남자친구가 나보다 어려도 오빠라고 할 수 있어요?"
+        },
+        "a": {
+          "en": "Normally no: oppa is for someone older than you. If he's younger you'd use his name, or a cute nickname like jagiya (자기야, \"honey\").",
+          "ko": "보통은 아니에요. 오빠는 나보다 나이 많은 사람에게 써요. 어리면 이름이나 '자기야' 같은 애칭을 써요."
+        }
+      },
+      {
+        "q": {
+          "en": "Can foreigners say oppa to Korean idols?",
+          "ko": "외국인 팬이 아이돌에게 오빠라고 해도 돼요?"
+        },
+        "a": {
+          "en": "Yes, if you're a girl or woman and the idol is older than you. Korean fans do it all the time, at concerts and fan meetings. If the idol is younger, Korean fans often use the name instead.",
+          "ko": "여성이고 아이돌이 나보다 나이가 많다면 괜찮아요. 한국 팬들도 콘서트나 팬미팅에서 늘 그렇게 불러요. 아이돌이 더 어리면 이름으로 부르는 경우가 많아요."
+        }
+      },
+      {
+        "q": {
+          "en": "How do you write oppa in Korean?",
+          "ko": "오빠는 한글로 어떻게 써요?"
+        },
+        "a": {
+          "en": "오빠: 오 (o) + 빠 (ppa). The doubled ㅃ is a tense \"pp\" sound, so it's \"op-pa\", not \"o-ba\".",
+          "ko": "오빠: 오 + 빠. 'ㅃ'은 된소리라 '오바'가 아니라 '오빠'로 발음해요."
+        }
+      }
+    ]
   },
   {
     "id": "seongji",
