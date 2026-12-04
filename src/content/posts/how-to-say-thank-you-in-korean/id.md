@@ -62,10 +62,10 @@ Ungkapan restoran dan belanja lainnya 👉 [ungkapan di restoran](/posts/top5-ko
 - **땡큐** (*ttaengkyu*) = "thank you" ala Konglish, nadanya bercanda 👉 [Kata-kata Konglish](/posts/top5-konglish-words/)
 
 ## Tulis dalam Hangul
-감사합니다 tersusun dari blok sederhana: 감 + 사 + 합 + 니 + 다. Pelajari hurufnya dalam 30 menit dan kamu bisa membacanya di setiap papan toko 👉 [Belajar Hangul](/posts/learn-hangul-30-minutes/)
+감사합니다 tersusun dari blok sederhana: 감 + 사 + 합 + 니 + 다. Pelajari hurufnya dalam 30 menit dan kamu bisa membacanya di setiap papan toko 👉 [Belajar Hangul](/id/posts/learn-hangul-30-minutes/)
 
 ## Ungkapan berikutnya
-👉 [Cara bilang maaf dan permisi dalam bahasa Korea](/id/posts/how-to-say-sorry-in-korean/) · [Salam Korea selain annyeong](/posts/korean-greetings-beyond-annyeong/) · [Cara bilang aku cinta kamu](/posts/how-to-say-i-love-you-in-korean/)
+👉 [Cara bilang maaf dan permisi dalam bahasa Korea](/id/posts/how-to-say-sorry-in-korean/) · [Salam Korea selain annyeong](/id/posts/korean-greetings-beyond-annyeong/) · [Cara bilang aku cinta kamu](/id/posts/how-to-say-i-love-you-in-korean/)
 
 <div class="kcorner">
 

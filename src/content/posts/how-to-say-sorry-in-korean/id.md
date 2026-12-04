@@ -49,7 +49,7 @@ Di kereta bawah tanah Seoul yang penuh sesak, **잠시만요** yang pelan sudah 
 - Dengan teman: **괜찮아\~** atau **됐어** (udahlah).
 
 ## Membungkuk
-Anggukan singkat atau sedikit membungkuk saat bilang 죄송합니다 membuatnya terasa tulus. Untuk kesalahan yang lebih besar, membungkuklah lebih dalam. Tidak sengaja menyenggol orang di keramaian? Kebanyakan orang Korea tidak akan berkata apa-apa, dan itu bukan tidak sopan: kotanya memang padat. Soal membungkuk 👉 [Salam Korea](/posts/korean-greetings-beyond-annyeong/) · [gestur](/posts/korean-finger-heart-and-gestures/)
+Anggukan singkat atau sedikit membungkuk saat bilang 죄송합니다 membuatnya terasa tulus. Untuk kesalahan yang lebih besar, membungkuklah lebih dalam. Tidak sengaja menyenggol orang di keramaian? Kebanyakan orang Korea tidak akan berkata apa-apa, dan itu bukan tidak sopan: kotanya memang padat. Soal membungkuk 👉 [Salam Korea](/id/posts/korean-greetings-beyond-annyeong/) · [gestur](/posts/korean-finger-heart-and-gestures/)
 
 ## Kesalahan turis yang sering terjadi
 Berdiri di sisi kiri eskalator, bicara keras di kereta, duduk di kursi pink khusus ibu hamil… ini daftarnya supaya kamu tidak perlu minta maaf 👉 [Kesalahan saat liburan ke Korea](/posts/korea-travel-mistakes/) · cara berkeliling 👉 [transportasi di Korea](/posts/getting-around-korea/)
