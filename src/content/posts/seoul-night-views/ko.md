@@ -43,6 +43,7 @@ image: /photos/kto-seoul-night-river.webp
 </div>
 
 ## 서울 더 보기
+- [앉아서 보는 야경: 서울 야경 시티투어버스](/ko/posts/seoul-busan-night-city-tour-bus/)
 - [서울에서 꼭 해야 할 것 Top 5](/ko/posts/top5-things-to-do-in-seoul/)
 - [서울 과대평가 vs 과소평가](/ko/posts/seoul-overrated-vs-underrated/)
 - [비 오는 날 서울](/ko/posts/rainy-day-seoul/)

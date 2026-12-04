@@ -42,6 +42,7 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - 'What the subtitles missed' episode posts (need the owner's 3–5 scene notes per episode)
 
 ## Done
+- A, 2026-12-04: post seoul-busan-night-city-tour-bus (Seoul Gwanghwamun night course + Busan night tour, Klook deal, new photo us-namsan-tower-cable-night)
 - A, 2026-12-04: /free/ soft upsell for paid PDFs (nudge lines under word charts + checklist, small "want more" box; data from shop.json)
 - A, 2026-12-04: /learn/ search + pagination (12 posts, 24 words/page); fixed missing .grid style on FromEurope + CityHub (cards were full width on PC)
 - A, 2026-12-04: idoltrip #3 ateez-san-hometown-namhae-trip (new photo us-namhae-boriam)

@@ -43,6 +43,7 @@ My honest tips:
 </div>
 
 ## More Seoul
+- [See it all sitting down: Seoul night city tour bus](/posts/seoul-busan-night-city-tour-bus/)
 - [Top 5 things to do in Seoul](/posts/top5-things-to-do-in-seoul/)
 - [Overrated vs underrated in Seoul](/posts/seoul-overrated-vs-underrated/)
 - [Rainy day in Seoul](/posts/rainy-day-seoul/)
