@@ -66,7 +66,73 @@
       "desc": {
         "en": "Hyung or hyeong (형) means older brother, but men use it for any older man they're close to. When to say it, and how it differs from oppa, explained by a Korean."
       }
-    }
+    },
+    "more": [
+      {
+        "h": {
+          "en": "Who can say hyung?",
+          "ko": "누가 '형'이라고 해요?"
+        },
+        "p": {
+          "en": "Boys and men, to an older man: a real older brother, an older friend, a senior at school, or a teammate. Girls say oppa instead. Once a younger guy starts calling you hyung, you've become close.",
+          "ko": "남자가 나이 많은 남자에게 써요. 친형, 친한 선배, 동아리·팀 선배. 여자는 '오빠'라고 해요. 동생이 '형'이라고 부르기 시작하면 친해졌다는 뜻이에요."
+        }
+      },
+      {
+        "h": {
+          "en": "Hyung in K-pop",
+          "ko": "K-pop 속 형"
+        },
+        "p": {
+          "en": "In boy groups, the youngest members call the older ones hyung, and the oldest member is sometimes jokingly called the \"big hyung\" (큰형). Fans love the \"hyung line\" vs \"maknae line\" split.",
+          "ko": "보이그룹에서 동생 멤버들은 형들을 형이라고 부르고, 맏형을 '큰형'이라고도 해요. 팬들은 '형라인', '막내라인'으로 나눠 부르기도 해요."
+        }
+      },
+      {
+        "h": {
+          "en": "Hyung-nim: extra respect",
+          "ko": "형님: 더 공손하게"
+        },
+        "p": {
+          "en": "Add -님 (nim) and it becomes 형님 (hyeongnim), more respectful: used for a much older man, a brother-in-law, or in a joking gangster-movie way.",
+          "ko": "'님'을 붙인 '형님'은 더 공손한 말이에요. 나이 차이가 많은 형, 처남·매형 같은 가족, 또는 조폭 영화처럼 장난스럽게 쓰기도 해요."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "ko": "형, 밥 먹었어?",
+        "romanization": "hyeong, bap meogeosseo?",
+        "en": "Hyung, did you eat?"
+      },
+      {
+        "ko": "우리 형은 군대에 있어요.",
+        "romanization": "uri hyeongeun gundaee isseoyo.",
+        "en": "My older brother is in the army."
+      }
+    ],
+    "faq": [
+      {
+        "q": {
+          "en": "What does hyung mean?",
+          "ko": "형은 무슨 뜻이에요?"
+        },
+        "a": {
+          "en": "Hyung (형, hyeong) means \"older brother\". Men use it for real older brothers and also for older male friends and seniors.",
+          "ko": "'나이 많은 남자 형제'라는 뜻이에요. 남자가 친형뿐 아니라 나이 많은 친구나 선배에게도 써요."
+        }
+      },
+      {
+        "q": {
+          "en": "Can girls say hyung?",
+          "ko": "여자도 형이라고 해요?"
+        },
+        "a": {
+          "en": "Usually no: girls say oppa. Some women jokingly call a very close female friend or a cool older woman hyung, but that's slang.",
+          "ko": "보통은 '오빠'라고 해요. 아주 친한 언니나 멋있는 여자 선배를 장난으로 '형'이라고 부르는 경우가 있지만 유행어에 가까워요."
+        }
+      }
+    ]
   },
   {
     "id": "nuna",
@@ -90,7 +156,78 @@
       "desc": {
         "en": "Noona or nuna (누나) means older sister, said by a man. When men use it and how it differs from unnie, explained by a Korean."
       }
-    }
+    },
+    "example": {
+      "ko": "누나, 같이 가요!",
+      "romanization": "nuna, gachi gayo!",
+      "en": "Noona, let's go together!"
+    },
+    "more": [
+      {
+        "h": {
+          "en": "Who can say noona?",
+          "ko": "누가 '누나'라고 해요?"
+        },
+        "p": {
+          "en": "Boys and men, to an older woman: a real older sister, an older friend or colleague. Girls say unnie instead. \"Noona\" is the common fan spelling; \"nuna\" is the official romanization.",
+          "ko": "남자가 나이 많은 여자에게 써요. 친누나, 친한 선배나 동료. 여자는 '언니'라고 해요. 영어로는 'noona'와 공식 표기 'nuna' 둘 다 써요."
+        }
+      },
+      {
+        "h": {
+          "en": "Noona romance",
+          "ko": "누나 로맨스"
+        },
+        "p": {
+          "en": "K-dramas love the \"noona romance\": a younger man and an older woman. When a younger guy stops saying noona and uses her name, it's a classic romantic moment.",
+          "ko": "드라마에서 연하남과 연상녀의 '누나 로맨스'는 단골 소재예요. 남자가 '누나' 대신 이름을 부르기 시작하는 장면이 설레는 포인트예요."
+        }
+      },
+      {
+        "h": {
+          "en": "Noona in K-pop",
+          "ko": "K-pop 속 누나"
+        },
+        "p": {
+          "en": "Idols sometimes call older female fans noona, and \"noona fans\" (누나팬) are women who support a younger male idol.",
+          "ko": "남자 아이돌이 나이 많은 팬을 누나라고 부르기도 하고, 연하 남자 아이돌을 좋아하는 여성 팬을 '누나팬'이라고 해요."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "ko": "우리 누나는 간호사예요.",
+        "romanization": "uri nunaneun ganhosayeyo.",
+        "en": "My older sister is a nurse."
+      },
+      {
+        "ko": "누나, 생일 축하해!",
+        "romanization": "nuna, saengil chukahae!",
+        "en": "Happy birthday, noona!"
+      }
+    ],
+    "faq": [
+      {
+        "q": {
+          "en": "What does noona mean?",
+          "ko": "누나는 무슨 뜻이에요?"
+        },
+        "a": {
+          "en": "Noona (누나, nuna) means \"older sister\", said by a boy or man, also to older female friends.",
+          "ko": "남자가 쓰는 '나이 많은 여자 형제'라는 뜻이고, 나이 많은 여자 친구나 선배에게도 써요."
+        }
+      },
+      {
+        "q": {
+          "en": "Noona or unnie?",
+          "ko": "누나와 언니 차이는?"
+        },
+        "a": {
+          "en": "Same meaning, different speaker: men say noona, women say unnie.",
+          "ko": "뜻은 같고 말하는 사람이 달라요. 남자는 누나, 여자는 언니."
+        }
+      }
+    ]
   },
   {
     "id": "sajangnim",
@@ -169,7 +306,88 @@
       "ko": "와, 대박!",
       "romanization": "wa, daebak!",
       "en": "Wow, amazing!"
-    }
+    },
+    "seo": {
+      "title": {
+        "en": "Daebak Meaning: What 대박 Means in Korean (with Examples)",
+        "ko": "대박 뜻: 좋을 때도 나쁠 때도 쓰는 한국어 감탄사"
+      },
+      "desc": {
+        "en": "Daebak (대박) means \"awesome!\", \"jackpot!\" or \"no way!\". How Koreans use it for good news, shocking news and food, with examples, explained by a Korean.",
+        "ko": "대박은 '최고!', '대단해!', '말도 안 돼!'. 좋은 일, 놀라운 일, 맛있는 음식까지 쓰는 법과 예문."
+      }
+    },
+    "more": [
+      {
+        "h": {
+          "en": "Good daebak, bad daebak",
+          "ko": "좋은 대박, 나쁜 대박"
+        },
+        "p": {
+          "en": "Daebak is mostly positive: great news, an amazing performance, delicious food. But it can also be a shocked \"no way\" for bad news, like 대박, 지갑 잃어버렸어 (\"No way, I lost my wallet\"). Tone of voice tells you which.",
+          "ko": "대부분 좋은 뜻이에요(좋은 소식, 멋진 무대, 맛있는 음식). 하지만 '대박, 지갑 잃어버렸어'처럼 나쁜 일에 놀랄 때도 써요. 말투로 구분해요."
+        }
+      },
+      {
+        "h": {
+          "en": "Where it comes from",
+          "ko": "어디서 온 말일까"
+        },
+        "p": {
+          "en": "대박 originally means a big success, like a hit product or a jackpot: 대박 나다 (daebak nada) means \"to be a huge hit\". People wish shop owners 대박 나세요! (\"May your business boom!\").",
+          "ko": "원래 '크게 성공함'이라는 뜻이에요. '대박 나다'는 크게 히트한다는 말이고, 가게를 연 사람에게 '대박 나세요!'라고 덕담해요."
+        }
+      },
+      {
+        "h": {
+          "en": "Is it polite?",
+          "ko": "예의 바른 말일까"
+        },
+        "p": {
+          "en": "It's casual. Fine with friends, on social media and in comments, but don't shout it at your boss in a meeting. Politer: 정말 대단해요 (\"that's really amazing\").",
+          "ko": "편한 말이에요. 친구, SNS, 댓글에선 괜찮지만 회의에서 상사에게는 '정말 대단하세요'가 좋아요."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "ko": "이 떡볶이 대박!",
+        "romanization": "i tteokbokki daebak!",
+        "en": "This tteokbokki is amazing!"
+      },
+      {
+        "ko": "가게 대박 나세요!",
+        "romanization": "gage daebak naseyo!",
+        "en": "Wishing your shop huge success!"
+      },
+      {
+        "ko": "대박, 진짜?",
+        "romanization": "daebak, jinjja?",
+        "en": "No way, really?"
+      }
+    ],
+    "faq": [
+      {
+        "q": {
+          "en": "What does daebak mean?",
+          "ko": "대박은 무슨 뜻이에요?"
+        },
+        "a": {
+          "en": "Daebak (대박) means \"awesome!\", \"jackpot!\" or \"no way!\". It's a casual exclamation for anything surprising, usually good.",
+          "ko": "'최고!', '대박!', '말도 안 돼!' 같은 뜻의 편한 감탄사예요. 주로 좋은 일에 써요."
+        }
+      },
+      {
+        "q": {
+          "en": "Can daebak be negative?",
+          "ko": "대박은 나쁜 뜻도 있어요?"
+        },
+        "a": {
+          "en": "Yes, as a shocked reaction to bad news. Most of the time, though, it's positive.",
+          "ko": "놀라운 나쁜 소식에도 써요. 하지만 대부분은 좋은 뜻이에요."
+        }
+      }
+    ]
   },
   {
     "id": "jinjja",
@@ -394,7 +612,83 @@
     "from": [
       "kpop-november-2026-recap"
     ],
-    "level": "beginner"
+    "level": "beginner",
+    "seo": {
+      "title": {
+        "en": "Choeae Meaning: What 최애 (Bias) Means in K-pop",
+        "ko": "최애 뜻: 차애, 최애캐까지 K-pop 팬 용어 정리"
+      },
+      "desc": {
+        "en": "Choeae (최애) means your favourite, your bias in K-pop. Choeae vs chaae (second favourite), bias wrecker, and how Korean fans use it, explained by a Korean.",
+        "ko": "최애는 가장 좋아하는 멤버예요. 차애, 최애캐, 입덕까지 외국인 팬에게 설명하기 좋은 K-pop 팬 용어."
+      }
+    },
+    "more": [
+      {
+        "h": {
+          "en": "Choeae and chaae",
+          "ko": "최애와 차애"
+        },
+        "p": {
+          "en": "최애 (choeae) is short for 최고로 애정하는 (\"loved the most\"): your number one. 차애 (chaae) is your second favourite. Western fans say \"bias\" and \"bias wrecker\" for almost the same idea.",
+          "ko": "'최애'는 '최고로 애정하는'의 줄임말로 1순위예요. '차애'는 2순위. 영어권 팬들이 말하는 'bias', 'bias wrecker'와 비슷해요."
+        }
+      },
+      {
+        "h": {
+          "en": "Not just idols",
+          "ko": "아이돌만이 아니에요"
+        },
+        "p": {
+          "en": "Koreans use 최애 for anything: your favourite food (최애 음식), drama, café or character (최애캐, favourite character).",
+          "ko": "아이돌뿐 아니라 음식(최애 음식), 드라마, 카페, 캐릭터(최애캐)까지 다 써요."
+        }
+      },
+      {
+        "h": {
+          "en": "How fans talk about it",
+          "ko": "팬들이 쓰는 말"
+        },
+        "p": {
+          "en": "\"Who's your choeae?\" is 최애가 누구예요? (choeaega nuguyeyo?). Falling for a new group is 입덕 (ipdeok), and leaving a fandom is 탈덕 (taldeok).",
+          "ko": "'최애가 누구예요?'라고 물어요. 새로 빠지는 건 '입덕', 팬을 그만두는 건 '탈덕'이에요."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "ko": "제 최애는 정원이에요.",
+        "romanization": "je choeaeneun jeongwonieyo.",
+        "en": "My bias is Jungwon."
+      },
+      {
+        "ko": "최애 음식은 떡볶이야.",
+        "romanization": "choeae eumsigeun tteokbokkiya.",
+        "en": "My favourite food is tteokbokki."
+      }
+    ],
+    "faq": [
+      {
+        "q": {
+          "en": "What does choeae mean?",
+          "ko": "최애는 무슨 뜻이에요?"
+        },
+        "a": {
+          "en": "Choeae (최애) means your favourite, your bias. In K-pop it's the member you like most.",
+          "ko": "가장 좋아하는 것, K-pop에서는 가장 좋아하는 멤버예요."
+        }
+      },
+      {
+        "q": {
+          "en": "What is chaae?",
+          "ko": "차애는 뭐예요?"
+        },
+        "a": {
+          "en": "Chaae (차애) is your second favourite, close to \"bias wrecker\" in English.",
+          "ko": "두 번째로 좋아하는 멤버예요. 영어 'bias wrecker'와 비슷해요."
+        }
+      }
+    ]
   },
   {
     "id": "maknae",
@@ -419,7 +713,78 @@
       "desc": {
         "en": "Maknae (막내) means the youngest member of a group, in K-pop and in Korean families and offices. How to pronounce it, with examples."
       }
-    }
+    },
+    "example": {
+      "ko": "막내야, 이리 와.",
+      "romanization": "maknaeya, iri wa.",
+      "en": "Hey maknae, come here."
+    },
+    "more": [
+      {
+        "h": {
+          "en": "Maknae in K-pop",
+          "ko": "K-pop 속 막내"
+        },
+        "p": {
+          "en": "The maknae is the youngest member of a group. Fans often expect the maknae to be cute and spoiled by the older members, and \"maknae line\" means the younger members together.",
+          "ko": "막내는 그룹에서 가장 어린 멤버예요. 팬들은 형·언니들에게 귀여움받는 막내 모습을 좋아하고, 어린 멤버들을 묶어 '막내라인'이라고 해요."
+        }
+      },
+      {
+        "h": {
+          "en": "Evil maknae, golden maknae",
+          "ko": "악마의 막내, 황금 막내"
+        },
+        "p": {
+          "en": "An \"evil maknae\" (악마의 막내 / 악마 막내) is a youngest member who teases the older ones. A \"golden maknae\" (황금막내) is good at everything: singing, dancing, sports. Fans give these nicknames with love.",
+          "ko": "형들을 놀리는 막내를 '악마 막내', 노래·춤·운동 다 잘하는 막내를 '황금막내'라고 불러요. 팬들이 애정을 담아 붙이는 별명이에요."
+        }
+      },
+      {
+        "h": {
+          "en": "Maknae in real life",
+          "ko": "일상 속 막내"
+        },
+        "p": {
+          "en": "In families, the youngest child is the maknae. At work, the newest or youngest employee is also called maknae, and is often the one ordering lunch or setting the table at team dinners.",
+          "ko": "가족에서는 막내아들, 막내딸처럼 가장 어린 자식이 막내예요. 회사에서도 가장 어리거나 새로 온 사람을 막내라고 부르고, 회식 때 수저를 놓는 역할을 맡기도 해요."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "ko": "저는 우리 집 막내예요.",
+        "romanization": "jeoneun uri jip maknaeyeyo.",
+        "en": "I'm the youngest in my family."
+      },
+      {
+        "ko": "막내가 제일 키가 커요.",
+        "romanization": "maknaega jeil kiga keoyo.",
+        "en": "The maknae is the tallest."
+      }
+    ],
+    "faq": [
+      {
+        "q": {
+          "en": "What does maknae mean?",
+          "ko": "막내는 무슨 뜻이에요?"
+        },
+        "a": {
+          "en": "Maknae (막내) means the youngest: the youngest child in a family, the youngest member of a K-pop group, or the newest person at work.",
+          "ko": "가장 어린 사람이에요. 가족의 막내, 그룹의 가장 어린 멤버, 회사의 막내."
+        }
+      },
+      {
+        "q": {
+          "en": "What is the opposite of maknae?",
+          "ko": "막내의 반대말은?"
+        },
+        "a": {
+          "en": "The oldest is 맏이 (maji) in a family, and in groups the oldest member is often called 맏형 (big brother) or 맏언니 (big sister). The leader isn't always the oldest.",
+          "ko": "가족에서는 '맏이', 그룹에서는 '맏형', '맏언니'라고 해요. 리더가 꼭 맏이는 아니에요."
+        }
+      }
+    ]
   },
   {
     "id": "aegyosal",
@@ -683,7 +1048,88 @@
       "ko": "아이고, 허리야.",
       "romanization": "aigo, heoriya.",
       "en": "Oof, my back."
-    }
+    },
+    "seo": {
+      "title": {
+        "en": "Aigoo Meaning: What 아이고 Means and When Koreans Say It",
+        "ko": "아이고 뜻: 한국인이 하루에도 몇 번 하는 감탄사"
+      },
+      "desc": {
+        "en": "Aigoo (아이고) means \"oh dear\", \"oof\" or \"goodness\". When Koreans say it (tired, surprised, sad, sitting down), aigoo vs omo, and examples, explained by a Korean.",
+        "ko": "아이고는 지칠 때, 놀랄 때, 안쓰러울 때, 앉을 때까지 쓰는 감탄사예요. 외국인에게 설명하기 좋은 뜻과 예문."
+      }
+    },
+    "more": [
+      {
+        "h": {
+          "en": "When do Koreans say aigoo?",
+          "ko": "언제 '아이고'라고 해요?"
+        },
+        "p": {
+          "en": "When tired or sitting down (아이고, 힘들다 \"oof, I'm tired\"), when something goes wrong, when they see something cute or pitiful (아이고, 귀여워), or when they feel sorry for someone. Grandparents say it constantly, but everyone does.",
+          "ko": "지칠 때나 앉을 때('아이고, 힘들다'), 일이 잘못됐을 때, 귀엽거나 안쓰러운 걸 볼 때('아이고, 귀여워'), 누군가 안타까울 때. 할머니·할아버지가 많이 하지만 누구나 써요."
+        }
+      },
+      {
+        "h": {
+          "en": "Aigoo vs omo",
+          "ko": "아이고 vs 어머"
+        },
+        "p": {
+          "en": "Aigoo is more \"sigh\": tiredness, pity, mild frustration. Omo (어머) and eomeo are quick surprise, \"oh my!\", and sound a bit more feminine.",
+          "ko": "'아이고'는 한숨에 가까워요(피곤, 안쓰러움, 답답함). '어머'는 짧게 놀라는 '어머나!' 느낌이고 조금 더 여성스럽게 들려요."
+        }
+      },
+      {
+        "h": {
+          "en": "Aigo, aigoo, aygo",
+          "ko": "아이고 영어 표기"
+        },
+        "p": {
+          "en": "The spelling varies: aigo, aigoo, aigu. All are the same word, 아이고.",
+          "ko": "영어로 aigo, aigoo, aigu 등으로 써요. 모두 같은 말이에요."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "ko": "아이고, 허리야.",
+        "romanization": "aigo, heoriya.",
+        "en": "Oof, my back."
+      },
+      {
+        "ko": "아이고, 우리 강아지!",
+        "romanization": "aigo, uri gangaji!",
+        "en": "Aww, my little puppy!"
+      },
+      {
+        "ko": "아이고, 어떡해.",
+        "romanization": "aigo, eotteokae.",
+        "en": "Oh no, what do we do."
+      }
+    ],
+    "faq": [
+      {
+        "q": {
+          "en": "What does aigoo mean?",
+          "ko": "아이고는 무슨 뜻이에요?"
+        },
+        "a": {
+          "en": "Aigoo (아이고) is an exclamation like \"oh dear\", \"oof\" or \"goodness\", for tiredness, pity or small troubles.",
+          "ko": "'아이고'는 피곤함, 안쓰러움, 작은 곤란함을 나타내는 감탄사예요."
+        }
+      },
+      {
+        "q": {
+          "en": "Is aigoo rude?",
+          "ko": "아이고는 무례한 말이에요?"
+        },
+        "a": {
+          "en": "No, it's not rude. It's just an exclamation, and it's fine to say in front of anyone.",
+          "ko": "아니요. 그냥 감탄사라 누구 앞에서든 괜찮아요."
+        }
+      }
+    ]
   },
   {
     "id": "eotteokae",
@@ -2196,6 +2642,112 @@
     "level": "beginner",
     "from": [
       "korean-honorifics-oppa-unnie-ssi"
+    ],
+    "seo": {
+      "title": {
+        "en": "Unnie Meaning: What 언니 (Eonni) Means and Who Says It",
+        "ko": "언니 뜻: 누가, 누구에게 쓰는 말일까 (외국인용 설명)"
+      },
+      "desc": {
+        "en": "Unnie or eonni (언니) means \"older sister\", but girls use it for any older woman they're close to, and even for shop staff and idols. Who can say it, unnie vs nuna, and examples, explained by a Korean.",
+        "ko": "언니는 여자가 나이 많은 여자를 부르는 말이에요. 친언니, 친한 선배, 가게 직원, 걸그룹 멤버까지. 외국인에게 설명하기 좋은 언니 뜻과 누나와의 차이."
+      }
+    },
+    "example": {
+      "ko": "언니, 이거 어때요?",
+      "romanization": "eonni, igeo eottaeyo?",
+      "en": "Unnie, what do you think of this?"
+    },
+    "more": [
+      {
+        "h": {
+          "en": "Who can say unnie?",
+          "ko": "누가 '언니'라고 해요?"
+        },
+        "p": {
+          "en": "Only girls and women, to an older woman: a real older sister, an older friend or colleague she's close to, or a female idol. Boys say nuna (누나) instead. The spelling \"unnie\" is the popular fan spelling; \"eonni\" is the official romanization. Same word.",
+          "ko": "여자만, 나이 많은 여자에게 써요. 친언니, 친한 선배나 동료, 걸그룹 멤버. 남자는 '누나'라고 해요. 영어로는 팬들이 많이 쓰는 'unnie'와 공식 표기 'eonni'가 있는데 같은 말이에요."
+        }
+      },
+      {
+        "h": {
+          "en": "Unnie for strangers",
+          "ko": "모르는 사람에게도 '언니'"
+        },
+        "p": {
+          "en": "Women often call a young female shop assistant, hairdresser or waitress unnie, to sound friendly. It's common in markets, beauty shops and restaurants. In formal places (a bank, an office) it can sound too casual, so 저기요 (jeogiyo, \"excuse me\") is safer.",
+          "ko": "여자 손님이 젊은 여자 직원(옷가게, 미용실, 식당)을 '언니'라고 부르는 경우도 많아요. 시장이나 뷰티숍에선 친근하게 들리지만, 은행이나 회사처럼 격식 있는 곳에선 '저기요'가 무난해요."
+        }
+      },
+      {
+        "h": {
+          "en": "Unnie in K-pop",
+          "ko": "K-pop 속 언니"
+        },
+        "p": {
+          "en": "Girl group members call older members unnie, and many fans, Korean and foreign, call their favourite female idols unnie too. Female fans of girl groups are sometimes called \"unnie fans\" (언니팬).",
+          "ko": "걸그룹 멤버들은 나이 많은 멤버를 언니라고 부르고, 팬들도 좋아하는 여자 아이돌을 언니라고 불러요. 걸그룹을 좋아하는 여성 팬을 '언니팬'이라고도 해요."
+        }
+      },
+      {
+        "h": {
+          "en": "Oppa, unnie, hyung, nuna",
+          "ko": "오빠·언니·형·누나"
+        },
+        "p": {
+          "en": "A woman says oppa (older man) and unnie (older woman). A man says hyung (older man) and nuna (older woman). The word changes with the speaker, not the listener.",
+          "ko": "여자는 오빠(나이 많은 남자)·언니(나이 많은 여자), 남자는 형·누나. 듣는 사람이 아니라 말하는 사람에 따라 바뀌어요."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "ko": "우리 언니는 서울에 살아요.",
+        "romanization": "uri eonnineun seoure sarayo.",
+        "en": "My older sister lives in Seoul."
+      },
+      {
+        "ko": "언니, 저 여기 처음이에요.",
+        "romanization": "eonni, jeo yeogi cheoeumieyo.",
+        "en": "Unnie, it's my first time here."
+      },
+      {
+        "ko": "언니들 사랑해요!",
+        "romanization": "eonnideul saranghaeyo!",
+        "en": "We love you, unnies! (to a girl group)"
+      }
+    ],
+    "faq": [
+      {
+        "q": {
+          "en": "What does unnie mean?",
+          "ko": "언니는 무슨 뜻이에요?"
+        },
+        "a": {
+          "en": "Unnie (언니, eonni) means \"older sister\". Girls and women use it for real older sisters and also for older female friends, colleagues and idols.",
+          "ko": "'나이 많은 여자 형제'라는 뜻이에요. 여자가 친언니뿐 아니라 나이 많은 친구, 동료, 여자 아이돌에게도 써요."
+        }
+      },
+      {
+        "q": {
+          "en": "Can a boy say unnie?",
+          "ko": "남자도 언니라고 해요?"
+        },
+        "a": {
+          "en": "Normally no. Boys say nuna (누나) to an older woman.",
+          "ko": "보통은 아니에요. 남자는 나이 많은 여자에게 '누나'라고 해요."
+        }
+      },
+      {
+        "q": {
+          "en": "Is it unnie or eonni?",
+          "ko": "unnie예요, eonni예요?"
+        },
+        "a": {
+          "en": "Both. Eonni is the official romanization; unnie is the spelling most fans use online.",
+          "ko": "둘 다 같은 말이에요. 공식 로마자 표기는 eonni, 팬들이 많이 쓰는 표기는 unnie예요."
+        }
+      }
     ]
   },
   {
@@ -2568,7 +3120,98 @@
       "ko": "엄마, 사랑해!",
       "romanization": "eomma, saranghae!",
       "en": "Mom, I love you!"
-    }
+    },
+    "seo": {
+      "title": {
+        "en": "Saranghae Meaning: How to Say I Love You in Korean (사랑해)",
+        "ko": "사랑해 뜻과 존댓말: 사랑해요, 사랑합니다 차이"
+      },
+      "desc": {
+        "en": "Saranghae (사랑해) means \"I love you\". Saranghae vs saranghaeyo vs saranghamnida, who you say each to, the finger heart, and examples, explained by a Korean.",
+        "ko": "사랑해, 사랑해요, 사랑합니다의 차이와 언제 쓰는지, 손가락 하트까지 외국인 친구에게 설명하기."
+      }
+    },
+    "more": [
+      {
+        "h": {
+          "en": "Saranghae, saranghaeyo, saranghamnida",
+          "ko": "사랑해·사랑해요·사랑합니다"
+        },
+        "p": {
+          "en": "Saranghae (사랑해) is casual: to a partner, close friends, younger family. Saranghaeyo (사랑해요) is polite: to parents in some families, to fans, to people you respect. Saranghamnida (사랑합니다) is formal: speeches, concerts (\"We love you, everyone!\"), letters.",
+          "ko": "'사랑해'는 반말이라 연인, 친한 친구, 동생에게. '사랑해요'는 존댓말로 부모님(집마다 달라요), 팬, 존경하는 사람에게. '사랑합니다'는 격식체로 연설, 콘서트, 편지에 써요."
+        }
+      },
+      {
+        "h": {
+          "en": "Koreans say it more than you'd think",
+          "ko": "생각보다 자주 하는 말"
+        },
+        "p": {
+          "en": "Couples say it often, and parents and children say it on the phone. Friends usually say it jokingly. Idols say 사랑해요 to fans all the time.",
+          "ko": "연인은 자주 하고, 가족끼리 전화 끝에 하기도 해요. 친구끼리는 장난스럽게 하고, 아이돌은 팬에게 늘 '사랑해요'라고 해요."
+        }
+      },
+      {
+        "h": {
+          "en": "Finger hearts",
+          "ko": "손가락 하트"
+        },
+        "p": {
+          "en": "With 사랑해 often comes a finger heart (thumb and index finger crossed) or a big arm heart over the head. Both started in Korea and K-pop spread them worldwide.",
+          "ko": "'사랑해'와 함께 손가락 하트나 머리 위 큰 하트를 많이 해요. 둘 다 한국에서 시작해 K-pop으로 세계에 퍼졌어요."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "ko": "엄마, 사랑해요.",
+        "romanization": "eomma, saranghaeyo.",
+        "en": "Mom, I love you."
+      },
+      {
+        "ko": "여러분 사랑합니다!",
+        "romanization": "yeoreobun saranghamnida!",
+        "en": "I love you all! (on stage)"
+      },
+      {
+        "ko": "나도 사랑해.",
+        "romanization": "nado saranghae.",
+        "en": "I love you too."
+      }
+    ],
+    "faq": [
+      {
+        "q": {
+          "en": "What does saranghae mean?",
+          "ko": "사랑해는 무슨 뜻이에요?"
+        },
+        "a": {
+          "en": "Saranghae (사랑해) means \"I love you\" in casual Korean.",
+          "ko": "'I love you'의 반말이에요."
+        }
+      },
+      {
+        "q": {
+          "en": "Saranghae or saranghaeyo?",
+          "ko": "사랑해와 사랑해요 차이는?"
+        },
+        "a": {
+          "en": "Saranghae is casual (partner, friends); saranghaeyo is polite (fans, people you respect, some parents).",
+          "ko": "'사랑해'는 반말(연인, 친구), '사랑해요'는 존댓말(팬, 존경하는 사람, 부모님)이에요."
+        }
+      },
+      {
+        "q": {
+          "en": "How do you reply?",
+          "ko": "뭐라고 대답해요?"
+        },
+        "a": {
+          "en": "나도 사랑해 (nado saranghae), \"I love you too\", or politely 저도 사랑해요 (jeodo saranghaeyo).",
+          "ko": "'나도 사랑해', 존댓말로는 '저도 사랑해요'."
+        }
+      }
+    ]
   },
   {
     "id": "gobaek",
@@ -3016,7 +3659,73 @@
       "desc": {
         "en": "Hwaiting or fighting (화이팅) is how Koreans say \"you can do it!\". Where it comes from, how to use it and the fist pose, explained by a Korean."
       }
-    }
+    },
+    "more": [
+      {
+        "h": {
+          "en": "Why fighting?",
+          "ko": "왜 '파이팅'일까"
+        },
+        "p": {
+          "en": "It comes from the English word \"fighting\", but in Korea it means \"go for it!\" or \"you can do it!\", with no fighting involved. People say it before exams, interviews, games and hard days at work.",
+          "ko": "영어 'fighting'에서 왔지만 싸우자는 뜻이 아니라 '힘내!', '할 수 있어!'라는 뜻이에요. 시험, 면접, 경기, 힘든 날 전에 해요."
+        }
+      },
+      {
+        "h": {
+          "en": "Hwaiting or paiting?",
+          "ko": "화이팅? 파이팅?"
+        },
+        "p": {
+          "en": "The standard spelling is 파이팅 (paiting), but 화이팅 (hwaiting) is what most people actually write and say. Both are fine.",
+          "ko": "표준어는 '파이팅'이지만 실제로는 '화이팅'을 더 많이 써요. 둘 다 괜찮아요."
+        }
+      },
+      {
+        "h": {
+          "en": "How to use it",
+          "ko": "쓰는 법"
+        },
+        "p": {
+          "en": "Say it with a fist pump. You can add a name: 지수 화이팅! (\"Go Jisoo!\"), or a goal: 오늘도 화이팅! (\"Let's do our best today too!\"). Fans shout it to idols, and idols say it back to fans.",
+          "ko": "주먹을 쥐고 외쳐요. 이름을 붙여 '지수 화이팅!', 목표를 붙여 '오늘도 화이팅!'. 팬은 아이돌에게, 아이돌은 팬에게 해요."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "ko": "시험 화이팅!",
+        "romanization": "siheom hwaiting!",
+        "en": "Good luck on your exam!"
+      },
+      {
+        "ko": "우리 팀 화이팅!",
+        "romanization": "uri tim hwaiting!",
+        "en": "Go team!"
+      }
+    ],
+    "faq": [
+      {
+        "q": {
+          "en": "What does hwaiting mean?",
+          "ko": "화이팅은 무슨 뜻이에요?"
+        },
+        "a": {
+          "en": "Hwaiting (화이팅, from English \"fighting\") means \"go for it!\" or \"you can do it!\", a cheer of encouragement.",
+          "ko": "영어 'fighting'에서 온 응원의 말로 '힘내!', '할 수 있어!'라는 뜻이에요."
+        }
+      },
+      {
+        "q": {
+          "en": "Can I say it to my boss?",
+          "ko": "상사에게 해도 돼요?"
+        },
+        "a": {
+          "en": "Yes, it's friendly and widely used at work, for example 팀장님 화이팅! For something more formal, 힘내세요 (\"hang in there\").",
+          "ko": "네, 회사에서도 많이 써요(팀장님 화이팅!). 더 격식 있게는 '힘내세요'."
+        }
+      }
+    ]
   },
   {
     "id": "jagiya",

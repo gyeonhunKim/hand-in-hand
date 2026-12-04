@@ -42,6 +42,7 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - 'What the subtitles missed' episode posts (need the owner's 3–5 scene notes per episode)
 
 ## Done
+- A, 2026-12-04 (owner OK): richer word pages (more/examples/faq + seo) for eonni, hyeong, nuna, daebak, saranghae, aigo, hwaiting, maknae, choeae.
 - A, 2026-12-04 (owner OK to edit words.json): word pages support `more` / `examples` / `faq` (FAQPage JSON-LD); /learn/oppa/ filled (Search Console: 132 impressions, 0 clicks). see-also groups for kpop-concerts-europe-2027 and what-to-buy-in-korea.
 - A, 2026-12-04: photos for all 44 stars on /vote/ (cc-star-*.webp, Commons CC BY / BY-SA, credited in the photo credits list).
 - A, 2026-12-04: /vote/ monthly seasons (API counts per UTC month, returns last month top 3 = hall of fame; countdown on page) + individual star boards male-stars / female-stars (idols + actors, `src/data/stars.json`).
