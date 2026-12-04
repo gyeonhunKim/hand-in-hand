@@ -31,24 +31,25 @@ const voteBoards = [
 const voteItems = Object.fromEntries(voteBoards.map((b) => [b.key, Object.fromEntries(b.list.map((g: any) => [g.id, { n: en ? g.name : g.ko, img: g.photo?.src ?? '', a: g.type ? `star-${g.id}` : g.id }]))]));
 // Traffic comes from K-pop fans: idols, music and "who's in it" drama posts (not filming guides).
 const stars = posts.filter((p: any) => ['idols', 'music'].includes(p.data.category) || (p.data.category === 'dramas' && !/filming-locations|day-trip/.test(slugOf(p)))).slice(0, 6);
-// "New": the newest posts, at most 2 per section, so one busy day in one section can't push everything else off the page.
-const sectionOf = (p: any) => p.data.series === 'europe' ? 'europe' : p.data.category;
-const shown = new Set<any>(stars); const perSec: Record<string, number> = {};
-const latest: any[] = [];
-for (const p of posts) { if (latest.length >= 6) break; if (shown.has(p)) continue; const k = sectionOf(p); if ((perSec[k] ?? 0) >= 2) continue; perSec[k] = (perSec[k] ?? 0) + 1; latest.push(p); shown.add(p); }
-// Shelves: compact lists per section, newest first, skipping posts already shown above.
-const shelf = (f: (p: any) => boolean, n: number) => { const out = posts.filter((p: any) => !shown.has(p) && f(p)).slice(0, n); out.forEach((p: any) => shown.add(p)); return out; };
+// Below the doors: the same four sections, in the same order. Each = newest cards + a compact list, no post twice.
+const shown = new Set<any>(stars);
+const take = (f: (p: any) => boolean, n: number) => { const out = posts.filter((p: any) => !shown.has(p) && f(p)).slice(0, n); out.forEach((p: any) => shown.add(p)); return out; };
+const isTravel = (p: any) => p.data.category === 'travel' && p.data.series !== 'europe';
+const isEurope = (p: any) => p.data.series === 'europe';
+const isLearn = (p: any) => p.data.category === 'learn';
+const full3 = (a: any[]) => a.length >= 3 ? a.slice(0, Math.floor(a.length / 3) * 3) : a;
+const sec = {
+  travel: { cards: take(isTravel, 3), minis: [] as any[] },
+  culture: { cards: stars, minis: full3(take((p) => p.data.category === 'beauty', 3)) },
+  learn: { cards: take(isLearn, 3), minis: [] as any[] },
+  europe: { cards: take(isEurope, 3), minis: [] as any[] },
+};
+sec.travel.minis = full3(take(isTravel, 3)); sec.learn.minis = full3(take(isLearn, 3)); sec.europe.minis = full3(take(isEurope, 3));
 // Our series: a small row of links, so returning readers find each series.
 const seriesDefs = [
   { s: 'idoltrip', icon: '🎒', to: 'idol-trips/' }, { s: 'hot', icon: '🔥', to: 'hot/' }, { s: 'top5', icon: '🏆', to: 'top5/' }, { s: 'local', icon: '🧭', to: 'local/' }, { s: 'europe', icon: '🌍', to: 'from-europe/' },
 ];
 const seriesRow = seriesDefs.map((x) => { const list = posts.filter((p: any) => p.data.series === x.s); return { ...x, n: list.length, name: t.topics[x.s as 'top5'], last: list[0]?.data.title ?? '' }; }).filter((x) => x.n);
-const shelves = [
-  { key: 'travel', title: en ? '🧳 Korea travel' : '🧳 한국 여행', to: 'topics/travel/', items: shelf((p) => p.data.category === 'travel' && p.data.series !== 'europe', 6) },
-  { key: 'learn', title: en ? '📚 Learn Korean' : '📚 한국어', to: 'learn/', items: shelf((p) => p.data.category === 'learn', 6) },
-  { key: 'beauty', title: en ? '💄 K-beauty' : '💄 K-뷰티', to: 'topics/beauty/', items: shelf((p) => p.data.category === 'beauty', 6) },
-  { key: 'europe', title: en ? '🌍 From Europe' : '🌍 유럽에서', to: 'from-europe/', items: shelf((p) => p.data.series === 'europe', 6) },
-].map((s) => ({ ...s, items: s.items.length >= 3 ? s.items.slice(0, Math.floor(s.items.length / 3) * 3) : s.items })).filter((s) => s.items.length);
 // Titles of every page that can receive reactions, so the popular box can label them.
 const index: Record<string, string> = {};
 for (const p of posts) index[href(lang, `posts/${slugOf(p)}/`)] = p.data.title;
@@ -67,8 +68,9 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
   </section>
 
   <nav class="doors" aria-label={en ? 'Main sections' : '주요 메뉴'}>
-    {doors.map((d) => (
+    {doors.map((d, i) => (
       <a class={`door ${d.key}`} href={href(lang, d.to)}>
+        <span class="dnum">0{i + 1}</span>
         <img src={d.img} alt="" loading="eager" width="600" height="400" />
         <span class="shade"></span>
         <span class="dtext"><strong>{d.name}</strong><span>{d.text}</span></span>
@@ -77,27 +79,40 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
   </nav>
   <p class="pcredit">{ktoCredit(doors.map((d) => d.img), lang)}</p>
 
-  {stars.length > 0 && (
-    <section>
-      <div class="shead">
-        <h2>{en ? '💜 K-pop & stars' : '💜 K-pop & 스타'} <a class="see" href={href(lang, 'topics/kpop/')}>{t.seeAll}</a></h2>
-        <a class="votecta" href={href(lang, 'vote/')}>🗳️ {en ? 'Daily fan vote' : '오늘의 최애 투표'} →</a>
-      </div>
-      <div class="vleaders" data-vleaders hidden>
-        <p class="vl-t">{en ? '🏆 No.1 this month (live)' : '🏆 이번 달 1위 (실시간)'}</p>
-        <div class="vl-row">{voteBoards.map((b) => <a class="vl" data-vl={b.key} href={href(lang, 'vote/')} hidden><img alt="" loading="lazy" /><span><small>{b.label}</small><b></b></span></a>)}</div>
-      </div>
-      <script type="application/json" data-vitems set:html={JSON.stringify(voteItems)} />
-      <div class="grid">{stars.map((p) => <PostCard lang={lang} post={p} seen={seenImgs} />)}</div>
-    </section>
-  )}
-
-  {latest.length > 0 && (
-    <section>
-      <h2>{en ? '✨ New on KChingu' : '✨ 새 글'}</h2>
-      <div class="grid">{latest.map((p) => <PostCard lang={lang} post={p} seen={seenImgs} />)}</div>
-    </section>
-  )}
+  {doors.map((d, i) => {
+    const sc = (sec as any)[d.key];
+    if (!sc.cards.length) return null;
+    return (
+      <section class={`dsec ${d.key}`} id={`sec-${d.key}`}>
+        <div class="shead">
+          <h2><span class="num">0{i + 1}</span>{d.name}</h2>
+          <span class="sub">{d.text}</span>
+          {d.key === 'culture' && <a class="votecta" href={href(lang, 'vote/')}>🗳️ {en ? 'Daily fan vote' : '오늘의 최애 투표'} →</a>}
+          <a class="see" href={href(lang, d.to)}>{t.seeAll}</a>
+        </div>
+        {d.key === 'travel' && (
+  <a class="tripcta" href={href(lang, 'my-trip/')}>
+            <span class="ti">✈️</span>
+            <span><strong>{en ? 'Plan your real trip to Korea' : '진짜 한국 여행 계획하기'}</strong><small>{en ? 'Your dates + recent flight prices from your city + your hotel → total cost, festivals on your dates, D-day →' : '날짜 + 내 도시 출발 항공권 가격 + 숙소 → 총경비, 그 기간 축제, D-day →'}</small></span>
+          </a>
+        )}
+        {d.key === 'culture' && (
+          <div class="vleaders" data-vleaders hidden>
+            <p class="vl-t">{en ? '🏆 No.1 this month (live)' : '🏆 이번 달 1위 (실시간)'}</p>
+            <div class="vl-row">{voteBoards.map((b) => <a class="vl" data-vl={b.key} href={href(lang, 'vote/')} hidden><img alt="" loading="lazy" /><span><small>{b.label}</small><b></b></span></a>)}</div>
+          </div>
+        )}
+        <div class="grid">{sc.cards.map((p: any) => <PostCard lang={lang} post={p} seen={seenImgs} />)}</div>
+        {sc.minis.length > 0 && (
+          <>
+            {d.key === 'culture' && <p class="minilabel"><a href={href(lang, 'topics/beauty/')}>💄 {en ? 'K-beauty' : 'K-뷰티'} →</a></p>}
+            <div class="minis">{sc.minis.map((p: any) => <MiniCard lang={lang} post={p} />)}</div>
+          </>
+        )}
+      </section>
+    );
+  })}
+  <script type="application/json" data-vitems set:html={JSON.stringify(voteItems)} />
 
   <section class="popular" data-popular hidden>
     <h2>{t.popular}</h2>
@@ -111,19 +126,6 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
       <div class="srow">{seriesRow.map((x) => <a href={href(lang, x.to)}><b>{x.icon} {x.name}</b><small>{x.last}</small><i>{x.n}{en ? ' posts' : '편'}</i></a>)}</div>
     </section>
   )}
-
-  {shelves.map((sh) => (
-    <section class="shelf">
-      <h2>{sh.title} <a class="see" href={href(lang, sh.to)}>{t.seeAll}</a></h2>
-      {sh.key === 'travel' && (
-  <a class="tripcta" href={href(lang, 'my-trip/')}>
-        <span class="ti">✈️</span>
-        <span><strong>{en ? 'Plan your real trip to Korea' : '진짜 한국 여행 계획하기'}</strong><small>{en ? 'Your dates + recent flight prices from your city + your hotel → total cost, festivals on your dates, D-day →' : '날짜 + 내 도시 출발 항공권 가격 + 숙소 → 총경비, 그 기간 축제, D-day →'}</small></span>
-      </a>
-      )}
-      <div class="minis">{sh.items.map((p) => <MiniCard lang={lang} post={p} />)}</div>
-    </section>
-  ))}
 
   <SpeakScript />
 </Base>
@@ -198,11 +200,20 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
   .dtext span { font-size:.88rem; line-height:1.35; opacity:.92; }
   .pcredit { margin:6px 0 0; font-size:.72rem; color: var(--muted); }
   section h2 { margin-top:34px; }
-  .shead { display:flex; align-items:flex-end; justify-content:space-between; gap:12px; flex-wrap:wrap; margin:34px 0 14px; }
-  .shead h2 { margin:0; }
+  .dsec { margin-top:44px; }
+  .shead { display:flex; align-items:baseline; gap:6px 12px; flex-wrap:wrap; margin:0 0 14px; padding-bottom:10px; border-bottom:1px solid var(--line); }
+  .shead h2 { margin:0; display:flex; align-items:baseline; gap:10px; font-size:1.45rem; }
+  .shead .num { font-size:.85rem; font-weight:800; color: var(--accent); letter-spacing:.04em; font-variant-numeric: tabular-nums; }
+  .shead .sub { color: var(--muted); font-size:.9rem; }
+  .shead .see { margin-left:auto; }
+  .shead .votecta { align-self:center; }
+  .dsec .grid + .minis, .dsec .minilabel + .minis { margin-top:12px; }
+  .minilabel { margin:18px 0 0; font-weight:800; font-size:.95rem; } .minilabel a { color: var(--text); text-decoration:none; } .minilabel a:hover { color: var(--accent); }
+  .dsec .tripcta { margin: 0 0 14px; }
+  .dnum { position:absolute; top:12px; left:14px; z-index:2; font-size:.78rem; font-weight:900; letter-spacing:.06em; color:#fff; background: rgba(0,0,0,.35); backdrop-filter: blur(4px); padding:3px 8px; border-radius:999px; }
+  @media (max-width: 640px) { .shead .sub { display:none; } }
   .votecta { display:inline-flex; align-items:center; gap:4px; padding:8px 14px; border-radius:999px; background: var(--accent-soft); color: var(--accent); font-weight:800; font-size:.9rem; text-decoration:none; transition: background .15s, color .15s; }
   .votecta:hover { background: var(--accent); color:#fff; }
-  .shelf .tripcta { margin: 0 0 12px; }
   .vleaders { margin: 0 0 16px; } .vl-t { margin:0 0 8px; font-weight:800; font-size:.95rem; }
   .vl-row { display:grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap:8px; }
   .vl { display:flex; align-items:center; gap:8px; padding:6px 10px 6px 6px; border-radius:14px; background:#fff; border:1px solid var(--line); text-decoration:none; color:var(--text); }
