@@ -34,7 +34,7 @@ sources:
 <figure class="photo"><img src="/photos/cc-niki-2022.webp" alt="2022년 6월 뮤직뱅크 출근길의 니키" width="900" height="1056" loading="lazy" /><figcaption>2022년 6월 KBS 뮤직뱅크 출근길. 사진: mang2goon / <a href="https://commons.wikimedia.org/wiki/File:NI-KI_(ENHYPEN)_220624.jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>
 
 
-- **일본:** 일본인 멤버라 일본 팬들이 특히 많아요. 엔하이픈은 **첫 일본 4대 돔 투어**를 **도쿄돔(2026년 12월 1\~2일)**에서 열었고, 일본 스포츠지 1면을 장식했어요.
+- **일본:** 일본인 멤버라 일본 팬들이 특히 많아요. 엔하이픈은 **첫 일본 4대 돔 투어**를 <strong>도쿄돔(2026년 12월 1\~2일)</strong>에서 열었고, 일본 스포츠지 1면을 장식했어요.
 - **댄스 영상:** 솔로 무대와 안무 영상이 틱톡·쇼츠에서 빠르게 퍼져요.
 - **함께 자란 서사:** 14살에 합류해 6년 동안 성장하는 걸 지켜본 해외 팬이 많아요.
 

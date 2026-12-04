@@ -11,7 +11,7 @@ sources:
   - { title: "allkpop: NMIXX 첫 월드투어 일정 공개", url: "https://www.allkpop.com/article/2025/12/nmixx-reveals-dates-and-cities-for-their-first-world-tour-episode-1-zero-frontier" }
   - { title: "텐아시아: NMIXX, 마드리드에서 유럽 투어 시작", url: "https://www.tenasia.com/amp/2026031769394" }
 ---
-노래 중간에 장르가 바뀌고, 라이브를 들으면 "이거 진짜 라이브야?" 소리가 나오는 그룹. ITZY 다음 JYP 걸그룹 **엔믹스(NMIXX)**예요. 🎧
+노래 중간에 장르가 바뀌고, 라이브를 들으면 "이거 진짜 라이브야?" 소리가 나오는 그룹. ITZY 다음 JYP 걸그룹 <strong>엔믹스(NMIXX)</strong>예요. 🎧
 
 <figure class="photo"><img src="/photos/cc-grp-nmixx.webp" alt="2023년 4월 무대 위의 엔믹스" width="640" height="381" loading="eager" /><figcaption>2023년 4월의 엔믹스. 사진: K-POPIT 케이팝잇 / <a href="https://commons.wikimedia.org/wiki/File:20230414_NMIXX_(엔믹스).jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></figcaption></figure>
 

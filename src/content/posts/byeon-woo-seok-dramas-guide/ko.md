@@ -10,7 +10,7 @@ sources:
   - { title: "스포츠경향: Byeon Woo-seok will play Santa for fans at year-end", url: "https://sports.khan.co.kr/en/article/202611240820017" }
   - { title: "코리아타임스: 선재 업고 튀어 변우석 인터뷰", url: "https://www.koreatimes.co.kr/amp/entertainment/shows-dramas/20240531/interview-byeon-woo-seok-wins-hearts-with-his-portrayal-of-enduring-love-in-lovely-runner" }
 ---
-2024년, 우산 든 교복 차림의 키 큰 배우가 피드에 계속 떴다면 그게 **변우석**이에요. *선재 업고 튀어*로 '모델 출신 배우'에서 언론이 말하는 **'국민 남친'**이 됐죠. 어디서부터 보면 좋은지, 그 뒤 작품, 이번 달 직접 볼 수 있는 방법까지 정리했어요. 🎬
+2024년, 우산 든 교복 차림의 키 큰 배우가 피드에 계속 떴다면 그게 **변우석**이에요. *선재 업고 튀어*로 '모델 출신 배우'에서 언론이 말하는 <strong>'국민 남친'</strong>이 됐죠. 어디서부터 보면 좋은지, 그 뒤 작품, 이번 달 직접 볼 수 있는 방법까지 정리했어요. 🎬
 
 <figure class="photo"><img src="/photos/cc-star-byeon-woo-seok.webp" alt="2025년 6월 행사에서의 변우석" width="480" height="600" loading="eager" /><figcaption>변우석, 2025년 6월. 사진: K-POPIT 케이팝잇 TV10 / <a href="https://commons.wikimedia.org/wiki/File:250605_Byeon_Woo_Seok_(변우석).jpg" rel="nofollow">위키미디어 공용</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>
 
@@ -47,7 +47,7 @@ sources:
 
 ## 직접 보기: 연말 앙코르 팬미팅
 
-2026 아시아 팬미팅 투어 **'더 시크릿 라이브러리'**는 7월 서울에서 시작해 방콕, 요코하마, 타이베이, 싱가포르, 마닐라, 자카르타, 홍콩을 돌았고, 다시 서울에서 마무리해요.
+2026 아시아 팬미팅 투어 <strong>'더 시크릿 라이브러리'</strong>는 7월 서울에서 시작해 방콕, 요코하마, 타이베이, 싱가포르, 마닐라, 자카르타, 홍콩을 돌았고, 다시 서울에서 마무리해요.
 
 | | |
 |---|---|

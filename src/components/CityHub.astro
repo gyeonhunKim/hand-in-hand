@@ -16,7 +16,7 @@ const { lang, city } = Astro.props; const en = lang !== 'ko';
 const posts = await getPosts(lang);
 const live = new Set(posts.map((p: any) => postSlug(p.id)));
 // Links to posts that aren't published yet are dropped (the sentence stays, the link comes back once the post is live).
-const md = (s: string) => s.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/\s*\[(.+?)\]\((\/[^)]*)\)/g, (_, t, u) => {
+const md = (s: string) => s.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/(^|[^*\w])\*([^*\s][^*]*?)\*(?![*\w])/g, '$1<em>$2</em>').replace(/\s*\[(.+?)\]\((\/[^)]*)\)/g, (_, t, u) => {
   const m = /^\/posts\/([^/]+)\//.exec(u); if (m && !live.has(m[1])) return '';
   return ` <a href="${href(lang, u.replace(/^\//, ''))}">${t}</a>`; });
 

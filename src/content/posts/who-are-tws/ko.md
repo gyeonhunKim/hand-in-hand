@@ -11,7 +11,7 @@ sources:
   - { title: "텐아시아: TWS 두 번째 투어 24/7:FOR:YOU 발표", url: "https://www.tenasia.com/amp/2026050455014" }
   - { title: "스포츠경향: TWS 아시아 투어 성료", url: "https://sports.khan.co.kr/en/article/202610261204007" }
 ---
-밝고 청량한 "소년 팝", 2024년 한국에서 다들 흥얼거린 데뷔곡. 세븐틴 소속사 **플레디스**의 보이그룹 **투어스(TWS)**예요. 💙
+밝고 청량한 "소년 팝", 2024년 한국에서 다들 흥얼거린 데뷔곡. 세븐틴 소속사 **플레디스**의 보이그룹 <strong>투어스(TWS)</strong>예요. 💙
 
 <figure class="photo"><img src="/photos/cc-grp-tws.webp" alt="2024년 2월 뮤직뱅크의 투어스" width="640" height="320" loading="eager" /><figcaption>2024년 2월의 투어스. 사진: TenAsia / <a href="https://commons.wikimedia.org/wiki/File:TWS_at_Music_Bank_20240202.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></figcaption></figure>
 

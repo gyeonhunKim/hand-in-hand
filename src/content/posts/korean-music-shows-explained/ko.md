@@ -38,7 +38,7 @@ thumb: "음방 · 첫 1위"
 ## 서울에서 음방 보기
 - 방청석은 대부분 출연 그룹 **공식 팬클럽**에게 팬카페로 배정돼요.
 - 가끔 **외국인 팬**이나 일반 방청 신청을 받는 프로그램도 있어요. 공식 SNS를 확인하라고 하세요. 👉 [음방 방청 가이드](/ko/posts/how-to-attend-kpop-music-show/)
-- 많은 음방이 **상암동(DMC)**이나 **여의도**에서 녹화돼요. 상암에 가까운 **홍대·마포** 숙소 추천. 👉 [서울 K-팝 콘서트장과 숙소](/ko/posts/seoul-kpop-concert-venues-where-to-stay/)
+- 많은 음방이 <strong>상암동(DMC)</strong>이나 **여의도**에서 녹화돼요. 상암에 가까운 **홍대·마포** 숙소 추천. 👉 [서울 K-팝 콘서트장과 숙소](/ko/posts/seoul-kpop-concert-venues-where-to-stay/)
 - 더 쉬운 코스: 소속사 건물, K-팝 숍과 카페. 👉 [서울 K-팝 성지](/ko/posts/seoul-kpop-places-guide/)
 
 ## 세대 구분

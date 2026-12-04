@@ -11,7 +11,7 @@ sources:
   - { title: "코리아타임스: 베이비몬스터 서울 3회 공연 매진", url: "https://www.koreatimes.co.kr/entertainment/k-pop/20260628/babymonster-wraps-up-3-explosive-nights-of-sold-out-shows-in-seoul-to-kick-off-2nd-world-tour" }
   - { title: "K-Friday: 베이비몬스터 5월 4일 '춤'으로 컴백", url: "https://www.kfriday.net/posts/k-pop/1140" }
 ---
-블랙핑크 이후 YG의 첫 신인 걸그룹, 세 나라 출신 멤버 일곱 명, 묵직한 랩 라인. **베이비몬스터(BABYMONSTER)**예요. 🖤
+블랙핑크 이후 YG의 첫 신인 걸그룹, 세 나라 출신 멤버 일곱 명, 묵직한 랩 라인. <strong>베이비몬스터(BABYMONSTER)</strong>예요. 🖤
 
 <figure class="photo"><img src="/photos/cc-grp-babymonster.webp" alt="2024년 4월 SBS 라디오에 출연한 베이비몬스터" width="640" height="339" loading="eager" /><figcaption>2024년 4월의 베이비몬스터. 사진: SBS Radio / <a href="https://commons.wikimedia.org/wiki/File:BabyMonster_at_SBS_Radio_on_20240428.png">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></figcaption></figure>
 

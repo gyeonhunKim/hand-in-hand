@@ -18,7 +18,7 @@ Ordering K-beauty straight from Korea got a little more expensive in 2026. Here'
 
 ## What changed in the EU
 
-- From **1 July 2026**, the EU's low-value parcel exemption ended, so **customs duty (관세, *gwanse*)** can apply **whatever the order value**.
+- From **1 July 2026**, the EU's low-value parcel exemption ended, so **customs duty (관세, *gwanse*)<strong>can apply</strong>whatever the order value**.
 - **Olive Young Global** now collects EU duties **at checkout**: according to its notice, **€3 per product category (HS code)** for orders from **31 July 2026**. VAT is also added, including on shipping for smaller orders.
 - The final classification and duty are decided by **your country's customs**.
 - **France** also has a **small parcel tax** (since 1 March 2026), charged to the recipient with VAT.

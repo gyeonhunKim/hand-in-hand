@@ -39,10 +39,10 @@ Bright, catchy, a little cheeky, and vocals that hold up live: that's **STAYC** 
 
 ## STAYC in 2024–2026
 
-- **First full album *Metamorphic*** (July 2024), followed by their second world tour, ***Stay Tuned*** (Korea Herald).
-- **Single album *S*** (2025), title track **"BEBE"**.
+- **First full album *Metamorphic*<strong>(July 2024), followed by their second world tour,</strong>*Stay Tuned*** (Korea Herald).
+- **Single album *S*<strong>(2025), title track</strong>"BEBE"**.
 - **Special single *I WANT IT*** (23 July 2025): a summer comeback right after their Oceania tour dates (High Up Entertainment).
-- **6th single album *2:LOVE*** (16 June 2026), title track **"2 L0VE"**, written with a zero. It's a tennis joke: in tennis, zero is "love", so 2:0 is read "two-love" (High Up Entertainment).
+- **6th single album *2:LOVE*<strong>(16 June 2026), title track</strong>"2 L0VE"**, written with a zero. It's a tennis joke: in tennis, zero is "love", so 2:0 is read "two-love" (High Up Entertainment).
 - **Fan-concert tour *STAY CLOSER*** opened in Seoul on 22–23 August 2026; the announced stops also included Manila, Macau, Taipei, Perth, Melbourne and Sydney (allkpop). No European dates were announced. 👉 [K-pop concerts in Europe 2027](/posts/kpop-concerts-europe-2027/)
 
 <div class="localtip">

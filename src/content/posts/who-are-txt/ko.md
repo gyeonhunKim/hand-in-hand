@@ -12,7 +12,7 @@ sources:
   - { title: "JamBase: STEAL THE WIND 2026–2027 투어 일정", url: "https://www.jambase.com/article/tomorrow-x-together-tour-dates-2026-2027" }
   - { title: "Korea Times: 투바투 재계약 발표 (2025)", url: "https://www.koreatimes.co.kr/entertainment/k-pop/20250824/txt-kicks-off-4th-world-tour-in-seoul-with-surprise-bighit-contract-renewal" }
 ---
-몽환적인 콘셉트, 성장 이야기를 담은 노래, 데뷔 때부터 그대로인 다섯 명. **투모로우바이투게더(TXT)**입니다. 핵심만 정리했어요. 🌟
+몽환적인 콘셉트, 성장 이야기를 담은 노래, 데뷔 때부터 그대로인 다섯 명. <strong>투모로우바이투게더(TXT)</strong>입니다. 핵심만 정리했어요. 🌟
 
 <figure class="photo"><img src="/photos/cc-grp-txt.webp" alt="2025년 디올 행사에 참석한 투모로우바이투게더 멤버 5명" width="640" height="427" loading="eager" /><figcaption>2025년 디올 행사의 투바투. 사진: K-POPIT 케이팝잇 / <a href="https://commons.wikimedia.org/wiki/File:Tomorrow_X_Together_at_a_Dior_event_in_2025_01.jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>
 

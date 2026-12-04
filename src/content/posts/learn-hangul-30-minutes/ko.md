@@ -70,4 +70,4 @@ words: ["hangeul", "jaeum", "moeum", "chingu", "daebak"]
 
 </div>
 
-더 하고 싶다면 **[오늘의 한국어 퀴즈](/ko/quiz/)**로 🔥 연속 기록에 도전!
+더 하고 싶다면 <strong>[오늘의 한국어 퀴즈](/ko/quiz/)</strong>로 🔥 연속 기록에 도전!

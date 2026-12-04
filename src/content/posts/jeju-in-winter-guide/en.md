@@ -23,7 +23,7 @@ Jeju in winter surprises people. The coast stays mild while **Hallasan turns whi
 
 ## 1. Pick your own tangerines 🍊
 
-Winter is **tangerine (귤, *gyul*) season**. Many farms around Seogwipo and the south side run picking sessions from around November to January: you get a basket, pick, and take a bag home. Many also have a farm café with tangerine juice. Look for **감귤 따기 체험** (*gamgyul ttagi cheheom*, "tangerine picking"). Prices and dates vary by farm, so check before you go.
+Winter is **tangerine (귤, *gyul*) season<strong>. Many farms around Seogwipo and the south side run picking sessions from around November to January: you get a basket, pick, and take a bag home. Many also have a farm café with tangerine juice. Look for</strong>감귤 따기 체험** (*gamgyul ttagi cheheom*, "tangerine picking"). Prices and dates vary by farm, so check before you go.
 
 ## 2. Camellias in the cold 🌺
 
@@ -41,7 +41,7 @@ The red **camellia (동백, *dongbaek*)** is Jeju's winter flower.
 
 ## 4. The New Year sunrise at Seongsan Ilchulbong 🌅
 
-Koreans love watching the **first sunrise of the year (해돋이, *haedoji*)**, and **Seongsan Ilchulbong** ("Sunrise Peak") is the most famous spot. A sunrise festival is usually held around 31 December–1 January, and it gets very crowded. Check the dates and access rules for this year before you go. More on New Year in Korea: [New Year's Eve in Seoul](/posts/new-years-eve-in-seoul/).
+Koreans love watching the **first sunrise of the year (해돋이, *haedoji*)<strong>, and</strong>Seongsan Ilchulbong** ("Sunrise Peak") is the most famous spot. A sunrise festival is usually held around 31 December–1 January, and it gets very crowded. Check the dates and access rules for this year before you go. More on New Year in Korea: [New Year's Eve in Seoul](/posts/new-years-eve-in-seoul/).
 
 ## 5. Winter food 🍖
 

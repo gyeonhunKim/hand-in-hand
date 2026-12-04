@@ -43,7 +43,7 @@ sources:
 - **키오스크:** 한국 패스트푸드점은 대부분 키오스크 주문, 영어 버튼도 있는 곳이 많아요.
 
 ## 추억 소환
-2021년은 **"Butter"**의 해였고, 2026년엔 **ARIRANG**으로 7명이 돌아왔어요. 👉 [BTS 입문 가이드](/ko/posts/who-are-bts/) · [앨범 이름이 왜 아리랑일까](/ko/posts/bts-arirang-explained/)
+2021년은 <strong>"Butter"</strong>의 해였고, 2026년엔 **ARIRANG**으로 7명이 돌아왔어요. 👉 [BTS 입문 가이드](/ko/posts/who-are-bts/) · [앨범 이름이 왜 아리랑일까](/ko/posts/bts-arirang-explained/)
 
 <div class="yt" data-img="/photos/cc-grp-bts.webp" data-id="WMweEpGlu_U" data-artist="BTS" data-song="Butter · Official MV" data-hue="45"></div>
 

@@ -71,6 +71,6 @@ image: /photos/kto-haeundae-capsule.webp
 
 <div class="kcorner">
 
-부산 **사투리**는 유명해요. 표준어 **뭐 해?**가 부산에서는 **뭐 하노?**가 돼요. 외국인 친구가 부산 사람에게 써 보면 다들 웃을 거예요.
+부산 **사투리**는 유명해요. 표준어 <strong>뭐 해?</strong>가 부산에서는 <strong>뭐 하노?</strong>가 돼요. 외국인 친구가 부산 사람에게 써 보면 다들 웃을 거예요.
 
 </div>

@@ -53,7 +53,7 @@ K-드라마를 보면 꼭 가고 싶어지는 곳, **고깃집**. 🥩 외국인
 ## 예절
 - 보통 **막내**나 잘 굽는 사람이 집게를. 어른이 잡으시면 맡기기.
 - 술은 남에게, 어른께는 두 손 👉 [술자리 예절](/ko/posts/korean-drinking-etiquette/) · [식사 예절](/ko/posts/korean-table-manners/)
-- **저기요!**나 호출벨.
+- <strong>저기요!</strong>나 호출벨.
 - 팁 없음, 나갈 때 카운터 계산. 누가 내냐면… 👉 [누가 계산할까](/ko/posts/culture-clash-who-pays/)
 
 ## 필요한 표현

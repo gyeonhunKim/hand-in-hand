@@ -36,7 +36,7 @@ SNS와 라이브 방송으로 팬과 직접 소통. BTS의 스타디움과 미�
 숏폼으로 먼저 알려지고 다국적 멤버가 많아요. 4세대와 경계는 아직 논쟁 중.
 
 ## 한국 사람에게 세대란
-**"2세대 아이돌"**은 많은 30대에게 "내 학창 시절". 노래방에서 부르는 노래로 나이가 보인다고 외국인 친구에게 알려 주세요.
+<strong>"2세대 아이돌"</strong>은 많은 30대에게 "내 학창 시절". 노래방에서 부르는 노래로 나이가 보인다고 외국인 친구에게 알려 주세요.
 
 ## 한국에서 직접 보려면
 👉 [서울 K-팝 콘서트장과 숙소](/ko/posts/seoul-kpop-concert-venues-where-to-stay/) · [서울 K-팝 성지](/ko/posts/seoul-kpop-places-guide/) · [응원법](/ko/posts/kpop-concert-etiquette-fanchant/)

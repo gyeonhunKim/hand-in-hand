@@ -37,7 +37,7 @@ TWS was PLEDIS's first new boy group since SEVENTEEN debuted in 2015, which is w
 
 ## TWS in 2026
 
-- **5th mini album *NO TRAGEDY*** (April 2026) sold over **1.1 million copies** in its first week, their first million-seller.
+- **5th mini album *NO TRAGEDY*<strong>(April 2026) sold over</strong>1.1 million copies** in its first week, their first million-seller.
 - **24/7:FOR:YOU tour:** opened at KSPO Dome in Seoul on 27–28 June 2026 and travelled to Japan and Southeast Asia (Tenasia, Sports Kyunghyang).
 - More releases followed in the autumn; check PLEDIS's official channels for the latest.
 
