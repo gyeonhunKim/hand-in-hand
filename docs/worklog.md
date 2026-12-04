@@ -42,6 +42,7 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - 'What the subtitles missed' episode posts (need the owner's 3–5 scene notes per episode)
 
 ## Done
+- A, 2026-12-04: new series "hot" (/hot/, 요즘 한국 핫한 것) + homepage series row; first post ai-singer-meomuru-adult-i-dreamed-of.
 - A, 2026-12-04: who-is-blackpink-jisoo, who-is-aespa-winter (+ stars.json post links).
 - A, 2026-12-04: owner kc- photos (Rome, Istanbul) + posts istanbul-layover-europe-to-korea, rome-3-days-first-timer; from-europe gallery.
 - A, 2026-12-04: /my-trip/ real-date trip planner (dates, home airport, Travelpayouts flight fares via /api/flights [needs TRAVELPAYOUTS_TOKEN secret], own hotel price, daily costs, festivals on dates, D-day, share link); linked from home, travel hub, planners, /go/
