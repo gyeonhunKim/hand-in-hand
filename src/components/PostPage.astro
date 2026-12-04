@@ -21,6 +21,7 @@ import LocalPicks from './LocalPicks.astro';
 import TopWeek from './TopWeek.astro';
 import StayBox from './StayBox.astro';
 import { POST_STAYS, STAYS } from '../lib/stays';
+import { ktoCredit } from '../lib/credits';
 import postDeals from '../data/post-deals.json';
 import filmData from '../data/filming.json';
 import { ui, href, AUTHOR, SITE_NAME, type Lang, locale, localCover } from '../i18n/ui';
@@ -30,6 +31,8 @@ interface Props { lang: Lang; post: any }
 const { lang, post } = Astro.props; const t = ui[lang]; const d = post.data;
 // Don't repeat the cover photo at the top when the article already shows it (with its credit) in the body.
 const showHero = d.image && !(post.body ?? '').includes(`src="${d.image}"`);
+// KOGL Type 1 hero photos need a credit; add it unless the post body already credits KTO.
+const heroCredit = showHero && d.image && !/Korea Tourism Organization|한국관광공사/.test(post.body ?? '') ? ktoCredit([d.image], lang) : '';
 const img = localCover(d.image, lang);
 const contentLang = post.id.split('/')[1];
 // Which regions' food & souvenirs to show under the article.
@@ -120,6 +123,7 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [{ ...jsonLdPost, '
       </div>
     </header>
     {showHero && <img class:list={['hero-image', { wide: d.category === 'travel' }]} src={img} alt={d.title} />}
+    {heroCredit && <p class="herocredit">{heroCredit.replace('Photos:', 'Photo:')}</p>}
     {lang === 'en' && <QuickAnswer slug={slug} part="summary" />}
     {place && (
       <aside class="where">
@@ -399,4 +403,5 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [{ ...jsonLdPost, '
   .midbook small { display: block; margin-top: 6px; font-size: .72rem; color: var(--muted); }
   .guidecta { display: flex; align-items: center; gap: 10px; margin: 0 0 18px; padding: 12px 16px; border-radius: 14px; background: #fdecef; border: 1px solid #f6c3cd; color: inherit; text-decoration: none; font-size: 1.3rem; }
   .guidecta span { flex: 1; display: flex; flex-direction: column; font-size: 1rem; } .guidecta small { color: var(--muted); font-size: .82rem; }
+  .herocredit { font-size: .74rem; color: var(--muted); margin: 4px 0 14px; }
 </style>

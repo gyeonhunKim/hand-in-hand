@@ -8,7 +8,7 @@ export const POST_STAYS: Record<string, string[]> = {
   'where-to-stay-in-seoul': ['seoul'], 'seoul-5-day-itinerary': ['seoul'], 'top5-things-to-do-in-seoul': ['seoul'], 'seoul-night-views': ['seoul'],
   'seoul-palaces-guide': ['seoul'], 'seoul-kpop-places-guide': ['seoul'], 'korea-trip-planning-guide': ['seoul', 'busan'], 'korea-7-day-itinerary': ['seoul', 'gyeongju', 'busan'],
   'incheon-airport-to-seoul': ['seoul'], 'solo-travel-korea': ['seoul'], 'best-places-solo-travel-korea': ['seoul', 'busan', 'jeonju', 'gangneung', 'jeju'],
-  'busan-travel-guide': ['busan'], 'where-to-stay-in-busan': ['busan'], 'top5-things-to-do-in-busan': ['busan'], 'jeju-travel-guide': ['jeju'], 'top5-things-to-do-in-jeju': ['jeju'],
+  'busan-travel-guide': ['busan'], 'where-to-stay-in-busan': ['busan'], 'where-to-stay-in-jeju': ['jeju'], 'top5-things-to-do-in-busan': ['busan'], 'jeju-travel-guide': ['jeju'], 'top5-things-to-do-in-jeju': ['jeju'],
   'gyeongju-travel-guide': ['gyeongju'], 'jeonju-travel-guide': ['jeonju'], 'gangneung-sokcho-travel-guide': ['gangneung', 'sokcho'],
   'gangneung-kdrama-day-trip': ['gangneung'], 'suwon-kdrama-day-trip': ['suwon'], 'historical-kdrama-places-korea': ['seoul', 'mungyeong'],
   'goblin-filming-locations': ['gangneung', 'seoul'], 'hometown-cha-cha-cha-filming-locations': ['pohang'], 'when-life-gives-you-tangerines-filming-locations': ['jeju'],
@@ -24,6 +24,6 @@ export const POST_STAYS: Record<string, string[]> = {
   'korean-fried-chicken-chimaek-guide': ['seoul', 'suwon'], 'kdrama-expressions-daebak-jinjja': ['seoul'],
   'korean-bbq-guide': ['seoul', 'jeju'], 'how-to-say-thank-you-in-korean': ['seoul'], 'how-to-say-sorry-in-korean': ['seoul'],
   'top5-korean-cafe-words': ['seoul'], 'korean-valentines-white-day-black-day': ['seoul'], 'korean-birthday-culture': ['seoul'], 'kpop-choreography-words': ['seoul'], 'korean-music-shows-explained': ['seoul'], 'merry-christmas-in-korean': ['seoul'], 'seollal-korean-lunar-new-year': ['seoul'], 'ski-resorts-near-seoul': ['seoul', 'gangneung'], 'nami-island-day-trip': ['seoul'], 'seoul-day-trips': ['seoul', 'suwon'], 'temple-stay-korea-guide': ['seoul', 'gyeongju'], 'korea-bucket-list': ['seoul', 'busan', 'jeju'],
-  'korea-in-february-guide': ['seoul', 'gangneung'], 'kpop-concerts-europe-2027': ['london', 'manchester', 'milan', 'barcelona', 'paris'], 'budapest-christmas-market-guide': ['budapest'], 'budapest-thermal-baths-guide': ['budapest'], 'day-trips-from-budapest': ['budapest'], 'working-in-hungary-guide': ['budapest'], 'korea-in-january-guide': ['seoul', 'gangneung'], 'kpop-december-2026-guide': ['seoul'],
+  'korea-in-february-guide': ['seoul', 'gangneung'], 'korea-in-march-guide': ['jeju', 'busan', 'seoul'], 'kpop-concerts-europe-2027': ['london', 'manchester', 'milan', 'barcelona', 'paris'], 'budapest-christmas-market-guide': ['budapest'], 'budapest-thermal-baths-guide': ['budapest'], 'day-trips-from-budapest': ['budapest'], 'working-in-hungary-guide': ['budapest'], 'korea-in-january-guide': ['seoul', 'gangneung'], 'kpop-december-2026-guide': ['seoul'],
   'top5-cities-to-visit-in-korea': ['seoul', 'busan', 'gyeongju', 'jeonju', 'jeju'], 'korea-cherry-blossom-guide': ['seoul', 'busan'],
 };

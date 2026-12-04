@@ -1770,5 +1770,51 @@
    "ko": "한국 eSIM (Airalo)",
    "link": "https://www.airalo.com/south-korea-esim"
   }
+ ],
+ "where-to-stay-in-jeju": [
+  {
+   "icon": "🏨",
+   "en": "Hotels in Jeju",
+   "ko": "제주 숙소",
+   "link": "https://www.klook.com/en-US/destination/c20544-jeju/3-hotel/"
+  },
+  {
+   "icon": "🚗",
+   "en": "Jeju car rentals (pick up at the airport)",
+   "ko": "제주 렌터카 (공항 픽업)",
+   "link": "https://www.klook.com/en-US/car-rentals/city/20544-jeju-car-rentals/"
+  },
+  {
+   "icon": "🏝️",
+   "en": "Jeju tours & tickets (east / west day tours, Udo)",
+   "ko": "제주 투어·입장권 (동부·서부 일일 투어, 우도)",
+   "link": "https://www.klook.com/en-CA/destination/c20544-jeju/1-things-to-do/"
+  }
+ ],
+ "korea-in-march-guide": [
+  {
+   "icon": "🚄",
+   "en": "KTX & Korail tickets / KORAIL PASS",
+   "ko": "KTX·코레일 승차권 / 코레일 패스",
+   "link": "https://www.klook.com/korea-rail/"
+  },
+  {
+   "icon": "🚗",
+   "en": "Jeju car rentals (pick up at the airport)",
+   "ko": "제주 렌터카 (공항 픽업)",
+   "link": "https://www.klook.com/en-US/car-rentals/city/20544-jeju-car-rentals/"
+  },
+  {
+   "icon": "🎫",
+   "en": "Visit Busan Pass (24h / 48h / BIG3 / BIG5)",
+   "ko": "비짓부산패스 (24시간·48시간·BIG3·BIG5)",
+   "link": "https://www.klook.com/activity/81576-visit-busan-pass/"
+  },
+  {
+   "icon": "📶",
+   "en": "Korea eSIM (Airalo)",
+   "ko": "한국 eSIM (Airalo)",
+   "link": "https://www.airalo.com/south-korea-esim"
+  }
  ]
 }
