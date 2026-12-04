@@ -82,3 +82,5 @@ K-pop의 정문이 있다면 그건 **방탄소년단**이에요. 해외 친구�
 </div>
 
 *공식 발표와 주요 언론 기준이에요. 최신 소식은 BTS 공식 채널에서 확인하세요.*
+
+BTS 더 보기: [BTS 세트 추억](/ko/posts/bts-meal-mcdonalds-throwback/) · [BTS와 군대](/ko/posts/bts-military-service-explained/)
