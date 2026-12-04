@@ -18,7 +18,7 @@ sources:
 - 타이틀곡은 **"SWIM"**. 대부분 영어 가사에 한국어 랩과 전통 *아리랑* 선율을 새롭게 넣었어요.
 - 같은 이름의 월드투어 **ARIRANG**은 4월 **고양종합운동장**에서 시작해 2027년까지 이어져요.
 
-<a class="yt" href="https://www.youtube.com/results?search_query=BTS+%28%EB%B0%A9%ED%83%84%EC%86%8C%EB%85%84%EB%8B%A8%29+%27SWIM%27+Official+MV+HYBE+LABELS" data-artist="BTS" data-song="SWIM (공식 뮤직비디오)" data-hue="270"></a>
+<div class="yt" data-img="/photos/cc-grp-bts.webp" data-id="b4iVv91Z6lY" data-artist="BTS" data-song="SWIM (공식 뮤직비디오)" data-hue="270"></div>
 
 ## 아리랑이 뭐냐고 물으면
 **아리랑**은 한국에서 가장 유명한 민요예요. 한국 사람이라면 누구나 부를 수 있고, 하나가 아니라 정선아리랑, 진도아리랑, 밀양아리랑처럼 지역마다 자기 아리랑이 있어요. 유네스코 인류무형문화유산이기도 하고요.
@@ -54,3 +54,5 @@ sources:
 </div>
 
 *앨범 제목에 대한 한국 팬의 생각이에요. 투어 일정은 바뀔 수 있으니 공식 채널에서 확인하세요.*
+
+BTS 더 보기: [BTS 입문 가이드](/ko/posts/who-are-bts/) · [BTS 성지순례](/ko/posts/bts-places-in-korea-army-guide/) · [BTS 노래 제목 속 한국어](/ko/posts/learn-korean-with-bts-songs/)

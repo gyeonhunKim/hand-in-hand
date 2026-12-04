@@ -17,7 +17,7 @@ When BTS announced that their first album as seven after military service would 
 - The lead single is **"SWIM"**, mostly in English, with Korean rap verses and a reworked piece of the traditional *Arirang* melody.
 - Their world tour, also called **ARIRANG**, opened at **Goyang Stadium** near Seoul in April and runs into 2027.
 
-<a class="yt" href="https://www.youtube.com/results?search_query=BTS+%28%EB%B0%A9%ED%83%84%EC%86%8C%EB%85%84%EB%8B%A8%29+%27SWIM%27+Official+MV+HYBE+LABELS" data-artist="BTS" data-song="SWIM (official MV)" data-hue="270"></a>
+<div class="yt" data-img="/photos/cc-grp-bts.webp" data-id="b4iVv91Z6lY" data-artist="BTS" data-song="SWIM (official MV)" data-hue="270"></div>
 
 ## So what is Arirang?
 **Arirang** (아리랑) is Korea's best-known folk song. Every Korean can sing it, and there isn't just one: almost every region has its own version, like Jeongseon Arirang, Jindo Arirang and Miryang Arirang. UNESCO lists it as Intangible Cultural Heritage.
@@ -53,3 +53,5 @@ Sing along with the most famous line: **아리랑 아리랑 아라리요** (*ari
 </div>
 
 *This is a Korean fan's view of the album title. Tour dates change: check BTS's official channels.*
+
+More BTS: [Who are BTS? Beginner guide](/posts/who-are-bts/) · [BTS places in Korea](/posts/bts-places-in-korea-army-guide/) · [Learn Korean with BTS song titles](/posts/learn-korean-with-bts-songs/)

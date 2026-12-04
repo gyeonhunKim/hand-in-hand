@@ -1910,5 +1910,33 @@
    "ko": "서울 숙소 비교",
    "link": "https://www.klook.com/en-US/destination/c13-seoul/3-hotel/"
   }
+ ],
+ "bts-places-in-korea-army-guide": [
+  {
+   "icon": "🏔️",
+   "en": "Gangwon (Gangneung, Sokcho) tours",
+   "ko": "강원도(강릉·속초) 투어",
+   "link": "https://www.klook.com/en-US/destination/c156-gangwon-do/"
+  },
+  {
+   "icon": "🚄",
+   "en": "KTX & Korail tickets / KORAIL PASS",
+   "ko": "KTX·코레일 승차권 / 코레일 패스",
+   "link": "https://www.klook.com/korea-rail/"
+  }
+ ],
+ "who-are-bts": [
+  {
+   "icon": "🎟️",
+   "en": "Seoul tours & day trips",
+   "ko": "서울 투어·근교 당일치기",
+   "link": "https://www.klook.com/en-US/destination/c13-seoul/1001-tours/"
+  },
+  {
+   "icon": "🎫",
+   "en": "Discover Seoul Pass (Lotte World, N Tower & more)",
+   "ko": "디스커버 서울 패스 (롯데월드·N서울타워 등)",
+   "link": "https://www.klook.com/en-US/activity/3819-discover-seoul-pass-seoul/"
+  }
  ]
 }

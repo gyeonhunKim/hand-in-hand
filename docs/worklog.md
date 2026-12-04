@@ -42,6 +42,7 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - 'What the subtitles missed' episode posts (need the owner's 3–5 scene notes per episode)
 
 ## Done
+- A, 2026-12-04: BTS pack: who-are-bts, bts-places-in-korea-army-guide, learn-korean-with-bts-songs (EN+KO); SWIM embeds fixed (b4iVv91Z6lY); idol-groups bts post link.
 - A, 2026-12-04: posts how-to-attend-kpop-music-show, kpop-birthday-cafe-guide, kpop-photocard-guide (EN+KO), deals, stays, cross-links.
 - A, 2026-12-04: post unique-things-about-korea (EN+KO), linked from things-europeans-find-strange-in-korea.
 - A, 2026-12-04: post korean-fashion-shopping-budget (EN+KO), deals, stays.
