@@ -42,6 +42,7 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - 'What the subtitles missed' episode posts (need the owner's 3–5 scene notes per episode)
 
 ## Done
+- A, 2026-12-04: who-are-tws, who-are-boynextdoor (EN/KO, sourced, official MVs via oEmbed); idol-groups post links.
 - A, 2026-12-04: where-to-stay-in-jeju, korea-in-march-guide (EN/KO); PostPage auto-credits KTO hero photos when the body has no credit (fixed 9 posts).
 - A, 2026-12-04: stats: views per visitor tracked (today), visitors >60 pages/day capped as likely bots, admin "Visitors by pages viewed" card.
 - A, 2026-12-04: refreshed kpop-concerts-europe-2027 (JUSTB Feb 2027, BABYMONSTER Europe TBA) and what-to-buy-in-korea (where-to-shop table, FAQ, links).
