@@ -3,6 +3,7 @@ title: "BLACKPINK in 2026: Deadline, Their Biggest Tour and 10 Years Together (a
 description: "BLACKPINK released the Deadline mini album in February 2026 after their biggest world tour yet, and turned 10 in August. A Korean explains the year, why Koreans are proud of all four, and where to start."
 category: idols
 sticker: flag
+image: /photos/cc-grp-blackpink.webp
 pubDate: 2026-12-05T09:00:00Z
 words: [comeback, daesang]
 sources:
@@ -12,6 +13,8 @@ sources:
   - { title: "Soompi: ROSÉ and JENNIE among the 2026 iHeartRadio Music Awards winners", url: "https://www.soompi.com/article/1828296wpp/rose-jennie-huntr-x-stray-kids-j-hope-jimin-jungkook-and-cortis-win-at-2026-iheartradio-music-awards" }
 ---
 2026 was a big year for **BLACKPINK** and for **BLINKs** (their fans): the end of their biggest world tour, a new mini album, and the group's **10th anniversary**. Here's the year, from a Korean point of view. 🖤💗
+
+<figure class="photo"><img src="/photos/cc-grp-blackpink.webp" alt="BLACKPINK" width="640" height="396" loading="eager" /><figcaption>BLACKPINK, 2024. Photo: 티비텐 TV10 / <a href="https://commons.wikimedia.org/wiki/File:Blackpink_Pink_Carpet_Event_4.jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>
 
 ## The year in short
 - **The Deadline World Tour** started in July 2025 and finished on **26 January 2026** at **Kai Tak Stadium in Hong Kong**. Forbes counted **81 shows** on three continents and more than **2 million** fans, including two sold-out nights at SoFi Stadium in Los Angeles.

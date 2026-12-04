@@ -3,6 +3,7 @@ title: "세븐틴 민규 군 복무: 언제 돌아올까, 기다리는 동안 �
 description: "외국인 캐럿에게 설명하는 세븐틴 민규: 2026년 9월 10일 사회복무요원 복무 시작, 소집해제 예상 시기, 에스쿱스X민규 유닛, 세븐틴 멤버별 군 복무 현황, 한국 팬들의 기다리는 법."
 category: idols
 sticker: cat/party
+image: /photos/cc-star-mingyu.webp
 pubDate: 2026-12-03T12:20:00Z
 sources:
   - { title: "스포츠경향: 승관·도겸 10월 26일 입대, 민규 대체복무", url: "https://sports.khan.co.kr/en/article/202608101049017" }
@@ -11,6 +12,8 @@ sources:
   - { title: "Wikipedia: S.Coups X Mingyu", url: "https://en.wikipedia.org/wiki/S.Coups_X_Mingyu" }
 ---
 그룹 콘텐츠에서 민규가 안 보여서 궁금한 외국인 캐럿에게, 공식 발표 기준으로 차분하게 정리했어요. 💎
+
+<figure class="photo"><img src="/photos/cc-star-mingyu.webp" alt="Mingyu" width="480" height="581" loading="eager" /><figcaption>민규, 2024년. 사진: SEVENTEEN / <a href="https://commons.wikimedia.org/wiki/File:Mingyu_Bvlgari.png" rel="nofollow">위키미디어 공용</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>
 
 ## 민규는 지금?
 

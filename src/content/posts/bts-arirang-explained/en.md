@@ -3,6 +3,7 @@ title: "Why BTS Called Their Comeback Album ARIRANG: What the Title Means to Kor
 description: "BTS came back as seven with ARIRANG in March 2026. A Korean explains what Arirang means, why the title moved Korean fans, the Korean words fans used all year (완전체, 전역, 군백기) and where to start."
 category: idols
 sticker: hanguk
+image: /photos/cc-grp-bts.webp
 pubDate: 2026-12-03T08:30:00Z
 words: [comeback, choeae, maknae]
 sources:
@@ -11,6 +12,8 @@ sources:
   - { title: "UNESCO: Arirang, lyrical folk song in the Republic of Korea", url: "https://ich.unesco.org/en/RL/arirang-lyrical-folk-song-in-the-republic-of-korea-00445" }
 ---
 When BTS announced that their first album as seven after military service would be called **ARIRANG**, Korean fans got emotional before hearing a single note. To a Korean, that one word carries a lot. Here's why. 💜
+
+<figure class="photo"><img src="/photos/cc-grp-bts.webp" alt="BTS" width="640" height="589" loading="eager" /><figcaption>BTS, 2022. Photo: Samsung Saudi Arabia / <a href="https://commons.wikimedia.org/wiki/File:BTS_for_Samsung_Galaxy,_2022.jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>
 
 ## The comeback in short
 - After all seven members finished their **military service in June 2025**, BTS released their **5th studio album, ARIRANG, on 20 March 2026**.

@@ -3,6 +3,7 @@ title: "SEVENTEEN's Mingyu: Military Service, When He's Back, and What to Watch 
 description: "A Korean explains SEVENTEEN's Mingyu (민규): his military service as a social service agent from 10 September 2026, when he's expected back, the S.COUPS X MINGYU unit, where SEVENTEEN stands now and how fans support members who are serving."
 category: idols
 sticker: cat/party
+image: /photos/cc-star-mingyu.webp
 pubDate: 2026-12-03T12:20:00Z
 sources:
   - { title: "Sports Kyunghyang: Seungkwan and Dino to enlist on October 26; Mingyu to perform alternative service", url: "https://sports.khan.co.kr/en/article/202608101049017" }
@@ -11,6 +12,8 @@ sources:
   - { title: "Wikipedia: S.Coups X Mingyu", url: "https://en.wikipedia.org/wiki/S.Coups_X_Mingyu" }
 ---
 If you're a Carat (SEVENTEEN fan) who's just noticed Mingyu missing from group content, here's the calm, official version of what's going on and when to expect him back. 💎
+
+<figure class="photo"><img src="/photos/cc-star-mingyu.webp" alt="Mingyu" width="480" height="581" loading="eager" /><figcaption>Mingyu, 2024. Photo: SEVENTEEN / <a href="https://commons.wikimedia.org/wiki/File:Mingyu_Bvlgari.png" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>
 
 ## Where is Mingyu?
 

@@ -3,6 +3,7 @@ title: "아일릿 원희는 누구? 부산 출신 멤버, 외국인 친구에게
 description: "외국인 친구에게 아일릿 원희를 소개한다면: 프로필, 'Magnetic' 데뷔, 미니 5집 BREAK EVEN, PRESS START♥ 앙코르 일본 공연, 차쥐뿔, 고향 부산, 팬 용어."
 category: idols
 sticker: cat/party
+image: /photos/cc-star-wonhee.webp
 pubDate: 2026-12-03T12:20:00Z
 sources:
   - { title: "Wikipedia: Illit", url: "https://en.wikipedia.org/wiki/Illit" }
@@ -11,6 +12,8 @@ sources:
   - { title: "allkpop: 차린건 쥐뿔도 없지만 종영", url: "https://www.allkpop.com/article/2026/09/lee-young-jis-nothing-much-prepared-ends-after-four-years-with-100-million-krw74000-usd-donation" }
 ---
 아일릿은 2024년 **'Magnetic'** 한 곡으로 터졌어요. 그 뒤 해외 팬들 사이에서 표정과 리액션으로 팬 영상에 끝없이 등장하는 멤버가 **원희**예요. 🧲💗
+
+<figure class="photo"><img src="/photos/cc-star-wonhee.webp" alt="Wonhee" width="437" height="640" loading="eager" /><figcaption>원희, 2026년. 사진: K-POPIT 케이팝잇 / <a href="https://commons.wikimedia.org/wiki/File:2605206_ILLIT_WONHEE_CHANEL_Photo_Call_6.jpg" rel="nofollow">위키미디어 공용</a>, <a href="https://creativecommons.org/licenses/by/4.0/" rel="nofollow">CC BY 4.0</a></figcaption></figure>
 
 ## 프로필
 

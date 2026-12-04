@@ -3,6 +3,7 @@ title: "외국인 블링크에게 설명하는 블랙핑크의 2026년: 데드�
 description: "역대 최대 월드투어를 마치고 2026년 2월 미니앨범 Deadline을 낸 블랙핑크, 그리고 8월 데뷔 10주년. 외국인 팬에게 블랙핑크의 한 해와 한국 사람들이 네 멤버를 자랑스러워하는 이유를 설명해 주세요."
 category: idols
 sticker: flag
+image: /photos/cc-grp-blackpink.webp
 pubDate: 2026-12-05T09:00:00Z
 words: [comeback, daesang]
 sources:
@@ -13,6 +14,8 @@ sources:
 ---
 
 2026년은 **블랙핑크**와 **블링크**에게 큰 해였어요. 역대 최대 월드투어의 마무리, 새 미니앨범, 그리고 **데뷔 10주년**. 외국인 블링크에게 이렇게 정리해 주세요. 🖤💗
+
+<figure class="photo"><img src="/photos/cc-grp-blackpink.webp" alt="BLACKPINK" width="640" height="396" loading="eager" /><figcaption>블랙핑크, 2024년. 사진: 티비텐 TV10 / <a href="https://commons.wikimedia.org/wiki/File:Blackpink_Pink_Carpet_Event_4.jpg" rel="nofollow">위키미디어 공용</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>
 
 ## 한눈에 보는 한 해
 - **데드라인 월드투어**는 2025년 7월에 시작해 **2026년 1월 26일 홍콩 카이탁 스타디움**에서 끝났어요. 포브스 집계로 세 대륙 **81회 공연**, **200만 명** 이상. 로스앤젤레스 소파이 스타디움 이틀 연속 매진도 있었어요.

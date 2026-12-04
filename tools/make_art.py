@@ -185,5 +185,111 @@ def rain_umbrella():
     save(im, 'art-rain-umbrella')
 
 
+def tickets(name, top, bottom, accent, seed):
+    """Concert tickets scattered on a table (no names, no logos)."""
+    r = random.Random(seed); im = grad(top, bottom)
+    im = glow(im, lambda d: d.ellipse([200, 100, 1000, 700], fill=tuple(int(v * .5) for v in accent)), 160, 1.0)
+    for i in range(9):
+        tw, th = 360, 150; t = Image.new('RGBA', (tw, th), (0, 0, 0, 0)); td = ImageDraw.Draw(t)
+        base = [(255, 250, 240), accent, (255, 255, 255)][i % 3]
+        td.rounded_rectangle([0, 0, tw, th], 16, fill=base)
+        td.line([(tw - 100, 12), (tw - 100, th - 12)], fill=(200, 190, 180), width=3)
+        for k in range(5): td.rectangle([24, 30 + k * 20, 24 + r.randint(80, 200), 38 + k * 20], fill=tuple(max(0, v - 90) for v in base))
+        for k in range(10): td.rectangle([tw - 80 + (k % 2) * 30, 22 + k * 11, tw - 60 + (k % 2) * 30, 28 + k * 11], fill=(40, 40, 50))
+        t = t.rotate(r.randint(-35, 35), expand=True)
+        sh = Image.new('RGBA', t.size, (0, 0, 0, 0)); sh.putalpha(t.split()[3].point(lambda v: v // 3)); sh = sh.filter(ImageFilter.GaussianBlur(10))
+        x, y = r.randint(-60, W - 260), r.randint(-40, H - 160)
+        im.paste(sh, (x + 10, y + 14), sh); im.paste(t, (x, y), t)
+    save(im, name)
+
+
+def confetti_stage():
+    r = random.Random(11); im = grad((40, 10, 30), (12, 6, 24))
+    im = glow(im, lambda d: d.ellipse([300, 380, 900, 900], fill=(255, 190, 90)), 120, 1.3)
+    d = ImageDraw.Draw(im); d.polygon([(380, 640), (820, 640), (760, 560), (440, 560)], fill=(60, 30, 50))
+    im = glow(im, lambda dd: dd.polygon([(580, 330), (620, 330), (650, 560), (550, 560)], fill=(255, 210, 110)), 6, 1.4)   # trophy-ish beam
+    d = ImageDraw.Draw(im)
+    cols = [(255, 210, 90), (255, 110, 160), (140, 200, 255), (255, 255, 255)]
+    for _ in range(420):
+        x, y, s = r.randint(0, W), r.randint(0, H), r.randint(4, 11); c = r.choice(cols); a = r.random() * 3
+        d.polygon([(x, y), (x + s * 2, y + a), (x + s * 2 - a, y + s), (x - a, y + s)], fill=c)
+    save(im, 'art-confetti-stage')
+
+
+def album_stack():
+    r = random.Random(12); im = grad((250, 240, 230), (236, 222, 214)); d = ImageDraw.Draw(im)
+    pal = [(255, 120, 150), (120, 140, 255), (110, 210, 180), (255, 200, 90), (190, 130, 255), (60, 60, 80)]
+    for i in range(7):                # album cases leaning in a row
+        x = 90 + i * 150; h = r.randint(380, 470); c = pal[i % len(pal)]
+        d.rectangle([x, 700 - h, x + 130, 700], fill=c); d.rectangle([x + 8, 700 - h + 8, x + 122, 700 - 8], outline=(255, 255, 255), width=3)
+        d.ellipse([x + 35, 700 - h // 2 - 30, x + 95, 700 - h // 2 + 30], outline=(255, 255, 255), width=4)
+    d.rectangle([0, 700, W, H], fill=(200, 180, 168))
+    d.ellipse([820, 520, 1160, 860], fill=(25, 25, 30)); d.ellipse([960, 660, 1020, 720], fill=(255, 120, 150))   # vinyl
+    for k in range(6): d.ellipse([840 + k * 12, 540 + k * 12, 1140 - k * 12, 840 - k * 12], outline=(50, 50, 58), width=2)
+    save(im, 'art-album-stack')
+
+
+def hearts():
+    r = random.Random(13); im = grad((255, 228, 238), (255, 204, 222)); d = ImageDraw.Draw(im)
+    def heart(x, y, s, c):
+        d.ellipse([x - s, y - s, x, y], fill=c); d.ellipse([x, y - s, x + s, y], fill=c); d.polygon([(x - s, y - s / 2 + 2), (x + s, y - s / 2 + 2), (x, y + s)], fill=c)
+    for _ in range(60): heart(r.randint(0, W), r.randint(0, H), r.randint(14, 60), r.choice([(255, 150, 185), (255, 255, 255), (255, 110, 150), (255, 190, 210)]))
+    heart(600, 420, 170, (240, 60, 110))
+    save(im, 'art-hearts')
+
+
+def calendar():
+    r = random.Random(14); im = grad((230, 238, 255), (210, 222, 250)); d = ImageDraw.Draw(im)
+    d.rounded_rectangle([250, 110, 950, 720], 30, fill=(255, 255, 255)); d.rounded_rectangle([250, 110, 950, 220], 30, fill=(90, 100, 230)); d.rectangle([250, 180, 950, 220], fill=(90, 100, 230))
+    for k in (380, 820): d.rounded_rectangle([k - 12, 80, k + 12, 150], 10, fill=(60, 60, 80))
+    marks = [(255, 110, 150), (255, 200, 80), (110, 200, 170)]
+    for row in range(5):
+        for col in range(7):
+            x, y = 285 + col * 92, 250 + row * 92
+            d.rounded_rectangle([x, y, x + 78, y + 78], 12, fill=(240, 242, 250))
+            if r.random() < .22: d.ellipse([x + 20, y + 20, x + 58, y + 58], fill=r.choice(marks))
+    save(im, 'art-calendar')
+
+
+def dance_floor():
+    r = random.Random(15); im = grad((16, 10, 36), (6, 4, 16)); d = ImageDraw.Draw(im)
+    for gx in range(-6, 20):          # perspective LED floor
+        for gy in range(8):
+            y0 = 380 + gy ** 1.6 * 14; y1 = 380 + (gy + 1) ** 1.6 * 14; sc0 = .3 + gy * .12; sc1 = .3 + (gy + 1) * .12
+            x0 = 600 + (gx * 90 - 600) * sc0; x1 = 600 + ((gx + 1) * 90 - 600) * sc0; x2 = 600 + ((gx + 1) * 90 - 600) * sc1; x3 = 600 + (gx * 90 - 600) * sc1
+            v = r.random(); c = (int(60 + 190 * v), int(40 + 60 * (1 - v)), int(150 + 100 * (1 - v))) if (gx + gy) % 2 else (20, 16, 40)
+            d.polygon([(x0, y0), (x1, y0), (x2, y1), (x3, y1)], fill=c)
+    im = glow(im, lambda dd: [dd.line([(x, 0), (600 + (x - 600) * 2, 380)], fill=(160, 120, 255), width=8) for x in (300, 600, 900)], 20)
+    save(im, 'art-dance-floor')
+
+
+def talk_show():
+    r = random.Random(16); im = grad((255, 238, 214), (250, 214, 190)); d = ImageDraw.Draw(im)
+    d.rounded_rectangle([140, 140, 640, 420], 40, fill=(255, 255, 255)); d.polygon([(260, 410), (330, 410), (230, 500)], fill=(255, 255, 255))
+    d.rounded_rectangle([560, 300, 1060, 560], 40, fill=(255, 120, 140)); d.polygon([(930, 550), (990, 550), (1020, 640)], fill=(255, 120, 140))
+    for k in range(3): d.ellipse([290 + k * 80, 255, 330 + k * 80, 295], fill=(60, 60, 80))
+    for k in range(3): d.ellipse([720 + k * 80, 410, 760 + k * 80, 450], fill=(255, 255, 255))
+    d.rounded_rectangle([90, 520, 150, 700], 28, fill=(50, 50, 60)); d.rectangle([115, 700, 125, H], fill=(50, 50, 60))   # microphone
+    save(im, 'art-talk-show')
+
+
+def film_reel():
+    r = random.Random(17); im = grad((14, 14, 22), (34, 24, 44)); d = ImageDraw.Draw(im)
+    im = glow(im, lambda dd: dd.polygon([(1200, 0), (1200, 120), (0, 800), (0, 560)], fill=(255, 230, 170)), 60, .6)   # projector light
+    d = ImageDraw.Draw(im)
+    for cx, cy, rad in ((380, 380, 230), (860, 300, 160)):
+        d.ellipse([cx - rad, cy - rad, cx + rad, cy + rad], fill=(70, 70, 82)); d.ellipse([cx - 30, cy - 30, cx + 30, cy + 30], fill=(30, 30, 38))
+        for k in range(6):
+            import math as m; a = k * m.pi / 3; ox, oy = cx + m.cos(a) * rad * .55, cy + m.sin(a) * rad * .55
+            d.ellipse([ox - rad * .2, oy - rad * .2, ox + rad * .2, oy + rad * .2], fill=(30, 30, 38))
+    d.rectangle([0, 640, W, 720], fill=(20, 20, 26))
+    for x in range(0, W, 46): d.rectangle([x + 8, 652, x + 30, 668], fill=(200, 200, 210)); d.rectangle([x + 8, 692, x + 30, 708], fill=(200, 200, 210))
+    save(im, 'art-film-reel')
+
+
 if __name__ == '__main__':
-    for fn in (lightstick_ocean, music_stage, seoul_rooftop, convenience_store, han_river, noraebang, photocards, rain_umbrella): fn()
+    for fn in (lightstick_ocean, music_stage, seoul_rooftop, convenience_store, han_river, noraebang, photocards, rain_umbrella,
+               confetti_stage, album_stack, hearts, calendar, dance_floor, talk_show, film_reel): fn()
+    tickets('art-tickets-blue', (16, 24, 60), (30, 50, 110), (120, 170, 255), 21)
+    tickets('art-tickets-orange', (60, 24, 16), (110, 50, 30), (255, 170, 90), 22)
+    tickets('art-tickets-green', (14, 50, 40), (30, 96, 80), (130, 230, 180), 23)

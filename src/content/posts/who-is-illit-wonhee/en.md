@@ -3,6 +3,7 @@ title: "Who Is ILLIT's Wonhee? The Busan-Born Member Fans Can't Stop Clipping"
 description: "ILLIT's Wonhee (원희) explained by a Korean: her profile, ILLIT's 'Magnetic' debut, the BREAK EVEN mini album, the PRESS START♥ encore in Japan, No Prepare, her hometown Busan and the Korean fan words you need."
 category: idols
 sticker: cat/party
+image: /photos/cc-star-wonhee.webp
 pubDate: 2026-12-03T12:20:00Z
 sources:
   - { title: "Wikipedia: Illit", url: "https://en.wikipedia.org/wiki/Illit" }
@@ -11,6 +12,8 @@ sources:
   - { title: "allkpop: Nothing Much Prepared ends after four years", url: "https://www.allkpop.com/article/2026/09/lee-young-jis-nothing-much-prepared-ends-after-four-years-with-100-million-krw74000-usd-donation" }
 ---
 ILLIT exploded in 2024 with one song, **"Magnetic"**. Since then, international fans have picked their favourites, and **Wonhee** (원희) is the member whose expressions and reactions end up in endless fan edits. Here's who she is. 🧲💗
+
+<figure class="photo"><img src="/photos/cc-star-wonhee.webp" alt="Wonhee" width="437" height="640" loading="eager" /><figcaption>Wonhee, 2026. Photo: K-POPIT 케이팝잇 / <a href="https://commons.wikimedia.org/wiki/File:2605206_ILLIT_WONHEE_CHANEL_Photo_Call_6.jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/" rel="nofollow">CC BY 4.0</a></figcaption></figure>
 
 ## The quick profile
 

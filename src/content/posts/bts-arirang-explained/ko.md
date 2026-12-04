@@ -3,6 +3,7 @@ title: "방탄소년단 컴백 앨범이 왜 'ARIRANG'일까: 외국인 아미�
 description: "2026년 3월, 일곱 명이 다시 모인 방탄소년단의 ARIRANG. 외국인 팬에게 아리랑이 한국 사람에게 어떤 의미인지, 그 제목에 한국 팬들이 왜 울컥했는지, 1년 내내 쓴 팬 용어(완전체, 전역, 군백기)를 설명해 주세요."
 category: idols
 sticker: hanguk
+image: /photos/cc-grp-bts.webp
 pubDate: 2026-12-03T08:30:00Z
 words: [comeback, choeae, maknae]
 sources:
@@ -12,6 +13,8 @@ sources:
 ---
 
 방탄소년단이 군 복무 후 일곱 명이 다시 모인 첫 앨범 제목을 **ARIRANG**이라고 발표했을 때, 한국 팬들은 노래를 듣기도 전에 울컥했어요. 한국 사람에게 이 한 단어에는 많은 게 담겨 있으니까요. 외국인 아미에게 이렇게 설명해 주세요. 💜
+
+<figure class="photo"><img src="/photos/cc-grp-bts.webp" alt="BTS" width="640" height="589" loading="eager" /><figcaption>방탄소년단, 2022년. 사진: Samsung Saudi Arabia / <a href="https://commons.wikimedia.org/wiki/File:BTS_for_Samsung_Galaxy,_2022.jpg" rel="nofollow">위키미디어 공용</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>
 
 ## 컴백 한눈에
 - 일곱 멤버 모두 **2025년 6월 군 복무를 마친 뒤**, **2026년 3월 20일 정규 5집 ARIRANG**을 발매했어요.
