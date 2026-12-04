@@ -6,7 +6,7 @@ series: idoltrip
 sticker: cat/suitcase
 thumb: "연고지 · 산 따라 남해"
 image: /photos/us-namhae-boriam.webp
-pubDate: 2026-12-04T18:40:00Z
+pubDate: 2026-12-04T18:20:00Z
 sources:
   - { title: "Marie Claire Korea: 연고지 시즌2 (ATEEZ San & Seonghwa in Namhae, TWS Shinyu in Yesan)", url: "https://www.marieclairekorea.com/?p=574404" }
   - { title: "SBS Star: ATEEZ San shows his love for hometown Namhae (donation & spring event)", url: "https://sbsstar.net/article/N1008057208/ateez-san-shows-his-love-for-hometown-namhae-with-generous-donation-spring-event-participation" }
