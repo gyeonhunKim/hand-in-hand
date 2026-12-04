@@ -42,6 +42,7 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - 'What the subtitles missed' episode posts (need the owner's 3–5 scene notes per episode)
 
 ## Done
+- A, 2026-12-04: post who-are-stayc (EN+KO), idol-groups post link.
 - A, 2026-12-04: post seoul-cherry-blossom-spots (EN+KO), deals, stays, linked from korea-cherry-blossom-guide.
 - A, 2026-12-04: hungary-notes-learning-english-abroad (owner experience: Big Ssam challenge, Duolingo, Praktika; Speak/Malhaeboca/Properly not for them; AI less pressure).
 - A, 2026-12-04: who-are-tws, who-are-boynextdoor (EN/KO, sourced, official MVs via oEmbed); idol-groups post links.
