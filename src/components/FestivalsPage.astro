@@ -1,4 +1,5 @@
 ---
+import { mk } from '../i18n/tr';
 /**
  * "Festivals in Korea" page: what's on now and coming up, from the Korea Tourism Organization's TourAPI.
  * Data: src/data/festivals.json, refreshed on every deploy by tools/fetch_festivals.py (needs the TOURAPI_KEY secret).
@@ -9,14 +10,14 @@ import Base from '../layouts/Base.astro';
 import { href, type Lang } from '../i18n/ui';
 import data from '../data/festivals.json';
 interface Props { lang: Lang }
-const { lang } = Astro.props; const en = lang !== 'ko';
+const { lang } = Astro.props; const en = lang !== 'ko'; const tx = mk(lang);
 type F = { id: string; title: string; addr: string; start: string; end: string; img: string; imgType?: string };
 const kogl = (t?: string) => { const n = (t ?? '').replace(/\D/g, '') || '1'; return en ? `KOGL Type ${n}` : `공공누리 제${n}유형`; };
-const list: F[] = ((data as any)[en ? 'en' : 'ko'] ?? []) as F[];
+const list: F[] = ((data as any)[tx('en', 'ko')] ?? []) as F[];
 const kst = new Date(Date.now() + 9 * 3600_000).toISOString().slice(0, 10);
 const now = list.filter((f) => f.start <= kst && f.end >= kst);
 const soon = list.filter((f) => f.start > kst);
-const fmt = (d: string) => new Date(d + 'T00:00:00Z').toLocaleDateString(en ? 'en-GB' : 'ko-KR', { day: 'numeric', month: 'short', timeZone: 'UTC' });
+const fmt = (d: string) => new Date(d + 'T00:00:00Z').toLocaleDateString(tx('en-GB', 'ko-KR'), { day: 'numeric', month: 'short', timeZone: 'UTC' });
 const range = (f: F) => (f.start === f.end ? fmt(f.start) : `${fmt(f.start)} – ${fmt(f.end)}`);
 const updated = (data as any).updated ? String((data as any).updated).slice(0, 10) : '';
 const L = en ? {
@@ -51,16 +52,16 @@ const L = en ? {
               <p class="fd">{range(f)}</p>
               <h3>{f.title}</h3>
               {f.addr && <p class="fa">📍 {f.addr}</p>}
-              <span class="more">{f.img ? (en ? '📷 Photo & details' : '📷 사진·상세') : (en ? 'Details' : '상세')}</span>
+              <span class="more">{f.img ? (tx('📷 Photo & details', '📷 사진·상세')) : (tx('Details', '상세'))}</span>
             </summary>
             <div class="fx">
               {f.img && (
                 <figure>
                   <img src={f.img} alt={f.title} loading="lazy" referrerpolicy="no-referrer" />
-                  <figcaption>{en ? 'Photo: Korea Tourism Organization' : '사진: 한국관광공사'} ({kogl(f.imgType)})</figcaption>
+                  <figcaption>{tx('Photo: Korea Tourism Organization', '사진: 한국관광공사')} ({kogl(f.imgType)})</figcaption>
                 </figure>
               )}
-              <p class="small"><a href={`https://map.naver.com/p/search/${encodeURIComponent(f.title)}`} target="_blank" rel="noopener">{en ? 'Open in Naver Map →' : '네이버 지도에서 보기 →'}</a></p>
+              <p class="small"><a href={`https://map.naver.com/p/search/${encodeURIComponent(f.title)}`} target="_blank" rel="noopener">{tx('Open in Naver Map →', '네이버 지도에서 보기 →')}</a></p>
             </div>
           </details>
         ))}
@@ -70,7 +71,7 @@ const L = en ? {
   <aside class="fcta">
     <a href="https://www.klook.com/en-US/destination/co1010-south-korea/" target="_blank" rel="sponsored noopener">🎟️ {L.cta}</a>
     <a href={href(lang, 'trip-planner/')}>{L.planner}</a>
-    <p class="small muted">{en ? 'Ad · Affiliate link' : '광고 · 제휴 링크'}</p>
+    <p class="small muted">{tx('Ad · Affiliate link', '광고 · 제휴 링크')}</p>
   </aside>
   <p class="small muted">{L.note}</p>
   <p class="small muted">{L.credit}{updated && ` · ${L.updatedL} ${updated}`}</p>

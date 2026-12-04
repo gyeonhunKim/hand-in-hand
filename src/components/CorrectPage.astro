@@ -1,10 +1,21 @@
 ---
+import { mk } from '../i18n/tr';
 // "Check my Korean": learners send a short Korean text, a native Korean checks it (with an AI first draft).
 import Base from '../layouts/Base.astro';
 import { href, type Lang } from '../i18n/ui';
 interface Props { lang: Lang }
-const { lang } = Astro.props; const en = lang !== 'ko';
-const T = en ? {
+const { lang } = Astro.props; const en = lang !== 'ko'; const tx = mk(lang);
+const TJA = {
+  title: '韓国語添削：ネイティブの韓国人が無料で直します',
+  h1: '韓国語添削 ✍️',
+  lead: '韓国語で数文書いてみてください（日記、韓国の友だちへのメッセージ、宿題…）。直した文、もっと自然な言い方、短い説明をお返しします。無料です。',
+  how: ['無料添削は1日1回。韓国語で600文字まで書けます。', 'AIが最初の下書きをつくり、ネイティブの韓国人（私）ができるときに確認します。', '添削結果はマイKChinguに保存されます（メールを残せばメールでもお知らせ）。'],
+  name: 'お名前（任意）', email: 'メール（任意：できあがったらお知らせします）', text: '韓国語の文章', textPh: '예: 저는 한국어를 공부하고 있어요. 어제 친구를 만났어요…',
+  q: '質問はありますか？（任意）', qPh: '例：ここは 친구를？それとも 친구가？', consent: '添削の作成と送信のため、文章とメールが最大60日間保存されることに同意します（プライバシーページ参照）。',
+  send: '添削を頼む', sending: '送信中…', okTitle: '受け付けました！🎉', okText: '添削結果はこの非公開リンクに表示され、マイKChinguにも保存されます:',
+  errors: { korean: '韓国語（ハングル）で書いてください。', email: 'メールアドレスを確認してください。', length: '5〜600文字で書いてください。', limit: '無料添削は1日1回です。また明日どうぞ！', network: '送信できませんでした。もう一度お試しください。' },
+};
+const T = lang === 'ja' ? TJA : en ? {
   title: 'Check my Korean: free corrections by a native Korean',
   h1: 'Check my Korean ✍️',
   lead: 'Write a few Korean sentences (a diary, a message to a Korean friend, homework…). You get it back corrected, with a more natural version and short explanations. Free.',
@@ -29,7 +40,7 @@ const T = en ? {
     <h1>{T.h1}</h1>
     <p class="lead">{T.lead}</p>
     <ol class="how">{T.how.map((s) => <li>{s}</li>)}</ol>
-    <p class="fan"><a href={href(lang, 'fan-korean/')}>{en ? '💌 Writing to your idol? Fan letters, fansign lines and Weverse messages → Fan Korean check' : '💌 최애에게 쓰는 글이라면? 팬레터·팬싸 멘트·위버스 메시지 → 덕질 한국어 첨삭'}</a></p>
+    <p class="fan"><a href={href(lang, 'fan-korean/')}>{tx('💌 Writing to your idol? Fan letters, fansign lines and Weverse messages → Fan Korean check', '💌 최애에게 쓰는 글이라면? 팬레터·팬싸 멘트·위버스 메시지 → 덕질 한국어 첨삭')}</a></p>
   </section>
   <form id="cform" class="box">
     <label>{T.text}<textarea name="text" rows="7" maxlength="600" required placeholder={T.textPh} lang="ko"></textarea><small class="count">0 / 600</small></label>
@@ -53,7 +64,7 @@ const T = en ? {
   const who = document.createElement('p'); who.className = 'who'; f.prepend(who);
   const meTok = () => { try { return localStorage.getItem('kchingu-me-token'); } catch { return null; } };
   const showWho = () => { const n = (() => { try { return localStorage.getItem('kchingu-me-name'); } catch { return ''; } })();
-    who.textContent = meTok() ? (lang === 'ko' ? `✓ ${n} 님으로 보내요` : `✓ Sending as ${n}`) : (lang === 'ko' ? '🔒 보내려면 구글 로그인이 필요해요 (무료, 실명 대신 랜덤 닉네임).' : '🔒 Sending needs a free Google sign-in (random nickname, never your real name).'); };
+    who.textContent = meTok() ? (lang === 'ko' ? `✓ ${n} 님으로 보내요` : lang === 'ja' ? `✓ ${n} さんとして送ります` : `✓ Sending as ${n}`) : (lang === 'ko' ? '🔒 보내려면 구글 로그인이 필요해요 (무료, 실명 대신 랜덤 닉네임).' : lang === 'ja' ? '🔒 送るには無料のGoogleログインが必要です（本名ではなくランダムなニックネーム）。' : '🔒 Sending needs a free Google sign-in (random nickname, never your real name).'); };
   showWho();
   async function ensureSignedIn() {
     if (meTok()) return true;
@@ -65,7 +76,7 @@ const T = en ? {
   if (sp.get('text')) { ta.value = sp.get('text').slice(0, 600); count.textContent = `${ta.value.length} / 600`; }
   if (sp.get('q')) f.querySelector('[name=question]').value = sp.get('q').slice(0, 300);
   const bonus = sp.get('bonus') === '1';
-  if (bonus) { const p = document.createElement('p'); p.className = 'bonus'; p.textContent = lang === 'ko' ? '👑 최상 퀴즈 통과 보너스: 오늘은 무료 첨삭을 1번 더 보낼 수 있어요!' : '👑 Expert quiz bonus: you can send one extra free correction today!'; f.prepend(p); }
+  if (bonus) { const p = document.createElement('p'); p.className = 'bonus'; p.textContent = lang === 'ko' ? '👑 최상 퀴즈 통과 보너스: 오늘은 무료 첨삭을 1번 더 보낼 수 있어요!' : lang === 'ja' ? '👑 上級クイズ合格ボーナス：今日はもう1回無料で添削を頼めます！' : '👑 Expert quiz bonus: you can send one extra free correction today!'; f.prepend(p); }
   f.addEventListener('submit', async (e) => {
     e.preventDefault(); err.textContent = '';
     if (!(await ensureSignedIn())) return;

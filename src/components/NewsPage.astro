@@ -1,20 +1,21 @@
 ---
+import { mk } from '../i18n/tr';
 import Base from '../layouts/Base.astro';
 import NewsList from './NewsList.astro';
 import NewsKorean from './NewsKorean.astro';
 import { href, type Lang, locale } from '../i18n/ui';
 import { newsDays, type NewsDay } from '../lib/news';
 interface Props { lang: Lang; day?: NewsDay }
-const { lang, day } = Astro.props; const en = lang !== 'ko';
+const { lang, day } = Astro.props; const en = lang !== 'ko'; const tx = mk(lang);
 const fmt = (d: string) => new Date(d + 'T12:00:00Z').toLocaleDateString(locale(lang), { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
 const title = day
   ? (en ? `K-News, ${fmt(day.date)}: K-drama & K-pop headlines + Korean words` : `${fmt(day.date)} K-뉴스: 연예 헤드라인과 한국어 단어`)
-  : (en ? 'K-News: latest K-drama, K-pop & Korea headlines' : 'K-뉴스: 오늘의 K-드라마, K-pop, 한국 소식');
+  : (tx('K-News: latest K-drama, K-pop & Korea headlines', 'K-뉴스: 오늘의 K-드라마, K-pop, 한국 소식'));
 const lead = en
   ? 'Headlines from Korean and K-entertainment news sites, collected automatically every day, plus the Korean words you need to read them. Click a headline to read the full story on the original site.'
   : '한국 연예·문화 뉴스 헤드라인을 매일 자동으로 모으고, 읽는 데 필요한 한국어 단어를 붙여요. 제목을 누르면 원문 기사로 이동해요.';
 const days = newsDays().filter((d) => d.date !== day?.date).slice(0, 14);
-const main = day ? (en ? day.en : day.ko) : undefined;
+const main = day ? (tx(day.en, day.ko)) : undefined;
 ---
 <Base lang={lang} title={title} description={lead} altPath={day ? `news/${day.date}/` : 'news/'} noindex>
   <h1>{title}</h1>
@@ -23,7 +24,7 @@ const main = day ? (en ? day.en : day.ko) : undefined;
   <NewsKorean lang={lang} items={day?.ko} limit={day ? 15 : 8} />
   {days.length > 0 && (
     <section>
-      <h2>{en ? 'Past days' : '지난 뉴스'}</h2>
+      <h2>{tx('Past days', '지난 뉴스')}</h2>
       <ul class="days">{days.map((d) => <li><a href={href(lang, `news/${d.date}/`)}>{fmt(d.date)}</a></li>)}</ul>
     </section>
   )}

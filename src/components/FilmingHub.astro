@@ -1,4 +1,5 @@
 ---
+import { mk } from '../i18n/tr';
 // K-drama filming locations hub: map with a pin per drama, key-art cards linking to each guide.
 import Base from '../layouts/Base.astro';
 import map from '../data/korea-map.json';
@@ -6,7 +7,7 @@ import films from '../data/filming.json';
 import { href, type Lang, localCover } from '../i18n/ui';
 import { getPosts } from '../lib/posts';
 interface Props { lang: Lang }
-const { lang } = Astro.props; const en = lang !== 'ko';
+const { lang } = Astro.props; const en = lang !== 'ko'; const tx = mk(lang);
 const live = new Set((await getPosts(lang)).map((p) => p.id.split('/')[0]));
 const list = films.filter((f) => live.has(f.guide));
 const P = (lat: number, lon: number) => [(lon - map.minlon) * map.kx * map.scale, (map.maxlat - lat) * map.scale];
@@ -20,20 +21,20 @@ const callouts = groups.filter((g) => g.length > 1).map((g) => {
   const cols = 2, bw = 30, bx = Math.max(16, cx - 150), by = Math.max(40, cy - 70);
   return { cx, cy, bx, by, w: cols * bw + 14, h: Math.ceil(g.length / cols) * bw + 34, items: g.map((p, i) => ({ ...p, px: bx + 22 + (i % cols) * bw, py: by + 40 + Math.floor(i / cols) * bw })) };
 });
-const SEOUL = en ? 'Seoul' : '서울';
-const title = en ? 'K-Drama Filming Locations in Korea: Map & Guides' : 'K-드라마 촬영지 지도: 실제 장소와 가는 법';
-const lead = en ? 'Where your favourite K-dramas were really filmed, how to get there and what a Korean would tell you before you go.' : '좋아하는 K-드라마가 실제로 촬영된 곳, 가는 법, 그리고 한국인이 미리 알려 주는 팁까지.';
+const SEOUL = tx('Seoul', '서울');
+const title = tx('K-Drama Filming Locations in Korea: Map & Guides', 'K-드라마 촬영지 지도: 실제 장소와 가는 법');
+const lead = tx('Where your favourite K-dramas were really filmed, how to get there and what a Korean would tell you before you go.', '좋아하는 K-드라마가 실제로 촬영된 곳, 가는 법, 그리고 한국인이 미리 알려 주는 팁까지.');
 ---
 <Base lang={lang} title={title} description={lead} altPath="filming-locations/">
   <section class="fhero">
-    <p class="k"><span>K</span> {en ? 'K-DRAMA TRIPS' : 'K-드라마 여행'}</p>
-    <h1>{en ? 'Visit the real K-drama locations' : '드라마 속 그곳, 진짜로 가 보기'}</h1>
+    <p class="k"><span>K</span> {tx('K-DRAMA TRIPS', 'K-드라마 여행')}</p>
+    <h1>{tx('Visit the real K-drama locations', '드라마 속 그곳, 진짜로 가 보기')}</h1>
     <p>{lead}</p>
-    <a class="plan-btn" href={href(lang, 'trip-planner/')}>🗺️ {en ? 'Plan my K-drama trip →' : '내 드라마 여행 일정 짜기 →'}</a>
+    <a class="plan-btn" href={href(lang, 'trip-planner/')}>🗺️ {tx('Plan my K-drama trip →', '내 드라마 여행 일정 짜기 →')}</a>
   </section>
 
   <section class="fmap">
-    <svg viewBox={`0 0 ${map.w} ${map.h}`} role="img" aria-label={en ? 'Map of K-drama filming locations' : 'K-드라마 촬영지 지도'}>
+    <svg viewBox={`0 0 ${map.w} ${map.h}`} role="img" aria-label={tx('Map of K-drama filming locations', 'K-드라마 촬영지 지도')}>
       <rect width={map.w} height={map.h} fill="#0f0f16" rx="18" />
       <g class="land">{map.paths.map((d: string) => <path d={d} />)}</g>
       {callouts.map((c) => (
@@ -59,36 +60,36 @@ const lead = en ? 'Where your favourite K-dramas were really filmed, how to get 
     </svg>
     <ol class="legend">
       {pins.map((p) => (
-        <li><a href={href(lang, `posts/${p.guide}/`)}><b style={`background:hsl(${p.hue} 75% 55%)`}>{p.n}</b><span><strong>{en ? p.en : p.ko}</strong><small>{en ? p.region_en : p.region_ko}</small></span></a></li>
+        <li><a href={href(lang, `posts/${p.guide}/`)}><b style={`background:hsl(${p.hue} 75% 55%)`}>{p.n}</b><span><strong>{tx(p.en, p.ko)}</strong><small>{en ? p.region_en : p.region_ko}</small></span></a></li>
       ))}
     </ol>
   </section>
 
   <section>
-    <h2>{en ? 'Filming location guides' : '촬영지 가이드'}</h2>
+    <h2>{tx('Filming location guides', '촬영지 가이드')}</h2>
     <div class="cards">
       {list.map((f) => (
         <a class="card" href={href(lang, `posts/${f.guide}/`)}>
-          <span class="pic"><img src={localCover(f.photo, lang)} alt="" loading="lazy" width="1200" height="630" />{!f.photo.startsWith('/covers/') && <img class="ka" src={`/covers/title-${f.review}${en ? '' : '-ko'}.jpg`} alt="" loading="lazy" width="1200" height="630" />}</span>
+          <span class="pic"><img src={localCover(f.photo, lang)} alt="" loading="lazy" width="1200" height="630" />{!f.photo.startsWith('/covers/') && <img class="ka" src={`/covers/title-${f.review}${tx('', '-ko')}.jpg`} alt="" loading="lazy" width="1200" height="630" />}</span>
           <span class="body">
-            <small>{en ? f.region_en : f.region_ko} · {f.spots.length} {en ? 'spots' : '곳'}</small>
-            <strong>{en ? f.en : f.ko}</strong>
+            <small>{en ? f.region_en : f.region_ko} · {f.spots.length} {tx('spots', '곳')}</small>
+            <strong>{tx(f.en, f.ko)}</strong>
             <span>{en ? f.intro_en : f.intro_ko}</span>
           </span>
         </a>
       ))}
     </div>
-    <a class="eu" href={href(lang, 'posts/kdrama-filming-locations-europe/')}>🇪🇺 {en ? 'Live in Europe? Crash Landing on You and Queen of Tears were filmed in Switzerland and Germany →' : '유럽에 산다면? 사랑의 불시착은 스위스, 눈물의 여왕은 독일에서 찍었어요 →'}</a>
-    <p class="credit">{en ? 'Location photos: Korea Tourism Organization (KOGL Type 1). Title art: KChingu.' : '촬영지 사진: 한국관광공사 (공공누리 제1유형). 타이틀 아트: KChingu.'}</p>
+    <a class="eu" href={href(lang, 'posts/kdrama-filming-locations-europe/')}>🇪🇺 {tx('Live in Europe? Crash Landing on You and Queen of Tears were filmed in Switzerland and Germany →', '유럽에 산다면? 사랑의 불시착은 스위스, 눈물의 여왕은 독일에서 찍었어요 →')}</a>
+    <p class="credit">{tx('Location photos: Korea Tourism Organization (KOGL Type 1). Title art: KChingu.', '촬영지 사진: 한국관광공사 (공공누리 제1유형). 타이틀 아트: KChingu.')}</p>
   </section>
 
   <section class="tips">
-    <h2>{en ? 'Before you go: a Korean’s tips' : '가기 전에: 한국인의 팁'}</h2>
+    <h2>{tx('Before you go: a Korean’s tips', '가기 전에: 한국인의 팁')}</h2>
     <ul>
-      <li>{en ? 'Many locations are homes, schools or shops. Take photos from the street, keep your voice down and buy something if you go inside.' : '촬영지 상당수가 주택, 학교, 가게예요. 길에서 사진 찍고, 조용히, 안에 들어가면 뭐라도 하나 사세요.'}</li>
-      <li>{en ? 'Weekday mornings are the quietest. Famous spots get photo queues on weekends.' : '평일 오전이 가장 한적해요. 유명한 곳은 주말에 사진 줄이 생겨요.'}</li>
-      <li>{en ? 'Combine locations by region: Gangneung (Goblin + Twenty-Five Twenty-One), Pohang (Hometown Cha-Cha-Cha), Jeju (Tangerines).' : '지역별로 묶으세요: 강릉(도깨비 + 스물다섯 스물하나), 포항(갯마을 차차차), 제주(폭싹 속았수다).'}</li>
-      <li>{en ? 'Check addresses on Naver Map or Kakao Map: Google Maps won’t give walking directions in Korea.' : '주소는 네이버 지도나 카카오맵으로 확인하세요. 구글 지도는 한국에서 도보 길찾기가 안 돼요.'}</li>
+      <li>{tx('Many locations are homes, schools or shops. Take photos from the street, keep your voice down and buy something if you go inside.', '촬영지 상당수가 주택, 학교, 가게예요. 길에서 사진 찍고, 조용히, 안에 들어가면 뭐라도 하나 사세요.')}</li>
+      <li>{tx('Weekday mornings are the quietest. Famous spots get photo queues on weekends.', '평일 오전이 가장 한적해요. 유명한 곳은 주말에 사진 줄이 생겨요.')}</li>
+      <li>{tx('Combine locations by region: Gangneung (Goblin + Twenty-Five Twenty-One), Pohang (Hometown Cha-Cha-Cha), Jeju (Tangerines).', '지역별로 묶으세요: 강릉(도깨비 + 스물다섯 스물하나), 포항(갯마을 차차차), 제주(폭싹 속았수다).')}</li>
+      <li>{tx('Check addresses on Naver Map or Kakao Map: Google Maps won’t give walking directions in Korea.', '주소는 네이버 지도나 카카오맵으로 확인하세요. 구글 지도는 한국에서 도보 길찾기가 안 돼요.')}</li>
     </ul>
   </section>
 </Base>

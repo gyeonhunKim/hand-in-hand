@@ -1,4 +1,5 @@
 ---
+import { mk } from '../i18n/tr';
 import Base from '../layouts/Base.astro';
 import PostCard from './PostCard.astro';
 import MiniCard from './MiniCard.astro';
@@ -10,24 +11,23 @@ import { listPosts } from '../lib/posts';
 import { getTitles } from '../lib/titles';
 import { ktoCredit } from '../lib/credits';
 interface Props { lang: Lang }
-const { lang } = Astro.props; const t = ui[lang]; const en = lang !== 'ko'; const ja = lang === 'ja';
-const J = (e: string, k: string, j: string) => ja ? j : en ? e : k;
+const { lang } = Astro.props; const t = ui[lang]; const en = lang !== 'ko'; const tx = mk(lang); const ja = lang === 'ja';
 const posts = await listPosts(lang);
 const slugOf = (p: any) => p.id.split('/')[0];
 // Four doors, in the owner's order. Photos: KTO KOGL Type 1, our own art-* illustration, the owner's kc-* photo.
 const P = (n: string) => `/photos/${n}.webp`;
 const doors = [
-  { key: 'travel', to: 'topics/travel/', img: P('kto-bukchon-roofs'), name: J('Korea Travel', '한국 여행', '韓国旅行'), text: J('Seoul, Busan, Jeju and K-drama spots', '서울 · 부산 · 제주, 드라마 촬영지', 'ソウル・釜山・済州、ドラマのロケ地') },
-  { key: 'culture', to: 'topics/kpop/', img: P('art-lightstick-ocean'), name: J('K-Culture', 'K-컬처', 'Kカルチャー'), text: J('K-pop, idols and the stars of new dramas', 'K-pop, 아이돌, 드라마 속 배우', 'K-POP、アイドル、話題のドラマの俳優') },
-  { key: 'learn', to: 'learn/', img: P('art-noraebang'), name: J('Learn Korean', '한국어', '韓国語'), text: J('The words Koreans really use', '한국인이 진짜 쓰는 말', '韓国人が本当に使う言葉') },
-  { key: 'europe', to: 'from-europe/', img: P('kc-budapest-chain-bridge'), name: J('My Life in Europe', '나의 유럽 생활', 'ヨーロッパ暮らし'), text: J('A Korean living in Budapest', '부다페스트 사는 한국인', 'ブダペスト在住の韓国人') },
+  { key: 'travel', to: 'topics/travel/', img: P('kto-bukchon-roofs'), name: tx('Korea Travel', '한국 여행'), text: tx('Seoul, Busan, Jeju and K-drama spots', '서울 · 부산 · 제주, 드라마 촬영지') },
+  { key: 'culture', to: 'topics/kpop/', img: P('art-lightstick-ocean'), name: tx('K-Culture', 'K-컬처'), text: tx('K-pop, idols and the stars of new dramas', 'K-pop, 아이돌, 드라마 속 배우') },
+  { key: 'learn', to: 'learn/', img: P('art-noraebang'), name: tx('Learn Korean', '한국어'), text: tx('The words Koreans really use', '한국인이 진짜 쓰는 말') },
+  { key: 'europe', to: 'from-europe/', img: P('kc-budapest-chain-bridge'), name: tx('My Life in Europe', '나의 유럽 생활'), text: tx('A Korean living in Budapest', '부다페스트 사는 한국인') },
 ];
 // Live "this month's no.1" strip: names + photos for every vote item, filled from /api/votes on the client.
 const voteBoards = [
-  { key: 'boy-groups', label: J('Boy group', '보이그룹', 'ボーイズグループ'), list: (groupsData as any)['boy-groups'] },
-  { key: 'girl-groups', label: J('Girl group', '걸그룹', 'ガールズグループ'), list: (groupsData as any)['girl-groups'] },
-  { key: 'male-stars', label: J('Male star', '남자 스타', '男性スター'), list: (starsData as any)['male-stars'] },
-  { key: 'female-stars', label: J('Female star', '여자 스타', '女性スター'), list: (starsData as any)['female-stars'] },
+  { key: 'boy-groups', label: tx('Boy group', '보이그룹'), list: (groupsData as any)['boy-groups'] },
+  { key: 'girl-groups', label: tx('Girl group', '걸그룹'), list: (groupsData as any)['girl-groups'] },
+  { key: 'male-stars', label: tx('Male star', '남자 스타'), list: (starsData as any)['male-stars'] },
+  { key: 'female-stars', label: tx('Female star', '여자 스타'), list: (starsData as any)['female-stars'] },
 ];
 const voteItems = Object.fromEntries(voteBoards.map((b) => [b.key, Object.fromEntries(b.list.map((g: any) => [g.id, { n: en ? g.name : g.ko, img: g.photo?.src ?? '', a: g.type ? `star-${g.id}` : g.id }]))]));
 // Traffic comes from K-pop fans: idols, music and "who's in it" drama posts (not filming guides).
@@ -65,10 +65,10 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
 ] }}>
   <section class="hero">
     <h1>{ja ? <>K-POP、韓国旅行、韓国語。<span class="nw">韓国人の友だち</span>が教えます</> : en ? <>Your Korean friend for <span class="nw">K-pop, Korea</span> &amp; Korean</> : <>K-pop, 한국 여행, 한국어. <span class="nw">한국인 친구가</span> 알려 줄게요</>}</h1>
-    <p class="lead">{J('From a Korean living in Hungary 🇭🇺 Pick where you want to start.', '🇭🇺 헝가리 사는 한국인이 만들어요. 어디서 시작할지 골라 보세요.', 'ハンガリー在住の韓国人がつくっています 🇭🇺 気になるところから始めてください。')}</p>
+    <p class="lead">{tx('From a Korean living in Hungary 🇭🇺 Pick where you want to start.', '🇭🇺 헝가리 사는 한국인이 만들어요. 어디서 시작할지 골라 보세요.')}</p>
   </section>
 
-  <nav class="doors" aria-label={J('Main sections', '주요 메뉴', 'メインメニュー')}>
+  <nav class="doors" aria-label={tx('Main sections', '주요 메뉴')}>
     {doors.map((d, i) => (
       <a class={`door ${d.key}`} href={href(lang, d.to)}>
         <span class="dnum">0{i + 1}</span>
@@ -88,25 +88,25 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
         <div class="shead">
           <h2><span class="num">0{i + 1}</span>{d.name}</h2>
           <span class="sub">{d.text}</span>
-          {d.key === 'culture' && <a class="votecta" href={href(lang, 'vote/')}>🗳️ {J('Daily fan vote', '오늘의 최애 투표', '今日の推し投票')} →</a>}
+          {d.key === 'culture' && <a class="votecta" href={href(lang, 'vote/')}>🗳️ {tx('Daily fan vote', '오늘의 최애 투표')} →</a>}
           <a class="see" href={href(lang, d.to)}>{t.seeAll}</a>
         </div>
         {d.key === 'travel' && (
   <a class="tripcta" href={href(lang, 'my-trip/')}>
             <span class="ti">✈️</span>
-            <span><strong>{J('Plan your real trip to Korea', '진짜 한국 여행 계획하기', 'リアルな韓国旅行プランをつくる')}</strong><small>{J('Your dates + recent flight prices from your city + your hotel → total cost, festivals on your dates, D-day →', '날짜 + 내 도시 출발 항공권 가격 + 숙소 → 총경비, 그 기간 축제, D-day →', '日程＋出発都市からの最近の航空券価格＋ホテル → 総額、その期間のお祭り、D-day →')}</small></span>
+            <span><strong>{tx('Plan your real trip to Korea', '진짜 한국 여행 계획하기')}</strong><small>{tx('Your dates + recent flight prices from your city + your hotel → total cost, festivals on your dates, D-day →', '날짜 + 내 도시 출발 항공권 가격 + 숙소 → 총경비, 그 기간 축제, D-day →')}</small></span>
           </a>
         )}
         {d.key === 'culture' && (
           <div class="vleaders" data-vleaders hidden>
-            <p class="vl-t">{J('🏆 No.1 this month (live)', '🏆 이번 달 1위 (실시간)', '🏆 今月の1位（リアルタイム）')}</p>
+            <p class="vl-t">{tx('🏆 No.1 this month (live)', '🏆 이번 달 1위 (실시간)')}</p>
             <div class="vl-row">{voteBoards.map((b) => <a class="vl" data-vl={b.key} href={href(lang, 'vote/')} hidden><img alt="" loading="lazy" /><span><small>{b.label}</small><b></b></span></a>)}</div>
           </div>
         )}
         <div class="grid">{sc.cards.map((p: any) => <PostCard lang={lang} post={p} seen={seenImgs} />)}</div>
         {sc.minis.length > 0 && (
           <>
-            {d.key === 'culture' && <p class="minilabel"><a href={href(lang, 'topics/beauty/')}>💄 {J('K-beauty', 'K-뷰티', '韓国コスメ')} →</a></p>}
+            {d.key === 'culture' && <p class="minilabel"><a href={href(lang, 'topics/beauty/')}>💄 {tx('K-beauty', 'K-뷰티')} →</a></p>}
             <div class="minis">{sc.minis.map((p: any) => <MiniCard lang={lang} post={p} />)}</div>
           </>
         )}
@@ -123,8 +123,8 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
 
   {seriesRow.length > 0 && (
     <section class="series">
-      <h2>{J('📚 Our series', '📚 KChingu 시리즈', '📚 KChinguのシリーズ')}</h2>
-      <div class="srow">{seriesRow.map((x) => <a href={href(lang, x.to)}><b>{x.icon} {x.name}</b><small>{x.last}</small><i>{x.n}{J(' posts', '편', '本')}</i></a>)}</div>
+      <h2>{tx('📚 Our series', '📚 KChingu 시리즈')}</h2>
+      <div class="srow">{seriesRow.map((x) => <a href={href(lang, x.to)}><b>{x.icon} {x.name}</b><small>{x.last}</small><i>{x.n}{tx(' posts', '편')}</i></a>)}</div>
     </section>
   )}
 

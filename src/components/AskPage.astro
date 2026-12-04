@@ -8,9 +8,17 @@ const topics: [string, string, string][] = [
   ['travel', '✈️ Korea travel', '✈️ 한국 여행'], ['korean', '🗣️ Korean language', '🗣️ 한국어'], ['kpop', '🎤 K-pop & fan life', '🎤 케이팝·덕질'],
   ['drama', '🎬 K-dramas & shows', '🎬 드라마·예능'], ['food', '🍜 Food & daily life', '🍜 음식·생활'], ['europe', '🇪🇺 Europe ↔ Korea', '🇪🇺 유럽 ↔ 한국'], ['other', '💬 Anything else', '💬 기타'],
 ];
-const topicLabel = Object.fromEntries(topics.map(([k, e, ko]) => [k, en ? e : ko]));
+const TOPIC_JA: Record<string, string> = { travel: '✈️ 韓国旅行', korean: '🗣️ 韓国語', kpop: '🎤 K-POP・推し活', drama: '🎬 ドラマ・バラエティ', food: '🍜 食べ物・暮らし', europe: '🇪🇺 ヨーロッパ ↔ 韓国', other: '💬 その他' };
+const ja = lang === 'ja';
+const topicLabel = Object.fromEntries(topics.map(([k, e, ko]) => [k, ja ? TOPIC_JA[k] : en ? e : ko]));
 const P = (slug: string) => href(lang, `posts/${slug}/`);
-const examples = en ? [
+const examplesJa = [
+  ['travel', 'T-moneyとWOWPASS、どっちを買えばいい？', `どちらも地下鉄・バスで使えます。T-moneyは現金でチャージする交通カード。WOWPASSはT-money機能つきのプリペイドカードで、専用機で外貨からチャージでき、お店での支払いにも使えます。短い旅行ならどちらでもOK。詳しくは<a href="${P('tmoney-vs-wowpass')}">T-moneyとWOWPASSの比較</a>へ。`],
+  ['korean', '韓国語ができなくても韓国旅行できる？', `できます。ソウル・釜山の地下鉄は案内表示も放送も英語があり、NAVER地図やPapagoがとても役立ちます。ハングルが読めるようになると（半日で覚えられます）メニューや看板がぐっと楽に：<a href="${P('learn-hangul-30-minutes')}">30分でハングル</a>。`],
+  ['kpop', '外国人が韓国のコンサートチケットを買うには？', `多くの公演はチケットサイトのグローバル（英語）ページで一部のチケットを販売し、ファンクラブ先行が先にあることが多いです。公演ごとに方法が違うので、必ず公式のお知らせに従ってください。手順まとめ：<a href="${P('how-to-buy-kpop-concert-tickets-korea')}">韓国でK-POPコンサートのチケットを買う方法</a>。`],
+  ['europe', 'ヨーロッパと比べて韓国旅行は高い？', `公共交通と普段の食事は西ヨーロッパより安いことが多く、ソウル中心部のホテルやカフェは同じくらいに感じるかもしれません。旅のスタイルで大きく変わるので、行く前に最新の価格を確認してください。目安：<a href="${P('korea-travel-budget')}">韓国旅行の費用</a>。`],
+];
+const examples = ja ? examplesJa : en ? [
   ['travel', 'T-money or WOWPASS: which one should I get?', `Both work on the subway and buses. T-money is a plain transport card you top up with cash. WOWPASS is a prepaid card that also works as a T-money card, and you can load it with foreign cash at its machines and pay in shops. For a short trip, either is fine. More in <a href="${P('tmoney-vs-wowpass')}">T-money vs WOWPASS</a>.`],
   ['korean', 'Do I need to speak Korean to travel in Korea?', `No. Subway signs and announcements in Seoul and Busan are in English too, and apps like Naver Map and Papago help a lot. Learning to read Hangul (it takes an afternoon) makes menus and signs much easier: <a href="${P('learn-hangul-30-minutes')}">Learn Hangul in 30 minutes</a>.`],
   ['kpop', 'How can a foreigner buy K-pop concert tickets in Korea?', `Many concerts sell part of the tickets through the ticket sites' global (English) pages, often with fan-club presales first. The details change for every show, so always follow the official notice. Step by step: <a href="${P('how-to-buy-kpop-concert-tickets-korea')}">How to buy K-pop concert tickets in Korea</a>.`],
@@ -21,7 +29,18 @@ const examples = en ? [
   ['kpop', '외국인은 한국 콘서트 표를 어떻게 사요?', `많은 공연이 예매 사이트의 글로벌(영문) 페이지에서 일부 표를 팔고, 팬클럽 선예매가 먼저 열리는 경우가 많아요. 공연마다 방식이 달라서 꼭 공식 공지를 따라 주세요. 단계별 정리: <a href="${P('how-to-buy-kpop-concert-tickets-korea')}">한국 케이팝 콘서트 예매 방법</a>.`],
   ['europe', '유럽보다 한국 여행이 비싸요?', `대중교통과 일상 식사는 서유럽보다 대체로 싸고, 서울 중심가 숙소와 카페는 비슷하게 느껴질 수 있어요. 여행 스타일에 따라 크게 달라지니 가기 전에 최신 가격을 확인하세요. 대략적인 예산: <a href="${P('korea-travel-budget')}">한국 여행 경비</a>.`],
 ];
-const T = en ? {
+const TJA = {
+  title: '韓国人に聞いてみよう：韓国についての質問に、ハンガリー在住の韓国人が答えます',
+  desc: '韓国旅行、韓国語、K-POP、韓国ドラマ、ヨーロッパから韓国へ行くことまで。質問を送ると、ハンガリー在住の韓国人（このサイトの制作者）が選んでここで答えます。',
+  h1: '韓国人に聞いてみよう 🙋', lead: '韓国のこと、気になりませんか？旅行、韓国語の単語、推し活、食べ物、ヨーロッパから行く方法まで、何でも聞いてください。ハンガリー在住の韓国人開発者 🇭🇺 で、このサイトをつくっています。すべてには答えられませんが、全部読んで、多くの人の役に立つ質問から答えます。',
+  rules: ['Googleでログインするだけ（無料、ランダムなニックネーム）。回答はこのページとマイKChinguに表示されます。', 'アイドルの私生活・熱愛・うわさに関する質問には答えません。', '営業時間や料金は変わります。回答は出発点として、行く前に確認してください。'],
+  topic: 'テーマ', q: '質問', qPh: '例：はじめてのソウル、どのエリアに泊まるのがいい？', name: 'ニックネーム（任意、回答と一緒に表示）',
+  consent: '質問とニックネームが回答と一緒にこのページで公開されることに同意します。回答しなかった質問は90日後に削除されます。',
+  send: '質問を送る', sending: '送信中…', ok: 'ありがとうございます！🙏 質問が届きました。選ばれたら、このページとマイKChinguに回答が表示されます。',
+  answered: '回答した質問', examples: 'よくある質問（例）', exNote: '回答の形がわかるように、私たちが書いた例の質問です。', none: '', by: '質問者',
+  errors: { length: '10〜800文字で書いてください。', limit: '質問は1日3つまでです。また明日どうぞ！', network: '送信できませんでした。もう一度お試しください。' },
+};
+const T = ja ? TJA : en ? {
   title: 'Ask a Korean: questions about Korea, answered by a Korean in Hungary',
   desc: 'Send your question about Korea travel, Korean, K-pop, K-dramas or going from Europe to Korea. A Korean living in Hungary (who also builds this site) picks questions and answers them here.',
   h1: 'Ask a Korean 🙋', lead: 'Curious about Korea? Travel, Korean words, fan life, food, or going from Europe: ask anything. I’m a Korean developer living in Hungary 🇭🇺 and I build this site. I can’t answer every question, but I read them all and answer the ones that help the most people here.',
@@ -50,7 +69,7 @@ const T = en ? {
     <ul class="rules">{T.rules.map((r) => <li>{r}</li>)}</ul>
   </section>
   <form id="qform" class="box">
-    <label>{T.topic}<select name="topic">{topics.map(([k, e, ko]) => <option value={k}>{en ? e : ko}</option>)}</select></label>
+    <label>{T.topic}<select name="topic">{topics.map(([k, e, ko]) => <option value={k}>{topicLabel[k]}</option>)}</select></label>
     <label>{T.q}<textarea name="text" rows="5" maxlength="800" required placeholder={T.qPh}></textarea><small class="count">0 / 800</small></label>
     <input name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
     <label class="consent"><input type="checkbox" name="consent" required /> <span>{T.consent} <a href={href(lang, 'privacy/')}>→</a></span></label>
@@ -82,7 +101,7 @@ const T = en ? {
   const who = document.createElement('p'); who.className = 'who'; f.prepend(who);
   const meTok = () => { try { return localStorage.getItem('kchingu-me-token'); } catch { return null; } };
   const showWho = () => { const n = (() => { try { return localStorage.getItem('kchingu-me-name'); } catch { return ''; } })();
-    who.textContent = meTok() ? (lang === 'ko' ? `✓ ${n} 님으로 보내요` : `✓ Sending as ${n}`) : (lang === 'ko' ? '🔒 보내려면 구글 로그인이 필요해요 (무료, 실명 대신 랜덤 닉네임).' : '🔒 Sending needs a free Google sign-in (random nickname, never your real name).'); };
+    who.textContent = meTok() ? (lang === 'ko' ? `✓ ${n} 님으로 보내요` : lang === 'ja' ? `✓ ${n} さんとして送ります` : `✓ Sending as ${n}`) : (lang === 'ko' ? '🔒 보내려면 구글 로그인이 필요해요 (무료, 실명 대신 랜덤 닉네임).' : lang === 'ja' ? '🔒 送るには無料のGoogleログインが必要です（本名ではなくランダムなニックネーム）。' : '🔒 Sending needs a free Google sign-in (random nickname, never your real name).'); };
   showWho();
   async function ensureSignedIn() {
     if (meTok()) return true;

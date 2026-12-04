@@ -1,35 +1,36 @@
 ---
+import { mk } from '../i18n/tr';
 // "Plan your trip" box at the end of every travel post.
 import trip from '../data/trip-links.json';
 import AffiliateBox from './AffiliateBox.astro';
 import { href, type Lang } from '../i18n/ui';
 interface Props { lang: Lang; book?: boolean }
-const { lang, book = true } = Astro.props; const en = lang !== 'ko';
+const { lang, book = true } = Astro.props; const en = lang !== 'ko'; const tx = mk(lang);
 const B = import.meta.env.BASE_URL;
 const hasAffiliate = trip.links.some((l) => l.affiliate);
 const guides = [
-  ['posts/korea-trip-planning-guide/', en ? 'First-trip checklist & tips' : '첫 한국 여행 가이드'],
-  ['posts/korea-7-day-itinerary/', en ? '7-day itinerary' : '7일 일정'],
-  ['posts/korea-travel-budget/', en ? 'Budget & prices' : '여행 경비'],
-  ['posts/getting-around-korea/', en ? 'Transport' : '교통'],
-  ['posts/korea-travel-apps/', en ? 'Apps you need' : '필수 앱'],
+  ['posts/korea-trip-planning-guide/', tx('First-trip checklist & tips', '첫 한국 여행 가이드')],
+  ['posts/korea-7-day-itinerary/', tx('7-day itinerary', '7일 일정')],
+  ['posts/korea-travel-budget/', tx('Budget & prices', '여행 경비')],
+  ['posts/getting-around-korea/', tx('Transport', '교통')],
+  ['posts/korea-travel-apps/', tx('Apps you need', '필수 앱')],
 ];
 ---
 <aside class="plan">
-  <h2>🧳 {en ? 'Plan your trip to Korea' : '한국 여행 준비'}</h2>
+  <h2>🧳 {tx('Plan your trip to Korea', '한국 여행 준비')}</h2>
   <div class="cols">
     <div>
-      <p class="h">{en ? 'Guides' : '가이드'}</p>
+      <p class="h">{tx('Guides', '가이드')}</p>
       <ul>{guides.map(([to, label]) => <li><a href={href(lang, to)}>{label}</a></li>)}</ul>
-      <p><a class="pdf" href={`${B}downloads/korea-trip-checklist.pdf`} download>⬇️ {en ? 'Printable trip checklist (PDF)' : '여행 체크리스트 PDF'}</a></p>
+      <p><a class="pdf" href={`${B}downloads/korea-trip-checklist.pdf`} download>⬇️ {tx('Printable trip checklist (PDF)', '여행 체크리스트 PDF')}</a></p>
     </div>
     <div>
-      <p class="h">{en ? 'Useful links' : '유용한 링크'}</p>
-      <ul>{trip.links.map((l) => <li>{l.icon} <a href={l.url} target="_blank" rel={l.affiliate ? 'sponsored noopener' : 'noopener'}>{en ? l.en : l.ko}</a></li>)}</ul>
+      <p class="h">{tx('Useful links', '유용한 링크')}</p>
+      <ul>{trip.links.map((l) => <li>{l.icon} <a href={l.url} target="_blank" rel={l.affiliate ? 'sponsored noopener' : 'noopener'}>{tx(l.en, l.ko)}</a></li>)}</ul>
     </div>
   </div>
   {book && <AffiliateBox lang={lang} group="travel" />}
-  {hasAffiliate && <p class="disc">{en ? 'Some links are affiliate links: if you book through them we may earn a small commission, at no extra cost to you.' : '일부 링크는 제휴 링크로, 예약 시 사이트에 소정의 수수료가 지급될 수 있어요 (추가 비용 없음).'}</p>}
+  {hasAffiliate && <p class="disc">{tx('Some links are affiliate links: if you book through them we may earn a small commission, at no extra cost to you.', '일부 링크는 제휴 링크로, 예약 시 사이트에 소정의 수수료가 지급될 수 있어요 (추가 비용 없음).')}</p>}
 </aside>
 <style>
   .plan { margin: 28px 0; padding: 18px 20px; background:#fff; border:1px solid var(--line); border-left: 4px solid var(--mint); border-radius: var(--radius); }

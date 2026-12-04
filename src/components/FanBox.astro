@@ -1,28 +1,29 @@
 ---
+import { mk } from '../i18n/tr';
 // End-of-post box for K-pop posts: one fan action (vote for the group today) and one trip step (see them in Seoul).
 // Fans click what lets them *do* something for their idol; the trip card is where the travel funnel starts.
 import groups from '../data/idol-groups.json';
 import { href, type Lang } from '../i18n/ui';
 interface Props { lang: Lang; slug: string; live: Set<string> }
-const { lang, slug, live } = Astro.props; const en = lang !== 'ko';
+const { lang, slug, live } = Astro.props; const en = lang !== 'ko'; const tx = mk(lang);
 const all = [...(groups as any)['boy-groups'], ...(groups as any)['girl-groups']];
 const g = all.find((x: any) => x.post === slug);
 const trip = [
-  ['kpop-fan-trip-seoul-3-days', en ? 'K-pop fan trip to Seoul: 3 days' : 'K-pop 팬 서울 여행 3일 코스'],
-  ['seoul-kpop-concert-venues-where-to-stay', en ? 'Concert venues & where to stay' : '서울 공연장 & 근처 숙소'],
-  ['seoul-kpop-places-guide', en ? 'K-pop places in Seoul' : '서울 K-pop 명소'],
+  ['kpop-fan-trip-seoul-3-days', tx('K-pop fan trip to Seoul: 3 days', 'K-pop 팬 서울 여행 3일 코스')],
+  ['seoul-kpop-concert-venues-where-to-stay', tx('Concert venues & where to stay', '서울 공연장 & 근처 숙소')],
+  ['seoul-kpop-places-guide', tx('K-pop places in Seoul', '서울 K-pop 명소')],
 ].filter(([s]) => live.has(s));
 ---
 <aside class="fanbox">
   <a class="vote" href={href(lang, g ? `vote/#${g.id}` : 'vote/')}>
     {g?.photo ? <img src={g.photo.src} alt="" loading="lazy" decoding="async" /> : <span class="ic">🗳️</span>}
-    <span><strong>{g ? (en ? `Vote for ${g.name} today` : `오늘 ${g.name}에 투표하기`) : (en ? 'K-pop fan vote: who is the best?' : 'K-pop 팬 투표: 최고는 누구?')}</strong>
-    <small>{en ? 'One vote per group every day. Help your fandom climb the ranking!' : '그룹마다 하루 한 표. 팬덤 순위를 올려 주세요!'}</small></span>
+    <span><strong>{g ? (en ? `Vote for ${g.name} today` : `오늘 ${g.name}에 투표하기`) : (tx('K-pop fan vote: who is the best?', 'K-pop 팬 투표: 최고는 누구?'))}</strong>
+    <small>{tx('One vote per group every day. Help your fandom climb the ranking!', '그룹마다 하루 한 표. 팬덤 순위를 올려 주세요!')}</small></span>
     <b aria-hidden="true">→</b>
   </a>
   {trip.length > 0 && (
     <div class="trip">
-      <p class="h">{en ? '✈️ Want to see them in Seoul?' : '✈️ 서울에서 직접 보고 싶다면'}</p>
+      <p class="h">{tx('✈️ Want to see them in Seoul?', '✈️ 서울에서 직접 보고 싶다면')}</p>
       <ul>{trip.map(([s, l]) => <li><a href={href(lang, `posts/${s}/`)}>{l} →</a></li>)}</ul>
     </div>
   )}

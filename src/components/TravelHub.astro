@@ -1,54 +1,50 @@
 ---
+import { mk } from '../i18n/tr';
 // Korea Travel hub: start here, destinations with photos, itineraries & practical guides, all travel posts.
 import Base from '../layouts/Base.astro';
 import PostCard from './PostCard.astro';
 import PlanTrip from './PlanTrip.astro';
 import KoreaMap from './KoreaMap.astro';
 import { ui, href, type Lang } from '../i18n/ui';
-import { getPosts, postSlug } from '../lib/posts';
+import { getPosts, listPosts, postSlug } from '../lib/posts';
 import { ktoCredit } from '../lib/credits';
 interface Props { lang: Lang }
-const { lang } = Astro.props; const t = ui[lang]; const en = lang !== 'ko';
-const posts = await getPosts(lang, (d) => d.category === 'travel');
-const X: Record<string, Record<string, string>> = {
-  es: { h1: 'Viaja a Corea como si tuvieras un amigo coreano', start: 'Empieza aquí', map: 'Mapa: adónde ir en Corea', dest: 'Destinos', all: 'Todas las guías de viaje' },
-  id: { h1: 'Liburan ke Korea seperti punya teman orang Korea', start: 'Mulai dari sini', map: 'Peta: tujuan wisata di Korea', dest: 'Destinasi', all: 'Semua panduan wisata' },
-  vi: { h1: 'Du lịch Hàn Quốc như có một người bạn Hàn', start: 'Bắt đầu từ đây', map: 'Bản đồ: nên đi đâu ở Hàn Quốc', dest: 'Điểm đến', all: 'Tất cả bài du lịch' },
-};
-const x = X[lang];
-const live = new Set(posts.map((p) => postSlug(p.id)));
+const { lang } = Astro.props; const t = ui[lang]; const en = lang !== 'ko'; const tx = mk(lang);
+const allPosts = await getPosts(lang, (d) => d.category === 'travel'); // every travel post exists (EN fallback)
+const posts = await listPosts(lang, (d) => d.category === 'travel'); // the list shows translated posts only
+const live = new Set(allPosts.map((p) => postSlug(p.id)));
 const P = (n: string) => `${import.meta.env.BASE_URL}photos/${n}.webp`;
 const dest = [
-  { slug: 'seoul-5-day-itinerary', img: P('kto-bukchon-roofs'), name: en ? 'Seoul' : '서울', ko: '서울', text: en ? 'Palaces, K-pop, food, the Han River' : '고궁, K-pop, 맛집, 한강' },
-  { slug: 'busan-travel-guide', img: P('kto-gamcheon'), name: en ? 'Busan' : '부산', ko: '부산', text: en ? 'Beaches, fish market, Gamcheon village' : '바다, 자갈치, 감천문화마을' },
-  { slug: 'jeju-travel-guide', img: P('kto-seongsan'), name: en ? 'Jeju Island' : '제주', ko: '제주', text: en ? 'Volcanoes, black pork, tangerines' : '화산섬, 흑돼지, 귤' },
-  { slug: 'gyeongju-travel-guide', img: P('kto-bulguksa'), name: en ? 'Gyeongju' : '경주', ko: '경주', text: en ? 'The thousand-year-old capital' : '천년 고도' },
-  { slug: 'jeonju-travel-guide', img: P('kto-jeonju-hanok'), name: en ? 'Jeonju' : '전주', ko: '전주', text: en ? 'Hanok village and the best bibimbap' : '한옥마을과 비빔밥' },
-  { slug: 'gangneung-sokcho-travel-guide', img: P('kto-seoraksan-autumn'), name: en ? 'Gangneung & Sokcho' : '강릉·속초', ko: '동해', text: en ? 'Sea, Seoraksan and coffee street' : '바다, 설악산, 커피거리' },
-  { slug: 'dmz-tour-guide', img: '', name: 'DMZ', ko: '비무장지대', text: en ? 'A day trip to the border' : '분단의 현장, 당일치기' },
-  { slug: 'kdrama-filming-locations-korea', img: P('kto-goblin-breakwater'), name: en ? 'K-drama locations' : 'K-드라마 촬영지', ko: '촬영지', text: en ? 'Stand where the scenes were filmed' : '명장면 속 그곳' },
+  { slug: 'seoul-5-day-itinerary', img: P('kto-bukchon-roofs'), name: tx('Seoul', '서울'), ko: '서울', text: tx('Palaces, K-pop, food, the Han River', '고궁, K-pop, 맛집, 한강') },
+  { slug: 'busan-travel-guide', img: P('kto-gamcheon'), name: tx('Busan', '부산'), ko: '부산', text: tx('Beaches, fish market, Gamcheon village', '바다, 자갈치, 감천문화마을') },
+  { slug: 'jeju-travel-guide', img: P('kto-seongsan'), name: tx('Jeju Island', '제주'), ko: '제주', text: tx('Volcanoes, black pork, tangerines', '화산섬, 흑돼지, 귤') },
+  { slug: 'gyeongju-travel-guide', img: P('kto-bulguksa'), name: tx('Gyeongju', '경주'), ko: '경주', text: tx('The thousand-year-old capital', '천년 고도') },
+  { slug: 'jeonju-travel-guide', img: P('kto-jeonju-hanok'), name: tx('Jeonju', '전주'), ko: '전주', text: tx('Hanok village and the best bibimbap', '한옥마을과 비빔밥') },
+  { slug: 'gangneung-sokcho-travel-guide', img: P('kto-seoraksan-autumn'), name: tx('Gangneung & Sokcho', '강릉·속초'), ko: '동해', text: tx('Sea, Seoraksan and coffee street', '바다, 설악산, 커피거리') },
+  { slug: 'dmz-tour-guide', img: '', name: 'DMZ', ko: '비무장지대', text: tx('A day trip to the border', '분단의 현장, 당일치기') },
+  { slug: 'kdrama-filming-locations-korea', img: P('kto-goblin-breakwater'), name: tx('K-drama locations', 'K-드라마 촬영지'), ko: '촬영지', text: tx('Stand where the scenes were filmed', '명장면 속 그곳') },
 ].filter((d) => live.has(d.slug));
 const start = [
-  ['korea-trip-planning-guide', en ? 'First trip to Korea: the complete checklist' : '첫 한국 여행 완벽 가이드'],
-  ['korea-7-day-itinerary', en ? '7 days: Seoul, Gyeongju & Busan' : '7일 일정: 서울·경주·부산'],
-  ['korea-travel-budget', en ? 'How much does Korea cost?' : '한국 여행 경비'],
-  ['best-time-to-visit-korea', en ? 'Best time to visit' : '여행하기 좋은 시기'],
-  ['what-to-buy-in-korea', en ? 'What to buy in Korea' : '한국 쇼핑 리스트'],
+  ['korea-trip-planning-guide', tx('First trip to Korea: the complete checklist', '첫 한국 여행 완벽 가이드')],
+  ['korea-7-day-itinerary', tx('7 days: Seoul, Gyeongju & Busan', '7일 일정: 서울·경주·부산')],
+  ['korea-travel-budget', tx('How much does Korea cost?', '한국 여행 경비')],
+  ['best-time-to-visit-korea', tx('Best time to visit', '여행하기 좋은 시기')],
+  ['what-to-buy-in-korea', tx('What to buy in Korea', '한국 쇼핑 리스트')],
 ].filter(([s]) => live.has(s));
-const title = en ? 'Korea Travel Guide by a Korean: Destinations, Itineraries, Budget & Tips' : '외국인 친구에게 보내는 한국 여행 가이드';
+const title = tx('Korea Travel Guide by a Korean: Destinations, Itineraries, Budget & Tips', '외국인 친구에게 보내는 한국 여행 가이드');
 const lead = t.topicLeads.travel;
 const seenImgs = new Set<string>(); // no repeated thumbnails on one page
 ---
 <Base lang={lang} title={title} description={lead} altPath="topics/travel/" image={P('kto-bukchon-roofs')}>
   <section class="mapsec">
-    <p class="kick">🗺️ {x?.map ?? (en ? 'Map: where to go in Korea' : '지도로 보는 한국 여행지')}</p>
-    <h1>{x?.h1 ?? (en ? 'Visit Korea like you have a Korean friend' : '한국인 친구가 짜 주는 한국 여행')}</h1>
+    <p class="kick">🗺️ {tx('Map: where to go in Korea', '지도로 보는 한국 여행지')}</p>
+    <h1>{tx('Visit Korea like you have a Korean friend', '한국인 친구가 짜 주는 한국 여행')}</h1>
     <p class="lead">{lead}</p>
     <KoreaMap lang={lang} live={[...live]} />
   </section>
 
   <section>
-    <h2><img class="sti" src="/stickers/v2/plane.webp" alt="" width="40" height="40" loading="lazy" />{x?.dest ?? (en ? 'Destinations' : '여행지')}</h2>
+    <h2><img class="sti" src="/stickers/v2/plane.webp" alt="" width="40" height="40" loading="lazy" />{tx('Destinations', '여행지')}</h2>
     <div class="dest">
       {dest.map((d) => (
         <a class="d" href={href(lang, ({ 'seoul-5-day-itinerary': 'seoul/', 'busan-travel-guide': 'busan/', 'jeju-travel-guide': 'jeju/' } as Record<string, string>)[d.slug] ?? `posts/${d.slug}/`)}>
@@ -63,29 +59,29 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
 
   {start.length > 0 && (
     <section>
-      <h2><img class="sti" src="/stickers/v2/signpost.webp" alt="" width="40" height="40" loading="lazy" />{x?.start ?? (en ? 'Start here' : '여기서 시작하세요')}</h2>
+      <h2><img class="sti" src="/stickers/v2/signpost.webp" alt="" width="40" height="40" loading="lazy" />{tx('Start here', '여기서 시작하세요')}</h2>
       <ol class="start">{start.map(([s, label], i) => <li><a href={href(lang, `posts/${s}/`)}><span>{i + 1}</span>{label}</a></li>)}</ol>
     </section>
   )}
 
   <section>
-    <h2><img class="sti" src="/stickers/v2/suitcase.webp" alt="" width="40" height="40" loading="lazy" />{en ? 'Trip tools' : '여행 도구'}</h2>
+    <h2><img class="sti" src="/stickers/v2/suitcase.webp" alt="" width="40" height="40" loading="lazy" />{tx('Trip tools', '여행 도구')}</h2>
     <div class="tools">
-      <a class="tool" href={href(lang, 'my-trip/')}><span class="ti">✈️</span><span><strong>{en ? 'Plan your real trip' : '진짜 여행 계획하기'}</strong><small>{en ? 'Your dates, recent flight prices from your city, your hotel → total cost and D-day →' : '내 날짜, 내 도시 출발 항공권 가격, 숙소 → 총경비와 D-day →'}</small></span></a>
-      <a class="tool" href={href(lang, 'from-europe/') + '#travel'}><span class="ti">🇪🇺</span><span><strong>{en ? 'Travelling from Europe?' : '유럽에서 출발한다면?'}</strong><small>{en ? 'Flights, time difference, money, plugs and K-ETA for your country →' : '나라별 항공편, 시차, 환율, 플러그, K-ETA →'}</small></span></a>
-      <a class="tool" href={href(lang, 'korea-trip-cost-calculator/')}><span class="ti">💶</span><span><strong>{en ? 'Korea trip cost simulator' : '한국 여행 경비 시뮬레이터'}</strong><small>{en ? 'Days, cities, style → your budget day by day, plus a simulated day of spending →' : '기간·도시·스타일 → 하루하루 예산과 하루 지출 시뮬레이션 →'}</small></span></a>
-      <a class="tool" href={href(lang, 'show-korean/')}><span class="ti">📱</span><span><strong>{en ? 'Show-this-in-Korean cards' : '보여 주는 한국어 카드'}</strong><small>{en ? 'Full-screen cards for taxis, restaurants, pharmacies. Make a taxi card for any address →' : '택시·식당·약국에서 화면만 보여 주세요. 택시 목적지 카드 만들기 →'}</small></span></a>
-      <a class="tool" href={href(lang, 'area/')}><span class="ti">📍</span><span><strong>{en ? 'Browse by neighbourhood' : '동네별로 보기'}</strong><small>{en ? 'Seongsu, Hongdae, Myeongdong, Jongno, Haeundae… every guide plus where to stay →' : '성수, 홍대, 명동, 종로, 해운대… 동네별 가이드와 숙소 →'}</small></span></a>
-      <a class="tool" href={href(lang, 'trip-quiz/')}><span class="ti">🗺️</span><span><strong>{en ? 'Which Korean city matches you?' : '나랑 어울리는 한국 여행지는?'}</strong><small>{en ? 'Take the 6-question quiz →' : '6문항 테스트 해 보기 →'}</small></span></a>
+      <a class="tool" href={href(lang, 'my-trip/')}><span class="ti">✈️</span><span><strong>{tx('Plan your real trip', '진짜 여행 계획하기')}</strong><small>{tx('Your dates, recent flight prices from your city, your hotel → total cost and D-day →', '내 날짜, 내 도시 출발 항공권 가격, 숙소 → 총경비와 D-day →')}</small></span></a>
+      <a class="tool" href={href(lang, 'from-europe/') + '#travel'}><span class="ti">🇪🇺</span><span><strong>{tx('Travelling from Europe?', '유럽에서 출발한다면?')}</strong><small>{tx('Flights, time difference, money, plugs and K-ETA for your country →', '나라별 항공편, 시차, 환율, 플러그, K-ETA →')}</small></span></a>
+      <a class="tool" href={href(lang, 'korea-trip-cost-calculator/')}><span class="ti">💶</span><span><strong>{tx('Korea trip cost simulator', '한국 여행 경비 시뮬레이터')}</strong><small>{tx('Days, cities, style → your budget day by day, plus a simulated day of spending →', '기간·도시·스타일 → 하루하루 예산과 하루 지출 시뮬레이션 →')}</small></span></a>
+      <a class="tool" href={href(lang, 'show-korean/')}><span class="ti">📱</span><span><strong>{tx('Show-this-in-Korean cards', '보여 주는 한국어 카드')}</strong><small>{tx('Full-screen cards for taxis, restaurants, pharmacies. Make a taxi card for any address →', '택시·식당·약국에서 화면만 보여 주세요. 택시 목적지 카드 만들기 →')}</small></span></a>
+      <a class="tool" href={href(lang, 'area/')}><span class="ti">📍</span><span><strong>{tx('Browse by neighbourhood', '동네별로 보기')}</strong><small>{tx('Seongsu, Hongdae, Myeongdong, Jongno, Haeundae… every guide plus where to stay →', '성수, 홍대, 명동, 종로, 해운대… 동네별 가이드와 숙소 →')}</small></span></a>
+      <a class="tool" href={href(lang, 'trip-quiz/')}><span class="ti">🗺️</span><span><strong>{tx('Which Korean city matches you?', '나랑 어울리는 한국 여행지는?')}</strong><small>{tx('Take the 6-question quiz →', '6문항 테스트 해 보기 →')}</small></span></a>
     </div>
   </section>
 
   <PlanTrip lang={lang} />
 
   <section>
-    <h2><img class="sti" src="/stickers/v2/suitcase.webp" alt="" width="40" height="40" loading="lazy" />{x?.all ?? (en ? 'All travel guides' : '여행 글 전체')}</h2>
+    <h2><img class="sti" src="/stickers/v2/suitcase.webp" alt="" width="40" height="40" loading="lazy" />{tx('All travel guides', '여행 글 전체')}</h2>
     <div class="grid" data-more-grid>{posts.map((p, i) => <div class:list={['gi', { hide: i >= 12 }]}><PostCard lang={lang} post={p} seen={seenImgs} /></div>)}</div>
-    {posts.length > 12 && <p class="morewrap"><button type="button" class="morebtn" data-more>{en ? 'Show more guides' : '여행 글 더 보기'} <span data-left>({posts.length - 12})</span></button></p>}
+    {posts.length > 12 && <p class="morewrap"><button type="button" class="morebtn" data-more>{tx('Show more guides', '여행 글 더 보기')} <span data-left>({posts.length - 12})</span></button></p>}
   </section>
 </Base>
 <script>

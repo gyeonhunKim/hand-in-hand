@@ -1,4 +1,5 @@
 ---
+import { mk } from '../i18n/tr';
 /**
  * /go/: link-in-bio page for Instagram / TikTok / Pinterest / YouTube Shorts.
  * Booking links are plain Klook/Airalo URLs; Travelpayouts Drive (Base.astro) turns them into affiliate links on this page.
@@ -6,7 +7,7 @@
 import Base from '../layouts/Base.astro';
 import { href, type Lang } from '../i18n/ui';
 interface Props { lang: Lang }
-const { lang } = Astro.props; const en = lang !== 'ko';
+const { lang } = Astro.props; const en = lang !== 'ko'; const tx = mk(lang);
 const deals = [
   ['💳', 'WOWPASS: prepaid card + T-money', 'WOWPASS 선불카드 (교통카드 겸용)', 'https://www.klook.com/en-US/activity/86208-wowpass-card-seoul/'],
   ['📶', 'Korea eSIM (mobile data)', '한국 eSIM (데이터)', 'https://www.airalo.com/south-korea-esim'],
@@ -31,14 +32,14 @@ const site = [
   ['📘', 'Korean PDF guides', '한국어 PDF 가이드', 'shop/'],
 ];
 ---
-<Base lang={lang} title={en ? 'KChingu links: Korea trip essentials' : 'KChingu 링크 모음: 한국 여행 필수템'} description={en ? 'Quick links from KChingu: WOWPASS, eSIM, airport train, KTX, hotels and tours for your Korea trip, plus filming locations and K-pop charts.' : 'KChingu 링크 모음: 한국 여행 준비물(WOWPASS, eSIM, 공항철도, KTX, 숙소, 투어)과 촬영지 지도, 케이팝 차트.'} altPath="go/">
+<Base lang={lang} title={tx('KChingu links: Korea trip essentials', 'KChingu 링크 모음: 한국 여행 필수템')} description={tx('Quick links from KChingu: WOWPASS, eSIM, airport train, KTX, hotels and tours for your Korea trip, plus filming locations and K-pop charts.', 'KChingu 링크 모음: 한국 여행 준비물(WOWPASS, eSIM, 공항철도, KTX, 숙소, 투어)과 촬영지 지도, 케이팝 차트.')} altPath="go/">
   <div class="go">
     <h1>KChingu 💗</h1>
-    <p class="lead">{en ? 'Korea trips & K-culture, from a Korean living in Hungary 🇭🇺' : '헝가리 사는 한국인이 만드는 한국 여행·K컬처 🇭🇺'}</p>
-    <h2>{en ? '🧳 Korea trip essentials' : '🧳 한국 여행 필수템'}</h2>
+    <p class="lead">{tx('Korea trips & K-culture, from a Korean living in Hungary 🇭🇺', '헝가리 사는 한국인이 만드는 한국 여행·K컬처 🇭🇺')}</p>
+    <h2>{tx('🧳 Korea trip essentials', '🧳 한국 여행 필수템')}</h2>
     <ul>{deals.map(([i, e, k, l]) => <li><a class="b" href={l} target="_blank" rel="sponsored noopener"><span>{i}</span>{en ? e : k}</a></li>)}</ul>
-    <p class="disc">{en ? 'Ad · Affiliate links: booking through them may earn us a small commission at no extra cost to you. Prices change, so check before you book.' : '광고 · 제휴 링크: 이 링크로 예약하면 추가 비용 없이 사이트에 소정의 수수료가 지급돼요. 가격은 바뀔 수 있으니 예약 전에 확인하세요.'}</p>
-    <h2>{en ? '✨ On KChingu' : '✨ KChingu에서 보기'}</h2>
+    <p class="disc">{tx('Ad · Affiliate links: booking through them may earn us a small commission at no extra cost to you. Prices change, so check before you book.', '광고 · 제휴 링크: 이 링크로 예약하면 추가 비용 없이 사이트에 소정의 수수료가 지급돼요. 가격은 바뀔 수 있으니 예약 전에 확인하세요.')}</p>
+    <h2>{tx('✨ On KChingu', '✨ KChingu에서 보기')}</h2>
     <ul>{site.map(([i, e, k, p]) => <li><a class="b s" href={href(lang, p)}><span>{i}</span>{en ? e : k}</a></li>)}</ul>
   </div>
 </Base>

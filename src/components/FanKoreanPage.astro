@@ -1,4 +1,5 @@
 ---
+import { mk } from '../i18n/tr';
 /**
  * "Fan Korean check" (paid): a native Korean corrects fan letters, fansign lines, Weverse/Bubble messages and birthday-cafe slogans.
  * Prices and the payment link live in src/data/fan-korean.json. With no payUrl the page says "opening soon" and links to the free /correct/.
@@ -7,16 +8,16 @@ import Base from '../layouts/Base.astro';
 import { href, type Lang } from '../i18n/ui';
 import cfg from '../data/fan-korean.json';
 interface Props { lang: Lang }
-const { lang } = Astro.props; const en = lang !== 'ko';
+const { lang } = Astro.props; const en = lang !== 'ko'; const tx = mk(lang);
 const open = Boolean(cfg.payUrl);
-const plans = cfg.plans.map((p: any) => ({ price: p.price, name: (en ? p.en : p.ko)[0], desc: (en ? p.en : p.ko)[1] }));
+const plans = cfg.plans.map((p: any) => ({ price: p.price, name: (tx(p.en, p.ko))[0], desc: (tx(p.en, p.ko))[1] }));
 const examples = [
-  { kind: en ? 'Weverse / Bubble message' : '위버스·버블 메시지', before: '오빠 너는 정말 멋있어요 나는 너를 사랑해요!', after: '오빠, 오늘도 진짜 멋있었어요! 항상 응원하고 사랑해요 💙',
-    note: en ? 'Mixing 너 ("you", casual) with polite -요 sounds odd. Fans call idols by name or 오빠/언니, not 너.' : '반말 ‘너’와 존댓말 ‘-요’를 섞으면 어색해요. 아이돌은 ‘너’ 대신 이름이나 오빠·언니로 불러요.' },
-  { kind: en ? 'Fansign line' : '팬싸 멘트', before: '저는 브라질에서 왔어요. 당신의 노래는 저를 행복하게 만들어요.', after: '브라질에서 왔어요! 노래 덕분에 매일 행복해요.',
-    note: en ? '당신 sounds distant in Korean, and "your songs make me happy" translated word for word sounds stiff. Short and warm works best in 30 seconds.' : '‘당신’은 한국어에서 거리감이 느껴지고, 영어 직역 문장은 딱딱해요. 30초 안에 말하려면 짧고 따뜻하게.' },
-  { kind: en ? 'Birthday-cafe slogan' : '생카 문구', before: '생일 축하합니다 우리의 태양', after: '우리의 햇살 OO아, 생일 축하해! ☀️',
-    note: en ? 'Banners and cup sleeves usually use friendly 반말 and the idol’s name, which makes the message feel personal.' : '현수막·컵홀더는 보통 친근한 반말과 이름을 써요. 그래야 메시지가 더 가깝게 느껴져요.' },
+  { kind: tx('Weverse / Bubble message', '위버스·버블 메시지'), before: '오빠 너는 정말 멋있어요 나는 너를 사랑해요!', after: '오빠, 오늘도 진짜 멋있었어요! 항상 응원하고 사랑해요 💙',
+    note: tx('Mixing 너 ("you", casual) with polite -요 sounds odd. Fans call idols by name or 오빠/언니, not 너.', '반말 ‘너’와 존댓말 ‘-요’를 섞으면 어색해요. 아이돌은 ‘너’ 대신 이름이나 오빠·언니로 불러요.') },
+  { kind: tx('Fansign line', '팬싸 멘트'), before: '저는 브라질에서 왔어요. 당신의 노래는 저를 행복하게 만들어요.', after: '브라질에서 왔어요! 노래 덕분에 매일 행복해요.',
+    note: tx('당신 sounds distant in Korean, and "your songs make me happy" translated word for word sounds stiff. Short and warm works best in 30 seconds.', '‘당신’은 한국어에서 거리감이 느껴지고, 영어 직역 문장은 딱딱해요. 30초 안에 말하려면 짧고 따뜻하게.') },
+  { kind: tx('Birthday-cafe slogan', '생카 문구'), before: '생일 축하합니다 우리의 태양', after: '우리의 햇살 OO아, 생일 축하해! ☀️',
+    note: tx('Banners and cup sleeves usually use friendly 반말 and the idol’s name, which makes the message feel personal.', '현수막·컵홀더는 보통 친근한 반말과 이름을 써요. 그래야 메시지가 더 가깝게 느껴져요.') },
 ];
 const T = en ? {
   title: 'Fan Korean Check: Natural Korean for Fan Letters, Fansigns and Weverse',
@@ -111,10 +112,10 @@ const T = en ? {
 
   <aside class="more">
     <p class="mt">{T.more}</p>
-    <a href={href(lang, 'posts/kpop-fansign-fancall-guide/')}>{en ? 'Fansigns and video calls' : '팬싸·영통 가이드'}</a>
-    <a href={href(lang, 'posts/weverse-bubble-explained/')}>{en ? 'Weverse vs Bubble' : '위버스 vs 버블'}</a>
-    <a href={href(lang, 'posts/kpop-birthday-cafe-guide/')}>{en ? 'Birthday cafés' : '생일카페 가이드'}</a>
-    <a href={href(lang, 'shop/')}>{en ? '📘 Fan Korean Phrasebook (PDF)' : '📘 덕질 한국어 단어장 (PDF)'}</a>
+    <a href={href(lang, 'posts/kpop-fansign-fancall-guide/')}>{tx('Fansigns and video calls', '팬싸·영통 가이드')}</a>
+    <a href={href(lang, 'posts/weverse-bubble-explained/')}>{tx('Weverse vs Bubble', '위버스 vs 버블')}</a>
+    <a href={href(lang, 'posts/kpop-birthday-cafe-guide/')}>{tx('Birthday cafés', '생일카페 가이드')}</a>
+    <a href={href(lang, 'shop/')}>{tx('📘 Fan Korean Phrasebook (PDF)', '📘 덕질 한국어 단어장 (PDF)')}</a>
   </aside>
 </Base>
 <style>

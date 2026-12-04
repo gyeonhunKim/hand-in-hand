@@ -1,11 +1,12 @@
 ---
+import { mk } from '../i18n/tr';
 // "Show this in Korean": big phrase cards to show a taxi driver, waiter, pharmacist or police officer.
 // Tap a card → full-screen view; taxi card takes any destination (popular places or pasted address). No server, works offline once loaded.
 import Base from '../layouts/Base.astro';
 import StayBox from './StayBox.astro';
 import { href, type Lang } from '../i18n/ui';
 interface Props { lang: Lang }
-const { lang } = Astro.props; const en = lang !== 'ko';
+const { lang } = Astro.props; const en = lang !== 'ko'; const tx = mk(lang);
 
 type Card = { ko: string; rom: string; en: string; kr: string };
 const C = (ko: string, rom: string, en_: string, kr: string): Card => ({ ko, rom, en: en_, kr });
@@ -83,36 +84,36 @@ const places: [string, string][] = [
   ['제주국제공항', 'Jeju Airport'],
   ['성산일출봉', 'Seongsan Ilchulbong'],
 ];
-const title = en ? 'Korean Phrase Cards to Show a Taxi Driver, Waiter or Pharmacist' : '보여 주는 한국어 카드: 택시·식당·약국에서 화면만 보여 주세요';
+const title = tx('Korean Phrase Cards to Show a Taxi Driver, Waiter or Pharmacist', '보여 주는 한국어 카드: 택시·식당·약국에서 화면만 보여 주세요');
 const desc = en
   ? 'Free full-screen Korean cards for your trip: tap a phrase and show your phone to the taxi driver, waiter, hotel or pharmacist. Make a taxi card for any address. Works offline once loaded.'
   : '외국인 친구가 한국에서 화면만 보여 주면 되는 큰 글씨 한국어 카드. 택시 목적지 카드, 식당·호텔·약국·긴급 상황 문장, 발음과 영어 뜻까지.';
 const jsonLd = { '@context': 'https://schema.org', '@type': 'WebApplication', name: title, description: desc, applicationCategory: 'TravelApplication', operatingSystem: 'Any', offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, inLanguage: [lang, 'ko'] };
 ---
 <Base lang={lang} title={title} description={desc} altPath="show-korean/" jsonLd={jsonLd}>
-  <h1>{en ? '📱 Show-this-in-Korean cards' : '📱 보여 주는 한국어 카드'}</h1>
+  <h1>{tx('📱 Show-this-in-Korean cards', '📱 보여 주는 한국어 카드')}</h1>
   <p class="lead">{en
     ? "No need to pronounce anything. Tap a card, turn your phone to the driver or staff, and they read it. The big Korean is for them; the small line is for you."
     : '발음할 필요 없어요. 카드를 누르고 화면을 기사님이나 직원에게 보여 주면 끝. 외국인 친구에게 이 페이지를 공유해 주세요.'}</p>
 
   <section class="taxi">
-    <h2>🚕 {en ? 'Taxi destination card' : '택시 목적지 카드'}</h2>
+    <h2>🚕 {tx('Taxi destination card', '택시 목적지 카드')}</h2>
     <p class="muted">{en
       ? 'Pick a place, or paste your hotel\'s Korean name, address or phone number (drivers can search a phone number in their navigation).'
       : '장소를 고르거나, 숙소의 한국어 이름·주소·전화번호를 붙여 넣으세요. 기사님들은 전화번호로도 내비 검색을 해요.'}</p>
     <div class="row">
-      <select id="place" aria-label={en ? 'Popular places' : '인기 장소'}>
-        <option value="">{en ? '— Popular places —' : '— 인기 장소 —'}</option>
+      <select id="place" aria-label={tx('Popular places', '인기 장소')}>
+        <option value="">{tx('— Popular places —', '— 인기 장소 —')}</option>
         {places.map(([k, e]) => <option value={k} data-en={e}>{en ? `${e} · ${k}` : `${k} (${e})`}</option>)}
       </select>
-      <input id="dest" type="text" placeholder={en ? 'or paste a Korean address / phone number' : '또는 한국어 주소·전화번호 붙여 넣기'} />
-      <button id="go" class="btn" type="button">{en ? 'Show to driver' : '기사님께 보여 주기'}</button>
+      <input id="dest" type="text" placeholder={tx('or paste a Korean address / phone number', '또는 한국어 주소·전화번호 붙여 넣기')} />
+      <button id="go" class="btn" type="button">{tx('Show to driver', '기사님께 보여 주기')}</button>
     </div>
     <p class="muted small" id="last"></p>
   </section>
 
   <nav class="tabs" aria-label="categories">
-    {groups.map((g, i) => <button type="button" class={i === 0 ? 'on' : ''} data-tab={g.id}>{g.icon} {en ? g.en : g.ko}</button>)}
+    {groups.map((g, i) => <button type="button" class={i === 0 ? 'on' : ''} data-tab={g.id}>{g.icon} {tx(g.en, g.ko)}</button>)}
   </nav>
   {groups.map((g, i) => (
     <section class="grp" data-grp={g.id} hidden={i !== 0}>
@@ -129,7 +130,7 @@ const jsonLd = { '@context': 'https://schema.org', '@type': 'WebApplication', na
   ))}
 
   <div class="tips">
-    <h2>💡 {en ? 'Good to know' : '알아 두면 좋은 것'}</h2>
+    <h2>💡 {tx('Good to know', '알아 두면 좋은 것')}</h2>
     <ul>{en ? (<>
       <li><strong>Emergency numbers:</strong> 112 police, 119 fire and ambulance. The <strong>1330</strong> Korea Travel Hotline helps in English and other languages.</li>
       <li>Most taxis take cards and T-money. Many travellers book with the Kakao T app; you still may need the Korean address.</li>
@@ -141,7 +142,7 @@ const jsonLd = { '@context': 'https://schema.org', '@type': 'WebApplication', na
       <li>도착 전에 숙소 한국어 주소를 캡처해 두세요. 제일 많이 쓰는 카드예요.</li>
       <li>소리 내서 말해 보고 싶다면 👉 <a href={href(lang, 'posts/top5-korean-restaurant-phrases/')}>식당 한국어</a> · <a href={href(lang, 'posts/korean-phrases-for-hotels/')}>호텔 한국어</a> · <a href={href(lang, 'posts/how-to-say-thank-you-in-korean/')}>감사합니다 말하기</a></li>
     </>)}</ul>
-    <p class="muted small">{en ? 'Phone numbers and services can change; check official sources before you go.' : '번호와 서비스는 바뀔 수 있으니 가기 전에 확인하세요.'}</p>
+    <p class="muted small">{tx('Phone numbers and services can change; check official sources before you go.', '번호와 서비스는 바뀔 수 있으니 가기 전에 확인하세요.')}</p>
   </div>
 
   <StayBox lang={lang} places={['seoul', 'busan', 'jeju']} />
@@ -151,8 +152,8 @@ const jsonLd = { '@context': 'https://schema.org', '@type': 'WebApplication', na
     <p class="fko" id="fko"></p>
     <p class="fsub" id="fsub"></p>
     <div class="fbtn">
-      <button type="button" id="speak">🔊 {en ? 'Play' : '듣기'}</button>
-      <button type="button" id="close">✕ {en ? 'Close' : '닫기'}</button>
+      <button type="button" id="speak">🔊 {tx('Play', '듣기')}</button>
+      <button type="button" id="close">✕ {tx('Close', '닫기')}</button>
     </div>
   </div>
 </Base>

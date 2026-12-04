@@ -1,10 +1,11 @@
 ---
+import { mk } from '../i18n/tr';
 // Homepage: famous places first, the dramas/films shot there second ("You've seen this place in…").
 // Facts checked Dec 2026; animated films are marked "inspired by" (no real filming).
 import { href, type Lang } from '../i18n/ui';
 import { ktoCredit } from '../lib/credits';
 interface Props { lang: Lang }
-const { lang } = Astro.props; const en = lang !== 'ko';
+const { lang } = Astro.props; const en = lang !== 'ko'; const tx = mk(lang);
 type Seen = [string, string, string];   // en, ko, year/type note
 type Spot = { photo: string; en: string; ko: string; area_en: string; area_ko: string; to: string; seen: Seen[] };
 const REGIONS: { key: string; en: string; ko: string; spots: Spot[] }[] = [
@@ -46,28 +47,28 @@ const REGIONS: { key: string; en: string; ko: string; spots: Spot[] }[] = [
 const NOTE_KO: Record<string, string> = { 'animated film 2025 · inspired': '애니 영화 2025 · 모티브', 'the hanok rooftop scene · inspired': '한옥 지붕 장면 · 모티브', 'film 2006': '영화 2006', 'film 2009': '영화 2009', 'more in Seoul': '서울 곳곳', 'Joseon village set': '조선 마을 배경' };
 const photos = REGIONS.flatMap((r) => r.spots.map((s) => `/photos/${s.photo}.webp`));
 ---
-<section class="lm" aria-label={en ? 'Famous places you have seen on screen' : '화면에서 본 그곳'}>
-  <h2>{en ? 'Places you’ve already seen on screen' : '화면에서 본 바로 그곳'}</h2>
-  <p class="lm-sub">{en ? 'Pick a place first. We’ll tell you which dramas and films were shot there.' : '장소부터 고르세요. 거기서 찍은 드라마와 영화를 알려 드려요.'}</p>
+<section class="lm" aria-label={tx('Famous places you have seen on screen', '화면에서 본 그곳')}>
+  <h2>{tx('Places you’ve already seen on screen', '화면에서 본 바로 그곳')}</h2>
+  <p class="lm-sub">{tx('Pick a place first. We’ll tell you which dramas and films were shot there.', '장소부터 고르세요. 거기서 찍은 드라마와 영화를 알려 드려요.')}</p>
   <div class="lm-tabs" role="tablist">
-    {REGIONS.map((r, i) => <button type="button" role="tab" aria-selected={i === 0 ? 'true' : 'false'} data-lm-tab={r.key}>{en ? r.en : r.ko}</button>)}
+    {REGIONS.map((r, i) => <button type="button" role="tab" aria-selected={i === 0 ? 'true' : 'false'} data-lm-tab={r.key}>{tx(r.en, r.ko)}</button>)}
   </div>
   {REGIONS.map((r, i) => (
     <div class="lm-row" data-lm-panel={r.key} hidden={i !== 0}>
       {r.spots.map((s) => (
         <a class="lm-card" href={href(lang, s.to)}>
-          <img src={`/photos/${s.photo}.webp`} alt={en ? s.en : s.ko} loading="lazy" width="600" height="400" />
+          <img src={`/photos/${s.photo}.webp`} alt={tx(s.en, s.ko)} loading="lazy" width="600" height="400" />
           <span class="lm-body">
-            <strong>{en ? s.en : s.ko}</strong>
+            <strong>{tx(s.en, s.ko)}</strong>
             <small>📍 {en ? s.area_en : s.area_ko}</small>
-            <span class="lm-seen">{en ? 'Seen in' : '등장 작품'}</span>
+            <span class="lm-seen">{tx('Seen in', '등장 작품')}</span>
             <ul>{s.seen.map(([e, k, n]) => <li>🎬 <b>{en ? e : k}</b> <i>{en ? n : (NOTE_KO[n] ?? n)}</i></li>)}</ul>
           </span>
         </a>
       ))}
     </div>
   ))}
-  <p class="lm-credit">{ktoCredit(photos, lang)}{en ? ' · Nami Island: Fidel Fernando / Unsplash · Mungyeong: adamara / Unsplash' : ' · 남이섬: Fidel Fernando / Unsplash · 문경: adamara / Unsplash'}{en ? ' · Animated films: places that inspired the scenes.' : ' · 애니메이션은 장면의 모티브가 된 장소예요.'}</p>
+  <p class="lm-credit">{ktoCredit(photos, lang)}{tx(' · Nami Island: Fidel Fernando / Unsplash · Mungyeong: adamara / Unsplash', ' · 남이섬: Fidel Fernando / Unsplash · 문경: adamara / Unsplash')}{tx(' · Animated films: places that inspired the scenes.', ' · 애니메이션은 장면의 모티브가 된 장소예요.')}</p>
   <slot />
 </section>
 <script>

@@ -1,4 +1,5 @@
 ---
+import { mk } from '../i18n/tr';
 /**
  * City boards for Seoul, Busan and Jeju: everything about one city in one place.
  * Quick facts, a Korean's top picks, filming locations in the city, food & souvenirs,
@@ -12,7 +13,7 @@ import films from '../data/filming.json';
 import { getPosts, postSlug } from '../lib/posts';
 import { href, type Lang } from '../i18n/ui';
 interface Props { lang: Lang; city: 'seoul' | 'busan' | 'jeju' }
-const { lang, city } = Astro.props; const en = lang !== 'ko';
+const { lang, city } = Astro.props; const en = lang !== 'ko'; const tx = mk(lang);
 const posts = await getPosts(lang);
 const live = new Set(posts.map((p: any) => postSlug(p.id)));
 // Links to posts that aren't published yet are dropped (the sentence stays, the link comes back once the post is live).
@@ -92,7 +93,7 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
 ---
 <Base lang={lang} title={title} description={desc} altPath={`${city}/`} image={CITY.photo}>
   <section class="ch-hero" style={`--img:url(${CITY.photo})`}>
-    <p class="k">{en ? 'CITY BOARD' : '도시 게시판'} · {CITY.name[1]}</p>
+    <p class="k">{tx('CITY BOARD', '도시 게시판')} · {CITY.name[1]}</p>
     <h1>{N}</h1>
     <p>{en ? CITY.tag[0] : CITY.tag[1]}</p>
     <nav class="ch-tabs">{others.map((c) => <a href={href(lang, `${c}/`)}>{en ? ON[c][0] : ON[c][1]} →</a>)}</nav>
@@ -112,7 +113,7 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
       <h2>🎬 {en ? `K-drama & movie locations in ${N}` : `${N}의 드라마·영화 촬영지`}</h2>
       <div class="ch-films">
         {filmIn.map((f) => (
-          <a href={href(lang, `posts/${f.guide}/`)}><img src={`/covers/title-${f.review}${en ? '' : '-ko'}.jpg`} alt="" loading="lazy" width="1200" height="630" /><span>{en ? f.en : f.ko}</span></a>
+          <a href={href(lang, `posts/${f.guide}/`)}><img src={`/covers/title-${f.review}${tx('', '-ko')}.jpg`} alt="" loading="lazy" width="1200" height="630" /><span>{tx(f.en, f.ko)}</span></a>
         ))}
       </div>
       <a class="ch-plan" href={`${href(lang, 'trip-planner/')}?d=${filmIn.map((f) => f.key).join(',')}`}>🗺️ {en ? `Plan a ${N} K-drama route →` : `${N} 촬영지 코스 짜기 →`}</a>
@@ -125,10 +126,10 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
 
   {LOCAL.length > 0 && (
     <section>
-      <h2>🇰🇷 {en ? 'Live like a local' : '한국 사람처럼 놀기'}</h2>
+      <h2>🇰🇷 {tx('Live like a local', '한국 사람처럼 놀기')}</h2>
       <p class="muted">{en ? `Things every Korean does, and you can do in ${N} too.` : `한국 사람이면 다 하는 것, ${N}에서 외국인 친구도 해 볼 수 있어요.`}</p>
       <div class="ch-local">
-        {LOCAL.map((x) => <a href={href(lang, `posts/${x.slug}/`)}><span class="i">{x.icon}</span><strong>{en ? x.en : x.ko}</strong><small>{en ? x.t[0] : x.t[1]}</small></a>)}
+        {LOCAL.map((x) => <a href={href(lang, `posts/${x.slug}/`)}><span class="i">{x.icon}</span><strong>{tx(x.en, x.ko)}</strong><small>{en ? x.t[0] : x.t[1]}</small></a>)}
       </div>
     </section>
   )}
@@ -139,7 +140,7 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
       <div class="grid">{cityPosts.map((p: any) => <PostCard lang={lang} post={p} seen={seenImgs} />)}</div>
     </section>
   )}
-  <p class="muted small">{en ? 'Photos: Korea Tourism Organization (KOGL Type 1).' : '사진: 한국관광공사 (공공누리 제1유형).'}</p>
+  <p class="muted small">{tx('Photos: Korea Tourism Organization (KOGL Type 1).', '사진: 한국관광공사 (공공누리 제1유형).')}</p>
 </Base>
 
 <style>

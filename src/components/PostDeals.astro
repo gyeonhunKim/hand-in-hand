@@ -1,16 +1,17 @@
 ---
+import { mk } from '../i18n/tr';
 // Post-specific booking links (Klook etc.; converted to affiliate links by Travelpayouts Drive).
 import deals from '../data/post-deals.json';
 import type { Lang } from '../i18n/ui';
 interface Props { lang: Lang; slug: string }
-const { lang, slug } = Astro.props; const en = lang !== 'ko';
+const { lang, slug } = Astro.props; const en = lang !== 'ko'; const tx = mk(lang);
 const items = ((deals as any)[slug] ?? []) as { icon: string; en: string; ko: string; link: string }[];
 ---
 {items.length > 0 && (
   <aside class="deals">
-    <p class="h">{en ? '🧳 Book what this guide mentions' : '🧳 이 글에 나온 것 예약하기'}</p>
-    <ul>{items.map((i) => <li><span>{i.icon}</span> <a href={i.link} target="_blank" rel="sponsored noopener">{en ? i.en : i.ko}</a></li>)}</ul>
-    <p class="disc">{en ? 'Ad · Affiliate links: if you book through them we may earn a small commission, at no extra cost to you. Prices and availability change, so check before you book.' : '광고 · 제휴 링크: 이 링크로 예약하면 추가 비용 없이 사이트에 소정의 수수료가 지급돼요. 가격과 운영 여부는 바뀔 수 있으니 예약 전에 확인하세요.'}</p>
+    <p class="h">{tx('🧳 Book what this guide mentions', '🧳 이 글에 나온 것 예약하기')}</p>
+    <ul>{items.map((i) => <li><span>{i.icon}</span> <a href={i.link} target="_blank" rel="sponsored noopener">{tx(i.en, i.ko)}</a></li>)}</ul>
+    <p class="disc">{tx('Ad · Affiliate links: if you book through them we may earn a small commission, at no extra cost to you. Prices and availability change, so check before you book.', '광고 · 제휴 링크: 이 링크로 예약하면 추가 비용 없이 사이트에 소정의 수수료가 지급돼요. 가격과 운영 여부는 바뀔 수 있으니 예약 전에 확인하세요.')}</p>
   </aside>
 )}
 <style>

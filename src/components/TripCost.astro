@@ -1,11 +1,12 @@
 ---
+import { mk } from '../i18n/tr';
 // Korea trip cost simulator: days, cities, travellers, style → a day-by-day budget with a "simulated day" timeline.
 // Prices follow posts/korea-travel-budget (sourced there); everything is an estimate in KRW.
 import Base from '../layouts/Base.astro';
 import StayBox from './StayBox.astro';
 import { href, type Lang } from '../i18n/ui';
 interface Props { lang: Lang }
-const { lang } = Astro.props; const en = lang !== 'ko';
+const { lang } = Astro.props; const en = lang !== 'ko'; const tx = mk(lang);
 
 const CITIES = [
   { k: 'seoul', en: 'Seoul', ko: '서울', min: 2 },
@@ -14,7 +15,7 @@ const CITIES = [
   { k: 'gyeongju', en: 'Gyeongju', ko: '경주', min: 1 },
   { k: 'busan', en: 'Busan', ko: '부산', min: 2 },
   { k: 'jeju', en: 'Jeju', ko: '제주', min: 2 },
-].map((c) => ({ ...c, name: en ? c.en : c.ko }));
+].map((c) => ({ ...c, name: tx(c.en, c.ko) }));
 // Rough one-way fares per person (KRW). Pairs not listed go via Seoul.
 const FARES: Record<string, number> = { 'seoul-busan': 60000, 'seoul-gyeongju': 50000, 'gyeongju-busan': 11000, 'seoul-jeonju': 34000, 'seoul-gangneung': 28000, 'seoul-jeju': 80000, 'busan-jeju': 70000, 'jeonju-gyeongju': 30000 };
 const L = en ? {
@@ -35,7 +36,7 @@ const EXTRAS = [
   { k: 'dmz', en: 'DMZ day tour', ko: 'DMZ 투어', p: 80000 },
   { k: 'park', en: 'Theme park day', ko: '놀이공원', p: 60000 },
   { k: 'show', en: 'K-pop / show ticket', ko: '공연 티켓', p: 110000 },
-].map((x) => ({ ...x, name: en ? x.en : x.ko }));
+].map((x) => ({ ...x, name: tx(x.en, x.ko) }));
 const faq = en ? [
   ['How much does a week in Korea cost?', 'Without flights, about ₩600,000–700,000 per person as a backpacker, ₩1.1–1.4 million mid-range (sharing a room) and ₩2.2 million+ comfortable. Use the simulator above for your own dates and cities.'],
   ['Is Korea expensive compared with Europe?', 'Transport and casual food are usually cheaper than in Western Europe: a subway ride is ₩1,550 and a bowl of stew ₩9,000–15,000. Hotels in central Seoul and cafés can cost about the same.'],
@@ -54,10 +55,10 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
 ---
 <Base lang={lang} title={L.title} description={L.desc} altPath="korea-trip-cost-calculator/" jsonLd={jsonLd}>
   <section class="tc-hero">
-    <p class="k">💶 {en ? 'KOREA TRIP SIMULATOR' : '한국 여행 시뮬레이터'}</p>
+    <p class="k">💶 {tx('KOREA TRIP SIMULATOR', '한국 여행 시뮬레이터')}</p>
     <h1>{L.h1}</h1>
     <p>{L.lead}</p>
-    <p><a href={href(lang, 'my-trip/')}><strong>✈️ {en ? 'Have real dates? Add real flight prices and your hotel →' : '날짜가 정해졌다면? 실제 항공권 가격과 숙소로 계산하기 →'}</strong></a></p>
+    <p><a href={href(lang, 'my-trip/')}><strong>✈️ {tx('Have real dates? Add real flight prices and your hotel →', '날짜가 정해졌다면? 실제 항공권 가격과 숙소로 계산하기 →')}</strong></a></p>
   </section>
 
   <div class="tc-form">
@@ -76,23 +77,23 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
   <section class="tc-out" data-out aria-live="polite"></section>
 
   <section class="tc-sim">
-    <h2>{en ? '🎮 Simulate a day' : '🎮 하루 지출 시뮬레이션'}</h2>
-    <p class="muted">{en ? 'A typical day with your style, minute by minute. Tap again for a different day.' : '고른 스타일로 보내는 하루. 다시 누르면 다른 하루가 나와요.'}</p>
-    <button type="button" class="go" data-sim>{en ? '▶ Play a day' : '▶ 하루 플레이'}</button>
+    <h2>{tx('🎮 Simulate a day', '🎮 하루 지출 시뮬레이션')}</h2>
+    <p class="muted">{tx('A typical day with your style, minute by minute. Tap again for a different day.', '고른 스타일로 보내는 하루. 다시 누르면 다른 하루가 나와요.')}</p>
+    <button type="button" class="go" data-sim>{tx('▶ Play a day', '▶ 하루 플레이')}</button>
     <ol class="tc-tl" data-tl></ol>
   </section>
 
   <section class="tc-next">
-    <a class="cta" href={href(lang, 'trip-planner/')}>🎬 {en ? 'Going for K-drama locations? Build the route →' : 'K-드라마 촬영지 일정도 만들어 보기 →'}</a>
-    <a class="cta ghost" href={href(lang, 'posts/korea-travel-budget/')}>📊 {en ? 'Full price list & budget guide →' : '물가표와 여행 경비 가이드 →'}</a>
+    <a class="cta" href={href(lang, 'trip-planner/')}>🎬 {tx('Going for K-drama locations? Build the route →', 'K-드라마 촬영지 일정도 만들어 보기 →')}</a>
+    <a class="cta ghost" href={href(lang, 'posts/korea-travel-budget/')}>📊 {tx('Full price list & budget guide →', '물가표와 여행 경비 가이드 →')}</a>
   </section>
 
   <StayBox lang={lang} places={['seoul', 'busan', 'jeju']} />
 
   <section class="tc-faq">
-    <h2>{en ? 'How much does a trip to Korea cost?' : '한국 여행 경비, 자주 묻는 질문'}</h2>
+    <h2>{tx('How much does a trip to Korea cost?', '한국 여행 경비, 자주 묻는 질문')}</h2>
     {faq.map(([q, a]) => <details><summary>{q}</summary><p>{a}</p></details>)}
-    <p class="muted small">{en ? 'Estimates in Korean won, without flights to Korea and shopping. Prices change: check before you book.' : '원화 기준 추정치이며 한국행 항공권과 쇼핑은 빠져 있어요. 요금은 바뀌니 예약 전에 확인하세요.'}</p>
+    <p class="muted small">{tx('Estimates in Korean won, without flights to Korea and shopping. Prices change: check before you book.', '원화 기준 추정치이며 한국행 항공권과 쇼핑은 빠져 있어요. 요금은 바뀌니 예약 전에 확인하세요.')}</p>
   </section>
 </Base>
 

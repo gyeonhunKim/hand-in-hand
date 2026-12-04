@@ -1,4 +1,5 @@
 ---
+import { mk } from '../i18n/tr';
 // Share buttons (no tracking scripts: plain links + the browser's own share sheet).
 import type { Lang } from '../i18n/ui';
 interface Props { lang: Lang; title: string; image?: string }
@@ -13,13 +14,13 @@ const links = [
   { n: 'Pinterest', u: `https://pinterest.com/pin/create/button/?url=${e(url)}&description=${e(title)}${img ? `&media=${e(img)}` : ''}` },
   { n: 'Telegram', u: `https://t.me/share/url?url=${e(url)}&text=${e(title)}` },
 ];
-const en = lang !== 'ko';
+const en = lang !== 'ko'; const tx = mk(lang);
 ---
 <div class="share" data-url={url} data-title={title}>
-  <span class="lbl">{en ? 'Share with a friend' : '친구에게 공유하기'}</span>
-  <button type="button" class="native" hidden>📤 {en ? 'Share' : '공유'}</button>
+  <span class="lbl">{tx('Share with a friend', '친구에게 공유하기')}</span>
+  <button type="button" class="native" hidden>📤 {tx('Share', '공유')}</button>
   {links.map((l) => <a href={l.u} target="_blank" rel="noopener nofollow">{l.n}</a>)}
-  <button type="button" class="copy">🔗 {en ? 'Copy link' : '링크 복사'}</button>
+  <button type="button" class="copy">🔗 {tx('Copy link', '링크 복사')}</button>
 </div>
 <script>
   for (const box of document.querySelectorAll<HTMLElement>('.share')) {

@@ -1,14 +1,15 @@
 ---
+import { mk } from '../i18n/tr';
 import 'pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css';
 import ChatBuddy from '../components/ChatBuddy.astro';
 import { SITE_NAME, ADSENSE_CLIENT, PINTEREST_VERIFY, BING_VERIFY, GOOGLE_VERIFY, ui, href, LANGS, EXTRA_LANGS, existsInExtra, type Lang } from '../i18n/ui';
 interface Props { lang: Lang; title?: string; description?: string; altPath?: string | null; jsonLd?: object; image?: string; noindex?: boolean; htmlLang?: string; langs?: Lang[]; canonicalPath?: string; article?: { published: Date; section?: string } }
-const { lang, title, description = ui[lang].tagline, altPath = '', jsonLd, image, noindex = false, htmlLang, langs, canonicalPath, article } = Astro.props;
+const { lang, title, description = ui[lang].tagline, altPath = '', jsonLd, image, noindex = false, htmlLang, langs, canonicalPath, article } = Astro.props; const tx = mk(lang);
 const t = ui[lang];
 // Christmas season (1–26 December, Korea time): light snow + a small tree on the logo. CI rebuilds every 3 h, so it turns itself off.
 const _kst = new Date((process.env.SITE_NOW ? new Date(process.env.SITE_NOW) : new Date()).getTime() + 9 * 3600e3);
 const festive = _kst.getUTCMonth() === 11 && _kst.getUTCDate() <= 26;
-const fullTitle = title ? `${title} | ${SITE_NAME}` : `${SITE_NAME} — ${lang !== 'ko' ? 'K-drama filming locations & Korea travel, from a Korean' : '한국인이 알려 주는 K-드라마 촬영지와 한국 여행'}`;
+const fullTitle = title ? `${title} | ${SITE_NAME}` : `${SITE_NAME} — ${tx('K-drama filming locations & Korea travel, from a Korean', '한국인이 알려 주는 K-드라마 촬영지와 한국 여행')}`;
 const other: Lang = lang === 'ko' ? 'en' : lang === 'en' ? 'ko' : 'en';
 // Languages this page exists in (alternates). Default: this language, plus the other of en/ko when altPath is given.
 const pageLangs: Lang[] = langs ?? (altPath === null ? [lang] : lang === 'en' || lang === 'ko' ? [lang, other] : [lang]);
@@ -69,7 +70,7 @@ const nav: { key: string; to: string; en?: string; ko?: string; ja?: string }[] 
   <meta property="og:url" content={canonical} />
   <meta property="og:image" content={ogImage} />
   <meta name="twitter:card" content="summary_large_image" />
-  <link rel="alternate" type="application/rss+xml" title={SITE_NAME} href={`${import.meta.env.BASE_URL}${lang !== 'ko' ? '' : 'ko/'}rss.xml`} />
+  <link rel="alternate" type="application/rss+xml" title={SITE_NAME} href={`${import.meta.env.BASE_URL}${(lang !== 'ko' ? '' : 'ko/')}rss.xml`} />
   <link rel="icon" href={`${import.meta.env.BASE_URL}favicon.svg`} type="image/svg+xml" />
   {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
   {import.meta.env.PROD && <script async is:inline src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT}`} crossorigin="anonymous"></script>}
@@ -95,11 +96,11 @@ const nav: { key: string; to: string; en?: string; ko?: string; ja?: string }[] 
     <div class="wrap bar">
       <a class="logo" href={href(lang)} aria-label="KChingu"><span class="k">K</span>ch<span class="li">ı<img src="/logo-tower.png" alt="" width="49" height="128" /></span>ngu{festive && <span class="tree" aria-hidden="true">🎄</span>}</a>
       <div class="right">
-        <span class="clock" id="clock" title={lang !== 'ko' ? 'Time in Seoul now' : '지금 서울 시간'} hidden><span class="cdot"></span>🇰🇷 <b data-seoul></b> <i class="cic" data-seoul-ic></i><span class="cme"> · {lang !== 'ko' ? 'you' : '내 시간'} <b data-me></b> <i class="cic" data-me-ic></i></span></span>
+        <span class="clock" id="clock" title={tx('Time in Seoul now', '지금 서울 시간')} hidden><span class="cdot"></span>🇰🇷 <b data-seoul></b> <i class="cic" data-seoul-ic></i><span class="cme"> · {tx('you', '내 시간')} <b data-me></b> <i class="cic" data-me-ic></i></span></span>
         <div class="search" id="search">
-          <button type="button" class="sbtn" aria-label={lang !== 'ko' ? 'Search' : '검색'} aria-expanded="false">🔍</button>
+          <button type="button" class="sbtn" aria-label={tx('Search', '검색')} aria-expanded="false">🔍</button>
           <div class="spanel" hidden>
-            <input type="search" placeholder={lang !== 'ko' ? 'Search posts, dramas, Korean words…' : '글, 드라마, 한국어 단어 검색…'} autocomplete="off" />
+            <input type="search" placeholder={tx('Search posts, dramas, Korean words…', '글, 드라마, 한국어 단어 검색…')} autocomplete="off" />
             <ul class="sresults"></ul>
           </div>
         </div>
@@ -197,8 +198,8 @@ const nav: { key: string; to: string; en?: string; ko?: string; ja?: string }[] 
   <footer class="site-footer">
     <div class="wrap">
       <p>{t.footer}</p>
-      <p class="fmore"><a href={href(navLang, 'seoul/')}>{lang !== 'ko' ? 'Seoul' : '서울'}</a> · <a href={href(navLang, 'busan/')}>{lang !== 'ko' ? 'Busan' : '부산'}</a> · <a href={href(navLang, 'jeju/')}>{lang !== 'ko' ? 'Jeju' : '제주'}</a> · <a href={href(navLang, 'trip-planner/')}>{lang !== 'ko' ? 'Trip planner' : '여행 플래너'}</a> · <a href={href(navLang, 'from-europe/')}>{lang !== 'ko' ? 'From Europe' : '유럽에서 한국 가기'}</a> · <a href={href(navLang, 'topics/kpop/')}>{t.topics.kpop}</a> · <a href={href(navLang, 'topics/beauty/')}>{t.topics.beauty}</a> · <a href={href(navLang, 'learn/')}>{t.topics.learn}</a> · <a href={href(navLang, 'top5/')}>Top 5</a> · <a href={href(navLang, 'quiz/')}>{t.topics.quiz}</a> · <a href={href(navLang, 'free/')}>{t.topics.free}</a> · <a href={href(navLang, 'news/')}>{t.topics.news}</a> · <a href={href(navLang, 'kpop-charts/')}>{lang !== 'ko' ? 'K-pop charts' : 'K-pop 차트'}</a> · <a href={href(navLang, 'shop/')}>{lang !== 'ko' ? 'Shop' : '숍'}</a> · <a href={href(navLang, 'ask/')}>{lang !== 'ko' ? 'Ask a Korean' : '한국인에게 물어보세요'}</a></p>
-      <p><a href={href(navLang, 'about/')}>{t.about}</a> · <a href={href(navLang, 'correct/')}>✍️ {t.topics.correct}</a> · <a href={href(navLang, 'privacy/')}>{lang !== 'ko' ? 'Privacy' : '개인정보처리방침'}</a> · © {new Date().getFullYear()} {SITE_NAME}</p>
+      <p class="fmore"><a href={href(navLang, 'seoul/')}>{tx('Seoul', '서울')}</a> · <a href={href(navLang, 'busan/')}>{tx('Busan', '부산')}</a> · <a href={href(navLang, 'jeju/')}>{tx('Jeju', '제주')}</a> · <a href={href(navLang, 'trip-planner/')}>{tx('Trip planner', '여행 플래너')}</a> · <a href={href(navLang, 'from-europe/')}>{tx('From Europe', '유럽에서 한국 가기')}</a> · <a href={href(navLang, 'topics/kpop/')}>{t.topics.kpop}</a> · <a href={href(navLang, 'topics/beauty/')}>{t.topics.beauty}</a> · <a href={href(navLang, 'learn/')}>{t.topics.learn}</a> · <a href={href(navLang, 'top5/')}>Top 5</a> · <a href={href(navLang, 'quiz/')}>{t.topics.quiz}</a> · <a href={href(navLang, 'free/')}>{t.topics.free}</a> · <a href={href(navLang, 'news/')}>{t.topics.news}</a> · <a href={href(navLang, 'kpop-charts/')}>{tx('K-pop charts', 'K-pop 차트')}</a> · <a href={href(navLang, 'shop/')}>{tx('Shop', '숍')}</a> · <a href={href(navLang, 'ask/')}>{tx('Ask a Korean', '한국인에게 물어보세요')}</a></p>
+      <p><a href={href(navLang, 'about/')}>{t.about}</a> · <a href={href(navLang, 'correct/')}>✍️ {t.topics.correct}</a> · <a href={href(navLang, 'privacy/')}>{tx('Privacy', '개인정보처리방침')}</a> · © {new Date().getFullYear()} {SITE_NAME}</p>
     </div>
   </footer>
   <script>

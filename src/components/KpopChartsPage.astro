@@ -1,4 +1,5 @@
 ---
+import { mk } from '../i18n/tr';
 /**
  * "K-pop charts" page: the iTunes Store K-Pop genre chart in 17 countries plus a combined global top 30.
  * Data: src/data/kpop-charts.json, refreshed on every deploy by tools/fetch_kpop_charts.py (free Apple RSS feed, no key).
@@ -9,7 +10,7 @@ import { href, type Lang } from '../i18n/ui';
 import data from '../data/kpop-charts.json';
 import groups from '../data/idol-groups.json';
 interface Props { lang: Lang }
-const { lang } = Astro.props; const en = lang !== 'ko';
+const { lang } = Astro.props; const en = lang !== 'ko'; const tx = mk(lang);
 type Row = { rank?: number; artist: string; title: string; url: string; score?: number; countries?: number; best?: number };
 const d = data as any;
 const glob: Row[] = d.global ?? [];
@@ -104,9 +105,9 @@ const L = en ? {
     </section>
   )}
   <aside class="more">
-    <a href={href(lang, 'posts/kpop-concerts-europe-2027/')}>{en ? '🎤 K-pop concerts in Europe 2027' : '🎤 2027 유럽 K-pop 콘서트'}</a>
-    <a href={href(lang, 'news/')}>{en ? '📰 K-pop news' : '📰 K-pop 뉴스'}</a>
-    <a href={href(lang, 'vote/')}>{en ? '🗳️ Vote for your bias' : '🗳️ 최애 투표'}</a>
+    <a href={href(lang, 'posts/kpop-concerts-europe-2027/')}>{tx('🎤 K-pop concerts in Europe 2027', '🎤 2027 유럽 K-pop 콘서트')}</a>
+    <a href={href(lang, 'news/')}>{tx('📰 K-pop news', '📰 K-pop 뉴스')}</a>
+    <a href={href(lang, 'vote/')}>{tx('🗳️ Vote for your bias', '🗳️ 최애 투표')}</a>
   </aside>
   <p class="small muted">{L.note}{updated && ` · ${L.updatedL} ${updated}`}</p>
 </Base>

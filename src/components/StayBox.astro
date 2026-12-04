@@ -1,27 +1,28 @@
 ---
+import { mk } from '../i18n/tr';
 // "Where to stay": hotel links per place and neighbourhood (Klook city pages + Booking.com search), affiliate via Travelpayouts Drive.
 import { STAYS, bookingUrl } from '../lib/stays';
 import type { Lang } from '../i18n/ui';
 interface Props { lang: Lang; places: string[]; title?: string }
-const { lang, places, title } = Astro.props; const en = lang !== 'ko';
+const { lang, places, title } = Astro.props; const en = lang !== 'ko'; const tx = mk(lang);
 const list = places.map((k) => STAYS[k]).filter(Boolean);
 ---
 {list.length > 0 && (
   <aside class="stay">
-    <p class="h">🏨 {title ?? (en ? 'Where to stay' : '어디서 묵을까')}</p>
+    <p class="h">🏨 {title ?? (tx('Where to stay', '어디서 묵을까'))}</p>
     {list.map((p) => (
       <div class="p">
         <div class="row">
-          <strong>{en ? p.en : p.ko}</strong>
-          {p.klook && <a class="b" href={p.klook} target="_blank" rel="sponsored noopener">{en ? 'Hotels on Klook' : 'Klook 숙소'}</a>}
-          <a class="b" href={bookingUrl(p.q, lang)} target="_blank" rel="sponsored noopener">{en ? 'Hotels on Booking.com' : 'Booking.com 숙소'}</a>
+          <strong>{tx(p.en, p.ko)}</strong>
+          {p.klook && <a class="b" href={p.klook} target="_blank" rel="sponsored noopener">{tx('Hotels on Klook', 'Klook 숙소')}</a>}
+          <a class="b" href={bookingUrl(p.q, lang)} target="_blank" rel="sponsored noopener">{tx('Hotels on Booking.com', 'Booking.com 숙소')}</a>
         </div>
         {p.areas.length > 0 && (
-          <ul>{p.areas.map((a) => <li><a href={bookingUrl(a.q, lang)} target="_blank" rel="sponsored noopener">{en ? a.en : a.ko}</a> <small>{en ? a.why_en : a.why_ko}</small></li>)}</ul>
+          <ul>{p.areas.map((a) => <li><a href={bookingUrl(a.q, lang)} target="_blank" rel="sponsored noopener">{tx(a.en, a.ko)}</a> <small>{en ? a.why_en : a.why_ko}</small></li>)}</ul>
         )}
       </div>
     ))}
-    <p class="disc">{en ? 'Ad · Affiliate links: if you book through them we may earn a small commission, at no extra cost to you.' : '광고 · 제휴 링크: 이 링크로 예약하면 추가 비용 없이 사이트에 소정의 수수료가 지급돼요.'}</p>
+    <p class="disc">{tx('Ad · Affiliate links: if you book through them we may earn a small commission, at no extra cost to you.', '광고 · 제휴 링크: 이 링크로 예약하면 추가 비용 없이 사이트에 소정의 수수료가 지급돼요.')}</p>
   </aside>
 )}
 <style>

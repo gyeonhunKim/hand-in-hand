@@ -1,9 +1,10 @@
 ---
+import { mk } from '../i18n/tr';
 /** "Eat nearby & bring home": regional food and souvenirs a Korean would recommend (src/data/local-picks.json). */
 import picks from '../data/local-picks.json';
 import { href, type Lang } from '../i18n/ui';
 interface Props { lang: Lang; regions: string[] }
-const { lang, regions } = Astro.props; const en = lang !== 'ko';
+const { lang, regions } = Astro.props; const en = lang !== 'ko'; const tx = mk(lang);
 const P = picks as Record<string, any>;
 const list = regions.map((r) => P[r]).filter((r) => r && (r.eat.length || r.buy.length));
 const md = (s: string) => s.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
@@ -11,17 +12,17 @@ const multi = list.length > 1;
 ---
 {list.length > 0 && (
   <section class="lp">
-    <h2>🍜 {en ? 'Eat nearby & bring home' : '주변에서 먹을 것 & 사 갈 것'}</h2>
+    <h2>🍜 {tx('Eat nearby & bring home', '주변에서 먹을 것 & 사 갈 것')}</h2>
     {list.map((r) => (
       <div class="lp-r">
-        {multi && <h3>📍 {en ? r.en : r.ko}</h3>}
+        {multi && <h3>📍 {tx(r.en, r.ko)}</h3>}
         <div class="lp-cols">
-          {r.eat.length > 0 && <div><p class="lp-k">{en ? 'Eat' : '먹을 것'}</p><ul>{r.eat.map((x: any) => <li set:html={md(en ? x.en : x.ko)} />)}</ul></div>}
-          {r.buy.length > 0 && <div><p class="lp-k">🎁 {en ? 'Bring home' : '사 갈 것'}</p><ul>{r.buy.map((x: any) => <li set:html={md(en ? x.en : x.ko)} />)}</ul></div>}
+          {r.eat.length > 0 && <div><p class="lp-k">{tx('Eat', '먹을 것')}</p><ul>{r.eat.map((x: any) => <li set:html={md(tx(x.en, x.ko))} />)}</ul></div>}
+          {r.buy.length > 0 && <div><p class="lp-k">🎁 {tx('Bring home', '사 갈 것')}</p><ul>{r.buy.map((x: any) => <li set:html={md(tx(x.en, x.ko))} />)}</ul></div>}
         </div>
       </div>
     ))}
-    <p class="lp-tip">{en ? 'To pick the actual restaurant, do what Koreans do: check KakaoMap ratings. They are strict, so 4.0+ means really good.' : '실제 가게는 한국 사람들처럼 카카오맵 평점으로 고르세요. 평점이 짜서 4.0 넘으면 진짜 맛집이에요.'} <a href={href(lang, 'posts/how-koreans-find-good-restaurants/')}>{en ? 'How it works →' : '방법 보기 →'}</a></p>
+    <p class="lp-tip">{tx('To pick the actual restaurant, do what Koreans do: check KakaoMap ratings. They are strict, so 4.0+ means really good.', '실제 가게는 한국 사람들처럼 카카오맵 평점으로 고르세요. 평점이 짜서 4.0 넘으면 진짜 맛집이에요.')} <a href={href(lang, 'posts/how-koreans-find-good-restaurants/')}>{tx('How it works →', '방법 보기 →')}</a></p>
   </section>
 )}
 <style>

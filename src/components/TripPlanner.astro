@@ -1,4 +1,5 @@
 ---
+import { mk } from '../i18n/tr';
 /**
  * K-drama trip planner: pick the dramas you love → a day-by-day route grouped by region,
  * with how to get there, every spot, links to the full guides and a "taxi card"
@@ -11,7 +12,7 @@ import { STAYS, bookingUrl } from '../lib/stays';
 import { getPosts } from '../lib/posts';
 import { href, type Lang } from '../i18n/ui';
 interface Props { lang: Lang }
-const { lang } = Astro.props; const en = lang !== 'ko';
+const { lang } = Astro.props; const en = lang !== 'ko'; const tx = mk(lang);
 const live = new Set((await getPosts(lang)).map((p: any) => p.id.split('/')[0]));
 const list = (films as any[]).filter((f) => live.has(f.guide));
 
@@ -48,21 +49,21 @@ const koAddr = (s: any, zone: string) => {
   return k;
 };
 const data = list.map((f) => ({
-  key: f.key, name: en ? f.en : f.ko, cover: `/covers/title-${f.review}${en ? '' : '-ko'}.jpg`, photo: f.photo, guide: href(lang, `posts/${f.guide}/`),
+  key: f.key, name: tx(f.en, f.ko), cover: `/covers/title-${f.review}${tx('', '-ko')}.jpg`, photo: f.photo, guide: href(lang, `posts/${f.guide}/`),
   spots: f.spots.map((s: any) => { const z = zoneOf(s); return { sub: z === 'seoul' ? subOf(s) : 0, name: en ? `${s.en}` : s.ko, ko: s.ko, area: en ? s.area_en : s.area_ko, zone: z, addr: koAddr(s, z), scene: en ? s.scene_en : s.scene_ko, tip: en ? s.tip_en : s.tip_ko }; }),
 }));
 const cityLabel = (f: any) => { const zs = [...new Set(f.spots.map((s: any) => zoneOf(s)))] as string[];
-  return zs.sort((a, b) => (a === 'abroad' ? 99 : ORDER.indexOf(a)) - (b === 'abroad' ? 99 : ORDER.indexOf(b))).map((z) => z === 'abroad' ? (en ? 'Switzerland' : '스위스') : en ? ZONES[z].en : ZONES[z].ko).join(' · '); };
+  return zs.sort((a, b) => (a === 'abroad' ? 99 : ORDER.indexOf(a)) - (b === 'abroad' ? 99 : ORDER.indexOf(b))).map((z) => z === 'abroad' ? (tx('Switzerland', '스위스')) : en ? ZONES[z].en : ZONES[z].ko).join(' · '); };
 const cityList = ORDER.map((z) => ({ z, name: en ? ZONES[z].en : ZONES[z].ko, n: data.filter((f) => f.spots.some((x: any) => x.zone === z)).length })).filter((c) => c.n > 0);
-const bold = (x: any) => (/\*\*(.+?)\*\*/.exec(en ? x.en : x.ko)?.[1] ?? '').replace(/\s*\(.*?\)\s*/g, ' ').trim();
+const bold = (x: any) => (/\*\*(.+?)\*\*/.exec(tx(x.en, x.ko))?.[1] ?? '').replace(/\s*\(.*?\)\s*/g, ' ').trim();
 const PK = picks as Record<string, any>;
 const HRS: Record<string, number> = { seoul: 0, suwon: 1, cheongju: 1.5, chungju: 1.5, gangneung: 2, mungyeong: 2, pohang: 2.5, changwon: 3, jeonju: 1.5, jeju: 1 };
 const zones = Object.fromEntries(ORDER.map((k) => [k, { hrs: HRS[k], pos: POS[k], fare: FARE[k] ?? 0, name: en ? ZONES[k].en : ZONES[k].ko, how: en ? ZONES[k].how_en : ZONES[k].how_ko, deal: ZONES[k].deal ?? '',
   eat: (PK[k]?.eat ?? []).map(bold).filter(Boolean), buy: (PK[k]?.buy ?? []).map(bold).filter(Boolean),
   stay: STAYS[k] ? bookingUrl(STAYS[k].q, lang) : '' }]));
 const DEALS = {
-  rail: { label: en ? '🚄 KTX & KORAIL PASS tickets' : '🚄 KTX·코레일 패스 예매', url: 'https://www.klook.com/korea-rail/' },
-  wow: { label: en ? '💳 WOWPASS transport + payment card' : '💳 WOWPASS 교통·결제 카드', url: 'https://www.klook.com/en-US/activity/86208-wowpass-card-seoul/' },
+  rail: { label: tx('🚄 KTX & KORAIL PASS tickets', '🚄 KTX·코레일 패스 예매'), url: 'https://www.klook.com/korea-rail/' },
+  wow: { label: tx('💳 WOWPASS transport + payment card', '💳 WOWPASS 교통·결제 카드'), url: 'https://www.klook.com/en-US/activity/86208-wowpass-card-seoul/' },
 };
 const T = en ? {
   eat: '🍜 Eat', buy: '🎁 Bring home',
@@ -97,23 +98,23 @@ const T = en ? {
     <p class="k">🎬 {T.kicker}</p>
     <h1>{T.h1}</h1>
     <p>{T.lead}</p>
-    <p><a href={href(lang, 'my-trip/')}><strong>✈️ {en ? 'Have real dates? Check flight prices and the total cost →' : '날짜가 정해졌다면? 항공권 가격과 총경비 보기 →'}</strong></a></p>
+    <p><a href={href(lang, 'my-trip/')}><strong>✈️ {tx('Have real dates? Check flight prices and the total cost →', '날짜가 정해졌다면? 항공권 가격과 총경비 보기 →')}</strong></a></p>
   </section>
 
-  <h2>{en ? '1. How long is your trip?' : '1. 여행 기간'}</h2>
+  <h2>{tx('1. How long is your trip?', '1. 여행 기간')}</h2>
   <div class="tp-optrow top">
     <label>{T.len}<select data-len>{[3, 4, 5, 6, 7, 8, 10, 14].map((n) => <option value={n} selected={n === 5}>{T.days(n)}</option>)}</select></label>
     <label>{T.ppl}<select data-ppl>{[1, 2, 3, 4].map((n) => <option value={n} selected={n === 2}>{n}</option>)}</select></label>
     <label>{T.style}<select data-style>{T.styles.map((x: string, i: number) => <option value={i} selected={i === 1}>{x}</option>)}</select></label>
   </div>
 
-  <h2>{en ? '2. Which cities? (optional)' : '2. 어느 도시에 갈까요? (선택)'}</h2>
-  <p class="muted small">{en ? 'Pick the cities you can visit. Only their filming locations go into your plan.' : '갈 수 있는 도시를 고르면 그 도시의 촬영지만 일정에 넣어요.'}</p>
+  <h2>{tx('2. Which cities? (optional)', '2. 어느 도시에 갈까요? (선택)')}</h2>
+  <p class="muted small">{tx('Pick the cities you can visit. Only their filming locations go into your plan.', '갈 수 있는 도시를 고르면 그 도시의 촬영지만 일정에 넣어요.')}</p>
   <div class="tp-cities">
     {cityList.map((c) => <button type="button" class="tp-cityb" data-city={c.z}>{c.name} <small>🎬{c.n}</small></button>)}
   </div>
 
-  <h2>{en ? '3. Pick your dramas' : '3. 드라마 고르기'}</h2>
+  <h2>{tx('3. Pick your dramas', '3. 드라마 고르기')}</h2>
   <div class="tp-tools"><button type="button" data-none>{T.none}</button></div>
   <p class="tp-msg" data-msg hidden></p>
   <div class="tp-picks">

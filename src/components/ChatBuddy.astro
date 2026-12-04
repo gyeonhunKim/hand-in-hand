@@ -1,14 +1,15 @@
 ---
+import { mk } from '../i18n/tr';
 // "Ask KChingu": a chat-style helper with no AI. Buttons walk visitors to the right posts, the trip cost page or the
 // "Ask a Korean" form; free text is matched against the site's own search index. Nothing leaves the browser.
 import groups from '../data/idol-groups.json';
 import { href, type Lang } from '../i18n/ui';
 interface Props { lang: Lang }
-const { lang } = Astro.props; const en = lang !== 'ko';
+const { lang } = Astro.props; const en = lang !== 'ko'; const tx = mk(lang);
 const g = [...(groups as any)['boy-groups'], ...(groups as any)['girl-groups']];
 const top = ['BTS', 'SEVENTEEN', 'Stray Kids', 'BLACKPINK', 'aespa', 'IVE', 'TWICE', 'ENHYPEN', 'LE SSERAFIM', 'TOMORROW X TOGETHER'];
 const cfg = {
-  en, index: `/search/${en ? 'en' : 'ko'}.json`,
+  en, index: `/search/${tx('en', 'ko')}.json`,
   groups: top.map((n) => g.find((x: any) => x.name === n)).filter(Boolean).map((x: any) => ({ id: x.id, n: en ? x.name : x.ko, q: [x.name, x.ko] })),
   links: {
     myTrip: href(lang, 'my-trip/'), planner: href(lang, 'trip-planner/'), ask: href(lang, 'ask/'), vote: href(lang, 'vote/'),
@@ -49,7 +50,7 @@ const cfg = {
 };
 ---
 <div class="cb" data-cb>
-  <button type="button" class="cb-fab" data-cb-open aria-label={cfg.T.open}><span aria-hidden="true">💬</span><b>{en ? 'Ask me' : '물어보기'}</b></button>
+  <button type="button" class="cb-fab" data-cb-open aria-label={cfg.T.open}><span aria-hidden="true">💬</span><b>{tx('Ask me', '물어보기')}</b></button>
   <section class="cb-panel" data-cb-panel hidden role="dialog" aria-label={cfg.T.open}>
     <header><div><strong>🇰🇷 {cfg.T.title}</strong><small>{cfg.T.sub}</small></div><button type="button" class="cb-x" data-cb-close aria-label="Close">✕</button></header>
     <div class="cb-log" data-cb-log aria-live="polite"></div>

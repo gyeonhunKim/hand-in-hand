@@ -1,4 +1,5 @@
 ---
+import { mk } from '../i18n/tr';
 /**
  * "My KChingu" (/me/): saved posts, trip cart and Korean progress. Works without an account (browser only);
  * Google sign-in syncs it across devices. Data handling: see Accounts.cs and /privacy/.
@@ -9,12 +10,12 @@ import { href, type Lang } from '../i18n/ui';
 import groupsData from '../data/idol-groups.json';
 import films from '../data/filming.json';
 interface Props { lang: Lang }
-const { lang } = Astro.props; const en = lang !== 'ko';
+const { lang } = Astro.props; const en = lang !== 'ko'; const tx = mk(lang);
 const groups = [...(groupsData as any)['boy-groups'], ...(groupsData as any)['girl-groups']].map((g: any) => ({ id: g.id, n: en ? g.name : g.ko, en: g.name, ko: g.ko, fandom: g.fandom || '', post: g.post || '' }));
 // Trip cart -> planner: filming guides become drama picks (?d=), place names in the slug become regions (?c=).
 const filmMap = Object.fromEntries((films as any[]).map((f) => [f.guide, f.key]));
 const ZONES = ['seoul', 'suwon', 'cheongju', 'chungju', 'gangneung', 'mungyeong', 'pohang', 'changwon', 'jeonju', 'jeju'];
-const words = (await getCollection('words')).map((w: any) => ({ id: w.id, ko: w.data.korean, rom: w.data.romanization, m: w.data.meaning[en ? 'en' : 'ko'] }));
+const words = (await getCollection('words')).map((w: any) => ({ id: w.id, ko: w.data.korean, rom: w.data.romanization, m: w.data.meaning[lang] ?? w.data.meaning.en }));
 const JA = {
   title: 'マイKChingu：保存した記事・旅行カート・韓国語の進み具合', desc: '保存した記事、韓国旅行カート、韓国語学習の進み具合をひとつの場所に。Googleでログインすれば、どの端末でも続きから。',
   h1: 'マイKChingu 👤', hi: 'こんにちは', lead: '保存した記事、旅行カート、韓国語の進み具合をまとめて見られます。記事の🤍保存、単語ページの☐覚えたを押してみてください。',
@@ -64,7 +65,7 @@ const T = lang === 'ja' ? JA : en ? {
 };
 ---
 <Base lang={lang} title={T.title} description={T.desc} altPath="me/">
-  <div id="me" data-lang={lang} data-t={JSON.stringify(T)} data-words={JSON.stringify(words)} data-index={`/search/${en ? 'en' : 'ko'}.json`} data-planner={href(lang, 'trip-planner/')} data-cost={href(lang, 'my-trip/')} data-wordsurl={href(lang, 'learn/')} data-quiz={href(lang, 'quiz/')} data-wordbase={href(lang, 'learn/')} data-groups={JSON.stringify(groups)} data-films={JSON.stringify(filmMap)} data-zones={ZONES.join(',')} data-vote={href(lang, 'vote/')} data-postbase={href(lang, 'posts/')} data-resultbase={href(lang, 'correct/result/')}>
+  <div id="me" data-lang={lang} data-t={JSON.stringify(T)} data-words={JSON.stringify(words)} data-index={`/search/${tx('en', 'ko')}.json`} data-planner={href(lang, 'trip-planner/')} data-cost={href(lang, 'my-trip/')} data-wordsurl={href(lang, 'learn/')} data-quiz={href(lang, 'quiz/')} data-wordbase={href(lang, 'learn/')} data-groups={JSON.stringify(groups)} data-films={JSON.stringify(filmMap)} data-zones={ZONES.join(',')} data-vote={href(lang, 'vote/')} data-postbase={href(lang, 'posts/')} data-resultbase={href(lang, 'correct/result/')}>
     <h1>{T.h1}</h1>
     <p class="lead" id="me-hi">{T.lead}</p>
 

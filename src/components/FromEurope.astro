@@ -1,4 +1,5 @@
 ---
+import { mk } from '../i18n/tr';
 /**
  * "Korea from Europe" travel hub: pick your country → flights from there, live time difference,
  * currency converter (ECB rates via api.frankfurter.dev, in the visitor's browser), plugs, entry (K-ETA).
@@ -11,8 +12,7 @@ import PostCard from './PostCard.astro';
 import Support from './Support.astro';
 import now from '../data/now.json';
 interface Props { lang: Lang }
-const { lang } = Astro.props; const en = lang !== 'ko'; const ja = lang === 'ja';
-const J = (e: string, k: string, j: string) => ja ? j : en ? e : k;
+const { lang } = Astro.props; const en = lang !== 'ko'; const tx = mk(lang); const ja = lang === 'ja';
 const all = await listPosts(lang);
 const live = new Set(all.map((p: any) => p.id.split('/')[0]));
 const link = (slug: string, label: string) => live.has(slug) ? { href: href(lang, `posts/${slug}/`), label } : null;
@@ -83,12 +83,12 @@ const L = ja ? LJA : en ? {
 };
 const md = (s: string) => s.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
 const more = [
-  link('kdrama-filming-locations-europe', J('K-drama filming locations in Europe', '유럽 속 K-드라마 촬영지', 'ヨーロッパの韓国ドラマロケ地')),
-  link('korea-travel-k-eta-2027', J('K-ETA for Europeans in 2027', '2027 유럽인 K-ETA', '2027年 ヨーロッパの人のK-ETA')),
-  link('things-europeans-find-strange-in-korea', J('Things Europeans find strange in Korea', '유럽 사람들이 한국에서 신기해하는 것', 'ヨーロッパの人が韓国で驚くこと')),
-  link('kpop-concerts-europe-2027', J('K-pop concerts in Europe 2027', '2027 유럽 K-pop 콘서트', '2027年 ヨーロッパのK-POPコンサート')),
-  link('money-in-korea-cards-cash', J('Money in Korea: cards and cash', '한국에서 돈 쓰기', '韓国でのお金：カードと現金')),
-  link('incheon-airport-to-seoul', J('Incheon Airport to Seoul', '인천공항에서 서울 가기', '仁川空港からソウルへ')),
+  link('kdrama-filming-locations-europe', tx('K-drama filming locations in Europe', '유럽 속 K-드라마 촬영지')),
+  link('korea-travel-k-eta-2027', tx('K-ETA for Europeans in 2027', '2027 유럽인 K-ETA')),
+  link('things-europeans-find-strange-in-korea', tx('Things Europeans find strange in Korea', '유럽 사람들이 한국에서 신기해하는 것')),
+  link('kpop-concerts-europe-2027', tx('K-pop concerts in Europe 2027', '2027 유럽 K-pop 콘서트')),
+  link('money-in-korea-cards-cash', tx('Money in Korea: cards and cash', '한국에서 돈 쓰기')),
+  link('incheon-airport-to-seoul', tx('Incheon Airport to Seoul', '인천공항에서 서울 가기')),
   // Stories from a Korean living in Europe (series: europe), newest first.
   ...all.filter((p: any) => p.data.series === 'europe').map((p: any) => ({ href: href(lang, `posts/${p.id.split('/')[0]}/`), label: p.data.title })),
 ].filter(Boolean) as { href: string; label: string }[];
@@ -109,38 +109,38 @@ const snaps = [
   ['rome-lemon-gelato', 'Lemon gelato served in a lemon, Rome', '레몬 속에 담긴 레몬 젤라토, 로마', 'レモンに入ったレモンジェラート（ローマ）'],
   ['rome-courtyard', 'A yellow courtyard in Rome', '로마의 노란 안뜰', 'ローマの黄色い中庭'],
 ] as const;
-const nowDate = new Date(now.updated).toLocaleDateString(J('en-GB', 'ko-KR', 'ja-JP'), { year: 'numeric', month: 'long', day: 'numeric' });
+const nowDate = new Date(now.updated).toLocaleDateString(tx('en-GB', 'ko-KR'), { year: 'numeric', month: 'long', day: 'numeric' });
 const ketaHref = live.has('korea-travel-k-eta-2027') ? href(lang, 'posts/korea-travel-k-eta-2027/') : 'https://www.k-eta.go.kr';
 const seenImgs = new Set<string>(); // no repeated thumbnails on one page
 ---
-<Base lang={lang} title={J('My Life in Europe: A Korean in Budapest', '나의 유럽 생활: 부다페스트 사는 한국인', 'ヨーロッパ暮らし：ブダペストに住む韓国人')} description={J('Everyday life of a Korean living in Budapest: stories, snapshots, food and cats, what I am up to now, plus Korea trip tools for Europeans.', '부다페스트 사는 한국인의 일상: 이야기, 사진, 음식과 고양이, 요즘 하는 일, 그리고 유럽에서 한국 가는 사람을 위한 도구.', 'ブダペストに住む韓国人の日常：エッセイ、スナップ写真、ごはんと猫、最近のこと。ヨーロッパから韓国へ行く人のための旅行ツールも。')} altPath="from-europe/" image="/photos/kc-budapest-sunset-castle.webp">
+<Base lang={lang} title={tx('My Life in Europe: A Korean in Budapest', '나의 유럽 생활: 부다페스트 사는 한국인')} description={tx('Everyday life of a Korean living in Budapest: stories, snapshots, food and cats, what I am up to now, plus Korea trip tools for Europeans.', '부다페스트 사는 한국인의 일상: 이야기, 사진, 음식과 고양이, 요즘 하는 일, 그리고 유럽에서 한국 가는 사람을 위한 도구.')} altPath="from-europe/" image="/photos/kc-budapest-sunset-castle.webp">
   <section class="me-hero">
     <p class="k">🇭🇺 BUDAPEST · 🇰🇷</p>
-    <h1>{J('My Life in Europe', '나의 유럽 생활', 'ヨーロッパ暮らし')}</h1>
-    <p>{J('I’m a Korean living in Budapest. This is where I keep the everyday bits: walks by the Danube, neighbourhood cats, food, small trips, and what I’m up to.', '부다페스트에 사는 한국인이에요. 도나우 강 산책, 동네 고양이, 음식, 짧은 여행, 요즘 하는 일 같은 일상을 여기 모아 둬요.', 'ブダペストに住む韓国人です。ドナウ川沿いの散歩、近所の猫、ごはん、小さな旅、最近のことなど、日常のかけらをここに残しています。')}</p>
+    <h1>{tx('My Life in Europe', '나의 유럽 생활')}</h1>
+    <p>{tx('I’m a Korean living in Budapest. This is where I keep the everyday bits: walks by the Danube, neighbourhood cats, food, small trips, and what I’m up to.', '부다페스트에 사는 한국인이에요. 도나우 강 산책, 동네 고양이, 음식, 짧은 여행, 요즘 하는 일 같은 일상을 여기 모아 둬요.')}</p>
   </section>
 
   <section class="me-now">
-    <h2>{J('📍 Now', '📍 요즘', '📍 最近')}</h2>
-    <ul>{now.items.map((i) => <li><span>{i.emoji}</span> {i.link ? <a href={href(lang, i.link)}>{ja ? (i.ja ?? i.en) : en ? i.en : i.ko}</a> : (ja ? (i.ja ?? i.en) : en ? i.en : i.ko)}</li>)}</ul>
-    <p class="muted small">{J('Updated', '업데이트', '更新')} {nowDate}</p>
+    <h2>{tx('📍 Now', '📍 요즘')}</h2>
+    <ul>{now.items.map((i) => <li><span>{i.emoji}</span> {i.link ? <a href={href(lang, i.link)}>{ja ? (i.ja ?? i.en) : tx(i.en, i.ko)}</a> : (ja ? (i.ja ?? i.en) : tx(i.en, i.ko))}</li>)}</ul>
+    <p class="muted small">{tx('Updated', '업데이트')} {nowDate}</p>
   </section>
 
   {stories.length > 0 && <section>
-    <h2>{J('✍️ Stories from Europe', '✍️ 유럽 이야기', '✍️ ヨーロッパのお話')}</h2>
+    <h2>{tx('✍️ Stories from Europe', '✍️ 유럽 이야기')}</h2>
     <div class="grid">{stories.map((p: any) => <PostCard lang={lang} post={p} seen={seenImgs} />)}</div>
   </section>}
 
   <Support lang={lang} compact />
 
   <details class="fe-tools" id="travel">
-  <summary>{J('🧳 Going to Korea from Europe? Flights, time difference, money, plugs & K-ETA', '🧳 유럽에서 한국 가요? 항공편·시차·환율·플러그·K-ETA', '🧳 ヨーロッパから韓国へ？ 航空便・時差・お金・プラグ・K-ETA')}</summary>
+  <summary>{tx('🧳 Going to Korea from Europe? Flights, time difference, money, plugs & K-ETA', '🧳 유럽에서 한국 가요? 항공편·시차·환율·플러그·K-ETA')}</summary>
   <section class="fe-hero">
     <p class="k">🇪🇺 → 🇰🇷 {L.kicker}</p>
     <h2 class="feh">{L.h1}</h2>
     <p>{L.lead}</p>
     <label class="fe-pick">{L.pick}
-      <select data-country>{C.map((c) => <option value={c.c}>{ja ? (c as any).ja : en ? c.en : c.ko}</option>)}</select>
+      <select data-country>{C.map((c) => <option value={c.c}>{ja ? (c as any).ja : tx(c.en, c.ko)}</option>)}</select>
     </label>
   </section>
 
@@ -157,13 +157,13 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
   <section class="fe-tips"><h2>{L.tips}</h2><ul>{[L.t1, L.t2, L.t3, L.t4].map((x) => <li set:html={md(x)} />)}</ul></section>
 
   {more.length > 0 && <section><h2>{L.more}</h2><ul class="fe-more">{more.map((m) => <li><a href={m.href}>{m.label} →</a></li>)}</ul></section>}
-  <p class="muted small">{J('Flight and entry information comes from news reports and changes often. Always check the airline and k-eta.go.kr before booking.', '항공편과 입국 정보는 보도를 바탕으로 했고 자주 바뀌어요. 예약 전에 항공사와 k-eta.go.kr을 꼭 확인하세요.', '航空便と入国の情報は報道に基づくもので、よく変わります。予約前に必ず航空会社とk-eta.go.krで確認してください。')}</p>
+  <p class="muted small">{tx('Flight and entry information comes from news reports and changes often. Always check the airline and k-eta.go.kr before booking.', '항공편과 입국 정보는 보도를 바탕으로 했고 자주 바뀌어요. 예약 전에 항공사와 k-eta.go.kr을 꼭 확인하세요.')}</p>
   </details>
 
   <section class="me-appendix">
-    <h2>{J('📷 Appendix: everyday snapshots', '📷 부록: 일상 사진', '📷 おまけ：日常の写真')}</h2>
+    <h2>{tx('📷 Appendix: everyday snapshots', '📷 부록: 일상 사진')}</h2>
     <div class="me-snaps">{snaps.map(([f, e0, k0, j0]) => { const e = ja ? j0 : e0, k = ja ? j0 : k0; return ( <figure><button type="button" class="snap-open" aria-label={en ? `Enlarge: ${e}` : `크게 보기: ${k}`}><img src={`/photos/kc-${f}.webp`} alt={en ? e : k} loading="lazy" decoding="async" /></button><figcaption>{en ? e : k}</figcaption></figure>); })}</div>
-    <dialog class="snap-box" aria-label={J('Photo', '사진', '写真')}><img alt="" /><p></p><button type="button" class="snap-x" aria-label={J('Close', '닫기', '閉じる')}>✕</button></dialog>
+    <dialog class="snap-box" aria-label={tx('Photo', '사진')}><img alt="" /><p></p><button type="button" class="snap-x" aria-label={tx('Close', '닫기')}>✕</button></dialog>
   </section>
   <script is:inline>if (location.hash === '#travel') { const d = document.getElementById('travel'); if (d) { d.open = true; d.scrollIntoView(); } }</script>
 </Base>

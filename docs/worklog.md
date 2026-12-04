@@ -42,6 +42,7 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - 'What the subtitles missed' episode posts (need the owner's 3–5 scene notes per episode)
 
 ## Done
+- A, 2026-12-04: i18n: component strings now go through `tx(English, 한국어)` (src/i18n/tr.ts) with per-language dictionaries `src/i18n/dict/<lang>.json` keyed by the English text (data items with en/ko fields too). `python3 tools/i18n_missing.py <lang> [Component or data]` lists untranslated strings; `tools/i18n_merge.py <lang> file.json` merges. ja: travel hub (map, places.json ja), word meanings (words.json meaning.ja), /ja/ask/, /ja/correct/, header/footer.
 - A, 2026-12-04: scheduled hot posts (EN/KO): suneung-day-korea-explained (12-08), korean-job-hunting-slang (12-09), korean-housing-cheongyak-jeonse-explained (12-10), korea-30-million-tourists-what-changes (12-11). Europe page: snapshots moved to the bottom as an appendix.
 - A, 2026-12-04: travel hub: map first (Incheon Airport ✈ marker on KoreaMap), destinations, start here, compact tools grid, guides list 12 + "show more"; night bus post photos (Wikimedia CC BY-SA, files wc-*).
 - A, 2026-12-04: ja hub pages (home, learn, hot, idol-trips, from-europe, me, vote), ja-only lists, Japanese strings for Europe/My page/vote/learn; Europe page: stories above snapshots.

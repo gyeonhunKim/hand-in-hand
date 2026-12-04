@@ -77,7 +77,7 @@ const words = defineCollection({
   schema: z.object({
     korean: z.string(),
     romanization: z.string(),           // Revised Romanization (+ common spelling)
-    meaning: z.object({ en: z.string(), ko: z.string() }),
+    meaning: z.object({ en: z.string(), ko: z.string(), ja: z.string().optional() }),
     explanation: z.object({ en: z.string(), ko: z.string() }),
     example: z.object({ ko: z.string(), romanization: z.string(), en: z.string() }).optional(),
     level: z.enum(['beginner', 'intermediate']).default('beginner'),

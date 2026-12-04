@@ -5,7 +5,8 @@
     "romanization": "kkanbu (often written gganbu)",
     "meaning": {
       "en": "a partner who shares everything with you",
-      "ko": "네 것 내 것 없이 다 나누는 단짝"
+      "ko": "네 것 내 것 없이 다 나누는 단짝",
+      "ja": "何でも分け合う相棒"
     },
     "explanation": {
       "en": "A childhood word from playing marbles and ddakji: your gganbu shares your marbles, your wins and your losses, with no \"mine\" and \"yours\". It's much stronger than \"friend\", which is why the marbles episode of Squid Game hits Korean viewers so hard.",
@@ -27,7 +28,8 @@
     "romanization": "mugunghwa kkochi pieotseumnida",
     "meaning": {
       "en": "\"The rose of Sharon has bloomed\" (the Korean Red Light, Green Light)",
-      "ko": "한국판 \"Red Light, Green Light\" 놀이"
+      "ko": "한국판 \"Red Light, Green Light\" 놀이",
+      "ja": "「ムクゲの花が咲きました」（韓国版だるまさんがころんだ）"
     },
     "explanation": {
       "en": "The chant from the first game in Squid Game. The mugunghwa (rose of Sharon) is South Korea's national flower, so the very first game quietly carries a layer about Korea itself. The English name \"Red Light, Green Light\" loses all of that.",
@@ -44,7 +46,8 @@
     "romanization": "hyeong (often written hyung)",
     "meaning": {
       "en": "older brother (said by a male to an older male)",
-      "ko": "남자가 나이 많은 남자를 부르는 말"
+      "ko": "남자가 나이 많은 남자를 부르는 말",
+      "ja": "兄（男性から年上の男性へ）"
     },
     "explanation": {
       "en": "Men call an older man \"hyeong\", even if they're not related. Starting to call someone hyeong means you've become close. In survival shows, who calls whom hyeong tells you a lot about alliances.",
@@ -140,7 +143,8 @@
     "romanization": "nuna (often written noona)",
     "meaning": {
       "en": "older sister (said by a male to an older female)",
-      "ko": "남자가 나이 많은 여자를 부르는 말"
+      "ko": "남자가 나이 많은 여자를 부르는 말",
+      "ja": "姉（男性から年上の女性へ）"
     },
     "explanation": {
       "en": "What a man calls an older woman he's close to. Women use \"eonni\" for older women and \"oppa\" for older men.",
@@ -235,7 +239,8 @@
     "romanization": "sajangnim",
     "meaning": {
       "en": "boss / sir (literally \"company president\")",
-      "ko": "사장님 (가게 주인이나 상대를 높여 부르는 말)"
+      "ko": "사장님 (가게 주인이나 상대를 높여 부르는 말)",
+      "ja": "社長さん（お店の人への呼びかけにも）"
     },
     "explanation": {
       "en": "Literally \"company president\", but Koreans use it for shop owners, bosses, or anyone they want to address politely. In Squid Game, Ali calls Sang-woo \"sajangnim\", which shows the respect and power gap between them.",
@@ -251,7 +256,8 @@
     "romanization": "banmal",
     "meaning": {
       "en": "casual (informal) speech",
-      "ko": "친구끼리 쓰는 편한 말투"
+      "ko": "친구끼리 쓰는 편한 말투",
+      "ja": "タメ口"
     },
     "explanation": {
       "en": "Korean has polite speech (jondaenmal) and casual speech (banmal). Switching to banmal can mean \"we're close now\"... or be rude, if the other person didn't agree. Subtitles almost never show this, but Korean viewers notice every switch.",
@@ -274,7 +280,8 @@
     "romanization": "baesin",
     "meaning": {
       "en": "betrayal",
-      "ko": "배신"
+      "ko": "배신",
+      "ja": "裏切り"
     },
     "explanation": {
       "en": "You'll hear it a lot in The Devil's Plan. \"Baesinhaetda\" means \"(someone) betrayed\". A survival show without baesin is no survival show.",
@@ -296,7 +303,8 @@
     "romanization": "daebak",
     "meaning": {
       "en": "awesome! / jackpot! / no way!",
-      "ko": "대박"
+      "ko": "대박",
+      "ja": "すごい！／大当たり！／まさか！"
     },
     "explanation": {
       "en": "Probably the most famous Korean slang word. It works for great news (\"daebak!\"), shock (\"daebak...\") or a big success. Tone of voice tells you which.",
@@ -395,7 +403,8 @@
     "romanization": "jinjja",
     "meaning": {
       "en": "really / for real",
-      "ko": "진짜"
+      "ko": "진짜",
+      "ja": "本当に／マジで"
     },
     "explanation": {
       "en": "Use it as a question (\"jinjja?\" = really?) or to make something stronger (\"jinjja jaemisseo\" = it's really fun).",
@@ -421,7 +430,8 @@
     "romanization": "chingu",
     "meaning": {
       "en": "friend",
-      "ko": "친구"
+      "ko": "친구",
+      "ja": "友だち"
     },
     "explanation": {
       "en": "The word in our name! In Korea, \"chingu\" usually means someone your own age; friends who are older become hyeong, nuna, oppa or eonni.",
@@ -447,7 +457,8 @@
     "romanization": "dalgona",
     "meaning": {
       "en": "honeycomb toffee candy",
-      "ko": "달고나"
+      "ko": "달고나",
+      "ja": "カルメ焼き（タルゴナ）"
     },
     "explanation": {
       "en": "Melted sugar and baking soda pressed flat with a shape stamped in the middle. Kids tried to cut out the shape without breaking it to win another one. Squid Game made it famous worldwide.",
@@ -463,7 +474,8 @@
     "romanization": "bamti",
     "meaning": {
       "en": "ugly, tacky, meh",
-      "ko": "못생겼다, 촌스럽다, 별로다"
+      "ko": "못생겼다, 촌스럽다, 별로다",
+      "ja": "ダサい、いまいち"
     },
     "explanation": {
       "en": "Gen-Z slang for anything ugly, tacky or just \"meh\": an outfit, a haircut, a photo. It reportedly started as a meme about a game player called Bamti with a hilariously odd avatar. Its joke opposite is \"Jang Wonyoung\": something gorgeous is \"so Jang Wonyoung\".",
@@ -485,7 +497,8 @@
     "romanization": "jiji",
     "meaning": {
       "en": "GG (good game), I give up",
-      "ko": "GG, 졌다, 포기"
+      "ko": "GG, 졌다, 포기",
+      "ja": "GG（グッドゲーム）、降参"
     },
     "explanation": {
       "en": "ㅈㅈ is the first consonants of 지지, the Korean way of writing \"GG\". In games, \"ㅈㅈ 치다\" means to type GG and give up. In real life Koreans say it jokingly when they lose at anything, from rock-paper-scissors to a diet.",
@@ -515,7 +528,8 @@
     "romanization": "ajaseu",
     "meaning": {
       "en": "thanks! (casual)",
-      "ko": "고마워 (가볍게)"
+      "ko": "고마워 (가볍게)",
+      "ja": "サンキュー！（くだけた言い方）"
     },
     "explanation": {
       "en": "A super casual \"thanks\" borrowed from the Japanese slang azasu (short for arigatou gozaimasu). Use it with friends only, never with your boss.",
@@ -537,7 +551,8 @@
     "romanization": "kingbanne (from kingbatda)",
     "meaning": {
       "en": "so annoying! / that's infuriating (in a funny way)",
-      "ko": "엄청 열받네 (장난스럽게)"
+      "ko": "엄청 열받네 (장난스럽게)",
+      "ja": "超ムカつく！（笑える意味で）"
     },
     "explanation": {
       "en": "\"King\" + 열받다 (to get angry). It's annoyance turned up to king level, but said with a smile. Perfect when a friend teases you.",
@@ -559,7 +574,8 @@
     "romanization": "reokki biki (Lucky Vicky)",
     "meaning": {
       "en": "lucky me! (turning anything into good luck)",
-      "ko": "오히려 좋아! 다 행운이야"
+      "ko": "오히려 좋아! 다 행운이야",
+      "ja": "ラッキー！（何でもポジティブに考える）"
     },
     "explanation": {
       "en": "From IVE's Jang Wonyoung, whose English name is Vicky. In 2024 her ultra-positive way of seeing things (\"Wonyoung-style thinking\") became a meme: missed the bus? The next one is emptier. Lucky Vicky!",
@@ -581,7 +597,8 @@
     "romanization": "keombaek",
     "meaning": {
       "en": "comeback (new release)",
-      "ko": "컴백, 신곡 활동"
+      "ko": "컴백, 신곡 활동",
+      "ja": "カムバック（新曲リリース）"
     },
     "explanation": {
       "en": "In K-pop, a comeback isn't a return after years away. It means any new release and the promotion period around it, even a few months after the last one.",
@@ -598,7 +615,8 @@
     "romanization": "choeae",
     "meaning": {
       "en": "bias, your favourite member",
-      "ko": "가장 좋아하는 멤버"
+      "ko": "가장 좋아하는 멤버",
+      "ja": "推し（一番好きなメンバー）"
     },
     "explanation": {
       "en": "최 (most) + 애 (love): your number one. Your second favourite is your 차애 (chaae). International fans say \"bias\"; Korean fans say choeae.",
@@ -696,7 +714,8 @@
     "romanization": "mangnae (often written maknae)",
     "meaning": {
       "en": "the youngest member",
-      "ko": "가장 어린 멤버"
+      "ko": "가장 어린 멤버",
+      "ja": "マンネ（末っ子メンバー）"
     },
     "explanation": {
       "en": "The youngest in any group: a family, an office team or a K-pop group. It's pronounced \"mang-nae\", which is why you'll see both spellings.",
@@ -792,7 +811,8 @@
     "romanization": "aegyosal",
     "meaning": {
       "en": "the little puffy line under your eyes",
-      "ko": "눈 밑 볼록한 살"
+      "ko": "눈 밑 볼록한 살",
+      "ja": "涙袋"
     },
     "explanation": {
       "en": "The small puffy fold right under the lower lash line. In Korea it's considered cute and youthful, so Korean makeup often highlights it with a light shimmer and a soft shadow line.",
@@ -817,7 +837,8 @@
     "romanization": "mulgwang",
     "meaning": {
       "en": "\"water glow\" dewy skin",
-      "ko": "촉촉하게 빛나는 피부"
+      "ko": "촉촉하게 빛나는 피부",
+      "ja": "「水光」みずみずしいツヤ肌"
     },
     "explanation": {
       "en": "물 (water) + 광 (shine): skin that looks fresh and dewy, like it just drank a glass of water. Its cousin is 윤광 (yungwang), a softer, satin glow.",
@@ -834,7 +855,8 @@
     "romanization": "kusyeon",
     "meaning": {
       "en": "cushion foundation",
-      "ko": "쿠션 파운데이션"
+      "ko": "쿠션 파운데이션",
+      "ja": "クッションファンデ"
     },
     "explanation": {
       "en": "A compact with liquid foundation soaked into a sponge, tapped on with a puff. A Korean invention and still the base of most Korean everyday makeup.",
@@ -851,7 +873,8 @@
     "romanization": "bomnal",
     "meaning": {
       "en": "spring day",
-      "ko": "봄날"
+      "ko": "봄날",
+      "ja": "春の日"
     },
     "explanation": {
       "en": "봄 (spring) + 날 (day). Also the title of BTS's 2017 song \"Spring Day\", a song about missing someone and waiting for spring.",
@@ -868,7 +891,8 @@
     "romanization": "sinhodeung",
     "meaning": {
       "en": "traffic light",
-      "ko": "신호등"
+      "ko": "신호등",
+      "ja": "信号機"
     },
     "explanation": {
       "en": "A useful everyday word, and the title of Lee Mu-jin's 2021 hit \"Traffic light\", about feeling stuck between red and green in your early twenties.",
@@ -885,7 +909,8 @@
     "romanization": "kwinka",
     "meaning": {
       "en": "the most popular, prettiest girl",
-      "ko": "가장 인기 많은 여자"
+      "ko": "가장 인기 많은 여자",
+      "ja": "学校一の人気者の女の子"
     },
     "explanation": {
       "en": "From \"queen card\": the girl everyone wants to be friends with. The male version is 킹카 (kingka). (G)I-DLE's 2023 hit \"Queencard\" plays with the idea that everyone can feel like one.",
@@ -902,7 +927,8 @@
     "romanization": "sseom",
     "meaning": {
       "en": "\"something\": the stage before dating",
-      "ko": "사귀기 전 미묘한 관계"
+      "ko": "사귀기 전 미묘한 관계",
+      "ja": "「サム」付き合う前のいい感じの関係"
     },
     "explanation": {
       "en": "From the English \"something\": when two people clearly like each other but aren't officially together yet. \"We're in a sseom\" = there's something going on.",
@@ -924,7 +950,8 @@
     "romanization": "mildang",
     "meaning": {
       "en": "push and pull (playing hard to get)",
-      "ko": "밀고 당기기"
+      "ko": "밀고 당기기",
+      "ja": "駆け引き"
     },
     "explanation": {
       "en": "Short for 밀고 당기기, \"pushing and pulling\": acting interested, then distant, then interested again to keep someone hooked.",
@@ -946,7 +973,8 @@
     "romanization": "mossol",
     "meaning": {
       "en": "someone who has never dated",
-      "ko": "한 번도 연애 안 해 본 사람"
+      "ko": "한 번도 연애 안 해 본 사람",
+      "ja": "恋愛経験ゼロの人"
     },
     "explanation": {
       "en": "Short for 모태솔로, \"single since birth\". Koreans use it jokingly about themselves all the time.",
@@ -968,7 +996,8 @@
     "romanization": "ikssip (ilgssip)",
     "meaning": {
       "en": "\"read and ignored\" (left on read)",
-      "ko": "읽고 답장 안 함"
+      "ko": "읽고 답장 안 함",
+      "ja": "既読スルー"
     },
     "explanation": {
       "en": "읽다 (read) + 씹다 (to chew, slang for ignoring): you read the message and didn't reply. The KakaoTalk \"1\" disappeared, but no answer came. Painful.",
@@ -990,7 +1019,8 @@
     "romanization": "simkung",
     "meaning": {
       "en": "heart-thump (when something is so cute or romantic)",
-      "ko": "심장이 쿵"
+      "ko": "심장이 쿵",
+      "ja": "胸キュン"
     },
     "explanation": {
       "en": "심장 (heart) + 쿵 (thump): that sudden heart-drop when someone does something unbearably cute or romantic.",
@@ -1012,7 +1042,8 @@
     "romanization": "heol",
     "meaning": {
       "en": "OMG / what?! / no way",
-      "ko": "헐 (놀람)"
+      "ko": "헐 (놀람)",
+      "ja": "えっ！／うそ！"
     },
     "explanation": {
       "en": "The all-purpose shock sound. Good news, bad news, unbelievable gossip: 헐. Say it with a long breath for extra drama: 허얼.",
@@ -1034,7 +1065,8 @@
     "romanization": "aigo",
     "meaning": {
       "en": "oh dear / oof / goodness",
-      "ko": "아이고"
+      "ko": "아이고",
+      "ja": "あらまあ／やれやれ"
     },
     "explanation": {
       "en": "A sigh of tiredness, sympathy, surprise or exasperation. Grandmas say it when sitting down; dramas use it when everything goes wrong.",
@@ -1137,7 +1169,8 @@
     "romanization": "eotteokae",
     "meaning": {
       "en": "what do I do?! / oh no",
-      "ko": "어떻게 해"
+      "ko": "어떻게 해",
+      "ja": "どうしよう！"
     },
     "explanation": {
       "en": "Short for 어떻게 해 (\"how do I do it?\"), but it really means \"oh no, what now?!\". The most-screamed line in K-drama history.",
@@ -1159,7 +1192,8 @@
     "romanization": "jamkkanman",
     "meaning": {
       "en": "wait a moment!",
-      "ko": "잠깐만"
+      "ko": "잠깐만",
+      "ja": "ちょっと待って！"
     },
     "explanation": {
       "en": "\"Just a moment!\" The line right before someone grabs a wrist in a K-drama.",
@@ -1181,7 +1215,8 @@
     "romanization": "gwaenchana",
     "meaning": {
       "en": "it's okay / are you okay?",
-      "ko": "괜찮아"
+      "ko": "괜찮아",
+      "ja": "大丈夫／大丈夫？"
     },
     "explanation": {
       "en": "Statement or question depending on tone: \"It's fine\" or \"Are you okay?\". In dramas, the person saying \"괜찮아\" is usually not okay at all.",
@@ -1203,7 +1238,8 @@
     "romanization": "ipdeok",
     "meaning": {
       "en": "falling into a fandom",
-      "ko": "팬이 되기 시작함"
+      "ko": "팬이 되기 시작함",
+      "ja": "沼落ち（ファンになること）"
     },
     "explanation": {
       "en": "입 (enter) + 덕 (from 오덕, fan): the moment you become a fan. Fans love sharing their \"입덕 영상\", the video that made them fall.",
@@ -1225,7 +1261,8 @@
     "romanization": "deokjil",
     "meaning": {
       "en": "being a fan (fan activities)",
-      "ko": "팬 활동"
+      "ko": "팬 활동",
+      "ja": "オタ活"
     },
     "explanation": {
       "en": "Everything you do as a fan: streaming, buying albums, watching every fancam at 3am. Your hobby, but make it intense.",
@@ -1247,7 +1284,8 @@
     "romanization": "jikkaem",
     "meaning": {
       "en": "fancam (camera on one member)",
-      "ko": "한 멤버만 찍은 영상"
+      "ko": "한 멤버만 찍은 영상",
+      "ja": "チッケム（1人だけを撮ったファンカム）"
     },
     "explanation": {
       "en": "직접 (directly) + 캠 (cam): a video focused on one member during a performance. Music shows post official ones; fans film their own at concerts.",
@@ -1269,7 +1307,8 @@
     "romanization": "ttechang",
     "meaning": {
       "en": "the whole crowd singing along",
-      "ko": "관객 모두 함께 노래하기"
+      "ko": "관객 모두 함께 노래하기",
+      "ja": "会場みんなで大合唱"
     },
     "explanation": {
       "en": "떼 (crowd) + 창 (singing): when the entire audience sings the song back to the artist. Korean concerts are famous for it.",
@@ -1291,7 +1330,8 @@
     "romanization": "bonjin",
     "meaning": {
       "en": "your main fandom (home base)",
-      "ko": "가장 메인으로 좋아하는 그룹"
+      "ko": "가장 메인으로 좋아하는 그룹",
+      "ja": "本命のグループ（ホーム）"
     },
     "explanation": {
       "en": "Borrowed from StarCraft, where it means your main base. Your 본진 is your number-one group; other groups you like are side fandoms.",
@@ -1321,7 +1361,8 @@
     "romanization": "eung eung (응응)",
     "meaning": {
       "en": "yeah / ok",
-      "ko": "응응"
+      "ko": "응응",
+      "ja": "うん／OK"
     },
     "explanation": {
       "en": "The first consonants of 응응, \"yeah yeah\". The laziest, most common reply in Korean texting.",
@@ -1338,7 +1379,8 @@
     "romanization": "okei (오케이)",
     "meaning": {
       "en": "OK",
-      "ko": "오케이"
+      "ko": "오케이",
+      "ja": "OK"
     },
     "explanation": {
       "en": "The first consonants of 오케이, \"okay\". Often written ㅇㅋㅇㅋ.",
@@ -1355,7 +1397,8 @@
     "romanization": "rieol (리얼)",
     "meaning": {
       "en": "for real / literally",
-      "ko": "리얼, 진짜"
+      "ko": "리얼, 진짜",
+      "ja": "ガチで／マジで"
     },
     "explanation": {
       "en": "The first consonants of 리얼, \"real\". Used to agree hard: \"ㄹㅇ\" = \"so true\".",
@@ -1380,7 +1423,8 @@
     "romanization": "gamsa (감사)",
     "meaning": {
       "en": "thanks",
-      "ko": "감사"
+      "ko": "감사",
+      "ja": "ありがと"
     },
     "explanation": {
       "en": "The first consonants of 감사, \"thanks\". Casual; with someone older, type the full 감사합니다.",
@@ -1397,7 +1441,8 @@
     "romanization": "(crying eyes)",
     "meaning": {
       "en": "crying, sad (or happy tears)",
-      "ko": "눈물"
+      "ko": "눈물",
+      "ja": "泣き（悲しい涙もうれし涙も）"
     },
     "explanation": {
       "en": "Not a word but a face: two eyes with tears streaming down. More ㅠ = more tears. Also written ㅜㅜ.",
@@ -1414,7 +1459,8 @@
     "romanization": "pyeonuijeom",
     "meaning": {
       "en": "convenience store",
-      "ko": "편의점"
+      "ko": "편의점",
+      "ja": "コンビニ"
     },
     "explanation": {
       "en": "CU, GS25, 7-Eleven, emart24: Korea has a convenience store on almost every corner, many open 24 hours, often with tables and hot water for instant noodles.",
@@ -1436,7 +1482,8 @@
     "romanization": "won peulleoseu won",
     "meaning": {
       "en": "buy one, get one free",
-      "ko": "하나 사면 하나 더"
+      "ko": "하나 사면 하나 더",
+      "ja": "1つ買うと1つ無料"
     },
     "explanation": {
       "en": "The most exciting sign in a Korean convenience store. 2+1 means buy two, get one free. Koreans plan snack runs around these deals.",
@@ -1458,7 +1505,8 @@
     "romanization": "samgakgimbap",
     "meaning": {
       "en": "triangle kimbap (rice ball wrapped in seaweed)",
-      "ko": "삼각김밥"
+      "ko": "삼각김밥",
+      "ja": "三角キンパ（おにぎり）"
     },
     "explanation": {
       "en": "A triangle of rice with a filling, wrapped in seaweed. The wrapper has numbered tabs: pull 1, then 2 and 3, and the seaweed stays crispy.",
@@ -1475,7 +1523,8 @@
     "romanization": "keomnamyeon",
     "meaning": {
       "en": "cup noodles",
-      "ko": "컵라면"
+      "ko": "컵라면",
+      "ja": "カップラーメン"
     },
     "explanation": {
       "en": "Instant noodles in a cup. Pronounced \"keom-na-myeon\". Korean convenience stores have hot water dispensers so you can eat them right there.",
@@ -1492,7 +1541,8 @@
     "romanization": "banana uyu",
     "meaning": {
       "en": "banana milk",
-      "ko": "바나나우유"
+      "ko": "바나나우유",
+      "ja": "バナナ牛乳"
     },
     "explanation": {
       "en": "The iconic banana-flavoured milk in the little round bottle, sold in Korea since the 1970s. Koreans drink it with a straw, often after a public bath.",
@@ -1509,7 +1559,8 @@
     "romanization": "yeogiyo",
     "meaning": {
       "en": "excuse me! (calling staff)",
-      "ko": "여기요 (직원 부를 때)"
+      "ko": "여기요 (직원 부를 때)",
+      "ja": "すみません！（店員さんを呼ぶとき）"
     },
     "explanation": {
       "en": "Literally \"over here!\". In Korean restaurants you call the staff over; nobody will be offended. Raise your hand and say it clearly.",
@@ -1531,7 +1582,8 @@
     "romanization": "imo",
     "meaning": {
       "en": "aunt (also: the lady running a restaurant)",
-      "ko": "이모"
+      "ko": "이모",
+      "ja": "おばさん（食堂のおばちゃんにも）"
     },
     "explanation": {
       "en": "Literally your mother's sister, but Koreans also call the middle-aged women who run small restaurants \"이모\". It's warm and friendly.",
@@ -1553,7 +1605,8 @@
     "romanization": "masisseoyo",
     "meaning": {
       "en": "it's delicious",
-      "ko": "맛있어요"
+      "ko": "맛있어요",
+      "ja": "おいしいです"
     },
     "explanation": {
       "en": "The phrase that makes Korean restaurant owners smile. Casual version: 맛있어 (masisseo). Super delicious: 진짜 맛있어요.",
@@ -1575,7 +1628,8 @@
     "romanization": "gyesanhae juseyo",
     "meaning": {
       "en": "the bill, please",
-      "ko": "계산해 주세요"
+      "ko": "계산해 주세요",
+      "ja": "お会計お願いします"
     },
     "explanation": {
       "en": "\"Please calculate it\". In many Korean restaurants you pay at the counter by the door, so you can also just walk up and say it there.",
@@ -1592,7 +1646,8 @@
     "romanization": "deol maepge hae juseyo",
     "meaning": {
       "en": "make it less spicy, please",
-      "ko": "덜 맵게 해 주세요"
+      "ko": "덜 맵게 해 주세요",
+      "ja": "辛さ控えめでお願いします"
     },
     "explanation": {
       "en": "덜 (less) + 맵게 (spicy). A lifesaver. \"Not spicy at all\" is 안 맵게 (an maepge).",
@@ -1609,7 +1664,8 @@
     "romanization": "kaltoe",
     "meaning": {
       "en": "leaving work exactly on time",
-      "ko": "정시 퇴근"
+      "ko": "정시 퇴근",
+      "ja": "定時ぴったりに退勤"
     },
     "explanation": {
       "en": "칼 (knife, as in \"sharp\") + 퇴근 (leaving work): leaving the second your shift ends. A small victory in Korean office culture.",
@@ -1631,7 +1687,8 @@
     "romanization": "yageun",
     "meaning": {
       "en": "overtime, working late",
-      "ko": "야근"
+      "ko": "야근",
+      "ja": "残業"
     },
     "explanation": {
       "en": "Working late into the evening. The opposite of 칼퇴.",
@@ -1653,7 +1710,8 @@
     "romanization": "hoesik",
     "meaning": {
       "en": "team dinner (with coworkers)",
-      "ko": "회식"
+      "ko": "회식",
+      "ja": "会社の飲み会"
     },
     "explanation": {
       "en": "A team dinner, often Korean BBQ, sometimes followed by 2차 (round two) and 3차 (round three): drinks, then karaoke.",
@@ -1675,7 +1733,8 @@
     "romanization": "wolgeup rupang",
     "meaning": {
       "en": "someone who gets paid but barely works",
-      "ko": "월급만 받아 가는 사람"
+      "ko": "월급만 받아 가는 사람",
+      "ja": "給料泥棒（ほぼ働かない人）"
     },
     "explanation": {
       "en": "월급 (salary) + 루팡 (Lupin, the famous thief): someone who \"steals\" their salary by doing very little. Usually said as a joke about yourself.",
@@ -1692,7 +1751,8 @@
     "romanization": "bulgeum",
     "meaning": {
       "en": "\"fire Friday\": Friday night out",
-      "ko": "불타는 금요일"
+      "ko": "불타는 금요일",
+      "ja": "「花金」金曜の夜遊び"
     },
     "explanation": {
       "en": "Short for 불타는 금요일, \"burning Friday\". The weekend has started and the night is young.",
@@ -1714,7 +1774,8 @@
     "romanization": "seukin",
     "meaning": {
       "en": "toner (in Korean, \"skin\")",
-      "ko": "스킨 (토너)"
+      "ko": "스킨 (토너)",
+      "ja": "化粧水（韓国では「スキン」）"
     },
     "explanation": {
       "en": "Confusing but true: Koreans often call toner \"스킨\" (skin). And lotion is often \"로션\". So \"스킨로션\" means toner + lotion, the classic basic set.",
@@ -1731,7 +1792,8 @@
     "romanization": "aempeul",
     "meaning": {
       "en": "ampoule (concentrated serum)",
-      "ko": "앰플"
+      "ko": "앰플",
+      "ja": "アンプル（高濃度美容液）"
     },
     "explanation": {
       "en": "A small, highly concentrated treatment, usually stronger than a serum. You use only a few drops.",
@@ -1748,7 +1810,8 @@
     "romanization": "seonkeurim",
     "meaning": {
       "en": "sunscreen",
-      "ko": "선크림"
+      "ko": "선크림",
+      "ja": "日焼け止め"
     },
     "explanation": {
       "en": "Korean for sunscreen (\"sun cream\"). Koreans wear it every day, even in winter. Look for SPF and PA++++ on the label.",
@@ -1765,7 +1828,8 @@
     "romanization": "subun",
     "meaning": {
       "en": "moisture, hydration",
-      "ko": "수분"
+      "ko": "수분",
+      "ja": "うるおい、保湿"
     },
     "explanation": {
       "en": "On a label, 수분 means the product is about hydration. 수분크림 (subun keurim) = moisturising cream.",
@@ -1782,7 +1846,8 @@
     "romanization": "mibaek",
     "meaning": {
       "en": "brightening (for dark spots)",
-      "ko": "미백"
+      "ko": "미백",
+      "ja": "美白（シミ対策）"
     },
     "explanation": {
       "en": "Usually translated as \"whitening\", but on Korean products it means a brightening function: evening out dark spots and dullness.",
@@ -1799,7 +1864,8 @@
     "romanization": "noraebang",
     "meaning": {
       "en": "karaoke room",
-      "ko": "노래방"
+      "ko": "노래방",
+      "ja": "カラオケ"
     },
     "explanation": {
       "en": "노래 (song) + 방 (room): a private karaoke room for you and your friends. A core part of Korean nightlife.",
@@ -1821,7 +1887,8 @@
     "romanization": "koin noraebang",
     "meaning": {
       "en": "coin karaoke (pay per song)",
-      "ko": "코인노래방"
+      "ko": "코인노래방",
+      "ja": "コインカラオケ（1曲ずつ払う）"
     },
     "explanation": {
       "en": "A tiny booth where you pay per song instead of per hour. Perfect for one or two people, or for singing alone.",
@@ -1838,7 +1905,8 @@
     "romanization": "aechanggok",
     "meaning": {
       "en": "your go-to karaoke song",
-      "ko": "자주 부르는 노래"
+      "ko": "자주 부르는 노래",
+      "ja": "十八番の曲"
     },
     "explanation": {
       "en": "The song you always sing at karaoke, the one you can nail. Koreans will ask: \"애창곡이 뭐야?\"",
@@ -1860,7 +1928,8 @@
     "romanization": "goeum",
     "meaning": {
       "en": "high notes",
-      "ko": "고음"
+      "ko": "고음",
+      "ja": "高音"
     },
     "explanation": {
       "en": "The high note everyone waits for. Hitting it gets cheers; missing it gets even louder laughter.",
@@ -1877,7 +1946,8 @@
     "romanization": "taembeorin",
     "meaning": {
       "en": "tambourine",
-      "ko": "탬버린"
+      "ko": "탬버린",
+      "ja": "タンバリン"
     },
     "explanation": {
       "en": "Every Korean karaoke room has tambourines. If you don't want to sing, you're on tambourine duty.",
@@ -1894,7 +1964,8 @@
     "romanization": "eungwonbong",
     "meaning": {
       "en": "official lightstick",
-      "ko": "응원봉"
+      "ko": "응원봉",
+      "ja": "公式ペンライト"
     },
     "explanation": {
       "en": "Each K-pop group has its own official lightstick with a unique design. At concerts they light up and change colour together.",
@@ -1911,7 +1982,8 @@
     "romanization": "eungwonbeop",
     "meaning": {
       "en": "official fan chant",
-      "ko": "응원법"
+      "ko": "응원법",
+      "ja": "公式の掛け声"
     },
     "explanation": {
       "en": "The official chant fans shout during songs, often the members' names in order. Agencies release a guide before comebacks.",
@@ -1928,7 +2000,8 @@
     "romanization": "poka",
     "meaning": {
       "en": "photocard",
-      "ko": "포토카드"
+      "ko": "포토카드",
+      "ja": "トレカ"
     },
     "explanation": {
       "en": "Short for 포토카드 (photocard): a random member card inside albums. Fans trade them to get their bias.",
@@ -1950,7 +2023,8 @@
     "romanization": "saengil kape (saengka)",
     "meaning": {
       "en": "birthday café event",
-      "ko": "생일카페 (생카)"
+      "ko": "생일카페 (생카)",
+      "ja": "センイルカフェ（誕生日カフェ）"
     },
     "explanation": {
       "en": "Fans decorate a café for an idol's birthday with photos and banners and hand out free goodies. Short form: 생카.",
@@ -1967,7 +2041,8 @@
     "romanization": "paendeommyeong",
     "meaning": {
       "en": "official fandom name",
-      "ko": "팬덤 이름"
+      "ko": "팬덤 이름",
+      "ja": "公式ファンダム名"
     },
     "explanation": {
       "en": "Every K-pop group's fans have an official name: ARMY for BTS, BLINK for BLACKPINK, ONCE for TWICE.",
@@ -1984,7 +2059,8 @@
     "romanization": "tiketing",
     "meaning": {
       "en": "ticketing (the race to buy concert tickets)",
-      "ko": "티켓팅"
+      "ko": "티켓팅",
+      "ja": "チケッティング（チケット争奪戦）"
     },
     "explanation": {
       "en": "Buying concert tickets the second sales open, refreshing at full speed. When it's brutally competitive, Koreans call it 피켓팅 (piketing): 피 (blood) + 티켓팅, \"bloody ticketing\".",
@@ -2006,7 +2082,8 @@
     "romanization": "homkeeo",
     "meaning": {
       "en": "at-home skincare (\"home care\")",
-      "ko": "집에서 하는 관리"
+      "ko": "집에서 하는 관리",
+      "ja": "ホームケア（自宅スキンケア）"
     },
     "explanation": {
       "en": "Konglish for doing salon-style skincare at home, often with a beauty device. Very popular in Korea.",
@@ -2023,7 +2100,8 @@
     "romanization": "ollibeuyeong",
     "meaning": {
       "en": "Olive Young (Korea's biggest beauty store chain)",
-      "ko": "올리브영"
+      "ko": "올리브영",
+      "ja": "オリーブヤング（韓国最大のコスメ店）"
     },
     "explanation": {
       "en": "The health and beauty store chain you'll find everywhere in Korea. Its bestseller rankings are where many K-beauty trends start.",
@@ -2040,7 +2118,8 @@
     "romanization": "teuroteu",
     "meaning": {
       "en": "trot (a classic Korean pop genre)",
-      "ko": "트로트"
+      "ko": "트로트",
+      "ja": "トロット（韓国の演歌風ポップス）"
     },
     "explanation": {
       "en": "Korea's oldest pop genre, with a distinctive rhythm and vibrato. Once \"grandparents' music\", it exploded again in the 2020s thanks to TV audition shows.",
@@ -2057,7 +2136,8 @@
     "romanization": "gungmin gasu",
     "meaning": {
       "en": "\"the nation's singer\" (a singer everyone knows)",
-      "ko": "국민 가수"
+      "ko": "국민 가수",
+      "ja": "「国民的歌手」"
     },
     "explanation": {
       "en": "국민 (the nation, the people) + 가수 (singer). Koreans put 국민 in front of anything everyone loves: 국민 가수, 국민 간식 (the nation's snack), 국민 MC.",
@@ -2074,7 +2154,8 @@
     "romanization": "baegil",
     "meaning": {
       "en": "100 days (a couple's anniversary)",
-      "ko": "백일 (100일)"
+      "ko": "백일 (100일)",
+      "ja": "100日記念（カップルの記念日）"
     },
     "explanation": {
       "en": "Korean couples celebrate every 100 days: 100일, 200일, 300일, and then yearly. Apps count the days for you. Forgetting is not an option.",
@@ -2096,7 +2177,8 @@
     "romanization": "keopeultem",
     "meaning": {
       "en": "couple items (matching stuff)",
-      "ko": "커플 아이템"
+      "ko": "커플 아이템",
+      "ja": "ペアアイテム"
     },
     "explanation": {
       "en": "Short for couple items: matching rings, hoodies, phone cases, even matching outfits on a date (커플룩, couple look).",
@@ -2113,7 +2195,8 @@
     "romanization": "bogo sipeo",
     "meaning": {
       "en": "I miss you",
-      "ko": "보고 싶어"
+      "ko": "보고 싶어",
+      "ja": "会いたい"
     },
     "explanation": {
       "en": "Literally \"I want to see you\". The most important three words after 사랑해 (I love you).",
@@ -2135,7 +2218,8 @@
     "romanization": "naega naelge",
     "meaning": {
       "en": "I'll pay",
-      "ko": "내가 낼게"
+      "ko": "내가 낼게",
+      "ja": "私がおごるよ"
     },
     "explanation": {
       "en": "The start of a classic Korean battle at the counter. Often followed by: \"아니야, 내가 낼게!\" (No, I'll pay!)",
@@ -2157,7 +2241,8 @@
     "romanization": "myeot sarieyo?",
     "meaning": {
       "en": "how old are you?",
-      "ko": "나이 묻기"
+      "ko": "나이 묻기",
+      "ja": "何歳ですか？"
     },
     "explanation": {
       "en": "Asking someone's age soon after meeting is normal in Korea. It's not rude: age decides how you speak to each other (polite or casual, hyeong or chingu).",
@@ -2174,7 +2259,8 @@
     "romanization": "deochipei",
     "meaning": {
       "en": "splitting the bill (\"Dutch pay\")",
-      "ko": "각자 계산"
+      "ko": "각자 계산",
+      "ja": "割り勘（「ダッチペイ」）"
     },
     "explanation": {
       "en": "Konglish from \"going Dutch\": everyone pays their share. More common among young Koreans now, especially with friends.",
@@ -2191,7 +2277,8 @@
     "romanization": "jalsaenggyeotda",
     "meaning": {
       "en": "handsome / good-looking",
-      "ko": "잘생겼다"
+      "ko": "잘생겼다",
+      "ja": "イケメン／かっこいい"
     },
     "explanation": {
       "en": "The word you'll say most while watching these dramas. To someone's face, politely: 잘생기셨어요 (jalsaenggisyeosseoyo). Among friends: 진짜 잘생겼다!",
@@ -2213,7 +2300,8 @@
     "romanization": "yeongidol",
     "meaning": {
       "en": "idol-actor (an idol who also acts)",
-      "ko": "연기하는 아이돌"
+      "ko": "연기하는 아이돌",
+      "ja": "俳優としても活動するアイドル"
     },
     "explanation": {
       "en": "연기 (acting) + 아이돌 (idol): K-pop idols who act in dramas. Some became so good that people forget they started as singers.",
@@ -2230,7 +2318,8 @@
     "romanization": "bijueol",
     "meaning": {
       "en": "the \"visual\" (the member famous for looks)",
-      "ko": "비주얼 멤버"
+      "ko": "비주얼 멤버",
+      "ja": "ビジュアル担当（顔面担当のメンバー）"
     },
     "explanation": {
       "en": "In K-pop, the \"visual\" is the member known for their looks. Saying someone's 비주얼 is 미쳤다 (\"insane\") is a big compliment.",
@@ -2247,7 +2336,8 @@
     "romanization": "seolleda",
     "meaning": {
       "en": "to have butterflies, to feel a flutter",
-      "ko": "설레다"
+      "ko": "설레다",
+      "ja": "ときめく、ドキドキする"
     },
     "explanation": {
       "en": "That fluttery, excited feeling when something romantic happens. K-drama fans live for 설렘 (seollem). \"설렌다!\" = \"I have butterflies!\"",
@@ -2269,7 +2359,8 @@
     "romanization": "yeonmal",
     "meaning": {
       "en": "the end of the year (holiday season)",
-      "ko": "연말"
+      "ko": "연말",
+      "ja": "年末（ホリデーシーズン）"
     },
     "explanation": {
       "en": "December in Korea is 연말: year-end parties, award shows, lights and lots of plans.",
@@ -2291,7 +2382,8 @@
     "romanization": "songnyeonhoe",
     "meaning": {
       "en": "year-end party",
-      "ko": "송년회"
+      "ko": "송년회",
+      "ja": "忘年会"
     },
     "explanation": {
       "en": "A party to \"send off the year\" with friends or coworkers. December calendars in Korea fill up with them.",
@@ -2313,7 +2405,8 @@
     "romanization": "saehae bok mani badeuseyo",
     "meaning": {
       "en": "Happy New Year (lit. receive lots of luck)",
-      "ko": "새해 인사"
+      "ko": "새해 인사",
+      "ja": "あけましておめでとう（福をたくさん受けてね）"
     },
     "explanation": {
       "en": "The Korean New Year greeting: \"Please receive a lot of blessings in the new year\". Casual version for friends: 새해 복 많이 받아!",
@@ -2330,7 +2423,8 @@
     "romanization": "tteokguk",
     "meaning": {
       "en": "rice cake soup (New Year's dish)",
-      "ko": "떡국"
+      "ko": "떡국",
+      "ja": "トックク（お正月のお餅スープ）"
     },
     "explanation": {
       "en": "Soup with sliced rice cakes eaten on New Year's. Tradition says one bowl makes you a year older, so Korean kids joke about eating two.",
@@ -2347,7 +2441,8 @@
     "romanization": "haedoji",
     "meaning": {
       "en": "sunrise (watching the first sunrise of the year)",
-      "ko": "해돋이"
+      "ko": "해돋이",
+      "ja": "日の出（初日の出）"
     },
     "explanation": {
       "en": "Many Koreans travel to the east coast to watch the first sunrise of the year on 1 January and make a wish.",
@@ -2364,7 +2459,8 @@
     "romanization": "yeokgwon",
     "meaning": {
       "en": "passport",
-      "ko": "여권"
+      "ko": "여권",
+      "ja": "パスポート"
     },
     "explanation": {
       "en": "You'll need it at the airport, at hotels, and for tax-free shopping in Korea.",
@@ -2386,7 +2482,8 @@
     "romanization": "ipguk",
     "meaning": {
       "en": "entry (into a country)",
-      "ko": "입국"
+      "ko": "입국",
+      "ja": "入国"
     },
     "explanation": {
       "en": "입 (enter) + 국 (country). The sign you follow after landing at Incheon Airport. The opposite, leaving, is 출국 (chulguk).",
@@ -2403,7 +2500,8 @@
     "romanization": "gonghang",
     "meaning": {
       "en": "airport",
-      "ko": "공항"
+      "ko": "공항",
+      "ja": "空港"
     },
     "explanation": {
       "en": "Seoul's main airport is 인천국제공항 (Incheon International Airport). 김포공항 (Gimpo) is closer to the city.",
@@ -2425,7 +2523,8 @@
     "romanization": "daesang",
     "meaning": {
       "en": "grand prize (the top award)",
-      "ko": "대상"
+      "ko": "대상",
+      "ja": "大賞（最高の賞）"
     },
     "explanation": {
       "en": "The biggest award at Korean music and drama award shows, like Artist of the Year. Winning a 대상 is the dream of every K-pop group.",
@@ -2450,7 +2549,8 @@
     "romanization": "bonsang",
     "meaning": {
       "en": "main award (given to several artists)",
-      "ko": "본상"
+      "ko": "본상",
+      "ja": "本賞（複数のアーティストが受賞）"
     },
     "explanation": {
       "en": "Usually given to around ten artists each year. A 본상 says \"you were one of the year's best\"; the 대상 goes to the best of the best.",
@@ -2475,7 +2575,8 @@
     "romanization": "sininsang",
     "meaning": {
       "en": "rookie of the year",
-      "ko": "신인상"
+      "ko": "신인상",
+      "ja": "新人賞"
     },
     "explanation": {
       "en": "The award for the best new artist. Every group can only win it once, in their debut year.",
@@ -2492,7 +2593,8 @@
     "romanization": "hangeul",
     "meaning": {
       "en": "the Korean alphabet",
-      "ko": "한글"
+      "ko": "한글",
+      "ja": "ハングル"
     },
     "explanation": {
       "en": "Created in the 15th century under King Sejong so that everyone could read and write. Korea celebrates it on 9 October, Hangul Day (한글날).",
@@ -2509,7 +2611,8 @@
     "romanization": "jaeum",
     "meaning": {
       "en": "consonant",
-      "ko": "자음"
+      "ko": "자음",
+      "ja": "子音"
     },
     "explanation": {
       "en": "Korean has 14 basic consonants, like ㄱ, ㄴ, ㄷ. Their shapes copy the shape of your mouth and tongue when you say them.",
@@ -2526,7 +2629,8 @@
     "romanization": "moeum",
     "meaning": {
       "en": "vowel",
-      "ko": "모음"
+      "ko": "모음",
+      "ja": "母音"
     },
     "explanation": {
       "en": "Basic vowels are built from three ideas: a dot (the sky), a flat line (the earth) and a vertical line (a person).",
@@ -2543,7 +2647,8 @@
     "romanization": "keullenjing",
     "meaning": {
       "en": "cleansing",
-      "ko": "클렌징"
+      "ko": "클렌징",
+      "ja": "クレンジング"
     },
     "explanation": {
       "en": "Korean routines often start with \"double cleansing\": an oil cleanser to melt makeup and sunscreen, then a foam cleanser.",
@@ -2560,7 +2665,8 @@
     "romanization": "esenseu",
     "meaning": {
       "en": "essence (a light, watery skincare layer)",
-      "ko": "에센스"
+      "ko": "에센스",
+      "ja": "エッセンス（軽いみずみずしい美容液）"
     },
     "explanation": {
       "en": "A lightweight layer between toner and serum. Many Koreans say it's the heart of the routine.",
@@ -2577,7 +2683,8 @@
     "romanization": "mogong",
     "meaning": {
       "en": "pores",
-      "ko": "모공"
+      "ko": "모공",
+      "ja": "毛穴"
     },
     "explanation": {
       "en": "You'll see 모공 on many Korean products, especially toners and pads that promise to make pores look smaller.",
@@ -2594,7 +2701,8 @@
     "romanization": "ssi",
     "meaning": {
       "en": "Mr./Ms. (polite, after a name)",
-      "ko": "~씨"
+      "ko": "~씨",
+      "ja": "〜さん（名前のあとにつける）"
     },
     "explanation": {
       "en": "Add 씨 after someone's full name or first name to be polite: 지민 씨. Never use it with your own name, and not for your boss (use 님 instead).",
@@ -2616,7 +2724,8 @@
     "romanization": "seonbae",
     "meaning": {
       "en": "senior (at school or work)",
-      "ko": "선배"
+      "ko": "선배",
+      "ja": "先輩"
     },
     "explanation": {
       "en": "Someone who started school or work before you. The person who started after you is your 후배 (hubae). Very common in school K-dramas.",
@@ -2633,7 +2742,8 @@
     "romanization": "eonni",
     "meaning": {
       "en": "older sister (said by a female)",
-      "ko": "언니"
+      "ko": "언니",
+      "ja": "オンニ（女性から年上の女性へ）"
     },
     "explanation": {
       "en": "What a woman calls an older woman she's close to. Also used for friendly shop staff or influencers.",
@@ -2756,7 +2866,8 @@
     "romanization": "oppa",
     "meaning": {
       "en": "older brother (said by a female)",
-      "ko": "오빠"
+      "ko": "오빠",
+      "ja": "オッパ（女性から年上の男性へ）"
     },
     "explanation": {
       "en": "What a woman calls an older man she's close to: a brother, a friend, a boyfriend, or a favourite idol.",
@@ -2914,7 +3025,8 @@
     "romanization": "seongji sullye",
     "meaning": {
       "en": "pilgrimage (to places linked to your favourite artist)",
-      "ko": "성지순례"
+      "ko": "성지순례",
+      "ja": "聖地巡礼"
     },
     "explanation": {
       "en": "Literally a religious pilgrimage, but fans use it for visiting places from music videos, dramas or idols' favourite cafés.",
@@ -2931,7 +3043,8 @@
     "romanization": "gutjeu",
     "meaning": {
       "en": "goods (official merchandise)",
-      "ko": "굿즈"
+      "ko": "굿즈",
+      "ja": "グッズ"
     },
     "explanation": {
       "en": "Official merch: photocards, lightsticks, plushies. Pop-up stores sell limited 굿즈 that fans queue for.",
@@ -2948,7 +3061,8 @@
     "romanization": "papeop seuteo",
     "meaning": {
       "en": "pop-up store",
-      "ko": "팝업스토어"
+      "ko": "팝업스토어",
+      "ja": "ポップアップストア"
     },
     "explanation": {
       "en": "Temporary shops for an album, a drama or a brand. Seoul (especially Seongsu-dong) is full of them.",
@@ -2965,7 +3079,8 @@
     "romanization": "gwanse",
     "meaning": {
       "en": "customs duty",
-      "ko": "관세"
+      "ko": "관세",
+      "ja": "関税"
     },
     "explanation": {
       "en": "The tax you may pay when goods come in from another country. Since mid-2026 the EU charges it even on small parcels.",
@@ -2982,7 +3097,8 @@
     "romanization": "baesong",
     "meaning": {
       "en": "delivery, shipping",
-      "ko": "배송"
+      "ko": "배송",
+      "ja": "配送"
     },
     "explanation": {
       "en": "무료 배송 (muryo baesong) = free shipping. 해외 배송 (haeoe baesong) = international shipping.",
@@ -2999,7 +3115,8 @@
     "romanization": "jeongpum",
     "meaning": {
       "en": "genuine product (not fake)",
-      "ko": "정품"
+      "ko": "정품",
+      "ja": "正規品（偽物ではない）"
     },
     "explanation": {
       "en": "Fake K-beauty products exist. Look for 정품 and buy from official stores.",
@@ -3016,7 +3133,8 @@
     "romanization": "chimaek",
     "meaning": {
       "en": "chicken and beer",
-      "ko": "치맥"
+      "ko": "치맥",
+      "ja": "チメク（チキンとビール）"
     },
     "explanation": {
       "en": "치킨 (chicken) + 맥주 (beer). Korea's favourite night-time combo, especially during football matches.",
@@ -3038,7 +3156,8 @@
     "romanization": "honbap",
     "meaning": {
       "en": "eating alone",
-      "ko": "혼자 밥 먹기"
+      "ko": "혼자 밥 먹기",
+      "ja": "ひとりごはん"
     },
     "explanation": {
       "en": "혼자 (alone) + 밥 (meal). Once awkward in Korea, now totally normal, with restaurants made for solo diners.",
@@ -3055,7 +3174,8 @@
     "romanization": "meokbang",
     "meaning": {
       "en": "mukbang (eating broadcast)",
-      "ko": "먹방"
+      "ko": "먹방",
+      "ja": "モッパン（食べる配信）"
     },
     "explanation": {
       "en": "먹다 (to eat) + 방송 (broadcast): videos of people eating, often huge amounts. A Korean word the whole world now uses.",
@@ -3072,7 +3192,8 @@
     "romanization": "somaek",
     "meaning": {
       "en": "soju mixed with beer",
-      "ko": "소맥"
+      "ko": "소맥",
+      "ja": "ソメク（焼酎のビール割り）"
     },
     "explanation": {
       "en": "소주 (soju) + 맥주 (beer). The classic Korean party drink. Drink responsibly!",
@@ -3089,7 +3210,8 @@
     "romanization": "ramyeon meokgo gallae?",
     "meaning": {
       "en": "\"want to come up for some ramen?\" (a flirty invitation)",
-      "ko": "라면 먹고 갈래?"
+      "ko": "라면 먹고 갈래?",
+      "ja": "「ラーメン食べていく？」（気のある誘い）"
     },
     "explanation": {
       "en": "A famous line from the 2001 film One Fine Spring Day. Ever since, it has been Korea's most famous (and cheesy) way to invite someone in.",
@@ -3106,7 +3228,8 @@
     "romanization": "saranghae",
     "meaning": {
       "en": "I love you",
-      "ko": "사랑해"
+      "ko": "사랑해",
+      "ja": "愛してる"
     },
     "explanation": {
       "en": "The casual form, for partners, close friends and family. Polite: 사랑해요 (saranghaeyo). Very formal or on stage: 사랑합니다 (saranghamnida).",
@@ -3219,7 +3342,8 @@
     "romanization": "gobaek",
     "meaning": {
       "en": "confession (of love)",
-      "ko": "고백"
+      "ko": "고백",
+      "ja": "告白"
     },
     "explanation": {
       "en": "In Korea you usually \"confess\" (고백하다) before officially dating. Many couples count their anniversaries from the day of the 고백.",
@@ -3241,7 +3365,8 @@
     "romanization": "saengil",
     "meaning": {
       "en": "birthday",
-      "ko": "생일"
+      "ko": "생일",
+      "ja": "誕生日"
     },
     "explanation": {
       "en": "생일 축하해! (saengil chukahae!) = Happy birthday! Polite: 생일 축하해요 / 생일 축하드려요.",
@@ -3263,7 +3388,8 @@
     "romanization": "miyeokguk",
     "meaning": {
       "en": "seaweed soup (birthday soup)",
-      "ko": "미역국"
+      "ko": "미역국",
+      "ja": "わかめスープ（誕生日のスープ）"
     },
     "explanation": {
       "en": "Mothers eat seaweed soup after giving birth, so Koreans eat it on their birthday to remember their mum. \"Did you eat seaweed soup?\" = \"Was it your birthday?\"",
@@ -3280,7 +3406,8 @@
     "romanization": "dol",
     "meaning": {
       "en": "a baby's first birthday",
-      "ko": "돌"
+      "ko": "돌",
+      "ja": "トル（赤ちゃんの1歳の誕生日）"
     },
     "explanation": {
       "en": "A big party (돌잔치) for a baby's first birthday. At 돌잡이 the baby picks an object, like a pencil, money or a microphone, which jokingly \"predicts\" their future.",
@@ -3297,7 +3424,8 @@
     "romanization": "man nai",
     "meaning": {
       "en": "international age (age counted from 0)",
-      "ko": "만 나이"
+      "ko": "만 나이",
+      "ja": "満年齢（0歳から数える年齢）"
     },
     "explanation": {
       "en": "Since 28 June 2023, Korea officially uses international age (만 나이) in law and administration. The old \"Korean age\" made everyone one or two years older.",
@@ -3319,7 +3447,8 @@
     "romanization": "matjip",
     "meaning": {
       "en": "a restaurant (or café) known for being delicious",
-      "ko": "맛있기로 소문난 식당이나 카페"
+      "ko": "맛있기로 소문난 식당이나 카페",
+      "ja": "おいしい店（グルメの名店）"
     },
     "explanation": {
       "en": "맛 (taste) + 집 (house). Koreans search \"[neighbourhood] 맛집\" before eating anywhere, and you'll see the word on signs, menus and every food post. A café famous for cake is a 디저트 맛집 (dessert matjip).",
@@ -3343,7 +3472,8 @@
     "romanization": "hatpeul (hot place)",
     "meaning": {
       "en": "a trendy place everyone is going to right now",
-      "ko": "요즘 사람들이 몰리는 인기 장소"
+      "ko": "요즘 사람들이 몰리는 인기 장소",
+      "ja": "今話題の人気スポット"
     },
     "explanation": {
       "en": "Short for 핫플레이스, the Konglish \"hot place\". A new café, a pop-up or a whole neighbourhood can be a 핫플. Seongsu-dong and Euljiro are often called Seoul's 핫플. Expect queues and lots of photos.",
@@ -3366,7 +3496,8 @@
     "romanization": "nopo",
     "meaning": {
       "en": "an old restaurant that has been open for decades",
-      "ko": "수십 년 한자리를 지켜 온 오래된 가게"
+      "ko": "수십 년 한자리를 지켜 온 오래된 가게",
+      "ja": "何十年も続く老舗食堂"
     },
     "explanation": {
       "en": "From 老鋪 (old shop). A 노포 is a restaurant run for decades, often by the same family: plastic stools, a short menu, one dish done very well. Younger Koreans now seek them out, especially in Euljiro and around Jongno.",
@@ -3389,7 +3520,8 @@
     "romanization": "weiting (waiting)",
     "meaning": {
       "en": "the queue or waiting list at a popular place",
-      "ko": "인기 있는 가게의 대기 줄, 대기 명단"
+      "ko": "인기 있는 가게의 대기 줄, 대기 명단",
+      "ja": "行列、ウェイティング"
     },
     "explanation": {
       "en": "The English word \"waiting\" used as a noun: the queue at a busy restaurant or café. Many places now use a tablet at the door or an app instead of a line, so you leave your phone number and get a text when it's your turn (a Korean number helps).",
@@ -3411,7 +3543,8 @@
     "romanization": "golmok",
     "meaning": {
       "en": "an alley, a narrow side street",
-      "ko": "좁은 뒷길, 골목길"
+      "ko": "좁은 뒷길, 골목길",
+      "ja": "路地"
     },
     "explanation": {
       "en": "The small lanes behind the main roads, where much of Seoul's best eating and wandering happens. Ikseon-dong's hanok alleys and the 골목 behind Seochon and Mangwon are good examples. 먹자골목 is an \"eating alley\" full of restaurants.",
@@ -3433,7 +3566,8 @@
     "romanization": "dongne",
     "meaning": {
       "en": "neighbourhood, the local area",
-      "ko": "사는 곳 근처, 마을"
+      "ko": "사는 곳 근처, 마을",
+      "ja": "町内、ご近所"
     },
     "explanation": {
       "en": "Your local area, the streets around home. Koreans also use it for any neighbourhood: 동네 카페 is a small local café rather than a chain, and 동네 친구 is a friend who lives nearby. Seoul place names often end in -동 (dong), the official district.",
@@ -3456,7 +3590,8 @@
     "romanization": "a-a",
     "meaning": {
       "en": "iced americano",
-      "ko": "아이스 아메리카노"
+      "ko": "아이스 아메리카노",
+      "ja": "アイスアメリカーノ"
     },
     "explanation": {
       "en": "Short for 아이스 아메리카노, Korea's everyday café drink. Hot americano is 뜨아 (tteu-a). People who drink iced americano even in winter are 얼죽아: \"iced americano even if I freeze to death\".",
@@ -3478,7 +3613,8 @@
     "romanization": "pojang",
     "meaning": {
       "en": "takeaway, to go (also: packaging)",
-      "ko": "가져가기, 테이크아웃"
+      "ko": "가져가기, 테이크아웃",
+      "ja": "持ち帰り（包装の意味も）"
     },
     "explanation": {
       "en": "What you say when you want food or coffee to go. The staff often ask 드시고 가세요? (Eating here?) and you answer 포장이요 (to go) or 먹고 갈게요 (for here). Some cafés charge a little less for 포장.",
@@ -3501,7 +3637,8 @@
     "romanization": "hwanseung",
     "meaning": {
       "en": "transfer (between subway lines or buses)",
-      "ko": "갈아타기"
+      "ko": "갈아타기",
+      "ja": "乗り換え"
     },
     "explanation": {
       "en": "You hear it on every Seoul subway announcement: \"갈아타실 분은…\" and see 환승 on the signs to other lines. With a T-money or other transport card, a transfer between subway and bus within about 30 minutes is free or cheap, but only if you tap your card when you get off the bus too.",
@@ -3524,7 +3661,8 @@
     "romanization": "chulgu",
     "meaning": {
       "en": "exit (of a subway station)",
-      "ko": "나가는 곳, 지하철역 출구"
+      "ko": "나가는 곳, 지하철역 출구",
+      "ja": "出口（地下鉄の駅など）"
     },
     "explanation": {
       "en": "Seoul subway stations have many numbered exits, sometimes over ten, and they can come out blocks apart. Directions in Korea almost always say which one: \"성수역 3번 출구\" (Seongsu Station Exit 3). Check the exit before you walk up the stairs.",
@@ -3547,7 +3685,8 @@
     "romanization": "annyeong",
     "meaning": {
       "en": "hi / bye (casual)",
-      "ko": "안녕 (반말 인사)"
+      "ko": "안녕 (반말 인사)",
+      "ja": "やあ／じゃあね（タメ口）"
     },
     "explanation": {
       "en": "The casual hello and goodbye, for friends and people younger than you. To strangers or older people, say 안녕하세요 (annyeonghaseyo).",
@@ -3577,7 +3716,8 @@
     "romanization": "annyeonghaseyo",
     "meaning": {
       "en": "hello (polite)",
-      "ko": "안녕하세요"
+      "ko": "안녕하세요",
+      "ja": "こんにちは（丁寧）"
     },
     "explanation": {
       "en": "The standard polite hello for anyone you don't know well: shop staff, teachers, new people. It literally asks \"Are you at peace?\" but nobody answers it as a question.",
@@ -3607,7 +3747,8 @@
     "romanization": "mianhae",
     "meaning": {
       "en": "I'm sorry (casual)",
-      "ko": "미안해 (반말 사과)"
+      "ko": "미안해 (반말 사과)",
+      "ja": "ごめん（タメ口）"
     },
     "explanation": {
       "en": "Casual sorry for friends, partners and family. Polite: 미안해요 (mianhaeyo). Formal: 죄송합니다 (joesonghamnida), for strangers, customers and bosses.",
@@ -3637,7 +3778,8 @@
     "romanization": "hwaiting",
     "meaning": {
       "en": "you can do it! / go for it!",
-      "ko": "화이팅 (응원)"
+      "ko": "화이팅 (응원)",
+      "ja": "ファイト！／がんばれ！"
     },
     "explanation": {
       "en": "Konglish from the English \"fighting\", but it means \"go for it!\", not fighting. Said before exams, games and concerts, often with a fist in the air. Also spelled 파이팅 (paiting).",
@@ -3733,7 +3875,8 @@
     "romanization": "jagiya",
     "meaning": {
       "en": "honey / babe",
-      "ko": "자기야 (연인 애칭)"
+      "ko": "자기야 (연인 애칭)",
+      "ja": "ねえ、ダーリン"
     },
     "explanation": {
       "en": "What couples call each other, like \"honey\" or \"babe\". 자기 (jagi) alone also works. Married couples often use 여보 (yeobo) instead.",
@@ -3763,7 +3906,8 @@
     "romanization": "yeobo",
     "meaning": {
       "en": "honey (between married couples)",
-      "ko": "여보 (부부 호칭)"
+      "ko": "여보 (부부 호칭)",
+      "ja": "あなた（夫婦の呼び方）"
     },
     "explanation": {
       "en": "How married couples call each other, like \"darling\". Dating couples usually say 자기야 (jagiya) instead.",
@@ -3785,7 +3929,8 @@
     "romanization": "aegyo",
     "meaning": {
       "en": "acting cute",
-      "ko": "애교"
+      "ko": "애교",
+      "ja": "愛嬌（かわいく振る舞うこと）"
     },
     "explanation": {
       "en": "Cute baby-like talk, voice and gestures, like puffing your cheeks or speaking in a high voice. Idols are often asked to do aegyo on variety shows.",
@@ -3815,7 +3960,8 @@
     "romanization": "dongsaeng",
     "meaning": {
       "en": "younger sibling / younger friend",
-      "ko": "동생"
+      "ko": "동생",
+      "ja": "年下のきょうだい／年下の友だち"
     },
     "explanation": {
       "en": "Anyone younger than you: a little brother or sister, or a younger friend. 남동생 (namdongsaeng) is a younger brother, 여동생 (yeodongsaeng) a younger sister.",
@@ -3845,7 +3991,8 @@
     "romanization": "hubae",
     "meaning": {
       "en": "junior (at school or work)",
-      "ko": "후배"
+      "ko": "후배",
+      "ja": "後輩"
     },
     "explanation": {
       "en": "Someone who started school, work or a career after you. The opposite is 선배 (seonbae). Idols call younger groups from the same agency their hubae.",
@@ -3867,7 +4014,8 @@
     "romanization": "ajeossi",
     "meaning": {
       "en": "middle-aged man / mister",
-      "ko": "아저씨"
+      "ko": "아저씨",
+      "ja": "おじさん"
     },
     "explanation": {
       "en": "A polite-ish way to call a middle-aged man you don't know, like \"mister\". Also romanised ahjussi. Calling a young man ajeossi can sting!",
@@ -3897,7 +4045,8 @@
     "romanization": "ajumma",
     "meaning": {
       "en": "middle-aged woman / ma'am",
-      "ko": "아줌마"
+      "ko": "아줌마",
+      "ja": "おばさん"
     },
     "explanation": {
       "en": "A middle-aged or married woman. It can sound rude to the person's face, so at restaurants Koreans often say 이모 (imo, \"auntie\") or 사장님 (sajangnim) instead.",
@@ -3922,7 +4071,8 @@
     "romanization": "nunchi",
     "meaning": {
       "en": "reading the room",
-      "ko": "눈치"
+      "ko": "눈치",
+      "ja": "空気を読む力"
     },
     "explanation": {
       "en": "The skill of sensing what others think or feel without being told. Someone with good 눈치 knows when to talk, when to stay quiet and when to leave.",
@@ -3952,7 +4102,8 @@
     "romanization": "jeong",
     "meaning": {
       "en": "deep affection, attachment",
-      "ko": "정"
+      "ko": "정",
+      "ja": "情（深い愛着）"
     },
     "explanation": {
       "en": "A warm bond that grows over time between people (or even with a place), stronger than liking. Korea's Choco Pie ads are famous for it.",
@@ -3982,7 +4133,8 @@
     "romanization": "ppalli ppalli",
     "meaning": {
       "en": "hurry, hurry!",
-      "ko": "빨리빨리"
+      "ko": "빨리빨리",
+      "ja": "早く早く！"
     },
     "explanation": {
       "en": "\"Quickly, quickly!\" The famous Korean love of speed: fast delivery, fast internet, fast service.",
@@ -4012,7 +4164,8 @@
     "romanization": "kkondae",
     "meaning": {
       "en": "preachy older person",
-      "ko": "꼰대"
+      "ko": "꼰대",
+      "ja": "説教くさい年上の人"
     },
     "explanation": {
       "en": "Slang for someone (often older or senior) who lectures others and insists \"back in my day…\". Not a polite word, so use it carefully.",
@@ -4029,7 +4182,8 @@
     "romanization": "jebal",
     "meaning": {
       "en": "please! (begging)",
-      "ko": "제발"
+      "ko": "제발",
+      "ja": "お願い！"
     },
     "explanation": {
       "en": "A strong \"please\", used when begging or hoping hard. For polite requests, Koreans say ~주세요 (juseyo) instead.",
@@ -4051,7 +4205,8 @@
     "romanization": "molla",
     "meaning": {
       "en": "I don't know (casual)",
-      "ko": "몰라"
+      "ko": "몰라",
+      "ja": "知らない（タメ口）"
     },
     "explanation": {
       "en": "Casual \"I don't know\". Polite: 몰라요 (mollayo) or 모르겠어요 (moreugesseoyo). Said with a pout, it means \"I'm not telling you!\"",
@@ -4081,7 +4236,8 @@
     "romanization": "mwoya",
     "meaning": {
       "en": "what is it? / what the…?",
-      "ko": "뭐야"
+      "ko": "뭐야",
+      "ja": "何これ？／何なの？"
     },
     "explanation": {
       "en": "\"What?\" or \"What is this?\". Depending on the tone it can be curious, surprised or annoyed. Very common in K-dramas.",
@@ -4103,7 +4259,8 @@
     "romanization": "wae",
     "meaning": {
       "en": "why?",
-      "ko": "왜"
+      "ko": "왜",
+      "ja": "なんで？"
     },
     "explanation": {
       "en": "\"Why?\". Also used when someone calls you: \"왜?\" = \"What is it?\". Polite: 왜요? (waeyo?).",
@@ -4125,7 +4282,8 @@
     "romanization": "gaja",
     "meaning": {
       "en": "let's go!",
-      "ko": "가자"
+      "ko": "가자",
+      "ja": "行こう！"
     },
     "explanation": {
       "en": "\"Let's go!\" Shouted by idols before stages and by fans before concerts. 가보자고 (gabojago) is the meme version.",
@@ -4147,7 +4305,8 @@
     "romanization": "haji ma",
     "meaning": {
       "en": "don't (do it)!",
-      "ko": "하지 마"
+      "ko": "하지 마",
+      "ja": "やめて！"
     },
     "explanation": {
       "en": "\"Don't!\" or \"Stop it!\". Famous from K-dramas and K-pop lyrics. Polite: 하지 마세요 (haji maseyo).",
@@ -4169,7 +4328,8 @@
     "romanization": "aissi (aish)",
     "meaning": {
       "en": "ugh! / dammit",
-      "ko": "아이씨"
+      "ko": "아이씨",
+      "ja": "あーもう！"
     },
     "explanation": {
       "en": "An annoyed \"ugh!\" heard in K-dramas, often written aish. It's mildly rude, so don't say it to elders or strangers.",
@@ -4194,7 +4354,8 @@
     "romanization": "jjang",
     "meaning": {
       "en": "the best",
-      "ko": "짱"
+      "ko": "짱",
+      "ja": "最高"
     },
     "explanation": {
       "en": "\"The best!\" or \"awesome\", usually with a thumbs-up. 짱이야 (jjangiya) = you're the best.",
@@ -4216,7 +4377,8 @@
     "romanization": "eomeo",
     "meaning": {
       "en": "oh my!",
-      "ko": "어머"
+      "ko": "어머",
+      "ja": "あらっ！"
     },
     "explanation": {
       "en": "A surprised \"oh my!\", heard a lot in K-dramas. Also 어머나 (eomeona) and 오모 (omo), the way many fans write it.",
@@ -4246,7 +4408,8 @@
     "romanization": "selka",
     "meaning": {
       "en": "selfie",
-      "ko": "셀카"
+      "ko": "셀카",
+      "ja": "自撮り"
     },
     "explanation": {
       "en": "Konglish for \"self camera\": a selfie. Idols' 셀카 on social media make fans very happy.",
@@ -4268,7 +4431,8 @@
     "romanization": "seukinsip",
     "meaning": {
       "en": "physical affection",
-      "ko": "스킨십"
+      "ko": "스킨십",
+      "ja": "スキンシップ"
     },
     "explanation": {
       "en": "Konglish for touching, hugging and holding hands between couples or friends. Not an English word, but every Korean knows it.",
@@ -4285,7 +4449,8 @@
     "romanization": "yeonseupsaeng",
     "meaning": {
       "en": "trainee (K-pop)",
-      "ko": "연습생"
+      "ko": "연습생",
+      "ja": "練習生（K-POP）"
     },
     "explanation": {
       "en": "Someone training at an entertainment agency to debut as an idol, often for years, with singing, dance and language lessons.",
@@ -4315,7 +4480,8 @@
     "romanization": "senteo",
     "meaning": {
       "en": "center (the member in the middle)",
-      "ko": "센터"
+      "ko": "센터",
+      "ja": "センター"
     },
     "explanation": {
       "en": "The member who stands in the middle in key parts of a performance, often the face of a song.",
@@ -4332,7 +4498,8 @@
     "romanization": "sasaeng-paen",
     "meaning": {
       "en": "obsessive fan who invades privacy",
-      "ko": "사생팬"
+      "ko": "사생팬",
+      "ja": "サセン（私生活に踏み込むファン）"
     },
     "explanation": {
       "en": "Fans who follow idols to their homes, flights or private places. Korean fans and agencies strongly condemn it. Respect idols' privacy: enjoy official schedules only.",
@@ -4357,7 +4524,8 @@
     "romanization": "chaeae",
     "meaning": {
       "en": "second-favourite member",
-      "ko": "차애"
+      "ko": "차애",
+      "ja": "二番目の推し"
     },
     "explanation": {
       "en": "Your second bias: the member you love right after your 최애 (choeae, ultimate bias).",
