@@ -150,7 +150,12 @@ const jsonLd = { '@context': 'https://schema.org', '@type': 'WebApplication', na
   const STY = [{ room: 35000, perBed: true, food: 30000, local: 10000, fun: 10000 }, { room: 150000, food: 55000, local: 12000, fun: 25000 }, { room: 280000, food: 90000, local: 35000, fun: 50000 }];
   const AIRPORT_KRW = 50000;
   const AIRLINES: Record<string, string> = { KE: 'Korean Air', OZ: 'Asiana', LO: 'LOT', TK: 'Turkish Airlines', LH: 'Lufthansa', AF: 'Air France', KL: 'KLM', QR: 'Qatar Airways', EK: 'Emirates', EY: 'Etihad', AY: 'Finnair', CA: 'Air China', MU: 'China Eastern', CZ: 'China Southern', HU: 'Hainan', BA: 'British Airways', CX: 'Cathay Pacific', SQ: 'Singapore Airlines', NH: 'ANA', JL: 'JAL', TW: "T'way", '7C': 'Jeju Air', LJ: 'Jin Air', ZE: 'Eastar Jet', RS: 'Air Seoul', BX: 'Air Busan', VJ: 'VietJet', VN: 'Vietnam Airlines', UA: 'United', DL: 'Delta', AA: 'American', AC: 'Air Canada', LX: 'SWISS', OS: 'Austrian', SK: 'SAS', IB: 'Iberia', AZ: 'ITA Airways', MS: 'EgyptAir', SU: 'Aeroflot', '3U': 'Sichuan Airlines', TG: 'Thai Airways', PR: 'Philippine Airlines', '5J': 'Cebu Pacific', MH: 'Malaysia Airlines', QF: 'Qantas', JQ: 'Jetstar', ZG: 'ZIPAIR', MM: 'Peach' };
-  const TZ: Record<string, string> = { Budapest: 'BUD', Vienna: 'VIE', Prague: 'PRG', Warsaw: 'WAW', Berlin: 'BER', Paris: 'PAR', Amsterdam: 'AMS', Brussels: 'BRU', London: 'LON', Dublin: 'DUB', Rome: 'ROM', Madrid: 'MAD', Lisbon: 'LIS', Zurich: 'ZRH', Copenhagen: 'CPH', Stockholm: 'STO', Oslo: 'OSL', Helsinki: 'HEL', Istanbul: 'IST', Bucharest: 'BUH', New_York: 'NYC', Los_Angeles: 'LAX', Chicago: 'CHI', Toronto: 'YTO', Vancouver: 'YVR', Tokyo: 'TYO', Singapore: 'SIN', Bangkok: 'BKK', Manila: 'MNL', Sydney: 'SYD', Melbourne: 'MEL', Dubai: 'DXB' };
+  const TZ: Record<string, string> = { Budapest: 'BUD', Vienna: 'VIE', Prague: 'PRG', Warsaw: 'WAW', Berlin: 'BER', Paris: 'PAR', Amsterdam: 'AMS', Brussels: 'BRU', London: 'LON', Dublin: 'DUB', Rome: 'ROM', Madrid: 'MAD', Lisbon: 'LIS', Zurich: 'ZRH', Copenhagen: 'CPH', Stockholm: 'STO', Oslo: 'OSL', Helsinki: 'HEL', Istanbul: 'IST', Bucharest: 'BUH', New_York: 'NYC', Los_Angeles: 'LAX', Chicago: 'CHI', Toronto: 'YTO', Vancouver: 'YVR', Tokyo: 'TYO', Singapore: 'SIN', Bangkok: 'BKK', Manila: 'MNL', Sydney: 'SYD', Melbourne: 'MEL', Dubai: 'DXB',
+    // nearby zones → closest airport in the list
+    Bratislava: 'VIE', Ljubljana: 'VIE', Zagreb: 'VIE', Belgrade: 'BUD', Sarajevo: 'BUD', Podgorica: 'BUD', Skopje: 'BUH', Sofia: 'BUH', Chisinau: 'BUH', Kiev: 'WAW', Kyiv: 'WAW', Vilnius: 'WAW', Riga: 'HEL', Tallinn: 'HEL', Minsk: 'WAW', Athens: 'IST', Nicosia: 'IST', Luxembourg: 'BRU', Monaco: 'PAR', Andorra: 'BCN', Malta: 'ROM', Vatican: 'ROM', San_Marino: 'ROM', Busingen: 'ZRH', Vaduz: 'ZRH', Reykjavik: 'LON', Isle_of_Man: 'LON', Jersey: 'LON', Guernsey: 'LON', Gibraltar: 'MAD', Canary: 'MAD', Madeira: 'LIS', Azores: 'LIS',
+    Denver: 'SEA', Phoenix: 'LAX', Anchorage: 'SEA', Honolulu: 'LAX', Detroit: 'CHI', Indiana: 'CHI', Montreal: 'YTO', Halifax: 'YTO', Edmonton: 'YVR', Winnipeg: 'CHI', Mexico_City: 'LAX',
+    Osaka: 'OSA', Hong_Kong: 'SIN', Taipei: 'TYO', Kuala_Lumpur: 'SIN', Jakarta: 'SIN', Ho_Chi_Minh: 'BKK', Saigon: 'BKK', Hanoi: 'BKK', Phnom_Penh: 'BKK', Riyadh: 'DXB', Qatar: 'DXB', Kolkata: 'DXB', Calcutta: 'DXB', Brisbane: 'SYD', Adelaide: 'MEL', Perth: 'SYD', Hobart: 'MEL', Auckland: 'SYD' };
+  const REGION: Record<string, string> = { Europe: 'BUD', America: 'NYC', Asia: 'SIN', Australia: 'SYD', Pacific: 'SYD', Africa: 'IST', Atlantic: 'LON' };
   const curOf = (code: string) => (cfg.airports.find((a: string[]) => a[0] === code) || [])[3] || 'eur';
   const iso = (d: Date) => d.toISOString().slice(0, 10);
   const addDays = (s: string, n: number) => { const d = new Date(s + 'T00:00:00Z'); d.setUTCDate(d.getUTCDate() + n); return iso(d); };
@@ -160,8 +165,9 @@ const jsonLd = { '@context': 'https://schema.org', '@type': 'WebApplication', na
   type S = { from: string; to: string; dep: string; ret: string; ppl: number; cur: string; style: number; fp: number | null; hp: number | null; rooms: number | null };
   const KEY = 'kchingu-mytrip';
   let st: S = (() => {
-    const tz = Intl.DateTimeFormat().resolvedOptions().timeZone.split('/').pop() || '';
-    const from = TZ[tz] || 'BUD';
+    let zone = ''; try { zone = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch {}
+    const parts = zone.split('/');
+    const from = TZ[parts[parts.length - 1]] || REGION[parts[0]] || 'BUD';
     const dep = addDays(iso(new Date()), 60);
     const def: S = { from, to: 'SEL', dep, ret: addDays(dep, 8), ppl: 2, cur: curOf(from), style: 1, fp: null, hp: null, rooms: null };
     let saved: Partial<S> = {}; try { saved = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch {}
