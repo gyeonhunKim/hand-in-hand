@@ -77,6 +77,9 @@
       <div class="card"><h3>Sections <small>(from the top 30 pages)</small></h3><ul class="bars" id="sections"></ul></div>
     </div>
   </section>
+  <h2>📬 Email subscribers <small id="subcount"></small></h2>
+  <p class="muted" style="font-size:.85rem">Opted in on /me/. Send only KChingu news, put an unsubscribe line in every email ("unsubscribe: kchingu.net/me/"), and use BCC.</p>
+  <p><button type="button" id="subcopy" hidden>Copy all emails</button> <button type="button" id="subcopyen" hidden>Copy EN</button> <button type="button" id="subcopyko" hidden>Copy KO</button> <span id="subout"></span></p>
   <h2>Ask a Korean <small id="qflags"></small></h2>
   <ul id="qlist" style="padding:0"></ul>
   <h2>Korean corrections <small id="cflags"></small></h2>
@@ -255,6 +258,12 @@
     document.querySelectorAll('#gran button').forEach((b) => b.addEventListener('click', () => { gran = b.dataset.g; document.querySelectorAll('#gran button').forEach((x) => x.setAttribute('aria-pressed', String(x === b))); sources(); }));
     document.getElementById('pct').addEventListener('change', sources);
     document.querySelectorAll('#range button').forEach((b) => b.addEventListener('click', () => { statsDays = +b.dataset.d; loadStats(tokenInput.value.trim()); }));
+    async function loadSubscribers(token) {
+      const r = await fetch('/api/admin/subscribers', { headers: { 'X-Admin-Token': token } }); if (!r.ok) return;
+      const list = await r.json(); document.getElementById('subcount').textContent = `(${list.length})`;
+      const copy = (id, f) => { const b = document.getElementById(id); b.hidden = list.length === 0; b.onclick = async () => { const e = list.filter(f).map((x) => x.email).join(', '); await navigator.clipboard.writeText(e); document.getElementById('subout').textContent = 'copied ' + (e ? e.split(', ').length : 0); }; };
+      copy('subcopy', () => true); copy('subcopyen', (x) => x.lang !== 'ko'); copy('subcopyko', (x) => x.lang === 'ko');
+    }
     async function loadQuestions(token) {
       const r = await fetch('/api/admin/questions', { headers: { 'X-Admin-Token': token } });
       if (!r.ok) return;
@@ -315,7 +324,7 @@
       }
     }
     async function load() {
-      const token = tokenInput.value.trim(); sessionStorage.setItem('kchingu-admin', token); loadStats(token); loadQuestions(token); loadCorrections(token);
+      const token = tokenInput.value.trim(); sessionStorage.setItem('kchingu-admin', token); loadStats(token); loadSubscribers(token); loadQuestions(token); loadCorrections(token);
       const r = await fetch('/api/admin/comments', { headers: { 'X-Admin-Token': token } });
       if (!r.ok) { msg.textContent = r.status === 401 ? 'Wrong token.' : 'Error ' + r.status; return; }
       localStorage.setItem('kchingu-me', '1'); // the owner's own visits are not counted from now on (this browser)

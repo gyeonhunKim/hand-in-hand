@@ -19,6 +19,9 @@ const T = en ? {
   fresh: '🆕 New since your last visit', freshNone: 'You’re all caught up.', account: 'Account', logout: 'Sign out', exportD: 'Download my data', del: 'Delete my account',
   delQ: 'Delete your account and everything synced to it? This cannot be undone.', deleted: 'Account deleted.', privacy: 'How we handle your data',
   soon: 'Sign-in is coming soon. Your saves already work in this browser.', fail: 'Sign-in failed. Please try again.',
+  news: '📬 Email me new guides and events', newsNote: '1–2 emails a month at most: new idol trips, festival season, Korean study packs. Unsubscribe here any time. Optional, and we never share your email.',
+  newsOn: 'Sending to', newsConfirm: 'Confirm with Google to turn on emails:', newsFail: 'Could not save. Please try again.',
+  voteHint: 'Signed in! You can vote now.', back: '← Back to where you were',
 } : {
   title: '내 KChingu: 저장한 글, 여행 장바구니, 한국어 진도', desc: '저장한 글, 한국 여행 장바구니, 한국어 공부 진도를 한곳에. 구글로 로그인하면 모든 기기에서 이어져요.',
   h1: '내 KChingu 👤', hi: '안녕하세요', lead: '저장한 글, 여행 장바구니, 한국어 진도를 모아 봐요. 글에서 🤍 저장하기, 단어 페이지에서 ☐ 외웠어요를 눌러 보세요.',
@@ -29,6 +32,9 @@ const T = en ? {
   fresh: '🆕 지난 방문 이후 새 글', freshNone: '새 글을 다 봤어요.', account: '계정', logout: '로그아웃', exportD: '내 데이터 내려받기', del: '계정 삭제',
   delQ: '계정과 동기화된 데이터를 모두 삭제할까요? 되돌릴 수 없어요.', deleted: '계정을 삭제했어요.', privacy: '개인정보 처리 안내',
   soon: '로그인은 곧 열려요. 저장 기능은 지금도 이 브라우저에서 쓸 수 있어요.', fail: '로그인에 실패했어요. 다시 시도해 주세요.',
+  news: '📬 새 글·이벤트 소식 이메일로 받기', newsNote: '많아야 한 달에 1~2번: 새 아이돌 여행 코스, 축제 시즌, 한국어 자료 소식. 여기서 언제든 해지할 수 있어요. 선택 사항이고, 이메일은 절대 공유하지 않아요.',
+  newsOn: '받는 주소:', newsConfirm: '이메일 받기를 켜려면 구글로 한 번 확인해 주세요:', newsFail: '저장하지 못했어요. 다시 시도해 주세요.',
+  voteHint: '로그인 완료! 이제 투표할 수 있어요.', back: '← 보던 곳으로 돌아가기',
 };
 ---
 <Base lang={lang} title={T.title} description={T.desc} altPath="me/">
@@ -45,6 +51,13 @@ const T = en ? {
       </div>
       <div id="me-in" hidden>
         <b id="me-name"></b> <span class="ok">{T.synced}</span>
+        <p id="me-back" hidden><a class="backlink" href="#"></a></p>
+        <div class="news">
+          <label><input type="checkbox" id="news-cb" /> <b>{T.news}</b></label>
+          <p class="muted small">{T.newsNote}</p>
+          <p class="small" id="news-state"></p>
+          <div id="news-g" hidden><p class="small">{T.newsConfirm}</p><div id="news-gbtn"></div></div>
+        </div>
       </div>
     </section>
 
@@ -72,6 +85,9 @@ const T = en ? {
   .box h2 { margin:0 0 10px; font-size:1.15rem; }
   .acct { background:#fffdfa; }
   #gbtn { margin:10px 0 4px; min-height:44px; }
+  .news { margin-top:12px; padding-top:12px; border-top:1px dashed var(--line); }
+  .news label { cursor:pointer; } .news input { width:18px; height:18px; vertical-align:-3px; accent-color: var(--accent); }
+  .backlink { font-weight:800; }
   .ok { color:#1f9d55; font-weight:700; font-size:.9rem; margin-left:6px; }
   .small { font-size:.85rem; }
   .list { list-style:none; padding:0; margin:0; display:grid; gap:6px; }
@@ -91,7 +107,8 @@ const T = en ? {
   .acts .danger { color:#c0392b; border-color:#f0c2bd; }
 </style>
 <script>
-  import { load, save, token, userName, login, logout, deleteAccount, exportData, googleClientId, syncNow } from '../lib/me-client';
+  import { load, save, token, userName, login, logout, deleteAccount, exportData, googleClientId, syncNow, freshCredential, setNews } from '../lib/me-client';
+  import * as Me from '../lib/me-client';
   const root = document.getElementById('me')!;
   const T = JSON.parse(root.dataset.t!); const WORDS: { id: string; ko: string; rom: string; m: string }[] = JSON.parse(root.dataset.words!);
   const $ = (id: string) => document.getElementById(id)!;
@@ -112,6 +129,11 @@ const T = en ? {
     const signed = !!token();
     $('me-out').hidden = signed; $('me-in').hidden = !signed; $('me-account').hidden = !signed;
     if (signed) $('me-name').textContent = `${T.hi}, ${userName() || ''} 👋`;
+    const news = Me.lastMe?.news; const cb = $('news-cb') as HTMLInputElement;
+    cb.checked = !!news; $('news-state').textContent = news ? `${T.newsOn} ${news.email}` : '';
+    // Came from a page that needs sign-in (e.g. voting): offer the way back.
+    const next = new URLSearchParams(location.search).get('next');
+    if (signed && next && /^\/[a-z0-9/_-]*$/.test(next)) { $('me-back').hidden = false; const a = $('me-back').querySelector('a')!; a.href = next; a.textContent = T.back; }
   }
   root.addEventListener('click', (e) => {
     const b = (e.target as Element).closest<HTMLButtonElement>('.x'); if (!b) return;
@@ -129,22 +151,45 @@ const T = en ? {
     } catch {}
   })();
 
-  // Google sign-in: the Google script is only loaded on this page, and only for visitors who are not signed in.
+  // Google sign-in: the Google script is only loaded on this page, and only when it is needed (signed out, or confirming emails).
+  let gis: Promise<any> | null = null; let onCred: (c: string) => void = () => {};
+  function loadGis(cid: string) {
+    return gis ??= new Promise((ok, bad) => {
+      const s = document.createElement('script'); s.src = 'https://accounts.google.com/gsi/client'; s.async = true;
+      s.onerror = bad;
+      s.onload = () => { try { const g = (window as any).google; g.accounts.id.initialize({ client_id: cid, callback: (r: { credential: string }) => onCred(r.credential) }); ok(g); } catch (e) { bad(e); } };
+      document.head.appendChild(s);
+    });
+  }
+  const btnOpts = { theme: 'outline', size: 'large', shape: 'pill', locale: root.dataset.lang === 'ko' ? 'ko' : 'en' };
   async function setupGoogle() {
     if (token()) return;
     const cid = await googleClientId();
     if (!cid) { $('me-msg').textContent = T.soon; return; }
-    const s = document.createElement('script'); s.src = 'https://accounts.google.com/gsi/client'; s.async = true;
-    s.onerror = () => { $('me-msg').textContent = T.fail; };
-    s.onload = () => { try {
-      const g = (window as any).google;
-      g.accounts.id.initialize({ client_id: cid, callback: async (r: { credential: string }) => {
-        if (await login(r.credential)) { render(); } else { $('me-msg').textContent = T.fail; }
-      } });
-      g.accounts.id.renderButton($('gbtn'), { theme: 'outline', size: 'large', shape: 'pill', text: 'signin_with', locale: root.dataset.lang === 'ko' ? 'ko' : 'en' });
-    } catch { $('me-msg').textContent = T.fail; } };
-    document.head.appendChild(s);
+    onCred = async (c) => {
+      if (!(await login(c))) { $('me-msg').textContent = T.fail; return; }
+      render();
+      const next = new URLSearchParams(location.search).get('next');
+      if (next && /^\/[a-z0-9/_-]*$/.test(next)) location.href = next;
+    };
+    try { const g = await loadGis(cid); g.accounts.id.renderButton($('gbtn'), { ...btnOpts, text: 'signin_with' }); } catch { $('me-msg').textContent = T.fail; }
   }
+  async function turnNewsOn(cred: string | null) {
+    const res = await setNews(true, cred, root.dataset.lang === 'ko' ? 'ko' : 'en');
+    if (res === 'ok') { $('news-g').hidden = true; render(); return; }
+    if (res === 'reauth') {
+      const cid = await googleClientId(); if (!cid) return;
+      onCred = (c) => turnNewsOn(c);
+      try { const g = await loadGis(cid); $('news-g').hidden = false; g.accounts.id.renderButton($('news-gbtn'), { ...btnOpts, text: 'continue_with' }); } catch {}
+      return;
+    }
+    $('news-state').textContent = T.newsFail; render();
+  }
+  $('news-cb').addEventListener('change', async (e) => {
+    const on = (e.target as HTMLInputElement).checked;
+    if (on) turnNewsOn(freshCredential());
+    else { $('news-g').hidden = true; if ((await setNews(false, null, 'en')) !== 'ok') $('news-state').textContent = T.newsFail; render(); }
+  });
   $('me-logout').addEventListener('click', async () => { await logout(); render(); setupGoogle(); });
   $('me-export').addEventListener('click', () => exportData());
   $('me-del').addEventListener('click', async () => { if (!confirm(T.delQ)) return; if (await deleteAccount()) { alert(T.deleted); render(); setupGoogle(); } });

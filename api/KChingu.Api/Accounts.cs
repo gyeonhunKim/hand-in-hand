@@ -2,7 +2,8 @@
 //
 // Privacy by design (GDPR data minimisation):
 // - We store only a one-way hash of the Google account id, a first name for the greeting, and the user's own saved data.
-//   No email address, no photo, no password.
+//   No photo, no password. The email address is stored ONLY if the user ticks "email me news" (separate, revocable consent,
+//   with the time of consent); unticking deletes it.
 // - Sessions are random tokens sent in the Authorization header (no cookies). Only their SHA-256 hash is stored.
 // - Users can download (GET /api/me/export) or delete everything (DELETE /api/me) at any time.
 // - Accounts unused for 24 months are deleted automatically.
@@ -15,6 +16,8 @@ using Microsoft.Data.Sqlite;
 
 record GoogleLoginIn(string? Credential);
 record MeDataIn(JsonElement Data);
+record NewsIn(bool On, string? Credential);
+record GoogleUser(string Sub, string Name, string Email, bool EmailVerified);
 
 sealed class AccountStore
 {
@@ -35,6 +38,10 @@ sealed class AccountStore
               token_hash TEXT PRIMARY KEY, user_id TEXT NOT NULL, created_at TEXT NOT NULL);
             CREATE INDEX IF NOT EXISTS ix_sessions_user ON sessions(user_id);
             """);
+        // Newsletter opt-in (added later): email only with consent.
+        var cols = new HashSet<string>();
+        using (var c = Open()) { using var cmd = c.CreateCommand(); cmd.CommandText = "PRAGMA table_info(users)"; using var r = cmd.ExecuteReader(); while (r.Read()) cols.Add(r.GetString(1)); }
+        if (!cols.Contains("email")) Exec("ALTER TABLE users ADD COLUMN email TEXT; ALTER TABLE users ADD COLUMN news_at TEXT; ALTER TABLE users ADD COLUMN lang TEXT");
         // Housekeeping: old sessions (90 days) and idle accounts (24 months).
         Exec("DELETE FROM sessions WHERE created_at < $t", ("$t", DateTime.UtcNow.AddDays(-90).ToString("o")));
         var idle = DateTime.UtcNow.AddMonths(-24).ToString("o");
@@ -57,8 +64,8 @@ sealed class AccountStore
 
     static string Sha(string s) => Convert.ToHexString(SHA256.HashData(Encoding.UTF8.GetBytes(s)));
 
-    /// Checks a Google ID token. Returns (google subject, first name) or null.
-    public static async Task<(string Sub, string Name)?> VerifyGoogle(string credential, string clientId)
+    /// Checks a Google ID token. Returns the Google user or null.
+    public static async Task<GoogleUser?> VerifyGoogle(string credential, string clientId)
     {
         if (string.IsNullOrEmpty(credential) || credential.Length > 4096) return null;
         try
@@ -74,15 +81,17 @@ sealed class AccountStore
             var sub = S("sub"); if (sub.Length == 0) return null;
             var name = S("given_name"); if (name.Length == 0) name = S("name");
             name = new string(name.Where(ch => !char.IsControl(ch)).Take(30).ToArray()).Trim();
-            return (sub, name.Length == 0 ? "friend" : name);
+            return new GoogleUser(sub, name.Length == 0 ? "friend" : name, S("email"), S("email_verified") == "true");
         }
         catch { return null; }
     }
 
     /// Creates the user if new, then a new session. Returns the session token (shown to the client once).
+    public string IdFor(string googleSub) => Sha($"{salt}|google|{googleSub}")[..32];
+
     public (string Token, string Uid) Login(string googleSub, string name)
     {
-        var id = Sha($"{salt}|google|{googleSub}")[..32];
+        var id = IdFor(googleSub);
         var now = DateTime.UtcNow.ToString("o");
         Exec("""
             INSERT INTO users (id, name, created_at, seen_at) VALUES ($id, $n, $t, $t)
@@ -107,9 +116,10 @@ sealed class AccountStore
     public object? Me(string uid)
     {
         using var c = Open(); using var cmd = c.CreateCommand();
-        cmd.CommandText = "SELECT name, data, created_at FROM users WHERE id = $u"; cmd.Parameters.AddWithValue("$u", uid);
+        cmd.CommandText = "SELECT name, data, created_at, email, news_at FROM users WHERE id = $u"; cmd.Parameters.AddWithValue("$u", uid);
         using var r = cmd.ExecuteReader(); if (!r.Read()) return null;
-        return new { name = r.GetString(0), data = JsonDocument.Parse(r.GetString(1)).RootElement.Clone(), createdAt = r.GetString(2) };
+        return new { name = r.GetString(0), data = JsonDocument.Parse(r.GetString(1)).RootElement.Clone(), createdAt = r.GetString(2),
+            news = r.IsDBNull(3) ? null : new { email = r.GetString(3), since = r.IsDBNull(4) ? null : r.GetString(4) } };
     }
 
     public bool SaveData(string uid, JsonElement data)
@@ -119,6 +129,19 @@ sealed class AccountStore
         if (Encoding.UTF8.GetByteCount(json) > MaxDataBytes) return false;
         Exec("UPDATE users SET data = $d WHERE id = $u", ("$d", json), ("$u", uid));
         return true;
+    }
+
+    public void SetNews(string uid, string? email, string? lang) =>
+        Exec("UPDATE users SET email = $e, news_at = $t, lang = $l WHERE id = $u",
+            ("$e", email), ("$t", email is null ? null : DateTime.UtcNow.ToString("o")), ("$l", email is null ? null : lang), ("$u", uid));
+
+    public List<object> Subscribers()
+    {
+        using var c = Open(); using var cmd = c.CreateCommand();
+        cmd.CommandText = "SELECT name, email, lang, news_at FROM users WHERE email IS NOT NULL ORDER BY news_at";
+        using var r = cmd.ExecuteReader(); var list = new List<object>();
+        while (r.Read()) list.Add(new { name = r.GetString(0), email = r.GetString(1), lang = r.IsDBNull(2) ? "en" : r.GetString(2), since = r.IsDBNull(3) ? "" : r.GetString(3) });
+        return list;
     }
 
     public void Logout(HttpRequest req)
@@ -132,7 +155,7 @@ sealed class AccountStore
 
 static class AccountEndpoints
 {
-    public static void MapAccounts(this WebApplication app, AccountStore store, string? googleClientId)
+    public static void MapAccounts(this WebApplication app, AccountStore store, string? googleClientId, Func<HttpRequest, bool> isAdmin)
     {
         // The site asks this to decide whether to show "Sign in" (the OAuth client id is public by design).
         app.MapGet("/api/auth/config", () => Results.Ok(new { google = string.IsNullOrEmpty(googleClientId) ? null : googleClientId }));
@@ -144,6 +167,21 @@ static class AccountEndpoints
             var (token, uid) = store.Login(g.Sub, g.Name);
             return Results.Ok(new { token, me = store.Me(uid) });
         });
+
+        // Newsletter: opting in needs a fresh Google sign-in token so we store the verified email of THIS account (explicit consent).
+        app.MapPost("/api/me/news", async (NewsIn input, HttpRequest req) =>
+        {
+            if (store.UserFor(req) is not { } uid) return Results.Unauthorized();
+            if (!input.On) { store.SetNews(uid, null, null); return Results.Ok(new { news = (object?)null }); }
+            if (string.IsNullOrEmpty(googleClientId)) return Results.NotFound();
+            if (await AccountStore.VerifyGoogle(input.Credential ?? "", googleClientId) is not { } g || store.IdFor(g.Sub) != uid || !g.EmailVerified || g.Email.Length is 0 or > 200)
+                return Results.Json(new { error = "reauth" }, statusCode: 401);
+            var lang = req.Headers.AcceptLanguage.ToString().StartsWith("ko") ? "ko" : "en";
+            store.SetNews(uid, g.Email, req.Query["lang"] == "ko" ? "ko" : req.Query["lang"] == "en" ? "en" : lang);
+            return Results.Ok(new { news = new { email = g.Email } });
+        });
+
+        app.MapGet("/api/admin/subscribers", (HttpRequest req) => isAdmin(req) ? Results.Ok(store.Subscribers()) : Results.Unauthorized());
 
         app.MapGet("/api/me", (HttpRequest req) => store.UserFor(req) is { } uid && store.Me(uid) is { } me ? Results.Ok(me) : Results.Unauthorized());
 

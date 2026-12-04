@@ -42,6 +42,7 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - 'What the subtitles missed' episode posts (need the owner's 3–5 scene notes per episode)
 
 ## Done
+- A, 2026-12-04: votes now need sign-in (one vote per account/item/day, network cap 300); optional email opt-in on /me/ (verified Google email, consent time, untick deletes) + /admin/ subscriber copy; header shows 게스트님/name
 - A, 2026-12-04: "My KChingu" accounts: /me/ page (saved posts, trip cart, learned words, new since last visit), 🤍 save on posts, ☐ learned on word pages, 👤 header link; API Accounts.cs (Google ID token via tokeninfo, Bearer sessions, export/delete, no email stored); needs repo variable GOOGLE_CLIENT_ID; privacy page updated
 - A, 2026-12-04: post seoul-busan-night-city-tour-bus (Seoul Gwanghwamun night course + Busan night tour, Klook deal, new photo us-namsan-tower-cable-night)
 - A, 2026-12-04: /free/ soft upsell for paid PDFs (nudge lines under word charts + checklist, small "want more" box; data from shop.json)

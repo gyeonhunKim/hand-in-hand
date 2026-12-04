@@ -21,6 +21,7 @@ Directory.CreateDirectory(dataDir);
 var db = new Db(Path.Combine(dataDir, "kchingu.db"));
 var salt = Db.LoadOrCreateSalt(Path.Combine(dataDir, "salt"));
 var adminToken = builder.Configuration["AdminToken"];
+var accounts = new AccountStore(Path.Combine(dataDir, "kchingu.db"), salt);
 var lastComment = new ConcurrentDictionary<string, DateTime>();
 var pwAttempts = new ConcurrentDictionary<string, (int Count, DateTime Since)>();
 
@@ -125,9 +126,11 @@ app.MapGet("/api/admin/stats", (HttpRequest req, int? days) => IsAdmin(req) ? Re
 // Fan polls (/vote/): one vote per person, item and day; totals are public. Rankings run per calendar month (UTC):
 // "counts" is this month, "prev" the final top 3 of last month (hall of fame).
 string IpKey(HttpContext http) => Convert.ToHexString(SHA256.HashData(Encoding.UTF8.GetBytes($"{salt}|{http.Connection.RemoteIpAddress}")))[..32];
+// Votes need a (free) account: one vote per account, item and day. Signed-out visitors can still see the rankings.
+string? VoterAccount(HttpContext http) => accounts.UserFor(http.Request) is { } uid ? "u:" + uid : null;
 app.MapGet("/api/votes", (string board, HttpContext http) =>
     !Rules.Boards.Contains(board) ? Results.BadRequest() :
-    Results.Ok(VoteState(board, Voter(http))));
+    Results.Ok(VoteState(board, VoterAccount(http) ?? "-")));
 object VoteState(string board, string voter)
 {
     var now = DateTime.UtcNow; var month = now.ToString("yyyy-MM"); var prevMonth = now.AddMonths(-1).ToString("yyyy-MM");
@@ -137,9 +140,10 @@ object VoteState(string board, string voter)
 app.MapPost("/api/votes", (VoteIn input, HttpContext http) =>
 {
     if (!Rules.Boards.Contains(input.Board) || !Rules.ItemPattern.IsMatch(input.Item ?? "")) return Results.BadRequest();
-    if (db.IpVotesToday(IpKey(http)) >= 60) return Results.StatusCode(429); // simple anti-spam per network
-    db.AddVote(input.Board, input.Item!, Voter(http), IpKey(http));
-    return Results.Ok(VoteState(input.Board, Voter(http)));
+    if (VoterAccount(http) is not { } voter) return Results.Json(new { error = "login" }, statusCode: 401);
+    if (db.IpVotesToday(IpKey(http)) >= 300) return Results.StatusCode(429); // anti-abuse per network (many accounts on one network)
+    db.AddVote(input.Board, input.Item!, voter, IpKey(http));
+    return Results.Ok(VoteState(input.Board, voter));
 });
 
 // Most loved pages (reactions + comments), for the "popular" box on the home page.
@@ -286,7 +290,7 @@ app.MapGet("/api/flights", async (string? from, string? to, string? depart, stri
 });
 
 // "My KChingu" accounts: Google sign-in, synced saved items / trip cart / Korean progress (see Accounts.cs).
-app.MapAccounts(new AccountStore(Path.Combine(dataDir, "kchingu.db"), salt), builder.Configuration["GoogleClientId"]);
+app.MapAccounts(accounts, builder.Configuration["GoogleClientId"], IsAdmin);
 
 app.Run();
 

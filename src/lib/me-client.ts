@@ -8,6 +8,8 @@ export type MeData = { v: 1; saved: Saved[]; words: string[]; seen: string[]; up
 const KEY = 'kchingu-me';
 const TOKEN = 'kchingu-me-token';
 const NAME = 'kchingu-me-name';
+const CRED = 'kchingu-me-cred'; // the Google sign-in token, kept for this tab only (valid ~1 h), so opting in to emails needs no second sign-in
+export let lastMe: any = null;
 const API = '/api';
 
 const empty = (): MeData => ({ v: 1, saved: [], words: [], seen: [], updated: 0 });
@@ -64,7 +66,7 @@ export async function syncNow(): Promise<boolean> {
     const r = await fetch(`${API}/me`, { headers: auth() });
     if (r.status === 401) { forget(); return false; }
     if (!r.ok) return false;
-    const me = await r.json(); try { localStorage.setItem(NAME, me.name); } catch {}
+    const me = await r.json(); lastMe = me; try { localStorage.setItem(NAME, me.name); } catch {}
     const local = load(); const merged = merge(local, me.data);
     save(merged, false);
     if (JSON.stringify(merged.saved) !== JSON.stringify(me.data?.saved) || merged.words.length !== (me.data?.words || []).length) await push(merged);
@@ -76,12 +78,13 @@ export async function login(credential: string): Promise<boolean> {
   const r = await fetch(`${API}/auth/google`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ credential }) });
   if (!r.ok) return false;
   const j = await r.json();
-  try { localStorage.setItem(TOKEN, j.token); localStorage.setItem(NAME, j.me?.name || ''); } catch {}
+  try { localStorage.setItem(TOKEN, j.token); localStorage.setItem(NAME, j.me?.name || ''); sessionStorage.setItem(CRED, JSON.stringify({ c: credential, t: Date.now() })); } catch {}
+  lastMe = j.me;
   const merged = merge(load(), j.me?.data); save(merged, false); await push(merged);
   return true;
 }
 
-function forget() { try { localStorage.removeItem(TOKEN); localStorage.removeItem(NAME); } catch {} window.dispatchEvent(new CustomEvent('kchingu-me', { detail: load() })); }
+function forget() { try { localStorage.removeItem(TOKEN); localStorage.removeItem(NAME); sessionStorage.removeItem(CRED); } catch {} lastMe = null; window.dispatchEvent(new CustomEvent('kchingu-me', { detail: load() })); }
 export async function logout() { try { await fetch(`${API}/auth/logout`, { method: 'POST', headers: auth() }); } catch {} forget(); }
 export async function deleteAccount(): Promise<boolean> {
   try { const r = await fetch(`${API}/me`, { method: 'DELETE', headers: auth() }); if (!r.ok) return false; } catch { return false; }
@@ -93,4 +96,18 @@ export async function exportData() {
 }
 export async function googleClientId(): Promise<string | null> {
   try { const r = await fetch(`${API}/auth/config`); if (!r.ok) return null; return (await r.json()).google || null; } catch { return null; }
+}
+
+/** A Google sign-in token from this tab that is still fresh, or null. */
+export function freshCredential(): string | null {
+  try { const j = JSON.parse(sessionStorage.getItem(CRED) || 'null'); return j && Date.now() - j.t < 50 * 60_000 ? j.c : null; } catch { return null; }
+}
+/** Email news opt-in/out. Returns 'ok', 'reauth' (needs a fresh Google sign-in) or 'fail'. */
+export async function setNews(on: boolean, credential: string | null, lang: string): Promise<'ok' | 'reauth' | 'fail'> {
+  try {
+    const r = await fetch(`${API}/me/news?lang=${lang}`, { method: 'POST', headers: auth(), body: JSON.stringify({ on, credential }) });
+    if (r.status === 401) return 'reauth';
+    if (!r.ok) return 'fail';
+    const j = await r.json(); if (lastMe) lastMe.news = j.news; return 'ok';
+  } catch { return 'fail'; }
 }
