@@ -30,7 +30,7 @@ const T = en ? {
   s1: 'When and from where?', from: 'Flying from', to: 'Flying to', dep: 'Leave', ret: 'Come back', ppl: 'Travellers', style: 'Travel style', styles: ['Budget', 'Mid-range', 'Comfortable'], cur: 'Currency',
   s2: 'Flights', loading: 'Looking for recent fares…', perPerson: 'per person, return', direct: 'Direct', stops: (n: number) => `${n} stop${n > 1 ? 's' : ''}`, use: 'Use this price', using: '✓ Using this',
   check: 'Check & book →', fareNote: 'Prices are recent fares other travellers found (cached up to a few days), not live quotes. The final price can be different, so check it on the booking page.',
-  noApi: 'Live price search: open your dates on a flight search site, then type the price you find below.', aviasales: 'See prices on Aviasales →', google: 'Compare on Google Flights →',
+  noApi: 'Typical return fare for your dates (our estimate, already added to your total). You can change it any time.', estTitle: 'Typical fare', estNote: 'Rough estimate from usual fares for this route, season and how early you book. Not a live price.', estUse: 'Use this estimate', estRange: 'usually', aviasales: 'Exact price: Aviasales ↗', google: 'Google Flights ↗',
   none: 'No recent fares for these exact dates. Try nearby days below or search directly.', manual: 'Or type a price you found (per person, return)',
   cheapDays: 'Cheapest days to fly out this month (one-way, per person)', tapDay: 'Tap a day to move your trip.',
   s3: 'Where you stay', nights: (n: number) => `${n} night${n === 1 ? '' : 's'}`, rooms: 'Rooms', bed: 'beds (dorm / hostel)', nightly: 'Price per night', nightlyHint: 'Type the price of the hotel you like. We prefilled a typical price for your style.',
@@ -49,7 +49,7 @@ const T = en ? {
   s1: '언제, 어디서 출발?', from: '출발', to: '도착', dep: '가는 날', ret: '오는 날', ppl: '인원', style: '여행 스타일', styles: ['알뜰', '보통', '여유'], cur: '통화',
   s2: '항공권', loading: '최근 항공권 가격을 찾는 중…', perPerson: '1인 왕복', direct: '직항', stops: (n: number) => `경유 ${n}회`, use: '이 가격 쓰기', using: '✓ 선택됨',
   check: '확인·예약 →', fareNote: '최근 다른 여행자들이 찾은 가격(최대 며칠 전 캐시)이라 실시간 가격과 다를 수 있어요. 예약 페이지에서 최종 가격을 꼭 확인하세요.',
-  noApi: '항공권 검색 사이트에서 날짜로 가격을 확인하고, 아래에 찾은 가격을 넣어 주세요.', aviasales: 'Aviasales에서 가격 보기 →', google: 'Google 항공편에서 비교 →',
+  noApi: '이 날짜의 보통 왕복 항공권 가격이에요(예상치, 총경비에 이미 반영). 언제든 바꿀 수 있어요.', estTitle: '보통 가격', estNote: '이 노선·계절·예약 시점의 보통 가격으로 낸 대략적인 예상치예요. 실시간 가격이 아니에요.', estUse: '이 예상가 쓰기', estRange: '보통', aviasales: '정확한 가격: Aviasales ↗', google: 'Google 항공편 ↗',
   none: '이 날짜의 최근 가격이 없어요. 아래 다른 날짜를 누르거나 직접 검색해 보세요.', manual: '또는 찾은 가격 직접 입력 (1인 왕복)',
   cheapDays: '이번 달 가장 싼 출발일 (편도, 1인)', tapDay: '날짜를 누르면 여행 일정이 옮겨져요.',
   s3: '숙소', nights: (n: number) => `${n}박`, rooms: '객실 수', bed: '침대 (도미토리·호스텔)', nightly: '1박 가격', nightlyHint: '마음에 드는 숙소 가격을 넣으세요. 스타일별 보통 가격을 미리 넣어 뒀어요.',
@@ -97,7 +97,7 @@ const jsonLd = { '@context': 'https://schema.org', '@type': 'WebApplication', na
         <a class="ghost" data-gfl target="_blank" rel="noopener">{T.google}</a>
       </div>
       <label class="manual">{T.manual}<span class="money"><input type="number" min="0" step="1" inputmode="numeric" data-f="fp" /><b data-curl></b></span></label>
-      <p class="disc">{T.fareNote} {T.ad}</p>
+      <p class="disc"><span class="fnote">{T.fareNote}</span> {T.ad}</p>
     </section>
 
     <section class="card">
@@ -211,6 +211,36 @@ const jsonLd = { '@context': 'https://schema.org', '@type': 'WebApplication', na
     const gfl = `https://www.google.com/travel/flights?q=${encodeURIComponent(`Flights to ${st.to === 'SEL' ? 'ICN' : st.to} from ${st.from} on ${st.dep} through ${st.ret}`)}`;
     $<HTMLAnchorElement>('[data-avs]').href = avs; $<HTMLAnchorElement>('[data-gfl]').href = gfl;
   }
+  // ---- typical fares (no live API): rough return economy fare to Seoul in EUR, by origin ----
+  const BASE_EUR: Record<string, number> = { BUD: 750, VIE: 750, PRG: 750, WAW: 700, FRA: 800, MUC: 800, BER: 750, PAR: 800, AMS: 800, BRU: 800, LON: 850, DUB: 850, ROM: 750, MIL: 750, MAD: 800, BCN: 800, LIS: 850, ZRH: 850, CPH: 800, STO: 800, OSL: 850, HEL: 750, IST: 650, BUH: 750, NYC: 1100, LAX: 1000, SFO: 1000, SEA: 950, CHI: 1100, YTO: 1100, YVR: 1000, TYO: 300, OSA: 250, SIN: 550, BKK: 450, MNL: 350, SYD: 950, MEL: 1000, DXB: 750 };
+  function estimateEur() {
+    const base = BASE_EUR[st.from] ?? 800;
+    const m = +st.dep.slice(5, 7), d = +st.dep.slice(8, 10);
+    let k = 1;
+    if (m === 7 || m === 8 || (m === 12 && d >= 15) || (m === 1 && d <= 5)) k = 1.3; // summer, Christmas–New Year
+    else if (m === 9 || m === 10 || m === 4 || m === 5) k = 1.1;                      // spring, autumn (Chuseok)
+    else if (m === 1 || m === 2 || m === 3 || m === 11) k = 0.9;
+    const ahead = diff(iso(new Date()), st.dep);
+    if (ahead < 21) k *= 1.25; else if (ahead < 45) k *= 1.1;
+    if (st.to !== 'SEL') k *= ['TYO', 'OSA', 'MNL', 'BKK'].includes(st.from) ? 1 : 1.15; // Busan / Jeju usually need one more connection from far away
+    return base * k;
+  }
+  async function showEstimate(box: HTMLElement) {
+    const re = await rate('eur'), rc = await rate(st.cur);
+    const v = re && rc ? estimateEur() * re / rc : 0;
+    if (!v) return;
+    const r10 = (x: number) => Math.round(x / 10) * 10;
+    const mid = r10(v), lo = r10(v * 0.8), hi = r10(v * 1.25);
+    const el = document.createElement('div'); el.className = 'offer est';
+    el.innerHTML = `<div class="o1"><b class="price"></b><small>${T.perPerson}</small></div><div class="o2"><span class="air"></span><span class="meta"></span></div><div class="o3"><button type="button" class="use"></button></div>`;
+    el.querySelector('.price')!.textContent = fmt(mid);
+    el.querySelector('.air')!.textContent = T.estTitle;
+    el.querySelector('.meta')!.textContent = `${T.estRange} ${fmt(lo)}–${fmt(hi)} · ${T.estNote}`;
+    const b = el.querySelector<HTMLButtonElement>('.use')!; b.textContent = T.estUse;
+    b.onclick = () => { st.fp = mid; field('fp').value = String(mid); update(); };
+    box.append(el);
+    if (st.fp === null) { st.fp = mid; field('fp').value = String(mid); update(); }
+  }
   async function loadFlights() {
     searchLinks();
     const status = $('[data-fstatus]'), box = $('[data-offers]');
@@ -218,7 +248,7 @@ const jsonLd = { '@context': 'https://schema.org', '@type': 'WebApplication', na
     status.textContent = T.loading; box.replaceChildren(); $('[data-days]').hidden = true;
     let j: any = null;
     try { const r = await fetch(`/api/flights?from=${st.from}&to=${st.to}&depart=${st.dep}&ret=${st.ret}&cur=${st.cur}`); if (r.ok) j = await r.json(); } catch {}
-    if (!j || !j.enabled) { status.textContent = T.noApi; offers = []; root.classList.add('noapi'); return; }
+    if (!j || !j.enabled) { status.textContent = T.noApi; offers = []; root.classList.add('noapi'); await showEstimate(box); return; }
     root.classList.remove('noapi');
     offers = j.offers || []; days = j.days || []; chosen = -1;
     status.textContent = offers.length ? '' : T.none;
@@ -362,9 +392,10 @@ const jsonLd = { '@context': 'https://schema.org', '@type': 'WebApplication', na
   .links { display: flex; gap: 10px; flex-wrap: wrap; margin: 12px 0; }
   .ghost { display: inline-block; font-weight: 800; border: 1.5px solid var(--line); border-radius: 999px; padding: 9px 14px; text-decoration: none; color: var(--text); background: #fff; }
   .manual { margin-top: 4px; }
-  .noapi [data-fstatus] { color: var(--text); font-weight: 700; font-size: .95rem; }
-  .noapi .links .ghost { background: var(--text); color: #fff; border-color: var(--text); }
-  .noapi .manual input { border-color: var(--accent); }
+  .noapi [data-fstatus] { color: var(--text); }
+  .offer.est .meta { white-space: normal; }
+  .noapi .fnote { display: none; }
+  .noapi .links .ghost { font-size: .82rem; }
   .disc { font-size: .75rem; color: var(--muted); margin: 10px 0 0; }
   .rows { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
   .rows :global(li) { display: grid; grid-template-columns: 1fr auto; gap: 0 10px; }
