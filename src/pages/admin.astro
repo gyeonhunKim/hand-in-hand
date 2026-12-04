@@ -53,6 +53,7 @@
     <div class="grid2" style="margin-top:12px">
       <div class="card"><h3>Where visitors come from</h3><ul class="bars" id="groups"></ul>
         <p class="note">Search = Google, Bing, Naver… · AI = ChatGPT, Perplexity, Claude… · Campaign = links with a utm_source tag · Direct = typed URL, bookmarks or apps that hide the source.</p>
+        <p class="note" id="internalNote"></p>
         <details><summary>All referring sites</summary><ul class="bars" id="refs"></ul></details></div>
       <div class="card"><h3>Top pages</h3><ul class="bars" id="pages"></ul></div>
     </div>
@@ -143,6 +144,7 @@
       // Sources
       const grouped = {}; for (const x of s.referrers) { const g = groupOf(x.source); grouped[g] = (grouped[g] || 0) + x.views; }
       grouped['Direct / unknown'] = s.direct || 0;
+      document.getElementById('internalNote').textContent = s.internalViews ? `+ ${fmt(s.internalViews)} page views from clicks inside the site (not counted as a source). Data before 2026-12-04 mixed these into Direct.` : '';
       const totalSrc = Object.values(grouped).reduce((a, b) => a + b, 0);
       bars(document.getElementById('groups'), Object.entries(grouped).filter(([, v]) => v > 0).sort((a, b) => b[1] - a[1]).map(([k, v]) => ({ k, v })), totalSrc);
       bars(document.getElementById('refs'), s.referrers.map((x) => ({ k: x.source.replace(/^utm:/, 'utm_source=') + ` (${groupOf(x.source)})`, v: x.views })), 0);

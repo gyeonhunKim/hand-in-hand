@@ -109,7 +109,8 @@ app.MapPost("/api/hit", (HitIn input, HttpContext http) =>
     var ua = http.Request.Headers.UserAgent.ToString();
     if (Regex.IsMatch(ua, "bot|crawl|spider|preview|headless", RegexOptions.IgnoreCase)) return Results.NoContent();
     string? refHost = null;
-    if (Uri.TryCreate(input.Ref ?? "", UriKind.Absolute, out var r) && !r.Host.EndsWith("kchingu.net")) refHost = r.Host.ToLowerInvariant();
+    // A click from one of our own pages is "internal", not "direct": otherwise every 2nd/3rd page view looked like direct traffic.
+    if (Uri.TryCreate(input.Ref ?? "", UriKind.Absolute, out var r)) refHost = r.Host.EndsWith("kchingu.net") ? "internal" : r.Host.ToLowerInvariant();
     // Apps (Telegram, Instagram...) often hide the referrer; a utm_source tag still tells us where the visit came from.
     var utm = (input.Utm ?? "").Trim().ToLowerInvariant();
     if (refHost is null && Regex.IsMatch(utm, @"^[a-z0-9_.\-]{1,40}$")) refHost = "utm:" + utm;
@@ -425,16 +426,17 @@ sealed class Db
             r => new { day = r.GetString(0), views = r.GetInt64(1), visitors = r.GetInt64(2) }, ("$s", since));
         var pages = Query("SELECT path, SUM(views) v FROM hits WHERE day >= $s GROUP BY path ORDER BY v DESC LIMIT 30",
             r => new { path = r.GetString(0), views = r.GetInt64(1) }, ("$s", since));
-        var refs = Query("SELECT ref, SUM(views) v FROM hits WHERE day >= $s AND ref <> '' GROUP BY ref ORDER BY v DESC LIMIT 40",
+        var refs = Query("SELECT ref, SUM(views) v FROM hits WHERE day >= $s AND ref NOT IN ('', 'internal') GROUP BY ref ORDER BY v DESC LIMIT 40",
             r => new { source = r.GetString(0), views = r.GetInt64(1) }, ("$s", since));
         long Scalar(string sql, params (string, object)[] ps) => Query(sql, r => r.IsDBNull(0) ? 0 : r.GetInt64(0), ps).FirstOrDefault();
         var direct = Scalar("SELECT SUM(views) FROM hits WHERE day >= $s AND ref = ''", ("$s", since));
+        var internalViews = Scalar("SELECT SUM(views) FROM hits WHERE day >= $s AND ref = 'internal'", ("$s", since));
         var prev = Query("""
             SELECT COALESCE(SUM(views), 0), COALESCE((SELECT SUM(visitors) FROM daily WHERE day >= $p AND day < $s), 0)
             FROM hits WHERE day >= $p AND day < $s
             """, r => new { views = r.GetInt64(0), visitors = r.GetInt64(1) }, ("$p", prevSince), ("$s", since)).First();
         var ko = Scalar("SELECT SUM(views) FROM hits WHERE day >= $s AND (path = '/ko' OR path LIKE '/ko/%')", ("$s", since));
-        return new { days, daily, pages, referrers = refs, direct, previous = prev, langs = new { ko } };
+        return new { days, daily, pages, referrers = refs, direct, internalViews, previous = prev, langs = new { ko } };
     }
 
     public void SetHidden(long id, bool hidden) => Exec("UPDATE comments SET hidden=$h WHERE id=$id", ("$h", hidden ? 1 : 0), ("$id", id));
