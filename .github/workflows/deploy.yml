@@ -92,6 +92,8 @@ jobs:
           SMTP_PASS: ${{ secrets.SMTP_PASS }}
           SMTP_FROM: ${{ secrets.SMTP_FROM }}
           CORRECTION_AUTO: ${{ vars.CORRECTION_AUTO }}
+          # optional, for /my-trip/: real flight prices (Travelpayouts API token; empty = search links only)
+          TRAVELPAYOUTS_TOKEN: ${{ secrets.TRAVELPAYOUTS_TOKEN }}
         run: |
           tar -C api-out -czf - . | ssh root@"$SERVER_IP" "mkdir -p /opt/kchingu-api/releases/$RELEASE && tar -xzf - -C /opt/kchingu-api/releases/$RELEASE"
           scp deploy/setup-api.sh root@"$SERVER_IP":/opt/kchingu-api/setup-api.sh
@@ -102,9 +104,10 @@ jobs:
               [ -n "$ANTHROPIC_API_KEY" ] && printf 'AnthropicApiKey=%s\n' "$ANTHROPIC_API_KEY"
               [ -n "$SMTP_HOST" ] && printf 'SmtpHost=%s\nSmtpPort=%s\nSmtpUser=%s\nSmtpPass=%s\nSmtpFrom=%s\n' "$SMTP_HOST" "${SMTP_PORT:-587}" "$SMTP_USER" "$SMTP_PASS" "${SMTP_FROM:-$SMTP_USER}"
               [ "$CORRECTION_AUTO" = "true" ] && printf 'CorrectionAuto=true\n'
+              [ -n "$TRAVELPAYOUTS_TOKEN" ] && printf 'TravelpayoutsToken=%s\n' "$TRAVELPAYOUTS_TOKEN"
               printf 'SiteUrl=https://%s\n' "$DOMAIN"
             } | ssh root@"$SERVER_IP" 'umask 077; cat > /etc/kchingu-api.env'
-            echo "API settings: AI drafts=$([ -n "$ANTHROPIC_API_KEY" ] && echo on || echo off), email=$([ -n "$SMTP_HOST" ] && echo on || echo off), auto-send=${CORRECTION_AUTO:-false}"
+            echo "API settings: AI drafts=$([ -n "$ANTHROPIC_API_KEY" ] && echo on || echo off), email=$([ -n "$SMTP_HOST" ] && echo on || echo off), auto-send=${CORRECTION_AUTO:-false}, flight prices=$([ -n "$TRAVELPAYOUTS_TOKEN" ] && echo on || echo off)"
           fi
           ssh root@"$SERVER_IP" "bash /opt/kchingu-api/setup-api.sh '$RELEASE'"
 

@@ -42,6 +42,7 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - 'What the subtitles missed' episode posts (need the owner's 3–5 scene notes per episode)
 
 ## Done
+- A, 2026-12-04: /my-trip/ real-date trip planner (dates, home airport, Travelpayouts flight fares via /api/flights [needs TRAVELPAYOUTS_TOKEN secret], own hotel price, daily costs, festivals on dates, D-day, share link); linked from home, travel hub, planners, /go/
 - A, 2026-12-04: who-is-seventeen-seungkwan, who-is-exo-do (January birthday people posts, group cc photos, sources)
 - A, 2026-12-04: kpop-january-2027-guide (ZB1 18 Jan, Golden Disc Hanoi 9–10 Jan, Hanteo/H-CON 29–31 Jan, 14 verified January birthdays), linked from December guide
 - A, 2026-12-04: expert quiz (8+/10) unlocks a 2nd free correction that day (bonus flag, 👑 in admin)

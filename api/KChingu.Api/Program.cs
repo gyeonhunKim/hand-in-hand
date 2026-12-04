@@ -269,6 +269,22 @@ app.MapPost("/api/admin/questions/{id:long}/delete", (long id, HttpRequest req) 
     questions.Delete(id); return Results.Ok(new { ok = true });
 });
 
+// ---- Real flight prices for /my-trip/ ----
+var flights = new FlightPrices(builder.Configuration["TravelpayoutsToken"], builder.Configuration["TravelpayoutsMarker"] ?? "609741", app.Logger);
+var flightCalls = new ConcurrentDictionary<string, (int Count, DateTime Since)>();
+app.MapGet("/api/flights", async (string? from, string? to, string? depart, string? ret, string? cur, HttpContext http) =>
+{
+    from = from?.ToUpperInvariant(); to = to?.ToUpperInvariant();
+    if (!FlightPrices.ValidAirport(from) || !FlightPrices.ValidAirport(to) || !FlightPrices.ValidDate(depart) || (ret is not null && !FlightPrices.ValidDate(ret)))
+        return Results.BadRequest(new { error = "input" });
+    // 30 searches per person per hour is plenty for planning one trip.
+    var v = Voter(http); var now = DateTime.UtcNow; var (n, since) = flightCalls.GetValueOrDefault(v, (0, now));
+    if (now - since > TimeSpan.FromHours(1)) (n, since) = (0, now);
+    if (n >= 30) return Results.Json(new { error = "limit" }, statusCode: 429);
+    flightCalls[v] = (n + 1, since);
+    return Results.Ok(await flights.Search(from!, to!, depart!, ret, FlightPrices.Cur(cur)));
+});
+
 app.Run();
 
 record ReactionIn(string Page, string Kind);

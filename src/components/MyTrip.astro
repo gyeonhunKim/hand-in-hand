@@ -1,0 +1,378 @@
+---
+// "My Korea trip": plan a real trip with real dates. Real flight fares (Travelpayouts cached prices via /api/flights),
+// your own hotel price, daily costs by travel style, festivals during your dates, a D-day countdown and a share link.
+// Flight fares are what travellers found recently, not live quotes: the page always says "check the final price".
+import Base from '../layouts/Base.astro';
+import { href, type Lang } from '../i18n/ui';
+import fest from '../data/festivals.json';
+interface Props { lang: Lang }
+const { lang } = Astro.props; const en = lang !== 'ko';
+const festivals = ((fest as any)[lang] ?? []).map((f: any) => ({ t: f.title, a: (f.addr || '').split(' ').slice(0, 2).join(' '), s: f.start, e: f.end }));
+const AIRPORTS: [string, string, string, string][] = [
+  // code, EN city, KO city, currency
+  ['BUD', 'Budapest', '부다페스트', 'huf'], ['VIE', 'Vienna', '빈', 'eur'], ['PRG', 'Prague', '프라하', 'czk'], ['WAW', 'Warsaw', '바르샤바', 'pln'],
+  ['FRA', 'Frankfurt', '프랑크푸르트', 'eur'], ['MUC', 'Munich', '뮌헨', 'eur'], ['BER', 'Berlin', '베를린', 'eur'], ['PAR', 'Paris', '파리', 'eur'],
+  ['AMS', 'Amsterdam', '암스테르담', 'eur'], ['BRU', 'Brussels', '브뤼셀', 'eur'], ['LON', 'London', '런던', 'gbp'], ['DUB', 'Dublin', '더블린', 'eur'],
+  ['ROM', 'Rome', '로마', 'eur'], ['MIL', 'Milan', '밀라노', 'eur'], ['MAD', 'Madrid', '마드리드', 'eur'], ['BCN', 'Barcelona', '바르셀로나', 'eur'],
+  ['LIS', 'Lisbon', '리스본', 'eur'], ['ZRH', 'Zurich', '취리히', 'chf'], ['CPH', 'Copenhagen', '코펜하겐', 'dkk'], ['STO', 'Stockholm', '스톡홀름', 'sek'],
+  ['OSL', 'Oslo', '오슬로', 'nok'], ['HEL', 'Helsinki', '헬싱키', 'eur'], ['IST', 'Istanbul', '이스탄불', 'eur'], ['BUH', 'Bucharest', '부쿠레슈티', 'ron'],
+  ['NYC', 'New York', '뉴욕', 'usd'], ['LAX', 'Los Angeles', '로스앤젤레스', 'usd'], ['SFO', 'San Francisco', '샌프란시스코', 'usd'], ['SEA', 'Seattle', '시애틀', 'usd'],
+  ['CHI', 'Chicago', '시카고', 'usd'], ['YTO', 'Toronto', '토론토', 'cad'], ['YVR', 'Vancouver', '밴쿠버', 'cad'],
+  ['TYO', 'Tokyo', '도쿄', 'jpy'], ['OSA', 'Osaka', '오사카', 'jpy'], ['SIN', 'Singapore', '싱가포르', 'sgd'], ['BKK', 'Bangkok', '방콕', 'usd'],
+  ['MNL', 'Manila', '마닐라', 'usd'], ['SYD', 'Sydney', '시드니', 'aud'], ['MEL', 'Melbourne', '멜버른', 'aud'], ['DXB', 'Dubai', '두바이', 'usd'],
+];
+const DEST: [string, string, string][] = [['SEL', 'Seoul (Incheon / Gimpo)', '서울 (인천·김포)'], ['PUS', 'Busan', '부산'], ['CJU', 'Jeju', '제주']];
+const CURS = ['eur', 'usd', 'gbp', 'huf', 'pln', 'czk', 'chf', 'sek', 'nok', 'dkk', 'ron', 'cad', 'aud', 'jpy', 'sgd'];
+const T = en ? {
+  title: 'Plan My Korea Trip: Real Dates, Real Flight Prices, Total Cost',
+  desc: 'Pick your real dates and home airport: see recent flight prices to Seoul, Busan or Jeju, add your hotel price, and get the total cost of your Korea trip, with festivals on during your dates and a countdown.',
+  kicker: '✈️ MY KOREA TRIP', h1: 'Plan your real trip to Korea', lead: 'Your dates, your airport, real flight prices and your own hotel price → the total cost of your trip, with what’s on while you’re there. No sign-up.',
+  s1: 'When and from where?', from: 'Flying from', to: 'Flying to', dep: 'Leave', ret: 'Come back', ppl: 'Travellers', style: 'Travel style', styles: ['Budget', 'Mid-range', 'Comfortable'], cur: 'Currency',
+  s2: 'Flights', loading: 'Looking for recent fares…', perPerson: 'per person, return', direct: 'Direct', stops: (n: number) => `${n} stop${n > 1 ? 's' : ''}`, use: 'Use this price', using: '✓ Using this',
+  check: 'Check & book →', fareNote: 'Prices are recent fares other travellers found (cached up to a few days), not live quotes. The final price can be different, so check it on the booking page.',
+  noApi: 'Live price search: open your dates on a flight search site, then type the price you find below.', aviasales: 'See prices on Aviasales →', google: 'Compare on Google Flights →',
+  none: 'No recent fares for these exact dates. Try nearby days below or search directly.', manual: 'Or type a price you found (per person, return)',
+  cheapDays: 'Cheapest days to fly out this month (one-way, per person)', tapDay: 'Tap a day to move your trip.',
+  s3: 'Where you stay', nights: (n: number) => `${n} night${n === 1 ? '' : 's'}`, rooms: 'Rooms', bed: 'beds (dorm / hostel)', nightly: 'Price per night', nightlyHint: 'Type the price of the hotel you like. We prefilled a typical price for your style.',
+  hotels: 'Find hotels for these dates →',
+  s4: 'Daily spending in Korea', food: 'Food & cafés', local: 'Subway, buses, taxis', fun: 'Sights & fun', perDay: 'per person, per day', airport: 'Airport train & eSIM', once: 'per person, once',
+  s5: 'Your trip', total: 'Total', pp: 'per person', flights: 'Flights', stay: 'Stay', daily: 'Daily spending', other: 'Airport & eSIM', dday: (d: number) => d > 0 ? `D-${d} until you land` : d === 0 ? 'Today!' : 'These dates have passed',
+  on: 'On while you’re there', noFest: 'No festivals in our list for these dates yet (the list covers the next few months).', season: 'Season tip',
+  seasons: ['Coldest month: pack a padded coat. Ski resorts and winter festivals.', 'Cold and dry. Lunar New Year can fall now: shops close for a few days.', 'Early spring, still chilly. Cherry blossoms start in Jeju and Busan late in the month.', 'Cherry blossom season (early April). Busy and beautiful: book early.', 'Warm, sunny, green. One of the best months.', 'Getting hot. Rainy season starts late June.', 'Monsoon and humid heat. Indoor plans + Busan beaches.', 'Hottest month. Beaches, night markets, air-conditioned cafés.', 'Pleasant again. Chuseok holiday can fall now: book transport early.', 'Autumn leaves start. One of the best months.', 'Peak autumn leaves early in the month, then cold.', 'Cold, Christmas lights, year-end K-pop shows.'],
+  next: 'Before you go', checklist: [['K-ETA / entry rules', 'posts/korea-travel-k-eta-2027/'], ['eSIM or SIM', 'posts/korea-esim-sim-pocket-wifi/'], ['T-money or WOWPASS', 'posts/tmoney-vs-wowpass/'], ['Day-by-day plan', 'trip-planner/'], ['Best time to visit', 'posts/best-time-to-visit-korea/']],
+  share: 'Copy my trip link', copied: 'Copied! Send it to your travel buddy 💌', ad: 'Ad · Affiliate links: booking through them may earn us a small commission at no extra cost to you.',
+  bar: 'Trip total', perP: '/ person', est: 'estimate',
+} : {
+  title: '내 한국 여행 계획: 실제 날짜, 실제 항공권 가격, 총경비',
+  desc: '실제 날짜와 출발 공항을 고르면 서울·부산·제주행 최근 항공권 가격을 보여 주고, 숙소 가격을 넣으면 한국 여행 총경비가 나와요. 그 기간의 축제와 D-day까지.',
+  kicker: '✈️ 내 한국 여행', h1: '진짜 한국 여행 계획하기', lead: '날짜, 출발 공항, 실제 항공권 가격, 직접 고른 숙소 가격 → 여행 총경비와 그 기간에 열리는 축제까지. 외국인 친구에게 링크로 보내 주세요.',
+  s1: '언제, 어디서 출발?', from: '출발', to: '도착', dep: '가는 날', ret: '오는 날', ppl: '인원', style: '여행 스타일', styles: ['알뜰', '보통', '여유'], cur: '통화',
+  s2: '항공권', loading: '최근 항공권 가격을 찾는 중…', perPerson: '1인 왕복', direct: '직항', stops: (n: number) => `경유 ${n}회`, use: '이 가격 쓰기', using: '✓ 선택됨',
+  check: '확인·예약 →', fareNote: '최근 다른 여행자들이 찾은 가격(최대 며칠 전 캐시)이라 실시간 가격과 다를 수 있어요. 예약 페이지에서 최종 가격을 꼭 확인하세요.',
+  noApi: '항공권 검색 사이트에서 날짜로 가격을 확인하고, 아래에 찾은 가격을 넣어 주세요.', aviasales: 'Aviasales에서 가격 보기 →', google: 'Google 항공편에서 비교 →',
+  none: '이 날짜의 최근 가격이 없어요. 아래 다른 날짜를 누르거나 직접 검색해 보세요.', manual: '또는 찾은 가격 직접 입력 (1인 왕복)',
+  cheapDays: '이번 달 가장 싼 출발일 (편도, 1인)', tapDay: '날짜를 누르면 여행 일정이 옮겨져요.',
+  s3: '숙소', nights: (n: number) => `${n}박`, rooms: '객실 수', bed: '침대 (도미토리·호스텔)', nightly: '1박 가격', nightlyHint: '마음에 드는 숙소 가격을 넣으세요. 스타일별 보통 가격을 미리 넣어 뒀어요.',
+  hotels: '이 날짜 숙소 찾기 →',
+  s4: '한국에서 하루 지출', food: '식비·카페', local: '지하철·버스·택시', fun: '관광·체험', perDay: '1인 하루', airport: '공항철도·eSIM', once: '1인 1회',
+  s5: '내 여행', total: '총액', pp: '1인', flights: '항공권', stay: '숙소', daily: '하루 지출', other: '공항·eSIM', dday: (d: number) => d > 0 ? `도착까지 D-${d}` : d === 0 ? '오늘 출발!' : '지난 날짜예요',
+  on: '여행 기간에 열리는 축제', noFest: '이 기간의 축제가 아직 목록에 없어요 (몇 달 앞까지만 있어요).', season: '계절 팁',
+  seasons: ['가장 추운 달. 패딩 필수, 스키장과 겨울 축제.', '춥고 건조해요. 설 연휴가 있으면 가게가 며칠 쉬어요.', '초봄, 아직 쌀쌀. 하순부터 제주·부산 벚꽃.', '벚꽃 시즌(4월 초). 붐비니 일찍 예약하세요.', '따뜻하고 맑은 최고의 달.', '더워지기 시작, 6월 말 장마 시작.', '장마와 습한 더위. 실내 일정 + 부산 바다.', '가장 더운 달. 바다, 야시장, 시원한 카페.', '다시 선선해요. 추석이 있으면 교통 예약을 서두르세요.', '단풍 시작, 최고의 달 중 하나.', '월초 단풍 절정, 이후 추워져요.', '추위, 크리스마스 조명, 연말 K-pop 무대.'],
+  next: '떠나기 전에', checklist: [['K-ETA·입국 규정', 'posts/korea-travel-k-eta-2027/'], ['eSIM·유심', 'posts/korea-esim-sim-pocket-wifi/'], ['티머니 vs WOWPASS', 'posts/tmoney-vs-wowpass/'], ['하루하루 일정 짜기', 'trip-planner/'], ['한국 여행 최적 시기', 'posts/best-time-to-visit-korea/']],
+  share: '내 여행 링크 복사', copied: '복사했어요! 같이 갈 친구에게 보내세요 💌', ad: '광고 · 제휴 링크: 이 링크로 예약하면 추가 비용 없이 사이트에 소정의 수수료가 지급돼요.',
+  bar: '여행 총액', perP: '/ 1인', est: '예상',
+};
+const cfg = { lang, T: { ...T, stops: undefined, nights: undefined, dday: undefined }, festivals, airports: AIRPORTS, klook: { SEL: 'https://www.klook.com/en-US/destination/c13-seoul/3-hotel/', PUS: 'https://www.klook.com/en-US/destination/c46-busan/3-hotel/', CJU: 'https://www.klook.com/en-US/destination/c20544-jeju/3-hotel/' }, planner: href(lang, 'trip-planner/') };
+const jsonLd = { '@context': 'https://schema.org', '@type': 'WebApplication', name: T.title, description: T.desc, applicationCategory: 'TravelApplication', operatingSystem: 'Any', offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' } };
+---
+<Base lang={lang} title={T.title} description={T.desc} altPath="my-trip/" jsonLd={jsonLd}>
+  <div class="mt" data-mt>
+    <section class="hero">
+      <p class="k">{T.kicker}</p>
+      <h1>{T.h1}</h1>
+      <p class="lead">{T.lead}</p>
+    </section>
+
+    <section class="card">
+      <h2><span class="n">1</span>{T.s1}</h2>
+      <div class="grid">
+        <label>{T.from}<select data-f="from">{AIRPORTS.map(([c, e, k]) => <option value={c}>{en ? e : k} ({c})</option>)}</select></label>
+        <label>{T.to}<select data-f="to">{DEST.map(([c, e, k]) => <option value={c}>{en ? e : k}</option>)}</select></label>
+        <label>{T.dep}<input type="date" data-f="dep" /></label>
+        <label>{T.ret}<input type="date" data-f="ret" /></label>
+        <label>{T.ppl}<select data-f="ppl">{[1, 2, 3, 4, 5, 6].map((n) => <option value={n}>{n}</option>)}</select></label>
+        <label>{T.cur}<select data-f="cur">{CURS.map((c) => <option value={c}>{c.toUpperCase()}</option>)}</select></label>
+      </div>
+      <p class="lbl">{T.style}</p>
+      <div class="seg" role="group" aria-label={T.style}>{T.styles.map((s, i) => <button type="button" data-style={i}>{s}</button>)}</div>
+    </section>
+
+    <section class="card">
+      <h2><span class="n">2</span>{T.s2} <small data-flabel></small></h2>
+      <p class="muted small" data-fstatus></p>
+      <div class="offers" data-offers></div>
+      <div class="days" data-days hidden><p class="lbl">{T.cheapDays}</p><div class="strip" data-strip></div><p class="muted small">{T.tapDay}</p></div>
+      <div class="links">
+        <a class="ghost" data-avs target="_blank" rel="sponsored noopener">{T.aviasales}</a>
+        <a class="ghost" data-gfl target="_blank" rel="noopener">{T.google}</a>
+      </div>
+      <label class="manual">{T.manual}<span class="money"><input type="number" min="0" step="1" inputmode="numeric" data-f="fp" /><b data-curl></b></span></label>
+      <p class="disc">{T.fareNote} {T.ad}</p>
+    </section>
+
+    <section class="card">
+      <h2><span class="n">3</span>{T.s3} <small data-nights></small></h2>
+      <div class="grid">
+        <label><span data-roomlabel>{T.rooms}</span><input type="number" min="1" max="6" data-f="rooms" /></label>
+        <label>{T.nightly}<span class="money"><input type="number" min="0" step="1" inputmode="numeric" data-f="hp" /><b data-curl></b></span></label>
+      </div>
+      <p class="muted small">{T.nightlyHint}</p>
+      <a class="ghost" data-klook target="_blank" rel="sponsored noopener">🏨 {T.hotels}</a>
+    </section>
+
+    <section class="card">
+      <h2><span class="n">4</span>{T.s4}</h2>
+      <ul class="rows" data-dailyrows></ul>
+    </section>
+
+    <section class="card sum">
+      <h2><span class="n">5</span>{T.s5}</h2>
+      <p class="dday" data-dday></p>
+      <p class="big"><span data-total></span> <small>{T.total}</small></p>
+      <p class="pp"><span data-pp></span> {T.pp} · <span data-krw></span></p>
+      <div class="bars" data-bars></div>
+      <h3>🗓️ {T.on}</h3>
+      <ul class="fest" data-fest></ul>
+      <h3>🌤️ {T.season}</h3>
+      <p data-season></p>
+      <h3>✅ {T.next}</h3>
+      <ul class="check">{T.checklist.map(([t, p]) => <li><a href={href(lang, p)}>{t}</a></li>)}</ul>
+      <button type="button" class="btn" data-share>🔗 {T.share}</button> <span class="muted small" data-copied></span>
+    </section>
+
+    <div class="bar" data-bar>
+      <span>{T.bar} <small>({T.est})</small></span>
+      <b data-bartotal></b>
+      <span class="muted" data-barpp></span>
+    </div>
+    <script type="application/json" data-cfg set:html={JSON.stringify(cfg)} />
+  </div>
+</Base>
+
+<script>
+  const root = document.querySelector<HTMLElement>('[data-mt]')!;
+  const cfg = JSON.parse(root.querySelector('[data-cfg]')!.textContent!);
+  const T = cfg.T, ko = cfg.lang === 'ko';
+  const $ = <E extends HTMLElement = HTMLElement>(s: string) => root.querySelector<E>(s)!;
+  const $$ = (s: string) => [...root.querySelectorAll<HTMLElement>(s)];
+  const field = (k: string) => $<HTMLInputElement>(`[data-f="${k}"]`);
+  // Typical costs in KRW (same numbers as the trip cost calculator / korea-travel-budget post).
+  const STY = [{ room: 35000, perBed: true, food: 30000, local: 10000, fun: 10000 }, { room: 150000, food: 55000, local: 12000, fun: 25000 }, { room: 280000, food: 90000, local: 35000, fun: 50000 }];
+  const AIRPORT_KRW = 50000;
+  const AIRLINES: Record<string, string> = { KE: 'Korean Air', OZ: 'Asiana', LO: 'LOT', TK: 'Turkish Airlines', LH: 'Lufthansa', AF: 'Air France', KL: 'KLM', QR: 'Qatar Airways', EK: 'Emirates', EY: 'Etihad', AY: 'Finnair', CA: 'Air China', MU: 'China Eastern', CZ: 'China Southern', HU: 'Hainan', BA: 'British Airways', CX: 'Cathay Pacific', SQ: 'Singapore Airlines', NH: 'ANA', JL: 'JAL', TW: "T'way", '7C': 'Jeju Air', LJ: 'Jin Air', ZE: 'Eastar Jet', RS: 'Air Seoul', BX: 'Air Busan', VJ: 'VietJet', VN: 'Vietnam Airlines', UA: 'United', DL: 'Delta', AA: 'American', AC: 'Air Canada', LX: 'SWISS', OS: 'Austrian', SK: 'SAS', IB: 'Iberia', AZ: 'ITA Airways', MS: 'EgyptAir', SU: 'Aeroflot', '3U': 'Sichuan Airlines', TG: 'Thai Airways', PR: 'Philippine Airlines', '5J': 'Cebu Pacific', MH: 'Malaysia Airlines', QF: 'Qantas', JQ: 'Jetstar', ZG: 'ZIPAIR', MM: 'Peach' };
+  const TZ: Record<string, string> = { Budapest: 'BUD', Vienna: 'VIE', Prague: 'PRG', Warsaw: 'WAW', Berlin: 'BER', Paris: 'PAR', Amsterdam: 'AMS', Brussels: 'BRU', London: 'LON', Dublin: 'DUB', Rome: 'ROM', Madrid: 'MAD', Lisbon: 'LIS', Zurich: 'ZRH', Copenhagen: 'CPH', Stockholm: 'STO', Oslo: 'OSL', Helsinki: 'HEL', Istanbul: 'IST', Bucharest: 'BUH', New_York: 'NYC', Los_Angeles: 'LAX', Chicago: 'CHI', Toronto: 'YTO', Vancouver: 'YVR', Tokyo: 'TYO', Singapore: 'SIN', Bangkok: 'BKK', Manila: 'MNL', Sydney: 'SYD', Melbourne: 'MEL', Dubai: 'DXB' };
+  const curOf = (code: string) => (cfg.airports.find((a: string[]) => a[0] === code) || [])[3] || 'eur';
+  const iso = (d: Date) => d.toISOString().slice(0, 10);
+  const addDays = (s: string, n: number) => { const d = new Date(s + 'T00:00:00Z'); d.setUTCDate(d.getUTCDate() + n); return iso(d); };
+  const diff = (a: string, b: string) => Math.round((Date.parse(b) - Date.parse(a)) / 86400000);
+
+  // ---- state: URL > saved > defaults ----
+  type S = { from: string; to: string; dep: string; ret: string; ppl: number; cur: string; style: number; fp: number | null; hp: number | null; rooms: number | null };
+  const KEY = 'kchingu-mytrip';
+  let st: S = (() => {
+    const tz = Intl.DateTimeFormat().resolvedOptions().timeZone.split('/').pop() || '';
+    const from = TZ[tz] || 'BUD';
+    const dep = addDays(iso(new Date()), 60);
+    const def: S = { from, to: 'SEL', dep, ret: addDays(dep, 8), ppl: 2, cur: curOf(from), style: 1, fp: null, hp: null, rooms: null };
+    let saved: Partial<S> = {}; try { saved = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch {}
+    const q = new URLSearchParams(location.search); const fromUrl: Partial<S> = {};
+    for (const k of ['from', 'to', 'dep', 'ret', 'cur'] as const) if (q.get(k)) (fromUrl as any)[k] = q.get(k);
+    for (const k of ['ppl', 'style', 'fp', 'hp', 'rooms'] as const) if (q.get(k)) (fromUrl as any)[k] = Number(q.get(k));
+    const s = { ...def, ...saved, ...fromUrl };
+    if (s.dep < iso(new Date())) { s.dep = def.dep; s.ret = def.ret; }
+    if (s.ret <= s.dep) s.ret = addDays(s.dep, 7);
+    return s;
+  })();
+
+  // ---- currency: KRW per 1 unit of the visitor's currency (ECB rates via frankfurter, in the browser) ----
+  const rates: Record<string, number> = {};
+  async function rate(cur: string) {
+    if (rates[cur]) return rates[cur];
+    try { const j = await (await fetch(`https://api.frankfurter.dev/v1/latest?from=${cur.toUpperCase()}&to=KRW`)).json(); rates[cur] = j.rates.KRW; } catch { rates[cur] = 0; }
+    return rates[cur];
+  }
+  const fmt = (v: number, cur = st.cur) => { try { return new Intl.NumberFormat(ko ? 'ko-KR' : 'en-GB', { style: 'currency', currency: cur.toUpperCase(), maximumFractionDigits: 0 }).format(v); } catch { return `${Math.round(v)} ${cur.toUpperCase()}`; } };
+  const krw = (v: number) => '₩' + Math.round(v).toLocaleString('ko-KR');
+
+  // ---- inputs ----
+  function syncInputs() {
+    field('from').value = st.from; field('to').value = st.to; field('dep').value = st.dep; field('ret').value = st.ret;
+    field('ppl').value = String(st.ppl); field('cur').value = st.cur;
+    field('dep').min = iso(new Date()); field('ret').min = addDays(st.dep, 1);
+    $$('[data-style]').forEach((b) => b.setAttribute('aria-pressed', String(+b.dataset.style! === st.style)));
+    $$('[data-curl]').forEach((e) => (e.textContent = st.cur.toUpperCase()));
+  }
+  function save() {
+    try { localStorage.setItem(KEY, JSON.stringify(st)); } catch {}
+  }
+  const shareUrl = () => { const q = new URLSearchParams(); for (const [k, v] of Object.entries(st)) if (v !== null && v !== '') q.set(k, String(v)); return `${location.origin}${location.pathname}?${q}`; };
+
+  // ---- flights ----
+  let offers: any[] = [], days: any[] = [], fTimer = 0, chosen = -1;
+  const ddmm = (s: string) => s.slice(8, 10) + s.slice(5, 7);
+  function searchLinks() {
+    const avs = `https://www.aviasales.com/search/${st.from}${ddmm(st.dep)}${st.to}${ddmm(st.ret)}${st.ppl}`;
+    const gfl = `https://www.google.com/travel/flights?q=${encodeURIComponent(`Flights to ${st.to === 'SEL' ? 'ICN' : st.to} from ${st.from} on ${st.dep} through ${st.ret}`)}`;
+    $<HTMLAnchorElement>('[data-avs]').href = avs; $<HTMLAnchorElement>('[data-gfl]').href = gfl;
+  }
+  async function loadFlights() {
+    searchLinks();
+    const status = $('[data-fstatus]'), box = $('[data-offers]');
+    $('[data-flabel]').textContent = `${st.from} → ${st.to}`;
+    status.textContent = T.loading; box.replaceChildren(); $('[data-days]').hidden = true;
+    let j: any = null;
+    try { const r = await fetch(`/api/flights?from=${st.from}&to=${st.to}&depart=${st.dep}&ret=${st.ret}&cur=${st.cur}`); if (r.ok) j = await r.json(); } catch {}
+    if (!j || !j.enabled) { status.textContent = T.noApi; offers = []; return; }
+    offers = j.offers || []; days = j.days || []; chosen = -1;
+    status.textContent = offers.length ? '' : T.none;
+    offers.forEach((o, i) => {
+      const el = document.createElement('div'); el.className = 'offer';
+      const h = Math.floor(o.duration / 60), m = o.duration % 60;
+      const stops = o.transfers === 0 ? T.direct : (ko ? `경유 ${o.transfers}회` : `${o.transfers} stop${o.transfers > 1 ? 's' : ''}`);
+      el.innerHTML = `<div class="o1"><b class="price"></b><small>${T.perPerson}</small></div><div class="o2"><span class="air"></span><span class="meta"></span></div><div class="o3"><button type="button" class="use"></button><a class="go" target="_blank" rel="sponsored noopener"></a></div>`;
+      el.querySelector('.price')!.textContent = fmt(o.price);
+      el.querySelector('.air')!.textContent = AIRLINES[o.airline] || o.airline;
+      el.querySelector('.meta')!.textContent = `${stops}${o.duration ? ` · ${h}h ${m}m` : ''} · ${o.departAt.slice(5, 10)}${o.returnAt ? ' → ' + o.returnAt.slice(5, 10) : ''}`;
+      const a = el.querySelector<HTMLAnchorElement>('.go')!; a.href = o.link; a.textContent = T.check;
+      const b = el.querySelector<HTMLButtonElement>('.use')!; b.textContent = T.use;
+      b.onclick = () => { chosen = i; st.fp = Math.round(o.price); field('fp').value = String(st.fp); markChosen(); update(); };
+      box.append(el);
+    });
+    if (offers.length && st.fp === null) { chosen = 0; st.fp = Math.round(offers[0].price); field('fp').value = String(st.fp); }
+    markChosen();
+    if (days.length) {
+      const strip = $('[data-strip]'); strip.replaceChildren(); const min = Math.min(...days.map((d) => d.price));
+      for (const d of days) {
+        const b = document.createElement('button'); b.type = 'button'; b.className = 'day' + (d.date === st.dep ? ' on' : '') + (d.price === min ? ' low' : '');
+        b.innerHTML = `<span>${d.date.slice(8, 10)}.${d.date.slice(5, 7)}</span><b></b>`; b.querySelector('b')!.textContent = fmt(d.price);
+        b.onclick = () => { const len = diff(st.dep, st.ret); st.dep = d.date; st.ret = addDays(d.date, len); st.fp = null; onChange(true); };
+        strip.append(b);
+      }
+      $('[data-days]').hidden = false;
+    }
+    update();
+  }
+  function markChosen() { $$('.offer').forEach((el, i) => { el.classList.toggle('on', i === chosen); el.querySelector('.use')!.textContent = i === chosen ? T.using : T.use; }); }
+
+  // ---- totals ----
+  let lastRate = 0;
+  async function update() {
+    const r = await rate(st.cur); lastRate = r;
+    const nights = Math.max(1, diff(st.dep, st.ret)), daysN = nights + 1, s = STY[st.style];
+    const toCur = (k: number) => (r ? k / r : 0);
+    const roomsDefault = s.perBed ? st.ppl : Math.ceil(st.ppl / 2);
+    const rooms = st.rooms ?? roomsDefault;
+    if (document.activeElement !== field('rooms')) field('rooms').value = String(rooms);
+    $('[data-roomlabel]').textContent = s.perBed ? (ko ? '침대 수' : 'Beds') : T.rooms;
+    if (st.hp === null && r && document.activeElement !== field('hp')) field('hp').value = String(Math.round(toCur(s.room)));
+    const hp = st.hp ?? Math.round(toCur(s.room));
+    $('[data-nights]').textContent = ko ? `${nights}박 ${daysN}일` : `${nights} night${nights === 1 ? '' : 's'}, ${daysN} days`;
+    $<HTMLAnchorElement>('[data-klook]').href = cfg.klook[st.to];
+    const flights = (st.fp ?? 0) * st.ppl;
+    const stay = hp * rooms * nights;
+    const dailyPP = toCur(s.food + s.local + s.fun);
+    const daily = dailyPP * daysN * st.ppl;
+    const other = toCur(AIRPORT_KRW) * st.ppl;
+    const total = flights + stay + daily + other;
+    const rows = $('[data-dailyrows]'); rows.replaceChildren();
+    for (const [label, k, note] of [[T.food, s.food, T.perDay], [T.local, s.local, T.perDay], [T.fun, s.fun, T.perDay], [T.airport, AIRPORT_KRW, T.once]] as [string, number, string][]) {
+      const li = document.createElement('li'); li.innerHTML = `<span></span><b></b><small></small>`;
+      li.children[0].textContent = label; li.children[1].textContent = r ? fmt(toCur(k)) : krw(k); li.children[2].textContent = `${note} · ${krw(k)}`; rows.append(li);
+    }
+    const money = (v: number) => (r ? fmt(v) : '–');
+    $('[data-total]').textContent = money(total); $('[data-pp]').textContent = money(total / st.ppl); $('[data-krw]').textContent = r ? krw(total * r) : '';
+    $('[data-bartotal]').textContent = money(total); $('[data-barpp]').textContent = r ? `${fmt(total / st.ppl)} ${T.perP}` : '';
+    const bars = $('[data-bars]'); bars.replaceChildren();
+    for (const [label, v, c] of [[T.flights, flights, '#7a8cff'], [T.stay, stay, '#ff8fab'], [T.daily, daily, '#2fc3a0'], [T.other, other, '#ffc34d']] as [string, number, string][]) {
+      const row = document.createElement('div'); row.className = 'b';
+      row.innerHTML = `<span class="l"></span><span class="t"><i></i></span><span class="v"></span>`;
+      row.querySelector('.l')!.textContent = label; row.querySelector('.v')!.textContent = st.fp === null && label === T.flights ? '?' : money(v);
+      const i = row.querySelector('i')!; i.style.width = `${total ? (v / total) * 100 : 0}%`; i.style.background = c; bars.append(row);
+    }
+    const d = diff(iso(new Date()), st.dep);
+    $('[data-dday]').textContent = d > 0 ? (ko ? `도착까지 D-${d}` : `D-${d} until you land`) : d === 0 ? (ko ? '오늘 출발!' : 'Today!') : (ko ? '지난 날짜예요' : 'These dates have passed');
+    $('[data-season]').textContent = T.seasons[+st.dep.slice(5, 7) - 1];
+    const fest = $('[data-fest]'); fest.replaceChildren();
+    const hits = cfg.festivals.filter((f: any) => f.s <= st.ret && f.e >= st.dep).slice(0, 8);
+    if (!hits.length) { const li = document.createElement('li'); li.className = 'muted'; li.textContent = T.noFest; fest.append(li); }
+    for (const f of hits) { const li = document.createElement('li'); li.innerHTML = `<b></b> <small></small>`; li.children[0].textContent = f.t; li.children[1].textContent = `${f.a} · ${f.s.slice(5).replace('-', '.')}–${f.e.slice(5).replace('-', '.')}`; fest.append(li); }
+    save();
+  }
+
+  function onChange(refetch: boolean) {
+    syncInputs();
+    if (refetch) { clearTimeout(fTimer); fTimer = window.setTimeout(loadFlights, 350); }
+    update();
+  }
+  for (const k of ['from', 'to', 'dep', 'ret', 'ppl', 'cur']) field(k).addEventListener('change', () => {
+    const v = field(k).value;
+    if (k === 'ppl') st.ppl = +v; else (st as any)[k] = v;
+    if (k === 'from') st.cur = curOf(v);
+    if (k === 'dep' && st.ret <= st.dep) st.ret = addDays(st.dep, 7);
+    if (['from', 'to', 'dep', 'ret', 'cur'].includes(k)) { st.fp = null; if (k === 'cur') st.hp = null; }
+    if (k === 'ppl') st.rooms = null;
+    onChange(k !== 'ppl');
+  });
+  $$('[data-style]').forEach((b) => b.addEventListener('click', () => { st.style = +b.dataset.style!; st.hp = null; st.rooms = null; onChange(false); }));
+  field('fp').addEventListener('input', () => { st.fp = field('fp').value === '' ? null : Math.max(0, +field('fp').value); chosen = -1; markChosen(); update(); });
+  field('hp').addEventListener('input', () => { st.hp = field('hp').value === '' ? null : Math.max(0, +field('hp').value); update(); });
+  field('rooms').addEventListener('input', () => { st.rooms = field('rooms').value === '' ? null : Math.min(6, Math.max(1, +field('rooms').value)); update(); });
+  $('[data-share]').addEventListener('click', async () => {
+    const url = shareUrl();
+    if (navigator.share) { try { await navigator.share({ url, title: document.title }); return; } catch {} }
+    try { await navigator.clipboard.writeText(url); $('[data-copied]').textContent = T.copied; } catch {}
+  });
+  // Show the bottom bar once the visitor scrolls past the first card; hide it on the summary card itself.
+  const bar = $('[data-bar]'), sum = $('.sum');
+  const io = new IntersectionObserver(([e]) => bar.classList.toggle('hide', e.isIntersecting), { threshold: 0.15 }); io.observe(sum);
+  syncInputs(); if (st.fp !== null) field('fp').value = String(st.fp); if (st.hp !== null) field('hp').value = String(st.hp);
+  loadFlights();
+</script>
+
+<style>
+  .mt { max-width: 760px; margin: 0 auto; padding-bottom: 80px; }
+  .hero { margin: 26px 0 16px; }
+  .k { margin: 0; font-weight: 900; letter-spacing: .06em; color: var(--accent); font-size: .85rem; }
+  .hero h1 { margin: 4px 0 6px; }
+  .lead { color: var(--muted); font-size: 1.05rem; margin: 0; }
+  .card { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 18px; margin: 14px 0; box-shadow: var(--shadow); }
+  .card h2 { display: flex; align-items: center; gap: 10px; margin: 0 0 12px; font-size: 1.2rem; flex-wrap: wrap; }
+  .card h2 small { font-size: .85rem; color: var(--muted); font-weight: 700; }
+  .card h3 { margin: 18px 0 6px; font-size: 1rem; }
+  .n { display: inline-grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: var(--text); color: #fff; font-size: .9rem; }
+  .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  label { display: grid; gap: 4px; font-weight: 700; font-size: .85rem; }
+  input, select { font: inherit; font-weight: 600; border: 1.5px solid var(--line); border-radius: 10px; padding: 10px; background: #fff; color: var(--text); min-width: 0; width: 100%; box-sizing: border-box; }
+  .money { display: flex; align-items: center; gap: 6px; } .money b { font-size: .85rem; color: var(--muted); }
+  .lbl { margin: 14px 0 6px; font-weight: 800; font-size: .85rem; color: var(--muted); }
+  .seg { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; background: var(--bg2, #f4f1ee); padding: 4px; border-radius: 12px; }
+  .seg button { font: inherit; font-weight: 800; border: 0; background: transparent; color: var(--text); padding: 10px 4px; border-radius: 9px; cursor: pointer; }
+  .seg button[aria-pressed=true] { background: #fff; box-shadow: 0 1px 4px rgba(0,0,0,.12); }
+  .small { font-size: .85rem; }
+  .offers { display: grid; gap: 8px; }
+  .offers :global(.offer) { display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; align-items: center; border: 2px solid var(--line); border-radius: 14px; padding: 12px; }
+  .offers :global(.offer.on) { border-color: #2fc3a0; background: #f1fbf7; }
+  .offers :global(.o1) { display: grid; } .offers :global(.price) { font-size: 1.25rem; } .offers :global(.o1 small) { color: var(--muted); font-size: .75rem; }
+  .offers :global(.o2) { display: grid; } .offers :global(.air) { font-weight: 800; } .offers :global(.meta) { color: var(--muted); font-size: .85rem; }
+  .offers :global(.o3) { grid-column: 1 / -1; display: flex; gap: 8px; flex-wrap: wrap; }
+  .offers :global(.use) { font: inherit; font-weight: 800; border: 1.5px solid var(--text); background: #fff; color: var(--text); border-radius: 999px; padding: 7px 14px; cursor: pointer; }
+  .offers :global(.offer.on .use) { background: #2fc3a0; border-color: #2fc3a0; color: #fff; }
+  .offers :global(.go) { font-weight: 800; padding: 7px 4px; }
+  .strip { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 6px; scroll-snap-type: x mandatory; }
+  .strip :global(.day) { flex: none; scroll-snap-align: start; display: grid; gap: 2px; font: inherit; border: 1.5px solid var(--line); background: #fff; color: var(--text); border-radius: 10px; padding: 6px 8px; cursor: pointer; text-align: center; }
+  .strip :global(.day span) { font-size: .75rem; color: var(--muted); } .strip :global(.day b) { font-size: .82rem; }
+  .strip :global(.day.low) { border-color: #2fc3a0; } .strip :global(.day.on) { background: var(--text); color: #fff; border-color: var(--text); } .strip :global(.day.on span) { color: #ddd; }
+  .links { display: flex; gap: 10px; flex-wrap: wrap; margin: 12px 0; }
+  .ghost { display: inline-block; font-weight: 800; border: 1.5px solid var(--line); border-radius: 999px; padding: 9px 14px; text-decoration: none; color: var(--text); background: #fff; }
+  .manual { margin-top: 4px; }
+  .disc { font-size: .75rem; color: var(--muted); margin: 10px 0 0; }
+  .rows { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+  .rows :global(li) { display: grid; grid-template-columns: 1fr auto; gap: 0 10px; }
+  .rows :global(li b) { text-align: right; } .rows :global(li small) { grid-column: 1 / -1; color: var(--muted); font-size: .78rem; }
+  .sum { background: linear-gradient(160deg, #fff, #fff6f8); }
+  .dday { display: inline-block; margin: 0 0 6px; background: var(--text); color: #fff; border-radius: 999px; padding: 4px 12px; font-weight: 800; font-size: .9rem; }
+  .big { margin: 4px 0 0; } .big span { font-size: 2.2rem; font-weight: 900; color: var(--accent); } .big small { color: var(--muted); font-weight: 700; }
+  .pp { margin: 0 0 12px; color: var(--muted); font-weight: 700; }
+  .bars { display: grid; gap: 6px; }
+  .bars :global(.b) { display: grid; grid-template-columns: 7.5em 1fr auto; gap: 8px; align-items: center; font-size: .88rem; }
+  .bars :global(.t) { height: 10px; background: var(--bg2, #f4f1ee); border-radius: 99px; overflow: hidden; } .bars :global(.t i) { display: block; height: 100%; border-radius: 99px; }
+  .bars :global(.v) { font-weight: 800; }
+  .fest { padding-left: 1.1em; margin: 0; } .fest :global(li) { margin: 4px 0; } .fest :global(small) { color: var(--muted); }
+  .check { padding-left: 1.1em; columns: 2; margin: 0 0 14px; } .check li { margin: 3px 0; }
+  .btn { font: inherit; font-weight: 800; background: var(--accent); color: #fff; border: 0; border-radius: 999px; padding: 11px 18px; cursor: pointer; }
+  .bar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 50; display: flex; align-items: baseline; justify-content: center; gap: 10px; flex-wrap: wrap; background: #fff; border-top: 1px solid var(--line); box-shadow: 0 -6px 20px rgba(0,0,0,.06); padding: 10px 16px calc(10px + env(safe-area-inset-bottom)); transition: transform .2s; }
+  .bar.hide { transform: translateY(110%); }
+  .bar b { font-size: 1.3rem; color: var(--accent); } .bar small { color: var(--muted); }
+  [hidden] { display: none !important; }
+  @media (max-width: 520px) { .grid { grid-template-columns: 1fr 1fr; } .check { columns: 1; } .bars :global(.b) { grid-template-columns: 6.5em 1fr auto; } }
+</style>
