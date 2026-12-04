@@ -1,0 +1,153 @@
+---
+// 10-question Korean challenge on /quiz/ (meanings always in English, also on the KO page): pick a topic (fan words, slang, drama lines, travel, Hangul reading), answer 10, share your score.
+import { getCollection } from 'astro:content';
+import { href, type Lang } from '../i18n/ui';
+import sets from '../data/quiz-sets.json';
+interface Props { lang: Lang }
+const { lang } = Astro.props; const en = lang !== 'ko';
+const all = new Map((await getCollection('words')).map((w) => [w.id, { id: w.id, ko: w.data.korean, rom: w.data.romanization.split(' (')[0], mean: w.data.meaning.en }]));
+const pick = (ids: string[]) => ids.map((id) => all.get(id)).filter(Boolean);
+const data = {
+  fan: pick(sets.fan), slang: pick(sets.slang), drama: pick(sets.drama), travel: pick(sets.travel),
+  hangul: Object.entries(sets.hangul).flatMap(([cat, list]) => list.map(([ko, rom]) => ({ id: '', ko, rom, mean: rom, cat }))),
+};
+const topics: [keyof typeof data, string, string][] = [
+  ['fan', '💗 Fan words', '💗 덕질 단어'], ['slang', '😎 Slang & texting', '😎 요즘 말·채팅'], ['drama', '🎬 K-drama lines', '🎬 드라마 대사'],
+  ['travel', '✈️ Travel & food', '✈️ 여행·음식'], ['hangul', '🔤 Read Hangul', '🔤 한글 읽기'],
+];
+const T = en ? {
+  h: '10-question challenge 🏁', lead: 'Pick a topic and answer 10 in a row. Tap 🔊 to hear it (if your device has a Korean voice).',
+  q: 'Question', meaning: 'What does this mean?', howToSay: 'Which one is this in Korean?', read: 'How do you read this?',
+  score: 'Your score', again: 'Try again', other: 'Other topics', share: 'Share my score', copied: 'Copied! Paste it anywhere 💖', review: 'Words to review',
+  msgs: ['Good start! Every fan starts somewhere 🌱', 'Nice! You know your stuff 👏', 'Amazing! Basically a Korean already 🔥', 'Perfect! 10/10 👑'],
+  hangulLink: 'Learn Hangul in 30 minutes →',
+} : {
+  h: '10문제 챌린지 🏁', lead: '외국인 친구가 푸는 그 퀴즈! 뜻은 영어로 나와요. 주제를 고르고 10문제를 연속으로 풀어 보세요. 🔊를 누르면 발음도 들을 수 있어요 (기기에 한국어 음성이 있을 때).',
+  q: '문제', meaning: '영어로 뜻은?', howToSay: '이 영어 표현, 한국어로는?', read: '어떻게 읽을까요?',
+  score: '내 점수', again: '다시 하기', other: '다른 주제', share: '점수 공유하기', copied: '복사했어요! 어디든 붙여넣기 💖', review: '복습할 단어',
+  msgs: ['좋은 시작! 누구나 처음은 있어요 🌱', '잘했어요! 꽤 아는데요? 👏', '대박! 거의 한국인 🔥', '만점! 10/10 👑'],
+  hangulLink: '30분 한글 배우기 →',
+};
+---
+<section class="ch" data-ch data-t={JSON.stringify(T)} data-learn={href(lang, 'learn/')} data-hangul={href(lang, 'posts/learn-hangul-30-minutes/')}>
+  <h2>{T.h}</h2>
+  <p class="muted">{T.lead}</p>
+  <div class="topics" data-topics>
+    {topics.map(([k, e, ko]) => <button type="button" class="tp" data-topic={k} data-label={en ? e : ko}>{en ? e : ko}</button>)}
+  </div>
+  <div class="card" data-play hidden>
+    <div class="top"><span data-plabel></span><span data-progress></span></div>
+    <div class="bar"><i data-bar></i></div>
+    <p class="ask" data-ask></p>
+    <p class="big"><span data-question></span> <button type="button" class="say" data-say="" hidden aria-label="Listen">🔊</button></p>
+    <div class="options" data-options></div>
+  </div>
+  <div class="card" data-end hidden>
+    <p class="muted" data-endlabel></p>
+    <p class="score"><b data-score></b> / 10</p>
+    <p class="msg" data-msg></p>
+    <div class="actions">
+      <button type="button" class="btn" data-sharech>📤 {T.share}</button>
+      <button type="button" class="btn ghost" data-again>🔁 {T.again}</button>
+    </div>
+    <p class="muted" data-copied></p>
+    <div data-reviewbox hidden><p class="rv">{T.review}</p><ul data-review></ul></div>
+  </div>
+  <script type="application/json" data-chdata set:html={JSON.stringify(data)} />
+</section>
+
+<script>
+  type W = { id: string; ko: string; rom: string; mean: string; cat?: string };
+  const root = document.querySelector<HTMLElement>('[data-ch]')!;
+  const T = JSON.parse(root.dataset.t!);
+  const data: Record<string, W[]> = JSON.parse(root.querySelector('[data-chdata]')!.textContent!);
+  const $ = (s: string) => root.querySelector<HTMLElement>(s)!;
+  const shuffle = <X,>(a: X[]) => { const b = [...a]; for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; };
+  let topic = '', label = '', qs: { w: W; opts: W[]; mode: 'mean' | 'ko' | 'read' }[] = [], i = 0, score = 0, wrong: W[] = [];
+
+  function start(t: string, l: string) {
+    topic = t; label = l; i = 0; score = 0; wrong = [];
+    const pool = data[t];
+    qs = shuffle(pool).slice(0, 10).map((w, n) => {
+      const others = shuffle(pool.filter((o) => o.ko !== w.ko && o.mean !== w.mean && o.cat === w.cat)).slice(0, 3);
+      return { w, opts: shuffle([w, ...others]), mode: t === 'hangul' ? 'read' : n % 3 === 2 ? 'ko' : 'mean' };
+    });
+    root.querySelectorAll<HTMLElement>('.tp').forEach((b) => b.classList.toggle('on', b.dataset.topic === t));
+    $('[data-end]').hidden = true; $('[data-play]').hidden = false; $('[data-plabel]').textContent = l;
+    show(); $('[data-play]').scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+
+  function show() {
+    const q = qs[i];
+    $('[data-progress]').textContent = `${T.q} ${i + 1} / ${qs.length}`;
+    ($('[data-bar]') as HTMLElement).style.width = `${(i / qs.length) * 100}%`;
+    $('[data-ask]').textContent = q.mode === 'read' ? T.read : q.mode === 'ko' ? T.howToSay : T.meaning;
+    const qEl = $('[data-question]'); qEl.textContent = q.mode === 'ko' ? `“${q.w.mean}”` : q.w.ko; qEl.lang = q.mode === 'ko' ? '' : 'ko';
+    const say = $('[data-say]'); say.dataset.say = q.w.ko; say.style.visibility = q.mode === 'ko' ? 'hidden' : 'visible';
+    const box = $('[data-options]'); box.replaceChildren();
+    q.opts.forEach((o) => {
+      const b = document.createElement('button'); b.type = 'button'; b.className = 'opt';
+      b.textContent = q.mode === 'ko' ? `${o.ko}  (${o.rom})` : q.mode === 'read' ? o.rom : o.mean;
+      b.onclick = () => {
+        const ok = o.ko === q.w.ko; if (ok) score++; else wrong.push(q.w);
+        box.querySelectorAll<HTMLButtonElement>('.opt').forEach((x, n) => { x.disabled = true; if (q.opts[n].ko === q.w.ko) x.classList.add('right'); else if (x === b) x.classList.add('wrong'); });
+        setTimeout(() => { i++; i < qs.length ? show() : end(); }, ok ? 650 : 1300);
+      };
+      box.append(b);
+    });
+  }
+
+  function end() {
+    $('[data-play]').hidden = true; $('[data-end]').hidden = false;
+    $('[data-endlabel]').textContent = label; $('[data-score]').textContent = String(score);
+    $('[data-msg]').textContent = T.msgs[score === 10 ? 3 : score >= 8 ? 2 : score >= 5 ? 1 : 0];
+    $('[data-copied]').textContent = '';
+    const ul = $('[data-review]'); ul.replaceChildren();
+    for (const w of wrong) {
+      const li = document.createElement('li');
+      if (w.id) { const a = document.createElement('a'); a.href = `${root.dataset.learn}${w.id}/`; a.textContent = `${w.ko} (${w.rom})`; li.append(a, ` = ${w.mean}`); }
+      else li.textContent = `${w.ko} = ${w.rom}`;
+      ul.append(li);
+    }
+    if (topic === 'hangul' && wrong.length) { const li = document.createElement('li'); const a = document.createElement('a'); a.href = root.dataset.hangul!; a.textContent = T.hangulLink; li.append(a); ul.append(li); }
+    $('[data-reviewbox]').hidden = !wrong.length;
+    try { const k = 'kchingu-quiz-best'; const best = JSON.parse(localStorage.getItem(k) || '{}'); best[topic] = Math.max(best[topic] || 0, score); localStorage.setItem(k, JSON.stringify(best)); } catch {}
+    $('[data-end]').scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+
+  root.querySelectorAll<HTMLButtonElement>('.tp').forEach((b) => b.addEventListener('click', () => start(b.dataset.topic!, b.dataset.label!)));
+  $('[data-again]').onclick = () => start(topic, label);
+  $('[data-sharech]').onclick = async () => {
+    const text = `KChingu Korean quiz 🇰🇷 ${label}: ${score}/10 ${'🟩'.repeat(score)}${'⬜'.repeat(10 - score)}\nkchingu.net/quiz/`;
+    if (navigator.share) { try { await navigator.share({ text }); return; } catch {} }
+    try { await navigator.clipboard.writeText(text); $('[data-copied]').textContent = T.copied; } catch {}
+  };
+</script>
+
+<style>
+  .ch { margin-top: 30px; }
+  .ch h2 { margin: 0 0 4px; }
+  .topics { display:flex; flex-wrap:wrap; gap:8px; margin: 12px 0 14px; }
+  .tp { font: inherit; font-weight: 700; background:#fff; color: var(--text); border:1.5px solid var(--line); border-radius:999px; padding:9px 14px; cursor:pointer; }
+  .tp:hover, .tp.on { border-color: var(--accent); background: #fff0f4; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:var(--radius); padding:22px; box-shadow: var(--shadow); }
+  .top { display:flex; justify-content:space-between; font-weight:800; color: var(--lilac); font-size:.9rem; }
+  .bar { height:6px; background: var(--line); border-radius:99px; margin:8px 0 12px; overflow:hidden; }
+  .bar i { display:block; height:100%; background: var(--accent); width:0; transition: width .3s; }
+  .ask { margin:4px 0; color: var(--muted); }
+  .big { font-size: clamp(1.8rem, 8vw, 3rem); font-weight:900; margin:6px 0 16px; line-height:1.2; display:flex; align-items:center; gap:10px; flex-wrap:wrap; }
+  .say { font-size:1.2rem; background:#fff; border:1.5px solid var(--line); border-radius:999px; padding:6px 10px; cursor:pointer; }
+  .options { display:grid; gap:10px; }
+  .options :global(.opt) { color: var(--text); text-align:left; font:inherit; font-size:1.05rem; font-weight:700; background:#fff; border:2px solid var(--line); border-radius:16px; padding:13px 16px; cursor:pointer; }
+  .options :global(.opt:hover:not(:disabled)) { border-color: var(--accent); }
+  .options :global(.opt:disabled) { cursor: default; opacity:.75; }
+  .options :global(.opt.right) { background:#e3f7ef; border-color:#2fc3a0; opacity:1; }
+  .options :global(.opt.wrong) { background:#ffe3e3; border-color:#ff6b6b; opacity:1; }
+  .score { font-size:1.4rem; margin:0; } .score b { font-size:3.2rem; font-weight:900; color: var(--accent); }
+  .msg { font-weight:800; font-size:1.15rem; margin:4px 0 0; }
+  .actions { display:flex; gap:10px; flex-wrap:wrap; margin:14px 0 6px; }
+  .btn { background: var(--accent); color:#fff; border:0; border-radius:999px; padding:10px 16px; font:inherit; font-weight:800; cursor:pointer; }
+  .btn.ghost { background:#fff; color: var(--text); border:1.5px solid var(--line); }
+  .rv { font-weight:800; margin:14px 0 4px; }
+  [hidden] { display:none !important; }
+</style>

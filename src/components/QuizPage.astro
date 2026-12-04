@@ -2,6 +2,7 @@
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import SpeakScript from './SpeakScript.astro';
+import QuizChallenge from './QuizChallenge.astro';
 import { ui, href, type Lang } from '../i18n/ui';
 interface Props { lang: Lang }
 const { lang } = Astro.props; const t = ui[lang];
@@ -36,6 +37,7 @@ const words = (await getCollection('words')).map((w) => ({ id: w.id, ko: w.data.
     </div>
     <script type="application/json" data-words set:html={JSON.stringify(words)} />
   </section>
+  <QuizChallenge lang={lang} />
   <SpeakScript />
 </Base>
 
