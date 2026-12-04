@@ -47,6 +47,7 @@ How I'd plan a spring trip:
 
 *Seokchon Lake in spring, with Lotte World Tower. Photo: Korea Tourism Organization / 송승욱 (KOGL Type 1).*
 
+- [Seoul cherry blossom spots: 9 best places](/posts/seoul-cherry-blossom-spots/)
 - [Best time to visit Korea](/posts/best-time-to-visit-korea/)
 - [Top 5 cities to visit in Korea](/posts/top5-cities-to-visit-in-korea/)
 

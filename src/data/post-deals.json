@@ -1816,5 +1816,31 @@
    "ko": "한국 eSIM (Airalo)",
    "link": "https://www.airalo.com/south-korea-esim"
   }
+ ],
+ "seoul-cherry-blossom-spots": [
+  {
+   "icon": "🏨",
+   "en": "Compare Seoul hotels",
+   "ko": "서울 숙소 비교",
+   "link": "https://www.klook.com/en-US/destination/c13-seoul/3-hotel/"
+  },
+  {
+   "icon": "👘",
+   "en": "Hanbok rental near Gyeongbokgung",
+   "ko": "경복궁 한복 대여",
+   "link": "https://www.klook.com/en-CA/activity/24844-seohwa-hanbok-rental-gyeongbokgung-seoul/"
+  },
+  {
+   "icon": "🎫",
+   "en": "Discover Seoul Pass (Lotte World, N Tower & more)",
+   "ko": "디스커버 서울 패스 (롯데월드·N서울타워 등)",
+   "link": "https://www.klook.com/en-US/activity/3819-discover-seoul-pass-seoul/"
+  },
+  {
+   "icon": "🗼",
+   "en": "N Seoul Tower tickets",
+   "ko": "N서울타워 입장권",
+   "link": "https://www.klook.com/destination/p50001428-n-seoul-tower/"
+  }
  ]
 }

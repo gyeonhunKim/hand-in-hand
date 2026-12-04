@@ -47,6 +47,7 @@ pubDate: 2026-12-03T09:15:00Z
 
 *롯데월드타워가 보이는 봄의 석촌호수. 사진: 한국관광공사 / 송승욱 (공공누리 제1유형).*
 
+- [서울 벚꽃 명소 9곳](/ko/posts/seoul-cherry-blossom-spots/)
 - [한국 여행 언제 가면 좋을까](/ko/posts/best-time-to-visit-korea/)
 - [한국에서 가 봐야 할 도시 Top 5](/ko/posts/top5-cities-to-visit-in-korea/)
 
