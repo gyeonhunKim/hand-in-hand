@@ -30,7 +30,9 @@ SITE_BLOCK="    encode gzip
         file_server
     }
     header Strict-Transport-Security \"max-age=31536000\"
-    header /_astro/* Cache-Control \"public, max-age=31536000, immutable\""
+    header /_astro/* Cache-Control \"public, max-age=31536000, immutable\"
+    @media path /photos/* /covers/* /pins/* /guides/* /downloads/* *.webp *.jpg *.png *.svg *.woff2
+    header @media Cache-Control \"public, max-age=604800\""
 
 {
   echo "$DOMAIN {"

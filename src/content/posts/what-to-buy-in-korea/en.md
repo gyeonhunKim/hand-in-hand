@@ -5,10 +5,26 @@ category: travel
 sticker: pouch
 thumb: "쇼핑 · 선물"
 pubDate: 2026-12-01T10:20:00Z
-updatedDate: 2026-12-04T08:30:00Z
+updatedDate: 2026-12-04T09:45:00Z
 
 ---
 The suitcase always comes home fuller than it left. Here's what I tell friends to buy in Korea. 🛍️
+
+> Quick answer: the best Korean souvenirs are **K-beauty** (sunscreen, sheet masks, lip tints) from **Olive Young**, **snacks and ramyeon** from a supermarket, **character socks** from Myeongdong, cheap cute things from **Daiso**, and **traditional gifts** (red ginseng, yuja tea, hanji) from **Insadong**. Spend ₩15,000+ in one shop and ask for a **tax refund**.
+
+## Best souvenirs under ₩10,000
+
+| Souvenir | Rough price | Where |
+|---|---|---|
+| Sheet mask | ₩1,000–3,000 each | Olive Young, Daiso |
+| Character socks | ₩1,000–3,000 a pair | Myeongdong street stalls |
+| Pepero / Choco Pie | ₩1,500–5,000 | Supermarket, convenience store |
+| Seasoned seaweed (김) | ₩3,000–6,000 a pack | Supermarket |
+| Instant ramyeon (5-pack) | ₩4,000–8,000 | Supermarket |
+| Yuja tea (small jar) | ₩5,000–10,000 | Supermarket |
+| Daiso cute goods | ₩1,000–5,000 | Daiso |
+
+Prices are rough and change; check before you buy.
 
 ## K-beauty (the #1 reason suitcases get heavy)
 1. **Sunscreen** (선크림): Korean sunscreens are light and cheap. 👉 [Sunscreen guide](/posts/kbeauty-sunscreen-guide/)
@@ -47,6 +63,20 @@ Where: any **supermarket** (cheaper than convenience stores). 👉 [Snacks to br
 
 **Insadong** is the place for traditional gifts in Seoul: hanji paper, ceramics, tea and calligraphy brushes, with **Ssamziegil** as its spiral-shaped craft mall.
 
+## For K-pop fans
+- **Albums** with photocards, often with extra **pre-order benefit** cards in Korea. 👉 [Photocards explained](/posts/kpop-photocard-guide/)
+- **Pop-up store goods** and official merch. 👉 [K-pop merch shopping guide](/posts/kpop-merch-shopping-guide/)
+- **Birthday café cup sleeves**: free with a drink if you visit during an idol's birthday week. 👉 [Birthday café guide](/posts/kpop-birthday-cafe-guide/)
+
+## Clothes
+Korean basics and the "Korean fit" are good value: Uniqlo for basics, Musinsa Standard for the Korean look. 👉 [Budget fashion shopping in Seoul](/posts/korean-fashion-shopping-budget/)
+
+## Packing it all
+- **Liquids** (skincare, yuja tea jars) go in your **checked bag**, wrapped in clothes.
+- Bring a **foldable bag** for the way home, or buy a cheap one at Daiso.
+- **Forgot something?** Incheon Airport has duty-free shops and convenience stores after security. Snacks and skincare are easy to find; traditional crafts less so.
+- Ship big purchases home or send luggage to the airport. 👉 [Luggage storage & delivery](/posts/korea-luggage-storage-delivery/)
+
 ## Before you go home
 - **Tax refund**: show your passport when you pay; many shops refund on the spot. Keep receipts. 👉 [Korea tax refund guide](/posts/korea-tax-refund-shopping-guide/)
 - **Customs (EU)**: travellers arriving by air can bring goods up to **€430** duty-free. Meat and dairy products can't be brought into the EU. Alcohol has limits (e.g. 1 L of spirits).
@@ -71,6 +101,15 @@ Korean brands usually are, especially at Olive Young sales and with 1+1 deals. A
 
 **Can I bring Korean food back to Europe?**
 Packaged snacks, ramyeon (check the ingredients) and tea are usually fine; meat and dairy products can't be brought into the EU. 👉 [Snacks to bring home](/posts/korean-snacks-to-bring-home/)
+
+**Where is the best place to buy souvenirs in Seoul?**
+Myeongdong (K-beauty, socks, snacks in one walk), Insadong (traditional gifts) and any Olive Young or Daiso. For snacks, a big supermarket is cheapest.
+
+**Can I buy souvenirs at Incheon Airport?**
+Yes, but the choice is smaller and some things cost more. Buy the main gifts in the city.
+
+**What should I not bring back?**
+Meat and dairy products into the EU, and anything liquid in your hand luggage over 100 ml.
 
 <div class="kcorner">
 
