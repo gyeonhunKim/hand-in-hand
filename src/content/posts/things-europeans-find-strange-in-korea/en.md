@@ -61,3 +61,5 @@ And the reverse is just as funny: here's what still surprises me as a Korean liv
 **서비스예요!** (*seobiseu-yeyo*) = It's on the house! **여기요!** (*yeogiyo*) = Excuse me! (to call staff). **신기해요!** (*singihaeyo*) = How interesting!
 
 </div>
+
+Part 2: [12 more unique things about Korea](/posts/unique-things-about-korea/)
