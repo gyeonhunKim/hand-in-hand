@@ -1,0 +1,408 @@
+{
+  "_note": "Individual star vote (/vote/, boards male-stars and female-stars). Idols and actors mixed. Keep to public, verifiable facts: group or one well-known work. Photos: free-licensed Wikimedia Commons only (same shape as idol-groups.json), or none (initial placeholder). Don't add people in ongoing scandals or legal disputes.",
+  "male-stars": [
+    {
+      "id": "jungkook",
+      "name": "Jungkook",
+      "ko": "정국",
+      "type": "idol",
+      "en_known": "BTS",
+      "ko_known": "방탄소년단"
+    },
+    {
+      "id": "v",
+      "name": "V",
+      "ko": "뷔",
+      "type": "idol",
+      "en_known": "BTS",
+      "ko_known": "방탄소년단"
+    },
+    {
+      "id": "jimin",
+      "name": "Jimin",
+      "ko": "지민",
+      "type": "idol",
+      "en_known": "BTS",
+      "ko_known": "방탄소년단"
+    },
+    {
+      "id": "g-dragon",
+      "name": "G-Dragon",
+      "ko": "지드래곤",
+      "type": "idol",
+      "en_known": "BIGBANG",
+      "ko_known": "빅뱅",
+      "photo": {
+        "src": "/photos/cc-grp-bigbang.webp",
+        "author": "티비텐 TV10",
+        "file": "https://commons.wikimedia.org/wiki/File:G-Dragon_in_October_2025.jpg",
+        "licence": "CC BY 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "year": "2025"
+      }
+    },
+    {
+      "id": "cha-eun-woo",
+      "name": "Cha Eun-woo",
+      "ko": "차은우",
+      "type": "idol",
+      "en_known": "ASTRO · True Beauty",
+      "ko_known": "아스트로 · 여신강림"
+    },
+    {
+      "id": "felix",
+      "name": "Felix",
+      "ko": "필릭스",
+      "type": "idol",
+      "en_known": "Stray Kids",
+      "ko_known": "스트레이 키즈"
+    },
+    {
+      "id": "hyunjin",
+      "name": "Hyunjin",
+      "ko": "현진",
+      "type": "idol",
+      "en_known": "Stray Kids",
+      "ko_known": "스트레이 키즈"
+    },
+    {
+      "id": "mingyu",
+      "name": "Mingyu",
+      "ko": "민규",
+      "type": "idol",
+      "en_known": "SEVENTEEN",
+      "ko_known": "세븐틴"
+    },
+    {
+      "id": "jungwon",
+      "name": "Jungwon",
+      "ko": "정원",
+      "type": "idol",
+      "en_known": "ENHYPEN",
+      "ko_known": "엔하이픈",
+      "post": "who-is-enhypen-jungwon",
+      "photo": {
+        "src": "/photos/cc-jungwon-2024.webp",
+        "author": "티비텐 TV10",
+        "file": "https://commons.wikimedia.org/wiki/File:Jungwon_of_Enhypen,_October_7,_2024.png",
+        "licence": "CC BY 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "year": "2024"
+      }
+    },
+    {
+      "id": "ni-ki",
+      "name": "Ni-ki",
+      "ko": "니키",
+      "type": "idol",
+      "en_known": "ENHYPEN",
+      "ko_known": "엔하이픈",
+      "photo": {
+        "src": "/photos/cc-niki-2024.webp",
+        "author": "K-POPIT 케이팝잇 티비텐",
+        "file": "https://commons.wikimedia.org/wiki/File:Ni-Ki_at_Love_Your_W_event_October_14_2024.png",
+        "licence": "CC BY 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "year": "2024"
+      }
+    },
+    {
+      "id": "yeonjun",
+      "name": "Yeonjun",
+      "ko": "연준",
+      "type": "idol",
+      "en_known": "TXT",
+      "ko_known": "투모로우바이투게더",
+      "post": "who-are-txt"
+    },
+    {
+      "id": "san",
+      "name": "San",
+      "ko": "산",
+      "type": "idol",
+      "en_known": "ATEEZ",
+      "ko_known": "에이티즈",
+      "post": "who-are-ateez"
+    },
+    {
+      "id": "mark",
+      "name": "Mark",
+      "ko": "마크",
+      "type": "idol",
+      "en_known": "NCT",
+      "ko_known": "NCT"
+    },
+    {
+      "id": "wonbin",
+      "name": "Wonbin",
+      "ko": "원빈",
+      "type": "idol",
+      "en_known": "RIIZE",
+      "ko_known": "라이즈"
+    },
+    {
+      "id": "byeon-woo-seok",
+      "name": "Byeon Woo-seok",
+      "ko": "변우석",
+      "type": "actor",
+      "en_known": "Lovely Runner",
+      "ko_known": "선재 업고 튀어"
+    },
+    {
+      "id": "lee-jae-wook",
+      "name": "Lee Jae-wook",
+      "ko": "이재욱",
+      "type": "actor",
+      "en_known": "Alchemy of Souls",
+      "ko_known": "환혼",
+      "photo": {
+        "src": "/photos/cc-lee-jae-wook-2024.webp",
+        "author": "K-POPIT 케이팝잇",
+        "file": "https://commons.wikimedia.org/wiki/File:Lee_Jae-wook_at_Chanel_Coco_Crush_Photocall_event.jpg",
+        "licence": "CC BY 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "year": "2024"
+      }
+    },
+    {
+      "id": "park-bo-gum",
+      "name": "Park Bo-gum",
+      "ko": "박보검",
+      "type": "actor",
+      "en_known": "When Life Gives You Tangerines",
+      "ko_known": "폭싹 속았수다"
+    },
+    {
+      "id": "song-kang",
+      "name": "Song Kang",
+      "ko": "송강",
+      "type": "actor",
+      "en_known": "Sweet Home",
+      "ko_known": "스위트홈"
+    },
+    {
+      "id": "lee-min-ho",
+      "name": "Lee Min-ho",
+      "ko": "이민호",
+      "type": "actor",
+      "en_known": "Boys Over Flowers",
+      "ko_known": "꽃보다 남자"
+    },
+    {
+      "id": "gong-yoo",
+      "name": "Gong Yoo",
+      "ko": "공유",
+      "type": "actor",
+      "en_known": "Goblin",
+      "ko_known": "도깨비"
+    },
+    {
+      "id": "hyun-bin",
+      "name": "Hyun Bin",
+      "ko": "현빈",
+      "type": "actor",
+      "en_known": "Crash Landing on You",
+      "ko_known": "사랑의 불시착"
+    },
+    {
+      "id": "ahn-hyo-seop",
+      "name": "Ahn Hyo-seop",
+      "ko": "안효섭",
+      "type": "actor",
+      "en_known": "Business Proposal",
+      "ko_known": "사내맞선"
+    }
+  ],
+  "female-stars": [
+    {
+      "id": "jennie",
+      "name": "Jennie",
+      "ko": "제니",
+      "type": "idol",
+      "en_known": "BLACKPINK",
+      "ko_known": "블랙핑크"
+    },
+    {
+      "id": "lisa",
+      "name": "Lisa",
+      "ko": "리사",
+      "type": "idol",
+      "en_known": "BLACKPINK",
+      "ko_known": "블랙핑크"
+    },
+    {
+      "id": "rose",
+      "name": "Rosé",
+      "ko": "로제",
+      "type": "idol",
+      "en_known": "BLACKPINK",
+      "ko_known": "블랙핑크"
+    },
+    {
+      "id": "jisoo",
+      "name": "Jisoo",
+      "ko": "지수",
+      "type": "idol",
+      "en_known": "BLACKPINK",
+      "ko_known": "블랙핑크"
+    },
+    {
+      "id": "karina",
+      "name": "Karina",
+      "ko": "카리나",
+      "type": "idol",
+      "en_known": "aespa",
+      "ko_known": "에스파"
+    },
+    {
+      "id": "winter",
+      "name": "Winter",
+      "ko": "윈터",
+      "type": "idol",
+      "en_known": "aespa",
+      "ko_known": "에스파"
+    },
+    {
+      "id": "ningning",
+      "name": "Ningning",
+      "ko": "닝닝",
+      "type": "idol",
+      "en_known": "aespa",
+      "ko_known": "에스파",
+      "post": "who-is-aespa-ningning",
+      "photo": {
+        "src": "/photos/cc-ningning-2026.webp",
+        "author": "티비텐 TV10",
+        "file": "https://commons.wikimedia.org/wiki/File:Ningning_at_Seoul_Discovery_Expedition_event_on_March_11,_2026_02.jpg",
+        "licence": "CC BY 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "year": "2026"
+      }
+    },
+    {
+      "id": "jang-won-young",
+      "name": "Jang Won-young",
+      "ko": "장원영",
+      "type": "idol",
+      "en_known": "IVE",
+      "ko_known": "아이브",
+      "post": "who-are-ive"
+    },
+    {
+      "id": "an-yu-jin",
+      "name": "An Yu-jin",
+      "ko": "안유진",
+      "type": "idol",
+      "en_known": "IVE",
+      "ko_known": "아이브",
+      "post": "who-are-ive"
+    },
+    {
+      "id": "kazuha",
+      "name": "Kazuha",
+      "ko": "카즈하",
+      "type": "idol",
+      "en_known": "LE SSERAFIM",
+      "ko_known": "르세라핌",
+      "post": "who-are-le-sserafim"
+    },
+    {
+      "id": "nayeon",
+      "name": "Nayeon",
+      "ko": "나연",
+      "type": "idol",
+      "en_known": "TWICE",
+      "ko_known": "트와이스"
+    },
+    {
+      "id": "tzuyu",
+      "name": "Tzuyu",
+      "ko": "쯔위",
+      "type": "idol",
+      "en_known": "TWICE",
+      "ko_known": "트와이스"
+    },
+    {
+      "id": "yuna",
+      "name": "Yuna",
+      "ko": "유나",
+      "type": "idol",
+      "en_known": "ITZY",
+      "ko_known": "있지",
+      "post": "who-are-itzy"
+    },
+    {
+      "id": "wonhee",
+      "name": "Wonhee",
+      "ko": "원희",
+      "type": "idol",
+      "en_known": "ILLIT",
+      "ko_known": "아일릿",
+      "post": "who-is-illit-wonhee"
+    },
+    {
+      "id": "iu",
+      "name": "IU",
+      "ko": "아이유",
+      "type": "actor",
+      "en_known": "Singer · When Life Gives You Tangerines",
+      "ko_known": "가수 · 폭싹 속았수다"
+    },
+    {
+      "id": "suzy",
+      "name": "Suzy",
+      "ko": "수지",
+      "type": "actor",
+      "en_known": "Singer · Start-Up",
+      "ko_known": "가수 · 스타트업"
+    },
+    {
+      "id": "kim-ji-won",
+      "name": "Kim Ji-won",
+      "ko": "김지원",
+      "type": "actor",
+      "en_known": "Queen of Tears",
+      "ko_known": "눈물의 여왕"
+    },
+    {
+      "id": "kim-tae-ri",
+      "name": "Kim Tae-ri",
+      "ko": "김태리",
+      "type": "actor",
+      "en_known": "Twenty-Five Twenty-One",
+      "ko_known": "스물다섯 스물하나"
+    },
+    {
+      "id": "son-ye-jin",
+      "name": "Son Ye-jin",
+      "ko": "손예진",
+      "type": "actor",
+      "en_known": "Crash Landing on You",
+      "ko_known": "사랑의 불시착"
+    },
+    {
+      "id": "kim-go-eun",
+      "name": "Kim Go-eun",
+      "ko": "김고은",
+      "type": "actor",
+      "en_known": "Goblin",
+      "ko_known": "도깨비"
+    },
+    {
+      "id": "kim-yoo-jung",
+      "name": "Kim Yoo-jung",
+      "ko": "김유정",
+      "type": "actor",
+      "en_known": "My Demon",
+      "ko_known": "마이 데몬"
+    },
+    {
+      "id": "park-shin-hye",
+      "name": "Park Shin-hye",
+      "ko": "박신혜",
+      "type": "actor",
+      "en_known": "The Heirs",
+      "ko_known": "상속자들"
+    }
+  ]
+}

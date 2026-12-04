@@ -121,17 +121,24 @@ app.MapPost("/api/hit", (HitIn input, HttpContext http) =>
 
 app.MapGet("/api/admin/stats", (HttpRequest req, int? days) => IsAdmin(req) ? Results.Ok(db.Stats(Math.Clamp(days ?? 30, 1, 365))) : Results.Unauthorized());
 
-// Fan polls (/vote/): one vote per person, group and day; totals are public.
+// Fan polls (/vote/): one vote per person, item and day; totals are public. Rankings run per calendar month (UTC):
+// "counts" is this month, "prev" the final top 3 of last month (hall of fame).
 string IpKey(HttpContext http) => Convert.ToHexString(SHA256.HashData(Encoding.UTF8.GetBytes($"{salt}|{http.Connection.RemoteIpAddress}")))[..32];
 app.MapGet("/api/votes", (string board, HttpContext http) =>
     !Rules.Boards.Contains(board) ? Results.BadRequest() :
-    Results.Ok(new { counts = db.VoteCounts(board), today = db.VotedToday(board, Voter(http)) }));
+    Results.Ok(VoteState(board, Voter(http))));
+object VoteState(string board, string voter)
+{
+    var now = DateTime.UtcNow; var month = now.ToString("yyyy-MM"); var prevMonth = now.AddMonths(-1).ToString("yyyy-MM");
+    var prev = db.VoteCounts(board, prevMonth).OrderByDescending(x => x.Value).Take(3).Select(x => new { item = x.Key, votes = x.Value });
+    return new { month, prevMonth, counts = db.VoteCounts(board, month), prev, today = db.VotedToday(board, voter) };
+}
 app.MapPost("/api/votes", (VoteIn input, HttpContext http) =>
 {
     if (!Rules.Boards.Contains(input.Board) || !Rules.ItemPattern.IsMatch(input.Item ?? "")) return Results.BadRequest();
     if (db.IpVotesToday(IpKey(http)) >= 60) return Results.StatusCode(429); // simple anti-spam per network
     db.AddVote(input.Board, input.Item!, Voter(http), IpKey(http));
-    return Results.Ok(new { counts = db.VoteCounts(input.Board), today = db.VotedToday(input.Board, Voter(http)) });
+    return Results.Ok(VoteState(input.Board, Voter(http)));
 });
 
 // Most loved pages (reactions + comments), for the "popular" box on the home page.
@@ -256,7 +263,7 @@ static class Passwords
 
 static class Rules
 {
-    public static readonly HashSet<string> Boards = ["boy-groups", "girl-groups"];
+    public static readonly HashSet<string> Boards = ["boy-groups", "girl-groups", "male-stars", "female-stars"];
     public static readonly Regex ItemPattern = new(@"^[a-z0-9-]{1,40}$", RegexOptions.Compiled);
     public static readonly HashSet<string> Kinds = ["heart", "laugh", "useful", "vote-a", "vote-b"]; // vote-a/b: A-or-B polls in posts
     static readonly Regex PagePattern = new(@"^/((ko|es|id|vi)/)?(posts|title)/[a-z0-9-]{1,80}/$", RegexOptions.Compiled);
@@ -338,8 +345,9 @@ sealed class Db
     }
 
     static string Today() => DateTime.UtcNow.ToString("yyyy-MM-dd");
-    public Dictionary<string, long> VoteCounts(string board) =>
-        Query("SELECT item, COUNT(*) FROM votes WHERE board=$b GROUP BY item", r => (r.GetString(0), r.GetInt64(1)), ("$b", board)).ToDictionary(x => x.Item1, x => x.Item2);
+    /// <summary>Vote totals for one board in one month ("yyyy-MM"; day is stored as "yyyy-MM-dd").</summary>
+    public Dictionary<string, long> VoteCounts(string board, string month) =>
+        Query("SELECT item, COUNT(*) FROM votes WHERE board=$b AND substr(day, 1, 7)=$m GROUP BY item", r => (r.GetString(0), r.GetInt64(1)), ("$b", board), ("$m", month)).ToDictionary(x => x.Item1, x => x.Item2);
     public List<string> VotedToday(string board, string voter) =>
         Query("SELECT item FROM votes WHERE board=$b AND voter=$v AND day=$d", r => r.GetString(0), ("$b", board), ("$v", voter), ("$d", Today()));
     public long IpVotesToday(string ip) => Query("SELECT COUNT(*) FROM votes WHERE ip=$i AND day=$d", r => r.GetInt64(0), ("$i", ip), ("$d", Today()))[0];
