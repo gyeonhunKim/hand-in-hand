@@ -42,6 +42,7 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - 'What the subtitles missed' episode posts (need the owner's 3–5 scene notes per episode)
 
 ## Done
+- A, 2026-12-04: ja translations batch 3 (stayc, stray-kids, txt, bts, ningning, winter, jisoo, cortis, exo-do, seungkwan) — all who-* posts now have ja; fixed broken bold in stayc en/ko, go-youn-jung en, write-your-name en.
 - A, 2026-12-04: ja translations batch 2 (babymonster, ive, nmixx, tws, boynextdoor, kiss-of-life, jungwon, wonhee, ateez, itzy); fixed broken bold in who-are-tws/en.
 - A, 2026-12-04: ja translations batch 1 (olive-young, personal-color, skin-clinic, tax-refund, naver-map, tmoney-wowpass, le-sserafim).
 - A, 2026-12-04: comments now require sign-in (API 401 "login" for anonymous new comments; old anonymous comments still editable with password); Engagement shows login prompt (en/ko/ja); privacy updated.

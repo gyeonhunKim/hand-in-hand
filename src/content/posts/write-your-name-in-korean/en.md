@@ -93,7 +93,7 @@ Notice that the same letters can sound different: German *Paul* is **파울**, E
 Casual and quick: **저는 ___예요/이에요** (I'm ___).
 
 ## Get your name in Hangul as a souvenir
-In Seoul you can have your name carved on a **name stamp (도장, *dojang*)<strong>or written in calligraphy at shops in</strong>Insadong** and around the palaces. It's one of the nicest small souvenirs you can bring home. Planning a trip? 👉 [Where to stay in Seoul](/posts/where-to-stay-in-seoul/) (Jongno and Insadong are right there).
+In Seoul you can have your name carved on a **name stamp (도장, *dojang*)** or written in calligraphy at shops in **Insadong** and around the palaces. It's one of the nicest small souvenirs you can bring home. Planning a trip? 👉 [Where to stay in Seoul](/posts/where-to-stay-in-seoul/) (Jongno and Insadong are right there).
 
 ## Keep learning
 - 👉 [How to say "I love you" in Korean](/posts/how-to-say-i-love-you-in-korean/)
