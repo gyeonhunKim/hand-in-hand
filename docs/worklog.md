@@ -42,6 +42,7 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - 'What the subtitles missed' episode posts (need the owner's 3–5 scene notes per episode)
 
 ## Done
+- A, 2026-12-04: expert quiz (8+/10) unlocks a 2nd free correction that day (bonus flag, 👑 in admin)
 - A, 2026-12-04: free corrections limited to 1 per person per day (was 3)
 - A, 2026-12-04: quiz UI redo (bottom-sheet Next button, keys 1-4/Enter), 👑 expert level = sentence building + link to /correct/ (?q= prefill)
 - A, 2026-12-04: quiz challenge: fan topic removed, levels (easy/normal/hard), travel sentences topic

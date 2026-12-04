@@ -182,9 +182,9 @@ app.MapPost("/api/corrections", (CorrectionIn input, HttpContext http) =>
     if (!CorrectionRules.ValidEmail(email)) return Results.BadRequest(new { error = "email" });
     if (question.Length > 300) return Results.BadRequest(new { error = "length" });
     var voter = Voter(http);
-    // One free correction per person per day.
-    if (corrections.TodayCount(voter) >= 1) return Results.Json(new { error = "limit" }, statusCode: 429);
-    var (id, token) = corrections.Add(voter, Rules.CleanName(input.Name), email, text, question.Length > 0 ? question : null, lang);
+    // One free correction per person per day, plus one bonus for finishing the expert quiz (honour system: the quiz runs in the browser).
+    if (corrections.TodayCount(voter) >= (input.Bonus ? 2 : 1)) return Results.Json(new { error = "limit" }, statusCode: 429);
+    var (id, token) = corrections.Add(voter, Rules.CleanName(input.Name), email, text, question.Length > 0 ? question : null, lang, input.Bonus);
 
     // Draft in the background so the visitor doesn't wait.
     _ = Task.Run(async () =>

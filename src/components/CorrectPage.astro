@@ -57,12 +57,14 @@ const T = en ? {
   const sp = new URLSearchParams(location.search);
   if (sp.get('text')) { ta.value = sp.get('text').slice(0, 600); count.textContent = `${ta.value.length} / 600`; }
   if (sp.get('q')) f.querySelector('[name=question]').value = sp.get('q').slice(0, 300);
+  const bonus = sp.get('bonus') === '1';
+  if (bonus) { const p = document.createElement('p'); p.className = 'bonus'; p.textContent = lang === 'ko' ? '👑 최상 퀴즈 통과 보너스: 오늘은 무료 첨삭을 1번 더 보낼 수 있어요!' : '👑 Expert quiz bonus: you can send one extra free correction today!'; f.prepend(p); }
   f.addEventListener('submit', async (e) => {
     e.preventDefault(); err.textContent = ''; btn.disabled = true; btn.textContent = T.sending;
     const d = Object.fromEntries(new FormData(f));
     try {
       const r = await fetch('/api/corrections', { method: 'POST', headers: { 'content-type': 'application/json' },
-        body: JSON.stringify({ name: d.name, email: d.email, text: d.text, question: d.question, website: d.website, lang }) });
+        body: JSON.stringify({ name: d.name, email: d.email, text: d.text, question: d.question, website: d.website, lang, bonus }) });
       const j = await r.json().catch(() => ({}));
       if (!r.ok) { err.textContent = T.errors[j.error] || T.errors.network; return; }
       const url = `${location.origin}${resultBase}?t=${j.token}`;
@@ -86,6 +88,7 @@ const T = en ? {
   .row { display:grid; grid-template-columns: 1fr 1fr; gap:12px; }
   .consent { display:flex; gap:8px; align-items:flex-start; font-weight:400; color: var(--muted); font-size:.85rem; }
   .hp { position:absolute; left:-9999px; }
+  .box :global(.bonus) { margin:0; padding:10px 14px; border-radius:12px; background:#f1edff; color:#5b34d6; font-weight:800; }
   [hidden] { display: none !important; }
   .btn { justify-self:start; background: var(--text); color:#fff; border:0; font: inherit; font-weight:700; padding:11px 18px; border-radius:8px; cursor:pointer; }
   .btn:disabled { opacity:.6; }

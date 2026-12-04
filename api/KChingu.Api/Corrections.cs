@@ -12,12 +12,12 @@ using Anthropic;
 using Anthropic.Models.Messages;
 using Microsoft.Data.Sqlite;
 
-record CorrectionIn(string? Name, string? Email, string? Text, string? Question, string? Lang, string? Website);
+record CorrectionIn(string? Name, string? Email, string? Text, string? Question, string? Lang, string? Website, bool Bonus = false);
 record CorrectionPoint(string Original, string Fix, string Why);
 record CorrectionResult(string Corrected, string Natural, string Overall, List<CorrectionPoint> Points);
 record CorrectionPublic(string Status, string Text, string? Question, DateTime CreatedAt, CorrectionResult? Result, DateTime? SentAt);
 record CorrectionAdmin(long Id, string Token, string Name, string Email, string Text, string? Question, string Lang, string Status,
-    DateTime CreatedAt, CorrectionResult? Result, DateTime? SentAt);
+    DateTime CreatedAt, CorrectionResult? Result, DateTime? SentAt, bool Bonus = false);
 record CorrectionReview(string? Corrected, string? Natural, string? Overall, List<CorrectionPoint>? Points, bool Send);
 
 sealed class CorrectionStore
@@ -35,6 +35,8 @@ sealed class CorrectionStore
               status TEXT NOT NULL, result TEXT, created_at TEXT NOT NULL, sent_at TEXT);
             CREATE INDEX IF NOT EXISTS ix_corrections_voter ON corrections(voter, created_at);
             """);
+        // "bonus" = sent with the extra daily correction unlocked by finishing the expert quiz.
+        if (!Query("PRAGMA table_info(corrections)", r => r.GetString(1)).Contains("bonus")) Exec("ALTER TABLE corrections ADD COLUMN bonus INTEGER NOT NULL DEFAULT 0");
     }
 
     SqliteConnection Open() { var c = new SqliteConnection(cs); c.Open(); return c; }
@@ -57,11 +59,11 @@ sealed class CorrectionStore
         Query("SELECT COUNT(*) FROM corrections WHERE voter=$v AND created_at > $d", r => r.GetInt64(0),
             ("$v", voter), ("$d", DateTime.UtcNow.AddDays(-1).ToString("O")))[0];
 
-    public (long Id, string Token) Add(string voter, string name, string email, string text, string? question, string lang)
+    public (long Id, string Token) Add(string voter, string name, string email, string text, string? question, string lang, bool bonus = false)
     {
         var token = Convert.ToHexString(RandomNumberGenerator.GetBytes(16)).ToLowerInvariant();
-        Exec("INSERT INTO corrections(token, voter, name, email, text, question, lang, status, created_at) VALUES ($t,$v,$n,$e,$x,$q,$l,'pending',$c)",
-            ("$t", token), ("$v", voter), ("$n", name), ("$e", email), ("$x", text), ("$q", question), ("$l", lang), ("$c", DateTime.UtcNow.ToString("O")));
+        Exec("INSERT INTO corrections(token, voter, name, email, text, question, lang, status, created_at, bonus) VALUES ($t,$v,$n,$e,$x,$q,$l,'pending',$c,$b)",
+            ("$t", token), ("$v", voter), ("$n", name), ("$e", email), ("$x", text), ("$q", question), ("$l", lang), ("$c", DateTime.UtcNow.ToString("O")), ("$b", bonus ? 1 : 0));
         var id = Query("SELECT id FROM corrections WHERE token=$t", r => r.GetInt64(0), ("$t", token))[0];
         return (id, token);
     }
@@ -77,14 +79,14 @@ sealed class CorrectionStore
             r.GetString(0) == "sent" ? Parse(r.GetValue(4)) : null, r.IsDBNull(5) ? null : When(r.GetString(5))), ("$t", token)).FirstOrDefault();
 
     public List<CorrectionAdmin> Recent(int limit) =>
-        Query("SELECT id, token, name, email, text, question, lang, status, created_at, result, sent_at FROM corrections ORDER BY (status='sent'), id DESC LIMIT $n",
+        Query("SELECT id, token, name, email, text, question, lang, status, created_at, result, sent_at, bonus FROM corrections ORDER BY (status='sent'), id DESC LIMIT $n",
             Map, ("$n", limit));
 
     public CorrectionAdmin? Get(long id) =>
-        Query("SELECT id, token, name, email, text, question, lang, status, created_at, result, sent_at FROM corrections WHERE id=$id", Map, ("$id", id)).FirstOrDefault();
+        Query("SELECT id, token, name, email, text, question, lang, status, created_at, result, sent_at, bonus FROM corrections WHERE id=$id", Map, ("$id", id)).FirstOrDefault();
 
     static CorrectionAdmin Map(SqliteDataReader r) => new(r.GetInt64(0), r.GetString(1), r.GetString(2), r.GetString(3), r.GetString(4),
-        r.IsDBNull(5) ? null : r.GetString(5), r.GetString(6), r.GetString(7), When(r.GetString(8)), Parse(r.GetValue(9)), r.IsDBNull(10) ? null : When(r.GetString(10)));
+        r.IsDBNull(5) ? null : r.GetString(5), r.GetString(6), r.GetString(7), When(r.GetString(8)), Parse(r.GetValue(9)), r.IsDBNull(10) ? null : When(r.GetString(10)), r.GetInt64(11) == 1);
 
     public void DeleteOld() => Exec("DELETE FROM corrections WHERE created_at < $d", ("$d", DateTime.UtcNow.AddDays(-60).ToString("O")));
 }

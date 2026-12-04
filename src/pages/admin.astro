@@ -287,7 +287,7 @@
         const li = document.createElement('li'); if (c.status === 'sent') li.className = 'sent';
         const r0 = c.result || { corrected: c.text, natural: '', overall: '', points: [] };
         const head = document.createElement('small');
-        head.textContent = `#${c.id} · ${c.status} · ${c.lang} · ${c.name} <${c.email}> · ${new Date(c.createdAt).toLocaleString()}`;
+        head.textContent = `${c.bonus ? '👑 quiz bonus · ' : ''}#${c.id} · ${c.status} · ${c.lang} · ${c.name} <${c.email}> · ${new Date(c.createdAt).toLocaleString()}`;
         const text = document.createElement('p'); text.className = 'ko'; text.textContent = c.text;
         const q = document.createElement('p'); q.textContent = c.question ? `Q: ${c.question}` : '';
         const mk = (label, value, rows) => { const l = document.createElement('label'); l.textContent = label; const t = document.createElement('textarea'); t.rows = rows; t.value = value || ''; l.append(t); return [l, t]; };

@@ -36,6 +36,7 @@ const T = en ? {
   levels: [['easy', '🌱 Easy'], ['normal', '⭐ Normal'], ['hard', '🔥 Hard'], ['expert', '👑 Expert']], levelH: 'Level',
   ctaH: 'Ready for the real thing? ✍️', ctaP: 'Write 2–3 sentences of your own (about your trip, your day, your favourite show) and a native Korean will correct them for free.', ctaB: 'Get my Korean checked →',
   ctaQ: 'I just finished the KChingu expert quiz. Does this sound natural?',
+  bonus: '👑 Expert bonus unlocked: one extra free correction today!',
 } : {
   h: '10문제 챌린지 🏁', lead: '외국인 친구가 푸는 그 퀴즈! 뜻은 영어로 나와요. 난이도와 주제를 고르고 10문제를 연속으로 풀어 보세요. 🔊를 누르면 발음도 들을 수 있어요 (기기에 한국어 음성이 있을 때).',
   q: '문제', meaning: '영어로 뜻은?', howToSay: '이 영어 표현, 한국어로는?', read: '어떻게 읽을까요?',
@@ -48,6 +49,7 @@ const T = en ? {
   levels: [['easy', '🌱 쉬움'], ['normal', '⭐ 보통'], ['hard', '🔥 어려움'], ['expert', '👑 최상']], levelH: '난이도',
   ctaH: '이제 진짜 실력 발휘 ✍️', ctaP: '내 문장을 2\~3개 써 보세요 (여행 이야기, 오늘 하루, 좋아하는 드라마). 한국인이 무료로 고쳐 드려요.', ctaB: '한국어 첨삭 받기 →',
   ctaQ: 'KChingu 최상 퀴즈를 끝냈어요. 자연스러운지 봐 주세요!',
+  bonus: '👑 최상 통과 보너스: 오늘 무료 첨삭 1번 더!',
 };
 ---
 <section class="ch" id="challenge" data-ch data-t={JSON.stringify(T)} data-learn={href(lang, 'learn/')} data-hangul={href(lang, 'posts/learn-hangul-30-minutes/')} data-correct={href(lang, 'correct/')}>
@@ -93,6 +95,7 @@ const T = en ? {
     </div>
     <p class="muted" data-copied></p>
     <div class="cta" data-cta hidden>
+      <p class="bonus" data-bonus hidden>{T.bonus}</p>
       <p class="cta-h">{T.ctaH}</p>
       <p>{T.ctaP}</p>
       <a class="btn" data-ctalink>{T.ctaB}</a>
@@ -244,7 +247,9 @@ const T = en ? {
     $('[data-reviewbox]').hidden = !wrong.length;
     const cta = level === 'expert' || (level === 'hard' && score >= 8);
     $('[data-cta]').hidden = !cta;
-    if (cta) ($('[data-ctalink]') as HTMLAnchorElement).href = `${root.dataset.correct}?q=${encodeURIComponent(T.ctaQ)}`;
+    const bonus = level === 'expert' && score >= 8;   // extra free correction today (checked again on the server: max 2 a day)
+    $('[data-bonus]').hidden = !bonus;
+    if (cta) ($('[data-ctalink]') as HTMLAnchorElement).href = `${root.dataset.correct}?q=${encodeURIComponent(T.ctaQ)}${bonus ? '&bonus=1' : ''}`;
     try { const k = 'kchingu-quiz-best'; const best = JSON.parse(localStorage.getItem(k) || '{}'); best[`${topic}-${level}`] = Math.max(best[`${topic}-${level}`] || 0, score); localStorage.setItem(k, JSON.stringify(best)); } catch {}
     $('[data-end]').scrollIntoView({ behavior: 'smooth', block: 'start' });
   }
@@ -329,7 +334,8 @@ const T = en ? {
   .btn { display:inline-block; background: var(--accent); color:#fff; border:0; border-radius:999px; padding:11px 18px; font:inherit; font-weight:800; cursor:pointer; text-decoration:none; }
   .btn.ghost { background:#fff; color: var(--text); border:1.5px solid var(--line); }
   .cta { margin: 16px 0 4px; padding: 16px; border-radius: 16px; background: linear-gradient(135deg, #fff0f4, #f1edff); }
-  .cta p { margin: 0 0 10px; } .cta-h { font-weight: 900; font-size: 1.1rem; }
+  .cta p { margin: 0 0 10px; }
+  .bonus { display:inline-block; background:#fff; border-radius:999px; padding:6px 12px; font-weight:800; font-size:.9rem; color:#7a4dff; } .cta-h { font-weight: 900; font-size: 1.1rem; }
   .rv { font-weight:800; margin:14px 0 4px; }
   [hidden] { display:none !important; }
 </style>
