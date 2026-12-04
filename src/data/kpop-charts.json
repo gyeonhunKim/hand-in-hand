@@ -1,0 +1,2322 @@
+{
+ "updated": "2026-12-04T11:51Z",
+ "source": "iTunes Store K-Pop chart",
+ "global": [
+  {
+   "artist": "CODE KUNST",
+   "title": "Love is Blind (feat. Jung Kook)",
+   "url": "https://music.apple.com/us/album/love-is-blind-feat-jung-kook/6841269747",
+   "score": 850,
+   "countries": 17,
+   "best": 1
+  },
+  {
+   "artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI & KPop Demon Hunters Cast",
+   "title": "Golden",
+   "url": "https://music.apple.com/us/album/golden/1820264137",
+   "score": 567,
+   "countries": 15,
+   "best": 2
+  },
+  {
+   "artist": "ROSÉ & Bruno Mars",
+   "title": "APT.",
+   "url": "https://music.apple.com/us/album/apt/1773452219",
+   "score": 449,
+   "countries": 11,
+   "best": 2
+  },
+  {
+   "artist": "Seungmin",
+   "title": "FOR.EVER",
+   "url": "https://music.apple.com/us/album/for-ever/6837196313",
+   "score": 407,
+   "countries": 12,
+   "best": 4
+  },
+  {
+   "artist": "BTS",
+   "title": "SWIM",
+   "url": "https://music.apple.com/us/album/swim/1868481904",
+   "score": 383,
+   "countries": 11,
+   "best": 4
+  },
+  {
+   "artist": "CODE KUNST",
+   "title": "Prankstar (feat. DPR IAN)",
+   "url": "https://music.apple.com/us/album/prankstar-feat-dpr-ian/6841269747",
+   "score": 344,
+   "countries": 9,
+   "best": 3
+  },
+  {
+   "artist": "BTS",
+   "title": "Dynamite (Holiday Remix)",
+   "url": "https://music.apple.com/us/album/dynamite-holiday-remix/1597016134",
+   "score": 337,
+   "countries": 12,
+   "best": 9
+  },
+  {
+   "artist": "BIGBANG",
+   "title": "GiiiRIP",
+   "url": "https://music.apple.com/us/album/giiirip/6834436962",
+   "score": 298,
+   "countries": 10,
+   "best": 2
+  },
+  {
+   "artist": "Stray Kids",
+   "title": "SUIATSU",
+   "url": "https://music.apple.com/us/album/suiatsu/6829772542",
+   "score": 288,
+   "countries": 10,
+   "best": 3
+  },
+  {
+   "artist": "Jin",
+   "title": "Nothing Without Your Love",
+   "url": "https://music.apple.com/us/album/nothing-without-your-love/1808005214",
+   "score": 275,
+   "countries": 8,
+   "best": 2
+  },
+  {
+   "artist": "ILLIT",
+   "title": "You’re Under Arrest",
+   "url": "https://music.apple.com/us/album/youre-under-arrest/6818511623",
+   "score": 269,
+   "countries": 9,
+   "best": 7
+  },
+  {
+   "artist": "BESTie",
+   "title": "Love Options",
+   "url": "https://music.apple.com/us/album/love-options/913802950",
+   "score": 265,
+   "countries": 8,
+   "best": 5
+  },
+  {
+   "artist": "BTS",
+   "title": "Body to Body",
+   "url": "https://music.apple.com/us/album/body-to-body/1868481904",
+   "score": 250,
+   "countries": 7,
+   "best": 6
+  },
+  {
+   "artist": "BTS",
+   "title": "Love Is Not Over (Full Length Edition)",
+   "url": "https://music.apple.com/us/album/love-is-not-over-full-length-edition/1598661880",
+   "score": 244,
+   "countries": 8,
+   "best": 5
+  },
+  {
+   "artist": "THE SQUAD, IVE & PUBG",
+   "title": "Renegade",
+   "url": "https://music.apple.com/us/album/renegade/6837062074",
+   "score": 228,
+   "countries": 6,
+   "best": 4
+  },
+  {
+   "artist": "PSY",
+   "title": "Gangnam Style",
+   "url": "https://music.apple.com/us/album/gangnam-style/1445144506",
+   "score": 223,
+   "countries": 9,
+   "best": 5
+  },
+  {
+   "artist": "KATSEYE",
+   "title": "Gabriela",
+   "url": "https://music.apple.com/us/album/gabriela/1811464270",
+   "score": 218,
+   "countries": 8,
+   "best": 3
+  },
+  {
+   "artist": "EXO-KASE",
+   "title": "Waking Up The City",
+   "url": "https://music.apple.com/gb/album/waking-up-the-city/6836287402",
+   "score": 189,
+   "countries": 5,
+   "best": 2
+  },
+  {
+   "artist": "ATEEZ",
+   "title": "BAD",
+   "url": "https://music.apple.com/us/album/bad/6770401924",
+   "score": 189,
+   "countries": 8,
+   "best": 9
+  },
+  {
+   "artist": "CORTIS",
+   "title": "REDRED",
+   "url": "https://music.apple.com/us/album/redred/1887671065",
+   "score": 171,
+   "countries": 6,
+   "best": 13
+  },
+  {
+   "artist": "BTS",
+   "title": "Butter",
+   "url": "https://music.apple.com/us/album/butter/1627573936",
+   "score": 168,
+   "countries": 7,
+   "best": 10
+  },
+  {
+   "artist": "Saja Boys, Andrew Choi, Neckwav, Danny Chung, KEVIN WOO, samUIL Lee & KPop Demon Hunters Cast",
+   "title": "Soda Pop",
+   "url": "https://music.apple.com/us/album/soda-pop/1820264137",
+   "score": 165,
+   "countries": 6,
+   "best": 9
+  },
+  {
+   "artist": "D.O.",
+   "title": "My Wish",
+   "url": "https://music.apple.com/gb/album/my-wish/6838194812",
+   "score": 160,
+   "countries": 5,
+   "best": 5
+  },
+  {
+   "artist": "Jin",
+   "title": "Don’t Say You Love Me",
+   "url": "https://music.apple.com/gb/album/dont-say-you-love-me/1808005214",
+   "score": 157,
+   "countries": 4,
+   "best": 3
+  },
+  {
+   "artist": "TOMORROW X TOGETHER",
+   "title": "Angel Bite",
+   "url": "https://music.apple.com/us/album/angel-bite/6815062084",
+   "score": 155,
+   "countries": 7,
+   "best": 21
+  },
+  {
+   "artist": "BTS",
+   "title": "Boy With Luv (feat. Halsey)",
+   "url": "https://music.apple.com/gb/album/boy-with-luv-feat-halsey/1599362484",
+   "score": 149,
+   "countries": 5,
+   "best": 12
+  },
+  {
+   "artist": "A2O & A2O LITE",
+   "title": "NEON",
+   "url": "https://music.apple.com/us/album/neon/6820428726",
+   "score": 142,
+   "countries": 7,
+   "best": 7
+  },
+  {
+   "artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI & KPop Demon Hunters Cast",
+   "title": "What It Sounds Like",
+   "url": "https://music.apple.com/us/album/what-it-sounds-like/1820264137",
+   "score": 141,
+   "countries": 5,
+   "best": 5
+  },
+  {
+   "artist": "JENNIE",
+   "title": "Power Trip",
+   "url": "https://music.apple.com/gb/album/power-trip/6837496123",
+   "score": 135,
+   "countries": 7,
+   "best": 12
+  },
+  {
+   "artist": "ATEEZ",
+   "title": "Drip",
+   "url": "https://music.apple.com/us/album/drip/6819587309",
+   "score": 132,
+   "countries": 8,
+   "best": 4
+  }
+ ],
+ "countries": {
+  "us": [
+   {
+    "rank": 1,
+    "artist": "CODE KUNST",
+    "title": "Love is Blind (feat. Jung Kook)",
+    "url": "https://music.apple.com/us/album/love-is-blind-feat-jung-kook/6841269747"
+   },
+   {
+    "rank": 2,
+    "artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI & KPop Demon Hunters Cast",
+    "title": "Golden",
+    "url": "https://music.apple.com/us/album/golden/1820264137"
+   },
+   {
+    "rank": 3,
+    "artist": "CODE KUNST",
+    "title": "Prankstar (feat. DPR IAN)",
+    "url": "https://music.apple.com/us/album/prankstar-feat-dpr-ian/6841269747"
+   },
+   {
+    "rank": 4,
+    "artist": "ROSÉ & Bruno Mars",
+    "title": "APT.",
+    "url": "https://music.apple.com/us/album/apt/1773452219"
+   },
+   {
+    "rank": 5,
+    "artist": "BTS",
+    "title": "Love Is Not Over (Full Length Edition)",
+    "url": "https://music.apple.com/us/album/love-is-not-over-full-length-edition/1598661880"
+   },
+   {
+    "rank": 6,
+    "artist": "Seungmin",
+    "title": "FOR.EVER",
+    "url": "https://music.apple.com/us/album/for-ever/6837196313"
+   },
+   {
+    "rank": 7,
+    "artist": "ILLIT",
+    "title": "You’re Under Arrest",
+    "url": "https://music.apple.com/us/album/youre-under-arrest/6818511623"
+   },
+   {
+    "rank": 8,
+    "artist": "CODE KUNST",
+    "title": "Eyes (feat. Crush)",
+    "url": "https://music.apple.com/us/album/eyes-feat-crush/6841269747"
+   },
+   {
+    "rank": 9,
+    "artist": "Saja Boys, Andrew Choi, Neckwav, Danny Chung, KEVIN WOO, samUIL Lee & KPop Demon Hunters Cast",
+    "title": "Soda Pop",
+    "url": "https://music.apple.com/us/album/soda-pop/1820264137"
+   },
+   {
+    "rank": 10,
+    "artist": "Stray Kids",
+    "title": "SUIATSU",
+    "url": "https://music.apple.com/us/album/suiatsu/6829772542"
+   },
+   {
+    "rank": 11,
+    "artist": "BIGBANG",
+    "title": "GiiiRIP",
+    "url": "https://music.apple.com/us/album/giiirip/6834436962"
+   },
+   {
+    "rank": 12,
+    "artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI & KPop Demon Hunters Cast",
+    "title": "How It’s Done",
+    "url": "https://music.apple.com/us/album/how-its-done/1820264137"
+   },
+   {
+    "rank": 13,
+    "artist": "aespa",
+    "title": "LEMONADE",
+    "url": "https://music.apple.com/us/album/lemonade/1893742002"
+   },
+   {
+    "rank": 14,
+    "artist": "CODE KUNST",
+    "title": "Bittersweet Life (feat. Colde)",
+    "url": "https://music.apple.com/us/album/bittersweet-life-feat-colde/6841269747"
+   },
+   {
+    "rank": 15,
+    "artist": "Jin",
+    "title": "Nothing Without Your Love",
+    "url": "https://music.apple.com/us/album/nothing-without-your-love/1808005214"
+   },
+   {
+    "rank": 16,
+    "artist": "BTS",
+    "title": "SWIM",
+    "url": "https://music.apple.com/us/album/swim/1868481904"
+   },
+   {
+    "rank": 17,
+    "artist": "KATSEYE",
+    "title": "Gabriela",
+    "url": "https://music.apple.com/us/album/gabriela/1811464270"
+   },
+   {
+    "rank": 18,
+    "artist": "Stray Kids",
+    "title": "This & That",
+    "url": "https://music.apple.com/us/album/this-that/6781751949"
+   },
+   {
+    "rank": 19,
+    "artist": "CORTIS",
+    "title": "REDRED",
+    "url": "https://music.apple.com/us/album/redred/1887671065"
+   },
+   {
+    "rank": 20,
+    "artist": "Jung Kook",
+    "title": "Standing Next to You",
+    "url": "https://music.apple.com/us/album/standing-next-to-you/1709554767"
+   }
+  ],
+  "gb": [
+   {
+    "rank": 1,
+    "artist": "CODE KUNST",
+    "title": "Love is Blind (feat. Jung Kook)",
+    "url": "https://music.apple.com/gb/album/love-is-blind-feat-jung-kook/6841269747"
+   },
+   {
+    "rank": 2,
+    "artist": "ROSÉ & Bruno Mars",
+    "title": "APT.",
+    "url": "https://music.apple.com/gb/album/apt/1773452219"
+   },
+   {
+    "rank": 3,
+    "artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI & KPop Demon Hunters Cast",
+    "title": "Golden",
+    "url": "https://music.apple.com/gb/album/golden/1820264137"
+   },
+   {
+    "rank": 4,
+    "artist": "THE SQUAD, IVE & PUBG",
+    "title": "Renegade",
+    "url": "https://music.apple.com/gb/album/renegade/6837062074"
+   },
+   {
+    "rank": 5,
+    "artist": "PSY",
+    "title": "Gangnam Style",
+    "url": "https://music.apple.com/gb/album/gangnam-style/1445144506"
+   },
+   {
+    "rank": 6,
+    "artist": "CODE KUNST",
+    "title": "Sink! (feat. WOODZ)",
+    "url": "https://music.apple.com/gb/album/sink-feat-woodz/6841269747"
+   },
+   {
+    "rank": 7,
+    "artist": "CODE KUNST",
+    "title": "Prankstar (feat. DPR IAN)",
+    "url": "https://music.apple.com/gb/album/prankstar-feat-dpr-ian/6841269747"
+   },
+   {
+    "rank": 8,
+    "artist": "BTS",
+    "title": "SWIM",
+    "url": "https://music.apple.com/gb/album/swim/1868481904"
+   },
+   {
+    "rank": 9,
+    "artist": "Seungmin",
+    "title": "FOR.EVER",
+    "url": "https://music.apple.com/gb/album/for-ever/6837196313"
+   },
+   {
+    "rank": 10,
+    "artist": "ILLIT",
+    "title": "You're Under Arrest",
+    "url": "https://music.apple.com/gb/album/youre-under-arrest/6830467291"
+   },
+   {
+    "rank": 11,
+    "artist": "ILLIT",
+    "title": "It's Me",
+    "url": "https://music.apple.com/gb/album/its-me/1887194024"
+   },
+   {
+    "rank": 12,
+    "artist": "TWICE",
+    "title": "Strategy (feat. Megan Thee Stallion)",
+    "url": "https://music.apple.com/gb/album/strategy-feat-megan-thee-stallion/1774299753"
+   },
+   {
+    "rank": 13,
+    "artist": "EXO-KASE",
+    "title": "Waking Up The City",
+    "url": "https://music.apple.com/gb/album/waking-up-the-city/6836287402"
+   },
+   {
+    "rank": 14,
+    "artist": "Jimin",
+    "title": "Closer Than This",
+    "url": "https://music.apple.com/gb/album/closer-than-this/1721408560"
+   },
+   {
+    "rank": 15,
+    "artist": "BTS & Zara Larsson",
+    "title": "A Brand New Day (BTS World Original Soundtrack) [Pt. 2]",
+    "url": "https://music.apple.com/gb/album/a-brand-new-day-bts-world-original-soundtrack-pt-2/1694722473"
+   },
+   {
+    "rank": 16,
+    "artist": "Jin",
+    "title": "Don’t Say You Love Me",
+    "url": "https://music.apple.com/gb/album/dont-say-you-love-me/1808005214"
+   },
+   {
+    "rank": 17,
+    "artist": "ILLIT",
+    "title": "NOT CUTE ANYMORE",
+    "url": "https://music.apple.com/gb/album/not-cute-anymore/1849105513"
+   },
+   {
+    "rank": 18,
+    "artist": "BSS",
+    "title": "Just Do It",
+    "url": "https://music.apple.com/gb/album/just-do-it/1361943500"
+   },
+   {
+    "rank": 19,
+    "artist": "BSS",
+    "title": "Fighting (feat. Lee Young Ji)",
+    "url": "https://music.apple.com/gb/album/fighting-feat-lee-young-ji/1668145592"
+   },
+   {
+    "rank": 20,
+    "artist": "2AM",
+    "title": "You Wouldn't Answer My Calls",
+    "url": "https://music.apple.com/gb/album/you-wouldnt-answer-my-calls/1696262067"
+   }
+  ],
+  "de": [
+   {
+    "rank": 1,
+    "artist": "CODE KUNST",
+    "title": "Love is Blind (feat. Jung Kook)",
+    "url": "https://music.apple.com/de/album/love-is-blind-feat-jung-kook/6841269747"
+   },
+   {
+    "rank": 2,
+    "artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI & KPop Demon Hunters Cast",
+    "title": "Golden",
+    "url": "https://music.apple.com/de/album/golden/1820264137"
+   },
+   {
+    "rank": 3,
+    "artist": "ATEEZ",
+    "title": "Adrenaline",
+    "url": "https://music.apple.com/de/album/adrenaline/1867153027"
+   },
+   {
+    "rank": 4,
+    "artist": "aespa",
+    "title": "LEMONADE",
+    "url": "https://music.apple.com/de/album/lemonade/1893742002"
+   },
+   {
+    "rank": 5,
+    "artist": "ROSÉ & Bruno Mars",
+    "title": "APT.",
+    "url": "https://music.apple.com/de/album/apt/1773452219"
+   },
+   {
+    "rank": 6,
+    "artist": "BTS",
+    "title": "Come Over",
+    "url": "https://music.apple.com/de/album/come-over/6777857411"
+   },
+   {
+    "rank": 7,
+    "artist": "K/DA, Madison Beer & i-dle",
+    "title": "MORE (feat. 刘柏辛Lexie, Jaira Burns, Seraphine & League of Legends Music)",
+    "url": "https://music.apple.com/de/album/more-feat-%E5%88%98%E6%9F%8F%E8%BE%9Blexie-jaira-burns-seraphine-league-of/1832012000"
+   },
+   {
+    "rank": 8,
+    "artist": "TABLO & RM",
+    "title": "Stop The Rain (TABLO X RM)",
+    "url": "https://music.apple.com/de/album/stop-the-rain-tablo-x-rm/1807215305"
+   },
+   {
+    "rank": 9,
+    "artist": "Janet Suhh",
+    "title": "Beyond The Time",
+    "url": "https://music.apple.com/de/album/beyond-the-time/1609563443"
+   },
+   {
+    "rank": 10,
+    "artist": "KimYeji",
+    "title": "Tunnel (With KARDI)",
+    "url": "https://music.apple.com/de/album/tunnel-with-kardi/1603808381"
+   },
+   {
+    "rank": 11,
+    "artist": "ATEEZ",
+    "title": "Hollow Victory",
+    "url": "https://music.apple.com/de/album/hollow-victory/6819932396"
+   },
+   {
+    "rank": 12,
+    "artist": "CODE KUNST",
+    "title": "Prankstar (feat. DPR IAN)",
+    "url": "https://music.apple.com/de/album/prankstar-feat-dpr-ian/6841269747"
+   },
+   {
+    "rank": 13,
+    "artist": "BTS",
+    "title": "SWIM",
+    "url": "https://music.apple.com/de/album/swim/1868481904"
+   },
+   {
+    "rank": 14,
+    "artist": "CORTIS",
+    "title": "REDRED",
+    "url": "https://music.apple.com/de/album/redred/1887671065"
+   },
+   {
+    "rank": 15,
+    "artist": "Stray Kids",
+    "title": "RUN IT",
+    "url": "https://music.apple.com/de/album/run-it/6781751949"
+   },
+   {
+    "rank": 16,
+    "artist": "CORTIS",
+    "title": "GO!",
+    "url": "https://music.apple.com/de/album/go/1832031331"
+   },
+   {
+    "rank": 17,
+    "artist": "TAEYEON",
+    "title": "Shhhh",
+    "url": "https://music.apple.com/de/album/shhhh/1323945020"
+   },
+   {
+    "rank": 18,
+    "artist": "CODE KUNST",
+    "title": "Kaylee (feat. DIMO REX)",
+    "url": "https://music.apple.com/de/album/kaylee-feat-dimo-rex/6841269747"
+   },
+   {
+    "rank": 19,
+    "artist": "Stray Kids",
+    "title": "SUIATSU",
+    "url": "https://music.apple.com/de/album/suiatsu/6829772542"
+   },
+   {
+    "rank": 20,
+    "artist": "ILLIT",
+    "title": "You’re Under Arrest",
+    "url": "https://music.apple.com/de/album/youre-under-arrest/6818511623"
+   }
+  ],
+  "fr": [
+   {
+    "rank": 1,
+    "artist": "CODE KUNST",
+    "title": "Love is Blind (feat. Jung Kook)",
+    "url": "https://music.apple.com/fr/album/love-is-blind-feat-jung-kook/6841269747"
+   },
+   {
+    "rank": 2,
+    "artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI & KPop Demon Hunters Cast",
+    "title": "Golden",
+    "url": "https://music.apple.com/fr/album/golden/1820264137"
+   },
+   {
+    "rank": 3,
+    "artist": "CODE KUNST",
+    "title": "Prankstar (feat. DPR IAN)",
+    "url": "https://music.apple.com/fr/album/prankstar-feat-dpr-ian/6841269747"
+   },
+   {
+    "rank": 4,
+    "artist": "BLACKPINK",
+    "title": "Kill This Love",
+    "url": "https://music.apple.com/fr/album/kill-this-love/1551479989"
+   },
+   {
+    "rank": 5,
+    "artist": "BTS",
+    "title": "Boyz with Fun",
+    "url": "https://music.apple.com/fr/album/boyz-with-fun/1596533063"
+   },
+   {
+    "rank": 6,
+    "artist": "Seo Ji Won",
+    "title": "Gather My Tears",
+    "url": "https://music.apple.com/fr/album/gather-my-tears/1568411327"
+   },
+   {
+    "rank": 7,
+    "artist": "BLACKPINK",
+    "title": "Champion",
+    "url": "https://music.apple.com/fr/album/champion/1870046940"
+   },
+   {
+    "rank": 8,
+    "artist": "i-dle",
+    "title": "Invincible",
+    "url": "https://music.apple.com/fr/album/invincible/1840821658"
+   },
+   {
+    "rank": 9,
+    "artist": "THE SQUAD, IVE & PUBG",
+    "title": "Renegade",
+    "url": "https://music.apple.com/fr/album/renegade/6837062074"
+   },
+   {
+    "rank": 10,
+    "artist": "BTS",
+    "title": "Dynamite",
+    "url": "https://music.apple.com/fr/album/dynamite/1627573936"
+   },
+   {
+    "rank": 11,
+    "artist": "BIGBANG",
+    "title": "GiiiRIP",
+    "url": "https://music.apple.com/fr/album/giiirip/6834436962"
+   },
+   {
+    "rank": 12,
+    "artist": "ROSÉ & Bruno Mars",
+    "title": "APT.",
+    "url": "https://music.apple.com/fr/album/apt/1773452219"
+   },
+   {
+    "rank": 13,
+    "artist": "BTS",
+    "title": "SWIM",
+    "url": "https://music.apple.com/fr/album/swim/1868481904"
+   },
+   {
+    "rank": 14,
+    "artist": "ILLIT",
+    "title": "It's Me",
+    "url": "https://music.apple.com/fr/album/its-me/1887194024"
+   },
+   {
+    "rank": 15,
+    "artist": "BABYMONSTER",
+    "title": "DESERVE",
+    "url": "https://music.apple.com/fr/album/deserve/6823611519"
+   },
+   {
+    "rank": 16,
+    "artist": "ATEEZ",
+    "title": "BAD",
+    "url": "https://music.apple.com/fr/album/bad/6770401924"
+   },
+   {
+    "rank": 17,
+    "artist": "Stray Kids",
+    "title": "CEREMONY",
+    "url": "https://music.apple.com/fr/album/ceremony/1827247172"
+   },
+   {
+    "rank": 18,
+    "artist": "Saja Boys, Andrew Choi, Neckwav, Danny Chung, KEVIN WOO, samUIL Lee & KPop Demon Hunters Cast",
+    "title": "Soda Pop",
+    "url": "https://music.apple.com/fr/album/soda-pop/1820264137"
+   },
+   {
+    "rank": 19,
+    "artist": "JENNIE",
+    "title": "Power Trip",
+    "url": "https://music.apple.com/fr/album/power-trip/6812476961"
+   },
+   {
+    "rank": 20,
+    "artist": "P1Harmony",
+    "title": "MOMENTUM",
+    "url": "https://music.apple.com/fr/album/momentum/6827384345"
+   }
+  ],
+  "es": [
+   {
+    "rank": 1,
+    "artist": "CODE KUNST",
+    "title": "Love is Blind (feat. Jung Kook)",
+    "url": "https://music.apple.com/es/album/love-is-blind-feat-jung-kook/6841269747"
+   },
+   {
+    "rank": 2,
+    "artist": "BoA",
+    "title": "숨...",
+    "url": "https://music.apple.com/es/album/%EC%88%A8/1061841737"
+   },
+   {
+    "rank": 3,
+    "artist": "BoA",
+    "title": "My Sweetie",
+    "url": "https://music.apple.com/es/album/my-sweetie/1061506217"
+   },
+   {
+    "rank": 4,
+    "artist": "Seungmin",
+    "title": "FOR.EVER",
+    "url": "https://music.apple.com/es/album/for-ever/6837196313"
+   },
+   {
+    "rank": 5,
+    "artist": "FELIX",
+    "title": "Slow It Down",
+    "url": "https://music.apple.com/es/album/slow-it-down/6801185004"
+   },
+   {
+    "rank": 6,
+    "artist": "BESTie",
+    "title": "Love Options",
+    "url": "https://music.apple.com/es/album/love-options/903770025"
+   },
+   {
+    "rank": 7,
+    "artist": "Jimin",
+    "title": "Who",
+    "url": "https://music.apple.com/es/album/who/1751773074"
+   },
+   {
+    "rank": 8,
+    "artist": "Jung Kook",
+    "title": "Still With You",
+    "url": "https://music.apple.com/es/album/still-with-you/1693711257"
+   },
+   {
+    "rank": 9,
+    "artist": "Kylie Minogue & ATEEZ",
+    "title": "Can't Get You Out of My Head (from \"KPOPPED\")",
+    "url": "https://music.apple.com/es/album/cant-get-you-out-of-my-head-from-kpopped/1840273482"
+   },
+   {
+    "rank": 10,
+    "artist": "S.E.S.",
+    "title": "I'm Your Girl",
+    "url": "https://music.apple.com/es/album/im-your-girl/1060481631"
+   },
+   {
+    "rank": 11,
+    "artist": "Lagna.",
+    "title": "Love, Somehow",
+    "url": "https://music.apple.com/es/album/love-somehow/6839914253"
+   },
+   {
+    "rank": 12,
+    "artist": "S.E.S.",
+    "title": "너를 사랑해",
+    "url": "https://music.apple.com/es/album/%EB%84%88%EB%A5%BC-%EC%82%AC%EB%9E%91%ED%95%B4/1060484503"
+   },
+   {
+    "rank": 13,
+    "artist": "BTS",
+    "title": "Airplane, Pt. 2",
+    "url": "https://music.apple.com/es/album/airplane-pt-2/1598660934"
+   },
+   {
+    "rank": 14,
+    "artist": "BTS",
+    "title": "Come Over",
+    "url": "https://music.apple.com/es/album/come-over/6777857411"
+   },
+   {
+    "rank": 15,
+    "artist": "BTS",
+    "title": "SWIM",
+    "url": "https://music.apple.com/es/album/swim/1868481904"
+   },
+   {
+    "rank": 16,
+    "artist": "BTS",
+    "title": "Like Animals",
+    "url": "https://music.apple.com/es/album/like-animals/1868481904"
+   },
+   {
+    "rank": 17,
+    "artist": "LISA",
+    "title": "Moonlit Floor (Kiss Me)",
+    "url": "https://music.apple.com/es/album/moonlit-floor-kiss-me/1798585113"
+   },
+   {
+    "rank": 18,
+    "artist": "TWICE",
+    "title": "Strategy (from the Netflix film KPop Demon Hunters)",
+    "url": "https://music.apple.com/es/album/strategy-from-the-netflix-film-kpop-demon-hunters/1774299753"
+   },
+   {
+    "rank": 19,
+    "artist": "TOMORROW X TOGETHER",
+    "title": "Stick With You",
+    "url": "https://music.apple.com/es/album/stick-with-you/1886536327"
+   },
+   {
+    "rank": 20,
+    "artist": "A2O & A2O LITE",
+    "title": "NEON",
+    "url": "https://music.apple.com/es/album/neon/6820428726"
+   }
+  ],
+  "it": [
+   {
+    "rank": 1,
+    "artist": "CODE KUNST",
+    "title": "Love is Blind (feat. Jung Kook)",
+    "url": "https://music.apple.com/it/album/love-is-blind-feat-jung-kook/6841269747"
+   },
+   {
+    "rank": 2,
+    "artist": "Stray Kids",
+    "title": "Way Out",
+    "url": "https://music.apple.com/it/album/way-out/6781751949"
+   },
+   {
+    "rank": 3,
+    "artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI & KPop Demon Hunters Cast",
+    "title": "Golden",
+    "url": "https://music.apple.com/it/album/golden/1820264137"
+   },
+   {
+    "rank": 4,
+    "artist": "ATEEZ",
+    "title": "Drip",
+    "url": "https://music.apple.com/it/album/drip/6819587309"
+   },
+   {
+    "rank": 5,
+    "artist": "BTS",
+    "title": "IDOL",
+    "url": "https://music.apple.com/it/album/idol/1598730614"
+   },
+   {
+    "rank": 6,
+    "artist": "BLACKPINK",
+    "title": "JUMP",
+    "url": "https://music.apple.com/it/album/jump/1824672650"
+   },
+   {
+    "rank": 7,
+    "artist": "BLACKPINK",
+    "title": "As If It's Your Last",
+    "url": "https://music.apple.com/it/album/as-if-its-your-last/1251249729"
+   },
+   {
+    "rank": 8,
+    "artist": "ATEEZ",
+    "title": "UP",
+    "url": "https://music.apple.com/it/album/up/6819932396"
+   },
+   {
+    "rank": 9,
+    "artist": "ATEEZ",
+    "title": "BAD",
+    "url": "https://music.apple.com/it/album/bad/6770401924"
+   },
+   {
+    "rank": 10,
+    "artist": "BTS",
+    "title": "Love Is Not Over (Full Length Edition)",
+    "url": "https://music.apple.com/it/album/love-is-not-over-full-length-edition/1598661880"
+   },
+   {
+    "rank": 11,
+    "artist": "WOODZ",
+    "title": "Different",
+    "url": "https://music.apple.com/it/album/different/1415674606"
+   },
+   {
+    "rank": 12,
+    "artist": "WOODZ",
+    "title": "Stray",
+    "url": "https://music.apple.com/it/album/stray/1879942530"
+   },
+   {
+    "rank": 13,
+    "artist": "WOODZ",
+    "title": "The Spark",
+    "url": "https://music.apple.com/it/album/the-spark/1879942530"
+   },
+   {
+    "rank": 14,
+    "artist": "WOODZ",
+    "title": "Dayfly",
+    "url": "https://music.apple.com/it/album/dayfly/1879942530"
+   },
+   {
+    "rank": 15,
+    "artist": "Seungmin",
+    "title": "FOR.EVER",
+    "url": "https://music.apple.com/it/album/for-ever/6837196313"
+   },
+   {
+    "rank": 16,
+    "artist": "Yiruma",
+    "title": "River Flows In You",
+    "url": "https://music.apple.com/it/album/river-flows-in-you/1436677753"
+   },
+   {
+    "rank": 17,
+    "artist": "ROSÉ & Bruno Mars",
+    "title": "APT.",
+    "url": "https://music.apple.com/it/album/apt/1773452219"
+   },
+   {
+    "rank": 18,
+    "artist": "Stray Kids",
+    "title": "SUIATSU",
+    "url": "https://music.apple.com/it/album/suiatsu/6829772542"
+   },
+   {
+    "rank": 19,
+    "artist": "BTS",
+    "title": "DNA",
+    "url": "https://music.apple.com/it/album/dna/1596529064"
+   },
+   {
+    "rank": 20,
+    "artist": "NAYEON",
+    "title": "BABY ANGEL",
+    "url": "https://music.apple.com/it/album/baby-angel/6828812151"
+   }
+  ],
+  "nl": [
+   {
+    "rank": 1,
+    "artist": "CODE KUNST",
+    "title": "Love is Blind (feat. Jung Kook)",
+    "url": "https://music.apple.com/nl/album/love-is-blind-feat-jung-kook/6841269747"
+   },
+   {
+    "rank": 2,
+    "artist": "BLACKPINK",
+    "title": "JUMP",
+    "url": "https://music.apple.com/nl/album/jump/1870067304"
+   },
+   {
+    "rank": 3,
+    "artist": "Jin",
+    "title": "Nothing Without Your Love",
+    "url": "https://music.apple.com/nl/album/nothing-without-your-love/1814717484"
+   },
+   {
+    "rank": 4,
+    "artist": "Kang Yunjeong & Hwang Seyoung",
+    "title": "GODS",
+    "url": "https://music.apple.com/nl/album/gods/1750225977"
+   },
+   {
+    "rank": 5,
+    "artist": "CODE KUNST",
+    "title": "Angel Number 999 (feat. Minha Kim)",
+    "url": "https://music.apple.com/nl/album/angel-number-999-feat-minha-kim/6841269747"
+   },
+   {
+    "rank": 6,
+    "artist": "Hwang Seyoung, Kang Yunjeong, Lee Armsol & YEBIN",
+    "title": "LMM",
+    "url": "https://music.apple.com/nl/album/lmm/1750225977"
+   },
+   {
+    "rank": 7,
+    "artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI & KPop Demon Hunters Cast",
+    "title": "Golden",
+    "url": "https://music.apple.com/nl/album/golden/1820264137"
+   },
+   {
+    "rank": 8,
+    "artist": "Carter Burwell",
+    "title": "River Flows In You",
+    "url": "https://music.apple.com/nl/album/river-flows-in-you/1436677753"
+   },
+   {
+    "rank": 9,
+    "artist": "PSY",
+    "title": "Gangnam Style",
+    "url": "https://music.apple.com/nl/album/gangnam-style/1452862510"
+   },
+   {
+    "rank": 10,
+    "artist": "BTS",
+    "title": "SWIM",
+    "url": "https://music.apple.com/nl/album/swim/1868481904"
+   },
+   {
+    "rank": 11,
+    "artist": "BTS",
+    "title": "Pied Piper",
+    "url": "https://music.apple.com/nl/album/pied-piper/1596529064"
+   },
+   {
+    "rank": 12,
+    "artist": "BTS",
+    "title": "Boy With Luv (feat. Halsey)",
+    "url": "https://music.apple.com/nl/album/boy-with-luv-feat-halsey/1599171924"
+   },
+   {
+    "rank": 13,
+    "artist": "BTS",
+    "title": "Go Go",
+    "url": "https://music.apple.com/nl/album/go-go/1596529064"
+   },
+   {
+    "rank": 14,
+    "artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI & KPop Demon Hunters Cast",
+    "title": "What It Sounds Like",
+    "url": "https://music.apple.com/nl/album/what-it-sounds-like/1820264137"
+   },
+   {
+    "rank": 15,
+    "artist": "BESTie",
+    "title": "Love Options",
+    "url": "https://music.apple.com/nl/album/love-options/727452822"
+   },
+   {
+    "rank": 16,
+    "artist": "A2O & A2O SOUL",
+    "title": "Dancing in the Dark",
+    "url": "https://music.apple.com/nl/album/dancing-in-the-dark/6830057356"
+   },
+   {
+    "rank": 17,
+    "artist": "ALLDAY PROJECT",
+    "title": "FAMOUS",
+    "url": "https://music.apple.com/nl/album/famous/1819675760"
+   },
+   {
+    "rank": 18,
+    "artist": "Rania",
+    "title": "Dr. Feel Good",
+    "url": "https://music.apple.com/nl/album/dr-feel-good/618800686"
+   },
+   {
+    "rank": 19,
+    "artist": "Yerin Baek",
+    "title": "Love you on Christmas",
+    "url": "https://music.apple.com/nl/album/love-you-on-christmas/1698533057"
+   },
+   {
+    "rank": 20,
+    "artist": "V & Park Hyo Shin",
+    "title": "Winter Ahead (YUNSEOKCHEOL TRIO Ver.)",
+    "url": "https://music.apple.com/nl/album/winter-ahead-yunseokcheol-trio-ver/1785149562"
+   }
+  ],
+  "pl": [
+   {
+    "rank": 1,
+    "artist": "CODE KUNST",
+    "title": "Love is Blind (feat. Jung Kook)",
+    "url": "https://music.apple.com/pl/album/love-is-blind-feat-jung-kook/6841269747"
+   },
+   {
+    "rank": 2,
+    "artist": "BLACKPINK",
+    "title": "BOOMBAYAH",
+    "url": "https://music.apple.com/pl/album/boombayah/1315917456"
+   },
+   {
+    "rank": 3,
+    "artist": "YOON MIRAE",
+    "title": "Touch Love",
+    "url": "https://music.apple.com/pl/album/touch-love/694929596"
+   },
+   {
+    "rank": 4,
+    "artist": "TOMORROW X TOGETHER",
+    "title": "Setsuna Hanabi",
+    "url": "https://music.apple.com/pl/album/setsuna-hanabi/6791120690"
+   },
+   {
+    "rank": 5,
+    "artist": "TOMORROW X TOGETHER",
+    "title": "Tinnitus (Wanna be a rock)",
+    "url": "https://music.apple.com/pl/album/tinnitus-wanna-be-a-rock/1659052466"
+   },
+   {
+    "rank": 6,
+    "artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI & KPop Demon Hunters Cast",
+    "title": "Golden",
+    "url": "https://music.apple.com/pl/album/golden/1824324832"
+   },
+   {
+    "rank": 7,
+    "artist": "Jung Kook",
+    "title": "Stay Alive (Prod. SUGA of BTS)",
+    "url": "https://music.apple.com/pl/album/stay-alive-prod-suga-of-bts/1607612139"
+   },
+   {
+    "rank": 8,
+    "artist": "IVE",
+    "title": "After LIKE",
+    "url": "https://music.apple.com/pl/album/after-like/1639416895"
+   },
+   {
+    "rank": 9,
+    "artist": "BTS",
+    "title": "Love Is Not Over (Full Length Edition)",
+    "url": "https://music.apple.com/pl/album/love-is-not-over-full-length-edition/1598661880"
+   },
+   {
+    "rank": 10,
+    "artist": "YEONJUN",
+    "title": "Coma",
+    "url": "https://music.apple.com/pl/album/coma/1846790579"
+   },
+   {
+    "rank": 11,
+    "artist": "YEONJUN",
+    "title": "Vanilla",
+    "url": "https://music.apple.com/pl/album/vanilla/6778800277"
+   },
+   {
+    "rank": 12,
+    "artist": "CODE KUNST",
+    "title": "Prankstar (feat. DPR IAN)",
+    "url": "https://music.apple.com/pl/album/prankstar-feat-dpr-ian/6841269747"
+   },
+   {
+    "rank": 13,
+    "artist": "Seungmin",
+    "title": "FOR.EVER",
+    "url": "https://music.apple.com/pl/album/for-ever/6837196313"
+   },
+   {
+    "rank": 14,
+    "artist": "BTS",
+    "title": "Pied Piper",
+    "url": "https://music.apple.com/pl/album/pied-piper/1596529064"
+   },
+   {
+    "rank": 15,
+    "artist": "BTS",
+    "title": "FYA",
+    "url": "https://music.apple.com/pl/album/fya/1868481904"
+   },
+   {
+    "rank": 16,
+    "artist": "BTS",
+    "title": "Butter (Holiday Remix)",
+    "url": "https://music.apple.com/pl/album/butter-holiday-remix/1597804686"
+   },
+   {
+    "rank": 17,
+    "artist": "BTS",
+    "title": "Dynamite (Holiday Remix)",
+    "url": "https://music.apple.com/pl/album/dynamite-holiday-remix/1597016134"
+   },
+   {
+    "rank": 18,
+    "artist": "ILLIT",
+    "title": "Billyeoon Goyangi (Do the Dance)",
+    "url": "https://music.apple.com/pl/album/billyeoon-goyangi-do-the-dance/1817427556"
+   },
+   {
+    "rank": 19,
+    "artist": "네스티요나(Nastyona)",
+    "title": "My September",
+    "url": "https://music.apple.com/pl/album/my-september/339109071"
+   },
+   {
+    "rank": 20,
+    "artist": "BTS",
+    "title": "Dynamite",
+    "url": "https://music.apple.com/pl/album/dynamite/1596532185"
+   }
+  ],
+  "hu": [
+   {
+    "rank": 1,
+    "artist": "CODE KUNST",
+    "title": "Love is Blind (feat. Jung Kook)",
+    "url": "https://music.apple.com/hu/album/love-is-blind-feat-jung-kook/6841269747"
+   },
+   {
+    "rank": 2,
+    "artist": "BTS",
+    "title": "MIC Drop (Steve Aoki Remix) [Full Length Edition]",
+    "url": "https://music.apple.com/hu/album/mic-drop-steve-aoki-remix-full-length-edition/1598730614"
+   },
+   {
+    "rank": 3,
+    "artist": "ECLIPSE",
+    "title": "Run Run",
+    "url": "https://music.apple.com/hu/album/run-run/1748722343"
+   },
+   {
+    "rank": 4,
+    "artist": "ROSÉ & Bruno Mars",
+    "title": "APT.",
+    "url": "https://music.apple.com/hu/album/apt/1773452219"
+   },
+   {
+    "rank": 5,
+    "artist": "Jung Kook",
+    "title": "Stay Alive (Prod. SUGA of BTS)",
+    "url": "https://music.apple.com/hu/album/stay-alive-prod-suga-of-bts/1607612139"
+   },
+   {
+    "rank": 6,
+    "artist": "Seungmin",
+    "title": "FOR.EVER",
+    "url": "https://music.apple.com/hu/album/for-ever/6837196313"
+   },
+   {
+    "rank": 7,
+    "artist": "ILLIT",
+    "title": "Billyeoon Goyangi (Do the Dance)",
+    "url": "https://music.apple.com/hu/album/billyeoon-goyangi-do-the-dance/1817427556"
+   },
+   {
+    "rank": 8,
+    "artist": "BLACKPINK",
+    "title": "How You Like That",
+    "url": "https://music.apple.com/hu/album/how-you-like-that/1533894050"
+   },
+   {
+    "rank": 9,
+    "artist": "BTS",
+    "title": "Dynamite",
+    "url": "https://music.apple.com/hu/album/dynamite/1596532185"
+   },
+   {
+    "rank": 10,
+    "artist": "BTS",
+    "title": "Butter",
+    "url": "https://music.apple.com/hu/album/butter/1627573936"
+   },
+   {
+    "rank": 11,
+    "artist": "BTS",
+    "title": "IDOL",
+    "url": "https://music.apple.com/hu/album/idol/1598730614"
+   },
+   {
+    "rank": 12,
+    "artist": "BTS",
+    "title": "Hooligan",
+    "url": "https://music.apple.com/hu/album/hooligan/1868481904"
+   },
+   {
+    "rank": 13,
+    "artist": "BLACKPINK",
+    "title": "Shut Down",
+    "url": "https://music.apple.com/hu/album/shut-down/1644440668"
+   },
+   {
+    "rank": 14,
+    "artist": "Stray Kids",
+    "title": "CASE 143",
+    "url": "https://music.apple.com/hu/album/case-143/1644436101"
+   },
+   {
+    "rank": 15,
+    "artist": "BTS",
+    "title": "Dope",
+    "url": "https://music.apple.com/hu/album/dope/1598661880"
+   },
+   {
+    "rank": 16,
+    "artist": "JENNIE",
+    "title": "like JENNIE",
+    "url": "https://music.apple.com/hu/album/like-jennie/1800280826"
+   },
+   {
+    "rank": 17,
+    "artist": "PSY",
+    "title": "That That (prod.&feat. SUGA of BTS)",
+    "url": "https://music.apple.com/hu/album/that-that-prod-feat-suga-of-bts/1698053098"
+   },
+   {
+    "rank": 18,
+    "artist": "EXO",
+    "title": "The Eve",
+    "url": "https://music.apple.com/hu/album/the-eve/1260294767"
+   },
+   {
+    "rank": 19,
+    "artist": "MAMAMOO",
+    "title": "Egotistic",
+    "url": "https://music.apple.com/hu/album/egotistic/1676209531"
+   },
+   {
+    "rank": 20,
+    "artist": "TWICE",
+    "title": "LIKEY",
+    "url": "https://music.apple.com/hu/album/likey/1555405141"
+   }
+  ],
+  "se": [
+   {
+    "rank": 1,
+    "artist": "CODE KUNST",
+    "title": "Love is Blind (feat. Jung Kook)",
+    "url": "https://music.apple.com/se/album/love-is-blind-feat-jung-kook/6841269747"
+   },
+   {
+    "rank": 2,
+    "artist": "Yiruma",
+    "title": "River Flows In You",
+    "url": "https://music.apple.com/se/album/river-flows-in-you/1436677753"
+   },
+   {
+    "rank": 3,
+    "artist": "KATSEYE",
+    "title": "Gabriela",
+    "url": "https://music.apple.com/se/album/gabriela/1811464270"
+   },
+   {
+    "rank": 4,
+    "artist": "ZICO",
+    "title": "BERMUDA TRIANGLE (feat. Crush & DEAN)",
+    "url": "https://music.apple.com/se/album/bermuda-triangle-feat-crush-dean/1804648839"
+   },
+   {
+    "rank": 5,
+    "artist": "EVERGLOW",
+    "title": "LA DI DA",
+    "url": "https://music.apple.com/se/album/la-di-da/1569744625"
+   },
+   {
+    "rank": 6,
+    "artist": "TAEYEON",
+    "title": "Starlight (feat. DEAN)",
+    "url": "https://music.apple.com/se/album/starlight-feat-dean/1127320872"
+   },
+   {
+    "rank": 7,
+    "artist": "G-DRAGON",
+    "title": "POWER",
+    "url": "https://music.apple.com/se/album/power/1794882375"
+   },
+   {
+    "rank": 8,
+    "artist": "IVE",
+    "title": "BANG BANG",
+    "url": "https://music.apple.com/se/album/bang-bang/1872627662"
+   },
+   {
+    "rank": 9,
+    "artist": "NEXZ",
+    "title": "HYPEMAN",
+    "url": "https://music.apple.com/se/album/hypeman/1890355793"
+   },
+   {
+    "rank": 10,
+    "artist": "TWS",
+    "title": "Double Take",
+    "url": "https://music.apple.com/se/album/double-take/1751362472"
+   },
+   {
+    "rank": 11,
+    "artist": "DEAN",
+    "title": "불청객",
+    "url": "https://music.apple.com/se/album/%EB%B6%88%EC%B2%AD%EA%B0%9D/1445301832"
+   },
+   {
+    "rank": 12,
+    "artist": "BIGBANG",
+    "title": "GiiiRIP",
+    "url": "https://music.apple.com/se/album/giiirip/6834436962"
+   },
+   {
+    "rank": 13,
+    "artist": "AmaLee, Dokibird, Ironmouse, Rin Penrose & THEWILDCARDCLUB",
+    "title": "Click Flick (The Wildcard Club Theme Song)",
+    "url": "https://music.apple.com/se/album/click-flick-the-wildcard-club-theme-song/6829435115"
+   },
+   {
+    "rank": 14,
+    "artist": "BOYNEXTDOOR",
+    "title": "ANIMAL",
+    "url": "https://music.apple.com/se/album/animal/6806965442"
+   },
+   {
+    "rank": 15,
+    "artist": "Sik-K",
+    "title": "STAY on FIRE (feat. DEAN)",
+    "url": "https://music.apple.com/se/album/stay-on-fire-feat-dean/1876100968"
+   },
+   {
+    "rank": 16,
+    "artist": "TRAX",
+    "title": "Tears (TRAX Version)",
+    "url": "https://music.apple.com/se/album/tears-trax-version/1077719011"
+   },
+   {
+    "rank": 17,
+    "artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI & KPop Demon Hunters Cast",
+    "title": "Golden",
+    "url": "https://music.apple.com/se/album/golden/1820264137"
+   },
+   {
+    "rank": 18,
+    "artist": "BLACKPINK",
+    "title": "How You Like That",
+    "url": "https://music.apple.com/se/album/how-you-like-that/1533894050"
+   },
+   {
+    "rank": 19,
+    "artist": "aespa",
+    "title": "Black Mamba",
+    "url": "https://music.apple.com/se/album/black-mamba/1540251303"
+   },
+   {
+    "rank": 20,
+    "artist": "TAEMIN",
+    "title": "Criminal",
+    "url": "https://music.apple.com/se/album/criminal/1530317819"
+   }
+  ],
+  "jp": [
+   {
+    "rank": 1,
+    "artist": "CODE KUNST",
+    "title": "Love is Blind (feat. Jung Kook)",
+    "url": "https://music.apple.com/jp/album/love-is-blind-feat-jung-kook/6841269747"
+   },
+   {
+    "rank": 2,
+    "artist": "BIGBANG",
+    "title": "GiiiRIP",
+    "url": "https://music.apple.com/jp/album/giiirip/6835788955"
+   },
+   {
+    "rank": 3,
+    "artist": "Stray Kids",
+    "title": "SUIATSU",
+    "url": "https://music.apple.com/jp/album/suiatsu/6829772542"
+   },
+   {
+    "rank": 4,
+    "artist": "TOMORROW X TOGETHER",
+    "title": "Sweet Dreams",
+    "url": "https://music.apple.com/jp/album/sweet-dreams/6839861676"
+   },
+   {
+    "rank": 5,
+    "artist": "BESTie",
+    "title": "Love Options",
+    "url": "https://music.apple.com/jp/album/love-options/913802950"
+   },
+   {
+    "rank": 6,
+    "artist": "ILLIT",
+    "title": "Magnetic",
+    "url": "https://music.apple.com/jp/album/magnetic/1736730528"
+   },
+   {
+    "rank": 7,
+    "artist": "HUNTR/X, EJAE, オードリー・ヌナ, REI AMI & KPop Demon Hunters Cast",
+    "title": "Golden",
+    "url": "https://music.apple.com/jp/album/golden/1820264137"
+   },
+   {
+    "rank": 8,
+    "artist": "A2O & A2O LITE",
+    "title": "NEON",
+    "url": "https://music.apple.com/jp/album/neon/6820428726"
+   },
+   {
+    "rank": 9,
+    "artist": "Seungmin",
+    "title": "FOR.EVER",
+    "url": "https://music.apple.com/jp/album/for-ever/6840845002"
+   },
+   {
+    "rank": 10,
+    "artist": "D.O.",
+    "title": "My Wish",
+    "url": "https://music.apple.com/jp/album/my-wish/6838194812"
+   },
+   {
+    "rank": 11,
+    "artist": "THE SQUAD, IVE & PUBG",
+    "title": "Renegade",
+    "url": "https://music.apple.com/jp/album/renegade/6839924896"
+   },
+   {
+    "rank": 12,
+    "artist": "BIGBANG",
+    "title": "BiiiG",
+    "url": "https://music.apple.com/jp/album/biiig/6802584715"
+   },
+   {
+    "rank": 13,
+    "artist": "CORTIS",
+    "title": "REDRED",
+    "url": "https://music.apple.com/jp/album/redred/1894146459"
+   },
+   {
+    "rank": 14,
+    "artist": "ENHYPEN",
+    "title": "I Want You",
+    "url": "https://music.apple.com/jp/album/i-want-you/6835360185"
+   },
+   {
+    "rank": 15,
+    "artist": "ROSÉ & ブルーノ・マーズ",
+    "title": "APT.",
+    "url": "https://music.apple.com/jp/album/apt/1773452219"
+   },
+   {
+    "rank": 16,
+    "artist": "PLAVE & RIIZE",
+    "title": "Lowkey",
+    "url": "https://music.apple.com/jp/album/lowkey/6837195090"
+   },
+   {
+    "rank": 17,
+    "artist": "Stray Kids",
+    "title": "CASE 143",
+    "url": "https://music.apple.com/jp/album/case-143/1647340667"
+   },
+   {
+    "rank": 18,
+    "artist": "NAYEON",
+    "title": "BABY ANGEL",
+    "url": "https://music.apple.com/jp/album/baby-angel/6830499621"
+   },
+   {
+    "rank": 19,
+    "artist": "IVE",
+    "title": "Looks Can Kill",
+    "url": "https://music.apple.com/jp/album/looks-can-kill/6818000110"
+   },
+   {
+    "rank": 20,
+    "artist": "BABYMONSTER",
+    "title": "춤 (CHOOM)",
+    "url": "https://music.apple.com/jp/album/%EC%B6%A4-choom/1895578319"
+   }
+  ],
+  "ph": [
+   {
+    "rank": 1,
+    "artist": "CODE KUNST",
+    "title": "Love is Blind (feat. Jung Kook)",
+    "url": "https://music.apple.com/ph/album/love-is-blind-feat-jung-kook/6841269747"
+   },
+   {
+    "rank": 2,
+    "artist": "EXO-KASE",
+    "title": "Waking Up The City",
+    "url": "https://music.apple.com/ph/album/waking-up-the-city/6836287402"
+   },
+   {
+    "rank": 3,
+    "artist": "Jin",
+    "title": "Nothing Without Your Love",
+    "url": "https://music.apple.com/ph/album/nothing-without-your-love/1808005214"
+   },
+   {
+    "rank": 4,
+    "artist": "D.O.",
+    "title": "Darling (English Ver.)",
+    "url": "https://music.apple.com/ph/album/darling-english-ver/6830444438"
+   },
+   {
+    "rank": 5,
+    "artist": "V",
+    "title": "Scenery",
+    "url": "https://music.apple.com/ph/album/scenery/1703132747"
+   },
+   {
+    "rank": 6,
+    "artist": "Crush",
+    "title": "seesaw (feat. IU)",
+    "url": "https://music.apple.com/ph/album/seesaw-feat-iu/6822679187"
+   },
+   {
+    "rank": 7,
+    "artist": "A2O & A2O LITE",
+    "title": "NEON",
+    "url": "https://music.apple.com/ph/album/neon/6820428726"
+   },
+   {
+    "rank": 8,
+    "artist": "D.O.",
+    "title": "My Wish",
+    "url": "https://music.apple.com/ph/album/my-wish/6838194812"
+   },
+   {
+    "rank": 9,
+    "artist": "ATEEZ",
+    "title": "BAD",
+    "url": "https://music.apple.com/ph/album/bad/6770401924"
+   },
+   {
+    "rank": 10,
+    "artist": "BTS",
+    "title": "Body to Body",
+    "url": "https://music.apple.com/ph/album/body-to-body/1868481904"
+   },
+   {
+    "rank": 11,
+    "artist": "BTS",
+    "title": "Tear",
+    "url": "https://music.apple.com/ph/album/tear/1598730614"
+   },
+   {
+    "rank": 12,
+    "artist": "SEVENTEEN",
+    "title": "Same Dream, Same Mind, Same Night",
+    "url": "https://music.apple.com/ph/album/same-dream-same-mind-same-night/1571363156"
+   },
+   {
+    "rank": 13,
+    "artist": "BTS",
+    "title": "Dynamite",
+    "url": "https://music.apple.com/ph/album/dynamite/1627573936"
+   },
+   {
+    "rank": 14,
+    "artist": "Agust D & IU",
+    "title": "People Pt.2",
+    "url": "https://music.apple.com/ph/album/people-pt-2/1680524006"
+   },
+   {
+    "rank": 15,
+    "artist": "Jung Kook",
+    "title": "Still With You",
+    "url": "https://music.apple.com/ph/album/still-with-you/1693711257"
+   },
+   {
+    "rank": 16,
+    "artist": "BTS",
+    "title": "00:00 (Zero O'Clock)",
+    "url": "https://music.apple.com/ph/album/00-00-zero-oclock/1627573936"
+   },
+   {
+    "rank": 17,
+    "artist": "BTS",
+    "title": "Burning Up (FIRE)",
+    "url": "https://music.apple.com/ph/album/burning-up-fire/1598661880"
+   },
+   {
+    "rank": 18,
+    "artist": "BTS",
+    "title": "Wishing On a Star",
+    "url": "https://music.apple.com/ph/album/wishing-on-a-star/1147102999"
+   },
+   {
+    "rank": 19,
+    "artist": "BTS",
+    "title": "Permission to Dance (Live)",
+    "url": "https://music.apple.com/ph/album/permission-to-dance-live/1823627665"
+   },
+   {
+    "rank": 20,
+    "artist": "TWICE",
+    "title": "FANCY",
+    "url": "https://music.apple.com/ph/album/fancy/1555390183"
+   }
+  ],
+  "id": [
+   {
+    "rank": 1,
+    "artist": "CODE KUNST",
+    "title": "Love is Blind (feat. Jung Kook)",
+    "url": "https://music.apple.com/id/album/love-is-blind-feat-jung-kook/6841269747"
+   },
+   {
+    "rank": 2,
+    "artist": "BIGBANG",
+    "title": "GiiiRIP",
+    "url": "https://music.apple.com/id/album/giiirip/6834436962"
+   },
+   {
+    "rank": 3,
+    "artist": "EXO-KASE",
+    "title": "Waking Up The City",
+    "url": "https://music.apple.com/id/album/waking-up-the-city/6836287402"
+   },
+   {
+    "rank": 4,
+    "artist": "TAEYEON",
+    "title": "Unspecial",
+    "url": "https://music.apple.com/id/album/unspecial/6835781570"
+   },
+   {
+    "rank": 5,
+    "artist": "D.O.",
+    "title": "My Wish",
+    "url": "https://music.apple.com/id/album/my-wish/6838194812"
+   },
+   {
+    "rank": 6,
+    "artist": "BESTie",
+    "title": "Love Options",
+    "url": "https://music.apple.com/id/album/love-options/727452822"
+   },
+   {
+    "rank": 7,
+    "artist": "BABYMONSTER",
+    "title": "DESERVE",
+    "url": "https://music.apple.com/id/album/deserve/6823611519"
+   },
+   {
+    "rank": 8,
+    "artist": "BTS",
+    "title": "Body to Body",
+    "url": "https://music.apple.com/id/album/body-to-body/1868481904"
+   },
+   {
+    "rank": 9,
+    "artist": "TREASURE",
+    "title": "SHOCK",
+    "url": "https://music.apple.com/id/album/shock/6826961052"
+   },
+   {
+    "rank": 10,
+    "artist": "ROSÉ & Bruno Mars",
+    "title": "APT.",
+    "url": "https://music.apple.com/id/album/apt/1771105914"
+   },
+   {
+    "rank": 11,
+    "artist": "BLACKPINK",
+    "title": "BOOMBAYAH",
+    "url": "https://music.apple.com/id/album/boombayah/1315917456"
+   },
+   {
+    "rank": 12,
+    "artist": "EXO-KASE",
+    "title": "Dirty On Me",
+    "url": "https://music.apple.com/id/album/dirty-on-me/6836287402"
+   },
+   {
+    "rank": 13,
+    "artist": "BIGBANG",
+    "title": "LOSER",
+    "url": "https://music.apple.com/id/album/loser/1313175579"
+   },
+   {
+    "rank": 14,
+    "artist": "G-DRAGON",
+    "title": "CROOKED",
+    "url": "https://music.apple.com/id/album/crooked/1348146514"
+   },
+   {
+    "rank": 15,
+    "artist": "JENNIE",
+    "title": "FALLEN ANGEL",
+    "url": "https://music.apple.com/id/album/fallen-angel/6804046952"
+   },
+   {
+    "rank": 16,
+    "artist": "BIGBANG",
+    "title": "LET'S NOT FALL IN LOVE",
+    "url": "https://music.apple.com/id/album/lets-not-fall-in-love/1313175579"
+   },
+   {
+    "rank": 17,
+    "artist": "BLACKPINK",
+    "title": "Forever Young",
+    "url": "https://music.apple.com/id/album/forever-young/1398185606"
+   },
+   {
+    "rank": 18,
+    "artist": "BTS",
+    "title": "DNA",
+    "url": "https://music.apple.com/id/album/dna/1598730614"
+   },
+   {
+    "rank": 19,
+    "artist": "NewJeans",
+    "title": "OMG",
+    "url": "https://music.apple.com/id/album/omg/1659513441"
+   },
+   {
+    "rank": 20,
+    "artist": "NewJeans",
+    "title": "Super Shy",
+    "url": "https://music.apple.com/id/album/super-shy/1695951888"
+   }
+  ],
+  "br": [
+   {
+    "rank": 1,
+    "artist": "CODE KUNST",
+    "title": "Love is Blind (feat. Jung Kook)",
+    "url": "https://music.apple.com/br/album/love-is-blind-feat-jung-kook/6841269747"
+   },
+   {
+    "rank": 2,
+    "artist": "Jin",
+    "title": "Nothing Without Your Love",
+    "url": "https://music.apple.com/br/album/nothing-without-your-love/1814717484"
+   },
+   {
+    "rank": 3,
+    "artist": "Jin",
+    "title": "Don’t Say You Love Me",
+    "url": "https://music.apple.com/br/album/dont-say-you-love-me/1808005214"
+   },
+   {
+    "rank": 4,
+    "artist": "BTS",
+    "title": "SWIM",
+    "url": "https://music.apple.com/br/album/swim/1868481904"
+   },
+   {
+    "rank": 5,
+    "artist": "BTS",
+    "title": "Hooligan",
+    "url": "https://music.apple.com/br/album/hooligan/1868481904"
+   },
+   {
+    "rank": 6,
+    "artist": "BTS",
+    "title": "Body to Body",
+    "url": "https://music.apple.com/br/album/body-to-body/1868481904"
+   },
+   {
+    "rank": 7,
+    "artist": "BTS",
+    "title": "Magic Shop",
+    "url": "https://music.apple.com/br/album/magic-shop/1598660934"
+   },
+   {
+    "rank": 8,
+    "artist": "A2O & A2O SOUL",
+    "title": "Dancing in the Dark",
+    "url": "https://music.apple.com/br/album/dancing-in-the-dark/6830057356"
+   },
+   {
+    "rank": 9,
+    "artist": "BTS",
+    "title": "Life Goes On",
+    "url": "https://music.apple.com/br/album/life-goes-on/1596532185"
+   },
+   {
+    "rank": 10,
+    "artist": "HWASA",
+    "title": "Good Goodbye",
+    "url": "https://music.apple.com/br/album/good-goodbye/1843518967"
+   },
+   {
+    "rank": 11,
+    "artist": "BTS",
+    "title": "Spring Day",
+    "url": "https://music.apple.com/br/album/spring-day/1596528839"
+   },
+   {
+    "rank": 12,
+    "artist": "BTS",
+    "title": "One More Night",
+    "url": "https://music.apple.com/br/album/one-more-night/1868481904"
+   },
+   {
+    "rank": 13,
+    "artist": "BTS",
+    "title": "FAKE LOVE (Rocking Vibe Mix)",
+    "url": "https://music.apple.com/br/album/fake-love-rocking-vibe-mix/1596529378"
+   },
+   {
+    "rank": 14,
+    "artist": "NewJeans",
+    "title": "Cookie",
+    "url": "https://music.apple.com/br/album/cookie/1635469682"
+   },
+   {
+    "rank": 15,
+    "artist": "Pianella Piano",
+    "title": "Heartbeat",
+    "url": "https://music.apple.com/br/album/heartbeat/1541093480"
+   },
+   {
+    "rank": 16,
+    "artist": "성훈",
+    "title": "Starry Night",
+    "url": "https://music.apple.com/br/album/starry-night/6832474257"
+   },
+   {
+    "rank": 17,
+    "artist": "BTS",
+    "title": "Into the Sun",
+    "url": "https://music.apple.com/br/album/into-the-sun/1868481904"
+   },
+   {
+    "rank": 18,
+    "artist": "KATSEYE",
+    "title": "Gabriela",
+    "url": "https://music.apple.com/br/album/gabriela/1811464270"
+   },
+   {
+    "rank": 19,
+    "artist": "Seungmin",
+    "title": "FOR.EVER",
+    "url": "https://music.apple.com/br/album/for-ever/6837196313"
+   },
+   {
+    "rank": 20,
+    "artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI & KPop Demon Hunters Cast",
+    "title": "Golden",
+    "url": "https://music.apple.com/br/album/golden/1820264137"
+   }
+  ],
+  "mx": [
+   {
+    "rank": 1,
+    "artist": "CODE KUNST",
+    "title": "Love is Blind (feat. Jung Kook)",
+    "url": "https://music.apple.com/mx/album/love-is-blind-feat-jung-kook/6841269747"
+   },
+   {
+    "rank": 2,
+    "artist": "Jin",
+    "title": "Nothing Without Your Love",
+    "url": "https://music.apple.com/mx/album/nothing-without-your-love/1814717484"
+   },
+   {
+    "rank": 3,
+    "artist": "Jin",
+    "title": "To Me, Today",
+    "url": "https://music.apple.com/mx/album/to-me-today/1814717484"
+   },
+   {
+    "rank": 4,
+    "artist": "Jin",
+    "title": "I will come to you",
+    "url": "https://music.apple.com/mx/album/i-will-come-to-you/1779983094"
+   },
+   {
+    "rank": 5,
+    "artist": "BTS",
+    "title": "SWIM",
+    "url": "https://music.apple.com/mx/album/swim/1868481904"
+   },
+   {
+    "rank": 6,
+    "artist": "Jin",
+    "title": "Don’t Say You Love Me",
+    "url": "https://music.apple.com/mx/album/dont-say-you-love-me/1814717484"
+   },
+   {
+    "rank": 7,
+    "artist": "EXO-KASE",
+    "title": "Waking Up The City",
+    "url": "https://music.apple.com/mx/album/waking-up-the-city/6836287402"
+   },
+   {
+    "rank": 8,
+    "artist": "BTS",
+    "title": "Into the Sun",
+    "url": "https://music.apple.com/mx/album/into-the-sun/1868481904"
+   },
+   {
+    "rank": 9,
+    "artist": "BTS",
+    "title": "Body to Body",
+    "url": "https://music.apple.com/mx/album/body-to-body/1868481904"
+   },
+   {
+    "rank": 10,
+    "artist": "Stray Kids",
+    "title": "Do It",
+    "url": "https://music.apple.com/mx/album/do-it/1846266203"
+   },
+   {
+    "rank": 11,
+    "artist": "BTS",
+    "title": "Like Animals",
+    "url": "https://music.apple.com/mx/album/like-animals/1868481904"
+   },
+   {
+    "rank": 12,
+    "artist": "Stray Kids",
+    "title": "DIVINE",
+    "url": "https://music.apple.com/mx/album/divine/1846266203"
+   },
+   {
+    "rank": 13,
+    "artist": "BTS",
+    "title": "House of Cards (Full Length Edition)",
+    "url": "https://music.apple.com/mx/album/house-of-cards-full-length-edition/1598661880"
+   },
+   {
+    "rank": 14,
+    "artist": "NAYEON",
+    "title": "BOY",
+    "url": "https://music.apple.com/mx/album/boy/6828812151"
+   },
+   {
+    "rank": 15,
+    "artist": "BTS",
+    "title": "Pied Piper",
+    "url": "https://music.apple.com/mx/album/pied-piper/1596529064"
+   },
+   {
+    "rank": 16,
+    "artist": "Stray Kids",
+    "title": "SUIATSU",
+    "url": "https://music.apple.com/mx/album/suiatsu/6829772542"
+   },
+   {
+    "rank": 17,
+    "artist": "BTS",
+    "title": "One More Night",
+    "url": "https://music.apple.com/mx/album/one-more-night/1868481904"
+   },
+   {
+    "rank": 18,
+    "artist": "BTS",
+    "title": "Run BTS",
+    "url": "https://music.apple.com/mx/album/run-bts/1627573936"
+   },
+   {
+    "rank": 19,
+    "artist": "Jimin",
+    "title": "Christmas Love",
+    "url": "https://music.apple.com/mx/album/christmas-love/1674610247"
+   },
+   {
+    "rank": 20,
+    "artist": "aespa",
+    "title": "KISS N TELL (English Version)",
+    "url": "https://music.apple.com/mx/album/kiss-n-tell-english-version/6837406698"
+   }
+  ],
+  "au": [
+   {
+    "rank": 1,
+    "artist": "CODE KUNST",
+    "title": "Love is Blind (feat. Jung Kook)",
+    "url": "https://music.apple.com/au/album/love-is-blind-feat-jung-kook/6841269747"
+   },
+   {
+    "rank": 2,
+    "artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI & KPop Demon Hunters Cast",
+    "title": "Golden",
+    "url": "https://music.apple.com/au/album/golden/1820264137"
+   },
+   {
+    "rank": 3,
+    "artist": "KATSEYE",
+    "title": "Gabriela",
+    "url": "https://music.apple.com/au/album/gabriela/1811464270"
+   },
+   {
+    "rank": 4,
+    "artist": "CODE KUNST",
+    "title": "Prankstar (feat. DPR IAN)",
+    "url": "https://music.apple.com/au/album/prankstar-feat-dpr-ian/6841269747"
+   },
+   {
+    "rank": 5,
+    "artist": "BTS",
+    "title": "SWIM",
+    "url": "https://music.apple.com/au/album/swim/1868481904"
+   },
+   {
+    "rank": 6,
+    "artist": "BTS",
+    "title": "Body to Body",
+    "url": "https://music.apple.com/au/album/body-to-body/1868481904"
+   },
+   {
+    "rank": 7,
+    "artist": "CODE KUNST",
+    "title": "Sink! (feat. WOODZ)",
+    "url": "https://music.apple.com/au/album/sink-feat-woodz/6841269747"
+   },
+   {
+    "rank": 8,
+    "artist": "PSY",
+    "title": "Gangnam Style",
+    "url": "https://music.apple.com/au/album/gangnam-style/1445144506"
+   },
+   {
+    "rank": 9,
+    "artist": "THE SQUAD, IVE & PUBG",
+    "title": "Renegade",
+    "url": "https://music.apple.com/au/album/renegade/6837062074"
+   },
+   {
+    "rank": 10,
+    "artist": "ROSÉ & Bruno Mars",
+    "title": "APT.",
+    "url": "https://music.apple.com/au/album/apt/1773452219"
+   },
+   {
+    "rank": 11,
+    "artist": "ILLIT",
+    "title": "You’re Under Arrest",
+    "url": "https://music.apple.com/au/album/youre-under-arrest/6818511623"
+   },
+   {
+    "rank": 12,
+    "artist": "JENNIE",
+    "title": "Power Trip",
+    "url": "https://music.apple.com/au/album/power-trip/6812476961"
+   },
+   {
+    "rank": 13,
+    "artist": "BIGBANG",
+    "title": "GiiiRIP",
+    "url": "https://music.apple.com/au/album/giiirip/6834436962"
+   },
+   {
+    "rank": 14,
+    "artist": "K/DA, League of Legends Music, i-dle & Mimi Webb",
+    "title": "FIRESTARTER (feat. Sophie Powers, MIYEON & SOYEON)",
+    "url": "https://music.apple.com/au/album/firestarter-feat-sophie-powers-miyeon-soyeon/6813196868"
+   },
+   {
+    "rank": 15,
+    "artist": "Saja Boys, Andrew Choi, Neckwav, Danny Chung, KEVIN WOO, samUIL Lee & KPop Demon Hunters Cast",
+    "title": "Soda Pop",
+    "url": "https://music.apple.com/au/album/soda-pop/1820264137"
+   },
+   {
+    "rank": 16,
+    "artist": "Saja Boys, Andrew Choi, Neckwav, Danny Chung, KEVIN WOO, samUIL Lee & KPop Demon Hunters Cast",
+    "title": "Your Idol",
+    "url": "https://music.apple.com/au/album/your-idol/1820264137"
+   },
+   {
+    "rank": 17,
+    "artist": "Seungmin",
+    "title": "FOR.EVER",
+    "url": "https://music.apple.com/au/album/for-ever/6837196313"
+   },
+   {
+    "rank": 18,
+    "artist": "BTS",
+    "title": "RUN",
+    "url": "https://music.apple.com/au/album/run/1598661880"
+   },
+   {
+    "rank": 19,
+    "artist": "BTS",
+    "title": "2.0",
+    "url": "https://music.apple.com/au/album/2-0/1868481904"
+   },
+   {
+    "rank": 20,
+    "artist": "BTS",
+    "title": "Into the Sun",
+    "url": "https://music.apple.com/au/album/into-the-sun/1868481904"
+   }
+  ],
+  "ca": [
+   {
+    "rank": 1,
+    "artist": "CODE KUNST",
+    "title": "Love is Blind (feat. Jung Kook)",
+    "url": "https://music.apple.com/ca/album/love-is-blind-feat-jung-kook/6841269747"
+   },
+   {
+    "rank": 2,
+    "artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI & KPop Demon Hunters Cast",
+    "title": "Golden",
+    "url": "https://music.apple.com/ca/album/golden/1820264137"
+   },
+   {
+    "rank": 3,
+    "artist": "CODE KUNST",
+    "title": "Eyes (feat. Crush)",
+    "url": "https://music.apple.com/ca/album/eyes-feat-crush/6841269747"
+   },
+   {
+    "rank": 4,
+    "artist": "Rumi, JINU, EJAE, Andrew Choi & KPop Demon Hunters Cast",
+    "title": "Free",
+    "url": "https://music.apple.com/ca/album/free/1820264137"
+   },
+   {
+    "rank": 5,
+    "artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI & KPop Demon Hunters Cast",
+    "title": "What It Sounds Like",
+    "url": "https://music.apple.com/ca/album/what-it-sounds-like/1820264137"
+   },
+   {
+    "rank": 6,
+    "artist": "CODE KUNST",
+    "title": "Prankstar (feat. DPR IAN)",
+    "url": "https://music.apple.com/ca/album/prankstar-feat-dpr-ian/6841269747"
+   },
+   {
+    "rank": 7,
+    "artist": "ROSÉ & Bruno Mars",
+    "title": "APT.",
+    "url": "https://music.apple.com/ca/album/apt/1773452219"
+   },
+   {
+    "rank": 8,
+    "artist": "THE SQUAD, IVE & PUBG",
+    "title": "Renegade",
+    "url": "https://music.apple.com/ca/album/renegade/6837062074"
+   },
+   {
+    "rank": 9,
+    "artist": "Stray Kids",
+    "title": "SUIATSU",
+    "url": "https://music.apple.com/ca/album/suiatsu/6829772542"
+   },
+   {
+    "rank": 10,
+    "artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI & KPop Demon Hunters Cast",
+    "title": "How It’s Done",
+    "url": "https://music.apple.com/ca/album/how-its-done/1820264137"
+   },
+   {
+    "rank": 11,
+    "artist": "HUNTR/X, EJAE, AUDREY NUNA, REI AMI & KPop Demon Hunters Cast",
+    "title": "Takedown",
+    "url": "https://music.apple.com/ca/album/takedown/1820264137"
+   },
+   {
+    "rank": 12,
+    "artist": "BTS",
+    "title": "House of Cards (Full Length Edition)",
+    "url": "https://music.apple.com/ca/album/house-of-cards-full-length-edition/1598661880"
+   },
+   {
+    "rank": 13,
+    "artist": "EXO-KASE",
+    "title": "Up & Gone",
+    "url": "https://music.apple.com/ca/album/up-gone/6836287402"
+   },
+   {
+    "rank": 14,
+    "artist": "Saja Boys, Andrew Choi, Neckwav, Danny Chung, KEVIN WOO, samUIL Lee & KPop Demon Hunters Cast",
+    "title": "Your Idol",
+    "url": "https://music.apple.com/ca/album/your-idol/1820264137"
+   },
+   {
+    "rank": 15,
+    "artist": "BTS",
+    "title": "Butter",
+    "url": "https://music.apple.com/ca/album/butter/1627573936"
+   },
+   {
+    "rank": 16,
+    "artist": "ILLIT",
+    "title": "You’re Under Arrest",
+    "url": "https://music.apple.com/ca/album/youre-under-arrest/6818511623"
+   },
+   {
+    "rank": 17,
+    "artist": "WONHO",
+    "title": "Don’t Wake Me Up!",
+    "url": "https://music.apple.com/ca/album/dont-wake-me-up/6788731749"
+   },
+   {
+    "rank": 18,
+    "artist": "ATEEZ",
+    "title": "Adrenaline",
+    "url": "https://music.apple.com/ca/album/adrenaline/1867153027"
+   },
+   {
+    "rank": 19,
+    "artist": "BTS",
+    "title": "Black Swan",
+    "url": "https://music.apple.com/ca/album/black-swan/1597017439"
+   },
+   {
+    "rank": 20,
+    "artist": "BTS",
+    "title": "Boyz with Fun",
+    "url": "https://music.apple.com/ca/album/boyz-with-fun/1596533063"
+   }
+  ]
+ }
+}

@@ -1,0 +1,135 @@
+---
+/**
+ * "K-pop charts" page: the iTunes Store K-Pop genre chart in 17 countries plus a combined global top 30.
+ * Data: src/data/kpop-charts.json, refreshed on every deploy by tools/fetch_kpop_charts.py (free Apple RSS feed, no key).
+ * Text only (rank, song, artist): no cover art. Songs link to Apple Music and to a YouTube search.
+ */
+import Base from '../layouts/Base.astro';
+import { href, type Lang } from '../i18n/ui';
+import data from '../data/kpop-charts.json';
+import groups from '../data/idol-groups.json';
+interface Props { lang: Lang }
+const { lang } = Astro.props; const en = lang !== 'ko';
+type Row = { rank?: number; artist: string; title: string; url: string; score?: number; countries?: number; best?: number };
+const d = data as any;
+const glob: Row[] = d.global ?? [];
+const countries: Record<string, Row[]> = d.countries ?? {};
+const updated = d.updated ? String(d.updated).replace('T', ' ').replace('Z', ' UTC') : '';
+const NAMES: Record<string, [string, string, string]> = {
+  us: ['🇺🇸', 'United States', '미국'], gb: ['🇬🇧', 'United Kingdom', '영국'], de: ['🇩🇪', 'Germany', '독일'], fr: ['🇫🇷', 'France', '프랑스'],
+  es: ['🇪🇸', 'Spain', '스페인'], it: ['🇮🇹', 'Italy', '이탈리아'], nl: ['🇳🇱', 'Netherlands', '네덜란드'], pl: ['🇵🇱', 'Poland', '폴란드'],
+  hu: ['🇭🇺', 'Hungary', '헝가리'], se: ['🇸🇪', 'Sweden', '스웨덴'], jp: ['🇯🇵', 'Japan', '일본'], ph: ['🇵🇭', 'Philippines', '필리핀'],
+  id: ['🇮🇩', 'Indonesia', '인도네시아'], br: ['🇧🇷', 'Brazil', '브라질'], mx: ['🇲🇽', 'Mexico', '멕시코'], au: ['🇦🇺', 'Australia', '호주'], ca: ['🇨🇦', 'Canada', '캐나다'],
+};
+const EUROPE = ['gb', 'de', 'fr', 'es', 'it', 'nl', 'pl', 'hu', 'se'];
+const order = [...EUROPE, ...Object.keys(NAMES).filter((c) => !EUROPE.includes(c))].filter((c) => countries[c]?.length);
+// Link an artist to our group guide when we have one.
+const guides: [string, string][] = [...(groups as any)['boy-groups'], ...(groups as any)['girl-groups']]
+  .filter((g: any) => g.post).map((g: any) => [String(g.name).toLowerCase(), g.post]);
+const guide = (artist: string) => {
+  const a = artist.toLowerCase();
+  const hit = guides.find(([n]) => a === n || a.startsWith(n + ' ') || a.startsWith(n + ',') || a.startsWith(n + ' &'));
+  return hit ? href(lang, `posts/${hit[1]}/`) : '';
+};
+const yt = (r: Row) => `https://www.youtube.com/results?search_query=${encodeURIComponent(`${r.artist} ${r.title} official MV`)}`;
+const L = en ? {
+  title: 'K-pop Charts Today: Top K-pop Songs in Europe and Worldwide (Auto-Updated)',
+  desc: 'Which K-pop songs are top right now in the UK, Germany, France, Hungary and 13 more countries, plus a combined global K-pop top 30. Updated automatically from the iTunes K-Pop chart.',
+  h1: 'K-pop Charts Today', lead: 'The top K-pop songs right now in 17 countries, plus a combined global top 30. Updated automatically several times a day.',
+  global: '🌍 Global K-pop Top 30', globalNote: 'Combined from the iTunes K-Pop chart in 17 countries: a song scores more the higher it ranks and the more countries it charts in.',
+  song: 'Song', artist: 'Artist', in: 'Charts in', best: 'Best', byCountry: '🗺️ By country', europe: 'Europe first, then the rest of the world.',
+  top20: 'Show top 20', empty: 'The charts are being set up. Check back soon!',
+  note: 'Source: iTunes Store K-Pop genre chart (downloads), via Apple’s public RSS feed. It is not the same as streaming charts like Spotify or Melon.',
+  updatedL: 'Updated', countriesL: 'countries',
+} : {
+  title: '오늘의 K-pop 차트: 유럽·세계 K-pop 인기곡 순위 (자동 업데이트)',
+  desc: '영국, 독일, 프랑스, 헝가리 등 17개국에서 지금 인기 있는 K-pop 노래와 국가별 순위를 합친 글로벌 K-pop TOP 30. 아이튠즈 K-Pop 차트로 자동 업데이트돼요.',
+  h1: '오늘의 K-pop 차트', lead: '17개국 K-pop 인기곡과 이를 합친 글로벌 TOP 30. 하루에도 여러 번 자동 업데이트돼요.',
+  global: '🌍 글로벌 K-pop TOP 30', globalNote: '17개국 아이튠즈 K-Pop 차트를 합산했어요. 순위가 높을수록, 더 많은 나라에서 차트인할수록 점수가 높아요.',
+  song: '곡', artist: '아티스트', in: '차트인', best: '최고', byCountry: '🗺️ 나라별 순위', europe: '유럽 먼저, 그다음 다른 나라.',
+  top20: 'TOP 20 보기', empty: '차트를 준비하고 있어요. 곧 다시 와 주세요!',
+  note: '출처: 아이튠즈 스토어 K-Pop 장르 차트(다운로드 기준), 애플 공개 RSS. 스포티파이·멜론 같은 스트리밍 차트와는 달라요.',
+  updatedL: '업데이트', countriesL: '개국',
+};
+---
+<Base lang={lang} title={L.title} description={L.desc} altPath="kpop-charts/" noindex={glob.length === 0}>
+  <h1>{L.h1}</h1>
+  <p class="lead">{L.lead}</p>
+  {glob.length === 0 && <p class="muted">{L.empty}</p>}
+  {glob.length > 0 && (
+    <section>
+      <h2>{L.global}</h2>
+      <p class="small muted">{L.globalNote}</p>
+      <ol class="chart">
+        {glob.map((r, i) => (
+          <li class={i < 3 ? 'top' : ''}>
+            <span class="rk">{i + 1}</span>
+            <span class="tt">
+              <a class="sg" href={r.url} target="_blank" rel="noopener">{r.title}</a>
+              <span class="ar">{guide(r.artist) ? <a href={guide(r.artist)}>{r.artist}</a> : r.artist}</span>
+            </span>
+            <span class="meta">{r.countries} {L.countriesL} · {L.best} #{r.best}</span>
+            <a class="yt-link" href={yt(r)} target="_blank" rel="noopener" aria-label="YouTube">▶</a>
+          </li>
+        ))}
+      </ol>
+    </section>
+  )}
+  {order.length > 0 && (
+    <section>
+      <h2>{L.byCountry}</h2>
+      <p class="small muted">{L.europe}</p>
+      <div class="cgrid">
+        {order.map((cc) => (
+          <div class="ccard">
+            <h3>{NAMES[cc][0]} {en ? NAMES[cc][1] : NAMES[cc][2]}</h3>
+            <ol class="mini">
+              {countries[cc].slice(0, 10).map((r) => (
+                <li><a href={r.url} target="_blank" rel="noopener">{r.title}</a> <span class="ar">{r.artist}</span></li>
+              ))}
+            </ol>
+            {countries[cc].length > 10 && (
+              <details>
+                <summary>{L.top20}</summary>
+                <ol class="mini" start="11">
+                  {countries[cc].slice(10, 20).map((r) => (
+                    <li><a href={r.url} target="_blank" rel="noopener">{r.title}</a> <span class="ar">{r.artist}</span></li>
+                  ))}
+                </ol>
+              </details>
+            )}
+          </div>
+        ))}
+      </div>
+    </section>
+  )}
+  <aside class="more">
+    <a href={href(lang, 'posts/kpop-concerts-europe-2027/')}>{en ? '🎤 K-pop concerts in Europe 2027' : '🎤 2027 유럽 K-pop 콘서트'}</a>
+    <a href={href(lang, 'news/')}>{en ? '📰 K-pop news' : '📰 K-pop 뉴스'}</a>
+    <a href={href(lang, 'vote/')}>{en ? '🗳️ Vote for your bias' : '🗳️ 최애 투표'}</a>
+  </aside>
+  <p class="small muted">{L.note}{updated && ` · ${L.updatedL} ${updated}`}</p>
+</Base>
+<style>
+  .lead { font-size:1.05rem; color: var(--muted); }
+  .chart { list-style:none; padding:0; margin:0; display:grid; gap:6px; }
+  .chart li { display:grid; grid-template-columns:2.2em 1fr auto auto; align-items:center; gap:10px; padding:9px 12px; border-radius:12px; background:#fff; border:1px solid var(--line); }
+  .chart li.top { border-color: var(--accent); }
+  .rk { font-weight:800; font-size:1.1rem; color: var(--accent); text-align:center; }
+  .tt { display:flex; flex-direction:column; min-width:0; }
+  .sg { font-weight:700; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; color:inherit; }
+  .ar { font-size:.85rem; color: var(--muted); }
+  .meta { font-size:.75rem; color: var(--muted); white-space:nowrap; }
+  .yt-link { font-size:.9rem; text-decoration:none; padding:4px 8px; border-radius:8px; background: var(--bg2, #f4f1ee); }
+  @media (max-width:520px) { .meta { display:none; } .chart li { grid-template-columns:2em 1fr auto; } }
+  .cgrid { display:grid; grid-template-columns:repeat(auto-fill,minmax(260px,1fr)); gap:14px; align-items:start; }
+  .ccard { border-radius:16px; background:#fff; border:1px solid var(--line); padding:12px 14px; box-shadow: var(--shadow); }
+  .ccard h3 { margin:0 0 6px; font-size:1.02rem; }
+  .mini { margin:0; padding-left:1.6em; font-size:.88rem; }
+  .mini li { margin:3px 0; }
+  .mini a { font-weight:600; color:inherit; }
+  .ccard summary { cursor:pointer; font-size:.8rem; font-weight:700; color: var(--accent); margin-top:6px; }
+  .more { margin:28px 0 12px; padding:14px 16px; border-radius:16px; background: var(--bg2, #f4f1ee); display:flex; flex-wrap:wrap; gap:10px 18px; }
+  .more a { font-weight:700; }
+  .small { font-size:.8rem; }
+</style>

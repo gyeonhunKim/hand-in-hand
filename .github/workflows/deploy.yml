@@ -58,6 +58,7 @@ jobs:
           (cd tools && python3 make_social_pack.py)  # weekly Instagram/TikTok pack at /social/
           (cd tools && python3 make_pins.py)         # 2:3 Pinterest images for /pinterest.xml
           python3 tools/fetch_news.py || true   # latest K-news headlines (links only)
+          python3 tools/fetch_kpop_charts.py || true   # K-pop charts by country (iTunes K-Pop genre RSS, no key)
           TOURAPI_KEY="${{ secrets.TOURAPI_KEY }}" TOURAPI_EN_KEY="${{ secrets.TOURAPI_EN_KEY }}" python3 tools/fetch_festivals.py || true   # festivals from KTO TourAPI
           SITE_URL="https://$DOMAIN" BASE_PATH=/ npm run build
 

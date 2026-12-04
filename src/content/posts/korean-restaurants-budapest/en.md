@@ -9,7 +9,6 @@ image: /photos/kc-kimchi-jjigae.webp
 pubDate: 2026-12-04T10:40:00Z
 sources:
   - { title: "Intravel: The Gangnam, Budapest", url: "https://intravel.net/budapest/restaurants-cafes/the-gangnam" }
-  - { title: "Wolt: The Gangnam2 Restaurant (더강남2 한식당)", url: "https://wolt.com/en/hun/budapest/restaurant/the-gangnam2-restaurant" }
   - { title: "Restaurant Guru: Happy Time, Budapest", url: "https://restaurantguru.com/Happy-Time-Budapest-2" }
   - { title: "Turul Gasztronómia: The Ryu Korean Restaurant", url: "https://www.gasztronomiaturul.eu/profile-133558-the-ryu-korean-restaurant" }
 ---
@@ -22,7 +21,6 @@ I'm a Korean living in Budapest. **Where do I go when I miss Korean food?** Here
 **What I order:** **sundubu-jjigae** (soft tofu stew), **ppyeo-haejangguk** (pork-bone soup), **jjamppong** (spicy seafood noodle soup). And the **kimchi** is the real deal, which is the first thing any Korean judges a Korean restaurant by.
 
 - **Address:** Sas utca 25, 1051 Budapest (District V, near St. Stephen's Basilica)
-- There is also **The Gangnam2** at Corvin sétány 1/b, 1082 Budapest (District VIII), which is on Wolt for delivery
 
 **Order this if:** you want *jjigae* and soups, or you're a Korean craving 해장 (hangover food) after a night out.
 

@@ -9,7 +9,6 @@ image: /photos/kc-kimchi-jjigae.webp
 pubDate: 2026-12-04T10:40:00Z
 sources:
   - { title: "Intravel: The Gangnam, Budapest", url: "https://intravel.net/budapest/restaurants-cafes/the-gangnam" }
-  - { title: "Wolt: 더강남2 한식당", url: "https://wolt.com/en/hun/budapest/restaurant/the-gangnam2-restaurant" }
   - { title: "Restaurant Guru: Happy Time, Budapest", url: "https://restaurantguru.com/Happy-Time-Budapest-2" }
   - { title: "Turul Gasztronómia: The Ryu Korean Restaurant", url: "https://www.gasztronomiaturul.eu/profile-133558-the-ryu-korean-restaurant" }
 ---
@@ -22,7 +21,6 @@ sources:
 **추천 메뉴:** **순두부찌개**, **뼈해장국**, **짬뽕**. 그리고 **김치 맛집**이에요. 한식당은 김치 맛부터 보게 되잖아요.
 
 - **주소:** Sas utca 25, 1051 Budapest (5구, 성 이슈트반 대성당 근처)
-- 8구 코르빈 쪽에 **더강남2**(Corvin sétány 1/b, 1082 Budapest)도 있고, 볼트(Wolt) 배달도 돼요
 
 **이럴 때:** 찌개·국물이 당길 때, 술 마신 다음 날 해장할 때.
 
