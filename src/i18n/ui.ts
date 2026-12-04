@@ -1,9 +1,10 @@
-export type Lang = 'en' | 'ko' | 'es' | 'id' | 'vi';
+export type Lang = 'en' | 'ko' | 'ja' | 'es' | 'id' | 'vi';
 
 /** Languages of the site. Extra languages (not en/ko) only appear once they have translated posts. */
 export const LANGS: { code: Lang; name: string; locale: string; flag: string }[] = [
   { code: 'en', name: 'English', locale: 'en-GB', flag: 'gb' },
   { code: 'ko', name: '한국어', locale: 'ko-KR', flag: 'kr' },
+  { code: 'ja', name: '日本語', locale: 'ja-JP', flag: 'jp' },
 ];
 export const EXTRA_LANGS = LANGS.filter((l) => l.code !== 'en' && l.code !== 'ko').map((l) => l.code);
 export const locale = (lang: Lang) => LANGS.find((l) => l.code === lang)?.locale ?? 'en-GB';

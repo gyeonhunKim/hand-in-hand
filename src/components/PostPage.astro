@@ -89,7 +89,7 @@ const fmt = (x: Date) => x.toLocaleDateString(locale(lang), { year: 'numeric', m
 const lastMod: Date = d.updatedDate ?? d.pubDate;
 const nowMs = (process.env.SITE_NOW ? new Date(process.env.SITE_NOW) : new Date()).getTime();
 const ageDays = Math.max(0, Math.floor((nowMs - lastMod.getTime()) / 86_400_000));
-const ago = lang === 'ko' ? (ageDays === 0 ? '오늘' : `${ageDays}일 전`) : (ageDays === 0 ? 'today' : ageDays === 1 ? 'yesterday' : `${ageDays} days ago`);
+const ago = lang === 'ja' ? (ageDays === 0 ? '今日' : `${ageDays}日前`) : lang === 'ko' ? (ageDays === 0 ? '오늘' : `${ageDays}일 전`) : (ageDays === 0 ? 'today' : ageDays === 1 ? 'yesterday' : `${ageDays} days ago`);
 const topicHref = d.series === 'idoltrip' ? href(lang, 'idol-trips/') : d.series === 'hot' ? href(lang, 'hot/') : d.series === 'local' ? href(lang, 'local/') : d.series === 'top5' ? href(lang, 'top5/') : d.series === 'europe' ? href(lang, 'from-europe/') : d.category === 'learn' ? href(lang, 'learn/') : d.category === 'dramas' ? href(lang, 'dramas/') : href(lang, `topics/${d.category}/`);
 // Card slides made by tools/make_cards.py --site (public/ig/<slug>/01.jpg …)
 const cardDir = path.join(process.cwd(), 'public', 'ig', slug);
@@ -116,12 +116,12 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [{ ...jsonLdPost, '
         <a class="cat" href={topicHref}>{d.series === 'idoltrip' ? t.topics.idoltrip : d.series === 'hot' ? t.topics.hot : d.series === 'local' ? t.topics.local : d.series === 'top5' ? t.topics.top5 : d.series === 'europe' ? t.topics.europe : t.topics[d.category as 'beauty']}</a>
         <h1>{d.title}</h1>
         <p class="muted dates">
-          {lang === 'ko' ? '작성' : 'Published'} <time datetime={d.pubDate.toISOString()}>{fmt(d.pubDate)}</time>
-          {d.updatedDate && <> · 🔄 {lang === 'ko' ? '업데이트' : 'Updated'} <time datetime={d.updatedDate.toISOString()}>{fmt(d.updatedDate)}</time></>}
+          {lang === 'ko' ? '작성' : lang === 'ja' ? '公開' : 'Published'} <time datetime={d.pubDate.toISOString()}>{fmt(d.pubDate)}</time>
+          {d.updatedDate && <> · 🔄 {lang === 'ko' ? '업데이트' : lang === 'ja' ? '更新' : 'Updated'} <time datetime={d.updatedDate.toISOString()}>{fmt(d.updatedDate)}</time></>}
           <span data-views hidden> · 👀 <b></b> {lang === 'ko' ? '조회' : 'views'}</span>
-          {ageDays <= 14 && <span class="fresh">{lang === 'ko' ? `최신 · ${ago}` : `Fresh · ${ago}`}</span>}
+          {ageDays <= 14 && <span class="fresh">{lang === 'ko' ? `최신 · ${ago}` : lang === 'ja' ? `新着 · ${ago}` : `Fresh · ${ago}`}</span>}
         </p>
-        <button type="button" class="savebtn" data-save data-u={href(lang, `posts/${slug}/`)} data-t={d.title} data-c={d.series === 'europe' ? 'europe' : d.category} data-on={lang === 'ko' ? (d.category === 'travel' ? '🧳 여행 장바구니에 담김' : '❤️ 저장됨') : (d.category === 'travel' ? '🧳 In your trip cart' : '❤️ Saved')} data-off={lang === 'ko' ? (d.category === 'travel' ? '🧳 여행 장바구니에 담기' : '🤍 저장하기') : (d.category === 'travel' ? '🧳 Add to trip cart' : '🤍 Save')} aria-pressed="false">{lang === 'ko' ? '🤍 저장하기' : '🤍 Save'}</button>
+        <button type="button" class="savebtn" data-save data-u={href(lang, `posts/${slug}/`)} data-t={d.title} data-c={d.series === 'europe' ? 'europe' : d.category} data-on={lang === 'ko' ? (d.category === 'travel' ? '🧳 여행 장바구니에 담김' : '❤️ 저장됨') : lang === 'ja' ? (d.category === 'travel' ? '🧳 旅行カートに追加済み' : '❤️ 保存済み') : (d.category === 'travel' ? '🧳 In your trip cart' : '❤️ Saved')} data-off={lang === 'ko' ? (d.category === 'travel' ? '🧳 여행 장바구니에 담기' : '🤍 저장하기') : lang === 'ja' ? (d.category === 'travel' ? '🧳 旅行カートに入れる' : '🤍 保存') : (d.category === 'travel' ? '🧳 Add to trip cart' : '🤍 Save')} aria-pressed="false">{lang === 'ko' ? '🤍 저장하기' : lang === 'ja' ? '🤍 保存' : '🤍 Save'}</button>
       </div>
     </header>
     {showHero && <img class:list={['hero-image', { wide: d.category === 'travel' }]} src={img} alt={d.title} />}
@@ -136,8 +136,8 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [{ ...jsonLdPost, '
     )}
     {toc.length >= 4 && (
       <nav class="toc" aria-label={lang !== 'ko' ? 'Contents' : '목차'}>
-        <p>{lang !== 'ko' ? 'In this guide' : '목차'}</p>
-        <ol>{toc.map((h) => <li><a href={`#${h.slug}`}>{h.text.replace(/^\d+[.)]?\s*/, '')}</a></li>)}</ol>
+        <p>{lang === 'ko' ? '목차' : lang === 'ja' ? '目次' : 'In this guide'}</p>
+        <ol>{toc.map((h) => <li><a href={`#${h.slug}`}>{h.text.replace(/^\d+[.)]\s*|^\d+\s+(?=\D)/, '')}</a></li>)}</ol>
       </nav>
     )}
     {!d.image && cards.length > 1 && (

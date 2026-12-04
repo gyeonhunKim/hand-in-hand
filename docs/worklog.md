@@ -42,6 +42,7 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - 'What the subtitles missed' episode posts (need the owner's 3–5 scene notes per episode)
 
 ## Done
+- A, 2026-12-04: Japanese (ja) added as a site language: extra-ui.json ja strings, jp flag, nav/header/post chrome in ja; first translation who-is-enhypen-ni-ki/ja.md (translated by hand, no API)
 - A, 2026-12-04: signed-in comments (no password, own edit/delete, ✓ badge; deleted with account), /me/ flashcards (10 new / review), trip cart → planner link (?d=## Donec=)
 - A, 2026-12-04: /me/ favourites (groups → their posts, vote + profile links), quiz progress + visit streak synced; client never pushes before pulling (stale device can't overwrite)
 - A, 2026-12-04: votes now need sign-in (one vote per account/item/day, network cap 300); optional email opt-in on /me/ (verified Google email, consent time, untick deletes) + /admin/ subscriber copy; header shows 게스트님/name

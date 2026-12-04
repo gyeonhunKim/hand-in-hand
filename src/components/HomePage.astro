@@ -55,7 +55,7 @@ for (const p of posts) index[href(lang, `posts/${slugOf(p)}/`)] = p.data.title;
 for (const r of await getTitles(lang)) index[href(lang, `title/${r.id.split('/')[0]}/`)] = r.data.title;
 ---
 <Base lang={lang} altPath="" jsonLd={{ '@context': 'https://schema.org', '@graph': [
-  { '@type': 'WebSite', '@id': 'https://kchingu.net/#website', url: 'https://kchingu.net/', name: 'KChingu', inLanguage: ['en', 'ko', 'es', 'id', 'vi'],
+  { '@type': 'WebSite', '@id': 'https://kchingu.net/#website', url: 'https://kchingu.net/', name: 'KChingu', inLanguage: ['en', 'ko', 'ja'],
     description: 'K-pop, Korea travel and everyday Korean, explained by a native Korean living in Europe.' },
   { '@type': 'Organization', '@id': 'https://kchingu.net/#org', name: 'KChingu', url: 'https://kchingu.net/', logo: 'https://kchingu.net/favicon.svg',
     knowsAbout: ['K-pop', 'Korea travel', 'Korean language', 'K-dramas', 'Seoul'] },

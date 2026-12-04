@@ -25,11 +25,11 @@ const ogImage = new URL(image ?? `${import.meta.env.BASE_URL}stickers/hanbok.web
 const path = Astro.url.pathname;
 const NAV_ICON: Record<string, string> = { filming: 'clapper', travel: 'plane', learn: 'flag', free: 'map', kpop: 'headphones', dramas: 'tv', top5: 'popcorn', quiz: 'camera', news: 'tv', beauty: 'lipstick', events: 'signpost', planner: 'map', europe: 'globe' };
 // The four main sections (same as the homepage doors).
-const nav: { key: string; to: string; en?: string; ko?: string }[] = [
+const nav: { key: string; to: string; en?: string; ko?: string; ja?: string }[] = [
   { key: 'travel', to: 'topics/travel/' },
-  { key: 'kpop', to: 'topics/kpop/', en: 'K-Culture', ko: 'K-컬처' },
+  { key: 'kpop', to: 'topics/kpop/', en: 'K-Culture', ko: 'K-컬처', ja: 'Kカルチャー' },
   { key: 'learn', to: 'learn/' },
-  { key: 'europe', to: 'from-europe/', en: 'My Life in Europe', ko: '나의 유럽 생활' },
+  { key: 'europe', to: 'from-europe/', en: 'My Life in Europe', ko: '나의 유럽 생활', ja: 'ヨーロッパ暮らし' },
 ];
 ---
 <!doctype html>
@@ -91,7 +91,7 @@ const nav: { key: string; to: string; en?: string; ko?: string }[] = [
             <ul class="sresults"></ul>
           </div>
         </div>
-        <a class="mebtn" href={href(lang, 'me/')} data-guest={lang !== 'ko' ? 'Guest' : '게스트님'} data-named={lang !== 'ko' ? '{n}' : '{n}님'} aria-label={lang !== 'ko' ? 'My KChingu: saved posts, trip cart, Korean progress' : '내 KChingu: 저장한 글, 여행 장바구니, 한국어 진도'}><span aria-hidden="true">👤</span><span class="mename">{lang !== 'ko' ? 'Guest' : '게스트님'}</span></a>
+        <a class="mebtn" href={href(lang, 'me/')} data-guest={lang === 'ko' ? '게스트님' : lang === 'ja' ? 'ゲスト' : 'Guest'} data-named={lang === 'ko' ? '{n}님' : lang === 'ja' ? '{n}さん' : '{n}'} aria-label={lang !== 'ko' ? 'My KChingu: saved posts, trip cart, Korean progress' : '내 KChingu: 저장한 글, 여행 장바구니, 한국어 진도'}><span aria-hidden="true">👤</span><span class="mename">{lang === 'ko' ? '게스트님' : lang === 'ja' ? 'ゲスト' : 'Guest'}</span></a>
         <details class="langs">
           <summary class="lang"><img class="flag" src={`${import.meta.env.BASE_URL}flags/${LANGS.find((l) => l.code === lang)?.flag}.svg`} alt="" width="20" height="15" />{LANGS.find((l) => l.code === lang)?.name}<span class="caret">▾</span></summary>
           <ul>{menu.map((l) => <li><a href={l.url} hreflang={l.code} class:list={{ cur: l.code === lang }}><img class="flag" src={`${import.meta.env.BASE_URL}flags/${l.flag}.svg`} alt="" width="20" height="15" loading="lazy" />{l.name}</a></li>)}</ul>
@@ -102,7 +102,7 @@ const nav: { key: string; to: string; en?: string; ko?: string }[] = [
       {nav.map((n) => {
         const to = href(navLang, n.to);
         return (
-          <a href={to} class:list={['topic', { active: path.startsWith(to) }]}><img class="sti" src={`/stickers/v2/${NAV_ICON[n.key]}.webp`} alt="" width="20" height="20" />{(lang === 'ko' ? n.ko : n.en) ?? (t.topics as any)[n.key]}</a>
+          <a href={to} class:list={['topic', { active: path.startsWith(to) }]}><img class="sti" src={`/stickers/v2/${NAV_ICON[n.key]}.webp`} alt="" width="20" height="20" />{(lang === 'ko' ? n.ko : lang === 'ja' ? n.ja : n.en) ?? (t.topics as any)[n.key]}</a>
         );
       })}
     </nav>
