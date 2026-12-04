@@ -1,4 +1,5 @@
 ---
+import { mk } from '../i18n/tr';
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import WordCard from './WordCard.astro';
@@ -7,7 +8,7 @@ import PostCard from './PostCard.astro';
 import { getPosts, listPosts } from '../lib/posts';
 import { ui, href, type Lang } from '../i18n/ui';
 interface Props { lang: Lang }
-const { lang } = Astro.props; const t = ui[lang];
+const { lang } = Astro.props; const tx = mk(lang); const t = ui[lang];
 const words = await getCollection('words');
 const levels = ['beginner', 'intermediate'] as const;
 const posts = await listPosts(lang, (d) => d.category === 'learn');
@@ -16,19 +17,19 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
 <Base lang={lang} title={t.learnTitle} description={t.learnLead} altPath="learn/">
   <section class="hero"><h1>{t.learnTitle}</h1><p class="lead">{t.learnLead}</p>
     <nav class="lq"><a href={href(lang, 'quiz/')}>📝 {t.topics.quiz}</a><a href={href(lang, 'top5/')}>🍿 Top 5</a><a href={href(lang, 'free/')}>🗺️ {t.topics.free}</a></nav></section>
-  <div class="lsearch"><input type="search" id="lsq" placeholder={lang === 'ko' ? '🔍 검색: 사랑해, 욕, 존댓말, 한글…' : lang === 'ja' ? '🔍 検索: サランヘ、スラング、ハングル、敬語…' : '🔍 Search: saranghae, slang, hangul, honorifics…'} aria-label={lang === 'ko' ? '한국어 글·단어 검색' : 'Search Korean lessons and words'} autocomplete="off" /><p class="lcount" id="lscount" aria-live="polite"></p></div>
-  {posts.length > 0 && <section class="pg" data-per="12"><div class="grid posts">{posts.map((p) => <PostCard lang={lang} post={p} seen={seenImgs} />)}</div><nav class="pager" aria-label={lang === 'ko' ? '페이지' : lang === 'ja' ? 'ページ' : 'Pages'}></nav></section>}
+  <div class="lsearch"><input type="search" id="lsq" placeholder={tx('🔍 Search: saranghae, slang, hangul, honorifics…', '🔍 검색: 사랑해, 욕, 존댓말, 한글…')} aria-label={lang === 'ko' ? '한국어 글·단어 검색' : 'Search Korean lessons and words'} autocomplete="off" /><p class="lcount" id="lscount" aria-live="polite"></p></div>
+  {posts.length > 0 && <section class="pg" data-per="12"><div class="grid posts">{posts.map((p) => <PostCard lang={lang} post={p} seen={seenImgs} />)}</div><nav class="pager" aria-label={tx('Pages', '페이지')}></nav></section>}
   {levels.map((lv) => {
     const list = words.filter((w) => w.data.level === lv);
     return list.length > 0 && (
       <section class="pg" data-per="24">
         <h2>{t.levels[lv]}</h2>
         <div class="grid">{list.map((w) => <WordCard lang={lang} word={w} />)}</div>
-        <nav class="pager" aria-label={lang === 'ko' ? '페이지' : lang === 'ja' ? 'ページ' : 'Pages'}></nav>
+        <nav class="pager" aria-label={tx('Pages', '페이지')}></nav>
       </section>
     );
   })}
-  <p class="lnone" id="lsnone" hidden>{lang === 'ko' ? '검색 결과가 없어요. 다른 단어로 찾아보세요.' : lang === 'ja' ? '見つかりませんでした。別の言葉で探してみてください。' : 'Nothing found. Try another word.'}</p>
+  <p class="lnone" id="lsnone" hidden>{tx('Nothing found. Try another word.', '검색 결과가 없어요. 다른 단어로 찾아보세요.')}</p>
   <SpeakScript />
 </Base>
 <script>
@@ -58,7 +59,7 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
     const words = norm(q?.value || '').length ? (q!.value.trim().split(/\s+/).map(norm).filter(Boolean)) : [];
     let total = 0;
     secs.forEach((s) => { const hits = s.items.filter((_, i) => words.every((w) => s.text[i].includes(w))); total += hits.length; draw(s, hits); });
-    if (count) count.textContent = words.length ? (ko ? `${total}개 찾음` : document.documentElement.lang === 'ja' ? `${total}件` : `${total} found`) : '';
+    if (count) count.textContent = words.length ? (ko ? `${total}개 찾음` : document.documentElement.lang === 'ja' ? `${total}件` : document.documentElement.lang === 'id' ? `${total} ditemukan` : `${total} found`) : '';
     if (none) none.hidden = !(words.length && total === 0);
   }
   let tm: number | undefined;

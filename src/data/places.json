@@ -10,7 +10,9 @@
     "blurbEn": "Palaces, K-pop, food and the Han River",
     "blurbKo": "고궁, K-pop, 맛집, 한강",
     "ja": "ソウル",
-    "blurbJa": "古宮、K-POP、グルメ、漢江"
+    "blurbJa": "古宮、K-POP、グルメ、漢江",
+    "id": "Seoul",
+    "blurbId": "Istana, K-pop, kuliner, dan Sungai Han"
   },
   {
     "key": "dmz",
@@ -24,7 +26,9 @@
     "blurbEn": "A day trip to the border",
     "blurbKo": "분단의 현장, 당일치기",
     "ja": "DMZ",
-    "blurbJa": "南北の境界へ日帰りで"
+    "blurbJa": "南北の境界へ日帰りで",
+    "id": "DMZ",
+    "blurbId": "Perjalanan sehari ke perbatasan"
   },
   {
     "key": "sokcho",
@@ -37,7 +41,9 @@
     "blurbEn": "Granite peaks and a seafood market",
     "blurbKo": "설악산과 수산시장",
     "ja": "束草",
-    "blurbJa": "岩山の雪岳山と海鮮市場"
+    "blurbJa": "岩山の雪岳山と海鮮市場",
+    "id": "Sokcho",
+    "blurbId": "Puncak granit dan pasar seafood"
   },
   {
     "key": "gangneung",
@@ -50,7 +56,9 @@
     "blurbEn": "Coffee street and beaches",
     "blurbKo": "커피거리와 바다",
     "ja": "江陵",
-    "blurbJa": "コーヒー通りとビーチ"
+    "blurbJa": "コーヒー通りとビーチ",
+    "id": "Gangneung",
+    "blurbId": "Jalan kopi dan pantai"
   },
   {
     "key": "jeonju",
@@ -63,7 +71,9 @@
     "blurbEn": "Hanok village and bibimbap",
     "blurbKo": "한옥마을과 비빔밥",
     "ja": "全州",
-    "blurbJa": "韓屋村とビビンバ"
+    "blurbJa": "韓屋村とビビンバ",
+    "id": "Jeonju",
+    "blurbId": "Desa hanok dan bibimbap"
   },
   {
     "key": "gyeongju",
@@ -76,7 +86,9 @@
     "blurbEn": "The thousand-year-old capital",
     "blurbKo": "천년 고도",
     "ja": "慶州",
-    "blurbJa": "千年の古都"
+    "blurbJa": "千年の古都",
+    "id": "Gyeongju",
+    "blurbId": "Ibu kota berusia seribu tahun"
   },
   {
     "key": "pohang",
@@ -89,7 +101,9 @@
     "blurbEn": "Hometown Cha-Cha-Cha's seaside village",
     "blurbKo": "갯마을 차차차의 바닷가 마을",
     "ja": "浦項（ドラマの町）",
-    "blurbJa": "『海街チャチャチャ』の海辺の村"
+    "blurbJa": "『海街チャチャチャ』の海辺の村",
+    "id": "Pohang (kota K-drama)",
+    "blurbId": "Desa tepi laut Hometown Cha-Cha-Cha"
   },
   {
     "key": "busan",
@@ -102,7 +116,9 @@
     "blurbEn": "Beaches, fish market, Gamcheon village",
     "blurbKo": "해운대, 자갈치, 감천문화마을",
     "ja": "釜山",
-    "blurbJa": "海、チャガルチ市場、甘川文化村"
+    "blurbJa": "海、チャガルチ市場、甘川文化村",
+    "id": "Busan",
+    "blurbId": "Pantai, pasar ikan, Desa Gamcheon"
   },
   {
     "key": "jeju",
@@ -116,6 +132,8 @@
     "blurbEn": "Volcanoes, black pork, tangerines",
     "blurbKo": "화산섬, 흑돼지, 귤",
     "ja": "済州島",
-    "blurbJa": "火山の島、黒豚、みかん"
+    "blurbJa": "火山の島、黒豚、みかん",
+    "id": "Pulau Jeju",
+    "blurbId": "Gunung api, babi hitam, jeruk"
   }
 ]

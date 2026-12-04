@@ -9,7 +9,7 @@ const { lang } = Astro.props; const en = lang !== 'ko'; const tx = mk(lang);
 const g = [...(groups as any)['boy-groups'], ...(groups as any)['girl-groups']];
 const top = ['BTS', 'SEVENTEEN', 'Stray Kids', 'BLACKPINK', 'aespa', 'IVE', 'TWICE', 'ENHYPEN', 'LE SSERAFIM', 'TOMORROW X TOGETHER'];
 const cfg = {
-  en, index: `/search/${tx('en', 'ko')}.json`,
+  en, index: `/search/${(lang === 'ko' ? 'ko' : 'en')}.json`,
   groups: top.map((n) => g.find((x: any) => x.name === n)).filter(Boolean).map((x: any) => ({ id: x.id, n: en ? x.name : x.ko, q: [x.name, x.ko] })),
   links: {
     myTrip: href(lang, 'my-trip/'), planner: href(lang, 'trip-planner/'), ask: href(lang, 'ask/'), vote: href(lang, 'vote/'),

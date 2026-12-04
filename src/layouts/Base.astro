@@ -36,13 +36,16 @@ const ME_T = {
   ja: { guest: 'ゲスト', named: '{n}さん', sub: 'すべての端末で同期中', subGuest: 'このブラウザにだけ保存', saved: '保存', words: '覚えた単語', streak: '連続訪問',
         q: '私の質問', c: '私の添削', answered: '回答 {n}件', ready: '完了 {n}件', none: 'まだありません', signin: 'Googleでログイン', signinNote: '無料・本名ではなくランダムなニックネーム',
         full: 'プロフィールを見る', logout: 'ログアウト', admin: '管理', label: 'マイKChingu' },
-}[lang === 'ko' ? 'ko' : lang === 'ja' ? 'ja' : 'en'];
+  id: { guest: 'Tamu', named: '{n}', sub: 'Tersinkron di semua perangkatmu', subGuest: 'Hanya tersimpan di browser ini', saved: 'Disimpan', words: 'Kata', streak: 'Hari beruntun',
+        q: 'Pertanyaanku', c: 'Koreksiku', answered: '{n} dijawab', ready: '{n} selesai', none: 'belum ada', signin: 'Masuk dengan Google', signinNote: 'Gratis · nama panggilan acak, bukan nama aslimu',
+        full: 'Lihat profilku', logout: 'Keluar', admin: 'Admin', label: 'KChingu-ku' },
+}[(lang === 'ko' || lang === 'ja' || lang === 'id' ? lang : 'en') as 'en'];
 // The four main sections (same as the homepage doors).
-const nav: { key: string; to: string; en?: string; ko?: string; ja?: string }[] = [
+const nav: { key: string; to: string; en?: string; ko?: string; ja?: string; id?: string }[] = [
   { key: 'travel', to: 'topics/travel/' },
-  { key: 'kpop', to: 'topics/kpop/', en: 'K-Culture', ko: 'K-컬처', ja: 'Kカルチャー' },
+  { key: 'kpop', to: 'topics/kpop/', en: 'K-Culture', ko: 'K-컬처', ja: 'Kカルチャー', id: 'K-Culture' },
   { key: 'learn', to: 'learn/' },
-  { key: 'europe', to: 'from-europe/', en: 'My Life in Europe', ko: '나의 유럽 생활', ja: 'ヨーロッパ暮らし' },
+  { key: 'europe', to: 'from-europe/', en: 'My Life in Europe', ko: '나의 유럽 생활', ja: 'ヨーロッパ暮らし', id: 'Hidupku di Eropa' },
 ];
 ---
 <!doctype html>
@@ -132,7 +135,7 @@ const nav: { key: string; to: string; en?: string; ko?: string; ja?: string }[] 
       {nav.map((n) => {
         const to = href(navLang, n.to);
         return (
-          <a href={to} class:list={['topic', { active: path.startsWith(to) }]}><img class="sti" src={`/stickers/v2/${NAV_ICON[n.key]}.webp`} alt="" width="20" height="20" />{(lang === 'ko' ? n.ko : lang === 'ja' ? n.ja : n.en) ?? (t.topics as any)[n.key]}</a>
+          <a href={to} class:list={['topic', { active: path.startsWith(to) }]}><img class="sti" src={`/stickers/v2/${NAV_ICON[n.key]}.webp`} alt="" width="20" height="20" />{((n as any)[lang] ?? (lang === 'en' ? undefined : n.en)) ?? (t.topics as any)[n.key]}</a>
         );
       })}
     </nav>

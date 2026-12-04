@@ -13,11 +13,11 @@ interface Props { lang: Lang }
 const { lang } = Astro.props; const en = lang !== 'ko'; const tx = mk(lang);
 type F = { id: string; title: string; addr: string; start: string; end: string; img: string; imgType?: string };
 const kogl = (t?: string) => { const n = (t ?? '').replace(/\D/g, '') || '1'; return en ? `KOGL Type ${n}` : `공공누리 제${n}유형`; };
-const list: F[] = ((data as any)[tx('en', 'ko')] ?? []) as F[];
+const list: F[] = ((data as any)[(lang === 'ko' ? 'ko' : 'en')] ?? []) as F[];
 const kst = new Date(Date.now() + 9 * 3600_000).toISOString().slice(0, 10);
 const now = list.filter((f) => f.start <= kst && f.end >= kst);
 const soon = list.filter((f) => f.start > kst);
-const fmt = (d: string) => new Date(d + 'T00:00:00Z').toLocaleDateString(tx('en-GB', 'ko-KR'), { day: 'numeric', month: 'short', timeZone: 'UTC' });
+const fmt = (d: string) => new Date(d + 'T00:00:00Z').toLocaleDateString((lang === 'ko' ? 'ko-KR' : lang === 'ja' ? 'ja-JP' : lang === 'id' ? 'id-ID' : 'en-GB'), { day: 'numeric', month: 'short', timeZone: 'UTC' });
 const range = (f: F) => (f.start === f.end ? fmt(f.start) : `${fmt(f.start)} – ${fmt(f.end)}`);
 const updated = (data as any).updated ? String((data as any).updated).slice(0, 10) : '';
 const L = en ? {

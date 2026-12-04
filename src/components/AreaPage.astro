@@ -10,7 +10,7 @@ const { lang, slug } = Astro.props; const en = lang !== 'ko'; const tx = mk(lang
 const area = slug ? AREAS.find((a) => a.slug === slug)! : undefined;
 const posts = area ? await areaPosts(area, lang) : [];
 const live = await liveAreas(lang);
-const otherLang: Lang = tx('ko', 'en');
+const otherLang: Lang = lang === 'ko' ? 'en' : 'ko';
 const inOther = !area || (await liveAreas(otherLang)).some((x) => x.area.slug === area.slug);
 const name = area ? (tx(area.en, area.ko)) : '';
 const title = area ? (en ? `${name}: guides, food, K-drama spots and where to stay` : `${name}: 가이드, 맛집, 촬영지, 숙소 모음`) : (tx('Korea by neighbourhood', '동네별로 보는 한국'));

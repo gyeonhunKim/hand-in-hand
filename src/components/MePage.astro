@@ -65,7 +65,7 @@ const T = lang === 'ja' ? JA : en ? {
 };
 ---
 <Base lang={lang} title={T.title} description={T.desc} altPath="me/">
-  <div id="me" data-lang={lang} data-t={JSON.stringify(T)} data-words={JSON.stringify(words)} data-index={`/search/${tx('en', 'ko')}.json`} data-planner={href(lang, 'trip-planner/')} data-cost={href(lang, 'my-trip/')} data-wordsurl={href(lang, 'learn/')} data-quiz={href(lang, 'quiz/')} data-wordbase={href(lang, 'learn/')} data-groups={JSON.stringify(groups)} data-films={JSON.stringify(filmMap)} data-zones={ZONES.join(',')} data-vote={href(lang, 'vote/')} data-postbase={href(lang, 'posts/')} data-resultbase={href(lang, 'correct/result/')}>
+  <div id="me" data-lang={lang} data-t={JSON.stringify(T)} data-words={JSON.stringify(words)} data-index={`/search/${(lang === 'ko' ? 'ko' : 'en')}.json`} data-planner={href(lang, 'trip-planner/')} data-cost={href(lang, 'my-trip/')} data-wordsurl={href(lang, 'learn/')} data-quiz={href(lang, 'quiz/')} data-wordbase={href(lang, 'learn/')} data-groups={JSON.stringify(groups)} data-films={JSON.stringify(filmMap)} data-zones={ZONES.join(',')} data-vote={href(lang, 'vote/')} data-postbase={href(lang, 'posts/')} data-resultbase={href(lang, 'correct/result/')}>
     <h1>{T.h1}</h1>
     <p class="lead" id="me-hi">{T.lead}</p>
 

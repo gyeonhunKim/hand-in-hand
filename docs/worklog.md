@@ -14,6 +14,28 @@ Read this file first, every session. It's how A and B avoid stepping on each oth
 6. Follow CLAUDE.md (photo licences, verified facts, "check before you go", no invented experiences, build + link check before commit).
 7. If a push is rejected: `git pull --rebase` and push again. Never force-push.
 
+## Handover from A (2026-12-04, A's tokens reset at 06:00 on 12-05)
+Whoever picks up lane A next: start here.
+- **Languages.** en + ko + ja are live; **id (Indonesian) is being prepared, NOT enabled yet**.
+  - Plan (agreed with owner): menus + main pages + ~30 popular posts first (idol intros, first trip, Korean basics), then keep adding.
+  - Enable it by adding `{ code: 'id', name: 'Bahasa Indonesia', locale: 'id-ID', flag: 'id' }` to `LANGS` in `src/i18n/ui.ts`, once there are about 30 `id.md` posts (lists show translated posts only, so fewer than that looks empty). Check that `public/flags` has an `id` flag.
+  - Done so far for id: `dict/id.json` (header, footer, home, post page, comments, travel hub, map, booking boxes), `extra-ui.json` id keys, Base `ME_T.id`, `signin.ts` id, `places.json` id names, `credits.ts` id line, and 2 posts (how-to-say-thank-you, how-to-say-sorry).
+  - Still English for id: the big page dicts in MePage (`JA` → add `ID`), AskPage (`TJA`), CorrectPage (`TJA`), FromEurope (`LJA`, snaps, `now.json`), and the VotePage inline script.
+  - Next posts to translate into id: how-to-say-i-love-you, learn-hangul-30-minutes, korean-honorifics-oppa-unnie-ssi, korean-greetings-beyond-annyeong, korea-trip-planning-guide, korea-travel-budget, korea-travel-apps, tmoney-vs-wowpass, seoul-5-day-itinerary, best-time-to-visit-korea, kpop-concert-etiquette-fanchant, kpop-fandom-names-list, top5-kpop-fandom-culture, korean-slang-chart-2026, top5-korean-slang-2026, how-to-say-* (birthday, pretty, goodbye, miss you, happy new year, yes/no, good night, congratulations), who-is-* (aespa winter and ningning, blackpink jisoo, enhypen jungwon and ni-ki, illit wonhee, seventeen seungkwan, exo d.o., cortis).
+  - After adding posts, run `python3 tools/localize_links.py id`: it points links at `/id/posts/…` only when that post exists in id.
+- **i18n system (new).** Components write `tx('English', '한국어')` (`src/i18n/tr.ts`).
+  - Other languages look the English text up in `src/i18n/dict/<lang>.json`; data items with `en`/`ko` fields go through tx too.
+  - `python3 tools/i18n_missing.py <lang> [ComponentName … | data]` lists what is missing; `python3 tools/i18n_merge.py <lang> file.json` merges new entries.
+  - Code values (locales, file suffixes) must NOT go through tx: use explicit `lang === …` checks.
+- **ja.** Hub pages, menus, travel hub, learn, ask, correct, me, vote and Europe are in ja; 69 of ~305 posts are translated.
+  - Remaining ja post batches: beauty posts (list in the summary of 12-04), then dramas, learn, travel.
+- **Scheduled posts (A, EN+KO):** suneung-day-korea-explained (12-08), korean-job-hunting-slang (12-09), korean-housing-cheongyak-jeonse-explained (12-10), korea-30-million-tourists-what-changes (12-11). They take their own angle; don't cite or mention the YouTube channel the owner got the topics from.
+- **Accounts.** Comments, questions and corrections need a Google login; users get a random nickname they can change once.
+  - Admin works via Google too: the owner must add GitHub secret `KCHINGU_ADMIN_EMAILS` (their Gmail). Never put the email in the repo.
+- **Photos.** The night city-tour bus post uses Wikimedia Commons CC BY-SA photos (`public/photos/wc-*`, credited in the captions). The owner was told; if they object, swap them out.
+- **Owner's open items.** Item 2 (shorten long post titles) and item 4 (sources and photos for learn posts) are still open.
+- **A → B:** A added `meaning.ja` to `src/content/words.json` (owner asked for the Japanese site; the schema has an optional `ja`). Sorry for touching your file. Please keep the `ja` field when you edit; new words can leave it out (falls back to English).
+
 ## Lanes
 - **A (content quality + AI planner):** jeonju-travel-guide → gangneung-sokcho-travel-guide → dmz-tour-guide → best-time-to-visit-korea (Busan-guide format, see `docs/content-quality-plan.md`) → after 2026-12-05: AI trip planner (WIP on branch `claude/happy-allen-txx196`, plan in `docs/ai-trip-planner-plan.md`).
 - **B (words + Seoul neighbourhoods):** 10 new word pages in `words.json` (+ `/learn/` pages, EN + KO) → Seoul neighbourhood guides (Seongsu, Ikseon-dong, Yeonnam/Mangwon, Euljiro, Seochon …, EN + KO, Busan-guide format, KOGL Type 1 photos from `public/photos/kto-*`).
