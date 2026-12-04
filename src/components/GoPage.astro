@@ -1,0 +1,52 @@
+---
+/**
+ * /go/: link-in-bio page for Instagram / TikTok / Pinterest / YouTube Shorts.
+ * Booking links are plain Klook/Airalo URLs; Travelpayouts Drive (Base.astro) turns them into affiliate links on this page.
+ */
+import Base from '../layouts/Base.astro';
+import { href, type Lang } from '../i18n/ui';
+interface Props { lang: Lang }
+const { lang } = Astro.props; const en = lang !== 'ko';
+const deals = [
+  ['💳', 'WOWPASS: prepaid card + T-money', 'WOWPASS 선불카드 (교통카드 겸용)', 'https://www.klook.com/en-US/activity/86208-wowpass-card-seoul/'],
+  ['📶', 'Korea eSIM (mobile data)', '한국 eSIM (데이터)', 'https://www.airalo.com/south-korea-esim'],
+  ['🚆', 'AREX airport train (Incheon ↔ Seoul Station)', '공항철도(AREX) 직통열차', 'https://www.klook.com/activity/1163-airport-to-seoul-city-center-arex-train-incheon/'],
+  ['🚄', 'KTX & KORAIL PASS', 'KTX·코레일 패스', 'https://www.klook.com/korea-rail/'],
+  ['🏨', 'Compare Seoul hotels', '서울 숙소 비교', 'https://www.klook.com/en-US/destination/c13-seoul/3-hotel/'],
+  ['🎫', 'Discover Seoul Pass (Lotte World, N Tower…)', '디스커버 서울 패스 (롯데월드·N서울타워 등)', 'https://www.klook.com/en-US/activity/3819-discover-seoul-pass-seoul/'],
+  ['👘', 'Hanbok rental near Gyeongbokgung', '경복궁 한복 대여', 'https://www.klook.com/en-CA/activity/24844-seohwa-hanbok-rental-gyeongbokgung-seoul/'],
+  ['🪖', 'DMZ tour from Seoul', '서울 출발 DMZ 투어', 'https://www.klook.com/en-US/activity/29601-dmz-tour-seoul/'],
+  ['🎟️', 'Seoul tours & day trips', '서울 투어·근교 당일치기', 'https://www.klook.com/en-US/destination/c13-seoul/1001-tours/'],
+  ['🌊', 'Busan tours & tickets', '부산 투어·입장권', 'https://www.klook.com/en-US/destination/c46-busan/1-things-to-do/'],
+  ['🏝️', 'Jeju tours & tickets', '제주 투어·입장권', 'https://www.klook.com/en-CA/destination/c20544-jeju/1-things-to-do/'],
+];
+const site = [
+  ['🎬', 'K-drama filming locations map', 'K드라마 촬영지 지도', 'filming-locations/'],
+  ['🗺️', 'Trip planner', '여행 플래너', 'trip-planner/'],
+  ['🎤', 'Global K-pop charts', '글로벌 케이팝 차트', 'kpop-charts/'],
+  ['🎉', 'Festivals in Korea now', '지금 한국 축제', 'festivals/'],
+  ['🇪🇺', 'Going from Europe', '유럽에서 출발한다면', 'from-europe/'],
+  ['📘', 'Korean PDF guides', '한국어 PDF 가이드', 'shop/'],
+];
+---
+<Base lang={lang} title={en ? 'KChingu links: Korea trip essentials' : 'KChingu 링크 모음: 한국 여행 필수템'} description={en ? 'Quick links from KChingu: WOWPASS, eSIM, airport train, KTX, hotels and tours for your Korea trip, plus filming locations and K-pop charts.' : 'KChingu 링크 모음: 한국 여행 준비물(WOWPASS, eSIM, 공항철도, KTX, 숙소, 투어)과 촬영지 지도, 케이팝 차트.'} altPath="go/">
+  <div class="go">
+    <h1>KChingu 💗</h1>
+    <p class="lead">{en ? 'Korea trips & K-culture, from a Korean living in Hungary 🇭🇺' : '헝가리 사는 한국인이 만드는 한국 여행·K컬처 🇭🇺'}</p>
+    <h2>{en ? '🧳 Korea trip essentials' : '🧳 한국 여행 필수템'}</h2>
+    <ul>{deals.map(([i, e, k, l]) => <li><a class="b" href={l} target="_blank" rel="sponsored noopener"><span>{i}</span>{en ? e : k}</a></li>)}</ul>
+    <p class="disc">{en ? 'Ad · Affiliate links: booking through them may earn us a small commission at no extra cost to you. Prices change, so check before you book.' : '광고 · 제휴 링크: 이 링크로 예약하면 추가 비용 없이 사이트에 소정의 수수료가 지급돼요. 가격은 바뀔 수 있으니 예약 전에 확인하세요.'}</p>
+    <h2>{en ? '✨ On KChingu' : '✨ KChingu에서 보기'}</h2>
+    <ul>{site.map(([i, e, k, p]) => <li><a class="b s" href={href(lang, p)}><span>{i}</span>{en ? e : k}</a></li>)}</ul>
+  </div>
+</Base>
+<style>
+  .go { max-width: 520px; margin: 0 auto; text-align: center; }
+  .lead { color: var(--muted); margin-top: -6px; }
+  h2 { font-size: 1.05rem; margin: 22px 0 8px; }
+  ul { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 10px; }
+  .b { display: flex; align-items: center; gap: 10px; padding: 13px 16px; border-radius: 14px; background: var(--text); color: #fff; font-weight: 700; text-decoration: none; text-align: left; }
+  .b.s { background: var(--card, #fff); color: var(--text); border: 1px solid var(--line); }
+  .b span { font-size: 1.2rem; }
+  .disc { font-size: .75rem; color: var(--muted); margin: 8px 0 0; }
+</style>

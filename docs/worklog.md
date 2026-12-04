@@ -42,6 +42,7 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - 'What the subtitles missed' episode posts (need the owner's 3–5 scene notes per episode)
 
 ## Done
+- A, 2026-12-04: /go/ link-in-bio page (Klook/Airalo deals via Travelpayouts Drive + site links)
 - A, 2026-12-04: varied idol/music thumbnails (10 new art-* illustrations, thumb-photos remap; cc photos for BLACKPINK/BTS/Mingyu/Wonhee posts)
 - A, 2026-12-04: post view counts (API /api/engagement returns views, EN+KO combined; header shows when >= 20)
 - A, 2026-12-04: /shop/ page + 2 paid PDFs (products/: fan-korean-phrasebook, korea-trip-survival-korean; generator tools/products/make_products.cjs; config src/data/shop.json, buyUrl empty = coming soon)
