@@ -48,9 +48,9 @@ bool IsAdmin(HttpRequest req) =>
 app.MapGet("/api/health", () => Results.Ok(new { ok = true }));
 
 // Everything shown under a post or review: reaction counts + visible comments.
-app.MapGet("/api/engagement", (string page) =>
+app.MapGet("/api/engagement", (string page, HttpRequest req) =>
     Rules.ValidPage(page) is not { } p ? Results.BadRequest() :
-    Results.Ok(new { reactions = db.ReactionCounts(p), comments = db.Comments(p), views = db.Views(p) }));
+    Results.Ok(new { reactions = db.ReactionCounts(p), comments = db.Comments(p, accounts.UserFor(req)), views = db.Views(p) }));
 
 app.MapPost("/api/reactions", (ReactionIn input, HttpContext http) =>
 {
@@ -74,6 +74,13 @@ app.MapPost("/api/comments", (CommentIn input, HttpContext http) =>
         return Results.Json(new { error = "slow" }, statusCode: 429);
     if (db.CommentsToday(voter) >= 20) return Results.Json(new { error = "limit" }, statusCode: 429);
 
+    // Signed in: no password needed, the comment belongs to the account (edit/delete while signed in).
+    if (accounts.UserFor(http.Request) is { } uid)
+    {
+        lastComment[voter] = DateTime.UtcNow;
+        var display = string.IsNullOrWhiteSpace(input.Name) ? Rules.CleanName(accounts.NameOf(uid)) : name;
+        return Results.Ok(db.AddComment(p, display, text, voter, null, uid));
+    }
     var password = (input.Password ?? "").Trim();
     if (password.Length is < 4 or > 64) return Results.BadRequest(new { error = "password" });  // 4–64 characters, required
 
@@ -88,7 +95,7 @@ app.MapPost("/api/comments/{id:long}/edit", (long id, CommentEdit input, HttpCon
     var text = (input.Text ?? "").Trim();
     if (text.Length is < 2 or > 1000) return Results.BadRequest(new { error = "length" });
     if (Regex.Matches(text, @"https?://|www\.", RegexOptions.IgnoreCase).Count > 1) return Results.BadRequest(new { error = "links" });
-    if (!db.CheckPassword(id, input.Password)) return Results.Json(new { error = "wrongpw" }, statusCode: 403);
+    if (!db.IsOwner(id, accounts.UserFor(http.Request)) && !db.CheckPassword(id, input.Password)) return Results.Json(new { error = "wrongpw" }, statusCode: 403);
     db.EditComment(id, text);
     return Results.Ok(new { ok = true, text });
 });
@@ -96,7 +103,7 @@ app.MapPost("/api/comments/{id:long}/edit", (long id, CommentEdit input, HttpCon
 app.MapPost("/api/comments/{id:long}/delete", (long id, CommentEdit input, HttpContext http) =>
 {
     if (TooManyTries(Voter(http))) return Results.Json(new { error = "tries" }, statusCode: 429);
-    if (!db.CheckPassword(id, input.Password)) return Results.Json(new { error = "wrongpw" }, statusCode: 403);
+    if (!db.IsOwner(id, accounts.UserFor(http.Request)) && !db.CheckPassword(id, input.Password)) return Results.Json(new { error = "wrongpw" }, statusCode: 403);
     db.DeleteComment(id);
     return Results.Ok(new { ok = true });
 });
@@ -299,7 +306,7 @@ record VoteIn(string Board, string? Item);
 record HitIn(string? Path, string? Ref, string? Utm);
 record CommentIn(string Page, string? Name, string? Text, string? Website, string? Password);
 record CommentEdit(string? Password, string? Text);
-record CommentOut(long Id, string Name, string Text, DateTime CreatedAt, bool Editable, bool Edited);
+record CommentOut(long Id, string Name, string Text, DateTime CreatedAt, bool Editable, bool Edited, bool Member = false, bool Mine = false);
 record AdminComment(long Id, string Page, string Name, string Text, DateTime CreatedAt, bool Hidden);
 record PopularOut(string Page, long Score, long Reactions, long Comments);
 
@@ -367,6 +374,7 @@ sealed class Db
         var cols = Query("PRAGMA table_info(comments)", r => r.GetString(1)).ToHashSet();
         if (!cols.Contains("pw_hash")) Exec("ALTER TABLE comments ADD COLUMN pw_hash TEXT");
         if (!cols.Contains("edited_at")) Exec("ALTER TABLE comments ADD COLUMN edited_at TEXT");
+        if (!cols.Contains("user_id")) Exec("ALTER TABLE comments ADD COLUMN user_id TEXT");
         // Page views per visitor code (today only) and views dropped from heavy visitors (likely bots).
         if (!Query("PRAGMA table_info(visitors)", r => r.GetString(1)).Contains("views")) Exec("ALTER TABLE visitors ADD COLUMN views INTEGER NOT NULL DEFAULT 0");
         if (!Query("PRAGMA table_info(daily)", r => r.GetString(1)).Contains("dropped")) Exec("ALTER TABLE daily ADD COLUMN dropped INTEGER NOT NULL DEFAULT 0");
@@ -431,20 +439,24 @@ sealed class Db
         Exec("INSERT OR IGNORE INTO reactions(page, kind, voter, created_at) VALUES($p,$k,$v,$t)",
             ("$p", page), ("$k", kind), ("$v", voter), ("$t", DateTime.UtcNow.ToString("O")));
 
-    public List<CommentOut> Comments(string page) =>
-        Query("SELECT id, name, text, created_at, pw_hash IS NOT NULL, edited_at IS NOT NULL FROM comments WHERE page=$p AND hidden=0 ORDER BY created_at LIMIT 500",
-            r => new CommentOut(r.GetInt64(0), r.GetString(1), r.GetString(2), When(r, 3), r.GetBoolean(4), r.GetBoolean(5)), ("$p", page));
+    public List<CommentOut> Comments(string page, string? uid = null) =>
+        Query("SELECT id, name, text, created_at, pw_hash IS NOT NULL OR user_id IS NOT NULL, edited_at IS NOT NULL, user_id FROM comments WHERE page=$p AND hidden=0 ORDER BY created_at LIMIT 500",
+            r => new CommentOut(r.GetInt64(0), r.GetString(1), r.GetString(2), When(r, 3), r.GetBoolean(4), r.GetBoolean(5),
+                !r.IsDBNull(6), uid is not null && !r.IsDBNull(6) && r.GetString(6) == uid), ("$p", page));
+
+    public bool IsOwner(long id, string? uid) => uid is not null &&
+        Query("SELECT 1 FROM comments WHERE id=$id AND hidden=0 AND user_id=$u", r => 1, ("$id", id), ("$u", uid)).Count == 1;
 
     public long CommentsToday(string voter) =>
         Query("SELECT COUNT(*) FROM comments WHERE voter=$v AND created_at >= $since", r => r.GetInt64(0),
             ("$v", voter), ("$since", DateTime.UtcNow.AddDays(-1).ToString("O")))[0];
 
-    public CommentOut AddComment(string page, string name, string text, string voter, string? pwHash)
+    public CommentOut AddComment(string page, string name, string text, string voter, string? pwHash, string? uid = null)
     {
         var now = DateTime.UtcNow;
-        var id = Query("INSERT INTO comments(page, name, text, voter, created_at, pw_hash) VALUES($p,$n,$x,$v,$t,$h) RETURNING id", r => r.GetInt64(0),
-            ("$p", page), ("$n", name), ("$x", text), ("$v", voter), ("$t", now.ToString("O")), ("$h", (object?)pwHash ?? DBNull.Value))[0];
-        return new CommentOut(id, name, text, now, pwHash is not null, false);
+        var id = Query("INSERT INTO comments(page, name, text, voter, created_at, pw_hash, user_id) VALUES($p,$n,$x,$v,$t,$h,$u) RETURNING id", r => r.GetInt64(0),
+            ("$p", page), ("$n", name), ("$x", text), ("$v", voter), ("$t", now.ToString("O")), ("$h", (object?)pwHash ?? DBNull.Value), ("$u", (object?)uid ?? DBNull.Value))[0];
+        return new CommentOut(id, name, text, now, pwHash is not null || uid is not null, false, uid is not null, uid is not null);
     }
 
     public bool CheckPassword(long id, string? password)

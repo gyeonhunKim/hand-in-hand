@@ -9,7 +9,7 @@ const { lang } = Astro.props; const t = ui[lang];
 const kinds = [['heart', '❤️'], ['laugh', '😂'], ['useful', '💡']] as const;
 ---
 <section class="engage" data-engage data-errors={JSON.stringify(t.commentErrors)} data-locale={locale(lang)}
-  data-labels={JSON.stringify({ edit: t.editBtn, del: t.deleteBtn, save: t.save, cancel: t.cancel, confirmDelete: t.confirmDelete, edited: t.edited, password: t.password })}>
+  data-signed={lang !== 'ko' ? 'signed in: no password needed' : '로그인됨: 비밀번호 없이 작성·수정할 수 있어요'} data-labels={JSON.stringify({ edit: t.editBtn, del: t.deleteBtn, save: t.save, cancel: t.cancel, confirmDelete: t.confirmDelete, edited: t.edited, password: t.password })}>
   <div class="reactions">
     {kinds.map(([k, e]) => (
       <button type="button" class="react" data-kind={k} aria-pressed="false">
@@ -39,7 +39,10 @@ const kinds = [['heart', '❤️'], ['laugh', '😂'], ['useful', '💡']] as co
 </section>
 
 <script>
+  import { token, userName } from '../lib/me-client';
   const MINE = 'kchingu-reactions';
+  // Signed in (My KChingu): comments need no password and can be edited/deleted while signed in.
+  const tok = token(); const AUTH: Record<string, string> = tok ? { Authorization: `Bearer ${tok}` } : {};
   document.querySelectorAll<HTMLElement>('[data-engage]').forEach((root) => {
     const page = location.pathname.endsWith('/') ? location.pathname : location.pathname + '/';
     const errors = JSON.parse(root.dataset.errors!);
@@ -60,16 +63,17 @@ const kinds = [['heart', '❤️'], ['laugh', '😂'], ['useful', '💡']] as co
     };
     const refreshCount = () => { ccount.textContent = String(list.children.length); empty.hidden = list.children.length > 0; };
 
-    type C = { id: number; name: string; text: string; createdAt: string; editable: boolean; edited: boolean };
+    type C = { id: number; name: string; text: string; createdAt: string; editable: boolean; edited: boolean; member?: boolean; mine?: boolean };
     const addComment = (c: C) => {
       const li = el('li');
       const head = el('div', 'chead');
       const when = el('span', 'muted', fmt.format(new Date(c.createdAt)) + (c.edited ? ` · ${L.edited}` : ''));
-      head.append(el('strong', '', c.name), when);
+      const who = el('strong', '', c.name); if (c.member) who.append(el('span', 'member', ' ✓'));
+      head.append(who, when);
       const body = el('p', '', c.text);   // plain text only
       li.append(head, body);
 
-      if (c.editable) {
+      if (c.mine || (c.editable && !c.member)) {
         const tools = el('div', 'ctools');
         const editBtn = el('button', 'link', L.edit); const delBtn = el('button', 'link', L.del);
         editBtn.type = delBtn.type = 'button';
@@ -85,13 +89,14 @@ const kinds = [['heart', '❤️'], ['laugh', '😂'], ['useful', '💡']] as co
           const no = el('button', 'link', L.cancel); no.type = 'button';
           const msg = el('p', 'status');
           if (mode === 'edit') panel.append(area);
-          panel.append(pw, el('div', 'row'), msg); panel.querySelector('.row')!.append(no, ok);
-          li.append(panel); pw.focus();
+          if (!c.mine) panel.append(pw);
+          panel.append(el('div', 'row'), msg); panel.querySelector('.row')!.append(no, ok);
+          li.append(panel); (c.mine ? area : pw).focus();
           no.onclick = () => panel.remove();
           ok.onclick = async () => {
             ok.disabled = true; msg.textContent = '';
             try {
-              const r = await fetch(`/api/comments/${c.id}/${mode}`, { method: 'POST', headers: { 'content-type': 'application/json' },
+              const r = await fetch(`/api/comments/${c.id}/${mode}`, { method: 'POST', headers: { 'content-type': 'application/json', ...AUTH },
                 body: JSON.stringify({ password: pw.value, text: area.value }) });
               const d = await r.json().catch(() => ({}));
               if (r.ok && mode === 'edit') { body.textContent = d.text; when.textContent = fmt.format(new Date(c.createdAt)) + ` · ${L.edited}`; panel.remove(); }
@@ -106,7 +111,7 @@ const kinds = [['heart', '❤️'], ['laugh', '😂'], ['useful', '💡']] as co
       list.append(li); refreshCount();
     };
 
-    fetch(`/api/engagement?page=${encodeURIComponent(page)}`).then((r) => r.ok ? r.json() : null).then((d) => {
+    fetch(`/api/engagement?page=${encodeURIComponent(page)}`, { headers: AUTH }).then((r) => r.ok ? r.json() : null).then((d) => {
       if (!d) return;
       setCounts(d.reactions); d.comments.forEach(addComment);
       // View count in the post header: shown as soon as there is at least one view.
@@ -127,13 +132,18 @@ const kinds = [['heart', '❤️'], ['laugh', '😂'], ['useful', '💡']] as co
     }));
 
     const form = root.querySelector<HTMLFormElement>('[data-form]')!;
+    if (tok) {
+      const pwIn = form.querySelector<HTMLInputElement>('input[name=password]')!; pwIn.required = false; pwIn.hidden = true;
+      const nm = form.querySelector<HTMLInputElement>('input[name=name]')!; nm.placeholder = userName() || nm.placeholder;
+      const note = el('p', 'signed', `✓ ${userName() || ''} · ${root.dataset.signed}`); form.prepend(note);
+    }
     const status = root.querySelector<HTMLElement>('[data-status]')!;
     form.addEventListener('submit', async (e) => {
       e.preventDefault();
       const f = new FormData(form);
       const btn = form.querySelector('button')!; btn.disabled = true; status.textContent = '';
       try {
-        const r = await fetch('/api/comments', { method: 'POST', headers: { 'content-type': 'application/json' },
+        const r = await fetch('/api/comments', { method: 'POST', headers: { 'content-type': 'application/json', ...AUTH },
           body: JSON.stringify({ page, name: f.get('name'), text: f.get('text'), website: f.get('website'), password: f.get('password') }) });
         const d = await r.json().catch(() => ({}));
         if (r.ok && d.id) { addComment(d); form.reset(); }
@@ -176,4 +186,7 @@ const kinds = [['heart', '❤️'], ['laugh', '😂'], ['useful', '💡']] as co
   .status { color: #c0392b; margin: 0; min-height: 1em; }
   .empty { display:flex; align-items:center; gap:10px; }
   .empty img { width:54px; height:auto; }
+  :global(.member) { color:#1f9d55; font-size:.85em; }
+  :global(.signed) { margin:0 0 8px; font-size:.85rem; color:#1f9d55; font-weight:700; }
+  input[hidden] { display:none !important; }
 </style>

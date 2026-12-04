@@ -113,6 +113,8 @@ sealed class AccountStore
         return uid;
     }
 
+    public string NameOf(string uid) => Scalar<string>("SELECT name FROM users WHERE id = $u", ("$u", uid)) ?? "friend";
+
     public object? Me(string uid)
     {
         using var c = Open(); using var cmd = c.CreateCommand();
@@ -150,7 +152,8 @@ sealed class AccountStore
         if (h.StartsWith("Bearer ")) Exec("DELETE FROM sessions WHERE token_hash = $h", ("$h", Sha(h[7..].Trim())));
     }
 
-    public void Delete(string uid) => Exec("DELETE FROM sessions WHERE user_id = $u; DELETE FROM users WHERE id = $u", ("$u", uid));
+    // Comments written while signed in are deleted with the account (they are personal data).
+    public void Delete(string uid) => Exec("DELETE FROM sessions WHERE user_id = $u; DELETE FROM users WHERE id = $u; DELETE FROM comments WHERE user_id = $u", ("$u", uid));
 }
 
 static class AccountEndpoints
