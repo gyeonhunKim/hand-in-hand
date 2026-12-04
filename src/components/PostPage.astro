@@ -90,7 +90,7 @@ const lastMod: Date = d.updatedDate ?? d.pubDate;
 const nowMs = (process.env.SITE_NOW ? new Date(process.env.SITE_NOW) : new Date()).getTime();
 const ageDays = Math.max(0, Math.floor((nowMs - lastMod.getTime()) / 86_400_000));
 const ago = lang === 'ko' ? (ageDays === 0 ? '오늘' : `${ageDays}일 전`) : (ageDays === 0 ? 'today' : ageDays === 1 ? 'yesterday' : `${ageDays} days ago`);
-const topicHref = d.series === 'hot' ? href(lang, 'hot/') : d.series === 'local' ? href(lang, 'local/') : d.series === 'top5' ? href(lang, 'top5/') : d.series === 'europe' ? href(lang, 'from-europe/') : d.category === 'learn' ? href(lang, 'learn/') : d.category === 'dramas' ? href(lang, 'dramas/') : href(lang, `topics/${d.category}/`);
+const topicHref = d.series === 'idoltrip' ? href(lang, 'idol-trips/') : d.series === 'hot' ? href(lang, 'hot/') : d.series === 'local' ? href(lang, 'local/') : d.series === 'top5' ? href(lang, 'top5/') : d.series === 'europe' ? href(lang, 'from-europe/') : d.category === 'learn' ? href(lang, 'learn/') : d.category === 'dramas' ? href(lang, 'dramas/') : href(lang, `topics/${d.category}/`);
 // Card slides made by tools/make_cards.py --site (public/ig/<slug>/01.jpg …)
 const cardDir = path.join(process.cwd(), 'public', 'ig', slug);
 const cards = fs.existsSync(cardDir) ? fs.readdirSync(cardDir).filter((f) => f.endsWith('.jpg')).sort() : [];
@@ -99,7 +99,7 @@ const areasHere = (lang === 'en' || lang === 'ko') && d.series !== 'europe' ? aw
 const _url = new URL(href(lang, `posts/${slug}/`), Astro.site!).href;
 const crumbs = { '@type': 'BreadcrumbList', itemListElement: [
   { '@type': 'ListItem', position: 1, name: SITE_NAME, item: new URL(href(lang, ''), Astro.site!).href },
-  { '@type': 'ListItem', position: 2, name: d.series === 'hot' ? t.topics.hot : d.series === 'local' ? t.topics.local : d.series === 'top5' ? t.topics.top5 : d.series === 'europe' ? t.topics.europe : t.topics[d.category as 'beauty'], item: new URL(topicHref, Astro.site!).href },
+  { '@type': 'ListItem', position: 2, name: d.series === 'idoltrip' ? t.topics.idoltrip : d.series === 'hot' ? t.topics.hot : d.series === 'local' ? t.topics.local : d.series === 'top5' ? t.topics.top5 : d.series === 'europe' ? t.topics.europe : t.topics[d.category as 'beauty'], item: new URL(topicHref, Astro.site!).href },
   { '@type': 'ListItem', position: 3, name: d.title } ] };
 const jsonLdPost = {
   '@context': 'https://schema.org', '@type': 'BlogPosting', headline: d.title, description: d.description,
@@ -113,7 +113,7 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [{ ...jsonLdPost, '
   <article class="post">
     <header class={`phead ${d.category}`}>
       <div>
-        <a class="cat" href={topicHref}>{d.series === 'hot' ? t.topics.hot : d.series === 'local' ? t.topics.local : d.series === 'top5' ? t.topics.top5 : d.series === 'europe' ? t.topics.europe : t.topics[d.category as 'beauty']}</a>
+        <a class="cat" href={topicHref}>{d.series === 'idoltrip' ? t.topics.idoltrip : d.series === 'hot' ? t.topics.hot : d.series === 'local' ? t.topics.local : d.series === 'top5' ? t.topics.top5 : d.series === 'europe' ? t.topics.europe : t.topics[d.category as 'beauty']}</a>
         <h1>{d.title}</h1>
         <p class="muted dates">
           {lang === 'ko' ? '작성' : 'Published'} <time datetime={d.pubDate.toISOString()}>{fmt(d.pubDate)}</time>

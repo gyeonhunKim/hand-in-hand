@@ -40,7 +40,7 @@ for (const p of posts) { if (latest.length >= 4) break; if (shown.has(p)) contin
 const shelf = (f: (p: any) => boolean, n: number) => { const out = posts.filter((p: any) => !shown.has(p) && f(p)).slice(0, n); out.forEach((p: any) => shown.add(p)); return out; };
 // Our series: a small row of links, so returning readers find each series.
 const seriesDefs = [
-  { s: 'hot', icon: '🔥', to: 'hot/' }, { s: 'top5', icon: '🏆', to: 'top5/' }, { s: 'local', icon: '🧭', to: 'local/' }, { s: 'europe', icon: '🌍', to: 'from-europe/' },
+  { s: 'idoltrip', icon: '🎒', to: 'idol-trips/' }, { s: 'hot', icon: '🔥', to: 'hot/' }, { s: 'top5', icon: '🏆', to: 'top5/' }, { s: 'local', icon: '🧭', to: 'local/' }, { s: 'europe', icon: '🌍', to: 'from-europe/' },
 ];
 const seriesRow = seriesDefs.map((x) => { const list = posts.filter((p: any) => p.data.series === x.s); return { ...x, n: list.length, name: t.topics[x.s as 'top5'], last: list[0]?.data.title ?? '' }; }).filter((x) => x.n);
 const shelves = [
