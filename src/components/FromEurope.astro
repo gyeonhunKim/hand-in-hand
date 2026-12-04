@@ -130,11 +130,6 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
     <h2>{J('✍️ Stories from Europe', '✍️ 유럽 이야기', '✍️ ヨーロッパのお話')}</h2>
     <div class="grid">{stories.map((p: any) => <PostCard lang={lang} post={p} seen={seenImgs} />)}</div>
   </section>}
-  <section>
-    <h2>{J('📷 Snapshots', '📷 일상 사진', '📷 日常の写真')}</h2>
-    <div class="me-snaps">{snaps.map(([f, e0, k0, j0]) => { const e = ja ? j0 : e0, k = ja ? j0 : k0; return ( <figure><button type="button" class="snap-open" aria-label={en ? `Enlarge: ${e}` : `크게 보기: ${k}`}><img src={`/photos/kc-${f}.webp`} alt={en ? e : k} loading="lazy" decoding="async" /></button><figcaption>{en ? e : k}</figcaption></figure>); })}</div>
-    <dialog class="snap-box" aria-label={J('Photo', '사진', '写真')}><img alt="" /><p></p><button type="button" class="snap-x" aria-label={J('Close', '닫기', '閉じる')}>✕</button></dialog>
-  </section>
 
   <Support lang={lang} compact />
 
@@ -164,6 +159,12 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
   {more.length > 0 && <section><h2>{L.more}</h2><ul class="fe-more">{more.map((m) => <li><a href={m.href}>{m.label} →</a></li>)}</ul></section>}
   <p class="muted small">{J('Flight and entry information comes from news reports and changes often. Always check the airline and k-eta.go.kr before booking.', '항공편과 입국 정보는 보도를 바탕으로 했고 자주 바뀌어요. 예약 전에 항공사와 k-eta.go.kr을 꼭 확인하세요.', '航空便と入国の情報は報道に基づくもので、よく変わります。予約前に必ず航空会社とk-eta.go.krで確認してください。')}</p>
   </details>
+
+  <section class="me-appendix">
+    <h2>{J('📷 Appendix: everyday snapshots', '📷 부록: 일상 사진', '📷 おまけ：日常の写真')}</h2>
+    <div class="me-snaps">{snaps.map(([f, e0, k0, j0]) => { const e = ja ? j0 : e0, k = ja ? j0 : k0; return ( <figure><button type="button" class="snap-open" aria-label={en ? `Enlarge: ${e}` : `크게 보기: ${k}`}><img src={`/photos/kc-${f}.webp`} alt={en ? e : k} loading="lazy" decoding="async" /></button><figcaption>{en ? e : k}</figcaption></figure>); })}</div>
+    <dialog class="snap-box" aria-label={J('Photo', '사진', '写真')}><img alt="" /><p></p><button type="button" class="snap-x" aria-label={J('Close', '닫기', '閉じる')}>✕</button></dialog>
+  </section>
   <script is:inline>if (location.hash === '#travel') { const d = document.getElementById('travel'); if (d) { d.open = true; d.scrollIntoView(); } }</script>
 </Base>
 
@@ -213,6 +214,8 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
   .me-now { padding:14px 18px; border-radius:18px; background:#fff8e1; border:1px solid #f3dd96; }
   .me-now h2 { margin:0 0 6px; font-size:1.1rem; } .me-now ul { list-style:none; margin:0; padding:0; font-size:1.08rem; font-weight:700; } .me-now li { margin:4px 0; }
   .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(260px,1fr)); gap:16px; }
+  .me-appendix { margin-top: 40px; padding-top: 18px; border-top: 1px dashed var(--line); }
+  .me-appendix h2 { font-size: 1.1rem; color: var(--muted); }
   .me-snaps { display:grid; grid-template-columns:repeat(auto-fill,minmax(105px,1fr)); gap:8px; }
   .me-snaps figure { margin:0; } .me-snaps img { width:100%; aspect-ratio:1; object-fit:cover; border-radius:14px; display:block; }
   .me-snaps figcaption { font-size:.8rem; color:var(--muted); margin-top:4px; }

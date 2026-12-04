@@ -42,6 +42,7 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - 'What the subtitles missed' episode posts (need the owner's 3–5 scene notes per episode)
 
 ## Done
+- A, 2026-12-04: scheduled hot posts (EN/KO): suneung-day-korea-explained (12-08), korean-job-hunting-slang (12-09), korean-housing-cheongyak-jeonse-explained (12-10), korea-30-million-tourists-what-changes (12-11). Europe page: snapshots moved to the bottom as an appendix.
 - A, 2026-12-04: travel hub: map first (Incheon Airport ✈ marker on KoreaMap), destinations, start here, compact tools grid, guides list 12 + "show more"; night bus post photos (Wikimedia CC BY-SA, files wc-*).
 - A, 2026-12-04: ja hub pages (home, learn, hot, idol-trips, from-europe, me, vote), ja-only lists, Japanese strings for Europe/My page/vote/learn; Europe page: stories above snapshots.
 - A, 2026-12-04: Home below the doors = the same 4 numbered sections in door order (01 travel + trip CTA, 02 K-culture + vote + K-beauty minis, 03 Korean, 04 Europe), 3 cards + 3 compact each; series row last.
