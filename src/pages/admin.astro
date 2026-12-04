@@ -43,12 +43,25 @@
 <body>
   <h1>KChingu admin</h1>
   <section id="stats" class="dash" hidden>
-    <div class="tabs" id="range"><button data-d="7">7 days</button><button data-d="30" aria-pressed="true">30 days</button><button data-d="90">90 days</button></div>
+    <div class="tabs" id="range"><button data-d="7">7 days</button><button data-d="30" aria-pressed="true">30 days</button><button data-d="90">90 days</button><button data-d="180">6 months</button><button data-d="365">1 year</button></div>
     <div class="row" id="tiles"></div>
     <div class="card"><h3>Daily visitors and page views</h3>
       <div class="legend"><span><i style="background:var(--s2)"></i>Visitors</span><span><i style="background:var(--s1)"></i>Page views</span></div>
       <div class="chart" id="trend"></div>
       <details><summary>Show as table</summary><div id="trendTable"></div></details>
+    </div>
+    <div class="card" style="margin-top:12px"><h3>Where visitors come from, over time <small>(arrivals from outside; clicks inside the site not counted)</small></h3>
+      <div class="tabs" id="gran"><button data-g="day">Day</button><button data-g="week" aria-pressed="true">Week</button><button data-g="month">Month</button>
+        <label style="margin-left:10px;font-size:.82rem;color:var(--muted)"><input type="checkbox" id="pct" /> show as %</label></div>
+      <div class="legend" id="srcLegend" style="flex-wrap:wrap;margin-top:8px"></div>
+      <div class="chart" id="srcChart"></div>
+      <div id="srcMix"></div>
+      <details><summary>Show as table</summary><div id="srcTable"></div></details>
+    </div>
+    <div class="grid2" style="margin-top:12px">
+      <div class="card"><h3>Which pages each source brings</h3><div class="tabs" id="landTabs"></div><ul class="bars" id="landList" style="margin-top:8px"></ul>
+        <p class="note">The first page people open when they arrive from that source. Use it to see what Google, social or AI send you.</p></div>
+      <div class="card"><h3>Rising and falling pages <small>(vs previous period)</small></h3><ul class="bars" id="rising"></ul></div>
     </div>
     <div class="grid2" style="margin-top:12px">
       <div class="card"><h3>Where visitors come from</h3><ul class="bars" id="groups"></ul>
@@ -159,7 +172,75 @@
       const sec = {}; const name = (p) => { const q = p.replace(/^\/ko(?=\/|$)/, '') || '/'; if (q === '/' ) return 'Home'; const m = q.split('/')[1]; return { posts: 'Articles', topics: 'Topic pages', free: 'Free downloads', quiz: 'Daily quiz', news: 'News', learn: 'Learn', top5: 'Top 5', dramas: 'Dramas', events: 'Events', correct: 'Corrections' }[m] || m; };
       for (const p of s.pages) sec[name(p.path)] = (sec[name(p.path)] || 0) + p.views;
       bars(document.getElementById('sections'), Object.entries(sec).sort((a, b) => b[1] - a[1]).map(([k, v]) => ({ k, v })), 0);
+      lastStats = s; lastTitles = t; sources(); landingsView(); risingView();
     }
+    // ---- Direction views ----
+    let lastStats = null, lastTitles = {}, gran = 'week', landGroup = null;
+    const COLORS = { 'Search': '#257de0', 'Social': '#e0344f', 'AI assistants': '#8a4fd0', 'Blog': '#2fa36b', 'Campaign (utm)': '#f4a020', 'Other sites': '#9aa0a6', 'Direct / unknown': '#cfd2d8' };
+    const ORDER = Object.keys(COLORS);
+    const grp = (src) => (src === '' ? 'Direct / unknown' : groupOf(src));
+    const pageName = (p) => lastTitles[p] ? `${p.startsWith('/ko/') ? '🇰🇷 ' : ''}${lastTitles[p]}` : (p === '/' ? 'Home (English)' : p === '/ko/' ? '🇰🇷 Home (Korean)' : p);
+    function bucketOf(day) {
+      if (gran === 'day') return day;
+      if (gran === 'month') return day.slice(0, 7);
+      const d = new Date(day + 'T00:00:00Z'); const wd = (d.getUTCDay() + 6) % 7; d.setUTCDate(d.getUTCDate() - wd); return d.toISOString().slice(0, 10); // week starts Monday
+    }
+    function sources() {
+      const s = lastStats; if (!s) return;
+      const pct = document.getElementById('pct').checked;
+      const now = new Date(); const keys = [];
+      for (let i = statsDays - 1; i >= 0; i--) { const b = bucketOf(new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate() - i)).toISOString().slice(0, 10)); if (!keys.includes(b)) keys.push(b); }
+      const data = Object.fromEntries(keys.map((k) => [k, {}]));
+      for (const r of s.sourcesDaily || []) { const b = bucketOf(r.day); if (!data[b]) continue; const g = grp(r.source); data[b][g] = (data[b][g] || 0) + r.views; }
+      const used = ORDER.filter((g) => keys.some((k) => data[k][g]));
+      document.getElementById('srcLegend').innerHTML = used.map((g) => `<span><i style="background:${COLORS[g]};height:10px;width:10px"></i>${g}</span>`).join('');
+      const W = 920, H = 240, L = 40, R = 10, T = 10, B = 28, iw = W - L - R, ih = H - T - B;
+      const tot = (k) => used.reduce((a, g) => a + (data[k][g] || 0), 0);
+      const maxV = pct ? 100 : Math.max(4, ...keys.map(tot)); const step = Math.pow(10, Math.floor(Math.log10(maxV))); const top = pct ? 100 : Math.ceil(maxV / step) * step;
+      const bw = iw / keys.length; let g = '';
+      for (let t = 0; t <= 4; t++) { const v = (top * t) / 4; const yy = T + ih - (v / top) * ih; g += `<line x1="${L}" x2="${W - R}" y1="${yy}" y2="${yy}" stroke="#ececf0"/><text x="${L - 6}" y="${yy + 4}" text-anchor="end" font-size="11" fill="#666">${fmt(Math.round(v))}${pct ? '%' : ''}</text>`; }
+      const every = Math.ceil(keys.length / 10);
+      keys.forEach((k, i) => {
+        const total = tot(k); let y0 = T + ih; const x = L + i * bw + bw * 0.12, w = Math.max(1, bw * 0.76);
+        const parts = used.map((gname) => [gname, data[k][gname] || 0]).filter(([, v]) => v);
+        for (const [gname, v] of parts) { const hgt = ((pct ? (100 * v) / total : v) / top) * ih; y0 -= hgt; g += `<rect x="${x.toFixed(1)}" y="${y0.toFixed(1)}" width="${w.toFixed(1)}" height="${Math.max(0, hgt - 1).toFixed(1)}" fill="${COLORS[gname]}" rx="2"><title>${k} · ${gname}: ${fmt(v)} (${Math.round((100 * v) / total)}%)</title></rect>`; }
+        if (i % every === 0) g += `<text x="${(x + w / 2).toFixed(1)}" y="${H - 8}" text-anchor="middle" font-size="11" fill="#666">${gran === 'month' ? k : k.slice(5).replace('-', '/')}</text>`;
+      });
+      document.getElementById('srcChart').innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Visits by source over time">${g}</svg>`;
+      // Mix vs previous period
+      const cur = {}, prev = {};
+      for (const k of keys) for (const gname of used) cur[gname] = (cur[gname] || 0) + (data[k][gname] || 0);
+      for (const r of s.prevSources || []) { const gname = grp(r.source); prev[gname] = (prev[gname] || 0) + r.views; }
+      const cT = Object.values(cur).reduce((a, b) => a + b, 0) || 1, pT = Object.values(prev).reduce((a, b) => a + b, 0) || 1;
+      const all = ORDER.filter((gname) => cur[gname] || prev[gname]);
+      const ch = (c, p) => !p ? (c ? '<span style="color:#2fa36b">new</span>' : '–') : `<span style="color:${c >= p ? '#2fa36b' : '#e0344f'}">${c >= p ? '▲' : '▼'} ${Math.abs(Math.round((100 * (c - p)) / p))}%</span>`;
+      document.getElementById('srcMix').innerHTML = `<table style="width:100%;margin-top:10px"><tr><th>Source</th><th>This period</th><th>Share</th><th>Previous ${statsDays} days</th><th>Change</th></tr>` +
+        all.map((gname) => `<tr><td><i style="display:inline-block;width:10px;height:10px;border-radius:2px;background:${COLORS[gname]};margin-right:6px"></i>${gname}</td><td>${fmt(cur[gname] || 0)}</td><td>${Math.round((100 * (cur[gname] || 0)) / cT)}%</td><td>${fmt(prev[gname] || 0)}</td><td>${ch(cur[gname] || 0, prev[gname] || 0)}</td></tr>`).join('') + '</table>';
+      document.getElementById('srcTable').innerHTML = `<table><tr><th>${gran}</th>${used.map((x) => `<th>${x}</th>`).join('')}<th>Total</th></tr>` + keys.slice().reverse().map((k) => `<tr><td>${k}</td>${used.map((x) => `<td>${fmt(data[k][x] || 0)}</td>`).join('')}<td>${fmt(tot(k))}</td></tr>`).join('') + '</table>';
+    }
+    function landingsView() {
+      const s = lastStats; if (!s) return;
+      const by = {}; for (const r of s.landings || []) { const gname = grp(r.source); (by[gname] ||= {}); by[gname][r.path] = (by[gname][r.path] || 0) + r.views; }
+      const groups = ORDER.filter((gname) => by[gname]);
+      if (!groups.includes(landGroup)) landGroup = groups.find((x) => x !== 'Direct / unknown') || groups[0];
+      const tabs = document.getElementById('landTabs');
+      tabs.innerHTML = groups.map((gname) => `<button data-g="${esc(gname)}" aria-pressed="${gname === landGroup}">${esc(gname)}</button>`).join('');
+      tabs.querySelectorAll('button').forEach((b) => b.addEventListener('click', () => { landGroup = b.dataset.g; landingsView(); }));
+      const rows = Object.entries(by[landGroup] || {}).sort((a, b) => b[1] - a[1]).slice(0, 12);
+      const total = rows.reduce((a, [, v]) => a + v, 0);
+      bars(document.getElementById('landList'), rows.map(([p, v]) => ({ k: pageName(p), title: p, v })), total);
+    }
+    function risingView() {
+      const s = lastStats; if (!s) return;
+      const prev = Object.fromEntries((s.prevPages || []).map((p) => [p.path, p.views]));
+      const rows = s.pages.map((p) => ({ p: p.path, c: p.views, o: prev[p.path] || 0 })).map((r) => ({ ...r, d: r.c - r.o }));
+      const up = rows.filter((r) => r.d > 0).sort((a, b) => b.d - a.d).slice(0, 8);
+      const down = (s.prevPages || []).map((p) => ({ p: p.path, o: p.views, c: (s.pages.find((x) => x.path === p.path) || {}).views || 0 })).map((r) => ({ ...r, d: r.c - r.o })).filter((r) => r.d < 0).sort((a, b) => a.d - b.d).slice(0, 4);
+      const li = (r) => `<li title="${esc(r.p)}"><div class="lbl"><span>${esc(pageName(r.p))}</span><span style="color:${r.d >= 0 ? '#2fa36b' : '#e0344f'}">${r.o ? (r.d >= 0 ? '▲ +' : '▼ ') + fmt(r.d) : 'NEW +' + fmt(r.c)} <small>(${fmt(r.o)} → ${fmt(r.c)})</small></span></div></li>`;
+      document.getElementById('rising').innerHTML = (up.length ? up.map(li).join('') : '<li class="note">No rising pages yet</li>') + (down.length ? '<li style="margin-top:12px"><small>Falling</small></li>' + down.map(li).join('') : '');
+    }
+    document.querySelectorAll('#gran button').forEach((b) => b.addEventListener('click', () => { gran = b.dataset.g; document.querySelectorAll('#gran button').forEach((x) => x.setAttribute('aria-pressed', String(x === b))); sources(); }));
+    document.getElementById('pct').addEventListener('change', sources);
     document.querySelectorAll('#range button').forEach((b) => b.addEventListener('click', () => { statsDays = +b.dataset.d; loadStats(tokenInput.value.trim()); }));
     async function loadCorrections(token) {
       const r = await fetch('/api/admin/corrections', { headers: { 'X-Admin-Token': token } });

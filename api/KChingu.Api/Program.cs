@@ -120,7 +120,7 @@ app.MapPost("/api/hit", (HitIn input, HttpContext http) =>
     return Results.NoContent();
 });
 
-app.MapGet("/api/admin/stats", (HttpRequest req, int? days) => IsAdmin(req) ? Results.Ok(db.Stats(Math.Clamp(days ?? 30, 1, 365))) : Results.Unauthorized());
+app.MapGet("/api/admin/stats", (HttpRequest req, int? days) => IsAdmin(req) ? Results.Ok(db.Stats(Math.Clamp(days ?? 30, 1, 400))) : Results.Unauthorized());
 
 // Fan polls (/vote/): one vote per person, item and day; totals are public. Rankings run per calendar month (UTC):
 // "counts" is this month, "prev" the final top 3 of last month (hall of fame).
@@ -436,7 +436,16 @@ sealed class Db
             FROM hits WHERE day >= $p AND day < $s
             """, r => new { views = r.GetInt64(0), visitors = r.GetInt64(1) }, ("$p", prevSince), ("$s", since)).First();
         var ko = Scalar("SELECT SUM(views) FROM hits WHERE day >= $s AND (path = '/ko' OR path LIKE '/ko/%')", ("$s", since));
-        return new { days, daily, pages, referrers = refs, direct, internalViews, previous = prev, langs = new { ko } };
+        // For the admin "direction" views: sources per day, landing pages per source, and last period's numbers to compare with.
+        var sourcesDaily = Query("SELECT day, ref, SUM(views) FROM hits WHERE day >= $s AND ref <> 'internal' GROUP BY day, ref",
+            r => new { day = r.GetString(0), source = r.GetString(1), views = r.GetInt64(2) }, ("$s", since));
+        var prevSources = Query("SELECT ref, SUM(views) FROM hits WHERE day >= $p AND day < $s AND ref <> 'internal' GROUP BY ref",
+            r => new { source = r.GetString(0), views = r.GetInt64(1) }, ("$p", prevSince), ("$s", since));
+        var landings = Query("SELECT path, ref, SUM(views) v FROM hits WHERE day >= $s AND ref <> 'internal' GROUP BY path, ref ORDER BY v DESC LIMIT 400",
+            r => new { path = r.GetString(0), source = r.GetString(1), views = r.GetInt64(2) }, ("$s", since));
+        var prevPages = Query("SELECT path, SUM(views) v FROM hits WHERE day >= $p AND day < $s GROUP BY path ORDER BY v DESC LIMIT 300",
+            r => new { path = r.GetString(0), views = r.GetInt64(1) }, ("$p", prevSince), ("$s", since));
+        return new { days, daily, pages, referrers = refs, direct, internalViews, previous = prev, langs = new { ko }, sourcesDaily, prevSources, landings, prevPages };
     }
 
     public void SetHidden(long id, bool hidden) => Exec("UPDATE comments SET hidden=$h WHERE id=$id", ("$h", hidden ? 1 : 0), ("$id", id));
