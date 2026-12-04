@@ -81,11 +81,8 @@ app.MapPost("/api/comments", (CommentIn input, HttpContext http) =>
         var display = string.IsNullOrWhiteSpace(input.Name) ? Rules.CleanName(accounts.NameOf(uid)) : name;
         return Results.Ok(db.AddComment(p, display, text, voter, null, uid));
     }
-    var password = (input.Password ?? "").Trim();
-    if (password.Length is < 4 or > 64) return Results.BadRequest(new { error = "password" });  // 4–64 characters, required
-
-    lastComment[voter] = DateTime.UtcNow;
-    return Results.Ok(db.AddComment(p, name, text, voter, Passwords.Hash(password)));
+    // New comments need a (free) account; old anonymous comments can still be edited/deleted with their password.
+    return Results.Json(new { error = "login" }, statusCode: 401);
 });
 
 // Edit or delete your own comment with the password you set when posting.

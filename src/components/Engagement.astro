@@ -7,9 +7,12 @@ import { ui, href, locale, type Lang } from '../i18n/ui';
 interface Props { lang: Lang }
 const { lang } = Astro.props; const t = ui[lang];
 const kinds = [['heart', '❤️'], ['laugh', '😂'], ['useful', '💡']] as const;
+const signedTxt = lang === 'ko' ? '로그인됨: 댓글을 작성·수정·삭제할 수 있어요' : lang === 'ja' ? 'ログイン中: コメントの投稿・編集・削除ができます' : 'signed in: you can post, edit and delete your comments';
+const loginTxt = lang === 'ko' ? '댓글은 로그인한 분만 쓸 수 있어요 (구글 계정, 무료). 스팸을 막기 위해서예요.' : lang === 'ja' ? 'コメントはログインした方だけ書けます（Googleアカウント・無料）。スパム対策のためです。' : 'Comments are for signed-in readers (free, with Google). It keeps spam out.';
+const loginBtn = lang === 'ko' ? '로그인하고 댓글 쓰기' : lang === 'ja' ? 'ログインしてコメントする' : 'Sign in to comment';
 ---
 <section class="engage" data-engage data-errors={JSON.stringify(t.commentErrors)} data-locale={locale(lang)}
-  data-signed={lang !== 'ko' ? 'signed in: no password needed' : '로그인됨: 비밀번호 없이 작성·수정할 수 있어요'} data-labels={JSON.stringify({ edit: t.editBtn, del: t.deleteBtn, save: t.save, cancel: t.cancel, confirmDelete: t.confirmDelete, edited: t.edited, password: t.password })}>
+  data-signed={signedTxt} data-labels={JSON.stringify({ edit: t.editBtn, del: t.deleteBtn, save: t.save, cancel: t.cancel, confirmDelete: t.confirmDelete, edited: t.edited, password: t.password })}>
   <div class="reactions">
     {kinds.map(([k, e]) => (
       <button type="button" class="react" data-kind={k} aria-pressed="false">
@@ -22,11 +25,12 @@ const kinds = [['heart', '❤️'], ['laugh', '😂'], ['useful', '💡']] as co
   <ol class="comments" data-list></ol>
   <p class="muted empty" data-empty><img src="/stickers/cat/waving.webp" alt="" width="54" height="54" loading="lazy" /> {t.noComments}</p>
 
-  <form class="cform" data-form>
-    <div class="two">
-      <input name="name" maxlength="30" placeholder={t.yourName} autocomplete="nickname" />
-      <input name="password" type="password" minlength="4" maxlength="64" required placeholder={t.password} autocomplete="new-password" />
-    </div>
+  <div class="clogin" data-clogin hidden>
+    <p>🔒 {loginTxt}</p>
+    <a class="btn" data-clogin-a href={href(lang, 'me/')}>{loginBtn}</a>
+  </div>
+  <form class="cform" data-form hidden>
+    <input name="name" maxlength="30" placeholder={t.yourName} autocomplete="nickname" />
     <textarea name="text" maxlength="1000" rows="3" required placeholder={t.yourComment}></textarea>
     <!-- honeypot: invisible to people, bots fill it in -->
     <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" />
@@ -132,8 +136,13 @@ const kinds = [['heart', '❤️'], ['laugh', '😂'], ['useful', '💡']] as co
     }));
 
     const form = root.querySelector<HTMLFormElement>('[data-form]')!;
-    if (tok) {
-      const pwIn = form.querySelector<HTMLInputElement>('input[name=password]')!; pwIn.required = false; pwIn.hidden = true;
+    const showLogin = () => {
+      form.hidden = true; const box = root.querySelector<HTMLElement>('[data-clogin]')!; box.hidden = false;
+      const a = box.querySelector<HTMLAnchorElement>('[data-clogin-a]')!; a.href = a.getAttribute('href')!.split('?')[0] + '?next=' + encodeURIComponent(location.pathname);
+    };
+    if (!tok) showLogin();
+    else {
+      form.hidden = false;
       const nm = form.querySelector<HTMLInputElement>('input[name=name]')!; nm.placeholder = userName() || nm.placeholder;
       const note = el('p', 'signed', `✓ ${userName() || ''} · ${root.dataset.signed}`); form.prepend(note);
     }
@@ -144,9 +153,10 @@ const kinds = [['heart', '❤️'], ['laugh', '😂'], ['useful', '💡']] as co
       const btn = form.querySelector('button')!; btn.disabled = true; status.textContent = '';
       try {
         const r = await fetch('/api/comments', { method: 'POST', headers: { 'content-type': 'application/json', ...AUTH },
-          body: JSON.stringify({ page, name: f.get('name'), text: f.get('text'), website: f.get('website'), password: f.get('password') }) });
+          body: JSON.stringify({ page, name: f.get('name'), text: f.get('text'), website: f.get('website') }) });
         const d = await r.json().catch(() => ({}));
         if (r.ok && d.id) { addComment(d); form.reset(); }
+        else if (r.status === 401) showLogin();
         else if (!r.ok) status.textContent = errors[d.error] || errors.network;
       } catch { status.textContent = errors.network; }
       btn.disabled = false;
@@ -187,6 +197,9 @@ const kinds = [['heart', '❤️'], ['laugh', '😂'], ['useful', '💡']] as co
   .empty { display:flex; align-items:center; gap:10px; }
   .empty img { width:54px; height:auto; }
   :global(.member) { color:#1f9d55; font-size:.85em; }
+  .clogin { margin: 14px 0; padding: 14px 16px; border: 1.5px dashed var(--line); border-radius: 14px; background: #fffafc; }
+  .clogin p { margin: 0 0 10px; }
+  .cform[hidden], .clogin[hidden] { display: none; }
   :global(.signed) { margin:0 0 8px; font-size:.85rem; color:#1f9d55; font-weight:700; }
   input[hidden] { display:none !important; }
 </style>
