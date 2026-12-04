@@ -42,6 +42,7 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - 'What the subtitles missed' episode posts (need the owner's 3–5 scene notes per episode)
 
 ## Done
+- A, 2026-12-04: idoltrip #2 zb1-taerae-hidden-trip-mungyeong (Hidden Trip 2, Mungyeong 1박2일)
 - A, 2026-12-04: ChatBuddy (src/components/ChatBuddy.astro): free, no-AI chat helper on every EN/KO page (trip/K-pop/learn flows + search index), in Base.astro.
 - A, 2026-12-04: removed istanbul-layover post + photos (owner); expanded hanbok-guide, jjimjilbang-guide (EN + KO) + hanbok deal.
 - A, 2026-12-04: korean-swear-words-kdrama (learn, EN + KO, safety ratings, strong words masked).
