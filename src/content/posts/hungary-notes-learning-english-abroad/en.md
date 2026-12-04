@@ -25,9 +25,11 @@ Living abroad, you use English every day. Hungary speaks Hungarian, but with oth
 
 | | What it is | Why |
 |---|---|---|
-| **Big Ssam challenge** | A daily English challenge by a Korean English teacher | A routine to follow |
+| **Big Ssam challenge** | Paid daily challenge by a Korean English teacher: video lesson + recording mission | A routine to follow |
 | **Duolingo** | Game-like daily language app | The habit |
 | **Praktika** | Speaking practice with an AI tutor | Speaking without pressure |
+
+**About the Big Ssam challenge:** I found it through the teacher's YouTube channel. It's **paid**, about **₩150,000 a month** (prices may change). Every day there's a **mission**: watch a video lesson, then **record yourself and send it in**. Having to send something every day builds a routine.
 
 **About Praktika** (I've used it for a little over a month): you could just talk to ChatGPT, but Praktika has **themes and saves your progress**, so it's easy to pick up where you left off. Most of all, **you have to come up with your own sentences and say them**, and that's what actually seems to help.
 
