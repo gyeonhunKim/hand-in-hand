@@ -7,7 +7,15 @@
       "ko": "정국",
       "type": "idol",
       "en_known": "BTS",
-      "ko_known": "방탄소년단"
+      "ko_known": "방탄소년단",
+      "photo": {
+        "src": "/photos/cc-star-jungkook.webp",
+        "author": "Samsung Saudi Arabia",
+        "file": "https://commons.wikimedia.org/wiki/File:Jungkook_x_Samsung_Galaxy_August_2021.png",
+        "licence": "CC BY 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "year": "2021"
+      }
     },
     {
       "id": "v",
@@ -15,7 +23,15 @@
       "ko": "뷔",
       "type": "idol",
       "en_known": "BTS",
-      "ko_known": "방탄소년단"
+      "ko_known": "방탄소년단",
+      "photo": {
+        "src": "/photos/cc-star-v.webp",
+        "author": "티비텐",
+        "file": "https://commons.wikimedia.org/wiki/File:BTS's_V_20251004_03.jpg",
+        "licence": "CC BY 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "year": "2025"
+      }
     },
     {
       "id": "jimin",
@@ -23,7 +39,15 @@
       "ko": "지민",
       "type": "idol",
       "en_known": "BTS",
-      "ko_known": "방탄소년단"
+      "ko_known": "방탄소년단",
+      "photo": {
+        "src": "/photos/cc-star-jimin.webp",
+        "author": "K-POPIT 케이팝잇 TV10",
+        "file": "https://commons.wikimedia.org/wiki/File:Jimin_on_the_way_to_SBS_Radio,_31_March_2023_(2).jpg",
+        "licence": "CC BY 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "year": "2023"
+      }
     },
     {
       "id": "g-dragon",
@@ -47,7 +71,15 @@
       "ko": "차은우",
       "type": "idol",
       "en_known": "ASTRO · True Beauty",
-      "ko_known": "아스트로 · 여신강림"
+      "ko_known": "아스트로 · 여신강림",
+      "photo": {
+        "src": "/photos/cc-star-cha-eun-woo.webp",
+        "author": "K-POPIT 케이팝잇",
+        "file": "https://commons.wikimedia.org/wiki/File:20250310_Cha_Eunwoo_차은우_01.jpg",
+        "licence": "CC BY 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "year": "2025"
+      }
     },
     {
       "id": "felix",
@@ -55,7 +87,15 @@
       "ko": "필릭스",
       "type": "idol",
       "en_known": "Stray Kids",
-      "ko_known": "스트레이 키즈"
+      "ko_known": "스트레이 키즈",
+      "photo": {
+        "src": "/photos/cc-star-felix.webp",
+        "author": "K-POPIT 케이팝잇",
+        "file": "https://commons.wikimedia.org/wiki/File:Felix_of_Stray_Kids_at_Incheon_Airport,_18_May_2026_(3).png",
+        "licence": "CC BY 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "year": "2026"
+      }
     },
     {
       "id": "hyunjin",
@@ -63,7 +103,15 @@
       "ko": "현진",
       "type": "idol",
       "en_known": "Stray Kids",
-      "ko_known": "스트레이 키즈"
+      "ko_known": "스트레이 키즈",
+      "photo": {
+        "src": "/photos/cc-star-hyunjin.webp",
+        "author": "티비텐",
+        "file": "https://commons.wikimedia.org/wiki/File:Hyunjin_of_Stray_Kids,_December_4,_2024.png",
+        "licence": "CC BY 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "year": "2024"
+      }
     },
     {
       "id": "mingyu",
@@ -71,7 +119,15 @@
       "ko": "민규",
       "type": "idol",
       "en_known": "SEVENTEEN",
-      "ko_known": "세븐틴"
+      "ko_known": "세븐틴",
+      "photo": {
+        "src": "/photos/cc-star-mingyu.webp",
+        "author": "SEVENTEEN",
+        "file": "https://commons.wikimedia.org/wiki/File:Mingyu_Bvlgari.png",
+        "licence": "CC BY 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "year": "2024"
+      }
     },
     {
       "id": "jungwon",
@@ -113,7 +169,15 @@
       "type": "idol",
       "en_known": "TXT",
       "ko_known": "투모로우바이투게더",
-      "post": "who-are-txt"
+      "post": "who-are-txt",
+      "photo": {
+        "src": "/photos/cc-star-yeonjun.webp",
+        "author": "K-POPIT 케이팝잇",
+        "file": "https://commons.wikimedia.org/wiki/File:2026-10-29_Yeonjun_in_Seoul_03.jpg",
+        "licence": "CC BY 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "year": "2026"
+      }
     },
     {
       "id": "san",
@@ -122,7 +186,15 @@
       "type": "idol",
       "en_known": "ATEEZ",
       "ko_known": "에이티즈",
-      "post": "who-are-ateez"
+      "post": "who-are-ateez",
+      "photo": {
+        "src": "/photos/cc-star-san.webp",
+        "author": "티비텐",
+        "file": "https://commons.wikimedia.org/wiki/File:San_in_June_2025.png",
+        "licence": "CC BY 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "year": "2025"
+      }
     },
     {
       "id": "mark",
@@ -130,7 +202,15 @@
       "ko": "마크",
       "type": "idol",
       "en_known": "NCT",
-      "ko_known": "NCT"
+      "ko_known": "NCT",
+      "photo": {
+        "src": "/photos/cc-star-mark.webp",
+        "author": "K-POPIT 케이팝잇",
+        "file": "https://commons.wikimedia.org/wiki/File:Mark_Lee_in_2026.png",
+        "licence": "CC BY 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "year": "2026"
+      }
     },
     {
       "id": "wonbin",
@@ -138,7 +218,15 @@
       "ko": "원빈",
       "type": "idol",
       "en_known": "RIIZE",
-      "ko_known": "라이즈"
+      "ko_known": "라이즈",
+      "photo": {
+        "src": "/photos/cc-star-wonbin.webp",
+        "author": "TenAsia",
+        "file": "https://commons.wikimedia.org/wiki/File:Wonbin_of_Riize_at_the_2024_Melon_Music_Awards.png",
+        "licence": "CC BY 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "year": "2024"
+      }
     },
     {
       "id": "byeon-woo-seok",
@@ -146,7 +234,15 @@
       "ko": "변우석",
       "type": "actor",
       "en_known": "Lovely Runner",
-      "ko_known": "선재 업고 튀어"
+      "ko_known": "선재 업고 튀어",
+      "photo": {
+        "src": "/photos/cc-star-byeon-woo-seok.webp",
+        "author": "K-POPIT 케이팝잇 TV10",
+        "file": "https://commons.wikimedia.org/wiki/File:250605_Byeon_Woo_Seok_(변우석).jpg",
+        "licence": "CC BY 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "year": "2025"
+      }
     },
     {
       "id": "lee-jae-wook",
@@ -170,7 +266,15 @@
       "ko": "박보검",
       "type": "actor",
       "en_known": "When Life Gives You Tangerines",
-      "ko_known": "폭싹 속았수다"
+      "ko_known": "폭싹 속았수다",
+      "photo": {
+        "src": "/photos/cc-star-park-bo-gum.webp",
+        "author": "K-POPIT 케이팝잇 티비텐",
+        "file": "https://commons.wikimedia.org/wiki/File:Park_Bo-gum_November_28_2024_Celine_event.png",
+        "licence": "CC BY 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "year": "2024"
+      }
     },
     {
       "id": "song-kang",
@@ -178,7 +282,15 @@
       "ko": "송강",
       "type": "actor",
       "en_known": "Sweet Home",
-      "ko_known": "스위트홈"
+      "ko_known": "스위트홈",
+      "photo": {
+        "src": "/photos/cc-star-song-kang.webp",
+        "author": "Marie Claire Korea",
+        "file": "https://commons.wikimedia.org/wiki/File:20210824_—_클래쉬_드_까르띠에와_함께한_배우_송강_SONG_KANG,_그의_팔색조_매력으로_가득한_패션필름_screenshot_(00m41s).png",
+        "licence": "CC BY 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "year": "2021"
+      }
     },
     {
       "id": "lee-min-ho",
@@ -186,7 +298,15 @@
       "ko": "이민호",
       "type": "actor",
       "en_known": "Boys Over Flowers",
-      "ko_known": "꽃보다 남자"
+      "ko_known": "꽃보다 남자",
+      "photo": {
+        "src": "/photos/cc-star-lee-min-ho.webp",
+        "author": "NewsInStar",
+        "file": "https://commons.wikimedia.org/wiki/File:Appointment_Ceremony_for_Lee_Min-ho_as_Honorary_Ambassador_for_Korean_Language_Education_(King_Sejong_Institute)_-_2.png",
+        "licence": "CC BY 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "year": "2019"
+      }
     },
     {
       "id": "gong-yoo",
@@ -194,7 +314,15 @@
       "ko": "공유",
       "type": "actor",
       "en_known": "Goblin",
-      "ko_known": "도깨비"
+      "ko_known": "도깨비",
+      "photo": {
+        "src": "/photos/cc-star-gong-yoo.webp",
+        "author": "Marie Claire Korea",
+        "file": "https://commons.wikimedia.org/wiki/File:Gong_Yoo_in_2021_-_2.png",
+        "licence": "CC BY 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "year": "2021"
+      }
     },
     {
       "id": "hyun-bin",
@@ -202,7 +330,15 @@
       "ko": "현빈",
       "type": "actor",
       "en_known": "Crash Landing on You",
-      "ko_known": "사랑의 불시착"
+      "ko_known": "사랑의 불시착",
+      "photo": {
+        "src": "/photos/cc-star-hyun-bin.webp",
+        "author": "K-POPIT 케이팝잇",
+        "file": "https://commons.wikimedia.org/wiki/File:20240620_Hyun_Bin_(현빈)_03.jpg",
+        "licence": "CC BY 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "year": "2024"
+      }
     },
     {
       "id": "ahn-hyo-seop",
@@ -210,7 +346,15 @@
       "ko": "안효섭",
       "type": "actor",
       "en_known": "Business Proposal",
-      "ko_known": "사내맞선"
+      "ko_known": "사내맞선",
+      "photo": {
+        "src": "/photos/cc-star-ahn-hyo-seop.webp",
+        "author": "K-POPIT 케이팝잇",
+        "file": "https://commons.wikimedia.org/wiki/File:20240514_Ahn_Hyo-seop_안효섭_03.jpg",
+        "licence": "CC BY 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "year": "2024"
+      }
     }
   ],
   "female-stars": [
@@ -220,7 +364,15 @@
       "ko": "제니",
       "type": "idol",
       "en_known": "BLACKPINK",
-      "ko_known": "블랙핑크"
+      "ko_known": "블랙핑크",
+      "photo": {
+        "src": "/photos/cc-star-jennie.webp",
+        "author": "티비텐",
+        "file": "https://commons.wikimedia.org/wiki/File:Blackpink's_Jennie_in_Chanel_Coco_Crush,_July_3,_2024_(1).png",
+        "licence": "CC BY 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "year": "2024"
+      }
     },
     {
       "id": "lisa",
@@ -228,7 +380,15 @@
       "ko": "리사",
       "type": "idol",
       "en_known": "BLACKPINK",
-      "ko_known": "블랙핑크"
+      "ko_known": "블랙핑크",
+      "photo": {
+        "src": "/photos/cc-star-lisa.webp",
+        "author": "티비텐 (TV10)",
+        "file": "https://commons.wikimedia.org/wiki/File:Blackpink_Lisa_at_Bvulgari_Avrora_Awards_2022.png",
+        "licence": "CC BY 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "year": "2022"
+      }
     },
     {
       "id": "rose",
@@ -236,7 +396,15 @@
       "ko": "로제",
       "type": "idol",
       "en_known": "BLACKPINK",
-      "ko_known": "블랙핑크"
+      "ko_known": "블랙핑크",
+      "photo": {
+        "src": "/photos/cc-star-rose.webp",
+        "author": "TV10",
+        "file": "https://commons.wikimedia.org/wiki/File:Blackpink_Rosé_Rimowa_2.jpg",
+        "licence": "CC BY 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "year": "2024"
+      }
     },
     {
       "id": "jisoo",
@@ -244,7 +412,15 @@
       "ko": "지수",
       "type": "idol",
       "en_known": "BLACKPINK",
-      "ko_known": "블랙핑크"
+      "ko_known": "블랙핑크",
+      "photo": {
+        "src": "/photos/cc-star-jisoo.webp",
+        "author": "Off the page",
+        "file": "https://commons.wikimedia.org/wiki/File:Jisoo_in_2022.jpg",
+        "licence": "CC BY 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "year": "2022"
+      }
     },
     {
       "id": "karina",
@@ -260,7 +436,15 @@
       "ko": "윈터",
       "type": "idol",
       "en_known": "aespa",
-      "ko_known": "에스파"
+      "ko_known": "에스파",
+      "photo": {
+        "src": "/photos/cc-star-winter.webp",
+        "author": "티비텐",
+        "file": "https://commons.wikimedia.org/wiki/File:Winter_aespa_(에스파)_231124_Love_Your_W.png",
+        "licence": "CC BY 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "year": "2023"
+      }
     },
     {
       "id": "ningning",
@@ -286,7 +470,15 @@
       "type": "idol",
       "en_known": "IVE",
       "ko_known": "아이브",
-      "post": "who-are-ive"
+      "post": "who-are-ive",
+      "photo": {
+        "src": "/photos/cc-star-jang-won-young.webp",
+        "author": "K-POPIT 케이팝잇",
+        "file": "https://commons.wikimedia.org/wiki/File:Jang_Won-young_of_Ive,_October_15,_2025.png",
+        "licence": "CC BY 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "year": "2025"
+      }
     },
     {
       "id": "an-yu-jin",
@@ -304,7 +496,15 @@
       "type": "idol",
       "en_known": "LE SSERAFIM",
       "ko_known": "르세라핌",
-      "post": "who-are-le-sserafim"
+      "post": "who-are-le-sserafim",
+      "photo": {
+        "src": "/photos/cc-star-kazuha.webp",
+        "author": "티비텐",
+        "file": "https://commons.wikimedia.org/wiki/File:20230630_Nakamura_Kazuha_(LE_SSERAFIM).png",
+        "licence": "CC BY 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "year": "2023"
+      }
     },
     {
       "id": "nayeon",
@@ -320,7 +520,15 @@
       "ko": "쯔위",
       "type": "idol",
       "en_known": "TWICE",
-      "ko_known": "트와이스"
+      "ko_known": "트와이스",
+      "photo": {
+        "src": "/photos/cc-star-tzuyu.webp",
+        "author": "티비텐",
+        "file": "https://commons.wikimedia.org/wiki/File:20240305_Chou_Tzuyu_周子瑜_02.jpg",
+        "licence": "CC BY 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "year": "2024"
+      }
     },
     {
       "id": "yuna",
@@ -346,7 +554,15 @@
       "ko": "아이유",
       "type": "actor",
       "en_known": "Singer · When Life Gives You Tangerines",
-      "ko_known": "가수 · 폭싹 속았수다"
+      "ko_known": "가수 · 폭싹 속았수다",
+      "photo": {
+        "src": "/photos/cc-star-iu.webp",
+        "author": "월아조운's",
+        "file": "https://commons.wikimedia.org/wiki/File:230428_백상예술대상_IU_(5).jpg",
+        "licence": "CC BY 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "year": "2023"
+      }
     },
     {
       "id": "suzy",
@@ -370,7 +586,15 @@
       "ko": "김태리",
       "type": "actor",
       "en_known": "Twenty-Five Twenty-One",
-      "ko_known": "스물다섯 스물하나"
+      "ko_known": "스물다섯 스물하나",
+      "photo": {
+        "src": "/photos/cc-star-kim-tae-ri.webp",
+        "author": "K-POPIT 케이팝잇",
+        "file": "https://commons.wikimedia.org/wiki/File:Kim_Tae-ri_PRADA_BEAUTY_Photo_call_August_2024.png",
+        "licence": "CC BY 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "year": "2024"
+      }
     },
     {
       "id": "son-ye-jin",

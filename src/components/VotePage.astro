@@ -30,7 +30,7 @@ const desc = en ? 'Monthly fan vote: the best K-pop boy group and girl group, pl
   {boards.map((b, i) => (
     <ol class="vlist" data-board={b.key} hidden={i !== 0}>
       {b.list.map((g: any) => (
-        <li class="vrow" data-item={g.id} data-name={en ? g.name : g.ko} id={isStar(g) ? `star-${g.id}` : g.id}>
+        <li class={`vrow${isStar(g) ? ' star' : ''}`} data-item={g.id} data-name={en ? g.name : g.ko} id={isStar(g) ? `star-${g.id}` : g.id}>
           <span class="rank">–</span>
           {g.photo ? <a class="thumb" href={g.photo.src} title={`${g.photo.who ? `${g.photo.who} of ${g.name}` : g.name} (${g.photo.year}) · Photo: ${g.photo.author} / Wikimedia Commons, ${g.photo.licence}`}><img src={g.photo.src} alt={`${g.photo.who ? `${g.photo.who} of ${g.name}` : g.name} (${g.photo.year})`} width="96" height="64" loading="lazy" decoding="async" /></a>
                    : <span class="thumb ph" aria-hidden="true">{g.name.slice(0, 1)}</span>}
@@ -149,6 +149,7 @@ const desc = en ? 'Monthly fan vote: the best K-pop boy group and girl group, pl
   .vrow.hl { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent-soft); }
   .thumb { display:block; width:96px; height:64px; border-radius:10px; overflow:hidden; background: var(--bg2); }
   .thumb img { width:100%; height:100%; object-fit:cover; object-position:50% 30%; display:block; }
+  .vrow.star .thumb { height:110px; } .vrow.star .thumb img { object-position:50% 18%; }
   .thumb.ph { display:grid; place-items:center; font-weight:900; font-size:1.6rem; color:#fff; background: linear-gradient(135deg, #8b5cf6, #ec4899); }
   .vcred { max-width:760px; font-size:.82rem; color: var(--muted); margin: 6px 0 18px; } .vcred summary { cursor:pointer; font-weight:700; } .vcred ul { padding-left:1.1em; }
   .rank { font-weight:900; font-size:1.15rem; text-align:center; color: var(--accent); }
@@ -162,5 +163,5 @@ const desc = en ? 'Monthly fan vote: the best K-pop boy group and girl group, pl
   .vbtn:disabled { background: var(--bg2); color: var(--muted); cursor: default; }
   .vnote { font-size:.85rem; color: var(--muted); max-width: 760px; }
   .vshare { margin: 10px 0 20px; }
-  @media (max-width: 520px) { .vrow { grid-template-columns: 22px 72px 1fr auto; gap:8px; padding:9px 10px; } .thumb { width:72px; height:54px; } .who small { display:block; } }
+  @media (max-width: 520px) { .vrow { grid-template-columns: 22px 72px 1fr auto; gap:8px; padding:9px 10px; } .thumb { width:72px; height:54px; } .vrow.star .thumb { height:92px; } .who small { display:block; } }
 </style>
