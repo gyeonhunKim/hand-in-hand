@@ -42,6 +42,7 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - 'What the subtitles missed' episode posts (need the owner's 3–5 scene notes per episode)
 
 ## Done
+- A, 2026-12-04: scheduled posts iced-americano-korea-vs-europe (12-05), go-youn-jung-dramas-guide (12-06), korea-food-delivery-guide (12-07), starbucks-korea-guide (12-08)
 - A, 2026-12-04: post byeon-woo-seok-dramas-guide (Lovely Runner, Perfect Crown, Dec 30 encore fan meeting)
 - A, 2026-12-04: posts weverse-bubble-explained, kpop-fansign-fancall-guide, kpop-lightstick-guide (EN+KO), deals, cross-links.
 - A, 2026-12-04: boosted what-to-buy-in-korea + kpop-concerts-europe-2027 (ATEEZ/TXT 2027 Europe, aespa full dates, BTS note, by-country, FAQ); Caddy 7-day cache for images (validated).
