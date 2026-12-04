@@ -1,0 +1,237 @@
+---
+// "Ask KChingu": a chat-style helper with no AI. Buttons walk visitors to the right posts, the trip cost page or the
+// "Ask a Korean" form; free text is matched against the site's own search index. Nothing leaves the browser.
+import groups from '../data/idol-groups.json';
+import { href, type Lang } from '../i18n/ui';
+interface Props { lang: Lang }
+const { lang } = Astro.props; const en = lang !== 'ko';
+const g = [...(groups as any)['boy-groups'], ...(groups as any)['girl-groups']];
+const top = ['BTS', 'SEVENTEEN', 'Stray Kids', 'BLACKPINK', 'aespa', 'IVE', 'TWICE', 'ENHYPEN', 'LE SSERAFIM', 'TOMORROW X TOGETHER'];
+const cfg = {
+  en, index: `/search/${en ? 'en' : 'ko'}.json`,
+  groups: top.map((n) => g.find((x: any) => x.name === n)).filter(Boolean).map((x: any) => ({ id: x.id, n: en ? x.name : x.ko, q: [x.name, x.ko] })),
+  links: {
+    myTrip: href(lang, 'my-trip/'), planner: href(lang, 'trip-planner/'), ask: href(lang, 'ask/'), vote: href(lang, 'vote/'),
+    idolTrips: href(lang, 'idol-trips/'), filming: href(lang, 'filming-locations/'), learn: href(lang, 'learn/'), quiz: href(lang, 'quiz/'),
+    festivals: href(lang, 'festivals/'), correct: href(lang, 'correct/'),
+  },
+  T: en ? {
+    open: 'Ask your Korean friend', title: 'KChingu', sub: 'Your Korean friend · answers from our guides',
+    hi: 'Hi! 👋 I’m your Korean friend. What can I help you with?',
+    trip: '✈️ Plan a Korea trip', kpop: '💜 K-pop', learn: '📚 Learn Korean', drama: '🎬 K-dramas', ask: '💬 Ask a real Korean',
+    when: 'Nice! When are you going? 🗓️', notSure: 'Not sure yet',
+    days: 'How many days?', d1: '3–4 days', d2: '5–7 days', d3: '8+ days',
+    love: 'What do you love most?', lKpop: 'K-pop', lDrama: 'K-dramas', lFood: 'Food', lNature: 'Beaches & nature', lShop: 'Shopping & beauty',
+    tripDone: 'Here’s where I’d start 👇', costCard: '💰 Your trip cost (flights + hotel + daily)', plannerCard: '🗺️ Day-by-day trip planner', festCard: '🎉 Festivals on your dates',
+    who: 'Who’s your bias group? 💜 (or type a name)', other: 'Someone else',
+    kpopDone: 'For {g} fans 👇', voteCard: '🗳️ Vote for {g} today', idolCard: '🎒 Travel like an idol',
+    learnQ: 'What do you want to learn?', lw1: 'K-drama words', lw2: 'Slang', lw3: 'Travel phrases', lw4: '🎯 Take the Korean quiz', lw5: '✍️ Get my Korean checked',
+    dramaDone: 'K-drama fan? 🎬', filmCard: '📍 K-drama filming locations map',
+    found: 'I found these 👇', none: 'Hmm, I don’t have a guide on that yet 😅 A real Korean can answer it for you:', askCard: '💬 Ask a Korean (free)',
+    more: 'Anything else?', restart: '↺ Start over', placeholder: 'Type a question…', send: 'Send',
+    months: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'],
+  } : {
+    open: '한국인 친구에게 물어보기', title: 'KChingu', sub: '한국인 친구 · 우리 가이드에서 찾아 줘요',
+    hi: '안녕하세요! 👋 한국인 친구예요. 뭘 도와줄까요?',
+    trip: '✈️ 한국 여행 계획', kpop: '💜 K-pop', learn: '📚 한국어', drama: '🎬 K-드라마', ask: '💬 진짜 한국인에게 질문',
+    when: '좋아요! 언제 가요? 🗓️', notSure: '아직 미정',
+    days: '며칠 가요?', d1: '3–4일', d2: '5–7일', d3: '8일 이상',
+    love: '제일 좋아하는 건?', lKpop: 'K-pop', lDrama: 'K-드라마', lFood: '음식', lNature: '바다·자연', lShop: '쇼핑·뷰티',
+    tripDone: '여기서부터 시작해 보세요 👇', costCard: '💰 내 여행 경비 (항공+숙소+하루 경비)', plannerCard: '🗺️ 일자별 여행 플래너', festCard: '🎉 그 기간 축제',
+    who: '최애 그룹은? 💜 (이름을 쳐도 돼요)', other: '다른 그룹',
+    kpopDone: '{g} 팬이라면 👇', voteCard: '🗳️ 오늘 {g}에 투표하기', idolCard: '🎒 아이돌 따라 한국 여행',
+    learnQ: '뭘 배우고 싶어요?', lw1: 'K-드라마 단어', lw2: '슬랭', lw3: '여행 회화', lw4: '🎯 한국어 퀴즈 풀기', lw5: '✍️ 내 한국어 첨삭받기',
+    dramaDone: 'K-드라마 팬이군요 🎬', filmCard: '📍 K-드라마 촬영지 지도',
+    found: '이런 글이 있어요 👇', none: '음, 아직 그 주제 글은 없어요 😅 진짜 한국인이 답해 줄 수 있어요:', askCard: '💬 한국인에게 질문하기 (무료)',
+    more: '또 궁금한 거 있어요?', restart: '↺ 처음부터', placeholder: '질문을 입력하세요…', send: '보내기',
+    months: ['1월', '2월', '3월', '4월', '5월', '6월', '7월', '8월', '9월', '10월', '11월', '12월'],
+  },
+};
+---
+<div class="cb" data-cb>
+  <button type="button" class="cb-fab" data-cb-open aria-label={cfg.T.open}><span aria-hidden="true">💬</span><b>{en ? 'Ask me' : '물어보기'}</b></button>
+  <section class="cb-panel" data-cb-panel hidden role="dialog" aria-label={cfg.T.open}>
+    <header><div><strong>🇰🇷 {cfg.T.title}</strong><small>{cfg.T.sub}</small></div><button type="button" class="cb-x" data-cb-close aria-label="Close">✕</button></header>
+    <div class="cb-log" data-cb-log aria-live="polite"></div>
+    <form class="cb-form" data-cb-form><input data-cb-in type="text" maxlength="120" placeholder={cfg.T.placeholder} autocomplete="off" /><button type="submit">{cfg.T.send}</button></form>
+  </section>
+  <script type="application/json" data-cb-cfg set:html={JSON.stringify(cfg)} />
+</div>
+
+<script>
+  const root = document.querySelector<HTMLElement>('[data-cb]');
+  if (root) {
+    const cfg = JSON.parse(root.querySelector('[data-cb-cfg]')!.textContent || '{}');
+    const T = cfg.T, L = cfg.links;
+    const fab = root.querySelector<HTMLButtonElement>('[data-cb-open]')!, panel = root.querySelector<HTMLElement>('[data-cb-panel]')!;
+    const log = root.querySelector<HTMLElement>('[data-cb-log]')!, form = root.querySelector<HTMLFormElement>('[data-cb-form]')!, input = root.querySelector<HTMLInputElement>('[data-cb-in]')!;
+    let index: any[] | null = null, started = false;
+    const trip: { m: number | null; days: number; love: string } = { m: null, days: 5, love: '' };
+
+    const loadIndex = async () => { if (index) return index; try { index = await (await fetch(cfg.index)).json(); } catch { index = []; } return index!; };
+    const el = (tag: string, cls: string, text = '') => { const e = document.createElement(tag); e.className = cls; if (text) e.textContent = text; return e; };
+    const scroll = () => { log.scrollTop = log.scrollHeight; };
+    const bot = (text: string) => { log.append(el('p', 'cb-b', text)); scroll(); };
+    const me = (text: string) => { log.append(el('p', 'cb-u', text)); scroll(); };
+    const choices = (opts: [string, () => void][]) => {
+      const box = el('div', 'cb-ch');
+      for (const [label, fn] of opts) { const b = el('button', '', label) as HTMLButtonElement; b.type = 'button'; b.onclick = () => { box.remove(); me(label); setTimeout(fn, 250); }; box.append(b); }
+      log.append(box); scroll();
+    };
+    const cards = (items: { t: string; u: string; k?: string }[]) => {
+      const box = el('div', 'cb-cards');
+      for (const it of items) { const a = el('a', 'cb-card') as HTMLAnchorElement; a.href = it.u; a.append(el('b', '', it.t)); if (it.k) a.append(el('small', '', it.k)); box.append(a); }
+      log.append(box); scroll();
+    };
+    const anythingElse = () => { setTimeout(() => { bot(T.more); choices([[T.restart, start]]); }, 400); };
+
+    // Score the search index against words (title hits count more than description hits).
+    const norm = (s: string) => s.toLowerCase().normalize('NFKC');
+    const STOP = new Set(['the', 'a', 'an', 'in', 'to', 'of', 'for', 'and', 'is', 'what', 'how', 'do', 'i', 'my', 'me', 'where', 'can', 'korea', 'korean', '한국', '어떻게', '뭐', '어디']);
+    async function search(words: string[], n = 3, exclude = new Set<string>(), min = 1) {
+      const idx = await loadIndex();
+      const toks = words.flatMap((w) => norm(w).split(/[\s,.?!·:()'"]+/)).filter((w) => w.length > 1 && !STOP.has(w));
+      if (!toks.length) return [];
+      return idx.map((it: any) => { const t = norm(it.t), d = norm(it.d + ' ' + (it.x || '')); let s = 0; for (const w of toks) { if (t.includes(w)) s += 3; else if (d.includes(w)) s += 1; } return { it, s }; })
+        .filter((x: any) => x.s >= min && !exclude.has(x.it.u)).sort((a: any, b: any) => b.s - a.s).slice(0, n).map((x: any) => x.it);
+    }
+
+    function start() {
+      bot(T.hi);
+      choices([[T.trip, tripWhen], [T.kpop, kpop], [T.learn, learn], [T.drama, drama], [T.ask, () => { cards([{ t: T.askCard, u: L.ask }]); anythingElse(); }]]);
+    }
+    // ---- trip ----
+    function tripWhen() {
+      bot(T.when);
+      const now = new Date(); const opts: [string, () => void][] = [];
+      for (let i = 1; i <= 6; i++) { const m = (now.getMonth() + i) % 12; opts.push([T.months[m], () => { trip.m = m; tripDays(); }]); }
+      opts.push([T.notSure, () => { trip.m = null; tripDays(); }]);
+      choices(opts);
+    }
+    function tripDays() { bot(T.days); choices([[T.d1, () => { trip.days = 4; tripLove(); }], [T.d2, () => { trip.days = 6; tripLove(); }], [T.d3, () => { trip.days = 9; tripLove(); }]]); }
+    function tripLove() {
+      bot(T.love);
+      choices([[T.lKpop, () => tripDone('kpop')], [T.lDrama, () => tripDone('drama')], [T.lFood, () => tripDone('food')], [T.lNature, () => tripDone('nature')], [T.lShop, () => tripDone('shop')]]);
+    }
+    async function tripDone(love: string) {
+      bot(T.tripDone);
+      const out: { t: string; u: string; k?: string }[] = [];
+      let q = '';
+      if (trip.m !== null) {
+        const now = new Date(); const y = now.getFullYear() + (trip.m <= now.getMonth() ? 1 : 0);
+        const dep = `${y}-${String(trip.m + 1).padStart(2, '0')}-10`;
+        const r = new Date(dep + 'T00:00:00Z'); r.setUTCDate(r.getUTCDate() + trip.days); const ret = r.toISOString().slice(0, 10);
+        q = `?dep=${dep}&ret=${ret}`;
+      }
+      out.push({ t: T.costCard, u: L.myTrip + q });
+      const words: Record<string, string[]> = {
+        kpop: cfg.en ? ['K-pop fan trip Seoul', 'K-pop places', 'concert'] : ['K-pop 팬 서울 여행', 'K-pop 명소', '공연장'],
+        drama: cfg.en ? ['filming locations', 'K-drama trip'] : ['촬영지', 'K-드라마 여행'],
+        food: cfg.en ? ['street food', 'food', 'eat'] : ['길거리 음식', '음식', '맛집'],
+        nature: cfg.en ? ['Jeju', 'Busan', 'Gangneung beach'] : ['제주', '부산', '강릉 바다'],
+        shop: cfg.en ? ['K-beauty shopping', 'tax refund', 'Olive Young'] : ['K-뷰티 쇼핑', '택스 리펀드', '올리브영'],
+      };
+      const seen = new Set<string>();
+      if (trip.m !== null) { const mWord = cfg.en ? ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'][trip.m] : `${trip.m + 1}월`; for (const it of await search([`Korea in ${mWord}`, mWord], 1)) { out.push(it); seen.add(it.u); } }
+      else for (const it of await search([cfg.en ? 'best time to visit Korea' : '한국 여행 가기 좋은 때'], 1)) { out.push(it); seen.add(it.u); }
+      for (const it of await search(words[love], 3, seen)) { out.push(it); seen.add(it.u); }
+      out.push({ t: T.plannerCard, u: L.planner });
+      if (trip.m !== null) out.push({ t: T.festCard, u: L.festivals });
+      if (love === 'drama') out.push({ t: T.filmCard, u: L.filming });
+      if (love === 'kpop') out.push({ t: T.idolCard, u: L.idolTrips });
+      cards(out); anythingElse();
+    }
+    // ---- K-pop ----
+    function kpop() {
+      bot(T.who);
+      choices([...cfg.groups.map((x: any) => [x.n, () => kpopDone(x)] as [string, () => void]), [T.other, () => { input.focus(); }]]);
+    }
+    async function kpopDone(x: { id: string; n: string; q: string[] }) {
+      bot(T.kpopDone.replace('{g}', x.n));
+      const hits = await search(x.q, 4, new Set(), 3); // group name in the title
+      cards([...hits, { t: T.voteCard.replace('{g}', x.n), u: `${L.vote}#${x.id}` }, { t: T.idolCard, u: L.idolTrips }]);
+      anythingElse();
+    }
+    // ---- learn ----
+    function learn() {
+      bot(T.learnQ);
+      const go = async (w: string[]) => { cards(await search(w, 4)); anythingElse(); };
+      choices([
+        [T.lw1, () => go(cfg.en ? ['K-drama words', 'drama'] : ['K-드라마 단어', '드라마'])],
+        [T.lw2, () => go(cfg.en ? ['slang'] : ['슬랭', '신조어'])],
+        [T.lw3, () => go(cfg.en ? ['phrases travel', 'how to say'] : ['여행 회화', '표현'])],
+        [T.lw4, () => { cards([{ t: T.lw4, u: L.quiz }]); anythingElse(); }],
+        [T.lw5, () => { cards([{ t: T.lw5, u: L.correct }]); anythingElse(); }],
+      ]);
+    }
+    async function drama() {
+      bot(T.dramaDone);
+      cards([{ t: T.filmCard, u: L.filming }, ...(await search(cfg.en ? ['K-drama', 'Netflix drama guide'] : ['K-드라마', '넷플릭스 드라마'], 3))]);
+      anythingElse();
+    }
+    // ---- free text ----
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault(); const q = input.value.trim(); if (!q) return;
+      input.value = ''; log.querySelectorAll('.cb-ch').forEach((c) => c.remove()); me(q);
+      const g = cfg.groups.find((x: any) => x.q.some((n: string) => norm(q).includes(norm(n))));
+      if (g) { setTimeout(() => kpopDone(g), 250); return; }
+      const hits = await search([q], 4);
+      setTimeout(() => {
+        if (hits.length) { bot(T.found); cards(hits); }
+        else { bot(T.none); cards([{ t: T.askCard, u: L.ask }]); }
+        anythingElse();
+      }, 250);
+    });
+
+    const open = () => { panel.hidden = false; fab.hidden = true; if (!started) { started = true; start(); loadIndex(); } setTimeout(() => input.focus({ preventScroll: true }), 50); };
+    const close = () => { panel.hidden = true; fab.hidden = false; };
+    fab.addEventListener('click', open);
+    root.querySelector('[data-cb-close]')!.addEventListener('click', close);
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !panel.hidden) close(); });
+
+    // Stay above other bottom bars (post "next" bar, trip total bar, quiz sheet).
+    const lift = () => {
+      let h = 0;
+      document.querySelectorAll<HTMLElement>('.nextbar, .bar, .sheet').forEach((b) => {
+        if (b.hidden || getComputedStyle(b).position !== 'fixed') return;
+        const r = b.getBoundingClientRect(); if (r.height && r.bottom >= innerHeight - 20 && r.top < innerHeight) h = Math.max(h, innerHeight - r.top);
+      });
+      root.style.setProperty('--cb-lift', `${Math.round(h)}px`);
+    };
+    let tick = 0; const onMove = () => { if (tick) return; tick = requestAnimationFrame(() => { tick = 0; lift(); }); };
+    addEventListener('scroll', onMove, { passive: true }); addEventListener('resize', onMove); setInterval(lift, 1500); lift();
+  }
+</script>
+
+<style is:global>
+  .cb { --cb-lift: 0px; }
+  .cb-fab { position: fixed; right: 16px; bottom: calc(16px + var(--cb-lift) + env(safe-area-inset-bottom)); z-index: 70; display: flex; align-items: center; gap: 6px; padding: 11px 16px 11px 13px; border: 0; border-radius: 999px; background: #16161c; color: #fff; font: inherit; font-size: .9rem; cursor: pointer; box-shadow: 0 8px 24px rgba(0,0,0,.25); transition: bottom .2s; }
+  .cb-fab span { font-size: 1.15rem; line-height: 1; }
+  .cb-fab[hidden] { display: none; }
+  .cb-panel { position: fixed; right: 16px; bottom: calc(16px + var(--cb-lift)); z-index: 71; width: min(380px, calc(100vw - 32px)); height: min(560px, calc(100vh - 110px)); display: flex; flex-direction: column; background: #fff; color: #16161c; border: 1px solid var(--line); border-radius: 18px; box-shadow: 0 16px 48px rgba(0,0,0,.22); overflow: hidden; }
+  .cb-panel[hidden] { display: none; }
+  .cb-panel header { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 12px 14px; background: #16161c; color: #fff; }
+  .cb-panel header strong { display: block; font-size: 1rem; }
+  .cb-panel header small { display: block; opacity: .7; font-size: .74rem; }
+  .cb-x { border: 0; background: transparent; color: #fff; font-size: 1.1rem; cursor: pointer; padding: 4px 8px; }
+  .cb-log { flex: 1; overflow-y: auto; padding: 14px 12px; display: flex; flex-direction: column; gap: 8px; background: #f7f7f9; }
+  .cb-b, .cb-u { margin: 0; max-width: 86%; padding: 9px 12px; border-radius: 14px; font-size: .9rem; line-height: 1.45; }
+  .cb-b { align-self: flex-start; background: #fff; border: 1px solid var(--line); border-bottom-left-radius: 4px; }
+  .cb-u { align-self: flex-end; background: var(--accent, #e8344e); color: #fff; border-bottom-right-radius: 4px; }
+  .cb-ch { display: flex; flex-wrap: wrap; gap: 6px; }
+  .cb-ch button { border: 1px solid var(--accent, #e8344e); background: #fff; color: var(--accent, #e8344e); border-radius: 999px; padding: 7px 12px; font: inherit; font-size: .84rem; font-weight: 700; cursor: pointer; }
+  .cb-ch button:hover { background: var(--accent, #e8344e); color: #fff; }
+  .cb-cards { display: flex; flex-direction: column; gap: 6px; }
+  .cb-card { display: block; padding: 9px 12px; background: #fff; border: 1px solid var(--line); border-radius: 12px; color: inherit; text-decoration: none; }
+  .cb-card:hover { border-color: var(--accent, #e8344e); }
+  .cb-card b { display: block; font-size: .86rem; line-height: 1.35; }
+  .cb-card small { color: var(--muted); font-size: .72rem; }
+  .cb-form { display: flex; gap: 6px; padding: 10px; border-top: 1px solid var(--line); background: #fff; }
+  .cb-form input { flex: 1; min-width: 0; padding: 9px 12px; border: 1px solid var(--line); border-radius: 999px; font: inherit; font-size: 16px; }
+  .cb-form button { border: 0; border-radius: 999px; padding: 0 14px; background: #16161c; color: #fff; font: inherit; font-size: .85rem; font-weight: 700; cursor: pointer; }
+  @media (max-width: 560px) {
+    .cb-fab b { display: none; }
+    .cb-fab { padding: 12px; }
+    .cb-panel { right: 8px; left: 8px; width: auto; bottom: 8px; height: calc(100dvh - 70px); }
+  }
+</style>
