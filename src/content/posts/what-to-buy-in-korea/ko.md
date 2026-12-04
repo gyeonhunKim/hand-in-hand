@@ -5,7 +5,7 @@ category: travel
 sticker: pouch
 thumb: "쇼핑 · 선물"
 pubDate: 2026-12-01T10:20:00Z
-updatedDate: 2026-12-02T07:40:00Z
+updatedDate: 2026-12-04T08:30:00Z
 
 ---
 
@@ -49,8 +49,18 @@ updatedDate: 2026-12-02T07:40:00Z
 서울에서 전통 선물은 **인사동**이에요. 한지, 도자기, 차, 붓이 있고, 나선형 공예 쇼핑몰 **쌈지길**이 있어요.
 
 ## 귀국 전에
-- **택스 리펀드**: 계산할 때 여권을 보여 주면 그 자리에서 환급해 주는 가게가 많아요. 영수증은 챙겨 두세요.
+- **택스 리펀드**: 계산할 때 여권을 보여 주면 그 자리에서 환급해 주는 가게가 많아요. 영수증은 챙겨 두세요. 👉 [택스 리펀드 가이드](/ko/posts/korea-tax-refund-shopping-guide/)
 - **세관(EU)**: 비행기로 입국하는 여행자는 **€430**까지 면세예요. 육류와 유제품은 EU 반입이 안 되고, 술은 한도가 있어요(예: 증류주 1L).
+
+## 어디서 살까 (한눈에)
+
+| 품목 | 장소 | 더 보기 |
+|---|---|---|
+| 스킨케어, 화장품 | 올리브영, 명동 | [올리브영 추천템](/ko/posts/olive-young-must-buys/) |
+| 싸고 귀여운 것 | 다이소 | [다이소 추천템](/ko/posts/daiso-korea-best-items/) |
+| 과자, 라면 | 대형마트(이마트·롯데마트), 편의점 | [사 갈 만한 과자](/ko/posts/korean-snacks-to-bring-home/) |
+| 약국 상품 | 약국 | [약국 추천템](/ko/posts/korean-pharmacy-must-buys/) |
+| 앨범, 굿즈 | 홍대, 명동, 코엑스 | [K-pop 굿즈 쇼핑](/ko/posts/kpop-merch-shopping-guide/) |
 
 <div class="kcorner">
 

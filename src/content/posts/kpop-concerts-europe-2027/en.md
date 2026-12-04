@@ -4,8 +4,11 @@ description: "Which K-pop concerts are coming to Europe in 2027? aespa's SYNK: C
 category: idols
 sticker: tower
 pubDate: 2026-11-30T20:30:00Z
+updatedDate: 2026-12-04T08:30:00Z
 words: ["tiketing", "ttechang", "eungwonbong"]
 sources:
+  - { title: "Hallyu Doing: JUSTB announce London date for K-POP RAVE tour 2027", url: "https://www.hallyudoing.com/articles/justb-kpop-rave-london-2027" }
+  - { title: "Soompi: BABYMONSTER announces 2026–2027 world tour", url: "https://www.soompi.com/article/1825066wpp/babymonster-announces-2026-2027-world-tour" }
   - { title: "Live Nation: aespa SYNK : COMPLæXITY world tour", url: "https://news.livenationentertainment.com/news/global-k-pop-force-aespa-unveils-details-of-upcoming-world-tour-2026-27-aespa-live-tour-synk-complaexity" }
   - { title: "Weverse: aespa Europe pre-sale notice", url: "https://weverse.io/aespa/notice/35317" }
   - { title: "The O2: aespa 2027", url: "https://www.theo2.co.uk/events/detail/aespa-2027" }
@@ -34,6 +37,14 @@ aespa's world tour finishes with a **European leg** in early 2027.
 ## KPop Demon Hunters: Golden World Tour (Sept–Oct 2027)
 
 Yes, the Netflix animated hit is going on tour. The **Golden World Tour** starts in North America in June 2027, then comes to Europe in **September** (starting in Zurich, then Milan, Amsterdam, Vienna, Berlin, Hamburg, Copenhagen, Oslo, Cologne, Brussels, Paris and Dublin) and the UK in **October** (Glasgow, Birmingham, Manchester and London's The O2).
+
+## JUSTB: K-POP RAVE European tour (February 2027)
+
+The boy group **JUSTB** has announced a European club tour for February 2027. Reported stops: **Berlin** (opening on 22 February), Bochum, Paris and **London** (Scala, 28 February), plus Amsterdam, Lisbon, Milan and Warsaw. Smaller venues mean tickets go fast; check the group's official accounts for exact dates and sales.
+
+## Waiting for Europe dates
+
+- **BABYMONSTER:** their **CHOOM World Tour** runs through Asia and Australia into January 2027, and YG has said Europe, North and South America dates will be announced later. 👉 [Who are BABYMONSTER?](/posts/who-are-babymonster/)
 
 ## Rumoured, not yet confirmed
 

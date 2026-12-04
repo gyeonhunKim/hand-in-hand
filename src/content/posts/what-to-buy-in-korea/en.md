@@ -1,11 +1,11 @@
 ---
-title: "What to Buy in Korea: 15 Souvenirs Koreans Actually Recommend (and Where to Find Them)"
+title: "What to Buy in Korea (2027): 15 Souvenirs Koreans Actually Recommend (and Where to Find Them)"
 description: "Not sure what to bring home from Korea? A Korean lists the best souvenirs: K-beauty, snacks, cute character goods, socks, traditional gifts. Where to buy them, prices and tax-refund tips."
 category: travel
 sticker: pouch
 thumb: "쇼핑 · 선물"
 pubDate: 2026-12-01T10:20:00Z
-updatedDate: 2026-12-02T07:40:00Z
+updatedDate: 2026-12-04T08:30:00Z
 
 ---
 The suitcase always comes home fuller than it left. Here's what I tell friends to buy in Korea. 🛍️
@@ -48,8 +48,29 @@ Where: any **supermarket** (cheaper than convenience stores). 👉 [Snacks to br
 **Insadong** is the place for traditional gifts in Seoul: hanji paper, ceramics, tea and calligraphy brushes, with **Ssamziegil** as its spiral-shaped craft mall.
 
 ## Before you go home
-- **Tax refund**: show your passport when you pay; many shops refund on the spot. Keep receipts.
+- **Tax refund**: show your passport when you pay; many shops refund on the spot. Keep receipts. 👉 [Korea tax refund guide](/posts/korea-tax-refund-shopping-guide/)
 - **Customs (EU)**: travellers arriving by air can bring goods up to **€430** duty-free. Meat and dairy products can't be brought into the EU. Alcohol has limits (e.g. 1 L of spirits).
+
+## Where to shop (quick guide)
+
+| What | Where | More |
+|---|---|---|
+| Skincare, makeup | Olive Young (everywhere), Myeongdong | [Olive Young must-buys](/posts/olive-young-must-buys/) |
+| Cheap cute things | Daiso | [Daiso best items](/posts/daiso-korea-best-items/) |
+| Snacks, ramyeon | Supermarkets (E-mart, Lotte Mart), convenience stores | [Snacks to bring home](/posts/korean-snacks-to-bring-home/) |
+| Pharmacy items | Pharmacies (약국) | [Korean pharmacy must-buys](/posts/korean-pharmacy-must-buys/) |
+| Albums, K-pop goods | Hongdae, Myeongdong, COEX | [K-pop merch shopping guide](/posts/kpop-merch-shopping-guide/) |
+
+## FAQ
+
+**What is the most popular souvenir from Korea?**
+K-beauty, by far: sheet masks, sunscreen and skincare sets are light, cheap and loved by everyone back home.
+
+**Is shopping cheaper in Korea?**
+Korean brands usually are, especially at Olive Young sales and with 1+1 deals. Add the tax refund on bigger purchases.
+
+**Can I bring Korean food back to Europe?**
+Packaged snacks, ramyeon (check the ingredients) and tea are usually fine; meat and dairy products can't be brought into the EU. 👉 [Snacks to bring home](/posts/korean-snacks-to-bring-home/)
 
 <div class="kcorner">
 
