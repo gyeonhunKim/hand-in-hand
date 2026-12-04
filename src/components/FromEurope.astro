@@ -109,7 +109,8 @@ const ketaHref = live.has('korea-travel-k-eta-2027') ? href(lang, 'posts/korea-t
 
   <section>
     <h2>{en ? '📷 Snapshots' : '📷 일상 사진'}</h2>
-    <div class="me-snaps">{snaps.map(([f, e, k]) => <figure><img src={`/photos/kc-${f}.webp`} alt={en ? e : k} loading="lazy" decoding="async" /><figcaption>{en ? e : k}</figcaption></figure>)}</div>
+    <div class="me-snaps">{snaps.map(([f, e, k]) => <figure><button type="button" class="snap-open" aria-label={en ? `Enlarge: ${e}` : `크게 보기: ${k}`}><img src={`/photos/kc-${f}.webp`} alt={en ? e : k} loading="lazy" decoding="async" /></button><figcaption>{en ? e : k}</figcaption></figure>)}</div>
+    <dialog class="snap-box" aria-label={en ? 'Photo' : '사진'}><img alt="" /><p></p><button type="button" class="snap-x" aria-label={en ? 'Close' : '닫기'}>✕</button></dialog>
   </section>
 
   {stories.length > 0 && <section>
@@ -195,6 +196,13 @@ const ketaHref = live.has('korea-travel-k-eta-2027') ? href(lang, 'posts/korea-t
   .me-snaps { display:grid; grid-template-columns:repeat(auto-fill,minmax(105px,1fr)); gap:8px; }
   .me-snaps figure { margin:0; } .me-snaps img { width:100%; aspect-ratio:1; object-fit:cover; border-radius:14px; display:block; }
   .me-snaps figcaption { font-size:.8rem; color:var(--muted); margin-top:4px; }
+  .snap-open { all:unset; display:block; width:100%; cursor:zoom-in; border-radius:14px; }
+  .snap-open:focus-visible { outline:3px solid var(--accent, #e85d75); outline-offset:2px; }
+  .snap-box { border:0; padding:0; background:transparent; max-width:min(94vw,1100px); max-height:94vh; overflow:visible; }
+  .snap-box::backdrop { background:rgba(0,0,0,.85); }
+  .snap-box img { display:block; max-width:100%; max-height:84vh; object-fit:contain; border-radius:12px; margin:0 auto; cursor:zoom-out; }
+  .snap-box p { color:#fff; text-align:center; margin:10px 0 0; font-size:.95rem; }
+  .snap-x { position:absolute; top:-14px; right:-6px; width:40px; height:40px; border-radius:50%; border:0; background:#fff; color:#111; font-size:1.1rem; cursor:pointer; box-shadow:0 2px 8px rgba(0,0,0,.4); }
   .fe-tools { margin:26px 0; padding:12px 16px; border:1px solid var(--line); border-radius:18px; background:#fafbff; }
   .fe-tools > summary { cursor:pointer; font-weight:800; font-size:1.02rem; }
   .fe-tools[open] > summary { margin-bottom:10px; }
@@ -219,3 +227,16 @@ const ketaHref = live.has('korea-travel-k-eta-2027') ? href(lang, 'posts/korea-t
   .fe-more { list-style:none; padding:0; display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:8px; }
   .fe-more a { display:block; padding:10px 14px; border-radius:12px; background:#eef3ff; font-weight:700; text-decoration:none; color:#1d3fa3; }
 </style>
+
+<script>
+  const box = document.querySelector<HTMLDialogElement>('.snap-box');
+  if (box) {
+    const big = box.querySelector('img')!, cap = box.querySelector('p')!;
+    document.querySelectorAll<HTMLButtonElement>('.snap-open').forEach((b) => b.addEventListener('click', () => {
+      const im = b.querySelector('img')!;
+      big.src = im.src; big.alt = im.alt; cap.textContent = im.alt;
+      box.showModal();
+    }));
+    box.addEventListener('click', (ev) => { if (ev.target === box || ev.target === big || (ev.target as Element).closest('.snap-x')) box.close(); });
+  }
+</script>
