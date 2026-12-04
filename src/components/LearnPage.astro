@@ -15,23 +15,70 @@ const posts = await getPosts(lang, (d) => d.category === 'learn');
 <Base lang={lang} title={t.learnTitle} description={t.learnLead} altPath="learn/">
   <section class="hero"><h1>{t.learnTitle}</h1><p class="lead">{t.learnLead}</p>
     <nav class="lq"><a href={href(lang, 'quiz/')}>📝 {t.topics.quiz}</a><a href={href(lang, 'top5/')}>🍿 Top 5</a><a href={href(lang, 'free/')}>🗺️ {t.topics.free}</a></nav></section>
-  {posts.length > 0 && <div class="grid posts">{posts.map((p) => <PostCard lang={lang} post={p} />)}</div>}
+  <div class="lsearch"><input type="search" id="lsq" placeholder={lang === 'ko' ? '🔍 검색: 사랑해, 욕, 존댓말, 한글…' : '🔍 Search: saranghae, slang, hangul, honorifics…'} aria-label={lang === 'ko' ? '한국어 글·단어 검색' : 'Search Korean lessons and words'} autocomplete="off" /><p class="lcount" id="lscount" aria-live="polite"></p></div>
+  {posts.length > 0 && <section class="pg" data-per="12"><div class="grid posts">{posts.map((p) => <PostCard lang={lang} post={p} />)}</div><nav class="pager" aria-label={lang === 'ko' ? '페이지' : 'Pages'}></nav></section>}
   {levels.map((lv) => {
     const list = words.filter((w) => w.data.level === lv);
     return list.length > 0 && (
-      <section>
+      <section class="pg" data-per="24">
         <h2>{t.levels[lv]}</h2>
         <div class="grid">{list.map((w) => <WordCard lang={lang} word={w} />)}</div>
+        <nav class="pager" aria-label={lang === 'ko' ? '페이지' : 'Pages'}></nav>
       </section>
     );
   })}
+  <p class="lnone" id="lsnone" hidden>{lang === 'ko' ? '검색 결과가 없어요. 다른 단어로 찾아보세요.' : 'Nothing found. Try another word.'}</p>
   <SpeakScript />
 </Base>
+<script>
+  const q = document.getElementById('lsq') as HTMLInputElement | null;
+  const count = document.getElementById('lscount');
+  const none = document.getElementById('lsnone');
+  const ko = document.documentElement.lang === 'ko';
+  const norm = (x: string) => x.toLowerCase().normalize('NFC').replace(/[\s\-'’]+/g, '');
+  const secs = [...document.querySelectorAll<HTMLElement>('.pg')].map((sec) => {
+    const grid = sec.querySelector('.grid')!; const items = [...grid.children] as HTMLElement[];
+    return { sec, items, text: items.map((i) => norm(i.textContent || '')), per: +(sec.dataset.per || 12), page: 0, pager: sec.querySelector<HTMLElement>('.pager')! };
+  });
+  function draw(s: (typeof secs)[number], hits: HTMLElement[]) {
+    const pages = Math.max(1, Math.ceil(hits.length / s.per)); if (s.page >= pages) s.page = pages - 1;
+    s.items.forEach((i) => (i.hidden = true));
+    hits.slice(s.page * s.per, (s.page + 1) * s.per).forEach((i) => (i.hidden = false));
+    s.sec.hidden = hits.length === 0;
+    s.pager.innerHTML = '';
+    if (pages > 1) for (let n = 0; n < pages; n++) {
+      const b = document.createElement('button'); b.type = 'button'; b.textContent = String(n + 1);
+      if (n === s.page) b.setAttribute('aria-current', 'page');
+      b.addEventListener('click', () => { s.page = n; draw(s, hits); s.sec.scrollIntoView({ behavior: 'smooth', block: 'start' }); });
+      s.pager.appendChild(b);
+    }
+  }
+  function run() {
+    const words = norm(q?.value || '').length ? (q!.value.trim().split(/\s+/).map(norm).filter(Boolean)) : [];
+    let total = 0;
+    secs.forEach((s) => { const hits = s.items.filter((_, i) => words.every((w) => s.text[i].includes(w))); total += hits.length; draw(s, hits); });
+    if (count) count.textContent = words.length ? (ko ? `${total}개 찾음` : `${total} found`) : '';
+    if (none) none.hidden = !(words.length && total === 0);
+  }
+  let tm: number | undefined;
+  q?.addEventListener('input', () => { clearTimeout(tm); secs.forEach((s) => (s.page = 0)); tm = window.setTimeout(run, 120); });
+  const pre = new URLSearchParams(location.search).get('q'); if (pre && q) q.value = pre;
+  run();
+</script>
 <style>
   .hero { padding: 36px 0 0; }
   .lead { color: var(--muted); font-size: 1.1rem; max-width: 680px; }
   .grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap:12px; }
   .grid.posts { grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap:16px; margin-bottom:12px; }
+  .lsearch { margin:18px 0 14px; }
+  .lsearch input { width:100%; max-width:520px; padding:12px 16px; border:1px solid var(--line); border-radius:999px; font-size:1rem; background:#fff; color:var(--text); }
+  .lsearch input:focus { outline:none; border-color:var(--accent); }
+  .lcount { color:var(--muted); font-size:.85rem; margin:6px 4px 0; min-height:1em; }
+  .lnone { color:var(--muted); padding:20px 0; }
+  .pager { display:flex; flex-wrap:wrap; gap:6px; justify-content:center; margin:14px 0 22px; }
+  .pager :global(button) { min-width:38px; height:38px; border-radius:10px; border:1px solid var(--line); background:#fff; color:var(--text); font-weight:700; cursor:pointer; }
+  .pager :global(button[aria-current]) { background:var(--accent); border-color:var(--accent); color:#fff; }
+  :global(.pg [hidden]), .pg[hidden], .lnone[hidden] { display:none !important; }
   .lq { display:flex; flex-wrap:wrap; gap:8px; margin-top:14px; }
   .lq a { padding:8px 14px; border-radius:999px; background:#fff; border:1px solid var(--line); font-weight:700; text-decoration:none; color:var(--text); }
   .lq a:hover { border-color:var(--accent); }
