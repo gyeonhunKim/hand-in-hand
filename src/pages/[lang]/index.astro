@@ -20,6 +20,7 @@ const groups = [
 ].filter((g) => g.items.length);
 const translated = own.size;
 const free = (freePages as any)[lang];
+const seenImgs = new Set<string>(); // no repeated thumbnails on one page
 ---
 <Base lang={lang} altPath="">
   <section class="hero">
@@ -36,7 +37,7 @@ const free = (freePages as any)[lang];
   {groups.map((g) => (
     <section>
       <h2>{g.title}</h2>
-      <div class="grid">{g.items.slice(0, 12).map((x) => <PostCard lang={lang} post={x.post} badge={x.l === 'en' ? 'EN' : undefined} />)}</div>
+      <div class="grid">{g.items.slice(0, 12).map((x) => <PostCard lang={lang} post={x.post} badge={x.l === 'en' ? 'EN' : undefined} seen={seenImgs} />)}</div>
     </section>
   ))}
 </Base>

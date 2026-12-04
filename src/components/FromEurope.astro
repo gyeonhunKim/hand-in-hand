@@ -96,6 +96,7 @@ const snaps = [
 ] as const;
 const nowDate = new Date(now.updated).toLocaleDateString(en ? 'en-GB' : 'ko-KR', { year: 'numeric', month: 'long', day: 'numeric' });
 const ketaHref = live.has('korea-travel-k-eta-2027') ? href(lang, 'posts/korea-travel-k-eta-2027/') : 'https://www.k-eta.go.kr';
+const seenImgs = new Set<string>(); // no repeated thumbnails on one page
 ---
 <Base lang={lang} title={en ? 'My Life in Europe: A Korean in Budapest' : '나의 유럽 생활: 부다페스트 사는 한국인'} description={en ? 'Everyday life of a Korean living in Budapest: stories, snapshots, food and cats, what I am up to now, plus Korea trip tools for Europeans.' : '부다페스트 사는 한국인의 일상: 이야기, 사진, 음식과 고양이, 요즘 하는 일, 그리고 유럽에서 한국 가는 사람을 위한 도구.'} altPath="from-europe/" image="/photos/kc-budapest-sunset-castle.webp">
   <section class="me-hero">
@@ -118,7 +119,7 @@ const ketaHref = live.has('korea-travel-k-eta-2027') ? href(lang, 'posts/korea-t
 
   {stories.length > 0 && <section>
     <h2>{en ? '✍️ Stories from Europe' : '✍️ 유럽 이야기'}</h2>
-    <div class="grid">{stories.map((p: any) => <PostCard lang={lang} post={p} />)}</div>
+    <div class="grid">{stories.map((p: any) => <PostCard lang={lang} post={p} seen={seenImgs} />)}</div>
   </section>}
 
   <Support lang={lang} compact />

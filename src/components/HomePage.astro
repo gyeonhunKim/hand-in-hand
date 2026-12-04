@@ -35,7 +35,7 @@ const stars = posts.filter((p: any) => ['idols', 'music'].includes(p.data.catego
 const sectionOf = (p: any) => p.data.series === 'europe' ? 'europe' : p.data.category;
 const shown = new Set<any>(stars); const perSec: Record<string, number> = {};
 const latest: any[] = [];
-for (const p of posts) { if (latest.length >= 4) break; if (shown.has(p)) continue; const k = sectionOf(p); if ((perSec[k] ?? 0) >= 2) continue; perSec[k] = (perSec[k] ?? 0) + 1; latest.push(p); shown.add(p); }
+for (const p of posts) { if (latest.length >= 6) break; if (shown.has(p)) continue; const k = sectionOf(p); if ((perSec[k] ?? 0) >= 2) continue; perSec[k] = (perSec[k] ?? 0) + 1; latest.push(p); shown.add(p); }
 // Shelves: compact lists per section, newest first, skipping posts already shown above.
 const shelf = (f: (p: any) => boolean, n: number) => { const out = posts.filter((p: any) => !shown.has(p) && f(p)).slice(0, n); out.forEach((p: any) => shown.add(p)); return out; };
 // Our series: a small row of links, so returning readers find each series.
@@ -46,13 +46,14 @@ const seriesRow = seriesDefs.map((x) => { const list = posts.filter((p: any) => 
 const shelves = [
   { key: 'travel', title: en ? '🧳 Korea travel' : '🧳 한국 여행', to: 'topics/travel/', items: shelf((p) => p.data.category === 'travel' && p.data.series !== 'europe', 6) },
   { key: 'learn', title: en ? '📚 Learn Korean' : '📚 한국어', to: 'learn/', items: shelf((p) => p.data.category === 'learn', 6) },
-  { key: 'beauty', title: en ? '💄 K-beauty' : '💄 K-뷰티', to: 'topics/beauty/', items: shelf((p) => p.data.category === 'beauty', 4) },
-  { key: 'europe', title: en ? '🌍 From Europe' : '🌍 유럽에서', to: 'from-europe/', items: shelf((p) => p.data.series === 'europe', 4) },
-].filter((s) => s.items.length);
+  { key: 'beauty', title: en ? '💄 K-beauty' : '💄 K-뷰티', to: 'topics/beauty/', items: shelf((p) => p.data.category === 'beauty', 6) },
+  { key: 'europe', title: en ? '🌍 From Europe' : '🌍 유럽에서', to: 'from-europe/', items: shelf((p) => p.data.series === 'europe', 6) },
+].map((s) => ({ ...s, items: s.items.length >= 3 ? s.items.slice(0, Math.floor(s.items.length / 3) * 3) : s.items })).filter((s) => s.items.length);
 // Titles of every page that can receive reactions, so the popular box can label them.
 const index: Record<string, string> = {};
 for (const p of posts) index[href(lang, `posts/${slugOf(p)}/`)] = p.data.title;
 for (const r of await getTitles(lang)) index[href(lang, `title/${r.id.split('/')[0]}/`)] = r.data.title;
+const seenImgs = new Set<string>(); // no repeated thumbnails on one page
 ---
 <Base lang={lang} altPath="" jsonLd={{ '@context': 'https://schema.org', '@graph': [
   { '@type': 'WebSite', '@id': 'https://kchingu.net/#website', url: 'https://kchingu.net/', name: 'KChingu', inLanguage: ['en', 'ko', 'ja'],
@@ -76,30 +77,33 @@ for (const r of await getTitles(lang)) index[href(lang, `title/${r.id.split('/')
   </nav>
   <p class="pcredit">{ktoCredit(doors.map((d) => d.img), lang)}</p>
 
-  <a class="tripcta" href={href(lang, 'my-trip/')}>
-    <span class="ti">✈️</span>
-    <span><strong>{en ? 'Plan your real trip to Korea' : '진짜 한국 여행 계획하기'}</strong><small>{en ? 'Your dates + recent flight prices from your city + your hotel → total cost, festivals on your dates, D-day →' : '날짜 + 내 도시 출발 항공권 가격 + 숙소 → 총경비, 그 기간 축제, D-day →'}</small></span>
-  </a>
-
   {stars.length > 0 && (
     <section>
-      <h2>{en ? '💜 K-pop & stars' : '💜 K-pop & 스타'} <a class="see" href={href(lang, 'topics/kpop/')}>{t.seeAll}</a></h2>
-      <a class="votecta" href={href(lang, 'vote/')}>{en ? '🗳️ Vote for your favourite group & star, every day' : '🗳️ 최애 그룹·스타에 매일 투표하기'} →</a>
+      <div class="shead">
+        <h2>{en ? '💜 K-pop & stars' : '💜 K-pop & 스타'} <a class="see" href={href(lang, 'topics/kpop/')}>{t.seeAll}</a></h2>
+        <a class="votecta" href={href(lang, 'vote/')}>🗳️ {en ? 'Daily fan vote' : '오늘의 최애 투표'} →</a>
+      </div>
       <div class="vleaders" data-vleaders hidden>
         <p class="vl-t">{en ? '🏆 No.1 this month (live)' : '🏆 이번 달 1위 (실시간)'}</p>
         <div class="vl-row">{voteBoards.map((b) => <a class="vl" data-vl={b.key} href={href(lang, 'vote/')} hidden><img alt="" loading="lazy" /><span><small>{b.label}</small><b></b></span></a>)}</div>
       </div>
       <script type="application/json" data-vitems set:html={JSON.stringify(voteItems)} />
-      <div class="grid">{stars.map((p) => <PostCard lang={lang} post={p} />)}</div>
+      <div class="grid">{stars.map((p) => <PostCard lang={lang} post={p} seen={seenImgs} />)}</div>
     </section>
   )}
 
   {latest.length > 0 && (
     <section>
       <h2>{en ? '✨ New on KChingu' : '✨ 새 글'}</h2>
-      <div class="grid">{latest.map((p) => <PostCard lang={lang} post={p} />)}</div>
+      <div class="grid">{latest.map((p) => <PostCard lang={lang} post={p} seen={seenImgs} />)}</div>
     </section>
   )}
+
+  <section class="popular" data-popular hidden>
+    <h2>{t.popular}</h2>
+    <ol data-popular-list></ol>
+    <script type="application/json" data-index set:html={JSON.stringify(index)} />
+  </section>
 
   {seriesRow.length > 0 && (
     <section class="series">
@@ -111,15 +115,15 @@ for (const r of await getTitles(lang)) index[href(lang, `title/${r.id.split('/')
   {shelves.map((sh) => (
     <section class="shelf">
       <h2>{sh.title} <a class="see" href={href(lang, sh.to)}>{t.seeAll}</a></h2>
+      {sh.key === 'travel' && (
+  <a class="tripcta" href={href(lang, 'my-trip/')}>
+        <span class="ti">✈️</span>
+        <span><strong>{en ? 'Plan your real trip to Korea' : '진짜 한국 여행 계획하기'}</strong><small>{en ? 'Your dates + recent flight prices from your city + your hotel → total cost, festivals on your dates, D-day →' : '날짜 + 내 도시 출발 항공권 가격 + 숙소 → 총경비, 그 기간 축제, D-day →'}</small></span>
+      </a>
+      )}
       <div class="minis">{sh.items.map((p) => <MiniCard lang={lang} post={p} />)}</div>
     </section>
   ))}
-
-  <section class="popular" data-popular hidden>
-    <h2>{t.popular}</h2>
-    <ol data-popular-list></ol>
-    <script type="application/json" data-index set:html={JSON.stringify(index)} />
-  </section>
 
   <SpeakScript />
 </Base>
@@ -194,7 +198,11 @@ for (const r of await getTitles(lang)) index[href(lang, `title/${r.id.split('/')
   .dtext span { font-size:.88rem; line-height:1.35; opacity:.92; }
   .pcredit { margin:6px 0 0; font-size:.72rem; color: var(--muted); }
   section h2 { margin-top:34px; }
-  .votecta { display:inline-block; margin:0 0 14px; padding:10px 16px; border-radius:999px; background: var(--accent); color:#fff; font-weight:800; text-decoration:none; }
+  .shead { display:flex; align-items:flex-end; justify-content:space-between; gap:12px; flex-wrap:wrap; margin:34px 0 14px; }
+  .shead h2 { margin:0; }
+  .votecta { display:inline-flex; align-items:center; gap:4px; padding:8px 14px; border-radius:999px; background: var(--accent-soft); color: var(--accent); font-weight:800; font-size:.9rem; text-decoration:none; transition: background .15s, color .15s; }
+  .votecta:hover { background: var(--accent); color:#fff; }
+  .shelf .tripcta { margin: 0 0 12px; }
   .vleaders { margin: 0 0 16px; } .vl-t { margin:0 0 8px; font-weight:800; font-size:.95rem; }
   .vl-row { display:grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap:8px; }
   .vl { display:flex; align-items:center; gap:8px; padding:6px 10px 6px 6px; border-radius:14px; background:#fff; border:1px solid var(--line); text-decoration:none; color:var(--text); }
@@ -214,6 +222,7 @@ for (const r of await getTitles(lang)) index[href(lang, `title/${r.id.split('/')
   @media (max-width: 900px) { .doors { grid-template-columns: repeat(2, 1fr); } }
   @media (max-width: 520px) { .door { aspect-ratio: 1 / 1; } .dtext strong { font-size:1.15rem; } .dtext span { font-size:.8rem; } }
   .series .srow { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 8px; }
+  @media (min-width: 1000px) { .series .srow { grid-template-columns: repeat(5, 1fr); } }
   @media (max-width: 640px) { .series .srow { grid-template-columns: 1fr 1fr; } .series .srow small { display: none; } .series .srow a { padding: 10px 12px; } }
   .series .srow a { display: flex; flex-direction: column; gap: 3px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 14px; color: inherit; text-decoration: none; background: var(--card, #fff); }
   .series .srow a:hover { border-color: var(--accent); }

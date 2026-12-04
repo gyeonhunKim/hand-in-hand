@@ -5,7 +5,7 @@ category: idols
 sticker: cat/party
 thumb: "BTS 세트 · 추억"
 pubDate: 2026-12-04T09:38:00Z
-image: /photos/cc-grp-bts.webp
+image: /photos/art-hearts.webp
 sources:
   - { title: "맥도날드: BTS 세트 발표 (공식)", url: "https://corporate.mcdonalds.com/corpmcd/our-stories/article/bts-meal.html" }
   - { title: "맥도날드: BTS 세트 출시 (공식)", url: "https://corporate.mcdonalds.com/corpmcd/en-us/our-stories/article/ourstories.bts-menu-collab-here.html" }

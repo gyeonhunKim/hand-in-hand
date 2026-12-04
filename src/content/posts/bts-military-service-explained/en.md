@@ -5,7 +5,7 @@ category: idols
 sticker: hanguk
 thumb: "BTS · 군대"
 pubDate: 2026-12-04T09:38:00Z
-image: /photos/cc-grp-bts.webp
+image: /photos/cc-star-v.webp
 words: [comeback, maknae]
 sources:
   - { title: "Al Jazeera: South Korea passes law allowing BTS stars to defer military service (Dec 2020)", url: "https://www.aljazeera.com/news/2020/12/2/south-korea-passes-law-allowing-bts-artists-to-postpone-service" }
@@ -25,6 +25,8 @@ sources:
 - Most men serve in their **20s**: about **18 months** in the army (navy and air force a bit longer).
 - Some serve as **social service agents** (사회복무요원) at public offices instead, as decided by the Military Manpower Administration.
 - **Everyone** goes through it: actors, athletes, idols. That's why your favourite group often goes on a "military hiatus" around the members' late 20s. 👉 [SEVENTEEN's Mingyu and military service](/posts/seventeen-mingyu-military-service/)
+
+<figure class="photo"><img src="/photos/cc-star-v.webp" alt="BTS member V in October 2025" width="480" height="564" loading="lazy" /><figcaption>V in October 2025. Photo: 티비텐 / <a href="https://commons.wikimedia.org/wiki/File:BTS%27s_V_20251004_03.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></figcaption></figure>
 
 ## The "BTS law" (2020)
 Before 2020, only certain athletes, classical musicians and a few others could postpone service. After "Dynamite" topped the Billboard Hot 100, the National Assembly passed an amendment in **December 2020**: pop artists recognised by the culture minister for raising Korea's profile could **postpone enlistment until 30** (Al Jazeera). It was a postponement, **not an exemption**. There was a long public debate about exemptions, and in the end **all seven members served**.

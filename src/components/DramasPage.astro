@@ -17,6 +17,7 @@ const cards = await Promise.all(titles.map(async (e) => {
   const services = a ? Object.entries(a.regions).flatMap(([c, list]) => list.map((s) => `${c}:${s.service}`)) : [];
   return { e, services };
 }));
+const seenImgs = new Set<string>(); // no repeated thumbnails on one page
 ---
 <Base lang={lang} title={t.topics.dramas} altPath="dramas/">
   <section class="hero">
@@ -24,7 +25,7 @@ const cards = await Promise.all(titles.map(async (e) => {
     <p class="lead">{lang !== 'ko' ? 'Reviews by a Korean: where to watch legally in your country, what the subtitles miss, and how Korea reacted.' : '한국인의 리뷰: 내 나라에서 합법적으로 보는 곳, 자막이 놓친 것, 한국 반응까지.'}</p>
   </section>
 
-  {dramaPosts.length > 0 && <div class="grid posts">{dramaPosts.map((p) => <PostCard lang={lang} post={p} />)}</div>}
+  {dramaPosts.length > 0 && <div class="grid posts">{dramaPosts.map((p) => <PostCard lang={lang} post={p} seen={seenImgs} />)}</div>}
 
   <div class="controls">
     <input type="search" id="q" placeholder={t.searchPlaceholder} aria-label={t.searchPlaceholder} />

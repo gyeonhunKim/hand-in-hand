@@ -3,7 +3,7 @@ title: "방탄소년단 컴백 앨범이 왜 'ARIRANG'일까: 외국인 아미�
 description: "2026년 3월, 일곱 명이 다시 모인 방탄소년단의 ARIRANG. 외국인 팬에게 아리랑이 한국 사람에게 어떤 의미인지, 그 제목에 한국 팬들이 왜 울컥했는지, 1년 내내 쓴 팬 용어(완전체, 전역, 군백기)를 설명해 주세요."
 category: idols
 sticker: hanguk
-image: /photos/cc-grp-bts.webp
+image: /photos/art-album-stack.webp
 pubDate: 2026-12-03T08:30:00Z
 words: [comeback, choeae, maknae]
 sources:

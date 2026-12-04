@@ -88,6 +88,7 @@ const others = (['seoul', 'busan', 'jeju'] as const).filter((c) => c !== city);
 const ON = { seoul: ['Seoul', '서울'], busan: ['Busan', '부산'], jeju: ['Jeju', '제주'] };
 const title = en ? `${N} Travel Guide by a Korean: What to Do, Eat, Buy & K-Drama Spots` : `외국인 친구에게 보내는 ${N} 여행 게시판: 할 것, 먹을 것, 살 것, 촬영지`;
 const desc = en ? `Everything about ${N} in one place, from a Korean: quick facts, top picks, K-drama filming locations, local food and souvenirs, how to live like a local and every ${N} guide.` : `${N}의 모든 것을 한곳에. 한눈에 보는 정보, 한국인 추천, 촬영지, 먹을 것과 사 갈 것, 한국 사람처럼 놀기, ${N} 관련 글 전체.`;
+const seenImgs = new Set<string>(); // no repeated thumbnails on one page
 ---
 <Base lang={lang} title={title} description={desc} altPath={`${city}/`} image={CITY.photo}>
   <section class="ch-hero" style={`--img:url(${CITY.photo})`}>
@@ -135,7 +136,7 @@ const desc = en ? `Everything about ${N} in one place, from a Korean: quick fact
   {cityPosts.length > 0 && (
     <section>
       <h2>📚 {en ? `All ${N} guides` : `${N} 글 전체`}</h2>
-      <div class="grid">{cityPosts.map((p: any) => <PostCard lang={lang} post={p} />)}</div>
+      <div class="grid">{cityPosts.map((p: any) => <PostCard lang={lang} post={p} seen={seenImgs} />)}</div>
     </section>
   )}
   <p class="muted small">{en ? 'Photos: Korea Tourism Organization (KOGL Type 1).' : '사진: 한국관광공사 (공공누리 제1유형).'}</p>

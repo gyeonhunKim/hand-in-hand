@@ -5,7 +5,7 @@ category: learn
 sticker: hanguk
 thumb: "BTS로 한국어"
 pubDate: 2026-12-04T09:35:00Z
-image: /photos/cc-grp-bts.webp
+image: /photos/art-noraebang.webp
 words: [saranghae, maknae, choeae]
 ---
 Many BTS songs have a Korean title that's different from the English one, and the Korean often says more. Here are **12 titles, word by word**, so you can sing along and actually use the words. 🎧

@@ -108,6 +108,7 @@ const jsonLdPost = {
   mainEntityOfPage: _url, url: _url, ...(img ? { image: new URL(img, Astro.site!).href } : {}),
 };
 const jsonLd = { '@context': 'https://schema.org', '@graph': [{ ...jsonLdPost, '@context': undefined }, crumbs] };
+const seenImgs = new Set<string>(); // no repeated thumbnails on one page
 ---
 <Base lang={lang} title={d.title} description={d.description} altPath={`posts/${slug}/`} langs={await postLangs(slug)} canonicalPath={fallback ? href('en', `posts/${slug}/`) : undefined} article={{ published: d.pubDate, section: d.category }} jsonLd={jsonLd} image={img ?? `${import.meta.env.BASE_URL}covers/${slug}-${contentLang}.jpg`}>
   <article class="post">
@@ -184,7 +185,7 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [{ ...jsonLdPost, '
     {more.length > 0 && (
       <section class="readnext">
         <h2>{lang === 'ko' ? '👉 이어서 읽기' : '👉 Read next'}</h2>
-        <div class="grid">{more.map((p) => <PostCard lang={lang} post={p} />)}</div>
+        <div class="grid">{more.map((p) => <PostCard lang={lang} post={p} seen={seenImgs} />)}</div>
       </section>
     )}
     {lang === 'en' && <QuickAnswer slug={slug} part="faq" />}

@@ -5,7 +5,7 @@ category: idols
 sticker: hanguk
 thumb: "BTS · 군대"
 pubDate: 2026-12-04T09:38:00Z
-image: /photos/cc-grp-bts.webp
+image: /photos/cc-star-v.webp
 words: [comeback, maknae]
 sources:
   - { title: "Al Jazeera: South Korea passes law allowing BTS stars to defer military service (Dec 2020)", url: "https://www.aljazeera.com/news/2020/12/2/south-korea-passes-law-allowing-bts-artists-to-postpone-service" }
@@ -25,6 +25,8 @@ sources:
 - ほとんどの男性は**20代**で服務: 陸軍なら約**18か月**（海軍と空軍は少し長め）。
 - 兵務庁の判定により、公共機関で働く**社会服務要員**（사회복무요원）として服務する人もいます。
 - 俳優、スポーツ選手、アイドル、**全員**が対象。だから推しのグループはメンバーが20代後半になるころ「軍白期」に入ることが多いんです。👉 [SEVENTEENミンギュと兵役](/ja/posts/seventeen-mingyu-military-service/)
+
+<figure class="photo"><img src="/photos/cc-star-v.webp" alt="2025年10月、BTSのV" width="480" height="564" loading="lazy" /><figcaption>2025年10月のV。写真: 티비텐 / <a href="https://commons.wikimedia.org/wiki/File:BTS%27s_V_20251004_03.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></figcaption></figure>
 
 ## 「BTS法」（2020年）
 2020年以前は、一部のスポーツ選手やクラシック音楽家などしか延期できませんでした。「Dynamite」がビルボードHOT100で1位になったあと、**2020年12月**に国会が改正案を可決。国の名を高めたとして文化体育観光部長官が認めたポップアーティストは、**30歳まで入隊を延期**できるようになりました（Al Jazeera）。これは延期であって**免除ではありません**。免除をめぐって長い議論がありましたが、最終的に**7人全員が服務しました**。

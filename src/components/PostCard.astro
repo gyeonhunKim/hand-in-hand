@@ -3,16 +3,18 @@ import { ui, href, type Lang, locale, localCover } from '../i18n/ui';
 import { postSlug } from '../lib/posts';
 import fs from 'node:fs';
 import path from 'node:path';
-interface Props { lang: Lang; post: any; badge?: string }
-const { lang, post, badge } = Astro.props; const t = ui[lang]; const d = post.data;
+interface Props { lang: Lang; post: any; badge?: string; seen?: Set<string> }
+const { lang, post, badge, seen } = Astro.props; const t = ui[lang]; const d = post.data;
 const slug = postSlug(post.id);
 const contentLang = post.id.split('/')[1];
 const gen = `covers/${slug}-${contentLang}-card.jpg`;
 const genUrl = fs.existsSync(path.join(process.cwd(), 'public', gen)) ? `${import.meta.env.BASE_URL}${gen}` : null;
 // KTO / own photos get the generated card (photo + title hook); key art and infographics are shown as they are.
 // Free-licensed celebrity photos (cc-*) are portraits: show the whole photo over a blurred copy, so faces are never cut off.
-const portrait = /^\/photos\/cc-/.test(d.image ?? '');
-const cover = (/^\/photos\/(kto|kc)-/.test(d.image ?? '') && genUrl) || (localCover(d.image, lang) ?? genUrl);
+// In a list (seen = shared Set), a photo that already appeared above is not repeated: that card falls back to its generated cover or sticker.
+const dup = !!(seen && d.image && seen.has(d.image)); if (seen && d.image) seen.add(d.image);
+const portrait = !dup && /^\/photos\/cc-/.test(d.image ?? '');
+const cover = dup ? genUrl : (/^\/photos\/(kto|kc)-/.test(d.image ?? '') && genUrl) || (localCover(d.image, lang) ?? genUrl);
 const now = process.env.SITE_NOW ? new Date(process.env.SITE_NOW) : new Date();
 const isNew = now.getTime() - d.pubDate.getTime() < 3 * 86_400_000;
 const isUpdated = !isNew && d.updatedDate && now.getTime() - d.updatedDate.getTime() < 7 * 86_400_000;

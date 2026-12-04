@@ -5,7 +5,7 @@ category: learn
 sticker: hanguk
 thumb: "BTS로 한국어"
 pubDate: 2026-12-04T09:35:00Z
-image: /photos/cc-grp-bts.webp
+image: /photos/art-noraebang.webp
 words: [saranghae, maknae, choeae]
 ---
 BTS 노래는 영어 제목과 한국어 제목이 다른 경우가 많고, 한국어 제목에 더 많은 뜻이 담겨 있어요. 외국인 친구에게 설명해 주기 좋은 **제목 12개**를 한 단어씩 풀었어요. 🎧

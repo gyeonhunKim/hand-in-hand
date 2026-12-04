@@ -5,7 +5,7 @@ category: idols
 sticker: hanguk
 thumb: "BTS · 군대"
 pubDate: 2026-12-04T09:38:00Z
-image: /photos/cc-grp-bts.webp
+image: /photos/cc-star-v.webp
 words: [comeback, maknae]
 sources:
   - { title: "Al Jazeera: BTS 입영 연기 가능하게 한 법 통과 (2020.12)", url: "https://www.aljazeera.com/news/2020/12/2/south-korea-passes-law-allowing-bts-artists-to-postpone-service" }
@@ -25,6 +25,8 @@ sources:
 - 대부분 **20대**에 복무하고, 육군 약 **18개월**(해군·공군은 조금 더 길어요).
 - 병무청 판정에 따라 공공기관에서 일하는 **사회복무요원**으로 복무하기도 해요.
 - 배우, 운동선수, 아이돌 **모두** 가요. 그래서 그룹마다 20대 후반에 "군백기"가 와요. 👉 [세븐틴 민규와 병역](/ko/posts/seventeen-mingyu-military-service/)
+
+<figure class="photo"><img src="/photos/cc-star-v.webp" alt="2025년 10월, 방탄소년단 뷔" width="480" height="564" loading="lazy" /><figcaption>2025년 10월의 뷔. 사진: 티비텐 / <a href="https://commons.wikimedia.org/wiki/File:BTS%27s_V_20251004_03.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></figcaption></figure>
 
 ## "BTS법" (2020)
 원래는 일부 운동선수, 순수예술인 등만 입영 연기 특례가 있었어요. "Dynamite"가 빌보드 핫100 1위를 한 뒤, **2020년 12월** 국회가 대중문화예술인도 **30세까지 입영 연기**를 할 수 있게 법을 바꿨어요 (Al Jazeera). **면제가 아니라 연기**였고, 결국 **7명 모두 복무**했어요.

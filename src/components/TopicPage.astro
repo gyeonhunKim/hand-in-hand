@@ -10,13 +10,14 @@ const sticker = { beauty: 'compact', idols: 'headphones', music: 'headphones', t
 const title = topic === 'idoltrip' ? t.idoltripTitle : topic === 'hot' ? t.hotTitle : topic === 'local' ? t.localTitle : topic === 'top5' ? t.top5Title : t.topics[topic];
 const lead = topic === 'idoltrip' ? t.idoltripLead : topic === 'hot' ? t.hotLead : topic === 'local' ? t.localLead : topic === 'top5' ? t.top5Lead : t.topicLeads[topic];
 const path = topic === 'idoltrip' ? 'idol-trips/' : topic === 'hot' ? 'hot/' : topic === 'local' ? 'local/' : topic === 'top5' ? 'top5/' : `topics/${topic}/`;
+const seenImgs = new Set<string>(); // no repeated thumbnails on one page
 ---
 <Base lang={lang} title={title} description={lead} altPath={path}>
   <section class={`thero ${topic}`}>
     <div><h1><img class="sti" src={`/stickers/v2/${sticker}.webp`} alt="" width="48" height="48" />{title}</h1><p>{lead}</p></div>
   </section>
   {posts.length
-    ? <div class="grid">{posts.map((p) => <PostCard lang={lang} post={p} />)}</div>
+    ? <div class="grid">{posts.map((p) => <PostCard lang={lang} post={p} seen={seenImgs} />)}</div>
     : <p class="muted">{lang !== 'ko' ? 'New posts are coming soon!' : '곧 새 글이 올라와요!'}</p>}
 </Base>
 <style>

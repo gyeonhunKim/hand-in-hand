@@ -11,12 +11,13 @@ const { lang } = Astro.props; const t = ui[lang];
 const words = await getCollection('words');
 const levels = ['beginner', 'intermediate'] as const;
 const posts = await getPosts(lang, (d) => d.category === 'learn');
+const seenImgs = new Set<string>(); // no repeated thumbnails on one page
 ---
 <Base lang={lang} title={t.learnTitle} description={t.learnLead} altPath="learn/">
   <section class="hero"><h1>{t.learnTitle}</h1><p class="lead">{t.learnLead}</p>
     <nav class="lq"><a href={href(lang, 'quiz/')}>📝 {t.topics.quiz}</a><a href={href(lang, 'top5/')}>🍿 Top 5</a><a href={href(lang, 'free/')}>🗺️ {t.topics.free}</a></nav></section>
   <div class="lsearch"><input type="search" id="lsq" placeholder={lang === 'ko' ? '🔍 검색: 사랑해, 욕, 존댓말, 한글…' : '🔍 Search: saranghae, slang, hangul, honorifics…'} aria-label={lang === 'ko' ? '한국어 글·단어 검색' : 'Search Korean lessons and words'} autocomplete="off" /><p class="lcount" id="lscount" aria-live="polite"></p></div>
-  {posts.length > 0 && <section class="pg" data-per="12"><div class="grid posts">{posts.map((p) => <PostCard lang={lang} post={p} />)}</div><nav class="pager" aria-label={lang === 'ko' ? '페이지' : 'Pages'}></nav></section>}
+  {posts.length > 0 && <section class="pg" data-per="12"><div class="grid posts">{posts.map((p) => <PostCard lang={lang} post={p} seen={seenImgs} />)}</div><nav class="pager" aria-label={lang === 'ko' ? '페이지' : 'Pages'}></nav></section>}
   {levels.map((lv) => {
     const list = words.filter((w) => w.data.level === lv);
     return list.length > 0 && (

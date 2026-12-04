@@ -5,7 +5,7 @@ category: idols
 sticker: cat/party
 thumb: "BTS 세트 · 추억"
 pubDate: 2026-12-04T09:38:00Z
-image: /photos/cc-grp-bts.webp
+image: /photos/art-hearts.webp
 sources:
   - { title: "McDonald's: McDonald's and BTS partner to offer the supergroup's favorite order (official)", url: "https://corporate.mcdonalds.com/corpmcd/our-stories/article/bts-meal.html" }
   - { title: "McDonald's: The much anticipated McDonald's x BTS menu collab is officially here (official)", url: "https://corporate.mcdonalds.com/corpmcd/en-us/our-stories/article/ourstories.bts-menu-collab-here.html" }

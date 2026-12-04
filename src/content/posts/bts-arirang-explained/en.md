@@ -3,7 +3,7 @@ title: "Why BTS Called Their Comeback Album ARIRANG: What the Title Means to Kor
 description: "BTS came back as seven with ARIRANG in March 2026. A Korean explains what Arirang means, why the title moved Korean fans, the Korean words fans used all year (완전체, 전역, 군백기) and where to start."
 category: idols
 sticker: hanguk
-image: /photos/cc-grp-bts.webp
+image: /photos/art-album-stack.webp
 pubDate: 2026-12-03T08:30:00Z
 words: [comeback, choeae, maknae]
 sources:

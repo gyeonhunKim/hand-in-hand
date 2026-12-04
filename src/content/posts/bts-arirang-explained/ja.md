@@ -3,7 +3,7 @@ title: "BTSがカムバックアルバムを『ARIRANG』と名付けた理由�
 description: "BTSは2026年3月、『ARIRANG』で7人そろって帰ってきました。韓国人が、アリランの意味、タイトルが韓国のファンの心を動かした理由、1年中ファンが使った韓国語（완전체、전역、군백기）、どこから聴くかを解説。"
 category: idols
 sticker: hanguk
-image: /photos/cc-grp-bts.webp
+image: /photos/art-album-stack.webp
 pubDate: 2026-12-03T08:30:00Z
 words: [comeback, choeae, maknae]
 sources:

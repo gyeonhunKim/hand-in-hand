@@ -25,6 +25,7 @@ const jsonLd = area ? {
       { '@type': 'ListItem', position: 3, name } ] },
     { '@type': 'ItemList', itemListElement: posts.slice(0, 20).map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: new URL(href(lang, `posts/${postSlug(p.id)}/`), site).href, name: p.data.title })) },
   ] } : undefined;
+const seenImgs = new Set<string>(); // no repeated thumbnails on one page
 ---
 <Base lang={lang} title={title} description={desc} altPath={inOther ? path : null} jsonLd={jsonLd}>
   <nav class="crumbs"><a href={href(lang, '')}>{SITE_NAME}</a> › <a href={href(lang, 'area/')}>{en ? 'Neighbourhoods' : '동네별'}</a>{area && <> › {name}</>}</nav>
@@ -35,7 +36,7 @@ const jsonLd = area ? {
   </section>
   {area ? (
     <>
-      <div class="grid">{posts.map((p) => <PostCard lang={lang} post={p} />)}</div>
+      <div class="grid">{posts.map((p) => <PostCard lang={lang} post={p} seen={seenImgs} />)}</div>
       <StayBox lang={lang} places={[area.city]} title={en ? `Where to stay near ${name}` : `${name} 근처 숙소`} />
       <h2>{en ? 'Other neighbourhoods' : '다른 동네'}</h2>
     </>

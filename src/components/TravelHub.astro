@@ -37,6 +37,7 @@ const start = [
 ].filter(([s]) => live.has(s));
 const title = en ? 'Korea Travel Guide by a Korean: Destinations, Itineraries, Budget & Tips' : '외국인 친구에게 보내는 한국 여행 가이드';
 const lead = t.topicLeads.travel;
+const seenImgs = new Set<string>(); // no repeated thumbnails on one page
 ---
 <Base lang={lang} title={title} description={lead} altPath="topics/travel/" image={P('kto-bukchon-roofs')}>
   <section class="thero">
@@ -108,7 +109,7 @@ const lead = t.topicLeads.travel;
 
   <section>
     <h2><img class="sti" src="/stickers/v2/suitcase.webp" alt="" width="40" height="40" loading="lazy" />{x?.all ?? (en ? 'All travel guides' : '여행 글 전체')}</h2>
-    <div class="grid">{posts.map((p) => <PostCard lang={lang} post={p} />)}</div>
+    <div class="grid">{posts.map((p) => <PostCard lang={lang} post={p} seen={seenImgs} />)}</div>
   </section>
 </Base>
 <style>
