@@ -1,0 +1,137 @@
+---
+// "Ask a Korean": visitors send a question; the owner answers picked ones in /admin. Answered ones load from /api/questions.
+import Base from '../layouts/Base.astro';
+import { href, type Lang } from '../i18n/ui';
+interface Props { lang: Lang }
+const { lang } = Astro.props; const en = lang !== 'ko';
+const topics: [string, string, string][] = [
+  ['travel', '✈️ Korea travel', '✈️ 한국 여행'], ['korean', '🗣️ Korean language', '🗣️ 한국어'], ['kpop', '🎤 K-pop & fan life', '🎤 케이팝·덕질'],
+  ['drama', '🎬 K-dramas & shows', '🎬 드라마·예능'], ['food', '🍜 Food & daily life', '🍜 음식·생활'], ['europe', '🇪🇺 Europe ↔ Korea', '🇪🇺 유럽 ↔ 한국'], ['other', '💬 Anything else', '💬 기타'],
+];
+const topicLabel = Object.fromEntries(topics.map(([k, e, ko]) => [k, en ? e : ko]));
+const P = (slug: string) => href(lang, `posts/${slug}/`);
+const examples = en ? [
+  ['travel', 'T-money or WOWPASS: which one should I get?', `Both work on the subway and buses. T-money is a plain transport card you top up with cash. WOWPASS is a prepaid card that also works as a T-money card, and you can load it with foreign cash at its machines and pay in shops. For a short trip, either is fine. More in <a href="${P('tmoney-vs-wowpass')}">T-money vs WOWPASS</a>.`],
+  ['korean', 'Do I need to speak Korean to travel in Korea?', `No. Subway signs and announcements in Seoul and Busan are in English too, and apps like Naver Map and Papago help a lot. Learning to read Hangul (it takes an afternoon) makes menus and signs much easier: <a href="${P('learn-hangul-30-minutes')}">Learn Hangul in 30 minutes</a>.`],
+  ['kpop', 'How can a foreigner buy K-pop concert tickets in Korea?', `Many concerts sell part of the tickets through the ticket sites' global (English) pages, often with fan-club presales first. The details change for every show, so always follow the official notice. Step by step: <a href="${P('how-to-buy-kpop-concert-tickets-korea')}">How to buy K-pop concert tickets in Korea</a>.`],
+  ['europe', 'Is Korea expensive compared to Europe?', `Public transport and everyday food are usually cheaper than in Western Europe; hotels in central Seoul and cafés can feel similar. It depends a lot on your style, so check current prices before you go. Rough numbers: <a href="${P('korea-travel-budget')}">Korea travel budget</a>.`],
+] : [
+  ['travel', '티머니랑 WOWPASS 중에 뭘 사야 해요?', `둘 다 지하철·버스에서 쓸 수 있어요. 티머니는 현금으로 충전하는 교통카드예요. WOWPASS는 티머니 기능이 들어간 선불카드라서, 기계에서 외화로 충전하고 가게에서 결제도 할 수 있어요. 짧은 여행이면 둘 다 괜찮아요. 자세히: <a href="${P('tmoney-vs-wowpass')}">티머니 vs WOWPASS</a>.`],
+  ['korean', '한국어를 못해도 한국 여행할 수 있어요?', `네. 서울·부산 지하철은 안내판과 방송이 영어로도 나오고, 네이버 지도와 파파고가 큰 도움이 돼요. 한글 읽기만 익혀도(반나절이면 돼요) 메뉴판과 간판이 훨씬 쉬워져요: <a href="${P('learn-hangul-30-minutes')}">30분 한글 배우기</a>.`],
+  ['kpop', '외국인은 한국 콘서트 표를 어떻게 사요?', `많은 공연이 예매 사이트의 글로벌(영문) 페이지에서 일부 표를 팔고, 팬클럽 선예매가 먼저 열리는 경우가 많아요. 공연마다 방식이 달라서 꼭 공식 공지를 따라 주세요. 단계별 정리: <a href="${P('how-to-buy-kpop-concert-tickets-korea')}">한국 케이팝 콘서트 예매 방법</a>.`],
+  ['europe', '유럽보다 한국 여행이 비싸요?', `대중교통과 일상 식사는 서유럽보다 대체로 싸고, 서울 중심가 숙소와 카페는 비슷하게 느껴질 수 있어요. 여행 스타일에 따라 크게 달라지니 가기 전에 최신 가격을 확인하세요. 대략적인 예산: <a href="${P('korea-travel-budget')}">한국 여행 경비</a>.`],
+];
+const T = en ? {
+  title: 'Ask a Korean: questions about Korea, answered by a Korean in Hungary',
+  desc: 'Send your question about Korea travel, Korean, K-pop, K-dramas or going from Europe to Korea. A Korean living in Hungary (who also builds this site) picks questions and answers them here.',
+  h1: 'Ask a Korean 🙋', lead: 'Curious about Korea? Travel, Korean words, fan life, food, or going from Europe: ask anything. I’m a Korean developer living in Hungary 🇭🇺 and I build this site. I can’t answer every question, but I read them all and answer the ones that help the most people here.',
+  rules: ['No email needed. Answers appear on this page.', 'Questions about idols’ private lives, dating or rumours won’t be answered.', 'Hours and prices change: answers are a starting point, so check before you go.'],
+  topic: 'Topic', q: 'Your question', qPh: 'e.g. Which area in Seoul is best for a first trip?', name: 'Nickname (optional, shown with the answer)',
+  consent: 'I agree that my question and nickname may be shown on this page with the answer. Unanswered questions are deleted after 90 days.',
+  send: 'Send my question', sending: 'Sending…', ok: 'Thank you! 🙏 Your question has arrived. If I pick it, the answer will appear on this page.',
+  answered: 'Answered questions', examples: 'Questions people often have (examples)', exNote: 'Example questions written by us to show how answers look.', none: '', by: 'asked by',
+  errors: { length: 'Please write between 10 and 800 characters.', limit: 'You can send 3 questions per day. Come back tomorrow!', network: 'Could not send. Please try again.' },
+} : {
+  title: '한국인에게 물어보세요: 헝가리 사는 한국인이 답해요',
+  desc: '한국 여행, 한국어, 케이팝, 드라마, 유럽에서 한국 가기까지. 궁금한 걸 남기면 헝가리 사는 한국인 개발자(이 사이트 운영자)가 골라서 답해요.',
+  h1: '한국인에게 물어보세요 🙋', lead: '한국이 궁금하세요? 여행, 한국어 단어, 덕질, 음식, 유럽에서 한국 가기까지 뭐든 물어보세요. 저는 헝가리 사는 한국인 개발자 🇭🇺이고 이 사이트를 만들고 있어요. 모든 질문에 답하진 못하지만 전부 읽고, 많은 분께 도움이 될 질문부터 여기에 답해요.',
+  rules: ['이메일은 필요 없어요. 답변은 이 페이지에 올라와요.', '연예인 사생활·열애·루머 관련 질문에는 답하지 않아요.', '운영 시간과 가격은 바뀔 수 있어요. 답변은 참고용이니 가기 전에 확인하세요.'],
+  topic: '주제', q: '질문', qPh: '예: 처음 서울 가면 어느 동네에 묵는 게 좋아요?', name: '닉네임 (선택, 답변과 함께 표시돼요)',
+  consent: '질문과 닉네임이 답변과 함께 이 페이지에 공개될 수 있다는 것에 동의합니다. 답하지 않은 질문은 90일 뒤 삭제돼요.',
+  send: '질문 보내기', sending: '보내는 중…', ok: '고마워요! 🙏 질문이 잘 도착했어요. 골라서 답하면 이 페이지에 올라와요.',
+  answered: '답변한 질문', examples: '자주 궁금해하는 것들 (예시)', exNote: '답변 형식을 보여 드리려고 저희가 쓴 예시 질문이에요.', none: '', by: '질문:',
+  errors: { length: '10자 이상 800자 이하로 써 주세요.', limit: '하루에 3개까지 보낼 수 있어요. 내일 또 만나요!', network: '보내지 못했어요. 다시 시도해 주세요.' },
+};
+---
+<Base lang={lang} title={T.title} description={T.desc} altPath="ask/">
+  <section class="head">
+    <h1>{T.h1}</h1>
+    <p class="lead">{T.lead}</p>
+    <ul class="rules">{T.rules.map((r) => <li>{r}</li>)}</ul>
+  </section>
+  <form id="qform" class="box">
+    <label>{T.topic}<select name="topic">{topics.map(([k, e, ko]) => <option value={k}>{en ? e : ko}</option>)}</select></label>
+    <label>{T.q}<textarea name="text" rows="5" maxlength="800" required placeholder={T.qPh}></textarea><small class="count">0 / 800</small></label>
+    <label>{T.name}<input name="name" maxlength="40" autocomplete="nickname" /></label>
+    <input name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
+    <label class="consent"><input type="checkbox" name="consent" required /> <span>{T.consent} <a href={href(lang, 'privacy/')}>→</a></span></label>
+    <button class="btn" type="submit">{T.send}</button>
+    <p class="err" role="alert"></p>
+  </form>
+  <p id="qdone" class="box done" hidden>{T.ok}</p>
+
+  <section id="answered" hidden>
+    <h2>{T.answered}</h2>
+    <div id="alist"></div>
+  </section>
+
+  <section>
+    <h2>{T.examples}</h2>
+    <p class="small muted">{T.exNote}</p>
+    {examples.map(([t, q, a]) => (
+      <details class="qa">
+        <summary><span class="tag">{topicLabel[t]}</span> {q}</summary>
+        <p set:html={a} />
+      </details>
+    ))}
+  </section>
+</Base>
+<script is:inline define:vars={{ T, lang, topicLabel }}>
+  const f = document.getElementById('qform');
+  const ta = f.querySelector('textarea'), count = f.querySelector('.count'), err = f.querySelector('.err'), btn = f.querySelector('button');
+  ta.addEventListener('input', () => { count.textContent = `${ta.value.length} / 800`; });
+  f.addEventListener('submit', async (e) => {
+    e.preventDefault(); err.textContent = ''; btn.disabled = true; btn.textContent = T.sending;
+    const d = Object.fromEntries(new FormData(f));
+    try {
+      const r = await fetch('/api/questions', { method: 'POST', headers: { 'content-type': 'application/json' },
+        body: JSON.stringify({ name: d.name, topic: d.topic, text: d.text, website: d.website, lang }) });
+      const j = await r.json().catch(() => ({}));
+      if (!r.ok) { err.textContent = T.errors[j.error] || T.errors.network; return; }
+      f.hidden = true; document.getElementById('qdone').hidden = false;
+    } catch { err.textContent = T.errors.network; }
+    finally { btn.disabled = false; btn.textContent = T.send; }
+  });
+  // Answers are plain text; turn bare https links into links, nothing else.
+  const linkify = (el, s) => s.split(/(https:\/\/[^\s<]+)/g).forEach((part, i) => {
+    if (i % 2) { const a = document.createElement('a'); a.href = part; a.textContent = part; a.rel = 'noopener'; el.append(a); } else el.append(part);
+  });
+  fetch('/api/questions').then((r) => r.ok ? r.json() : []).then((items) => {
+    if (!items.length) return;
+    items.sort((a, b) => (a.lang === lang ? 0 : 1) - (b.lang === lang ? 0 : 1));
+    const list = document.getElementById('alist');
+    for (const q of items) {
+      const d = document.createElement('details'); d.className = 'qa'; d.id = `q${q.id}`;
+      const s = document.createElement('summary'); const tag = document.createElement('span'); tag.className = 'tag'; tag.textContent = topicLabel[q.topic] || q.topic;
+      s.append(tag, ' ', q.text);
+      const who = document.createElement('small'); who.className = 'muted'; who.textContent = `${T.by} ${q.name} · ${new Date(q.answeredAt).toLocaleDateString()}`;
+      const a = document.createElement('p'); a.className = 'ans'; linkify(a, q.answer);
+      d.append(s, who, a); list.append(d);
+    }
+    if (location.hash) { const t = document.querySelector(location.hash); if (t) t.open = true; }
+    document.getElementById('answered').hidden = false;
+  }).catch(() => {});
+</script>
+<style>
+  .head { margin: 28px 0 16px; }
+  .lead { color: var(--muted); font-size: 1.05rem; max-width: 720px; }
+  .rules { color: var(--muted); padding-left: 1.2em; font-size: .92rem; }
+  .box { background:#fff; border:1px solid var(--line); border-radius: var(--radius); padding: 20px; display:grid; gap:14px; max-width: 760px; }
+  label { display:grid; gap:6px; font-weight:700; font-size:.92rem; }
+  textarea, select, input:not([type=checkbox]) { font: inherit; font-weight: 400; border:1px solid var(--line); border-radius:8px; padding:10px 12px; background:#fff; color:var(--text); }
+  .count { color: var(--muted); font-weight: 400; justify-self: end; }
+  .consent { display:flex; gap:8px; align-items:flex-start; font-weight:400; color: var(--muted); font-size:.85rem; }
+  .hp { position:absolute; left:-9999px; }
+  .btn { justify-self:start; background: var(--text); color:#fff; border:0; font: inherit; font-weight:700; padding:11px 18px; border-radius:8px; cursor:pointer; }
+  .btn:disabled { opacity:.6; }
+  .err { color: var(--accent); margin:0; font-weight:700; }
+  .done { font-weight: 700; }
+  [hidden] { display: none !important; }
+  section h2 { margin-top: 32px; }
+  .qa { max-width: 760px; background:#fff; border:1px solid var(--line); border-radius: 14px; padding: 12px 16px; margin: 10px 0; }
+  .qa summary { cursor: pointer; font-weight: 700; }
+  .qa p { margin: 10px 0 2px; line-height: 1.65; }
+  .ans { white-space: pre-line; }
+  .tag { display:inline-block; font-size:.75rem; font-weight:700; background: var(--bg2, #f4f1ee); border-radius: 999px; padding: 2px 8px; margin-right: 4px; }
+  .small { font-size:.85rem; }
+</style>

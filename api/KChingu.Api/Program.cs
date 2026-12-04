@@ -232,6 +232,42 @@ app.MapPost("/api/admin/corrections/{id:long}", async (long id, CorrectionReview
     return Results.Ok(new { ok = true, emailed, link = ResultLink(c.Token, c.Lang) });
 });
 
+// ---- "Ask a Korean" ----
+var questions = new QuestionStore(Path.Combine(dataDir, "kchingu.db"));
+questions.DeleteOld();
+
+app.MapPost("/api/questions", (QuestionIn input, HttpContext http) =>
+{
+    if (!string.IsNullOrEmpty(input.Website)) return Results.Ok(new { ok = true }); // honeypot
+    var text = (input.Text ?? "").Trim();
+    if (text.Length is < 10 or > 800) return Results.BadRequest(new { error = "length" });
+    var topic = QuestionStore.Topics.Contains(input.Topic) ? input.Topic! : "other";
+    var voter = Voter(http);
+    if (questions.TodayCount(voter) >= 3) return Results.Json(new { error = "limit" }, statusCode: 429);
+    questions.Add(voter, Rules.CleanName(input.Name), topic, text, input.Lang == "ko" ? "ko" : "en");
+    return Results.Ok(new { ok = true });
+});
+
+app.MapGet("/api/questions", (int? limit) => Results.Ok(questions.Answered(Math.Clamp(limit ?? 50, 1, 200))));
+
+app.MapGet("/api/admin/questions", (HttpRequest req) => IsAdmin(req) ? Results.Ok(questions.Recent(200)) : Results.Unauthorized());
+
+app.MapPost("/api/admin/questions/{id:long}", (long id, QuestionReview input, HttpRequest req) =>
+{
+    if (!IsAdmin(req)) return Results.Unauthorized();
+    var status = input.Status is "answered" or "skipped" or "new" ? input.Status : "new";
+    var answer = (input.Answer ?? "").Trim();
+    if (status == "answered" && answer.Length == 0) return Results.BadRequest(new { error = "empty" });
+    var text = string.IsNullOrWhiteSpace(input.Text) ? null : input.Text.Trim();
+    return questions.Review(id, status, answer.Length > 0 ? answer : null, text) ? Results.Ok(new { ok = true }) : Results.NotFound();
+});
+
+app.MapPost("/api/admin/questions/{id:long}/delete", (long id, HttpRequest req) =>
+{
+    if (!IsAdmin(req)) return Results.Unauthorized();
+    questions.Delete(id); return Results.Ok(new { ok = true });
+});
+
 app.Run();
 
 record ReactionIn(string Page, string Kind);
