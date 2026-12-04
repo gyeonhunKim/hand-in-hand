@@ -109,9 +109,9 @@ const kinds = [['heart', '❤️'], ['laugh', '😂'], ['useful', '💡']] as co
     fetch(`/api/engagement?page=${encodeURIComponent(page)}`).then((r) => r.ok ? r.json() : null).then((d) => {
       if (!d) return;
       setCounts(d.reactions); d.comments.forEach(addComment);
-      // View count in the post header: shown once a post has a few views, so brand-new posts don't show "2 views".
+      // View count in the post header: shown as soon as there is at least one view.
       const v = document.querySelector<HTMLElement>('[data-views]');
-      if (v && typeof d.views === 'number' && d.views >= 20) { v.querySelector('b')!.textContent = d.views.toLocaleString(); v.hidden = false; }
+      if (v && typeof d.views === 'number' && d.views >= 1) { v.querySelector('b')!.textContent = d.views.toLocaleString(); v.hidden = false; }
     }).catch(() => {});
     markMine();
 
