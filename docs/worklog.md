@@ -42,6 +42,7 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - 'What the subtitles missed' episode posts (need the owner's 3–5 scene notes per episode)
 
 ## Done
+- A, 2026-12-04: /shop/ page + 2 paid PDFs (products/: fan-korean-phrasebook, korea-trip-survival-korean; generator tools/products/make_products.cjs; config src/data/shop.json, buyUrl empty = coming soon)
 - A, 2026-12-04: /fan-korean/ paid fan Korean check page (config src/data/fan-korean.json, payUrl empty = opening soon); link from /correct/
 - A, 2026-12-04: post devils-plan-best-season (S1-S3 comparison, spoilers in details)
 - A, 2026-12-04: /kpop-charts/ page (iTunes K-Pop genre chart, 17 countries + global top 30; tools/fetch_kpop_charts.py in deploy); footer link

@@ -1,0 +1,74 @@
+---
+/**
+ * Shop: paid PDF guides written by a native Korean. Config: src/data/shop.json (empty buyUrl = "coming soon").
+ * The PDFs themselves are in products/ (not public), sold through the external shop link.
+ */
+import Base from '../layouts/Base.astro';
+import { href, type Lang } from '../i18n/ui';
+import shop from '../data/shop.json';
+interface Props { lang: Lang }
+const { lang } = Astro.props; const en = lang !== 'ko';
+const items = shop.products.map((p: any) => ({ ...p, name: (en ? p.en : p.ko)[0], desc: (en ? p.en : p.ko)[1] }));
+const T = en ? {
+  title: 'KChingu Shop: Korean PDF Guides by a Native Korean',
+  desc: 'Printable Korean phrase guides for K-pop fans and Korea travellers, written and checked by a native Korean: Fan Korean Phrasebook and Korea Trip Survival Korean.',
+  h1: 'Korean guides you can keep 📘', lead: 'Short, printable PDF guides written and checked by a native Korean. Every phrase has romanisation, and buying one keeps this site free.',
+  buy: 'Buy', soon: 'Coming soon', pages: 'pages · PDF · A4', preview: 'Preview: cover and first page',
+  how: ['Pay securely on our shop page (card or PayPal).', 'Download the PDF straight away. Print it or keep it on your phone.', 'For personal use: please don’t share or resell the file.'],
+  howH: 'How it works', free: 'Want free stuff first?', freeL: 'Free Hangul chart and word charts →', fan: 'Need your own message checked? Fan Korean check →',
+} : {
+  title: 'KChingu 숍: 한국인이 만든 한국어 PDF 가이드',
+  desc: '케이팝 팬과 한국 여행자를 위한 출력용 한국어 표현 가이드. 한국인이 직접 쓰고 검수한 덕질 한국어 단어장과 여행 한국어 생존팩.',
+  h1: '두고두고 보는 한국어 가이드 📘', lead: '한국인이 직접 쓰고 검수한 짧은 PDF 가이드. 모든 표현에 로마자 발음이 있어요. 구매해 주시면 사이트를 무료로 운영하는 데 큰 힘이 돼요.',
+  buy: '구매하기', soon: '곧 판매 시작', pages: '쪽 · PDF · A4', preview: '미리보기: 표지와 첫 페이지',
+  how: ['숍 페이지에서 안전하게 결제해요 (카드·페이팔).', '바로 PDF를 내려받아요. 출력하거나 폰에 저장하세요.', '개인용이에요. 파일 공유·재판매는 하지 말아 주세요.'],
+  howH: '구매 방법', free: '무료 자료부터 볼래요', freeL: '무료 한글표·단어 차트 →', fan: '내 메시지를 직접 고쳐 받고 싶다면? 덕질 한국어 첨삭 →',
+};
+---
+<Base lang={lang} title={T.title} description={T.desc} altPath="shop/">
+  <h1>{T.h1}</h1>
+  <p class="lead">{T.lead}</p>
+  <div class="items">
+    {items.map((p) => (
+      <article class="item">
+        <div class="imgs">
+          <img src={`/shop/${p.id}-cover.webp`} alt={`${p.name} cover`} width="600" height="848" loading="lazy" />
+          <img src={`/shop/${p.id}-sample.webp`} alt={`${p.name} sample page`} width="600" height="848" loading="lazy" />
+        </div>
+        <p class="small muted">{T.preview}</p>
+        <h2>{p.name}</h2>
+        <p class="desc">{p.desc}</p>
+        <p class="meta">{p.pages} {T.pages}</p>
+        <div class="buy">
+          <span class="price">{p.price}</span>
+          {p.buyUrl ? <a class="btn" href={p.buyUrl} target="_blank" rel="noopener">{T.buy} →</a> : <span class="btn off">{T.soon}</span>}
+        </div>
+      </article>
+    ))}
+  </div>
+  <section>
+    <h2>{T.howH}</h2>
+    <ol>{T.how.map((s) => <li>{s}</li>)}</ol>
+  </section>
+  <aside class="more">
+    <a href={href(lang, 'free/')}>{T.free}: {T.freeL}</a>
+    <a href={href(lang, 'fan-korean/')}>{T.fan}</a>
+  </aside>
+</Base>
+<style>
+  .lead { color: var(--muted); font-size:1.05rem; max-width:720px; }
+  .items { display:grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap:20px; }
+  .item { background:#fff; border:1px solid var(--line); border-radius:18px; padding:16px; box-shadow: var(--shadow); display:flex; flex-direction:column; }
+  .imgs { display:grid; grid-template-columns: 1fr 1fr; gap:8px; align-items:start; }
+  .imgs img { width:100%; height:auto; border-radius:8px; border:1px solid var(--line); }
+  .item h2 { margin:10px 0 4px; font-size:1.2rem; }
+  .desc { margin:0 0 6px; color:#444; }
+  .meta { margin:0 0 12px; font-size:.85rem; color: var(--muted); }
+  .buy { margin-top:auto; display:flex; align-items:center; justify-content:space-between; gap:10px; }
+  .price { font-size:1.5rem; font-weight:800; color: var(--accent); }
+  .btn { background: var(--text); color:#fff; font-weight:700; padding:10px 16px; border-radius:10px; text-decoration:none; }
+  .btn.off { background: var(--bg2, #f4f1ee); color: var(--muted); }
+  .more { margin:28px 0 12px; padding:14px 16px; border-radius:16px; background: var(--bg2, #f4f1ee); display:flex; flex-direction:column; gap:8px; }
+  .more a { font-weight:700; }
+  .small { font-size:.8rem; }
+</style>
