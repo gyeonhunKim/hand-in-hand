@@ -1,7 +1,7 @@
 ---
 title: "헝가리 노트 #3: 해외 살면서 영어 공부 중, 써 본 앱 솔직 후기 (듀오링고·프라티카·스픽·말해보카·프렐리·전화영어)"
 description: "부다페스트 사는 한국인의 영어 공부 루틴. 지금 하는 하이빅쌤 챌린지, 듀오링고, 프라티카와 예전에 해 본 스픽, 말해보카, 프렐리(Preply), 전화영어까지. 사람보다 AI한테 말하는 게 부담 없었던 이유."
-category: learn
+category: travel
 series: europe
 sticker: hanguk
 thumb: "해외 생활 · 영어 공부"

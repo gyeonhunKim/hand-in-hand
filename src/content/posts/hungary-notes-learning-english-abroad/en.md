@@ -1,7 +1,7 @@
 ---
 title: "Hungary Notes #3: Learning English While Living Abroad: the Apps I Use (and the Ones I Quit)"
 description: "A Korean in Budapest on learning English: what I use now (a daily challenge, Duolingo, Praktika), what didn't work for me (Speak, Malhaeboca, Preply, phone lessons), and why talking to an AI felt so much easier than talking to a person. The same tips work for learning Korean."
-category: learn
+category: travel
 series: europe
 sticker: hanguk
 thumb: "해외 생활 · 영어 공부"
