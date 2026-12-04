@@ -120,7 +120,7 @@ const ketaHref = live.has('korea-travel-k-eta-2027') ? href(lang, 'posts/korea-t
 
   <Support lang={lang} compact />
 
-  <details class="fe-tools">
+  <details class="fe-tools" id="travel">
   <summary>{en ? '🧳 Going to Korea from Europe? Flights, time difference, money, plugs & K-ETA' : '🧳 유럽에서 한국 가요? 항공편·시차·환율·플러그·K-ETA'}</summary>
   <section class="fe-hero">
     <p class="k">🇪🇺 → 🇰🇷 {L.kicker}</p>
@@ -146,6 +146,7 @@ const ketaHref = live.has('korea-travel-k-eta-2027') ? href(lang, 'posts/korea-t
   {more.length > 0 && <section><h2>{L.more}</h2><ul class="fe-more">{more.map((m) => <li><a href={m.href}>{m.label} →</a></li>)}</ul></section>}
   <p class="muted small">{en ? 'Flight and entry information comes from news reports and changes often. Always check the airline and k-eta.go.kr before booking.' : '항공편과 입국 정보는 보도를 바탕으로 했고 자주 바뀌어요. 예약 전에 항공사와 k-eta.go.kr을 꼭 확인하세요.'}</p>
   </details>
+  <script is:inline>if (location.hash === '#travel') { const d = document.getElementById('travel'); if (d) { d.open = true; d.scrollIntoView(); } }</script>
 </Base>
 
 <script is:inline define:vars={{ C, en, S: { direct: L.direct, check: L.check, none: L.none, yours: L.yours, rate: L.rate, fail: L.fail, plugno: L.plugno, plugyes: L.plugyes, exempt: L.exempt, need: L.need } }}>
