@@ -51,6 +51,6 @@ Wonhee berasal dari **Busan**, kota terbesar kedua di Korea yang terletak di tep
 
 1. MV **"Magnetic"** (di atas), lalu lagu utama dari *BREAK EVEN*.
 2. Cari **"원희 직캠"** untuk fancam-nya.
-3. Mau nonton konser? [Etika konser K-pop & fanchant](/posts/kpop-concert-etiquette-fanchant/)
+3. Mau nonton konser? [Etika konser K-pop & fanchant](/id/posts/kpop-concert-etiquette-fanchant/)
 
 Lainnya: [Ningning aespa](/id/posts/who-is-aespa-ningning/) · [Ni-ki ENHYPEN](/id/posts/who-is-enhypen-ni-ki/)

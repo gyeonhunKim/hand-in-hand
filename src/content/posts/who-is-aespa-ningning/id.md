@@ -52,6 +52,6 @@ Tanya fans aespa internasional siapa yang memegang nada-nada tinggi, jawabannya 
 
 1. **"Whiplash"** (2024) dan **"Supernova"** (2024): dua lagu yang membuat aespa sangat populer di Korea.
 2. Cari **"닝닝 직캠"** untuk fancam solo dan vokal live-nya.
-3. Mau nonton konser? Pelajari fanchant dulu: [Etika konser K-pop & fanchant](/posts/kpop-concert-etiquette-fanchant/).
+3. Mau nonton konser? Pelajari fanchant dulu: [Etika konser K-pop & fanchant](/id/posts/kpop-concert-etiquette-fanchant/).
 
 Lainnya: [Ni-ki ENHYPEN, dijelaskan](/id/posts/who-is-enhypen-ni-ki/) · [Generasi K-pop dijelaskan](/posts/kpop-generations-explained/)

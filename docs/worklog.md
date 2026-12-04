@@ -16,13 +16,10 @@ Read this file first, every session. It's how A and B avoid stepping on each oth
 
 ## Handover from A (2026-12-04, A's tokens reset at 06:00 on 12-05)
 Whoever picks up lane A next: start here.
-- **Languages.** en + ko + ja are live; **id (Indonesian) is being prepared, NOT enabled yet**.
-  - Plan (agreed with owner): menus + main pages + ~30 popular posts first (idol intros, first trip, Korean basics), then keep adding.
-  - Enable it by adding `{ code: 'id', name: 'Bahasa Indonesia', locale: 'id-ID', flag: 'id' }` to `LANGS` in `src/i18n/ui.ts`, once there are about 30 `id.md` posts (lists show translated posts only, so fewer than that looks empty). Check that `public/flags` has an `id` flag.
-  - Done so far for id: `dict/id.json` (header, footer, home, post page, comments, travel hub, map, booking boxes), `extra-ui.json` id keys, Base `ME_T.id`, `signin.ts` id, `places.json` id names, `credits.ts` id line, and 2 posts (how-to-say-thank-you, how-to-say-sorry).
-  - Still English for id: the big page dicts in MePage (`JA` → add `ID`), AskPage (`TJA`), CorrectPage (`TJA`), FromEurope (`LJA`, snaps, `now.json`), and the VotePage inline script.
-  - Next posts to translate into id: how-to-say-i-love-you, learn-hangul-30-minutes, korean-honorifics-oppa-unnie-ssi, korean-greetings-beyond-annyeong, korea-trip-planning-guide, korea-travel-budget, korea-travel-apps, tmoney-vs-wowpass, seoul-5-day-itinerary, best-time-to-visit-korea, kpop-concert-etiquette-fanchant, kpop-fandom-names-list, top5-kpop-fandom-culture, korean-slang-chart-2026, top5-korean-slang-2026, how-to-say-* (birthday, pretty, goodbye, miss you, happy new year, yes/no, good night, congratulations), who-is-* (aespa winter and ningning, blackpink jisoo, enhypen jungwon and ni-ki, illit wonhee, seventeen seungkwan, exo d.o., cortis).
-  - After adding posts, run `python3 tools/localize_links.py id`: it points links at `/id/posts/…` only when that post exists in id.
+- **Languages.** en + ko + ja + **id (Indonesian, live since 12-04)**.
+  - id has 30 posts: Korean basics (thank you, sorry, I love you, miss you, birthday, pretty, goodbye, new year, yes/no, good night, congratulations, hangul, honorifics, greetings), first trip (planning guide, budget, best time, apps, T-money/WOWPASS), K-pop (concert etiquette, fandom names, slang 2026) and idols (aespa Winter and Ningning, Jisoo, Jungwon, Ni-ki, Wonhee, Seungkwan, D.O.).
+  - Keep adding: seoul-5-day-itinerary, top5-kpop-fandom-culture, korean-slang-chart-2026, who-are-* group posts, then popular travel posts. After adding posts, run `python3 tools/localize_links.py id`: it points links at `/id/posts/…` only when that post exists in id.
+  - Menus, home, post page, travel hub, map, learn, topics and booking boxes are in id (`dict/id.json`, `extra-ui.json`). Still English for id: the big page dicts in MePage (`JA` → add `ID`), AskPage (`TJA`), CorrectPage (`TJA`), FromEurope (`LJA`, snaps, `now.json`) and the VotePage inline script.
 - **i18n system (new).** Components write `tx('English', '한국어')` (`src/i18n/tr.ts`).
   - Other languages look the English text up in `src/i18n/dict/<lang>.json`; data items with `en`/`ko` fields go through tx too.
   - `python3 tools/i18n_missing.py <lang> [ComponentName … | data]` lists what is missing; `python3 tools/i18n_merge.py <lang> file.json` merges new entries.
@@ -64,6 +61,7 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - 'What the subtitles missed' episode posts (need the owner's 3–5 scene notes per episode)
 
 ## Done
+- 2026-12-04 A: Indonesian launched: 30 id posts, `id` added to LANGS, links localized, build + link check OK.
 - A, 2026-12-04: i18n: component strings now go through `tx(English, 한국어)` (src/i18n/tr.ts) with per-language dictionaries `src/i18n/dict/<lang>.json` keyed by the English text (data items with en/ko fields too). `python3 tools/i18n_missing.py <lang> [Component or data]` lists untranslated strings; `tools/i18n_merge.py <lang> file.json` merges. ja: travel hub (map, places.json ja), word meanings (words.json meaning.ja), /ja/ask/, /ja/correct/, header/footer.
 - A, 2026-12-04: scheduled hot posts (EN/KO): suneung-day-korea-explained (12-08), korean-job-hunting-slang (12-09), korean-housing-cheongyak-jeonse-explained (12-10), korea-30-million-tourists-what-changes (12-11). Europe page: snapshots moved to the bottom as an appendix.
 - A, 2026-12-04: travel hub: map first (Incheon Airport ✈ marker on KoreaMap), destinations, start here, compact tools grid, guides list 12 + "show more"; night bus post photos (Wikimedia CC BY-SA, files wc-*).

@@ -36,8 +36,8 @@ Sebelumnya ia menyanyikan OST dan kolaborasi. Baru mengenal suaranya? Coba **"Sp
 
 ## Bahasa Korea fans yang kamu perlukan
 
-- **민정아 생일 축하해!** (Minjeong-a saengil chukahae): Selamat ulang tahun, Minjeong! → [Selamat ulang tahun dalam bahasa Korea](/posts/how-to-say-happy-birthday-in-korean/)
-- **새해 복 많이 받으세요** untuk kombo ulang tahun dan Tahun Barunya → [Selamat Tahun Baru dalam bahasa Korea](/posts/how-to-say-happy-new-year-in-korean/)
+- **민정아 생일 축하해!** (Minjeong-a saengil chukahae): Selamat ulang tahun, Minjeong! → [Selamat ulang tahun dalam bahasa Korea](/id/posts/how-to-say-happy-birthday-in-korean/)
+- **새해 복 많이 받으세요** untuk kombo ulang tahun dan Tahun Barunya → [Selamat Tahun Baru dalam bahasa Korea](/id/posts/how-to-say-happy-new-year-in-korean/)
 - aespa lainnya 👉 [Siapa Ningning](/id/posts/who-is-aespa-ningning/) · [Tur Eropa aespa 2027](/posts/aespa-europe-tour-2027-where-to-stay/) · [semua ulang tahun idol bulan Januari](/posts/kpop-january-2027-guide/)
 
 Fakta di sini berasal dari pengumuman resmi dan media besar (lihat sumber).

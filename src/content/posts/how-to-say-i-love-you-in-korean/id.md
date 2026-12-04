@@ -57,7 +57,7 @@ Ungkapan lain:
 - **Pasangan:** 사랑해 setiap saat, sering dengan panggilan sayang: **자기야** (*jagiya*, sayang) atau **오빠** (*oppa*, panggilan perempuan untuk pacar yang lebih tua). 👉 [Arti sebenarnya "oppa"](/learn/oppa/)
 - **Keluarga:** generasi yang lebih tua jarang mengucapkannya langsung, tapi sekarang orang tua dan anak sering bilang **사랑해** atau **많이 사랑해**, terutama lewat pesan.
 - **Teman:** teman dekat mengucapkannya setengah bercanda, terutama di chat.
-- **Fans dan idol:** fans berteriak **사랑해요!** di konser; idol menjawab **사랑합니다!** atau membuat hati dengan lengannya. 👉 [Panduan konser K-pop: fanchant](/posts/kpop-concert-etiquette-fanchant/)
+- **Fans dan idol:** fans berteriak **사랑해요!** di konser; idol menjawab **사랑합니다!** atau membuat hati dengan lengannya. 👉 [Panduan konser K-pop: fanchant](/id/posts/kpop-concert-etiquette-fanchant/)
 - **Jangan ke:** guru, atasan, atau orang asing. Itu canggung, bukan manis.
 
 ## Cara orang Korea menulis "aku cinta kamu" di chat

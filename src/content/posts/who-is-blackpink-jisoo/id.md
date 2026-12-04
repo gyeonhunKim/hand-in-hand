@@ -50,7 +50,7 @@ Orang Korea menyebut idol yang serius berakting **연기돌** (yeongidol). [Arti
 
 ## Bahasa Korea fans yang kamu perlukan
 
-- **지수야 생일 축하해!** (Jisu-ya saengil chukahae): Selamat ulang tahun, Jisoo! → [Selamat ulang tahun dalam bahasa Korea](/posts/how-to-say-happy-birthday-in-korean/)
+- **지수야 생일 축하해!** (Jisu-ya saengil chukahae): Selamat ulang tahun, Jisoo! → [Selamat ulang tahun dalam bahasa Korea](/id/posts/how-to-say-happy-birthday-in-korean/)
 - **최애** (choeae): anggota favoritmu → [Arti choeae](/learn/choeae/)
 - Lainnya 👉 [semua ulang tahun idol bulan Januari](/posts/kpop-january-2027-guide/) · [panduan birthday café](/posts/kpop-birthday-cafe-guide/)
 
