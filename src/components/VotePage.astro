@@ -5,26 +5,27 @@ import { href, type Lang } from '../i18n/ui';
 import groups from '../data/idol-groups.json';
 import stars from '../data/stars.json';
 interface Props { lang: Lang }
-const { lang } = Astro.props; const en = lang !== 'ko';
+const { lang } = Astro.props; const en = lang !== 'ko'; const ja = lang === 'ja';
+const J = (e: string, k: string, j: string) => ja ? j : en ? e : k;
 const boards = [
-  { key: 'boy-groups', label: en ? '💙 Boy groups' : '💙 보이그룹', list: (groups as any)['boy-groups'] },
-  { key: 'girl-groups', label: en ? '💗 Girl groups' : '💗 걸그룹', list: (groups as any)['girl-groups'] },
-  { key: 'male-stars', label: en ? '⭐ Male stars' : '⭐ 남자 스타', list: (stars as any)['male-stars'] },
-  { key: 'female-stars', label: en ? '🌟 Female stars' : '🌟 여자 스타', list: (stars as any)['female-stars'] },
+  { key: 'boy-groups', label: J('💙 Boy groups', '💙 보이그룹', '💙 ボーイズグループ'), list: (groups as any)['boy-groups'] },
+  { key: 'girl-groups', label: J('💗 Girl groups', '💗 걸그룹', '💗 ガールズグループ'), list: (groups as any)['girl-groups'] },
+  { key: 'male-stars', label: J('⭐ Male stars', '⭐ 남자 스타', '⭐ 男性スター'), list: (stars as any)['male-stars'] },
+  { key: 'female-stars', label: J('🌟 Female stars', '🌟 여자 스타', '🌟 女性スター'), list: (stars as any)['female-stars'] },
 ];
 const isStar = (g: any) => !!g.type;
-const typeLabel = (g: any) => g.type === 'actor' ? (en ? 'Actor' : '배우') : (en ? 'Idol' : '아이돌');
-const title = en ? 'K-pop Fan Vote: Group & Star of the Month (Vote Every Day)' : 'K-pop 팬 투표: 이달의 그룹 & 스타 (매일 투표)';
-const desc = en ? 'Monthly fan vote: the best K-pop boy group and girl group, plus the male and female star of the month (idols and K-drama actors). One vote per name every day; rankings restart on the 1st. Rally your fandom!' : '매달 새로 시작하는 팬 투표: 최고의 보이그룹·걸그룹, 그리고 이달의 남자·여자 스타(아이돌·배우). 이름마다 하루 한 표, 매달 1일에 순위가 새로 시작돼요.';
+const typeLabel = (g: any) => g.type === 'actor' ? (J('Actor', '배우', '俳優')) : (J('Idol', '아이돌', 'アイドル'));
+const title = J('K-pop Fan Vote: Group & Star of the Month (Vote Every Day)', 'K-pop 팬 투표: 이달의 그룹 & 스타 (매일 투표)', 'K-POPファン投票：今月のグループ＆スター（毎日投票）');
+const desc = J('Monthly fan vote: the best K-pop boy group and girl group, plus the male and female star of the month (idols and K-drama actors). One vote per name every day; rankings restart on the 1st. Rally your fandom!', '매달 새로 시작하는 팬 투표: 최고의 보이그룹·걸그룹, 그리고 이달의 남자·여자 스타(아이돌·배우). 이름마다 하루 한 표, 매달 1일에 순위가 새로 시작돼요.', '毎月リセットのファン投票：K-POPのベストボーイズグループ・ガールズグループと、今月の男性・女性スター（アイドルと韓国ドラマ俳優）。1人につき毎日1票、ランキングは毎月1日にリセット。ファンダムのみんなで応援しよう！');
 ---
 <Base lang={lang} title={title} description={desc} altPath="vote/">
   <section class="vhero">
-    <h1>{en ? '🗳️ K-pop Fan Vote' : '🗳️ K-pop 팬 투표'}</h1>
-    <p class="lead">{en ? 'Who is the best this month? You decide. Vote for every group and star you love, once per name, every day. Rankings restart on the 1st of every month.' : '이번 달 최고는 누구? 여러분이 정해요. 좋아하는 그룹과 스타 모두에 하루 한 표씩, 매일 투표할 수 있어요. 매달 1일에 순위가 새로 시작돼요.'}</p>
-    <p class="vlogin" data-vlogin hidden>🔐 {en ? 'Voting needs a free account so every vote is a real fan.' : '진짜 팬 한 명 = 한 표가 되도록, 투표는 무료 로그인 후에 할 수 있어요.'} <a data-vlogin-a href={`${href(lang, 'me/')}?next=${href(lang, 'vote/')}`}>{en ? 'Sign in with Google (10 seconds) →' : '구글로 로그인 (10초) →'}</a></p>
+    <h1>{J('🗳️ K-pop Fan Vote', '🗳️ K-pop 팬 투표', '🗳️ K-POPファン投票')}</h1>
+    <p class="lead">{J('Who is the best this month? You decide. Vote for every group and star you love, once per name, every day. Rankings restart on the 1st of every month.', '이번 달 최고는 누구? 여러분이 정해요. 좋아하는 그룹과 스타 모두에 하루 한 표씩, 매일 투표할 수 있어요. 매달 1일에 순위가 새로 시작돼요.', '今月のいちばんは誰？ 決めるのはあなた。好きなグループとスター全員に、1人につき毎日1票ずつ投票できます。ランキングは毎月1日にリセットされます。')}</p>
+    <p class="vlogin" data-vlogin hidden>🔐 {J('Voting needs a free account so every vote is a real fan.', '진짜 팬 한 명 = 한 표가 되도록, 투표는 무료 로그인 후에 할 수 있어요.', '1票＝本物のファン1人になるよう、投票には無料ログインが必要です。')} <a data-vlogin-a href={`${href(lang, 'me/')}?next=${href(lang, 'vote/')}`}>{J('Sign in with Google (10 seconds) →', '구글로 로그인 (10초) →', 'Googleでログイン（10秒）→')}</a></p>
   </section>
-  <div class="season"><span data-season-name>{en ? '🏆 This month' : '🏆 이번 달 시즌'}</span> <b data-countdown></b></div>
-  <div class="hof" data-hof hidden><span class="hof-t">{en ? '👑 Last month' : '👑 지난달 순위'}</span> <span data-hof-list></span></div>
+  <div class="season"><span data-season-name>{J('🏆 This month', '🏆 이번 달 시즌', '🏆 今月のシーズン')}</span> <b data-countdown></b></div>
+  <div class="hof" data-hof hidden><span class="hof-t">{J('👑 Last month', '👑 지난달 순위', '👑 先月の順位')}</span> <span data-hof-list></span></div>
   <div class="vtabs" role="tablist">
     {boards.map((b, i) => <button type="button" role="tab" aria-selected={i === 0 ? 'true' : 'false'} data-vtab={b.key}>{b.label}</button>)}
   </div>
@@ -38,20 +39,20 @@ const desc = en ? 'Monthly fan vote: the best K-pop boy group and girl group, pl
           <span class="who">
             <strong>{g.name}</strong> <small>{g.ko}</small>
             {isStar(g)
-              ? <span class="meta"><b class={`ty ${g.type}`}>{typeLabel(g)}</b> {en ? g.en_known : g.ko_known}{g.post && <> · <a href={href(lang, `posts/${g.post}/`)}>{en ? 'Read more' : '더 보기'}</a></>}</span>
-              : <span class="meta">{en ? 'Fandom' : '팬덤'}: {g.fandom} · {en ? 'Debut' : '데뷔'} {g.debut}{g.post && <> · <a href={href(lang, `posts/${g.post}/`)}>{en ? 'Read more' : '더 보기'}</a></>}</span>}
+              ? <span class="meta"><b class={`ty ${g.type}`}>{typeLabel(g)}</b> {en ? g.en_known : g.ko_known}{g.post && <> · <a href={href(lang, `posts/${g.post}/`)}>{J('Read more', '더 보기', '詳しく見る')}</a></>}</span>
+              : <span class="meta">{J('Fandom', '팬덤', 'ファンダム')}: {g.fandom} · {J('Debut', '데뷔', 'デビュー')} {g.debut}{g.post && <> · <a href={href(lang, `posts/${g.post}/`)}>{J('Read more', '더 보기', '詳しく見る')}</a></>}</span>}
             <span class="bar"><span class="fill"></span></span>
           </span>
-          <span class="act"><b class="n">0</b><button type="button" class="vbtn">{en ? 'Vote' : '투표'}</button></span>
+          <span class="act"><b class="n">0</b><button type="button" class="vbtn">{J('Vote', '투표', '投票')}</button></span>
         </li>
       ))}
     </ol>
   ))}
-  <p class="vnote" data-vnote>{en ? 'You can vote again every day at 09:00 Korea time (00:00 UTC), and the ranking restarts on the 1st of each month at the same time. Last month\'s top 3 stay in the hall of fame. This is a fun fan poll, not an official chart.' : '매일 한국 시간 오전 9시(UTC 0시)에 다시 투표할 수 있고, 순위는 매달 1일 같은 시간에 새로 시작돼요. 지난달 1~3위는 명예의 전당에 남아요. 재미로 하는 팬 투표이며 공식 차트가 아니에요.'}</p>
-  <div class="vshare"><button type="button" class="btn" data-share>{en ? '📣 Share with your fandom' : '📣 팬덤에 공유하기'}</button> <span data-copied hidden>{en ? 'Link copied!' : '링크 복사됨!'}</span></div>
+  <p class="vnote" data-vnote>{J('You can vote again every day at 09:00 Korea time (00:00 UTC), and the ranking restarts on the 1st of each month at the same time. Last month\'s top 3 stay in the hall of fame. This is a fun fan poll, not an official chart.', '매일 한국 시간 오전 9시(UTC 0시)에 다시 투표할 수 있고, 순위는 매달 1일 같은 시간에 새로 시작돼요. 지난달 1~3위는 명예의 전당에 남아요. 재미로 하는 팬 투표이며 공식 차트가 아니에요.', '毎日、韓国時間の午前9時（UTC 0時）に再び投票でき、ランキングは毎月1日の同じ時刻にリセットされます。先月のトップ3は殿堂入りとして残ります。公式チャートではなく、楽しむためのファン投票です。')}</p>
+  <div class="vshare"><button type="button" class="btn" data-share>{J('📣 Share with your fandom', '📣 팬덤에 공유하기', '📣 ファンダムにシェア')}</button> <span data-copied hidden>{J('Link copied!', '링크 복사됨!', 'リンクをコピーしました！')}</span></div>
   <details class="vcred">
-    <summary>{en ? '📷 Photo credits' : '📷 사진 출처'}</summary>
-    <p>{en ? 'Free-licensed photos from Wikimedia Commons, shown with the year they were taken. Line-ups may have changed since.' : '위키미디어 커먼즈의 자유 라이선스 사진이며, 촬영 연도를 함께 적었어요. 이후 멤버 구성이 바뀌었을 수 있어요.'}</p>
+    <summary>{J('📷 Photo credits', '📷 사진 출처', '📷 写真のクレジット')}</summary>
+    <p>{J('Free-licensed photos from Wikimedia Commons, shown with the year they were taken. Line-ups may have changed since.', '위키미디어 커먼즈의 자유 라이선스 사진이며, 촬영 연도를 함께 적었어요. 이후 멤버 구성이 바뀌었을 수 있어요.', 'Wikimedia Commonsの自由ライセンス写真で、撮影年を記載しています。その後メンバー構成が変わっている場合があります。')}</p>
     <ul>
       {boards.flatMap((b) => b.list).filter((g: any) => g.photo).map((g: any) => (
         <li>{g.name} ({g.photo.who ? `${g.photo.who}, ` : ''}{g.photo.year}): {g.photo.author} / <a href={g.photo.file} rel="nofollow">Wikimedia Commons</a>, <a href={g.photo.licenceUrl} rel="nofollow">{g.photo.licence}</a></li>
@@ -59,17 +60,18 @@ const desc = en ? 'Monthly fan vote: the best K-pop boy group and girl group, pl
     </ul>
   </details>
   <section class="vmore">
-    <h2>{en ? 'Going to see them live?' : '직접 보러 간다면'}</h2>
+    <h2>{J('Going to see them live?', '직접 보러 간다면', '実際に会いに行くなら')}</h2>
     <ul>
-      <li><a href={href(lang, 'posts/kpop-concerts-usa-2027/')}>{en ? 'K-pop concerts in the USA 2027' : '2027 미국 K-pop 콘서트'}</a></li>
-      <li><a href={href(lang, 'posts/kpop-concerts-europe-2027/')}>{en ? 'K-pop concerts in Europe 2027' : '2027 유럽 K-pop 콘서트'}</a></li>
-      <li><a href={href(lang, 'posts/kpop-concerts-southeast-asia-2027/')}>{en ? 'K-pop concerts in Southeast Asia' : '동남아 K-pop 콘서트'}</a></li>
-      <li><a href={href(lang, 'posts/kpop-fan-trip-seoul-3-days/')}>{en ? 'K-pop fan trip to Seoul: 3 days' : 'K-pop 팬 서울 여행 3일 코스'}</a></li>
+      <li><a href={href(lang, 'posts/kpop-concerts-usa-2027/')}>{J('K-pop concerts in the USA 2027', '2027 미국 K-pop 콘서트', '2027年 アメリカのK-POPコンサート')}</a></li>
+      <li><a href={href(lang, 'posts/kpop-concerts-europe-2027/')}>{J('K-pop concerts in Europe 2027', '2027 유럽 K-pop 콘서트', '2027年 ヨーロッパのK-POPコンサート')}</a></li>
+      <li><a href={href(lang, 'posts/kpop-concerts-southeast-asia-2027/')}>{J('K-pop concerts in Southeast Asia', '동남아 K-pop 콘서트', '東南アジアのK-POPコンサート')}</a></li>
+      <li><a href={href(lang, 'posts/kpop-fan-trip-seoul-3-days/')}>{J('K-pop fan trip to Seoul: 3 days', 'K-pop 팬 서울 여행 3일 코스', 'K-POPファンのソウル旅行3日間')}</a></li>
     </ul>
   </section>
 </Base>
-<script is:inline define:vars={{ en }}>
-  const T = en ? { voted: 'Voted ✓', vote: 'Vote', limit: 'Too many votes from your network today. Try tomorrow!', fail: 'Could not vote. Please try again.' }
+<script is:inline define:vars={{ en, ja }}>
+  const J = (e, k, j) => ja ? j : en ? e : k;
+  const T = ja ? { voted: '投票済み ✓', vote: '投票', limit: '今日はこのネットワークからの投票が多すぎます。明日またどうぞ！', fail: '投票できませんでした。もう一度お試しください。' } : en ? { voted: 'Voted ✓', vote: 'Vote', limit: 'Too many votes from your network today. Try tomorrow!', fail: 'Could not vote. Please try again.' }
                : { voted: '투표 완료 ✓', vote: '투표', limit: '오늘 이 네트워크에서 투표가 너무 많아요. 내일 다시 해 주세요!', fail: '투표하지 못했어요. 다시 시도해 주세요.' };
   const note = document.querySelector('[data-vnote]');
   // Votes need an account (see My KChingu). The token is the one stored by src/lib/me-client.ts.
@@ -80,11 +82,11 @@ const desc = en ? 'Monthly fan vote: the best K-pop boy group and girl group, pl
   const cache = {}; let current = document.querySelector('[data-vtab]').dataset.vtab;
   // Season countdown: the month ends at 00:00 UTC on the 1st (09:00 in Korea).
   const now = new Date(); const end = Date.UTC(now.getUTCFullYear(), now.getUTCMonth() + 1, 1);
-  const monthName = (y, m) => new Date(Date.UTC(y, m, 1)).toLocaleDateString(en ? 'en' : 'ko', { month: 'long', timeZone: 'UTC' });
-  document.querySelector('[data-season-name]').textContent = en ? `🏆 ${monthName(now.getUTCFullYear(), now.getUTCMonth())} season` : `🏆 ${monthName(now.getUTCFullYear(), now.getUTCMonth())} 시즌`;
+  const monthName = (y, m) => new Date(Date.UTC(y, m, 1)).toLocaleDateString(J('en', 'ko', 'ja'), { month: 'long', timeZone: 'UTC' });
+  document.querySelector('[data-season-name]').textContent = ja ? `🏆 ${monthName(now.getUTCFullYear(), now.getUTCMonth())}のシーズン` : en ? `🏆 ${monthName(now.getUTCFullYear(), now.getUTCMonth())} season` : `🏆 ${monthName(now.getUTCFullYear(), now.getUTCMonth())} 시즌`;
   function tick() {
     const ms = Math.max(0, end - Date.now()); const d = Math.floor(ms / 864e5), h = Math.floor(ms / 36e5) % 24, m = Math.floor(ms / 6e4) % 60;
-    document.querySelector('[data-countdown]').textContent = en ? `ends in ${d}d ${h}h ${m}m` : `마감까지 ${d}일 ${h}시간 ${m}분`;
+    document.querySelector('[data-countdown]').textContent = ja ? `締め切りまで ${d}日 ${h}時間 ${m}分` : en ? `ends in ${d}d ${h}h ${m}m` : `마감까지 ${d}일 ${h}시간 ${m}분`;
   }
   tick(); setInterval(tick, 30000);
   function hof(board) {
@@ -94,7 +96,7 @@ const desc = en ? 'Monthly fan vote: the best K-pop boy group and girl group, pl
     const items = prev.map((p) => [name(p.item), p.votes]).filter((x) => x[0]);
     box.hidden = !items.length; if (!items.length) return;
     const [y, m] = data.prevMonth.split('-').map(Number);
-    box.querySelector('.hof-t').textContent = en ? `👑 ${monthName(y, m - 1)} winners` : `👑 ${monthName(y, m - 1)} 순위`;
+    box.querySelector('.hof-t').textContent = ja ? `👑 ${monthName(y, m - 1)}の順位` : en ? `👑 ${monthName(y, m - 1)} winners` : `👑 ${monthName(y, m - 1)} 순위`;
     box.querySelector('[data-hof-list]').textContent = items.map((x, i) => `${['🥇', '🥈', '🥉'][i]} ${x[0]}`).join('  ');
   }
   function render(board, data) {

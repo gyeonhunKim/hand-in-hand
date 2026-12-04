@@ -176,7 +176,8 @@ export const ui: Record<Lang, any> = { ...baseUi, ...Object.fromEntries(EXTRA_LA
 /** Paths that exist in the extra languages (es/id/vi): home, every post, the main topic pages and Top 5. */
 export function existsInExtra(path: string) {
   const p = path.replace(/^\//, '');
-  return p === '' || /^posts\/[^/]+\/?$/.test(p) || /^topics\/(travel|kpop|beauty|idols|music)\/?$/.test(p) || p === 'top5/';
+  return p === '' || /^posts\/[^/]+\/?$/.test(p) || /^topics\/(travel|kpop|beauty|idols|music)\/?$/.test(p)
+    || ['top5/', 'local/', 'hot/', 'idol-trips/', 'learn/', 'from-europe/', 'me/', 'vote/'].includes(p);
 }
 // Free downloads have their own per-language pages.
 const FREE_PAGES = ['es', 'id'];

@@ -1,55 +1,7 @@
 ---
-// Home page of an extra language (es, id, vi). Shows the SAME posts as the English site:
-// translated ones in this language, the rest in English (marked "EN") until they are translated.
-import Base from '../../layouts/Base.astro';
-import PostCard from '../../components/PostCard.astro';
-import { ui, href, EXTRA_LANGS, type Lang } from '../../i18n/ui';
-import { getPosts } from '../../lib/posts';
-import freePages from '../../data/free-pages.json';
+// Home page of an extra language (ja): the same layout as the English/Korean home, with only translated posts.
+import HomePage from '../../components/HomePage.astro';
+import { EXTRA_LANGS, type Lang } from '../../i18n/ui';
 export function getStaticPaths() { return EXTRA_LANGS.map((lang) => ({ params: { lang } })); }
-const lang = Astro.params.lang as Lang; const t = ui[lang];
-const all = (await getPosts(lang)).map((p) => ({ post: p, l: (p.id.endsWith(`/${lang}`) ? lang : 'en') as Lang }));
-const own = { size: all.filter((x) => x.l === lang).length };
-// translated posts first within each section
-const section = (f: (d: any) => boolean) => all.filter((x) => f(x.post.data)).sort((a, b) => (a.l === lang ? 0 : 1) - (b.l === lang ? 0 : 1));
-const groups = [
-  { title: t.topics.travel, items: section((d) => d.category === 'travel') },
-  { title: t.topics.learn, items: section((d) => d.category === 'learn') },
-  { title: `${t.topics.kpop} · ${t.topics.dramas}`, items: section((d) => ['idols', 'music', 'dramas'].includes(d.category)) },
-  { title: t.topics.beauty, items: section((d) => d.category === 'beauty') },
-].filter((g) => g.items.length);
-const translated = own.size;
-const free = (freePages as any)[lang];
-const seenImgs = new Set<string>(); // no repeated thumbnails on one page
 ---
-<Base lang={lang} altPath="">
-  <section class="hero">
-    <p class="hi">안녕하세요 · Made by a Korean</p>
-    <h1>{t.heroTitle}</h1>
-    <p class="lead">{t.tagline}</p>
-    <div class="cta">
-      {free && <a class="btn" href={`${import.meta.env.BASE_URL}free/${lang}/`}>🎁 {t.topics.free}</a>}
-      <a class="btn ghost" href={href('en', 'topics/travel/')}>{t.topics.travel}</a>
-      <a class="btn ghost" href={href('en', 'correct/')}>✍️ {t.topics.correct}</a>
-    </div>
-    <p class="note">🌐 {translated} / {all.length} · <span>EN</span> = English</p>
-  </section>
-  {groups.map((g) => (
-    <section>
-      <h2>{g.title}</h2>
-      <div class="grid">{g.items.slice(0, 12).map((x) => <PostCard lang={lang} post={x.post} badge={x.l === 'en' ? 'EN' : undefined} seen={seenImgs} />)}</div>
-    </section>
-  ))}
-</Base>
-<style>
-  .hero { margin: 32px 0 10px; max-width: 760px; }
-  .hi { font-weight:800; color: var(--accent); margin:0; font-size:.88rem; }
-  .hero h1 { margin: 8px 0 12px; }
-  .lead { color: var(--muted); font-size: 1.08rem; }
-  .cta { display:flex; flex-wrap:wrap; gap:8px; margin-top: 16px; }
-  .btn { background: var(--text); color:#fff; text-decoration:none; font-weight:700; padding:10px 16px; border-radius:8px; }
-  .btn.ghost { background:#fff; color: var(--text); border:1px solid var(--line); }
-  .note { color: var(--muted); font-size: .82rem; margin-top: 12px; }
-  .note span { background: var(--bg2); border-radius: 4px; padding: 1px 6px; font-weight: 700; font-size: .7rem; }
-  .grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap:16px; }
-</style>
+<HomePage lang={Astro.params.lang as Lang} />

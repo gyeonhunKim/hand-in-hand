@@ -25,7 +25,7 @@ import { ktoCredit } from '../lib/credits';
 import postDeals from '../data/post-deals.json';
 import filmData from '../data/filming.json';
 import { ui, href, AUTHOR, SITE_NAME, type Lang, locale, localCover } from '../i18n/ui';
-import { postSlug, postHasTranslation, getPosts, postLangs } from '../lib/posts';
+import { postSlug, postHasTranslation, getPosts, listPosts, postLangs } from '../lib/posts';
 import { postAreas } from '../lib/areas';
 interface Props { lang: Lang; post: any }
 const { lang, post } = Astro.props; const t = ui[lang]; const d = post.data;
@@ -67,7 +67,7 @@ const translated = await postHasTranslation(slug, lang);
 const STOP = new Set('the a an and or of in to for on with your you how what why is are from by at korea korean koreans guide best top 5 2026 2027 explained words'.split(' '));
 const toks = (x: any) => new Set(`${x.title} ${x.description ?? ''}`.toLowerCase().replace(/[^a-z0-9가-힣\s-]/g, ' ').split(/\s+/).filter((w) => w.length > 2 && !STOP.has(w)));
 const mine = toks(d);
-const more = (await getPosts(lang)).filter((p) => postSlug(p.id) !== slug)
+const more = (await listPosts(lang)).filter((p) => postSlug(p.id) !== slug)
   .map((p) => { const o = toks(p.data); let sc = 0; for (const w of o) if (mine.has(w)) sc += 1;
     if (p.data.category === d.category) sc += 2; if (d.series && p.data.series === d.series) sc += 3; return { p, sc }; })
   .filter((x) => x.sc >= 2).sort((a, b) => b.sc - a.sc || +b.p.data.pubDate - +a.p.data.pubDate).map((x) => x.p);

@@ -14,6 +14,11 @@ export async function getPosts(lang: Lang, filter: (d: any) => boolean = () => t
   return ownPosts(lang, filter);
 }
 
+/** For lists and hubs: in extra languages (ja) only the translated posts, so a list never mixes in English cards. */
+export async function listPosts(lang: Lang, filter: (d: any) => boolean = () => true) {
+  return ownPosts(lang, filter);
+}
+
 async function ownPosts(lang: Lang, filter: (d: any) => boolean = () => true) {
   // SITE_NOW lets you preview the site as of a future date (e.g. SITE_NOW=2026-12-05).
   const now = process.env.SITE_NOW ? new Date(process.env.SITE_NOW) : new Date();

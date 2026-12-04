@@ -15,7 +15,23 @@ const groups = [...(groupsData as any)['boy-groups'], ...(groupsData as any)['gi
 const filmMap = Object.fromEntries((films as any[]).map((f) => [f.guide, f.key]));
 const ZONES = ['seoul', 'suwon', 'cheongju', 'chungju', 'gangneung', 'mungyeong', 'pohang', 'changwon', 'jeonju', 'jeju'];
 const words = (await getCollection('words')).map((w: any) => ({ id: w.id, ko: w.data.korean, rom: w.data.romanization, m: w.data.meaning[en ? 'en' : 'ko'] }));
-const T = en ? {
+const JA = {
+  title: 'マイKChingu：保存した記事・旅行カート・韓国語の進み具合', desc: '保存した記事、韓国旅行カート、韓国語学習の進み具合をひとつの場所に。Googleでログインすれば、どの端末でも続きから。',
+  h1: 'マイKChingu 👤', hi: 'こんにちは', lead: '保存した記事、旅行カート、韓国語の進み具合をまとめて見られます。記事の🤍保存、単語ページの☐覚えたを押してみてください。',
+  signin: 'ログインするとスマホとパソコンで同期できます', signinNote: 'ここに保存したものだけを預かり、本名の代わりにランダムなニックネームを付けます。パスワードは不要。メールアドレスは、あとで「お知らせを受け取る」にチェックしたときだけ保存します。', local: '未ログイン：このブラウザにだけ保存されます。',
+  synced: 'アカウントに同期済み ✓', cart: '🧳 旅行カート', cartEmpty: 'まだ空です。旅行ガイドで「🧳 旅行カートに入れる」を押してみてください。', toPlanner: '日程を組む →', toPlannerN: 'カートの{n}か所で日程をつくる →', toCost: '自分の街からの旅費 →',
+  saved: '❤️ 保存した記事', savedEmpty: 'まだ保存した記事はありません。記事の上の「🤍 保存」を押してみてください。', remove: '削除',
+  learn: '📚 わたしの韓国語', learned: '語を覚えた', streak: '日連続クイズ', solved: '問正解', learnEmpty: 'まだありません。単語リストで知っている単語にチェックしてみてください。', toWords: '単語リスト →', toQuiz: '今日のクイズ →',
+  fresh: '🆕 前回の訪問以降の新着', freshNone: '新着はすべてチェック済みです。', account: 'アカウント', logout: 'ログアウト', exportD: 'データをダウンロード', del: 'アカウント削除',
+  delQ: 'アカウントと同期したデータをすべて削除しますか？元に戻せません。', deleted: 'アカウントを削除しました。', privacy: '個人情報の取り扱い',
+  soon: 'ログインはまもなく使えるようになります。保存機能はこのブラウザですでに使えます。', fail: 'ログインできませんでした。もう一度お試しください。',
+  news: '📬 新しいガイドやイベントをメールで受け取る', newsNote: '多くても月1〜2通：新しいアイドル旅行コース、フェスのシーズン、韓国語学習のお知らせ。ここでいつでも解除できます。任意で、メールアドレスを共有することはありません。',
+  newsOn: '送信先:', newsConfirm: 'メールを有効にするには、Googleで一度確認してください:', newsFail: '保存できませんでした。もう一度お試しください。',
+  fav: '💜 わたしの推し', favLead: '好きなグループを選ぶと、関連記事と投票リンクをここに集めます。', favPosts: '推しの記事', favNone: 'まだ記事はありませんが、近日公開予定です。', voteFor: '投票', profile: 'プロフィール', visits: '日連続訪問', more: 'すべてのグループを見る',
+  fcNew: '🃏 新しい単語を10個覚える', fcReview: '🔁 覚えた単語を復習', fcFlip: 'タップして意味を見る', fcKnow: 'わかる ✓', fcAgain: 'まだ', fcDone: '完了！わかった単語はリストに追加しました。', fcClose: '閉じる', fcNone: 'まず単語をいくつか「覚えた」にしてください。',
+  voteHint: 'ログインしました！投票できます。', back: '← 元のページに戻る', actH: '💬 わたしの質問・添削', actQ: '韓国人への質問', actC: '韓国語の添削', actNone: 'まだありません。', actAsk: '質問する →', actCorrect: '韓国語の添削を頼む →', stNew: '回答待ち', stAnswered: '回答済み ✓', stSkipped: '今回は選ばれませんでした', stPending: '確認中…', stSent: '完了 ✓', stOpen: '結果を見る', stShow: '回答を読む', actSignin: 'ログインすると、質問と添削がここに集まります。', nickLabel: 'ニックネーム（コメントに表示）。1回だけ変更できます:', nickBtn: '変更', setH: 'アカウント設定', dl: 'ダウンロード', rNick: 'ニックネーム', rNickNote: 'コメントや質問に表示されます。1回だけ変更できます。', rNickDone: '変更済み', rNews: 'メールのお知らせ', rData: 'わたしのデータ', rDataNote: 'アカウントに同期したデータをすべてファイルで受け取れます。', rSign: 'Googleでログイン中', danger: 'アカウント削除', dangerNote: 'アカウント、保存したもの、コメント、質問、添削がすべて完全に削除されます。', cancel: 'キャンセル', nickOk: '変更しました ✓', nickErr: { length: '2〜20文字にしてください。', chars: '文字・数字・スペース・. _ - だけ使えます。', taken: 'そのニックネームは使われています。', once: 'すでに1回変更しています。', fail: 'エラーが起きました。' },
+};
+const T = lang === 'ja' ? JA : en ? {
   title: 'My KChingu: saved posts, trip cart and Korean progress', desc: 'Your saved posts, Korea trip cart and Korean learning progress in one place. Sign in with Google to keep them on every device.',
   h1: 'My KChingu 👤', hi: 'Hi', lead: 'Your saved posts, trip cart and Korean progress. Tap 🤍 Save on any post, or ☐ Mark as learned on a word page.',
   signin: 'Sign in to keep this on your phone and computer', signinNote: 'We keep only what you save here and give you a random nickname (your real name is never shown). No password. Your email only if you later tick “email me news”.', local: 'Not signed in: saved in this browser only.',
@@ -249,7 +265,7 @@ const T = en ? {
     const tk = token() || ''; if (actShown === tk) return; actShown = tk;
     $('act-out').hidden = !!tk; $('act-in').hidden = !tk; if (!tk) return;
     const a = await activity(); if (!a) return;
-    const day = (s: string) => new Date(s).toLocaleDateString(root.dataset.lang === 'ko' ? 'ko-KR' : 'en-GB', { year: 'numeric', month: 'short', day: 'numeric' });
+    const day = (s: string) => new Date(s).toLocaleDateString(root.dataset.lang === 'ko' ? 'ko-KR' : root.dataset.lang === 'ja' ? 'ja-JP' : 'en-GB', { year: 'numeric', month: 'short', day: 'numeric' });
     const none = `<li class="none">${T.actNone}</li>`;
     $('act-q').innerHTML = a.questions.map((q) => {
       const st = q.status === 'answered' ? `<span class="st ok">${T.stAnswered}</span>` : q.status === 'skipped' ? `<span class="st">${T.stSkipped}</span>` : `<span class="st">${T.stNew}</span>`;
@@ -367,7 +383,7 @@ const T = en ? {
       document.head.appendChild(s);
     });
   }
-  const btnOpts = { theme: 'outline', size: 'large', shape: 'pill', locale: root.dataset.lang === 'ko' ? 'ko' : 'en' };
+  const btnOpts = { theme: 'outline', size: 'large', shape: 'pill', locale: root.dataset.lang === 'ko' ? 'ko' : root.dataset.lang === 'ja' ? 'ja' : 'en' };
   async function setupGoogle() {
     if (token()) return;
     const cid = await googleClientId();

@@ -5,41 +5,56 @@
  * Written by a Korean living in Europe; the part of the market most Korea sites ignore.
  */
 import Base from '../layouts/Base.astro';
-import { getPosts } from '../lib/posts';
+import { getPosts, listPosts } from '../lib/posts';
 import { href, type Lang } from '../i18n/ui';
 import PostCard from './PostCard.astro';
 import Support from './Support.astro';
 import now from '../data/now.json';
 interface Props { lang: Lang }
-const { lang } = Astro.props; const en = lang !== 'ko';
-const all = await getPosts(lang);
+const { lang } = Astro.props; const en = lang !== 'ko'; const ja = lang === 'ja';
+const J = (e: string, k: string, j: string) => ja ? j : en ? e : k;
+const all = await listPosts(lang);
 const live = new Set(all.map((p: any) => p.id.split('/')[0]));
 const link = (slug: string, label: string) => live.has(slug) ? { href: href(lang, `posts/${slug}/`), label } : null;
 
 // fly: reported direct routes (2026). "check" = seasonal or not confirmed. keta: reported exemption until end of 2027.
 const C = [
-  { c: 'gb', en: 'United Kingdom', ko: '영국', cur: 'GBP', tz: 'Europe/London', plug: true, keta: true, fly: 'London Heathrow: Korean Air, Asiana, Virgin Atlantic (from 2026)' },
-  { c: 'ie', en: 'Ireland', ko: '아일랜드', cur: 'EUR', tz: 'Europe/Dublin', plug: true, keta: false, fly: '' },
-  { c: 'fr', en: 'France', ko: '프랑스', cur: 'EUR', tz: 'Europe/Paris', plug: false, keta: true, fly: 'Paris CDG: Air France, Korean Air' },
-  { c: 'de', en: 'Germany', ko: '독일', cur: 'EUR', tz: 'Europe/Berlin', plug: false, keta: true, fly: 'Frankfurt: Lufthansa, Korean Air · Munich: Lufthansa' },
-  { c: 'nl', en: 'Netherlands', ko: '네덜란드', cur: 'EUR', tz: 'Europe/Amsterdam', plug: false, keta: true, fly: 'Amsterdam: KLM' },
-  { c: 'be', en: 'Belgium', ko: '벨기에', cur: 'EUR', tz: 'Europe/Brussels', plug: false, keta: true, fly: '' },
-  { c: 'ch', en: 'Switzerland', ko: '스위스', cur: 'CHF', tz: 'Europe/Zurich', plug: false, keta: false, fly: 'Zurich: SWISS' },
-  { c: 'at', en: 'Austria', ko: '오스트리아', cur: 'EUR', tz: 'Europe/Vienna', plug: false, keta: true, fly: 'check' },
-  { c: 'it', en: 'Italy', ko: '이탈리아', cur: 'EUR', tz: 'Europe/Rome', plug: false, keta: true, fly: 'Milan Malpensa: Asiana (from 2026) · Rome: check' },
-  { c: 'es', en: 'Spain', ko: '스페인', cur: 'EUR', tz: 'Europe/Madrid', plug: false, keta: true, fly: 'check' },
-  { c: 'pt', en: 'Portugal', ko: '포르투갈', cur: 'EUR', tz: 'Europe/Lisbon', plug: false, keta: false, fly: '' },
-  { c: 'dk', en: 'Denmark', ko: '덴마크', cur: 'DKK', tz: 'Europe/Copenhagen', plug: false, keta: true, fly: 'Copenhagen: SAS (announced for 2026)' },
-  { c: 'se', en: 'Sweden', ko: '스웨덴', cur: 'SEK', tz: 'Europe/Stockholm', plug: false, keta: true, fly: '' },
-  { c: 'no', en: 'Norway', ko: '노르웨이', cur: 'NOK', tz: 'Europe/Oslo', plug: false, keta: true, fly: '' },
-  { c: 'fi', en: 'Finland', ko: '핀란드', cur: 'EUR', tz: 'Europe/Helsinki', plug: false, keta: true, fly: 'Helsinki: Finnair' },
-  { c: 'pl', en: 'Poland', ko: '폴란드', cur: 'PLN', tz: 'Europe/Warsaw', plug: false, keta: true, fly: 'Warsaw: LOT' },
-  { c: 'hu', en: 'Hungary', ko: '헝가리', cur: 'HUF', tz: 'Europe/Budapest', plug: false, keta: false, fly: 'Budapest: LOT, Asiana (from 2026)' },
-  { c: 'cz', en: 'Czechia', ko: '체코', cur: 'CZK', tz: 'Europe/Prague', plug: false, keta: false, fly: 'check' },
-  { c: 'tr', en: 'Türkiye', ko: '튀르키예', cur: 'TRY', tz: 'Europe/Istanbul', plug: false, keta: false, fly: 'Istanbul: Turkish Airlines' },
-  { c: 'eu', en: 'Other EU country', ko: '그 밖의 EU 국가', cur: 'EUR', tz: 'Europe/Brussels', plug: false, keta: false, fly: '' },
+  { c: 'gb', en: 'United Kingdom', ko: '영국', ja: 'イギリス', cur: 'GBP', tz: 'Europe/London', plug: true, keta: true, fly: 'London Heathrow: Korean Air, Asiana, Virgin Atlantic (from 2026)' },
+  { c: 'ie', en: 'Ireland', ko: '아일랜드', ja: 'アイルランド', cur: 'EUR', tz: 'Europe/Dublin', plug: true, keta: false, fly: '' },
+  { c: 'fr', en: 'France', ko: '프랑스', ja: 'フランス', cur: 'EUR', tz: 'Europe/Paris', plug: false, keta: true, fly: 'Paris CDG: Air France, Korean Air' },
+  { c: 'de', en: 'Germany', ko: '독일', ja: 'ドイツ', cur: 'EUR', tz: 'Europe/Berlin', plug: false, keta: true, fly: 'Frankfurt: Lufthansa, Korean Air · Munich: Lufthansa' },
+  { c: 'nl', en: 'Netherlands', ko: '네덜란드', ja: 'オランダ', cur: 'EUR', tz: 'Europe/Amsterdam', plug: false, keta: true, fly: 'Amsterdam: KLM' },
+  { c: 'be', en: 'Belgium', ko: '벨기에', ja: 'ベルギー', cur: 'EUR', tz: 'Europe/Brussels', plug: false, keta: true, fly: '' },
+  { c: 'ch', en: 'Switzerland', ko: '스위스', ja: 'スイス', cur: 'CHF', tz: 'Europe/Zurich', plug: false, keta: false, fly: 'Zurich: SWISS' },
+  { c: 'at', en: 'Austria', ko: '오스트리아', ja: 'オーストリア', cur: 'EUR', tz: 'Europe/Vienna', plug: false, keta: true, fly: 'check' },
+  { c: 'it', en: 'Italy', ko: '이탈리아', ja: 'イタリア', cur: 'EUR', tz: 'Europe/Rome', plug: false, keta: true, fly: 'Milan Malpensa: Asiana (from 2026) · Rome: check' },
+  { c: 'es', en: 'Spain', ko: '스페인', ja: 'スペイン', cur: 'EUR', tz: 'Europe/Madrid', plug: false, keta: true, fly: 'check' },
+  { c: 'pt', en: 'Portugal', ko: '포르투갈', ja: 'ポルトガル', cur: 'EUR', tz: 'Europe/Lisbon', plug: false, keta: false, fly: '' },
+  { c: 'dk', en: 'Denmark', ko: '덴마크', ja: 'デンマーク', cur: 'DKK', tz: 'Europe/Copenhagen', plug: false, keta: true, fly: 'Copenhagen: SAS (announced for 2026)' },
+  { c: 'se', en: 'Sweden', ko: '스웨덴', ja: 'スウェーデン', cur: 'SEK', tz: 'Europe/Stockholm', plug: false, keta: true, fly: '' },
+  { c: 'no', en: 'Norway', ko: '노르웨이', ja: 'ノルウェー', cur: 'NOK', tz: 'Europe/Oslo', plug: false, keta: true, fly: '' },
+  { c: 'fi', en: 'Finland', ko: '핀란드', ja: 'フィンランド', cur: 'EUR', tz: 'Europe/Helsinki', plug: false, keta: true, fly: 'Helsinki: Finnair' },
+  { c: 'pl', en: 'Poland', ko: '폴란드', ja: 'ポーランド', cur: 'PLN', tz: 'Europe/Warsaw', plug: false, keta: true, fly: 'Warsaw: LOT' },
+  { c: 'hu', en: 'Hungary', ko: '헝가리', ja: 'ハンガリー', cur: 'HUF', tz: 'Europe/Budapest', plug: false, keta: false, fly: 'Budapest: LOT, Asiana (from 2026)' },
+  { c: 'cz', en: 'Czechia', ko: '체코', ja: 'チェコ', cur: 'CZK', tz: 'Europe/Prague', plug: false, keta: false, fly: 'check' },
+  { c: 'tr', en: 'Türkiye', ko: '튀르키예', ja: 'トルコ', cur: 'TRY', tz: 'Europe/Istanbul', plug: false, keta: false, fly: 'Istanbul: Turkish Airlines' },
+  { c: 'eu', en: 'Other EU country', ko: '그 밖의 EU 국가', ja: 'その他のEU加盟国', cur: 'EUR', tz: 'Europe/Brussels', plug: false, keta: false, fly: '' },
 ];
-const L = en ? {
+const LJA = {
+  title: 'ヨーロッパから韓国へ：国別の航空便・時差・お金・プラグ・K-ETA', desc: 'ヨーロッパから韓国へ旅行する人へ。国を選ぶと、ソウル直行便、リアルタイムの時差、ユーロ・フォリント・ズウォティ→ウォンの換算、プラグ、K-ETAが必要かどうかがわかります。ヨーロッパ在住の韓国人がつくりました。',
+  kicker: 'ヨーロッパから韓国へ', h1: 'ヨーロッパから韓国へ行くなら', lead: '韓国旅行サイトの多くはアメリカの人向け。このページはヨーロッパから行く人向けです。国を選ぶと、ヨーロッパの人にとって変わることだけを表示します。ヨーロッパ在住の韓国人がつくりました。',
+  pick: '出発する国', fly: '✈️ ソウル行きの航空便', direct: '直行便（2026年の報道ベース）', check: '季節便・限定路線が運航されたことがあります。航空会社で確認してください。', none: '直行便なし：ヘルシンキ、イスタンブール、フランクフルト、パリ、アムステルダム、ロンドン、または中東経由。', flynote: '直行便はおよそ11〜14時間（ロシア上空を迂回）、1回乗り継ぎなら15〜20時間。路線は変わるので必ず航空会社で確認を。',
+  time: '🕐 時差', now: '今のソウル', yours: '現地', ahead: (h: number) => `ソウルは${h}時間進んでいます。`, jet: '東へ向かうフライトは時差ボケがきつめ。機内で寝て、初日は日光を浴び、午後3時以降の昼寝は我慢しましょう。',
+  money: '💶 お金', conv: '換算', rate: 'ECB参照レート', fail: '今はレートを取得できません。銀行アプリで確認してください。', moneytip: 'カードはほぼどこでも使えます。海外手数料のないカードかプリペイドの旅行カードを。市場や屋台用に現金も少し持っておきましょう。',
+  plug: '🔌 プラグ', plugno: 'うれしいお知らせ：韓国は同じプラグ（C/Fタイプ、220V）。変換アダプターは不要です。', plugyes: '変換アダプターが必要です。韓国はヨーロッパ大陸と同じC/Fタイプ（220V）です。',
+  entry: '🛂 入国', exempt: '2027年12月31日までK-ETA免除と報道されています。ビザ不要ですが、予約前に確認を。', need: 'K-ETAが必要な可能性が高いです（出発の数日前までにオンライン申請）。申請は公式サイトk-eta.go.krだけで。', ketalink: 'K-ETAについて詳しく',
+  more: 'ヨーロッパの人のための記事', tips: 'ヨーロッパ在住の韓国人のヒント',
+  t1: '**ヨーロッパから行くのにいい時期:** 4〜5月と9〜10月。韓国の連休（ソルラル、チュソク）と、ヨーロッパの夏休みで高くなる7月末〜8月は避けて。',
+  t2: '**スマホ:** EUローミングは韓国では使えません。出発前にeSIMを用意しましょう。',
+  t3: '**ヨーロッパの人が驚くこと:** チップなし、道にゴミ箱がない、夜遅くまで開いている店、なんでも配達。',
+  t4: '**おみやげ:** 韓国コスメは韓国のほうがずっと安いですが、帰国時の免税範囲は国ごとに確認を。',
+};
+const L = ja ? LJA : en ? {
   title: 'Korea from Europe: Flights, Time Difference, Money, Plugs & K-ETA by Country', desc: 'Travelling to Korea from Europe? Pick your country: direct flights to Seoul, the live time difference, a euro/forint/zloty to won converter, plugs and whether you need a K-ETA. By a Korean living in Europe.',
   kicker: 'KOREA FROM EUROPE', h1: 'Going to Korea from Europe?', lead: 'Most Korea travel sites are written for Americans. This one is for you: pick your country and get what changes for a European, from a Korean who lives here.',
   pick: 'I’m travelling from', fly: '✈️ Flights to Seoul', direct: 'Direct flights (reported for 2026)', check: 'Seasonal or limited routes have run: check with the airlines.', none: 'No direct flight: connect via Helsinki, Istanbul, Frankfurt, Paris, Amsterdam, London or the Gulf.', flynote: 'A direct flight takes roughly 11–14 hours (flights avoid Russian airspace); with one stop, plan 15–20 hours. Routes change: always check the airline.',
@@ -68,70 +83,69 @@ const L = en ? {
 };
 const md = (s: string) => s.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
 const more = [
-  link('kdrama-filming-locations-europe', en ? 'K-drama filming locations in Europe' : '유럽 속 K-드라마 촬영지'),
-  link('korea-travel-k-eta-2027', en ? 'K-ETA for Europeans in 2027' : '2027 유럽인 K-ETA'),
-  link('things-europeans-find-strange-in-korea', en ? 'Things Europeans find strange in Korea' : '유럽 사람들이 한국에서 신기해하는 것'),
-  link('kpop-concerts-europe-2027', en ? 'K-pop concerts in Europe 2027' : '2027 유럽 K-pop 콘서트'),
-  link('money-in-korea-cards-cash', en ? 'Money in Korea: cards and cash' : '한국에서 돈 쓰기'),
-  link('incheon-airport-to-seoul', en ? 'Incheon Airport to Seoul' : '인천공항에서 서울 가기'),
+  link('kdrama-filming-locations-europe', J('K-drama filming locations in Europe', '유럽 속 K-드라마 촬영지', 'ヨーロッパの韓国ドラマロケ地')),
+  link('korea-travel-k-eta-2027', J('K-ETA for Europeans in 2027', '2027 유럽인 K-ETA', '2027年 ヨーロッパの人のK-ETA')),
+  link('things-europeans-find-strange-in-korea', J('Things Europeans find strange in Korea', '유럽 사람들이 한국에서 신기해하는 것', 'ヨーロッパの人が韓国で驚くこと')),
+  link('kpop-concerts-europe-2027', J('K-pop concerts in Europe 2027', '2027 유럽 K-pop 콘서트', '2027年 ヨーロッパのK-POPコンサート')),
+  link('money-in-korea-cards-cash', J('Money in Korea: cards and cash', '한국에서 돈 쓰기', '韓国でのお金：カードと現金')),
+  link('incheon-airport-to-seoul', J('Incheon Airport to Seoul', '인천공항에서 서울 가기', '仁川空港からソウルへ')),
   // Stories from a Korean living in Europe (series: europe), newest first.
   ...all.filter((p: any) => p.data.series === 'europe').map((p: any) => ({ href: href(lang, `posts/${p.id.split('/')[0]}/`), label: p.data.title })),
 ].filter(Boolean) as { href: string; label: string }[];
 // Life first: the owner's own stories and snapshots; the travel tools sit in a closed box below.
 const stories = all.filter((p: any) => p.data.series === 'europe').slice(0, 9);
 const snaps = [
-  ['budapest-sunset-castle', 'Sunset over Buda Castle', '부다 성 위로 지는 해'],
-  ['budapest-parliament', 'Parliament at night', '밤의 국회의사당'],
-  ['hungary-cat-window', 'A neighbourhood cat in Hungary', '헝가리 동네 고양이'],
-  ['schnitzel', 'Schnitzel the size of the plate', '접시만 한 슈니첼'],
-  ['budapest-chain-bridge', 'Chain Bridge, Budapest', '부다페스트 세체니 다리'],
-  ['prague-charles-bridge', 'Prague Castle from the river', '강에서 본 프라하 성'],
-  ['hungary-white-cat-cosmos', 'White cat and cosmos', '흰 고양이와 코스모스'],
-  ['bratislava-cumil', 'Čumil, Bratislava', '브라티슬라바 추밀 동상'],
-  ['cologne-cathedral', 'Cologne Cathedral', '쾰른 대성당'],
-  ['heart-pothole', 'A heart in the road', '길에서 만난 하트'],
-  ['rome-colosseum', 'The Colosseum, Rome', '로마 콜로세움'],
-  ['rome-lemon-gelato', 'Lemon gelato served in a lemon, Rome', '레몬 속에 담긴 레몬 젤라토, 로마'],
-  ['rome-courtyard', 'A yellow courtyard in Rome', '로마의 노란 안뜰'],
+  ['budapest-sunset-castle', 'Sunset over Buda Castle', '부다 성 위로 지는 해', 'ブダ城に沈む夕日'],
+  ['budapest-parliament', 'Parliament at night', '밤의 국회의사당', '夜の国会議事堂'],
+  ['hungary-cat-window', 'A neighbourhood cat in Hungary', '헝가리 동네 고양이', 'ハンガリーの近所の猫'],
+  ['schnitzel', 'Schnitzel the size of the plate', '접시만 한 슈니첼', 'お皿サイズのシュニッツェル'],
+  ['budapest-chain-bridge', 'Chain Bridge, Budapest', '부다페스트 세체니 다리', 'ブダペストのくさり橋'],
+  ['prague-charles-bridge', 'Prague Castle from the river', '강에서 본 프라하 성', '川から見たプラハ城'],
+  ['hungary-white-cat-cosmos', 'White cat and cosmos', '흰 고양이와 코스모스', '白い猫とコスモス'],
+  ['bratislava-cumil', 'Čumil, Bratislava', '브라티슬라바 추밀 동상', 'ブラチスラバのチュミル像'],
+  ['cologne-cathedral', 'Cologne Cathedral', '쾰른 대성당', 'ケルン大聖堂'],
+  ['heart-pothole', 'A heart in the road', '길에서 만난 하트', '道で見つけたハート'],
+  ['rome-colosseum', 'The Colosseum, Rome', '로마 콜로세움', 'ローマのコロッセオ'],
+  ['rome-lemon-gelato', 'Lemon gelato served in a lemon, Rome', '레몬 속에 담긴 레몬 젤라토, 로마', 'レモンに入ったレモンジェラート（ローマ）'],
+  ['rome-courtyard', 'A yellow courtyard in Rome', '로마의 노란 안뜰', 'ローマの黄色い中庭'],
 ] as const;
-const nowDate = new Date(now.updated).toLocaleDateString(en ? 'en-GB' : 'ko-KR', { year: 'numeric', month: 'long', day: 'numeric' });
+const nowDate = new Date(now.updated).toLocaleDateString(J('en-GB', 'ko-KR', 'ja-JP'), { year: 'numeric', month: 'long', day: 'numeric' });
 const ketaHref = live.has('korea-travel-k-eta-2027') ? href(lang, 'posts/korea-travel-k-eta-2027/') : 'https://www.k-eta.go.kr';
 const seenImgs = new Set<string>(); // no repeated thumbnails on one page
 ---
-<Base lang={lang} title={en ? 'My Life in Europe: A Korean in Budapest' : '나의 유럽 생활: 부다페스트 사는 한국인'} description={en ? 'Everyday life of a Korean living in Budapest: stories, snapshots, food and cats, what I am up to now, plus Korea trip tools for Europeans.' : '부다페스트 사는 한국인의 일상: 이야기, 사진, 음식과 고양이, 요즘 하는 일, 그리고 유럽에서 한국 가는 사람을 위한 도구.'} altPath="from-europe/" image="/photos/kc-budapest-sunset-castle.webp">
+<Base lang={lang} title={J('My Life in Europe: A Korean in Budapest', '나의 유럽 생활: 부다페스트 사는 한국인', 'ヨーロッパ暮らし：ブダペストに住む韓国人')} description={J('Everyday life of a Korean living in Budapest: stories, snapshots, food and cats, what I am up to now, plus Korea trip tools for Europeans.', '부다페스트 사는 한국인의 일상: 이야기, 사진, 음식과 고양이, 요즘 하는 일, 그리고 유럽에서 한국 가는 사람을 위한 도구.', 'ブダペストに住む韓国人の日常：エッセイ、スナップ写真、ごはんと猫、最近のこと。ヨーロッパから韓国へ行く人のための旅行ツールも。')} altPath="from-europe/" image="/photos/kc-budapest-sunset-castle.webp">
   <section class="me-hero">
     <p class="k">🇭🇺 BUDAPEST · 🇰🇷</p>
-    <h1>{en ? 'My Life in Europe' : '나의 유럽 생활'}</h1>
-    <p>{en ? 'I’m a Korean living in Budapest. This is where I keep the everyday bits: walks by the Danube, neighbourhood cats, food, small trips, and what I’m up to.' : '부다페스트에 사는 한국인이에요. 도나우 강 산책, 동네 고양이, 음식, 짧은 여행, 요즘 하는 일 같은 일상을 여기 모아 둬요.'}</p>
+    <h1>{J('My Life in Europe', '나의 유럽 생활', 'ヨーロッパ暮らし')}</h1>
+    <p>{J('I’m a Korean living in Budapest. This is where I keep the everyday bits: walks by the Danube, neighbourhood cats, food, small trips, and what I’m up to.', '부다페스트에 사는 한국인이에요. 도나우 강 산책, 동네 고양이, 음식, 짧은 여행, 요즘 하는 일 같은 일상을 여기 모아 둬요.', 'ブダペストに住む韓国人です。ドナウ川沿いの散歩、近所の猫、ごはん、小さな旅、最近のことなど、日常のかけらをここに残しています。')}</p>
   </section>
 
   <section class="me-now">
-    <h2>{en ? '📍 Now' : '📍 요즘'}</h2>
-    <ul>{now.items.map((i) => <li><span>{i.emoji}</span> {i.link ? <a href={href(lang, i.link)}>{en ? i.en : i.ko}</a> : (en ? i.en : i.ko)}</li>)}</ul>
-    <p class="muted small">{en ? 'Updated' : '업데이트'} {nowDate}</p>
-  </section>
-
-  <section>
-    <h2>{en ? '📷 Snapshots' : '📷 일상 사진'}</h2>
-    <div class="me-snaps">{snaps.map(([f, e, k]) => <figure><button type="button" class="snap-open" aria-label={en ? `Enlarge: ${e}` : `크게 보기: ${k}`}><img src={`/photos/kc-${f}.webp`} alt={en ? e : k} loading="lazy" decoding="async" /></button><figcaption>{en ? e : k}</figcaption></figure>)}</div>
-    <dialog class="snap-box" aria-label={en ? 'Photo' : '사진'}><img alt="" /><p></p><button type="button" class="snap-x" aria-label={en ? 'Close' : '닫기'}>✕</button></dialog>
+    <h2>{J('📍 Now', '📍 요즘', '📍 最近')}</h2>
+    <ul>{now.items.map((i) => <li><span>{i.emoji}</span> {i.link ? <a href={href(lang, i.link)}>{ja ? (i.ja ?? i.en) : en ? i.en : i.ko}</a> : (ja ? (i.ja ?? i.en) : en ? i.en : i.ko)}</li>)}</ul>
+    <p class="muted small">{J('Updated', '업데이트', '更新')} {nowDate}</p>
   </section>
 
   {stories.length > 0 && <section>
-    <h2>{en ? '✍️ Stories from Europe' : '✍️ 유럽 이야기'}</h2>
+    <h2>{J('✍️ Stories from Europe', '✍️ 유럽 이야기', '✍️ ヨーロッパのお話')}</h2>
     <div class="grid">{stories.map((p: any) => <PostCard lang={lang} post={p} seen={seenImgs} />)}</div>
   </section>}
+  <section>
+    <h2>{J('📷 Snapshots', '📷 일상 사진', '📷 日常の写真')}</h2>
+    <div class="me-snaps">{snaps.map(([f, e0, k0, j0]) => { const e = ja ? j0 : e0, k = ja ? j0 : k0; return ( <figure><button type="button" class="snap-open" aria-label={en ? `Enlarge: ${e}` : `크게 보기: ${k}`}><img src={`/photos/kc-${f}.webp`} alt={en ? e : k} loading="lazy" decoding="async" /></button><figcaption>{en ? e : k}</figcaption></figure>); })}</div>
+    <dialog class="snap-box" aria-label={J('Photo', '사진', '写真')}><img alt="" /><p></p><button type="button" class="snap-x" aria-label={J('Close', '닫기', '閉じる')}>✕</button></dialog>
+  </section>
 
   <Support lang={lang} compact />
 
   <details class="fe-tools" id="travel">
-  <summary>{en ? '🧳 Going to Korea from Europe? Flights, time difference, money, plugs & K-ETA' : '🧳 유럽에서 한국 가요? 항공편·시차·환율·플러그·K-ETA'}</summary>
+  <summary>{J('🧳 Going to Korea from Europe? Flights, time difference, money, plugs & K-ETA', '🧳 유럽에서 한국 가요? 항공편·시차·환율·플러그·K-ETA', '🧳 ヨーロッパから韓国へ？ 航空便・時差・お金・プラグ・K-ETA')}</summary>
   <section class="fe-hero">
     <p class="k">🇪🇺 → 🇰🇷 {L.kicker}</p>
     <h2 class="feh">{L.h1}</h2>
     <p>{L.lead}</p>
     <label class="fe-pick">{L.pick}
-      <select data-country>{C.map((c) => <option value={c.c}>{en ? c.en : c.ko}</option>)}</select>
+      <select data-country>{C.map((c) => <option value={c.c}>{ja ? (c as any).ja : en ? c.en : c.ko}</option>)}</select>
     </label>
   </section>
 
@@ -148,7 +162,7 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
   <section class="fe-tips"><h2>{L.tips}</h2><ul>{[L.t1, L.t2, L.t3, L.t4].map((x) => <li set:html={md(x)} />)}</ul></section>
 
   {more.length > 0 && <section><h2>{L.more}</h2><ul class="fe-more">{more.map((m) => <li><a href={m.href}>{m.label} →</a></li>)}</ul></section>}
-  <p class="muted small">{en ? 'Flight and entry information comes from news reports and changes often. Always check the airline and k-eta.go.kr before booking.' : '항공편과 입국 정보는 보도를 바탕으로 했고 자주 바뀌어요. 예약 전에 항공사와 k-eta.go.kr을 꼭 확인하세요.'}</p>
+  <p class="muted small">{J('Flight and entry information comes from news reports and changes often. Always check the airline and k-eta.go.kr before booking.', '항공편과 입국 정보는 보도를 바탕으로 했고 자주 바뀌어요. 예약 전에 항공사와 k-eta.go.kr을 꼭 확인하세요.', '航空便と入国の情報は報道に基づくもので、よく変わります。予約前に必ず航空会社とk-eta.go.krで確認してください。')}</p>
   </details>
   <script is:inline>if (location.hash === '#travel') { const d = document.getElementById('travel'); if (d) { d.open = true; d.scrollIntoView(); } }</script>
 </Base>
@@ -161,12 +175,12 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
     const tz = Intl.DateTimeFormat().resolvedOptions().timeZone;
     const saved = localStorage.getItem('kchingu-from'); const guess = C.find((c) => c.tz === tz);
     sel.value = saved || (guess ? guess.c : 'de');
-    const fmt = (z) => new Intl.DateTimeFormat(en ? 'en-GB' : 'ko-KR', { hour: '2-digit', minute: '2-digit', hour12: false, timeZone: z }).format(new Date());
+    const fmt = (z) => new Intl.DateTimeFormat(document.documentElement.lang === 'ja' ? 'ja-JP' : en ? 'en-GB' : 'ko-KR', { hour: '2-digit', minute: '2-digit', hour12: false, timeZone: z }).format(new Date());
     const offset = (z) => { const d = new Date(); return (new Date(d.toLocaleString('en-US', { timeZone: z })) - new Date(d.toLocaleString('en-US', { timeZone: 'UTC' }))) / 36e5; };
     const conv = () => {
       const c = C.find((x) => x.c === sel.value); const r = rates[c.cur]; const a = +$('[data-amt]').value || 0;
       $('[data-cur]').textContent = c.cur;
-      $('[data-krw]').textContent = r ? Math.round(a * r).toLocaleString(en ? 'en-GB' : 'ko-KR') : '…';
+      $('[data-krw]').textContent = r ? Math.round(a * r).toLocaleString(document.documentElement.lang === 'ja' ? 'ja-JP' : en ? 'en-GB' : 'ko-KR') : '…';
     };
     const loadRate = async (cur) => {
       if (rates[cur]) return conv();
@@ -181,7 +195,7 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
       $('[data-fly]').innerHTML = c.fly === 'check' ? S.check : c.fly ? `<b>${S.direct}:</b> ${c.fly.replace(' · Rome: check', '')}` + (c.fly.includes('check') ? `<br>${S.check}` : '') : S.none;
       const h = Math.round(9 - offset(c.tz));
       $("[data-fe-seoul]").textContent = fmt('Asia/Seoul'); $('[data-home]').textContent = `· ${S.yours} ${fmt(c.tz)}`;
-      $('[data-ahead]').textContent = en ? `Seoul is ${h} hours ahead.` : `서울이 ${h}시간 빨라요.`;
+      $('[data-ahead]').textContent = document.documentElement.lang === 'ja' ? `ソウルは${h}時間進んでいます。` : en ? `Seoul is ${h} hours ahead.` : `서울이 ${h}시간 빨라요.`;
       $('[data-plug]').textContent = c.plug ? S.plugyes : S.plugno;
       $('[data-entry]').textContent = c.keta ? S.exempt : S.need;
       $('[data-rate]').textContent = ''; loadRate(c.cur);

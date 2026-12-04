@@ -1,0 +1,6 @@
+---
+import VotePage from '../../components/VotePage.astro';
+import { EXTRA_LANGS } from '../../i18n/ui';
+export function getStaticPaths() { return EXTRA_LANGS.map((lang) => ({ params: { lang } })); }
+---
+<VotePage lang={Astro.params.lang as any} />

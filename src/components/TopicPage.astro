@@ -2,10 +2,10 @@
 import Base from '../layouts/Base.astro';
 import PostCard from './PostCard.astro';
 import { ui, type Lang } from '../i18n/ui';
-import { getPosts } from '../lib/posts';
+import { getPosts, listPosts } from '../lib/posts';
 interface Props { lang: Lang; topic: 'beauty' | 'idols' | 'music' | 'travel' | 'kpop' | 'top5' | 'local' | 'hot' | 'idoltrip' }
 const { lang, topic } = Astro.props; const t = ui[lang];
-const posts = await getPosts(lang, (d) => topic === 'top5' ? d.series === 'top5' : topic === 'hot' ? d.series === 'hot' : topic === 'idoltrip' ? d.series === 'idoltrip' : topic === 'local' ? d.series === 'local' : topic === 'kpop' ? ['idols', 'music'].includes(d.category) : d.category === topic);
+const posts = await listPosts(lang, (d) => topic === 'top5' ? d.series === 'top5' : topic === 'hot' ? d.series === 'hot' : topic === 'idoltrip' ? d.series === 'idoltrip' : topic === 'local' ? d.series === 'local' : topic === 'kpop' ? ['idols', 'music'].includes(d.category) : d.category === topic);
 const sticker = { beauty: 'compact', idols: 'headphones', music: 'headphones', travel: 'suitcase', kpop: 'headphones', top5: 'popcorn', local: 'suitcase', hot: 'popcorn', idoltrip: 'suitcase' }[topic];
 const title = topic === 'idoltrip' ? t.idoltripTitle : topic === 'hot' ? t.hotTitle : topic === 'local' ? t.localTitle : topic === 'top5' ? t.top5Title : t.topics[topic];
 const lead = topic === 'idoltrip' ? t.idoltripLead : topic === 'hot' ? t.hotLead : topic === 'local' ? t.localLead : topic === 'top5' ? t.top5Lead : t.topicLeads[topic];
@@ -18,7 +18,7 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
   </section>
   {posts.length
     ? <div class="grid">{posts.map((p) => <PostCard lang={lang} post={p} seen={seenImgs} />)}</div>
-    : <p class="muted">{lang !== 'ko' ? 'New posts are coming soon!' : '곧 새 글이 올라와요!'}</p>}
+    : <p class="muted">{lang === 'ja' ? 'まもなく新しい記事が公開されます！' : lang !== 'ko' ? 'New posts are coming soon!' : '곧 새 글이 올라와요!'}</p>}
 </Base>
 <style>
   .thero { margin:28px 0 20px; padding:0 0 18px; border-bottom:1px solid var(--line); }
