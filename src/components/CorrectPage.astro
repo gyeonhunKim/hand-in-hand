@@ -8,20 +8,20 @@ const T = en ? {
   title: 'Check my Korean: free corrections by a native Korean',
   h1: 'Check my Korean ✍️',
   lead: 'Write a few Korean sentences (a diary, a message to a Korean friend, homework…). You get it back corrected, with a more natural version and short explanations. Free.',
-  how: ['Write up to 600 characters in Korean.', 'An AI makes a first draft, then I (a native Korean) check it whenever I can.', 'You get an email and a private link with your correction.'],
+  how: ['One free correction per day: write up to 600 characters in Korean.', 'An AI makes a first draft, then I (a native Korean) check it whenever I can.', 'You get an email and a private link with your correction.'],
   name: 'Your name (optional)', email: 'Email (only used to send your correction)', text: 'Your Korean text', textPh: '예: 저는 한국어를 공부하고 있어요. 어제 친구를 만났어요…',
   q: 'Anything you want to ask? (optional)', qPh: 'e.g. Is it 친구를 or 친구가 here?', consent: 'I agree that my text and email are stored for up to 60 days to make and send the correction (see the privacy page).',
   send: 'Send for correction', sending: 'Sending…', okTitle: 'Got it! 🎉', okText: 'Save this private link. Your correction will appear there, and we will email you when it is ready:',
-  errors: { korean: 'Please write in Korean (Hangul).', email: 'Please check your email address.', length: 'Please write between 5 and 600 characters.', limit: 'You can send 3 texts per day. Come back tomorrow!', network: 'Could not send. Please try again.' },
+  errors: { korean: 'Please write in Korean (Hangul).', email: 'Please check your email address.', length: 'Please write between 5 and 600 characters.', limit: 'One free correction per day. Come back tomorrow!', network: 'Could not send. Please try again.' },
 } : {
   title: '한국어 첨삭: 한국인이 무료로 고쳐 드려요',
   h1: '한국어 첨삭 ✍️',
   lead: '한국어로 몇 문장 써 보세요 (일기, 한국 친구에게 보낼 메시지, 숙제…). 고친 문장, 더 자연스러운 표현, 짧은 설명을 보내 드려요. 무료예요. 외국인 친구에게 이 페이지를 알려 주세요!',
-  how: ['한국어로 600자까지 써 주세요.', 'AI가 먼저 초안을 만들고, 한국인 운영자가 확인해요.', '메일과 비공개 링크로 결과를 받아요.'],
+  how: ['무료 첨삭은 하루 1번이에요. 한국어로 600자까지 써 주세요.', 'AI가 먼저 초안을 만들고, 한국인 운영자가 확인해요.', '메일과 비공개 링크로 결과를 받아요.'],
   name: '이름 (선택)', email: '이메일 (첨삭 결과를 보낼 때만 사용)', text: '한국어 문장', textPh: '예: 저는 한국어를 공부하고 있어요. 어제 친구를 만났어요…',
   q: '궁금한 점 (선택)', qPh: '예: 여기서 친구를/친구가 중 뭐가 맞아요?', consent: '첨삭을 만들고 보내기 위해 글과 이메일이 최대 60일 동안 저장되는 것에 동의합니다 (개인정보처리방침 참고).',
   send: '첨삭 요청하기', sending: '보내는 중…', okTitle: '접수됐어요! 🎉', okText: '이 비공개 링크를 저장해 두세요. 첨삭 결과가 여기에 올라오고, 준비되면 메일로도 알려 드려요:',
-  errors: { korean: '한글로 써 주세요.', email: '이메일 주소를 확인해 주세요.', length: '5자 이상 600자 이하로 써 주세요.', limit: '하루에 3번까지 보낼 수 있어요. 내일 또 만나요!', network: '보내지 못했어요. 다시 시도해 주세요.' },
+  errors: { korean: '한글로 써 주세요.', email: '이메일 주소를 확인해 주세요.', length: '5자 이상 600자 이하로 써 주세요.', limit: '무료 첨삭은 하루 1번이에요. 내일 또 만나요!', network: '보내지 못했어요. 다시 시도해 주세요.' },
 };
 ---
 <Base lang={lang} title={T.title} description={T.lead} altPath="correct/">

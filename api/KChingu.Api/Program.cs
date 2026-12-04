@@ -182,7 +182,8 @@ app.MapPost("/api/corrections", (CorrectionIn input, HttpContext http) =>
     if (!CorrectionRules.ValidEmail(email)) return Results.BadRequest(new { error = "email" });
     if (question.Length > 300) return Results.BadRequest(new { error = "length" });
     var voter = Voter(http);
-    if (corrections.TodayCount(voter) >= 3) return Results.Json(new { error = "limit" }, statusCode: 429);
+    // One free correction per person per day.
+    if (corrections.TodayCount(voter) >= 1) return Results.Json(new { error = "limit" }, statusCode: 429);
     var (id, token) = corrections.Add(voter, Rules.CleanName(input.Name), email, text, question.Length > 0 ? question : null, lang);
 
     // Draft in the background so the visitor doesn't wait.
