@@ -2,9 +2,15 @@
 import Base from '../layouts/Base.astro';
 import ShareBar from './ShareBar.astro';
 import { href, type Lang } from '../i18n/ui';
+import shop from '../data/shop.json';
 interface Props { lang: Lang }
 const { lang } = Astro.props; const en = lang !== 'ko';
 const B = import.meta.env.BASE_URL;
+const P = Object.fromEntries(shop.products.map((p: any) => [p.id, { ...p, name: (en ? p.en : p.ko)[0], desc: (en ? p.en : p.ko)[1] }]));
+// Soft upsell: one line under the matching free item, plus a small 'want more?' box. Everything above stays free.
+const nudge = (id: string, e: string, k: string) => P[id] ? { href: P[id].buyUrl || href(lang, 'shop/'), name: P[id].name, price: P[id].price, text: en ? e : k } : null;
+const nFan = nudge('fan-korean-phrasebook', 'Want to write to your idol? The', '아이돌에게 메시지를 쓰고 싶다면?');
+const nTrip = nudge('korea-trip-survival-korean', 'Going soon? Keep the phrases offline with', '곧 떠나나요? 오프라인으로 보는');
 const langs = [['en', 'English', 'gb'], ['es', 'Español', 'es'], ['pt', 'Português', 'br'], ['fr', 'Français', 'fr'], ['de', 'Deutsch', 'de'], ['hu', 'Magyar', 'hu'], ['id', 'Bahasa Indonesia', 'id']];
 const title = en ? 'Free Korean learning resources: printable Hangul chart & word charts (PDF)' : '무료 한국어 자료: 한글표, 단어표 PDF (7개 언어)';
 const lead = en
@@ -41,6 +47,7 @@ const lead = en
         ))}
       </table>
       <p><a href={href(lang, 'posts/korean-word-charts/')}>{en ? 'See every chart online →' : '온라인으로 모두 보기 →'}</a></p>
+      {nFan && <p class="nudge">💌 {nFan.text} <a href={nFan.href} target="_blank" rel="noopener">{nFan.name}</a> {en ? 'has fansign lines, Weverse messages and a fill-in fan letter' : '에 팬싸 멘트, 위버스 메시지, 빈칸 팬레터가 있어요'} <span class="tag">{nFan.price}</span></p>}
     </div>
   </section>
 
@@ -59,8 +66,22 @@ const lead = en
       <h2>{en ? 'Korea trip checklist (A4)' : '한국 여행 체크리스트 (A4)'}</h2>
       <p class="muted">{en ? 'Everything to check before you book, before you fly, when you pack and when you land.' : '예약 전, 출발 전, 짐 쌀 때, 도착 후 확인할 것들을 한 장에.'}</p>
       <div class="dl"><a class="btn" href={`${B}downloads/korea-trip-checklist.pdf`} download>PDF</a> <a class="btn ghost" href={href(lang, 'topics/travel/')}>{en ? 'Travel guides →' : '여행 가이드 →'}</a></div>
+      {nTrip && <p class="nudge">🧳 {nTrip.text} <a href={nTrip.href} target="_blank" rel="noopener">{nTrip.name}</a>{en ? ': restaurants, taxis, tax refund and show-the-phone cards' : ': 식당, 택시, 택스리펀, 보여주기 카드까지'} <span class="tag">{nTrip.price}</span></p>}
     </div>
   </section>
+
+  <aside class="plus">
+    <div class="plus-h"><b>{en ? '📘 Want a bit more?' : '📘 조금 더 필요하다면'}</b><span class="muted">{en ? 'Two short paid PDFs by the same Korean. They keep this site running; everything above stays free.' : '같은 한국인이 만든 짧은 유료 PDF 2종. 사이트 운영에 큰 힘이 돼요. 위 자료는 계속 무료예요.'}</span></div>
+    <div class="plus-items">
+      {Object.values(P).map((p: any) => (
+        <a class="plus-item" href={p.buyUrl || href(lang, 'shop/')} target="_blank" rel="noopener">
+          <img src={`${B}shop/${p.id}-cover.webp`} alt="" width="60" height="85" loading="lazy" />
+          <span><b>{p.name}</b><small>{p.pages} {en ? 'pages · PDF' : '쪽 · PDF'} · {p.price}</small></span>
+        </a>
+      ))}
+    </div>
+    <a class="plus-more" href={href(lang, 'shop/')}>{en ? 'See previews in the shop →' : '숍에서 미리보기 →'}</a>
+  </aside>
 
   <h2>{en ? 'Free practice' : '무료 연습'}</h2>
   <div class="more">
@@ -89,5 +110,18 @@ const lead = en
   .more a { display:flex; flex-direction:column; gap:4px; background:#fff; border:1px solid var(--line); border-radius: var(--radius); padding: 14px; text-decoration:none; color: var(--text); }
   .more span { color: var(--muted); font-size: .88rem; }
   .note { margin-top: 24px; }
+  .nudge { margin:12px 0 0; padding:10px 12px; background: var(--bg2, #f7f4f1); border-radius:10px; font-size:.9rem; color:#444; }
+  .nudge a { font-weight:800; }
+  .tag { display:inline-block; font-size:.75rem; font-weight:800; color: var(--accent); border:1px solid currentColor; border-radius:999px; padding:0 7px; margin-left:4px; }
+  .plus { border:1px dashed var(--line); border-radius: var(--radius); padding:16px; margin: 26px 0; background:#fffdfa; }
+  .plus-h { display:flex; flex-direction:column; gap:2px; margin-bottom:12px; }
+  .plus-h span { font-size:.88rem; }
+  .plus-items { display:grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap:10px; }
+  .plus-item { display:flex; gap:12px; align-items:center; background:#fff; border:1px solid var(--line); border-radius:12px; padding:10px; text-decoration:none; color: var(--text); }
+  .plus-item:hover { border-color: var(--accent); }
+  .plus-item img { width:60px; height:auto; border-radius:4px; border:1px solid var(--line); }
+  .plus-item span { display:flex; flex-direction:column; gap:2px; }
+  .plus-item small { color: var(--muted); }
+  .plus-more { display:inline-block; margin-top:10px; font-size:.88rem; font-weight:700; }
   @media (max-width: 640px) { .res { grid-template-columns: 1fr; } .res img { max-width: 260px; } }
 </style>
