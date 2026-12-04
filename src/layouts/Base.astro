@@ -110,7 +110,7 @@ const nav: { key: string; to: string; en?: string; ko?: string; ja?: string; id?
         <div class="mewrap" id="mewrap" data-t={JSON.stringify(ME_T)} data-lang={lang}>
           <a class="mebtn" href={href(lang, 'me/')} aria-haspopup="dialog" aria-expanded="false" aria-controls="mepanel" aria-label={ME_T.label}><span class="meav" aria-hidden="true">👤</span><span class="mename">{ME_T.guest}</span><span class="medot" hidden></span></a>
           <div class="mepanel" id="mepanel" role="dialog" aria-label={ME_T.label} hidden>
-            <div class="mp-head"><span class="mp-av" aria-hidden="true">👤</span><div class="mp-who"><b class="mp-name">{ME_T.guest}</b><small class="mp-sub">{ME_T.subGuest}</small></div></div>
+            <button type="button" class="mp-close" aria-label={tx('Close', '닫기')}>✕</button><div class="mp-head"><span class="mp-av" aria-hidden="true">👤</span><div class="mp-who"><b class="mp-name">{ME_T.guest}</b><small class="mp-sub">{ME_T.subGuest}</small></div></div>
             <div class="mp-stats">
               <a href={href(lang, 'me/') + '#saved'}><b data-st="saved">0</b><span>{ME_T.saved}</span></a>
               <a href={href(lang, 'me/') + '#learn'}><b data-st="words">0</b><span>{ME_T.words}</span></a>
@@ -253,6 +253,7 @@ const nav: { key: string; to: string; en?: string; ko?: string; ja?: string; id?
     const openPanel = (open: boolean) => {
       if (!panel || !me) return;
       panel.hidden = !open; me.setAttribute('aria-expanded', String(open));
+      document.documentElement.classList.toggle('mp-lock', open && matchMedia('(max-width: 560px)').matches);
       if (open) {
         paintMe(); paintActivity().then(() => { try { localStorage.setItem(SEEN, String(actDone)); } catch {} me.querySelector<HTMLElement>('.medot')!.hidden = true; });
         document.querySelector<HTMLDetailsElement>('.langs')?.removeAttribute('open');
@@ -261,6 +262,7 @@ const nav: { key: string; to: string; en?: string; ko?: string; ja?: string; id?
     me?.addEventListener('click', (e) => { e.preventDefault(); openPanel(!!panel?.hidden); });
     document.addEventListener('click', (e) => { if (panel && !panel.hidden && !wrap!.contains(e.target as Node)) openPanel(false); });
     document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && panel && !panel.hidden) { openPanel(false); me?.focus(); } });
+    panel?.querySelector('.mp-close')?.addEventListener('click', () => openPanel(false));
     panel?.querySelector('.mp-logout')?.addEventListener('click', async () => { await logout(); paintMe(); openPanel(false); });
     panel?.querySelector('.mp-gbtn')?.addEventListener('click', async () => {
       openPanel(false);
@@ -352,7 +354,15 @@ const nav: { key: string; to: string; en?: string; ko?: string; ja?: string; id?
   .mp-foot a:hover, .mp-foot button:hover { color: var(--accent); }
   .mp-logout { margin-left:auto; }
   @media (max-width: 560px) { .mename { display:none; } .mebtn { width:34px; padding:0; justify-content:center; } .meav { margin:0; } }
-  @media (max-width: 560px) { .mepanel { position:fixed; left:12px; right:12px; top:58px; width:auto; } }
+  .mp-close { display:none; }
+  /* Phones: the account panel is a full-screen sheet that covers the header and menu. */
+  @media (max-width: 560px) {
+    .mepanel { position:fixed; top:0; left:0; width:100%; height:100vh; height:100dvh; border:0; border-radius:0; box-shadow:none; padding:56px 20px 24px; overflow-y:auto; z-index:200; animation: mpup .18s ease-out; }
+    .mp-close { display:grid; place-items:center; position:absolute; top:12px; right:14px; width:36px; height:36px; border:1.5px solid var(--line); border-radius:50%; background:#fff; font-size:1rem; cursor:pointer; color:var(--text); }
+    html.mp-lock { overflow:hidden; }
+    html.mp-lock .cb-fab, html.mp-lock .cb-panel { display:none !important; }
+  }
+  @keyframes mpup { from { opacity:0; transform: translateY(12px); } to { opacity:1; transform:none; } }
   @media (max-width: 640px) { .mename { max-width:5.5em; } .mebtn { padding:0 9px 0 8px; } }
   .spanel { position:absolute; right:0; top:42px; width:min(420px, calc(100vw - 32px)); background:#fff; border:1.5px solid var(--line); border-radius:18px; box-shadow: 0 12px 40px rgba(80,40,80,.16); padding:10px; z-index:50; }
   .spanel input { width:100%; background:#fff; color:var(--text); border:1.5px solid var(--line); border-radius:12px; padding:10px 12px; font:inherit; }
