@@ -307,6 +307,9 @@ sealed class Db
         var cols = Query("PRAGMA table_info(comments)", r => r.GetString(1)).ToHashSet();
         if (!cols.Contains("pw_hash")) Exec("ALTER TABLE comments ADD COLUMN pw_hash TEXT");
         if (!cols.Contains("edited_at")) Exec("ALTER TABLE comments ADD COLUMN edited_at TEXT");
+        // Page views per visitor code (today only) and views dropped from heavy visitors (likely bots).
+        if (!Query("PRAGMA table_info(visitors)", r => r.GetString(1)).Contains("views")) Exec("ALTER TABLE visitors ADD COLUMN views INTEGER NOT NULL DEFAULT 0");
+        if (!Query("PRAGMA table_info(daily)", r => r.GetString(1)).Contains("dropped")) Exec("ALTER TABLE daily ADD COLUMN dropped INTEGER NOT NULL DEFAULT 0");
     }
 
     public static string LoadOrCreateSalt(string path)
@@ -404,11 +407,20 @@ sealed class Db
         Query("SELECT id, page, name, text, created_at, hidden FROM comments ORDER BY id DESC LIMIT $l",
             r => new AdminComment(r.GetInt64(0), r.GetString(1), r.GetString(2), r.GetString(3), When(r, 4), r.GetInt64(5) == 1), ("$l", limit));
 
+    // One visitor code with more page views than this in a day is almost certainly a script or crawler with a browser user agent.
+    public const int HeavyVisitorCap = 60;
+
     public void AddHit(string day, string path, string? refHost, string visitor)
     {
+        Exec("INSERT INTO visitors(day, visitor, views) VALUES($d,$v,1) ON CONFLICT(day, visitor) DO UPDATE SET views = views + 1", ("$d", day), ("$v", visitor));
+        var seen = Query("SELECT views FROM visitors WHERE day=$d AND visitor=$v", r => r.GetInt64(0), ("$d", day), ("$v", visitor)).FirstOrDefault();
+        if (seen > HeavyVisitorCap)
+        {
+            Exec("INSERT INTO daily(day, visitors, dropped) VALUES($d, 0, 1) ON CONFLICT(day) DO UPDATE SET dropped = dropped + 1", ("$d", day));
+            return;
+        }
         Exec("INSERT INTO hits(day, path, ref, views) VALUES($d,$p,$r,1) ON CONFLICT(day, path, ref) DO UPDATE SET views = views + 1",
             ("$d", day), ("$p", path), ("$r", refHost ?? ""));
-        Exec("INSERT OR IGNORE INTO visitors(day, visitor) VALUES($d,$v)", ("$d", day), ("$v", visitor));
         // Visitor codes are only needed for today's unique count; older ones are dropped.
         Exec("DELETE FROM visitors WHERE day < $old", ("$old", DateTime.UtcNow.AddDays(-2).ToString("yyyy-MM-dd")));
         Exec("INSERT INTO daily(day, visitors) VALUES($d, (SELECT COUNT(*) FROM visitors WHERE day=$d)) ON CONFLICT(day) DO UPDATE SET visitors = excluded.visitors", ("$d", day));
@@ -445,7 +457,13 @@ sealed class Db
             r => new { path = r.GetString(0), source = r.GetString(1), views = r.GetInt64(2) }, ("$s", since));
         var prevPages = Query("SELECT path, SUM(views) v FROM hits WHERE day >= $p AND day < $s GROUP BY path ORDER BY v DESC LIMIT 300",
             r => new { path = r.GetString(0), views = r.GetInt64(1) }, ("$p", prevSince), ("$s", since));
-        return new { days, daily, pages, referrers = refs, direct, internalViews, previous = prev, langs = new { ko }, sourcesDaily, prevSources, landings, prevPages };
+        // Today's (and yesterday's) visitors by how many pages they viewed; heavy ones are capped as likely bots.
+        var depth = Query("""
+            SELECT day, CASE WHEN views <= 1 THEN '1' WHEN views <= 3 THEN '2-3' WHEN views <= 10 THEN '4-10' WHEN views <= 60 THEN '11-60' ELSE '60+' END b, COUNT(*), SUM(views)
+            FROM visitors WHERE day >= $y GROUP BY day, b
+            """, r => new { day = r.GetString(0), bucket = r.GetString(1), visitors = r.GetInt64(2), views = r.GetInt64(3) }, ("$y", DateTime.UtcNow.AddDays(-1).ToString("yyyy-MM-dd")));
+        var dropped = Scalar("SELECT SUM(dropped) FROM daily WHERE day >= $s", ("$s", since));
+        return new { days, daily, pages, referrers = refs, direct, internalViews, previous = prev, langs = new { ko }, sourcesDaily, prevSources, landings, prevPages, depth, dropped, cap = HeavyVisitorCap };
     }
 
     public void SetHidden(long id, bool hidden) => Exec("UPDATE comments SET hidden=$h WHERE id=$id", ("$h", hidden ? 1 : 0), ("$id", id));

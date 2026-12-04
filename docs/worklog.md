@@ -42,6 +42,7 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - 'What the subtitles missed' episode posts (need the owner's 3–5 scene notes per episode)
 
 ## Done
+- A, 2026-12-04: stats: views per visitor tracked (today), visitors >60 pages/day capped as likely bots, admin "Visitors by pages viewed" card.
 - A, 2026-12-04: refreshed kpop-concerts-europe-2027 (JUSTB Feb 2027, BABYMONSTER Europe TBA) and what-to-buy-in-korea (where-to-shop table, FAQ, links).
 - A, 2026-12-04: korea-in-february-guide (EN/KO); fixed Seollal 2027 date (7 Feb, holiday 6–9 Feb) in seollal, holidays-2027, january, new-years-eve posts.
 - A, 2026-12-04: new posts where-to-stay-in-busan, who-are-nmixx, who-are-babymonster (EN/KO, sourced, official MVs checked by oEmbed); idol-groups post links.

@@ -45,6 +45,8 @@
   <section id="stats" class="dash" hidden>
     <div class="tabs" id="range"><button data-d="7">7 days</button><button data-d="30" aria-pressed="true">30 days</button><button data-d="90">90 days</button><button data-d="180">6 months</button><button data-d="365">1 year</button></div>
     <div class="row" id="tiles"></div>
+    <div class="card" style="margin-bottom:12px"><h3>Visitors by pages viewed <small>(today vs yesterday)</small></h3><div id="depth"></div>
+      <p class="note" id="dropNote"></p></div>
     <div class="card"><h3>Daily visitors and page views</h3>
       <div class="legend"><span><i style="background:var(--s2)"></i>Visitors</span><span><i style="background:var(--s1)"></i>Page views</span></div>
       <div class="chart" id="trend"></div>
@@ -173,6 +175,15 @@
       for (const p of s.pages) sec[name(p.path)] = (sec[name(p.path)] || 0) + p.views;
       bars(document.getElementById('sections'), Object.entries(sec).sort((a, b) => b[1] - a[1]).map(([k, v]) => ({ k, v })), 0);
       lastStats = s; lastTitles = t; sources(); landingsView(); risingView();
+      depthView(s);
+    }
+    function depthView(s) {
+      const today = new Date().toISOString().slice(0, 10), B = ['1', '2-3', '4-10', '11-60', '60+'];
+      const row = (day) => { const r = Object.fromEntries((s.depth || []).filter((x) => x.day === day).map((x) => [x.bucket, x])); return B.map((b) => r[b] || { visitors: 0, views: 0 }); };
+      const days = [...new Set((s.depth || []).map((x) => x.day))].sort().reverse();
+      document.getElementById('depth').innerHTML = days.length ? '<table style="width:100%"><tr><th>Day</th>' + B.map((b) => `<th>${b} page${b === '1' ? '' : 's'}</th>`).join('') + '<th>Visitors</th><th>Views</th></tr>' +
+        days.map((d) => { const r = row(d); return `<tr><td>${d === today ? 'Today' : d}</td>${r.map((x) => `<td>${fmt(x.visitors)} <small>(${fmt(x.views)} views)</small></td>`).join('')}<td><b>${fmt(r.reduce((a, x) => a + x.visitors, 0))}</b></td><td>${fmt(r.reduce((a, x) => a + x.views, 0))}</td></tr>`; }).join('') + '</table>' : '<p class="note">No data yet (starts counting after this update).</p>';
+      document.getElementById('dropNote').textContent = `A "visitor" = one device per day (IP + browser, no cookies), so phone + laptop = 2 and the same person tomorrow = 1 more. Visitors who load more than ${s.cap || 60} pages in a day are almost always scripts or crawlers: their extra views are not counted` + (s.dropped ? ` (${fmt(s.dropped)} views ignored in this period).` : '.');
     }
     // ---- Direction views ----
     let lastStats = null, lastTitles = {}, gran = 'week', landGroup = null;
