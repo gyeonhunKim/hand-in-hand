@@ -41,6 +41,7 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - 'What the subtitles missed' episode posts (need the owner's 3–5 scene notes per episode)
 
 ## Done
+- A, 2026-12-04: home page: "New" picks max 2 per section + compact shelves (travel / learn / beauty / Europe, `MiniCard.astro`); hand-picked "Read next" links via `src/data/see-also.json` (A owns, newest first); swapped watermarked KTO photos in korean-cafe-culture and korea-in-january-guide. Note: 15 KTO photos have a visible www.visitkorea.or.kr text watermark (anmok-cafe, bibimbap, ddp-night, folk-village-horse, hanbyeokdang, incheon-chinatown, insadong, jinhae-yeojwacheon, jjamppong, mungyeong-coal-museum, mungyeong-saejae, nami-island-snow, sokcho-yeonggeumjeong, templestay, yeouido-cherry): replace when possible.
 - A, 2026-12-04: /from-europe/ snapshots open in a lightbox (dialog) on click.
 - A, 2026-12-03: overnight batch 4 (11 posts: congratulations, Korea in January, Naver/Kakao Map, tax refund, luggage storage, haircut, winter skincare, Christmas EU vs KR, café culture, wedding guest, winter street food). Slug what-does-yuyu-mean dropped → how-to-say-congratulations-in-korean.
 - A, 2026-12-03: vote photos added for ive (cc-ive-2023), nmixx (2023), shinee (2018, 4 members), bigbang (G-Dragon 2025, `photo.who`), nct-127 (Yuta 2025). monsta-x: GDA 2019 photo (owner OK with former members in dated photos; still avoid convicted ex-members: no group photos with Seungri or Taeil).

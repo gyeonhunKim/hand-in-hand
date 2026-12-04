@@ -5,7 +5,7 @@ category: travel
 sticker: tiger
 thumb: "1월 한국 · 겨울 축제"
 pubDate: 2026-12-03T01:00:00Z
-image: /photos/kto-nami-island-snow.webp
+image: /photos/kto-changdeokgung-snow.webp
 sources:
   - { title: "VisitKorea 축제·행사 (공식)", url: "https://english.visitkorea.or.kr/" }
   - { title: "기상청", url: "https://www.weather.go.kr/w/eng/" }

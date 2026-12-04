@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import PostCard from './PostCard.astro';
+import MiniCard from './MiniCard.astro';
 import SpeakScript from './SpeakScript.astro';
 import { ui, href, type Lang } from '../i18n/ui';
 import { getPosts } from '../lib/posts';
@@ -20,7 +21,19 @@ const doors = [
 ];
 // Traffic comes from K-pop fans: idols, music and "who's in it" drama posts (not filming guides).
 const stars = posts.filter((p: any) => ['idols', 'music'].includes(p.data.category) || (p.data.category === 'dramas' && !/filming-locations|day-trip/.test(slugOf(p)))).slice(0, 6);
-const latest = posts.filter((p: any) => !stars.includes(p)).slice(0, 3);
+// "New": the newest posts, at most 2 per section, so one busy day in one section can't push everything else off the page.
+const sectionOf = (p: any) => p.data.series === 'europe' ? 'europe' : p.data.category;
+const shown = new Set<any>(stars); const perSec: Record<string, number> = {};
+const latest: any[] = [];
+for (const p of posts) { if (latest.length >= 4) break; if (shown.has(p)) continue; const k = sectionOf(p); if ((perSec[k] ?? 0) >= 2) continue; perSec[k] = (perSec[k] ?? 0) + 1; latest.push(p); shown.add(p); }
+// Shelves: compact lists per section, newest first, skipping posts already shown above.
+const shelf = (f: (p: any) => boolean, n: number) => { const out = posts.filter((p: any) => !shown.has(p) && f(p)).slice(0, n); out.forEach((p: any) => shown.add(p)); return out; };
+const shelves = [
+  { key: 'travel', title: en ? '🧳 Korea travel' : '🧳 한국 여행', to: 'topics/travel/', items: shelf((p) => p.data.category === 'travel' && p.data.series !== 'europe', 6) },
+  { key: 'learn', title: en ? '📚 Learn Korean' : '📚 한국어', to: 'learn/', items: shelf((p) => p.data.category === 'learn', 6) },
+  { key: 'beauty', title: en ? '💄 K-beauty' : '💄 K-뷰티', to: 'topics/beauty/', items: shelf((p) => p.data.category === 'beauty', 4) },
+  { key: 'europe', title: en ? '🌍 From Europe' : '🌍 유럽에서', to: 'from-europe/', items: shelf((p) => p.data.series === 'europe', 4) },
+].filter((s) => s.items.length);
 // Titles of every page that can receive reactions, so the popular box can label them.
 const index: Record<string, string> = {};
 for (const p of posts) index[href(lang, `posts/${slugOf(p)}/`)] = p.data.title;
@@ -62,6 +75,13 @@ for (const r of await getTitles(lang)) index[href(lang, `title/${r.id.split('/')
       <div class="grid">{latest.map((p) => <PostCard lang={lang} post={p} />)}</div>
     </section>
   )}
+
+  {shelves.map((sh) => (
+    <section class="shelf">
+      <h2>{sh.title} <a class="see" href={href(lang, sh.to)}>{t.seeAll}</a></h2>
+      <div class="minis">{sh.items.map((p) => <MiniCard lang={lang} post={p} />)}</div>
+    </section>
+  ))}
 
   <section class="popular" data-popular hidden>
     <h2>{t.popular}</h2>
@@ -127,6 +147,8 @@ for (const r of await getTitles(lang)) index[href(lang, `title/${r.id.split('/')
   .votecta { display:inline-block; margin:0 0 14px; padding:10px 16px; border-radius:999px; background: var(--accent); color:#fff; font-weight:800; text-decoration:none; }
   .see { font-size:.9rem; font-weight:700; margin-left:8px; text-decoration:none; }
   .grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap:16px; }
+  .minis { display:grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap:10px; }
+  @media (max-width: 520px) { .minis { grid-template-columns: 1fr; } }
   .popular ol { padding-left: 1.3em; margin: 0; display: grid; gap: 8px; }
   .popular li { font-weight: 700; }
   .popular a { color: var(--text); text-decoration: none; }

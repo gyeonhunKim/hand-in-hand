@@ -5,7 +5,7 @@ category: travel
 sticker: tiger
 thumb: "카페 문화 · 얼죽아"
 pubDate: 2026-12-03T01:00:00Z
-image: /photos/kto-anmok-cafe.webp
+image: /photos/kto-ikseondong.webp
 words: [saengil-cafe]
 ---
 한국 카페는 커피만 마시는 곳이 아니에요. 사무실, 독서실, 데이트 장소, 팬 모임 장소죠. ☕

@@ -5,7 +5,7 @@ category: travel
 sticker: tiger
 thumb: "카페 문화 · 얼죽아"
 pubDate: 2026-12-03T01:00:00Z
-image: /photos/kto-anmok-cafe.webp
+image: /photos/kto-ikseondong.webp
 words: [saengil-cafe]
 ---
 Korea has one of the highest densities of cafés in the world, and they're not just for coffee. They're offices, study rooms, date spots and fan meeting places. ☕

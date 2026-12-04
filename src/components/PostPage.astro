@@ -9,6 +9,7 @@ import PostCard from './PostCard.astro';
 import Engagement from './Engagement.astro';
 import Support from './Support.astro';
 import FanBox from './FanBox.astro';
+import seeAlso from '../data/see-also.json';
 import ShareBar from './ShareBar.astro';
 import PlanTrip from './PlanTrip.astro';
 import KoreaMap from './KoreaMap.astro';
@@ -61,7 +62,17 @@ const mine = toks(d);
 const more = (await getPosts(lang)).filter((p) => postSlug(p.id) !== slug)
   .map((p) => { const o = toks(p.data); let sc = 0; for (const w of o) if (mine.has(w)) sc += 1;
     if (p.data.category === d.category) sc += 2; if (d.series && p.data.series === d.series) sc += 3; return { p, sc }; })
-  .filter((x) => x.sc >= 2).sort((a, b) => b.sc - a.sc || +b.p.data.pubDate - +a.p.data.pubDate).slice(0, 3).map((x) => x.p);
+  .filter((x) => x.sc >= 2).sort((a, b) => b.sc - a.sc || +b.p.data.pubDate - +a.p.data.pubDate).map((x) => x.p);
+// Hand-picked links (src/data/see-also.json) go first, newest first, so new guides get found from older popular posts.
+{
+  const bySlug = new Map((await getPosts(lang)).map((p: any) => [postSlug(p.id), p]));
+  const picks: any[] = [];
+  for (const g of seeAlso.groups as string[][]) { const i = g.indexOf(slug); if (i < 0) continue;
+    for (const s of [...g.slice(i + 1), ...g.slice(0, i)]) { const p = bySlug.get(s); if (p && !picks.includes(p)) picks.push(p); } }
+  picks.sort((a, b) => +b.data.pubDate - +a.data.pubDate);
+  const merged = [...picks, ...more.filter((p) => !picks.includes(p))];
+  more.length = 0; more.push(...merged.slice(0, 3));
+}
 // "If a Korean took you" series: list every episode on each episode page.
 const livePosts = new Set((await getPosts(lang)).map((p: any) => postSlug(p.id)));
 const episodes = d.series === 'local' ? (await getPosts(lang, (x: any) => x.series === 'local')).sort((a: any, b: any) => +a.data.pubDate - +b.data.pubDate) : [];
