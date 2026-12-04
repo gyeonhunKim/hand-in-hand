@@ -1,0 +1,10 @@
+{
+ "_note": "Fan Korean check (paid). Set 'payUrl' to your Ko-fi / Buy Me a Coffee shop or membership link to open orders; while it is empty the page shows 'opening soon' and points to the free correction. Prices are shown as written.",
+ "payUrl": "",
+ "turnaround": 48,
+ "plans": [
+  { "id": "quick", "price": "€4", "en": ["Quick check", "One message up to 300 characters: a fansign line, a Weverse/Bubble message, a comment or a birthday-cafe slogan."], "ko": ["빠른 첨삭", "300자 이하 메시지 1건: 팬싸 멘트, 위버스·버블 메시지, 댓글, 생카 문구."] },
+  { "id": "letter", "price": "€9", "en": ["Fan letter", "A letter up to 1,500 characters, corrected with a natural version and notes on tone (존댓말 or 반말)."], "ko": ["팬레터", "1,500자 이하 편지 1통. 자연스러운 버전과 존댓말·반말 톤 설명까지."] },
+  { "id": "pass", "price": "€6 / month", "en": ["Fan pass", "Up to 4 quick checks a month, for fans who write often. Cancel any time."], "ko": ["팬 패스", "한 달에 빠른 첨삭 4건까지. 자주 쓰는 팬을 위해. 언제든 해지 가능."] }
+ ]
+}

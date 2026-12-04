@@ -1,0 +1,145 @@
+---
+/**
+ * "Fan Korean check" (paid): a native Korean corrects fan letters, fansign lines, Weverse/Bubble messages and birthday-cafe slogans.
+ * Prices and the payment link live in src/data/fan-korean.json. With no payUrl the page says "opening soon" and links to the free /correct/.
+ */
+import Base from '../layouts/Base.astro';
+import { href, type Lang } from '../i18n/ui';
+import cfg from '../data/fan-korean.json';
+interface Props { lang: Lang }
+const { lang } = Astro.props; const en = lang !== 'ko';
+const open = Boolean(cfg.payUrl);
+const plans = cfg.plans.map((p: any) => ({ price: p.price, name: (en ? p.en : p.ko)[0], desc: (en ? p.en : p.ko)[1] }));
+const examples = [
+  { kind: en ? 'Weverse / Bubble message' : '위버스·버블 메시지', before: '오빠 너는 정말 멋있어요 나는 너를 사랑해요!', after: '오빠, 오늘도 진짜 멋있었어요! 항상 응원하고 사랑해요 💙',
+    note: en ? 'Mixing 너 ("you", casual) with polite -요 sounds odd. Fans call idols by name or 오빠/언니, not 너.' : '반말 ‘너’와 존댓말 ‘-요’를 섞으면 어색해요. 아이돌은 ‘너’ 대신 이름이나 오빠·언니로 불러요.' },
+  { kind: en ? 'Fansign line' : '팬싸 멘트', before: '저는 브라질에서 왔어요. 당신의 노래는 저를 행복하게 만들어요.', after: '브라질에서 왔어요! 노래 덕분에 매일 행복해요.',
+    note: en ? '당신 sounds distant in Korean, and "your songs make me happy" translated word for word sounds stiff. Short and warm works best in 30 seconds.' : '‘당신’은 한국어에서 거리감이 느껴지고, 영어 직역 문장은 딱딱해요. 30초 안에 말하려면 짧고 따뜻하게.' },
+  { kind: en ? 'Birthday-cafe slogan' : '생카 문구', before: '생일 축하합니다 우리의 태양', after: '우리의 햇살 OO아, 생일 축하해! ☀️',
+    note: en ? 'Banners and cup sleeves usually use friendly 반말 and the idol’s name, which makes the message feel personal.' : '현수막·컵홀더는 보통 친근한 반말과 이름을 써요. 그래야 메시지가 더 가깝게 느껴져요.' },
+];
+const T = en ? {
+  title: 'Fan Korean Check: Natural Korean for Fan Letters, Fansigns and Weverse',
+  desc: 'A native Korean corrects your fan letter, fansign lines, Weverse or Bubble messages and birthday-cafe slogans so they sound natural, not translated. From €4.',
+  kick: 'FOR K-POP FANS', h1: 'Write to your idol in natural Korean 💌',
+  lead: 'Translators get the words right but the feeling wrong. Send me your fan letter, fansign line, Weverse comment or birthday-cafe slogan, and a native Korean will make it sound like a Korean fan wrote it, with short notes so you learn as you go.',
+  what: 'What I check', whatList: ['💌 Fan letters (handwritten or for fan mail events)', '🖊️ Fansign and video-call lines', '📱 Weverse comments and Bubble replies', '🎂 Birthday-cafe banners, cup-sleeve and slogan text', '🎤 Fan chants or short speeches for a fan meeting'],
+  ex: 'Before → after', exNote: 'Examples written for this page.',
+  price: 'Prices', how: 'How it works',
+  steps: [`Pick a plan and pay securely through our shop page (card or PayPal).`, 'Paste your Korean (or your English, and I’ll write it in Korean) in the order form, and say who it’s for and the tone you want.', `You get the corrected version, a natural alternative and short notes by email within ${cfg.turnaround} hours.`],
+  order: 'Order now', soon: 'Opening soon!', soonText: 'Paid orders open shortly. In the meantime, you can send a short text to our free correction.', free: 'Free correction →',
+  rules: 'Good to know', rulesList: ['I correct and explain; I don’t send messages to idols for you.', 'I won’t help with messages that are rude, sexual or harassing, or that ask for private information.', 'Your text stays private and is deleted after 60 days.', 'KChingu is not connected to any agency or artist.'],
+  faq: [['Do I need to know Korean?', 'No. Send it in English and I’ll write natural Korean for you, with a romanised version so you can say it at a fansign.'], ['존댓말 or 반말?', 'Fans often use polite 존댓말 in letters and friendly 반말 on banners. Tell me what you prefer, or I’ll suggest what fits.'], ['Is it a real person?', 'Yes, a native Korean (the person who runs this site) reads and corrects every order.']],
+  more: 'Related guides',
+} : {
+  title: '덕질 한국어 첨삭: 팬레터·팬싸·위버스 메시지를 자연스러운 한국어로',
+  desc: '한국인이 팬레터, 팬싸 멘트, 위버스·버블 메시지, 생일카페 문구를 번역투 없이 자연스럽게 고쳐 드려요. €4부터.',
+  kick: '케이팝 팬을 위한', h1: '최애에게 자연스러운 한국어로 💌',
+  lead: '번역기는 단어는 맞춰도 느낌은 못 살려요. 팬레터, 팬싸 멘트, 위버스 댓글, 생카 문구를 보내 주시면 한국인이 한국 팬이 쓴 것처럼 고쳐 드려요. 짧은 설명도 함께 드려서 한국어 공부도 돼요.',
+  what: '이런 걸 고쳐 드려요', whatList: ['💌 팬레터 (손편지, 팬레터 이벤트)', '🖊️ 팬싸·영통 멘트', '📱 위버스 댓글, 버블 답장', '🎂 생일카페 현수막, 컵홀더, 슬로건 문구', '🎤 팬미팅 응원 문구, 짧은 인사말'],
+  ex: '고치기 전 → 후', exNote: '이 페이지를 위해 만든 예시예요.',
+  price: '가격', how: '진행 방법',
+  steps: ['플랜을 고르고 숍 페이지에서 결제해요 (카드·페이팔).', '주문서에 한국어 문장(또는 영어로 쓰면 한국어로 써 드려요)과 받는 사람, 원하는 톤을 적어요.', `${cfg.turnaround}시간 안에 고친 문장, 자연스러운 대안, 짧은 설명을 메일로 받아요.`],
+  order: '주문하기', soon: '곧 오픈해요!', soonText: '유료 주문은 곧 열려요. 그동안 짧은 문장은 무료 첨삭으로 보내 주세요.', free: '무료 첨삭 →',
+  rules: '알아 두세요', rulesList: ['첨삭과 설명만 해요. 아이돌에게 대신 보내지는 않아요.', '무례하거나 성적인 내용, 괴롭힘, 사생활을 묻는 메시지는 도와드리지 않아요.', '보낸 글은 비공개로 다루고 60일 뒤 삭제해요.', 'KChingu는 어떤 소속사나 아티스트와도 관계가 없어요.'],
+  faq: [['한국어를 몰라도 되나요?', '네. 영어로 보내 주시면 자연스러운 한국어로 써 드리고, 팬싸에서 말할 수 있게 로마자 발음도 드려요.'], ['존댓말? 반말?', '편지는 존댓말, 현수막은 반말을 많이 써요. 원하는 톤을 알려 주시거나, 상황에 맞게 추천해 드려요.'], ['진짜 사람이 하나요?', '네. 이 사이트를 운영하는 한국인이 모든 주문을 직접 읽고 고쳐요.']],
+  more: '관련 가이드',
+};
+---
+<Base lang={lang} title={T.title} description={T.desc} altPath="fan-korean/">
+  <section class="hero">
+    <p class="kick">{T.kick}</p>
+    <h1>{T.h1}</h1>
+    <p class="lead">{T.lead}</p>
+    {open ? <a class="btn" href={cfg.payUrl} target="_blank" rel="noopener">{T.order} →</a> : <a class="btn ghost" href="#price">{T.soon}</a>}
+  </section>
+
+  <section>
+    <h2>{T.what}</h2>
+    <ul class="what">{T.whatList.map((x) => <li>{x}</li>)}</ul>
+  </section>
+
+  <section>
+    <h2>{T.ex}</h2>
+    <div class="exs">
+      {examples.map((e) => (
+        <div class="ex">
+          <p class="exk">{e.kind}</p>
+          <p class="bf" lang="ko">✗ {e.before}</p>
+          <p class="af" lang="ko">✓ {e.after}</p>
+          <p class="nt">{e.note}</p>
+        </div>
+      ))}
+    </div>
+    <p class="small muted">{T.exNote}</p>
+  </section>
+
+  <section id="price">
+    <h2>{T.price}</h2>
+    <div class="plans">
+      {plans.map((p) => (
+        <div class="plan">
+          <p class="pn">{p.name}</p>
+          <p class="pp">{p.price}</p>
+          <p class="pd">{p.desc}</p>
+          {open && <a class="btn sm" href={cfg.payUrl} target="_blank" rel="noopener">{T.order}</a>}
+        </div>
+      ))}
+    </div>
+    {!open && (
+      <div class="soon">
+        <p><strong>{T.soon}</strong> {T.soonText}</p>
+        <a href={href(lang, 'correct/')}>{T.free}</a>
+      </div>
+    )}
+  </section>
+
+  <section>
+    <h2>{T.how}</h2>
+    <ol class="steps">{T.steps.map((s) => <li>{s}</li>)}</ol>
+  </section>
+
+  <section>
+    <h2>{T.rules}</h2>
+    <ul class="rules">{T.rulesList.map((x) => <li>{x}</li>)}</ul>
+  </section>
+
+  <section>
+    <h2>FAQ</h2>
+    {T.faq.map(([q, a]) => <details class="fq"><summary>{q}</summary><p>{a}</p></details>)}
+  </section>
+
+  <aside class="more">
+    <p class="mt">{T.more}</p>
+    <a href={href(lang, 'posts/kpop-fansign-fancall-guide/')}>{en ? 'Fansigns and video calls' : '팬싸·영통 가이드'}</a>
+    <a href={href(lang, 'posts/weverse-bubble-explained/')}>{en ? 'Weverse vs Bubble' : '위버스 vs 버블'}</a>
+    <a href={href(lang, 'posts/kpop-birthday-cafe-guide/')}>{en ? 'Birthday cafés' : '생일카페 가이드'}</a>
+  </aside>
+</Base>
+<style>
+  .hero { margin: 28px 0 8px; padding: 26px 22px; border-radius: 20px; background: linear-gradient(135deg, #ffe3ec, #efe6ff); }
+  .kick { margin:0; font-size:.78rem; font-weight:800; letter-spacing:.08em; color: var(--accent); }
+  .hero h1 { margin:.3em 0; }
+  .lead { color: #444; font-size: 1.05rem; max-width: 720px; }
+  .btn { display:inline-block; background: var(--text); color:#fff; font-weight:700; padding:11px 18px; border-radius:10px; text-decoration:none; }
+  .btn.ghost { background:#fff; color: var(--text); border:1px solid var(--line); }
+  .btn.sm { padding:8px 14px; font-size:.9rem; margin-top:auto; }
+  .what, .rules { padding-left: 1.2em; } .what { list-style:none; padding-left:0; } .what li { margin:6px 0; }
+  .exs { display:grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap:14px; }
+  .ex { background:#fff; border:1px solid var(--line); border-radius:16px; padding:14px 16px; }
+  .exk { margin:0 0 8px; font-size:.78rem; font-weight:800; color: var(--accent); text-transform: uppercase; }
+  .bf { margin:0 0 6px; color:#a33; text-decoration: line-through; text-decoration-color: rgba(170,51,51,.4); }
+  .af { margin:0 0 8px; color:#176b3a; font-weight:700; }
+  .nt { margin:0; font-size:.85rem; color: var(--muted); }
+  .plans { display:grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap:14px; }
+  .plan { display:flex; flex-direction:column; gap:6px; background:#fff; border:1px solid var(--line); border-radius:16px; padding:16px; box-shadow: var(--shadow); }
+  .pn { margin:0; font-weight:800; } .pp { margin:0; font-size:1.6rem; font-weight:800; color: var(--accent); } .pd { margin:0; font-size:.9rem; color: var(--muted); }
+  .soon { margin-top:14px; padding:14px 16px; border-radius:14px; background: var(--bg2, #f4f1ee); }
+  .soon p { margin:0 0 6px; } .soon a { font-weight:700; }
+  .steps { padding-left:1.3em; } .steps li { margin:6px 0; }
+  .fq { background:#fff; border:1px solid var(--line); border-radius:12px; padding:10px 14px; margin:8px 0; }
+  .fq summary { cursor:pointer; font-weight:700; } .fq p { margin:8px 0 0; color: var(--muted); }
+  .more { margin:28px 0 12px; padding:14px 16px; border-radius:16px; background: var(--bg2, #f4f1ee); display:flex; flex-wrap:wrap; gap:8px 18px; }
+  .more .mt { flex-basis:100%; margin:0; font-weight:800; } .more a { font-weight:700; }
+  .small { font-size:.8rem; }
+</style>

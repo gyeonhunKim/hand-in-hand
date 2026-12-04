@@ -29,6 +29,7 @@ const T = en ? {
     <h1>{T.h1}</h1>
     <p class="lead">{T.lead}</p>
     <ol class="how">{T.how.map((s) => <li>{s}</li>)}</ol>
+    <p class="fan"><a href={href(lang, 'fan-korean/')}>{en ? '💌 Writing to your idol? Fan letters, fansign lines and Weverse messages → Fan Korean check' : '💌 최애에게 쓰는 글이라면? 팬레터·팬싸 멘트·위버스 메시지 → 덕질 한국어 첨삭'}</a></p>
   </section>
   <form id="cform" class="box">
     <label>{T.text}<textarea name="text" rows="7" maxlength="600" required placeholder={T.textPh} lang="ko"></textarea><small class="count">0 / 600</small></label>
@@ -72,6 +73,7 @@ const T = en ? {
   .head { margin: 28px 0 16px; }
   .lead { color: var(--muted); font-size: 1.05rem; max-width: 720px; }
   .how { color: var(--muted); padding-left: 1.2em; }
+  .fan { margin: 10px 0 0; padding: 10px 14px; border-radius: 12px; background: #ffe3ec; font-weight: 700; max-width: 720px; }
   .box { background:#fff; border:1px solid var(--line); border-radius: var(--radius); padding: 20px; display:grid; gap:14px; max-width: 760px; }
   label { display:grid; gap:6px; font-weight:700; font-size:.92rem; }
   textarea, input:not([type=checkbox]) { font: inherit; font-weight: 400; border:1px solid var(--line); border-radius:8px; padding:10px 12px; background:#fff; color:var(--text); }
