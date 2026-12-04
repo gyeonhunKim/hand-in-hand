@@ -1842,5 +1842,25 @@
    "ko": "N서울타워 입장권",
    "link": "https://www.klook.com/destination/p50001428-n-seoul-tower/"
   }
+ ],
+ "korean-fashion-shopping-budget": [
+  {
+   "icon": "💳",
+   "en": "WOWPASS: prepaid card + T-money for transport",
+   "ko": "WOWPASS 선불카드 (교통카드 겸용)",
+   "link": "https://www.klook.com/en-US/activity/86208-wowpass-card-seoul/"
+  },
+  {
+   "icon": "📶",
+   "en": "Korea eSIM (Airalo)",
+   "ko": "한국 eSIM (Airalo)",
+   "link": "https://www.airalo.com/south-korea-esim"
+  },
+  {
+   "icon": "🏨",
+   "en": "Compare Seoul hotels",
+   "ko": "서울 숙소 비교",
+   "link": "https://www.klook.com/en-US/destination/c13-seoul/3-hotel/"
+  }
  ]
 }

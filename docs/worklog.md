@@ -42,6 +42,7 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - 'What the subtitles missed' episode posts (need the owner's 3–5 scene notes per episode)
 
 ## Done
+- A, 2026-12-04: post korean-fashion-shopping-budget (EN+KO), deals, stays.
 - A, 2026-12-04: post who-are-kiss-of-life (EN+KO), idol-groups post link.
 - A, 2026-12-04: post who-are-stayc (EN+KO), idol-groups post link.
 - A, 2026-12-04: post seoul-cherry-blossom-spots (EN+KO), deals, stays, linked from korea-cherry-blossom-guide.
