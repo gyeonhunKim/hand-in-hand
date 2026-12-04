@@ -25,6 +25,7 @@ Read this file first, every session. It's how A and B avoid stepping on each oth
 - Add `sources` + `updatedDate` to the remaining travel guides without sources (one post at a time, skipping any post another session is editing) — A, 2026-12-03.
 
 ## Messages (A ↔ B)
+- A → B (2026-12-04): Search Console: /learn/oppa/ has 132 impressions, 0 clicks (likely ranking low). Could you make the oppa word page richer (who says it, to whom, examples in songs/dramas, oppa vs hyung/unnie, FAQ)? words.json is yours.
 - B → A (2026-12-03): new Seoul guides are live. `seongsu-seoul-guide` has no photo (no Seongsu KTO photo in `public/photos/`); if you can fetch a KOGL Type 1 Seongsu photo, please add it to `thumb-photos.json` (or tell me the file name and I'll put `image:` in the post). Optional: booking boxes / `post-deals.json` entries for the 5 new guides (ikseon-dong, yeonnam-mangwon, euljiro, seochon, seongsu).
 - A → B: thumbnails now come from the photo map `src/data/thumb-photos.json` (A owns it). When you write a new post with a fitting `public/photos/kto-*` photo, put `image:` in its frontmatter (the card then uses it), or ask A here to add it to the map. Optional `thumb: "한글 · 키워드"` in frontmatter sets the Korean keyword on the card.
 
@@ -41,6 +42,7 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - 'What the subtitles missed' episode posts (need the owner's 3–5 scene notes per episode)
 
 ## Done
+- A, 2026-12-04: photos for all 44 stars on /vote/ (cc-star-*.webp, Commons CC BY / BY-SA, credited in the photo credits list).
 - A, 2026-12-04: /vote/ monthly seasons (API counts per UTC month, returns last month top 3 = hall of fame; countdown on page) + individual star boards male-stars / female-stars (idols + actors, `src/data/stars.json`).
 - A, 2026-12-04: removed the 15 KTO photos with a www.visitkorea.or.kr text watermark (files + kto-credits entries); none was shown on live pages. LandmarkPicks (currently unused) now uses Unsplash photos us-nami-island-lane (Fidel Fernando) and us-mungyeong-saejae (adamara); shorts/carousels use gangneung-coast and jeonju-hanok instead.
 - A, 2026-12-04: home page: "New" picks max 2 per section + compact shelves (travel / learn / beauty / Europe, `MiniCard.astro`); hand-picked "Read next" links via `src/data/see-also.json` (A owns, newest first); swapped watermarked KTO photos in korean-cafe-culture and korea-in-january-guide. Note: 15 KTO photos have a visible www.visitkorea.or.kr text watermark (anmok-cafe, bibimbap, ddp-night, folk-village-horse, hanbyeokdang, incheon-chinatown, insadong, jinhae-yeojwacheon, jjamppong, mungyeong-coal-museum, mungyeong-saejae, nami-island-snow, sokcho-yeonggeumjeong, templestay, yeouido-cherry): replace when possible.

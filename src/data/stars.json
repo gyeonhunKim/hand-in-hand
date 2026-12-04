@@ -428,7 +428,15 @@
       "ko": "카리나",
       "type": "idol",
       "en_known": "aespa",
-      "ko_known": "에스파"
+      "ko_known": "에스파",
+      "photo": {
+        "src": "/photos/cc-star-karina.webp",
+        "author": "10Asia",
+        "file": "https://commons.wikimedia.org/wiki/File:Aespa_Karina_2024_MMA_2.jpg",
+        "licence": "CC BY 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "year": "2024"
+      }
     },
     {
       "id": "winter",
@@ -487,7 +495,15 @@
       "type": "idol",
       "en_known": "IVE",
       "ko_known": "아이브",
-      "post": "who-are-ive"
+      "post": "who-are-ive",
+      "photo": {
+        "src": "/photos/cc-star-an-yu-jin.webp",
+        "author": "TenAsia",
+        "file": "https://commons.wikimedia.org/wiki/File:An_Yu-jin_at_the_2024_Melon_Music_Awards.png",
+        "licence": "CC BY 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "year": "2024"
+      }
     },
     {
       "id": "kazuha",
@@ -512,7 +528,15 @@
       "ko": "나연",
       "type": "idol",
       "en_known": "TWICE",
-      "ko_known": "트와이스"
+      "ko_known": "트와이스",
+      "photo": {
+        "src": "/photos/cc-star-nayeon.webp",
+        "author": "K-POPIT 케이팝잇",
+        "file": "https://commons.wikimedia.org/wiki/File:20250417_Im_Nayeon_02.jpg",
+        "licence": "CC BY 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "year": "2025"
+      }
     },
     {
       "id": "tzuyu",
@@ -537,7 +561,15 @@
       "type": "idol",
       "en_known": "ITZY",
       "ko_known": "있지",
-      "post": "who-are-itzy"
+      "post": "who-are-itzy",
+      "photo": {
+        "src": "/photos/cc-star-yuna.webp",
+        "author": "K-POPIT 케이팝잇",
+        "file": "https://commons.wikimedia.org/wiki/File:18112025_YUNA_ITZY_2.png",
+        "licence": "CC BY 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "year": "2025"
+      }
     },
     {
       "id": "wonhee",
@@ -546,7 +578,15 @@
       "type": "idol",
       "en_known": "ILLIT",
       "ko_known": "아일릿",
-      "post": "who-is-illit-wonhee"
+      "post": "who-is-illit-wonhee",
+      "photo": {
+        "src": "/photos/cc-star-wonhee.webp",
+        "author": "K-POPIT 케이팝잇",
+        "file": "https://commons.wikimedia.org/wiki/File:2605206_ILLIT_WONHEE_CHANEL_Photo_Call_6.jpg",
+        "licence": "CC BY 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "year": "2026"
+      }
     },
     {
       "id": "iu",
@@ -570,7 +610,15 @@
       "ko": "수지",
       "type": "actor",
       "en_known": "Singer · Start-Up",
-      "ko_known": "가수 · 스타트업"
+      "ko_known": "가수 · 스타트업",
+      "photo": {
+        "src": "/photos/cc-star-suzy.webp",
+        "author": "K-POPIT 케이팝잇",
+        "file": "https://commons.wikimedia.org/wiki/File:20241128_Bae_Suzy_CELINE_photocall.jpg",
+        "licence": "CC BY 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "year": "2024"
+      }
     },
     {
       "id": "kim-ji-won",
@@ -578,7 +626,15 @@
       "ko": "김지원",
       "type": "actor",
       "en_known": "Queen of Tears",
-      "ko_known": "눈물의 여왕"
+      "ko_known": "눈물의 여왕",
+      "photo": {
+        "src": "/photos/cc-star-kim-ji-won.webp",
+        "author": "K-POPIT 케이팝잇",
+        "file": "https://commons.wikimedia.org/wiki/File:김지원_(Kim_Ji_Won)_불가리_스튜디오_포토콜_2025.png",
+        "licence": "CC BY 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "year": "2025"
+      }
     },
     {
       "id": "kim-tae-ri",
@@ -602,7 +658,15 @@
       "ko": "손예진",
       "type": "actor",
       "en_known": "Crash Landing on You",
-      "ko_known": "사랑의 불시착"
+      "ko_known": "사랑의 불시착",
+      "photo": {
+        "src": "/photos/cc-star-son-ye-jin.webp",
+        "author": "티비텐",
+        "file": "https://commons.wikimedia.org/wiki/File:Son_Ye-jin_손예진_2024_02.jpg",
+        "licence": "CC BY 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "year": "2024"
+      }
     },
     {
       "id": "kim-go-eun",
@@ -610,7 +674,15 @@
       "ko": "김고은",
       "type": "actor",
       "en_known": "Goblin",
-      "ko_known": "도깨비"
+      "ko_known": "도깨비",
+      "photo": {
+        "src": "/photos/cc-star-kim-go-eun.webp",
+        "author": "John Sears",
+        "file": "https://commons.wikimedia.org/wiki/File:Kim_Go-eun_at_the_2024_Toronto_International_Film_Festival_(cropped).jpg",
+        "licence": "CC BY-SA 4.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "year": "2024"
+      }
     },
     {
       "id": "kim-yoo-jung",
@@ -618,7 +690,15 @@
       "ko": "김유정",
       "type": "actor",
       "en_known": "My Demon",
-      "ko_known": "마이 데몬"
+      "ko_known": "마이 데몬",
+      "photo": {
+        "src": "/photos/cc-star-kim-yoo-jung.webp",
+        "author": "K-POPIT 케이팝잇",
+        "file": "https://commons.wikimedia.org/wiki/File:231124_Kim_Yoo-jung.jpg",
+        "licence": "CC BY 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "year": "2023"
+      }
     },
     {
       "id": "park-shin-hye",
@@ -626,7 +706,15 @@
       "ko": "박신혜",
       "type": "actor",
       "en_known": "The Heirs",
-      "ko_known": "상속자들"
+      "ko_known": "상속자들",
+      "photo": {
+        "src": "/photos/cc-star-park-shin-hye.webp",
+        "author": "K-POPIT 케이팝잇",
+        "file": "https://commons.wikimedia.org/wiki/File:Park_Shin-hye_in_September_2024.png",
+        "licence": "CC BY 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "year": "2024"
+      }
     }
   ]
 }
