@@ -82,7 +82,7 @@ app.MapPost("/api/comments", (CommentIn input, HttpContext http) =>
     if (accounts.UserFor(http.Request) is { } uid)
     {
         lastComment[voter] = DateTime.UtcNow;
-        var display = string.IsNullOrWhiteSpace(input.Name) ? Rules.CleanName(accounts.NameOf(uid)) : name;
+        var display = Rules.CleanName(accounts.NameOf(uid)); // always the account nickname
         return Results.Ok(db.AddComment(p, display, text, voter, null, uid));
     }
     // New comments need a (free) account; old anonymous comments can still be edited/deleted with their password.

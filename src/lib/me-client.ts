@@ -142,3 +142,13 @@ export async function setNews(on: boolean, credential: string | null, lang: stri
     const j = await r.json(); if (lastMe) lastMe.news = j.news; return 'ok';
   } catch { return 'fail'; }
 }
+
+/** Change the account nickname (allowed once). Returns 'ok' or an error code (length, chars, taken, once, fail). */
+export async function changeNick(name: string): Promise<string> {
+  try {
+    const r = await fetch(`${API}/me/nick`, { method: 'POST', headers: auth(), body: JSON.stringify({ name }) });
+    const j = await r.json().catch(() => ({}));
+    if (!r.ok) return j.error || 'fail';
+    lastMe = { ...lastMe, ...j }; try { localStorage.setItem(NAME, j.name); } catch {} return 'ok';
+  } catch { return 'fail'; }
+}

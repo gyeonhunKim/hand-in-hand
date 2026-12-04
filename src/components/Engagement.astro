@@ -9,9 +9,14 @@ const { lang } = Astro.props; const t = ui[lang];
 const kinds = [['heart', '❤️'], ['laugh', '😂'], ['useful', '💡']] as const;
 const signedTxt = lang === 'ko' ? '로그인됨: 댓글을 작성·수정·삭제할 수 있어요' : lang === 'ja' ? 'ログイン中: コメントの投稿・編集・削除ができます' : 'signed in: you can post, edit and delete your comments';
 const loginTxt = lang === 'ko' ? '댓글은 로그인한 분만 쓸 수 있어요 (구글 계정, 무료). 스팸을 막기 위해서예요.' : lang === 'ja' ? 'コメントはログインした方だけ書けます（Googleアカウント・無料）。スパム対策のためです。' : 'Comments are for signed-in readers (free, with Google). It keeps spam out.';
+const nickTxt = lang === 'ko' ? '실명은 보이지 않아요. 랜덤 닉네임이 생기고, 1번 바꿀 수 있어요.' : lang === 'ja' ? '本名は表示されません。ランダムなニックネームが付き、1回だけ変更できます。' : 'Your real name is never shown: you get a random nickname, and you can change it once.';
+const modalTitle = lang === 'ko' ? '로그인하고 댓글 쓰기' : lang === 'ja' ? 'ログインしてコメント' : 'Sign in to comment';
+const failTxt = lang === 'ko' ? '로그인이 안 됐어요. 다시 시도해 주세요.' : lang === 'ja' ? 'ログインできませんでした。もう一度お試しください。' : 'Sign-in failed. Please try again.';
+const changeNick = lang === 'ko' ? '닉네임 바꾸기' : lang === 'ja' ? 'ニックネームを変更' : 'change nickname';
+const closeTxt = lang === 'ko' ? '닫기' : lang === 'ja' ? '閉じる' : 'Close';
 const loginBtn = lang === 'ko' ? '로그인하고 댓글 쓰기' : lang === 'ja' ? 'ログインしてコメントする' : 'Sign in to comment';
 ---
-<section class="engage" data-engage data-errors={JSON.stringify(t.commentErrors)} data-locale={locale(lang)}
+<section class="engage" id="comments" data-engage data-fail={failTxt} data-nick={changeNick} data-mehref={href(lang, 'me/')} data-glocale={lang} data-errors={JSON.stringify(t.commentErrors)} data-locale={locale(lang)}
   data-signed={signedTxt} data-labels={JSON.stringify({ edit: t.editBtn, del: t.deleteBtn, save: t.save, cancel: t.cancel, confirmDelete: t.confirmDelete, edited: t.edited, password: t.password })}>
   <div class="reactions">
     {kinds.map(([k, e]) => (
@@ -27,7 +32,14 @@ const loginBtn = lang === 'ko' ? '로그인하고 댓글 쓰기' : lang === 'ja'
 
   <div class="clogin" data-clogin hidden>
     <p>🔒 {loginTxt}</p>
-    <a class="btn" data-clogin-a href={href(lang, 'me/')}>{loginBtn}</a>
+    <button type="button" class="btn" data-clogin-btn>{loginBtn}</button>
+    <dialog class="gmodal" data-gmodal>
+      <button type="button" class="gclose" data-gclose aria-label={closeTxt}>✕</button>
+      <p class="gtitle">💬 {modalTitle}</p>
+      <p class="small">{nickTxt}</p>
+      <div class="gbtn" data-gbtn></div>
+      <p class="small gmsg" data-gmsg role="status"></p>
+    </dialog>
   </div>
   <form class="cform" data-form hidden>
     <input name="name" maxlength="30" placeholder={t.yourName} autocomplete="nickname" />
@@ -43,7 +55,14 @@ const loginBtn = lang === 'ko' ? '로그인하고 댓글 쓰기' : lang === 'ja'
 </section>
 
 <script>
-  import { token, userName } from '../lib/me-client';
+  import { token, userName, login, googleClientId } from '../lib/me-client';
+  // Google sign-in in a popup, so readers can comment without leaving the post. The Google script loads only when the popup opens.
+  let gis: Promise<any> | null = null; let onCred: (c: string) => void = () => {};
+  const loadGis = (cid: string) => gis ??= new Promise((ok, bad) => {
+    const s = document.createElement('script'); s.src = 'https://accounts.google.com/gsi/client'; s.async = true; s.onerror = bad;
+    s.onload = () => { try { const g = (window as any).google; g.accounts.id.initialize({ client_id: cid, callback: (r: { credential: string }) => onCred(r.credential) }); ok(g); } catch (e) { bad(e); } };
+    document.head.appendChild(s);
+  });
   const MINE = 'kchingu-reactions';
   // Signed in (My KChingu): comments need no password and can be edited/deleted while signed in.
   const tok = token(); const AUTH: Record<string, string> = tok ? { Authorization: `Bearer ${tok}` } : {};
@@ -136,15 +155,29 @@ const loginBtn = lang === 'ko' ? '로그인하고 댓글 쓰기' : lang === 'ja'
     }));
 
     const form = root.querySelector<HTMLFormElement>('[data-form]')!;
-    const showLogin = () => {
-      form.hidden = true; const box = root.querySelector<HTMLElement>('[data-clogin]')!; box.hidden = false;
-      const a = box.querySelector<HTMLAnchorElement>('[data-clogin-a]')!; a.href = a.getAttribute('href')!.split('?')[0] + '?next=' + encodeURIComponent(location.pathname);
-    };
+    const box = root.querySelector<HTMLElement>('[data-clogin]')!;
+    const modal = root.querySelector<HTMLDialogElement>('[data-gmodal]')!; const gmsg = root.querySelector<HTMLElement>('[data-gmsg]')!;
+    const showLogin = () => { form.hidden = true; box.hidden = false; };
+    root.querySelector('[data-gclose]')!.addEventListener('click', () => modal.close());
+    modal.addEventListener('click', (e) => { if (e.target === modal) modal.close(); });
+    root.querySelector('[data-clogin-btn]')!.addEventListener('click', async () => {
+      modal.showModal(); gmsg.textContent = '';
+      const fail = () => { gmsg.textContent = root.dataset.fail!; };
+      const cid = await googleClientId(); if (!cid) { location.href = root.dataset.mehref + '?next=' + encodeURIComponent(location.pathname); return; }
+      onCred = async (c) => {
+        if (!(await login(c))) return fail();
+        // Reload so the whole comment box (incl. edit/delete on your own comments) knows you're signed in.
+        history.replaceState(null, '', location.pathname + location.search + '#comments'); location.reload();
+      };
+      try { const g = await loadGis(cid); g.accounts.id.renderButton(root.querySelector('[data-gbtn]'), { theme: 'outline', size: 'large', shape: 'pill', text: 'continue_with', locale: root.dataset.glocale }); } catch { fail(); }
+    });
     if (!tok) showLogin();
     else {
       form.hidden = false;
-      const nm = form.querySelector<HTMLInputElement>('input[name=name]')!; nm.placeholder = userName() || nm.placeholder;
-      const note = el('p', 'signed', `✓ ${userName() || ''} · ${root.dataset.signed}`); form.prepend(note);
+      // Signed in: comments always use the account nickname (no real names).
+      const nm = form.querySelector<HTMLInputElement>('input[name=name]')!; nm.hidden = true; nm.disabled = true;
+      const note = el('p', 'signed', `✓ ${userName() || ''} · ${root.dataset.signed} · `);
+      const a = document.createElement('a'); a.href = root.dataset.mehref!; a.textContent = root.dataset.nick!; note.append(a); form.prepend(note);
     }
     const status = root.querySelector<HTMLElement>('[data-status]')!;
     form.addEventListener('submit', async (e) => {
@@ -200,6 +233,12 @@ const loginBtn = lang === 'ko' ? '로그인하고 댓글 쓰기' : lang === 'ja'
   .clogin { margin: 14px 0; padding: 14px 16px; border: 1.5px dashed var(--line); border-radius: 14px; background: #fffafc; }
   .clogin p { margin: 0 0 10px; }
   .cform[hidden], .clogin[hidden] { display: none; }
+  .gmodal { border: none; border-radius: 18px; padding: 22px 20px 16px; max-width: min(360px, calc(100vw - 32px)); text-align: center; box-shadow: 0 12px 40px rgba(0,0,0,.18); }
+  .gmodal::backdrop { background: rgba(20,10,30,.45); }
+  .gmodal .gtitle { font-weight: 800; font-size: 1.1rem; margin: 0 0 6px; }
+  .gmodal .gbtn { display: flex; justify-content: center; min-height: 44px; margin: 14px 0 6px; }
+  .gmodal .gclose { position: absolute; top: 8px; right: 10px; border: none; background: none; font-size: 1.1rem; cursor: pointer; color: var(--muted, #888); }
+  .gmodal .gmsg { color: #c0392b; margin: 4px 0 0; }
   :global(.signed) { margin:0 0 8px; font-size:.85rem; color:#1f9d55; font-weight:700; }
   input[hidden] { display:none !important; }
 </style>

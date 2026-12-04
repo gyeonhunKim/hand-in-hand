@@ -16,6 +16,7 @@ using Microsoft.Data.Sqlite;
 
 record GoogleLoginIn(string? Credential);
 record MeDataIn(JsonElement Data);
+record NickIn(string? Name);
 record NewsIn(bool On, string? Credential);
 record GoogleUser(string Sub, string Name, string Email, bool EmailVerified);
 
@@ -44,6 +45,15 @@ sealed class AccountStore
         if (!cols.Contains("email")) Exec("ALTER TABLE users ADD COLUMN email TEXT; ALTER TABLE users ADD COLUMN news_at TEXT; ALTER TABLE users ADD COLUMN lang TEXT");
         // Site admin flag: set at sign-in when the verified Google email is in the server's AdminEmails setting (the email itself is not stored).
         if (!cols.Contains("admin")) Exec("ALTER TABLE users ADD COLUMN admin INTEGER NOT NULL DEFAULT 0");
+        // Nicknames instead of Google names: every account gets a random nickname and may change it once.
+        // One-time migration: replace the Google first names stored before, also on their comments.
+        if (!cols.Contains("nick_changes"))
+        {
+            Exec("ALTER TABLE users ADD COLUMN nick_changes INTEGER NOT NULL DEFAULT 0");
+            var ids = new List<string>();
+            using (var c = Open()) { using var cmd = c.CreateCommand(); cmd.CommandText = "SELECT id FROM users"; using var r = cmd.ExecuteReader(); while (r.Read()) ids.Add(r.GetString(0)); }
+            foreach (var id in ids) SetName(id, RandomNick());
+        }
         // Housekeeping: old sessions (90 days) and idle accounts (24 months).
         Exec("DELETE FROM sessions WHERE created_at < $t", ("$t", DateTime.UtcNow.AddDays(-90).ToString("o")));
         var idle = DateTime.UtcNow.AddMonths(-24).ToString("o");
@@ -97,8 +107,8 @@ sealed class AccountStore
         var now = DateTime.UtcNow.ToString("o");
         Exec("""
             INSERT INTO users (id, name, created_at, seen_at) VALUES ($id, $n, $t, $t)
-            ON CONFLICT(id) DO UPDATE SET name = $n, seen_at = $t
-            """, ("$id", id), ("$n", name), ("$t", now));
+            ON CONFLICT(id) DO UPDATE SET seen_at = $t
+            """, ("$id", id), ("$n", RandomNick()), ("$t", now));
         Exec("UPDATE users SET admin = $a WHERE id = $id", ("$a", admin ? 1 : 0), ("$id", id));
         var token = Convert.ToBase64String(RandomNumberGenerator.GetBytes(32)).Replace('+', '-').Replace('/', '_').TrimEnd('=');
         Exec("INSERT INTO sessions (token_hash, user_id, created_at) VALUES ($h, $u, $t)", ("$h", Sha(token)), ("$u", id), ("$t", now));
@@ -116,6 +126,28 @@ sealed class AccountStore
         return uid;
     }
 
+    static readonly string[] NickA = ["Sparkly", "Sleepy", "Happy", "Brave", "Cosy", "Sunny", "Lucky", "Dreamy", "Bubbly", "Shy", "Gentle", "Starry", "Snowy", "Peachy", "Fluffy", "Cheerful", "Tiny", "Swift", "Golden", "Minty"];
+    static readonly string[] NickB = ["Tteokbokki", "Hotteok", "Bingsu", "Mandu", "Gimbap", "Kimchi", "Hodu", "Bungeoppang", "Tiger", "Magpie", "Bunny", "Panda", "Lightstick", "Hanbok", "Dalgona", "Yuja", "Maknae", "Chingu", "Haetae", "Camellia"];
+    public static string RandomNick() =>
+        $"{NickA[RandomNumberGenerator.GetInt32(NickA.Length)]} {NickB[RandomNumberGenerator.GetInt32(NickB.Length)]} {RandomNumberGenerator.GetInt32(10, 1000)}";
+
+    void SetName(string uid, string name) =>
+        Exec("UPDATE users SET name = $n WHERE id = $u; UPDATE comments SET name = $n WHERE user_id = $u", ("$n", name), ("$u", uid));
+
+    /// Change the nickname (allowed once). Returns null on success, or an error code.
+    public string? ChangeNick(string uid, string? raw)
+    {
+        var n = System.Text.RegularExpressions.Regex.Replace((raw ?? "").Trim(), @"\s+", " ");
+        if (n.Length is < 2 or > 20) return "length";
+        if (!System.Text.RegularExpressions.Regex.IsMatch(n, @"^[\p{L}\p{N} _.\-]+$")) return "chars";
+        if (System.Text.RegularExpressions.Regex.IsMatch(n, @"admin|kchingu|운영자|관리자|official", System.Text.RegularExpressions.RegexOptions.IgnoreCase)) return "taken";
+        if ((Scalar<long?>("SELECT nick_changes FROM users WHERE id = $u", ("$u", uid)) ?? 1) >= 1) return "once";
+        if (Scalar<long?>("SELECT 1 FROM users WHERE lower(name) = lower($n) AND id <> $u", ("$n", n), ("$u", uid)) == 1) return "taken";
+        SetName(uid, n);
+        Exec("UPDATE users SET nick_changes = nick_changes + 1 WHERE id = $u", ("$u", uid));
+        return null;
+    }
+
     public bool IsAdminUser(string uid) => Scalar<long?>("SELECT admin FROM users WHERE id = $u", ("$u", uid)) == 1;
 
     public string NameOf(string uid) => Scalar<string>("SELECT name FROM users WHERE id = $u", ("$u", uid)) ?? "friend";
@@ -123,11 +155,11 @@ sealed class AccountStore
     public object? Me(string uid)
     {
         using var c = Open(); using var cmd = c.CreateCommand();
-        cmd.CommandText = "SELECT name, data, created_at, email, news_at, admin FROM users WHERE id = $u"; cmd.Parameters.AddWithValue("$u", uid);
+        cmd.CommandText = "SELECT name, data, created_at, email, news_at, admin, nick_changes FROM users WHERE id = $u"; cmd.Parameters.AddWithValue("$u", uid);
         using var r = cmd.ExecuteReader(); if (!r.Read()) return null;
         return new { name = r.GetString(0), data = JsonDocument.Parse(r.GetString(1)).RootElement.Clone(), createdAt = r.GetString(2),
             news = r.IsDBNull(3) ? null : new { email = r.GetString(3), since = r.IsDBNull(4) ? null : r.GetString(4) },
-            admin = r.GetInt64(5) == 1 ? true : (bool?)null };
+            admin = r.GetInt64(5) == 1 ? true : (bool?)null, nickChangeLeft = r.GetInt64(6) == 0 };
     }
 
     public bool SaveData(string uid, JsonElement data)
@@ -194,6 +226,12 @@ static class AccountEndpoints
         app.MapGet("/api/admin/subscribers", (HttpRequest req) => isAdmin(req) ? Results.Ok(store.Subscribers()) : Results.Unauthorized());
 
         app.MapGet("/api/me", (HttpRequest req) => store.UserFor(req) is { } uid && store.Me(uid) is { } me ? Results.Ok(me) : Results.Unauthorized());
+
+        app.MapPost("/api/me/nick", (NickIn input, HttpRequest req) =>
+        {
+            if (store.UserFor(req) is not { } uid) return Results.Unauthorized();
+            return store.ChangeNick(uid, input.Name) is { } err ? Results.BadRequest(new { error = err }) : Results.Ok(store.Me(uid));
+        });
 
         app.MapPut("/api/me/data", (MeDataIn input, HttpRequest req) =>
             store.UserFor(req) is not { } uid ? Results.Unauthorized() :
