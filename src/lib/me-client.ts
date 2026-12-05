@@ -5,7 +5,7 @@
 export type Saved = { u: string; t: string; c: string; img?: string; at: number };
 export type Quiz = { last: string; streak: number; best: number; solved: number; today?: unknown };
 export type Visits = { last: string; streak: number; best: number; days: number };
-export type MeData = { v: 1; saved: Saved[]; words: string[]; seen: string[]; fav: string[]; quiz?: Quiz; visits: Visits; updated: number };
+export type MeData = { v: 1; saved: Saved[]; words: string[]; seen: string[]; fav: string[]; study: string[]; quiz?: Quiz; visits: Visits; updated: number };
 
 const KEY = 'kchingu-me';
 const TOKEN = 'kchingu-me-token';
@@ -15,7 +15,7 @@ export let lastMe: any = null;
 const API = '/api';
 
 const QUIZ = 'kchingu-quiz'; // written by the daily quiz page
-const empty = (): MeData => ({ v: 1, saved: [], words: [], seen: [], fav: [], visits: { last: '', streak: 0, best: 0, days: 0 }, updated: 0 });
+const empty = (): MeData => ({ v: 1, saved: [], words: [], seen: [], fav: [], study: [], visits: { last: '', streak: 0, best: 0, days: 0 }, updated: 0 });
 const localQuiz = (): Quiz | undefined => { try { return JSON.parse(localStorage.getItem(QUIZ) || 'null') || undefined; } catch { return undefined; } };
 const today = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
 
@@ -62,7 +62,15 @@ export function touchVisit() {
 export function hasWord(w: string) { return load().words.includes(w); }
 export function toggleWord(w: string) {
   const d = load(); const on = !d.words.includes(w);
-  d.words = on ? [w, ...d.words].slice(0, 2000) : d.words.filter((x) => x !== w); save(d); return on;
+  d.words = on ? [w, ...d.words].slice(0, 2000) : d.words.filter((x) => x !== w);
+  if (on) d.study = d.study.filter((x) => x !== w); // learned → off the to-learn list
+  save(d); return on;
+}
+/** "My words to learn": words a visitor saved (e.g. the word of the day) for the flashcards on /me/. */
+export function hasStudy(w: string) { return load().study.includes(w); }
+export function toggleStudy(w: string) {
+  const d = load(); const on = !d.study.includes(w);
+  d.study = on ? [w, ...d.study].slice(0, 300) : d.study.filter((x) => x !== w); save(d); return on;
 }
 
 const auth = (): HeadersInit => ({ Authorization: `Bearer ${token()}`, 'Content-Type': 'application/json' });
@@ -79,6 +87,7 @@ function merge(a: MeData, b: Partial<MeData> | null): MeData {
     words: [...new Set([...a.words, ...(b.words || [])])].slice(0, 2000),
     seen: a.seen.length ? a.seen : b.seen || [],
     fav: [...new Set([...a.fav, ...(b.fav || [])])].slice(0, 20),
+    study: [...new Set([...a.study, ...(b.study || [])])].filter((w) => !a.words.includes(w) && !(b.words || []).includes(w)).slice(0, 300),
     quiz: (b.quiz?.solved ?? -1) > (a.quiz?.solved ?? -1) ? b.quiz : a.quiz,
     visits: (b.visits?.days ?? 0) > a.visits.days ? { ...b.visits!, last: a.visits.last > b.visits!.last ? a.visits.last : b.visits!.last } : a.visits,
     updated: Math.max(a.updated, b.updated || 0),
@@ -99,7 +108,7 @@ export async function syncNow(): Promise<boolean> {
     save(merged, false); synced = true;
     const md = me.data || {};
     if (pending) { pending = false; await push(merged); return true; }
-    if (JSON.stringify(merged.saved) !== JSON.stringify(md.saved) || merged.words.length !== (md.words || []).length || merged.fav.join() !== (md.fav || []).join()
+    if (JSON.stringify(merged.saved) !== JSON.stringify(md.saved) || merged.words.length !== (md.words || []).length || merged.fav.join() !== (md.fav || []).join() || merged.study.join() !== (md.study || []).join()
         || (merged.quiz?.solved ?? 0) !== (md.quiz?.solved ?? 0) || merged.visits.days !== (md.visits?.days ?? 0)) await push(merged);
     return true;
   } catch { return false; }

@@ -417,12 +417,95 @@
     },
     "seo": {
       "title": {
-        "en": "Jinjja Meaning: How Koreans Say 'Really?' (진짜) in K-dramas"
+        "en": "Jinjja Meaning: How Koreans Say 'Really?' (진짜) in K-dramas",
+        "ko": "진짜 뜻: \"진짜?\"부터 진짜 vs 정말까지"
       },
       "desc": {
-        "en": "Jinjja (진짜) means \"really\" or \"for real\". How to use jinjja? as a question and jinjja to make words stronger, with examples from K-dramas."
+        "en": "Jinjja (진짜) means \"really\" or \"for real\". How to use jinjja? as a question and jinjja to make words stronger, with examples from K-dramas.",
+        "ko": "진짜는 \"정말로\"라는 뜻이에요. 되묻기, 강조, \"가짜가 아닌\" 세 가지 쓰임과 정말과의 차이, ㄹㅇ·ㅈㅉ 줄임말."
       }
-    }
+    },
+    "more": [
+      {
+        "h": {
+          "en": "Three ways to use jinjja",
+          "ko": "진짜를 쓰는 세 가지 방법"
+        },
+        "p": {
+          "en": "1) As a question: \"Jinjja?\" (Really?). 2) As \"very\": \"jinjja masisseo\" (it's really tasty). 3) As \"real, genuine\": \"jinjja gim\" (real seaweed), \"jinjja chingu\" (a true friend).",
+          "ko": "1) 되물을 때: \"진짜?\" 2) 강조할 때: \"진짜 맛있어.\" 3) \"진짜의, 가짜가 아닌\": \"진짜 친구\"."
+        }
+      },
+      {
+        "h": {
+          "en": "Jinjja vs jeongmal",
+          "ko": "진짜 vs 정말"
+        },
+        "p": {
+          "en": "Both mean \"really\". Jeongmal (정말) sounds a little more polite and is fine in writing or with elders; jinjja is more casual and spoken. \"Jeongmal gamsahamnida\" (thank you very much) is the polite classic.",
+          "ko": "둘 다 \"정말로\"라는 뜻이에요. \"정말\"이 조금 더 점잖아서 글이나 윗사람 앞에서 쓰기 좋고, \"진짜\"는 더 편한 말이에요. \"정말 감사합니다\"가 대표적인 공손한 표현이에요."
+        }
+      },
+      {
+        "h": {
+          "en": "Jinjja in K-pop and K-dramas",
+          "ko": "K-pop과 드라마 속 진짜"
+        },
+        "p": {
+          "en": "You will hear \"jinjja?!\" in almost every K-drama when someone gets surprising news, and fans use \"jinjja\" in comments the same way English fans say \"for real\". Online it is often shortened to ㄹㅇ (from 리얼, \"real\") or ㅈㅉ.",
+          "ko": "드라마에서 놀라운 소식을 들으면 거의 매번 \"진짜?!\"가 나와요. 팬들도 댓글에 \"진짜\"를 영어의 \"for real\"처럼 써요. 온라인에서는 ㄹㅇ(리얼), ㅈㅉ로 줄이기도 해요."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "ko": "진짜? 대박!",
+        "romanization": "jinjja? daebak!",
+        "en": "Really? Awesome!"
+      },
+      {
+        "ko": "진짜 보고 싶었어.",
+        "romanization": "jinjja bogo sipeosseo.",
+        "en": "I really missed you."
+      },
+      {
+        "ko": "정말 감사합니다.",
+        "romanization": "jeongmal gamsahamnida.",
+        "en": "Thank you very much. (polite)"
+      }
+    ],
+    "faq": [
+      {
+        "q": {
+          "en": "What does jinjja mean?",
+          "ko": "진짜는 무슨 뜻이에요?"
+        },
+        "a": {
+          "en": "\"Really\" or \"for real\". \"Jinjja?\" asks \"Really?\", and \"jinjja + adjective\" means \"really/very\".",
+          "ko": "\"정말로\"라는 뜻이에요. \"진짜?\"로 되묻거나 \"진짜 좋아\"처럼 강조해요."
+        }
+      },
+      {
+        "q": {
+          "en": "Is jinjja polite?",
+          "ko": "진짜는 존댓말이에요?"
+        },
+        "a": {
+          "en": "It is casual but not rude. With elders, \"jeongmal-yo?\" (정말요?) or \"jinjja-yo?\" (진짜요?) is safer.",
+          "ko": "편한 말이지만 무례하진 않아요. 윗사람에게는 \"정말요?\", \"진짜요?\"가 좋아요."
+        }
+      },
+      {
+        "q": {
+          "en": "How do you write jinjja in Korean?",
+          "ko": "진짜는 한글로 어떻게 써요?"
+        },
+        "a": {
+          "en": "진짜. In texts people often shorten it to ㅈㅉ.",
+          "ko": "\"진짜\"라고 쓰고, 문자에서는 ㅈㅉ로 줄이기도 해요."
+        }
+      }
+    ]
   },
   {
     "id": "chingu",
@@ -3893,12 +3976,95 @@
     },
     "seo": {
       "title": {
-        "en": "Jagiya Meaning: What Korean Couples Call Each Other (자기야)"
+        "en": "Jagiya Meaning: What Korean Couples Call Each Other (자기야)",
+        "ko": "자기야 뜻: 한국 연인들이 서로 부르는 말"
       },
       "desc": {
-        "en": "Jagiya (자기야) means \"honey\" or \"babe\" in Korean. How couples use jagiya, jagi and yeobo, explained by a Korean with K-drama examples."
+        "en": "Jagiya (자기야) means \"honey\" or \"babe\" in Korean. How couples use jagiya, jagi and yeobo, explained by a Korean with K-drama examples.",
+        "ko": "자기야는 연인끼리 부르는 애칭이에요. 자기, 자기야, 여보의 차이와 다른 커플 호칭, 친구에게 써도 되는지 정리했어요."
       }
-    }
+    },
+    "more": [
+      {
+        "h": {
+          "en": "Jagi, jagiya, yeobo",
+          "ko": "자기, 자기야, 여보"
+        },
+        "p": {
+          "en": "Jagi (자기) means \"honey\". Add -ya when you call out to someone: \"Jagiya!\" (Honey!). Yeobo (여보) is mostly used by married couples, so it sounds a bit grown-up between young couples.",
+          "ko": "\"자기\"가 애칭이고, 부를 때는 \"-야\"를 붙여 \"자기야!\"라고 해요. \"여보\"는 주로 부부가 써서, 젊은 연인 사이에서는 좀 어른스럽게 들려요."
+        }
+      },
+      {
+        "h": {
+          "en": "Other names couples use",
+          "ko": "연인끼리 쓰는 다른 호칭"
+        },
+        "p": {
+          "en": "Many couples also use oppa (a woman to an older boyfriend), the partner's name with -ya or -a (e.g. Minji-ya), or cute words like 애기 (aegi, \"baby\"). Every couple has its own; there is no rule.",
+          "ko": "여자가 나이 많은 남자친구에게 \"오빠\", 이름에 \"-야/-아\"를 붙이기(민지야), \"애기\" 같은 귀여운 말도 많이 써요. 커플마다 다르고 정해진 규칙은 없어요."
+        }
+      },
+      {
+        "h": {
+          "en": "Can I say jagiya to a friend?",
+          "ko": "친구에게 자기야 해도 돼요?"
+        },
+        "p": {
+          "en": "Usually no: between friends it sounds like flirting, unless you are clearly joking. Some women friends call each other jagi as a joke. 자기 can also mean \"oneself\" in other sentences, so context matters.",
+          "ko": "보통은 안 돼요. 친구 사이에선 작업 거는 걸로 들려요(장난인 게 분명하면 괜찮아요). 여자 친구끼리 장난으로 \"자기\"라고 부르기도 해요. \"자기\"는 다른 문장에서 \"스스로\"라는 뜻도 있어서 문맥이 중요해요."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "ko": "자기야, 어디야?",
+        "romanization": "jagiya, eodiya?",
+        "en": "Babe, where are you?"
+      },
+      {
+        "ko": "자기 오늘 너무 예쁘다.",
+        "romanization": "jagi oneul neomu yeppeuda.",
+        "en": "You look so pretty today, honey."
+      },
+      {
+        "ko": "여보, 밥 먹었어?",
+        "romanization": "yeobo, bap meogeosseo?",
+        "en": "Honey, did you eat? (married couple)"
+      }
+    ],
+    "faq": [
+      {
+        "q": {
+          "en": "What does jagiya mean?",
+          "ko": "자기야는 무슨 뜻이에요?"
+        },
+        "a": {
+          "en": "\"Honey\" or \"babe\". It is what Korean couples call each other.",
+          "ko": "연인끼리 부르는 \"자기\"에 부르는 말 \"-야\"가 붙은 거예요."
+        }
+      },
+      {
+        "q": {
+          "en": "What is the difference between jagiya and yeobo?",
+          "ko": "자기야와 여보는 뭐가 달라요?"
+        },
+        "a": {
+          "en": "Jagiya is for dating couples and also married ones; yeobo is mostly for married couples.",
+          "ko": "자기야는 연인과 부부 모두, 여보는 주로 부부가 써요."
+        }
+      },
+      {
+        "q": {
+          "en": "How do you reply to jagiya?",
+          "ko": "자기야 하면 뭐라고 대답해요?"
+        },
+        "a": {
+          "en": "\"Eung?\" (응?, \"yes?\") or \"Wae, jagiya?\" (왜, 자기야?, \"What is it, babe?\").",
+          "ko": "\"응?\"이나 \"왜, 자기야?\"라고 하면 돼요."
+        }
+      }
+    ]
   },
   {
     "id": "yeobo",
@@ -3947,12 +4113,105 @@
     },
     "seo": {
       "title": {
-        "en": "Aegyo Meaning: What 'Acting Cute' Means in Korea (애교)"
+        "en": "Aegyo Meaning: What 'Acting Cute' Means in Korea (애교)",
+        "ko": "애교 뜻: 한국식 귀여움, 아이돌이 애교하는 이유"
       },
       "desc": {
-        "en": "Aegyo (애교) means acting cute: baby voice, cute gestures and expressions. What it is, why idols do it and common aegyo phrases, explained by a Korean."
+        "en": "Aegyo (애교) means acting cute: baby voice, cute gestures and expressions. What it is, why idols do it and common aegyo phrases, explained by a Korean.",
+        "ko": "애교는 일부러 귀엽게 구는 거예요. 애교의 예, 아이돌과 애교, 일상에서 쓰는 법, 애교살과의 차이를 외국인 친구에게 설명하듯 정리했어요."
       }
-    }
+    },
+    "more": [
+      {
+        "h": {
+          "en": "What counts as aegyo?",
+          "ko": "어떤 게 애교예요?"
+        },
+        "p": {
+          "en": "A higher, softer voice, stretched endings like \"-yong\" instead of \"-yo\", puffed cheeks, finger hearts, little pouts and baby talk. It is playful: everyone knows it is an act, and that is the fun.",
+          "ko": "목소리를 높고 부드럽게 하기, \"-요\" 대신 \"-용\"처럼 말끝 늘이기, 볼 부풀리기, 손가락 하트, 입 삐죽이기, 아기 말투 같은 거예요. 다들 연기인 걸 알고 하는 장난이라 재밌는 거예요."
+        }
+      },
+      {
+        "h": {
+          "en": "Why idols do aegyo",
+          "ko": "아이돌이 애교를 하는 이유"
+        },
+        "p": {
+          "en": "On variety shows and fan meetings, hosts and fans often ask idols for aegyo, and idols who find it embarrassing turning red is part of the charm. Some members are known as the group's \"aegyo\" member, others famously refuse, and both get love from fans.",
+          "ko": "예능이나 팬미팅에서 MC와 팬이 애교를 자주 부탁해요. 부끄러워서 얼굴이 빨개지는 모습도 매력 포인트예요. 그룹마다 애교 담당 멤버가 있고, 끝까지 안 하는 멤버도 있는데 둘 다 사랑받아요."
+        }
+      },
+      {
+        "h": {
+          "en": "Do Koreans do aegyo in real life?",
+          "ko": "한국 사람도 실제로 애교를 해요?"
+        },
+        "p": {
+          "en": "Yes, but mostly with people they are close to: couples, younger siblings with older ones, kids with parents. At work or with strangers it would feel strange. A little aegyo to get a favour (\"Oppa, buy me this, please~\") is a common joke between friends and couples.",
+          "ko": "네, 주로 친한 사이에서요. 연인, 동생이 형·언니에게, 아이가 부모에게. 회사나 모르는 사람 앞에서는 어색해요. 부탁할 때 살짝 애교 부리는 건(\"오빠, 이거 사 줘~\") 친구·연인끼리 흔한 장난이에요."
+        }
+      },
+      {
+        "h": {
+          "en": "Aegyo vs aegyosal",
+          "ko": "애교 vs 애교살"
+        },
+        "p": {
+          "en": "Don't mix them up. Aegyo (애교) is acting cute. Aegyosal (애교살) is the small puffy line under the eyes that shows when you smile; Koreans think it makes a face look friendly, and there is makeup just for it.",
+          "ko": "헷갈리지 마세요. 애교는 귀엽게 구는 것이고, 애교살은 웃을 때 눈 밑에 도톰하게 생기는 부분이에요. 인상이 부드러워 보인다고 해서 애교살 메이크업도 있어요."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "ko": "애교 좀 부려 봐!",
+        "romanization": "aegyo jom buryeo bwa!",
+        "en": "Come on, do some aegyo!"
+      },
+      {
+        "ko": "저는 애교가 없어요.",
+        "romanization": "jeoneun aegyoga eopseoyo.",
+        "en": "I'm not the cute type. (lit. I have no aegyo.)"
+      },
+      {
+        "ko": "우리 막내 애교 많아요.",
+        "romanization": "uri maknae aegyo manayo.",
+        "en": "Our youngest member is full of aegyo."
+      }
+    ],
+    "faq": [
+      {
+        "q": {
+          "en": "What does aegyo mean?",
+          "ko": "애교는 무슨 뜻이에요?"
+        },
+        "a": {
+          "en": "Aegyo (애교) means acting cute on purpose: a baby voice, cute faces and gestures.",
+          "ko": "일부러 귀엽게 구는 거예요. 아기 말투, 귀여운 표정과 몸짓."
+        }
+      },
+      {
+        "q": {
+          "en": "What do you say for aegyo?",
+          "ko": "애교 부릴 때 뭐라고 해요?"
+        },
+        "a": {
+          "en": "\"Aegyo bu-ryeo\" (애교 부려) means \"do aegyo\", and someone who does it a lot \"has a lot of aegyo\" (애교가 많다).",
+          "ko": "\"애교 부리다\"라고 하고, 자주 하는 사람은 \"애교가 많다\"고 해요."
+        }
+      },
+      {
+        "q": {
+          "en": "Is aegyo only for girls?",
+          "ko": "애교는 여자만 해요?"
+        },
+        "a": {
+          "en": "No. Male idols are asked for aegyo just as often, and many boys and men do it with friends or partners.",
+          "ko": "아니요. 남자 아이돌도 애교 요청을 똑같이 받고, 친구나 연인에게 애교 부리는 남자도 많아요."
+        }
+      }
+    ]
   },
   {
     "id": "dongsaeng",
@@ -4089,12 +4348,95 @@
     },
     "seo": {
       "title": {
-        "en": "Nunchi Meaning: the Korean Art of Reading the Room (눈치)"
+        "en": "Nunchi Meaning: the Korean Art of Reading the Room (눈치)",
+        "ko": "눈치 뜻: 외국인에게 설명하는 한국의 \"분위기 읽기\""
       },
       "desc": {
-        "en": "Nunchi (눈치) is the Korean skill of reading the room: sensing what others feel without words. What it means and how it shows up in daily life."
+        "en": "Nunchi (눈치) is the Korean skill of reading the room: sensing what others feel without words. What it means and how it shows up in daily life.",
+        "ko": "눈치는 말하지 않아도 분위기를 알아채는 능력이에요. 눈치 빠르다·없다·보다, 눈치 게임까지 예문과 함께."
       }
-    }
+    },
+    "more": [
+      {
+        "h": {
+          "en": "Nunchi in daily life",
+          "ko": "일상 속 눈치"
+        },
+        "p": {
+          "en": "Leaving the office party at the right moment, noticing a friend is upset before they say so, or offering the last piece of food: that is nunchi. Someone with no nunchi (눈치가 없다) keeps talking when everyone wants to go home.",
+          "ko": "회식에서 빠질 타이밍을 아는 것, 친구가 말 안 해도 기분 나쁜 걸 알아채는 것, 마지막 한 조각을 양보하는 것이 다 눈치예요. 눈치 없는 사람은 다들 집에 가고 싶은데 계속 얘기해요."
+        }
+      },
+      {
+        "h": {
+          "en": "Common nunchi phrases",
+          "ko": "눈치가 들어간 자주 쓰는 말"
+        },
+        "p": {
+          "en": "눈치가 빠르다 (quick to read the room), 눈치가 없다 (clueless), 눈치를 보다 (to watch others' reactions, to tiptoe around), 눈치 게임 (the \"nunchi game\", where players call out numbers in order without overlapping).",
+          "ko": "눈치가 빠르다, 눈치가 없다, 눈치를 보다(남의 반응을 살피다), 눈치 게임(겹치지 않게 순서대로 숫자를 외치는 게임)."
+        }
+      },
+      {
+        "h": {
+          "en": "Is nunchi good or bad?",
+          "ko": "눈치는 좋은 거예요, 나쁜 거예요?"
+        },
+        "p": {
+          "en": "Good nunchi is a compliment. But 눈치를 보다 can also mean feeling you can't do what you want because of others, like not leaving work before your boss. The word was also popularised abroad by Euny Hong's book \"The Power of Nunchi\" (2019).",
+          "ko": "눈치가 빠르다는 칭찬이에요. 하지만 \"눈치를 보다\"는 남 때문에 하고 싶은 걸 못 하는 느낌도 있어요(상사보다 먼저 퇴근 못 하기). 해외에서는 Euny Hong의 책 \"The Power of Nunchi\"(2019)로도 알려졌어요."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "ko": "너 진짜 눈치 없다.",
+        "romanization": "neo jinjja nunchi eopda.",
+        "en": "You really can't read the room."
+      },
+      {
+        "ko": "눈치 보지 말고 먹어.",
+        "romanization": "nunchi boji malgo meogeo.",
+        "en": "Don't worry about anyone, just eat."
+      },
+      {
+        "ko": "그 친구는 눈치가 빨라.",
+        "romanization": "geu chinguneun nunchiga ppalla.",
+        "en": "That friend picks up on things fast."
+      }
+    ],
+    "faq": [
+      {
+        "q": {
+          "en": "What does nunchi mean?",
+          "ko": "눈치는 무슨 뜻이에요?"
+        },
+        "a": {
+          "en": "The skill of sensing what people think and feel without being told: \"reading the room\".",
+          "ko": "말하지 않아도 분위기와 상대 마음을 알아채는 능력이에요."
+        }
+      },
+      {
+        "q": {
+          "en": "What is the nunchi game?",
+          "ko": "눈치 게임이 뭐예요?"
+        },
+        "a": {
+          "en": "A party game: players call out 1, 2, 3… one at a time with no turns. If two people say the same number at once, or you are last, you lose.",
+          "ko": "사람들이 순서 없이 1, 2, 3…을 외치는 게임이에요. 두 명이 동시에 같은 숫자를 말하거나 마지막까지 못 외치면 져요."
+        }
+      },
+      {
+        "q": {
+          "en": "How do you say \"you have no nunchi\" in Korean?",
+          "ko": "\"눈치 없다\"는 어떻게 말해요?"
+        },
+        "a": {
+          "en": "\"Nunchi eopseo\" (눈치 없어), or more politely \"nunchi-ga eopseuseyo\" (눈치가 없으세요), though that is rude to say to someone older.",
+          "ko": "\"눈치 없어\"라고 해요. 윗사람에게 말하면 무례해요."
+        }
+      }
+    ]
   },
   {
     "id": "jeong",
@@ -4120,12 +4462,95 @@
     },
     "seo": {
       "title": {
-        "en": "Jeong Meaning: the Korean Feeling Without an English Word (정)"
+        "en": "Jeong Meaning: the Korean Feeling Without an English Word (정)",
+        "ko": "정 뜻: 영어로 번역 안 되는 한국의 마음"
       },
       "desc": {
-        "en": "Jeong (정) is a deep, warm attachment that grows over time between people. What it means, examples, and why Koreans say it has no English word."
+        "en": "Jeong (정) is a deep, warm attachment that grows over time between people. What it means, examples, and why Koreans say it has no English word.",
+        "ko": "정은 함께한 시간 속에 쌓이는 따뜻한 애착이에요. 정이 들다·많다·떨어지다, 초코파이와 정까지."
       }
-    }
+    },
+    "more": [
+      {
+        "h": {
+          "en": "How jeong grows",
+          "ko": "정은 어떻게 생겨요?"
+        },
+        "p": {
+          "en": "Jeong builds slowly, through time spent together: the neighbour who always gives you extra side dishes, a classmate you've known for years, even an old phone. You can feel jeong for someone you don't especially like, which is what makes it different from love.",
+          "ko": "정은 함께한 시간 속에서 천천히 쌓여요. 반찬을 늘 더 주시는 이웃, 오래 알고 지낸 동창, 심지어 오래 쓴 휴대폰에도요. 딱히 좋아하지 않는 사람에게도 정이 들 수 있다는 게 사랑과 달라요."
+        }
+      },
+      {
+        "h": {
+          "en": "Jeong phrases",
+          "ko": "정이 들어간 말"
+        },
+        "p": {
+          "en": "정이 들다 (to grow attached), 정이 많다 (warm-hearted, generous), 정 떨어지다 (to be put off, to lose all fondness), 미운 정 고운 정 (the bond that comes from both good and bad times together).",
+          "ko": "정이 들다, 정이 많다, 정 떨어지다, 미운 정 고운 정(좋을 때나 미울 때나 함께해서 생긴 정)."
+        }
+      },
+      {
+        "h": {
+          "en": "Jeong and Choco Pie",
+          "ko": "정과 초코파이"
+        },
+        "p": {
+          "en": "Orion's Choco Pie has printed 情 (jeong) on its box for decades, and its ads are about sharing a snack with someone you care about. For many Koreans, giving someone a Choco Pie is the classic picture of jeong.",
+          "ko": "오리온 초코파이는 오래전부터 상자에 \"情\"을 넣었고, 광고도 아끼는 사람과 나눠 먹는 이야기예요. 많은 한국 사람에게 초코파이를 건네는 모습이 정의 대표 이미지예요."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "ko": "여기 사장님 정 많으시다.",
+        "romanization": "yeogi sajangnim jeong maneusida.",
+        "en": "The owner here is so warm-hearted."
+      },
+      {
+        "ko": "벌써 정 들었어.",
+        "romanization": "beolsseo jeong deureosseo.",
+        "en": "I've already grown attached."
+      },
+      {
+        "ko": "그 말 듣고 정 떨어졌어.",
+        "romanization": "geu mal deutgo jeong tteoreojyeosseo.",
+        "en": "After hearing that, I went right off them."
+      }
+    ],
+    "faq": [
+      {
+        "q": {
+          "en": "What does jeong mean?",
+          "ko": "정은 무슨 뜻이에요?"
+        },
+        "a": {
+          "en": "A deep, warm attachment that grows over time between people, or between people and places or things.",
+          "ko": "함께한 시간이 쌓여 생기는 따뜻한 애착이에요."
+        }
+      },
+      {
+        "q": {
+          "en": "Is there an English word for jeong?",
+          "ko": "정에 맞는 영어 단어가 있어요?"
+        },
+        "a": {
+          "en": "Not one word. It mixes affection, loyalty, care and attachment, so translations use phrases like \"a warm bond\".",
+          "ko": "딱 맞는 한 단어는 없어요. 애정, 의리, 배려, 애착이 섞여 있어요."
+        }
+      },
+      {
+        "q": {
+          "en": "Where can I feel jeong in Korea?",
+          "ko": "한국에서 정을 느낄 수 있는 곳은?"
+        },
+        "a": {
+          "en": "At small family restaurants and markets, where owners often add a little \"service\" (서비스, a free extra), or a stall owner calls you back next time.",
+          "ko": "작은 식당이나 시장에서요. 사장님이 \"서비스\"로 하나 더 주시곤 해요."
+        }
+      }
+    ]
   },
   {
     "id": "ppalli-ppalli",
@@ -4341,12 +4766,95 @@
     ],
     "seo": {
       "title": {
-        "en": "Aish Meaning: What 'Aish' (아이씨) Means in K-dramas"
+        "en": "Aish Meaning: What 'Aish' (아이씨) Means in K-dramas",
+        "ko": "아이씨 뜻: 드라마 속 \"aish\"는 얼마나 센 말일까"
       },
       "desc": {
-        "en": "Aish (아이씨) is an annoyed \"ugh!\" you hear in K-dramas. What it means, how rude it is and when not to say it, explained by a Korean."
+        "en": "Aish (아이씨) is an annoyed \"ugh!\" you hear in K-dramas. What it means, how rude it is and when not to say it, explained by a Korean.",
+        "ko": "외국인이 자주 묻는 \"aish\". 아이씨가 얼마나 거친 말인지, 대신 쓸 수 있는 순한 표현은 뭔지 정리했어요."
       }
-    }
+    },
+    "more": [
+      {
+        "h": {
+          "en": "How rude is aish?",
+          "ko": "아이씨는 얼마나 거친 말이에요?"
+        },
+        "p": {
+          "en": "It is a mild curse, like \"ugh, dammit\". Fine to mutter to yourself or with close friends, not fine towards a teacher, boss, parent or stranger. Said to someone's face it sounds like you are angry at them.",
+          "ko": "가벼운 욕 같은 말이에요. 혼잣말이나 친한 친구끼리는 괜찮지만 선생님, 상사, 부모님, 모르는 사람에게는 안 돼요. 얼굴 앞에서 하면 그 사람에게 화난 걸로 들려요."
+        }
+      },
+      {
+        "h": {
+          "en": "Softer ways to say \"ugh\"",
+          "ko": "더 순한 표현"
+        },
+        "p": {
+          "en": "Aigo (아이고) is the safe, all-ages sigh. 아 진짜 (a jinjja, \"ah, seriously\") and 헐 (heol, \"OMG\") are casual but not rude. Many people say 아이 참 (ai cham) instead of aish.",
+          "ko": "\"아이고\"는 누구 앞에서나 쓸 수 있는 한숨이에요. \"아 진짜\", \"헐\"은 편한 말이지만 욕은 아니에요. \"아이씨\" 대신 \"아이 참\"이라고 하는 사람도 많아요."
+        }
+      },
+      {
+        "h": {
+          "en": "Why you hear it so much in K-dramas",
+          "ko": "드라마에 자주 나오는 이유"
+        },
+        "p": {
+          "en": "It's a quick way to show a character is frustrated, often a hot-headed male lead. Subtitles usually translate it as \"Ugh!\" or \"Damn!\". Fans often write it as \"aish\" or \"aishhh\".",
+          "ko": "캐릭터가 답답하고 짜증 난 걸 한 번에 보여 주는 말이라서요. 자막에는 보통 \"Ugh!\"나 \"Damn!\"으로 나와요. 팬들은 \"aish\"라고 많이 적어요."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "ko": "아이씨, 늦었다!",
+        "romanization": "aissi, neujeotda!",
+        "en": "Ugh, I'm late!"
+      },
+      {
+        "ko": "아이 참, 또 잊어버렸네.",
+        "romanization": "ai cham, tto ijeobeoryeonne.",
+        "en": "Oh no, I forgot again. (softer)"
+      },
+      {
+        "ko": "아이고, 힘들다.",
+        "romanization": "aigo, himdeulda.",
+        "en": "Oof, I'm tired. (polite, safe)"
+      }
+    ],
+    "faq": [
+      {
+        "q": {
+          "en": "What does aish mean in Korean?",
+          "ko": "아이씨는 무슨 뜻이에요?"
+        },
+        "a": {
+          "en": "An annoyed \"ugh!\" or \"dammit\". It is written 아이씨 (aissi) in Korean.",
+          "ko": "짜증 날 때 나오는 \"에이 씨\" 같은 말이에요."
+        }
+      },
+      {
+        "q": {
+          "en": "Is aish a swear word?",
+          "ko": "아이씨는 욕이에요?"
+        },
+        "a": {
+          "en": "A mild one. It is related to stronger swear words, so keep it to yourself or close friends.",
+          "ko": "가벼운 욕이에요. 더 센 욕과 비슷한 소리라 혼잣말이나 친한 친구끼리만 써요."
+        }
+      },
+      {
+        "q": {
+          "en": "What can I say instead of aish?",
+          "ko": "아이씨 대신 뭐라고 해요?"
+        },
+        "a": {
+          "en": "Aigo (아이고) is safe with anyone. 아 진짜 (\"ah, seriously\") is casual but not rude.",
+          "ko": "\"아이고\"는 누구에게나 괜찮고, \"아 진짜\"는 편한 사이에서 써요."
+        }
+      }
+    ]
   },
   {
     "id": "jjang",

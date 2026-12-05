@@ -1,6 +1,9 @@
 {
  "_note": "Reader-facing site updates (newest first). Shown in the footer (latest one) and on /updates/. en + ko required; other languages optional (fall back to en). link = path without language prefix.",
  "items": [
+  {"date": "2026-12-05", "link": "learn/",
+   "en": "Save Korean words to learn: tap \"☆ Save word\" on the word of the day or any word page, then practise them as flashcards on My KChingu. Plus deeper guides for aegyo, jagiya, nunchi, jeong, aish and jinjja.",
+   "ko": "외울 단어를 담아 보세요. 오늘의 단어나 단어 페이지에서 \"☆ 단어 담기\"를 누르면 내 KChingu에서 카드로 복습할 수 있어요. 애교·자기야·눈치·정·아이씨·진짜 설명도 자세해졌어요."},
   {"date": "2026-12-05", "link": "me/#cart",
    "en": "Trip cart is easier to find: after you tap \"🧳 Add to trip cart\" on a travel guide, a link takes you to your cart, and home reminds you of it so you can plan the days.",
    "ko": "여행 장바구니를 찾기 쉬워졌어요. 여행 글에서 \"🧳 여행 장바구니에 담기\"를 누르면 장바구니로 가는 링크가 생기고, 홈에서도 바로 일정 짜기로 이어져요."},

@@ -22,11 +22,14 @@ const b0 = bdays.filter((b: any) => b.d === md);
 const next = bdays.find((b: any) => b.d > md) ?? bdays[0];
 ---
 <section class="today" aria-label={tx('Today on KChingu', '오늘의 KChingu')}>
-  <a class="tcard" data-word href={w0.u}>
-    <small>{tx('Korean word of the day', '오늘의 한국어')}</small>
-    <strong lang="ko">{w0.k}</strong>
-    <span><i>{w0.r}</i> · {w0.m}</span>
-  </a>
+  <div class="tword">
+    <a class="tcard" data-word href={w0.u}>
+      <small>{tx('Korean word of the day', '오늘의 한국어')}</small>
+      <strong lang="ko">{w0.k}</strong>
+      <span><i>{w0.r}</i> · {w0.m}</span>
+    </a>
+    <button type="button" class="tstudy" data-study={w0.id} data-on={tx('⭐ Saved', '⭐ 담음')} data-off={tx('☆ Save word', '☆ 단어 담기')} data-tip={tx('Saved words become flashcards on My KChingu', '담은 단어는 내 KChingu에서 카드로 복습해요')} aria-pressed="false">{tx('☆ Save word', '☆ 단어 담기')}</button>
+  </div>
   <a class="tcard" data-bday href={(b0[0] ?? next).u}>
     <small data-bl>{b0.length ? tx('Idol birthday today', '오늘 생일인 아이돌') : tx('Next idol birthday', '다음 아이돌 생일')}</small>
     <strong data-bn>{b0.length ? b0.map((b: any) => b.n).join(', ') : next.n}</strong>
@@ -40,12 +43,13 @@ const next = bdays.find((b: any) => b.d > md) ?? bdays[0];
   <script type="application/json" data-today set:html={JSON.stringify({ words, bdays, l: { today: tx('Idol birthday today', '오늘 생일인 아이돌'), next: tx('Next idol birthday', '다음 아이돌 생일') } })} />
 </section>
 <script>
+  import { hasStudy, toggleStudy, load } from '../lib/me-client';
   const box = document.querySelector<HTMLElement>('.today');
   const data = box && JSON.parse(box.querySelector('[data-today]')!.textContent || '{}');
   if (box && data.words?.length) {
     const now = new Date(); const day = Math.floor((now.getTime() - now.getTimezoneOffset() * 6e4) / 864e5);
     const w = data.words[day % data.words.length]; const a = box.querySelector<HTMLAnchorElement>('[data-word]')!;
-    a.href = w.u; a.querySelector('strong')!.textContent = w.k; a.querySelector('span')!.innerHTML = '';
+    a.href = w.u; box.querySelector<HTMLElement>('[data-study]')!.dataset.study = w.id; a.querySelector('strong')!.textContent = w.k; a.querySelector('span')!.innerHTML = '';
     const i = document.createElement('i'); i.textContent = w.r; a.querySelector('span')!.append(i, ` · ${w.m}`);
     const md = `${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`;
     const today = data.bdays.filter((b: any) => b.d === md); const next = data.bdays.find((b: any) => b.d > md) ?? data.bdays[0];
@@ -57,10 +61,21 @@ const next = bdays.find((b: any) => b.d > md) ?? bdays[0];
       b.querySelector('[data-bg]')!.textContent = today.length ? today.map((x: any) => x.g).join(', ') : `${next.g} · ${next.d.replace('-', '/')}`;
     }
   }
+  const sb = document.querySelector<HTMLButtonElement>('.today [data-study]');
+  if (sb) {
+    sb.title = sb.dataset.tip!;
+    const paint = () => { const id = sb.dataset.study!; const on = hasStudy(id) || load().words.includes(id); sb.setAttribute('aria-pressed', String(on)); sb.textContent = on ? sb.dataset.on! : sb.dataset.off!; };
+    paint(); window.addEventListener('kchingu-me', paint);
+    sb.addEventListener('click', () => { if (!load().words.includes(sb.dataset.study!)) toggleStudy(sb.dataset.study!); paint(); });
+  }
 </script>
 <style>
   .today { display:grid; grid-template-columns: repeat(3, 1fr); gap:10px; margin:16px 0 0; }
   .tcard { display:flex; flex-direction:column; gap:2px; padding:12px 16px; border:1px solid var(--line); border-radius:14px; background: var(--panel); color: var(--text); text-decoration:none; min-height:44px; }
+  .tword { position:relative; display:flex; }
+  .tword .tcard { flex:1; padding-right:120px; }
+  .tstudy { position:absolute; top:10px; right:10px; border:1.5px solid var(--line); background:#fff; color: var(--text); border-radius:999px; padding:6px 12px; font:inherit; font-size:.82rem; font-weight:700; cursor:pointer; min-height:36px; }
+  .tstudy[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color:#fff; }
   .tcard:hover { border-color: var(--accent); }
   .tcard small { color: var(--accent); font-weight:800; font-size:.75rem; letter-spacing:.03em; text-transform:uppercase; }
   .tcard strong { font-size:1.2rem; line-height:1.3; }

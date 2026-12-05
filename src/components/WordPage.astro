@@ -29,6 +29,7 @@ const jsonLd = w.faq?.length
   <h1>{title}</h1>
   <div class="main"><WordCard lang={lang} word={word} link={false} /></div>
   <button type="button" class="learned" data-word={word.id} data-on={lang !== 'ko' ? '✅ I know this word' : '✅ 외웠어요'} data-off={lang !== 'ko' ? '☐ Mark as learned' : '☐ 외웠어요 체크'} aria-pressed="false">{lang !== 'ko' ? '☐ Mark as learned' : '☐ 외웠어요 체크'}</button>
+  <button type="button" class="learned study" data-study={word.id} data-on={lang !== 'ko' ? '⭐ In my words to learn' : '⭐ 외울 단어에 담김'} data-off={lang !== 'ko' ? '☆ Save to my words to learn' : '☆ 외울 단어에 담기'} aria-pressed="false">{lang !== 'ko' ? '☆ Save to my words to learn' : '☆ 외울 단어에 담기'}</button>
   <p class="explain">{w.explanation[lang]}</p>
   {w.example && (
     <div class="example">
@@ -92,12 +93,19 @@ const jsonLd = w.faq?.length
   .faq details { border-bottom:1px solid var(--line); padding:10px 0; } .faq summary { cursor:pointer; font-weight:700; } .faq details p { margin:8px 0 0; }
   .grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap:12px; }
   .learned { margin:10px 0 0; border:1.5px solid var(--line); background:#fff; color:var(--text); border-radius:999px; padding:7px 15px; font:inherit; font-weight:700; cursor:pointer; }
-  .learned[aria-pressed="true"] { background:#1f9d55; border-color:#1f9d55; color:#fff; }
+  .study[hidden] { display:none; }
+  .study[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color:#fff; }
+  .learned:not(.study)[aria-pressed="true"] { background:#1f9d55; border-color:#1f9d55; color:#fff; }
 </style>
 
 <script>
-  import { hasWord, toggleWord } from '../lib/me-client';
-  const b = document.querySelector<HTMLButtonElement>('.learned');
+  import { hasWord, toggleWord, hasStudy, toggleStudy } from '../lib/me-client';
+  const sb = document.querySelector<HTMLButtonElement>('[data-study]');
+  if (sb) {
+    const paint = () => { const id = sb.dataset.study!; sb.hidden = hasWord(id); const on = hasStudy(id); sb.setAttribute('aria-pressed', String(on)); sb.textContent = on ? sb.dataset.on! : sb.dataset.off!; };
+    paint(); window.addEventListener('kchingu-me', paint); sb.addEventListener('click', () => { toggleStudy(sb.dataset.study!); paint(); });
+  }
+  const b = document.querySelector<HTMLButtonElement>('.learned:not(.study)');
   if (b) {
     const paint = () => { const on = hasWord(b.dataset.word!); b.setAttribute('aria-pressed', String(on)); b.textContent = on ? b.dataset.on! : b.dataset.off!; };
     paint(); window.addEventListener('kchingu-me', paint); b.addEventListener('click', () => { toggleWord(b.dataset.word!); paint(); });
