@@ -29,7 +29,7 @@ sources:
 
 | Member | Korean | Born | From |
 |---|---|---|---|
-| **Nayeon** | 나연 | 22 September 1995 | Korea |
+| **Nayeon** ([profile](/posts/who-is-twice-nayeon/)) | 나연 | 22 September 1995 | Korea |
 | **Jeongyeon** | 정연 | 1 November 1996 | Korea |
 | **Momo** | 모모 | 9 November 1996 | Japan |
 | **Sana** | 사나 | 29 December 1996 | Japan |

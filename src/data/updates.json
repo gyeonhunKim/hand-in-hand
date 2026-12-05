@@ -1,6 +1,9 @@
 {
  "_note": "Reader-facing site updates (newest first). Shown in the footer (latest one) and on /updates/. en + ko required; other languages optional (fall back to en). link = path without language prefix.",
  "items": [
+  {"date": "2026-12-05", "link": "posts/who-is-blackpink-rose/",
+   "en": "More profiles: BTS's Jimin, BLACKPINK's Rosé and TWICE's Nayeon, with photos.",
+   "ko": "프로필 추가: 지민, 로제, 나연을 사진과 함께 소개해요."},
   {"date": "2026-12-05", "link": "posts/who-are-blackpink/",
    "en": "New profiles with photos: BLACKPINK, TWICE, SEVENTEEN, BTS's V, Jennie and Lisa.",
    "ko": "새 프로필: 블랙핑크, 트와이스, 세븐틴, 뷔, 제니, 리사를 사진과 함께 소개해요."},

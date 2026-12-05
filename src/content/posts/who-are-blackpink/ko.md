@@ -31,7 +31,7 @@ sources:
 |---|---|---|
 | **지수** | 1995년 1월 3일 | 맏언니, 배우·솔로 가수 ([프로필](/posts/who-is-blackpink-jisoo/)) |
 | **제니** | 1996년 1월 16일 | 래퍼·보컬, 솔로 앨범 『Ruby』 ([프로필](/posts/who-is-blackpink-jennie/)) |
-| **로제** | 1997년 2월 11일 | 메인 보컬, 브루노 마스와 「APT.」 세계적 히트 |
+| **로제** | 1997년 2월 11일 | 메인 보컬, 브루노 마스와 「APT.」 세계적 히트 ([프로필](/posts/who-is-blackpink-rose/)) |
 | **리사** | 1997년 3월 27일 | 메인 댄서·막내, 태국 출신 ([프로필](/posts/who-is-blackpink-lisa/)) |
 
 <figure class="photo"><img src="/photos/cc-star-jisoo.webp" alt="지수" loading="lazy" /><figcaption>지수, 2022. 사진: Off the page / <a href="https://commons.wikimedia.org/wiki/File:Jisoo_in_2022.jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/" rel="nofollow">CC BY 4.0</a></figcaption></figure>

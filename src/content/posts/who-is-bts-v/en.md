@@ -56,6 +56,6 @@ V enlisted on **11 December 2023** and served in the Army's military police spec
 | 보라해 💜 | borahae | I purple you |
 | 태태 | taetae | Fans' nickname for him |
 
-Birthday cafés in Seoul: [K-pop birthday café guide](/posts/kpop-birthday-cafe-guide/). More BTS: [Who are BTS](/posts/who-are-bts/) · [Jung Kook](/posts/who-is-bts-jungkook/) · [BTS places in Korea](/posts/bts-places-in-korea-army-guide/)
+Birthday cafés in Seoul: [K-pop birthday café guide](/posts/kpop-birthday-cafe-guide/). More BTS: [Who are BTS](/posts/who-are-bts/) · [Jimin](/posts/who-is-bts-jimin/) · [Jung Kook](/posts/who-is-bts-jungkook/) · [BTS places in Korea](/posts/bts-places-in-korea-army-guide/)
 
 *Facts from official announcements and major outlets (see sources).*

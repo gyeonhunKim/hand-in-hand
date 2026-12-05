@@ -31,7 +31,7 @@ sources:
 |---|---|---|---|
 | **Jisoo** | 지수 | 3 January 1995 | Eldest; actress and solo singer ([profile](/posts/who-is-blackpink-jisoo/)) |
 | **Jennie** | 제니 | 16 January 1996 | Rapper and vocalist; solo album *Ruby* ([profile](/posts/who-is-blackpink-jennie/)) |
-| **Rosé** | 로제 | 11 February 1997 | Main vocalist; worldwide hit "APT." with Bruno Mars |
+| **Rosé** | 로제 | 11 February 1997 | Main vocalist; worldwide hit "APT." with Bruno Mars ([profile](/posts/who-is-blackpink-rose/)) |
 | **Lisa** | 리사 | 27 March 1997 | Main dancer, maknae, from Thailand ([profile](/posts/who-is-blackpink-lisa/)) |
 
 <figure class="photo"><img src="/photos/cc-star-jisoo.webp" alt="Jisoo" loading="lazy" /><figcaption>Jisoo, 2022. Photo: Off the page / <a href="https://commons.wikimedia.org/wiki/File:Jisoo_in_2022.jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/" rel="nofollow">CC BY 4.0</a></figcaption></figure>
