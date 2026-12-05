@@ -1,17 +1,48 @@
 ---
-title: "K-Pop Shopping in Seoul: Where to Buy Albums, Lightsticks & Photocards"
+title: "K-pop Shopping in Seoul (2026): Where to Buy Albums, Lightsticks & Photocards, Record Shops, Pop-ups and Prices"
 description: "A Korean's guide to K-pop shopping in Seoul: where to buy albums and lightsticks, agency stores and pop-ups, photocard trading, and the Korean fan words you need."
 category: travel
 sticker: tiger
 thumb: "앨범 · 굿즈"
 pubDate: 2026-12-01T10:26:00Z
-updatedDate: 2026-12-02T07:20:00Z
+updatedDate: 2026-12-05T10:10:00Z
+sources:
+  - { title: "Creatrip: where to buy albums and idol goods in Seoul", url: "https://creatrip.com/en/blog/13821" }
+  - { title: "HaniSeoul: albums, photocards and MD, how to shop efficiently", url: "https://www.haniseoul.com/travels/korea/kpop-merch-shopping" }
 ---
 For K-pop fans, Seoul is the mothership. Here's where to shop. 💿 👉 [Seoul K-pop places](/posts/seoul-kpop-places-guide/)
 
 ## Albums
 - **Big bookstores and record shops** (for example in Gangnam and around Jongno) have K-pop album sections, often with **pre-order benefits** (특전, *teukjeon*: extra photocards or posters).
 - Albums come in several **versions** (버전) with random photocards inside. Collectors buy more than one. 😅
+
+## Record shops to know
+
+| Shop | Area | Good for |
+|---|---|---|
+| **WITHMUU** (위드뮤) | Myeongdong, Hongdae and other branches | New albums, photocard benefits, fansign-entry albums |
+| **Music Korea** (뮤직코리아) | Hongdae area | Albums, posters, collectibles |
+| **Kyobo Hottracks** (핫트랙스) | Inside Kyobo bookstores (Gwanghwamun, Gangnam…) | Albums in a big bookstore, easy to combine with other shopping |
+| **Agency stores** | SM (Gangnam), HYBE (Yongsan), JYP and others | Official MD for each agency's artists |
+
+*Shops move and change hours often: check the shop's official account or map app before you go.*
+
+## Timing tips
+
+- **Release week** is busiest: popular versions and store benefits (특전) can sell out on day one. Check the comeback date and go on or right after release day.
+- **Fansign entry (팬싸 응모):** some record stores sell albums that count as entries for a fansign lottery. Rules differ by event and are announced in advance. How fansigns work: [K-pop fansign & fancall guide](/posts/kpop-fansign-fancall-guide/).
+- **Pop-ups** often run for only one or two weeks around a comeback, and the first weekend has the longest queues; weekday mornings are calmer.
+
+## A K-pop shopping day (example)
+
+| Time | Where |
+|---|---|
+| Morning | **Myeongdong**: record shop, then cosmetics shopping |
+| Lunch | Street food or a café |
+| Afternoon | **Seongsu**: pop-up stores |
+| Evening | **Hongdae**: record shops, photo booths, street performances (버스킹) |
+
+Tourists can often get VAT back on bigger purchases: [Korea tax refund guide](/posts/korea-tax-refund-shopping-guide/).
 
 ## Lightsticks (응원봉)
 Official lightsticks are sold at agency stores, concert venues (merch booths) and official online shops. Buy official: fakes don't connect to the concert Bluetooth system. 👉 [Concert guide](/posts/kpop-concert-etiquette-fanchant/) · [Lightsticks explained](/posts/kpop-lightstick-guide/)

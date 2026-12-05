@@ -5,7 +5,10 @@ category: travel
 sticker: tiger
 thumb: "앨범 · 굿즈"
 pubDate: 2026-12-01T10:26:00Z
-updatedDate: 2026-12-02T07:20:00Z
+updatedDate: 2026-12-05T10:10:00Z
+sources:
+  - { title: "Creatrip: where to buy albums and idol goods in Seoul", url: "https://creatrip.com/en/blog/13821" }
+  - { title: "HaniSeoul: albums, photocards and MD, how to shop efficiently", url: "https://www.haniseoul.com/travels/korea/kpop-merch-shopping" }
 ---
 
 K-pop 팬에게 서울은 성지예요. 외국인 팬 친구에게 이렇게 쇼핑 코스를 알려 주세요. 💿 👉 [서울 K-pop 명소](/ko/posts/seoul-kpop-places-guide/)
@@ -13,6 +16,27 @@ K-pop 팬에게 서울은 성지예요. 외국인 팬 친구에게 이렇게 쇼
 ## 앨범
 - **대형 서점과 음반 매장**(강남, 종로 일대 등)에 K-pop 앨범 코너가 있고, **특전**(포카나 포스터 같은 예약 구매 혜택)을 주는 경우가 많아요.
 - 앨범은 여러 **버전**으로 나오고 안에 랜덤 포카가 들어 있어요. 그래서 한 장으로 끝나지 않아요. 😅
+
+## 알아 두면 좋은 음반 매장
+
+| 매장 | 지역 | 특징 |
+|---|---|---|
+| **위드뮤** | 명동, 홍대 등 | 신보, 포카 특전, 팬싸 응모 앨범 |
+| **뮤직코리아** | 홍대 근처 | 앨범, 포스터, 수집품 |
+| **교보 핫트랙스** | 교보문고 안 (광화문, 강남 등) | 서점 쇼핑과 함께 |
+| **소속사 스토어** | SM(강남), HYBE(용산), JYP 등 | 공식 MD |
+
+*매장 위치와 영업시간은 자주 바뀌어요. 가기 전에 공식 계정이나 지도 앱으로 확인하세요.*
+
+## 타이밍 팁
+
+- **발매 주**가 가장 붐벼요. 인기 버전과 특전은 첫날 품절되기도 해요.
+- **팬싸 응모:** 일부 음반 매장은 팬사인회 응모 앨범을 판매해요. 이벤트마다 규칙이 달라요. → [팬사인회·영통팬싸 가이드](/ko/posts/kpop-fansign-fancall-guide/)
+- **팝업**은 컴백 전후 1\~2주만 열리는 경우가 많고, 첫 주말 줄이 가장 길어요.
+
+## K-pop 쇼핑 하루 코스 (예시)
+
+오전 **명동**(음반·화장품) → 점심 → 오후 **성수**(팝업) → 저녁 **홍대**(음반, 포토부스, 버스킹). 큰 금액은 외국인 택스 리펀드: [택스 리펀드 가이드](/ko/posts/korea-tax-refund-shopping-guide/)
 
 ## 응원봉
 공식 응원봉은 소속사 스토어, 콘서트장 MD 부스, 공식 온라인몰에서 사요. 꼭 **정품**으로 사세요. 가품은 콘서트 블루투스 연동이 안 돼요. 👉 [콘서트 가이드](/ko/posts/kpop-concert-etiquette-fanchant/) 👉 [응원봉 가이드](/ko/posts/kpop-lightstick-guide/)
