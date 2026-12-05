@@ -22,6 +22,8 @@ Daiso Korea sells almost everything for **₩1,000–5,000**. Here are my 20 fav
 8. **Hair clips and claw clips** in every colour
 9. **Sheet masks** in single packs
 
+More on the beauty aisle: 👉 [Daiso Korea beauty guide](/posts/daiso-korea-beauty-guide/)
+
 ## Kitchen & home
 10. **Korean metal chopsticks and long spoons** (수저 세트)
 11. **Small side-dish bowls** (반찬 그릇) for your Korean dinner at home

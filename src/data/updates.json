@@ -1,6 +1,9 @@
 {
  "_note": "Reader-facing site updates (newest first). Shown in the footer (latest one) and on /updates/. en + ko required; other languages optional (fall back to en). link = path without language prefix.",
  "items": [
+  {"date": "2026-12-05", "link": "posts/daiso-korea-beauty-guide/",
+   "en": "New: Daiso Korea beauty guide. Skincare and makeup under ₩5,000, the brands with Daiso-only lines, 2026's best sellers and how to find sold-out items.",
+   "ko": "새 글: 다이소 화장품 가이드. 5,000원 이하 스킨케어·메이크업, 다이소 전용 라인 브랜드, 2026 판매 1위, 품절템 찾는 법."},
   {"date": "2026-12-05", "link": "artist/",
    "en": "New: artist pages for 26 K-pop groups. Members and birthdays, upcoming concerts and events, a beginner's guide and member profiles on one page.",
    "ko": "새 기능: K-pop 26개 그룹 아티스트 페이지. 멤버 생일, 다가오는 콘서트·이벤트, 입문 가이드, 멤버 프로필을 한 페이지에."},

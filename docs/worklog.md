@@ -42,6 +42,7 @@ Whoever picks up lane A next: start here. Owner talks in Korean, wants short ans
   - who-are-stray-kids enriched (members table with birthdays, timeline, songs, 2027 Europe stadiums, FAQ, 4 photos). Rosé: cc-rose-2022 added; cc-rose-lisa-2019-amsterdam still PENDING-FIG.
   - New post kpop-agencies-explained (EN+KO): big four agencies, idol system, global groups (NiziU, GIRLSET, &TEAM, KATSEYE, Santos Bravos). Neutral, no business disputes or lawsuits.
 - Done (A, 12-05): artist hub pages `/artist/` + `/artist/<id>/` (en, ko) for 26 groups: `src/lib/artists.ts`, `ArtistPage.astro`, `ArtistIndex.astro`, full lineups with birthdays in `src/data/artist-members.json` (12 groups), concerts/events from concerts.json + kpop-korea-live.json, member profile links; PostPage links group posts to their hub.
+- Done (A, 12-05): beauty post daiso-korea-beauty-guide (en+ko): price cap, Daiso-only lines table, 2026 H1 Daiso Mall #1 (VT PDRN toner), Daiso vs Olive Young, stock app, Konkuk beauty-only store, tax refund/liquids/customs, budget baskets, FAQ. Sourced from Korean press, no invented reviews. Linked from olive-young-must-buys and daiso-korea-best-items.
 - **Next ideas (not started):**
   - Add a "follow this idol in Korea" box to profiles, linking to `/idol-trips/` and venues.
   - Next profiles: Jimin, Han, Haechan, An Yujin, Mingyu (verify birthdays, sources, lawsuit-safe).

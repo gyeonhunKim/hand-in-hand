@@ -88,6 +88,7 @@ Remember: the tax refund makes the medium basket noticeably cheaper.
 - [What to buy in Korea](/posts/what-to-buy-in-korea/)
 - [Korean pharmacy must-buys](/posts/korean-pharmacy-must-buys/)
 - [Daiso Korea: best items](/posts/daiso-korea-best-items/)
+- [Daiso Korea: beauty guide (skincare & makeup under ₩5,000)](/posts/daiso-korea-beauty-guide/)
 
 <div class="kcorner">
 

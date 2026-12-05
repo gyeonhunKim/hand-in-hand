@@ -88,6 +88,7 @@ sources:
 - [한국에서 사 갈 것](/ko/posts/what-to-buy-in-korea/)
 - [한국 약국 필수템](/ko/posts/korean-pharmacy-must-buys/)
 - [다이소 꿀템](/ko/posts/daiso-korea-best-items/)
+- [다이소 화장품 가이드](/ko/posts/daiso-korea-beauty-guide/)
 
 <div class="kcorner">
 
