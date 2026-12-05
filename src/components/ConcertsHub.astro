@@ -1,0 +1,44 @@
+---
+// /concerts/: everything for a K-pop concert trip on one page (schedules, tickets, venues & hotels, at the show).
+import Base from '../layouts/Base.astro';
+import PostCard from './PostCard.astro';
+import { href, type Lang } from '../i18n/ui';
+import { mk } from '../i18n/tr';
+import { listPosts, postSlug } from '../lib/posts';
+interface Props { lang: Lang }
+const { lang } = Astro.props; const tx = mk(lang);
+const SECTIONS: { icon: string; en: string; ko: string; slugs: string[] }[] = [
+  { icon: '📅', en: 'Concert schedules', ko: '콘서트 일정', slugs: ['kpop-concerts-seoul-2027-schedule', 'kpop-concerts-europe-2027', 'kpop-concerts-usa-2027', 'kpop-concerts-southeast-asia-2027', 'kpop-year-end-award-shows-2026', 'aespa-europe-tour-2027-where-to-stay'] },
+  { icon: '🎟️', en: 'Getting tickets', ko: '티켓 예매', slugs: ['how-to-buy-kpop-concert-tickets-korea', 'kpop-fansign-fancall-guide'] },
+  { icon: '🏨', en: 'Venues & where to stay', ko: '공연장과 숙소', slugs: ['seoul-kpop-concert-venues-where-to-stay', 'kpop-fan-trip-seoul-3-days', 'seoul-kpop-places-guide'] },
+  { icon: '💡', en: 'At the concert', ko: '공연장에서', slugs: ['kpop-concert-etiquette-fanchant', 'kpop-lightstick-guide', 'top5-kpop-fan-words', 'kpop-fandom-names-list'] },
+];
+const posts = await listPosts(lang);
+const bySlug = new Map(posts.map((p) => [postSlug(p.id), p]));
+const title = tx('K-pop Concerts: Schedules, Tickets, Venues & Hotels', 'K-pop 콘서트: 일정, 예매, 공연장, 숙소');
+const lead = tx('Everything for a K-pop concert trip in one place, from a Korean: which shows are coming, how to get tickets as a foreigner, how to reach the venue and where to stay.', 'K-pop 콘서트 여행에 필요한 걸 한곳에 모았어요. 어떤 공연이 있는지, 외국인은 어떻게 예매하는지, 공연장 가는 법과 숙소까지.');
+const seen = new Set<string>();
+---
+<Base lang={lang} title={title} description={lead} altPath="concerts/">
+  <section class="chero">
+    <h1>🎤 {title}</h1>
+    <p>{lead}</p>
+    <a class="cta" href={href(lang, 'posts/kpop-concerts-seoul-2027-schedule/')}>{tx('Seoul concert schedule 2027 →', '2027 서울 콘서트 일정 보기 →')}</a>
+  </section>
+  {SECTIONS.map((s) => {
+    const items = s.slugs.map((slug) => bySlug.get(slug)).filter(Boolean);
+    return items.length > 0 && (
+      <section class="csec">
+        <h2>{s.icon} {tx(s.en, s.ko)}</h2>
+        <div class="grid">{items.map((p) => <PostCard lang={lang} post={p} seen={seen} />)}</div>
+      </section>
+    );
+  })}
+</Base>
+<style>
+  .chero { margin:28px 0 8px; padding:0 0 18px; border-bottom:1px solid var(--line); }
+  .chero h1 { margin:0 0 6px; } .chero p { margin:0 0 14px; color:var(--muted); font-size:1.05rem; max-width:720px; }
+  .cta { display:inline-block; background:var(--accent); color:#fff; padding:10px 16px; border-radius:999px; font-weight:700; text-decoration:none; }
+  .csec { margin:28px 0; } .csec h2 { margin:0 0 12px; font-size:1.25rem; }
+  .grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap:16px; }
+</style>

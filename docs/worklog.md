@@ -61,6 +61,7 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - 'What the subtitles missed' episode posts (need the owner's 3–5 scene notes per episode)
 
 ## Done
+- 12-05 A (owner: concert traffic is high, own this topic): /concerts/ hub (ConcertsHub.astro, en/ko/extra langs; footer + K-Culture topic link) + post kpop-concerts-seoul-2027-schedule (Dec–Feb Seoul shows, verified from Weverse/news; KEEP UPDATED as shows are announced). Spanish full translation done (308).
 - 12-05 A: Spanish (es) re-enabled: dict/es.json, extra-ui es completed, components, places, Caddy retired rule no longer catches es, translate_posts NAMES+es. Full es translation run via batch.
 - 12-05 A: FIX: deploy/setup.sh Caddy still 301-redirected /hu/ and /id/ to English (old 'retired' rule) — removed hu|id; live hu/id never worked before this. Sitemap hreflang now includes ja/id/de/hu. Language menu: en, ko, ja, id, de, hu.
 - 12-05 A: Full translation run (batch, Sonnet 5.5): all 308 posts now in ja/id/hu/de (1,105 translations, 0 errors). Post-checks: links ok, unescaped ~ fixed (7 ja), 'Koreanerin bzw.' fixed. Language menu now alphabetical by endonym.
