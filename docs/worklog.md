@@ -224,3 +224,4 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - 2026-12-05 A: Expanded drinking etiquette, shopping phrases, texting abbreviations, street food, congratulations, convenience store (en+ko).
 - 2026-12-05 A: Expanded winter words, Oxford dictionary Korean words (full 26 list), office slang (en+ko).
 - 2026-12-05 A: New post no-prepare-most-watched-episodes (차쥐뿔 TOP 7 by views + title puns); explainer links to it + S4 Ningning info.
+- 2026-12-05 A: New post spotify-wrapped-2026-kpop-artists (top 20, clean layout: no boxes, links at end).
