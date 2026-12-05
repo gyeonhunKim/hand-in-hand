@@ -26,6 +26,10 @@ pubDate: 2026-12-01T05:20:00Z
 | **작가 / 연출** | 박지은 / 이정효 |
 | **출연** | 현빈, 손예진, 서지혜, 김정현 |
 
+<figure class="photo"><img src="/photos/cc-star-hyun-bin.webp" alt="현빈 (리정혁 역)" loading="eager" /><figcaption>현빈 (리정혁 역), 2024. 사진: K-POPIT 케이팝잇 / <a href="https://commons.wikimedia.org/wiki/File:20240620_Hyun_Bin_(현빈)_03.jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>
+
+<figure class="photo"><img src="/photos/cc-star-son-ye-jin.webp" alt="손예진 (윤세리 역)" loading="lazy" /><figcaption>손예진 (윤세리 역), 2024. 사진: 티비텐 / <a href="https://commons.wikimedia.org/wiki/File:Son_Ye-jin_손예진_2024_02.jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>
+
 ## 신드롬이 된 이유
 - 마지막 회 시청률 약 **21.7%**, 당시 **tvN 역대 최고**.
 - 팬데믹 직전 넷플릭스에 올라가 전 세계 많은 사람의 "첫 K-드라마"가 됐어요.

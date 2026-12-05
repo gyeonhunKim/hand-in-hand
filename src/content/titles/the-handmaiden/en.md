@@ -21,6 +21,8 @@ It's gorgeous to look at: every room, dress and garden is a painting.
 **Watch it if:** you love twists, period dramas and stylish films.
 **Note:** it has explicit sexual scenes and some violence. Not one to watch with your parents. 😅
 
+<figure class="photo"><img src="/photos/cc-star-kim-tae-ri.webp" alt="Kim Tae-ri, who plays Sook-hee" loading="eager" /><figcaption>Kim Tae-ri, who plays Sook-hee, 2024. Photo: K-POPIT 케이팝잇 / <a href="https://commons.wikimedia.org/wiki/File:Kim_Tae-ri_PRADA_BEAUTY_Photo_call_August_2024.png" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>
+
 ## What the subtitles miss
 - Characters switch between **Korean and Japanese**. In many subtitles, the colours or styles show which language is used, but the meaning is bigger: who speaks Japanese shows power, class and who is pretending to be someone else.
 - Sook-hee's Korean is rough and street-smart, very funny for Korean speakers.

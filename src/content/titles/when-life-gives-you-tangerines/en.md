@@ -24,6 +24,10 @@ It's not a twisty drama. It's simply **life**: small joys, big losses, and paren
 ## What the title means
 **폭싹 속았수다** (*poksak sogatsuda*) is **Jeju dialect**. It doesn't mean "you got fooled" (as it sounds to mainland Koreans!). It means **"You've worked so hard"**: a thank-you for a whole life of effort. Even many Koreans needed subtitles for the Jeju dialect.
 
+<figure class="photo"><img src="/photos/cc-star-iu.webp" alt="IU, who plays young Ae-sun" loading="eager" /><figcaption>IU, who plays young Ae-sun, 2023. Photo: 월아조운's / <a href="https://commons.wikimedia.org/wiki/File:230428_백상예술대상_IU_(5).jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/" rel="nofollow">CC BY 4.0</a></figcaption></figure>
+
+<figure class="photo"><img src="/photos/cc-star-park-bo-gum.webp" alt="Park Bo-gum, who plays young Gwan-sik" loading="lazy" /><figcaption>Park Bo-gum, who plays young Gwan-sik, 2024. Photo: K-POPIT 케이팝잇 티비텐 / <a href="https://commons.wikimedia.org/wiki/File:Park_Bo-gum_November_28_2024_Celine_event.png" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>
+
 ## Jeju details
 - **귤** (*gyul*, tangerines), the island's famous fruit, hence the English title.
 - **해녀** (*haenyeo*): Jeju's women divers who free-dive for seafood. Ae-sun's mother is one.

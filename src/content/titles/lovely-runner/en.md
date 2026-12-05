@@ -23,6 +23,8 @@ It's funny, sweet, a little sad, and very addictive. The fan-and-idol story make
 ## The OST
 **"소나기" (Sudden Shower)**, sung by the fictional band Eclipse, topped real Korean music charts. Koreans were singing a song from a drama band. 🎤
 
+<figure class="photo"><img src="/photos/cc-star-byeon-woo-seok.webp" alt="Byeon Woo-seok, who plays Ryu Sun-jae" loading="eager" /><figcaption>Byeon Woo-seok, who plays Ryu Sun-jae, 2025. Photo: K-POPIT 케이팝잇 TV10 / <a href="https://commons.wikimedia.org/wiki/File:250605_Byeon_Woo_Seok_(변우석).jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>
+
 ## Korean words from the drama
 - **최애** (*choeae*): your favourite (bias)
 - **덕질** (*deokjil*): fan life

@@ -30,6 +30,10 @@ Writer **Kim Eun-sook** mixes fantasy, romance, comedy and sadness, and the gobl
 | **Writer / director** | Kim Eun-sook / Lee Eung-bok |
 | **Cast** | Gong Yoo, Kim Go-eun, Lee Dong-wook, Yoo In-na, Yook Sung-jae |
 
+<figure class="photo"><img src="/photos/cc-star-gong-yoo.webp" alt="Gong Yoo, who plays Kim Shin" loading="eager" /><figcaption>Gong Yoo, who plays Kim Shin, 2021. Photo: Marie Claire Korea / <a href="https://commons.wikimedia.org/wiki/File:Gong_Yoo_in_2021_-_2.png" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>
+
+<figure class="photo"><img src="/photos/cc-star-kim-go-eun.webp" alt="Kim Go-eun, who plays Ji Eun-tak" loading="lazy" /><figcaption>Kim Go-eun, who plays Ji Eun-tak, 2024. Photo: John Sears / <a href="https://commons.wikimedia.org/wiki/File:Kim_Go-eun_at_the_2024_Toronto_International_Film_Festival_(cropped).jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="nofollow">CC BY-SA 4.0</a></figcaption></figure>
+
 ## Why Koreans love it
 - It was one of the biggest **cable** hits of its time in Korea: the finale reached about 20% ratings, huge for a cable channel then.
 - The title has a pun: **神** (*sin*, god) replaces the last syllable of 찬란하**신**, "great". Koreans noticed right away.

@@ -30,5 +30,7 @@ The first half is very scary; the second half goes in a different direction that
 | 풍수 | feng shui / geomancy |
 | 명당 | a lucky burial place |
 
+<figure class="photo"><img src="/photos/cc-star-kim-go-eun.webp" alt="Kim Go-eun, who plays the shaman Hwa-rim" loading="eager" /><figcaption>Kim Go-eun, who plays the shaman Hwa-rim, 2024. Photo: John Sears / <a href="https://commons.wikimedia.org/wiki/File:Kim_Go-eun_at_the_2024_Toronto_International_Film_Festival_(cropped).jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="nofollow">CC BY-SA 4.0</a></figcaption></figure>
+
 ## What foreigners miss
 Many Koreans still take **명당** and ancestors' graves very seriously. Moving a grave is a big family event. There are also hidden references to Korean history that Koreans spotted immediately (character names, number plates). Look them up after watching!

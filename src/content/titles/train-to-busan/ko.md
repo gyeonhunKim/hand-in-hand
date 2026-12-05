@@ -24,6 +24,8 @@ pubDate: 2026-12-01T05:11:00Z
 | **감독** | 연상호 |
 | **출연** | 공유, 정유미, 마동석, 김수안, 최우식, 안소희, 김의성 |
 
+<figure class="photo"><img src="/photos/cc-star-gong-yoo.webp" alt="공유 (석우 역)" loading="eager" /><figcaption>공유 (석우 역), 2021. 사진: Marie Claire Korea / <a href="https://commons.wikimedia.org/wiki/File:Gong_Yoo_in_2021_-_2.png" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>
+
 ## 지금 봐도 재밌는 이유
 - **좁은 기차 안의 빠른 좀비.** 통로, 객차 사이 문, 믿을 수 없는 정차역.
 - **인물 하나하나가 선택.** 나누는 법을 배우는 아빠, 지키는 남편, 남을 밀어내는 상무. 보고 나서 이야기할 거리가 많아요.

@@ -30,6 +30,10 @@ pubDate: 2026-12-03T08:30:00Z
 | **작가 / 연출** | 김은숙 / 이응복 |
 | **출연** | 공유, 김고은, 이동욱, 유인나, 육성재 |
 
+<figure class="photo"><img src="/photos/cc-star-gong-yoo.webp" alt="공유 (김신 역)" loading="eager" /><figcaption>공유 (김신 역), 2021. 사진: Marie Claire Korea / <a href="https://commons.wikimedia.org/wiki/File:Gong_Yoo_in_2021_-_2.png" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>
+
+<figure class="photo"><img src="/photos/cc-star-kim-go-eun.webp" alt="김고은 (지은탁 역)" loading="lazy" /><figcaption>김고은 (지은탁 역), 2024. 사진: John Sears / <a href="https://commons.wikimedia.org/wiki/File:Kim_Go-eun_at_the_2024_Toronto_International_Film_Festival_(cropped).jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="nofollow">CC BY-SA 4.0</a></figcaption></figure>
+
 ## 한국 사람들이 사랑하는 이유
 - 당시 케이블 드라마로는 손꼽히는 히트작. 마지막 회 시청률이 20% 안팎이었어요.
 - 제목의 말장난: 찬란하**신**의 '신'을 **神**으로. 외국인 친구에게 설명해 주면 다들 좋아해요.

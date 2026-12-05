@@ -26,5 +26,7 @@ Its final episode reached about 24.9% ratings, the **highest ever for a tvN dram
 - **용두리** (*Yongdu-ri*), the fictional village: the loud **시골** (countryside) family is a very Korean type: they shout, they gossip, and they love you to death.
 - **재벌** (*jaebeol*, chaebol): Korea's family-run business empires. The drama exaggerates, but Koreans recognise the inheritance fights.
 
+<figure class="photo"><img src="/photos/cc-star-kim-ji-won.webp" alt="Kim Ji-won, who plays Hong Hae-in" loading="eager" /><figcaption>Kim Ji-won, who plays Hong Hae-in, 2025. Photo: K-POPIT 케이팝잇 / <a href="https://commons.wikimedia.org/wiki/File:김지원_(Kim_Ji_Won)_불가리_스튜디오_포토콜_2025.png" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>
+
 ## Where to watch
 In many countries it streams on **Netflix**. Check your country.

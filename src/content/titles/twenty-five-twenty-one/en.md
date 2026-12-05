@@ -24,6 +24,8 @@ It's about youth, friendship and ambition more than romance. Kim Tae-ri, in her 
 - **IMF 사태** (*IMF satae*, the 1997–98 financial crisis): a national trauma in Korea. Families lost businesses and homes; people donated their gold to help the country.
 - 90s Korea: pagers (**삐삐**), PC chat rooms and comic book cafés.
 
+<figure class="photo"><img src="/photos/cc-star-kim-tae-ri.webp" alt="Kim Tae-ri, who plays Na Hee-do" loading="eager" /><figcaption>Kim Tae-ri, who plays Na Hee-do, 2024. Photo: K-POPIT 케이팝잇 / <a href="https://commons.wikimedia.org/wiki/File:Kim_Tae-ri_PRADA_BEAUTY_Photo_call_August_2024.png" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>
+
 ## Korean words
 - **펜싱** (*pensing*): fencing
 - **청춘** (*cheongchun*): youth, the springtime of life

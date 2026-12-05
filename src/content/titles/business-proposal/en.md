@@ -23,6 +23,8 @@ It's based on a popular web novel/webtoon and it knows exactly what it is: a **c
 ## Korean culture: 맞선 (matseon)
 **맞선** is a formal blind date, often arranged by parents to find a marriage partner. **소개팅** (*sogaeting*) is the casual blind date friends set up. The title **사내맞선** means "an in-office matseon".
 
+<figure class="photo"><img src="/photos/cc-star-ahn-hyo-seop.webp" alt="Ahn Hyo-seop, who plays Kang Tae-moo" loading="eager" /><figcaption>Ahn Hyo-seop, who plays Kang Tae-moo, 2024. Photo: K-POPIT 케이팝잇 / <a href="https://commons.wikimedia.org/wiki/File:20240514_Ahn_Hyo-seop_안효섭_03.jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>
+
 ## Words you'll hear
 - **사장님** (*sajangnim*): CEO / boss
 - **비서** (*biseo*): secretary

@@ -17,6 +17,8 @@ pubDate: 2026-12-19T05:30:00Z
 
 로맨스보다 청춘, 우정, 꿈. 매회가 여름날의 추억 같아요. 결말은 한국에서도 의견이 크게 갈렸어요.
 
+<figure class="photo"><img src="/photos/cc-star-kim-tae-ri.webp" alt="김태리 (나희도 역)" loading="eager" /><figcaption>김태리 (나희도 역), 2024. 사진: K-POPIT 케이팝잇 / <a href="https://commons.wikimedia.org/wiki/File:Kim_Tae-ri_PRADA_BEAUTY_Photo_call_August_2024.png" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>
+
 ## 외국인 친구에게 설명해 줄 것
 - **IMF 사태**와 금 모으기 운동.
 - 90년대: **삐삐**, PC 통신, 만화방.

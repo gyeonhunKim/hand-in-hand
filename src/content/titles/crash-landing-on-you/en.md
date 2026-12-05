@@ -31,6 +31,10 @@ Bonus: the two leads **married in real life in 2022**. Koreans went crazy.
 | **Writer / director** | Park Ji-eun / Lee Jeong-hyo |
 | **Cast** | Hyun Bin, Son Ye-jin, Seo Ji-hye, Kim Jung-hyun |
 
+<figure class="photo"><img src="/photos/cc-star-hyun-bin.webp" alt="Hyun Bin, who plays Ri Jeong-hyeok" loading="eager" /><figcaption>Hyun Bin, who plays Ri Jeong-hyeok, 2024. Photo: K-POPIT 케이팝잇 / <a href="https://commons.wikimedia.org/wiki/File:20240620_Hyun_Bin_(현빈)_03.jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>
+
+<figure class="photo"><img src="/photos/cc-star-son-ye-jin.webp" alt="Son Ye-jin, who plays Yoon Se-ri" loading="lazy" /><figcaption>Son Ye-jin, who plays Yoon Se-ri, 2024. Photo: 티비텐 / <a href="https://commons.wikimedia.org/wiki/File:Son_Ye-jin_손예진_2024_02.jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>
+
 ## Why it became a phenomenon
 - The finale reached about **21.7%** ratings, at the time the **highest ever for tvN**.
 - It came out just before the pandemic, and on Netflix it became the "first K-drama" for a huge number of people around the world.

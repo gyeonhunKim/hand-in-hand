@@ -22,6 +22,8 @@ Like the other "Reply" dramas (응답하라 1997, 1994), there's a mystery runni
 **Watch it if:** you love slow, funny, emotional family stories.
 **Skip it if:** you need plot and speed.
 
+<figure class="photo"><img src="/photos/cc-star-park-bo-gum.webp" alt="Park Bo-gum, who plays Choi Taek" loading="eager" /><figcaption>Park Bo-gum, who plays Choi Taek, 2024. Photo: K-POPIT 케이팝잇 티비텐 / <a href="https://commons.wikimedia.org/wiki/File:Park_Bo-gum_November_28_2024_Celine_event.png" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>
+
 ## What only Koreans notice
 - The **1988 Seoul Olympics** atmosphere, old TV ads, songs and fashion. Every Korean over 40 cries from nostalgia.
 - **Sharing side dishes** with the neighbours before dinner: kids run from house to house with plates. That was real life.

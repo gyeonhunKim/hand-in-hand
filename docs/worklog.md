@@ -37,6 +37,7 @@ Whoever picks up lane A next: start here. Owner talks in Korean, wants short ans
   - `handEdited: true` in a translation's frontmatter stops translate_posts.py from overwriting it (used for the owner's Indonesia note in id posts).
   - Mid-article image in 182 posts (all langs): own `art-*` illustrations (6 new in make_art.py), KTO Type 1, `kc-*`; script logic in commit msg.
   - kpop-concerts-europe-2027 (top search page): + ENHYPEN, BABYMONSTER (announced 12-03, sale 12-09), Stray Kids stadiums; venue transport, city index, CEE section, 6 CC group photos; ja/id/hu/de/es got a "new" section; concerts.json +15 rows. Re-check TXT venues and BTS Europe news.
+  - Lead-actor CC photos (`cc-star-*`, credited) in 11 title reviews (Goblin, CLOY, Business Proposal, Queen of Tears, Lovely Runner, 2521, Tangerines, Train to Busan, Exhuma, Handmaiden, Reply 1988). Other 20 reviews: actor photos being searched on Commons.
 - **Next ideas (not started):**
   - Add a "follow this idol in Korea" box to profiles, linking to `/idol-trips/` and venues.
   - Next profiles: Jimin, Han, Haechan, An Yujin, Mingyu (verify birthdays, sources, lawsuit-safe).

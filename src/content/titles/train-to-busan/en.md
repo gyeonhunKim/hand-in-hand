@@ -30,6 +30,8 @@ What makes it special is the heart. It's a story about selfishness vs. sacrifice
 | **Director** | Yeon Sang-ho |
 | **Cast** | Gong Yoo, Jung Yu-mi, Ma Dong-seok, Kim Su-an, Choi Woo-shik, Ahn So-hee, Kim Eui-sung |
 
+<figure class="photo"><img src="/photos/cc-star-gong-yoo.webp" alt="Gong Yoo, who plays Seok-woo" loading="eager" /><figcaption>Gong Yoo, who plays Seok-woo, 2021. Photo: Marie Claire Korea / <a href="https://commons.wikimedia.org/wiki/File:Gong_Yoo_in_2021_-_2.png" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>
+
 ## Why it still works
 - **Fast zombies in a tube.** The train is the perfect trap: narrow aisles, doors between carriages, stations you can't trust.
 - **Every character is a choice.** The dad who learns to share, the husband who protects, the businessman who pushes others out. You'll argue about them after.

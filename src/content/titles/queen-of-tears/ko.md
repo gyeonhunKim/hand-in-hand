@@ -17,6 +17,8 @@ pubDate: 2026-12-04T05:30:00Z
 
 **박지은** 작가(사랑의 불시착) 특유의 큰 감정, 많은 코미디, 조금 정신없는 전개. 재벌가 vs 용두리 가족의 대비가 최고. 최종회 시청률 약 24.9%로 당시 **tvN 역대 최고**.
 
+<figure class="photo"><img src="/photos/cc-star-kim-ji-won.webp" alt="김지원 (홍해인 역)" loading="eager" /><figcaption>김지원 (홍해인 역), 2025. 사진: K-POPIT 케이팝잇 / <a href="https://commons.wikimedia.org/wiki/File:김지원_(Kim_Ji_Won)_불가리_스튜디오_포토콜_2025.png" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>
+
 ## 외국인 친구에게 설명해 줄 것
 - **용두리**의 시끄럽고 정 많은 시골 가족.
 - **재벌**이라는 단어와 한국식 상속 싸움.

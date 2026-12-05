@@ -17,6 +17,8 @@ pubDate: 2026-12-10T05:30:00Z
 
 웹소설·웹툰 원작, 로코 클리셰를 알고 즐기는 드라마. **12부작**이라 정주행하기 좋아요. 서브 커플도 꿀잼.
 
+<figure class="photo"><img src="/photos/cc-star-ahn-hyo-seop.webp" alt="안효섭 (강태무 역)" loading="eager" /><figcaption>안효섭 (강태무 역), 2024. 사진: K-POPIT 케이팝잇 / <a href="https://commons.wikimedia.org/wiki/File:20240514_Ahn_Hyo-seop_안효섭_03.jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>
+
 ## 외국인 친구에게 설명해 줄 것
 - **맞선** vs **소개팅**의 차이.
 - 단어: **사장님, 비서, 사내 연애**.
