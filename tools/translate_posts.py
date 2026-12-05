@@ -41,6 +41,7 @@ Rules:
 - Keep escaped tildes exactly as written (\\~). Never turn them into ~.
 - Keep names of people, groups, shows and songs as they are officially written; titles of shows may use the
   official {lang} title if one exists, otherwise keep the English title.
+- The writer is simply "a Korean": in languages with grammatical gender use the plain form (German "ein Koreaner"), never "Koreanerin bzw. Koreaner" or slashes.
 - Do not add or remove information, opinions or facts. Prices, dates, addresses and numbers stay the same.
 - "Ad · Affiliate link" style labels must still clearly say they are ads/affiliate links.
 {notes}

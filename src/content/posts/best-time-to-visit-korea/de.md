@@ -1,6 +1,6 @@
 ---
 title: "Die beste Reisezeit für Korea: Monat für Monat (Kirschblüte, Herbstlaub, Schnee)"
-description: "Wann ist die beste Reisezeit für Korea? Eine Koreanerin bzw. ein Koreaner geht Monat für Monat durch: Temperaturen, Kirschblüte, Feinstaub, Regenzeit, Herbstlaub, Winter, die Feiertage, die du 2027 meiden solltest, Festivals und welcher Monat zu welcher Reise passt."
+description: "Wann ist die beste Reisezeit für Korea? Ein Koreaner geht Monat für Monat durch: Temperaturen, Kirschblüte, Feinstaub, Regenzeit, Herbstlaub, Winter, die Feiertage, die du 2027 meiden solltest, Festivals und welcher Monat zu welcher Reise passt."
 category: travel
 sticker: flag
 thumb: "봄 · 가을"
