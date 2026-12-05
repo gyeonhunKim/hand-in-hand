@@ -1,0 +1,60 @@
+---
+title: "Who Is BTS's Jung Kook (Jeon Jung-kook)? Profile, Birthday 1 September, Solo Hits (Seven, GOLDEN) & BTS 2026"
+description: "BTS's Jung Kook (정국, Jeon Jung-kook) explained by a Korean: profile, birthday (1 September), why he's the 'golden maknae', his solo album GOLDEN and US No. 1 \"Seven\", military service, BTS's 2026 album ARIRANG and world tour, and Korean fan phrases."
+category: idols
+sticker: cat/party
+pubDate: 2026-12-05T10:30:00Z
+words: ["maknae", "choeae", "saranghae"]
+sources:
+  - { title: "Wikipedia: Jungkook", url: "https://en.wikipedia.org/wiki/Jungkook" }
+  - { title: "Rolling Stone: BTS unveil comeback world tour dates", url: "https://www.rollingstone.com/music/music-news/bts-2026-comeback-stadium-tour-1235498726/" }
+  - { title: "Soompi: Spotify Wrapped 2026 most-streamed K-pop artists", url: "https://www.soompi.com/article/1893742wpp/spotify-wrapped-2026-reveals-most-streamed-k-pop-artists-songs-and-albums-of-the-year" }
+  - { title: "CNET Korea: BTS the only artist in the top 5 of three Spotify categories", url: "https://www.cnet.co.kr/view/?no=20261204175513" }
+---
+
+**Jung Kook** (정국), real name **Jeon Jung-kook** (전정국), is BTS's youngest member and one of the most successful solo singers K-pop has ever had. Here's the profile, from a Korean.
+
+## The quick profile
+
+| | |
+|---|---|
+| **Name** | Jeon Jung-kook (전정국), stage name Jung Kook (정국) |
+| **Born** | 1 September 1997, Busan |
+| **Group** | BTS (방탄소년단), BIGHIT MUSIC: main vocalist, youngest member |
+| **Debut** | 13 June 2013 |
+| **Fandom** | ARMY (아미) |
+
+## The "golden maknae"
+
+**막내** (*maknae*) means the youngest member, and fans call him the **황금막내** (*hwanggeum maknae*), "golden maknae", because he seems good at everything: singing, dancing, sports, drawing. More on the word: [maknae](/learn/maknae/).
+
+## His solo career
+
+| Year | Release | Note |
+|---|---|---|
+| 2023 | **"Seven"** (feat. Latto) | Debuted at **No. 1 on the US Billboard Hot 100** |
+| 2023 | **GOLDEN** (album) | His first solo album, with "Standing Next to You" |
+
+In **Spotify Wrapped 2026** he was the **10th** most-streamed K-pop artist worldwide as a soloist: [full top 20](/posts/spotify-wrapped-2026-kpop-artists/).
+
+## Military service
+
+He enlisted in December 2023 and was discharged in **June 2025**, along with fellow member Jimin.
+
+## BTS in 2026
+
+- BTS released **ARIRANG**, their first full-group album in years, in spring 2026. In Spotify Wrapped 2026 it was the **world's 2nd most-streamed album**, and the title song **"SWIM"** the 5th most-streamed song.
+- BTS were the **No. 1 K-pop artist** on Spotify for the third year in a row and **5th among all artists worldwide**.
+- The **ARIRANG world tour** runs through 2026 into 2027: [K-pop concert calendar](/concerts/).
+
+## Birthday: 1 September
+
+| Korean | Romanisation | Meaning |
+|---|---|---|
+| 정국아 생일 축하해! | Jeongguk-a saengil chukahae! | Happy birthday, Jung Kook! |
+| 황금막내 | hwanggeum maknae | golden maknae |
+| 정국 사랑해! | Jeongguk saranghae! | I love you, Jung Kook! |
+
+Birthday cafés in Seoul: [K-pop birthday café guide](/posts/kpop-birthday-cafe-guide/). More BTS: [Who are BTS](/posts/who-are-bts/)
+
+*Facts from official announcements and major outlets (see sources).*

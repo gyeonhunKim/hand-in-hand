@@ -229,3 +229,4 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - 2026-12-05 A: New /kpop-korea-now/ (all langs): Korea K-pop events + birthdays, window -7/+14 days (build + browser filter), auto-updated Mon/Thu (korea-live.yml). Links in footer, /concerts/, K-pop topic.
 - 2026-12-05 A: Owner: no API spending. Paused cron in concerts.yml + korea-live.yml (manual only). Maintain concerts.json / kpop-korea-live.json by hand in sessions; don't dispatch translate.yml unless owner asks.
 - 2026-12-05 A: Check my Korean: AI drafts off (deploy no longer sends the API key to the server); page text updated. Owner answers by hand in /admin/.
+- 2026-12-05 A: New profiles Karina, Hoshi, Jung Kook, Felix, Wonyoung (en+ko) + kpop-february-2027-guide; Feb + profile birthdays added to kpop-korea-live.json. No translate dispatch (no API spend).

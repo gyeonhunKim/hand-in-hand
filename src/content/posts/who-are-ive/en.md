@@ -14,6 +14,8 @@ sources:
 
 <figure class="photo"><img src="/photos/cc-ive-2023.webp" alt="IVE, all six members, on the red carpet at the 2023 Melon Music Awards" width="900" height="550" loading="eager" /><figcaption>IVE at the 2023 Melon Music Awards. Photo: 티비텐 / <a href="https://commons.wikimedia.org/wiki/File:2023_MMA_IVE.jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>
 
+> Member profile: [Who is Jang Won-young](/posts/who-is-ive-wonyoung/)
+
 ## The quick profile
 
 | | |

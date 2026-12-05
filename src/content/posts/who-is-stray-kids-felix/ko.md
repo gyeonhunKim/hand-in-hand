@@ -1,0 +1,39 @@
+---
+title: "외국인 친구에게 소개하는 스트레이 키즈 필릭스: 프로필, 생일 9월 15일, 루이비통·아디다스"
+description: "스트레이 키즈 필릭스(이용복)를 외국인 친구에게 소개하는 프로필. 생일, 시드니 출신, 저음 목소리, 루이비통 하우스 앰버서더와 아디다스 글로벌 아이콘, 입문곡."
+category: idols
+sticker: cat/party
+pubDate: 2026-12-05T10:35:00Z
+words: ["choeae", "saengil-cafe", "daebak"]
+sources:
+  - { title: "Wikipedia: Felix (rapper)", url: "https://en.wikipedia.org/wiki/Felix_(rapper)" }
+  - { title: "allkpop: 필릭스 아디다스 글로벌 아이콘 (2026년 3월)", url: "https://www.allkpop.com/article/2026/03/stray-kids-felix-becomes-new-global-icon-and-ambassador-for-adidas" }
+  - { title: "스포츠경향: 스트레이 키즈 고척돔 공연", url: "https://sports.khan.co.kr/en/article/202611250900007" }
+---
+
+**필릭스**(한국 이름 **이용복**)는 호주 시드니에서 자란 스트레이 키즈 멤버예요.
+
+| | |
+|---|---|
+| **이름** | 필릭스, 이용복 |
+| **생일** | 2000년 9월 15일, 호주 시드니 |
+| **그룹** | 스트레이 키즈 (JYP), 래퍼·댄서 |
+| **데뷔** | 2018년 3월 25일 |
+| **팬덤** | 스테이 |
+
+## 저음과 햇살
+밝은 얼굴과 반전 저음 목소리, 멤버들에게 브라우니를 구워 주는 걸로 유명해요.
+
+## 패션
+2023년 8월부터 **루이비통 하우스 앰버서더**, 2026년 3월부터 **아디다스 글로벌 아이콘**.
+
+## 스트레이 키즈 2026\~2027
+2026 스포티파이 랩드 K팝 아티스트 2위. 2027년 1월 1\~2일 고척스카이돔 스페셜 콘서트.
+
+## 입문곡
+神메뉴, 소리꾼, MANIAC, 특(S-Class), LALALALA, Chk Chk Boom.
+
+## 생일 응원 문구
+**용복아 생일 축하해! / 필릭스 사랑해! / 목소리 대박**
+
+함께 보기: [스트레이 키즈 소개](/ko/posts/who-are-stray-kids/)

@@ -1,0 +1,36 @@
+---
+title: "외국인 친구에게 소개하는 아이브 장원영: 프로필, 생일 8월 31일, 아이즈원에서 아이브까지"
+description: "아이브 장원영을 외국인 친구에게 소개하는 프로필. 생일, 프로듀스48과 아이즈원, 아이브 입문곡, 2026 멜론뮤직어워드 올해의 노래 'BANG BANG', 월드투어, 디올."
+category: idols
+sticker: cat/party
+pubDate: 2026-12-05T10:40:00Z
+words: ["choeae", "saengil-cafe", "maknae"]
+sources:
+  - { title: "Wikipedia: Jang Won-young", url: "https://en.wikipedia.org/wiki/Jang_Won-young" }
+  - { title: "allkpop: 장원영 'BANG BANG' 작사 참여", url: "https://www.allkpop.com/article/2026/01/ives-jang-wonyoung-participates-in-lyrics-for-pre-release-track-bang-bang-ahead-of-february-comeback" }
+  - { title: "Korea Times: 장원영 첫 디올 쇼", url: "https://www.koreatimes.co.kr/entertainment/20260930/ive-member-jang-won-youngs-first-dior-show-and-a-meeting-with-blackpinks-jisoo" }
+---
+
+**장원영**은 열네 살 때부터 스타였어요. 외국인 친구에게 이렇게 소개해 주세요.
+
+| | |
+|---|---|
+| **생일** | 2004년 8월 31일, 서울 |
+| **그룹** | 아이브 (스타쉽엔터테인먼트) |
+| **이전** | 아이즈원 (2018\~2021, 프로듀스48) |
+| **아이브 데뷔** | 2021년 12월 1일 'ELEVEN' |
+| **팬덤** | 다이브 |
+
+## 아이즈원에서 아이브로
+프로듀스48 1위로 아이즈원 센터, 2021년 아이브로 다시 데뷔.
+
+## 입문곡
+ELEVEN, LOVE DIVE, After LIKE, I AM, Kitsch, BANG BANG.
+
+## 2026년
+선공개곡 'BANG BANG' 작사 참여, 이 곡으로 2026 멜론뮤직어워드 올해의 노래. 두 번째 월드투어 'Show What I Am', 9월 첫 디올 쇼.
+
+## 생일 응원 문구
+**원영아 생일 축하해! / 장원영 사랑해! / 럭키비키**
+
+함께 보기: [아이브 소개](/ko/posts/who-are-ive/)

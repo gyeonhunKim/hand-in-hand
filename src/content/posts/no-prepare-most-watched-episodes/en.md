@@ -100,7 +100,7 @@ Drinking manners behind all this: [Korean drinking etiquette](/posts/korean-drin
 - The final video, **"안녕, 나의 오랜 친구들"** ("Goodbye, my old friends"), went up on **4 September 2026**, and Lee Young-ji donated **100 million won** to mark the end (allkpop).
 - No new season has been announced; the episodes stay on the channel.
 
-More from these guests: [Who is aespa's Ningning](/posts/who-is-aespa-ningning/) · [Who is aespa's Winter](/posts/who-is-aespa-winter/) · [Who are BTS](/posts/who-are-bts/) · [Who are ITZY](/posts/who-are-itzy/) · [Who is SEVENTEEN's Seungkwan](/posts/who-is-seventeen-seungkwan/)
+More from these guests: [Who is Hoshi](/posts/who-is-seventeen-hoshi/) · [Who is Karina](/posts/who-is-aespa-karina/) · [Who is aespa's Ningning](/posts/who-is-aespa-ningning/) · [Who is aespa's Winter](/posts/who-is-aespa-winter/) · [Who are BTS](/posts/who-are-bts/) · [Who are ITZY](/posts/who-are-itzy/) · [Who is SEVENTEEN's Seungkwan](/posts/who-is-seventeen-seungkwan/)
 
 Missing the table? 👉 [Korean YouTube talk shows to watch next](/posts/korean-youtube-talk-shows-2026/)
 

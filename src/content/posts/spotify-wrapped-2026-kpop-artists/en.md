@@ -73,6 +73,6 @@ This is **one year of streaming on one platform**. It doesn't measure total fame
 
 ## Keep going
 
-- Profiles: [Stray Kids](/posts/who-are-stray-kids/) · [CORTIS](/posts/who-is-cortis/) · [Jisoo](/posts/who-is-blackpink-jisoo/) · [ATEEZ](/posts/who-are-ateez/) · [TXT](/posts/who-are-txt/)
+- Profiles: [Jung Kook](/posts/who-is-bts-jungkook/) · [Felix](/posts/who-is-stray-kids-felix/) · [Karina](/posts/who-is-aespa-karina/) · [Stray Kids](/posts/who-are-stray-kids/) · [CORTIS](/posts/who-is-cortis/) · [Jisoo](/posts/who-is-blackpink-jisoo/) · [ATEEZ](/posts/who-are-ateez/) · [TXT](/posts/who-are-txt/)
 - Year-end awards: [K-pop award shows 2026](/posts/kpop-year-end-award-shows-2026/)
 - See them live: [K-pop concert calendar](/concerts/)

@@ -1,0 +1,36 @@
+---
+title: "외국인 친구에게 소개하는 방탄소년단 정국: 프로필, 생일 9월 1일, 솔로곡 Seven·GOLDEN"
+description: "방탄소년단 정국(전정국)을 외국인 친구에게 소개하는 프로필. 생일, 황금막내, 솔로 앨범 GOLDEN과 빌보드 1위 'Seven', 전역, 2026년 앨범 '아리랑'과 월드투어."
+category: idols
+sticker: cat/party
+pubDate: 2026-12-05T10:30:00Z
+words: ["maknae", "choeae", "saranghae"]
+sources:
+  - { title: "Wikipedia: Jungkook", url: "https://en.wikipedia.org/wiki/Jungkook" }
+  - { title: "Soompi: 스포티파이 랩드 2026", url: "https://www.soompi.com/article/1893742wpp/spotify-wrapped-2026-reveals-most-streamed-k-pop-artists-songs-and-albums-of-the-year" }
+  - { title: "씨넷코리아: BTS 스포티파이 세 부문 톱5", url: "https://www.cnet.co.kr/view/?no=20261204175513" }
+---
+
+**정국**(본명 **전정국**)은 방탄소년단의 막내이자 메인 보컬이에요.
+
+| | |
+|---|---|
+| **본명** | 전정국 |
+| **생일** | 1997년 9월 1일, 부산 |
+| **그룹** | 방탄소년단 (빅히트 뮤직), 메인 보컬, 막내 |
+| **데뷔** | 2013년 6월 13일 |
+| **팬덤** | 아미 |
+
+## 황금막내
+노래, 춤, 운동, 그림까지 다 잘해서 **황금막내**. 외국인 친구에게 '막내' 뜻부터 알려 주세요. → [막내](/ko/learn/maknae/)
+
+## 솔로
+2023년 **'Seven'**(feat. Latto) 빌보드 핫100 1위 데뷔, 첫 솔로 앨범 **GOLDEN**. 2026 스포티파이 랩드 K팝 아티스트 10위.
+
+## 군 복무와 2026년
+2025년 6월 전역. 2026년 방탄소년단 앨범 **'아리랑'**은 스포티파이 글로벌 앨범 2위, 'SWIM'은 곡 5위. 아리랑 월드투어 진행 중.
+
+## 생일 응원 문구
+**정국아 생일 축하해! / 황금막내 / 정국 사랑해!**
+
+함께 보기: [방탄소년단 소개](/ko/posts/who-are-bts/) · [2026 스포티파이 K팝 TOP 20](/ko/posts/spotify-wrapped-2026-kpop-artists/)

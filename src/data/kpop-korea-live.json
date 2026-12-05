@@ -2,41 +2,414 @@
  "_note": "K-pop happening IN KOREA, shown on /kpop-korea-now/ (window: last 7 days + next 14 days, filtered by date at build and in the browser). Korean concerts also come from concerts.json (country KR). Only facts from official notices or major outlets, with source. Types: concert, fanmeet, award, popup, release, festival. Updated twice a week by tools/update_korea_live.py.",
  "updated": "2026-12-05",
  "events": [
-  {"type": "fanmeet", "start": "2026-11-28", "end": "2026-11-29", "who": "aespa", "en": "Fan meeting \"I Miss MY ae\" (6th anniversary, first in three years)", "ko": "팬미팅 'I Miss MY ae' (데뷔 6주년, 3년 만의 팬미팅)", "place": "Hwajeong Tiger Dome, Korea University", "area": "Seongbuk-gu, Seoul", "source": "https://www.allkpop.com/article/2026/10/aespa-to-celebrate-6th-debut-anniversary-with-first-solo-fan-meeting-in-three-years-at-hwajeong-tiger-dome", "post": "who-is-aespa-winter"},
-  {"type": "release", "start": "2026-12-01", "who": "EXO-KASE (Kai & Sehun)", "en": "Debut EP Waking Up The City", "ko": "데뷔 EP 'Waking Up The City'", "source": "", "post": "kpop-december-2026-guide"},
-  {"type": "release", "start": "2026-12-01", "who": "Seungmin (Stray Kids)", "en": "Digital single \"FOR.EVER\"", "ko": "디지털 싱글 'FOR.EVER'", "source": "", "post": "kpop-december-2026-guide"},
-  {"type": "release", "start": "2026-12-01", "who": "Apink, Wheein & Hui", "en": "Christmas album 2026 Winter With US", "ko": "크리스마스 앨범 '2026 Winter With US'", "source": "", "post": "kpop-december-2026-guide"},
-  {"type": "popup", "start": "2026-12-03", "end": "2026-12-13", "who": "HYBE artists (BTS, TXT, LE SSERAFIM, CORTIS…)", "en": "\"HOLIDAY HOUSE\" 2027 Season's Greetings pop-up: gacha zone and purchase gifts; Naver booking or walk-in queue", "ko": "'HOLIDAY HOUSE' 2027 시즌 그리팅 팝업: 가챠존, 구매 특전, 네이버 예약 또는 현장 대기", "place": "The Hyundai Seoul, B1 (POP-UP ICONIC)", "area": "Yeouido, Seoul", "source": "https://sports.khan.co.kr/en/article/202611281200007"},
-  {"type": "concert", "start": "2026-12-18", "end": "2026-12-20", "who": "DAY6", "en": "Special concert \"The Present\" (360° stage)", "ko": "스페셜 콘서트 'The Present' (360도 무대)", "place": "KSPO DOME, Olympic Park", "area": "Songpa-gu, Seoul", "source": "https://sports.khan.co.kr/en/article/202611120000007/", "post": "seoul-kpop-concert-venues-where-to-stay"},
-  {"type": "award", "start": "2026-12-24", "end": "2026-12-25", "who": "SBS Gayo Daejeon", "en": "30th SBS Gayo Daejeon (year-end music show)", "ko": "제30회 SBS 가요대전", "place": "KINTEX", "area": "Goyang, near Seoul", "source": "https://sports.khan.co.kr/en/article/202610201410007", "post": "kpop-year-end-award-shows-2026"},
-  {"type": "concert", "start": "2026-12-24", "end": "2026-12-27", "who": "THE BOYZ", "en": "Solo concert, first with all nine members", "ko": "단독 콘서트, 9인 완전체 첫 공연", "place": "KSPO DOME, Olympic Park", "area": "Songpa-gu, Seoul", "source": "https://news.jkn.co.kr/post/1091861", "post": "seoul-kpop-concert-venues-where-to-stay"},
-  {"type": "award", "start": "2027-01-29", "who": "Hanteo Music Awards", "en": "Hanteo Music Awards, opening H-CON 2027 (29–31 Jan)", "ko": "한터뮤직어워즈, H-CON 2027 개막 (1월 29–31일)", "place": "KINTEX", "area": "Goyang, near Seoul", "source": "", "post": "kpop-january-2027-guide"}
+  {
+   "type": "fanmeet",
+   "start": "2026-11-28",
+   "end": "2026-11-29",
+   "who": "aespa",
+   "en": "Fan meeting \"I Miss MY ae\" (6th anniversary, first in three years)",
+   "ko": "팬미팅 'I Miss MY ae' (데뷔 6주년, 3년 만의 팬미팅)",
+   "place": "Hwajeong Tiger Dome, Korea University",
+   "area": "Seongbuk-gu, Seoul",
+   "source": "https://www.allkpop.com/article/2026/10/aespa-to-celebrate-6th-debut-anniversary-with-first-solo-fan-meeting-in-three-years-at-hwajeong-tiger-dome",
+   "post": "who-is-aespa-winter"
+  },
+  {
+   "type": "release",
+   "start": "2026-12-01",
+   "who": "EXO-KASE (Kai & Sehun)",
+   "en": "Debut EP Waking Up The City",
+   "ko": "데뷔 EP 'Waking Up The City'",
+   "source": "",
+   "post": "kpop-december-2026-guide"
+  },
+  {
+   "type": "release",
+   "start": "2026-12-01",
+   "who": "Seungmin (Stray Kids)",
+   "en": "Digital single \"FOR.EVER\"",
+   "ko": "디지털 싱글 'FOR.EVER'",
+   "source": "",
+   "post": "kpop-december-2026-guide"
+  },
+  {
+   "type": "release",
+   "start": "2026-12-01",
+   "who": "Apink, Wheein & Hui",
+   "en": "Christmas album 2026 Winter With US",
+   "ko": "크리스마스 앨범 '2026 Winter With US'",
+   "source": "",
+   "post": "kpop-december-2026-guide"
+  },
+  {
+   "type": "popup",
+   "start": "2026-12-03",
+   "end": "2026-12-13",
+   "who": "HYBE artists (BTS, TXT, LE SSERAFIM, CORTIS…)",
+   "en": "\"HOLIDAY HOUSE\" 2027 Season's Greetings pop-up: gacha zone and purchase gifts; Naver booking or walk-in queue",
+   "ko": "'HOLIDAY HOUSE' 2027 시즌 그리팅 팝업: 가챠존, 구매 특전, 네이버 예약 또는 현장 대기",
+   "place": "The Hyundai Seoul, B1 (POP-UP ICONIC)",
+   "area": "Yeouido, Seoul",
+   "source": "https://sports.khan.co.kr/en/article/202611281200007"
+  },
+  {
+   "type": "concert",
+   "start": "2026-12-18",
+   "end": "2026-12-20",
+   "who": "DAY6",
+   "en": "Special concert \"The Present\" (360° stage)",
+   "ko": "스페셜 콘서트 'The Present' (360도 무대)",
+   "place": "KSPO DOME, Olympic Park",
+   "area": "Songpa-gu, Seoul",
+   "source": "https://sports.khan.co.kr/en/article/202611120000007/",
+   "post": "seoul-kpop-concert-venues-where-to-stay"
+  },
+  {
+   "type": "award",
+   "start": "2026-12-24",
+   "end": "2026-12-25",
+   "who": "SBS Gayo Daejeon",
+   "en": "30th SBS Gayo Daejeon (year-end music show)",
+   "ko": "제30회 SBS 가요대전",
+   "place": "KINTEX",
+   "area": "Goyang, near Seoul",
+   "source": "https://sports.khan.co.kr/en/article/202610201410007",
+   "post": "kpop-year-end-award-shows-2026"
+  },
+  {
+   "type": "concert",
+   "start": "2026-12-24",
+   "end": "2026-12-27",
+   "who": "THE BOYZ",
+   "en": "Solo concert, first with all nine members",
+   "ko": "단독 콘서트, 9인 완전체 첫 공연",
+   "place": "KSPO DOME, Olympic Park",
+   "area": "Songpa-gu, Seoul",
+   "source": "https://news.jkn.co.kr/post/1091861",
+   "post": "seoul-kpop-concert-venues-where-to-stay"
+  },
+  {
+   "type": "award",
+   "start": "2027-01-29",
+   "who": "Hanteo Music Awards",
+   "en": "Hanteo Music Awards, opening H-CON 2027 (29–31 Jan)",
+   "ko": "한터뮤직어워즈, H-CON 2027 개막 (1월 29–31일)",
+   "place": "KINTEX",
+   "area": "Goyang, near Seoul",
+   "source": "",
+   "post": "kpop-january-2027-guide"
+  }
  ],
  "birthdays": [
-  {"d": "12-04", "name": "Jin", "ko": "진", "group": "BTS", "y": 1992},
-  {"d": "12-04", "name": "Doyoung", "ko": "도영", "group": "TREASURE", "y": 2003},
-  {"d": "12-05", "name": "Soobin", "ko": "수빈", "group": "TXT", "y": 2000},
-  {"d": "12-05", "name": "Yuri", "ko": "유리", "group": "Girls' Generation", "y": 1989},
-  {"d": "12-09", "name": "Minho", "ko": "민호", "group": "SHINee", "y": 1991},
-  {"d": "12-09", "name": "Ni-ki", "ko": "니키", "group": "ENHYPEN", "y": 2005, "post": "who-is-enhypen-ni-ki"},
-  {"d": "12-09", "name": "Yuna", "ko": "유나", "group": "ITZY", "y": 2003, "post": "who-are-itzy"},
-  {"d": "12-14", "name": "Onew", "ko": "온유", "group": "SHINee", "y": 1989},
-  {"d": "12-27", "name": "Taecyeon", "ko": "택연", "group": "2PM", "y": 1988},
-  {"d": "12-29", "name": "Sana", "ko": "사나", "group": "TWICE", "y": 1996},
-  {"d": "12-30", "name": "V", "ko": "뷔", "group": "BTS", "y": 1995, "post": "who-are-bts"},
-  {"d": "12-30", "name": "Joshua", "ko": "조슈아", "group": "SEVENTEEN", "y": 1995},
-  {"d": "01-01", "name": "Winter", "ko": "윈터", "group": "aespa", "y": 2001, "post": "who-is-aespa-winter"},
-  {"d": "01-01", "name": "Kun", "ko": "쿤", "group": "WayV", "y": 1996},
-  {"d": "01-01", "name": "Sungmin", "ko": "성민", "group": "Super Junior", "y": 1986},
-  {"d": "01-03", "name": "Jisoo", "ko": "지수", "group": "BLACKPINK", "y": 1995, "post": "who-is-blackpink-jisoo"},
-  {"d": "01-06", "name": "Shuhua", "ko": "슈화", "group": "i-dle", "y": 2000},
-  {"d": "01-10", "name": "Park Gunwook", "ko": "박건욱", "group": "ZEROBASEONE", "y": 2005},
-  {"d": "01-12", "name": "D.O.", "ko": "디오", "group": "EXO", "y": 1993, "post": "who-is-exo-do"},
-  {"d": "01-14", "name": "Kai", "ko": "카이", "group": "EXO", "y": 1994},
-  {"d": "01-16", "name": "Seungkwan", "ko": "승관", "group": "SEVENTEEN", "y": 1998, "post": "who-is-seventeen-seungkwan"},
-  {"d": "01-23", "name": "Isa", "ko": "이사", "group": "STAYC", "y": 2002},
-  {"d": "01-25", "name": "Junho", "ko": "준호", "group": "2PM", "y": 1990},
-  {"d": "01-26", "name": "Sullyoon", "ko": "설윤", "group": "NMIXX", "y": 2004},
-  {"d": "01-31", "name": "Miyeon", "ko": "미연", "group": "i-dle", "y": 1997}
+  {
+   "d": "01-01",
+   "name": "Winter",
+   "ko": "윈터",
+   "group": "aespa",
+   "y": 2001,
+   "post": "who-is-aespa-winter"
+  },
+  {
+   "d": "01-01",
+   "name": "Kun",
+   "ko": "쿤",
+   "group": "WayV",
+   "y": 1996
+  },
+  {
+   "d": "01-01",
+   "name": "Sungmin",
+   "ko": "성민",
+   "group": "Super Junior",
+   "y": 1986
+  },
+  {
+   "d": "01-03",
+   "name": "Jisoo",
+   "ko": "지수",
+   "group": "BLACKPINK",
+   "y": 1995,
+   "post": "who-is-blackpink-jisoo"
+  },
+  {
+   "d": "01-06",
+   "name": "Shuhua",
+   "ko": "슈화",
+   "group": "i-dle",
+   "y": 2000
+  },
+  {
+   "d": "01-10",
+   "name": "Park Gunwook",
+   "ko": "박건욱",
+   "group": "ZEROBASEONE",
+   "y": 2005
+  },
+  {
+   "d": "01-12",
+   "name": "D.O.",
+   "ko": "디오",
+   "group": "EXO",
+   "y": 1993,
+   "post": "who-is-exo-do"
+  },
+  {
+   "d": "01-14",
+   "name": "Kai",
+   "ko": "카이",
+   "group": "EXO",
+   "y": 1994
+  },
+  {
+   "d": "01-16",
+   "name": "Seungkwan",
+   "ko": "승관",
+   "group": "SEVENTEEN",
+   "y": 1998,
+   "post": "who-is-seventeen-seungkwan"
+  },
+  {
+   "d": "01-23",
+   "name": "Isa",
+   "ko": "이사",
+   "group": "STAYC",
+   "y": 2002
+  },
+  {
+   "d": "01-25",
+   "name": "Junho",
+   "ko": "준호",
+   "group": "2PM",
+   "y": 1990
+  },
+  {
+   "d": "01-26",
+   "name": "Sullyoon",
+   "ko": "설윤",
+   "group": "NMIXX",
+   "y": 2004
+  },
+  {
+   "d": "01-31",
+   "name": "Miyeon",
+   "ko": "미연",
+   "group": "i-dle",
+   "y": 1997
+  },
+  {
+   "d": "02-01",
+   "name": "Jihyo",
+   "ko": "지효",
+   "group": "TWICE",
+   "y": 1997
+  },
+  {
+   "d": "02-03",
+   "name": "Rei",
+   "ko": "레이",
+   "group": "IVE",
+   "y": 2004
+  },
+  {
+   "d": "02-05",
+   "name": "Taehyun",
+   "ko": "태현",
+   "group": "TXT",
+   "y": 2002,
+   "post": "who-are-txt"
+  },
+  {
+   "d": "02-09",
+   "name": "Jungwon",
+   "ko": "정원",
+   "group": "ENHYPEN",
+   "y": 2004,
+   "post": "who-is-enhypen-jungwon"
+  },
+  {
+   "d": "02-10",
+   "name": "Seulgi",
+   "ko": "슬기",
+   "group": "Red Velvet",
+   "y": 1994
+  },
+  {
+   "d": "02-11",
+   "name": "Rosé",
+   "ko": "로제",
+   "group": "BLACKPINK",
+   "y": 1997
+  },
+  {
+   "d": "02-11",
+   "name": "Dino",
+   "ko": "디노",
+   "group": "SEVENTEEN",
+   "y": 1999
+  },
+  {
+   "d": "02-14",
+   "name": "Jaehyun",
+   "ko": "재현",
+   "group": "NCT",
+   "y": 1997
+  },
+  {
+   "d": "02-18",
+   "name": "j-hope",
+   "ko": "제이홉",
+   "group": "BTS",
+   "y": 1994,
+   "post": "who-are-bts"
+  },
+  {
+   "d": "02-18",
+   "name": "Vernon",
+   "ko": "버논",
+   "group": "SEVENTEEN",
+   "y": 1998
+  },
+  {
+   "d": "02-21",
+   "name": "Leeseo",
+   "ko": "이서",
+   "group": "IVE",
+   "y": 2007,
+   "post": "who-are-ive"
+  },
+  {
+   "d": "02-23",
+   "name": "Kevin",
+   "ko": "케빈",
+   "group": "THE BOYZ",
+   "y": 1998
+  },
+  {
+   "d": "04-11",
+   "name": "Karina",
+   "ko": "카리나",
+   "group": "aespa",
+   "y": 2000,
+   "post": "who-is-aespa-karina"
+  },
+  {
+   "d": "06-15",
+   "name": "Hoshi",
+   "ko": "호시",
+   "group": "SEVENTEEN",
+   "y": 1996,
+   "post": "who-is-seventeen-hoshi"
+  },
+  {
+   "d": "08-31",
+   "name": "Jang Won-young",
+   "ko": "장원영",
+   "group": "IVE",
+   "y": 2004,
+   "post": "who-is-ive-wonyoung"
+  },
+  {
+   "d": "09-01",
+   "name": "Jung Kook",
+   "ko": "정국",
+   "group": "BTS",
+   "y": 1997,
+   "post": "who-is-bts-jungkook"
+  },
+  {
+   "d": "09-15",
+   "name": "Felix",
+   "ko": "필릭스",
+   "group": "Stray Kids",
+   "y": 2000,
+   "post": "who-is-stray-kids-felix"
+  },
+  {
+   "d": "12-04",
+   "name": "Jin",
+   "ko": "진",
+   "group": "BTS",
+   "y": 1992
+  },
+  {
+   "d": "12-04",
+   "name": "Doyoung",
+   "ko": "도영",
+   "group": "TREASURE",
+   "y": 2003
+  },
+  {
+   "d": "12-05",
+   "name": "Soobin",
+   "ko": "수빈",
+   "group": "TXT",
+   "y": 2000
+  },
+  {
+   "d": "12-05",
+   "name": "Yuri",
+   "ko": "유리",
+   "group": "Girls' Generation",
+   "y": 1989
+  },
+  {
+   "d": "12-09",
+   "name": "Minho",
+   "ko": "민호",
+   "group": "SHINee",
+   "y": 1991
+  },
+  {
+   "d": "12-09",
+   "name": "Ni-ki",
+   "ko": "니키",
+   "group": "ENHYPEN",
+   "y": 2005,
+   "post": "who-is-enhypen-ni-ki"
+  },
+  {
+   "d": "12-09",
+   "name": "Yuna",
+   "ko": "유나",
+   "group": "ITZY",
+   "y": 2003,
+   "post": "who-are-itzy"
+  },
+  {
+   "d": "12-14",
+   "name": "Onew",
+   "ko": "온유",
+   "group": "SHINee",
+   "y": 1989
+  },
+  {
+   "d": "12-27",
+   "name": "Taecyeon",
+   "ko": "택연",
+   "group": "2PM",
+   "y": 1988
+  },
+  {
+   "d": "12-29",
+   "name": "Sana",
+   "ko": "사나",
+   "group": "TWICE",
+   "y": 1996
+  },
+  {
+   "d": "12-30",
+   "name": "V",
+   "ko": "뷔",
+   "group": "BTS",
+   "y": 1995,
+   "post": "who-are-bts"
+  },
+  {
+   "d": "12-30",
+   "name": "Joshua",
+   "ko": "조슈아",
+   "group": "SEVENTEEN",
+   "y": 1995
+  }
  ]
 }

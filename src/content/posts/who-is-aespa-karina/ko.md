@@ -1,0 +1,40 @@
+---
+title: "외국인 친구에게 소개하는 에스파 카리나: 프로필, 생일 4월 11일, 솔로곡, 입문곡"
+description: "에스파 리더 카리나(유지민)를 외국인 친구에게 소개하는 프로필. 생일, 솔로곡 'UP', 입문곡, 2026 투어, 차쥐뿔 레전드 회차, 팬 한국어."
+category: idols
+sticker: cat/party
+pubDate: 2026-12-05T10:20:00Z
+words: ["choeae", "saengil-cafe", "daebak"]
+sources:
+  - { title: "Wikipedia: Karina (singer)", url: "https://en.wikipedia.org/wiki/Karina_(singer)" }
+  - { title: "Korea Times: 에스파 멤버별 솔로곡 디지털 싱글", url: "https://www.koreatimes.co.kr/entertainment/k-pop/20260911/k-pop-girl-group-aespa-to-drop-digital-single-featuring-new-solo-pieces-from-each-member" }
+  - { title: "위버스 공지: 2026 KARINA B-day PARTY", url: "https://weverse.io/aespa/notice/33971" }
+---
+
+**카리나**(본명 **유지민**)는 에스파의 **리더**이자 메인 댄서예요. 외국인 친구에게 이렇게 소개해 주세요.
+
+| | |
+|---|---|
+| **본명** | 유지민 |
+| **생일** | 2000년 4월 11일, 경기도 수원 |
+| **그룹** | 에스파 (SM엔터테인먼트), 리더 |
+| **데뷔** | 2020년 11월 17일 'Black Mamba' |
+| **팬덤** | MY(마이) |
+
+## 솔로곡
+- **'UP'**(2024년): 첫 솔로곡.
+- **2026 투어 솔로:** 고척스카이돔에서 시작한 'SYNK : COMPLæXITY' 투어에서 멤버별 솔로 무대를 공개했고, 이후 디지털 싱글로 발매됐어요.
+
+## 입문곡
+Black Mamba, Next Level, Spicy, Supernova, Whiplash, 그리고 정규 2집 Lemonade.
+
+## 2026년
+3월 24일 생일 팬 이벤트 '2026 KARINA B-day PARTY', 11월 28\~29일 데뷔 6주년 팬미팅. 2027년 1\~2월에는 유럽 투어.
+
+## 차쥐뿔
+조회수 2500만이 넘는 레전드 회차. 제목의 **'최강의 사기캐 유지민'**도 외국인 친구에게 설명해 주세요. → [차쥐뿔 조회수 TOP 7](/ko/posts/no-prepare-most-watched-episodes/)
+
+## 생일 응원 문구
+**지민아 생일 축하해! / 카리나 사랑해! / 우리 리더 최고**
+
+함께 보기: [윈터](/ko/posts/who-is-aespa-winter/) · [닝닝](/ko/posts/who-is-aespa-ningning/)

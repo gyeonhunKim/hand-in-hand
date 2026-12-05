@@ -1,0 +1,57 @@
+---
+title: "Who Is IVE's Jang Won-young? Profile, Birthday 31 August, IZ*ONE to IVE, BANG BANG & 2026"
+description: "IVE's Jang Won-young (장원영) explained by a Korean: profile, birthday (31 August), Produce 48 and IZ*ONE, IVE's biggest songs, 2026's song-of-the-year \"BANG BANG\", the Show What I Am world tour, Dior, and Korean fan phrases."
+category: idols
+sticker: cat/party
+pubDate: 2026-12-05T10:40:00Z
+words: ["choeae", "saengil-cafe", "maknae"]
+sources:
+  - { title: "Wikipedia: Jang Won-young", url: "https://en.wikipedia.org/wiki/Jang_Won-young" }
+  - { title: "allkpop: Jang Wonyoung writes lyrics for pre-release track BANG BANG (January 2026)", url: "https://www.allkpop.com/article/2026/01/ives-jang-wonyoung-participates-in-lyrics-for-pre-release-track-bang-bang-ahead-of-february-comeback" }
+  - { title: "Korea Times: Jang Won-young's first Dior show (September 2026)", url: "https://www.koreatimes.co.kr/entertainment/20260930/ive-member-jang-won-youngs-first-dior-show-and-a-meeting-with-blackpinks-jisoo" }
+  - { title: "Sports Kyunghyang: IVE 2027 season's greetings", url: "https://sports.khan.co.kr/en/article/202611241135007" }
+---
+
+**Jang Won-young** (장원영), often written **Wonyoung**, has been a star since she was 14. She's IVE's centre, a fashion favourite and one of the most influential young women in Korean pop culture. Here's the profile, from a Korean.
+
+## The quick profile
+
+| | |
+|---|---|
+| **Name** | Jang Won-young (장원영) |
+| **Born** | 31 August 2004, Seoul |
+| **Group** | IVE (아이브), Starship Entertainment |
+| **Before IVE** | IZ*ONE (2018–2021), formed on the show *Produce 48* |
+| **IVE debut** | 1 December 2021 with "ELEVEN" |
+| **Fandom** | DIVE (다이브) |
+
+## From IZ*ONE to IVE
+
+She placed **1st** on *Produce 48* (2018) at 14 and became IZ*ONE's centre. After IZ*ONE's contract ended in 2021, she debuted with IVE the same year, and "ELEVEN" became an instant hit.
+
+## IVE songs to start with
+
+| Year | Song |
+|---|---|
+| 2021 | ELEVEN |
+| 2022 | LOVE DIVE, After LIKE |
+| 2023 | I AM, Kitsch |
+| 2026 | **BANG BANG** |
+
+## Wonyoung in 2026
+
+- **"BANG BANG":** Wonyoung co-wrote lyrics for IVE's pre-release track ahead of their February comeback. The song won **Song of the Year** at the 2026 Melon Music Awards: [2026 award winners](/posts/kpop-year-end-award-shows-2026/).
+- **World tour:** IVE's second world tour, **"Show What I Am"**, ran through 2026.
+- **Fashion:** she attended her first **Dior** show in Paris in September 2026 (Korea Times).
+
+## Birthday: 31 August
+
+| Korean | Romanisation | Meaning |
+|---|---|---|
+| 원영아 생일 축하해! | Wonyeong-a saengil chukahae! | Happy birthday, Wonyoung! |
+| 장원영 사랑해! | Jang Wonyeong saranghae! | I love you, Wonyoung! |
+| 럭키비키 | reokki biki | "Lucky Vicky": always looking on the bright side, a phrase linked to her positive attitude |
+
+Birthday cafés in Seoul: [K-pop birthday café guide](/posts/kpop-birthday-cafe-guide/). More: [Who are IVE](/posts/who-are-ive/)
+
+*Facts from official announcements and major outlets (see sources).*
