@@ -58,6 +58,6 @@ He enlisted in December 2023 and was discharged in **June 2025**, along with fel
 | 황금막내 | hwanggeum maknae | golden maknae |
 | 정국 사랑해! | Jeongguk saranghae! | I love you, Jung Kook! |
 
-Birthday cafés in Seoul: [K-pop birthday café guide](/posts/kpop-birthday-cafe-guide/). More BTS: [Who are BTS](/posts/who-are-bts/)
+More BTS: [Who are BTS](/posts/who-are-bts/)
 
 *Facts from official announcements and major outlets (see sources).*

@@ -57,6 +57,6 @@ sources:
 | 보라해 💜 | 오래 사랑해 |
 | 태태 | 팬들이 부르는 애칭 |
 
-서울 생일카페: [K-pop 생일카페 가이드](/posts/kpop-birthday-cafe-guide/) · 더 보기: [방탄소년단은 누구](/posts/who-are-bts/) · [지민](/posts/who-is-bts-jimin/) · [정국](/posts/who-is-bts-jungkook/) · [BTS 성지 순례](/posts/bts-places-in-korea-army-guide/)
+더 보기: [방탄소년단은 누구](/posts/who-are-bts/) · [지민](/posts/who-is-bts-jimin/) · [정국](/posts/who-is-bts-jungkook/) · [BTS 성지 순례](/posts/bts-places-in-korea-army-guide/)
 
 *공식 발표와 주요 언론 기준 (출처 참고).*

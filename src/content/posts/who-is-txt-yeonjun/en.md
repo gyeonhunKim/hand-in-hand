@@ -52,6 +52,6 @@ All the members: [Who are TXT](/posts/who-are-txt/)
 | 모아 사랑해 | moa saranghae | MOA, we love you |
 | 연준 파이팅! | Yeonjun paiting! | Go, Yeonjun! |
 
-More: [K-pop birthday café guide](/posts/kpop-birthday-cafe-guide/) · [K-pop generations explained](/posts/kpop-generations-explained/)
+More: [K-pop generations explained](/posts/kpop-generations-explained/)
 
 *Facts from official announcements and major outlets (see sources).*

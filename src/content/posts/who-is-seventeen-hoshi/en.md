@@ -61,6 +61,6 @@ His episode of Lee Young-ji's *No Prepare* (차쥐뿔) is the show's **most-watc
 | 호랑해! | horanghae! | Tiger + I love you |
 | 파이팅! | paiting! | You can do it! |
 
-Birthday cafés in Seoul: [K-pop birthday café guide](/posts/kpop-birthday-cafe-guide/). More SEVENTEEN: [Who is Seungkwan](/posts/who-is-seventeen-seungkwan/)
+More SEVENTEEN: [Who is Seungkwan](/posts/who-is-seventeen-seungkwan/)
 
 *Facts from official announcements and major outlets (see sources).*

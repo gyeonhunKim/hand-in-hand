@@ -57,6 +57,6 @@ She was the only foreign trainee in her YG group, learned Korean as a teenager, 
 | 우리 막내 | uri mangnae | Our youngest |
 | 리사 파이팅! | Risa paiting! | Go, Lisa! |
 
-More: [Who are BLACKPINK](/posts/who-are-blackpink/) · [Jennie](/posts/who-is-blackpink-jennie/) · [Jisoo](/posts/who-is-blackpink-jisoo/) · [K-pop birthday café guide](/posts/kpop-birthday-cafe-guide/)
+More: [Who are BLACKPINK](/posts/who-are-blackpink/) · [Jennie](/posts/who-is-blackpink-jennie/) · [Jisoo](/posts/who-is-blackpink-jisoo/)
 
 *Facts from official announcements and major outlets (see sources). Release and show dates: check her official channels.*

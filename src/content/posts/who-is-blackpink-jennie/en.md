@@ -54,6 +54,6 @@ Jennie has been a long-time global ambassador for Chanel, and Korean media nickn
 | 제니 최고! | Jeni choego! | Jennie is the best! |
 | 사랑해 | saranghae | I love you |
 
-More: [Who are BLACKPINK](/posts/who-are-blackpink/) · [Lisa](/posts/who-is-blackpink-lisa/) · [Jisoo](/posts/who-is-blackpink-jisoo/) · [K-pop birthday café guide](/posts/kpop-birthday-cafe-guide/)
+More: [Who are BLACKPINK](/posts/who-are-blackpink/) · [Lisa](/posts/who-is-blackpink-lisa/) · [Jisoo](/posts/who-is-blackpink-jisoo/)
 
 *Facts from official announcements and major outlets (see sources).*

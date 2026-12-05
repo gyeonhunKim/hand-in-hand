@@ -48,6 +48,6 @@ sources:
 | 스테이 사랑해 | 스테이 사랑해 |
 | 현진 파이팅! | 현진 힘내 |
 
-더 보기: [스트레이 키즈는 누구](/posts/who-are-stray-kids/) · [필릭스](/posts/who-is-stray-kids-felix/) · [생일카페 가이드](/posts/kpop-birthday-cafe-guide/)
+더 보기: [스트레이 키즈는 누구](/posts/who-are-stray-kids/) · [필릭스](/posts/who-is-stray-kids-felix/)
 
 *공식 발표와 주요 언론 기준 (출처 참고).*

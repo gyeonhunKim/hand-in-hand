@@ -54,6 +54,6 @@ Fans often say his speaking voice is so low it doesn't match his bright smile. H
 | 필릭스 사랑해! | Pilliks saranghae! | I love you, Felix! |
 | 목소리 대박 | moksori daebak | That voice is amazing |
 
-Birthday cafés in Seoul: [K-pop birthday café guide](/posts/kpop-birthday-cafe-guide/). More: [Who are Stray Kids](/posts/who-are-stray-kids/)
+More: [Who are Stray Kids](/posts/who-are-stray-kids/)
 
 *Facts from official announcements and major outlets (see sources).*

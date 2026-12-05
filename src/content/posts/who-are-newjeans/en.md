@@ -69,6 +69,6 @@ We'll update this post when there's official news.
 | 생일 축하해! | Saengil chukahae! | Happy birthday! |
 | 기다릴게 | Gidarilge | I'll wait for you |
 
-Birthday cafés in Seoul: [K-pop birthday café guide](/posts/kpop-birthday-cafe-guide/). Current events: [K-pop in Korea now](/kpop-korea-now/)
+Current events: [K-pop in Korea now](/kpop-korea-now/)
 
 *Facts from official announcements and major outlets (see sources).*

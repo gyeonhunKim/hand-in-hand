@@ -52,6 +52,6 @@ JYP는 **첫 정규 앨범 『NA-stier』**를 **2027년 봄**에 낸다고 발�
 | 팝팝팝! | 「POP!」 떼창 |
 | 원스 사랑해 | 원스 사랑해 |
 
-더 보기: [트와이스는 누구](/posts/who-are-twice/) · [생일카페 가이드](/posts/kpop-birthday-cafe-guide/) · [콘서트 매너](/posts/kpop-concert-etiquette-fanchant/)
+더 보기: [트와이스는 누구](/posts/who-are-twice/) · [콘서트 매너](/posts/kpop-concert-etiquette-fanchant/)
 
 *공식 발표와 주요 언론 기준 (출처 참고).*

@@ -54,6 +54,6 @@ sources:
 | 제니 최고! | 제니가 최고 |
 | 사랑해 | 사랑해 |
 
-더 보기: [블랙핑크는 누구](/posts/who-are-blackpink/) · [리사](/posts/who-is-blackpink-lisa/) · [지수](/posts/who-is-blackpink-jisoo/) · [생일카페 가이드](/posts/kpop-birthday-cafe-guide/)
+더 보기: [블랙핑크는 누구](/posts/who-are-blackpink/) · [리사](/posts/who-is-blackpink-lisa/) · [지수](/posts/who-is-blackpink-jisoo/)
 
 *공식 발표와 주요 언론 기준 (출처 참고).*

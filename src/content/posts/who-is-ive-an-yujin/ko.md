@@ -51,6 +51,6 @@ tvN 여행 게임 예능 **「지구오락실」**에서 이은지·미미·이�
 | 유진아 생일 축하해! | 생일 축하 |
 | 다이브 사랑해 | 다이브 사랑해 |
 
-더 보기: [생일카페 가이드](/posts/kpop-birthday-cafe-guide/) · [K-pop 팬덤명 모음](/posts/kpop-fandom-names-list/)
+더 보기: [K-pop 팬덤명 모음](/posts/kpop-fandom-names-list/)
 
 *공식 발표와 주요 언론 기준 (출처 참고).*

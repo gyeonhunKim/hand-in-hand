@@ -52,6 +52,6 @@ sources:
 | 모아 사랑해 | 모아 사랑해 |
 | 연준 파이팅! | 연준 힘내 |
 
-더 보기: [생일카페 가이드](/posts/kpop-birthday-cafe-guide/) · [K-pop 세대 정리](/posts/kpop-generations-explained/)
+더 보기: [K-pop 세대 정리](/posts/kpop-generations-explained/)
 
 *공식 발표와 주요 언론 기준 (출처 참고).*

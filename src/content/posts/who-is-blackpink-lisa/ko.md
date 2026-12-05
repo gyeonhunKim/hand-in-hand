@@ -57,6 +57,6 @@ YG 연습생 중 유일한 외국인이었고, 10대에 한국어를 배워 지�
 | 우리 막내 | 우리 막내 |
 | 리사 파이팅! | 리사 힘내! |
 
-더 보기: [블랙핑크는 누구](/posts/who-are-blackpink/) · [제니](/posts/who-is-blackpink-jennie/) · [지수](/posts/who-is-blackpink-jisoo/) · [생일카페 가이드](/posts/kpop-birthday-cafe-guide/)
+더 보기: [블랙핑크는 누구](/posts/who-are-blackpink/) · [제니](/posts/who-is-blackpink-jennie/) · [지수](/posts/who-is-blackpink-jisoo/)
 
 *공식 발표와 주요 언론 기준 (출처 참고). 발매·공연 일정은 공식 채널에서 확인하세요.*

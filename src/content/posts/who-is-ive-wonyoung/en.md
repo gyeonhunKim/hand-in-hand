@@ -55,6 +55,6 @@ She placed **1st** on *Produce 48* (2018) at 14 and became IZ*ONE's centre. Afte
 | 장원영 사랑해! | Jang Wonyeong saranghae! | I love you, Wonyoung! |
 | 럭키비키 | reokki biki | "Lucky Vicky": always looking on the bright side, a phrase linked to her positive attitude |
 
-Birthday cafés in Seoul: [K-pop birthday café guide](/posts/kpop-birthday-cafe-guide/). More: [Who are IVE](/posts/who-are-ive/)
+More: [Who are IVE](/posts/who-are-ive/)
 
 *Facts from official announcements and major outlets (see sources).*

@@ -51,6 +51,6 @@ All the members: [Who are IVE](/posts/who-are-ive/)
 | 유진아 생일 축하해! | Yujin-a saengil chukahae! | Happy birthday, Yu-jin! |
 | 다이브 사랑해 | daibeu saranghae | DIVE, we love you |
 
-More: [K-pop birthday café guide](/posts/kpop-birthday-cafe-guide/) · [K-pop fandom names](/posts/kpop-fandom-names-list/)
+More: [K-pop fandom names](/posts/kpop-fandom-names-list/)
 
 *Facts from official announcements and major outlets (see sources).*

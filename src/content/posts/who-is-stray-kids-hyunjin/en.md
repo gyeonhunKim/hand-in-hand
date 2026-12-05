@@ -48,6 +48,6 @@ Stray Kids release members' own songs through **SKZ-RECORD** on YouTube. Hyunjin
 | 스테이 사랑해 | seutei saranghae | STAY, we love you |
 | 현진 파이팅! | Hyeonjin paiting! | Go, Hyunjin! |
 
-More Stray Kids: [Who are Stray Kids](/posts/who-are-stray-kids/) · [Felix](/posts/who-is-stray-kids-felix/) · [K-pop birthday café guide](/posts/kpop-birthday-cafe-guide/)
+More Stray Kids: [Who are Stray Kids](/posts/who-are-stray-kids/) · [Felix](/posts/who-is-stray-kids-felix/)
 
 *Facts from official announcements and major outlets (see sources).*
