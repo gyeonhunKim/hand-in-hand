@@ -12,7 +12,9 @@ const festive = _kst.getUTCMonth() === 11 && _kst.getUTCDate() <= 26;
 const fullTitle = title ? `${title} | ${SITE_NAME}` : `${SITE_NAME} — ${tx('K-drama filming locations & Korea travel, from a Korean', '한국인이 알려 주는 K-드라마 촬영지와 한국 여행')}`;
 const other: Lang = lang === 'ko' ? 'en' : lang === 'en' ? 'ko' : 'en';
 // Languages this page exists in (alternates). Default: this language, plus the other of en/ko when altPath is given.
-const pageLangs: Lang[] = langs ?? (altPath === null ? [lang] : lang === 'en' || lang === 'ko' ? [lang, other] : [lang]);
+// Pages that exist in every site language (hubs, home, concerts...) list all of them for hreflang; posts pass `langs`.
+const everyLang = altPath !== null && !/^posts\//.test((altPath ?? '').replace(/^\//, '')) && existsInExtra(altPath ?? '');
+const pageLangs: Lang[] = langs ?? (altPath === null ? [lang] : everyLang ? LANGS.map((l) => l.code) : lang === 'en' || lang === 'ko' ? [lang, other] : [lang]);
 // Language menu: stay on the same page when it exists in that language, otherwise go to that language's home.
 const menu = LANGS.map((l) => {
   const same = altPath !== null && (EXTRA_LANGS.includes(l.code) ? existsInExtra(altPath ?? '') : pageLangs.includes(l.code) || l.code === lang);
@@ -69,6 +71,7 @@ const nav: { key: string; to: string; en?: string; ko?: string; ja?: string; id?
   <link rel="canonical" href={canonical} />
   <link rel="alternate" hreflang={htmlLang ?? lang} href={canonical} />
   {altPath !== null && pageLangs.filter((l) => l !== lang).map((l) => <link rel="alternate" hreflang={l} href={new URL(href(l, altPath ?? ''), Astro.site)} />)}
+  {altPath !== null && pageLangs.length > 1 && pageLangs.includes('en') && <link rel="alternate" hreflang="x-default" href={new URL(href('en', altPath ?? ''), Astro.site)} />}
   <meta property="og:title" content={fullTitle} />
   <meta property="og:description" content={description} />
   <meta property="og:type" content={article ? 'article' : 'website'} />
