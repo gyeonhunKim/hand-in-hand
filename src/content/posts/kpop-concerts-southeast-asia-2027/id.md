@@ -1,5 +1,5 @@
 ---
-title: "Konser K-pop di Asia Tenggara 2026–2027: BTS, BIGBANG, ENHYPEN, TXT & Taeyeon (Bangkok, Manila, Jakarta, Singapura, KL)"
+title: "Jadwal Konser K-pop 2026–2027 di Jakarta & Asia Tenggara: BTS, ENHYPEN, TXT, BIGBANG, Taeyeon (Jakarta, Singapura, KL, Bangkok, Manila)"
 description: "Konser K-pop apa saja yang akan datang ke Asia Tenggara musim dingin ini dan di 2027? BTS ARIRANG, BIGBANG XX : COSMOS, ENHYPEN Blood Saga, TXT STEAL THE WIND, dan Taeyeon, kota demi kota, lengkap dengan tips tiket dari seorang penggemar K-pop asal Korea."
 category: idols
 sticker: tower
