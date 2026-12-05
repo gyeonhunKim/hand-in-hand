@@ -1,10 +1,11 @@
 ---
-title: "How to Say Congratulations in Korean: 축하해, 축하합니다, 축하드려요"
-description: "How to say congratulations in Korean for a win, a graduation, a new job, a wedding or an idol's award: chukahae, chukahamnida, chukadeuryeoyo, plus the comments fans write when their group wins first place."
+title: "How to Say Congratulations in Korean: 축하해, 축하합니다, 축하드려요 (+ Replies, Card Messages & Fan Comments)"
+description: "How to say congratulations in Korean for a win, a graduation, a new job, a wedding, a promotion, an idol's award or military discharge: chukahae, chukahamnida, chukadeuryeoyo, how to reply, what to write in a card, and Korean congratulation customs."
 category: learn
 sticker: hanguk
 thumb: "축하해 · 축하드려요"
 pubDate: 2026-12-03T01:00:00Z
+updatedDate: 2026-12-05T12:10:00Z
 words: [daesang, bonsang, saengil]
 ---
 Your friend got the job, your bias won first place, your cousin is getting married. One word covers all of it: **축하** (*chu-ka*), congratulations. 🎉
@@ -39,6 +40,50 @@ Fans fill comment sections with:
 - **꽃길만 걷자** (*kkot-gil-man geot-ja*): let's walk only on flower paths
 
 Award season is here: [K-pop year-end award shows 2026](/posts/kpop-year-end-award-shows-2026/).
+
+## Grammar: congratulate someone *on doing* something
+
+Add **‑(으)ㄴ 거** to a verb: **합격한 거 축하해!** (*hap-gyeo-kan geo chu-ka-hae*, congrats on passing), **결혼하는 거 축하해요!** (congrats on getting married). Or just put a noun first: **승진 축하드려요** (congrats on your promotion).
+
+## More occasions
+
+| Occasion | Korean | Romanisation |
+|---|---|---|
+| Promotion | 승진 축하드려요 | seung-jin chu-ka-deu-ryeo-yo |
+| New business | 개업 축하드려요 | gae-eop chu-ka-deu-ryeo-yo |
+| New home | 집들이 축하해! / 이사 축하해 | jip-deu-ri / i-sa chu-ka-hae |
+| Engagement | 약혼 축하해요 | ya-kon chu-ka-hae-yo |
+| Debut (idol) | 데뷔 축하해요! | de-bwi chu-ka-hae-yo |
+| Anniversary | 데뷔 5주년 축하해요! | de-bwi o-ju-nyeon chu-ka-hae-yo |
+| Military discharge | 전역 축하해요! | jeo-nyeok chu-ka-hae-yo |
+
+**전역 축하해요** is the line fans write when an idol completes military service.
+
+## Making it stronger
+- **진심으로 축하드립니다** (*jin-si-meu-ro chu-ka-deu-rim-ni-da*): I sincerely congratulate you. Great for cards and speeches.
+- **정말 축하해!** / **너무 축하해!**: really, so happy for you.
+- **축하축하!** or **ㅊㅋㅊㅋ** in texts: casual and cheerful.
+
+## How to reply
+| Korean | Romanisation | Meaning |
+|---|---|---|
+| 고마워! | go-ma-wo | Thanks! (casual) |
+| 감사합니다! | gam-sa-ham-ni-da | Thank you (polite) |
+| 축하해 줘서 고마워 | chu-ka-hae jwo-seo go-ma-wo | Thanks for congratulating me |
+| 다 덕분이에요 | da deok-bu-ni-e-yo | It's all thanks to you |
+
+## What to write in a card
+
+> **졸업 축하해! 앞으로도 꽃길만 걷자. 항상 응원할게!**
+> *Congrats on graduating! Let's walk only on flower paths from now on. I'll always cheer for you!*
+
+> **결혼 진심으로 축하드립니다. 행복하세요!**
+> *Sincere congratulations on your wedding. Be happy!*
+
+## Korean congratulation customs
+- **축의금** (*chu-gui-geum*): money given at weddings in a white envelope. [Wedding guest guide](/posts/korean-wedding-guest-guide/).
+- **화환** (*hwa-hwan*): tall flower stands sent to weddings and new shops.
+- **쌀화환** (*ssal-hwa-hwan*): "rice wreaths" fans send to idols' events; the rice is often donated afterwards.
 
 ## Related
 

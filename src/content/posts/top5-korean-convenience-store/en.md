@@ -1,10 +1,11 @@
 ---
-title: "Top 5 Things to Buy at a Korean Convenience Store (편의점), Picked by a Korean"
-description: "Going to Korea? Here are the 5 things Koreans actually buy at the 편의점 (convenience store): banana milk, triangle kimbap, cup noodles and the magic of 1+1, with the Korean words you need."
+title: "Korean Convenience Store Guide (편의점): Top 5 Must-Buys + Seasonal Snacks, Services & Phrases, Picked by a Korean"
+description: "Going to Korea? What Koreans actually buy at the 편의점: banana milk, triangle kimbap, cup noodles, 1+1 deals and dosirak, plus winter treats, Han River ramyeon, T-money top-ups, alcohol rules and the Korean phrases you need at the counter."
 category: learn
 series: top5
 sticker: skewers
 pubDate: 2026-11-30T20:30:00Z
+updatedDate: 2026-12-05T12:10:00Z
 words: ["pyeonuijeom", "one-plus-one", "samgakgimbap", "keomnamyeon", "banana-uyu"]
 ---
 
@@ -29,6 +30,40 @@ Look for **1+1** (buy one, get one free) and **2+1** stickers. Koreans genuinely
 ## <span class="num">5</span> The convenience store lunch box (도시락)
 
 **도시락** (*dosirak*) are packed lunch boxes with rice and several side dishes, cheap and surprisingly good. Heat it in the store microwave.
+
+## Seasonal treats
+
+| Korean | Pronunciation | What it is |
+|---|---|---|
+| 호빵 | hoppang | steamed buns (red bean, pizza, vegetables) from a warmer by the counter: **winter** |
+| 군고구마 | gungoguma | roasted sweet potato, sold at some stores in winter |
+| 핫바 | hatba | fish-cake or sausage bar, heated |
+| 아이스크림 | aiseukeurim | Korean ice cream bars: often 1+1 or discounted in summer |
+| 컵 과일 | keop gwail | cut fruit in a cup |
+
+## Han River ramyeon 🍜
+
+At convenience stores in Seoul's **Han River parks**, you'll find **automatic ramyeon machines**: buy a packet of noodles in a foil bowl, put it in the machine, and it cooks it for you. Eating ramyeon by the river at night is a very Korean moment (it's also all over K-dramas).
+
+## More than snacks: useful services
+- **T-money top-up:** you can top up your transport card at the counter with cash: **충전해 주세요** (*chungjeonhae juseyo*). Card types: [T-money vs WOWPASS](/posts/tmoney-vs-wowpass/).
+- **ATMs:** many stores have one; look for "Global ATM" for foreign cards.
+- **Basics:** umbrellas, phone chargers, painkillers in some stores, socks and toiletries.
+- **Microwave and hot water:** free to use for what you bought there. Clean up after yourself.
+
+## Rules to know
+- **Alcohol and cigarettes:** sold only to people 19 and over (by Korean birth-year rules). Staff may check ID, so carry your passport.
+- **Open late:** many are 24 hours, but not all, especially in office buildings and small towns.
+
+## Phrases at the counter
+
+| Korean | Pronunciation | Meaning |
+|---|---|---|
+| 데워 드릴까요? | dewo deurilkkayo? | Shall I heat it for you? |
+| 젓가락 주세요 | jeotgarak juseyo | Chopsticks, please |
+| 이거 1+1이에요? | igeo wonpeulleoseuwon-ieyo? | Is this 1+1? |
+| 카드로 할게요 | kadeuro halgeyo | I'll pay by card |
+| 영수증 버려 주세요 | yeongsujeung beoryeo juseyo | Please throw away the receipt |
 
 <div class="kcorner">
 

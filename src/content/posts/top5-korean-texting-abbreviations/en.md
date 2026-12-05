@@ -1,11 +1,12 @@
 ---
-title: "Top 5 Korean Texting Abbreviations: ㅇㅇ, ㅇㅋ, ㄹㅇ, ㄱㅅ, ㅠㅠ (What Do They Mean?)"
-description: "What does ㅇㅇ mean in Korean? Or ㄹㅇ, ㄱㅅ, ㅠㅠ? Koreans text in consonants. Here are the five you'll see most, explained by a Korean."
+title: "Korean Texting Abbreviations: ㅇㅇ, ㅇㅋ, ㄹㅇ, ㄱㅅ, ㅠㅠ + 20 More (ㄴㄴ, ㅊㅋ, ㅇㅈ) & KakaoTalk Culture"
+description: "What does ㅇㅇ mean in Korean? Or ㄹㅇ, ㄱㅅ, ㅠㅠ, ㄴㄴ, ㅊㅋ, ㅇㅈ? A Korean explains 25 consonant abbreviations, how polite each one is, and KakaoTalk culture: the unread '1', 읽씹, 네 vs 넵 vs 넹."
 category: learn
 series: top5
 sticker: skewers
 thumb: "ㅇㅇ · ㅇㅋ"
 pubDate: 2026-11-30T20:43:00Z
+updatedDate: 2026-12-05T11:50:00Z
 words: ["eungeung", "okei", "rieol", "gamsa", "yuyu"]
 ---
 
@@ -39,6 +40,51 @@ Not a word but a face: two eyes with tears pouring down. Sad, touched, or happy-
 And the most famous one: **ㅋㅋ**, from 크크 (*keu-keu*), the sound of laughing. It's Korean "lol". **ㅎㅎ** (from 하하/히히) is a softer, gentler laugh.
 
 </div>
+
+## 20 more you'll see
+
+| Abbreviation | From | Meaning |
+|---|---|---|
+| ㄴㄴ | 노노 (no no) | no, nope |
+| ㄱㄱ | 고고 (go go) | let's go |
+| ㅇㅈ | 인정 (injeong) | agreed, true |
+| ㅊㅋ | 축하 (chukha) | congrats |
+| ㅈㅅ | 죄송 (joesong) | sorry (casual) |
+| ㄱㄷ | 기다려 (gidaryeo) | wait |
+| ㅎㅇ | 하이 (hai) | hi |
+| ㅂㅂ / ㅂㅇ | 바이바이 / 바이 | bye |
+| ㅃㅇ | 빠이 (ppai) | bye (cute) |
+| ㅅㄱ | 수고 (sugo) | good work (casual) |
+| ㅎㄹ | 헐 (heol) | OMG, no way |
+| ㄷㄷ | 덜덜 (deoldeol) | shivering: "scary / wow" |
+| ㅇㄷ | 어디 (eodi) | where? |
+| ㅁㄹ | 몰라 (molla) | I don't know |
+| ㄱㅊ | 괜찮아 (gwaenchana) | it's okay |
+| ㅊㅊ | 추천 (chucheon) | recommend |
+| ㅈㅂ | 제발 (jebal) | please! |
+| ㅂㄹ | 별로 (byeollo) | not really |
+| ㅋㅋㅋ | 크크크 | lol (more ㅋ = funnier) |
+| ;; | (sweat drops) | awkward |
+
+All of these are **casual**. Use them with friends, not with teachers, bosses or anyone much older.
+
+## How polite is your "yes"?
+
+| Reply | Feeling |
+|---|---|
+| 네 | Neutral, polite |
+| 넵 | Polite and eager: very common at work |
+| 넹 / 네넹 | Soft and cute |
+| 응 / ㅇㅇ | Casual, with friends |
+
+## KakaoTalk culture
+
+Almost everyone in Korea uses **KakaoTalk** (카톡). A few things to know:
+
+- **The "1":** a small number 1 next to your message means it hasn't been read yet. When it disappears, they've read it.
+- **읽씹** (*ilk-ssip*): reading a message and not replying ("read and ignore"). **안읽씹** = not even opening it.
+- **이모티콘:** Kakao's paid sticker packs are hugely popular; sending a sticker instead of text is normal.
+- **단톡방** (*dantokbang*): group chat. Muting a busy one is totally normal.
 
 ## Warning
 

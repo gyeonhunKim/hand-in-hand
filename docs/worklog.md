@@ -221,3 +221,4 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - incheon-airport-to-seoul rewrite — A, 6af07eb
 - korea-travel-budget rewrite — A, 2026-12-03
 - 2026-12-05 A: Expanded 6 word charts (fruits, drinks, places, body parts, animals, love words) en+ko: extra words, phrases, culture.
+- 2026-12-05 A: Expanded drinking etiquette, shopping phrases, texting abbreviations, street food, congratulations, convenience store (en+ko).
