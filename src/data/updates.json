@@ -1,6 +1,9 @@
 {
  "_note": "Reader-facing site updates (newest first). Shown in the footer (latest one) and on /updates/. en + ko required; other languages optional (fall back to en). link = path without language prefix.",
  "items": [
+  {"date": "2026-12-05", "link": "me/",
+   "en": "Pick your favourite K-pop groups (on the home page or any group profile): home then shows their next birthday, events in Korea now and new posts first.",
+   "ko": "최애 그룹을 골라 보세요(홈 또는 그룹 프로필에서). 홈에 최애의 다음 생일, 지금 한국 이벤트, 새 글이 먼저 보여요."},
   {"date": "2026-12-05", "link": "",
    "en": "New homepage: four big buttons for idol locations, K-drama locations, K-pop events in Korea and trip planning.",
    "ko": "홈 개편: 아이돌 명소, K-드라마 촬영지, 지금 한국의 K-pop 이벤트, 여행 계획 버튼 4개로 바로 시작할 수 있어요.",

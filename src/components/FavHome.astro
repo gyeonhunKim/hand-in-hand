@@ -1,0 +1,108 @@
+---
+// Home: "My favourites". Uses the `fav` list from My KChingu (browser storage, synced to the account after Google sign-in).
+// Nobody picked yet → a one-tap group picker. Picked → next birthdays, events in Korea and new posts for those groups,
+// loaded from /data/fav-<lang>.json only for readers who picked. No login needed.
+import groupsData from '../data/idol-groups.json';
+import { href, type Lang } from '../i18n/ui';
+import { mk } from '../i18n/tr';
+interface Props { lang: Lang }
+const { lang } = Astro.props; const tx = mk(lang); const ko = lang === 'ko';
+const groups = [...(groupsData as any)['boy-groups'], ...(groupsData as any)['girl-groups']].map((g: any) => ({ id: g.id, n: ko ? g.ko : g.name }));
+const T = {
+  pick: tx('Pick your favourite groups', '최애 그룹을 골라 보세요'),
+  pickLead: tx('Tap one or more. Home then shows their birthdays, events in Korea and new posts first. Saved in this browser; sign in to keep it on every device.', '하나 이상 눌러 보세요. 홈에 최애의 생일, 한국 이벤트, 새 글이 먼저 보여요. 이 브라우저에 저장되고, 로그인하면 모든 기기에서 이어져요.'),
+  more: tx('All groups', '전체 그룹'),
+  mine: tx('My favourites', '내 최애'),
+  edit: tx('Edit', '편집'),
+  bday: tx('Next birthday', '다음 생일'),
+  today: tx('Birthday today! 🎂', '오늘 생일! 🎂'),
+  events: tx('In Korea now', '지금 한국에서'),
+  posts: tx('New posts', '새 글'),
+  none: tx('No posts yet, but they are coming.', '아직 글이 없어요. 곧 올라와요.'),
+  profile: tx('Profile', '프로필'),
+  vote: tx('Vote', '투표'),
+  done: tx('Done', '완료'),
+};
+---
+<section class="favh" id="favh" data-src={`/data/fav-${lang}.json`} data-vote={href(lang, 'vote/')} data-me={href(lang, 'me/')} data-t={JSON.stringify(T)} data-groups={JSON.stringify(groups)} hidden>
+  <div class="fh-head"><h2 data-fh-title></h2><button type="button" class="fh-edit" data-fh-edit hidden>{T.edit}</button></div>
+  <div data-fh-pick hidden>
+    <p class="fh-lead">{T.pickLead}</p>
+    <div class="fh-chips" data-fh-chips></div>
+    <p class="fh-row"><button type="button" class="fh-link" data-fh-more>{T.more}</button> <button type="button" class="fh-done" data-fh-done hidden>{T.done}</button></p>
+  </div>
+  <div class="fh-cards" data-fh-cards></div>
+</section>
+<script>
+  import { load, toggleFav } from '../lib/me-client';
+  const box = document.getElementById('favh');
+  if (box) {
+    const T = JSON.parse(box.dataset.t!); const G: { id: string; n: string }[] = JSON.parse(box.dataset.groups!);
+    const q = <E extends Element = HTMLElement>(s: string) => box.querySelector(s) as unknown as E;
+    const esc = (s: string) => s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]!));
+    let data: Record<string, any> | null = null; let editing = false; let all = false;
+    const md = () => { const d = new Date(); return `${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
+    const iso = () => { const d = new Date(); return `${d.getFullYear()}-${md()}`; };
+    const getData = async () => data ?? (data = await fetch(box.dataset.src!).then((r) => r.ok ? r.json() : {}).catch(() => ({})));
+    function chips(fav: string[]) {
+      const list = all || editing ? G : G.slice(0, 12);
+      const order = [...list.filter((g) => fav.includes(g.id)), ...list.filter((g) => !fav.includes(g.id))];
+      q('[data-fh-chips]').innerHTML = order.map((g) => `<button type="button" data-g="${g.id}" aria-pressed="${fav.includes(g.id)}">${esc(g.n)}</button>`).join('');
+      q('[data-fh-more]').hidden = all || editing;
+    }
+    async function render() {
+      const fav = load().fav || [];
+      box!.hidden = false;
+      const picking = !fav.length || editing;
+      q('[data-fh-title]').textContent = fav.length ? `💜 ${T.mine}` : `💜 ${T.pick}`;
+      q('[data-fh-pick]').hidden = !picking; q('[data-fh-edit]').hidden = !fav.length || editing; q('[data-fh-done]').hidden = !editing;
+      if (picking) chips(fav);
+      if (!fav.length) { q('[data-fh-cards]').innerHTML = ''; return; }
+      const d = await getData(); const today = md(); const now = iso();
+      q('[data-fh-cards]').innerHTML = fav.filter((id) => d[id]).map((id) => {
+        const g = d[id];
+        const bs = [...g.b].sort((a: any, b: any) => a.d.localeCompare(b.d));
+        const bToday = bs.filter((b: any) => b.d === today); const bNext = bs.find((b: any) => b.d > today) ?? bs[0];
+        const bday = bToday.length ? `<p class="fh-b on">${T.today} <b>${esc(bToday.map((b: any) => b.n).join(', '))}</b></p>`
+          : bNext ? `<p class="fh-b">${T.bday}: <b>${esc(bNext.n)}</b> · ${bNext.d.replace('-', '/')}</p>` : '';
+        const ev = g.e.filter((e: any) => e.e >= now).slice(0, 2);
+        const evs = ev.length ? `<p class="fh-sub">${T.events}</p><ul class="fh-ev">${ev.map((e: any) => `<li><b>${e.s.slice(5).replace('-', '/')}${e.e !== e.s ? '–' + e.e.slice(5).replace('-', '/') : ''}</b> ${esc(e.t)}${e.p ? ` <small>· ${esc(e.p)}</small>` : ''}</li>`).join('')}</ul>` : '';
+        const ps = g.p.length ? `<ul class="fh-ps">${g.p.map((p: any) => `<li><a href="${esc(p.u)}"><img src="${esc(p.i)}" alt="" loading="lazy" width="56" height="42" /><span>${esc(p.t)}</span></a></li>`).join('')}</ul>` : `<p class="fh-none">${T.none}</p>`;
+        const links = [g.prof ? `<a href="${esc(g.prof)}">${T.profile}</a>` : '', `<a href="${box!.dataset.vote}#${id}">🗳️ ${T.vote}</a>`].filter(Boolean).join(' · ');
+        return `<article class="fh-card"><h3>${esc(g.n)}</h3>${bday}${evs}<p class="fh-sub">${T.posts}</p>${ps}<p class="fh-links">${links}</p></article>`;
+      }).join('');
+    }
+    q('[data-fh-chips]').addEventListener('click', (e) => { const b = (e.target as Element).closest<HTMLButtonElement>('[data-g]'); if (!b) return; toggleFav(b.dataset.g!); if (!editing && load().fav.length) editing = true; render(); });
+    q('[data-fh-more]').addEventListener('click', () => { all = true; render(); });
+    q('[data-fh-edit]').addEventListener('click', () => { editing = true; render(); });
+    q('[data-fh-done]').addEventListener('click', () => { editing = false; all = false; render(); });
+    window.addEventListener('kchingu-me', () => render());
+    render();
+  }
+</script>
+<style>
+  .favh { margin: 26px 0 0; padding: 16px 18px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--panel); }
+  .fh-head { display:flex; align-items:center; gap:10px; }
+  .fh-head h2 { margin:0; font-size:1.2rem; }
+  .fh-edit, .fh-link, .fh-done { margin-left:auto; border:0; background:none; color: var(--accent); font-weight:700; cursor:pointer; font-size:.9rem; padding:8px 4px; }
+  .fh-link { margin-left:0; } .fh-done { background: var(--accent); color:#fff; border-radius:999px; padding:8px 16px; }
+  .fh-lead { color: var(--muted); font-size:.9rem; margin:6px 0 10px; }
+  .fh-row { display:flex; align-items:center; gap:10px; margin:8px 0 0; }
+  .fh-chips { display:flex; flex-wrap:wrap; gap:8px; }
+  .fh-chips :global(button) { min-height:40px; padding:8px 14px; border-radius:999px; border:1.5px solid var(--line); background:#fff; font-weight:700; font-size:.9rem; cursor:pointer; color: var(--text); }
+  .fh-chips :global(button[aria-pressed="true"]) { background: var(--accent); border-color: var(--accent); color:#fff; }
+  .fh-cards { display:grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap:12px; margin-top:12px; }
+  .fh-cards:empty { display:none; }
+  .fh-cards :global(.fh-card) { border:1px solid var(--line); border-radius:14px; padding:12px 14px; background: var(--bg); }
+  .fh-cards :global(h3) { margin:0 0 6px; font-size:1.1rem; }
+  .fh-cards :global(.fh-b) { margin:0 0 6px; font-size:.9rem; } .fh-cards :global(.fh-b.on) { color: var(--accent); font-weight:700; }
+  .fh-cards :global(.fh-sub) { margin:10px 0 4px; font-size:.72rem; font-weight:800; letter-spacing:.04em; text-transform:uppercase; color: var(--muted); }
+  .fh-cards :global(ul) { list-style:none; margin:0; padding:0; display:grid; gap:6px; }
+  .fh-cards :global(.fh-ev li) { font-size:.88rem; } .fh-cards :global(.fh-ev small) { color: var(--muted); }
+  .fh-cards :global(.fh-ps a) { display:flex; gap:10px; align-items:center; color: var(--text); text-decoration:none; font-size:.88rem; font-weight:600; line-height:1.35; }
+  .fh-cards :global(.fh-ps a:hover span) { color: var(--accent); }
+  .fh-cards :global(.fh-ps img) { width:56px; height:42px; object-fit:cover; border-radius:8px; flex:none; background: var(--bg2); }
+  .fh-cards :global(.fh-ps span) { display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+  .fh-cards :global(.fh-none) { color: var(--muted); font-size:.88rem; margin:0; }
+  .fh-cards :global(.fh-links) { margin:10px 0 0; font-size:.88rem; font-weight:700; }
+</style>

@@ -1,5 +1,6 @@
 ---
 import { mk } from '../i18n/tr';
+import idolGroups from '../data/idol-groups.json';
 import { render, getCollection } from 'astro:content';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -111,6 +112,8 @@ const jsonLdPost = {
 };
 const jsonLd = { '@context': 'https://schema.org', '@graph': [{ ...jsonLdPost, '@context': undefined }, crumbs] };
 const seenImgs = new Set<string>(); // no repeated thumbnails on one page
+// Group profile or member profile post → one-tap "add to my favourites" (home then shows this group first).
+const favGroup = [...(idolGroups as any)['boy-groups'], ...(idolGroups as any)['girl-groups']].find((g: any) => slug === g.post || slug.startsWith(`who-is-${g.id}-`));
 ---
 <Base lang={lang} title={d.title} description={d.description} altPath={`posts/${slug}/`} langs={await postLangs(slug)} canonicalPath={fallback ? href('en', `posts/${slug}/`) : undefined} article={{ published: d.pubDate, section: d.category }} jsonLd={jsonLd} image={img ?? `${import.meta.env.BASE_URL}covers/${slug}-${contentLang}.jpg`}>
   <article class="post">
@@ -125,6 +128,7 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
           {ageDays <= 14 && <span class="fresh">{lang === 'ko' ? `최신 · ${ago}` : lang === 'ja' ? `新着 · ${ago}` : lang === 'id' ? `Baru · ${ago}` : lang === 'hu' ? `Friss · ${ago}` : lang === 'de' ? `Neu · ${ago}` : lang === 'es' ? `Nuevo · ${ago}` : `Fresh · ${ago}`}</span>}
         </p>
         <button type="button" class="savebtn" data-save data-u={href(lang, `posts/${slug}/`)} data-t={d.title} data-c={d.series === 'europe' ? 'europe' : d.category} data-on={d.category === 'travel' ? tx('🧳 In your trip cart', '🧳 여행 장바구니에 담김') : tx('❤️ Saved', '❤️ 저장됨')} data-off={d.category === 'travel' ? tx('🧳 Add to trip cart', '🧳 여행 장바구니에 담기') : tx('🤍 Save', '🤍 저장하기')} aria-pressed="false">{tx('🤍 Save', '🤍 저장하기')}</button>
+        {favGroup && <button type="button" class="savebtn" data-favg={favGroup.id} data-on={tx('💜 {g} is in my favourites', '💜 {g} 최애 등록됨').replace('{g}', lang === 'ko' ? favGroup.ko : favGroup.name)} data-off={tx('🤍 Add {g} to my favourites', '🤍 {g} 최애로 등록').replace('{g}', lang === 'ko' ? favGroup.ko : favGroup.name)} aria-pressed="false">{tx('🤍 Add {g} to my favourites', '🤍 {g} 최애로 등록').replace('{g}', lang === 'ko' ? favGroup.ko : favGroup.name)}</button>}
       </div>
     </header>
     {showHero && <img class:list={['hero-image', { wide: d.category === 'travel' }]} src={img} alt={d.title} />}
@@ -424,7 +428,13 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
   .savebtn[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color:#fff; }
 </style>
 <script>
-  import { isSaved, toggleSaved } from '../lib/me-client';
+  import { isSaved, toggleSaved, load, toggleFav } from '../lib/me-client';
+  document.querySelectorAll<HTMLButtonElement>('[data-favg]').forEach((b) => {
+    const id = b.dataset.favg!;
+    const paint = () => { const on = (load().fav || []).includes(id); b.setAttribute('aria-pressed', String(on)); b.textContent = on ? b.dataset.on! : b.dataset.off!; };
+    paint(); window.addEventListener('kchingu-me', paint);
+    b.addEventListener('click', () => { toggleFav(id); paint(); });
+  });
   document.querySelectorAll<HTMLButtonElement>('[data-save]').forEach((b) => {
     const paint = () => { const on = isSaved(b.dataset.u!); b.setAttribute('aria-pressed', String(on)); b.textContent = on ? b.dataset.on! : b.dataset.off!; };
     paint(); window.addEventListener('kchingu-me', paint);

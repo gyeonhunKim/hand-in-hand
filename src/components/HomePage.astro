@@ -7,6 +7,7 @@ import groupsData from '../data/idol-groups.json';
 import starsData from '../data/stars.json';
 import SpeakScript from './SpeakScript.astro';
 import TodayStrip from './TodayStrip.astro';
+import FavHome from './FavHome.astro';
 import { ui, href, type Lang } from '../i18n/ui';
 import { listPosts } from '../lib/posts';
 import { getTitles } from '../lib/titles';
@@ -88,6 +89,7 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
   </nav>
   <p class="pcredit">{ktoCredit(doors.map((d) => d.img), lang)}</p>
   <TodayStrip lang={lang} />
+  <FavHome lang={lang} />
 
   {secDefs.map((d, i) => {
     const sc = (sec as any)[d.key];
