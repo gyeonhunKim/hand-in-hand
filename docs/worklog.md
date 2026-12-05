@@ -66,7 +66,6 @@ Whoever picks up lane A next: start here.
 - **B (words + Seoul neighbourhoods):** 10 new word pages in `words.json` (+ `/learn/` pages, EN + KO) → Seoul neighbourhood guides (Seongsu, Ikseon-dong, Yeonnam/Mangwon, Euljiro, Seochon …, EN + KO, Busan-guide format, KOGL Type 1 photos from `public/photos/kto-*`).
 
 ## In progress
-- B, 2026-12-05 (audit TOP10 #2): "add to my trip". The trip cart already exists (travel posts → /me/ cart → planner prefill). Making it findable: cart link next to the button on travel posts, "your trip cart" line on home. No trip-planner files touched.
 - A, 2026-12-03 (owner, overnight batch): group posts who-are-txt / who-are-ateez / who-are-le-sserafim / who-are-itzy, jeju-in-winter-guide, how-to-say-happy-birthday / pretty / goodbye / happy-new-year-in-korean, what-does-yuyu-mean, kpop-fandom-names-list, how-to-buy-kpop-concert-tickets-korea, kpop-year-end-award-shows-2026, best-christmas-kdramas, korea-in-january-guide, naver-map-kakao-map-guide, korea-tax-refund-shopping-guide, korea-luggage-storage-delivery, haircut-in-seoul-guide, kbeauty-winter-skincare, christmas-europe-vs-korea, korean-cafe-culture, korean-wedding-guest-guide, korean-winter-street-food.
 - B, 2026-12-05: homepage images — waiting for the owner to re-send the ChatGPT images (birthday café, trip desk, rainy hanok street, concert crowd, hanok sunset, Seoul skyline; crop the skyline watermark, label "AI illustration"). Buttons use KTO/art-* photos until then.
 - K-content → trip series (A): K-drama fan trip to Seoul (3 days) left; K-pop 3-day trip + hotel Korean done — A, 2026-12-03.
@@ -92,6 +91,7 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - 'What the subtitles missed' episode posts (need the owner's 3–5 scene notes per episode)
 
 ## Done
+- B, 2026-12-05 (audit TOP10 #2): "add to my trip". The trip cart already exists (travel posts → /me/ cart → planner prefill). Making it findable: cart link next to the button on travel posts, "your trip cart" line on home. No trip-planner files touched. Tested in Playwright (add on Seochon guide → link → /me/#cart → planner ?c=seoul; home line en/ko; no JS errors). ba75cef.
 - B, 2026-12-05 (audit TOP10 #1): favourite artist → personalised home. Uses existing `fav` in `src/lib/me-client.ts` (syncs via /api/me/data, no API change). New: home "My favourites" block, `/data/fav-<lang>.json` index, "add to favourites" button on group profile posts (PostPage). Tested in Playwright (home picker, post toggle, /me/ chips, no JS errors). 5d11a67.
 - 12-05 B: KChingu 2.0 audit (`docs/kchingu-2.0-audit.md`) + fixes: 640 px card photos, WCAG contrast (accent/muted), card-strip CLS, meta description ≤160, home "Today on KChingu" strip — 0ca29fc; sitemap canonical-only — d3416b5
 - 12-05 B: Homepage revamp (A handover item 1): slogan "Experience Korea like your favorite K-pop stars" (en/ko/ja/id/hu/es/de) + 4 big buttons (Idol Locations, K-Drama Locations, K-pop Events, Plan Your Trip); sections below: K-Culture, Travel, then Learn and Europe; AI image rule added to CLAUDE.md; updates.json line — 400ba89
