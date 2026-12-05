@@ -1,0 +1,39 @@
+---
+// /artist/: all artist hubs.
+import Base from '../layouts/Base.astro';
+import { href, type Lang } from '../i18n/ui';
+import { mk } from '../i18n/tr';
+import { hubArtists } from '../lib/artists';
+import { small } from '../lib/img';
+interface Props { lang: Lang }
+const { lang } = Astro.props; const tx = mk(lang); const ko = lang === 'ko';
+const list = await hubArtists(lang);
+const boys = list.filter((a) => a.kind === 'boy'), girls = list.filter((a) => a.kind === 'girl');
+const title = tx('K-pop Artists: Members, Birthdays & Concerts for Each Group', 'K-pop 아티스트 모아보기: 그룹별 멤버 생일과 콘서트');
+const desc = tx('One page per K-pop group: member birthdays, upcoming concerts and events, a beginner\'s guide and member profiles.', '그룹마다 한 페이지: 멤버 생일, 다가오는 콘서트와 이벤트, 입문 가이드, 멤버 프로필.');
+---
+<Base lang={lang} title={title} description={desc} altPath="artist/">
+  <section class="ihero"><h1>{title}</h1><p>{desc}</p></section>
+  {[[tx('Boy groups', '보이그룹'), boys], [tx('Girl groups', '걸그룹'), girls]].map(([h, arr]: any) => arr.length > 0 && (
+    <section class="grp">
+      <h2>{h}</h2>
+      <div class="grid">{arr.map((a: any) => (
+        <a class="tile" href={href(lang, `artist/${a.id}/`)}>
+          {a.photo ? <img src={small(a.photo.src)} alt="" loading="lazy" decoding="async" /> : <span class="ph">🎤</span>}
+          <strong>{ko ? a.ko : a.name}</strong><small>{ko ? a.name : a.ko}{a.fandom ? ` · ${a.fandom}` : ''}</small>
+        </a>
+      ))}</div>
+    </section>
+  ))}
+  <p class="note">{tx('Group photos: Wikimedia Commons (free licences), credited on each page.', '그룹 사진: 위키미디어 공용(자유 라이선스), 각 페이지에 출처 표기.')}</p>
+</Base>
+<style>
+  .ihero h1 { font-size:2rem; margin:12px 0 6px; } .ihero p { color:var(--muted); }
+  .grp h2 { margin:24px 0 12px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(160px, 1fr)); gap:12px; }
+  .tile { display:flex; flex-direction:column; gap:4px; text-decoration:none; color:var(--text); background:var(--card, #fff); border:1px solid var(--line); border-radius:14px; overflow:hidden; padding-bottom:10px; }
+  .tile:hover { border-color:var(--accent); }
+  .tile img, .tile .ph { width:100%; aspect-ratio:4/3; object-fit:cover; display:block; background:var(--line); font-size:2rem; text-align:center; line-height:2.6; }
+  .tile strong, .tile small { padding:0 10px; } .tile small { color:var(--muted); font-size:.8rem; }
+  .note { color:var(--muted); font-size:.8rem; margin-top:20px; }
+</style>

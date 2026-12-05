@@ -1,0 +1,434 @@
+{
+ "_note": "Current members and birthdays for artist hubs (/artist/<id>/). Facts only from official profiles; keep in sync with kpop-korea-live.json birthdays. Order = by age.",
+ "groups": {
+  "stray-kids": [
+   {
+    "name": "Bang Chan",
+    "ko": "방찬",
+    "born": "1997-10-03"
+   },
+   {
+    "name": "Lee Know",
+    "ko": "리노",
+    "born": "1998-10-25"
+   },
+   {
+    "name": "Changbin",
+    "ko": "창빈",
+    "born": "1999-08-11"
+   },
+   {
+    "name": "Hyunjin",
+    "ko": "현진",
+    "born": "2000-03-20"
+   },
+   {
+    "name": "Han",
+    "ko": "한",
+    "born": "2000-09-14"
+   },
+   {
+    "name": "Felix",
+    "ko": "필릭스",
+    "born": "2000-09-15"
+   },
+   {
+    "name": "Seungmin",
+    "ko": "승민",
+    "born": "2000-09-22"
+   },
+   {
+    "name": "I.N",
+    "ko": "아이엔",
+    "born": "2001-02-08"
+   }
+  ],
+  "bts": [
+   {
+    "name": "Jin",
+    "ko": "진",
+    "born": "1992-12-04"
+   },
+   {
+    "name": "SUGA",
+    "ko": "슈가",
+    "born": "1993-03-09"
+   },
+   {
+    "name": "j-hope",
+    "ko": "제이홉",
+    "born": "1994-02-18"
+   },
+   {
+    "name": "RM",
+    "ko": "RM",
+    "born": "1994-09-12"
+   },
+   {
+    "name": "Jimin",
+    "ko": "지민",
+    "born": "1995-10-13"
+   },
+   {
+    "name": "V",
+    "ko": "뷔",
+    "born": "1995-12-30"
+   },
+   {
+    "name": "Jung Kook",
+    "ko": "정국",
+    "born": "1997-09-01"
+   }
+  ],
+  "blackpink": [
+   {
+    "name": "Jisoo",
+    "ko": "지수",
+    "born": "1995-01-03"
+   },
+   {
+    "name": "Jennie",
+    "ko": "제니",
+    "born": "1996-01-16"
+   },
+   {
+    "name": "Rosé",
+    "ko": "로제",
+    "born": "1997-02-11"
+   },
+   {
+    "name": "Lisa",
+    "ko": "리사",
+    "born": "1997-03-27"
+   }
+  ],
+  "twice": [
+   {
+    "name": "Nayeon",
+    "ko": "나연",
+    "born": "1995-09-22"
+   },
+   {
+    "name": "Jeongyeon",
+    "ko": "정연",
+    "born": "1996-11-01"
+   },
+   {
+    "name": "Momo",
+    "ko": "모모",
+    "born": "1996-11-09"
+   },
+   {
+    "name": "Sana",
+    "ko": "사나",
+    "born": "1996-12-29"
+   },
+   {
+    "name": "Jihyo",
+    "ko": "지효",
+    "born": "1997-02-01"
+   },
+   {
+    "name": "Mina",
+    "ko": "미나",
+    "born": "1997-03-24"
+   },
+   {
+    "name": "Dahyun",
+    "ko": "다현",
+    "born": "1998-05-28"
+   },
+   {
+    "name": "Chaeyoung",
+    "ko": "채영",
+    "born": "1999-04-23"
+   },
+   {
+    "name": "Tzuyu",
+    "ko": "쯔위",
+    "born": "1999-06-14"
+   }
+  ],
+  "aespa": [
+   {
+    "name": "Karina",
+    "ko": "카리나",
+    "born": "2000-04-11"
+   },
+   {
+    "name": "Giselle",
+    "ko": "지젤",
+    "born": "2000-10-30"
+   },
+   {
+    "name": "Winter",
+    "ko": "윈터",
+    "born": "2001-01-01"
+   },
+   {
+    "name": "Ningning",
+    "ko": "닝닝",
+    "born": "2002-10-23"
+   }
+  ],
+  "seventeen": [
+   {
+    "name": "S.COUPS",
+    "ko": "에스쿱스",
+    "born": "1995-08-08"
+   },
+   {
+    "name": "Jeonghan",
+    "ko": "정한",
+    "born": "1995-10-04"
+   },
+   {
+    "name": "Joshua",
+    "ko": "조슈아",
+    "born": "1995-12-30"
+   },
+   {
+    "name": "Jun",
+    "ko": "준",
+    "born": "1996-06-10"
+   },
+   {
+    "name": "Hoshi",
+    "ko": "호시",
+    "born": "1996-06-15"
+   },
+   {
+    "name": "Wonwoo",
+    "ko": "원우",
+    "born": "1996-07-17"
+   },
+   {
+    "name": "Woozi",
+    "ko": "우지",
+    "born": "1996-11-22"
+   },
+   {
+    "name": "DK",
+    "ko": "도겸",
+    "born": "1997-02-18"
+   },
+   {
+    "name": "Mingyu",
+    "ko": "민규",
+    "born": "1997-04-06"
+   },
+   {
+    "name": "The8",
+    "ko": "디에잇",
+    "born": "1997-11-07"
+   },
+   {
+    "name": "Seungkwan",
+    "ko": "승관",
+    "born": "1998-01-16"
+   },
+   {
+    "name": "Vernon",
+    "ko": "버논",
+    "born": "1998-02-18"
+   },
+   {
+    "name": "Dino",
+    "ko": "디노",
+    "born": "1999-02-11"
+   }
+  ],
+  "enhypen": [
+   {
+    "name": "Heeseung",
+    "ko": "희승",
+    "born": "2001-10-15"
+   },
+   {
+    "name": "Jay",
+    "ko": "제이",
+    "born": "2002-04-20"
+   },
+   {
+    "name": "Jake",
+    "ko": "제이크",
+    "born": "2002-11-15"
+   },
+   {
+    "name": "Sunghoon",
+    "ko": "성훈",
+    "born": "2002-12-08"
+   },
+   {
+    "name": "Sunoo",
+    "ko": "선우",
+    "born": "2003-06-24"
+   },
+   {
+    "name": "Jungwon",
+    "ko": "정원",
+    "born": "2004-02-09"
+   },
+   {
+    "name": "Ni-ki",
+    "ko": "니키",
+    "born": "2005-12-09"
+   }
+  ],
+  "txt": [
+   {
+    "name": "Yeonjun",
+    "ko": "연준",
+    "born": "1999-09-13"
+   },
+   {
+    "name": "Soobin",
+    "ko": "수빈",
+    "born": "2000-12-05"
+   },
+   {
+    "name": "Beomgyu",
+    "ko": "범규",
+    "born": "2001-03-13"
+   },
+   {
+    "name": "Taehyun",
+    "ko": "태현",
+    "born": "2002-02-05"
+   },
+   {
+    "name": "Huening Kai",
+    "ko": "휴닝카이",
+    "born": "2002-08-14"
+   }
+  ],
+  "ive": [
+   {
+    "name": "Gaeul",
+    "ko": "가을",
+    "born": "2002-09-24"
+   },
+   {
+    "name": "An Yujin",
+    "ko": "안유진",
+    "born": "2003-09-01"
+   },
+   {
+    "name": "Rei",
+    "ko": "레이",
+    "born": "2004-02-03"
+   },
+   {
+    "name": "Jang Wonyoung",
+    "ko": "장원영",
+    "born": "2004-08-31"
+   },
+   {
+    "name": "Liz",
+    "ko": "리즈",
+    "born": "2004-11-21"
+   },
+   {
+    "name": "Leeseo",
+    "ko": "이서",
+    "born": "2007-02-21"
+   }
+  ],
+  "le-sserafim": [
+   {
+    "name": "Sakura",
+    "ko": "사쿠라",
+    "born": "1998-03-19"
+   },
+   {
+    "name": "Kim Chaewon",
+    "ko": "김채원",
+    "born": "2000-08-01"
+   },
+   {
+    "name": "Huh Yunjin",
+    "ko": "허윤진",
+    "born": "2001-10-08"
+   },
+   {
+    "name": "Kazuha",
+    "ko": "카즈하",
+    "born": "2003-08-09"
+   },
+   {
+    "name": "Hong Eunchae",
+    "ko": "홍은채",
+    "born": "2006-11-10"
+   }
+  ],
+  "ateez": [
+   {
+    "name": "Seonghwa",
+    "ko": "성화",
+    "born": "1998-04-03"
+   },
+   {
+    "name": "Hongjoong",
+    "ko": "홍중",
+    "born": "1998-11-07"
+   },
+   {
+    "name": "Yunho",
+    "ko": "윤호",
+    "born": "1999-03-23"
+   },
+   {
+    "name": "Yeosang",
+    "ko": "여상",
+    "born": "1999-06-15"
+   },
+   {
+    "name": "San",
+    "ko": "산",
+    "born": "1999-07-10"
+   },
+   {
+    "name": "Mingi",
+    "ko": "민기",
+    "born": "1999-08-09"
+   },
+   {
+    "name": "Wooyoung",
+    "ko": "우영",
+    "born": "1999-11-26"
+   },
+   {
+    "name": "Jongho",
+    "ko": "종호",
+    "born": "2000-10-12"
+   }
+  ],
+  "itzy": [
+   {
+    "name": "Yeji",
+    "ko": "예지",
+    "born": "2000-05-26"
+   },
+   {
+    "name": "Lia",
+    "ko": "리아",
+    "born": "2000-07-21"
+   },
+   {
+    "name": "Ryujin",
+    "ko": "류진",
+    "born": "2001-04-17"
+   },
+   {
+    "name": "Chaeryeong",
+    "ko": "채령",
+    "born": "2001-06-05"
+   },
+   {
+    "name": "Yuna",
+    "ko": "유나",
+    "born": "2003-12-09"
+   }
+  ]
+ }
+}

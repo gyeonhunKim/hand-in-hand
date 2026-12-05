@@ -1,0 +1,6 @@
+---
+import ArtistPage from '../../components/ArtistPage.astro';
+import { hubArtists } from '../../lib/artists';
+export async function getStaticPaths() { return (await hubArtists('en')).map((artist) => ({ params: { id: artist.id }, props: { artist } })); }
+---
+<ArtistPage lang="en" artist={Astro.props.artist} />

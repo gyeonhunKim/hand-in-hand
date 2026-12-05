@@ -114,7 +114,7 @@ const jsonLdPost = {
 const jsonLd = { '@context': 'https://schema.org', '@graph': [{ ...jsonLdPost, '@context': undefined }, crumbs] };
 const seenImgs = new Set<string>(); // no repeated thumbnails on one page
 // Group profile or member profile post → one-tap "add to my favourites" (home then shows this group first).
-const favGroup = [...(idolGroups as any)['boy-groups'], ...(idolGroups as any)['girl-groups']].find((g: any) => slug === g.post || slug.startsWith(`who-is-${g.id}-`));
+const favGroup = [...(idolGroups as any)['boy-groups'], ...(idolGroups as any)['girl-groups']].find((g: any) => slug === g.post || slug === `who-are-${g.id}` || slug.startsWith(`who-is-${g.id}-`));
 ---
 <Base lang={lang} title={d.title} description={d.description} altPath={`posts/${slug}/`} langs={await postLangs(slug)} canonicalPath={fallback ? href('en', `posts/${slug}/`) : undefined} article={{ published: d.pubDate, section: d.category }} jsonLd={jsonLd} image={img ?? `${import.meta.env.BASE_URL}covers/${slug}-${contentLang}.jpg`}>
   <article class="post">
@@ -209,6 +209,7 @@ const favGroup = [...(idolGroups as any)['boy-groups'], ...(idolGroups as any)['
       <button type="button" class="savebtn" data-save data-u={href(lang, `posts/${slug}/`)} data-t={d.title} data-c={d.series === 'europe' ? 'europe' : d.category} data-on={d.category === 'travel' ? tx('🧳 In your trip cart', '🧳 여행 장바구니에 담김') : tx('❤️ Saved', '❤️ 저장됨')} data-off={d.category === 'travel' ? tx('🧳 Add to trip cart', '🧳 여행 장바구니에 담기') : tx('🤍 Save', '🤍 저장하기')} aria-pressed="false">{tx('🤍 Save', '🤍 저장하기')}</button>
       {d.category === 'travel' && <a class="cartlink" data-cartlink data-tpl={tx('🧳 My trip cart ({n}) →', '🧳 내 여행 장바구니 ({n}) →')} href={href(lang, 'me/') + '#cart'} hidden></a>}
       {favGroup && <button type="button" class="savebtn" data-favg={favGroup.id} data-on={tx('💜 {g} is in my favourites', '💜 {g} 최애 등록됨').replace('{g}', lang === 'ko' ? favGroup.ko : favGroup.name)} data-off={tx('🤍 Add {g} to my favourites', '🤍 {g} 최애로 등록').replace('{g}', lang === 'ko' ? favGroup.ko : favGroup.name)} aria-pressed="false">{tx('🤍 Add {g} to my favourites', '🤍 {g} 최애로 등록').replace('{g}', lang === 'ko' ? favGroup.ko : favGroup.name)}</button>}
+      {favGroup && <a class="cartlink hublink" href={href(lang, `artist/${favGroup.id}/`)}>{tx('🌟 All about {g}: members, birthdays, concerts →', '🌟 {g} 모아보기: 멤버 생일, 콘서트 →').replace('{g}', lang === 'ko' ? favGroup.ko : favGroup.name)}</a>}
     </div>
     <ShareBar lang={lang} title={d.title} image={img ?? `${import.meta.env.BASE_URL}covers/${slug}-${contentLang}.jpg`} />
     <Support lang={lang} />

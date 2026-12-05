@@ -1,0 +1,132 @@
+---
+// /artist/<id>/: everything we have on one group in one place. Built from data files + our posts (see src/lib/artists.ts).
+import Base from '../layouts/Base.astro';
+import MiniCard from './MiniCard.astro';
+import { href, locale, type Lang } from '../i18n/ui';
+import { mk } from '../i18n/tr';
+import { artistData, type Artist } from '../lib/artists';
+import { postSlug } from '../lib/posts';
+interface Props { lang: Lang; artist: Artist }
+const { lang, artist: a } = Astro.props; const tx = mk(lang); const ko = lang === 'ko';
+const d = await artistData(a, lang);
+const nm = ko ? a.ko : a.name;
+const loc = locale(lang);
+const fmt = (iso: string) => new Date(iso + 'T00:00:00Z').toLocaleDateString(loc, { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
+const fmtMD = (md: string) => new Date(`2000-${md}T00:00:00Z`).toLocaleDateString(loc, { day: 'numeric', month: 'long', timeZone: 'UTC' });
+const range = (s: string, e?: string) => (!e || e === s) ? fmt(s) : `${fmt(s)} – ${fmt(e)}`;
+const title = ko ? `${a.ko}(${a.name}) 모아보기: 멤버 생일, 콘서트 일정, 입문 가이드` : `${a.name} (${a.ko}): Members, Birthdays, Concerts & Guides`;
+const desc = ko
+  ? `${a.ko} 팬을 위한 한 페이지: ${a.fandom ? `팬덤 ${a.fandom}, ` : ''}${a.debut ? `${a.debut}년 데뷔, ` : ''}멤버 생일, 다가오는 공연, 입문 가이드와 멤버 프로필.`
+  : `Everything on ${a.name} in one place: ${a.fandom ? `fandom ${a.fandom}, ` : ''}${a.debut ? `debut ${a.debut}, ` : ''}member birthdays, upcoming concerts, a beginner's guide and member profiles.`;
+const upcoming = [
+  ...d.concerts.map((c: any) => ({ s: c.start, e: c.end, what: c.tour ? `${c.tour}` : tx('Concert', '콘서트'), where: [c.venue, c.city].filter(Boolean).join(', '), post: c.post, src: c.source, icon: '🎤' })),
+  ...d.events.map((e: any) => ({ s: e.start, e: e.end, what: ko ? e.ko : e.en, where: [e.place, e.area].filter(Boolean).join(', '), post: e.post, src: e.source, icon: e.type === 'fanmeet' ? '💜' : e.type === 'release' ? '💿' : e.type === 'popup' ? '🛍️' : '📅' })),
+].sort((x, y) => x.s.localeCompare(y.s)).slice(0, 25);
+const memberPosts = d.members;
+const memberSlugs = new Set(memberPosts.map((p: any) => postSlug(p.id)));
+const jsonLd = {
+  '@context': 'https://schema.org', '@type': 'MusicGroup', name: a.name, alternateName: a.ko,
+  ...(a.debut ? { foundingDate: String(a.debut) } : {}),
+  ...(d.birthdays.length ? { member: d.birthdays.map((b: any) => ({ '@type': 'Person', name: b.name, alternateName: b.ko })) } : {}),
+  ...(upcoming.length ? { event: upcoming.slice(0, 10).map((u) => ({ '@type': 'MusicEvent', name: `${a.name} – ${u.what}`, startDate: u.s, endDate: u.e || u.s, location: { '@type': 'Place', name: u.where || a.name } })) } : {}),
+};
+---
+<Base lang={lang} title={title} description={desc} altPath={`artist/${a.id}/`} jsonLd={jsonLd} image={a.photo?.src}>
+  <nav class="crumb"><a href={href(lang, 'artist/')}>{tx('All artists', '전체 아티스트')}</a> › {nm}</nav>
+  <section class="ahero">
+    {a.photo && (
+      <figure>
+        <img src={a.photo.src} alt={a.name} loading="eager" decoding="async" />
+        <figcaption>{a.name}, {a.photo.year}. {tx('Photo', '사진')}: {a.photo.author} / <a href={a.photo.file} rel="nofollow">Wikimedia Commons</a>, <a href={a.photo.licenceUrl} rel="nofollow">{a.photo.licence}</a></figcaption>
+      </figure>
+    )}
+    <div>
+      <h1>{ko ? <>{a.ko} <small>{a.name}</small></> : <>{a.name} <small>{a.ko}</small></>}</h1>
+      <ul class="facts">
+        {a.fandom && <li>💖 {tx('Fandom', '팬덤')}: <b>{a.fandom}</b></li>}
+        {a.debut && <li>🎂 {tx('Debut', '데뷔')}: <b>{a.debut}</b></li>}
+        {d.fullLineup && <li>👥 {tx('Members', '멤버')}: <b>{d.birthdays.length}</b></li>}
+        {upcoming.length > 0 && <li>🎤 {tx('Upcoming dates', '다가오는 일정')}: <b>{upcoming.length}</b></li>}
+      </ul>
+      <p class="acts">
+        {d.guideSlug && <a class="btn" href={href(lang, `posts/${d.guideSlug}/`)}>{tx(`Who are ${a.name}? Start here →`, `${a.ko} 입문 가이드 →`)}</a>}
+        <a class="btn ghost" href={href(lang, `vote/#${a.id}`)}>🗳️ {tx(`Vote for ${a.name}`, `${a.ko}에 투표하기`)}</a>
+      </p>
+    </div>
+  </section>
+
+  {d.birthdays.length > 0 && (
+    <section class="blk">
+      <h2>{d.fullLineup ? tx('Members & birthdays', '멤버와 생일') : tx('Member birthdays', '멤버 생일')}</h2>
+      <table class="bd">
+        <thead><tr><th>{tx('Member', '멤버')}</th><th>{tx('Birthday', '생일')}</th><th></th></tr></thead>
+        <tbody>{d.birthdays.map((b: any) => (
+          <tr><td><b>{ko ? b.ko : b.name}</b> <small>{ko ? b.name : b.ko}</small></td><td>{fmtMD(b.d)}{b.y ? `, ${b.y}` : ''}</td>
+          <td>{b.post ? <a href={href(lang, `posts/${b.post}/`)}>{tx('Profile →', '프로필 →')}</a> : null}</td></tr>
+        ))}</tbody>
+      </table>
+      <p class="note">{d.fullLineup ? tx('Current members, oldest first, from official profiles.', '현재 멤버, 나이순, 공식 프로필 기준.') : tx('Only the members we keep birthdays for so far.', '지금까지 생일을 정리해 둔 멤버만 있어요.')} <a href={href(lang, 'kpop-korea-now/')}>{tx('K-pop in Korea now →', '지금 한국 K-pop →')}</a></p>
+    </section>
+  )}
+
+  {memberPosts.length > 0 && (
+    <section class="blk">
+      <h2>{tx('Member profiles', '멤버 프로필')}</h2>
+      <div class="minis">{memberPosts.map((p: any) => <MiniCard lang={lang} post={p} />)}</div>
+    </section>
+  )}
+
+  <section class="blk">
+    <h2>{tx('Upcoming concerts & events', '다가오는 콘서트·이벤트')}</h2>
+    {upcoming.length ? (
+      <ul class="up">{upcoming.map((u) => (
+        <li><span class="d">{range(u.s, u.e)}</span><span class="w">{u.icon} <b>{u.what}</b>{u.where && <small>📍 {u.where}</small>}</span>
+        <span class="l">{u.post ? <a href={href(lang, `posts/${u.post}/`)}>{tx('Guide →', '가이드 →')}</a> : u.src ? <a href={u.src} rel="nofollow noopener" target="_blank">{tx('Source ↗', '출처 ↗')}</a> : null}</span></li>
+      ))}</ul>
+    ) : <p class="note">{tx('No upcoming dates in our list yet. We add tours when they are officially announced.', '아직 등록된 일정이 없어요. 공식 발표가 나오면 추가해요.')}</p>}
+    <p class="note">{tx('Dates from official notices and major media; always check the official ticket page.', '공식 공지와 주요 언론 기준이에요. 예매 전 공식 페이지를 꼭 확인하세요.')} <a href={href(lang, 'concerts/')}>{tx('All K-pop concerts →', '전체 K-pop 콘서트 →')}</a></p>
+  </section>
+
+  {d.guide && (
+    <section class="blk">
+      <h2>{tx('Start here', '여기서 시작')}</h2>
+      <div class="minis"><MiniCard lang={lang} post={d.guide} /></div>
+    </section>
+  )}
+
+  {d.related.length > 0 && (
+    <section class="blk">
+      <h2>{tx(`More on ${a.name}`, `${a.ko} 관련 글`)}</h2>
+      <div class="minis">{d.related.filter((p: any) => !memberSlugs.has(postSlug(p.id))).map((p: any) => <MiniCard lang={lang} post={p} />)}</div>
+    </section>
+  )}
+
+  <section class="blk trip">
+    <h2>{tx(`See ${a.name} in Korea`, `한국에서 ${a.ko} 만나기`)}</h2>
+    <ul>
+      <li><a href={href(lang, 'idol-trips/')}>{tx('Idol trips: K-pop places in Korea →', '아이돌 성지 여행 →')}</a></li>
+      <li><a href={href(lang, 'posts/seoul-kpop-concert-venues-where-to-stay/')}>{tx('Seoul concert venues & where to stay →', '서울 공연장과 숙소 →')}</a></li>
+      <li><a href={href(lang, 'posts/kpop-concert-etiquette-fanchant/')}>{tx('Fanchants & concert etiquette →', '응원법과 공연 매너 →')}</a></li>
+    </ul>
+  </section>
+</Base>
+<style>
+  .crumb { font-size:.85rem; color:var(--muted); margin:8px 0 12px; } .crumb a { color:var(--muted); }
+  .ahero { display:grid; grid-template-columns:minmax(0,1.1fr) minmax(0,1fr); gap:22px; align-items:center; margin-bottom:10px; }
+  .ahero figure { margin:0; } .ahero img { width:100%; aspect-ratio:3/2; object-fit:cover; border-radius:18px; display:block; }
+  .ahero figcaption { font-size:.72rem; color:var(--muted); margin-top:6px; }
+  .ahero h1 { font-size:2rem; line-height:1.15; margin:0 0 10px; } .ahero h1 small { font-size:1.1rem; color:var(--muted); font-weight:600; }
+  .facts { list-style:none; padding:0; margin:0 0 14px; display:flex; flex-wrap:wrap; gap:8px; }
+  .facts li { background:var(--card, #fff); border:1px solid var(--line); border-radius:999px; padding:5px 12px; font-size:.9rem; }
+  .acts { display:flex; flex-wrap:wrap; gap:8px; margin:0; }
+  .btn { display:inline-block; padding:10px 16px; border-radius:12px; background:var(--accent); color:#fff; text-decoration:none; font-weight:700; }
+  .btn.ghost { background:transparent; color:var(--accent); border:1px solid var(--accent); }
+  .blk { margin:26px 0; } .blk h2 { font-size:1.3rem; margin:0 0 12px; }
+  .minis { display:grid; grid-template-columns:repeat(auto-fill, minmax(260px, 1fr)); gap:10px; }
+  .bd { width:100%; border-collapse:collapse; } .bd th, .bd td { text-align:left; padding:8px 6px; border-bottom:1px solid var(--line); } .bd small { color:var(--muted); }
+  .up { list-style:none; padding:0; margin:0; } .up li { display:grid; grid-template-columns:150px 1fr auto; gap:10px; padding:10px 0; border-bottom:1px solid var(--line); align-items:baseline; }
+  .up .d { font-weight:700; font-size:.9rem; } .up .w small { display:block; color:var(--muted); } .up .l { font-size:.85rem; white-space:nowrap; }
+  .note { color:var(--muted); font-size:.85rem; }
+  .trip ul { padding-left:18px; } .trip li { margin:6px 0; }
+  @media (max-width:640px) { .ahero { grid-template-columns:1fr; } .ahero h1 { font-size:1.6rem; } .up li { grid-template-columns:1fr; gap:2px; } }
+</style>

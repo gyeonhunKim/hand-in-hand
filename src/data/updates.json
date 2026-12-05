@@ -1,6 +1,9 @@
 {
  "_note": "Reader-facing site updates (newest first). Shown in the footer (latest one) and on /updates/. en + ko required; other languages optional (fall back to en). link = path without language prefix.",
  "items": [
+  {"date": "2026-12-05", "link": "artist/",
+   "en": "New: artist pages for 26 K-pop groups. Members and birthdays, upcoming concerts and events, a beginner's guide and member profiles on one page.",
+   "ko": "새 기능: K-pop 26개 그룹 아티스트 페이지. 멤버 생일, 다가오는 콘서트·이벤트, 입문 가이드, 멤버 프로필을 한 페이지에."},
   {"date": "2026-12-05", "link": "posts/kpop-agencies-explained/",
    "en": "New: K-pop agencies explained. SM, YG, JYP and HYBE, their styles and groups, and the new global groups from NiziU to KATSEYE.",
    "ko": "새 글: K-pop 4대 기획사 정리. SM·YG·JYP·하이브의 색깔과 대표 그룹, 니쥬부터 캣츠아이까지 글로벌 그룹 이야기."},
