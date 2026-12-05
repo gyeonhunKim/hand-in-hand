@@ -21,10 +21,10 @@ const slugOf = (p: any) => p.id.split('/')[0];
 // Four big buttons (owner, 2026-12-05): "Korea travel for K-pop fans". Photos: KTO KOGL Type 1 and our own art-* illustrations.
 const P = (n: string) => `/photos/${n}.webp`;
 const doors = [
-  { key: 'idol', to: 'idol-trips/', img: P('art-photocards'), name: tx('Idol Locations', '아이돌 명소'), text: tx('Cafés, agencies and the places your idols went', '아이돌이 다녀간 카페, 소속사, 명소') },
+  { key: 'idol', to: 'idol-trips/', img: P('art-ai-birthday-cafe'), ai: true, name: tx('Idol Locations', '아이돌 명소'), text: tx('Cafés, agencies and the places your idols went', '아이돌이 다녀간 카페, 소속사, 명소') },
   { key: 'drama', to: 'filming-locations/', img: P('kto-goblin-breakwater'), name: tx('K-Drama Locations', 'K-드라마 촬영지'), text: tx('The real places from the scenes, with directions', '드라마 속 그 장소, 가는 법까지') },
-  { key: 'events', to: 'kpop-korea-now/', img: P('art-lightstick-ocean'), name: tx('K-pop Events', 'K-pop 이벤트'), text: tx('Concerts, pop-ups and birthday cafés in Korea now', '지금 한국의 콘서트, 팝업, 생일 카페') },
-  { key: 'trip', to: 'trip-planner/', img: P('kto-bukchon-roofs'), name: tx('Plan Your Trip', '여행 계획하기'), text: tx('Days, budget and where to stay', '일정, 경비, 숙소까지') },
+  { key: 'events', to: 'kpop-korea-now/', img: P('art-ai-concert-crowd'), ai: true, name: tx('K-pop Events', 'K-pop 이벤트'), text: tx('Concerts, pop-ups and birthday cafés in Korea now', '지금 한국의 콘서트, 팝업, 생일 카페') },
+  { key: 'trip', to: 'trip-planner/', img: P('art-ai-trip-desk'), ai: true, name: tx('Plan Your Trip', '여행 계획하기'), text: tx('Days, budget and where to stay', '일정, 경비, 숙소까지') },
 ];
 // Sections below the buttons: K-culture first, then travel; Learn and Europe further down.
 const secDefs = [
@@ -84,6 +84,7 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
       <a class={`door ${d.key}`} href={href(lang, d.to)}>
                 <img src={small(d.img)} alt="" loading="eager" fetchpriority={i === 0 ? 'high' : undefined} decoding="async" width="600" height="400" />
         <span class="shade"></span>
+        {(d as any).ai && <em class="aitag">{tx('AI illustration', 'AI 일러스트')}</em>}
         <span class="dtext"><strong>{d.name}</strong><span>{d.text}</span></span>
       </a>
     ))}
@@ -204,6 +205,7 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
   .hero h1 { margin:0 0 8px; font-size: clamp(1.8rem, 4.6vw, 2.7rem); line-height:1.2; }
   .lead { color: var(--muted); font-size:1.05rem; margin:0; }
   .nw { white-space:nowrap; }
+  .door .aitag { position:absolute; top:8px; right:8px; z-index:2; font-style:normal; font-size:.62rem; font-weight:700; color:#fff; background:rgba(0,0,0,.45); padding:2px 7px; border-radius:999px; }
   .doors { display:grid; grid-template-columns: repeat(4, 1fr); gap:12px; }
   .door { position:relative; display:block; aspect-ratio: 4 / 5; border-radius: var(--radius); overflow:hidden; text-decoration:none; color:#fff; background:#222; }
   .door img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; transition: transform .4s; }
