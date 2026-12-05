@@ -18,11 +18,11 @@ sources:
 
 ## Portraits of Delusion (Disney+) · 6 Januari 2027
 **Suzy** (mantan **miss A**) dan **Kim Seon-ho** bertemu lagi setelah *Start-Up*. Tahun 1935, Gyeongseong (Seoul zaman dulu): seorang pelukis dipanggil untuk melukis pemilik hotel misterius yang tidak terlihat selama 50 tahun, dan ia malah menemukan seorang wanita muda. Drama romansa thriller fantasi yang diadaptasi dari webtoon, disutradarai oleh Han Jae-rim.
-<a class="yt" href="https://www.youtube.com/results?search_query=Portraits+of+Delusion+Disney%2B+official+trailer" data-artist="Portraits of Delusion" data-song="Disney+ · 6 Jan 2027" data-hue="330"></a>
+<div class="yt" data-id="ENfs5tpbL5g" data-artist="Portraits of Delusion" data-song="Disney+ · 6 Jan 2027" data-hue="330"></div>
 
 ## All of Us Are Dead season 2 (Netflix)
 Drama zombie anak SMA yang meledak ini kembali, kabarnya di **awal 2027**; Netflix belum mengonfirmasi tanggalnya.
-<a class="yt" href="https://www.youtube.com/results?search_query=All+of+Us+Are+Dead+season+2+Netflix+teaser" data-artist="All of Us Are Dead 2" data-song="Netflix · 2027" data-hue="160"></a>
+<div class="yt" data-id="017_tQvH3_w" data-artist="All of Us Are Dead 2" data-song="Netflix · 2027" data-hue="160"></div>
 
 ## Moving season 2 (Disney+)
 Saga keluarga dengan kekuatan super yang jadi salah satu drama Korea terlaris di Disney+ ini akan kembali.

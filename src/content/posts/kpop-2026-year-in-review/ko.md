@@ -26,7 +26,7 @@ sources:
 ## 2. 스트레이 키즈: 앨범 왕
 스트레이 키즈는 **K-pop 최초로 빌보드 연말 톱 앨범 세일즈 아티스트 차트 1위**에 올랐어요. 올해 가장 많이 팔린 앨범에 두 장이 들어갔어요.
 
-<a class="yt" href="https://www.youtube.com/results?search_query=Stray+Kids+Do+It+official+MV" data-artist="Stray Kids" data-song="Do It" data-hue="350"></a>
+<div class="yt" data-id="NED7nev2ywQ" data-artist="Stray Kids" data-song="Do It" data-hue="350"></div>
 
 ## 3. 헌트릭스와 "Golden": 애니메이션에서 나온 K-pop
 넷플릭스 *케이팝 데몬 헌터스*의 가상 걸그룹이 진짜 차트의 강자가 됐어요. **연말 톱 아티스트 듀오/그룹 2위**, 그리고 "Golden"은 틱톡부터 서울 노래방까지 어디서나 들렸죠.
@@ -36,27 +36,27 @@ sources:
 ## 4. 캣츠아이: 글로벌 걸그룹
 하이브와 게펜이 만든 그룹으로, 빌보드 연말 톱 아티스트 차트에서 **듀오/그룹 3위**(전체 25위)에 올랐어요. BTS와 헌트릭스 바로 다음이에요.
 
-<a class="yt" href="https://www.youtube.com/results?search_query=KATSEYE+official+music+video" data-artist="KATSEYE" data-song="Official MV" data-hue="300"></a>
+<div class="yt" data-id="R2-yomhYAj4" data-artist="KATSEYE" data-song="Gnarly · Official MV" data-hue="300"></div>
 
 ## 5. 제니: 솔로 아티스트
 제니는 빌보드 연말 톱 아티스트 차트에 오른 **유일한 K-pop 솔로 가수**였어요.
 
-<a class="yt" href="https://www.youtube.com/results?search_query=JENNIE+official+MV" data-artist="JENNIE" data-song="Official MV" data-hue="330"></a>
+<div class="yt" data-id="JSFG-IE8n_c" data-artist="JENNIE" data-song="like JENNIE · Official MV" data-hue="330"></div>
 
 ## 6. 에이티즈, 리센느, 에스파 등
 - **에이티즈**는 *GOLDEN HOUR : Part.5*로 올해 가장 많이 팔린 앨범 목록에 이름을 올렸어요.
 - **리센느**는 5\~9월 멜론의 새 글로벌-K 차트(한국·중국·일본 통합)에서 가장 자주 1위를 했어요.
 - **에스파, 르세라핌, 라이즈, 있지**도 이 차트 1위를 찍었어요.
 
-<a class="yt" href="https://www.youtube.com/results?search_query=ATEEZ+GOLDEN+HOUR+Part.5+official+MV" data-artist="ATEEZ" data-song="GOLDEN HOUR : Part.5" data-hue="20"></a>
-<a class="yt" href="https://www.youtube.com/results?search_query=RESCENE+official+MV" data-artist="RESCENE" data-song="Official MV" data-hue="190"></a>
+<div class="yt" data-id="-q_S27LbNKU" data-artist="ATEEZ" data-song="BAD · GOLDEN HOUR : Part.5" data-hue="20"></div>
+<div class="yt" data-id="pey3E47eSc8" data-artist="RESCENE" data-song="With · Official MV" data-hue="190"></div>
 
 ## 7. 주목할 신인
 - **키키(KiiiKiii)**: "404 (New Era)"가 빌보드 상반기 결산에서 올해의 K-pop 노래 1위로 꼽혔어요.
 - **알파드라이브원**: 서바이벌 *보이즈 2 플래닛*을 거쳐 2026년 1월 데뷔했어요.
 - **코르티스**: 빅히트의 힙합 성향 보이그룹으로, 다른 신인들과 함께 "Z세대 힙합" 흐름을 이끌고 있어요.
 
-<a class="yt" href="https://www.youtube.com/results?search_query=KiiiKiii+404+New+Era+official+MV" data-artist="KiiiKiii" data-song="404 (New Era)" data-hue="268"></a>
+<div class="yt" data-id="zhHB4dZTChw" data-artist="KiiiKiii" data-song="404 (New Era)" data-hue="268"></div>
 
 <div class="localtip">
 

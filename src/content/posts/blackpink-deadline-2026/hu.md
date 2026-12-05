@@ -22,7 +22,7 @@ sources:
 - A **Deadline** mini album **2026. február 27-én** jelent meg, öt számmal, köztük a "JUMP"-pal.
 - **2026. augusztus 8.:** tíz éve debütáltak a "Whistle" és a "Boombayah" című számokkal, 2016-ban.
 
-<a class="yt" href="https://www.youtube.com/results?search_query=BLACKPINK+%27JUMP%27+Official+MV" data-artist="BLACKPINK" data-song="JUMP (official MV)" data-hue="330"></a>
+<div class="yt" data-id="CgCVZdcKcqY" data-artist="BLACKPINK" data-song="JUMP (official MV)" data-hue="330"></div>
 
 ## Négy ember, négy karrier, egy csapat
 A BLACKPINK-ot ma az teszi különlegessé, hogy mind a négy tag önmagában is sztár, mégis csapatként térnek vissza:

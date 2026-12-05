@@ -26,7 +26,7 @@ In den Billboard-Jahrescharts standen BTS zum Rekordwert von drei Mal an der Spi
 ## 2. Stray Kids: die Album-Könige
 Stray Kids waren der **erste K-Pop-Act, der die Billboard-Jahrescharts Top Album Sales Artists anführte**, mit zwei Alben unter den meistverkauften des Jahres.
 
-<a class="yt" href="https://www.youtube.com/results?search_query=Stray+Kids+Do+It+official+MV" data-artist="Stray Kids" data-song="Do It" data-hue="350"></a>
+<div class="yt" data-id="NED7nev2ywQ" data-artist="Stray Kids" data-song="Do It" data-hue="350"></div>
 
 ## 3. HUNTR/X und "Golden": K-Pop aus einem Animationsfilm
 Die fiktive Girlgroup aus Netflix' *KPop Demon Hunters* wurde zu einer echten Chart-Macht: **Platz 2 in den Jahrescharts Top Artists – Duo/Group**, und "Golden" war überall, von TikTok bis zu den Karaokeräumen in Seoul.
@@ -36,27 +36,27 @@ Die fiktive Girlgroup aus Netflix' *KPop Demon Hunters* wurde zu einer echten Ch
 ## 4. KATSEYE: die globale Girlgroup
 Die Gruppe von HYBE x Geffen landete in den Billboard-Jahrescharts Top Artists auf **Platz 3 unter den Duos und Gruppen** (Platz 25 insgesamt), nur hinter BTS und HUNTR/X.
 
-<a class="yt" href="https://www.youtube.com/results?search_query=KATSEYE+official+music+video" data-artist="KATSEYE" data-song="Official MV" data-hue="300"></a>
+<div class="yt" data-id="R2-yomhYAj4" data-artist="KATSEYE" data-song="Gnarly · Official MV" data-hue="300"></div>
 
 ## 5. JENNIE: die Solokünstlerin
 JENNIE war die **einzige K-Pop-Solokünstlerin** in den Billboard-Jahrescharts Top Artists.
 
-<a class="yt" href="https://www.youtube.com/results?search_query=JENNIE+official+MV" data-artist="JENNIE" data-song="Official MV" data-hue="330"></a>
+<div class="yt" data-id="JSFG-IE8n_c" data-artist="JENNIE" data-song="like JENNIE · Official MV" data-hue="330"></div>
 
 ## 6. ATEEZ, RESCENE, aespa und mehr
 - **ATEEZ** setzten ihre Albumserie fort: *GOLDEN HOUR : Part.5* gehört zu den meistverkauften Alben des Jahres.
 - **RESCENE** stand zwischen Mai und September öfter an der Spitze von Melons neuer Global-K-Chart (Korea, China und Japan zusammen) als alle anderen.
 - **aespa, LE SSERAFIM, RIIZE und ITZY** erreichten in dieser Chart ebenfalls Platz 1.
 
-<a class="yt" href="https://www.youtube.com/results?search_query=ATEEZ+GOLDEN+HOUR+Part.5+official+MV" data-artist="ATEEZ" data-song="GOLDEN HOUR : Part.5" data-hue="20"></a>
-<a class="yt" href="https://www.youtube.com/results?search_query=RESCENE+official+MV" data-artist="RESCENE" data-song="Official MV" data-hue="190"></a>
+<div class="yt" data-id="-q_S27LbNKU" data-artist="ATEEZ" data-song="BAD · GOLDEN HOUR : Part.5" data-hue="20"></div>
+<div class="yt" data-id="pey3E47eSc8" data-artist="RESCENE" data-song="With · Official MV" data-hue="190"></div>
 
 ## 7. Rookies, die du im Auge behalten solltest
 - **KiiiKiii**: "404 (New Era)" wurde von Billboards Jahresmitte-Liste zum besten K-Pop-Song des bisherigen Jahres 2026 gekürt.
 - **ALPHA DRIVE ONE**: debütierte im Januar 2026 nach der Survival-Show *BOYS II PLANET*.
 - **CORTIS**: Big Hits hip-hop-lastige Boygroup, die zusammen mit anderen neuen Acts eine "Gen-Z-Hip-Hop"-Welle anführt.
 
-<a class="yt" href="https://www.youtube.com/results?search_query=KiiiKiii+404+New+Era+official+MV" data-artist="KiiiKiii" data-song="404 (New Era)" data-hue="268"></a>
+<div class="yt" data-id="zhHB4dZTChw" data-artist="KiiiKiii" data-song="404 (New Era)" data-hue="268"></div>
 
 <div class="localtip">
 

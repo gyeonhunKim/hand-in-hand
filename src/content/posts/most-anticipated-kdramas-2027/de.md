@@ -18,11 +18,11 @@ sources:
 
 ## Portraits of Delusion (Disney+) · 6. Januar 2027
 **Suzy** (früher bei **miss A**) und **Kim Seon-ho** sehen sich nach *Start-Up* wieder. 1935, Gyeongseong (das alte Seoul): Ein Maler wird engagiert, um die geheimnisvolle Besitzerin eines Hotels zu malen, die seit 50 Jahren nicht mehr gesehen wurde, und findet eine junge Frau. Eine Fantasy-Thriller-Romanze nach einem Webtoon, Regie: Han Jae-rim.
-<a class="yt" href="https://www.youtube.com/results?search_query=Portraits+of+Delusion+Disney%2B+official+trailer" data-artist="Portraits of Delusion" data-song="Disney+ · 6 Jan 2027" data-hue="330"></a>
+<div class="yt" data-id="ENfs5tpbL5g" data-artist="Portraits of Delusion" data-song="Disney+ · 6 Jan 2027" data-hue="330"></div>
 
 ## All of Us Are Dead Staffel 2 (Netflix)
 Der Zombie-Highschool-Hit kehrt zurück, angeblich **Anfang 2027**; Netflix hat noch keinen Termin bestätigt.
-<a class="yt" href="https://www.youtube.com/results?search_query=All+of+Us+Are+Dead+season+2+Netflix+teaser" data-artist="All of Us Are Dead 2" data-song="Netflix · 2027" data-hue="160"></a>
+<div class="yt" data-id="017_tQvH3_w" data-artist="All of Us Are Dead 2" data-song="Netflix · 2027" data-hue="160"></div>
 
 ## Moving Staffel 2 (Disney+)
 Die Familiensaga mit Superkräften, die zu einem der größten koreanischen Hits von Disney+ wurde, kommt zurück.

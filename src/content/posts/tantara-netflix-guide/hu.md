@@ -25,7 +25,7 @@ sources:
 ## A történet (spoilermentesen)
 Két szegény családból származó gyerekkori barát arról álmodik, hogy befut a **koreai zenei és szórakoztatóiparban**, az **1960-as évektől a 80-as évekig**: abban az időszakban, amikor a koreai pop, a tévé és a sztárkultusz megszületett.
 
-<a class="yt" href="https://www.youtube.com/results?search_query=Tantara+Netflix+official+trailer" data-artist="Tantara" data-song="Official trailer" data-hue="35"></a>
+<div class="yt" data-id="jotnnMcKTBU" data-artist="Tantara" data-song="Official trailer" data-hue="35"></div>
 
 ## A történelem a háttérben (miért izgatottak a koreaiak)
 - Az 1960-as években a koreai zenészek gyakran az **amerikai katonai bázisok színpadain** kezdték, ahol rockot, soult és dzsesszt tanultak.

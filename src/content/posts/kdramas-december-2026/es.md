@@ -18,16 +18,16 @@ Diciembre es un gran mes para los K-dramas. Esto es lo que llega y cuál convien
 
 ## Tantara (탄타라) · Netflix · 11 de diciembre
 El estreno más importante del mes: **Song Hye-kyo** y **Gong Yoo** juntos en pantalla por primera vez, además de **Seolhyun** (antes del grupo **AOA**) y **Cha Seung-won**. Es un drama de época sobre dos amigos de la infancia de familias pobres que persiguen un sueño en **el mundo de la música y el espectáculo de Corea, de los años 60 a los 80**, escrito por **Noh Hee-kyung** (*Our Blues*). Netflix lo estrena por partes a lo largo de diciembre.
-<a class="yt" href="https://www.youtube.com/results?search_query=Tantara+Netflix+official+trailer" data-artist="Tantara" data-song="Netflix · 11 Dec" data-hue="35"></a>
+<div class="yt" data-id="jotnnMcKTBU" data-artist="Tantara" data-song="Netflix · 11 Dec" data-hue="35"></div>
 👉 [Nuestra guía completa de Tantara](/es/posts/tantara-netflix-guide/)
 
 ## The Second Signal (시그널 2) · tvN · 7 de diciembre
 Diez años después de *Signal*, uno de los thrillers coreanos más queridos de todos los tiempos, vuelve el walkie-talkie que conecta el pasado y el presente. **Kim Hye-soo** y **Lee Je-hoon** regresan, junto con la guionista **Kim Eun-hee**. Una temporada corta (se habla de 8 episodios).
-<a class="yt" href="https://www.youtube.com/results?search_query=Signal+2+tvN+official+teaser" data-artist="The Second Signal" data-song="tvN · 7 Dec" data-hue="220"></a>
+<div class="yt" data-id="4BoKOq43TD0" data-artist="The Second Signal" data-song="tvN · 7 Dec" data-hue="220"></div>
 
-## Gift (선물) · tvN · 5 de diciembre
+## Gift (기프트) · tvN · 5 de diciembre
 Protagonizado por **Kim Woo-bin**. Consulta tu plataforma de streaming local para saber si está disponible fuera de Corea.
-<a class="yt" href="https://www.youtube.com/results?search_query=Gift+tvN+Kim+Woo-bin+drama+teaser" data-artist="Gift" data-song="tvN · 5 Dec" data-hue="300"></a>
+<div class="yt" data-id="DrUWWPN8-9g" data-artist="Gift" data-song="tvN · 5 Dec" data-hue="300"></div>
 
 ## Sacred Jewel · JTBC · 5 de diciembre
 También empieza este mes en JTBC.

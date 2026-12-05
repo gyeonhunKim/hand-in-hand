@@ -18,7 +18,7 @@ sources:
 - **デビュー:** **2025年8月18日**、**「What You Want」**。2025年9月に1st EP**『Color Outside the Lines』**。
 - **サウンド:** ヒップホップ寄りで、遊び心があってゆるい、まさに「Z世代」。
 
-<a class="yt" href="https://www.youtube.com/results?search_query=CORTIS+%27What+You+Want%27+Official+MV" data-artist="CORTIS" data-song="What You Want (official MV)" data-hue="150"></a>
+<div class="yt" data-id="e2OpbOv_JiQ" data-artist="CORTIS" data-song="What You Want (official MV)" data-hue="150"></div>
 
 ## ほかと違うところ
 多くのK-POPグループには、メインボーカル、メインダンサー、ラッパー、ビジュアルといった決まったポジションがあります。**CORTISにはポジションがありません。** メンバーが**作詞・作曲、プロデュース、振り付け、さらにMVの演出・撮影まで**参加します。BIGHITは自分たちで作品を作るグループだと紹介していて、それが伝わってきます。MVは「大がかりな制作に乗せられた」というより、友だち同士で何かを作っている感じ。

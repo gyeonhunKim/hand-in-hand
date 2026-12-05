@@ -22,7 +22,7 @@ sources:
 - Mini album **Deadline** rilis pada **27 Februari 2026**, berisi lima lagu termasuk "JUMP".
 - **8 Agustus 2026:** sepuluh tahun sejak debut mereka dengan "Whistle" dan "Boombayah" pada 2016.
 
-<a class="yt" href="https://www.youtube.com/results?search_query=BLACKPINK+%27JUMP%27+Official+MV" data-artist="BLACKPINK" data-song="JUMP (official MV)" data-hue="330"></a>
+<div class="yt" data-id="CgCVZdcKcqY" data-artist="BLACKPINK" data-song="JUMP (official MV)" data-hue="330"></div>
 
 ## Empat orang, empat karier, satu grup
 Yang bikin BLACKPINK istimewa sekarang adalah keempat membernya masing-masing sudah jadi bintang, tapi tetap kembali sebagai grup:

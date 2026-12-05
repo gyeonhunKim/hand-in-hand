@@ -25,7 +25,7 @@ sources:
 ## Ceritanya (tanpa spoiler)
 Dua sahabat masa kecil dari keluarga miskin bermimpi menjadi besar di **industri musik dan hiburan Korea**, dari **tahun 1960-an hingga 1980-an**: masa ketika musik pop, TV, dan dunia selebritas Korea baru lahir.
 
-<a class="yt" href="https://www.youtube.com/results?search_query=Tantara+Netflix+official+trailer" data-artist="Tantara" data-song="Official trailer" data-hue="35"></a>
+<div class="yt" data-id="jotnnMcKTBU" data-artist="Tantara" data-song="Official trailer" data-hue="35"></div>
 
 ## Sejarah di baliknya (kenapa orang Korea excited)
 - Pada tahun 1960-an, musisi Korea sering memulai karier di **panggung pangkalan militer AS**, tempat mereka belajar rock, soul, dan jazz.

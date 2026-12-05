@@ -25,7 +25,7 @@ A *KPop Demon Hunters* után Hollywood még több K-popot szeretne. A **K-Pop: T
 ## Miért fontos?
 Ritka Hollywood-film, amely egy K-pop céggel **együtt** készül, nem csak a K-popról szól. A HYBE a BTS ügynöksége, így a rajongók azt várják, hogy belülről láthatják a trainee- és debütrendszert.
 
-<a class="yt" href="https://www.youtube.com/results?search_query=K-Pop+The+Debut+official+trailer+Paramount" data-artist="K-Pop: The Debut" data-song="Paramount · 2027" data-hue="290"></a>
+<div class="yt" data-id="7gD0HseFe4s" data-artist="K-Pop: The Debut" data-song="Paramount · 2027" data-hue="290"></div>
 
 <div class="localtip">
 

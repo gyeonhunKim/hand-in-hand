@@ -18,11 +18,11 @@ En Corea, a los idols que se convierten en actores se les llama **연기돌** (*
 
 ## Suzy (miss A) · Portraits of Delusion · Disney+, 6 de enero de 2027
 Un romance de vampiros en el Seúl de 1935 junto a **Kim Seon-ho**. También se dice que Suzy protagonizará la serie de Netflix **Men of the Harem**.
-<a class="yt" href="https://www.youtube.com/results?search_query=Portraits+of+Delusion+Disney%2B+official+trailer" data-artist="Suzy" data-song="Portraits of Delusion" data-hue="330"></a>
+<div class="yt" data-id="ENfs5tpbL5g" data-artist="Suzy" data-song="Portraits of Delusion" data-hue="330"></div>
 
 ## Seolhyun (AOA) · Tantara · Netflix, 11 de diciembre de 2026
 Al lado de Song Hye-kyo y Gong Yoo en el drama de Netflix sobre el mundo del espectáculo entre los años 60 y 80. Un papel muy acertado: una exidol en una historia sobre el nacimiento del pop coreano. 👉 [Guía de Tantara](/es/posts/tantara-netflix-guide/)
-<a class="yt" href="https://www.youtube.com/results?search_query=Tantara+Netflix+official+trailer" data-artist="Seolhyun" data-song="Tantara" data-hue="35"></a>
+<div class="yt" data-id="jotnnMcKTBU" data-artist="Seolhyun" data-song="Tantara" data-hue="35"></div>
 
 ## Llegan en 2027 (según informes)
 - **Yoona (Girls' Generation)** · *Unnatural* (tvN), con Lee Jin-wook.

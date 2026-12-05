@@ -18,7 +18,7 @@ If you've been hearing the name **CORTIS** everywhere this year, you're not alon
 - **Debut:** **18 August 2025** with **"What You Want"**, followed by their first EP **"Color Outside the Lines"** in September 2025.
 - **Sound:** hip-hop-leaning, playful and loose, very much "Gen Z".
 
-<a class="yt" href="https://www.youtube.com/results?search_query=CORTIS+%27What+You+Want%27+Official+MV" data-artist="CORTIS" data-song="What You Want (official MV)" data-hue="150"></a>
+<div class="yt" data-id="e2OpbOv_JiQ" data-artist="CORTIS" data-song="What You Want (official MV)" data-hue="150"></div>
 
 ## What makes them different
 Most K-pop groups have clear positions: main vocal, main dancer, rapper, visual. **CORTIS don't have fixed positions.** The members take part in **writing the songs, producing, choreography and even directing and filming their videos**. BigHit has called them a group that makes its own work, and you can feel it: the videos look like friends making something together, not a big production that happened to them.

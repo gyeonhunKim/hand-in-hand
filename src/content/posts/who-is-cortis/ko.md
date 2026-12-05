@@ -19,7 +19,7 @@ sources:
 - **데뷔:** **2025년 8월 18일 "What You Want"**, 이어서 2025년 9월 첫 EP **"Color Outside the Lines"**.
 - **음악:** 힙합 느낌이 강하고, 장난스럽고 자유로운, 딱 "Z세대" 스타일.
 
-<a class="yt" href="https://www.youtube.com/results?search_query=CORTIS+%27What+You+Want%27+Official+MV" data-artist="CORTIS" data-song="What You Want (공식 뮤직비디오)" data-hue="150"></a>
+<div class="yt" data-id="e2OpbOv_JiQ" data-artist="CORTIS" data-song="What You Want (공식 뮤직비디오)" data-hue="150"></div>
 
 ## 무엇이 다를까
 대부분의 K-팝 그룹은 메인보컬, 메인댄서, 래퍼, 비주얼처럼 포지션이 정해져 있어요. **코르티스는 정해진 포지션이 없어요.** 멤버들이 **작사·작곡, 프로듀싱, 안무, 뮤직비디오 연출과 촬영까지** 함께해요. 빅히트도 스스로 만드는 그룹이라고 소개했고, 실제로 영상을 보면 큰 제작진이 만들어 준 작품이 아니라 친구들이 함께 만든 느낌이 나요.

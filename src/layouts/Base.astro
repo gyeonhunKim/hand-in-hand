@@ -409,14 +409,15 @@ const nav: { key: string; to: string; en?: string; ko?: string; ja?: string; id?
   .yt { position:relative; display:block; aspect-ratio:16/9; max-width:560px; margin:14px 0 18px; border-radius:14px; overflow:hidden; cursor:pointer; text-decoration:none; color:#fff;
     background: radial-gradient(circle at 85% 15%, hsl(var(--h,330) 75% 42%), transparent 60%), radial-gradient(circle at 5% 95%, hsl(calc(var(--h,330) + 140) 70% 30%), transparent 60%), #0a0a0f; box-shadow: var(--shadow); }
   .yt .yt-k { position:absolute; left:18px; top:16px; background:#e50914; color:#fff; font-weight:900; font-size:.8rem; border-radius:4px; padding:1px 6px; }
-  .yt .yt-l { position:absolute; left:48px; top:18px; font-size:.7rem; letter-spacing:.2em; font-weight:700; opacity:.85; }
-  .yt .yt-a { position:absolute; left:18px; bottom:46px; font-size:clamp(1.4rem,5vw,2.2rem); font-weight:900; line-height:1.1; }
-  .yt .yt-s { position:absolute; left:18px; bottom:20px; font-size:.95rem; font-weight:700; opacity:.9; letter-spacing:.04em; }
+  .yt .yt-l { position:absolute; left:48px; top:18px; font-size:.72rem; letter-spacing:.16em; font-weight:800; text-shadow:0 1px 4px rgba(0,0,0,.6); }
+  .yt .yt-a { position:absolute; left:18px; right:92px; bottom:48px; font-size:clamp(1.25rem,4.6vw,2.1rem); font-weight:900; line-height:1.15; text-shadow:0 2px 10px rgba(0,0,0,.55); display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+  .yt .yt-s { position:absolute; left:18px; right:92px; bottom:20px; font-size:.95rem; font-weight:700; letter-spacing:.02em; text-shadow:0 1px 6px rgba(0,0,0,.6); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
   .yt .yt-p { position:absolute; right:18px; bottom:18px; width:58px; height:58px; border-radius:50%; background:#fff; display:grid; place-items:center; transition: transform .15s; }
   .yt .yt-p::before { content:''; margin-left:5px; border-left:18px solid #e50914; border-top:11px solid transparent; border-bottom:11px solid transparent; }
   .yt:hover .yt-p { transform:scale(1.08); }
   .yt .yt-bg { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:50% 22%; }
-  .yt .yt-shade { position:absolute; inset:0; background: linear-gradient(180deg, rgba(0,0,0,.25), rgba(0,0,0,.7)); }
+  .yt .yt-shade { position:absolute; inset:0; background: linear-gradient(180deg, rgba(0,0,0,.35) 0%, rgba(0,0,0,.15) 35%, rgba(0,0,0,.8) 100%); }
+  @media (max-width:480px) { .yt .yt-p { width:48px; height:48px; right:14px; bottom:14px; } .yt .yt-a, .yt .yt-s { right:74px; } }
   figure.photo { margin:18px auto 22px; max-width:420px; }
   figure.photo img { width:100%; height:auto; border-radius:14px; display:block; box-shadow: var(--shadow); }
   figure.photo figcaption { font-size:.76rem; color: var(--muted); margin-top:6px; line-height:1.4; }

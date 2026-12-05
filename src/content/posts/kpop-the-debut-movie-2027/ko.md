@@ -26,7 +26,7 @@ sources:
 ## 왜 주목할까
 K-pop에 "대한" 영화가 아니라 K-pop 회사가 "함께" 만든 드문 할리우드 영화예요. 하이브는 BTS의 소속사라, 팬들은 연습생과 데뷔 시스템을 안에서 보여 줄 거라 기대해요.
 
-<a class="yt" href="https://www.youtube.com/results?search_query=K-Pop+The+Debut+official+trailer+Paramount" data-artist="K-Pop: The Debut" data-song="Paramount · 2027" data-hue="290"></a>
+<div class="yt" data-id="7gD0HseFe4s" data-artist="K-Pop: The Debut" data-song="Paramount · 2027" data-hue="290"></div>
 
 <div class="localtip">
 

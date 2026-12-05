@@ -18,7 +18,7 @@ Kalau tahun ini kamu sering mendengar nama **CORTIS** di mana-mana, kamu tidak s
 - **Debut:** **18 Agustus 2025** dengan **"What You Want"**, disusul EP pertama mereka **"Color Outside the Lines"** pada September 2025.
 - **Sound:** condong ke hip-hop, ceria dan santai, sangat "Gen Z".
 
-<a class="yt" href="https://www.youtube.com/results?search_query=CORTIS+%27What+You+Want%27+Official+MV" data-artist="CORTIS" data-song="What You Want (official MV)" data-hue="150"></a>
+<div class="yt" data-id="e2OpbOv_JiQ" data-artist="CORTIS" data-song="What You Want (official MV)" data-hue="150"></div>
 
 ## Apa yang membuat mereka berbeda
 Kebanyakan grup K-pop punya posisi yang jelas: main vocal, main dancer, rapper, visual. **CORTIS tidak punya posisi tetap.** Para membernya ikut **menulis lagu, memproduksi, membuat koreografi, bahkan menyutradarai dan syuting video mereka sendiri**. BigHit menyebut mereka grup yang membuat karyanya sendiri, dan itu terasa: videonya seperti teman-teman yang sedang membuat sesuatu bersama, bukan produksi besar yang tinggal mereka jalani.

@@ -18,7 +18,7 @@ Ha idén te is mindenhol a **CORTIS** nevét hallod, nem vagy egyedül. Koreába
 - **Debütálás:** **2025. augusztus 18.** a **"What You Want"** című számmal, majd 2025 szeptemberében megjelent az első EP-jük, a **"Color Outside the Lines"**.
 - **Hangzás:** hiphopos beütésű, játékos és laza, nagyon "Z generációs".
 
-<a class="yt" href="https://www.youtube.com/results?search_query=CORTIS+%27What+You+Want%27+Official+MV" data-artist="CORTIS" data-song="What You Want (official MV)" data-hue="150"></a>
+<div class="yt" data-id="e2OpbOv_JiQ" data-artist="CORTIS" data-song="What You Want (official MV)" data-hue="150"></div>
 
 ## Mitől különlegesek?
 A legtöbb K-pop-csapatnál egyértelműek a pozíciók: main vocal, main dancer, rapper, visual. **A CORTIS-nak nincsenek fix pozíciói.** A tagok részt vesznek a **dalszerzésben, a producerkedésben, a koreográfiában, sőt a videóik rendezésében és forgatásában is**. A BigHit úgy nevezte őket, mint egy csapatot, amely maga készíti a saját munkáit, és ez érződik is: a videók úgy néznek ki, mintha barátok csinálnának valamit együtt, nem pedig egy nagy produkció történne velük.

@@ -18,11 +18,11 @@ Di Korea, idol yang menjadi aktor disebut **연기돌** (*yeongidol*, akting + i
 
 ## Suzy (miss A) · Portraits of Delusion · Disney+, 6 Januari 2027
 Kisah romansa vampir di Seoul tahun 1935 bersama **Kim Seon-ho**. Suzy juga dikabarkan akan memerankan tokoh utama serial Netflix **Men of the Harem**.
-<a class="yt" href="https://www.youtube.com/results?search_query=Portraits+of+Delusion+Disney%2B+official+trailer" data-artist="Suzy" data-song="Portraits of Delusion" data-hue="330"></a>
+<div class="yt" data-id="ENfs5tpbL5g" data-artist="Suzy" data-song="Portraits of Delusion" data-hue="330"></div>
 
 ## Seolhyun (AOA) · Tantara · Netflix, 11 Desember 2026
 Bermain bersama Song Hye-kyo dan Gong Yoo di drama dunia hiburan era 1960-an hingga 80-an dari Netflix. Peran yang pas: mantan idol dalam cerita tentang lahirnya musik pop Korea. 👉 [Panduan Tantara](/id/posts/tantara-netflix-guide/)
-<a class="yt" href="https://www.youtube.com/results?search_query=Tantara+Netflix+official+trailer" data-artist="Seolhyun" data-song="Tantara" data-hue="35"></a>
+<div class="yt" data-id="jotnnMcKTBU" data-artist="Seolhyun" data-song="Tantara" data-hue="35"></div>
 
 ## Tayang 2027 (kabarnya)
 - **Yoona (Girls' Generation)** · *Unnatural* (tvN), bersama Lee Jin-wook.

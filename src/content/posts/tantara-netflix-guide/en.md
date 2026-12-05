@@ -25,7 +25,7 @@ sources:
 ## The story (no spoilers)
 Two childhood friends from poor families dream of making it big in **Korea's music and entertainment industry**, from the **1960s to the 1980s**: the years when Korean pop, TV and stardom were being born.
 
-<a class="yt" href="https://www.youtube.com/results?search_query=Tantara+Netflix+official+trailer" data-artist="Tantara" data-song="Official trailer" data-hue="35"></a>
+<div class="yt" data-id="jotnnMcKTBU" data-artist="Tantara" data-song="Official trailer" data-hue="35"></div>
 
 ## The history behind it (why Koreans are excited)
 - In the 1960s, Korean musicians often started on **stages for US army bases**, where they learned rock, soul and jazz.

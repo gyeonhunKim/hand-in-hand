@@ -18,11 +18,11 @@ sources:
 
 ## Portraits of Delusion(Disney+)· 2027年1月6日
 **スジ**(元**miss A**)と**キム・ソンホ**が、*スタートアップ*以来の再共演です。舞台は1935年の京城(キョンソン、昔のソウル)。50年間姿を見せていないホテルの謎めいたオーナーを描くために雇われた画家が、そこで一人の若い女性と出会います。ウェブトゥーン原作のファンタジースリラーロマンスで、監督はハン・ジェリムです。
-<a class="yt" href="https://www.youtube.com/results?search_query=Portraits+of+Delusion+Disney%2B+official+trailer" data-artist="Portraits of Delusion" data-song="Disney+ · 6 Jan 2027" data-hue="330"></a>
+<div class="yt" data-id="ENfs5tpbL5g" data-artist="Portraits of Delusion" data-song="Disney+ · 6 Jan 2027" data-hue="330"></div>
 
 ## All of Us Are Dead シーズン2(Netflix)
 ゾンビ×高校生のヒット作が帰ってきます。**2027年前半**と報じられていますが、Netflixからの日程の発表はまだありません。
-<a class="yt" href="https://www.youtube.com/results?search_query=All+of+Us+Are+Dead+season+2+Netflix+teaser" data-artist="All of Us Are Dead 2" data-song="Netflix · 2027" data-hue="160"></a>
+<div class="yt" data-id="017_tQvH3_w" data-artist="All of Us Are Dead 2" data-song="Netflix · 2027" data-hue="160"></div>
 
 ## ムービング シーズン2(Disney+)
 Disney+で最大級の韓国ドラマヒットとなった、超能力ファミリーのサーガが戻ってきます。

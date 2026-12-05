@@ -18,11 +18,11 @@ sources:
 
 ## スジ(miss A)· Portraits of Delusion · Disney+、2027年1月6日
 1935年のソウル(서울)を舞台にした、**キム・ソンホ**共演のヴァンパイア・ロマンスです。スジはNetflixシリーズ **Men of the Harem** の主演も報じられています。
-<a class="yt" href="https://www.youtube.com/results?search_query=Portraits+of+Delusion+Disney%2B+official+trailer" data-artist="Suzy" data-song="Portraits of Delusion" data-hue="330"></a>
+<div class="yt" data-id="ENfs5tpbL5g" data-artist="Suzy" data-song="Portraits of Delusion" data-hue="330"></div>
 
 ## ソリョン(AOA)· Tantara · Netflix、2026年12月11日
 ソン・ヘギョ、コン・ユと共演する、1960〜80年代の芸能界を描いたNetflixドラマです。韓国ポップスの誕生を描く物語に元アイドルが出演するのは、ぴったりの配役ですね。👉 [Tantaraガイド](/ja/posts/tantara-netflix-guide/)
-<a class="yt" href="https://www.youtube.com/results?search_query=Tantara+Netflix+official+trailer" data-artist="Seolhyun" data-song="Tantara" data-hue="35"></a>
+<div class="yt" data-id="jotnnMcKTBU" data-artist="Seolhyun" data-song="Tantara" data-hue="35"></div>
 
 ## 2027年公開予定(報道ベース)
 - **ユナ(少女時代)** · *Unnatural*(tvN)、イ・ジヌクと共演。

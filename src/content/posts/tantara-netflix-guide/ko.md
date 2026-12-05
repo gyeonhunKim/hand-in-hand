@@ -25,7 +25,7 @@ sources:
 ## 줄거리 (스포 없음)
 가난한 집에서 자란 두 소꿉친구가 **1960\~80년대 한국 가요계와 연예계**에서 성공을 꿈꾸는 이야기예요. 한국 대중가요와 TV, 스타가 탄생하던 시절이죠.
 
-<a class="yt" href="https://www.youtube.com/results?search_query=Tantara+Netflix+official+trailer" data-artist="Tantara" data-song="공식 예고편" data-hue="35"></a>
+<div class="yt" data-id="jotnnMcKTBU" data-artist="Tantara" data-song="공식 예고편" data-hue="35"></div>
 
 ## 드라마 뒤의 역사 (외국인 친구에게 설명해 주세요)
 - 1960년대 한국 음악인들은 **미8군 무대**에서 시작하는 경우가 많았어요. 거기서 록, 소울, 재즈를 익혔죠.

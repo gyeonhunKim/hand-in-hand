@@ -25,7 +25,7 @@ sources:
 ## ストーリー(ネタバレなし)
 貧しい家庭に育った幼なじみの二人が、**1960年代から80年代**の**韓国の音楽・芸能界**で大成功することを夢見ます。韓国のポップス、テレビ、スターの存在が生まれた時代です。
 
-<a class="yt" href="https://www.youtube.com/results?search_query=Tantara+Netflix+official+trailer" data-artist="Tantara" data-song="Official trailer" data-hue="35"></a>
+<div class="yt" data-id="jotnnMcKTBU" data-artist="Tantara" data-song="Official trailer" data-hue="35"></div>
 
 ## 背景にある歴史(韓国人がワクワクする理由)
 - 1960年代、韓国のミュージシャンは**米軍基地向けのステージ**でキャリアを始めることが多く、そこでロックやソウル、ジャズを学びました。

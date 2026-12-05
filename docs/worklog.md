@@ -231,3 +231,4 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - 2026-12-05 A: Check my Korean: AI drafts off (deploy no longer sends the API key to the server); page text updated. Owner answers by hand in /admin/.
 - 2026-12-05 A: New profiles Karina, Hoshi, Jung Kook, Felix, Wonyoung (en+ko) + kpop-february-2027-guide; Feb + profile birthdays added to kpop-korea-live.json. No translate dispatch (no API spend).
 - 2026-12-05 A: New who-are-newjeans (en+ko), neutral 2026 status per ADOR/major outlets only; NewJeans birthdays in kpop-korea-live.json. No translate dispatch.
+- 2026-12-05 A: YouTube cards: all 14 search-link cards (8 posts, all langs) now play on-site (official channel IDs, oEmbed-checked); iframe gets referrerpolicy + playsinline; card/checklist/poll/save labels localized for ja/id/hu/de/es; card text readability (shadow, clamp, mobile). Gift drama KO title fixed to 기프트.

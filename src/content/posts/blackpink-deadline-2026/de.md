@@ -22,7 +22,7 @@ sources:
 - Das Mini-Album **Deadline** erschien am **27. Februar 2026**, mit fünf Tracks, darunter "JUMP".
 - **8. August 2026:** zehn Jahre seit ihrem Debüt 2016 mit "Whistle" und "Boombayah".
 
-<a class="yt" href="https://www.youtube.com/results?search_query=BLACKPINK+%27JUMP%27+Official+MV" data-artist="BLACKPINK" data-song="JUMP (official MV)" data-hue="330"></a>
+<div class="yt" data-id="CgCVZdcKcqY" data-artist="BLACKPINK" data-song="JUMP (official MV)" data-hue="330"></div>
 
 ## Vier Personen, vier Karrieren, eine Gruppe
 Das Besondere an BLACKPINK ist heute, dass alle vier Mitglieder für sich allein Stars sind und trotzdem als Gruppe zurückkommen:

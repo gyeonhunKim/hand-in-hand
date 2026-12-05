@@ -18,11 +18,11 @@ Koreában azokat az idolokat, akik színészkedni kezdenek, **연기돌**nak (*y
 
 ## Suzy (miss A) · Portraits of Delusion · Disney+, 2027. január 6.
 Vámpíros románc az 1935-ös Szöulban (Seoul), **Kim Seon-hóval**. Suzy a hírek szerint a Netflix **Men of the Harem** című sorozatának is a főszereplője.
-<a class="yt" href="https://www.youtube.com/results?search_query=Portraits+of+Delusion+Disney%2B+official+trailer" data-artist="Suzy" data-song="Portraits of Delusion" data-hue="330"></a>
+<div class="yt" data-id="ENfs5tpbL5g" data-artist="Suzy" data-song="Portraits of Delusion" data-hue="330"></div>
 
 ## Seolhyun (AOA) · Tantara · Netflix, 2026. december 11.
 Song Hye-kyo és Gong Yoo mellett játszik a Netflix 1960-as és 80-as évek közötti showbiznisz-drámájában. Találó szerep: egy volt idol egy történetben a koreai pop születéséről. 👉 [Tantara-útmutató](/hu/posts/tantara-netflix-guide/)
-<a class="yt" href="https://www.youtube.com/results?search_query=Tantara+Netflix+official+trailer" data-artist="Seolhyun" data-song="Tantara" data-hue="35"></a>
+<div class="yt" data-id="jotnnMcKTBU" data-artist="Seolhyun" data-song="Tantara" data-hue="35"></div>
 
 ## 2027-ben érkezik (hírek szerint)
 - **Yoona (Girls' Generation)** · *Unnatural* (tvN), Lee Jin-wook oldalán.

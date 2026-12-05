@@ -25,7 +25,7 @@ sources:
 ## 注目の理由
 K-POPについての映画ではなく、K-POPの会社と**一緒に**作られた珍しいハリウッド映画です。HYBEはBTSの事務所なので、練習生やデビューの仕組みを内側から見られるとファンは期待しています。
 
-<a class="yt" href="https://www.youtube.com/results?search_query=K-Pop+The+Debut+official+trailer+Paramount" data-artist="K-Pop: The Debut" data-song="Paramount · 2027" data-hue="290"></a>
+<div class="yt" data-id="7gD0HseFe4s" data-artist="K-Pop: The Debut" data-song="Paramount · 2027" data-hue="290"></div>
 
 <div class="localtip">
 

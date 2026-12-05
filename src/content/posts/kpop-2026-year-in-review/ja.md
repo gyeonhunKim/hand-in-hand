@@ -26,7 +26,7 @@ sources:
 ## 2. Stray Kids: アルバムの王者
 Stray Kidsは**K-POPアーティストとして初めてビルボード年間トップ・アルバム・セールス・アーティストで1位**に。年間売上上位に2枚のアルバムが入りました。
 
-<a class="yt" href="https://www.youtube.com/results?search_query=Stray+Kids+Do+It+official+MV" data-artist="Stray Kids" data-song="Do It" data-hue="350"></a>
+<div class="yt" data-id="NED7nev2ywQ" data-artist="Stray Kids" data-song="Do It" data-hue="350"></div>
 
 ## 3. HUNTR/Xと「Golden」: アニメ映画から生まれたK-POP
 Netflix『KPop Demon Hunters』の架空のガールズグループが本物のチャートの主役に。**年間トップ・アーティスト（デュオ／グループ）で2位**、「Golden」はTikTokからソウルのカラオケまでどこでも流れました。
@@ -36,27 +36,27 @@ Netflix『KPop Demon Hunters』の架空のガールズグループが本物の�
 ## 4. KATSEYE: グローバルガールズグループ
 HYBE×ゲフィンのグループは、ビルボード年間トップ・アーティストで**デュオ／グループ部門3位**（総合25位）。上はBTSとHUNTR/Xだけです。
 
-<a class="yt" href="https://www.youtube.com/results?search_query=KATSEYE+official+music+video" data-artist="KATSEYE" data-song="Official MV" data-hue="300"></a>
+<div class="yt" data-id="R2-yomhYAj4" data-artist="KATSEYE" data-song="Gnarly · Official MV" data-hue="300"></div>
 
 ## 5. JENNIE: ソロアーティスト
 JENNIEはビルボード年間トップ・アーティストに入った**唯一のK-POPソロアーティスト**。
 
-<a class="yt" href="https://www.youtube.com/results?search_query=JENNIE+official+MV" data-artist="JENNIE" data-song="Official MV" data-hue="330"></a>
+<div class="yt" data-id="JSFG-IE8n_c" data-artist="JENNIE" data-song="like JENNIE · Official MV" data-hue="330"></div>
 
 ## 6. ATEEZ、RESCENE、aespaほか
 - **ATEEZ**は『GOLDEN HOUR : Part.5』が年間売上上位に入り、アルバムの勢いを継続。
 - **RESCENE**は5月〜9月、Melonの新しいGlobal-Kチャート（韓国・中国・日本の合算）で誰よりも多く1位に。
 - **aespa、LE SSERAFIM、RIIZE、ITZY**もこのチャートで1位を獲得。
 
-<a class="yt" href="https://www.youtube.com/results?search_query=ATEEZ+GOLDEN+HOUR+Part.5+official+MV" data-artist="ATEEZ" data-song="GOLDEN HOUR : Part.5" data-hue="20"></a>
-<a class="yt" href="https://www.youtube.com/results?search_query=RESCENE+official+MV" data-artist="RESCENE" data-song="Official MV" data-hue="190"></a>
+<div class="yt" data-id="-q_S27LbNKU" data-artist="ATEEZ" data-song="BAD · GOLDEN HOUR : Part.5" data-hue="20"></div>
+<div class="yt" data-id="pey3E47eSc8" data-artist="RESCENE" data-song="With · Official MV" data-hue="190"></div>
 
 ## 7. 注目の新人
 - **KiiiKiii**: 「404 (New Era)」がビルボードの上半期リストで2026年ここまでのベストK-POPソングに。
 - **ALPHA DRIVE ONE**: サバイバル番組『BOYS II PLANET』を経て2026年1月にデビュー。
 - **CORTIS**: BIGHITのヒップホップ寄りボーイズグループで、ほかの新人たちと「Z世代ヒップホップ」の波をリード。
 
-<a class="yt" href="https://www.youtube.com/results?search_query=KiiiKiii+404+New+Era+official+MV" data-artist="KiiiKiii" data-song="404 (New Era)" data-hue="268"></a>
+<div class="yt" data-id="zhHB4dZTChw" data-artist="KiiiKiii" data-song="404 (New Era)" data-hue="268"></div>
 
 <div class="localtip">
 

@@ -18,16 +18,16 @@ A december nagy hónap a k-drámák rajongóinak. Nézzük, mi érkezik, és mel
 
 ## Tantara (탄타라) · Netflix · december 11.
 A hónap legnagyobb premierje: **Song Hye-kyo** és **Gong Yoo** először játszik együtt, mellettük **Seolhyun** (az **AOA** lánycsapat egykori tagja) és **Cha Seung-won**. Korabeli dráma két szegény családból származó gyerekkori barátról, akik egy álmot kergetnek **Korea zenei és showbiznisz-világában az 1960-as évektől a 80-as évekig**. A forgatókönyvet **Noh Hee-kyung** (*Our Blues*) írta. A Netflix decemberben több részletben tölti fel.
-<a class="yt" href="https://www.youtube.com/results?search_query=Tantara+Netflix+official+trailer" data-artist="Tantara" data-song="Netflix · 11 Dec" data-hue="35"></a>
+<div class="yt" data-id="jotnnMcKTBU" data-artist="Tantara" data-song="Netflix · 11 Dec" data-hue="35"></div>
 👉 [Teljes Tantara-útmutatónk](/hu/posts/tantara-netflix-guide/)
 
 ## The Second Signal (시그널 2) · tvN · december 7.
 Tíz évvel a *Signal* után, amely az egyik legkedveltebb koreai thriller, visszatér a rádióadó-vevő, amely összeköti a múltat és a jelent. **Kim Hye-soo** és **Lee Je-hoon** újra szerepel, az írónő pedig ismét **Kim Eun-hee**. Rövid évad lesz (a hírek szerint 8 rész).
-<a class="yt" href="https://www.youtube.com/results?search_query=Signal+2+tvN+official+teaser" data-artist="The Second Signal" data-song="tvN · 7 Dec" data-hue="220"></a>
+<div class="yt" data-id="4BoKOq43TD0" data-artist="The Second Signal" data-song="tvN · 7 Dec" data-hue="220"></div>
 
-## Gift (선물) · tvN · december 5.
+## Gift (기프트) · tvN · december 5.
 **Kim Woo-bin** főszereplésével. A nemzetközi elérhetőségről érdeklődj a helyi streamingszolgáltatódnál.
-<a class="yt" href="https://www.youtube.com/results?search_query=Gift+tvN+Kim+Woo-bin+drama+teaser" data-artist="Gift" data-song="tvN · 5 Dec" data-hue="300"></a>
+<div class="yt" data-id="DrUWWPN8-9g" data-artist="Gift" data-song="tvN · 5 Dec" data-hue="300"></div>
 
 ## Sacred Jewel · JTBC · december 5.
 Szintén ebben a hónapban indul a JTBC-n.

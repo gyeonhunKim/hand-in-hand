@@ -25,7 +25,7 @@ Setelah *KPop Demon Hunters*, Hollywood ingin lebih banyak K-pop. **K-Pop: The D
 ## Kenapa penting
 Ini film Hollywood langka yang dibuat **bersama** perusahaan K-pop, bukan sekadar tentang K-pop. HYBE adalah agensi di balik BTS, jadi para fans berharap bisa melihat sistem trainee dan debut dari dalam.
 
-<a class="yt" href="https://www.youtube.com/results?search_query=K-Pop+The+Debut+official+trailer+Paramount" data-artist="K-Pop: The Debut" data-song="Paramount · 2027" data-hue="290"></a>
+<div class="yt" data-id="7gD0HseFe4s" data-artist="K-Pop: The Debut" data-song="Paramount · 2027" data-hue="290"></div>
 
 <div class="localtip">
 

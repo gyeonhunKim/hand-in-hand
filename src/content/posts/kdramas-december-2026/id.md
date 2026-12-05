@@ -18,16 +18,16 @@ Desember adalah bulan yang besar untuk drama Korea. Ini daftar yang akan tayang,
 
 ## Tantara (탄타라) · Netflix · 11 Desember
 Rilis terbesar bulan ini: **Song Hye-kyo** dan **Gong Yoo** untuk pertama kalinya bermain bersama, ditambah **Seolhyun** (dulu anggota girl group **AOA**) dan **Cha Seung-won**. Drama periode tentang dua sahabat masa kecil dari keluarga miskin yang mengejar mimpi di **dunia musik dan hiburan Korea dari tahun 1960-an hingga 80-an**, ditulis oleh **Noh Hee-kyung** (*Our Blues*). Netflix merilisnya secara bertahap sepanjang Desember.
-<a class="yt" href="https://www.youtube.com/results?search_query=Tantara+Netflix+official+trailer" data-artist="Tantara" data-song="Netflix · 11 Dec" data-hue="35"></a>
+<div class="yt" data-id="jotnnMcKTBU" data-artist="Tantara" data-song="Netflix · 11 Dec" data-hue="35"></div>
 👉 [Panduan lengkap Tantara kami](/id/posts/tantara-netflix-guide/)
 
 ## The Second Signal (시그널 2) · tvN · 7 Desember
 Sepuluh tahun setelah *Signal*, salah satu thriller Korea yang paling dicintai, walkie-talkie yang menghubungkan masa lalu dan masa kini kembali. **Kim Hye-soo** dan **Lee Je-hoon** kembali, bersama penulis **Kim Eun-hee**. Musimnya singkat (dikabarkan 8 episode).
-<a class="yt" href="https://www.youtube.com/results?search_query=Signal+2+tvN+official+teaser" data-artist="The Second Signal" data-song="tvN · 7 Dec" data-hue="220"></a>
+<div class="yt" data-id="4BoKOq43TD0" data-artist="The Second Signal" data-song="tvN · 7 Dec" data-hue="220"></div>
 
-## Gift (선물) · tvN · 5 Desember
+## Gift (기프트) · tvN · 5 Desember
 Dibintangi **Kim Woo-bin**. Cek layanan streaming di negaramu untuk ketersediaan internasional.
-<a class="yt" href="https://www.youtube.com/results?search_query=Gift+tvN+Kim+Woo-bin+drama+teaser" data-artist="Gift" data-song="tvN · 5 Dec" data-hue="300"></a>
+<div class="yt" data-id="DrUWWPN8-9g" data-artist="Gift" data-song="tvN · 5 Dec" data-hue="300"></div>
 
 ## Sacred Jewel · JTBC · 5 Desember
 Juga mulai tayang bulan ini di JTBC.

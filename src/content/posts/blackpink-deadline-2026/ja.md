@@ -22,7 +22,7 @@ sources:
 - ミニアルバム**『DEADLINE』**は**2026年2月27日**リリース、「JUMP」を含む5曲。
 - **2026年8月8日:** 2016年に「WHISTLE」と「BOOMBAYAH」でデビューしてから10年。
 
-<a class="yt" href="https://www.youtube.com/results?search_query=BLACKPINK+%27JUMP%27+Official+MV" data-artist="BLACKPINK" data-song="JUMP (official MV)" data-hue="330"></a>
+<div class="yt" data-id="CgCVZdcKcqY" data-artist="BLACKPINK" data-song="JUMP (official MV)" data-hue="330"></div>
 
 ## 4人、4つのキャリア、ひとつのグループ
 今のBLACKPINKが特別なのは、4人全員がソロでもスターで、それでもグループとして戻ってくるところ。

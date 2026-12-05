@@ -25,7 +25,7 @@ sources:
 ## La historia (sin spoilers)
 Dos amigos de la infancia de familias pobres sueñan con triunfar en la **industria coreana de la música y el espectáculo**, desde la **década de 1960 hasta la de 1980**: los años en que nacieron el pop coreano, la televisión y el estrellato.
 
-<a class="yt" href="https://www.youtube.com/results?search_query=Tantara+Netflix+official+trailer" data-artist="Tantara" data-song="Official trailer" data-hue="35"></a>
+<div class="yt" data-id="jotnnMcKTBU" data-artist="Tantara" data-song="Official trailer" data-hue="35"></div>
 
 ## La historia detrás (por qué los coreanos están emocionados)
 - En los años 60, los músicos coreanos solían empezar en **escenarios de bases del ejército de EE. UU.**, donde aprendieron rock, soul y jazz.

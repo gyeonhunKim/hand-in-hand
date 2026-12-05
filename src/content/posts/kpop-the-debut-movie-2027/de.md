@@ -25,7 +25,7 @@ Nach *KPop Demon Hunters* will Hollywood mehr K-Pop. **K-Pop: The Debut** ist ei
 ## Warum das wichtig ist
 Es ist ein seltener Hollywood-Film, der **zusammen mit** einer K-Pop-Firma entsteht und nicht nur über K-Pop erzählt. HYBE ist die Agentur hinter BTS, deshalb erwarten Fans einen Blick von innen auf das Trainee- und Debütsystem.
 
-<a class="yt" href="https://www.youtube.com/results?search_query=K-Pop+The+Debut+official+trailer+Paramount" data-artist="K-Pop: The Debut" data-song="Paramount · 2027" data-hue="290"></a>
+<div class="yt" data-id="7gD0HseFe4s" data-artist="K-Pop: The Debut" data-song="Paramount · 2027" data-hue="290"></div>
 
 <div class="localtip">
 

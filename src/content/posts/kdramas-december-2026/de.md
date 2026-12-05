@@ -18,16 +18,16 @@ Der Dezember ist ein großer Monat für K-Dramas. Hier siehst du, was kommt und 
 
 ## Tantara (탄타라) · Netflix · 11. Dezember
 Der größte Release des Monats: **Song Hye-kyo** und **Gong Yoo** stehen zum ersten Mal zusammen vor der Kamera, dazu **Seolhyun** (früher in der Girlgroup **AOA**) und **Cha Seung-won**. Ein Historiendrama über zwei Freunde aus armen Familien, die in der **koreanischen Musik- und Showbusiness-Welt der 1960er bis 80er Jahre** einem Traum nachjagen, geschrieben von **Noh Hee-kyung** (*Our Blues*). Netflix veröffentlicht es im Dezember in mehreren Teilen.
-<a class="yt" href="https://www.youtube.com/results?search_query=Tantara+Netflix+official+trailer" data-artist="Tantara" data-song="Netflix · 11 Dec" data-hue="35"></a>
+<div class="yt" data-id="jotnnMcKTBU" data-artist="Tantara" data-song="Netflix · 11 Dec" data-hue="35"></div>
 👉 [Unser kompletter Tantara-Guide](/de/posts/tantara-netflix-guide/)
 
 ## The Second Signal (시그널 2) · tvN · 7. Dezember
 Zehn Jahre nach *Signal*, einem der beliebtesten koreanischen Thriller überhaupt, ist das Walkie-Talkie zurück, das Vergangenheit und Gegenwart verbindet. **Kim Hye-soo** und **Lee Je-hoon** kehren zurück, ebenso die Autorin **Kim Eun-hee**. Eine kurze Staffel (laut Berichten 8 Folgen).
-<a class="yt" href="https://www.youtube.com/results?search_query=Signal+2+tvN+official+teaser" data-artist="The Second Signal" data-song="tvN · 7 Dec" data-hue="220"></a>
+<div class="yt" data-id="4BoKOq43TD0" data-artist="The Second Signal" data-song="tvN · 7 Dec" data-hue="220"></div>
 
-## Gift (선물) · tvN · 5. Dezember
+## Gift (기프트) · tvN · 5. Dezember
 Mit **Kim Woo-bin** in der Hauptrolle. Schau bei deinem Streamingdienst nach, ob es international verfügbar ist.
-<a class="yt" href="https://www.youtube.com/results?search_query=Gift+tvN+Kim+Woo-bin+drama+teaser" data-artist="Gift" data-song="tvN · 5 Dec" data-hue="300"></a>
+<div class="yt" data-id="DrUWWPN8-9g" data-artist="Gift" data-song="tvN · 5 Dec" data-hue="300"></div>
 
 ## Sacred Jewel · JTBC · 5. Dezember
 Startet ebenfalls in diesem Monat auf JTBC.

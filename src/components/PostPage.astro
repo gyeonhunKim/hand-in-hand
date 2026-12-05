@@ -30,6 +30,7 @@ import { postSlug, postHasTranslation, getPosts, listPosts, postLangs } from '..
 import { postAreas } from '../lib/areas';
 interface Props { lang: Lang; post: any }
 const { lang, post } = Astro.props; const tx = mk(lang); const t = ui[lang]; const d = post.data;
+const L = { official: tx('OFFICIAL VIDEO', '공식 영상'), done: tx('done', '완료'), share: tx('Share my score', '내 결과 공유'), copied: tx('Copied 💖', '복사했어요 💖'), votes: tx('votes', '표'), pick: tx('Pick one to see the results 👀', '골라야 결과가 보여요 👀'), watch: tx('WATCH ON YOUTUBE', '유튜브에서 보기') };
 // Don't repeat the cover photo at the top when the article already shows it (with its credit) in the body.
 const showHero = d.image && !(post.body ?? '').includes(`src="${d.image}"`);
 // KOGL Type 1 hero photos need a credit; add it unless the post body already credits KTO.
@@ -123,7 +124,7 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
           <span data-views hidden> · 👀 <b></b> {lang === 'ko' ? '조회' : 'views'}</span>
           {ageDays <= 14 && <span class="fresh">{lang === 'ko' ? `최신 · ${ago}` : lang === 'ja' ? `新着 · ${ago}` : lang === 'id' ? `Baru · ${ago}` : lang === 'hu' ? `Friss · ${ago}` : lang === 'de' ? `Neu · ${ago}` : lang === 'es' ? `Nuevo · ${ago}` : `Fresh · ${ago}`}</span>}
         </p>
-        <button type="button" class="savebtn" data-save data-u={href(lang, `posts/${slug}/`)} data-t={d.title} data-c={d.series === 'europe' ? 'europe' : d.category} data-on={lang === 'ko' ? (d.category === 'travel' ? '🧳 여행 장바구니에 담김' : '❤️ 저장됨') : lang === 'ja' ? (d.category === 'travel' ? '🧳 旅行カートに追加済み' : '❤️ 保存済み') : (d.category === 'travel' ? '🧳 In your trip cart' : '❤️ Saved')} data-off={lang === 'ko' ? (d.category === 'travel' ? '🧳 여행 장바구니에 담기' : '🤍 저장하기') : lang === 'ja' ? (d.category === 'travel' ? '🧳 旅行カートに入れる' : '🤍 保存') : (d.category === 'travel' ? '🧳 Add to trip cart' : '🤍 Save')} aria-pressed="false">{tx('🤍 Save', '🤍 저장하기')}</button>
+        <button type="button" class="savebtn" data-save data-u={href(lang, `posts/${slug}/`)} data-t={d.title} data-c={d.series === 'europe' ? 'europe' : d.category} data-on={d.category === 'travel' ? tx('🧳 In your trip cart', '🧳 여행 장바구니에 담김') : tx('❤️ Saved', '❤️ 저장됨')} data-off={d.category === 'travel' ? tx('🧳 Add to trip cart', '🧳 여행 장바구니에 담기') : tx('🤍 Save', '🤍 저장하기')} aria-pressed="false">{tx('🤍 Save', '🤍 저장하기')}</button>
       </div>
     </header>
     {showHero && <img class:list={['hero-image', { wide: d.category === 'travel' }]} src={img} alt={d.title} />}
@@ -251,7 +252,7 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
   <SpeakScript />
 </Base>
 
-<script is:inline define:vars={{ slug, ko: lang === 'ko' }}>
+<script is:inline define:vars={{ slug, ko: lang === 'ko', L }}>
   // Checklists in posts (markdown "- [ ]"): tick them off; progress is saved in this browser only.
   (() => {
     const boxes = [...document.querySelectorAll('.content input[type=checkbox]')]; if (!boxes.length) return;
@@ -260,11 +261,11 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
     boxes[0].closest('ul').before(bar);
     const update = () => {
       const n = boxes.filter((b) => b.checked).length;
-      bar.innerHTML = `<b>${n} / ${boxes.length}</b> ${ko ? '완료' : 'done'} <span class="cb"><span style="width:${(100 * n) / boxes.length}%"></span></span> <button type="button">${ko ? '내 결과 공유' : 'Share my score'}</button>`;
+      bar.innerHTML = `<b>${n} / ${boxes.length}</b> ${L.done} <span class="cb"><span style="width:${(100 * n) / boxes.length}%"></span></span> <button type="button">${L.share}</button>`;
       bar.querySelector('button').onclick = async () => {
         const t = (ko ? `한국 버킷리스트 ${n}/${boxes.length} 완료! ` : `I've done ${n}/${boxes.length} on my Korea bucket list! `) + location.href.split('?')[0];
         try { if (navigator.share) return await navigator.share({ text: t }); } catch (e) { return; }
-        await navigator.clipboard.writeText(t); bar.querySelector('button').textContent = ko ? '복사했어요 💖' : 'Copied 💖';
+        await navigator.clipboard.writeText(t); bar.querySelector('button').textContent = L.copied;
       };
     };
     boxes.forEach((b, i) => { b.disabled = false; b.checked = !!saved[i]; b.onchange = () => { saved[i] = b.checked; localStorage.setItem(key, JSON.stringify(saved)); update(); }; });
@@ -273,11 +274,11 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
 </script>
 
 
-<script is:inline define:vars={{ ko: lang === 'ko' }}>
+<script is:inline define:vars={{ ko: lang === 'ko', L }}>
   // Music cards: draw our own key art; official videos only load from YouTube (no-cookie) after a click.
   document.querySelectorAll('.content .yt').forEach((el) => {
     el.style.setProperty('--h', el.dataset.hue || '330');
-    const label = el.dataset.id ? (ko ? '공식 영상' : 'OFFICIAL VIDEO') : (ko ? '유튜브에서 보기' : 'WATCH ON YOUTUBE');
+    const label = el.dataset.id ? L.official : L.watch;
     el.innerHTML = `<span class="yt-k">K</span><span class="yt-l">${label}</span><span class="yt-a"></span><span class="yt-s"></span><span class="yt-p"></span>`;
     el.querySelector('.yt-a').textContent = el.dataset.artist || ''; el.querySelector('.yt-s').textContent = el.dataset.song || '';
     // Card background: our own copyright-free image (data-img: a cc-*/art-* photo of ours), never YouTube's thumbnail.
@@ -288,20 +289,20 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
     el.setAttribute('aria-label', `${el.dataset.artist} – ${el.dataset.song}`);
     if (el.tagName === 'A') { el.target = '_blank'; el.rel = 'noopener'; return; }
     el.setAttribute('role', 'button'); el.tabIndex = 0;
-    const play = () => { el.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(el.dataset.id)}?autoplay=1&rel=0" title="${(el.dataset.artist || '').replace(/"/g, '')}" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`; };
+    const play = () => { el.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(el.dataset.id)}?autoplay=1&rel=0&playsinline=1" title="${(el.dataset.artist || '').replace(/"/g, '')}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`; };
     el.addEventListener('click', play, { once: true }); el.addEventListener('keydown', (e) => { if (e.key === 'Enter') play(); });
   });
 </script>
 
 
-<script is:inline define:vars={{ ko: lang === 'ko', slug }}>
+<script is:inline define:vars={{ ko: lang === 'ko', slug, L }}>
   // A-or-B polls: <div class="poll" data-q="question" data-a="option A" data-b="option B"></div>. Votes are shared between languages.
   document.querySelectorAll('.content .poll').forEach((el) => {
     const page = `/posts/${slug}/`, key = 'kchingu-poll-' + slug;
     const render = (counts, mine) => {
       const a = counts?.['vote-a'] || 0, b = counts?.['vote-b'] || 0, t = a + b, pa = t ? Math.round((100 * a) / t) : 50;
       el.innerHTML = `<p class="pq"></p><div class="pbtns"><button data-k="vote-a" class="pa"></button><span class="vs">VS</span><button data-k="vote-b" class="pb"></button></div>` +
-        (mine ? `<div class="pbar"><span style="width:${pa}%"></span></div><p class="pres"><b>A ${pa}%</b> · <b>B ${100 - pa}%</b> · ${t} ${ko ? '표' : 'votes'}</p>` : `<p class="pres">${ko ? '골라야 결과가 보여요 👀' : 'Pick one to see the results 👀'}</p>`);
+        (mine ? `<div class="pbar"><span style="width:${pa}%"></span></div><p class="pres"><b>A ${pa}%</b> · <b>B ${100 - pa}%</b> · ${t} ${L.votes}</p>` : `<p class="pres">${L.pick}</p>`);
       el.querySelector('.pq').textContent = el.dataset.q || '';
       el.querySelector('.pa').textContent = 'A · ' + el.dataset.a; el.querySelector('.pb').textContent = 'B · ' + el.dataset.b;
       el.querySelectorAll('button').forEach((btn) => {

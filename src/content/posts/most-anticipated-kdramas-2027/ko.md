@@ -18,11 +18,11 @@ sources:
 
 ## Portraits of Delusion (디즈니+) · 2027년 1월 6일
 **수지**(전 **미쓰에이**)와 **김선호**가 *스타트업* 이후 다시 만나요. 1935년 경성, 반세기 동안 모습을 드러내지 않은 호텔 주인의 초상화를 그리게 된 화가가 젊은 여인을 만나요. 웹툰 원작의 판타지 스릴러 로맨스이고, 한재림 감독이 연출해요.
-<a class="yt" href="https://www.youtube.com/results?search_query=Portraits+of+Delusion+Disney%2B+official+trailer" data-artist="Portraits of Delusion" data-song="디즈니+ · 2027/1/6" data-hue="330"></a>
+<div class="yt" data-id="ENfs5tpbL5g" data-artist="Portraits of Delusion" data-song="디즈니+ · 2027/1/6" data-hue="330"></div>
 
 ## 지금 우리 학교는 시즌 2 (넷플릭스)
 좀비 학원물 히트작이 **2027년 초**에 돌아온다고 보도됐어요. 넷플릭스가 날짜를 확정하진 않았어요.
-<a class="yt" href="https://www.youtube.com/results?search_query=All+of+Us+Are+Dead+season+2+Netflix+teaser" data-artist="All of Us Are Dead 2" data-song="넷플릭스 · 2027" data-hue="160"></a>
+<div class="yt" data-id="017_tQvH3_w" data-artist="All of Us Are Dead 2" data-song="넷플릭스 · 2027" data-hue="160"></div>
 
 ## 무빙 시즌 2 (디즈니+)
 디즈니+ 최고 한국 히트작 중 하나인 초능력 가족 이야기가 돌아와요.

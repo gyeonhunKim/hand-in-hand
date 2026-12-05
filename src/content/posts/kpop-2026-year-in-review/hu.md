@@ -26,7 +26,7 @@ A Billboard éves összesített listáin a BTS rekordot jelentő, harmadik alkal
 ## 2. Stray Kids: az albumok királyai
 A Stray Kids **az első K-pop-előadó, amely az első helyen végzett a Billboard éves Top Album Sales Artists listáján**, két albummal az év legkelendőbbjei között.
 
-<a class="yt" href="https://www.youtube.com/results?search_query=Stray+Kids+Do+It+official+MV" data-artist="Stray Kids" data-song="Do It" data-hue="350"></a>
+<div class="yt" data-id="NED7nev2ywQ" data-artist="Stray Kids" data-song="Do It" data-hue="350"></div>
 
 ## 3. HUNTR/X és a "Golden": K-pop egy animációs filmből
 A Netflix *KPop Demon Hunters* című filmjének kitalált lánycsapata valódi listás erővé vált: **2. helyen végzett az éves Top Artists – Duo/Group listán**, a "Golden" pedig mindenhol szólt, a TikToktól a szöuli karaokeszobákig.
@@ -36,27 +36,27 @@ A Netflix *KPop Demon Hunters* című filmjének kitalált lánycsapata valódi 
 ## 4. KATSEYE: a globális lánycsapat
 A HYBE x Geffen csapat a Billboard éves Top Artists listáján **a 3. helyen végzett a duók és csapatok között** (összesítésben a 25.), csak a BTS és a HUNTR/X előzte meg.
 
-<a class="yt" href="https://www.youtube.com/results?search_query=KATSEYE+official+music+video" data-artist="KATSEYE" data-song="Official MV" data-hue="300"></a>
+<div class="yt" data-id="R2-yomhYAj4" data-artist="KATSEYE" data-song="Gnarly · Official MV" data-hue="300"></div>
 
 ## 5. JENNIE: a szólista
 JENNIE volt **az egyetlen K-pop-szólista** a Billboard éves Top Artists listáján.
 
-<a class="yt" href="https://www.youtube.com/results?search_query=JENNIE+official+MV" data-artist="JENNIE" data-song="Official MV" data-hue="330"></a>
+<div class="yt" data-id="JSFG-IE8n_c" data-artist="JENNIE" data-song="like JENNIE · Official MV" data-hue="330"></div>
 
 ## 6. ATEEZ, RESCENE, aespa és mások
 - Az **ATEEZ** folytatta albumsikereinek sorát: a *GOLDEN HOUR : Part.5* az év legkelendőbb albumai közé tartozott.
 - A **RESCENE** májustól szeptemberig többször vezette a Melon új Global-K listáját (Korea, Kína és Japán együtt), mint bárki más.
 - Az **aespa, a LE SSERAFIM, a RIIZE és az ITZY** szintén elérte az 1. helyet azon a listán.
 
-<a class="yt" href="https://www.youtube.com/results?search_query=ATEEZ+GOLDEN+HOUR+Part.5+official+MV" data-artist="ATEEZ" data-song="GOLDEN HOUR : Part.5" data-hue="20"></a>
-<a class="yt" href="https://www.youtube.com/results?search_query=RESCENE+official+MV" data-artist="RESCENE" data-song="Official MV" data-hue="190"></a>
+<div class="yt" data-id="-q_S27LbNKU" data-artist="ATEEZ" data-song="BAD · GOLDEN HOUR : Part.5" data-hue="20"></div>
+<div class="yt" data-id="pey3E47eSc8" data-artist="RESCENE" data-song="With · Official MV" data-hue="190"></div>
 
 ## 7. Újoncok, akikre érdemes figyelni
 - **KiiiKiii**: a "404 (New Era)" a Billboard félévi listáján 2026 eddigi legjobb K-pop-dala lett.
 - **ALPHA DRIVE ONE**: 2026 januárjában debütált a *BOYS II PLANET* túlélőshow után.
 - **CORTIS**: a Big Hit hiphop felé húzó fiúcsapata, amely más új előadókkal együtt a "Gen Z hiphop" hullámát vezeti.
 
-<a class="yt" href="https://www.youtube.com/results?search_query=KiiiKiii+404+New+Era+official+MV" data-artist="KiiiKiii" data-song="404 (New Era)" data-hue="268"></a>
+<div class="yt" data-id="zhHB4dZTChw" data-artist="KiiiKiii" data-song="404 (New Era)" data-hue="268"></div>
 
 <div class="localtip">
 

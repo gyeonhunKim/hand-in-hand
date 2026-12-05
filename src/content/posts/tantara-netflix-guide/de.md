@@ -25,7 +25,7 @@ sources:
 ## Die Geschichte (ohne Spoiler)
 Zwei Kindheitsfreunde aus armen Familien träumen davon, in der **koreanischen Musik- und Unterhaltungsbranche** groß rauszukommen, von den **1960ern bis in die 1980er**: die Jahre, in denen Kpop, Fernsehen und Starkult entstanden.
 
-<a class="yt" href="https://www.youtube.com/results?search_query=Tantara+Netflix+official+trailer" data-artist="Tantara" data-song="Official trailer" data-hue="35"></a>
+<div class="yt" data-id="jotnnMcKTBU" data-artist="Tantara" data-song="Official trailer" data-hue="35"></div>
 
 ## Die Geschichte dahinter (warum Koreaner so gespannt sind)
 - In den 1960ern begannen koreanische Musiker oft auf **Bühnen für US-Armeestützpunkte**, wo sie Rock, Soul und Jazz lernten.

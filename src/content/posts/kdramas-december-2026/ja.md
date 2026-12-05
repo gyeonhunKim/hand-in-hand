@@ -18,16 +18,16 @@ sources:
 
 ## Tantara(탄타라)· Netflix · 12月11日
 今月最大の注目作です。**ソン・ヘギョ**と**コン・ユ**が初共演し、さらに**ソルヒョン**(元ガールズグループ**AOA**)と**チャ・スンウォン**も出演します。貧しい家庭で育った幼なじみ2人が、**1960年代から80年代の韓国の音楽・芸能界**で夢を追う時代劇で、脚本は**ノ・ヒギョン**(*私たちのブルース*)が手がけています。Netflixでは12月中に数回に分けて配信されます。
-<a class="yt" href="https://www.youtube.com/results?search_query=Tantara+Netflix+official+trailer" data-artist="Tantara" data-song="Netflix · 11 Dec" data-hue="35"></a>
+<div class="yt" data-id="jotnnMcKTBU" data-artist="Tantara" data-song="Netflix · 11 Dec" data-hue="35"></div>
 👉 [Tantaraの完全ガイドはこちら](/ja/posts/tantara-netflix-guide/)
 
 ## The Second Signal(시그널 2)· tvN · 12月7日
 韓国スリラーの中でも屈指の人気を誇る*シグナル*から10年。過去と現在をつなぐ無線機が帰ってきます。**キム・ヘス**と**イ・ジェフン**が続投し、脚本は**キム・ウニ**が担当します。短めのシーズンです(全8話と報じられています)。
-<a class="yt" href="https://www.youtube.com/results?search_query=Signal+2+tvN+official+teaser" data-artist="The Second Signal" data-song="tvN · 7 Dec" data-hue="220"></a>
+<div class="yt" data-id="4BoKOq43TD0" data-artist="The Second Signal" data-song="tvN · 7 Dec" data-hue="220"></div>
 
-## Gift(선물)· tvN · 12月5日
+## Gift(기프트)· tvN · 12月5日
 **キム・ウビン**主演です。海外での配信状況は、お住まいの地域の配信サービスでご確認ください。
-<a class="yt" href="https://www.youtube.com/results?search_query=Gift+tvN+Kim+Woo-bin+drama+teaser" data-artist="Gift" data-song="tvN · 5 Dec" data-hue="300"></a>
+<div class="yt" data-id="DrUWWPN8-9g" data-artist="Gift" data-song="tvN · 5 Dec" data-hue="300"></div>
 
 ## Sacred Jewel · JTBC · 12月5日
 こちらも今月JTBCで始まります。

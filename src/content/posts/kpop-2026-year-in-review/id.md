@@ -26,7 +26,7 @@ Di tangga lagu akhir tahun Billboard, BTS menduduki puncak **Top Artists – Duo
 ## 2. Stray Kids: raja album
 Stray Kids menjadi **artis K-pop pertama yang menduduki puncak tangga lagu akhir tahun Top Album Sales Artists Billboard**, dengan dua album di jajaran album terlaris tahun ini.
 
-<a class="yt" href="https://www.youtube.com/results?search_query=Stray+Kids+Do+It+official+MV" data-artist="Stray Kids" data-song="Do It" data-hue="350"></a>
+<div class="yt" data-id="NED7nev2ywQ" data-artist="Stray Kids" data-song="Do It" data-hue="350"></div>
 
 ## 3. HUNTR/X dan "Golden": K-pop dari film animasi
 Girl group fiktif dari *KPop Demon Hunters* milik Netflix ini menjadi kekuatan nyata di tangga lagu: **peringkat 2 di tangga lagu akhir tahun Top Artists – Duo/Group**, dan "Golden" ada di mana-mana, dari TikTok sampai ruang karaoke di Seoul.
@@ -36,27 +36,27 @@ Girl group fiktif dari *KPop Demon Hunters* milik Netflix ini menjadi kekuatan n
 ## 4. KATSEYE: girl group global
 Grup HYBE x Geffen ini menempati **peringkat 3 di antara duo dan grup** (peringkat 25 secara keseluruhan) di tangga lagu akhir tahun Top Artists Billboard, hanya di bawah BTS dan HUNTR/X.
 
-<a class="yt" href="https://www.youtube.com/results?search_query=KATSEYE+official+music+video" data-artist="KATSEYE" data-song="Official MV" data-hue="300"></a>
+<div class="yt" data-id="R2-yomhYAj4" data-artist="KATSEYE" data-song="Gnarly · Official MV" data-hue="300"></div>
 
 ## 5. JENNIE: sang soloist
 JENNIE adalah **satu-satunya soloist K-pop** di tangga lagu akhir tahun Top Artists Billboard.
 
-<a class="yt" href="https://www.youtube.com/results?search_query=JENNIE+official+MV" data-artist="JENNIE" data-song="Official MV" data-hue="330"></a>
+<div class="yt" data-id="JSFG-IE8n_c" data-artist="JENNIE" data-song="like JENNIE · Official MV" data-hue="330"></div>
 
 ## 6. ATEEZ, RESCENE, aespa, dan lainnya
 - **ATEEZ** melanjutkan rentetan album suksesnya dengan *GOLDEN HOUR : Part.5* yang masuk jajaran album terlaris tahun ini.
 - **RESCENE** paling sering menduduki puncak tangga lagu Global-K baru milik Melon (gabungan Korea, Tiongkok, dan Jepang) dibanding siapa pun antara Mei dan September.
 - **aespa, LE SSERAFIM, RIIZE, dan ITZY** juga pernah meraih peringkat 1 di tangga lagu itu.
 
-<a class="yt" href="https://www.youtube.com/results?search_query=ATEEZ+GOLDEN+HOUR+Part.5+official+MV" data-artist="ATEEZ" data-song="GOLDEN HOUR : Part.5" data-hue="20"></a>
-<a class="yt" href="https://www.youtube.com/results?search_query=RESCENE+official+MV" data-artist="RESCENE" data-song="Official MV" data-hue="190"></a>
+<div class="yt" data-id="-q_S27LbNKU" data-artist="ATEEZ" data-song="BAD · GOLDEN HOUR : Part.5" data-hue="20"></div>
+<div class="yt" data-id="pey3E47eSc8" data-artist="RESCENE" data-song="With · Official MV" data-hue="190"></div>
 
 ## 7. Rookie yang patut dipantau
 - **KiiiKiii**: "404 (New Era)" dinobatkan sebagai lagu K-pop terbaik tahun 2026 sejauh ini oleh daftar pertengahan tahun Billboard.
 - **ALPHA DRIVE ONE**: debut pada Januari 2026 setelah acara survival *BOYS II PLANET*.
 - **CORTIS**: boy group Big Hit yang beraliran hip-hop, memimpin gelombang "Gen Z hip-hop" bersama para pendatang baru lainnya.
 
-<a class="yt" href="https://www.youtube.com/results?search_query=KiiiKiii+404+New+Era+official+MV" data-artist="KiiiKiii" data-song="404 (New Era)" data-hue="268"></a>
+<div class="yt" data-id="zhHB4dZTChw" data-artist="KiiiKiii" data-song="404 (New Era)" data-hue="268"></div>
 
 <div class="localtip">
 

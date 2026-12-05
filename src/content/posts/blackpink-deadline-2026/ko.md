@@ -23,7 +23,7 @@ sources:
 - 미니앨범 **Deadline**은 **2026년 2월 27일** 발매, "뛰어(JUMP)"를 포함한 다섯 곡.
 - **2026년 8월 8일:** 2016년 "휘파람"과 "붐바야"로 데뷔한 지 10년.
 
-<a class="yt" href="https://www.youtube.com/results?search_query=BLACKPINK+%27JUMP%27+Official+MV" data-artist="BLACKPINK" data-song="뛰어(JUMP) 공식 뮤직비디오" data-hue="330"></a>
+<div class="yt" data-id="CgCVZdcKcqY" data-artist="BLACKPINK" data-song="뛰어(JUMP) 공식 뮤직비디오" data-hue="330"></div>
 
 ## 네 명, 네 개의 커리어, 하나의 그룹
 지금의 블랙핑크가 특별한 건 네 멤버가 각자 스타이면서도 그룹으로 돌아온다는 점이에요:
