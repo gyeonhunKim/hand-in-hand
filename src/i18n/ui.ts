@@ -1,13 +1,13 @@
 export type Lang = 'en' | 'ko' | 'ja' | 'es' | 'id' | 'vi' | 'hu' | 'de';
 
-/** Languages of the site, in the usual picker order (alphabetical by the language's own name, Latin script first). Extra languages (not en/ko) only appear once they have translated posts. */
+/** Languages of the site, ordered by expected readers (English, Korean, then the biggest K-pop/travel audiences). Extra languages (not en/ko) only appear once they have translated posts. */
 export const LANGS: { code: Lang; name: string; locale: string; flag: string }[] = [
+  { code: 'en', name: 'English', locale: 'en-GB', flag: 'gb' },
+  { code: 'ko', name: '한국어', locale: 'ko-KR', flag: 'kr' },
+  { code: 'ja', name: '日本語', locale: 'ja-JP', flag: 'jp' },
   { code: 'id', name: 'Bahasa Indonesia', locale: 'id-ID', flag: 'id' },
   { code: 'de', name: 'Deutsch', locale: 'de-DE', flag: 'de' },
-  { code: 'en', name: 'English', locale: 'en-GB', flag: 'gb' },
   { code: 'hu', name: 'Magyar', locale: 'hu-HU', flag: 'hu' },
-  { code: 'ja', name: '日本語', locale: 'ja-JP', flag: 'jp' },
-  { code: 'ko', name: '한국어', locale: 'ko-KR', flag: 'kr' },
 ];
 export const EXTRA_LANGS = LANGS.filter((l) => l.code !== 'en' && l.code !== 'ko').map((l) => l.code);
 export const locale = (lang: Lang) => LANGS.find((l) => l.code === lang)?.locale ?? 'en-GB';
