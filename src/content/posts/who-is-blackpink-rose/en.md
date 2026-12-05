@@ -67,7 +67,7 @@ sources:
 - **Grammys (1 February 2026):** "APT." earned **three nominations** (Record of the Year, Song of the Year, Best Pop Duo/Group Performance). Rosé **opened the ceremony** with Bruno Mars, though the song didn't win (allkpop, Hollywood Reporter).
 - **2026 iHeartRadio Music Awards:** among the winners (Soompi).
 
-<!-- PENDING-FIG:cc-rose-lisa-2019-amsterdam|Rosé and Lisa on stage in Amsterdam -->
+<figure class="photo"><img src="/photos/cc-rose-lisa-2019-amsterdam.webp" alt="Rosé (left) and Lisa on stage in Amsterdam" loading="lazy" /><figcaption>Rosé (left) and Lisa on stage in Amsterdam, 2019. Photo: Robbie Klinkenberg / <a href="https://commons.wikimedia.org/wiki/File:20190518_Blackpink_Amsterdam_concert_09_Ros%C3%A9_and_Lisa.jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow">CC BY-SA 4.0</a></figcaption></figure>
 
 ## A solo tour?
 

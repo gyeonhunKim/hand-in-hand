@@ -67,7 +67,7 @@ sources:
 - **그래미 (2026년 2월 1일):** 올해의 레코드, 올해의 노래, 베스트 팝 듀오/그룹 퍼포먼스 **3개 부문 후보**. 브루노 마스와 **오프닝 무대**를 했지만 수상은 못 했어요 (allkpop, Hollywood Reporter).
 - **2026 아이하트라디오 뮤직 어워드:** 수상자 명단에 이름을 올렸어요 (Soompi).
 
-<!-- PENDING-FIG:cc-rose-lisa-2019-amsterdam|암스테르담 공연 무대의 로제와 리사 -->
+<figure class="photo"><img src="/photos/cc-rose-lisa-2019-amsterdam.webp" alt="암스테르담 공연 무대의 로제(왼쪽)와 리사" loading="lazy" /><figcaption>암스테르담 공연 무대의 로제(왼쪽)와 리사, 2019. 사진: Robbie Klinkenberg / <a href="https://commons.wikimedia.org/wiki/File:20190518_Blackpink_Amsterdam_concert_09_Ros%C3%A9_and_Lisa.jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow">CC BY-SA 4.0</a></figcaption></figure>
 
 ## 솔로 투어는?
 
