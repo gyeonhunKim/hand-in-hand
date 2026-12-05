@@ -35,6 +35,8 @@ sources:
 | 14 | 포카칩 | 얇고 덜 짠 감자칩 |
 | 15 | 새콤달콤 | 새콤하다 달콤한 젤리 캔디 |
 
+<figure class="photo"><img src="/photos/art-snack-shelf.webp" alt="한국 편의점 과자 코너 일러스트" loading="lazy" /><figcaption>과자로 가득한 한국 편의점 진열대. 일러스트: KChingu</figcaption></figure>
+
 ## 하나씩 보기
 
 ### 1. 허니버터칩
@@ -60,6 +62,8 @@ sources:
 
 ### 8. 꼬깔콘
 고깔 모양 옥수수 과자. 한국 사람이라면 어릴 때 손가락에 끼워 봤죠. **고소한맛**과 **군옥수수맛**이 클래식이에요.
+
+<figure class="photo"><img src="/photos/art-snack-table.webp" alt="막대 과자, 미니 슈, 고깔 과자, 감자칩 일러스트" loading="lazy" /><figcaption>막대 과자, 미니 슈, 고깔 과자, 감자칩: 한국식 과자 파티. 일러스트: KChingu</figcaption></figure>
 
 ### 9. 바나나킥
 바나나 맛 옥수수 과자. 바나나우유를 좋아하면 꼭 드셔 보세요.

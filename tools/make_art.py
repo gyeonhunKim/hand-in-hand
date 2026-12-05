@@ -287,9 +287,60 @@ def film_reel():
     save(im, 'art-film-reel')
 
 
+def snack_shelf():
+    """A Korean convenience-store snack aisle: rows of colourful bags and boxes (no brands, no text)."""
+    r = random.Random(31); im = grad((250, 246, 238), (232, 226, 214)); d = ImageDraw.Draw(im)
+    pal = [(232, 70, 60), (255, 196, 40), (60, 150, 230), (250, 130, 40), (120, 190, 90), (200, 80, 160), (250, 220, 120), (110, 80, 60), (240, 240, 245), (40, 60, 120)]
+    for row, (y0, y1) in enumerate([(60, 250), (300, 490), (540, 730)]):
+        d.rectangle([0, y1, W, y1 + 22], fill=(200, 196, 188)); d.rectangle([0, y1 + 22, W, y1 + 30], fill=(170, 165, 156))
+        d.rectangle([0, y1 + 4, W, y1 + 16], fill=(255, 230, 90))                      # price rail
+        for k in range(0, W, 150): d.rectangle([k + 20, y1 + 5, k + 70, y1 + 15], fill=(255, 255, 255))
+        x = 14
+        while x < W - 40:
+            w = r.randint(70, 120); h = r.randint(int((y1 - y0) * .62), y1 - y0 - 6); c = r.choice(pal); top = y1 - h
+            if r.random() < .65:   # chip bag: puffy, crimped top
+                d.rounded_rectangle([x, top, x + w, y1], radius=18, fill=c)
+                for zx in range(x + 4, x + w - 4, 10): d.polygon([(zx, top + 2), (zx + 5, top - 6), (zx + 10, top + 2)], fill=c)
+                d.ellipse([x + w * .2, top + h * .3, x + w * .8, top + h * .3 + w * .6], fill=tuple(min(255, v + 70) for v in c))
+                d.rounded_rectangle([x + 8, top + 12, x + w - 8, top + 26], radius=6, fill=(255, 255, 255))
+            else:                  # box
+                d.rectangle([x, top + 10, x + w, y1], fill=c); d.rectangle([x, top + 10, x + w, top + 30], fill=tuple(max(0, v - 40) for v in c))
+                for k in range(3): d.rectangle([x + 14 + k * (w - 28) / 3, top + 50, x + 10 + (k + 1) * (w - 28) / 3, top + 50 + (h - 60) * .4], fill=(110, 70, 40))
+            x += w + r.randint(6, 14)
+    im = im.filter(ImageFilter.GaussianBlur(.6))
+    save(im, 'art-snack-shelf')
+
+
+def snack_table():
+    """Snacks spread on a table, seen from above: sticks, choux puffs, corn cones, chips, a cake round (no brands)."""
+    r = random.Random(32); im = grad((246, 236, 222), (236, 222, 204)); d = ImageDraw.Draw(im)
+    for y in range(0, H, 60): d.line([(0, y), (W, y)], fill=(232, 216, 196), width=2)
+    d.ellipse([60, 80, 460, 480], fill=(255, 255, 255)); d.ellipse([80, 100, 440, 460], fill=(248, 244, 238))      # plate of sticks
+    for i in range(12):
+        a = -0.95 + i * 0.075; x0, y0 = 140, 400
+        x1, y1 = x0 + 260 * math.cos(a), y0 + 260 * math.sin(a)
+        d.line([(x0, y0), (x1, y1)], fill=(222, 190, 130), width=12); d.line([(x0 + (x1 - x0) * .35, y0 + (y1 - y0) * .35), (x1, y1)], fill=(92, 56, 34), width=14)
+    d.ellipse([560, 60, 940, 440], fill=(255, 255, 255)); d.ellipse([580, 80, 920, 420], fill=(250, 246, 240))    # bowl of choux puffs
+    for i in range(18):
+        aa, rr = r.uniform(0, math.tau), 125 * math.sqrt(r.random()); cx, cy = 750 + rr * math.cos(aa), 250 + rr * math.sin(aa); rad = r.uniform(26, 32)
+        d.ellipse([cx - rad, cy - rad, cx + rad, cy + rad], fill=(214, 160, 90)); d.ellipse([cx - rad * .6, cy - rad * .7, cx + rad * .2, cy - rad * .1], fill=(236, 196, 130))
+    for i in range(16):                                                                                            # corn cones
+        cx, cy = 120 + (i % 4) * 95 + r.uniform(-15, 15), 560 + (i // 4) * 50 + r.uniform(-10, 10); a = r.uniform(0, math.tau); L = 52
+        tip = (cx + math.cos(a) * L, cy + math.sin(a) * L); b1 = (cx + math.cos(a + math.pi / 2) * 22, cy + math.sin(a + math.pi / 2) * 22); b2 = (cx - math.cos(a + math.pi / 2) * 22, cy - math.sin(a + math.pi / 2) * 22)
+        d.polygon([tip, b1, b2], fill=(240, 176, 60)); d.ellipse([cx - 22, cy - 22, cx + 22, cy + 22], fill=(206, 140, 40)); d.ellipse([cx - 13, cy - 13, cx + 13, cy + 13], fill=(170, 110, 30))
+    for i in range(22):                                                                                            # chips
+        cx, cy = r.uniform(560, 900), r.uniform(520, 770); rw, rh = r.uniform(30, 44), r.uniform(20, 30)
+        d.ellipse([cx - rw, cy - rh, cx + rw, cy + rh], fill=(250, 214, 110)); d.ellipse([cx - rw * .5, cy - rh * .5, cx + rw * .2, cy], fill=(255, 232, 160))
+    d.ellipse([960, 500, 1160, 700], fill=(70, 40, 26)); d.ellipse([975, 515, 1145, 685], fill=(92, 56, 34))        # chocolate cake round
+    d.arc([1000, 540, 1120, 660], 200, 340, fill=(120, 80, 50), width=6)
+    d.rounded_rectangle([980, 120, 1150, 420], radius=20, fill=(255, 205, 60)); d.rounded_rectangle([1000, 140, 1130, 180], radius=10, fill=(255, 255, 255))  # a snack bag
+    d.ellipse([1010, 220, 1120, 330], fill=(255, 232, 140))
+    save(im, 'art-snack-table')
+
+
 if __name__ == '__main__':
     for fn in (lightstick_ocean, music_stage, seoul_rooftop, convenience_store, han_river, noraebang, photocards, rain_umbrella,
-               confetti_stage, album_stack, hearts, calendar, dance_floor, talk_show, film_reel): fn()
+               confetti_stage, album_stack, hearts, calendar, dance_floor, talk_show, film_reel, snack_shelf, snack_table): fn()
     tickets('art-tickets-blue', (16, 24, 60), (30, 50, 110), (120, 170, 255), 21)
     tickets('art-tickets-orange', (60, 24, 16), (110, 50, 30), (255, 170, 90), 22)
     tickets('art-tickets-green', (14, 50, 40), (30, 96, 80), (130, 230, 180), 23)

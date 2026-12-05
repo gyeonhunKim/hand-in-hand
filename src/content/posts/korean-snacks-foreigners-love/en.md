@@ -35,6 +35,8 @@ Walk into any Korean convenience store and the snack aisle is a wall of colourfu
 | 14 | Pocachip | 포카칩 | Thin, salty potato chips |
 | 15 | Saekkom Dalkom | 새콤달콤 | Chewy sour fruit candy |
 
+<figure class="photo"><img src="/photos/art-snack-shelf.webp" alt="Illustration of a Korean convenience store snack aisle" loading="lazy" /><figcaption>A wall of snacks: what a Korean convenience store aisle looks like. Illustration: KChingu</figcaption></figure>
+
 ## The snacks, one by one
 
 ### 1. Honey Butter Chip (허니버터칩)
@@ -60,6 +62,8 @@ Bite-size choux puffs with chocolate cream. They melt in your mouth. Foreigners 
 
 ### 8. Kkokkalcorn (꼬깔콘)
 Corn snacks shaped like little cones. Every Korean child has put them on their fingers. The **original (고소한맛)** and **sweet corn (군옥수수맛)** flavours are the classics.
+
+<figure class="photo"><img src="/photos/art-snack-table.webp" alt="Illustration of Korean snacks on a table: chocolate sticks, choux puffs, corn cones, chips" loading="lazy" /><figcaption>Chocolate sticks, choux puffs, corn cones and chips: a typical Korean snack night. Illustration: KChingu</figcaption></figure>
 
 ### 9. Banana Kick (바나나킥)
 Soft corn puffs with banana flavour. Strange idea, great result. If you like banana milk, try this.
