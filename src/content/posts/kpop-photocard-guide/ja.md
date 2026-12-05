@@ -39,15 +39,15 @@ sources:
 ## カードを守る
 - 推しのカードは**スリーブ**（インナースリーブ）＋**トップローダー**（硬質ケース）で。
 - コレクションにはカードポケット付きの**バインダー**。表紙をデコるファンも多いです。
-- ソウルなら**ダイソー**で安いスリーブ、トップローダー、バインダーが買えます。👉 [ダイソーのおすすめ](/ja/posts/daiso-korea-best-items/)
+- ソウルなら**ダイソー**で安いスリーブ、トップローダー、バインダーが買えます。👉 [ダイソーのおすすめ](/posts/daiso-korea-best-items/)
 
 ## ソウルでアルバムを買う
-**明洞、弘大、大型モール**のレコード店やK-POPショップでは、カムバック週に**予約特典**や**ラッキードロー**のイベントがよく開かれます。👉 [K-POPグッズ買い物ガイド](/ja/posts/kpop-merch-shopping-guide/) · [ソウルのK-POPスポット](/ja/posts/seoul-kpop-places-guide/)
+**明洞、弘大、大型モール**のレコード店やK-POPショップでは、カムバック週に**予約特典**や**ラッキードロー**のイベントがよく開かれます。👉 [K-POPグッズ買い物ガイド](/posts/kpop-merch-shopping-guide/) · [ソウルのK-POPスポット](/posts/seoul-kpop-places-guide/)
 
 ## 韓国人からのアドバイス
 カムバック前に**予算**を決めておくこと。そして交換は楽しみの半分。K-POPファンダムの友情の多くは「推し誰？交換しよう」から始まります。💜
 
-もっと: [誕生日カフェガイド](/ja/posts/kpop-birthday-cafe-guide/) · [K-POPファン用語](/ja/posts/top5-kpop-fan-words/) · [ファンダム名一覧](/ja/posts/kpop-fandom-names-list/)
+もっと: [誕生日カフェガイド](/ja/posts/kpop-birthday-cafe-guide/) · [K-POPファン用語](/posts/top5-kpop-fan-words/) · [ファンダム名一覧](/ja/posts/kpop-fandom-names-list/)
 
 <div class="kcorner">
 

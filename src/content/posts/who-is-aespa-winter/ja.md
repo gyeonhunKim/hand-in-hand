@@ -36,8 +36,8 @@ sources:
 
 ## 覚えておきたいファンの韓国語
 
-- **민정아 생일 축하해!**（ミンジョンア センイル チュカヘ）: ミンジョン、誕生日おめでとう！ → [韓国語で「誕生日おめでとう」](/ja/posts/how-to-say-happy-birthday-in-korean/)
-- 誕生日と元日がいっしょなので **새해 복 많이 받으세요**（あけましておめでとう）も → [韓国語で「あけましておめでとう」](/ja/posts/how-to-say-happy-new-year-in-korean/)
+- **민정아 생일 축하해!**（ミンジョンア センイル チュカヘ）: ミンジョン、誕生日おめでとう！ → [韓国語で「誕生日おめでとう」](/posts/how-to-say-happy-birthday-in-korean/)
+- 誕生日と元日がいっしょなので **새해 복 많이 받으세요**（あけましておめでとう）も → [韓国語で「あけましておめでとう」](/posts/how-to-say-happy-new-year-in-korean/)
 - aespaをもっと 👉 [ニンニンってどんな人？](/ja/posts/who-is-aespa-ningning/) · [aespaヨーロッパツアー2027](/ja/posts/aespa-europe-tour-2027-where-to-stay/) · [1月のアイドル誕生日まとめ](/ja/posts/kpop-january-2027-guide/)
 
 ここでの事実は公式発表と主要メディアに基づいています（出典参照）。

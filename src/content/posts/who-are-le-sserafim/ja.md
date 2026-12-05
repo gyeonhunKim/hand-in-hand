@@ -49,7 +49,7 @@ sources:
 
 1. **「ANTIFRAGILE」**（2022）と**「EASY」**（2024）。
 2. パフォーマンスが映える**「UNFORGIVEN」**と**「CRAZY」**。
-3. [K-POPコンサートのマナーと掛け声](/ja/posts/kpop-concert-etiquette-fanchant/) · [韓国のファン用語](/ja/posts/top5-kpop-fan-words/)
+3. [K-POPコンサートのマナーと掛け声](/ja/posts/kpop-concert-etiquette-fanchant/) · [韓国のファン用語](/posts/top5-kpop-fan-words/)
 
 <div class="yt" data-img="/photos/cc-grp-le-sserafim.webp" data-id="bNKXxwOQYB8" data-artist="LE SSERAFIM" data-song="EASY · Official MV" data-hue="350"></div>
 

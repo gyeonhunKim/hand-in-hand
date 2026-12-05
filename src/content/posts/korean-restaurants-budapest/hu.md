@@ -60,4 +60,4 @@ Koreai vagyok, Budapesten élek. **Hová megyek, amikor hiányzik a koreai kaja?
 - **이거 하나 더 주세요** (*igeo hana deo juseyo*) — Ebből kérek még egyet
 - **덜 맵게 해주세요** (*deol maepge haejuseyo*) — Kevésbé csípősen kérem
 
-**Még Budapest:** [Budapesti termálfürdők](/posts/budapest-thermal-baths-guide/) · [Budapesti karácsonyi vásár](/posts/budapest-christmas-market-guide/) · [Egynapos kirándulások Budapestről](/posts/day-trips-from-budapest/) · [Koreai kaja vs európai kocsmakaja](/posts/korean-food-vs-european-pub-food/)
+**Még Budapest:** [Budapesti termálfürdők](/hu/posts/budapest-thermal-baths-guide/) · [Budapesti karácsonyi vásár](/hu/posts/budapest-christmas-market-guide/) · [Egynapos kirándulások Budapestről](/posts/day-trips-from-budapest/) · [Koreai kaja vs európai kocsmakaja](/posts/korean-food-vs-european-pub-food/)

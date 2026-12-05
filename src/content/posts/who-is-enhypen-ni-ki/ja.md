@@ -65,4 +65,4 @@ sources:
 2. 『I-LAND』のクリップで、グループの始まりを見る。
 3. コンサートの前に掛け声を覚える: [K-POPコンサートのマナーと掛け声](/ja/posts/kpop-concert-etiquette-fanchant/)
 
-韓国人が解説するファン文化をもっと: [韓国人の誕生日の祝い方](/ja/posts/korean-birthday-culture/) · [K-POPの世代をわかりやすく](/ja/posts/kpop-generations-explained/)
+韓国人が解説するファン文化をもっと: [韓国人の誕生日の祝い方](/posts/korean-birthday-culture/) · [K-POPの世代をわかりやすく](/ja/posts/kpop-generations-explained/)

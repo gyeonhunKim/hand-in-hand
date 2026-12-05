@@ -37,10 +37,10 @@ sources:
 韓国のスキンケアは化粧水から。**トナーパッド**（토너패드、化粧水をたっぷり含んだコットン）は隠れたベストセラーで、朝ひと拭きするだけ。どこでも見かけるブランド: **Round Lab**、**Anua**、**Torriden**、**Abib**。
 
 ### 美容液・アンプル
-保湿（**ヒアルロン酸**）と鎮静（**シカ**、ツボクサ）はどんな肌にも安心。くすみには**ナイアシンアミド**、2026年の話題成分は**PDRN**です。👉 [韓国スキンケアの成分](/ja/posts/korean-skincare-ingredients/)
+保湿（**ヒアルロン酸**）と鎮静（**シカ**、ツボクサ）はどんな肌にも安心。くすみには**ナイアシンアミド**、2026年の話題成分は**PDRN**です。👉 [韓国スキンケアの成分](/posts/korean-skincare-ingredients/)
 
 ### 日焼け止め
-ヨーロッパの人が一番持ち帰るもの。軽くて白浮きせず、安い。**朝鮮美女（Beauty of Joseon）**、**Round Lab**、**Isntree**のサンクリームは旅行者に人気で、塗り直しにはサンスティックが便利。👉 [日焼け止めガイド](/ja/posts/kbeauty-sunscreen-guide/)
+ヨーロッパの人が一番持ち帰るもの。軽くて白浮きせず、安い。**朝鮮美女（Beauty of Joseon）**、**Round Lab**、**Isntree**のサンクリームは旅行者に人気で、塗り直しにはサンスティックが便利。👉 [日焼け止めガイド](/posts/kbeauty-sunscreen-guide/)
 
 ### メイク
 - **リップティント**: 定番は**rom&nd**と**Peripera**。まず手の甲で試し塗りを。
@@ -51,7 +51,7 @@ sources:
 **シートマスク**のまとめ買い（**Mediheal**はどこにでもあります）、**洗い流すパック**、夜用の**スリーピングパック**。一番安くて喜ばれるおみやげです。
 
 ### ヘア・ボディ
-韓国人は**頭皮ケア**が大好き。スカルプスクラブ、ヘアトリートメント、いい香りのボディローションも。👉 [ヘアケアの韓国語](/ja/posts/korean-hair-care-words/)
+韓国人は**頭皮ケア**が大好き。スカルプスクラブ、ヘアトリートメント、いい香りのボディローションも。👉 [ヘアケアの韓国語](/posts/korean-hair-care-words/)
 
 ### ヘルシースナック・サプリ
 レジの近くに: プロテインバー、コラーゲンゼリースティック、ビタミンドリンク。気軽で楽しく、ホテルの冷蔵庫にぴったり。
@@ -85,9 +85,9 @@ sources:
 
 ## ほかの買い物ガイド
 
-- [韓国で買うべきもの](/ja/posts/what-to-buy-in-korea/)
-- [韓国の薬局で買うべきもの](/ja/posts/korean-pharmacy-must-buys/)
-- [韓国ダイソーのおすすめ](/ja/posts/daiso-korea-best-items/)
+- [韓国で買うべきもの](/posts/what-to-buy-in-korea/)
+- [韓国の薬局で買うべきもの](/posts/korean-pharmacy-must-buys/)
+- [韓国ダイソーのおすすめ](/posts/daiso-korea-best-items/)
 
 <div class="kcorner">
 

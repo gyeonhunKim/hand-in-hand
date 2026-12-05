@@ -58,7 +58,7 @@ sources:
 | 12月30日 | **V**（1995） | BTS |
 | 12月30日 | **ジョシュア**（1995） | SEVENTEEN |
 
-ソウルではファンが**誕生日カフェ**（생일카페）でお祝いします。写真で飾られたカフェで、カップスリーブやトレカがもらえます。[誕生日カフェとは](/learn/saengil-cafe/) · メッセージの書き方: [韓国語で「誕生日おめでとう」](/ja/posts/how-to-say-happy-birthday-in-korean/)
+ソウルではファンが**誕生日カフェ**（생일카페）でお祝いします。写真で飾られたカフェで、カップスリーブやトレカがもらえます。[誕生日カフェとは](/learn/saengil-cafe/) · メッセージの書き方: [韓国語で「誕生日おめでとう」](/posts/how-to-say-happy-birthday-in-korean/)
 
 ## 12月の推しに投票しよう
 
@@ -68,7 +68,7 @@ sources:
 
 ## 今月ソウルにいるなら
 
-クリスマスのイルミネーション、マーケット、年末ステージ: [ソウルのクリスマス2026](/ja/posts/christmas-in-seoul-2026/) · K-POPの予定を立てるなら: [K-POPファンのソウル3日間](/ja/posts/kpop-fan-trip-seoul-3-days/) · [ソウルのコンサート会場と泊まる場所](/ja/posts/seoul-kpop-concert-venues-where-to-stay/)
+クリスマスのイルミネーション、マーケット、年末ステージ: [ソウルのクリスマス2026](/posts/christmas-in-seoul-2026/) · K-POPの予定を立てるなら: [K-POPファンのソウル3日間](/posts/kpop-fan-trip-seoul-3-days/) · [ソウルのコンサート会場と泊まる場所](/ja/posts/seoul-kpop-concert-venues-where-to-stay/)
 
 先月を見逃した？ [K-POP 2026年11月まとめ](/ja/posts/kpop-november-2026-recap/)
 

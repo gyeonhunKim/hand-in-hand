@@ -35,7 +35,7 @@ K-POPについての映画ではなく、K-POPの会社と**一緒に**作られ
 
 ## もっと
 - [2026年のK-POPを振り返る](/ja/posts/kpop-2026-year-in-review/)
-- [K-POPファン用語トップ5](/ja/posts/top5-kpop-fan-words/)
+- [K-POPファン用語トップ5](/posts/top5-kpop-fan-words/)
 
 <div class="kcorner">
 

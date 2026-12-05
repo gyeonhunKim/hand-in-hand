@@ -49,6 +49,6 @@ WOWキオスクではWOWPASSの残高から**ウォンを引き出す**ことも
 
 </div>
 
-👉 [韓国の交通ガイド](/ja/posts/getting-around-korea/)と[韓国のお金事情：カードと現金](/ja/posts/money-in-korea-cards-cash/)もどうぞ。
+👉 [韓国の交通ガイド](/posts/getting-around-korea/)と[韓国のお金事情：カードと現金](/posts/money-in-korea-cards-cash/)もどうぞ。
 
 *手数料、キオスクの場所、機能は変わるので、行く前にWOWPASS公式サイトで確認してください。*

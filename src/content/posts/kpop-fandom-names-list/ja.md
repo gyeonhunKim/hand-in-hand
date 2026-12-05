@@ -62,7 +62,7 @@ K-POPのグループには必ず**ファンダム名**（팬덤명、ペンド�
 
 - **최애**（チェエ）: いちばんの推し · **입덕**（イプトク）: ファンになること · **덕질**（トクチル）: 推し活
 - **응원봉**（ウンウォンボン）: ペンライト。多くのファンダムに公式カラーと公式ペンライトがあります。
-- もっと: [K-POPファン用語トップ5](/ja/posts/top5-kpop-fan-words/) · [K-POPの世代をわかりやすく](/ja/posts/kpop-generations-explained/)
+- もっと: [K-POPファン用語トップ5](/posts/top5-kpop-fan-words/) · [K-POPの世代をわかりやすく](/ja/posts/kpop-generations-explained/)
 
 ## ファンダムを応援しよう 🗳️
 

@@ -26,7 +26,7 @@ pubDate: 2026-12-01T10:14:00Z
 ## マナー
 カメラについては会場のルールに従い、大きなボードで後ろの人の視界をふさがず、並ぶときは思いやりを。💖
 
-👉 旅行全体を計画するなら: [K-POPファンのソウル3日間](/ja/posts/kpop-fan-trip-seoul-3-days/)
+👉 旅行全体を計画するなら: [K-POPファンのソウル3日間](/posts/kpop-fan-trip-seoul-3-days/)
 
 <div class="kcorner">
 

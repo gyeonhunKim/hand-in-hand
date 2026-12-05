@@ -39,8 +39,8 @@ sources:
 - **韓国語の名前をコピー。** ローマ字表記はばらばら（Gyeongbokgung / Kyungbokgung）。サイトから「경복궁」をコピーして貼り付けましょう。
 - **住所:** 韓国は道路名住所（도로명주소）。韓国語の住所をまるごと貼ると正確に出ます。
 - **地下鉄の出口が大事:** 大きな駅には10以上の出口があります。ルートで出口番号を確認。
-- **データ通信を確保:** 一日中地図を使います。[韓国のeSIM・SIM・ポケットWi-Fi、どれがいい？](/ja/posts/korea-esim-sim-pocket-wifi/)
+- **データ通信を確保:** 一日中地図を使います。[韓国のeSIM・SIM・ポケットWi-Fi、どれがいい？](/posts/korea-esim-sim-pocket-wifi/)
 
 ## ほかのアプリ
 
-[韓国旅行に必要なアプリ](/ja/posts/korea-travel-apps/) · [韓国の交通ガイド](/ja/posts/getting-around-korea/)
+[韓国旅行に必要なアプリ](/posts/korea-travel-apps/) · [韓国の交通ガイド](/posts/getting-around-korea/)
