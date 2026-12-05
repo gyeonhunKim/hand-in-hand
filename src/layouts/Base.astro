@@ -284,6 +284,8 @@ const nav: { key: string; to: string; en?: string; ko?: string; ja?: string; id?
       let t: number | undefined;
       langs.addEventListener('mouseenter', () => { clearTimeout(t); langs.open = true; openPanel(false); });
       langs.addEventListener('mouseleave', () => { t = window.setTimeout(() => { langs.open = false; }, 180); });
+      // Hover already opened it: a click on the button must keep it open, not toggle it shut.
+      langs.querySelector('summary')?.addEventListener('click', (e) => { e.preventDefault(); clearTimeout(t); langs.open = true; });
     }
     document.addEventListener('click', (e) => { if (langs?.open && !langs.contains(e.target as Node)) langs.open = false; });
   </script>
