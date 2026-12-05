@@ -95,8 +95,9 @@ const nav: { key: string; to: string; en?: string; ko?: string; ja?: string; id?
   {import.meta.env.PROD && <script async is:inline src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT}`} crossorigin="anonymous"></script>}
   {import.meta.env.PROD && (
     <script is:inline>
-      // Cookie-free page view count (no IP stored; see /privacy/)
-      try { if (!localStorage.getItem('kchingu-me')) fetch('/api/hit', { method: 'POST', keepalive: true, headers: { 'content-type': 'application/json' },
+      // Cookie-free page view count (no IP stored; see /privacy/). The owner's browser is skipped: /admin/ sets kchingu-nostats (older owner browsers have kchingu-admin-keep).
+      // (Not 'kchingu-me': that key holds every visitor's My KChingu data, written on their first page, which stopped all later views from counting.)
+      try { if (!localStorage.getItem('kchingu-nostats') && !localStorage.getItem('kchingu-admin-keep')) fetch('/api/hit', { method: 'POST', keepalive: true, headers: { 'content-type': 'application/json' },
         body: JSON.stringify({ path: location.pathname, ref: document.referrer, utm: new URLSearchParams(location.search).get('utm_source') }) }); } catch (e) {}
     </script>
   )}

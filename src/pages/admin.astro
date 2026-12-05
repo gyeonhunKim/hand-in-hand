@@ -331,7 +331,7 @@
       const token = tokenInput.value.trim(); sessionStorage.setItem('kchingu-admin', token); loadStats(token); loadSubscribers(token); loadQuestions(token); loadCorrections(token);
       const r = await fetch('/api/admin/comments', { headers: H(token) });
       if (!r.ok) { msg.textContent = r.status === 401 ? (token ? 'Wrong token.' : 'Not an admin session: press "Sign in with the admin Google account" above, or enter the token.') : 'Error ' + r.status; return; }
-      localStorage.setItem('kchingu-me', '1'); // the owner's own visits are not counted from now on (this browser)
+      localStorage.setItem('kchingu-nostats', '1'); // the owner's own visits are not counted from now on (this browser)
       localStorage.setItem('kchingu-admin-keep', token || 'google'); // lets the home page show today's visitors to the owner only (this browser)
       const rows = await r.json(); list.replaceChildren(); msg.textContent = rows.length + ' comments · this browser is excluded from visitor stats';
       for (const c of rows) {
