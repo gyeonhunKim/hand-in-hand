@@ -1,6 +1,9 @@
 {
  "_note": "Reader-facing site updates (newest first). Shown in the footer (latest one) and on /updates/. en + ko required; other languages optional (fall back to en). link = path without language prefix.",
  "items": [
+  {"date": "2026-12-05", "link": "posts/korean-snacks-foreigners-love/",
+   "en": "New: 15 Korean snacks foreigners love, from Honey Butter Chip to Homerun Ball, and what each one tastes like.",
+   "ko": "새 글: 외국인이 좋아하는 한국 과자 15가지, 허니버터칩부터 홈런볼까지 무슨 맛인지 정리했어요."},
   {"date": "2026-12-05", "link": "posts/who-are-aespa/",
    "en": "More profiles with photos: aespa, ENHYPEN, RIIZE, Hyunjin, An Yu-jin and Yeonjun.",
    "ko": "프로필 추가: 에스파, 엔하이픈, 라이즈, 현진, 안유진, 연준을 사진과 함께 소개해요."},

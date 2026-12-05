@@ -31,6 +31,8 @@ Your friends back home will ask: "What did you bring me?" Here's the answer. ğŸ
 ## Customs (EU)
 Packaged snacks, noodles (without meat), seaweed and tea are fine. **Products containing meat or milk** (some ramyeon soup packets, milk candies) can be restricted when entering the EU. Check before you pack.
 
+ğŸ‘‰ Not sure what each snack tastes like? [15 Korean snacks foreigners love, explained](/posts/korean-snacks-foreigners-love/)
+
 ## Gift combos that always work
 
 - **For the office**: a big box of **Choco Pie** or **Pepero** multipacks. Easy to share, travels well.
