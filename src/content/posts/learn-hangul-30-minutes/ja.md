@@ -71,3 +71,7 @@ words: ["hangeul", "jaeum", "moeum", "chingu", "daebak"]
 </div>
 
 もっと学びたいですか?**[毎日の韓国語クイズ](/quiz/)** に挑戦して、🔥 の連続記録を伸ばしましょう。
+
+---
+
+日本語を話す人向けのコツは [日本人のための韓国語勉強法](/ja/posts/korean-for-japanese-speakers/) にまとめました。
