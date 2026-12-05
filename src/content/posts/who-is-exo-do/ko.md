@@ -5,6 +5,7 @@ category: idols
 sticker: cat/party
 image: /photos/cc-grp-exo.webp
 pubDate: 2026-12-04T15:05:00Z
+updatedDate: 2026-12-05T10:25:00Z
 words: ["yeongidol", "saengil-cafe", "maknae"]
 sources:
   - { title: "Wikipedia: Doh Kyung-soo", url: "https://en.wikipedia.org/wiki/Doh_Kyung-soo" }
@@ -45,6 +46,14 @@ sources:
 
 - **Bliss** (2025년 7월): 첫 정규 앨범.
 - **DOPAMINE** (2026년 9월 8일): 네 번째 미니앨범, 타이틀곡 'Guitarist'. 여러 나라 아이튠즈 앨범 차트 1위에 올랐고 10월 아시아 투어로 이어졌어요.
+
+## EXO 입문
+
+디오는 2012년 **EXO**로 데뷔했어요. 팬덤은 **EXO-L**. 입문곡은 **으르렁**(2013), **Call Me Baby**(2015), **Love Shot**(2018). EXO의 발라드와 R&B에서 디오 목소리를 찾아 들어 보세요. 유닛 **EXO-KASE**(카이, 세훈)는 2027년 1월 8–10일 서울에서 첫 팬콘서트를 열어요 → [서울 콘서트 일정](/ko/posts/kpop-concerts-seoul-2027-schedule/)
+
+## 디오 입문 추천
+
+로코·사극은 *백일의 낭군님*, 영화는 *스윙키즈*, 법정 액션은 *진검승부*, 솔로 목소리는 *Bliss* → *DOPAMINE*("Guitarist").
 
 ## 외국인 친구에게 알려 줄 한국어
 

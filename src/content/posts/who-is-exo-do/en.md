@@ -5,6 +5,7 @@ category: idols
 sticker: cat/party
 image: /photos/cc-grp-exo.webp
 pubDate: 2026-12-04T15:05:00Z
+updatedDate: 2026-12-05T10:25:00Z
 words: ["yeongidol", "saengil-cafe", "maknae"]
 sources:
   - { title: "Wikipedia: Doh Kyung-soo", url: "https://en.wikipedia.org/wiki/Doh_Kyung-soo" }
@@ -45,6 +46,27 @@ New to his work? *100 Days My Prince* is the easy, funny start; *Swing Kids* sho
 
 - **Bliss** (July 2025): his first full-length album.
 - **DOPAMINE** (8 September 2026): fourth mini album with the title track "Guitarist". It topped iTunes album charts in several countries, and an Asia tour followed in October.
+
+## EXO: where to start
+
+D.O. debuted with **EXO** in 2012, one of the groups that defined K-pop's second wave. Their fandom is **EXO-L**.
+
+| Year | Song | Why listen |
+|---|---|---|
+| 2013 | **Growl** (으르렁) | The song that made EXO a household name in Korea |
+| 2015 | **Call Me Baby** | One of their biggest hits |
+| 2018 | **Love Shot** | Smooth, grown-up EXO |
+
+D.O.'s voice is often the one carrying EXO's ballads and soft R&B tracks, so listen for him in the bridges. EXO members also work in units: **EXO-KASE** (Kai and Sehun) hold their first fan concert in Seoul on 8–10 January 2027: [Seoul K-pop concert schedule](/posts/kpop-concerts-seoul-2027-schedule/).
+
+## Where to start with D.O.
+
+| If you like… | Start with |
+|---|---|
+| Romantic comedy, historical | *100 Days My Prince* |
+| Films with heart | *Swing Kids* |
+| Legal action, humour | *Bad Prosecutor* |
+| His solo voice | *Bliss*, then *DOPAMINE* ("Guitarist") |
 
 ## Fan Korean you'll need
 
