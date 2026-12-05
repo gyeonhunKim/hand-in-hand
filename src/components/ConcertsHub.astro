@@ -12,7 +12,7 @@ const { lang } = Astro.props; const tx = mk(lang);
 const SECTIONS: { icon: string; en: string; ko: string; slugs: string[] }[] = [
   { icon: '📅', en: 'Concert schedules', ko: '콘서트 일정', slugs: ['kpop-concerts-seoul-2027-schedule', 'kpop-concerts-europe-2027', 'kpop-concerts-usa-2027', 'kpop-concerts-southeast-asia-2027', 'kpop-year-end-award-shows-2026', 'aespa-europe-tour-2027-where-to-stay'] },
   { icon: '🎟️', en: 'Getting tickets', ko: '티켓 예매', slugs: ['how-to-buy-kpop-concert-tickets-korea', 'kpop-fansign-fancall-guide'] },
-  { icon: '🏨', en: 'Venues & where to stay', ko: '공연장과 숙소', slugs: ['seoul-kpop-concert-venues-where-to-stay', 'kpop-fan-trip-seoul-3-days', 'seoul-kpop-places-guide'] },
+  { icon: '🏨', en: 'Venues & where to stay', ko: '공연장과 숙소', slugs: ['seoul-kpop-concert-venues-where-to-stay', 'japan-to-seoul-kpop-concert-trip', 'kpop-fan-trip-seoul-3-days', 'seoul-kpop-places-guide'] },
   { icon: '💡', en: 'At the concert', ko: '공연장에서', slugs: ['kpop-concert-etiquette-fanchant', 'kpop-lightstick-guide', 'top5-kpop-fan-words', 'kpop-fandom-names-list'] },
 ];
 const posts = await listPosts(lang);
