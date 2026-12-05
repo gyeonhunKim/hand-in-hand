@@ -1,6 +1,9 @@
 {
  "_note": "Reader-facing site updates (newest first). Shown in the footer (latest one) and on /updates/. en + ko required; other languages optional (fall back to en). link = path without language prefix.",
  "items": [
+  {"date": "2026-12-05", "link": "posts/who-are-blackpink/",
+   "en": "New profiles with photos: BLACKPINK, TWICE, SEVENTEEN, BTS's V, Jennie and Lisa.",
+   "ko": "새 프로필: 블랙핑크, 트와이스, 세븐틴, 뷔, 제니, 리사를 사진과 함께 소개해요."},
   {"date": "2026-12-05", "link": "posts/korean-delivery-food-best-menus/",
    "en": "New: the Korean delivery menus everyone knows, from Kyochon Honey Combo and BBQ Golden Olive to jokbal and Yeopgi tteokbokki, with prices and how to order.",
    "ko": "새 글: 한국 배달 음식 추천. 교촌 허니콤보, BBQ 황금올리브부터 족발, 엽떡까지 가격과 주문 팁."},
