@@ -1,0 +1,36 @@
+---
+// /updates/: what's new on the site (reader-facing changelog). Data: src/data/updates.json (newest first).
+import Base from '../layouts/Base.astro';
+import { href, locale, type Lang } from '../i18n/ui';
+import { mk } from '../i18n/tr';
+import data from '../data/updates.json';
+interface Props { lang: Lang }
+const { lang } = Astro.props; const tx = mk(lang);
+const text = (u: any) => u[lang] ?? (lang === 'ko' ? u.ko : u.en);
+const fmt = (d: string) => new Date(d + 'T12:00:00Z').toLocaleDateString(locale(lang), { day: 'numeric', month: 'long', year: 'numeric' });
+const groups: [string, any[]][] = [];
+for (const u of data.items) { const g = groups.at(-1); if (g && g[0] === u.date) g[1].push(u); else groups.push([u.date, [u]]); }
+const title = tx("What's new on KChingu", 'KChingu 업데이트 소식');
+---
+<Base lang={lang} title={title} description={tx('New pages, guides and improvements on KChingu, newest first.', 'KChingu의 새 페이지, 새 글, 개선 사항을 최신순으로 정리했어요.')} altPath="updates/">
+  <main class:list={["wrap upd", { ko: lang === "ko" }]}>
+    <h1>🆕 {title}</h1>
+    <p class="lead">{tx('New pages, guides and improvements, newest first.', '새 페이지, 새 글, 개선 사항을 최신순으로 모았어요.')}</p>
+    {groups.map(([d, items]) => (
+      <section>
+        <h2><time datetime={d}>{fmt(d)}</time></h2>
+        <ul>{items.map((u) => <li>{text(u)}{u.link && <> <a href={href(lang, u.link)}>{tx('Open', '보기')} →</a></>}</li>)}</ul>
+      </section>
+    ))}
+  </main>
+</Base>
+<style>
+  .upd { max-width: 720px; padding-top: 28px; }
+  .upd:not(.ko) { word-break: normal; line-break: strict; }
+  .upd h1 { font-size: clamp(1.5rem, 4vw, 2rem); margin: 0 0 6px; }
+  .upd .lead { color: var(--muted); margin: 0 0 24px; }
+  .upd h2 { font-size: .95rem; color: var(--muted); font-weight: 700; margin: 26px 0 8px; padding-bottom: 6px; border-bottom: 1px solid var(--line); }
+  .upd ul { margin: 0; padding-left: 1.1em; }
+  .upd li { margin: 0 0 10px; line-height: 1.6; }
+  .upd li a { white-space: nowrap; font-weight: 600; }
+</style>
