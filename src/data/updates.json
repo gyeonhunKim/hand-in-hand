@@ -1,7 +1,7 @@
 {
  "_note": "Reader-facing site updates (newest first). Shown in the footer (latest one) and on /updates/. en + ko required; other languages optional (fall back to en). link = path without language prefix.",
  "items": [
-  {"date": "2026-12-05", "link": "posts/",
+  {"date": "2026-12-05", "link": "",
    "en": "Over 180 guides now have a photo or illustration in the middle of the article.",
    "ko": "180개가 넘는 글 본문 중간에 사진이나 일러스트를 넣었어요."},
   {"date": "2026-12-05", "link": "posts/korean-snacks-foreigners-love/",
