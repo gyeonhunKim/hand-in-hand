@@ -3,6 +3,7 @@ title: "10 K-dráma közhely egy koreai magyarázatában (csuklófogás, hátrah
 description: "A csuklófogás, a hátonhordás, a gazdag anyuka a pénzzel teli borítékkal, az első hó. Egy koreai elmagyarázza a K-dramák közhelyeit, amelyeket már százszor láttál, és azt is, miért szeretik őket mégis a koreaiak."
 category: dramas
 sticker: squid
+image: /photos/pillar-dramas.webp
 pubDate: 2026-12-01T04:10:00Z
 ---
 Ha láttál már három K-drámánál többet, ezekkel biztosan találkoztál. Íme, mit jelentenek a koreaiaknak. 😆

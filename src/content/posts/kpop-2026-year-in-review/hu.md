@@ -3,6 +3,7 @@ title: "K-pop 2026-ban: az év összefoglalója (BTS visszatér, Stray Kids, KAT
 description: "2026 legnagyobb K-pop-történetei egy koreai szemével: a BTS ARIRANG-comebackje és világturnéja, a Stray Kids rekordéve, a KATSEYE és a HUNTR/X a Billboard éves összesített listáin, JENNIE, ATEEZ, RESCENE és a figyelemre méltó újoncok. A hivatalos videókkal."
 category: idols
 sticker: tiger
+image: /photos/art-confetti-stage.webp
 pubDate: 2026-12-01T19:30:00Z
 sources:
   - { title: "Korea Herald: BTS, Stray Kids top Billboard's year-end charts", url: "https://www.koreaherald.com/article/10955454" }

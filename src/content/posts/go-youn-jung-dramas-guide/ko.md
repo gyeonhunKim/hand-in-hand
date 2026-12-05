@@ -4,6 +4,7 @@ description: "KChingu 개발자가 누구에게나 추천하는 배우 고윤정
 category: dramas
 sticker: cat/party
 thumb: "개발자 원픽 · 고윤정"
+image: /photos/art-film-reel.webp
 pubDate: 2026-12-06T08:00:00Z
 sources:
   - { title: "넷플릭스 코리아: 이 사랑 통역 되나요? 메인 예고편", url: "https://about.netflix.com/ko/news/can-this-love-be-translated-main-trailer" }

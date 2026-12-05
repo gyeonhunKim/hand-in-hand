@@ -3,6 +3,7 @@ title: "넷플릭스 탄타라 총정리: 송혜교·공유·설현, 그리고 �
 description: "넷플릭스 탄타라를 한국인이 정리했어요. 공개일(2026년 12월 11일), AOA 출신 설현을 포함한 출연진, 1960~80년대 연예계 이야기, 노희경 작가, 드라마 뒤의 한국 대중음악 역사까지."
 category: dramas
 sticker: tiger
+image: /photos/art-film-reel.webp
 pubDate: 2026-12-01T20:56:00Z
 sources:
   - { title: "Wikipedia: Tantara (TV series)", url: "https://en.wikipedia.org/wiki/Tantara_(TV_series)" }

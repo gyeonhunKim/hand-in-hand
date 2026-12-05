@@ -4,6 +4,7 @@ description: "Hagyd ki a Mjongdongot egy étkezés erejéig: egy koreai mentett 
 category: travel
 sticker: bibimbap
 thumb: "동네 맛집 · 서울"
+image: /photos/kto-gwangjang-market.webp
 pubDate: 2026-12-03T12:00:00Z
 updatedDate: 2026-12-05T10:30:00Z
 srcHash: "52b0e7fc8dd9"

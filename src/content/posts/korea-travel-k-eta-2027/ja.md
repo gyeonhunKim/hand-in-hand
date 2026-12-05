@@ -3,6 +3,7 @@ title: "K-ETA 2027:免除措置が2027年12月31日まで延長|対象国、e-Ar
 description: "2027年に韓国へ行くのにK-ETAは必要?韓国法務部は、22の国と地域に対する一時的な免除措置を2027年12月31日まで延長しました。対象のパスポート(英国、ドイツ、フランス、日本、米国など)、対象外の場合(ハンガリー、チェコ、ポルトガルなど)の対処法、e-Arrival Card、空港で使える韓国語をまとめました。"
 category: travel
 sticker: tower
+image: /photos/kto-seoul-sunset-tower.webp
 pubDate: 2026-11-30T23:00:00Z
 updatedDate: 2026-12-05T10:20:00Z
 words: ["yeokgwon", "ipguk", "gonghang"]

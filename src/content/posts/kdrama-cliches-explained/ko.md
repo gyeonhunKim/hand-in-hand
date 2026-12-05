@@ -3,6 +3,7 @@ title: "한국인이 설명하는 K-드라마 클리셰 10가지 (손목 잡기,
 description: "손목 잡기, 업어 주기, 돈 봉투 내미는 재벌 엄마, 첫눈. 외국인들이 백 번은 본 K-드라마 클리셰를 정리했어요."
 category: dramas
 sticker: squid
+image: /photos/pillar-dramas.webp
 pubDate: 2026-12-01T04:10:00Z
 ---
 

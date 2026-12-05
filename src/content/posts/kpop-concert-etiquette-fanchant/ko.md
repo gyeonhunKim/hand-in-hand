@@ -3,6 +3,7 @@ title: "외국인 팬을 위한 K-pop 콘서트 완벽 가이드: 응원법, 응
 description: "첫 K-pop 콘서트에 가는 외국인 친구에게 알려 줄 모든 것. 응원법 익히는 법, 응원봉 중앙제어, 슬로건 이벤트, 떼창, 굿즈 줄, 촬영 규칙, 준비물, 팬 매너, 콘서트 용어와 무대 한국어까지."
 category: idols
 sticker: tiger
+image: /photos/art-tickets-blue.webp
 pubDate: 2026-12-01T10:14:00Z
 updatedDate: 2026-12-05T09:20:00Z
 ---

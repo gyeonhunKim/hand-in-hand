@@ -3,6 +3,7 @@ title: "K-pop Desember 2026: Rilisan Baru, Acara Akhir Tahun & Ulang Tahun Idol"
 description: "K-pop bulan Desember dalam satu halaman: debut EXO-KASE, FOR.EVER dari Seungmin, album Natal Apink, debut Jepang NMIXX, jadwal AAA dan SBS Gayo Daejeon, plus idol yang berulang tahun di bulan Desember (Jin, V, Soobin, Ni-ki, Sana, Joshua, dan lainnya)."
 category: idols
 sticker: tiger
+image: /photos/art-calendar.webp
 pubDate: 2026-12-04T06:00:00Z
 words: ["comeback", "choeae", "saengil-cafe"]
 sources:

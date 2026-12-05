@@ -3,6 +3,7 @@ title: "Hari Hujan di Seoul: 12 Hal Seru yang Bisa Dilakukan di Dalam Ruangan (P
 description: "Hujan di Seoul? Daftar tempat dalam ruangan terbaik dari seorang Korea: Perpustakaan Starfield COEX, Museum Nasional Korea yang gratis, jjimjilbang, Lotte World, noraebang, kelas memasak, belanja bawah tanah, dan kafe-kafe yang nyaman."
 category: travel
 sticker: bubbletea
+image: /photos/art-rain-umbrella.webp
 pubDate: 2026-12-01T20:06:00Z
 ---
 <img class="inline-sticker" src="/stickers/cat/umbrella.webp" alt="" width="110" height="110" />

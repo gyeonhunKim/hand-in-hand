@@ -3,6 +3,7 @@ title: "Día de lluvia en Seúl: 12 planes en interiores (las recomendaciones de
 description: "¿Lluvia en Seúl? La lista de un coreano con lo mejor para hacer bajo techo: la Biblioteca Starfield del COEX, el Museo Nacional de Corea (gratis), jjimjilbang, Lotte World, noraebang, clases de cocina, tiendas subterráneas y cafés acogedores."
 category: travel
 sticker: bubbletea
+image: /photos/art-rain-umbrella.webp
 pubDate: 2026-12-01T20:06:00Z
 ---
 <img class="inline-sticker" src="/stickers/cat/umbrella.webp" alt="" width="110" height="110" />

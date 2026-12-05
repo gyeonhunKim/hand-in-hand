@@ -3,6 +3,7 @@ title: "K-pop-Konzertguide für Einsteiger: Fan Chants, Lightsticks, Slogans, Et
 description: "Dein erstes K-pop-Konzert steht an, in Korea oder im Ausland? Ein Koreaner erklärt Fan Chants (응원법) und wie du sie lernst, Lightstick-Synchronisierung, Slogan-Events, 떼창, Merch-Schlangen, Fotoregeln, was du mitbringen solltest, Fan-Etikette und die koreanischen Sätze, die Idols auf der Bühne sagen."
 category: idols
 sticker: tiger
+image: /photos/art-tickets-blue.webp
 pubDate: 2026-12-01T10:14:00Z
 updatedDate: 2026-12-05T09:20:00Z
 srcHash: "ee9891a51efa"

@@ -4,6 +4,7 @@ description: "Botones de llamada en las mesas de los restaurantes, tijeras para 
 category: travel
 sticker: tiger
 thumb: "문화 차이"
+image: /photos/kto-hongdae.webp
 pubDate: 2026-12-02T07:30:00Z
 ---
 Cuando mis amigos europeos visitan Corea, me mandan siempre los mismos mensajes sorprendidos: "¿Por qué hay un botón en la mesa?" "¿Dónde están todas las papeleras?" Aquí van las 12 cosas que más sorprenden a los europeos y las razones que hay detrás. 🇰🇷

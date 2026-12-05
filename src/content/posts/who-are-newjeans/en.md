@@ -3,6 +3,7 @@ title: "Who Are NewJeans? Members, Birthdays, Songs to Start With & Where They S
 description: "NewJeans (뉴진스) explained by a Korean: the members and birthdays, the songs to start with (Attention, Hype Boy, Ditto, OMG, Super Shy), the 1-billion-stream OMG, and the group's 2026 status as ADOR has announced it."
 category: idols
 sticker: cat/party
+image: /photos/cc-grp-newjeans.webp
 pubDate: 2026-12-05T10:30:00Z
 words: ["choeae", "saengil-cafe", "maknae"]
 sources:

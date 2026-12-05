@@ -3,6 +3,7 @@ title: "韓国の音楽授賞式を徹底解説:MAMA、MMA、ゴールデンデ�
 description: "MAMA、MMA、ゴールデンディスク、AAAの違いは?大賞(デサン)、本賞(ボンサン)、音楽番組のトリプルクラウンとは?韓国人がK-POPの授賞式シーズン、受賞者の決まり方、2026年の結果、画面に出てくる韓国語を解説します。"
 category: idols
 sticker: tiger
+image: /photos/art-confetti-stage.webp
 pubDate: 2026-12-03T08:00:00Z
 updatedDate: 2026-12-05T10:05:00Z
 words: ["daesang", "bonsang", "sininsang"]

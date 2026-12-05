@@ -3,6 +3,7 @@ title: "K-ETA 2027: Pembebasan Diperpanjang hingga 31 Desember 2027 – Negara M
 description: "Apakah kamu perlu K-ETA untuk ke Korea pada 2027? Kementerian Kehakiman Korea memperpanjang pembebasan sementara hingga 31 Desember 2027 untuk 22 negara dan wilayah. Paspor mana yang tercakup (Inggris, Jerman, Prancis, Jepang, AS…), apa yang harus dilakukan jika paspormu tidak termasuk (Hungaria, Ceko, Portugal…), e-Arrival card, dan bahasa Korea di bandara."
 category: travel
 sticker: tower
+image: /photos/kto-seoul-sunset-tower.webp
 pubDate: 2026-11-30T23:00:00Z
 updatedDate: 2026-12-05T10:20:00Z
 words: ["yeokgwon", "ipguk", "gonghang"]

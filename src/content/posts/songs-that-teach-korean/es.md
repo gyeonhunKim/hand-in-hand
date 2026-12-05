@@ -4,6 +4,7 @@ description: "Aprende coreano con K-pop y baladas coreanas: seis canciones cuyos
 category: music
 sticker: bubbletea
 thumb: "노래 · 한국어"
+image: /photos/art-album-stack.webp
 pubDate: 2026-11-30T20:30:00Z
 words: ["bomnal", "sinhodeung", "kwinka"]
 ---

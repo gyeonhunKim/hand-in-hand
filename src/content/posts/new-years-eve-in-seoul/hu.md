@@ -3,6 +3,7 @@ title: "Szilveszter Szöulban: a Bosingak harang, az év első napfelkeltéje é
 description: "Hogyan töltsd a szilvesztert Szöulban: az éjféli Bosingak harangszó-ceremónia (33 kondulás), tömeg és késő esti vonatok, hol nézik a koreaiak az év első napfelkeltéjét, tteokguk és a koreai újévi köszöntés."
 category: travel
 sticker: tiger
+image: /photos/art-seoul-rooftop-night.webp
 pubDate: 2026-12-01T20:15:00Z
 sources:
   - { title: "Seoul Metropolitan Government: New Year bell-ringing ceremony", url: "https://www.seoul.go.kr/story/bell/pc.html" }

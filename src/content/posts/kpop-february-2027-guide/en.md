@@ -3,6 +3,7 @@ title: "K-pop February 2027: Concerts in Seoul, Seollal & Idol Birthdays (Rosé,
 description: "Your K-pop February 2027 in one page: KATSEYE's first Korean concert (4 Feb) and ZEROBASEONE at Seoul (5–7 Feb), the Seollal holiday (6–9 Feb), and every idol with a February birthday: Jihyo, Rei, Taehyun, Jungwon, Seulgi, Rosé, Dino, Jaehyun, j-hope, Vernon, Leeseo and more."
 category: idols
 sticker: tiger
+image: /photos/art-calendar.webp
 pubDate: 2026-12-05T10:45:00Z
 words: ["saengil-cafe", "choeae", "comeback"]
 sources:

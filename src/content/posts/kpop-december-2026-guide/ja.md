@@ -3,6 +3,7 @@ title: "K-POP 2026年12月：新作・年末ステージ・アイドルの誕生
 description: "K-POPの12月をこの1ページで。EXO-KASEのデビュー、スンミン「FOR.EVER」、Apinkのクリスマスアルバム、NMIXXの日本デビュー、AAAとSBS歌謡大典の日程、12月生まれのアイドル（JIN、V、スビン、ニキ、サナ、ジョシュアほか）。"
 category: idols
 sticker: tiger
+image: /photos/art-calendar.webp
 pubDate: 2026-12-04T06:00:00Z
 words: ["comeback", "choeae", "saengil-cafe"]
 sources:

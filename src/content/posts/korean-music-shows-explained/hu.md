@@ -3,6 +3,7 @@ title: "A koreai zenei műsorok magyarázata: Music Bank, Inkigayo, M Countdown,
 description: "Mi az a first win, és miért sírnak az idolok a zenei műsorokban? Egy koreai elmagyarázza a heti K-pop zenei műsorokat és napjaikat, a győztesek kiválasztását, az előfelvételeket, a fancameket, a hozzájuk kapcsolódó rajongói szavakat, és hogy mit érdemes tudni, ha Szöulban szeretnél megnézni egyet."
 category: music
 sticker: bubbletea
+image: /photos/art-music-stage.webp
 pubDate: 2026-12-03T12:11:00Z
 thumb: "음방 · 첫 1위"
 ---

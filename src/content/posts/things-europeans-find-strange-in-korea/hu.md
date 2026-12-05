@@ -4,6 +4,7 @@ description: "Hívógomb az étterem asztalán, olló a húshoz, nincsenek szeme
 category: travel
 sticker: tiger
 thumb: "문화 차이"
+image: /photos/kto-hongdae.webp
 pubDate: 2026-12-02T07:30:00Z
 ---
 Amikor európai barátaim Koreába látogatnak, mindig ugyanazokat a meglepett üzeneteket kapom: "Miért van egy gomb az asztalon?" "Hol vannak a szemetesek?" Íme a 12 dolog, ami a legjobban meglepi az európaiakat, és az okok, amik mögöttük állnak. 🇰🇷

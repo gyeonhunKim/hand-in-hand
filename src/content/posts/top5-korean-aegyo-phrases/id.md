@@ -4,6 +4,7 @@ description: "Apa itu aegyo? Seorang Korea menjelaskan lima frasa dan gestur imu
 category: idols
 series: top5
 sticker: beauty/cat
+image: /photos/art-hearts.webp
 pubDate: 2026-12-03T12:20:00Z
 ---
 **애교** (*aegyo*) = bertingkah ekstra imut: suara bayi, manyun, dan gerakan-gerakan kecil. Para idol sering diminta melakukannya di variety show, dan para fans senang banget melihat mereka menderita karenanya. 🥺

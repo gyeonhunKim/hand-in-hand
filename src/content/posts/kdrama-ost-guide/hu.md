@@ -3,6 +3,7 @@ title: "K-dráma OST-k magyarázata: miért ütnek akkora nagyot a koreai drám�
 description: "Miért hatnak ennyire a K-dráma OST-k? Egy koreai elmagyarázza, hogyan jelennek meg részletekben az OST-k, milyen a balladás hangzás, mutat híres OST-ket a Goblinból, a Crash Landing on You-ból és a Queen of Tearsből, bemutatja az OST-címekben szereplő koreai szavakat, és azt, hogyan énekelheted őket noraebangban."
 category: music
 sticker: bubbletea
+image: /photos/art-album-stack.webp
 pubDate: 2026-12-03T12:20:00Z
 ---
 Néha jobban emlékszel az OST-re, mint magára a drámára. 🎧 Íme, hogyan működnek a koreai drámák betétdalai, miért olyan érzelmesek, néhány híres dal a kezdéshez, és hogyan énekelheted őket Koreában.

@@ -4,6 +4,7 @@ description: "Why Go Youn-jung (고윤정) is the one actor our site's developer
 category: dramas
 sticker: cat/party
 thumb: "개발자 원픽 · 고윤정"
+image: /photos/art-film-reel.webp
 pubDate: 2026-12-06T08:00:00Z
 sources:
   - { title: "Netflix Korea: Can This Love Be Translated? main trailer (Korean)", url: "https://about.netflix.com/ko/news/can-this-love-be-translated-main-trailer" }

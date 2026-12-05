@@ -3,6 +3,7 @@ title: "외국인 팬에게 설명하는 K-pop 춤 용어: 칼군무, 포인트 
 description: "칼군무, 포인트 안무, 직캠, 챌린지, 랜덤 플레이 댄스. 외국인 K-팝 팬이 쓰는 춤 용어와 서울에서 K-팝 댄스 클래스 듣는 법까지 알려 주세요."
 category: idols
 sticker: tiger
+image: /photos/art-dance-floor.webp
 pubDate: 2026-12-03T12:20:00Z
 ---
 외국인 팬들도 그대로 쓰는 K-팝 춤 용어. 💃 댓글과 라이브 채팅에서 쓰는 말, 그리고 서울과 유럽에서 직접 춰 보는 법까지 알려 주세요.

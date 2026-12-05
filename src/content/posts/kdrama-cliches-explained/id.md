@@ -3,6 +3,7 @@ title: "10 Klise K-Drama yang Dijelaskan oleh Orang Korea (Tarik Pergelangan Tan
 description: "Tarik pergelangan tangan, gendong di punggung, ibu kaya dengan amplop uang, salju pertama. Seorang Korea menjelaskan klise K-drama yang sudah kamu lihat ratusan kali dan alasan orang Korea tetap menyukainya."
 category: dramas
 sticker: squid
+image: /photos/pillar-dramas.webp
 pubDate: 2026-12-01T04:10:00Z
 ---
 Kalau kamu sudah menonton lebih dari tiga K-drama, pasti kamu pernah melihat adegan-adegan ini. Inilah arti semuanya bagi orang Korea. 😆

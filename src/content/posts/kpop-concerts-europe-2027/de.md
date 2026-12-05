@@ -3,6 +3,7 @@ title: "K-Pop-Konzerte in Europa 2027: aespa, ATEEZ, TXT, JUSTB, KPop Demon Hunt
 description: "Alle K-Pop-Konzerte in Europa 2027, Monat für Monat: aespa (Januar), JUSTB (Februar), ATEEZ (März–April), TXT (Juni), KPop Demon Hunters (September–Oktober), dazu News zu BTS und BABYMONSTER, Städteübersicht, FAQ und Ticket-Tipps von einem Koreaner in Europa."
 category: idols
 sticker: tower
+image: /photos/art-tickets-blue.webp
 pubDate: 2026-11-30T20:30:00Z
 updatedDate: 2026-12-04T09:45:00Z
 words: ["tiketing", "ttechang", "eungwonbong"]

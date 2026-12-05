@@ -3,6 +3,7 @@ title: "ソウルの大晦日：普信閣の鐘、初日の出、韓国のお正
 description: "ソウルで大晦日を過ごす方法を紹介します。真夜中に行われる普信閣（ボシンガク）の除夜の鐘（33回）、混雑と終電の情報、韓国の人たちが初日の出を見に行く場所、トックク、そして韓国の新年のあいさつまで。"
 category: travel
 sticker: tiger
+image: /photos/art-seoul-rooftop-night.webp
 pubDate: 2026-12-01T20:15:00Z
 sources:
   - { title: "Seoul Metropolitan Government: New Year bell-ringing ceremony", url: "https://www.seoul.go.kr/story/bell/pc.html" }

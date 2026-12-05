@@ -3,6 +3,7 @@ title: "Korea di Musim Dingin: Apa yang Dipakai, Ke Mana Perginya, dan Makan Apa
 description: "Mau ke Korea saat musim dingin? Panduan dari orang Korea tentang cuaca dingin (di Seoul sering −10°C), apa yang perlu dibawa, resor ski, festival memancing di es, jeruk Jeju, jajanan kaki lima, dan tempat-tempat hangat di dalam ruangan."
 category: travel
 sticker: tiger
+image: /photos/kto-changdeokgung-snow.webp
 pubDate: 2026-12-01T20:05:00Z
 ---
 <img class="inline-sticker" src="/stickers/cat/sleeping.webp" alt="" width="110" height="110" />

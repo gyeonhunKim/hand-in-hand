@@ -4,6 +4,7 @@ description: "넷플릭스 두뇌 서바이벌 '데블스 플랜' 시즌별 정�
 category: dramas
 sticker: cat/party
 thumb: "데블스 플랜 · 최고의 시즌은?"
+image: /photos/art-film-reel.webp
 pubDate: 2026-12-04T12:00:00Z
 sources:
   - { title: "넷플릭스 투둠: 데블스 플랜 데스룸 출연진과 룰", url: "https://www.netflix.com/tudum/articles/the-devils-plan-death-room-release-date-news" }

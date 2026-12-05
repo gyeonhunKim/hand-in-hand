@@ -4,6 +4,7 @@ description: "Der Guide eines Koreaners zu Euljiro, Seouls altem Druckerviertel,
 category: travel
 sticker: skewers
 thumb: "을지로 · 힙지로"
+image: /photos/art-convenience-store-night.webp
 pubDate: 2026-12-03T09:50:00Z
 words: [nopo, hatpeul, golmok, chulgu, hwanseung]
 sources:

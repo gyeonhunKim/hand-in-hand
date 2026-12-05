@@ -3,6 +3,7 @@ title: "외국인 친구에게 소개하는 세븐틴 호시: 프로필, 생일 
 description: "세븐틴 퍼포먼스팀 리더 호시(권순영)를 외국인 친구에게 소개하는 프로필. 생일, '호랑해'의 뜻, 솔로곡 Spider·Boyfriend, 부석순, 차쥐뿔 조회수 1위 회차, 전역 소식."
 category: idols
 sticker: tiger
+image: /photos/cc-star-hoshi.webp
 pubDate: 2026-12-05T10:25:00Z
 words: ["choeae", "maknae", "hwaiting"]
 sources:

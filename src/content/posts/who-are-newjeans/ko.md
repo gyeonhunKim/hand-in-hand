@@ -3,6 +3,7 @@ title: "외국인 친구에게 소개하는 뉴진스: 멤버, 생일, 입문곡
 description: "뉴진스를 외국인 친구에게 소개하는 가이드. 멤버와 생일, 입문곡(Attention, Hype Boy, Ditto, OMG, Super Shy), 스포티파이 10억 스트리밍 OMG, 어도어가 발표한 2026년 현황."
 category: idols
 sticker: cat/party
+image: /photos/cc-grp-newjeans.webp
 pubDate: 2026-12-05T10:30:00Z
 words: ["choeae", "saengil-cafe", "maknae"]
 sources:

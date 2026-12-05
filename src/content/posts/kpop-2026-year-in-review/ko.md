@@ -3,6 +3,7 @@ title: "2026 K-pop 결산: BTS 완전체 컴백, 스트레이 키즈, 캣츠아�
 description: "한국인이 정리한 2026년 K-pop의 큰 이야기: BTS 아리랑 컴백과 월드투어, 스트레이 키즈의 기록, 빌보드 연말 차트의 캣츠아이와 헌트릭스, 제니, 에이티즈, 리센느, 주목할 신인까지. 공식 영상과 함께."
 category: idols
 sticker: tiger
+image: /photos/art-confetti-stage.webp
 pubDate: 2026-12-01T19:30:00Z
 sources:
   - { title: "Korea Herald: BTS, Stray Kids top Billboard's year-end charts", url: "https://www.koreaherald.com/article/10955454" }

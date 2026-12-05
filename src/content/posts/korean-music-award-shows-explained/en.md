@@ -3,6 +3,7 @@ title: "Korean Music Award Shows Explained: MAMA, MMA, Golden Disc, AAA, Music S
 description: "What's the difference between MAMA, MMA, Golden Disc and AAA? What is a daesang, a bonsang or a triple crown on music shows? A Korean explains K-pop award season, how winners are chosen, 2026 results and the Korean words you'll see on screen."
 category: idols
 sticker: tiger
+image: /photos/art-confetti-stage.webp
 pubDate: 2026-12-03T08:00:00Z
 updatedDate: 2026-12-05T10:05:00Z
 words: ["daesang", "bonsang", "sininsang"]

@@ -3,6 +3,7 @@ title: "Ki az a CORTIS? A BigHit önállóan alkotó fiúcsapata, egy koreai elm
 description: "Most ismerkedsz a CORTIS-szal? Egy koreai bemutatja a BigHit Music ötfős csapatát: a tagokat, azt, mitől különlegesek (ők írnak, producerkednek, forgatnak és koreografálnak), az első évüket, és hogy hol érdemes kezdeni a hallgatást."
 category: idols
 sticker: tiger
+image: /photos/cc-grp-cortis.webp
 pubDate: 2026-12-04T09:00:00Z
 words: [comeback, maknae]
 sources:

@@ -3,6 +3,7 @@ title: "Malam Tahun Baru di Seoul: Lonceng Bosingak, Matahari Terbit Pertama, da
 description: "Cara merayakan Malam Tahun Baru di Seoul: upacara pemukulan lonceng Bosingak tengah malam (33 kali), keramaian dan kereta malam, tempat orang Korea melihat matahari terbit pertama tahun ini, tteokguk, dan ucapan Tahun Baru dalam bahasa Korea."
 category: travel
 sticker: tiger
+image: /photos/art-seoul-rooftop-night.webp
 pubDate: 2026-12-01T20:15:00Z
 sources:
   - { title: "Seoul Metropolitan Government: New Year bell-ringing ceremony", url: "https://www.seoul.go.kr/story/bell/pc.html" }

@@ -3,6 +3,7 @@ title: "15 Makanan Korea Favorit Orang Asing (dan 5 yang Rasanya Perlu Dibiasaka
 description: "Hidangan Korea yang membuat para turis jatuh cinta, mulai dari ayam goreng, Korean BBQ, dan tteokbokki sampai bingsu, hotteok, dan susu pisang, plus lima makanan yang benar-benar menantang. Dijelaskan oleh orang Korea, lengkap dengan cara memesannya."
 category: travel
 sticker: bibimbap
+image: /photos/kto-samgyeopsal.webp
 pubDate: 2026-12-01T15:40:00Z
 ---
 <img class="inline-sticker" src="/stickers/cat/tteokbokki.webp" alt="" width="110" height="110" />

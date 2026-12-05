@@ -3,6 +3,7 @@ title: "Korea télen: mit vegyünk fel, hova menjünk és mit együnk (december�
 description: "Télen utazol Koreába? Egy koreai útmutatója a hidegről (Szöulban gyakran −10 °C), a csomagolásról, a síterepekről, a jéghorgász-fesztiválokról, a csedzsui mandarinról, az utcai nasikról és a hangulatos beltéri helyekről."
 category: travel
 sticker: tiger
+image: /photos/kto-changdeokgung-snow.webp
 pubDate: 2026-12-01T20:05:00Z
 ---
 <img class="inline-sticker" src="/stickers/cat/sleeping.webp" alt="" width="110" height="110" />

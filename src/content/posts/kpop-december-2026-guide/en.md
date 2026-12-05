@@ -3,6 +3,7 @@ title: "K-pop December 2026: New Releases, Year-End Shows & Idol Birthdays"
 description: "Your K-pop December in one page: EXO-KASE's debut, Seungmin's FOR.EVER, Apink's Christmas album, NMIXX's Japanese debut, AAA and SBS Gayo Daejeon dates, and the idols with December birthdays (Jin, V, Soobin, Ni-ki, Sana, Joshua and more)."
 category: idols
 sticker: tiger
+image: /photos/art-calendar.webp
 pubDate: 2026-12-04T06:00:00Z
 words: ["comeback", "choeae", "saengil-cafe"]
 sources:

@@ -3,6 +3,7 @@ title: "외국인 친구에게 알려 주는 서울 새해맞이: 보신각 타�
 description: "서울에서 새해를 맞는다면? 자정의 보신각 제야의 종 타종(33번), 인파와 연장 운행, 한국 사람들이 새해 첫 해돋이를 보는 곳, 떡국과 새해 인사까지 정리했어요."
 category: travel
 sticker: tiger
+image: /photos/art-seoul-rooftop-night.webp
 pubDate: 2026-12-01T20:15:00Z
 sources:
   - { title: "Seoul Metropolitan Government: New Year bell-ringing ceremony", url: "https://www.seoul.go.kr/story/bell/pc.html" }

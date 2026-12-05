@@ -3,6 +3,7 @@ title: "ノレバン(노래방)&コインノレバン完全ガイド:韓国カ�
 description: "外国人が韓国でノレバンに行く方法を紹介します。普通のノレバンとコインノレバンの違い、料金、支払い方法、英語やK-popの曲の探し方、サービスタイム、使える韓国語まで。韓国人が解説します。"
 category: travel
 sticker: hanguk
+image: /photos/art-noraebang.webp
 pubDate: 2026-12-02T08:05:00Z
 ---
 <img class="inline-sticker" src="/stickers/cat/singing.webp" alt="" width="110" height="110" />

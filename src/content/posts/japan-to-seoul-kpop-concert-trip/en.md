@@ -4,6 +4,7 @@ description: "Flying from Japan to a K-pop concert in Seoul? A Korean puts it al
 category: idols
 sticker: palace
 thumb: "일본 → 서울 · 콘서트"
+image: /photos/art-tickets-blue.webp
 pubDate: 2026-12-05T09:05:00Z
 words: ["chingu", "daebak"]
 translate: false

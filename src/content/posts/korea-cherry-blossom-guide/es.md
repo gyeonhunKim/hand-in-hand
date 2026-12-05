@@ -3,6 +3,7 @@ title: "Flores de cerezo en Corea: cuándo y dónde verlas (planificando la prim
 description: "¿Planeas un viaje a Corea en primavera? Cuándo suelen florecer los cerezos en Jeju, Busan, Gyeongju y Seúl, los mejores lugares (Yeouido, lago Seokchon, Jinhae, lago Bomun de Gyeongju), festivales y los consejos de un coreano para esquivar las multitudes."
 category: travel
 sticker: hanbok
+image: /photos/kto-hanbok-spring.webp
 pubDate: 2026-12-03T09:15:00Z
 
 ---

@@ -4,6 +4,7 @@ description: "2세대, 3세대, 4세대 아이돌이 무슨 뜻인지 외국인 
 category: idols
 sticker: tiger
 thumb: "1세대 · 5세대"
+image: /photos/art-photocards.webp
 pubDate: 2026-12-03T12:10:00Z
 ---
 외국인 팬들도 "3세대 그룹", "4세대 걸그룹"이라는 말을 많이 써요. 🎤 세대별 대표 그룹과 무엇이 바뀌었는지 이렇게 설명해 주세요. (경계는 팬마다 달라요. 흔한 기준이에요.)

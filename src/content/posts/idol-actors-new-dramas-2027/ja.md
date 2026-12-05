@@ -3,6 +3,7 @@ title: "新作K-ドラマで活躍するK-POPアイドル(2026〜2027年):スジ
 description: "今後公開される韓国ドラマに出演するアイドル俳優をご紹介。スジ(miss A)『Portraits of Delusion』、ソリョン(AOA)『Tantara』、ユナ(少女時代)、クリスタル(f(x))、ヘリ(Girl's Day)、キム・ミンジュ(IZ*ONE)。公開日、配信プラットフォーム、公式トレーラーもまとめました。"
 category: dramas
 sticker: tiger
+image: /photos/art-film-reel.webp
 pubDate: 2026-12-03T13:00:00Z
 sources:
   - { title: "Netflix: Tantara date announcement", url: "https://about.netflix.com/news/tantara-date-announcement" }

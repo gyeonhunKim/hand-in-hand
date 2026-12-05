@@ -3,6 +3,7 @@ title: "2026年12月の新作韓国ドラマ:タンタラ、シグナル2、ギ�
 description: "この12月、韓国で話題の韓国ドラマをご紹介。ソン・ヘギョ、コン・ユ、ソルヒョン出演のNetflix「Tantara」、待望の「シグナル」シーズン2、キム・ウビンの「Gift」、JTBCの「Sacred Jewel」。配信日、視聴方法、予告編もチェックできます。"
 category: dramas
 sticker: tiger
+image: /photos/art-calendar.webp
 pubDate: 2026-12-01T20:55:00Z
 sources:
   - { title: "Netflix: Tantara date announcement", url: "https://about.netflix.com/news/tantara-date-announcement" }

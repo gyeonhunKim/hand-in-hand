@@ -3,6 +3,7 @@ title: "New Year's Eve in Seoul: The Bosingak Bell, First Sunrise and Korean Tra
 description: "How to spend New Year's Eve in Seoul: the midnight Bosingak bell-ringing ceremony (33 strikes), crowds and late trains, where Koreans watch the first sunrise of the year, tteokguk and the Korean New Year greeting."
 category: travel
 sticker: tiger
+image: /photos/art-seoul-rooftop-night.webp
 pubDate: 2026-12-01T20:15:00Z
 sources:
   - { title: "Seoul Metropolitan Government: New Year bell-ringing ceremony", url: "https://www.seoul.go.kr/story/bell/pc.html" }

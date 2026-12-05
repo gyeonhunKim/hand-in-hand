@@ -3,6 +3,7 @@ title: "Vocabulario de baile K-pop: 칼군무, 포인트 안무, 직캠, 챌린�
 description: "¿Qué es kalgunmu? ¿Qué es una coreografía point? Un coreano te explica las palabras de baile K-pop que usan los fans, desde los dance practice y los fancams hasta los challenges y el random play dance, además de dónde tomar una clase de baile K-pop en Seúl."
 category: idols
 sticker: tiger
+image: /photos/art-dance-floor.webp
 pubDate: 2026-12-03T12:20:00Z
 ---
 El K-pop es tanto baile como música. 💃 Aquí tienes el vocabulario que los fans usan en los comentarios y en los chats en vivo, y cómo probar las coreografías tú mismo en Seúl o en Europa.

@@ -3,6 +3,7 @@ title: "2027년 기대되는 K-드라마: 지금 우리 학교는 2, Portraits o
 description: "2027년 팬들이 기다리는 한국 드라마: 지금 우리 학교는 시즌 2, 수지·김선호의 Portraits of Delusion(디즈니+, 2027년 1월 6일), 무빙 2, 더 코리안즈, 러브 베이트, 그랜드 갤럭시 호텔, 더 딜러까지."
 category: dramas
 sticker: tiger
+image: /photos/art-film-reel.webp
 pubDate: 2026-12-02T13:00:00Z
 sources:
   - { title: "What's on Netflix: most anticipated 2027 Netflix K-dramas", url: "https://www.whats-on-netflix.com/news/k-dramas/most-anticipated-2027-netflix-k-dramas-all-of-us-are-dead-the-dealer/" }

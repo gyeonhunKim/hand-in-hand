@@ -3,6 +3,7 @@ title: "Guía de conciertos de K-pop para principiantes: cánticos de fans, ligh
 description: "¿Vas a tu primer concierto de K-pop, en Corea o en otro país? Un coreano te explica los cánticos de fans (응원법) y cómo aprenderlos, la sincronización del lightstick, los eventos de eslóganes, 떼창, las colas del merch, las reglas de fotos, qué llevar, la etiqueta entre fans y las frases en coreano que dicen los idols en el escenario."
 category: idols
 sticker: tiger
+image: /photos/art-tickets-blue.webp
 pubDate: 2026-12-01T10:14:00Z
 updatedDate: 2026-12-05T09:20:00Z
 srcHash: "ee9891a51efa"

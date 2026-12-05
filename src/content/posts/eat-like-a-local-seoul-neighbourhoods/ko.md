@@ -4,6 +4,7 @@ description: "명동 말고, 서울 사람들이 평일에 밥 먹는 동네로.
 category: travel
 sticker: bibimbap
 thumb: "동네 맛집 · 서울"
+image: /photos/kto-gwangjang-market.webp
 pubDate: 2026-12-03T12:00:00Z
 updatedDate: 2026-12-05T10:30:00Z
 ---

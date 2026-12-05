@@ -3,6 +3,7 @@ title: "K-ETA 2027: Exemption Extended to 31 December 2027 – Which Countries, 
 description: "Do you need a K-ETA for Korea in 2027? Korea's Ministry of Justice extended the temporary exemption to 31 December 2027 for 22 countries and regions. Which passports are covered (UK, Germany, France, Japan, US…), what to do if yours isn't (Hungary, Czechia, Portugal…), the e-Arrival card, and airport Korean."
 category: travel
 sticker: tower
+image: /photos/kto-seoul-sunset-tower.webp
 pubDate: 2026-11-30T23:00:00Z
 updatedDate: 2026-12-05T10:20:00Z
 words: ["yeokgwon", "ipguk", "gonghang"]

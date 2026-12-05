@@ -3,6 +3,7 @@ title: "Explicación de los OST de K-dramas: por qué las bandas sonoras coreana
 description: "¿Por qué los OST de los K-dramas llegan tanto al corazón? Un coreano te explica cómo se publican los OST por partes, el sonido de las baladas, los OST famosos de Goblin, Crash Landing on You y Queen of Tears, las palabras coreanas de los títulos y cómo cantarlos en el noraebang."
 category: music
 sticker: bubbletea
+image: /photos/art-album-stack.webp
 pubDate: 2026-12-03T12:20:00Z
 ---
 A veces recuerdas más el OST que el propio drama. 🎧 Aquí te cuento cómo funcionan las bandas sonoras de los dramas coreanos, por qué son tan emotivas, algunas famosas para empezar y cómo cantarlas en Corea.

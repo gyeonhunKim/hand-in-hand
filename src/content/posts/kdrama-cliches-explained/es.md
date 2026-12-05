@@ -3,6 +3,7 @@ title: "10 clichés de los K-dramas explicados por un coreano (agarrón de muñe
 description: "El agarrón de muñeca, llevar a alguien a caballito, la madre rica con un sobre de dinero, la primera nevada. Un coreano te explica los clichés de los K-dramas que has visto cien veces y por qué a los coreanos nos encantan de todos modos."
 category: dramas
 sticker: squid
+image: /photos/pillar-dramas.webp
 pubDate: 2026-12-01T04:10:00Z
 ---
 Si has visto más de tres K-dramas, has visto todo esto. Esto es lo que significan para los coreanos. 😆

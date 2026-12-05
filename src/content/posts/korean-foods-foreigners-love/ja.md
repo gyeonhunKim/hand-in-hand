@@ -3,6 +3,7 @@ title: "外国人に人気の韓国グルメ15選(と、好みが分かれる5�
 description: "フライドチキン、韓国焼肉、トッポッキからパッピンス、ホットック、バナナ牛乳まで、外国人旅行者が夢中になる韓国料理を紹介。さらに、本当にチャレンジな5品も。韓国人が注文のコツと一緒に解説します。"
 category: travel
 sticker: bibimbap
+image: /photos/kto-samgyeopsal.webp
 pubDate: 2026-12-01T15:40:00Z
 ---
 <img class="inline-sticker" src="/stickers/cat/tteokbokki.webp" alt="" width="110" height="110" />

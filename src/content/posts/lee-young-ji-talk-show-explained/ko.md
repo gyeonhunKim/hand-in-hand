@@ -4,6 +4,7 @@ description: "K-팝 아이돌들은 왜 이영지의 유튜브 토크쇼에 나�
 category: music
 sticker: bubbletea
 thumb: "차쥐뿔 · 이영지"
+image: /photos/art-talk-show.webp
 pubDate: 2026-12-03T12:20:00Z
 updatedDate: 2026-12-05T12:40:00Z
 words: [banmal, jinjja, daebak, somaek]

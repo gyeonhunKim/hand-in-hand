@@ -3,6 +3,7 @@ title: "외국인 친구에게 알려 주는 노래방 & 코인노래방 이용�
 description: "외국인 친구가 노래방에 가고 싶어 한다면. 일반 노래방과 코인노래방 차이, 가격, 결제, 영어·K-pop 노래 찾기, 서비스 시간, 필요한 한국어까지 한국인이 정리했어요."
 category: travel
 sticker: hanguk
+image: /photos/art-noraebang.webp
 pubDate: 2026-12-02T08:05:00Z
 ---
 <img class="inline-sticker" src="/stickers/cat/singing.webp" alt="" width="110" height="110" />

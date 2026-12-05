@@ -4,6 +4,7 @@ description: "식당 테이블의 호출벨, 고기 자르는 가위, 길에 없
 category: travel
 sticker: tiger
 thumb: "문화 차이"
+image: /photos/kto-hongdae.webp
 pubDate: 2026-12-02T07:30:00Z
 ---
 유럽 친구들이 한국에 오면 항상 같은 메시지를 보내요. "테이블에 왜 버튼이 있어?" "쓰레기통은 다 어디 있어?" 유럽 사람들이 한국에서 가장 신기해하는 12가지와, 외국인 친구에게 설명해 줄 수 있는 이유를 정리했어요. 🇰🇷

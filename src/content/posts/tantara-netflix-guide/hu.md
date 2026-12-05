@@ -3,6 +3,7 @@ title: "Tantara a Netflixen: minden, amit tudni érdemes (Song Hye-kyo, Gong Yoo
 description: "A Netflix Tantarája egy koreai szemével: premier (2026. december 11.), szereplők, köztük az AOA egykori tagja, Seolhyun, az 1960-as és 80-as évek koreai showbiznisz-története, Noh Hee-kyung írónő, és a koreai popzene valódi története a háttérben."
 category: dramas
 sticker: tiger
+image: /photos/art-film-reel.webp
 pubDate: 2026-12-01T20:56:00Z
 sources:
   - { title: "Wikipedia: Tantara (TV series)", url: "https://en.wikipedia.org/wiki/Tantara_(TV_series)" }

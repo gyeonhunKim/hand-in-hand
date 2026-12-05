@@ -3,6 +3,7 @@ title: "10 errores que cometen los turistas en Corea (la lista sincera de un cor
 description: "Los 10 errores más comunes de quienes visitan Corea por primera vez, desde depender de Google Maps y dejar propina hasta reservar hotel en la zona equivocada o viajar durante el Chuseok, y cómo evitarlos todos."
 category: travel
 sticker: flag
+image: /photos/kto-gangnam.webp
 pubDate: 2026-12-01T14:45:00Z
 ---
 <img class="inline-sticker" src="/stickers/cat/confused.webp" alt="" width="110" height="110" />

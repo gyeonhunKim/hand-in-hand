@@ -3,6 +3,7 @@ title: "5 K-Drama dengan Bintang Idol K-pop yang Disukai Penggemar Internasional
 description: "Cari K-drama dengan aktor idol yang tampan? IU, Junho, Yoona, Cha Eun-woo, Kim Se-jeong, dan Jisoo BLACKPINK: lima K-drama dengan bintang idol yang disukai penggemar, dipilih oleh seorang Korea, tanpa spoiler."
 category: dramas
 sticker: squid
+image: /photos/pillar-dramas.webp
 pubDate: 2026-11-30T20:33:00Z
 words: ["yeongidol", "jalsaenggyeotda", "bijueol", "seolleda"]
 sources:

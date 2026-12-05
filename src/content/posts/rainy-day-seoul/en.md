@@ -3,6 +3,7 @@ title: "Rainy Day in Seoul: 12 Indoor Things to Do (A Korean's Picks)"
 description: "Rain in Seoul? A Korean's list of the best indoor things to do: COEX Starfield Library, the free National Museum of Korea, jjimjilbang, Lotte World, noraebang, cooking classes, underground shopping and cosy cafés."
 category: travel
 sticker: bubbletea
+image: /photos/art-rain-umbrella.webp
 pubDate: 2026-12-01T20:06:00Z
 ---
 <img class="inline-sticker" src="/stickers/cat/umbrella.webp" alt="" width="110" height="110" />

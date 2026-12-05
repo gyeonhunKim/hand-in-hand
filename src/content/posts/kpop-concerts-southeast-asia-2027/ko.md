@@ -3,6 +3,7 @@ title: "2026~2027 동남아 K-pop 콘서트 정리: BTS, 빅뱅, 엔하이픈, T
 description: "이번 겨울과 2027년 동남아에 오는 K-pop 공연은? BTS ARIRANG, 빅뱅 XX : COSMOS, 엔하이픈 Blood Saga, TXT STEAL THE WIND, 태연까지 도시별로 정리하고 티켓팅 팁도 알려 드려요."
 category: idols
 sticker: tower
+image: /photos/art-tickets-blue.webp
 pubDate: 2026-12-03T12:20:00Z
 words: ["tiketing", "ttechang", "eungwonbong"]
 sources:

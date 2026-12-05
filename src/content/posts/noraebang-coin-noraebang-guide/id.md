@@ -3,6 +3,7 @@ title: "Panduan Noraebang & Coin Noraebang: Cara Kerja Karaoke Korea (Tanpa Perl
 description: "Cara pergi ke noraebang di Korea sebagai orang asing: perbedaan noraebang klasik dan coin noraebang, harga, cara bayar, cara mencari lagu berbahasa Inggris dan K-pop, waktu service, dan bahasa Korea yang kamu butuhkan. Ditulis oleh seorang Korea."
 category: travel
 sticker: hanguk
+image: /photos/art-noraebang.webp
 pubDate: 2026-12-02T08:05:00Z
 ---
 <img class="inline-sticker" src="/stickers/cat/singing.webp" alt="" width="110" height="110" />

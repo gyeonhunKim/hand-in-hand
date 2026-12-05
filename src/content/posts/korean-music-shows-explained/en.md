@@ -3,6 +3,7 @@ title: "Korean Music Shows Explained: Music Bank, Inkigayo, M Countdown, First W
 description: "What is a first win, and why do idols cry on music shows? A Korean explains the weekly K-pop music shows and their days, how winners are chosen, pre-recordings, fancams, the fan words around them, and what to know if you want to see one in Seoul."
 category: music
 sticker: bubbletea
+image: /photos/art-music-stage.webp
 pubDate: 2026-12-03T12:11:00Z
 thumb: "음방 · 첫 1위"
 ---

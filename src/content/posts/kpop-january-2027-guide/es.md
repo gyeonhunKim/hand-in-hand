@@ -3,6 +3,7 @@ title: "K-pop en enero de 2027: comebacks, premios y cumpleaños de idols"
 description: "Tu enero K-pop en una sola página: el comeback de ZEROBASEONE el 18 de enero, los Golden Disc Awards en Hanói (9–10 ene), los Hanteo Music Awards y la H-CON en KINTEX (29–31 ene) y los idols que cumplen años en enero (Jisoo, Winter, D.O., Kai, Seungkwan, Miyeon y más)."
 category: idols
 sticker: tiger
+image: /photos/art-calendar.webp
 pubDate: 2026-12-04T15:00:00Z
 words: ["comeback", "daesang", "saengil-cafe"]
 sources:

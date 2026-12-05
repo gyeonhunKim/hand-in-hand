@@ -3,6 +3,7 @@ title: "アメリカのK-POPコンサート2027：TXT、KPop Demon Huntersツア
 description: "2027年にアメリカで開かれるK-POPコンサートは？5月のTXT「STEAL THE WIND」ツアー、6月からのKPop Demon Hunters「Golden World Tour」の都市・会場と、韓国人K-POPファンからのチケットのコツ。"
 category: idols
 sticker: tower
+image: /photos/art-tickets-blue.webp
 pubDate: 2026-12-03T12:20:00Z
 words: ["tiketing", "ttechang", "eungwonbong"]
 sources:

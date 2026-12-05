@@ -3,6 +3,7 @@ title: "Jeonju Reiseführer 2026: Tagesausflug ins Hanok-Dorf ab Seoul & was du 
 description: "Du willst nach Jeonju? Ein Koreaner erklärt, wie du von Seoul dorthin kommst (KTX oder Bus), wie du vom Bahnhof ins Hanok-Dorf gelangst, was du sehen kannst, wie ein Hanok-Aufenthalt aussieht, einen Plan für 1 und 2 Tage, was du essen solltest (Bibimbap, Kongnamul Gukbap, Makgeolli, Gamaek) und welche Fehler du vermeiden solltest."
 category: travel
 sticker: bibimbap
+image: /photos/kto-jeonju-hanok.webp
 pubDate: 2026-12-01T09:02:00Z
 updatedDate: 2026-12-03T21:00:00Z
 sources:

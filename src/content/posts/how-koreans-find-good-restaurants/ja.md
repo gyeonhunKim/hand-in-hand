@@ -3,6 +3,7 @@ title: "韓国人はこうやって美味しいお店を見つけます:カカ�
 description: "韓国人はレストラン選びにGoogleの口コミを使いません。ある韓国人がその秘密を解説します。カカオマップの評価はものすごく辛口なので、そこで高得点ならほぼ間違いなく美味しい食事にありつけます。さらにNaverの口コミの読み方、地元で愛されるお店の見分け方、観光客向けの罠を避けるコツも紹介します。"
 category: travel
 sticker: bibimbap
+image: /photos/kto-gukbap.webp
 pubDate: 2026-12-01T20:10:00Z
 ---
 <img class="inline-sticker" src="/stickers/cat/confused.webp" alt="" width="110" height="110" />

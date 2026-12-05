@@ -4,6 +4,7 @@ description: "외국인 친구에게 한국 교통을 설명해 주세요. 티�
 category: travel
 sticker: tower
 thumb: "교통 · 티머니"
+image: /photos/art-tickets-green.webp
 pubDate: 2026-12-01T05:32:00Z
 updatedDate: 2026-12-03T15:00:00Z
 sources:

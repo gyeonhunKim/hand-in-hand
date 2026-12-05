@@ -3,6 +3,7 @@ title: "15 koreai étel, amit a külföldiek a legjobban szeretnek (és 5, amihe
 description: "Azok a koreai ételek, amikbe a külföldi látogatók beleszeretnek, a sült csirkétől, a koreai BBQ-tól és a tteokbokkitól a bingsun, a hotteokon és a banántejen át, plusz az öt étel, ami igazi kihívás. Egy koreai magyarázza el, hogyan rendeld őket."
 category: travel
 sticker: bibimbap
+image: /photos/kto-samgyeopsal.webp
 pubDate: 2026-12-01T15:40:00Z
 ---
 <img class="inline-sticker" src="/stickers/cat/tteokbokki.webp" alt="" width="110" height="110" />

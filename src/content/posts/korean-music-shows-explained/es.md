@@ -3,6 +3,7 @@ title: "Los programas musicales coreanos explicados: Music Bank, Inkigayo, M Cou
 description: "¿Qué es un «first win» y por qué lloran los idols en los programas musicales? Un coreano te explica los programas semanales de K-pop y sus días, cómo se eligen los ganadores, las pregrabaciones, los fancams, las palabras de los fans y qué debes saber si quieres ver uno en Seúl."
 category: music
 sticker: bubbletea
+image: /photos/art-music-stage.webp
 pubDate: 2026-12-03T12:11:00Z
 thumb: "음방 · 첫 1위"
 ---

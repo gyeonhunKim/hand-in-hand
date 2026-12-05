@@ -3,6 +3,7 @@ title: "2027년 1월 K-pop 총정리: 컴백, 시상식, 1월 생일 아이돌"
 description: "외국인 팬 친구에게 보내기 좋은 1월 K-pop 한 장 정리: 제로베이스원 1월 18일 컴백, 하노이 골든디스크(1월 9~10일), 킨텍스 한터뮤직어워즈·H-CON(1월 29~31일), 1월 생일 아이돌(지수, 윈터, 디오, 카이, 승관, 미연 등)."
 category: idols
 sticker: tiger
+image: /photos/art-calendar.webp
 pubDate: 2026-12-04T15:00:00Z
 words: ["comeback", "daesang", "saengil-cafe"]
 sources:

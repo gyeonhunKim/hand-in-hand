@@ -4,6 +4,7 @@ description: "요즘 한국 사람들이 보는 유튜브 토크쇼를 외국인
 category: music
 sticker: bubbletea
 thumb: "유튜브 토크쇼 · 핑계고"
+image: /photos/art-talk-show.webp
 pubDate: 2026-12-03T12:20:00Z
 words: [banmal, jinjja, daebak]
 sources:

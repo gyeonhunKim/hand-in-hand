@@ -3,6 +3,7 @@ title: "初めてのK-POPコンサート完全ガイド:応援法・ペンライ
 description: "韓国でも海外でも、初めてのK-POPコンサートに行く方へ。韓国人が、応援法(응원법)とその覚え方、ペンライトの連動、スローガンイベント、떼창、グッズ列、撮影ルール、持ち物、ファンのマナー、アイドルがステージで言う韓国語フレーズを解説します。"
 category: idols
 sticker: tiger
+image: /photos/art-tickets-blue.webp
 pubDate: 2026-12-01T10:14:00Z
 updatedDate: 2026-12-05T09:20:00Z
 srcHash: "ee9891a51efa"

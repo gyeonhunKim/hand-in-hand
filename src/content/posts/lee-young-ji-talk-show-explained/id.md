@@ -4,6 +4,7 @@ description: "Talk show YouTube Lee Young-ji, 차린건 쥐뿔도 없지만 (No 
 category: music
 sticker: bubbletea
 thumb: "차쥐뿔 · 이영지"
+image: /photos/art-talk-show.webp
 pubDate: 2026-12-03T12:20:00Z
 words: [banmal, jinjja, daebak, somaek]
 sources:

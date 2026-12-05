@@ -3,6 +3,7 @@ title: "Jeonju Travel Guide 2026: Hanok Village Day Trip from Seoul & What to Ea
 description: "Visiting Jeonju? A Korean explains how to get there from Seoul (KTX or bus), getting from the station to the Hanok Village, what to see, a hanok stay, a 1-day and 2-day plan, what to eat (bibimbap, kongnamul gukbap, makgeolli, gamaek) and the mistakes to avoid."
 category: travel
 sticker: bibimbap
+image: /photos/kto-jeonju-hanok.webp
 pubDate: 2026-12-01T09:02:00Z
 updatedDate: 2026-12-03T21:00:00Z
 sources:

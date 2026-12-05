@@ -4,6 +4,7 @@ description: "이영지 '차린건 쥐뿔도 없지만' 조회수 높은 회차 
 category: music
 sticker: bubbletea
 thumb: "차쥐뿔 · 조회수 TOP"
+image: /photos/art-talk-show.webp
 pubDate: 2026-12-05T09:30:00Z
 words: [banmal, somaek, daebak, jinjja]
 sources:

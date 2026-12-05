@@ -3,6 +3,7 @@ title: "외국인 친구에게 소개하는 스트레이 키즈 필릭스: 프�
 description: "스트레이 키즈 필릭스(이용복)를 외국인 친구에게 소개하는 프로필. 생일, 시드니 출신, 저음 목소리, 루이비통 하우스 앰버서더와 아디다스 글로벌 아이콘, 입문곡."
 category: idols
 sticker: cat/party
+image: /photos/cc-star-felix.webp
 pubDate: 2026-12-05T10:35:00Z
 words: ["choeae", "saengil-cafe", "daebak"]
 sources:

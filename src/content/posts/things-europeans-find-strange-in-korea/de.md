@@ -4,6 +4,7 @@ description: "Rufknöpfe auf Restauranttischen, Scheren für Fleisch, keine Mül
 category: travel
 sticker: tiger
 thumb: "문화 차이"
+image: /photos/kto-hongdae.webp
 pubDate: 2026-12-02T07:30:00Z
 ---
 Wenn meine europäischen Freunde Korea besuchen, schicken sie mir immer die gleichen überraschten Nachrichten: "Warum ist da ein Knopf auf dem Tisch?" "Wo sind denn alle Mülleimer?" Hier sind die 12 Dinge, die Europäer am meisten überraschen, und die Gründe dahinter. 🇰🇷

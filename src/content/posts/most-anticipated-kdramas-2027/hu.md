@@ -3,6 +3,7 @@ title: "A 2027 legvárosabb K-drámái: All of Us Are Dead 2, Portraits of Delus
 description: "A 2027-ben érkező koreai drámák, amelyekre a rajongók már most várnak: az All of Us Are Dead 2. évada, Suzy és Kim Seon-ho Portraits of Delusion című sorozata (Disney+, 2027. január 6.), a Moving 2. évada, a The Koreans, a Love Bait, a Grand Galaxy Hotel és a The Dealer."
 category: dramas
 sticker: tiger
+image: /photos/art-film-reel.webp
 pubDate: 2026-12-02T13:00:00Z
 sources:
   - { title: "What's on Netflix: most anticipated 2027 Netflix K-dramas", url: "https://www.whats-on-netflix.com/news/k-dramas/most-anticipated-2027-netflix-k-dramas-all-of-us-are-dead-the-dealer/" }

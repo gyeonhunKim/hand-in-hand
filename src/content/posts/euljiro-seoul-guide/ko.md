@@ -4,6 +4,7 @@ description: "인쇄 골목에서 '힙지로'가 된 을지로를 외국인 친�
 category: travel
 sticker: skewers
 thumb: "을지로 · 힙지로"
+image: /photos/art-convenience-store-night.webp
 pubDate: 2026-12-03T09:50:00Z
 words: [nopo, hatpeul, golmok, chulgu, hwanseung]
 sources:

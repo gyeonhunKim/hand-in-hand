@@ -3,6 +3,7 @@ title: "Bunga Sakura di Korea: Kapan dan Di Mana Melihatnya (Rencana Musim Semi 
 description: "Merencanakan liburan musim semi ke Korea? Kapan sakura biasanya mekar di Jeju, Busan, Gyeongju, dan Seoul, tempat-tempat terbaik (Yeouido, Danau Seokchon, Jinhae, Danau Bomun Gyeongju), festival, plus tips dari seorang Korea untuk menghindari keramaian."
 category: travel
 sticker: hanbok
+image: /photos/kto-hanbok-spring.webp
 pubDate: 2026-12-03T09:15:00Z
 
 ---

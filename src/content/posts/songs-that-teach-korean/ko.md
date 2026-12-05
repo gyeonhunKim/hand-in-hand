@@ -4,6 +4,7 @@ description: "아이유 밤편지부터 BTS 봄날까지, 제목으로 한국어
 category: music
 sticker: bubbletea
 thumb: "노래 · 한국어"
+image: /photos/art-album-stack.webp
 pubDate: 2026-11-30T20:30:00Z
 words: ["bomnal", "sinhodeung", "kwinka"]
 ---

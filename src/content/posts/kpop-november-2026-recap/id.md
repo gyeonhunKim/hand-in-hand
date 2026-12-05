@@ -3,6 +3,7 @@ title: "Rekap K-pop November 2026: Comeback yang Mungkin Kamu Lewatkan & MAMA di
 description: "TWS, TREASURE, ATEEZ, TXT, ENHYPEN, NAYEON, Taeyeon dan masih banyak lagi: comeback K-pop November 2026 dan MAMA Awards di Osaka, dirangkum oleh seorang Korea, plus kosakata fandom yang perlu kamu tahu."
 category: idols
 sticker: tiger
+image: /photos/art-confetti-stage.webp
 pubDate: 2026-11-30T20:30:00Z
 words: ["comeback", "choeae", "maknae"]
 sources:

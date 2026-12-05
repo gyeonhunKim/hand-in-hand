@@ -4,6 +4,7 @@ description: "Going to a Korean noraebang? A Korean explains the five words you 
 category: music
 series: top5
 sticker: bubbletea
+image: /photos/art-noraebang.webp
 pubDate: 2026-12-03T05:00:00Z
 updatedDate: 2026-12-05T10:15:00Z
 words: ["noraebang", "coin-noraebang", "aechanggok", "goeum", "taembeorin"]

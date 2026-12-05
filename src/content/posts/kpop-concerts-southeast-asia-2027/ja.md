@@ -3,6 +3,7 @@ title: "東南アジアのK-POPコンサート2026〜2027：BTS、BIGBANG、ENHY
 description: "この冬と2027年に東南アジアで開かれるK-POPコンサートは？BTS「ARIRANG」、BIGBANG「XX : COSMOS」、ENHYPEN「Blood Saga」、TXT「STEAL THE WIND」、テヨンを都市別に。韓国人K-POPファンからのチケットのコツも。"
 category: idols
 sticker: tower
+image: /photos/art-tickets-blue.webp
 pubDate: 2026-12-03T12:20:00Z
 words: ["tiketing", "ttechang", "eungwonbong"]
 sources:

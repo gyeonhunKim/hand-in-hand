@@ -3,6 +3,7 @@ title: "全州(전주)旅行ガイド2026:ソウルから日帰りで行く韓�
 description: "全州に行きたい方へ。ソウルからの行き方(KTXまたはバス)、駅から韓屋村までの移動、見どころ、韓屋ステイ、日帰り・1泊2日のプラン、食べたいもの(ビビンバ、コンナムルクッパ、マッコリ、ガメク)、そして避けたい失敗を韓国人がご紹介します。"
 category: travel
 sticker: bibimbap
+image: /photos/kto-jeonju-hanok.webp
 pubDate: 2026-12-01T09:02:00Z
 updatedDate: 2026-12-03T21:00:00Z
 sources:

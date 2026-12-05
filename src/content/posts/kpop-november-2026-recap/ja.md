@@ -3,6 +3,7 @@ title: "K-POP 2026年11月まとめ：見逃したカムバックと大阪のMAM
 description: "TWS、TREASURE、ATEEZ、TXT、ENHYPEN、ナヨン、テヨンなど、2026年11月のK-POPカムバックと大阪でのMAMA AWARDSを韓国人がまとめました。知っておきたいファン用語も。"
 category: idols
 sticker: tiger
+image: /photos/art-confetti-stage.webp
 pubDate: 2026-11-30T20:30:00Z
 words: ["comeback", "choeae", "maknae"]
 sources:

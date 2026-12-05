@@ -4,6 +4,7 @@ description: "해외 팬 친구들이 신기해하는 한국 팬덤 문화 다�
 category: idols
 series: top5
 sticker: tiger
+image: /photos/art-photocards.webp
 pubDate: 2026-12-04T05:00:00Z
 updatedDate: 2026-12-05T09:30:00Z
 words: ["eungwonbong", "eungwonbeop", "poka", "saengil-cafe", "fandom-name"]

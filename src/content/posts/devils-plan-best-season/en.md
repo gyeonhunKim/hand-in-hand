@@ -4,6 +4,7 @@ description: "Netflix's Korean brain-game show The Devil's Plan, season by seaso
 category: dramas
 sticker: cat/party
 thumb: "데블스 플랜 · 최고의 시즌은?"
+image: /photos/art-film-reel.webp
 pubDate: 2026-12-04T12:00:00Z
 sources:
   - { title: "Netflix Tudum: The Devil's Plan Death Room cast and rules", url: "https://www.netflix.com/tudum/articles/the-devils-plan-death-room-release-date-news" }

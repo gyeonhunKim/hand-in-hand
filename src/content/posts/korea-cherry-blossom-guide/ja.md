@@ -3,6 +3,7 @@ title: "韓国の桜：見頃と名所（2027年春の旅行計画に）"
 description: "2027年の春に韓国旅行を計画中ですか？済州島、釜山、慶州、ソウルの桜の開花時期、おすすめスポット（汝矣島、石村湖水、鎮海、慶州の普門湖）、お祭り、そして混雑を避けるための韓国人のヒントをご紹介します。"
 category: travel
 sticker: hanbok
+image: /photos/kto-hanbok-spring.webp
 pubDate: 2026-12-03T09:15:00Z
 
 ---

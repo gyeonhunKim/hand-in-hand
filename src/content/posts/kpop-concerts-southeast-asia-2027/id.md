@@ -3,6 +3,7 @@ title: "Jadwal Konser K-pop 2026–2027 di Jakarta & Asia Tenggara: BTS, ENHYPEN
 description: "Konser K-pop apa saja yang akan datang ke Asia Tenggara musim dingin ini dan di 2027? BTS ARIRANG, BIGBANG XX : COSMOS, ENHYPEN Blood Saga, TXT STEAL THE WIND, dan Taeyeon, kota demi kota, lengkap dengan tips tiket dari seorang penggemar K-pop asal Korea."
 category: idols
 sticker: tower
+image: /photos/art-tickets-blue.webp
 pubDate: 2026-12-03T12:20:00Z
 updatedDate: 2026-12-05T10:00:00Z
 words: ["tiketing", "ttechang", "eungwonbong"]

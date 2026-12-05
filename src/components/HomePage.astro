@@ -46,7 +46,8 @@ const voteItems = Object.fromEntries(voteBoards.map((b) => [b.key, Object.fromEn
 const stars = posts.filter((p: any) => !!p.data.image && (['idols', 'music'].includes(p.data.category) || (p.data.category === 'dramas' && !/filming-locations|day-trip/.test(slugOf(p))))).slice(0, 6);
 // Below the buttons: four sections (secDefs order). Each = newest cards + a compact list, no post twice.
 const shown = new Set<any>(stars);
-const take = (f: (p: any) => boolean, n: number) => { const out = posts.filter((p: any) => !shown.has(p) && f(p)).slice(0, n); out.forEach((p: any) => shown.add(p)); return out; };
+// Home shows only posts with a photo (owner, 12-05): no sticker or text-only cards.
+const take = (f: (p: any) => boolean, n: number, needImg = true) => { const out = posts.filter((p: any) => !shown.has(p) && f(p) && (!needImg || !!p.data.image)).slice(0, n); out.forEach((p: any) => shown.add(p)); return out; };
 const isTravel = (p: any) => p.data.category === 'travel' && p.data.series !== 'europe';
 const isEurope = (p: any) => p.data.series === 'europe';
 const isLearn = (p: any) => p.data.category === 'learn';

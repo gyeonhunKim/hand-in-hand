@@ -4,6 +4,7 @@ description: "Why do K-pop groups change around year seven? What does 'hiatus' o
 category: idols
 sticker: hanguk
 thumb: "K-pop · 계약 7년"
+image: /photos/art-calendar.webp
 pubDate: 2026-12-05T12:40:00Z
 words: [comeback, fandom-name]
 sources:

@@ -3,6 +3,7 @@ title: "Panduan Makanan K-Drama: Ramyeon, Chimaek, Tteokbokki, Soju dan Arti Ter
 description: "Kenapa tokoh K-drama bilang \"want to eat ramyeon before you go?\" Apa itu chimaek, dan kenapa selalu ada soju? Seorang Korea menjelaskan 12 makanan yang sering muncul di K-drama, makna tersembunyinya, dan di mana kamu bisa mencicipinya di Seoul."
 category: dramas
 sticker: skewers
+image: /photos/kto-tteokbokki.webp
 pubDate: 2026-12-03T12:00:00Z
 thumb: "치맥 · 라면 · 소주"
 ---

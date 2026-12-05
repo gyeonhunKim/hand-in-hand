@@ -3,6 +3,7 @@ title: "외국인 친구에게 알려 주는 K-드라마 음식: 라면, 치맥,
 description: "\"라면 먹고 갈래?\"가 왜 유명한지, 치맥과 소주가 드라마에서 무슨 의미인지, 미역국과 짜파구리까지 12가지 드라마 음식과 서울에서 먹는 곳을 외국인 친구에게 알려 주세요."
 category: dramas
 sticker: skewers
+image: /photos/kto-tteokbokki.webp
 pubDate: 2026-12-03T12:00:00Z
 thumb: "치맥 · 라면 · 소주"
 ---

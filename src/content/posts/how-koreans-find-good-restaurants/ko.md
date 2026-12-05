@@ -3,6 +3,7 @@ title: "한국 사람만 아는 맛집 찾는 법: 카카오맵 별점은 냉정
 description: "한국 사람들은 구글 리뷰로 식당을 고르지 않아요. 카카오맵 별점은 냉정해서, 여기서 별점이 높으면 거의 확실한 맛집이에요. 네이버 지도 리뷰 읽는 법과 현지인 맛집 구별법까지, 외국인 친구에게 알려 주세요."
 category: travel
 sticker: bibimbap
+image: /photos/kto-gukbap.webp
 pubDate: 2026-12-01T20:10:00Z
 ---
 <img class="inline-sticker" src="/stickers/cat/confused.webp" alt="" width="110" height="110" />

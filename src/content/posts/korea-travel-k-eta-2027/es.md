@@ -3,6 +3,7 @@ title: "K-ETA 2027: exención prorrogada hasta el 31 de diciembre de 2027 – Qu
 description: "¿Necesitas el K-ETA para viajar a Corea en 2027? El Ministerio de Justicia de Corea prorrogó la exención temporal hasta el 31 de diciembre de 2027 para 22 países y regiones. Qué pasaportes están incluidos (Reino Unido, Alemania, Francia, Japón, EE. UU.…), qué hacer si el tuyo no lo está (Hungría, Chequia, Portugal…), la tarjeta e-Arrival y coreano para el aeropuerto."
 category: travel
 sticker: tower
+image: /photos/kto-seoul-sunset-tower.webp
 pubDate: 2026-11-30T23:00:00Z
 updatedDate: 2026-12-05T10:20:00Z
 words: ["yeokgwon", "ipguk", "gonghang"]

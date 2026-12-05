@@ -4,6 +4,7 @@ description: "아이돌 말고, 한국인이라면 다 아는 가수 다섯. 임
 category: music
 series: top5
 sticker: bubbletea
+image: /photos/art-album-stack.webp
 pubDate: 2026-12-06T05:00:00Z
 words: ["teuroteu", "gungmin", "aechanggok"]
 ---

@@ -3,6 +3,7 @@ title: "K-dráma ételkalauz: ramjon, csimek, tokpokki, szodzsu és mit jelenten
 description: "Miért kérdezik a K-drámák szereplői, hogy \"라면 먹고 갈래?\" (Megennél egy ramjont, mielőtt elmész?) Mi az a csimek, és miért van mindig szodzsu? Egy koreai elmagyarázza 12 étel rejtett jelentését a K-drámákban, és hogy hol egyétek meg mindegyiket Szöulban."
 category: dramas
 sticker: skewers
+image: /photos/kto-tteokbokki.webp
 pubDate: 2026-12-03T12:00:00Z
 thumb: "치맥 · 라면 · 소주"
 ---

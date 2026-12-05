@@ -4,6 +4,7 @@ description: "Camilan Korea apa yang sebaiknya dibawa pulang? Seorang Korea memi
 category: travel
 sticker: bibimbap
 thumb: "과자 · 선물"
+image: /photos/art-convenience-store-night.webp
 pubDate: 2026-12-01T10:22:00Z
 updatedDate: 2026-12-02T07:20:00Z
 ---

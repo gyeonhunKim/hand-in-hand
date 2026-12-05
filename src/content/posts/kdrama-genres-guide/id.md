@@ -3,6 +3,7 @@ title: "Penjelasan Genre K-Drama: Makjang, Sageuk, Rom-Com, Thriller & Lainnya (
 description: "Apa itu drama makjang? Apa itu sageuk? Seorang Korea menjelaskan genre K-drama dan kata-kata Korea yang dipakai para penggemar, lengkap dengan satu drama populer untuk memulai tiap genre dan tempat-tempat nyata di Korea yang bisa kamu kunjungi."
 category: dramas
 sticker: palace
+image: /photos/pillar-dramas.webp
 pubDate: 2026-12-03T12:20:00Z
 ---
 Bingung mau nonton K-drama apa selanjutnya? Kenali dulu genre-nya. 📺 Orang Korea punya kata singkat untuk tiap jenis drama, dan begitu kamu tahu, ulasan dan rekomendasi berbahasa Korea tiba-tiba jadi masuk akal.

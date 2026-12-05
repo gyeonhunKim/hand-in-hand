@@ -3,6 +3,7 @@ title: "K-pop koncertek az USA-ban 2027-ben: TXT, KPop Demon Hunters turné és 
 description: "Milyen K-pop koncertek jönnek az USA-ba 2027-ben? A TXT STEAL THE WIND turnéja májusban, a KPop Demon Hunters Golden World Tour júniustól – városokkal, helyszínekkel és jegyvásárlási tippekkel egy koreai K-pop rajongótól."
 category: idols
 sticker: tower
+image: /photos/art-tickets-blue.webp
 pubDate: 2026-12-03T12:20:00Z
 words: ["tiketing", "ttechang", "eungwonbong"]
 sources:

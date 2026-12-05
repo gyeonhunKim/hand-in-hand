@@ -3,6 +3,7 @@ title: "映画『K-Pop: The Debut』（2027）：HYBE×パラマウントのK-PO
 description: "HYBE AMERICAとパラマウントのミュージカル映画『K-Pop: The Debut』のすべて。2027年2月の北米公開、ジヨン・ユ（『KPop Demon Hunters』）とエリック・ナム、韓国のユ・ジテとカン・ソラ、ILLITとKATSEYEの出演。"
 category: idols
 sticker: tiger
+image: /photos/art-film-reel.webp
 pubDate: 2026-12-04T13:00:00Z
 sources:
   - { title: "Pinkvilla: K-Pop The Debut release date February 26, 2027", url: "https://www.pinkvilla.com/entertainment/k-pop-the-debut-release-date-ji-young-yoo-eric-nams-musical-drama-to-hit-big-screens-on-february-26-2027-1406608" }

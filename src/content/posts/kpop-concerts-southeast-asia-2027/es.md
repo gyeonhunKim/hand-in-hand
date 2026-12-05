@@ -3,6 +3,7 @@ title: "Conciertos de K-pop en el Sudeste Asiático 2026–2027: BTS, BIGBANG, E
 description: "¿Qué conciertos de K-pop llegan al Sudeste Asiático este invierno y en 2027? BTS ARIRANG, BIGBANG XX : COSMOS, ENHYPEN Blood Saga, TXT STEAL THE WIND y Taeyeon, ciudad por ciudad, con consejos para conseguir entradas de un coreano fan del K-pop."
 category: idols
 sticker: tower
+image: /photos/art-tickets-blue.webp
 pubDate: 2026-12-03T12:20:00Z
 words: ["tiketing", "ttechang", "eungwonbong"]
 sources:

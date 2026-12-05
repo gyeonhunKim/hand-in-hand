@@ -4,6 +4,7 @@ description: "일본 팬들이 서울 콘서트에 올 때 필요한 정보를 �
 category: idols
 sticker: palace
 thumb: "일본 → 서울 · 콘서트"
+image: /photos/art-tickets-blue.webp
 pubDate: 2026-12-05T09:05:00Z
 words: ["chingu", "daebak"]
 translate: false

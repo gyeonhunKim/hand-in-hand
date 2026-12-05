@@ -3,6 +3,7 @@ title: "K-pop 2026. novemberi összefoglaló: lemaradt comebackek és a MAMA Osa
 description: "TWS, TREASURE, ATEEZ, TXT, ENHYPEN, NAYEON, Taeyeon és mások: a 2026. novemberi K-pop comebackek és a MAMA Awards Osakában, egy koreai összefoglalójában, plusz a rajongói szavak, amiket érdemes ismerned."
 category: idols
 sticker: tiger
+image: /photos/art-confetti-stage.webp
 pubDate: 2026-11-30T20:30:00Z
 words: ["comeback", "choeae", "maknae"]
 sources:

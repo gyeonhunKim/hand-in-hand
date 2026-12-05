@@ -4,6 +4,7 @@ description: "Mau ke noraebang Korea? Seorang Korea menjelaskan lima kata yang p
 category: music
 series: top5
 sticker: bubbletea
+image: /photos/art-noraebang.webp
 pubDate: 2026-12-03T05:00:00Z
 updatedDate: 2026-12-05T10:15:00Z
 words: ["noraebang", "coin-noraebang", "aechanggok", "goeum", "taembeorin"]

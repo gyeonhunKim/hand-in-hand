@@ -3,6 +3,7 @@ title: "Penjelasan Acara Musik Korea: Music Bank, Inkigayo, M Countdown, First W
 description: "Apa itu first win, dan kenapa idol menangis di acara musik? Seorang Korea menjelaskan acara musik K-pop mingguan beserta harinya, cara pemenang dipilih, rekaman sebelum tayang, fancam, istilah-istilah fans di sekitarnya, dan hal yang perlu kamu tahu kalau ingin menonton langsung di Seoul."
 category: music
 sticker: bubbletea
+image: /photos/art-music-stage.webp
 pubDate: 2026-12-03T12:11:00Z
 thumb: "음방 · 첫 1위"
 ---

@@ -3,6 +3,7 @@ title: "Cara Orang Korea Menemukan Restoran Enak: Aturan Rating Kakao Map (Rahas
 description: "Orang Korea tidak memakai ulasan Google untuk memilih restoran. Seorang Korea membocorkan rahasianya: rating Kakao Map itu super ketat, jadi skor tinggi di sana hampir pasti menjamin makanan yang enak. Plus cara membaca ulasan Naver, mengenali tempat favorit warga lokal, dan menghindari jebakan turis."
 category: travel
 sticker: bibimbap
+image: /photos/kto-gukbap.webp
 pubDate: 2026-12-01T20:10:00Z
 ---
 <img class="inline-sticker" src="/stickers/cat/confused.webp" alt="" width="110" height="110" />

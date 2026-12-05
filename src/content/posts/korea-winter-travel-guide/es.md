@@ -3,6 +3,7 @@ title: "Corea en invierno: qué ponerte, adónde ir y qué comer (diciembre–fe
 description: "¿Vas a viajar a Corea en invierno? La guía de un coreano sobre el frío (en Seúl suele hacer −10 °C), qué meter en la maleta, estaciones de esquí, festivales de pesca en hielo, mandarinas de Jeju, snacks callejeros y lugares acogedores bajo techo."
 category: travel
 sticker: tiger
+image: /photos/kto-changdeokgung-snow.webp
 pubDate: 2026-12-01T20:05:00Z
 ---
 <img class="inline-sticker" src="/stickers/cat/sleeping.webp" alt="" width="110" height="110" />

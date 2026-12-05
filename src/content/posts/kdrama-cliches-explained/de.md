@@ -3,6 +3,7 @@ title: "10 K-Drama-Klischees, erklärt von einem Koreaner (Handgelenk-Griff, Huc
 description: "Der Griff ans Handgelenk, die Huckepack-Szene, die reiche Mutter mit dem Umschlag voller Geld, der erste Schnee. Ein Koreaner erklärt dir die K-Drama-Klischees, die du schon hundertmal gesehen hast, und warum Koreaner sie trotzdem lieben."
 category: dramas
 sticker: squid
+image: /photos/pillar-dramas.webp
 pubDate: 2026-12-01T04:10:00Z
 ---
 Wenn du mehr als drei K-Dramas gesehen hast, kennst du diese Szenen. Hier erfährst du, was sie für Koreaner bedeuten. 😆

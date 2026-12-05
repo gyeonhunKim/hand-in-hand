@@ -3,6 +3,7 @@ title: "2027 유럽 K-pop 콘서트 총정리: 에스파, 에이티즈, TXT, 저
 description: "2027년 유럽 K-pop 공연을 월별로: 에스파(1월), 저스트비(2월), 에이티즈(3~4월), TXT(6월), 케이팝 데몬 헌터스(9~10월). BTS·베이비몬스터 소식, 나라별 정리, FAQ, 티켓팅 팁까지."
 category: idols
 sticker: tower
+image: /photos/art-tickets-blue.webp
 pubDate: 2026-11-30T20:30:00Z
 updatedDate: 2026-12-04T09:45:00Z
 words: ["tiketing", "ttechang", "eungwonbong"]

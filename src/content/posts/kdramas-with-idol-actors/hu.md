@@ -3,6 +3,7 @@ title: "5 K-dráma K-pop idolok főszereplésével, amit a nemzetközi rajongók
 description: "Jóképű idolszínészekkel készült K-drámákat keresel? IU, Junho, Yoona, Cha Eun-woo, Kim Se-jeong és a BLACKPINK Jisoo: öt idolos K-dráma, amit a rajongók szeretnek, egy koreai válogatásában, spoilerek nélkül."
 category: dramas
 sticker: squid
+image: /photos/pillar-dramas.webp
 pubDate: 2026-11-30T20:33:00Z
 words: ["yeongidol", "jalsaenggyeotda", "bijueol", "seolleda"]
 sources:

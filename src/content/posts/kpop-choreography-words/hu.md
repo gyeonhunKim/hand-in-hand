@@ -3,6 +3,7 @@ title: "K-pop táncszavak: 칼군무, 포인트 안무, 직캠, 챌린지 magyar
 description: "Mi az a kalgunmu? Mi az a point choreography? Egy koreai elmagyarázza a K-pop rajongók által használt táncos szavakat a dance practice videóktól és fancamektől a challenge-ekig és a random play dance-ig, plusz hol vehetsz részt K-pop táncórán Szöulban."
 category: idols
 sticker: tiger
+image: /photos/art-dance-floor.webp
 pubDate: 2026-12-03T12:20:00Z
 ---
 A K-pop legalább annyira szól a táncról, mint a zenéről. 💃 Itt van a szókincs, amit a rajongók a kommentekben és az élő chatekben használnak, és az is, hogyan próbálhatod ki magad a táncokat Szöulban vagy Európában.

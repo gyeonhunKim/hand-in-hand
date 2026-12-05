@@ -3,6 +3,7 @@ title: "2026년 11월 K-pop 정리: 놓친 컴백 & 오사카 MAMA"
 description: "TWS, 트레저, 에이티즈, 투바투, 엔하이픈, 나연, 태연까지. 2026년 11월 컴백과 오사카에서 열린 MAMA 어워즈를 한국인이 한 번에 정리했어요."
 category: idols
 sticker: tiger
+image: /photos/art-confetti-stage.webp
 pubDate: 2026-11-30T20:30:00Z
 words: ["comeback", "choeae", "maknae"]
 sources:

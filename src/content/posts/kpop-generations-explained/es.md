@@ -4,6 +4,7 @@ description: "¿Qué quieren decir los fans con K-pop de 2.ª, 3.ª o 4.ª gener
 category: idols
 sticker: tiger
 thumb: "1세대 · 5세대"
+image: /photos/art-photocards.webp
 pubDate: 2026-12-03T12:10:00Z
 ---
 Los fans dicen todo el tiempo "un grupo de 3.ª gen" o "las chicas de 4.ª gen". 🎤 Aquí te explico qué significan las generaciones del K-pop, qué grupos suele incluir cada una y qué cambió en cada etapa. (Los fans discuten dónde van exactamente las líneas; estas son las más comunes.)

@@ -3,6 +3,7 @@ title: "Noraebang és coin noraebang útmutató: így működik a koreai karaoke
 description: "Hogyan menj noraebangba Koreában külföldiként: a klasszikus noraebang és a coin noraebang különbsége, árak, fizetés, angol és K-pop dalok keresése, a service time és a szükséges koreai kifejezések. Egy koreai tollából."
 category: travel
 sticker: hanguk
+image: /photos/art-noraebang.webp
 pubDate: 2026-12-02T08:05:00Z
 ---
 <img class="inline-sticker" src="/stickers/cat/singing.webp" alt="" width="110" height="110" />

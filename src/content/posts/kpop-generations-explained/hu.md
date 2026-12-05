@@ -4,6 +4,7 @@ description: "Mit értenek a rajongók 2., 3. vagy 4. generációs K-pop alatt? 
 category: idols
 sticker: tiger
 thumb: "1세대 · 5세대"
+image: /photos/art-photocards.webp
 pubDate: 2026-12-03T12:10:00Z
 ---
 A rajongók folyton azt mondják: „3. generációs csapat” vagy „4. generációs lányok”. 🎤 Itt van, mit jelentenek a K-pop generációk, mely csapatokat szokás melyikbe sorolni, és mi változott minden alkalommal. (A pontos határokról a rajongók vitatkoznak; ezek az általános besorolások.)

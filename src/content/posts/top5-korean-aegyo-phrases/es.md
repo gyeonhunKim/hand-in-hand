@@ -4,6 +4,7 @@ description: "¿Qué es el aegyo? Un coreano te explica cinco frases y gestos ti
 category: idols
 series: top5
 sticker: beauty/cat
+image: /photos/art-hearts.webp
 pubDate: 2026-12-03T12:20:00Z
 ---
 **애교** (*aegyo*) = actuar extra tierno: voz de bebé, pucheros, gestitos. A los idols les piden hacerlo en los programas de variedades, ¡y a los fans les encanta verlos sufrir! 🥺

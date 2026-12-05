@@ -3,6 +3,7 @@ title: "K-Drama-OSTs erklärt: Warum koreanische Drama-Soundtracks so tief gehen
 description: "Warum gehen K-Drama-OSTs so unter die Haut? Ein Koreaner erklärt, wie OSTs in Teilen veröffentlicht werden, den Balladen-Sound, berühmte OSTs aus Goblin, Crash Landing on You und Queen of Tears, die koreanischen Wörter in OST-Titeln und wie du sie im Noraebang singst."
 category: music
 sticker: bubbletea
+image: /photos/art-album-stack.webp
 pubDate: 2026-12-03T12:20:00Z
 ---
 Manchmal erinnerst du dich mehr an den OST als an das Drama. 🎧 Hier erfährst du, wie koreanische Drama-Soundtracks funktionieren, warum sie so emotional sind, welche berühmten OSTs sich für den Anfang lohnen und wie du sie in Korea singst.

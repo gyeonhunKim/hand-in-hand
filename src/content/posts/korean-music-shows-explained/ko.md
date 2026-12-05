@@ -3,6 +3,7 @@ title: "외국인 팬에게 설명하는 음악방송: 첫 1위, 앵콜 무대, 
 description: "첫 1위가 뭔지, 왜 아이돌이 음방에서 우는지 외국인 친구에게 알려 주세요. 요일별 음악방송, 1위 선정 방식, 사녹, 직캠, 팬 용어, 서울에서 음방을 보려면 알아 둘 것까지."
 category: music
 sticker: bubbletea
+image: /photos/art-music-stage.webp
 pubDate: 2026-12-03T12:11:00Z
 thumb: "음방 · 첫 1위"
 ---

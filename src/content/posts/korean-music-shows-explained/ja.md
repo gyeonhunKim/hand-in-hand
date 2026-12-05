@@ -3,6 +3,7 @@ title: "韓国の音楽番組をわかりやすく：ミュージックバンク
 description: "初1位ってなに？アイドルはなぜ音楽番組で泣くの？韓国人が、毎週のK-POP音楽番組と放送曜日、1位の決まり方、事前収録、直カム、関連するファン用語、ソウルで観覧したいときに知っておきたいことを解説。"
 category: music
 sticker: bubbletea
+image: /photos/art-music-stage.webp
 pubDate: 2026-12-03T12:11:00Z
 thumb: "음방 · 첫 1위"
 ---

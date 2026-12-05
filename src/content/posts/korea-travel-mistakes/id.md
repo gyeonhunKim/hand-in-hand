@@ -3,6 +3,7 @@ title: "10 Kesalahan Turis di Korea (Daftar Jujur dari Seorang Korea)"
 description: "10 kesalahan paling umum yang dibuat pengunjung pertama kali di Korea, mulai dari mengandalkan Google Maps dan memberi tip, salah memilih area hotel, sampai bepergian saat Chuseok, beserta cara menghindarinya."
 category: travel
 sticker: flag
+image: /photos/kto-gangnam.webp
 pubDate: 2026-12-01T14:45:00Z
 ---
 <img class="inline-sticker" src="/stickers/cat/confused.webp" alt="" width="110" height="110" />

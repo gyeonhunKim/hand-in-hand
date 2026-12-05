@@ -3,6 +3,7 @@ title: "K-pop en diciembre de 2026: lanzamientos, shows de fin de año y cumplea
 description: "Tu diciembre de K-pop en una sola página: el debut de EXO-KASE, FOR.EVER de Seungmin, el álbum navideño de Apink, el debut japonés de NMIXX, las fechas de los AAA y el SBS Gayo Daejeon, y los idols que cumplen años en diciembre (Jin, V, Soobin, Ni-ki, Sana, Joshua y más)."
 category: idols
 sticker: tiger
+image: /photos/art-calendar.webp
 pubDate: 2026-12-04T06:00:00Z
 words: ["comeback", "choeae", "saengil-cafe"]
 sources:

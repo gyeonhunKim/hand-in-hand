@@ -3,6 +3,7 @@ title: "CORTISってどんなグループ？BIGHITのセルフプロデュース
 description: "CORTISを知りたい人へ。韓国人がBIGHIT MUSICの5人組を紹介。メンバー、ほかと違うところ（作詞・プロデュース・撮影・振り付けまで自分たちで）、デビュー1年目、最初に聴きたい曲。"
 category: idols
 sticker: tiger
+image: /photos/cc-grp-cortis.webp
 pubDate: 2026-12-04T09:00:00Z
 words: [comeback, maknae]
 sources:

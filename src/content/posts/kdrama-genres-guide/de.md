@@ -3,6 +3,7 @@ title: "K-Drama-Genres erklärt: Makjang, Sageuk, Rom-Com, Thriller & mehr (mit 
 description: "Was ist ein Makjang-Drama? Was ist ein Sageuk? Ein Koreaner erklärt dir die K-Drama-Genres und die koreanischen Wörter, die Fans benutzen, mit je einer beliebten Serie zum Einstieg und den echten Orten in Korea, wo du sie sehen kannst."
 category: dramas
 sticker: palace
+image: /photos/pillar-dramas.webp
 pubDate: 2026-12-03T12:20:00Z
 ---
 Du suchst dein nächstes K-Drama? Dann lern erst die Genres kennen. 📺 Koreaner haben für jede Art ein kurzes Wort, und wenn du sie kennst, ergeben koreanische Reviews und Empfehlungen plötzlich Sinn.

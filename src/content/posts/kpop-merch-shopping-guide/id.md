@@ -4,6 +4,7 @@ description: "Panduan belanja K-pop di Seoul dari seorang Korea: tempat membeli 
 category: travel
 sticker: tiger
 thumb: "앨범 · 굿즈"
+image: /photos/art-photocards.webp
 pubDate: 2026-12-01T10:26:00Z
 updatedDate: 2026-12-05T10:10:00Z
 sources:

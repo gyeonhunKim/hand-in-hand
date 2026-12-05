@@ -3,6 +3,7 @@ title: "Idols del K-pop en nuevos K-dramas (2026–2027): Suzy, Seolhyun, Yoona,
 description: "Idols que actúan en los próximos dramas coreanos: Suzy (miss A) en Portraits of Delusion, Seolhyun (AOA) en Tantara, Yoona (Girls' Generation), Krystal (f(x)), Hyeri (Girl's Day) y Kim Min-ju (IZ*ONE). Fechas de estreno, plataformas y tráileres oficiales."
 category: dramas
 sticker: tiger
+image: /photos/art-film-reel.webp
 pubDate: 2026-12-03T13:00:00Z
 sources:
   - { title: "Netflix: Tantara date announcement", url: "https://about.netflix.com/news/tantara-date-announcement" }

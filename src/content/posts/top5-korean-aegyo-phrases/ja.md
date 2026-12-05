@@ -4,6 +4,7 @@ description: "愛嬌（エギョ）とは？韓国人が、アイドルがバラ
 category: idols
 series: top5
 sticker: beauty/cat
+image: /photos/art-hearts.webp
 pubDate: 2026-12-03T12:20:00Z
 ---
 **애교**（エギョ、愛嬌）＝思いっきりかわいく振る舞うこと。赤ちゃん声、口をとがらせる、小さなジェスチャー。アイドルはバラエティでよくお願いされ、ファンは照れながらがんばる姿を見るのが大好きです。🥺

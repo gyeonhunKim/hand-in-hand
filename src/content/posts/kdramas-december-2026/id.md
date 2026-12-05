@@ -3,6 +3,7 @@ title: "Drama Korea Baru Desember 2026: Tantara, Signal 2, Gift dan Lainnya (Apa
 description: "Drama Korea yang sedang ramai dibicarakan di Korea bulan Desember ini: Tantara dari Netflix dengan Song Hye-kyo, Gong Yoo, dan Seolhyun, Signal season 2 yang sudah lama ditunggu, Gift yang dibintangi Kim Woo-bin, dan Sacred Jewel dari JTBC. Tanggal tayang, tempat menonton, dan trailer."
 category: dramas
 sticker: tiger
+image: /photos/art-calendar.webp
 pubDate: 2026-12-01T20:55:00Z
 sources:
   - { title: "Netflix: Tantara date announcement", url: "https://about.netflix.com/news/tantara-date-announcement" }

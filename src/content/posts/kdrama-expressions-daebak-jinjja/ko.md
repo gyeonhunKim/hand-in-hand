@@ -4,6 +4,7 @@ description: "자막에선 다 \"wow\"가 되는 대박, 진짜, 아이고, 어�
 category: dramas
 sticker: palace
 thumb: "대박 · 진짜"
+image: /photos/pillar-dramas.webp
 pubDate: 2026-12-03T12:20:00Z
 words: [daebak, jinjja, heol]
 ---

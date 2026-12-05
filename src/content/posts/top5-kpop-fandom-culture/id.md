@@ -4,6 +4,7 @@ description: "Apa itu lightstick K-pop (응원봉)? Bagaimana cara tukar photoca
 category: idols
 series: top5
 sticker: tiger
+image: /photos/art-photocards.webp
 pubDate: 2026-12-04T05:00:00Z
 updatedDate: 2026-12-05T09:30:00Z
 words: ["eungwonbong", "eungwonbeop", "poka", "saengil-cafe", "fandom-name"]

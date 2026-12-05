@@ -3,6 +3,7 @@ title: "10 K-Drama Clichés Explained by a Korean (Wrist Grab, Piggyback, First 
 description: "The wrist grab, the piggyback ride, the rich mom with an envelope of money, the first snow. A Korean explains the K-drama clichés you have seen a hundred times and why Koreans love them anyway."
 category: dramas
 sticker: squid
+image: /photos/pillar-dramas.webp
 pubDate: 2026-12-01T04:10:00Z
 ---
 If you have watched more than three K-dramas, you have seen these. Here's what they mean to Koreans. 😆

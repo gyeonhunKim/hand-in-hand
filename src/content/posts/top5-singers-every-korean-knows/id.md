@@ -4,6 +4,7 @@ description: "Selain idol K-pop: lima penyanyi yang dikenal dan dicintai semua o
 category: music
 series: top5
 sticker: bubbletea
+image: /photos/art-album-stack.webp
 pubDate: 2026-12-06T05:00:00Z
 words: ["teuroteu", "gungmin", "aechanggok"]
 ---

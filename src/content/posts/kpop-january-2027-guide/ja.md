@@ -3,6 +3,7 @@ title: "K-POP 2027年1月：カムバック・授賞式・アイドルの誕生�
 description: "K-POPの1月をこの1ページで。1月18日のZEROBASEONEカムバック、ハノイでのゴールデンディスクアワード（1月9日・10日）、KINTEXでのHanteo Music AwardsとH-CON（1月29〜31日）、1月生まれのアイドル（ジス、ウィンター、D.O.、カイ、スングァン、ミヨンほか）。"
 category: idols
 sticker: tiger
+image: /photos/art-calendar.webp
 pubDate: 2026-12-04T15:00:00Z
 words: ["comeback", "daesang", "saengil-cafe"]
 sources:

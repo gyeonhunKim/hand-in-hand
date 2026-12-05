@@ -3,6 +3,7 @@ title: "Esős nap Szöulban: 12 beltéri program (egy koreai tippjei)"
 description: "Esik Szöulban? Egy koreai listája a legjobb beltéri programokról: a COEX Starfield könyvtár, az ingyenes Koreai Nemzeti Múzeum, jjimjilbang, Lotte World, noraebang, főzőtanfolyamok, földalatti bevásárlóutcák és hangulatos kávézók."
 category: travel
 sticker: bubbletea
+image: /photos/art-rain-umbrella.webp
 pubDate: 2026-12-01T20:06:00Z
 ---
 <img class="inline-sticker" src="/stickers/cat/umbrella.webp" alt="" width="110" height="110" />

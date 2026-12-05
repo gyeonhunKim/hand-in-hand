@@ -3,6 +3,7 @@ title: "한국인의 솔직 평가: 외국인 여행자가 한국에서 자주 �
 description: "구글 지도만 믿기, 팁 주기, 숙소 지역 잘못 고르기, 추석·설에 이동하기 등 처음 한국에 오는 외국인 친구들이 자주 하는 실수 10가지와 피하는 법을 정리했어요."
 category: travel
 sticker: flag
+image: /photos/kto-gangnam.webp
 pubDate: 2026-12-01T14:45:00Z
 ---
 <img class="inline-sticker" src="/stickers/cat/confused.webp" alt="" width="110" height="110" />

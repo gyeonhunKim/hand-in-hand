@@ -3,6 +3,7 @@ title: "영화 K-Pop: The Debut (2027): 하이브×파라마운트 K-pop 영화,
 description: "하이브 아메리카와 파라마운트의 뮤지컬 영화 K-Pop: The Debut 총정리. 2027년 2월 북미 개봉, 케이팝 데몬 헌터스의 지영 유와 에릭남, 유지태와 강소라, 아일릿과 캣츠아이까지."
 category: idols
 sticker: tiger
+image: /photos/art-film-reel.webp
 pubDate: 2026-12-04T13:00:00Z
 updatedDate: 2026-12-05T10:35:00Z
 sources:

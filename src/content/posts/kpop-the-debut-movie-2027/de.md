@@ -3,6 +3,7 @@ title: "K-Pop: The Debut (2027): Der K-Pop-Film von HYBE x Paramount, Besetzung,
 description: "Alles zu K-Pop: The Debut, dem Musikfilm von HYBE America und Paramount: Kinostart in Nordamerika im Februar 2027, Ji-young Yoo (KPop Demon Hunters) und Eric Nam, die koreanischen Stars Yoo Ji-tae und Kang So-ra sowie Auftritte von ILLIT und KATSEYE."
 category: idols
 sticker: tiger
+image: /photos/art-film-reel.webp
 pubDate: 2026-12-04T13:00:00Z
 sources:
   - { title: "Pinkvilla: K-Pop The Debut release date February 26, 2027", url: "https://www.pinkvilla.com/entertainment/k-pop-the-debut-release-date-ji-young-yoo-eric-nams-musical-drama-to-hit-big-screens-on-february-26-2027-1406608" }

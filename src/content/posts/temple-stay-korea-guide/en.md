@@ -4,6 +4,7 @@ description: "A temple stay lets you sleep in a Korean Buddhist temple, join the
 category: travel
 sticker: hanguk
 thumb: "템플스테이 · 절"
+image: /photos/kto-bulguksa.webp
 pubDate: 2026-12-03T09:20:00Z
 
 ---

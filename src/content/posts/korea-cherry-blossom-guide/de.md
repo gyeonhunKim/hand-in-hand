@@ -3,6 +3,7 @@ title: "Kirschblüte in Korea: Wann und wo du sie siehst (Planung für Frühling
 description: "Du planst eine Frühlingsreise nach Korea? Wann die Kirschblüte auf Jeju, in Busan, Gyeongju und Seoul normalerweise blüht, die schönsten Spots (Yeouido, Seokchon-See, Jinhae, Bomun-See in Gyeongju), Festivals und Tipps von einem Koreaner, wie du den Menschenmassen entgehst."
 category: travel
 sticker: hanbok
+image: /photos/kto-hanbok-spring.webp
 pubDate: 2026-12-03T09:15:00Z
 
 ---

@@ -3,6 +3,7 @@ title: "Korean Finger Heart & Photo Poses: What Every Gesture Means"
 description: "Finger heart, arm heart, cheek heart, the flower pose. A Korean explains Korean photo poses and idol gestures, how to use them in Korean photo booths (life four cuts), and real-life gestures to know (and avoid) when you visit Korea."
 category: idols
 sticker: beauty/cat
+image: /photos/art-hearts.webp
 pubDate: 2026-12-03T12:20:00Z
 ---
 Idol photo pose cheat sheet, plus the real-life Korean gestures that matter on a trip. 🫰 Use these in a Korean photo booth and you'll look like a local.

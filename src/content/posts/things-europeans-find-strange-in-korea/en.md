@@ -4,6 +4,7 @@ description: "Call buttons on restaurant tables, scissors for meat, no bins on t
 category: travel
 sticker: tiger
 thumb: "문화 차이"
+image: /photos/kto-hongdae.webp
 pubDate: 2026-12-02T07:30:00Z
 ---
 When my European friends visit Korea, they send me the same surprised messages: "Why is there a button on the table?" "Where are all the bins?" Here are the 12 things that surprise Europeans most, and the reasons behind them. 🇰🇷

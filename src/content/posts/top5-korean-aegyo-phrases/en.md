@@ -4,6 +4,7 @@ description: "What is aegyo? A Korean explains five cute phrases and gestures id
 category: idols
 series: top5
 sticker: beauty/cat
+image: /photos/art-hearts.webp
 pubDate: 2026-12-03T12:20:00Z
 ---
 **애교** (*aegyo*) = acting extra cute: a baby voice, pouting, little gestures. Idols get asked to do it on variety shows, and fans love watching them suffer through it. 🥺

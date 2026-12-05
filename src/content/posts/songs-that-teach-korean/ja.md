@@ -4,6 +4,7 @@ description: "K-POPとバラードで韓国語を。IUの「밤편지」からBT
 category: music
 sticker: bubbletea
 thumb: "노래 · 한국어"
+image: /photos/art-album-stack.webp
 pubDate: 2026-11-30T20:30:00Z
 words: ["bomnal", "sinhodeung", "kwinka"]
 ---

@@ -3,6 +3,7 @@ title: "K-ETA 2027: Befreiung bis zum 31. Dezember 2027 verlängert – Welche L
 description: "Brauchst du 2027 eine K-ETA für Korea? Das koreanische Justizministerium hat die vorübergehende Befreiung für 22 Länder und Regionen bis zum 31. Dezember 2027 verlängert. Welche Pässe gelten (Großbritannien, Deutschland, Frankreich, Japan, USA …), was du tun musst, wenn deiner nicht dabei ist (Ungarn, Tschechien, Portugal …), die e-Arrival Card und Koreanisch am Flughafen."
 category: travel
 sticker: tower
+image: /photos/kto-seoul-sunset-tower.webp
 pubDate: 2026-11-30T23:00:00Z
 updatedDate: 2026-12-05T10:20:00Z
 words: ["yeokgwon", "ipguk", "gonghang"]

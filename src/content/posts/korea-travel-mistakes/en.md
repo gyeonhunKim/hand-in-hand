@@ -3,6 +3,7 @@ title: "10 Mistakes Tourists Make in Korea (A Korean's Honest List)"
 description: "The 10 most common mistakes first-time visitors make in Korea, from relying on Google Maps and tipping to booking the wrong hotel area and travelling during Chuseok, and how to avoid every one."
 category: travel
 sticker: flag
+image: /photos/kto-gangnam.webp
 pubDate: 2026-12-01T14:45:00Z
 ---
 <img class="inline-sticker" src="/stickers/cat/confused.webp" alt="" width="110" height="110" />

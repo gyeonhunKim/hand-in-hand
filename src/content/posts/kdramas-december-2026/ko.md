@@ -3,6 +3,7 @@ title: "2026년 12월 새 K-드라마: 탄타라, 시그널 2, 기프트 등 (�
 description: "이번 12월 한국에서 화제인 드라마: 송혜교·공유·설현의 넷플릭스 탄타라, 10년 만의 시그널 2, 김우빈의 기프트, JTBC 새 드라마까지. 공개일, 시청처, 예고편을 정리했어요."
 category: dramas
 sticker: tiger
+image: /photos/art-calendar.webp
 pubDate: 2026-12-01T20:55:00Z
 sources:
   - { title: "Netflix: Tantara date announcement", url: "https://about.netflix.com/news/tantara-date-announcement" }

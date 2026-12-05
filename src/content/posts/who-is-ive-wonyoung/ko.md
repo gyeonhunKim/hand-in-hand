@@ -3,6 +3,7 @@ title: "외국인 친구에게 소개하는 아이브 장원영: 프로필, 생�
 description: "아이브 장원영을 외국인 친구에게 소개하는 프로필. 생일, 프로듀스48과 아이즈원, 아이브 입문곡, 2026 멜론뮤직어워드 올해의 노래 'BANG BANG', 월드투어, 디올."
 category: idols
 sticker: cat/party
+image: /photos/cc-star-jang-won-young.webp
 pubDate: 2026-12-05T10:40:00Z
 words: ["choeae", "saengil-cafe", "maknae"]
 sources:

@@ -4,6 +4,7 @@ description: "A koreai YouTube-talkshow-k, amelyeket egész Korea néz: Yoo Jae-
 category: music
 sticker: bubbletea
 thumb: "유튜브 토크쇼 · 핑계고"
+image: /photos/art-talk-show.webp
 pubDate: 2026-12-03T12:20:00Z
 words: [banmal, jinjja, daebak]
 sources:

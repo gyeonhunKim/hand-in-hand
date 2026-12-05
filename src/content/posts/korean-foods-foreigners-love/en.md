@@ -3,6 +3,7 @@ title: "15 Korean Foods Foreigners Love Most (and 5 That Are an Acquired Taste)"
 description: "The Korean dishes foreign visitors fall in love with, from fried chicken, Korean BBQ and tteokbokki to bingsu, hotteok and banana milk, plus the five foods that are a real challenge. Explained by a Korean, with how to order."
 category: travel
 sticker: bibimbap
+image: /photos/kto-samgyeopsal.webp
 pubDate: 2026-12-01T15:40:00Z
 ---
 <img class="inline-sticker" src="/stickers/cat/tteokbokki.webp" alt="" width="110" height="110" />

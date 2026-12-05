@@ -3,6 +3,7 @@ title: "K-pop idolok az új K-drámákban (2026–2027): Suzy, Seolhyun, Yoona, 
 description: "Idol-színészek a közelgő koreai drámákban: Suzy (miss A) a Portraits of Delusionben, Seolhyun (AOA) a Tantarában, Yoona (Girls' Generation), Krystal (f(x)), Hyeri (Girl's Day) és Kim Min-ju (IZ*ONE). Premierdátumok, platformok és hivatalos előzetesek."
 category: dramas
 sticker: tiger
+image: /photos/art-film-reel.webp
 pubDate: 2026-12-03T13:00:00Z
 sources:
   - { title: "Netflix: Tantara date announcement", url: "https://about.netflix.com/news/tantara-date-announcement" }

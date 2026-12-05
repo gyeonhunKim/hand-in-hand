@@ -3,6 +3,7 @@ title: "Corazón con los dedos coreano y poses para fotos: qué significa cada g
 description: "Finger heart, corazón con los brazos, corazón en la mejilla, la pose de la flor. Un coreano te explica las poses de fotos y los gestos de los idols, cómo usarlos en las cabinas de fotos coreanas (life four cuts) y qué gestos de la vida real debes conocer (y evitar) cuando visites Corea."
 category: idols
 sticker: beauty/cat
+image: /photos/art-hearts.webp
 pubDate: 2026-12-03T12:20:00Z
 ---
 Chuleta de poses de idols, y además los gestos coreanos de la vida real que importan en un viaje. 🫰 Úsalos en una cabina de fotos coreana y parecerás un local.

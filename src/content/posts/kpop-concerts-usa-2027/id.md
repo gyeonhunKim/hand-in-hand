@@ -3,6 +3,7 @@ title: "Konser K-pop di Amerika Serikat 2027: TXT, KPop Demon Hunters Tour & Lai
 description: "Konser K-pop apa saja yang akan hadir di AS pada 2027? Tur STEAL THE WIND milik TXT di bulan Mei, KPop Demon Hunters Golden World Tour mulai Juni, lengkap dengan kota, venue, dan tips tiket dari seorang penggemar K-pop asal Korea."
 category: idols
 sticker: tower
+image: /photos/art-tickets-blue.webp
 pubDate: 2026-12-03T12:20:00Z
 words: ["tiketing", "ttechang", "eungwonbong"]
 sources:

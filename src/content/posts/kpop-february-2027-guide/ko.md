@@ -3,6 +3,7 @@ title: "2027년 2월 K-pop: 서울 콘서트, 설날, 아이돌 생일 (로제, 
 description: "2027년 2월 K-pop 한 장 정리. 캣츠아이 첫 한국 단독 콘서트(2월 4일), 제로베이스원 서울 공연(5–7일), 설 연휴(6–9일), 2월 생일 아이돌 전체."
 category: idols
 sticker: tiger
+image: /photos/art-calendar.webp
 pubDate: 2026-12-05T10:45:00Z
 words: ["saengil-cafe", "choeae", "comeback"]
 sources:

@@ -3,6 +3,7 @@ title: "외국인 친구에게 알려 주는 한국 벚꽃 여행: 언제, 어�
 description: "봄에 한국 여행을 계획한다면? 제주, 부산, 경주, 서울의 보통 벚꽃 시기, 여의도·석촌호수·진해·경주 보문호 같은 명소, 축제, 인파 피하는 팁까지 한국인이 정리했어요."
 category: travel
 sticker: hanbok
+image: /photos/kto-hanbok-spring.webp
 pubDate: 2026-12-03T09:15:00Z
 
 ---

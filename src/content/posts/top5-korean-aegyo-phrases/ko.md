@@ -4,6 +4,7 @@ description: "예능에서 아이돌이 하는 애교 표현과 실제로 언제
 category: idols
 series: top5
 sticker: beauty/cat
+image: /photos/art-hearts.webp
 pubDate: 2026-12-03T12:20:00Z
 ---
 **애교** = 아기 목소리, 볼 부풀리기, 귀여운 손동작. 외국인 팬들은 예능에서 아이돌이 애교 요청에 괴로워하는 장면을 정말 좋아해요. 🥺

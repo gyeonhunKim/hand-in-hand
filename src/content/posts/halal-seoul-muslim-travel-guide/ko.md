@@ -4,6 +4,7 @@ description: "인도네시아·말레이시아 K-pop 팬이 서울에 올 때 �
 category: travel
 sticker: bibimbap
 thumb: "할랄 · 서울"
+image: /photos/kto-itaewon-street.webp
 pubDate: 2026-12-05T09:00:00Z
 updatedDate: 2026-12-05T10:00:00Z
 words: ["chingu", "daebak"]

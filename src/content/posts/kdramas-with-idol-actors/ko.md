@@ -3,6 +3,7 @@ title: "해외 팬들이 사랑하는 '아이돌 출연' K-드라마 5편 (스�
 description: "아이유, 준호, 윤아, 차은우, 김세정, 블랙핑크 지수까지. 해외 팬들이 자주 추천하는 연기돌 드라마 5편."
 category: dramas
 sticker: squid
+image: /photos/pillar-dramas.webp
 pubDate: 2026-11-30T20:33:00Z
 words: ["yeongidol", "jalsaenggyeotda", "bijueol", "seolleda"]
 sources:

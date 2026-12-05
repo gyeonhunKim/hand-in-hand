@@ -3,6 +3,7 @@ title: "¿Quiénes son CORTIS? El boy group autoproducido de BigHit, explicado p
 description: "¿Eres nuevo en CORTIS? Un coreano te presenta al grupo de cinco miembros de BigHit Music: los integrantes, qué los hace diferentes (escriben, producen, filman y coreografían), su primer año y por dónde empezar a escucharlos."
 category: idols
 sticker: tiger
+image: /photos/cc-grp-cortis.webp
 pubDate: 2026-12-04T09:00:00Z
 words: [comeback, maknae]
 sources:

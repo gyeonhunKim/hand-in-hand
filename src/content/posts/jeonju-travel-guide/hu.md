@@ -3,6 +3,7 @@ title: "Csondzsu (Jeonju) útikalauz 2026: hanok falu egynapos kirándulás Szö
 description: "Csonddzsuba (Jeonju) készülsz? Egy koreai elmondja, hogyan juthatsz oda Szöulból (KTX vagy busz), hogyan jutsz az állomásról a Hanok faluba, mit érdemes megnézni, milyen a hanok szállás, ad egy 1 és egy 2 napos tervet, elmondja, mit egyél (bibimbap, kongnamul gukbap, makgeolli, gamaek), és hogy milyen hibákat kerülj el."
 category: travel
 sticker: bibimbap
+image: /photos/kto-jeonju-hanok.webp
 pubDate: 2026-12-01T09:02:00Z
 updatedDate: 2026-12-03T21:00:00Z
 sources:

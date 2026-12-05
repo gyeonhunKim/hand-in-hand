@@ -3,6 +3,7 @@ title: "Panduan Konser K-pop untuk Pemula: Fan Chant, Lightstick, Slogan, Etika 
 description: "Mau nonton konser K-pop pertamamu, di Korea atau di luar negeri? Seorang Korea menjelaskan fan chant (응원법) dan cara mempelajarinya, sinkronisasi lightstick, slogan event, 떼창, antrean merchandise, aturan foto, apa yang perlu dibawa, etika fans, dan frasa Korea yang diucapkan idola di atas panggung."
 category: idols
 sticker: tiger
+image: /photos/art-tickets-blue.webp
 pubDate: 2026-12-01T10:14:00Z
 updatedDate: 2026-12-05T09:20:00Z
 srcHash: "ee9891a51efa"

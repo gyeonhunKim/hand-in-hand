@@ -4,6 +4,7 @@ description: "Apa maksud fans dengan K-pop gen 2, gen 3, atau gen 4? Seorang Kor
 category: idols
 sticker: tiger
 thumb: "1세대 · 5세대"
+image: /photos/art-photocards.webp
 pubDate: 2026-12-03T12:10:00Z
 ---
 Fans sering bilang "grup gen 3" atau "girl group gen 4". 🎤 Di sini aku jelaskan arti generasi K-pop, grup-grup yang biasanya masuk di tiap generasi, dan apa yang berubah setiap kali. (Fans suka berdebat soal batas pastinya; ini pembagian yang umum dipakai.)

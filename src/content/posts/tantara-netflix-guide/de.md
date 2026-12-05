@@ -3,6 +3,7 @@ title: "Tantara auf Netflix: Alles, was du wissen musst (Song Hye-kyo, Gong Yoo,
 description: "Netflix' Tantara, erklärt von einem Koreaner: Starttermin (11. Dezember 2026), Besetzung mit der ehemaligen AOA-Sängerin Seolhyun, die koreanische Showbiz-Geschichte der 1960er bis 80er, Autorin Noh Hee-kyung und die wahre Geschichte der koreanischen Popmusik dahinter."
 category: dramas
 sticker: tiger
+image: /photos/art-film-reel.webp
 pubDate: 2026-12-01T20:56:00Z
 sources:
   - { title: "Wikipedia: Tantara (TV series)", url: "https://en.wikipedia.org/wiki/Tantara_(TV_series)" }

@@ -4,6 +4,7 @@ description: "허니버터칩부터 약과까지, 외국인 친구가 사 가기
 category: travel
 sticker: bibimbap
 thumb: "과자 · 선물"
+image: /photos/art-convenience-store-night.webp
 pubDate: 2026-12-01T10:22:00Z
 updatedDate: 2026-12-02T07:20:00Z
 ---

@@ -3,6 +3,7 @@ title: "ヨーロッパのK-POPコンサート2027：aespa、ATEEZ、TXT、JUSTB
 description: "2027年にヨーロッパで開かれるK-POPコンサートを月別に。aespa（1月）、JUSTB（2月）、ATEEZ（3〜4月）、TXT（6月）、KPop Demon Hunters（9〜10月）、BTSとBABYMONSTERの最新情報、国別一覧、FAQ、ヨーロッパ在住の韓国人によるチケットのコツ。"
 category: idols
 sticker: tower
+image: /photos/art-tickets-blue.webp
 pubDate: 2026-11-30T20:30:00Z
 updatedDate: 2026-12-04T09:45:00Z
 words: ["tiketing", "ttechang", "eungwonbong"]

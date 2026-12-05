@@ -4,6 +4,7 @@ description: "한국 혼자 여행, 안전할까? 혼밥하기 좋은 식당, �
 category: travel
 sticker: hanguk
 thumb: "혼행 · 혼밥"
+image: /photos/kto-bukchon-alley.webp
 pubDate: 2026-12-02T08:30:00Z
 ---
 <img class="inline-sticker" src="/stickers/cat/suitcase.webp" alt="" width="110" height="110" />

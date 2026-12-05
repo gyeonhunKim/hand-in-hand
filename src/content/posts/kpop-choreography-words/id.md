@@ -3,6 +3,7 @@ title: "Kosakata Dance K-Pop: 칼군무, 포인트 안무, 직캠, 챌린지 Dij
 description: "Apa itu kalgunmu? Apa itu point choreography? Seorang Korea menjelaskan kosakata dance K-pop yang dipakai para fans, mulai dari video latihan dance dan fancam sampai challenge dan random play dance, plus tempat ikut kelas dance K-pop di Seoul."
 category: idols
 sticker: tiger
+image: /photos/art-dance-floor.webp
 pubDate: 2026-12-03T12:20:00Z
 ---
 K-pop itu soal dance sama pentingnya dengan soal musik. 💃 Ini kosakata yang dipakai fans di kolom komentar dan live chat, plus cara mencoba dance-nya sendiri di Seoul atau di Eropa.

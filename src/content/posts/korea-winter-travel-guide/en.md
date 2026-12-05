@@ -3,6 +3,7 @@ title: "Korea in Winter: What to Wear, Where to Go and What to Eat (December–F
 description: "Visiting Korea in winter? A Korean's guide to the cold (often −10°C in Seoul), what to pack, ski resorts, ice-fishing festivals, Jeju tangerines, street snacks and cosy indoor spots."
 category: travel
 sticker: tiger
+image: /photos/kto-changdeokgung-snow.webp
 pubDate: 2026-12-01T20:05:00Z
 ---
 <img class="inline-sticker" src="/stickers/cat/sleeping.webp" alt="" width="110" height="110" />

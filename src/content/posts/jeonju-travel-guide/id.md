@@ -3,6 +3,7 @@ title: "Panduan Wisata Jeonju 2026: Day Trip ke Desa Hanok dari Seoul & Makanan 
 description: "Mau ke Jeonju? Seorang Korea menjelaskan cara ke sana dari Seoul (KTX atau bus), cara dari stasiun ke Desa Hanok, tempat yang layak dikunjungi, menginap di hanok, rencana 1 hari dan 2 hari, makanan yang harus dicoba (bibimbap, kongnamul gukbap, makgeolli, gamaek) dan kesalahan yang perlu dihindari."
 category: travel
 sticker: bibimbap
+image: /photos/kto-jeonju-hanok.webp
 pubDate: 2026-12-01T09:02:00Z
 updatedDate: 2026-12-03T21:00:00Z
 sources:

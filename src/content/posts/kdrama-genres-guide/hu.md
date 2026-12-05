@@ -3,6 +3,7 @@ title: "K-drámák műfajai egyszerűen: makjang, szageuk, romkom, thriller és 
 description: "Mi az a makjang dráma? Mi az a szageuk? Egy koreai elmagyarázza a K-drámák műfajait és a rajongók által használt koreai szavakat, minden műfajhoz egy népszerű sorozattal, valamint a valódi koreai helyszínekkel, ahol megnézheted őket."
 category: dramas
 sticker: palace
+image: /photos/pillar-dramas.webp
 pubDate: 2026-12-03T12:20:00Z
 ---
 Nem tudod, melyik K-drámát nézd legközelebb? Először ismerd meg a műfajokat! 📺 A koreaiak rövid szavakat használnak az egyes típusokra, és ha ezeket tudod, a koreai ajánlók és értékelések hirtelen érthetővé válnak.

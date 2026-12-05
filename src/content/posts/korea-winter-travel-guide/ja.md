@@ -3,6 +3,7 @@ title: "冬の韓国:服装・おすすめスポット・食べ物ガイド(12�
 description: "冬の韓国旅行を考えていますか?韓国人が教える寒さ対策(ソウルはよく−10°C)、持ち物、スキー場、氷上釣りフェスティバル、済州島のみかん、屋台スナック、あったかい屋内スポットをご紹介します。"
 category: travel
 sticker: tiger
+image: /photos/kto-changdeokgung-snow.webp
 pubDate: 2026-12-01T20:05:00Z
 ---
 <img class="inline-sticker" src="/stickers/cat/sleeping.webp" alt="" width="110" height="110" />

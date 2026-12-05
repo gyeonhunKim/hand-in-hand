@@ -4,6 +4,7 @@ description: "The most-watched episodes of Lee Young-ji's YouTube talk show 차�
 category: music
 sticker: bubbletea
 thumb: "차쥐뿔 · 조회수 TOP"
+image: /photos/art-talk-show.webp
 pubDate: 2026-12-05T09:30:00Z
 words: [banmal, somaek, daebak, jinjja]
 sources:

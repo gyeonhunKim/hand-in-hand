@@ -3,6 +3,7 @@ title: "Koreai zenei díjátadók magyarázata: MAMA, MMA, Golden Disc, AAA, zen
 description: "Mi a különbség a MAMA, az MMA, a Golden Disc és az AAA között? Mi az a daesang, a bonsang vagy a triple crown a zenés műsorokban? Egy koreai elmagyarázza a K-pop díjszezont, a győztesek kiválasztását, a 2026-os eredményeket és a képernyőn látható koreai szavakat."
 category: idols
 sticker: tiger
+image: /photos/art-confetti-stage.webp
 pubDate: 2026-12-03T08:00:00Z
 updatedDate: 2026-12-05T10:05:00Z
 words: ["daesang", "bonsang", "sininsang"]

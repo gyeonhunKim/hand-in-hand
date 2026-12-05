@@ -3,6 +3,7 @@ title: "외국인 친구에게 소개하는 방탄소년단 정국: 프로필, �
 description: "방탄소년단 정국(전정국)을 외국인 친구에게 소개하는 프로필. 생일, 황금막내, 솔로 앨범 GOLDEN과 빌보드 1위 'Seven', 전역, 2026년 앨범 '아리랑'과 월드투어."
 category: idols
 sticker: cat/party
+image: /photos/cc-star-jungkook.webp
 pubDate: 2026-12-05T10:30:00Z
 words: ["maknae", "choeae", "saranghae"]
 sources:

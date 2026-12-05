@@ -3,6 +3,7 @@ title: "Penjelasan OST K-Drama: Kenapa Soundtrack Drama Korea Begitu Menyentuh (
 description: "Kenapa OST K-drama bisa begitu menyentuh? Seorang Korea menjelaskan cara OST dirilis per bagian, nuansa balada, OST terkenal dari Goblin, Crash Landing on You, dan Queen of Tears, kata-kata Korea di judul OST, serta cara menyanyikannya di noraebang."
 category: music
 sticker: bubbletea
+image: /photos/art-album-stack.webp
 pubDate: 2026-12-03T12:20:00Z
 ---
 Kadang kamu malah lebih ingat OST-nya daripada dramanya. 🎧 Berikut cara kerja soundtrack drama Korea, kenapa lagunya begitu emosional, beberapa OST terkenal untuk memulai, dan cara menyanyikannya di Korea.

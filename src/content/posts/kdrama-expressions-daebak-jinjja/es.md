@@ -4,6 +4,7 @@ description: "¿Qué significa daebak? ¿Y jinjja? ¿Y omo? Un coreano te explic
 category: dramas
 sticker: palace
 thumb: "대박 · 진짜"
+image: /photos/pillar-dramas.webp
 pubDate: 2026-12-03T12:20:00Z
 words: [daebak, jinjja, heol]
 ---

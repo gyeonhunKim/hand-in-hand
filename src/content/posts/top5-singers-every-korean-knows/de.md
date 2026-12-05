@@ -4,6 +4,7 @@ description: "Jenseits der K-Pop-Idols: fünf Sänger, die jeder Koreaner kennt 
 category: music
 series: top5
 sticker: bubbletea
+image: /photos/art-album-stack.webp
 pubDate: 2026-12-06T05:00:00Z
 words: ["teuroteu", "gungmin", "aechanggok"]
 ---

@@ -4,6 +4,7 @@ description: "What do fans mean by 2nd gen, 3rd gen or 4th gen K-pop? A Korean e
 category: idols
 sticker: tiger
 thumb: "1세대 · 5세대"
+image: /photos/art-photocards.webp
 pubDate: 2026-12-03T12:10:00Z
 ---
 Fans say "a 3rd gen group" or "4th gen girls" all the time. 🎤 Here's what the K-pop generations mean, the groups people usually put in each, and what changed every time. (Fans argue about the exact lines; these are the common ones.)

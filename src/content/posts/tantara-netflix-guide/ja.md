@@ -3,6 +3,7 @@ title: "Netflix「Tantara」(탄타라)まとめ(ソン・ヘギョ、コン・�
 description: "Netflixの「Tantara」を韓国人が解説:配信日(2026年12月11日)、元AOAのソルヒョンを含むキャスト、1960〜80年代の韓国芸能界を描くストーリー、脚本家ノ・ヒギョン、そして背景にある韓国ポップスの本当の歴史。"
 category: dramas
 sticker: tiger
+image: /photos/art-film-reel.webp
 pubDate: 2026-12-01T20:56:00Z
 sources:
   - { title: "Wikipedia: Tantara (TV series)", url: "https://en.wikipedia.org/wiki/Tantara_(TV_series)" }

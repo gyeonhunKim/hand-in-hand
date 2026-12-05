@@ -3,6 +3,7 @@ title: "Siapa Itu CORTIS? Boy Group Self-Producing dari BigHit, Dijelaskan oleh 
 description: "Baru kenal CORTIS? Seorang Korea memperkenalkan grup lima anggota dari BigHit Music: para membernya, apa yang membuat mereka beda (mereka menulis lagu, memproduksi, syuting, dan membuat koreografi sendiri), tahun pertama mereka, dan lagu mana yang cocok untuk mulai mendengarkan."
 category: idols
 sticker: tiger
+image: /photos/cc-grp-cortis.webp
 pubDate: 2026-12-04T09:00:00Z
 words: [comeback, maknae]
 sources:

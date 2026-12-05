@@ -3,6 +3,7 @@ title: "Koreanisches Finger-Herz & Fotoposen: Was jede Geste bedeutet"
 description: "Finger-Herz, Arm-Herz, Wangen-Herz, die Blumen-Pose. Ein Koreaner erklärt koreanische Fotoposen und Idol-Gesten, wie du sie in koreanischen Fotoautomaten (Life Four Cuts) einsetzt und welche Alltagsgesten du bei einer Korea-Reise kennen (und vermeiden) solltest."
 category: idols
 sticker: beauty/cat
+image: /photos/art-hearts.webp
 pubDate: 2026-12-03T12:20:00Z
 ---
 Die Spickzettel für Idol-Fotoposen, plus die Alltagsgesten in Korea, die auf einer Reise wirklich wichtig sind. 🫰 Nutze sie im koreanischen Fotoautomaten und du siehst aus wie ein Local.

@@ -3,6 +3,7 @@ title: "K-pop koncertútmutató kezdőknek: rajongói rigmusok, lightstickek, sz
 description: "Az első K-pop koncertedre készülsz, Koreában vagy külföldön? Egy koreai elmagyarázza a rajongói rigmusokat (응원법) és a megtanulásukat, a lightstick-szinkront, a szlogenes eseményeket, a 떼창t, a merch-sorokat, a fotózási szabályokat, mit vigyél magaddal, a rajongói etikettet és a koreai kifejezéseket, amiket az idolok a színpadon mondanak."
 category: idols
 sticker: tiger
+image: /photos/art-tickets-blue.webp
 pubDate: 2026-12-01T10:14:00Z
 updatedDate: 2026-12-05T09:20:00Z
 srcHash: "ee9891a51efa"

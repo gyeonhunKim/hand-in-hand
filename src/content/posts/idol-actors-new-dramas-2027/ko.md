@@ -3,6 +3,7 @@ title: "새 K-드라마 속 아이돌 출신 배우들 (2026~2027): 수지, 설�
 description: "곧 나올 드라마의 연기돌: Portraits of Delusion의 수지(미쓰에이), 탄타라의 설현(AOA), 윤아(소녀시대), 크리스탈(f(x)), 혜리(걸스데이), 김민주(아이즈원)까지. 공개일, 플랫폼, 공식 예고편."
 category: dramas
 sticker: tiger
+image: /photos/art-film-reel.webp
 pubDate: 2026-12-03T13:00:00Z
 sources:
   - { title: "Netflix: Tantara date announcement", url: "https://about.netflix.com/news/tantara-date-announcement" }

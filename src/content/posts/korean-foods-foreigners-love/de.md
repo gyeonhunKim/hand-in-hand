@@ -3,6 +3,7 @@ title: "15 koreanische Gerichte, die Ausländer am meisten lieben (und 5, an die
 description: "Die koreanischen Gerichte, in die sich ausländische Besucher verlieben, von Brathähnchen, Korean BBQ und Tteokbokki bis zu Bingsu, Hotteok und Bananenmilch, plus die fünf Speisen, die eine echte Herausforderung sind. Erklärt von einem Koreaner, inklusive Bestelltipps."
 category: travel
 sticker: bibimbap
+image: /photos/kto-samgyeopsal.webp
 pubDate: 2026-12-01T15:40:00Z
 ---
 <img class="inline-sticker" src="/stickers/cat/tteokbokki.webp" alt="" width="110" height="110" />

@@ -4,6 +4,7 @@ description: "第2世代、第3世代、第4世代ってどういう意味？韓
 category: idols
 sticker: tiger
 thumb: "1세대 · 5세대"
+image: /photos/art-photocards.webp
 pubDate: 2026-12-03T12:10:00Z
 ---
 ファンは「第3世代のグループ」「第4世代ガールズ」とよく言います。🎤 K-POPの世代の意味、各世代によく入れられるグループ、そして毎回何が変わったのかを紹介します。（境目はファンの間でも議論がありますが、ここでは一般的な分け方で。）

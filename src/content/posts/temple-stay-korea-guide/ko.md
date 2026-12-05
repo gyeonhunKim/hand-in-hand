@@ -4,6 +4,7 @@ description: "절에서 자고, 새벽 예불에 참여하고, 사찰 음식을 
 category: travel
 sticker: hanguk
 thumb: "템플스테이 · 절"
+image: /photos/kto-bulguksa.webp
 pubDate: 2026-12-03T09:20:00Z
 
 ---

@@ -3,6 +3,7 @@ title: "Finger Heart Korea & Pose Foto Korea: Arti Setiap Gestur"
 description: "Finger heart, arm heart, cheek heart, pose bunga. Seorang Korea menjelaskan pose foto Korea dan gestur idol, cara memakainya di photo booth Korea (life four cuts), plus gestur sehari-hari yang perlu kamu tahu (dan hindari) saat berkunjung ke Korea."
 category: idols
 sticker: beauty/cat
+image: /photos/art-hearts.webp
 pubDate: 2026-12-03T12:20:00Z
 ---
 Contekan pose foto ala idol, plus gestur sehari-hari orang Korea yang penting untuk perjalananmu. 🫰 Pakai pose-pose ini di photo booth Korea dan kamu akan terlihat seperti orang lokal.

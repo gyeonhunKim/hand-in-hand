@@ -3,6 +3,7 @@ title: "K-ドラマのごはんガイド:ラーメン・チメク・トッポッ
 description: "K-ドラマで「ラーメン食べていく?」と言うのはなぜ?チメクとは?どうしていつも焼酎があるの?一人の韓国人が、K-ドラマによく出てくる12の食べ物と隠れた意味、ソウルで食べられる場所を解説します。"
 category: dramas
 sticker: skewers
+image: /photos/kto-tteokbokki.webp
 pubDate: 2026-12-03T12:00:00Z
 thumb: "치맥 · 라면 · 소주"
 ---

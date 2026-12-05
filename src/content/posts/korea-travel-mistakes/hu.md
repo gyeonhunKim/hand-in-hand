@@ -3,6 +3,7 @@ title: "10 hiba, amit a turisták elkövetnek Koreában (Egy koreai őszinte lis
 description: "A 10 leggyakoribb hiba, amit az első alkalommal Koreába látogatók elkövetnek, a Google Maps használatától és a borravalótól kezdve a rossz szállodanegyed választásán át a Chuseok alatti utazásig, és hogy hogyan kerülheted el mindet."
 category: travel
 sticker: flag
+image: /photos/kto-gangnam.webp
 pubDate: 2026-12-01T14:45:00Z
 ---
 <img class="inline-sticker" src="/stickers/cat/confused.webp" alt="" width="110" height="110" />

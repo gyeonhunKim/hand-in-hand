@@ -3,6 +3,7 @@ title: "외국인이 가장 좋아하는 한국 음식 15가지 (그리고 도�
 description: "치킨, 삼겹살, 떡볶이부터 빙수, 호떡, 바나나우유까지 외국인 친구들이 한국에서 반하는 음식과, 진짜 도전이 필요한 음식 다섯 가지를 한국인이 정리했어요."
 category: travel
 sticker: bibimbap
+image: /photos/kto-samgyeopsal.webp
 pubDate: 2026-12-01T15:40:00Z
 ---
 <img class="inline-sticker" src="/stickers/cat/tteokbokki.webp" alt="" width="110" height="110" />

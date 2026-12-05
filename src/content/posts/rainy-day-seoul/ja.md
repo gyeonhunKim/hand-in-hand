@@ -3,6 +3,7 @@ title: "ソウルの雨の日に楽しめる室内スポット12選(韓国人の
 description: "ソウルで雨?韓国人が選ぶ室内スポットのベスト。COEXのピョルマダン図書館、無料の国立中央博物館、チムジルバン、ロッテワールド、ノレバン、料理教室、地下街、居心地のいいカフェまで紹介します。"
 category: travel
 sticker: bubbletea
+image: /photos/art-rain-umbrella.webp
 pubDate: 2026-12-01T20:06:00Z
 ---
 <img class="inline-sticker" src="/stickers/cat/umbrella.webp" alt="" width="110" height="110" />

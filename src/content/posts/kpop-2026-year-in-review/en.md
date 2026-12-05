@@ -3,6 +3,7 @@ title: "K-pop in 2026: The Year in Review (BTS's Return, Stray Kids, KATSEYE, HU
 description: "The biggest K-pop stories of 2026, explained by a Korean: BTS's ARIRANG comeback and world tour, Stray Kids' record year, KATSEYE and HUNTR/X on the Billboard year-end charts, JENNIE, ATEEZ, RESCENE and the rookies to watch. With the official videos."
 category: idols
 sticker: tiger
+image: /photos/art-confetti-stage.webp
 pubDate: 2026-12-01T19:30:00Z
 sources:
   - { title: "Korea Herald: BTS, Stray Kids top Billboard's year-end charts", url: "https://www.koreaherald.com/article/10955454" }

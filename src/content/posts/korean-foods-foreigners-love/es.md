@@ -3,6 +3,7 @@ title: "15 comidas coreanas que más aman los extranjeros (y 5 que cuestan un po
 description: "Los platos coreanos que enamoran a los visitantes extranjeros, desde el pollo frito, el Korean BBQ y el tteokbokki hasta el bingsu, el hotteok y la leche de plátano, además de cinco comidas que son un verdadero reto. Explicado por un coreano, con consejos para pedir."
 category: travel
 sticker: bibimbap
+image: /photos/kto-samgyeopsal.webp
 pubDate: 2026-12-01T15:40:00Z
 ---
 <img class="inline-sticker" src="/stickers/cat/tteokbokki.webp" alt="" width="110" height="110" />

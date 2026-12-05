@@ -4,6 +4,7 @@ description: "How to get from Incheon Airport to Seoul: AREX express vs all-stop
 category: travel
 sticker: tower
 thumb: "인천공항 · 공항철도"
+image: /photos/kto-seoul-sunset-tower.webp
 pubDate: 2026-12-01T13:00:00Z
 updatedDate: 2026-12-03T18:00:00Z
 sources:

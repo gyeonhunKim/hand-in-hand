@@ -4,6 +4,7 @@ description: "Spotify Wrapped 2026's global K-pop ranking explained by a Korean:
 category: music
 sticker: bubbletea
 thumb: "Spotify 2026 · K-pop TOP 20"
+image: /photos/art-album-stack.webp
 pubDate: 2026-12-05T09:40:00Z
 sources:
   - { title: "Soompi: Spotify Wrapped 2026 reveals most-streamed K-pop artists, songs and albums", url: "https://www.soompi.com/article/1893742wpp/spotify-wrapped-2026-reveals-most-streamed-k-pop-artists-songs-and-albums-of-the-year" }

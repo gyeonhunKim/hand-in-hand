@@ -4,6 +4,7 @@ description: "2026년 12월 기준 군 복무 중인 K-pop 아이돌과 복귀 �
 category: idols
 sticker: hanguk
 thumb: "K-pop · 군대 2026"
+image: /photos/art-calendar.webp
 pubDate: 2026-12-05T12:30:00Z
 words: [comeback, maknae]
 sources:

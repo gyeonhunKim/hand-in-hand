@@ -4,6 +4,7 @@ description: "Spending Christmas 2026 in Seoul? The Seoul Winter Festa and Gwang
 category: travel
 sticker: palace
 thumb: "크리스마스 · 서울"
+image: /photos/kto-seoul-night-river.webp
 pubDate: 2026-12-01T20:15:00Z
 sources:
   - { title: "HapsKorea: Everything to expect at the 2026 Seoul Winter Festival", url: "https://www.hapskorea.com/everything-to-expect-at-the-2026-seoul-winter-festival/" }

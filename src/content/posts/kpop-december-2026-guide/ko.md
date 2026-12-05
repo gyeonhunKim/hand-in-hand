@@ -3,6 +3,7 @@ title: "2026년 12월 K-pop 총정리: 신곡, 연말 무대, 12월 생일 아�
 description: "외국인 팬 친구에게 보내기 좋은 12월 K-pop 한 장 정리: EXO-KASE 데뷔, 승민 'FOR.EVER', 에이핑크 크리스마스 앨범, 엔믹스 일본 데뷔, AAA·SBS 가요대전 일정, 12월 생일 아이돌(진, 뷔, 수빈, 니키, 사나, 조슈아 등)."
 category: idols
 sticker: tiger
+image: /photos/art-calendar.webp
 pubDate: 2026-12-04T06:00:00Z
 words: ["comeback", "choeae", "saengil-cafe"]
 sources:

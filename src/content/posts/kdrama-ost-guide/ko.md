@@ -3,6 +3,7 @@ title: "외국인 친구에게 설명하는 K-드라마 OST: 왜 이렇게 감�
 description: "외국인 친구에게 K-드라마 OST를 설명해 주세요. 파트별 공개 방식, 발라드 감성, 도깨비·사랑의 불시착·눈물의 여왕 대표 OST, 제목에 자주 나오는 단어, 노래방 팁까지."
 category: music
 sticker: bubbletea
+image: /photos/art-album-stack.webp
 pubDate: 2026-12-03T12:20:00Z
 ---
 드라마보다 OST가 더 기억에 남을 때가 있죠. 🎧 외국인 친구에게 한국 드라마 OST가 어떻게 나오는지, 왜 이렇게 감성적인지 알려 주세요.

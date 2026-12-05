@@ -3,6 +3,7 @@ title: "Koreanische Musikshows erklärt: Music Bank, Inkigayo, M Countdown, Firs
 description: "Was ist ein First Win, und warum weinen Idols in Musikshows? Ein Koreaner erklärt die wöchentlichen K-Pop-Musikshows und ihre Sendetage, wie die Gewinner ermittelt werden, Vorab-Aufzeichnungen, Fancams, die Fan-Begriffe drumherum und was du wissen solltest, wenn du in Seoul eine Show sehen willst."
 category: music
 sticker: bubbletea
+image: /photos/art-music-stage.webp
 pubDate: 2026-12-03T12:11:00Z
 thumb: "음방 · 첫 1위"
 ---

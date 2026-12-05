@@ -3,6 +3,7 @@ title: "K-Drama OSTs Explained: Why Korean Drama Soundtracks Hit So Hard (+ Famo
 description: "Why do K-drama OSTs hit so hard? A Korean explains how OSTs are released in parts, the ballad sound, famous OSTs from Goblin, Crash Landing on You and Queen of Tears, the Korean words in OST titles, and how to sing them at noraebang."
 category: music
 sticker: bubbletea
+image: /photos/art-album-stack.webp
 pubDate: 2026-12-03T12:20:00Z
 ---
 Sometimes you remember the OST more than the drama. 🎧 Here's how Korean drama soundtracks work, why they're so emotional, a few famous ones to start with, and how to sing them in Korea.

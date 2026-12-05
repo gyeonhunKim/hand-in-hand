@@ -4,6 +4,7 @@ description: "Mit jelent a daebak? És a jinjja? Az omo? Egy koreai elmagyaráz 
 category: dramas
 sticker: palace
 thumb: "대박 · 진짜"
+image: /photos/pillar-dramas.webp
 pubDate: 2026-12-03T12:20:00Z
 words: [daebak, jinjja, heol]
 ---

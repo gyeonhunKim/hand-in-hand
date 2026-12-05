@@ -3,6 +3,7 @@ title: "Who Is BTS's Jung Kook (Jeon Jung-kook)? Profile, Birthday 1 September, 
 description: "BTS's Jung Kook (정국, Jeon Jung-kook) explained by a Korean: profile, birthday (1 September), why he's the 'golden maknae', his solo album GOLDEN and US No. 1 \"Seven\", military service, BTS's 2026 album ARIRANG and world tour, and Korean fan phrases."
 category: idols
 sticker: cat/party
+image: /photos/cc-star-jungkook.webp
 pubDate: 2026-12-05T10:30:00Z
 words: ["maknae", "choeae", "saranghae"]
 sources:

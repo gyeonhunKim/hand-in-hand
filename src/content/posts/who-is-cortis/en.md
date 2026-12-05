@@ -3,6 +3,7 @@ title: "Who Is CORTIS? BigHit's Self-Producing Boy Group, Explained by a Korean"
 description: "New to CORTIS? A Korean introduces BigHit Music's five-member group: the members, what makes them different (they write, produce, film and choreograph), their first year, and where to start listening."
 category: idols
 sticker: tiger
+image: /photos/cc-grp-cortis.webp
 pubDate: 2026-12-04T09:00:00Z
 words: [comeback, maknae]
 sources:

@@ -3,6 +3,7 @@ title: "K-ETA 2027: a mentesség meghosszabbítva 2027. december 31-ig – mely 
 description: "Kell K-ETA Koreába 2027-ben? A koreai Igazságügyi Minisztérium 22 ország és régió számára 2027. december 31-ig meghosszabbította az ideiglenes mentességet. Mely útlevelekre vonatkozik (Egyesült Királyság, Németország, Franciaország, Japán, USA…), mit tegyél, ha a tiéd nincs a listán (Magyarország, Csehország, Portugália…), mi az e-Arrival kártya, és milyen koreai szavak jönnek jól a reptéren."
 category: travel
 sticker: tower
+image: /photos/kto-seoul-sunset-tower.webp
 pubDate: 2026-11-30T23:00:00Z
 updatedDate: 2026-12-05T10:20:00Z
 words: ["yeokgwon", "ipguk", "gonghang"]

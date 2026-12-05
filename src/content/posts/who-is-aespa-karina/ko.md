@@ -3,6 +3,7 @@ title: "외국인 친구에게 소개하는 에스파 카리나: 프로필, 생�
 description: "에스파 리더 카리나(유지민)를 외국인 친구에게 소개하는 프로필. 생일, 솔로곡 'UP', 입문곡, 2026 투어, 차쥐뿔 레전드 회차, 팬 한국어."
 category: idols
 sticker: cat/party
+image: /photos/cc-star-karina.webp
 pubDate: 2026-12-05T10:20:00Z
 words: ["choeae", "saengil-cafe", "daebak"]
 sources:

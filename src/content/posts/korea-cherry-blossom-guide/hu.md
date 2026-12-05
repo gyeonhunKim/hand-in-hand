@@ -3,6 +3,7 @@ title: "Cseresznyevirágzás Koreában: mikor és hol érdemes megnézni (tervez
 description: "Tavaszi koreai utat tervezel? Mikor virágzik általában a cseresznyefa Csedzsun, Puszanban, Kjongdzsuban és Szöulban, a legjobb helyek (Jeouido, Szokcshon-tó, Cshinhe, Kjongdzsu Bomun-tó), fesztiválok és egy koreai tippjei a tömeg elkerüléséhez."
 category: travel
 sticker: hanbok
+image: /photos/kto-hanbok-spring.webp
 pubDate: 2026-12-03T09:15:00Z
 
 ---

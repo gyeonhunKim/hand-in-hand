@@ -4,6 +4,7 @@ description: "Az első koreai utadat tervezed? Egy koreai elmagyarázza, mikor m
 category: travel
 sticker: palace
 thumb: "첫 한국 여행"
+image: /photos/kto-gyeongbokgung.webp
 pubDate: 2026-12-04T12:00:00Z
 ---
 <img class="inline-sticker" src="/stickers/cat/waving.webp" alt="" width="110" height="110" />

@@ -3,6 +3,7 @@ title: "Silvester in Seoul: Die Bosingak-Glocke, der erste Sonnenaufgang und kor
 description: "So verbringst du Silvester in Seoul: die Glockenschlag-Zeremonie um Mitternacht am Bosingak (33 Schläge), Menschenmassen und späte Bahnen, wo Koreaner den ersten Sonnenaufgang des Jahres anschauen, Tteokguk und der koreanische Neujahrsgruß."
 category: travel
 sticker: tiger
+image: /photos/art-seoul-rooftop-night.webp
 pubDate: 2026-12-01T20:15:00Z
 sources:
   - { title: "Seoul Metropolitan Government: New Year bell-ringing ceremony", url: "https://www.seoul.go.kr/story/bell/pc.html" }

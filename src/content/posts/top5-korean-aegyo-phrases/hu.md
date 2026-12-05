@@ -4,6 +4,7 @@ description: "Mi az az aegyo? Egy koreai elmagyaráz öt cuki kifejezést és mo
 category: idols
 series: top5
 sticker: beauty/cat
+image: /photos/art-hearts.webp
 pubDate: 2026-12-03T12:20:00Z
 ---
 **애교** (*aegyo*) = extra cukin viselkedni: babahang, duzzogás, apró gesztusok. Az idolokat a szórakoztató műsorokban gyakran megkérik rá, a rajongók pedig imádják nézni, ahogy szenvednek vele. 🥺

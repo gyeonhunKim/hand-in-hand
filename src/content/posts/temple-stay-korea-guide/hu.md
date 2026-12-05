@@ -4,6 +4,7 @@ description: "A templomi szállás (temple stay) során koreai buddhista templom
 category: travel
 sticker: hanguk
 thumb: "템플스테이 · 절"
+image: /photos/kto-bulguksa.webp
 pubDate: 2026-12-03T09:20:00Z
 
 ---

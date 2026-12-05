@@ -3,6 +3,7 @@ title: "K-pop koncertek Délkelet-Ázsiában 2026–2027: BTS, BIGBANG, ENHYPEN,
 description: "Mely K-pop koncertek érkeznek Délkelet-Ázsiába idén télen és 2027-ben? BTS ARIRANG, BIGBANG XX : COSMOS, ENHYPEN Blood Saga, TXT STEAL THE WIND és Taeyeon városonként, jegyvásárlási tippekkel egy koreai K-pop rajongótól."
 category: idols
 sticker: tower
+image: /photos/art-tickets-blue.webp
 pubDate: 2026-12-03T12:20:00Z
 words: ["tiketing", "ttechang", "eungwonbong"]
 sources:

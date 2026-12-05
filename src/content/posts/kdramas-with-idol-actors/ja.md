@@ -3,6 +3,7 @@ title: "海外ファンに愛されている!アイドル出演のK-ドラマ5�
 description: "イケメンなアイドル俳優が出るK-ドラマを探していますか?IU、ジュノ、ユナ、チャ・ウヌ、キム・セジョン、BLACKPINKのジス。ファンに人気のアイドル出演K-ドラマ5作品を、韓国人がネタバレなしでご紹介します。"
 category: dramas
 sticker: squid
+image: /photos/pillar-dramas.webp
 pubDate: 2026-11-30T20:33:00Z
 words: ["yeongidol", "jalsaenggyeotda", "bijueol", "seolleda"]
 sources:

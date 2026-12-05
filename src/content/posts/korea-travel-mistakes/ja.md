@@ -3,6 +3,7 @@ title: "韓国人が教える、旅行者がやりがちな10のミス(本音リ
 description: "Googleマップ頼み、チップ、ホテルのエリア選びの失敗、秋夕の時期の旅行など、韓国初心者がやりがちな10のミスと、その避け方を紹介します。"
 category: travel
 sticker: flag
+image: /photos/kto-gangnam.webp
 pubDate: 2026-12-01T14:45:00Z
 ---
 <img class="inline-sticker" src="/stickers/cat/confused.webp" alt="" width="110" height="110" />

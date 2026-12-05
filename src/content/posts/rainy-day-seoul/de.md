@@ -3,6 +3,7 @@ title: "Regentag in Seoul: 12 Dinge, die du drinnen unternehmen kannst (Tipps vo
 description: "Regen in Seoul? Die Liste eines Koreaners mit den besten Indoor-Aktivitäten: COEX Starfield Library, das kostenlose Nationalmuseum von Korea, Jjimjilbang, Lotte World, Noraebang, Kochkurse, unterirdische Shoppingstraßen und gemütliche Cafés."
 category: travel
 sticker: bubbletea
+image: /photos/art-rain-umbrella.webp
 pubDate: 2026-12-01T20:06:00Z
 ---
 <img class="inline-sticker" src="/stickers/cat/umbrella.webp" alt="" width="110" height="110" />

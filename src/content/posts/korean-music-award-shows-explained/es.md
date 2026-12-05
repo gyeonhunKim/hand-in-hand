@@ -3,6 +3,7 @@ title: "Los premios de música coreanos explicados: MAMA, MMA, Golden Disc, AAA,
 description: "¿Qué diferencia hay entre MAMA, MMA, Golden Disc y AAA? ¿Qué es un daesang, un bonsang o una triple corona en los programas musicales? Un coreano te explica la temporada de premios del K-pop, cómo se eligen los ganadores, los resultados de 2026 y las palabras en coreano que verás en pantalla."
 category: idols
 sticker: tiger
+image: /photos/art-confetti-stage.webp
 pubDate: 2026-12-03T08:00:00Z
 updatedDate: 2026-12-05T10:05:00Z
 words: ["daesang", "bonsang", "sininsang"]

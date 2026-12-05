@@ -4,6 +4,7 @@ description: "Which K-pop idols are doing military service in December 2026, and
 category: idols
 sticker: hanguk
 thumb: "K-pop · 군대 2026"
+image: /photos/art-calendar.webp
 pubDate: 2026-12-05T12:30:00Z
 words: [comeback, maknae]
 sources:

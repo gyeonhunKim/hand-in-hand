@@ -3,6 +3,7 @@ title: "K-pop Concerts in the USA 2027: TXT, KPop Demon Hunters Tour & More (Dat
 description: "Which K-pop concerts are coming to the US in 2027? TXT's STEAL THE WIND tour in May, the KPop Demon Hunters Golden World Tour from June, with cities, venues and ticket tips from a Korean K-pop fan."
 category: idols
 sticker: tower
+image: /photos/art-tickets-blue.webp
 pubDate: 2026-12-03T12:20:00Z
 words: ["tiketing", "ttechang", "eungwonbong"]
 sources:

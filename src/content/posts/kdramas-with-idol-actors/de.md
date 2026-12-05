@@ -3,6 +3,7 @@ title: "5 K-Dramen mit K-pop-Idols, die internationale Fans lieben (ohne Spoiler
 description: "Du suchst K-Dramen mit gutaussehenden Idol-Schauspielern? IU, Junho, Yoona, Cha Eun-woo, Kim Se-jeong und Jisoo von BLACKPINK: fünf K-Dramen mit Idols, die Fans lieben, ausgewählt von einem Koreaner, spoilerfrei."
 category: dramas
 sticker: squid
+image: /photos/pillar-dramas.webp
 pubDate: 2026-11-30T20:33:00Z
 words: ["yeongidol", "jalsaenggyeotda", "bijueol", "seolleda"]
 sources:

@@ -3,6 +3,7 @@ title: "Who Is IVE's Jang Won-young? Profile, Birthday 31 August, IZ*ONE to IVE,
 description: "IVE's Jang Won-young (장원영) explained by a Korean: profile, birthday (31 August), Produce 48 and IZ*ONE, IVE's biggest songs, 2026's song-of-the-year \"BANG BANG\", the Show What I Am world tour, Dior, and Korean fan phrases."
 category: idols
 sticker: cat/party
+image: /photos/cc-star-jang-won-young.webp
 pubDate: 2026-12-05T10:40:00Z
 words: ["choeae", "saengil-cafe", "maknae"]
 sources:

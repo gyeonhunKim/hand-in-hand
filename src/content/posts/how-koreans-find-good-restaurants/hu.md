@@ -3,6 +3,7 @@ title: "Így találnak a koreaiak jó éttermet: a Kakao Map értékelési szab�
 description: "A koreaiak nem a Google-értékelések alapján választanak éttermet. Egy koreai elárulja a titkot: a Kakao Map pontszámai könyörtelenül szigorúak, ezért az ottani magas pontszám szinte garantálja a remek ebédet vagy vacsorát. Emellett megmutatja, hogyan olvasd a Naver-értékeléseket, hogyan ismerd fel a helyiek kedvenceit, és hogyan kerüld el a turistacsapdákat."
 category: travel
 sticker: bibimbap
+image: /photos/kto-gukbap.webp
 pubDate: 2026-12-01T20:10:00Z
 ---
 <img class="inline-sticker" src="/stickers/cat/confused.webp" alt="" width="110" height="110" />

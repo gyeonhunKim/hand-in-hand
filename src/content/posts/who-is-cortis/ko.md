@@ -3,6 +3,7 @@ title: "코르티스(CORTIS)가 누구냐고 묻는 외국인 친구에게: 빅�
 description: "외국인 친구에게 코르티스를 소개해 주세요. 빅히트 뮤직의 5인조 그룹, 멤버, 다른 그룹과 다른 점(작사·작곡, 프로듀싱, 안무, 영상까지 직접), 데뷔 첫해, 입문 곡까지."
 category: idols
 sticker: tiger
+image: /photos/cc-grp-cortis.webp
 pubDate: 2026-12-04T09:00:00Z
 words: [comeback, maknae]
 sources:

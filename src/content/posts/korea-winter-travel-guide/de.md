@@ -3,6 +3,7 @@ title: "Korea im Winter: Was du anziehen, wo du hinfahren und was du essen sollt
 description: "Du reist im Winter nach Korea? Der Guide eines Koreaners zur Kälte (in Seoul oft −10°C), zum Packen, zu Skigebieten, Eisfischen-Festivals, Jeju-Mandarinen, Street-Food-Snacks und gemütlichen Orten drinnen."
 category: travel
 sticker: tiger
+image: /photos/kto-changdeokgung-snow.webp
 pubDate: 2026-12-01T20:05:00Z
 ---
 <img class="inline-sticker" src="/stickers/cat/sleeping.webp" alt="" width="110" height="110" />

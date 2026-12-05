@@ -3,6 +3,7 @@ title: "Guía del noraebang y del coin noraebang: cómo funciona el karaoke core
 description: "Cómo ir a un noraebang en Corea siendo extranjero: la diferencia entre un noraebang clásico y un coin noraebang, precios, cómo pagar, cómo encontrar canciones en inglés y de K-pop, el tiempo de servicio y el coreano que necesitas. Por un coreano."
 category: travel
 sticker: hanguk
+image: /photos/art-noraebang.webp
 pubDate: 2026-12-02T08:05:00Z
 ---
 <img class="inline-sticker" src="/stickers/cat/singing.webp" alt="" width="110" height="110" />

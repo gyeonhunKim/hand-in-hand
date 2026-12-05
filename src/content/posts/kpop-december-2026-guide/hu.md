@@ -3,6 +3,7 @@ title: "K-pop 2026 decemberében: új kiadványok, év végi show-k és idolszü
 description: "A K-pop december egy oldalon: az EXO-KASE debütálása, Seungmin FOR.EVER című száma, az Apink karácsonyi albuma, az NMIXX japán debütje, az AAA és az SBS Gayo Daejeon időpontjai, valamint a decemberi születésnaposok (Jin, V, Soobin, Ni-ki, Sana, Joshua és mások)."
 category: idols
 sticker: tiger
+image: /photos/art-calendar.webp
 pubDate: 2026-12-04T06:00:00Z
 words: ["comeback", "choeae", "saengil-cafe"]
 sources:

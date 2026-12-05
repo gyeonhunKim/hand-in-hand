@@ -3,6 +3,7 @@ title: "Guía de viaje a Jeonju 2026: excursión de un día al pueblo hanok desd
 description: "¿Vas a visitar Jeonju? Un coreano te explica cómo llegar desde Seúl (KTX o autobús), cómo ir de la estación al Pueblo Hanok, qué ver, cómo es alojarse en un hanok, un plan de 1 día y otro de 2 días, qué comer (bibimbap, kongnamul gukbap, makgeolli, gamaek) y los errores que debes evitar."
 category: travel
 sticker: bibimbap
+image: /photos/kto-jeonju-hanok.webp
 pubDate: 2026-12-01T09:02:00Z
 updatedDate: 2026-12-03T21:00:00Z
 sources:

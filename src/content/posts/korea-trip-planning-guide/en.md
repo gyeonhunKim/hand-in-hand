@@ -4,6 +4,7 @@ description: "Planning your first trip to Korea? A Korean explains when to go, h
 category: travel
 sticker: palace
 thumb: "첫 한국 여행"
+image: /photos/kto-gyeongbokgung.webp
 pubDate: 2026-12-01T05:30:00Z
 ---
 <img class="inline-sticker" src="/stickers/cat/waving.webp" alt="" width="110" height="110" />

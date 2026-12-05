@@ -3,6 +3,7 @@ title: "K-Pop: The Debut (2027): HYBE x Paramount's K-pop Movie, Cast, Release D
 description: "Everything about K-Pop: The Debut, the musical film from HYBE America and Paramount: the February 2027 North American release, Ji-young Yoo (KPop Demon Hunters) and Eric Nam, Korean stars Yoo Ji-tae and Kang So-ra, and appearances by ILLIT and KATSEYE."
 category: idols
 sticker: tiger
+image: /photos/art-film-reel.webp
 pubDate: 2026-12-04T13:00:00Z
 updatedDate: 2026-12-05T10:35:00Z
 sources:

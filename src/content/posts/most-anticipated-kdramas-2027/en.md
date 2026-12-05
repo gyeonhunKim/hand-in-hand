@@ -3,6 +3,7 @@ title: "Most Anticipated K-Dramas of 2027: All of Us Are Dead 2, Portraits of De
 description: "The Korean dramas coming in 2027 that fans are waiting for: All of Us Are Dead season 2, Suzy and Kim Seon-ho's Portraits of Delusion (Disney+, 6 January 2027), Moving season 2, The Koreans, Love Bait, Grand Galaxy Hotel and The Dealer."
 category: dramas
 sticker: tiger
+image: /photos/art-film-reel.webp
 pubDate: 2026-12-02T13:00:00Z
 sources:
   - { title: "What's on Netflix: most anticipated 2027 Netflix K-dramas", url: "https://www.whats-on-netflix.com/news/k-dramas/most-anticipated-2027-netflix-k-dramas-all-of-us-are-dead-the-dealer/" }

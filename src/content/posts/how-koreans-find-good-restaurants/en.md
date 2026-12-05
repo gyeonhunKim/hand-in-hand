@@ -3,6 +3,7 @@ title: "How Koreans Find Good Restaurants: The Kakao Map Rating Rule (A Local Se
 description: "Koreans don't use Google reviews to pick restaurants. A Korean explains the secret: Kakao Map ratings are brutally strict, so a high score there almost guarantees a great meal. Plus how to read Naver reviews, spot local favourites and avoid tourist traps."
 category: travel
 sticker: bibimbap
+image: /photos/kto-gukbap.webp
 pubDate: 2026-12-01T20:10:00Z
 ---
 <img class="inline-sticker" src="/stickers/cat/confused.webp" alt="" width="110" height="110" />

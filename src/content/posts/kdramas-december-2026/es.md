@@ -3,6 +3,7 @@ title: "Nuevos K-dramas de diciembre de 2026: Tantara, Signal 2, Gift y más (qu
 description: "Los K-dramas de los que todo el mundo habla en Corea este diciembre: Tantara de Netflix con Song Hye-kyo, Gong Yoo y Seolhyun, la esperada segunda temporada de Signal, Gift de Kim Woo-bin y Sacred Jewel de JTBC. Fechas, dónde verlos y tráileres."
 category: dramas
 sticker: tiger
+image: /photos/art-calendar.webp
 pubDate: 2026-12-01T20:55:00Z
 sources:
   - { title: "Netflix: Tantara date announcement", url: "https://about.netflix.com/news/tantara-date-announcement" }

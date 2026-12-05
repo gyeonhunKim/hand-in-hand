@@ -3,6 +3,7 @@ title: "Új k-drámák 2026 decemberében: Tantara, Signal 2, Gift és mások (m
 description: "A k-drámák, amelyekről idén decemberben egész Korea beszél: a Netflix Tantarája Song Hye-kyóval, Gong Yoóval és Seolhyunnal, a régóta várt Signal 2. évada, Kim Woo-bin Gift című sorozata és a JTBC Sacred Jewelje. Premierdátumok, hol nézhetők, előzetesek."
 category: dramas
 sticker: tiger
+image: /photos/art-calendar.webp
 pubDate: 2026-12-01T20:55:00Z
 sources:
   - { title: "Netflix: Tantara date announcement", url: "https://about.netflix.com/news/tantara-date-announcement" }

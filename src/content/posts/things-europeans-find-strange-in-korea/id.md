@@ -4,6 +4,7 @@ description: "Tombol panggil di meja restoran, gunting untuk memotong daging, ha
 category: travel
 sticker: tiger
 thumb: "문화 차이"
+image: /photos/kto-hongdae.webp
 pubDate: 2026-12-02T07:30:00Z
 ---
 Setiap kali teman-teman Eropaku berkunjung ke Korea, mereka selalu mengirim pesan penuh keheranan yang sama: "Kenapa ada tombol di atas meja?" "Di mana semua tempat sampahnya?" Berikut 12 hal yang paling mengejutkan orang Eropa, beserta alasan di baliknya. 🇰🇷

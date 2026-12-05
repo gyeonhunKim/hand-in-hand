@@ -3,6 +3,7 @@ title: "Koreai ujjszív és fotópózok: mit jelent minden gesztus?"
 description: "Ujjszív, karszív, arcszív, virágpóz. Egy koreai elmagyarázza a koreai fotópózokat és az idolgesztusokat, azt, hogyan használd őket a koreai fotóautomatákban (life four cuts), és hogy mely hétköznapi gesztusokat érdemes ismerned (és kerülnöd), ha Koreába látogatsz."
 category: idols
 sticker: beauty/cat
+image: /photos/art-hearts.webp
 pubDate: 2026-12-03T12:20:00Z
 ---
 Idolpózok puskája, plusz a hétköznapi koreai gesztusok, amelyek számítanak egy utazás során. 🫰 Ha ezeket használod egy koreai fotóautomatában, úgy fogsz kinézni, mint egy helybéli.
