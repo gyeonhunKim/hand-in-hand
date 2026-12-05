@@ -84,8 +84,7 @@ jobs:
         timeout-minutes: 5
         env:
           ADMIN_TOKEN: ${{ secrets.KCHINGU_ADMIN_TOKEN || secrets.CHINGU_ADMIN_TOKEN }}
-          # optional, for "Check my Korean": AI first drafts and result emails (empty = off)
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          # "Check my Korean": AI first drafts are OFF on purpose (owner: no API spending). The key is not sent to the server.
           SMTP_HOST: ${{ secrets.SMTP_HOST }}
           SMTP_PORT: ${{ secrets.SMTP_PORT }}
           SMTP_USER: ${{ secrets.SMTP_USER }}
@@ -105,7 +104,6 @@ jobs:
             # sent over stdin so secrets never appear in a command line or log
             {
               printf 'AdminToken=%s\n' "$ADMIN_TOKEN"
-              [ -n "$ANTHROPIC_API_KEY" ] && printf 'AnthropicApiKey=%s\n' "$ANTHROPIC_API_KEY"
               [ -n "$SMTP_HOST" ] && printf 'SmtpHost=%s\nSmtpPort=%s\nSmtpUser=%s\nSmtpPass=%s\nSmtpFrom=%s\n' "$SMTP_HOST" "${SMTP_PORT:-587}" "$SMTP_USER" "$SMTP_PASS" "${SMTP_FROM:-$SMTP_USER}"
               [ "$CORRECTION_AUTO" = "true" ] && printf 'CorrectionAuto=true\n'
               [ -n "$TRAVELPAYOUTS_TOKEN" ] && printf 'TravelpayoutsToken=%s\n' "$TRAVELPAYOUTS_TOKEN"
@@ -113,7 +111,7 @@ jobs:
               [ -n "$ADMIN_EMAILS" ] && printf 'AdminEmails=%s\n' "$ADMIN_EMAILS"
               printf 'SiteUrl=https://%s\n' "$DOMAIN"
             } | ssh root@"$SERVER_IP" 'umask 077; cat > /etc/kchingu-api.env'
-            echo "API settings: AI drafts=$([ -n "$ANTHROPIC_API_KEY" ] && echo on || echo off), email=$([ -n "$SMTP_HOST" ] && echo on || echo off), auto-send=${CORRECTION_AUTO:-false}, flight prices=$([ -n "$TRAVELPAYOUTS_TOKEN" ] && echo on || echo off), google sign-in=$([ -n "$GOOGLE_CLIENT_ID" ] && echo on || echo off), admin emails=$([ -n "$ADMIN_EMAILS" ] && echo on || echo off)"
+            echo "API settings: AI drafts=off, email=$([ -n "$SMTP_HOST" ] && echo on || echo off), auto-send=${CORRECTION_AUTO:-false}, flight prices=$([ -n "$TRAVELPAYOUTS_TOKEN" ] && echo on || echo off), google sign-in=$([ -n "$GOOGLE_CLIENT_ID" ] && echo on || echo off), admin emails=$([ -n "$ADMIN_EMAILS" ] && echo on || echo off)"
           fi
           ssh root@"$SERVER_IP" "bash /opt/kchingu-api/setup-api.sh '$RELEASE'"
 

@@ -1,6 +1,6 @@
 ---
 import { mk } from '../i18n/tr';
-// "Check my Korean": learners send a short Korean text, a native Korean checks it (with an AI first draft).
+// "Check my Korean": learners send a short Korean text, a native Korean checks it (by hand; AI drafts are off).
 import Base from '../layouts/Base.astro';
 import { href, type Lang } from '../i18n/ui';
 interface Props { lang: Lang }
@@ -9,7 +9,7 @@ const TJA = {
   title: '韓国語添削：ネイティブの韓国人が無料で直します',
   h1: '韓国語添削 ✍️',
   lead: '韓国語で数文書いてみてください（日記、韓国の友だちへのメッセージ、宿題…）。直した文、もっと自然な言い方、短い説明をお返しします。無料です。',
-  how: ['無料添削は1日1回。韓国語で600文字まで書けます。', 'AIが最初の下書きをつくり、ネイティブの韓国人（私）ができるときに確認します。', '添削結果はマイKChinguに保存されます（メールを残せばメールでもお知らせ）。'],
+  how: ['無料添削は1日1回。韓国語で600文字まで書けます。', 'ネイティブの韓国人（私）が、できるときに直接確認します。', '添削結果はマイKChinguに保存されます（メールを残せばメールでもお知らせ）。'],
   name: 'お名前（任意）', email: 'メール（任意：できあがったらお知らせします）', text: '韓国語の文章', textPh: '예: 저는 한국어를 공부하고 있어요. 어제 친구를 만났어요…',
   q: '質問はありますか？（任意）', qPh: '例：ここは 친구를？それとも 친구가？', consent: '添削の作成と送信のため、文章とメールが最大60日間保存されることに同意します（プライバシーページ参照）。',
   send: '添削を頼む', sending: '送信中…', okTitle: '受け付けました！🎉', okText: '添削結果はこの非公開リンクに表示され、マイKChinguにも保存されます:',
@@ -19,7 +19,7 @@ const T = lang === 'ja' ? TJA : en ? {
   title: 'Check my Korean: free corrections by a native Korean',
   h1: 'Check my Korean ✍️',
   lead: 'Write a few Korean sentences (a diary, a message to a Korean friend, homework…). You get it back corrected, with a more natural version and short explanations. Free.',
-  how: ['One free correction per day: write up to 600 characters in Korean.', 'An AI makes a first draft, then I (a native Korean) check it whenever I can.', 'Your corrections are saved in My KChingu (plus an email, if you leave one).'],
+  how: ['One free correction per day: write up to 600 characters in Korean.', 'I (a native Korean) check it myself whenever I can.', 'Your corrections are saved in My KChingu (plus an email, if you leave one).'],
   name: 'Your name (optional)', email: 'Email (optional: we email you when it is ready)', text: 'Your Korean text', textPh: '예: 저는 한국어를 공부하고 있어요. 어제 친구를 만났어요…',
   q: 'Anything you want to ask? (optional)', qPh: 'e.g. Is it 친구를 or 친구가 here?', consent: 'I agree that my text and email are stored for up to 60 days to make and send the correction (see the privacy page).',
   send: 'Send for correction', sending: 'Sending…', okTitle: 'Got it! 🎉', okText: 'Your correction will appear at this private link, and it is also saved in My KChingu:',
@@ -28,7 +28,7 @@ const T = lang === 'ja' ? TJA : en ? {
   title: '한국어 첨삭: 한국인이 무료로 고쳐 드려요',
   h1: '한국어 첨삭 ✍️',
   lead: '한국어로 몇 문장 써 보세요 (일기, 한국 친구에게 보낼 메시지, 숙제…). 고친 문장, 더 자연스러운 표현, 짧은 설명을 보내 드려요. 무료예요. 외국인 친구에게 이 페이지를 알려 주세요!',
-  how: ['무료 첨삭은 하루 1번이에요. 한국어로 600자까지 써 주세요.', 'AI가 먼저 초안을 만들고, 한국인 운영자가 확인해요.', '결과는 내 KChingu에 모여요 (이메일을 남기면 메일로도 알려 드려요).'],
+  how: ['무료 첨삭은 하루 1번이에요. 한국어로 600자까지 써 주세요.', '한국인 운영자가 직접 확인해요.', '결과는 내 KChingu에 모여요 (이메일을 남기면 메일로도 알려 드려요).'],
   name: '이름 (선택)', email: '이메일 (선택: 결과가 나오면 메일로 알려 드려요)', text: '한국어 문장', textPh: '예: 저는 한국어를 공부하고 있어요. 어제 친구를 만났어요…',
   q: '궁금한 점 (선택)', qPh: '예: 여기서 친구를/친구가 중 뭐가 맞아요?', consent: '첨삭을 만들고 보내기 위해 글과 이메일이 최대 60일 동안 저장되는 것에 동의합니다 (개인정보처리방침 참고).',
   send: '첨삭 요청하기', sending: '보내는 중…', okTitle: '접수됐어요! 🎉', okText: '첨삭 결과는 이 비공개 링크에 올라오고, 내 KChingu에도 저장돼요:',
