@@ -13,6 +13,8 @@ sources:
 
 올해 <strong>코르티스(CORTIS)</strong>라는 이름을 계속 들었다면, 당신만 그런 게 아니에요. 한국에서도 가장 많이 이야기되는 그룹 중 하나예요. K-팝 팬이 아니어도요. 외국인 친구에게 이렇게 소개해 주세요. 🐯
 
+<figure class="photo"><img src="/photos/cc-grp-cortis.webp" alt="코르티스" loading="eager" /><figcaption>코르티스, 2025. 사진: SBS Radio 에라오 / <a href="https://commons.wikimedia.org/wiki/File:CORTIS_at_Cultwo_Show_in_20250914.png" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>
+
 ## 1분 만에 보는 코르티스
 - 방탄소년단, 투모로우바이투게더의 소속사 **빅히트 뮤직**의 **5인조 보이그룹**.
 - **멤버:** 마틴, 제임스, 주훈, 성현, 건호.

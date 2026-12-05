@@ -14,6 +14,8 @@ sources:
 
 **Karina** (카리나), real name **Yu Ji-min** (유지민), is the **leader** of aespa and one of the most talked-about idols of her generation, for her dancing, her stage presence and a sense of humour fans only discovered on variety shows. Here's the profile a new fan needs, from a Korean.
 
+<figure class="photo"><img src="/photos/cc-star-karina.webp" alt="Karina" loading="eager" /><figcaption>Karina, 2024. Photo: 10Asia / <a href="https://commons.wikimedia.org/wiki/File:Aespa_Karina_2024_MMA_2.jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>
+
 ## The quick profile
 
 | | |

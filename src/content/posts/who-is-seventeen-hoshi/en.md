@@ -14,6 +14,8 @@ sources:
 
 **Hoshi** (호시), real name **Kwon Soon-young** (권순영), leads SEVENTEEN's **performance team** and is famous for two things: sharp, powerful dancing and a **tiger** persona fans adore. Here's the profile, from a Korean. 🐯
 
+<figure class="photo"><img src="/photos/cc-star-hoshi.webp" alt="Hoshi" loading="eager" /><figcaption>Hoshi, 2024. Photo: 티비텐 / <a href="https://commons.wikimedia.org/wiki/File:Hoshi_of_Seventeen,_July_19,_2024.png" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>
+
 ## The quick profile
 
 | | |

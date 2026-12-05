@@ -12,6 +12,8 @@ sources:
 ---
 Ha idén te is mindenhol a **CORTIS** nevét hallod, nem vagy egyedül. Koreában az egyik legtöbbet emlegetett csapat, és nem csak a K-pop-rajongók beszélnek róluk. Íme egy barátságos bemutatkozás. 🐯
 
+<figure class="photo"><img src="/photos/cc-grp-cortis.webp" alt="CORTIS" loading="eager" /><figcaption>CORTIS, 2025. Fotó: SBS Radio 에라오 / <a href="https://commons.wikimedia.org/wiki/File:CORTIS_at_Cultwo_Show_in_20250914.png" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>
+
 ## A CORTIS egy percben
 - Egy **ötfős fiúcsapat** a **BigHit Music** színeiben, abból a kiadóból, amely a BTS-t és a TOMORROW X TOGETHER-t is gondozza.
 - **Tagok:** Martin, James, Juhoon, Seonghyeon és Keonho.

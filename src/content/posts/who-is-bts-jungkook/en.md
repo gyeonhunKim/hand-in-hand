@@ -14,6 +14,8 @@ sources:
 
 **Jung Kook** (정국), real name **Jeon Jung-kook** (전정국), is BTS's youngest member and one of the most successful solo singers K-pop has ever had. Here's the profile, from a Korean.
 
+<figure class="photo"><img src="/photos/cc-star-jungkook.webp" alt="Jung Kook" loading="eager" /><figcaption>Jung Kook, 2021. Photo: Samsung Saudi Arabia / <a href="https://commons.wikimedia.org/wiki/File:Jungkook_x_Samsung_Galaxy_August_2021.png" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>
+
 ## The quick profile
 
 | | |

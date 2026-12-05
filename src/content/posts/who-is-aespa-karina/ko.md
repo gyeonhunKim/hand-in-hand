@@ -21,6 +21,8 @@ sources:
 | **데뷔** | 2020년 11월 17일 'Black Mamba' |
 | **팬덤** | MY(마이) |
 
+<figure class="photo"><img src="/photos/cc-star-karina.webp" alt="카리나" loading="eager" /><figcaption>카리나, 2024. 사진: 10Asia / <a href="https://commons.wikimedia.org/wiki/File:Aespa_Karina_2024_MMA_2.jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>
+
 ## 솔로곡
 - **'UP'**(2024년): 첫 솔로곡.
 - **2026 투어 솔로:** 고척스카이돔에서 시작한 'SYNK : COMPLæXITY' 투어에서 멤버별 솔로 무대를 공개했고, 이후 디지털 싱글로 발매됐어요.

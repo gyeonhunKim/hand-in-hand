@@ -12,6 +12,8 @@ sources:
 ---
 今年あちこちで**CORTIS**という名前を聞くなら、あなただけではありません。韓国では、K-POPファン以外の間でも特に話題のグループのひとつです。やさしく紹介します。🐯
 
+<figure class="photo"><img src="/photos/cc-grp-cortis.webp" alt="CORTIS" loading="eager" /><figcaption>CORTIS, 2025. 写真: SBS Radio 에라오 / <a href="https://commons.wikimedia.org/wiki/File:CORTIS_at_Cultwo_Show_in_20250914.png" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>
+
 ## 1分でわかるCORTIS
 - BTSやTOMORROW X TOGETHERが所属する**BIGHIT MUSIC**の**5人組ボーイズグループ**。
 - **メンバー:** マーティン、ジェームズ、ジュフン、ソンヒョン、ゴンホ。

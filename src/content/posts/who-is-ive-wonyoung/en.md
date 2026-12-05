@@ -14,6 +14,8 @@ sources:
 
 **Jang Won-young** (장원영), often written **Wonyoung**, has been a star since she was 14. She's IVE's centre, a fashion favourite and one of the most influential young women in Korean pop culture. Here's the profile, from a Korean.
 
+<figure class="photo"><img src="/photos/cc-star-jang-won-young.webp" alt="Jang Won-young" loading="eager" /><figcaption>Jang Won-young, 2025. Photo: K-POPIT 케이팝잇 / <a href="https://commons.wikimedia.org/wiki/File:Jang_Won-young_of_Ive,_October_15,_2025.png" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/" rel="nofollow">CC BY 4.0</a></figcaption></figure>
+
 ## The quick profile
 
 | | |

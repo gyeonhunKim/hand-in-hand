@@ -21,6 +21,8 @@ sources:
 | **데뷔** | 2013년 6월 13일 |
 | **팬덤** | 아미 |
 
+<figure class="photo"><img src="/photos/cc-star-jungkook.webp" alt="정국" loading="eager" /><figcaption>정국, 2021. 사진: Samsung Saudi Arabia / <a href="https://commons.wikimedia.org/wiki/File:Jungkook_x_Samsung_Galaxy_August_2021.png" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>
+
 ## 황금막내
 노래, 춤, 운동, 그림까지 다 잘해서 **황금막내**. 외국인 친구에게 '막내' 뜻부터 알려 주세요. → [막내](/ko/learn/maknae/)
 

@@ -21,6 +21,8 @@ sources:
 | **데뷔** | 2018년 3월 25일 |
 | **팬덤** | 스테이 |
 
+<figure class="photo"><img src="/photos/cc-star-felix.webp" alt="필릭스" loading="eager" /><figcaption>필릭스, 2026. 사진: K-POPIT 케이팝잇 / <a href="https://commons.wikimedia.org/wiki/File:Felix_of_Stray_Kids_at_Incheon_Airport,_18_May_2026_(3).png" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/" rel="nofollow">CC BY 4.0</a></figcaption></figure>
+
 ## 저음과 햇살
 밝은 얼굴과 반전 저음 목소리, 멤버들에게 브라우니를 구워 주는 걸로 유명해요.
 

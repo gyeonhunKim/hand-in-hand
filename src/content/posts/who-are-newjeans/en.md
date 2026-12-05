@@ -15,6 +15,8 @@ sources:
 
 **NewJeans** (뉴진스) changed what K-pop sounded like in 2022: easy, nostalgic, Y2K-flavoured songs instead of loud concepts. Even without a new album in 2026 they were still one of the most-streamed K-pop acts in the world. Here's the guide, from a Korean.
 
+<figure class="photo"><img src="/photos/cc-grp-newjeans.webp" alt="NewJeans" loading="eager" /><figcaption>NewJeans, 2023. Photo: 티비텐 TV10 / <a href="https://commons.wikimedia.org/wiki/File:NewJeans_230905.jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>
+
 ## The quick profile
 
 | | |

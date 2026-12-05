@@ -21,6 +21,8 @@ sources:
 | **아이브 데뷔** | 2021년 12월 1일 'ELEVEN' |
 | **팬덤** | 다이브 |
 
+<figure class="photo"><img src="/photos/cc-star-jang-won-young.webp" alt="장원영" loading="eager" /><figcaption>장원영, 2025. 사진: K-POPIT 케이팝잇 / <a href="https://commons.wikimedia.org/wiki/File:Jang_Won-young_of_Ive,_October_15,_2025.png" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/" rel="nofollow">CC BY 4.0</a></figcaption></figure>
+
 ## 아이즈원에서 아이브로
 프로듀스48 1위로 아이즈원 센터, 2021년 아이브로 다시 데뷔.
 

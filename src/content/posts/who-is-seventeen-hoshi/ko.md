@@ -21,6 +21,8 @@ sources:
 | **데뷔** | 2015년 5월 26일 |
 | **팬덤** | 캐럿 |
 
+<figure class="photo"><img src="/photos/cc-star-hoshi.webp" alt="호시" loading="eager" /><figcaption>호시, 2024. 사진: 티비텐 / <a href="https://commons.wikimedia.org/wiki/File:Hoshi_of_Seventeen,_July_19,_2024.png" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>
+
 ## 호랑이
 호랑이 손 포즈와 **'호랑해'**(호랑이 + 사랑해). 외국인 친구들이 제일 좋아하는 설명이에요.
 

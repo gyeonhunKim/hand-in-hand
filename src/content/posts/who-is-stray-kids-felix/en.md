@@ -15,6 +15,8 @@ sources:
 
 **Felix** (필릭스), Korean name **Lee Yong-bok** (이용복), grew up in **Sydney, Australia**, and became one of K-pop's best-known faces: freckles, a sunshine personality and a **surprisingly deep voice**. Here's the profile, from a Korean.
 
+<figure class="photo"><img src="/photos/cc-star-felix.webp" alt="Felix" loading="eager" /><figcaption>Felix, 2026. Photo: K-POPIT 케이팝잇 / <a href="https://commons.wikimedia.org/wiki/File:Felix_of_Stray_Kids_at_Incheon_Airport,_18_May_2026_(3).png" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/" rel="nofollow">CC BY 4.0</a></figcaption></figure>
+
 ## The quick profile
 
 | | |

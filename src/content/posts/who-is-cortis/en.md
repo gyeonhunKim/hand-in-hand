@@ -12,6 +12,8 @@ sources:
 ---
 If you've been hearing the name **CORTIS** everywhere this year, you're not alone. In Korea they're one of the groups people talk about most, and not just K-pop fans. Here's a friendly introduction. 🐯
 
+<figure class="photo"><img src="/photos/cc-grp-cortis.webp" alt="CORTIS" loading="eager" /><figcaption>CORTIS, 2025. Photo: SBS Radio 에라오 / <a href="https://commons.wikimedia.org/wiki/File:CORTIS_at_Cultwo_Show_in_20250914.png" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>
+
 ## CORTIS in one minute
 - A **five-member boy group** from **BigHit Music**, the label behind BTS and TOMORROW X TOGETHER.
 - **Members:** Martin, James, Juhoon, Seonghyeon and Keonho.

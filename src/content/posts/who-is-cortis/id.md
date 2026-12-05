@@ -12,6 +12,8 @@ sources:
 ---
 Kalau tahun ini kamu sering mendengar nama **CORTIS** di mana-mana, kamu tidak sendirian. Di Korea mereka termasuk grup yang paling banyak dibicarakan, dan bukan cuma oleh penggemar K-pop. Ini perkenalan singkat yang santai. 🐯
 
+<figure class="photo"><img src="/photos/cc-grp-cortis.webp" alt="CORTIS" loading="eager" /><figcaption>CORTIS, 2025. Foto: SBS Radio 에라오 / <a href="https://commons.wikimedia.org/wiki/File:CORTIS_at_Cultwo_Show_in_20250914.png" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>
+
 ## CORTIS dalam satu menit
 - **Boy group beranggotakan lima orang** dari **BigHit Music**, label di balik BTS dan TOMORROW X TOGETHER.
 - **Member:** Martin, James, Juhoon, Seonghyeon, dan Keonho.

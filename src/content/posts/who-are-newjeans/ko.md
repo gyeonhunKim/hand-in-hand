@@ -15,6 +15,8 @@ sources:
 
 **뉴진스**는 2022년 K팝의 소리를 바꿨어요. 센 콘셉트 대신 편하고 아련한 Y2K 감성. 2026년엔 새 앨범이 없었는데도 여전히 전 세계에서 가장 많이 듣는 K팝 가수 중 하나예요.
 
+<figure class="photo"><img src="/photos/cc-grp-newjeans.webp" alt="뉴진스" loading="eager" /><figcaption>뉴진스, 2023. 사진: 티비텐 TV10 / <a href="https://commons.wikimedia.org/wiki/File:NewJeans_230905.jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>
+
 ## 한눈에 보기
 
 | | |
