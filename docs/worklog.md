@@ -61,6 +61,7 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - 'What the subtitles missed' episode posts (need the owner's 3–5 scene notes per episode)
 
 ## Done
+- 12-05 A: Hot in Korea +3 (EN/KO): RESCENE·거제 야호 (YouTube 2026 lists), 두쫀쿠, 이삭토스트 알바 1인칭 영상 (worker anonymous, channel not linked).
 - 2026-12-05 A: Translated posts (ja/id/hu, not English fallbacks) end with a "spotted a translation mistake? tell us in the comments" note (PostPage `.trfix`). Check comments for hu fixes.
 - 2026-12-05 A: Hungarian launched: 30 hu posts, `hu` added to LANGS, links localized, build + link check OK. Admin emails confirmed on in the deploy log.
 - 2026-12-05 A: /admin/ has a "Sign in with the admin Google account" button (signs out, signs in again so the AdminEmails check runs). Deploy log now prints admin emails on/off. Hungarian (hu) prep started: dict/hu.json, extra-ui hu, code branches, first hu posts; NOT enabled yet.
