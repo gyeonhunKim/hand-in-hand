@@ -13,7 +13,7 @@ sources:
   - { title: "The Korea Times: review of BTS's ARIRANG (20 March 2026)", url: "https://www.koreatimes.co.kr/entertainment/bts-arirang/20260320/bts-revisits-roots-swims-forward-on-new-album-arirang" }
 ---
 
-**V** (뷔), real name **Kim Tae-hyung** (김태형), is the BTS member with the deep, warm voice, and the one who gave ARMY their favourite word: **보라해** (*borahae*, "I purple you"). His birthday is coming up on **30 December**, so here's the profile, from a Korean. 💜
+**V** (뷔), real name **Kim Tae-hyung** (김태형), is the BTS member with the deep, warm voice, the one who gave ARMY their favourite word **보라해** (*borahae*, "I purple you"), and a singer whose drama OSTs every Korean knows. His birthday is **30 December**. Here's his story, explained by a Korean. 💜
 
 <figure class="photo"><img src="/photos/cc-star-v.webp" alt="V" loading="eager" /><figcaption>V, 2025. Photo: 티비텐 / <a href="https://commons.wikimedia.org/wiki/File:BTS's_V_20251004_03.jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>
 
@@ -22,32 +22,64 @@ sources:
 | | |
 |---|---|
 | **Name** | Kim Tae-hyung (김태형), stage name V (뷔) |
-| **Born** | 30 December 1995, Daegu (grew up in Geochang) |
+| **Born** | 30 December 1995, Daegu; grew up in Geochang, South Gyeongsang |
 | **Group** | BTS (방탄소년단), BIGHIT MUSIC: vocalist |
 | **Debut** | 13 June 2013 |
 | **Fandom** | ARMY (아미) |
+| **Nicknames** | 태태 (Taetae), 김태형 |
+
+## His story in seven moments
+
+| Year | What happened |
+|---|---|
+| **2013** | Debuts with BTS. He was the "hidden member", revealed to fans last before debut. |
+| **2016** | Acts in the historical drama *Hwarang*, and coins **"borahae"** at a fan meeting. |
+| **2019** | Releases "Winter Bear", a song he wrote himself, for free on SoundCloud. |
+| **2020–21** | Sings two drama OSTs Koreans still play every year: "Sweet Night" and "Christmas Tree". |
+| **2023** | First solo album **Layover**, and joins the tvN show *Jinny's Kitchen*. |
+| **2023–25** | Military service (11 December 2023 to 10 June 2025). |
+| **2026** | Back as seven with BTS's album **ARIRANG** and the world tour. |
+
+<figure class="photo"><img src="/photos/cc-v-2015-stage.webp" alt="V on stage" loading="lazy" /><figcaption>V on stage, 2015. Photo: Taehyung's Moment / <a href="https://commons.wikimedia.org/wiki/File:V_(Kim_Tae-hyung)_performing_at_the_TRB_in_Taipei_01.jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow">CC BY 4.0</a></figcaption></figure>
 
 ## Why "borahae" (I purple you)?
 
-At a 2016 fan meeting, V said purple is the last colour of the rainbow, so it means **"I will trust and love you for a long time."** **보라** (purple) + **사랑해** (I love you) = **보라해**. It's now BTS's colour and their fans' everyday word.
+At a 2016 fan meeting, V said purple is the last colour of the rainbow, so it means **"I will trust and love you for a long time."** **보라** (purple) + **사랑해** (I love you) = **보라해**. Purple became BTS's colour: you'll see it on fan banners, lightsticks and even city landmarks when BTS have big events.
 
-## Solo songs and OSTs
+## Songs: where to start
 
-| Year | Song | Note |
+| Year | Song | Why listen |
 |---|---|---|
-| 2019 | **"Winter Bear"** | Self-written, released free on SoundCloud |
-| 2020 | **"Sweet Night"** | OST of *Itaewon Class* ([filming locations](/posts/itaewon-class-filming-locations/)) |
-| 2021 | **"Christmas Tree"** | OST of *Our Beloved Summer*, a winter favourite |
-| 2023 | ***Layover*** | First solo album: "Slow Dancing", "Love Me Again", "Rainy Days" |
-| 2024 | **"Winter Ahead"** | With Park Hyo-shin; passed **700 million** Spotify streams in 2026 |
+| 2016 | **"Stigma"** | His solo track on BTS's *WINGS* album, full of falsetto. |
+| 2019 | **"Winter Bear"** | Self-written and gentle: the song fans recommend first. |
+| 2020 | **"Sweet Night"** | OST of *Itaewon Class* ([filming locations](/posts/itaewon-class-filming-locations/)). |
+| 2021 | **"Christmas Tree"** | OST of *Our Beloved Summer*; it entered the US Billboard Hot 100. |
+| 2023 | **Layover**: "Slow Dancing", "Love Me Again", "Rainy Days" | Jazz and R&B, made to listen to late at night. |
+| 2024 | **"Winter Ahead"** with Park Hyo-shin | Passed 700 million Spotify streams in 2026 (Outlook India). |
 
-He also acted in the historical drama *Hwarang* (2016).
+<figure class="photo"><img src="/photos/cc-v-2019-bbmas.webp" alt="V" loading="lazy" /><figcaption>V, 2019. Photo: Dispatch / <a href="https://commons.wikimedia.org/wiki/File:V_on_the_Billboard_Music_Awards_red_carpet,_1_May_2019_02.jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0" rel="nofollow">CC BY 3.0</a></figcaption></figure>
+
+## On screen
+
+- **Hwarang** (KBS, 2016): his first drama, a historical youth story.
+- **In the SOOP BTS ver.**: BTS relaxing in the countryside of Gangwon Province. Want to visit the area? [BTS In the SOOP trip guide](/posts/bts-in-the-soop-gangwon-trip/).
+- **Jinny's Kitchen** (tvN, 2023): he worked as the restaurant's intern, and Koreans loved how hard he tried.
 
 ## Military service
 
-V enlisted on **11 December 2023** and served in the Army's military police special duty team. He was discharged on **10 June 2025**, the same day as RM, and BTS came back as seven with **ARIRANG** in March 2026: [what the title means](/posts/bts-arirang-explained/).
+V enlisted on **11 December 2023** and served in the Army's military police special duty team. He was discharged on **10 June 2025**, on the same day as RM; fans watched the two salute together. All seven members finished their service in June 2025, and BTS returned with **ARIRANG** in March 2026: [what the title means](/posts/bts-arirang-explained/).
 
-<figure class="photo"><img src="/photos/cc-grp-bts.webp" alt="BTS" loading="lazy" /><figcaption>BTS, 2022. Photo: Samsung Saudi Arabia / <a href="https://commons.wikimedia.org/wiki/File:BTS_for_Samsung_Galaxy,_2022.jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>
+<figure class="photo"><img src="/photos/cc-v-2025-discharge.webp" alt="RM and V on discharge day" loading="lazy" /><figcaption>RM and V on discharge day, 2025. Photo: K-POPIT 케이팝잇 TV10 / <a href="https://commons.wikimedia.org/wiki/File:BTS_RM_and_V_military_discharge,_10_June_2025_03.png" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0" rel="nofollow">CC BY 3.0</a></figcaption></figure>
+
+## FAQ
+
+**What is V's real name?** Kim Tae-hyung (김태형).
+
+**Why is he called V?** It stands for *Victory*; he chose it before debut.
+
+**How old is V?** He was born on 30 December 1995.
+
+**Is V back from the military?** Yes, since 10 June 2025.
 
 ## Birthday: 30 December
 
@@ -59,4 +91,4 @@ V enlisted on **11 December 2023** and served in the Army's military police spec
 
 More BTS: [Who are BTS](/posts/who-are-bts/) · [Jimin](/posts/who-is-bts-jimin/) · [Jung Kook](/posts/who-is-bts-jungkook/) · [BTS places in Korea](/posts/bts-places-in-korea-army-guide/)
 
-*Facts from official announcements and major outlets (see sources).*
+*Facts from official announcements and major outlets (see sources). Only his work, no rumours or private life.*
