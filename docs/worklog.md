@@ -40,6 +40,7 @@ Whoever picks up lane A next: start here. Owner talks in Korean, wants short ans
   - Lead-actor CC photos (`cc-star-*`, credited) in 11 title reviews (Goblin, CLOY, Business Proposal, Queen of Tears, Lovely Runner, 2521, Tangerines, Train to Busan, Exhuma, Handmaiden, Reply 1988). Other 20 reviews: actor photos being searched on Commons.
   - Jimin and Rosé profiles rewritten in the V/Jennie format (timeline, songs, on screen, FAQ). Jimin 4 photos; Rosé 2 now, 2 more (cc-rose-2022, cc-rose-lisa-2019-amsterdam) marked `PENDING-FIG` in the body until Commons downloads work.
   - who-are-stray-kids enriched (members table with birthdays, timeline, songs, 2027 Europe stadiums, FAQ, 4 photos). Rosé: cc-rose-2022 added; cc-rose-lisa-2019-amsterdam still PENDING-FIG.
+  - New post kpop-agencies-explained (EN+KO): big four agencies, idol system, global groups (NiziU, GIRLSET, &TEAM, KATSEYE, Santos Bravos). Neutral, no business disputes or lawsuits.
 - **Next ideas (not started):**
   - Add a "follow this idol in Korea" box to profiles, linking to `/idol-trips/` and venues.
   - Next profiles: Jimin, Han, Haechan, An Yujin, Mingyu (verify birthdays, sources, lawsuit-safe).

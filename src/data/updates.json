@@ -1,6 +1,9 @@
 {
  "_note": "Reader-facing site updates (newest first). Shown in the footer (latest one) and on /updates/. en + ko required; other languages optional (fall back to en). link = path without language prefix.",
  "items": [
+  {"date": "2026-12-05", "link": "posts/kpop-agencies-explained/",
+   "en": "New: K-pop agencies explained. SM, YG, JYP and HYBE, their styles and groups, and the new global groups from NiziU to KATSEYE.",
+   "ko": "새 글: K-pop 4대 기획사 정리. SM·YG·JYP·하이브의 색깔과 대표 그룹, 니쥬부터 캣츠아이까지 글로벌 그룹 이야기."},
   {"date": "2026-12-05", "link": "posts/who-are-stray-kids/",
    "en": "Stray Kids guide, now with every member's birthday, their story, the songs to start with and the 2027 Europe stadium dates. Jimin and Rosé profiles are bigger too.",
    "ko": "스트레이 키즈 가이드 보강: 멤버 생일, 데뷔부터 지금까지, 추천곡, 2027 유럽 스타디움 일정. 지민·로제 프로필도 풍성해졌어요."},
