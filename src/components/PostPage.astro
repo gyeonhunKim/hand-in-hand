@@ -94,10 +94,11 @@ const nowMs = (process.env.SITE_NOW ? new Date(process.env.SITE_NOW) : new Date(
 const ageDays = Math.max(0, Math.floor((nowMs - lastMod.getTime()) / 86_400_000));
 const ago = lang === 'es' ? (ageDays === 0 ? 'hoy' : `hace ${ageDays} ${ageDays === 1 ? 'día' : 'días'}`) : lang === 'de' ? (ageDays === 0 ? 'heute' : `vor ${ageDays} ${ageDays === 1 ? 'Tag' : 'Tagen'}`) : lang === 'hu' ? (ageDays === 0 ? 'ma' : `${ageDays} napja`) : lang === 'id' ? (ageDays === 0 ? 'hari ini' : `${ageDays} hari lalu`) : lang === 'ja' ? (ageDays === 0 ? '今日' : `${ageDays}日前`) : lang === 'ko' ? (ageDays === 0 ? '오늘' : `${ageDays}일 전`) : (ageDays === 0 ? 'today' : ageDays === 1 ? 'yesterday' : `${ageDays} days ago`);
 const topicHref = d.series === 'idoltrip' ? href(lang, 'idol-trips/') : d.series === 'hot' ? href(lang, 'hot/') : d.series === 'local' ? href(lang, 'local/') : d.series === 'top5' ? href(lang, 'top5/') : d.series === 'europe' ? href(lang, 'from-europe/') : d.category === 'learn' ? href(lang, 'learn/') : d.category === 'dramas' ? href(lang, 'dramas/') : href(lang, `topics/${d.category}/`);
-// Card slides made by tools/make_cards.py --site (public/ig/<slug>/01.jpg …)
-const cardDir = path.join(process.cwd(), 'public', 'ig', slug);
-const cards = fs.existsSync(cardDir) ? fs.readdirSync(cardDir).filter((f) => f.endsWith('.jpg')).sort() : [];
-const cardUrl = (f: string) => `${import.meta.env.BASE_URL}ig/${slug}/${f}`;
+// Card slides made by tools/make_cards.py --site: 600 px WebP per language (public/ig/<slug>/<lang>/01.webp …).
+// Only cards in the language of the text are shown (no English cards on a Japanese page); languages without cards show none.
+const cardDir = path.join(process.cwd(), 'public', 'ig', slug, contentLang);
+const cards = fs.existsSync(cardDir) ? fs.readdirSync(cardDir).filter((f) => f.endsWith('.webp')).sort() : [];
+const cardUrl = (f: string) => `${import.meta.env.BASE_URL}ig/${slug}/${contentLang}/${f}`;
 const areasHere = (lang === 'en' || lang === 'ko') && d.series !== 'europe' ? await postAreas(lang, post) : [];
 const _url = new URL(href(lang, `posts/${slug}/`), Astro.site!).href;
 const crumbs = { '@type': 'BreadcrumbList', itemListElement: [
@@ -124,7 +125,7 @@ const favGroup = [...(idolGroups as any)['boy-groups'], ...(idolGroups as any)['
         <p class="muted dates">
           {tx('Published', '작성')} <time datetime={d.pubDate.toISOString()}>{fmt(d.pubDate)}</time>
           {d.updatedDate && <> · 🔄 {tx('Updated', '업데이트')} <time datetime={d.updatedDate.toISOString()}>{fmt(d.updatedDate)}</time></>}
-          <span data-views hidden> · 👀 <b></b> {lang === 'ko' ? '조회' : 'views'}</span>
+          <span data-views hidden> · 👀 <b></b> {tx('views', '조회')}</span>
           {ageDays <= 14 && <span class="fresh">{lang === 'ko' ? `최신 · ${ago}` : lang === 'ja' ? `新着 · ${ago}` : lang === 'id' ? `Baru · ${ago}` : lang === 'hu' ? `Friss · ${ago}` : lang === 'de' ? `Neu · ${ago}` : lang === 'es' ? `Nuevo · ${ago}` : `Fresh · ${ago}`}</span>}
         </p>
         <button type="button" class="savebtn" data-save data-u={href(lang, `posts/${slug}/`)} data-t={d.title} data-c={d.series === 'europe' ? 'europe' : d.category} data-on={d.category === 'travel' ? tx('🧳 In your trip cart', '🧳 여행 장바구니에 담김') : tx('❤️ Saved', '❤️ 저장됨')} data-off={d.category === 'travel' ? tx('🧳 Add to trip cart', '🧳 여행 장바구니에 담기') : tx('🤍 Save', '🤍 저장하기')} aria-pressed="false">{tx('🤍 Save', '🤍 저장하기')}</button>
@@ -138,51 +139,51 @@ const favGroup = [...(idolGroups as any)['boy-groups'], ...(idolGroups as any)['
     {place && (
       <aside class="where">
         <KoreaMap lang={lang} highlight={slug} small />
-        <p>📍 {lang !== 'ko' ? 'Where it is' : '위치'}: <b>{places.filter((p) => p.slug === slug).map((p) => lang !== 'ko' ? p.en : p.ko).join(' · ')}</b><br />
-        <a href={href(lang, 'topics/travel/')}>{lang !== 'ko' ? 'See all destinations on the map →' : '지도에서 모든 여행지 보기 →'}</a></p>
+        <p>📍 {tx('Where it is', '위치')}: <b>{places.filter((p) => p.slug === slug).map((p) => lang !== 'ko' ? p.en : p.ko).join(' · ')}</b><br />
+        <a href={href(lang, 'topics/travel/')}>{tx('See all destinations on the map →', '지도에서 모든 여행지 보기 →')}</a></p>
       </aside>
     )}
     {toc.length >= 4 && (
-      <nav class="toc" aria-label={lang !== 'ko' ? 'Contents' : '목차'}>
+      <nav class="toc" aria-label={tx('Contents', '목차')}>
         <p>{tx('In this guide', '목차')}</p>
         <ol>{toc.map((h) => <li><a href={`#${h.slug}`}>{h.text.replace(/^\d+[.)]\s*|^\d+\s+(?=\D)/, '')}</a></li>)}</ol>
       </nav>
     )}
     {!d.image && cards.length > 1 && (
-      <section class="cards" aria-label={lang !== 'ko' ? 'Swipe the cards' : '카드로 보기'}>
-        <p class="swipe">{lang !== 'ko' ? '👉 Swipe the cards' : '👉 카드로 넘겨 보기'}</p>
-        <div class="strip">{cards.map((f, i) => <img src={cardUrl(f)} alt={`${d.title} — ${i + 1}/${cards.length}`} width="1080" height="1350" loading={i < 2 ? 'eager' : 'lazy'} />)}</div>
+      <section class="cards" aria-label={tx('Swipe the cards', '카드로 넘겨 보기')}>
+        <p class="swipe">👉 {tx('Swipe the cards', '카드로 넘겨 보기')}</p>
+        <div class="strip">{cards.map((f, i) => <img src={cardUrl(f)} alt={`${d.title} — ${i + 1}/${cards.length}`} width="600" height="750" loading={i < 2 ? 'eager' : 'lazy'} />)}</div>
       </section>
     )}
     {fallback && <p class="fallback">🌐 {NOTE[lang]}</p>}
     {filmKey && (
-      <a class="hubcta top" href={`${href(lang, 'trip-planner/')}?d=${filmKey}`}>🗺️ <span><strong>{lang === 'ko' ? '이 촬영지들로 무료 여행 일정 만들기' : 'Turn these locations into a free trip plan'}</strong><small>{lang === 'ko' ? '하루하루 코스 · 한국어 택시 카드 · 방문 스탬프' : 'Day-by-day route · Korean taxi cards · collect stamps'}</small></span> →</a>
+      <a class="hubcta top" href={`${href(lang, 'trip-planner/')}?d=${filmKey}`}>🗺️ <span><strong>{tx('Turn these locations into a free trip plan', '이 촬영지들로 무료 여행 일정 만들기')}</strong><small>{tx('Day-by-day route · Korean taxi cards · collect stamps', '하루하루 코스 · 한국어 택시 카드 · 방문 스탬프')}</small></span> →</a>
     )}
     {GUIDE_POSTS.includes(slug) && (
-      <a class="guidecta" href={href(lang, 'free/') + '#seoul-guide'}>📥 <span><strong>{lang === 'ko' ? '무료 PDF: K-드라마·K-팝 서울 3일 코스' : 'Free PDF: Seoul in 3 Days for K-Drama & K-Pop Fans'}</strong><small>{lang === 'ko' ? '촬영지 + 소속사 + 공연장 · 시간표 · 한국어 택시 카드' : 'Filming spots + agencies + concert venues · times · Korean taxi cards'}</small></span> →</a>
+      <a class="guidecta" href={href(lang, 'free/') + '#seoul-guide'}>📥 <span><strong>{tx('Free PDF: Seoul in 3 Days for K-Drama & K-Pop Fans', '무료 PDF: K-드라마·K-팝 서울 3일 코스')}</strong><small>{tx('Filming spots + agencies + concert venues · times · Korean taxi cards', '촬영지 + 소속사 + 공연장 · 시간표 · 한국어 택시 카드')}</small></span> →</a>
     )}
     <div class="bodygrid">
       <div class="content" lang={contentLang}><Content /></div>
       <aside class="side"><TopWeek lang={lang} variant="side" /></aside>
     </div>
     {areasHere.length > 0 && (
-      <p class="areachips">📍 {lang === 'ko' ? '이 글의 동네' : 'Neighbourhoods in this guide'}: {areasHere.map((a: any) => <a href={href(lang, `area/${a.slug}/`)}>{lang === 'ko' ? a.ko : a.en}</a>)}</p>
+      <p class="areachips">📍 {tx('Neighbourhoods in this guide', '이 글의 동네')}: {areasHere.map((a: any) => <a href={href(lang, `area/${a.slug}/`)}>{lang === 'ko' ? a.ko : a.en}</a>)}</p>
     )}
     {episodes.length > 1 && (
       <nav class="episodes" aria-label={t.topics.local}>
         <h2>🧭 {t.topics.local}</h2>
         <ol>{episodes.map((e: any) => <li>{postSlug(e.id) === slug ? <b>{e.data.thumb ?? e.data.title}</b> : <a href={href(lang, `posts/${postSlug(e.id)}/`)}>{e.data.thumb ?? e.data.title}</a>}</li>)}</ol>
-        <a class="all" href={href(lang, 'local/')}>{lang === 'ko' ? '시리즈 전체 보기 →' : 'See the whole series →'}</a>
+        <a class="all" href={href(lang, 'local/')}>{tx('See the whole series →', '시리즈 전체 보기 →')}</a>
       </nav>
     )}
     {['idols', 'music'].includes(d.category) && <FanBox lang={lang} slug={slug} live={livePosts} />}
     <TopWeek lang={lang} postOnly />
-    {more[1] && <a class="alsoread" href={href(lang, `posts/${postSlug(more[1].id)}/`)} hidden><small>{lang === 'ko' ? '함께 읽기' : 'Also read'}</small> {more[1].data.title} →</a>}
+    {more[1] && <a class="alsoread" href={href(lang, `posts/${postSlug(more[1].id)}/`)} hidden><small>{tx('Also read', '함께 읽기')}</small> {more[1].data.title} →</a>}
     {more[1] && <script is:inline>(function(){var a=document.querySelector('.alsoread');var hs=document.querySelectorAll('.content h2');if(a&&hs.length>=2){hs[Math.min(2,Math.floor(hs.length/2))].before(a);a.hidden=false}})();</script>}
     {midItems.length > 0 && (
       <aside class="midbook" hidden>
-        <p><b>{lang === 'ko' ? '🧳 이 여행 준비하기' : '🧳 Planning this trip?'}</b> {midItems.map((i: any) => <a href={i.link} target="_blank" rel="sponsored noopener">{i.icon} {lang === 'ko' ? i.ko : i.en}</a>)}</p>
-        <small>{lang === 'ko' ? '광고 · 제휴 링크' : 'Ad · Affiliate links'}</small>
+        <p><b>{tx('🧳 Planning this trip?', '🧳 이 여행 준비하기')}</b> {midItems.map((i: any) => <a href={i.link} target="_blank" rel="sponsored noopener">{i.icon} {lang === 'ko' ? i.ko : i.en}</a>)}</p>
+        <small>{tx('Ad · Affiliate links', '광고 · 제휴 링크')}</small>
       </aside>
     )}
     {midItems.length > 0 && <script is:inline>(function(){var a=document.querySelector('.midbook');var hs=document.querySelectorAll('.content h2');if(a&&hs.length>=3){hs[1].before(a);a.hidden=false}})();</script>}
@@ -191,7 +192,7 @@ const favGroup = [...(idolGroups as any)['boy-groups'], ...(idolGroups as any)['
     <StayBox lang={lang} places={POST_STAYS[slug] ?? []} />
     {more.length > 0 && (
       <section class="readnext">
-        <h2>{lang === 'ko' ? '👉 이어서 읽기' : '👉 Read next'}</h2>
+        <h2>{tx('👉 Read next', '👉 이어서 읽기')}</h2>
         <div class="grid">{more.map((p) => <PostCard lang={lang} post={p} seen={seenImgs} />)}</div>
       </section>
     )}
@@ -199,12 +200,12 @@ const favGroup = [...(idolGroups as any)['boy-groups'], ...(idolGroups as any)['
     {d.category === 'travel' && d.series !== 'europe' && <PlanTrip lang={lang} book={!hasBooking} />}
     {['learn', 'beauty'].includes(d.category) && (
       <aside class="bridge">
-        <p class="bt">{lang !== 'ko' ? '✈️ Thinking of visiting Korea?' : '✈️ 한국 여행도 생각 중이라면'}</p>
+        <p class="bt">{tx('✈️ Thinking of visiting Korea?', '✈️ 한국 여행도 생각 중이라면')}</p>
         <p>
-          <a href={href(lang, 'filming-locations/')}>{lang !== 'ko' ? 'K-drama filming locations' : 'K-드라마 촬영지'}</a> ·
-          <a href={href(lang, 'trip-planner/')}>{lang !== 'ko' ? 'Trip planner' : '여행 플래너'}</a> ·
-          <a href={href(lang, 'festivals/')}>{lang !== 'ko' ? 'Festivals in Korea' : '한국 축제'}</a> ·
-          <a href={href(lang, 'from-europe/') + '#travel'}>{lang !== 'ko' ? 'From Europe' : '유럽에서 한국 가기'}</a>
+          <a href={href(lang, 'filming-locations/')}>{tx('K-drama filming locations', 'K-드라마 촬영지')}</a> ·
+          <a href={href(lang, 'trip-planner/')}>{tx('Trip planner', '여행 플래너')}</a> ·
+          <a href={href(lang, 'festivals/')}>{tx('Festivals in Korea', '한국 축제')}</a> ·
+          <a href={href(lang, 'from-europe/') + '#travel'}>{tx('From Europe', '유럽에서 한국 가기')}</a>
         </p>
       </aside>
     )}
@@ -225,12 +226,12 @@ const favGroup = [...(idolGroups as any)['boy-groups'], ...(idolGroups as any)['
       </section>
     )}
     {filmKey && (
-      <a class="hubcta" href={`${href(lang, 'trip-planner/')}?d=${filmKey}`}>🗺️ <span><strong>{lang === 'ko' ? '이 드라마로 여행 일정 짜기' : 'Plan a trip around this drama'}</strong><small>{lang === 'ko' ? '다른 드라마도 추가하면 하루하루 코스와 한국어 택시 카드가 나와요' : 'Add more dramas and get a day-by-day route with taxi cards in Korean and stamps for every spot you visit'}</small></span> →</a>
+      <a class="hubcta" href={`${href(lang, 'trip-planner/')}?d=${filmKey}`}>🗺️ <span><strong>{tx('Plan a trip around this drama', '이 드라마로 여행 일정 짜기')}</strong><small>{tx('Add more dramas and get a day-by-day route with taxi cards in Korean and stamps for every spot you visit', '다른 드라마도 추가하면 하루하루 코스와 한국어 택시 카드가 나와요')}</small></span> →</a>
     )}
     {['dramas', 'idols', 'music'].includes(d.category) && (
-      <a class="hubcta" href={href(lang, 'filming-locations/')}>🎬 <span><strong>{lang === 'ko' ? 'K-드라마 실제 촬영지 지도' : 'Visit the real K-drama filming locations'}</strong><small>{lang === 'ko' ? '도깨비, 선재 업고 튀어, 눈물의 여왕… 주소와 가는 법' : 'Goblin, Lovely Runner, Queen of Tears… addresses and how to get there'}</small></span> →</a>
+      <a class="hubcta" href={href(lang, 'filming-locations/')}>🎬 <span><strong>{tx('Visit the real K-drama filming locations', 'K-드라마 실제 촬영지 지도')}</strong><small>{tx('Goblin, Lovely Runner, Queen of Tears… addresses and how to get there', '도깨비, 선재 업고 튀어, 눈물의 여왕… 주소와 가는 법')}</small></span> →</a>
     )}
-    <p class="lastmod">🕒 {lang === 'ko' ? '마지막 업데이트' : 'Last updated'}: <time datetime={lastMod.toISOString()}>{fmt(lastMod)}</time> ({ago}). {lang === 'ko' ? '가격, 운영 시간, 교통 정보는 바뀔 수 있으니 방문 전에 한 번 더 확인하세요.' : 'Prices, opening hours and transport can change, so double-check before you go.'}</p>
+    <p class="lastmod">🕒 {tx('Last updated', '마지막 업데이트')}: <time datetime={lastMod.toISOString()}>{fmt(lastMod)}</time> ({ago}). {tx('Prices, opening hours and transport can change, so double-check before you go.', '가격, 운영 시간, 교통 정보는 바뀔 수 있으니 방문 전에 한 번 더 확인하세요.')}</p>
     <ShareBar lang={lang} title={d.title} image={img ?? `${import.meta.env.BASE_URL}covers/${slug}-${contentLang}.jpg`} />
     <Support lang={lang} />
     {lang !== 'en' && lang !== 'ko' && !fallback && (
@@ -247,7 +248,7 @@ const favGroup = [...(idolGroups as any)['boy-groups'], ...(idolGroups as any)['
 
   {more[0] && (
     <a class="nextbar" href={href(lang, `posts/${postSlug(more[0].id)}/`)} hidden>
-      <small>{lang === 'ko' ? '다음 글' : 'Up next'}</small><strong>{more[0].data.title}</strong><span aria-hidden="true">→</span>
+      <small>{tx('Up next', '다음 글')}</small><strong>{more[0].data.title}</strong><span aria-hidden="true">→</span>
       <button type="button" aria-label="close">×</button>
     </a>
   )}
