@@ -67,7 +67,7 @@ Whoever picks up lane A next: start here.
 
 ## In progress
 - A, 2026-12-03 (owner, overnight batch): group posts who-are-txt / who-are-ateez / who-are-le-sserafim / who-are-itzy, jeju-in-winter-guide, how-to-say-happy-birthday / pretty / goodbye / happy-new-year-in-korean, what-does-yuyu-mean, kpop-fandom-names-list, how-to-buy-kpop-concert-tickets-korea, kpop-year-end-award-shows-2026, best-christmas-kdramas, korea-in-january-guide, naver-map-kakao-map-guide, korea-tax-refund-shopping-guide, korea-luggage-storage-delivery, haircut-in-seoul-guide, kbeauty-winter-skincare, christmas-europe-vs-korea, korean-cafe-culture, korean-wedding-guest-guide, korean-winter-street-food.
-- B, 2026-12-03 (owner request): drama review pages: smaller thumbnails (`TitleCard.astro`, `TitlePage.astro`), 'watch next' + trip links on review pages, longer reviews in `src/content/titles/` (published ones first).
+- B, 2026-12-05 (owner ㄱㄱ, A handover item 1): homepage revamp — slogan + 4 big buttons (Idol Locations, K-Drama Locations, K-pop Events, Plan Your Trip), Learn/Europe lower. Files: `src/components/HomePage.astro`, CLAUDE.md (AI image rule). Owner images pending.
 - K-content → trip series (A): K-drama fan trip to Seoul (3 days) left; K-pop 3-day trip + hotel Korean done — A, 2026-12-03.
 - Add `sources` + `updatedDate` to the remaining travel guides without sources (one post at a time, skipping any post another session is editing) — A, 2026-12-03.
 
@@ -83,6 +83,7 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - B idea: Korean-learning posts that end in a trip (e.g. "Korean words from K-drama food scenes → where to eat them in Seoul"), always linking a travel post.
 
 ## Ideas not started (either lane, claim first)
+- Drama review pages: smaller thumbnails + longer reviews (B started 12-03, paused by owner; unverified WIP in B's local `git stash`, not pushed). Low priority per CLAUDE.md.
 - E-book (owner idea, later): "K-Drama & K-Pop Seoul Trip Guide 2027" PDF via Gumroad/Payhip, built from site posts + printable maps; validate with a pre-order page first. Owner: traffic first.
 - Reader Q&A corner ("Ask a Korean"): question form → API → answers as posts. Proposed, not confirmed.
 - 'The groups Koreans are watching after BTS' opinion post
