@@ -1,0 +1,52 @@
+---
+title: "Who Is Stray Kids' Hyunjin (Hwang Hyun-jin)? Profile, Birthday 20 March, Dancing, Painting & SKZ-RECORD"
+description: "Stray Kids' Hyunjin (현진, Hwang Hyun-jin) explained by a Korean: profile, birthday (20 March), his role as main dancer, his art and painting, self-written solo songs on SKZ-RECORD, and Stray Kids songs to start with."
+category: idols
+sticker: cat/party
+pubDate: 2026-12-05T15:00:00Z
+words: ["choeae", "saranghae", "hwaiting"]
+sources:
+  - { title: "Wikipedia: Hyunjin", url: "https://en.wikipedia.org/wiki/Hyunjin" }
+  - { title: "Sportskeeda: Hyunjin drops self-written single 'Long for you' on SKZ-RECORD", url: "https://sportskeeda.com/pop-culture/news-stray-kids-hyunjin-drops-emotional-digital-single-long-you-part-skz-record-series-youtube" }
+  - { title: "Korea Times: After BTS and SEVENTEEN, how will Stray Kids navigate military hiatus?", url: "https://www.koreatimes.co.kr/entertainment/k-pop/20261113/after-bts-and-seventeen-how-will-stray-kids-navigate-military-hiatus" }
+---
+
+**Hyunjin** (현진), real name **Hwang Hyun-jin** (황현진), is Stray Kids' main dancer: long hair flips, big expressions and stage presence that fans call "art". Offstage he paints, and he writes his own solo songs. Here's the profile, from a Korean. ✨
+
+<figure class="photo"><img src="/photos/cc-star-hyunjin.webp" alt="Hyunjin" loading="eager" /><figcaption>Hyunjin, 2024. Photo: 티비텐 / <a href="https://commons.wikimedia.org/wiki/File:Hyunjin_of_Stray_Kids,_December_4,_2024.png" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>
+
+## The quick profile
+
+| | |
+|---|---|
+| **Name** | Hwang Hyun-jin (황현진), stage name Hyunjin (현진) |
+| **Born** | 20 March 2000, Seoul |
+| **Group** | Stray Kids (스트레이 키즈), JYP Entertainment: main dancer, vocalist, rapper |
+| **Debut** | 25 March 2018 |
+| **Fandom** | STAY (스테이) |
+
+## Dancer and painter
+
+Hyunjin leads many of Stray Kids' dance breaks, and his solo performance stages at their concerts are fan favourites. He's also known for **painting**: he often shares his artwork with fans and has spoken about his love of art in interviews.
+
+## Self-written solo songs
+
+Stray Kids release members' own songs through **SKZ-RECORD** on YouTube. Hyunjin's include the ballad **"Long for you"**, which he wrote himself (Sportskeeda). Search "SKZ-RECORD Hyunjin" on Stray Kids' official YouTube channel to hear them all.
+
+<figure class="photo"><img src="/photos/cc-grp-stray-kids.webp" alt="Stray Kids" loading="lazy" /><figcaption>Stray Kids, 2026. Photo: 티비텐 TV10 / <a href="https://commons.wikimedia.org/wiki/File:Stray_Kids_in_2026.png" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/" rel="nofollow">CC BY 4.0</a></figcaption></figure>
+
+## Stray Kids songs to start with
+
+**"God's Menu"**, **"Thunderous"**, **"MANIAC"**, **"S-Class"**, **"LALALALA"** and **"Chk Chk Boom"**: watch the performance videos to see why Hyunjin is called the group's visual dancer. Members are starting military service one after another from late 2026: [who is serving now](/posts/kpop-idols-military-service-now/).
+
+## Birthday: 20 March
+
+| Korean | Romanisation | Meaning |
+|---|---|---|
+| 현진아 생일 축하해! | Hyeonjin-a saengil chukahae! | Happy birthday, Hyunjin! |
+| 스테이 사랑해 | seutei saranghae | STAY, we love you |
+| 현진 파이팅! | Hyeonjin paiting! | Go, Hyunjin! |
+
+More Stray Kids: [Who are Stray Kids](/posts/who-are-stray-kids/) · [Felix](/posts/who-is-stray-kids-felix/) · [K-pop birthday café guide](/posts/kpop-birthday-cafe-guide/)
+
+*Facts from official announcements and major outlets (see sources).*
