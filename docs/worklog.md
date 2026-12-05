@@ -94,6 +94,7 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - 'What the subtitles missed' episode posts (need the owner's 3–5 scene notes per episode)
 
 ## Done
+- A, 2026-12-05: who-is-bts-jimin / blackpink-rose / twice-nayeon (EN+KO, CC photos) — 82927d3
 - A, 2026-12-05: who-are-blackpink / twice / seventeen, who-is-bts-v / blackpink-jennie / blackpink-lisa (EN+KO, CC photos) — de6e64c
 - A, 2026-12-05 (owner): korean-delivery-food-best-menus (EN+KO): chicken big 3 + Cheogajip with brand standard prices (sourced), jokbal/bossam, Yeopgi, ordering tips. Doesn't link korea-food-delivery-guide yet (scheduled 12-07): add a link after it goes live. 1f92f26.
 - A, 2026-12-05 (owner asked for 'controversy, facts only'; steered to safe formats per CLAUDE.md): kpop-idols-military-service-now (official dates only; no service-type reasons, no ATEEZ/rumour items; 'expected back' = usual length, labelled) and kpop-contracts-hiatus-explained (system only, no individual cases). EN+KO. Update the military table every few weeks. 57c67ae.
