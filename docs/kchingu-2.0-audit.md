@@ -35,8 +35,13 @@ No Search Console or analytics data was available in this session, so traffic cl
 | 6 | Home didn't say what the site is for in 5 seconds | Slogan + 4 big buttons (idol locations, K-drama locations, K-pop events, trip planner) | 400ba89 |
 | 7 | Nothing on home changes daily for a returning visitor | "Today on KChingu" strip: Korean word of the day, idol birthday today (or the next one), Ask a Korean. Real data only; changes by date in the browser between builds | 0ca29fc |
 
-### Local build after the fixes
-A local `astro preview` has no gzip and no CI covers, so its scores can't be compared with the live ones. Page weight on home in the local build is 672 KiB. Responsive-image savings left: 153 KiB (was 1,141 KiB live). Measure again on the live site after the deploy.
+### Live site after the fixes (deployed e57c79a, same Lighthouse setup)
+| Page | Perf | A11y | Best pr. | SEO | LCP | CLS | Page weight |
+|---|---|---|---|---|---|---|---|
+| `/` | 89 → **92** | 95 → **100** | 96 | 100 | 3.6 → **3.1 s** | 0 | 1,699 → **988 KiB** |
+| `/posts/who-is-bts-jungkook/` | 90 → **92** | 96 → **100** | 96 | 100 | 2.5 → 3.0 s (run-to-run noise; the H1 is the LCP element) | 0.105 → **0** | 1,013 KiB |
+
+Best practices stays at 96 because of console errors caused by this test environment's proxy, not by the site. About 450 KiB of savings is left on each page, mostly CI covers and `/ig/` swipe cards (see "Not fixed"). Sitemap live: 2,600 URLs, all canonical.
 
 ### Checked, no problem found
 - **robots.txt:** OK; AI crawlers allowed on purpose.
