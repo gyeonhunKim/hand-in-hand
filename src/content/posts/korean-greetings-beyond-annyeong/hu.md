@@ -61,7 +61,7 @@ Az 안녕하세요 mellé egy kis **biccentés vagy enyhe meghajlás** jár, fő
 ## A K-pop köszönés
 Az idolcsapatoknak állandó csapatköszönésük van: a vezető azt mondja, **„둘, 셋!”** (*dul, set!*, kettő, három!), mindenki elmondja a csapat jelmondatát, aztán **„안녕하세요, ___입니다!”** (Sziasztok, mi vagyunk a ___!). A rajongók mindet fújják.
 
-👉 Következő: [Hogy mondod koreaiul, hogy köszönöm](/posts/how-to-say-thank-you-in-korean/) · [Hogy mondod, hogy bocsánat és elnézést](/posts/how-to-say-sorry-in-korean/)
+👉 Következő: [Hogy mondod koreaiul, hogy köszönöm](/hu/posts/how-to-say-thank-you-in-korean/) · [Hogy mondod, hogy bocsánat és elnézést](/hu/posts/how-to-say-sorry-in-korean/)
 
 <div class="kcorner">
 

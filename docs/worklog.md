@@ -16,7 +16,7 @@ Read this file first, every session. It's how A and B avoid stepping on each oth
 
 ## Handover from A (2026-12-04, A's tokens reset at 06:00 on 12-05)
 Whoever picks up lane A next: start here.
-- **Languages.** en + ko + ja + **id (Indonesian, live since 12-04)**.
+- **Languages.** en + ko + ja + **id (Indonesian, live since 12-04)** + **hu (Hungarian, live since 12-05, 30 posts: Korean basics, first trip, K-pop idols, Budapest Korean restaurants, Hungary notes; dict/hu.json + extra-ui hu; place names in Hungarian spelling: Szöul, Puszan, Csedzsu)**. Still English for hu: the same big page dicts as id (Me, Ask, Correct, FromEurope, Vote).
   - id has 30 posts: Korean basics (thank you, sorry, I love you, miss you, birthday, pretty, goodbye, new year, yes/no, good night, congratulations, hangul, honorifics, greetings), first trip (planning guide, budget, best time, apps, T-money/WOWPASS), K-pop (concert etiquette, fandom names, slang 2026) and idols (aespa Winter and Ningning, Jisoo, Jungwon, Ni-ki, Wonhee, Seungkwan, D.O.).
   - Keep adding: seoul-5-day-itinerary, top5-kpop-fandom-culture, korean-slang-chart-2026, who-are-* group posts, then popular travel posts. After adding posts, run `python3 tools/localize_links.py id`: it points links at `/id/posts/…` only when that post exists in id.
   - Menus, home, post page, travel hub, map, learn, topics and booking boxes are in id (`dict/id.json`, `extra-ui.json`). Still English for id: the big page dicts in MePage (`JA` → add `ID`), AskPage (`TJA`), CorrectPage (`TJA`), FromEurope (`LJA`, snaps, `now.json`) and the VotePage inline script.
@@ -61,6 +61,7 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - 'What the subtitles missed' episode posts (need the owner's 3–5 scene notes per episode)
 
 ## Done
+- 2026-12-05 A: Hungarian launched: 30 hu posts, `hu` added to LANGS, links localized, build + link check OK. Admin emails confirmed on in the deploy log.
 - 2026-12-05 A: /admin/ has a "Sign in with the admin Google account" button (signs out, signs in again so the AdminEmails check runs). Deploy log now prints admin emails on/off. Hungarian (hu) prep started: dict/hu.json, extra-ui hu, code branches, first hu posts; NOT enabled yet.
 - 2026-12-04 A: Mobile account panel is now a full-screen sheet (covers header/menu, close button, chat bubble hidden).
 - 2026-12-04 A: Indonesian launched: 30 id posts, `id` added to LANGS, links localized, build + link check OK.

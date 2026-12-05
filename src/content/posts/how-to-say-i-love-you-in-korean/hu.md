@@ -57,7 +57,7 @@ További kifejezések:
 - **Párok:** folyton 사랑해, gyakran becenévvel: **자기야** (*jagiya*, drágám) vagy **오빠** (*oppa*, ahogy egy nő hívja az idősebb barátját). 👉 [Mit jelent valójában az „oppa”](/learn/oppa/)
 - **Család:** az idősebb generációk kevésbé mondták ki hangosan, de ma a szülők és gyerekek sokat mondják, hogy **사랑해** vagy **많이 사랑해**, főleg üzenetben.
 - **Barátok:** közeli barátok félig viccesen mondják, főleg üzenetben.
-- **Rajongók és idolok:** a rajongók azt kiabálják a koncerten, hogy **사랑해요!**; az idolok azt válaszolják, **사랑합니다!**, vagy szívet formálnak a karjukkal. 👉 [K-pop koncert útmutató: rajongói skandálások](/posts/kpop-concert-etiquette-fanchant/)
+- **Rajongók és idolok:** a rajongók azt kiabálják a koncerten, hogy **사랑해요!**; az idolok azt válaszolják, **사랑합니다!**, vagy szívet formálnak a karjukkal. 👉 [K-pop koncert útmutató: rajongói skandálások](/hu/posts/kpop-concert-etiquette-fanchant/)
 - **Ne mondd:** tanárnak, főnöknek vagy idegennek. Az kínos, nem aranyos.
 
 ## Hogyan írják üzenetben a koreaiak

@@ -49,13 +49,13 @@ Egy tömött szöuli metrón egy halk **잠시만요**-ra elengednek leszállni.
 - Barátok közt: **괜찮아\~** vagy **됐어** (hagyjuk).
 
 ## A meghajlás
-Egy rövid biccentés vagy kis meghajlás a 죄송합니다 mellé őszintévé teszi. Nagyobb hibánál mélyebb meghajlás. Tömegben véletlenül meglöksz valakit? A legtöbb koreai nem szól semmit, és ez nem udvariatlanság: zsúfolt város. Bővebben a meghajlásról 👉 [koreai köszönések](/posts/korean-greetings-beyond-annyeong/) · [gesztusok](/posts/korean-finger-heart-and-gestures/)
+Egy rövid biccentés vagy kis meghajlás a 죄송합니다 mellé őszintévé teszi. Nagyobb hibánál mélyebb meghajlás. Tömegben véletlenül meglöksz valakit? A legtöbb koreai nem szól semmit, és ez nem udvariatlanság: zsúfolt város. Bővebben a meghajlásról 👉 [koreai köszönések](/hu/posts/korean-greetings-beyond-annyeong/) · [gesztusok](/posts/korean-finger-heart-and-gestures/)
 
 ## Gyakori utazási hibák, amikért bocsánatot kérnél
 A mozgólépcső bal oldalán állsz, hangosan beszélsz a metrón, leülsz a rózsaszín kismamaülésre… itt a lista, hogy ne kelljen bocsánatot kérni 👉 [koreai utazási hibák](/posts/korea-travel-mistakes/) · közlekedés 👉 [közlekedés Koreában](/posts/getting-around-korea/)
 
 ## A következő kifejezések
-👉 [Hogy mondod koreaiul, hogy köszönöm](/posts/how-to-say-thank-you-in-korean/) · [éttermi kifejezések](/posts/top5-korean-restaurant-phrases/) · [koreai kifejezések szállodába](/posts/korean-phrases-for-hotels/)
+👉 [Hogy mondod koreaiul, hogy köszönöm](/hu/posts/how-to-say-thank-you-in-korean/) · [éttermi kifejezések](/posts/top5-korean-restaurant-phrases/) · [koreai kifejezések szállodába](/posts/korean-phrases-for-hotels/)
 
 <div class="kcorner">
 

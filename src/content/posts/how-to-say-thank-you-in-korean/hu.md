@@ -62,10 +62,10 @@ További éttermi és bolti kifejezések 👉 [éttermi kifejezések](/posts/top
 - **땡큐** (*tenkju*) = „thank you” konglishül, játékosan 👉 [konglish szavak](/posts/top5-konglish-words/)
 
 ## Írd le hangullal
-A 감사합니다 egyszerű blokkokból áll: 감 + 사 + 합 + 니 + 다. Tanuld meg a betűket 30 perc alatt, és minden cégtáblán el tudod olvasni 👉 [Tanuld meg a hangult](/posts/learn-hangul-30-minutes/)
+A 감사합니다 egyszerű blokkokból áll: 감 + 사 + 합 + 니 + 다. Tanuld meg a betűket 30 perc alatt, és minden cégtáblán el tudod olvasni 👉 [Tanuld meg a hangult](/hu/posts/learn-hangul-30-minutes/)
 
 ## A következő kifejezések
-👉 [Hogy mondod koreaiul, hogy bocsánat](/posts/how-to-say-sorry-in-korean/) · [Koreai köszönések az annyeongon túl](/posts/korean-greetings-beyond-annyeong/) · [Hogy mondod, hogy szeretlek](/posts/how-to-say-i-love-you-in-korean/)
+👉 [Hogy mondod koreaiul, hogy bocsánat](/hu/posts/how-to-say-sorry-in-korean/) · [Koreai köszönések az annyeongon túl](/hu/posts/korean-greetings-beyond-annyeong/) · [Hogy mondod, hogy szeretlek](/hu/posts/how-to-say-i-love-you-in-korean/)
 
 <div class="kcorner">
 

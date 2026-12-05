@@ -43,5 +43,5 @@ A rajongók kávézókat bérelnek ki **születésnapi kávézónak (생일카�
 
 ## Kapcsolódó
 
-- [Hogy mondod koreaiul, hogy szeretlek](/posts/how-to-say-i-love-you-in-korean/) · [Hogy mondod, hogy köszönöm](/posts/how-to-say-thank-you-in-korean/)
+- [Hogy mondod koreaiul, hogy szeretlek](/hu/posts/how-to-say-i-love-you-in-korean/) · [Hogy mondod, hogy köszönöm](/hu/posts/how-to-say-thank-you-in-korean/)
 - [A koreai életkor magyarázata](/posts/korean-age-explained/)

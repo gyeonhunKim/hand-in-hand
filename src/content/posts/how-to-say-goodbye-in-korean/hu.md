@@ -40,5 +40,5 @@ A koreaiak gyakran így fejezik be a hívást: **네, 들어가세요**, vagy **
 
 ## Kapcsolódó
 
-- [Koreai köszönések az annyeongon túl](/posts/korean-greetings-beyond-annyeong/) · [Hogy mondod, hogy jó éjszakát](/posts/how-to-say-good-night-in-korean/)
-- [Koreai megszólítások: oppa, unnie, -ssi](/posts/korean-honorifics-oppa-unnie-ssi/)
+- [Koreai köszönések az annyeongon túl](/hu/posts/korean-greetings-beyond-annyeong/) · [Hogy mondod, hogy jó éjszakát](/hu/posts/how-to-say-good-night-in-korean/)
+- [Koreai megszólítások: oppa, unnie, -ssi](/hu/posts/korean-honorifics-oppa-unnie-ssi/)
