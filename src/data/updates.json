@@ -1,6 +1,9 @@
 {
  "_note": "Reader-facing site updates (newest first). Shown in the footer (latest one) and on /updates/. en + ko required; other languages optional (fall back to en). link = path without language prefix.",
  "items": [
+  {"date": "2026-12-05", "link": "posts/kpop-idols-military-service-now/",
+   "en": "New: which K-pop idols are in the military right now (official dates only), and K-pop contracts explained: the 7-year contract, hiatus, disputes and protest trucks.",
+   "ko": "새 글: 지금 군 복무 중인 K-pop 아이돌(공식 날짜만), 그리고 K-pop 계약 쉽게 정리: 7년 계약, 활동 중단, 분쟁, 트럭 시위."},
   {"date": "2026-12-05", "link": "",
    "en": "Post pages are cleaner: the article starts right after the title, and related posts, booking links and save/share buttons now wait for you at the end.",
    "ko": "글 페이지가 더 깔끔해졌어요. 제목 바로 아래에서 본문이 시작되고, 관련 글·예약 링크·저장/공유 버튼은 글 끝에 모았어요.",

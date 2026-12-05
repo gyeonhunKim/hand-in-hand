@@ -1,0 +1,83 @@
+---
+title: "K-pop Idols in the Military Right Now (December 2026): Who's Serving and When They're Back"
+description: "Which K-pop idols are doing military service in December 2026, and when are they expected back? SEVENTEEN, NCT and Stray Kids, with dates only as their agencies announced them, plus who has already returned."
+category: idols
+sticker: hanguk
+thumb: "K-pop · 군대 2026"
+pubDate: 2026-12-05T12:30:00Z
+words: [comeback, maknae]
+sources:
+  - { title: "NME: SEVENTEEN's Hoshi and Woozi military enlistment dates announced (July 2025)", url: "https://www.nme.com/news/music/seventeen-hoshis-and-woozis-military-enlistment-dates-announced-3876753" }
+  - { title: "Gulf News: SEVENTEEN's Wonwoo to begin military service in April (2025)", url: "https://gulfnews.com/entertainment/seventeens-wonwoos-military-service-to-begin-in-april-emotional-carats-send-support-the-sooner-he-goes-1.500052625" }
+  - { title: "allkpop: SEVENTEEN's Jeonghan discharged, first member to complete duty (June 2026)", url: "https://www.allkpop.com/article/2026/06/seventeens-jeonghan-discharged-from-military-service-becomes-groups-first-member-to-complete-duty" }
+  - { title: "Weverse (official): SEVENTEEN DK and VERNON military service notice", url: "https://weverse.io/seventeen/notice/37869" }
+  - { title: "Soompi: SEVENTEEN's DK and Vernon announce military enlistment dates", url: "https://www.soompi.com/article/1857642wpp/seventeens-dk-and-vernon-announce-military-enlistment-dates" }
+  - { title: "Sports Kyunghyang: Seungkwan and Dino to enlist on October 26; Mingyu to perform alternative service", url: "https://sports.khan.co.kr/en/article/202608101049017" }
+  - { title: "Korea Herald: NCT's Doyoung and Jungwoo enlist (December 2025)", url: "https://www.koreaherald.com/article/10632698" }
+  - { title: "Sports Kyunghyang: NCT's Jaehyun discharged (3 May 2026)", url: "https://sports.khan.co.kr/en/article/202605030959007/" }
+  - { title: "Soompi: Stray Kids' Lee Know announces plans for military enlistment (November 2026)", url: "https://www.soompi.com/article/1884471wpp/stray-kids-lee-know-announces-plans-for-military-enlistment" }
+  - { title: "Korea Times: After BTS and SEVENTEEN, how will Stray Kids navigate military hiatus?", url: "https://www.koreatimes.co.kr/entertainment/k-pop/20261113/after-bts-and-seventeen-how-will-stray-kids-navigate-military-hiatus" }
+  - { title: "Military Manpower Administration (official, English)", url: "https://www.mma.go.kr/eng/" }
+---
+
+"Wait, where is he?" If your bias has quietly disappeared from group content, there's a good chance he's doing **military service**, which almost every Korean man has to do. Here is who is serving right now, as of **5 December 2026**, using only what agencies have officially announced. 🎖️
+
+**How to read this page:** enlistment dates are the official ones. "Expected back" is the usual length of that kind of service, not an official date: agencies announce the exact day closer to the time, so check their notices before you plan anything.
+
+## Military service in 30 seconds
+
+Korean men usually serve **18 months** in the Army (a little longer in the Navy and Air Force, and about **21 months** for social service). Idols can postpone it until around 30, which is why whole groups now enlist in a row. For the full background, including the 2020 law and how BTS did it, read [BTS and military service explained](/posts/bts-military-service-explained/).
+
+## SEVENTEEN: most members serving
+
+SEVENTEEN have the most members away at once. In order of enlistment:
+
+| Member | Started | Expected back |
+|---|---|---|
+| **Jeonghan** | 26 Sep 2024 | ✅ Back: finished on 25 June 2026 |
+| **Wonwoo** | 3 Apr 2025 | Pledis will announce |
+| **Woozi** | 15 Sep 2025 (Army, active duty) | around March 2027 |
+| **Hoshi** | 16 Sep 2025 (Army, active duty) | around March 2027 |
+| **Vernon** | 20 Aug 2026 | Pledis will announce |
+| **DK** | 8 Sep 2026 (Army, active duty) | around March 2028 |
+| **Mingyu** | 10 Sep 2026 | around mid-2028 ([more](/posts/seventeen-mingyu-military-service/)) |
+| **Seungkwan** | 26 Oct 2026 (Army band) | around April 2028 |
+| **Dino** | 26 Oct 2026 (Army band) | around April 2028 |
+
+Pledis asked fans **not to go** to enlistment ceremonies or service sites. Members who are serving don't take part in group activities, but pre-recorded content keeps coming. Want to know Hoshi better while you wait? Read [who is SEVENTEEN's Hoshi](/posts/who-is-seventeen-hoshi/).
+
+## NCT: two members serving
+
+| Member | Started | Expected back |
+|---|---|---|
+| **Taeyong** | 2024 | ✅ Back (first NCT member to finish) |
+| **Jaehyun** | 4 Nov 2024 (Army band) | ✅ Back: discharged on 3 May 2026 |
+| **Doyoung** | 8 Dec 2025 (Army, active duty) | around June 2027 |
+| **Jungwoo** | 8 Dec 2025 (Army band) | around June 2027 |
+
+SM Entertainment announced both December 2025 enlistments on the same day, and the two went to basic training together.
+
+## Stray Kids: the first member goes in 2027
+
+JYP Entertainment announced on **5 November 2026** that **Lee Know** will start his mandatory service in the **first quarter of 2027**. He is the first Stray Kids member to enlist. The exact date and type of service haven't been announced yet, and he won't be on tour stops after his enlistment date. Stray Kids fans: here's [who Felix is](/posts/who-is-stray-kids-felix/), from a Korean.
+
+## BTS: everyone is back
+
+All seven BTS members finished their service by **June 2025**. The whole story (with dates for each member) is in [BTS and military service explained](/posts/bts-military-service-explained/).
+
+## How fans wait (the kind way)
+
+- **Don't go to the base.** Agencies ask fans to stay away from enlistment days and service sites, for safety and the soldiers' privacy.
+- **Write letters** through official channels when they open, or post support messages on the fan platform.
+- **Stream the pre-recorded content.** Agencies usually prepare songs and videos so the member stays with fans.
+- **Count down with real dates only.** A "discharge date" you see on social media is often a guess. Wait for the agency.
+
+## FAQ
+
+**Do all K-pop idols have to serve?** Almost every Korean man does. Foreign nationals (for example members who hold another citizenship only) are not subject to Korean conscription.
+
+**Can idols still release music while serving?** Not as active work, but songs and videos recorded before enlistment can come out.
+
+**Why don't we know the exact discharge date?** Service length can change slightly (for example with leave), so agencies confirm the date close to the time.
+
+*This page only lists dates that agencies or major outlets reported. If something changes, we update it. Spotted an error? Tell us in the comments.*
