@@ -1,0 +1,110 @@
+---
+// /kpop-korea-now/: K-pop happening in Korea for travellers. Window: last 7 days + next 14 days.
+// Data: src/data/kpop-korea-live.json (+ Korean dates from concerts.json). Filtered at build and again in the browser,
+// so the page stays right between deploys (the site rebuilds every 3 h).
+import Base from '../layouts/Base.astro';
+import { href, locale, type Lang } from '../i18n/ui';
+import { mk } from '../i18n/tr';
+import live from '../data/kpop-korea-live.json';
+import concertData from '../data/concerts.json';
+interface Props { lang: Lang }
+const { lang } = Astro.props; const tx = mk(lang); const ko = lang === 'ko';
+const DAY = 86400e3;
+const now = process.env.SITE_NOW ? new Date(process.env.SITE_NOW) : new Date();
+const iso = (t: number) => new Date(t).toISOString().slice(0, 10);
+const todayT = Date.parse(iso(now.getTime() + 9 * 3600e3));
+const today = iso(todayT);
+const from = iso(todayT - 7 * DAY), until = iso(todayT + 45 * DAY); // render a bit more; the browser hides beyond +14
+type Ev = { type: string; start: string; end: string; who: string; what: string; place?: string; area?: string; source?: string; post?: string };
+const events: Ev[] = (live.events as any[]).map((e) => ({ type: e.type, start: e.start, end: e.end || e.start, who: e.who, what: ko ? e.ko : tx(e.en, e.ko), place: e.place, area: e.area, source: e.source, post: e.post }));
+const seenKey = new Set(events.map((e) => `${e.who.toLowerCase()}|${e.start}`));
+for (const c of concertData.concerts as any[]) {
+  if (c.country !== 'KR' || seenKey.has(`${c.artist.toLowerCase()}|${c.start}`)) continue;
+  events.push({ type: 'concert', start: c.start, end: c.end, who: c.artist, what: c.tour || tx('Concert', '콘서트'), place: c.venue, area: c.city, source: c.source, post: c.post });
+}
+const birthdays: Ev[] = [];
+const y = Number(today.slice(0, 4));
+for (const b of live.birthdays as any[]) for (const yr of [y - 1, y, y + 1]) {
+  const d = `${yr}-${b.d}`;
+  if (d >= from && d <= until) birthdays.push({ type: 'birthday', start: d, end: d, who: ko ? `${b.ko} (${b.group})` : `${b.name} (${b.group})`, what: tx(`Birthday: look for birthday cafés around this day`, `생일: 이날 전후로 생일카페를 찾아보세요`), post: b.post });
+}
+const all = [...events.filter((e) => e.end >= from && e.start <= until), ...birthdays].sort((a, b) => a.start.localeCompare(b.start) || a.who.localeCompare(b.who));
+const ICON: Record<string, string> = { concert: '🎤', fanmeet: '💜', award: '🏆', popup: '🛍️', release: '💿', festival: '🎪', birthday: '🎂' };
+const LABEL: Record<string, string> = { concert: tx('Concert', '콘서트'), fanmeet: tx('Fan meeting', '팬미팅'), award: tx('Awards / music show', '시상식·음악 방송'), popup: tx('Pop-up store', '팝업 스토어'), release: tx('New release', '신곡·앨범'), festival: tx('Festival', '페스티벌'), birthday: tx('Birthday', '생일') };
+const loc = locale(lang);
+const fmtDay = (d: string) => new Date(d + 'T00:00:00Z').toLocaleDateString(loc, { weekday: 'short', day: 'numeric', month: 'short', timeZone: 'UTC' });
+const fmtRange = (a: string, b: string) => a === b ? fmtDay(a) : `${fmtDay(a)} – ${fmtDay(b)}`;
+const title = tx('K-pop in Korea Right Now: Concerts, Birthday Cafés & Pop-ups (Last 7 Days + Next 2 Weeks)', '지금 한국 K-pop: 콘서트, 생일카페, 팝업 (지난 1주 + 앞으로 2주)');
+const lead = tx('Coming to Korea soon? Here is what is happening in K-pop while you are here: concerts, fan meetings, pop-up stores, award shows and idol birthdays (birthday cafés!). Updated twice a week, from official notices and major media.', '곧 한국에 오는 외국인 친구에게 보여 주세요. 지금 한국에서 열리는 콘서트, 팬미팅, 팝업 스토어, 시상식, 아이돌 생일(생일카페)을 모았어요. 공식 공지와 주요 언론 기준으로 일주일에 두 번 업데이트해요.');
+const jsonLd = { '@context': 'https://schema.org', '@type': 'ItemList', name: title, itemListElement: all.filter((e) => e.type === 'concert' || e.type === 'fanmeet').map((e, i) => ({ '@type': 'ListItem', position: i + 1, item: {
+  '@type': 'MusicEvent', name: `${e.who} – ${e.what}`, startDate: e.start, endDate: e.end, eventStatus: 'https://schema.org/EventScheduled', eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
+  performer: { '@type': 'MusicGroup', name: e.who }, location: { '@type': 'Place', name: e.place || e.area || 'Seoul', address: { '@type': 'PostalAddress', addressLocality: e.area || 'Seoul', addressCountry: 'KR' } } } })) };
+---
+<Base lang={lang} title={title} description={lead} altPath="kpop-korea-now/" jsonLd={jsonLd}>
+  <section class="khero">
+    <p class="live"><span class="dot"></span> {tx('Live list', '실시간 정리')} · {tx('Updated', '업데이트')} {live.updated}</p>
+    <h1>{title}</h1>
+    <p>{lead}</p>
+  </section>
+  <section class="klist" data-today={today}>
+    <h2>{tx('Now & the next 2 weeks', '지금부터 2주')}</h2>
+    <ul class="up">{all.map((e) => (
+      <li data-s={e.start} data-e={e.end} data-t={e.type}>
+        <span class="d">{fmtRange(e.start, e.end)}</span>
+        <span class="w"><span class="tag">{ICON[e.type]} {LABEL[e.type]}</span><b>{e.who}</b><span class="what">{e.what}</span>{(e.place || e.area) && <span class="p">📍 {[e.place, e.area].filter(Boolean).join(' · ')}</span>}</span>
+        <span class="l">{e.post ? <a href={href(lang, `posts/${e.post}/`)}>{tx('Guide', '가이드')} →</a> : e.source ? <a href={e.source} rel="nofollow noopener" target="_blank">{tx('Source', '출처')} ↗</a> : null}</span>
+      </li>
+    ))}</ul>
+    <p class="empty" hidden>{tx('Nothing listed for these dates yet. Check back soon.', '아직 등록된 일정이 없어요. 곧 업데이트할게요.')}</p>
+    <details class="past">
+      <summary>{tx('Last 7 days', '지난 7일')}</summary>
+      <ul class="was"></ul>
+    </details>
+  </section>
+  <section class="ktips">
+    <h2>{tx('How to use this in Korea', '한국에서 이렇게 활용하세요')}</h2>
+    <ul>
+      <li><b>{tx('Birthday cafés', '생일카페')}:</b> {tx('fans decorate cafés for an idol\'s birthday, usually for a few days around the date. Search the member\'s name + 생일카페 on X or Instagram.', '아이돌 생일 전후 며칠 동안 팬들이 카페를 꾸며요. X나 인스타그램에서 "멤버 이름 + 생일카페"로 검색하세요.')} <a href={href(lang, 'posts/kpop-birthday-cafe-guide/')}>{tx('Birthday café guide →', '생일카페 가이드 →')}</a></li>
+      <li><b>{tx('Concerts', '콘서트')}:</b> {tx('even without a ticket, the merch booths and photo zones outside the venue are fun on show days.', '티켓이 없어도 공연 당일 공연장 앞 굿즈 부스와 포토존은 구경할 만해요.')} <a href={href(lang, 'posts/seoul-kpop-concert-venues-where-to-stay/')}>{tx('Seoul venues & hotels →', '서울 공연장과 숙소 →')}</a></li>
+      <li><b>{tx('Pop-ups', '팝업')}:</b> {tx('popular pop-up stores often need a booking (Naver) or a long queue. Go on a weekday morning.', '인기 팝업은 네이버 예약이나 긴 대기가 필요할 때가 많아요. 평일 오전이 좋아요.')}</li>
+    </ul>
+    <p class="more"><a href={href(lang, 'concerts/')}>{tx('🎤 All K-pop concerts worldwide →', '🎤 전 세계 K-pop 콘서트 →')}</a> · <a href={href(lang, 'posts/how-to-buy-kpop-concert-tickets-korea/')}>{tx('How to buy tickets →', '티켓 예매법 →')}</a></p>
+    <p class="note">{tx('Only official notices and major media. Dates and places can change: always check the official notice before you go.', '공식 공지와 주요 언론으로 확인된 일정만 넣어요. 일정과 장소는 바뀔 수 있으니 가기 전에 공식 공지를 꼭 확인하세요.')}</p>
+  </section>
+</Base>
+<script>
+  // Keep the window right between deploys: last 7 days go under "Last 7 days", beyond +14 days is hidden.
+  const box = document.querySelector<HTMLElement>('.klist');
+  if (box) {
+    const kst = (off: number) => new Date(Date.now() + 9 * 3600e3 + off * 86400e3).toISOString().slice(0, 10);
+    const today = kst(0), from = kst(-7), to = kst(14);
+    const was = box.querySelector('.was')!;
+    box.querySelectorAll<HTMLElement>('.up li').forEach((li) => {
+      const s = li.dataset.s!, e = li.dataset.e!;
+      if (e < from || s > to) li.remove();
+      else if (e < today) was.appendChild(li);
+    });
+    (box.querySelector('.empty') as HTMLElement).hidden = !!box.querySelector('.up li');
+    (box.querySelector('.past') as HTMLElement).hidden = !was.querySelector('li');
+    box.querySelectorAll<HTMLElement>('.up li').forEach((li) => { if (li.dataset.s! <= today) li.classList.add('now'); });
+  }
+</script>
+<style>
+  .khero { margin:28px 0 8px; padding:0 0 16px; border-bottom:1px solid var(--line); }
+  .khero h1 { margin:4px 0 8px; } .khero p { margin:0; color:var(--muted); max-width:740px; }
+  .live { font-weight:700; font-size:.85rem; color:var(--accent) !important; display:flex; align-items:center; gap:6px; }
+  .dot { width:8px; height:8px; border-radius:50%; background:#e5484d; animation: pulse 1.6s infinite; }
+  @keyframes pulse { 50% { opacity:.3; } }
+  .klist, .ktips { margin:24px 0; } .klist h2, .ktips h2 { font-size:1.2rem; margin:0 0 10px; }
+  .klist ul { list-style:none; margin:0; padding:0; border:1px solid var(--line); border-radius:14px; background:#fff; overflow:hidden; }
+  .klist li { display:grid; grid-template-columns: 150px 1fr auto; gap:12px; align-items:start; padding:12px 14px; border-top:1px solid var(--line); }
+  .klist li:first-child { border-top:0; }
+  .klist li.now { background: color-mix(in srgb, var(--accent) 6%, #fff); }
+  .d { font-weight:700; font-size:.9rem; } .w { display:flex; flex-direction:column; gap:2px; }
+  .tag { font-size:.78rem; color:var(--muted); font-weight:600; } .what { font-size:.92rem; } .p { font-size:.85rem; color:var(--muted); }
+  .l a { font-weight:700; font-size:.88rem; color:var(--accent); text-decoration:none; white-space:nowrap; }
+  .past { margin-top:14px; } .past summary { cursor:pointer; font-weight:700; color:var(--muted); margin-bottom:8px; }
+  .ktips ul { padding-left:1.1rem; } .ktips li { margin:6px 0; }
+  .more a { font-weight:700; } .note, .empty { color:var(--muted); font-size:.85rem; }
+  @media (max-width: 560px) { .klist li { grid-template-columns: 1fr auto; } .klist .d { grid-column: 1 / -1; } }
+</style>

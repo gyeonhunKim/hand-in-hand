@@ -16,7 +16,7 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
 <Base lang={lang} title={title} description={lead} altPath={path}>
   <section class={`thero ${topic}`}>
     <div><h1><img class="sti" src={`/stickers/v2/${sticker}.webp`} alt="" width="48" height="48" />{title}</h1><p>{lead}</p>
-      {topic === 'kpop' && <p class="chub"><a href={href(lang, 'concerts/')}>🎤 {tx('K-pop concerts: schedules, tickets, venues & hotels →', 'K-pop 콘서트: 일정, 예매, 공연장, 숙소 →')}</a></p>}</div>
+      {topic === 'kpop' && <p class="chub"><a href={href(lang, 'concerts/')}>🎤 {tx('K-pop concerts: schedules, tickets, venues & hotels →', 'K-pop 콘서트: 일정, 예매, 공연장, 숙소 →')}</a> · <a href={href(lang, 'kpop-korea-now/')}>🔴 {tx('K-pop in Korea right now →', '지금 한국 K-pop →')}</a></p>}</div>
   </section>
   {posts.length
     ? <div class="grid">{posts.map((p) => <PostCard lang={lang} post={p} seen={seenImgs} />)}</div>

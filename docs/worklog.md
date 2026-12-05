@@ -226,3 +226,4 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - 2026-12-05 A: New post no-prepare-most-watched-episodes (차쥐뿔 TOP 7 by views + title puns); explainer links to it + S4 Ningning info.
 - 2026-12-05 A: New post spotify-wrapped-2026-kpop-artists (top 20, clean layout: no boxes, links at end).
 - 2026-12-05 A: Owner's Indonesia note (Cikarang, 1 year, 2021 BTS Meal) in halal guide id/en/ko + SEA concerts id. New frontmatter handEdited: true = translator never overwrites that file.
+- 2026-12-05 A: New /kpop-korea-now/ (all langs): Korea K-pop events + birthdays, window -7/+14 days (build + browser filter), auto-updated Mon/Thu (korea-live.yml). Links in footer, /concerts/, K-pop topic.

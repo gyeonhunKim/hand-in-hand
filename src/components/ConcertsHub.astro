@@ -43,6 +43,7 @@ const REGIONS = [['all', tx('All', '전체')], ['kr', tx('Korea', '한국')], ['
     <h1>🎤 {title}</h1>
     <p>{lead}</p>
     <a class="cta" href={href(lang, 'posts/kpop-concerts-seoul-2027-schedule/')}>{tx('Seoul concert schedule 2027 →', '2027 서울 콘서트 일정 보기 →')}</a>
+    <a class="cta alt" href={href(lang, 'kpop-korea-now/')}>{tx('🔴 In Korea soon? What\'s on now →', '🔴 지금 한국에서 열리는 K-pop →')}</a>
   </section>
   <section class="csec cal" id="calendar">
     <h2>🗓️ {tx('Upcoming K-pop concerts worldwide', '다가오는 K-pop 콘서트 (전 세계)')}</h2>
@@ -85,6 +86,7 @@ const REGIONS = [['all', tx('All', '전체')], ['kr', tx('Korea', '한국')], ['
 <style>
   .chero { margin:28px 0 8px; padding:0 0 18px; border-bottom:1px solid var(--line); }
   .chero h1 { margin:0 0 6px; } .chero p { margin:0 0 14px; color:var(--muted); font-size:1.05rem; max-width:720px; }
+  .cta.alt { background:#fff; color:var(--accent); border:1px solid var(--accent); margin-left:8px; }
   .cta { display:inline-block; background:var(--accent); color:#fff; padding:10px 16px; border-radius:999px; font-weight:700; text-decoration:none; }
   .csec { margin:28px 0; } .csec h2 { margin:0 0 12px; font-size:1.25rem; }
   .chips { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 14px; }

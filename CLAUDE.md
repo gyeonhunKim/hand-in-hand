@@ -8,6 +8,7 @@ Korea travel site for foreigners, EN + KO. Core: **K-drama filming locations**, 
 - Deploy: push to `main` → GitHub Actions → Hetzner (Caddy). API: `api/KChingu.Api` (.NET, SQLite: comments, reactions, stats).
 - CI generates `public/covers`, `public/pins` (gitignored): `tools/make_covers.py`, `tools/keyart.py` (title art: `title-<slug>.jpg` EN-first, `-ko.jpg` KO-first; use `localCover()`).
 - Data: `src/data/filming.json` (filming guides → hub, map, planner), `local-picks.json` (eat/buy), `stays.json` + `src/lib/stays.ts` (hotel links), `post-deals.json` (Klook etc.), `kto-credits.json` (photo credits).
+- K-pop in Korea now: `/kpop-korea-now/` (last 7 days + next 14) from `src/data/kpop-korea-live.json` + KR rows of `concerts.json`; updated Mon/Thu by `tools/update_korea_live.py` (korea-live.yml).
 - Festivals: `/festivals/` from KTO TourAPI via `tools/fetch_festivals.py` (CI secrets `TOURAPI_KEY` (KO) and `TOURAPI_EN_KEY` (EN)). Festival photos are mostly KOGL **Type 3** (no changes): show only inside an opened card, scaled, never cropped or used as thumbnails, credited with their type.
 - Pages: `/filming-locations/`, `/trip-planner/`, `/seoul|busan|jeju/`, `/from-europe/`, `/admin/` (token).
 
