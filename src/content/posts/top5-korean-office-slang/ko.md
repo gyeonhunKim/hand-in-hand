@@ -1,10 +1,11 @@
 ---
-title: "외국인 친구에게 알려 주는 한국 직장인 슬랭 TOP 5: 칼퇴, 야근, 회식, 월급루팡, 불금"
-description: "오피스 드라마가 두 배로 재밌어지는 직장인 단어 다섯 개."
+title: "외국인 친구에게 알려 주는 한국 직장인 슬랭: 칼퇴, 야근, 회식, 월급루팡, 불금 + 직급, 회사 인사말"
+description: "오피스 드라마가 두 배로 재밌어지는 직장인 단어 20개, 대리·과장·부장 직급, 회사에서 쓰는 인사말까지."
 category: learn
 series: top5
 sticker: tower
 pubDate: 2026-12-01T05:00:00Z
+updatedDate: 2026-12-05T12:30:00Z
 words: ["kaltoe", "yageun", "hoesik", "wolgeup-rupang", "bulgeum"]
 ---
 
@@ -30,6 +31,19 @@ K-드라마는 사내 연애를 사랑하고, 한국 직장인들은 그들만�
 **불타는 금요일**의 줄임말. 한 주가 끝났고, 밤은 이제 시작!
 
 > 불금인데 뭐 해?
+
+## 더 알려 줄 직장인 단어
+월요병, 점메추, 반차·연차, 워라밸, 칼답, 꼰대, 사수·부사수, 신입, 이직, 월급날, 텅장, 결재.
+
+## 직급
+사원 → 대리 → 과장 → 차장 → 부장 → 이사 → 대표. 한국에서는 이름 대신 **김 대리님**처럼 직급으로 부른다는 것, 요즘은 직급 없이 '~님'으로 부르는 회사도 많다는 것도 알려 주세요.
+
+## 회사 인사말
+| 한국어 | 발음 | 뜻 |
+|---|---|---|
+| 수고하셨습니다 | sugohasyeotseumnida | Thanks for your hard work |
+| 먼저 들어가 보겠습니다 | meonjeo deureoga bogetseumnida | I'll head off first |
+| 확인 부탁드립니다 | hwagin butakdeurimnida | Please check this |
 
 <div class="kcorner">
 

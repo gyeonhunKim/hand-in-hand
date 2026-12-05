@@ -1,10 +1,11 @@
 ---
-title: "Top 5 Korean Office Slang: 칼퇴, 야근, 회식, 월급루팡, 불금 (What Do They Mean?)"
-description: "What does 칼퇴 mean? Or 회식, 월급루팡, 불금? Five words every Korean office worker uses, explained by a Korean who works in an office, with examples."
+title: "Korean Office Slang: 칼퇴, 야근, 회식, 월급루팡, 불금 + 15 More Work Words from K-dramas"
+description: "What does 칼퇴 mean? Or 회식, 월급루팡, 불금, 사바사, 꼰대? Korean office workers have their own language. A Korean explains 20 work words with examples, job titles (대리, 과장, 부장), and polite workplace phrases you hear in every office K-drama."
 category: learn
 series: top5
 sticker: tower
 pubDate: 2026-12-01T05:00:00Z
+updatedDate: 2026-12-05T12:30:00Z
 words: ["kaltoe", "yageun", "hoesik", "wolgeup-rupang", "bulgeum"]
 ---
 
@@ -35,6 +36,51 @@ A dinner with your team, often Korean BBQ. Then sometimes **2차** (*icha*, roun
 Short for **불타는 금요일**, "burning Friday". The week is over; the night is young.
 
 > 불금인데 뭐 해? *It's Friday night, what are you doing?*
+
+## 15 more office words
+
+| Korean | Pronunciation | Meaning |
+|---|---|---|
+| 출근 / 퇴근 | chulgeun / toegeun | going to / leaving work |
+| 퇴근길 | toegeun-gil | the commute home |
+| 월요병 | woryobyeong | "Monday sickness", the Monday blues |
+| 점메추 | jeommechu | "lunch menu recommendation?" (점심 메뉴 추천) |
+| 반차 / 연차 | bancha / yeoncha | half day off / annual leave |
+| 워라밸 | worabael | work-life balance |
+| 칼답 | kaldap | replying instantly (칼 + 답장) |
+| 꼰대 | kkondae | someone who lectures juniors with old-fashioned views |
+| 사수 / 부사수 | sasu / busasu | your mentor / the junior they train |
+| 신입 | sinip | new hire |
+| 이직 | ijik | changing jobs |
+| 월급날 | wolgeupnal | payday |
+| 텅장 | teongjang | "empty account" (텅 + 통장), right before payday |
+| 보고서 | bogoseo | report |
+| 결재 | gyeoljae | sign-off / approval from a manager |
+
+## Job titles you hear in K-dramas
+
+Korean colleagues often call each other by title, not name: **김 대리님**, **박 과장님**.
+
+| Korean | Pronunciation | Roughly |
+|---|---|---|
+| 사원 | sawon | staff member |
+| 대리 | daeri | assistant manager |
+| 과장 | gwajang | manager |
+| 차장 | chajang | deputy general manager |
+| 부장 | bujang | general manager / head of department |
+| 이사 | isa | director |
+| 대표(님) / 사장(님) | daepyo / sajang | CEO / company president |
+
+Many companies, especially startups, now use English names or **‑님** (*-nim*) for everyone instead of titles.
+
+## Polite phrases at work
+
+| Korean | Pronunciation | When |
+|---|---|---|
+| 수고하셨습니다 | sugohasyeotseumnida | "Thank you for your hard work": when leaving |
+| 먼저 들어가 보겠습니다 | meonjeo deureoga bogetseumnida | "I'll head off first" (leaving before others) |
+| 확인 부탁드립니다 | hwagin butakdeurimnida | "Please check this" |
+| 좋은 하루 보내세요 | joeun haru bonaeseyo | Have a good day |
 
 <div class="kcorner">
 

@@ -222,3 +222,4 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - korea-travel-budget rewrite — A, 2026-12-03
 - 2026-12-05 A: Expanded 6 word charts (fruits, drinks, places, body parts, animals, love words) en+ko: extra words, phrases, culture.
 - 2026-12-05 A: Expanded drinking etiquette, shopping phrases, texting abbreviations, street food, congratulations, convenience store (en+ko).
+- 2026-12-05 A: Expanded winter words, Oxford dictionary Korean words (full 26 list), office slang (en+ko).
