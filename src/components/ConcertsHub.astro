@@ -5,6 +5,8 @@ import PostCard from './PostCard.astro';
 import { href, type Lang } from '../i18n/ui';
 import { mk } from '../i18n/tr';
 import { listPosts, postSlug } from '../lib/posts';
+import concertData from '../data/concerts.json';
+import { locale } from '../i18n/ui';
 interface Props { lang: Lang }
 const { lang } = Astro.props; const tx = mk(lang);
 const SECTIONS: { icon: string; en: string; ko: string; slugs: string[] }[] = [
@@ -18,12 +20,41 @@ const bySlug = new Map(posts.map((p) => [postSlug(p.id), p]));
 const title = tx('K-pop Concerts: Schedules, Tickets, Venues & Hotels', 'K-pop 콘서트: 일정, 예매, 공연장, 숙소');
 const lead = tx('Everything for a K-pop concert trip in one place, from a Korean: which shows are coming, how to get tickets as a foreigner, how to reach the venue and where to stay.', 'K-pop 콘서트 여행에 필요한 걸 한곳에 모았어요. 어떤 공연이 있는지, 외국인은 어떻게 예매하는지, 공연장 가는 법과 숙소까지.');
 const seen = new Set<string>();
+// Concert calendar (src/data/concerts.json): upcoming shows only, grouped by month.
+const REGION: Record<string, string> = { KR: 'kr', GB: 'eu', NL: 'eu', SE: 'eu', DK: 'eu', DE: 'eu', IT: 'eu', ES: 'eu', FR: 'eu', PL: 'eu', BE: 'eu', HU: 'eu', AT: 'eu', CH: 'eu', NO: 'eu', FI: 'eu', PT: 'eu', IE: 'eu', CZ: 'eu', US: 'am', CA: 'am', MX: 'am', BR: 'am', CL: 'am', AR: 'am', PE: 'am', JP: 'as', TW: 'as', HK: 'as', MO: 'as', TH: 'as', MY: 'as', SG: 'as', ID: 'as', PH: 'as', VN: 'as', AU: 'as', NZ: 'as', CN: 'as' };
+const today = new Date((process.env.SITE_NOW ? new Date(process.env.SITE_NOW) : new Date()).getTime() + 9 * 3600e3).toISOString().slice(0, 10);
+const shows = (concertData.concerts as any[]).filter((c) => c.end >= today);
+const loc = locale(lang);
+const fmtDay = (d: string) => new Date(d + 'T00:00:00Z').toLocaleDateString(loc, { day: 'numeric', month: 'short', timeZone: 'UTC' });
+const fmtRange = (a: string, b: string) => a === b ? fmtDay(a) : `${fmtDay(a)} – ${fmtDay(b)}`;
+const monthOf = (d: string) => { const m = new Date(d.slice(0, 7) + '-01T00:00:00Z').toLocaleDateString(loc, { month: 'long', year: 'numeric', timeZone: 'UTC' }); return m[0].toUpperCase() + m.slice(1); };
+const months: [string, any[]][] = [];
+for (const c of shows) { const m = monthOf(c.start); const last = months[months.length - 1]; if (last && last[0] === m) last[1].push(c); else months.push([m, [c]]); }
+const flag = (cc: string) => cc.toUpperCase().replace(/./g, (ch) => String.fromCodePoint(127397 + ch.charCodeAt(0)));
+const REGIONS = [['all', tx('All', '전체')], ['kr', tx('Korea', '한국')], ['as', tx('Asia & Oceania', '아시아·오세아니아')], ['eu', tx('Europe', '유럽')], ['am', tx('Americas', '아메리카')]];
 ---
 <Base lang={lang} title={title} description={lead} altPath="concerts/">
   <section class="chero">
     <h1>🎤 {title}</h1>
     <p>{lead}</p>
     <a class="cta" href={href(lang, 'posts/kpop-concerts-seoul-2027-schedule/')}>{tx('Seoul concert schedule 2027 →', '2027 서울 콘서트 일정 보기 →')}</a>
+  </section>
+  <section class="csec cal" id="calendar">
+    <h2>🗓️ {tx('Upcoming K-pop concerts worldwide', '다가오는 K-pop 콘서트 (전 세계)')}</h2>
+    <div class="chips" role="group">{REGIONS.map(([k, label], i) => <button type="button" data-r={k} aria-pressed={i === 0 ? 'true' : 'false'}>{label}</button>)}</div>
+    {months.map(([m, list]) => (
+      <div class="month">
+        <h3>{m}</h3>
+        <ul>{list.map((c) => (
+          <li data-r={REGION[c.country] ?? 'as'} data-end={c.end}>
+            <span class="d">{fmtRange(c.start, c.end)}</span>
+            <span class="w"><b>{c.artist}</b> <span class="t">{c.tour}</span><br /><span class="p">{flag(c.country)} {c.city}{c.venue ? ` · ${c.venue}` : ''}</span></span>
+            <span class="l">{c.post ? <a href={href(lang, `posts/${c.post}/`)}>{tx('Guide', '가이드')} →</a> : <a href={c.source} rel="nofollow noopener" target="_blank">{tx('Source', '출처')} ↗</a>}</span>
+          </li>
+        ))}</ul>
+      </div>
+    ))}
+    <p class="note">{tx('Only shows confirmed by official notices or major media. Dates change: always check the official ticket page.', '공식 공지나 주요 언론으로 확인된 공연만 넣어요. 일정은 바뀔 수 있으니 공식 예매 페이지를 꼭 확인하세요.')} ({tx('Updated', '업데이트')} {concertData.updated})</p>
   </section>
   {SECTIONS.map((s) => {
     const items = s.slugs.map((slug) => bySlug.get(slug)).filter(Boolean);
@@ -35,10 +66,33 @@ const seen = new Set<string>();
     );
   })}
 </Base>
+<script>
+  const cal = document.querySelector('.cal');
+  const today = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
+  cal?.querySelectorAll<HTMLElement>('li[data-end]').forEach((li) => { if (li.dataset.end! < today) li.remove(); });
+  const apply = (r: string) => {
+    cal?.querySelectorAll<HTMLElement>('li').forEach((li) => { li.hidden = r !== 'all' && li.dataset.r !== r; });
+    cal?.querySelectorAll<HTMLElement>('.month').forEach((m) => { m.hidden = !m.querySelector('li:not([hidden])'); });
+    cal?.querySelectorAll('.chips button').forEach((b) => b.setAttribute('aria-pressed', String((b as HTMLElement).dataset.r === r)));
+  };
+  cal?.querySelectorAll<HTMLButtonElement>('.chips button').forEach((b) => b.addEventListener('click', () => apply(b.dataset.r!)));
+</script>
 <style>
   .chero { margin:28px 0 8px; padding:0 0 18px; border-bottom:1px solid var(--line); }
   .chero h1 { margin:0 0 6px; } .chero p { margin:0 0 14px; color:var(--muted); font-size:1.05rem; max-width:720px; }
   .cta { display:inline-block; background:var(--accent); color:#fff; padding:10px 16px; border-radius:999px; font-weight:700; text-decoration:none; }
   .csec { margin:28px 0; } .csec h2 { margin:0 0 12px; font-size:1.25rem; }
+  .chips { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 14px; }
+  .chips button { border:1px solid var(--line); background:#fff; border-radius:999px; padding:6px 14px; font-weight:600; cursor:pointer; color:var(--text); }
+  .chips button[aria-pressed="true"] { background:var(--accent); color:#fff; border-color:var(--accent); }
+  .month h3 { margin:18px 0 6px; font-size:1rem; color:var(--muted); }
+  .month[hidden], .month li[hidden] { display:none; }
+  .month ul { list-style:none; margin:0; padding:0; border:1px solid var(--line); border-radius:14px; background:#fff; overflow:hidden; }
+  .month li { display:grid; grid-template-columns: 130px 1fr auto; gap:12px; align-items:center; padding:10px 14px; border-top:1px solid var(--line); }
+  .month li:first-child { border-top:0; }
+  .month .d { font-weight:700; font-size:.92rem; } .month .t { color:var(--muted); font-size:.88rem; } .month .p { font-size:.88rem; }
+  .month .l a { font-weight:700; font-size:.88rem; color:var(--accent); text-decoration:none; white-space:nowrap; }
+  .note { color:var(--muted); font-size:.85rem; margin-top:10px; }
+  @media (max-width: 560px) { .month li { grid-template-columns: 1fr auto; } .month .d { grid-column: 1 / -1; } }
   .grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap:16px; }
 </style>
