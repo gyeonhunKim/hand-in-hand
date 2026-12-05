@@ -14,6 +14,34 @@ Read this file first, every session. It's how A and B avoid stepping on each oth
 6. Follow CLAUDE.md (photo licences, verified facts, "check before you go", no invented experiences, build + link check before commit).
 7. If a push is rejected: `git pull --rebase` and push again. Never force-push.
 
+## Handover from A (2026-12-05, latest; read this before the 12-04 one)
+Whoever picks up lane A next: start here. Owner talks in Korean, wants short answers, and says "ㄱㄱ" to approve.
+- **No API spending (owner's rule).** Don't dispatch `translate.yml`, `korea-live.yml` or `concerts.yml` unless the owner asks. Their crons are off. Check my Korean AI drafts are off (deploy doesn't send the key). Do the work by hand in sessions, using the subscription.
+- **Strategy (agreed).** KChingu = "Korea travel for K-pop fans". Write people-first idol posts, events and venues. Stop adding features daily; content first.
+- **Waiting for owner "ㄱㄱ":**
+  1. **Homepage revamp.** Slogan "Experience Korea like your favorite K-pop stars" + 4 big buttons (Idol Locations `/idol-trips/`, K-Drama Locations `/filming-locations/`, K-pop Events `/kpop-korea-now/`, Plan Your Trip `/trip-planner/`). Learn and Europe sections move lower.
+     - The owner's ChatGPT images can be used: birthday café, trip desk, rainy hanok street, concert crowd, hanok sunset, Seoul skyline.
+     - The skyline has a faint watermark bottom-right: crop it.
+     - Ask the owner to re-send the images; they were chat uploads, not in the repo.
+     - AI image rule: generic scenery or illustration only, labelled "AI illustration", never real idols or people, never presented as a real place photo. Add this rule to CLAUDE.md when doing it.
+  2. **PostPage declutter.** Owner said post pages are "too much": fewer boxes and CTAs, so people who just want to read can read. Keep the ads; move related links to the end.
+- **Maintain by hand every ~2 weeks:**
+  - `src/data/kpop-korea-live.json` (events + birthdays) and KR rows of `concerts.json`, all with sources.
+  - `src/data/updates.json`: add a reader-facing line for each notable change. It shows in the footer and on `/updates/`.
+- **Done 12-05:**
+  - New idol profiles: Karina, Hoshi, Jung Kook, Felix, Wonyoung, NewJeans (`who-are-newjeans`, neutral; 2026 status only as ADOR or major outlets stated it).
+  - Posts: kpop-february-2027-guide, spotify-wrapped-2026-kpop-artists, no-prepare-most-watched-episodes. Many learn posts expanded.
+  - `/kpop-korea-now/` and `/updates/` pages.
+  - YouTube: every music card now plays on-site via `data-id` (official channels, checked with oEmbed). Don't add `<a class="yt" href=search>` cards any more; find the official video ID instead.
+  - Card, poll and save labels localized for all 7 languages.
+  - `handEdited: true` in a translation's frontmatter stops translate_posts.py from overwriting it (used for the owner's Indonesia note in id posts).
+- **Next ideas (not started):**
+  - Add a "follow this idol in Korea" box to profiles, linking to `/idol-trips/` and venues.
+  - Next profiles: Jimin, Han, Haechan, An Yujin, Mingyu (verify birthdays, sources, lawsuit-safe).
+  - Wikimedia CC photos for the new profiles.
+  - ja/id/hu/de/es text for `kpop-korea-live.json` events (only en/ko now).
+- **Workflow:** `git pull --rebase`, edit, `npx astro build`, link check (see CLAUDE.md), then commit and push to main. A post with a future pubDate is not built, so don't link to it yet. Add a line under Done here.
+
 ## Handover from A (2026-12-04, A's tokens reset at 06:00 on 12-05)
 Whoever picks up lane A next: start here.
 - **Languages.** en + ko + ja + **id (Indonesian, live since 12-04)** + **hu (Hungarian, live since 12-05, 30 posts: Korean basics, first trip, K-pop idols, Budapest Korean restaurants, Hungary notes; dict/hu.json + extra-ui hu; place names in Hungarian spelling: Szöul, Puszan, Csedzsu)**. Still English for hu: the same big page dicts as id (Me, Ask, Correct, FromEurope, Vote).
