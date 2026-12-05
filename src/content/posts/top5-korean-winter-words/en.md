@@ -27,6 +27,8 @@ A pan-fried pancake with melted brown sugar, cinnamon and nuts inside. Careful: 
 
 A knee-length puffer coat. In winter, a Korean high school can look like a sea of black long padding.
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Illustration: KChingu</figcaption></figure>
+
 ## <span class="num">5</span> 핫팩 (hatpaek): hand warmer
 
 A disposable heat pack you keep in your pocket. Konglish from "hot pack".

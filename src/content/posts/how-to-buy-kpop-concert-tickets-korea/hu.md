@@ -37,6 +37,8 @@ Az ügynökség közleménye mindig megnevezi a **hivatalos jegyértékesítő p
 
 A legtöbb nagy együttes a **rajongói klub tagjainak** (fizetős tagság) korábbi értékesítést biztosít. Kevesebb a vásárló, jobbak a helyek. A tagságot gyakran a közleményben megadott **határidő előtt** kell megvenni.
 
+<figure class="photo"><img src="/photos/art-music-stage.webp" alt="A music show stage" loading="lazy" /><figcaption>A music show stage. Illusztráció: KChingu</figcaption></figure>
+
 ## 4. lépés: Tippek a jegyvásárlás napjára
 
 - Figyelmesen váltsd át az időpontot a saját időzónádra: a KST UTC+9.

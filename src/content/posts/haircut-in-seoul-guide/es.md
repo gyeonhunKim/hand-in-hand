@@ -27,6 +27,8 @@ Las peluquerías coreanas (미용실, *miyongsil*) son famosas por sus cortes su
 
 Pregunta el **precio total antes de que empiecen**: **"총 얼마예요?"** (*chong eolmayeyo?*). Los precios varían mucho según el salón, así que compruébalo antes de ir.
 
+<figure class="photo"><img src="/photos/art-skincare-shelf.webp" alt="Skincare on a shelf" loading="lazy" /><figcaption>Skincare on a shelf. Ilustración: KChingu</figcaption></figure>
+
 ## Estilos coreanos populares
 
 - **Corte en capas** (레이어드컷) y **hush cut** (허쉬컷) para pelo largo

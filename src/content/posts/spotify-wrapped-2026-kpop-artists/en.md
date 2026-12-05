@@ -52,6 +52,8 @@ Source: Spotify Wrapped 2026, as reported by Soompi and Bandwagon.
 | 4 | CORTIS | TWICE |
 | 5 | TOMORROW X TOGETHER | aespa |
 
+<figure class="photo"><img src="/photos/art-music-stage.webp" alt="A music show stage" loading="lazy" /><figcaption>A music show stage. Illustration: KChingu</figcaption></figure>
+
 ## What stands out
 
 **BTS: number one again.** BTS topped the K-pop artist list for the third year in a row and placed **5th among all artists worldwide**, in every genre. Their album *ARIRANG* was the world's **2nd** most-streamed album and "SWIM" the **5th** most-streamed song. Korean media reported BTS as the only artist in the world in the top 5 of all three global lists.

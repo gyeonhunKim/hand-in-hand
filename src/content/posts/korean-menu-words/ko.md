@@ -49,6 +49,8 @@ pubDate: 2026-12-03T12:20:00Z
 ## 밥과 면
 공기밥, 덮밥, 볶음밥, 국수, 냉면, 칼국수, 라면.
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="밥, 찌개, 반찬이 놓인 한국식 밥상" loading="lazy" /><figcaption>밥, 찌개, 반찬이 놓인 한국식 밥상. 일러스트: KChingu</figcaption></figure>
+
 ## 이름 풀어 보기
 김치찌개, 제육볶음, 해물파전, 순두부찌개, 닭갈비(갈비 없음!), 비빔냉면.
 

@@ -22,6 +22,8 @@ Im koreanischen Winter wird deine Haut doppelt belastet: durch **kalte, windige 
 
 Noch unsicher bei der Reihenfolge der Schritte? [Reihenfolge der koreanischen Hautpflege-Routine](/de/posts/korean-skincare-ingredients/)
 
+<figure class="photo"><img src="/photos/art-skincare-shelf.webp" alt="Skincare on a shelf" loading="lazy" /><figcaption>Skincare on a shelf. Illustration: KChingu</figcaption></figure>
+
 ## Kleine koreanische Winter-Gewohnheiten
 
 - **Ein Luftbefeuchter** (가습기, *gaseupgi*) im Schlafzimmer: Fast jeder koreanische Haushalt hat im Winter einen.

@@ -45,6 +45,8 @@ thumb: "일 · 이 · 삼"
 
 だから値段は最初は不思議に聞こえます。**15,000원**は**만 오천 원**(*man ocheon won*)、直訳すると「1万5千ウォン」です。
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. イラスト: KChingu</figcaption></figure>
+
 ## 韓国で使う場面
 
 | 場面 | 例 | 言い方 |

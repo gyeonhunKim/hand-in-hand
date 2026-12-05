@@ -85,6 +85,8 @@ pubDate: 2026-12-03T10:51:00Z
 
 같은 철자도 나라마다 소리가 달라요. 독일의 Paul은 **파울**, 영어의 Paul은 **폴**. 친구가 **자기 이름을 어떻게 말하는지** 따라 쓰면 돼요.
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="공책을 펼친 공부 책상" loading="lazy" /><figcaption>공책을 펼친 공부 책상. 일러스트: KChingu</figcaption></figure>
+
 ## 자기소개
 **제 이름은 ___예요 / 이에요.**
 - 한글 이름이 **모음**으로 끝나면 **예요**: 엠마예요, 루카스예요.

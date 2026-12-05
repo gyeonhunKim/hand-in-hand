@@ -31,6 +31,8 @@ image: /photos/kto-bukchon-roofs.webp
 ## 6. 바닥이 난방기
 한국 집은 **온돌**, 바닥으로 난방해요. 겨울엔 따뜻한 바닥에 앉고 눕고 자요.
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="여행 준비" loading="lazy" /><figcaption>여행 준비. 일러스트: KChingu</figcaption></figure>
+
 ## 7. 혼자 노래방은 아주 정상
 **코인노래방**은 곡당 돈을 내는 작은 노래방이에요. 혼자 가는 사람도 많아요. 👉 [코인노래방 가이드](/ko/posts/noraebang-coin-noraebang-guide/)
 

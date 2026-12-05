@@ -32,6 +32,8 @@ En una encuesta del gobierno de mayo de 2026, la tasa de empleo de las personas 
 | **존버** | jon-beo | Aguantar pase lo que pase. Contiene una palabrota, así que solo con amigos cercanos |
 | **쉬었음 청년** | swi-eot-sseum cheong-nyeon | Un término estadístico: jóvenes que ni trabajan ni buscan empleo y respondieron "solo descansé". Muy común en titulares de noticias |
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Ilustración: KChingu</figcaption></figure>
+
 ## Frases de ejemplo
 
 - 요즘 **취준생**이라 **자소서**만 쓰고 있어. *Estoy buscando trabajo, así que lo único que hago es escribir cartas de presentación.*

@@ -27,6 +27,8 @@ sources:
 
 **이삭토스트** (*Isaac Toast*) is a Korean toast chain: buttered bread grilled on a flat-top, with egg, ham, cheese, cabbage and a **sweet sauce** that makes it taste nothing like a Western sandwich. It's a breakfast classic for Koreans and one of the first foods many tourists line up for in Myeongdong.
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. Illustration: KChingu</figcaption></figure>
+
 ## How to order at Isaac Toast
 
 Many branches have a **kiosk** (some with English); otherwise just point and say the name.

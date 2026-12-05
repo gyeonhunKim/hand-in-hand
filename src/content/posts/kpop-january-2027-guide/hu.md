@@ -64,6 +64,8 @@ Két kedves januári szokás: Winter születésnapja újév napja, így a rajong
 
 Szöulban a rajongók **születésnapi kávézókkal** (생일카페) ünnepelnek: fotókkal díszített kávézókkal, ahol ingyen poharvédő papírt és fotókártyát osztogatnak. [Mi az a születésnapi kávézó?](/learn/saengil-cafe/) · [K-pop születésnapi kávézó útmutató](/hu/posts/kpop-birthday-cafe-guide/) · Hogyan írd meg az üzenetet: [Boldog születésnapot koreaiul](/hu/posts/how-to-say-happy-birthday-in-korean/)
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Illusztráció: KChingu</figcaption></figure>
+
 ## Gyakorold a rajongói koreait 🏁
 
 Próbáld ki a [10 kérdéses koreai kvízt](/quiz/#challenge): szleng, drámás mondatok és utazós kifejezések, plusz egy szakértői szint, ahol magad rakod össze a mondatot.

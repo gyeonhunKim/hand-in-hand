@@ -45,6 +45,8 @@ Ulthera es el famoso tratamiento de lifting con ultrasonido focalizado. A mucha 
 - **Antes de pagar:** compara las clínicas por **número de disparos**, no por el precio llamativo, y comprueba que el aparato sea un Ulthera auténtico (pide ver la punta/cartucho).
 - **Parientes más baratos:** los dispositivos HIFU coreanos, como Shurink (슈링크), cuestan bastante menos. Son otro aparato, así que no esperes resultados idénticos.
 
+<figure class="photo"><img src="/photos/art-skincare-shelf.webp" alt="Skincare on a shelf" loading="lazy" /><figcaption>Skincare on a shelf. Ilustración: KChingu</figcaption></figure>
+
 ## También populares en Corea
 
 | Tratamiento | Qué es | Precio aproximado |

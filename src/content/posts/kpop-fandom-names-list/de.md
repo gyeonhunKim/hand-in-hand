@@ -58,6 +58,8 @@ Jede K-pop-Gruppe hat einen **Fandom-Namen** (팬덤명, *paendeom-myeong*), der
 
 Die Fandom-Namen werden von der Agentur der jeweiligen Gruppe bekannt gegeben. Manchmal kommen neue dazu oder werden geändert, schau also bei Unsicherheit in den offiziellen Kanälen nach.
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="Hearts" loading="lazy" /><figcaption>Hearts. Illustration: KChingu</figcaption></figure>
+
 ## Fan-Wörter, die dazugehören
 
 - **최애** (*choeae*): dein Lieblingsmitglied · **입덕** (*ipdeok*): in ein Fandom hineinrutschen · **덕질** (*deokjil*): Fan-Aktivitäten

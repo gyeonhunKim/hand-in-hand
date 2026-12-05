@@ -34,6 +34,8 @@ Koreanisch hat **zwei** höfliche Verabschiedungen, und welche du sagst, hängt 
 | **조심히 가** | jo-sim-hi ga | komm gut nach Hause |
 | **바이바이** | ba-i-ba-i | Bye-bye (süß, sehr gebräuchlich) |
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Illustration: KChingu</figcaption></figure>
+
 ## Am Telefon
 
 Koreaner beenden Anrufe oft mit **네, 들어가세요** oder **끊을게요** (*kkeu-neul-ge-yo*, "ich lege jetzt auf"). Freunde sagen **응, 끊어** (*eung, kkeu-neo*).

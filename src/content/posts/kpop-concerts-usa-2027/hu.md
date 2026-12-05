@@ -43,6 +43,8 @@ A Netflix slágere arénaturnéra indul a HUNTR/X-szel. Az eddig megerősített 
 
 Beszámolók szerint Chicago, Columbus, Indianapolis, Pittsburgh, Charlotte, Belmont Park, Atlanta, Los Angeles és Hamilton (Kanada) is szerepel a listán. A pontos dátumokért nézd meg a hivatalos turnéoldalt.
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Illusztráció: KChingu</figcaption></figure>
+
 ## Már lezajlott: aespa
 
 Az aespa SYNK : COMPLÆXITY turnéja 2026 szeptemberében–októberében járt Észak-Amerikában, és 2027 elején Európában zárul. Repülsz oda? Olvasd el: [aespa európai turné: arénák és szállás](/hu/posts/aespa-europe-tour-2027-where-to-stay/).

@@ -22,6 +22,8 @@ Capek, simpati, kaget, kesal: semuanya **아이고**. Nenek-nenek mengucapkannya
 
 > 아이고, 허리야. *Aduh, pinggangku.*
 
+<figure class="photo"><img src="/photos/art-film-reel.webp" alt="Drama time" loading="lazy" /><figcaption>Drama time. Ilustrasi: KChingu</figcaption></figure>
+
 ## <span class="num">3</span> 어떡해 (eotteokae): aduh, gimana dong?!
 
 Arti harfiahnya "bagaimana aku melakukannya?", tapi sebenarnya artinya **"aduh, terus gimana?!"**. Biasanya diucapkan sambil memegang kepala.

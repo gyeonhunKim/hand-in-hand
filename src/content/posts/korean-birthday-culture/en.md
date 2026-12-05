@@ -27,6 +27,8 @@ A baby's first birthday, **돌** (*dol*), is a big celebration: the **돌잔치*
 ## Birthday cake and the party
 A cake with candles, the birthday song and often a group dinner. Friends usually pay for the birthday person, who sometimes buys the next round. **Korean age** used to go up for everyone on New Year's Day instead of the birthday; here's how that works now 👉 [Korean age explained](/posts/korean-age-explained/)
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="Hearts" loading="lazy" /><figcaption>Hearts. Illustration: KChingu</figcaption></figure>
+
 ## How to say happy birthday
 
 | Korean | Pronunciation | Use with |

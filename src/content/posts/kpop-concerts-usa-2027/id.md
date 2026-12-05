@@ -43,6 +43,8 @@ Hit Netflix ini akan menggelar tur arena bersama HUNTR/X. Jadwal Amerika Utara y
 
 Menurut laporan, tur ini juga akan singgah di Chicago, Columbus, Indianapolis, Pittsburgh, Charlotte, Belmont Park, Atlanta, Los Angeles, dan Hamilton (Kanada). Cek situs tur resmi untuk tanggal pastinya.
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Ilustrasi: KChingu</figcaption></figure>
+
 ## Sudah lewat: aespa
 
 Tur SYNK : COMPLÆXITY milik aespa singgah di Amerika Utara pada September–Oktober 2026, dan berakhir di Eropa pada awal 2027. Mau terbang ke sana? Lihat [Tur aespa di Eropa: arena & tempat menginap](/id/posts/aespa-europe-tour-2027-where-to-stay/).

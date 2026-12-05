@@ -41,6 +41,8 @@ Orang Korea memakainya untuk kalah dalam hal apa pun:
 
 ⚠️ Hanya untuk teman. Bilang 아자스 ke atasan atau orang yang lebih tua itu kesalahan besar. Pakai **감사합니다 (gamsahamnida)**.
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Ilustrasi: KChingu</figcaption></figure>
+
 ## <span class="num">4</span> 킹받네 (kingbanne): nyebelin bangeeet
 
 **King** + **열받다** (marah) = kesal tingkat raja. Tapi diucapkan sambil nyengir, bukan marah beneran. Cocok saat temanmu meledek atau game-mu nge-lag di saat paling penting.

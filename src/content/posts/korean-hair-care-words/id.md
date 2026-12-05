@@ -22,6 +22,8 @@ Scrub kulit kepala, tonik kulit kepala, dan scalp scaling di salon sangat popule
 - **레이어드컷**: potongan layer
 - **댄디컷** (*daendi-keot*): potongan rambut pria klasik ala K-drama
 
+<figure class="photo"><img src="/photos/art-skincare-shelf.webp" alt="Skincare on a shelf" loading="lazy" /><figcaption>Skincare on a shelf. Ilustrasi: KChingu</figcaption></figure>
+
 ## Bahasa Korea di salon
 | Korean | Arti |
 |---|---|

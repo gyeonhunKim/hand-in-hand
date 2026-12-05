@@ -40,6 +40,8 @@ A DRX profi játékosának, Deftnek egy interjújából indult a 2022-es League 
 
 **"Na és? (nézz inkább tévét)."** Pimasz gyerekes visszavágás 2021 körülről, az 어쩌라고 (*eojjeorago*, na és?) bolondos változata. Csak közeli barátokkal használd, viccből.
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Illusztráció: KChingu</figcaption></figure>
+
 ## 6. 갓생 (*gat-saeng*)
 
 **God + 인생 (élet): szuperproduktív, egészséges élet.** Korai kelés, edzés, tanulás. 갓생 살기 = a lehető legjobb, legfegyelmezettebb életet próbálni élni.

@@ -25,6 +25,8 @@ pubDate: 2026-12-03T12:20:00Z
 ## 빼빼로데이
 11.11이 막대처럼 보여서. 몇 주 전부터 빼빼로 탑.
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="하트" loading="lazy" /><figcaption>하트. 일러스트: KChingu</figcaption></figure>
+
 ## 커플 기념일
 **100일**, 200일, 300일, 1주년. **커플템**은 기본. 크리스마스 이브도 커플의 날 👉 [2026 서울 크리스마스](/ko/posts/christmas-in-seoul-2026/)
 

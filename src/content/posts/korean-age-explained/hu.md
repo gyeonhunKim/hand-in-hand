@@ -37,6 +37,8 @@ Sok koreai inkább a **születési évedet** kérdezi: **"몇 년생이에요?"*
 ## 빠른년생: a "korai születésnapos" gyerekek
 2009 előtt a **januárban és februárban** született gyerekek egy évvel korábban kezdhették az iskolát, az előző évben születettekkel együtt. Felnőttként ők a **빠른 + évszám** (pl. 빠른 95), és ez híres zavart okoz: a 94-esekkel vagy a 95-ösökkel barátok? Hallani fogod a szórakoztató műsorokban.
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Illusztráció: KChingu</figcaption></figure>
+
 ## 띠: az állatövi állatod
 Még egy módja a kor kitalálásának: **"무슨 띠예요?"** (*museun tti-yeyo?*, milyen állatövi állat vagy?). Mivel a 12 állat 12 évente ismétlődik, ez leszűkíti az évet. 2026 a **ló** éve (말띠).
 

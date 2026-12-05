@@ -39,6 +39,8 @@ Pantai kota Busan yang terkenal, hotel-hotel besar, dan **Blueline Park Sky Caps
 - Naik subway **Line 1** ke **Stasiun Nampo** (남포역), lalu naik **bus** dari halte dekat **Exit 6** melewati jembatan ke Yeongdo, sekitar 15 menit. Ada beberapa jalur bus ke sana dan panduan menyebut nomor yang berbeda-beda, jadi cek rutenya di **Naver Map** atau **Kakao Map** sebelum berangkat.
 - Dari **Stasiun Busan**, bus memakan waktu sekitar 30 menit; naik taksi juga mudah.
 
+<figure class="photo"><img src="/photos/kto-haeundae-capsule.webp" alt="Haeundae, Busan" loading="lazy" /><figcaption>Haeundae, Busan. Foto: Korea Tourism Organization / 송현우 (KOGL Tipe 1)</figcaption></figure>
+
 ## Rencana setengah hari
 1. **Pagi:** **Pasar Ikan Jagalchi** dan Nampo-dong 👉 [5 tempat teratas yang bisa dilakukan di Busan](/id/posts/top5-things-to-do-in-busan/)
 2. **Makan siang:** ikan atau semangkuk **돼지국밥** (sup nasi daging babi) khas Busan di dekat Nampo.

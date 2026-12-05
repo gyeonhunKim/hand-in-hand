@@ -23,6 +23,8 @@ sources:
 - **行き方:** シーズン中はソウルから**スキーシャトルバス**が運行しています。**座席は事前に予約**しましょう。
 - **おすすめ:** グループやファミリー。スキー以外に**スノーウィーランド**(そり遊びや雪遊び)もあり、週末は混み合います。
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. イラスト: KChingu</figcaption></figure>
+
 ## 3. 昆池岩リゾート(곤지암리조트):ナイタースキー
 - **場所:** 京畿道の広州(南部の光州市とは別です)。
 - **行き方:** 地下鉄**京江線**で**昆池岩(Gonjiam)駅**まで行き、リゾートのシャトルに乗ります。

@@ -49,6 +49,8 @@ Butik kecil, toko vintage, dan fashion jalanan anak muda. Cocok untuk mencari se
 - **"Free size"** (프리사이즈) berarti satu ukuran saja, biasanya small sampai medium.
 - Kebanyakan toko besar punya ruang ganti; toko kecil di pinggir jalan sering tidak mengizinkan mencoba atasan. Tanyakan: **"입어 봐도 돼요?"** (*ibeo bwado dwaeyo?*, Boleh saya coba?)
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Ilustrasi: KChingu</figcaption></figure>
+
 ## Hemat uang: tax refund
 Pengunjung asing bisa mendapat kembali PPN jika belanja **₩15,000 atau lebih di satu toko** pada toko yang berpartisipasi; banyak toko besar memberikan refund instan di kasir dengan paspormu. Aturan bisa berubah, jadi cek dulu sebelum belanja. 👉 [Panduan tax refund Korea](/id/posts/korea-tax-refund-shopping-guide/)
 

@@ -35,6 +35,8 @@ Kings, palaces, hanbok, court politics. Most are set in the **Joseon dynasty** (
 ## 장르물 (jangneu-mul): thriller, crime, revenge
 In Korea "genre show" means dark: crime, revenge, mystery. Korean thrillers are famous for being tight and well made. **복수극** = revenge drama, like **The Glory** 👉 [review](/title/the-glory/) · [filming locations](/posts/the-glory-filming-locations/)
 
+<figure class="photo"><img src="/photos/art-film-reel.webp" alt="Drama time" loading="lazy" /><figcaption>Drama time. Illustration: KChingu</figcaption></figure>
+
 ## 법정물, 오피스물: legal and office dramas
 Lawyers, doctors (**메디컬**), offices and promotions, usually with a romance on the side. **Extraordinary Attorney Woo** is the friendliest start 👉 [review](/title/extraordinary-attorney-woo/)
 

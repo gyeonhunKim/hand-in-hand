@@ -43,6 +43,8 @@ sources:
 
 **가는 법:** 서울에서 KTX로 강릉(약 2시간), 버스나 택시로 주문진. 강릉 커피거리와 함께 묶기 좋아요. 👉 [강릉·속초 여행](/ko/posts/gangneung-sokcho-travel-guide/) · [강릉 K-드라마 당일치기](/ko/posts/gangneung-kdrama-day-trip/)
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="여행 준비" loading="lazy" /><figcaption>여행 준비. 일러스트: KChingu</figcaption></figure>
+
 ## 부산: 지민과 정국의 고향
 두 멤버 모두 **부산** 출신이고, 2022년 10월 부산에서 **"Yet to Come in Busan"** 공연도 했어요. 바다, 감천문화마을, 음식까지 부산을 일정에 넣는 아미가 많아요. 👉 [부산 여행 가이드](/ko/posts/busan-travel-guide/) · [부산 숙소 지역](/ko/posts/where-to-stay-in-busan/)
 

@@ -28,6 +28,8 @@ Debido a las normas sobre la exportación de los datos cartográficos detallados
 - **Reservas con pasaporte:** los usuarios extranjeros pueden verificarse con el pasaporte (sin número de teléfono coreano) para reservar y pagar en algunos restaurantes y servicios (NAVER).
 - **Guarda lugares** en una lista antes del viaje, así tu plan queda en una sola app.
 
+<figure class="photo"><img src="/photos/art-subway-map.webp" alt="Getting around by subway" loading="lazy" /><figcaption>Getting around by subway. Ilustración: KChingu</figcaption></figure>
+
 ## Kakao Map (카카오맵): un buen respaldo
 
 - Muy popular entre los coreanos y precisa, sobre todo para ver **la llegada de autobuses en tiempo real**.

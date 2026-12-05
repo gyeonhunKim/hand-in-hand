@@ -25,6 +25,8 @@ pubDate: 2026-12-19T05:00:00Z
 
 ややこしいのはここです。**年上のきょうだいの呼び方は、自分の性別によって変わります**。女の子がお兄さんを呼ぶときは**오빠**、男の子なら**형**です。女の子がお姉さんを呼ぶときは**언니**、男の子なら**누나**です。年下のきょうだいは性別に関係なく、みんな**동생**です。韓国人はこれらの言葉を、家族だけでなく親しい友達にも使いますよ！
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. イラスト: KChingu</figcaption></figure>
+
 ## 家族以外にも使う家族の呼び方
 韓国人は親しい友達を**언니, 오빠, 누나, 형**と呼びますし、見知らぬ人にも使います。たとえば食堂を切り盛りしている年上の女性は**이모**（*imo*、おばさん）、年上の男性は**삼촌**（*samchon*、おじさん）です。小さな食堂で**이모, 여기요!**と呼べば、地元の人みたいに聞こえますよ。👉 [oppa、unnie、ssiを解説](/ja/posts/korean-honorifics-oppa-unnie-ssi/) · [レストランで使えるフレーズ](/ja/posts/top5-korean-restaurant-phrases/)
 

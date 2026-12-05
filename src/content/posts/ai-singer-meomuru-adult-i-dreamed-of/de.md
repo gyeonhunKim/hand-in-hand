@@ -35,6 +35,8 @@ Genau dieser letzte Moment hat den Song zum Gesprächsthema gemacht. Eine Troph�
 
 Meomuru ist eine virtuelle KI-Vokalistin. Das Projekt stammt von **Gloryweave**, einem Produktionsteam der Komponisten und Produzenten **Lee Yong-seok (Martin East)** und **Choi Sung-hyuk (Beatjaru)**. Melodie und Gesang wurden mit Suno erzeugt; Planung, Text und Produktionsleitung kamen von Menschen.
 
+<figure class="photo"><img src="/photos/art-album-stack.webp" alt="A stack of albums" loading="lazy" /><figcaption>A stack of albums. Illustration: KChingu</figcaption></figure>
+
 ## Warum der Titel Koreaner so trifft
 
 **어른** (eoreun) bedeutet *Erwachsener*, und in Korea ist das ein schweres Wort. Ein 어른 zu sein hat nichts mit dem Alter zu tun: Es heißt, einen stabilen Job, eine eigene Wohnung zu haben und jemand zu sein, der sich um andere kümmern kann. Viele Koreaner in ihren 20ern und 30ern haben das Gefühl, bei dieser Liste hinterherzuhinken.

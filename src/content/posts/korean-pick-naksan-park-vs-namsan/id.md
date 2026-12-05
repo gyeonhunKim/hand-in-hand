@@ -42,6 +42,8 @@ Menara ini ada di setiap daftar wisata, terlihat dari mana-mana, dan gembok cint
 
 Desa Mural Ihwa adalah **kawasan permukiman**: orang tinggal di rumah-rumah itu. Jaga suaramu tetap pelan, terutama di malam hari.
 
+<figure class="photo"><img src="/photos/art-seoul-rooftop-night.webp" alt="Seoul rooftops at night" loading="lazy" /><figcaption>Seoul rooftops at night. Ilustrasi: KChingu</figcaption></figure>
+
 ## Rencana malam
 - **Pukul 17.00.** Stasiun Hyehwa, ngopi di Daehak-ro, lihat-lihat **Marronnier Park**.
 - **Matahari terbenam.** Jalan naik melewati desa Ihwa menuju Naksan Park. Saat matahari terbenam adalah waktu terbaik untuk pemandangannya, lalu lampu tembok mulai menyala.

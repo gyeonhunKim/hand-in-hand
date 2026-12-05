@@ -32,6 +32,8 @@ Unos segundos cara a cara con tu idol favorito, que te firma el álbum y dice tu
 
 Algunos fans ganan con un solo álbum; otros compran muchos y no ganan. Los medios coreanos han informado de lo caro que puede llegar a ser esta carrera (Korea Times). Los sorteos de videollamada y los presenciales suelen ser **independientes**: comprar para uno no te inscribe en el otro.
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Ilustración: KChingu</figcaption></figure>
+
 ## Para fans internacionales
 - Compra solo en la **tienda indicada en el aviso oficial**; muchas aceptan pedidos del extranjero para los eventos por videollamada.
 - Comprueba la **zona horaria** (KST), la **app**, el **nombre de tu documento de identidad** y las **reglas sobre llamadas perdidas** antes de pagar.

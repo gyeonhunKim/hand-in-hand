@@ -37,6 +37,8 @@ A fotók miatt: cseréptetős hanokok sorai, mögöttük Szöul tornyaival. És 
 - **Kjongbokkung állomás** (경복궁역), **3-as vonal**, **2-es kijárat** (vagy 3-as): innen a Dzsahamun-ró, Szocshon főutcája indul.
 - A negyed felső részére: a zöld falubusz, a **Dzsongno 09** (종로09) visz az állomástól a **Szuszong-dong völgyhöz**, vagy gyalog kb. 20 perc.
 
+<figure class="photo"><img src="/photos/kto-bukchon-roofs.webp" alt="Bukchon Hanok Village" loading="lazy" /><figcaption>Bukchon Hanok Village. Fotó: Korea Tourism Organization / 김창수 (KOGL 1. típus)</figcaption></figure>
+
 ## Egynapos terv
 1. **Reggel:** Kjongbokkung (kedden zárva; hanbokban ingyenes) és a királyi őrségváltás a Kvanghvamun kapunál (általában 10:00 és 14:00). 👉 [Szöuli paloták útmutatója](/hu/posts/seoul-palaces-guide/) · [hanbok útmutató](/hu/posts/hanbok-guide/)
 2. **Ebéd:** hagyd el a palotát nyugati oldalon, és menj a **Tongin piacra** az érmés ebédért, vagy állj sorba **samgyetangért** az állomás közelében.

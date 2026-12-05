@@ -64,6 +64,8 @@ Dos bonitas costumbres de enero: el cumpleaños de Winter cae en Año Nuevo, as�
 
 En Seúl, los fans lo celebran con **cafés de cumpleaños** (생일카페): un café decorado con fotos, con fundas de vaso y photo cards gratis. [¿Qué es un café de cumpleaños?](/learn/saengil-cafe/) · [Guía de cafés de cumpleaños del K-pop](/es/posts/kpop-birthday-cafe-guide/) · Cómo escribir el mensaje: [Feliz cumpleaños en coreano](/es/posts/how-to-say-happy-birthday-in-korean/)
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Ilustración: KChingu</figcaption></figure>
+
 ## Practica tu coreano de fan 🏁
 
 Prueba el [quiz de coreano de 10 preguntas](/quiz/#challenge): jerga, frases de dramas y oraciones de viaje, con un nivel experto en el que construyes tú mismo la frase.

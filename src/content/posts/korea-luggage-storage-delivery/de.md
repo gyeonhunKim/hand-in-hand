@@ -27,6 +27,8 @@ Viele U-Bahn-Stationen in Seoul, vor allem die großen (Seoul Station, Hongik Un
 
 Seoul Metro betreibt **T-Luggage**, bediente Schalter in einigen U-Bahn-Stationen, die auch Same-Day-Lieferung zwischen Stationen und den Flughäfen Incheon/Gimpo anbieten (nur Linien 1–9, es gelten Gewichtsgrenzen). Außerdem gibt es private Aufbewahrungsläden rund um Myeong-dong, Hongdae und Seoul Station, praktisch, wenn die Schließfächer voll sind.
 
+<figure class="photo"><img src="/photos/art-subway-map.webp" alt="Getting around by subway" loading="lazy" /><figcaption>Getting around by subway. Illustration: KChingu</figcaption></figure>
+
 ## 4. Aufbewahrung am Flughafen
 
 Der **Flughafen Incheon** hat bediente Gepäckaufbewahrung in den Terminals. Das ist praktisch bei einem langen Layover oder einem Tag in Seoul vor einem Nachtflug. Standorte und Öffnungszeiten findest du auf der [offiziellen Seite des Flughafens Incheon](https://airport.kr/ap_en/1511/subview.do).

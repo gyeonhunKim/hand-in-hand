@@ -34,6 +34,8 @@ New apartment complexes in Korea are usually **sold before they are finished**. 
 
 More than 65 people applied for each home. That is actually **less than half of last year (about 156 to 1)**, but still over ten times the national average. Some complexes in Gangnam see hundreds or thousands of applicants per home, while many places outside the capital cannot fill their quota. Korean news calls this "Seoul concentration."
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Illustration: KChingu</figcaption></figure>
+
 ## Jeonse and wolse: the part foreigners find strangest
 
 | Type | How it works | In one line |

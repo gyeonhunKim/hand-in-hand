@@ -28,6 +28,8 @@ Tahun ini, untuk pertama kalinya, **lebih dari 20 juta wisatawan asing** datang 
 
 Oktober menjadi bulan keempat berturut-turut dengan lebih dari 2 juta pengunjung. Pantas saja Korea terasa ramai.
 
+<figure class="photo"><img src="/photos/art-subway-map.webp" alt="Getting around by subway" loading="lazy" /><figcaption>Getting around by subway. Ilustrasi: KChingu</figcaption></figure>
+
 ## Apa yang berubah bagi traveler
 
 ### 💳 Pembayaran lebih mudah

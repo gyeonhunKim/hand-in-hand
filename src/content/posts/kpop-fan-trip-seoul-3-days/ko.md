@@ -38,6 +38,8 @@ words: ["seongji", "gutjeu", "papeop"]
 - **아이돌 생일이면**: 생일카페 👉 [생일 문화](/ko/posts/korean-birthday-culture/)
 - **저녁**: 서울숲 산책, 성수에서 저녁
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="콘서트장의 응원봉 물결" loading="lazy" /><figcaption>콘서트장의 응원봉 물결. 일러스트: KChingu</figcaption></figure>
+
 ## 3일 · 남쪽: 용산, 강남, 올림픽공원
 - **오전**: 용산 하이브 건물 앞(신용산역), 10분
 - **점심**: 코엑스 K-팝 전광판, 앨범 숍, 별마당 도서관

@@ -20,6 +20,8 @@ Los dramas coreanos son básicamente programas de cocina con argumento. 🍜 Est
 
 **혼자** (solo) + **밥** (comida). Antes resultaba un poco incómodo en Corea, pero ahora es totalmente normal. Muchos restaurantes incluso tienen asientos para una persona.
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. Ilustración: KChingu</figcaption></figure>
+
 ## <span class="num">3</span> 먹방 (meokbang): programas de comer
 
 **먹다** (comer) + **방송** (emisión). Vídeos de gente comiendo, a menudo cantidades enormes. Una palabra coreana que ahora usa todo el mundo: *mukbang*.

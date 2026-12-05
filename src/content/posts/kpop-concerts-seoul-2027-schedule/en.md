@@ -52,6 +52,8 @@ Dates and ticket sites are from official notices and Korean media as of 5 Decemb
 
 **ZEROBASEONE** start their 2027 world tour **'INTO THE V'** in Seoul on **5–7 February**, before Kaohsiung, Singapore, Tokyo and North America (14 shows in 10 cities so far, more to be announced).
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Illustration: KChingu</figcaption></figure>
+
 ## New Year's Eve and the year-end TV shows
 
 The big year-end music shows on Korean TV are a different way to see many groups in one night. Seats are mostly by fan club draw, not regular sale. See [Korea's year-end award shows and music festivals 2026](/posts/kpop-year-end-award-shows-2026/) for dates and how to get in.

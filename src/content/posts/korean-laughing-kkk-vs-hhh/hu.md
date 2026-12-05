@@ -23,6 +23,8 @@ A koreaiak sokat írnak csak mássalhangzókkal. 📱 Itt a puska valódi példa
 > **A:** 인천… ㅠㅠ (Incshon… T_T)
 > **B:** ㄷㄷ (jaj)
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Illusztráció: KChingu</figcaption></figure>
+
 ## A többi
 | Szöveg | Eredet | Jelentés |
 |---|---|---|

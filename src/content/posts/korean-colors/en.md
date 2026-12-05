@@ -23,6 +23,8 @@ What is your favourite colour? Save the chart, share it with your study group, a
 
 ## A tip from a Korean
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Illustration: KChingu</figcaption></figure>
+
 **색** (*saek*) means colour, so most colour words end in **색**. Without it they become adjectives: **빨간 사과** (a red apple), **파란 하늘** (a blue sky). Fun fact: older Koreans sometimes call traffic-light green **파란불**, "blue light".
 
 <div class="kcorner">

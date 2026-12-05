@@ -39,6 +39,8 @@ Busan híres városi strandja, nagy szállodák, és a part mentén futó, szín
 - Az **1-es metróval** menj a **Nampo állomásig** (남포역), majd a **6-os kijárat** közelében lévő megállóból **busszal** a hídon át Yeongdóra, nagyjából 15 perc. Több buszjárat is oda megy, az útikalauzok különböző számokat írnak, ezért indulás előtt nézd meg az útvonalat a **Naver Map** vagy a **Kakao Map** alkalmazásban.
 - A **Busan állomásról** a busz kb. 30 perc; a taxi is egyszerű megoldás.
 
+<figure class="photo"><img src="/photos/kto-haeundae-capsule.webp" alt="Haeundae, Busan" loading="lazy" /><figcaption>Haeundae, Busan. Fotó: Korea Tourism Organization / 송현우 (KOGL 1. típus)</figcaption></figure>
+
 ## Féknapos program
 1. **Délelőtt:** **Jagalchi halpiac** és Nampo-dong 👉 [Top 5 látnivaló Busanban](/hu/posts/top5-things-to-do-in-busan/)
 2. **Ebéd:** hal vagy egy tál busani **돼지국밥** (disznóleves rizzsel) Nampo környékén.

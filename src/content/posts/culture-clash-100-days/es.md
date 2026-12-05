@@ -47,6 +47,8 @@ words: ["baegil", "keopeultem", "bogo-sipeo", "ikssip"]
 
 ---
 
+<figure class="photo"><img src="/photos/kc-heart-pothole.webp" alt="A heart-shaped puddle on the road" loading="lazy" /><figcaption>A heart-shaped puddle on the road. Foto: KChingu</figcaption></figure>
+
 ## Escena 3: El visto
 
 *(Máté está jugando al fútbol. Su móvil lleva dos horas en la mochila.)*

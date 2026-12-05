@@ -38,6 +38,8 @@ La mayor parte del público en la actuación de un grupo son **miembros del fan 
 ## Forma 2: Solicitudes oficiales para el público
 A veces las cadenas aceptan en sus webs **solicitudes gratuitas de público general**. Hay pocas plazas, las páginas están casi siempre en coreano y algunas piden verificación con teléfono o documento de identidad coreano, lo que lo complica a los visitantes. Sigue la web oficial y las cuentas sociales del programa, y solicita lo antes que te permitan.
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Ilustración: KChingu</figcaption></figure>
+
 ## Forma 3: Paquetes turísticos de pago
 Algunas plataformas de viajes venden **paquetes de programas musicales** con entrada garantizada o gestionada para visitantes extranjeros. Cuestan dinero y no se promete el cartel: verás a quien actúe esa semana. Antes de reservar, revisa las normas de edad, qué incluye y las reseñas recientes.
 

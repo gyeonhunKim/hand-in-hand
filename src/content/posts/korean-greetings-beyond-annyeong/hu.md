@@ -46,6 +46,8 @@ Kilépsz egy kávézóból? Te azt mondod, **안녕히 계세요**; a személyze
 - **감사합니다!** amikor fizetsz vagy távozol. Válaszolj te is **감사합니다**-val, vagy **수고하세요**-val.
 - 👉 Éttermekbe: [Top 5 koreai éttermi kifejezés](/hu/posts/top5-korean-restaurant-phrases/) · szállodába: [koreai kifejezések szállodába](/hu/posts/korean-phrases-for-hotels/)
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Illusztráció: KChingu</figcaption></figure>
+
 ## Meghajlás
 Az 안녕하세요 mellé egy kis **biccentés vagy enyhe meghajlás** jár, főleg idősebbeknek. A mélyebb meghajlás hivatalos pillanatokra való. Nem kell tökéletesnek lennie; egy mosoly és egy biccentés már udvariasnak tűnik.
 

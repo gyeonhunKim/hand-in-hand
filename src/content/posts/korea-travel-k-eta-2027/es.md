@@ -41,6 +41,8 @@ Muchos países europeos no necesitan visado para Corea, pero **no** están en la
 2. Solicítalo **al menos unos días antes** de tu vuelo.
 3. Guarda la aprobación en tu móvil.
 
+<figure class="photo"><img src="/photos/art-subway-map.webp" alt="Getting around by subway" loading="lazy" /><figcaption>Getting around by subway. Ilustración: KChingu</figcaption></figure>
+
 ## ¿Estás exento? Aun así necesitas la tarjeta de llegada
 
 - Aunque no necesites el K-ETA, normalmente tienes que rellenar una **tarjeta de llegada**. Puedes hacerlo en línea antes de volar (la **tarjeta e-Arrival**), lo que ahorra tiempo en el aeropuerto.

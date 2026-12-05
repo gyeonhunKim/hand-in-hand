@@ -30,6 +30,8 @@ pubDate: 2026-12-03T12:20:00Z
 ## 2. 성 이슈트반 대성당 앞 (Szent István Bazilika)
 요즘 가장 인기 있는 곳. 저녁마다 **대성당 벽면 조명 쇼**, 트리 주변엔 **작은 아이스링크**. 사진은 여기가 제일 예뻐요. 대신 저녁엔 정말 붐벼요.
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="공책을 펼친 공부 책상" loading="lazy" /><figcaption>공책을 펼친 공부 책상. 일러스트: KChingu</figcaption></figure>
+
 ## 꼭 먹을 음식 6가지
 
 | 음식 | 설명 |

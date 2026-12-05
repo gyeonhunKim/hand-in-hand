@@ -43,6 +43,8 @@ In einer überfüllten Seouler U-Bahn sorgt ein leises **잠시만요** dafür, 
 | 죄송한데, 사진 좀 찍어 주실 수 있어요? | Entschuldigung, könnten Sie ein Foto von uns machen? |
 | 죄송한데, 이거 어디예요? | Entschuldigung, wo ist das hier? (während du deine Karte zeigst) |
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Illustration: KChingu</figcaption></figure>
+
 ## Wie Koreaner antworten
 - **괜찮아요** (*gwaenchanayo*) = „Schon gut.“ Die häufigste Antwort.
 - **아니에요** = „Nein, ist schon in Ordnung.“

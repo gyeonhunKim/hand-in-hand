@@ -34,6 +34,8 @@ Kompleks apartemen baru di Korea biasanya **dijual sebelum selesai dibangun**. P
 
 Lebih dari 65 orang mendaftar untuk setiap unit. Sebenarnya ini **kurang dari separuh tahun lalu (sekitar 156 banding 1)**, tapi tetap lebih dari sepuluh kali lipat rata-rata nasional. Beberapa kompleks di Gangnam dilamar ratusan atau ribuan orang per unit, sementara banyak tempat di luar ibu kota tidak bisa memenuhi kuotanya. Berita Korea menyebut ini "konsentrasi di Seoul."
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Ilustrasi: KChingu</figcaption></figure>
+
 ## Jeonse dan wolse: bagian yang paling aneh bagi orang asing
 
 | Jenis | Cara kerjanya | Dalam satu kalimat |

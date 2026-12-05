@@ -45,6 +45,8 @@ Az Ulthera a híres fókuszált ultrahangos lifting kezelés. Sokan elégedettek
 - **Mielőtt fizetsz:** a klinikákat a **lövésszám** alapján hasonlítsd össze, ne a hirdetett ár alapján, és ellenőrizd, hogy a készülék valódi Ulthera-e (kérd, hogy mutassák meg a fejet/kazettát).
 - **Olcsóbb rokonok:** a koreai HIFU készülékek, például a Shurink (슈링크) sokkal olcsóbbak. Ezek más készülékek, ezért ne várj teljesen azonos eredményt.
 
+<figure class="photo"><img src="/photos/art-skincare-shelf.webp" alt="Skincare on a shelf" loading="lazy" /><figcaption>Skincare on a shelf. Illusztráció: KChingu</figcaption></figure>
+
 ## Szintén népszerű Koreában
 
 | Kezelés | Mi ez | Hozzávetőleges ár |

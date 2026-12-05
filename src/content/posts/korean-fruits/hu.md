@@ -25,6 +25,8 @@ pubDate: 2026-12-01T05:04:00Z
 
 A **배** (*bae*) jelentése *körte*, de *has* és *hajó* is! A **귤** (csedzsui mandarin) pedig a klasszikus koreai téli nasi: egy doboz belőle a takaró mellett maga a boldogság.
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. Illusztráció: KChingu</figcaption></figure>
+
 **Ez a táblázat más nyelveken:** [Español](/infographics/es/korean-fruits.png) · [Português](/infographics/pt/korean-fruits.png) · [Français](/infographics/fr/korean-fruits.png) · [Deutsch](/infographics/de/korean-fruits.png) · [Magyar](/infographics/hu/korean-fruits.png) · [Bahasa Indonesia](/infographics/id/korean-fruits.png)
 
 <div class="kcorner">

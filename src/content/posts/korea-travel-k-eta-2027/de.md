@@ -41,6 +41,8 @@ Viele europäische Länder sind für Korea visumfrei, stehen aber **nicht** auf 
 2. Beantrage sie **mindestens ein paar Tage vor** deinem Flug.
 3. Behalte die Genehmigung auf deinem Handy.
 
+<figure class="photo"><img src="/photos/art-subway-map.webp" alt="Getting around by subway" loading="lazy" /><figcaption>Getting around by subway. Illustration: KChingu</figcaption></figure>
+
 ## Befreit? Die Arrival Card brauchst du trotzdem
 
 - Auch wenn du keine K-ETA brauchst, musst du normalerweise trotzdem eine **Arrival Card** ausfüllen. Das geht vor dem Flug online (die **e-Arrival Card**) und spart dir Zeit am Flughafen.

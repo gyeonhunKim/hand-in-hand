@@ -23,6 +23,8 @@ Die Skigebiete setzen Schneekanonen ein, deshalb sind die Pisten auch bei wenig 
 - **Anreise:** In der Saison bietet das Resort **Ski-Shuttlebusse** ab Seoul an; **reserviere deine Plätze vorher**.
 - **Gut für:** Gruppen und Familien. Neben dem Skifahren gibt es **Snowy Land** (Rodeln und Schneespaß), und am Wochenende ist es voll.
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Illustration: KChingu</figcaption></figure>
+
 ## 3. Konjiam Resort (곤지암리조트): Nachtskifahren
 - **Wo:** Gwangju, Provinz Gyeonggi (nicht die Stadt Gwangju im Süden).
 - **Anreise:** U-Bahn der **Gyeonggang-Linie** bis **Bahnhof Gonjiam**, dann der Shuttle des Resorts.

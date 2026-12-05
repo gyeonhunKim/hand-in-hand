@@ -33,6 +33,8 @@ A Starbucks Korea-nak van néhány **régióhoz kötődő tematikus üzlete**. K
 
 További különleges üzletek: a Yangpyeong DTR, a The Bukhangang R és a Daegu Jongno Gotaek (egy hagyományos házban). A nyitvatartás és a menük változnak, ezért indulás előtt érdemes ellenőrizni.
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. Illusztráció: KChingu</figcaption></figure>
+
 ## 3. Csak Koreában kapható menük és termékek
 
 - A **Csedzsu-szigeti üzletekben** csak ott kapható italokat és helyi alapanyagokból készült ételeket árulnak. Lásd a [Csedzsu útikalauzunkat](/hu/posts/jeju-travel-guide/).

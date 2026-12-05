@@ -49,6 +49,8 @@ Turis sering bisa mendapatkan pengembalian PPN untuk pembelian yang lebih besar:
 ## Lightstick (응원봉)
 Lightstick resmi dijual di toko agensi, lokasi konser (booth merchandise) dan toko online resmi. Beli yang resmi: yang palsu tidak bisa terhubung ke sistem Bluetooth konser. 👉 [Panduan konser](/id/posts/kpop-concert-etiquette-fanchant/) · [Penjelasan lightstick](/id/posts/kpop-lightstick-guide/)
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Ilustrasi: KChingu</figcaption></figure>
+
 ## Toko agensi & pop-up
 Agensi-agensi besar punya toko resmi dan sering membuka **toko pop-up** (팝업스토어) untuk comeback, terutama di **Seongsu-dong**, **Hongdae** dan mal-mal besar. Cek media sosial grupnya sebelum perjalananmu.
 

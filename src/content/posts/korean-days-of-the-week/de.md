@@ -23,6 +23,8 @@ Jeder Tag ist nach einem Element benannt! Speichere dir die Übersicht, teile si
 
 ## Ein Tipp von einem Koreaner
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Illustration: KChingu</figcaption></figure>
+
 Wusstest du schon? Die koreanischen Wochentage stammen vom Mond, von der Sonne und den fünf Elementen: **월** Mond, **화** Feuer, **수** Wasser, **목** Holz, **금** Metall, **토** Erde, **일** Sonne. Koreaner kürzen sie oft ab: **월화수목금** = Montag bis Freitag. Und **불금** („Feuer-Freitag“) ist der Freitagabend!
 
 <div class="kcorner">

@@ -35,6 +35,8 @@ Szöul híres hagyományos utcája, ráadásul központi helyen van. A főutcán
 ## Hogyan juss oda?
 **Jongno 3-ga állomás** (1-es, 3-as, 5-ös vonal), **4-es kijárat**: kelj át az úton, és 2–3 perc múlva már a sikátorokban vagy. Nagy állomás, ezért nézd meg a kijárat számát a Naver Mapen.
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Illusztráció: KChingu</figcaption></figure>
+
 ## Féltényes program
 1. **Késő délelőtt:** **Changdeokgung** és a Titkos Kert (vezetett túra, foglalj előre; hétfőn zárva) 👉 [Szöuli paloták útikalauza](/hu/posts/seoul-palaces-guide/)
 2. **Ebéd:** Ikszeondong sikátorai. A hétköznapi ebéd verhetetlen a hétvégi sorokkal szemben.

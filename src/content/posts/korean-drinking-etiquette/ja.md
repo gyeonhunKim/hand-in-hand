@@ -16,6 +16,8 @@ pubDate: 2026-12-01T10:56:00Z
 ## 顔をそむける
 年がかなり上の人(上司や友達の親など)と飲むときは、年下の人は少し顔をそむけて飲みます。ささやかな敬意の表れです。
 
+<figure class="photo"><img src="/photos/kto-samgyeopsal.webp" alt="Samgyeopsal (pork belly)" loading="lazy" /><figcaption>Samgyeopsal (pork belly). 写真: 韓国観光公社 / 프레임스튜디오（公共ヌリ第1類型）</figcaption></figure>
+
 ## よく耳にする言葉
 - **건배!** (*geonbae*):乾杯!
 - **원샷!** (*wonsyat*):一気飲み!(少し口をつけるだけでも大丈夫です。)

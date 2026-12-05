@@ -30,6 +30,8 @@ Setiap acara punya rumusnya sendiri, biasanya campuran dari **streaming dan undu
 ## 1위 dan 첫 1위
 **1위** (*irwi*) = juara pertama. **첫 1위** (*cheot irwi*) = kemenangan **pertama kali** sebuah grup. Untuk grup dari agensi kecil, ini bisa memakan waktu bertahun-tahun, makanya idol menangis, berterima kasih kepada orang tua, dan fans membuat nama grup mereka trending di seluruh dunia.
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Ilustrasi: KChingu</figcaption></figure>
+
 ## Panggung encore (앵콜 무대)
 Sang pemenang menyanyi lagi sambil memegang trofi. Biasanya suasananya heboh dan berantakan dengan cara yang menyenangkan: vokal live sambil menangis atau tertawa, para member berpelukan, ada yang lupa lirik. Fans suka sekali klip-klip ini.
 

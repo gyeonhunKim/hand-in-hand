@@ -35,6 +35,8 @@ In dieser Klinik gilt: **Kein Bluttest, kein Rezept.** Er prüft, ob das Medikam
 ## 3. Der Kauf in der Apotheke
 Den Pen bezahlst du in der Apotheke mit deinem Rezept. Der Bestand kann ausgehen, ruf also ein paar Apotheken in deiner Nähe an. **Halte dich bei Dosis und Injektion nur an die Anweisungen deines Arztes**: Wenn du Methoden aus dem Internet nachmachst, kann die Dosis ungenau werden.
 
+<figure class="photo"><img src="/photos/art-skincare-shelf.webp" alt="Skincare on a shelf" loading="lazy" /><figcaption>Skincare on a shelf. Illustration: KChingu</figcaption></figure>
+
 ## 4. Was du vermeiden solltest
 - **Online-Verkäufer, Verkäufer in sozialen Medien und „Importe“ ohne Rezept.** Europäische Behörden haben vor **gefälschten Pens** gewarnt, die online verkauft werden. Kaufe nur in der Apotheke.
 - Das Rezept einer anderen Person mitbenutzen.

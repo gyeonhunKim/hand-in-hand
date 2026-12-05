@@ -26,6 +26,8 @@ Daftar kosakata Korea yang paling gampang? **Judul lagu.** Toh kamu akan mendeng
 **신호등 = lampu lalu lintas.** Tentang usia awal dua puluhan ketika kamu tidak tahu harus berhenti atau jalan. Kata ini juga sangat berguna saat menunjukkan arah.
 👉 [Cari di YouTube](https://www.youtube.com/results?search_query=%EC%9D%B4%EB%AC%B4%EC%A7%84+%EC%8B%A0%ED%98%B8%EB%93%B1)
 
+<figure class="photo"><img src="/photos/art-music-stage.webp" alt="A music show stage" loading="lazy" /><figcaption>A music show stage. Ilustrasi: KChingu</figcaption></figure>
+
 ## <span class="num">4</span> DAY6: 한 페이지가 될 수 있게 (han peijiga doel su itge), "Time of Our Life" (2019)
 
 **페이지 = halaman, 한 = satu.** "Supaya kita bisa menjadi satu halaman (dari kisah satu sama lain)". Fakta menarik: bertahun-tahun setelah dirilis, lagu ini naik lagi di tangga lagu Korea.

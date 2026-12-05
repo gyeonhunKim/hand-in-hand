@@ -35,6 +35,8 @@ Momen terakhir itulah yang membuatnya jadi bahan pembicaraan. Trofi acara musik 
 
 Meomuru adalah vokalis AI virtual. Proyek ini berasal dari **Gloryweave**, tim produksi yang terdiri dari komposer-produser **Lee Yong-seok (Martin East)** dan **Choi Sung-hyuk (Beatjaru)**. Melodi dan vokal dibuat dengan Suno; perencanaan, lirik, dan arahan produksi dikerjakan oleh manusia.
 
+<figure class="photo"><img src="/photos/art-album-stack.webp" alt="A stack of albums" loading="lazy" /><figcaption>A stack of albums. Ilustrasi: KChingu</figcaption></figure>
+
 ## Kenapa judulnya begitu menohok bagi orang Korea
 
 **어른** (eoreun) berarti *orang dewasa*, dan di Korea ini kata yang berat. Menjadi 어른 bukan soal umur: artinya punya pekerjaan yang stabil, tempat tinggal sendiri, dan menjadi orang yang bisa menjaga orang lain. Banyak orang Korea di usia 20-an dan 30-an merasa tertinggal dari daftar itu.

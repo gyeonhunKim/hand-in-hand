@@ -47,6 +47,8 @@ words: ["baegil", "keopeultem", "bogo-sipeo", "ikssip"]
 
 ---
 
+<figure class="photo"><img src="/photos/kc-heart-pothole.webp" alt="길 위의 하트 모양 웅덩이" loading="lazy" /><figcaption>길 위의 하트 모양 웅덩이. 사진: KChingu</figcaption></figure>
+
 ## 장면 3: 읽씹
 
 *(마테는 축구 중. 폰은 두 시간째 가방 안.)*

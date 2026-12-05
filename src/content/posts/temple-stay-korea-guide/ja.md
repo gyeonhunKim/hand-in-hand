@@ -26,6 +26,8 @@ pubDate: 2026-12-03T09:20:00Z
 - 静かに話し、お酒やお肉は禁止で、スケジュールに従います。
 - お部屋はシンプルで、オンドルの床にマットを敷いて寝ます。男女別の相部屋になることもあります。
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. イラスト: KChingu</figcaption></figure>
+
 ## 持ち物
 洗面用具、タオル(提供があるか確認してください)、暖かい靴下、早朝用の薄手の上着、そして開かれた心。
 

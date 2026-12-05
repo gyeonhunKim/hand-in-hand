@@ -36,6 +36,8 @@ Egy hegytetői fellegvár, ahonnan lenézel a **Dunakanyarra**, ahol a folyó é
 ## 3. Esztergom
 Magyarország legnagyobb **bazilikája**. Ha átsétálsz a híd túloldalára, már **Szlovákiában** vagy. Visegráddal együtt kiad egy teljes Dunakanyar-napot.
 
+<figure class="photo"><img src="/photos/kc-bratislava-cumil.webp" alt="The Čumil statue, Bratislava" loading="lazy" /><figcaption>The Čumil statue, Bratislava. Fotó: KChingu</figcaption></figure>
+
 ## 4. Gödöllő
 A kastély, amelyet **Sisi** királyné szeretett. Fél napos kirándulás a HÉV-vel.
 

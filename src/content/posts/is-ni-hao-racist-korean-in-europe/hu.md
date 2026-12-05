@@ -39,6 +39,8 @@ Eleinte őszintén **rosszul esett, és azt gondoltam: „Szóval ilyen érzés 
 
 Azt hinni, hogy minden ázsiai kínai, **tudatlanság**: idegesítő, de gyakran egy mondattal rendezhető. A „ching chang chong" és a ferdeszem-mozdulat viszont **szándékos**.
 
+<figure class="photo"><img src="/photos/kc-rome-street-corner.webp" alt="A street corner in Rome" loading="lazy" /><figcaption>A street corner in Rome. Fotó: KChingu</figcaption></figure>
+
 ## Hogyan reagálj
 - **Először a biztonság.** Csoport, vagy ittas emberek? **Ne szállj vitába, menj tovább.** A vita megnyeréséből nem lesz semmi hasznod.
 - **Egy ember, egy gyerek vagy sima tudatlanság:** egy rövid helyreigazítás elég. „Koreai vagyok." vagy „Ez nem szép."

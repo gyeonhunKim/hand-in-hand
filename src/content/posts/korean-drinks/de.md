@@ -25,6 +25,8 @@ Bestelle dein Getränk auf Koreanisch. Speichere dir die Übersicht, teile sie m
 
 Bestelle alles mit **___ 주세요** (*___ juseyo*), „___ bitte“: **물 주세요** (Wasser bitte), **커피 한 잔 주세요** (einen Kaffee bitte). In koreanischen Restaurants ist Wasser meistens kostenlos und zur Selbstbedienung!
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. Illustration: KChingu</figcaption></figure>
+
 **Diese Übersicht in anderen Sprachen:** [Español](/infographics/es/korean-drinks.png) · [Português](/infographics/pt/korean-drinks.png) · [Français](/infographics/fr/korean-drinks.png) · [Deutsch](/infographics/de/korean-drinks.png) · [Magyar](/infographics/hu/korean-drinks.png) · [Bahasa Indonesia](/infographics/id/korean-drinks.png)
 
 <div class="kcorner">

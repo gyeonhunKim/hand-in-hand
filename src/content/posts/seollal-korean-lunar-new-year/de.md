@@ -20,6 +20,8 @@ Am Morgen knien Kinder und jüngere Familienmitglieder vor den Älteren nieder u
 ## 세뱃돈 (sebaetdon): Neujahrsgeld
 Nach der Verbeugung geben die Älteren Geld in einem Umschlag, meist mit ein paar guten Ratschlägen (**덕담**, *deokdam*). Für Kinder ist es der schönste Tag des Jahres. Für Erwachsene ist es der Moment, in dem man anfängt, es zu *geben*.
 
+<figure class="photo"><img src="/photos/art-calendar.webp" alt="A calendar" loading="lazy" /><figcaption>A calendar. Illustration: KChingu</figcaption></figure>
+
 ## 차례 (charye): das Ahnenritual
 Viele Familien decken am Morgen einen Tisch mit Essen für ihre Vorfahren: Reiskuchen, Obst, Fisch und jede Menge **전** (*jeon*, in der Pfanne gebratene Pfannkuchen). Stundenlang Jeon zu machen ist eine berühmte Seollal-Pflicht, und immer mehr Familien halten es heute einfach oder lassen es ganz weg.
 

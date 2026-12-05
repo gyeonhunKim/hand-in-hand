@@ -43,6 +43,8 @@ En un metro de Seúl abarrotado, un **잠시만요** dicho en voz baja hace que 
 | 죄송한데, 사진 좀 찍어 주실 수 있어요? | Perdone, ¿podría hacernos una foto? |
 | 죄송한데, 이거 어디예요? | Perdone, ¿dónde está esto? (mostrando tu mapa) |
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Ilustración: KChingu</figcaption></figure>
+
 ## Cómo responden los coreanos
 - **괜찮아요** (*gwaenchanayo*) = "No pasa nada." La respuesta más común.
 - **아니에요** = "No, no es nada."

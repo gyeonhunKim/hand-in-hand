@@ -17,6 +17,8 @@ Kérlek, adj kedvezményt. Csak hagyományos piacokon és utcai standoknál hasz
 ## <span class="num">3</span> 입어 봐도 돼요? (ibeo bwado dwaeyo?)
 Felpróbálhatom? Cipőnél: **신어 봐도 돼요?** (*sineo bwado dwaeyo?*)
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Illusztráció: KChingu</figcaption></figure>
+
 ## <span class="num">4</span> 카드 돼요? (kadeu dwaeyo?)
 Fizethetek kártyával? Koreában szinte mindenhol lehet, de a kis standok néha jobban szeretik a készpénzt.
 

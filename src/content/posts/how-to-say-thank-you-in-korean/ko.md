@@ -37,6 +37,8 @@ words: [gamsa]
 ## "천만에요" 대신
 한국 사람은 **아니에요**를 제일 많이 써요. **별말씀을요**는 공손하게, **천만에요**는 교과서 느낌, 친구끼리는 **뭘\~**.
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="말풍선" loading="lazy" /><figcaption>말풍선. 일러스트: KChingu</figcaption></figure>
+
 ## 여행에서
 
 | 상황 | 표현 |

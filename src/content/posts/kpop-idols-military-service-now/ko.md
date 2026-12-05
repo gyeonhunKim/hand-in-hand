@@ -58,6 +58,8 @@ sources:
 
 SM엔터테인먼트가 두 사람의 2025년 12월 입대를 같은 날 발표했고, 둘은 함께 훈련소에 들어갔어요.
 
+<figure class="photo"><img src="/photos/art-confetti-stage.webp" alt="무대 위 꽃가루" loading="lazy" /><figcaption>무대 위 꽃가루. 일러스트: KChingu</figcaption></figure>
+
 ## 스트레이 키즈: 2027년 첫 입대
 
 JYP엔터테인먼트는 **2026년 11월 5일**, **리노**가 **2027년 1분기**에 병역 의무를 시작한다고 발표했어요. 스트레이 키즈 첫 입대 멤버예요. 정확한 날짜와 복무 형태는 아직 발표되지 않았고, 입대일 이후 투어 공연에는 참여하지 않아요. 스테이라면 [필릭스는 누구?](/ko/posts/who-is-stray-kids-felix/)도 읽어 보세요.

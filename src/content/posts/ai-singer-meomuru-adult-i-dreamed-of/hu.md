@@ -35,6 +35,8 @@ Ez az utolsó pillanat tette igazán beszédtémává. Egy zenei műsor trófeá
 
 A Meomuru virtuális MI-énekes. A projekt a **Gloryweave** produceri csapattól származik, amelyet két zeneszerző-producer, **Lee Yong-seok (Martin East)** és **Choi Sung-hyuk (Beatjaru)** alkot. A dallamot és a vokált a Suno generálta; a tervezést, a szöveget és a produceri irányítást emberek végezték.
 
+<figure class="photo"><img src="/photos/art-album-stack.webp" alt="A stack of albums" loading="lazy" /><figcaption>A stack of albums. Illusztráció: KChingu</figcaption></figure>
+
 ## Miért érinti ennyire mélyen a koreaiakat a cím
 
 Az **어른** (eoreun) jelentése *felnőtt*, és Koreában ez nehéz szó. Felnőttnek lenni nem a korról szól: stabil munkát, saját lakást jelent, azt, hogy képes vagy gondoskodni másokról. Sok húszas-harmincas koreai úgy érzi, lemaradt ezen a listán.

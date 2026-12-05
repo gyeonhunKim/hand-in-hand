@@ -36,6 +36,8 @@ Para los coreanos, "aguas termales" significa una casa de baños. Un baño de Bu
 3. Pasa entre piscinas de distintas temperaturas, **de 20 a 30 minutos cada vez**, y bebe agua.
 4. Los precios dependen del día, la hora y de si eliges taquilla o cabina. **Consulta la web oficial**; reservar en línea es lo más fácil.
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Ilustración: KChingu</figcaption></figure>
+
 ## Consejos locales
 - **Széchenyi en una tarde de invierno** es lo mejor: aire helado, agua humeante.
 - Las tardes de fin de semana están llenas; las **mañanas entre semana** son tranquilas.

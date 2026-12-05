@@ -60,6 +60,8 @@ Añade **‑(으)ㄴ 거** a un verbo: **합격한 거 축하해!** (*hap-gyeo-k
 
 **전역 축하해요** es la frase que escriben los fans cuando un idol termina el servicio militar.
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="Hearts" loading="lazy" /><figcaption>Hearts. Ilustración: KChingu</figcaption></figure>
+
 ## Para darle más fuerza
 - **진심으로 축하드립니다** (*jin-si-meu-ro chu-ka-deu-rim-ni-da*): te felicito sinceramente. Ideal para tarjetas y discursos.
 - **정말 축하해!** / **너무 축하해!**: de verdad, me alegro muchísimo por ti.

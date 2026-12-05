@@ -25,6 +25,8 @@ A szerelmednek, a párodnak, a biasodnak. Mentsd el a táblázatot, oszd meg a t
 
 A koreai párok megünneplik a **100 napot** (백일), a **200 napot**, sőt minden hónap 14-én még "szerelem napjuk" is van. Mondd azt, hogy **보고 싶어** (hiányzol), és bármelyik koreai párod elolvad.
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="Hearts" loading="lazy" /><figcaption>Hearts. Illusztráció: KChingu</figcaption></figure>
+
 **Ez a táblázat más nyelveken:** [Español](/infographics/es/korean-love-words.png) · [Português](/infographics/pt/korean-love-words.png) · [Français](/infographics/fr/korean-love-words.png) · [Deutsch](/infographics/de/korean-love-words.png) · [Magyar](/infographics/hu/korean-love-words.png) · [Bahasa Indonesia](/infographics/id/korean-love-words.png)
 
 <div class="kcorner">

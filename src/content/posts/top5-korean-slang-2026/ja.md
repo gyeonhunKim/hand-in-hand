@@ -41,6 +41,8 @@ sources:
 
 ⚠️ 友達限定です。上司や年上の人に아자스と言ったら大失敗です。その場合は**감사합니다 (gamsahamnida)** を使いましょう。
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. イラスト: KChingu</figcaption></figure>
+
 ## <span class="num">4</span> 킹받네 (kingbanne):めちゃくちゃムカつく
 
 **King** + **열받다**(腹が立つ)で、キング級のイライラという意味です。ただし本気で怒っているのではなく、にやっと笑いながら言います。友達にからかわれたときや、ゲームが最悪のタイミングでラグったときにぴったりです。

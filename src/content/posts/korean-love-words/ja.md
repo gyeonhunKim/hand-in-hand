@@ -25,6 +25,8 @@ pubDate: 2026-12-01T05:06:00Z
 
 韓国のカップルは**100日**（백일）や**200日**をお祝いしますし、毎月14日を「ラブデー」にしているカップルもいます。**보고 싶어**（会いたい）と言えば、韓国人の恋人はきっとキュンとしますよ。
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="Hearts" loading="lazy" /><figcaption>Hearts. イラスト: KChingu</figcaption></figure>
+
 **このチャートの他の言語版：** [Español](/infographics/es/korean-love-words.png) · [Português](/infographics/pt/korean-love-words.png) · [Français](/infographics/fr/korean-love-words.png) · [Deutsch](/infographics/de/korean-love-words.png) · [Magyar](/infographics/hu/korean-love-words.png) · [Bahasa Indonesia](/infographics/id/korean-love-words.png)
 
 <div class="kcorner">

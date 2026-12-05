@@ -44,6 +44,8 @@ Prices were reported at around **₩6,000–8,000 per cookie**, with premium one
 - **"I tried it too."** Queuing for the hot thing and posting it is part of the fun. Koreans have a word for this pattern: a fast boom, then a fast fade. Remember **tanghulu** (candied fruit) in 2023?
 - **Short cycles.** Year-end reviews call dujjonku a textbook case of how fast dessert trends now rise and cool.
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. Illustration: KChingu</figcaption></figure>
+
 ## What came after
 
 The next wave in 2026 went **chewy and buttery**: **버터떡** (*butter tteok*, butter rice cake), **과일찹쌀떡** (fruit-filled chapssal mochi), butter bars and puddings, plus a "grandma" trend of modern **yakgwa** and traditional sweets. Many bakeries still sell dujjonku, now as a classic rather than a hunt.

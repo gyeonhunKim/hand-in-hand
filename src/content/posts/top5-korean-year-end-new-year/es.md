@@ -22,6 +22,8 @@ Una fiesta para "despedir el año", con amigos, compañeros de trabajo o tu anti
 
 Literalmente "Que recibas muchas bendiciones en el año nuevo". La frase coreana más importante de enero. Con amigos, la versión informal es **새해 복 많이 받아!**
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Ilustración: KChingu</figcaption></figure>
+
 ## <span class="num">4</span> 떡국 (tteokguk): sopa de pasteles de arroz de Año Nuevo
 
 Rodajas de pastel de arroz en un caldo claro. Según la tradición, **un plato te hace un año más viejo**, así que los niños coreanos bromean con comer dos platos para crecer más rápido.

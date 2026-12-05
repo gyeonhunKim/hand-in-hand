@@ -31,6 +31,8 @@ image: /photos/kto-hotteok.webp
 
 出汁で煮込まれた串です。好きな串を取り、最後に本数分を支払います。**出汁は紙コップで無料**で飲めます。
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. イラスト: KChingu</figcaption></figure>
+
 ## 6. ホパン(호빵):蒸しパン
 
 冬の間ずっと、**コンビニの蒸し器**で温かく売られています。あんこ、ピザ、野菜などがあります。[韓国コンビニガイド](/ja/posts/top5-korean-convenience-store/)

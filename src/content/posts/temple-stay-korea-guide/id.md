@@ -26,6 +26,8 @@ pubDate: 2026-12-03T09:20:00Z
 - Bicara pelan, tanpa alkohol atau daging, dan ikuti jadwal.
 - Kamarnya sederhana: kamu tidur di atas matras di lantai berpemanas, kadang di kamar bersama yang dipisah berdasarkan jenis kelamin.
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Ilustrasi: KChingu</figcaption></figure>
+
 ## Yang perlu dibawa
 Perlengkapan mandi, handuk (cek apakah disediakan), kaus kaki hangat, jaket tipis untuk pagi buta, dan pikiran yang terbuka.
 

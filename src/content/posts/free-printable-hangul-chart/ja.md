@@ -18,6 +18,8 @@ pubDate: 2026-12-01T09:00:00Z
 - **基本母音10個**と**合成母音11個**
 - 文字が組み合わさって音節になるしくみ:ㅎ + ㅏ + ㄴ = **한**
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. イラスト: KChingu</figcaption></figure>
+
 ## 使い方
 1. まず母音から覚えましょう。線と点だけでできています。
 2. 次に子音を、1日に数個ずつ覚えます。

@@ -21,6 +21,8 @@ sources:
 ## Anreise mit einer Tour (am bequemsten)
 Tagestouren ab Seoul holen dich in zentralen Gegenden wie Myeongdong oder Hongdae ab und verbinden Nami mit Orten, die mit öffentlichen Verkehrsmitteln schwer zu erreichen sind: dem **Garden of Morning Calm**, **Petite France**, dem **Gangchon Rail Bike** oder der **Alpaca World**. Ein gutes Angebot, wenn du an einem Tag mehrere Orte sehen willst, ohne umzusteigen.
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Illustration: KChingu</figcaption></figure>
+
 ## Tickets
 Die Nami-Insel nennt ihr Eintrittsticket **„Visum“**, denn die Insel bezeichnet sich augenzwinkernd als „Naminara Republic“. Das Ticket **beinhaltet die Hin- und Rückfahrt mit der Fähre**. Zum Zeitpunkt des Schreibens kostete ein Erwachsenenticket etwa **₩16.000–19.000**; prüfe den aktuellen Preis vor deiner Reise. Es gibt auch eine **Zipline** auf die Insel, falls du einen dramatischen Auftritt willst.
 

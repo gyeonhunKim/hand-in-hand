@@ -41,6 +41,8 @@ A név szójáték: a **핑계** jelentése "kifogás", a poén pedig az, hogy v
 ## Salon Drip (살롱드립)
 **Jang Do-yeon** humorista egy "szalonban" interjúvol meg egy-két vendéget. Gyors és évődő, a vendégek pedig gyakran viccesebb arcukat mutatják, mint a tévében. A legnézettebb adás, a *Lovely Runner* két sztárjával, **Byeon Woo-seokkal és Kim Hye-yoonnal**, durván két és fél évvel később is az 1. helyen áll, nagyjából **20 millió megtekintéssel**, és ez az egyetlen műsor, amelyben ők ketten együtt szerepeltek. 👉 [A Lovely Runner forgatási helyszínei](/hu/posts/lovely-runner-filming-locations/)
 
+<figure class="photo"><img src="/photos/art-music-stage.webp" alt="A music show stage" loading="lazy" /><figcaption>A music show stage. Illusztráció: KChingu</figcaption></figure>
+
 ## Jjanhanhyeong (짠한형)
 A veterán műsorvezető, **Shin Dong-yup** italt tölt, és olyan kérdéseket tesz fel, amilyeneket a tévé nem merne. A cím a **짠** (*jjan*, "egészségedre!") és a **형** (*hyeong*, "báty") szavak keveréke. Gyorstalpaló a koreai italozóasztal-kultúrába.
 

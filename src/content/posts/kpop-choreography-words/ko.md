@@ -31,6 +31,8 @@ pubDate: 2026-12-03T12:20:00Z
 ## 포인트 안무
 후렴의 대표 동작. 좋은 포인트 안무는 히트의 절반.
 
+<figure class="photo"><img src="/photos/art-music-stage.webp" alt="음악방송 무대" loading="lazy" /><figcaption>음악방송 무대. 일러스트: KChingu</figcaption></figure>
+
 ## 직캠
 한 멤버만 따라가는 영상. 직캠 하나로 스타가 되기도. 👉 [음악방송 정리](/ko/posts/korean-music-shows-explained/)
 

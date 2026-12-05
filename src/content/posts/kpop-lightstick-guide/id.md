@@ -35,6 +35,8 @@ Kebanyakan nama diakhiri dengan **봉** (*bong*, tongkat). Desainnya berubah sei
 
 **Lakukan satu atau dua hari sebelumnya**, perbarui firmware di rumah, dan bawa **baterai baru**: lokasi konser ramai dan pairing di tempat bisa lambat. Di luar konser, **mode mandiri (self mode)** memungkinkan kamu memilih warna sendiri.
 
+<figure class="photo"><img src="/photos/art-music-stage.webp" alt="A music show stage" loading="lazy" /><figcaption>A music show stage. Ilustrasi: KChingu</figcaption></figure>
+
 ## Tempat membeli
 - **Toko resmi** (toko agensi, Weverse Shop dan toko online resmi lainnya), **booth MD konser**, dan toko K-pop di Seoul. 👉 [Panduan belanja merchandise K-pop](/id/posts/kpop-merch-shopping-guide/)
 - **Hindari barang palsu**: harga sangat murah, tidak ada dukungan aplikasi, logo yang aneh. Barang palsu mungkin tidak bisa sinkron.

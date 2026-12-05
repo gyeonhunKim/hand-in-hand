@@ -64,6 +64,8 @@ Dua kebiasaan manis di bulan Januari: ulang tahun Winter jatuh tepat di Hari Tah
 
 Di Seoul, para penggemar merayakannya dengan **birthday café** (생일카페): kafe yang didekorasi dengan foto, dengan cup sleeve dan photo card gratis. [Apa itu birthday café?](/learn/saengil-cafe/) · [Panduan birthday café K-pop](/id/posts/kpop-birthday-cafe-guide/) · Cara menulis ucapannya: [Selamat ulang tahun dalam bahasa Korea](/id/posts/how-to-say-happy-birthday-in-korean/)
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Ilustrasi: KChingu</figcaption></figure>
+
 ## Latih bahasa Korea ala fans 🏁
 
 Coba [kuis bahasa Korea 10 soal](/quiz/#challenge): slang, kalimat drama, dan kalimat untuk traveling, dengan level expert di mana kamu menyusun kalimatnya sendiri.

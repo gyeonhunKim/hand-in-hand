@@ -38,6 +38,8 @@ pubDate: 2026-12-09T05:20:00Z
 
 ---
 
+<figure class="photo"><img src="/photos/kc-budapest-sunset-castle.webp" alt="Budapest at sunset" loading="lazy" /><figcaption>Budapest at sunset. Foto: KChingu</figcaption></figure>
+
 ## Escena 3: El combo sagrado del invierno
 
 *(Sala de estar: todos bajo una sola manta, un drama en la tele y una caja de mandarinas.)*

@@ -30,6 +30,8 @@ Cek prakiraan cuaca sebelum berangkat: [Korea Meteorological Administration](htt
 - Lip balm dan pelembap yang kaya: udaranya sangat kering. [Tips skincare musim dingin](/id/posts/kbeauty-winter-skincare/)
 - **핫팩** (*hat paek*, penghangat tangan) dari minimarket mana pun, murah dan sangat menolong
 
+<figure class="photo"><img src="/photos/art-calendar.webp" alt="A calendar" loading="lazy" /><figcaption>A calendar. Ilustrasi: KChingu</figcaption></figure>
+
 ## Yang bisa dilakukan di bulan Januari
 
 - **Matahari terbit Tahun Baru (1 Januari):** Orang Korea pergi ke pantai timur, pegunungan, atau Seongsan di Jeju untuk melihat matahari terbit pertama. [Malam Tahun Baru di Seoul](/id/posts/new-years-eve-in-seoul/)

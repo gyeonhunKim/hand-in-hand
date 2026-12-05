@@ -35,6 +35,8 @@ Di klinik ini, **tanpa tes darah, tidak ada resep.** Tes ini memeriksa apakah ob
 ## 3. Membelinya di apotek
 Kamu membayar pen di apotek dengan membawa resep. Stok bisa habis, jadi telepon beberapa apotek di dekatmu. **Ikuti hanya instruksi dokter soal dosis dan cara menyuntik**: meniru metode dari internet bisa membuat dosisnya tidak akurat.
 
+<figure class="photo"><img src="/photos/art-skincare-shelf.webp" alt="Skincare on a shelf" loading="lazy" /><figcaption>Skincare on a shelf. Ilustrasi: KChingu</figcaption></figure>
+
 ## 4. Yang harus dihindari
 - **Penjual online, penjual di media sosial, dan "barang impor" tanpa resep.** Badan regulator Eropa telah memperingatkan soal **pen palsu** yang dijual online. Belilah hanya dari apotek.
 - Memakai resep milik orang lain.

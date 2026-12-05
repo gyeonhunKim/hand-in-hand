@@ -30,6 +30,8 @@ Minden műsornak megvan a maga képlete, általában ezek keveréke: **digitáli
 ## 1위 és 첫 1위
 **1위** (*irwi*) = első hely. **첫 1위** (*cheot irwi*) = egy csoport **legelső** győzelme. Egy kis ügynökség csoportjának ez évekbe telhet, ezért sírnak az idolok, köszönik meg a szüleiknek, a rajongók pedig világszerte felviszik a csoport nevét a trendek közé.
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Illusztráció: KChingu</figcaption></figure>
+
 ## A ráadásszínpad (앵콜 무대)
 A győztes a trófeát tartva újra elénekli a dalt. Gyakran csodálatosan kaotikus: élő éneklés sírás vagy nevetés közben, ölelkező tagok, valaki elfelejti a szöveget. A rajongók imádják ezeket a videókat.
 

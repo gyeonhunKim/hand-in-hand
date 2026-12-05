@@ -43,6 +43,8 @@ Netflixの大ヒット作がHUNTR/Xとともにアリーナツアーへ。現時
 
 報道ではシカゴ、コロンバス、インディアナポリス、ピッツバーグ、シャーロット、ベルモントパーク、アトランタ、ロサンゼルス、ハミルトン（カナダ）も挙がっています。正確な日程は公式ツアーサイトで。
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. イラスト: KChingu</figcaption></figure>
+
 ## すでに終わった公演: aespa
 
 aespaのSYNK : COMPLÆXITYツアーは2026年9〜10月に北米を回り、2027年初めにヨーロッパで締めくくります。遠征するなら: [aespaヨーロッパツアー：会場と泊まる場所](/ja/posts/aespa-europe-tour-2027-where-to-stay/)

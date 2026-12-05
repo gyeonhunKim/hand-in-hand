@@ -64,6 +64,8 @@ Two nice January habits: Winter's birthday is New Year's Day, so her fans get tw
 
 In Seoul, fans celebrate with **birthday cafés** (생일카페): a café decorated with photos, with free cup sleeves and photo cards. [What is a birthday café?](/learn/saengil-cafe/) · [K-pop birthday café guide](/posts/kpop-birthday-cafe-guide/) · How to write the message: [Happy birthday in Korean](/posts/how-to-say-happy-birthday-in-korean/)
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Illustration: KChingu</figcaption></figure>
+
 ## Practise your fan Korean 🏁
 
 Try the [10-question Korean quiz](/quiz/#challenge): slang, drama lines and travel sentences, with an expert level where you build the sentence yourself.

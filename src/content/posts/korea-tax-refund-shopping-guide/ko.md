@@ -35,6 +35,8 @@ sources:
 
 물건은 **미사용 상태로 소지**하세요.
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="여행 준비" loading="lazy" /><figcaption>여행 준비. 일러스트: KChingu</figcaption></figure>
+
 ## 팁
 
 - **영수증당 최소 1만 5천 원** (VisitKorea): 한 매장에서 모아 사기.

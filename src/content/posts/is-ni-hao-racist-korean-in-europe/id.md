@@ -39,6 +39,8 @@ Awalnya aku jujur **merasa sedih dan berpikir, "Jadi begini rasanya rasisme."** 
 
 Menganggap semua orang Asia adalah orang Tiongkok itu **ketidaktahuan**: menyebalkan, tapi sering bisa diperbaiki dengan satu kalimat. "Ching chang chong" dan gerakan mata sipit itu **disengaja**.
 
+<figure class="photo"><img src="/photos/kc-rome-street-corner.webp" alt="A street corner in Rome" loading="lazy" /><figcaption>A street corner in Rome. Foto: KChingu</figcaption></figure>
+
 ## Cara menanggapinya
 - **Utamakan keselamatan.** Kelompok, atau orang yang habis minum? **Jangan ladeni; pergi saja.** Menang debat tidak memberimu apa-apa.
 - **Satu orang, anak kecil, atau murni ketidaktahuan:** koreksi singkat. "Aku orang Korea." atau "Itu tidak sopan." sudah cukup.

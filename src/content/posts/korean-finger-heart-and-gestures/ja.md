@@ -28,6 +28,8 @@ pubDate: 2026-12-03T12:20:00Z
 ## 머리 위 하트: 腕ハート
 両腕を頭の上に回して大きなハート。大勢の前やコンサート向き 👉 [K-POPコンサートのマナー](/ja/posts/kpop-concert-etiquette-fanchant/)
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. イラスト: KChingu</figcaption></figure>
+
 ## 볼하트と꽃받침
 ほっぺハートと「お花の台」（あごの下に両手）はいちばんかわいいポーズ。愛嬌に近いです 👉 [愛嬌フレーズ](/ja/posts/top5-korean-aegyo-phrases/)
 

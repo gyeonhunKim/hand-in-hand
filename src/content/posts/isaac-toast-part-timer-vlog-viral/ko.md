@@ -26,6 +26,8 @@ sources:
 
 **이삭토스트**는 철판에 버터 바른 빵을 굽고 계란, 햄, 치즈, 양배추에 **달콤한 소스**를 넣는 한국식 토스트 체인이에요. 서양 샌드위치와 전혀 다른 맛이라 외국인 관광객이 명동에서 줄 서는 메뉴 중 하나예요.
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="밥, 찌개, 반찬이 놓인 한국식 밥상" loading="lazy" /><figcaption>밥, 찌개, 반찬이 놓인 한국식 밥상. 일러스트: KChingu</figcaption></figure>
+
 ## 주문할 때 쓰는 한국어
 
 | 한국어 | 뜻 |

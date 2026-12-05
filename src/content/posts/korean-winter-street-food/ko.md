@@ -26,6 +26,8 @@ image: /photos/kto-hotteok.webp
 ## 5. 어묵
 꼬치 개수대로 계산하고 **국물은 무료**.
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="밥, 찌개, 반찬이 놓인 한국식 밥상" loading="lazy" /><figcaption>밥, 찌개, 반찬이 놓인 한국식 밥상. 일러스트: KChingu</figcaption></figure>
+
 ## 6. 호빵
 겨울 내내 **편의점 찜기**에. 팥, 피자, 야채. [편의점 가이드](/ko/posts/top5-korean-convenience-store/)
 

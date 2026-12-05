@@ -70,6 +70,8 @@ sources:
 - 25歳未満、30歳未満の母親、子育て中の親などに対する控除があります。給与担当に聞いてみましょう。
 - 2027年から、最低賃金で働く人の実効税率が引き下げられると報じられています。公式発表を確認してください。
 
+<figure class="photo"><img src="/photos/kc-budapest-cafe-iced-coffee.webp" alt="Iced coffee in a Budapest café" loading="lazy" /><figcaption>Iced coffee in a Budapest café. 写真: KChingu</figcaption></figure>
+
 ## 3. ハンガリーの韓国企業
 
 ハンガリーは、韓国のバッテリーメーカーにとってヨーロッパ最大級の拠点のひとつです。

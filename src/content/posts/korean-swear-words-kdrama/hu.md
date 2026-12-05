@@ -42,6 +42,8 @@ Nézel egy K-dramát, valaki dühös lesz, te pedig azt hallod, hogy **"아이�
 
 **바보** szelíd, párok és barátok között még aranyos is. A **꺼져** és a **닥쳐** azt mondják a drámák gonoszai és a mérges testvérek: ha egy idegennek mondod, veszekedést kezdtél.
 
+<figure class="photo"><img src="/photos/art-film-reel.webp" alt="Drama time" loading="lazy" /><figcaption>Drama time. Illusztráció: KChingu</figcaption></figure>
+
 ## Erős: értsd meg, de soha ne mondd 🔴
 
 Ezeket a szavakat bippelik a drámákban, vagy a feliratok szelídítik. Mi szándékosan félig elrejtve írjuk őket.

@@ -27,6 +27,8 @@ pubDate: 2026-12-02T07:30:00Z
 ## 6. 만난 지 5분 만에 "몇 살이에요?"
 나이에 따라 **말하는 방식**이 달라져요. 존댓말인지 반말인지, 서로 뭐라고 부를지(오빠, 언니…). 오지랖이 아니라 실용적인 거예요.
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="여행 준비" loading="lazy" /><figcaption>여행 준비. 일러스트: KChingu</figcaption></figure>
+
 ## 7. 커플룩
 커플이 **똑같은 옷**(커플룩)을 입기도 하고, 커플링은 아주 흔해요. 한국에선 로맨틱하지만, 일부 유럽 사람에겐 좀 과해 보이기도 해요. 😄
 

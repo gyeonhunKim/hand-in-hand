@@ -31,6 +31,8 @@ KBS 가요대축제, SBS 가요대전, MBC 가요대제전. 트로피 없이 특
 
 **2026–2027 시즌:** AAA 12월 5–6일(가오슝), **SBS 가요대전** 12월 24–25일(킨텍스, 30회 첫 이틀 개최), KBS·MBC 12월 말, **41회 골든디스크** 2027년 1월 9–10일(하노이). 전체 일정과 2026 MMA·MAMA 대상 수상자: [2026–2027 연말 시상식 총정리](/ko/posts/kpop-year-end-award-shows-2026/)
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="콘서트장의 응원봉 물결" loading="lazy" /><figcaption>콘서트장의 응원봉 물결. 일러스트: KChingu</figcaption></figure>
+
 ## 그 밖의 시상식
 
 | 시상식 | 특징 |

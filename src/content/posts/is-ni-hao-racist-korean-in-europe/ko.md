@@ -39,6 +39,8 @@ pubDate: 2026-12-03T12:20:00Z
 
 아시아인을 다 중국인으로 아는 **무지**는 기분 나쁘지만 대화로 풀릴 때가 많아요. 반면 **"칭챙총"이나 눈 찢기 제스처**는 의도가 분명한 차별이에요.
 
+<figure class="photo"><img src="/photos/kc-rome-street-corner.webp" alt="로마의 골목" loading="lazy" /><figcaption>로마의 골목. 사진: KChingu</figcaption></figure>
+
 ## 상황별 대처법
 - **안전이 먼저.** 상대가 무리이거나 술에 취했으면 **대꾸하지 말고 자리를 떠나세요.** 말싸움에서 이겨도 얻는 게 없어요.
 - **혼자, 아이, 무지로 보이면:** 짧게 정정. "I'm Korean." 또는 "That's not nice." 정도면 충분해요.

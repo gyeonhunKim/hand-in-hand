@@ -19,6 +19,8 @@ Episode 2 dari keranjang belanja asliku sebelum terbang kembali ke Eropa. Episod
 - **Slime gel pembersih debu**: membersihkan keyboard dan ventilasi AC mobil. Anehnya memuaskan.
 - **Mik karaoke Bluetooth**: karena orang Korea tanpa noraebang itu orang Korea yang sedih. 🎤 👉 [Kosakata noraebang dalam bahasa Korea](/id/posts/top5-noraebang-korean/)
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Ilustrasi: KChingu</figcaption></figure>
+
 ## 📱 Gadget
 - **Holder mobil MagSafe** dan **grip ponsel MagSafe** dari merek Korea: desainnya bagus dan jauh lebih murah di Korea.
 

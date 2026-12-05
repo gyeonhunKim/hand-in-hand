@@ -25,6 +25,8 @@ pubDate: 2026-12-01T05:04:00Z
 
 **배** (*bae*)は「梨」の意味ですが、「お腹」や「船」の意味もあるんです!そして**귤**(済州島のみかん)は、韓国の冬の定番おやつです。ブランケットの横にみかんがひと箱あれば、もう幸せそのものですよ。
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. イラスト: KChingu</figcaption></figure>
+
 **このチャートの他の言語版:** [Español](/infographics/es/korean-fruits.png) · [Português](/infographics/pt/korean-fruits.png) · [Français](/infographics/fr/korean-fruits.png) · [Deutsch](/infographics/de/korean-fruits.png) · [Magyar](/infographics/hu/korean-fruits.png) · [Bahasa Indonesia](/infographics/id/korean-fruits.png)
 
 <div class="kcorner">

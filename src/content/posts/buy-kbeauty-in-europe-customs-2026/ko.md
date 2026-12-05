@@ -17,6 +17,8 @@ sources:
 - 올리브영 글로벌은 **2026년 7월 31일** 주문부터 **품목 분류(HS 코드)당 3유로**를 결제 시 미리 받아요. 부가세도 추가돼요.
 - **프랑스**는 2026년 3월 1일부터 **소포세**가 따로 붙어요.
 
+<figure class="photo"><img src="/photos/art-skincare-shelf.webp" alt="선반 위 스킨케어" loading="lazy" /><figcaption>선반 위 스킨케어. 일러스트: KChingu</figcaption></figure>
+
 ## 팁
 1. 결제 화면에서 총액 확인
 2. 여러 종류보다 같은 품목 여러 개가 관세 면에서 유리할 수 있어요

@@ -43,6 +43,8 @@ Orang Korea jarang mengucapkan "sama-sama" secara harfiah. Biasanya:
 - **천만에요** (*cheonmaneyo*) = "Sama-sama." Bahasa buku pelajaran; benar, tapi terdengar agak kaku.
 - Dengan teman: **뭘\~** (*mwol*, "ah, apaan sih\~").
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Ilustrasi: KChingu</figcaption></figure>
+
 ## Terima kasih saat liburan
 
 | Situasi | Ucapkan |

@@ -28,6 +28,8 @@ Corea tiene una de las mayores densidades de cafés del mundo, y no son solo par
 - **Cafés temáticos:** de juegos de mesa, de animales, de personajes y de fotos.
 - **Cafés de cumpleaños (생일카페):** los fans alquilan un café para el cumpleaños de un idol, con fotos, pancartas y portavasos gratis. [Cafés de cumpleaños del K-pop](/learn/saengil-cafe/)
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. Ilustración: KChingu</figcaption></figure>
+
 ## Etiqueta
 
 1. Pide y paga en el mostrador; normalmente no hay servicio en la mesa.

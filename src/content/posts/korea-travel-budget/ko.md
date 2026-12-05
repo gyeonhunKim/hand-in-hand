@@ -66,6 +66,8 @@ sources:
 
 👉 이 예시의 코스: [한국 7일 일정: 서울, 경주, 부산](/ko/posts/korea-7-day-itinerary/)
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="여행 준비" loading="lazy" /><figcaption>여행 준비. 일러스트: KChingu</figcaption></figure>
+
 ## 돈이 어디로 나가나
 - **숙소**: 서울은 주말, 공휴일, 큰 콘서트 때 값이 뛰어요. 일찍 예약하고 명동이나 홍대에서 지하철 한두 정거장 떨어진 곳을 보라고 하세요. 👉 [서울 숙소 어디가 좋을까](/ko/posts/where-to-stay-in-seoul/)
 - **식비**: 한국 사람처럼 먹으면 싸요. 매일 밤 고기, 해산물, 술이면 금방 늘어요.

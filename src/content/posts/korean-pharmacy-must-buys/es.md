@@ -30,6 +30,8 @@ Una **약국** (*yakguk*, farmacia) coreana tiene un letrero con una cruz verde 
 - Las **tiendas de conveniencia** venden una pequeña variedad de medicamentos básicos (analgésicos, digestivos, tiritas).
 - Por la noche, busca farmacias con el letrero **"공공심야약국"** (farmacia nocturna), o ve a urgencias de un hospital si es algo grave.
 
+<figure class="photo"><img src="/photos/art-skincare-shelf.webp" alt="Skincare on a shelf" loading="lazy" /><figcaption>Skincare on a shelf. Ilustración: KChingu</figcaption></figure>
+
 ## Qué comprar según la situación
 
 | Situación | Qué pedir | Coreano |

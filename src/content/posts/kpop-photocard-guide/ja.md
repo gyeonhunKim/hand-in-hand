@@ -36,6 +36,8 @@ sources:
 - **포카 교환**はコンサートやポップアップ近くの集まり、オンラインではX（Twitter）で。グループの公式ハッシュタグを使い、送る前に相手の取引履歴を確認しましょう。
 - レアカードは転売でとても高くなることも。**偽物に注意**: 印刷、裏面、サイズを本物と比べて。
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. イラスト: KChingu</figcaption></figure>
+
 ## カードを守る
 - 推しのカードは**スリーブ**（インナースリーブ）＋**トップローダー**（硬質ケース）で。
 - コレクションにはカードポケット付きの**バインダー**。表紙をデコるファンも多いです。

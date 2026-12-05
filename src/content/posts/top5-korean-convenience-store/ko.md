@@ -27,6 +27,8 @@ words: ["pyeonuijeom", "one-plus-one", "samgakgimbap", "keomnamyeon", "banana-uy
 
 **1+1**(하나 사면 하나 더)과 **2+1** 스티커를 찾아보세요. 한국 사람들은 진심으로 이걸 보고 간식을 골라요. 음료가 제일 흔해요.
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="공책을 펼친 공부 책상" loading="lazy" /><figcaption>공책을 펼친 공부 책상. 일러스트: KChingu</figcaption></figure>
+
 ## <span class="num">5</span> 편의점 도시락
 
 **도시락**은 밥과 반찬 여러 가지가 들어 있는 한 끼 세트예요. 싸고 생각보다 맛있어요. 매장 전자레인지에 데워 드세요.

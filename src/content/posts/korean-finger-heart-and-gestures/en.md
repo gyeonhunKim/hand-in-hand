@@ -28,6 +28,8 @@ Cross your thumb and index finger. The most famous Korean gesture worldwide; ido
 ## 머리 위 하트: arm heart
 Both arms over your head in a big heart. For big crowds and concerts 👉 [K-pop concert etiquette](/posts/kpop-concert-etiquette-fanchant/)
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Illustration: KChingu</figcaption></figure>
+
 ## 볼하트 and 꽃받침
 The cheek heart and the "flower holder" (hands under your chin) are the cutest. They come close to aegyo 👉 [aegyo phrases](/posts/top5-korean-aegyo-phrases/)
 

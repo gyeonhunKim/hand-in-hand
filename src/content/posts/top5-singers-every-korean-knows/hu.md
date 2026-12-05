@@ -23,6 +23,8 @@ A világ a K-pop idolokat ismeri. De kérdezd meg a koreaiakat, mit énekelnek *
 
 Bársonyos hang, amely két évtizede meghatározza a koreai balladákat. Ez a dal a *My Love from the Star* című drámából való, úgyhogy lehet, hogy már ismered.
 
+<figure class="photo"><img src="/photos/art-music-stage.webp" alt="A music show stage" loading="lazy" /><figcaption>A music show stage. Illusztráció: KChingu</figcaption></figure>
+
 ## <span class="num">3</span> Kim Kwang-seok (김광석): a legenda
 
 **Ezzel kezdd:** 「서른 즈음에」 (*Around Thirty*, 1994)

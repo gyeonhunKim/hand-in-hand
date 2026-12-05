@@ -78,6 +78,8 @@ Korean YouTube titles are full of puns. Here's what each one really says.
 - **여우** = fox. In Korean, calling someone a fox can mean charming and clever.
 - **썰 푼다** (*sseol punda*) = "I'll spill the story", internet slang.
 
+<figure class="photo"><img src="/photos/art-music-stage.webp" alt="A music show stage" loading="lazy" /><figcaption>A music show stage. Illustration: KChingu</figcaption></figure>
+
 ## The words that show up in every episode
 
 | Korean | Romanisation | Meaning |

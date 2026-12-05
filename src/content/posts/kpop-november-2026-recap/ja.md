@@ -33,6 +33,8 @@ sources:
 
 **まず聴くならこれ:** テヨン。彼女の歌声は韓国の国宝級で、フルアルバムならバラードもアップテンポも楽しめます。
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. イラスト: KChingu</figcaption></figure>
+
 ## MAMA AWARDS 2026: 大阪で2日間
 
 **2026 MAMA AWARDS**は**11月20日・21日に京セラドーム大阪**で開かれ、Mnet Plusで世界配信されました。発表された出演者は、1日目が**CL**と**ENHYPEN**、2日目が**BIGBANG、IVE、LE SSERAFIM、ナヨン**。そう、ナヨンは同じ週にカムバックとMAMAのステージを両方こなしました。

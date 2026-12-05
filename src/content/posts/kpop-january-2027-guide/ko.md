@@ -64,6 +64,8 @@ sources:
 
 서울에서는 **생일카페**로 축하해요. 사진으로 꾸민 카페에서 컵홀더와 포토카드를 나눠 줘요. [생일카페란?](/ko/learn/saengil-cafe/) · [K-pop 생일카페 가이드](/ko/posts/kpop-birthday-cafe-guide/) · 축하 메시지 쓰는 법: [생일 축하해 한국어로](/ko/posts/how-to-say-happy-birthday-in-korean/)
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="콘서트장의 응원봉 물결" loading="lazy" /><figcaption>콘서트장의 응원봉 물결. 일러스트: KChingu</figcaption></figure>
+
 ## 한국어 퀴즈 🏁
 
 [10문제 한국어 챌린지](/ko/quiz/#challenge): 요즘 말, 드라마 대사, 여행 문장까지. 최상 난이도는 직접 문장을 만들어요.

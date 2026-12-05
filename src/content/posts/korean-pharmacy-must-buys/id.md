@@ -30,6 +30,8 @@ updatedDate: 2026-12-02T06:30:00Z
 - **Minimarket** menjual sedikit obat dasar (pereda nyeri, obat pencernaan, plester).
 - Larut malam, cari apotek dengan papan **"공공심야약국"** (apotek malam hari), atau pergi ke IGD rumah sakit kalau kondisinya serius.
 
+<figure class="photo"><img src="/photos/art-skincare-shelf.webp" alt="Skincare on a shelf" loading="lazy" /><figcaption>Skincare on a shelf. Ilustrasi: KChingu</figcaption></figure>
+
 ## Beli apa, sesuai situasi
 
 | Situasi | Minta | Korea |

@@ -33,6 +33,8 @@ Kebanyakan **발라드** (*ballad*): piano, gesekan string, bait pertama yang le
 
 Lalu kunjungi tempat syuting adegan-adegan itu 👉 [Lokasi syuting Goblin](/id/posts/goblin-filming-locations/) · [Crash Landing on You](/id/posts/crash-landing-on-you-filming-locations/) · [Hometown Cha-Cha-Cha](/id/posts/hometown-cha-cha-cha-filming-locations/) · [Queen of Tears](/id/posts/queen-of-tears-filming-locations/) · [Lovely Runner](/id/posts/lovely-runner-filming-locations/)
 
+<figure class="photo"><img src="/photos/art-music-stage.webp" alt="A music show stage" loading="lazy" /><figcaption>A music show stage. Ilustrasi: KChingu</figcaption></figure>
+
 ## Kata-kata yang sering muncul di judul OST
 | Korea | Arti |
 |---|---|

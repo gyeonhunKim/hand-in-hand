@@ -43,6 +43,8 @@ Koreans rarely say a word-for-word "you're welcome". Instead:
 - **천만에요** (*cheonmaneyo*) = "You're welcome." Textbook Korean; correct, but sounds a bit stiff.
 - With friends: **뭘\~** (*mwol*, "what for\~").
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Illustration: KChingu</figcaption></figure>
+
 ## Thank you on a trip
 
 | Situation | Say |

@@ -36,6 +36,8 @@ Stasiun TV besar Korea masing-masing menggelar festival musik akhir tahun di akh
 
 **Musim 2026–2027:** AAA pada 5–6 Des (Kaohsiung), **SBS Gayo Daejeon** pada 24–25 Des (KINTEX, dua malam untuk edisi ke-30), KBS dan MBC di akhir Desember, dan **Golden Disc Awards ke-41** pada 9–10 Jan 2027 di Hanoi. Kalender lengkap dan para pemenang daesang MMA dan MAMA 2026: [K-pop year-end award shows 2026–2027](/id/posts/kpop-year-end-award-shows-2026/).
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Ilustrasi: KChingu</figcaption></figure>
+
 ## Ajang penghargaan lain yang sering kamu dengar
 
 | Acara | Apa itu |

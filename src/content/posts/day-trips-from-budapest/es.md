@@ -36,6 +36,8 @@ Una ciudadela en lo alto de una colina que domina el **Recodo del Danubio**, don
 ## 3. Esztergom
 La **basílica** más grande de Hungría. Cruza el puente que hay a sus pies y estarás en **Eslovaquia**. Combínala con Visegrád para un día completo en el Recodo del Danubio.
 
+<figure class="photo"><img src="/photos/kc-bratislava-cumil.webp" alt="The Čumil statue, Bratislava" loading="lazy" /><figcaption>The Čumil statue, Bratislava. Foto: KChingu</figcaption></figure>
+
 ## 4. Gödöllő
 El palacio que tanto quería la emperatriz **Sisí**. Una excursión de medio día en HÉV.
 

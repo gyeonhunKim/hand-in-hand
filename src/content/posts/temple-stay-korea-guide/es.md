@@ -26,6 +26,8 @@ Un **temple stay** (템플스테이) es una noche (o un día) en un templo budis
 - Habla en voz baja, nada de alcohol ni carne, y sigue el horario.
 - Las habitaciones son sencillas: se duerme sobre colchonetas en un suelo con calefacción, a veces en habitaciones compartidas separadas por género.
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Ilustración: KChingu</figcaption></figure>
+
 ## Qué llevar
 Artículos de aseo, una toalla (comprueba si la proporcionan), calcetines abrigados, una chaqueta ligera para la madrugada y la mente abierta.
 

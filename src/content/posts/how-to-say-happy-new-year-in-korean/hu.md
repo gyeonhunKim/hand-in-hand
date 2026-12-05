@@ -33,6 +33,8 @@ Mondd egy levegővel: *sze-he-bong-ma-ni-ba-dü-sze-jo*. A 복 + 많 összeolvad
 | **건강하세요** | geon-gang-ha-se-yo | jó egészséget (idősebbeknek) |
 | **새해에는 꽃길만 걸어요** | kkot-gil-man geo-reo-yo | „csak virágos úton járj”, rajongói kedvenc |
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Illusztráció: KChingu</figcaption></figure>
+
 ## Mikor mondják a koreaiak?
 
 **Kétszer!** **Január 1-jén** (a naptári újévkor), és újra **Szollalkor**, a holdújévkor, ami 2027-ben február elejére esik. Szollalkor a gyerekek meghajolnak az idősebbek előtt, azt mondják, 새해 복 많이 받으세요, és gyakran újévi pénzt kapnak. Bővebben: [a Szollal magyarázata](/hu/posts/seollal-korean-lunar-new-year/).

@@ -31,6 +31,8 @@ From **리얼** (rieol), "real". Use it to agree hard: someone says this drama i
 
 From **감사** (gamsa), "thanks". Casual only. With someone older or your boss, type the full **감사합니다**.
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Illustration: KChingu</figcaption></figure>
+
 ## <span class="num">5</span> ㅠㅠ: crying
 
 Not a word but a face: two eyes with tears pouring down. Sad, touched, or happy-crying. More ㅠ = more tears: **ㅠㅠㅠㅠ**. You'll also see **ㅜㅜ**.

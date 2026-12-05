@@ -32,6 +32,8 @@ sources:
 | **존버** | jon-beo | 끝까지 버티기. 비속어가 섞인 말이라 친한 사이에서만 써요 |
 | **쉬었음 청년** | swi-eot-sseum cheong-nyeon | 통계 용어. 일도 구직도 안 하고 "그냥 쉬었다"고 답한 청년. 뉴스에 자주 나와요 |
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="말풍선" loading="lazy" /><figcaption>말풍선. 일러스트: KChingu</figcaption></figure>
+
 ## 예문으로 익히기
 
 - 요즘 **취준생**이라 **자소서**만 쓰고 있어. *I'm job hunting, so all I do is write cover letters.*

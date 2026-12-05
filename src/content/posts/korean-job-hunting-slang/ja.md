@@ -32,6 +32,8 @@ sources:
 | **존버** | jon-beo | 何があっても耐え抜くこと。悪い言葉が入っているので、親しい友達とだけ使いましょう |
 | **쉬었음 청년** | swi-eot-sseum cheong-nyeon | 統計用語。働いておらず求職もしていない、「ただ休んでいた」と答えた若者。ニュースの見出しでよく使われます |
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. イラスト: KChingu</figcaption></figure>
+
 ## 例文
 
 - 요즘 **취준생**이라 **자소서**만 쓰고 있어. *就活中だから、最近は自己PR書ばかり書いてるよ。*

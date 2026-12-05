@@ -16,6 +16,8 @@ updatedDate: 2026-12-02T07:40:00Z
 
 **헤드스파**는 외국인 관광객에게 가장 인기 있는 뷰티 체험 중 하나가 됐어요. 카메라로 두피 진단, 딥 클렌징, 오래 하는 두피·어깨 마사지, 트리트먼트까지. 강남, 홍대, 성수에 영어로 안내하는 곳이 많아요. 인기 있는 곳은 미리 예약하라고 하세요.
 
+<figure class="photo"><img src="/photos/art-skincare-shelf.webp" alt="선반 위 스킨케어" loading="lazy" /><figcaption>선반 위 스킨케어. 일러스트: KChingu</figcaption></figure>
+
 ## 외국인 친구가 한국 미용실에 간다면
 
 - 한국 사람들은 **네이버 예약**이나 카카오로 예약해요. 외국인은 인스타 DM으로 받는 곳도 많아요.

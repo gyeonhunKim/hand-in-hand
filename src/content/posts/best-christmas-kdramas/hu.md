@@ -25,6 +25,8 @@ Hó, meleg takarók, első szerelmek és hosszú téli esték: néhány K-dráma
 **Vetítés:** tvN, 2019 decembere – 2020 februárja. Egy dél-koreai örökösnő siklóernyővel Észak-Koreába zuhan. Svájci hegyek, egy befagyott falu és rengeteg könny.
 → [A Crash Landing on You forgatási helyszínei](/hu/posts/crash-landing-on-you-filming-locations/) · [K-dráma forgatási helyszínek Európában](/hu/posts/kdrama-filming-locations-europe/)
 
+<figure class="photo"><img src="/photos/art-film-reel.webp" alt="Drama time" loading="lazy" /><figcaption>Drama time. Illusztráció: KChingu</figcaption></figure>
+
 ## 4. Our Beloved Summer (그 해 우리는, 2021–2022)
 
 **Vetítés:** SBS, 2021 decembere – 2022 januárja. A címe ellenére télen futott: két volt szerelmet arra kényszerítenek, hogy dokumentumfilmet forgassanak együtt tíz évvel a gimnázium után. Lágy, vicces, és nagyon jó újranézni.

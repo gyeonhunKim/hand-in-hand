@@ -35,6 +35,8 @@ sources:
 
 큰 그룹은 대부분 **유료 팬클럽 회원**에게 먼저 판매해요. 회원 가입 **마감일**이 공지에 있으니 놓치지 마세요.
 
+<figure class="photo"><img src="/photos/art-music-stage.webp" alt="음악방송 무대" loading="lazy" /><figcaption>음악방송 무대. 일러스트: KChingu</figcaption></figure>
+
 ## 4단계: 티켓팅 당일
 
 - 한국 시간(UTC+9)을 현지 시간으로 정확히 바꾸기.

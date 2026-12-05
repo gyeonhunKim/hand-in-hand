@@ -27,6 +27,8 @@ K-드라마는 사내 연애를 사랑하고, 한국 직장인들은 그들만�
 ## <span class="num">4</span> 월급루팡: 월급 도둑
 **월급** + **루팡**(유명한 신사 도둑 뤼팽). 일을 거의 안 하고 월급만 "훔쳐 가는" 사람. 한가한 날 자기 자신을 놀릴 때 주로 써요.
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="말풍선" loading="lazy" /><figcaption>말풍선. 일러스트: KChingu</figcaption></figure>
+
 ## <span class="num">5</span> 불금: 불타는 금요일
 **불타는 금요일**의 줄임말. 한 주가 끝났고, 밤은 이제 시작!
 

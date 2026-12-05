@@ -22,6 +22,8 @@ words: [eungeung, okei, molla]
 
 Orang Korea juga bilang 네 hanya untuk menunjukkan mereka mendengarkan, seperti "hmm" atau "oh begitu". Belum tentu artinya setuju!
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Ilustrasi: KChingu</figcaption></figure>
+
 ## Tidak
 
 | Korea | Cara baca | Dipakai untuk |

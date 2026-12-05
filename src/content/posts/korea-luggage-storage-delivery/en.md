@@ -27,6 +27,8 @@ Many Seoul subway stations, especially big ones (Seoul Station, Hongik Univ., My
 
 Seoul Metro runs **T-Luggage**, staffed counters in some subway stations that also offer same-day delivery between stations and Incheon/Gimpo airports (Lines 1–9 only, weight limits apply). There are also private storage shops around Myeong-dong, Hongdae and Seoul Station, good when lockers are full.
 
+<figure class="photo"><img src="/photos/art-subway-map.webp" alt="Getting around by subway" loading="lazy" /><figcaption>Getting around by subway. Illustration: KChingu</figcaption></figure>
+
 ## 4. Airport storage
 
 **Incheon Airport** has staffed luggage storage in the terminals, handy if you're doing a long layover or a day in Seoul before a night flight. See the [official Incheon Airport page](https://airport.kr/ap_en/1511/subview.do) for locations and hours.

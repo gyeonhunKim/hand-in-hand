@@ -38,6 +38,8 @@ pubDate: 2026-12-09T05:20:00Z
 
 ---
 
+<figure class="photo"><img src="/photos/kc-budapest-sunset-castle.webp" alt="Budapest at sunset" loading="lazy" /><figcaption>Budapest at sunset. 写真: KChingu</figcaption></figure>
+
 ## シーン3:冬の神コンボ
 
 *(リビング:みんなで一枚の毛布の下、テレビではドラマ、そしてみかんの箱。)*

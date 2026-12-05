@@ -31,6 +31,8 @@ Otthon mindig levesszük a cipőt. Néhány hagyományos étteremben **padlón �
 ## 6. A padló a fűtés
 A koreai otthonokat a padlón keresztül fűtik (온돌, *ondol*). Télen a koreaiak a meleg padlón ülnek, sőt alszanak is.
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Illusztráció: KChingu</figcaption></figure>
+
 ## 7. Egyedül énekelni teljesen természetes
 A **coin noraebang** (코인노래방) apró karaokéfülkék, ahol dalonként fizetsz. Suli vagy munka után egyedül menni teljesen normális. 👉 [Coin noraebang útmutató](/hu/posts/noraebang-coin-noraebang-guide/)
 

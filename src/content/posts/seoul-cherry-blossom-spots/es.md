@@ -52,6 +52,8 @@ Lleva un picnic. Seoul Forest combina muy bien con los cafés y pop-ups de Seong
 ### Palacios: flores con historia
 Changgyeonggung suele estar más tranquilo que Gyeongbokgung. Si vas con hanbok, la entrada al palacio es gratis. 👉 [Guía de los palacios de Seúl](/es/posts/seoul-palaces-guide/) · [Guía del hanbok](/es/posts/hanbok-guide/)
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Ilustración: KChingu</figcaption></figure>
+
 ## Cómo evitar las multitudes
 - **Ve temprano:** antes de las 9 de la mañana los sitios famosos están tranquilos y la luz es suave.
 - **Mejor entre semana que en fin de semana,** sobre todo en Yeouido y el lago Seokchon.

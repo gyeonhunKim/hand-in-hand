@@ -58,6 +58,8 @@ Minden K-pop csapatnak van **rajongói neve** (팬덤명, *paendeom-myeong*), am
 
 A rajongói neveket a csapatok ügynöksége jelenti be. Néha bővítik vagy megváltoztatják őket, ezért ha bizonytalan vagy, nézd a hivatalos csatornákat.
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="Hearts" loading="lazy" /><figcaption>Hearts. Illusztráció: KChingu</figcaption></figure>
+
 ## Kapcsolódó rajongói szavak
 
 - **최애** (*choeae*): a kedvenc tagod · **입덕** (*ipdeok*): belecsúszni egy fandomba · **덕질** (*deokjil*): rajongói tevékenységek

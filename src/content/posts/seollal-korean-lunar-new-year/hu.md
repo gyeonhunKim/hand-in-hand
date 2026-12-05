@@ -20,6 +20,8 @@ Reggel a gyerekek és a fiatalabb családtagok térdre ereszkednek, és **mélye
 ## 세뱃돈 (sebaetdon): újévi pénz
 A meghajlás után az idősebbek borítékban pénzt adnak, általában néhány jó tanács kíséretében (**덕담**, *deokdam*). A gyerekeknek ez az év legjobb napja. A felnőttek számára ekkor kezdődik az, hogy ők *adják* a pénzt.
 
+<figure class="photo"><img src="/photos/art-calendar.webp" alt="A calendar" loading="lazy" /><figcaption>A calendar. Illusztráció: KChingu</figcaption></figure>
+
 ## 차례 (charye): az ősök előtti szertartás
 Sok család reggel megterít az őseinek: rizssütemény, gyümölcs, hal és rengeteg **전** (*jeon*, serpenyőben sült palacsinta-féleség) kerül az asztalra. Az órákig tartó jeon-sütés híres Szollal-teher, és egyre több család egyszerűsít vagy kihagyja.
 

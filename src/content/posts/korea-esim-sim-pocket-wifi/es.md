@@ -29,6 +29,8 @@ Se vende en los mostradores de los aeropuertos de **Incheon, Gimpo y Gimhae (Bus
 - **Ideal para:** estancias largas o si quieres un **número coreano 010**. Algunas apps y webs coreanas piden un número de teléfono coreano para verificarte.
 - **Desventaja:** tienes que quitar tu SIM de siempre (salvo que tu teléfono tenga dos ranuras) y en los mostradores de llegada puede haber colas.
 
+<figure class="photo"><img src="/photos/art-subway-map.webp" alt="Getting around by subway" loading="lazy" /><figcaption>Getting around by subway. Ilustración: KChingu</figcaption></figure>
+
 ## Opción 3: pocket Wi-Fi (para grupos y familias)
 Un pequeño router que alquilas en el aeropuerto y llevas contigo.
 

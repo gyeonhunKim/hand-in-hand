@@ -41,6 +41,8 @@ pubDate: 2026-12-03T11:31:00Z
 
 あとは足すだけです:**11** = 열하나 · **25** = 스물다섯 · **38** = 서른여덟。
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. イラスト: KChingu</figcaption></figure>
+
 ## 形が変わる数字:1、2、3、4、20
 **助数詞**(ものの 개、人の 명、年齢の 살 など)の前では、5つの数字が短くなります。
 

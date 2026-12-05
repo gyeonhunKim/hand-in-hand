@@ -23,6 +23,8 @@ Idola menutup live streaming dengan kalimat ini, pasangan mengirimnya setiap mal
 
 잘 자 secara harfiah berarti "tidur yang nyenyak". 안녕히 주무세요 adalah versi hormatnya, yang diucapkan saat kamu menginap di rumah keluarga Korea.
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Ilustrasi: KChingu</figcaption></figure>
+
 ## Selamat pagi
 
 Bahasa Korea tidak punya satu ucapan "selamat pagi" yang baku. Orang bilang 안녕하세요 atau bertanya apakah kamu tidur nyenyak:

@@ -23,6 +23,8 @@ Setiap hari dinamai dari sebuah unsur! Simpan tabelnya, bagikan ke teman belajar
 
 ## Tips dari seorang Korea
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Ilustrasi: KChingu</figcaption></figure>
+
 Tahukah kamu? Nama hari dalam bahasa Korea berasal dari bulan, matahari, dan lima unsur: **월** bulan, **화** api, **수** air, **목** kayu, **금** logam, **토** tanah, **일** matahari. Orang Korea sering menyingkatnya: **월화수목금** = Senin sampai Jumat. Dan **불금** ("Jumat api") artinya malam Jumat yang seru!
 
 <div class="kcorner">

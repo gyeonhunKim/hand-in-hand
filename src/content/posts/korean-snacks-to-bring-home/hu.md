@@ -31,6 +31,8 @@ A barátaid otthon biztosan megkérdezik majd: „Mit hoztál nekem?” Íme a v
 ## Vám (EU)
 A csomagolt nasik, a tészták (hús nélkül), az alga és a tea rendben vannak. **A húst vagy tejet tartalmazó termékekre** (például néhány ramyeon levesalapra, tejes cukorkákra) korlátozás vonatkozhat az EU-ba való belépéskor. Pakolás előtt nézz utána.
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. Illusztráció: KChingu</figcaption></figure>
+
 ## Ajándékkombók, amelyek mindig bejönnek
 
 - **Az irodának**: egy nagy doboz **Choco Pie** vagy **Pepero** multipack. Könnyű megosztani, jól bírja az utat.

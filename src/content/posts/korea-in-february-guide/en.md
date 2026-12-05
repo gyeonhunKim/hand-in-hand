@@ -44,6 +44,8 @@ Check the forecast before you go: [Korea Meteorological Administration](https://
 - **Wear a hanbok to the palaces:** entry is free with a hanbok. 👉 [Hanbok guide](/posts/hanbok-guide/)
 - Learn what families do: 👉 [Seollal explained](/posts/seollal-korean-lunar-new-year/) · [How to say Happy New Year in Korean](/posts/how-to-say-happy-new-year-in-korean/)
 
+<figure class="photo"><img src="/photos/art-calendar.webp" alt="A calendar" loading="lazy" /><figcaption>A calendar. Illustration: KChingu</figcaption></figure>
+
 ## Things to do in February
 
 - **Jeongwol Daeboreum (21 February 2027):** the first full moon of the lunar year. People crack nuts (*bureom*, said to keep your teeth strong), eat five-grain rice, and some places hold moon-watching and folk events. Check local schedules.

@@ -27,6 +27,8 @@ pubDate: 2026-12-01T15:30:00Z
 ## 6. 집 안에서 신는 신발
 한국은 현관에서 무조건 신발을 벗죠. 유럽 가정집에선 손님이 신발을 신고 들어오는 경우가 많고, 벗으면 오히려 놀라는 집주인도 있어요.
 
+<figure class="photo"><img src="/photos/kc-rome-spanish-steps.webp" alt="로마 스페인 계단" loading="lazy" /><figcaption>로마 스페인 계단. 사진: KChingu</figcaption></figure>
+
 ## 7. 몇 주씩 가는 여름휴가
 유럽 사람들은 여름에 **2\~3주를 한 번에** 쉬는 경우가 많아요. 한국은 보통 여름휴가가 며칠이고, 2주를 한 번에 쉬는 건 드물죠.
 

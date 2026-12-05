@@ -38,6 +38,8 @@ sources:
 ## 方法2: 公式の観覧応募
 放送局はときどきウェブサイトで**無料の一般観覧**を募集します。枠は少なく、ページはほぼ韓国語で、韓国の電話番号や本人認証が必要なこともあり、旅行者には難しいです。番組の公式サイトとSNSをチェックし、できるだけ早く応募を。
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. イラスト: KChingu</figcaption></figure>
+
 ## 方法3: 有料ツアーパッケージ
 外国人旅行者向けに、入場が保証または手配された**音楽番組パッケージ**を売っている旅行サイトもあります。お金がかかり、出演者は保証されません。その週に出る人を見ることになります。予約前に年齢制限、含まれる内容、最近の口コミを確認しましょう。
 

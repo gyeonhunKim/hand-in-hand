@@ -35,6 +35,8 @@ pubDate: 2026-12-06T05:20:00Z
 
 ---
 
+<figure class="photo"><img src="/photos/kc-czech-beer-mug.webp" alt="A beer in Czechia" loading="lazy" /><figcaption>A beer in Czechia. Photo: KChingu</figcaption></figure>
+
 ## Scene 3: The first glass
 
 **Team leader Park:** Clara, 한잔 받아! *(Take a glass!)*

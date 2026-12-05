@@ -47,6 +47,8 @@ Stadionméretű koncertekre használják, főleg amióta a Jamsil stadion nem ha
 - **Megközelítés:** **6-os metró a World Cup Stadium állomásig**. Az AREX és a Gyeongui vonal is megáll a közeli **Digital Media Cityben**.
 - **Hol szállj meg:** **Hongdae**, **Hapjeong** vagy **Mangwon** Mapóban: közel van, élénk, és tele van helyekkel, ahol a koncert után enni lehet. 👉 [Yeonnam és Mangwon útikalauz](/hu/posts/yeonnam-mangwon-seoul-guide/)
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Illusztráció: KChingu</figcaption></figure>
+
 ## Inspire Arena (Incshon)
 Újabb aréna az **Inspire Entertainment Resort** területén a Jongjong-szigeten, az **incshoni reptér** közelében. Remek a hangzás, de messze van Szöultól.
 - **Megközelítés:** az ajtóig **nem megy metró**. A resort **ingyenes shuttle buszt** üzemeltet az **incshoni reptér 1-es és 2-es termináljáról** (és néhány járat Szöulból is indul); az aktuális menetrendet nézd meg a resort oldalán. Taxival a reptérről kb. 10–15 perc.

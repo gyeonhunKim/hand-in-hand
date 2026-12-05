@@ -31,6 +31,8 @@ Un bollito suave y ligeramente dulce con un huevo entero horneado encima. El des
 
 Brochetas que hierven a fuego lento en caldo. Coge una brocheta, paga por brocheta al final y **bebe el caldo gratis** en un vasito de papel.
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. Ilustración: KChingu</figcaption></figure>
+
 ## 6. Hoppang (호빵): bollos al vapor
 
 Se venden calientes en las **vaporeras de las tiendas de conveniencia** durante todo el invierno: de judía roja, de pizza, de verduras y más. [Guía de las tiendas de conveniencia coreanas](/es/posts/top5-korean-convenience-store/)

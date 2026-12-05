@@ -58,6 +58,8 @@ Los nombres de los platos coreanos son como piezas de Lego: **ingrediente + mét
 | 칼국수 | fideos cortados a cuchillo en caldo |
 | 라면 | ramyeon instantáneo |
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. Ilustración: KChingu</figcaption></figure>
+
 ## Descifra platos reales
 - **김치찌개** = kimchi + guiso → guiso de kimchi.
 - **제육볶음** = cerdo + salteado → cerdo salteado picante, un clásico del almuerzo.

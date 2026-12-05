@@ -26,6 +26,8 @@ Ein **Temple Stay** (템플스테이) ist eine Nacht (oder ein Tag) in einem kor
 - Sprich leise, verzichte auf Alkohol und Fleisch und halte dich an den Zeitplan.
 - Die Zimmer sind einfach: Du schläfst auf Matten auf dem beheizten Boden, manchmal in Gemeinschaftszimmern nach Geschlechtern getrennt.
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Illustration: KChingu</figcaption></figure>
+
 ## Was du mitbringen solltest
 Kulturbeutel, ein Handtuch (prüfe, ob eins gestellt wird), warme Socken, eine leichte Jacke für den frühen Morgen und Offenheit.
 

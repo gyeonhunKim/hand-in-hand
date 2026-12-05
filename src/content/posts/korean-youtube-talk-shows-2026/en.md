@@ -41,6 +41,8 @@ The name is a pun: **핑계** means "excuse", and the joke is that they meet "wi
 ## Salon Drip (살롱드립)
 Comedian **Jang Do-yeon** interviews one or two guests in a "salon". She's quick and teasing, and guests often show a funnier side than on TV. The most-watched episode, with **Byeon Woo-seok and Kim Hye-yoon** of *Lovely Runner*, is still No. 1 about two and a half years later, at around **20 million views**, and it's the only show the two did together. 👉 [Lovely Runner filming locations](/posts/lovely-runner-filming-locations/)
 
+<figure class="photo"><img src="/photos/art-music-stage.webp" alt="A music show stage" loading="lazy" /><figcaption>A music show stage. Illustration: KChingu</figcaption></figure>
+
 ## Jjanhanhyeong (짠한형)
 Veteran host **Shin Dong-yup** pours drinks and asks the questions TV wouldn't. The title mixes **짠** (*jjan*, "cheers!") and **형** (*hyeong*, "big brother"). A crash course in Korean drinking-table culture.
 

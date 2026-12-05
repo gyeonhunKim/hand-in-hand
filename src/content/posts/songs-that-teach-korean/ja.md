@@ -26,6 +26,8 @@ words: ["bomnal", "sinhodeung", "kwinka"]
 **신호등＝信号機。** 20代前半、止まるべきか進むべきかわからない気持ちを歌った曲。道案内でもとても役立つ単語です。
 👉 [YouTubeで探す](https://www.youtube.com/results?search_query=%EC%9D%B4%EB%AC%B4%EC%A7%84+%EC%8B%A0%ED%98%B8%EB%93%B1)
 
+<figure class="photo"><img src="/photos/art-music-stage.webp" alt="A music show stage" loading="lazy" /><figcaption>A music show stage. イラスト: KChingu</figcaption></figure>
+
 ## <span class="num">4</span> DAY6: 한 페이지가 될 수 있게（ハン ペイジガ トェル ス イッケ）「Time of Our Life」（2019）
 
 **페이지＝ページ、한＝ひとつの。** 「（お互いの物語の）1ページになれるように」。この曲は発売から何年も経って韓国のチャートを再び上がりました。

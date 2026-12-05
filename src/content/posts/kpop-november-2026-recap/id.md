@@ -33,6 +33,8 @@ November kemarin padat banget. Kalau kamu berkedip, bisa-bisa ada lima comeback 
 
 **Rekomendasiku untuk mulai dengar:** Taeyeon. Vokalnya itu harta nasional Korea, dan karena ini album penuh, kamu dapat balada *dan* lagu-lagu yang asyik buat goyang.
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Ilustrasi: KChingu</figcaption></figure>
+
 ## MAMA Awards 2026: Osaka, dua malam
 
 **2026 MAMA AWARDS** digelar pada **20–21 November di Kyocera Dome Osaka** di Jepang, dan disiarkan ke seluruh dunia lewat Mnet Plus. Penampil yang diumumkan antara lain **CL** dan **ENHYPEN** di malam pertama, serta **BIGBANG, IVE, LE SSERAFIM dan NAYEON** di malam kedua. Ya, NAYEON punya comeback *dan* panggung MAMA di minggu yang sama.

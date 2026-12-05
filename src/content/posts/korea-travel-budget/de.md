@@ -66,6 +66,8 @@ Die Eintrittspreise für die Paläste liegen seit etwa 20 Jahren bei ein paar ta
 
 👉 Die Route, auf der das basiert: [7 Tage in Korea: Seoul, Gyeongju und Busan](/de/posts/korea-7-day-itinerary/)
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Illustration: KChingu</figcaption></figure>
+
 ## Wohin das Geld fließt
 - **Hotels**: Die Preise in Seoul springen am Wochenende, an Feiertagen und bei großen Konzerten nach oben. Buch früh und such eine oder zwei U-Bahn-Stationen entfernt von Myeongdong oder Hongdae. 👉 [Wo du in Seoul übernachten solltest](/de/posts/where-to-stay-in-seoul/)
 - **Essen**: günstig, wenn du isst wie die Koreaner; es summiert sich, wenn du jeden Abend BBQ, Meeresfrüchte und Getränke bestellst.

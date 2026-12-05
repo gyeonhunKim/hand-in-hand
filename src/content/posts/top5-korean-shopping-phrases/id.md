@@ -17,6 +17,8 @@ Tolong kasih diskon ya. Hanya dipakai di pasar tradisional dan lapak kaki lima, 
 ## <span class="num">3</span> 입어 봐도 돼요? (ibeo bwado dwaeyo?)
 Boleh dicoba? Untuk sepatu: **신어 봐도 돼요?** (*sineo bwado dwaeyo?*)
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Ilustrasi: KChingu</figcaption></figure>
+
 ## <span class="num">4</span> 카드 돼요? (kadeu dwaeyo?)
 Bisa bayar pakai kartu? Hampir semua tempat di Korea menerimanya, tetapi lapak kecil mungkin lebih suka uang tunai.
 

@@ -70,6 +70,8 @@ Hungría tiene un **impuesto sobre la renta fijo del 15 %**, más un **18,5 % de
 - Existen exenciones, por ejemplo para menores de 25 años, madres menores de 30 y padres. Pregunta en nóminas.
 - Se ha informado de una reducción del tipo impositivo efectivo para quienes cobran el salario mínimo a partir de 2027. Consulta el anuncio oficial.
 
+<figure class="photo"><img src="/photos/kc-budapest-cafe-iced-coffee.webp" alt="Iced coffee in a Budapest café" loading="lazy" /><figcaption>Iced coffee in a Budapest café. Foto: KChingu</figcaption></figure>
+
 ## 3. Empresas coreanas en Hungría
 
 Hungría es uno de los mayores centros de Europa para los fabricantes coreanos de baterías.

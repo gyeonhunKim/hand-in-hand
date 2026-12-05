@@ -32,6 +32,8 @@ If you eat with a Korean family, colleagues or friends on your trip, a few manne
 - At barbecue restaurants, the person nearest the grill (often the youngest) cooks and cuts. Offering to help is a nice touch: **제가 할게요** (*jega halgeyo*, let me do it).
 - Tissues are on the table; water is often **self-service** from a dispenser.
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. Illustration: KChingu</figcaption></figure>
+
 ## Drinking manners
 - **Pour for others**, and let others pour for you. Hold your glass with **two hands** when someone older pours.
 - When you drink in front of someone much older, **turn your head slightly away**.

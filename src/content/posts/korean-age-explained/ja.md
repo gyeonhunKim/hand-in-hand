@@ -37,6 +37,8 @@ thumb: "만 나이 · 한국 나이"
 ## 빠른년생:「早生まれ」の子たち
 2009年より前は、**1月と2月**生まれの子は、前の年に生まれた子たちと一緒に1年早く入学できました。大人になると**빠른 + 年**(例:빠른 95)と呼ばれ、有名な混乱が起きます。94年生まれと友だち?それとも95年生まれ?バラエティ番組でもよく耳にします。
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. イラスト: KChingu</figcaption></figure>
+
 ## 띠:干支
 年齢を推測するもう一つの方法は、**「무슨 띠예요?」**(*museun tti-yeyo?*、何年(干支)ですか?)です。12の動物は12年ごとに繰り返されるので、生まれ年が絞れます。2026年は**午**(말띠)の年です。
 

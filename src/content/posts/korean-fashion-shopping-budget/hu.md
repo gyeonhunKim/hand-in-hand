@@ -49,6 +49,8 @@ Kis butikok, vintage boltok és fiatalos utcai divat. Jó választás, ha olyasm
 - A **„free size”** (프리사이즈) egy univerzális méretet jelent, általában kicsitől közepesig.
 - A legtöbb nagy boltban van próbafülke; a kis utcai boltokban gyakran nem engedik felpróbálni a felsőket. Kérdezd meg: **„입어 봐도 돼요?”** (*ibeo bwado dwaeyo?*, Felpróbálhatom?)
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Illusztráció: KChingu</figcaption></figure>
+
 ## Spórolj: áfa-visszatérítés
 A külföldi látogatók visszakaphatják az áfát, ha a részt vevő boltokban **egy boltban legalább 15 000 ₩-t** költenek; sok nagy bolt azonnal visszatéríti a pultnál az útleveledet felmutatva. A szabályok változnak, ezért vásárlás előtt nézz utána. 👉 [Koreai áfa-visszatérítési útmutató](/hu/posts/korea-tax-refund-shopping-guide/)
 

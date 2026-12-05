@@ -26,6 +26,8 @@ words: ["bomnal", "sinhodeung", "kwinka"]
 **신호등.** 이십 대 초반, 멈춰야 할지 가야 할지 모르는 마음. 길 안내할 때도 유용한 단어예요.
 👉 [유튜브에서 찾기](https://www.youtube.com/results?search_query=%EC%9D%B4%EB%AC%B4%EC%A7%84+%EC%8B%A0%ED%98%B8%EB%93%B1)
 
+<figure class="photo"><img src="/photos/art-music-stage.webp" alt="음악방송 무대" loading="lazy" /><figcaption>음악방송 무대. 일러스트: KChingu</figcaption></figure>
+
 ## <span class="num">4</span> DAY6 「한 페이지가 될 수 있게」 (2019)
 
 **한 + 페이지.** 발매 몇 년 뒤에 다시 차트를 역주행한 곡으로도 유명하죠.

@@ -42,6 +42,8 @@ Estás viendo un K-drama, alguien se enfada y oyes **"아이씨!"** o una palabr
 
 **바보** es suave, incluso tierno entre parejas y amigos. **꺼져** y **닥쳐** son lo que dicen los villanos de los dramas y los hermanos enfadados: si se lo dices a un desconocido, has empezado una pelea.
 
+<figure class="photo"><img src="/photos/art-film-reel.webp" alt="Drama time" loading="lazy" /><figcaption>Drama time. Ilustración: KChingu</figcaption></figure>
+
 ## Fuertes: entiéndelas, no las digas nunca 🔴
 
 Son las palabras que los dramas censuran con pitidos o que los subtítulos suavizan. Las escribimos a medias a propósito.

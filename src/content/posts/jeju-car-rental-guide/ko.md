@@ -26,6 +26,8 @@ sources:
 ## 나이와 경력
 대부분 **만 21세 이상**, **운전 경력 1년 이상**을 요구해요. 큰 차는 조건이 더 까다로울 수 있어요.
 
+<figure class="photo"><img src="/photos/kto-gimnyeong-coast.webp" alt="김녕 청굴물" loading="lazy" /><figcaption>김녕 청굴물. 사진: 한국관광공사 / 이정수 (공공누리 제1유형)</figcaption></figure>
+
 ## 제주공항에서 받기
 렌터카 회사는 공항 건물 안에 없어요. **5번 게이트 밖 렌터카 셔틀 승차장**으로 가면 **무료 셔틀**이 사무실까지 데려다줘요. 첫날 일정에 시간을 넉넉히 잡게 하세요.
 

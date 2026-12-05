@@ -27,6 +27,8 @@ Los coreanos dejan el portátil y el móvil en la mesa para guardar el sitio mie
 ## 6. "¿Cuántos años tienes?" en los primeros cinco minutos
 La edad determina **cómo se habla la gente**: lenguaje formal o informal, y cómo se llaman entre sí (oppa, unnie…). No es cotilleo; es algo práctico.
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Ilustración: KChingu</figcaption></figure>
+
 ## 7. Looks a juego en pareja
 A veces las parejas llevan **ropa a juego** (커플룩), y los anillos de pareja son muy comunes. En Corea es romántico; para algunos europeos, un poco excesivo. 😄
 

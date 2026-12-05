@@ -40,6 +40,8 @@ Dari City Hall ke Euljiro 3-ga hanya satu stasiun di Line 2, atau jalan kaki 20 
 - **Dwaeji Ssal Super** (32 Songijeong-ro, Mapo-gu) dan **tangga** di Songijeong-ro 6-gil, dekat **Stasiun Ahyeon**: lingkungan keluarga Kim.
 - **Tangga Terowongan Jahamun** (Buam-dong): turunan panjang di tengah hujan. Naik bus sebentar dari **Stasiun Gyeongbokgung**. 👉 [Lokasi syuting Parasite](/id/posts/parasite-filming-locations/)
 
+<figure class="photo"><img src="/photos/kto-deoksugung-wall.webp" alt="Deoksugung stone-wall road" loading="lazy" /><figcaption>Deoksugung stone-wall road. Foto: Korea Tourism Organization / 이범수 (KOGL Tipe 1)</figcaption></figure>
+
 ## Squid Game: Ssangmun-dong
 Lingkungan Gi-hun di Seoul utara: **Stasiun Ssangmun** (Line 4), gang-gangnya, **Pasar Baegun** (toko ikan), dan minimarket dekat Universitas Wanita Duksung. Sekitar 40 menit dari pusat kota: butuh setengah hari. 👉 [Lokasi syuting Squid Game](/id/posts/squid-game-filming-locations/)
 

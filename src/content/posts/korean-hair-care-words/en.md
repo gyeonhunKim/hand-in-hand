@@ -22,6 +22,8 @@ Scalp scrubs, scalp tonics and scalp scaling at salons are very popular in Korea
 - **레이어드컷**: layered cut
 - **댄디컷** (*daendi-keot*): the classic K-drama men's cut
 
+<figure class="photo"><img src="/photos/art-skincare-shelf.webp" alt="Skincare on a shelf" loading="lazy" /><figcaption>Skincare on a shelf. Illustration: KChingu</figcaption></figure>
+
 ## Salon Korean
 | Korean | Meaning |
 |---|---|

@@ -45,6 +45,8 @@ Die Grundvokale entstehen aus drei Ideen: ein Punkt (der Himmel), eine waagerech
 | ㅣ | i |
 | ㅐ / ㅔ | e (heute fast gleich) |
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Illustration: KChingu</figcaption></figure>
+
 ## 3. Blöcke: Wie aus Buchstaben Silben werden
 
 Koreanische Buchstaben werden zu **Blöcken** gestapelt, ein Block pro Silbe:

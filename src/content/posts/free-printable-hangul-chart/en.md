@@ -18,6 +18,8 @@ Learning to read Korean starts here. I made a **one-page Hangul chart** you can 
 - **10 basic vowels** and **11 combined vowels**
 - How letters build a syllable: ㅎ + ㅏ + ㄴ = **한**
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. Illustration: KChingu</figcaption></figure>
+
 ## How to use it
 1. Learn the vowels first: they are just lines and dots.
 2. Then the consonants, a few per day.

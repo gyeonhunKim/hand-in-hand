@@ -47,6 +47,8 @@ words: ["baegil", "keopeultem", "bogo-sipeo", "ikssip"]
 
 ---
 
+<figure class="photo"><img src="/photos/kc-heart-pothole.webp" alt="A heart-shaped puddle on the road" loading="lazy" /><figcaption>A heart-shaped puddle on the road. Fotó: KChingu</figcaption></figure>
+
 ## 3. jelenet: Az olvasási visszaigazolás
 
 *(Máté focizik. A telefonja két órán át a táskájában van.)*

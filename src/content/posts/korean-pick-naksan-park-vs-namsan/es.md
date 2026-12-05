@@ -42,6 +42,8 @@ Está en todas las listas, se ve desde cualquier parte y los candados del amor a
 
 El Pueblo de Murales de Ihwa es una **zona residencial**: en esas casas vive gente. Baja la voz, sobre todo de noche.
 
+<figure class="photo"><img src="/photos/art-seoul-rooftop-night.webp" alt="Seoul rooftops at night" loading="lazy" /><figcaption>Seoul rooftops at night. Ilustración: KChingu</figcaption></figure>
+
 ## Un plan para la tarde
 - **17:00** Estación Hyehwa, un café en Daehak-ro y un vistazo al **Parque Marronnier**.
 - **Atardecer.** Sube por el pueblo de Ihwa hasta el Parque Naksan. La vista es mejor al atardecer y luego se encienden las luces de la muralla.

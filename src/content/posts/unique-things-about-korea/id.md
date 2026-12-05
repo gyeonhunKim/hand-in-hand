@@ -31,6 +31,8 @@ Di rumah, sepatu selalu dilepas. Beberapa restoran tradisional punya **tempat du
 ## 6. Lantainya yang jadi penghangat
 Rumah Korea dihangatkan lewat lantai (온돌, *ondol*). Saat musim dingin, orang Korea duduk bahkan tidur di lantai yang hangat.
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Ilustrasi: KChingu</figcaption></figure>
+
 ## 7. Bernyanyi sendirian itu hal yang sangat normal
 **Coin noraebang** (코인노래방) adalah bilik karaoke mungil tempat kamu membayar per lagu. Pergi sendirian sepulang sekolah atau kerja itu benar-benar normal. 👉 [Panduan coin noraebang](/id/posts/noraebang-coin-noraebang-guide/)
 

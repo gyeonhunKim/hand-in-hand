@@ -23,6 +23,8 @@ En Corea existe la idea romántica de que, si ves la primera nevada con alguien,
 ## 5. La conexión de la infancia
 Se conocieron de niños y no se acuerdan. Pues claro que sí.
 
+<figure class="photo"><img src="/photos/art-film-reel.webp" alt="Drama time" loading="lazy" /><figcaption>Drama time. Ilustración: KChingu</figcaption></figure>
+
 ## 6. El camión
 Un camión aparece en el peor momento. Los coreanos lo llaman en broma **트럭 엔딩**.
 

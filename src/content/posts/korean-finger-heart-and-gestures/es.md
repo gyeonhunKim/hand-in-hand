@@ -28,6 +28,8 @@ Cruza el pulgar y el índice. Es el gesto coreano más famoso del mundo; los ido
 ## 머리 위 하트: corazón con los brazos
 Ambos brazos sobre la cabeza formando un gran corazón. Para multitudes y conciertos 👉 [Etiqueta en los conciertos de K-pop](/es/posts/kpop-concert-etiquette-fanchant/)
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Ilustración: KChingu</figcaption></figure>
+
 ## 볼하트 y 꽃받침
 El corazón en la mejilla y el «portaflores» (manos bajo la barbilla) son los más tiernos. Se acercan mucho al aegyo 👉 [frases de aegyo](/es/posts/top5-korean-aegyo-phrases/)
 

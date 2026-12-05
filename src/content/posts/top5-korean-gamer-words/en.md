@@ -19,6 +19,8 @@ One player wins the game for the team. **오늘 내가 캐리할게!** = I'll ca
 ## <span class="num">3</span> 버스 (beoseu): bus
 Being "driven" by a strong player. **버스 탔다** = I got carried (rode the bus). **버스 기사** = the bus driver, the one carrying.
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Illustration: KChingu</figcaption></figure>
+
 ## <span class="num">4</span> 트롤 (teurol): troll
 A player who ruins the game, on purpose or not. **트롤 ㄴㄴ** = no trolling.
 

@@ -46,6 +46,8 @@ Leaving a café? You say **안녕히 계세요**; the staff say **안녕히 가�
 - **감사합니다!** when you pay or leave. Answer **감사합니다** too, or **수고하세요**.
 - 👉 More for restaurants: [Top 5 Korean restaurant phrases](/posts/top5-korean-restaurant-phrases/) · hotels: [Korean phrases for hotels](/posts/korean-phrases-for-hotels/)
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Illustration: KChingu</figcaption></figure>
+
 ## Bowing
 A small **nod or slight bow** goes with 안녕하세요, especially to older people. A deeper bow is for formal moments. You don't have to get it perfect; a smile and a nod already look polite.
 

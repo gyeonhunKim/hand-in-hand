@@ -58,6 +58,8 @@ pubDate: 2026-12-03T12:20:00Z
 | 칼국수 | 手打ち風のスープ麺 |
 | 라면 | インスタントラーメン(ラミョン) |
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. イラスト: KChingu</figcaption></figure>
+
 ## 実際の料理名を読み解こう
 - **김치찌개** = キムチ+鍋 → キムチチゲ。
 - **제육볶음** = 豚肉+炒め物 → 豚肉の辛い炒め物。ランチの定番です。

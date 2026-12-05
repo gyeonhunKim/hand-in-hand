@@ -35,6 +35,8 @@ The signature move of a song that everyone copies, usually in the chorus. A good
 ## 안무 연습 영상: dance practice video
 Released after a comeback: casual clothes, mirrors, every move visible. Fans study them frame by frame.
 
+<figure class="photo"><img src="/photos/art-music-stage.webp" alt="A music show stage" loading="lazy" /><figcaption>A music show stage. Illustration: KChingu</figcaption></figure>
+
 ## 직캠 (jikkaem): fancam
 A video focused on one member, from music shows or fan-filmed at concerts. Some fancams get more views than the official music video and turn a member into a star overnight. More music-show words 👉 [Korean music shows explained](/posts/korean-music-shows-explained/)
 

@@ -41,6 +41,8 @@ El coreano tiene dos sistemas de números. Este, el **coreano nativo**, es el qu
 
 Luego solo hay que sumar: **11** = 열하나 · **25** = 스물다섯 · **38** = 서른여덟.
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Ilustración: KChingu</figcaption></figure>
+
 ## Los que cambian de forma: 1, 2, 3, 4 y 20
 Antes de un **contador** (como 개 para cosas, 명 para personas, 살 para los años de edad), cinco números se acortan:
 

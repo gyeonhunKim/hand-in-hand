@@ -61,6 +61,8 @@ Más información: [Guía de lightsticks de K-pop](/es/posts/kpop-lightstick-gui
 - Consulta el aviso oficial para saber el **horario de apertura, los métodos de pago** (en Corea es común pagar con tarjeta) y los límites por persona.
 - Las colas son un lugar donde la amabilidad importa: nada de colarse ni de guardar sitio para diez amigos.
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Ilustración: KChingu</figcaption></figure>
+
 ## 6. Fotos y vídeos
 
 Aquí es donde muchos primerizos se equivocan.

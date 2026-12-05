@@ -31,6 +31,8 @@ Families once gave siblings and cousins a shared **generation syllable** (**돌�
 ## Popular names right now
 Names go in and out of fashion. Among recent babies you'll often meet boys called **서준, 하준, 도윤** and girls called **서아, 하윤, 지안**. Older generations have names like **영희** and **철수**, the "Jane and John" of old Korean textbooks.
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Illustration: KChingu</figcaption></figure>
+
 ## How to call people
 - **Full name + 씨** (*-ssi*): **김민준 씨**, or given name + 씨 (**민준 씨**) once you know each other. Never **family name + 씨** alone (**김 씨**); it sounds rude.
 - **Titles** do most of the work: **선생님** (teacher, also polite for many adults), **사장님** (boss, shop owner), **팀장님** (team leader). Koreans often say "Kim 팀장님" instead of a name.

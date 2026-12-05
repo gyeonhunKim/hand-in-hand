@@ -26,6 +26,8 @@ Traditionally, **women give chocolate** to men. Today everyone gives to everyone
 ## April 14: Black Day
 Singles who got nothing on the 14ths meet up and eat **짜장면** (*jjajangmyeon*), black bean noodles. Half joke, half real tradition. 🍜 More Korean food 👉 [K-drama food guide](/posts/kdrama-food-guide/)
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="Hearts" loading="lazy" /><figcaption>Hearts. Illustration: KChingu</figcaption></figure>
+
 ## The rest of the 14ths (just for fun)
 Few people celebrate these, but you'll see them in memes: Jan **Diary Day**, May **Rose Day**, Jun **Kiss Day**, Jul **Silver Day**, Aug **Green Day**, Sep **Photo Day**, Oct **Wine Day**, Nov **Movie Day**, Dec **Hug Day**.
 

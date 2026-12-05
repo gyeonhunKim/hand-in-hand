@@ -42,6 +42,8 @@ sources:
 ### 🇵🇭 マニラ近郊
 - **BTS – ARIRANG:** 2027年3月13日・14日、フィリピン・スポーツ・スタジアム（ブラカン）。アジア公演の最終地
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. イラスト: KChingu</figcaption></figure>
+
 ## カレンダー
 
 | 時期 | 誰 | どこ |

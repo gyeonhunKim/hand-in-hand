@@ -41,6 +41,8 @@ Sok európai ország vízummentes Koreába, de **nem** szerepel a mentességi li
 2. Igényeld **legalább néhány nappal** a járatod előtt.
 3. Tartsd a jóváhagyást a telefonodon.
 
+<figure class="photo"><img src="/photos/art-subway-map.webp" alt="Getting around by subway" loading="lazy" /><figcaption>Getting around by subway. Illusztráció: KChingu</figcaption></figure>
+
 ## Mentes vagy? Az érkezési kártya akkor is kell
 
 - Ha nincs szükséged K-ETA-ra, általában akkor is ki kell töltened egy **érkezési kártyát**. Online is megteheted indulás előtt (**e-Arrival kártya**), ami időt spórol a reptéren.

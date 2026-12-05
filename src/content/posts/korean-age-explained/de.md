@@ -37,6 +37,8 @@ Viele Koreaner fragen stattdessen nach deinem **Geburtsjahr**: **"몇 년생이�
 ## 빠른년생: die Kinder mit dem "frühen Geburtstag"
 Vor 2009 konnten Kinder, die im **Januar und Februar** geboren wurden, ein Jahr früher eingeschult werden, zusammen mit den Kindern des Vorjahrgangs. Als Erwachsene sind sie **빠른 + Jahr** (z. B. 빠른 95), und das sorgt für berühmte Verwirrung: Sind sie mit den 94ern oder den 95ern befreundet? In Varietyshows hörst du das oft.
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Illustration: KChingu</figcaption></figure>
+
 ## 띠: dein Tierkreiszeichen
 Noch eine Möglichkeit, das Alter zu erraten: **"무슨 띠예요?"** (*museun tti-yeyo?*, welches Tierkreiszeichen bist du?). Weil sich die 12 Tiere alle 12 Jahre wiederholen, lässt sich das Jahr eingrenzen. 2026 ist das Jahr des **Pferdes** (말띠).
 

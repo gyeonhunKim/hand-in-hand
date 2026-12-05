@@ -27,6 +27,8 @@ words: [homecare, seukin]
 
 **始める前に総額を確認**しましょう:**「총 얼마예요?」**(*chong eolmayeyo?*)。料金は美容室によって大きく違うので、行く前にチェックしてください。
 
+<figure class="photo"><img src="/photos/art-skincare-shelf.webp" alt="Skincare on a shelf" loading="lazy" /><figcaption>Skincare on a shelf. イラスト: KChingu</figcaption></figure>
+
 ## 人気の韓国スタイル
 
 - ロングヘア向けの**レイヤーカット**(레이어드컷)と**ハッシュカット**(허쉬컷)

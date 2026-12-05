@@ -40,6 +40,8 @@ words: [daebak, gwaenchana]
 - **아현역** 근처 **돼지쌀슈퍼**(마포구 손기정로 32)와 손기정로6길 **계단**: 기택네 동네.
 - **자하문터널 계단**(부암동): 비 오는 날의 그 긴 계단. **경복궁역**에서 버스로 금방이에요. 👉 [기생충 촬영지](/ko/posts/parasite-filming-locations/)
 
+<figure class="photo"><img src="/photos/kto-deoksugung-wall.webp" alt="덕수궁 돌담길" loading="lazy" /><figcaption>덕수궁 돌담길. 사진: 한국관광공사 / 이범수 (공공누리 제1유형)</figcaption></figure>
+
 ## 오징어 게임: 쌍문동
 서울 북쪽 기훈의 동네: **쌍문역**(4호선), 골목, **백운시장**(생선가게), 덕성여대 근처 편의점. 도심에서 40분쯤, 반나절 코스예요. 👉 [오징어 게임 촬영지](/ko/posts/squid-game-filming-locations/)
 

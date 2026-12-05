@@ -41,6 +41,8 @@ A super casual "thanks", borrowed from the Japanese slang *azasu* (short for *ar
 
 ⚠️ Friends only. Saying 아자스 to your boss or someone older would be a big oops. Use **감사합니다 (gamsahamnida)** instead.
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Illustration: KChingu</figcaption></figure>
+
 ## <span class="num">4</span> 킹받네 (kingbanne): soooo annoying
 
 **King** + **열받다** (to get angry) = annoyance at king level. But it's said with a grin, not real anger. Perfect when your friend teases you or your game lags at the worst moment.

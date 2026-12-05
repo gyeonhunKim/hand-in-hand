@@ -47,6 +47,8 @@ Dates come from the organisers' announcements via the outlets in the sources. Ch
 - **SBS Gayo Daejeon** turns 30 this year and runs over **two nights at Christmas** for the first time at KINTEX (Sports Kyunghyang).
 - **Golden Disc Awards** goes to **Vietnam for the first time** (Korea JoongAng Daily).
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Illustration: KChingu</figcaption></figure>
+
 ## 2026 grand prize (daesang) winners
 
 **MMA2026** (Melon Music Awards, 14–15 Nov, Gocheok Sky Dome)

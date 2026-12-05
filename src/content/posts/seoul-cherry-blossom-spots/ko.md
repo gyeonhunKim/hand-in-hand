@@ -52,6 +52,8 @@ sources:
 ### 궁궐: 역사와 벚꽃
 창경궁은 경복궁보다 보통 한적해요. 한복을 입으면 궁궐 입장 무료. 👉 [서울 궁궐 가이드](/ko/posts/seoul-palaces-guide/) · [한복 가이드](/ko/posts/hanbok-guide/)
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="공책을 펼친 공부 책상" loading="lazy" /><figcaption>공책을 펼친 공부 책상. 일러스트: KChingu</figcaption></figure>
+
 ## 사람 피하는 법
 - **일찍 가기:** 오전 9시 전에는 유명한 곳도 한적하고 빛도 부드러워요.
 - **주말보다 평일,** 특히 여의도와 석촌호수.

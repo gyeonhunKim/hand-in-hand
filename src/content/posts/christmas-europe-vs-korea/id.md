@@ -31,6 +31,8 @@ Kalau kamu tumbuh besar di Eropa, Natal di Korea mungkin terasa terbalik. Ini ve
 - Lajang? Orang Korea bercanda soal "Natal solo" (솔로 크리스마스) dan memilih bertemu teman.
 - Sekitar sepertiga orang Korea beragama Kristen, jadi gereja juga mengadakan ibadah, tetapi bagi kebanyakan orang ini adalah hari yang menyenangkan dan romantis, bukan hari religius atau keluarga.
 
+<figure class="photo"><img src="/photos/kc-budapest-castle-river-night.webp" alt="Buda Castle and the Danube at night" loading="lazy" /><figcaption>Buda Castle and the Danube at night. Foto: KChingu</figcaption></figure>
+
 ## Eropa: pasar Natal dan keluarga
 
 Anggur hangat, chimney cake, kios-kios kayu, lalu pulang ke keluarga. Kalau kamu berada di Eropa Tengah pada bulan Desember: [Panduan Pasar Natal Budapest](/id/posts/budapest-christmas-market-guide/).

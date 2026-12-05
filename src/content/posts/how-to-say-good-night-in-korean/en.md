@@ -23,6 +23,8 @@ Idols end their live streams with it, couples text it every night, and you'll wa
 
 잘 자 literally means "sleep well". 안녕히 주무세요 is the honorific version, the one to say when you stay with a Korean family.
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Illustration: KChingu</figcaption></figure>
+
 ## Good morning
 
 Koreans don't have one fixed "good morning". People say 안녕하세요 or ask if you slept well:

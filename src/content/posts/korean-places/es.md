@@ -25,6 +25,8 @@ pubDate: 2026-12-01T05:05:00Z
 
 Pregunta por cualquier lugar con **___ 어디예요?** (*___ eodiyeyo?*), "¿Dónde está ___?": **지하철역 어디예요?** = ¿Dónde está la estación de metro? Y en Corea hay una **편의점** (tienda de conveniencia) casi en cada esquina.
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Ilustración: KChingu</figcaption></figure>
+
 **Esta tabla en otros idiomas:** [Español](/infographics/es/korean-places.png) · [Português](/infographics/pt/korean-places.png) · [Français](/infographics/fr/korean-places.png) · [Deutsch](/infographics/de/korean-places.png) · [Magyar](/infographics/hu/korean-places.png) · [Bahasa Indonesia](/infographics/id/korean-places.png)
 
 <div class="kcorner">

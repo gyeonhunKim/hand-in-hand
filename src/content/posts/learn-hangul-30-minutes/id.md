@@ -45,6 +45,8 @@ Vokal dasar berasal dari tiga ide: titik (langit), garis datar (bumi), dan garis
 | ㅣ | i |
 | ㅐ / ㅔ | e (hampir sama sekarang) |
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Ilustrasi: KChingu</figcaption></figure>
+
 ## 3. Blok: dari huruf jadi suku kata
 
 Huruf Korea disusun menjadi **blok**, satu blok untuk satu suku kata:

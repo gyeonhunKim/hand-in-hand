@@ -41,6 +41,8 @@ sources:
 
 자세히: [2026 연말 시상식 총정리](/ko/posts/kpop-year-end-award-shows-2026/)
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="콘서트장의 응원봉 물결" loading="lazy" /><figcaption>콘서트장의 응원봉 물결. 일러스트: KChingu</figcaption></figure>
+
 ## 12월 생일 🎂
 
 | 날짜 | 아이돌 | 그룹 |

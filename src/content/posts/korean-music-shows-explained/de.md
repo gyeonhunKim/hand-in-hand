@@ -30,6 +30,8 @@ Jede Show hat ihre eigene Formel, meist eine Mischung aus **digitalem Streaming 
 ## 1위 und 첫 1위
 **1위** (*irwi*) = erster Platz. **첫 1위** (*cheot irwi*) = der **allererste** Sieg einer Gruppe. Für eine Gruppe einer kleinen Agentur kann das Jahre dauern. Deshalb weinen Idols, danken ihren Eltern, und Fans bringen den Gruppennamen weltweit in die Trends.
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Illustration: KChingu</figcaption></figure>
+
 ## Der Encore-Auftritt (앵콜 무대)
 Die Gewinner singen noch einmal, während sie die Trophäe halten. Oft ist das herrlich chaotisch: Live-Gesang unter Tränen oder Gelächter, Mitglieder, die sich umarmen, jemand, der den Text vergisst. Fans lieben diese Clips.
 

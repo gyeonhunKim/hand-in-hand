@@ -22,6 +22,8 @@ words: [eungeung, okei, molla]
 
 韓国の人は、ただ聞いていることを示すためにも 네 と言います。「うんうん」「なるほど」のような感じです。必ずしも賛成という意味ではありません!
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. イラスト: KChingu</figcaption></figure>
+
 ## いいえ
 
 | 韓国語 | 読み方 | 使う相手 |

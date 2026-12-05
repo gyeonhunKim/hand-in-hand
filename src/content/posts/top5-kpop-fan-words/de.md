@@ -24,6 +24,8 @@ Alles, was du als Fan machst: Streamen, Photocards sammeln, Choreografien lernen
 
 > 요즘 덕질하느라 바빠. *Ich bin in letzter Zeit damit beschäftigt, Fan zu sein.*
 
+<figure class="photo"><img src="/photos/art-photocards.webp" alt="Photocards and fan goods" loading="lazy" /><figcaption>Photocards and fan goods. Illustration: KChingu</figcaption></figure>
+
 ## <span class="num">3</span> 직캠 (jikkaem): Fancam
 
 Ein Video, das **ein einzelnes Mitglied** während eines ganzen Auftritts begleitet. Musikshows veröffentlichen offizielle Fancams, und Fans filmen bei Konzerten ihre eigenen. Viral gegangene Fancams haben Mitglieder über Nacht berühmt gemacht.

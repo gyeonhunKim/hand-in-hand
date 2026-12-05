@@ -20,6 +20,8 @@ K-Dramen lieben Büro-Romanzen, und koreanische Büroangestellte haben ihre ganz
 
 Das Gegenteil von 칼퇴. Du bleibst bis spät in den Abend im Büro. Die koreanische Arbeitskultur verändert sich, aber das Wort lebt noch ganz kräftig.
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Illustration: KChingu</figcaption></figure>
+
 ## <span class="num">3</span> 회식 (hoesik): Teamessen
 
 Ein Abendessen mit dem Team, oft Korean BBQ. Danach folgt manchmal noch **2차** (*icha*, zweite Runde: Drinks) und **3차** (*samcha*, dritte Runde: Karaoke). Viele jüngere Koreaner bevorzugen heute kürzere Runden.

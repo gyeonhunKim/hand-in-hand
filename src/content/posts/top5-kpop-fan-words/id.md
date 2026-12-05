@@ -24,6 +24,8 @@ Semua yang kamu lakukan sebagai fan: streaming, mengoleksi photocard, belajar ko
 
 > 요즘 덕질하느라 바빠. *Belakangan ini aku sibuk jadi fan.*
 
+<figure class="photo"><img src="/photos/art-photocards.webp" alt="Photocards and fan goods" loading="lazy" /><figcaption>Photocards and fan goods. Ilustrasi: KChingu</figcaption></figure>
+
 ## <span class="num">3</span> 직캠 (jikkaem): fancam
 
 Video yang mengikuti **satu member** sepanjang penampilan. Acara musik merilis versi resminya, dan fans merekam sendiri di konser. Fancam yang viral pernah membuat member terkenal dalam semalam.

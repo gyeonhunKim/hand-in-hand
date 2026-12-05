@@ -28,6 +28,8 @@ Karena ada aturan soal ekspor data peta detail Korea, Google Maps di Korea hanya
 - **Reservasi dengan paspor:** pengguna asing bisa verifikasi dengan paspor (tanpa nomor telepon Korea) untuk memesan dan membayar di beberapa restoran dan layanan (NAVER).
 - **Simpan tempat** ke dalam daftar sebelum perjalanan, jadi seluruh rencanamu ada di satu aplikasi.
 
+<figure class="photo"><img src="/photos/art-subway-map.webp" alt="Getting around by subway" loading="lazy" /><figcaption>Getting around by subway. Ilustrasi: KChingu</figcaption></figure>
+
 ## Kakao Map (카카오맵): cadangan yang bagus
 
 - Sangat populer di kalangan orang Korea dan akurat, terutama untuk **kedatangan bus secara real-time**.

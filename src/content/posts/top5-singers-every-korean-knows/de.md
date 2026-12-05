@@ -23,6 +23,8 @@ Er gewann 2020 eine TV-Castingshow für **트로트** (Trot, Koreas klassisches 
 
 Eine samtweiche Stimme, die koreanische Balladen seit zwei Jahrzehnten prägt. Dieser Song stammt aus dem Drama *My Love from the Star*, vielleicht kennst du ihn also schon.
 
+<figure class="photo"><img src="/photos/art-music-stage.webp" alt="A music show stage" loading="lazy" /><figcaption>A music show stage. Illustration: KChingu</figcaption></figure>
+
 ## <span class="num">3</span> Kim Kwang-seok (김광석): die Legende
 
 **Fang an mit:** 「서른 즈음에」 (*Around Thirty*, 1994)

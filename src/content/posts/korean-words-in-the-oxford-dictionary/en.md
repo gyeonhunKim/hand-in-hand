@@ -41,6 +41,8 @@ The OED announced the update in **September 2021**, saying it showed how Korean 
 
 **Everything else (4):** hanbok (한복, traditional clothing), Konglish (Korean-English), PC bang (피시방), tang soo do (당수도, a martial art).
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Illustration: KChingu</figcaption></figure>
+
 ## Older Korean words already in English
 
 Some Korean words were in the dictionary long before 2021, including **kimchi**, **taekwondo**, **hangul** (the Korean alphabet) and **chaebol** (family-run business groups). The 2021 update was special because it added so many at once, mostly from everyday culture.

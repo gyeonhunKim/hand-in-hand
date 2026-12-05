@@ -32,6 +32,8 @@ Egy 2026. májusi kormányzati felmérés szerint a 15–29 évesek foglalkoztat
 | **존버** | jon-beo | Kitartani, bármi történjék. Káromkodás van benne, ezért csak közeli barátok között használd |
 | **쉬었음 청년** | swi-eot-sseum cheong-nyeon | Statisztikai kifejezés: olyan fiatalok, akik nem dolgoznak és nem is keresnek munkát, és azt válaszolták, hogy "csak pihentek". Gyakori a hírek címeiben |
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Illusztráció: KChingu</figcaption></figure>
+
 ## Példamondatok
 
 - 요즘 **취준생**이라 **자소서**만 쓰고 있어. *Álláskereső vagyok, ezért mostanában csak motivációs leveleket írok.*

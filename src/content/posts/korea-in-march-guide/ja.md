@@ -29,6 +29,8 @@ sources:
 - **KF94マスク**を数枚(コンビニならどこでも買えます)。
 - 保湿クリームとリップクリーム:空気はまだ乾燥しています。👉 [韓国スキンケアルーティン](/ja/posts/korean-skincare-ingredients/)
 
+<figure class="photo"><img src="/photos/art-calendar.webp" alt="A calendar" loading="lazy" /><figcaption>A calendar. イラスト: KChingu</figcaption></figure>
+
 ## 知っておきたい日程
 
 | 日付 | |

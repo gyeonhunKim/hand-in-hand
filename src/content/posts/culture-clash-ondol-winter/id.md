@@ -38,6 +38,8 @@ pubDate: 2026-12-09T05:20:00Z
 
 ---
 
+<figure class="photo"><img src="/photos/kc-budapest-sunset-castle.webp" alt="Budapest at sunset" loading="lazy" /><figcaption>Budapest at sunset. Foto: KChingu</figcaption></figure>
+
 ## Adegan 3: Kombo suci musim dingin
 
 *(Ruang tamu: semua orang di bawah satu selimut, drama TV menyala, sekotak jeruk mandarin.)*

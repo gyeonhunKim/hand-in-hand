@@ -35,6 +35,8 @@ Spicy rice cakes from a street stall: eaten with a best friend after school, or 
 The orange tent on the street at night: udon, fish cake skewers, soju, and a conversation that changes everything. Characters confess and fight here.
 - **Try it:** **Euljiro** and **Jongno 3-ga** at night have the atmosphere; along the river in Busan too.
 
+<figure class="photo"><img src="/photos/kto-jeonju-bibimbap.webp" alt="Jeonju bibimbap" loading="lazy" /><figcaption>Jeonju bibimbap. Photo: Korea Tourism Organization / 디엔에이스튜디오 (KOGL Type 1)</figcaption></figure>
+
 ## 7. 편의점 (convenience store) meals
 Triangle kimbap and cup ramyeon at the little table outside: the classic "tired young adult" or "student with no money" scene. Also where night-shift heroes meet.
 - **Try it:** anywhere in Korea, any hour. CU, GS25, 7-Eleven.

@@ -43,6 +43,8 @@ The Netflix hit goes on an arena tour with HUNTR/X. The North American leg confi
 
 Reports also list Chicago, Columbus, Indianapolis, Pittsburgh, Charlotte, Belmont Park, Atlanta, Los Angeles and Hamilton (Canada). Check the official tour site for exact dates.
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Illustration: KChingu</figcaption></figure>
+
 ## Already happened: aespa
 
 aespa's SYNK : COMPLÆXITY tour played North America in September–October 2026, and it finishes in Europe in early 2027. Flying over? See [aespa Europe tour: arenas & where to stay](/posts/aespa-europe-tour-2027-where-to-stay/).

@@ -18,6 +18,8 @@ Csıpős-ropogós, hal alakú sütemény édes vörösbabkrémmel (vagy vanília
 
 Serpenyőben sütött palacsinta, belül olvadt barna cukorral, fahéjjal és diófélékkel. Vigyázz: a töltelék lávaforró.
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Illusztráció: KChingu</figcaption></figure>
+
 ## <span class="num">3</span> 군고구마 (gun-goguma): sült édesburgonya
 
 **군** (sült) + **고구마** (édesburgonya). Az utcán dobkemencéből árulják, otthon kimchivel eszik.

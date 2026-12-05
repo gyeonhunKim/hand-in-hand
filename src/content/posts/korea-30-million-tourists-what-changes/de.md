@@ -28,6 +28,8 @@ In diesem Jahr kamen zum ersten Mal **mehr als 20 Millionen ausländische Besuch
 
 Der Oktober war der vierte Monat in Folge mit mehr als 2 Millionen Besuchern. Deshalb fühlt sich Korea so voll an.
 
+<figure class="photo"><img src="/photos/art-subway-map.webp" alt="Getting around by subway" loading="lazy" /><figcaption>Getting around by subway. Illustration: KChingu</figcaption></figure>
+
 ## Was sich für Reisende ändert
 
 ### 💳 Einfacheres Bezahlen

@@ -43,6 +43,8 @@ Los coreanos rara vez dicen un "de nada" literal. En su lugar:
 - **천만에요** (*cheonmaneyo*) = "De nada." Coreano de manual; correcto, pero suena algo rígido.
 - Con amigos: **뭘\~** (*mwol*, "¿por qué\~?").
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Ilustración: KChingu</figcaption></figure>
+
 ## Dar las gracias en un viaje
 
 | Situación | Di |

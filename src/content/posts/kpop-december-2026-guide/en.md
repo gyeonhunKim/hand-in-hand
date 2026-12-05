@@ -42,6 +42,8 @@ More releases are usually announced during the month, especially Christmas singl
 
 The full guide with how to watch: [K-pop year-end award shows 2026](/posts/kpop-year-end-award-shows-2026/)
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Illustration: KChingu</figcaption></figure>
+
 ## December birthdays 🎂
 
 | Date | Idol | Group |

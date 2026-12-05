@@ -31,6 +31,8 @@ Dulu keluarga memberi saudara kandung dan sepupu satu **suku kata generasi** yan
 ## Nama populer saat ini
 Nama punya tren masing-masing. Di antara bayi-bayi yang baru lahir, kamu akan sering bertemu anak laki-laki bernama **서준, 하준, 도윤** dan anak perempuan bernama **서아, 하윤, 지안**. Generasi yang lebih tua punya nama seperti **영희** dan **철수**, "Jane dan John"-nya buku pelajaran Korea zaman dulu.
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Ilustrasi: KChingu</figcaption></figure>
+
 ## Cara memanggil orang
 - **Nama lengkap + 씨** (*-ssi*): **김민준 씨**, atau nama depan + 씨 (**민준 씨**) setelah kalian saling kenal. Jangan pernah memakai **nama keluarga + 씨** saja (**김 씨**); itu terdengar kasar.
 - **Gelar** paling sering dipakai: **선생님** (guru, juga sapaan sopan untuk banyak orang dewasa), **사장님** (bos, pemilik toko), **팀장님** (ketua tim). Orang Korea sering bilang "Kim 팀장님" alih-alih menyebut nama.

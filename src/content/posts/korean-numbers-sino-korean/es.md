@@ -45,6 +45,8 @@ Aquí es donde se atascan los hispanohablantes. El coreano agrupa los números g
 
 Por eso los precios suenan raros al principio: **15.000원** es **만 오천 원** (*man ocheon won*), "diez mil cinco mil wones".
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Ilustración: KChingu</figcaption></figure>
+
 ## Dónde los usarás en Corea
 
 | Situación | Ejemplo | Cómo se dice |

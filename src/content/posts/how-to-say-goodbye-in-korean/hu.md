@@ -34,6 +34,8 @@ A koreaiban **két** udvarias búcsú van, és az, hogy melyiket mondod, attól 
 | **조심히 가** | csoszim-hi ga | vigyázz hazafelé |
 | **바이바이** | ba-i-ba-i | bájbáj (cuki, nagyon gyakori) |
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Illusztráció: KChingu</figcaption></figure>
+
 ## Telefonon
 
 A koreaiak gyakran így fejezik be a hívást: **네, 들어가세요**, vagy **끊을게요** (*kkü-nül-ge-jo*, „leteszem”). Barátok közt: **응, 끊어** (*üng, kkü-no*).

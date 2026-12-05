@@ -52,6 +52,8 @@ Bawa bekal piknik. Seoul Forest cocok digabung dengan kafe dan pop-up di Seongsu
 ### Istana: sakura dengan sejarah
 Changgyeonggung biasanya lebih tenang daripada Gyeongbokgung. Kalau memakai hanbok, masuk istana gratis. 👉 [Panduan istana di Seoul](/id/posts/seoul-palaces-guide/) · [Panduan hanbok](/id/posts/hanbok-guide/)
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Ilustrasi: KChingu</figcaption></figure>
+
 ## Cara menghindari keramaian
 - **Datang pagi-pagi:** sebelum jam 9 tempat-tempat terkenal masih sepi dan cahayanya lembut.
 - **Pilih hari kerja, bukan akhir pekan,** terutama di Yeouido dan Danau Seokchon.

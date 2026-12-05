@@ -23,6 +23,8 @@ pubDate: 2026-12-03T12:20:00Z
 ## <span class="num">4</span> 귀여운 척（クィヨウン チョク）
 「かわいいふり」。愛嬌をすると友だちに言われる言葉: **귀여운 척하지 마!**＝かわいいふりしないで！
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. イラスト: KChingu</figcaption></figure>
+
 ## <span class="num">5</span> 기여워（キヨウォ）
 **귀여워**（かわいい）のかわいい書き方・言い方。ネットでとてもよく使われ、**넘 기여워**（かわいすぎ）も 👉 [韓国語のチャット略語](/ja/posts/top5-korean-texting-abbreviations/)
 

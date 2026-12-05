@@ -37,6 +37,8 @@ Karena fotonya: deretan atap hanok bergenteng dengan menara-menara Seoul di bela
 - **Stasiun Gyeongbokgung** (경복궁역), **Jalur 3**, **Pintu Keluar 2** (atau 3) langsung membawamu ke Jahamun-ro, jalan utama Seochon.
 - Untuk ke bagian atas kawasan ini: naik bus desa hijau **Jongno 09** (종로09) dari stasiun ke **Lembah Suseong-dong**, atau jalan kaki sekitar 20 menit.
 
+<figure class="photo"><img src="/photos/kto-bukchon-roofs.webp" alt="Bukchon Hanok Village" loading="lazy" /><figcaption>Bukchon Hanok Village. Foto: Korea Tourism Organization / 김창수 (KOGL Tipe 1)</figcaption></figure>
+
 ## Rencana satu hari
 1. **Pagi:** Gyeongbokgung (tutup hari Selasa; gratis kalau memakai hanbok) dan upacara pergantian penjaga kerajaan di Gerbang Gwanghwamun (biasanya pukul 10.00 dan 14.00). 👉 [Panduan istana Seoul](/id/posts/seoul-palaces-guide/) · [panduan hanbok](/id/posts/hanbok-guide/)
 2. **Makan siang:** keluar dari istana lewat sisi barat dan pergi ke **Pasar Tongin** untuk kotak bekal koin, atau antre **samgyetang** di dekat stasiun.

@@ -20,6 +20,8 @@ Pagi harinya, anak-anak dan anggota keluarga yang lebih muda berlutut dan **memb
 ## 세뱃돈 (sebaetdon): uang Tahun Baru
 Setelah membungkuk, yang lebih tua memberi uang dalam amplop, biasanya disertai beberapa nasihat (**덕담**, *deokdam*). Bagi anak-anak, ini hari terbaik sepanjang tahun. Bagi orang dewasa, ini saatnya mulai *memberi*.
 
+<figure class="photo"><img src="/photos/art-calendar.webp" alt="A calendar" loading="lazy" /><figcaption>A calendar. Ilustrasi: KChingu</figcaption></figure>
+
 ## 차례 (charye): ritual untuk leluhur
 Banyak keluarga menyiapkan meja makanan untuk leluhur di pagi hari: kue beras, buah, ikan, dan banyak sekali **전** (*jeon*, panekuk goreng). Membuat jeon berjam-jam adalah pekerjaan Seollal yang terkenal, dan makin banyak keluarga yang kini menyederhanakannya atau melewatkannya.
 

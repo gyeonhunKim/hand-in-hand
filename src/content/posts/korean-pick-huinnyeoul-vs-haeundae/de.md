@@ -39,6 +39,8 @@ Busans berühmter Stadtstrand, große Hotels und der bunte **Blueline Park Sky C
 - Mit der **U-Bahn-Linie 1** bis zur **Nampo Station** (남포역), dann mit dem **Bus** von der Haltestelle in der Nähe von **Ausgang 6** über die Brücke nach Yeongdo, etwa 15 Minuten. Mehrere Buslinien fahren dorthin, und Reiseführer nennen unterschiedliche Nummern. Prüfe die Route also vorher auf **Naver Map** oder **Kakao Map**.
 - Vom **Busan Station** brauchen die Busse etwa 30 Minuten; ein Taxi geht natürlich auch problemlos.
 
+<figure class="photo"><img src="/photos/kto-haeundae-capsule.webp" alt="Haeundae, Busan" loading="lazy" /><figcaption>Haeundae, Busan. Foto: Korea Tourism Organization / 송현우 (KOGL Typ 1)</figcaption></figure>
+
 ## Ein Halbtagesplan
 1. **Vormittag:** **Jagalchi-Fischmarkt** und Nampo-dong 👉 [Die Top 5 Aktivitäten in Busan](/de/posts/top5-things-to-do-in-busan/)
 2. **Mittagessen:** Fisch oder eine Schüssel Busans **돼지국밥** (Reissuppe mit Schweinefleisch) in der Nähe von Nampo.

@@ -38,6 +38,8 @@ Most of the audience at a group's stage are **official fan club members**. Befor
 ## Way 2: Official audience applications
 Broadcasters sometimes take **free public audience applications** on their websites. Spots are few, the pages are mostly in Korean, and some ask for Korean phone or ID verification, which makes it hard for visitors. Watch the show's official site and social accounts, and apply as early as allowed.
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Illustration: KChingu</figcaption></figure>
+
 ## Way 3: Paid tour packages
 Some travel platforms sell **music show packages** with guaranteed or arranged entry for foreign visitors. They cost money and the line-up isn't promised: you see whoever performs that week. Check the age rules, what's included and recent reviews before you book.
 

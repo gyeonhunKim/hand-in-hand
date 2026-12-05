@@ -43,6 +43,8 @@ On **21 March 2026**, the day after ARIRANG came out, BTS performed in front of 
 
 **How to do it:** KTX from Seoul to Gangneung (about 2 hours), then a bus or taxi to Jumunjin. Combine with Gangneung's coffee street and the coast. 👉 [Gangneung & Sokcho travel guide](/posts/gangneung-sokcho-travel-guide/) · [Gangneung K-drama day trip](/posts/gangneung-kdrama-day-trip/)
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Illustration: KChingu</figcaption></figure>
+
 ## Busan: Jimin and Jung Kook's hometown
 Both maknae-line members are from **Busan**, and BTS held their **"Yet to Come in Busan"** concert there in October 2022. Many ARMY add Busan to their trip for the beaches, Gamcheon Culture Village and the food. 👉 [Busan travel guide](/posts/busan-travel-guide/) · [Where to stay in Busan](/posts/where-to-stay-in-busan/)
 

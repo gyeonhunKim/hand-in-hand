@@ -46,6 +46,8 @@ Keluar dari kafe? Kamu bilang **안녕히 계세요**; stafnya bilang **안녕�
 - **감사합니다!** saat kamu membayar atau keluar. Jawab **감사합니다** juga, atau **수고하세요**.
 - 👉 Untuk restoran: [Top 5 ungkapan di restoran Korea](/id/posts/top5-korean-restaurant-phrases/) · hotel: [Ungkapan Korea untuk hotel](/id/posts/korean-phrases-for-hotels/)
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Ilustrasi: KChingu</figcaption></figure>
+
 ## Membungkuk
 **Anggukan atau sedikit membungkuk** menyertai 안녕하세요, terutama ke orang yang lebih tua. Membungkuk lebih dalam untuk momen formal. Tidak harus sempurna; senyum dan anggukan sudah terlihat sopan.
 

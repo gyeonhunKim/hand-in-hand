@@ -42,6 +42,8 @@ sources:
 
 視聴方法も含めた完全ガイド: [K-POP年末授賞式2026](/ja/posts/kpop-year-end-award-shows-2026/)
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. イラスト: KChingu</figcaption></figure>
+
 ## 12月の誕生日 🎂
 
 | 日付 | アイドル | グループ |

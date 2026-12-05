@@ -30,6 +30,8 @@ Schau vor der Reise in die Vorhersage: [Korea Meteorological Administration](htt
 - Lippenpflege und eine reichhaltige Feuchtigkeitscreme: Die Luft ist sehr trocken. [Hautpflege-Tipps für den Winter](/de/posts/kbeauty-winter-skincare/)
 - **핫팩** (*hat paek*, Handwärmer) gibt es in jedem Convenience Store, billig und lebensrettend
 
+<figure class="photo"><img src="/photos/art-calendar.webp" alt="A calendar" loading="lazy" /><figcaption>A calendar. Illustration: KChingu</figcaption></figure>
+
 ## Was du im Januar machen kannst
 
 - **Neujahrssonnenaufgang (1. Januar):** Koreaner fahren für den ersten Sonnenaufgang an die Ostküste, in die Berge oder nach Seongsan auf Jeju. [Silvester in Seoul](/de/posts/new-years-eve-in-seoul/)

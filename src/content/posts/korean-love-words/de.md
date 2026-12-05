@@ -25,6 +25,8 @@ Für deinen Schwarm, deine Partnerin oder deinen Partner, deinen Bias. Speichere
 
 Koreanische Paare feiern **100 Tage** (백일), **200 Tage** und haben sogar an jedem 14. des Monats einen "Love Day". Sag **보고 싶어** (Ich vermisse dich) und jeder koreanische Partner und jede koreanische Partnerin schmilzt dahin.
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="Hearts" loading="lazy" /><figcaption>Hearts. Illustration: KChingu</figcaption></figure>
+
 **Diese Übersicht in anderen Sprachen:** [Español](/infographics/es/korean-love-words.png) · [Português](/infographics/pt/korean-love-words.png) · [Français](/infographics/fr/korean-love-words.png) · [Deutsch](/infographics/de/korean-love-words.png) · [Magyar](/infographics/hu/korean-love-words.png) · [Bahasa Indonesia](/infographics/id/korean-love-words.png)
 
 <div class="kcorner">

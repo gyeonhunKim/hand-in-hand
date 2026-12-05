@@ -43,6 +43,8 @@ Di kereta bawah tanah Seoul yang penuh sesak, **잠시만요** yang pelan sudah 
 | 죄송한데, 사진 좀 찍어 주실 수 있어요? | Maaf, bisa tolong fotokan kami? |
 | 죄송한데, 이거 어디예요? | Maaf, ini di mana? (sambil menunjukkan peta) |
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Ilustrasi: KChingu</figcaption></figure>
+
 ## Cara orang Korea menjawab
 - **괜찮아요** (*gwaenchanayo*) = "Tidak apa-apa." Jawaban paling umum.
 - **아니에요** = "Ah, nggak apa-apa."

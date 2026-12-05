@@ -47,6 +47,8 @@ Dipakai untuk konser skala stadion, terutama selama stadion Jamsil tidak bisa di
 - **Cara ke sana:** **Line 6 ke Stasiun World Cup Stadium**. AREX dan Gyeongui Line juga berhenti di **Digital Media City** yang dekat.
 - **Tempat menginap:** **Hongdae**, **Hapjeong**, atau **Mangwon** di Mapo: dekat, ramai, dan banyak tempat makan setelah konser. 👉 [Panduan Yeonnam dan Mangwon](/id/posts/yeonnam-mangwon-seoul-guide/)
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Ilustrasi: KChingu</figcaption></figure>
+
 ## Inspire Arena (Incheon)
 Arena baru di dalam **Inspire Entertainment Resort** di Pulau Yeongjong, dekat **Bandara Incheon**. Tata suaranya bagus, tapi jauh dari Seoul.
 - **Cara ke sana:** tidak ada **subway** sampai depan pintu. Resor menyediakan **shuttle gratis** dari **Terminal 1 dan 2 Bandara Incheon** (dan beberapa layanan dari Seoul); cek jadwal terbaru di situs resor. Naik taksi dari bandara sekitar 10–15 menit.

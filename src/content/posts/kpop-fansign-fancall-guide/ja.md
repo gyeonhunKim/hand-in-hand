@@ -32,6 +32,8 @@ sources:
 
 1枚で当たる人もいれば、たくさん買っても当たらない人も。競争がどれだけ高くつくかは韓国メディアでも報じられています（Korea Times）。ヨントンと対面の抽選は**別**のことが多く、片方を買ってももう片方には応募されません。
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. イラスト: KChingu</figcaption></figure>
+
 ## 海外ファンへ
 - **公式告知に書かれたショップ**だけで購入を。ヨントンイベントは海外からの注文を受け付けるところも多いです。
 - 支払う前に**時差**（KST）、**アプリ**、**身分証の名前**、**不在着信のルール**を確認。

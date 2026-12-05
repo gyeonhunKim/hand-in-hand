@@ -16,6 +16,8 @@ Az „üvegbőr” (glass skin) az egész világon elterjedt. Koreaiul még töb
 ## 윤광 (yungwang): lágy ragyogás
 Finom, egészséges fény. Nem fényes, csak „egészséges”.
 
+<figure class="photo"><img src="/photos/art-skincare-shelf.webp" alt="Skincare on a shelf" loading="lazy" /><figcaption>Skincare on a shelf. Illusztráció: KChingu</figcaption></figure>
+
 ## 속광 (sokgwang): belülről jövő ragyogás
 „Belső ragyogás”: a bőr azért tűnik fénylőnek, mert jól hidratált, nem a highlighter miatt.
 

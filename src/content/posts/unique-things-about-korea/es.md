@@ -31,6 +31,8 @@ Los zapatos siempre se quitan en casa. Algunos restaurantes tradicionales tienen
 ## 6. El suelo es la calefacción
 Las casas coreanas se calientan por el suelo (온돌, *ondol*). En invierno, los coreanos se sientan e incluso duermen sobre el suelo calentito.
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Ilustración: KChingu</figcaption></figure>
+
 ## 7. Cantar solo es completamente normal
 Los **coin noraebang** (코인노래방) son pequeñas cabinas de karaoke donde pagas por canción. Ir solo después de clase o del trabajo es totalmente normal. 👉 [Guía del coin noraebang](/es/posts/noraebang-coin-noraebang-guide/)
 

@@ -25,6 +25,8 @@ Nieve, mantas calentitas, primeros amores y largas noches de invierno: algunos K
 **Emisión:** tvN, de diciembre de 2019 a febrero de 2020. Una heredera surcoreana aterriza en Corea del Norte en parapente. Montañas suizas, un pueblo helado y muchas lágrimas.
 → [Lugares de rodaje de Crash Landing on You](/es/posts/crash-landing-on-you-filming-locations/) · [Lugares de rodaje de K-dramas en Europa](/es/posts/kdrama-filming-locations-europe/)
 
+<figure class="photo"><img src="/photos/art-film-reel.webp" alt="Drama time" loading="lazy" /><figcaption>Drama time. Ilustración: KChingu</figcaption></figure>
+
 ## 4. Our Beloved Summer (그 해 우리는, 2021–2022)
 
 **Emisión:** SBS, de diciembre de 2021 a enero de 2022. A pesar del título, se emitió en invierno: dos examantes se ven obligados a grabar juntos un documental diez años después del instituto. Suave, divertida y muy fácil de volver a ver.

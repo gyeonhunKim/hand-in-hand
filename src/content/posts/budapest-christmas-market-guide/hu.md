@@ -37,6 +37,8 @@ December Budapesten: délután 4-re besötétedik, hideg van, és az egész vár
 
 A forró italokhoz gyakran **pohárdepozit** jár: add vissza a poharat, és visszakapod a pénzed, vagy tartsd meg emléknek.
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Illusztráció: KChingu</figcaption></figure>
+
 ## Helyi tippek
 - **Hétköznap, 4–5 óra között:** nézd végig, ahogy felgyúlnak a fények, mielőtt megjön a tömeg.
 - December közepétől a hétvégi esték tömve vannak.

@@ -25,6 +25,8 @@ Hewan mana yang jadi favoritmu? Simpan tabelnya, bagikan ke teman belajarmu, dan
 
 **Harimau** (호랑이) adalah hewan favorit orang Korea: harimau menjadi maskot Olimpiade 1988 dan 2018. Suara hewan dalam bahasa Korea juga berbeda: anjing bilang **멍멍** (*meongmeong*), kucing bilang **야옹** (*yaong*).
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Ilustrasi: KChingu</figcaption></figure>
+
 **Tabel ini dalam bahasa lain:** [Español](/infographics/es/korean-animals.png) · [Português](/infographics/pt/korean-animals.png) · [Français](/infographics/fr/korean-animals.png) · [Deutsch](/infographics/de/korean-animals.png) · [Magyar](/infographics/hu/korean-animals.png) · [Bahasa Indonesia](/infographics/id/korean-animals.png)
 
 <div class="kcorner">

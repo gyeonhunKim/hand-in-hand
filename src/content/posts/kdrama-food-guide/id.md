@@ -35,6 +35,8 @@ Kue beras pedas dari lapak kaki lima: dimakan bersama sahabat sepulang sekolah, 
 Tenda oranye di pinggir jalan malam hari: udon, sate odeng, soju, dan obrolan yang mengubah segalanya. Di sini para tokoh mengaku perasaan dan bertengkar.
 - **Coba di:** **Euljiro** dan **Jongno 3-ga** di malam hari punya suasananya; di sepanjang sungai di Busan juga.
 
+<figure class="photo"><img src="/photos/kto-jeonju-bibimbap.webp" alt="Jeonju bibimbap" loading="lazy" /><figcaption>Jeonju bibimbap. Foto: Korea Tourism Organization / 디엔에이스튜디오 (KOGL Tipe 1)</figcaption></figure>
+
 ## 7. 편의점 (minimarket): makanan minimarket
 Samgak gimbap dan ramyeon cup di meja kecil di luar: adegan klasik "anak muda yang kelelahan" atau "pelajar yang tak punya uang". Juga tempat bertemunya tokoh-tokoh yang kerja shift malam.
 - **Coba di:** di mana saja di Korea, jam berapa pun. CU, GS25, 7-Eleven.

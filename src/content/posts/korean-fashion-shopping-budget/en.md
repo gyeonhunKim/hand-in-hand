@@ -49,6 +49,8 @@ Small boutiques, vintage shops and young street fashion. Good for something you 
 - **"Free size"** (프리사이즈) means one size, usually small to medium.
 - Most big stores have fitting rooms; small street shops often don't let you try tops on. Ask: **"입어 봐도 돼요?"** (*ibeo bwado dwaeyo?*, Can I try it on?)
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Illustration: KChingu</figcaption></figure>
+
 ## Save money: tax refund
 Foreign visitors can get VAT back when they spend **₩15,000 or more in one store** at participating shops; many big stores refund instantly at the counter with your passport. Rules change, so check before you shop. 👉 [Korea tax refund guide](/posts/korea-tax-refund-shopping-guide/)
 

@@ -61,6 +61,8 @@ Selengkapnya: [Panduan lightstick K-pop](/id/posts/kpop-lightstick-guide/).
 - Cek pengumuman resmi untuk **jam buka, metode pembayaran** (kartu umum dipakai di Korea) dan batas pembelian per orang.
 - Antrean adalah tempat di mana sikap baik itu penting: jangan menyerobot, jangan menjagakan tempat untuk sepuluh teman.
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Ilustrasi: KChingu</figcaption></figure>
+
 ## 6. Foto dan video
 
 Di sinilah banyak pemula salah langkah.

@@ -36,6 +36,8 @@ Korea nagy tévécsatornái december végén mind tartanak egy évzáró zenei f
 
 **2026–2027-es szezon:** AAA dec. 5–6-án (Kaohsziung), **SBS Gayo Daejeon** dec. 24–25-én (KINTEX, két este a 30. kiadás alkalmából), a KBS és az MBC december végén, valamint a **41. Golden Disc Awards** 2027. jan. 9–10-én Hanoiban. A teljes naptár és a 2026-os MMA- és MAMA-daesang-győztesek: [K-pop évzáró díjátadók 2026–2027](/hu/posts/kpop-year-end-award-shows-2026/).
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Illusztráció: KChingu</figcaption></figure>
+
 ## További díjátadók, amelyekről hallani fogsz
 
 | Műsor | Mi ez |

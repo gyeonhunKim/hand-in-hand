@@ -22,6 +22,8 @@ For anyone: a cool outfit, a great dance, a brave decision, a beautiful view. Th
 ## <span class="num">4</span> 귀여워요 (gwiyeowoyo): cute
 For babies, pets, idols, your friend doing aegyo 👉 [aegyo phrases](/posts/top5-korean-aegyo-phrases/)
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="Hearts" loading="lazy" /><figcaption>Hearts. Illustration: KChingu</figcaption></figure>
+
 ## <span class="num">5</span> 최고예요 (choegoyeyo): you're the best
 Or simply **최고!** with a thumbs up 👍. Great for the restaurant owner who gave you free side dishes.
 

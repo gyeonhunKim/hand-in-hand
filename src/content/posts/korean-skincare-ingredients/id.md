@@ -28,6 +28,8 @@ Label K-beauty suka sekali menonjolkan satu bahan andalan. Berikut penjelasan ba
 - **미백** (*mibaek*): mencerahkan
 - **주름 개선** (*jureum gaeseon*): perawatan kerutan
 
+<figure class="photo"><img src="/photos/art-skincare-shelf.webp" alt="Skincare on a shelf" loading="lazy" /><figcaption>Skincare on a shelf. Ilustrasi: KChingu</figcaption></figure>
+
 ## Cocokkan bahan dengan kulitmu
 
 | Masalah kulitmu | Cari | Tulisan Korea di label |

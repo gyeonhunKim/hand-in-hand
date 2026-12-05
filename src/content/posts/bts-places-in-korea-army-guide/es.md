@@ -43,6 +43,8 @@ El **21 de marzo de 2026**, un día después de la salida de ARIRANG, BTS actuó
 
 **Cómo hacerlo:** KTX de Seúl a Gangneung (unas 2 horas) y luego bus o taxi hasta Jumunjin. Combínalo con la calle de los cafés de Gangneung y la costa. 👉 [Guía de viaje a Gangneung y Sokcho](/es/posts/gangneung-sokcho-travel-guide/) · [Excursión de un día de K-drama a Gangneung](/es/posts/gangneung-kdrama-day-trip/)
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Ilustración: KChingu</figcaption></figure>
+
 ## Busan: la ciudad natal de Jimin y Jung Kook
 Los dos miembros de la maknae line son de **Busan**, y BTS celebró allí el concierto **«Yet to Come in Busan»** en octubre de 2022. Muchas ARMY añaden Busan a su viaje por las playas, la Aldea Cultural de Gamcheon y la comida. 👉 [Guía de viaje a Busan](/es/posts/busan-travel-guide/) · [Dónde alojarse en Busan](/es/posts/where-to-stay-in-busan/)
 

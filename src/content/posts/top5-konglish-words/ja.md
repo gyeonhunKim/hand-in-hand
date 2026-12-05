@@ -22,6 +22,8 @@ pubDate: 2026-12-03T12:20:00Z
 ## <span class="num">4</span> 노트북 (noteubuk):ノートパソコン
 韓国で「notebook」といえばノートパソコンのことです。紙のノートは**공책**(*gongchaek*)と言います。
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. イラスト: KChingu</figcaption></figure>
+
 ## <span class="num">5</span> 원룸 (wonrum):ワンルーム
 「one room」です。一人暮らしの韓国の若者の多くがここから始めます。K-ドラマの半分はここが舞台です。
 

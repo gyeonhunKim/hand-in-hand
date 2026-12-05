@@ -42,6 +42,8 @@ Kamu lagi nonton K-drama, seseorang marah, lalu kamu dengar **"아이씨!"** ata
 
 **바보** itu lembut, bahkan imut antarpasangan dan teman. **꺼져** dan **닥쳐** adalah ucapan penjahat drama dan kakak-adik yang lagi marah: kalau kamu ucapkan ke orang asing, kamu baru saja memulai pertengkaran.
 
+<figure class="photo"><img src="/photos/art-film-reel.webp" alt="Drama time" loading="lazy" /><figcaption>Drama time. Ilustrasi: KChingu</figcaption></figure>
+
 ## Kuat: pahami, jangan pernah ucapkan 🔴
 
 Ini kata-kata yang disensor di drama atau dilunakkan oleh subtitle. Kami sengaja menulisnya setengah tersembunyi.

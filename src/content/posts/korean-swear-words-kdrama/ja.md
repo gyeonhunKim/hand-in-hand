@@ -42,6 +42,8 @@ words: [aish, heol, aigo, jinjja, daebak]
 
 **바보** は柔らかく、恋人や友達の間ならかわいい言葉でもあります。**꺼져** と **닥쳐** はドラマの悪役や怒ったきょうだいが言う言葉です。知らない人に言うとケンカになります。
 
+<figure class="photo"><img src="/photos/art-film-reel.webp" alt="Drama time" loading="lazy" /><figcaption>Drama time. イラスト: KChingu</figcaption></figure>
+
 ## 強い:理解はしても、絶対に言わない 🔴
 
 ドラマで音が消されたり、字幕が和らげられたりする言葉です。ここでは、あえて半分伏せ字にしています。

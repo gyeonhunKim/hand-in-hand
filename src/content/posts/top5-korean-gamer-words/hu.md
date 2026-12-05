@@ -19,6 +19,8 @@ Egy játékos megnyeri a meccset az egész csapatnak. **오늘 내가 캐리할�
 ## <span class="num">3</span> 버스 (beoseu): busz
 Amikor egy erős játékos "vezet" téged. **버스 탔다** = Cipeltek (felszálltam a buszra). **버스 기사** = a buszsofőr, vagyis az, aki cipel.
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Illusztráció: KChingu</figcaption></figure>
+
 ## <span class="num">4</span> 트롤 (teurol): troll
 Olyan játékos, aki szándékosan vagy véletlenül tönkreteszi a meccset. **트롤 ㄴㄴ** = Ne trollkodj!
 

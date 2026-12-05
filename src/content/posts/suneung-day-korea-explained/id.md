@@ -38,6 +38,8 @@ Kenapa begitu? Karena di Korea, skor Suneung sebagian besar menentukan universit
 
 Pemerintah menyatakan akan merombak langkah pencegahan kecurangan untuk ujian nasional. Detailnya belum keluar, jadi **kami akan memperbarui artikel ini begitu sudah ada**.
 
+<figure class="photo"><img src="/photos/art-calendar.webp" alt="A calendar" loading="lazy" /><figcaption>A calendar. Ilustrasi: KChingu</figcaption></figure>
+
 ## Suneung baru mulai tahun depan
 
 Ujian tahun ini adalah **yang terakhir dengan format sekarang** (mata pelajaran umum plus pilihan). Mulai **siklus penerimaan 2028 (ujian pada November 2027)**:

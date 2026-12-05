@@ -21,6 +21,8 @@ Aparece en los carteles de fans, en títulos de canciones y en todos los mensaje
 
 El coreano no tiene un verbo aparte para "extrañar". Dices que **quieres ver** a la persona: 보다 (ver) + -고 싶다 (querer).
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="Hearts" loading="lazy" /><figcaption>Hearts. Ilustración: KChingu</figcaption></figure>
+
 ## Para decirlo con más fuerza
 
 | Coreano | Significado |

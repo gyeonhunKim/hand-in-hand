@@ -23,6 +23,8 @@ pubDate: 2026-12-03T12:20:00Z
 ## <span class="num">4</span> 귀여운 척
 **귀여운 척하지 마!**
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="말풍선" loading="lazy" /><figcaption>말풍선. 일러스트: KChingu</figcaption></figure>
+
 ## <span class="num">5</span> 기여워
 온라인에서 흔한 귀여운 표기. **넘 기여워** 👉 [줄임말](/ko/posts/top5-korean-texting-abbreviations/)
 

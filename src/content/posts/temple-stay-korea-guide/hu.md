@@ -26,6 +26,8 @@ A **templomi szállás** (템플스테이) egy éjszaka (vagy egy nap) egy korea
 - Halkan beszélj, alkohol és hús nincs, és tartsd be a napirendet.
 - A szobák egyszerűek: fűtött padlón, matracon alszol, néha nemek szerint közös szobában.
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Illusztráció: KChingu</figcaption></figure>
+
 ## Mit vigyél
 Tisztálkodószereket, törölközőt (nézd meg, adnak-e), meleg zoknit, vékony kabátot a kora reggelre, és nyitott szívet.
 

@@ -39,6 +39,8 @@ pubDate: 2026-12-01T10:58:00Z
 
 ---
 
+<figure class="photo"><img src="/photos/kc-budapest-chain-bridge.webp" alt="Chain Bridge, Budapest" loading="lazy" /><figcaption>Chain Bridge, Budapest. Foto: KChingu</figcaption></figure>
+
 ## Szene 3: Das Essen, das nie endet
 
 *(Der Tisch ist voll mit 12 Beilagen.)*

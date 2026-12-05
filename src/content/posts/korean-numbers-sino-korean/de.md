@@ -45,6 +45,8 @@ Hier bleiben viele Deutschsprachige hängen. Im Koreanischen werden große Zahle
 
 Deshalb klingen Preise anfangs seltsam: **15.000원** ist **만 오천 원** (*man ocheon won*), also „zehntausend fünftausend Won“.
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Illustration: KChingu</figcaption></figure>
+
 ## Wo du sie in Korea brauchst
 
 | Situation | Beispiel | So sagst du es |

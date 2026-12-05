@@ -23,6 +23,8 @@ Los protectores solares coreanos (y japoneses) muestran **PA**, una clasificaci�
 - **백탁** (*baektak*): efecto blanquecino. "백탁 없음" = sin efecto blanquecino
 - **워터프루프**: resistente al agua
 
+<figure class="photo"><img src="/photos/art-skincare-shelf.webp" alt="Skincare on a shelf" loading="lazy" /><figcaption>Skincare on a shelf. Ilustración: KChingu</figcaption></figure>
+
 ## Comprar en Europa
 Las normas de la UE para cosméticos son diferentes, así que una misma marca puede vender una fórmula distinta en Europa. Revisa la etiqueta de la UE y compra en vendedores oficiales.
 

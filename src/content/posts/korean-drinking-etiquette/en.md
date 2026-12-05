@@ -38,6 +38,8 @@ When drinking with someone much older (a boss, a friend's parent), younger peopl
 | Makgeolli | 막걸리 | Milky rice wine, loved with savoury pancakes (파전) on rainy days |
 | Fruit soju | 과일 소주 | Sweeter, lower-strength flavoured soju |
 
+<figure class="photo"><img src="/photos/kto-samgyeopsal.webp" alt="Samgyeopsal (pork belly)" loading="lazy" /><figcaption>Samgyeopsal (pork belly). Photo: Korea Tourism Organization / 프레임스튜디오 (KOGL Type 1)</figcaption></figure>
+
 ## Anju: food with drinks
 Koreans rarely drink without food. Classic **안주**: fried chicken, 삼겹살 (pork belly), 파전, 떡볶이, dried squid, fruit platters. In Korea you usually order food for the table and share.
 

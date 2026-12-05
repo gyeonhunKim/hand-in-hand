@@ -25,6 +25,8 @@ Te melyiket szereted a legjobban? Mentsd el a táblázatot, oszd meg a tanulócs
 
 A **tigris** (호랑이) Korea kedvenc állata: az 1988-as és a 2018-as olimpia kabalája is az volt. És a koreai állathangok is mások: a kutya azt mondja, hogy **멍멍** (*meongmeong*), a macska pedig azt, hogy **야옹** (*yaong*).
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Illusztráció: KChingu</figcaption></figure>
+
 **Ez a táblázat más nyelveken:** [Español](/infographics/es/korean-animals.png) · [Português](/infographics/pt/korean-animals.png) · [Français](/infographics/fr/korean-animals.png) · [Deutsch](/infographics/de/korean-animals.png) · [Magyar](/infographics/hu/korean-animals.png) · [Bahasa Indonesia](/infographics/id/korean-animals.png)
 
 <div class="kcorner">

@@ -21,6 +21,8 @@ words: [annyeong, saranghae, jagiya]
 | **좋은 꿈 꿔** | "좋은 꿈 꿔" (반말) |
 | **굿밤** | 귀여운 문자 표현 |
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="말풍선" loading="lazy" /><figcaption>말풍선. 일러스트: KChingu</figcaption></figure>
+
 ## 아침 인사
 
 한국어엔 딱 정해진 "굿모닝"이 없어요. '안녕하세요'라고 하거나 잘 잤는지 물어요.

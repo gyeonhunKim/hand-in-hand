@@ -23,6 +23,8 @@ sources:
 - **가는 법:** 시즌에 서울 출발 **스키 셔틀버스**가 있어요. **미리 예약** 필수
 - **추천:** 단체, 가족. 썰매와 눈놀이를 하는 **스노위랜드**도 있어요. 주말엔 붐벼요.
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="여행 준비" loading="lazy" /><figcaption>여행 준비. 일러스트: KChingu</figcaption></figure>
+
 ## 3. 곤지암리조트: 야간 스키
 - **위치:** 경기도 광주(전라도 광주 아님!)
 - **가는 법:** **경강선 곤지암역**에서 리조트 셔틀

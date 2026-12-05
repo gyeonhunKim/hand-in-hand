@@ -36,6 +36,8 @@ One album often comes in **several versions** (different covers, photobooks or f
 - **포카 교환** happens at meet-ups near concerts and pop-ups, and online on X (Twitter). Use the group's official hashtags and check the other person's history before sending anything.
 - Rare cards can be very expensive on resale. **Watch out for fakes**: compare the print, the back and the size with known originals.
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Illustration: KChingu</figcaption></figure>
+
 ## Protect your cards
 - **Penny sleeve** (inner sleeve) + **toploader** (hard case) for favourites.
 - A **binder** with card pockets for your collection; many fans decorate the cover.

@@ -31,6 +31,8 @@ Teman-temanmu di tanah air pasti bakal tanya: "Kamu bawa apa buat aku?" Nah, ini
 ## Bea cukai (UE)
 Camilan kemasan, mi (tanpa daging), rumput laut, dan teh umumnya aman. **Produk yang mengandung daging atau susu** (beberapa bumbu sup ramyeon, permen susu) bisa dibatasi saat masuk ke UE. Cek dulu sebelum kamu mengemas.
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. Ilustrasi: KChingu</figcaption></figure>
+
 ## Kombinasi oleh-oleh yang selalu cocok
 
 - **Untuk kantor**: sekotak besar **Choco Pie** atau paket **Pepero**. Gampang dibagi, awet dibawa.

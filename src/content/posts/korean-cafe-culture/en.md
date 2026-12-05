@@ -28,6 +28,8 @@ Korea has one of the highest densities of cafés in the world, and they're not j
 - **Theme cafés:** board-game, animal, character and photo cafés.
 - **Birthday cafés (생일카페):** fans rent a café for an idol's birthday with photos, banners and free cup sleeves. [K-pop birthday cafés](/learn/saengil-cafe/)
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. Illustration: KChingu</figcaption></figure>
+
 ## Etiquette
 
 1. Order and pay at the counter; there's usually no table service.

@@ -61,6 +61,8 @@ srcHash: "ee9891a51efa"
 - 公式のお知らせで**開場時間、支払い方法**(韓国ではカードが一般的です)、一人あたりの購入制限を確認しましょう。
 - 列では思いやりが大切です。割り込みはしない、10人分の場所取りもしない。
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. イラスト: KChingu</figcaption></figure>
+
 ## 6. 写真と動画
 
 初めての人が間違えやすいところです。

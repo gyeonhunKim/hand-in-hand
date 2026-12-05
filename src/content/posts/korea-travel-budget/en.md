@@ -66,6 +66,8 @@ Palace entry fees have stayed at a few thousand won for about 20 years, and the 
 
 👉 The route this is based on: [7 days in Korea: Seoul, Gyeongju and Busan](/posts/korea-7-day-itinerary/)
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Illustration: KChingu</figcaption></figure>
+
 ## Where the money goes
 - **Hotels**: Seoul prices jump on weekends, holidays and during big concerts. Book early and look one or two subway stops away from Myeongdong or Hongdae. 👉 [Where to stay in Seoul](/posts/where-to-stay-in-seoul/)
 - **Food**: cheap if you eat like Koreans do; it adds up with BBQ, seafood and drinks every night.

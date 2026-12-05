@@ -27,6 +27,8 @@ Las casas coreanas se calientan desde el suelo (**온돌**, *ondol*), así que e
 ## 6. Zapatos dentro de casa
 En Corea, los zapatos se quitan en la entrada, siempre. En muchas casas europeas, los invitados se dejan los zapatos puestos, y a algunos anfitriones les sorprende que te los quites.
 
+<figure class="photo"><img src="/photos/kc-rome-spanish-steps.webp" alt="The Spanish Steps, Rome" loading="lazy" /><figcaption>The Spanish Steps, Rome. Foto: KChingu</figcaption></figure>
+
 ## 7. Semanas de vacaciones en verano
 Muchos europeos se toman **dos o tres semanas seguidas** en verano. En Corea, las vacaciones de verano suelen ser de unos pocos días, y tomarse dos semanas de golpe es raro.
 

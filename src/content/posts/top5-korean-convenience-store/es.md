@@ -18,6 +18,8 @@ La botellita redonda de leche con sabor a banana que los coreanos adoran desde l
 
 Arroz con un relleno (el clásico es atún con mayonesa), envuelto en alga. **El truco:** abre el envoltorio en orden, tira de la pestaña **1**, luego de la **2** y de la **3**. Así el alga se mantiene crujiente. Todo el mundo falla la primera vez. 😅
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Ilustración: KChingu</figcaption></figure>
+
 ## <span class="num">3</span> 컵라면 (keomnamyeon): fideos instantáneos en vaso
 
 Se pronuncia *keom-na-myeon*. Las tiendas de conveniencia coreanas tienen **dispensadores de agua caliente** y mesitas, así que puedes comer allí mismo, como un auténtico estudiante coreano a medianoche.

@@ -38,6 +38,8 @@ pubDate: 2026-12-09T05:20:00Z
 
 ---
 
+<figure class="photo"><img src="/photos/kc-budapest-sunset-castle.webp" alt="Budapest at sunset" loading="lazy" /><figcaption>Budapest at sunset. Photo: KChingu</figcaption></figure>
+
 ## Scene 3: The holy winter combo
 
 *(Living room: everyone under one blanket, a TV drama on, a box of tangerines.)*

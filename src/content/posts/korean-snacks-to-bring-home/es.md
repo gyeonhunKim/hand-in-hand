@@ -31,6 +31,8 @@ Tus amigos te preguntarán: "¿Qué me trajiste?" Aquí tienes la respuesta. �
 ## Aduana (UE)
 Los snacks envasados, los fideos (sin carne), el alga y el té no dan problemas. **Los productos con carne o leche** (algunos sobres de sopa de ramyeon, caramelos de leche) pueden estar restringidos al entrar en la UE. Compruébalo antes de hacer la maleta.
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. Ilustración: KChingu</figcaption></figure>
+
 ## Combinaciones de regalo que siempre funcionan
 
 - **Para la oficina**: una caja grande de **Choco Pie** o multipacks de **Pepero**. Fáciles de compartir y viajan bien.

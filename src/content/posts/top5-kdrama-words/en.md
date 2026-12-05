@@ -22,6 +22,8 @@ Tiredness, sympathy, surprise, frustration: all **아이고**. Grandmas say it w
 
 > 아이고, 허리야. *Oof, my back.*
 
+<figure class="photo"><img src="/photos/art-film-reel.webp" alt="Drama time" loading="lazy" /><figcaption>Drama time. Illustration: KChingu</figcaption></figure>
+
 ## <span class="num">3</span> 어떡해 (eotteokae): oh no, what do I do?!
 
 Literally "how do I do it?", but really **"oh no, what now?!"**. Usually said while holding your head.

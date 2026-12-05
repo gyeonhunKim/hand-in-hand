@@ -52,6 +52,8 @@ words: ["saranghae", "gobaek", "bogo-sipeo", "sseom", "oppa"]
 - **보고 싶어 / 보고 싶어요**: I miss you. 커플들이 정말 자주 해요.
 - **내 거 해 줄래?**: 드라마 단골 대사.
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="하트" loading="lazy" /><figcaption>하트. 일러스트: KChingu</figcaption></figure>
+
 ## 누가 누구에게
 - **커플:** 사랑해를 늘 해요. 애칭과 함께: **자기야**, 여자가 연상 남자친구에게 **오빠**. 👉 [오빠의 진짜 뜻](/ko/learn/oppa/)
 - **가족:** 윗세대는 말로 잘 안 했지만 요즘은 부모와 자녀가 **사랑해**, **많이 사랑해**를 많이 해요. 특히 문자로.

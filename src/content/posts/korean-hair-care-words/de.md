@@ -22,6 +22,8 @@ Kopfhautpeelings, Kopfhauttonics und Scalp-Scaling im Salon sind in Korea sehr b
 - **레이어드컷**: Stufenschnitt
 - **댄디컷** (*daendi-keot*): der klassische Herrenschnitt aus K-Dramen
 
+<figure class="photo"><img src="/photos/art-skincare-shelf.webp" alt="Skincare on a shelf" loading="lazy" /><figcaption>Skincare on a shelf. Illustration: KChingu</figcaption></figure>
+
 ## Koreanisch im Salon
 | Koreanisch | Bedeutung |
 |---|---|

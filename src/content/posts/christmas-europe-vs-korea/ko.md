@@ -31,6 +31,8 @@ series: europe
 - 솔로는 "솔로 크리스마스"라며 친구랑 만나요.
 - 기독교인도 많아 예배도 있지만, 대부분에게는 종교·가족보다 즐겁고 로맨틱한 날이에요.
 
+<figure class="photo"><img src="/photos/kc-budapest-castle-river-night.webp" alt="밤의 부다 왕궁과 도나우강" loading="lazy" /><figcaption>밤의 부다 왕궁과 도나우강. 사진: KChingu</figcaption></figure>
+
 ## 유럽: 마켓과 가족
 
 뱅쇼, 굴뚝빵, 나무 부스, 그리고 집에서 가족과. [부다페스트 크리스마스 마켓](/ko/posts/budapest-christmas-market-guide/)

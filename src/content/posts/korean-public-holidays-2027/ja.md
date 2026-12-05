@@ -25,6 +25,8 @@ pubDate: 2026-12-01T04:41:00Z
 ## 旅行のヒント
 ソルラルとチュソクの時期は、電車や高速バスが売り切れ、お店やレストランも一部休みになります。ただ、ソウル自体は静かで過ごしやすくなります。
 
+<figure class="photo"><img src="/photos/art-calendar.webp" alt="A calendar" loading="lazy" /><figcaption>A calendar. イラスト: KChingu</figcaption></figure>
+
 <div class="kcorner">
 
 **명절**(*myeongjeol*)=伝統的な祝日。**명절 잘 보내세요!**=良い連休を過ごしてください!

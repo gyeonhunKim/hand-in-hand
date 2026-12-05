@@ -35,6 +35,8 @@ Daiso Corea vende casi de todo por **₩1,000–5,000**. Estos son mis 20 favori
 17. **Bolígrafos y agendas**
 18. **Álbumes y carpetas** para photocards
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Ilustración: KChingu</figcaption></figure>
+
 ## Regalos
 19. **Artículos de personajes** (calcetines, llaveros, peluches pequeños)
 20. **Artículos de temporada**: decoraciones de Navidad, Chuseok y Seollal que no encontrarás en tu país

@@ -37,6 +37,8 @@ pubDate: 2026-12-03T12:20:00Z
 
 ホットドリンクは**カップのデポジット**がかかることが多く、カップを返すとお金が戻ります。記念に持ち帰ってもOKです。
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. イラスト: KChingu</figcaption></figure>
+
 ## 現地のコツ
 - **平日の午後4〜5時:** 人が増える前に、明かりがともる瞬間を見られます。
 - 12月中旬以降の週末の夜は大混雑です。

@@ -49,6 +49,8 @@ K-popファンにとって、ソウルはまさに聖地です。ここでは買
 ## ペンライト(응원봉)
 公式ペンライトは、事務所のストア、コンサート会場(グッズ売り場)、公式オンラインショップで販売されています。必ず公式品を買いましょう。偽物はコンサートのBluetoothシステムに連動しません。👉 [コンサートガイド](/ja/posts/kpop-concert-etiquette-fanchant/) · [ペンライト解説](/ja/posts/kpop-lightstick-guide/)
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. イラスト: KChingu</figcaption></figure>
+
 ## 事務所のストアとポップアップ
 大手事務所は公式ストアを運営し、カムバックに合わせて**ポップアップストア**(팝업스토어)も頻繁に開きます。特に**聖水洞(성수동)**、**弘大**、大型モールが多いです。旅行前にグループのSNSをチェックしましょう。
 

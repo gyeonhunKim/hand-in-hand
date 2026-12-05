@@ -22,6 +22,8 @@ words: [eungeung, okei, molla]
 
 Koreans also say 네 just to show they're listening, like "uh-huh" or "I see". It doesn't always mean they agree!
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Illustration: KChingu</figcaption></figure>
+
 ## No
 
 | Korean | Say it | Use with |

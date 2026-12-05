@@ -32,6 +32,8 @@ Kalau kamu makan bersama keluarga Korea, rekan kerja, atau teman selama perjalan
 - Di restoran barbekyu, orang yang paling dekat dengan pemanggang (sering kali yang paling muda) yang memasak dan memotong. Menawarkan bantuan itu nilai plus: **제가 할게요** (*jega halgeyo*, biar saya yang melakukannya).
 - Tisu ada di meja; air minum sering kali **swalayan** dari dispenser.
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. Ilustrasi: KChingu</figcaption></figure>
+
 ## Tata krama minum
 - **Tuangkan untuk orang lain**, dan biarkan orang lain menuangkan untukmu. Pegang gelasmu dengan **dua tangan** saat orang yang lebih tua menuangkan.
 - Saat minum di depan orang yang jauh lebih tua, **palingkan kepalamu sedikit**.

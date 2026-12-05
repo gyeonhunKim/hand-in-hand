@@ -39,6 +39,8 @@ pubDate: 2026-12-01T10:58:00Z
 
 ---
 
+<figure class="photo"><img src="/photos/kc-budapest-chain-bridge.webp" alt="Chain Bridge, Budapest" loading="lazy" /><figcaption>Chain Bridge, Budapest. Foto: KChingu</figcaption></figure>
+
 ## Escena 3: La comida que nunca termina
 
 *(La mesa está cubierta con 12 guarniciones.)*

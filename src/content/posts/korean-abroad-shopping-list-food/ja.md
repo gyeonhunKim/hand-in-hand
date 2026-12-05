@@ -22,6 +22,8 @@ pubDate: 2026-12-01T18:50:00Z
 - **常温保存できるお餅**(밀떡、小麦ベース):冷蔵庫いらずで、スーツケースにぴったりです。
 - **トッポッキソースの粉**(有名な辛いチェーン店風):水とお餅を加えるだけ。お店の味が家で楽しめます。
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. イラスト: KChingu</figcaption></figure>
+
 ## 🥣 インスタントスープ(私の秘密兵器)
 - **ブロックスープ**:わかめスープ、スケトウダラスープ、テンジャンスープのフリーズドライ。お湯を注ぐだけです。
 - **かんたん卵スープ**の小袋。

@@ -23,6 +23,8 @@ Was ist deine Lieblingsfarbe? Speichere dir die Tabelle, teile sie mit deiner Le
 
 ## Ein Tipp von einem Koreaner
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Illustration: KChingu</figcaption></figure>
+
 **색** (*saek*) bedeutet Farbe, deshalb enden die meisten Farbwörter auf **색**. Ohne **색** werden sie zu Adjektiven: **빨간 사과** (ein roter Apfel), **파란 하늘** (ein blauer Himmel). Übrigens: Ältere Koreaner nennen das grüne Ampellicht manchmal **파란불**, „blaues Licht".
 
 <div class="kcorner">

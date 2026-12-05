@@ -29,6 +29,8 @@ March is when Korea wakes up from winter: cold mornings, warm afternoons, and sp
 - A few **KF94 masks** (any convenience store sells them).
 - Moisturiser and lip balm: the air is still dry. 👉 [Korean skincare routine](/posts/korean-skincare-ingredients/)
 
+<figure class="photo"><img src="/photos/art-calendar.webp" alt="A calendar" loading="lazy" /><figcaption>A calendar. Illustration: KChingu</figcaption></figure>
+
 ## Dates to know
 
 | Date | |

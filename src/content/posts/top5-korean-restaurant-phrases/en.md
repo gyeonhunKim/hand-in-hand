@@ -24,6 +24,8 @@ Technically your mother's sister, but Koreans warmly call the ladies running sma
 
 Side dishes (**반찬**, *banchan*) are usually free and refillable. Just ask.
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. Illustration: KChingu</figcaption></figure>
+
 ## <span class="num">3</span> 덜 맵게 해 주세요 (deol maepge hae juseyo): less spicy, please
 
 A lifesaver. **덜** = less, **맵게** = spicy. If you want no spice at all: **안 맵게 해 주세요** (*an maepge*).

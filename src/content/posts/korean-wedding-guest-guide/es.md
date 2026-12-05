@@ -28,6 +28,8 @@ En la entrada hay mesas para el **lado de la novia** (신부측) y el **lado del
 - **No te pongas blanco** ni nada que parezca un traje de novia.
 - Es mejor evitar looks muy llamativos, muy reveladores o totalmente negros, estilo funeral.
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="Hearts" loading="lazy" /><figcaption>Hearts. Ilustración: KChingu</figcaption></figure>
+
 ## 4. La ceremonia
 
 La mayoría de las bodas se celebran en **salones de boda** (웨딩홀) con reservas una tras otra, así que la ceremonia es corta, normalmente de unos **30 minutos**: entrada, votos, un discurso, quizá una canción de un amigo (축가) y reverencias a los padres. Algunas parejas celebran después, con la familia, un **pyebaek** (폐백) tradicional.

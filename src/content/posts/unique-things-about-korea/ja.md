@@ -31,6 +31,8 @@ image: /photos/kto-bukchon-roofs.webp
 ## 6. 床が暖房
 韓国の家は床から暖める仕組み(온돌、*ondol*)になっています。冬は、あたたかい床の上に座ったり、そのまま寝たりします。
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. イラスト: KChingu</figcaption></figure>
+
 ## 7. 一人で歌うのはごく普通
 **コインノレバン**(코인노래방)は、1曲ごとにお金を払う小さなカラオケブースです。学校や仕事の帰りに一人で行くのもまったく普通です。👉 [コインノレバンガイド](/ja/posts/noraebang-coin-noraebang-guide/)
 

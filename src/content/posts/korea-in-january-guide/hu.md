@@ -30,6 +30,8 @@ Indulás előtt nézd meg az előrejelzést: [Koreai Meteorológiai Szolgálat](
 - Ajakbalzsam és gazdag hidratálókrém: nagyon száraz a levegő. [Téli bőrápolási tippek](/hu/posts/kbeauty-winter-skincare/)
 - **핫팩** (*hat paek*, kézmelegítő) bármelyik non-stop boltban kapható, olcsó és életmentő
 
+<figure class="photo"><img src="/photos/art-calendar.webp" alt="A calendar" loading="lazy" /><figcaption>A calendar. Illusztráció: KChingu</figcaption></figure>
+
 ## Mit csinálj januárban
 
 - **Újévi napfelkelte (január 1.):** a koreaiak a keleti partra, a hegyekbe vagy Csedzsun a Szongszan csúcsra mennek az első napfelkeltéért. [Szilveszter Szöulban](/hu/posts/new-years-eve-in-seoul/)

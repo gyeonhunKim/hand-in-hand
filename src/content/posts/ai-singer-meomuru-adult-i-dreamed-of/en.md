@@ -35,6 +35,8 @@ That last moment is what made it a talking point. A music show trophy usually me
 
 Meomuru is a virtual AI vocalist. The project comes from **Gloryweave**, a producing team of composer-producers **Lee Yong-seok (Martin East)** and **Choi Sung-hyuk (Beatjaru)**. Melody and vocals were generated with Suno; planning, lyrics and production direction were done by people.
 
+<figure class="photo"><img src="/photos/art-album-stack.webp" alt="A stack of albums" loading="lazy" /><figcaption>A stack of albums. Illustration: KChingu</figcaption></figure>
+
 ## Why the title hits Koreans so hard
 
 **어른** (eoreun) means *adult* or *grown-up*, and in Korea it's a heavy word. Being an 어른 isn't about age: it means having a stable job, your own place, being someone who can look after others. Many Koreans in their 20s and 30s feel they're behind on that list.

@@ -22,6 +22,8 @@ Müdigkeit, Mitgefühl, Überraschung, Frust: alles **아이고**. Omas sagen es
 
 > 아이고, 허리야. *Uff, mein Rücken.*
 
+<figure class="photo"><img src="/photos/art-film-reel.webp" alt="Drama time" loading="lazy" /><figcaption>Drama time. Illustration: KChingu</figcaption></figure>
+
 ## <span class="num">3</span> 어떡해 (eotteokae): oh nein, was mache ich jetzt?!
 
 Wörtlich "wie mache ich es?", aber eigentlich **"Oh nein, und jetzt?!"**. Wird meistens gesagt, während man sich den Kopf hält.

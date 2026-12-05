@@ -25,6 +25,8 @@ Milyen az idő nálad? Mentsd el a táblázatot, oszd meg a tanulócsoportoddal,
 
 A koreai small talk gyakran az időjárással indul: **오늘 날씨 좋네요!** (*oneul nalssi jonneyo!*, Milyen szép idő van ma!). Télen pedig sokszor hallod majd, hogy **너무 추워요!** A **시원해요** igazi varázsszó: kellemesen hűvöset jelent, de a koreaiak egy forró leves után is ezt mondják!
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Illusztráció: KChingu</figcaption></figure>
+
 ## Korea időjárása évszakonként
 
 | Évszak | Hónapok | Időjárás | Mondd így |

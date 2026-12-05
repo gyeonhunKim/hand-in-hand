@@ -22,6 +22,8 @@ words: [seukin, aempeul, subun, oliveyoung]
 
 ステップの順番がまだよく分からない方は、こちらをどうぞ。[Korean skincare routine order](/ja/posts/korean-skincare-ingredients/)
 
+<figure class="photo"><img src="/photos/art-skincare-shelf.webp" alt="Skincare on a shelf" loading="lazy" /><figcaption>Skincare on a shelf. イラスト: KChingu</figcaption></figure>
+
 ## 韓国流・冬のちょっとした習慣
 
 - 寝室に**加湿器**(가습기、*gaseupgi*)。冬は、ほとんどの韓国の家にあります。

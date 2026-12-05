@@ -23,6 +23,8 @@ A koreai (és japán) naptejeken szerepel a **PA** jelzés, ami az UVA-védelmet
 - **백탁** (*baektak*): fehér réteg a bőrön. "백탁 없음" = nem hagy fehér réteget
 - **워터프루프**: vízálló
 
+<figure class="photo"><img src="/photos/art-skincare-shelf.webp" alt="Skincare on a shelf" loading="lazy" /><figcaption>Skincare on a shelf. Illusztráció: KChingu</figcaption></figure>
+
 ## Vásárlás Európában
 Az EU kozmetikai szabályai mások, ezért ugyanaz a márka Európában más összetételű terméket árulhat. Nézd meg az EU-s címkét, és hivatalos eladóktól vásárolj.
 

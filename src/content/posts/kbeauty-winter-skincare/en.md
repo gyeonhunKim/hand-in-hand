@@ -22,6 +22,8 @@ In a Korean winter your skin gets hit twice: **cold, windy air outside** and **v
 
 New to the order of steps? [Korean skincare routine order](/posts/korean-skincare-ingredients/)
 
+<figure class="photo"><img src="/photos/art-skincare-shelf.webp" alt="Skincare on a shelf" loading="lazy" /><figcaption>Skincare on a shelf. Illustration: KChingu</figcaption></figure>
+
 ## Small Korean winter habits
 
 - **A humidifier** (가습기, *gaseupgi*) in the bedroom: almost every Korean home has one in winter.

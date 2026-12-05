@@ -39,6 +39,8 @@ It's central, full of hotels, and in the evening the main streets fill with stal
 
 Stalls set their own hours and some close on certain days, so the market is fullest from late morning to early evening. More snacks 👉 [Korean street food guide](/posts/korean-street-food-guide/) · read the signs 👉 [How to read a Korean menu](/posts/korean-menu-words/)
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. Illustration: KChingu</figcaption></figure>
+
 ## How to get there
 - **Mangwon Station** (망원역), **Line 6**, **Exit 2**: about 5 minutes' walk to the market.
 - From **Hongik University Station** (Hongdae) it's one stop on Line 6 from Hapjeong, or a 20-minute walk.

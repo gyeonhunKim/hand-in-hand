@@ -35,6 +35,8 @@ Insadong terkenal sebagai jalan tradisional Seoul, dan lokasinya di pusat kota. 
 ## Cara ke sana
 **Stasiun Jongno 3-ga** (Jalur 1, 3, 5), **Pintu Keluar 4**: seberangi jalan dan dalam 2–3 menit kamu sudah ada di gang-gangnya. Stasiunnya besar, jadi cek nomor pintu keluar di Naver Map.
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Ilustrasi: KChingu</figcaption></figure>
+
 ## Rencana setengah hari
 1. **Menjelang siang:** **Changdeokgung** dan Taman Rahasianya (tur berpemandu, pesan jauh-jauh hari; tutup hari Senin) 👉 [Seoul palaces guide](/id/posts/seoul-palaces-guide/)
 2. **Makan siang:** gang-gang Ikseon-dong. Makan siang di hari kerja lebih enak daripada antre di akhir pekan.

@@ -22,6 +22,8 @@ pubDate: 2026-12-03T12:20:00Z
 ## <span class="num">4</span> 노트북: laptop
 종이 노트는 **공책**.
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="말풍선" loading="lazy" /><figcaption>말풍선. 일러스트: KChingu</figcaption></figure>
+
 ## <span class="num">5</span> 원룸: studio flat
 혼자 사는 젊은 사람들의 시작, K-드라마 절반의 배경.
 

@@ -19,6 +19,8 @@ pubDate: 2026-12-03T12:20:00Z
 ## <span class="num">3</span> 버스
 **버스 탔다**, 잘하는 사람은 **버스 기사**.
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="말풍선" loading="lazy" /><figcaption>말풍선. 일러스트: KChingu</figcaption></figure>
+
 ## <span class="num">4</span> 트롤
 **트롤 ㄴㄴ**
 

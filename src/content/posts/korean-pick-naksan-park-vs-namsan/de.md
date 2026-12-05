@@ -42,6 +42,8 @@ Er steht auf jeder Liste, man sieht ihn von überall, und die Liebesschlösser k
 
 Das Wandgemäldedorf Ihwa ist ein **Wohngebiet**: In diesen Häusern leben Menschen. Sei leise, besonders nachts.
 
+<figure class="photo"><img src="/photos/art-seoul-rooftop-night.webp" alt="Seoul rooftops at night" loading="lazy" /><figcaption>Seoul rooftops at night. Illustration: KChingu</figcaption></figure>
+
 ## Ein Plan für den Abend
 - **17 Uhr.** Station Hyehwa, ein Kaffee in der Daehak-ro, ein Blick in den **Marronnier Park**.
 - **Sonnenuntergang.** Geh durch das Dorf Ihwa hinauf zum Naksan Park. Beim Sonnenuntergang ist die Aussicht am schönsten, danach gehen die Lichter an der Mauer an.

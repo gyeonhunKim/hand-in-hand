@@ -45,6 +45,8 @@ LDM은 열이 아니라 진동을 쓰는 초음파 관리예요. 보습, 진정,
 - **결제 전에:** 표시 가격 말고 **샷 수**로 비교하고, 정품 울쎄라인지 확인하세요 (팁·카트리지 보여 달라고 하기).
 - **저렴한 대안:** 슈링크 같은 국산 HIFU는 훨씬 싸요. 다른 기기라 효과가 똑같진 않아요.
 
+<figure class="photo"><img src="/photos/art-skincare-shelf.webp" alt="선반 위 스킨케어" loading="lazy" /><figcaption>선반 위 스킨케어. 일러스트: KChingu</figcaption></figure>
+
 ## 한국에서 인기 있는 다른 시술
 
 | 시술 | 설명 | 대략 가격 |

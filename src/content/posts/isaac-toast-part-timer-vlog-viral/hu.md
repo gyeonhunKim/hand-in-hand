@@ -27,6 +27,8 @@ sources:
 
 Az **이삭토스트** (*Isaac Toast*) egy koreai toszt-lánc: vajas kenyér, amelyet sütőlapon grilleznek, tojással, sonkával, sajttal, káposztával és **édes szósszal**, ettől semmi köze nincs a nyugati szendvicsekhez. A koreaiaknak klasszikus reggeli, a turisták pedig sokszor ezért sorakoznak először Mjondongban (Myeongdong).
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. Illusztráció: KChingu</figcaption></figure>
+
 ## Hogyan rendelj az Isaac Toastban?
 
 Sok üzletben van **kioszk** (némelyikben angolul is), különben csak mutass rá, és mondd ki a nevét.

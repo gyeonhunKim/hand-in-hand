@@ -30,6 +30,8 @@ K-pop menjadi produk ekspor. **TVXQ** dan **BoA** menguasai tangga lagu di Jepan
 ## Generasi 3: media sosial dan stadion
 Grup-grup berbicara langsung dengan fans lewat media sosial dan live streaming. **BTS** berkembang dari agensi kecil sampai tampil di stadion dan menembus tangga lagu AS; **BLACKPINK** menjadi girl group K-pop pertama yang menjadi headliner Coachella; **TWICE** mendominasi Asia. K-pop menjadi genre dunia, bukan hanya milik Korea.
 
+<figure class="photo"><img src="/photos/art-album-stack.webp" alt="A stack of albums" loading="lazy" /><figcaption>A stack of albums. Ilustrasi: KChingu</figcaption></figure>
+
 ## Generasi 4: global sejak hari pertama
 Grup-grup ini debut dengan fans yang sudah menunggu di seluruh dunia, sering kali saat pandemi, tanpa bisa tur. **Stray Kids** membuat lagu mereka sendiri, **aespa** membangun konsep dunia virtual yang utuh, **NewJeans** membuat K-pop "easy listening" jadi tren, dan **IVE** serta **LE SSERAFIM** menguasai tangga lagu.
 

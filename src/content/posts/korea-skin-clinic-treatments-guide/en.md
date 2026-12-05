@@ -45,6 +45,8 @@ Ulthera is the famous focused-ultrasound lifting treatment. Many people like the
 - **Before you pay:** compare clinics by **shot count**, not by the headline price, and check the device is genuine Ulthera (ask to see the tip/cartridge).
 - **Cheaper relatives:** Korean HIFU devices such as Shurink (슈링크) cost much less. They're a different device, so don't expect identical results.
 
+<figure class="photo"><img src="/photos/art-skincare-shelf.webp" alt="Skincare on a shelf" loading="lazy" /><figcaption>Skincare on a shelf. Illustration: KChingu</figcaption></figure>
+
 ## Also popular in Korea
 
 | Treatment | What it is | Rough price |

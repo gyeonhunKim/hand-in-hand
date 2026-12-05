@@ -49,6 +49,8 @@ From English "fighting", but it means "go for it!" with a fist pump. Friends say
 ### 어머 (eomeo)
 Surprise: good, bad or gossip. **어머, 진짜?** = "Oh my, really?!"
 
+<figure class="photo"><img src="/photos/art-film-reel.webp" alt="Drama time" loading="lazy" /><figcaption>Drama time. Illustration: KChingu</figcaption></figure>
+
 ## Can you use them in Korea?
 Yes, most of them! **대박**, **진짜**, **파이팅** and **맛있어요** will make Korean friends laugh and love you. Careful with **미쳤다** and **됐어** with strangers or older people: they're casual and can sound rude. Polite basics 👉 [How to say thank you](/posts/how-to-say-thank-you-in-korean/) · [How to say sorry](/posts/how-to-say-sorry-in-korean/)
 

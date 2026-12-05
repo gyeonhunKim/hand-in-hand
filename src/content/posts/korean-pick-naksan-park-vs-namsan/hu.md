@@ -42,6 +42,8 @@ Minden listán szerepel, mindenhonnan látszik, és a szerelemlakatok minden K-d
 
 Az Ihwa freskófalu **lakónegyed**: ezekben a házakban emberek élnek. Halkan beszélj, különösen este.
 
+<figure class="photo"><img src="/photos/art-seoul-rooftop-night.webp" alt="Seoul rooftops at night" loading="lazy" /><figcaption>Seoul rooftops at night. Illusztráció: KChingu</figcaption></figure>
+
 ## Esti program
 - **17 óra.** Hyehwa állomás, egy kávé a Daehak-ro-n, és egy pillantás a **Marronnier parkra**.
 - **Naplemente.** Sétálj fel Ihwa falun át a Naksan parkba. Naplementekor a legszebb a kilátás, aztán felgyúlnak a fal lámpái.

@@ -31,6 +31,8 @@ A soft, slightly sweet bun with a whole egg baked on top. Breakfast in your hand
 
 Skewers simmering in broth. Take a skewer, pay per skewer at the end, and **drink the broth for free** from a paper cup.
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. Illustration: KChingu</figcaption></figure>
+
 ## 6. Hoppang (호빵): steamed buns
 
 Sold warm in **convenience-store steamers** all winter: red bean, pizza, vegetable and more. [Korean convenience store guide](/posts/top5-korean-convenience-store/)

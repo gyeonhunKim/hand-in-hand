@@ -24,6 +24,8 @@ words: ["yeogiyo", "imo", "masisseoyo", "gyesan", "deol-maepge"]
 
 おかず（**반찬**、*banchan*）は基本的に無料で、おかわり自由です。気軽に頼んでみましょう。
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. イラスト: KChingu</figcaption></figure>
+
 ## <span class="num">3</span> 덜 맵게 해 주세요 (deol maepge hae juseyo)：辛さ控えめでお願いします
 
 命綱のような一言です。**덜**＝より少なく、**맵게**＝辛く。まったく辛くしたくない場合は**안 맵게 해 주세요**（*an maepge*）と言います。

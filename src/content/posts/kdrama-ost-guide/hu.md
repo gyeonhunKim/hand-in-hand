@@ -33,6 +33,8 @@ Leginkább **발라드** (*ballada*): zongora, vonósok, halk első versszak és
 
 A következő lépés: látogasd meg azokat a helyeket, ahol a jeleneteket forgatták 👉 [Goblin forgatási helyszínek](/hu/posts/goblin-filming-locations/) · [Crash Landing on You](/hu/posts/crash-landing-on-you-filming-locations/) · [Hometown Cha-Cha-Cha](/hu/posts/hometown-cha-cha-cha-filming-locations/) · [Queen of Tears](/hu/posts/queen-of-tears-filming-locations/) · [Lovely Runner](/hu/posts/lovely-runner-filming-locations/)
 
+<figure class="photo"><img src="/photos/art-music-stage.webp" alt="A music show stage" loading="lazy" /><figcaption>A music show stage. Illusztráció: KChingu</figcaption></figure>
+
 ## OST-szavak, amelyeket a címekben látni fogsz
 | Koreai | Jelentés |
 |---|---|

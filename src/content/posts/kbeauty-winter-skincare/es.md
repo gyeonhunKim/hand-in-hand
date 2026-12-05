@@ -22,6 +22,8 @@ En un invierno coreano tu piel recibe un doble golpe: **aire frío y con viento 
 
 ¿No conoces el orden de los pasos? [Orden de la rutina de skincare coreana](/es/posts/korean-skincare-ingredients/)
 
+<figure class="photo"><img src="/photos/art-skincare-shelf.webp" alt="Skincare on a shelf" loading="lazy" /><figcaption>Skincare on a shelf. Ilustración: KChingu</figcaption></figure>
+
 ## Pequeños hábitos coreanos de invierno
 
 - **Un humidificador** (가습기, *gaseupgi*) en el dormitorio: casi todos los hogares coreanos tienen uno en invierno.

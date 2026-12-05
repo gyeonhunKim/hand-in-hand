@@ -50,6 +50,8 @@ Kids in Korea learn these with the song **머리 어깨 무릎 발** (*meori eok
 
 **Pattern:** 손 (hand) + 가락 = 손가락 (finger), 발 (foot) + 가락 = 발가락 (toe). Learn one, get two!
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Illustration: KChingu</figcaption></figure>
+
 ## The song every Korean kid knows
 
 **머리 어깨 무릎 발 무릎 발** (*meori eokkae mureup bal mureup bal*), sung to the tune of "Head, Shoulders, Knees and Toes", then **머리 어깨 발 무릎 발, 머리 어깨 무릎 귀 코 귀**. Sing it while you touch each part and you'll never forget them.

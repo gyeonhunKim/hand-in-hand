@@ -27,6 +27,8 @@ El primer cumpleaños de un bebé, **돌** (*dol*), es una gran celebración: el
 ## La tarta y la fiesta
 Una tarta con velas, la canción de cumpleaños y, a menudo, una cena en grupo. Normalmente los amigos pagan por el cumpleañero, que a veces invita a la siguiente ronda. La **edad coreana** antes subía para todos el día de Año Nuevo en lugar de en el cumpleaños; aquí te explico cómo funciona ahora 👉 [La edad coreana explicada](/es/posts/korean-age-explained/)
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="Hearts" loading="lazy" /><figcaption>Hearts. Ilustración: KChingu</figcaption></figure>
+
 ## Cómo decir feliz cumpleaños
 
 | Coreano | Pronunciación | Se usa con |

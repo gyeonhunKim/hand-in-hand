@@ -41,6 +41,8 @@ Un "gracias" súper informal, tomado del slang japonés *azasu* (abreviación de
 
 ⚠️ Solo con amigos. Decirle 아자스 a tu jefe o a alguien mayor sería un gran uy. Usa mejor **감사합니다 (gamsahamnida)**.
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Ilustración: KChingu</figcaption></figure>
+
 ## <span class="num">4</span> 킹받네 (kingbanne): qué rabia me da
 
 **King** + **열받다** (enfadarse) = molestia nivel rey. Pero se dice con una sonrisa, no con enfado de verdad. Perfecto cuando tu amigo te hace bromas o el juego se laguea justo en el peor momento.

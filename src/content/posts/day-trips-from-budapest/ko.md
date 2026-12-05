@@ -36,6 +36,8 @@ pubDate: 2026-12-03T12:20:00Z
 ## 3. 에스테르곰 (Esztergom)
 헝가리에서 가장 큰 **대성당**. 대성당 아래 다리를 걸어서 건너면 **슬로바키아**예요. 다리 하나로 나라를 넘는 경험! 비셰그라드와 묶으면 다뉴브 굽이 하루 코스.
 
+<figure class="photo"><img src="/photos/kc-bratislava-cumil.webp" alt="브라티슬라바의 추밀 동상" loading="lazy" /><figcaption>브라티슬라바의 추밀 동상. 사진: KChingu</figcaption></figure>
+
 ## 4. 괴될뢰 (Gödöllő)
 오스트리아-헝가리 황후 **시시**가 사랑한 궁전. HÉV로 가서 반나절 코스.
 

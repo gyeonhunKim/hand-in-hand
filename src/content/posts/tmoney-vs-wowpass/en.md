@@ -19,6 +19,8 @@ Two cards come up in every Korea trip plan: **T-money** and **WOWPASS**. They ar
 - **Why use it:** you get **transfer discounts** between subway and bus, and you don't need coins.
 - **Bonus:** lots of cute designs. Koreans collect them. 😄
 
+<figure class="photo"><img src="/photos/art-subway-map.webp" alt="Getting around by subway" loading="lazy" /><figcaption>Getting around by subway. Illustration: KChingu</figcaption></figure>
+
 ## WOWPASS: a prepaid travel card for foreigners
 **WOWPASS** is made for visitors. It combines three things:
 

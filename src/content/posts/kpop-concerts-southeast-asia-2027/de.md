@@ -42,6 +42,8 @@ Südostasien ist eine der größten Tourneeregionen des K-Pop, und dieser Winter
 ### 🇵🇭 Raum Manila
 - **BTS – ARIRANG:** 13.–14. März 2027, Philippine Sports Stadium (Bulacan), der letzte Halt des Asien-Abschnitts
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Illustration: KChingu</figcaption></figure>
+
 ## Kurzer Kalender
 
 | Wann | Wer | Wo |

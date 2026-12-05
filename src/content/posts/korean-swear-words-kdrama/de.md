@@ -42,6 +42,8 @@ Du schaust ein K-Drama, jemand wird wütend, und du hörst **"아이씨!"** oder
 
 **바보** ist weich, unter Paaren und Freunden sogar niedlich. **꺼져** und **닥쳐** sagen Drama-Bösewichte und wütende Geschwister: Sagst du sie zu einem Fremden, hast du einen Streit angefangen.
 
+<figure class="photo"><img src="/photos/art-film-reel.webp" alt="Drama time" loading="lazy" /><figcaption>Drama time. Illustration: KChingu</figcaption></figure>
+
 ## Stark: verstehen, aber niemals sagen 🔴
 
 Das sind die Wörter, die Dramen wegpiepsen oder die Untertitel abschwächen. Wir schreiben sie absichtlich halb verdeckt.

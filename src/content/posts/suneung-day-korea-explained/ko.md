@@ -38,6 +38,8 @@ sources:
 
 이 때문에 정부가 국가시험 전반의 부정행위 대책을 손보겠다고 밝혔어요. 구체적인 방식은 아직 발표 전이라 **새 소식이 나오면 업데이트**할게요.
 
+<figure class="photo"><img src="/photos/art-calendar.webp" alt="달력" loading="lazy" /><figcaption>달력. 일러스트: KChingu</figcaption></figure>
+
 ## 내년부터 바뀌는 새 수능
 
 올해 시험은 지금 방식(공통+선택과목)으로 치르는 **마지막 수능**이었어요. **2028학년도(2027년 11월 시험)**부터는:

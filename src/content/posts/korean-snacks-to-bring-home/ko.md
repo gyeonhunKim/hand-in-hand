@@ -34,6 +34,8 @@ updatedDate: 2026-12-02T07:20:00Z
 
 👉 과자마다 무슨 맛인지 궁금하다면: [외국인이 좋아하는 한국 과자 15가지](/posts/korean-snacks-foreigners-love/)
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="밥, 찌개, 반찬이 놓인 한국식 밥상" loading="lazy" /><figcaption>밥, 찌개, 반찬이 놓인 한국식 밥상. 일러스트: KChingu</figcaption></figure>
+
 ## 실패 없는 선물 조합
 
 - **회사 사람들**: 큰 박스 **초코파이**나 **빼빼로** 묶음. 나눠 주기 쉽고 잘 안 부서져요.

@@ -26,6 +26,8 @@ Biasanya, **perempuan memberi cokelat** kepada laki-laki. Sekarang semua orang m
 ## 14 April: Black Day
 Para jomlo yang tidak dapat apa-apa di tanggal 14 sebelumnya berkumpul dan makan **짜장면** (*jjajangmyeon*), mi kacang hitam. Setengah bercanda, setengah tradisi sungguhan. 🍜 Makanan Korea lainnya 👉 [Panduan makanan K-drama](/id/posts/kdrama-food-guide/)
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="Hearts" loading="lazy" /><figcaption>Hearts. Ilustrasi: KChingu</figcaption></figure>
+
 ## Tanggal 14 lainnya (cuma buat seru-seruan)
 Hanya sedikit orang yang merayakannya, tapi kamu bakal sering melihatnya di meme: Jan **Diary Day**, Mei **Rose Day**, Jun **Kiss Day**, Jul **Silver Day**, Agu **Green Day**, Sep **Photo Day**, Okt **Wine Day**, Nov **Movie Day**, Des **Hug Day**.
 

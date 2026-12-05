@@ -34,6 +34,8 @@ En teoría, **ㅐ** (ae) es más abierta que **ㅔ** (e). En la vida real, la ma
 | ㅂ 불 | ㅍ 풀 | ㅃ 뿔 |
 | ㅈ 자 | ㅊ 차 | ㅉ 짜 |
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Ilustración: KChingu</figcaption></figure>
+
 ## 5. ㄹ (r/l)
 Entre vocales es un **golpecito** suave de lengua, como la r de "pero" en español: **사랑** (*sa-rang*). Al final de sílaba es una **l**: **말** (*mal*). La doble ㄹㄹ es una l clara: **빨리** (*ppalli*).
 

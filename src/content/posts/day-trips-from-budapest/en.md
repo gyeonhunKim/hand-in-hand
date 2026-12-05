@@ -36,6 +36,8 @@ A hilltop citadel looking down on the **Danube Bend**, where the river turns sha
 ## 3. Esztergom
 Hungary's largest **basilica**. Walk across the bridge below it and you're in **Slovakia**. Pair it with Visegrád for a full Danube Bend day.
 
+<figure class="photo"><img src="/photos/kc-bratislava-cumil.webp" alt="The Čumil statue, Bratislava" loading="lazy" /><figcaption>The Čumil statue, Bratislava. Photo: KChingu</figcaption></figure>
+
 ## 4. Gödöllő
 The palace loved by Empress **Sisi**. A half-day trip on the HÉV.
 

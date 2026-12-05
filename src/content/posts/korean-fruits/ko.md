@@ -43,6 +43,8 @@ updatedDate: 2026-12-05T11:30:00Z
 
 블루베리, 망고, 키위처럼 영어에서 온 말이 많다는 것도 알려 주세요. 영어를 한국어 소리로 말하면 맞을 때가 많아요.
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="밥, 찌개, 반찬이 놓인 한국식 밥상" loading="lazy" /><figcaption>밥, 찌개, 반찬이 놓인 한국식 밥상. 일러스트: KChingu</figcaption></figure>
+
 ## 계절별 과일
 
 | 계절 | 과일 |

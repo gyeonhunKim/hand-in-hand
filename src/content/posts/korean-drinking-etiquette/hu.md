@@ -39,6 +39,8 @@ Ha nálad jóval idősebbel iszol (főnökkel, egy barát szüleivel), a fiatala
 | Makgeolli | 막걸리 | Tejszerű rizsbor, esős napokon sós palacsintával (파전) szeretik |
 | Gyümölcsszoju | 과일 소주 | Édesebb, gyengébb ízesített szoju |
 
+<figure class="photo"><img src="/photos/kto-samgyeopsal.webp" alt="Samgyeopsal (pork belly)" loading="lazy" /><figcaption>Samgyeopsal (pork belly). Fotó: Korea Tourism Organization / 프레임스튜디오 (KOGL 1. típus)</figcaption></figure>
+
 ## Anju: étel az italok mellé
 A koreaiak ritkán isznak étel nélkül. Klasszikus **안주**: rántott csirke, 삼겹살 (hasaalja), 파전, 떡볶이, szárított tintahal, gyümölcstálak. Koreában általában az egész asztalnak rendelnek ételt, és megosztoznak rajta.
 

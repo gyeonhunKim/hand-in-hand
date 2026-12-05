@@ -20,6 +20,8 @@ Eine Beraterin oder ein Berater hält dutzende farbige Stoffproben (**드레이�
 
 Die meisten Studios unterteilen jede Jahreszeit noch weiter (zum Beispiel „Spring light“ oder „Winter bright“).
 
+<figure class="photo"><img src="/photos/art-skincare-shelf.webp" alt="Skincare on a shelf" loading="lazy" /><figcaption>Skincare on a shelf. Illustration: KChingu</figcaption></figure>
+
 ## So läuft eine Sitzung normalerweise ab
 1. Du kommst **ungeschminkt** (oder schminkst dich dort ab).
 2. Draping mit Stoffen: warm gegen kühl, dann hell gegen tief, leuchtend gegen gedämpft.

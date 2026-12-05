@@ -57,6 +57,8 @@ sources:
 
 東端にある、ザハ・ハディド設計の**東大門デザインプラザ**(DDP)は銀色の宇宙船のような姿で、無料で歩いて見られ、夜には光り輝きます。**広蔵市場**は乙支路4街から北へ徒歩10分で、ピンデトックやユッケが楽しめます。👉 [益善洞・鍾路ガイド](/ja/posts/ikseon-dong-seoul-guide/)
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. イラスト: KChingu</figcaption></figure>
+
 ## シンプルな夜のプラン
 - **16時:**乙支路4街 → 店が開いているうちに工房の路地と世運商店街へ。
 - **18時:**老舗の麺屋やクッパ屋で夕食、または広蔵市場でピンデトック。

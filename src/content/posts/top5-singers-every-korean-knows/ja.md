@@ -23,6 +23,8 @@ words: ["teuroteu", "gungmin", "aechanggok"]
 
 20年にわたって韓国のバラードを代表してきたベルベットボイス。この曲はドラマ『星から来たあなた』のOSTなので、もう知っているかも。
 
+<figure class="photo"><img src="/photos/art-music-stage.webp" alt="A music show stage" loading="lazy" /><figcaption>A music show stage. イラスト: KChingu</figcaption></figure>
+
 ## <span class="num">3</span> キム・グァンソク（김광석）: 伝説
 
 **最初の1曲:** 「서른 즈음에」（三十歳頃に、1994）

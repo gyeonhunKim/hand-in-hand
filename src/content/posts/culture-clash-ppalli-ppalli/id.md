@@ -32,6 +32,8 @@ pubDate: 2026-12-12T05:20:00Z
 
 ---
 
+<figure class="photo"><img src="/photos/kc-rome-lime-bike.webp" alt="A shared bike in Rome" loading="lazy" /><figcaption>A shared bike in Rome. Foto: KChingu</figcaption></figure>
+
 ## Adegan 3: Pesan antar
 
 **Julien:** Di Korea, kita benar-benar bisa pesan makanan jam 2 pagi?

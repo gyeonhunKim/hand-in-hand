@@ -27,6 +27,8 @@ Koreans leave laptops and phones on the table to save a seat while they go to th
 ## 6. "How old are you?" in the first five minutes
 Age decides **how people speak to each other**: polite or casual language, and what to call each other (oppa, unnie…). It isn't nosy; it's practical.
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Illustration: KChingu</figcaption></figure>
+
 ## 7. Matching couple outfits
 Couples sometimes wear **matching outfits** (커플룩), and couple rings are very common. Romantic in Korea, a bit much for some Europeans. 😄
 

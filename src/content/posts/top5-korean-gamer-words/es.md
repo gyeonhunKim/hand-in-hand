@@ -19,6 +19,8 @@ Un jugador gana la partida para todo el equipo. **오늘 내가 캐리할게!** 
 ## <span class="num">3</span> 버스 (beoseu): autobús
 Que un jugador fuerte te "conduzca". **버스 탔다** = Me llevaron en la partida (me subí al autobús). **버스 기사** = el conductor del autobús, el que carga con el equipo.
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Ilustración: KChingu</figcaption></figure>
+
 ## <span class="num">4</span> 트롤 (teurol): troll
 Un jugador que arruina la partida, a propósito o sin querer. **트롤 ㄴㄴ** = nada de trolear.
 

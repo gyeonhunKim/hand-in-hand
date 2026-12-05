@@ -39,6 +39,8 @@ sources:
 - 地下鉄**1号線**で**南浦駅**(남포역)へ行き、**6番出口**付近のバス停から**バス**に乗って橋を渡り影島へ。所要約15分です。何系統かのバスが通っていて、ガイドによって番号が違うので、出発前に**Naver Map**か**Kakao Map**でルートを確認してください。
 - **釜山駅**からはバスで約30分。タクシーも便利です。
 
+<figure class="photo"><img src="/photos/kto-haeundae-capsule.webp" alt="Haeundae, Busan" loading="lazy" /><figcaption>Haeundae, Busan. 写真: 韓国観光公社 / 송현우（公共ヌリ第1類型）</figcaption></figure>
+
 ## 半日プラン
 1. **午前:** **チャガルチ市場**と南浦洞 👉 [釜山でしたいことトップ5](/ja/posts/top5-things-to-do-in-busan/)
 2. **昼食:** 南浦周辺で魚料理か、釜山名物の**돼지국밥**(豚肉のクッパ)。

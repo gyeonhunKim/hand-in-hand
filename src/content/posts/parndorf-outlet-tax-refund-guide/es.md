@@ -46,6 +46,8 @@ Aquí es donde más gente se confunde, así que atento:
 
 Así que sí: aunque seas ciudadano coreano, si **vives en Budapest**, no puedes reclamar la devolución austriaca. Tu familia que te visita desde Corea, sí.
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Ilustración: KChingu</figcaption></figure>
+
 ## Cómo funciona la devolución (para visitantes de fuera de la UE)
 1. **Gasta más de 75 € por recibo** en una misma tienda (varios artículos en un recibo valen).
 2. Pide un **formulario Tax Free** en la caja y enseña tu **pasaporte**.

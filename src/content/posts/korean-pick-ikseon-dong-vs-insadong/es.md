@@ -35,6 +35,8 @@ Es famosa como la calle tradicional de Seúl y está en el centro. Pero hoy la c
 ## Cómo llegar
 **Estación Jongno 3-ga** (líneas 1, 3, 5), **salida 4**: cruzas la calle y en 2–3 minutos estás en los callejones. Es una estación grande, así que comprueba el número de salida en Naver Map.
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Ilustración: KChingu</figcaption></figure>
+
 ## Un plan de medio día
 1. **Media mañana:** **Changdeokgung** y su Jardín Secreto (visita guiada, reserva con antelación; cerrado los lunes) 👉 [Guía de los palacios de Seúl](/es/posts/seoul-palaces-guide/)
 2. **Almuerzo:** los callejones de Ikseon-dong. El almuerzo entre semana te libra de las colas del fin de semana.

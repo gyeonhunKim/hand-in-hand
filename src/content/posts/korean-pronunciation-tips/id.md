@@ -34,6 +34,8 @@ Secara teori **ㅐ** (ae) lebih terbuka daripada **ㅔ** (e). Pada kenyataannya,
 | ㅂ 불 | ㅍ 풀 | ㅃ 뿔 |
 | ㅈ 자 | ㅊ 차 | ㅉ 짜 |
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Ilustrasi: KChingu</figcaption></figure>
+
 ## 5. ㄹ (r/l)
 Di antara vokal bunyinya berupa **ketukan** ringan, seperti r pada kata Spanyol "pero": **사랑** (*sa-rang*). Di akhir suku kata bunyinya **l**: **말** (*mal*). ㄹㄹ ganda menjadi l yang jelas: **빨리** (*ppalli*).
 

@@ -30,6 +30,8 @@ A koreai **약국** (*yakguk*, gyógyszertár) zöld kereszttel jelzett hely, ah
 - A **kisboltok** korlátozott választékban árulnak alapvető gyógyszereket (fájdalomcsillapítót, emésztést segítőt, tapaszt).
 - Késő éjjel keress **"공공심야약국"** (éjszakai gyógyszertár) táblás gyógyszertárat, súlyosabb esetben pedig menj a kórház sürgősségi osztályára.
 
+<figure class="photo"><img src="/photos/art-skincare-shelf.webp" alt="Skincare on a shelf" loading="lazy" /><figcaption>Skincare on a shelf. Illusztráció: KChingu</figcaption></figure>
+
 ## Mit vegyél, helyzettől függően
 
 | Helyzet | Mit kérj | Koreaiul |

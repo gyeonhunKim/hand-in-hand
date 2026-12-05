@@ -33,6 +33,8 @@ November was busy. If you blinked, you missed five comebacks. Here's the quick c
 
 **My pick to start with:** Taeyeon. Her vocals are a Korean national treasure, and a full album means you get the ballads *and* the bops.
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Illustration: KChingu</figcaption></figure>
+
 ## MAMA Awards 2026: Osaka, two nights
 
 The **2026 MAMA AWARDS** took place on **20–21 November at Kyocera Dome Osaka** in Japan, streamed worldwide on Mnet Plus. Announced performers included **CL** and **ENHYPEN** on night one, and **BIGBANG, IVE, LE SSERAFIM and NAYEON** on night two. Yes, NAYEON had a comeback *and* a MAMA stage in the same week.

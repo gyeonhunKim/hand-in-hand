@@ -21,6 +21,8 @@ Ada di banner fans, di judul lagu, dan di setiap chat LDR. Ini cara bilang **aku
 
 Bahasa Korea tidak punya kata kerja khusus untuk "kangen". Kamu bilang kamu **ingin melihat** orang itu: 보다 (melihat) + -고 싶다 (ingin).
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="Hearts" loading="lazy" /><figcaption>Hearts. Ilustrasi: KChingu</figcaption></figure>
+
 ## Supaya lebih kuat
 
 | Korea | Arti |

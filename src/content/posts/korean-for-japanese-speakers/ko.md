@@ -32,6 +32,8 @@ sources:
 4. **연음.** 한국어는 [한구거], 음악은 [으막]. K-pop 가사에 계속 나와요.
 5. **비슷하지만 다른 말.** 공부(工夫)는 한국어로 '공부(study)'예요. 예문째 외우는 게 안전해요.
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="공책을 펼친 공부 책상" loading="lazy" /><figcaption>공책을 펼친 공부 책상. 일러스트: KChingu</figcaption></figure>
+
 ## 추천 공부 순서
 
 1. 한글 읽기: [30분 만에 한글 떼기](/ko/posts/learn-hangul-30-minutes/), [무료 한글표](/ko/posts/free-printable-hangul-chart/)

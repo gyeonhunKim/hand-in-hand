@@ -43,6 +43,8 @@ words: [gamsa]
 - **천만에요**(*cheonmaneyo*)＝「どういたしまして」。教科書的な韓国語で、正しいですが少し堅い印象です。
 - 友達には：**뭘\~**(*mwol*、「なにが〜」)。
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. イラスト: KChingu</figcaption></figure>
+
 ## 旅行でのありがとう
 
 | シーン | 言うこと |

@@ -33,6 +33,8 @@ pubDate: 2026-12-03T12:20:00Z
 
 そのシーンが撮られた場所へも 👉 [トッケビのロケ地](/ja/posts/goblin-filming-locations/) · [愛の不時着](/ja/posts/crash-landing-on-you-filming-locations/) · [海街チャチャチャ](/ja/posts/hometown-cha-cha-cha-filming-locations/) · [涙の女王](/ja/posts/queen-of-tears-filming-locations/) · [ソンジェ背負って走れ](/ja/posts/lovely-runner-filming-locations/)
 
+<figure class="photo"><img src="/photos/art-music-stage.webp" alt="A music show stage" loading="lazy" /><figcaption>A music show stage. イラスト: KChingu</figcaption></figure>
+
 ## タイトルによく出る単語
 | 韓国語 | 意味 |
 |---|---|

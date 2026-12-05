@@ -23,6 +23,8 @@ A K-beauty termékek közvetlenül Koreából való rendelése 2026-ban egy kics
 - A végső besorolásról és a vámról **az országod vámhatósága** dönt.
 - **Franciaországban** emellett **kiscsomag-adó** is van (2026. március 1-je óta), amelyet az átvevőnek kell megfizetnie az áfával együtt.
 
+<figure class="photo"><img src="/photos/art-skincare-shelf.webp" alt="Skincare on a shelf" loading="lazy" /><figcaption>Skincare on a shelf. Illusztráció: KChingu</figcaption></figure>
+
 ## Hogyan kerüld el a meglepetéseket
 
 1. **Nézd meg a végösszeget a pénztárnál**: az Olive Young Global termékárai nem tartalmazzák a vámot és az adókat.

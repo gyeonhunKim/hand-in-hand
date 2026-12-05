@@ -26,6 +26,8 @@ words: ["eungeung", "okei", "rieol", "gamsa", "yuyu"]
 
 **리얼**(rieol)、「リアル」から来ています。強く同意したいときに使います。たとえば誰かが「このドラマは今年一番だよ」と言ったら、**ㄹㅇ** と返せば「ほんとそれ」という意味になります。
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. イラスト: KChingu</figcaption></figure>
+
 ## <span class="num">4</span> ㄱㅅ:ありがとう
 
 **감사**(gamsa)、「感謝」から来ています。カジュアルな場面だけで使います。目上の人や上司には、きちんと **감사합니다** と打ちましょう。

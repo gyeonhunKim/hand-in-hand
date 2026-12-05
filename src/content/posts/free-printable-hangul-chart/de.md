@@ -18,6 +18,8 @@ Hier beginnt das Lesenlernen auf Koreanisch. Ich habe eine **einseitige Hangul-T
 - **10 einfache Vokale** und **11 zusammengesetzte Vokale**
 - Wie aus Buchstaben eine Silbe entsteht: ㅎ + ㅏ + ㄴ = **한**
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. Illustration: KChingu</figcaption></figure>
+
 ## So benutzt du sie
 1. Lerne zuerst die Vokale: Sie bestehen nur aus Strichen und Punkten.
 2. Danach die Konsonanten, ein paar pro Tag.

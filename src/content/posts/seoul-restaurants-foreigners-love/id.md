@@ -33,6 +33,8 @@ Klasik samgyetang lainnya, menyajikan hidangan ini **sejak 1960**, dekat Balai K
 ### 6. Hadongkwan (하동관): gomtang
 Restoran legendaris **sup tulang sapi** (곰탕) di Myeongdong. Sederhana, bening, menghangatkan, dan paling enak dimakan pagi atau siang. Restoran ini sering tutup begitu sup hari itu habis.
 
+<figure class="photo"><img src="/photos/kto-gwangjang-market.webp" alt="Gwangjang Market" loading="lazy" /><figcaption>Gwangjang Market. Foto: Korea Tourism Organization / IR 스튜디오 (KOGL Tipe 1)</figcaption></figure>
+
 ## 🍗 Jalanan kuliner yang semua tempatnya enak
 
 ### 7. Gang dakhanmari Dongdaemun (닭한마리 골목)

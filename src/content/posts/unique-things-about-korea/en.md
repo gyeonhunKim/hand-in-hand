@@ -31,6 +31,8 @@ Shoes always come off at home. Some traditional restaurants have **floor seating
 ## 6. The floor is the heater
 Korean homes are heated through the floor (온돌, *ondol*). In winter, Koreans sit and even sleep on the warm floor.
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Illustration: KChingu</figcaption></figure>
+
 ## 7. Singing alone is completely normal
 **Coin noraebang** (코인노래방) are tiny karaoke booths where you pay per song. Going alone after school or work is totally normal. 👉 [Coin noraebang guide](/posts/noraebang-coin-noraebang-guide/)
 

@@ -27,6 +27,8 @@ Koreanische Wohnungen werden über den Boden geheizt (**온돌**, *ondol*), der 
 ## 6. Schuhe im Haus
 In Korea zieht man die Schuhe an der Tür aus, immer. In vielen europäischen Haushalten behalten Gäste die Schuhe an, und manche Gastgeber sind überrascht, wenn du sie ausziehst.
 
+<figure class="photo"><img src="/photos/kc-rome-spanish-steps.webp" alt="The Spanish Steps, Rome" loading="lazy" /><figcaption>The Spanish Steps, Rome. Foto: KChingu</figcaption></figure>
+
 ## 7. Wochenlanger Sommerurlaub
 Viele Europäer nehmen im Sommer **zwei oder drei Wochen am Stück frei**. In Korea dauert ein typischer Sommerurlaub ein paar Tage, und zwei Wochen auf einmal sind selten.
 

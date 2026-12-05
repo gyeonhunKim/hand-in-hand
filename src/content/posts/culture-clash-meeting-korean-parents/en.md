@@ -39,6 +39,8 @@ pubDate: 2026-12-01T10:58:00Z
 
 ---
 
+<figure class="photo"><img src="/photos/kc-budapest-chain-bridge.webp" alt="Chain Bridge, Budapest" loading="lazy" /><figcaption>Chain Bridge, Budapest. Photo: KChingu</figcaption></figure>
+
 ## Scene 3: The food that never ends
 
 *(The table is covered in 12 side dishes.)*

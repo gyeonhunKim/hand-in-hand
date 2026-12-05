@@ -28,6 +28,8 @@ Keresztezd a hüvelykujjad és a mutatóujjad. Ez a világ legismertebb koreai g
 ## 머리 위 하트: karszív
 Mindkét kar a fej fölött, nagy szívet formálva. Nagy tömegekhez és koncertekre 👉 [K-pop koncertetikett](/hu/posts/kpop-concert-etiquette-fanchant/)
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Illusztráció: KChingu</figcaption></figure>
+
 ## 볼하트 és 꽃받침
 Az arcszív és a „virágtartó” (kezek az áll alatt) a legaranyosabbak. Közel állnak az aegyóhoz 👉 [aegyo kifejezések](/hu/posts/top5-korean-aegyo-phrases/)
 

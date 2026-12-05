@@ -22,6 +22,8 @@ Eine Party, um das Jahr „zu verabschieden“, mit Freunden, Kollegen oder dein
 
 Wörtlich: „Bitte empfange im neuen Jahr viel Segen“. Der wichtigste koreanische Satz im Januar. Unter Freunden sagt man die lockere Version: **새해 복 많이 받아!**
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Illustration: KChingu</figcaption></figure>
+
 ## <span class="num">4</span> 떡국 (tteokguk): Reiskuchensuppe zu Neujahr
 
 Dünn geschnittene Reiskuchen in klarer Brühe. Der Tradition nach **wird man mit einer Schüssel ein Jahr älter**, deshalb scherzen koreanische Kinder, sie würden zwei Schüsseln essen, um schneller erwachsen zu werden.

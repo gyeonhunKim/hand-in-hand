@@ -64,6 +64,8 @@ Zwei schöne Januar-Gewohnheiten: Winters Geburtstag fällt auf Neujahr, also ha
 
 In Seoul feiern Fans mit **Geburtstagscafés** (생일카페): ein Café, dekoriert mit Fotos, mit kostenlosen Becherhüllen und Photocards. [Was ist ein Geburtstagscafé?](/learn/saengil-cafe/) · [Guide zu K-Pop-Geburtstagscafés](/de/posts/kpop-birthday-cafe-guide/) · So schreibst du die Nachricht: [Alles Gute zum Geburtstag auf Koreanisch](/de/posts/how-to-say-happy-birthday-in-korean/)
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Illustration: KChingu</figcaption></figure>
+
 ## Übe dein Fan-Koreanisch 🏁
 
 Probier das [Koreanisch-Quiz mit 10 Fragen](/quiz/#challenge) aus: Slang, Drama-Zitate und Reisesätze, mit einem Expertenlevel, in dem du den Satz selbst baust.

@@ -23,6 +23,8 @@ pubDate: 2026-12-03T12:20:00Z
 > **A:** 인천… ㅠㅠ (仁川…T_T)
 > **B:** ㄷㄷ (うわぁ)
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. イラスト: KChingu</figcaption></figure>
+
 ## そのほかの表現
 | 表記 | 元の言葉 | 意味 |
 |---|---|---|

@@ -23,6 +23,8 @@ Resor menggunakan mesin salju, jadi lereng tetap dibuka meski salju alaminya sed
 - **Cara ke sana:** resor ini menyediakan **bus shuttle ski** dari Seoul selama musim ski; **pesan kursi jauh-jauh hari**.
 - **Cocok untuk:** rombongan dan keluarga. Selain ski, ada **Snowy Land** (seluncuran dan bermain salju), dan tempatnya ramai di akhir pekan.
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Ilustrasi: KChingu</figcaption></figure>
+
 ## 3. Konjiam Resort (곤지암리조트): ski malam
 - **Lokasi:** Gwangju, Provinsi Gyeonggi (bukan kota Gwangju di selatan).
 - **Cara ke sana:** naik subway **Gyeonggang Line** ke **Stasiun Gonjiam**, lalu lanjut dengan shuttle resor.

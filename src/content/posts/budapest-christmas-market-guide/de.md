@@ -37,6 +37,8 @@ Dezember in Budapest: ab 16 Uhr ist es dunkel, es ist kalt, und die ganze Stadt 
 
 Bei heißen Getränken gibt es oft ein **Becherpfand**: Gib den Becher zurück und du bekommst dein Geld wieder, oder behalte ihn als Souvenir.
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Illustration: KChingu</figcaption></figure>
+
 ## Tipps von Einheimischen
 - **Wochentags, 16–17 Uhr:** Sieh zu, wie die Lichter angehen, bevor die Menschenmassen kommen.
 - Wochenendabende ab Mitte Dezember sind brechend voll.

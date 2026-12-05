@@ -60,6 +60,8 @@ srcHash: "f2120ffbd3b0"
 
 **전역 축하해요** は、アイドルが兵役を終えたときにファンが書く言葉です。
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="Hearts" loading="lazy" /><figcaption>Hearts. イラスト: KChingu</figcaption></figure>
+
 ## 気持ちをもっと強く伝えるには
 - **진심으로 축하드립니다** (*jin-si-meu-ro chu-ka-deu-rim-ni-da*)：心からお祝い申し上げます。カードやスピーチにぴったりです。
 - **정말 축하해!** / **너무 축하해!**：本当に、自分のことのようにうれしいよ。

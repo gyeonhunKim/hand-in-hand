@@ -26,6 +26,8 @@ pubDate: 2026-12-01T04:41:00Z
 ## 여행 팁
 설날과 추석 전후에는 기차표와 버스표가 매진되고, 문 닫는 가게와 식당도 있어요. 대신 서울 시내는 조용하고 좋아요.
 
+<figure class="photo"><img src="/photos/art-calendar.webp" alt="달력" loading="lazy" /><figcaption>달력. 일러스트: KChingu</figcaption></figure>
+
 <div class="kcorner">
 
 **명절** = 전통 명절. 외국인 친구가 한국인 동료에게 써먹기 좋은 말: **명절 잘 보내세요!**

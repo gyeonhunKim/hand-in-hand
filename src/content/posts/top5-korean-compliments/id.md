@@ -22,6 +22,8 @@ Untuk siapa saja: outfit keren, tarian yang hebat, keputusan yang berani, pemand
 ## <span class="num">4</span> 귀여워요 (gwiyeowoyo): imut
 Untuk bayi, hewan peliharaan, idol, atau temanmu yang lagi aegyo 👉 [ungkapan aegyo](/id/posts/top5-korean-aegyo-phrases/)
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="Hearts" loading="lazy" /><figcaption>Hearts. Ilustrasi: KChingu</figcaption></figure>
+
 ## <span class="num">5</span> 최고예요 (choegoyeyo): kamu yang terbaik
 Atau cukup **최고!** sambil mengacungkan jempol 👍. Cocok untuk pemilik restoran yang memberimu banchan gratis.
 

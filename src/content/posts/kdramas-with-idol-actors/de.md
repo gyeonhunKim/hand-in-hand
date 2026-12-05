@@ -27,6 +27,8 @@ IU ist eine der größten Solosängerinnen Koreas, und hier beweist sie, dass si
 
 Zwei Idol-Legenden in einer romantischen Komödie in einem Luxushotel: ein kühler Hotelerbe und eine Angestellte, die nie aufhört zu lächeln. Pures **설렘** (*seollem*, Schmetterlinge im Bauch). Ein großer internationaler Hit.
 
+<figure class="photo"><img src="/photos/art-film-reel.webp" alt="Drama time" loading="lazy" /><figcaption>Drama time. Illustration: KChingu</figcaption></figure>
+
 ## <span class="num">3</span> True Beauty (여신강림, 2020–21)
 
 **Mit:** Cha Eun-woo (ASTRO)

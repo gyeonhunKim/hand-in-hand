@@ -53,6 +53,8 @@ words: ["saranghae", "gobaek", "bogo-sipeo", "sseom", "oppa"]
 - **보고 싶어 / 보고 싶어요** (*bogo sipeo / bogo sipeoyo*): 会いたい。カップルはしょっちゅう言います。
 - **내 거 해 줄래?** (*nae geo hae jullae?*): 「私のものになってくれる?」ドラマの定番セリフです。
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="Hearts" loading="lazy" /><figcaption>Hearts. イラスト: KChingu</figcaption></figure>
+
 ## 誰が誰に言う?
 - **カップル:** 사랑해 をしょっちゅう言い、愛称も一緒に使うことが多いです。**자기야** (*jagiya*、ハニー)や **오빠** (*oppa*、女性が年上の彼氏を呼ぶ言い方)など。👉 [「オッパ」の本当の意味](/learn/oppa/)
 - **家族:** 上の世代はあまり口に出しませんでしたが、今は親も子も **사랑해** や **많이 사랑해** をよく言います。特にメッセージで。

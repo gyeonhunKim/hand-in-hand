@@ -43,6 +43,8 @@ Der **Maengbang Beach** in Samcheok wird mit dem „Butter“-Fotoshooting von B
 
 **So geht's:** Mit dem KTX von Seoul nach Gangneung (etwa 2 Stunden), dann weiter mit Bus oder Taxi nach Jumunjin. Verbinde das mit Gangneungs Kaffeestraße und der Küste. 👉 [Reiseführer Gangneung & Sokcho](/de/posts/gangneung-sokcho-travel-guide/) · [K-Drama-Tagesausflug nach Gangneung](/de/posts/gangneung-kdrama-day-trip/)
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Illustration: KChingu</figcaption></figure>
+
 ## Busan: die Heimatstadt von Jimin und Jung Kook
 Beide Members der Maknae-Line kommen aus **Busan**, und BTS gab dort im Oktober 2022 das Konzert **„Yet to Come in Busan“**. Viele ARMY hängen Busan an ihre Reise an, wegen der Strände, des Gamcheon Culture Village und des Essens. 👉 [Busan-Reiseführer](/de/posts/busan-travel-guide/) · [Wo du in Busan übernachten kannst](/de/posts/where-to-stay-in-busan/)
 

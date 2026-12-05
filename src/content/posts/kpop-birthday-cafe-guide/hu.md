@@ -35,6 +35,8 @@ Minden kávézóban más a kínálat, és a népszerű tárgyak hamar elfogynak.
 3. Sok rajongó készít egy idol összes kávézójáról **térképet**; keress rá: **"생카 지도"**.
 4. Mentsd el a címeket a **Naver Mapben** vagy a **Kakao Mapben**. 👉 [Térképalkalmazások útmutatója](/hu/posts/naver-map-kakao-map-guide/)
 
+<figure class="photo"><img src="/photos/art-music-stage.webp" alt="A music show stage" loading="lazy" /><figcaption>A music show stage. Illusztráció: KChingu</figcaption></figure>
+
 ## Hol vannak a legtöbben?
 - **Hongdae / Sangsu / Yeonnam**: a legnagyobb központ, több tucat apró kávézóval.
 - **Seongsu**: trendi kávézók és pop-up helyek. 👉 [Seongsu útmutató](/hu/posts/seongsu-seoul-guide/)

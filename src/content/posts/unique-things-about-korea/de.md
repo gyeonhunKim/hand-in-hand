@@ -31,6 +31,8 @@ Zu Hause werden die Schuhe immer ausgezogen. Manche traditionelle Restaurants ha
 ## 6. Der Boden ist die Heizung
 Koreanische Wohnungen werden über den Boden geheizt (온돌, *ondol*). Im Winter sitzen Koreaner auf dem warmen Boden und schlafen sogar darauf.
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Illustration: KChingu</figcaption></figure>
+
 ## 7. Allein singen ist völlig normal
 **Coin Noraebang** (코인노래방) sind winzige Karaoke-Kabinen, in denen du pro Song zahlst. Allein nach der Schule oder der Arbeit hinzugehen ist ganz normal. 👉 [Coin-Noraebang-Guide](/de/posts/noraebang-coin-noraebang-guide/)
 

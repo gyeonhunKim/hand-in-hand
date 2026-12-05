@@ -39,6 +39,8 @@ Am Anfang habe ich mich ehrlich gesagt **schlecht gefühlt und gedacht: „Also 
 
 Zu glauben, alle Asiaten seien Chinesen, ist **Unwissenheit**: nervig, aber oft mit einem Satz zu klären. „Ching chang chong“ und die Schlitzaugen-Geste sind **absichtlich**.
 
+<figure class="photo"><img src="/photos/kc-rome-street-corner.webp" alt="A street corner in Rome" loading="lazy" /><figcaption>A street corner in Rome. Foto: KChingu</figcaption></figure>
+
 ## Wie du reagieren kannst
 - **Sicherheit zuerst.** Eine Gruppe oder Leute, die getrunken haben? **Lass dich nicht darauf ein; geh weg.** Eine gewonnene Diskussion bringt dir nichts.
 - **Eine einzelne Person, ein Kind oder schlichte Unwissenheit:** eine kurze Richtigstellung. „Ich bin Koreaner.“ oder „Das ist nicht nett.“ reicht.

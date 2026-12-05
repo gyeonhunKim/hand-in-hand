@@ -40,6 +40,8 @@ Rasanya seperti berkirim pesan dengan idolmu: mereka mengirim pesan, foto, dan p
 - **Diperpanjang otomatis.** Batalkan di app store kalau sudah tidak dipakai.
 - **Harga di aplikasi vs web** bisa berbeda; membeli lewat web kadang lebih murah.
 
+<figure class="photo"><img src="/photos/art-photocards.webp" alt="Photocards and fan goods" loading="lazy" /><figcaption>Photocards and fan goods. Ilustrasi: KChingu</figcaption></figure>
+
 ## Keanggotaan fan club vs DM: mana yang layak?
 - **Mau nonton konser?** **Keanggotaan fan club** lebih penting karena ada pre-sale. 👉 [Cara membeli tiket konser K-pop di Korea](/id/posts/how-to-buy-kpop-concert-tickets-korea/)
 - **Mau kontak setiap hari?** Satu **DM/Bubble** untuk **최애** (bias, favorit) kamu sudah cukup.

@@ -27,6 +27,8 @@ Orang Korea meninggalkan laptop dan ponsel di meja untuk menandai tempat duduk s
 ## 6. "Umurmu berapa?" dalam lima menit pertama
 Umur menentukan **cara orang berbicara satu sama lain**: bahasa sopan atau santai, dan cara saling memanggil (oppa, unnie…). Ini bukan kepo, tapi memang praktis.
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Ilustrasi: KChingu</figcaption></figure>
+
 ## 7. Pakaian kembar untuk pasangan
 Pasangan kadang memakai **pakaian kembar** (커플룩), dan cincin pasangan juga sangat umum. Romantis di Korea, tapi agak berlebihan buat sebagian orang Eropa. 😄
 

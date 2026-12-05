@@ -28,6 +28,8 @@ A bejáratnál külön pult van a **menyasszony oldalának** (신부측) és a *
 - **Ne viselj fehéret**, és semmit, ami menyasszonyi ruhára hasonlít.
 - A nagyon rikító, kihívó vagy teljesen fekete, gyászra emlékeztető öltözéket jobb elkerülni.
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="Hearts" loading="lazy" /><figcaption>Hearts. Illusztráció: KChingu</figcaption></figure>
+
 ## 4. A szertartás
 
 A legtöbb esküvőt **esküvői termekben** (웨딩홀) tartják, ahol egymás után követik a foglalások, ezért a szertartás rövid, gyakran kb. **30 perces**: bevonulás, eskü, egy beszéd, esetleg egy barát dala (축가), meghajlás a szülők előtt. Néhány pár utána a családdal hagyományos **pyebaekot** (폐백) is tart.

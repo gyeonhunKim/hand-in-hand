@@ -49,6 +49,8 @@ Dari kata bahasa Inggris "fighting", tapi artinya "semangat, kamu pasti bisa!" s
 ### 어머 (eomeo)
 Kaget: entah kabar baik, buruk, atau gosip. **어머, 진짜?** = "Ya ampun, beneran?!"
 
+<figure class="photo"><img src="/photos/art-film-reel.webp" alt="Drama time" loading="lazy" /><figcaption>Drama time. Ilustrasi: KChingu</figcaption></figure>
+
 ## Bisakah dipakai di Korea?
 Bisa, kebanyakan! **대박**, **진짜**, **파이팅** dan **맛있어요** akan membuat teman Korea tertawa dan menyukaimu. Hati-hati dengan **미쳤다** dan **됐어** kepada orang asing atau yang lebih tua: keduanya santai dan bisa terdengar kasar. Dasar-dasar sopan santun 👉 [Cara bilang terima kasih](/id/posts/how-to-say-thank-you-in-korean/) · [Cara bilang maaf](/id/posts/how-to-say-sorry-in-korean/)
 

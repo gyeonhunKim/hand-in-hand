@@ -40,6 +40,8 @@ Es begann mit einem Interview mit DRX-Profispieler Deft bei der League of Legend
 
 **„Na und? (guck doch Fernsehen).“** Eine freche Antwort von Kindern, seit etwa 2021 beliebt, eine alberne Version von 어쩌라고 (*eojjeorago*, na und?). Benutze es nur bei engen Freunden und als Scherz.
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Illustration: KChingu</figcaption></figure>
+
 ## 6. 갓생 (*gat-saeng*)
 
 **God + 인생 (Leben): ein superproduktives, gesundes Leben.** Früh aufstehen, Sport machen, lernen. 갓생 살기 = versuchen, sein bestes, disziplinierteres Leben zu führen.

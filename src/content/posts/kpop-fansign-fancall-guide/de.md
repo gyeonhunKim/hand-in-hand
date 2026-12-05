@@ -32,6 +32,8 @@ Ein paar Sekunden von Angesicht zu Angesicht mit deinem Lieblingsidol: Es signie
 
 Manche Fans gewinnen mit einem Album, andere kaufen viele und gewinnen trotzdem nicht. Koreanische Medien haben darüber berichtet, wie teuer dieses Rennen werden kann (Korea Times). Verlosungen für Video Call und für Treffen vor Ort sind oft **getrennt**: Wer das eine kauft, nimmt nicht automatisch am anderen teil.
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Illustration: KChingu</figcaption></figure>
+
 ## Für internationale Fans
 - Kaufe nur bei dem **Shop, der in der offiziellen Ankündigung genannt wird**; viele nehmen bei Video-Call-Events Bestellungen aus dem Ausland an.
 - Prüfe vor dem Bezahlen die **Zeitzone** (KST), die **App**, den **Namen auf deinem Ausweis** und die **Regeln für verpasste Anrufe**.

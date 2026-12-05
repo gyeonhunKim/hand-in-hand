@@ -53,6 +53,8 @@ Weitere Sätze:
 - **보고 싶어 / 보고 싶어요** (*bogo sipeo / bogo sipeoyo*): Ich vermisse dich. Paare sagen das ständig.
 - **내 거 해 줄래?** (*nae geo hae jullae?*): „Wirst du mein?" Ein klassischer Drama-Satz.
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="Hearts" loading="lazy" /><figcaption>Hearts. Illustration: KChingu</figcaption></figure>
+
 ## Wer sagt es zu wem
 - **Paare:** ständig 사랑해, oft mit einem Kosenamen: **자기야** (*jagiya*, Schatz) oder **오빠** (*oppa*, so nennt eine Frau ihren älteren Freund). 👉 [Was „oppa" wirklich bedeutet](/learn/oppa/)
 - **Familie:** Die älteren Generationen sagten es seltener laut, aber heute sagen Eltern und Kinder oft **사랑해** oder **많이 사랑해**, besonders in Nachrichten.

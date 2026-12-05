@@ -38,6 +38,8 @@ Egy csapat fellépésén a közönség nagy része **hivatalos rajongói klubtag
 ## 2. út: Hivatalos közönségjelentkezés
 A csatornák néha **ingyenes nyilvános közönségjelentkezést** hirdetnek a weboldalukon. Kevés a hely, az oldalak többnyire koreaiul vannak, és van, ahol koreai telefonszámos vagy személyi azonosítás kell, ami megnehezíti a látogatók dolgát. Figyeld a műsor hivatalos oldalát és közösségi fiókjait, és jelentkezz, amint lehet.
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Illusztráció: KChingu</figcaption></figure>
+
 ## 3. út: Fizetős túracsomagok
 Bizonyos utazási platformok **zenei műsoros csomagokat** árulnak, garantált vagy megszervezett belépéssel külföldi látogatóknak. Pénzbe kerülnek, és a fellépők nem ígértek: azt látod, aki éppen azon a héten szerepel. Foglalás előtt nézd meg a korhatárt, hogy mit tartalmaz, és a friss véleményeket.
 

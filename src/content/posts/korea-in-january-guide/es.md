@@ -30,6 +30,8 @@ Consulta el pronóstico antes de viajar: [Administración Meteorológica de Core
 - Bálsamo labial y una crema hidratante nutritiva: el aire es muy seco. [Consejos de cuidado de la piel en invierno](/es/posts/kbeauty-winter-skincare/)
 - **핫팩** (*hat paek*, calentadores de manos) en cualquier tienda de conveniencia: baratos y salvavidas
 
+<figure class="photo"><img src="/photos/art-calendar.webp" alt="A calendar" loading="lazy" /><figcaption>A calendar. Ilustración: KChingu</figcaption></figure>
+
 ## Qué hacer en enero
 
 - **Amanecer de Año Nuevo (1 de enero):** los coreanos van a la costa este, a las montañas o a Seongsan, en Jeju, para ver el primer amanecer. [Nochevieja en Seúl](/es/posts/new-years-eve-in-seoul/)

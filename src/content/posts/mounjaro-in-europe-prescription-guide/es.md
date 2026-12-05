@@ -35,6 +35,8 @@ En esta clínica, **sin análisis de sangre no hay receta.** Sirve para comproba
 ## 3. Comprarlo en la farmacia
 Pagas la pluma en una farmacia con tu receta. Puede haber falta de existencias, así que llama a varias farmacias cercanas. **Sigue únicamente las indicaciones de tu médico sobre la dosis y la inyección**: copiar métodos de internet puede hacer que la dosis no sea exacta.
 
+<figure class="photo"><img src="/photos/art-skincare-shelf.webp" alt="Skincare on a shelf" loading="lazy" /><figcaption>Skincare on a shelf. Ilustración: KChingu</figcaption></figure>
+
 ## 4. Qué evitar
 - **Vendedores online, vendedores en redes sociales e "importaciones" sin receta.** Las autoridades reguladoras europeas han advertido sobre **plumas falsas** vendidas por internet. Compra solo en farmacias.
 - Compartir la receta de otra persona.

@@ -34,6 +34,8 @@ Az új lakóparkokat Koreában általában **még a befejezés előtt eladják**
 
 Lakásonként több mint 65-en jelentkeztek. Ez valójában **kevesebb mint fele a tavalyinak (kb. 156:1)**, de így is több mint tízszerese az országos átlagnak. Néhány kangnami lakóparkba lakásonként több száz, sőt ezer jelentkező is jut, miközben a fővároson kívül sok helyen nem tudják betölteni a keretet. A koreai hírek ezt "szöuli koncentrációnak" hívják.
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Illusztráció: KChingu</figcaption></figure>
+
 ## Jeonse és wolse: amit a külföldiek a legfurcsábbnak találnak
 
 | Típus | Hogyan működik | Egy mondatban |

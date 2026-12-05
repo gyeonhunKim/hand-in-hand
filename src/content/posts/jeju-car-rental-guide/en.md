@@ -26,6 +26,8 @@ A translated licence is **not** a substitute. Some rental companies also have th
 ## Age and experience
 Most companies ask for drivers to be **at least 21** with **at least one year** of driving experience. Some require more for larger cars.
 
+<figure class="photo"><img src="/photos/kto-gimnyeong-coast.webp" alt="Gimnyeong coast, Jeju" loading="lazy" /><figcaption>Gimnyeong coast, Jeju. Photo: Korea Tourism Organization / 이정수 (KOGL Type 1)</figcaption></figure>
+
 ## Picking up at Jeju Airport
 Rental companies aren't inside the terminal. Follow the signs to the **rental car shuttle area** (outside Gate 5), and a **free shuttle bus** takes you to the rental office. Allow extra time for this when you plan your first day.
 

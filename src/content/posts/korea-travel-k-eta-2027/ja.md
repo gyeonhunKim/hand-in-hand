@@ -41,6 +41,8 @@ srcHash: "b050d0122c34"
 2. フライトの**少なくとも数日前**までに申請しましょう。
 3. 承認結果はスマホに保存しておきましょう。
 
+<figure class="photo"><img src="/photos/art-subway-map.webp" alt="Getting around by subway" loading="lazy" /><figcaption>Getting around by subway. イラスト: KChingu</figcaption></figure>
+
 ## 免除でも到着カードは必要です
 
 - K-ETAが不要でも、通常は**到着カード**の記入が必要です。出発前にオンラインで入力できる(**e-Arrival Card**)ので、空港での時間を節約できます。

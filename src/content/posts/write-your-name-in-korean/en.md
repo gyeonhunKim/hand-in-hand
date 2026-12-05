@@ -85,6 +85,8 @@ So **Mark** becomes 마 + 크 = **마크**, and **John** becomes **존**.
 
 Notice that the same letters can sound different: German *Paul* is **파울**, English *Paul* is **폴**. Follow how **you** say your name.
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Illustration: KChingu</figcaption></figure>
+
 ## Introduce yourself
 **제 이름은 ___예요 / 이에요.** (*je ireumeun ___yeyo / ieyo*) = My name is ___.
 - Name ends in a **vowel** in Hangul → **예요**: 엠마예요, 루카스예요 (스 ends in a vowel).

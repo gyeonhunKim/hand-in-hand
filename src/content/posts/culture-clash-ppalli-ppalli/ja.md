@@ -32,6 +32,8 @@ pubDate: 2026-12-12T05:20:00Z
 
 ---
 
+<figure class="photo"><img src="/photos/kc-rome-lime-bike.webp" alt="A shared bike in Rome" loading="lazy" /><figcaption>A shared bike in Rome. 写真: KChingu</figcaption></figure>
+
 ## シーン3:配達
 
 **ジュリアン:** 韓国では本当に午前2時に食べ物を注文できるの?

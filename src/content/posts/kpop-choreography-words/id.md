@@ -35,6 +35,8 @@ Gerakan khas sebuah lagu yang ditiru semua orang, biasanya di bagian chorus. Poi
 ## 안무 연습 영상: video latihan dance
 Dirilis setelah comeback: pakaian santai, cermin, setiap gerakan terlihat jelas. Fans mempelajarinya frame demi frame.
 
+<figure class="photo"><img src="/photos/art-music-stage.webp" alt="A music show stage" loading="lazy" /><figcaption>A music show stage. Ilustrasi: KChingu</figcaption></figure>
+
 ## 직캠 (jikkaem): fancam
 Video yang berfokus pada satu member, diambil dari music show atau direkam fans di konser. Beberapa fancam ditonton lebih banyak daripada MV resminya dan bisa membuat seorang member jadi bintang dalam semalam. Kosakata music show lainnya 👉 [Penjelasan music show Korea](/id/posts/korean-music-shows-explained/)
 

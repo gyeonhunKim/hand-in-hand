@@ -36,6 +36,8 @@ srcHash: "8bbcd5278a96"
 
 **2026〜2027年シーズン:** AAAは12月5〜6日(高雄)、**SBS歌謡大典**は12月24〜25日(KINTEX、30回目を記念して2夜開催)、KBSとMBCは12月下旬、そして**第41回ゴールデンディスクアワード**は2027年1月9〜10日にハノイで開催されます。全日程と2026年のMMA・MAMA大賞受賞者はこちら:[K-pop year-end award shows 2026–2027](/ja/posts/kpop-year-end-award-shows-2026/)
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. イラスト: KChingu</figcaption></figure>
+
 ## ほかによく聞く授賞式
 
 | 授賞式 | 内容 |

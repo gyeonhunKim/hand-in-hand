@@ -31,6 +31,8 @@ You'll read these in every idol comment section: **예뻐**, **귀여워**, **�
 - **미쳤다** (*mi-chyeot-da*): "insane", slang for "wow, amazing" ("비주얼 미쳤다" = the visuals are insane)
 - **존예 / 존잘**: very strong slang for "super pretty / super handsome". Avoid with people you don't know well.
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="Hearts" loading="lazy" /><figcaption>Hearts. Illustration: KChingu</figcaption></figure>
+
 ## Being polite
 
 To an older person or a stranger, add **-요**: **예뻐요**, **멋있어요**. Commenting on strangers' looks can feel personal, so for elders a safer compliment is about their clothes: **옷이 예뻐요** ("Your clothes are pretty").

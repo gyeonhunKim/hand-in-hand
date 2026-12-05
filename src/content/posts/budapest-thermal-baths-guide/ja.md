@@ -36,6 +36,8 @@ pubDate: 2026-12-03T12:20:00Z
 3. 温度の違うプールを移動しながら、**1回につき20〜30分**を目安に入り、水分をとりましょう。
 4. 料金は曜日、時間帯、ロッカーかキャビンかで変わります。**公式サイトで確認してください**。オンライン予約がいちばん簡単です。
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. イラスト: KChingu</figcaption></figure>
+
 ## 現地のコツ
 - **冬の夕方のセーチェニ**は最高です。凍えるような空気と、湯気の立つお湯。
 - 週末の午後は混み合います。**平日の午前中**は落ち着いています。

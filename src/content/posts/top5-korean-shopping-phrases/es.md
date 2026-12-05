@@ -17,6 +17,8 @@ Por favor, hágame un descuento. Solo en mercados tradicionales y puestos callej
 ## <span class="num">3</span> 입어 봐도 돼요? (ibeo bwado dwaeyo?)
 ¿Puedo probármelo? Para zapatos: **신어 봐도 돼요?** (*sineo bwado dwaeyo?*)
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Ilustración: KChingu</figcaption></figure>
+
 ## <span class="num">4</span> 카드 돼요? (kadeu dwaeyo?)
 ¿Aceptan tarjeta? Casi todos los lugares en Corea lo hacen, pero en los puestos pequeños puede que prefieran efectivo.
 

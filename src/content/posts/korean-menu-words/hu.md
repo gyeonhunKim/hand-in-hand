@@ -58,6 +58,8 @@ A koreai ételnevek olyanok, mint a Lego: **alapanyag + elkészítési mód**. �
 | 칼국수 | késsel vágott tészta lében |
 | 라면 | instant ramyeon |
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. Illusztráció: KChingu</figcaption></figure>
+
 ## Fejtsünk meg valódi ételeket
 - **김치찌개** = kimchi + ragu → kimchis ragu.
 - **제육볶음** = sertés + pirított → csípős pirított sertéshús, az ebédek klasszikusa.

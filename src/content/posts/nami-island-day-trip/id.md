@@ -21,6 +21,8 @@ sources:
 ## Naik tur (paling gampang)
 Tur sehari dari Seoul menjemputmu di area pusat seperti Myeongdong atau Hongdae, dan menggabungkan Nami dengan tempat-tempat yang sulit dijangkau transportasi umum: **Garden of Morning Calm**, **Petite France**, **Gangchon Rail Bike**, atau **Alpaca World**. Pilihan yang pas kalau kamu ingin melihat beberapa tempat dalam sehari tanpa ganti-ganti kereta.
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Ilustrasi: KChingu</figcaption></figure>
+
 ## Tiket
 Pulau Nami menyebut tiket masuknya **"visa"**, karena pulau ini bercanda menyebut dirinya "Republik Naminara". Tiketnya **sudah termasuk feri pulang-pergi**. Saat artikel ini ditulis, tiket dewasa sekitar **₩16.000–19.000**; cek harga terbaru sebelum berangkat. Ada juga **zip wire** menuju pulau kalau kamu ingin masuk dengan gaya dramatis.
 

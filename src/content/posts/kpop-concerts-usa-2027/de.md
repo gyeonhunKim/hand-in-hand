@@ -43,6 +43,8 @@ Der Netflix-Hit geht mit HUNTR/X auf Arena-Tour. Der bisher bestätigte Nordamer
 
 Laut Berichten stehen außerdem Chicago, Columbus, Indianapolis, Pittsburgh, Charlotte, Belmont Park, Atlanta, Los Angeles und Hamilton (Kanada) auf der Liste. Genaue Termine findest du auf der offiziellen Tour-Website.
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Illustration: KChingu</figcaption></figure>
+
 ## Schon vorbei: aespa
 
 aespas Tour SYNK : COMPLÆXITY war im September–Oktober 2026 in Nordamerika und endet Anfang 2027 in Europa. Du fliegst hin? Lies [aespa Europa-Tour: Arenen & wo du übernachten kannst](/de/posts/aespa-europe-tour-2027-where-to-stay/).

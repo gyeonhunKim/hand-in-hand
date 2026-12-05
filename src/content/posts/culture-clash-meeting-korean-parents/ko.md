@@ -39,6 +39,8 @@ pubDate: 2026-12-01T10:58:00Z
 
 ---
 
+<figure class="photo"><img src="/photos/kc-budapest-chain-bridge.webp" alt="부다페스트 세체니 다리" loading="lazy" /><figcaption>부다페스트 세체니 다리. 사진: KChingu</figcaption></figure>
+
 ## 장면 3: 끝나지 않는 밥상
 
 *(식탁 위에 반찬이 열두 가지.)*

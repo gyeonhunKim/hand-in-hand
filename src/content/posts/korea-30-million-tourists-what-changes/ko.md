@@ -28,6 +28,8 @@ sources:
 
 10월에도 한 달 방문객이 4개월 연속 200만 명을 넘었다는 보도가 나왔어요. 한국이 붐비는 이유, 여기 있어요.
 
+<figure class="photo"><img src="/photos/art-subway-map.webp" alt="지하철로 이동하기" loading="lazy" /><figcaption>지하철로 이동하기. 일러스트: KChingu</figcaption></figure>
+
 ## 여행자에게 달라지는 것
 
 ### 💳 결제가 쉬워져요

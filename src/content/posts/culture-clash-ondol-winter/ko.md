@@ -38,6 +38,8 @@ pubDate: 2026-12-09T05:20:00Z
 
 ---
 
+<figure class="photo"><img src="/photos/kc-budapest-sunset-castle.webp" alt="노을 진 부다페스트" loading="lazy" /><figcaption>노을 진 부다페스트. 사진: KChingu</figcaption></figure>
+
 ## 3장: 겨울 성지 조합
 
 *(거실: 모두 이불 하나 덮고, TV에선 드라마, 옆에는 귤 한 상자.)*

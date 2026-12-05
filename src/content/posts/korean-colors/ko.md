@@ -21,6 +21,8 @@ pubDate: 2026-12-20T05:00:00Z
 | 검은색 | geomeunsaek | black |
 | 하얀색 | hayansaek | white |
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="공책을 펼친 공부 책상" loading="lazy" /><figcaption>공책을 펼친 공부 책상. 일러스트: KChingu</figcaption></figure>
+
 ## 한국인의 팁
 
 색깔 이름은 대부분 '색'으로 끝나요. 신호등 초록불을 '파란불'이라고 부르는 것도 외국인 친구들이 신기해해요.

@@ -47,6 +47,8 @@ Az alap magánhangzók három ötletből jönnek: egy pont (az ég), egy vízszi
 | ㅣ | i |
 | ㅐ / ㅔ | e (ma szinte ugyanaz) |
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Illusztráció: KChingu</figcaption></figure>
+
 ## 3. Blokkok: hogyan lesz a betűkből szótag
 
 A koreai betűket **blokkokba** rakják, szótagonként egy blokk:

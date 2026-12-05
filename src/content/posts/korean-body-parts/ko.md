@@ -42,6 +42,8 @@ updatedDate: 2026-12-05T11:30:00Z
 | 허리 / 등 | heori / deung | lower back / back |
 | 무릎 | mureup | knee |
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="공책을 펼친 공부 책상" loading="lazy" /><figcaption>공책을 펼친 공부 책상. 일러스트: KChingu</figcaption></figure>
+
 ## 약국에서 쓰는 말
 
 **[신체 부위]+이/가 아파요** 하나만 알려 주면 돼요: **머리가 아파요, 배가 아파요, 목이 아파요**, 그리고 **열이 나요**, **약 주세요**. 위급할 때는 **119**.

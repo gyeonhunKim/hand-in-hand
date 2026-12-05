@@ -32,6 +32,8 @@ sources:
 
 한 장으로 되는 사람도, 많이 사도 안 되는 사람도 있어요. 경쟁이 얼마나 비싸지는지 다룬 기사도 있어요(코리아타임스). 영통과 오프라인은 **응모가 따로**인 경우가 많아요.
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="콘서트장의 응원봉 물결" loading="lazy" /><figcaption>콘서트장의 응원봉 물결. 일러스트: KChingu</figcaption></figure>
+
 ## 해외 팬이라면
 - **공지에 나온 판매처**에서만 구매. 영통 이벤트는 해외 주문 되는 곳이 많아요.
 - **한국 시간**, **앱**, **신분증 이름**, **부재중 규정**을 결제 전에 확인

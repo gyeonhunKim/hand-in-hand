@@ -85,6 +85,8 @@ Jadi **Mark** menjadi 마 + 크 = **마크**, dan **John** menjadi **존**.
 
 Perhatikan bahwa huruf yang sama bisa terdengar berbeda: *Paul* dalam bahasa Jerman ditulis **파울**, sedangkan *Paul* dalam bahasa Inggris ditulis **폴**. Ikuti cara **kamu** mengucapkan namamu.
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Ilustrasi: KChingu</figcaption></figure>
+
 ## Memperkenalkan diri
 **제 이름은 ___예요 / 이에요.** (*je ireumeun ___yeyo / ieyo*) = Namaku ___.
 - Nama berakhir dengan **vokal** dalam Hangul → **예요**: 엠마예요, 루카스예요 (스 berakhir dengan vokal).

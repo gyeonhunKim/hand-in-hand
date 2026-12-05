@@ -29,6 +29,8 @@ Sold at counters in **Incheon, Gimpo and Gimhae (Busan)** airports, or online fo
 - **Best for:** longer stays, or if you want a **Korean 010 number**. Some Korean apps and websites ask for a Korean phone number to verify you.
 - **Downside:** you swap out your home SIM (unless your phone has two slots), and arrival counters can have queues.
 
+<figure class="photo"><img src="/photos/art-subway-map.webp" alt="Getting around by subway" loading="lazy" /><figcaption>Getting around by subway. Illustration: KChingu</figcaption></figure>
+
 ## Option 3: pocket Wi-Fi (for groups and families)
 A small router you rent at the airport and carry around.
 

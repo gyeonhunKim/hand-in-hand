@@ -44,6 +44,8 @@ Die Preise lagen laut Berichten bei etwa **6.000–8.000 ₩ pro Cookie**, Premi
 - **„Ich hab ihn auch probiert.“** Für den heißen Trend anzustehen und ihn zu posten, gehört zum Spaß. Die Koreaner haben für dieses Muster ein Wort: schneller Boom, schnelles Abflauen. Erinnerst du dich noch an **Tanghulu** (kandierte Früchte) 2023?
 - **Kurze Zyklen.** Jahresrückblicke nennen Dujjonku ein Paradebeispiel dafür, wie schnell Dessert-Trends heute aufsteigen und abkühlen.
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. Illustration: KChingu</figcaption></figure>
+
 ## Was danach kam
 
 Die nächste Welle 2026 wurde **zäh und buttrig**: **버터떡** (*butter tteok*, Butter-Reiskuchen), **과일찹쌀떡** (Chapssal-Mochi mit Fruchtfüllung), Butterriegel und Puddings sowie ein „Oma“-Trend mit modernem **Yakgwa** und traditionellen Süßigkeiten. Viele Bäckereien verkaufen Dujjonku weiterhin, nun eher als Klassiker statt als Jagd.

@@ -22,6 +22,8 @@ Di musim dingin Korea, kulitmu kena serangan dua kali: **udara dingin dan berang
 
 Masih bingung urutan langkahnya? [Urutan rutinitas skincare Korea](/id/posts/korean-skincare-ingredients/)
 
+<figure class="photo"><img src="/photos/art-skincare-shelf.webp" alt="Skincare on a shelf" loading="lazy" /><figcaption>Skincare on a shelf. Ilustrasi: KChingu</figcaption></figure>
+
 ## Kebiasaan kecil orang Korea di musim dingin
 
 - **Humidifier** (가습기, *gaseupgi*) di kamar tidur: hampir setiap rumah di Korea punya satu saat musim dingin.

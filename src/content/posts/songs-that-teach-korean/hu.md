@@ -26,6 +26,8 @@ A legkönnyebb koreai szólista? **Dalcímek.** Úgyis százszor hallod őket. I
 **신호등 = közlekedési lámpa.** Arról szól, milyen húszas évei elején járni, és nem tudni, megálljunk vagy menjünk tovább. Útbaigazításkor is nagyon hasznos szó.
 👉 [Keresd meg a YouTube-on](https://www.youtube.com/results?search_query=%EC%9D%B4%EB%AC%B4%EC%A7%84+%EC%8B%A0%ED%98%B8%EB%93%B1)
 
+<figure class="photo"><img src="/photos/art-music-stage.webp" alt="A music show stage" loading="lazy" /><figcaption>A music show stage. Illusztráció: KChingu</figcaption></figure>
+
 ## <span class="num">4</span> DAY6: 한 페이지가 될 수 있게 (han peijiga doel su itge), "Time of Our Life" (2019)
 
 **페이지 = oldal, 한 = egy.** "Hogy egyetlen oldallá válhassunk (egymás történetében)". Érdekesség: ez a dal évekkel a megjelenése után újra felkapaszkodott a koreai listákon.

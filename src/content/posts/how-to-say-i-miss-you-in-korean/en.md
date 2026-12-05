@@ -21,6 +21,8 @@ It's on fan signs, in song titles and in every long-distance text. Here's how to
 
 Korean doesn't have a separate verb for "miss". You say you **want to see** the person: 보다 (to see) + -고 싶다 (to want).
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="Hearts" loading="lazy" /><figcaption>Hearts. Illustration: KChingu</figcaption></figure>
+
 ## Making it stronger
 
 | Korean | Meaning |

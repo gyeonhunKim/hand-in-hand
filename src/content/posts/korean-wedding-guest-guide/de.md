@@ -28,6 +28,8 @@ Am Eingang gibt es Tische für die **Seite der Braut** (신부측) und die **Sei
 - **Trag kein Weiß** und nichts, was wie ein Brautoutfit aussieht.
 - Sehr auffällige, freizügige oder ganz schwarze Outfits wie bei einer Beerdigung solltest du besser vermeiden.
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="Hearts" loading="lazy" /><figcaption>Hearts. Illustration: KChingu</figcaption></figure>
+
 ## 4. Die Zeremonie
 
 Die meisten Hochzeiten finden in **Hochzeitshallen** (웨딩홀) mit lückenlosen Buchungen statt, deshalb ist die Zeremonie kurz, oft etwa **30 Minuten**: Einzug, Gelübde, eine Rede, vielleicht ein Lied von einem Freund (축가), Verbeugungen vor den Eltern. Manche Paare feiern danach mit der Familie noch ein traditionelles **Pyebaek** (폐백).

@@ -23,6 +23,8 @@ A sícentrumok hóágyúkat használnak, így a pályák akkor is megnyílnak, h
 - **Odajutás:** a szezonban a sícentrum **síbuszokat** indít Szöulból; **a helyeket előre foglald le**.
 - **Kinek ajánlott:** társaságoknak és családoknak. A síelés mellett ott van a **Snowy Land** (szánkózás és játék a havon), hétvégén pedig zsúfolt szokott lenni.
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Illusztráció: KChingu</figcaption></figure>
+
 ## 3. Konjiam Resort (곤지암리조트): éjszakai síelés
 - **Hol van:** Kvangdzsu (Gwangju), Kjonggi tartomány (Gyeonggi), nem a déli Gwangju városa.
 - **Odajutás:** a **Gyeonggang vonal** metrójával a **Gonjiam állomásig**, onnan a sícentrum shuttle buszával.

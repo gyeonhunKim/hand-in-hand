@@ -30,6 +30,8 @@ Ugyanaz a dallam, mint a „Happy Birthday to You”:
 
 *szeng-il csu-ka-ham-ni-da / sza-rang-ha-nün (név) / szeng-il csu-ka-ham-ni-da*. Barátok közt a tegező **생일 축하해** változatot is éneklik, aztán mindenki tapsol. A gyertyás torta alap, és sok család a születésnap reggelén **hínárlevest (미역국, *miyeokguk*)** eszik.
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="Hearts" loading="lazy" /><figcaption>Hearts. Illusztráció: KChingu</figcaption></figure>
+
 ## Mit írj egy kártyára vagy kommentbe
 
 - **생일 축하해! 행복한 하루 보내!** (*heng-bo-kan ha-ru bo-ne*): „Boldog születésnapot! Legyen boldog napod!”

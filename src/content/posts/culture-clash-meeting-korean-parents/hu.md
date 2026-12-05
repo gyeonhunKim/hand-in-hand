@@ -39,6 +39,8 @@ pubDate: 2026-12-01T10:58:00Z
 
 ---
 
+<figure class="photo"><img src="/photos/kc-budapest-chain-bridge.webp" alt="Chain Bridge, Budapest" loading="lazy" /><figcaption>Chain Bridge, Budapest. Fotó: KChingu</figcaption></figure>
+
 ## 3. jelenet: Az étel, ami sosem fogy el
 
 *(Az asztalt 12 köret borítja.)*

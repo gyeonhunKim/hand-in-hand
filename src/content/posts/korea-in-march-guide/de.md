@@ -29,6 +29,8 @@ Im März erwacht Korea aus dem Winter: kalte Morgen, warme Nachmittage und der F
 - Ein paar **KF94-Masken** (gibt es in jedem Convenience Store).
 - Feuchtigkeitscreme und Lippenbalsam: Die Luft ist noch trocken. 👉 [Koreanische Hautpflege-Routine](/de/posts/korean-skincare-ingredients/)
 
+<figure class="photo"><img src="/photos/art-calendar.webp" alt="A calendar" loading="lazy" /><figcaption>A calendar. Illustration: KChingu</figcaption></figure>
+
 ## Wichtige Termine
 
 | Datum | |

@@ -30,6 +30,8 @@ K-POPが輸出品になりました。**東方神起**と**BoA**は日本のチ�
 ## 第3世代: SNSとスタジアム
 グループはSNSやライブ配信で直接ファンと話すように。**BTS**は小さな事務所からスタジアムと米チャートへ、**BLACKPINK**はK-POPガールズグループとして初めてコーチェラのヘッドライナーに、**TWICE**はアジアを席巻。K-POPは韓国だけのものではなく、世界的なジャンルになりました。
 
+<figure class="photo"><img src="/photos/art-album-stack.webp" alt="A stack of albums" loading="lazy" /><figcaption>A stack of albums. イラスト: KChingu</figcaption></figure>
+
 ## 第4世代: デビュー時からグローバル
 デビューの時点ですでに世界中でファンが待っていたグループで、コロナ禍でツアーができなかったことも多いです。**Stray Kids**は自分たちで曲をプロデュースし、**aespa**は仮想世界のコンセプトを作り上げ、**NewJeans**は「イージーリスニング」なK-POPをトレンドにし、**IVE**と**LE SSERAFIM**はチャートを制しました。
 

@@ -45,6 +45,8 @@ Di sinilah orang yang berbahasa Inggris, dan juga orang Indonesia, sering bingun
 
 Inilah sebabnya harga terdengar aneh pada awalnya: **15.000원** dibaca **만 오천 원** (*man ocheon won*), "sepuluh-ribu lima-ribu won".
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Ilustrasi: KChingu</figcaption></figure>
+
 ## Di mana kamu akan memakainya di Korea
 
 | Situasi | Contoh | Cara mengucapkan |

@@ -22,6 +22,8 @@ Koreában télen a bőrödet kétszeres támadás éri: kint a **hideg, szeles l
 
 Új vagy a lépések sorrendjében? [A koreai bőrápolási rutin sorrendje](/hu/posts/korean-skincare-ingredients/)
 
+<figure class="photo"><img src="/photos/art-skincare-shelf.webp" alt="Skincare on a shelf" loading="lazy" /><figcaption>Skincare on a shelf. Illusztráció: KChingu</figcaption></figure>
+
 ## Apró koreai téli szokások
 
 - **Párásító** (가습기, *gaseupgi*) a hálószobában: télen szinte minden koreai otthonban van egy.

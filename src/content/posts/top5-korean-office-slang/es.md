@@ -20,6 +20,8 @@ A los K-dramas les encantan los romances de oficina, y los oficinistas coreanos 
 
 Lo contrario de 칼퇴. Quedarse en la oficina hasta bien entrada la noche. La cultura laboral coreana ha ido cambiando, pero la palabra sigue muy viva.
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Ilustración: KChingu</figcaption></figure>
+
 ## <span class="num">3</span> 회식 (hoesik): cena de equipo
 
 Una cena con tu equipo, a menudo de barbacoa coreana. Después, a veces viene la **2차** (*icha*, segunda ronda: copas) y la **3차** (*samcha*, tercera ronda: karaoke). Muchos coreanos jóvenes prefieren que ahora sean más cortas.

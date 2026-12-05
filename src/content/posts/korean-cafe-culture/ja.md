@@ -28,6 +28,8 @@ words: [saengil-cafe]
 - **テーマカフェ:**ボードゲーム、動物、キャラクター、フォトカフェなど。
 - **生日カフェ(생일카페):**ファンがアイドルの誕生日にカフェを借りきり、写真やバナー、無料のカップスリーブなどを用意します。[K-POPの生日カフェ](/learn/saengil-cafe/)
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. イラスト: KChingu</figcaption></figure>
+
 ## マナー
 
 1. 注文と支払いはカウンターで。基本的にテーブルサービスはありません。

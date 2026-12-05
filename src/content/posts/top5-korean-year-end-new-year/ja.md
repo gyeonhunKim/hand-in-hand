@@ -22,6 +22,8 @@ words: ["yeonmal", "songnyeonhoe", "saehae-bok", "tteokguk", "haedoji"]
 
 直訳すると「新しい年にたくさんの福を受け取ってください」。1月にいちばん大事な韓国語のあいさつです。友達同士なら、くだけた言い方の**새해 복 많이 받아!**を使います。
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. イラスト: KChingu</figcaption></figure>
+
 ## <span class="num">4</span> 떡국 (tteokguk):お正月のお餅のスープ
 
 薄切りにしたお餅が入った、澄んだスープです。**一杯食べると一つ年を取る**と言われていて、韓国の子どもたちは早く大きくなりたくて「二杯食べる!」と冗談を言ったりします。

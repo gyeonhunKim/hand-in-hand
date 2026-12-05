@@ -70,6 +70,8 @@ Hungaria menerapkan **pajak penghasilan tetap 15%**, ditambah **jaminan sosial k
 - Ada keringanan, misalnya untuk usia di bawah 25 tahun, ibu di bawah 30 tahun, dan orang tua. Tanyakan ke bagian payroll.
 - Dilaporkan akan ada pengurangan tarif pajak efektif bagi penerima upah minimum mulai 2027. Cek pengumuman resminya.
 
+<figure class="photo"><img src="/photos/kc-budapest-cafe-iced-coffee.webp" alt="Iced coffee in a Budapest café" loading="lazy" /><figcaption>Iced coffee in a Budapest café. Foto: KChingu</figcaption></figure>
+
 ## 3. Perusahaan Korea di Hungaria
 
 Hungaria adalah salah satu pusat terbesar di Eropa untuk produsen baterai Korea.

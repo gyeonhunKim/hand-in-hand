@@ -31,6 +31,8 @@ Look for **1+1** (buy one, get one free) and **2+1** stickers. Koreans genuinely
 
 **도시락** (*dosirak*) are packed lunch boxes with rice and several side dishes, cheap and surprisingly good. Heat it in the store microwave.
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Illustration: KChingu</figcaption></figure>
+
 ## Seasonal treats
 
 | Korean | Pronunciation | What it is |

@@ -45,6 +45,8 @@ Itt akadnak el általában a magyarul vagy angolul beszélők. A koreai a nagy s
 
 Ezért hangzanak elsőre furcsán az árak: a **15 000원** így hangzik: **만 오천 원** (*man ocheon won*), azaz szó szerint "tízezer ötezer won".
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Illusztráció: KChingu</figcaption></figure>
+
 ## Hol használod őket Koreában?
 
 | Helyzet | Példa | Így mondd |

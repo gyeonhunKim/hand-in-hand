@@ -16,6 +16,8 @@ pubDate: 2027-01-11T05:00:00Z
 ## 윤광 (yungwang):ソフトな輝き
 さりげなく健康的なツヤのこと。ギラギラ光るのではなく、ただ「健康的」に見える感じです。
 
+<figure class="photo"><img src="/photos/art-skincare-shelf.webp" alt="Skincare on a shelf" loading="lazy" /><figcaption>Skincare on a shelf. イラスト: KChingu</figcaption></figure>
+
 ## 속광 (sokgwang):内側から輝くツヤ
 「インナーグロウ」。ハイライトではなく、しっかり潤っているからこそ明るく見える肌のことです。
 

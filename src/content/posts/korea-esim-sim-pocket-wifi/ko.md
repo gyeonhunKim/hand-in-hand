@@ -29,6 +29,8 @@ sources:
 - **추천:** 오래 머물거나 **010 번호**가 필요한 경우. 한국 앱과 사이트 중에는 한국 번호 인증을 요구하는 곳이 있어요.
 - **단점:** 원래 유심을 빼야 하고(듀얼 슬롯 제외), 도착 시간에 줄이 길 수 있어요.
 
+<figure class="photo"><img src="/photos/art-subway-map.webp" alt="지하철로 이동하기" loading="lazy" /><figcaption>지하철로 이동하기. 일러스트: KChingu</figcaption></figure>
+
 ## 3. 포켓와이파이 (가족, 단체)
 공항에서 빌려서 들고 다니는 작은 공유기예요.
 

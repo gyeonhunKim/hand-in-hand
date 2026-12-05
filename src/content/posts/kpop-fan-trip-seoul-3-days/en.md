@@ -38,6 +38,8 @@ Three days, one city, all K-pop. 🎤 This is the route I'd give a friend who lo
 - **If it's an idol's birthday:** look for a **birthday café** (search the idol's name + 생일카페) 👉 [Korean birthday culture](/posts/korean-birthday-culture/)
 - **Evening: Seoul Forest** walk, then dinner in Seongsu.
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Illustration: KChingu</figcaption></figure>
+
 ## Day 3 · South Seoul: Yongsan, Gangnam, Olympic Park
 - **Morning: HYBE photo stop** at the Yongsan HQ (nearest: **Sinyongsan**, Line 4). Outside only, 10 minutes.
 - **Midday: COEX in Gangnam.** Big K-pop screens, album shops and the Starfield Library photo spot.

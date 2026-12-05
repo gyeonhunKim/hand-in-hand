@@ -22,6 +22,8 @@ pubDate: 2026-12-03T12:20:00Z
 ## <span class="num">4</span> 귀여워요: cute
 아기, 강아지, 아이돌, 애교 부리는 친구. 👉 [애교 표현](/ko/posts/top5-korean-aegyo-phrases/)
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="하트" loading="lazy" /><figcaption>하트. 일러스트: KChingu</figcaption></figure>
+
 ## <span class="num">5</span> 최고예요: the best
 엄지 척 👍과 함께 **최고!** 반찬을 더 주신 사장님께.
 

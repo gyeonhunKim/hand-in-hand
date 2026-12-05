@@ -23,6 +23,8 @@ What young Koreans actually say. Save the chart, share it with your study group,
 
 ## A tip from a Korean
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Illustration: KChingu</figcaption></figure>
+
 Want the full stories behind 밤티 and 럭키비키? Read our [Top 5 Korean slang](/posts/top5-korean-slang-2026/) and [dating slang](/posts/top5-korean-dating-slang/) guides. **갓생** (*gatsaeng*, "god-life") means living a super productive, healthy life, like waking up at 6, working out and reading.
 
 <div class="kcorner">

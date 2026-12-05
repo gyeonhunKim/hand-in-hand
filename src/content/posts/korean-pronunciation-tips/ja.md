@@ -34,6 +34,8 @@ pubDate: 2026-12-03T11:51:00Z
 | ㅂ 불 | ㅍ 풀 | ㅃ 뿔 |
 | ㅈ 자 | ㅊ 차 | ㅉ 짜 |
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. イラスト: KChingu</figcaption></figure>
+
 ## 5. ㄹ (r/l)
 母音にはさまれると、スペイン語の "pero" のrのような軽い**はじき音**になります:**사랑** (*sa-rang*)。音節の終わりでは **l** です:**말** (*mal*)。ㄹㄹ と重なるとはっきりしたlです:**빨리** (*ppalli*)。
 

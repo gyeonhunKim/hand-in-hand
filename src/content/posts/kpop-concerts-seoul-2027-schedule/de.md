@@ -52,6 +52,8 @@ Termine und Ticketseiten stammen aus offiziellen Ankündigungen und koreanischen
 
 **ZEROBASEONE** starten ihre Welttournee 2027 **'INTO THE V'** am **5.–7. Februar** in Seoul, danach geht es nach Kaohsiung, Singapur, Tokio und Nordamerika (bisher 14 Shows in 10 Städten, weitere folgen).
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Illustration: KChingu</figcaption></figure>
+
 ## Silvester und die TV-Shows zum Jahresende
 
 Die großen Musikshows zum Jahresende im koreanischen Fernsehen sind eine andere Möglichkeit, viele Gruppen an einem Abend zu sehen. Die Plätze werden meist per Fanclub-Verlosung vergeben, nicht im normalen Verkauf. Termine und Infos zum Einlass findest du hier: [Koreas Award-Shows und Musikfestivals zum Jahresende 2026](/de/posts/kpop-year-end-award-shows-2026/).

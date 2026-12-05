@@ -30,6 +30,8 @@ updatedDate: 2026-12-05T11:30:00Z
 
 사랑해 / 사랑해요, 좋아해 / 좋아해요, 보고 싶어 / 보고 싶어요. 연인·친구에게는 반말, 그 외에는 존댓말. 콘서트에서는 **사랑해요!**가 무난하다고 알려 주세요.
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="하트" loading="lazy" /><figcaption>하트. 일러스트: KChingu</figcaption></figure>
+
 ## 고백 표현
 
 | 한국어 | 발음 | 뜻 |

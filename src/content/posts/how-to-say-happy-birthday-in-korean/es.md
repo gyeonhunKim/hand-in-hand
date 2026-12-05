@@ -30,6 +30,8 @@ Tiene la misma melodía que "Happy Birthday to You":
 
 *saeng-il chu-ka-ham-ni-da / sa-rang-ha-neun (nombre) / saeng-il chu-ka-ham-ni-da*. Entre amigos también se canta la versión informal **생일 축하해**, y luego todos aplauden. Lo normal es un pastel con velas, y muchas familias comen **sopa de algas (미역국, *miyeokguk*)** por la mañana el día del cumpleaños.
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="Hearts" loading="lazy" /><figcaption>Hearts. Ilustración: KChingu</figcaption></figure>
+
 ## Qué escribir en una tarjeta o comentario
 
 - **생일 축하해! 행복한 하루 보내!** (*haeng-bo-kan ha-ru bo-nae*): "¡Feliz cumpleaños! ¡Que tengas un día feliz!"

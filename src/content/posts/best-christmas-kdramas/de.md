@@ -25,6 +25,8 @@ Schnee, warme Decken, erste Lieben und lange Winterabende: Manche K-Dramas fühl
 **Ausgestrahlt:** tvN, Dezember 2019 – Februar 2020. Eine südkoreanische Erbin landet mit dem Gleitschirm in Nordkorea. Schweizer Berge, ein eingefrorenes Dorf und jede Menge Tränen.
 → [Drehorte von Crash Landing on You](/de/posts/crash-landing-on-you-filming-locations/) · [K-Drama-Drehorte in Europa](/de/posts/kdrama-filming-locations-europe/)
 
+<figure class="photo"><img src="/photos/art-film-reel.webp" alt="Drama time" loading="lazy" /><figcaption>Drama time. Illustration: KChingu</figcaption></figure>
+
 ## 4. Our Beloved Summer (그 해 우리는, 2021–2022)
 
 **Ausgestrahlt:** SBS, Dezember 2021 – Januar 2022. Trotz des Titels lief die Serie im Winter: Zwei Ex-Partner müssen zehn Jahre nach der Highschool gemeinsam eine Dokumentation drehen. Sanft, lustig und sehr gut zum Wiederschauen.

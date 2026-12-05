@@ -85,6 +85,8 @@ Así, **Mark** se convierte en 마 + 크 = **마크**, y **John** en **존**.
 
 Fíjate en que las mismas letras pueden sonar distinto: el *Paul* alemán es **파울**, el *Paul* inglés es **폴**. Sigue cómo dices **tú** tu nombre.
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Ilustración: KChingu</figcaption></figure>
+
 ## Preséntate
 **제 이름은 ___예요 / 이에요.** (*je ireumeun ___yeyo / ieyo*) = Mi nombre es ___.
 - Si tu nombre termina en **vocal** en hangul → **예요**: 엠마예요, 루카스예요 (스 termina en vocal).

@@ -35,6 +35,8 @@ pubDate: 2026-12-03T12:20:00Z
 ## 장르물 (jangneu-mul):スリラー、犯罪、復讐
 韓国で「ジャンルもの」と言えば、ダークな作品のこと。犯罪、復讐、ミステリーです。韓国のスリラーは、引き締まった作りの良さで有名です。**복수극** = 復讐ドラマ、たとえば **The Glory** 👉 [レビュー](/title/the-glory/) · [ロケ地](/ja/posts/the-glory-filming-locations/)
 
+<figure class="photo"><img src="/photos/art-film-reel.webp" alt="Drama time" loading="lazy" /><figcaption>Drama time. イラスト: KChingu</figcaption></figure>
+
 ## 법정물, 오피스물:法廷ドラマとオフィスドラマ
 弁護士、医師(**메디컬**)、会社や昇進の話に、たいていロマンスが添えられます。いちばん入りやすいのは **Extraordinary Attorney Woo** です 👉 [レビュー](/title/extraordinary-attorney-woo/)
 

@@ -29,6 +29,8 @@ Korea a világ egyik legkártyabarátabb országa. A koreaiak egy ₩2,000-os k�
 - A reptéren csak keveset válts az első napra.
 - Vigyél **tiszta, sértetlen euróbankjegyeket**; néhány helyen nem fogadják el a régi vagy szakadt bankjegyeket.
 
+<figure class="photo"><img src="/photos/art-subway-map.webp" alt="Getting around by subway" loading="lazy" /><figcaption>Getting around by subway. Illusztráció: KChingu</figcaption></figure>
+
 ## ATM-ek
 Keresd a **"Global ATM"** vagy "Foreign card" feliratú automatákat. Éjjel-nappali boltokban, metróállomásokon és bankokban találsz ilyet. A bankod is felszámolhat díjat, és az ATM is hozzátehet egyet, ezért inkább ritkábban vegyél fel nagyobb összeget.
 

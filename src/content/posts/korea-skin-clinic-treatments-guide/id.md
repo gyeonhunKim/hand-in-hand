@@ -45,6 +45,8 @@ Ulthera adalah perawatan lifting terkenal dengan focused ultrasound. Banyak oran
 - **Sebelum membayar:** bandingkan klinik berdasarkan **jumlah shot**, bukan harga yang dipajang, dan pastikan alatnya benar-benar Ulthera asli (minta lihat tip/kartrijnya).
 - **Alternatif yang lebih murah:** alat HIFU Korea seperti Shurink (슈링크) jauh lebih murah. Alatnya berbeda, jadi jangan berharap hasilnya persis sama.
 
+<figure class="photo"><img src="/photos/art-skincare-shelf.webp" alt="Skincare on a shelf" loading="lazy" /><figcaption>Skincare on a shelf. Ilustrasi: KChingu</figcaption></figure>
+
 ## Yang juga populer di Korea
 
 | Perawatan | Apa itu | Perkiraan harga |

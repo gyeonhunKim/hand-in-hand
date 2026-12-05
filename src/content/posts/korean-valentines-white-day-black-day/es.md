@@ -26,6 +26,8 @@ Tradicionalmente, **las mujeres regalan chocolate** a los hombres. Hoy todos reg
 ## 14 de abril: Black Day
 Los solteros que no recibieron nada los días 14 anteriores quedan y comen **짜장면** (*jjajangmyeon*), fideos de frijol negro. Mitad broma, mitad tradición de verdad. 🍜 Más comida coreana 👉 [Guía de comida de K-dramas](/es/posts/kdrama-food-guide/)
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="Hearts" loading="lazy" /><figcaption>Hearts. Ilustración: KChingu</figcaption></figure>
+
 ## El resto de los días 14 (solo por diversión)
 Poca gente los celebra, pero los verás en memes: en enero el **Diary Day**, en mayo el **Rose Day**, en junio el **Kiss Day**, en julio el **Silver Day**, en agosto el **Green Day**, en septiembre el **Photo Day**, en octubre el **Wine Day**, en noviembre el **Movie Day** y en diciembre el **Hug Day**.
 

@@ -18,6 +18,8 @@ pubDate: 2026-12-01T09:00:00Z
 - **기본 모음 10개**와 **이중모음 11개**
 - 글자가 모여 한 음절이 되는 원리: ㅎ + ㅏ + ㄴ = **한**
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="밥, 찌개, 반찬이 놓인 한국식 밥상" loading="lazy" /><figcaption>밥, 찌개, 반찬이 놓인 한국식 밥상. 일러스트: KChingu</figcaption></figure>
+
 ## 이렇게 활용하세요
 1. 모음부터 외워요. 선과 점으로만 되어 있어요.
 2. 그다음 자음을 하루에 몇 개씩.

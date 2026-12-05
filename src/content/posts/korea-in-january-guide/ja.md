@@ -30,6 +30,8 @@ sources:
 - リップクリームとしっとりタイプの保湿クリーム:空気がとても乾燥しています。[冬のスキンケアのコツ](/ja/posts/kbeauty-winter-skincare/)
 - **핫팩**(*hat paek*、カイロ)はどのコンビニでも買えて、安くてとても頼りになります
 
+<figure class="photo"><img src="/photos/art-calendar.webp" alt="A calendar" loading="lazy" /><figcaption>A calendar. イラスト: KChingu</figcaption></figure>
+
 ## 1月にしたいこと
 
 - **初日の出(1月1日):**韓国の人たちは、初日の出を見に東海岸や山、済州島の城山(ソンサン)へ出かけます。[ソウルの大みそか](/ja/posts/new-years-eve-in-seoul/)

@@ -28,6 +28,8 @@ Di pintu masuk ada meja untuk **pihak mempelai wanita** (신부측) dan **pihak 
 - **Jangan pakai warna putih** atau apa pun yang terlihat seperti busana pengantin.
 - Sebaiknya hindari pakaian yang sangat mencolok, terbuka, atau serba hitam seperti pakaian pemakaman.
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="Hearts" loading="lazy" /><figcaption>Hearts. Ilustrasi: KChingu</figcaption></figure>
+
 ## 4. Upacara
 
 Kebanyakan pernikahan diadakan di **gedung pernikahan** (웨딩홀) yang jadwalnya padat berurutan, jadi upacaranya singkat, sering sekitar **30 menit**: masuknya pengantin, ikrar, pidato, mungkin lagu dari teman (축가), dan membungkuk kepada orang tua. Beberapa pasangan juga mengadakan **pyebaek** (폐백) tradisional bersama keluarga setelahnya.

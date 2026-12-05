@@ -46,6 +46,8 @@ Itt szokott a legtöbb ember összezavarodni, ezért figyelj:
 
 Tehát koreai állampolgárként is, ha **Budapesten élsz**, nem igényelhetsz osztrák visszatérítést. A Koreából látogató családod igen.
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Illusztráció: KChingu</figcaption></figure>
+
 ## Hogyan működik a visszatérítés (EU-n kívüli látogatóknak)
 1. **Költs több mint 75 eurót blokkonként** egy boltban (egy blokkon több termék is lehet).
 2. Kérj a pénztárnál **Tax Free űrlapot**, és mutasd meg az **útleveledet**.

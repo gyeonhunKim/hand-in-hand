@@ -28,6 +28,8 @@ Wegen der Vorschriften zum Export detaillierter koreanischer Kartendaten bietet 
 - **Buchungen mit Reisepass:** Ausländische Nutzer können sich mit dem Reisepass verifizieren (ohne koreanische Handynummer), um bei einigen Restaurants und Diensten zu buchen und zu bezahlen (NAVER).
 - **Orte speichern:** Lege vor deiner Reise eine Liste an, damit dein Plan in einer App steckt.
 
+<figure class="photo"><img src="/photos/art-subway-map.webp" alt="Getting around by subway" loading="lazy" /><figcaption>Getting around by subway. Illustration: KChingu</figcaption></figure>
+
 ## Kakao Map (카카오맵): ein gutes Backup
 
 - Bei Koreanern sehr beliebt und genau, vor allem bei den **Bus-Ankunftszeiten in Echtzeit**.

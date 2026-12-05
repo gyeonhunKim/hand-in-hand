@@ -20,6 +20,8 @@ Por la mañana, los niños y los miembros más jóvenes de la familia se arrodil
 ## 세뱃돈 (sebaetdon): dinero de Año Nuevo
 Después de la reverencia, los mayores dan dinero en un sobre, normalmente con unas palabras de consejo (**덕담**, *deokdam*). Para los niños es el mejor día del año. Para los adultos, es cuando empiezas a *darlo* tú.
 
+<figure class="photo"><img src="/photos/art-calendar.webp" alt="A calendar" loading="lazy" /><figcaption>A calendar. Ilustración: KChingu</figcaption></figure>
+
 ## 차례 (charye): el rito ancestral
 Muchas familias preparan por la mañana una mesa de comida para los antepasados: tortitas de arroz, fruta, pescado y un montón de **전** (*jeon*, tortitas fritas en sartén). Pasar horas haciendo jeon es una tarea famosa de Seollal, y cada vez más familias lo simplifican o se lo saltan.
 

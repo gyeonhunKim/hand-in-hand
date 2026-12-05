@@ -29,6 +29,8 @@ words: [annyeong, annyeonghaseyo, chingu]
 - **또 봐**, **나중에 봐**, **내일 봐**
 - **조심히 가**, **바이바이**
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="말풍선" loading="lazy" /><figcaption>말풍선. 일러스트: KChingu</figcaption></figure>
+
 ## 전화 끊을 때
 
 **네, 들어가세요**, **끊을게요**. 친구끼리는 **응, 끊어**.

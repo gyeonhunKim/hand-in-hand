@@ -57,6 +57,8 @@ Egy utcával északabbra a **Cheonggyecheon** (청계천) patak párhuzamosan fu
 
 A keleti végen a **Dongdaemun Design Plaza** (DDP), amelyet Zaha Hadid tervezett, ezüst űrhajóra emlékeztet; ingyen körbejárhatod, és éjjel világít. A **Gwangjang piac** 10 perc sétára van északra az Euljiro 4-gától, bindaetteokért és yukhoéért. 👉 [Ikseon-dong és Jongno útikalauz](/hu/posts/ikseon-dong-seoul-guide/)
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Illusztráció: KChingu</figcaption></figure>
+
 ## Egyszerű esti program
 - **16:00:** Euljiro 4-ga → műhelysikátorok és Sewoon Sangga, amíg a boltok nyitva vannak.
 - **18:00:** vacsora egy régi tésztázóban vagy gukbap-étteremben, esetleg bindaetteok a Gwangjang piacon.

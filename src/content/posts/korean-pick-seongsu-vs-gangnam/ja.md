@@ -38,6 +38,8 @@ pubDate: 2026-12-03T12:20:00Z
 - **ソウルの森駅**(水仁・盆唐線)は、公園、SM、ソウルの森のカフェエリアに便利です。
 - 2つの駅は徒歩15〜20分。その道のりこそがこの街の魅力です。
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. イラスト: KChingu</figcaption></figure>
+
 ## 1日プラン
 1. **午前11時:** ソウルの森駅 → **ソウルの森**を散歩 → ファンならKWANGYAへ。
 2. **ランチ**はソウルの森側で。

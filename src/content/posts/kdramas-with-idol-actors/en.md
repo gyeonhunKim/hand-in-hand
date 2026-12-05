@@ -27,6 +27,8 @@ IU is one of Korea's biggest solo singers, and here she proves she's also a seri
 
 Two idol legends in a luxury-hotel romantic comedy: a cold hotel heir and an employee who never stops smiling. Pure **설렘** (*seollem*, butterflies). A big global hit.
 
+<figure class="photo"><img src="/photos/art-film-reel.webp" alt="Drama time" loading="lazy" /><figcaption>Drama time. Illustration: KChingu</figcaption></figure>
+
 ## <span class="num">3</span> True Beauty (여신강림, 2020–21)
 
 **Starring:** Cha Eun-woo (ASTRO)

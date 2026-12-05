@@ -32,6 +32,8 @@ In a May 2026 government survey, the employment rate for 15–29-year-olds fell 
 | **존버** | jon-beo | Hang in there no matter what. It contains a swear word, so only with close friends |
 | **쉬었음 청년** | swi-eot-sseum cheong-nyeon | A statistics term: young people who are neither working nor job hunting and answered "just rested." Common in news headlines |
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Illustration: KChingu</figcaption></figure>
+
 ## Example sentences
 
 - 요즘 **취준생**이라 **자소서**만 쓰고 있어. *I'm job hunting, so all I do is write cover letters.*

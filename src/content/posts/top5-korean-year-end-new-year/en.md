@@ -22,6 +22,8 @@ A party to "send off the year", with friends, coworkers or your old school group
 
 Literally "Please receive many blessings in the new year". The most important Korean phrase of January. With friends, the casual version is **새해 복 많이 받아!**
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Illustration: KChingu</figcaption></figure>
+
 ## <span class="num">4</span> 떡국 (tteokguk): New Year's rice cake soup
 
 Sliced rice cakes in a clear broth. Tradition says **one bowl makes you one year older**, so Korean kids joke about eating two bowls to grow up faster.

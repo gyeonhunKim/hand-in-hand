@@ -36,6 +36,8 @@ Bagi orang Korea, "pemandian air panas" berarti tempat mandi umum. Pemandian di 
 3. Berpindah-pindah antar kolam dengan suhu berbeda, **20–30 menit sekali**, dan minum air putih.
 4. Harga tergantung hari, jam, dan loker atau kabin. **Cek situs resminya**; pesan online paling mudah.
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Ilustrasi: KChingu</figcaption></figure>
+
 ## Tips lokal
 - **Széchenyi pada malam musim dingin** adalah yang terbaik: udara beku, air mengepul.
 - Sore akhir pekan ramai; **pagi hari kerja** lebih tenang.

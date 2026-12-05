@@ -70,6 +70,8 @@ Hungary has a **15% flat income tax**, plus **18.5% employee social security**. 
 - There are allowances, for example for under-25s, mothers under 30 and parents. Ask payroll.
 - A cut in the effective tax rate for minimum-wage earners from 2027 has been reported. Check the official announcement.
 
+<figure class="photo"><img src="/photos/kc-budapest-cafe-iced-coffee.webp" alt="Iced coffee in a Budapest café" loading="lazy" /><figcaption>Iced coffee in a Budapest café. Photo: KChingu</figcaption></figure>
+
 ## 3. Korean companies in Hungary
 
 Hungary is one of Europe's biggest hubs for Korean battery makers.

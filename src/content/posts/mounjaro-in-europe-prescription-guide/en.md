@@ -35,6 +35,8 @@ At this clinic, **no blood test, no prescription.** It checks that the medicine 
 ## 3. Buying it at the pharmacy
 You pay for the pen at a pharmacy with your prescription. Stock can run out, so call a few pharmacies near you. **Follow only your doctor's instructions on dose and injection**: copying methods from the internet can make the dose inaccurate.
 
+<figure class="photo"><img src="/photos/art-skincare-shelf.webp" alt="Skincare on a shelf" loading="lazy" /><figcaption>Skincare on a shelf. Illustration: KChingu</figcaption></figure>
+
 ## 4. What to avoid
 - **Online sellers, social-media sellers and "imports" without a prescription.** European regulators have warned about **fake pens** sold online. Buy only from a pharmacy.
 - Sharing someone else's prescription.

@@ -46,6 +46,8 @@ This is where most people get confused, so carefully:
 
 So yes, even as a Korean citizen, if you **live in Budapest**, you can't claim the Austrian refund. Your visiting family from Korea can.
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Illustration: KChingu</figcaption></figure>
+
 ## How the refund works (for non-EU visitors)
 1. **Spend more than €75 per receipt** in one shop (several items on one receipt are fine).
 2. Ask for a **Tax Free form** at the till and show your **passport**.

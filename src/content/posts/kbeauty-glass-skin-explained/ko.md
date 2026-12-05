@@ -16,6 +16,8 @@ pubDate: 2027-01-11T05:00:00Z
 
 <div class="kcorner">
 
+<figure class="photo"><img src="/photos/art-skincare-shelf.webp" alt="선반 위 스킨케어" loading="lazy" /><figcaption>선반 위 스킨케어. 일러스트: KChingu</figcaption></figure>
+
 외국인 친구에게 **광**만 알려 주면 물광, 꿀광, 윤광이 다 이해돼요.
 
 </div>

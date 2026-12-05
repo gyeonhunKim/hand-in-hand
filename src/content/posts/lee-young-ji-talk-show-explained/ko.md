@@ -39,6 +39,8 @@ sources:
 
 조회수 높은 회차와 제목 말장난 풀이는 👉 [차쥐뿔 조회수 TOP 7](/ko/posts/no-prepare-most-watched-episodes/)
 
+<figure class="photo"><img src="/photos/art-music-stage.webp" alt="음악방송 무대" loading="lazy" /><figcaption>음악방송 무대. 일러스트: KChingu</figcaption></figure>
+
 ## 2026년: 마지막 시즌과 작별
 - **2026년 4월**, 이영지가 구독자 **404만 명**에게 고맙다며 새 시즌을 예고하고 게스트 추천을 받았어요.
 - 마지막 시즌에는 **에스파 닝닝, 차준환, 박지훈, 아일릿 원희, 엔하이픈 정원, 신민아, 세븐틴 민규** 등이 나왔어요.

@@ -22,6 +22,8 @@ Buli, amellyel „elbúcsúztatjuk az évet” a barátokkal, a munkatársakkal 
 
 Szó szerint: „Fogadj sok áldást az új évben”. A január legfontosabb koreai mondata. Barátok között a laza változat: **새해 복 많이 받아!**
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Illusztráció: KChingu</figcaption></figure>
+
 ## <span class="num">4</span> 떡국 (tteokguk): újévi rizssüteményleves
 
 Szeletelt rizssütemény tiszta alaplében. A hagyomány szerint **egy tál leves egy évvel öregebbé tesz**, ezért a koreai gyerekek viccelődnek, hogy két tállal is megennének, hogy gyorsabban felnőjenek.

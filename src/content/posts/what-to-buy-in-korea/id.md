@@ -63,6 +63,8 @@ Tempat: **supermarket** mana saja (lebih murah daripada minimarket). 👉 [Camil
 
 **Insadong** adalah tempat untuk hadiah tradisional di Seoul: kertas hanji, keramik, teh, dan kuas kaligrafi, dengan **Ssamziegil** sebagai mal kerajinan berbentuk spiral.
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Ilustrasi: KChingu</figcaption></figure>
+
 ## Untuk penggemar K-pop
 - **Album** dengan photocard, di Korea sering ada kartu tambahan **pre-order benefit**. 👉 [Penjelasan photocard](/id/posts/kpop-photocard-guide/)
 - **Merchandise pop-up store** dan merch resmi. 👉 [Panduan belanja merch K-pop](/id/posts/kpop-merch-shopping-guide/)

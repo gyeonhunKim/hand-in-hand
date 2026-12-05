@@ -22,6 +22,8 @@ K-드라마를 세 편만 봐도 이 단어들을 천 번은 듣게 돼요. 자�
 
 > 아이고, 허리야.
 
+<figure class="photo"><img src="/photos/art-film-reel.webp" alt="드라마 보는 시간" loading="lazy" /><figcaption>드라마 보는 시간. 일러스트: KChingu</figcaption></figure>
+
 ## <span class="num">3</span> 어떡해 (eotteokae): 어떡해?!
 
 직역하면 "어떻게 해?"지만 실제로는 <b>"큰일 났다, 이제 어쩌지?!"</b>예요. 보통 머리를 감싸 쥐면서 말해요.

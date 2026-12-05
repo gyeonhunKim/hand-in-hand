@@ -29,6 +29,8 @@ Korea is one of the most **card-friendly** countries in the world. Koreans pay a
 - At the airport, change only a little for your first day.
 - Bring **clean, undamaged euro notes**; some places refuse old or torn notes.
 
+<figure class="photo"><img src="/photos/art-subway-map.webp" alt="Getting around by subway" loading="lazy" /><figcaption>Getting around by subway. Illustration: KChingu</figcaption></figure>
+
 ## ATMs
 Look for machines marked **"Global ATM"** or "Foreign card". They're in convenience stores, subway stations and banks. Your bank may charge a fee, and the ATM may add one too; take out larger amounts less often.
 

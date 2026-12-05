@@ -58,6 +58,8 @@ Koreanische Gerichtsnamen sind wie Lego: **Zutat + Zubereitungsart**. 🍲 Wenn 
 | 칼국수 | messergeschnittene Nudeln in Brühe |
 | 라면 | Instant-Ramyeon |
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. Illustration: KChingu</figcaption></figure>
+
 ## Echte Gerichte entschlüsseln
 - **김치찌개** = Kimchi + Eintopf → Kimchi-Eintopf.
 - **제육볶음** = Schwein + gebraten → scharf gebratenes Schweinefleisch, ein Klassiker zum Mittagessen.

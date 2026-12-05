@@ -34,6 +34,8 @@ K-드라마 속 음식은 그냥 음식이 아니에요. 🍜 라면 한 그릇�
 ## 6. 포장마차
 밤거리 주황 천막, 우동·어묵·소주, 그리고 모든 걸 바꾸는 대화. 고백과 싸움의 장소.
 
+<figure class="photo"><img src="/photos/kto-jeonju-bibimbap.webp" alt="전주비빔밥" loading="lazy" /><figcaption>전주비빔밥. 사진: 한국관광공사 / 디엔에이스튜디오 (공공누리 제1유형)</figcaption></figure>
+
 ## 7. 편의점 밥
 삼각김밥과 컵라면, 바깥 작은 테이블. "지친 청춘"과 "돈 없는 학생"의 장면.
 

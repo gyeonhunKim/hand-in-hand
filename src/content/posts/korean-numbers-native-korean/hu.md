@@ -41,6 +41,8 @@ A koreaiban két számrendszer van. Ez, a **tősgyökeres koreai**, az, amit a k
 
 Utána egyszerűen hozzáadod az egyest: **11** = 열하나 · **25** = 스물다섯 · **38** = 서른여덟.
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Illusztráció: KChingu</figcaption></figure>
+
 ## Az alakváltók: 1, 2, 3, 4 és 20
 A **számlálószavak** (például 개 a tárgyakhoz, 명 az emberekhez, 살 az életévekhez) előtt öt szám rövidebb alakot vesz fel:
 

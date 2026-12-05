@@ -47,6 +47,8 @@ Korean cafés are everywhere, and most have a kiosk or a counter. The pattern is
 
 Many cafés ask if you want a **receipt** (영수증 필요하세요? *yeongsujeung piryohaseyo?*). Answer **네** (yes) or **괜찮아요** (no thanks).
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. Illustration: KChingu</figcaption></figure>
+
 ## Korean drinks to try
 
 | Korean | Pronunciation | What it is |

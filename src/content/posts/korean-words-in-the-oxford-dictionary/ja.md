@@ -25,6 +25,8 @@ pubDate: 2026-12-01T04:20:00Z
 ## おもしろいポイント
 **skinship**と**fighting**は英語っぽく見えますが、実は韓国で作られた言葉(콩글리시/和製英語ならぬ「韓製英語」、Konglish)です。それが韓国語の意味のまま、英語に逆輸入されたのです。
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. イラスト: KChingu</figcaption></figure>
+
 ## 韓国人の友達に使ってみよう
 良いニュースを聞いたら**대박!**、試験の前には**파이팅!**と言ってみてください。きっとすぐに笑顔になりますよ。
 

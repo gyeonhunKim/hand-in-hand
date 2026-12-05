@@ -28,6 +28,8 @@ K-Beauty-Etiketten lieben einen Star-Inhaltsstoff. Hier erfährst du, was dahint
 - **미백** (*mibaek*): aufhellend
 - **주름 개선** (*jureum gaeseon*): Pflege gegen Falten
 
+<figure class="photo"><img src="/photos/art-skincare-shelf.webp" alt="Skincare on a shelf" loading="lazy" /><figcaption>Skincare on a shelf. Illustration: KChingu</figcaption></figure>
+
 ## Finde den passenden Inhaltsstoff für deine Haut
 
 | Dein Anliegen | Achte auf | Koreanisch auf dem Etikett |

@@ -23,6 +23,8 @@ In Korea gibt es die romantische Vorstellung: Wenn du den ersten Schnee mit jema
 ## 5. Die Verbindung aus der Kindheit
 Sie sind sich als Kinder begegnet und erinnern sich nicht. Natürlich.
 
+<figure class="photo"><img src="/photos/art-film-reel.webp" alt="Drama time" loading="lazy" /><figcaption>Drama time. Illustration: KChingu</figcaption></figure>
+
 ## 6. Der Lastwagen
 Ein Lastwagen taucht im schlimmsten Moment auf. Koreaner nennen das scherzhaft **트럭 엔딩**.
 

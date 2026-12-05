@@ -37,6 +37,8 @@ Desember di Budapest: jam 4 sore sudah gelap, dingin, dan seluruh kota bersinar.
 
 Minuman panas biasanya dikenai **uang jaminan gelas**: kembalikan gelasnya untuk mendapatkan uangmu kembali, atau simpan sebagai suvenir.
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Ilustrasi: KChingu</figcaption></figure>
+
 ## Tips dari warga lokal
 - **Hari kerja, jam 4–5 sore:** lihat lampu-lampu menyala sebelum keramaian datang.
 - Malam akhir pekan sejak pertengahan Desember penuh sesak.

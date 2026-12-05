@@ -37,6 +37,8 @@ sources:
 
 大きなグループの多くは**ファンクラブ会員**（有料）に先に販売します。人が少なく、いい席が取りやすい。会員は告知に書かれた**期限までに**入る必要があることが多いです。
 
+<figure class="photo"><img src="/photos/art-music-stage.webp" alt="A music show stage" loading="lazy" /><figcaption>A music show stage. イラスト: KChingu</figcaption></figure>
+
 ## ステップ4: チケッティング当日のコツ
 
 - 時間を自分の時間帯に正しく換算: KSTはUTC+9（日本と同じ）。

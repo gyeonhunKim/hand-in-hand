@@ -32,6 +32,8 @@ A few seconds face to face with your favourite idol, they sign your album and sa
 
 Some fans win with one album; some buy many and don't. Korean media have reported on how expensive the race can get (Korea Times). Video call and in-person draws are often **separate**: buying one doesn't enter you in the other.
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Illustration: KChingu</figcaption></figure>
+
 ## For international fans
 - Buy only from the **shop named in the official notice**; many accept overseas orders for video call events.
 - Check the **time zone** (KST), the **app**, the **name on your ID** and the **missed-call rules** before you pay.

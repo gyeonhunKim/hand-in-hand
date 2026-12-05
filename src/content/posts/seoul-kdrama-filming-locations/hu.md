@@ -40,6 +40,8 @@ A City Halltól az Euljiro 3-gáig egy megálló a 2-es vonalon, vagy 20 perc s�
 - **Dwaeji Ssal Super** (Songijeong-ro 32., Mapo-gu) és a **lépcsők** a Songijeong-ro 6-gilen, az **Ahyeon állomás** közelében: a Kim család környéke.
 - **A Jahamun-alagút lépcsői** (Buam-dong): a hosszú lépcsős lejtő az esőben. Rövid buszút a **Gyeongbokgung állomásról**. 👉 [Parasite forgatási helyszínek](/hu/posts/parasite-filming-locations/)
 
+<figure class="photo"><img src="/photos/kto-deoksugung-wall.webp" alt="Deoksugung stone-wall road" loading="lazy" /><figcaption>Deoksugung stone-wall road. Fotó: Korea Tourism Organization / 이범수 (KOGL 1. típus)</figcaption></figure>
+
 ## Squid Game: Ssangmun-dong
 Gi-hun környéke Szöul északi részén: a **Ssangmun állomás** (4. vonal), a sikátorok, a **Baegun Market** (a halbolt) és a Duksung Női Egyetem melletti kisbolt. A központtól kb. 40 perc: fél napot szánj rá. 👉 [Squid Game forgatási helyszínek](/hu/posts/squid-game-filming-locations/)
 

@@ -26,6 +26,8 @@ A **férfiak édességet adnak** cserébe. A kisboltok megtelnek hatalmas cukork
 ## Április 14.: Black Day
 Azok a szinglik, akik a 14-ei napokon semmit sem kaptak, összejönnek, és **짜장면** (*jjajangmyeon*), fekete babmártásos tésztát esznek. Fele vicc, fele valódi hagyomány. 🍜 Még több koreai étel 👉 [K-dráma ételkalauz](/hu/posts/kdrama-food-guide/)
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="Hearts" loading="lazy" /><figcaption>Hearts. Illusztráció: KChingu</figcaption></figure>
+
 ## A többi 14-e (csak a móka kedvéért)
 Kevesen ünneplik őket, de mémekben találkozhatsz velük: jan. **Diary Day** (Naplónap), máj. **Rose Day** (Rózsanap), jún. **Kiss Day** (Csóknap), júl. **Silver Day** (Ezüstnap), aug. **Green Day** (Zöldnap), szept. **Photo Day** (Fotónap), okt. **Wine Day** (Bornap), nov. **Movie Day** (Filmnap), dec. **Hug Day** (Ölelésnap).
 

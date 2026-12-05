@@ -70,6 +70,8 @@ Ungarn hat eine **Flat Tax von 15 %** auf das Einkommen, dazu **18,5 % Sozialver
 - Es gibt Freibeträge, zum Beispiel für unter 25-Jährige, Mütter unter 30 und Eltern. Frag bei der Lohnbuchhaltung nach.
 - Es wurde berichtet, dass der effektive Steuersatz für Mindestlohnbezieher ab 2027 gesenkt werden soll. Prüfe die offizielle Ankündigung.
 
+<figure class="photo"><img src="/photos/kc-budapest-cafe-iced-coffee.webp" alt="Iced coffee in a Budapest café" loading="lazy" /><figcaption>Iced coffee in a Budapest café. Foto: KChingu</figcaption></figure>
+
 ## 3. Koreanische Unternehmen in Ungarn
 
 Ungarn ist einer der größten Standorte Europas für koreanische Batteriehersteller.

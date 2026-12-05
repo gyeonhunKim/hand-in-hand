@@ -33,6 +33,8 @@ Another samgyetang classic, serving the dish **since 1960**, near City Hall. A g
 ### 6. Hadongkwan (하동관): gomtang
 A legendary **beef-bone soup** (곰탕) house in Myeongdong. Simple, clear, comforting and best in the morning or at lunch. They often close when the day's soup runs out.
 
+<figure class="photo"><img src="/photos/kto-gwangjang-market.webp" alt="Gwangjang Market" loading="lazy" /><figcaption>Gwangjang Market. Photo: Korea Tourism Organization / IR 스튜디오 (KOGL Type 1)</figcaption></figure>
+
 ## 🍗 Food streets where any place is good
 
 ### 7. The Dongdaemun dakhanmari alley (닭한마리 골목)

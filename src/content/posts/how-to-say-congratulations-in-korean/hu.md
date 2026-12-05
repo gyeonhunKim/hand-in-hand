@@ -60,6 +60,8 @@ Tegyél az igéhez **‑(으)ㄴ 거** végződést: **합격한 거 축하해!*
 
 A **전역 축하해요** az a mondat, amit a rajongók akkor írnak, amikor egy idol letölti a katonai szolgálatát.
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="Hearts" loading="lazy" /><figcaption>Hearts. Illusztráció: KChingu</figcaption></figure>
+
 ## Még nyomatékosabban
 - **진심으로 축하드립니다** (*jin-si-meu-ro chu-ka-deu-rim-ni-da*): őszintén gratulálok. Kártyákra és beszédekbe remek.
 - **정말 축하해!** / **너무 축하해!**: tényleg, nagyon örülök neked.

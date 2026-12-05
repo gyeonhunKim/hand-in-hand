@@ -27,6 +27,8 @@ words: [homecare, seukin]
 
 시작 전에 **"총 얼마예요?"** 물어보세요. 가게마다 많이 달라요.
 
+<figure class="photo"><img src="/photos/art-skincare-shelf.webp" alt="선반 위 스킨케어" loading="lazy" /><figcaption>선반 위 스킨케어. 일러스트: KChingu</figcaption></figure>
+
 ## 인기 스타일
 
 - 긴 머리: **레이어드컷**, **허쉬컷**

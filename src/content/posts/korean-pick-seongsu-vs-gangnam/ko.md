@@ -38,6 +38,8 @@ pubDate: 2026-12-03T12:20:00Z
 - **수인분당선 서울숲역** → 공원, SM
 - 두 역 사이 걸어서 15\~20분, 그 길이 바로 성수
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="여행 준비" loading="lazy" /><figcaption>여행 준비. 일러스트: KChingu</figcaption></figure>
+
 ## 하루 코스
 1. 11시 서울숲역 → 서울숲 → 광야
 2. 서울숲 쪽 점심

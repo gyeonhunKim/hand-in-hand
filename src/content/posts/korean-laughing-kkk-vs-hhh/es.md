@@ -23,6 +23,8 @@ Los coreanos escriben mucho solo con consonantes. 📱 Aquí tienes la guía rá
 > **A:** 인천… ㅠㅠ (Incheon… T_T)
 > **B:** ㄷㄷ (uf)
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Ilustración: KChingu</figcaption></figure>
+
 ## El resto
 | Texto | Viene de | Significado |
 |---|---|---|

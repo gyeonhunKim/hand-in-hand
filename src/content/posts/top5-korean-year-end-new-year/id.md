@@ -22,6 +22,8 @@ Pesta untuk "mengantar kepergian tahun", bersama teman, rekan kerja, atau kumpul
 
 Arti harfiahnya "Semoga kamu menerima banyak berkah di tahun yang baru". Ini frasa Korea terpenting di bulan Januari. Dengan teman, versi santainya adalah **새해 복 많이 받아!**
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Ilustrasi: KChingu</figcaption></figure>
+
 ## <span class="num">4</span> 떡국 (tteokguk): sup kue beras Tahun Baru
 
 Kue beras yang diiris tipis dalam kaldu bening. Menurut tradisi, **satu mangkuk membuatmu bertambah satu tahun usia**, jadi anak-anak Korea suka bercanda makan dua mangkuk supaya cepat dewasa.

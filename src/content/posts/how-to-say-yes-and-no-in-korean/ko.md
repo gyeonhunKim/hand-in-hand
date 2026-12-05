@@ -22,6 +22,8 @@ words: [eungeung, okei, molla]
 
 한국인은 듣고 있다는 뜻으로도 '네'를 해요. 꼭 동의한다는 뜻은 아니에요!
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="말풍선" loading="lazy" /><figcaption>말풍선. 일러스트: KChingu</figcaption></figure>
+
 ## 아니요
 
 | 한국어 | 뜻 |

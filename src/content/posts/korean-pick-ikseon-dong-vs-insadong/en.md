@@ -35,6 +35,8 @@ It's famous as Seoul's traditional street, and it's central. But today the main 
 ## How to get there
 **Jongno 3-ga Station** (Lines 1, 3, 5), **Exit 4**: cross the street and you're in the lanes in 2–3 minutes. It's a big station, so check the exit number on Naver Map.
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Illustration: KChingu</figcaption></figure>
+
 ## A half-day plan
 1. **Late morning:** **Changdeokgung** and its Secret Garden (guided tour, book ahead; closed Mondays) 👉 [Seoul palaces guide](/posts/seoul-palaces-guide/)
 2. **Lunch:** Ikseon-dong's alleys. Weekday lunch beats the weekend queues.

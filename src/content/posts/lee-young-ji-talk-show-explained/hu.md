@@ -36,6 +36,8 @@ Lee Young-ji első műsorát **"차린건 없지만"**-nak hívták („Nem kés
 - Nincs forgatókönyv-érzet, nincsenek szigorú kérdések: csak egy beszélgetés, ami oda megy, ahova akar.
 - Az új évad **2024 augusztusában** indult, első vendége a **BLACKPINK LISA**-ja volt, ideális epizód a kezdéshez.
 
+<figure class="photo"><img src="/photos/art-music-stage.webp" alt="A music show stage" loading="lazy" /><figcaption>A music show stage. Illusztráció: KChingu</figcaption></figure>
+
 ## 2026: az utolsó évad és a búcsú
 - **2026 áprilisában** Lee Young-ji új évadot jelentett be, megköszönte a csatorna **4,04 millió feliratkozójának**, és arra kérte a rajongókat, hogy javasoljanak vendégeket.
 - Az utolsó évad vendégei között volt **az aespa Ningningje, Cha Jun-hwan műkorcsolyázó, Park Ji-hoon, az ILLIT Wonheeje, az ENHYPEN Jungwonja, Shin Min-a színésznő és a SEVENTEEN Mingyuja**.

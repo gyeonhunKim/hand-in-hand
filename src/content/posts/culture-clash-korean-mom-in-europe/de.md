@@ -42,6 +42,8 @@ pubDate: 2026-12-01T10:59:00Z
 
 ---
 
+<figure class="photo"><img src="/photos/kc-hungary-white-cat-cosmos.webp" alt="A cat among cosmos flowers, Hungary" loading="lazy" /><figcaption>A cat among cosmos flowers, Hungary. Foto: KChingu</figcaption></figure>
+
 ## Szene 3: Das Restaurant
 
 **Mama:** *(nach 15 Minuten)* Warum kommt denn niemand? Wo ist die Klingel?

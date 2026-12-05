@@ -27,6 +27,8 @@ words: ["saengil", "miyeokguk", "dol", "saengil-cafe"]
 ## バースデーケーキとパーティー
 ろうそくを立てたケーキ、バースデーソング、そしてみんなでの夕食がよくあります。友達が主役の分を払うのが一般的で、主役が次の一杯をおごることもあります。**韓国の年齢** は、以前は誕生日ではなくお正月にみんな一斉に1歳増えていました。今のしくみはこちら 👉 [韓国の年齢をわかりやすく解説](/ja/posts/korean-age-explained/)
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="Hearts" loading="lazy" /><figcaption>Hearts. イラスト: KChingu</figcaption></figure>
+
 ## 「お誕生日おめでとう」の言い方
 
 | 韓国語 | 発音 | 使う相手 |

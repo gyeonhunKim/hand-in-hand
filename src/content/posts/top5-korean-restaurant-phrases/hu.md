@@ -24,6 +24,8 @@ Pontosan az anyukád nővére vagy húga, de a koreaiak melegen így szólítjá
 
 A köretek (**반찬**, *banchan*) általában ingyenesek, és újratölthetők. Csak kérj még.
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. Illusztráció: KChingu</figcaption></figure>
+
 ## <span class="num">3</span> 덜 맵게 해 주세요 (deol maepge hae juseyo): kérem, kevésbé csípősen
 
 Mentőöv. **덜** = kevésbé, **맵게** = csípősen. Ha egyáltalán nem szeretnél csípőset: **안 맵게 해 주세요** (*an maepge*).

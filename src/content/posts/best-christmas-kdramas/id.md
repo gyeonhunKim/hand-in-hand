@@ -25,6 +25,8 @@ Salju, selimut hangat, cinta pertama, dan malam musim dingin yang panjang: ada K
 **Tayang:** tvN, Desember 2019 – Februari 2020. Seorang pewaris dari Korea Selatan mendarat dengan paralayang di Korea Utara. Ada pegunungan Swiss, desa yang membeku, dan banyak air mata.
 → [Lokasi syuting Crash Landing on You](/id/posts/crash-landing-on-you-filming-locations/) · [Lokasi syuting K-drama di Eropa](/id/posts/kdrama-filming-locations-europe/)
 
+<figure class="photo"><img src="/photos/art-film-reel.webp" alt="Drama time" loading="lazy" /><figcaption>Drama time. Ilustrasi: KChingu</figcaption></figure>
+
 ## 4. Our Beloved Summer (그 해 우리는, 2021–2022)
 
 **Tayang:** SBS, Desember 2021 – Januari 2022. Meski judulnya "musim panas", drama ini tayang di musim dingin: dua mantan kekasih terpaksa membuat dokumenter bersama sepuluh tahun setelah SMA. Manis, lucu, dan enak ditonton berkali-kali.

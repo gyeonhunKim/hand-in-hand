@@ -60,6 +60,8 @@ Tambahkan **‑(으)ㄴ 거** pada kata kerja: **합격한 거 축하해!** (*ha
 
 **전역 축하해요** adalah kalimat yang ditulis fans saat seorang idol menyelesaikan wajib militer.
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="Hearts" loading="lazy" /><figcaption>Hearts. Ilustrasi: KChingu</figcaption></figure>
+
 ## Membuatnya lebih kuat
 - **진심으로 축하드립니다** (*jin-si-meu-ro chu-ka-deu-rim-ni-da*): saya mengucapkan selamat dengan tulus. Cocok untuk kartu dan pidato.
 - **정말 축하해!** / **너무 축하해!**: benar-benar ikut senang untukmu.

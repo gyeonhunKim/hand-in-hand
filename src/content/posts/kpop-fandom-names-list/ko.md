@@ -58,6 +58,8 @@ K-팝 그룹마다 소속사가 정한 **팬덤명**이 있고, 팬들은 팀 �
 
 팬덤명은 소속사가 발표해요. 추가되거나 바뀌기도 하니 헷갈리면 공식 채널을 확인하세요.
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="하트" loading="lazy" /><figcaption>하트. 일러스트: KChingu</figcaption></figure>
+
 ## 같이 쓰는 팬 용어
 
 - **최애**, **입덕**, **덕질**, **응원봉**

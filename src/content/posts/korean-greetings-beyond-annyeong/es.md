@@ -46,6 +46,8 @@ thumb: "안녕하세요 · 수고하셨습니다"
 - **감사합니다!** cuando pagas o te vas. Responde también **감사합니다**, o **수고하세요**.
 - 👉 Más para restaurantes: [Las 5 frases principales para restaurantes en coreano](/es/posts/top5-korean-restaurant-phrases/) · hoteles: [Frases en coreano para hoteles](/es/posts/korean-phrases-for-hotels/)
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Ilustración: KChingu</figcaption></figure>
+
 ## La reverencia
 Un pequeño **gesto con la cabeza o una leve reverencia** acompaña al 안녕하세요, sobre todo con personas mayores. Una reverencia más profunda es para momentos formales. No tienes que hacerlo perfecto; una sonrisa y un asentimiento ya se ven corteses.
 

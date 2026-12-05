@@ -41,6 +41,8 @@ Koreanisch hat zwei Zahlensysteme. Dieses hier, das **rein koreanische**, benutz
 
 Dann hängst du einfach an: **11** = 열하나 · **25** = 스물다섯 · **38** = 서른여덟.
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Illustration: KChingu</figcaption></figure>
+
 ## Die Gestaltwandler: 1, 2, 3, 4 und 20
 Vor einem **Zählwort** (wie 개 für Dinge, 명 für Personen, 살 für Lebensjahre) werden fünf Zahlen kürzer:
 

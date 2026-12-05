@@ -28,6 +28,8 @@ sources:
 
 10月は4か月連続で訪問者が200万人を超えました。韓国がどこも混んでいると感じるのはそのためです。
 
+<figure class="photo"><img src="/photos/art-subway-map.webp" alt="Getting around by subway" loading="lazy" /><figcaption>Getting around by subway. イラスト: KChingu</figcaption></figure>
+
 ## 旅行者にとっての変化
 
 ### 💳 支払いがもっと楽に

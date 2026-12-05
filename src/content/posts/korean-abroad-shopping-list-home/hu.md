@@ -19,6 +19,8 @@ A valódi kosaram 2. része, mielőtt visszarepülök Európába. Az 1. rész az
 - **Porfogó nyálkagél**: megtisztítja a billentyűzetet és az autó szellőzőrácsait. Furcsán megnyugtató.
 - **Bluetooth-os karaokemikrofon**: mert noraebang nélkül a koreai szomorú koreai. 🎤 👉 [Koreai noraebang szavak](/hu/posts/top5-noraebang-korean/)
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Illusztráció: KChingu</figcaption></figure>
+
 ## 📱 Kütyük
 - **MagSafe autós tartó** és **MagSafe telefontartó gyűrű** koreai márkáktól: jól megtervezettek, és Koreában sokkal olcsóbbak.
 

@@ -16,6 +16,8 @@ pubDate: 2027-01-11T05:00:00Z
 ## 윤광 (yungwang): soft glow
 A subtle, healthy sheen. Not shiny, just "healthy".
 
+<figure class="photo"><img src="/photos/art-skincare-shelf.webp" alt="Skincare on a shelf" loading="lazy" /><figcaption>Skincare on a shelf. Illustration: KChingu</figcaption></figure>
+
 ## 속광 (sokgwang): glow from inside
 "Inner glow": skin that looks bright because it's well-hydrated, not because of highlighter.
 

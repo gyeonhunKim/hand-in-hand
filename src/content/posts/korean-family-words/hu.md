@@ -25,6 +25,8 @@ Ki kicsoda egy koreai családban. Mentsd el a táblázatot, oszd meg a tanulócs
 
 A trükkös rész: **az idősebb testvérek megnevezése attól függ, hogy te magad fiú vagy lány vagy**. A lány a bátyját **오빠**nak, a fiú **형**nek hívja. A lány a nővérét **언니**nek, a fiú **누나**nak szólítja. A fiatalabb testvér mindenkinek **동생**. A koreaiak ezeket a szavakat a közeli barátaikra is használják, nemcsak a családtagokra!
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Illusztráció: KChingu</figcaption></figure>
+
 ## Családtagot jelentő szavak a családon kívül
 A koreaiak a közeli barátaikat **언니, 오빠, 누나, 형**néven szólítják, sőt idegeneket is: egy étteremben dolgozó idősebb nő **이모** (*imo*, nénike), egy idősebb férfi **삼촌** (*samchon*, bácsi). Ha egy kis étteremben azt kiáltod, hogy **이모, 여기요!**, úgy hangzol, mint egy helyi. 👉 [az oppa, unnie és ssi magyarázata](/hu/posts/korean-honorifics-oppa-unnie-ssi/) · [éttermi kifejezések](/hu/posts/top5-korean-restaurant-phrases/)
 

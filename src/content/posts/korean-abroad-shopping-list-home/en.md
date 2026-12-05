@@ -19,6 +19,8 @@ Episode 2 of my real cart before flying back to Europe. Food was episode 1; this
 - **Dust-cleaning slime gel**: cleans keyboards and car vents. Weirdly satisfying.
 - **A Bluetooth karaoke mic**: because a Korean without noraebang is a sad Korean. 🎤 👉 [Korean noraebang words](/posts/top5-noraebang-korean/)
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Illustration: KChingu</figcaption></figure>
+
 ## 📱 Gadgets
 - **MagSafe car mount** and **MagSafe phone grip** from Korean brands: well designed and much cheaper in Korea.
 

@@ -35,6 +35,8 @@ pubDate: 2026-12-06T05:20:00Z
 
 ---
 
+<figure class="photo"><img src="/photos/kc-czech-beer-mug.webp" alt="체코 맥주" loading="lazy" /><figcaption>체코 맥주. 사진: KChingu</figcaption></figure>
+
 ## 3장: 첫 잔
 
 **박 팀장님:** 클라라 씨, 한잔 받아!

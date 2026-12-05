@@ -39,6 +39,8 @@ pubDate: 2026-12-03T12:20:00Z
 
 アジア人はみんな中国人だと思い込むのは**無知**です。腹は立ちますが、ひと言で解決することも多いです。一方、「Ching chang chong」やつり目のジェスチャーは**わざと**やっています。
 
+<figure class="photo"><img src="/photos/kc-rome-street-corner.webp" alt="A street corner in Rome" loading="lazy" /><figcaption>A street corner in Rome. 写真: KChingu</figcaption></figure>
+
 ## どう対応する?
 - **まず安全第一。** グループや、お酒を飲んでいる人たちなら、**相手にせず立ち去りましょう。** 言い負かしても何も得られません。
 - **1人の場合、子ども、単なる無知の場合:** 短く訂正すれば十分です。「I'm Korean.」や「That's not nice.」で足ります。

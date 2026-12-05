@@ -22,6 +22,8 @@ Bárkire mondhatod: menő ruhára, nagyszerű táncra, bátor döntésre, gyöny
 ## <span class="num">4</span> 귀여워요 (gwiyeowoyo): aranyos
 Babákra, házi kedvencekre, idolokra, a barátodra, ha éppen aegyót csinál 👉 [aegyo kifejezések](/hu/posts/top5-korean-aegyo-phrases/)
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="Hearts" loading="lazy" /><figcaption>Hearts. Illusztráció: KChingu</figcaption></figure>
+
 ## <span class="num">5</span> 최고예요 (choegoyeyo): te vagy a legjobb
 Vagy egyszerűen **최고!** felfelé mutató hüvelykujjal 👍. Remek az étterem tulajdonosának, aki ingyen adott köretet.
 

@@ -36,6 +36,8 @@ Egy album gyakran **több verzióban** jelenik meg (más borító, fotókönyv v
 - **포카 교환** koncertek és pop-up események környékén zajló találkozókon, valamint online az X-en (Twitteren) történik. Használd a csapat hivatalos hashtagjeit, és mielőtt bármit elküldenél, nézd meg a másik fél előéletét.
 - A ritka kártyák viszonteladáskor nagyon drágák lehetnek. **Vigyázz a hamisítványokra**: hasonlítsd össze a nyomatot, a hátoldalt és a méretet ismert eredetiekkel.
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Illusztráció: KChingu</figcaption></figure>
+
 ## Védd a kártyáidat
 - **Penny sleeve** (belső tok) + **toploader** (kemény tok) a kedvencekhez.
 - **Binder** kártyazsebekkel a gyűjteményednek; sokan díszítik a borítóját.

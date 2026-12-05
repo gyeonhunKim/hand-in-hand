@@ -26,6 +26,8 @@ Dari **오케이** (okei). Kalau mau lebih semangat, diulang: **ㅇㅋㅇㅋ**.
 
 Dari **리얼** (rieol), "real". Pakai untuk setuju banget: kalau seseorang bilang drama ini yang terbaik tahun ini, kamu balas **ㄹㅇ** = "bener banget".
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Ilustrasi: KChingu</figcaption></figure>
+
 ## <span class="num">4</span> ㄱㅅ: makasih
 
 Dari **감사** (gamsa), "terima kasih". Hanya untuk situasi santai. Dengan orang yang lebih tua atau atasanmu, ketik lengkap **감사합니다**.

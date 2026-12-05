@@ -42,6 +42,8 @@ La tarjeta en sí cuesta unos pocos miles de wones y no es reembolsable. Lo más
 ## La regla de transbordo que te ahorra dinero
 Si pasas la tarjeta al bajar y cambias a otro autobús o al metro dentro de **30 minutos** (**1 hora** a última hora de la noche, de 9 p. m. a 7 a. m.), el siguiente viaje es **gratis o con descuento**, hasta cuatro transbordos. Solo funciona si **pasaste la tarjeta al bajar**. Volver a tomar el mismo número de autobús no cuenta.
 
+<figure class="photo"><img src="/photos/art-subway-map.webp" alt="Getting around by subway" loading="lazy" /><figcaption>Getting around by subway. Ilustración: KChingu</figcaption></figure>
+
 ## Entre ciudades
 
 | Ruta | Mejor opción | Tiempo (aprox.) |

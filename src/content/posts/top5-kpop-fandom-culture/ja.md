@@ -50,6 +50,8 @@ K-popのファンダムは、ただ音楽を聴くだけではありません。
 
 覚え方やライブへの持ち物はこちら:[初めてのK-popコンサートガイド](/ja/posts/kpop-concert-etiquette-fanchant/)
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="Hearts" loading="lazy" /><figcaption>Hearts. イラスト: KChingu</figcaption></figure>
+
 ## <span class="num">4</span> 포카 (poka):フォトカード
 
 **포토카드**(*photo card*)の略で、メンバーの写真が入った小さなカードです。通常はアルバムにランダムで入っているほか、予約特典やコンサート、イベントの特別なものもあります。

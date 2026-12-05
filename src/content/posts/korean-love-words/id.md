@@ -25,6 +25,8 @@ Untuk gebetanmu, pasanganmu, bias-mu. Simpan bagan ini, bagikan ke teman belajar
 
 Pasangan Korea merayakan **100 hari** (백일), **200 hari**, bahkan punya "hari cinta" setiap tanggal 14 tiap bulan. Ucapkan **보고 싶어** (aku kangen kamu) dan pasangan Korea mana pun pasti luluh.
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="Hearts" loading="lazy" /><figcaption>Hearts. Ilustrasi: KChingu</figcaption></figure>
+
 **Bagan ini dalam bahasa lain:** [Español](/infographics/es/korean-love-words.png) · [Português](/infographics/pt/korean-love-words.png) · [Français](/infographics/fr/korean-love-words.png) · [Deutsch](/infographics/de/korean-love-words.png) · [Magyar](/infographics/hu/korean-love-words.png) · [Bahasa Indonesia](/infographics/id/korean-love-words.png)
 
 <div class="kcorner">

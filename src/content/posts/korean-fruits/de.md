@@ -25,6 +25,8 @@ Süße Wörter für süße Chingus. Speichere dir die Übersicht, teile sie mit 
 
 **배** (*bae*) bedeutet *Birne*, aber auch *Bauch* und *Schiff*! Und **귤** (Mandarinen von Jeju) ist der klassische koreanische Winter-Snack: eine Kiste davon neben einer Decke ist pures Glück.
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. Illustration: KChingu</figcaption></figure>
+
 **Diese Übersicht in anderen Sprachen:** [Español](/infographics/es/korean-fruits.png) · [Português](/infographics/pt/korean-fruits.png) · [Français](/infographics/fr/korean-fruits.png) · [Deutsch](/infographics/de/korean-fruits.png) · [Magyar](/infographics/hu/korean-fruits.png) · [Bahasa Indonesia](/infographics/id/korean-fruits.png)
 
 <div class="kcorner">

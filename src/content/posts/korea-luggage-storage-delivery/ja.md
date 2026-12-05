@@ -27,6 +27,8 @@ sources:
 
 ソウルメトロは、一部の地下鉄駅でスタッフ常駐の**T-Luggage**を運営しています。駅と仁川・金浦空港の間で当日配送も利用できます（1～9号線のみ、重量制限あり）。明洞、弘大（ホンデ）、ソウル駅周辺には民間の荷物預かり店もあり、ロッカーが満杯のときに便利です。
 
+<figure class="photo"><img src="/photos/art-subway-map.webp" alt="Getting around by subway" loading="lazy" /><figcaption>Getting around by subway. イラスト: KChingu</figcaption></figure>
+
 ## 4. 空港の荷物預かり
 
 **仁川空港**には、ターミナル内にスタッフ常駐の荷物預かり所があります。乗り継ぎ時間が長いときや、夜の便の前にソウルで1日過ごすときに便利です。場所と営業時間は[仁川空港の公式ページ](https://airport.kr/ap_en/1511/subview.do)をご覧ください。

@@ -18,6 +18,8 @@ Aprender a leer coreano empieza aquí. He hecho una **tabla de Hangul de una sol
 - **10 vocales básicas** y **11 vocales compuestas**
 - Cómo se forma una sílaba con las letras: ㅎ + ㅏ + ㄴ = **한**
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. Ilustración: KChingu</figcaption></figure>
+
 ## Cómo usarla
 1. Aprende primero las vocales: son solo líneas y puntos.
 2. Después las consonantes, unas cuantas al día.

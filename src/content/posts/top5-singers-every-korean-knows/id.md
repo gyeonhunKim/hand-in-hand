@@ -23,6 +23,8 @@ Pada 2020 ia memenangi acara audisi TV untuk **트로트** (trot, genre pop klas
 
 Suara selembut beludru yang sudah mewarnai balada Korea selama dua dekade. Lagu ini berasal dari drama *My Love from the Star*, jadi mungkin kamu sudah pernah mendengarnya.
 
+<figure class="photo"><img src="/photos/art-music-stage.webp" alt="A music show stage" loading="lazy" /><figcaption>A music show stage. Ilustrasi: KChingu</figcaption></figure>
+
 ## <span class="num">3</span> Kim Kwang-seok (김광석): sang legenda
 
 **Mulai dari:** 「서른 즈음에」 (*Around Thirty*, 1994)

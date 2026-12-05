@@ -33,6 +33,8 @@ pubDate: 2026-12-03T12:20:00Z
 
 장면을 찍은 곳도 가 보라고 하세요 👉 [도깨비 촬영지](/ko/posts/goblin-filming-locations/) · [사랑의 불시착](/ko/posts/crash-landing-on-you-filming-locations/) · [갯마을 차차차](/ko/posts/hometown-cha-cha-cha-filming-locations/) · [눈물의 여왕](/ko/posts/queen-of-tears-filming-locations/) · [선재 업고 튀어](/ko/posts/lovely-runner-filming-locations/)
 
+<figure class="photo"><img src="/photos/art-music-stage.webp" alt="음악방송 무대" loading="lazy" /><figcaption>음악방송 무대. 일러스트: KChingu</figcaption></figure>
+
 ## 제목에 자주 나오는 단어
 | 한국어 | 뜻 |
 |---|---|

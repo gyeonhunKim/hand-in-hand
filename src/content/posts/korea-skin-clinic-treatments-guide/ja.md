@@ -45,6 +45,8 @@ LDMは熱ではなく振動を使う超音波施術です。韓国のクリニ�
 - **支払う前に:** 表示価格ではなく**ショット数**でクリニックを比べ、本物のウルセラか確認を（チップ・カートリッジを見せてもらう）。
 - **安い仲間:** シュリンク（슈링크）など韓国製HIFU機器はずっと安いです。別の機器なので、同じ結果は期待しないで。
 
+<figure class="photo"><img src="/photos/art-skincare-shelf.webp" alt="Skincare on a shelf" loading="lazy" /><figcaption>Skincare on a shelf. イラスト: KChingu</figcaption></figure>
+
 ## 韓国でほかに人気の施術
 
 | 施術 | 内容 | 料金目安 |

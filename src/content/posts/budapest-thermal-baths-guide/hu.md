@@ -36,6 +36,8 @@ A koreaiaknak a "hot spring" egy közösségi fürdőházat (bathhouse) jelent. 
 3. Válts a különböző hőmérsékletű medencék között, **egyszerre 20–30 percet**, és igyál vizet.
 4. Az árak a naptól, időponttól és attól függnek, hogy szekrényt vagy kabint választasz. **Nézd meg a hivatalos oldalt**; online foglalni a legegyszerűbb.
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Illusztráció: KChingu</figcaption></figure>
+
 ## Helyi tippek
 - **A Széchenyi egy téli estén** a legjobb: fagyos levegő, gőzölgő víz.
 - A hétvégi délutánok zsúfoltak; a **hétköznap reggelek** nyugodtak.

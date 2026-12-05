@@ -20,6 +20,8 @@ A consultant holds dozens of coloured fabric swatches (**드레이프**) under y
 
 Most studios divide each season further (for example "spring light" or "winter bright").
 
+<figure class="photo"><img src="/photos/art-skincare-shelf.webp" alt="Skincare on a shelf" loading="lazy" /><figcaption>Skincare on a shelf. Illustration: KChingu</figcaption></figure>
+
 ## How a session usually works
 1. You arrive **without makeup** (or remove it there).
 2. Fabric draping: warm vs cool, then light vs deep, bright vs muted.

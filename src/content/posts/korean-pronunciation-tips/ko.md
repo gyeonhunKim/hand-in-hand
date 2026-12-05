@@ -30,6 +30,8 @@ pubDate: 2026-12-03T11:51:00Z
 
 입 앞에 손을 대 보면 격음은 바람이 느껴져요.
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="공책을 펼친 공부 책상" loading="lazy" /><figcaption>공책을 펼친 공부 책상. 일러스트: KChingu</figcaption></figure>
+
 ## 5. ㄹ
 모음 사이에선 가볍게 튕기는 소리(사랑), 끝에선 l(말), ㄹㄹ은 또렷한 l(빨리).
 

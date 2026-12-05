@@ -33,6 +33,8 @@ Otro clásico del samgyetang, que sirve este plato **desde 1960**, cerca del Ayu
 ### 6. Hadongkwan (하동관): gomtang
 Un legendario local de **sopa de huesos de res** (곰탕) en Myeongdong. Sencilla, clara, reconfortante y mejor por la mañana o a mediodía. A menudo cierran cuando se acaba la sopa del día.
 
+<figure class="photo"><img src="/photos/kto-gwangjang-market.webp" alt="Gwangjang Market" loading="lazy" /><figcaption>Gwangjang Market. Foto: Korea Tourism Organization / IR 스튜디오 (KOGL Tipo 1)</figcaption></figure>
+
 ## 🍗 Calles de comida donde cualquier sitio es bueno
 
 ### 7. El callejón de dakhanmari de Dongdaemun (닭한마리 골목)

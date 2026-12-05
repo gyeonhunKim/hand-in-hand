@@ -30,6 +30,8 @@ Eine koreanische **약국** (*yakguk*, Apotheke) erkennst du am grünen Kreuz, u
 - **Convenience Stores** verkaufen ein kleines Sortiment an einfachen Medikamenten (Schmerzmittel, Verdauungsmittel, Pflaster).
 - Spät am Abend suchst du nach Apotheken mit einem Schild **„공공심야약국“** (Nachtapotheke), oder du gehst bei etwas Ernstem in die Notaufnahme eines Krankenhauses.
 
+<figure class="photo"><img src="/photos/art-skincare-shelf.webp" alt="Skincare on a shelf" loading="lazy" /><figcaption>Skincare on a shelf. Illustration: KChingu</figcaption></figure>
+
 ## Was du je nach Situation kaufst
 
 | Situation | Frag nach | Koreanisch |

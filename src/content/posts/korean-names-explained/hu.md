@@ -31,6 +31,8 @@ A családok régen a testvéreknek és unokatestvéreknek közös **nemzedék-sz
 ## Népszerű nevek most
 A nevek jönnek-mennek a divattal. A mostanában született babák között gyakran találkozol a fiúknál **서준, 하준, 도윤**, a lányoknál **서아, 하윤, 지안** nevekkel. Az idősebb generációk nevei például **영희** és **철수**, a régi koreai tankönyvek „Mari és Jani”-ja.
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Illusztráció: KChingu</figcaption></figure>
+
 ## Hogyan szólítsd meg az embereket
 - **Teljes név + 씨** (*-ssi*): **김민준 씨**, vagy ha már ismeritek egymást, keresztnév + 씨 (**민준 씨**). Soha ne használj **családnév + 씨** alakot egyedül (**김 씨**), mert udvariatlanul hangzik.
 - A **titulusok** végzik a munka nagy részét: **선생님** (tanár, sok felnőttnél udvarias megszólítás is), **사장님** (főnök, boltos), **팀장님** (csapatvezető). A koreaiak gyakran mondják azt, hogy „Kim 팀장님”, név helyett.

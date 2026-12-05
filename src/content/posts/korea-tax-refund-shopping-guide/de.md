@@ -35,6 +35,8 @@ Bei anderen Tax-Free-Geschäften bekommst du einen **Beleg / Erstattungsschein**
 
 Halte deine Einkäufe **unbenutzt und griffbereit**, falls der Zoll sie sehen möchte.
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Illustration: KChingu</figcaption></figure>
+
 ## Tipps
 
 - **Mindestbetrag ₩15,000 pro Beleg** (VisitKorea): Kaufe also lieber alles zusammen in einem Geschäft, statt viele kleine Belege zu sammeln.

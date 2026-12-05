@@ -26,6 +26,8 @@ The easiest Korean vocabulary list? **Song titles.** You'll hear them a hundred 
 **신호등 = traffic light.** About being in your early twenties and not knowing whether to stop or go. Super useful word when giving directions, too.
 👉 [Find it on YouTube](https://www.youtube.com/results?search_query=%EC%9D%B4%EB%AC%B4%EC%A7%84+%EC%8B%A0%ED%98%B8%EB%93%B1)
 
+<figure class="photo"><img src="/photos/art-music-stage.webp" alt="A music show stage" loading="lazy" /><figcaption>A music show stage. Illustration: KChingu</figcaption></figure>
+
 ## <span class="num">4</span> DAY6: 한 페이지가 될 수 있게 (han peijiga doel su itge), "Time of Our Life" (2019)
 
 **페이지 = page, 한 = one.** "So that we can become one page (of each other's story)". Fun fact: this song climbed back up Korean charts years after release.

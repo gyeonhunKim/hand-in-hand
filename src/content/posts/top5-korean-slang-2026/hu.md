@@ -41,6 +41,8 @@ Nagyon laza "kösz", a japán *azasu* szlengből kölcsönözve (az *arigatou go
 
 ⚠️ Csak barátoknak. Ha a főnöködnek vagy egy idősebbnek mondod, hogy 아자스, az nagy melléfogás lenne. Helyette használd a **감사합니다 (gamsahamnida)** kifejezést.
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Illusztráció: KChingu</figcaption></figure>
+
 ## <span class="num">4</span> 킹받네 (kingbanne): nagyon idegesítő
 
 **King** + **열받다** (felhúzni magát) = király szintű bosszúság. De vigyorogva mondják, nem igazi haragból. Tökéletes, ha a barátod ugrat, vagy a játékod a legrosszabb pillanatban akad meg.

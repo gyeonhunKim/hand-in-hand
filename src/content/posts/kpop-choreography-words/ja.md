@@ -35,6 +35,8 @@ K-POPは音楽と同じくらいダンスが大事。💃 ファンがコメン�
 ## 안무 연습 영상: ダンス練習動画
 カムバック後に公開される、私服で鏡の前、すべての動きが見える動画。ファンはコマ送りで研究します。
 
+<figure class="photo"><img src="/photos/art-music-stage.webp" alt="A music show stage" loading="lazy" /><figcaption>A music show stage. イラスト: KChingu</figcaption></figure>
+
 ## 직캠（チッケム）: 直カム
 1人のメンバーだけを撮った映像で、音楽番組の公式のものやコンサートでファンが撮ったものがあります。公式MVより再生される直カムもあり、一夜にしてメンバーをスターにすることも。音楽番組の用語をもっと 👉 [韓国の音楽番組をわかりやすく](/ja/posts/korean-music-shows-explained/)
 

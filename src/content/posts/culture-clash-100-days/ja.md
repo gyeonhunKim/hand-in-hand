@@ -47,6 +47,8 @@ words: ["baegil", "keopeultem", "bogo-sipeo", "ikssip"]
 
 ---
 
+<figure class="photo"><img src="/photos/kc-heart-pothole.webp" alt="A heart-shaped puddle on the road" loading="lazy" /><figcaption>A heart-shaped puddle on the road. 写真: KChingu</figcaption></figure>
+
 ## シーン3:既読スルー
 
 *(Máté はサッカー中。スマホは2時間ずっとバッグの中です。)*

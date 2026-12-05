@@ -49,6 +49,8 @@ Kleine Boutiquen, Vintage-Läden und junge Streetwear. Gut für etwas, das du zu
 - **„Free Size“** (프리사이즈) bedeutet eine Einheitsgröße, meist klein bis mittel.
 - Die meisten großen Läden haben Umkleiden; in kleinen Straßenshops darf man Oberteile oft nicht anprobieren. Frag: **„입어 봐도 돼요?“** (*ibeo bwado dwaeyo?*, Kann ich es anprobieren?)
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Illustration: KChingu</figcaption></figure>
+
 ## Geld sparen: Tax Refund
 Ausländische Besucher können sich bei teilnehmenden Geschäften die Mehrwertsteuer zurückholen, wenn sie **₩15.000 oder mehr in einem Geschäft** ausgeben; viele große Läden erstatten sofort an der Kasse gegen Vorlage deines Reisepasses. Die Regeln ändern sich, also informiere dich vor dem Einkauf. 👉 [Guide zur Steuerrückerstattung in Korea](/de/posts/korea-tax-refund-shopping-guide/)
 

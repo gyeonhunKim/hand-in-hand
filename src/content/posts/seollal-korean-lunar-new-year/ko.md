@@ -19,6 +19,8 @@ pubDate: 2026-12-03T11:52:00Z
 ## 차례
 조상께 음식을 올리는 상. **전** 부치기는 유명한 명절 노동이고, 요즘은 간소화하거나 생략하는 집도 많아요.
 
+<figure class="photo"><img src="/photos/art-calendar.webp" alt="달력" loading="lazy" /><figcaption>달력. 일러스트: KChingu</figcaption></figure>
+
 ## 놀이와 옷
 **윷놀이**, **설빔**(명절 새 옷), 연날리기, 제기차기.
 

@@ -42,6 +42,8 @@ K-드라마에선 화해(그리고 이별) 전에 꼭 나오는 **미안해**.
 | 죄송한데, 사진 좀 찍어 주실 수 있어요? | Could you take a photo? |
 | 죄송한데, 이거 어디예요? | Where is this? |
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="말풍선" loading="lazy" /><figcaption>말풍선. 일러스트: KChingu</figcaption></figure>
+
 ## 한국 사람의 대답
 **괜찮아요**, **아니에요**, 친구끼리 **괜찮아\~**, **됐어**.
 

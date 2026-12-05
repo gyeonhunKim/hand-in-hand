@@ -37,6 +37,8 @@ pubDate: 2026-12-03T12:20:00Z
 - **3호선 경복궁역 2번(또는 3번) 출구** → 자하문로
 - 꼭대기까지 마을버스 **종로09**로 수성동계곡, 걸어서 20분
 
+<figure class="photo"><img src="/photos/kto-bukchon-roofs.webp" alt="북촌한옥마을" loading="lazy" /><figcaption>북촌한옥마을. 사진: 한국관광공사 / 김창수 (공공누리 제1유형)</figcaption></figure>
+
 ## 하루 코스
 1. 오전 경복궁(화요일 휴궁, 한복 무료), 광화문 수문장 교대식(보통 10시, 14시) 👉 [서울 궁궐](/ko/posts/seoul-palaces-guide/) · [한복 가이드](/ko/posts/hanbok-guide/)
 2. 점심 서쪽 문으로 나가 통인시장 도시락, 또는 역 근처 삼계탕

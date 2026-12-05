@@ -66,6 +66,8 @@ Las entradas a los palacios llevan unos 20 años en unos pocos miles de wones y 
 
 👉 La ruta en la que se basa: [7 días en Corea: Seúl, Gyeongju y Busan](/es/posts/korea-7-day-itinerary/)
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Ilustración: KChingu</figcaption></figure>
+
 ## En qué se va el dinero
 - **Hoteles**: en Seúl los precios se disparan en fines de semana, festivos y durante los grandes conciertos. Reserva con tiempo y busca a una o dos paradas de metro de Myeongdong o Hongdae. 👉 [Dónde alojarse en Seúl](/es/posts/where-to-stay-in-seoul/)
 - **Comida**: es barata si comes como los coreanos; se acumula si cada noche hay barbacoa, marisco y bebidas.

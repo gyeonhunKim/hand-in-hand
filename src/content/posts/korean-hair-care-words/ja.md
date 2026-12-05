@@ -22,6 +22,8 @@ K-beautyはスキンケアだけではありません。韓国のヘアケアは
 - **레이어드컷**:レイヤーカット
 - **댄디컷** (*daendi-keot*):韓国ドラマの定番メンズカット
 
+<figure class="photo"><img src="/photos/art-skincare-shelf.webp" alt="Skincare on a shelf" loading="lazy" /><figcaption>Skincare on a shelf. イラスト: KChingu</figcaption></figure>
+
 ## 美容室で使う韓国語
 | 韓国語 | 意味 |
 |---|---|

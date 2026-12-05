@@ -31,6 +31,8 @@ Deine Freunde zu Hause werden fragen: „Was hast du mir mitgebracht?“ Hier is
 ## Zoll (EU)
 Verpackte Snacks, Nudeln (ohne Fleisch), Seetang und Tee sind in Ordnung. **Produkte mit Fleisch oder Milch** (manche Ramyeon-Suppenpäckchen, Milchbonbons) können bei der Einreise in die EU eingeschränkt sein. Informiere dich vor dem Packen.
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. Illustration: KChingu</figcaption></figure>
+
 ## Geschenk-Kombis, die immer funktionieren
 
 - **Fürs Büro**: eine große Box **Choco Pie** oder **Pepero**-Multipacks. Lässt sich leicht teilen und übersteht die Reise gut.

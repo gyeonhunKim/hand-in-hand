@@ -25,6 +25,8 @@ Koreai utazást tervezel? Az ünnepnapok fontosak: **Szollal** (Seollal) és **C
 ## Utazási tipp
 Szollal és Csuszok körül a vonatok és buszok teljesen megtelnek, és néhány bolt meg étterem zárva tart. Szöul (Seoul) viszont ilyenkor csendes és kellemes.
 
+<figure class="photo"><img src="/photos/art-calendar.webp" alt="A calendar" loading="lazy" /><figcaption>A calendar. Illusztráció: KChingu</figcaption></figure>
+
 <div class="kcorner">
 
 **명절** (*myeongjeol*) = hagyományos ünnep. **명절 잘 보내세요!** = Kellemes ünnepeket!

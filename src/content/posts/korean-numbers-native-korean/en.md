@@ -41,6 +41,8 @@ Korean has two number systems. This one, **native Korean**, is the one Koreans u
 
 Then just add: **11** = 열하나 · **25** = 스물다섯 · **38** = 서른여덟.
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Illustration: KChingu</figcaption></figure>
+
 ## The shape-changers: 1, 2, 3, 4 and 20
 Before a **counter word** (like 개 for things, 명 for people, 살 for years of age), five numbers get shorter:
 

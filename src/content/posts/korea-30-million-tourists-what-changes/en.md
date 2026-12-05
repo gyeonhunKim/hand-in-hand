@@ -28,6 +28,8 @@ This year, for the first time, **more than 20 million foreign visitors** came to
 
 October was the fourth month in a row with more than 2 million visitors. That is why Korea feels busy.
 
+<figure class="photo"><img src="/photos/art-subway-map.webp" alt="Getting around by subway" loading="lazy" /><figcaption>Getting around by subway. Illustration: KChingu</figcaption></figure>
+
 ## What changes for travellers
 
 ### 💳 Easier payments

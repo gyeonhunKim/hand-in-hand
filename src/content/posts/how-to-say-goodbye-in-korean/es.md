@@ -34,6 +34,8 @@ El coreano tiene **dos** despedidas formales, y cuál usas depende de **quién s
 | **조심히 가** | jo-sim-hi ga | llega bien a casa |
 | **바이바이** | ba-i-ba-i | bye-bye (tierno y muy común) |
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Ilustración: KChingu</figcaption></figure>
+
 ## Por teléfono
 
 Los coreanos suelen terminar las llamadas con **네, 들어가세요** o **끊을게요** (*kkeu-neul-ge-yo*, "voy a colgar"). Los amigos dicen **응, 끊어** (*eung, kkeu-neo*).

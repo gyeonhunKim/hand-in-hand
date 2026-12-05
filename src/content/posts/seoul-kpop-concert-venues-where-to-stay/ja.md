@@ -47,6 +47,8 @@ sources:
 - **行き方:** **6号線ワールドカップ競技場駅**。空港鉄道（AREX）と京義線の**デジタルメディアシティ駅**も近いです。
 - **泊まるなら:** 麻浦の**弘大**、**合井（ハプチョン）**、**望遠（マンウォン）**。近くてにぎやかで、終演後に食べる場所もたくさん。👉 [延南洞・望遠洞ガイド](/ja/posts/yeonnam-mangwon-seoul-guide/)
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. イラスト: KChingu</figcaption></figure>
+
 ## インスパイアアリーナ（仁川）
 **仁川空港**近くの永宗島にある**インスパイア・エンターテインメント・リゾート**内の新しいアリーナ。音響は最高ですが、ソウルからは遠いです。
 - **行き方:** 入口まで行く**地下鉄はありません**。リゾートが**仁川空港第1・第2ターミナル**から**無料シャトル**を運行（ソウル発の便も一部あり）。最新の時刻表はリゾートのサイトで確認を。空港からタクシーなら約10〜15分。

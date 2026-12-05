@@ -42,6 +42,8 @@ A hónap folyamán általában további kiadványokat jelentenek be, főleg kar�
 
 A teljes útmutató a nézési lehetőségekkel: [K-pop év végi díjátadók 2026](/hu/posts/kpop-year-end-award-shows-2026/)
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Illusztráció: KChingu</figcaption></figure>
+
 ## Decemberi születésnapok 🎂
 
 | Dátum | Idol | Csapat |

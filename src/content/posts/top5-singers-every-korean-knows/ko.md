@@ -19,6 +19,8 @@ words: ["teuroteu", "gungmin", "aechanggok"]
 
 '별에서 온 그대' OST. 발라드의 왕자.
 
+<figure class="photo"><img src="/photos/art-music-stage.webp" alt="음악방송 무대" loading="lazy" /><figcaption>음악방송 무대. 일러스트: KChingu</figcaption></figure>
+
 ## <span class="num">3</span> 김광석 「서른 즈음에」 (1994)
 
 1996년 세상을 떠났지만 여전히 모두가 부르는 노래. 대구에는 김광석 길도 있어요.

@@ -18,6 +18,8 @@ Kue renyah berbentuk ikan dengan isian pasta kacang merah manis (atau custard). 
 
 Pancake yang digoreng di wajan dengan isian gula merah leleh, kayu manis, dan kacang-kacangan. Hati-hati: isiannya panas banget seperti lava.
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Ilustrasi: KChingu</figcaption></figure>
+
 ## <span class="num">3</span> 군고구마 (gun-goguma): ubi jalar panggang
 
 **군** (panggang) + **고구마** (ubi jalar). Dijual dari oven drum di pinggir jalan, dan dimakan di rumah bersama kimchi.

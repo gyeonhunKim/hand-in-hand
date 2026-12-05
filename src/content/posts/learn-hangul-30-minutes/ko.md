@@ -45,6 +45,8 @@ words: ["hangeul", "jaeum", "moeum", "chingu", "daebak"]
 | ㅣ | i |
 | ㅐ / ㅔ | e (요즘은 거의 같은 소리) |
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="공책을 펼친 공부 책상" loading="lazy" /><figcaption>공책을 펼친 공부 책상. 일러스트: KChingu</figcaption></figure>
+
 ## 3. 블록: 글자가 음절이 되는 법
 
 한글은 글자를 **블록**으로 쌓아서 한 음절을 만들어요.

@@ -23,6 +23,8 @@ Memanggil seseorang dengan manis untuk meminta sesuatu: **오빠\~ 이거 사 �
 ## <span class="num">4</span> 귀여운 척 (gwiyeoun cheok)
 "Pura-pura imut". Ini yang dikatakan teman-temanmu saat kamu beraegyo: **귀여운 척하지 마!** = Jangan sok imut! 
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Ilustrasi: KChingu</figcaption></figure>
+
 ## <span class="num">5</span> 기여워 (giyeowo)
 Cara imut untuk menulis/mengucapkan **귀여워** (imut). Sangat umum di internet, bersama **넘 기여워** (imut banget) 👉 [singkatan dalam chat](/id/posts/top5-korean-texting-abbreviations/)
 

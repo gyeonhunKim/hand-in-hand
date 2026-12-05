@@ -27,6 +27,8 @@ Salon rambut Korea (미용실, *miyongsil*) terkenal dengan potongan layer yang 
 
 Tanyakan **harga total sebelum mulai**: **"총 얼마예요?"** (*chong eolmayeyo?*). Harga sangat beragam tergantung salon, jadi cek dulu sebelum datang.
 
+<figure class="photo"><img src="/photos/art-skincare-shelf.webp" alt="Skincare on a shelf" loading="lazy" /><figcaption>Skincare on a shelf. Ilustrasi: KChingu</figcaption></figure>
+
 ## Gaya Korea yang populer
 
 - **Layered cut** (레이어드컷) dan **hush cut** (허쉬컷) untuk rambut panjang

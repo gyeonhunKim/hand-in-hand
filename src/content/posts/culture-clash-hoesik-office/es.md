@@ -35,6 +35,8 @@ pubDate: 2026-12-06T05:20:00Z
 
 ---
 
+<figure class="photo"><img src="/photos/kc-czech-beer-mug.webp" alt="A beer in Czechia" loading="lazy" /><figcaption>A beer in Czechia. Foto: KChingu</figcaption></figure>
+
 ## Escena 3: El primer vaso
 
 **Jefe de equipo Park:** Clara, 한잔 받아! *(¡Toma un vaso!)*

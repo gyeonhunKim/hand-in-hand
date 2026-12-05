@@ -49,6 +49,8 @@ sources:
 - **프리사이즈**는 한 사이즈, 보통 S\~M 정도예요.
 - 큰 매장은 피팅룸이 있지만, 길거리 가게는 상의 입어 보기가 안 되는 곳도 많아요. "입어 봐도 돼요?" 물어보세요.
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="여행 준비" loading="lazy" /><figcaption>여행 준비. 일러스트: KChingu</figcaption></figure>
+
 ## 택스리펀으로 아끼기
 외국인 관광객은 참여 매장 한 곳에서 **1만 5천 원 이상** 사면 부가세를 돌려받을 수 있어요. 큰 매장은 여권만 있으면 계산대에서 바로 돌려주기도 해요. 규정은 바뀌니 확인하세요. 👉 [한국 택스리펀 가이드](/ko/posts/korea-tax-refund-shopping-guide/)
 

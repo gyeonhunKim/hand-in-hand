@@ -35,6 +35,8 @@ Korea's big TV channels each hold a year-end music festival in late December: **
 
 **2026–2027 season:** AAA on 5–6 Dec (Kaohsiung), **SBS Gayo Daejeon** on 24–25 Dec (KINTEX, two nights for its 30th edition), KBS and MBC in late December, and the **41st Golden Disc Awards** on 9–10 Jan 2027 in Hanoi. Full calendar and the 2026 MMA and MAMA daesang winners: [K-pop year-end award shows 2026–2027](/posts/kpop-year-end-award-shows-2026/).
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Illustration: KChingu</figcaption></figure>
+
 ## Other award shows you'll hear about
 
 | Show | What it is |

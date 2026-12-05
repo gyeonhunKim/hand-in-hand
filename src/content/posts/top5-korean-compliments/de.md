@@ -22,6 +22,8 @@ Für jeden: ein cooles Outfit, ein toller Tanz, eine mutige Entscheidung, eine w
 ## <span class="num">4</span> 귀여워요 (gwiyeowoyo): süß
 Für Babys, Haustiere, Idols oder deine Freundin, die gerade Aegyo macht 👉 [Aegyo-Sätze](/de/posts/top5-korean-aegyo-phrases/)
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="Hearts" loading="lazy" /><figcaption>Hearts. Illustration: KChingu</figcaption></figure>
+
 ## <span class="num">5</span> 최고예요 (choegoyeyo): du bist der Beste
 Oder einfach **최고!** mit einem Daumen hoch 👍. Perfekt für die Restaurantbesitzerin, die dir kostenlose Beilagen gebracht hat.
 

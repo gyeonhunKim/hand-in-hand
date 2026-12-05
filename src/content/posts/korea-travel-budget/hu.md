@@ -64,6 +64,8 @@ A palotabelépők kb. 20 éve néhány ezer wonon állnak, és a kormány az eme
 
 👉 Az útvonal, amire ez épül: [7 nap Koreában: Szöul, Kjongdzsu és Puszan](/hu/posts/korea-7-day-itinerary/)
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Illusztráció: KChingu</figcaption></figure>
+
 ## Hová megy a pénz
 - **Szállás**: Szöulban hétvégén, ünnepeken és nagy koncertek idején felugranak az árak. Foglalj korán, és nézz egy-két megállóra Mjongdongtól vagy Hongdétól. 👉 [Hol szállj meg Szöulban](/hu/posts/where-to-stay-in-seoul/)
 - **Étel**: olcsó, ha úgy eszel, mint a koreaiak; összeadódik, ha minden este BBQ, tengeri herkentyű és ital.

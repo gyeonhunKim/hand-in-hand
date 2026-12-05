@@ -36,6 +36,8 @@ pubDate: 2026-12-03T12:20:00Z
 ## 3. エステルゴム
 ハンガリー最大の **大聖堂** があります。その下の橋を渡れば **スロバキア** です。ヴィシェグラードと組み合わせれば、ドナウ湾曲部を満喫する1日になります。
 
+<figure class="photo"><img src="/photos/kc-bratislava-cumil.webp" alt="The Čumil statue, Bratislava" loading="lazy" /><figcaption>The Čumil statue, Bratislava. 写真: KChingu</figcaption></figure>
+
 ## 4. ゲデルー
 皇妃 **シシィ** が愛した宮殿です。HÉVで行ける半日旅行にぴったりです。
 

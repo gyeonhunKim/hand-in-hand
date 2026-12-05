@@ -26,6 +26,8 @@ Az **오케이** (okei) szóból. Lelkesedésből meg szokták duplázni: **ㅇ�
 
 A **리얼** (rieol), vagyis „real" szóból. Akkor használd, ha nagyon egyetértesz: ha valaki azt írja, hogy ez a dráma az év legjobbja, te azt válaszolod, hogy **ㄹㅇ**, azaz „úgy van, tök igaz".
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Illusztráció: KChingu</figcaption></figure>
+
 ## <span class="num">4</span> ㄱㅅ: kösz
 
 A **감사** (gamsa), vagyis „köszönet" szóból. Csak közvetlen hangnemben használd. Idősebbekkel vagy a főnököddel írd ki a teljes **감사합니다** alakot.

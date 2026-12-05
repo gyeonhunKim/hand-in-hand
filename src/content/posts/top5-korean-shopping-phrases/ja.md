@@ -17,6 +17,8 @@ pubDate: 2026-12-01T04:45:00Z
 ## <span class="num">3</span> 입어 봐도 돼요? (ibeo bwado dwaeyo?)
 試着してもいいですか?靴の場合は **신어 봐도 돼요?** (*sineo bwado dwaeyo?*)
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. イラスト: KChingu</figcaption></figure>
+
 ## <span class="num">4</span> 카드 돼요? (kadeu dwaeyo?)
 カードは使えますか?韓国ではほとんどどこでも使えますが、小さな屋台では現金のほうが好まれることもあります。
 

@@ -42,6 +42,8 @@ Weitere Releases werden meist im Laufe des Monats angekündigt, vor allem Weihna
 
 Den ausführlichen Guide mit Infos, wie du zuschauen kannst: [K-Pop-Year-End-Award-Shows 2026](/de/posts/kpop-year-end-award-shows-2026/)
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Illustration: KChingu</figcaption></figure>
+
 ## Geburtstage im Dezember 🎂
 
 | Datum | Idol | Gruppe |

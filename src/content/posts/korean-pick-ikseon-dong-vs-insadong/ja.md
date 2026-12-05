@@ -35,6 +35,8 @@ pubDate: 2026-12-03T12:20:00Z
 ## 行き方
 **鍾路3街駅**(1・3・5号線)の**4番出口**から、道を渡れば2〜3分で路地に入れます。大きな駅なので、出口番号はNaverマップで確認してくださいね。
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. イラスト: KChingu</figcaption></figure>
+
 ## 半日プラン
 1. **午前の遅めの時間:** **昌徳宮**と秘苑(ガイドツアー、要事前予約、月曜休み)👉 [ソウルの宮殿ガイド](/ja/posts/seoul-palaces-guide/)
 2. **ランチ:** 益善洞の路地で。平日のランチなら週末の行列を避けられます。

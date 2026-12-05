@@ -22,6 +22,8 @@ words: [eungeung, okei, molla]
 
 Los coreanos también dicen 네 solo para mostrar que están escuchando, como «aja» o «ya veo». ¡No siempre significa que estén de acuerdo!
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Ilustración: KChingu</figcaption></figure>
+
 ## No
 
 | Coreano | Pronunciación | Se usa con |

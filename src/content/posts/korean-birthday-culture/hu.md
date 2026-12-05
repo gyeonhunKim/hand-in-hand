@@ -27,6 +27,8 @@ A baba első születésnapja, a **돌** (*dol*) nagy ünnep: ez a **돌잔치**.
 ## Születésnapi torta és buli
 Torta gyertyákkal, a születésnapi dal és gyakran egy közös vacsora. A barátok általában a szülinapos helyett fizetnek, aki néha kifizeti a következő kört. A **koreai életkor** régen mindenkinél újév napján nőtt eggyel, nem a születésnapon; hogy ez most hogyan működik, azt itt olvashatod 👉 [A koreai életkor magyarázata](/hu/posts/korean-age-explained/)
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="Hearts" loading="lazy" /><figcaption>Hearts. Illusztráció: KChingu</figcaption></figure>
+
 ## Hogyan mondjuk, hogy boldog születésnapot?
 
 | Koreai | Kiejtés | Kinek mondjuk |

@@ -33,6 +33,8 @@ Ucapkan dalam satu tarikan napas: *sae-hae-bong-ma-ni-ba-deu-se-yo*. 복 + 많 m
 | **건강하세요** | geon-gang-ha-se-yo | sehat selalu (ke orang yang lebih tua) |
 | **새해에는 꽃길만 걸어요** | kkot-gil-man geo-reo-yo | "semoga hanya berjalan di jalan bunga", favorit fans |
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Ilustrasi: KChingu</figcaption></figure>
+
 ## Kapan orang Korea mengucapkannya?
 
 **Dua kali!** Pada **1 Januari** (tahun baru masehi) dan sekali lagi saat **Seollal**, Tahun Baru Imlek, yang pada 2027 jatuh di awal Februari. Saat Seollal, anak-anak membungkuk memberi hormat kepada orang tua, mengucapkan 새해 복 많이 받으세요, dan sering mendapat uang tahun baru. Lainnya: [penjelasan Seollal](/id/posts/seollal-korean-lunar-new-year/).

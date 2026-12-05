@@ -58,6 +58,8 @@ Setiap grup K-pop punya **nama fandom** (팬덤명, *paendeom-myeong*), biasanya
 
 Nama fandom diumumkan oleh agensi masing-masing grup. Kadang grup menambah atau mengubahnya, jadi cek kanal resmi kalau kamu ragu.
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="Hearts" loading="lazy" /><figcaption>Hearts. Ilustrasi: KChingu</figcaption></figure>
+
 ## Kosakata fans yang terkait
 
 - **최애** (*choeae*): member favoritmu · **입덕** (*ipdeok*): mulai masuk fandom · **덕질** (*deokjil*): kegiatan fans

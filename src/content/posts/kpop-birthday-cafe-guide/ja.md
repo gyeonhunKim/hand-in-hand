@@ -35,6 +35,8 @@ sources:
 3. 1人のアイドルのカフェを全部まとめた**マップ**を作るファンも多いので、**「생카 지도」**で検索。
 4. 住所は**NAVER地図**か**カカオマップ**に保存。👉 [地図アプリガイド](/ja/posts/naver-map-kakao-map-guide/)
 
+<figure class="photo"><img src="/photos/art-music-stage.webp" alt="A music show stage" loading="lazy" /><figcaption>A music show stage. イラスト: KChingu</figcaption></figure>
+
 ## 集まるエリア
 - **弘大・上水（サンス）・延南（ヨンナム）**: いちばんの中心地で、小さなカフェが何十軒も。
 - **聖水**: おしゃれなカフェとポップアップ。👉 [聖水ガイド](/ja/posts/seongsu-seoul-guide/)

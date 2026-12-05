@@ -85,6 +85,8 @@ pubDate: 2026-12-03T10:51:00Z
 
 同じつづりでも音が違うことがあります。ドイツ語の*Paul*は**파울**、英語の*Paul*は**폴**です。**自分が**どう発音するかを基準にしてくださいね。
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. イラスト: KChingu</figcaption></figure>
+
 ## 自己紹介してみよう
 **제 이름은 ___예요 / 이에요.** (*je ireumeun ___yeyo / ieyo*) = 私の名前は___です。
 - ハングルにしたとき名前が**母音**で終わる → **예요**:엠마예요、루카스예요(스は母音で終わります)。

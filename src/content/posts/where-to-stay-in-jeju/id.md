@@ -44,6 +44,8 @@ Kawasan hotel besar Jeju di pantai selatan, dengan Pantai Jungmun, tebing lava J
 - **Kurang bagus:** lebih mahal, dan kamu kebanyakan makan di hotel atau harus berkendara keluar.
 - **Pilih kalau:** kamu ingin menginap di resor atau bepergian bersama anak.
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Ilustrasi: KChingu</figcaption></figure>
+
 ## Seogwipo City: selatan tanpa mobil
 Kota pelabuhan kecil dengan **Olle Market** (jajanan kaki lima), air terjun **Cheonjiyeon** dan **Jeongbang**, serta jembatan Saeseom di malam hari. Bus limusin 600 melanjutkan perjalanan ke sini setelah Jungmun.
 - **Bagus:** nyaman untuk jalan kaki, lebih murah daripada Jungmun, pangkalan yang pas untuk menjelajah selatan.

@@ -25,6 +25,8 @@ pubDate: 2026-12-21T05:00:00Z
 
 韓国語の世間話は、天気の話から始まることがよくあります。**오늘 날씨 좋네요!**(*oneul nalssi jonneyo!*、今日はいい天気ですね!)冬には **너무 추워요!** という言葉もたくさん耳にしますよ。**시원해요** は魔法の言葉です。心地よく涼しいという意味ですが、韓国人は熱いスープを飲んだあとにも言うんです!
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. イラスト: KChingu</figcaption></figure>
+
 ## 季節ごとの韓国の天気
 
 | 季節 | 月 | 天気 | 言ってみよう |

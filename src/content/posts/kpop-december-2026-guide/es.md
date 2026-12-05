@@ -42,6 +42,8 @@ Suelen anunciarse más lanzamientos durante el mes, sobre todo sencillos navide�
 
 La guía completa con cómo verlos: [Galas de premios de fin de año del K-pop 2026](/es/posts/kpop-year-end-award-shows-2026/)
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Ilustración: KChingu</figcaption></figure>
+
 ## Cumpleaños de diciembre 🎂
 
 | Fecha | Idol | Grupo |

@@ -20,6 +20,8 @@ Egy tanácsadó több tucat színes anyagmintát (**드레이프**) tart az arco
 
 A legtöbb stúdió tovább bontja az évszakokat (például „világos tavasz” vagy „élénk tél”).
 
+<figure class="photo"><img src="/photos/art-skincare-shelf.webp" alt="Skincare on a shelf" loading="lazy" /><figcaption>Skincare on a shelf. Illusztráció: KChingu</figcaption></figure>
+
 ## Hogyan zajlik általában egy alkalom?
 1. **Smink nélkül** érkezel (vagy ott leveszed).
 2. Anyagpróba: meleg vagy hideg, aztán világos vagy mély, élénk vagy visszafogott.

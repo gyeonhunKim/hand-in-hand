@@ -22,6 +22,8 @@ A külföldi ázsiai boltokban kapható a Shin Ramyun, de a vagányabb fajták n
 - **Tartós rizsrudacskák** (밀떡, búzaalapú): nem kell hűtő, tökéletes a bőröndbe.
 - **Tteokbokki szósz por** egy híres csípős lánc stílusában: csak vizet és a rizsrudacskákat kell hozzáadni. Éttermi íz otthon.
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. Illusztráció: KChingu</figcaption></figure>
+
 ## 🥣 Instant levesek (a titkos fegyverem)
 - **Kockalevesek**: fagyasztva szárított alga-, tőkehal- és doenjang-leveskockák. Forró víz, kész.
 - **Könnyű rántottaleves** tasakok.

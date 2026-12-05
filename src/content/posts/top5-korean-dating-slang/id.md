@@ -28,6 +28,8 @@ Singkatan dari **모태솔로**: orang yang **belum pernah pacaran**. Orang Kore
 
 > 나 모쏠이야, 연애 조언은 못 해. *Aku belum pernah pacaran, jadi jangan minta saran cinta dariku.*
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="Hearts" loading="lazy" /><figcaption>Hearts. Ilustrasi: KChingu</figcaption></figure>
+
 ## <span class="num">4</span> 읽씹 (ikssip): dibaca doang
 
 **읽다** (membaca) + **씹다** (mengunyah, slang untuk "mengabaikan"). Di KakaoTalk, angka "1" kecil di samping pesanmu akan hilang kalau pesannya sudah dibaca. Kalau angka 1 sudah hilang tapi balasan tak kunjung datang... itulah 읽씹.

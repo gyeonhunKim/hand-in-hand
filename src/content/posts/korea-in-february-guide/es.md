@@ -44,6 +44,8 @@ Consulta el pronóstico antes de viajar: [Administración Meteorológica de Core
 - **Ponte un hanbok para ir a los palacios:** la entrada es gratis con hanbok. 👉 [Guía del hanbok](/es/posts/hanbok-guide/)
 - Descubre qué hacen las familias: 👉 [Seollal explicado](/es/posts/seollal-korean-lunar-new-year/) · [Cómo decir Feliz Año Nuevo en coreano](/es/posts/how-to-say-happy-new-year-in-korean/)
 
+<figure class="photo"><img src="/photos/art-calendar.webp" alt="A calendar" loading="lazy" /><figcaption>A calendar. Ilustración: KChingu</figcaption></figure>
+
 ## Qué hacer en febrero
 
 - **Jeongwol Daeboreum (21 de febrero de 2027):** la primera luna llena del año lunar. La gente parte nueces (*bureom*, que se dice que mantienen los dientes fuertes), come arroz de cinco cereales y en algunos lugares hay eventos para ver la luna y actividades tradicionales. Consulta los horarios locales.

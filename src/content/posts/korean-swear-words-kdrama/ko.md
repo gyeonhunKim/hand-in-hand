@@ -41,6 +41,8 @@ words: [aish, heol, aigo, jinjja, daebak]
 
 **바보**는 부드러워서 연인이나 친구끼리 귀엽게도 써요. **꺼져**, **닥쳐**는 드라마 악역이나 싸우는 남매가 하는 말이라 모르는 사람한테 하면 싸움 나요.
 
+<figure class="photo"><img src="/photos/art-film-reel.webp" alt="드라마 보는 시간" loading="lazy" /><figcaption>드라마 보는 시간. 일러스트: KChingu</figcaption></figure>
+
 ## 센 욕: 알아듣기만, 절대 금지 🔴
 
 드라마에서 삐 처리하거나 자막이 순화하는 말이에요. 일부러 가려서 써요.

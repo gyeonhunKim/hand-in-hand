@@ -26,6 +26,8 @@ SIM yang hanya diterjemahkan **tidak** bisa menggantikan IDP. Beberapa perusahaa
 ## Usia dan pengalaman
 Kebanyakan perusahaan mensyaratkan pengemudi berusia **minimal 21 tahun** dengan pengalaman menyetir **minimal satu tahun**. Beberapa meminta lebih untuk mobil yang lebih besar.
 
+<figure class="photo"><img src="/photos/kto-gimnyeong-coast.webp" alt="Gimnyeong coast, Jeju" loading="lazy" /><figcaption>Gimnyeong coast, Jeju. Foto: Korea Tourism Organization / 이정수 (KOGL Tipe 1)</figcaption></figure>
+
 ## Mengambil mobil di Bandara Jeju
 Perusahaan rental tidak berada di dalam terminal. Ikuti petunjuk ke **area shuttle rental mobil** (di luar Gate 5), lalu **bus shuttle gratis** akan membawamu ke kantor rental. Sisihkan waktu ekstra untuk ini saat merencanakan hari pertamamu.
 

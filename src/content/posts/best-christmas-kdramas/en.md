@@ -25,6 +25,8 @@ Snow, warm blankets, first loves and long winter nights: some K-dramas just *fee
 **Aired:** tvN, December 2019 – February 2020. A South Korean heiress paraglides into North Korea. Swiss mountains, a frozen village and a lot of tears.
 → [Crash Landing on You filming locations](/posts/crash-landing-on-you-filming-locations/) · [K-drama filming locations in Europe](/posts/kdrama-filming-locations-europe/)
 
+<figure class="photo"><img src="/photos/art-film-reel.webp" alt="Drama time" loading="lazy" /><figcaption>Drama time. Illustration: KChingu</figcaption></figure>
+
 ## 4. Our Beloved Summer (그 해 우리는, 2021–2022)
 
 **Aired:** SBS, December 2021 – January 2022. Despite the title, it aired in winter: two exes are forced to film a documentary together ten years after high school. Soft, funny and very rewatchable.

@@ -23,6 +23,8 @@ Pedir K-beauty directamente desde Corea se volvió un poco más caro en 2026. Aq
 - La clasificación final y el arancel los decide **la aduana de tu país**.
 - **Francia** también tiene una **tasa sobre paquetes pequeños** (desde el 1 de marzo de 2026), que se cobra al destinatario junto con el IVA.
 
+<figure class="photo"><img src="/photos/art-skincare-shelf.webp" alt="Skincare on a shelf" loading="lazy" /><figcaption>Skincare on a shelf. Ilustración: KChingu</figcaption></figure>
+
 ## Cómo evitar sorpresas
 
 1. **Mira el total al pagar**: los precios de los productos en Olive Young Global no incluyen aranceles ni impuestos.

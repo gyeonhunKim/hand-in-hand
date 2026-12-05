@@ -39,6 +39,8 @@ sources:
 
 "어쩌라고"를 장난스럽게 바꾼 말로, 2021년쯤 아이들 사이에서 유행했어요. 친한 친구끼리 농담으로만 쓰세요.
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="말풍선" loading="lazy" /><figcaption>말풍선. 일러스트: KChingu</figcaption></figure>
+
 ## 6. 갓생
 
 **God + 인생.** 일찍 일어나고, 운동하고, 공부하는 부지런하고 건강한 삶이에요.

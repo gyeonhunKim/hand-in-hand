@@ -23,6 +23,8 @@ Amit a fiatal koreaiak tényleg mondanak. Mentsd el a táblázatot, oszd meg a t
 
 ## Egy koreai tippje
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Illusztráció: KChingu</figcaption></figure>
+
 Szeretnéd megismerni a 밤티 és a 럭키비키 teljes történetét? Olvasd el a [Top 5 koreai szleng](/hu/posts/top5-korean-slang-2026/) és a [randiszleng](/hu/posts/top5-korean-dating-slang/) cikkünket. A **갓생** (*gatsaeng*, „isteni élet”) azt jelenti, hogy valaki szuperproduktív, egészséges életet él, például hatkor kel, edz és olvas.
 
 <div class="kcorner">

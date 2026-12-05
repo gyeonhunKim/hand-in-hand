@@ -36,6 +36,8 @@ updatedDate: 2026-12-02T07:40:00Z
 17. **펜과 플래너**
 18. 포카용 **바인더**
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="여행 준비" loading="lazy" /><figcaption>여행 준비. 일러스트: KChingu</figcaption></figure>
+
 ## 선물
 19. **캐릭터 굿즈**(양말, 키링, 작은 인형)
 20. **시즌 상품**: 크리스마스, 추석, 설날 장식처럼 자기 나라에선 못 사는 것

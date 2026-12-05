@@ -30,6 +30,8 @@ A K-pop exportcikk lett. A **TVXQ** és **BoA** vezette a japán listákat, a **
 ## 3. generáció: közösségi média és stadionok
 A csapatok a közösségi médián és az élő közvetítéseken keresztül közvetlenül beszélgettek a rajongókkal. A **BTS** egy kis cégtől jutott el a stadionokig és az amerikai listákig; a **BLACKPINK** az első K-pop lánycsapat lett, amely a Coachella főelőadója volt; a **TWICE** uralta Ázsiát. A K-pop világszerte ismert műfaj lett, nem csak koreai.
 
+<figure class="photo"><img src="/photos/art-album-stack.webp" alt="A stack of albums" loading="lazy" /><figcaption>A stack of albums. Illusztráció: KChingu</figcaption></figure>
+
 ## 4. generáció: az első naptól globális
 Ezek a csapatok már úgy debütáltak, hogy világszerte várták őket a rajongók, gyakran a járvány idején, turnézási lehetőség nélkül. A **Stray Kids** maga írja a dalait, az **aespa** egy egész virtuális világ koncepciót épített, a **NewJeans** trenddé tette az „easy listening” K-popot, az **IVE** és a **LE SSERAFIM** pedig uralta a listákat.
 

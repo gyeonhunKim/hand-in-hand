@@ -16,6 +16,8 @@ El "glass skin" se hizo viral en todo el mundo. En coreano hay incluso más pala
 ## 윤광 (yungwang): brillo suave
 Un brillo sutil y saludable. No es una piel brillante, simplemente se ve "sana".
 
+<figure class="photo"><img src="/photos/art-skincare-shelf.webp" alt="Skincare on a shelf" loading="lazy" /><figcaption>Skincare on a shelf. Ilustración: KChingu</figcaption></figure>
+
 ## 속광 (sokgwang): brillo desde dentro
 "Inner glow": una piel que se ve luminosa porque está bien hidratada, no por el iluminador.
 

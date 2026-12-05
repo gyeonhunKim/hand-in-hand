@@ -38,6 +38,8 @@ A dal világhírűvé tette a nevet, ezért az emberek valami különlegeset vá
 - **Seoul Forest állomás** (Suin-Bundang vonal) a parkhoz, az SM-hez és a Seoul Forest melletti kávézókhoz.
 - A két állomás gyalog 15–20 percre van egymástól, és ez a séta maga a környék.
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Illusztráció: KChingu</figcaption></figure>
+
 ## Egynapos program
 1. **11:00:** Seoul Forest állomás → séta a **Seoul Forestben** → KWANGYA, ha rajongó vagy.
 2. **Ebéd** a Seoul Forest felőli oldalon.

@@ -20,6 +20,8 @@ In the morning, children and younger family members kneel and do a **deep bow** 
 ## 세뱃돈 (sebaetdon): New Year money
 After the bow, elders give money in an envelope, usually with a few words of advice (**덕담**, *deokdam*). For kids, it's the best day of the year. For adults, it's when you start *giving* it.
 
+<figure class="photo"><img src="/photos/art-calendar.webp" alt="A calendar" loading="lazy" /><figcaption>A calendar. Illustration: KChingu</figcaption></figure>
+
 ## 차례 (charye): the ancestral rite
 Many families set a table of food for their ancestors in the morning: rice cakes, fruit, fish, and lots of **전** (*jeon*, pan-fried pancakes). Making jeon for hours is a famous Seollal chore, and more and more families now keep it simple or skip it.
 

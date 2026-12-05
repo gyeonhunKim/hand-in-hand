@@ -27,6 +27,8 @@ Muchas estaciones del metro de Seúl, sobre todo las grandes (Seoul Station, Hon
 
 Seoul Metro gestiona **T-Luggage**, mostradores con personal en algunas estaciones de metro que también ofrecen envío el mismo día entre estaciones y los aeropuertos de Incheon/Gimpo (solo líneas 1–9, con límites de peso). También hay consignas privadas por Myeong-dong, Hongdae y Seoul Station, útiles cuando los lockers están llenos.
 
+<figure class="photo"><img src="/photos/art-subway-map.webp" alt="Getting around by subway" loading="lazy" /><figcaption>Getting around by subway. Ilustración: KChingu</figcaption></figure>
+
 ## 4. Consigna en el aeropuerto
 
 El **aeropuerto de Incheon** tiene consigna con personal en las terminales, práctica si tienes una escala larga o quieres pasar un día en Seúl antes de un vuelo nocturno. Consulta la [página oficial del aeropuerto de Incheon](https://airport.kr/ap_en/1511/subview.do) para ver ubicaciones y horarios.

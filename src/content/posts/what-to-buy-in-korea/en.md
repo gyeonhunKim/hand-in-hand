@@ -63,6 +63,8 @@ Where: any **supermarket** (cheaper than convenience stores). 👉 [Snacks to br
 
 **Insadong** is the place for traditional gifts in Seoul: hanji paper, ceramics, tea and calligraphy brushes, with **Ssamziegil** as its spiral-shaped craft mall.
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Illustration: KChingu</figcaption></figure>
+
 ## For K-pop fans
 - **Albums** with photocards, often with extra **pre-order benefit** cards in Korea. 👉 [Photocards explained](/posts/kpop-photocard-guide/)
 - **Pop-up store goods** and official merch. 👉 [K-pop merch shopping guide](/posts/kpop-merch-shopping-guide/)

@@ -29,6 +29,8 @@ words: [jalsaenggyeotda, bijueol, aegyo, jjang]
 - **미쳤다**: "비주얼 미쳤다" = 엄청 멋지다
 - **존예 / 존잘**: 아주 센 속어, 잘 모르는 사람에겐 쓰지 마세요.
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="하트" loading="lazy" /><figcaption>하트. 일러스트: KChingu</figcaption></figure>
+
 ## 예의
 
 어른이나 처음 보는 사람에겐 **-요**를 붙여요. 외모 칭찬이 부담스러울 수 있어서 어른께는 **옷이 예뻐요**처럼 옷을 칭찬하는 게 무난해요.

@@ -60,6 +60,8 @@ Notice how many are loanwords from English (블루베리, 망고, 키위)? If yo
 
 **배** (Korean pear) and **사과** are classic gifts for **Chuseok** and **Seollal**: you'll see beautiful gift boxes in supermarkets before the holidays.
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. Illustration: KChingu</figcaption></figure>
+
 ## Buying fruit at a Korean market
 
 Traditional markets and street stalls often sell fruit by the piece, by the basket (바구니) or by the box (박스).

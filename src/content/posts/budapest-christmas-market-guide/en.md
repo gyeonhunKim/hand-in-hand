@@ -37,6 +37,8 @@ December in Budapest: dark by 4 p.m., cold, and the whole city glowing. 🎄 Bud
 
 Hot drinks often come with a **cup deposit**: return the cup for your money back, or keep it as a souvenir.
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Illustration: KChingu</figcaption></figure>
+
 ## Local tips
 - **Weekdays, 4–5 p.m.:** watch the lights come on before the crowds.
 - Weekend evenings from mid-December are packed.

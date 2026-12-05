@@ -44,6 +44,8 @@ sources:
 - **韓服で宮殿へ:**韓服を着ていれば入場無料です。👉 [韓服ガイド](/ja/posts/hanbok-guide/)
 - 家族が何をするのか知りたい方はこちら:👉 [ソルラルとは](/ja/posts/seollal-korean-lunar-new-year/) · [韓国語で「あけましておめでとう」の言い方](/ja/posts/how-to-say-happy-new-year-in-korean/)
 
+<figure class="photo"><img src="/photos/art-calendar.webp" alt="A calendar" loading="lazy" /><figcaption>A calendar. イラスト: KChingu</figcaption></figure>
+
 ## 2月にしたいこと
 
 - **チョンウォル・テボルム(2027年2月21日):**旧暦で最初の満月の日です。ナッツ(*bureom*、歯が丈夫になると言われています)を割って食べたり、五穀ごはんを食べたりします。月見や民俗イベントを行う場所もあります。地域のスケジュールを確認してください。

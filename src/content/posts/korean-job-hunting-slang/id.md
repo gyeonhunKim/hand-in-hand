@@ -32,6 +32,8 @@ Dalam survei pemerintah Mei 2026, tingkat pekerjaan usia 15–29 tahun turun men
 | **존버** | jon-beo | Bertahan apa pun yang terjadi. Mengandung kata kasar, jadi hanya untuk teman dekat |
 | **쉬었음 청년** | swi-eot-sseum cheong-nyeon | Istilah statistik: anak muda yang tidak bekerja dan tidak mencari kerja, dan menjawab "hanya istirahat." Sering muncul di judul berita |
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Ilustrasi: KChingu</figcaption></figure>
+
 ## Contoh kalimat
 
 - 요즘 **취준생**이라 **자소서**만 쓰고 있어. *Aku lagi cari kerja, jadi kerjaanku cuma nulis surat lamaran.*

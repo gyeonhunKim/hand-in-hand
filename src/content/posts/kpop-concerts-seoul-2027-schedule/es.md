@@ -52,6 +52,8 @@ Las fechas y las webs de entradas provienen de avisos oficiales y medios coreano
 
 **ZEROBASEONE** arranca su gira mundial 2027 **'INTO THE V'** en Seúl los días **5–7 de febrero**, antes de pasar por Kaohsiung, Singapur, Tokio y Norteamérica (por ahora 14 shows en 10 ciudades, con más por anunciar).
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Ilustración: KChingu</figcaption></figure>
+
 ## Nochevieja y los programas de televisión de fin de año
 
 Los grandes programas musicales de fin de año de la televisión coreana son otra forma de ver a muchos grupos en una sola noche. Los asientos se reparten sobre todo por sorteo entre los fan clubs, no por venta normal. Consulta [los premios y festivales de música de fin de año en Corea 2026](/es/posts/kpop-year-end-award-shows-2026/) para ver fechas y cómo entrar.

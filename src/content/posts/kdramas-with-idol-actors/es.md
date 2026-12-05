@@ -27,6 +27,8 @@ IU es una de las solistas más grandes de Corea, y aquí demuestra que también 
 
 Dos leyendas idol en una comedia romántica en un hotel de lujo: un heredero frío y una empleada que nunca deja de sonreír. Puro **설렘** (*seollem*, mariposas en el estómago). Un gran éxito mundial.
 
+<figure class="photo"><img src="/photos/art-film-reel.webp" alt="Drama time" loading="lazy" /><figcaption>Drama time. Ilustración: KChingu</figcaption></figure>
+
 ## <span class="num">3</span> True Beauty (여신강림, 2020–21)
 
 **Protagonista:** Cha Eun-woo (ASTRO)

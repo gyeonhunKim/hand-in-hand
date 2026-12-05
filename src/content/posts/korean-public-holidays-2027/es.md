@@ -25,6 +25,8 @@ pubDate: 2026-12-01T04:41:00Z
 ## Consejo de viaje
 En torno a Seollal y Chuseok, los trenes y autobuses se agotan y algunas tiendas y restaurantes cierran. Eso sí, Seúl se vuelve tranquila y agradable.
 
+<figure class="photo"><img src="/photos/art-calendar.webp" alt="A calendar" loading="lazy" /><figcaption>A calendar. Ilustración: KChingu</figcaption></figure>
+
 <div class="kcorner">
 
 **명절** (*myeongjeol*) = fiesta tradicional. **명절 잘 보내세요!** = ¡Que pases un buen festivo!

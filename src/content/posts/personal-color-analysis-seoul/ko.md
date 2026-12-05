@@ -20,6 +20,8 @@ SNS에서 서울에서 턱 밑에 색 천을 대고 있는 외국인 영상을 �
 
 대부분의 숍은 각 계절을 더 세분해요 (예: "봄 라이트", "겨울 브라이트").
 
+<figure class="photo"><img src="/photos/art-skincare-shelf.webp" alt="선반 위 스킨케어" loading="lazy" /><figcaption>선반 위 스킨케어. 일러스트: KChingu</figcaption></figure>
+
 ## 진단은 보통 이렇게 진행돼요
 1. **민낯으로** 가거나 가서 지워요.
 2. 드레이프 진단: 웜 vs 쿨, 그다음 라이트 vs 딥, 브라이트 vs 뮤트.

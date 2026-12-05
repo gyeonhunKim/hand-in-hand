@@ -64,6 +64,8 @@ sources:
 
 ソウルではファンが**誕生日カフェ**（생일카페）でお祝いします。写真で飾られたカフェで、カップスリーブやトレカがもらえます。[誕生日カフェとは](/learn/saengil-cafe/) · [K-POP誕生日カフェガイド](/ja/posts/kpop-birthday-cafe-guide/) · メッセージの書き方: [韓国語で「誕生日おめでとう」](/ja/posts/how-to-say-happy-birthday-in-korean/)
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. イラスト: KChingu</figcaption></figure>
+
 ## ファンの韓国語を練習しよう 🏁
 
 [10問の韓国語クイズ](/quiz/#challenge)に挑戦: スラング、ドラマのセリフ、旅行フレーズ。上級では自分で文を組み立てます。

@@ -25,6 +25,8 @@ image: /photos/art-han-river-night.webp
 **放送:** tvN、2019年12月〜2020年2月。韓国の財閥令嬢がパラグライダーで北朝鮮に不時着してしまいます。スイスの山々、凍りついた村、そしてたくさんの涙。
 → [Crash Landing on Youの撮影地](/ja/posts/crash-landing-on-you-filming-locations/) · [ヨーロッパにあるK-ドラマの撮影地](/ja/posts/kdrama-filming-locations-europe/)
 
+<figure class="photo"><img src="/photos/art-film-reel.webp" alt="Drama time" loading="lazy" /><figcaption>Drama time. イラスト: KChingu</figcaption></figure>
+
 ## 4. Our Beloved Summer (그 해 우리는, 2021–2022)
 
 **放送:** SBS、2021年12月〜2022年1月。タイトルに「夏」とありますが、放送されたのは冬です。高校卒業から10年後、元恋人同士の二人が一緒にドキュメンタリーを撮ることになります。やさしくて笑えて、何度でも観返したくなる作品です。

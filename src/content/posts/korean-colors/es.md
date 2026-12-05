@@ -23,6 +23,8 @@ pubDate: 2026-12-20T05:00:00Z
 
 ## Un consejo de un coreano
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Ilustración: KChingu</figcaption></figure>
+
 **색** (*saek*) significa color, por eso la mayoría de las palabras de colores terminan en **색**. Sin ella se convierten en adjetivos: **빨간 사과** (una manzana roja), **파란 하늘** (un cielo azul). Dato curioso: los coreanos mayores a veces llaman **파란불**, "luz azul", al verde del semáforo.
 
 <div class="kcorner">

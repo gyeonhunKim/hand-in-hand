@@ -28,6 +28,8 @@ A **모태솔로** rövidítése: valaki, aki **még soha nem volt párkapcsolat
 
 > 나 모쏠이야, 연애 조언은 못 해. *Én még soha nem randiztam, úgyhogy tőlem ne várj randitanácsot.*
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="Hearts" loading="lazy" /><figcaption>Hearts. Illusztráció: KChingu</figcaption></figure>
+
 ## <span class="num">4</span> 읽씹 (ikssip): olvasatlanul hagyva, azaz „seen”-elve
 
 **읽다** (olvasni) + **씹다** (rágni, szlengben: „levegőnek nézni”). A KakaoTalkon az üzeneted mellett egy kis „1” eltűnik, amikor elolvasták. Ha az 1-es eltűnt, de válasz nem jön... az a 읽씹.

@@ -85,6 +85,8 @@ Minden koreai szótag egy kis blokk: **mássalhangzó + magánhangzó (+ záró 
 
 Figyeld meg, hogy ugyanazok a betűk másképp hangozhatnak: a német *Paul* **파울**, az angol *Paul* **폴**. Mindig az alapján írd, ahogy **te** mondod a neved.
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Illusztráció: KChingu</figcaption></figure>
+
 ## Mutatkozz be
 **제 이름은 ___예요 / 이에요.** (*je ireumeun ___yeyo / ieyo*) = A nevem ___.
 - Ha a neved hangulos alakja **magánhangzóra** végződik → **예요**: 엠마예요, 루카스예요 (a 스 magánhangzóra végződik).

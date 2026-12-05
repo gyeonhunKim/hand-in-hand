@@ -35,6 +35,8 @@ Pasteles de arroz picantes de un puesto callejero: se comen con tu mejor amigo d
 La carpa naranja en la calle por la noche: udon, brochetas de pastel de pescado, soju y una conversación que lo cambia todo. Aquí los personajes se confiesan y se pelean.
 - **Pruébalo:** **Euljiro** y **Jongno 3-ga** de noche tienen el ambiente; también a lo largo del río en Busan.
 
+<figure class="photo"><img src="/photos/kto-jeonju-bibimbap.webp" alt="Jeonju bibimbap" loading="lazy" /><figcaption>Jeonju bibimbap. Foto: Korea Tourism Organization / 디엔에이스튜디오 (KOGL Tipo 1)</figcaption></figure>
+
 ## 7. Comidas de 편의점 (tienda de conveniencia)
 Kimbap triangular y ramyeon de vaso en la mesita de fuera: la clásica escena del "joven adulto agotado" o del "estudiante sin dinero". También es donde se encuentran los héroes del turno de noche.
 - **Pruébalo:** en cualquier lugar de Corea, a cualquier hora. CU, GS25, 7-Eleven.

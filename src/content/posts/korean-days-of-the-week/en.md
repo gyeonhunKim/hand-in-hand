@@ -23,6 +23,8 @@ Each day is named after an element! Save the chart, share it with your study gro
 
 ## A tip from a Korean
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Illustration: KChingu</figcaption></figure>
+
 Did you know? The Korean days come from the moon, the sun and the five elements: **월** moon, **화** fire, **수** water, **목** wood, **금** metal, **토** earth, **일** sun. Koreans often shorten them: **월화수목금** = Monday to Friday. And **불금** ("fire Friday") is Friday night!
 
 <div class="kcorner">

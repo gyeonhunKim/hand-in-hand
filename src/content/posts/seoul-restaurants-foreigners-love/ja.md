@@ -33,6 +33,8 @@ image: /photos/kto-samgyeopsal.webp
 ### 6. 河東館(하동관): コムタン
 明洞にある伝説的な**牛骨スープ**(곰탕)のお店です。シンプルで澄んでいて、ほっとする味で、朝か昼に行くのがベストです。その日のスープがなくなると閉店してしまうことがよくあります。
 
+<figure class="photo"><img src="/photos/kto-gwangjang-market.webp" alt="Gwangjang Market" loading="lazy" /><figcaption>Gwangjang Market. 写真: 韓国観光公社 / IR 스튜디오（公共ヌリ第1類型）</figcaption></figure>
+
 ## 🍗 どのお店に入ってもおいしいフードストリート
 
 ### 7. 東大門の닭한마리通り(닭한마리 골목)

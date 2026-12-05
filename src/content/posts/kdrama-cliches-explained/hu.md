@@ -23,6 +23,8 @@ Koreában él egy romantikus hiedelem: ha valakivel együtt látod az első hava
 ## 5. Gyerekkori kapcsolat
 Gyerekként találkoztak, de nem emlékeznek rá. Hát persze, hogy így volt.
 
+<figure class="photo"><img src="/photos/art-film-reel.webp" alt="Drama time" loading="lazy" /><figcaption>Drama time. Illusztráció: KChingu</figcaption></figure>
+
 ## 6. A teherautó
 A legrosszabb pillanatban feltűnik egy teherautó. A koreaiak viccesen **트럭 엔딩**nek hívják.
 

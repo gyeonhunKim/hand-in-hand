@@ -36,6 +36,8 @@ Benteng di puncak bukit yang menghadap **Tikungan Danube**, tempat sungai berbel
 ## 3. Esztergom
 **Basilika** terbesar di Hungaria. Seberangi jembatan di bawahnya dan kamu sudah ada di **Slovakia**. Gabungkan dengan Visegrád untuk satu hari penuh menjelajah Tikungan Danube.
 
+<figure class="photo"><img src="/photos/kc-bratislava-cumil.webp" alt="The Čumil statue, Bratislava" loading="lazy" /><figcaption>The Čumil statue, Bratislava. Foto: KChingu</figcaption></figure>
+
 ## 4. Gödöllő
 Istana yang disukai Permaisuri **Sisi**. Perjalanan setengah hari dengan HÉV.
 

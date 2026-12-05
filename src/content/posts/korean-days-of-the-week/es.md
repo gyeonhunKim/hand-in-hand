@@ -23,6 +23,8 @@ pubDate: 2026-12-18T05:00:00Z
 
 ## Un consejo de un coreano
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Ilustración: KChingu</figcaption></figure>
+
 ¿Sabías que...? Los días en coreano vienen de la luna, el sol y los cinco elementos: **월** luna, **화** fuego, **수** agua, **목** madera, **금** metal, **토** tierra, **일** sol. Los coreanos suelen abreviarlos: **월화수목금** = de lunes a viernes. Y **불금** ("viernes de fuego") ¡es la noche del viernes!
 
 <div class="kcorner">

@@ -24,6 +24,8 @@ pubDate: 2026-12-03T12:20:00Z
 
 콘서트에선 머리 위 하트 👉 [응원법](/ko/posts/kpop-concert-etiquette-fanchant/) · 볼하트와 꽃받침은 거의 애교 👉 [애교 표현](/ko/posts/top5-korean-aegyo-phrases/)
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="공책을 펼친 공부 책상" loading="lazy" /><figcaption>공책을 펼친 공부 책상. 일러스트: KChingu</figcaption></figure>
+
 ## 셀프 사진관에서
 **인생네컷** 같은 셀프 사진관은 홍대, 성수, 명동 어디에나. 네 컷 사진에 소품과 머리띠까지, 컴백 시즌엔 아이돌 프레임도. 가격은 기계에서 확인. 👉 [성수 가이드](/ko/posts/seongsu-seoul-guide/) · [서울 K-팝 성지](/ko/posts/seoul-kpop-places-guide/) · [한복 입고 고궁에서](/ko/posts/hanbok-guide/)
 

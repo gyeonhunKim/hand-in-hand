@@ -19,6 +19,8 @@ Episodio 2 de mi carrito real antes de volar de vuelta a Europa. La comida fue e
 - **Gel slime limpiapolvo**: limpia teclados y rejillas del coche. Raramente satisfactorio.
 - **Un micrófono de karaoke Bluetooth**: porque un coreano sin noraebang es un coreano triste. 🎤 👉 [Palabras coreanas de noraebang](/es/posts/top5-noraebang-korean/)
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Ilustración: KChingu</figcaption></figure>
+
 ## 📱 Gadgets
 - **Soporte MagSafe para el coche** y **agarre MagSafe para el móvil** de marcas coreanas: bien diseñados y mucho más baratos en Corea.
 

@@ -33,6 +33,8 @@ Dilo de un tirón: *sae-hae-bong-ma-ni-ba-deu-se-yo*. 복 + 많 se une y suena c
 | **건강하세요** | geon-gang-ha-se-yo | cuídate / que tengas salud (para mayores) |
 | **새해에는 꽃길만 걸어요** | kkot-gil-man geo-reo-yo | "que solo camines por senderos de flores", un favorito de los fans |
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Ilustración: KChingu</figcaption></figure>
+
 ## ¿Cuándo lo dicen los coreanos?
 
 **¡Dos veces!** El **1 de enero** (año nuevo solar) y de nuevo en **Seollal**, el Año Nuevo Lunar, que en 2027 cae a principios de febrero. En Seollal, los niños hacen una reverencia a los mayores, dicen 새해 복 많이 받으세요 y muchas veces reciben dinero de Año Nuevo. Más información: [Seollal explicado](/es/posts/seollal-korean-lunar-new-year/).

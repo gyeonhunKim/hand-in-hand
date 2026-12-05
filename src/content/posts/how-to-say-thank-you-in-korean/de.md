@@ -43,6 +43,8 @@ Koreaner sagen selten ein wörtliches "Gern geschehen". Stattdessen:
 - **천만에요** (*cheonmaneyo*) = "Gern geschehen." Lehrbuch-Koreanisch; korrekt, klingt aber etwas steif.
 - Unter Freunden: **뭘\~** (*mwol*, "wofür denn\~").
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Illustration: KChingu</figcaption></figure>
+
 ## Danke auf Reisen
 
 | Situation | Sag |

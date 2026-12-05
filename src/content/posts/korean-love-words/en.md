@@ -53,6 +53,8 @@ In Korea, a relationship usually starts with a clear **고백** (*gobaek*, confe
 
 **오늘부터 1일** is very Korean: couples count days from the day they start dating.
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="Hearts" loading="lazy" /><figcaption>Hearts. Illustration: KChingu</figcaption></figure>
+
 ## Pet names couples use
 
 | Korean | Pronunciation | Meaning |

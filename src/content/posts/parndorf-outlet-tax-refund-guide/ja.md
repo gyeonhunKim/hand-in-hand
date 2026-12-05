@@ -46,6 +46,8 @@ sources:
 
 つまり、韓国籍であっても**ブダペストに住んでいる**なら、オーストリアの還付は受けられません。韓国から遊びに来る家族なら受けられます。
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. イラスト: KChingu</figcaption></figure>
+
 ## 還付の流れ(EU域外からの旅行者向け)
 1. 1つのお店で**1レシートあたり75ユーロを超えて**買い物をします(1枚のレシートに複数の商品があってもOK)。
 2. レジで**Tax Freeの書類**をお願いし、**パスポート**を見せます。

@@ -26,6 +26,8 @@ sources:
 ## 年齢と運転経験
 ほとんどの会社では、運転者は**21歳以上**で、運転経験が**1年以上**であることが条件です。大きな車だと、さらに厳しい条件になる場合もあります。
 
+<figure class="photo"><img src="/photos/kto-gimnyeong-coast.webp" alt="Gimnyeong coast, Jeju" loading="lazy" /><figcaption>Gimnyeong coast, Jeju. 写真: 韓国観光公社 / 이정수（公共ヌリ第1類型）</figcaption></figure>
+
 ## 済州空港での受け取り
 レンタカー会社はターミナルの中にはありません。**レンタカーシャトル乗り場**(5番ゲートの外)の案内に従って進むと、**無料のシャトルバス**で営業所まで連れて行ってくれます。初日の予定を立てるときは、この時間も余裕を持って見ておきましょう。
 

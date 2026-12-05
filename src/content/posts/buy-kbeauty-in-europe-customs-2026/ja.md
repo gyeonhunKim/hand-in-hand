@@ -23,6 +23,8 @@ sources:
 - 最終的な分類と関税額は、**お住まいの国の税関**が決定します。
 - **フランス**では、**小包税**(2026年3月1日から)もあり、VATとともに受取人に請求されます。
 
+<figure class="photo"><img src="/photos/art-skincare-shelf.webp" alt="Skincare on a shelf" loading="lazy" /><figcaption>Skincare on a shelf. イラスト: KChingu</figcaption></figure>
+
 ## 思わぬ出費を避けるコツ
 
 1. **チェックアウト時の合計を確認する**:Olive Young Globalの商品価格には、関税や税金は含まれていません。

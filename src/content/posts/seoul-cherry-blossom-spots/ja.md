@@ -52,6 +52,8 @@ sources:
 ### 古宮:歴史と桜
 昌慶宮は景福宮より落ち着いていることが多いです。韓服を着ていれば宮殿の入場は無料です。👉 [ソウルの古宮ガイド](/ja/posts/seoul-palaces-guide/) · [韓服ガイド](/ja/posts/hanbok-guide/)
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. イラスト: KChingu</figcaption></figure>
+
 ## 混雑を避けるコツ
 - **早起きして行く:**9時前なら有名スポットも静かで、光もやわらかです。
 - **週末より平日**に。特に汝矣島と石村湖では大事です。

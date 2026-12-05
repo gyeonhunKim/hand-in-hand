@@ -30,6 +30,8 @@ updatedDate: 2026-12-05T12:30:00Z
 ## 한국 친구에게 써 보세요
 친구가 좋은 소식을 전하면 **대박!**, 시험 전에는 **파이팅!** 바로 웃음이 나올 거예요.
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="말풍선" loading="lazy" /><figcaption>말풍선. 일러스트: KChingu</figcaption></figure>
+
 ## 2021년 추가된 26개 전체
 
 **음식:** 반찬, 불고기, 치맥, 동치미, 갈비, 잡채, 김밥, 삼겹살

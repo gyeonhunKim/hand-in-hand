@@ -52,6 +52,8 @@ Vigyél piknikcuccot. A Seoul Forest jól kombinálható a seongsui kávézókka
 ### Paloták: virágzás történelemmel
 A Changgyeonggung általában nyugodtabb, mint a Gyeongbokgung. Ha hanbokban mész, a palotabelépés ingyenes. 👉 [Szöuli paloták útikalauza](/hu/posts/seoul-palaces-guide/) · [Hanbok útikalauz](/hu/posts/hanbok-guide/)
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Illusztráció: KChingu</figcaption></figure>
+
 ## Hogyan kerüld el a tömeget
 - **Menj korán:** 9 óra előtt a híres helyek csendesek, és puha a fény.
 - **Hétköznap hétvége helyett,** főleg a Yeouidón és a Seokchon-tónál.

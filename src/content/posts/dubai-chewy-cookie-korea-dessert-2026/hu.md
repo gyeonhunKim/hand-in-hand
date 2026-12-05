@@ -44,6 +44,8 @@ Az árat nagyjából **₩6 000–8 000 darabonként** jelezték, a prémium vá
 - **„Én is megkóstoltam.”** Sorba állni a menő dologért, aztán kirakni a képet, ez a móka része. A koreaiaknak van is szavuk erre a mintára: gyors fellángolás, gyors lecsengés. Emlékszel a **tanghulura** (kandírozott gyümölcs) 2023-ból?
 - **Rövid ciklusok.** Az évvégi összegzések a dujjonkut tankönyvi példának nevezik arra, milyen gyorsan emelkednek és hűlnek ki ma a desszerttrendek.
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. Illusztráció: KChingu</figcaption></figure>
+
 ## Mi jött utána
 
 2026 következő hulláma **rágós és vajas** lett: **버터떡** (*butter tteok*, vajas rizssüti), **과일찹쌀떡** (gyümölcstöltetes chapssal mochi), vajas szeletek és pudingok, valamint egy „nagymamás” trend a modern **yakgwa** és a hagyományos édességek körül. Sok pékség még mindig árulja a dujjonkut, de most már klasszikusként, nem vadászat tárgyaként.

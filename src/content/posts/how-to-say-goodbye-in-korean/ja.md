@@ -34,6 +34,8 @@ words: [annyeong, annyeonghaseyo, chingu]
 | **조심히 가** | jo-sim-hi ga | 気をつけて帰ってね |
 | **바이바이** | ba-i-ba-i | バイバイ(かわいい言い方で、とてもよく使います) |
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. イラスト: KChingu</figcaption></figure>
+
 ## 電話で
 
 韓国人は電話の終わりに **네, 들어가세요** や **끊을게요**(*kkeu-neul-ge-yo*、「切りますね」)とよく言います。友達同士なら **응, 끊어**(*eung, kkeu-neo*)です。

@@ -21,6 +21,8 @@ Ott van a rajongói táblákon, a dalcímekben és minden távkapcsolatos üzene
 
 A koreaiban nincs külön ige arra, hogy "hiányzik". Azt mondod, hogy **látni szeretnéd** a másikat: 보다 (látni) + -고 싶다 (szeretni valamit).
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="Hearts" loading="lazy" /><figcaption>Hearts. Illusztráció: KChingu</figcaption></figure>
+
 ## Erősebben kifejezve
 
 | Koreai | Jelentés |

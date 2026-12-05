@@ -45,6 +45,8 @@ Die Innenstadt von Busan, wo sich die **Linien 1 und 2 treffen**. Unterirdische 
 - **Nicht so gut:** kein Meer, belebt und laut.
 - **Wähle es, wenn:** du ein kleines Budget hast oder Tagesausflüge machst (Gyeongju, Gijang).
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Illustration: KChingu</figcaption></figure>
+
 ## Nampo-dong: das alte Busan
 Das Gebiet um den alten Hafen: **Jagalchi-Fischmarkt**, Gukje-Markt, Streetfood am BIFF Square und der Busan Tower. Das Gamcheon Culture Village erreichst du mit einer kurzen Taxifahrt.
 - **Gut:** die „busanigste“ Atmosphäre, Märkte und Streetfood direkt vor der Tür.

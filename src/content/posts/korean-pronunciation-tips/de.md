@@ -34,6 +34,8 @@ Theoretisch ist **ㅐ** (ae) offener als **ㅔ** (e). In der Praxis sprechen die
 | ㅂ 불 | ㅍ 풀 | ㅃ 뿔 |
 | ㅈ 자 | ㅊ 차 | ㅉ 짜 |
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Illustration: KChingu</figcaption></figure>
+
 ## 5. ㄹ (r/l)
 Zwischen Vokalen ist es ein leichtes **Antippen** mit der Zunge, wie das r im spanischen "pero": **사랑** (*sa-rang*). Am Silbenende ist es ein **l**: **말** (*mal*). Doppeltes ㄹㄹ ist ein deutliches l: **빨리** (*ppalli*).
 

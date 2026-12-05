@@ -29,6 +29,8 @@ Kapható az **Incheon, Gimpo és Gimhae (Puszan)** repülőtereken a pultoknál,
 - **Kinek ideális:** hosszabb tartózkodásra, vagy ha **koreai 010-es számot** szeretnél. Néhány koreai app és weboldal koreai telefonszámot kér az azonosításhoz.
 - **Hátránya:** kicseréled az otthoni SIM-edet (hacsak a telefonod nem kétkártyás), és az érkezési pultoknál lehet sor.
 
+<figure class="photo"><img src="/photos/art-subway-map.webp" alt="Getting around by subway" loading="lazy" /><figcaption>Getting around by subway. Illusztráció: KChingu</figcaption></figure>
+
 ## 3. lehetőség: zsebwifi (csoportoknak és családoknak)
 Egy kis router, amit a reptéren kibérelsz, és magaddal viszel.
 

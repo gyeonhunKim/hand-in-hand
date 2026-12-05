@@ -38,6 +38,8 @@ Miért? Mert Koreában a Suneung-pontszám nagyrészt eldönti, melyik egyetemre
 
 A kormány bejelentette, hogy átalakítja a nemzeti vizsgák csalás elleni intézkedéseit. A részletek még nem ismertek, ezért **frissítjük a cikket, amint kiderülnek**.
 
+<figure class="photo"><img src="/photos/art-calendar.webp" alt="A calendar" loading="lazy" /><figcaption>A calendar. Illusztráció: KChingu</figcaption></figure>
+
 ## Jövőre új Suneung
 
 Az idei vizsga **az utolsó volt a jelenlegi formában** (közös és választható tantárgyak). A **2028-as felvételi ciklustól (a 2027. novemberi vizsgától)**:

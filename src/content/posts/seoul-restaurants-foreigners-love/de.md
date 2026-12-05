@@ -33,6 +33,8 @@ Noch ein Samgyetang-Klassiker, der das Gericht **seit 1960** serviert, in der N�
 ### 6. Hadongkwan (하동관): Gomtang
 Ein legendäres Lokal für **Rinderknochensuppe** (곰탕) in Myeongdong. Schlicht, klar, wohltuend und am besten morgens oder zum Mittagessen. Oft schließt es, sobald die Suppe des Tages aus ist.
 
+<figure class="photo"><img src="/photos/kto-gwangjang-market.webp" alt="Gwangjang Market" loading="lazy" /><figcaption>Gwangjang Market. Foto: Korea Tourism Organization / IR 스튜디오 (KOGL Typ 1)</figcaption></figure>
+
 ## 🍗 Food-Straßen, in denen jedes Lokal gut ist
 
 ### 7. Die Dakhanmari-Gasse in Dongdaemun (닭한마리 골목)

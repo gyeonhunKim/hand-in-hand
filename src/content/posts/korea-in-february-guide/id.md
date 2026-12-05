@@ -44,6 +44,8 @@ Cek prakiraan cuaca sebelum berangkat: [Badan Meteorologi Korea](https://www.wea
 - **Pakai hanbok ke istana:** masuknya gratis kalau memakai hanbok. 👉 [Panduan hanbok](/id/posts/hanbok-guide/)
 - Cari tahu apa yang dilakukan keluarga Korea: 👉 [Penjelasan Seollal](/id/posts/seollal-korean-lunar-new-year/) · [Cara mengucapkan Selamat Tahun Baru dalam bahasa Korea](/id/posts/how-to-say-happy-new-year-in-korean/)
 
+<figure class="photo"><img src="/photos/art-calendar.webp" alt="A calendar" loading="lazy" /><figcaption>A calendar. Ilustrasi: KChingu</figcaption></figure>
+
 ## Aktivitas di bulan Februari
 
 - **Jeongwol Daeboreum (21 Februari 2027):** bulan purnama pertama dalam kalender lunar. Orang-orang memecahkan kacang (*bureom*, konon membuat gigi tetap kuat), makan nasi lima biji-bijian, dan beberapa tempat mengadakan acara melihat bulan dan pertunjukan tradisional. Cek jadwal setempat.

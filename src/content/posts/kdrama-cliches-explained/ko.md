@@ -24,6 +24,8 @@ K-드라마를 세 편 이상 봤다면 이 장면들을 분명 봤을 거예요
 ## 5. 어린 시절의 인연
 어릴 때 만났는데 둘 다 기억을 못 해요. 당연히 만났었죠.
 
+<figure class="photo"><img src="/photos/art-film-reel.webp" alt="드라마 보는 시간" loading="lazy" /><figcaption>드라마 보는 시간. 일러스트: KChingu</figcaption></figure>
+
 ## 6. 트럭
 최악의 순간에 트럭이 나타나요. 한국 사람들은 농담으로 **트럭 엔딩**이라고 불러요.
 

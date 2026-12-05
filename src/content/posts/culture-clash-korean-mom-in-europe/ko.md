@@ -42,6 +42,8 @@ pubDate: 2026-12-01T10:59:00Z
 
 ---
 
+<figure class="photo"><img src="/photos/kc-hungary-white-cat-cosmos.webp" alt="헝가리 코스모스와 고양이" loading="lazy" /><figcaption>헝가리 코스모스와 고양이. 사진: KChingu</figcaption></figure>
+
 ## 장면 3: 식당
 
 **엄마:** *(15분째)* 왜 아무도 안 와? 벨은 어디 있어?

@@ -35,6 +35,8 @@ sources:
 3. 한 아이돌의 생카를 모은 <strong>"생카 지도"</strong>도 있어요.
 4. 주소는 **네이버 지도**나 **카카오맵**에 저장. 👉 [지도 앱 가이드](/ko/posts/naver-map-kakao-map-guide/)
 
+<figure class="photo"><img src="/photos/art-music-stage.webp" alt="음악방송 무대" loading="lazy" /><figcaption>음악방송 무대. 일러스트: KChingu</figcaption></figure>
+
 ## 어디에 많을까
 - **홍대·상수·연남**: 제일 많은 곳
 - **성수**: 트렌디한 카페와 팝업 👉 [성수 가이드](/ko/posts/seongsu-seoul-guide/)

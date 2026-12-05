@@ -32,6 +32,8 @@ pubDate: 2026-12-12T05:20:00Z
 
 ---
 
+<figure class="photo"><img src="/photos/kc-rome-lime-bike.webp" alt="A shared bike in Rome" loading="lazy" /><figcaption>A shared bike in Rome. Fotó: KChingu</figcaption></figure>
+
 ## 3. jelenet: Kiszállítás
 
 **Julien:** Koreában tényleg lehet hajnali 2-kor ételt rendelni?

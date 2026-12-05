@@ -23,6 +23,8 @@ Ganó en 2020 un programa de audiciones de televisión de **트로트** (trot, e
 
 Una voz de terciopelo que lleva dos décadas definiendo las baladas coreanas. Esta canción es del drama *My Love from the Star*, así que quizá ya la conozcas.
 
+<figure class="photo"><img src="/photos/art-music-stage.webp" alt="A music show stage" loading="lazy" /><figcaption>A music show stage. Ilustración: KChingu</figcaption></figure>
+
 ## <span class="num">3</span> Kim Kwang-seok (김광석): la leyenda
 
 **Empieza con:** 「서른 즈음에」 (*Around Thirty*, 1994)

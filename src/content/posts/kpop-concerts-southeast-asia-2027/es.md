@@ -42,6 +42,8 @@ El Sudeste Asiático es una de las regiones con más giras de K-pop, y este invi
 ### 🇵🇭 Zona de Manila
 - **BTS – ARIRANG:** 13–14 de marzo de 2027, Philippine Sports Stadium (Bulacan), la última parada de la etapa asiática
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Ilustración: KChingu</figcaption></figure>
+
 ## Calendario rápido
 
 | Cuándo | Quién | Dónde |

@@ -66,6 +66,8 @@ Step by step: [How to buy K-pop concert tickets in Korea as a foreigner](/posts/
 
 More, including where to stay: [Seoul K-pop concert venues guide](/posts/seoul-kpop-concert-venues-where-to-stay/).
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Illustration: KChingu</figcaption></figure>
+
 ## 5. Where to stay
 
 - Olympic Park shows: **Jamsil** or **Gangnam**

@@ -89,6 +89,8 @@ sources:
 
 漢字語が似ている分、意味がずれる単語もあります。たとえば **공부(工夫)** は韓国語で「勉強」、**약속(約束)** は「(人と会う)約束・予定」の意味でもよく使います。わからないときは、例文ごと覚えるのが安全です。
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. イラスト: KChingu</figcaption></figure>
+
 ## おすすめの勉強の順番
 
 1. **ハングルを読めるようにする(数日〜1週間)**:まずは [30分でハングルをマスター](/ja/posts/learn-hangul-30-minutes/) から。[無料のハングル表](/ja/posts/free-printable-hangul-chart/) を印刷して机に貼っておくのもおすすめです。

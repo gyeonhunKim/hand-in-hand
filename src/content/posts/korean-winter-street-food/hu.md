@@ -31,6 +31,8 @@ Puha, enyhén édes zsemle, tetején egy egész tojással. Reggeli, amit a kezed
 
 Levesben főtt nyársak. Végy egy nyársat, a végén nyársanként fizetsz, a **levest pedig ingyen megihatod** papírpohárból.
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. Illusztráció: KChingu</figcaption></figure>
+
 ## 6. Hoppang (호빵): gőzölt béles
 
 Téli időszakban **az éjjel-nappalik gőzölőiben** kapható melegen: vörösbabos, pizzás, zöldséges és még sok más. [Útmutató a koreai éjjel-nappalikhoz](/hu/posts/top5-korean-convenience-store/)

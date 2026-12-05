@@ -28,6 +28,8 @@ Kreuze Daumen und Zeigefinger. Die weltweit berühmteste koreanische Geste; Idol
 ## 머리 위 하트: Arm-Herz
 Beide Arme über dem Kopf zu einem großen Herz. Für große Menschenmengen und Konzerte 👉 [K-Pop-Konzert-Etikette](/de/posts/kpop-concert-etiquette-fanchant/)
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Illustration: KChingu</figcaption></figure>
+
 ## 볼하트 und 꽃받침
 Das Wangen-Herz und der „Blumenhalter“ (Hände unter dem Kinn) sind die niedlichsten. Sie kommen Aegyo schon ziemlich nah 👉 [Aegyo-Ausdrücke](/de/posts/top5-korean-aegyo-phrases/)
 

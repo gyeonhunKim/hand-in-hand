@@ -29,6 +29,8 @@ Marzo es el mes en que Corea despierta del invierno: mañanas frías, tardes tem
 - Unas cuantas **mascarillas KF94** (se venden en cualquier tienda de conveniencia).
 - Crema hidratante y bálsamo labial: el aire todavía es seco. 👉 [Rutina coreana de cuidado de la piel](/es/posts/korean-skincare-ingredients/)
 
+<figure class="photo"><img src="/photos/art-calendar.webp" alt="A calendar" loading="lazy" /><figcaption>A calendar. Ilustración: KChingu</figcaption></figure>
+
 ## Fechas que conviene conocer
 
 | Fecha | |

@@ -45,6 +45,8 @@ Pusat kota Busan, tempat **Jalur 1 dan 2 bertemu**. Ada jalan belanja bawah tana
 - **Kurang bagus:** tidak ada laut, ramai dan bising.
 - **Pilih kalau:** budgetmu terbatas atau kamu mau day trip (Gyeongju, Gijang).
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Ilustrasi: KChingu</figcaption></figure>
+
 ## Nampo-dong: Busan tempo dulu
 Kawasan pelabuhan lama: **Pasar Ikan Jagalchi**, Pasar Gukje, street food BIFF Square, dan Busan Tower. Desa Budaya Gamcheon hanya sebentar naik taksi.
 - **Bagus:** suasana paling "Busan", pasar dan street food ada di depan pintu.

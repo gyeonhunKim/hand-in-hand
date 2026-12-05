@@ -27,6 +27,8 @@ sources:
 
 **이삭토스트** (*Isaac Toast*) es una cadena coreana de tostadas: pan con mantequilla hecho en plancha, con huevo, jamón, queso, repollo y una **salsa dulce** que hace que no se parezca en nada a un sándwich occidental. Es un clásico del desayuno para los coreanos y una de las primeras comidas por las que muchos turistas hacen fila en Myeongdong.
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. Ilustración: KChingu</figcaption></figure>
+
 ## Cómo pedir en Isaac Toast
 
 Muchas sucursales tienen **kiosco** (algunos con inglés); si no, basta con señalar y decir el nombre.

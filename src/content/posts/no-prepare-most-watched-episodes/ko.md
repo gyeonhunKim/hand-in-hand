@@ -39,6 +39,8 @@ sources:
 - **형원: "주당 채씨, 그게 되나 적당히 술 마시는 게"**. 형원의 성이 채. '그게 되나'는 밈 표현.
 - **채령: "폭스 그잡채"**. '그 자체'를 '그잡채'로, 채령의 '채'까지.
 
+<figure class="photo"><img src="/photos/art-music-stage.webp" alt="음악방송 무대" loading="lazy" /><figcaption>음악방송 무대. 일러스트: KChingu</figcaption></figure>
+
 ## 매 회 나오는 술자리 한국어
 짠/건배, 원샷, 주량, 주당, 술게임, 말 놓을까?, 동갑, 해장, 썰, 레전드. → [한국 술자리 예절](/ko/posts/korean-drinking-etiquette/)
 

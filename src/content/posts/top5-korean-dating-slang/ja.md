@@ -28,6 +28,8 @@ words: ["sseom", "mildang", "mossol", "ikssip", "simkung"]
 
 > 나 모쏠이야, 연애 조언은 못 해. *私は恋愛経験ゼロだから、恋愛アドバイスはできないよ。*
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="Hearts" loading="lazy" /><figcaption>Hearts. イラスト: KChingu</figcaption></figure>
+
 ## <span class="num">4</span> 읽씹 (ikssip):既読スルー
 
 **읽다**(読む)+**씹다**(噛む、スラングで「無視する」)。カカオトークでは、メッセージの横にある小さな「1」が、相手が読むと消えます。1が消えたのに返信が来ない……それが읽씹です。

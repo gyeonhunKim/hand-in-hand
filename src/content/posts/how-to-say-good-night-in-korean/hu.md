@@ -23,6 +23,8 @@ Az idolok ezzel zárják az élő adásaikat, a párok minden este elküldik, é
 
 A 잘 자 szó szerint azt jelenti: „aludj jól”. Az 안녕히 주무세요 a tiszteletteljes változat, ezt mondd, ha egy koreai családnál szállsz meg.
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Illusztráció: KChingu</figcaption></figure>
+
 ## Jó reggelt
 
 A koreaiban nincs egyetlen bevett „jó reggelt”. Az emberek 안녕하세요-t mondanak, vagy megkérdezik, jól aludtál-e:

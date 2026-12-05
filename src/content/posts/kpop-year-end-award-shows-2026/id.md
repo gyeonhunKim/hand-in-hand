@@ -48,6 +48,8 @@ Tanggal berasal dari pengumuman penyelenggara melalui media yang tercantum di su
 - **SBS Gayo Daejeon** berusia 30 tahun ini dan digelar selama **dua malam saat Natal** untuk pertama kalinya di KINTEX (Sports Kyunghyang).
 - **Golden Disc Awards** digelar di **Vietnam untuk pertama kalinya** (Korea JoongAng Daily).
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Ilustrasi: KChingu</figcaption></figure>
+
 ## Pemenang hadiah utama (daesang) 2026
 
 **MMA2026** (Melon Music Awards, 14–15 Nov, Gocheok Sky Dome)

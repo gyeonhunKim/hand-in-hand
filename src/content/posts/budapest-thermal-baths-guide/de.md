@@ -36,6 +36,8 @@ Für Koreaner bedeutet "heiße Quelle" ein Badehaus. Ein Budapester Bad ist eher
 3. Wechsle zwischen Becken mit unterschiedlichen Temperaturen, **jeweils 20–30 Minuten**, und trink Wasser.
 4. Die Preise hängen von Tag, Uhrzeit und Spind oder Kabine ab. **Schau auf der offiziellen Website nach**; online buchen ist am einfachsten.
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Illustration: KChingu</figcaption></figure>
+
 ## Lokale Tipps
 - **Széchenyi an einem Winterabend** ist das Beste: eiskalte Luft, dampfendes Wasser.
 - Am Wochenende nachmittags ist es voll; **wochentags morgens** ist es ruhig.

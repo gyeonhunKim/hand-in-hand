@@ -34,6 +34,8 @@ Elméletben a **ㅐ** (ae) nyitottabb, mint a **ㅔ** (e). A valóságban az 50 
 | ㅂ 불 | ㅍ 풀 | ㅃ 뿔 |
 | ㅈ 자 | ㅊ 차 | ㅉ 짜 |
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Illusztráció: KChingu</figcaption></figure>
+
 ## 5. ㄹ (r/l)
 Hangzók között könnyű **pergetett** hang, mint a spanyol "pero" r-je: **사랑** (*sa-rang*). A szótag végén **l**: **말** (*mal*). A kettős ㄹㄹ tiszta l: **빨리** (*ppalli*).
 

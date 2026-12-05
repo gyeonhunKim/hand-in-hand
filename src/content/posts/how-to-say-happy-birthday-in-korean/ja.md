@@ -30,6 +30,8 @@ words: [saengil, miyeokguk, saengil-cafe, myeot-sal]
 
 *saeng-il chu-ka-ham-ni-da / sa-rang-ha-neun (名前) / saeng-il chu-ka-ham-ni-da*。友達同士では、くだけた **생일 축하해** で歌うこともあり、そのあとみんなで拍手します。ろうそくを立てたケーキが定番で、誕生日の朝に **わかめスープ (미역국, *miyeokguk*)** を食べる家庭も多いです。
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="Hearts" loading="lazy" /><figcaption>Hearts. イラスト: KChingu</figcaption></figure>
+
 ## カードやコメントに書く一言
 
 - **생일 축하해! 행복한 하루 보내!** (*haeng-bo-kan ha-ru bo-nae*)：「お誕生日おめでとう！幸せな一日を過ごしてね！」

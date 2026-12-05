@@ -35,6 +35,8 @@ pubDate: 2026-12-03T12:20:00Z
 ## 가는 법
 **종로3가역**(1·3·5호선) **4번 출구**, 길 건너 2\~3분. 출구가 많으니 지도 확인.
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="공책을 펼친 공부 책상" loading="lazy" /><figcaption>공책을 펼친 공부 책상. 일러스트: KChingu</figcaption></figure>
+
 ## 반나절 코스
 1. 오전 **창덕궁**과 후원(예약 필수, 월요일 휴궁) 👉 [서울 궁궐](/ko/posts/seoul-palaces-guide/)
 2. 점심 익선동, 평일이 덜 붐벼요

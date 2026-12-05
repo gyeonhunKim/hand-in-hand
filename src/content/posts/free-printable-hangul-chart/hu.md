@@ -18,6 +18,8 @@ A koreai olvasás tanulása itt kezdődik. Készítettem egy **egyoldalas hangul
 - **10 alap magánhangzó** és **11 összetett magánhangzó**
 - Hogyan épül fel egy szótag a betűkből: ㅎ + ㅏ + ㄴ = **한**
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. Illusztráció: KChingu</figcaption></figure>
+
 ## Hogyan használd?
 1. Először a magánhangzókat tanuld meg: ezek csak vonalak és pontok.
 2. Utána jönnek a mássalhangzók, naponta párat.

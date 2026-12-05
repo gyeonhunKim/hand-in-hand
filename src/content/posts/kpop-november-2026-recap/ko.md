@@ -33,6 +33,8 @@ sources:
 
 **처음 들을 거면:** 태연. 정규 앨범이라 발라드부터 신나는 곡까지 다 들어 있어요.
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="콘서트장의 응원봉 물결" loading="lazy" /><figcaption>콘서트장의 응원봉 물결. 일러스트: KChingu</figcaption></figure>
+
 ## 2026 MAMA 어워즈: 오사카에서 이틀
 
 **2026 MAMA AWARDS**는 **11월 20\~21일 일본 오사카 교세라 돔**에서 열렸고, Mnet Plus로 전 세계에 생중계됐어요. 첫날 **CL, 엔하이픈**, 둘째 날 **빅뱅, 아이브, 르세라핌, 나연**이 출연진으로 발표됐죠. 나연은 같은 주에 컴백과 MAMA 무대를 둘 다 한 셈이에요.

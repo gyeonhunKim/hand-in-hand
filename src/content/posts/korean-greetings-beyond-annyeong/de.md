@@ -46,6 +46,8 @@ Du verlässt ein Café? Du sagst **안녕히 계세요**, das Personal sagt **�
 - **감사합니다!** beim Bezahlen oder Gehen. Antworte ebenfalls **감사합니다** oder **수고하세요**.
 - 👉 Mehr für Restaurants: [Top 5 Korean restaurant phrases](/de/posts/top5-korean-restaurant-phrases/) · Hotels: [Korean phrases for hotels](/de/posts/korean-phrases-for-hotels/)
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Illustration: KChingu</figcaption></figure>
+
 ## Verbeugen
 Ein kleines **Nicken oder eine leichte Verbeugung** gehört zu 안녕하세요, besonders bei älteren Menschen. Eine tiefere Verbeugung ist für förmliche Momente. Es muss nicht perfekt sein; ein Lächeln und ein Nicken wirken schon höflich.
 

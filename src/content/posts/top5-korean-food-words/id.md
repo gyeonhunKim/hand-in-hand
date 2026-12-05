@@ -20,6 +20,8 @@ K-drama itu pada dasarnya acara masak-makan dengan alur cerita. 🍜 Lima kata i
 
 **혼자** (sendiri) + **밥** (makan). Dulu di Korea terasa agak canggung, sekarang sudah sangat biasa. Banyak restoran bahkan punya kursi khusus untuk satu orang.
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. Ilustrasi: KChingu</figcaption></figure>
+
 ## <span class="num">3</span> 먹방 (meokbang): acara makan
 
 **먹다** (makan) + **방송** (siaran). Video orang makan, sering kali dalam porsi yang luar biasa banyak. Satu kata Korea yang kini dipakai seluruh dunia: *mukbang*.

@@ -23,6 +23,8 @@ K-Beauty direkt aus Korea zu bestellen ist 2026 etwas teurer geworden. Hier sieh
 - Die endgültige Einstufung und den Zoll bestimmt **der Zoll deines Landes**.
 - In **Frankreich** gibt es zusätzlich eine **Steuer auf kleine Pakete** (seit dem 1. März 2026), die zusammen mit der Mehrwertsteuer dem Empfänger berechnet wird.
 
+<figure class="photo"><img src="/photos/art-skincare-shelf.webp" alt="Skincare on a shelf" loading="lazy" /><figcaption>Skincare on a shelf. Illustration: KChingu</figcaption></figure>
+
 ## So vermeidest du Überraschungen
 
 1. **Prüfe die Gesamtsumme an der Kasse**: Die Produktpreise bei Olive Young Global enthalten keine Zölle oder Steuern.

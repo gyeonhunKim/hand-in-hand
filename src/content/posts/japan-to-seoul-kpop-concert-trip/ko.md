@@ -20,6 +20,8 @@ sources:
 
 ## 핵심 정리
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="콘서트장의 응원봉 물결" loading="lazy" /><figcaption>콘서트장의 응원봉 물결. 일러스트: KChingu</figcaption></figure>
+
 - **항공:** 하네다–김포 직항은 평균 약 2시간 20분 (KAYAK). 김포에서 **5호선**(마천 방면)을 타면 **올림픽공원**(KSPO DOME)까지 환승 없이 가요. 나리타·간사이·주부·후쿠오카 등에서는 인천 직항이 많고, **인스파이어 아레나** 공연이면 인천이 정답이에요.
 - **입국:** 일본 여권은 관광 무비자. 일본은 **K-ETA 한시 면제** 대상이고, 법무부가 **2027년 12월 31일까지 연장**했어요 (2026년 11월 23일 발표). 대신 **전자입국신고**는 보통 필요해요. → [K-ETA 2027](/ko/posts/korea-travel-k-eta-2027/)
 - **예매:** NOL 티켓(구 인터파크), 멜론티켓, YES24 글로벌. 입장 때 **여권과 예매자 이름**을 대조할 수 있어서, 이름은 여권 표기 그대로. → [외국인 콘서트 예매 방법](/ko/posts/how-to-buy-kpop-concert-tickets-korea/)

@@ -24,6 +24,8 @@ A **Kakao T** (카카오 T) az, amivel a koreaiak taxit hívnak. Sok turista kü
 - **Korail Talk** (코레일톡) a KTX vonatokhoz (van angol Korail weboldal is).
 - **SRT** a dél-szöuli Suseo állomásról induló vonatokhoz.
 
+<figure class="photo"><img src="/photos/art-subway-map.webp" alt="Getting around by subway" loading="lazy" /><figcaption>Getting around by subway. Illusztráció: KChingu</figcaption></figure>
+
 ## Üzenetek: KakaoTalk
 Minden koreai a **KakaoTalkot** (카카오톡) használja, úgy, mint nálunk a Messengert. Ha koreai barátokra teszel szert, meg fogják kérdezni: **„카톡 있어요?”** (Van KakaoTalkod?)
 

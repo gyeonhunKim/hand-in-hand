@@ -40,6 +40,8 @@ Olyan érzés, mintha az idolodnak üzenegetnél: üzeneteket, fotókat és hang
 - **Automatikusan megújul.** Ha nem használod, mondd le az app store-ban.
 - Az **app és a web árai** eltérhetnek; a weben vásárolni néha olcsóbb.
 
+<figure class="photo"><img src="/photos/art-photocards.webp" alt="Photocards and fan goods" loading="lazy" /><figcaption>Photocards and fan goods. Illusztráció: KChingu</figcaption></figure>
+
 ## Rajongói klubtagság vagy DM: mi éri meg?
 - **Koncertre mész?** A **rajongói klubtagság** fontosabb az elővételek miatt. 👉 [Hogyan vegyél K-pop koncertjegyet Koreában](/hu/posts/how-to-buy-kpop-concert-tickets-korea/)
 - **Napi kapcsolatot szeretnél?** Egy **DM/Bubble** a **최애** (kedvenc) idolodhoz bőven elég.

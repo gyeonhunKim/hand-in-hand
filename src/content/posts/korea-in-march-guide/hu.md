@@ -29,6 +29,8 @@ Márciusban Korea felébred a téli álomból: hideg reggelek, meleg délutánok
 - Néhány **KF94 maszk** (bármelyik kisbolt árulja).
 - Hidratáló krém és ajakbalzsam: a levegő még száraz. 👉 [Koreai bőrápolási rutin](/hu/posts/korean-skincare-ingredients/)
 
+<figure class="photo"><img src="/photos/art-calendar.webp" alt="A calendar" loading="lazy" /><figcaption>A calendar. Illusztráció: KChingu</figcaption></figure>
+
 ## Fontos dátumok
 
 | Dátum | |

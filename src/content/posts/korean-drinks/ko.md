@@ -42,6 +42,8 @@ updatedDate: 2026-12-05T11:30:00Z
 
 예: *아이스 아메리카노 큰 거 하나 포장이요.* "영수증 필요하세요?"에는 "괜찮아요"로 대답하면 된다는 것도요.
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="밥, 찌개, 반찬이 놓인 한국식 밥상" loading="lazy" /><figcaption>밥, 찌개, 반찬이 놓인 한국식 밥상. 일러스트: KChingu</figcaption></figure>
+
 ## 추천해 줄 한국 음료
 
 식혜, 수정과, 유자차, 보리차, 바나나우유, 막걸리. 외국인 친구들이 특히 바나나우유와 유자차를 좋아해요.

@@ -33,6 +33,8 @@ Starbucks Corea tiene varias **tiendas temáticas por región**. Dos fáciles de
 
 Hay otras, como Yangpyeong DTR, The Bukhangang R y Daegu Jongno Gotaek (en una casa tradicional). Los horarios y menús cambian, así que consulta antes de ir.
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. Ilustración: KChingu</figcaption></figure>
+
 ## 3. Menús y merchandising solo de Corea
 
 - **Las tiendas de Jeju** venden bebidas y comida exclusivas de Jeju, hechas con ingredientes locales. Mira nuestra [guía de Jeju](/es/posts/jeju-travel-guide/).

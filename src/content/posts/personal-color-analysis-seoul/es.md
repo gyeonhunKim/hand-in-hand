@@ -20,6 +20,8 @@ Una asesora sostiene decenas de muestras de tela de colores (**드레이프**) b
 
 La mayoría de los estudios dividen cada estación en más subtipos (por ejemplo, "primavera light" o "invierno bright").
 
+<figure class="photo"><img src="/photos/art-skincare-shelf.webp" alt="Skincare on a shelf" loading="lazy" /><figcaption>Skincare on a shelf. Ilustración: KChingu</figcaption></figure>
+
 ## Cómo suele ser una sesión
 1. Llegas **sin maquillaje** (o te lo quitas allí).
 2. Prueba con telas: cálido vs. frío, luego claro vs. profundo, brillante vs. apagado.

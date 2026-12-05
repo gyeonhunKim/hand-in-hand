@@ -58,6 +58,8 @@ Pledis asked fans **not to go** to enlistment ceremonies or service sites. Membe
 
 SM Entertainment announced both December 2025 enlistments on the same day, and the two went to basic training together.
 
+<figure class="photo"><img src="/photos/art-confetti-stage.webp" alt="Confetti on stage" loading="lazy" /><figcaption>Confetti on stage. Illustration: KChingu</figcaption></figure>
+
 ## Stray Kids: the first member goes in 2027
 
 JYP Entertainment announced on **5 November 2026** that **Lee Know** will start his mandatory service in the **first quarter of 2027**. He is the first Stray Kids member to enlist. The exact date and type of service haven't been announced yet, and he won't be on tour stops after his enlistment date. Stray Kids fans: here's [who Felix is](/posts/who-is-stray-kids-felix/), from a Korean.

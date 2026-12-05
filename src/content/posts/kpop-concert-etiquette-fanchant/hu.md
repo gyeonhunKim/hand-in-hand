@@ -61,6 +61,8 @@ További infó: [K-pop lightstick útmutató](/hu/posts/kpop-lightstick-guide/).
 - Nézd meg a hivatalos közleményben a **nyitvatartást, a fizetési módokat** (Koreában gyakori a kártya) és a személyenkénti limitet.
 - A sorban állásnál számít a kedvesség: nincs sorbaelőzés, és nem foglalunk helyet tíz barátnak.
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Illusztráció: KChingu</figcaption></figure>
+
 ## 6. Fotók és videók
 
 Itt rontják el a legtöbben az első alkalommal.

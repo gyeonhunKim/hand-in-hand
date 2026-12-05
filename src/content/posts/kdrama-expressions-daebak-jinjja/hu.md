@@ -49,6 +49,8 @@ Az angol "fighting" szóból ered, de azt jelenti: "hajrá!", ökölbe szorítot
 ### 어머 (eomeo)
 Meglepetés: lehet jó, rossz vagy pletyka. **어머, 진짜?** = "Jaj, tényleg?!"
 
+<figure class="photo"><img src="/photos/art-film-reel.webp" alt="Drama time" loading="lazy" /><figcaption>Drama time. Illusztráció: KChingu</figcaption></figure>
+
 ## Használhatod őket Koreában?
 Igen, a legtöbbet! A **대박**, **진짜**, **파이팅** és **맛있어요** megnevetteti és megszereti veled a koreai barátaidat. Légy óvatos a **미쳤다** és a **됐어** kifejezésekkel idegenek vagy idősebbek előtt: közvetlenek, és udvariatlanul hangozhatnak. Udvarias alapok 👉 [Hogyan mondjunk köszönetet koreaiul](/hu/posts/how-to-say-thank-you-in-korean/) · [Hogyan kérjünk bocsánatot koreaiul](/hu/posts/how-to-say-sorry-in-korean/)
 

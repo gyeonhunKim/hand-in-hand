@@ -22,6 +22,8 @@ Von „self camera". **셀카 찍자!** = Lass uns ein Selfie machen! **셀카�
 ## <span class="num">4</span> 노트북 (noteubuk): Laptop
 Ein „Notebook" ist in Korea ein Laptop. Ein Notizbuch aus Papier heißt **공책** (*gongchaek*).
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Illustration: KChingu</figcaption></figure>
+
 ## <span class="num">5</span> 원룸 (wonrum): Einzimmerwohnung
 „One room". Dort fangen die meisten jungen Koreaner an, die allein wohnen, und es ist der Schauplatz in der Hälfte aller K-Dramen.
 

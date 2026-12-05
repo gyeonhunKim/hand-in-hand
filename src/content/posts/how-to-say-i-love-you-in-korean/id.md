@@ -53,6 +53,8 @@ Ungkapan lain:
 - **보고 싶어 / 보고 싶어요** (*bogo sipeo / bogo sipeoyo*): aku kangen kamu. Pasangan mengucapkannya terus-menerus.
 - **내 거 해 줄래?** (*nae geo hae jullae?*): "Mau jadi milikku?" Kalimat klasik drama.
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="Hearts" loading="lazy" /><figcaption>Hearts. Ilustrasi: KChingu</figcaption></figure>
+
 ## Siapa mengucapkannya ke siapa
 - **Pasangan:** 사랑해 setiap saat, sering dengan panggilan sayang: **자기야** (*jagiya*, sayang) atau **오빠** (*oppa*, panggilan perempuan untuk pacar yang lebih tua). 👉 [Arti sebenarnya "oppa"](/learn/oppa/)
 - **Keluarga:** generasi yang lebih tua jarang mengucapkannya langsung, tapi sekarang orang tua dan anak sering bilang **사랑해** atau **많이 사랑해**, terutama lewat pesan.

@@ -20,6 +20,8 @@ words: ["chimaek", "honbap", "meokbang", "somaek", "ramyeon-gallae"]
 
 **혼자**(一人)+**밥**(ごはん)。以前は韓国でも少し気まずい雰囲気がありましたが、今ではすっかり普通のことです。一人席のあるお店もたくさんあります。
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. イラスト: KChingu</figcaption></figure>
+
 ## <span class="num">3</span> 먹방 (meokbang):食べる配信
 
 **먹다**(食べる)+**방송**(放送)。人が食べる様子を映した動画で、とんでもない量を食べることもよくあります。今や世界中で使われている韓国語の一つで、*mukbang*と呼ばれています。

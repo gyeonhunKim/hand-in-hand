@@ -26,6 +26,8 @@ A **temple stay** (템플스테이) is a night (or a day) in a Korean Buddhist t
 - Speak quietly, no alcohol or meat, and follow the schedule.
 - Rooms are simple: you sleep on mats on a heated floor, sometimes in shared rooms by gender.
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Illustration: KChingu</figcaption></figure>
+
 ## What to bring
 Toiletries, a towel (check if provided), warm socks, a light jacket for the early morning, and an open mind.
 

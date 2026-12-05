@@ -48,6 +48,8 @@ Az időpontok a szervezők bejelentéseiből származnak, a forrásoknál megjel
 - Az **SBS Gayo Daejeon** idén 30 éves, és először rendezik **két estén át karácsonykor** a KINTEX-ben (Sports Kyunghyang).
 - A **Golden Disc Awards** először látogat **Vietnamba** (Korea JoongAng Daily).
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Illusztráció: KChingu</figcaption></figure>
+
 ## A 2026-os fődíjak (daesang) nyertesei
 
 **MMA2026** (Melon Music Awards, nov. 14–15., Gocheok Sky Dome)

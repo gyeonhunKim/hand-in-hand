@@ -39,6 +39,8 @@ Wenn du mit jemandem trinkst, der deutlich älter ist (ein Chef, die Eltern eine
 | Makgeolli | 막걸리 | Milchiger Reiswein, an Regentagen mit herzhaften Pfannkuchen (파전) beliebt |
 | Fruchtsoju | 과일 소주 | Süßerer, schwächerer Soju mit Geschmack |
 
+<figure class="photo"><img src="/photos/kto-samgyeopsal.webp" alt="Samgyeopsal (pork belly)" loading="lazy" /><figcaption>Samgyeopsal (pork belly). Foto: Korea Tourism Organization / 프레임스튜디오 (KOGL Typ 1)</figcaption></figure>
+
 ## Anju: Essen zu den Getränken
 Koreaner trinken selten ohne Essen. Klassische **안주**: Brathähnchen, 삼겹살 (Schweinebauch), 파전, 떡볶이, getrockneter Tintenfisch, Obstplatten. In Korea bestellt man meist Essen für den ganzen Tisch und teilt.
 

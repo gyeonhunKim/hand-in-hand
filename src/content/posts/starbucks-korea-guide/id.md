@@ -33,6 +33,8 @@ Starbucks Korea punya sejumlah **gerai bertema daerah**. Dua yang mudah dijangka
 
 Ada juga Yangpyeong DTR, The Bukhangang R, dan Daegu Jongno Gotaek (di dalam rumah tradisional). Jam buka dan menu bisa berubah, jadi cek dulu sebelum pergi.
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. Ilustrasi: KChingu</figcaption></figure>
+
 ## 3. Menu dan merchandise khusus Korea
 
 - **Gerai di Jeju** menjual minuman dan makanan khusus Jeju yang dibuat dengan bahan lokal. Lihat [panduan Jeju](/id/posts/jeju-travel-guide/) kami.

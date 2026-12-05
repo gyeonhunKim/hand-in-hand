@@ -18,6 +18,8 @@ pubDate: 2026-12-01T04:00:00Z
 
 フライパンで焼いた生地の中に、とろけた黒砂糖、シナモン、ナッツが入っています。気をつけてください。中身は溶岩のように熱いです。
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. イラスト: KChingu</figcaption></figure>
+
 ## <span class="num">3</span> 군고구마 (gun-goguma):焼き芋
 
 **군**(焼いた)+ **고구마**(さつまいも)。路上のドラム缶オーブンで売られていて、家ではキムチと一緒に食べます。

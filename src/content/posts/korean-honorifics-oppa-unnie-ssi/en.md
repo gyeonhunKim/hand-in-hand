@@ -23,6 +23,8 @@ So a male idol calls his older bandmate **hyung**, while a female fan calls her 
 - **이름 + 씨** (*ssi*): polite, for people around your age or younger, e.g. 민지 씨. Never for your own name, and not for your boss.
 - **님** (*nim*): more respectful, e.g. **선생님** (teacher), **사장님** (boss/owner), and online for anyone: 고객님 (dear customer).
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Illustration: KChingu</figcaption></figure>
+
 ## 선배 (seonbae) and 후배 (hubae)
 
 - **선배**: someone who started school or work **before** you.

@@ -28,6 +28,8 @@ sources:
 - **여권 인증 예약:** 한국 휴대폰 번호 없이 여권으로 인증해서 일부 식당·서비스 예약과 결제 가능(네이버).
 - 여행 전에 **장소 저장** 목록을 만들어 두면 편해요.
 
+<figure class="photo"><img src="/photos/art-subway-map.webp" alt="지하철로 이동하기" loading="lazy" /><figcaption>지하철로 이동하기. 일러스트: KChingu</figcaption></figure>
+
 ## 카카오맵: 든든한 보조
 
 - 한국인이 많이 쓰고 정확해요. **실시간 버스 도착** 정보가 좋아요.

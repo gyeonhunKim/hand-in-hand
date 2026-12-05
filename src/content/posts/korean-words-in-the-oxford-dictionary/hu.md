@@ -42,6 +42,8 @@ Az OED **2021 szeptemberében** jelentette be a frissítést, és azt mondta, ez
 
 **Minden más (4):** hanbok (한복, hagyományos viselet), Konglish (koreai-angol), PC bang (피시방), tang soo do (당수도, harcművészet).
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Illusztráció: KChingu</figcaption></figure>
+
 ## Régebbi koreai szavak, amelyek már az angolban voltak
 
 Néhány koreai szó jóval 2021 előtt bekerült a szótárba, például a **kimchi**, a **taekwondo**, a **hangul** (a koreai ábécé) és a **chaebol** (családi irányítású vállalatcsoportok). A 2021-es frissítés azért volt különleges, mert egyszerre rengeteg szó került be, többségük a mindennapi kultúrából.

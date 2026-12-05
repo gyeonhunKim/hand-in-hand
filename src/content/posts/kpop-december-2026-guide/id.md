@@ -42,6 +42,8 @@ Biasanya masih ada rilisan lain yang diumumkan selama bulan ini, terutama single
 
 Panduan lengkap beserta cara menontonnya: [K-pop year-end award shows 2026](/id/posts/kpop-year-end-award-shows-2026/)
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Ilustrasi: KChingu</figcaption></figure>
+
 ## Ulang tahun bulan Desember 🎂
 
 | Tanggal | Idol | Grup |

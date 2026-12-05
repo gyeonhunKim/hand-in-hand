@@ -33,6 +33,8 @@ Sprich es in einem Atemzug: *sae-hae-bong-ma-ni-ba-deu-se-yo*. 복 + 많 verschm
 | **건강하세요** | geon-gang-ha-se-yo | bleib gesund (an Ältere) |
 | **새해에는 꽃길만 걸어요** | kkot-gil-man geo-reo-yo | „Mögest du nur auf Blumenpfaden gehen“, ein Fan-Liebling |
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Illustration: KChingu</figcaption></figure>
+
 ## Wann sagen Koreaner das?
 
 **Zweimal!** Am **1. Januar** (Neujahr nach dem Sonnenkalender) und noch einmal an **Seollal**, dem Mondneujahr, das 2027 Anfang Februar stattfindet. An Seollal verbeugen sich die Kinder vor den Älteren, sagen 새해 복 많이 받으세요 und bekommen oft Neujahrsgeld. Mehr dazu: [Seollal erklärt](/de/posts/seollal-korean-lunar-new-year/).

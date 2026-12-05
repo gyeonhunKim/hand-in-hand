@@ -24,6 +24,8 @@ words: ["ipdeok", "deokjil", "jikkaem", "ttechang", "bonjin"]
 
 > 요즘 덕질하느라 바빠. *最近ファン活動で忙しいんだ。*
 
+<figure class="photo"><img src="/photos/art-photocards.webp" alt="Photocards and fan goods" loading="lazy" /><figcaption>Photocards and fan goods. イラスト: KChingu</figcaption></figure>
+
 ## <span class="num">3</span> 직캠 (jikkaem):ファンカム
 
 パフォーマンス全体を通して**メンバー1人**を追い続ける動画です。音楽番組が公式のものを公開しますし、ファンもコンサートで自分で撮影します。バズったファンカムで、一夜にして有名になったメンバーもいます。

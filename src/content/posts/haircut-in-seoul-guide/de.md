@@ -27,6 +27,8 @@ Koreanische Friseursalons (미용실, *miyongsil*) sind berühmt für weich gest
 
 Frag nach dem **Gesamtpreis, bevor sie anfangen**: **"총 얼마예요?"** (*chong eolmayeyo?*). Die Preise unterscheiden sich stark von Salon zu Salon, also check sie vorher.
 
+<figure class="photo"><img src="/photos/art-skincare-shelf.webp" alt="Skincare on a shelf" loading="lazy" /><figcaption>Skincare on a shelf. Illustration: KChingu</figcaption></figure>
+
 ## Beliebte koreanische Styles
 
 - **Layered Cut** (레이어드컷) und **Hush Cut** (허쉬컷) für lange Haare

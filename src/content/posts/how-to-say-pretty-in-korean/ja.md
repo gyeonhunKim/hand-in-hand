@@ -31,6 +31,8 @@ words: [jalsaenggyeotda, bijueol, aegyo, jjang]
 - **미쳤다**(*mi-chyeot-da*):直訳は「狂ってる」で、「やばい、すごい!」という意味のスラングです(「비주얼 미쳤다」=ビジュアルがやばい)
 - **존예 / 존잘**:「超きれい/超イケメン」を意味するとても強いスラングです。よく知らない相手には使わないようにしましょう。
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="Hearts" loading="lazy" /><figcaption>Hearts. イラスト: KChingu</figcaption></figure>
+
 ## 丁寧に言うには
 
 年上の人や初対面の人には**-요**をつけて、**예뻐요**、**멋있어요**と言います。知らない人の容姿に触れると、プライベートに踏み込んだ印象になることもあります。目上の方には、服をほめるほうが無難です。**옷이 예뻐요**(「お洋服がきれいですね」)。

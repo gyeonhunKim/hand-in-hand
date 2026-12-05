@@ -33,6 +33,8 @@ image: /photos/kto-samgyeopsal.webp
 ### 6. 하동관: 곰탕
 명동의 전설적인 **곰탕** 집이에요. 맑고 담백하고 든든해서 아침이나 점심에 최고예요. 그날 국물이 떨어지면 일찍 문을 닫기도 해요.
 
+<figure class="photo"><img src="/photos/kto-gwangjang-market.webp" alt="광장시장" loading="lazy" /><figcaption>광장시장. 사진: 한국관광공사 / IR 스튜디오 (공공누리 제1유형)</figcaption></figure>
+
 ## 🍗 어디 들어가도 좋은 먹자골목
 
 ### 7. 동대문 닭한마리 골목

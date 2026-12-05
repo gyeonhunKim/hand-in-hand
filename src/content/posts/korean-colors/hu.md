@@ -23,6 +23,8 @@ Mi a kedvenc színed? Mentsd el a táblázatot, oszd meg a tanulócsoportoddal, 
 
 ## Egy koreai tippje
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Illusztráció: KChingu</figcaption></figure>
+
 A **색** (*saek*) színt jelent, ezért a legtöbb színnév **색**-re végződik. Nélküle melléknevek lesznek belőlük: **빨간 사과** (piros alma), **파란 하늘** (kék ég). Érdekesség: az idősebb koreaiak a közlekedési lámpa zöldjét néha **파란불**-nak, vagyis „kék fénynek" hívják.
 
 <div class="kcorner">

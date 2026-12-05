@@ -60,6 +60,8 @@ Hänge **‑(으)ㄴ 거** an ein Verb: **합격한 거 축하해!** (*hap-gyeo-
 
 **전역 축하해요** schreiben Fans, wenn ein Idol seinen Militärdienst beendet hat.
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="Hearts" loading="lazy" /><figcaption>Hearts. Illustration: KChingu</figcaption></figure>
+
 ## Etwas stärker ausdrücken
 - **진심으로 축하드립니다** (*jin-si-meu-ro chu-ka-deu-rim-ni-da*): Ich gratuliere dir von Herzen. Perfekt für Karten und Reden.
 - **정말 축하해!** / **너무 축하해!**: wirklich, ich freu mich so für dich.

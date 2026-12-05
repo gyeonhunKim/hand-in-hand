@@ -52,6 +52,8 @@ Un gran parque en el borde del barrio con praderas, un recinto de ciervos, jardi
 ### K-pop: KWANGYA de SM
 **SM Entertainment** (aespa, NCT, RIIZE, Red Velvet…) tiene su edificio cerca de la estación Seoul Forest, con **KWANGYA@SEOUL**, la tienda oficial y espacio de exposiciones, en su interior. Muchas pop-ups de K-pop y birthday cafés también se organizan en Seongsu. 👉 [Guía de lugares de K-pop en Seúl](/es/posts/seoul-kpop-places-guide/)
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Ilustración: KChingu</figcaption></figure>
+
 ## Un plan sencillo de un día
 - **11:00:** Estación Seoul Forest → paseo por Seoul Forest → KWANGYA si eres fan.
 - **13:00:** almuerzo cerca de Seoul Forest o de Yeonmujang-gil.

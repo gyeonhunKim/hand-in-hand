@@ -21,6 +21,8 @@ sources:
 ## Cómo llegar con un tour (lo más fácil)
 Los tours de un día desde Seúl te recogen en zonas céntricas como Myeongdong u Hongdae y combinan Nami con lugares difíciles de alcanzar en transporte público: el **Garden of Morning Calm**, **Petite France**, el **Gangchon Rail Bike** o **Alpaca World**. Es una buena opción si quieres ver varios sitios en un día sin cambiar de tren.
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Ilustración: KChingu</figcaption></figure>
+
 ## Entradas
 La isla Nami llama a su entrada **"visa"**, porque la isla se autodenomina en broma la "República de Naminara". La entrada **incluye el ferry de ida y vuelta**. En el momento de escribir esto, una entrada de adulto costaba aproximadamente **₩16,000–19,000**; consulta el precio actual antes de ir. También hay una **tirolesa** hacia la isla si quieres una entrada espectacular.
 

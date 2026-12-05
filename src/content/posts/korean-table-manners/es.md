@@ -32,6 +32,8 @@ Si en tu viaje comes con una familia coreana, con compañeros de trabajo o con a
 - En los restaurantes de barbacoa, la persona más cercana a la parrilla (a menudo la más joven) cocina y corta. Ofrecerte a ayudar queda muy bien: **제가 할게요** (*jega halgeyo*, lo hago yo).
 - Las servilletas de papel están en la mesa; el agua suele ser de **autoservicio**, en un dispensador.
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. Ilustración: KChingu</figcaption></figure>
+
 ## Modales al beber
 - **Sirve a los demás** y deja que otros te sirvan a ti. Sostén tu vaso con **las dos manos** cuando te sirva alguien mayor.
 - Cuando bebas delante de alguien mucho mayor, **gira un poco la cabeza** hacia un lado.

@@ -35,6 +35,8 @@ Insadong ist als Seouls traditionelle Straße berühmt und liegt zentral. Heute 
 ## So kommst du hin
 **Station Jongno 3-ga** (Linien 1, 3, 5), **Ausgang 4**: Überquere die Straße, und in 2–3 Minuten bist du in den Gassen. Die Station ist groß, prüf deshalb die Ausgangsnummer in Naver Map.
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Illustration: KChingu</figcaption></figure>
+
 ## Ein Halbtagesplan
 1. **Später Vormittag:** **Changdeokgung** und sein Geheimer Garten (Führung, vorher buchen; montags geschlossen) 👉 [Seouls Paläste im Überblick](/de/posts/seoul-palaces-guide/)
 2. **Mittagessen:** Ikseon-dongs Gassen. Ein Mittagessen unter der Woche schlägt die Warteschlangen am Wochenende.

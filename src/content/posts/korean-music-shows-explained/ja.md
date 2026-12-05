@@ -30,6 +30,8 @@ K-POPグループは毎週テレビの音楽番組に出演していて、ファ
 ## 1위と첫 1위
 **1위**（イルィ）= 1位。**첫 1위**（チョッ イルィ）= グループの**初めての**1位。小さな事務所のグループなら何年もかかることもあり、だからアイドルは泣き、両親に感謝し、ファンはグループ名を世界のトレンドに入れます。
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. イラスト: KChingu</figcaption></figure>
+
 ## アンコールステージ（앵콜 무대）
 1位のグループがトロフィーを持ってもう一度歌います。泣いたり笑ったりしながらの生歌、抱き合うメンバー、歌詞を忘れる人。最高にぐちゃぐちゃなことが多く、ファンはこのクリップが大好き。
 

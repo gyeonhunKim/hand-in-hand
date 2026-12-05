@@ -49,6 +49,8 @@ Touristen können sich bei größeren Einkäufen oft die Mehrwertsteuer zurückh
 ## Lightsticks (응원봉)
 Offizielle Lightsticks gibt es in Agentur-Stores, an Konzertorten (Merch-Stände) und in offiziellen Online-Shops. Kauf offiziell: Fälschungen verbinden sich nicht mit dem Bluetooth-System beim Konzert. 👉 [Konzert-Guide](/de/posts/kpop-concert-etiquette-fanchant/) · [Lightsticks erklärt](/de/posts/kpop-lightstick-guide/)
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Illustration: KChingu</figcaption></figure>
+
 ## Agentur-Stores & Pop-ups
 Große Agenturen betreiben offizielle Stores und veranstalten zu Comebacks häufig **Pop-up-Stores** (팝업스토어), vor allem in **Seongsu-dong**, **Hongdae** und in großen Einkaufszentren. Schau vor deiner Reise in den Social Media der Gruppe nach.
 

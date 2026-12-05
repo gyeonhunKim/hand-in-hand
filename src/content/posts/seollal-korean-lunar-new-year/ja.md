@@ -20,6 +20,8 @@ pubDate: 2026-12-03T11:52:00Z
 ## 세뱃돈（sebaetdon）：お年玉
 お辞儀のあと、目上の人が封筒に入れたお金をくれます。たいていひとこと助言（**덕담**、*deokdam*）も添えられます。子どもにとっては一年で最高の日。大人にとっては、今度は*あげる*側になる日です。
 
+<figure class="photo"><img src="/photos/art-calendar.webp" alt="A calendar" loading="lazy" /><figcaption>A calendar. イラスト: KChingu</figcaption></figure>
+
 ## 차례（charye）：祖先を祀る儀式
 多くの家庭では、朝に祖先のためにお餅、果物、魚、そしてたくさんの**전**（*jeon*、フライパンで焼いたチヂミ）を並べます。何時間もジョンを焼くのはソルラルの有名な家事で、最近は簡単にすませたり、省略したりする家庭も増えています。
 

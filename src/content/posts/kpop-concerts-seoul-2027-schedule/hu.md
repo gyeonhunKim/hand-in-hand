@@ -52,6 +52,8 @@ A **KATSEYE**, a HYBE és a Geffen globális lánycsapata **február 4-én** adj
 
 A **ZEROBASEONE** 2027-es világturnéját, az **'INTO THE V'**-t Szöulban kezdi **február 5–7-én**, majd Kaosziung, Szingapúr, Tokió és Észak-Amerika következik (eddig 14 show 10 városban, további állomások bejelentése várható).
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Illusztráció: KChingu</figcaption></figure>
+
 ## Szilveszter és az évvégi tévéshow-k
 
 A koreai tévé nagy évvégi zenei műsorai más módot kínálnak arra, hogy egyetlen este sok csapatot lássál. A helyek többnyire rajongói klubos sorsolással kelnek el, nem hagyományos jegyeladással. Időpontok és a bejutás módja: [Korea évvégi díjátadói és zenei fesztiváljai 2026](/hu/posts/kpop-year-end-award-shows-2026/).

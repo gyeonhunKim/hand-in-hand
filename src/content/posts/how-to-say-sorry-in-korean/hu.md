@@ -43,6 +43,8 @@ Egy tömött szöuli metrón egy halk **잠시만요**-ra elengednek leszállni.
 | 죄송한데, 사진 좀 찍어 주실 수 있어요? | Elnézést, lefényképezne minket? |
 | 죄송한데, 이거 어디예요? | Elnézést, ez hol van? (a térképet mutatva) |
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Illusztráció: KChingu</figcaption></figure>
+
 ## Mit válaszolnak a koreaiak
 - **괜찮아요** (*kvencshanajo*) = „Semmi baj.” A leggyakoribb válasz.
 - **아니에요** = „Nem, rendben van.”

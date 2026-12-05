@@ -41,6 +41,8 @@ Namanya adalah permainan kata: **핑계** artinya "alasan", dan leluconnya adala
 ## Salon Drip (살롱드립)
 Komedian **Jang Do-yeon** mewawancarai satu atau dua tamu di sebuah "salon". Dia cepat tanggap dan suka menggoda, dan para tamu sering menunjukkan sisi yang lebih lucu daripada di TV. Episode paling banyak ditonton, dengan **Byeon Woo-seok dan Kim Hye-yoon** dari *Lovely Runner*, masih nomor 1 sekitar dua setengah tahun kemudian, dengan sekitar **20 juta penayangan**, dan itu satu-satunya acara yang mereka berdua bintangi bersama. 👉 [Lokasi syuting Lovely Runner](/id/posts/lovely-runner-filming-locations/)
 
+<figure class="photo"><img src="/photos/art-music-stage.webp" alt="A music show stage" loading="lazy" /><figcaption>A music show stage. Ilustrasi: KChingu</figcaption></figure>
+
 ## Jjanhanhyeong (짠한형)
 Pembawa acara veteran **Shin Dong-yup** menuangkan minuman dan menanyakan hal-hal yang tidak akan ditanyakan TV. Judulnya gabungan dari **짠** (*jjan*, "bersulang!") dan **형** (*hyeong*, "kakak laki-laki"). Kursus kilat budaya meja minum Korea.
 

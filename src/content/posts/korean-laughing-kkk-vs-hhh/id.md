@@ -23,6 +23,8 @@ Orang Korea sering sekali chat hanya dengan konsonan. 📱 Ini contekannya, leng
 > **A:** 인천… ㅠㅠ (Incheon… T_T)
 > **B:** ㄷㄷ (wah)
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Ilustrasi: KChingu</figcaption></figure>
+
 ## Lainnya
 | Teks | Asal | Arti |
 |---|---|---|

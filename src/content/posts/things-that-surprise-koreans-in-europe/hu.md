@@ -27,6 +27,8 @@ A koreai lakásokat a padlóból fűtik (**온돌**, *ondol*), így a padló mel
 ## 6. Cipő bent
 Koreában az ajtónál mindig leveszed a cipőt. Sok európai lakásban a vendégek cipőben maradnak, és van, ahol meglepődnek, ha leveszed. (Magyarországon szerencsére inkább leveszik.)
 
+<figure class="photo"><img src="/photos/kc-rome-spanish-steps.webp" alt="The Spanish Steps, Rome" loading="lazy" /><figcaption>The Spanish Steps, Rome. Fotó: KChingu</figcaption></figure>
+
 ## 7. Hetekig tartó nyári szabadság
 Sok európai **két-három hét szabadságot vesz ki egyben** nyáron. Koreában egy tipikus nyári szabadság néhány nap, és ritka, hogy valaki egyszerre két hetet kivegyen.
 

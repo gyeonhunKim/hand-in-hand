@@ -30,6 +30,8 @@ thumb: "음방 · 첫 1위"
 ## 첫 1위
 작은 회사 그룹은 몇 년이 걸리기도 해서 무대에서 울고 부모님께 감사하고, 팬들은 전 세계 트렌드에 이름을 올려요.
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="콘서트장의 응원봉 물결" loading="lazy" /><figcaption>콘서트장의 응원봉 물결. 일러스트: KChingu</figcaption></figure>
+
 ## 앵콜 무대
 트로피 들고 다시 부르는 무대. 울다 웃다 가사 까먹는 그 장면들이 팬들의 보물.
 

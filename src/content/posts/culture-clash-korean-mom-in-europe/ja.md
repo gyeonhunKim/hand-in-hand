@@ -42,6 +42,8 @@ pubDate: 2026-12-01T10:59:00Z
 
 ---
 
+<figure class="photo"><img src="/photos/kc-hungary-white-cat-cosmos.webp" alt="A cat among cosmos flowers, Hungary" loading="lazy" /><figcaption>A cat among cosmos flowers, Hungary. 写真: KChingu</figcaption></figure>
+
 ## シーン3:レストラン
 
 **お母さん:** *(15分後)* どうして誰も来ないの?呼び出しベルはどこ?

@@ -35,6 +35,8 @@ sources:
 
 税関に見せられるよう、購入品は**未使用のまま手元に**置いておきましょう。
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. イラスト: KChingu</figcaption></figure>
+
 ## ポイント
 
 - **レシート1枚15,000ウォン以上**（VisitKorea）なので、細かく分けずに1店舗でまとめて買うのがお得。

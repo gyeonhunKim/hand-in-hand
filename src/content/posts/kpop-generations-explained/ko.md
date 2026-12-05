@@ -30,6 +30,8 @@ pubDate: 2026-12-03T12:10:00Z
 ## 3세대
 SNS와 라이브 방송으로 팬과 직접 소통. BTS의 스타디움과 미국 차트, 블랙핑크의 코첼라 헤드라이너, 트와이스의 아시아 장악.
 
+<figure class="photo"><img src="/photos/art-album-stack.webp" alt="앨범 더미" loading="lazy" /><figcaption>앨범 더미. 일러스트: KChingu</figcaption></figure>
+
 ## 4세대
 팬데믹 중 투어 없이 데뷔해도 이미 전 세계 팬이 기다리던 세대. 자체 프로듀싱(스트레이 키즈), 세계관(에스파), 이지 리스닝(뉴진스).
 

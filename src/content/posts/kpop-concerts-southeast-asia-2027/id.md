@@ -51,6 +51,8 @@ Asia Tenggara adalah salah satu kawasan tur terbesar bagi K-pop, dan musim dingi
 ### 🇵🇭 Area Manila
 - **BTS – ARIRANG:** 13–14 Maret 2027, Philippine Sports Stadium (Bulacan), perhentian terakhir dari rangkaian tur Asia
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Ilustrasi: KChingu</figcaption></figure>
+
 ## Kalender singkat
 
 | Kapan | Siapa | Di mana |

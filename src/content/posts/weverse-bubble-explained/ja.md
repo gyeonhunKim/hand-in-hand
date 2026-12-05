@@ -40,6 +40,8 @@ sources:
 - **自動更新。** 使わなくなったらアプリストアで解約を。
 - **アプリとウェブで価格が違う**ことも。ウェブのほうが安い場合があります。
 
+<figure class="photo"><img src="/photos/art-photocards.webp" alt="Photocards and fan goods" loading="lazy" /><figcaption>Photocards and fan goods. イラスト: KChingu</figcaption></figure>
+
 ## ファンクラブ会員とDM、どっちがお得？
 - **コンサートに行く？** 先行予約があるので**ファンクラブ会員**のほうが大事。👉 [韓国でK-POPコンサートのチケットを買う方法](/ja/posts/how-to-buy-kpop-concert-tickets-korea/)
 - **毎日つながりたい？** **최애**（推し）1人分の**DM／Bubble**で十分。

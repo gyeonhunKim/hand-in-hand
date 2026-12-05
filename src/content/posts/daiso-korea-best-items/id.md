@@ -35,6 +35,8 @@ Daiso Korea menjual hampir semuanya dengan harga **₩1.000–5.000**. Ini 20 ba
 17. **Pulpen dan planner**
 18. **Binder album** untuk photocard
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Ilustrasi: KChingu</figcaption></figure>
+
 ## Hadiah
 19. **Barang karakter** (kaus kaki, gantungan kunci, boneka kecil)
 20. **Barang musiman**: dekorasi Natal, Chuseok, dan Seollal yang tidak akan kamu temukan di negaramu

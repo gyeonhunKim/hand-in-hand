@@ -40,6 +40,8 @@ Es fühlt sich an, als würdest du mit deinem Idol chatten: Sie schicken Nachric
 - **Verlängert sich automatisch.** Kündige im App Store, wenn du es nicht mehr nutzt.
 - **Preise in der App und im Web** können abweichen; im Web zu kaufen ist manchmal günstiger.
 
+<figure class="photo"><img src="/photos/art-photocards.webp" alt="Photocards and fan goods" loading="lazy" /><figcaption>Photocards and fan goods. Illustration: KChingu</figcaption></figure>
+
 ## Fanclub-Mitgliedschaft vs. DM: Was lohnt sich?
 - **Gehst du auf ein Konzert?** Dann ist die **Fanclub-Mitgliedschaft** wichtiger, wegen der Vorverkäufe. 👉 [How to buy K-pop concert tickets in Korea](/de/posts/how-to-buy-kpop-concert-tickets-korea/)
 - **Willst du täglichen Kontakt?** Ein **DM/Bubble** für deinen **최애** (Liebling, Bias) reicht.

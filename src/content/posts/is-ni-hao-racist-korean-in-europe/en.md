@@ -39,6 +39,8 @@ At first I honestly **felt bad and thought, "So this is what racism feels like."
 
 Assuming every Asian is Chinese is **ignorance**: annoying, but often fixable with a sentence. "Ching chang chong" and the slanted-eye gesture are **deliberate**.
 
+<figure class="photo"><img src="/photos/kc-rome-street-corner.webp" alt="A street corner in Rome" loading="lazy" /><figcaption>A street corner in Rome. Photo: KChingu</figcaption></figure>
+
 ## How to respond
 - **Safety first.** A group, or people who've been drinking? **Don't engage; walk away.** Winning the argument gets you nothing.
 - **One person, a kid, or plain ignorance:** a short correction. "I'm Korean." or "That's not nice." is enough.

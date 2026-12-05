@@ -20,6 +20,8 @@ Seorang konsultan menempelkan puluhan potongan kain berwarna (**드레이프**) 
 
 Kebanyakan studio membagi tiap musim lebih detail lagi (misalnya "spring light" atau "winter bright").
 
+<figure class="photo"><img src="/photos/art-skincare-shelf.webp" alt="Skincare on a shelf" loading="lazy" /><figcaption>Skincare on a shelf. Ilustrasi: KChingu</figcaption></figure>
+
 ## Begini biasanya sesinya berjalan
 1. Kamu datang **tanpa makeup** (atau menghapusnya di sana).
 2. Draping kain: warm vs cool, lalu terang vs pekat, cerah vs kalem.

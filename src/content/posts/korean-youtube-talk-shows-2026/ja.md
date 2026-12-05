@@ -41,6 +41,8 @@ sources:
 ## サロンドリップ（살롱드립）
 お笑い芸人の**チャン・ドヨン**が「サロン」で1〜2人のゲストにインタビュー。頭の回転が速くていじり上手なので、ゲストはテレビより面白い一面を見せがち。最多再生回は『ソンジェ背負って走れ』の**ピョン・ウソクとキム・ヘユン**の回で、約2年半たった今も1位、再生約**2,000万回**。2人が一緒に出た唯一の番組です。👉 [ソンジェ背負って走れのロケ地](/ja/posts/lovely-runner-filming-locations/)
 
+<figure class="photo"><img src="/photos/art-music-stage.webp" alt="A music show stage" loading="lazy" /><figcaption>A music show stage. イラスト: KChingu</figcaption></figure>
+
 ## チャナニョン（짠한형）
 ベテランMCの**シン・ドンヨプ**がお酒をついで、テレビでは聞けない質問をします。タイトルは**짠**（チャン、「乾杯！」）と**형**（ヒョン、「兄貴」）の組み合わせ。韓国の飲みの席の文化を学ぶ速習コース。
 

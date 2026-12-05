@@ -26,6 +26,8 @@ words: ["saengil", "miyeokguk", "dol", "saengil-cafe"]
 ## 생일 파티
 케이크, 생일 노래, 저녁 모임. 보통 친구들이 사 주고 생일인 사람이 2차를. 예전엔 설날에 다 같이 나이를 먹었죠 👉 [한국 나이 정리](/ko/posts/korean-age-explained/)
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="하트" loading="lazy" /><figcaption>하트. 일러스트: KChingu</figcaption></figure>
+
 ## 생일 축하 인사
 
 | 한국어 | 대상 |

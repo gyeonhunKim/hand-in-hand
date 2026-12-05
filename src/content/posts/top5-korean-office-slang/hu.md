@@ -20,6 +20,8 @@ A K-drámák imádják az irodai románcokat, a koreai irodistáknak pedig sajá
 
 A 칼퇴 ellentéte. Estig bent maradni a munkahelyen. A koreai munkakultúra változik, de a szó még mindig nagyon is él.
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Illusztráció: KChingu</figcaption></figure>
+
 ## <span class="num">3</span> 회식 (hoesik): csapatvacsora
 
 Vacsora a csapattal, gyakran koreai BBQ. Utána néha jön a **2차** (*icha*, második kör: italozás) és a **3차** (*samcha*, harmadik kör: karaoke). Sok fiatalabb koreai ma már a rövidebbeket kedveli.

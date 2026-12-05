@@ -32,6 +32,8 @@ pubDate: 2026-12-12T05:20:00Z
 
 ---
 
+<figure class="photo"><img src="/photos/kc-rome-lime-bike.webp" alt="로마의 공유 자전거" loading="lazy" /><figcaption>로마의 공유 자전거. 사진: KChingu</figcaption></figure>
+
 ## 3장: 배달
 
 **쥘리앵:** 한국에선 진짜 새벽 2시에 음식 시킬 수 있어?

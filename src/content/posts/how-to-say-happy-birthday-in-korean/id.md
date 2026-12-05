@@ -30,6 +30,8 @@ Nadanya sama dengan "Happy Birthday to You":
 
 *saeng-il chu-ka-ham-ni-da / sa-rang-ha-neun (nama) / saeng-il chu-ka-ham-ni-da*. Di antara teman, orang juga menyanyikan versi santai **생일 축하해**, lalu semua bertepuk tangan. Kue dengan lilin itu standar, dan banyak keluarga makan **sup rumput laut (미역국, *miyeokguk*)** di pagi hari ulang tahun.
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="Hearts" loading="lazy" /><figcaption>Hearts. Ilustrasi: KChingu</figcaption></figure>
+
 ## Apa yang ditulis di kartu atau komentar
 
 - **생일 축하해! 행복한 하루 보내!** (*haeng-bo-kan ha-ru bo-nae*): "Selamat ulang tahun! Semoga harimu bahagia!"

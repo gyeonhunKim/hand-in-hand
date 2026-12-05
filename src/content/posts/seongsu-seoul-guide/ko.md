@@ -53,6 +53,8 @@ sources:
 ### K-팝: SM 광야
 **SM엔터테인먼트**(에스파, NCT, 라이즈, 레드벨벳…) 사옥이 서울숲역 근처에 있고, 안에 공식 스토어 겸 전시 공간 **KWANGYA@SEOUL**이 있어요. K-팝 팝업과 생일 카페도 성수에서 많이 열려요. 👉 [서울 K-팝 명소 가이드](/ko/posts/seoul-kpop-places-guide/)
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="여행 준비" loading="lazy" /><figcaption>여행 준비. 일러스트: KChingu</figcaption></figure>
+
 ## 하루 코스
 - **오전 11시:** 서울숲역 → 서울숲 산책 → 팬이라면 광야
 - **오후 1시:** 서울숲이나 연무장길 근처에서 점심

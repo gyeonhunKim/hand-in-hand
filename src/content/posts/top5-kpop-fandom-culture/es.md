@@ -50,6 +50,8 @@ Es el cántico oficial que los fans gritan durante las canciones: los nombres de
 
 Cómo aprenderlos y qué llevar a un concierto: [Guía de conciertos de K-pop para principiantes](/es/posts/kpop-concert-etiquette-fanchant/).
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="Hearts" loading="lazy" /><figcaption>Hearts. Ilustración: KChingu</figcaption></figure>
+
 ## <span class="num">4</span> 포카 (poka): photocards
 
 Abreviatura de **포토카드** (*photo card*): tarjetas pequeñas con la foto de un miembro, que normalmente vienen al azar en los álbumes, además de las especiales por preventa, conciertos y eventos.

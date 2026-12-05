@@ -26,6 +26,8 @@ Una licencia traducida **no** sirve como sustituto. Algunas empresas de alquiler
 ## Edad y experiencia
 La mayoría de las empresas piden que los conductores tengan **al menos 21 años** y **al menos un año** de experiencia al volante. Algunas exigen más para coches más grandes.
 
+<figure class="photo"><img src="/photos/kto-gimnyeong-coast.webp" alt="Gimnyeong coast, Jeju" loading="lazy" /><figcaption>Gimnyeong coast, Jeju. Foto: Korea Tourism Organization / 이정수 (KOGL Tipo 1)</figcaption></figure>
+
 ## Recogida en el aeropuerto de Jeju
 Las empresas de alquiler no están dentro de la terminal. Sigue las señales hacia la **zona de autobuses de las empresas de alquiler** (fuera de la Puerta 5), y un **autobús gratuito** te llevará a la oficina de alquiler. Cuenta con tiempo extra para esto al planear tu primer día.
 

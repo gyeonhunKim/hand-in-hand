@@ -27,6 +27,8 @@ Korean hair salons (미용실, *miyongsil*) are famous for soft layered cuts, na
 
 Ask for the **total price before they start**: **"총 얼마예요?"** (*chong eolmayeyo?*). Prices vary a lot by salon, so check before you go.
 
+<figure class="photo"><img src="/photos/art-skincare-shelf.webp" alt="Skincare on a shelf" loading="lazy" /><figcaption>Skincare on a shelf. Illustration: KChingu</figcaption></figure>
+
 ## Popular Korean styles
 
 - **Layered cut** (레이어드컷) and **hush cut** (허쉬컷) for long hair

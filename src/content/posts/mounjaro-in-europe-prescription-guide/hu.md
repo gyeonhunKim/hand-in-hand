@@ -35,6 +35,8 @@ Ennél a klinikánál **vérvizsgálat nélkül nincs recept.** Ez azt ellenőrz
 ## 3. Vásárlás a gyógyszertárban
 A tollat a gyógyszertárban fizeted ki a recepttel. A készlet elfogyhat, ezért hívj fel néhány közeli gyógyszertárat. **Az adagolásban és a beadásban kizárólag az orvosod utasításait kövesd**: ha az internetről másolsz módszereket, az adag pontatlan lehet.
 
+<figure class="photo"><img src="/photos/art-skincare-shelf.webp" alt="Skincare on a shelf" loading="lazy" /><figcaption>Skincare on a shelf. Illusztráció: KChingu</figcaption></figure>
+
 ## 4. Mit kerülj el
 - **Online árusokat, közösségimédia-árusokat és receptmentes "importot".** Európai hatóságok figyelmeztettek az interneten árult **hamis tollakra**. Csak gyógyszertárban vásárolj.
 - Más receptjének megosztását.

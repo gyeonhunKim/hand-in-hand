@@ -43,6 +43,8 @@ sources:
 
 시카고, 콜럼버스, 인디애나폴리스, 피츠버그, 샬럿, 벨몬트 파크, 애틀랜타, LA, 해밀턴(캐나다)도 보도됐어요. 정확한 날짜는 공식 투어 사이트에서 확인하세요.
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="콘서트장의 응원봉 물결" loading="lazy" /><figcaption>콘서트장의 응원봉 물결. 일러스트: KChingu</figcaption></figure>
+
 ## 이미 끝난 공연: 에스파
 
 에스파 SYNK : COMPLÆXITY 북미 공연은 2026년 9\~10월에 끝났고, 2027년 초 유럽에서 마무리해요. 유럽까지 간다면: [에스파 유럽 투어 공연장과 숙소](/ko/posts/aespa-europe-tour-2027-where-to-stay/)

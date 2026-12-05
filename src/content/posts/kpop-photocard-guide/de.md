@@ -36,6 +36,8 @@ Ein Album erscheint oft in **mehreren Versionen** (verschiedene Cover, Photobook
 - **포카 교환** findet bei Treffen in der Nähe von Konzerten und Pop-ups statt, außerdem online auf X (Twitter). Nutze die offiziellen Hashtags der Gruppe und prüfe den bisherigen Verlauf der anderen Person, bevor du irgendetwas verschickst.
 - Seltene Karten können im Wiederverkauf sehr teuer sein. **Achte auf Fälschungen**: Vergleiche Druck, Rückseite und Größe mit bekannten Originalen.
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Illustration: KChingu</figcaption></figure>
+
 ## Schütze deine Karten
 - **Penny Sleeve** (Innenhülle) + **Toploader** (Hartschale) für deine Favoriten.
 - Ein **Binder** mit Kartentaschen für deine Sammlung; viele Fans gestalten das Cover selbst.

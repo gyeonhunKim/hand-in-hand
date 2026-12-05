@@ -22,6 +22,8 @@ Fáradtság, együttérzés, meglepetés, bosszúság: mind **아이고**. A nag
 
 > 아이고, 허리야. *Úff, a derekam.*
 
+<figure class="photo"><img src="/photos/art-film-reel.webp" alt="Drama time" loading="lazy" /><figcaption>Drama time. Illusztráció: KChingu</figcaption></figure>
+
 ## <span class="num">3</span> 어떡해 (eotteokae): jaj ne, most mit csináljak?!
 
 Szó szerint "hogyan csináljam?", de valójában azt jelenti: **"jaj ne, most mi lesz?!"** Általában fejünket fogva mondjuk.

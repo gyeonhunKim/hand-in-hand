@@ -49,6 +49,8 @@ A turisták a nagyobb vásárlásokra gyakran visszakaphatják az áfát: [Korea
 ## Lightstickek (응원봉)
 A hivatalos lightstickeket az ügynökségi boltokban, a koncerthelyszíneken (merch standokon) és a hivatalos webshopokban árulják. Hivatalosat vegyél: a hamisítványok nem csatlakoznak a koncert Bluetooth-rendszeréhez. 👉 [Koncertútmutató](/hu/posts/kpop-concert-etiquette-fanchant/) · [A lightstickek magyarázata](/hu/posts/kpop-lightstick-guide/)
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Illusztráció: KChingu</figcaption></figure>
+
 ## Ügynökségi boltok és pop-upok
 A nagy ügynökségek hivatalos boltokat és gyakori **pop-up storekat** (팝업스토어) működtetnek a comebackek idejére, főleg **Seongsu-dongban**, **Hongdaeban** és a nagy bevásárlóközpontokban. Utazás előtt nézd meg a csapat közösségi médiáját.
 

@@ -25,6 +25,8 @@ image: /photos/art-han-river-night.webp
 **방영:** tvN, 2019년 12월\~2020년 2월. 패러글라이딩 사고로 북한에 불시착한 재벌 상속녀. 스위스 산, 얼어붙은 마을, 눈물.
 → [사랑의 불시착 촬영지](/ko/posts/crash-landing-on-you-filming-locations/) · [유럽 속 K-드라마 촬영지](/ko/posts/kdrama-filming-locations-europe/)
 
+<figure class="photo"><img src="/photos/art-film-reel.webp" alt="드라마 보는 시간" loading="lazy" /><figcaption>드라마 보는 시간. 일러스트: KChingu</figcaption></figure>
+
 ## 4. 그 해 우리는 (2021\~2022)
 
 **방영:** SBS, 2021년 12월\~2022년 1월. 고등학생 때 다큐를 찍었던 전 연인이 10년 뒤 다시 카메라 앞에 서요. 잔잔하고 웃기고 다시 보기 좋아요.

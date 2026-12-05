@@ -38,6 +38,8 @@ Warum das Ganze? Weil in Korea dein Suneung-Ergebnis zum großen Teil entscheide
 
 Die Regierung hat angekündigt, die Maßnahmen gegen Betrug bei landesweiten Prüfungen zu überarbeiten. Die Details sind noch nicht bekannt, deshalb **aktualisieren wir das hier, sobald es so weit ist**.
 
+<figure class="photo"><img src="/photos/art-calendar.webp" alt="A calendar" loading="lazy" /><figcaption>A calendar. Illustration: KChingu</figcaption></figure>
+
 ## Ein neuer Suneung ab nächstem Jahr
 
 Die Prüfung dieses Jahres war die **letzte im bisherigen Format** (gemeinsame plus Wahlfächer). Ab dem **Aufnahmejahrgang 2028 (Prüfung im November 2027)**:

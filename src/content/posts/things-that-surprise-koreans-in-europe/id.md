@@ -27,6 +27,8 @@ Rumah di Korea dipanaskan dari lantai (**온돌**, *ondol*), jadi lantainya hang
 ## 6. Sepatu di dalam rumah
 Di Korea, sepatu dilepas di pintu, selalu. Di banyak rumah Eropa, tamu tetap memakai sepatu, dan beberapa tuan rumah malah heran kalau kamu melepasnya.
 
+<figure class="photo"><img src="/photos/kc-rome-spanish-steps.webp" alt="The Spanish Steps, Rome" loading="lazy" /><figcaption>The Spanish Steps, Rome. Foto: KChingu</figcaption></figure>
+
 ## 7. Liburan musim panas berminggu-minggu
 Banyak orang Eropa mengambil **cuti dua atau tiga minggu berturut-turut** di musim panas. Di Korea, liburan musim panas biasanya hanya beberapa hari, dan mengambil cuti dua minggu sekaligus itu jarang.
 

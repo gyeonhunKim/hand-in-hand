@@ -39,6 +39,8 @@ pubDate: 2026-12-01T10:58:00Z
 
 ---
 
+<figure class="photo"><img src="/photos/kc-budapest-chain-bridge.webp" alt="Chain Bridge, Budapest" loading="lazy" /><figcaption>Chain Bridge, Budapest. 写真: KChingu</figcaption></figure>
+
 ## シーン3:終わらない料理
 
 *(テーブルは12品のおかずでいっぱい。)*

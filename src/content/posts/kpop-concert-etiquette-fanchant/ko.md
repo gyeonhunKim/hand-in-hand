@@ -46,6 +46,8 @@ updatedDate: 2026-12-05T09:20:00Z
 
 공연 몇 시간 전부터 열리고 인기 상품은 줄이 아주 길어요. 온라인 사전 예약 후 현장 수령이 있는 투어도 있어요. 공지에서 **오픈 시간, 결제 방법, 1인 구매 제한**을 확인하세요. 새치기, 자리 맡아 주기는 안 돼요.
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="콘서트장의 응원봉 물결" loading="lazy" /><figcaption>콘서트장의 응원봉 물결. 일러스트: KChingu</figcaption></figure>
+
 ## 6. 촬영 규칙
 
 - **공연마다 달라요.** 전면 금지, 특정 순간만 휴대폰 촬영 허용 등. **대포 카메라**(전문 카메라)는 거의 금지예요.

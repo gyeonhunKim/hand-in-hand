@@ -57,6 +57,8 @@ One street north, the **Cheonggyecheon** (청계천) stream runs parallel to Eul
 
 At the east end, **Dongdaemun Design Plaza** (DDP), designed by Zaha Hadid, looks like a silver spaceship; it's free to walk around and glows at night. **Gwangjang Market** is a 10-minute walk north of Euljiro 4-ga for bindaetteok and yukhoe. 👉 [Ikseon-dong & Jongno guide](/posts/ikseon-dong-seoul-guide/)
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Illustration: KChingu</figcaption></figure>
+
 ## A simple evening plan
 - **4 p.m.:** Euljiro 4-ga → workshop alleys and Sewoon Sangga while the shops are open.
 - **6 p.m.:** dinner at an old noodle or gukbap house, or bindaetteok at Gwangjang Market.

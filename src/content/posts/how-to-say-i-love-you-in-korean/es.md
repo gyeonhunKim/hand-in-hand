@@ -53,6 +53,8 @@ Más frases:
 - **보고 싶어 / 보고 싶어요** (*bogo sipeo / bogo sipeoyo*): te extraño. Las parejas lo dicen constantemente.
 - **내 거 해 줄래?** (*nae geo hae jullae?*): «¿Quieres ser mío/a?». Una frase clásica de dorama.
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="Hearts" loading="lazy" /><figcaption>Hearts. Ilustración: KChingu</figcaption></figure>
+
 ## Quién se lo dice a quién
 - **Parejas:** 사랑해 todo el tiempo, y a menudo con un apodo cariñoso: **자기야** (*jagiya*, cariño) u **오빠** (*oppa*, como llama una mujer a su novio mayor). 👉 [Qué significa realmente «oppa»](/learn/oppa/)
 - **Familia:** las generaciones mayores lo decían menos en voz alta, pero hoy padres e hijos dicen mucho **사랑해** o **많이 사랑해**, sobre todo en mensajes.

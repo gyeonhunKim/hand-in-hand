@@ -28,6 +28,8 @@ words: [saengil-cafe]
 - **테마 카페:** 보드게임, 동물, 캐릭터, 사진
 - **생일카페:** 아이돌 생일에 팬이 카페를 꾸미고 컵홀더를 나눠 줘요. [생일카페](/ko/learn/saengil-cafe/)
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="밥, 찌개, 반찬이 놓인 한국식 밥상" loading="lazy" /><figcaption>밥, 찌개, 반찬이 놓인 한국식 밥상. 일러스트: KChingu</figcaption></figure>
+
 ## 매너
 
 1. 카운터 주문·결제

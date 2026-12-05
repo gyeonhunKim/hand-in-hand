@@ -25,6 +25,8 @@ Wohin gehst du? Speichere dir die Übersicht, teile sie mit deiner Lerngruppe un
 
 Nach jedem Ort fragst du mit **___ 어디예요?** (*___ eodiyeyo?*), "Wo ist ___?": **지하철역 어디예요?** = Wo ist die U-Bahn-Station? Und in Korea gibt es an fast jeder Ecke eine **편의점** (Convenience Store).
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Illustration: KChingu</figcaption></figure>
+
 **Diese Übersicht in anderen Sprachen:** [Español](/infographics/es/korean-places.png) · [Português](/infographics/pt/korean-places.png) · [Français](/infographics/fr/korean-places.png) · [Deutsch](/infographics/de/korean-places.png) · [Magyar](/infographics/hu/korean-places.png) · [Bahasa Indonesia](/infographics/id/korean-places.png)
 
 <div class="kcorner">

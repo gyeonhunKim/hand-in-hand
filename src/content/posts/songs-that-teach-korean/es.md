@@ -26,6 +26,8 @@ La lista de vocabulario coreano más fácil? **Los títulos de canciones.** Tota
 **신호등 = semáforo.** Habla de tener unos veinte años y no saber si parar o avanzar. También es una palabra utilísima para dar indicaciones.
 👉 [Búscala en YouTube](https://www.youtube.com/results?search_query=%EC%9D%B4%EB%AC%B4%EC%A7%84+%EC%8B%A0%ED%98%B8%EB%93%B1)
 
+<figure class="photo"><img src="/photos/art-music-stage.webp" alt="A music show stage" loading="lazy" /><figcaption>A music show stage. Ilustración: KChingu</figcaption></figure>
+
 ## <span class="num">4</span> DAY6: 한 페이지가 될 수 있게 (han peijiga doel su itge), "Time of Our Life" (2019)
 
 **페이지 = página, 한 = uno.** "Para que podamos convertirnos en una página (de la historia del otro)". Dato curioso: esta canción volvió a subir en las listas coreanas años después de su lanzamiento.

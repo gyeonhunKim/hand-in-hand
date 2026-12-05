@@ -42,6 +42,8 @@ sources:
 
 이화마을은 **주거지**라 밤엔 특히 조용히.
 
+<figure class="photo"><img src="/photos/art-seoul-rooftop-night.webp" alt="밤의 서울 옥상 풍경" loading="lazy" /><figcaption>밤의 서울 옥상 풍경. 일러스트: KChingu</figcaption></figure>
+
 ## 저녁 코스
 - **오후 5시** 혜화역, 대학로 커피, 마로니에공원
 - **해 질 녘** 이화마을 지나 낙산공원, 조명 점등

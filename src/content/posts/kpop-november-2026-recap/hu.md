@@ -33,6 +33,8 @@ November tele volt eseményekkel. Ha pislantottál egyet, lemaradtál öt comeba
 
 **Az én tippem, hol kezdd:** Taeyeon. Az énekhangja koreai nemzeti kincs, és egy nagylemezen hallhatsz balladákat *és* táncolós számokat is.
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Illusztráció: KChingu</figcaption></figure>
+
 ## MAMA Awards 2026: Oszaka, két este
 
 A **2026-os MAMA AWARDS** **november 20–21-én** zajlott a japán **Kyocera Dome Osakában**, és a Mnet Plus-on az egész világon élőben követhető volt. A bejelentett fellépők között volt **CL** és **ENHYPEN** az első estén, valamint **BIGBANG, IVE, LE SSERAFIM és NAYEON** a második estén. Igen, NAYEONnak ugyanazon a héten volt comebackje *és* MAMA-fellépése is.

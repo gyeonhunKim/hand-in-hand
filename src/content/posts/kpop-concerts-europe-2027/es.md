@@ -80,6 +80,8 @@ KQ Entertainment anunció en octubre de 2026 la **2027 ATEEZ WORLD TOUR "ZERO TO
 
 BIGHIT anunció en agosto de 2026 la quinta gira mundial de TXT, **STEAL THE WIND** (Soompi). Fechas europeas reportadas: **Manchester (2 de junio), Milán (5 de junio), París (7 de junio), Ámsterdam (10 de junio), Amberes (12 de junio), Colonia (14 de junio)**. Algunos recintos aún están por confirmar; consulta los canales oficiales de TXT. 👉 [¿Quiénes son TXT?](/es/posts/who-are-txt/)
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Ilustración: KChingu</figcaption></figure>
+
 ## KPop Demon Hunters: Golden World Tour (septiembre–octubre de 2027)
 
 Sí, el éxito animado de Netflix se va de gira, con las canciones interpretadas en vivo. Tras Norteamérica en verano, llega a Europa desde el **1 de septiembre en Zúrich** (Hallenstadion), y luego recorre Europa continental (Milán, Ámsterdam, Viena, Berlín, Hamburgo, Copenhague, Oslo, Colonia, Bruselas, París, Dublín) y el **Reino Unido en octubre**: Glasgow, Birmingham, Manchester y **The O2 de Londres** (Capital FM, Variety). Las fechas del Reino Unido varían según el medio, así que consulta la página oficial de la gira.

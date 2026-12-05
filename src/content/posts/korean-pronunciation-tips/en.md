@@ -34,6 +34,8 @@ In theory **ㅐ** (ae) is more open than **ㅔ** (e). In real life, most Koreans
 | ㅂ 불 | ㅍ 풀 | ㅃ 뿔 |
 | ㅈ 자 | ㅊ 차 | ㅉ 짜 |
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Illustration: KChingu</figcaption></figure>
+
 ## 5. ㄹ (r/l)
 Between vowels it's a light **tap**, like the r in Spanish "pero": **사랑** (*sa-rang*). At the end of a syllable it's an **l**: **말** (*mal*). Double ㄹㄹ is a clear l: **빨리** (*ppalli*).
 

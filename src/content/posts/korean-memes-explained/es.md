@@ -40,6 +40,8 @@ Empezó con una entrevista al jugador profesional Deft, de DRX, durante el Campe
 
 **"¿Y qué? (vete a ver la tele)".** Una respuesta descarada de los niños desde alrededor de 2021, una versión tonta de 어쩌라고 (*eojjeorago*, ¿y qué?). Úsala solo con amigos cercanos y en broma.
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Ilustración: KChingu</figcaption></figure>
+
 ## 6. 갓생 (*gat-saeng*)
 
 **God + 인생 (vida): una vida súper productiva y saludable.** Levantarse temprano, hacer ejercicio, estudiar. 갓생 살기 = intentar vivir tu mejor vida, la más disciplinada.

@@ -55,6 +55,8 @@ Each character usually has one Korean reading (家 = 가, 族 = 족), so once yo
 4. **Linking sounds.** 한국어 is read "han-gu-geo", 음악 "eu-mak": a final consonant moves onto the next vowel. You'll hear it in every K-pop song.
 5. **False friends.** 공부 (工夫) means "studying" in Korean. Learn words with example sentences.
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Illustration: KChingu</figcaption></figure>
+
 ## A study order that uses your head start
 
 1. **Read Hangul** in a few days: [Learn Hangul in 30 minutes](/posts/learn-hangul-30-minutes/) and the [free printable Hangul chart](/posts/free-printable-hangul-chart/).

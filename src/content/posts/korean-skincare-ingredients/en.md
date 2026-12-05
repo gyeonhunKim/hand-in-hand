@@ -28,6 +28,8 @@ K-beauty labels love a hero ingredient. Here's what they are and the Korean you'
 - **미백** (*mibaek*): brightening
 - **주름 개선** (*jureum gaeseon*): wrinkle care
 
+<figure class="photo"><img src="/photos/art-skincare-shelf.webp" alt="Skincare on a shelf" loading="lazy" /><figcaption>Skincare on a shelf. Illustration: KChingu</figcaption></figure>
+
 ## Match the ingredient to your skin
 
 | Your concern | Look for | Korean on the label |

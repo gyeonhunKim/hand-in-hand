@@ -41,6 +41,8 @@ words: [daesang, bonsang, saengil]
 ## '~한 거 축하해' 만들기
 **합격한 거 축하해!**, **결혼하는 거 축하해요!**처럼 동사에 **‑(으)ㄴ 거**를 붙이거나, **승진 축하드려요**처럼 명사를 앞에 두면 된다고 알려 주세요.
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="하트" loading="lazy" /><figcaption>하트. 일러스트: KChingu</figcaption></figure>
+
 ## 더 많은 상황
 승진, 개업, 집들이·이사, 약혼, 데뷔, 데뷔 ○주년, 그리고 아이돌 **전역 축하해요!**
 

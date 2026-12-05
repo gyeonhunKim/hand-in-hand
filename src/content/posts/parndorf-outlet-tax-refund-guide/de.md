@@ -46,6 +46,8 @@ Hier sind die meisten verwirrt, also genau lesen:
 
 Also ja, auch als koreanischer Staatsbürger kannst du die österreichische Erstattung nicht beantragen, wenn du **in Budapest lebst**. Deine Familie, die aus Korea zu Besuch kommt, kann es.
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Illustration: KChingu</figcaption></figure>
+
 ## So funktioniert die Erstattung (für Besucher von außerhalb der EU)
 1. **Gib mehr als 75 € pro Beleg** in einem Geschäft aus (mehrere Artikel auf einem Beleg sind in Ordnung).
 2. Frag an der Kasse nach einem **Tax-Free-Formular** und zeig deinen **Reisepass**.

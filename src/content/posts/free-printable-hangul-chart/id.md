@@ -18,6 +18,8 @@ Belajar membaca bahasa Korea dimulai dari sini. Aku membuat **tabel Hangul satu 
 - **10 vokal dasar** dan **11 vokal gabungan**
 - Cara huruf-huruf membentuk satu suku kata: ㅎ + ㅏ + ㄴ = **한**
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. Ilustrasi: KChingu</figcaption></figure>
+
 ## Cara memakainya
 1. Pelajari vokalnya dulu: bentuknya cuma garis dan titik.
 2. Lalu konsonannya, beberapa huruf per hari.

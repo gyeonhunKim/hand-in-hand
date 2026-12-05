@@ -28,6 +28,8 @@ Because of rules on exporting Korea's detailed map data, Google Maps in Korea ha
 - **Bookings with a passport:** foreign users can verify with a passport (no Korean phone number) to book and pay at some restaurants and services (NAVER).
 - **Save places** to a list before your trip, so your plan is in one app.
 
+<figure class="photo"><img src="/photos/art-subway-map.webp" alt="Getting around by subway" loading="lazy" /><figcaption>Getting around by subway. Illustration: KChingu</figcaption></figure>
+
 ## Kakao Map (카카오맵): a good backup
 
 - Very popular with Koreans and accurate, especially for **real-time bus arrivals**.

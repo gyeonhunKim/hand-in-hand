@@ -27,6 +27,8 @@ Ulang tahun pertama bayi, **돌** (*dol*), adalah perayaan besar: **돌잔치**.
 ## Kue ulang tahun dan pestanya
 Ada kue dengan lilin, lagu ulang tahun, dan sering kali makan malam bersama. Biasanya teman-teman yang membayari orang yang berulang tahun, dan kadang ia yang mentraktir ronde berikutnya. **Umur Korea** dulu bertambah untuk semua orang pada Hari Tahun Baru, bukan saat ulang tahun; begini cara kerjanya sekarang 👉 [Penjelasan umur Korea](/id/posts/korean-age-explained/)
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="Hearts" loading="lazy" /><figcaption>Hearts. Ilustrasi: KChingu</figcaption></figure>
+
 ## Cara mengucapkan selamat ulang tahun
 
 | Korea | Pelafalan | Dipakai untuk |

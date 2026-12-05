@@ -25,6 +25,8 @@ Planning a trip to Korea? Holidays matter: on **Seollal** and **Chuseok** the wh
 ## Travel tip
 Around Seollal and Chuseok, trains and buses sell out and some shops and restaurants close. Seoul itself becomes quiet and nice, though.
 
+<figure class="photo"><img src="/photos/art-calendar.webp" alt="A calendar" loading="lazy" /><figcaption>A calendar. Illustration: KChingu</figcaption></figure>
+
 <div class="kcorner">
 
 **명절** (*myeongjeol*) = traditional holiday. **명절 잘 보내세요!** = Have a good holiday!

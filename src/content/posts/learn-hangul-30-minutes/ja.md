@@ -45,6 +45,8 @@ words: ["hangeul", "jaeum", "moeum", "chingu", "daebak"]
 | ㅣ | i |
 | ㅐ / ㅔ | e(今はほぼ同じ発音) |
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. イラスト: KChingu</figcaption></figure>
+
 ## 3. ブロック:文字が音節になる仕組み
 
 韓国語の文字は**ブロック**に組み合わされ、1ブロックが1音節になります。

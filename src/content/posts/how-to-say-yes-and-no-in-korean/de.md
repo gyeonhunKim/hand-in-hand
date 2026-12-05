@@ -22,6 +22,8 @@ words: [eungeung, okei, molla]
 
 Koreaner sagen auch 네, nur um zu zeigen, dass sie zuhören, wie „aha“ oder „verstehe“. Es heißt nicht immer, dass sie zustimmen!
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Illustration: KChingu</figcaption></figure>
+
 ## Nein
 
 | Koreanisch | Aussprache | Verwendung |

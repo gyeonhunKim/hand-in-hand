@@ -57,6 +57,8 @@ Satu jalan ke utara, sungai **Cheonggyecheon** (청계천) mengalir sejajar deng
 
 Di ujung timur, **Dongdaemun Design Plaza** (DDP), rancangan Zaha Hadid, tampak seperti pesawat luar angkasa perak; gratis untuk dijelajahi dan bersinar di malam hari. **Pasar Gwangjang** berjarak 10 menit jalan kaki ke utara dari Euljiro 4-ga, tempat untuk bindaetteok dan yukhoe. 👉 [Panduan Ikseon-dong & Jongno](/id/posts/ikseon-dong-seoul-guide/)
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Ilustrasi: KChingu</figcaption></figure>
+
 ## Rencana malam yang simpel
 - **16.00:** Euljiro 4-ga → gang bengkel dan Sewoon Sangga selagi toko-toko buka.
 - **18.00:** makan malam di rumah mi atau gukbap lawas, atau bindaetteok di Pasar Gwangjang.

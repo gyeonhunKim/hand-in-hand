@@ -49,6 +49,8 @@ sources:
 - **「フリーサイズ」**(프리사이즈)は1サイズ展開で、たいていSからMくらいです。
 - 大型店には試着室がありますが、小さな路面店ではトップスの試着ができないことも多いです。こう聞いてみましょう:**「입어 봐도 돼요?」**(*ibeo bwado dwaeyo?*、試着してもいいですか?)
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. イラスト: KChingu</figcaption></figure>
+
 ## 節約のコツ:免税
 外国人旅行者は、対象店舗で**1店舗につき₩15,000以上**買うと付加価値税(VAT)の還付を受けられます。大型店の多くは、パスポートを見せればカウンターで即時還付してくれます。ルールは変わるので、買い物の前に確認してください。👉 [韓国の免税ショッピングガイド](/ja/posts/korea-tax-refund-shopping-guide/)
 

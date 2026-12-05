@@ -52,6 +52,8 @@ El **tigre** (호랑이) es el animal favorito de Corea: fue la mascota de los J
 | 개구리 | gaeguri | rana |
 | 나비 | nabi | mariposa |
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Ilustración: KChingu</figcaption></figure>
+
 ## Sonidos de animales en coreano
 
 | Animal | Sonido en coreano | Romanización |

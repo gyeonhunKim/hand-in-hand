@@ -46,6 +46,8 @@ Di sinilah kebanyakan orang bingung, jadi simak baik-baik:
 
 Jadi ya, meskipun warga negara Korea, kalau kamu **tinggal di Budapest**, kamu tidak bisa mengklaim pengembalian pajak Austria. Keluargamu yang berkunjung dari Korea bisa.
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Ilustrasi: KChingu</figcaption></figure>
+
 ## Cara kerja pengembalian pajak (untuk pengunjung non-UE)
 1. **Belanja lebih dari €75 per struk** di satu toko (beberapa barang dalam satu struk tidak masalah).
 2. Minta **formulir Tax Free** di kasir dan tunjukkan **paspor**.

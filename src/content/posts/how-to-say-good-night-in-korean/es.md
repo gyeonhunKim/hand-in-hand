@@ -23,6 +23,8 @@ Los idols cierran sus transmisiones en vivo con esta frase, las parejas se la es
 
 잘 자 significa literalmente "duerme bien". 안녕히 주무세요 es la versión honorífica, la que debes decir cuando te alojas con una familia coreana.
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Ilustración: KChingu</figcaption></figure>
+
 ## Buenos días
 
 En coreano no hay un único "buenos días" fijo. La gente dice 안녕하세요 o pregunta si dormiste bien:

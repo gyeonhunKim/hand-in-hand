@@ -33,6 +33,8 @@ Packaged snacks, noodles (without meat), seaweed and tea are fine. **Products co
 
 👉 Not sure what each snack tastes like? [15 Korean snacks foreigners love, explained](/posts/korean-snacks-foreigners-love/)
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. Illustration: KChingu</figcaption></figure>
+
 ## Gift combos that always work
 
 - **For the office**: a big box of **Choco Pie** or **Pepero** multipacks. Easy to share, travels well.

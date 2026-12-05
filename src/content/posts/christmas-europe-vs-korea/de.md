@@ -31,6 +31,8 @@ Wenn du in Europa aufgewachsen bist, fühlt sich Weihnachten in Korea vielleicht
 - Single? Koreaner scherzen über "Solo-Weihnachten" (솔로 크리스마스) und treffen sich stattdessen mit Freunden.
 - Etwa ein Drittel der Koreaner ist christlich, deshalb gibt es auch Gottesdienste, aber für die meisten ist es ein lockerer, romantischer Tag und kein religiöses oder familiäres Fest.
 
+<figure class="photo"><img src="/photos/kc-budapest-castle-river-night.webp" alt="Buda Castle and the Danube at night" loading="lazy" /><figcaption>Buda Castle and the Danube at night. Foto: KChingu</figcaption></figure>
+
 ## Europa: Märkte und Familie
 
 Glühwein, Baumstriezel, Holzbuden und dann nach Hause zur Familie. Wenn du im Dezember in Mitteleuropa bist: [Guide zum Weihnachtsmarkt in Budapest](/de/posts/budapest-christmas-market-guide/).

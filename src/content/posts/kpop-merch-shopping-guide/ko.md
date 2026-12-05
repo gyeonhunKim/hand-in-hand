@@ -42,6 +42,8 @@ K-pop 팬에게 서울은 성지예요. 외국인 팬 친구에게 이렇게 쇼
 ## 응원봉
 공식 응원봉은 소속사 스토어, 콘서트장 MD 부스, 공식 온라인몰에서 사요. 꼭 **정품**으로 사세요. 가품은 콘서트 블루투스 연동이 안 돼요. 👉 [콘서트 가이드](/ko/posts/kpop-concert-etiquette-fanchant/) 👉 [응원봉 가이드](/ko/posts/kpop-lightstick-guide/)
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="콘서트장의 응원봉 물결" loading="lazy" /><figcaption>콘서트장의 응원봉 물결. 일러스트: KChingu</figcaption></figure>
+
 ## 소속사 스토어와 팝업
 큰 소속사들은 공식 스토어를 운영하고, 컴백 때마다 **팝업스토어**를 자주 열어요. 특히 **성수동**, **홍대**, 대형 쇼핑몰. 여행 전에 그룹 공식 SNS를 확인하세요.
 

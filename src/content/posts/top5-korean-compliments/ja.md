@@ -22,6 +22,8 @@ pubDate: 2026-12-03T12:20:00Z
 ## <span class="num">4</span> 귀여워요 (gwiyeowoyo):かわいい
 赤ちゃん、ペット、アイドル、アegyo(愛嬌)をしている友だちなどに。👉 [愛嬌フレーズ](/ja/posts/top5-korean-aegyo-phrases/)
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="Hearts" loading="lazy" /><figcaption>Hearts. イラスト: KChingu</figcaption></figure>
+
 ## <span class="num">5</span> 최고예요 (choegoyeyo):最高です
 または、親指を立てて 👍 **최고!** だけでもOK。おかずをサービスしてくれた食堂のオーナーにぴったりです。
 

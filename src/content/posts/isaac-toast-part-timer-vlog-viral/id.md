@@ -27,6 +27,8 @@ sources:
 
 **이삭토스트** (*Isaac Toast*) adalah restoran rantai roti panggang Korea: roti berlumur mentega yang dipanggang di atas flat-top, dengan telur, ham, keju, kol, dan **saus manis** yang membuat rasanya sama sekali berbeda dari sandwich ala Barat. Ini menu sarapan klasik orang Korea dan salah satu makanan pertama yang diantre banyak turis di Myeongdong.
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. Ilustrasi: KChingu</figcaption></figure>
+
 ## Cara memesan di Isaac Toast
 
 Banyak cabang punya **kiosk** (sebagian ada bahasa Inggris); kalau tidak, tunjuk saja menunya dan sebutkan namanya.

@@ -28,6 +28,8 @@ Abkürzung für **모태솔로**: jemand, der **noch nie in einer Beziehung war*
 
 > 나 모쏠이야, 연애 조언은 못 해. *Ich hatte noch nie eine Beziehung, also kann ich dir keine Dating-Tipps geben.*
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="Hearts" loading="lazy" /><figcaption>Hearts. Illustration: KChingu</figcaption></figure>
+
 ## <span class="num">4</span> 읽씹 (ikssip): auf "gelesen" gelassen
 
 **읽다** (lesen) + **씹다** (kauen, Slang für "ignorieren"). Bei KakaoTalk verschwindet eine kleine "1" neben deiner Nachricht, sobald sie gelesen wurde. Wenn die 1 weg ist und keine Antwort kommt ... dann ist das 읽씹.

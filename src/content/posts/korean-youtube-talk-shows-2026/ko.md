@@ -39,6 +39,8 @@ sources:
 ## 살롱드립
 **장도연**이 '살롱'에서 게스트를 맞아요. 재치 있게 놀려서 게스트의 새로운 모습이 나와요. 조회수 1위는 *선재 업고 튀어* **변우석·김혜윤** 편으로, 2년 반이 지나도 1위(약 **2,000만 회**)이고 두 사람이 함께 나온 유일한 예능이에요. 👉 [선재 업고 튀어 촬영지](/ko/posts/lovely-runner-filming-locations/)
 
+<figure class="photo"><img src="/photos/art-music-stage.webp" alt="음악방송 무대" loading="lazy" /><figcaption>음악방송 무대. 일러스트: KChingu</figcaption></figure>
+
 ## 짠한형
 **신동엽**이 술을 따르며 방송에서 못 하는 질문을 해요. 제목은 **짠**(건배)과 **형**을 합친 말. 외국인 친구에게 한국 술자리 문화를 보여 주기 딱 좋아요.
 

@@ -63,6 +63,8 @@ Dónde: cualquier **supermercado** (más barato que las tiendas de conveniencia)
 
 **Insadong** es el lugar de Seúl para los regalos tradicionales: papel hanji, cerámica, té y pinceles de caligrafía, con **Ssamziegil** como centro comercial de artesanía en forma de espiral.
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Ilustración: KChingu</figcaption></figure>
+
 ## Para fans del K-pop
 - **Álbumes** con photocards, a menudo con tarjetas extra de **beneficio por reserva anticipada** en Corea. 👉 [Las photocards explicadas](/es/posts/kpop-photocard-guide/)
 - **Artículos de tiendas pop-up** y merchandising oficial. 👉 [Guía de compras de merchandising de K-pop](/es/posts/kpop-merch-shopping-guide/)

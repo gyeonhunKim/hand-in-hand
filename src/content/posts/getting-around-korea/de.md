@@ -42,6 +42,8 @@ Die Karte selbst kostet ein paar tausend Won und wird nicht erstattet. Am einfac
 ## Die Umsteigeregel, mit der du Geld sparst
 Wenn du dich beim Aussteigen abmeldest und innerhalb von **30 Minuten** (nachts von 21 bis 7 Uhr **1 Stunde**) in einen anderen Bus oder die U-Bahn umsteigst, ist die nächste Fahrt **kostenlos oder vergünstigt**, bis zu vier Umstiege. Das klappt nur, wenn du beim Aussteigen **ausgecheckt** hast. Ein erneutes Umsteigen in dieselbe Buslinie zählt nicht.
 
+<figure class="photo"><img src="/photos/art-subway-map.webp" alt="Getting around by subway" loading="lazy" /><figcaption>Getting around by subway. Illustration: KChingu</figcaption></figure>
+
 ## Zwischen den Städten
 
 | Strecke | Beste Option | Dauer (ca.) |

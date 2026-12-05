@@ -28,6 +28,8 @@ K-ビューティーのラベルには、主役となる成分がよく登場し
 - **미백**(*mibaek*):美白、明るさ
 - **주름 개선**(*jureum gaeseon*):シワケア
 
+<figure class="photo"><img src="/photos/art-skincare-shelf.webp" alt="Skincare on a shelf" loading="lazy" /><figcaption>Skincare on a shelf. イラスト: KChingu</figcaption></figure>
+
 ## 肌の悩みに合わせて成分を選ぼう
 
 | 肌の悩み | 探したい成分 | ラベルの韓国語 |

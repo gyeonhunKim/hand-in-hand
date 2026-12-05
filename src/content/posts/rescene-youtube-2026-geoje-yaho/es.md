@@ -36,6 +36,8 @@ El informe de YouTube Corea tiene cuatro listas: temas del momento, creadores de
 - **Mejor creador:** el canal de Woni, **"안녕하세요원이입니다잘부탁드립니다"** ("Hola, soy Woni, encantada de conocerte"), quedó en el n.º 1. La lista se ordena por nuevos suscriptores coreanos, y ella terminó por delante de creadores populares como Kim Seon-tae, el antiguo youtuber de la ciudad de Chungju.
 - **Canciones más escuchadas:** 9 de las 10 canciones más populares fueron de artistas femeninas, un gran año para los grupos femeninos.
 
+<figure class="photo"><img src="/photos/art-talk-show.webp" alt="A talk show set" loading="lazy" /><figcaption>A talk show set. Ilustración: KChingu</figcaption></figure>
+
 ## "Geoje yaho!": el meme
 
 Woni es de **Geoje** (거제), una ciudad isleña de la costa sur, cerca de Busan, famosa por sus astilleros y sus playas. Cuando llevó a su compañera **Minami** a su ciudad natal para un video, Minami gritó feliz **"거제 야호!"** ("¡Geoje, yupi!"). El clip se hizo viral: parodias, ediciones y coreanos diciéndolo en sus propios viajes.

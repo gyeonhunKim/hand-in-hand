@@ -35,6 +35,8 @@ pubDate: 2026-12-06T05:20:00Z
 
 ---
 
+<figure class="photo"><img src="/photos/kc-czech-beer-mug.webp" alt="A beer in Czechia" loading="lazy" /><figcaption>A beer in Czechia. 写真: KChingu</figcaption></figure>
+
 ## シーン3:最初の一杯
 
 **パク・チームリーダー:** クララ、한잔 받아!*(一杯どうぞ!)*

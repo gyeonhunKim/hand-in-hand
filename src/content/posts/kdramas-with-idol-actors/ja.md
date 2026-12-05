@@ -27,6 +27,8 @@ IUは韓国を代表するソロ歌手のひとりですが、このドラマで
 
 アイドル界のレジェンド2人による、高級ホテルが舞台のラブコメディ。冷たいホテルの御曹司と、いつも笑顔を絶やさない従業員のお話です。まさに **설렘**(*seollem*、ときめき)そのもの。世界的に大ヒットしました。
 
+<figure class="photo"><img src="/photos/art-film-reel.webp" alt="Drama time" loading="lazy" /><figcaption>Drama time. イラスト: KChingu</figcaption></figure>
+
 ## <span class="num">3</span> True Beauty (여신강림, 2020–21)
 
 **出演:** チャ・ウヌ(ASTRO)

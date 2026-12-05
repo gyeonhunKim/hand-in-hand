@@ -61,6 +61,8 @@ Mehr dazu: [K-pop-Lightstick-Guide](/de/posts/kpop-lightstick-guide/).
 - Check in der offiziellen Ankündigung **Öffnungszeit, Zahlungsmethoden** (Karten sind in Korea üblich) und Limits pro Person.
 - In Schlangen kommt es auf Freundlichkeit an: kein Vordrängeln, keine Plätze für zehn Freunde freihalten.
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Illustration: KChingu</figcaption></figure>
+
 ## 6. Fotos und Videos
 
 Hier machen viele Einsteiger Fehler.

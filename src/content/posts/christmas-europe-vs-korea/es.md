@@ -31,6 +31,8 @@ Si creciste en Europa, la Navidad en Corea puede parecerte del revés. Aquí tie
 - ¿Estás soltero o soltera? Los coreanos bromean con la "Navidad en solitario" (솔로 크리스마스) y quedan con amigos.
 - Alrededor de un tercio de los coreanos son cristianos, así que las iglesias también celebran misas, pero para la mayoría es un día divertido y romántico, más que religioso o familiar.
 
+<figure class="photo"><img src="/photos/kc-budapest-castle-river-night.webp" alt="Buda Castle and the Danube at night" loading="lazy" /><figcaption>Buda Castle and the Danube at night. Foto: KChingu</figcaption></figure>
+
 ## Europa: mercadillos y familia
 
 Vino caliente, chimney cake, puestos de madera y luego a casa con la familia. Si estás en Europa Central en diciembre: [Guía del mercadillo navideño de Budapest](/es/posts/budapest-christmas-market-guide/).

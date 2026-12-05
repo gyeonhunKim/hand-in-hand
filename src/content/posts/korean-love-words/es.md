@@ -25,6 +25,8 @@ Para tu crush, tu pareja, tu bias. Guarda la tabla, compártela con tu grupo de 
 
 Las parejas coreanas celebran los **100 días** (백일), los **200 días**, e incluso tienen un "día del amor" el 14 de cada mes. Di **보고 싶어** (te extraño) y cualquier pareja coreana se derrite.
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="Hearts" loading="lazy" /><figcaption>Hearts. Ilustración: KChingu</figcaption></figure>
+
 **Esta tabla en otros idiomas:** [Español](/infographics/es/korean-love-words.png) · [Português](/infographics/pt/korean-love-words.png) · [Français](/infographics/fr/korean-love-words.png) · [Deutsch](/infographics/de/korean-love-words.png) · [Magyar](/infographics/hu/korean-love-words.png) · [Bahasa Indonesia](/infographics/id/korean-love-words.png)
 
 <div class="kcorner">

@@ -40,6 +40,8 @@ Bermula dari wawancara pemain gamer profesional DRX, Deft, pada Kejuaraan Dunia 
 
 **"Terus kenapa? (nonton TV sana)."** Balasan usil anak-anak sejak sekitar 2021, versi konyol dari 어쩌라고 (*eojjeorago*, terus kenapa?). Pakai hanya dengan teman dekat, sebagai candaan.
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Ilustrasi: KChingu</figcaption></figure>
+
 ## 6. 갓생 (*gat-saeng*)
 
 **God + 인생 (hidup): hidup yang super produktif dan sehat.** Bangun pagi, olahraga, belajar. 갓생 살기 = berusaha menjalani hidup terbaik dan paling disiplin.

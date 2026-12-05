@@ -45,6 +45,8 @@ Here's where English speakers get stuck. Korean groups big numbers by **10,000**
 
 That's why prices sound strange at first: **15,000원** is **만 오천 원** (*man ocheon won*), "ten-thousand five-thousand won".
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Illustration: KChingu</figcaption></figure>
+
 ## Where you'll use them in Korea
 
 | Situation | Example | Say it |

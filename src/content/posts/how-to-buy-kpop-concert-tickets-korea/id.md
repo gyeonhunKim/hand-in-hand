@@ -37,6 +37,8 @@ Pengumuman dari agensi selalu menyebutkan **mitra tiket resmi**. Belilah hanya d
 
 Kebanyakan grup besar memberi **anggota fan club** (keanggotaan berbayar) penjualan yang lebih awal. Pesaingnya lebih sedikit, kursinya lebih bagus. Keanggotaan sering kali harus dibeli **sebelum batas waktu** yang tertera di pengumuman.
 
+<figure class="photo"><img src="/photos/art-music-stage.webp" alt="A music show stage" loading="lazy" /><figcaption>A music show stage. Ilustrasi: KChingu</figcaption></figure>
+
 ## Langkah 4: Tips di hari tiketing
 
 - Konversikan waktunya ke zona waktumu dengan teliti: KST adalah UTC+9.

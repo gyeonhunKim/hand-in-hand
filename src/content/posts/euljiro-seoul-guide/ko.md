@@ -57,6 +57,8 @@ sources:
 
 동쪽 끝의 <strong>동대문디자인플라자(DDP)</strong>는 자하 하디드가 설계한 은빛 우주선 같은 건물이에요. 바깥은 무료로 둘러볼 수 있고 밤에 빛나요. **광장시장**은 을지로4가에서 북쪽으로 10분쯤, 빈대떡과 육회를 먹으러. 👉 [익선동·종로 가이드](/ko/posts/ikseon-dong-seoul-guide/)
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="여행 준비" loading="lazy" /><figcaption>여행 준비. 일러스트: KChingu</figcaption></figure>
+
 ## 저녁 코스
 - **오후 4시:** 을지로4가 → 가게가 열려 있을 때 공업사 골목과 세운상가
 - **오후 6시:** 오래된 냉면집이나 국밥집, 또는 광장시장 빈대떡

@@ -23,6 +23,8 @@ Egy férfi idol tehát **hyungnak** hívja idősebb bandatársát, egy női rajo
 - **név + 씨** (*ssi*): udvarias, korodbeli vagy fiatalabb embereknek, pl. 민지 씨. Soha a saját nevedre, és a főnöködre sem.
 - **님** (*nim*): tisztelettudóbb, pl. **선생님** (tanár), **사장님** (főnök/tulajdonos), és online bárkinek: 고객님 (kedves ügyfél).
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Illusztráció: KChingu</figcaption></figure>
+
 ## 선배 (seonbae) és 후배 (hubae)
 
 - **선배**: aki **előtted** kezdte az iskolát vagy a munkát.

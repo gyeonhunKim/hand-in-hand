@@ -25,6 +25,8 @@ Mit **Kakao T** (카카오 T) bestellen Koreaner ihre Taxis. Viele Touristen nut
 - **Korail Talk** (코레일톡) für KTX-Züge (es gibt auch die englische Korail-Website).
 - **SRT** für Züge ab dem Bahnhof Suseo im Süden von Seoul.
 
+<figure class="photo"><img src="/photos/art-subway-map.webp" alt="Getting around by subway" loading="lazy" /><figcaption>Getting around by subway. Illustration: KChingu</figcaption></figure>
+
 ## Messenger: KakaoTalk
 Jeder Koreaner nutzt **KakaoTalk** (카카오톡). Wenn du koreanische Freunde findest, fragen sie dich: **"카톡 있어요?"** (Hast du KakaoTalk?)
 

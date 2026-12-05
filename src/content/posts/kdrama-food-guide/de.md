@@ -35,6 +35,8 @@ Scharfe Reiskuchen vom Straßenstand: mit der besten Freundin nach der Schule ge
 Das orangefarbene Zelt an der Straße bei Nacht: Udon, Fischkuchen-Spieße, Soju und ein Gespräch, das alles verändert. Hier gestehen sich Figuren ihre Gefühle und streiten.
 - **Probier es:** **Euljiro** und **Jongno 3-ga** haben nachts die richtige Atmosphäre; auch am Fluss in Busan.
 
+<figure class="photo"><img src="/photos/kto-jeonju-bibimbap.webp" alt="Jeonju bibimbap" loading="lazy" /><figcaption>Jeonju bibimbap. Foto: Korea Tourism Organization / 디엔에이스튜디오 (KOGL Typ 1)</figcaption></figure>
+
 ## 7. 편의점 (Convenience Store): Mahlzeiten
 Dreieck-Kimbap und Cup-Ramyeon am kleinen Tisch draußen: die klassische Szene vom "müden jungen Erwachsenen" oder "Studenten ohne Geld". Hier treffen sich auch Helden der Nachtschicht.
 - **Probier es:** überall in Korea, zu jeder Uhrzeit. CU, GS25, 7-Eleven.

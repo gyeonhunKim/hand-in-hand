@@ -40,6 +40,8 @@ City Hall to Euljiro 3-ga is one stop on Line 2, or a 20-minute walk along **Che
 - **Dwaeji Ssal Super** (32 Songijeong-ro, Mapo-gu) and the **stairs** on Songijeong-ro 6-gil, near **Ahyeon Station**: the Kim family's neighbourhood.
 - **Jahamun Tunnel stairs** (Buam-dong): the long descent in the rain. A short bus ride from **Gyeongbokgung Station**. 👉 [Parasite filming locations](/posts/parasite-filming-locations/)
 
+<figure class="photo"><img src="/photos/kto-deoksugung-wall.webp" alt="Deoksugung stone-wall road" loading="lazy" /><figcaption>Deoksugung stone-wall road. Photo: Korea Tourism Organization / 이범수 (KOGL Type 1)</figcaption></figure>
+
 ## Squid Game: Ssangmun-dong
 Gi-hun's neighbourhood in north Seoul: **Ssangmun Station** (Line 4), the alleys, **Baegun Market** (the fish shop), and the convenience store near Duksung Women's University. About 40 minutes from the centre: a half day. 👉 [Squid Game filming locations](/posts/squid-game-filming-locations/)
 

@@ -35,6 +35,7 @@ Whoever picks up lane A next: start here. Owner talks in Korean, wants short ans
   - YouTube: every music card now plays on-site via `data-id` (official channels, checked with oEmbed). Don't add `<a class="yt" href=search>` cards any more; find the official video ID instead.
   - Card, poll and save labels localized for all 7 languages.
   - `handEdited: true` in a translation's frontmatter stops translate_posts.py from overwriting it (used for the owner's Indonesia note in id posts).
+  - Mid-article image in 182 posts (all langs): own `art-*` illustrations (6 new in make_art.py), KTO Type 1, `kc-*`; script logic in commit msg.
 - **Next ideas (not started):**
   - Add a "follow this idol in Korea" box to profiles, linking to `/idol-trips/` and venues.
   - Next profiles: Jimin, Han, Haechan, An Yujin, Mingyu (verify birthdays, sources, lawsuit-safe).

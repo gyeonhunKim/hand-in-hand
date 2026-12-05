@@ -35,6 +35,8 @@ El movimiento característico de una canción que todo el mundo copia, normalmen
 ## 안무 연습 영상: video de práctica de coreografía
 Se publica después de un comeback: ropa casual, espejos y cada movimiento a la vista. Los fans los estudian fotograma a fotograma.
 
+<figure class="photo"><img src="/photos/art-music-stage.webp" alt="A music show stage" loading="lazy" /><figcaption>A music show stage. Ilustración: KChingu</figcaption></figure>
+
 ## 직캠 (jikkaem): fancam
 Un video centrado en un solo integrante, grabado en programas musicales o por fans en conciertos. Algunos fancams consiguen más visitas que el video musical oficial y convierten a un integrante en estrella de la noche a la mañana. Más palabras sobre programas musicales 👉 [Los programas musicales coreanos explicados](/es/posts/korean-music-shows-explained/)
 

@@ -27,6 +27,8 @@ Koreaner lassen Laptop und Handy auf dem Tisch liegen, um sich einen Platz zu re
 ## 6. "Wie alt bist du?" in den ersten fünf Minuten
 Das Alter entscheidet, **wie man miteinander spricht**: höflich oder locker, und wie man sich gegenseitig anredet (oppa, unnie…). Das ist nicht neugierig, sondern praktisch.
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Illustration: KChingu</figcaption></figure>
+
 ## 7. Partnerlook bei Paaren
 Paare tragen manchmal **farblich und stilistisch passende Outfits** (커플룩), und Paarringe sind sehr verbreitet. In Korea romantisch, für manche Europäer ein bisschen too much. 😄
 

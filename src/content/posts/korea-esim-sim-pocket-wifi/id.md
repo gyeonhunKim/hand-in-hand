@@ -29,6 +29,8 @@ Dijual di konter bandara **Incheon, Gimpo, dan Gimhae (Busan)**, atau bisa dipes
 - **Cocok untuk:** tinggal lebih lama, atau kalau kamu ingin punya **nomor Korea 010**. Beberapa aplikasi dan situs web Korea meminta nomor telepon Korea untuk verifikasi.
 - **Kekurangannya:** kamu harus mengganti SIM dari negaramu (kecuali ponselmu punya dua slot), dan konter kedatangan bisa antre.
 
+<figure class="photo"><img src="/photos/art-subway-map.webp" alt="Getting around by subway" loading="lazy" /><figcaption>Getting around by subway. Ilustrasi: KChingu</figcaption></figure>
+
 ## Opsi 3: pocket Wi-Fi (untuk rombongan dan keluarga)
 Router kecil yang disewa di bandara dan dibawa ke mana-mana.
 

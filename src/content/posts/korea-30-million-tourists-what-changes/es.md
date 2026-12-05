@@ -28,6 +28,8 @@ Este año, por primera vez, **más de 20 millones de visitantes extranjeros** ll
 
 Octubre fue el cuarto mes consecutivo con más de 2 millones de visitantes. Por eso Corea se siente tan concurrida.
 
+<figure class="photo"><img src="/photos/art-subway-map.webp" alt="Getting around by subway" loading="lazy" /><figcaption>Getting around by subway. Ilustración: KChingu</figcaption></figure>
+
 ## Qué cambia para los viajeros
 
 ### 💳 Pagos más fáciles

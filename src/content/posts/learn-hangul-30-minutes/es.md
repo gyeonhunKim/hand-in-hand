@@ -45,6 +45,8 @@ Las vocales básicas nacen de tres ideas: un punto (el cielo), una línea horizo
 | ㅣ | i |
 | ㅐ / ㅔ | e (hoy casi iguales) |
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Ilustración: KChingu</figcaption></figure>
+
 ## 3. Bloques: cómo las letras se convierten en sílabas
 
 Las letras coreanas se apilan en **bloques**, un bloque por sílaba:

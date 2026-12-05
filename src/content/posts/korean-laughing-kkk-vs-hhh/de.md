@@ -23,6 +23,8 @@ Koreaner schreiben im Chat oft nur mit Konsonanten. 📱 Hier ist der Spickzette
 > **A:** 인천… ㅠㅠ (Incheon… T_T)
 > **B:** ㄷㄷ (wow)
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Illustration: KChingu</figcaption></figure>
+
 ## Der Rest
 | Text | Von | Bedeutung |
 |---|---|---|

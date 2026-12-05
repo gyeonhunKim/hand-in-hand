@@ -51,6 +51,8 @@ Ask for any place with **___ 어디예요?** (*___ eodiyeyo?*), "Where is ___?":
 
 **Pattern:** ‑**방** (*bang*, room) makes many fun places: 노래방, PC방, 찜질방, 만화방 (comic café). ‑**역** (*yeok*) = station, so 강남역 = Gangnam Station.
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Illustration: KChingu</figcaption></figure>
+
 ## Asking for places
 
 | Korean | Pronunciation | Meaning |

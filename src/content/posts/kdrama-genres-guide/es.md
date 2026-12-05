@@ -35,6 +35,8 @@ Reyes, palacios, hanbok, política de la corte. La mayoría transcurre en la **d
 ## 장르물 (jangneu-mul): thriller, crimen, venganza
 En Corea "serie de género" significa algo oscuro: crimen, venganza, misterio. Los thrillers coreanos son famosos por estar bien hilados y bien hechos. **복수극** = drama de venganza, como **The Glory** 👉 [reseña](/title/the-glory/) · [lugares de rodaje](/es/posts/the-glory-filming-locations/)
 
+<figure class="photo"><img src="/photos/art-film-reel.webp" alt="Drama time" loading="lazy" /><figcaption>Drama time. Ilustración: KChingu</figcaption></figure>
+
 ## 법정물, 오피스물: dramas legales y de oficina
 Abogados, médicos (**메디컬**), oficinas y ascensos, normalmente con un romance de fondo. **Extraordinary Attorney Woo** es el comienzo más amable 👉 [reseña](/title/extraordinary-attorney-woo/)
 

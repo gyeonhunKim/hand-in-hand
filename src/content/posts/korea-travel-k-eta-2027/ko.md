@@ -38,6 +38,8 @@ sources:
 
 헝가리 친구가 한국에 간다면 꼭 알려 주세요! ✈️
 
+<figure class="photo"><img src="/photos/art-subway-map.webp" alt="지하철로 이동하기" loading="lazy" /><figcaption>지하철로 이동하기. 일러스트: KChingu</figcaption></figure>
+
 ## 면제여도 입국신고는 필요해요
 
 - K-ETA가 면제여도 보통 **입국신고서**는 내야 해요. 출발 전에 온라인(**전자입국신고**)으로 하면 공항에서 빨라요.

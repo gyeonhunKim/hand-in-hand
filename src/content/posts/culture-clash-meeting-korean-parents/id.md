@@ -39,6 +39,8 @@ pubDate: 2026-12-01T10:58:00Z
 
 ---
 
+<figure class="photo"><img src="/photos/kc-budapest-chain-bridge.webp" alt="Chain Bridge, Budapest" loading="lazy" /><figcaption>Chain Bridge, Budapest. Foto: KChingu</figcaption></figure>
+
 ## Adegan 3: Makanan yang tak ada habisnya
 
 *(Meja penuh dengan 12 lauk pendamping.)*

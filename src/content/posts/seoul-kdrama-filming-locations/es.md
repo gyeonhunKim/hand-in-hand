@@ -40,6 +40,8 @@ De City Hall a Euljiro 3-ga hay una parada en la Línea 2, o 20 minutos andando 
 - **Dwaeji Ssal Super** (32 Songijeong-ro, Mapo-gu) y las **escaleras** de Songijeong-ro 6-gil, cerca de la **estación Ahyeon**: el barrio de la familia Kim.
 - **Escaleras del túnel Jahamun** (Buam-dong): el largo descenso bajo la lluvia. Está a un corto trayecto en autobús desde la **estación Gyeongbokgung**. 👉 [Localizaciones de Parasite](/es/posts/parasite-filming-locations/)
 
+<figure class="photo"><img src="/photos/kto-deoksugung-wall.webp" alt="Deoksugung stone-wall road" loading="lazy" /><figcaption>Deoksugung stone-wall road. Foto: Korea Tourism Organization / 이범수 (KOGL Tipo 1)</figcaption></figure>
+
 ## El juego del calamar: Ssangmun-dong
 El barrio de Gi-hun, en el norte de Seúl: la **estación Ssangmun** (Línea 4), los callejones, el **mercado Baegun** (la pescadería) y la tienda de conveniencia cerca de la Universidad Femenina de Duksung. Está a unos 40 minutos del centro: cuenta con media jornada. 👉 [Localizaciones de El juego del calamar](/es/posts/squid-game-filming-locations/)
 

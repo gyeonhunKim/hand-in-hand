@@ -36,6 +36,8 @@ A YouTube Korea jelentése négy listát tartalmaz: felkapott témák, legjobb a
 - **Legjobb alkotó:** Woni csatornája, az **"안녕하세요원이입니다잘부탁드립니다"** ("Sziasztok, Woni vagyok, kérlek, kedveljetek") lett az első. A lista az új koreai feliratkozók száma alapján rangsorol, és ő olyan népszerű alkotókat előzött meg, mint a csungjui városi YouTuber volt, Kim Seon-tae.
 - **Legnépszerűbb dalok:** a 10 legnépszerűbb dalból 9 női előadóé volt, nagy év volt ez a lánycsapatoknak.
 
+<figure class="photo"><img src="/photos/art-talk-show.webp" alt="A talk show set" loading="lazy" /><figcaption>A talk show set. Illusztráció: KChingu</figcaption></figure>
+
 ## "Geoje yaho!": a mém
 
 Woni **Kodzséről** (거제, Geoje) származik, a Puszan közelében, a déli parton fekvő szigetvárosból, amely a hajógyárairól és strandjairól híres. Amikor egy videóhoz elvitte csapattársát, **Minamit** a szülővárosába, Minami boldogan azt kiáltotta: **"거제 야호!"** ("Geoje, hurrá!"). A klip mindenhová eljutott: paródiák, vágások készültek belőle, és koreaiak a saját útjaikon is ezt kiabálták.

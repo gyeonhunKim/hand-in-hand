@@ -49,6 +49,8 @@ The official chant fans shout during songs: members' names in order, short lyric
 
 How to learn them and what to bring to a show: [K-pop concert guide for first-timers](/posts/kpop-concert-etiquette-fanchant/).
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="Hearts" loading="lazy" /><figcaption>Hearts. Illustration: KChingu</figcaption></figure>
+
 ## <span class="num">4</span> 포카 (poka): photocards
 
 Short for **포토카드** (*photo card*): small cards with a member's photo, usually inserted randomly in albums, plus special ones from pre-order benefits, concerts and events.

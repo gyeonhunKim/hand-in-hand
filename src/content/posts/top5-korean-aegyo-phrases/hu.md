@@ -23,6 +23,8 @@ Valakit édesen megszólítani, hogy kérjünk tőle valamit: **오빠\~ 이거 
 ## <span class="num">4</span> 귀여운 척 (gwiyeoun cheok)
 "Cukinak tettetni magad". Ezt mondják a barátaid, amikor aegyót csinálsz: **귀여운 척하지 마!** = Ne játszd a cukit! 
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Illusztráció: KChingu</figcaption></figure>
+
 ## <span class="num">5</span> 기여워 (giyeowo)
 A **귀여워** (cuki) cuki írásmódja/kiejtése. Az interneten nagyon gyakori, a **넘 기여워** (annyira cuki) mellett 👉 [chat-rövidítések](/hu/posts/top5-korean-texting-abbreviations/)
 

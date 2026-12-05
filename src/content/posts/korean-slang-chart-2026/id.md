@@ -23,6 +23,8 @@ Apa yang benar-benar diucapkan anak muda Korea. Simpan bagannya, bagikan ke grup
 
 ## Tips dari orang Korea
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Ilustrasi: KChingu</figcaption></figure>
+
 Mau tahu cerita lengkap di balik 밤티 dan 럭키비키? Baca panduan kami [5 slang Korea teratas](/id/posts/top5-korean-slang-2026/) dan [slang percintaan](/id/posts/top5-korean-dating-slang/). **갓생** (*gatsaeng*, "god-life") artinya menjalani hidup yang super produktif dan sehat, misalnya bangun jam 6, olahraga, dan membaca.
 
 <div class="kcorner">

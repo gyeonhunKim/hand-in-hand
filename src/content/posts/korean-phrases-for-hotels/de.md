@@ -57,6 +57,8 @@ Die meisten Hotels bewahren Gepäck vor dem Check-in und nach dem Check-out kost
 
 **안 돼요** (*an dwaeyo*) = „funktioniert nicht“ ist hier der nützlichste Ausdruck: Setz einfach das Gerät davor.
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Illustration: KChingu</figcaption></figure>
+
 ## Auschecken
 
 | Koreanisch | Aussprache | Bedeutung |

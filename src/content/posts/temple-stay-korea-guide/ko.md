@@ -26,6 +26,8 @@ pubDate: 2026-12-03T09:20:00Z
 - 조용히 말하고, 술과 고기는 금지, 일정은 꼭 따라요.
 - 방은 소박해요. 따뜻한 바닥에 요를 깔고 자고, 성별로 나눠 함께 쓰는 경우도 있어요.
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="여행 준비" loading="lazy" /><figcaption>여행 준비. 일러스트: KChingu</figcaption></figure>
+
 ## 준비물
 세면도구, 수건(제공 여부 확인), 따뜻한 양말, 새벽용 가벼운 겉옷, 그리고 열린 마음.
 

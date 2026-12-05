@@ -47,6 +47,8 @@ words: ["baegil", "keopeultem", "bogo-sipeo", "ikssip"]
 
 ---
 
+<figure class="photo"><img src="/photos/kc-heart-pothole.webp" alt="A heart-shaped puddle on the road" loading="lazy" /><figcaption>A heart-shaped puddle on the road. Photo: KChingu</figcaption></figure>
+
 ## Scene 3: The read receipt
 
 *(Máté is playing football. His phone is in his bag for two hours.)*

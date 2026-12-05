@@ -24,6 +24,8 @@ sources:
 
 두 레전드 아이돌이 만난 럭셔리 호텔 로맨틱 코미디. 차가운 호텔 후계자와 늘 웃는 직원의 이야기예요. 순도 100% **설렘**. 세계적으로도 크게 히트했어요.
 
+<figure class="photo"><img src="/photos/art-film-reel.webp" alt="드라마 보는 시간" loading="lazy" /><figcaption>드라마 보는 시간. 일러스트: KChingu</figcaption></figure>
+
 ## <span class="num">3</span> 여신강림 (2020\~21)
 **출연:** 차은우(아스트로)
 

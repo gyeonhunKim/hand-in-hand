@@ -31,6 +31,8 @@ If you grew up in Europe, a Korean Christmas can feel upside down. Here's the sh
 - Single? Koreans joke about "solo Christmas" (솔로 크리스마스) and meet friends instead.
 - About a third of Koreans are Christian, so churches hold services too, but for most people it's a fun, romantic day rather than a religious or family one.
 
+<figure class="photo"><img src="/photos/kc-budapest-castle-river-night.webp" alt="Buda Castle and the Danube at night" loading="lazy" /><figcaption>Buda Castle and the Danube at night. Photo: KChingu</figcaption></figure>
+
 ## Europe: markets and family
 
 Mulled wine, chimney cake, wooden stalls, then going home to family. If you're in Central Europe in December: [Budapest Christmas Market guide](/posts/budapest-christmas-market-guide/).

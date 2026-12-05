@@ -45,6 +45,8 @@ sources:
 
 한국 국적이어도 **부다페스트에 살면** 오스트리아 택스리펀은 못 받아요. 한국에서 놀러 온 가족은 받을 수 있어요.
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="여행 준비" loading="lazy" /><figcaption>여행 준비. 일러스트: KChingu</figcaption></figure>
+
 ## 환급 절차 (EU 밖 여행자)
 1. 한 매장 **영수증당 75유로 초과** (여러 개 합쳐도 OK)
 2. 계산할 때 **Tax Free 서류** 요청, **여권** 제시

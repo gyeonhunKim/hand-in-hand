@@ -30,6 +30,8 @@ Es hat dieselbe Melodie wie „Happy Birthday to You“:
 
 *saeng-il chu-ka-ham-ni-da / sa-rang-ha-neun (Name) / saeng-il chu-ka-ham-ni-da*. Unter Freunden singt man auch die lockere Version **생일 축하해**, und danach klatschen alle. Ein Kuchen mit Kerzen gehört dazu, und viele Familien essen am Morgen des Geburtstags **Seetangsuppe (미역국, *miyeokguk*)**.
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="Hearts" loading="lazy" /><figcaption>Hearts. Illustration: KChingu</figcaption></figure>
+
 ## Was du in eine Karte oder einen Kommentar schreiben kannst
 
 - **생일 축하해! 행복한 하루 보내!** (*haeng-bo-kan ha-ru bo-nae*): „Alles Gute zum Geburtstag! Hab einen schönen Tag!“

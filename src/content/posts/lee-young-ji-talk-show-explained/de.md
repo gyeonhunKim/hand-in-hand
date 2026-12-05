@@ -36,6 +36,8 @@ Lee Young-jis erste Show hieß **"차린건 없지만"** ("Ich habe nicht viel v
 - Kein Skript-Gefühl, keine strengen Fragen: einfach ein Gespräch, das dahin geht, wohin es eben geht.
 - Die neue Staffel startete im **August 2024** mit **LISA von BLACKPINK** als erstem Gast, eine perfekte Folge zum Einstieg.
 
+<figure class="photo"><img src="/photos/art-music-stage.webp" alt="A music show stage" loading="lazy" /><figcaption>A music show stage. Illustration: KChingu</figcaption></figure>
+
 ## 2026: die letzte Staffel und der Abschied
 - Im **April 2026** kündigte Lee Young-ji eine neue Staffel an, bedankte sich bei den **4,04 Millionen Abonnenten** des Kanals und bat die Fans, Gäste vorzuschlagen.
 - Zu den Gästen dieser letzten Staffel gehörten **Ningning von aespa, der Eiskunstläufer Cha Jun-hwan, Park Ji-hoon, Wonhee von ILLIT, Jungwon von ENHYPEN, die Schauspielerin Shin Min-a und Mingyu von SEVENTEEN**.

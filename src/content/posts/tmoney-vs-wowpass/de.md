@@ -19,6 +19,8 @@ In fast jedem Korea-Reiseplan tauchen zwei Karten auf: **T-money** und **WOWPASS
 - **Warum sie sich lohnt:** Du bekommst **Umsteigerabatte** zwischen U-Bahn und Bus und brauchst keine Münzen.
 - **Bonus:** viele süße Designs. Koreaner sammeln sie. 😄
 
+<figure class="photo"><img src="/photos/art-subway-map.webp" alt="Getting around by subway" loading="lazy" /><figcaption>Getting around by subway. Illustration: KChingu</figcaption></figure>
+
 ## WOWPASS: eine Prepaid-Reisekarte für Ausländer
 **WOWPASS** ist für Besucher gemacht. Sie vereint drei Dinge:
 

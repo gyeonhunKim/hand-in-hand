@@ -60,6 +60,8 @@ KTO itself warns that hotel restaurants and buffets listed as "Muslim friendly" 
 
 **Myeongdong** and **Dongdaemun** have few prayer rooms: bring a qibla app and a travel prayer mat, or plan a stop in Itaewon.
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Illustration: KChingu</figcaption></figure>
+
 ## 4. Korean dishes to watch out for
 
 | Dish | Why |

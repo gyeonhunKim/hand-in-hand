@@ -30,6 +30,8 @@ Each show has its own formula, usually a mix of **digital streaming and download
 ## 1위 and 첫 1위
 **1위** (*irwi*) = first place. **첫 1위** (*cheot irwi*) = a group's **first ever** win. For a group from a small agency it can take years, which is why idols cry, thank their parents, and fans trend the group's name worldwide.
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Illustration: KChingu</figcaption></figure>
+
 ## The encore stage (앵콜 무대)
 The winner sings again while holding the trophy. It's often gloriously messy: live vocals while crying or laughing, members hugging, someone forgetting the lyrics. Fans love these clips.
 

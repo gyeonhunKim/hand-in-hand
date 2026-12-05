@@ -28,6 +28,8 @@ sources:
 - 립밤과 보습 크림: 공기가 아주 건조해요. [겨울 스킨케어](/ko/posts/kbeauty-winter-skincare/)
 - 편의점 **핫팩**
 
+<figure class="photo"><img src="/photos/art-calendar.webp" alt="달력" loading="lazy" /><figcaption>달력. 일러스트: KChingu</figcaption></figure>
+
 ## 1월에 할 것
 
 - **새해 해돋이 (1월 1일):** 동해안, 산, 제주 성산. [서울 새해맞이](/ko/posts/new-years-eve-in-seoul/)

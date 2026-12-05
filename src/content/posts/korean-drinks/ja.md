@@ -25,6 +25,8 @@ pubDate: 2026-12-01T05:03:00Z
 
 どんな注文も **___ 주세요**(*___ juseyo*)=「___をください」でOKです。**물 주세요**(お水をください)、**커피 한 잔 주세요**(コーヒーを1杯ください)。韓国の飲食店では、お水はたいてい無料でセルフサービスですよ!
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. イラスト: KChingu</figcaption></figure>
+
 **この表のほかの言語版:** [Español](/infographics/es/korean-drinks.png) · [Português](/infographics/pt/korean-drinks.png) · [Français](/infographics/fr/korean-drinks.png) · [Deutsch](/infographics/de/korean-drinks.png) · [Magyar](/infographics/hu/korean-drinks.png) · [Bahasa Indonesia](/infographics/id/korean-drinks.png)
 
 <div class="kcorner">

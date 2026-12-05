@@ -32,6 +32,8 @@ Beberapa detik bertatap muka dengan idolamu, mereka menandatangani albummu dan m
 
 Ada fans yang menang dengan satu album; ada yang membeli banyak tapi tidak menang. Media Korea pernah memberitakan betapa mahalnya persaingan ini (Korea Times). Undian video call dan tatap muka sering kali **terpisah**: membeli salah satunya tidak memasukkanmu ke yang lain.
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Ilustrasi: KChingu</figcaption></figure>
+
 ## Untuk fans internasional
 - Beli hanya dari **toko yang disebutkan di pengumuman resmi**; banyak yang menerima pesanan luar negeri untuk event video call.
 - Periksa **zona waktu** (KST), **aplikasi**, **nama di ID-mu**, dan **aturan panggilan terlewat** sebelum membayar.

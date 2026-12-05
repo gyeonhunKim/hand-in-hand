@@ -52,6 +52,8 @@ updatedDate: 2026-12-04T09:45:00Z
 14. **전통차**: 유자차, 보리차.
 15. **노리개**: 작은 한복 장신구.
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="여행 준비" loading="lazy" /><figcaption>여행 준비. 일러스트: KChingu</figcaption></figure>
+
 ## 받는 사람별 선물 (예산 포함)
 
 | 누구에게 | 선물 | 예산 | 어디서 |

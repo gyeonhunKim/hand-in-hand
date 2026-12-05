@@ -28,6 +28,8 @@ Silangkan ibu jari dan jari telunjukmu. Ini gestur Korea paling terkenal di selu
 ## 머리 위 하트: arm heart
 Kedua lengan di atas kepala membentuk hati besar. Cocok untuk keramaian dan konser 👉 [Etiket konser K-pop](/id/posts/kpop-concert-etiquette-fanchant/)
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Ilustrasi: KChingu</figcaption></figure>
+
 ## 볼하트 dan 꽃받침
 Cheek heart dan "penyangga bunga" (kedua tangan di bawah dagu) adalah yang paling imut. Keduanya dekat dengan aegyo 👉 [ungkapan aegyo](/id/posts/top5-korean-aegyo-phrases/)
 

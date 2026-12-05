@@ -20,6 +20,8 @@ K-드라마는 사실상 줄거리가 있는 먹방이에요. 🍜 이 다섯 �
 
 **혼자** + **밥**. 예전엔 한국에서 좀 어색했지만, 이제는 완전히 평범해요. 1인석이 있는 식당도 많아요.
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="밥, 찌개, 반찬이 놓인 한국식 밥상" loading="lazy" /><figcaption>밥, 찌개, 반찬이 놓인 한국식 밥상. 일러스트: KChingu</figcaption></figure>
+
 ## <span class="num">3</span> 먹방 (meokbang): 먹는 방송
 
 **먹다** + **방송**. 사람들이 음식을, 그것도 엄청난 양을 먹는 영상이에요. 이제 전 세계가 쓰는 한국어 단어예요: *mukbang*.

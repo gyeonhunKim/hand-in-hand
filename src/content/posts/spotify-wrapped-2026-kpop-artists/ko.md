@@ -50,6 +50,8 @@ sources:
 | 4 | 코르티스 | 트와이스 |
 | 5 | 투모로우바이투게더 | 에스파 |
 
+<figure class="photo"><img src="/photos/art-music-stage.webp" alt="음악방송 무대" loading="lazy" /><figcaption>음악방송 무대. 일러스트: KChingu</figcaption></figure>
+
 ## 눈에 띄는 점
 
 - **방탄소년단:** 3년 연속 K팝 1위, 전 장르 글로벌 아티스트 **5위**. 앨범 『아리랑』 글로벌 2위, 'SWIM' 글로벌 곡 5위로 세 부문 모두 톱 5에 든 전 세계 유일한 아티스트.

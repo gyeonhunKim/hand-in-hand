@@ -32,6 +32,8 @@ sources:
 - **위버스샵**: 앨범, 굿즈
 - **멤버십**: 공식 팬클럽 멤버십, 보통 **선예매 자격**과 멤버 전용 콘텐츠
 
+<figure class="photo"><img src="/photos/art-photocards.webp" alt="포토카드와 굿즈" loading="lazy" /><figcaption>포토카드와 굿즈. 일러스트: KChingu</figcaption></figure>
+
 ## DM·버블: 유료
 아이돌과 문자하는 느낌이지만 실제로는 **일대다**예요. 아티스트가 한 번 보내면 구독자 모두가 받아요. 답장은 할 수 있지만 개인 채팅은 아니에요.
 

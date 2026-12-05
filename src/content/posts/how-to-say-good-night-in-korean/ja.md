@@ -23,6 +23,8 @@ words: [annyeong, saranghae, jagiya]
 
 잘 자 は直訳すると「よく寝てね」という意味です。안녕히 주무세요 は敬語の言い方で、韓国の家庭に泊まるときに言う表現です。
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. イラスト: KChingu</figcaption></figure>
+
 ## おはよう
 
 韓国語には決まった「おはよう」が一つあるわけではありません。안녕하세요 と言ったり、よく眠れたか尋ねたりします。

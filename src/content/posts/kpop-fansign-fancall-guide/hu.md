@@ -32,6 +32,8 @@ Néhány másodperc szemtől szemben a kedvenc idolroddal: aláírja az albumoda
 
 Vannak, akik egy albummal nyernek; mások sokat vesznek, mégsem nyernek. A koreai média beszámolt arról, mennyire drága lehet ez a hajsza (Korea Times). A videóhívásos és a személyes sorsolás gyakran **külön** van: az egyik megvásárlása nem jelent részvételt a másikban.
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Illusztráció: KChingu</figcaption></figure>
+
 ## Külföldi rajongóknak
 - Csak abból a **boltból** vásárolj, amelyet a hivatalos közlemény megnevez; sok bolt fogad külföldi rendelést videóhívásos eseményekre.
 - Fizetés előtt nézd meg az **időzónát** (KST), az **appot**, az **igazolványodon szereplő nevet** és a **meg nem fogadott hívásokra vonatkozó szabályokat**.

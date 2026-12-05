@@ -42,6 +42,8 @@ You're watching a K-drama, someone gets angry, and you hear **"아이씨!"** or 
 
 **바보** is soft, even cute between couples and friends. **꺼져** and **닥쳐** are what drama villains and angry siblings say: say them to a stranger and you've started a fight.
 
+<figure class="photo"><img src="/photos/art-film-reel.webp" alt="Drama time" loading="lazy" /><figcaption>Drama time. Illustration: KChingu</figcaption></figure>
+
 ## Strong: understand, never say 🔴
 
 These are the words dramas bleep or subtitles soften. We write them half-hidden on purpose.

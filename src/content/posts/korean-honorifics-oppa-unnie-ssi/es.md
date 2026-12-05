@@ -23,6 +23,8 @@ Así, un idol masculino llama **hyung** a su compañero de grupo mayor, mientras
 - **이름 + 씨** (*ssi*): educado, para personas de tu edad o más jóvenes, por ejemplo 민지 씨. Nunca se usa con tu propio nombre, ni con tu jefe.
 - **님** (*nim*): más respetuoso, por ejemplo **선생님** (profesor/a), **사장님** (jefe/dueño) y, en internet, para cualquiera: 고객님 (estimado cliente).
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Ilustración: KChingu</figcaption></figure>
+
 ## 선배 (seonbae) y 후배 (hubae)
 
 - **선배**: alguien que empezó en la escuela o en el trabajo **antes** que tú.

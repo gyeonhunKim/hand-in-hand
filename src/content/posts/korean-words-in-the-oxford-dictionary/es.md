@@ -42,6 +42,8 @@ El OED anunció la actualización en **septiembre de 2021**, diciendo que mostra
 
 **Todo lo demás (4):** hanbok (한복, ropa tradicional), Konglish (coreano-inglés), PC bang (피시방), tang soo do (당수도, un arte marcial).
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Ilustración: KChingu</figcaption></figure>
+
 ## Palabras coreanas que ya estaban en inglés
 
 Algunas palabras coreanas estaban en el diccionario mucho antes de 2021, como **kimchi**, **taekwondo**, **hangul** (el alfabeto coreano) y **chaebol** (grupos empresariales familiares). La actualización de 2021 fue especial porque añadió muchas de golpe, sobre todo de la cultura cotidiana.

@@ -66,6 +66,8 @@ sources:
 
 👉 このモデルのルートはこちら:[韓国7日間:ソウル、慶州、釜山](/ja/posts/korea-7-day-itinerary/)
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. イラスト: KChingu</figcaption></figure>
+
 ## お金がかかるところ
 - **ホテル**:ソウルは週末、祝日、大きなコンサートの時期に料金が跳ね上がります。早めに予約して、明洞(ミョンドン)や弘大(ホンデ)から地下鉄で1〜2駅離れたところも探してみてください。👉 [ソウルのおすすめエリア](/ja/posts/where-to-stay-in-seoul/)
 - **食事**:韓国人と同じように食べれば安く済みますが、毎晩焼肉や海鮮、お酒だと積み重なります。

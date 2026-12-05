@@ -38,6 +38,8 @@ words: ["seongji", "gutjeu", "papeop"]
 - **アイドルの誕生日なら:****誕生日カフェ**を探してみましょう(アイドルの名前+생일카페で検索)👉 [韓国の誕生日文化](/ja/posts/korean-birthday-culture/)
 - **夜:**ソウルの森を散歩して、聖水で夕食です。
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. イラスト: KChingu</figcaption></figure>
+
 ## 3日目・ソウル南部:龍山、江南、オリンピック公園
 - **午前:HYBEの写真スポット。** 龍山の本社です(最寄りは4号線の**新龍山**駅)。外から見るだけで、10分ほどです。
 - **昼:江南のCOEX。** 大きなK-POPスクリーン、アルバムショップ、そしてスターフィールド・ライブラリーのフォトスポットがあります。

@@ -38,6 +38,8 @@ La canción hizo famoso el nombre en todo el mundo, así que la gente espera alg
 - **Estación Seoul Forest** (línea Suin-Bundang) para el parque, SM y la zona de cafés de Seoul Forest.
 - Las dos estaciones están a 15–20 minutos a pie, y ese paseo *es* el barrio.
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Ilustración: KChingu</figcaption></figure>
+
 ## Un plan de un día
 1. **11 a. m.:** estación Seoul Forest → paseo por **Seoul Forest** → KWANGYA si eres fan.
 2. **Almuerzo** en la zona de Seoul Forest.

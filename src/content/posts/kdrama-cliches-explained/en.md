@@ -23,6 +23,8 @@ In Korea there's a romantic idea that if you see the first snow with someone, yo
 ## 5. Childhood connection
 They met as children and don't remember. Of course they did.
 
+<figure class="photo"><img src="/photos/art-film-reel.webp" alt="Drama time" loading="lazy" /><figcaption>Drama time. Illustration: KChingu</figcaption></figure>
+
 ## 6. The truck
 A truck appears at the worst moment. Koreans call it **트럭 엔딩** jokingly.
 

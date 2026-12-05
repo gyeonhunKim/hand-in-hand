@@ -31,6 +31,8 @@ series: europe
 - シングルの人は? 韓国では「ソロクリスマス」(솔로 크리스마스)と冗談を言い合い、代わりに友だちと会います。
 - 韓国人の約3分の1はキリスト教徒なので教会でも礼拝がありますが、ほとんどの人にとっては、宗教的・家族的な日ではなく、楽しくてロマンチックな日です。
 
+<figure class="photo"><img src="/photos/kc-budapest-castle-river-night.webp" alt="Buda Castle and the Danube at night" loading="lazy" /><figcaption>Buda Castle and the Danube at night. 写真: KChingu</figcaption></figure>
+
 ## ヨーロッパ:マーケットと家族
 
 ホットワイン、煙突ケーキ、木の屋台、そして家に帰って家族と過ごす。12月に中央ヨーロッパにいるなら:[Budapest Christmas Market guide](/ja/posts/budapest-christmas-market-guide/)

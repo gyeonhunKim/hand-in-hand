@@ -25,6 +25,8 @@ Palabras dulces para chingus dulces. Guarda la tabla, compártela con tu grupo d
 
 **배** (*bae*) significa *pera*, ¡pero también *barriga* y *barco*! Y **귤** (las mandarinas de Jeju) es el clásico snack coreano de invierno: una caja de ellas junto a una manta es felicidad pura.
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. Ilustración: KChingu</figcaption></figure>
+
 **Esta tabla en otros idiomas:** [Español](/infographics/es/korean-fruits.png) · [Português](/infographics/pt/korean-fruits.png) · [Français](/infographics/fr/korean-fruits.png) · [Deutsch](/infographics/de/korean-fruits.png) · [Magyar](/infographics/hu/korean-fruits.png) · [Bahasa Indonesia](/infographics/id/korean-fruits.png)
 
 <div class="kcorner">

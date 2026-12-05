@@ -23,6 +23,8 @@ Jemanden zuckersüß rufen, um etwas zu bekommen: **오빠\~ 이거 사 줘\~** 
 ## <span class="num">4</span> 귀여운 척 (gwiyeoun cheok)
 „So tun, als wäre man süß“. Das sagen Freunde, wenn du Aegyo machst: **귀여운 척하지 마!** = Tu nicht so süß! 
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Illustration: KChingu</figcaption></figure>
+
 ## <span class="num">5</span> 기여워 (giyeowo)
 Eine niedliche Art, **귀여워** (süß) zu schreiben bzw. zu sagen. Online sehr verbreitet, genauso wie **넘 기여워** (so süß) 👉 [Abkürzungen beim Chatten](/de/posts/top5-korean-texting-abbreviations/)
 

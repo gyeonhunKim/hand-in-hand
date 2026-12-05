@@ -26,6 +26,8 @@ Eine übersetzte Fahrerlaubnis ist **kein** Ersatz. Manche Autovermieter haben a
 ## Alter und Erfahrung
 Die meisten Firmen verlangen, dass Fahrer **mindestens 21 Jahre alt** sind und **mindestens ein Jahr** Fahrerfahrung haben. Für größere Autos verlangen manche mehr.
 
+<figure class="photo"><img src="/photos/kto-gimnyeong-coast.webp" alt="Gimnyeong coast, Jeju" loading="lazy" /><figcaption>Gimnyeong coast, Jeju. Foto: Korea Tourism Organization / 이정수 (KOGL Typ 1)</figcaption></figure>
+
 ## Abholung am Flughafen Jeju
 Die Autovermieter sitzen nicht im Terminal. Folge den Schildern zum **Shuttle-Bereich für Mietwagen** (außerhalb von Gate 5), dort bringt dich ein **kostenloser Shuttlebus** zur Vermietstation. Plane dafür bei deinem ersten Tag etwas mehr Zeit ein.
 

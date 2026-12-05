@@ -18,6 +18,8 @@ Un bollito crujiente con forma de pez relleno de pasta dulce de judías rojas (o
 
 Una tortita frita en sartén con azúcar moreno derretido, canela y frutos secos por dentro. Ojo: el relleno está ardiendo como lava.
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Ilustración: KChingu</figcaption></figure>
+
 ## <span class="num">3</span> 군고구마 (gun-goguma): boniato asado
 
 **군** (asado) + **고구마** (boniato). Se vende en la calle en hornos de tambor y se come en casa con kimchi.

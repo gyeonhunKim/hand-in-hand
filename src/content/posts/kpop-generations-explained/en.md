@@ -30,6 +30,8 @@ K-pop became an export. **TVXQ** and **BoA** topped charts in Japan, **Girls' Ge
 ## 3rd generation: social media and stadiums
 Groups talked to fans directly through social media and live streams. **BTS** went from a small agency to stadiums and the US charts; **BLACKPINK** became the first K-pop girl group to headline Coachella; **TWICE** dominated Asia. K-pop became a worldwide genre, not just a Korean one.
 
+<figure class="photo"><img src="/photos/art-album-stack.webp" alt="A stack of albums" loading="lazy" /><figcaption>A stack of albums. Illustration: KChingu</figcaption></figure>
+
 ## 4th generation: global from day one
 These groups debuted with fans already waiting worldwide, often during the pandemic, without being able to tour. **Stray Kids** produce their own songs, **aespa** built a whole virtual-world concept, **NewJeans** made "easy listening" K-pop a trend, and **IVE** and **LE SSERAFIM** ruled the charts.
 

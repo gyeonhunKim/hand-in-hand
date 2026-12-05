@@ -80,6 +80,8 @@ KQ Entertainment mengumumkan **2027 ATEEZ WORLD TOUR "ZERO TO ALL"** pada Oktobe
 
 BIGHIT mengumumkan tur dunia kelima TXT, **STEAL THE WIND**, pada Agustus 2026 (Soompi). Tanggal Eropa yang dikabarkan: **Manchester (2 Juni), Milan (5 Juni), Paris (7 Juni), Amsterdam (10 Juni), Antwerp (12 Juni), Cologne (14 Juni)**. Sebagian venue masih TBA; cek kanal resmi TXT. 👉 [Siapa itu TXT?](/id/posts/who-are-txt/)
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Ilustrasi: KChingu</figcaption></figure>
+
 ## KPop Demon Hunters: Golden World Tour (September–Oktober 2027)
 
 Ya, film animasi hit Netflix itu akan berkeliling, dengan lagu-lagunya dibawakan secara langsung. Setelah Amerika Utara di musim panas, tur ini datang ke Eropa mulai **1 September di Zurich** (Hallenstadion), lalu keliling Eropa daratan (Milan, Amsterdam, Wina, Berlin, Hamburg, Copenhagen, Oslo, Cologne, Brussels, Paris, Dublin) dan **Inggris pada Oktober**: Glasgow, Birmingham, Manchester dan **The O2 di London** (Capital FM, Variety). Tanggal di Inggris berbeda-beda antar media, jadi cek halaman tur resminya.

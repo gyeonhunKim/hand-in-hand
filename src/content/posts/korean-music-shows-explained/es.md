@@ -30,6 +30,8 @@ Cada programa tiene su propia fórmula, normalmente una mezcla de **streaming y 
 ## 1위 y 첫 1위
 **1위** (*irwi*) = primer puesto. **첫 1위** (*cheot irwi*) = la **primera victoria** de un grupo. Para un grupo de una agencia pequeña puede tardar años, y por eso los idols lloran, dan las gracias a sus padres y los fans hacen tendencia mundial con el nombre del grupo.
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Ilustración: KChingu</figcaption></figure>
+
 ## El escenario de encore (앵콜 무대)
 El ganador vuelve a cantar con el trofeo en las manos. Suele ser un glorioso caos: voces en directo mientras lloran o se ríen, miembros abrazándose, alguien que olvida la letra. A los fans les encantan estos clips.
 

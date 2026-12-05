@@ -35,6 +35,8 @@ Könige, Paläste, Hanbok, Hofintrigen. Die meisten spielen in der **Joseon-Dyna
 ## 장르물 (jangneu-mul): Thriller, Krimi, Rache
 In Korea heißt „Genre-Serie" düster: Verbrechen, Rache, Mystery. Koreanische Thriller sind berühmt dafür, straff und richtig gut gemacht zu sein. **복수극** = Rachedrama, wie **The Glory** 👉 [Review](/title/the-glory/) · [Drehorte](/de/posts/the-glory-filming-locations/)
 
+<figure class="photo"><img src="/photos/art-film-reel.webp" alt="Drama time" loading="lazy" /><figcaption>Drama time. Illustration: KChingu</figcaption></figure>
+
 ## 법정물, 오피스물: Gerichts- und Bürodramen
 Anwälte, Ärzte (**메디컬**), Büros und Beförderungen, meist mit einer Romanze nebenbei. **Extraordinary Attorney Woo** ist der freundlichste Einstieg 👉 [Review](/title/extraordinary-attorney-woo/)
 

@@ -25,6 +25,8 @@ Hová mész? Mentsd el a táblázatot, oszd meg a tanulócsoportoddal, és gyako
 
 Bármelyik helyet megkérdezheted így: **___ 어디예요?** (*___ eodiyeyo?*), vagyis "Hol van a ___?": **지하철역 어디예요?** = Hol van a metróállomás? Koreában pedig szinte minden sarkon van egy **편의점** (éjjel-nappali bolt).
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Illusztráció: KChingu</figcaption></figure>
+
 **Ez a táblázat más nyelveken:** [Español](/infographics/es/korean-places.png) · [Português](/infographics/pt/korean-places.png) · [Français](/infographics/fr/korean-places.png) · [Deutsch](/infographics/de/korean-places.png) · [Magyar](/infographics/hu/korean-places.png) · [Bahasa Indonesia](/infographics/id/korean-places.png)
 
 <div class="kcorner">

@@ -79,6 +79,8 @@ KQエンターテインメントは2026年10月に**2027 ATEEZ WORLD TOUR「ZERO
 
 BIGHITは2026年8月にTXTの5度目のワールドツアー**STEAL THE WIND**を発表（Soompi）。報じられているヨーロッパ日程: **マンチェスター（6月2日）、ミラノ（6月5日）、パリ（6月7日）、アムステルダム（6月10日）、アントワープ（6月12日）、ケルン（6月14日）**。会場は一部未定なので、TXTの公式チャンネルで確認を。👉 [TXTってどんなグループ？](/ja/posts/who-are-txt/)
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. イラスト: KChingu</figcaption></figure>
+
 ## KPop Demon Hunters: Golden World Tour（2027年9〜10月）
 
 そう、Netflixのアニメの大ヒット作がツアーに出て、曲をライブで披露します。夏の北米のあと、**9月1日のチューリッヒ**（Hallenstadion）からヨーロッパへ。ヨーロッパ本土（ミラノ、アムステルダム、ウィーン、ベルリン、ハンブルク、コペンハーゲン、オスロ、ケルン、ブリュッセル、パリ、ダブリン）を回り、**10月にイギリス**: グラスゴー、バーミンガム、マンチェスター、**ロンドンのThe O2**（Capital FM、Variety）。イギリスの日程はメディアによって違うので、公式ツアーページを確認してください。

@@ -33,6 +33,8 @@ Say it in one breath: *sae-hae-bong-ma-ni-ba-deu-se-yo*. 복 + 많 blends into *
 | **건강하세요** | geon-gang-ha-se-yo | stay healthy (to elders) |
 | **새해에는 꽃길만 걸어요** | kkot-gil-man geo-reo-yo | "may you walk only on flower paths", a fan favourite |
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Illustration: KChingu</figcaption></figure>
+
 ## When do Koreans say it?
 
 **Twice!** On **1 January** (solar new year) and again at **Seollal**, the Lunar New Year, which falls in early February in 2027. At Seollal, children bow to elders, say 새해 복 많이 받으세요, and often get New Year money. More: [Seollal explained](/posts/seollal-korean-lunar-new-year/).

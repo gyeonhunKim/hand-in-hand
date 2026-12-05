@@ -44,6 +44,8 @@ Jejus Viertel der großen Hotels an der Südküste, mit dem Jungmun Beach, den L
 - **Weniger gut:** teurer, und du isst meist im Hotel oder fährst zum Essen weg.
 - **Wähle es, wenn:** du einen Resort-Aufenthalt willst oder mit Kindern reist.
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Illustration: KChingu</figcaption></figure>
+
 ## Seogwipo City: der Süden ohne Auto
 Eine kleine Hafenstadt mit dem **Olle Market** (Streetfood), den Wasserfällen **Cheonjiyeon** und **Jeongbang** und der Saeseom-Brücke bei Nacht. Der Limousinenbus 600 fährt nach Jungmun hierher weiter.
 - **Gut:** zu Fuß erkundbar, günstiger als Jungmun, tolle Basis für den Süden.

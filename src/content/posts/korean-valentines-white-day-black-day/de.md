@@ -26,6 +26,8 @@ Traditionell **schenken Frauen Schokolade** an Männer. Heute schenkt jeder jede
 ## 14. April: Black Day
 Singles, die an den 14. davor nichts bekommen haben, treffen sich und essen **짜장면** (*jjajangmyeon*), Nudeln mit schwarzer Bohnensauce. Halb Scherz, halb echte Tradition. 🍜 Mehr koreanisches Essen 👉 [K-Drama-Essensguide](/de/posts/kdrama-food-guide/)
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="Hearts" loading="lazy" /><figcaption>Hearts. Illustration: KChingu</figcaption></figure>
+
 ## Die übrigen 14. (nur zum Spaß)
 Nur wenige feiern diese Tage, aber in Memes begegnen sie dir: Jan **Diary Day**, Mai **Rose Day**, Jun **Kiss Day**, Jul **Silver Day**, Aug **Green Day**, Sep **Photo Day**, Okt **Wine Day**, Nov **Movie Day**, Dez **Hug Day**.
 

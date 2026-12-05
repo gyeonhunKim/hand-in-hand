@@ -29,6 +29,8 @@ sources:
 - **KF94 마스크** 몇 장 (편의점에서 팔아요).
 - 아직 건조하니 보습제와 립밤.
 
+<figure class="photo"><img src="/photos/art-calendar.webp" alt="달력" loading="lazy" /><figcaption>달력. 일러스트: KChingu</figcaption></figure>
+
 ## 알아 둘 날짜
 
 | 날짜 | |

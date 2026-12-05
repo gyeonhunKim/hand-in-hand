@@ -19,6 +19,8 @@ pubDate: 2026-12-03T09:00:00Z
 - **ほこり取りスライムジェル**:キーボードや車の吹き出し口をきれいにできます。なぜか妙に気持ちいいです。
 - **Bluetoothカラオケマイク**:ノレバン(노래방)のない韓国人は寂しい韓国人ですから。🎤 👉 [ノレバンで使える韓国語](/ja/posts/top5-noraebang-korean/)
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. イラスト: KChingu</figcaption></figure>
+
 ## 📱 ガジェット
 - 韓国ブランドの**MagSafeカーマウント**と**MagSafeスマホグリップ**:デザインが良く、韓国ならずっと安く買えます。
 

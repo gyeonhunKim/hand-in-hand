@@ -16,6 +16,8 @@ Minum bareng orang Korea bisa terasa seperti upacara kecil. Ini yang perlu kamu 
 ## Memalingkan kepala
 Saat minum bersama orang yang jauh lebih tua (atasan, orang tua teman), yang lebih muda memalingkan kepala sedikit ke samping selagi minum. Ini tanda kecil untuk menunjukkan rasa hormat.
 
+<figure class="photo"><img src="/photos/kto-samgyeopsal.webp" alt="Samgyeopsal (pork belly)" loading="lazy" /><figcaption>Samgyeopsal (pork belly). Foto: Korea Tourism Organization / 프레임스튜디오 (KOGL Tipe 1)</figcaption></figure>
+
 ## Kata-kata yang akan sering kamu dengar
 - **건배!** (*geonbae*): Bersulang!
 - **원샷!** (*wonsyat*): Habiskan! (Kamu tetap boleh menyesap sedikit saja.)

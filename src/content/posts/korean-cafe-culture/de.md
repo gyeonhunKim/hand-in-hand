@@ -28,6 +28,8 @@ Korea hat eine der höchsten Café-Dichten der Welt, und dort geht es nicht nur 
 - **Themencafés:** Brettspiel-, Tier-, Charakter- und Fotocafés.
 - **Geburtstagscafés (생일카페):** Fans mieten ein Café zum Geburtstag eines Idols, mit Fotos, Bannern und kostenlosen Becherhüllen. [K-Pop-Geburtstagscafés](/learn/saengil-cafe/)
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. Illustration: KChingu</figcaption></figure>
+
 ## Etikette
 
 1. Bestelle und bezahle an der Theke; normalerweise gibt es keinen Tischservice.

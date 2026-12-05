@@ -44,6 +44,8 @@ Harganya dilaporkan sekitar **₩6,000–8,000 per kue**, dan yang premium lebih
 - **"Aku juga sudah coba."** Antre untuk barang yang sedang hot lalu mengunggahnya adalah bagian dari serunya. Orang Korea punya pola untuk ini: booming cepat, lalu cepat pula meredup. Ingat **tanghulu** (buah berlapis gula) di tahun 2023?
 - **Siklus pendek.** Ulasan akhir tahun menyebut dujjonku sebagai contoh sempurna betapa cepatnya tren dessert naik dan mendingin sekarang.
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. Ilustrasi: KChingu</figcaption></figure>
+
 ## Apa yang datang sesudahnya
 
 Gelombang berikutnya di 2026 bertema **kenyal dan beraroma mentega**: **버터떡** (*butter tteok*, kue beras mentega), **과일찹쌀떡** (mochi chapssal isi buah), butter bar dan puding, plus tren "nenek" berupa **yakgwa** modern dan manisan tradisional. Banyak toko roti masih menjual dujjonku, kini sebagai menu klasik, bukan lagi buruan.

@@ -27,6 +27,8 @@ sources:
 
 **이삭토스트**(*Isaac Toast*)は韓国のトーストチェーンです。バターを塗ったパンを鉄板で焼き、卵、ハム、チーズ、キャベツ、そして**甘いソース**をはさみます。欧米のサンドイッチとはまったく違う味です。韓国人にとっては朝ごはんの定番で、観光客が明洞(ミョンドン)で最初に並ぶ食べ物のひとつでもあります。
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. イラスト: KChingu</figcaption></figure>
+
 ## イサックトーストでの注文方法
 
 多くの店舗に**キオスク**(英語対応のものもあります)があります。なければ、指さしてメニュー名を言えばOKです。

@@ -34,6 +34,8 @@ K-드라마 세 편만 봐도 **대박**, **진짜**, **아이고**를 스무 �
 ## 여행에서 써도 될까?
 **대박**, **진짜**, **파이팅**, **맛있어요**는 한국 친구들이 정말 좋아해요. **미쳤다**, **됐어**는 처음 보는 사람이나 어른께는 조심. 👉 [감사합니다](/ko/posts/how-to-say-thank-you-in-korean/) · [죄송합니다](/ko/posts/how-to-say-sorry-in-korean/) · 남산타워 꼭대기에서 **대박!** 👉 [서울 야경](/ko/posts/seoul-night-views/)
 
+<figure class="photo"><img src="/photos/art-film-reel.webp" alt="드라마 보는 시간" loading="lazy" /><figcaption>드라마 보는 시간. 일러스트: KChingu</figcaption></figure>
+
 ## 촬영지에서
 👉 [서울 K-드라마 촬영지](/ko/posts/seoul-kdrama-filming-locations/) · [전체 촬영지](/ko/filming-locations/)
 

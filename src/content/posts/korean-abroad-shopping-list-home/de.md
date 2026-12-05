@@ -19,6 +19,8 @@ Folge 2 meines echten Einkaufswagens, bevor ich zurück nach Europa fliege. Folg
 - **Staubreiniger-Slime**: reinigt Tastaturen und Lüftungsschlitze im Auto. Seltsam befriedigend.
 - **Ein Bluetooth-Karaoke-Mikro**: denn ein Koreaner ohne Noraebang ist ein trauriger Koreaner. 🎤 👉 [Koreanische Noraebang-Wörter](/de/posts/top5-noraebang-korean/)
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Illustration: KChingu</figcaption></figure>
+
 ## 📱 Gadgets
 - **MagSafe-Autohalterung** und **MagSafe-Handygriff** von koreanischen Marken: gut designt und in Korea viel günstiger.
 

@@ -24,6 +24,8 @@ words: ["ipdeok", "deokjil", "jikkaem", "ttechang", "bonjin"]
 
 > 요즘 덕질하느라 바빠.
 
+<figure class="photo"><img src="/photos/art-photocards.webp" alt="포토카드와 굿즈" loading="lazy" /><figcaption>포토카드와 굿즈. 일러스트: KChingu</figcaption></figure>
+
 ## <span class="num">3</span> 직캠 (jikkaem): 개인 촬영 영상
 
 공연 내내 **멤버 한 명**만 따라가며 찍은 영상이에요. 음악 방송에서 공식 직캠을 올리고, 팬들은 콘서트에서 직접 찍기도 해요. 직캠이 역주행해서 하루아침에 유명해진 멤버도 있어요.

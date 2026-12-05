@@ -31,6 +31,8 @@ Du liest sie in jeder Idol-Kommentarspalte: **예뻐**, **귀여워**, **잘생�
 - **미쳤다** (*mi-chyeot-da*): „verrückt“, Slang für „wow, der Wahnsinn“ („비주얼 미쳤다“ = die Visuals sind verrückt gut)
 - **존예 / 존잘**: sehr starker Slang für „super hübsch / super gutaussehend“. Verwende ihn nicht bei Leuten, die du nicht gut kennst.
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="Hearts" loading="lazy" /><figcaption>Hearts. Illustration: KChingu</figcaption></figure>
+
 ## Höflich sein
 
 Bei älteren Personen oder Fremden hängst du **-요** an: **예뻐요**, **멋있어요**. Kommentare zum Aussehen Fremder können persönlich wirken, deshalb ist bei Älteren ein Kompliment zur Kleidung sicherer: **옷이 예뻐요** („Deine Kleidung ist hübsch“).

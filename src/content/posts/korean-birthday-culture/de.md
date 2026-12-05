@@ -27,6 +27,8 @@ Der erste Geburtstag eines Babys, **돌** (*dol*), wird groß gefeiert: das **�
 ## Geburtstagskuchen und die Feier
 Ein Kuchen mit Kerzen, das Geburtstagslied und oft ein gemeinsames Abendessen. Meist bezahlen die Freunde für das Geburtstagskind, das manchmal die nächste Runde ausgibt. Das **koreanische Alter** stieg früher für alle am Neujahrstag statt am Geburtstag; wie das heute funktioniert, erfährst du hier 👉 [Koreanisches Alter erklärt](/de/posts/korean-age-explained/)
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="Hearts" loading="lazy" /><figcaption>Hearts. Illustration: KChingu</figcaption></figure>
+
 ## So sagst du „Alles Gute zum Geburtstag“
 
 | Koreanisch | Aussprache | Verwendung |

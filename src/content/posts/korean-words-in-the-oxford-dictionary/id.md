@@ -42,6 +42,8 @@ OED mengumumkan pembaruan ini pada **September 2021**, dan menyebut bahwa ini me
 
 **Lain-lain (4):** hanbok (한복, pakaian tradisional), Konglish (Korea-Inggris), PC bang (피시방), tang soo do (당수도, seni bela diri).
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Ilustrasi: KChingu</figcaption></figure>
+
 ## Kata Korea lama yang sudah ada di bahasa Inggris
 
 Beberapa kata Korea sudah masuk kamus jauh sebelum 2021, termasuk **kimchi**, **taekwondo**, **hangul** (alfabet Korea) dan **chaebol** (grup bisnis milik keluarga). Pembaruan 2021 istimewa karena menambahkan begitu banyak kata sekaligus, kebanyakan dari budaya sehari-hari.

@@ -52,6 +52,8 @@ sources:
 
 **제로베이스원**은 2027 월드투어 **'INTO THE V'**를 **2월 5\~7일 서울**에서 시작해요. 이후 가오슝, 싱가포르, 도쿄, 북미로 이어지고(현재 10개 도시 14회), 도시는 더 추가될 예정이에요.
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="콘서트장의 응원봉 물결" loading="lazy" /><figcaption>콘서트장의 응원봉 물결. 일러스트: KChingu</figcaption></figure>
+
 ## 연말 가요 축제
 
 연말 방송사 가요 축제는 하루에 여러 그룹을 볼 수 있는 방법이에요. 좌석은 대부분 일반 예매가 아니라 팬클럽 추첨이에요. 날짜와 관람 방법은 [2026 연말 시상식·가요 축제 정리](/ko/posts/kpop-year-end-award-shows-2026/)에 있어요.

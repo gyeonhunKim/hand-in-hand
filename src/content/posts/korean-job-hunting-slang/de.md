@@ -32,6 +32,8 @@ In einer staatlichen Umfrage vom Mai 2026 ist die Beschäftigungsquote der 15- b
 | **존버** | jon-beo | Egal was kommt durchhalten. Enthält ein Schimpfwort, also nur mit engen Freunden |
 | **쉬었음 청년** | swi-eot-sseum cheong-nyeon | Ein Statistikbegriff: junge Menschen, die weder arbeiten noch Arbeit suchen und "habe einfach ausgeruht" geantwortet haben. Oft in Schlagzeilen zu lesen |
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Illustration: KChingu</figcaption></figure>
+
 ## Beispielsätze
 
 - 요즘 **취준생**이라 **자소서**만 쓰고 있어. *Ich suche gerade einen Job, deshalb schreibe ich nur noch Bewerbungsaufsätze.*

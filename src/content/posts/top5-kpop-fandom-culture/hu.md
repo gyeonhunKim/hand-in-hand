@@ -50,6 +50,8 @@ A hivatalos rigmust a rajongók a dalok alatt kiabálják: a tagok nevét sorren
 
 Hogyan tanuld meg őket, és mit vigyél egy showra: [K-pop koncertútmutató először járóknak](/hu/posts/kpop-concert-etiquette-fanchant/).
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="Hearts" loading="lazy" /><figcaption>Hearts. Illusztráció: KChingu</figcaption></figure>
+
 ## <span class="num">4</span> 포카 (poka): photocardok
 
 A **포토카드** (*photo card*) rövidítése: kis kártyák egy tag fotójával, amelyeket általában véletlenszerűen tesznek az albumokba, emellett különleges példányok járnak előrendelési ajándékként, koncerteken és eseményeken.

@@ -26,6 +26,8 @@ updatedDate: 2026-12-05T11:30:00Z
 
 외국인 친구에게 **___ 어디예요?** 하나면 길 찾기 끝. 한국엔 거의 모든 골목에 편의점이 있다는 것도요.
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="여행 준비" loading="lazy" /><figcaption>여행 준비. 일러스트: KChingu</figcaption></figure>
+
 ## 더 알려 주면 좋은 장소
 
 | 한국어 | 발음 | 뜻 |

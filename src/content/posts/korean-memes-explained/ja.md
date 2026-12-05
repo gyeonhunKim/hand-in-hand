@@ -40,6 +40,8 @@ sources:
 
 **「だから何？（テレビでも見てれば）」という意味です。** 2021年ごろから子どもたちの間で流行した生意気な言い返しで、어쩌라고 (*eojjeorago*、だから何？) をふざけた形にしたものです。仲のいい友達との冗談でだけ使いましょう。
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. イラスト: KChingu</figcaption></figure>
+
 ## 6. 갓생 (*gat-saeng*)
 
 **God（神）+ 인생（人生）で、超生産的で健康的な生活のことです。** 早起き、運動、勉強など。갓생 살기は、いちばん自分に厳しく、理想的な生活を送ろうとすることです。

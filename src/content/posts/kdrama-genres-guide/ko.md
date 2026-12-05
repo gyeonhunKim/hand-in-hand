@@ -35,6 +35,8 @@ pubDate: 2026-12-03T12:20:00Z
 ## 장르물
 한국에서 "장르물"은 범죄, 복수, 미스터리. 👉 [더 글로리 리뷰](/ko/title/the-glory/) · [촬영지](/ko/posts/the-glory-filming-locations/)
 
+<figure class="photo"><img src="/photos/art-film-reel.webp" alt="드라마 보는 시간" loading="lazy" /><figcaption>드라마 보는 시간. 일러스트: KChingu</figcaption></figure>
+
 ## 법정물·오피스물
 변호사, 의사(메디컬), 회사, 승진. 👉 [우영우 리뷰](/ko/title/extraordinary-attorney-woo/)
 

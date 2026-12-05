@@ -27,6 +27,8 @@ pubDate: 2026-12-02T07:30:00Z
 ## 6. 会って5分で「何歳ですか?」
 年齢によって、**話し方**(丁寧な言葉かくだけた言葉か)や、お互いの呼び方(オッパ、オンニなど)が決まります。詮索ではなく、実用的な理由なんです。
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. イラスト: KChingu</figcaption></figure>
+
 ## 7. おそろいのカップルコーデ
 カップルが**おそろいの服**(커플룩)を着ることがあり、カップルリングもとても一般的です。韓国ではロマンチックですが、ヨーロッパ人には少しやりすぎに感じる人も。😄
 

@@ -23,6 +23,8 @@ Koreans text with just consonants a lot. 📱 Here's the cheat sheet, with real 
 > **A:** 인천… ㅠㅠ (Incheon… T_T)
 > **B:** ㄷㄷ (whoa)
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Illustration: KChingu</figcaption></figure>
+
 ## The rest
 | Text | From | Meaning |
 |---|---|---|

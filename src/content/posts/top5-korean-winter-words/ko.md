@@ -28,6 +28,8 @@ updatedDate: 2026-12-05T12:30:00Z
 
 무릎까지 오는 긴 패딩 점퍼예요. 겨울이면 한국 고등학교는 검은 롱패딩의 바다처럼 보여요.
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="말풍선" loading="lazy" /><figcaption>말풍선. 일러스트: KChingu</figcaption></figure>
+
 ## <span class="num">5</span> 핫팩 (hatpaek)
 
 주머니에 넣고 다니는 일회용 손난로예요. "hot pack"에서 온 콩글리시예요.

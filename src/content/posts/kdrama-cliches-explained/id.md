@@ -23,6 +23,8 @@ Di Korea ada anggapan romantis bahwa kalau kamu melihat salju pertama bersama se
 ## 5. Hubungan sejak kecil
 Mereka bertemu waktu kecil dan tidak ingat. Ya iyalah.
 
+<figure class="photo"><img src="/photos/art-film-reel.webp" alt="Drama time" loading="lazy" /><figcaption>Drama time. Ilustrasi: KChingu</figcaption></figure>
+
 ## 6. Truk
 Sebuah truk muncul di saat paling buruk. Orang Korea menyebutnya **트럭 엔딩** sambil bercanda.
 

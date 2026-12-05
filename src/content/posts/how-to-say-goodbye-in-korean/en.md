@@ -34,6 +34,8 @@ Korean has **two** polite goodbyes, and which one you say depends on **who is le
 | **조심히 가** | jo-sim-hi ga | get home safe |
 | **바이바이** | ba-i-ba-i | bye-bye (cute, very common) |
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Illustration: KChingu</figcaption></figure>
+
 ## On the phone
 
 Koreans often end calls with **네, 들어가세요** or **끊을게요** (*kkeu-neul-ge-yo*, "I'll hang up now"). Friends say **응, 끊어** (*eung, kkeu-neo*).

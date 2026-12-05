@@ -25,6 +25,8 @@ Kata-kata manis untuk chingu yang manis. Simpan tabelnya, bagikan ke grup belaja
 
 **배** (*bae*) artinya *pir*, tapi juga *perut* dan *kapal*! Lalu **귤** (mandarin dari Jeju) adalah camilan musim dingin khas Korea: sekotak jeruk di samping selimut itu kebahagiaan sejati.
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. Ilustrasi: KChingu</figcaption></figure>
+
 **Tabel ini dalam bahasa lain:** [Español](/infographics/es/korean-fruits.png) · [Português](/infographics/pt/korean-fruits.png) · [Français](/infographics/fr/korean-fruits.png) · [Deutsch](/infographics/de/korean-fruits.png) · [Magyar](/infographics/hu/korean-fruits.png) · [Bahasa Indonesia](/infographics/id/korean-fruits.png)
 
 <div class="kcorner">

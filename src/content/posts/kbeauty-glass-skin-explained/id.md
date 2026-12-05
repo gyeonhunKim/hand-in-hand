@@ -16,6 +16,8 @@ pubDate: 2027-01-11T05:00:00Z
 ## 윤광 (yungwang): soft glow
 Kilau halus yang sehat. Tidak berminyak atau mengilap, pokoknya terlihat "sehat".
 
+<figure class="photo"><img src="/photos/art-skincare-shelf.webp" alt="Skincare on a shelf" loading="lazy" /><figcaption>Skincare on a shelf. Ilustrasi: KChingu</figcaption></figure>
+
 ## 속광 (sokgwang): glow dari dalam
 "Inner glow": kulit yang tampak cerah karena terhidrasi dengan baik, bukan karena highlighter.
 

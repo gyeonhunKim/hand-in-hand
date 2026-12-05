@@ -23,6 +23,8 @@ K-dramaでは、名前だけで呼び合うことはほとんどありません�
 - **名前 + 씨** (*ssi*):同年代か年下の人に使う丁寧な呼び方です。例:민지 씨。自分の名前には使いませんし、上司にも使いません。
 - **님** (*nim*):より敬意のこもった呼び方です。例:**선생님**(先生)、**사장님**(社長・オーナー)。ネットでは誰に対しても使われます:고객님(お客様)。
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. イラスト: KChingu</figcaption></figure>
+
 ## 선배 (seonbae) と 후배 (hubae)
 
 - **선배**:あなたより**先に**入学した人、または入社した人。

@@ -24,6 +24,8 @@ words: ["yeogiyo", "imo", "masisseoyo", "gyesan", "deol-maepge"]
 
 **반찬**은 보통 무료이고 리필도 돼요. 그냥 달라고 하면 돼요.
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="밥, 찌개, 반찬이 놓인 한국식 밥상" loading="lazy" /><figcaption>밥, 찌개, 반찬이 놓인 한국식 밥상. 일러스트: KChingu</figcaption></figure>
+
 ## <span class="num">3</span> 덜 맵게 해 주세요 (deol maepge hae juseyo)
 
 정말 유용한 표현이에요. **덜** = 적게, **맵게** = 맵게. 아예 안 맵게 먹고 싶으면 **안 맵게 해 주세요**라고 하세요.

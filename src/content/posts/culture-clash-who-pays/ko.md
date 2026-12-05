@@ -46,6 +46,8 @@ words: ["naega-naelge", "myeot-sal", "deochipei", "hyeong"]
 
 ---
 
+<figure class="photo"><img src="/photos/kc-prague-beer-flight.webp" alt="프라하 맥주 샘플러" loading="lazy" /><figcaption>프라하 맥주 샘플러. 사진: KChingu</figcaption></figure>
+
 ## 장면 3: 계산대 전쟁
 
 *(계산서가 나왔다.)*

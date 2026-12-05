@@ -25,6 +25,8 @@ Pide tu bebida en coreano. Guarda la tabla, compártela con tu grupo de estudio 
 
 Pide cualquier cosa con **___ 주세요** (*___ juseyo*), "___ por favor": **물 주세요** (agua, por favor), **커피 한 잔 주세요** (un café, por favor). ¡En los restaurantes coreanos, el agua suele ser gratis y de autoservicio!
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. Ilustración: KChingu</figcaption></figure>
+
 **Esta tabla en otros idiomas:** [Español](/infographics/es/korean-drinks.png) · [Português](/infographics/pt/korean-drinks.png) · [Français](/infographics/fr/korean-drinks.png) · [Deutsch](/infographics/de/korean-drinks.png) · [Magyar](/infographics/hu/korean-drinks.png) · [Bahasa Indonesia](/infographics/id/korean-drinks.png)
 
 <div class="kcorner">

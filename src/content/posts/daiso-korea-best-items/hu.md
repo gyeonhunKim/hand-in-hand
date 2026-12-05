@@ -35,6 +35,8 @@ A koreai Daisóban szinte minden kapható **₩1 000–5 000** között. Itt van
 17. **Tollak és naptárak, tervezők**
 18. **Albumok és gyűjtőmappák** photocardoknak
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Illusztráció: KChingu</figcaption></figure>
+
 ## Ajándékok
 19. **Karakteres termékek** (zoknik, kulcstartók, kis plüssök)
 20. **Szezonális tárgyak**: karácsonyi, csuszok és szollal (Seollal) dekorációk, amilyeneket otthon nem találsz

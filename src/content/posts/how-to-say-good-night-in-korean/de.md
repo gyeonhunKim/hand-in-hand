@@ -23,6 +23,8 @@ Idols beenden damit ihre Livestreams, Paare schreiben es sich jeden Abend, und d
 
 잘 자 heißt wörtlich "schlaf gut". 안녕히 주무세요 ist die Höflichkeitsform, die du sagst, wenn du bei einer koreanischen Familie übernachtest.
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Illustration: KChingu</figcaption></figure>
+
 ## Guten Morgen
 
 Im Koreanischen gibt es kein festes "Guten Morgen". Man sagt 안녕하세요 oder fragt, ob du gut geschlafen hast:

@@ -23,6 +23,8 @@ Memesan K-beauty langsung dari Korea jadi sedikit lebih mahal di 2026. Ini yang 
 - Klasifikasi akhir dan bea ditentukan oleh **bea cukai negaramu**.
 - **Prancis** juga punya **pajak paket kecil** (sejak 1 Maret 2026), yang dibebankan kepada penerima bersama PPN.
 
+<figure class="photo"><img src="/photos/art-skincare-shelf.webp" alt="Skincare on a shelf" loading="lazy" /><figcaption>Skincare on a shelf. Ilustrasi: KChingu</figcaption></figure>
+
 ## Cara menghindari kejutan
 
 1. **Cek total saat checkout**: harga produk di Olive Young Global belum termasuk bea dan pajak.

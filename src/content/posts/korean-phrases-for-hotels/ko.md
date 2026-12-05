@@ -58,6 +58,8 @@ words: [gamsa, jamkkanman, gwaenchana]
 
 여기서 가장 쓸모 있는 말은 **안 돼요**("작동이 안 돼요")예요. 앞에 물건 이름만 붙이면 돼요.
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="말풍선" loading="lazy" /><figcaption>말풍선. 일러스트: KChingu</figcaption></figure>
+
 ## 체크아웃
 
 | 한국어 | 영어 뜻 |

@@ -35,6 +35,8 @@ pubDate: 2026-12-03T12:20:00Z
 ## 3. 薬局で購入する
 ペンは処方箋を持って薬局で代金を支払います。在庫切れもあるので、近くの薬局に何軒か電話してみましょう。**用量や注射の方法は、必ず医師の指示だけに従ってください。**ネットで見た方法をまねすると、投与量が不正確になるおそれがあります。
 
+<figure class="photo"><img src="/photos/art-skincare-shelf.webp" alt="Skincare on a shelf" loading="lazy" /><figcaption>Skincare on a shelf. イラスト: KChingu</figcaption></figure>
+
 ## 4. 避けるべきこと
 - **処方箋なしのネット販売、SNSでの販売、「輸入」。**ヨーロッパの規制当局は、ネットで売られている**偽造ペン**について警告しています。購入は薬局だけにしましょう。
 - 他人の処方箋を共有すること。

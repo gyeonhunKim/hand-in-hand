@@ -20,6 +20,8 @@ SNSでソウルにいる人があごの下にカラフルな布を当ててい�
 
 多くのスタジオでは、各シーズンをさらに細かく分けます（例:「スプリング・ライト」「ウィンター・ブライト」）。
 
+<figure class="photo"><img src="/photos/art-skincare-shelf.webp" alt="Skincare on a shelf" loading="lazy" /><figcaption>Skincare on a shelf. イラスト: KChingu</figcaption></figure>
+
 ## 診断のよくある流れ
 1. **すっぴん**で行く（または現地でメイクを落とす）。
 2. ドレープ診断: ウォームかクールか、次にライトかディープか、ブライトかミュートか。

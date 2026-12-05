@@ -57,6 +57,8 @@ words: [gamsa, jamkkanman, gwaenchana]
 
 **안 돼요**(*an dwaeyo*)=「動きません」がここでいちばん便利なフレーズです。前に困っているものを付ければOKです。
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. イラスト: KChingu</figcaption></figure>
+
 ## チェックアウト
 
 | 韓国語 | 発音 | 意味 |

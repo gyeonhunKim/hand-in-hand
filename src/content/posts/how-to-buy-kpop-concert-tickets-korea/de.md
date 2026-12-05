@@ -37,6 +37,8 @@ In der Ankündigung der Agentur steht immer der **offizielle Ticketing-Partner**
 
 Die meisten großen Gruppen geben **Fanclub-Mitgliedern** (kostenpflichtige Mitgliedschaft) einen früheren Verkauf. Weniger Leute, bessere Plätze. Die Mitgliedschaft muss oft **vor einer Frist** abgeschlossen werden, die in der Ankündigung steht.
 
+<figure class="photo"><img src="/photos/art-music-stage.webp" alt="A music show stage" loading="lazy" /><figcaption>A music show stage. Illustration: KChingu</figcaption></figure>
+
 ## Schritt 4: Tipps für den Ticketing-Tag
 
 - Rechne die Uhrzeit sorgfältig in deine Zeitzone um: KST ist UTC+9.

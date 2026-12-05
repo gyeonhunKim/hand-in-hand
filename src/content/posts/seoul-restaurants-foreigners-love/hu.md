@@ -33,6 +33,8 @@ Másik samgyetang-klasszikus, **1960 óta** készíti ezt az ételt a városház
 ### 6. Hadongkwan (하동관): gomtang
 Legendás **marhacsontleves**-hely (곰탕) Myeongdongban. Egyszerű, tiszta, megnyugtató, reggel vagy ebédkor a legjobb. Gyakran bezárnak, amint elfogy a napi leves.
 
+<figure class="photo"><img src="/photos/kto-gwangjang-market.webp" alt="Gwangjang Market" loading="lazy" /><figcaption>Gwangjang Market. Fotó: Korea Tourism Organization / IR 스튜디오 (KOGL 1. típus)</figcaption></figure>
+
 ## 🍗 Gasztroutcák, ahol bármelyik hely jó
 
 ### 7. A Dongdaemun dakhanmari sikátor (닭한마리 골목)

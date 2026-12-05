@@ -19,6 +19,8 @@ pubDate: 2026-12-03T09:00:00Z
 - <a href="https://www.coupang.com/vp/products/8397200713" rel="sponsored nofollow noopener" target="_blank">먼지제거 슬라임</a>: 키보드, 차 송풍구 청소용. 이상하게 중독돼요.
 - <a href="https://www.coupang.com/vp/products/9049848181" rel="sponsored nofollow noopener" target="_blank">로이체 블루투스 마이크</a>: 노래방 없는 한국인은 슬퍼요. 🎤 👉 [노래방 한국어](/ko/posts/top5-noraebang-korean/)
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="여행 준비" loading="lazy" /><figcaption>여행 준비. 일러스트: KChingu</figcaption></figure>
+
 ## 📱 가젯
 - <a href="https://www.coupang.com/vp/products/9179593205" rel="sponsored nofollow noopener" target="_blank">신지모루 맥세이프 차량용 거치대</a>, <a href="https://www.coupang.com/vp/products/9673569065" rel="sponsored nofollow noopener" target="_blank">슈피겐 듀얼팝 맥핏 폰홀더</a>: 디자인 좋고 한국이 훨씬 싸요.
 

@@ -33,6 +33,8 @@ Meistens **발라드** (*ballad*): Klavier, Streicher, eine sanfte erste Strophe
 
 Besuche danach die Orte, an denen diese Szenen gedreht wurden 👉 [Goblin-Drehorte](/de/posts/goblin-filming-locations/) · [Crash Landing on You](/de/posts/crash-landing-on-you-filming-locations/) · [Hometown Cha-Cha-Cha](/de/posts/hometown-cha-cha-cha-filming-locations/) · [Queen of Tears](/de/posts/queen-of-tears-filming-locations/) · [Lovely Runner](/de/posts/lovely-runner-filming-locations/)
 
+<figure class="photo"><img src="/photos/art-music-stage.webp" alt="A music show stage" loading="lazy" /><figcaption>A music show stage. Illustration: KChingu</figcaption></figure>
+
 ## OST-Wörter, die dir in Titeln begegnen
 | Koreanisch | Bedeutung |
 |---|---|

@@ -36,6 +36,8 @@ sources:
 - 포카 교환은 콘서트나 팝업 근처 오프라인에서도, X(트위터)에서도 해요. 보내기 전에 상대 이력을 꼭 확인하세요.
 - 희귀 포카는 비싸게 거래돼요. **가품 주의**: 인쇄, 뒷면, 크기를 정품과 비교하세요.
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="콘서트장의 응원봉 물결" loading="lazy" /><figcaption>콘서트장의 응원봉 물결. 일러스트: KChingu</figcaption></figure>
+
 ## 보관법
 - 최애 포카는 **속지(페니 슬리브) + 탑로더**
 - 모으는 건 **바인더**, 표지 꾸미기도 하나의 문화

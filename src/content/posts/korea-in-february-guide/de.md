@@ -44,6 +44,8 @@ Schau vor der Reise in den Wetterbericht: [Korea Meteorological Administration](
 - **Zieh einen Hanbok an, wenn du die Paläste besuchst:** Mit Hanbok ist der Eintritt frei. 👉 [Hanbok-Guide](/de/posts/hanbok-guide/)
 - Erfahre, was Familien an Seollal machen: 👉 [Seollal erklärt](/de/posts/seollal-korean-lunar-new-year/) · [Frohes neues Jahr auf Koreanisch sagen](/de/posts/how-to-say-happy-new-year-in-korean/)
 
+<figure class="photo"><img src="/photos/art-calendar.webp" alt="A calendar" loading="lazy" /><figcaption>A calendar. Illustration: KChingu</figcaption></figure>
+
 ## Was du im Februar unternehmen kannst
 
 - **Jeongwol Daeboreum (21. Februar 2027):** der erste Vollmond des Mondjahres. Die Leute knacken Nüsse (*bureom*, sie sollen die Zähne stark halten), essen Fünf-Körner-Reis, und an manchen Orten gibt es Mondbeobachtungen und Volksfeste. Schau in die lokalen Programme.

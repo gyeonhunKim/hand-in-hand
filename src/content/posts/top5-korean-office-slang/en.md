@@ -31,6 +31,8 @@ A dinner with your team, often Korean BBQ. Then sometimes **2차** (*icha*, roun
 
 **월급** (salary) + **루팡** (Lupin, the famous gentleman thief). Someone who "steals" their salary by barely working. Mostly used as a joke about yourself on a slow day.
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Illustration: KChingu</figcaption></figure>
+
 ## <span class="num">5</span> 불금 (bulgeum): fire Friday
 
 Short for **불타는 금요일**, "burning Friday". The week is over; the night is young.

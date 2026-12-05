@@ -38,6 +38,8 @@ sources:
 
 政府は、国家試験の不正対策を見直す方針を示しています。詳細はまだ出ていないので、**発表され次第、この記事を更新します**。
 
+<figure class="photo"><img src="/photos/art-calendar.webp" alt="A calendar" loading="lazy" /><figcaption>A calendar. イラスト: KChingu</figcaption></figure>
+
 ## 来年から新しいスヌンに
 
 今年の試験は**現行形式(共通科目+選択科目)で行われる最後の試験**でした。**2028年度入試(2027年11月の試験)**からは次のように変わります。

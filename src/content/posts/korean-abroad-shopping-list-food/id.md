@@ -22,6 +22,8 @@ Paket **bibim-naengmyeon** (pedas) dan **mul-naengmyeon** (dengan kuah es). Saat
 - **Kue beras tahan lama** (밀떡, berbahan dasar gandum): tidak perlu kulkas, cocok untuk koper.
 - **Bubuk saus tteokbokki** ala restoran berantai pedas yang terkenal: tinggal tambah air dan kue beras. Rasa restoran di rumah.
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. Ilustrasi: KChingu</figcaption></figure>
+
 ## 🥣 Sup instan (senjata rahasiaku)
 - **Sup balok**: balok sup rumput laut, sup pollack, dan sup doenjang yang dikeringkan beku. Tuang air panas, selesai.
 - Sachet **sup telur** yang praktis.

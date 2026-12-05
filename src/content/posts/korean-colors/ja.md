@@ -23,6 +23,8 @@ pubDate: 2026-12-20T05:00:00Z
 
 ## 韓国人からのワンポイント
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. イラスト: KChingu</figcaption></figure>
+
 **색** (*saek*) は「色」という意味なので、色を表す言葉のほとんどは **색** で終わります。これを取ると形容詞のように使えます。例:**빨간 사과** (赤いりんご)、**파란 하늘** (青い空)。おもしろい豆知識:年配の韓国の方は、信号の緑を **파란불**(「青信号」)と呼ぶことがあります。
 
 <div class="kcorner">

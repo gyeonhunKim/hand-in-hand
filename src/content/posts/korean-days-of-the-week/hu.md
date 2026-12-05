@@ -23,6 +23,8 @@ Minden nap egy elemről kapta a nevét! Mentsd el a táblázatot, oszd meg a tan
 
 ## Egy koreai tippje
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Illusztráció: KChingu</figcaption></figure>
+
 Tudtad? A koreai napnevek a Holdból, a Napból és az öt elemből erednek: **월** hold, **화** tűz, **수** víz, **목** fa, **금** fém, **토** föld, **일** nap. A koreaiak gyakran rövidítik őket: **월화수목금** = hétfőtől péntekig. A **불금** ("tüzes péntek") pedig a péntek este!
 
 <div class="kcorner">

@@ -46,6 +46,8 @@ words: ["naega-naelge", "myeot-sal", "deochipei", "hyeong"]
 
 ---
 
+<figure class="photo"><img src="/photos/kc-prague-beer-flight.webp" alt="A beer flight in Prague" loading="lazy" /><figcaption>A beer flight in Prague. Fotó: KChingu</figcaption></figure>
+
 ## 3. jelenet: Csata a pénztárnál
 
 *(Megérkezik a számla.)*

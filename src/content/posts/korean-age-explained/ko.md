@@ -35,6 +35,8 @@ thumb: "만 나이 · 한국 나이"
 ## 빠른년생
 2009년 전에는 **1\~2월생**이 한 해 일찍 학교에 들어갈 수 있었어요. 그래서 "빠른 95"는 94년생과 친구인지 95년생과 친구인지 헷갈리는 유명한 문제. 예능에도 자주 나와요.
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="공책을 펼친 공부 책상" loading="lazy" /><figcaption>공책을 펼친 공부 책상. 일러스트: KChingu</figcaption></figure>
+
 ## 띠
 **"무슨 띠예요?"** 12년마다 돌아서 태어난 해를 짐작할 수 있어요. 2026년은 **말띠**.
 

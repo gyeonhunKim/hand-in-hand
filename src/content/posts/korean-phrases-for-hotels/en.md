@@ -57,6 +57,8 @@ Most hotels keep bags before check-in and after check-out for free. Some areas a
 
 **안 돼요** (*an dwaeyo*) = "doesn't work" is the most useful phrase here: put the thing in front of it.
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Illustration: KChingu</figcaption></figure>
+
 ## Checking out
 
 | Korean | Pronunciation | Meaning |

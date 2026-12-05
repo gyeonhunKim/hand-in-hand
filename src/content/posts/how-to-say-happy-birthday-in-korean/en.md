@@ -30,6 +30,8 @@ It's the same tune as "Happy Birthday to You":
 
 *saeng-il chu-ka-ham-ni-da / sa-rang-ha-neun (name) / saeng-il chu-ka-ham-ni-da*. Among friends people sing the casual version **생일 축하해** too, and then everyone claps. A cake with candles is standard, and many families eat **seaweed soup (미역국, *miyeokguk*)** on the morning of a birthday.
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="Hearts" loading="lazy" /><figcaption>Hearts. Illustration: KChingu</figcaption></figure>
+
 ## What to write in a card or comment
 
 - **생일 축하해! 행복한 하루 보내!** (*haeng-bo-kan ha-ru bo-nae*): "Happy birthday! Have a happy day!"

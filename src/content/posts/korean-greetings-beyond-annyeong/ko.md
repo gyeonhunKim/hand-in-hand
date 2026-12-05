@@ -43,6 +43,8 @@ thumb: "안녕하세요 · 수고하셨습니다"
 - 계산하고 나갈 때 **감사합니다** 또는 **수고하세요**.
 - 👉 [식당 한국어 TOP 5](/ko/posts/top5-korean-restaurant-phrases/) · [호텔 한국어](/ko/posts/korean-phrases-for-hotels/)
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="말풍선" loading="lazy" /><figcaption>말풍선. 일러스트: KChingu</figcaption></figure>
+
 ## 인사 예절
 **살짝 고개 숙이기**면 충분해요. 특히 어른에게. 완벽하지 않아도 웃으면서 고개만 숙여도 공손해 보인다고 알려 주세요.
 

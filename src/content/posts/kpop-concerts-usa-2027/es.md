@@ -43,6 +43,8 @@ El éxito de Netflix sale de gira por estadios y arenas con HUNTR/X. La parte no
 
 Algunas informaciones también mencionan Chicago, Columbus, Indianápolis, Pittsburgh, Charlotte, Belmont Park, Atlanta, Los Ángeles y Hamilton (Canadá). Consulta el sitio oficial de la gira para ver las fechas exactas.
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Ilustración: KChingu</figcaption></figure>
+
 ## Ya ocurrió: aespa
 
 La gira SYNK : COMPLÆXITY de aespa recorrió Norteamérica en septiembre y octubre de 2026 y termina en Europa a principios de 2027. ¿Vas a viajar? Mira [Gira de aespa por Europa: arenas y dónde alojarte](/es/posts/aespa-europe-tour-2027-where-to-stay/).

@@ -29,6 +29,8 @@ Maret adalah saat Korea terbangun dari musim dingin: pagi yang dingin, siang yan
 - Beberapa **masker KF94** (semua minimarket menjualnya).
 - Pelembap dan pelembap bibir: udaranya masih kering. 👉 [Rutinitas skincare Korea](/id/posts/korean-skincare-ingredients/)
 
+<figure class="photo"><img src="/photos/art-calendar.webp" alt="A calendar" loading="lazy" /><figcaption>A calendar. Ilustrasi: KChingu</figcaption></figure>
+
 ## Tanggal penting
 
 | Tanggal | |

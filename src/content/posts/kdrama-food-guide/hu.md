@@ -35,6 +35,8 @@ Pikáns rizsfánk az utcai bódéból: a legjobb baráttal eszik iskola után, v
 A narancssárga sátor az utcán éjszaka: udon, halpogácsa-nyárs, soju, és egy beszélgetés, ami mindent megváltoztat. A szereplők itt vallanak szerelmet és vesznek össze.
 - **Próbáld ki:** az **Euljiro** és a **Jongno 3-ga** éjszaka hangulatos; Puszanban (Busan) a folyó mentén is.
 
+<figure class="photo"><img src="/photos/kto-jeonju-bibimbap.webp" alt="Jeonju bibimbap" loading="lazy" /><figcaption>Jeonju bibimbap. Fotó: Korea Tourism Organization / 디엔에이스튜디오 (KOGL 1. típus)</figcaption></figure>
+
 ## 7. 편의점 (convenience store) ételek
 Háromszög alakú kimbap és tálas ramyeon a kis kinti asztalnál: a klasszikus "fáradt fiatal felnőtt" vagy "pénztelen diák" jelenet. Itt találkoznak az éjszakai műszakos hősök is.
 - **Próbáld ki:** bárhol Koreában, bármely órában. CU, GS25, 7-Eleven.

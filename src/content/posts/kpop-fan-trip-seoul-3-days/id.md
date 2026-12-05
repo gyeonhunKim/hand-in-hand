@@ -38,6 +38,8 @@ Tiga hari, satu kota, semuanya K-pop. 🎤 Inilah rute yang akan kuberikan ke te
 - **Kalau kebetulan ulang tahun idol:** cari **birthday café** (cari nama idol + 생일카페) 👉 [Korean birthday culture](/id/posts/korean-birthday-culture/)
 - **Malam: jalan-jalan di Seoul Forest**, lalu makan malam di Seongsu.
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Ilustrasi: KChingu</figcaption></figure>
+
 ## Hari 3 · Seoul Selatan: Yongsan, Gangnam, Olympic Park
 - **Pagi: spot foto HYBE** di HQ Yongsan (terdekat: **Sinyongsan**, Line 4). Hanya dari luar, 10 menit saja.
 - **Tengah hari: COEX di Gangnam.** Layar K-pop besar, toko album, dan spot foto Starfield Library.

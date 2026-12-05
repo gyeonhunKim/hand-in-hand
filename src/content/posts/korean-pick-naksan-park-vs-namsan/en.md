@@ -42,6 +42,8 @@ It's on every list, you can see it from everywhere, and the love locks are in ev
 
 Ihwa Mural Village is a **residential area**: people live in those houses. Keep your voice down, especially at night.
 
+<figure class="photo"><img src="/photos/art-seoul-rooftop-night.webp" alt="Seoul rooftops at night" loading="lazy" /><figcaption>Seoul rooftops at night. Illustration: KChingu</figcaption></figure>
+
 ## An evening plan
 - **5 p.m.** Hyehwa Station, a coffee in Daehak-ro, a look at **Marronnier Park**.
 - **Sunset.** Walk up through Ihwa village to Naksan Park. Sunset is when the view is best, then the wall lights come on.

@@ -25,6 +25,8 @@ thumb: "김 · 이 · 박"
 ## 요즘 인기 이름
 최근 아기 이름으로는 남자 **서준, 하준, 도윤**, 여자 **서아, 하윤, 지안**이 자주 보여요. 옛 교과서의 **철수와 영희**는 한국판 "John and Jane".
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="공책을 펼친 공부 책상" loading="lazy" /><figcaption>공책을 펼친 공부 책상. 일러스트: KChingu</figcaption></figure>
+
 ## 부르는 법
 - **이름 + 씨**: 김민준 씨, 민준 씨. <strong>"김 씨"</strong>처럼 성만 붙이면 무례하게 들려요.
 - **직함**: 선생님, 사장님, 팀장님. "김 팀장님"처럼.

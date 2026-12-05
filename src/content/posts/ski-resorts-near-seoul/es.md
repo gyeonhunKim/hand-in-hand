@@ -23,6 +23,8 @@ Las estaciones usan cañones de nieve, así que las pistas abren incluso cuando 
 - **Cómo llegar:** durante la temporada, la estación ofrece **autobuses lanzadera de esquí** desde Seúl; **reserva tus asientos con antelación**.
 - **Ideal para:** grupos y familias. Además del esquí hay **Snowy Land** (trineos y juegos en la nieve), y los fines de semana se llena.
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Ilustración: KChingu</figcaption></figure>
+
 ## 3. Konjiam Resort (곤지암리조트): esquí nocturno
 - **Dónde:** Gwangju, provincia de Gyeonggi (no la ciudad de Gwangju del sur).
 - **Cómo llegar:** metro de la **línea Gyeonggang** hasta la **estación de Gonjiam**, y luego el autobús de la estación de esquí.

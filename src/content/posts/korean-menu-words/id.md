@@ -58,6 +58,8 @@ Nama hidangan Korea itu seperti Lego: **bahan + cara memasak**. 🍲 Pelajari 30
 | 칼국수 | mi potong pisau dalam kuah |
 | 라면 | ramyeon instan |
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. Ilustrasi: KChingu</figcaption></figure>
+
 ## Membaca hidangan sungguhan
 - **김치찌개** = kimchi + semur → semur kimchi.
 - **제육볶음** = babi + tumis → babi tumis pedas, menu klasik makan siang.

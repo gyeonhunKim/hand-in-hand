@@ -28,6 +28,8 @@ Short for **모태솔로**: someone who has **never been in a relationship**. Ko
 
 > 나 모쏠이야, 연애 조언은 못 해. *I've never dated, so no dating advice from me.*
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="Hearts" loading="lazy" /><figcaption>Hearts. Illustration: KChingu</figcaption></figure>
+
 ## <span class="num">4</span> 읽씹 (ikssip): left on read
 
 **읽다** (to read) + **씹다** (to chew, slang for "ignore"). On KakaoTalk, a little "1" next to your message disappears when it's read. When the 1 is gone and no reply comes... that's 읽씹.

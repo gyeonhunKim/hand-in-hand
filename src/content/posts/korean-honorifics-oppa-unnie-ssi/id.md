@@ -23,6 +23,8 @@ Jadi idol laki-laki memanggil rekan grupnya yang lebih tua **hyung**, sementara 
 - **nama + 씨** (*ssi*): sopan, untuk orang seumuran atau lebih muda, misalnya 민지 씨. Jangan untuk namamu sendiri, dan jangan untuk atasanmu.
 - **님** (*nim*): lebih hormat, misalnya **선생님** (guru), **사장님** (bos/pemilik usaha), dan di internet untuk siapa saja: 고객님 (pelanggan yang terhormat).
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Ilustrasi: KChingu</figcaption></figure>
+
 ## 선배 (seonbae) dan 후배 (hubae)
 
 - **선배**: orang yang mulai sekolah atau bekerja **lebih dulu** darimu.

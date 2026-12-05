@@ -28,6 +28,8 @@ sources:
 - **パスポートで予約:** 外国人は韓国の電話番号なしでパスポート認証ができ、一部の飲食店やサービスで予約・決済が可能（NAVER）。
 - 旅行前に**行きたい場所をリストに保存**しておけば、計画をひとつのアプリにまとめられます。
 
+<figure class="photo"><img src="/photos/art-subway-map.webp" alt="Getting around by subway" loading="lazy" /><figcaption>Getting around by subway. イラスト: KChingu</figcaption></figure>
+
 ## カカオマップ（카카오맵）: 頼れる予備
 
 - 韓国人にとても人気で正確。特に**バスのリアルタイム到着情報**が強い。

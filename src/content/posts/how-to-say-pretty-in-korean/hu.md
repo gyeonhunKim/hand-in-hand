@@ -31,6 +31,8 @@ A 예뻐-t bárkire mondják, férfiakra is. A 잘생겼다 férfira és nőre i
 - **미쳤다** (*mi-csjot-da*): „őrület”, szleng arra, hogy „hű, de jó” („비주얼 미쳤다” = a vizuál őrület)
 - **존예 / 존잘**: nagyon erős szleng arra, hogy „szuper szép / szuper jóképű”. Kerüld azokkal, akiket nem ismersz jól.
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="Hearts" loading="lazy" /><figcaption>Hearts. Illusztráció: KChingu</figcaption></figure>
+
 ## Udvariasan
 
 Idősebbnek vagy idegennek tedd hozzá a **-요**-t: **예뻐요**, **멋있어요**. Idegenek külsejét kommentálni személyesnek hathat, ezért idősebbeknek biztonságosabb bók a ruhájukról: **옷이 예뻐요** („Szép a ruhája”).

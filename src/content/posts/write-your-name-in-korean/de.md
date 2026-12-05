@@ -85,6 +85,8 @@ Also wird **Mark** zu 마 + 크 = **마크**, und **John** wird zu **존**.
 
 Dir fällt vielleicht auf, dass dieselben Buchstaben unterschiedlich klingen können: Der deutsche *Paul* ist **파울**, der englische *Paul* ist **폴**. Richte dich danach, wie **du** deinen Namen aussprichst.
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Illustration: KChingu</figcaption></figure>
+
 ## Stell dich vor
 **제 이름은 ___예요 / 이에요.** (*je ireumeun ___yeyo / ieyo*) = Mein Name ist ___.
 - Endet dein Name in Hangul auf einen **Vokal** → **예요**: 엠마예요, 루카스예요 (스 endet auf einen Vokal).

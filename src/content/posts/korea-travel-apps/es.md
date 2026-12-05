@@ -25,6 +25,8 @@ Consejo: busca en coreano (copia y pega el nombre en coreano) para obtener los m
 - **Korail Talk** (코레일톡) para los trenes KTX (también existe el sitio web de Korail en inglés).
 - **SRT** para los trenes que salen de la estación de Suseo, en el sur de Seúl.
 
+<figure class="photo"><img src="/photos/art-subway-map.webp" alt="Getting around by subway" loading="lazy" /><figcaption>Getting around by subway. Ilustración: KChingu</figcaption></figure>
+
 ## Mensajería: KakaoTalk
 Todos los coreanos usan **KakaoTalk** (카카오톡). Si haces amigos coreanos, te preguntarán: **"카톡 있어요?"** (¿Tienes KakaoTalk?)
 

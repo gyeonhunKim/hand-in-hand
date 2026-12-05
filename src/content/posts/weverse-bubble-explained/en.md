@@ -40,6 +40,8 @@ It feels like texting with your idol: they send messages, photos and voice notes
 - **Auto-renews.** Cancel in your app store if you stop using it.
 - **App vs web prices** can differ; buying on the web is sometimes cheaper.
 
+<figure class="photo"><img src="/photos/art-photocards.webp" alt="Photocards and fan goods" loading="lazy" /><figcaption>Photocards and fan goods. Illustration: KChingu</figcaption></figure>
+
 ## Fan club membership vs DM: what's worth it?
 - **Going to a concert?** A **fan club membership** matters more, because of pre-sales. 👉 [How to buy K-pop concert tickets in Korea](/posts/how-to-buy-kpop-concert-tickets-korea/)
 - **Want daily contact?** One **DM/Bubble** for your **최애** (favourite) is enough.

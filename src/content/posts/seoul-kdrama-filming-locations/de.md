@@ -40,6 +40,8 @@ Von City Hall nach Euljiro 3-ga ist es eine Station mit der Linie 2, oder du geh
 - **Dwaeji Ssal Super** (32 Songijeong-ro, Mapo-gu) und die **Treppen** an der Songijeong-ro 6-gil, nahe der **Station Ahyeon**: die Nachbarschaft der Familie Kim.
 - **Treppen am Jahamun-Tunnel** (Buam-dong): der lange Abstieg im Regen. Eine kurze Busfahrt von der **Station Gyeongbokgung**. 👉 [Parasite-Drehorte](/de/posts/parasite-filming-locations/)
 
+<figure class="photo"><img src="/photos/kto-deoksugung-wall.webp" alt="Deoksugung stone-wall road" loading="lazy" /><figcaption>Deoksugung stone-wall road. Foto: Korea Tourism Organization / 이범수 (KOGL Typ 1)</figcaption></figure>
+
 ## Squid Game: Ssangmun-dong
 Gi-huns Viertel im Norden von Seoul: **Station Ssangmun** (Linie 4), die Gassen, der **Baegun-Markt** (der Fischladen) und der Convenience Store in der Nähe der Duksung Women's University. Etwa 40 Minuten vom Zentrum entfernt: ein halber Tag. 👉 [Squid-Game-Drehorte](/de/posts/squid-game-filming-locations/)
 

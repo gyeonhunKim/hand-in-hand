@@ -35,6 +35,8 @@ Lee Young-ji's first show was called **"차린건 없지만"** ("I haven't prepa
 - No script feeling, no strict questions: just a conversation that goes wherever it goes.
 - The new season opened in **August 2024** with **BLACKPINK's LISA** as the first guest, a perfect episode to start with.
 
+<figure class="photo"><img src="/photos/art-music-stage.webp" alt="A music show stage" loading="lazy" /><figcaption>A music show stage. Illustration: KChingu</figcaption></figure>
+
 ## 2026: the last season and the goodbye
 - In **April 2026** Lee Young-ji announced a new season, thanking the channel's **4.04 million subscribers**, and asked fans to suggest guests.
 - Guests in that final season included **aespa's Ningning, figure skater Cha Jun-hwan, Park Ji-hoon, ILLIT's Wonhee, ENHYPEN's Jungwon, actor Shin Min-a and SEVENTEEN's Mingyu**.

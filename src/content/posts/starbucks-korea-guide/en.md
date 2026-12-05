@@ -33,6 +33,8 @@ Starbucks Korea has a set of **region-themed stores**. Two easy ones from Seoul:
 
 Others include the Yangpyeong DTR, The Bukhangang R and Daegu Jongno Gotaek (in a traditional house). Hours and menus change, so check before you go.
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. Illustration: KChingu</figcaption></figure>
+
 ## 3. Korea-only menus and merch
 
 - **Jeju stores** sell Jeju-only drinks and food made with local ingredients. See our [Jeju guide](/posts/jeju-travel-guide/).

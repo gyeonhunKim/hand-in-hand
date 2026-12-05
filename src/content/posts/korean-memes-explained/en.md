@@ -40,6 +40,8 @@ It started with an interview with DRX's pro gamer Deft during the 2022 League of
 
 **"So what? (go watch TV)."** A cheeky kids' comeback from around 2021, a silly version of 어쩌라고 (*eojjeorago*, so what?). Use it only with close friends, as a joke.
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Illustration: KChingu</figcaption></figure>
+
 ## 6. 갓생 (*gat-saeng*)
 
 **God + 인생 (life): a super productive, healthy life.** Waking up early, working out, studying. 갓생 살기 = trying to live your best, most disciplined life.

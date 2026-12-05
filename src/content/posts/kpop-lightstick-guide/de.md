@@ -35,6 +35,8 @@ Die meisten Namen enden auf **봉** (*bong*, Stab). Die Designs ändern sich mit
 
 **Mach das einen oder zwei Tage vorher**, aktualisiere die Firmware zu Hause und bring **frische Batterien** mit: In der Halle ist es voll, und das Koppeln vor Ort kann langsam gehen. Außerhalb von Konzerten kannst du im **Self-Modus** die Farben selbst wählen.
 
+<figure class="photo"><img src="/photos/art-music-stage.webp" alt="A music show stage" loading="lazy" /><figcaption>A music show stage. Illustration: KChingu</figcaption></figure>
+
 ## Wo du ihn kaufst
 - **Offizielle Shops** (Shops der Agenturen, Weverse Shop und andere offizielle Onlineshops), **MD-Stände bei Konzerten** und K-pop-Läden in Seoul. 👉 [K-pop-Merch-Shopping-Guide](/de/posts/kpop-merch-shopping-guide/)
 - **Fälschungen vermeiden**: sehr billige Angebote, fehlende App-Unterstützung, seltsame Logos. Eine Fälschung synchronisiert sich womöglich nicht.

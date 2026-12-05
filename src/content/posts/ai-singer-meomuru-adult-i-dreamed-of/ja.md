@@ -35,6 +35,8 @@ sources:
 
 머무르はバーチャルAIボーカリスト。作曲家・プロデューサーの**イ・ヨンソク（Martin East）**と**チェ・ソンヒョク（Beatjaru）**によるプロデュースチーム**Gloryweave**のプロジェクトです。メロディーと歌声はSunoで生成し、企画・作詞・プロデュースの方向性は人間が担当しました。
 
+<figure class="photo"><img src="/photos/art-album-stack.webp" alt="A stack of albums" loading="lazy" /><figcaption>A stack of albums. イラスト: KChingu</figcaption></figure>
+
 ## なぜタイトルがこんなに刺さるのか
 
 **어른**（オルン）は*大人*という意味ですが、韓国では重い言葉です。어른であることは年齢ではなく、安定した仕事、自分の家、人の面倒を見られる人になること。20〜30代の韓国人の多くは、そのリストに追いついていないと感じています。

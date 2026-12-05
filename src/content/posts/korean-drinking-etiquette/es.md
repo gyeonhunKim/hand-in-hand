@@ -39,6 +39,8 @@ Cuando bebes con alguien mucho mayor (un jefe, los padres de un amigo), los más
 | Makgeolli | 막걸리 | Vino de arroz lechoso, ideal con tortitas saladas (파전) en días de lluvia |
 | Soju de frutas | 과일 소주 | Más dulce, con sabores y menos graduación |
 
+<figure class="photo"><img src="/photos/kto-samgyeopsal.webp" alt="Samgyeopsal (pork belly)" loading="lazy" /><figcaption>Samgyeopsal (pork belly). Foto: Korea Tourism Organization / 프레임스튜디오 (KOGL Tipo 1)</figcaption></figure>
+
 ## Anju: comida para acompañar la bebida
 Los coreanos rara vez beben sin comer. **안주** clásicos: pollo frito, 삼겹살 (panceta de cerdo), 파전, 떡볶이, calamar seco, platos de fruta. En Corea lo normal es pedir comida para la mesa y compartir.
 

@@ -49,6 +49,8 @@ words: [daebak, jinjja, heol]
 ### 어머 (eomeo)
 驚きの表現。良いことにも悪いことにも、うわさ話にも使います。**어머, 진짜?**は「あらやだ、本当?!」。
 
+<figure class="photo"><img src="/photos/art-film-reel.webp" alt="Drama time" loading="lazy" /><figcaption>Drama time. イラスト: KChingu</figcaption></figure>
+
 ## 韓国で使える?
 はい、ほとんど使えます!**대박**、**진짜**、**파이팅**、**맛있어요**を使えば、韓国の友達は笑顔になって、あなたをもっと好きになってくれるはずです。**미쳤다**と**됐어**は、初対面の人や年上の人には気をつけて。くだけた言い方なので、失礼に聞こえることがあります。丁寧な基本表現 👉 [韓国語でありがとうの言い方](/ja/posts/how-to-say-thank-you-in-korean/) · [韓国語でごめんなさいの言い方](/ja/posts/how-to-say-sorry-in-korean/)
 

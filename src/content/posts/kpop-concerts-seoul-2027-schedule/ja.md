@@ -52,6 +52,8 @@ HYBEとGeffenによるグローバルガールズグループ**KATSEYE**が、**
 
 **ZEROBASEONE**は、2027年のワールドツアー**'INTO THE V'**を**2月5〜7日**にソウルでスタートし、その後、高雄、シンガポール、東京、北米へと続きます(現時点で10都市14公演、今後さらに発表予定)。
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. イラスト: KChingu</figcaption></figure>
+
 ## 大晦日と年末の音楽番組
 
 韓国のテレビで放送される年末の大型音楽番組は、たくさんのグループを一晩で見られる、コンサートとはひと味違う楽しみ方です。座席の多くは一般販売ではなく、ファンクラブの抽選です。日程や参加方法は[2026年 韓国の年末授賞式&音楽フェス](/ja/posts/kpop-year-end-award-shows-2026/)をご覧ください。

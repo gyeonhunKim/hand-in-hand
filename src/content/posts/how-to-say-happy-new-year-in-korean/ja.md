@@ -33,6 +33,8 @@ words: [saehae-bok, tteokguk, haedoji, yeonmal]
 | **건강하세요** | geon-gang-ha-se-yo | お元気で(目上の人へ) |
 | **새해에는 꽃길만 걸어요** | kkot-gil-man geo-reo-yo | 「花道だけを歩けますように」、ファンに大人気 |
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. イラスト: KChingu</figcaption></figure>
+
 ## 韓国人はいつ言うの?
 
 **2回です!** **1月1日**(新暦のお正月)と、旧正月の **ソルラル(설날)** です。2027年のソルラルは2月上旬になります。ソルラルには、子どもたちが目上の人にお辞儀をして 새해 복 많이 받으세요 と挨拶し、お年玉をもらうことも多いです。詳しくはこちら:[ソルラルを解説](/ja/posts/seollal-korean-lunar-new-year/)。

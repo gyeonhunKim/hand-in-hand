@@ -38,6 +38,8 @@ Lagu itu membuat nama Gangnam terkenal di seluruh dunia, jadi orang berharap ada
 - **Stasiun Seoul Forest** (Jalur Suin-Bundang) untuk ke taman, SM, dan sisi kafe Seoul Forest.
 - Kedua stasiun itu berjarak 15–20 menit jalan kaki, dan jalan kaki itulah yang membuatmu merasakan lingkungannya.
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Ilustrasi: KChingu</figcaption></figure>
+
 ## Rencana sehari
 1. **Pukul 11.00:** Stasiun Seoul Forest → jalan-jalan di **Seoul Forest** → KWANGYA kalau kamu penggemar.
 2. **Makan siang** di sisi Seoul Forest.

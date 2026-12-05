@@ -21,6 +21,8 @@ pubDate: 2026-12-22T05:00:00Z
 | 심쿵 | simkung | heart-thump |
 | 갓생 | gatsaeng | a super productive life |
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="말풍선" loading="lazy" /><figcaption>말풍선. 일러스트: KChingu</figcaption></figure>
+
 ## 한국인의 팁
 
 갓생은 일찍 일어나고, 운동하고, 공부하는 '부지런한 삶'. 외국인 친구에게 알려 주세요.

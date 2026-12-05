@@ -41,6 +41,8 @@ Banyak negara Eropa bebas visa ke Korea tetapi **tidak** masuk daftar pembebasan
 2. Ajukan **paling tidak beberapa hari sebelum** penerbanganmu.
 3. Simpan bukti persetujuan di ponselmu.
 
+<figure class="photo"><img src="/photos/art-subway-map.webp" alt="Getting around by subway" loading="lazy" /><figcaption>Getting around by subway. Ilustrasi: KChingu</figcaption></figure>
+
 ## Dibebaskan? Kamu tetap butuh kartu kedatangan
 
 - Meski tidak butuh K-ETA, biasanya kamu tetap harus mengisi **kartu kedatangan**. Kamu bisa mengisinya online sebelum terbang (**e-Arrival card**), sehingga menghemat waktu di bandara.

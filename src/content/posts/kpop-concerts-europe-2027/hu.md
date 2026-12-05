@@ -80,6 +80,8 @@ A KQ Entertainment 2026 októberében jelentette be a **2027 ATEEZ WORLD TOUR "Z
 
 A BIGHIT 2026 augusztusában jelentette be a TXT ötödik világturnéját, a **STEAL THE WIND**-et (Soompi). A hírek szerinti európai dátumok: **Manchester (június 2.), Milánó (június 5.), Párizs (június 7.), Amszterdam (június 10.), Antwerpen (június 12.), Köln (június 14.)**. A helyszínek egy része még bejelentésre vár; kövesd a TXT hivatalos csatornáit. 👉 [Kik a TXT?](/hu/posts/who-are-txt/)
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Illusztráció: KChingu</figcaption></figure>
+
 ## KPop Demon Hunters: Golden World Tour (2027. szeptember–október)
 
 Igen, a Netflix animációs slágere turnéra indul, a dalokat élőben adják elő. Miután nyáron Észak-Amerikában játszanak, **szeptember 1-jén Zürichben** (Hallenstadion) érkeznek Európába, majd bejárják a kontinenst (Milánó, Amszterdam, Bécs, Berlin, Hamburg, Koppenhága, Oslo, Köln, Brüsszel, Párizs, Dublin), **októberben** pedig az Egyesült Királyságban lépnek fel: Glasgow, Birmingham, Manchester és **London, The O2** (Capital FM, Variety). Az egyesült királysági dátumok forrásonként eltérnek, ezért nézd meg a hivatalos turnéoldalt.

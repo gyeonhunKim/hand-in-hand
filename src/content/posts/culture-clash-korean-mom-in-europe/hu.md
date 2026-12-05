@@ -42,6 +42,8 @@ pubDate: 2026-12-01T10:59:00Z
 
 ---
 
+<figure class="photo"><img src="/photos/kc-hungary-white-cat-cosmos.webp" alt="A cat among cosmos flowers, Hungary" loading="lazy" /><figcaption>A cat among cosmos flowers, Hungary. Fotó: KChingu</figcaption></figure>
+
 ## 3. jelenet: Az étterem
 
 **Anya:** *(15 perc után)* Miért nem jön senki? Hol a csengő?

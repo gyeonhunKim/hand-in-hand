@@ -42,6 +42,8 @@ sources:
 
 梨花壁画村は**住宅地**で、実際に人が暮らしています。特に夜は、声を小さめにしましょう。
 
+<figure class="photo"><img src="/photos/art-seoul-rooftop-night.webp" alt="Seoul rooftops at night" loading="lazy" /><figcaption>Seoul rooftops at night. イラスト: KChingu</figcaption></figure>
+
 ## 夜のプラン
 - **午後5時** 恵化駅に着いたら、大学路でコーヒーを一杯。**マロニエ公園**ものぞいてみましょう。
 - **日没のころ** 梨花洞を抜けて駱山公園へ。景色がいちばんきれいなのは日没のころで、そのあと城郭のライトが灯ります。

@@ -52,6 +52,8 @@ sources:
 ### K-pop：SMのKWANGYA
 **SMエンターテインメント**（aespa、NCT、RIIZE、Red Velvetなど）のビルはソウルの森駅の近くにあり、公式ストア兼展示スペースの**KWANGYA@SEOUL**が入っています。聖水ではK-popのポップアップやバースデーカフェもたくさん開かれます。👉 [ソウルのK-popスポットガイド](/ja/posts/seoul-kpop-places-guide/)
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. イラスト: KChingu</figcaption></figure>
+
 ## 1日モデルプラン
 - **11時：**ソウルの森駅 → ソウルの森を散歩 → ファンならKWANGYAへ。
 - **13時：**ソウルの森周辺か練武場キルでランチ。

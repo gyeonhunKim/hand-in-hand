@@ -40,6 +40,8 @@ K-ドラマのソウルを巡るのに、ツアーバスは必要ありません
 - **豚米スーパー**(麻浦区松日井路32)と松日井路6ギルの**階段**は**阿峴駅**の近くで、キム一家の暮らす町です。
 - **紫霞門トンネルの階段**(付岩洞):雨の中を下っていく長い坂道のシーンの場所です。**景福宮駅**からバスで少しです。👉 [パラサイトのロケ地](/ja/posts/parasite-filming-locations/)
 
+<figure class="photo"><img src="/photos/kto-deoksugung-wall.webp" alt="Deoksugung stone-wall road" loading="lazy" /><figcaption>Deoksugung stone-wall road. 写真: 韓国観光公社 / 이범수（公共ヌリ第1類型）</figcaption></figure>
+
 ## イカゲーム:双門洞
 ソウル北部にあるギフンの町です。**双門駅**(4号線)、路地、**白雲市場**(鮮魚店)、徳成女子大学近くのコンビニを巡ります。中心部から約40分かかるので、半日を見ておきましょう。👉 [イカゲームのロケ地](/ja/posts/squid-game-filming-locations/)
 

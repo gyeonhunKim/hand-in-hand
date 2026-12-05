@@ -35,6 +35,8 @@ Királyok, paloták, hanbok, udvari politika. A legtöbb a **Joszon-dinasztia** 
 ## 장르물 (jangneu-mul): thriller, krimi, bosszú
 Koreában a "műfaji sorozat" sötétet jelent: bűnügy, bosszú, rejtély. A koreai thrillerek híresek feszes, jól megcsinált voltukról. **복수극** = bosszúdráma, például a **The Glory** 👉 [értékelés](/title/the-glory/) · [forgatási helyszínek](/hu/posts/the-glory-filming-locations/)
 
+<figure class="photo"><img src="/photos/art-film-reel.webp" alt="Drama time" loading="lazy" /><figcaption>Drama time. Illusztráció: KChingu</figcaption></figure>
+
 ## 법정물, 오피스물: jogi és irodai drámák
 Ügyvédek, orvosok (**메디컬**), irodák és előléptetések, általában egy kis románccal körítve. Az **Extraordinary Attorney Woo** a legbarátságosabb kezdés 👉 [értékelés](/title/extraordinary-attorney-woo/)
 

@@ -20,6 +20,8 @@ A koreai drámák tulajdonképpen ételműsorok cselekménnyel. 🍜 Ez az öt s
 
 **혼자** (egyedül) + **밥** (étkezés). Koreában régen kicsit kínos volt, ma már teljesen természetes. Sok étteremben külön egyszemélyes helyek is vannak.
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. Illusztráció: KChingu</figcaption></figure>
+
 ## <span class="num">3</span> 먹방 (meokbang): evős műsorok
 
 **먹다** (enni) + **방송** (adás). Olyan videók, ahol emberek esznek, gyakran hatalmas mennyiséget. Egy koreai szó, amelyet ma már az egész világ használ: *mukbang*.

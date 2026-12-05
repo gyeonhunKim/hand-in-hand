@@ -27,6 +27,8 @@ Sok szöuli metróállomáson, főleg a nagyokon (Seoul Station, Hongik Univ., M
 
 A Seoul Metro üzemelteti a **T-Luggage** szolgáltatást: néhány metróállomáson személyzettel működő pultok vannak, amelyek aznapi szállítást is kínálnak az állomások és az Incheoni/Gimpói repülőtér között (csak az 1–9. vonalon, súlykorlátokkal). Myeong-dong, Hongdae és a Seoul Station környékén magán megőrzők is vannak, ezek jól jönnek, ha a szekrények megteltek.
 
+<figure class="photo"><img src="/photos/art-subway-map.webp" alt="Getting around by subway" loading="lazy" /><figcaption>Getting around by subway. Illusztráció: KChingu</figcaption></figure>
+
 ## 4. Csomagmegőrzés a reptéren
 
 Az **Incheoni repülőtér** termináljaiban személyzettel működő csomagmegőrző van, ami jól jön hosszú átszállásnál, vagy ha egy napot Szöulban töltesz egy éjszakai járat előtt. A helyszínekért és nyitvatartásért nézd meg a [hivatalos Incheoni repülőtéri oldalt](https://airport.kr/ap_en/1511/subview.do).

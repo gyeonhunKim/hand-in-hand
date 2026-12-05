@@ -27,6 +27,8 @@ words: [gamsa]
 - **흰색 금지**
 - 너무 화려하거나 노출 많은 옷, 장례식 같은 올블랙은 피하기
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="하트" loading="lazy" /><figcaption>하트. 일러스트: KChingu</figcaption></figure>
+
 ## 4. 예식
 
 **웨딩홀**은 예식이 연달아 있어서 **30분 내외**로 짧아요. 입장, 서약, 주례·덕담, 축가, 부모님께 인사. 이후 가족끼리 **폐백**을 하기도 해요. 끝나면 **단체 사진**.

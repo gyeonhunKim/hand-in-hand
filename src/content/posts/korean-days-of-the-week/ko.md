@@ -21,6 +21,8 @@ pubDate: 2026-12-18T05:00:00Z
 | 오늘 | oneul | today |
 | 내일 | naeil | tomorrow |
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="공책을 펼친 공부 책상" loading="lazy" /><figcaption>공책을 펼친 공부 책상. 일러스트: KChingu</figcaption></figure>
+
 ## 한국인의 팁
 
 요일 이름은 달, 해, 그리고 오행(화수목금토)에서 왔어요. 외국인 친구들이 정말 신기해해요.

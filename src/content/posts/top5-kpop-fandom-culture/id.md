@@ -50,6 +50,8 @@ Yel-yel resmi yang diteriakkan para fans selama lagu: nama para member secara be
 
 Cara mempelajarinya dan apa yang perlu dibawa ke acara: [Panduan konser K-pop untuk pemula](/id/posts/kpop-concert-etiquette-fanchant/).
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="Hearts" loading="lazy" /><figcaption>Hearts. Ilustrasi: KChingu</figcaption></figure>
+
 ## <span class="num">4</span> 포카 (poka): photocard
 
 Singkatan dari **포토카드** (*photo card*): kartu kecil berisi foto member, biasanya terselip secara acak di dalam album, plus kartu spesial dari bonus pre-order, konser, dan acara.

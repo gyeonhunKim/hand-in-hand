@@ -37,6 +37,8 @@ Muchos coreanos preguntan en cambio tu **año de nacimiento**: **"몇 년생이�
 ## 빠른년생: los niños del "cumpleaños adelantado"
 Antes de 2009, los niños nacidos en **enero y febrero** podían empezar el colegio un año antes, con los nacidos el año anterior. De adultos son **빠른 + año** (p. ej. 빠른 95), y esto crea una famosa confusión: ¿son amigos de los nacidos en el 94 o en el 95? Lo oirás en programas de variedades.
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Ilustración: KChingu</figcaption></figure>
+
 ## 띠: tu animal del zodiaco
 Otra forma de adivinar la edad: **"무슨 띠예요?"** (*museun tti-yeyo?*, ¿cuál es tu animal del zodiaco?). Como los 12 animales se repiten cada 12 años, ayuda a acotar el año. 2026 es el año del **caballo** (말띠).
 

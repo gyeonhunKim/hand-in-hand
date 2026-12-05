@@ -52,6 +52,8 @@ Pack a picnic. Seoul Forest pairs well with the Seongsu cafés and pop-ups; Gyeo
 ### Palaces: blossoms with history
 Changgyeonggung is usually calmer than Gyeongbokgung. Wear a hanbok and palace entry is free. 👉 [Seoul palaces guide](/posts/seoul-palaces-guide/) · [Hanbok guide](/posts/hanbok-guide/)
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Illustration: KChingu</figcaption></figure>
+
 ## How to beat the crowds
 - **Go early:** before 9 a.m. the famous spots are quiet and the light is soft.
 - **Weekdays over weekends,** especially at Yeouido and Seokchon Lake.

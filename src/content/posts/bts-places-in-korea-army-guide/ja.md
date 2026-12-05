@@ -43,6 +43,8 @@ sources:
 
 **行き方:** ソウルからKTXで江陵まで(約2時間)、そこからバスかタクシーで注文津へ。江陵のコーヒー通りや海岸も合わせて楽しめます。👉 [Gangneung & Sokcho travel guide](/ja/posts/gangneung-sokcho-travel-guide/) · [Gangneung K-drama day trip](/ja/posts/gangneung-kdrama-day-trip/)
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. イラスト: KChingu</figcaption></figure>
+
 ## 釜山:ジミンとジョングクの故郷
 マンネラインの2人は**釜山**出身で、BTSは2022年10月に釜山で**「Yet to Come in Busan」**コンサートを開きました。ビーチ、甘川文化村、グルメを目当てに、旅行に釜山を加えるARMYも多いです。👉 [Busan travel guide](/ja/posts/busan-travel-guide/) · [Where to stay in Busan](/ja/posts/where-to-stay-in-busan/)
 

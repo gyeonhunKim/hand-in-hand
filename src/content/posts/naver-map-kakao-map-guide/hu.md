@@ -28,6 +28,8 @@ A Korea részletes térképadatainak kivitelére vonatkozó szabályok miatt a G
 - **Foglalás útlevéllel:** a külföldi felhasználók útlevéllel azonosíthatják magukat (koreai telefonszám nélkül), így egyes éttermekben és szolgáltatásoknál foglalhatnak és fizethetnek (NAVER).
 - **Helyek mentése** listába utazás előtt, így a terved egyetlen alkalmazásban van.
 
+<figure class="photo"><img src="/photos/art-subway-map.webp" alt="Getting around by subway" loading="lazy" /><figcaption>Getting around by subway. Illusztráció: KChingu</figcaption></figure>
+
 ## Kakao Map (카카오맵): jó tartalék
 
 - A koreaiak körében nagyon népszerű és pontos, különösen a **valós idejű buszérkezések** terén.

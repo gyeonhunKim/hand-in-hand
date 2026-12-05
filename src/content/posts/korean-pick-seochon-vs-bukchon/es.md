@@ -37,6 +37,8 @@ Por las fotos: filas de tejados de hanok con las torres de Seúl al fondo. Y es 
 - **Estación Gyeongbokgung** (경복궁역), **Línea 3**, **salida 2** (o 3): te deja en Jahamun-ro, la calle principal de Seochon.
 - Para subir a la parte alta del barrio: el autobús verde de barrio **Jongno 09** (종로09) desde la estación hasta el **valle Suseong-dong**, o camina unos 20 minutos.
 
+<figure class="photo"><img src="/photos/kto-bukchon-roofs.webp" alt="Bukchon Hanok Village" loading="lazy" /><figcaption>Bukchon Hanok Village. Foto: Korea Tourism Organization / 김창수 (KOGL Tipo 1)</figcaption></figure>
+
 ## Un plan de un día
 1. **Mañana:** Gyeongbokgung (cierra los martes; gratis con hanbok) y la ceremonia del cambio de guardia real en la puerta Gwanghwamun (normalmente a las 10:00 y a las 14:00). 👉 [Guía de los palacios de Seúl](/es/posts/seoul-palaces-guide/) · [Guía del hanbok](/es/posts/hanbok-guide/)
 2. **Almuerzo:** sal del palacio por el lado oeste y ve al **Mercado Tongin** para el almuerzo con monedas, o haz fila para un **samgyetang** cerca de la estación.

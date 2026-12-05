@@ -35,6 +35,8 @@ Yang ditawarkan berbeda di setiap kafe, dan item populer cepat habis.
 3. Banyak fans membuat **peta** semua kafe untuk satu idol; cari **"생카 지도"**.
 4. Simpan alamatnya di **Naver Map** atau **Kakao Map**. 👉 [Panduan aplikasi peta](/id/posts/naver-map-kakao-map-guide/)
 
+<figure class="photo"><img src="/photos/art-music-stage.webp" alt="A music show stage" loading="lazy" /><figcaption>A music show stage. Ilustrasi: KChingu</figcaption></figure>
+
 ## Di mana saja kafenya berkumpul
 - **Hongdae / Sangsu / Yeonnam**: pusat terbesar, puluhan kafe kecil.
 - **Seongsu**: kafe kekinian dan pop-up. 👉 [Panduan Seongsu](/id/posts/seongsu-seoul-guide/)

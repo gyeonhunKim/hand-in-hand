@@ -23,6 +23,8 @@ He won a TV audition show for **트로트** (trot, Korea's classic pop genre) in
 
 A velvet voice that has defined Korean ballads for two decades. This song is from the drama *My Love from the Star*, so you might already know it.
 
+<figure class="photo"><img src="/photos/art-music-stage.webp" alt="A music show stage" loading="lazy" /><figcaption>A music show stage. Illustration: KChingu</figcaption></figure>
+
 ## <span class="num">3</span> Kim Kwang-seok (김광석): the legend
 
 **Start with:** 「서른 즈음에」 (*Around Thirty*, 1994)

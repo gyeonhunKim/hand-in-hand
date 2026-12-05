@@ -36,6 +36,8 @@ Un mismo álbum suele salir en **varias versiones** (distintas portadas, photobo
 - El **포카 교환** se hace en quedadas cerca de los conciertos y en pop-ups, y online en X (Twitter). Usa los hashtags oficiales del grupo y revisa el historial de la otra persona antes de enviar nada.
 - Las tarjetas raras pueden ser muy caras en reventa. **Cuidado con las falsificaciones**: compara la impresión, el reverso y el tamaño con originales conocidos.
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Ilustración: KChingu</figcaption></figure>
+
 ## Protege tus tarjetas
 - **Penny sleeve** (funda interior) + **toploader** (funda rígida) para las favoritas.
 - Un **binder** con bolsillos para tu colección; muchos fans decoran la portada.

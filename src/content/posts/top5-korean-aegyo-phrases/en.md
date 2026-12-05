@@ -23,6 +23,8 @@ Calling someone sweetly to ask for something: **오빠\~ 이거 사 줘\~** (Buy
 ## <span class="num">4</span> 귀여운 척 (gwiyeoun cheok)
 "Pretending to be cute". What friends say when you do aegyo: **귀여운 척하지 마!** = Stop acting cute! 
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Illustration: KChingu</figcaption></figure>
+
 ## <span class="num">5</span> 기여워 (giyeowo)
 A cute way of writing/saying **귀여워** (cute). Very common online, along with **넘 기여워** (so cute) 👉 [texting abbreviations](/posts/top5-korean-texting-abbreviations/)
 

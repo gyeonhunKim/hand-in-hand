@@ -38,6 +38,8 @@ Sebagian besar penonton di panggung sebuah grup adalah **anggota fan club resmi*
 ## Cara 2: Pendaftaran penonton resmi
 Stasiun penyiaran kadang membuka **pendaftaran penonton umum gratis** di situs web mereka. Kursinya sedikit, halamannya kebanyakan berbahasa Korea, dan beberapa meminta verifikasi nomor telepon atau ID Korea, sehingga sulit bagi pengunjung. Pantau situs resmi dan akun media sosial acaranya, lalu daftar secepat yang diizinkan.
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Ilustrasi: KChingu</figcaption></figure>
+
 ## Cara 3: Paket tur berbayar
 Beberapa platform wisata menjual **paket music show** dengan jaminan atau pengaturan tiket masuk untuk pengunjung asing. Biayanya tidak murah dan line-up tidak dijanjikan: kamu menonton siapa pun yang tampil minggu itu. Cek aturan usia, apa saja yang termasuk, dan ulasan terbaru sebelum memesan.
 

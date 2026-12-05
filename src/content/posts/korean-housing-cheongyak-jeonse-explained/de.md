@@ -34,6 +34,8 @@ Neue Apartmentanlagen in Korea werden meistens **verkauft, bevor sie fertig sind
 
 Mehr als 65 Leute bewarben sich um jede Wohnung. Das ist tatsächlich **weniger als die Hälfte des Vorjahres (etwa 156 zu 1)**, aber immer noch mehr als das Zehnfache des Landesdurchschnitts. Manche Anlagen in Gangnam haben Hunderte oder Tausende Bewerber pro Wohnung, während viele Orte außerhalb der Hauptstadt ihr Kontingent nicht füllen können. In den koreanischen Nachrichten heißt das „Seoul-Konzentration“.
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Illustration: KChingu</figcaption></figure>
+
 ## Jeonse und Wolse: Was Ausländer am seltsamsten finden
 
 | Typ | So funktioniert es | In einem Satz |

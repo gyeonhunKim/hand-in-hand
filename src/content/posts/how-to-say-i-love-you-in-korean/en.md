@@ -53,6 +53,8 @@ More phrases:
 - **보고 싶어 / 보고 싶어요** (*bogo sipeo / bogo sipeoyo*): I miss you. Couples say this constantly.
 - **내 거 해 줄래?** (*nae geo hae jullae?*): "Will you be mine?" A classic drama line.
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="Hearts" loading="lazy" /><figcaption>Hearts. Illustration: KChingu</figcaption></figure>
+
 ## Who says it to whom
 - **Couples:** 사랑해 all the time, and often with a pet name: **자기야** (*jagiya*, honey) or **오빠** (*oppa*, what a woman calls an older boyfriend). 👉 [What "oppa" really means](/learn/oppa/)
 - **Family:** older generations said it less out loud, but today parents and kids say **사랑해** or **많이 사랑해** a lot, especially in messages.

@@ -52,6 +52,8 @@ Der **Tiger** (호랑이) ist das beliebteste Tier Koreas: Er war das Maskottche
 | 개구리 | gaeguri | Frosch |
 | 나비 | nabi | Schmetterling |
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Illustration: KChingu</figcaption></figure>
+
 ## Tierlaute auf Koreanisch
 
 | Tier | Koreanischer Laut | Romanisierung |

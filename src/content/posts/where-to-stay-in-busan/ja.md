@@ -45,6 +45,8 @@ sources:
 - **ちょっと残念な点：**海がない、人が多くてにぎやか。
 - **こんな人に：**予算を抑えたい人、日帰り旅行（慶州、機張）をする人。
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. イラスト: KChingu</figcaption></figure>
+
 ## 南浦洞（ナンポドン）：昔ながらの釜山
 古い港エリアで、**チャガルチ市場**、国際市場、BIFF広場の屋台グルメ、釜山タワーがあります。甘川文化村へもタクシーですぐです。
 - **良い点：**いちばん「釜山らしい」雰囲気で、市場や屋台グルメが目の前。

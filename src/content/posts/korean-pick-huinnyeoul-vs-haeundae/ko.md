@@ -39,6 +39,8 @@ sources:
 - **1호선 남포역 6번 출구** 근처 정류장에서 버스로 영도까지 약 15분. 노선 번호가 안내마다 달라서 네이버·카카오맵 확인.
 - 부산역에서 버스 약 30분, 택시도 편해요.
 
+<figure class="photo"><img src="/photos/kto-haeundae-capsule.webp" alt="해운대 그린레일웨이" loading="lazy" /><figcaption>해운대 그린레일웨이. 사진: 한국관광공사 / 송현우 (공공누리 제1유형)</figcaption></figure>
+
 ## 반나절 코스
 1. 오전 **자갈치시장**과 남포동 👉 [부산 TOP 5](/ko/posts/top5-things-to-do-in-busan/)
 2. 점심 생선구이나 **돼지국밥**

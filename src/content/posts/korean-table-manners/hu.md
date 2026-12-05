@@ -32,6 +32,8 @@ Ha az utadon koreai családdal, kollégákkal vagy barátokkal eszel, néhány i
 - A grillétteremben a grillhez legközelebb ülő (gyakran a legfiatalabb) süt és vág. Szép gesztus felajánlani a segítséget: **제가 할게요** (*jega halgeyo*, majd én csinálom).
 - A zsebkendő az asztalon van; a víz gyakran **önkiszolgáló** adagolóból jön.
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. Illusztráció: KChingu</figcaption></figure>
+
 ## Ivási illem
 - **Mások poharát töltsd**, és hagyd, hogy mások is töltsenek neked. Ha idősebb tölt, fogd a poharadat **két kézzel**.
 - Ha jóval idősebb előtt iszol, **fordítsd el kicsit a fejed**.

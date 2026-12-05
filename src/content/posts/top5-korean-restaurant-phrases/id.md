@@ -24,6 +24,8 @@ Secara harfiah artinya saudara perempuan ibumu, tetapi orang Korea dengan hangat
 
 Lauk pendamping (**반찬**, *banchan*) biasanya gratis dan boleh ditambah. Tinggal minta saja.
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. Ilustrasi: KChingu</figcaption></figure>
+
 ## <span class="num">3</span> 덜 맵게 해 주세요 (deol maepge hae juseyo): tolong jangan terlalu pedas
 
 Penyelamat sejati. **덜** = kurang, **맵게** = pedas. Kalau kamu mau sama sekali tidak pedas: **안 맵게 해 주세요** (*an maepge*).

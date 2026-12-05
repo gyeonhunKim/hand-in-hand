@@ -16,6 +16,8 @@ pubDate: 2027-01-11T05:00:00Z
 ## 윤광 (yungwang): Soft Glow
 Ein dezenter, gesunder Schimmer. Nicht glänzend, einfach "gesund".
 
+<figure class="photo"><img src="/photos/art-skincare-shelf.webp" alt="Skincare on a shelf" loading="lazy" /><figcaption>Skincare on a shelf. Illustration: KChingu</figcaption></figure>
+
 ## 속광 (sokgwang): Glow von innen
 "Inner Glow": Haut, die strahlt, weil sie gut mit Feuchtigkeit versorgt ist, nicht wegen Highlighter.
 

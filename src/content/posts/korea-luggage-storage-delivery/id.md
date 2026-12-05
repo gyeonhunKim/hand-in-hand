@@ -27,6 +27,8 @@ Banyak stasiun subway di Seoul, terutama yang besar (Seoul Station, Hongik Univ.
 
 Seoul Metro mengelola **T-Luggage**, yaitu konter dengan petugas di beberapa stasiun subway yang juga menyediakan pengiriman di hari yang sama antara stasiun dan Bandara Incheon/Gimpo (hanya Jalur 1–9, ada batas berat). Ada juga toko penitipan swasta di sekitar Myeong-dong, Hongdae, dan Seoul Station, cocok kalau loker penuh.
 
+<figure class="photo"><img src="/photos/art-subway-map.webp" alt="Getting around by subway" loading="lazy" /><figcaption>Getting around by subway. Ilustrasi: KChingu</figcaption></figure>
+
 ## 4. Penitipan di bandara
 
 **Bandara Incheon** punya penitipan bagasi dengan petugas di terminalnya, praktis kalau kamu transit lama atau ingin menghabiskan sehari di Seoul sebelum penerbangan malam. Lihat [halaman resmi Bandara Incheon](https://airport.kr/ap_en/1511/subview.do) untuk lokasi dan jam operasional.

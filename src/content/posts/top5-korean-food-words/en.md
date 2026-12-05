@@ -20,6 +20,8 @@ Korean dramas are basically food shows with a plot. 🍜 These five words come u
 
 **혼자** (alone) + **밥** (meal). Once a little awkward in Korea, now totally normal. Many restaurants even have solo seats.
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. Illustration: KChingu</figcaption></figure>
+
 ## <span class="num">3</span> 먹방 (meokbang): eating shows
 
 **먹다** (to eat) + **방송** (broadcast). Videos of people eating, often enormous amounts. One Korean word the whole world now uses: *mukbang*.

@@ -72,6 +72,8 @@ EU 밖 국민이 헝가리 회사에 고용되려면 기본적으로 거주와 �
 - 25세 미만, 30세 미만 엄마, 자녀가 있는 경우 등 감면이 있으니 회사 급여 담당자에게 물어보세요.
 - 2027년부터 최저임금 소득자의 실효 세율을 낮추는 안이 보도됐어요. 확정 내용은 공식 발표를 확인하세요.
 
+<figure class="photo"><img src="/photos/kc-budapest-cafe-iced-coffee.webp" alt="부다페스트 카페의 아이스커피" loading="lazy" /><figcaption>부다페스트 카페의 아이스커피. 사진: KChingu</figcaption></figure>
+
 ## 3. 한국 기업이 많은 곳
 
 헝가리는 유럽에서 한국 배터리 기업이 가장 많이 모인 나라 중 하나예요.

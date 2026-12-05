@@ -35,6 +35,8 @@ Egy dal fő mozdulata, amit mindenki másol, általában a refrénben. Egy jó p
 ## 안무 연습 영상: dance practice videó
 A comeback után jelenik meg: hétköznapi ruhák, tükrök, minden mozdulat jól látszik. A rajongók képkockáról képkockára tanulmányozzák őket.
 
+<figure class="photo"><img src="/photos/art-music-stage.webp" alt="A music show stage" loading="lazy" /><figcaption>A music show stage. Illusztráció: KChingu</figcaption></figure>
+
 ## 직캠 (jikkaem): fancam
 Egyetlen tagra fókuszáló videó, amit zenei műsorokból vágnak, vagy a rajongók vesznek fel koncerteken. Egyes fancamek több megtekintést kapnak, mint a hivatalos klip, és egyik napról a másikra sztárt csinálnak egy tagból. Még több zenei műsoros szó 👉 [Koreai zenei műsorok magyarázata](/hu/posts/korean-music-shows-explained/)
 

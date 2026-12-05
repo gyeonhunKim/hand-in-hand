@@ -25,6 +25,8 @@ Rendeld meg az italodat koreaiul! Mentsd el a táblázatot, oszd meg a tanulócs
 
 Bármit rendelhetsz így: **___ 주세요** (*___ juseyo*), vagyis „___ kérek, legyen szíves”: **물 주세요** (egy vizet kérek), **커피 한 잔 주세요** (egy kávét kérek). A koreai éttermekben a víz általában ingyenes, és magadnak kell elvenned!
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. Illusztráció: KChingu</figcaption></figure>
+
 **Ez a táblázat más nyelveken:** [Español](/infographics/es/korean-drinks.png) · [Português](/infographics/pt/korean-drinks.png) · [Français](/infographics/fr/korean-drinks.png) · [Deutsch](/infographics/de/korean-drinks.png) · [Magyar](/infographics/hu/korean-drinks.png) · [Bahasa Indonesia](/infographics/id/korean-drinks.png)
 
 <div class="kcorner">

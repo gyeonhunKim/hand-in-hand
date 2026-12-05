@@ -36,6 +36,8 @@ Satu album sering hadir dalam **beberapa versi** (cover, photobook, atau format 
 - **포카 교환** terjadi di meet-up dekat konser dan pop-up, dan juga online di X (Twitter). Pakai hashtag resmi grupnya dan cek riwayat orang yang bersangkutan sebelum mengirim apa pun.
 - Kartu langka bisa sangat mahal saat dijual kembali. **Waspada kartu palsu**: bandingkan cetakan, bagian belakang, dan ukurannya dengan kartu asli yang sudah kamu kenal.
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Ilustrasi: KChingu</figcaption></figure>
+
 ## Lindungi kartumu
 - **Penny sleeve** (sleeve bagian dalam) + **toploader** (case keras) untuk kartu favorit.
 - **Binder** dengan kantong kartu untuk koleksimu; banyak fans mendekorasi covernya.

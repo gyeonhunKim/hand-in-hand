@@ -28,6 +28,8 @@ A **쑥** (ürömfű) és a **쌀** (rizs) régi koreai szépségtitkok. A nagym
 - **미백** (*mibaek*): élénkítő
 - **주름 개선** (*jureum gaeseon*): ráncok elleni ápolás
 
+<figure class="photo"><img src="/photos/art-skincare-shelf.webp" alt="Skincare on a shelf" loading="lazy" /><figcaption>Skincare on a shelf. Illusztráció: KChingu</figcaption></figure>
+
 ## Válaszd az összetevőt a bőröd igényei szerint
 
 | Mi a gondod? | Mit keress? | Koreaiul a címkén |

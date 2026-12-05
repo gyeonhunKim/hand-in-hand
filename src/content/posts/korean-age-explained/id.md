@@ -37,6 +37,8 @@ Banyak orang Korea justru menanyakan **tahun lahirmu**: **"몇 년생이에요?"
 ## 빠른년생: anak-anak "ulang tahun lebih awal"
 Sebelum 2009, anak-anak yang lahir pada **Januari dan Februari** bisa masuk sekolah setahun lebih awal, bersama anak-anak yang lahir setahun sebelumnya. Setelah dewasa, mereka disebut **빠른 + tahun** (misalnya 빠른 95), dan ini menimbulkan kebingungan yang terkenal: mereka berteman dengan yang lahir tahun 94 atau 95? Kamu akan mendengarnya di variety show.
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Ilustrasi: KChingu</figcaption></figure>
+
 ## 띠: hewan shiomu
 Cara lain untuk menebak umur: **"무슨 띠예요?"** (*museun tti-yeyo?*, shiomu apa?). Karena 12 hewan berulang setiap 12 tahun, ini mempersempit tahun lahir. Tahun 2026 adalah tahun **kuda** (말띠).
 

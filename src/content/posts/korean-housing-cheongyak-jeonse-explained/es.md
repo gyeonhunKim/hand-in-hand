@@ -34,6 +34,8 @@ Los complejos de apartamentos nuevos en Corea suelen **venderse antes de estar t
 
 Más de 65 personas solicitaron cada vivienda. En realidad es **menos de la mitad que el año pasado (unos 156 a 1)**, pero sigue siendo más de diez veces la media nacional. Algunos complejos de Gangnam reciben cientos o miles de solicitantes por vivienda, mientras que muchos lugares fuera de la capital no logran cubrir su cupo. Las noticias coreanas lo llaman "concentración en Seúl".
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Ilustración: KChingu</figcaption></figure>
+
 ## Jeonse y wolse: lo que a los extranjeros les resulta más raro
 
 | Tipo | Cómo funciona | En una línea |

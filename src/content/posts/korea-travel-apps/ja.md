@@ -25,6 +25,8 @@ Naverが作った**Papago**（파파고）は、韓国語に関しては他の�
 - KTXには**Korail Talk**（코레일톡）を使います（英語のKorailウェブサイトもあります）。
 - ソウル南部の水西（수서）駅から出る電車には**SRT**を使います。
 
+<figure class="photo"><img src="/photos/art-subway-map.webp" alt="Getting around by subway" loading="lazy" /><figcaption>Getting around by subway. イラスト: KChingu</figcaption></figure>
+
 ## メッセージ：KakaoTalk
 韓国人はみんな**KakaoTalk**（카카오톡）を使っています。韓国人の友達ができたら、きっとこう聞かれますよ。**"카톡 있어요?"**（KakaoTalkありますか？）
 

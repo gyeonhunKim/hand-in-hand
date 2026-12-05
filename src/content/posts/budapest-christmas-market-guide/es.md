@@ -37,6 +37,8 @@ Diciembre en Budapest: oscurece a las 4 de la tarde, hace frío y toda la ciudad
 
 Las bebidas calientes suelen llevar un **depósito por el vaso**: devuélvelo y te devuelven el dinero, o quédatelo como recuerdo.
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Ilustración: KChingu</figcaption></figure>
+
 ## Consejos locales
 - **Entre semana, 16:00–17:00:** verás cómo se encienden las luces antes de que llegue la multitud.
 - Las noches de fin de semana desde mediados de diciembre están abarrotadas.

@@ -35,6 +35,8 @@ updatedDate: 2026-12-02T07:40:00Z
 17. **ペンとプランナー**
 18. フォトカード用の**アルバムバインダー**
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. イラスト: KChingu</figcaption></figure>
+
 ## ギフト
 19. **キャラクターグッズ**(靴下、キーリング、小さなぬいぐるみ)
 20. **季節限定アイテム**:クリスマス、秋夕(チュソク)、旧正月(ソルラル)の飾りなど、日本ではなかなか見つからないもの

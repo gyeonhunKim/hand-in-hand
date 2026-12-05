@@ -41,6 +41,8 @@ Ein superlockeres "Danke", ausgeliehen vom japanischen Slang *azasu* (Kurzform v
 
 ⚠️ Nur unter Freunden. 아자스 zu deinem Chef oder zu jemand Älterem zu sagen wäre ein großes Ups. Sag stattdessen **감사합니다 (gamsahamnida)**.
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Illustration: KChingu</figcaption></figure>
+
 ## <span class="num">4</span> 킹받네 (kingbanne): sooo nervig
 
 **King** + **열받다** (wütend werden) = Ärger auf Königsniveau. Aber es wird mit einem Grinsen gesagt, nicht aus echter Wut. Perfekt, wenn dein Freund dich neckt oder dein Spiel im schlimmsten Moment laggt.

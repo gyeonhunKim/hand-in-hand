@@ -20,6 +20,8 @@ words: [seukin, aempeul, subun, oliveyoung]
 5. **슬리핑 마스크** 주 2\~3회.
 6. **아침 선크림:** 눈에 반사되는 햇빛도 있어요. [K-뷰티 선크림 가이드](/ko/posts/kbeauty-sunscreen-guide/)
 
+<figure class="photo"><img src="/photos/art-skincare-shelf.webp" alt="선반 위 스킨케어" loading="lazy" /><figcaption>선반 위 스킨케어. 일러스트: KChingu</figcaption></figure>
+
 ## 한국식 겨울 습관
 
 - 침실에 **가습기**

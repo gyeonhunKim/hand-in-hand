@@ -26,6 +26,8 @@ Viene de **오케이** (okei). Se duplica para dar más entusiasmo: **ㅇㅋㅇ�
 
 Viene de **리얼** (rieol), "real". Sirve para darle toda la razón a alguien: si te dicen que este dorama es el mejor del año, respondes **ㄹㅇ** = "totalmente cierto".
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Ilustración: KChingu</figcaption></figure>
+
 ## <span class="num">4</span> ㄱㅅ: gracias
 
 Viene de **감사** (gamsa), "gracias". Solo para situaciones informales. Con alguien mayor o con tu jefe, escribe completo **감사합니다**.

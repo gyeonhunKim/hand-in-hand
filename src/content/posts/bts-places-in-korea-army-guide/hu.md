@@ -43,6 +43,8 @@ A szamcsoki **Maengbang-strand** a BTS „Butter” fotózásához kötődik; a 
 
 **Hogyan csináld:** KTX-szel Szöulból Kangnungba (kb. 2 óra), onnan busszal vagy taxival Csumundzsinba. Kösd össze Kangnung kávéutcájával és a tengerparttal. 👉 [Kangnung és Szokcso útikalauz](/hu/posts/gangneung-sokcho-travel-guide/) · [Kangnung K-drama egynapos kirándulás](/hu/posts/gangneung-kdrama-day-trip/)
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Illusztráció: KChingu</figcaption></figure>
+
 ## Puszan: Jimin és Jung Kook szülővárosa
 Mindkét maknae-line tag **puszani**, és a BTS 2022 októberében itt tartotta a **„Yet to Come in Busan”** koncertet. Sok ARMY beiktatja Puszant az útjába a strandok, a Gamcheon kultúrfalu és az ételek miatt. 👉 [Puszan útikalauz](/hu/posts/busan-travel-guide/) · [Hol szállj meg Puszanban](/hu/posts/where-to-stay-in-busan/)
 

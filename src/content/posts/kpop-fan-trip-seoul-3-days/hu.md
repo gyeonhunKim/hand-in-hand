@@ -38,6 +38,8 @@ Három nap, egy város, csupa K-pop. 🎤 Ezt az útvonalat adnám annak a bará
 - **Ha egy idol születésnapja van:** keress egy **születésnapi kávézót** (keresd az idol neve + 생일카페 kifejezésre) 👉 [koreai születésnapi kultúra](/hu/posts/korean-birthday-culture/)
 - **Este:** séta a Seoul Forestben, utána vacsora Szongszuban.
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Illusztráció: KChingu</figcaption></figure>
+
 ## 3. nap · Dél-Szöul: Jongszan, Kangnam, Olimpiai Park
 - **Reggel: HYBE fotómegálló** a jongszani központnál (legközelebbi: **Sinyongsan**, 4-es vonal). Csak kívülről, 10 perc.
 - **Dél: COEX Kangnamban.** Nagy K-pop kijelzők, albumboltok és a Starfield Library fotóhelyszín.

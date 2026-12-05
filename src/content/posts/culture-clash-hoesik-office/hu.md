@@ -35,6 +35,8 @@ pubDate: 2026-12-06T05:20:00Z
 
 ---
 
+<figure class="photo"><img src="/photos/kc-czech-beer-mug.webp" alt="A beer in Czechia" loading="lazy" /><figcaption>A beer in Czechia. Fotó: KChingu</figcaption></figure>
+
 ## 3. jelenet: Az első pohár
 
 **Park csoportvezető:** Clara, 한잔 받아! *(Fogadj el egy pohárral!)*

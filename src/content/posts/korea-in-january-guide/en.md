@@ -30,6 +30,8 @@ Check the forecast before you go: [Korea Meteorological Administration](https://
 - Lip balm and a rich moisturiser: the air is very dry. [Winter skincare tips](/posts/kbeauty-winter-skincare/)
 - **핫팩** (*hat paek*, hand warmers) from any convenience store, cheap and life-saving
 
+<figure class="photo"><img src="/photos/art-calendar.webp" alt="A calendar" loading="lazy" /><figcaption>A calendar. Illustration: KChingu</figcaption></figure>
+
 ## Things to do in January
 
 - **New Year sunrise (1 January):** Koreans head to the east coast, mountains or Seongsan in Jeju for the first sunrise. [New Year's Eve in Seoul](/posts/new-years-eve-in-seoul/)

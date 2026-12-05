@@ -42,6 +42,8 @@ pubDate: 2026-12-01T10:59:00Z
 
 ---
 
+<figure class="photo"><img src="/photos/kc-hungary-white-cat-cosmos.webp" alt="A cat among cosmos flowers, Hungary" loading="lazy" /><figcaption>A cat among cosmos flowers, Hungary. Photo: KChingu</figcaption></figure>
+
 ## Scene 3: The restaurant
 
 **Mom:** *(after 15 minutes)* Why hasn't anyone come? Where is the bell?

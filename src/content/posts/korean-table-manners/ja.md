@@ -32,6 +32,8 @@ pubDate: 2026-12-03T12:01:00Z
 - 焼肉店では、焼き台にいちばん近い人(たいていは最年少)が焼いて切ります。**제가 할게요**(*jega halgeyo*、私がやります)と申し出ると好印象です。
 - ティッシュはテーブルに置いてあります。水はディスペンサーで**セルフサービス**のことが多いです。
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. イラスト: KChingu</figcaption></figure>
+
 ## お酒のマナー
 - **相手に注ぎ**、相手に注いでもらいましょう。年上の人が注いでくれるときは、**両手**でグラスを持ちます。
 - かなり年上の人の前で飲むときは、**顔を少し横に向けて**飲みます。

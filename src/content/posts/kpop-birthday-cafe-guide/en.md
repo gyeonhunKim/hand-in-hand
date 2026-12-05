@@ -35,6 +35,8 @@ What's offered differs at every café, and popular items run out early.
 3. Many fans make a **map** of all the cafés for one idol; search **"생카 지도"**.
 4. Save the addresses in **Naver Map** or **Kakao Map**. 👉 [Map apps guide](/posts/naver-map-kakao-map-guide/)
 
+<figure class="photo"><img src="/photos/art-music-stage.webp" alt="A music show stage" loading="lazy" /><figcaption>A music show stage. Illustration: KChingu</figcaption></figure>
+
 ## Where they cluster
 - **Hongdae / Sangsu / Yeonnam**: the biggest hub, dozens of small cafés.
 - **Seongsu**: trendy cafés and pop-ups. 👉 [Seongsu guide](/posts/seongsu-seoul-guide/)

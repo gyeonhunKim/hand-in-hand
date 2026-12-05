@@ -25,6 +25,8 @@ Pesan minumanmu dalam bahasa Korea. Simpan tabelnya, bagikan ke grup belajarmu, 
 
 Pesan apa saja dengan **___ 주세요** (*___ juseyo*), "tolong ___" atau "minta ___": **물 주세요** (minta air), **커피 한 잔 주세요** (minta satu kopi). Di restoran Korea, air biasanya gratis dan kamu ambil sendiri!
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. Ilustrasi: KChingu</figcaption></figure>
+
 **Tabel ini dalam bahasa lain:** [Español](/infographics/es/korean-drinks.png) · [Português](/infographics/pt/korean-drinks.png) · [Français](/infographics/fr/korean-drinks.png) · [Deutsch](/infographics/de/korean-drinks.png) · [Magyar](/infographics/hu/korean-drinks.png) · [Bahasa Indonesia](/infographics/id/korean-drinks.png)
 
 <div class="kcorner">

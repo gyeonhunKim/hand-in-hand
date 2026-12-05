@@ -21,6 +21,8 @@ words: [bogo-sipeo, saranghae, jagiya]
 
 韓国語には「恋しい」「寂しく思う」にあたる専用の動詞がありません。その人に**会いたい**と言います。보다（見る）+ -고 싶다（～したい）です。
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="Hearts" loading="lazy" /><figcaption>Hearts. イラスト: KChingu</figcaption></figure>
+
 ## もっと強く伝えるには
 
 | 韓国語 | 意味 |

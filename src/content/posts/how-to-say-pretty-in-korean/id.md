@@ -31,6 +31,8 @@ Kata-kata ini ada di setiap kolom komentar idola: **예뻐**, **귀여워**, **�
 - **미쳤다** (*mi-chyeot-da*): "gila", slang untuk "wah, keren banget" ("비주얼 미쳤다" = visualnya gila)
 - **존예 / 존잘**: slang sangat kuat untuk "cantik banget / ganteng banget". Hindari dengan orang yang belum akrab.
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="Hearts" loading="lazy" /><figcaption>Hearts. Ilustrasi: KChingu</figcaption></figure>
+
 ## Tetap sopan
 
 Kepada orang yang lebih tua atau orang asing, tambahkan **-요**: **예뻐요**, **멋있어요**. Mengomentari penampilan orang asing bisa terasa terlalu pribadi, jadi untuk orang yang lebih tua pujian yang lebih aman adalah soal bajunya: **옷이 예뻐요** ("Bajunya cantik").

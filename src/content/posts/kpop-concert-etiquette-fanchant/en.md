@@ -60,6 +60,8 @@ More: [K-pop lightstick guide](/posts/kpop-lightstick-guide/).
 - Check the official notice for **opening time, payment methods** (cards are common in Korea) and limits per person.
 - Queues are a place where kindness matters: no line-cutting, no saving spots for ten friends.
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Illustration: KChingu</figcaption></figure>
+
 ## 6. Photos and videos
 
 This is where many first-timers get it wrong.

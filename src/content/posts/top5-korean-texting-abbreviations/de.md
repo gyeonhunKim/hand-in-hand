@@ -26,6 +26,8 @@ Von **오케이** (okei). Für mehr Begeisterung doppelt: **ㅇㅋㅇㅋ**.
 
 Von **리얼** (rieol), "real". Damit stimmst du voll zu: Jemand sagt, dieses Drama sei das beste des Jahres, und du antwortest **ㄹㅇ** = "so wahr".
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Illustration: KChingu</figcaption></figure>
+
 ## <span class="num">4</span> ㄱㅅ: danke
 
 Von **감사** (gamsa), "Danke". Nur im lockeren Rahmen. Bei Älteren oder deinem Chef schreibst du das vollständige **감사합니다**.

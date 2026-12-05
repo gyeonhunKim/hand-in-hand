@@ -46,6 +46,8 @@ words: ["naega-naelge", "myeot-sal", "deochipei", "hyeong"]
 
 ---
 
+<figure class="photo"><img src="/photos/kc-prague-beer-flight.webp" alt="A beer flight in Prague" loading="lazy" /><figcaption>A beer flight in Prague. Photo: KChingu</figcaption></figure>
+
 ## Scene 3: The battle at the counter
 
 *(The bill arrives.)*

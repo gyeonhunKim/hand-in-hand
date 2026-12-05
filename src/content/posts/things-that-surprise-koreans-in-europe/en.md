@@ -27,6 +27,8 @@ Korean homes are heated from the floor (**온돌**, *ondol*), so the floor is wa
 ## 6. Shoes inside
 In Korea, shoes come off at the door, always. In many European homes, guests keep their shoes on, and some hosts are surprised when you take them off.
 
+<figure class="photo"><img src="/photos/kc-rome-spanish-steps.webp" alt="The Spanish Steps, Rome" loading="lazy" /><figcaption>The Spanish Steps, Rome. Photo: KChingu</figcaption></figure>
+
 ## 7. Weeks of summer holiday
 Many Europeans take **two or three weeks off in a row** in summer. In Korea, a typical summer holiday is a few days, and taking two weeks at once is rare.
 

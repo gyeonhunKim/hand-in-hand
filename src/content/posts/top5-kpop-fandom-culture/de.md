@@ -50,6 +50,8 @@ Der offizielle Chant, den Fans während der Songs rufen: die Namen der Mitgliede
 
 Wie du sie lernst und was du zu einer Show mitbringen solltest: [K-Pop-Konzert-Guide für Erstbesucher](/de/posts/kpop-concert-etiquette-fanchant/).
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="Hearts" loading="lazy" /><figcaption>Hearts. Illustration: KChingu</figcaption></figure>
+
 ## <span class="num">4</span> 포카 (poka): Photocards
 
 Kurzform von **포토카드** (*photo card*): kleine Karten mit dem Foto eines Mitglieds, meist zufällig in Alben enthalten, dazu spezielle Karten als Vorbestellungs-Bonus, bei Konzerten und Events.

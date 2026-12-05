@@ -42,6 +42,8 @@ pubDate: 2026-12-01T10:59:00Z
 
 ---
 
+<figure class="photo"><img src="/photos/kc-hungary-white-cat-cosmos.webp" alt="A cat among cosmos flowers, Hungary" loading="lazy" /><figcaption>A cat among cosmos flowers, Hungary. Foto: KChingu</figcaption></figure>
+
 ## Adegan 3: Restoran
 
 **Ibu:** *(setelah 15 menit)* Kok tidak ada yang datang? Bel-nya mana?

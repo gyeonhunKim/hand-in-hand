@@ -44,6 +44,8 @@ sources:
 - **「私も食べた」。** 話題のものに並んで、投稿するところまでが楽しみの一部です。韓国には、こうして急にブームになって急に冷めるパターンを表す言葉があります。2023年の**タンフル**(フルーツ飴)を覚えていますか?
 - **短いサイクル。** 年末の振り返り記事では、トゥッチョンクはデザートのトレンドがいかに速く盛り上がり、冷めるかを示す典型例とされています。
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. イラスト: KChingu</figcaption></figure>
+
 ## そのあとに来たもの
 
 2026年の次の波は**もちもち&バター**系でした。**버터떡**(*butter tteok*、バター餅)、**과일찹쌀떡**(フルーツ入りもち米の餅)、バターバーやプリン、さらに現代風の**薬菓**(yakgwa)や伝統菓子を楽しむ「おばあちゃん」トレンドもあります。いまもトゥッチョンクを売るベーカリーは多く、探し回るものから定番になりました。

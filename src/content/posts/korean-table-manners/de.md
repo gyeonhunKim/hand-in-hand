@@ -32,6 +32,8 @@ Wenn du auf deiner Reise mit einer koreanischen Familie, mit Kollegen oder Freun
 - In Barbecue-Restaurants brät und schneidet die Person, die am nächsten am Grill sitzt (oft die Jüngste). Deine Hilfe anzubieten kommt gut an: **제가 할게요** (*jega halgeyo*, ich mach das).
 - Servietten stehen auf dem Tisch; Wasser gibt es oft zur **Selbstbedienung** am Spender.
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. Illustration: KChingu</figcaption></figure>
+
 ## Trinkmanieren
 - **Schenke anderen ein** und lass dir einschenken. Halte dein Glas mit **beiden Händen**, wenn dir jemand Älteres einschenkt.
 - Wenn du vor jemandem trinkst, der deutlich älter ist, **dreh den Kopf leicht zur Seite**.

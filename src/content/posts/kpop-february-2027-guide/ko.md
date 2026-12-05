@@ -20,6 +20,8 @@ sources:
 
 → [지금 한국 K-pop](/ko/kpop-korea-now/) · [2027 서울 콘서트 일정](/ko/posts/kpop-concerts-seoul-2027-schedule/)
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="콘서트장의 응원봉 물결" loading="lazy" /><figcaption>콘서트장의 응원봉 물결. 일러스트: KChingu</figcaption></figure>
+
 ## 설날
 2027년 설날은 **2월 7일(일)**, 연휴는 대체공휴일 포함 **6\~9일**. 기차·버스는 매진되고 문 닫는 가게도 있다고 알려 주세요.
 

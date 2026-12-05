@@ -40,6 +40,8 @@ Many European countries are visa-free for Korea but **not** on the exemption lis
 2. Apply **at least a few days before** your flight.
 3. Keep the approval on your phone.
 
+<figure class="photo"><img src="/photos/art-subway-map.webp" alt="Getting around by subway" loading="lazy" /><figcaption>Getting around by subway. Illustration: KChingu</figcaption></figure>
+
 ## Exempt? You still need the arrival card
 
 - Even if you don't need a K-ETA, you normally still fill in an **arrival card**. You can do it online before you fly (the **e-Arrival card**), which saves time at the airport.

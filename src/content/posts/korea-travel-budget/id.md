@@ -64,6 +64,8 @@ Tiket masuk istana sudah bertahan di beberapa ribu won selama sekitar 20 tahun, 
 
 👉 Rute yang menjadi dasar contoh ini: [7 hari di Korea: Seoul, Gyeongju dan Busan](/id/posts/korea-7-day-itinerary/)
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Ilustrasi: KChingu</figcaption></figure>
+
 ## Ke mana uangnya pergi
 - **Hotel**: harga di Seoul naik di akhir pekan, hari libur, dan saat ada konser besar. Pesan lebih awal dan cari satu-dua stasiun dari Myeongdong atau Hongdae. 👉 [Tempat menginap di Seoul](/id/posts/where-to-stay-in-seoul/)
 - **Makanan**: murah kalau kamu makan seperti orang Korea; jadi mahal kalau tiap malam BBQ, seafood dan minum.

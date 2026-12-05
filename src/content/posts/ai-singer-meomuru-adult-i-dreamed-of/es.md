@@ -35,6 +35,8 @@ Ese último momento es lo que lo convirtió en tema de conversación. Un trofeo 
 
 Meomuru es una vocalista virtual de IA. El proyecto viene de **Gloryweave**, un equipo de producción formado por los compositores y productores **Lee Yong-seok (Martin East)** y **Choi Sung-hyuk (Beatjaru)**. La melodía y la voz se generaron con Suno; la planificación, la letra y la dirección de producción las hicieron personas.
 
+<figure class="photo"><img src="/photos/art-album-stack.webp" alt="A stack of albums" loading="lazy" /><figcaption>A stack of albums. Ilustración: KChingu</figcaption></figure>
+
 ## Por qué el título golpea tanto a los coreanos
 
 **어른** (eoreun) significa *adulto* o *persona mayor*, y en Corea es una palabra de mucho peso. Ser un 어른 no depende de la edad: significa tener un trabajo estable, un lugar propio y ser alguien que puede cuidar de otros. Muchos coreanos de 20 y 30 años sienten que van atrasados en esa lista.

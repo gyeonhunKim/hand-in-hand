@@ -27,6 +27,8 @@ pubDate: 2026-12-01T15:30:00Z
 ## 6. 家の中でも靴
 韓国では、玄関で必ず靴を脱ぎます。ヨーロッパの多くの家では、お客さんは靴を履いたままで、脱ぐとびっくりするホストもいます。
 
+<figure class="photo"><img src="/photos/kc-rome-spanish-steps.webp" alt="The Spanish Steps, Rome" loading="lazy" /><figcaption>The Spanish Steps, Rome. 写真: KChingu</figcaption></figure>
+
 ## 7. 何週間も続く夏休み
 多くのヨーロッパの人は、夏に**2〜3週間続けて休み**を取ります。韓国の夏休みは普通は数日で、2週間まとめて取るのはまれです。
 

@@ -36,6 +36,8 @@ Laporan YouTube Korea punya empat daftar: topik tren, kreator teratas, lagu tera
 - **Kreator teratas:** Channel Woni **"안녕하세요원이입니다잘부탁드립니다"** ("Halo, aku Woni, salam kenal") menempati No. 1. Daftar ini diurutkan berdasarkan jumlah subscriber baru dari Korea, dan dia berada di atas kreator populer seperti Kim Seon-tae, mantan YouTuber Kota Chungju.
 - **Lagu teratas:** 9 dari 10 lagu terpopuler dinyanyikan artis perempuan, tahun yang besar untuk girl group.
 
+<figure class="photo"><img src="/photos/art-talk-show.webp" alt="A talk show set" loading="lazy" /><figcaption>A talk show set. Ilustrasi: KChingu</figcaption></figure>
+
 ## "Geoje yaho!": memenya
 
 Woni berasal dari **Geoje** (거제), kota pulau di pesisir selatan dekat Busan, terkenal dengan galangan kapal dan pantainya. Saat dia mengajak anggota grup **Minami** ke kampung halamannya untuk sebuah video, Minami dengan riang berteriak **"거제 야호!"** ("Geoje, yahoo!"). Klip itu langsung menyebar ke mana-mana: parodi, editan, dan orang Korea yang meneriakkannya saat liburan mereka sendiri.

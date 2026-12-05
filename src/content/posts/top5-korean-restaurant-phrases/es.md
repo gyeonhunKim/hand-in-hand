@@ -24,6 +24,8 @@ Técnicamente es la hermana de tu madre, pero los coreanos llaman con cariño **
 
 Los acompañamientos (**반찬**, *banchan*) suelen ser gratis y los rellenan. Solo tienes que pedirlo.
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. Ilustración: KChingu</figcaption></figure>
+
 ## <span class="num">3</span> 덜 맵게 해 주세요 (deol maepge hae juseyo): menos picante, por favor
 
 Un salvavidas. **덜** = menos, **맵게** = picante. Si no quieres nada de picante: **안 맵게 해 주세요** (*an maepge*).

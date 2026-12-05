@@ -19,6 +19,8 @@ Satu pemain yang memenangkan game untuk timnya. **오늘 내가 캐리할게!** 
 ## <span class="num">3</span> 버스 (beoseu): bus
 Di-"bawa" oleh pemain yang kuat. **버스 탔다** = Aku di-carry (naik bus). **버스 기사** = sopir bus, yaitu yang nge-carry.
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Ilustrasi: KChingu</figcaption></figure>
+
 ## <span class="num">4</span> 트롤 (teurol): troll
 Pemain yang merusak permainan, sengaja atau tidak. **트롤 ㄴㄴ** = jangan troll.
 

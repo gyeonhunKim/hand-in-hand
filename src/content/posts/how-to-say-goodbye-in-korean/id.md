@@ -34,6 +34,8 @@ Bahasa Korea punya **dua** ucapan perpisahan yang sopan, dan yang dipakai tergan
 | **조심히 가** | jo-sim-hi ga | hati-hati di jalan |
 | **바이바이** | ba-i-ba-i | bye-bye (imut, sangat umum) |
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Ilustrasi: KChingu</figcaption></figure>
+
 ## Di telepon
 
 Orang Korea sering mengakhiri telepon dengan **네, 들어가세요** atau **끊을게요** (*kkeu-neul-ge-yo*, "aku tutup ya"). Antar teman: **응, 끊어** (*eung, kkeu-neo*).

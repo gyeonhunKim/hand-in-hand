@@ -33,6 +33,8 @@ sources:
 ## 먹을 것
 닭강정, 고로케, 떡볶이, 호떡(뜨거우니 조심), 과일컵, 전. 가게마다 쉬는 날이 달라요. 👉 [길거리 음식](/ko/posts/korean-street-food-guide/) · [메뉴판 읽기](/ko/posts/korean-menu-words/)
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="밥, 찌개, 반찬이 놓인 한국식 밥상" loading="lazy" /><figcaption>밥, 찌개, 반찬이 놓인 한국식 밥상. 일러스트: KChingu</figcaption></figure>
+
 ## 가는 법
 - **6호선 망원역 2번 출구**, 시장까지 5분
 - 홍대에서 합정 거쳐 한 정거장, 걸어서 20분

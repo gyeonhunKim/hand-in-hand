@@ -31,6 +31,8 @@ Roti lembut yang sedikit manis dengan satu butir telur utuh dipanggang di atasny
 
 Tusuk-tusuk fish cake yang direbus dalam kuah. Ambil satu tusuk, bayar per tusuk di akhir, dan **minum kuahnya gratis** dari gelas kertas.
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. Ilustrasi: KChingu</figcaption></figure>
+
 ## 6. Hoppang (호빵): bun kukus
 
 Dijual hangat di **pengukus minimarket** sepanjang musim dingin: isi kacang merah, pizza, sayuran, dan lainnya. [Panduan minimarket Korea](/id/posts/top5-korean-convenience-store/)

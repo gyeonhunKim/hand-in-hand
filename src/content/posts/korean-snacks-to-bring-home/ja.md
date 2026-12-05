@@ -31,6 +31,8 @@ updatedDate: 2026-12-02T07:20:00Z
 ## 税関(EU)
 包装されたお菓子、麺類(肉を含まないもの)、海苔、お茶は問題ありません。**肉や乳製品を含む製品**(ラーメンの一部のスープの素、ミルクキャンディなど)は、EUに入る際に制限されることがあります。荷造りの前に確認してくださいね。
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. イラスト: KChingu</figcaption></figure>
+
 ## 外さないギフトの組み合わせ
 
 - **職場に**:**チョコパイ**や**ペペロ**の大箱。分けやすく、持ち運びも楽です。

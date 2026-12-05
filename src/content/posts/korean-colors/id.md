@@ -23,6 +23,8 @@ Apa warna favoritmu? Simpan tabelnya, bagikan ke grup belajarmu, dan latihan men
 
 ## Tips dari seorang Korea
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Ilustrasi: KChingu</figcaption></figure>
+
 **색** (*saek*) berarti warna, jadi kebanyakan kata warna diakhiri dengan **색**. Tanpa **색**, kata-kata itu menjadi kata sifat: **빨간 사과** (apel merah), **파란 하늘** (langit biru). Fakta menarik: orang Korea yang lebih tua kadang menyebut lampu hijau di lampu lalu lintas sebagai **파란불**, "lampu biru".
 
 <div class="kcorner">

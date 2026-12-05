@@ -24,6 +24,8 @@ Minden, amit rajongóként csinálsz: streamelés, photocardok gyűjtése, koreo
 
 > 요즘 덕질하느라 바빠. *mostanában a rajongással vagyok elfoglalva.*
 
+<figure class="photo"><img src="/photos/art-photocards.webp" alt="Photocards and fan goods" loading="lazy" /><figcaption>Photocards and fan goods. Illusztráció: KChingu</figcaption></figure>
+
 ## <span class="num">3</span> 직캠 (jikkaem): fancam
 
 Egy videó, amely a teljes fellépés alatt **egyetlen tagot** követ. A zenei műsorok hivatalosakat is feltöltenek, a rajongók pedig maguk veszik fel a koncerteken. A vírusként terjedő fancamek már egyik napról a másikra híressé tettek tagokat.

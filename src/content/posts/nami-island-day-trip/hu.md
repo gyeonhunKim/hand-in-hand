@@ -21,6 +21,8 @@ A **Nami-sziget** (남이섬) egy kis folyami sziget, nagyjából egy órára Sz
 ## Szervezett túrával (a legkényelmesebb)
 A Szöulból induló egynapos túrák a belvárosban, például Myeongdongnál vagy Hongdaenál vesznek fel, és a Namit olyan helyekkel kötik össze, amelyeket tömegközlekedéssel nehéz elérni: **Garden of Morning Calm**, **Petite France**, **Gangchon Rail Bike** vagy **Alpaca World**. Jó ár-érték arány, ha egy nap alatt több helyet is látnál, vonatváltások nélkül.
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Illusztráció: KChingu</figcaption></figure>
+
 ## Jegyek
 A Nami-sziget a belépőjegyét **"vízumnak"** hívja, mert viccesen "Naminara Köztársaságnak" nevezi magát. A jegy **tartalmazza a retúr komphasználatot**. Az írás idején egy felnőttjegy nagyjából **₩16 000–19 000** volt; indulás előtt nézd meg az aktuális árat. Van **drótkötélpálya (zip wire)** is a szigetre, ha látványosan érkeznél.
 

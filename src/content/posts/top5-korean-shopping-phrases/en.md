@@ -24,6 +24,8 @@ Do you take cards? Almost everywhere in Korea does, but small stalls may prefer 
 ## <span class="num">5</span> 봉투 주세요 (bongtu juseyo)
 A bag, please. Shopping bags often cost a little extra in Korea.
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Illustration: KChingu</figcaption></figure>
+
 ## Bonus for K-beauty shops
 **샘플 있어요?** (*saempeul isseoyo?*) = Do you have samples? Korean beauty stores are famous for free samples.
 

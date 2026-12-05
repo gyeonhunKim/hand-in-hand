@@ -29,6 +29,8 @@ Corea es uno de los países más **amigables con las tarjetas** del mundo. Los c
 - En el aeropuerto, cambia solo un poco para tu primer día.
 - Lleva **billetes de euro limpios y sin daños**; en algunos sitios rechazan los billetes viejos o rotos.
 
+<figure class="photo"><img src="/photos/art-subway-map.webp" alt="Getting around by subway" loading="lazy" /><figcaption>Getting around by subway. Ilustración: KChingu</figcaption></figure>
+
 ## Cajeros automáticos
 Busca los cajeros marcados como **"Global ATM"** o "Foreign card". Los hay en tiendas de conveniencia, estaciones de metro y bancos. Tu banco puede cobrarte una comisión y el cajero también puede añadir la suya; saca cantidades más grandes y con menos frecuencia.
 

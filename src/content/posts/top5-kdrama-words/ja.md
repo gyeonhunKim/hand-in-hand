@@ -22,6 +22,8 @@ K-ドラマを3本も見れば、この言葉を何千回も耳にするはず�
 
 > 아이고, 허리야. *あいたた、腰が。*
 
+<figure class="photo"><img src="/photos/art-film-reel.webp" alt="Drama time" loading="lazy" /><figcaption>Drama time. イラスト: KChingu</figcaption></figure>
+
 ## <span class="num">3</span> 어떡해 (eotteokae):どうしよう!?
 
 直訳すると「どうやってするの?」ですが、実際は**「どうしよう、どうしたらいいの!?」**という意味です。たいてい頭を抱えながら言います。

@@ -30,6 +30,8 @@ A Korean **약국** (*yakguk*, pharmacy) has a green cross sign and sells some t
 - **Convenience stores** sell a small range of basic medicines (painkillers, digestives, plasters).
 - Late at night, look for pharmacies with a **"공공심야약국"** (late-night pharmacy) sign, or go to a hospital emergency room for anything serious.
 
+<figure class="photo"><img src="/photos/art-skincare-shelf.webp" alt="Skincare on a shelf" loading="lazy" /><figcaption>Skincare on a shelf. Illustration: KChingu</figcaption></figure>
+
 ## What to buy, by situation
 
 | Situation | Ask for | Korean |

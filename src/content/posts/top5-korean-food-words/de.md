@@ -20,6 +20,8 @@ Koreanische Dramen sind im Grunde Kochshows mit Handlung. 🍜 Diese fünf Wört
 
 **혼자** (allein) + **밥** (Mahlzeit). In Korea war das früher ein bisschen peinlich, heute ist es völlig normal. Viele Restaurants haben sogar Einzelplätze.
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. Illustration: KChingu</figcaption></figure>
+
 ## <span class="num">3</span> 먹방 (meokbang): Essensshows
 
 **먹다** (essen) + **방송** (Sendung). Videos, in denen Leute essen, oft riesige Mengen. Ein koreanisches Wort, das heute die ganze Welt benutzt: *Mukbang*.

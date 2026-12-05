@@ -37,6 +37,8 @@ The photos: rows of tiled hanok roofs with Seoul's towers behind them. And it's 
 - **Gyeongbokgung Station** (경복궁역), **Line 3**, **Exit 2** (or 3) puts you on Jahamun-ro, Seochon's main street.
 - To the top of the neighbourhood: green village bus **Jongno 09** (종로09) from the station to **Suseong-dong Valley**, or walk about 20 minutes.
 
+<figure class="photo"><img src="/photos/kto-bukchon-roofs.webp" alt="Bukchon Hanok Village" loading="lazy" /><figcaption>Bukchon Hanok Village. Photo: Korea Tourism Organization / 김창수 (KOGL Type 1)</figcaption></figure>
+
 ## A one-day plan
 1. **Morning:** Gyeongbokgung (closed Tuesdays; free in hanbok) and the royal guard changing ceremony at Gwanghwamun Gate (usually 10:00 and 14:00). 👉 [Seoul palaces guide](/posts/seoul-palaces-guide/) · [hanbok guide](/posts/hanbok-guide/)
 2. **Lunch:** exit the palace on the west side and go to **Tongin Market** for the coin lunchbox, or queue for **samgyetang** near the station.

@@ -23,6 +23,8 @@ pubDate: 2026-12-01T04:10:00Z
 ## 5. 子どもの頃の縁
 二人は子どもの頃に出会っていたのに、覚えていません。もちろん、そうなりますよね。
 
+<figure class="photo"><img src="/photos/art-film-reel.webp" alt="Drama time" loading="lazy" /><figcaption>Drama time. イラスト: KChingu</figcaption></figure>
+
 ## 6. トラック
 最悪のタイミングでトラックが現れます。韓国人は冗談で**트럭 엔딩**と呼びます。
 

@@ -37,6 +37,8 @@ updatedDate: 2026-12-05T11:30:00Z
 | 펭귄 / 판다 | pengwin / panda | penguin / panda |
 | 다람쥐 / 햄스터 | daramjwi / haemseuteo | squirrel / hamster |
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="공책을 펼친 공부 책상" loading="lazy" /><figcaption>공책을 펼친 공부 책상. 일러스트: KChingu</figcaption></figure>
+
 ## 한국식 동물 소리
 
 멍멍(개), 야옹(고양이), 음매(소), 꿀꿀(돼지), 꽥꽥(오리), 꼬끼오(닭), 개굴개굴(개구리), 짹짹(새). 나라마다 달라서 외국인 친구와 비교하면 재미있어요.

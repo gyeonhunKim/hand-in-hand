@@ -25,6 +25,8 @@ Wie ist das Wetter bei dir? Speichere dir die Übersicht, teile sie mit deiner L
 
 Koreanischer Smalltalk beginnt oft mit dem Wetter: **오늘 날씨 좋네요!** (*oneul nalssi jonneyo!*, Schönes Wetter heute!). Und im Winter hörst du oft **너무 추워요!**. **시원해요** ist magisch: Es bedeutet angenehm kühl, aber Koreaner sagen es auch nach einer heißen Suppe!
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Illustration: KChingu</figcaption></figure>
+
 ## Koreas Wetter nach Jahreszeit
 
 | Jahreszeit | Monate | Wetter | Sag |

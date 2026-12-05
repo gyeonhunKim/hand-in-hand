@@ -32,6 +32,8 @@ More dates: [Seoul concert schedule 2027](/posts/kpop-concerts-seoul-2027-schedu
 
 Lunar New Year (설날) falls on **Sunday 7 February 2027**, with the public holiday from **6 to 9 February** (including a substitute day). Trains and buses fill up and some shops close, but Seoul gets quiet. Details: [Korean public holidays 2027](/posts/korean-public-holidays-2027/) · [Happy New Year in Korean](/posts/how-to-say-happy-new-year-in-korean/)
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Illustration: KChingu</figcaption></figure>
+
 ## February idol birthdays
 
 | Date | Idol | Group |

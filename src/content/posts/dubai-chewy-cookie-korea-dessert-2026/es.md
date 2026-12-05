@@ -44,6 +44,8 @@ Se informó de precios de unos **₩6,000–8,000 por galleta**, y las premium s
 - **"Yo también la probé."** Hacer cola por lo que está de moda y publicarlo es parte de la diversión. Los coreanos tienen una palabra para este patrón: un boom rápido y un declive rápido. ¿Recuerdas el **tanghulu** (fruta caramelizada) en 2023?
 - **Ciclos cortos.** Los balances de fin de año consideran al dujjonku un caso de manual de lo rápido que suben y se enfrían ahora las tendencias de postres.
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. Ilustración: KChingu</figcaption></figure>
+
 ## Lo que vino después
 
 La siguiente ola de 2026 fue **masticable y con mantequilla**: **버터떡** (*butter tteok*, pastel de arroz con mantequilla), **과일찹쌀떡** (mochi chapssal relleno de fruta), barritas y púdines de mantequilla, además de una tendencia "abuela" de **yakgwa** modernos y dulces tradicionales. Muchas panaderías aún venden dujjonku, ahora como un clásico y no como una cacería.

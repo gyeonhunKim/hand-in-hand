@@ -31,6 +31,8 @@ pubDate: 2026-12-03T12:01:00Z
 - 고깃집에선 보통 막내가 굽지만 **제가 할게요** 한마디면 점수 up.
 - 물은 셀프인 곳이 많아요.
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="밥, 찌개, 반찬이 놓인 한국식 밥상" loading="lazy" /><figcaption>밥, 찌개, 반찬이 놓인 한국식 밥상. 일러스트: KChingu</figcaption></figure>
+
 ## 술자리
 - **남에게 따라 주고**, 어른이 따라 주면 **두 손으로** 받기.
 - 어른 앞에선 **고개를 살짝 돌려** 마시기.

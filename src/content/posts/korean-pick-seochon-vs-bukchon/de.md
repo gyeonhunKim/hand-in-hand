@@ -37,6 +37,8 @@ Wegen der Fotos: Reihen von hanok-Ziegeldächern, dahinter die Türme von Seoul.
 - **Station Gyeongbokgung** (경복궁역), **Linie 3**, **Ausgang 2** (oder 3): Du stehst direkt an der Jahamun-ro, der Hauptstraße von Seochon.
 - Hoch ins obere Viertel: mit dem grünen Dorfbus **Jongno 09** (종로09) von der Station zum **Suseong-dong-Tal**, oder du gehst etwa 20 Minuten zu Fuß.
 
+<figure class="photo"><img src="/photos/kto-bukchon-roofs.webp" alt="Bukchon Hanok Village" loading="lazy" /><figcaption>Bukchon Hanok Village. Foto: Korea Tourism Organization / 김창수 (KOGL Typ 1)</figcaption></figure>
+
 ## Ein Tagesplan
 1. **Vormittag:** Gyeongbokgung (dienstags geschlossen; im hanbok kostenlos) und die Wachablösung am Gwanghwamun-Tor (meist um 10:00 und 14:00 Uhr). 👉 [Seoul-Paläste im Überblick](/de/posts/seoul-palaces-guide/) · [hanbok-Guide](/de/posts/hanbok-guide/)
 2. **Mittagessen:** Verlass den Palast auf der Westseite und geh zum **Tongin-Markt** für die Münz-Lunchbox, oder stell dich in der Nähe der Station für **samgyetang** an.

@@ -46,6 +46,8 @@ words: ["naega-naelge", "myeot-sal", "deochipei", "hyeong"]
 
 ---
 
+<figure class="photo"><img src="/photos/kc-prague-beer-flight.webp" alt="A beer flight in Prague" loading="lazy" /><figcaption>A beer flight in Prague. 写真: KChingu</figcaption></figure>
+
 ## シーン3:レジ前の攻防
 
 *(会計の時間です。)*

@@ -27,6 +27,8 @@ sources:
 
 **이삭토스트** (*Isaac Toast*) ist eine koreanische Toast-Kette: Buttertoast, auf der Grillplatte geröstet, mit Ei, Schinken, Käse, Kohl und einer **süßen Soße**, durch die es ganz anders schmeckt als ein westliches Sandwich. Es ist ein Frühstücksklassiker für Koreaner und eines der ersten Dinge, für die viele Touristen in Myeongdong Schlange stehen.
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. Illustration: KChingu</figcaption></figure>
+
 ## So bestellst du bei Isaac Toast
 
 Viele Filialen haben einen **Kiosk** (manche auch auf Englisch); sonst zeigst du einfach darauf und sagst den Namen.

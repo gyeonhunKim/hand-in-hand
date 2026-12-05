@@ -36,6 +36,8 @@ For Koreans, "hot spring" means a bathhouse. A Budapest bath is closer to **outd
 3. Move between pools of different temperatures, **20–30 minutes at a time**, and drink water.
 4. Prices depend on day, time and locker vs cabin. **Check the official site**; booking online is easiest.
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Illustration: KChingu</figcaption></figure>
+
 ## Local tips
 - **Széchenyi on a winter evening** is the best: freezing air, steaming water.
 - Weekend afternoons are busy; **weekday mornings** are calm.

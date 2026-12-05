@@ -31,6 +31,8 @@ Ein weiches, leicht süßes Brötchen mit einem ganzen Ei obendrauf gebacken. Fr
 
 Spieße, die in Brühe köcheln. Nimm dir einen Spieß, bezahle am Ende pro Spieß und **trink die Brühe kostenlos** aus einem Pappbecher.
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. Illustration: KChingu</figcaption></figure>
+
 ## 6. Hoppang (호빵): gedämpfte Teigtaschen
 
 Den ganzen Winter über warm in den **Dampfgarern der Convenience Stores** erhältlich: mit roter Bohne, Pizza, Gemüse und mehr. [Guide zu koreanischen Convenience Stores](/de/posts/top5-korean-convenience-store/)

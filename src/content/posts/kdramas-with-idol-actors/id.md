@@ -27,6 +27,8 @@ IU adalah salah satu penyanyi solo terbesar di Korea, dan di sini dia membuktika
 
 Dua legenda idol dalam komedi romantis hotel mewah: pewaris hotel yang dingin dan karyawan yang tak pernah berhenti tersenyum. Penuh **설렘** (*seollem*, perasaan berdebar-debar). Hit besar di seluruh dunia.
 
+<figure class="photo"><img src="/photos/art-film-reel.webp" alt="Drama time" loading="lazy" /><figcaption>Drama time. Ilustrasi: KChingu</figcaption></figure>
+
 ## <span class="num">3</span> True Beauty (여신강림, 2020–21)
 
 **Pemeran:** Cha Eun-woo (ASTRO)

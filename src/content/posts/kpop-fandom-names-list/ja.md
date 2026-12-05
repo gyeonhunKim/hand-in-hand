@@ -58,6 +58,8 @@ K-POPのグループには必ず**ファンダム名**（팬덤명、ペンド�
 
 ファンダム名は各グループの事務所が発表します。追加・変更されることもあるので、気になるときは公式チャンネルで確認を。
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="Hearts" loading="lazy" /><figcaption>Hearts. イラスト: KChingu</figcaption></figure>
+
 ## 一緒に覚えたいファン用語
 
 - **최애**（チェエ）: いちばんの推し · **입덕**（イプトク）: ファンになること · **덕질**（トクチル）: 推し活

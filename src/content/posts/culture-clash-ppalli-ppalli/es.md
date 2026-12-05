@@ -32,6 +32,8 @@ pubDate: 2026-12-12T05:20:00Z
 
 ---
 
+<figure class="photo"><img src="/photos/kc-rome-lime-bike.webp" alt="A shared bike in Rome" loading="lazy" /><figcaption>A shared bike in Rome. Foto: KChingu</figcaption></figure>
+
 ## Escena 3: El delivery
 
 **Julien:** En Corea, ¿de verdad se puede pedir comida a las 2 de la madrugada?

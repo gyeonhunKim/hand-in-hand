@@ -46,6 +46,8 @@ thumb: "안녕하세요 · 수고하셨습니다"
 - **감사합니다!** 支払いのときや店を出るときに言われます。こちらも**감사합니다**、または**수고하세요**で返しましょう。
 - 👉 レストラン編はこちら:[韓国のレストランで使えるフレーズ トップ5](/ja/posts/top5-korean-restaurant-phrases/) · ホテル編:[ホテルで使える韓国語フレーズ](/ja/posts/korean-phrases-for-hotels/)
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. イラスト: KChingu</figcaption></figure>
+
 ## お辞儀
 안녕하세요には、**軽いうなずきや会釈**を添えます。特に年上の人には忘れずに。深いお辞儀は改まった場面で行います。完璧でなくても大丈夫。笑顔とうなずきだけで十分、礼儀正しく見えます。
 

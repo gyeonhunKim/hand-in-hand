@@ -26,6 +26,8 @@ Die einfachste koreanische Vokabelliste? **Songtitel.** Du hörst sie sowieso hu
 **신호등 = Ampel.** Es geht darum, Anfang zwanzig zu sein und nicht zu wissen, ob man stehen bleiben oder losgehen soll. Auch ein superpraktisches Wort, wenn du nach dem Weg fragst oder ihn erklärst.
 👉 [Auf YouTube finden](https://www.youtube.com/results?search_query=%EC%9D%B4%EB%AC%B4%EC%A7%84+%EC%8B%A0%ED%98%B8%EB%93%B1)
 
+<figure class="photo"><img src="/photos/art-music-stage.webp" alt="A music show stage" loading="lazy" /><figcaption>A music show stage. Illustration: KChingu</figcaption></figure>
+
 ## <span class="num">4</span> DAY6: 한 페이지가 될 수 있게 (han peijiga doel su itge), "Time of Our Life" (2019)
 
 **페이지 = Seite, 한 = ein/eins.** "Damit wir eine Seite (der Geschichte des anderen) werden können". Fun Fact: Dieser Song ist Jahre nach der Veröffentlichung wieder in den koreanischen Charts nach oben geklettert.

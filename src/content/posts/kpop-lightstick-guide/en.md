@@ -35,6 +35,8 @@ Most names end in **봉** (*bong*, stick). Designs change with new versions (Ver
 
 **Do it a day or two before**, update the firmware at home, and bring **fresh batteries**: the venue is crowded and pairing on site can be slow. Outside concerts, **self mode** lets you pick colours yourself.
 
+<figure class="photo"><img src="/photos/art-music-stage.webp" alt="A music show stage" loading="lazy" /><figcaption>A music show stage. Illustration: KChingu</figcaption></figure>
+
 ## Where to buy
 - **Official stores** (agency shops, Weverse Shop and other official online stores), **concert MD booths**, and K-pop stores in Seoul. 👉 [K-pop merch shopping guide](/posts/kpop-merch-shopping-guide/)
 - **Avoid fakes**: very cheap listings, missing app support, odd logos. A fake may not sync.

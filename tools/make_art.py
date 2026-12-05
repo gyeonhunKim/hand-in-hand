@@ -338,9 +338,107 @@ def snack_table():
     save(im, 'art-snack-table')
 
 
+def study_desk():
+    """Top-down study desk: open notebook with neat lines, pencil, mug, phone, sticky notes (no text)."""
+    im = grad((236, 228, 214), (224, 212, 194)); d = ImageDraw.Draw(im)
+    d.rounded_rectangle([250, 150, 950, 650], radius=14, fill=(255, 255, 255)); d.line([(600, 150), (600, 650)], fill=(220, 214, 206), width=4)
+    for y in range(220, 620, 40):
+        d.line([(290, y), (570, y)], fill=(200, 210, 230), width=2); d.line([(630, y), (910, y)], fill=(200, 210, 230), width=2)
+    for i, y in enumerate(range(212, 600, 80)):   # little "letters" as simple strokes
+        for k in range(5):
+            x = 300 + k * 50; d.line([(x, y), (x + 26, y)], fill=(60, 60, 80), width=5); d.line([(x + 13, y), (x + 13, y + 24)], fill=(60, 60, 80), width=5)
+    d.ellipse([660, 300, 760, 400], outline=(230, 80, 90), width=8); d.rectangle([800, 300, 880, 400], outline=(60, 130, 220), width=8)
+    d.polygon([(700, 560), (1000, 430), (1010, 450), (710, 580)], fill=(255, 200, 60)); d.polygon([(700, 560), (710, 580), (680, 585)], fill=(240, 200, 160))
+    d.ellipse([1000, 120, 1150, 270], fill=(250, 250, 250)); d.ellipse([1020, 140, 1130, 250], fill=(140, 90, 60)); d.rounded_rectangle([1130, 170, 1170, 220], radius=12, outline=(250, 250, 250), width=10)
+    d.rounded_rectangle([60, 200, 180, 430], radius=18, fill=(40, 40, 50)); d.rounded_rectangle([70, 215, 170, 415], radius=10, fill=(120, 170, 255))
+    for x, y, c in [(70, 520, (255, 236, 120)), (120, 600, (255, 170, 200)), (980, 520, (170, 230, 190))]:
+        d.rectangle([x, y, x + 110, y + 110], fill=c)
+    save(im, 'art-study-desk')
+
+
+def speech_bubbles():
+    """Colourful chat bubbles with typing dots (no text)."""
+    r = random.Random(41); im = grad((246, 240, 255), (232, 236, 252)); d = ImageDraw.Draw(im)
+    bubbles = [(90, 90, 560, 250, (255, 120, 160), 'l'), (640, 170, 1110, 330, (110, 160, 255), 'r'), (140, 370, 640, 520, (255, 196, 60), 'l'), (560, 560, 1100, 720, (120, 200, 150), 'r')]
+    for x0, y0, x1, y1, c, side in bubbles:
+        d.rounded_rectangle([x0 + 8, y0 + 10, x1 + 8, y1 + 10], radius=50, fill=(210, 206, 226))
+        d.rounded_rectangle([x0, y0, x1, y1], radius=50, fill=c)
+        tx = x0 + 40 if side == 'l' else x1 - 40
+        d.polygon([(tx - 20, y1 - 10), (tx + 20, y1 - 10), (tx - 30 if side == 'l' else tx + 30, y1 + 40)], fill=c)
+        for k in range(3):
+            cx = (x0 + x1) / 2 + (k - 1) * 60; cy = (y0 + y1) / 2
+            d.ellipse([cx - 18, cy - 18, cx + 18, cy + 18], fill=(255, 255, 255))
+    for i in range(14):
+        x, y = r.randint(40, 1160), r.randint(20, 780); d.text((x, y), '♥', fill=(255, 150, 190))
+    save(im, 'art-speech-bubbles')
+
+
+def skincare_shelf():
+    """Pastel skincare bottles, jars and tubes on a shelf (no brands, no text)."""
+    im = grad((252, 238, 240), (240, 226, 236)); d = ImageDraw.Draw(im)
+    d.rectangle([0, 600, W, 640], fill=(255, 255, 255)); d.rectangle([0, 640, W, 660], fill=(226, 210, 220))
+    items = [(120, 'bottle', (255, 200, 210)), (270, 'jar', (220, 236, 255)), (420, 'tube', (255, 236, 200)), (560, 'bottle', (210, 240, 220)), (720, 'dropper', (240, 220, 255)), (870, 'jar', (255, 220, 200)), (1010, 'tube', (220, 230, 250))]
+    for x, kind, c in items:
+        if kind == 'bottle':
+            d.rounded_rectangle([x, 330, x + 110, 600], radius=26, fill=c); d.rectangle([x + 35, 270, x + 75, 335], fill=(250, 250, 250)); d.rectangle([x + 30, 250, x + 80, 275], fill=(200, 190, 200))
+        elif kind == 'jar':
+            d.rounded_rectangle([x - 10, 470, x + 130, 600], radius=22, fill=c); d.rounded_rectangle([x - 16, 440, x + 136, 480], radius=14, fill=(250, 250, 250))
+        elif kind == 'tube':
+            d.polygon([(x + 10, 300), (x + 100, 300), (x + 90, 560), (x + 20, 560)], fill=c); d.rounded_rectangle([x + 22, 555, x + 88, 600], radius=8, fill=(250, 250, 250))
+        else:
+            d.rounded_rectangle([x, 380, x + 100, 600], radius=20, fill=c); d.rectangle([x + 38, 320, x + 62, 385], fill=(250, 250, 250)); d.ellipse([x + 28, 270, x + 72, 330], fill=(60, 60, 70))
+        d.rounded_rectangle([x + 20, 470 if kind != 'jar' else 510, x + 90, 500 if kind != 'jar' else 530], radius=6, fill=(255, 255, 255))
+    for i in range(30):
+        r = random.Random(i); x, y = r.randint(0, W), r.randint(0, 240); d.ellipse([x, y, x + 8, y + 8], fill=(255, 255, 255))
+    save(im, 'art-skincare-shelf')
+
+
+def subway_map():
+    """A simple subway-map style network: coloured lines and white station dots (not a real map)."""
+    im = Image.new('RGB', (W, H), (248, 248, 250)); d = ImageDraw.Draw(im)
+    lines = [((60, 400), (380, 400), (520, 260), (900, 260), (1140, 260), (60, 30, 230)), ((200, 80), (200, 300), (420, 520), (800, 520), (1000, 720), (40, 170, 90)),
+             ((80, 700), (360, 700), (600, 460), (600, 120), (1100, 120), (240, 120, 40)), ((700, 760), (700, 600), (1000, 400), (1140, 400), (1140, 400), (230, 60, 140))]
+    for *pts, c in lines: d.line(pts, fill=c, width=18, joint='curve')
+    for *pts, c in lines:
+        for (x, y) in pts: d.ellipse([x - 16, y - 16, x + 16, y + 16], fill=(255, 255, 255), outline=(40, 40, 50), width=5)
+    for x, y in [(520, 260), (600, 460), (420, 520), (900, 260)]: d.ellipse([x - 24, y - 24, x + 24, y + 24], fill=(255, 255, 255), outline=(40, 40, 50), width=7)
+    save(im, 'art-subway-map')
+
+
+def suitcase_trip():
+    """Trip-planning flat lay: suitcase, passport, boarding pass, camera, map (no text)."""
+    im = grad((210, 232, 246), (190, 216, 236)); d = ImageDraw.Draw(im)
+    d.rounded_rectangle([110, 180, 530, 700], radius=40, fill=(250, 110, 90)); d.rounded_rectangle([250, 120, 390, 190], radius=20, outline=(60, 60, 70), width=14)
+    for x in (200, 440): d.rectangle([x - 8, 200, x + 8, 680], fill=(220, 80, 70))
+    d.rounded_rectangle([600, 160, 820, 460], radius=16, fill=(40, 70, 140)); d.ellipse([665, 250, 755, 340], outline=(230, 200, 120), width=6)
+    d.rounded_rectangle([860, 170, 1140, 300], radius=12, fill=(255, 255, 255)); d.line([(1050, 180), (1050, 290)], fill=(200, 200, 210), width=3)
+    for y in (205, 235, 265): d.line([(885, y), (1020, y)], fill=(170, 180, 200), width=8)
+    d.rounded_rectangle([620, 520, 900, 700], radius=24, fill=(50, 50, 60)); d.ellipse([700, 560, 820, 680], fill=(90, 90, 110)); d.ellipse([730, 590, 790, 650], fill=(150, 200, 240))
+    d.polygon([(940, 380), (1150, 350), (1170, 700), (960, 730)], fill=(250, 244, 220))
+    d.line([(960, 450), (1060, 520), (1100, 620), (1160, 640)], fill=(240, 120, 100), width=6); d.ellipse([1050, 510, 1074, 534], fill=(240, 120, 100))
+    save(im, 'art-suitcase-trip')
+
+
+def korean_table():
+    """Korean meal from above: rice, soup, side dishes (banchan), spoon and chopsticks."""
+    im = grad((150, 104, 72), (128, 88, 60)); d = ImageDraw.Draw(im)
+    for y in range(0, H, 90): d.line([(0, y), (W, y + 20)], fill=(140, 96, 66), width=3)
+    d.ellipse([260, 430, 520, 690], fill=(250, 250, 250)); d.ellipse([285, 455, 495, 665], fill=(255, 255, 250))       # rice
+    for i in range(60):
+        r = random.Random(i); x, y = r.randint(310, 470), r.randint(480, 640); d.ellipse([x, y, x + 10, y + 6], fill=(240, 240, 232))
+    d.ellipse([580, 420, 880, 720], fill=(60, 60, 64)); d.ellipse([605, 445, 855, 695], fill=(214, 70, 40))              # stew
+    for x, y in [(680, 520), (760, 600), (720, 640), (800, 520)]: d.rectangle([x, y, x + 34, y + 34], fill=(250, 246, 230))
+    dishes = [(160, 130, (220, 60, 40)), (400, 110, (90, 160, 70)), (640, 120, (250, 200, 80)), (880, 140, (150, 90, 60)), (1000, 380, (230, 120, 60))]
+    for x, y, c in dishes:
+        d.ellipse([x, y, x + 180, y + 180], fill=(250, 250, 250)); d.ellipse([x + 40, y + 40, x + 140, y + 140], fill=c)
+    d.rounded_rectangle([960, 600, 990, 790], radius=10, fill=(200, 200, 210)); d.ellipse([940, 560, 1010, 640], fill=(200, 200, 210))
+    d.line([(1050, 560), (1080, 790)], fill=(200, 200, 210), width=10); d.line([(1080, 555), (1110, 790)], fill=(200, 200, 210), width=10)
+    save(im, 'art-korean-table')
+
+
 if __name__ == '__main__':
     for fn in (lightstick_ocean, music_stage, seoul_rooftop, convenience_store, han_river, noraebang, photocards, rain_umbrella,
-               confetti_stage, album_stack, hearts, calendar, dance_floor, talk_show, film_reel, snack_shelf, snack_table): fn()
+               confetti_stage, album_stack, hearts, calendar, dance_floor, talk_show, film_reel, snack_shelf, snack_table, study_desk, speech_bubbles, skincare_shelf, subway_map, suitcase_trip, korean_table): fn()
     tickets('art-tickets-blue', (16, 24, 60), (30, 50, 110), (120, 170, 255), 21)
     tickets('art-tickets-orange', (60, 24, 16), (110, 50, 30), (255, 170, 90), 22)
     tickets('art-tickets-green', (14, 50, 40), (30, 96, 80), (130, 230, 180), 23)

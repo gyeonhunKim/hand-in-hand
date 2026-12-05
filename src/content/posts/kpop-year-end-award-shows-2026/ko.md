@@ -47,6 +47,8 @@ sources:
 - **SBS 가요대전**은 30주년, 킨텍스에서 **크리스마스 이틀** 개최는 처음(스포츠경향).
 - **골든디스크**는 **베트남 첫 개최**(코리아중앙데일리).
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="콘서트장의 응원봉 물결" loading="lazy" /><figcaption>콘서트장의 응원봉 물결. 일러스트: KChingu</figcaption></figure>
+
 ## 2026 대상 수상자
 
 **MMA2026** (멜론뮤직어워드, 11월 14–15일, 고척스카이돔)

@@ -23,6 +23,8 @@ pubDate: 2026-12-22T05:00:00Z
 
 ## 韓国人からのワンポイント
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. イラスト: KChingu</figcaption></figure>
+
 밤티と럭키비키の詳しい背景を知りたいですか?[韓国語スラングTOP5](/ja/posts/top5-korean-slang-2026/)と[恋愛スラング](/ja/posts/top5-korean-dating-slang/)の記事をぜひ読んでみてください。**갓생**(*gatsaeng*、「神生活」)は、6時に起きて、運動して、読書をするような、超充実した健康的な生活を送ることを意味します。
 
 <div class="kcorner">

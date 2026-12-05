@@ -22,6 +22,8 @@ pubDate: 2026-12-03T12:20:00Z
 > **A:** 인천… ㅠㅠ
 > **B:** ㄷㄷ
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="말풍선" loading="lazy" /><figcaption>말풍선. 일러스트: KChingu</figcaption></figure>
+
 ## 나머지
 
 | 표기 | 원래 말 | 뜻 |

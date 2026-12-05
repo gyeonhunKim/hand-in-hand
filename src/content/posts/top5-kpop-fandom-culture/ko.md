@@ -24,6 +24,8 @@ K-pop 팬덤은 음악만 듣는 게 아니라 하나의 문화예요. 해외 �
 
 멤버 이름을 정확한 박자에 외치는 공식 구호. 컴백이나 투어 전에 소속사가 가이드 영상을 올려요. 잘하면 노래보다 커요. 음악방송 현장에서도 들을 수 있어요. → [외국인 팬을 위한 콘서트 가이드](/ko/posts/kpop-concert-etiquette-fanchant/)
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="하트" loading="lazy" /><figcaption>하트. 일러스트: KChingu</figcaption></figure>
+
 ## <span class="num">4</span> 포카
 
 앨범 속 랜덤 포토카드. 최애가 안 나오면 **교환**이나 **양도**. 슬리브, 탑로더, 바인더로 보관하고, 포토카드 홀더를 꾸미는 **폴꾸**도 하나의 취미예요. 온라인 거래는 사기도 있으니 후기 확인 필수.

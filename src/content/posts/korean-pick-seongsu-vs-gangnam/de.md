@@ -38,6 +38,8 @@ Der Song hat den Namen weltberühmt gemacht, deshalb erwarten die Leute etwas Be
 - **Seoul Forest Station** (Suin-Bundang-Linie) für den Park, SM und die Café-Seite am Seoul Forest.
 - Die beiden Stationen liegen zu Fuß 15–20 Minuten auseinander, und dieser Spaziergang *ist* das Viertel.
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Illustration: KChingu</figcaption></figure>
+
 ## Ein Plan für einen Tag
 1. **11 Uhr:** Seoul Forest Station → Spaziergang im **Seoul Forest** → KWANGYA, wenn du Fan bist.
 2. **Mittagessen** auf der Seite des Seoul Forest.

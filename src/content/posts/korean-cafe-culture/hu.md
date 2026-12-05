@@ -28,6 +28,8 @@ Koreában a világ egyik legsűrűbb kávézóhálózata található, és ezek n
 - **Tematikus kávézók:** társasjáték-, állat-, karakter- és fotókávézók.
 - **Születésnapi kávézók (생일카페):** a rajongók egy idol születésnapjára kibérelnek egy kávézót fotókkal, molinókkal és ingyenes pohártartó papírhüvelyekkel. [K-pop születésnapi kávézók](/learn/saengil-cafe/)
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. Illusztráció: KChingu</figcaption></figure>
+
 ## Etikett
 
 1. Rendelj és fizess a pultnál; általában nincs asztali felszolgálás.

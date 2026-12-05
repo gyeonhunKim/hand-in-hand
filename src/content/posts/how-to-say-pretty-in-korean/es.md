@@ -31,6 +31,8 @@ Los leerás en todas las secciones de comentarios de ídolos: **예뻐**, **귀�
 - **미쳤다** (*mi-chyeot-da*): "una locura", jerga para "guau, increíble" ("비주얼 미쳤다" = el visual es una locura)
 - **존예 / 존잘**: jerga muy fuerte para "súper bonita / súper guapo". Evítala con gente que no conozcas bien.
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="Hearts" loading="lazy" /><figcaption>Hearts. Ilustración: KChingu</figcaption></figure>
+
 ## Ser educado
 
 Con una persona mayor o un desconocido, añade **-요**: **예뻐요**, **멋있어요**. Comentar el aspecto de desconocidos puede resultar muy personal, así que con personas mayores un cumplido más seguro es sobre su ropa: **옷이 예뻐요** ("Tu ropa es bonita").

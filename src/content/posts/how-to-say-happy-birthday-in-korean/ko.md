@@ -30,6 +30,8 @@ words: [saengil, miyeokguk, saengil-cafe, myeot-sal]
 
 친구끼리는 '생일 축하해'로 부르고 박수로 끝나요. 케이크와 초는 기본이고, 생일 아침에 **미역국**을 먹는 집이 많아요.
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="하트" loading="lazy" /><figcaption>하트. 일러스트: KChingu</figcaption></figure>
+
 ## 카드·댓글 문구
 
 - **생일 축하해! 행복한 하루 보내!**

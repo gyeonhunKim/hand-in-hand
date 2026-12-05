@@ -41,6 +41,8 @@ sources:
 
 ⚠️ 친구끼리만! 상사나 어른한테 하면 큰일 나요. 그럴 땐 **감사합니다**.
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="말풍선" loading="lazy" /><figcaption>말풍선. 일러스트: KChingu</figcaption></figure>
+
 ## <span class="num">4</span> 킹받네: 엄청 열받네 (웃으면서)
 
 **킹(King)** + **열받다**. 짜증이 왕 레벨인데, 진짜 화난 게 아니라 웃으면서 하는 말이에요. 친구가 놀릴 때, 게임이 결정적인 순간에 렉 걸릴 때.

@@ -20,6 +20,8 @@ K-ドラマは社内恋愛が大好きですが、韓国の会社員には独自
 
 칼퇴の反対です。夜遅くまで会社に残ること。韓国の職場文化は変わってきていますが、この言葉は今もしっかり現役です。
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. イラスト: KChingu</figcaption></figure>
+
 ## <span class="num">3</span> 회식 (hoesik):チームの食事会
 
 チームでの食事会で、韓国式焼肉のことがよくあります。その後、**2차**(*icha*、二次会:お酒)や**3차**(*samcha*、三次会:カラオケ)に続くこともあります。最近は若い人を中心に、短めの회식を好む人が増えています。

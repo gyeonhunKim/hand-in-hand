@@ -43,6 +43,8 @@ words: [jamkkanman, gwaenchana]
 | 죄송한데, 사진 좀 찍어 주실 수 있어요? | すみません、写真を撮っていただけますか？ |
 | 죄송한데, 이거 어디예요? | すみません、ここはどこですか？（地図を見せながら） |
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. イラスト: KChingu</figcaption></figure>
+
 ## 韓国人の返事
 - **괜찮아요**（*gwaenchanayo*）＝「大丈夫ですよ」。いちばんよくある返事です。
 - **아니에요**＝「いえいえ、大丈夫です」。

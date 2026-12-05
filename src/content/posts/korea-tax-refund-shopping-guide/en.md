@@ -35,6 +35,8 @@ For other Tax Free stores, the shop gives you a **receipt / refund slip**. Then:
 
 Keep your purchases **unused and with you** in case customs wants to see them.
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Illustration: KChingu</figcaption></figure>
+
 ## Tips
 
 - **Minimum ₩15,000 per receipt** (VisitKorea), so buy together in one store rather than in many small receipts.

@@ -58,6 +58,8 @@ Korean dish names are like Lego: **ingredient + cooking method**. 🍲 Learn abo
 | 칼국수 | knife-cut noodles in broth |
 | 라면 | instant ramyeon |
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. Illustration: KChingu</figcaption></figure>
+
 ## Decode real dishes
 - **김치찌개** = kimchi + stew → kimchi stew.
 - **제육볶음** = pork + stir-fried → spicy stir-fried pork, a lunch classic.

@@ -51,6 +51,8 @@ The **tiger** (호랑이) is Korea's favourite animal: it was the mascot of the 
 | 개구리 | gaeguri | frog |
 | 나비 | nabi | butterfly |
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Illustration: KChingu</figcaption></figure>
+
 ## Animal sounds in Korean
 
 | Animal | Korean sound | Romanisation |

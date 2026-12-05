@@ -38,6 +38,8 @@ Why? Because in Korea your Suneung score largely decides which university you ge
 
 The government has said it will overhaul cheating measures for national exams. The details are not out yet, so **we will update this when they are**.
 
+<figure class="photo"><img src="/photos/art-calendar.webp" alt="A calendar" loading="lazy" /><figcaption>A calendar. Illustration: KChingu</figcaption></figure>
+
 ## A new Suneung from next year
 
 This year's exam was the **last one in the current format** (common plus elective subjects). From the **2028 admissions cycle (the exam in November 2027)**:

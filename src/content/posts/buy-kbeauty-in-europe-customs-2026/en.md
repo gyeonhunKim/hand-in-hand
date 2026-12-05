@@ -23,6 +23,8 @@ Ordering K-beauty straight from Korea got a little more expensive in 2026. Here'
 - The final classification and duty are decided by **your country's customs**.
 - **France** also has a **small parcel tax** (since 1 March 2026), charged to the recipient with VAT.
 
+<figure class="photo"><img src="/photos/art-skincare-shelf.webp" alt="Skincare on a shelf" loading="lazy" /><figcaption>Skincare on a shelf. Illustration: KChingu</figcaption></figure>
+
 ## How to avoid surprises
 
 1. **Check the total at checkout**: product prices on Olive Young Global don't include duties or taxes.

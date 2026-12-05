@@ -37,6 +37,8 @@ El anuncio de la agencia siempre indica el **socio oficial de venta de entradas*
 
 La mayoría de los grupos grandes ofrecen a los **miembros del fan club** (membresía de pago) una venta anticipada. Hay menos gente y mejores asientos. A menudo hay que comprar la membresía **antes de una fecha límite** indicada en el aviso.
 
+<figure class="photo"><img src="/photos/art-music-stage.webp" alt="A music show stage" loading="lazy" /><figcaption>A music show stage. Ilustración: KChingu</figcaption></figure>
+
 ## Paso 4: Consejos para el día de la venta
 
 - Convierte con cuidado la hora a tu zona horaria: KST es UTC+9.

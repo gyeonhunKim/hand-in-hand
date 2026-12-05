@@ -31,6 +31,8 @@ Früher bekamen Geschwister und Cousins oft eine gemeinsame **Generationssilbe**
 ## Beliebte Namen im Moment
 Namen kommen und gehen mit der Mode. Bei den neueren Babys begegnest du oft Jungen namens **서준, 하준, 도윤** und Mädchen namens **서아, 하윤, 지안**. Ältere Generationen heißen zum Beispiel **영희** und **철수**, das „Jane und John“ aus alten koreanischen Lehrbüchern.
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Illustration: KChingu</figcaption></figure>
+
 ## Wie du Leute ansprichst
 - **Voller Name + 씨** (*-ssi*): **김민준 씨**, oder Vorname + 씨 (**민준 씨**), sobald ihr euch besser kennt. Niemals nur **Familienname + 씨** (**김 씨**); das klingt unhöflich.
 - **Titel** übernehmen das meiste: **선생님** (Lehrer, für viele Erwachsene auch eine höfliche Anrede), **사장님** (Chef, Ladenbesitzer), **팀장님** (Teamleiter). Koreaner sagen oft „Kim 팀장님“ statt eines Namens.

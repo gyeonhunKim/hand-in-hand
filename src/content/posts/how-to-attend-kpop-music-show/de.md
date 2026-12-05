@@ -38,6 +38,8 @@ Der Großteil des Publikums bei einem Auftritt einer Gruppe besteht aus **offizi
 ## Weg 2: Offizielle Publikumsanmeldungen
 Sender nehmen auf ihren Websites manchmal **kostenlose Anmeldungen für öffentliches Publikum** an. Die Plätze sind rar, die Seiten meist auf Koreanisch, und manche verlangen eine koreanische Telefonnummer oder ID-Verifizierung, was es für Besucher schwierig macht. Behalte die offizielle Website und die Social-Media-Konten der Show im Blick und melde dich so früh an, wie es erlaubt ist.
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Illustration: KChingu</figcaption></figure>
+
 ## Weg 3: Kostenpflichtige Tourpakete
 Manche Reiseplattformen verkaufen **Musikshow-Pakete** mit garantiertem oder organisiertem Eintritt für ausländische Besucher. Sie kosten Geld, und das Line-up ist nicht zugesichert: Du siehst, wer in dieser Woche auftritt. Prüfe vor der Buchung die Altersregeln, was enthalten ist und aktuelle Bewertungen.
 

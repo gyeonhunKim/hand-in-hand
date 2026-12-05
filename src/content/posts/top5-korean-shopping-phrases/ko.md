@@ -22,6 +22,8 @@ updatedDate: 2026-12-05T11:50:00Z
 ## <span class="num">4</span> 카드 돼요?
 카드 결제가 되는지. 한국은 거의 다 되지만, 작은 노점은 현금을 좋아할 수 있어요.
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="여행 준비" loading="lazy" /><figcaption>여행 준비. 일러스트: KChingu</figcaption></figure>
+
 ## <span class="num">5</span> 봉투 주세요
 봉투 달라는 말. 한국은 쇼핑백이 유료인 경우가 많아요.
 

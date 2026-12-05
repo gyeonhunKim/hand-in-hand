@@ -44,6 +44,8 @@ Indulás előtt nézd meg az előrejelzést: [Koreai Meteorológiai Hivatal](htt
 - **Hanbokban menj a palotákba:** hanbokkal ingyenes a belépés. 👉 [Hanbok-útmutató](/hu/posts/hanbok-guide/)
 - Tudd meg, mit csinálnak a családok: 👉 [A Szollal bemutatása](/hu/posts/seollal-korean-lunar-new-year/) · [Hogyan mondd koreaiul: boldog új évet](/hu/posts/how-to-say-happy-new-year-in-korean/)
 
+<figure class="photo"><img src="/photos/art-calendar.webp" alt="A calendar" loading="lazy" /><figcaption>A calendar. Illusztráció: KChingu</figcaption></figure>
+
 ## Programok februárban
 
 - **Jeongwol Daeboreum (2027. február 21.):** a holdnaptári év első telihold napja. Az emberek diót törnek (*bureom*, állítólag erős marad tőle a fogad), ötfélemagos rizst esznek, néhány helyen holdnéző és népi rendezvényeket tartanak. Nézd meg a helyi programokat.

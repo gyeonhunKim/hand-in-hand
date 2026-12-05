@@ -25,6 +25,8 @@ Wer ist wer in einer koreanischen Familie. Speichere dir die Übersicht, teile s
 
 Der knifflige Teil: **Die Bezeichnungen für ältere Geschwister hängen von deinem eigenen Geschlecht ab**. Ein Mädchen nennt ihren älteren Bruder **오빠**, ein Junge nennt ihn **형**. Ein Mädchen nennt ihre ältere Schwester **언니**, ein Junge nennt sie **누나**. Jüngere Geschwister sind alle **동생**. Koreaner benutzen diese Wörter auch für enge Freunde, nicht nur für die Familie!
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Illustration: KChingu</figcaption></figure>
+
 ## Familienwörter außerhalb der Familie
 Koreaner nennen enge Freunde **언니, 오빠, 누나, 형**, und auch Fremde: Eine ältere Frau, die ein Restaurant führt, ist **이모** (*imo*, Tante), ein älterer Mann ist **삼촌** (*samchon*, Onkel). Ruf in einem kleinen Restaurant **이모, 여기요!**, und du klingst wie ein Einheimischer. 👉 [Oppa, Unnie und ssi erklärt](/de/posts/korean-honorifics-oppa-unnie-ssi/) · [Sätze im Restaurant](/de/posts/top5-korean-restaurant-phrases/)
 

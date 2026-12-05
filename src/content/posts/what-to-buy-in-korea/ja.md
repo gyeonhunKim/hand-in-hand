@@ -63,6 +63,8 @@ updatedDate: 2026-12-04T09:45:00Z
 
 ソウルで伝統的なギフトを探すなら**仁寺洞**です。韓紙、陶磁器、お茶、書道用の筆などが揃っていて、らせん状の工芸モール**サムジキル(Ssamziegil)**もあります。
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. イラスト: KChingu</figcaption></figure>
+
 ## K-POPファンへ
 - **アルバム**にはフォトカードが入っていて、韓国では**予約特典**のカードが付くことも多いです。👉 [フォトカード解説](/ja/posts/kpop-photocard-guide/)
 - **ポップアップストアのグッズ**と公式グッズ。👉 [K-POPグッズ購入ガイド](/ja/posts/kpop-merch-shopping-guide/)

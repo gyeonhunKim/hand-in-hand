@@ -20,6 +20,8 @@ K-drama suka sekali cerita romansa kantor, dan para pekerja kantoran Korea punya
 
 Kebalikan dari 칼퇴. Tetap di kantor sampai malam. Budaya kerja Korea sudah mulai berubah, tapi kata ini masih sangat hidup.
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Ilustrasi: KChingu</figcaption></figure>
+
 ## <span class="num">3</span> 회식 (hoesik): makan malam tim
 
 Makan malam bersama timmu, sering kali Korean BBQ. Lalu kadang lanjut ke **2차** (*icha*, ronde kedua: minum-minum) dan **3차** (*samcha*, ronde ketiga: karaoke). Banyak anak muda Korea sekarang lebih suka yang singkat.

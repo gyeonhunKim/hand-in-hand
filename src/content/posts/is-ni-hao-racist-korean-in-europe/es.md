@@ -39,6 +39,8 @@ Al principio, sinceramente, **me sentí mal y pensé: "Así que esto es lo que s
 
 Suponer que todos los asiáticos son chinos es **ignorancia**: molesta, pero a menudo se arregla con una frase. "Ching chang chong" y el gesto de ojos rasgados son **deliberados**.
 
+<figure class="photo"><img src="/photos/kc-rome-street-corner.webp" alt="A street corner in Rome" loading="lazy" /><figcaption>A street corner in Rome. Foto: KChingu</figcaption></figure>
+
 ## Cómo responder
 - **Primero, la seguridad.** ¿Un grupo, o gente que ha bebido? **No te enfrentes; aléjate.** Ganar la discusión no te aporta nada.
 - **Una sola persona, un niño o simple ignorancia:** una corrección breve. Con "Soy coreano." o "Eso no está bien." basta.

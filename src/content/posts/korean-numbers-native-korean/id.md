@@ -41,6 +41,8 @@ Bahasa Korea punya dua sistem angka. Yang ini, **native Korean**, dipakai orang 
 
 Selanjutnya tinggal ditambah: **11** = 열하나 · **25** = 스물다섯 · **38** = 서른여덟.
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Ilustrasi: KChingu</figcaption></figure>
+
 ## Yang berubah bentuk: 1, 2, 3, 4 dan 20
 Sebelum **kata bilangan** (seperti 개 untuk benda, 명 untuk orang, 살 untuk umur), lima angka ini menjadi lebih pendek:
 

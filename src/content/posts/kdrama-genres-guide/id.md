@@ -35,6 +35,8 @@ Raja, istana, hanbok, politik istana. Kebanyakan berlatar **dinasti Joseon** (13
 ## 장르물 (jangneu-mul): thriller, kriminal, balas dendam
 Di Korea, "genre show" berarti yang gelap: kriminal, balas dendam, misteri. Thriller Korea terkenal padat dan digarap dengan apik. **복수극** = drama balas dendam, seperti **The Glory** 👉 [ulasan](/title/the-glory/) · [lokasi syuting](/id/posts/the-glory-filming-locations/)
 
+<figure class="photo"><img src="/photos/art-film-reel.webp" alt="Drama time" loading="lazy" /><figcaption>Drama time. Ilustrasi: KChingu</figcaption></figure>
+
 ## 법정물, 오피스물: drama hukum dan kantor
 Pengacara, dokter (**메디컬**), kantor dan promosi jabatan, biasanya dengan kisah cinta di sampingnya. **Extraordinary Attorney Woo** adalah awal yang paling ramah 👉 [ulasan](/title/extraordinary-attorney-woo/)
 

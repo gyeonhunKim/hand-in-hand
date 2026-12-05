@@ -31,6 +31,8 @@ Antiguamente las familias daban a hermanos y primos una **sílaba de generación
 ## Nombres populares ahora
 Los nombres entran y salen de moda. Entre los bebés recientes verás a menudo niños llamados **서준, 하준, 도윤** y niñas llamadas **서아, 하윤, 지안**. Las generaciones mayores tienen nombres como **영희** y **철수**, los "Juan y María" de los antiguos libros de texto coreanos.
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Ilustración: KChingu</figcaption></figure>
+
 ## Cómo dirigirte a las personas
 - **Nombre completo + 씨** (*-ssi*): **김민준 씨**, o nombre de pila + 씨 (**민준 씨**) cuando ya se conocen. Nunca **apellido + 씨** solo (**김 씨**); suena grosero.
 - Los **títulos** hacen la mayor parte del trabajo: **선생님** (profesor/a, también una forma cortés para muchos adultos), **사장님** (jefe, dueño de un negocio), **팀장님** (líder de equipo). Los coreanos suelen decir "Kim 팀장님" en vez de un nombre.

@@ -28,6 +28,8 @@ words: ["sseom", "mildang", "mossol", "ikssip", "simkung"]
 
 > 나 모쏠이야, 연애 조언은 못 해.
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="하트" loading="lazy" /><figcaption>하트. 일러스트: KChingu</figcaption></figure>
+
 ## <span class="num">4</span> 읽씹 (ikssip): 읽고 씹기
 
 **읽다** + **씹다**(무시하다는 뜻의 속어). 카카오톡에서는 상대가 메시지를 읽으면 옆의 숫자 "1"이 사라져요. 1은 사라졌는데 답장이 없다면... 그게 읽씹이에요.

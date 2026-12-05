@@ -38,6 +38,8 @@ Dile a un amigo en el extranjero que en Corea hay un examen que deja los aviones
 
 El gobierno ha dicho que renovará las medidas contra las trampas en los exámenes nacionales. Los detalles aún no se conocen, así que **actualizaremos esto cuando se publiquen**.
 
+<figure class="photo"><img src="/photos/art-calendar.webp" alt="A calendar" loading="lazy" /><figcaption>A calendar. Ilustración: KChingu</figcaption></figure>
+
 ## Un nuevo Suneung desde el próximo año
 
 El examen de este año fue **el último con el formato actual** (materias comunes más optativas). A partir del **ciclo de admisión de 2028 (el examen de noviembre de 2027)**:

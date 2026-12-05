@@ -23,6 +23,8 @@ pubDate: 2026-12-18T05:00:00Z
 
 ## 韓国人からのひとことヒント
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. イラスト: KChingu</figcaption></figure>
+
 ご存じでしたか?韓国語の曜日は、月・太陽と五行(五つの元素)に由来しています。**월** 月、**화** 火、**수** 水、**목** 木、**금** 金属、**토** 土、**일** 太陽。韓国人はよく略して言います。**월화수목금** = 月曜日から金曜日。そして **불금**(「火の金曜日」)は、金曜の夜のことです!
 
 <div class="kcorner">

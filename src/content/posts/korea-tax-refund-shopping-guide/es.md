@@ -35,6 +35,8 @@ En las demás tiendas Tax Free, te dan un **recibo / comprobante de reembolso**.
 
 Lleva tus compras **sin usar y contigo** por si la aduana quiere verlas.
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Ilustración: KChingu</figcaption></figure>
+
 ## Consejos
 
 - **Mínimo de ₩15,000 por recibo** (VisitKorea), así que compra todo junto en una misma tienda en lugar de hacer muchos recibos pequeños.

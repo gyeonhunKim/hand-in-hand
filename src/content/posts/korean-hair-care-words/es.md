@@ -22,6 +22,8 @@ Los exfoliantes para el cuero cabelludo, los tónicos capilares y el scaling del
 - **레이어드컷**: corte en capas
 - **댄디컷** (*daendi-keot*): el clásico corte masculino de los K-dramas
 
+<figure class="photo"><img src="/photos/art-skincare-shelf.webp" alt="Skincare on a shelf" loading="lazy" /><figcaption>Skincare on a shelf. Ilustración: KChingu</figcaption></figure>
+
 ## Coreano para la peluquería
 | Coreano | Significado |
 |---|---|

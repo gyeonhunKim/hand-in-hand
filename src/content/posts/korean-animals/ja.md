@@ -25,6 +25,8 @@ pubDate: 2026-12-01T05:02:00Z
 
 **トラ**(호랑이)は韓国で一番人気の動物です。1988年と2018年のオリンピックのマスコットでした。それに、韓国語の動物の鳴き声は日本語とは違います。犬は**멍멍**(*meongmeong*)、猫は**야옹**(*yaong*)と鳴きます。
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. イラスト: KChingu</figcaption></figure>
+
 **このチャートの他の言語版:** [Español](/infographics/es/korean-animals.png) · [Português](/infographics/pt/korean-animals.png) · [Français](/infographics/fr/korean-animals.png) · [Deutsch](/infographics/de/korean-animals.png) · [Magyar](/infographics/hu/korean-animals.png) · [Bahasa Indonesia](/infographics/id/korean-animals.png)
 
 <div class="kcorner">

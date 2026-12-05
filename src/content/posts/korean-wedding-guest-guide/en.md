@@ -28,6 +28,8 @@ At the entrance there are desks for the **bride's side** (신부측) and **groom
 - **Don't wear white** or anything that looks like a bridal outfit.
 - Very flashy, revealing or all-black funeral-style outfits are best avoided.
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="Hearts" loading="lazy" /><figcaption>Hearts. Illustration: KChingu</figcaption></figure>
+
 ## 4. The ceremony
 
 Most weddings take place in **wedding halls** (웨딩홀) with back-to-back bookings, so the ceremony is short, often around **30 minutes**: entrance, vows, a speech, maybe a song from a friend (축가), bows to the parents. Some couples also hold a traditional **pyebaek** (폐백) with family afterwards.

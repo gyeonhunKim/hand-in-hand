@@ -42,6 +42,8 @@ Délkelet-Ázsia a K-pop egyik legnagyobb turnéhelyszíne, és idén télen kü
 ### 🇵🇭 Manila környéke
 - **BTS – ARIRANG:** 2027. március 13–14., Philippine Sports Stadium (Bulacan), az ázsiai szakasz utolsó állomása
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Illusztráció: KChingu</figcaption></figure>
+
 ## Gyors naptár
 
 | Mikor | Ki | Hol |

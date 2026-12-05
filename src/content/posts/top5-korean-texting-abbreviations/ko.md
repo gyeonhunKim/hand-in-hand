@@ -30,6 +30,8 @@ words: ["eungeung", "okei", "rieol", "gamsa", "yuyu"]
 
 **감사**에서 왔어요. 편한 사이에서만 써요. 윗사람이나 상사에게는 **감사합니다**를 끝까지 쳐 주세요.
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="말풍선" loading="lazy" /><figcaption>말풍선. 일러스트: KChingu</figcaption></figure>
+
 ## <span class="num">5</span> ㅠㅠ: 우는 표정
 
 단어가 아니라 얼굴이에요. 눈물이 줄줄 흐르는 두 눈. 슬플 때, 감동받았을 때, 기뻐서 울 때 다 써요. ㅠ가 많을수록 눈물도 많아요: **ㅠㅠㅠㅠ**. **ㅜㅜ**도 자주 보여요.

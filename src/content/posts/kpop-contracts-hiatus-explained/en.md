@@ -35,6 +35,8 @@ When a contract ends, the member and the agency can **renew** (재계약, jaegye
 
 A **hiatus** just means an artist **pauses activities** for a while. The reasons agencies give are short, like rest, school, or military service, and sometimes there's no reason at all. That's their right. The kindest thing fans can do is **not guess**: speculation spreads fast and can hurt real people.
 
+<figure class="photo"><img src="/photos/art-confetti-stage.webp" alt="Confetti on stage" loading="lazy" /><figcaption>Confetti on stage. Illustration: KChingu</figcaption></figure>
+
 ## "Contract dispute": what the legal words mean
 
 Sometimes an artist and an agency disagree about a contract. You may see these words in Korean news:

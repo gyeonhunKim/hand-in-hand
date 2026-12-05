@@ -36,6 +36,8 @@ Eine Burg auf dem Berg mit Blick auf das **Donauknie**, wo der Fluss scharf abbi
 ## 3. Esztergom
 Die größte **Basilika** Ungarns. Wenn du unterhalb davon über die Brücke gehst, bist du in der **Slowakei**. Kombiniere es mit Visegrád für einen ganzen Tag am Donauknie.
 
+<figure class="photo"><img src="/photos/kc-bratislava-cumil.webp" alt="The Čumil statue, Bratislava" loading="lazy" /><figcaption>The Čumil statue, Bratislava. Foto: KChingu</figcaption></figure>
+
 ## 4. Gödöllő
 Das Schloss, das Kaiserin **Sisi** liebte. Ein Halbtagesausflug mit der HÉV.
 

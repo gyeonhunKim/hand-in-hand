@@ -27,6 +27,8 @@ A koreaiak az asztalon hagyják a laptopjukat és a telefonjukat, hogy lefoglalj
 ## 6. "Hány éves vagy?" az első öt percben
 A kor határozza meg, **hogyan beszélnek egymással az emberek**: udvarias vagy közvetlen nyelvet használnak, és hogyan szólítják egymást (oppa, unnie…). Ez nem tolakodás, hanem praktikus dolog.
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Illusztráció: KChingu</figcaption></figure>
+
 ## 7. Összeillő páros öltözékek
 A párok néha **összeillő ruhát** viselnek (커플룩), és a páros gyűrű is nagyon gyakori. Koreában romantikus, néhány európainak kicsit sok. 😄
 

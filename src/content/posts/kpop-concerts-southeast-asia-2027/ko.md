@@ -42,6 +42,8 @@ sources:
 ### 🇵🇭 마닐라 근교
 - **BTS ARIRANG:** 2027년 3월 13\~14일, 필리핀 스포츠 스타디움(불라칸). 아시아 투어 마지막 공연
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="콘서트장의 응원봉 물결" loading="lazy" /><figcaption>콘서트장의 응원봉 물결. 일러스트: KChingu</figcaption></figure>
+
 ## 한눈에 달력
 
 | 언제 | 누가 | 어디서 |

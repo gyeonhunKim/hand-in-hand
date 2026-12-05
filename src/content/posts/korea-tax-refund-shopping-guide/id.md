@@ -35,6 +35,8 @@ Untuk toko Tax Free lainnya, toko akan memberimu **struk / slip refund**. Lalu:
 
 Simpan barang belanjaanmu **dalam keadaan belum dipakai dan tetap bersamamu**, kalau-kalau bea cukai ingin melihatnya.
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Ilustrasi: KChingu</figcaption></figure>
+
 ## Tips
 
 - **Minimum ₩15,000 per struk** (VisitKorea), jadi lebih baik belanja sekaligus di satu toko daripada banyak struk kecil.

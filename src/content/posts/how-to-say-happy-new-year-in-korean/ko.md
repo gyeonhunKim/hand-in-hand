@@ -25,6 +25,8 @@ words: [saehae-bok, tteokguk, haedoji, yeonmal]
 - **건강하세요** (어른께)
 - **새해에는 꽃길만 걸어요** (팬들이 자주 쓰는 말)
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="말풍선" loading="lazy" /><figcaption>말풍선. 일러스트: KChingu</figcaption></figure>
+
 ## 언제 말할까?
 
 **두 번!** 양력 **1월 1일**과 음력 **설날**(2027년은 2월 초). 설날엔 세배하며 이 인사를 하고 세뱃돈을 받기도 해요. 더 보기: [설날 정리](/ko/posts/seollal-korean-lunar-new-year/).

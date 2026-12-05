@@ -22,6 +22,8 @@ Sirve para cualquiera: un outfit chulo, un gran baile, una decisión valiente, u
 ## <span class="num">4</span> 귀여워요 (gwiyeowoyo): tierno, mono
 Para bebés, mascotas, idols o tu amigo haciendo aegyo 👉 [frases de aegyo](/es/posts/top5-korean-aegyo-phrases/)
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="Hearts" loading="lazy" /><figcaption>Hearts. Ilustración: KChingu</figcaption></figure>
+
 ## <span class="num">5</span> 최고예요 (choegoyeyo): eres el/la mejor
 O simplemente **최고!** con el pulgar arriba 👍. Perfecto para el dueño del restaurante que te puso banchan gratis.
 

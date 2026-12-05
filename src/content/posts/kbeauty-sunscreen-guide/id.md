@@ -23,6 +23,8 @@ Sunscreen Korea (dan Jepang) menampilkan **PA**, yaitu rating perlindungan UVA. 
 - **백탁** (*baektak*): white cast (efek putih di kulit). "백탁 없음" = tanpa white cast
 - **워터프루프**: tahan air (waterproof)
 
+<figure class="photo"><img src="/photos/art-skincare-shelf.webp" alt="Skincare on a shelf" loading="lazy" /><figcaption>Skincare on a shelf. Ilustrasi: KChingu</figcaption></figure>
+
 ## Membeli di Eropa
 Aturan kosmetik di UE berbeda, jadi merek yang sama bisa menjual formula yang berbeda di Eropa. Cek label UE dan belilah dari penjual resmi.
 

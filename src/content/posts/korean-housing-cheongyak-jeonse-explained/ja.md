@@ -34,6 +34,8 @@ sources:
 
 1戸に65人以上が申し込んだことになります。実は**昨年(約156対1)の半分以下**ですが、それでも全国平均の10倍以上です。江南(강남)の一部の団地では1戸に数百人から数千人が殺到する一方、首都圏以外では募集戸数が埋まらない所も多くあります。韓国のニュースではこれを「ソウル集中」と呼んでいます。
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. イラスト: KChingu</figcaption></figure>
+
 ## チョンセとウォルセ:外国人が一番不思議に思うところ
 
 | タイプ | しくみ | ひとことで |

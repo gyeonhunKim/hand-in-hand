@@ -25,6 +25,8 @@ pubDate: 2026-12-01T05:05:00Z
 
 どんな場所でも **___ 어디예요?** (*___ eodiyeyo?*)「___はどこですか?」で聞けます。**지하철역 어디예요?** = 地下鉄の駅はどこですか? ちなみに韓国には、ほぼどの角にも **편의점**(コンビニ)があります。
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. イラスト: KChingu</figcaption></figure>
+
 **このチャートの他の言語版:** [Español](/infographics/es/korean-places.png) · [Português](/infographics/pt/korean-places.png) · [Français](/infographics/fr/korean-places.png) · [Deutsch](/infographics/de/korean-places.png) · [Magyar](/infographics/hu/korean-places.png) · [Bahasa Indonesia](/infographics/id/korean-places.png)
 
 <div class="kcorner">

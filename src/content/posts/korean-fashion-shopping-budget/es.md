@@ -49,6 +49,8 @@ Boutiques pequeñas, tiendas vintage y moda callejera joven. Ideal para encontra
 - **"Free size"** (프리사이즈) significa talla única, normalmente de pequeña a mediana.
 - La mayoría de las grandes tiendas tienen probadores; en las tiendas pequeñas de la calle a menudo no te dejan probarte las prendas de arriba. Pregunta: **"입어 봐도 돼요?"** (*ibeo bwado dwaeyo?*, ¿Me lo puedo probar?)
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Ilustración: KChingu</figcaption></figure>
+
 ## Ahorra dinero: devolución de impuestos
 Los visitantes extranjeros pueden recuperar el IVA si gastan **₩15,000 o más en una sola tienda** en los comercios adheridos; muchas tiendas grandes devuelven el dinero al instante en el mostrador con tu pasaporte. Las normas cambian, así que verifícalo antes de comprar. 👉 [Guía de devolución de impuestos en Corea](/es/posts/korea-tax-refund-shopping-guide/)
 

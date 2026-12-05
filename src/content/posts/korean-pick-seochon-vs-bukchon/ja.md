@@ -37,6 +37,8 @@ pubDate: 2026-12-03T12:20:00Z
 - **景福宮駅**(경복궁역)、**3号線**、**2番出口**(または3番出口)を出ると、西村のメインストリートである紫霞門路です。
 - 町の上のほうへ行くには、駅から緑色の村バス**鍾路09**(종로09)で**水声洞渓谷**へ。徒歩なら約20分です。
 
+<figure class="photo"><img src="/photos/kto-bukchon-roofs.webp" alt="Bukchon Hanok Village" loading="lazy" /><figcaption>Bukchon Hanok Village. 写真: 韓国観光公社 / 김창수（公共ヌリ第1類型）</figcaption></figure>
+
 ## 1日プラン
 1. **午前:** 景福宮(火曜休み、韓服を着れば無料)と、光化門での守門将交代式(通常10:00と14:00)。👉 [ソウルの宮殿ガイド](/ja/posts/seoul-palaces-guide/) · [韓服ガイド](/ja/posts/hanbok-guide/)
 2. **昼食:** 宮殿を西側から出て、**通仁市場**でコイン弁当を。または駅の近くで**サムゲタン**(삼계탕)の行列に並びます。

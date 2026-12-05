@@ -29,6 +29,8 @@ updatedDate: 2026-12-02T07:40:00Z
 | 잔주름 | 레티놀, 펩타이드, 인삼 | **주름 개선** |
 | 유분, 모공 | BHA, 티트리 | **모공** |
 
+<figure class="photo"><img src="/photos/art-skincare-shelf.webp" alt="선반 위 스킨케어" loading="lazy" /><figcaption>선반 위 스킨케어. 일러스트: KChingu</figcaption></figure>
+
 ## 한국 사람들이 바르는 순서
 
 묽은 것부터 진한 것: **토너 → 에센스나 앰플 → 세럼 → 크림 → 선크림**(아침). 처음엔 레티놀, 산, 비타민C 같은 "액티브" 성분을 하나씩만, 새 제품도 하나씩 추가하라고 알려 주세요.

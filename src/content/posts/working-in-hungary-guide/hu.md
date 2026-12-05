@@ -70,6 +70,8 @@ Magyarországon **15%-os egykulcsos jövedelemadó** van, plusz **18,5% munkavá
 - Vannak kedvezmények, például 25 év alattiaknak, 30 év alatti anyáknak és szülőknek. Kérdezd a bérszámfejtést.
 - Hírek szerint 2027-től csökken a tényleges adókulcs a minimálbérből élőknek. Nézd meg a hivatalos közleményt.
 
+<figure class="photo"><img src="/photos/kc-budapest-cafe-iced-coffee.webp" alt="Iced coffee in a Budapest café" loading="lazy" /><figcaption>Iced coffee in a Budapest café. Fotó: KChingu</figcaption></figure>
+
 ## 3. Koreai cégek Magyarországon
 
 Magyarország a koreai akkumulátorgyártók egyik legnagyobb európai központja.

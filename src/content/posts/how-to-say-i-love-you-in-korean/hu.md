@@ -53,6 +53,8 @@ További kifejezések:
 - **보고 싶어 / 보고 싶어요** (*bogo sipeo / bogo sipeoyo*): hiányzol. A párok folyton mondják.
 - **내 거 해 줄래?** (*nae geo hae jullae?*): „Leszel az enyém?” Klasszikus drámai mondat.
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="Hearts" loading="lazy" /><figcaption>Hearts. Illusztráció: KChingu</figcaption></figure>
+
 ## Ki kinek mondja
 - **Párok:** folyton 사랑해, gyakran becenévvel: **자기야** (*jagiya*, drágám) vagy **오빠** (*oppa*, ahogy egy nő hívja az idősebb barátját). 👉 [Mit jelent valójában az „oppa”](/learn/oppa/)
 - **Család:** az idősebb generációk kevésbé mondták ki hangosan, de ma a szülők és gyerekek sokat mondják, hogy **사랑해** vagy **많이 사랑해**, főleg üzenetben.

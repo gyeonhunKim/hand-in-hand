@@ -28,6 +28,8 @@ Idén először **több mint 20 millió külföldi látogató** érkezett Koreá
 
 Az október egymás után a negyedik hónap volt, amikor több mint 2 millió látogató érkezett. Ezért érződik Korea ilyen zsúfoltnak.
 
+<figure class="photo"><img src="/photos/art-subway-map.webp" alt="Getting around by subway" loading="lazy" /><figcaption>Getting around by subway. Illusztráció: KChingu</figcaption></figure>
+
 ## Mi változik az utazóknak
 
 ### 💳 Egyszerűbb fizetés

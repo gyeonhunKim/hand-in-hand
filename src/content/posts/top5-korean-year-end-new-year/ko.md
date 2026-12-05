@@ -22,6 +22,8 @@ words: ["yeonmal", "songnyeonhoe", "saehae-bok", "tteokguk", "haedoji"]
 
 1월에 가장 중요한 한국어 표현이에요. 친구에게는 편하게 **새해 복 많이 받아!**
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="콘서트장의 응원봉 물결" loading="lazy" /><figcaption>콘서트장의 응원봉 물결. 일러스트: KChingu</figcaption></figure>
+
 ## <span class="num">4</span> 떡국 (tteokguk)
 
 맑은 국물에 얇게 썬 떡을 넣은 국이에요. **한 그릇 먹으면 한 살 더 먹는다**는 전통이 있어서, 한국 아이들은 빨리 크려고 두 그릇 먹겠다고 농담해요.

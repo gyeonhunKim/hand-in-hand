@@ -39,6 +39,8 @@ Központi, tele van szállodákkal, és esténként a főutcákat megtöltik a b
 
 A bódék maguk döntenek a nyitvatartásról, és néhány bizonyos napokon zár, ezért a piac késő délelőtttől kora estig a legélénkebb. További nasik 👉 [Koreai streetfood-útmutató](/hu/posts/korean-street-food-guide/) · a feliratok olvasása 👉 [Hogyan olvass koreai étlapot](/hu/posts/korean-menu-words/)
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. Illusztráció: KChingu</figcaption></figure>
+
 ## Hogyan jutsz oda
 - **Mangvon állomás** (망원역), **6-os vonal**, **2-es kijárat**: kb. 5 perc séta a piacig.
 - A **Hongik Egyetem állomásról** (Hongdae) a 6-os vonalon Hapdzsongtól egy megálló, vagy 20 perc séta.

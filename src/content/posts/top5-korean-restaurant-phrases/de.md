@@ -24,6 +24,8 @@ Streng genommen die Schwester deiner Mutter, aber Koreaner nennen die Frauen, di
 
 Beilagen (**반찬**, *banchan*) sind meist kostenlos und werden nachgefüllt. Frag einfach.
 
+<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. Illustration: KChingu</figcaption></figure>
+
 ## <span class="num">3</span> 덜 맵게 해 주세요 (deol maepge hae juseyo): bitte weniger scharf
 
 Ein Lebensretter. **덜** = weniger, **맵게** = scharf. Wenn du gar keine Schärfe willst: **안 맵게 해 주세요** (*an maepge*).

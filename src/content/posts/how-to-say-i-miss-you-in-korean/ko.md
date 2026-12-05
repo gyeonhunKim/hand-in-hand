@@ -19,6 +19,8 @@ words: [bogo-sipeo, saranghae, jagiya]
 | **보고 싶어요** | 존댓말: 팬이 아이돌에게, 윗사람에게 |
 | **보고 싶습니다** | 아주 공손하게: 연설, 편지, 무대 위 |
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="하트" loading="lazy" /><figcaption>하트. 일러스트: KChingu</figcaption></figure>
+
 ## 더 강하게
 
 | 한국어 | 뜻 |

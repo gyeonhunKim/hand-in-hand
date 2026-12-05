@@ -27,6 +27,8 @@ sources:
 
 서울교통공사의 **T-Luggage**는 일부 지하철역의 유인 보관소로, 역 ↔ 인천·김포공항 당일 배송도 해요(1\~9호선, 무게 제한 있음). 명동·홍대·서울역 주변 사설 보관소도 있어요.
 
+<figure class="photo"><img src="/photos/art-subway-map.webp" alt="지하철로 이동하기" loading="lazy" /><figcaption>지하철로 이동하기. 일러스트: KChingu</figcaption></figure>
+
 ## 4. 공항 보관
 
 **인천공항** 터미널에 유인 짐 보관소가 있어요. 위치와 시간은 [인천공항 공식 페이지](https://airport.kr/ap_en/1511/subview.do)에서.

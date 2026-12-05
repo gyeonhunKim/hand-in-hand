@@ -24,6 +24,8 @@ K-pop 덕분에 인도네시아·말레이시아에서 서울로 오는 팬이 �
 
 </div>
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="여행 준비" loading="lazy" /><figcaption>여행 준비. 일러스트: KChingu</figcaption></figure>
+
 ## 핵심 정리
 
 - **식당 4단계 (한국관광공사):** 할랄 인증 → 자가 인증 → 무슬림 프렌들리 → 포크 프리. 포크 프리는 돼지고기만 없을 뿐 소·닭고기가 할랄이 아닐 수 있고 술도 팔 수 있어요. 관광공사도 '무슬림 프렌들리' 호텔 뷔페에 돼지고기 요리가 있을 수 있다고 안내해요.

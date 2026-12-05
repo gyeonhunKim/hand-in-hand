@@ -25,6 +25,8 @@ Berencana liburan ke Korea? Hari libur itu penting: saat **Seollal** dan **Chuse
 ## Tips perjalanan
 Sekitar Seollal dan Chuseok, tiket kereta dan bus habis terjual, dan beberapa toko serta restoran tutup. Tapi Seoul sendiri justru jadi sepi dan nyaman.
 
+<figure class="photo"><img src="/photos/art-calendar.webp" alt="A calendar" loading="lazy" /><figcaption>A calendar. Ilustrasi: KChingu</figcaption></figure>
+
 <div class="kcorner">
 
 **명절** (*myeongjeol*) = hari raya tradisional. **명절 잘 보내세요!** = Selamat menikmati hari raya!

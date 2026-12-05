@@ -22,6 +22,8 @@ Az „igen” és a „nem” könnyűnek tűnik, egészen addig, amíg egy kore
 
 A koreaiak a 네-t azért is mondják, hogy jelezzék, figyelnek, mint az „aha” vagy a „értem”. Nem mindig jelenti azt, hogy egyetértenek!
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Illusztráció: KChingu</figcaption></figure>
+
 ## Nem
 
 | Koreai | Kiejtés | Kivel használjuk |

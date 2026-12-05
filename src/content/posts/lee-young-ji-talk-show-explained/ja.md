@@ -34,6 +34,8 @@ YouTubeでK-POPのコンテンツを見ているなら、小さなテーブル�
 - 台本っぽさも決まった質問もなく、会話は流れるまま。
 - 新シーズンは**2024年8月**、最初のゲスト**BLACKPINKのLISA**で始まりました。最初の1本にぴったり。
 
+<figure class="photo"><img src="/photos/art-music-stage.webp" alt="A music show stage" loading="lazy" /><figcaption>A music show stage. イラスト: KChingu</figcaption></figure>
+
 ## 2026年: 最終シーズンとお別れ
 - **2026年4月**、イ・ヨンジは新シーズンを発表し、チャンネル登録者**404万人**に感謝して、ファンにゲストの提案を呼びかけました。
 - 最終シーズンのゲストには**aespaのニンニン、フィギュアスケートのチャ・ジュンファン、パク・ジフン、ILLITのウォンヒ、ENHYPENのジョンウォン、俳優シン・ミナ、SEVENTEENのミンギュ**など。

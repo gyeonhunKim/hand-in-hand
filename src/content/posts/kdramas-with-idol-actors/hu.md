@@ -27,6 +27,8 @@ IU Korea egyik legnagyobb szólóénekese, és itt bebizonyítja, hogy komoly sz
 
 Két idollegenda egy luxushotelben játszódó romantikus vígjátékban: egy hideg szívű hoteltulajdonos-örökös és egy alkalmazott, aki sosem hagyja abba a mosolygást. Maga a **설렘** (*seollem*, pillangók a gyomorban). Hatalmas globális sikert aratott.
 
+<figure class="photo"><img src="/photos/art-film-reel.webp" alt="Drama time" loading="lazy" /><figcaption>Drama time. Illusztráció: KChingu</figcaption></figure>
+
 ## <span class="num">3</span> True Beauty (여신강림, 2020–21)
 
 **Főszereplő:** Cha Eun-woo (ASTRO)

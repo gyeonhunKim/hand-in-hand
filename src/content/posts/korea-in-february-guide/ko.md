@@ -42,6 +42,8 @@ sources:
 - **한복 입고 궁궐에 가면 무료 입장.** 👉 [한복 가이드](/ko/posts/hanbok-guide/)
 - 설날에 가족들이 하는 일: 👉 [설날 정리](/ko/posts/seollal-korean-lunar-new-year/)
 
+<figure class="photo"><img src="/photos/art-calendar.webp" alt="달력" loading="lazy" /><figcaption>달력. 일러스트: KChingu</figcaption></figure>
+
 ## 2월에 할 것
 
 - **정월대보름 (2027년 2월 21일):** 음력 새해 첫 보름달이에요. 부럼 깨기, 오곡밥, 달맞이와 민속 행사가 열리는 곳도 있어요. 지역 일정을 확인하세요.

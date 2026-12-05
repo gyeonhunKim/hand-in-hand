@@ -31,6 +31,8 @@ Ha Európában nőttél fel, egy koreai karácsony elsőre fejtetőre állított
 - Egyedülálló vagy? A koreaiak viccelődnek a „szóló karácsonyról" (솔로 크리스마스), és inkább barátokkal találkoznak.
 - A koreaiak nagyjából harmada keresztény, így a templomokban istentiszteletet is tartanak, de a legtöbbeknek ez inkább egy szórakoztató, romantikus nap, nem vallási vagy családi ünnep.
 
+<figure class="photo"><img src="/photos/kc-budapest-castle-river-night.webp" alt="Buda Castle and the Danube at night" loading="lazy" /><figcaption>Buda Castle and the Danube at night. Fotó: KChingu</figcaption></figure>
+
 ## Európa: vásárok és család
 
 Forraltbor, kürtőskalács, fabódék, aztán haza a családhoz. Ha decemberben Közép-Európában jársz: [Budapesti karácsonyi vásár útmutató](/hu/posts/budapest-christmas-market-guide/).

@@ -52,6 +52,8 @@ Tanggal dan situs tiket diambil dari pengumuman resmi dan media Korea per 5 Dese
 
 **ZEROBASEONE** memulai tur dunia 2027 mereka **'INTO THE V'** di Seoul pada **5–7 Februari**, lalu lanjut ke Kaohsiung, Singapura, Tokyo, dan Amerika Utara (sejauh ini 14 show di 10 kota, dan akan ada tambahan lagi).
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Ilustrasi: KChingu</figcaption></figure>
+
 ## Malam tahun baru dan acara TV akhir tahun
 
 Acara musik besar akhir tahun di TV Korea adalah cara lain untuk melihat banyak grup dalam satu malam. Kursinya kebanyakan lewat undian fan club, bukan penjualan biasa. Lihat [Acara penghargaan dan festival musik akhir tahun Korea 2026](/id/posts/kpop-year-end-award-shows-2026/) untuk tanggal dan cara masuknya.

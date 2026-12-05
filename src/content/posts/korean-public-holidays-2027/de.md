@@ -25,6 +25,8 @@ Du planst eine Reise nach Korea? Dann sind die Feiertage wichtig: An **Seollal**
 ## Reisetipp
 Rund um Seollal und Chuseok sind Züge und Busse ausverkauft und einige Geschäfte und Restaurants geschlossen. Dafür wird Seoul selbst ruhig und angenehm.
 
+<figure class="photo"><img src="/photos/art-calendar.webp" alt="A calendar" loading="lazy" /><figcaption>A calendar. Illustration: KChingu</figcaption></figure>
+
 <div class="kcorner">
 
 **명절** (*myeongjeol*) = traditioneller Feiertag. **명절 잘 보내세요!** = Schöne Feiertage!

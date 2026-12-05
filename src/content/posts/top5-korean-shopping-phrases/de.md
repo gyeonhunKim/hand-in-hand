@@ -17,6 +17,8 @@ Bitte geben Sie mir einen Rabatt. Nur auf traditionellen Märkten und an Straße
 ## <span class="num">3</span> 입어 봐도 돼요? (ibeo bwado dwaeyo?)
 Kann ich das anprobieren? Bei Schuhen: **신어 봐도 돼요?** (*sineo bwado dwaeyo?*)
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Illustration: KChingu</figcaption></figure>
+
 ## <span class="num">4</span> 카드 돼요? (kadeu dwaeyo?)
 Nehmen Sie Karten? Fast überall in Korea geht das, aber kleine Stände bevorzugen manchmal Bargeld.
 

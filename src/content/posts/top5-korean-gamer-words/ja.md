@@ -19,6 +19,8 @@ pubDate: 2026-12-03T12:20:00Z
 ## <span class="num">3</span> 버스(beoseu):バス
 強いプレイヤーに「運転してもらう」ことです。**버스 탔다** = キャリーしてもらった(バスに乗った)。**버스 기사** = バスの運転手、つまりキャリーしてくれる人。
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. イラスト: KChingu</figcaption></figure>
+
 ## <span class="num">4</span> 트롤(teurol):トロール
 わざとでもそうでなくても、ゲームを台無しにするプレイヤーのことです。**트롤 ㄴㄴ** = トロールはダメ。
 

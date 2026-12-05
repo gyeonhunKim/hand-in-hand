@@ -35,6 +35,8 @@ A többi Tax Free boltban a bolt ad egy **nyugtát / visszatérítési szelvény
 
 Tartsd a vásárolt dolgokat **használatlanul és magadnál**, hátha a vám látni akarja őket.
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Illusztráció: KChingu</figcaption></figure>
+
 ## Tippek
 
 - **Minimum ₩15 000 nyugtánként** (VisitKorea), ezért inkább egy boltban vásárolj egyszerre, ne sok kis nyugtával.

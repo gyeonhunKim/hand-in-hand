@@ -26,6 +26,8 @@ A lefordított jogosítvány **nem** helyettesíti ezeket. Néhány autókölcs�
 ## Életkor és tapasztalat
 A legtöbb cég azt kéri, hogy a vezető **legalább 21 éves** legyen, és **legalább egy éve** vezessen. Nagyobb autókhoz néhány helyen többet várnak el.
 
+<figure class="photo"><img src="/photos/kto-gimnyeong-coast.webp" alt="Gimnyeong coast, Jeju" loading="lazy" /><figcaption>Gimnyeong coast, Jeju. Fotó: Korea Tourism Organization / 이정수 (KOGL 1. típus)</figcaption></figure>
+
 ## Átvétel a csedzsui repülőtéren
 A kölcsönzők nem a terminálon belül vannak. Kövesd a táblákat a **bérautós buszok megállójához** (az 5-ös kapu előtt), onnan **ingyenes shuttle busz** visz a kölcsönzőhöz. Számolj ezzel extra idővel, amikor az első napot tervezed.
 

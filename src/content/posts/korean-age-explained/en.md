@@ -37,6 +37,8 @@ Many Koreans ask your **birth year** instead: **"몇 년생이에요?"** (*myeot
 ## 빠른년생: the "early birthday" kids
 Before 2009, children born in **January and February** could start school a year early, with the kids born the year before. As adults, they're **빠른 + year** (e.g. 빠른 95), and it creates famous confusion: are they friends with people born in 94 or 95? You'll hear it in variety shows.
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Illustration: KChingu</figcaption></figure>
+
 ## 띠: your zodiac animal
 Another way to guess age: **"무슨 띠예요?"** (*museun tti-yeyo?*, what's your zodiac animal?). Since the 12 animals repeat every 12 years, it narrows down the year. 2026 is the year of the **horse** (말띠).
 

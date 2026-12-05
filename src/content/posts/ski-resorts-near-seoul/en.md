@@ -23,6 +23,8 @@ Resorts use snow machines, so slopes open even when there's little natural snow.
 - **Getting there:** the resort runs **ski shuttle buses** from Seoul in the season; **book seats in advance**.
 - **Good for:** groups and families. Besides skiing there's **Snowy Land** (sledding and snow play), and it gets busy at weekends.
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Illustration: KChingu</figcaption></figure>
+
 ## 3. Konjiam Resort (곤지암리조트): night skiing
 - **Where:** Gwangju, Gyeonggi Province (not the city Gwangju in the south).
 - **Getting there:** **Gyeonggang Line** subway to **Gonjiam Station**, then the resort shuttle.

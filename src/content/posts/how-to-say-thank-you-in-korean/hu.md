@@ -43,6 +43,8 @@ A koreaiak ritkán mondanak szó szerinti „szívesent”. Inkább:
 - **천만에요** (*cshonmanejo*) = „Szívesen.” Tankönyvi; helyes, de kicsit merevnek hat.
 - Barátok közt: **뭘\~** (*mvol*, „ugyan már\~”).
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Illusztráció: KChingu</figcaption></figure>
+
 ## Köszönöm utazás közben
 
 | Helyzet | Mondd |

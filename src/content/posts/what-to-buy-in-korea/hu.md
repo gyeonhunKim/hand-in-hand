@@ -63,6 +63,8 @@ Hol: bármelyik **szupermarketben** (olcsóbb, mint az éjjel-nappaliban). 👉 
 
 **Insadong** Szöulban (Seoul) a hagyományos ajándékok helye: hanji papír, kerámia, tea és kalligráfiai ecsetek, a spirál alakú kézműves bevásárlóközpont pedig a **Ssamziegil**.
 
+<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Illusztráció: KChingu</figcaption></figure>
+
 ## K-pop rajongóknak
 - **Albumok** photocardokkal, Koreában gyakran extra **pre-order benefit** kártyákkal. 👉 [Photocardok magyarázata](/hu/posts/kpop-photocard-guide/)
 - **Pop-up store termékek** és hivatalos merch. 👉 [K-pop merch vásárlási útmutató](/hu/posts/kpop-merch-shopping-guide/)

@@ -37,6 +37,8 @@ The agency's announcement always names the **official ticketing partner**. Only 
 
 Most big groups give **fan club members** (paid membership) an earlier sale. Fewer people, better seats. The membership often has to be bought **before a deadline** set in the notice.
 
+<figure class="photo"><img src="/photos/art-music-stage.webp" alt="A music show stage" loading="lazy" /><figcaption>A music show stage. Illustration: KChingu</figcaption></figure>
+
 ## Step 4: Ticketing day tips
 
 - Convert the time to your time zone carefully: KST is UTC+9.

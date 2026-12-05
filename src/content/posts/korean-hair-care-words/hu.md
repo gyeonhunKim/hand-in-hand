@@ -22,6 +22,8 @@ Fejbőrradír, fejbőrtonik és szalonokban végzett fejbőr-scaling (tisztító
 - **레이어드컷**: rétegelt vágás
 - **댄디컷** (*daendi-keot*): a klasszikus K-drámás férfifrizura
 
+<figure class="photo"><img src="/photos/art-skincare-shelf.webp" alt="Skincare on a shelf" loading="lazy" /><figcaption>Skincare on a shelf. Illusztráció: KChingu</figcaption></figure>
+
 ## Fodrászszalon-koreai
 | Koreai | Jelentés |
 |---|---|

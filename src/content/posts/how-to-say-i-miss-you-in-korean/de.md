@@ -21,6 +21,8 @@ Er steht auf Fan-Schildern, in Songtiteln und in jeder Nachricht in einer Fernbe
 
 Im Koreanischen gibt es kein eigenes Verb für „vermissen“. Du sagst, dass du die Person **sehen möchtest**: 보다 (sehen) + -고 싶다 (wollen).
 
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="Hearts" loading="lazy" /><figcaption>Hearts. Illustration: KChingu</figcaption></figure>
+
 ## Etwas stärker ausdrücken
 
 | Koreanisch | Bedeutung |

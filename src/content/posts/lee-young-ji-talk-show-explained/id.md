@@ -34,6 +34,8 @@ Acara pertama Lee Young-ji bernama **"차린건 없지만"** ("Aku nggak menyiap
 - Tidak terasa seperti naskah, tidak ada pertanyaan kaku: hanya obrolan yang mengalir ke mana saja.
 - Season baru dibuka pada **Agustus 2024** dengan **LISA BLACKPINK** sebagai tamu pertama, episode yang pas untuk memulai.
 
+<figure class="photo"><img src="/photos/art-music-stage.webp" alt="A music show stage" loading="lazy" /><figcaption>A music show stage. Ilustrasi: KChingu</figcaption></figure>
+
 ## 2026: season terakhir dan perpisahan
 - Pada **April 2026** Lee Young-ji mengumumkan season baru, berterima kasih kepada **4,04 juta subscriber** channel, dan meminta fans mengusulkan tamu.
 - Tamu di season terakhir itu antara lain **Ningning aespa, pemain skating Cha Jun-hwan, Park Ji-hoon, Wonhee ILLIT, Jungwon ENHYPEN, aktris Shin Min-a, dan Mingyu SEVENTEEN**.

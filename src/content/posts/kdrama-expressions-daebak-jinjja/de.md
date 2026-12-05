@@ -49,6 +49,8 @@ Vom englischen „fighting“, bedeutet aber „Los, du schaffst das!“ mit geb
 ### 어머 (eomeo)
 Überraschung: gut, schlecht oder bei Klatsch. **어머, 진짜?** = „Oh mein Gott, echt?!“
 
+<figure class="photo"><img src="/photos/art-film-reel.webp" alt="Drama time" loading="lazy" /><figcaption>Drama time. Illustration: KChingu</figcaption></figure>
+
 ## Kannst du sie in Korea benutzen?
 Ja, die meisten! **대박**, **진짜**, **파이팅** und **맛있어요** bringen koreanische Freunde zum Lachen und sie werden dich lieben. Vorsicht bei **미쳤다** und **됐어** gegenüber Fremden oder älteren Menschen: Sie sind umgangssprachlich und können unhöflich klingen. Höfliche Grundlagen 👉 [Wie du Danke sagst](/de/posts/how-to-say-thank-you-in-korean/) · [Wie du dich entschuldigst](/de/posts/how-to-say-sorry-in-korean/)
 

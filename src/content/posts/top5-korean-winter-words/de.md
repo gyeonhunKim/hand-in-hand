@@ -18,6 +18,8 @@ Ein knuspriges Gebäck in Fischform, gefüllt mit süßer roter Bohnenpaste (ode
 
 Ein in der Pfanne gebackener Pfannkuchen, innen mit geschmolzenem braunem Zucker, Zimt und Nüssen. Vorsicht: Die Füllung ist glühend heiß.
 
+<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Illustration: KChingu</figcaption></figure>
+
 ## <span class="num">3</span> 군고구마 (gun-goguma): gebackene Süßkartoffel
 
 **군** (gebacken) + **고구마** (Süßkartoffel). Wird auf der Straße aus Fassöfen verkauft und zu Hause mit Kimchi gegessen.

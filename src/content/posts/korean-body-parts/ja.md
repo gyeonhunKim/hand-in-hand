@@ -26,6 +26,8 @@ pubDate: 2026-12-01T05:01:00Z
 
 韓国の子どもたちは、**머리 어깨 무릎 발**（*meori eokkae mureup bal*、「頭・肩・ひざ・つま先」）という歌でこれらの言葉を覚えます。それから、**눈**は「目」と「雪」の両方の意味があります！どちらなのかは文脈でわかります。
 
+<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. イラスト: KChingu</figcaption></figure>
+
 **このチャートの他の言語版：** [Español](/infographics/es/korean-body-parts.png) · [Português](/infographics/pt/korean-body-parts.png) · [Français](/infographics/fr/korean-body-parts.png) · [Deutsch](/infographics/de/korean-body-parts.png) · [Magyar](/infographics/hu/korean-body-parts.png) · [Bahasa Indonesia](/infographics/id/korean-body-parts.png)
 
 <div class="kcorner">
