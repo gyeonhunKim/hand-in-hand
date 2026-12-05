@@ -61,6 +61,7 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - 'What the subtitles missed' episode posts (need the owner's 3–5 scene notes per episode)
 
 ## Done
+- 12-05 A: Translation rules: `translate: false` in a post's frontmatter = country-targeted, no machine translation (only en + ko + that country's language, hand-written). Translations now store `srcHash` (hash of en.md); when an English post is expanded, translate_posts.py re-translates it automatically (or use workflow input `refresh=slug1,slug2`).
 - 12-05 A: Indonesia targeting: halal-seoul-muslim-travel-guide (id hand-written, en, ko): KTO 4 restaurant categories, Itaewon Seoul Central Mosque, prayer rooms (Incheon, COEX, Lotte World), dishes to avoid + Korean phrases, concert-day tips. id title of kpop-concerts-southeast-asia-2027 now leads with 'Jadwal Konser K-pop 2026–2027 di Jakarta'. Added to /concerts/.
 - 12-05 A: Japan targeting #2: japan-to-seoul-kpop-concert-trip (ja hand-written, en, ko): Haneda–Gimpo vs Incheon, K-ETA exemption to 2027-12-31 + e-Arrival, tickets/ID, venues, hotels, yen/WOWPASS, apps, 1-night plan. Added to /concerts/ venues section.
 - 12-05 A: Country targeting, Japan first: korean-for-japanese-speakers (ja hand-written, en, ko): SOV/particles/kanji-words advantage, 5 pitfalls, study order, Hangul Kentei vs TOPIK (official links, 'check dates'). Linked from learn-hangul-30-minutes ja.

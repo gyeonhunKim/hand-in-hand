@@ -9,7 +9,7 @@ Usage:
   python3 tools/translate_posts.py --dry-run                               # show what is missing
 A batch that has not finished when the run stops is saved in tools/.translate-batch.json and collected next run.
 """
-import argparse, json, os, pathlib, re, subprocess, sys, time
+import argparse, hashlib, json, os, pathlib, re, subprocess, sys, time
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 POSTS = ROOT / 'src/content/posts'
@@ -65,15 +65,25 @@ def field(fm, key):
     return json.loads(v) if v.startswith('"') else v.strip("'")
 
 
-def todo(langs):
+def src_hash(slug):
+    return hashlib.sha1((POSTS / slug / 'en.md').read_text().encode()).hexdigest()[:12]
+
+
+def todo(langs, refresh=()):
+    """Missing translations, plus outdated ones (English changed since: srcHash differs) and --refresh slugs."""
     jobs = []
     for en in sorted(POSTS.glob('*/en.md')):
         fm, _ = split(en.read_text())
-        if field(fm, 'draft') == 'true': continue
+        if field(fm, 'draft') == 'true' or field(fm, 'translate') == 'false': continue
+        slug = en.parent.name
         prio = PRIORITY.get(field(fm, 'category') or '', 5)
         for lang in langs:
-            if not (en.parent / f'{lang}.md').exists():
-                jobs.append((prio, en.parent.name, lang))
+            f = en.parent / f'{lang}.md'
+            if f.exists() and slug not in refresh:
+                old = field(split(f.read_text())[0], 'srcHash')
+                if old is None or old == src_hash(slug): continue
+                prio = -1  # outdated translation of an updated post: do first
+            jobs.append((prio, slug, lang))
     return [(slug, lang) for _, slug, lang in sorted(jobs)]
 
 
@@ -102,6 +112,7 @@ def write(slug, lang, message):
     fm, _ = split((POSTS / slug / 'en.md').read_text())
     fm = re.sub(r'^title:.*$', 'title: ' + json.dumps(out['title'], ensure_ascii=False), fm, count=1, flags=re.M)
     fm = re.sub(r'^description:.*$', 'description: ' + json.dumps(out['description'], ensure_ascii=False), fm, count=1, flags=re.M)
+    fm = re.sub(r'^srcHash:.*\n?', '', fm, flags=re.M).rstrip('\n') + f'\nsrcHash: "{src_hash(slug)}"'
     (POSTS / slug / f'{lang}.md').write_text(f'---\n{fm}\n---\n{body}\n')
 
 
@@ -150,10 +161,12 @@ def main():
     ap.add_argument('--max', type=int, default=30)
     ap.add_argument('--batch', action='store_true', help='use Message Batches (half price)')
     ap.add_argument('--wait-hours', type=float, default=5.0)
+    ap.add_argument('--refresh', default='', help='comma-separated slugs to re-translate even if a translation exists')
     ap.add_argument('--dry-run', action='store_true')
     a = ap.parse_args()
     langs = [l for l in a.langs.split(',') if l in NAMES]
-    jobs = todo(langs)
+    refresh = tuple(x.strip() for x in a.refresh.split(',') if x.strip())
+    jobs = todo(langs, refresh)
     print(f'model {MODEL}; translations missing: {len(jobs)}; doing up to {a.max}')
     if a.dry_run:
         for j in jobs[:a.max]: print('  would translate', *j)
@@ -165,7 +178,7 @@ def main():
     done = 0
     if PENDING.exists():
         done += collect(client, json.loads(PENDING.read_text())['id'], a.wait_hours)
-        jobs = todo(langs)
+        jobs = todo(langs, refresh)
     if PENDING.exists():
         pass  # still waiting on the earlier batch; don't start another
     elif a.batch and jobs:

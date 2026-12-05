@@ -6,6 +6,7 @@ sticker: palace
 thumb: "일본 → 서울 · 콘서트"
 pubDate: 2026-12-05T09:05:00Z
 words: ["chingu", "daebak"]
+translate: false
 sources:
   - { title: "Korea.net: K-ETA 한시 면제 2027년 12월 31일까지 연장 (법무부, 2026년 11월 23일 발표)", url: "https://www.korea.net/NewsFocus/policies/view?articleId=303446" }
   - { title: "VisitKorea: K-ETA 면제와 입국신고 안내", url: "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=1596082" }

@@ -13,6 +13,9 @@ on:
       max:
         description: 'Max translations in this run'
         default: '30'
+      refresh:
+        description: 'Re-translate these slugs (comma separated, after the English post was expanded)'
+        default: ''
       batch:
         description: 'Half price batch mode (slower)'
         type: boolean
@@ -39,7 +42,7 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: |
           pip install --quiet anthropic
-          python3 tools/translate_posts.py --langs "${{ github.event.inputs.langs || 'ja,id,hu,de,es' }}" --max "${{ github.event.inputs.max || '30' }}" ${{ github.event.inputs.batch == 'true' && '--batch' || '' }} --wait-hours 5.2
+          python3 tools/translate_posts.py --langs "${{ github.event.inputs.langs || 'ja,id,hu,de,es' }}" --max "${{ github.event.inputs.max || '30' }}" ${{ github.event.inputs.batch == 'true' && '--batch' || '' }} --wait-hours 5.2 --refresh "${{ github.event.inputs.refresh }}"
       - name: Commit translations
         run: |
           if [ -n "$(git status --porcelain src/content/posts tools/.translate-batch.json)" ]; then

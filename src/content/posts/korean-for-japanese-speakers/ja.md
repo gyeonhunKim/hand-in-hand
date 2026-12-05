@@ -6,6 +6,7 @@ sticker: hanguk
 thumb: "일본어 · 한국어"
 pubDate: 2026-12-05T08:45:00Z
 words: ["hangeul", "chingu", "daebak"]
+translate: false
 sources:
   - { title: "ハングル能力検定協会(公式)", url: "https://hangul.or.jp/" }
   - { title: "ハングル能力検定協会:第65回(2026年春季)からの出題形式の変更", url: "https://hangul.or.jp/cms/wp-content/uploads/2026/03/第65回試験問題_形式設問変更26.3.6.pdf" }

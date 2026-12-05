@@ -6,6 +6,7 @@ sticker: palace
 thumb: "일본 → 서울 · 콘서트"
 pubDate: 2026-12-05T09:05:00Z
 words: ["chingu", "daebak"]
+translate: false
 sources:
   - { title: "Korea.net: K-ETA temporary exemption extended to 31 December 2027 (Ministry of Justice, 23 Nov 2026)", url: "https://www.korea.net/NewsFocus/policies/view?articleId=303446" }
   - { title: "VisitKorea: K-ETA exemption and arrival card", url: "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=1596082" }

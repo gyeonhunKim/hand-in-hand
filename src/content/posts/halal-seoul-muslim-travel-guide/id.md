@@ -6,6 +6,7 @@ sticker: bibimbap
 thumb: "할랄 · 서울"
 pubDate: 2026-12-05T09:00:00Z
 words: ["chingu", "daebak"]
+translate: false
 sources:
   - { title: "VisitKorea (KTO): Wisata ramah Muslim, kategori restoran", url: "https://english.visitkorea.or.kr/svc/thingsToDo/subMuslimFriendly.do" }
   - { title: "Korea JoongAng Daily: Jalan Islam di Itaewon dan Masjid Sentral Seoul", url: "https://www.koreajoongangdaily.com/lifestyle/first-we-pray-after-that-we-hang-out-a-stroll-along-itaewons-islamic-street-where-seouls-muslim-community-gathers/12873121" }
