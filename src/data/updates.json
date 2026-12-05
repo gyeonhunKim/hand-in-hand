@@ -2,6 +2,10 @@
  "_note": "Reader-facing site updates (newest first). Shown in the footer (latest one) and on /updates/. en + ko required; other languages optional (fall back to en). link = path without language prefix.",
  "items": [
   {"date": "2026-12-05", "link": "",
+   "en": "Post pages are cleaner: the article starts right after the title, and related posts, booking links and save/share buttons now wait for you at the end.",
+   "ko": "글 페이지가 더 깔끔해졌어요. 제목 바로 아래에서 본문이 시작되고, 관련 글·예약 링크·저장/공유 버튼은 글 끝에 모았어요.",
+   "ja": "記事ページがすっきりしました。タイトルのすぐ下から本文が始まり、関連記事・予約リンク・保存/シェアボタンは記事の最後にまとめました。"},
+  {"date": "2026-12-05", "link": "",
    "en": "Word cards on posts now come in the page's language (Korean and Japanese cards added), and more buttons and labels on post pages are translated.",
    "ko": "글 속 단어 카드가 페이지 언어로 나와요(한국어·일본어 카드 추가). 글 페이지의 버튼과 문구도 더 많이 번역했어요.",
    "ja": "記事の単語カードがページの言語で表示されるようになりました（韓国語・日本語カードを追加）。記事ページのボタンや表示もさらに翻訳しました。"},

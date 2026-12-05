@@ -3,9 +3,9 @@ import { mk } from '../i18n/tr';
 // Post-specific booking links (Klook etc.; converted to affiliate links by Travelpayouts Drive).
 import deals from '../data/post-deals.json';
 import type { Lang } from '../i18n/ui';
-interface Props { lang: Lang; slug: string }
-const { lang, slug } = Astro.props; const en = lang !== 'ko'; const tx = mk(lang);
-const items = ((deals as any)[slug] ?? []) as { icon: string; en: string; ko: string; link: string }[];
+interface Props { lang: Lang; slug: string; extra?: { icon: string; en: string; ko: string; link: string }[] }
+const { lang, slug, extra = [] } = Astro.props; const en = lang !== 'ko'; const tx = mk(lang);
+const items = [...extra, ...(((deals as any)[slug] ?? []) as { icon: string; en: string; ko: string; link: string }[])];
 ---
 {items.length > 0 && (
   <aside class="deals">
