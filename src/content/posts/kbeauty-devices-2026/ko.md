@@ -27,6 +27,10 @@ sources:
 | 부스터 프로 X2 | 신형, 출력 강화, AI 모드 | 약 299달러 |
 | 미니 부스터 프로 | 저렴하고 단순 | 100달러 이하일 때도 |
 
+## 요즘 제일 핫한 LDM 기기
+
+피부과 'LDM 물방울 리프팅'을 집에서 하는 기기가 요즘 가장 많이 검색돼요. 원리, 근거, 제품, 체크리스트는 [LDM 뷰티 디바이스 총정리](/ko/posts/ldm-beauty-device-guide-2026/)에 길게 정리했어요.
+
 ## LED 마스크
 
 <img class="inline-sticker" src="/stickers/beauty/sheet-mask.webp" alt="" loading="lazy" />

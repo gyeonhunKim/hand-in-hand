@@ -28,6 +28,10 @@ Medicube's Booster Pro line dominates K-beauty device talk in 2026. It's a handh
 | **Booster Pro X2** | Newer model, more power, adds an AI mode | around $299 |
 | **Mini Booster Pro** | Cheaper, simpler | under $100 at times |
 
+## The one everyone's searching: LDM devices
+
+Home devices based on the clinic treatment "LDM water-drop lifting" are Korea's most-searched beauty gadget right now. How they work, the evidence, models and a buying checklist: [LDM beauty devices guide](/posts/ldm-beauty-device-guide-2026/).
+
 ## LED masks: Korea's big beauty companies are in
 
 <img class="inline-sticker" src="/stickers/beauty/sheet-mask.webp" alt="" loading="lazy" />

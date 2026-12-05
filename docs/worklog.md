@@ -61,6 +61,7 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - 'What the subtitles missed' episode posts (need the owner's 3–5 scene notes per episode)
 
 ## Done
+- 12-05 A: Long LDM beauty device guide (ldm-beauty-device-guide-2026, en+ko): what LDM is, why hot (sales/search data), honest evidence, THOME The Glow / Quadcera table, device-type comparison, buying checklist (KCA 2025 ad findings), clinic vs home. Not an ad, no effect claims. Linked from kbeauty-devices-2026.
 - 12-05 A: Concert calendar: src/data/concerts.json (44 sourced shows: Seoul, Europe, Americas, SE Asia) on /concerts/ with region filter (past shows hidden at build + in browser). tools/update_concerts.py + .github/workflows/concerts.yml: weekly Claude web search adds newly announced shows (exact date + official/major-outlet source only; 'auto': true marks them).
 - 12-05 A (owner: concert traffic is high, own this topic): /concerts/ hub (ConcertsHub.astro, en/ko/extra langs; footer + K-Culture topic link) + post kpop-concerts-seoul-2027-schedule (Dec–Feb Seoul shows, verified from Weverse/news; KEEP UPDATED as shows are announced). Spanish full translation done (308).
 - 12-05 A: Spanish (es) re-enabled: dict/es.json, extra-ui es completed, components, places, Caddy retired rule no longer catches es, translate_posts NAMES+es. Full es translation run via batch.
