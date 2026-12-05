@@ -14,7 +14,7 @@ import argparse, json, os, pathlib, re, subprocess, sys, time
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 POSTS = ROOT / 'src/content/posts'
 PENDING = ROOT / 'tools/.translate-batch.json'
-NAMES = {'ja': 'Japanese', 'id': 'Indonesian', 'hu': 'Hungarian', 'de': 'German'}
+NAMES = {'ja': 'Japanese', 'id': 'Indonesian', 'hu': 'Hungarian', 'de': 'German', 'es': 'Spanish'}
 MODEL = os.environ.get('TRANSLATE_MODEL', 'claude-sonnet-5-5')
 # Translate the most useful sections first.
 PRIORITY = {'travel': 0, 'learn': 1, 'idols': 2, 'music': 2, 'dramas': 3, 'beauty': 4}
@@ -24,6 +24,8 @@ NOTES = {
           '- Photo credit lines: "Fotó: <name> / <source>"; KOGL Type 1 is "KOGL 1. típus".',
     'de': '- Use "du" (informal), like a friend talking. Korean place names stay in the usual romanization (Seoul, Busan, Jeju, Gyeongju).\n'
           '- Photo credit lines: "Foto: <name> / <source>"; KOGL Type 1 is "KOGL Typ 1".',
+    'es': '- Neutral international Spanish (understood in Latin America and Spain), "tú", friendly. Korean place names: Seúl, Busan, Jeju, Gyeongju.\n'
+          '- Photo credit lines: "Foto: <name> / <source>"; KOGL Type 1 is "KOGL Tipo 1".',
     'ja': '- Use です/ます style, friendly. Write Korean place names in katakana/kanji as Japanese media do (ソウル, 釜山, 済州島), Hangul in brackets the first time.\n'
           '- Photo credit lines: "写真: <name> / <source>"; KOGL Type 1 is "公共ヌリ第1類型".',
     'id': '- Use "kamu", friendly. Korean place names stay in the usual romanization.\n'

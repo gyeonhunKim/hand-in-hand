@@ -17,7 +17,7 @@ const list: F[] = ((data as any)[(lang === 'ko' ? 'ko' : 'en')] ?? []) as F[];
 const kst = new Date(Date.now() + 9 * 3600_000).toISOString().slice(0, 10);
 const now = list.filter((f) => f.start <= kst && f.end >= kst);
 const soon = list.filter((f) => f.start > kst);
-const fmt = (d: string) => new Date(d + 'T00:00:00Z').toLocaleDateString((lang === 'ko' ? 'ko-KR' : lang === 'ja' ? 'ja-JP' : lang === 'id' ? 'id-ID' : lang === 'hu' ? 'hu-HU' : lang === 'de' ? 'de-DE' : 'en-GB'), { day: 'numeric', month: 'short', timeZone: 'UTC' });
+const fmt = (d: string) => new Date(d + 'T00:00:00Z').toLocaleDateString((lang === 'ko' ? 'ko-KR' : lang === 'ja' ? 'ja-JP' : lang === 'id' ? 'id-ID' : lang === 'hu' ? 'hu-HU' : lang === 'de' ? 'de-DE' : lang === 'es' ? 'es-ES' : 'en-GB'), { day: 'numeric', month: 'short', timeZone: 'UTC' });
 const range = (f: F) => (f.start === f.end ? fmt(f.start) : `${fmt(f.start)} – ${fmt(f.end)}`);
 const updated = (data as any).updated ? String((data as any).updated).slice(0, 10) : '';
 const L = en ? {

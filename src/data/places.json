@@ -16,7 +16,9 @@
     "hu": "Szöul",
     "blurbHu": "Paloták, K-pop, ételek és a Han folyó",
     "de": "Seoul",
-    "blurbDe": "Paläste, K-Pop, Essen und der Han-Fluss"
+    "blurbDe": "Paläste, K-Pop, Essen und der Han-Fluss",
+    "es": "Seúl",
+    "blurbEs": "Palacios, K-pop, comida y el río Han"
   },
   {
     "key": "dmz",
@@ -36,7 +38,9 @@
     "hu": "DMZ",
     "blurbHu": "Egynapos kirándulás a határhoz",
     "de": "DMZ",
-    "blurbDe": "Tagesausflug an die Grenze"
+    "blurbDe": "Tagesausflug an die Grenze",
+    "es": "DMZ",
+    "blurbEs": "Excursión de un día a la frontera"
   },
   {
     "key": "sokcho",
@@ -55,7 +59,9 @@
     "hu": "Szokcso",
     "blurbHu": "Gránitcsúcsok és tengeri piac",
     "de": "Sokcho",
-    "blurbDe": "Granitgipfel und ein Fischmarkt"
+    "blurbDe": "Granitgipfel und ein Fischmarkt",
+    "es": "Sokcho",
+    "blurbEs": "Picos de granito y un mercado de mariscos"
   },
   {
     "key": "gangneung",
@@ -74,7 +80,9 @@
     "hu": "Kangnung",
     "blurbHu": "Kávés utca és strandok",
     "de": "Gangneung",
-    "blurbDe": "Kaffeestraße und Strände"
+    "blurbDe": "Kaffeestraße und Strände",
+    "es": "Gangneung",
+    "blurbEs": "La calle del café y playas"
   },
   {
     "key": "jeonju",
@@ -93,7 +101,9 @@
     "hu": "Csondzsu",
     "blurbHu": "Hanok falu és bibimbap",
     "de": "Jeonju",
-    "blurbDe": "Hanok-Dorf und Bibimbap"
+    "blurbDe": "Hanok-Dorf und Bibimbap",
+    "es": "Jeonju",
+    "blurbEs": "Aldea hanok y bibimbap"
   },
   {
     "key": "gyeongju",
@@ -112,7 +122,9 @@
     "hu": "Kjongdzsu",
     "blurbHu": "Az ezeréves főváros",
     "de": "Gyeongju",
-    "blurbDe": "Die tausendjährige Hauptstadt"
+    "blurbDe": "Die tausendjährige Hauptstadt",
+    "es": "Gyeongju",
+    "blurbEs": "La capital milenaria"
   },
   {
     "key": "pohang",
@@ -131,7 +143,9 @@
     "hu": "Phohang (K-dráma város)",
     "blurbHu": "A Hometown Cha-Cha-Cha tengerparti faluja",
     "de": "Pohang (K-Drama-Stadt)",
-    "blurbDe": "Das Küstendorf aus „Hometown Cha-Cha-Cha“"
+    "blurbDe": "Das Küstendorf aus „Hometown Cha-Cha-Cha“",
+    "es": "Pohang (pueblo de K-drama)",
+    "blurbEs": "El pueblo costero de «Hometown Cha-Cha-Cha»"
   },
   {
     "key": "busan",
@@ -150,7 +164,9 @@
     "hu": "Puszan",
     "blurbHu": "Strandok, halpiac, Gamcheon falu",
     "de": "Busan",
-    "blurbDe": "Strände, Fischmarkt, Gamcheon-Dorf"
+    "blurbDe": "Strände, Fischmarkt, Gamcheon-Dorf",
+    "es": "Busan",
+    "blurbEs": "Playas, mercado de pescado, aldea de Gamcheon"
   },
   {
     "key": "jeju",
@@ -170,6 +186,8 @@
     "hu": "Csedzsu-sziget",
     "blurbHu": "Vulkánok, fekete sertés, mandarin",
     "de": "Insel Jeju",
-    "blurbDe": "Vulkane, schwarzes Schwein, Mandarinen"
+    "blurbDe": "Vulkane, schwarzes Schwein, Mandarinen",
+    "es": "Isla de Jeju",
+    "blurbEs": "Volcanes, cerdo negro, mandarinas"
   }
 ]

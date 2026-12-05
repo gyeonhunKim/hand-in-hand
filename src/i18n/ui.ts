@@ -5,6 +5,7 @@ export const LANGS: { code: Lang; name: string; locale: string; flag: string }[]
   { code: 'en', name: 'English', locale: 'en-GB', flag: 'gb' },
   { code: 'ko', name: '한국어', locale: 'ko-KR', flag: 'kr' },
   { code: 'ja', name: '日本語', locale: 'ja-JP', flag: 'jp' },
+  { code: 'es', name: 'Español', locale: 'es-ES', flag: 'es' },
   { code: 'id', name: 'Bahasa Indonesia', locale: 'id-ID', flag: 'id' },
   { code: 'de', name: 'Deutsch', locale: 'de-DE', flag: 'de' },
   { code: 'hu', name: 'Magyar', locale: 'hu-HU', flag: 'hu' },
