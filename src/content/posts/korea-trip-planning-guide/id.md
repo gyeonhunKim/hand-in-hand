@@ -14,7 +14,7 @@ Checklist dari chingu Korea-mu untuk liburan pertama ke Korea. Simpan ya! ✈️
 - **Musim semi (April)** dan **musim gugur (Oktober–awal November)**: cuaca terbaik. Bunga sakura di musim semi, daun merah dan keemasan di musim gugur.
 - **Musim panas**: panas, lembap, dan ada musim hujan (**장마**, *jangma*) di akhir Juni–Juli.
 - **Musim dingin**: kering dan dingin (Seoul bisa di bawah -10°C), tapi hangat suasananya, lebih murah, dan pas untuk jajanan kaki lima musim dingin.
-- Hindari **Seollal** dan **Chuseok** kalau bisa: tiket transportasi cepat habis. 👉 [Hari libur Korea 2027](/posts/korean-public-holidays-2027/)
+- Hindari **Seollal** dan **Chuseok** kalau bisa: tiket transportasi cepat habis. 👉 [Hari libur Korea 2027](/id/posts/korean-public-holidays-2027/)
 
 Lainnya: [Waktu terbaik berkunjung ke Korea](/id/posts/best-time-to-visit-korea/)
 
@@ -25,10 +25,10 @@ Lainnya: [Waktu terbaik berkunjung ke Korea](/id/posts/best-time-to-visit-korea/
 | 7–10 | Seoul + Busan |
 | 12–14 | Seoul + Busan + Jeju (atau Gyeongju) |
 
-👉 [Itinerary Seoul 5 hari](/posts/seoul-5-day-itinerary/)
+👉 [Itinerary Seoul 5 hari](/id/posts/seoul-5-day-itinerary/)
 
 ## 3. Izin masuk
-Cek apakah paspormu butuh **K-ETA** (izin perjalanan elektronik) atau visa, di situs resmi, sebelum memesan. Aturannya berbeda untuk tiap negara, jadi pemegang paspor Indonesia wajib cek dulu. 👉 [K-ETA dijelaskan](/posts/korea-travel-k-eta-2027/)
+Cek apakah paspormu butuh **K-ETA** (izin perjalanan elektronik) atau visa, di situs resmi, sebelum memesan. Aturannya berbeda untuk tiap negara, jadi pemegang paspor Indonesia wajib cek dulu. 👉 [K-ETA dijelaskan](/id/posts/korea-travel-k-eta-2027/)
 
 ## 4. Uang
 - Kartu (Visa/Mastercard) bisa dipakai hampir di mana saja, termasuk taksi dan minimarket.
@@ -42,7 +42,7 @@ Beli **eSIM** atau SIM sebelum berangkat, atau ambil di bandara. Wi-Fi ada di ma
 **Google Maps tidak memberi petunjuk arah lengkap di Korea.** Pakai **Naver Map** atau **KakaoMap**. 👉 [Aplikasi wajib untuk liburan ke Korea](/id/posts/korea-travel-apps/)
 
 ## 7. Berkeliling
-Beli kartu **T-money** di minimarket mana saja untuk kereta bawah tanah dan bus. Kereta cepat **KTX** menempuh Seoul–Busan sekitar 2,5 jam. 👉 [Transportasi di Korea](/posts/getting-around-korea/)
+Beli kartu **T-money** di minimarket mana saja untuk kereta bawah tanah dan bus. Kereta cepat **KTX** menempuh Seoul–Busan sekitar 2,5 jam. 👉 [Transportasi di Korea](/id/posts/getting-around-korea/)
 
 ## 8. Kabar baik soal colokan 🔌
 Korea memakai **220V dan colokan dua kaki bulat (tipe C/F)**, sama seperti di Indonesia dan sebagian besar Eropa. Tidak perlu adaptor!
@@ -66,6 +66,6 @@ Yang selalu kubilang ke teman-temanku:
 
 <div class="kcorner">
 
-3 ungkapan yang paling sering kamu pakai: **안녕하세요** (halo), **감사합니다** (terima kasih), **이거 주세요** (yang ini, tolong). 👉 [Tabel bahasa Korea untuk bertahan hidup](/posts/korean-word-charts/)
+3 ungkapan yang paling sering kamu pakai: **안녕하세요** (halo), **감사합니다** (terima kasih), **이거 주세요** (yang ini, tolong). 👉 [Tabel bahasa Korea untuk bertahan hidup](/id/posts/korean-word-charts/)
 
 </div>

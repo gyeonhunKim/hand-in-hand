@@ -42,12 +42,12 @@ Ha láttál már bármilyen SEVENTEEN varietéklipet, valószínűleg először 
 
 Seungkwan gyakran mesél arról, hogy Csedzsun nőtt fel, és a rajongók emiatt is ellátogatnak a szigetre. Utat tervezel?
 
-- [Csedzsu útikalauz](/posts/jeju-travel-guide/) · [Csedzsu télen](/posts/jeju-in-winter-guide/) · [Top 5 program Csedzsun](/posts/top5-things-to-do-in-jeju/)
+- [Csedzsu útikalauz](/hu/posts/jeju-travel-guide/) · [Csedzsu télen](/hu/posts/jeju-in-winter-guide/) · [Top 5 program Csedzsun](/hu/posts/top5-things-to-do-in-jeju/)
 
 ## Rajongói koreai, amire szükséged lesz
 
 - **승관아 생일 축하해!** (Seungkwan-a saengil chukahae): Boldog születésnapot, Seungkwan! → [Boldog születésnapot koreaiul](/hu/posts/how-to-say-happy-birthday-in-korean/)
 - **화이팅!** (hwaiting): hajrá! → [mit jelent a hwaiting](/learn/hwaiting/)
-- Még: [januári idolszületésnapok](/posts/kpop-january-2027-guide/) · [születésnapi kávézó útmutató](/posts/kpop-birthday-cafe-guide/)
+- Még: [januári idolszületésnapok](/hu/posts/kpop-january-2027-guide/) · [születésnapi kávézó útmutató](/hu/posts/kpop-birthday-cafe-guide/)
 
 Az itt szereplő tények hivatalos bejelentésekből és nagy médiumoktól származnak (lásd a forrásokat).

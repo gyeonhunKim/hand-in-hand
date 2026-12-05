@@ -36,7 +36,7 @@ Tipp: ha ismerkedni szeretnél, **Hongdaeben** szállj meg, ha csendes reggeleke
 
 </div>
 
-👉 [Szöul városoldal](/seoul/) · [Noraebang és coin noraebang](/posts/noraebang-coin-noraebang-guide/)
+👉 [Szöul városoldal](/seoul/) · [Noraebang és coin noraebang](/hu/posts/noraebang-coin-noraebang-guide/)
 
 ## 2. Puszan (Busan): a tenger gyalogosan
 
@@ -62,7 +62,7 @@ Csondzsu tökéletes 1–2 éjszakás szólóút: minden gyalog elérhető, és 
 - **Egyedül enni:** reggelire **kongnamul gukbap** (szójacsírás leves), ebédre bibimbap.
 - **Tipp:** hétköznap menj. Hétvégén tele van koreai egynapos kirándulókkal.
 
-👉 [Csondzsu útikalauz](/posts/jeonju-travel-guide/)
+👉 [Csondzsu útikalauz](/hu/posts/jeonju-travel-guide/)
 
 ## 4. Kangnung (Gangneung): egy vonat, egy tenger, egy kávé
 
@@ -70,7 +70,7 @@ Két óra KTX-szel Szöulból, és már egyedül ülsz egy kávézóban a Keleti
 
 - **Egyedül enni:** a Chodang lágy tofu egy főnek is tökéletes.
 
-👉 [Kangnung K-dráma egynapos kirándulás](/posts/gangneung-kdrama-day-trip/)
+👉 [Kangnung K-dráma egynapos kirándulás](/hu/posts/gangneung-kdrama-day-trip/)
 
 ## 5. Csedzsu (Jeju): az Olle ösvény és a vendégházkultúra
 
@@ -99,9 +99,9 @@ A legalulértékeltebb szólóélmény Koreában? Egy **coin noraebang** este 11
 
 ## Továbbiak egyedül utazóknak
 
-- [Egyedül utazás Koreában: biztonság, egyedül evés és tippek nőknek](/posts/solo-travel-korea/)
-- [PC bang útmutató](/posts/pc-bang-guide/)
-- [Jjimjilbang útmutató](/posts/jjimjilbang-guide/)
+- [Egyedül utazás Koreában: biztonság, egyedül evés és tippek nőknek](/hu/posts/solo-travel-korea/)
+- [PC bang útmutató](/hu/posts/pc-bang-guide/)
+- [Jjimjilbang útmutató](/hu/posts/jjimjilbang-guide/)
 
 <div class="kcorner">
 

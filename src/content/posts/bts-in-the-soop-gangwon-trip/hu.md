@@ -62,7 +62,7 @@ Az árak évszakonként változnak (Phjongcsangban a síszezon a csúcs). **Indu
 ## Még több BTS Koreában
 
 - Minden BTS-helyszín Szöulban, Kangnungban és Puszanban 👉 [BTS places in Korea](/hu/posts/bts-places-in-korea-army-guide/)
-- Kangnung a BTS-en túl 👉 [Gangneung & Sokcho guide](/posts/gangneung-sokcho-travel-guide/)
-- Tanulj koreaiul a dalaikkal 👉 [Korean with BTS songs](/posts/learn-korean-with-bts-songs/)
+- Kangnung a BTS-en túl 👉 [Gangneung & Sokcho guide](/hu/posts/gangneung-sokcho-travel-guide/)
+- Tanulj koreaiul a dalaikkal 👉 [Korean with BTS songs](/hu/posts/learn-korean-with-bts-songs/)
 
 Az értékelés a műsorról alkotott saját véleményünk. A helyszínek hivatalos közleményekből és jelentős médiumokból származnak (lásd a forrásokat). Nem listázunk magánházakat vagy olyasmit, ami nem látogatható.

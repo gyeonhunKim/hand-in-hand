@@ -50,6 +50,6 @@ sources:
 ## 授賞式シーズンの韓国語
 
 - **대상**（テサン）: 大賞 · **본상**（ポンサン）: 本賞 · **신인상**（シニンサン）: 新人賞
-- **수상 소감**（スサン ソガム）: 受賞スピーチ · **1위 축하해!**: 1位おめでとう！ [韓国語で「おめでとう」](/posts/how-to-say-congratulations-in-korean/)
+- **수상 소감**（スサン ソガム）: 受賞スピーチ · **1위 축하해!**: 1位おめでとう！ [韓国語で「おめでとう」](/ja/posts/how-to-say-congratulations-in-korean/)
 
 もっと: [韓国の音楽授賞式をわかりやすく](/ja/posts/korean-music-award-shows-explained/) · [2026年のK-POPを振り返る](/ja/posts/kpop-2026-year-in-review/)

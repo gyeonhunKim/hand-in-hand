@@ -62,26 +62,26 @@ Tiket masuk istana sudah bertahan di beberapa ribu won selama sekitar 20 tahun, 
 | eSIM dan transfer bandara | ₩50.000 | |
 | **Total** | **sekitar ₩1.215.000** | Belum termasuk belanja |
 
-👉 Rute yang menjadi dasar contoh ini: [7 hari di Korea: Seoul, Gyeongju dan Busan](/posts/korea-7-day-itinerary/)
+👉 Rute yang menjadi dasar contoh ini: [7 hari di Korea: Seoul, Gyeongju dan Busan](/id/posts/korea-7-day-itinerary/)
 
 ## Ke mana uangnya pergi
-- **Hotel**: harga di Seoul naik di akhir pekan, hari libur, dan saat ada konser besar. Pesan lebih awal dan cari satu-dua stasiun dari Myeongdong atau Hongdae. 👉 [Tempat menginap di Seoul](/posts/where-to-stay-in-seoul/)
+- **Hotel**: harga di Seoul naik di akhir pekan, hari libur, dan saat ada konser besar. Pesan lebih awal dan cari satu-dua stasiun dari Myeongdong atau Hongdae. 👉 [Tempat menginap di Seoul](/id/posts/where-to-stay-in-seoul/)
 - **Makanan**: murah kalau kamu makan seperti orang Korea; jadi mahal kalau tiap malam BBQ, seafood dan minum.
 - **Belanja**: bagian yang paling sering jebol. K-beauty murah per item, tapi cepat menumpuk.
 
 ## Biaya yang sering terlupa
-- **KTX** kalau kamu keluar Seoul: pesan tiket biasa lebih awal daripada otomatis membeli rail pass. 👉 [Cara pesan tiket KTX](/posts/how-to-book-ktx-foreigner/)
+- **KTX** kalau kamu keluar Seoul: pesan tiket biasa lebih awal daripada otomatis membeli rail pass. 👉 [Cara pesan tiket KTX](/id/posts/how-to-book-ktx-foreigner/)
 - **Taksi larut malam**: ada biaya tambahan mulai sekitar pukul 22.00.
-- **Biaya kartu dari bank di negaramu**: Korea ramah kartu, jadi kartu tanpa biaya luar negeri atau WOWPASS bisa menghemat banyak. 👉 [Uang di Korea: kartu, tunai dan WOWPASS](/posts/money-in-korea-cards-cash/)
+- **Biaya kartu dari bank di negaramu**: Korea ramah kartu, jadi kartu tanpa biaya luar negeri atau WOWPASS bisa menghemat banyak. 👉 [Uang di Korea: kartu, tunai dan WOWPASS](/id/posts/money-in-korea-cards-cash/)
 - **Bagasi**: tambahan bagasi untuk pulang kalau kamu banyak belanja.
 
 ## Cara berhemat tanpa kehilangan pengalaman
 - **Jadikan makan siang sebagai makan besar.** Banyak restoran punya **paket makan siang** (점심 특선), dan tempat **백반** (*baekban*, paket nasi lengkap) memberi makan pekerja kantoran dengan enak dan murah.
-- **Pakai minimarket** untuk sarapan dan minuman. 👉 [Top 5 minimarket Korea](/posts/top5-korean-convenience-store/)
-- **Cari restoran enak dan murah ala orang Korea.** 👉 [Cara orang Korea mencari restoran enak](/posts/how-koreans-find-good-restaurants/)
+- **Pakai minimarket** untuk sarapan dan minuman. 👉 [Top 5 minimarket Korea](/id/posts/top5-korean-convenience-store/)
+- **Cari restoran enak dan murah ala orang Korea.** 👉 [Cara orang Korea mencari restoran enak](/id/posts/how-koreans-find-good-restaurants/)
 - **Pakai hanbok ke istana** (gratis masuk) dan nikmati wisata gratis: pasar, taman, Sungai Han, halaman kuil.
-- **Ambil tax refund.** Tunjukkan paspor saat belanja di toko bertanda Tax Free. 👉 [Apa yang dibeli di Korea](/posts/what-to-buy-in-korea/)
-- **Tempelkan kartu saat turun bus** supaya transfer gratisnya berlaku. 👉 [Transportasi di Korea](/posts/getting-around-korea/)
+- **Ambil tax refund.** Tunjukkan paspor saat belanja di toko bertanda Tax Free. 👉 [Apa yang dibeli di Korea](/id/posts/what-to-buy-in-korea/)
+- **Tempelkan kartu saat turun bus** supaya transfer gratisnya berlaku. 👉 [Transportasi di Korea](/id/posts/getting-around-korea/)
 
 <div class="localtip">
 

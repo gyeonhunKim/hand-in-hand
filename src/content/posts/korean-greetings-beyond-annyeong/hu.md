@@ -44,7 +44,7 @@ Kilépsz egy kávézóból? Te azt mondod, **안녕히 계세요**; a személyze
 ## Mit mondanak az eladók (és mit válaszolj)
 - **어서 오세요!** (*eoseo oseyo*, üdvözöljük!) amikor belépsz. Nem kell válaszolnod; egy kis biccentés vagy egy **안녕하세요** tökéletes.
 - **감사합니다!** amikor fizetsz vagy távozol. Válaszolj te is **감사합니다**-val, vagy **수고하세요**-val.
-- 👉 Éttermekbe: [Top 5 koreai éttermi kifejezés](/posts/top5-korean-restaurant-phrases/) · szállodába: [koreai kifejezések szállodába](/posts/korean-phrases-for-hotels/)
+- 👉 Éttermekbe: [Top 5 koreai éttermi kifejezés](/hu/posts/top5-korean-restaurant-phrases/) · szállodába: [koreai kifejezések szállodába](/hu/posts/korean-phrases-for-hotels/)
 
 ## Meghajlás
 Az 안녕하세요 mellé egy kis **biccentés vagy enyhe meghajlás** jár, főleg idősebbeknek. A mélyebb meghajlás hivatalos pillanatokra való. Nem kell tökéletesnek lennie; egy mosoly és egy biccentés már udvariasnak tűnik.
@@ -55,7 +55,7 @@ Az 안녕하세요 mellé egy kis **biccentés vagy enyhe meghajlás** jár, fő
 
 ## Ünnepi jókívánságok
 - Újév és Szollal: **새해 복 많이 받으세요!** (*saehae bok mani badeuseyo*, sok szerencsét az új évben)
-- Karácsony: **메리 크리스마스!** 👉 [Hogy mondod koreaiul, hogy boldog karácsonyt](/posts/merry-christmas-in-korean/)
+- Karácsony: **메리 크리스마스!** 👉 [Hogy mondod koreaiul, hogy boldog karácsonyt](/hu/posts/merry-christmas-in-korean/)
 - Csuszok: **즐거운 추석 보내세요!** (*jeulgeoun chuseok bonaeseyo*)
 
 ## A K-pop köszönés

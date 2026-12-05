@@ -26,7 +26,7 @@ Banyak lightstick resmi terhubung lewat Bluetooth di venue, jadi warnanya beruba
 ## Etiket
 Ikuti aturan venue soal kamera, jangan menghalangi penonton lain dengan banner besar, dan bersikap baik saat mengantre. 💖
 
-👉 Rencanakan seluruh perjalanannya: [Liburan fans K-pop ke Seoul: 3 hari](/posts/kpop-fan-trip-seoul-3-days/)
+👉 Rencanakan seluruh perjalanannya: [Liburan fans K-pop ke Seoul: 3 hari](/id/posts/kpop-fan-trip-seoul-3-days/)
 
 <div class="kcorner">
 
@@ -34,4 +34,4 @@ Buat banner dalam bahasa Korea! Yang mudah: **사랑해** (aku cinta kamu), **�
 
 </div>
 
-👉 Datang ke Korea untuk nonton konser? [Venue konser K-pop di Seoul: cara ke sana dan tempat menginap](/posts/seoul-kpop-concert-venues-where-to-stay/)
+👉 Datang ke Korea untuk nonton konser? [Venue konser K-pop di Seoul: cara ke sana dan tempat menginap](/id/posts/seoul-kpop-concert-venues-where-to-stay/)

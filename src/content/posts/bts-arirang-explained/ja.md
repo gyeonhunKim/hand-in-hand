@@ -47,7 +47,7 @@ sources:
 ## どこから聴く？
 1. **「SWIM」**を見てから、『ARIRANG』を1曲目から聴く。
 2. 民謡のバージョンを探して（旌善アリランや珍島アリランがおすすめ）、「SWIM」の中のメロディーを聴き取ってみる。
-3. ファン用語を知りたいなら 👉 [K-POPファン用語トップ5](/posts/top5-kpop-fan-words/) · [2026年のK-POPを振り返る](/ja/posts/kpop-2026-year-in-review/)
+3. ファン用語を知りたいなら 👉 [K-POPファン用語トップ5](/ja/posts/top5-kpop-fan-words/) · [2026年のK-POPを振り返る](/ja/posts/kpop-2026-year-in-review/)
 
 <div class="kcorner">
 
@@ -57,4 +57,4 @@ sources:
 
 *これはアルバムタイトルについての韓国人ファンの見方です。ツアー日程は変わるので、BTSの公式チャンネルで確認してください。*
 
-BTSをもっと: [BTSってどんなグループ？入門ガイド](/ja/posts/who-are-bts/) · [韓国のBTSゆかりの地](/ja/posts/bts-places-in-korea-army-guide/) · [BTSの曲名で韓国語を覚えよう](/posts/learn-korean-with-bts-songs/)
+BTSをもっと: [BTSってどんなグループ？入門ガイド](/ja/posts/who-are-bts/) · [韓国のBTSゆかりの地](/ja/posts/bts-places-in-korea-army-guide/) · [BTSの曲名で韓国語を覚えよう](/ja/posts/learn-korean-with-bts-songs/)

@@ -68,8 +68,8 @@ Preise und Fahrpläne ändern sich. **Prüfe sie vor der Reise.** Die komplette 
 
 ## Mehr
 
-- Neu bei ATEEZ? 👉 [Who is ATEEZ](/posts/who-are-ateez/)
-- Folge 2: ZB1 Kim Tae-rae in Mungyeong 👉 [Hidden Trip 2 Mungyeong](/posts/zb1-taerae-hidden-trip-mungyeong/)
+- Neu bei ATEEZ? 👉 [Who is ATEEZ](/de/posts/who-are-ateez/)
+- Folge 2: ZB1 Kim Tae-rae in Mungyeong 👉 [Hidden Trip 2 Mungyeong](/de/posts/zb1-taerae-hidden-trip-mungyeong/)
 - Folge 1: BTS in Gangwon 👉 [BTS In the SOOP trip](/de/posts/bts-in-the-soop-gangwon-trip/)
 - Die ganze Serie 👉 [Follow Idols Around Korea](/idol-trips/)
 

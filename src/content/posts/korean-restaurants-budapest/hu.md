@@ -31,7 +31,7 @@ Koreai vagyok, Budapesten élek. **Hová megyek, amikor hiányzik a koreai kaja?
 - **Cím:** Liliom utca 39, 1092 Budapest (IX. kerület), az éttermi listák szerint
 - A nyitvatartás oldalanként eltérően szerepel, ezért indulás előtt ellenőrizd
 
-**Ezt rendeld, ha:** legalább hárman vagytok, vagy a teljes koreai BBQ élményt szeretnéd, amit a drámákban láttál. Most próbálod először? Előbb olvasd el a [koreai BBQ útmutatónkat](/posts/korean-bbq-guide/).
+**Ezt rendeld, ha:** legalább hárman vagytok, vagy a teljes koreai BBQ élményt szeretnéd, amit a drámákban láttál. Most próbálod először? Előbb olvasd el a [koreai BBQ útmutatónkat](/hu/posts/korean-bbq-guide/).
 
 ## 3. The Ryu (류식당) — tonkatsu és dzsolmjon
 
@@ -60,4 +60,4 @@ Koreai vagyok, Budapesten élek. **Hová megyek, amikor hiányzik a koreai kaja?
 - **이거 하나 더 주세요** (*igeo hana deo juseyo*) — Ebből kérek még egyet
 - **덜 맵게 해주세요** (*deol maepge haejuseyo*) — Kevésbé csípősen kérem
 
-**Még Budapest:** [Budapesti termálfürdők](/hu/posts/budapest-thermal-baths-guide/) · [Budapesti karácsonyi vásár](/hu/posts/budapest-christmas-market-guide/) · [Egynapos kirándulások Budapestről](/posts/day-trips-from-budapest/) · [Koreai kaja vs európai kocsmakaja](/posts/korean-food-vs-european-pub-food/)
+**Még Budapest:** [Budapesti termálfürdők](/hu/posts/budapest-thermal-baths-guide/) · [Budapesti karácsonyi vásár](/hu/posts/budapest-christmas-market-guide/) · [Egynapos kirándulások Budapestről](/hu/posts/day-trips-from-budapest/) · [Koreai kaja vs európai kocsmakaja](/hu/posts/korean-food-vs-european-pub-food/)

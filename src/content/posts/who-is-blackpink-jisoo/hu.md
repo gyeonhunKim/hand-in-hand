@@ -52,6 +52,6 @@ A koreaiak a komolyan színészkedő idolokat **연기돌**-nak (yeongidol) hív
 
 - **지수야 생일 축하해!** (Jisu-ya saengil chukahae): Boldog születésnapot, Jisoo! → [Boldog születésnapot koreaiul](/hu/posts/how-to-say-happy-birthday-in-korean/)
 - **최애** (choeae): a kedvenc tagod → [Mit jelent a choeae](/learn/choeae/)
-- Még 👉 [januári idolszületésnapok](/posts/kpop-january-2027-guide/) · [születésnapi kávézó útmutató](/posts/kpop-birthday-cafe-guide/)
+- Még 👉 [januári idolszületésnapok](/hu/posts/kpop-january-2027-guide/) · [születésnapi kávézó útmutató](/hu/posts/kpop-birthday-cafe-guide/)
 
 Az itt szereplő tények hivatalos bejelentésekből és nagy médiumoktól származnak (lásd a forrásokat).

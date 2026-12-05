@@ -26,7 +26,7 @@ Sok hivatalos lightstick Bluetooth-szal csatlakozik a helyszínen, így a színe
 ## Illem
 Tartsd be a helyszín szabályait a kamerákra vonatkozóan, ne takard el a többieket nagy táblákkal, és légy kedves a sorban. 💖
 
-👉 Tervezd meg az egész utat: [K-pop rajongói út Szöulba: 3 nap](/posts/kpop-fan-trip-seoul-3-days/)
+👉 Tervezd meg az egész utat: [K-pop rajongói út Szöulba: 3 nap](/hu/posts/kpop-fan-trip-seoul-3-days/)
 
 <div class="kcorner">
 
@@ -34,4 +34,4 @@ Csinálj koreai táblát! Könnyűek: **사랑해** (szeretlek), **보고 싶었
 
 </div>
 
-👉 Koncertre jössz Koreába? [K-pop koncerthelyszínek Szöulban: hogyan juss el és hol szállj meg](/posts/seoul-kpop-concert-venues-where-to-stay/)
+👉 Koncertre jössz Koreába? [K-pop koncerthelyszínek Szöulban: hogyan juss el és hol szállj meg](/hu/posts/seoul-kpop-concert-venues-where-to-stay/)

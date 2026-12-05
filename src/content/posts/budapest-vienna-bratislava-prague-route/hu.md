@@ -10,7 +10,7 @@ pubDate: 2026-12-03T12:20:00Z
 ---
 <p class="muted" style="font-size:.78rem">Fotó: KChingu</p>
 
-Sok első európai útra induló nyugatra veszi az irányt. Budapesten élek, és a barátaimnak a legszívesebben **négy közép-európai várost** ajánlom: vonattal 1–4 órányira vannak egymástól, könnyű összekötni őket, és általában olcsóbbak, mint Nyugat-Európa. Hogy miért szeretik a koreaiak ezt a régiót 👉 [Miért szeretik a koreaiak Közép-Európát](/posts/why-koreans-love-central-europe/)
+Sok első európai útra induló nyugatra veszi az irányt. Budapesten élek, és a barátaimnak a legszívesebben **négy közép-európai várost** ajánlom: vonattal 1–4 órányira vannak egymástól, könnyű összekötni őket, és általában olcsóbbak, mint Nyugat-Európa. Hogy miért szeretik a koreaiak ezt a régiót 👉 [Miért szeretik a koreaiak Közép-Európát](/hu/posts/why-koreans-love-central-europe/)
 
 > Gyors válasz: **Budapest → Bécs → Pozsony → Prága** (vagy fordítva), **7–9 nap**, végig vonattal.
 
@@ -38,10 +38,10 @@ Az idők és az árak vonatonként eltérnek. **Nézd meg** a nemzeti vasúti ap
 
 ### Budapest
 Európa egyik legszebb esti panorámája, és ott vannak a fürdők is.
-👉 [Budapesti éjszakai séta](/posts/hungary-notes-budapest-night-view/) · [Termálfürdők](/hu/posts/budapest-thermal-baths-guide/) · [6 egynapos kirándulás](/posts/day-trips-from-budapest/)
+👉 [Budapesti éjszakai séta](/hu/posts/hungary-notes-budapest-night-view/) · [Termálfürdők](/hu/posts/budapest-thermal-baths-guide/) · [6 egynapos kirándulás](/hu/posts/day-trips-from-budapest/)
 
 ### Bécs
-Paloták, múzeumok, régi kávéházak. Vásárláshoz ott van a közeli outlet 👉 [Parndorf outlet és áfa-visszatérítés](/posts/parndorf-outlet-tax-refund-guide/)
+Paloták, múzeumok, régi kávéházak. Vásárláshoz ott van a közeli outlet 👉 [Parndorf outlet és áfa-visszatérítés](/hu/posts/parndorf-outlet-tax-refund-guide/)
 
 ### Pozsony
 Kicsi, gyalog bejárható óváros. Köszönj be **Čumilnak**, a csatornanyílásból kikukucskáló bronzmunkásnak.
@@ -57,7 +57,7 @@ Károly híd, óváros és **cseh sör**.
 
 *Sörkóstoló Prágában. Fotó: KChingu.*
 
-Hogyan viszonyul a kocsmai kaja a koreai ételekhez 👉 [Koreai ételek vs. európai kocsmai ételek](/posts/korean-food-vs-european-pub-food/)
+Hogyan viszonyul a kocsmai kaja a koreai ételekhez 👉 [Koreai ételek vs. európai kocsmai ételek](/hu/posts/korean-food-vs-european-pub-food/)
 
 ## Melyik irányba?
 - A **beérkező és hazainduló járatod** döntsön. Prágába érkezel? Akkor fordítva told végig.

@@ -43,13 +43,13 @@ A forró italokhoz gyakran **pohárdepozit** jár: add vissza a poharat, és vis
 - A vásári étel drágább, mint az étterem: nassolj, aztán vacsorázz máshol.
 - A legtöbb standnál lehet kártyával fizetni; legyen nálad egy kis **forint** készpénz.
 - Vigyázz a zsebtolvajokra.
-- Utána sétálj egyet éjjel a Duna mentén 👉 [Budapesti esti séta](/posts/hungary-notes-budapest-night-view/)
+- Utána sétálj egyet éjjel a Duna mentén 👉 [Budapesti esti séta](/hu/posts/hungary-notes-budapest-night-view/)
 
 ## Add hozzá Bécset és Pozsonyt
 Bécs vonattal körülbelül 2 óra 40 perc, Pozsony még közelebb van 👉 [Budapest–Bécs–Pozsony–Prága útvonal](/hu/posts/budapest-vienna-bratislava-prague-route/)
 
 ## És a karácsony Koreában?
-Koreában a karácsony inkább a **pároké**, mint a családé 👉 [Karácsony Szöulban (Seoul) 2026](/posts/christmas-in-seoul-2026/) · [Boldog karácsonyt koreaiul](/posts/merry-christmas-in-korean/)
+Koreában a karácsony inkább a **pároké**, mint a családé 👉 [Karácsony Szöulban (Seoul) 2026](/hu/posts/christmas-in-seoul-2026/) · [Boldog karácsonyt koreaiul](/hu/posts/merry-christmas-in-korean/)
 
 <div class="kcorner">
 

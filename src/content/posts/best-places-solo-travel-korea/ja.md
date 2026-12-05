@@ -36,7 +36,7 @@ image: /photos/kto-bukchon-alley.webp
 
 </div>
 
-👉 [ソウルの都市ボード](/seoul/) · [Noraebang & coin noraebang](/posts/noraebang-coin-noraebang-guide/)
+👉 [ソウルの都市ボード](/seoul/) · [Noraebang & coin noraebang](/ja/posts/noraebang-coin-noraebang-guide/)
 
 ## 2. 釜山(부산):歩いて楽しむ海
 
@@ -62,7 +62,7 @@ image: /photos/kto-bukchon-alley.webp
 - **一人ごはん:** 朝は**kongnamul gukbap**(もやしスープ)、昼はビビンバ。
 - **コツ:** 平日に行きましょう。週末は韓国人の日帰り客でいっぱいです。
 
-👉 [全州旅行ガイド](/posts/jeonju-travel-guide/)
+👉 [全州旅行ガイド](/ja/posts/jeonju-travel-guide/)
 
 ## 4. 江陵(강릉):電車で一本、海、そしてコーヒー
 
@@ -70,7 +70,7 @@ image: /photos/kto-bukchon-alley.webp
 
 - **一人ごはん:** 草堂スンドゥブは一人でも問題なく食べられます。
 
-👉 [江陵K-ドラマ日帰り旅](/posts/gangneung-kdrama-day-trip/)
+👉 [江陵K-ドラマ日帰り旅](/ja/posts/gangneung-kdrama-day-trip/)
 
 ## 5. 済州島(제주):オルレ道とゲストハウス文化
 
@@ -99,9 +99,9 @@ image: /photos/kto-bukchon-alley.webp
 
 ## 一人旅の方へ、もっと読む
 
-- [韓国一人旅:安全面、一人ごはん、女性向けのコツ](/posts/solo-travel-korea/)
-- [PC bangガイド](/posts/pc-bang-guide/)
-- [Jjimjilbangガイド](/posts/jjimjilbang-guide/)
+- [韓国一人旅:安全面、一人ごはん、女性向けのコツ](/ja/posts/solo-travel-korea/)
+- [PC bangガイド](/ja/posts/pc-bang-guide/)
+- [Jjimjilbangガイド](/ja/posts/jjimjilbang-guide/)
 
 <div class="kcorner">
 

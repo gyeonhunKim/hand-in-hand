@@ -43,13 +43,13 @@ Bei heißen Getränken gibt es oft ein **Becherpfand**: Gib den Becher zurück u
 - Essen auf dem Markt kostet mehr als im Restaurant: Nimm einen Snack und iss anderswo zu Abend.
 - An den meisten Ständen kannst du mit Karte zahlen; hab trotzdem etwas **Forint** in bar dabei.
 - Pass auf Taschendiebe auf.
-- Danach: Spaziere nachts an der Donau entlang 👉 [Nachtspaziergang in Budapest](/posts/hungary-notes-budapest-night-view/)
+- Danach: Spaziere nachts an der Donau entlang 👉 [Nachtspaziergang in Budapest](/de/posts/hungary-notes-budapest-night-view/)
 
 ## Wien und Bratislava dazunehmen
 Wien ist mit dem Zug etwa 2 Std. 40 Min. entfernt, Bratislava sogar noch näher 👉 [Route Budapest–Wien–Bratislava–Prag](/de/posts/budapest-vienna-bratislava-prague-route/)
 
 ## Und Weihnachten in Korea?
-In Korea ist Weihnachten eher ein **Fest für Paare** als eines für die Familie 👉 [Weihnachten in Seoul 2026](/posts/christmas-in-seoul-2026/) · [Frohe Weihnachten auf Koreanisch](/posts/merry-christmas-in-korean/)
+In Korea ist Weihnachten eher ein **Fest für Paare** als eines für die Familie 👉 [Weihnachten in Seoul 2026](/de/posts/christmas-in-seoul-2026/) · [Frohe Weihnachten auf Koreanisch](/de/posts/merry-christmas-in-korean/)
 
 <div class="kcorner">
 

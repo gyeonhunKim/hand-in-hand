@@ -37,10 +37,10 @@ sources:
 
 ## 集まるエリア
 - **弘大・上水（サンス）・延南（ヨンナム）**: いちばんの中心地で、小さなカフェが何十軒も。
-- **聖水**: おしゃれなカフェとポップアップ。👉 [聖水ガイド](/posts/seongsu-seoul-guide/)
-- グループによっては**事務所の近く**。👉 [ソウルのK-POPスポット](/posts/seoul-kpop-places-guide/)
+- **聖水**: おしゃれなカフェとポップアップ。👉 [聖水ガイド](/ja/posts/seongsu-seoul-guide/)
+- グループによっては**事務所の近く**。👉 [ソウルのK-POPスポット](/ja/posts/seoul-kpop-places-guide/)
 
-ファンが出す**誕生日の地下鉄広告**も、特に弘大入口駅や三成駅のような大きな駅で見られます。👉 [韓国の誕生日文化](/posts/korean-birthday-culture/)
+ファンが出す**誕生日の地下鉄広告**も、特に弘大入口駅や三成駅のような大きな駅で見られます。👉 [韓国の誕生日文化](/ja/posts/korean-birthday-culture/)
 
 ## マナー（必ず読んでね）
 - **何か買う。** カフェはお店なので、特典はたいてい注文とセットです。
@@ -51,7 +51,7 @@ sources:
 - 無料の特典を高値で転売しない。ファンが本当に嫌がることです。
 
 ## 1日コースにしよう
-1つのエリアで3〜5軒をマップにまとめ、先着特典のために早めにスタートし、最後はK-POPショップかカラオケで締め。👉 [K-POPファンのソウル3日間](/posts/kpop-fan-trip-seoul-3-days/) · [トレカガイド](/ja/posts/kpop-photocard-guide/)
+1つのエリアで3〜5軒をマップにまとめ、先着特典のために早めにスタートし、最後はK-POPショップかカラオケで締め。👉 [K-POPファンのソウル3日間](/ja/posts/kpop-fan-trip-seoul-3-days/) · [トレカガイド](/ja/posts/kpop-photocard-guide/)
 
 <div class="kcorner">
 

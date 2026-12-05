@@ -65,4 +65,4 @@ A kávézók és dátumok évről évre változnak, ezért **indulás előtt né
 2. Nézz *I-LAND* részleteket, hogy lásd, honnan jön a csapat.
 3. Koncert előtt tanuld meg a skandálásokat: [K-pop koncert illem és skandálások](/hu/posts/kpop-concert-etiquette-fanchant/).
 
-Még több rajongói kultúra egy koreai magyarázatával: [Hogyan ünneplik a koreaiak a születésnapot](/posts/korean-birthday-culture/) · [A K-pop generációk magyarázata](/posts/kpop-generations-explained/).
+Még több rajongói kultúra egy koreai magyarázatával: [Hogyan ünneplik a koreaiak a születésnapot](/hu/posts/korean-birthday-culture/) · [A K-pop generációk magyarázata](/hu/posts/kpop-generations-explained/).

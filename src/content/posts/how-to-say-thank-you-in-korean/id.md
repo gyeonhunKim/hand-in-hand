@@ -22,7 +22,7 @@ words: [gamsa]
 Ada juga **감사해요** (*gamsahaeyo*), lebih lembut dari 감사합니다, dan **대단히 감사합니다** (terima kasih banyak) yang sangat formal, yang sering kamu dengar di pengumuman.
 
 ## Cara mengucapkan 감사합니다
-Ditulis *gam-sa-ham-ni-da* tapi terdengar seperti **"gam-sa-ham-NI-da"**, karena ㅂ pada 합 berubah jadi bunyi "m". Ucapkan dengan cepat sambil sedikit mengangguk. Tips pengucapan 👉 [Tips pengucapan bahasa Korea](/posts/korean-pronunciation-tips/)
+Ditulis *gam-sa-ham-ni-da* tapi terdengar seperti **"gam-sa-ham-NI-da"**, karena ㅂ pada 합 berubah jadi bunyi "m". Ucapkan dengan cepat sambil sedikit mengangguk. Tips pengucapan 👉 [Tips pengucapan bahasa Korea](/id/posts/korean-pronunciation-tips/)
 
 ## Supaya lebih kuat
 
@@ -51,15 +51,15 @@ Orang Korea jarang mengucapkan "sama-sama" secara harfiah. Biasanya:
 | Turun dari taksi | **감사합니다, 안녕히 계세요** |
 | Orang asing menunjukkan jalan | **정말 감사합니다!** |
 | Keluar dari restoran | **잘 먹었습니다!** — pemiliknya pasti senang |
-| Staf hotel membantu membawa koper | **감사합니다** 👉 [Ungkapan Korea untuk hotel](/posts/korean-phrases-for-hotels/) |
+| Staf hotel membantu membawa koper | **감사합니다** 👉 [Ungkapan Korea untuk hotel](/id/posts/korean-phrases-for-hotels/) |
 | Dapat bonus gratis (서비스) | **와, 감사합니다!** |
 
-Ungkapan restoran dan belanja lainnya 👉 [ungkapan di restoran](/posts/top5-korean-restaurant-phrases/) · [ungkapan belanja](/posts/top5-korean-shopping-phrases/)
+Ungkapan restoran dan belanja lainnya 👉 [ungkapan di restoran](/id/posts/top5-korean-restaurant-phrases/) · [ungkapan belanja](/id/posts/top5-korean-shopping-phrases/)
 
 ## Di chat
 - **감사합니다** atau **감사해요** ke pemilik penginapan atau toko di KakaoTalk.
-- **ㄱㅅ** atau **ㄱㅅㄱㅅ** = makasih (santai, hanya ke teman) 👉 [ㅋㅋㅋ vs ㅎㅎ dan singkatan chat lainnya](/posts/korean-laughing-kkk-vs-hhh/)
-- **땡큐** (*ttaengkyu*) = "thank you" ala Konglish, nadanya bercanda 👉 [Kata-kata Konglish](/posts/top5-konglish-words/)
+- **ㄱㅅ** atau **ㄱㅅㄱㅅ** = makasih (santai, hanya ke teman) 👉 [ㅋㅋㅋ vs ㅎㅎ dan singkatan chat lainnya](/id/posts/korean-laughing-kkk-vs-hhh/)
+- **땡큐** (*ttaengkyu*) = "thank you" ala Konglish, nadanya bercanda 👉 [Kata-kata Konglish](/id/posts/top5-konglish-words/)
 
 ## Tulis dalam Hangul
 감사합니다 tersusun dari blok sederhana: 감 + 사 + 합 + 니 + 다. Pelajari hurufnya dalam 30 menit dan kamu bisa membacanya di setiap papan toko 👉 [Belajar Hangul](/id/posts/learn-hangul-30-minutes/)

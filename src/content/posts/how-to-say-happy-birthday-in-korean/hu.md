@@ -39,9 +39,9 @@ Ugyanaz a dallam, mint a „Happy Birthday to You”:
 
 ## Idolok születésnapja
 
-A rajongók kávézókat bérelnek ki **születésnapi kávézónak (생일카페, *saengil kape*)**, metróhirdetéseket tesznek ki, és felkapottá teszik az idol nevét. Bővebben: [koreai születésnapi szokások](/posts/korean-birthday-culture/).
+A rajongók kávézókat bérelnek ki **születésnapi kávézónak (생일카페, *saengil kape*)**, metróhirdetéseket tesznek ki, és felkapottá teszik az idol nevét. Bővebben: [koreai születésnapi szokások](/hu/posts/korean-birthday-culture/).
 
 ## Kapcsolódó
 
 - [Hogy mondod koreaiul, hogy szeretlek](/hu/posts/how-to-say-i-love-you-in-korean/) · [Hogy mondod, hogy köszönöm](/hu/posts/how-to-say-thank-you-in-korean/)
-- [A koreai életkor magyarázata](/posts/korean-age-explained/)
+- [A koreai életkor magyarázata](/hu/posts/korean-age-explained/)

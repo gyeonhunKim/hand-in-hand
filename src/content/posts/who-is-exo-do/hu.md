@@ -49,6 +49,6 @@ Most ismerkedsz a munkáival? A *100 Days My Prince* könnyed, vicces kezdés; a
 ## Rajongói koreai, amire szükséged lesz
 
 - **경수야 생일 축하해!** (Gyeongsu-ya saengil chukahae): Boldog születésnapot, Kyungsoo! → [Boldog születésnapot koreaiul](/hu/posts/how-to-say-happy-birthday-in-korean/)
-- Még: [januári idolszületésnapok](/posts/kpop-january-2027-guide/) · [születésnapi kávézó útmutató](/posts/kpop-birthday-cafe-guide/)
+- Még: [januári idolszületésnapok](/hu/posts/kpop-january-2027-guide/) · [születésnapi kávézó útmutató](/hu/posts/kpop-birthday-cafe-guide/)
 
 Az itt szereplő tények hivatalos bejelentésekből, a Korean Film Council adatbázisából és nagy médiumoktól származnak (lásd a forrásokat).

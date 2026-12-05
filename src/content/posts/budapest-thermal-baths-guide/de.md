@@ -40,17 +40,17 @@ Für Koreaner bedeutet "heiße Quelle" ein Badehaus. Ein Budapester Bad ist eher
 - **Széchenyi an einem Winterabend** ist das Beste: eiskalte Luft, dampfendes Wasser.
 - Am Wochenende nachmittags ist es voll; **wochentags morgens** ist es ruhig.
 - Nimm so wenig Wertsachen wie möglich mit.
-- Danach kannst du nachts am Fluss spazieren gehen 👉 [Nachtspaziergang in Budapest](/posts/hungary-notes-budapest-night-view/)
+- Danach kannst du nachts am Fluss spazieren gehen 👉 [Nachtspaziergang in Budapest](/de/posts/hungary-notes-budapest-night-view/)
 
 ## Bäder außerhalb von Budapest
 - **Hévíz:** einer der größten natürlichen Thermalseen Europas, in der Nähe des Balaton.
 - **Miskolctapolca:** ein Bad in einer Höhle.
 - **Egerszalók:** Becken an weißen Kalksteinterrassen, in der Nähe von Eger.
 
-Mehr Tagesausflüge 👉 [6 Tagesausflüge ab Budapest](/posts/day-trips-from-budapest/)
+Mehr Tagesausflüge 👉 [6 Tagesausflüge ab Budapest](/de/posts/day-trips-from-budapest/)
 
 ## Und in Korea?
-Wenn die Budapester Bäder "Pool plus Whirlpool" sind, dann ist eine koreanische **Jjimjilbang** "Badehaus plus Sauna plus Schlafplatz" 👉 [Jjimjilbang-Guide](/posts/jjimjilbang-guide/)
+Wenn die Budapester Bäder "Pool plus Whirlpool" sind, dann ist eine koreanische **Jjimjilbang** "Badehaus plus Sauna plus Schlafplatz" 👉 [Jjimjilbang-Guide](/de/posts/jjimjilbang-guide/)
 
 <div class="kcorner">
 

@@ -40,17 +40,17 @@ Bagi orang Korea, "pemandian air panas" berarti tempat mandi umum. Pemandian di 
 - **Széchenyi pada malam musim dingin** adalah yang terbaik: udara beku, air mengepul.
 - Sore akhir pekan ramai; **pagi hari kerja** lebih tenang.
 - Bawa barang berharga sesedikit mungkin.
-- Setelahnya, jalan-jalan menyusuri sungai di malam hari 👉 [Jalan malam di Budapest](/posts/hungary-notes-budapest-night-view/)
+- Setelahnya, jalan-jalan menyusuri sungai di malam hari 👉 [Jalan malam di Budapest](/id/posts/hungary-notes-budapest-night-view/)
 
 ## Pemandian di luar Budapest
 - **Hévíz:** salah satu danau termal alami terbesar di Eropa, dekat Danau Balaton.
 - **Miskolctapolca:** pemandian di dalam gua.
 - **Egerszalók:** kolam di dekat teras batu kapur putih, dekat Eger.
 
-Lebih banyak perjalanan sehari 👉 [6 perjalanan sehari dari Budapest](/posts/day-trips-from-budapest/)
+Lebih banyak perjalanan sehari 👉 [6 perjalanan sehari dari Budapest](/id/posts/day-trips-from-budapest/)
 
 ## Kalau di Korea?
-Kalau pemandian Budapest itu "kolam plus bak air panas", **jjimjilbang** di Korea adalah "pemandian plus sauna plus tempat tidur" 👉 [Panduan jjimjilbang](/posts/jjimjilbang-guide/)
+Kalau pemandian Budapest itu "kolam plus bak air panas", **jjimjilbang** di Korea adalah "pemandian plus sauna plus tempat tidur" 👉 [Panduan jjimjilbang](/id/posts/jjimjilbang-guide/)
 
 <div class="kcorner">
 

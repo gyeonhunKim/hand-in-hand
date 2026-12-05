@@ -62,7 +62,7 @@ Harga berubah menurut musim (musim ski adalah puncaknya di Pyeongchang). **Cek l
 ## Lebih banyak BTS di Korea
 
 - Semua tempat BTS di Seoul, Gangneung, dan Busan 👉 [BTS places in Korea](/id/posts/bts-places-in-korea-army-guide/)
-- Gangneung selain BTS 👉 [Gangneung & Sokcho guide](/posts/gangneung-sokcho-travel-guide/)
-- Belajar bahasa Korea lewat lagu mereka 👉 [Korean with BTS songs](/posts/learn-korean-with-bts-songs/)
+- Gangneung selain BTS 👉 [Gangneung & Sokcho guide](/id/posts/gangneung-sokcho-travel-guide/)
+- Belajar bahasa Korea lewat lagu mereka 👉 [Korean with BTS songs](/id/posts/learn-korean-with-bts-songs/)
 
 Ulasan ini adalah pendapat kami tentang acaranya. Informasi lokasi berasal dari pengumuman resmi dan media besar (lihat sumber). Kami tidak mencantumkan rumah pribadi atau tempat apa pun yang tidak terbuka untuk pengunjung.

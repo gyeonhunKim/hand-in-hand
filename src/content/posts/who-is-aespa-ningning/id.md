@@ -32,7 +32,7 @@ Tanya fans aespa internasional siapa yang memegang nada-nada tinggi, jawabannya 
 - **Suaranya.** Ia main vokal grup, jadi nada-nada tinggi di lagu aespa biasanya miliknya. Klip live vokalnya termasuk video aespa yang paling banyak dibagikan.
 - **Panggung solonya sendiri.** Di tur dunia aespa **SYNK: COMPLæXITY**, yang dibuka di Gocheok Sky Dome Seoul pada 7–8 Agustus 2026, setiap anggota punya panggung solo. Milik Ningning adalah **"I Love You But I Gotta Let You Go"**, yang kemudian dirilis dalam single digital bersama solo anggota lain (Korea Times).
 - **Fashion.** Ia **duta global Gucci** dan hadir di LACMA Art+Film Gala 2026 di Los Angeles untuk brand tersebut pada bulan November.
-- **Lucu di acara varietas.** Ia salah satu tamu di musim terakhir talk show YouTube Lee Young-ji *No Prepare* (차쥐뿔). Soal acara itu: [No Prepare dijelaskan](/posts/lee-young-ji-talk-show-explained/).
+- **Lucu di acara varietas.** Ia salah satu tamu di musim terakhir talk show YouTube Lee Young-ji *No Prepare* (차쥐뿔). Soal acara itu: [No Prepare dijelaskan](/id/posts/lee-young-ji-talk-show-explained/).
 
 <div class="yt" data-img="/photos/cc-ningning-2026.webp" data-id="jWQx2f-CErU" data-artist="aespa" data-song="Whiplash · Official MV" data-hue="300"></div>
 
@@ -54,4 +54,4 @@ Tanya fans aespa internasional siapa yang memegang nada-nada tinggi, jawabannya 
 2. Cari **"닝닝 직캠"** untuk fancam solo dan vokal live-nya.
 3. Mau nonton konser? Pelajari fanchant dulu: [Etika konser K-pop & fanchant](/id/posts/kpop-concert-etiquette-fanchant/).
 
-Lainnya: [Ni-ki ENHYPEN, dijelaskan](/id/posts/who-is-enhypen-ni-ki/) · [Generasi K-pop dijelaskan](/posts/kpop-generations-explained/)
+Lainnya: [Ni-ki ENHYPEN, dijelaskan](/id/posts/who-is-enhypen-ni-ki/) · [Generasi K-pop dijelaskan](/id/posts/kpop-generations-explained/)

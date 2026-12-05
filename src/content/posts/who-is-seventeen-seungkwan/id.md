@@ -42,12 +42,12 @@ Pada **26 Oktober 2026** Seungkwan dan Dino mulai menjalani wajib militer sebaga
 
 Seungkwan sering bercerita tentang masa kecilnya di Jeju, dan fans mengunjungi pulau itu karena dia. Merencanakan liburan?
 
-- [Panduan wisata Jeju](/posts/jeju-travel-guide/) · [Jeju di musim dingin](/posts/jeju-in-winter-guide/) · [Top 5 hal yang bisa dilakukan di Jeju](/posts/top5-things-to-do-in-jeju/)
+- [Panduan wisata Jeju](/id/posts/jeju-travel-guide/) · [Jeju di musim dingin](/id/posts/jeju-in-winter-guide/) · [Top 5 hal yang bisa dilakukan di Jeju](/id/posts/top5-things-to-do-in-jeju/)
 
 ## Bahasa Korea fans yang kamu perlukan
 
 - **승관아 생일 축하해!** (Seungkwan-a saengil chukahae): Selamat ulang tahun, Seungkwan! → [Selamat ulang tahun dalam bahasa Korea](/id/posts/how-to-say-happy-birthday-in-korean/)
 - **화이팅!** (hwaiting): semangat! → [arti hwaiting](/learn/hwaiting/)
-- Lainnya: [semua ulang tahun idola bulan Januari](/posts/kpop-january-2027-guide/) · [panduan kafe ulang tahun](/posts/kpop-birthday-cafe-guide/)
+- Lainnya: [semua ulang tahun idola bulan Januari](/id/posts/kpop-january-2027-guide/) · [panduan kafe ulang tahun](/id/posts/kpop-birthday-cafe-guide/)
 
 Fakta di sini berasal dari pengumuman resmi dan media besar (lihat sumber).

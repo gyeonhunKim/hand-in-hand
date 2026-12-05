@@ -49,6 +49,6 @@ Baru mengenal karyanya? *100 Days My Prince* adalah awal yang ringan dan lucu; *
 ## Bahasa Korea fans yang kamu perlukan
 
 - **경수야 생일 축하해!** (Gyeongsu-ya saengil chukahae): Selamat ulang tahun, Kyungsoo! → [Selamat ulang tahun dalam bahasa Korea](/id/posts/how-to-say-happy-birthday-in-korean/)
-- Lainnya: [semua ulang tahun idola bulan Januari](/posts/kpop-january-2027-guide/) · [panduan kafe ulang tahun](/posts/kpop-birthday-cafe-guide/)
+- Lainnya: [semua ulang tahun idola bulan Januari](/id/posts/kpop-january-2027-guide/) · [panduan kafe ulang tahun](/id/posts/kpop-birthday-cafe-guide/)
 
 Fakta di sini berasal dari pengumuman resmi, database Korean Film Council, dan media besar (lihat sumber).

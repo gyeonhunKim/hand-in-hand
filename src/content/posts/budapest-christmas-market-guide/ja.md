@@ -43,13 +43,13 @@ pubDate: 2026-12-03T12:20:00Z
 - マーケットの食べ物はレストランより高めです。軽くつまんで、夕食は別の場所でどうぞ。
 - ほとんどの屋台はカードが使えますが、少し**フォリント**の現金も持っておきましょう。
 - スリに注意してください。
-- そのあとは夜のドナウ川沿いを散歩しましょう 👉 [ブダペストの夜さんぽ](/posts/hungary-notes-budapest-night-view/)
+- そのあとは夜のドナウ川沿いを散歩しましょう 👉 [ブダペストの夜さんぽ](/ja/posts/hungary-notes-budapest-night-view/)
 
 ## ウィーンとブラチスラバも追加
 ウィーンは電車で約2時間40分、ブラチスラバはさらに近いです 👉 [ブダペスト〜ウィーン〜ブラチスラバ〜プラハのルート](/ja/posts/budapest-vienna-bratislava-prague-route/)
 
 ## 韓国のクリスマスは?
-韓国のクリスマスは、家族で過ごす日というより**カップルの日**です 👉 [2026年ソウルのクリスマス](/posts/christmas-in-seoul-2026/) · [韓国語でメリークリスマス](/posts/merry-christmas-in-korean/)
+韓国のクリスマスは、家族で過ごす日というより**カップルの日**です 👉 [2026年ソウルのクリスマス](/ja/posts/christmas-in-seoul-2026/) · [韓国語でメリークリスマス](/ja/posts/merry-christmas-in-korean/)
 
 <div class="kcorner">
 

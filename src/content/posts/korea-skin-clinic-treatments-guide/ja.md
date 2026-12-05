@@ -69,4 +69,4 @@ LDMは熱ではなく振動を使う超音波施術です。韓国のクリニ�
 
 </div>
 
-美容旅行を計画中なら、[韓国の日焼け止めおすすめ](/posts/kbeauty-sunscreen-guide/)（施術後はSPFが必須）と[韓国スキンケアの成分解説](/posts/korean-skincare-ingredients/)もどうぞ。
+美容旅行を計画中なら、[韓国の日焼け止めおすすめ](/ja/posts/kbeauty-sunscreen-guide/)（施術後はSPFが必須）と[韓国スキンケアの成分解説](/ja/posts/korean-skincare-ingredients/)もどうぞ。

@@ -10,7 +10,7 @@ pubDate: 2026-12-03T12:20:00Z
 ---
 <p class="muted" style="font-size:.78rem">Foto: KChingu</p>
 
-Banyak pengunjung yang baru pertama kali ke Eropa langsung menuju barat. Karena tinggal di Budapest, rute yang paling sering kurekomendasikan ke teman-teman adalah **empat kota di Eropa Tengah**: jaraknya 1–4 jam naik kereta, mudah dihubungkan, dan biasanya lebih murah daripada Eropa Barat. Kenapa orang Korea suka kawasan ini 👉 [Kenapa orang Korea suka Eropa Tengah](/posts/why-koreans-love-central-europe/)
+Banyak pengunjung yang baru pertama kali ke Eropa langsung menuju barat. Karena tinggal di Budapest, rute yang paling sering kurekomendasikan ke teman-teman adalah **empat kota di Eropa Tengah**: jaraknya 1–4 jam naik kereta, mudah dihubungkan, dan biasanya lebih murah daripada Eropa Barat. Kenapa orang Korea suka kawasan ini 👉 [Kenapa orang Korea suka Eropa Tengah](/id/posts/why-koreans-love-central-europe/)
 
 > Jawaban singkat: **Budapest → Wina → Bratislava → Praha** (atau sebaliknya), **7–9 hari**, semuanya naik kereta.
 
@@ -38,10 +38,10 @@ Waktu dan tarif berbeda-beda tergantung kereta. **Cek** aplikasi kereta nasional
 
 ### Budapest
 Salah satu pemandangan malam terbaik di Eropa, plus pemandian airnya.
-👉 [Jalan malam di Budapest](/posts/hungary-notes-budapest-night-view/) · [Pemandian air panas](/id/posts/budapest-thermal-baths-guide/) · [6 perjalanan sehari](/posts/day-trips-from-budapest/)
+👉 [Jalan malam di Budapest](/id/posts/hungary-notes-budapest-night-view/) · [Pemandian air panas](/id/posts/budapest-thermal-baths-guide/) · [6 perjalanan sehari](/id/posts/day-trips-from-budapest/)
 
 ### Wina
-Istana, museum, kafe-kafe tua. Untuk belanja, ada outlet tepat di luar kota 👉 [Outlet Parndorf & pengembalian pajak](/posts/parndorf-outlet-tax-refund-guide/)
+Istana, museum, kafe-kafe tua. Untuk belanja, ada outlet tepat di luar kota 👉 [Outlet Parndorf & pengembalian pajak](/id/posts/parndorf-outlet-tax-refund-guide/)
 
 ### Bratislava
 Kota tua kecil yang enak dijelajahi dengan jalan kaki. Sapa **Čumil**, patung perunggu pria yang mengintip dari lubang got.
@@ -57,7 +57,7 @@ Jembatan Charles, kota tua, dan **bir Ceko**.
 
 *Beer flight di Praha. Foto: KChingu.*
 
-Bagaimana makanan pub dibandingkan dengan makanan Korea 👉 [Makanan Korea vs makanan pub Eropa](/posts/korean-food-vs-european-pub-food/)
+Bagaimana makanan pub dibandingkan dengan makanan Korea 👉 [Makanan Korea vs makanan pub Eropa](/id/posts/korean-food-vs-european-pub-food/)
 
 ## Arah mana yang dipilih?
 - Tentukan berdasarkan **penerbangan pergi dan pulang**. Mendarat di Praha? Jalani rute sebaliknya.

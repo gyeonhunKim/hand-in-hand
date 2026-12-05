@@ -16,7 +16,7 @@ Sok európai országban (Magyarországon is részben) a szupermarketek vasárnap
 Koreában a **víz ingyenes**, gyakran önkiszolgáló; a köretek (**반찬**) is ingyenesek és utántölthetők. Európában egy üveg víz annyiba kerülhet, mint egy kávé, és a „szénsavas vagy mentes?” valódi kérdés.
 
 ## 3. Várni a számlára
-Európában senki nem hozza a számlát, amíg nem kéred, és ez udvarias. Koreában távozáskor **a pulthoz mész fizetni**, vagy bármikor megnyomod az asztali **hívógombot**. 👉 [Top 5 éttermi kifejezés](/posts/top5-korean-restaurant-phrases/)
+Európában senki nem hozza a számlát, amíg nem kéred, és ez udvarias. Koreában távozáskor **a pulthoz mész fizetni**, vagy bármikor megnyomod az asztali **hívógombot**. 👉 [Top 5 éttermi kifejezés](/hu/posts/top5-korean-restaurant-phrases/)
 
 ## 4. A kiszállítás napokig tart
 Koreában az este 11-kor rendelt élelmiszer **reggel 7 előtt** megérkezhet (**새벽배송**, hajnali kiszállítás), a rántott csirke pedig 30 perc alatt jön, akár hajnali 2-kor is. Európában a „2–3 munkanapos kiszállítás” a normális.

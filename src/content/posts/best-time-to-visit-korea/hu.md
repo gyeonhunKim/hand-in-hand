@@ -54,7 +54,7 @@ A hőmérsékletek durva szöuli átlagok; Puszan és Csedzsu télen enyhébb.
 - Az **őszi lombok** dél felé haladnak: a magas hegyek, mint a **Szorakszan**, **október közepén** színeződnek, Szöul **október végén–november elején**, a dél (Nedzsangszan) **november elején-közepén**.
 
 ## Amit érdemes tudni
-- **미세먼지** (*misemeonji*, finom por): tavasszal néhány napon párás a levegő. A koreaiak levegőminőség-appot néznek, és rossz napokon maszkot hordanak. Legyen beltéri terved. 👉 [Esős (és poros) nap Szöulban](/posts/rainy-day-seoul/)
+- **미세먼지** (*misemeonji*, finom por): tavasszal néhány napon párás a levegő. A koreaiak levegőminőség-appot néznek, és rossz napokon maszkot hordanak. Legyen beltéri terved. 👉 [Esős (és poros) nap Szöulban](/hu/posts/rainy-day-seoul/)
 - **장마** (*jangma*, esős évszak): nagyjából június végétől július végéig. Nem esik egész nap minden nap, de vigyél esernyőt és rugalmas tervet.
 - **Tájfunok**: nyár végétől szeptemberig lehetnek, főleg Csedzsun és a déli parton. Komp- és repülőjáratok törlődhetnek.
 
@@ -62,7 +62,7 @@ A hőmérsékletek durva szöuli átlagok; Puszan és Csedzsu télen enyhébb.
 - **Szollal** (설날, holdújév): **2027. február 6–9.** körül.
 - **Csuszok** (추석, koreai hálaadás): **2027. szeptember 14–16.** körül.
 
-Ezeken a napokon az egész ország hazautazik: **a vonat- és buszjegyek hetekkel előre elfogynak**, és sok családi bolt és étterem bezár. A nagyvárosi látnivalók és áruházak nyitva maradnak, Szöul pedig kellemesen csendes lesz, így ha egy helyben maradsz, nincs gond. 👉 [Koreai ünnepnapok 2027](/posts/korean-public-holidays-2027/)
+Ezeken a napokon az egész ország hazautazik: **a vonat- és buszjegyek hetekkel előre elfogynak**, és sok családi bolt és étterem bezár. A nagyvárosi látnivalók és áruházak nyitva maradnak, Szöul pedig kellemesen csendes lesz, így ha egy helyben maradsz, nincs gond. 👉 [Koreai ünnepnapok 2027](/hu/posts/korean-public-holidays-2027/)
 
 ## Melyik hónap milyen úthoz?
 
@@ -73,7 +73,7 @@ Ezeken a napokon az egész ország hazautazik: **a vonat- és buszjegyek hetekke
 | Strand | július–augusztus (Puszan, Csedzsu) |
 | Síelés és hó | január–február |
 | Kevesebb tömeg, olcsóbb árak | november végén, december elején vagy márciusban |
-| Karácsonyi fények és téli kaják | decemberben 👉 [Korea télen](/posts/korea-winter-travel-guide/) |
+| Karácsonyi fények és téli kaják | decemberben 👉 [Korea télen](/hu/posts/korea-winter-travel-guide/) |
 
 ## Fesztiválok, amikhez érdemes igazodni
 - **Cseresznyevirág-fesztiválok**: a Csinhe Kunhangdzse (a legnagyobb) és a szöuli Jojido, március végén–április elején.
@@ -93,7 +93,7 @@ Amit a barátaimnak mondok:
 </div>
 
 ## Tervezd meg a többit
-- [7 nap Koreában: Szöul, Kjongdzsu és Puszan](/posts/korea-7-day-itinerary/)
+- [7 nap Koreában: Szöul, Kjongdzsu és Puszan](/hu/posts/korea-7-day-itinerary/)
 - [Első út Koreába: tervezési útmutató](/hu/posts/korea-trip-planning-guide/)
 - [Mennyibe kerül egy koreai út?](/hu/posts/korea-travel-budget/)
 

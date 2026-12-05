@@ -40,17 +40,17 @@ A koreaiaknak a "hot spring" egy közösségi fürdőházat (bathhouse) jelent. 
 - **A Széchenyi egy téli estén** a legjobb: fagyos levegő, gőzölgő víz.
 - A hétvégi délutánok zsúfoltak; a **hétköznap reggelek** nyugodtak.
 - Vigyél magaddal minél kevesebb értéktárgyat.
-- Utána sétálj a folyóparton éjjel 👉 [Budapesti éjszakai séta](/posts/hungary-notes-budapest-night-view/)
+- Utána sétálj a folyóparton éjjel 👉 [Budapesti éjszakai séta](/hu/posts/hungary-notes-budapest-night-view/)
 
 ## Budapesten kívüli fürdők
 - **Hévíz:** Európa egyik legnagyobb természetes termáltava, a Balaton közelében.
 - **Miskolctapolca:** barlangban lévő fürdő.
 - **Egerszalók:** medencék fehér mészkőteraszok mellett, Eger közelében.
 
-Több egynapos kirándulás 👉 [6 egynapos kirándulás Budapestről](/posts/day-trips-from-budapest/)
+Több egynapos kirándulás 👉 [6 egynapos kirándulás Budapestről](/hu/posts/day-trips-from-budapest/)
 
 ## És Koreában?
-Ha a budapesti fürdő "medence plusz forró kád", akkor a koreai **jjimjilbang** "közfürdő plusz szauna plusz alvóhely" 👉 [Jjimjilbang-útmutató](/posts/jjimjilbang-guide/)
+Ha a budapesti fürdő "medence plusz forró kád", akkor a koreai **jjimjilbang** "közfürdő plusz szauna plusz alvóhely" 👉 [Jjimjilbang-útmutató](/hu/posts/jjimjilbang-guide/)
 
 <div class="kcorner">
 

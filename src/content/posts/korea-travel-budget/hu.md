@@ -62,26 +62,26 @@ A palotabelépők kb. 20 éve néhány ezer wonon állnak, és a kormány az eme
 | eSIM és reptéri transzfer | ₩50 000 | |
 | **Összesen** | **kb. ₩1 215 000** | Vásárlás nélkül |
 
-👉 Az útvonal, amire ez épül: [7 nap Koreában: Szöul, Kjongdzsu és Puszan](/posts/korea-7-day-itinerary/)
+👉 Az útvonal, amire ez épül: [7 nap Koreában: Szöul, Kjongdzsu és Puszan](/hu/posts/korea-7-day-itinerary/)
 
 ## Hová megy a pénz
-- **Szállás**: Szöulban hétvégén, ünnepeken és nagy koncertek idején felugranak az árak. Foglalj korán, és nézz egy-két megállóra Mjongdongtól vagy Hongdétól. 👉 [Hol szállj meg Szöulban](/posts/where-to-stay-in-seoul/)
+- **Szállás**: Szöulban hétvégén, ünnepeken és nagy koncertek idején felugranak az árak. Foglalj korán, és nézz egy-két megállóra Mjongdongtól vagy Hongdétól. 👉 [Hol szállj meg Szöulban](/hu/posts/where-to-stay-in-seoul/)
 - **Étel**: olcsó, ha úgy eszel, mint a koreaiak; összeadódik, ha minden este BBQ, tengeri herkentyű és ital.
 - **Vásárlás**: ezen csúszik el a legtöbb ember. A K-beauty darabonként olcsó, de gyorsan összeadódik.
 
 ## Elfelejtett költségek
-- **A KTX**, ha elhagyod Szöult: foglalj korán normál jegyet, ahelyett hogy automatikusan vasúti bérletet vennél. 👉 [Hogyan foglalj KTX-jegyet](/posts/how-to-book-ktx-foreigner/)
+- **A KTX**, ha elhagyod Szöult: foglalj korán normál jegyet, ahelyett hogy automatikusan vasúti bérletet vennél. 👉 [Hogyan foglalj KTX-jegyet](/hu/posts/how-to-book-ktx-foreigner/)
 - **Késő esti taxi**: kb. este 10-től felár van.
-- **A hazai bankod kártyadíjai**: Korea kártyabarát, így egy díjmentes kártya (pl. Revolut, Wise) vagy a WOWPASS sokat spórol. 👉 [Pénz Koreában: kártya, készpénz és WOWPASS](/posts/money-in-korea-cards-cash/)
+- **A hazai bankod kártyadíjai**: Korea kártyabarát, így egy díjmentes kártya (pl. Revolut, Wise) vagy a WOWPASS sokat spórol. 👉 [Pénz Koreában: kártya, készpénz és WOWPASS](/hu/posts/money-in-korea-cards-cash/)
 - **Poggyász**: egy plusz bőrönd hazafelé, ha sokat vásárolsz.
 
 ## Hogyan spórolj, hogy ne maradj le semmiről
 - **Az ebéd legyen a fő étkezés.** Sok étteremben van **ebédmenü** (점심 특선), a **백반** (*baekban*, menü) helyek pedig jól és olcsón etetik az irodistákat.
-- **Használd a kisboltokat** reggelire és italokra. 👉 [Top 5 koreai kisbolt](/posts/top5-korean-convenience-store/)
-- **Keress jó, olcsó éttermet a koreai módon.** 👉 [Hogyan találnak jó éttermet a koreaiak](/posts/how-koreans-find-good-restaurants/)
+- **Használd a kisboltokat** reggelire és italokra. 👉 [Top 5 koreai kisbolt](/hu/posts/top5-korean-convenience-store/)
+- **Keress jó, olcsó éttermet a koreai módon.** 👉 [Hogyan találnak jó éttermet a koreaiak](/hu/posts/how-koreans-find-good-restaurants/)
 - **Hanbokban menj a palotákba** (ingyenes belépő), és élvezd az ingyenes látnivalókat: piacok, parkok, a Han folyó, templomkertek.
-- **Kérd vissza az adót.** Mutasd meg az útleveled a Tax Free feliratú boltokban. 👉 [Mit vegyél Koreában](/posts/what-to-buy-in-korea/)
-- **A buszról leszállva érintsd a kártyát**, hogy működjön az ingyenes átszállás. 👉 [Közlekedés Koreában](/posts/getting-around-korea/)
+- **Kérd vissza az adót.** Mutasd meg az útleveled a Tax Free feliratú boltokban. 👉 [Mit vegyél Koreában](/hu/posts/what-to-buy-in-korea/)
+- **A buszról leszállva érintsd a kártyát**, hogy működjön az ingyenes átszállás. 👉 [Közlekedés Koreában](/hu/posts/getting-around-korea/)
 
 <div class="localtip">
 

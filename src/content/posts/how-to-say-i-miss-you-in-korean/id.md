@@ -38,8 +38,8 @@ Bahasa Korea tidak punya kata kerja khusus untuk "kangen". Kamu bilang kamu **in
 
 <div class="localtip">
 
-🇰🇷 **Untuk fans:** di konser atau fan meeting, banner bertuliskan **보고 싶었어요!** (*bogo sipeosseoyo*, aku kangen kamu!) adalah klasik. Setelah hiatus panjang atau wajib militer, fans menuliskannya di mana-mana. Kata fans lainnya: [Top 5 kata fans K-pop](/posts/top5-kpop-fan-words/)
+🇰🇷 **Untuk fans:** di konser atau fan meeting, banner bertuliskan **보고 싶었어요!** (*bogo sipeosseoyo*, aku kangen kamu!) adalah klasik. Setelah hiatus panjang atau wajib militer, fans menuliskannya di mana-mana. Kata fans lainnya: [Top 5 kata fans K-pop](/id/posts/top5-kpop-fan-words/)
 
 </div>
 
-Kata cinta lainnya: [Cara bilang aku cinta kamu](/id/posts/how-to-say-i-love-you-in-korean/) · [Kata-kata cinta dalam bahasa Korea](/posts/korean-love-words/) · [arti jagiya](/learn/jagiya/)
+Kata cinta lainnya: [Cara bilang aku cinta kamu](/id/posts/how-to-say-i-love-you-in-korean/) · [Kata-kata cinta dalam bahasa Korea](/id/posts/korean-love-words/) · [arti jagiya](/learn/jagiya/)

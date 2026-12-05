@@ -54,7 +54,7 @@ Suhu di atas adalah rata-rata kasar untuk Seoul; Busan dan Jeju lebih hangat di 
 - **Daun musim gugur** bergerak ke selatan: gunung tinggi seperti **Seoraksan** berubah warna di **pertengahan Oktober**, Seoul di **akhir Oktober sampai awal November**, dan selatan (Naejangsan) di **awal sampai pertengahan November**.
 
 ## Yang perlu diketahui
-- **미세먼지** (*misemeonji*, debu halus): di beberapa hari musim semi udaranya berkabut. Orang Korea mengecek aplikasi kualitas udara dan memakai masker di hari yang buruk. Siapkan rencana di dalam ruangan. 👉 [Hari hujan (dan berdebu) di Seoul](/posts/rainy-day-seoul/)
+- **미세먼지** (*misemeonji*, debu halus): di beberapa hari musim semi udaranya berkabut. Orang Korea mengecek aplikasi kualitas udara dan memakai masker di hari yang buruk. Siapkan rencana di dalam ruangan. 👉 [Hari hujan (dan berdebu) di Seoul](/id/posts/rainy-day-seoul/)
 - **장마** (*jangma*, musim hujan): kira-kira akhir Juni sampai akhir Juli. Tidak hujan seharian setiap hari, tapi bawa payung dan rencana yang fleksibel.
 - **Topan**: mungkin terjadi dari akhir musim panas sampai September, kebanyakan di Jeju dan pantai selatan. Kapal feri dan penerbangan bisa dibatalkan.
 
@@ -62,7 +62,7 @@ Suhu di atas adalah rata-rata kasar untuk Seoul; Busan dan Jeju lebih hangat di 
 - **Seollal** (설날, Tahun Baru Imlek): sekitar **6–9 Februari 2027**.
 - **Chuseok** (추석, "Thanksgiving" Korea): sekitar **14–16 September 2027**.
 
-Di hari-hari ini seluruh negeri pulang kampung (mirip mudik Lebaran): **tiket kereta dan bus habis berminggu-minggu sebelumnya**, dan banyak toko serta restoran keluarga tutup. Tempat wisata besar dan department store tetap buka, dan Seoul jadi tenang, jadi tidak masalah kalau kamu tetap di kota. 👉 [Hari libur nasional Korea 2027](/posts/korean-public-holidays-2027/)
+Di hari-hari ini seluruh negeri pulang kampung (mirip mudik Lebaran): **tiket kereta dan bus habis berminggu-minggu sebelumnya**, dan banyak toko serta restoran keluarga tutup. Tempat wisata besar dan department store tetap buka, dan Seoul jadi tenang, jadi tidak masalah kalau kamu tetap di kota. 👉 [Hari libur nasional Korea 2027](/id/posts/korean-public-holidays-2027/)
 
 ## Bulan mana untuk liburan seperti apa?
 
@@ -73,7 +73,7 @@ Di hari-hari ini seluruh negeri pulang kampung (mirip mudik Lebaran): **tiket ke
 | Pantai | Juli–Agustus (Busan, Jeju) |
 | Ski dan salju | Januari–Februari |
 | Lebih sepi dan lebih murah | Akhir November, awal Desember, atau Maret |
-| Lampu Natal dan makanan musim dingin | Desember 👉 [Korea di musim dingin](/posts/korea-winter-travel-guide/) |
+| Lampu Natal dan makanan musim dingin | Desember 👉 [Korea di musim dingin](/id/posts/korea-winter-travel-guide/) |
 
 ## Festival yang layak direncanakan
 - **Festival sakura**: Jinhae Gunhangje (yang terbesar) dan Yeouido di Seoul, akhir Maret sampai awal April.
@@ -93,7 +93,7 @@ Yang selalu kubilang ke teman-temanku:
 </div>
 
 ## Rencanakan sisanya
-- [7 hari di Korea: Seoul, Gyeongju dan Busan](/posts/korea-7-day-itinerary/)
+- [7 hari di Korea: Seoul, Gyeongju dan Busan](/id/posts/korea-7-day-itinerary/)
 - [Liburan pertama ke Korea: panduan perencanaan](/id/posts/korea-trip-planning-guide/)
 - [Berapa biaya liburan ke Korea?](/id/posts/korea-travel-budget/)
 

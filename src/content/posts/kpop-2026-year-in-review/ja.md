@@ -65,7 +65,7 @@ JENNIEはビルボード年間トップ・アーティストに入った**唯一
 </div>
 
 ## ファン用語を覚えよう
-👉 [K-POPファン用語トップ5](/posts/top5-kpop-fan-words/)
+👉 [K-POPファン用語トップ5](/ja/posts/top5-kpop-fan-words/)
 
 <div class="kcorner">
 

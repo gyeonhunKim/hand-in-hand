@@ -68,8 +68,8 @@ Harga dan jadwal bisa berubah. **Cek dulu sebelum berangkat.** Biaya perjalanan 
 
 ## Lainnya
 
-- Baru kenal ATEEZ? 👉 [Who is ATEEZ](/posts/who-are-ateez/)
-- Episode 2: Kim Tae-rae ZB1 di Mungyeong 👉 [Hidden Trip 2 Mungyeong](/posts/zb1-taerae-hidden-trip-mungyeong/)
+- Baru kenal ATEEZ? 👉 [Who is ATEEZ](/id/posts/who-are-ateez/)
+- Episode 2: Kim Tae-rae ZB1 di Mungyeong 👉 [Hidden Trip 2 Mungyeong](/id/posts/zb1-taerae-hidden-trip-mungyeong/)
 - Episode 1: BTS di Gangwon 👉 [BTS In the SOOP trip](/id/posts/bts-in-the-soop-gangwon-trip/)
 - Seluruh serinya 👉 [Follow Idols Around Korea](/idol-trips/)
 

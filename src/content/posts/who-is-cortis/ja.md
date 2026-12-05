@@ -40,7 +40,7 @@ sources:
 2. EP**『Color Outside the Lines』**を最初から最後まで。
 3. 公式チャンネルのビハインド映像: 自分たちでMVを作っている姿が見られます。
 
-👉 1年をまとめて振り返る: [2026年のK-POPを振り返る](/ja/posts/kpop-2026-year-in-review/) · ファン用語を知りたいなら: [K-POPファン用語トップ5](/posts/top5-kpop-fan-words/)
+👉 1年をまとめて振り返る: [2026年のK-POPを振り返る](/ja/posts/kpop-2026-year-in-review/) · ファン用語を知りたいなら: [K-POPファン用語トップ5](/ja/posts/top5-kpop-fan-words/)
 
 <div class="kcorner">
 

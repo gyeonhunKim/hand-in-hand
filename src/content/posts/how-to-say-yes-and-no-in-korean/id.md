@@ -49,4 +49,4 @@ Kabar baiknya, bahasa Indonesia sebenarnya mirip: "Kamu belum makan?" "Iya, belu
 
 </div>
 
-Bahasa Korea sehari-hari lainnya: [Cara bilang terima kasih](/id/posts/how-to-say-thank-you-in-korean/) · [Cara bilang maaf](/id/posts/how-to-say-sorry-in-korean/) · [Singkatan chat Korea](/posts/top5-korean-texting-abbreviations/)
+Bahasa Korea sehari-hari lainnya: [Cara bilang terima kasih](/id/posts/how-to-say-thank-you-in-korean/) · [Cara bilang maaf](/id/posts/how-to-say-sorry-in-korean/) · [Singkatan chat Korea](/id/posts/top5-korean-texting-abbreviations/)

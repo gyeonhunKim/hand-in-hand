@@ -49,6 +49,6 @@ Yang selalu kubilang ke teman-temanku:
 
 </div>
 
-👉 Lainnya: [transportasi di Korea](/posts/getting-around-korea/) dan [uang di Korea: kartu dan tunai](/posts/money-in-korea-cards-cash/).
+👉 Lainnya: [transportasi di Korea](/id/posts/getting-around-korea/) dan [uang di Korea: kartu dan tunai](/id/posts/money-in-korea-cards-cash/).
 
 *Biaya, lokasi kios, dan fiturnya bisa berubah, jadi cek situs resmi WOWPASS sebelum berangkat.*

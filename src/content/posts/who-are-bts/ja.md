@@ -65,7 +65,7 @@ K-POPに玄関があるとしたら、それは**BTS**（방탄소년단、防�
 4. **「Butter」**（2021）: 夏のポップ。
 5. **「SWIM」**（2026）: カムバック曲。
 
-次は曲の中の韓国語を: 👉 [BTSの曲名で韓国語を覚えよう](/posts/learn-korean-with-bts-songs/)
+次は曲の中の韓国語を: 👉 [BTSの曲名で韓国語を覚えよう](/ja/posts/learn-korean-with-bts-songs/)
 
 <div class="yt" data-img="/photos/cc-grp-bts.webp" data-id="xEeFrLSkMm8" data-artist="BTS" data-song="Spring Day · Official MV" data-hue="200"></div>
 

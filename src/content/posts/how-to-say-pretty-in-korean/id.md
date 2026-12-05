@@ -43,5 +43,5 @@ Kepada orang yang lebih tua atau orang asing, tambahkan **-요**: **예뻐요**,
 
 ## Terkait
 
-- [Top 5 pujian dalam bahasa Korea](/posts/top5-korean-compliments/) · [Kalimat aegyo Korea](/posts/top5-korean-aegyo-phrases/)
+- [Top 5 pujian dalam bahasa Korea](/id/posts/top5-korean-compliments/) · [Kalimat aegyo Korea](/id/posts/top5-korean-aegyo-phrases/)
 - [Cara bilang aku cinta kamu dalam bahasa Korea](/id/posts/how-to-say-i-love-you-in-korean/)

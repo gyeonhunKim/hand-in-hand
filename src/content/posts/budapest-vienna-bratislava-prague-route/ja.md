@@ -10,7 +10,7 @@ pubDate: 2026-12-03T12:20:00Z
 ---
 <p class="muted" style="font-size:.78rem">写真: KChingu</p>
 
-初めてのヨーロッパ旅行では、西へ向かう人が多いですよね。でも、ブダペストに住む私が友達に一番おすすめしているのは、**中欧の4都市**を巡るルートです。電車で1〜4時間ほどの距離で乗り継ぎも簡単、しかも西欧より安く旅できることが多いんです。韓国人が中欧を好きな理由はこちら 👉 [韓国人が中欧を好きな理由](/posts/why-koreans-love-central-europe/)
+初めてのヨーロッパ旅行では、西へ向かう人が多いですよね。でも、ブダペストに住む私が友達に一番おすすめしているのは、**中欧の4都市**を巡るルートです。電車で1〜4時間ほどの距離で乗り継ぎも簡単、しかも西欧より安く旅できることが多いんです。韓国人が中欧を好きな理由はこちら 👉 [韓国人が中欧を好きな理由](/ja/posts/why-koreans-love-central-europe/)
 
 > 結論から言うと、**ブダペスト → ウィーン → ブラチスラヴァ → プラハ**(または逆順)、**7〜9日間**で、移動はすべて電車です。
 
@@ -38,10 +38,10 @@ pubDate: 2026-12-03T12:20:00Z
 
 ### ブダペスト
 ヨーロッパでも屈指の夜景と、温泉が魅力です。
-👉 [ブダペスト夜の散歩](/posts/hungary-notes-budapest-night-view/) · [温泉ガイド](/ja/posts/budapest-thermal-baths-guide/) · [日帰り旅行6選](/posts/day-trips-from-budapest/)
+👉 [ブダペスト夜の散歩](/ja/posts/hungary-notes-budapest-night-view/) · [温泉ガイド](/ja/posts/budapest-thermal-baths-guide/) · [日帰り旅行6選](/ja/posts/day-trips-from-budapest/)
 
 ### ウィーン
-宮殿、美術館・博物館、歴史あるカフェを楽しめます。ショッピングなら、すぐ近郊のアウトレットへ 👉 [パルンドルフ・アウトレットと免税手続き](/posts/parndorf-outlet-tax-refund-guide/)
+宮殿、美術館・博物館、歴史あるカフェを楽しめます。ショッピングなら、すぐ近郊のアウトレットへ 👉 [パルンドルフ・アウトレットと免税手続き](/ja/posts/parndorf-outlet-tax-refund-guide/)
 
 ### ブラチスラヴァ
 小さくて歩いて回れる旧市街です。マンホールから顔をのぞかせているブロンズ像の男性、**チュミル(Čumil)**にぜひ挨拶してみてください。
@@ -57,7 +57,7 @@ pubDate: 2026-12-03T12:20:00Z
 
 *プラハのビール飲み比べ。写真: KChingu*
 
-パブ料理と韓国料理の違いはこちら 👉 [韓国料理とヨーロッパのパブ料理](/posts/korean-food-vs-european-pub-food/)
+パブ料理と韓国料理の違いはこちら 👉 [韓国料理とヨーロッパのパブ料理](/ja/posts/korean-food-vs-european-pub-food/)
 
 ## どちら回りがいい?
 - **行きと帰りの飛行機**で決めましょう。プラハ着なら、逆回りにするといいですよ。

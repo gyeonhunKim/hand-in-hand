@@ -69,7 +69,7 @@ sources:
 ## もっと見る
 
 - ATEEZ初心者の方へ 👉 [Who is ATEEZ](/ja/posts/who-are-ateez/)
-- 第2回: 聞慶(ムンギョン)のZB1 キム・テレ 👉 [Hidden Trip 2 Mungyeong](/posts/zb1-taerae-hidden-trip-mungyeong/)
+- 第2回: 聞慶(ムンギョン)のZB1 キム・テレ 👉 [Hidden Trip 2 Mungyeong](/ja/posts/zb1-taerae-hidden-trip-mungyeong/)
 - 第1回: 江原道のBTS 👉 [BTS In the SOOP trip](/ja/posts/bts-in-the-soop-gangwon-trip/)
 - シリーズ全体はこちら 👉 [Follow Idols Around Korea](/idol-trips/)
 

@@ -22,7 +22,7 @@ A **köszönöm** lesz az a koreai szó, amit az utadon a legtöbbször mondasz,
 Van még a **감사해요** (*gamszahejo*), ami lágyabb a 감사합니다-nál, és a nagyon hivatalos **대단히 감사합니다** (nagyon köszönöm), amit hangosbemondásokban hallasz.
 
 ## Hogyan ejtsd a 감사합니다-t
-Leírva *gam-sa-ham-ni-da*, de úgy hangzik, mint **„gam-sza-ham-NI-da”**: a 합 szótagban a ㅂ „m” hanggá válik. Mondd gyorsan, és bólints egy kicsit. Kiejtési tippek 👉 [koreai kiejtési tippek](/posts/korean-pronunciation-tips/)
+Leírva *gam-sa-ham-ni-da*, de úgy hangzik, mint **„gam-sza-ham-NI-da”**: a 합 szótagban a ㅂ „m” hanggá válik. Mondd gyorsan, és bólints egy kicsit. Kiejtési tippek 👉 [koreai kiejtési tippek](/hu/posts/korean-pronunciation-tips/)
 
 ## Erősebben
 
@@ -51,15 +51,15 @@ A koreaiak ritkán mondanak szó szerinti „szívesent”. Inkább:
 | Kiszállsz a taxiból | **감사합니다, 안녕히 계세요** |
 | Egy idegen útbaigazít | **정말 감사합니다!** |
 | Kijössz az étteremből | **잘 먹었습니다!** — a tulajok imádják |
-| A szállodában segítenek a csomaggal | **감사합니다** 👉 [koreai kifejezések szállodába](/posts/korean-phrases-for-hotels/) |
+| A szállodában segítenek a csomaggal | **감사합니다** 👉 [koreai kifejezések szállodába](/hu/posts/korean-phrases-for-hotels/) |
 | Ingyen kapsz valamit pluszban (서비스) | **와, 감사합니다!** |
 
-További éttermi és bolti kifejezések 👉 [éttermi kifejezések](/posts/top5-korean-restaurant-phrases/) · [vásárlási kifejezések](/posts/top5-korean-shopping-phrases/)
+További éttermi és bolti kifejezések 👉 [éttermi kifejezések](/hu/posts/top5-korean-restaurant-phrases/) · [vásárlási kifejezések](/hu/posts/top5-korean-shopping-phrases/)
 
 ## Üzenetben
 - **감사합니다** vagy **감사해요** egy szállásadónak vagy boltnak KakaoTalkon.
-- **ㄱㅅ** vagy **ㄱㅅㄱㅅ** = kösz (lazán, csak barátoknak) 👉 [ㅋㅋㅋ vs ㅎㅎ és más rövidítések](/posts/korean-laughing-kkk-vs-hhh/)
-- **땡큐** (*tenkju*) = „thank you” konglishül, játékosan 👉 [konglish szavak](/posts/top5-konglish-words/)
+- **ㄱㅅ** vagy **ㄱㅅㄱㅅ** = kösz (lazán, csak barátoknak) 👉 [ㅋㅋㅋ vs ㅎㅎ és más rövidítések](/hu/posts/korean-laughing-kkk-vs-hhh/)
+- **땡큐** (*tenkju*) = „thank you” konglishül, játékosan 👉 [konglish szavak](/hu/posts/top5-konglish-words/)
 
 ## Írd le hangullal
 A 감사합니다 egyszerű blokkokból áll: 감 + 사 + 합 + 니 + 다. Tanuld meg a betűket 30 perc alatt, és minden cégtáblán el tudod olvasni 👉 [Tanuld meg a hangult](/hu/posts/learn-hangul-30-minutes/)

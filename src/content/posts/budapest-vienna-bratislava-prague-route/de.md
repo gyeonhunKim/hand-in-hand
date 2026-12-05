@@ -10,7 +10,7 @@ pubDate: 2026-12-03T12:20:00Z
 ---
 <p class="muted" style="font-size:.78rem">Foto: KChingu</p>
 
-Viele, die zum ersten Mal nach Europa reisen, fahren in den Westen. Da ich in Budapest lebe, empfehle ich meinen Freunden am häufigsten diese Route durch **vier mitteleuropäische Städte**: Sie liegen 1–4 Stunden voneinander entfernt, lassen sich leicht per Zug verbinden und sind meist günstiger als Westeuropa. Warum Koreaner diese Region lieben 👉 [Warum Koreaner Mitteleuropa lieben](/posts/why-koreans-love-central-europe/)
+Viele, die zum ersten Mal nach Europa reisen, fahren in den Westen. Da ich in Budapest lebe, empfehle ich meinen Freunden am häufigsten diese Route durch **vier mitteleuropäische Städte**: Sie liegen 1–4 Stunden voneinander entfernt, lassen sich leicht per Zug verbinden und sind meist günstiger als Westeuropa. Warum Koreaner diese Region lieben 👉 [Warum Koreaner Mitteleuropa lieben](/de/posts/why-koreans-love-central-europe/)
 
 > Kurze Antwort: **Budapest → Wien → Bratislava → Prag** (oder umgekehrt), **7–9 Tage**, alles mit dem Zug.
 
@@ -38,10 +38,10 @@ Zeiten und Preise unterscheiden sich je nach Zug. **Prüfe** sie in den Apps der
 
 ### Budapest
 Eine der schönsten Nachtansichten Europas, dazu die Bäder.
-👉 [Nachtspaziergang in Budapest](/posts/hungary-notes-budapest-night-view/) · [Thermalbäder](/de/posts/budapest-thermal-baths-guide/) · [6 Tagesausflüge](/posts/day-trips-from-budapest/)
+👉 [Nachtspaziergang in Budapest](/de/posts/hungary-notes-budapest-night-view/) · [Thermalbäder](/de/posts/budapest-thermal-baths-guide/) · [6 Tagesausflüge](/de/posts/day-trips-from-budapest/)
 
 ### Wien
-Paläste, Museen, alte Cafés. Zum Shoppen gibt es das Outlet direkt vor der Stadt 👉 [Parndorf Outlet & Tax Refund](/posts/parndorf-outlet-tax-refund-guide/)
+Paläste, Museen, alte Cafés. Zum Shoppen gibt es das Outlet direkt vor der Stadt 👉 [Parndorf Outlet & Tax Refund](/de/posts/parndorf-outlet-tax-refund-guide/)
 
 ### Bratislava
 Eine kleine Altstadt, die man gut zu Fuß erkundet. Sag hallo zu **Čumil**, dem Bronzemann, der aus einem Gullydeckel schaut.
@@ -57,7 +57,7 @@ Karlsbrücke, Altstadt und **tschechisches Bier**.
 
 *Ein Bier-Tasting in Prag. Foto: KChingu.*
 
-Wie sich das Pub-Essen mit koreanischem Essen vergleicht 👉 [Koreanisches Essen vs. europäisches Pub-Essen](/posts/korean-food-vs-european-pub-food/)
+Wie sich das Pub-Essen mit koreanischem Essen vergleicht 👉 [Koreanisches Essen vs. europäisches Pub-Essen](/de/posts/korean-food-vs-european-pub-food/)
 
 ## Welche Richtung?
 - Richte dich nach deinem **Hin- und Rückflug**. Du fliegst nach Prag? Dann mach die Route umgekehrt.

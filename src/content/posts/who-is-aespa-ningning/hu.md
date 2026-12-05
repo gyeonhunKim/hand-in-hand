@@ -32,7 +32,7 @@ Kérdezd meg a külföldi aespa-rajongókat, ki viszi a magas hangokat, és gyor
 - **A hangja.** Ő a csapat fő énekese, így az aespa-dalok nagy hangjai általában az övéi. Élő énekes klipjei a legtöbbet megosztott aespa-videók közé tartoznak.
 - **Saját szólószám.** Az aespa **SYNK: COMPLæXITY** világturnéján, amely 2026. augusztus 7–8-án indult a szöuli Gocheok Sky Dome-ban, minden tagnak volt szólója. Ningningé az **„I Love You But I Gotta Let You Go”**, amely később a többi tag szólójával együtt digitális kislemezen is megjelent (Korea Times).
 - **Divat.** A **Gucci globális nagykövete**, és novemberben a márka képviseletében részt vett a Los Angeles-i 2026-os LACMA Art+Film gálán.
-- **Vicces a varietéműsorokban.** Vendég volt Lee Young-ji *No Prepare* (차쥐뿔) YouTube-talkshow-jának utolsó évadában. Bővebben: [a No Prepare magyarázata](/posts/lee-young-ji-talk-show-explained/).
+- **Vicces a varietéműsorokban.** Vendég volt Lee Young-ji *No Prepare* (차쥐뿔) YouTube-talkshow-jának utolsó évadában. Bővebben: [a No Prepare magyarázata](/hu/posts/lee-young-ji-talk-show-explained/).
 
 <div class="yt" data-img="/photos/cc-ningning-2026.webp" data-id="jWQx2f-CErU" data-artist="aespa" data-song="Whiplash · Official MV" data-hue="300"></div>
 
@@ -54,4 +54,4 @@ Kérdezd meg a külföldi aespa-rajongókat, ki viszi a magas hangokat, és gyor
 2. Keress rá: **„닝닝 직캠”** a szóló fancamjeiért és élő énekéért.
 3. Koncertre mész? Előbb tanuld meg a skandálásokat: [K-pop koncert illem és skandálások](/hu/posts/kpop-concert-etiquette-fanchant/).
 
-Még: [az ENHYPEN Ni-kije](/hu/posts/who-is-enhypen-ni-ki/) · [a K-pop generációk magyarázata](/posts/kpop-generations-explained/)
+Még: [az ENHYPEN Ni-kije](/hu/posts/who-is-enhypen-ni-ki/) · [a K-pop generációk magyarázata](/hu/posts/kpop-generations-explained/)

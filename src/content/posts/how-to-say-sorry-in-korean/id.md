@@ -30,7 +30,7 @@ Menyenggol orang di kereta bawah tanah? Perlu memanggil pelayan? Bahasa Korea pu
 | **실례합니다** | sil-lye-ham-ni-da | sebelum menyela atau masuk, misalnya saat mengetuk pintu |
 | **죄송한데요…** | joe-song-han-de-yo | "Maaf, tapi…" untuk membuka pertanyaan dengan sopan |
 
-Di kereta bawah tanah Seoul yang penuh sesak, **잠시만요** yang pelan sudah cukup supaya orang memberi jalan. Kata "tunggu" lain dari K-drama 👉 [Top 5 kata K-drama](/posts/top5-kdrama-words/)
+Di kereta bawah tanah Seoul yang penuh sesak, **잠시만요** yang pelan sudah cukup supaya orang memberi jalan. Kata "tunggu" lain dari K-drama 👉 [Top 5 kata K-drama](/id/posts/top5-kdrama-words/)
 
 ## Kalimat maaf yang berguna
 
@@ -49,13 +49,13 @@ Di kereta bawah tanah Seoul yang penuh sesak, **잠시만요** yang pelan sudah 
 - Dengan teman: **괜찮아\~** atau **됐어** (udahlah).
 
 ## Membungkuk
-Anggukan singkat atau sedikit membungkuk saat bilang 죄송합니다 membuatnya terasa tulus. Untuk kesalahan yang lebih besar, membungkuklah lebih dalam. Tidak sengaja menyenggol orang di keramaian? Kebanyakan orang Korea tidak akan berkata apa-apa, dan itu bukan tidak sopan: kotanya memang padat. Soal membungkuk 👉 [Salam Korea](/id/posts/korean-greetings-beyond-annyeong/) · [gestur](/posts/korean-finger-heart-and-gestures/)
+Anggukan singkat atau sedikit membungkuk saat bilang 죄송합니다 membuatnya terasa tulus. Untuk kesalahan yang lebih besar, membungkuklah lebih dalam. Tidak sengaja menyenggol orang di keramaian? Kebanyakan orang Korea tidak akan berkata apa-apa, dan itu bukan tidak sopan: kotanya memang padat. Soal membungkuk 👉 [Salam Korea](/id/posts/korean-greetings-beyond-annyeong/) · [gestur](/id/posts/korean-finger-heart-and-gestures/)
 
 ## Kesalahan turis yang sering terjadi
-Berdiri di sisi kiri eskalator, bicara keras di kereta, duduk di kursi pink khusus ibu hamil… ini daftarnya supaya kamu tidak perlu minta maaf 👉 [Kesalahan saat liburan ke Korea](/posts/korea-travel-mistakes/) · cara berkeliling 👉 [transportasi di Korea](/posts/getting-around-korea/)
+Berdiri di sisi kiri eskalator, bicara keras di kereta, duduk di kursi pink khusus ibu hamil… ini daftarnya supaya kamu tidak perlu minta maaf 👉 [Kesalahan saat liburan ke Korea](/id/posts/korea-travel-mistakes/) · cara berkeliling 👉 [transportasi di Korea](/id/posts/getting-around-korea/)
 
 ## Ungkapan berikutnya
-👉 [Cara bilang terima kasih dalam bahasa Korea](/id/posts/how-to-say-thank-you-in-korean/) · [ungkapan di restoran](/posts/top5-korean-restaurant-phrases/) · [ungkapan Korea untuk hotel](/posts/korean-phrases-for-hotels/)
+👉 [Cara bilang terima kasih dalam bahasa Korea](/id/posts/how-to-say-thank-you-in-korean/) · [ungkapan di restoran](/id/posts/top5-korean-restaurant-phrases/) · [ungkapan Korea untuk hotel](/id/posts/korean-phrases-for-hotels/)
 
 <div class="kcorner">
 

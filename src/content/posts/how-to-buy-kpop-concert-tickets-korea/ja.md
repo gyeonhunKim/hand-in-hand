@@ -58,4 +58,4 @@ sources:
 ## 旅行を計画しよう
 
 - 大きな会場の近くに泊まるなら: [ソウルのK-POPコンサート会場と泊まる場所](/ja/posts/seoul-kpop-concert-venues-where-to-stay/)
-- [K-POPファンのソウル3日間](/posts/kpop-fan-trip-seoul-3-days/) · [年末の授賞式](/ja/posts/kpop-year-end-award-shows-2026/)
+- [K-POPファンのソウル3日間](/ja/posts/kpop-fan-trip-seoul-3-days/) · [年末の授賞式](/ja/posts/kpop-year-end-award-shows-2026/)

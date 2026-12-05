@@ -42,11 +42,11 @@ SEVENTEENのバラエティを見たことがあるなら、まず笑わされ�
 
 スングァンは済州島で育った話をよくするので、それをきっかけに島を訪れるファンもいます。旅行を計画中なら:
 
-- [済州島旅行ガイド](/posts/jeju-travel-guide/) · [冬の済州島](/posts/jeju-in-winter-guide/) · [済州島でやりたいことトップ5](/posts/top5-things-to-do-in-jeju/)
+- [済州島旅行ガイド](/ja/posts/jeju-travel-guide/) · [冬の済州島](/ja/posts/jeju-in-winter-guide/) · [済州島でやりたいことトップ5](/ja/posts/top5-things-to-do-in-jeju/)
 
 ## 覚えておきたいファンの韓国語
 
-- **승관아 생일 축하해!**（スングァナ センイル チュカヘ）: スングァン、誕生日おめでとう！ → [韓国語で「誕生日おめでとう」](/posts/how-to-say-happy-birthday-in-korean/)
+- **승관아 생일 축하해!**（スングァナ センイル チュカヘ）: スングァン、誕生日おめでとう！ → [韓国語で「誕生日おめでとう」](/ja/posts/how-to-say-happy-birthday-in-korean/)
 - **화이팅!**（ファイティン）: がんばって！ → [ファイティンとは](/learn/hwaiting/)
 - もっと: [1月のアイドル誕生日まとめ](/ja/posts/kpop-january-2027-guide/) · [誕生日カフェガイド](/ja/posts/kpop-birthday-cafe-guide/)
 

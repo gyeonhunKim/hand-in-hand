@@ -70,14 +70,14 @@ Ungkapan lain:
 Silangkan ibu jari dan telunjuk untuk membuat hati kecil: **손가락 하트** (*songarak hateu*). Versi yang lebih besar: hati di atas kepala dengan kedua lengan (**머리 하트**), atau dua tangan disatukan (**양손 하트**). Semua idol melakukannya; semua orang Korea tahu.
 
 ## Ucapkan di Seoul
-Pasangan di Seoul suka **N Seoul Tower** di Namsan, tempat orang menggantung gembok bertuliskan nama mereka di pagar; **taman Sungai Han** di malam hari; dan gang-gang hanok di **Bukchon**. Kalau merencanakan liburan berdua, mulai dari 👉 [Tempat menginap di Seoul](/posts/where-to-stay-in-seoul/) dan pelajari beberapa 👉 [ungkapan untuk hotel](/posts/korean-phrases-for-hotels/).
+Pasangan di Seoul suka **N Seoul Tower** di Namsan, tempat orang menggantung gembok bertuliskan nama mereka di pagar; **taman Sungai Han** di malam hari; dan gang-gang hanok di **Bukchon**. Kalau merencanakan liburan berdua, mulai dari 👉 [Tempat menginap di Seoul](/id/posts/where-to-stay-in-seoul/) dan pelajari beberapa 👉 [ungkapan untuk hotel](/id/posts/korean-phrases-for-hotels/).
 
 ## FAQ
 **Apakah "saranghae" tidak sopan?** Tidak, itu santai, bukan kasar. Hanya terlalu akrab untuk orang yang biasanya kamu ajak bicara dengan sopan.
 
 **Apa beda "saranghaeyo" dan "saranghae"?** Sama saja, dengan akhiran sopan **-요**. Kalau ragu, 사랑해요 selalu aman.
 
-**Bagaimana menulisnya?** 사랑해 = 사 + 랑 + 해. 👉 [Cara menulis namamu dalam bahasa Korea](/posts/write-your-name-in-korean/)
+**Bagaimana menulisnya?** 사랑해 = 사 + 랑 + 해. 👉 [Cara menulis namamu dalam bahasa Korea](/id/posts/write-your-name-in-korean/)
 
 <div class="kcorner">
 

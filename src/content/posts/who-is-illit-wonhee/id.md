@@ -28,7 +28,7 @@ ILLIT meledak pada 2024 dengan satu lagu, **"Magnetic"**. Sejak itu fans interna
 
 - **Era "Magnetic".** Lagu debut ILLIT menjadi salah satu hit K-pop terbesar tahun 2024, dan sampai sekarang masih lagu yang paling dikenal orang.
 - **Ekspresi dan reaksi.** Ekspresi wajahnya di panggung dan di acara varietas jadi sumber favorit klip dan meme fans, semuanya untuk seru-seruan.
-- **Varietas.** Ia tamu di musim terakhir talk show YouTube Lee Young-ji *No Prepare* (차쥐뿔). [Apa itu No Prepare](/posts/lee-young-ji-talk-show-explained/)
+- **Varietas.** Ia tamu di musim terakhir talk show YouTube Lee Young-ji *No Prepare* (차쥐뿔). [Apa itu No Prepare](/id/posts/lee-young-ji-talk-show-explained/)
 
 <div class="yt" data-id="Vk5-c_v4gMU" data-artist="ILLIT" data-song="Magnetic · Official MV" data-hue="330"></div>
 
@@ -39,7 +39,7 @@ ILLIT meledak pada 2024 dengan satu lagu, **"Magnetic"**. Sejak itu fans interna
 
 ## Ke Busan? Itu kampung halamannya
 
-Wonhee berasal dari **Busan**, kota terbesar kedua di Korea yang terletak di tepi laut. Kalau kamu fans yang mau ke Korea, Busan mudah dicapai dengan KTX dari Seoul (sekitar 2,5 jam), dengan pantai, Desa Budaya Gamcheon, dan pasar seafood terbaik. Panduanku: [Panduan wisata Busan](/posts/busan-travel-guide/).
+Wonhee berasal dari **Busan**, kota terbesar kedua di Korea yang terletak di tepi laut. Kalau kamu fans yang mau ke Korea, Busan mudah dicapai dengan KTX dari Seoul (sekitar 2,5 jam), dengan pantai, Desa Budaya Gamcheon, dan pasar seafood terbaik. Panduanku: [Panduan wisata Busan](/id/posts/busan-travel-guide/).
 
 <div class="localtip">
 

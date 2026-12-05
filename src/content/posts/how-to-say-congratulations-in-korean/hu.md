@@ -26,7 +26,7 @@ A ㄱ + ㅎ összeolvadása miatt a 축하 úgy hangzik, mint *csu-ka*.
 
 - **Diploma:** **졸업 축하해!** (*jo-reop*)
 - **Új munka:** **취업 축하해!** (*chwi-eop*) · sikeres vizsga: **합격 축하해!** (*hap-gyeok*)
-- **Esküvő:** **결혼 축하해요!** (*gyeol-hon*). A vendégek általában pénzt adnak borítékban: [útmutató koreai esküvői vendégeknek](/posts/korean-wedding-guest-guide/).
+- **Esküvő:** **결혼 축하해요!** (*gyeol-hon*). A vendégek általában pénzt adnak borítékban: [útmutató koreai esküvői vendégeknek](/hu/posts/korean-wedding-guest-guide/).
 - **Születésnap:** **생일 축하해!** [Boldog születésnapot koreaiul](/hu/posts/how-to-say-happy-birthday-in-korean/)
 - **Babaszületés:** **출산 축하해요!** (*chul-san*)
 
@@ -38,8 +38,8 @@ A rajongók ezekkel árasztják el a kommenteket:
 - **너무 자랑스러워** (*ja-rang-seu-reo-wo*): nagyon büszke vagyok rád
 - **꽃길만 걷자** (*kkot-gil-man geot-ja*): járjunk csak virágos úton
 
-Itt a díjszezon: [K-pop évvégi díjátadók 2026](/posts/kpop-year-end-award-shows-2026/).
+Itt a díjszezon: [K-pop évvégi díjátadók 2026](/hu/posts/kpop-year-end-award-shows-2026/).
 
 ## Kapcsolódó
 
-- [Top 5 koreai bók](/posts/top5-korean-compliments/) · [Hogy mondod, hogy köszönöm](/hu/posts/how-to-say-thank-you-in-korean/)
+- [Top 5 koreai bók](/hu/posts/top5-korean-compliments/) · [Hogy mondod, hogy köszönöm](/hu/posts/how-to-say-thank-you-in-korean/)

@@ -62,7 +62,7 @@ Die Preise ändern sich je nach Saison (die Skisaison ist in Pyeongchang Hochsai
 ## Mehr BTS in Korea
 
 - Alle BTS-Spots in Seoul, Gangneung und Busan 👉 [BTS places in Korea](/de/posts/bts-places-in-korea-army-guide/)
-- Gangneung jenseits von BTS 👉 [Gangneung & Sokcho guide](/posts/gangneung-sokcho-travel-guide/)
-- Koreanisch lernen mit ihren Songs 👉 [Korean with BTS songs](/posts/learn-korean-with-bts-songs/)
+- Gangneung jenseits von BTS 👉 [Gangneung & Sokcho guide](/de/posts/gangneung-sokcho-travel-guide/)
+- Koreanisch lernen mit ihren Songs 👉 [Korean with BTS songs](/de/posts/learn-korean-with-bts-songs/)
 
 Die Bewertung ist unsere Meinung zur Show. Die Drehorte stammen aus offiziellen Ankündigungen und großen Medien (siehe Quellen). Wir nennen keine Privathäuser und nichts, was nicht für Besucher geöffnet ist.

@@ -56,7 +56,7 @@ sources:
 - **멤버십**（メムボシプ）= ファンクラブ会員
 - **선예매**（ソニェメ）= 先行予約
 
-もっと: [サイン会とヨントンをわかりやすく](/ja/posts/kpop-fansign-fancall-guide/) · [K-POPファン用語](/posts/top5-kpop-fan-words/) · [ファンダム名一覧](/ja/posts/kpop-fandom-names-list/)
+もっと: [サイン会とヨントンをわかりやすく](/ja/posts/kpop-fansign-fancall-guide/) · [K-POPファン用語](/ja/posts/top5-kpop-fan-words/) · [ファンダム名一覧](/ja/posts/kpop-fandom-names-list/)
 
 <div class="kcorner">
 

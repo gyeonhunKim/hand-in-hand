@@ -35,10 +35,10 @@ Ucapkan dalam satu tarikan napas: *sae-hae-bong-ma-ni-ba-deu-se-yo*. 복 + 많 m
 
 ## Kapan orang Korea mengucapkannya?
 
-**Dua kali!** Pada **1 Januari** (tahun baru masehi) dan sekali lagi saat **Seollal**, Tahun Baru Imlek, yang pada 2027 jatuh di awal Februari. Saat Seollal, anak-anak membungkuk memberi hormat kepada orang tua, mengucapkan 새해 복 많이 받으세요, dan sering mendapat uang tahun baru. Lainnya: [penjelasan Seollal](/posts/seollal-korean-lunar-new-year/).
+**Dua kali!** Pada **1 Januari** (tahun baru masehi) dan sekali lagi saat **Seollal**, Tahun Baru Imlek, yang pada 2027 jatuh di awal Februari. Saat Seollal, anak-anak membungkuk memberi hormat kepada orang tua, mengucapkan 새해 복 많이 받으세요, dan sering mendapat uang tahun baru. Lainnya: [penjelasan Seollal](/id/posts/seollal-korean-lunar-new-year/).
 
-Di hari tahun baru banyak orang Korea makan **tteokguk (떡국)**, sup kue beras, dan sebagian pergi melihat **matahari terbit pertama (해돋이)**. [Malam tahun baru di Seoul](/posts/new-years-eve-in-seoul/) · [Jeju di musim dingin](/posts/jeju-in-winter-guide/).
+Di hari tahun baru banyak orang Korea makan **tteokguk (떡국)**, sup kue beras, dan sebagian pergi melihat **matahari terbit pertama (해돋이)**. [Malam tahun baru di Seoul](/id/posts/new-years-eve-in-seoul/) · [Jeju di musim dingin](/id/posts/jeju-in-winter-guide/).
 
 ## Terkait
 
-- [Kosakata akhir tahun dan tahun baru Korea](/posts/top5-korean-year-end-new-year/) · [Merry Christmas dalam bahasa Korea](/posts/merry-christmas-in-korean/)
+- [Kosakata akhir tahun dan tahun baru Korea](/id/posts/top5-korean-year-end-new-year/) · [Merry Christmas dalam bahasa Korea](/id/posts/merry-christmas-in-korean/)

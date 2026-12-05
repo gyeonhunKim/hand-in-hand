@@ -49,7 +49,7 @@ sources:
 
 ## もっと気軽な選択肢（それでも特別）
 - **出勤ロード**（출근길、チュルグンギル）: 放送局の前で到着するアイドルを待って迎えること。柵の後ろにいて、スタッフやファンクラブの指示に従いましょう。
-- **K-POPスポット**: 事務所ビル、公式ストア、ポップアップ、テーマカフェ。👉 [ソウルのK-POPスポット](/posts/seoul-kpop-places-guide/)
+- **K-POPスポット**: 事務所ビル、公式ストア、ポップアップ、テーマカフェ。👉 [ソウルのK-POPスポット](/ja/posts/seoul-kpop-places-guide/)
 - **コンサートやファンミーティング**: 本物のチケットがあるので計画しやすい。👉 [韓国でK-POPコンサートのチケットを買う方法](/ja/posts/how-to-buy-kpop-concert-tickets-korea/)
 - **誕生日カフェ**: 👉 [K-POP誕生日カフェガイド](/ja/posts/kpop-birthday-cafe-guide/)
 

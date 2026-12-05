@@ -35,10 +35,10 @@ Mondd egy levegővel: *sze-he-bong-ma-ni-ba-dü-sze-jo*. A 복 + 많 összeolvad
 
 ## Mikor mondják a koreaiak?
 
-**Kétszer!** **Január 1-jén** (a naptári újévkor), és újra **Szollalkor**, a holdújévkor, ami 2027-ben február elejére esik. Szollalkor a gyerekek meghajolnak az idősebbek előtt, azt mondják, 새해 복 많이 받으세요, és gyakran újévi pénzt kapnak. Bővebben: [a Szollal magyarázata](/posts/seollal-korean-lunar-new-year/).
+**Kétszer!** **Január 1-jén** (a naptári újévkor), és újra **Szollalkor**, a holdújévkor, ami 2027-ben február elejére esik. Szollalkor a gyerekek meghajolnak az idősebbek előtt, azt mondják, 새해 복 많이 받으세요, és gyakran újévi pénzt kapnak. Bővebben: [a Szollal magyarázata](/hu/posts/seollal-korean-lunar-new-year/).
 
-Újév napján sok koreai **tteokgukot (떡국)**, rizssüteményes levest eszik, és van, aki kimegy megnézni **az év első napfelkeltéjét (해돋이)**. [Szilveszter Szöulban](/posts/new-years-eve-in-seoul/) · [Csedzsu télen](/posts/jeju-in-winter-guide/).
+Újév napján sok koreai **tteokgukot (떡국)**, rizssüteményes levest eszik, és van, aki kimegy megnézni **az év első napfelkeltéjét (해돋이)**. [Szilveszter Szöulban](/hu/posts/new-years-eve-in-seoul/) · [Csedzsu télen](/hu/posts/jeju-in-winter-guide/).
 
 ## Kapcsolódó
 
-- [Koreai évvégi és újévi szavak](/posts/top5-korean-year-end-new-year/) · [Boldog karácsonyt koreaiul](/posts/merry-christmas-in-korean/)
+- [Koreai évvégi és újévi szavak](/hu/posts/top5-korean-year-end-new-year/) · [Boldog karácsonyt koreaiul](/hu/posts/merry-christmas-in-korean/)

@@ -28,36 +28,36 @@ Setiap tahun ribuan ARMY datang ke Korea bukan hanya untuk istana dan makanannya
 | **Nonhyeon-dong** | Lokasi gedung Big Hit yang lama | Hakdong / Sinsa |
 
 ### HYBE di Yongsan
-Gedung ini **tidak dibuka untuk pengunjung**, tetapi para fans biasanya berfoto di luar. Jaga ketenangan, jangan menghalangi pintu masuk, dan jangan pernah menunggu staf atau artis. 👉 [Tempat K-pop di Seoul](/posts/seoul-kpop-places-guide/)
+Gedung ini **tidak dibuka untuk pengunjung**, tetapi para fans biasanya berfoto di luar. Jaga ketenangan, jangan menghalangi pintu masuk, dan jangan pernah menunggu staf atau artis. 👉 [Tempat K-pop di Seoul](/id/posts/seoul-kpop-places-guide/)
 
 ### Gwanghwamun dan Gyeongbokgung
-Pada **21 Maret 2026**, sehari setelah ARIRANG dirilis, BTS tampil di depan **Gwanghwamun**, gerbang istana (Korea Times). Beberapa tahun sebelumnya mereka merekam penampilan terkenal di **Gyeongbokgung**. Kalau kamu memakai **hanbok**, masuk istana gratis. 👉 [Panduan istana di Seoul](/posts/seoul-palaces-guide/) · [Panduan hanbok](/posts/hanbok-guide/) · [Kenapa album ini bernama ARIRANG](/posts/bts-arirang-explained/)
+Pada **21 Maret 2026**, sehari setelah ARIRANG dirilis, BTS tampil di depan **Gwanghwamun**, gerbang istana (Korea Times). Beberapa tahun sebelumnya mereka merekam penampilan terkenal di **Gyeongbokgung**. Kalau kamu memakai **hanbok**, masuk istana gratis. 👉 [Panduan istana di Seoul](/id/posts/seoul-palaces-guide/) · [Panduan hanbok](/id/posts/hanbok-guide/) · [Kenapa album ini bernama ARIRANG](/id/posts/bts-arirang-explained/)
 
 ### Restoran masa trainee
-**Yoojung Sikdang** adalah restoran Korea kecil di dekat kantor Big Hit yang lama, tempat para member sering makan saat masih trainee; sekarang dindingnya penuh poster BTS dan menjadi salah satu tujuan ziarah paling terkenal (Korea Times, SCMP). Cari **유정식당** di Naver Map. Ini restoran lingkungan sungguhan: pesan makanan, bersabarlah saat antre, dan jaga kebersihan. Cek jam buka sebelum berangkat. 👉 [Tata krama makan di Korea](/posts/korean-table-manners/)
+**Yoojung Sikdang** adalah restoran Korea kecil di dekat kantor Big Hit yang lama, tempat para member sering makan saat masih trainee; sekarang dindingnya penuh poster BTS dan menjadi salah satu tujuan ziarah paling terkenal (Korea Times, SCMP). Cari **유정식당** di Naver Map. Ini restoran lingkungan sungguhan: pesan makanan, bersabarlah saat antre, dan jaga kebersihan. Cek jam buka sebelum berangkat. 👉 [Tata krama makan di Korea](/id/posts/korean-table-manners/)
 
 ## Pantai timur: halte bus BTS dan pantainya
 **Halte bus "You Never Walk Alone" (BTS 버스정류장)** di **Pantai Hyangho**, Jumunjin, Gangneung, berasal dari sampul album 2017 dan menjadi salah satu tempat BTS yang paling disukai di Korea. Tempatnya berupa set kecil di tepi laut: ajak teman untuk memotret, dan datanglah pagi-pagi di akhir pekan.
 
 **Pantai Maengbang** di Samcheok terkait dengan pemotretan "Butter" BTS; kota ini menyiapkan zona foto BTS di sana (Korea Times). Zona foto bisa berubah, jadi cek dulu sebelum pergi.
 
-**Caranya:** naik KTX dari Seoul ke Gangneung (sekitar 2 jam), lalu lanjut dengan bus atau taksi ke Jumunjin. Gabungkan dengan jalan kafe Gangneung dan pesisirnya. 👉 [Panduan wisata Gangneung & Sokcho](/posts/gangneung-sokcho-travel-guide/) · [Tur sehari K-drama di Gangneung](/posts/gangneung-kdrama-day-trip/)
+**Caranya:** naik KTX dari Seoul ke Gangneung (sekitar 2 jam), lalu lanjut dengan bus atau taksi ke Jumunjin. Gabungkan dengan jalan kafe Gangneung dan pesisirnya. 👉 [Panduan wisata Gangneung & Sokcho](/id/posts/gangneung-sokcho-travel-guide/) · [Tur sehari K-drama di Gangneung](/id/posts/gangneung-kdrama-day-trip/)
 
 ## Busan: kampung halaman Jimin dan Jung Kook
-Kedua member maknae-line berasal dari **Busan**, dan BTS menggelar konser **"Yet to Come in Busan"** di sana pada Oktober 2022. Banyak ARMY menambahkan Busan ke perjalanan mereka demi pantai, Desa Budaya Gamcheon, dan kulinernya. 👉 [Panduan wisata Busan](/posts/busan-travel-guide/) · [Menginap di mana di Busan](/posts/where-to-stay-in-busan/)
+Kedua member maknae-line berasal dari **Busan**, dan BTS menggelar konser **"Yet to Come in Busan"** di sana pada Oktober 2022. Banyak ARMY menambahkan Busan ke perjalanan mereka demi pantai, Desa Budaya Gamcheon, dan kulinernya. 👉 [Panduan wisata Busan](/id/posts/busan-travel-guide/) · [Menginap di mana di Busan](/id/posts/where-to-stay-in-busan/)
 
 ## Jadikan sebuah perjalanan
 - **Hari 1 (Seoul):** Gyeongbokgung dengan hanbok → Gwanghwamun → HYBE di Yongsan.
-- **Hari 2 (Seoul):** Gangnam: restoran masa trainee, toko K-pop, dan kafe ulang tahun kalau kebetulan minggu ulang tahun salah satu member. 👉 [Panduan kafe ulang tahun](/posts/kpop-birthday-cafe-guide/)
+- **Hari 2 (Seoul):** Gangnam: restoran masa trainee, toko K-pop, dan kafe ulang tahun kalau kebetulan minggu ulang tahun salah satu member. 👉 [Panduan kafe ulang tahun](/id/posts/kpop-birthday-cafe-guide/)
 - **Hari 3:** KTX ke Gangneung: halte bus BTS dan pesisirnya.
-- **Tambahan:** Busan naik KTX. 👉 [Trip fan K-pop: 3 hari di Seoul](/posts/kpop-fan-trip-seoul-3-days/)
+- **Tambahan:** Busan naik KTX. 👉 [Trip fan K-pop: 3 hari di Seoul](/id/posts/kpop-fan-trip-seoul-3-days/)
 
 ## Etika ARMY
 - Ini **tempat umum dan usaha warga lokal**: jaga volume suara, antre dengan tertib, dan bersihkan sampahmu.
 - **Jangan pernah** menunggu di depan tempat pribadi atau membuntuti siapa pun. Hormati privasi para member.
 - Jangan menulis di dinding atau menempel stiker di tempat yang tidak mengizinkannya.
 
-Baru kenal BTS? 👉 [Siapa itu BTS? Panduan untuk pemula](/posts/who-are-bts/)
+Baru kenal BTS? 👉 [Siapa itu BTS? Panduan untuk pemula](/id/posts/who-are-bts/)
 
 <div class="kcorner">
 

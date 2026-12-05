@@ -61,7 +61,7 @@ sources:
 
 1月のすてきな習慣を2つ: ウィンターの誕生日は元日なので、ファンは年越しの瞬間に2つの理由でお祝い。そしてZEROBASEONEの**パク・ゴヌク**は2026年の誕生日に、支援が必要な子どもたちへ寄付をしました。
 
-ソウルではファンが**誕生日カフェ**（생일카페）でお祝いします。写真で飾られたカフェで、カップスリーブやトレカがもらえます。[誕生日カフェとは](/learn/saengil-cafe/) · [K-POP誕生日カフェガイド](/ja/posts/kpop-birthday-cafe-guide/) · メッセージの書き方: [韓国語で「誕生日おめでとう」](/posts/how-to-say-happy-birthday-in-korean/)
+ソウルではファンが**誕生日カフェ**（생일카페）でお祝いします。写真で飾られたカフェで、カップスリーブやトレカがもらえます。[誕生日カフェとは](/learn/saengil-cafe/) · [K-POP誕生日カフェガイド](/ja/posts/kpop-birthday-cafe-guide/) · メッセージの書き方: [韓国語で「誕生日おめでとう」](/ja/posts/how-to-say-happy-birthday-in-korean/)
 
 ## ファンの韓国語を練習しよう 🏁
 
@@ -73,6 +73,6 @@ sources:
 
 ## 今月ソウルにいるなら
 
-1月は寒いけれど晴れの日が多いです: [1月の韓国](/posts/korea-in-january-guide/) · [K-POPファンのソウル3日間](/posts/kpop-fan-trip-seoul-3-days/) · [ソウルのコンサート会場と泊まる場所](/ja/posts/seoul-kpop-concert-venues-where-to-stay/)
+1月は寒いけれど晴れの日が多いです: [1月の韓国](/ja/posts/korea-in-january-guide/) · [K-POPファンのソウル3日間](/ja/posts/kpop-fan-trip-seoul-3-days/) · [ソウルのコンサート会場と泊まる場所](/ja/posts/seoul-kpop-concert-venues-where-to-stay/)
 
 日程は公式発表と主要メディアに基づいています（出典参照）。スケジュールは変わることがあるので、計画の前に公式チャンネルを確認してください。

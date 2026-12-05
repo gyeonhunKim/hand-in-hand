@@ -44,7 +44,7 @@ SNSでソウルにいる人があごの下にカラフルな布を当ててい�
 </div>
 
 ## ほかの韓国体験
-- [外国人が大好きな韓国体験15選](/posts/korean-experiences-foreigners-love/)
+- [外国人が大好きな韓国体験15選](/ja/posts/korean-experiences-foreigners-love/)
 
 <div class="kcorner">
 

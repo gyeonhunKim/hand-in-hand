@@ -44,7 +44,7 @@ Keluar dari kafe? Kamu bilang **안녕히 계세요**; stafnya bilang **안녕�
 ## Yang diucapkan pegawai toko (dan jawabanmu)
 - **어서 오세요!** (*eoseo oseyo*, selamat datang!) saat kamu masuk. Tidak perlu dijawab; anggukan kecil atau **안녕하세요** sudah sempurna.
 - **감사합니다!** saat kamu membayar atau keluar. Jawab **감사합니다** juga, atau **수고하세요**.
-- 👉 Untuk restoran: [Top 5 ungkapan di restoran Korea](/posts/top5-korean-restaurant-phrases/) · hotel: [Ungkapan Korea untuk hotel](/posts/korean-phrases-for-hotels/)
+- 👉 Untuk restoran: [Top 5 ungkapan di restoran Korea](/id/posts/top5-korean-restaurant-phrases/) · hotel: [Ungkapan Korea untuk hotel](/id/posts/korean-phrases-for-hotels/)
 
 ## Membungkuk
 **Anggukan atau sedikit membungkuk** menyertai 안녕하세요, terutama ke orang yang lebih tua. Membungkuk lebih dalam untuk momen formal. Tidak harus sempurna; senyum dan anggukan sudah terlihat sopan.
@@ -55,7 +55,7 @@ Keluar dari kafe? Kamu bilang **안녕히 계세요**; stafnya bilang **안녕�
 
 ## Ucapan hari raya
 - Tahun Baru dan Seollal: **새해 복 많이 받으세요!** (*saehae bok mani badeuseyo*, semoga dapat banyak keberuntungan di tahun baru)
-- Natal: **메리 크리스마스!** 👉 [Cara bilang Selamat Natal dalam bahasa Korea](/posts/merry-christmas-in-korean/)
+- Natal: **메리 크리스마스!** 👉 [Cara bilang Selamat Natal dalam bahasa Korea](/id/posts/merry-christmas-in-korean/)
 - Chuseok: **즐거운 추석 보내세요!** (*jeulgeoun chuseok bonaeseyo*)
 
 ## Salam ala K-pop

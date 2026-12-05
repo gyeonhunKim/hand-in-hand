@@ -43,5 +43,5 @@ Idősebbnek vagy idegennek tedd hozzá a **-요**-t: **예뻐요**, **멋있어�
 
 ## Kapcsolódó
 
-- [Top 5 koreai bók](/posts/top5-korean-compliments/) · [Koreai aegyo kifejezések](/posts/top5-korean-aegyo-phrases/)
+- [Top 5 koreai bók](/hu/posts/top5-korean-compliments/) · [Koreai aegyo kifejezések](/hu/posts/top5-korean-aegyo-phrases/)
 - [Hogy mondod koreaiul, hogy szeretlek](/hu/posts/how-to-say-i-love-you-in-korean/)

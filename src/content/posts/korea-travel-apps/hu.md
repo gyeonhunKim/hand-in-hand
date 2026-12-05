@@ -66,7 +66,7 @@ Amit a barátaimnak mondok:
 
 </div>
 
-👉 Olvasd tovább: [hogyan találnak jó éttermet a koreaiak (Kakao Map értékelések)](/posts/how-koreans-find-good-restaurants/) · [közlekedés Koreában](/posts/getting-around-korea/)
+👉 Olvasd tovább: [hogyan találnak jó éttermet a koreaiak (Kakao Map értékelések)](/hu/posts/how-koreans-find-good-restaurants/) · [közlekedés Koreában](/hu/posts/getting-around-korea/)
 
 <div class="kcorner">
 

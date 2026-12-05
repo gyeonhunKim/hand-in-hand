@@ -68,8 +68,8 @@ Az árak és menetrendek változnak. **Indulás előtt ellenőrizd!** A teljes �
 
 ## Továbbiak
 
-- Új vagy az ATEEZ világában? 👉 [Who is ATEEZ](/posts/who-are-ateez/)
-- 2. rész: ZB1 Kim Tae-rae Mungyeongben 👉 [Hidden Trip 2 Mungyeong](/posts/zb1-taerae-hidden-trip-mungyeong/)
+- Új vagy az ATEEZ világában? 👉 [Who is ATEEZ](/hu/posts/who-are-ateez/)
+- 2. rész: ZB1 Kim Tae-rae Mungyeongben 👉 [Hidden Trip 2 Mungyeong](/hu/posts/zb1-taerae-hidden-trip-mungyeong/)
 - 1. rész: BTS Gangwonban 👉 [BTS In the SOOP trip](/hu/posts/bts-in-the-soop-gangwon-trip/)
 - A teljes sorozat 👉 [Follow Idols Around Korea](/idol-trips/)
 

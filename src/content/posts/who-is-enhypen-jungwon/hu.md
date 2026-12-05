@@ -40,13 +40,13 @@ Nem ő a legidősebb tag, de ő szólal meg elsőként. **Jungwon** tinédzserko
 
 ## 2026: szöuli nagykövet
 
-2026 áprilisában Jungwont kinevezték a **Szöuli Nemzetközi Kertkiállítás** (서울국제정원박람회) nagykövetének, amelyet a **Seoul Forest** (서울숲) környékén rendeztek májustól októberig. Az idei kiállítás véget ért, de a Seoul Forest egész évben nyitva van, és közvetlenül Szongszu mellett fekszik, Szöul kávézó- és pop-up negyede mellett. Könnyű fél nap: [Szongszu útmutató](/posts/seongsu-seoul-guide/).
+2026 áprilisában Jungwont kinevezték a **Szöuli Nemzetközi Kertkiállítás** (서울국제정원박람회) nagykövetének, amelyet a **Seoul Forest** (서울숲) környékén rendeztek májustól októberig. Az idei kiállítás véget ért, de a Seoul Forest egész évben nyitva van, és közvetlenül Szongszu mellett fekszik, Szöul kávézó- és pop-up negyede mellett. Könnyű fél nap: [Szongszu útmutató](/hu/posts/seongsu-seoul-guide/).
 
 Augusztusban az ENHYPEN kiadta nyolcadik minialbumát, a *THE SIN : BLISS*-t, december 1–2-án pedig a Tokyo Dome-ban elindították első **négydómos japán turnéjukat**. Következő állomások: Nagoja (december 26–27.), Fukuoka (2027. február 6–7.), Oszaka (2027. február 19–20.). Jegyekért nézd az ENHYPEN hivatalos csatornáit.
 
 ## Február 9.: Jungwon születésnapja
 
-Ha a születésnapja körül Szöulban vagy, keresd a **생일 카페**-kat (*saengil kape*, születésnapi kávézók): a rajongók kibérelnek és feldíszítenek egy kávézót, és rendelés mellé ingyen pohártartót és fotókártyát adnak. A rajongói klubok gyakran **metróhirdetést** is vesznek. A részletek évről évre változnak, ezért **indulás előtt nézd meg a rajongói fiókokat X-en**. Bővebben: [hogyan ünneplik a koreaiak a születésnapot](/posts/korean-birthday-culture/).
+Ha a születésnapja körül Szöulban vagy, keresd a **생일 카페**-kat (*saengil kape*, születésnapi kávézók): a rajongók kibérelnek és feldíszítenek egy kávézót, és rendelés mellé ingyen pohártartót és fotókártyát adnak. A rajongói klubok gyakran **metróhirdetést** is vesznek. A részletek évről évre változnak, ezért **indulás előtt nézd meg a rajongói fiókokat X-en**. Bővebben: [hogyan ünneplik a koreaiak a születésnapot](/hu/posts/korean-birthday-culture/).
 
 <div class="localtip">
 

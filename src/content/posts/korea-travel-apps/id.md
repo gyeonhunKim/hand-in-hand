@@ -66,7 +66,7 @@ Catatan jujur: aplikasi pesan antar makanan seperti Baemin sulit dipakai tanpa n
 
 </div>
 
-👉 Baca selanjutnya: [cara orang Korea mencari restoran enak (rating Kakao Map)](/posts/how-koreans-find-good-restaurants/) · [transportasi di Korea](/posts/getting-around-korea/)
+👉 Baca selanjutnya: [cara orang Korea mencari restoran enak (rating Kakao Map)](/id/posts/how-koreans-find-good-restaurants/) · [transportasi di Korea](/id/posts/getting-around-korea/)
 
 <div class="kcorner">
 

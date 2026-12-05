@@ -70,14 +70,14 @@ További kifejezések:
 Tedd keresztbe a hüvelyk- és mutatóujjadat, hogy egy apró szív legyen belőle: ez a **손가락 하트** (*songarak hateu*). Nagyobb változatok: szív a fejed fölött mindkét karral (**머리 하트**), vagy két kézzel (**양손 하트**). Az idolok mindet csinálják; minden koreai ismeri őket.
 
 ## Mondd ki Szöulban
-A szöuli párok szeretik a Namszan hegyen álló **N Seoul Towert**, ahol a nevükkel ellátott lakatokat tesznek a kerítésre; a **Han folyó parkjait** éjszaka; és **Bukcshon** hanok sikátorait. Ha kettesben terveztek utat, kezdd itt 👉 [Hol szállj meg Szöulban](/posts/where-to-stay-in-seoul/), és tanulj meg néhány 👉 [szállodai kifejezést](/posts/korean-phrases-for-hotels/).
+A szöuli párok szeretik a Namszan hegyen álló **N Seoul Towert**, ahol a nevükkel ellátott lakatokat tesznek a kerítésre; a **Han folyó parkjait** éjszaka; és **Bukcshon** hanok sikátorait. Ha kettesben terveztek utat, kezdd itt 👉 [Hol szállj meg Szöulban](/hu/posts/where-to-stay-in-seoul/), és tanulj meg néhány 👉 [szállodai kifejezést](/hu/posts/korean-phrases-for-hotels/).
 
 ## GYIK
 **Udvariatlan a „saranghae”?** Nem, csak tegező, nem udvariatlan. Egyszerűen túl bizalmas valakinek, akivel udvariasan beszélnél.
 
 **Mi a különbség a „saranghaeyo” és a „saranghae” között?** Ugyanaz, az udvarias **-요** végződéssel. Ha bizonytalan vagy, a 사랑해요 mindig biztonságos.
 
-**Hogyan írják?** 사랑해 = 사 + 랑 + 해. 👉 [Hogyan írd le a neved koreaiul](/posts/write-your-name-in-korean/)
+**Hogyan írják?** 사랑해 = 사 + 랑 + 해. 👉 [Hogyan írd le a neved koreaiul](/hu/posts/write-your-name-in-korean/)
 
 <div class="kcorner">
 

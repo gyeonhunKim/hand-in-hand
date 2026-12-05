@@ -48,7 +48,7 @@ sources:
 
 ## 覚えておきたいファンの韓国語
 
-- **경수야 생일 축하해!**（キョンスヤ センイル チュカヘ）: ギョンス、誕生日おめでとう！ → [韓国語で「誕生日おめでとう」](/posts/how-to-say-happy-birthday-in-korean/)
+- **경수야 생일 축하해!**（キョンスヤ センイル チュカヘ）: ギョンス、誕生日おめでとう！ → [韓国語で「誕生日おめでとう」](/ja/posts/how-to-say-happy-birthday-in-korean/)
 - もっと: [1月のアイドル誕生日まとめ](/ja/posts/kpop-january-2027-guide/) · [誕生日カフェガイド](/ja/posts/kpop-birthday-cafe-guide/)
 
 ここでの事実は公式発表、韓国映画振興委員会のデータベース、主要メディアに基づいています（出典参照）。

@@ -65,4 +65,4 @@ Kafe dan tanggalnya berubah setiap tahun, jadi **cek akun fans di X sebelum perg
 2. Tonton klip *I-LAND* untuk melihat asal-usul grup ini.
 3. Pelajari fanchant sebelum konser: [Etika konser K-pop & fanchant](/id/posts/kpop-concert-etiquette-fanchant/).
 
-Budaya fans lainnya, dijelaskan orang Korea: [Cara orang Korea merayakan ulang tahun](/posts/korean-birthday-culture/) · [Generasi K-pop dijelaskan](/posts/kpop-generations-explained/).
+Budaya fans lainnya, dijelaskan orang Korea: [Cara orang Korea merayakan ulang tahun](/id/posts/korean-birthday-culture/) · [Generasi K-pop dijelaskan](/id/posts/kpop-generations-explained/).

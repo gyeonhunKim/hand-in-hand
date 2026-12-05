@@ -26,7 +26,7 @@ Bunyi ㄱ + ㅎ yang menyatu membuat 축하 terdengar *chu-ka*.
 
 - **Wisuda:** **졸업 축하해!** (*jo-reop*)
 - **Kerja baru:** **취업 축하해!** (*chwi-eop*) · lulus ujian: **합격 축하해!** (*hap-gyeok*)
-- **Pernikahan:** **결혼 축하해요!** (*gyeol-hon*). Tamu biasanya memberi uang dalam amplop: [panduan tamu pernikahan Korea](/posts/korean-wedding-guest-guide/).
+- **Pernikahan:** **결혼 축하해요!** (*gyeol-hon*). Tamu biasanya memberi uang dalam amplop: [panduan tamu pernikahan Korea](/id/posts/korean-wedding-guest-guide/).
 - **Ulang tahun:** **생일 축하해!** [Cara bilang selamat ulang tahun](/id/posts/how-to-say-happy-birthday-in-korean/)
 - **Kelahiran bayi:** **출산 축하해요!** (*chul-san*)
 
@@ -38,8 +38,8 @@ Fans memenuhi kolom komentar dengan:
 - **너무 자랑스러워** (*ja-rang-seu-reo-wo*): aku bangga banget sama kamu
 - **꽃길만 걷자** (*kkot-gil-man geot-ja*): ayo hanya berjalan di jalan bunga
 
-Musim penghargaan sudah tiba: [acara penghargaan akhir tahun K-pop 2026](/posts/kpop-year-end-award-shows-2026/).
+Musim penghargaan sudah tiba: [acara penghargaan akhir tahun K-pop 2026](/id/posts/kpop-year-end-award-shows-2026/).
 
 ## Terkait
 
-- [Top 5 pujian dalam bahasa Korea](/posts/top5-korean-compliments/) · [Cara bilang terima kasih](/id/posts/how-to-say-thank-you-in-korean/)
+- [Top 5 pujian dalam bahasa Korea](/id/posts/top5-korean-compliments/) · [Cara bilang terima kasih](/id/posts/how-to-say-thank-you-in-korean/)

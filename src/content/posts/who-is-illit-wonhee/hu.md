@@ -28,7 +28,7 @@ Az ILLIT 2024-ben egyetlen dallal robbant be: **„Magnetic”**. Azóta a külf
 
 - **A „Magnetic” korszak.** Az ILLIT debütáló dala 2024 egyik legnagyobb K-pop slágere lett, és még mindig erről ismeri őket a legtöbb ember.
 - **Arckifejezések és reakciók.** A színpadi és varietéműsorbeli arckifejezései a rajongói klipek és mémek kedvenc forrásai, persze csak jó értelemben.
-- **Varieté.** Vendég volt Lee Young-ji *No Prepare* (차쥐뿔) YouTube-talkshow-jának utolsó évadában. [Mi az a No Prepare](/posts/lee-young-ji-talk-show-explained/)
+- **Varieté.** Vendég volt Lee Young-ji *No Prepare* (차쥐뿔) YouTube-talkshow-jának utolsó évadában. [Mi az a No Prepare](/hu/posts/lee-young-ji-talk-show-explained/)
 
 <div class="yt" data-id="Vk5-c_v4gMU" data-artist="ILLIT" data-song="Magnetic · Official MV" data-hue="330"></div>
 
@@ -39,7 +39,7 @@ Az ILLIT 2024-ben egyetlen dallal robbant be: **„Magnetic”**. Azóta a külf
 
 ## Puszanba mész? Ez a szülővárosa
 
-Wonhee **Puszanból** származik, Korea második legnagyobb, tengerparti városából. Ha rajongóként Koreába mész, Puszan Szöulból könnyen elérhető KTX-szel (kb. 2,5 óra), strandokkal, a Gamcheon kulturális faluval és a legjobb halpiacokkal. Az útmutatóm: [Puszan útikalauz](/posts/busan-travel-guide/).
+Wonhee **Puszanból** származik, Korea második legnagyobb, tengerparti városából. Ha rajongóként Koreába mész, Puszan Szöulból könnyen elérhető KTX-szel (kb. 2,5 óra), strandokkal, a Gamcheon kulturális faluval és a legjobb halpiacokkal. Az útmutatóm: [Puszan útikalauz](/hu/posts/busan-travel-guide/).
 
 <div class="localtip">
 

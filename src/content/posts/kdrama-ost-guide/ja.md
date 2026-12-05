@@ -30,7 +30,7 @@ pubDate: 2026-12-03T12:20:00Z
 | 涙の女王 | Love You With All My Heart | Crush |
 | ソンジェ背負って走れ | Sudden Shower | ECLIPSE |
 
-そのシーンが撮られた場所へも 👉 [トッケビのロケ地](/posts/goblin-filming-locations/) · [愛の不時着](/posts/crash-landing-on-you-filming-locations/) · [海街チャチャチャ](/posts/hometown-cha-cha-cha-filming-locations/) · [涙の女王](/posts/queen-of-tears-filming-locations/) · [ソンジェ背負って走れ](/posts/lovely-runner-filming-locations/)
+そのシーンが撮られた場所へも 👉 [トッケビのロケ地](/ja/posts/goblin-filming-locations/) · [愛の不時着](/ja/posts/crash-landing-on-you-filming-locations/) · [海街チャチャチャ](/ja/posts/hometown-cha-cha-cha-filming-locations/) · [涙の女王](/ja/posts/queen-of-tears-filming-locations/) · [ソンジェ背負って走れ](/ja/posts/lovely-runner-filming-locations/)
 
 ## タイトルによく出る単語
 | 韓国語 | 意味 |
@@ -46,10 +46,10 @@ pubDate: 2026-12-03T12:20:00Z
 | 그리움 クリウム | 恋しさ、会いたい気持ち |
 
 ## ノレバンで歌おう
-OSTはノレバンの定番。リモコンで韓国語タイトルを検索し、高音が怖ければキー（**키**）を下げて。👉 [ノレバンの使い方](/posts/noraebang-coin-noraebang-guide/) · [ノレバンで使う韓国語トップ5](/ja/posts/top5-noraebang-korean/)
+OSTはノレバンの定番。リモコンで韓国語タイトルを検索し、高音が怖ければキー（**키**）を下げて。👉 [ノレバンの使い方](/ja/posts/noraebang-coin-noraebang-guide/) · [ノレバンで使う韓国語トップ5](/ja/posts/top5-noraebang-korean/)
 
 ## 韓国ドラマをもっと
-👉 [韓国ドラマのジャンル](/posts/kdrama-genres-guide/) · [韓国ドラマの単語](/posts/top5-kdrama-words/)
+👉 [韓国ドラマのジャンル](/ja/posts/kdrama-genres-guide/) · [韓国ドラマの単語](/ja/posts/top5-kdrama-words/)
 
 <div class="kcorner">
 

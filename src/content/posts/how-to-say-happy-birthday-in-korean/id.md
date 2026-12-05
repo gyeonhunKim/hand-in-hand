@@ -39,9 +39,9 @@ Nadanya sama dengan "Happy Birthday to You":
 
 ## Ulang tahun idola
 
-Fans menyewa kafe untuk **kafe ulang tahun (생일카페, *saengil kape*)**, memasang iklan di kereta bawah tanah, dan membuat nama idolanya jadi trending. Baca juga: [budaya ulang tahun Korea](/posts/korean-birthday-culture/).
+Fans menyewa kafe untuk **kafe ulang tahun (생일카페, *saengil kape*)**, memasang iklan di kereta bawah tanah, dan membuat nama idolanya jadi trending. Baca juga: [budaya ulang tahun Korea](/id/posts/korean-birthday-culture/).
 
 ## Terkait
 
 - [Cara bilang aku cinta kamu dalam bahasa Korea](/id/posts/how-to-say-i-love-you-in-korean/) · [Cara bilang terima kasih](/id/posts/how-to-say-thank-you-in-korean/)
-- [Penjelasan umur Korea](/posts/korean-age-explained/)
+- [Penjelasan umur Korea](/id/posts/korean-age-explained/)

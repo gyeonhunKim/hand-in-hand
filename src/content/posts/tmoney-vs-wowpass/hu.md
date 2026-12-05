@@ -49,6 +49,6 @@ Amit a barátaimnak mindig mondok:
 
 </div>
 
-👉 Bővebben: [közlekedés Koreában](/posts/getting-around-korea/) és [pénz Koreában: kártya és készpénz](/posts/money-in-korea-cards-cash/).
+👉 Bővebben: [közlekedés Koreában](/hu/posts/getting-around-korea/) és [pénz Koreában: kártya és készpénz](/hu/posts/money-in-korea-cards-cash/).
 
 *A díjak, a kioszkok helye és a funkciók változhatnak, indulás előtt nézd meg a hivatalos WOWPASS oldalt.*

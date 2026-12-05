@@ -43,13 +43,13 @@ Minuman panas biasanya dikenai **uang jaminan gelas**: kembalikan gelasnya untuk
 - Makanan di pasar lebih mahal daripada di restoran: ngemil saja dulu, lalu makan malam di tempat lain.
 - Sebagian besar kios menerima kartu; bawa sedikit uang tunai **forint**.
 - Waspadai pencopet.
-- Setelah itu, jalan-jalan di tepi Danube pada malam hari 👉 [Jalan malam di Budapest](/posts/hungary-notes-budapest-night-view/)
+- Setelah itu, jalan-jalan di tepi Danube pada malam hari 👉 [Jalan malam di Budapest](/id/posts/hungary-notes-budapest-night-view/)
 
 ## Tambahkan Wina dan Bratislava
 Wina sekitar 2 jam 40 menit naik kereta, Bratislava bahkan lebih dekat 👉 [Rute Budapest–Wina–Bratislava–Praha](/id/posts/budapest-vienna-bratislava-prague-route/)
 
 ## Lalu, bagaimana Natal di Korea?
-Di Korea, Natal lebih merupakan **hari raya untuk pasangan** daripada untuk keluarga 👉 [Natal di Seoul 2026](/posts/christmas-in-seoul-2026/) · [Selamat Natal dalam bahasa Korea](/posts/merry-christmas-in-korean/)
+Di Korea, Natal lebih merupakan **hari raya untuk pasangan** daripada untuk keluarga 👉 [Natal di Seoul 2026](/id/posts/christmas-in-seoul-2026/) · [Selamat Natal dalam bahasa Korea](/id/posts/merry-christmas-in-korean/)
 
 <div class="kcorner">
 

@@ -44,6 +44,6 @@ sources:
 
 ## 何を買う？
 
-[韓国で買うべきもの](/posts/what-to-buy-in-korea/) · [オリーブヤングで買うべきもの](/ja/posts/olive-young-must-buys/) · [ダイソーのおすすめ](/posts/daiso-korea-best-items/)
+[韓国で買うべきもの](/ja/posts/what-to-buy-in-korea/) · [オリーブヤングで買うべきもの](/ja/posts/olive-young-must-buys/) · [ダイソーのおすすめ](/ja/posts/daiso-korea-best-items/)
 
 ルールや上限は変わることがあるので、行く前に公式の[VisitKorea免税ページ](https://english.visitkorea.or.kr/svc/contents/infoHtmlView.do?vcontsId=248765)で確認してください。

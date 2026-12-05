@@ -30,7 +30,7 @@ A **죄송해요** a kettő között van. A K-drámákban a **미안해** hangzi
 | **실례합니다** | sil-le-ham-ni-da | mielőtt közbeszólsz vagy belépsz, pl. kopogáskor |
 | **죄송한데요…** | cshve-szong-han-de-jo | „Elnézést, de…” egy udvarias kérdés elején |
 
-Egy tömött szöuli metrón egy halk **잠시만요**-ra elengednek leszállni. További „várj” szavak a K-drámákból 👉 [Top 5 K-dráma szó](/posts/top5-kdrama-words/)
+Egy tömött szöuli metrón egy halk **잠시만요**-ra elengednek leszállni. További „várj” szavak a K-drámákból 👉 [Top 5 K-dráma szó](/hu/posts/top5-kdrama-words/)
 
 ## Hasznos bocsánatkérő mondatok
 
@@ -49,13 +49,13 @@ Egy tömött szöuli metrón egy halk **잠시만요**-ra elengednek leszállni.
 - Barátok közt: **괜찮아\~** vagy **됐어** (hagyjuk).
 
 ## A meghajlás
-Egy rövid biccentés vagy kis meghajlás a 죄송합니다 mellé őszintévé teszi. Nagyobb hibánál mélyebb meghajlás. Tömegben véletlenül meglöksz valakit? A legtöbb koreai nem szól semmit, és ez nem udvariatlanság: zsúfolt város. Bővebben a meghajlásról 👉 [koreai köszönések](/hu/posts/korean-greetings-beyond-annyeong/) · [gesztusok](/posts/korean-finger-heart-and-gestures/)
+Egy rövid biccentés vagy kis meghajlás a 죄송합니다 mellé őszintévé teszi. Nagyobb hibánál mélyebb meghajlás. Tömegben véletlenül meglöksz valakit? A legtöbb koreai nem szól semmit, és ez nem udvariatlanság: zsúfolt város. Bővebben a meghajlásról 👉 [koreai köszönések](/hu/posts/korean-greetings-beyond-annyeong/) · [gesztusok](/hu/posts/korean-finger-heart-and-gestures/)
 
 ## Gyakori utazási hibák, amikért bocsánatot kérnél
-A mozgólépcső bal oldalán állsz, hangosan beszélsz a metrón, leülsz a rózsaszín kismamaülésre… itt a lista, hogy ne kelljen bocsánatot kérni 👉 [koreai utazási hibák](/posts/korea-travel-mistakes/) · közlekedés 👉 [közlekedés Koreában](/posts/getting-around-korea/)
+A mozgólépcső bal oldalán állsz, hangosan beszélsz a metrón, leülsz a rózsaszín kismamaülésre… itt a lista, hogy ne kelljen bocsánatot kérni 👉 [koreai utazási hibák](/hu/posts/korea-travel-mistakes/) · közlekedés 👉 [közlekedés Koreában](/hu/posts/getting-around-korea/)
 
 ## A következő kifejezések
-👉 [Hogy mondod koreaiul, hogy köszönöm](/hu/posts/how-to-say-thank-you-in-korean/) · [éttermi kifejezések](/posts/top5-korean-restaurant-phrases/) · [koreai kifejezések szállodába](/posts/korean-phrases-for-hotels/)
+👉 [Hogy mondod koreaiul, hogy köszönöm](/hu/posts/how-to-say-thank-you-in-korean/) · [éttermi kifejezések](/hu/posts/top5-korean-restaurant-phrases/) · [koreai kifejezések szállodába](/hu/posts/korean-phrases-for-hotels/)
 
 <div class="kcorner">
 

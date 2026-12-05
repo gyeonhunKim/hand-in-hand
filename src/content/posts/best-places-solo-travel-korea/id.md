@@ -36,7 +36,7 @@ Tips: menginaplah di **Hongdae** kalau kamu ingin berkenalan dengan orang, atau 
 
 </div>
 
-👉 [Papan kota Seoul](/seoul/) · [Noraebang & coin noraebang](/posts/noraebang-coin-noraebang-guide/)
+👉 [Papan kota Seoul](/seoul/) · [Noraebang & coin noraebang](/id/posts/noraebang-coin-noraebang-guide/)
 
 ## 2. Busan: laut yang dijelajahi dengan jalan kaki
 
@@ -62,7 +62,7 @@ Jeonju pas sekali untuk solo trip 1–2 malam: semuanya bisa dijangkau dengan ja
 - **Makan sendirian:** **kongnamul gukbap** (sup tauge) untuk sarapan, bibimbap untuk makan siang.
 - **Tips:** pergilah di hari kerja. Akhir pekan penuh dengan wisatawan lokal yang datang untuk sehari.
 
-👉 [Panduan wisata Jeonju](/posts/jeonju-travel-guide/)
+👉 [Panduan wisata Jeonju](/id/posts/jeonju-travel-guide/)
 
 ## 4. Gangneung: satu kereta, satu laut, satu kopi
 
@@ -70,7 +70,7 @@ Dua jam naik KTX dari Seoul, dan kamu sudah duduk sendirian di kafe menghadap La
 
 - **Makan sendirian:** tahu lembut Chodang pas sekali untuk satu orang.
 
-👉 [Day trip K-drama di Gangneung](/posts/gangneung-kdrama-day-trip/)
+👉 [Day trip K-drama di Gangneung](/id/posts/gangneung-kdrama-day-trip/)
 
 ## 5. Jeju: jalur Olle dan budaya guesthouse
 
@@ -99,9 +99,9 @@ Pengalaman solo yang paling diremehkan di Korea? **Coin noraebang** jam 11 malam
 
 ## Lebih banyak untuk solo traveler
 
-- [Solo traveling di Korea: keamanan, makan sendirian, dan tips untuk perempuan](/posts/solo-travel-korea/)
-- [Panduan PC bang](/posts/pc-bang-guide/)
-- [Panduan jjimjilbang](/posts/jjimjilbang-guide/)
+- [Solo traveling di Korea: keamanan, makan sendirian, dan tips untuk perempuan](/id/posts/solo-travel-korea/)
+- [Panduan PC bang](/id/posts/pc-bang-guide/)
+- [Panduan jjimjilbang](/id/posts/jjimjilbang-guide/)
 
 <div class="kcorner">
 

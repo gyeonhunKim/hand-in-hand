@@ -40,13 +40,13 @@ Dia member termuda kedua, hanya lebih tua dari [Ni-ki](/id/posts/who-is-enhypen-
 
 ## 2026: duta kota Seoul
 
-Pada April 2026 Jungwon ditunjuk sebagai duta **Seoul International Garden Show** (서울국제정원박람회), yang diadakan di sekitar **Seoul Forest** (서울숲) dari Mei sampai Oktober. Acaranya sudah selesai tahun ini, tapi Seoul Forest buka sepanjang tahun dan letaknya persis di sebelah Seongsu, kawasan kafe dan pop-up Seoul. Setengah hari yang gampang: [panduan Seongsu](/posts/seongsu-seoul-guide/).
+Pada April 2026 Jungwon ditunjuk sebagai duta **Seoul International Garden Show** (서울국제정원박람회), yang diadakan di sekitar **Seoul Forest** (서울숲) dari Mei sampai Oktober. Acaranya sudah selesai tahun ini, tapi Seoul Forest buka sepanjang tahun dan letaknya persis di sebelah Seongsu, kawasan kafe dan pop-up Seoul. Setengah hari yang gampang: [panduan Seongsu](/id/posts/seongsu-seoul-guide/).
 
 Pada Agustus ENHYPEN merilis mini album kedelapan *THE SIN : BLISS*, dan pada 1–2 Desember mereka membuka **tur empat dome Jepang** pertama mereka di Tokyo Dome. Jadwal berikutnya: Nagoya (26–27 Desember), Fukuoka (6–7 Februari 2027), Osaka (19–20 Februari 2027). Cek kanal resmi ENHYPEN untuk tiket.
 
 ## 9 Februari: ulang tahun Jungwon
 
-Kalau kamu di Seoul sekitar ulang tahunnya, cari **생일 카페** (*saengil kape*, kafe ulang tahun): fans menyewa dan mendekorasi kafe lalu membagikan cup sleeve dan photocard gratis setiap pesanan. Fan club juga sering memasang **iklan di kereta bawah tanah**. Detailnya berubah setiap tahun, jadi **cek akun fans di X sebelum pergi**. Lainnya: [cara orang Korea merayakan ulang tahun](/posts/korean-birthday-culture/).
+Kalau kamu di Seoul sekitar ulang tahunnya, cari **생일 카페** (*saengil kape*, kafe ulang tahun): fans menyewa dan mendekorasi kafe lalu membagikan cup sleeve dan photocard gratis setiap pesanan. Fan club juga sering memasang **iklan di kereta bawah tanah**. Detailnya berubah setiap tahun, jadi **cek akun fans di X sebelum pergi**. Lainnya: [cara orang Korea merayakan ulang tahun](/id/posts/korean-birthday-culture/).
 
 <div class="localtip">
 

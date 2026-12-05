@@ -62,7 +62,7 @@ sources:
 ## 韓国のBTSスポットをもっと
 
 - ソウル、江陵、釜山のBTSスポットをすべて 👉 [BTS places in Korea](/ja/posts/bts-places-in-korea-army-guide/)
-- BTS以外の江陵の楽しみ方 👉 [Gangneung & Sokcho guide](/posts/gangneung-sokcho-travel-guide/)
-- BTSの曲で韓国語を学ぶ 👉 [Korean with BTS songs](/posts/learn-korean-with-bts-songs/)
+- BTS以外の江陵の楽しみ方 👉 [Gangneung & Sokcho guide](/ja/posts/gangneung-sokcho-travel-guide/)
+- BTSの曲で韓国語を学ぶ 👉 [Korean with BTS songs](/ja/posts/learn-korean-with-bts-songs/)
 
 レビューは番組に対する私たちの意見です。ロケ地情報は公式発表と主要メディアに基づいています(出典をご覧ください)。個人宅や、訪問者に開放されていない場所は掲載していません。

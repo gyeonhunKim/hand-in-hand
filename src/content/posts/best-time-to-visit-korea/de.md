@@ -53,7 +53,7 @@ Die Temperaturen sind grobe Durchschnittswerte für Seoul; Busan und Jeju sind i
 - **Das Herbstlaub** wandert nach Süden: Hohe Berge wie der **Seoraksan** färben sich **Mitte Oktober**, Seoul **Ende Oktober bis Anfang November** und der Süden (Naejangsan) **Anfang bis Mitte November**.
 
 ## Gut zu wissen
-- **미세먼지** (*misemeonji*, Feinstaub): An manchen Frühlingstagen ist die Luft dunstig. Koreaner schauen in eine Luftqualitäts-App und tragen an schlechten Tagen eine Maske. Halte einen Plan für drinnen bereit. 👉 [Regentag (und Staubtag) in Seoul](/posts/rainy-day-seoul/)
+- **미세먼지** (*misemeonji*, Feinstaub): An manchen Frühlingstagen ist die Luft dunstig. Koreaner schauen in eine Luftqualitäts-App und tragen an schlechten Tagen eine Maske. Halte einen Plan für drinnen bereit. 👉 [Regentag (und Staubtag) in Seoul](/de/posts/rainy-day-seoul/)
 - **장마** (*jangma*, die Regenzeit): ungefähr von Ende Juni bis Ende Juli. Es regnet nicht jeden Tag den ganzen Tag, aber nimm einen Regenschirm mit und plane flexibel.
 - **Taifune**: Von Spätsommer bis in den September möglich, vor allem auf Jeju und an der Südküste. Fähren und Flüge können ausfallen.
 
@@ -61,7 +61,7 @@ Die Temperaturen sind grobe Durchschnittswerte für Seoul; Busan und Jeju sind i
 - **Seollal** (설날, Mondneujahr): etwa **6.–9. Februar 2027**.
 - **Chuseok** (추석, koreanisches Erntedankfest): etwa **14.–16. September 2027**.
 
-An diesen Tagen reist das ganze Land zur Familie: **Züge und Busse sind schon Wochen vorher ausverkauft**, und viele familiengeführte Läden und Restaurants schließen. Sehenswürdigkeiten in den Großstädten und Kaufhäuser bleiben geöffnet, und Seoul wird angenehm ruhig, du kannst also ganz entspannt vor Ort bleiben. 👉 [Koreanische Feiertage 2027](/posts/korean-public-holidays-2027/)
+An diesen Tagen reist das ganze Land zur Familie: **Züge und Busse sind schon Wochen vorher ausverkauft**, und viele familiengeführte Läden und Restaurants schließen. Sehenswürdigkeiten in den Großstädten und Kaufhäuser bleiben geöffnet, und Seoul wird angenehm ruhig, du kannst also ganz entspannt vor Ort bleiben. 👉 [Koreanische Feiertage 2027](/de/posts/korean-public-holidays-2027/)
 
 ## Welcher Monat für welche Reise?
 
@@ -72,7 +72,7 @@ An diesen Tagen reist das ganze Land zur Familie: **Züge und Busse sind schon W
 | Strand | Juli–August (Busan, Jeju) |
 | Skifahren und Schnee | Januar–Februar |
 | Weniger Andrang und niedrigere Preise | Ende November, Anfang Dezember oder März |
-| Weihnachtsbeleuchtung und Winteressen | Dezember 👉 [Korea im Winter](/posts/korea-winter-travel-guide/) |
+| Weihnachtsbeleuchtung und Winteressen | Dezember 👉 [Korea im Winter](/de/posts/korea-winter-travel-guide/) |
 
 ## Festivals, für die sich die Planung lohnt
 - **Kirschblütenfestivals**: Jinhae Gunhangje (das größte) und Yeouido in Seoul, Ende März bis Anfang April.
@@ -92,9 +92,9 @@ Das erzähle ich meinen Freunden:
 </div>
 
 ## Plane den Rest
-- [7 Tage in Korea: Seoul, Gyeongju und Busan](/posts/korea-7-day-itinerary/)
-- [Die erste Reise nach Korea: der Planungsleitfaden](/posts/korea-trip-planning-guide/)
-- [Was kostet eine Reise nach Korea?](/posts/korea-travel-budget/)
+- [7 Tage in Korea: Seoul, Gyeongju und Busan](/de/posts/korea-7-day-itinerary/)
+- [Die erste Reise nach Korea: der Planungsleitfaden](/de/posts/korea-trip-planning-guide/)
+- [Was kostet eine Reise nach Korea?](/de/posts/korea-travel-budget/)
 
 <div class="kcorner">
 

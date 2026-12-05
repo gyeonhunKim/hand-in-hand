@@ -36,7 +36,7 @@ Tipp: Such dir eine Unterkunft in **Hongdae**, wenn du Leute kennenlernen willst
 
 </div>
 
-👉 [Seoul-Stadtseite](/seoul/) · [Noraebang & Coin-Noraebang](/posts/noraebang-coin-noraebang-guide/)
+👉 [Seoul-Stadtseite](/seoul/) · [Noraebang & Coin-Noraebang](/de/posts/noraebang-coin-noraebang-guide/)
 
 ## 2. Busan: das Meer, zu Fuß
 
@@ -62,7 +62,7 @@ Jeonju ist die perfekte Solo-Reise für 1–2 Nächte: Alles ist zu Fuß erreich
 - **Allein essen:** **Kongnamul Gukbap** (Sojasprossensuppe) zum Frühstück, Bibimbap zum Mittagessen.
 - **Tipp:** Fahr unter der Woche hin. Am Wochenende ist alles voll mit koreanischen Tagesausflüglern.
 
-👉 [Jeonju-Reiseführer](/posts/jeonju-travel-guide/)
+👉 [Jeonju-Reiseführer](/de/posts/jeonju-travel-guide/)
 
 ## 4. Gangneung: ein Zug, ein Meer, ein Kaffee
 
@@ -70,7 +70,7 @@ Zwei Stunden mit dem KTX von Seoul, und schon sitzt du allein mit einem Buch in 
 
 - **Allein essen:** Chodang-Sundubu (weicher Tofu) passt perfekt für eine Person.
 
-👉 [K-Drama-Tagesausflug nach Gangneung](/posts/gangneung-kdrama-day-trip/)
+👉 [K-Drama-Tagesausflug nach Gangneung](/de/posts/gangneung-kdrama-day-trip/)
 
 ## 5. Jeju: der Olle-Weg und Guesthouse-Kultur
 
@@ -99,9 +99,9 @@ Das am meisten unterschätzte Solo-Erlebnis in Korea? Ein **Coin-Noraebang** um 
 
 ## Mehr für Alleinreisende
 
-- [Solo-Reisen in Korea: Sicherheit, Alleinessen und Tipps für Frauen](/posts/solo-travel-korea/)
-- [PC-bang-Guide](/posts/pc-bang-guide/)
-- [Jjimjilbang-Guide](/posts/jjimjilbang-guide/)
+- [Solo-Reisen in Korea: Sicherheit, Alleinessen und Tipps für Frauen](/de/posts/solo-travel-korea/)
+- [PC-bang-Guide](/de/posts/pc-bang-guide/)
+- [Jjimjilbang-Guide](/de/posts/jjimjilbang-guide/)
 
 <div class="kcorner">
 

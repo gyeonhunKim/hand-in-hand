@@ -39,7 +39,7 @@ K-POPが輸出品になりました。**東方神起**と**BoA**は日本のチ�
 韓国人が **「2세대 아이돌」**（イセデ アイドル、第2世代アイドル）と言うとき、それは「私の青春」という意味であることが多いです。30代の韓国人はカラオケで第2世代の曲を歌い、10代は第4・第5世代を知っています。「私は第3世代ファンだった」と年がばれる言い方でもあります。
 
 ## 韓国でK-POPをライブで見よう
-コンサート会場、行き方、泊まる場所 👉 [ソウルのK-POPコンサート会場](/ja/posts/seoul-kpop-concert-venues-where-to-stay/) · 事務所、カフェ、ショップ 👉 [ソウルのK-POPスポットガイド](/posts/seoul-kpop-places-guide/) · 掛け声 👉 [K-POPコンサートのマナー](/ja/posts/kpop-concert-etiquette-fanchant/)
+コンサート会場、行き方、泊まる場所 👉 [ソウルのK-POPコンサート会場](/ja/posts/seoul-kpop-concert-venues-where-to-stay/) · 事務所、カフェ、ショップ 👉 [ソウルのK-POPスポットガイド](/ja/posts/seoul-kpop-places-guide/) · 掛け声 👉 [K-POPコンサートのマナー](/ja/posts/kpop-concert-etiquette-fanchant/)
 
 <div class="kcorner">
 

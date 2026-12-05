@@ -64,11 +64,11 @@ Enyhe európai éghajlatra számítottam. Hát nem. Magyarország messze van a t
 - A zebráknál megállnak neked az autók, úgyhogy menj bátran, de **figyelj a villamosokra**.
 - Pakolás előtt nézd meg az **évszakot**. Az „Európa, biztos enyhe lesz” csapda.
 
-Következő magyar jegyzet: [a budapesti esti séta, amire minden barátomat elviszem](/posts/hungary-notes-budapest-night-view/)
+Következő magyar jegyzet: [a budapesti esti séta, amire minden barátomat elviszem](/hu/posts/hungary-notes-budapest-night-view/)
 
 ## Még
 
-- [Prága, Budapest, Pozsony és Köln a saját fotóimon](/posts/why-koreans-love-central-europe/)
+- [Prága, Budapest, Pozsony és Köln a saját fotóimon](/hu/posts/why-koreans-love-central-europe/)
 - [Dolgok, amik még mindig meglepnek egy Európában élő koreait](/hu/posts/things-that-surprise-koreans-in-europe/)
 
 <div class="kcorner">

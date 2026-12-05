@@ -50,7 +50,7 @@ sources:
 
 ## 覚えておきたいファンの韓国語
 
-- **지수야 생일 축하해!**（ジスヤ センイル チュカヘ）: ジス、誕生日おめでとう！ → [韓国語で「誕生日おめでとう」](/posts/how-to-say-happy-birthday-in-korean/)
+- **지수야 생일 축하해!**（ジスヤ センイル チュカヘ）: ジス、誕生日おめでとう！ → [韓国語で「誕生日おめでとう」](/ja/posts/how-to-say-happy-birthday-in-korean/)
 - **최애**（チェエ）: いちばんの推し → [チェエとは](/learn/choeae/)
 - もっと 👉 [1月のアイドル誕生日まとめ](/ja/posts/kpop-january-2027-guide/) · [誕生日カフェガイド](/ja/posts/kpop-birthday-cafe-guide/)
 

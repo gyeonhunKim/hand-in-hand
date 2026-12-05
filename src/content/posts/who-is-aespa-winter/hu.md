@@ -38,6 +38,6 @@ Előtte filmzenéket és közös dalokat énekelt. Most ismerkedsz a hangjával?
 
 - **민정아 생일 축하해!** (Minjeong-a saengil chukahae): Boldog születésnapot, Minjeong! → [Boldog születésnapot koreaiul](/hu/posts/how-to-say-happy-birthday-in-korean/)
 - **새해 복 많이 받으세요** a születésnap–újév kombóra → [Boldog új évet koreaiul](/hu/posts/how-to-say-happy-new-year-in-korean/)
-- Még aespa 👉 [Ki Ningning](/hu/posts/who-is-aespa-ningning/) · [aespa európai turné 2027](/posts/aespa-europe-tour-2027-where-to-stay/) · [januári idolszületésnapok](/posts/kpop-january-2027-guide/)
+- Még aespa 👉 [Ki Ningning](/hu/posts/who-is-aespa-ningning/) · [aespa európai turné 2027](/hu/posts/aespa-europe-tour-2027-where-to-stay/) · [januári idolszületésnapok](/hu/posts/kpop-january-2027-guide/)
 
 Az itt szereplő tények hivatalos bejelentésekből és nagy médiumoktól származnak (lásd a forrásokat).
