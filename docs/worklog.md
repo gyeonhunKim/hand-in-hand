@@ -94,6 +94,7 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - 'What the subtitles missed' episode posts (need the owner's 3–5 scene notes per episode)
 
 ## Done
+- A, 2026-12-05: korean-snacks-foreigners-love (EN+KO) — 2b226ff
 - A, 2026-12-05: who-are-aespa / enhypen / riize, who-is-stray-kids-hyunjin / ive-an-yujin / txt-yeonjun (EN+KO, CC photos) — d2a038a
 - A, 2026-12-05: who-is-bts-jimin / blackpink-rose / twice-nayeon (EN+KO, CC photos) — 82927d3
 - A, 2026-12-05: who-are-blackpink / twice / seventeen, who-is-bts-v / blackpink-jennie / blackpink-lisa (EN+KO, CC photos) — de6e64c
