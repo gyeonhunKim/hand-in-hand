@@ -220,3 +220,4 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - Photo card thumbnails + `thumb` keyword field — A, 14102c4 / c18623c
 - incheon-airport-to-seoul rewrite — A, 6af07eb
 - korea-travel-budget rewrite — A, 2026-12-03
+- 2026-12-05 A: Expanded 6 word charts (fruits, drinks, places, body parts, animals, love words) en+ko: extra words, phrases, culture.
