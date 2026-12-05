@@ -1,6 +1,6 @@
 ---
 title: "Culture Clash #7: 빨리빨리 — Ein Koreaner im europäischen Restaurant"
-description: "Ein lustiger Sketch über 빨리빨리 (ppalli-ppalli, „schnell, schnell“): Eine Koreanerin wartet in Europa auf die Rechnung, vermisst die Tischklingel und erklärt ihren verwirrten europäischen Freunden Lieferungen um 2 Uhr nachts und die Lieferung im Morgengrauen."
+description: "Ein lustiger Sketch über 빨리빨리 (ppalli-ppalli, „schnell, schnell“): Ein Koreaner wartet in Europa auf die Rechnung, vermisst die Tischklingel und erklärt ihren verwirrten europäischen Freunden Lieferungen um 2 Uhr nachts und die Lieferung im Morgengrauen."
 category: learn
 sticker: flag
 pubDate: 2026-12-12T05:20:00Z
