@@ -85,6 +85,7 @@
   <h2>Korean corrections <small id="cflags"></small></h2>
   <ul id="clist" style="padding:0"></ul>
   <h2>Comments</h2>
+  <p><button type="button" id="gadmin">🔑 Sign in with the admin Google account</button> <small>(signs out first, so the admin check runs again)</small></p>
   <form id="login"><input id="token" type="password" placeholder="Admin token" size="40" /> <button>Load</button></form>
   <p id="msg"></p>
   <ul id="list" style="padding:0"></ul>
@@ -329,7 +330,7 @@
     async function load() {
       const token = tokenInput.value.trim(); sessionStorage.setItem('kchingu-admin', token); loadStats(token); loadSubscribers(token); loadQuestions(token); loadCorrections(token);
       const r = await fetch('/api/admin/comments', { headers: H(token) });
-      if (!r.ok) { msg.textContent = r.status === 401 ? (token ? 'Wrong token.' : 'Sign in at /me/ with the admin Google account, or enter the token.') : 'Error ' + r.status; return; }
+      if (!r.ok) { msg.textContent = r.status === 401 ? (token ? 'Wrong token.' : 'Not an admin session: press "Sign in with the admin Google account" above, or enter the token.') : 'Error ' + r.status; return; }
       localStorage.setItem('kchingu-me', '1'); // the owner's own visits are not counted from now on (this browser)
       localStorage.setItem('kchingu-admin-keep', token || 'google'); // lets the home page show today's visitors to the owner only (this browser)
       const rows = await r.json(); list.replaceChildren(); msg.textContent = rows.length + ' comments · this browser is excluded from visitor stats';
@@ -344,6 +345,15 @@
     }
     document.getElementById('login')!.addEventListener('submit', (e) => { e.preventDefault(); load(); });
     if (tokenInput.value || meTok) load();
+  </script>
+  <script>
+    // Google admin sign-in: the admin flag is checked only at sign-in, so sign out first and sign in again.
+    import { logout, token } from '../lib/me-client';
+    import { requireSignIn } from '../lib/signin';
+    document.getElementById('gadmin')!.addEventListener('click', async () => {
+      if (token()) await logout();
+      if (await requireSignIn('ko')) location.reload();
+    });
   </script>
 </body>
 </html>

@@ -1,0 +1,47 @@
+---
+title: "Hogy mondod koreaiul, hogy szép, cuki és jóképű? 예뻐, 귀여워, 잘생겼다, 멋있다"
+description: "Hogyan mondják koreaiul, hogy szép, plusz cuki, gyönyörű, jóképű és menő: yeppeo, gwiyeowo, areumdawo, jalsaenggyeotda és meosisseo, kiejtéssel, udvarias formákkal és a bókokkal, amiket a rajongók írnak az idoloknak."
+category: learn
+sticker: hanguk
+thumb: "예뻐 · 귀여워 · 멋있다"
+pubDate: 2026-12-04T12:00:00Z
+words: [jalsaenggyeotda, bijueol, aegyo, jjang]
+---
+Minden idol kommentszekciójában ezeket olvasod: **예뻐**, **귀여워**, **잘생겼다**, **멋있다**. Megmutatom, mit jelent mindegyik, hogyan mondd, és hogyan ne hangozz udvariatlannak egy idősebbel. 💖
+
+> Röviden: szép = **예뻐** (*je-ppo*), cuki = **귀여워** (*gvi-jo-vo*), gyönyörű = **아름다워** (*a-rüm-da-vo*), jóképű = **잘생겼다** (*csal-szeng-gjot-da*), menő = **멋있다** (*mo-sit-da*).
+
+## A szavak
+
+| Koreaiul | Kiejtés | Jelentés | Udvarias forma |
+|---|---|---|---|
+| **예뻐** | je-ppo | szép, csinos (ember, tárgy, ruha) | 예뻐요 |
+| **귀여워** | gvi-jo-vo | cuki, aranyos | 귀여워요 |
+| **아름다워** | a-rüm-da-vo | gyönyörű (költőibb: táj, hang) | 아름다워요 |
+| **잘생겼다** | csal-szeng-gjot-da | jóképű / jó kinézetű (szó szerint „jól megformált”) | 잘생기셨어요 |
+| **멋있다** | mo-sit-da | menő, stílusos, lenyűgöző (külső vagy tett) | 멋있어요 |
+| **예쁘다** | je-ppü-da | a 예뻐 szótári alakja | |
+
+A 예뻐-t bárkire mondják, férfiakra is. A 잘생겼다 férfira és nőre is működik. A 멋있다 a jellemről is szólhat: „A beszéded 멋있어 volt!”
+
+## Erősebben
+
+- **너무 예뻐** (*no-mu*): nagyon szép
+- **진짜 귀여워** (*csin-csa*): tényleg cuki
+- **미쳤다** (*mi-csjot-da*): „őrület”, szleng arra, hogy „hű, de jó” („비주얼 미쳤다” = a vizuál őrület)
+- **존예 / 존잘**: nagyon erős szleng arra, hogy „szuper szép / szuper jóképű”. Kerüld azokkal, akiket nem ismersz jól.
+
+## Udvariasan
+
+Idősebbnek vagy idegennek tedd hozzá a **-요**-t: **예뻐요**, **멋있어요**. Idegenek külsejét kommentálni személyesnek hathat, ezért idősebbeknek biztonságosabb bók a ruhájukról: **옷이 예뻐요** („Szép a ruhája”).
+
+## Amit a rajongók írnak az idoloknak
+
+- **오늘도 예쁘다** (*o-nül-do je-ppü-da*): ma is szép
+- **무대 찢었다** (*mu-de csi-dzsot-da*): „szétszaggattad a színpadot”, fantasztikus fellépés
+- **비주얼 센터** (*bijueol senteo*): a tag, aki a vizuálja miatt áll középen
+
+## Kapcsolódó
+
+- [Top 5 koreai bók](/posts/top5-korean-compliments/) · [Koreai aegyo kifejezések](/posts/top5-korean-aegyo-phrases/)
+- [Hogy mondod koreaiul, hogy szeretlek](/posts/how-to-say-i-love-you-in-korean/)

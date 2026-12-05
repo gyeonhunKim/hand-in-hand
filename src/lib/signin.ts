@@ -6,6 +6,7 @@ const TXT = {
   en: { title: 'Sign in to continue', nick: 'Free, with Google. Your real name is never shown: you get a random nickname (change it once on My KChingu).', fail: 'Sign-in failed. Please try again.', close: 'Close' },
   ko: { title: '로그인하고 계속하기', nick: '구글로 무료 로그인. 실명은 보이지 않고 랜덤 닉네임이 생겨요 (내 KChingu에서 1번 변경 가능).', fail: '로그인이 안 됐어요. 다시 시도해 주세요.', close: '닫기' },
   ja: { title: 'ログインして続ける', nick: 'Googleで無料ログイン。本名は表示されず、ランダムなニックネームが付きます（マイページで1回変更可）。', fail: 'ログインできませんでした。もう一度お試しください。', close: '閉じる' },
+  hu: { title: 'Jelentkezz be a folytatáshoz', nick: 'Ingyenes, Google-lel. A valódi neved sosem jelenik meg: véletlen becenevet kapsz (egyszer megváltoztathatod az Én KChingum oldalon).', fail: 'A bejelentkezés nem sikerült. Próbáld újra.', close: 'Bezárás' },
   id: { title: 'Masuk untuk melanjutkan', nick: 'Gratis, dengan Google. Nama aslimu tidak pernah ditampilkan: kamu mendapat nama panggilan acak (bisa diganti sekali di KChingu-ku).', fail: 'Gagal masuk. Coba lagi.', close: 'Tutup' },
 };
 let gis: Promise<any> | null = null; let onCred: (c: string) => void = () => {};

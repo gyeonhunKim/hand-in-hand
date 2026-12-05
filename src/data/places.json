@@ -12,7 +12,9 @@
     "ja": "ソウル",
     "blurbJa": "古宮、K-POP、グルメ、漢江",
     "id": "Seoul",
-    "blurbId": "Istana, K-pop, kuliner, dan Sungai Han"
+    "blurbId": "Istana, K-pop, kuliner, dan Sungai Han",
+    "hu": "Szöul",
+    "blurbHu": "Paloták, K-pop, ételek és a Han folyó"
   },
   {
     "key": "dmz",
@@ -28,7 +30,9 @@
     "ja": "DMZ",
     "blurbJa": "南北の境界へ日帰りで",
     "id": "DMZ",
-    "blurbId": "Perjalanan sehari ke perbatasan"
+    "blurbId": "Perjalanan sehari ke perbatasan",
+    "hu": "DMZ",
+    "blurbHu": "Egynapos kirándulás a határhoz"
   },
   {
     "key": "sokcho",
@@ -43,7 +47,9 @@
     "ja": "束草",
     "blurbJa": "岩山の雪岳山と海鮮市場",
     "id": "Sokcho",
-    "blurbId": "Puncak granit dan pasar seafood"
+    "blurbId": "Puncak granit dan pasar seafood",
+    "hu": "Szokcso",
+    "blurbHu": "Gránitcsúcsok és tengeri piac"
   },
   {
     "key": "gangneung",
@@ -58,7 +64,9 @@
     "ja": "江陵",
     "blurbJa": "コーヒー通りとビーチ",
     "id": "Gangneung",
-    "blurbId": "Jalan kopi dan pantai"
+    "blurbId": "Jalan kopi dan pantai",
+    "hu": "Kangnung",
+    "blurbHu": "Kávés utca és strandok"
   },
   {
     "key": "jeonju",
@@ -73,7 +81,9 @@
     "ja": "全州",
     "blurbJa": "韓屋村とビビンバ",
     "id": "Jeonju",
-    "blurbId": "Desa hanok dan bibimbap"
+    "blurbId": "Desa hanok dan bibimbap",
+    "hu": "Csondzsu",
+    "blurbHu": "Hanok falu és bibimbap"
   },
   {
     "key": "gyeongju",
@@ -88,7 +98,9 @@
     "ja": "慶州",
     "blurbJa": "千年の古都",
     "id": "Gyeongju",
-    "blurbId": "Ibu kota berusia seribu tahun"
+    "blurbId": "Ibu kota berusia seribu tahun",
+    "hu": "Kjongdzsu",
+    "blurbHu": "Az ezeréves főváros"
   },
   {
     "key": "pohang",
@@ -103,7 +115,9 @@
     "ja": "浦項（ドラマの町）",
     "blurbJa": "『海街チャチャチャ』の海辺の村",
     "id": "Pohang (kota K-drama)",
-    "blurbId": "Desa tepi laut Hometown Cha-Cha-Cha"
+    "blurbId": "Desa tepi laut Hometown Cha-Cha-Cha",
+    "hu": "Phohang (K-dráma város)",
+    "blurbHu": "A Hometown Cha-Cha-Cha tengerparti faluja"
   },
   {
     "key": "busan",
@@ -118,7 +132,9 @@
     "ja": "釜山",
     "blurbJa": "海、チャガルチ市場、甘川文化村",
     "id": "Busan",
-    "blurbId": "Pantai, pasar ikan, Desa Gamcheon"
+    "blurbId": "Pantai, pasar ikan, Desa Gamcheon",
+    "hu": "Puszan",
+    "blurbHu": "Strandok, halpiac, Gamcheon falu"
   },
   {
     "key": "jeju",
@@ -134,6 +150,8 @@
     "ja": "済州島",
     "blurbJa": "火山の島、黒豚、みかん",
     "id": "Pulau Jeju",
-    "blurbId": "Gunung api, babi hitam, jeruk"
+    "blurbId": "Gunung api, babi hitam, jeruk",
+    "hu": "Csedzsu-sziget",
+    "blurbHu": "Vulkánok, fekete sertés, mandarin"
   }
 ]

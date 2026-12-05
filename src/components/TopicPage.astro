@@ -18,7 +18,7 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
   </section>
   {posts.length
     ? <div class="grid">{posts.map((p) => <PostCard lang={lang} post={p} seen={seenImgs} />)}</div>
-    : <p class="muted">{lang === 'ja' ? 'まもなく新しい記事が公開されます！' : lang === 'id' ? 'Artikel baru segera hadir!' : lang !== 'ko' ? 'New posts are coming soon!' : '곧 새 글이 올라와요!'}</p>}
+    : <p class="muted">{lang === 'ja' ? 'まもなく新しい記事が公開されます！' : lang === 'id' ? 'Artikel baru segera hadir!' : lang === 'hu' ? 'Hamarosan új bejegyzések!' : lang !== 'ko' ? 'New posts are coming soon!' : '곧 새 글이 올라와요!'}</p>}
 </Base>
 <style>
   .thero { margin:28px 0 20px; padding:0 0 18px; border-bottom:1px solid var(--line); }

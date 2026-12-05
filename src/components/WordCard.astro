@@ -10,7 +10,7 @@ const { lang, word, link = true } = Astro.props; const t = ui[lang]; const w = w
   </div>
   <p class="rom">{w.romanization}</p>
   <p class="mean">{w.meaning[lang] ?? w.meaning.en}</p>
-  {link && <a class="more" href={href(lang, `learn/${word.id}/`)}>{lang === 'ja' ? `「${w.korean}」の意味は？ →` : lang === 'id' ? `Apa arti ${w.korean}? →` : lang !== 'ko' ? `What does ${w.korean} mean? →` : `자세히 보기 →`}</a>}
+  {link && <a class="more" href={href(lang, `learn/${word.id}/`)}>{lang === 'ja' ? `「${w.korean}」の意味は？ →` : lang === 'id' ? `Apa arti ${w.korean}? →` : lang === 'hu' ? `Mit jelent: ${w.korean}? →` : lang !== 'ko' ? `What does ${w.korean} mean? →` : `자세히 보기 →`}</a>}
 </div>
 <style>
   .word { background:var(--panel); border:1.5px solid var(--line); border-radius:var(--radius); padding:14px 16px; box-shadow:var(--shadow); }

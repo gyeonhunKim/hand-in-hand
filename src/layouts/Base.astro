@@ -39,13 +39,16 @@ const ME_T = {
   id: { guest: 'Tamu', named: '{n}', sub: 'Tersinkron di semua perangkatmu', subGuest: 'Hanya tersimpan di browser ini', saved: 'Disimpan', words: 'Kata', streak: 'Hari beruntun',
         q: 'Pertanyaanku', c: 'Koreksiku', answered: '{n} dijawab', ready: '{n} selesai', none: 'belum ada', signin: 'Masuk dengan Google', signinNote: 'Gratis · nama panggilan acak, bukan nama aslimu',
         full: 'Lihat profilku', logout: 'Keluar', admin: 'Admin', label: 'KChingu-ku' },
-}[(lang === 'ko' || lang === 'ja' || lang === 'id' ? lang : 'en') as 'en'];
+  hu: { guest: 'Vendég', named: '{n}', sub: 'Minden eszközödön szinkronizálva', subGuest: 'Csak ebben a böngészőben mentve', saved: 'Mentett', words: 'Szavak', streak: 'Napos sorozat',
+        q: 'Kérdéseim', c: 'Javításaim', answered: '{n} megválaszolva', ready: '{n} kész', none: 'még nincs', signin: 'Belépés Google-lel', signinNote: 'Ingyenes · véletlen becenév, sosem a valódi neved',
+        full: 'Profilom megtekintése', logout: 'Kilépés', admin: 'Admin', label: 'Az én KChingum' },
+}[(lang === 'ko' || lang === 'ja' || lang === 'id' || lang === 'hu' ? lang : 'en') as 'en'];
 // The four main sections (same as the homepage doors).
-const nav: { key: string; to: string; en?: string; ko?: string; ja?: string; id?: string }[] = [
+const nav: { key: string; to: string; en?: string; ko?: string; ja?: string; id?: string; hu?: string }[] = [
   { key: 'travel', to: 'topics/travel/' },
-  { key: 'kpop', to: 'topics/kpop/', en: 'K-Culture', ko: 'K-컬처', ja: 'Kカルチャー', id: 'K-Culture' },
+  { key: 'kpop', to: 'topics/kpop/', en: 'K-Culture', ko: 'K-컬처', ja: 'Kカルチャー', id: 'K-Culture', hu: 'K-kultúra' },
   { key: 'learn', to: 'learn/' },
-  { key: 'europe', to: 'from-europe/', en: 'My Life in Europe', ko: '나의 유럽 생활', ja: 'ヨーロッパ暮らし', id: 'Hidupku di Eropa' },
+  { key: 'europe', to: 'from-europe/', en: 'My Life in Europe', ko: '나의 유럽 생활', ja: 'ヨーロッパ暮らし', id: 'Hidupku di Eropa', hu: 'Életem Európában' },
 ];
 ---
 <!doctype html>

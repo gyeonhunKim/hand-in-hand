@@ -109,7 +109,7 @@ const snaps = [
   ['rome-lemon-gelato', 'Lemon gelato served in a lemon, Rome', '레몬 속에 담긴 레몬 젤라토, 로마', 'レモンに入ったレモンジェラート（ローマ）'],
   ['rome-courtyard', 'A yellow courtyard in Rome', '로마의 노란 안뜰', 'ローマの黄色い中庭'],
 ] as const;
-const nowDate = new Date(now.updated).toLocaleDateString((lang === 'ko' ? 'ko-KR' : lang === 'ja' ? 'ja-JP' : lang === 'id' ? 'id-ID' : 'en-GB'), { year: 'numeric', month: 'long', day: 'numeric' });
+const nowDate = new Date(now.updated).toLocaleDateString((lang === 'ko' ? 'ko-KR' : lang === 'ja' ? 'ja-JP' : lang === 'id' ? 'id-ID' : lang === 'hu' ? 'hu-HU' : 'en-GB'), { year: 'numeric', month: 'long', day: 'numeric' });
 const ketaHref = live.has('korea-travel-k-eta-2027') ? href(lang, 'posts/korea-travel-k-eta-2027/') : 'https://www.k-eta.go.kr';
 const seenImgs = new Set<string>(); // no repeated thumbnails on one page
 ---

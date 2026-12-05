@@ -7,6 +7,7 @@ export function ktoCredit(imgs: string[], lang: string): string {
   if (!names.length) return '';
   return lang === 'ko'
     ? `사진: 한국관광공사 / ${names.join(', ')} (공공누리 제1유형)`
+    : lang === 'hu' ? `Fotó: Korea Tourism Organization / ${names.join(', ')} (KOGL 1. típus)`
     : lang === 'id' ? `Foto: Korea Tourism Organization / ${names.join(', ')} (KOGL Tipe 1)`
     : lang === 'ja' ? `写真: 韓国観光公社 / ${names.join(', ')}（公共ヌリ第1類型）`
     : `Photos: Korea Tourism Organization / ${names.join(', ')} (KOGL Type 1)`;

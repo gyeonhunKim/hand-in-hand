@@ -1,4 +1,4 @@
-export type Lang = 'en' | 'ko' | 'ja' | 'es' | 'id' | 'vi';
+export type Lang = 'en' | 'ko' | 'ja' | 'es' | 'id' | 'vi' | 'hu';
 
 /** Languages of the site. Extra languages (not en/ko) only appear once they have translated posts. */
 export const LANGS: { code: Lang; name: string; locale: string; flag: string }[] = [
