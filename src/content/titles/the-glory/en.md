@@ -31,6 +31,8 @@ It was released in two parts (December 2022 and March 2023), and both went to th
 | **Writer / director** | Kim Eun-sook / Ahn Gil-ho |
 | **Cast** | Song Hye-kyo, Lee Do-hyun, Lim Ji-yeon, Yeom Hye-ran, Park Sung-hoon |
 
+<figure class="photo"><img src="/photos/cc-act-song-hye-kyo-2025.webp" alt="Song Hye-kyo, who plays Moon Dong-eun" loading="eager" /><figcaption>Song Hye-kyo, who plays Moon Dong-eun, 2025. Photo: K-POPIT 케이팝잇 / <a href="https://commons.wikimedia.org/wiki/File:Song_Hye_Kyo_2025_%EC%86%A1%ED%98%9C%EA%B5%90_01.jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0" rel="nofollow">CC BY 3.0</a></figcaption></figure>
+
 ## The villains you'll love to hate
 - **Park Yeon-jin** (Lim Ji-yeon): the leader of the bullies, now a TV weather presenter. Lim Ji-yeon's performance made her one of the most talked-about actors of the year.
 - **Jeon Jae-jun** (Park Sung-hoon): rich, cruel and colour-blind, a detail that matters.

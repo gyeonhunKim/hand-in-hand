@@ -27,6 +27,8 @@ pubDate: 2026-12-02T05:30:00Z
 | **작가 / 연출** | 문지원 / 유인식 |
 | **출연** | 박은빈, 강태오, 강기영, 하윤경, 주현영 |
 
+<figure class="photo"><img src="/photos/cc-act-park-eun-bin.webp" alt="박은빈 (우영우 역)" loading="eager" /><figcaption>박은빈 (우영우 역), 2022. 사진: K-POPIT 케이팝잇 / <a href="https://commons.wikimedia.org/wiki/File:20220715_Park_Eun-bin_%EB%B0%95%EC%9D%80%EB%B9%88_(1).jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0" rel="nofollow">CC BY 3.0</a></figcaption></figure>
+
 ## 0.9%에서 신드롬까지
 첫 회 시청률은 **1%가 안 됐는데** 마지막 회는 **17% 안팎**. 그해 여름 한국은 고래, 김밥, 회문 이야기로 가득했어요. 박은빈은 **백상예술대상** TV 부문 대상을 받았어요.
 

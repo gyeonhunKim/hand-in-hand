@@ -31,6 +31,8 @@ Reviews are mixed, and they agree on the same things:
 
 So this isn't a must-watch masterpiece. It's a fun, slightly messy horror-comedy with a very relatable idea at its heart.
 
+<figure class="photo"><img src="/photos/cc-lee-jae-wook-2024.webp" alt="Lee Jae-wook, who plays Byeon Hyeok-jun" loading="eager" /><figcaption>Lee Jae-wook, who plays Byeon Hyeok-jun, 2024. Photo: K-POPIT 케이팝잇 / <a href="https://commons.wikimedia.org/wiki/File:Lee_Jae-wook_at_Chanel_Coco_Crush_Photocall_event.jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>
+
 ## Why Koreans get it
 
 The title is the joke. **꿀알바** (*kkul-alba*) literally means "honey part-time job": a gig that's easy and pays well. Every Korean student has hunted for one. Ads promising "꿀알바, 고수익!" (easy job, high pay!) are also a classic scam warning, so the moment you see a 꿀알바 flyer that looks too good, you already know something is wrong. The show turns that everyday suspicion into horror.

@@ -31,6 +31,8 @@ pubDate: 2026-12-03T12:20:00Z
 
 명작까진 아니지만, 소재가 공감 가는 재밌고 살짝 산만한 호러 코미디.
 
+<figure class="photo"><img src="/photos/cc-lee-jae-wook-2024.webp" alt="이재욱 (변혁준 역)" loading="eager" /><figcaption>이재욱 (변혁준 역), 2024. 사진: K-POPIT 케이팝잇 / <a href="https://commons.wikimedia.org/wiki/File:Lee_Jae-wook_at_Chanel_Coco_Crush_Photocall_event.jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>
+
 ## 외국인 친구에게 알려 줄 것
 
 제목 자체가 농담이에요. **꿀알바** = 꿀처럼 달달한, 쉽고 돈 많이 주는 알바. 학생 때 누구나 찾아 헤매죠. 그런데 "꿀알바 고수익!" 광고는 사기 경고의 대명사이기도 해서, 한국 사람은 너무 좋은 꿀알바 전단을 보는 순간 '이거 뭔가 있다'를 느껴요. 드라마는 그 일상적인 의심을 공포로 바꿔요.

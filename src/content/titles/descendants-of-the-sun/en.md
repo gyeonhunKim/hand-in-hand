@@ -23,6 +23,10 @@ Big romance, big lines, helicopters, earthquakes. Written by **Kim Eun-sook** (G
 ## For Europeans
 "Uruk" was partly filmed in **Greece**: the famous **Navagio (shipwreck) beach** on Zakynthos and the mountain town of Arachova. Greek tourism saw a wave of Asian visitors afterwards.
 
+<figure class="photo"><img src="/photos/cc-act-song-joong-ki.webp" alt="Song Joong-ki, who plays Captain Yoo Si-jin" loading="eager" /><figcaption>Song Joong-ki, who plays Captain Yoo Si-jin, 2016. Photo: Pabian / <a href="https://commons.wikimedia.org/wiki/File:Song_Joong-ki_at_Style_Icon_Asia_2016.jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow">CC BY 4.0</a></figcaption></figure>
+
+<figure class="photo"><img src="/photos/cc-act-song-hye-kyo.webp" alt="Song Hye-kyo, who plays Dr. Kang Mo-yeon" loading="lazy" /><figcaption>Song Hye-kyo, who plays Dr. Kang Mo-yeon, 2023. Photo: K-POPIT 케이팝잇 / <a href="https://commons.wikimedia.org/wiki/File:20230719_Song_Hye-kyo_(%EC%86%A1%ED%98%9C%EA%B5%90).jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0" rel="nofollow">CC BY 3.0</a></figcaption></figure>
+
 ## Korean words
 - **대위** (*daewi*): captain
 - **군인** (*gunin*): soldier

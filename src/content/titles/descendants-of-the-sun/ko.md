@@ -17,6 +17,10 @@ pubDate: 2026-12-23T05:30:00Z
 
 **김은숙**·김원석 작가. 사전 제작, 한중 동시 방영으로 아시아 신드롬.
 
+<figure class="photo"><img src="/photos/cc-act-song-joong-ki.webp" alt="송중기 (유시진 역)" loading="eager" /><figcaption>송중기 (유시진 역), 2016. 사진: Pabian / <a href="https://commons.wikimedia.org/wiki/File:Song_Joong-ki_at_Style_Icon_Asia_2016.jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow">CC BY 4.0</a></figcaption></figure>
+
+<figure class="photo"><img src="/photos/cc-act-song-hye-kyo.webp" alt="송혜교 (강모연 역)" loading="lazy" /><figcaption>송혜교 (강모연 역), 2023. 사진: K-POPIT 케이팝잇 / <a href="https://commons.wikimedia.org/wiki/File:20230719_Song_Hye-kyo_(%EC%86%A1%ED%98%9C%EA%B5%90).jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0" rel="nofollow">CC BY 3.0</a></figcaption></figure>
+
 ## 외국인 친구에게
 - 우르크 장면 일부는 **그리스** 자킨토스 섬 나바지오 해변, 아라호바에서 촬영했어요.
 - 단어: **대위, 군인, 의사**.

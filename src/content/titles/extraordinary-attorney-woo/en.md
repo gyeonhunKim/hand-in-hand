@@ -30,6 +30,8 @@ It started on a small cable channel (ENA) and became a **national phenomenon** i
 | **Writer / director** | Moon Ji-won / Yoo In-sik |
 | **Cast** | Park Eun-bin, Kang Tae-oh, Kang Ki-young, Ha Yoon-kyung, Joo Hyun-young |
 
+<figure class="photo"><img src="/photos/cc-act-park-eun-bin.webp" alt="Park Eun-bin, who plays Woo Young-woo" loading="eager" /><figcaption>Park Eun-bin, who plays Woo Young-woo, 2022. Photo: K-POPIT 케이팝잇 / <a href="https://commons.wikimedia.org/wiki/File:20220715_Park_Eun-bin_%EB%B0%95%EC%9D%80%EB%B9%88_(1).jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0" rel="nofollow">CC BY 3.0</a></figcaption></figure>
+
 ## From 0.9% to a national craze
 The first episode got under **1%** ratings on a channel many Koreans had never watched. By the finale it was around **17%**, a huge number for cable. For a summer, Korea talked about whales, gimbap and palindromes. Park Eun-bin later won the top TV prize (대상) at the **Baeksang Arts Awards**.
 

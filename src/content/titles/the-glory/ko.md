@@ -26,6 +26,8 @@ pubDate: 2026-12-01T05:21:00Z
 | **작가 / 연출** | 김은숙 / 안길호 |
 | **출연** | 송혜교, 이도현, 임지연, 염혜란, 박성훈 |
 
+<figure class="photo"><img src="/photos/cc-act-song-hye-kyo-2025.webp" alt="송혜교 (문동은 역)" loading="eager" /><figcaption>송혜교 (문동은 역), 2025. 사진: K-POPIT 케이팝잇 / <a href="https://commons.wikimedia.org/wiki/File:Song_Hye_Kyo_2025_%EC%86%A1%ED%98%9C%EA%B5%90_01.jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0" rel="nofollow">CC BY 3.0</a></figcaption></figure>
+
 ## 미워하면서 빠져드는 인물들
 - **박연진**(임지연): 가해자 무리의 리더, 지금은 기상캐스터. 임지연의 연기가 그해 가장 화제였어요.
 - **전재준**(박성훈): 부자, 잔인함, 그리고 중요한 디테일인 색맹.
