@@ -14,13 +14,20 @@ interface Props { lang: Lang }
 const { lang } = Astro.props; const t = ui[lang]; const en = lang !== 'ko'; const tx = mk(lang); const ja = lang === 'ja';
 const posts = await listPosts(lang);
 const slugOf = (p: any) => p.id.split('/')[0];
-// Four doors, in the owner's order. Photos: KTO KOGL Type 1, our own art-* illustration, the owner's kc-* photo.
+// Four big buttons (owner, 2026-12-05): "Korea travel for K-pop fans". Photos: KTO KOGL Type 1 and our own art-* illustrations.
 const P = (n: string) => `/photos/${n}.webp`;
 const doors = [
-  { key: 'travel', to: 'topics/travel/', img: P('kto-bukchon-roofs'), name: tx('Korea Travel', '한국 여행'), text: tx('Seoul, Busan, Jeju and K-drama spots', '서울 · 부산 · 제주, 드라마 촬영지') },
-  { key: 'culture', to: 'topics/kpop/', img: P('art-lightstick-ocean'), name: tx('K-Culture', 'K-컬처'), text: tx('K-pop, idols and the stars of new dramas', 'K-pop, 아이돌, 드라마 속 배우') },
-  { key: 'learn', to: 'learn/', img: P('art-noraebang'), name: tx('Learn Korean', '한국어'), text: tx('The words Koreans really use', '한국인이 진짜 쓰는 말') },
-  { key: 'europe', to: 'from-europe/', img: P('kc-budapest-chain-bridge'), name: tx('My Life in Europe', '나의 유럽 생활'), text: tx('A Korean living in Budapest', '부다페스트 사는 한국인') },
+  { key: 'idol', to: 'idol-trips/', img: P('art-photocards'), name: tx('Idol Locations', '아이돌 명소'), text: tx('Cafés, agencies and the places your idols went', '아이돌이 다녀간 카페, 소속사, 명소') },
+  { key: 'drama', to: 'filming-locations/', img: P('kto-goblin-breakwater'), name: tx('K-Drama Locations', 'K-드라마 촬영지'), text: tx('The real places from the scenes, with directions', '드라마 속 그 장소, 가는 법까지') },
+  { key: 'events', to: 'kpop-korea-now/', img: P('art-lightstick-ocean'), name: tx('K-pop Events', 'K-pop 이벤트'), text: tx('Concerts, pop-ups and birthday cafés in Korea now', '지금 한국의 콘서트, 팝업, 생일 카페') },
+  { key: 'trip', to: 'trip-planner/', img: P('kto-bukchon-roofs'), name: tx('Plan Your Trip', '여행 계획하기'), text: tx('Days, budget and where to stay', '일정, 경비, 숙소까지') },
+];
+// Sections below the buttons: K-culture first, then travel; Learn and Europe further down.
+const secDefs = [
+  { key: 'culture', to: 'topics/kpop/', name: tx('K-Culture', 'K-컬처'), text: tx('K-pop, idols and the stars of new dramas', 'K-pop, 아이돌, 드라마 속 배우') },
+  { key: 'travel', to: 'topics/travel/', name: tx('Korea Travel', '한국 여행'), text: tx('Seoul, Busan, Jeju and K-drama spots', '서울 · 부산 · 제주, 드라마 촬영지') },
+  { key: 'learn', to: 'learn/', name: tx('Learn Korean', '한국어'), text: tx('The words Koreans really use', '한국인이 진짜 쓰는 말') },
+  { key: 'europe', to: 'from-europe/', name: tx('My Life in Europe', '나의 유럽 생활'), text: tx('A Korean living in Budapest', '부다페스트 사는 한국인') },
 ];
 // Live "this month's no.1" strip: names + photos for every vote item, filled from /api/votes on the client.
 const voteBoards = [
@@ -32,7 +39,7 @@ const voteBoards = [
 const voteItems = Object.fromEntries(voteBoards.map((b) => [b.key, Object.fromEntries(b.list.map((g: any) => [g.id, { n: en ? g.name : g.ko, img: g.photo?.src ?? '', a: g.type ? `star-${g.id}` : g.id }]))]));
 // Traffic comes from K-pop fans: idols, music and "who's in it" drama posts (not filming guides).
 const stars = posts.filter((p: any) => ['idols', 'music'].includes(p.data.category) || (p.data.category === 'dramas' && !/filming-locations|day-trip/.test(slugOf(p)))).slice(0, 6);
-// Below the doors: the same four sections, in the same order. Each = newest cards + a compact list, no post twice.
+// Below the buttons: four sections (secDefs order). Each = newest cards + a compact list, no post twice.
 const shown = new Set<any>(stars);
 const take = (f: (p: any) => boolean, n: number) => { const out = posts.filter((p: any) => !shown.has(p) && f(p)).slice(0, n); out.forEach((p: any) => shown.add(p)); return out; };
 const isTravel = (p: any) => p.data.category === 'travel' && p.data.series !== 'europe';
@@ -64,15 +71,14 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
     knowsAbout: ['K-pop', 'Korea travel', 'Korean language', 'K-dramas', 'Seoul'] },
 ] }}>
   <section class="hero">
-    <h1>{ja ? <>K-POP、韓国旅行、韓国語。<span class="nw">韓国人の友だち</span>が教えます</> : lang === 'id' ? <>Teman Korea-mu untuk <span class="nw">K-pop, Korea</span> &amp; bahasa Korea</> : lang === 'hu' ? <>Koreai barátod a <span class="nw">K-pophoz, Koreához</span> és a koreai nyelvhez</> : lang === 'es' ? <>Tu amigo coreano para <span class="nw">K-pop, Corea</span> y coreano</> : lang === 'de' ? <>Dein koreanischer Freund für <span class="nw">K-Pop, Korea</span> &amp; Koreanisch</> : en ? <>Your Korean friend for <span class="nw">K-pop, Korea</span> &amp; Korean</> : <>K-pop, 한국 여행, 한국어. <span class="nw">한국인 친구가</span> 알려 줄게요</>}</h1>
-    <p class="lead">{tx('From a Korean living in Hungary 🇭🇺 Pick where you want to start.', '🇭🇺 헝가리 사는 한국인이 만들어요. 어디서 시작할지 골라 보세요.')}</p>
+    <h1>{ja ? <>推しみたいに、<span class="nw">韓国を旅しよう</span></> : lang === 'id' ? <>Jelajahi Korea seperti <span class="nw">idola K-pop favoritmu</span></> : lang === 'hu' ? <>Fedezd fel Koreát úgy, mint <span class="nw">kedvenc K-pop sztárjaid</span></> : lang === 'es' ? <>Vive Corea como tus <span class="nw">estrellas del K-pop</span></> : lang === 'de' ? <>Erlebe Korea wie deine <span class="nw">liebsten K-Pop-Stars</span></> : en ? <>Experience Korea like your <span class="nw">favorite K-pop stars</span></> : <>최애처럼, <span class="nw">한국을 여행해 보세요</span></>}</h1>
+    <p class="lead">{tx('A Korean friend shows you the cafés, stages and streets from K-pop and K-dramas, and how to get there.', 'K-pop과 K-드라마 속 카페, 무대, 거리를 한국인 친구가 가는 법까지 알려 줘요.')}</p>
   </section>
 
   <nav class="doors" aria-label={tx('Main sections', '주요 메뉴')}>
     {doors.map((d, i) => (
       <a class={`door ${d.key}`} href={href(lang, d.to)}>
-        <span class="dnum">0{i + 1}</span>
-        <img src={d.img} alt="" loading="eager" width="600" height="400" />
+                <img src={d.img} alt="" loading="eager" width="600" height="400" />
         <span class="shade"></span>
         <span class="dtext"><strong>{d.name}</strong><span>{d.text}</span></span>
       </a>
@@ -80,7 +86,7 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
   </nav>
   <p class="pcredit">{ktoCredit(doors.map((d) => d.img), lang)}</p>
 
-  {doors.map((d, i) => {
+  {secDefs.map((d, i) => {
     const sc = (sec as any)[d.key];
     if (!sc.cards.length) return null;
     return (
@@ -232,7 +238,7 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
   .ownerstats { position:fixed; left:14px; bottom:14px; z-index:50; padding:8px 14px; border-radius:999px; background:#111; color:#fff; font-size:.88rem; text-decoration:none; box-shadow:0 6px 18px rgba(0,0,0,.25); }
   .ownerstats b { color:#ffd84d; } .ownerstats small { color:#bbb; margin-left:6px; }
   @media (max-width: 900px) { .doors { grid-template-columns: repeat(2, 1fr); } }
-  @media (max-width: 520px) { .door { aspect-ratio: 1 / 1; } .dtext strong { font-size:1.15rem; } .dtext span { font-size:.8rem; } }
+  @media (max-width: 520px) { .door { aspect-ratio: 1 / 1; } .shade { background: linear-gradient(180deg, rgba(0,0,0,0) 25%, rgba(10,8,14,.85) 100%); } .dtext { left:12px; right:12px; bottom:10px; } .dtext strong { font-size:1.1rem; line-height:1.2; } .dtext span { display:none; } }
   .series .srow { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 8px; }
   @media (min-width: 1000px) { .series .srow { grid-template-columns: repeat(5, 1fr); } }
   @media (max-width: 640px) { .series .srow { grid-template-columns: 1fr 1fr; } .series .srow small { display: none; } .series .srow a { padding: 10px 12px; } }

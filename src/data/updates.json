@@ -1,6 +1,10 @@
 {
  "_note": "Reader-facing site updates (newest first). Shown in the footer (latest one) and on /updates/. en + ko required; other languages optional (fall back to en). link = path without language prefix.",
  "items": [
+  {"date": "2026-12-05", "link": "",
+   "en": "New homepage: four big buttons for idol locations, K-drama locations, K-pop events in Korea and trip planning.",
+   "ko": "홈 개편: 아이돌 명소, K-드라마 촬영지, 지금 한국의 K-pop 이벤트, 여행 계획 버튼 4개로 바로 시작할 수 있어요.",
+   "ja": "トップページを刷新：アイドルゆかりの地、K-ドラマロケ地、韓国のK-POPイベント、旅行プランの4つのボタンから始められます。"},
   {"date": "2026-12-05", "link": "posts/kdramas-december-2026/",
    "en": "Music videos and trailers now play right on the page (no jump to the YouTube app), and card labels follow your language.",
    "ko": "뮤비·예고편이 유튜브 앱으로 넘어가지 않고 페이지 안에서 바로 재생돼요. 카드 문구도 선택한 언어로 나와요.",
