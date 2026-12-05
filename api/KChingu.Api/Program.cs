@@ -116,7 +116,7 @@ app.MapPost("/api/hit", (HitIn input, HttpContext http) =>
     var path = input.Path ?? "";
     if (path.Length > 200 || !Regex.IsMatch(path, @"^/[a-z0-9/_\-]*$") || path.StartsWith("/admin")) return Results.NoContent();
     var ua = http.Request.Headers.UserAgent.ToString();
-    if (Regex.IsMatch(ua, "bot|crawl|spider|preview|headless", RegexOptions.IgnoreCase)) return Results.NoContent();
+    if (Regex.IsMatch(ua, "bot|crawl|spider|preview|headless|inspectiontool|lighthouse|pagespeed", RegexOptions.IgnoreCase)) return Results.NoContent();
     string? refHost = null;
     // A click from one of our own pages is "internal", not "direct": otherwise every 2nd/3rd page view looked like direct traffic.
     if (Uri.TryCreate(input.Ref ?? "", UriKind.Absolute, out var r)) refHost = r.Host.EndsWith("kchingu.net") ? "internal" : r.Host.ToLowerInvariant();
