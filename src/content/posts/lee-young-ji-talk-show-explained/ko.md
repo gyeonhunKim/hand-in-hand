@@ -5,6 +5,7 @@ category: music
 sticker: bubbletea
 thumb: "차쥐뿔 · 이영지"
 pubDate: 2026-12-03T12:20:00Z
+updatedDate: 2026-12-05T12:40:00Z
 words: [banmal, jinjja, daebak, somaek]
 sources:
   - { title: "allkpop: 차쥐뿔 4년 만에 종영, 1억 원 기부", url: "https://www.allkpop.com/article/2026/09/lee-young-jis-nothing-much-prepared-ends-after-four-years-with-100-million-krw74000-usd-donation" }
@@ -33,6 +34,9 @@ sources:
 - 테이블에 앉아 퇴근 후 친구들처럼 **먹고, 마시고, 이야기해요.**
 - 대본 느낌도, 딱딱한 질문도 없이 흘러가는 대로 대화해요.
 - 새 시즌은 **2024년 8월**, 첫 게스트 **블랙핑크 리사**로 시작했어요. 입문용으로 딱이에요.
+
+
+조회수 높은 회차와 제목 말장난 풀이는 👉 [차쥐뿔 조회수 TOP 7](/ko/posts/no-prepare-most-watched-episodes/)
 
 ## 2026년: 마지막 시즌과 작별
 - **2026년 4월**, 이영지가 구독자 **404만 명**에게 고맙다며 새 시즌을 예고하고 게스트 추천을 받았어요.

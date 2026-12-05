@@ -5,6 +5,7 @@ category: music
 sticker: bubbletea
 thumb: "차쥐뿔 · 이영지"
 pubDate: 2026-12-03T12:20:00Z
+updatedDate: 2026-12-05T12:40:00Z
 words: [banmal, jinjja, daebak, somaek]
 sources:
   - { title: "allkpop: Nothing Much Prepared ends after four years with a 100 million won donation", url: "https://www.allkpop.com/article/2026/09/lee-young-jis-nothing-much-prepared-ends-after-four-years-with-100-million-krw74000-usd-donation" }
@@ -38,6 +39,8 @@ Lee Young-ji's first show was called **"차린건 없지만"** ("I haven't prepa
 - Guests in that final season included **aespa's Ningning, figure skater Cha Jun-hwan, Park Ji-hoon, ILLIT's Wonhee, ENHYPEN's Jungwon, actor Shin Min-a and SEVENTEEN's Mingyu**.
 - The final video went up on **4 September 2026**, looking back at past guests, and she said goodbye with a **100 million won donation** (about 74,000 USD).
 - Over the years the table hosted everyone from **BTS's Jin** to **BLACKPINK** and **aespa**, plus international guests like actor **Kentaro Sakaguchi** and singer **Tyla**.
+
+Which episodes got the most views, and what do their pun titles mean? 👉 [No Prepare most-watched episodes, titles explained](/posts/no-prepare-most-watched-episodes/)
 
 ## Why Koreans love it
 Here's my view as a Korean: on most TV shows, idols are careful and polished. At Lee Young-ji's table, they **relax**. She's younger than many guests but treats them with the same mix of respect and teasing that Korean friends use, and her laugh is contagious. Viewers feel they're sitting at the table too. It's also a window into Korean **drinking-table culture** (술자리), where people open up.
