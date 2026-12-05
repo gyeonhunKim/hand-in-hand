@@ -90,7 +90,7 @@ const fmt = (x: Date) => x.toLocaleDateString(locale(lang), { year: 'numeric', m
 const lastMod: Date = d.updatedDate ?? d.pubDate;
 const nowMs = (process.env.SITE_NOW ? new Date(process.env.SITE_NOW) : new Date()).getTime();
 const ageDays = Math.max(0, Math.floor((nowMs - lastMod.getTime()) / 86_400_000));
-const ago = lang === 'hu' ? (ageDays === 0 ? 'ma' : `${ageDays} napja`) : lang === 'id' ? (ageDays === 0 ? 'hari ini' : `${ageDays} hari lalu`) : lang === 'ja' ? (ageDays === 0 ? '今日' : `${ageDays}日前`) : lang === 'ko' ? (ageDays === 0 ? '오늘' : `${ageDays}일 전`) : (ageDays === 0 ? 'today' : ageDays === 1 ? 'yesterday' : `${ageDays} days ago`);
+const ago = lang === 'de' ? (ageDays === 0 ? 'heute' : `vor ${ageDays} ${ageDays === 1 ? 'Tag' : 'Tagen'}`) : lang === 'hu' ? (ageDays === 0 ? 'ma' : `${ageDays} napja`) : lang === 'id' ? (ageDays === 0 ? 'hari ini' : `${ageDays} hari lalu`) : lang === 'ja' ? (ageDays === 0 ? '今日' : `${ageDays}日前`) : lang === 'ko' ? (ageDays === 0 ? '오늘' : `${ageDays}일 전`) : (ageDays === 0 ? 'today' : ageDays === 1 ? 'yesterday' : `${ageDays} days ago`);
 const topicHref = d.series === 'idoltrip' ? href(lang, 'idol-trips/') : d.series === 'hot' ? href(lang, 'hot/') : d.series === 'local' ? href(lang, 'local/') : d.series === 'top5' ? href(lang, 'top5/') : d.series === 'europe' ? href(lang, 'from-europe/') : d.category === 'learn' ? href(lang, 'learn/') : d.category === 'dramas' ? href(lang, 'dramas/') : href(lang, `topics/${d.category}/`);
 // Card slides made by tools/make_cards.py --site (public/ig/<slug>/01.jpg …)
 const cardDir = path.join(process.cwd(), 'public', 'ig', slug);
@@ -121,7 +121,7 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
           {tx('Published', '작성')} <time datetime={d.pubDate.toISOString()}>{fmt(d.pubDate)}</time>
           {d.updatedDate && <> · 🔄 {tx('Updated', '업데이트')} <time datetime={d.updatedDate.toISOString()}>{fmt(d.updatedDate)}</time></>}
           <span data-views hidden> · 👀 <b></b> {lang === 'ko' ? '조회' : 'views'}</span>
-          {ageDays <= 14 && <span class="fresh">{lang === 'ko' ? `최신 · ${ago}` : lang === 'ja' ? `新着 · ${ago}` : lang === 'id' ? `Baru · ${ago}` : lang === 'hu' ? `Friss · ${ago}` : `Fresh · ${ago}`}</span>}
+          {ageDays <= 14 && <span class="fresh">{lang === 'ko' ? `최신 · ${ago}` : lang === 'ja' ? `新着 · ${ago}` : lang === 'id' ? `Baru · ${ago}` : lang === 'hu' ? `Friss · ${ago}` : lang === 'de' ? `Neu · ${ago}` : `Fresh · ${ago}`}</span>}
         </p>
         <button type="button" class="savebtn" data-save data-u={href(lang, `posts/${slug}/`)} data-t={d.title} data-c={d.series === 'europe' ? 'europe' : d.category} data-on={lang === 'ko' ? (d.category === 'travel' ? '🧳 여행 장바구니에 담김' : '❤️ 저장됨') : lang === 'ja' ? (d.category === 'travel' ? '🧳 旅行カートに追加済み' : '❤️ 保存済み') : (d.category === 'travel' ? '🧳 In your trip cart' : '❤️ Saved')} data-off={lang === 'ko' ? (d.category === 'travel' ? '🧳 여행 장바구니에 담기' : '🤍 저장하기') : lang === 'ja' ? (d.category === 'travel' ? '🧳 旅行カートに入れる' : '🤍 保存') : (d.category === 'travel' ? '🧳 Add to trip cart' : '🤍 Save')} aria-pressed="false">{tx('🤍 Save', '🤍 저장하기')}</button>
       </div>
@@ -229,6 +229,7 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
     <Support lang={lang} />
     {lang !== 'en' && lang !== 'ko' && !fallback && (
       <p class="trfix">✍️ {({
+        de: 'Dieser Artikel wurde aus dem Koreanischen und Englischen übersetzt. Hast du einen Fehler oder einen holprigen Satz im deutschen Text entdeckt? Schreib es unten in die Kommentare, dann korrigieren wir es. Danke!',
         hu: 'Ezt a cikket koreairól és angolról fordítottuk. Hibát vagy furcsa mondatot találtál a magyar szövegben? Írd meg lent egy hozzászólásban, és kijavítjuk. Köszönjük!',
         id: 'Artikel ini diterjemahkan dari bahasa Korea dan Inggris. Menemukan kesalahan atau kalimat yang aneh? Tulis di komentar di bawah, kami akan memperbaikinya. Terima kasih!',
         ja: 'この記事は韓国語・英語から翻訳しています。日本語の誤りや不自然な表現に気づいたら、下のコメントで教えてください。すぐに直します！',

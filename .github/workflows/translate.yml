@@ -1,17 +1,22 @@
 name: Translate posts
 
-# Translates posts into the extra site languages with Claude, a few per day, and commits them.
+# Translates posts into the extra site languages with Claude and commits them. Started by hand (Actions → Run workflow).
 # Needs the ANTHROPIC_API_KEY repository secret (does nothing without it).
+# batch=true uses Message Batches (half price, usually done within an hour; an unfinished batch is collected next run).
 # The next scheduled deploy (every 3 hours) publishes the new pages.
 on:
   workflow_dispatch:
     inputs:
       langs:
-        description: 'Languages (comma separated): es,id,vi'
-        default: 'es,id,vi'
+        description: 'Languages (comma separated): ja,id,hu,de'
+        default: 'ja,id,hu,de'
       max:
         description: 'Max translations in this run'
         default: '30'
+      batch:
+        description: 'Half price batch mode (slower)'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -23,7 +28,7 @@ concurrency:
 jobs:
   translate:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 340
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -34,12 +39,13 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: |
           pip install --quiet anthropic
-          python3 tools/translate_posts.py --langs "${{ github.event.inputs.langs || 'es,id,vi' }}" --max "${{ github.event.inputs.max || '30' }}"
+          python3 tools/translate_posts.py --langs "${{ github.event.inputs.langs || 'ja,id,hu,de' }}" --max "${{ github.event.inputs.max || '30' }}" ${{ github.event.inputs.batch == 'true' && '--batch' || '' }} --wait-hours 5.2
       - name: Commit translations
         run: |
-          if [ -n "$(git status --porcelain src/content/posts)" ]; then
+          if [ -n "$(git status --porcelain src/content/posts tools/.translate-batch.json)" ]; then
             git config user.name "kchingu-bot"; git config user.email "actions@users.noreply.github.com"
             git add src/content/posts
+            git add -A tools/.translate-batch.json 2>/dev/null || true
             git commit -m "Translations $(date -u +%F)"
             git pull --rebase --autostash origin main && git push origin HEAD:main
           else

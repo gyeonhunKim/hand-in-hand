@@ -42,13 +42,16 @@ const ME_T = {
   hu: { guest: 'Vendég', named: '{n}', sub: 'Minden eszközödön szinkronizálva', subGuest: 'Csak ebben a böngészőben mentve', saved: 'Mentett', words: 'Szavak', streak: 'Napos sorozat',
         q: 'Kérdéseim', c: 'Javításaim', answered: '{n} megválaszolva', ready: '{n} kész', none: 'még nincs', signin: 'Belépés Google-lel', signinNote: 'Ingyenes · véletlen becenév, sosem a valódi neved',
         full: 'Profilom megtekintése', logout: 'Kilépés', admin: 'Admin', label: 'Az én KChingum' },
-}[(lang === 'ko' || lang === 'ja' || lang === 'id' || lang === 'hu' ? lang : 'en') as 'en'];
+  de: { guest: 'Gast', named: '{n}', sub: 'Auf all deinen Geräten synchronisiert', subGuest: 'Nur in diesem Browser gespeichert', saved: 'Gemerkt', words: 'Wörter', streak: 'Tage in Folge',
+        q: 'Meine Fragen', c: 'Meine Korrekturen', answered: '{n} beantwortet', ready: '{n} fertig', none: 'noch keine', signin: 'Mit Google anmelden', signinNote: 'Kostenlos · zufälliger Spitzname, nie dein echter Name',
+        full: 'Mein Profil ansehen', logout: 'Abmelden', admin: 'Admin', label: 'Mein KChingu' },
+}[(lang === 'ko' || lang === 'ja' || lang === 'id' || lang === 'hu' || lang === 'de' ? lang : 'en') as 'en'];
 // The four main sections (same as the homepage doors).
-const nav: { key: string; to: string; en?: string; ko?: string; ja?: string; id?: string; hu?: string }[] = [
+const nav: { key: string; to: string; en?: string; ko?: string; ja?: string; id?: string; hu?: string; de?: string }[] = [
   { key: 'travel', to: 'topics/travel/' },
-  { key: 'kpop', to: 'topics/kpop/', en: 'K-Culture', ko: 'K-컬처', ja: 'Kカルチャー', id: 'K-Culture', hu: 'K-kultúra' },
+  { key: 'kpop', to: 'topics/kpop/', en: 'K-Culture', ko: 'K-컬처', ja: 'Kカルチャー', id: 'K-Culture', hu: 'K-kultúra', de: 'K-Kultur' },
   { key: 'learn', to: 'learn/' },
-  { key: 'europe', to: 'from-europe/', en: 'My Life in Europe', ko: '나의 유럽 생활', ja: 'ヨーロッパ暮らし', id: 'Hidupku di Eropa', hu: 'Életem Európában' },
+  { key: 'europe', to: 'from-europe/', en: 'My Life in Europe', ko: '나의 유럽 생활', ja: 'ヨーロッパ暮らし', id: 'Hidupku di Eropa', hu: 'Életem Európában', de: 'Mein Leben in Europa' },
 ];
 ---
 <!doctype html>

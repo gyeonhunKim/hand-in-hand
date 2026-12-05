@@ -59,7 +59,7 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
     const words = norm(q?.value || '').length ? (q!.value.trim().split(/\s+/).map(norm).filter(Boolean)) : [];
     let total = 0;
     secs.forEach((s) => { const hits = s.items.filter((_, i) => words.every((w) => s.text[i].includes(w))); total += hits.length; draw(s, hits); });
-    if (count) count.textContent = words.length ? (ko ? `${total}개 찾음` : document.documentElement.lang === 'ja' ? `${total}件` : document.documentElement.lang === 'id' ? `${total} ditemukan` : document.documentElement.lang === 'hu' ? `${total} találat` : `${total} found`) : '';
+    if (count) count.textContent = words.length ? (ko ? `${total}개 찾음` : document.documentElement.lang === 'ja' ? `${total}件` : document.documentElement.lang === 'id' ? `${total} ditemukan` : document.documentElement.lang === 'hu' ? `${total} találat` : document.documentElement.lang === 'de' ? `${total} gefunden` : `${total} found`) : '';
     if (none) none.hidden = !(words.length && total === 0);
   }
   let tm: number | undefined;

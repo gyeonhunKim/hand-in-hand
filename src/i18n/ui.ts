@@ -1,4 +1,4 @@
-export type Lang = 'en' | 'ko' | 'ja' | 'es' | 'id' | 'vi' | 'hu';
+export type Lang = 'en' | 'ko' | 'ja' | 'es' | 'id' | 'vi' | 'hu' | 'de';
 
 /** Languages of the site. Extra languages (not en/ko) only appear once they have translated posts. */
 export const LANGS: { code: Lang; name: string; locale: string; flag: string }[] = [
@@ -7,6 +7,7 @@ export const LANGS: { code: Lang; name: string; locale: string; flag: string }[]
   { code: 'ja', name: '日本語', locale: 'ja-JP', flag: 'jp' },
   { code: 'id', name: 'Bahasa Indonesia', locale: 'id-ID', flag: 'id' },
   { code: 'hu', name: 'Magyar', locale: 'hu-HU', flag: 'hu' },
+  { code: 'de', name: 'Deutsch', locale: 'de-DE', flag: 'de' },
 ];
 export const EXTRA_LANGS = LANGS.filter((l) => l.code !== 'en' && l.code !== 'ko').map((l) => l.code);
 export const locale = (lang: Lang) => LANGS.find((l) => l.code === lang)?.locale ?? 'en-GB';
@@ -182,7 +183,7 @@ export function existsInExtra(path: string) {
     || ['top5/', 'local/', 'hot/', 'idol-trips/', 'learn/', 'from-europe/', 'me/', 'vote/', 'ask/', 'correct/'].includes(p);
 }
 // Free downloads have their own per-language pages.
-const FREE_PAGES = ['es', 'id'];
+const FREE_PAGES = ['es', 'id', 'hu', 'de'];
 
 export function href(lang: Lang, path = '') {
   const base = import.meta.env.BASE_URL.replace(/\/$/, '');
