@@ -1,6 +1,6 @@
 ---
-title: "Top 5 Korean Words for Noraebang (Korean Karaoke): 노래방, 코인노래방, 애창곡, 고음, 탬버린"
-description: "Going to a Korean noraebang? Five words and unwritten rules from a Korean so you can survive (and win) Korean karaoke night."
+title: "Korean Karaoke (Noraebang) Guide: Top 5 Words, How It Works, Remote Buttons, Easy K-pop Songs & Rules"
+description: "Going to a Korean noraebang? A Korean explains the five words you need (노래방, 코인노래방, 애창곡, 고음, 탬버린), how it works and what it costs, the remote-control buttons, easy K-pop songs for beginners, unwritten rules and phrases."
 category: music
 series: top5
 sticker: bubbletea
