@@ -1,6 +1,9 @@
 {
  "_note": "Reader-facing site updates (newest first). Shown in the footer (latest one) and on /updates/. en + ko required; other languages optional (fall back to en). link = path without language prefix.",
  "items": [
+  {"date": "2026-12-05", "link": "me/#cart",
+   "en": "Trip cart is easier to find: after you tap \"🧳 Add to trip cart\" on a travel guide, a link takes you to your cart, and home reminds you of it so you can plan the days.",
+   "ko": "여행 장바구니를 찾기 쉬워졌어요. 여행 글에서 \"🧳 여행 장바구니에 담기\"를 누르면 장바구니로 가는 링크가 생기고, 홈에서도 바로 일정 짜기로 이어져요."},
   {"date": "2026-12-05", "link": "me/",
    "en": "Pick your favourite K-pop groups (on the home page or any group profile): home then shows their next birthday, events in Korea now and new posts first.",
    "ko": "최애 그룹을 골라 보세요(홈 또는 그룹 프로필에서). 홈에 최애의 다음 생일, 지금 한국 이벤트, 새 글이 먼저 보여요."},

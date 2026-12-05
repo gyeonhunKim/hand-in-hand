@@ -1,0 +1,21 @@
+---
+// Home: a one-line reminder of the visitor's own trip cart (travel posts they added), so a returning visitor can pick the plan up again.
+// Reads only this browser's "kchingu-me" data; hidden when the cart is empty.
+import { mk } from '../i18n/tr';
+import { href, type Lang } from '../i18n/ui';
+interface Props { lang: Lang }
+const { lang } = Astro.props; const tx = mk(lang);
+---
+<p class="tch" id="tch" hidden data-tpl={tx('🧳 Your trip cart ({n}): plan the days →', '🧳 내 여행 장바구니 ({n}): 일정 짜러 가기 →')}><a href={href(lang, 'me/') + '#cart'}></a></p>
+<style>
+  .tch { margin: 14px 0 0; padding: 12px 16px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--panel); }
+  .tch a { color: var(--accent); font-weight: 700; text-decoration: none; }
+</style>
+<script>
+  import { load } from '../lib/me-client';
+  const box = document.getElementById('tch') as HTMLElement | null;
+  if (box) {
+    const paint = () => { const n = load().saved.filter((x) => x.c === 'travel').length; box.hidden = n === 0; box.querySelector('a')!.textContent = box.dataset.tpl!.replace('{n}', String(n)); };
+    paint(); window.addEventListener('kchingu-me', paint);
+  }
+</script>

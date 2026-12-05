@@ -128,6 +128,7 @@ const favGroup = [...(idolGroups as any)['boy-groups'], ...(idolGroups as any)['
           {ageDays <= 14 && <span class="fresh">{lang === 'ko' ? `최신 · ${ago}` : lang === 'ja' ? `新着 · ${ago}` : lang === 'id' ? `Baru · ${ago}` : lang === 'hu' ? `Friss · ${ago}` : lang === 'de' ? `Neu · ${ago}` : lang === 'es' ? `Nuevo · ${ago}` : `Fresh · ${ago}`}</span>}
         </p>
         <button type="button" class="savebtn" data-save data-u={href(lang, `posts/${slug}/`)} data-t={d.title} data-c={d.series === 'europe' ? 'europe' : d.category} data-on={d.category === 'travel' ? tx('🧳 In your trip cart', '🧳 여행 장바구니에 담김') : tx('❤️ Saved', '❤️ 저장됨')} data-off={d.category === 'travel' ? tx('🧳 Add to trip cart', '🧳 여행 장바구니에 담기') : tx('🤍 Save', '🤍 저장하기')} aria-pressed="false">{tx('🤍 Save', '🤍 저장하기')}</button>
+        {d.category === 'travel' && <a class="cartlink" data-cartlink data-tpl={tx('🧳 My trip cart ({n}) →', '🧳 내 여행 장바구니 ({n}) →')} href={href(lang, 'me/') + '#cart'} hidden></a>}
         {favGroup && <button type="button" class="savebtn" data-favg={favGroup.id} data-on={tx('💜 {g} is in my favourites', '💜 {g} 최애 등록됨').replace('{g}', lang === 'ko' ? favGroup.ko : favGroup.name)} data-off={tx('🤍 Add {g} to my favourites', '🤍 {g} 최애로 등록').replace('{g}', lang === 'ko' ? favGroup.ko : favGroup.name)} aria-pressed="false">{tx('🤍 Add {g} to my favourites', '🤍 {g} 최애로 등록').replace('{g}', lang === 'ko' ? favGroup.ko : favGroup.name)}</button>}
       </div>
     </header>
@@ -425,6 +426,8 @@ const favGroup = [...(idolGroups as any)['boy-groups'], ...(idolGroups as any)['
   .herocredit { font-size: .74rem; color: var(--muted); margin: 4px 0 14px; }
   .savebtn { margin-top:8px; border:1.5px solid var(--line); background:#fff; color:var(--text); border-radius:999px; padding:6px 14px; font:inherit; font-size:.88rem; font-weight:700; cursor:pointer; }
   .savebtn:hover { border-color: var(--accent); }
+  .cartlink[hidden] { display:none; }
+  .cartlink { display:inline-block; margin-left:.4rem; font-size:.9rem; font-weight:600; color: var(--accent); }
   .savebtn[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color:#fff; }
 </style>
 <script>
@@ -439,5 +442,10 @@ const favGroup = [...(idolGroups as any)['boy-groups'], ...(idolGroups as any)['
     const paint = () => { const on = isSaved(b.dataset.u!); b.setAttribute('aria-pressed', String(on)); b.textContent = on ? b.dataset.on! : b.dataset.off!; };
     paint(); window.addEventListener('kchingu-me', paint);
     b.addEventListener('click', () => { toggleSaved({ u: b.dataset.u!, t: b.dataset.t!, c: b.dataset.c! }); paint(); });
+  });
+  // Travel posts: once the trip cart has something in it, show the way to it.
+  document.querySelectorAll<HTMLAnchorElement>('[data-cartlink]').forEach((a) => {
+    const paint = () => { const n = load().saved.filter((x) => x.c === 'travel').length; a.hidden = n === 0; a.textContent = a.dataset.tpl!.replace('{n}', String(n)); };
+    paint(); window.addEventListener('kchingu-me', paint);
   });
 </script>

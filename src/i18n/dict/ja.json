@@ -223,5 +223,7 @@
 "🤍 Save": "🤍 保存",
 "🧳 Add to trip cart": "🧳 旅行カートに入れる",
 "🧳 Going to Korea from Europe? Flights, time difference, money, plugs & K-ETA": "🧳 ヨーロッパから韓国へ？ 航空便・時差・お金・プラグ・K-ETA",
-"🧳 In your trip cart": "🧳 旅行カートに追加済み"
+"🧳 In your trip cart": "🧳 旅行カートに追加済み",
+"🧳 My trip cart ({n}) →": "🧳 旅行カート ({n}) →",
+"🧳 Your trip cart ({n}): plan the days →": "🧳 旅行カート ({n})：日程を組む →"
 }

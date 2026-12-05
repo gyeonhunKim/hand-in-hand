@@ -99,7 +99,7 @@ const T = lang === 'ja' ? JA : en ? {
       <div class="gchips" id="me-gchips"></div><button type="button" class="linkbtn" id="me-gmore">{T.more}</button>
       <div id="me-favbox" hidden><div class="favlinks" id="me-favlinks"></div><h3>{T.favPosts}</h3><ul class="list" id="me-favposts"></ul></div></section>
 
-    <section class="box"><h2>{T.cart}</h2><ul class="list" id="me-cart"></ul><p class="muted" id="me-cart-empty">{T.cartEmpty}</p>
+    <section class="box" id="cart"><h2>{T.cart}</h2><ul class="list" id="me-cart"></ul><p class="muted" id="me-cart-empty">{T.cartEmpty}</p>
       <p class="links"><a id="me-plan" href={href(lang, 'trip-planner/')}>{T.toPlanner}</a> <a href={href(lang, 'my-trip/')}>{T.toCost}</a></p></section>
 
     <section class="box" id="saved"><h2>{T.saved}</h2><ul class="list" id="me-saved"></ul><p class="muted" id="me-saved-empty">{T.savedEmpty}</p></section>
