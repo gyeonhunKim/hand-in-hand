@@ -3,6 +3,7 @@ title: "Who Is BLACKPINK's Jennie (Kim Jennie)? Profile, Birthday 16 January, So
 description: "BLACKPINK's Jennie (제니) explained by a Korean: profile, birthday (16 January), her solo songs from 'SOLO' to the album Ruby and 'like JENNIE', her own label OA, fashion, and Korean birthday phrases."
 category: idols
 sticker: flag
+image: /photos/cc-star-jennie.webp
 pubDate: 2026-12-05T13:20:00Z
 words: ["choeae", "comeback", "saranghae"]
 sources:

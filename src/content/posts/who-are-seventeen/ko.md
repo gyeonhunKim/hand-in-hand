@@ -3,6 +3,7 @@ title: "세븐틴은 누구? 13명 멤버·3유닛·팬덤 캐럿·입문곡·20
 description: "세븐틴(SEVENTEEN) 입문 가이드: 힙합·보컬·퍼포먼스 3유닛 13명 멤버와 생일, 2015년 데뷔, 팬덤 캐럿, 자체 제작돌, 입문곡, 지금 군 복무 중인 멤버까지."
 category: idols
 sticker: hanguk
+image: /photos/cc-grp-seventeen.webp
 pubDate: 2026-12-05T13:10:00Z
 words: ["choeae", "maknae", "hwaiting"]
 sources:

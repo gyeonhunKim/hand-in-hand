@@ -3,6 +3,7 @@ title: "Who Are RIIZE? Members, Birthdays, Fandom BRIIZE, Best Songs & RIIZE in 
 description: "RIIZE (라이즈) explained by a Korean: the six members Shotaro, Eunseok, Sungchan, Wonbin, Sohee and Anton with birthdays, their 2023 debut with Get A Guitar, fandom BRIIZE, 'emotional pop', the RIIZING LOUD tour and plans for 2027."
 category: idols
 sticker: cat/party
+image: /photos/cc-grp-riize.webp
 pubDate: 2026-12-05T15:00:00Z
 words: ["choeae", "maknae", "comeback"]
 sources:

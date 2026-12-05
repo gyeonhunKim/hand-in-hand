@@ -3,6 +3,7 @@ title: "Who Are SEVENTEEN? 13 Members, 3 Units, Fandom CARAT, Best Songs & Milit
 description: "SEVENTEEN (세븐틴) explained by a Korean: 13 members in three units (hip-hop, vocal, performance), birthdays, debut 2015, fandom CARAT, self-producing, songs to start with, and who is in military service now."
 category: idols
 sticker: hanguk
+image: /photos/cc-grp-seventeen.webp
 pubDate: 2026-12-05T13:10:00Z
 words: ["choeae", "maknae", "hwaiting"]
 sources:

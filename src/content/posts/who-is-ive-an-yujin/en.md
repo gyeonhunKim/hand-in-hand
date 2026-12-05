@@ -3,6 +3,7 @@ title: "Who Is IVE's An Yu-jin? Profile, Birthday 1 September, IZ*ONE to IVE Lea
 description: "IVE's An Yu-jin (안유진) explained by a Korean: profile, birthday (1 September), from Produce 48 and IZ*ONE to IVE's leader, her variety show charm on Earth Arcade, IVE songs to start with, and Korean fan phrases."
 category: idols
 sticker: flag
+image: /photos/cc-star-an-yu-jin.webp
 pubDate: 2026-12-05T15:00:00Z
 words: ["choeae", "hwaiting", "daesang"]
 sources:

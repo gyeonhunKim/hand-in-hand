@@ -3,6 +3,7 @@ title: "블랙핑크 리사는 누구? 프로필·생일 3월 27일·솔로곡·
 description: "블랙핑크 리사 입문 가이드: 프로필, 생일(3월 27일), 태국에서 온 연습생이 메인 댄서가 되기까지, 「LALISA」·「MONEY」부터 『Alter Ego』·『PRESS PLAY』까지 솔로곡, 「화이트 로투스」, 2026 라스베이거스 레지던시."
 category: idols
 sticker: flag
+image: /photos/cc-star-lisa.webp
 pubDate: 2026-12-05T13:25:00Z
 words: ["maknae", "choeae", "hwaiting"]
 sources:

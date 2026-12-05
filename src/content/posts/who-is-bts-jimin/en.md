@@ -3,6 +3,7 @@ title: "Who Is BTS's Jimin (Park Ji-min)? Profile, Birthday 13 October, Like Cra
 description: "BTS's Jimin (지민, Park Ji-min) explained by a Korean: profile, birthday (13 October), his dance background in Busan, solo albums FACE and MUSE, 'Like Crazy' topping the Billboard Hot 100, 'Who', military service, and BTS in 2026."
 category: idols
 sticker: cat/party
+image: /photos/cc-star-jimin.webp
 pubDate: 2026-12-05T14:30:00Z
 words: ["saranghae", "choeae", "hwaiting"]
 sources:

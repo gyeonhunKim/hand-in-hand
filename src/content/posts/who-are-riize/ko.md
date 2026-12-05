@@ -3,6 +3,7 @@ title: "라이즈는 누구? 멤버·생일·팬덤 브리즈·입문곡·2026 �
 description: "라이즈(RIIZE) 입문 가이드: 쇼타로·은석·성찬·원빈·소희·앤톤 6명 멤버와 생일, 2023년 「Get A Guitar」 데뷔, 팬덤 브리즈, 이모셔널 팝, RIIZING LOUD 투어와 2027년 계획."
 category: idols
 sticker: cat/party
+image: /photos/cc-grp-riize.webp
 pubDate: 2026-12-05T15:00:00Z
 words: ["choeae", "maknae", "comeback"]
 sources:

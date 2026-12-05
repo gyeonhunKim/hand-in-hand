@@ -3,6 +3,7 @@ title: "트와이스 나연(임나연)은 누구? 프로필·생일 9월 22일·
 description: "트와이스 나연 입문 가이드: 프로필, 생일(9월 22일), 트와이스 맏언니, 솔로곡 「POP!」·「ABCD」, 2026년 싱글 「NA-sty」, 2027년 정규 『NA-stier』 예고, 팬들이 쓰는 말."
 category: idols
 sticker: cat/party
+image: /photos/cc-star-nayeon.webp
 pubDate: 2026-12-05T14:40:00Z
 words: ["choeae", "comeback", "maknae"]
 sources:

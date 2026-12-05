@@ -3,6 +3,7 @@ title: "Who Are BLACKPINK? Members, Debut, Fandom BLINK, Best Songs & BLACKPINK 
 description: "BLACKPINK (블랙핑크) explained by a Korean: the four members Jisoo, Jennie, Rosé and Lisa with birthdays, their 2016 debut, fandom BLINK, songs to start with, solo careers, and the Deadline era in 2026."
 category: idols
 sticker: flag
+image: /photos/cc-grp-blackpink.webp
 pubDate: 2026-12-05T13:00:00Z
 words: ["choeae", "comeback", "daesang"]
 sources:

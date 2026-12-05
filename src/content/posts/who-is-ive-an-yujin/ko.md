@@ -3,6 +3,7 @@ title: "아이브 안유진은 누구? 프로필·생일 9월 1일·아이즈원
 description: "아이브 안유진 입문 가이드: 프로필, 생일(9월 1일), 「프로듀스48」·아이즈원을 거쳐 아이브 리더가 되기까지, 「지구오락실」 예능감, 아이브 입문곡."
 category: idols
 sticker: flag
+image: /photos/cc-star-an-yu-jin.webp
 pubDate: 2026-12-05T15:00:00Z
 words: ["choeae", "hwaiting", "daesang"]
 sources:

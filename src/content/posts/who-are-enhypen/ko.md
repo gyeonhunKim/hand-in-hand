@@ -3,6 +3,7 @@ title: "엔하이픈은 누구? 멤버·생일·팬덤 엔진·아이랜드·입
 description: "엔하이픈(ENHYPEN) 입문 가이드: 정원·제이·제이크·성훈·선우·니키 6명 멤버와 생일, 「아이랜드」 결성, 팬덤 엔진, 뱀파이어 콘셉트, 입문곡, 2026년 THE SIN 앨범과 BLOOD SAGA 투어."
 category: idols
 sticker: hanguk
+image: /photos/cc-grp-enhypen.webp
 pubDate: 2026-12-05T15:00:00Z
 words: ["choeae", "maknae", "comeback"]
 sources:

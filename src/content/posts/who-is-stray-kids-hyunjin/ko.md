@@ -3,6 +3,7 @@ title: "스트레이 키즈 현진(황현진)은 누구? 프로필·생일 3월 
 description: "스트레이 키즈 현진 입문 가이드: 프로필, 생일(3월 20일), 메인 댄서, 그림 그리는 현진, SKZ-RECORD 자작곡, 스키즈 입문곡까지."
 category: idols
 sticker: cat/party
+image: /photos/cc-star-hyunjin.webp
 pubDate: 2026-12-05T15:00:00Z
 words: ["choeae", "saranghae", "hwaiting"]
 sources:

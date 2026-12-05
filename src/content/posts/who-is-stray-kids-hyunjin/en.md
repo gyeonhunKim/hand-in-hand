@@ -3,6 +3,7 @@ title: "Who Is Stray Kids' Hyunjin (Hwang Hyun-jin)? Profile, Birthday 20 March,
 description: "Stray Kids' Hyunjin (현진, Hwang Hyun-jin) explained by a Korean: profile, birthday (20 March), his role as main dancer, his art and painting, self-written solo songs on SKZ-RECORD, and Stray Kids songs to start with."
 category: idols
 sticker: cat/party
+image: /photos/cc-star-hyunjin.webp
 pubDate: 2026-12-05T15:00:00Z
 words: ["choeae", "saranghae", "hwaiting"]
 sources:

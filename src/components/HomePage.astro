@@ -42,7 +42,8 @@ const voteBoards = [
 ];
 const voteItems = Object.fromEntries(voteBoards.map((b) => [b.key, Object.fromEntries(b.list.map((g: any) => [g.id, { n: en ? g.name : g.ko, img: g.photo?.src ?? '', a: g.type ? `star-${g.id}` : g.id }]))]));
 // Traffic comes from K-pop fans: idols, music and "who's in it" drama posts (not filming guides).
-const stars = posts.filter((p: any) => ['idols', 'music'].includes(p.data.category) || (p.data.category === 'dramas' && !/filming-locations|day-trip/.test(slugOf(p)))).slice(0, 6);
+// Only posts with a real photo (owner, 12-05): no text-only cards in this section.
+const stars = posts.filter((p: any) => !!p.data.image && (['idols', 'music'].includes(p.data.category) || (p.data.category === 'dramas' && !/filming-locations|day-trip/.test(slugOf(p))))).slice(0, 6);
 // Below the buttons: four sections (secDefs order). Each = newest cards + a compact list, no post twice.
 const shown = new Set<any>(stars);
 const take = (f: (p: any) => boolean, n: number) => { const out = posts.filter((p: any) => !shown.has(p) && f(p)).slice(0, n); out.forEach((p: any) => shown.add(p)); return out; };

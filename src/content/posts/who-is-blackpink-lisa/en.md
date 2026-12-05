@@ -3,6 +3,7 @@ title: "Who Is BLACKPINK's Lisa (Lalisa Manobal)? Profile, Birthday 27 March, So
 description: "BLACKPINK's Lisa (리사) explained by a Korean: profile, birthday (27 March), from Thailand to K-pop's top dancer, solo songs from LALISA and MONEY to Alter Ego and PRESS PLAY, The White Lotus, and her 2026 Las Vegas residency."
 category: idols
 sticker: flag
+image: /photos/cc-star-lisa.webp
 pubDate: 2026-12-05T13:25:00Z
 words: ["maknae", "choeae", "hwaiting"]
 sources:

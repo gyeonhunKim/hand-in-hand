@@ -3,6 +3,7 @@ title: "에스파는 누구? 멤버·생일·팬덤 마이·광야 세계관·�
 description: "에스파(aespa) 입문 가이드: 카리나·지젤·윈터·닝닝 멤버 프로필과 생일, 2020년 데뷔, 팬덤 마이, 광야와 ae 세계관, 「Black Mamba」부터 「Whiplash」까지 입문곡, 2027 유럽 투어."
 category: idols
 sticker: flag
+image: /photos/cc-grp-aespa.webp
 pubDate: 2026-12-05T15:00:00Z
 words: ["choeae", "comeback", "maknae"]
 sources:

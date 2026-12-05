@@ -3,6 +3,7 @@ title: "Who Is BLACKPINK's Rosé (Roseanne Park)? Profile, Birthday 11 February,
 description: "BLACKPINK's Rosé (로제, Roseanne Park) explained by a Korean: profile, birthday (11 February), growing up in New Zealand and Australia, solo songs 'On the Ground' and 'APT.' with Bruno Mars, the album rosie, three Grammy nominations and opening the 2026 Grammys."
 category: idols
 sticker: flag
+image: /photos/cc-star-rose.webp
 pubDate: 2026-12-05T14:35:00Z
 words: ["choeae", "comeback", "saranghae"]
 sources:

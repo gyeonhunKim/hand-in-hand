@@ -3,6 +3,7 @@ title: "블랙핑크는 누구? 멤버·데뷔·팬덤 블링크·입문곡·202
 description: "블랙핑크(BLACKPINK) 입문 가이드: 지수·제니·로제·리사 멤버 프로필과 생일, 2016년 데뷔, 팬덤 블링크, 입문곡, 솔로 활동, 2026년 Deadline 활동까지."
 category: idols
 sticker: flag
+image: /photos/cc-grp-blackpink.webp
 pubDate: 2026-12-05T13:00:00Z
 words: ["choeae", "comeback", "daesang"]
 sources:

@@ -3,6 +3,7 @@ title: "블랙핑크 제니는 누구? 프로필·생일 1월 16일·솔로 앨�
 description: "블랙핑크 제니 입문 가이드: 프로필, 생일(1월 16일), 「SOLO」부터 정규 『Ruby』·「like JENNIE」까지 솔로곡, 개인 레이블 OA, 패션, 생일 축하 문구."
 category: idols
 sticker: flag
+image: /photos/cc-star-jennie.webp
 pubDate: 2026-12-05T13:20:00Z
 words: ["choeae", "comeback", "saranghae"]
 sources:

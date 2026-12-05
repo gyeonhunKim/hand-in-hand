@@ -3,6 +3,7 @@ title: "Who Are TWICE? 9 Members, Birthdays, Fandom ONCE, Best Songs & the 2026 
 description: "TWICE (트와이스) explained by a Korean: all nine members with birthdays and countries, how the group was formed on SIXTEEN, fandom ONCE, songs to start with, MISAMO, and the THIS IS FOR world tour in 2026."
 category: idols
 sticker: cat/party
+image: /photos/cc-grp-twice.webp
 pubDate: 2026-12-05T13:05:00Z
 words: ["choeae", "maknae", "comeback"]
 sources:

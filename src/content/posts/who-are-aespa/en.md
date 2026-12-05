@@ -3,6 +3,7 @@ title: "Who Are aespa? Members, Birthdays, Fandom MY, the 'ae' Concept, Best Son
 description: "aespa (에스파) explained by a Korean: the four members Karina, Giselle, Winter and Ningning with birthdays, their 2020 debut, fandom MY, the KWANGYA and 'ae' concept, songs from Black Mamba to Whiplash, and the 2027 Europe tour."
 category: idols
 sticker: flag
+image: /photos/cc-grp-aespa.webp
 pubDate: 2026-12-05T15:00:00Z
 words: ["choeae", "comeback", "maknae"]
 sources:

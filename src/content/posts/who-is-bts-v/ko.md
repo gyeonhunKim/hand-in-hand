@@ -3,6 +3,7 @@ title: "방탄소년단 뷔(김태형)는 누구? 프로필·생일 12월 30일�
 description: "방탄소년단 뷔 입문 가이드: 프로필, 생일(12월 30일), '보라해'를 만든 이야기, 솔로 앨범 『Layover』, 「이태원 클라쓰」·「그 해 우리는」 OST, 군 복무, 2026년 BTS까지."
 category: idols
 sticker: cat/party
+image: /photos/cc-star-v.webp
 pubDate: 2026-12-05T13:15:00Z
 words: ["saranghae", "choeae", "maknae"]
 sources:
