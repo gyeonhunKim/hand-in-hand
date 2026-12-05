@@ -1,6 +1,6 @@
 ---
 title: "BTS In the SOOP Reise: Die Drehorte in Gangwon besuchen (2-Tages-Plan ab Seoul)"
-description: "BTS In the SOOP, bewertet von einer Koreanerin bzw. einem Koreaner und dann zu einer echten Reise mit 1 Übernachtung und 2 Tagen gemacht: das Haus von Staffel 2 in Pyeongchang, das Seehaus von Staffel 1 in Chuncheon, die BTS-Bushaltestelle in Gangneung, mit KTX-Verbindungen, groben Kosten und Übernachtungstipps."
+description: "BTS In the SOOP, bewertet von einem Koreaner und dann zu einer echten Reise mit 1 Übernachtung und 2 Tagen gemacht: das Haus von Staffel 2 in Pyeongchang, das Seehaus von Staffel 1 in Chuncheon, die BTS-Bushaltestelle in Gangneung, mit KTX-Verbindungen, groben Kosten und Übernachtungstipps."
 category: travel
 series: idoltrip
 sticker: cat/suitcase
