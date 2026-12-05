@@ -5,8 +5,11 @@ category: idols
 sticker: cat/party
 image: /photos/cc-star-jisoo.webp
 pubDate: 2026-12-04T15:50:00Z
+updatedDate: 2026-12-05T09:50:00Z
 words: ["yeongidol", "saengil-cafe", "choeae"]
 sources:
+  - { title: "UPI: Jisoo and Zayn release 'Eyes Closed'", url: "https://www.upi.com/Entertainment_News/Music/2025/10/10/jisoo-zayn-eyes-closed-song-music-video/2181760100049/" }
+  - { title: "The Star: BLACKPINK to return with third EP 'Deadline' on Feb 27", url: "https://www.thestar.com.my/lifestyle/entertainment/2026/01/17/blackpink-to-return-with-third-ep-039deadline039-on-feb-27" }
   - { title: "Wikipedia: Jisoo", url: "https://en.wikipedia.org/wiki/Jisoo" }
   - { title: "Netflix Tudum: Boyfriend on Demand", url: "https://www.netflix.com/tudum/articles/boyfriend-on-demand-release-date-news" }
   - { title: "What's on Netflix: Boyfriend on Demand coming in March 2026", url: "https://www.whats-on-netflix.com/news/k-dramas/boyfriend-on-demand-starring-blackpinks-kim-ji-soo-is-coming-to-netflix-in-march-2026/" }
@@ -34,6 +37,13 @@ sources:
 |---|---|---|
 | 2023 | **ME** (싱글 앨범) | "꽃 (FLOWER)" |
 | 2025 | **AMORTAGE** (미니 앨범, 2월 14일) | "Earthquake" |
+| 2025 | **"Eyes Closed"** (ZAYN과 듀엣, 10월 10일) | 첫 공식 영어 싱글 |
+
+## 2025–2026 블랙핑크
+
+- **DEADLINE 월드투어:** 2025년 7월 시작, 2026년 1월 26일 홍콩 카이탁 스타디움에서 마무리.
+- **미니 3집 DEADLINE:** 2026년 2월 27일 발매, 2025년 싱글 "뛰어(JUMP)" 수록.
+- 멤버: 지수, 제니, 로제, 리사. 각자 솔로 활동도 함께해요.
 
 처음이라면 **"꽃"**부터 들어 보세요.
 

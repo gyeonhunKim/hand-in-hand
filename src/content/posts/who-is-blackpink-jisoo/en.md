@@ -1,12 +1,15 @@
 ---
-title: "Who Is BLACKPINK's Jisoo? Profile, Dramas, Solo Songs, Birthday 3 Jan"
+title: "Who Is BLACKPINK's Jisoo (Kim Ji-soo)? Profile, Birthday 3 Jan, Solo Songs, Dramas & BLACKPINK in 2026"
 description: "BLACKPINK's Jisoo (지수) explained by a Korean: profile, birthday (3 January), her solo songs Flower and Earthquake, her dramas Snowdrop, Newtopia and Netflix's Boyfriend on Demand, and her own label BLISSOO."
 category: idols
 sticker: cat/party
 image: /photos/cc-star-jisoo.webp
 pubDate: 2026-12-04T15:50:00Z
+updatedDate: 2026-12-05T09:50:00Z
 words: ["yeongidol", "saengil-cafe", "choeae"]
 sources:
+  - { title: "UPI: Jisoo and Zayn release 'Eyes Closed'", url: "https://www.upi.com/Entertainment_News/Music/2025/10/10/jisoo-zayn-eyes-closed-song-music-video/2181760100049/" }
+  - { title: "The Star: BLACKPINK to return with third EP 'Deadline' on Feb 27", url: "https://www.thestar.com.my/lifestyle/entertainment/2026/01/17/blackpink-to-return-with-third-ep-039deadline039-on-feb-27" }
   - { title: "Wikipedia: Jisoo", url: "https://en.wikipedia.org/wiki/Jisoo" }
   - { title: "Netflix Tudum: Boyfriend on Demand", url: "https://www.netflix.com/tudum/articles/boyfriend-on-demand-release-date-news" }
   - { title: "What's on Netflix: Boyfriend on Demand coming in March 2026", url: "https://www.whats-on-netflix.com/news/k-dramas/boyfriend-on-demand-starring-blackpinks-kim-ji-soo-is-coming-to-netflix-in-march-2026/" }
@@ -34,8 +37,23 @@ sources:
 |---|---|---|
 | 2023 | **ME** (single album) | "Flower" |
 | 2025 | **AMORTAGE** (mini album, 14 Feb) | "Earthquake" |
+| 2025 | **"Eyes Closed"** with ZAYN (10 Oct) | Her first official English-language single |
 
-New to her solo work? Start with **"Flower"**.
+New to her solo work? Start with **"Flower"**, then **"Earthquake"**; for something different, the English duet **"Eyes Closed"**.
+
+## BLACKPINK in 2025–2026
+
+Jisoo's solo and acting work runs alongside the group:
+
+- **DEADLINE World Tour:** BLACKPINK's stadium tour began in July 2025 and finished on 26 January 2026 at Kai Tak Stadium in Hong Kong.
+- **DEADLINE (EP):** their third mini album came out on **27 February 2026**, the group's first full release in years, including the 2025 single **"Jump"**.
+- **Members:** Jisoo, Jennie, Rosé and Lisa. Each also runs a solo career.
+
+| Korean | Meaning |
+|---|---|
+| 블랙핑크 (beullaekpingkeu) | BLACKPINK |
+| 블링크 (beullingkeu) | BLINK, the fandom |
+| 맏언니 (mad-eonni) | the oldest sister of the group, Jisoo's role |
 
 ## Her dramas and film
 
@@ -52,6 +70,7 @@ Koreans call idols who act seriously **연기돌** (yeongidol). [What yeongidol 
 
 - **지수야 생일 축하해!** (Jisu-ya saengil chukahae): Happy birthday, Jisoo! → [Happy birthday in Korean](/posts/how-to-say-happy-birthday-in-korean/)
 - **최애** (choeae): your favourite member → [What choeae means](/learn/choeae/)
-- More 👉 [all January idol birthdays](/posts/kpop-january-2027-guide/) · [birthday café guide](/posts/kpop-birthday-cafe-guide/)
+- **맏언니** (mad-eonni): the eldest "big sister" of a group → [What eonni means](/learn/eonni/)
+- More 👉 [K-pop fandom culture explained](/posts/top5-kpop-fandom-culture/) · [all January idol birthdays](/posts/kpop-january-2027-guide/) · [birthday café guide](/posts/kpop-birthday-cafe-guide/)
 
 Facts here come from official announcements and major outlets (see sources).
