@@ -1,12 +1,17 @@
 ---
 title: "K-pop Year-End Award Shows 2026–2027: Dates, Venues & How to Watch (AAA, SBS Gayo, Golden Disc)"
-description: "Every K-pop year-end show in one place: MMA and MAMA 2026 recap, AAA in Kaohsiung (5–6 Dec), SBS Gayo Daejeon at KINTEX (24–25 Dec), KBS and MBC year-end festivals, and the Golden Disc Awards in Hanoi (9–10 Jan 2027)."
+description: "Every K-pop year-end show in one place: MMA and MAMA 2026 daesang winners (BTS, IVE, CORTIS, aespa, ENHYPEN), AAA in Kaohsiung (5–6 Dec), SBS Gayo Daejeon at KINTEX (24–25 Dec), KBS and MBC year-end festivals, and the Golden Disc Awards in Hanoi (9–10 Jan 2027)."
 category: music
 sticker: cat/party
 thumb: "연말 시상식 · 가요대전"
 pubDate: 2026-12-03T01:00:00Z
+updatedDate: 2026-12-05T10:00:00Z
 image: /photos/art-music-stage.webp
 sources:
+  - { title: "Bandwagon: BTS win 6 while IVE, CORTIS & aespa take top honours at MMA2026", url: "https://www.bandwagon.asia/articles/bts-domin-6-awards-as-ive-cortis-aespa-take-top-honours-at-melon-music-awards-2026" }
+  - { title: "Korea Times: BTS, aespa take grand prizes on MMA2026 opening night", url: "https://www.koreatimes.co.kr/path/A2026111509360001385" }
+  - { title: "Herald Corp: 2026 MAMA AWARDS winners", url: "https://biz.heraldcorp.com/article/10944843" }
+  - { title: "Bandwagon: BTS win 5 at 2026 MAMA Awards", url: "https://www.bandwagon.asia/articles/bts-win-5-at-2026-mama-awards-cortis-enhypen-ive-take-honours-bigbang-cl-revisit-the-hits" }
   - { title: "Soompi: Guide to 2026 year-end shows and upcoming awards shows", url: "https://www.soompi.com/article/1882479wpp/guide-to-2026-year-end-shows-and-upcoming-awards-shows-schedules-lineups-nominees-and-more" }
   - { title: "Soompi: 2026 MAMA AWARDS announces dates and venue", url: "https://www.soompi.com/article/1828870wpp/2026-mama-awards-announces-dates-and-venue" }
   - { title: "Seoul Economic Daily: MMA2026 held over two days for the first time", url: "https://en.sedaily.com/culture/2026/06/09/mma2026-goes-two-days-for-first-time-connecting-k-pop-fans" }
@@ -41,6 +46,31 @@ Dates come from the organisers' announcements via the outlets in the sources. Ch
 - **MMA2026** ran over **two days for the first time**, with I.O.I reunited on day one (Sports Kyunghyang).
 - **SBS Gayo Daejeon** turns 30 this year and runs over **two nights at Christmas** for the first time at KINTEX (Sports Kyunghyang).
 - **Golden Disc Awards** goes to **Vietnam for the first time** (Korea JoongAng Daily).
+
+## 2026 grand prize (daesang) winners
+
+**MMA2026** (Melon Music Awards, 14–15 Nov, Gocheok Sky Dome)
+
+| Daesang | Winner |
+|---|---|
+| Artist of the Year | **BTS** |
+| Album of the Year | **BTS**, *ARIRANG* |
+| Song of the Year | **IVE**, "BANG BANG" |
+| Record of the Year | **CORTIS** |
+| Global-K Artist of the Year (new in 2026) | **aespa** |
+
+BTS won six awards in total, without attending, because of their world tour. Other winners included **ATEEZ** (Best Performance Male, Hot Trend) and **Lim Young-woong** (Best Solo Male).
+
+**2026 MAMA AWARDS** (20–21 Nov, Kyocera Dome Osaka)
+
+| Daesang | Winner |
+|---|---|
+| Artist of the Year | **BTS** |
+| Album of the Year | **BTS**, *ARIRANG* |
+| Song of the Year | **CORTIS**, "REDRED" |
+| Fans' Choice of the Year | **ENHYPEN** |
+
+**BIGBANG** received Music Visionary of the Year, and **IVE** won Best Female Group. Full lists are on the organisers' sites.
 
 ## How to watch
 

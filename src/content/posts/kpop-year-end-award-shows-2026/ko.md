@@ -5,8 +5,13 @@ category: music
 sticker: cat/party
 thumb: "연말 시상식 · 가요대전"
 pubDate: 2026-12-03T01:00:00Z
+updatedDate: 2026-12-05T10:00:00Z
 image: /photos/art-music-stage.webp
 sources:
+  - { title: "Bandwagon: BTS win 6 while IVE, CORTIS & aespa take top honours at MMA2026", url: "https://www.bandwagon.asia/articles/bts-domin-6-awards-as-ive-cortis-aespa-take-top-honours-at-melon-music-awards-2026" }
+  - { title: "Korea Times: BTS, aespa take grand prizes on MMA2026 opening night", url: "https://www.koreatimes.co.kr/path/A2026111509360001385" }
+  - { title: "Herald Corp: 2026 MAMA AWARDS winners", url: "https://biz.heraldcorp.com/article/10944843" }
+  - { title: "Bandwagon: BTS win 5 at 2026 MAMA Awards", url: "https://www.bandwagon.asia/articles/bts-win-5-at-2026-mama-awards-cortis-enhypen-ive-take-honours-bigbang-cl-revisit-the-hits" }
   - { title: "Soompi: 2026 연말 무대·시상식 가이드", url: "https://www.soompi.com/article/1882479wpp/guide-to-2026-year-end-shows-and-upcoming-awards-shows-schedules-lineups-nominees-and-more" }
   - { title: "Soompi: 2026 MAMA 일정·장소 발표", url: "https://www.soompi.com/article/1828870wpp/2026-mama-awards-announces-dates-and-venue" }
   - { title: "서울경제: MMA2026 첫 이틀 개최", url: "https://en.sedaily.com/culture/2026/06/09/mma2026-goes-two-days-for-first-time-connecting-k-pop-fans" }
@@ -41,6 +46,31 @@ sources:
 - **MMA2026**은 **처음으로 이틀** 개최, 첫날 I.O.I 재결합 무대(스포츠경향).
 - **SBS 가요대전**은 30주년, 킨텍스에서 **크리스마스 이틀** 개최는 처음(스포츠경향).
 - **골든디스크**는 **베트남 첫 개최**(코리아중앙데일리).
+
+## 2026 대상 수상자
+
+**MMA2026** (멜론뮤직어워드, 11월 14–15일, 고척스카이돔)
+
+| 대상 | 수상 |
+|---|---|
+| 올해의 아티스트 | **BTS** |
+| 올해의 앨범 | **BTS**, *ARIRANG* |
+| 올해의 노래 | **아이브**, "BANG BANG" |
+| 올해의 레코드 | **CORTIS** |
+| 글로벌 K 아티스트 (2026 신설) | **에스파** |
+
+BTS는 월드투어 중이라 불참했지만 총 6관왕. **에이티즈**(베스트 퍼포먼스 남자, 핫트렌드), **임영웅**(베스트 솔로 남자)도 수상했어요.
+
+**2026 MAMA AWARDS** (11월 20–21일, 오사카 교세라돔)
+
+| 대상 | 수상 |
+|---|---|
+| 올해의 가수 | **BTS** |
+| 올해의 앨범 | **BTS**, *ARIRANG* |
+| 올해의 노래 | **CORTIS**, "REDRED" |
+| 팬스 초이스 오브 더 이어 | **엔하이픈** |
+
+**빅뱅**은 뮤직 비저너리 오브 더 이어, **아이브**는 베스트 여자 그룹을 받았어요.
 
 ## 보는 법
 
