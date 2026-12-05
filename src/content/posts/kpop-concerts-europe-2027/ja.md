@@ -5,7 +5,7 @@ category: idols
 sticker: tower
 image: /photos/art-tickets-blue.webp
 pubDate: 2026-11-30T20:30:00Z
-updatedDate: 2026-12-04T09:45:00Z
+updatedDate: 2026-12-05T19:30:00Z
 words: ["tiketing", "ttechang", "eungwonbong"]
 sources:
   - { title: "Korea Times: ATEEZ announces 2027 world tour ZERO TO ALL (Oct 2026)", url: "https://www.koreatimes.co.kr/entertainment/k-pop/20261012/ateez-announces-2027-world-tour-sets-january-kickoff-in-incheon" }
@@ -36,6 +36,16 @@ sources:
 | 3月31日〜4月17日 | **ATEEZ** | ロンドン、リヨン、ベルリン、クラクフ、アムステルダム、ケルン、アントワープ |
 | 6月 | **TXT** | マンチェスター、ミラノ、パリ、アムステルダム、アントワープ、ケルン（報道） |
 | 9〜10月 | **KPop Demon Hunters** | チューリッヒ → ヨーロッパ各地 → イギリス（グラスゴー、バーミンガム、マンチェスター、ロンドン） |
+
+## 新発表：ENHYPEN・BABYMONSTER・Stray Kids（2026年12月5日更新）
+
+12月の更新で、ヨーロッパ公演が確定した3組を追加しました（Pollstar、NME、Soompi、Ticketmaster、Forbes）。
+
+- **ENHYPEN「BLOOD SAGA」**：ミラノ（2/24, Unipol Dome）、パリ（2/27, Paris La Défense Arena）、アムステルダム（3/2, Ziggo Dome）、ベルリン（3/5, Uber Arena）、ロンドン（3/9, The O2）。一般販売は2026年4月24日に開始済み。
+- **BABYMONSTER「CHOOM」**：ロンドン（3/31, OVO Arena Wembley）、ブリュッセル（4/2, Forest National）、アムステルダム（4/4, AFAS Live）。12月3日発表、TicketNewsによると一般販売は12月9日 現地15時から。
+- **Stray Kids「RUN IT」スタジアムツアー**：パリ（7/9）、ロンドン（7/13, Tottenham Hotspur Stadium）、ミュンヘン（7/17, Allianz Arena）、ウィーン（7/21, Ernst-Happel-Stadion）、バルセロナ（7/24）、アーネム（7/27, GelreDome）、ミラノ（7/31, San Siro）。ツアー発表時の案内どおり、リノは兵役のため不参加です。
+
+最新の詳しい表は[英語版](/posts/kpop-concerts-europe-2027/)にもあります。購入前に必ず公式ページを確認してください。
 
 ## aespa: SYNK : COMPLÆXITY（2027年1〜2月）
 
@@ -91,8 +101,7 @@ BTSの**ARIRANGワールドツアー**は**2026年夏**にヨーロッパ（マ�
 
 ## ヨーロッパ日程待ち
 
-- **BABYMONSTER:** **CHOOMワールドツアー**は2027年1月までアジアとオーストラリアで続き、YGはヨーロッパとアメリカ大陸は後日発表としています。👉 [BABYMONSTERってどんなグループ？](/ja/posts/who-are-babymonster/)
-- **ENHYPEN:** ファンのリストには2027年初めのミラノとパリが挙がっていますが、公式確認はまだ見ていません。
+- **BABYMONSTER・ENHYPEN:** ヨーロッパ日程が確定しました。上の「新発表」を見てください。
 
 ## 国別
 

@@ -5,7 +5,7 @@ category: idols
 sticker: tower
 image: /photos/art-tickets-blue.webp
 pubDate: 2026-11-30T20:30:00Z
-updatedDate: 2026-12-04T09:45:00Z
+updatedDate: 2026-12-05T19:30:00Z
 words: ["tiketing", "ttechang", "eungwonbong"]
 sources:
   - { title: "Korea Times: ATEEZ announces 2027 world tour ZERO TO ALL (Oct 2026)", url: "https://www.koreatimes.co.kr/entertainment/k-pop/20261012/ateez-announces-2027-world-tour-sets-january-kickoff-in-incheon" }
@@ -37,6 +37,16 @@ Európában K-pop rajongónak lenni régen azt jelentette, hogy évekig kellett 
 | márc. 31. – ápr. 17. | **ATEEZ** | London, Lyon, Berlin, Krakkó, Amszterdam, Köln, Antwerpen |
 | június | **TXT** | Manchester, Milánó, Párizs, Amszterdam, Antwerpen, Köln (nem hivatalos információ) |
 | szept. – okt. | **KPop Demon Hunters** | Zürich → egész Európa → Egyesült Királyság (Glasgow, Birmingham, Manchester, London) |
+
+## Új: ENHYPEN, BABYMONSTER, Stray Kids (frissítve: 2026. december 5.)
+
+Három új, hivatalos európai turné (Pollstar, NME, Soompi, Ticketmaster, Forbes).
+
+- **ENHYPEN „BLOOD SAGA”**: Milánó (02.24., Unipol Dome), Párizs (02.27., Paris La Défense Arena), Amszterdam (03.02., Ziggo Dome), Berlin (03.05., Uber Arena), London (03.09., The O2). Az általános jegyértékesítés 2026. április 24-én indult.
+- **BABYMONSTER „CHOOM”**: London (03.31., OVO Arena Wembley), Brüsszel (04.02., Forest National), Amszterdam (04.04., AFAS Live). December 3-án jelentették be; a TicketNews szerint az általános jegyeladás december 9-én 15:00-kor (helyi idő) indul.
+- **Stray Kids „RUN IT”** stadionturné: Párizs (07.09.), London (07.13., Tottenham Hotspur Stadium), München (07.17., Allianz Arena), **Bécs (07.21., Ernst-Happel-Stadion)**, Barcelona (07.24.), Arnhem (07.27., GelreDome), Milánó (07.31., San Siro). A turné bejelentése szerint Lee Know katonai szolgálata miatt nem vesz részt. Budapestről Bécs vonattal kb. 2,5–3 óra.
+
+A legfrissebb részletes táblázat az [angol változatban](/posts/kpop-concerts-europe-2027/) van. Vásárlás előtt mindig nézd meg a hivatalos oldalt.
 
 ## aespa: SYNK : COMPLÆXITY (2027. január–február)
 
@@ -92,8 +102,7 @@ A BTS **ARIRANG világturnéja** **2026 nyarán** érintette Európát (Madrid, 
 
 ## Európai dátumokra várva
 
-- **BABYMONSTER:** a **CHOOM World Tour** Ázsián és Ausztrálián keresztül 2027 januárjáig tart; a YG azt mondta, Európát és Amerikát később jelentik be. 👉 [Kik a BABYMONSTER?](/hu/posts/who-are-babymonster/)
-- **ENHYPEN:** rajongói listákon szerepel Milánó és Párizs 2027 elejére, de hivatalos megerősítést még nem láttunk.
+- **BABYMONSTER és ENHYPEN:** az európai dátumok már hivatalosak, lásd fent az „Új” részt.
 
 ## Országok szerint
 

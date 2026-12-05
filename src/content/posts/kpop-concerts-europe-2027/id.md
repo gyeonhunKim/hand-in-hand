@@ -5,7 +5,7 @@ category: idols
 sticker: tower
 image: /photos/art-tickets-blue.webp
 pubDate: 2026-11-30T20:30:00Z
-updatedDate: 2026-12-04T09:45:00Z
+updatedDate: 2026-12-05T19:30:00Z
 words: ["tiketing", "ttechang", "eungwonbong"]
 sources:
   - { title: "Korea Times: ATEEZ announces 2027 world tour ZERO TO ALL (Oct 2026)", url: "https://www.koreatimes.co.kr/entertainment/k-pop/20261012/ateez-announces-2027-world-tour-sets-january-kickoff-in-incheon" }
@@ -37,6 +37,16 @@ Dulu, jadi penggemar K-pop di Eropa berarti menunggu bertahun-tahun untuk satu t
 | 31 Mar – 17 Apr | **ATEEZ** | London, Lyon, Berlin, Krakow, Amsterdam, Cologne, Antwerp |
 | Juni | **TXT** | Manchester, Milan, Paris, Amsterdam, Antwerp, Cologne (kabar sementara) |
 | Sept – Okt | **KPop Demon Hunters** | Zurich → seluruh Eropa → Inggris (Glasgow, Birmingham, Manchester, London) |
+
+## Baru: ENHYPEN, BABYMONSTER, Stray Kids (update 5 Desember 2026)
+
+Tiga tur Eropa yang sudah resmi kami tambahkan bulan ini (Pollstar, NME, Soompi, Ticketmaster, Forbes).
+
+- **ENHYPEN "BLOOD SAGA"**: Milan (24/2, Unipol Dome), Paris (27/2, Paris La Défense Arena), Amsterdam (2/3, Ziggo Dome), Berlin (5/3, Uber Arena), London (9/3, The O2). Penjualan umum sudah dibuka 24 April 2026.
+- **BABYMONSTER "CHOOM"**: London (31/3, OVO Arena Wembley), Brussel (2/4, Forest National), Amsterdam (4/4, AFAS Live). Diumumkan 3 Desember; menurut TicketNews penjualan umum mulai 9 Desember pukul 15.00 waktu setempat.
+- **Stray Kids "RUN IT"** (tur stadion): Paris (9/7), London (13/7, Tottenham Hotspur Stadium), München (17/7, Allianz Arena), Wina (21/7, Ernst-Happel-Stadion), Barcelona (24/7), Arnhem (27/7, GelreDome), Milan (31/7, San Siro). Sesuai pengumuman tur, Lee Know tidak ikut karena wajib militer.
+
+Tabel lengkap terbaru ada di [versi bahasa Inggris](/posts/kpop-concerts-europe-2027/). Selalu cek halaman resmi sebelum membeli.
 
 ## aespa: SYNK : COMPLÆXITY (Januari–Februari 2027)
 
@@ -92,8 +102,7 @@ Ya, film animasi hit Netflix itu akan berkeliling, dengan lagu-lagunya dibawakan
 
 ## Masih menunggu tanggal Eropa
 
-- **BABYMONSTER:** **CHOOM World Tour** berjalan di Asia dan Australia sampai Januari 2027; YG menyatakan Eropa dan Amerika akan diumumkan nanti. 👉 [Siapa itu BABYMONSTER?](/id/posts/who-are-babymonster/)
-- **ENHYPEN:** daftar dari fans menyebut Milan dan Paris di awal 2027, tetapi kami belum melihat konfirmasi resmi.
+- **BABYMONSTER dan ENHYPEN:** jadwal Eropa sudah resmi, lihat bagian "Baru" di atas.
 
 ## Per negara
 

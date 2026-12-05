@@ -5,7 +5,7 @@ category: idols
 sticker: tower
 image: /photos/art-tickets-blue.webp
 pubDate: 2026-11-30T20:30:00Z
-updatedDate: 2026-12-04T09:45:00Z
+updatedDate: 2026-12-05T19:30:00Z
 words: ["tiketing", "ttechang", "eungwonbong"]
 sources:
   - { title: "Korea Times: ATEEZ announces 2027 world tour ZERO TO ALL (Oct 2026)", url: "https://www.koreatimes.co.kr/entertainment/k-pop/20261012/ateez-announces-2027-world-tour-sets-january-kickoff-in-incheon" }
@@ -37,6 +37,16 @@ Als K-Pop-Fan in Europa musste man früher oft jahrelang auf eine Tour warten. D
 | 31. Mär – 17. Apr | **ATEEZ** | London, Lyon, Berlin, Krakau, Amsterdam, Köln, Antwerpen |
 | Juni | **TXT** | Manchester, Mailand, Paris, Amsterdam, Antwerpen, Köln (gemeldet) |
 | Sept – Okt | **KPop Demon Hunters** | Zürich → quer durch Europa → UK (Glasgow, Birmingham, Manchester, London) |
+
+## Neu: ENHYPEN, BABYMONSTER, Stray Kids (Stand: 5. Dezember 2026)
+
+Drei neue, offiziell bestätigte Europatourneen (Pollstar, NME, Soompi, Ticketmaster, Forbes).
+
+- **ENHYPEN „BLOOD SAGA“**: Mailand (24.2., Unipol Dome), Paris (27.2., Paris La Défense Arena), Amsterdam (2.3., Ziggo Dome), Berlin (5.3., Uber Arena), London (9.3., The O2). Der allgemeine Vorverkauf lief ab dem 24. April 2026; für Berlin wurden 75–180 € plus Gebühren genannt (visitBerlin).
+- **BABYMONSTER „CHOOM“**: London (31.3., OVO Arena Wembley), Brüssel (2.4., Forest National), Amsterdam (4.4., AFAS Live). Angekündigt am 3. Dezember; laut TicketNews startet der allgemeine Verkauf am 9. Dezember um 15 Uhr Ortszeit.
+- **Stray Kids „RUN IT“** Stadiontour: Paris (9.7.), London (13.7., Tottenham Hotspur Stadium), **München (17.7., Allianz Arena)**, Wien (21.7., Ernst-Happel-Stadion), Barcelona (24.7.), Arnhem (27.7., GelreDome), Mailand (31.7., San Siro). Wie bei der Ankündigung mitgeteilt, ist Lee Know wegen seines Militärdienstes nicht dabei.
+
+Die ausführlichste, aktuellste Tabelle steht in der [englischen Version](/posts/kpop-concerts-europe-2027/). Vor dem Kauf immer die offizielle Seite prüfen.
 
 ## aespa: SYNK : COMPLÆXITY (Januar–Februar 2027)
 
@@ -92,8 +102,7 @@ BTS' **ARIRANG-Welttournee** war im **Sommer 2026** in Europa (Madrid, Brüssel,
 
 ## Warten auf Europa-Termine
 
-- **BABYMONSTER:** Die **CHOOM World Tour** läuft bis Januar 2027 durch Asien und Australien; YG hat gesagt, dass Europa und Amerika später bekannt gegeben werden. 👉 [Wer sind BABYMONSTER?](/de/posts/who-are-babymonster/)
-- **ENHYPEN:** In Fan-Listen tauchen Mailand und Paris für Anfang 2027 auf, aber eine offizielle Bestätigung haben wir noch nicht gesehen.
+- **BABYMONSTER und ENHYPEN:** Die Europatermine sind jetzt offiziell, siehe „Neu“ oben.
 
 ## Nach Land
 

@@ -232,6 +232,17 @@
    "post": "kpop-concerts-seoul-2027-schedule"
   },
   {
+   "artist": "ENHYPEN",
+   "tour": "BLOOD SAGA",
+   "start": "2027-02-24",
+   "end": "2027-02-24",
+   "city": "Milan",
+   "country": "IT",
+   "venue": "Unipol Dome",
+   "source": "https://news.pollstar.com/2026/04/14/enhypen-announces-2026-2027-blood-saga-world-tour-dates/",
+   "post": "kpop-concerts-europe-2027"
+  },
+  {
    "artist": "TAEYEON",
    "tour": "F.L.Y.",
    "start": "2027-02-27",
@@ -240,6 +251,50 @@
    "country": "TH",
    "source": "https://www.koreajoongangdaily.com/entertainment/girls-generations-taeyeon-to-kick-off-asia-tour-with-seoul-concerts-in-january/12979157",
    "post": "kpop-concerts-southeast-asia-2027"
+  },
+  {
+   "artist": "ENHYPEN",
+   "tour": "BLOOD SAGA",
+   "start": "2027-02-27",
+   "end": "2027-02-27",
+   "city": "Paris",
+   "country": "FR",
+   "venue": "Paris La Défense Arena",
+   "source": "https://news.pollstar.com/2026/04/14/enhypen-announces-2026-2027-blood-saga-world-tour-dates/",
+   "post": "kpop-concerts-europe-2027"
+  },
+  {
+   "artist": "ENHYPEN",
+   "tour": "BLOOD SAGA",
+   "start": "2027-03-02",
+   "end": "2027-03-02",
+   "city": "Amsterdam",
+   "country": "NL",
+   "venue": "Ziggo Dome",
+   "source": "https://news.pollstar.com/2026/04/14/enhypen-announces-2026-2027-blood-saga-world-tour-dates/",
+   "post": "kpop-concerts-europe-2027"
+  },
+  {
+   "artist": "ENHYPEN",
+   "tour": "BLOOD SAGA",
+   "start": "2027-03-05",
+   "end": "2027-03-05",
+   "city": "Berlin",
+   "country": "DE",
+   "venue": "Uber Arena",
+   "source": "https://www.visitberlin.de/en/event/enhypen",
+   "post": "kpop-concerts-europe-2027"
+  },
+  {
+   "artist": "ENHYPEN",
+   "tour": "BLOOD SAGA",
+   "start": "2027-03-09",
+   "end": "2027-03-09",
+   "city": "London",
+   "country": "GB",
+   "venue": "The O2",
+   "source": "https://aegeurope.com/press-centre/enhypen-world-tour-blood-saga-is-headed-to-the-o2/",
+   "post": "kpop-concerts-europe-2027"
   },
   {
    "artist": "BTS",
@@ -295,6 +350,28 @@
    "post": "kpop-concerts-europe-2027"
   },
   {
+   "artist": "BABYMONSTER",
+   "tour": "CHOOM",
+   "start": "2027-03-31",
+   "end": "2027-03-31",
+   "city": "London",
+   "country": "GB",
+   "venue": "OVO Arena Wembley",
+   "source": "https://www.soompi.com/article/1893172wpp/babymonster-announces-new-2027-tour-stops-and-encore-concerts-for-choom",
+   "post": "kpop-concerts-europe-2027"
+  },
+  {
+   "artist": "BABYMONSTER",
+   "tour": "CHOOM",
+   "start": "2027-04-02",
+   "end": "2027-04-02",
+   "city": "Brussels",
+   "country": "BE",
+   "venue": "Forest National",
+   "source": "https://www.soompi.com/article/1893172wpp/babymonster-announces-new-2027-tour-stops-and-encore-concerts-for-choom",
+   "post": "kpop-concerts-europe-2027"
+  },
+  {
    "artist": "ATEEZ",
    "tour": "ZERO TO ALL",
    "start": "2027-04-04",
@@ -302,6 +379,17 @@
    "city": "Lyon",
    "country": "FR",
    "source": "https://www.koreatimes.co.kr/entertainment/k-pop/20261012/ateez-announces-2027-world-tour-sets-january-kickoff-in-incheon",
+   "post": "kpop-concerts-europe-2027"
+  },
+  {
+   "artist": "BABYMONSTER",
+   "tour": "CHOOM",
+   "start": "2027-04-04",
+   "end": "2027-04-04",
+   "city": "Amsterdam",
+   "country": "NL",
+   "venue": "AFAS Live",
+   "source": "https://www.soompi.com/article/1893172wpp/babymonster-announces-new-2027-tour-stops-and-encore-concerts-for-choom",
    "post": "kpop-concerts-europe-2027"
   },
   {
@@ -451,6 +539,39 @@
    "post": "kpop-concerts-usa-2027"
   },
   {
+   "artist": "Stray Kids",
+   "tour": "RUN IT",
+   "start": "2027-07-09",
+   "end": "2027-07-09",
+   "city": "Paris",
+   "country": "FR",
+   "venue": "Paris La Défense Arena",
+   "source": "https://www.ticketnews.com/2026/11/stray-kids-2027-world-tour-dates-tickets/",
+   "post": "kpop-concerts-europe-2027"
+  },
+  {
+   "artist": "Stray Kids",
+   "tour": "RUN IT",
+   "start": "2027-07-13",
+   "end": "2027-07-13",
+   "city": "London",
+   "country": "GB",
+   "venue": "Tottenham Hotspur Stadium",
+   "source": "https://www.ticketnews.com/2026/11/stray-kids-2027-world-tour-dates-tickets/",
+   "post": "kpop-concerts-europe-2027"
+  },
+  {
+   "artist": "Stray Kids",
+   "tour": "RUN IT",
+   "start": "2027-07-17",
+   "end": "2027-07-17",
+   "city": "Munich",
+   "country": "DE",
+   "venue": "Allianz Arena",
+   "source": "https://www.ticketnews.com/2026/11/stray-kids-2027-world-tour-dates-tickets/",
+   "post": "kpop-concerts-europe-2027"
+  },
+  {
    "artist": "KPop Demon Hunters",
    "tour": "Golden World Tour",
    "start": "2027-07-20",
@@ -460,6 +581,50 @@
    "venue": "American Airlines Center",
    "source": "https://variety.com/2026/music/news/kpop-demon-hunters-golden-world-tour-2027-arena-dates-1236946944/",
    "post": "kpop-concerts-usa-2027"
+  },
+  {
+   "artist": "Stray Kids",
+   "tour": "RUN IT",
+   "start": "2027-07-21",
+   "end": "2027-07-21",
+   "city": "Vienna",
+   "country": "AT",
+   "venue": "Ernst-Happel-Stadion",
+   "source": "https://www.ticketnews.com/2026/11/stray-kids-2027-world-tour-dates-tickets/",
+   "post": "kpop-concerts-europe-2027"
+  },
+  {
+   "artist": "Stray Kids",
+   "tour": "RUN IT",
+   "start": "2027-07-24",
+   "end": "2027-07-24",
+   "city": "Barcelona",
+   "country": "ES",
+   "venue": "Estadi Olímpic Lluís Companys",
+   "source": "https://www.ticketnews.com/2026/11/stray-kids-2027-world-tour-dates-tickets/",
+   "post": "kpop-concerts-europe-2027"
+  },
+  {
+   "artist": "Stray Kids",
+   "tour": "RUN IT",
+   "start": "2027-07-27",
+   "end": "2027-07-27",
+   "city": "Arnhem",
+   "country": "NL",
+   "venue": "GelreDome",
+   "source": "https://www.ticketnews.com/2026/11/stray-kids-2027-world-tour-dates-tickets/",
+   "post": "kpop-concerts-europe-2027"
+  },
+  {
+   "artist": "Stray Kids",
+   "tour": "RUN IT",
+   "start": "2027-07-31",
+   "end": "2027-07-31",
+   "city": "Milan",
+   "country": "IT",
+   "venue": "San Siro",
+   "source": "https://www.ticketnews.com/2026/11/stray-kids-2027-world-tour-dates-tickets/",
+   "post": "kpop-concerts-europe-2027"
   },
   {
    "artist": "KPop Demon Hunters",

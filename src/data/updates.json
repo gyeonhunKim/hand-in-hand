@@ -1,6 +1,9 @@
 {
  "_note": "Reader-facing site updates (newest first). Shown in the footer (latest one) and on /updates/. en + ko required; other languages optional (fall back to en). link = path without language prefix.",
  "items": [
+  {"date": "2026-12-05", "link": "posts/kpop-concerts-europe-2027/",
+   "en": "K-pop concerts in Europe 2027 updated: Stray Kids stadium tour, ENHYPEN and BABYMONSTER dates, venues and how to get there.",
+   "ko": "2027 유럽 K-pop 콘서트 업데이트: 스트레이 키즈 스타디움 투어, 엔하이픈·베이비몬스터 일정, 공연장 가는 법까지."},
   {"date": "2026-12-05", "link": "",
    "en": "Over 180 guides now have a photo or illustration in the middle of the article.",
    "ko": "180개가 넘는 글 본문 중간에 사진이나 일러스트를 넣었어요."},
