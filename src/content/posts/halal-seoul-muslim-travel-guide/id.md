@@ -5,6 +5,7 @@ category: travel
 sticker: bibimbap
 thumb: "할랄 · 서울"
 pubDate: 2026-12-05T09:00:00Z
+updatedDate: 2026-12-05T10:00:00Z
 words: ["chingu", "daebak"]
 translate: false
 sources:
@@ -19,6 +20,13 @@ sources:
 Korea bukan negara Muslim, jadi wajar kalau kamu khawatir soal **makanan halal** dan **tempat salat**. Tapi kabar baiknya: Seoul makin ramah Muslim, apalagi untuk wisatawan dari Indonesia dan Malaysia. 🕌🇮🇩
 
 Di panduan ini, aku sebagai orang Korea merangkum **cara mencari makanan halal, di mana bisa salat, makanan Korea apa yang perlu dihindari**, dan tips khusus kalau kamu datang untuk **nonton konser K-pop**.
+
+<div class="localtip">
+
+**Sedikit cerita dari aku:** aku pernah tinggal di Indonesia sekitar **satu tahun**, di daerah **Cikarang**. Waktu itu tahun 2021, saat **BTS Meal** dengan kemasan ungu keluar di McDonald's, dan aku bisa merasakan sendiri betapa besarnya cinta orang Indonesia pada K-pop. Yang paling aku ingat: orang Indonesia sangat **ramah dan baik kepada orang Korea**. Sampai sekarang aku selalu punya perasaan hangat setiap kali ingat Indonesia. Karena itu aku ingin membalasnya dengan panduan yang benar-benar berguna. Terima kasih! 🇮🇩🇰🇷
+
+</div>
+
 
 > Jadwal konser: [Jadwal konser K-pop 2026–2027 di Jakarta & Asia Tenggara](/id/posts/kpop-concerts-southeast-asia-2027/) dan [kalender konser K-pop sedunia](/id/concerts/).
 

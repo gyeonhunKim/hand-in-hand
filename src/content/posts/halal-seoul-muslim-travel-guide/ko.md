@@ -5,6 +5,7 @@ category: travel
 sticker: bibimbap
 thumb: "할랄 · 서울"
 pubDate: 2026-12-05T09:00:00Z
+updatedDate: 2026-12-05T10:00:00Z
 words: ["chingu", "daebak"]
 translate: false
 sources:
@@ -15,6 +16,12 @@ sources:
 ---
 
 K-pop 덕분에 인도네시아·말레이시아에서 서울로 오는 팬이 정말 많아요. 이 글은 **무슬림 여행자**를 위한 가이드예요. 인도네시아어판이 가장 자세해요 (언어 메뉴에서 Bahasa Indonesia). 🕌
+
+<div class="localtip">
+
+**개인적인 이야기:** 저는 인도네시아 **찌카랑**에서 **1년 정도** 살았어요. 맥도날드에서 보라색 **BTS 세트**가 나왔던 2021년이었는데, K-pop 인기가 정말 대단했어요. 무엇보다 인도네시아 사람들이 **한국인에게 정말 친절해서**, 지금도 인도네시아를 떠올리면 늘 좋은 감정이 남아 있어요. 그래서 이 가이드는 특히 정성껏 썼어요.
+
+</div>
 
 ## 핵심 정리
 

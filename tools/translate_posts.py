@@ -79,6 +79,7 @@ def todo(langs, refresh=()):
         prio = PRIORITY.get(field(fm, 'category') or '', 5)
         for lang in langs:
             f = en.parent / f'{lang}.md'
+            if f.exists() and field(split(f.read_text())[0], 'handEdited') == 'true': continue  # hand-written additions: never overwrite
             if f.exists() and slug not in refresh:
                 old = field(split(f.read_text())[0], 'srcHash')
                 if old is None or old == src_hash(slug): continue

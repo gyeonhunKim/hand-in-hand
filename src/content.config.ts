@@ -27,7 +27,8 @@ const titles = defineCollection({
     updatedDate: z.coerce.date().optional(),
     draft: z.boolean().default(false),
     translate: z.boolean().default(true),     // false: country-targeted post, no machine translation into other languages
-    srcHash: z.string().optional(),            // set on machine translations: hash of the English source they were made from
+    srcHash: z.string().optional(),
+    handEdited: z.boolean().optional(),            // set on machine translations: hash of the English source they were made from
   }),
 });
 

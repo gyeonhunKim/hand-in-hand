@@ -4,6 +4,7 @@ description: "Konser K-pop apa saja yang akan datang ke Asia Tenggara musim ding
 category: idols
 sticker: tower
 pubDate: 2026-12-03T12:20:00Z
+updatedDate: 2026-12-05T10:00:00Z
 words: ["tiketing", "ttechang", "eungwonbong"]
 sources:
   - { title: "Ticketmaster: BTS reveal venues for Asia and Australia legs of ARIRANG", url: "https://discover.ticketmaster.com.au/music/bts-reveal-venues-and-on-sale-details-for-asia-and-australia-legs-of-bts-world-tour-arirang-21726" }
@@ -13,8 +14,16 @@ sources:
   - { title: "The Kallang: 2027 ENHYPEN World Tour Blood Saga in Singapore", url: "https://www.thekallang.com.sg/en/things-to-do/events/2027-enhypen-world-tour-blood-saga-in-singapore.html" }
   - { title: "Sports Kyunghyang: TXT sells out Macau and confirms more Asia dates", url: "https://sports.khan.co.kr/en/article/202609231224007" }
   - { title: "Korea JoongAng Daily: Taeyeon announces 2027 Seoul concert and Asia tour", url: "https://www.koreajoongangdaily.com/entertainment/girls-generations-taeyeon-to-kick-off-asia-tour-with-seoul-concerts-in-january/12979157" }
+handEdited: true
 ---
 Asia Tenggara adalah salah satu kawasan tur terbesar bagi K-pop, dan musim dingin ini jadwalnya padat banget. Berikut yang sudah terkonfirmasi per **3 Desember 2026**, kota demi kota. 🌏
+
+<div class="localtip">
+
+**Sedikit cerita dari aku:** aku pernah tinggal di Indonesia sekitar **satu tahun**, di daerah **Cikarang**. Waktu itu tahun 2021, saat **BTS Meal** dengan kemasan ungu keluar di McDonald's, dan aku bisa merasakan sendiri betapa besarnya cinta orang Indonesia pada K-pop. Yang paling aku ingat: orang Indonesia sangat **ramah dan baik kepada orang Korea**. Sampai sekarang aku selalu punya perasaan hangat setiap kali ingat Indonesia. Semoga jadwal ini membantu kamu bertemu idola kesayanganmu. Terima kasih! 🇮🇩🇰🇷
+
+</div>
+
 
 > Tanggal berasal dari penyelenggara, venue, dan media besar. Venue dan tanggal tambahan bisa berubah, jadi selalu cek **halaman tiket resmi** dan beli hanya dari penjual resmi.
 

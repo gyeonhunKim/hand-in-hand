@@ -5,6 +5,7 @@ category: travel
 sticker: bibimbap
 thumb: "할랄 · 서울"
 pubDate: 2026-12-05T09:00:00Z
+updatedDate: 2026-12-05T10:00:00Z
 words: ["chingu", "daebak"]
 translate: false
 sources:
@@ -17,6 +18,12 @@ sources:
 ---
 
 Korea isn't a Muslim country, so it's normal to worry about **halal food** and **places to pray**. The good news: Seoul is getting more Muslim-friendly every year, especially for visitors from Indonesia and Malaysia. 🕌
+
+<div class="localtip">
+
+**A personal note:** I lived in Indonesia for about **a year**, in **Cikarang**. It was 2021, when the purple **BTS Meal** came out at McDonald's, and I saw first-hand how much Indonesians love K-pop. What I remember most is how **kind Indonesians were to Koreans**. I still have warm feelings every time I think of Indonesia, so I wanted to write a guide that really helps.
+
+</div>
 
 *(This guide was written first in Indonesian: pick Bahasa Indonesia in the language menu.)*
 
