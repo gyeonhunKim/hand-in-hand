@@ -66,7 +66,6 @@ Whoever picks up lane A next: start here.
 - **B (words + Seoul neighbourhoods):** 10 new word pages in `words.json` (+ `/learn/` pages, EN + KO) → Seoul neighbourhood guides (Seongsu, Ikseon-dong, Yeonnam/Mangwon, Euljiro, Seochon …, EN + KO, Busan-guide format, KOGL Type 1 photos from `public/photos/kto-*`).
 
 ## In progress
-- A, 2026-12-05 (owner): who-are-blackpink / who-are-twice / who-are-seventeen / who-is-bts-v / who-is-blackpink-jennie / who-is-blackpink-lisa (EN+KO, CC photos).
 - Monthly translation batch (owner, 2026-12-05): first one in the first week of January 2027. Ask the owner for Search Console top pages per language, then translate 10–20 posts per language by hand (rules in CLAUDE.md). Whoever has tokens takes it.
 - A, 2026-12-03 (owner, overnight batch): group posts who-are-txt / who-are-ateez / who-are-le-sserafim / who-are-itzy, jeju-in-winter-guide, how-to-say-happy-birthday / pretty / goodbye / happy-new-year-in-korean, what-does-yuyu-mean, kpop-fandom-names-list, how-to-buy-kpop-concert-tickets-korea, kpop-year-end-award-shows-2026, best-christmas-kdramas, korea-in-january-guide, naver-map-kakao-map-guide, korea-tax-refund-shopping-guide, korea-luggage-storage-delivery, haircut-in-seoul-guide, kbeauty-winter-skincare, christmas-europe-vs-korea, korean-cafe-culture, korean-wedding-guest-guide, korean-winter-street-food.
 - K-content → trip series (A): K-drama fan trip to Seoul (3 days) left; K-pop 3-day trip + hotel Korean done — A, 2026-12-03.
@@ -95,6 +94,7 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - 'What the subtitles missed' episode posts (need the owner's 3–5 scene notes per episode)
 
 ## Done
+- A, 2026-12-05: who-are-blackpink / twice / seventeen, who-is-bts-v / blackpink-jennie / blackpink-lisa (EN+KO, CC photos) — de6e64c
 - A, 2026-12-05 (owner): korean-delivery-food-best-menus (EN+KO): chicken big 3 + Cheogajip with brand standard prices (sourced), jokbal/bossam, Yeopgi, ordering tips. Doesn't link korea-food-delivery-guide yet (scheduled 12-07): add a link after it goes live. 1f92f26.
 - A, 2026-12-05 (owner asked for 'controversy, facts only'; steered to safe formats per CLAUDE.md): kpop-idols-military-service-now (official dates only; no service-type reasons, no ATEEZ/rumour items; 'expected back' = usual length, labelled) and kpop-contracts-hiatus-explained (system only, no individual cases). EN+KO. Update the military table every few weeks. 57c67ae.
 - A, 2026-12-05 (owner): face photos in the 7 who-is/who-are posts without one (NewJeans, Karina, Jung Kook, CORTIS, Wonyoung, Hoshi, Felix), all languages, Commons CC BY 3.0/4.0 checked via the API, credited with file + licence links, body only (no `image:` → not used as card thumbnails). New files cc-star-hoshi, cc-grp-cortis (+ w640). Note: Commons thumbnails now come from thumb.wikimedia.org (not allowed); the same path on upload.wikimedia.org works. 542ebf2.
