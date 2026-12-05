@@ -6,10 +6,12 @@ import MiniCard from './MiniCard.astro';
 import groupsData from '../data/idol-groups.json';
 import starsData from '../data/stars.json';
 import SpeakScript from './SpeakScript.astro';
+import TodayStrip from './TodayStrip.astro';
 import { ui, href, type Lang } from '../i18n/ui';
 import { listPosts } from '../lib/posts';
 import { getTitles } from '../lib/titles';
 import { ktoCredit } from '../lib/credits';
+import { small } from '../lib/img';
 interface Props { lang: Lang }
 const { lang } = Astro.props; const t = ui[lang]; const en = lang !== 'ko'; const tx = mk(lang); const ja = lang === 'ja';
 const posts = await listPosts(lang);
@@ -78,13 +80,14 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
   <nav class="doors" aria-label={tx('Main sections', '주요 메뉴')}>
     {doors.map((d, i) => (
       <a class={`door ${d.key}`} href={href(lang, d.to)}>
-                <img src={d.img} alt="" loading="eager" width="600" height="400" />
+                <img src={small(d.img)} alt="" loading="eager" fetchpriority={i === 0 ? 'high' : undefined} decoding="async" width="600" height="400" />
         <span class="shade"></span>
         <span class="dtext"><strong>{d.name}</strong><span>{d.text}</span></span>
       </a>
     ))}
   </nav>
   <p class="pcredit">{ktoCredit(doors.map((d) => d.img), lang)}</p>
+  <TodayStrip lang={lang} />
 
   {secDefs.map((d, i) => {
     const sc = (sec as any)[d.key];

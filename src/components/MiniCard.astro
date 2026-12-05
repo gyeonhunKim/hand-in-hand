@@ -2,6 +2,7 @@
 // Compact row card for home-page shelves: small cover + title, so a section shows many posts without a long scroll.
 import { ui, href, type Lang, localCover } from '../i18n/ui';
 import { postSlug } from '../lib/posts';
+import { small } from '../lib/img';
 interface Props { lang: Lang; post: any }
 const { lang, post } = Astro.props; const d = post.data; const t = ui[lang];
 const slug = postSlug(post.id);
@@ -10,7 +11,7 @@ const raw = /^\/photos\/(kto|kc|art)-/.test(d.image ?? '') ? d.image : null;
 const cover = raw || localCover(d.image, lang) || null;
 ---
 <a class="mini" href={href(lang, `posts/${slug}/`)}>
-  <span class="mimg">{cover ? <img src={cover} alt="" loading="lazy" decoding="async" /> : <img class="stk" src={`${import.meta.env.BASE_URL}stickers/${d.sticker}.webp`} alt="" loading="lazy" />}</span>
+  <span class="mimg">{cover ? <img src={small(cover)} alt="" loading="lazy" decoding="async" /> : <img class="stk" src={`${import.meta.env.BASE_URL}stickers/${d.sticker}.webp`} alt="" loading="lazy" />}</span>
   <span class="mtext">
     <strong>{d.thumb ? d.title.split(/[:：]/)[0] : d.title}</strong>
     <small>{d.thumb ?? t.topics[d.category as 'beauty']}</small>

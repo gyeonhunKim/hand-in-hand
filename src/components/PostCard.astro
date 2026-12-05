@@ -1,6 +1,7 @@
 ---
 import { ui, href, type Lang, locale, localCover } from '../i18n/ui';
 import { postSlug } from '../lib/posts';
+import { small } from '../lib/img';
 import fs from 'node:fs';
 import path from 'node:path';
 interface Props { lang: Lang; post: any; badge?: string; seen?: Set<string> }
@@ -21,7 +22,7 @@ const isUpdated = !isNew && d.updatedDate && now.getTime() - d.updatedDate.getTi
 const fmt = (x: Date) => x.toLocaleDateString(locale(lang), { month: 'short', day: 'numeric' });
 ---
 <a class={`pcard ${d.category}`} href={href(lang, `posts/${postSlug(post.id)}/`)}>
-  <div class={`art ${cover ? 'has-cover' : ''} ${portrait ? 'portrait' : ''}`} style={portrait && cover ? `--bgimg:url(${cover})` : undefined}>{cover ? <img class="cover" src={cover} alt="" loading="lazy" /> : <img src={`${import.meta.env.BASE_URL}stickers/${d.sticker}.webp`} alt="" loading="lazy" />}</div>
+  <div class={`art ${cover ? 'has-cover' : ''} ${portrait ? 'portrait' : ''}`} style={portrait && cover ? `--bgimg:url(${small(cover)})` : undefined}>{cover ? <img class="cover" src={small(cover)} alt="" loading="lazy" decoding="async" /> : <img src={`${import.meta.env.BASE_URL}stickers/${d.sticker}.webp`} alt="" loading="lazy" />}</div>
   <div class="body">
     <span class="cat">{d.series === 'idoltrip' ? t.topics.idoltrip : d.series === 'hot' ? t.topics.hot : d.series === 'local' ? t.topics.local : d.series === 'top5' ? t.topics.top5 : d.series === 'europe' ? t.topics.europe : t.topics[d.category as 'beauty']}{isNew && <b class="new">NEW</b>}{isUpdated && <b class="new upd">{lang === 'ko' ? '업데이트' : 'UPDATED'}</b>}{badge && <b class="badge">{badge}</b>}</span>
     <h3>{d.title}</h3>

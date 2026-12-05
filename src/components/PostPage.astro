@@ -379,7 +379,7 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
   .cards { margin: 18px 0 8px; }
   .swipe { margin: 0 0 6px; font-weight: 800; color: var(--accent); font-size: .9rem; }
   .strip { display:flex; gap:12px; overflow-x:auto; scroll-snap-type:x mandatory; padding-bottom:10px; }
-  .strip img { flex: 0 0 auto; width: min(300px, 72vw); height: auto; border-radius: 18px; scroll-snap-align: start; box-shadow: var(--shadow); }
+  .strip img { flex: 0 0 auto; align-self: flex-start; width: min(300px, 72vw); height: auto; aspect-ratio: 4 / 5; border-radius: 18px; scroll-snap-align: start; box-shadow: var(--shadow); }
   .corner { margin-top: 32px; }
   .words, .grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap:14px; }
   .trfix { margin: 22px 0 0; padding: 10px 14px; border-radius: 12px; background: var(--bg2, #f3f0ec); font-size: .88rem; color: var(--muted); }

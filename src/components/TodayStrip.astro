@@ -1,0 +1,70 @@
+---
+// "Today on KChingu": a reason to come back daily. Word of the day (words.json) + idol birthday today or next (kpop-korea-live.json)
+// + Ask a Korean. Real data only; the browser re-picks by today's date so it changes daily between builds.
+import { getCollection } from 'astro:content';
+import live from '../data/kpop-korea-live.json';
+import { href, type Lang } from '../i18n/ui';
+import { mk } from '../i18n/tr';
+import { listPosts } from '../lib/posts';
+interface Props { lang: Lang }
+const { lang } = Astro.props; const tx = mk(lang);
+const mean = (m: any) => (lang === 'ko' ? m.ko : (m as any)[lang] ?? m.en);
+const words = (await getCollection('words')).filter((w) => w.data.example).sort((a, b) => a.id.localeCompare(b.id))
+  .map((w) => ({ id: w.id, k: w.data.korean, r: w.data.romanization.split(' (')[0], m: mean(w.data.meaning), u: href(lang, `learn/${w.id}/`) }));
+const live_ = new Set((await listPosts(lang)).map((p: any) => p.id.split('/')[0]));
+const bdays = (live as any).birthdays.map((b: any) => ({ d: b.d, n: lang === 'ko' ? b.ko : b.name, g: b.group, u: b.post && live_.has(b.post) ? href(lang, `posts/${b.post}/`) : href(lang, 'kpop-korea-now/') }))
+  .sort((a: any, b: any) => a.d.localeCompare(b.d));
+// Build-time default (the script below updates it in the browser).
+const now = new Date(); const day = Math.floor(now.getTime() / 864e5);
+const w0 = words[day % words.length];
+const md = now.toISOString().slice(5, 10);
+const b0 = bdays.filter((b: any) => b.d === md);
+const next = bdays.find((b: any) => b.d > md) ?? bdays[0];
+---
+<section class="today" aria-label={tx('Today on KChingu', '오늘의 KChingu')}>
+  <a class="tcard" data-word href={w0.u}>
+    <small>{tx('Korean word of the day', '오늘의 한국어')}</small>
+    <strong lang="ko">{w0.k}</strong>
+    <span><i>{w0.r}</i> · {w0.m}</span>
+  </a>
+  <a class="tcard" data-bday href={(b0[0] ?? next).u}>
+    <small data-bl>{b0.length ? tx('Idol birthday today', '오늘 생일인 아이돌') : tx('Next idol birthday', '다음 아이돌 생일')}</small>
+    <strong data-bn>{b0.length ? b0.map((b: any) => b.n).join(', ') : next.n}</strong>
+    <span data-bg>{b0.length ? b0.map((b: any) => b.g).join(', ') : `${next.g} · ${next.d.replace('-', '/')}`}</span>
+  </a>
+  <a class="tcard ask" href={href(lang, 'ask/')}>
+    <small>{tx('Ask a Korean', '한국인에게 물어보기')}</small>
+    <strong>{tx('Curious about Korea?', '한국이 궁금하다면?')}</strong>
+    <span>{tx('Send a question, get a real answer →', '질문을 보내면 한국인이 답해요 →')}</span>
+  </a>
+  <script type="application/json" data-today set:html={JSON.stringify({ words, bdays, l: { today: tx('Idol birthday today', '오늘 생일인 아이돌'), next: tx('Next idol birthday', '다음 아이돌 생일') } })} />
+</section>
+<script>
+  const box = document.querySelector<HTMLElement>('.today');
+  const data = box && JSON.parse(box.querySelector('[data-today]')!.textContent || '{}');
+  if (box && data.words?.length) {
+    const now = new Date(); const day = Math.floor((now.getTime() - now.getTimezoneOffset() * 6e4) / 864e5);
+    const w = data.words[day % data.words.length]; const a = box.querySelector<HTMLAnchorElement>('[data-word]')!;
+    a.href = w.u; a.querySelector('strong')!.textContent = w.k; a.querySelector('span')!.innerHTML = '';
+    const i = document.createElement('i'); i.textContent = w.r; a.querySelector('span')!.append(i, ` · ${w.m}`);
+    const md = `${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`;
+    const today = data.bdays.filter((b: any) => b.d === md); const next = data.bdays.find((b: any) => b.d > md) ?? data.bdays[0];
+    const b = box.querySelector<HTMLAnchorElement>('[data-bday]');
+    if (b && next) {
+      b.href = (today[0] ?? next).u;
+      b.querySelector('[data-bl]')!.textContent = today.length ? data.l.today : data.l.next;
+      b.querySelector('[data-bn]')!.textContent = today.length ? today.map((x: any) => x.n).join(', ') : next.n;
+      b.querySelector('[data-bg]')!.textContent = today.length ? today.map((x: any) => x.g).join(', ') : `${next.g} · ${next.d.replace('-', '/')}`;
+    }
+  }
+</script>
+<style>
+  .today { display:grid; grid-template-columns: repeat(3, 1fr); gap:10px; margin:16px 0 0; }
+  .tcard { display:flex; flex-direction:column; gap:2px; padding:12px 16px; border:1px solid var(--line); border-radius:14px; background: var(--panel); color: var(--text); text-decoration:none; min-height:44px; }
+  .tcard:hover { border-color: var(--accent); }
+  .tcard small { color: var(--accent); font-weight:800; font-size:.75rem; letter-spacing:.03em; text-transform:uppercase; }
+  .tcard strong { font-size:1.2rem; line-height:1.3; }
+  .tcard span { color: var(--muted); font-size:.86rem; line-height:1.4; }
+  .tcard i { font-style:normal; color: var(--lilac); font-weight:600; }
+  @media (max-width: 760px) { .today { grid-template-columns: 1fr; } .tcard { padding:10px 14px; } .tcard strong { font-size:1.05rem; } }
+</style>

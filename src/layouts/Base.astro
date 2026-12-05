@@ -6,6 +6,8 @@ import updates from '../data/updates.json';
 import { SITE_NAME, ADSENSE_CLIENT, PINTEREST_VERIFY, BING_VERIFY, GOOGLE_VERIFY, ui, href, LANGS, EXTRA_LANGS, existsInExtra, type Lang } from '../i18n/ui';
 interface Props { lang: Lang; title?: string; description?: string; altPath?: string | null; jsonLd?: object; image?: string; noindex?: boolean; htmlLang?: string; langs?: Lang[]; canonicalPath?: string; article?: { published: Date; section?: string } }
 const { lang, title, description = ui[lang].tagline, altPath = '', jsonLd, image, noindex = false, htmlLang, langs, canonicalPath, article } = Astro.props; const tx = mk(lang);
+// Search snippets cut off around 155-160 characters: end long descriptions at a word boundary (og:description keeps the full text).
+const metaDesc = description.length <= 160 ? description : description.slice(0, 157).replace(/[\s,;:·–—-]+\S*$/, '') + '…';
 const t = ui[lang];
 // Christmas season (1–26 December, Korea time): light snow + a small tree on the logo. CI rebuilds every 3 h, so it turns itself off.
 const _kst = new Date((process.env.SITE_NOW ? new Date(process.env.SITE_NOW) : new Date()).getTime() + 9 * 3600e3);
@@ -67,7 +69,7 @@ const nav: { key: string; to: string; en?: string; ko?: string; ja?: string; id?
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>{fullTitle}</title>
-  <meta name="description" content={description} />
+  <meta name="description" content={metaDesc} />
   <meta name="theme-color" content="#faf8f6" />
   {noindex && <meta name="robots" content="noindex" />}
   <link rel="canonical" href={canonical} />
@@ -302,8 +304,8 @@ const nav: { key: string; to: string; en?: string; ko?: string; ja?: string; id?
 </html>
 <style is:global>
   :root {
-    --bg:#faf8f6; --bg2:#f1eeea; --panel:#ffffff; --text:#1c1a1f; --muted:#726c76; --line:#e6e1dc;
-    --accent:#e0344f; --accent-soft:#fbe6e9; --lilac:#4f55c9; --mint:#1f9e80; --gold:#e8a316;
+    --bg:#faf8f6; --bg2:#f1eeea; --panel:#ffffff; --text:#1c1a1f; --muted:#68626c; --line:#e6e1dc;
+    --accent:#c8243f; --accent-soft:#fbe6e9; --lilac:#4f55c9; --mint:#1f9e80; --gold:#e8a316;
     --shadow: 0 8px 28px rgba(20, 16, 24, .08);
     --radius: 12px;
   }
