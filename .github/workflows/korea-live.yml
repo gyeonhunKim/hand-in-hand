@@ -2,9 +2,8 @@ name: Update K-pop in Korea now
 
 # Twice a week: Claude searches for K-pop events in Korea (concerts, pop-ups, birthdays…) for /kpop-korea-now/.
 # Needs the ANTHROPIC_API_KEY repository secret. The next scheduled deploy publishes the change.
+# Paused schedule to avoid API costs: run by hand (Actions > Run workflow) or update the JSON in a Claude session.
 on:
-  schedule:
-    - cron: '43 22 * * 0,3'   # Mon & Thu 07:43 KST
   workflow_dispatch:
 
 permissions:

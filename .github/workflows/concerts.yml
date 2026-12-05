@@ -2,9 +2,8 @@ name: Update concert calendar
 
 # Weekly: Claude searches the web for newly announced K-pop concerts and adds sourced ones to src/data/concerts.json.
 # Needs the ANTHROPIC_API_KEY repository secret. The next scheduled deploy publishes the change.
+# Paused schedule to avoid API costs: run by hand (Actions > Run workflow) or update the JSON in a Claude session.
 on:
-  schedule:
-    - cron: '17 1 * * 1'   # Mondays 10:17 KST
   workflow_dispatch:
 
 permissions:
