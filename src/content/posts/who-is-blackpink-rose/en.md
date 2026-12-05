@@ -45,7 +45,7 @@ sources:
 | **2025** | "APT." wins **Song of the Year** at the MTV VMAs, a first for a K-pop artist. |
 | **2026** | Opens the Grammys; back with BLACKPINK on the mini album *DEADLINE*. |
 
-<!-- PENDING-FIG:cc-rose-2022|Rosé at a fan signing event -->
+<figure class="photo"><img src="/photos/cc-rose-2022.webp" alt="Rosé at a fan signing event" loading="lazy" /><figcaption>Rosé at a fan signing event, 2022. Photo: Alex Dempsey / <a href="https://commons.wikimedia.org/wiki/File:Ros%C3%A9_at_a_fan_signing_event_on_September_25,_2022.jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow">CC BY-SA 4.0</a></figcaption></figure>
 
 ## Songs: where to start
 

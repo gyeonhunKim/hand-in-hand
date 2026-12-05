@@ -45,7 +45,7 @@ sources:
 | **2025** | 「APT.」로 MTV VMA **올해의 노래** 수상, K-pop 최초. |
 | **2026** | 그래미 오프닝 무대, 블랙핑크 미니 앨범 『DEADLINE』으로 컴백. |
 
-<!-- PENDING-FIG:cc-rose-2022|팬사인회의 로제 -->
+<figure class="photo"><img src="/photos/cc-rose-2022.webp" alt="팬사인회의 로제" loading="lazy" /><figcaption>팬사인회의 로제, 2022. 사진: Alex Dempsey / <a href="https://commons.wikimedia.org/wiki/File:Ros%C3%A9_at_a_fan_signing_event_on_September_25,_2022.jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow">CC BY-SA 4.0</a></figcaption></figure>
 
 ## 노래: 어디서부터 들을까
 

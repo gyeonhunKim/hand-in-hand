@@ -1,6 +1,9 @@
 {
  "_note": "Reader-facing site updates (newest first). Shown in the footer (latest one) and on /updates/. en + ko required; other languages optional (fall back to en). link = path without language prefix.",
  "items": [
+  {"date": "2026-12-05", "link": "posts/who-are-stray-kids/",
+   "en": "Stray Kids guide, now with every member's birthday, their story, the songs to start with and the 2027 Europe stadium dates. Jimin and Rosé profiles are bigger too.",
+   "ko": "스트레이 키즈 가이드 보강: 멤버 생일, 데뷔부터 지금까지, 추천곡, 2027 유럽 스타디움 일정. 지민·로제 프로필도 풍성해졌어요."},
   {
    "date": "2026-12-05",
    "link": "posts/korea-travel-budget/",
