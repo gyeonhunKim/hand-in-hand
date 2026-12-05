@@ -67,7 +67,7 @@ Whoever picks up lane A next: start here.
 
 ## In progress
 - A, 2026-12-03 (owner, overnight batch): group posts who-are-txt / who-are-ateez / who-are-le-sserafim / who-are-itzy, jeju-in-winter-guide, how-to-say-happy-birthday / pretty / goodbye / happy-new-year-in-korean, what-does-yuyu-mean, kpop-fandom-names-list, how-to-buy-kpop-concert-tickets-korea, kpop-year-end-award-shows-2026, best-christmas-kdramas, korea-in-january-guide, naver-map-kakao-map-guide, korea-tax-refund-shopping-guide, korea-luggage-storage-delivery, haircut-in-seoul-guide, kbeauty-winter-skincare, christmas-europe-vs-korea, korean-cafe-culture, korean-wedding-guest-guide, korean-winter-street-food.
-- B, 2026-12-05 (owner ㄱㄱ, A handover item 1): homepage revamp — slogan + 4 big buttons (Idol Locations, K-Drama Locations, K-pop Events, Plan Your Trip), Learn/Europe lower. Files: `src/components/HomePage.astro`, CLAUDE.md (AI image rule). Owner images pending.
+- B, 2026-12-05: homepage images — waiting for the owner to re-send the ChatGPT images (birthday café, trip desk, rainy hanok street, concert crowd, hanok sunset, Seoul skyline; crop the skyline watermark, label "AI illustration"). Buttons use KTO/art-* photos until then.
 - K-content → trip series (A): K-drama fan trip to Seoul (3 days) left; K-pop 3-day trip + hotel Korean done — A, 2026-12-03.
 - Add `sources` + `updatedDate` to the remaining travel guides without sources (one post at a time, skipping any post another session is editing) — A, 2026-12-03.
 
@@ -90,6 +90,7 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - 'What the subtitles missed' episode posts (need the owner's 3–5 scene notes per episode)
 
 ## Done
+- 12-05 B: Homepage revamp (A handover item 1): slogan "Experience Korea like your favorite K-pop stars" (en/ko/ja/id/hu/es/de) + 4 big buttons (Idol Locations, K-Drama Locations, K-pop Events, Plan Your Trip); sections below: K-Culture, Travel, then Learn and Europe; AI image rule added to CLAUDE.md; updates.json line — 400ba89
 - 12-05 A: Translation rules: `translate: false` in a post's frontmatter = country-targeted, no machine translation (only en + ko + that country's language, hand-written). Translations now store `srcHash` (hash of en.md); when an English post is expanded, translate_posts.py re-translates it automatically (or use workflow input `refresh=slug1,slug2`).
 - 12-05 A: Indonesia targeting: halal-seoul-muslim-travel-guide (id hand-written, en, ko): KTO 4 restaurant categories, Itaewon Seoul Central Mosque, prayer rooms (Incheon, COEX, Lotte World), dishes to avoid + Korean phrases, concert-day tips. id title of kpop-concerts-southeast-asia-2027 now leads with 'Jadwal Konser K-pop 2026–2027 di Jakarta'. Added to /concerts/.
 - 12-05 A: Japan targeting #2: japan-to-seoul-kpop-concert-trip (ja hand-written, en, ko): Haneda–Gimpo vs Incheon, K-ETA exemption to 2027-12-31 + e-Arrival, tickets/ID, venues, hotels, yen/WOWPASS, apps, 1-night plan. Added to /concerts/ venues section.
