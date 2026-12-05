@@ -23,6 +23,10 @@ It's a revenge story, but also a story about outsiders: an ex-convict, a transge
 ## The haircut
 Sae-ro-yi's straight-cut **밤톨머리** (*bamtol meori*, "chestnut haircut") was copied everywhere in 2020.
 
+<figure class="photo"><img src="/photos/cc-act-park-seo-joon.webp" alt="Park Seo-joon, who plays Park Sae-ro-yi" loading="eager" /><figcaption>Park Seo-joon, who plays Park Sae-ro-yi, 2019. Photo: 디스패치 / <a href="https://commons.wikimedia.org/wiki/File:Park_Seo-joon_in_June_2019.png" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0" rel="nofollow">CC BY 3.0</a></figcaption></figure>
+
+<figure class="photo"><img src="/photos/cc-act-kim-da-mi.webp" alt="Kim Da-mi, who plays Jo Yi-seo" loading="lazy" /><figcaption>Kim Da-mi, who plays Jo Yi-seo, 2024. Photo: K-POPIT 케이팝잇 / <a href="https://commons.wikimedia.org/wiki/File:20240410_Kim_Da-mi_(%EA%B9%80%EB%8B%A4%EB%AF%B8).jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0" rel="nofollow">CC BY 3.0</a></figcaption></figure>
+
 ## Korean words
 - **포차** (*pocha*): a casual Korean pub
 - **복수** (*boksu*): revenge

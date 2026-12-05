@@ -17,6 +17,10 @@ pubDate: 2026-12-22T05:30:00Z
 
 폭력적이면서 엄청 유치한 블랙코미디. 금가프라자 세입자들과 **홍차영**(전여빈)이 최고.
 
+<figure class="photo"><img src="/photos/cc-act-song-joong-ki.webp" alt="송중기 (빈센조 까사노 역)" loading="eager" /><figcaption>송중기 (빈센조 까사노 역), 2016. 사진: Pabian / <a href="https://commons.wikimedia.org/wiki/File:Song_Joong-ki_at_Style_Icon_Asia_2016.jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow">CC BY 4.0</a></figcaption></figure>
+
+<figure class="photo"><img src="/photos/cc-act-jeon-yeo-been.webp" alt="전여빈 (홍차영 역)" loading="lazy" /><figcaption>전여빈 (홍차영 역), 2024. 사진: TV10 / <a href="https://commons.wikimedia.org/wiki/File:Jeon_Yeo-been_in_November_2024.png" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0" rel="nofollow">CC BY 3.0</a></figcaption></figure>
+
 ## 외국인 친구에게
 - 이탈리아 장면과 이탈리아어 대사는 유럽 친구들에게 특히 반가운 포인트.
 - 단어: **변호사, 악당, 건물주** 😂

@@ -22,6 +22,10 @@ It's a dark comedy: violent and very silly at the same time. The tenants of Geum
 **Watch it if:** you like dark comedies and revenge.
 **Skip it if:** you don't like tone shifts.
 
+<figure class="photo"><img src="/photos/cc-act-song-joong-ki.webp" alt="Song Joong-ki, who plays Vincenzo Cassano" loading="eager" /><figcaption>Song Joong-ki, who plays Vincenzo Cassano, 2016. Photo: Pabian / <a href="https://commons.wikimedia.org/wiki/File:Song_Joong-ki_at_Style_Icon_Asia_2016.jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow">CC BY 4.0</a></figcaption></figure>
+
+<figure class="photo"><img src="/photos/cc-act-jeon-yeo-been.webp" alt="Jeon Yeo-been, who plays Hong Cha-young" loading="lazy" /><figcaption>Jeon Yeo-been, who plays Hong Cha-young, 2024. Photo: TV10 / <a href="https://commons.wikimedia.org/wiki/File:Jeon_Yeo-been_in_November_2024.png" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0" rel="nofollow">CC BY 3.0</a></figcaption></figure>
+
 ## Korean words
 - **변호사** (*byeonhosa*): lawyer
 - **악당** (*akdang*): villain
