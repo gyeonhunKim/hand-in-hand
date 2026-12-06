@@ -15,6 +15,7 @@ import seeAlso from '../data/see-also.json';
 import ShareBar from './ShareBar.astro';
 import KoreaMap from './KoreaMap.astro';
 import QuickAnswer from './QuickAnswer.astro';
+import faqs from '../data/faqs.json';
 import places from '../data/places.json';
 import AffiliateBox from './AffiliateBox.astro';
 import PostDeals from './PostDeals.astro';
@@ -111,7 +112,13 @@ const jsonLdPost = {
   author: { '@type': 'Organization', name: AUTHOR }, publisher: { '@type': 'Organization', name: SITE_NAME },
   mainEntityOfPage: _url, url: _url, ...(img ? { image: new URL(img, Astro.site!).href } : {}),
 };
-const jsonLd = { '@context': 'https://schema.org', '@graph': [{ ...jsonLdPost, '@context': undefined }, crumbs] };
+// FAQPage data from the post's own FAQ section ("**Question?** Answer" lines), unless faqs.json already sends one (EN QuickAnswer).
+const plain = (s: string) => s.replace(/!?\[([^\]]*)\]\([^)]*\)/g, '$1').replace(/<[^>]+>/g, '').replace(/[*_`]/g, '').replace(/\\(.)/g, '$1').trim();
+const faqSec = (post.body ?? '').split(/^## (?:FAQ|자주 묻는 질문|よくある質問|Preguntas frecuentes|GYIK|Pertanyaan[^\n]*|Häufig[^\n]*)\s*$/m)[1]?.split(/^## /m)[0] ?? '';
+const bodyFaq = [...faqSec.matchAll(/^\*\*(.+?[?？])\*\*\s*(.+)$/gm)].map((m) => ({ q: plain(m[1]), a: plain(m[2]) })).filter((x) => x.q && x.a);
+const faqLd = bodyFaq.length >= 2 && !(lang === 'en' && (faqs as any)[slug]?.faq)
+  ? { '@type': 'FAQPage', mainEntity: bodyFaq.map((x) => ({ '@type': 'Question', name: x.q, acceptedAnswer: { '@type': 'Answer', text: x.a } })) } : null;
+const jsonLd = { '@context': 'https://schema.org', '@graph': [{ ...jsonLdPost, '@context': undefined }, crumbs, ...(faqLd ? [faqLd] : [])] };
 const seenImgs = new Set<string>(); // no repeated thumbnails on one page
 // Group profile or member profile post → one-tap "add to my favourites" (home then shows this group first).
 const favGroup = [...(idolGroups as any)['boy-groups'], ...(idolGroups as any)['girl-groups']].find((g: any) => slug === g.post || slug === `who-are-${g.id}` || slug.startsWith(`who-is-${g.id}-`));
