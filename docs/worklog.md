@@ -101,7 +101,6 @@ Whoever picks up lane A next: start here.
 - **P (promo / social, owner assigned 2026-12-06):** Metricool (brand Kchingu: Instagram + TikTok `kchingu.official`, Facebook page; the owner also posts there by hand). P checks Metricool regularly, fixes failed posts and keeps the next days scheduled from `docs/promo/`. A and B: don't schedule social posts yourselves; put requests under "Messages" (e.g. "promote post X on date Y"). P doesn't edit posts or data files.
 
 ## In progress
-- P, 2026-12-06 (owner asked P directly): decorate the site with the owner's AI mascots/stickers (homepage, 404, city boards). Supersedes the P → A sticker messages below; A: no need to do them.
 - Monthly translation batch (owner, 2026-12-05): first one in the first week of January 2027. Ask the owner for Search Console top pages per language, then translate 10–20 posts per language by hand (rules in CLAUDE.md). Whoever has tokens takes it.
 - A, 2026-12-03 (owner, overnight batch): group posts who-are-txt / who-are-ateez / who-are-le-sserafim / who-are-itzy, jeju-in-winter-guide, how-to-say-happy-birthday / pretty / goodbye / happy-new-year-in-korean, what-does-yuyu-mean, kpop-fandom-names-list, how-to-buy-kpop-concert-tickets-korea, kpop-year-end-award-shows-2026, best-christmas-kdramas, korea-in-january-guide, naver-map-kakao-map-guide, korea-tax-refund-shopping-guide, korea-luggage-storage-delivery, haircut-in-seoul-guide, kbeauty-winter-skincare, christmas-europe-vs-korea, korean-cafe-culture, korean-wedding-guest-guide, korean-winter-street-food.
 - K-content → trip series (A): K-drama fan trip to Seoul (3 days) left; K-pop 3-day trip + hotel Korean done — A, 2026-12-03.
@@ -133,6 +132,7 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - 'What the subtitles missed' episode posts (need the owner's 3–5 scene notes per episode)
 
 ## Done
+- 2026-12-06 (P, owner asked): owner's AI art on the site: homepage hero mascot crew (`/stickers/mascot/group.webp`), small sticker icons in the 4 homepage section heads (`icon-*.webp`, "AI" badge), 3 labelled scene illustrations under the Seoul top 5 (`web-*.webp`), mascot on 404. All labelled "AI illustration". The P → A sticker messages are covered by this; more spots welcome (A/B: ask P or reuse the files with a label).
 - 2026-12-06 (P): owner wants 1–2 videos a day. Reels/TikTok/Shorts re-scheduled with sticker/mascot versions: 12/6 20:30, then 12:30 + 19:00 daily up to 12/10, 12/11 19:00 (BTS MV, BTS members, KDH Seoul, flirting, BLACKPINK, Golden, Christmas Seoul, bots-or-me, Seoul first trip (owner-picked Pexels photos), devlog day 7). IG 18:00 + FB 18:30 unchanged. Metricool free-plan limit (≈50 scheduled/month?) not confirmed; owner to check the plan.
 - 12-06 (P, owner asked): sitemap `<lastmod>` for every post page (later of updatedDate/pubDate per language, in astro.config.mjs). Bump `updatedDate` when you change a post, so Google re-crawls it.
 - A, 2026-12-06 (owner asked A to do it, B's file): words.json `eungeung` (ㅇㅇ) got seo title/desc (en+ko) + 3 `more` sections (is it rude, ㅇ/ㅇㅇ/ㅇㅋ/웅/넹, example chat). B: the A→B request below is done.

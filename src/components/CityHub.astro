@@ -85,6 +85,12 @@ const LOCAL = [
   { slug: 'top5-korean-convenience-store', icon: '🏪', en: 'Convenience stores', ko: '편의점', t: ['The 24-hour heart of Korean life', '24시간 한국 생활의 중심'] },
   { slug: 'korean-street-food-guide', icon: '🍢', en: 'Street food', ko: '길거리 음식', t: ['Tteokbokki, hotteok, eomuk and more', '떡볶이, 호떡, 어묵'] },
 ].filter((x) => live.has(x.slug));
+// The owner's AI illustrations (generic scenes, labelled; never presented as photos of the real place).
+const SCENES = city === 'seoul' ? [
+  { img: 'hanbok-palace', en: 'A palace morning in hanbok', ko: '한복 입고 고궁 나들이' },
+  { img: 'hangang-chimaek', en: 'Chimaek on the Han River', ko: '한강 치맥' },
+  { img: 'hongdae-busking', en: 'Buskers in Hongdae at night', ko: '밤의 홍대 버스킹' },
+] : [];
 const others = (['seoul', 'busan', 'jeju'] as const).filter((c) => c !== city);
 const ON = { seoul: ['Seoul', '서울'], busan: ['Busan', '부산'], jeju: ['Jeju', '제주'] };
 const title = en ? `${N} Travel Guide by a Korean: What to Do, Eat, Buy & K-Drama Spots` : `외국인 친구에게 보내는 ${N} 여행 게시판: 할 것, 먹을 것, 살 것, 촬영지`;
@@ -106,6 +112,11 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
   <section>
     <h2>⭐ {en ? `A Korean’s top 5 in ${N}` : `한국인이 추천하는 ${N} 5가지`}</h2>
     <ol class="ch-picks">{CITY.picks.map((p) => <li set:html={md(en ? p[0] : p[1])} />)}</ol>
+    {SCENES.length > 0 && (
+      <div class="ch-scenes">
+        {SCENES.map((x) => <figure><img src={`/stickers/kc/web-${x.img}.webp`} alt={tx(x.en, x.ko)} width="480" height="420" loading="lazy" decoding="async" /><figcaption>{tx(x.en, x.ko)}<em>{tx('AI illustration', 'AI 일러스트')}</em></figcaption></figure>)}
+      </div>
+    )}
   </section>
 
   {filmIn.length > 0 && (
@@ -167,4 +178,9 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
   .ch-local a:hover { border-color:var(--accent); }
   .ch-local .i { font-size:1.8rem; } .ch-local small { color:var(--muted); }
   .small { font-size:.85rem; }
+  .ch-scenes { display:grid; grid-template-columns:repeat(auto-fill,minmax(200px,1fr)); gap:12px; margin-top:14px; }
+  .ch-scenes figure { margin:0; padding:10px; border-radius:16px; background:#fff; border:1px solid var(--line); }
+  .ch-scenes img { width:100%; height:190px; object-fit:contain; display:block; }
+  .ch-scenes figcaption { margin-top:6px; font-size:.85rem; font-weight:700; text-align:center; }
+  .ch-scenes em { display:block; font-style:normal; font-weight:600; color:var(--muted); font-size:.72rem; }
 </style>

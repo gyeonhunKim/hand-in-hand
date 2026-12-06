@@ -28,10 +28,10 @@ const doors = [
 ];
 // Sections below the buttons: K-culture first, then travel; Learn and Europe further down.
 const secDefs = [
-  { key: 'culture', to: 'topics/kpop/', name: tx('K-Culture', 'K-컬처'), text: tx('K-pop, idols and the stars of new dramas', 'K-pop, 아이돌, 드라마 속 배우') },
-  { key: 'travel', to: 'topics/travel/', name: tx('Korea Travel', '한국 여행'), text: tx('Seoul, Busan, Jeju and K-drama spots', '서울 · 부산 · 제주, 드라마 촬영지') },
-  { key: 'learn', to: 'learn/', name: tx('Learn Korean', '한국어'), text: tx('The words Koreans really use', '한국인이 진짜 쓰는 말') },
-  { key: 'europe', to: 'from-europe/', name: tx('My Life in Europe', '나의 유럽 생활'), text: tx('A Korean living in Budapest', '부다페스트 사는 한국인') },
+  { key: 'culture', icon: 'lightstick', to: 'topics/kpop/', name: tx('K-Culture', 'K-컬처'), text: tx('K-pop, idols and the stars of new dramas', 'K-pop, 아이돌, 드라마 속 배우') },
+  { key: 'travel', icon: 'street-food', to: 'topics/travel/', name: tx('Korea Travel', '한국 여행'), text: tx('Seoul, Busan, Jeju and K-drama spots', '서울 · 부산 · 제주, 드라마 촬영지') },
+  { key: 'learn', icon: 'hangeul', to: 'learn/', name: tx('Learn Korean', '한국어'), text: tx('The words Koreans really use', '한국인이 진짜 쓰는 말') },
+  { key: 'europe', icon: 'totes', to: 'from-europe/', name: tx('My Life in Europe', '나의 유럽 생활'), text: tx('A Korean living in Budapest', '부다페스트 사는 한국인') },
 ];
 // Live "this month's no.1" strip: names + photos for every vote item, filled from /api/votes on the client.
 const voteBoards = [
@@ -77,8 +77,11 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
     knowsAbout: ['K-pop', 'Korea travel', 'Korean language', 'K-dramas', 'Seoul'] },
 ] }}>
   <section class="hero">
+    <div class="htext">
     <h1>{ja ? <>推しみたいに、<span class="nw">韓国を旅しよう</span></> : lang === 'id' ? <>Jelajahi Korea seperti <span class="nw">idola K-pop favoritmu</span></> : lang === 'hu' ? <>Fedezd fel Koreát úgy, mint <span class="nw">kedvenc K-pop sztárjaid</span></> : lang === 'es' ? <>Vive Corea como tus <span class="nw">estrellas del K-pop</span></> : lang === 'de' ? <>Erlebe Korea wie deine <span class="nw">liebsten K-Pop-Stars</span></> : en ? <>Experience Korea like your <span class="nw">favorite K-pop stars</span></> : <>최애처럼, <span class="nw">한국을 여행해 보세요</span></>}</h1>
     <p class="lead">{tx('A Korean friend shows you the cafés, stages and streets from K-pop and K-dramas, and how to get there.', 'K-pop과 K-드라마 속 카페, 무대, 거리를 한국인 친구가 가는 법까지 알려 줘요.')}</p>
+    </div>
+    <figure class="crew"><img src="/stickers/mascot/group.webp" alt={tx('The KChingu crew: four illustrated friends with a lightstick, tote bags and street food', 'KChingu 친구들: 응원봉, 에코백, 길거리 음식을 든 일러스트 캐릭터 넷')} width="456" height="360" loading="eager" decoding="async" /><figcaption>{tx('AI illustration', 'AI 일러스트')}</figcaption></figure>
   </section>
 
   <nav class="doors" aria-label={tx('Main sections', '주요 메뉴')}>
@@ -103,6 +106,7 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
       <section class={`dsec ${d.key}`} id={`sec-${d.key}`}>
         <div class="shead">
           <h2><span class="num">0{i + 1}</span>{d.name}</h2>
+          <span class="sicon"><img src={`/stickers/kc/icon-${d.icon}.webp`} alt="" width="56" height="56" loading="lazy" decoding="async" /><em title={tx('AI illustration', 'AI 일러스트')}>AI</em></span>
           <span class="sub">{d.text}</span>
           {d.key === 'culture' && <a class="votecta" href={href(lang, 'vote/')}>🗳️ {tx('Daily fan vote', '오늘의 최애 투표')} →</a>}
           <a class="see" href={href(lang, d.to)}>{t.seeAll}</a>
@@ -201,7 +205,15 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
 </script>
 
 <style>
-  .hero { margin:34px 0 18px; max-width:720px; }
+  .hero { margin:34px 0 18px; display:flex; align-items:center; gap:18px 28px; }
+  .hero .htext { max-width:720px; flex:1 1 auto; }
+  .crew { margin:0; flex:0 0 auto; position:relative; width:min(300px,32vw); }
+  .crew img { width:100%; height:auto; display:block; filter:drop-shadow(0 6px 14px rgba(0,0,0,.12)); }
+  .crew figcaption { position:absolute; right:0; bottom:-4px; font-size:.62rem; font-weight:700; color:var(--muted); background:rgba(255,255,255,.85); padding:1px 7px; border-radius:999px; }
+  @media (max-width:640px) { .hero { flex-direction:column; align-items:flex-start; } .crew { width:min(170px,48vw); align-self:center; } }
+  .sicon { position:relative; display:inline-flex; align-items:center; align-self:center; }
+  .sicon img { width:44px; height:44px; object-fit:contain; display:block; }
+  .sicon em { position:absolute; right:-6px; bottom:-4px; font-style:normal; font-size:.55rem; font-weight:800; color:#fff; background:rgba(0,0,0,.5); padding:0 4px; border-radius:6px; }
   .tripcta { display:flex; gap:14px; align-items:center; margin:18px 0 6px; padding:16px 18px; border-radius:18px; background: linear-gradient(135deg, #eef1ff, #fff0f4); border:1px solid var(--line); text-decoration:none; color: var(--text); }
   .tripcta .ti { font-size:2.2rem; } .tripcta strong { display:block; font-size:1.1rem; } .tripcta small { color: var(--muted); font-weight:600; }
   .hero h1 { margin:0 0 8px; font-size: clamp(1.8rem, 4.6vw, 2.7rem); line-height:1.2; }
