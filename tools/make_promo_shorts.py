@@ -176,7 +176,7 @@ def render(name, slides):
         num = pill(str(s['n']), F('Black', 60), PINK, 'white') if 'n' in s else None
         cta = pill(s.get('cta', 'Full guide · link in bio'), F('Black', 46), ACCENT, (20, 20, 20)) if last else None
         url = pill('kchingu.net', F('Bold', 40), (255, 255, 255, 235), (20, 20, 20)) if last and 'kchingu.net' not in s.get('cta', '') else None
-        ai = pill('AI illustration', ai_font, (0, 0, 0, 150), (255, 255, 255)) if s.get('ai') else None
+        ai = None  # owner 12-06: no per-image AI labels; AI use is disclosed on /about/
         credit = s.get('credit', '')
         mas = mascot(s.get('mascot', MASCOTS[zlib.crc32(name.encode()) % 4])) if last and s.get('mascot', 1) else None
         st = sticker(s['st']) if s.get('st') else None
@@ -225,12 +225,10 @@ def render(name, slides):
                 s2 = fade_alpha(st.resize((max(1, int(st.width * sc)), max(1, int(st.height * sc)))), a)
                 sy = top - 60 - st.height - (110 if num else 0)
                 fr.alpha_composite(s2, (CX - s2.width // 2, sy + (st.height - s2.height) // 2 + fl))
-                if a > 0.6 and not mas: fr.alpha_composite(stl, (W - stl.width - 50, 112))
             if mas:
                 a = ease((t - 0.25) / 0.45); bob = int(8 * np.sin(t * 5))
                 mx = W - SAFE_R - mas.width + 60; my = H - mas.height - 30 + int(260 * (1 - a)) + bob
                 fr.alpha_composite(fade_alpha(mas, min(1, a * 1.5)), (mx, my))
-                if a > 0.5: fr.alpha_composite(mlabel, (mx + mas.width // 2 - mlabel.width // 2, H - 52))
             fr = fr.convert('RGB')
             if prev is not None and i < nf: fr = Image.blend(prev, fr, (i + 1) / (nf + 1))
             p.stdin.write(fr.tobytes())

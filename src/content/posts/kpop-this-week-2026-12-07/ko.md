@@ -55,7 +55,7 @@ sources:
 **한국에서 화제**
 - **이삭토스트** 알바생 1인칭 영상이 1000만 뷰를 넘었고, 본사가 알바생에게 포상했어요. 👉 [한국인이 계속 보는 이유](/ko/posts/isaac-toast-part-timer-vlog-viral/)
 
-<figure class="photo"><img src="/stickers/kc/lightstick.webp" alt="분홍색 K-pop 응원봉" loading="lazy" style="max-width:260px;margin:0 auto;display:block" /><figcaption>AI 일러스트</figcaption></figure>
+<figure class="photo"><img src="/stickers/kc/lightstick.webp" alt="분홍색 K-pop 응원봉" loading="lazy" style="max-width:260px;margin:0 auto;display:block" /></figure>
 
 ## 이번 주 일정 (12월 7\~13일)
 

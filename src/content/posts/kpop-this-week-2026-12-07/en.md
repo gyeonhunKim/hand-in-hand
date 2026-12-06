@@ -55,7 +55,7 @@ Every Monday your Korean chingu sums up the K-pop week in one page: what happene
 **Viral in Korea**
 - A first-person video of an **Isaac Toast** part-timer passed 10 million views, and the company rewarded the worker. 👉 [Why Koreans can't stop watching](/posts/isaac-toast-part-timer-vlog-viral/)
 
-<figure class="photo"><img src="/stickers/kc/lightstick.webp" alt="A pink K-pop lightstick" loading="lazy" style="max-width:260px;margin:0 auto;display:block" /><figcaption>AI illustration</figcaption></figure>
+<figure class="photo"><img src="/stickers/kc/lightstick.webp" alt="A pink K-pop lightstick" loading="lazy" style="max-width:260px;margin:0 auto;display:block" /></figure>
 
 ## Coming up this week (7–13 Dec)
 

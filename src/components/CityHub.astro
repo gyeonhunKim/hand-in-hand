@@ -85,7 +85,7 @@ const LOCAL = [
   { slug: 'top5-korean-convenience-store', icon: '🏪', en: 'Convenience stores', ko: '편의점', t: ['The 24-hour heart of Korean life', '24시간 한국 생활의 중심'] },
   { slug: 'korean-street-food-guide', icon: '🍢', en: 'Street food', ko: '길거리 음식', t: ['Tteokbokki, hotteok, eomuk and more', '떡볶이, 호떡, 어묵'] },
 ].filter((x) => live.has(x.slug));
-// The owner's AI illustrations (generic scenes, labelled; never presented as photos of the real place).
+// The owner's illustrations (generic scenes; AI use is disclosed once on /about/; never presented as photos of the real place).
 const SCENES = city === 'seoul' ? [
   { img: 'hanbok-palace', en: 'A palace morning in hanbok', ko: '한복 입고 고궁 나들이' },
   { img: 'hangang-chimaek', en: 'Chimaek on the Han River', ko: '한강 치맥' },
@@ -114,7 +114,7 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
     <ol class="ch-picks">{CITY.picks.map((p) => <li set:html={md(en ? p[0] : p[1])} />)}</ol>
     {SCENES.length > 0 && (
       <div class="ch-scenes">
-        {SCENES.map((x) => <figure><img src={`/stickers/kc/web-${x.img}.webp`} alt={tx(x.en, x.ko)} width="480" height="420" loading="lazy" decoding="async" /><figcaption>{tx(x.en, x.ko)}<em>{tx('AI illustration', 'AI 일러스트')}</em></figcaption></figure>)}
+        {SCENES.map((x) => <figure><img src={`/stickers/kc/web-${x.img}.webp`} alt={tx(x.en, x.ko)} width="480" height="420" loading="lazy" decoding="async" /><figcaption>{tx(x.en, x.ko)}</figcaption></figure>)}
       </div>
     )}
   </section>
