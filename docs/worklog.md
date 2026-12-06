@@ -68,6 +68,7 @@ Whoever picks up lane A next: start here. Owner talks in Korean, wants short ans
 - 12-06 (A): New who-is-bts-suga + who-is-bts-jhope (en+ko); all 7 BTS members have pages, linked from who-are-bts. Commons 429 all afternoon: both use the BTS group CC photo for now; TODO add individual CC photos (e.g. "Suga, J-Hope, and RM at the 2022 Fact Music Awards", CC BY-SA 4.0) + cc-bts-rm-2025.
 - 12-06 (A): Build warnings fixed (availability lookup, titles.ts). Posts with a body FAQ ("**Q?** A" under ## FAQ / 자주 묻는 질문 / よくある質問 / Preguntas frecuentes / GYIK) now send FAQPage JSON-LD in every language (~420 pages); skipped where EN faqs.json already sends one.
 - 12-06 (A): New hungary-notes-christmas-korea-vs-hungary (en/ko/hu; owner's idea + owner's own working-Saturday experience; HU 24 Dec holiday per Act LXXII of 2026); asks readers to comment their country. Linked from christmas-europe-vs-korea. Also: max-image-preview:large meta.
+- 12-06 (A): Owner connected Metricool (claude.ai connector, loads from the next session). Promo drafts for 7–13 Dec in docs/promo/2026-12-week2.md (IG/TikTok/FB/Shorts + hashtags + UTM, no celeb photos). Next session: check networks/best times, schedule after owner OK.
 - **Next ideas (not started):**
   - Add a "follow this idol in Korea" box to profiles, linking to `/idol-trips/` and venues.
   - Next profiles: Jimin, Han, Haechan, An Yujin, Mingyu (verify birthdays, sources, lawsuit-safe).
