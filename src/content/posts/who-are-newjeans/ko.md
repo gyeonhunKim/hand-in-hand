@@ -4,6 +4,7 @@ description: "뉴진스를 외국인 친구에게 소개하는 가이드. 멤버
 category: idols
 sticker: cat/party
 image: /photos/cc-grp-newjeans.webp
+updatedDate: 2026-12-06T09:00:00Z
 pubDate: 2026-12-05T10:30:00Z
 words: ["choeae", "saengil-cafe", "maknae"]
 sources:
@@ -57,6 +58,25 @@ sources:
 - **2026년 12월:** 컴백 일정은 아직 발표되지 않았어요. 어도어는 추후 공지하겠다는 입장이에요.
 
 공식 소식이 나오면 업데이트할게요.
+
+## 타임라인
+
+| 언제 | 무엇 |
+|---|---|
+| 2022.7.22 | 데뷔 "Attention" |
+| 2022.8 | "Hype Boy" 챌린지 |
+| 2022.12 | "Ditto" |
+| 2023.7 | "Super Shy", "ETA" |
+| 2024 | "How Sweet", "Supernatural" |
+| 2025.11 | 해린·혜인·하니 어도어 복귀 |
+| 2025.12 | 어도어, 다니엘 계약 해지 발표 |
+| 2026.12 | "OMG" 스포티파이 10억 스트리밍 |
+
+## 자주 묻는 질문
+
+**컴백해요?** 2026년 12월 기준 발표된 일정은 없어요.
+
+**팬덤 이름?** 버니즈.
 
 생일카페: [K팝 생일카페 가이드](/ko/posts/kpop-birthday-cafe-guide/) · [지금 한국 K팝](/ko/kpop-korea-now/)
 

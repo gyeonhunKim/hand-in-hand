@@ -4,6 +4,7 @@ description: "NewJeans (뉴진스) explained by a Korean: the members and birthd
 category: idols
 sticker: cat/party
 image: /photos/cc-grp-newjeans.webp
+updatedDate: 2026-12-06T09:00:00Z
 pubDate: 2026-12-05T10:30:00Z
 words: ["choeae", "saengil-cafe", "maknae"]
 sources:
@@ -60,6 +61,27 @@ Only what the agency announced and major outlets reported:
 - **December 2026:** no comeback date has been announced. ADOR says plans will be shared later.
 
 We'll update this post when there's official news.
+
+## Timeline
+
+| When | What |
+|---|---|
+| 22 Jul 2022 | Debut with "Attention" (ADOR) |
+| Aug 2022 | "Hype Boy" dance challenge goes global |
+| Dec 2022 – Jan 2023 | "Ditto" and "OMG" (single album *OMG*) |
+| Jul 2023 | *Get Up* with "Super Shy" and "ETA" |
+| 2024 | "How Sweet" and "Supernatural" |
+| Nov 2025 | Haerin, Hyein and Hanni confirm return to ADOR |
+| Dec 2025 | ADOR announces the end of Danielle's contract |
+| Dec 2026 | "OMG" passes 1 billion Spotify streams |
+
+## FAQ
+
+**How many members are in NewJeans now?** ADOR has confirmed Haerin, Hyein and Hanni; talks with Minji were reported as ongoing. Danielle's contract was ended by ADOR in December 2025.
+
+**Is NewJeans making a comeback?** No date has been announced as of December 2026.
+
+**What's the fandom called?** Bunnies (버니즈).
 
 ## Korean phrases for Bunnies
 

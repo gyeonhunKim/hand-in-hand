@@ -22,6 +22,8 @@ sources:
 | **데뷔** | 2018년 3월 25일 "District 9" |
 | **팬덤** | 스테이 |
 
+<figure class="photo"><img src="/photos/cc-star-han.webp" alt="Han of Stray Kids" loading="lazy" /><figcaption>한, 2026년 6월. 사진: K-POPIT 케이팝잇 / <a href="https://commons.wikimedia.org/wiki/File:Han_of_Stray_Kids,_June_20,_2026_(1).png" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/" rel="nofollow">CC BY 4.0</a></figcaption></figure>
+
 ## 쓰리라차
 
 데뷔 전부터 **방찬·창빈·한**이 함께 음악을 만든 팀이에요. 지금도 스키즈 곡 대부분을 직접 써서 '자체 제작 아이돌'로 불려요. 한의 속사포 랩은 스키즈의 트레이드마크예요.
@@ -36,6 +38,25 @@ sources:
 
 - **솔로 싱글:** 2026년 6월 JYP가 한의 솔로 디지털 싱글 **'back to life'** 발매를 발표했어요 (코리아타임스/연합뉴스).
 - 스키즈 활동은 [스트레이 키즈 소개](/ko/posts/who-are-stray-kids/)에서.
+
+## 타임라인
+
+| 언제 | 무엇 |
+|---|---|
+| 2000.9.14 | 인천 출생 |
+| 2017 | 방찬·창빈과 쓰리라차로 활동, Mnet 서바이벌 〈스트레이 키즈〉 출연 |
+| 2018.3.25 | 스트레이 키즈 데뷔 "District 9" |
+| 2020 | "神메뉴" 히트 |
+| 2022 | "MANIAC", 빌보드 200 첫 1위 (ODDINARY) |
+| 2026.6 | 솔로 디지털 싱글 "back to life" |
+
+## 자주 묻는 질문
+
+**본명은?** 한지성. "한"은 성이에요.
+
+**쓰리라차 멤버?** 네, 방찬·창빈과 함께예요.
+
+**팬덤 이름?** 스테이.
 
 ## 생일: 9월 14일
 

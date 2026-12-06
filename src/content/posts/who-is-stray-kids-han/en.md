@@ -23,6 +23,8 @@ sources:
 | **Role** | Rapper, vocalist, songwriter and producer |
 | **Fandom** | STAY (스테이) |
 
+<figure class="photo"><img src="/photos/cc-star-han.webp" alt="Han of Stray Kids" loading="lazy" /><figcaption>Han, June 2026. Photo: K-POPIT 케이팝잇 / <a href="https://commons.wikimedia.org/wiki/File:Han_of_Stray_Kids,_June_20,_2026_(1).png" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/" rel="nofollow">CC BY 4.0</a></figcaption></figure>
+
 ## 3RACHA: the trio behind the songs
 
 Before debut, **Bang Chan, Changbin and Han** made music together as **3RACHA**. They still write and produce most of Stray Kids' songs, which is why fans call the group "self-producing". Han's fast rap verses are one of the group's trademarks.
@@ -44,6 +46,27 @@ Before debut, **Bang Chan, Changbin and Han** made music together as **3RACHA**.
 
 - **Solo single:** JYP Entertainment announced Han's solo digital single **"back to life"** in June 2026 (Korea Times / Yonhap).
 - **Stray Kids:** the group kept touring and releasing music; see [Who are Stray Kids](/posts/who-are-stray-kids/).
+
+## Timeline
+
+| When | What |
+|---|---|
+| 14 Sep 2000 | Born in Incheon |
+| 2017 | Makes music as 3RACHA with Bang Chan and Changbin; appears on the Mnet survival show *Stray Kids* |
+| 25 Mar 2018 | Stray Kids debut with "District 9" |
+| 2020 | "God's Menu" becomes a breakthrough hit |
+| 2022 | "MANIAC" era; Stray Kids' first Billboard 200 No. 1 (*ODDINARY*) |
+| Jun 2026 | Solo digital single "back to life" (JYP) |
+
+## FAQ
+
+**What is Han's real name?** Han Ji-sung (한지성). "Han" is his family name.
+
+**Is Han in 3RACHA?** Yes, with Bang Chan and Changbin. 3RACHA writes and produces most Stray Kids songs.
+
+**What's Stray Kids' fandom called?** STAY (스테이).
+
+**Does Han have solo music?** Yes: "back to life", a digital single announced by JYP in June 2026.
 
 ## Birthday: 14 September
 

@@ -34,9 +34,32 @@ sources:
 | 2023 | 손오공 (Super) |
 | 2024 | MAESTRO |
 
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="" loading="lazy" /><figcaption>A sea of lightsticks: CARATs wait for SEVENTEEN. Illustration: KChingu</figcaption></figure>
+
 ## Military service
 
 PLEDIS Entertainment announced in August 2026 that Mingyu would start **alternative service as a social service agent on 10 September 2026**. No official send-off event was held, and the agency asked fans **not to visit his workplace**. Seungkwan and Dino enlisted on 26 October. More: [K-pop idols in military service now](/posts/kpop-idols-military-service-now/)
+
+## Timeline
+
+| When | What |
+|---|---|
+| 6 Apr 1997 | Born in Anyang, Gyeonggi |
+| 26 May 2015 | SEVENTEEN debut with "Adore U" |
+| 2016 | "Very Nice" becomes a fan anthem |
+| 2017 | "Don't Wanna Cry" |
+| 2024 | "MAESTRO" |
+| 10 Sep 2026 | Starts alternative service as a social service agent (PLEDIS) |
+
+## FAQ
+
+**When does Mingyu come back?** PLEDIS hasn't announced a discharge date. Social service agents in Korea serve 21 months.
+
+**Can fans visit him?** No. PLEDIS asked fans not to visit his workplace.
+
+**What unit is Mingyu in?** SEVENTEEN's hip-hop unit, with S.Coups, Wonwoo and Vernon.
+
+**What's SEVENTEEN's fandom called?** CARAT (캐럿).
 
 ## Birthday: 6 April
 
