@@ -2,8 +2,6 @@
 import { mk } from '../i18n/tr';
 import Base from '../layouts/Base.astro';
 import PostCard from './PostCard.astro';
-import groupsData from '../data/idol-groups.json';
-import starsData from '../data/stars.json';
 import SpeakScript from './SpeakScript.astro';
 import TodayStrip from './TodayStrip.astro';
 import FavHome from './FavHome.astro';
@@ -31,14 +29,6 @@ const secDefs = [
   { key: 'learn', icon: 'hangeul', to: 'learn/', name: tx('Learn Korean', '한국어'), text: tx('The words Koreans really use', '한국인이 진짜 쓰는 말') },
   { key: 'europe', icon: 'totes', to: 'from-europe/', name: tx('My Life in Europe', '나의 유럽 생활'), text: tx('A Korean living in Budapest', '부다페스트 사는 한국인') },
 ];
-// Live "this month's no.1" strip: names + photos for every vote item, filled from /api/votes on the client.
-const voteBoards = [
-  { key: 'boy-groups', label: tx('Boy group', '보이그룹'), list: (groupsData as any)['boy-groups'] },
-  { key: 'girl-groups', label: tx('Girl group', '걸그룹'), list: (groupsData as any)['girl-groups'] },
-  { key: 'male-stars', label: tx('Male star', '남자 스타'), list: (starsData as any)['male-stars'] },
-  { key: 'female-stars', label: tx('Female star', '여자 스타'), list: (starsData as any)['female-stars'] },
-];
-const voteItems = Object.fromEntries(voteBoards.map((b) => [b.key, Object.fromEntries(b.list.map((g: any) => [g.id, { n: en ? g.name : g.ko, img: g.photo?.src ?? '', a: g.type ? `star-${g.id}` : g.id }]))]));
 // Traffic comes from K-pop fans: idols, music and "who's in it" drama posts (not filming guides).
 // Only posts with a real photo (owner, 12-05): no text-only cards in this section.
 // One post per group/person (owner, 12-06): not four BTS members in a row. Key = first word of the slug after "who-is/who-are".
@@ -108,19 +98,12 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
           <span class="sub">{d.text}</span>
           <a class="see" href={href(lang, d.to)}>{t.seeAll}</a>
         </div>
-        {d.key === 'culture' && (
-          <div class="vleaders" data-vleaders hidden>
-            <p class="vl-t">{tx('🏆 No.1 this month (live)', '🏆 이번 달 1위 (실시간)')}</p>
-            <div class="vl-row">{voteBoards.map((b) => <a class="vl" data-vl={b.key} href={href(lang, 'vote/')} hidden><img alt="" loading="lazy" /><span><small>{b.label}</small><b></b></span></a>)}</div>
-          </div>
-        )}
         {d.key === 'europe'
           ? <ul class="elist">{sc.cards.map((p: any) => <li><a href={href(lang, `posts/${slugOf(p)}/`)}>{p.data.title}</a></li>)}</ul>
           : <div class="grid">{sc.cards.map((p: any) => <PostCard lang={lang} post={p} seen={seenImgs} />)}</div>}
       </section>
     );
   })}
-  <script type="application/json" data-vitems set:html={JSON.stringify(voteItems)} />
 
   <section class="popular" data-popular>
     <h2>❤️ {t.popular}</h2>
@@ -144,21 +127,6 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
 </Base>
 
 <script>
-  // "No.1 this month": top item per vote board (hidden until a board has votes).
-  const vl = document.querySelector<HTMLElement>('[data-vleaders]');
-  if (vl) {
-    const items = JSON.parse(document.querySelector('[data-vitems]')!.textContent || '{}');
-    vl.querySelectorAll<HTMLAnchorElement>('[data-vl]').forEach((a) => {
-      const board = a.dataset.vl!;
-      fetch(`/api/votes?board=${board}`).then((r) => r.ok ? r.json() : null).then((d) => {
-        if (!d) return; const top = Object.entries(d.counts as Record<string, number>).sort((x, y) => y[1] - x[1])[0];
-        const it = top && items[board]?.[top[0]]; if (!it || !top[1]) return;
-        a.querySelector('b')!.textContent = it.n; const img = a.querySelector('img')!;
-        if (it.img) img.src = it.img; else img.remove();
-        a.href = `${a.getAttribute('href')}#${it.a}`; a.hidden = false; vl.hidden = false;
-      }).catch(() => {});
-    });
-  }
   // "Most loved": tabs per section; rank by reactions + comments, fill up to 5 with posts that have none yet (shown as 0).
   const box = document.querySelector<HTMLElement>('[data-popular]');
   if (box) {
@@ -235,11 +203,6 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
   .shead .see { margin-left:auto; }
   .dnum { position:absolute; top:12px; left:14px; z-index:2; font-size:.78rem; font-weight:900; letter-spacing:.06em; color:#fff; background: rgba(0,0,0,.35); backdrop-filter: blur(4px); padding:3px 8px; border-radius:999px; }
   @media (max-width: 640px) { .shead .sub { display:none; } }
-  .vleaders { margin: 0 0 16px; } .vl-t { margin:0 0 8px; font-weight:800; font-size:.95rem; }
-  .vl-row { display:grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap:8px; }
-  .vl { display:flex; align-items:center; gap:8px; padding:6px 10px 6px 6px; border-radius:14px; background:#fff; border:1px solid var(--line); text-decoration:none; color:var(--text); }
-  .vl[hidden] { display:none; } .vl img { width:44px; height:44px; border-radius:50%; object-fit:cover; object-position:50% 25%; flex:none; }
-  .vl span { display:flex; flex-direction:column; min-width:0; } .vl small { color:var(--muted); font-size:.72rem; } .vl b { font-size:.92rem; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
   .see { font-size:.9rem; font-weight:700; margin-left:8px; text-decoration:none; }
   .grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap:16px; }
   /* Phones: section cards swipe sideways instead of stacking (owner, 12-06: the homepage was ~13 screens long). */
