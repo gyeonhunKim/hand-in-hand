@@ -70,3 +70,5 @@ Bonus: Naksan is most beautiful in **autumn** and on clear winter nights. Summer
 At the top, say what every Korean says: **와, 야경 진짜 예쁘다!** (*wa, yagyeong jinjja yeppeuda*) = "Wow, the night view is so pretty!" **야경** (*yagyeong*) = night view.
 
 </div>
+
+KPop Demon Hunters fan? The Rumi and Jinu wall is in Naksan Park: [KPop Demon Hunters Seoul places](/posts/kpop-demon-hunters-seoul-places/).

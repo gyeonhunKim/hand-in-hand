@@ -70,3 +70,5 @@ sources:
 외국인 친구에게: 꼭대기에서 **와, 야경 진짜 예쁘다!** **야경** = night view.
 
 </div>
+
+케데헌 팬이라면: 루미와 진우의 성곽길이 낙산공원이에요. [케데헌 서울 명소 6곳](/ko/posts/kpop-demon-hunters-seoul-places/)

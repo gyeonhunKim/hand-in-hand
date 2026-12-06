@@ -53,3 +53,5 @@ My honest tips:
 **야경 진짜 예쁘다!** (*yagyeong jinjja yeppeuda*) = The night view is so pretty! **사진 찍어 주실 수 있어요?** = Could you take a photo for me?
 
 </div>
+
+KPop Demon Hunters fan? The Rumi and Jinu wall is in Naksan Park: [KPop Demon Hunters Seoul places](/posts/kpop-demon-hunters-seoul-places/).

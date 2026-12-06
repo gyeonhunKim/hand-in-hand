@@ -1,6 +1,9 @@
 {
  "_note": "Reader-facing site updates (newest first). Shown in the footer (latest one) and on /updates/. en + ko required; other languages optional (fall back to en). link = path without language prefix.",
  "items": [
+  {"date": "2026-12-06", "link": "posts/kpop-demon-hunters-seoul-places/",
+   "en": "New: KPop Demon Hunters in real life. 6 Seoul places from the film (Naksan Park, Namsan, Bukchon, the museum's tiger and magpie), a one-day route, and the Oscars and sequel news.",
+   "ko": "새 글: 케데헌 성지순례. 낙산공원, 남산, 북촌, 박물관 까치호랑이까지 영화 속 서울 6곳과 하루 코스, 아카데미·속편 소식."},
   {"date": "2026-12-06", "link": "posts/bts-mv-filming-locations-korea/",
    "en": "New: BTS music video filming locations in Korea. The “Spring Day” station (by train again since 2025), Save Me's Saemangeum, Young Forever and Daechwita.",
    "ko": "새 글: BTS 뮤직비디오 촬영지 여행. 교외선으로 다시 갈 수 있는 ‘봄날’ 일영역, ‘Save Me’ 새만금, Young Forever, 대취타."},

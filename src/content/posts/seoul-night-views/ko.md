@@ -53,3 +53,5 @@ image: /photos/kto-seoul-night-river.webp
 외국인 친구에게 알려 줄 말: **야경 진짜 예쁘다!** / **사진 찍어 주실 수 있어요?**
 
 </div>
+
+케데헌 팬이라면: 루미와 진우의 성곽길이 낙산공원이에요. [케데헌 서울 명소 6곳](/ko/posts/kpop-demon-hunters-seoul-places/)
