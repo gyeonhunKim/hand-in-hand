@@ -1,9 +1,10 @@
-"""Weekly promo shorts (1080x1920, no music) for TikTok / Reels / Shorts, scheduled via Metricool.
+"""Weekly promo shorts (1080x1920, with our own generated background music: no licence or Content ID issues) for TikTok / Reels / Shorts, scheduled via Metricool.
 Reuses the look of make_shorts.py. A slide uses a photo file from public/photos (with its own credit line)
 or a coloured card with a sticker. No celebrity photos (promo rule).
 Writes public/promo-videos/<name>.mp4 (committed, so Metricool can fetch https://kchingu.net/promo-videos/<name>.mp4).
 Run: python3 tools/make_promo_shorts.py [name ...]"""
-import sys, subprocess
+import sys, subprocess, wave, zlib
+import numpy as np
 from PIL import Image
 import make_shorts as ms
 
@@ -18,11 +19,48 @@ def overlay(base, text, credit, big):
         ImageDraw.Draw(im).text((ms.W // 2, ms.H - 70), credit, font=ms.F('SemiBold', 26), fill=(230, 230, 230), anchor='mm')
     return im
 
+SR = 44100
+def bgm(path, seconds, seed):
+    """Light pop loop made from scratch (pad + arpeggio + bass + soft beat), so no one else owns it."""
+    rng = np.random.default_rng(seed)
+    bpm = [100, 108, 116, 124][seed % 4]; beat = 60 / bpm; root = 48 + [0, 2, 5, 7, 9][seed % 5]
+    prog = [[0, 4, 7], [7, 11, 14], [9, 12, 16], [5, 9, 12]]  # I V vi IV
+    if seed % 2: prog = [prog[2], prog[3], prog[0], prog[1]]
+    n = int(seconds * SR); out = np.zeros(n); t = np.arange(n) / SR
+    hz = lambda m: 440 * 2 ** ((m - 69) / 12)
+    def tone(f, start, dur, amp, shape):
+        a, b = int(start * SR), min(n, int((start + dur) * SR))
+        if a >= n: return
+        tt = np.arange(b - a) / SR
+        w = np.sin(2 * np.pi * f * tt) + 0.3 * np.sin(4 * np.pi * f * tt) if shape == 'pluck' else np.sin(2 * np.pi * f * tt) + 0.15 * np.sin(6 * np.pi * f * tt)
+        env = np.exp(-tt * (7 if shape == 'pluck' else 0.6)) * np.minimum(1, tt / 0.01)
+        out[a:b] += amp * w * env
+    bar = beat * 4; i = 0
+    while i * bar < seconds:
+        ch = prog[i % 4]
+        for m in ch: tone(hz(root + 12 + m), i * bar, bar, 0.05, 'pad')
+        tone(hz(root - 12 + ch[0]), i * bar, bar / 2, 0.16, 'pad'); tone(hz(root - 12 + ch[0]), i * bar + bar / 2, bar / 2, 0.14, 'pad')
+        arp = [ch[0], ch[1], ch[2], ch[1] + 12, ch[2], ch[1], ch[0] + 12, ch[2]]
+        for k, m in enumerate(arp): tone(hz(root + 24 + m), i * bar + k * beat / 2, beat / 2, 0.07, 'pluck')
+        for k in range(4):
+            a = int((i * bar + k * beat) * SR); kl = min(n - a, int(0.15 * SR))
+            if kl > 0:
+                kt = np.arange(kl) / SR; out[a:a + kl] += 0.35 * np.sin(2 * np.pi * (50 + 80 * np.exp(-kt * 30)) * kt) * np.exp(-kt * 18)
+            h = int((i * bar + k * beat + beat / 2) * SR); hl = min(n - h, int(0.05 * SR))
+            if hl > 0: out[h:h + hl] += 0.04 * rng.standard_normal(hl) * np.exp(-np.arange(hl) / SR * 80)
+        i += 1
+    fade = int(1.5 * SR); out[-fade:] *= np.linspace(1, 0, fade); out[:int(0.3 * SR)] *= np.linspace(0, 1, int(0.3 * SR))
+    out = (out / (np.abs(out).max() + 1e-9) * 0.6 * 32767).astype(np.int16)
+    with wave.open(str(path), 'wb') as w:
+        w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes(out.tobytes())
+
 def render(name, slides):
     path = OUT / f'{name}.mp4'
+    music = ms.ROOT / f'social/{name}-bgm.wav'; music.parent.mkdir(exist_ok=True)
+    bgm(music, len(slides) * ms.SLIDE, zlib.crc32(name.encode()))
     n = int(ms.SLIDE * ms.FPS); nf = int(ms.FADE * ms.FPS)
     cmd = ['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{ms.W}x{ms.H}', '-r', str(ms.FPS), '-i', '-',
-           '-f', 'lavfi', '-i', 'anullsrc=r=44100:cl=stereo', '-shortest',
+           '-i', str(music), '-shortest',
            '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-preset', 'medium', '-crf', '26', '-c:a', 'aac', '-movflags', '+faststart', str(path)]
     p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     prev = None
