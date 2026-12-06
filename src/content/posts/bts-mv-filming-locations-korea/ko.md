@@ -2,6 +2,7 @@
 title: "BTS 뮤직비디오 촬영지 여행: 봄날 일영역, 세이브미 새만금, Young Forever 모산비행장, 대취타"
 description: "방탄소년단 뮤비 속 그곳으로: 2025년 교외선 재개통으로 기차로 갈 수 있게 된 ‘봄날’ 일영역, ‘Save Me’ 부안 새만금, ‘Young Forever’ 제천 모산비행장, Agust D ‘대취타’ 용인 대장금파크, 앨범 재킷 버스정류장까지. 가는 법과 아미 매너."
 category: travel
+series: idoltrip
 sticker: hanguk
 thumb: "BTS 뮤비 촬영지"
 image: /photos/cc-grp-bts.webp

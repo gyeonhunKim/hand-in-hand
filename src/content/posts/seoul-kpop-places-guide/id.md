@@ -2,6 +2,7 @@
 title: "Panduan Ziarah K-pop di Seoul: Gedung Agensi, Music Show, Pop-up & Rute 2 Hari (oleh Orang Korea)"
 description: "Panduan Seoul untuk fans K-pop dari seorang Korea: alamat dan stasiun terdekat HYBE, SM (KWANGYA), JYP dan YG, cara orang asing menonton music show langsung, lokasi pop-up, rute 2 hari, dan etika yang diharapkan fans Korea."
 category: travel
+series: idoltrip
 sticker: tower
 image: /photos/kto-hongdae.webp
 pubDate: 2026-12-01T04:46:00Z

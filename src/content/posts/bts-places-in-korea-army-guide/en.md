@@ -2,6 +2,7 @@
 title: "BTS Places in Korea: The ARMY Travel Guide (HYBE, Gyeongbokgung, the BTS Bus Stop & Busan)"
 description: "Planning a BTS pilgrimage? A Korean's guide to the places ARMY visit in Korea: HYBE in Yongsan, Gwanghwamun and Gyeongbokgung, the trainee-days restaurant, the 'You Never Walk Alone' bus stop at Hyangho Beach, Maengbang Beach and Busan, with stations, routes and etiquette."
 category: travel
+series: idoltrip
 sticker: hanguk
 thumb: "BTS 성지순례 · 아미"
 pubDate: 2026-12-04T09:35:00Z

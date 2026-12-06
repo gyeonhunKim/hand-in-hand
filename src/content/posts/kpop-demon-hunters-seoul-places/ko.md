@@ -2,6 +2,7 @@
 title: "케데헌 성지순례: ‘케이팝 데몬 헌터스’ 속 서울 명소 6곳 (낙산공원, 남산, 북촌, 박물관 굿즈)"
 description: "케이팝 데몬 헌터스 속 서울: 루미와 진우가 ‘Free’를 부른 낙산공원 성곽길, N서울타워, 북촌 한옥 지붕, 까치호랑이와 뮷즈의 국립중앙박물관, 목욕탕, 명동까지. 하루 코스와 2026년 아카데미·속편 소식."
 category: travel
+series: idoltrip
 sticker: hanguk
 thumb: "케데헌 서울 투어"
 image: /photos/us-namsan-tower-cable-night.webp

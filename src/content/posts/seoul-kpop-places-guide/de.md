@@ -2,6 +2,7 @@
 title: "Seoul K-Pop-Pilgerreise: Agenturgebäude, Musikshows, Pop-ups & eine 2-Tages-Route (von einem Koreaner)"
 description: "Der Seoul-Guide für K-Pop-Fans von einem Koreaner: Adressen und nächste Stationen von HYBE, SM (KWANGYA), JYP und YG, wie Ausländer eine Live-Musikshow besuchen können, wo die Pop-ups sind, eine 2-Tages-Route und die Etikette, die koreanische Fans erwarten."
 category: travel
+series: idoltrip
 sticker: tower
 image: /photos/kto-hongdae.webp
 pubDate: 2026-12-01T04:46:00Z

@@ -2,6 +2,7 @@
 title: "BTS-helyszínek Koreában: az ARMY útikalauz (HYBE, Kjongbokkung, a BTS-buszmegálló és Puszan)"
 description: "BTS-zarándokútra készülsz? Egy koreai útikalauza az ARMY által felkeresett koreai helyekhez: a jongszani HYBE, Kvanghvamun és Kjongbokkung, a gyakornokévek étterme, a „You Never Walk Alone” buszmegálló a Hyangho-strandon, a Maengbang-strand és Puszan, állomásokkal, útvonalakkal és etikettel."
 category: travel
+series: idoltrip
 sticker: hanguk
 thumb: "BTS 성지순례 · 아미"
 pubDate: 2026-12-04T09:35:00Z

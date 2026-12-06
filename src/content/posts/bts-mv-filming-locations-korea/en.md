@@ -2,6 +2,7 @@
 title: "BTS Music Video Filming Locations in Korea: Spring Day Station, Save Me's Saemangeum, Young Forever & Daechwita"
 description: "Visit the places from BTS music videos: Iryeong Station from “Spring Day” (reachable by train again since 2025), Saemangeum in Buan from “Save Me”, Mosan Airfield in Jecheon from “Young Forever”, Daejanggeum Park from Agust D's “Daechwita” and the album-cover bus stop, with how to get there and fan etiquette."
 category: travel
+series: idoltrip
 sticker: hanguk
 thumb: "BTS 뮤비 촬영지"
 image: /photos/cc-grp-bts.webp

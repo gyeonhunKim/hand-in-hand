@@ -2,6 +2,7 @@
 title: "韓国のBTSゆかりの地:ARMYのための旅行ガイド(HYBE、景福宮、BTSバス停、釜山)"
 description: "BTS聖地巡礼を計画中ですか?韓国人が案内する、ARMYが訪れる韓国のスポットガイド。龍山のHYBE、光化門と景福宮、練習生時代の食堂、香湖海水浴場の「You Never Walk Alone」バス停、孟方海水浴場、釜山まで、最寄り駅、ルート、マナーつきでご紹介します。"
 category: travel
+series: idoltrip
 sticker: hanguk
 thumb: "BTS 성지순례 · 아미"
 pubDate: 2026-12-04T09:35:00Z

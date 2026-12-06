@@ -2,6 +2,7 @@
 title: "KPop Demon Hunters in Real Life: 6 Seoul Places to Visit (Naksan Park, Namsan, Bukchon, Museum Shop)"
 description: "Where to find KPop Demon Hunters in Seoul: Naksan Park's city wall from “Free”, N Seoul Tower, Bukchon rooftops, the National Museum shop with the tiger and magpie, a bathhouse and Myeongdong. A one-day route, plus the 2026 Oscars and sequel news."
 category: travel
+series: idoltrip
 sticker: hanguk
 thumb: "케데헌 서울 투어"
 image: /photos/us-namsan-tower-cable-night.webp

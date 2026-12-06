@@ -2,6 +2,7 @@
 title: "BLACKPINK Places in Korea: a BLINK's Guide to YG, BLACKPINK House, the Museum and MV Spots"
 description: "Where to go in Korea as a BLINK: the YG building in Hapjeong, BLACKPINK House spots in Hongdae and Seodaemun, the National Museum (BLACKPINK's 2026 Deadline project), the “How You Like That” hanbok maker and the “As If It's Your Last” amphitheatre."
 category: travel
+series: idoltrip
 sticker: hanguk
 thumb: "블랙핑크 성지순례"
 image: /photos/cc-grp-blackpink.webp

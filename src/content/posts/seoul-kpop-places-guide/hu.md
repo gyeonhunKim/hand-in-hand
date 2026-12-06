@@ -2,6 +2,7 @@
 title: "Szöuli K-pop zarándokútmutató: ügynökségi épületek, zenei showműsorok, pop-up boltok és 2 napos útvonal (egy koreaitól)"
 description: "A K-pop rajongók szöuli útikalauza egy koreaitól: a HYBE, az SM (KWANGYA), a JYP és a YG címe és a legközelebbi állomás, hogyan nézhetnek külföldiek élő zenei showműsort, hol vannak a pop-up boltok, egy 2 napos útvonal, és az etikett, amit a koreai rajongók elvárnak."
 category: travel
+series: idoltrip
 sticker: tower
 image: /photos/kto-hongdae.webp
 pubDate: 2026-12-01T04:46:00Z

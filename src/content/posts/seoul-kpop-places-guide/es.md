@@ -2,6 +2,7 @@
 title: "Guía de peregrinación K-pop en Seúl: sedes de las agencias, programas de música, pop-ups y una ruta de 2 días (por un coreano)"
 description: "La guía de Seúl para fans del K-pop, escrita por un coreano: direcciones y estaciones más cercanas de HYBE, SM (KWANGYA), JYP y YG, cómo pueden los extranjeros ver un programa de música en directo, dónde están los pop-ups, una ruta de 2 días y la etiqueta que esperan los fans coreanos."
 category: travel
+series: idoltrip
 sticker: tower
 image: /photos/kto-hongdae.webp
 pubDate: 2026-12-01T04:46:00Z

@@ -2,6 +2,7 @@
 title: "Lugares de BTS en Corea: la guía de viaje para ARMY (HYBE, Gyeongbokgung, la parada de bus de BTS y Busan)"
 description: "¿Planeas una peregrinación BTS? La guía de un coreano sobre los lugares que visitan las ARMY en Corea: HYBE en Yongsan, Gwanghwamun y Gyeongbokgung, el restaurante de los días de trainee, la parada de bus de «You Never Walk Alone» en la playa de Hyangho, la playa de Maengbang y Busan, con estaciones, rutas y buenos modales."
 category: travel
+series: idoltrip
 sticker: hanguk
 thumb: "BTS 성지순례 · 아미"
 pubDate: 2026-12-04T09:35:00Z

@@ -2,6 +2,7 @@
 title: "외국인 아미에게 알려 주는 BTS 성지순례 (하이브, 경복궁, BTS 버스정류장, 부산)"
 description: "해외 아미가 한국에서 가는 BTS 성지: 용산 하이브, 광화문과 경복궁, 연습생 시절 식당, 강릉 향호해변 BTS 버스정류장, 삼척 맹방해변, 부산까지. 가는 법, 코스, 매너 정리."
 category: travel
+series: idoltrip
 sticker: hanguk
 thumb: "BTS 성지순례 · 아미"
 pubDate: 2026-12-04T09:35:00Z

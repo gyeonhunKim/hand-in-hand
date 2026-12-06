@@ -133,6 +133,7 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - 'What the subtitles missed' episode posts (need the owner's 3–5 scene notes per episode)
 
 ## Done
+- 2026-12-06 (P, owner): idol-trip series: + tws-shinyu-hometown-yesan-trip (en, ko; Yeongoji S2 ep5 + Weverse "예산 사과 신유"); added `series: idoltrip` to bts-mv-filming-locations-korea, bts-places-in-korea-army-guide, blackpink-places-in-korea-blink-guide, seoul-kpop-places-guide, kpop-demon-hunters-seoul-places (all langs).
 - 2026-12-06 (P, owner): **no more per-image "AI illustration" labels** (removed from home, /go/, city hub, 404, weekly post, video generator). AI use is disclosed once on /about/ ("Illustrations"). Rule in CLAUDE.md updated; still never real idols/people, never shown as a photo of a real place. (Supersedes the label rule in the P → A messages.)
 - 2026-12-06 (owner): **Priority = Google Search traffic first; social/ads are support only.** P: social posts should send people to evergreen, searchable posts; weekly roundup stays.
 - 2026-12-06 (P, owner asked): new weekly series "K-pop This Week", every **Monday 07:00 UTC**, slug `kpop-this-week-YYYY-MM-DD` (en+ko, series `hot` for now; a dedicated series page once there are 3+). P writes it: last week's news (from `src/data/news-archive/` headlines + major outlets, no rumours/legal/health items), this week's releases, birthdays (kpop-korea-live.json), Seoul events, Korean word. First: kpop-this-week-2026-12-07. TODO 12-07: add an updates.json line once it's live.

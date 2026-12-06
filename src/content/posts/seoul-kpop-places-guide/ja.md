@@ -2,6 +2,7 @@
 title: "ソウルK-POP聖地巡礼ガイド:所属事務所ビル・音楽番組・ポップアップ・2日間ルート(韓国人が解説)"
 description: "韓国人が案内するK-POPファンのためのソウルガイド。HYBE、SM(KWANGYA)、JYP、YGの住所と最寄り駅、外国人が音楽番組の公開収録を観覧する方法、ポップアップの場所、2日間のルート、そして韓国のファンが大切にしているマナーまでまとめました。"
 category: travel
+series: idoltrip
 sticker: tower
 image: /photos/kto-hongdae.webp
 pubDate: 2026-12-01T04:46:00Z
