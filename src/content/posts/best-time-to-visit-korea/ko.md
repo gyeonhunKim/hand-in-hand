@@ -45,6 +45,8 @@ sources:
 
 기온은 서울 기준 대략적인 평균이고, 부산과 제주는 겨울이 더 따뜻해요.
 
+**월별 자세한 가이드:** [1월](/ko/posts/korea-in-january-guide/) · [2월](/ko/posts/korea-in-february-guide/) · [3월](/ko/posts/korea-in-march-guide/) (다른 달도 곧 올라와요)
+
 <img class="illus wide" src="/photos/kto-naejangsan.webp" alt="가을의 내장산" width="940" height="627" loading="lazy" />
 
 *가을의 내장산. 사진: 한국관광공사 / 하남기 (공공누리 제1유형).*

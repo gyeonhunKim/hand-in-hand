@@ -1,54 +1,76 @@
 ---
-title: "Korea in March 2027: Weather, First Cherry Blossoms, White Day & What to Pack"
-description: "Visiting Korea in March 2027? A Korean's guide: how warm it gets, where spring and the first cherry blossoms arrive (Jeju, Busan, Jinhae), the 1 March holiday, White Day, fine dust and what to pack."
+title: "Korea in March 2027: Weather, What to Wear, Plum & Early Cherry Blossoms, Festivals"
+description: "Visiting Korea in March? A Korean's guide: the weather and what to wear, plum and yellow sansuyu festivals in the south, the first cherry blossoms in Jeju, Busan and Jinhae, fine dust, White Day, the 1 March holiday and where to go."
 category: travel
-sticker: tiger
-thumb: "3월 한국 · 봄 시작"
+sticker: flag
+thumb: "3월 한국 · 봄꽃"
+pubDate: 2026-12-06T06:00:00Z
 image: /photos/kto-hanbok-spring.webp
-pubDate: 2026-12-04T08:10:00Z
 sources:
+  - { title: "Korea Meteorological Administration press release: Seoul cherry blossoms bloomed on 29 March 2026", url: "https://www.weather.go.kr/kma/flexer/html/press/2026/03/29/ATC202603291603412_b86c30ac-d966-46d4-94a2-02c312fb8a7f.hwp.files/Sections1.html" }
+  - { title: "Money Today: Gwangyang Maehwa Festival, 13–22 March 2026", url: "https://www.mt.co.kr/policy/2026/03/05/2026030309067884462" }
+  - { title: "Weekly Kyunghyang: Gurye Sansuyu Flower Festival (March 2026)", url: "https://weekly.khan.co.kr/article/202603240600001" }
+  - { title: "Seoul Shinmun: 64th Jinhae Gunhangje opens 27 March 2026", url: "https://m.go.seoul.co.kr/news/2026/03/24/20260324500204" }
   - { title: "VisitKorea: festivals and events calendar (official)", url: "https://english.visitkorea.or.kr/" }
-  - { title: "Korea Meteorological Administration (weather)", url: "https://www.weather.go.kr/w/eng/" }
-  - { title: "AirKorea (official air quality)", url: "https://www.airkorea.or.kr/eng" }
 ---
-<p class="muted" style="font-size:.78rem">Photo: Korea Tourism Organization / 양성영 (KOGL Type 1)</p>
+March is when Korea **wakes up from winter**. Seoul is still chilly, but the south fills with plum blossoms and yellow sansuyu flowers, Jeju's canola fields turn bright yellow, and by the end of the month the first cherry blossoms open in Jeju, Busan and Jinhae. 🌼
 
-March is when Korea wakes up from winter: cold mornings, warm afternoons, and spring moving up from the south. It's also one of the **cheapest and quietest** months before the April cherry-blossom rush. 🌱
-
-> Quick answer: Seoul is about **11°C in the day and around 1°C at night**. **1 March** is a public holiday (a **Monday** in 2027, so a long weekend). The **first cherry blossoms** usually open in **late March** in Jeju, Busan and Jinhae; Seoul follows in early April. **White Day** is 14 March. Pack layers and a mask for fine-dust days.
+> Quick answer: Seoul is about **11°C by day and 1°C at night**, so bring a light padded jacket or a warm coat and layers. **Flower festivals** run in the south from mid-March. **Cherry blossoms** open in the south in **late March** and in Seoul in **late March to early April** (in 2026 Seoul bloomed on **29 March**, ten days earlier than usual). Check the air quality: March has some **fine-dust** days.
 
 ## Weather
 
-- **Seoul:** around 11°C in the day and 1°C at night, with big swings: early March can still feel like winter, late March like spring.
-- **Busan and the south:** a few degrees warmer, spring arrives first.
-- **Jeju:** mild and windy; yellow canola fields and the first blossoms appear around late March.
-- **Fine dust (미세먼지, *misemeonji*):** some spring days are hazy. Koreans check an air-quality app and wear a KF94 mask on bad days. 👉 [AirKorea](https://www.airkorea.or.kr/eng)
+- **Seoul:** daytime 5–15°C, nights around freezing early in the month. Warm days and cold snaps swap quickly, so pack layers.
+- **Busan and the south coast:** a few degrees warmer, spring arrives here first.
+- **Jeju:** mild and green, around 12–15°C by day, still windy.
+- **Gangwon (mountains):** still cold, sometimes snowy in early March. Ski resorts close during the month.
 
-## What to pack
-- **Layers:** a light padded jacket or coat for mornings and evenings, a sweater, and a lighter top for sunny afternoons.
-- A few **KF94 masks** (any convenience store sells them).
-- Moisturiser and lip balm: the air is still dry. 👉 [Korean skincare routine](/posts/korean-skincare-ingredients/)
+Check the forecast before you go: [Korea Meteorological Administration](https://www.weather.go.kr/w/eng/).
 
-<figure class="photo"><img src="/photos/art-calendar.webp" alt="A calendar" loading="lazy" /><figcaption>A calendar. Illustration: KChingu</figcaption></figure>
+## What to wear
 
-## Dates to know
+- A **light padded jacket** or a **trench coat with a warm layer** underneath; early March can still need a winter coat in Seoul
+- A **scarf**: mornings and evenings are cold
+- **Comfortable shoes**: flower festivals mean a lot of walking on hills
+- A **mask** for fine-dust days (KF94 masks are sold in every convenience store and pharmacy)
 
-| Date | |
-|---|---|
-| **Mon 1 March** | Independence Movement Day (삼일절), public holiday: long weekend 27 Feb–1 Mar, busy trains |
-| 2 March | The Korean school year starts |
-| **14 March** | **White Day**: men give sweets back to women who gave chocolate on Valentine's Day 👉 [Valentine's, White Day and Black Day](/posts/korean-valentines-white-day-black-day/) |
-| Late March | First cherry blossoms in the south (forecasts come out in February–March) |
+## Holidays and dates in March 2027
+
+- **1 March (Monday): Samiljeol (삼일절)**, Independence Movement Day, a public holiday. With the weekend before it, it's a three-day weekend for Koreans (27 February–1 March), so trains and popular spots get busy. [Korean public holidays 2027](/posts/korean-public-holidays-2027/)
+- **Early March:** the new school year starts. You'll see students in new uniforms everywhere.
+- **14 March: White Day.** Men return the chocolates they got on Valentine's Day with candy and gifts. [Valentine's, White Day and Black Day](/posts/korean-valentines-white-day-black-day/)
+
+<img class="illus wide" src="/photos/kto-seokchon-lake.webp" alt="Cherry blossoms around Seokchon Lake in Seoul" width="940" height="627" loading="lazy" />
+
+*Seokchon Lake in spring, next to Lotte World Tower. Photo: Korea Tourism Organization / 송승욱 (KOGL Type 1).*
+
+## Spring flowers and festivals
+
+Flowers move from south to north, so the further south you go, the earlier you'll see them. Dates below are from 2026; the 2027 dates are usually announced in February, so check before you go.
+
+| Flower | Where | When (2026) |
+|---|---|---|
+| 🌸 **Plum blossoms (매화)** | Gwangyang Maehwa Village, South Jeolla | Gwangyang Maehwa Festival, **13–22 March** |
+| 💛 **Sansuyu (산수유, cornelian cherry)** | Gurye, South Jeolla (Jirisan) | Gurye Sansuyu Flower Festival, **14–22 March** |
+| 🌼 **Canola (유채꽃)** | Jeju, around Seongsan and the east coast | Fields bloom from March into April |
+| 🌸 **Cherry blossoms (벚꽃)** | Jinhae (Changwon) | Jinhae Gunhangje, **27 March–5 April** |
+| 🌸 **Cherry blossoms** | Seoul (Yeouido, Seokchon Lake) | Bloomed **29 March** (usually early April) |
+
+Gwangyang and Gurye are close to each other, so you can see both in one weekend from Busan or Yeosu. More on blossoms: [Korea cherry blossom guide](/posts/korea-cherry-blossom-guide/) · [Seoul cherry blossom spots](/posts/seoul-cherry-blossom-spots/)
 
 ## Things to do in March
 
-- **Chase the first blossoms in the south:** Jeju, Busan and Jinhae (home of the biggest festival, Jinhae Gunhangje) usually bloom in **late March**. Dates move every year, so check the official forecast. 👉 [Korea cherry blossom guide](/posts/korea-cherry-blossom-guide/)
-- **Jeju in early spring:** canola flowers, quieter roads and lower prices than April. 👉 [Jeju travel guide](/posts/jeju-travel-guide/) · [Where to stay in Jeju](/posts/where-to-stay-in-jeju/)
-- **Busan:** milder weather and the first beach walks of the year. 👉 [Busan travel guide](/posts/busan-travel-guide/) · [Where to stay in Busan](/posts/where-to-stay-in-busan/)
-- **Last ski days:** some resorts stay open into March, depending on snow. 👉 [Ski resorts near Seoul](/posts/ski-resorts-near-seoul/)
-- **Seoul palaces before the crowds:** quiet and cheap; spring flowers start in late March. 👉 [Seoul palaces guide](/posts/seoul-palaces-guide/)
+- **Last ski days:** early March is the end of the season in Gangwon. [Ski resorts near Seoul](/posts/ski-resorts-near-seoul/)
+- **Jeju in early spring:** canola fields, green tea fields and fewer crowds than April. [Jeju travel guide](/posts/jeju-travel-guide/)
+- **Busan before the crowds:** sea views, markets and the first blossoms. [Busan travel guide](/posts/busan-travel-guide/)
+- **Palaces in hanbok:** the weather gets nicer for walking around Gyeongbokgung and Bukchon. [Seoul palaces guide](/posts/seoul-palaces-guide/) · [Hanbok guide](/posts/hanbok-guide/)
+- **Fine-dust plan B:** on hazy days, go indoors: museums, COEX, cafés and a jjimjilbang. [Rainy (and dusty) day in Seoul](/posts/rainy-day-seoul/)
+
+## K-pop in March
+
+March is a busy comeback month after the quiet Seollal season, and concerts for spring are often announced in winter. Our list of shows in Seoul is updated as they're announced: [K-pop concerts in Seoul 2027](/posts/kpop-concerts-seoul-2027-schedule/).
 
 ## Is March a good time to visit?
-Yes, if you want lower prices and fewer crowds: hotels and flights are usually cheaper than in April, and the weather is fine for walking. The trade-offs: chilly mornings, bare trees in Seoul until the end of the month, and some fine-dust days. If cherry blossoms are the main goal, aim for **the last week of March in the south** or **early April in Seoul**. 👉 [Best time to visit Korea](/posts/best-time-to-visit-korea/) · [Korea in February](/posts/korea-in-february-guide/)
 
-*Festival dates and bloom forecasts change every year; check official sites before you book.*
+Yes, especially **late March**: flowers in the south, mild days, and hotel prices lower than in April's peak. Early March can still feel like winter in Seoul. If cherry blossoms in Seoul are your main goal, aim for the **last days of March to the first week of April**, and watch the official forecast that comes out in February–March. [Korea in February](/posts/korea-in-february-guide/) · [Best time to visit Korea](/posts/best-time-to-visit-korea/)
+
+*Festival dates and bloom dates change every year, so check the official sites before you go.*

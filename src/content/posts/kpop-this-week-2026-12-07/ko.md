@@ -35,8 +35,8 @@ sources:
 
 **연말 차트**
 - **BTS**가 **빌보드 2026 연말 '톱 듀오/그룹'** 차트 1위 (코리아타임스).
-- **스포티파이 랩드 2026**에서 BTS가 **전 세계 스트리밍 5위 아티스트** (연합뉴스). 👉 [스포티파이 랩드 2026 속 K-pop](/posts/spotify-wrapped-2026-kpop-artists/)
-- **'Golden'**(케이팝 데몬 헌터스)과 BTS **'SWIM'**이 **애플뮤직 2026 톱 송**에 (코리아타임스). 👉 ['Golden' 한국어 가사 배우기](/posts/learn-korean-with-golden-kpop-demon-hunters/)
+- **스포티파이 랩드 2026**에서 BTS가 **전 세계 스트리밍 5위 아티스트** (연합뉴스). 👉 [스포티파이 랩드 2026 속 K-pop](/ko/posts/spotify-wrapped-2026-kpop-artists/)
+- **'Golden'**(케이팝 데몬 헌터스)과 BTS **'SWIM'**이 **애플뮤직 2026 톱 송**에 (코리아타임스). 👉 ['Golden' 한국어 가사 배우기](/ko/posts/learn-korean-with-golden-kpop-demon-hunters/)
 
 **새 음악**
 - 엑소 **카이·세훈** 유닛 **EXO-KASE**가 1일 EP *Waking Up The City*로 데뷔.
@@ -46,14 +46,14 @@ sources:
 - **소녀시대-태티서** 'Twinkle' 뮤직비디오가 처음으로 **1억 뷰** 돌파 (Soompi).
 
 **투어**
-- **베이비몬스터**가 2027년 투어 지역을 추가했어요. **데뷔 첫 중남미·유럽 투어**예요. 👉 [2027 유럽 K-pop 콘서트](/posts/kpop-concerts-europe-2027/)
+- **베이비몬스터**가 2027년 투어 지역을 추가했어요. **데뷔 첫 중남미·유럽 투어**예요. 👉 [2027 유럽 K-pop 콘서트](/ko/posts/kpop-concerts-europe-2027/)
 - **엔하이픈**은 **일본 4대 돔 투어**를 시작했고(1일), **보이넥스트도어**는 **자카르타**에서 아시아 투어 문을 열었어요(4일).
 
 **시상식**
-- **AAA 2026**이 5\~6일 대만 가오슝에서 열렸어요. 수상자 전체: [Soompi 1일 차](https://www.soompi.com/article/1894079wpp/winners-of-2026-asia-artist-awards-day-1). 👉 [AAA 2026 가오슝](/posts/aaa-2026-kaohsiung-kim-seon-ho-go-youn-jung/)
+- **AAA 2026**이 5\~6일 대만 가오슝에서 열렸어요. 수상자 전체: [Soompi 1일 차](https://www.soompi.com/article/1894079wpp/winners-of-2026-asia-artist-awards-day-1). 👉 [AAA 2026 가오슝](/ko/posts/aaa-2026-kaohsiung-kim-seon-ho-go-youn-jung/)
 
 **한국에서 화제**
-- **이삭토스트** 알바생 1인칭 영상이 1000만 뷰를 넘었고, 본사가 알바생에게 포상했어요. 👉 [한국인이 계속 보는 이유](/posts/isaac-toast-part-timer-vlog-viral/)
+- **이삭토스트** 알바생 1인칭 영상이 1000만 뷰를 넘었고, 본사가 알바생에게 포상했어요. 👉 [한국인이 계속 보는 이유](/ko/posts/isaac-toast-part-timer-vlog-viral/)
 
 <figure class="photo"><img src="/stickers/kc/lightstick.webp" alt="분홍색 K-pop 응원봉" loading="lazy" style="max-width:260px;margin:0 auto;display:block" /><figcaption>AI 일러스트</figcaption></figure>
 
@@ -62,7 +62,7 @@ sources:
 | 날짜 | 누가 | 무엇 |
 |---|---|---|
 | 8일 | **정기고** | 9년 만의 정규 앨범 *원더랜드* |
-| 9일 | **엔믹스** | 베스트 앨범 *N=MIXX*로 일본 데뷔 👉 [엔믹스는 누구?](/posts/who-are-nmixx/) |
+| 9일 | **엔믹스** | 베스트 앨범 *N=MIXX*로 일본 데뷔 👉 [엔믹스는 누구?](/ko/posts/who-are-nmixx/) |
 | \~13일 | **하이브 아티스트** | 'HOLIDAY HOUSE' 시즌 그리팅 팝업, 더현대 서울 B1 |
 
 발매 시간은 바뀔 수 있으니 아티스트 공식 채널을 확인하세요.
@@ -74,8 +74,8 @@ sources:
 | 날짜 | 아이돌 | 그룹 |
 |---|---|---|
 | 9일 | **민호** (1991) | 샤이니 |
-| 9일 | **니키** (2005) | 엔하이픈 👉 [니키는 누구?](/posts/who-is-enhypen-ni-ki/) |
-| 9일 | **유나** (2003) | 있지 👉 [있지는 누구?](/posts/who-are-itzy/) |
+| 9일 | **니키** (2005) | 엔하이픈 👉 [니키는 누구?](/ko/posts/who-is-enhypen-ni-ki/) |
+| 9일 | **유나** (2003) | 있지 👉 [있지는 누구?](/ko/posts/who-are-itzy/) |
 
 외국인 친구에게 알려 주세요: **생일 축하해요!** (*saengil chukahaeyo*)
 
@@ -83,7 +83,7 @@ sources:
 
 - **14일:** 샤이니 **온유** 생일
 - **17일:** **스트레이 키즈** 디지털 앨범 *스키즈 리플레이 파트 2* (연합뉴스)
-- **24\~25일:** **SBS 가요대전** 👉 [2026년 12월 K-pop 총정리](/posts/kpop-december-2026-guide/)
+- **24\~25일:** **SBS 가요대전** 👉 [2026년 12월 K-pop 총정리](/ko/posts/kpop-december-2026-guide/)
 
 ## 이번 주의 한국어
 

@@ -1,270 +1,336 @@
 {
- "_note": "Reader-facing site updates (newest first). Shown in the footer (latest one) and on /updates/. en + ko required; other languages optional (fall back to en). link = path without language prefix.",
- "items": [
-  {"date": "2026-12-06", "link": "posts/who-is-bts-jin/", "en": "Calmer article pages: less in your way after each article. Sources fold away, save and share sit in one row, and \"Read next\" is a short list at the very end", "ko": "글 페이지를 더 깔끔하게 정리했어요. 출처는 접어 두고, 저장·공유는 한 줄로 모았고, \"이어서 읽기\"는 맨 끝에 짧은 목록으로 보여 줘요"},
-  {"date": "2026-12-06", "link": "posts/hungary-notes-christmas-korea-vs-hungary/", "en": "Hungary Notes #4: Christmas in Korea (couples) vs Hungary (family), and 24 December is now a holiday in Hungary. How is it in your country? Tell us in the comments", "ko": "헝가리 노트 #4: 연인의 한국 vs 가족의 헝가리 크리스마스, 헝가리는 올해부터 12월 24일 공휴일. 여러분 나라는? 댓글로 알려 주세요", "hu": "Magyar jegyzetek #4: karácsony Koreában és Magyarországon, december 24. mostantól ünnepnap. Nálatok hogy van? Írjátok meg kommentben"},
-  {"date": "2026-12-06", "link": "posts/who-are-bts/", "en": "New: profiles of BTS's SUGA (Agust D, the Min Yoon-gi Treatment Center) and j-hope (Hope on the Stage); all 7 members now have a page", "ko": "새 글: 방탄소년단 슈가(Agust D, 민윤기 치료센터)·제이홉(HOPE ON THE STAGE) 프로필. 이제 7명 모두 소개 글이 있어요"},
-  {"date": "2026-12-06", "link": "posts/who-is-bts-rm/", "en": "New: who is BTS's RM? Profile, solo albums and his SFMOMA art show", "ko": "새 글: 방탄소년단 RM은 누구? 프로필, 솔로 앨범, SFMOMA 전시"},
-  {"date": "2026-12-06", "link": "posts/who-is-bts-jin/",
-   "en": "New: Who is BTS's Jin? Happy birthday (4 December)! Profile, “Worldwide Handsome”, solo songs from Epiphany to Echo, and the first member back from the army.",
-   "ko": "새 글: 방탄소년단 진은 누구? 생일(12월 4일) 축하해요! 프로필, 월드와이드 핸섬, Epiphany부터 Echo까지, 가장 먼저 전역한 맏형."},
-  {"date": "2026-12-06", "link": "posts/kong-kong-series-lee-kwang-soo-do-kyung-soo-na-young-seok/",
-   "en": "New: Lee Kwang-soo, D.O. and Kim Woo-bin's Kong Kong series in watch order, plus Na Young-seok's new YouTube trip to Tokyo.",
-   "ko": "새 글: 광수·경수·우빈의 콩콩 시리즈 정주행 순서와 나영석 ‘우리 지금 떠나Na’ 도쿄 여행."},
-  {"date": "2026-12-06", "link": "posts/kim-soo-hyun-dramas-guide/",
-   "en": "New: Kim Soo-hyun dramas guide. From My Love from the Star to Queen of Tears, in the order we'd watch them, plus his AAA 2026 Timeless Artist award.",
-   "ko": "새 글: 김수현 드라마 정주행 가이드. 별에서 온 그대부터 눈물의 여왕까지 추천 순서, AAA 2026 타임리스 아티스트 수상까지."},
-  {"date": "2026-12-06", "link": "posts/learn-korean-with-golden-kpop-demon-hunters/",
-   "en": "New: Learn Korean with “Golden”. What 영원히 깨질 수 없는 means, how to say it, and 10 Korean words from KPop Demon Hunters, with a quiz.",
-   "ko": "새 글: ‘골든’으로 한국어. ‘영원히 깨질 수 없는’ 뜻과 발음, 케데헌 속 한국어 10개, 퀴즈까지."},
-  {"date": "2026-12-06", "link": "posts/blackpink-places-in-korea-blink-guide/",
-   "en": "New: BLACKPINK places in Korea. YG in Hapjeong, BLACKPINK House spots, the National Museum's 2026 Deadline project, the “How You Like That” hanbok and the “As If It's Your Last” amphitheatre.",
-   "ko": "새 글: 블랙핑크 성지순례. 합정 YG, 블랙핑크 하우스 장소, 국립중앙박물관 데드라인 협업, ‘How You Like That’ 한복, ‘마지막처럼’ 노천극장."},
-  {"date": "2026-12-06", "link": "posts/kpop-demon-hunters-seoul-places/",
-   "en": "New: KPop Demon Hunters in real life. 6 Seoul places from the film (Naksan Park, Namsan, Bukchon, the museum's tiger and magpie), a one-day route, and the Oscars and sequel news.",
-   "ko": "새 글: 케데헌 성지순례. 낙산공원, 남산, 북촌, 박물관 까치호랑이까지 영화 속 서울 6곳과 하루 코스, 아카데미·속편 소식."},
-  {"date": "2026-12-06", "link": "posts/bts-mv-filming-locations-korea/",
-   "en": "New: BTS music video filming locations in Korea. The “Spring Day” station (by train again since 2025), Save Me's Saemangeum, Young Forever and Daechwita.",
-   "ko": "새 글: BTS 뮤직비디오 촬영지 여행. 교외선으로 다시 갈 수 있는 ‘봄날’ 일영역, ‘Save Me’ 새만금, Young Forever, 대취타."},
-  {"date": "2026-12-06", "link": "posts/korea-digital-galapagos/",
-   "en": "New: Korea's digital Galapagos. Why Naver Map, Naver and KakaoTalk instead of Google Maps, Google and WhatsApp, and where the 2026 Google Maps decision stands.",
-   "ko": "새 글: 한국의 디지털 갈라파고스. 구글맵·구글·왓츠앱 대신 네이버 지도·네이버·카톡을 쓰는 이유와 2026년 구글 지도 반출 소식."},
-  {"date": "2026-12-06", "link": "posts/who-are-katseye/",
-   "en": "New: Who are KATSEYE? Members and birthdays (happy birthday, Yoonchae!), the Grammy nominations, and their first Seoul concert on 4 Feb 2027. Plus: Who are ILLIT?",
-   "ko": "새 글: 캣츠아이는 누구? 멤버 생일(윤채 생일 축하!), 그래미 후보, 2027년 2월 4일 첫 서울 공연. 그리고 아일릿 그룹 소개도."},
-  {"date": "2026-12-06", "link": "posts/aaa-2026-kaohsiung-kim-seon-ho-go-youn-jung/",
-   "en": "New: AAA 2026 in Kaohsiung, day 1. Kim Seon-ho and Go Youn-jung take the acting grand prizes; ATEEZ, RIIZE and ITZY win in music.",
-   "ko": "새 글: AAA 2026 가오슝 첫날. 김선호·고윤정 연기 대상, 에이티즈·라이즈·있지 가요 대상."},
-  {"date": "2026-12-06", "link": "posts/korean-dating-slang-2026/",
-   "en": "New: Korean dating slang 2026. What 라면 먹고 갈래 really means, 썸 and 어장관리, the Hongdae boy meme vs reality, and a “flirting or friendly?” quiz. In 7 languages.",
-   "ko": "새 글: 2026 한국 연애 신조어. ‘라면 먹고 갈래’의 진짜 뜻, 썸·어장관리, 홍대보이 밈과 현실, ‘플러팅일까 친절일까’ 퀴즈. 7개 언어."},
-  {"date": "2026-12-06", "link": "posts/who-are-monsta-x/",
-   "en": "New: MONSTA X explained. Members and birthdays, MONBEBE, the songs to start with and their 2026: THE X : NEXUS tour and MAGIC.",
-   "ko": "새 글: 몬스타엑스 소개. 멤버 생일, 몬베베, 입문곡, 2026 THE X : NEXUS 투어와 MAGIC까지."},
-  {"date": "2026-12-06", "link": "posts/embarrassing-korean-words/",
-   "en": "New: embarrassing Korean words. 고추, 노포, 시발점, 십팔, 니가 and more: what they really mean and how not to blush.",
-   "ko": "새 글: 민망한 한국어 단어. 고추, 노포, 시발점, 십팔, 니가 등 진짜 뜻과 민망하지 않게 쓰는 법."},
-  {
-   "date": "2026-12-06",
-   "link": "topics/kpop/",
-   "en": "Idol profiles now have a timeline and FAQ (Karina, Hoshi, Jung Kook, Felix, Wonyoung, Han, Mingyu, NewJeans).",
-   "ko": "아이돌 프로필에 타임라인과 자주 묻는 질문을 추가했어요 (카리나, 호시, 정국, 필릭스, 장원영, 한, 민규, 뉴진스).",
-   "ja": "アイドルプロフィールに年表とFAQを追加しました。"
-  },
-  {
-   "date": "2026-12-06",
-   "link": "writing-practice/",
-   "en": "New free tool: make your own Korean tracing worksheet. Type your bias's name or any Korean, then print it or save it as a PDF.",
-   "ko": "새 무료 도구: 나만의 한글 따라 쓰기 연습지 만들기. 최애 이름이나 아무 한국어를 넣고 인쇄하거나 PDF로 저장하세요."
-  },
-  {
-   "date": "2026-12-06",
-   "link": "free/",
-   "en": "New free download: Korean writing practice with stroke order (A4, 3 pages). Every consonant and vowel, built stroke by stroke, then trace and write.",
-   "ko": "새 무료 자료: 획순으로 배우는 한글 쓰기 연습지 (A4, 3쪽). 자음·모음을 한 획씩 쌓아 쓰고 따라 쓰기."
-  },
-  {
-   "date": "2026-12-05",
-   "link": "posts/daiso-korea-beauty-guide/",
-   "en": "New: Daiso Korea beauty guide. Skincare and makeup under ₩5,000, the brands with Daiso-only lines, 2026's best sellers and how to find sold-out items.",
-   "ko": "새 글: 다이소 화장품 가이드. 5,000원 이하 스킨케어·메이크업, 다이소 전용 라인 브랜드, 2026 판매 1위, 품절템 찾는 법."
-  },
-  {
-   "date": "2026-12-05",
-   "link": "artist/",
-   "en": "New: artist pages for 26 K-pop groups. Members and birthdays, upcoming concerts and events, a beginner's guide and member profiles on one page.",
-   "ko": "새 기능: K-pop 26개 그룹 아티스트 페이지. 멤버 생일, 다가오는 콘서트·이벤트, 입문 가이드, 멤버 프로필을 한 페이지에."
-  },
-  {
-   "date": "2026-12-05",
-   "link": "posts/kpop-agencies-explained/",
-   "en": "New: K-pop agencies explained. SM, YG, JYP and HYBE, their styles and groups, and the new global groups from NiziU to KATSEYE.",
-   "ko": "새 글: K-pop 4대 기획사 정리. SM·YG·JYP·하이브의 색깔과 대표 그룹, 니쥬부터 캣츠아이까지 글로벌 그룹 이야기."
-  },
-  {
-   "date": "2026-12-05",
-   "link": "posts/who-are-stray-kids/",
-   "en": "Stray Kids guide, now with every member's birthday, their story, the songs to start with and the 2027 Europe stadium dates. Jimin and Rosé profiles are bigger too.",
-   "ko": "스트레이 키즈 가이드 보강: 멤버 생일, 데뷔부터 지금까지, 추천곡, 2027 유럽 스타디움 일정. 지민·로제 프로필도 풍성해졌어요."
-  },
-  {
-   "date": "2026-12-05",
-   "link": "posts/korea-travel-budget/",
-   "en": "Won prices in our guides now show a small conversion into your currency (≈ €, $, Ft, ¥ …).",
-   "ko": "가이드 속 원화 가격 옆에 내 나라 돈으로 환산한 금액이 작게 표시돼요 (≈ €, $, Ft, ¥ …).",
-   "ja": "ガイド内のウォン価格に、円換算の目安が小さく表示されるようになりました。",
-   "hu": "A wonos árak mellett most kis forint-átszámítás is megjelenik.",
-   "de": "Won-Preise in unseren Guides zeigen jetzt klein den Betrag in Euro.",
-   "es": "Los precios en wones ahora muestran su equivalente aproximado en euros.",
-   "id": "Harga won di panduan kami kini menampilkan perkiraan dalam rupiah."
-  },
-  {
-   "date": "2026-12-05",
-   "link": "topics/kpop/",
-   "en": "New idol profiles: Stray Kids Han and SEVENTEEN Mingyu.",
-   "ko": "새 아이돌 프로필: 스트레이 키즈 한, 세븐틴 민규.",
-   "ja": "新しいアイドルプロフィール：Stray Kidsハン、SEVENTEENミンギュ。"
-  },
-  {
-   "date": "2026-12-05",
-   "link": "posts/kpop-concerts-europe-2027/",
-   "en": "K-pop concerts in Europe 2027 updated: Stray Kids stadium tour, ENHYPEN and BABYMONSTER dates, venues and how to get there.",
-   "ko": "2027 유럽 K-pop 콘서트 업데이트: 스트레이 키즈 스타디움 투어, 엔하이픈·베이비몬스터 일정, 공연장 가는 법까지."
-  },
-  {
-   "date": "2026-12-05",
-   "link": "",
-   "en": "Over 180 guides now have a photo or illustration in the middle of the article.",
-   "ko": "180개가 넘는 글 본문 중간에 사진이나 일러스트를 넣었어요."
-  },
-  {
-   "date": "2026-12-05",
-   "link": "posts/korean-snacks-foreigners-love/",
-   "en": "New: 15 Korean snacks foreigners love, from Honey Butter Chip to Homerun Ball, and what each one tastes like.",
-   "ko": "새 글: 외국인이 좋아하는 한국 과자 15가지, 허니버터칩부터 홈런볼까지 무슨 맛인지 정리했어요."
-  },
-  {
-   "date": "2026-12-05",
-   "link": "posts/who-are-aespa/",
-   "en": "More profiles with photos: aespa, ENHYPEN, RIIZE, Hyunjin, An Yu-jin and Yeonjun.",
-   "ko": "프로필 추가: 에스파, 엔하이픈, 라이즈, 현진, 안유진, 연준을 사진과 함께 소개해요."
-  },
-  {
-   "date": "2026-12-05",
-   "link": "posts/who-is-blackpink-rose/",
-   "en": "More profiles: BTS's Jimin, BLACKPINK's Rosé and TWICE's Nayeon, with photos.",
-   "ko": "프로필 추가: 지민, 로제, 나연을 사진과 함께 소개해요."
-  },
-  {
-   "date": "2026-12-05",
-   "link": "posts/who-are-blackpink/",
-   "en": "New profiles with photos: BLACKPINK, TWICE, SEVENTEEN, BTS's V, Jennie and Lisa.",
-   "ko": "새 프로필: 블랙핑크, 트와이스, 세븐틴, 뷔, 제니, 리사를 사진과 함께 소개해요."
-  },
-  {
-   "date": "2026-12-05",
-   "link": "posts/korean-delivery-food-best-menus/",
-   "en": "New: the Korean delivery menus everyone knows, from Kyochon Honey Combo and BBQ Golden Olive to jokbal and Yeopgi tteokbokki, with prices and how to order.",
-   "ko": "새 글: 한국 배달 음식 추천. 교촌 허니콤보, BBQ 황금올리브부터 족발, 엽떡까지 가격과 주문 팁."
-  },
-  {
-   "date": "2026-12-05",
-   "link": "posts/kpop-idols-military-service-now/",
-   "en": "New: which K-pop idols are in the military right now (official dates only), and K-pop contracts explained: the 7-year contract, hiatus, disputes and protest trucks.",
-   "ko": "새 글: 지금 군 복무 중인 K-pop 아이돌(공식 날짜만), 그리고 K-pop 계약 쉽게 정리: 7년 계약, 활동 중단, 분쟁, 트럭 시위."
-  },
-  {
-   "date": "2026-12-05",
-   "link": "",
-   "en": "Post pages are cleaner: the article starts right after the title, and related posts, booking links and save/share buttons now wait for you at the end.",
-   "ko": "글 페이지가 더 깔끔해졌어요. 제목 바로 아래에서 본문이 시작되고, 관련 글·예약 링크·저장/공유 버튼은 글 끝에 모았어요.",
-   "ja": "記事ページがすっきりしました。タイトルのすぐ下から本文が始まり、関連記事・予約リンク・保存/シェアボタンは記事の最後にまとめました。"
-  },
-  {
-   "date": "2026-12-05",
-   "link": "",
-   "en": "Word cards on posts now come in the page's language (Korean and Japanese cards added), and more buttons and labels on post pages are translated.",
-   "ko": "글 속 단어 카드가 페이지 언어로 나와요(한국어·일본어 카드 추가). 글 페이지의 버튼과 문구도 더 많이 번역했어요.",
-   "ja": "記事の単語カードがページの言語で表示されるようになりました（韓国語・日本語カードを追加）。記事ページのボタンや表示もさらに翻訳しました。"
-  },
-  {
-   "date": "2026-12-05",
-   "link": "learn/",
-   "en": "Save Korean words to learn: tap \"☆ Save word\" on the word of the day or any word page, then practise them as flashcards on My KChingu. Plus deeper guides for aegyo, jagiya, nunchi, jeong, aish and jinjja.",
-   "ko": "외울 단어를 담아 보세요. 오늘의 단어나 단어 페이지에서 \"☆ 단어 담기\"를 누르면 내 KChingu에서 카드로 복습할 수 있어요. 애교·자기야·눈치·정·아이씨·진짜 설명도 자세해졌어요.",
-   "ja": "覚えたい韓国語を保存できるようになりました。今日の単語や単語ページで「☆ 単語を保存」を押すと、マイKChinguでカード復習できます。"
-  },
-  {
-   "date": "2026-12-05",
-   "link": "me/#cart",
-   "en": "Trip cart is easier to find: after you tap \"🧳 Add to trip cart\" on a travel guide, a link takes you to your cart, and home reminds you of it so you can plan the days.",
-   "ko": "여행 장바구니를 찾기 쉬워졌어요. 여행 글에서 \"🧳 여행 장바구니에 담기\"를 누르면 장바구니로 가는 링크가 생기고, 홈에서도 바로 일정 짜기로 이어져요.",
-   "ja": "旅行カートが見つけやすくなりました。旅行ガイドで「🧳 旅行カートに入れる」を押すとカートへのリンクが出て、ホームからも日程づくりに進めます。"
-  },
-  {
-   "date": "2026-12-05",
-   "link": "me/",
-   "en": "Pick your favourite K-pop groups (on the home page or any group profile): home then shows their next birthday, events in Korea now and new posts first.",
-   "ko": "최애 그룹을 골라 보세요(홈 또는 그룹 프로필에서). 홈에 최애의 다음 생일, 지금 한국 이벤트, 새 글이 먼저 보여요.",
-   "ja": "推しグループを選べるようになりました（ホームまたはグループのプロフィールから）。ホームに推しの次の誕生日、いま韓国のイベント、新しい記事が先に表示されます。"
-  },
-  {
-   "date": "2026-12-05",
-   "link": "",
-   "en": "New homepage: four big buttons for idol locations, K-drama locations, K-pop events in Korea and trip planning.",
-   "ko": "홈 개편: 아이돌 명소, K-드라마 촬영지, 지금 한국의 K-pop 이벤트, 여행 계획 버튼 4개로 바로 시작할 수 있어요.",
-   "ja": "トップページを刷新：アイドルゆかりの地、K-ドラマロケ地、韓国のK-POPイベント、旅行プランの4つのボタンから始められます。"
-  },
-  {
-   "date": "2026-12-05",
-   "link": "posts/kdramas-december-2026/",
-   "en": "Music videos and trailers now play right on the page (no jump to the YouTube app), and card labels follow your language.",
-   "ko": "뮤비·예고편이 유튜브 앱으로 넘어가지 않고 페이지 안에서 바로 재생돼요. 카드 문구도 선택한 언어로 나와요.",
-   "ja": "MVや予告編がYouTubeアプリに移動せず、ページ内でそのまま再生されるようになりました。カードの表示も選んだ言語に。",
-   "id": "MV dan trailer kini diputar langsung di halaman (tanpa pindah ke aplikasi YouTube), dan label kartu mengikuti bahasamu.",
-   "hu": "A klipek és előzetesek most közvetlenül az oldalon játszódnak le (nem dob át a YouTube appba), a kártyák pedig a választott nyelven jelennek meg.",
-   "de": "Musikvideos und Trailer laufen jetzt direkt auf der Seite (kein Sprung in die YouTube-App), und die Kartentexte folgen deiner Sprache.",
-   "es": "Los MV y tráilers ahora se reproducen en la misma página (sin saltar a la app de YouTube) y las tarjetas siguen tu idioma."
-  },
-  {
-   "date": "2026-12-05",
-   "link": "posts/who-are-newjeans/",
-   "en": "New guide: Who are NewJeans? Members, birthdays and songs to start with.",
-   "ko": "새 글: 뉴진스 멤버, 생일, 입문곡 정리.",
-   "ja": "新着：NewJeansのメンバー、誕生日、入門曲ガイド。",
-   "id": "Panduan baru: NewJeans, member, ulang tahun, dan lagu untuk pemula.",
-   "hu": "Új útmutató: NewJeans, tagok, születésnapok és kezdő dalok.",
-   "de": "Neu: NewJeans, Mitglieder, Geburtstage und Songs für den Einstieg.",
-   "es": "Nueva guía: NewJeans, integrantes, cumpleaños y canciones para empezar."
-  },
-  {
-   "date": "2026-12-05",
-   "link": "kpop-korea-now/",
-   "en": "New page: K-pop in Korea now. Concerts, pop-ups and idol birthdays from the last 7 days to the next 2 weeks.",
-   "ko": "새 페이지: 지금 한국 K-pop. 지난 7일부터 앞으로 2주까지 콘서트, 팝업, 아이돌 생일을 한눈에.",
-   "ja": "新ページ：いま韓国のK-POP。過去7日から2週間先までのコンサート、ポップアップ、アイドルの誕生日。",
-   "id": "Halaman baru: K-pop di Korea sekarang. Konser, pop-up, dan ulang tahun idol dari 7 hari lalu hingga 2 minggu ke depan.",
-   "hu": "Új oldal: K-pop most Koreában. Koncertek, pop-upok és idol-születésnapok az elmúlt 7 naptól a következő 2 hétig.",
-   "de": "Neue Seite: K-Pop in Korea jetzt. Konzerte, Pop-ups und Idol-Geburtstage von den letzten 7 Tagen bis in 2 Wochen.",
-   "es": "Nueva página: K-pop en Corea ahora. Conciertos, pop-ups y cumpleaños de idols de los últimos 7 días a las próximas 2 semanas."
-  },
-  {
-   "date": "2026-12-05",
-   "link": "topics/kpop/",
-   "en": "New idol profiles: aespa Karina, SEVENTEEN Hoshi, BTS Jung Kook, Stray Kids Felix, IVE Wonyoung. Plus the February 2027 K-pop guide.",
-   "ko": "새 아이돌 프로필: 에스파 카리나, 세븐틴 호시, BTS 정국, 스트레이 키즈 필릭스, 아이브 장원영. 2027년 2월 K-pop 가이드도.",
-   "ja": "新しいアイドルプロフィール：aespaカリナ、SEVENTEENホシ、BTSジョングク、Stray Kidsフィリックス、IVEウォニョン。2027年2月のK-POPガイドも。"
-  },
-  {
-   "date": "2026-12-05",
-   "link": "posts/spotify-wrapped-2026-kpop-artists/",
-   "en": "Spotify Wrapped 2026: the 20 most-streamed K-pop artists, explained.",
-   "ko": "스포티파이 랩드 2026: 가장 많이 들은 K-pop 아티스트 TOP 20.",
-   "ja": "Spotifyまとめ2026：最も再生されたK-POPアーティストTOP20。"
-  },
-  {
-   "date": "2026-12-05",
-   "link": "learn/",
-   "en": "Learn Korean: word charts (fruits, drinks, animals, love words…) and phrase guides got bigger, with more example sentences.",
-   "ko": "한국어 배우기: 단어 차트(과일, 음료, 동물, 사랑 표현…)와 표현 가이드에 예문을 더 넣어 보강했어요."
-  },
-  {
-   "date": "2026-12-05",
-   "link": "concerts/",
-   "en": "K-pop concert calendar: world tour dates, Seoul venues and tips for concert trips.",
-   "ko": "K-pop 콘서트 캘린더: 월드투어 일정, 서울 공연장, 콘서트 여행 팁.",
-   "ja": "K-POPコンサートカレンダー：ワールドツアー日程、ソウルの会場、遠征のコツ。"
-  },
-  {
-   "date": "2026-12-04",
-   "link": "",
-   "en": "The site now speaks 7 languages: English, 한국어, 日本語, Bahasa Indonesia, Magyar, Deutsch and Español.",
-   "ko": "사이트가 7개 언어로: 영어, 한국어, 일본어, 인도네시아어, 헝가리어, 독일어, 스페인어.",
-   "ja": "サイトが7言語に対応：英語、韓国語、日本語、インドネシア語、ハンガリー語、ドイツ語、スペイン語。",
-   "id": "Situs ini kini tersedia dalam 7 bahasa.",
-   "hu": "Az oldal már 7 nyelven érhető el.",
-   "de": "Die Seite gibt es jetzt in 7 Sprachen.",
-   "es": "El sitio ya está en 7 idiomas."
-  }
- ]
+  "_note": "Reader-facing site updates (newest first). Shown in the footer (latest one) and on /updates/. en + ko required; other languages optional (fall back to en). link = path without language prefix.",
+  "items": [
+    {
+      "date": "2026-12-06",
+      "link": "posts/korea-in-february-guide/",
+      "en": "New month-by-month travel guides: Korea in February and March (weather, what to wear, Seollal, flower festivals, first cherry blossoms)",
+      "ko": "새 월별 여행 가이드: 2월·3월 한국 여행 (날씨, 옷차림, 설 연휴, 봄꽃 축제, 첫 벚꽃)"
+    },
+    {
+      "date": "2026-12-06",
+      "link": "posts/who-is-bts-jin/",
+      "en": "Calmer article pages: less in your way after each article. Sources fold away, save and share sit in one row, and \"Read next\" is a short list at the very end",
+      "ko": "글 페이지를 더 깔끔하게 정리했어요. 출처는 접어 두고, 저장·공유는 한 줄로 모았고, \"이어서 읽기\"는 맨 끝에 짧은 목록으로 보여 줘요"
+    },
+    {
+      "date": "2026-12-06",
+      "link": "posts/hungary-notes-christmas-korea-vs-hungary/",
+      "en": "Hungary Notes #4: Christmas in Korea (couples) vs Hungary (family), and 24 December is now a holiday in Hungary. How is it in your country? Tell us in the comments",
+      "ko": "헝가리 노트 #4: 연인의 한국 vs 가족의 헝가리 크리스마스, 헝가리는 올해부터 12월 24일 공휴일. 여러분 나라는? 댓글로 알려 주세요",
+      "hu": "Magyar jegyzetek #4: karácsony Koreában és Magyarországon, december 24. mostantól ünnepnap. Nálatok hogy van? Írjátok meg kommentben"
+    },
+    {
+      "date": "2026-12-06",
+      "link": "posts/who-are-bts/",
+      "en": "New: profiles of BTS's SUGA (Agust D, the Min Yoon-gi Treatment Center) and j-hope (Hope on the Stage); all 7 members now have a page",
+      "ko": "새 글: 방탄소년단 슈가(Agust D, 민윤기 치료센터)·제이홉(HOPE ON THE STAGE) 프로필. 이제 7명 모두 소개 글이 있어요"
+    },
+    {
+      "date": "2026-12-06",
+      "link": "posts/who-is-bts-rm/",
+      "en": "New: who is BTS's RM? Profile, solo albums and his SFMOMA art show",
+      "ko": "새 글: 방탄소년단 RM은 누구? 프로필, 솔로 앨범, SFMOMA 전시"
+    },
+    {
+      "date": "2026-12-06",
+      "link": "posts/who-is-bts-jin/",
+      "en": "New: Who is BTS's Jin? Happy birthday (4 December)! Profile, “Worldwide Handsome”, solo songs from Epiphany to Echo, and the first member back from the army.",
+      "ko": "새 글: 방탄소년단 진은 누구? 생일(12월 4일) 축하해요! 프로필, 월드와이드 핸섬, Epiphany부터 Echo까지, 가장 먼저 전역한 맏형."
+    },
+    {
+      "date": "2026-12-06",
+      "link": "posts/kong-kong-series-lee-kwang-soo-do-kyung-soo-na-young-seok/",
+      "en": "New: Lee Kwang-soo, D.O. and Kim Woo-bin's Kong Kong series in watch order, plus Na Young-seok's new YouTube trip to Tokyo.",
+      "ko": "새 글: 광수·경수·우빈의 콩콩 시리즈 정주행 순서와 나영석 ‘우리 지금 떠나Na’ 도쿄 여행."
+    },
+    {
+      "date": "2026-12-06",
+      "link": "posts/kim-soo-hyun-dramas-guide/",
+      "en": "New: Kim Soo-hyun dramas guide. From My Love from the Star to Queen of Tears, in the order we'd watch them, plus his AAA 2026 Timeless Artist award.",
+      "ko": "새 글: 김수현 드라마 정주행 가이드. 별에서 온 그대부터 눈물의 여왕까지 추천 순서, AAA 2026 타임리스 아티스트 수상까지."
+    },
+    {
+      "date": "2026-12-06",
+      "link": "posts/learn-korean-with-golden-kpop-demon-hunters/",
+      "en": "New: Learn Korean with “Golden”. What 영원히 깨질 수 없는 means, how to say it, and 10 Korean words from KPop Demon Hunters, with a quiz.",
+      "ko": "새 글: ‘골든’으로 한국어. ‘영원히 깨질 수 없는’ 뜻과 발음, 케데헌 속 한국어 10개, 퀴즈까지."
+    },
+    {
+      "date": "2026-12-06",
+      "link": "posts/blackpink-places-in-korea-blink-guide/",
+      "en": "New: BLACKPINK places in Korea. YG in Hapjeong, BLACKPINK House spots, the National Museum's 2026 Deadline project, the “How You Like That” hanbok and the “As If It's Your Last” amphitheatre.",
+      "ko": "새 글: 블랙핑크 성지순례. 합정 YG, 블랙핑크 하우스 장소, 국립중앙박물관 데드라인 협업, ‘How You Like That’ 한복, ‘마지막처럼’ 노천극장."
+    },
+    {
+      "date": "2026-12-06",
+      "link": "posts/kpop-demon-hunters-seoul-places/",
+      "en": "New: KPop Demon Hunters in real life. 6 Seoul places from the film (Naksan Park, Namsan, Bukchon, the museum's tiger and magpie), a one-day route, and the Oscars and sequel news.",
+      "ko": "새 글: 케데헌 성지순례. 낙산공원, 남산, 북촌, 박물관 까치호랑이까지 영화 속 서울 6곳과 하루 코스, 아카데미·속편 소식."
+    },
+    {
+      "date": "2026-12-06",
+      "link": "posts/bts-mv-filming-locations-korea/",
+      "en": "New: BTS music video filming locations in Korea. The “Spring Day” station (by train again since 2025), Save Me's Saemangeum, Young Forever and Daechwita.",
+      "ko": "새 글: BTS 뮤직비디오 촬영지 여행. 교외선으로 다시 갈 수 있는 ‘봄날’ 일영역, ‘Save Me’ 새만금, Young Forever, 대취타."
+    },
+    {
+      "date": "2026-12-06",
+      "link": "posts/korea-digital-galapagos/",
+      "en": "New: Korea's digital Galapagos. Why Naver Map, Naver and KakaoTalk instead of Google Maps, Google and WhatsApp, and where the 2026 Google Maps decision stands.",
+      "ko": "새 글: 한국의 디지털 갈라파고스. 구글맵·구글·왓츠앱 대신 네이버 지도·네이버·카톡을 쓰는 이유와 2026년 구글 지도 반출 소식."
+    },
+    {
+      "date": "2026-12-06",
+      "link": "posts/who-are-katseye/",
+      "en": "New: Who are KATSEYE? Members and birthdays (happy birthday, Yoonchae!), the Grammy nominations, and their first Seoul concert on 4 Feb 2027. Plus: Who are ILLIT?",
+      "ko": "새 글: 캣츠아이는 누구? 멤버 생일(윤채 생일 축하!), 그래미 후보, 2027년 2월 4일 첫 서울 공연. 그리고 아일릿 그룹 소개도."
+    },
+    {
+      "date": "2026-12-06",
+      "link": "posts/aaa-2026-kaohsiung-kim-seon-ho-go-youn-jung/",
+      "en": "New: AAA 2026 in Kaohsiung, day 1. Kim Seon-ho and Go Youn-jung take the acting grand prizes; ATEEZ, RIIZE and ITZY win in music.",
+      "ko": "새 글: AAA 2026 가오슝 첫날. 김선호·고윤정 연기 대상, 에이티즈·라이즈·있지 가요 대상."
+    },
+    {
+      "date": "2026-12-06",
+      "link": "posts/korean-dating-slang-2026/",
+      "en": "New: Korean dating slang 2026. What 라면 먹고 갈래 really means, 썸 and 어장관리, the Hongdae boy meme vs reality, and a “flirting or friendly?” quiz. In 7 languages.",
+      "ko": "새 글: 2026 한국 연애 신조어. ‘라면 먹고 갈래’의 진짜 뜻, 썸·어장관리, 홍대보이 밈과 현실, ‘플러팅일까 친절일까’ 퀴즈. 7개 언어."
+    },
+    {
+      "date": "2026-12-06",
+      "link": "posts/who-are-monsta-x/",
+      "en": "New: MONSTA X explained. Members and birthdays, MONBEBE, the songs to start with and their 2026: THE X : NEXUS tour and MAGIC.",
+      "ko": "새 글: 몬스타엑스 소개. 멤버 생일, 몬베베, 입문곡, 2026 THE X : NEXUS 투어와 MAGIC까지."
+    },
+    {
+      "date": "2026-12-06",
+      "link": "posts/embarrassing-korean-words/",
+      "en": "New: embarrassing Korean words. 고추, 노포, 시발점, 십팔, 니가 and more: what they really mean and how not to blush.",
+      "ko": "새 글: 민망한 한국어 단어. 고추, 노포, 시발점, 십팔, 니가 등 진짜 뜻과 민망하지 않게 쓰는 법."
+    },
+    {
+      "date": "2026-12-06",
+      "link": "topics/kpop/",
+      "en": "Idol profiles now have a timeline and FAQ (Karina, Hoshi, Jung Kook, Felix, Wonyoung, Han, Mingyu, NewJeans).",
+      "ko": "아이돌 프로필에 타임라인과 자주 묻는 질문을 추가했어요 (카리나, 호시, 정국, 필릭스, 장원영, 한, 민규, 뉴진스).",
+      "ja": "アイドルプロフィールに年表とFAQを追加しました。"
+    },
+    {
+      "date": "2026-12-06",
+      "link": "writing-practice/",
+      "en": "New free tool: make your own Korean tracing worksheet. Type your bias's name or any Korean, then print it or save it as a PDF.",
+      "ko": "새 무료 도구: 나만의 한글 따라 쓰기 연습지 만들기. 최애 이름이나 아무 한국어를 넣고 인쇄하거나 PDF로 저장하세요."
+    },
+    {
+      "date": "2026-12-06",
+      "link": "free/",
+      "en": "New free download: Korean writing practice with stroke order (A4, 3 pages). Every consonant and vowel, built stroke by stroke, then trace and write.",
+      "ko": "새 무료 자료: 획순으로 배우는 한글 쓰기 연습지 (A4, 3쪽). 자음·모음을 한 획씩 쌓아 쓰고 따라 쓰기."
+    },
+    {
+      "date": "2026-12-05",
+      "link": "posts/daiso-korea-beauty-guide/",
+      "en": "New: Daiso Korea beauty guide. Skincare and makeup under ₩5,000, the brands with Daiso-only lines, 2026's best sellers and how to find sold-out items.",
+      "ko": "새 글: 다이소 화장품 가이드. 5,000원 이하 스킨케어·메이크업, 다이소 전용 라인 브랜드, 2026 판매 1위, 품절템 찾는 법."
+    },
+    {
+      "date": "2026-12-05",
+      "link": "artist/",
+      "en": "New: artist pages for 26 K-pop groups. Members and birthdays, upcoming concerts and events, a beginner's guide and member profiles on one page.",
+      "ko": "새 기능: K-pop 26개 그룹 아티스트 페이지. 멤버 생일, 다가오는 콘서트·이벤트, 입문 가이드, 멤버 프로필을 한 페이지에."
+    },
+    {
+      "date": "2026-12-05",
+      "link": "posts/kpop-agencies-explained/",
+      "en": "New: K-pop agencies explained. SM, YG, JYP and HYBE, their styles and groups, and the new global groups from NiziU to KATSEYE.",
+      "ko": "새 글: K-pop 4대 기획사 정리. SM·YG·JYP·하이브의 색깔과 대표 그룹, 니쥬부터 캣츠아이까지 글로벌 그룹 이야기."
+    },
+    {
+      "date": "2026-12-05",
+      "link": "posts/who-are-stray-kids/",
+      "en": "Stray Kids guide, now with every member's birthday, their story, the songs to start with and the 2027 Europe stadium dates. Jimin and Rosé profiles are bigger too.",
+      "ko": "스트레이 키즈 가이드 보강: 멤버 생일, 데뷔부터 지금까지, 추천곡, 2027 유럽 스타디움 일정. 지민·로제 프로필도 풍성해졌어요."
+    },
+    {
+      "date": "2026-12-05",
+      "link": "posts/korea-travel-budget/",
+      "en": "Won prices in our guides now show a small conversion into your currency (≈ €, $, Ft, ¥ …).",
+      "ko": "가이드 속 원화 가격 옆에 내 나라 돈으로 환산한 금액이 작게 표시돼요 (≈ €, $, Ft, ¥ …).",
+      "ja": "ガイド内のウォン価格に、円換算の目安が小さく表示されるようになりました。",
+      "hu": "A wonos árak mellett most kis forint-átszámítás is megjelenik.",
+      "de": "Won-Preise in unseren Guides zeigen jetzt klein den Betrag in Euro.",
+      "es": "Los precios en wones ahora muestran su equivalente aproximado en euros.",
+      "id": "Harga won di panduan kami kini menampilkan perkiraan dalam rupiah."
+    },
+    {
+      "date": "2026-12-05",
+      "link": "topics/kpop/",
+      "en": "New idol profiles: Stray Kids Han and SEVENTEEN Mingyu.",
+      "ko": "새 아이돌 프로필: 스트레이 키즈 한, 세븐틴 민규.",
+      "ja": "新しいアイドルプロフィール：Stray Kidsハン、SEVENTEENミンギュ。"
+    },
+    {
+      "date": "2026-12-05",
+      "link": "posts/kpop-concerts-europe-2027/",
+      "en": "K-pop concerts in Europe 2027 updated: Stray Kids stadium tour, ENHYPEN and BABYMONSTER dates, venues and how to get there.",
+      "ko": "2027 유럽 K-pop 콘서트 업데이트: 스트레이 키즈 스타디움 투어, 엔하이픈·베이비몬스터 일정, 공연장 가는 법까지."
+    },
+    {
+      "date": "2026-12-05",
+      "link": "",
+      "en": "Over 180 guides now have a photo or illustration in the middle of the article.",
+      "ko": "180개가 넘는 글 본문 중간에 사진이나 일러스트를 넣었어요."
+    },
+    {
+      "date": "2026-12-05",
+      "link": "posts/korean-snacks-foreigners-love/",
+      "en": "New: 15 Korean snacks foreigners love, from Honey Butter Chip to Homerun Ball, and what each one tastes like.",
+      "ko": "새 글: 외국인이 좋아하는 한국 과자 15가지, 허니버터칩부터 홈런볼까지 무슨 맛인지 정리했어요."
+    },
+    {
+      "date": "2026-12-05",
+      "link": "posts/who-are-aespa/",
+      "en": "More profiles with photos: aespa, ENHYPEN, RIIZE, Hyunjin, An Yu-jin and Yeonjun.",
+      "ko": "프로필 추가: 에스파, 엔하이픈, 라이즈, 현진, 안유진, 연준을 사진과 함께 소개해요."
+    },
+    {
+      "date": "2026-12-05",
+      "link": "posts/who-is-blackpink-rose/",
+      "en": "More profiles: BTS's Jimin, BLACKPINK's Rosé and TWICE's Nayeon, with photos.",
+      "ko": "프로필 추가: 지민, 로제, 나연을 사진과 함께 소개해요."
+    },
+    {
+      "date": "2026-12-05",
+      "link": "posts/who-are-blackpink/",
+      "en": "New profiles with photos: BLACKPINK, TWICE, SEVENTEEN, BTS's V, Jennie and Lisa.",
+      "ko": "새 프로필: 블랙핑크, 트와이스, 세븐틴, 뷔, 제니, 리사를 사진과 함께 소개해요."
+    },
+    {
+      "date": "2026-12-05",
+      "link": "posts/korean-delivery-food-best-menus/",
+      "en": "New: the Korean delivery menus everyone knows, from Kyochon Honey Combo and BBQ Golden Olive to jokbal and Yeopgi tteokbokki, with prices and how to order.",
+      "ko": "새 글: 한국 배달 음식 추천. 교촌 허니콤보, BBQ 황금올리브부터 족발, 엽떡까지 가격과 주문 팁."
+    },
+    {
+      "date": "2026-12-05",
+      "link": "posts/kpop-idols-military-service-now/",
+      "en": "New: which K-pop idols are in the military right now (official dates only), and K-pop contracts explained: the 7-year contract, hiatus, disputes and protest trucks.",
+      "ko": "새 글: 지금 군 복무 중인 K-pop 아이돌(공식 날짜만), 그리고 K-pop 계약 쉽게 정리: 7년 계약, 활동 중단, 분쟁, 트럭 시위."
+    },
+    {
+      "date": "2026-12-05",
+      "link": "",
+      "en": "Post pages are cleaner: the article starts right after the title, and related posts, booking links and save/share buttons now wait for you at the end.",
+      "ko": "글 페이지가 더 깔끔해졌어요. 제목 바로 아래에서 본문이 시작되고, 관련 글·예약 링크·저장/공유 버튼은 글 끝에 모았어요.",
+      "ja": "記事ページがすっきりしました。タイトルのすぐ下から本文が始まり、関連記事・予約リンク・保存/シェアボタンは記事の最後にまとめました。"
+    },
+    {
+      "date": "2026-12-05",
+      "link": "",
+      "en": "Word cards on posts now come in the page's language (Korean and Japanese cards added), and more buttons and labels on post pages are translated.",
+      "ko": "글 속 단어 카드가 페이지 언어로 나와요(한국어·일본어 카드 추가). 글 페이지의 버튼과 문구도 더 많이 번역했어요.",
+      "ja": "記事の単語カードがページの言語で表示されるようになりました（韓国語・日本語カードを追加）。記事ページのボタンや表示もさらに翻訳しました。"
+    },
+    {
+      "date": "2026-12-05",
+      "link": "learn/",
+      "en": "Save Korean words to learn: tap \"☆ Save word\" on the word of the day or any word page, then practise them as flashcards on My KChingu. Plus deeper guides for aegyo, jagiya, nunchi, jeong, aish and jinjja.",
+      "ko": "외울 단어를 담아 보세요. 오늘의 단어나 단어 페이지에서 \"☆ 단어 담기\"를 누르면 내 KChingu에서 카드로 복습할 수 있어요. 애교·자기야·눈치·정·아이씨·진짜 설명도 자세해졌어요.",
+      "ja": "覚えたい韓国語を保存できるようになりました。今日の単語や単語ページで「☆ 単語を保存」を押すと、マイKChinguでカード復習できます。"
+    },
+    {
+      "date": "2026-12-05",
+      "link": "me/#cart",
+      "en": "Trip cart is easier to find: after you tap \"🧳 Add to trip cart\" on a travel guide, a link takes you to your cart, and home reminds you of it so you can plan the days.",
+      "ko": "여행 장바구니를 찾기 쉬워졌어요. 여행 글에서 \"🧳 여행 장바구니에 담기\"를 누르면 장바구니로 가는 링크가 생기고, 홈에서도 바로 일정 짜기로 이어져요.",
+      "ja": "旅行カートが見つけやすくなりました。旅行ガイドで「🧳 旅行カートに入れる」を押すとカートへのリンクが出て、ホームからも日程づくりに進めます。"
+    },
+    {
+      "date": "2026-12-05",
+      "link": "me/",
+      "en": "Pick your favourite K-pop groups (on the home page or any group profile): home then shows their next birthday, events in Korea now and new posts first.",
+      "ko": "최애 그룹을 골라 보세요(홈 또는 그룹 프로필에서). 홈에 최애의 다음 생일, 지금 한국 이벤트, 새 글이 먼저 보여요.",
+      "ja": "推しグループを選べるようになりました（ホームまたはグループのプロフィールから）。ホームに推しの次の誕生日、いま韓国のイベント、新しい記事が先に表示されます。"
+    },
+    {
+      "date": "2026-12-05",
+      "link": "",
+      "en": "New homepage: four big buttons for idol locations, K-drama locations, K-pop events in Korea and trip planning.",
+      "ko": "홈 개편: 아이돌 명소, K-드라마 촬영지, 지금 한국의 K-pop 이벤트, 여행 계획 버튼 4개로 바로 시작할 수 있어요.",
+      "ja": "トップページを刷新：アイドルゆかりの地、K-ドラマロケ地、韓国のK-POPイベント、旅行プランの4つのボタンから始められます。"
+    },
+    {
+      "date": "2026-12-05",
+      "link": "posts/kdramas-december-2026/",
+      "en": "Music videos and trailers now play right on the page (no jump to the YouTube app), and card labels follow your language.",
+      "ko": "뮤비·예고편이 유튜브 앱으로 넘어가지 않고 페이지 안에서 바로 재생돼요. 카드 문구도 선택한 언어로 나와요.",
+      "ja": "MVや予告編がYouTubeアプリに移動せず、ページ内でそのまま再生されるようになりました。カードの表示も選んだ言語に。",
+      "id": "MV dan trailer kini diputar langsung di halaman (tanpa pindah ke aplikasi YouTube), dan label kartu mengikuti bahasamu.",
+      "hu": "A klipek és előzetesek most közvetlenül az oldalon játszódnak le (nem dob át a YouTube appba), a kártyák pedig a választott nyelven jelennek meg.",
+      "de": "Musikvideos und Trailer laufen jetzt direkt auf der Seite (kein Sprung in die YouTube-App), und die Kartentexte folgen deiner Sprache.",
+      "es": "Los MV y tráilers ahora se reproducen en la misma página (sin saltar a la app de YouTube) y las tarjetas siguen tu idioma."
+    },
+    {
+      "date": "2026-12-05",
+      "link": "posts/who-are-newjeans/",
+      "en": "New guide: Who are NewJeans? Members, birthdays and songs to start with.",
+      "ko": "새 글: 뉴진스 멤버, 생일, 입문곡 정리.",
+      "ja": "新着：NewJeansのメンバー、誕生日、入門曲ガイド。",
+      "id": "Panduan baru: NewJeans, member, ulang tahun, dan lagu untuk pemula.",
+      "hu": "Új útmutató: NewJeans, tagok, születésnapok és kezdő dalok.",
+      "de": "Neu: NewJeans, Mitglieder, Geburtstage und Songs für den Einstieg.",
+      "es": "Nueva guía: NewJeans, integrantes, cumpleaños y canciones para empezar."
+    },
+    {
+      "date": "2026-12-05",
+      "link": "kpop-korea-now/",
+      "en": "New page: K-pop in Korea now. Concerts, pop-ups and idol birthdays from the last 7 days to the next 2 weeks.",
+      "ko": "새 페이지: 지금 한국 K-pop. 지난 7일부터 앞으로 2주까지 콘서트, 팝업, 아이돌 생일을 한눈에.",
+      "ja": "新ページ：いま韓国のK-POP。過去7日から2週間先までのコンサート、ポップアップ、アイドルの誕生日。",
+      "id": "Halaman baru: K-pop di Korea sekarang. Konser, pop-up, dan ulang tahun idol dari 7 hari lalu hingga 2 minggu ke depan.",
+      "hu": "Új oldal: K-pop most Koreában. Koncertek, pop-upok és idol-születésnapok az elmúlt 7 naptól a következő 2 hétig.",
+      "de": "Neue Seite: K-Pop in Korea jetzt. Konzerte, Pop-ups und Idol-Geburtstage von den letzten 7 Tagen bis in 2 Wochen.",
+      "es": "Nueva página: K-pop en Corea ahora. Conciertos, pop-ups y cumpleaños de idols de los últimos 7 días a las próximas 2 semanas."
+    },
+    {
+      "date": "2026-12-05",
+      "link": "topics/kpop/",
+      "en": "New idol profiles: aespa Karina, SEVENTEEN Hoshi, BTS Jung Kook, Stray Kids Felix, IVE Wonyoung. Plus the February 2027 K-pop guide.",
+      "ko": "새 아이돌 프로필: 에스파 카리나, 세븐틴 호시, BTS 정국, 스트레이 키즈 필릭스, 아이브 장원영. 2027년 2월 K-pop 가이드도.",
+      "ja": "新しいアイドルプロフィール：aespaカリナ、SEVENTEENホシ、BTSジョングク、Stray Kidsフィリックス、IVEウォニョン。2027年2月のK-POPガイドも。"
+    },
+    {
+      "date": "2026-12-05",
+      "link": "posts/spotify-wrapped-2026-kpop-artists/",
+      "en": "Spotify Wrapped 2026: the 20 most-streamed K-pop artists, explained.",
+      "ko": "스포티파이 랩드 2026: 가장 많이 들은 K-pop 아티스트 TOP 20.",
+      "ja": "Spotifyまとめ2026：最も再生されたK-POPアーティストTOP20。"
+    },
+    {
+      "date": "2026-12-05",
+      "link": "learn/",
+      "en": "Learn Korean: word charts (fruits, drinks, animals, love words…) and phrase guides got bigger, with more example sentences.",
+      "ko": "한국어 배우기: 단어 차트(과일, 음료, 동물, 사랑 표현…)와 표현 가이드에 예문을 더 넣어 보강했어요."
+    },
+    {
+      "date": "2026-12-05",
+      "link": "concerts/",
+      "en": "K-pop concert calendar: world tour dates, Seoul venues and tips for concert trips.",
+      "ko": "K-pop 콘서트 캘린더: 월드투어 일정, 서울 공연장, 콘서트 여행 팁.",
+      "ja": "K-POPコンサートカレンダー：ワールドツアー日程、ソウルの会場、遠征のコツ。"
+    },
+    {
+      "date": "2026-12-04",
+      "link": "",
+      "en": "The site now speaks 7 languages: English, 한국어, 日本語, Bahasa Indonesia, Magyar, Deutsch and Español.",
+      "ko": "사이트가 7개 언어로: 영어, 한국어, 일본어, 인도네시아어, 헝가리어, 독일어, 스페인어.",
+      "ja": "サイトが7言語に対応：英語、韓国語、日本語、インドネシア語、ハンガリー語、ドイツ語、スペイン語。",
+      "id": "Situs ini kini tersedia dalam 7 bahasa.",
+      "hu": "Az oldal már 7 nyelven érhető el.",
+      "de": "Die Seite gibt es jetzt in 7 Sprachen.",
+      "es": "El sitio ya está en 7 idiomas."
+    }
+  ]
 }

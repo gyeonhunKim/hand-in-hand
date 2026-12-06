@@ -46,4 +46,4 @@ Check the forecast before you go: [Korea Meteorological Administration](https://
 
 ## Is January a good time to visit?
 
-Yes, if you don't mind the cold: **fewer tourists, lower hotel prices, clear skies and winter festivals**. If you hate the cold, aim for April–May or September–October instead. [Best time to visit Korea](/posts/best-time-to-visit-korea/)
+Yes, if you don't mind the cold: **fewer tourists, lower hotel prices, clear skies and winter festivals**. If you hate the cold, aim for April–May or September–October instead. [Best time to visit Korea](/posts/best-time-to-visit-korea/) · Next: [Korea in February](/posts/korea-in-february-guide/)

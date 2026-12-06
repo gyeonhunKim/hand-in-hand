@@ -44,4 +44,4 @@ sources:
 
 ## 1월에 가도 될까?
 
-추위만 괜찮다면 **관광객 적고, 숙소 싸고, 하늘 맑고, 겨울 축제**가 있어요. 추위가 싫다면 4\~5월이나 9\~10월. [한국 여행 최적 시기](/ko/posts/best-time-to-visit-korea/)
+추위만 괜찮다면 **관광객 적고, 숙소 싸고, 하늘 맑고, 겨울 축제**가 있어요. 추위가 싫다면 4\~5월이나 9\~10월. [한국 여행 최적 시기](/ko/posts/best-time-to-visit-korea/) · 다음: [2월 한국 여행](/ko/posts/korea-in-february-guide/)
