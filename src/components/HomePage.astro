@@ -11,7 +11,6 @@ import FavHome from './FavHome.astro';
 import TripCartHome from './TripCartHome.astro';
 import { ui, href, type Lang } from '../i18n/ui';
 import { listPosts } from '../lib/posts';
-import { getTitles } from '../lib/titles';
 import { ktoCredit } from '../lib/credits';
 import { small } from '../lib/img';
 interface Props { lang: Lang }
@@ -68,10 +67,10 @@ const seriesDefs = [
   { s: 'idoltrip', icon: '🎒', to: 'idol-trips/' }, { s: 'hot', icon: '🔥', to: 'hot/' }, { s: 'top5', icon: '🏆', to: 'top5/' }, { s: 'local', icon: '🧭', to: 'local/' }, { s: 'europe', icon: '🌍', to: 'from-europe/' },
 ];
 const seriesRow = seriesDefs.map((x) => { const list = posts.filter((p: any) => p.data.series === x.s); return { ...x, n: list.length, name: t.topics[x.s as 'top5'], last: list[0]?.data.title ?? '' }; }).filter((x) => x.n);
-// Titles of every page that can receive reactions, so the popular box can label them.
-const index: Record<string, string> = {};
-for (const p of posts) index[href(lang, `posts/${slugOf(p)}/`)] = p.data.title;
-for (const r of await getTitles(lang)) index[href(lang, `title/${r.id.split('/')[0]}/`)] = r.data.title;
+// "Most loved" (owner, 12-06): tabs per section, always 5 posts each. Ranked by reactions + comments from /api/popular;
+// posts with no reactions yet fill the rest (newest first), shown with 0 so the box is never empty.
+const secOf = (p: any) => isEurope(p) ? 'europe' : isTravel(p) ? 'travel' : isLearn(p) ? 'learn' : ['idols', 'music', 'dramas', 'beauty'].includes(p.data.category) ? 'culture' : '';
+const loved = secDefs.map((d) => ({ key: d.key, name: d.name, items: posts.filter((p: any) => secOf(p) === d.key).slice(0, 40).map((p: any) => ({ u: href(lang, `posts/${slugOf(p)}/`), t: p.data.title })) })).filter((x) => x.items.length);
 const seenImgs = new Set<string>(); // no repeated thumbnails on one page
 ---
 <Base lang={lang} altPath="" jsonLd={{ '@context': 'https://schema.org', '@graph': [
@@ -99,7 +98,6 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
   </nav>
   <p class="pcredit">{ktoCredit(doors.map((d) => d.img), lang)}</p>
   <TodayStrip lang={lang} />
-  <FavHome lang={lang} />
   <TripCartHome lang={lang} />
 
   {secDefs.map((d, i) => {
@@ -138,10 +136,13 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
   })}
   <script type="application/json" data-vitems set:html={JSON.stringify(voteItems)} />
 
-  <section class="popular" data-popular hidden>
-    <h2>{t.popular}</h2>
-    <ol data-popular-list></ol>
-    <script type="application/json" data-index set:html={JSON.stringify(index)} />
+  <section class="popular" data-popular>
+    <h2>❤️ {t.popular}</h2>
+    <div class="ptabs" role="tablist">{loved.map((x, i) => <button type="button" role="tab" data-ptab={x.key} aria-selected={i === 0 ? 'true' : 'false'}>{x.name}</button>)}</div>
+    {loved.map((x, i) => (
+      <ol data-plist={x.key} hidden={i !== 0}>{x.items.slice(0, 5).map((it) => <li><a href={it.u}>{it.t}</a><span class="pmeta">❤️ 0 · 💬 0</span></li>)}</ol>
+    ))}
+    <script type="application/json" data-loved set:html={JSON.stringify(Object.fromEntries(loved.map((x) => [x.key, x.items])))} />
   </section>
 
   {seriesRow.length > 0 && (
@@ -150,6 +151,8 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
       <div class="srow">{seriesRow.map((x) => <a href={href(lang, x.to)}><b>{x.icon} {x.name}</b><small>{x.last}</small><i>{x.n}{tx(' posts', '편')}</i></a>)}</div>
     </section>
   )}
+
+  <FavHome lang={lang} />
 
   <SpeakScript />
 </Base>
@@ -170,19 +173,28 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
       }).catch(() => {});
     });
   }
-  // Fill "most loved" from the engagement API (hidden until there is data).
+  // "Most loved": tabs per section; rank by reactions + comments, fill up to 5 with posts that have none yet (shown as 0).
   const box = document.querySelector<HTMLElement>('[data-popular]');
   if (box) {
-    const index: Record<string, string> = JSON.parse(box.querySelector('[data-index]')!.textContent || '{}');
+    const loved: Record<string, { u: string; t: string }[]> = JSON.parse(box.querySelector('[data-loved]')!.textContent || '{}');
+    const tabs = box.querySelectorAll<HTMLButtonElement>('[data-ptab]');
+    tabs.forEach((b) => b.addEventListener('click', () => {
+      tabs.forEach((x) => x.setAttribute('aria-selected', String(x === b)));
+      box.querySelectorAll<HTMLElement>('[data-plist]').forEach((l) => { l.hidden = l.dataset.plist !== b.dataset.ptab; });
+    }));
     fetch('/api/popular?limit=20').then((r) => r.ok ? r.json() : []).then((rows: { page: string; reactions: number; comments: number }[]) => {
-      const list = box.querySelector('[data-popular-list]')!;
-      rows.filter((r) => index[r.page]).slice(0, 5).forEach((r) => {
-        const li = document.createElement('li');
-        const a = document.createElement('a'); a.href = r.page; a.textContent = index[r.page];
-        const meta = document.createElement('span'); meta.className = 'pmeta'; meta.textContent = ` ❤️ ${r.reactions} · 💬 ${r.comments}`;
-        li.append(a, meta); list.append(li);
-      });
-      if (list.children.length) box.hidden = false;
+      const score = new Map(rows.map((r) => [r.page, r]));
+      for (const [key, items] of Object.entries(loved)) {
+        const list = box.querySelector<HTMLElement>(`[data-plist="${key}"]`); if (!list) continue;
+        const ranked = items.map((it, i) => ({ ...it, i, r: score.get(it.u)?.reactions ?? 0, c: score.get(it.u)?.comments ?? 0 }))
+          .sort((x, y) => (y.r + y.c) - (x.r + x.c) || x.i - y.i).slice(0, 5);
+        list.replaceChildren(...ranked.map((it) => {
+          const li = document.createElement('li');
+          const a = document.createElement('a'); a.href = it.u; a.textContent = it.t;
+          const meta = document.createElement('span'); meta.className = 'pmeta'; meta.textContent = `❤️ ${it.r} · 💬 ${it.c}`;
+          li.append(a, meta); return li;
+        }));
+      }
     }).catch(() => {});
   }
 </script>
@@ -260,11 +272,17 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
   }
   .minis { display:grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap:10px; }
   @media (max-width: 520px) { .minis { grid-template-columns: 1fr; } }
-  .popular ol { padding-left: 1.3em; margin: 0; display: grid; gap: 8px; }
-  .popular li { font-weight: 700; }
-  .popular a { color: var(--text); text-decoration: none; }
-  .popular a:hover { color: var(--accent); }
-  .popular :global(.pmeta) { color: var(--muted); font-weight: 500; font-size: .9rem; }
+  .popular ol { list-style: none; counter-reset: pl; padding: 0; margin: 0; display: grid; gap: 8px; }
+  .popular ol[hidden] { display: none; }
+  .popular :global(li) { counter-increment: pl; display: flex; align-items: center; gap: 10px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 12px; background: var(--card, #fff); }
+  .popular :global(li)::before { content: counter(pl); flex: 0 0 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; background: var(--accent); color: #fff; font-weight: 800; font-size: .85rem; }
+  .popular :global(li a) { flex: 1; min-width: 0; color: var(--text); text-decoration: none; font-weight: 700; font-size: .95rem; line-height: 1.35; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .popular :global(li a:hover) { color: var(--accent); }
+  .popular :global(.pmeta) { flex: 0 0 auto; color: var(--muted); font-weight: 500; font-size: .8rem; white-space: nowrap; }
+  .ptabs { display: flex; gap: 6px; overflow-x: auto; margin: 0 0 12px; scrollbar-width: none; }
+  .ptabs::-webkit-scrollbar { display: none; }
+  .ptabs button { flex: 0 0 auto; border: 1px solid var(--line); background: var(--card, #fff); color: var(--text); border-radius: 999px; padding: 6px 14px; font: inherit; font-size: .9rem; font-weight: 700; cursor: pointer; }
+  .ptabs button[aria-selected="true"] { background: var(--text); color: #fff; border-color: var(--text); }
   .ownerstats { position:fixed; left:14px; bottom:14px; z-index:50; padding:8px 14px; border-radius:999px; background:#111; color:#fff; font-size:.88rem; text-decoration:none; box-shadow:0 6px 18px rgba(0,0,0,.25); }
   .ownerstats b { color:#ffd84d; } .ownerstats small { color:#bbb; margin-left:6px; }
   @media (max-width: 900px) { .doors { grid-template-columns: repeat(2, 1fr); } }
