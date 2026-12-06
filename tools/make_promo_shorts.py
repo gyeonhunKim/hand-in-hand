@@ -241,6 +241,14 @@ V = {
   dict(RIVER, n=3, zoom=(1.15, 1.3), t='[City lights] and night walks'),
   dict(bg='art-seoul-rooftop-night', t='Seoul Christmas spots + [dates]'),
  ],
+ 'w50-bts-mv-locations': [
+  dict(bg='art-lightstick-ocean', t='[BTS] music video places you can actually visit'),
+  dict(bg='art-subway-map', n=1, t='[Spring Day]: Iryeong Station. Trains run again since 2025'),
+  dict(bg='art-film-reel', n=2, t='[Save Me]: Saemangeum, Buan'),
+  dict(bg='art-tickets-blue', n=3, t='[Young Forever]: Mosan Airfield, Jecheon'),
+  dict(bg='art-music-stage', n=4, t='[Daechwita]: Daejanggeum Park, Yongin'),
+  dict(bg='art-suitcase-trip', t='How to get there + [ARMY etiquette]'),
+ ],
 }
 
 if __name__ == '__main__':
