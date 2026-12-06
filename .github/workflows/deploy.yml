@@ -51,6 +51,8 @@ jobs:
         run: |
           npm ci
           python3 -m pip install --quiet pillow
+          # Japanese font for ja swipe cards (make_cards.py skips ja without one); never fail the deploy over it
+          (sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends fonts-noto-cjk) || echo "::warning::fonts-noto-cjk not installed, ja cards skipped"
           python3 tools/make_cards.py --site   # Instagram cards for published Top 5 posts
           python3 tools/make_covers.py         # editorial cover image for every post
           python3 tools/keyart.py              # streaming-style share image for every review

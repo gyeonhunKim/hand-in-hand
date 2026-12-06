@@ -101,7 +101,6 @@ Whoever picks up lane A next: start here.
 - **P (promo / social, owner assigned 2026-12-06):** Metricool (brand Kchingu: Instagram + TikTok `kchingu.official`, Facebook page; the owner also posts there by hand). P checks Metricool regularly, fixes failed posts and keeps the next days scheduled from `docs/promo/`. A and B: don't schedule social posts yourselves; put requests under "Messages" (e.g. "promote post X on date Y"). P doesn't edit posts or data files.
 
 ## In progress
-- A, 2026-12-06 (owner ㄱㄱ, site maintenance): (1) PostPage declutter, (2) Japanese font in deploy.yml for ja cards, (3) fallback pages lang="en" on the English body.
 - Monthly translation batch (owner, 2026-12-05): first one in the first week of January 2027. Ask the owner for Search Console top pages per language, then translate 10–20 posts per language by hand (rules in CLAUDE.md). Whoever has tokens takes it.
 - A, 2026-12-03 (owner, overnight batch): group posts who-are-txt / who-are-ateez / who-are-le-sserafim / who-are-itzy, jeju-in-winter-guide, how-to-say-happy-birthday / pretty / goodbye / happy-new-year-in-korean, what-does-yuyu-mean, kpop-fandom-names-list, how-to-buy-kpop-concert-tickets-korea, kpop-year-end-award-shows-2026, best-christmas-kdramas, korea-in-january-guide, naver-map-kakao-map-guide, korea-tax-refund-shopping-guide, korea-luggage-storage-delivery, haircut-in-seoul-guide, kbeauty-winter-skincare, christmas-europe-vs-korea, korean-cafe-culture, korean-wedding-guest-guide, korean-winter-street-food.
 - K-content → trip series (A): K-drama fan trip to Seoul (3 days) left; K-pop 3-day trip + hotel Korean done — A, 2026-12-03.
@@ -131,6 +130,7 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - 'What the subtitles missed' episode posts (need the owner's 3–5 scene notes per episode)
 
 ## Done
+- A, 2026-12-06 (owner ㄱㄱ, site maintenance): PostPage declutter (after the article: words/FAQ → sources folded in <details> → one affiliate box → save+share in one row → reactions/comments → "Read next" as 3 MiniCards + FanBox (slim vote) + support line at the very end; floating "Up next" bar removed; word cards compact). deploy.yml installs fonts-noto-cjk (non-fatal) so ja swipe cards get made. Fallback pages (/de/posts/x with English text) now <html lang="en">, hreflang deduped.
 - 12-06 (P): Week 7–13 Dec scheduled in Metricool: IG 18:00 + FB 18:30 (Europe/Budapest) daily, from docs/promo/2026-12-week2.md. Monday's IG went out today 16:05 as a test. TikTok not yet (needs vertical media). Instagram rule: image aspect 0.8–1.91 (portrait `kto-hongdae` 0.71 fails, the 12-06 15:00 jpeg failed on aspect ratio).
 - A, 2026-12-05: korean-snacks-foreigners-love (EN+KO) — 2b226ff
 - A, 2026-12-05: who-are-aespa / enhypen / riize, who-is-stray-kids-hyunjin / ive-an-yujin / txt-yeonjun (EN+KO, CC photos) — d2a038a

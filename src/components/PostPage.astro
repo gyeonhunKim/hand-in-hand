@@ -7,7 +7,7 @@ import path from 'node:path';
 import Base from '../layouts/Base.astro';
 import WordCard from './WordCard.astro';
 import SpeakScript from './SpeakScript.astro';
-import PostCard from './PostCard.astro';
+import MiniCard from './MiniCard.astro';
 import Engagement from './Engagement.astro';
 import Support from './Support.astro';
 import FanBox from './FanBox.astro';
@@ -119,11 +119,10 @@ const bodyFaq = [...faqSec.matchAll(/^\*\*(.+?[?？])\*\*\s*(.+)$/gm)].map((m) =
 const faqLd = bodyFaq.length >= 2 && !(lang === 'en' && (faqs as any)[slug]?.faq)
   ? { '@type': 'FAQPage', mainEntity: bodyFaq.map((x) => ({ '@type': 'Question', name: x.q, acceptedAnswer: { '@type': 'Answer', text: x.a } })) } : null;
 const jsonLd = { '@context': 'https://schema.org', '@graph': [{ ...jsonLdPost, '@context': undefined }, crumbs, ...(faqLd ? [faqLd] : [])] };
-const seenImgs = new Set<string>(); // no repeated thumbnails on one page
 // Group profile or member profile post → one-tap "add to my favourites" (home then shows this group first).
 const favGroup = [...(idolGroups as any)['boy-groups'], ...(idolGroups as any)['girl-groups']].find((g: any) => slug === g.post || slug === `who-are-${g.id}` || slug.startsWith(`who-is-${g.id}-`));
 ---
-<Base lang={lang} title={d.title} description={d.description} altPath={`posts/${slug}/`} langs={await postLangs(slug)} canonicalPath={fallback ? href('en', `posts/${slug}/`) : undefined} article={{ published: d.pubDate, section: d.category }} jsonLd={jsonLd} image={img ?? `${import.meta.env.BASE_URL}covers/${slug}-${contentLang}.jpg`}>
+<Base lang={lang} htmlLang={fallback ? contentLang : undefined} title={d.title} description={d.description} altPath={`posts/${slug}/`} langs={await postLangs(slug)} canonicalPath={fallback ? href('en', `posts/${slug}/`) : undefined} article={{ published: d.pubDate, section: d.category }} jsonLd={jsonLd} image={img ?? `${import.meta.env.BASE_URL}covers/${slug}-${contentLang}.jpg`}>
   <article class="post">
     <header class={`phead ${d.category}`}>
       <div>
@@ -146,7 +145,7 @@ const favGroup = [...(idolGroups as any)['boy-groups'], ...(idolGroups as any)['
         <ol>{toc.map((h) => <li><a href={`#${h.slug}`}>{h.text.replace(/^\d+[.)]\s*|^\d+\s+(?=\D)/, '')}</a></li>)}</ol>
       </details>
     )}
-    {fallback && <p class="fallback">🌐 {NOTE[lang]}</p>}
+    {fallback && <p class="fallback" lang={lang}>🌐 {NOTE[lang]}</p>}
     <div class="bodygrid">
       <div class="content" lang={contentLang}><Content /></div>
       <aside class="side"><TopWeek lang={lang} variant="side" /></aside>
@@ -185,15 +184,40 @@ const favGroup = [...(idolGroups as any)['boy-groups'], ...(idolGroups as any)['
     )}
     {(
       <section class="sources">
-        {d.sources.length > 0 && <h3>{t.sources}</h3>}
-        {d.sources.length > 0 && <ul>{d.sources.map((s: any) => <li><a href={s.url} target="_blank" rel={/klook\.com|booking\.com|agoda\.|trip\.com/.test(s.url) ? 'sponsored noopener' : 'noopener'}>{s.title}</a></li>)}</ul>}
+        {d.sources.length > 0 && <details><summary>{t.sources} <small>({d.sources.length})</small></summary><ul>{d.sources.map((s: any) => <li><a href={s.url} target="_blank" rel={/klook\.com|booking\.com|agoda\.|trip\.com/.test(s.url) ? 'sponsored noopener' : 'noopener'}>{s.title}</a></li>)}</ul></details>}
         <p class="lastmod">🕒 {tx('Last updated', '마지막 업데이트')}: <time datetime={lastMod.toISOString()}>{fmt(lastMod)}</time> ({ago}). {tx('Prices, opening hours and transport can change, so double-check before you go.', '가격, 운영 시간, 교통 정보는 바뀔 수 있으니 방문 전에 한 번 더 확인하세요.')}</p>
       </section>
     )}
+    {/* One affiliate box at most (labelled "Ad · Affiliate links", rel="sponsored"). */}
+    {affBox === 'deals' && <PostDeals lang={lang} slug={slug} extra={dealExtra} />}
+    {affBox === 'stay' && <StayBox lang={lang} places={POST_STAYS[slug] ?? []} />}
+    {affBox === 'travel' && <AffiliateBox lang={lang} group="travel" />}
+    {affBox === 'learn' && <AffiliateBox lang={lang} group="learn" />}
+    {affBox === 'shopping' && <AffiliateBox lang={lang} group="shopping" />}
+    <div class="actrow">
+    <div class="postacts">
+      <button type="button" class="savebtn" data-save data-u={href(lang, `posts/${slug}/`)} data-t={d.title} data-c={d.series === 'europe' ? 'europe' : d.category} data-on={d.category === 'travel' ? tx('🧳 In your trip cart', '🧳 여행 장바구니에 담김') : tx('❤️ Saved', '❤️ 저장됨')} data-off={d.category === 'travel' ? tx('🧳 Add to trip cart', '🧳 여행 장바구니에 담기') : tx('🤍 Save', '🤍 저장하기')} aria-pressed="false">{tx('🤍 Save', '🤍 저장하기')}</button>
+      {d.category === 'travel' && <a class="cartlink" data-cartlink data-tpl={tx('🧳 My trip cart ({n}) →', '🧳 내 여행 장바구니 ({n}) →')} href={href(lang, 'me/') + '#cart'} hidden></a>}
+      {favGroup && <button type="button" class="savebtn" data-favg={favGroup.id} data-on={tx('💜 {g} is in my favourites', '💜 {g} 최애 등록됨').replace('{g}', lang === 'ko' ? favGroup.ko : favGroup.name)} data-off={tx('🤍 Add {g} to my favourites', '🤍 {g} 최애로 등록').replace('{g}', lang === 'ko' ? favGroup.ko : favGroup.name)} aria-pressed="false">{tx('🤍 Add {g} to my favourites', '🤍 {g} 최애로 등록').replace('{g}', lang === 'ko' ? favGroup.ko : favGroup.name)}</button>}
+      {favGroup && <a class="cartlink hublink" href={href(lang, `artist/${favGroup.id}/`)}>{tx('🌟 All about {g}: members, birthdays, concerts →', '🌟 {g} 모아보기: 멤버 생일, 콘서트 →').replace('{g}', lang === 'ko' ? favGroup.ko : favGroup.name)}</a>}
+    </div>
+    <ShareBar lang={lang} title={d.title} image={img ?? `${import.meta.env.BASE_URL}covers/${slug}-${contentLang}.jpg`} />
+    </div>
+    {lang !== 'en' && lang !== 'ko' && !fallback && (
+      <p class="trfix">✍️ {({
+        es: 'Este artículo está traducido del coreano y del inglés. ¿Has encontrado un error o una frase rara en el texto en español? Escríbelo abajo en los comentarios y lo corregimos. ¡Gracias!',
+        de: 'Dieser Artikel wurde aus dem Koreanischen und Englischen übersetzt. Hast du einen Fehler oder einen holprigen Satz im deutschen Text entdeckt? Schreib es unten in die Kommentare, dann korrigieren wir es. Danke!',
+        hu: 'Ezt a cikket koreairól és angolról fordítottuk. Hibát vagy furcsa mondatot találtál a magyar szövegben? Írd meg lent egy hozzászólásban, és kijavítjuk. Köszönjük!',
+        id: 'Artikel ini diterjemahkan dari bahasa Korea dan Inggris. Menemukan kesalahan atau kalimat yang aneh? Tulis di komentar di bawah, kami akan memperbaikinya. Terima kasih!',
+        ja: 'この記事は韓国語・英語から翻訳しています。日本語の誤りや不自然な表現に気づいたら、下のコメントで教えてください。すぐに直します！',
+      } as Record<string, string>)[lang] ?? 'This article is translated. Spotted a mistake? Tell us in the comments below and we will fix it.'} <a href="#comments">↓</a></p>
+    )}
+    <Engagement lang={lang} />
+    {/* Related links at the very end (owner 12-05: let people just read): read next, fan/trip links, then the quiet support line. */}
     {more.length > 0 && (
       <section class="readnext">
         <h2>{tx('👉 Read next', '👉 이어서 읽기')}</h2>
-        <div class="grid">{more.map((p) => <PostCard lang={lang} post={p} seen={seenImgs} />)}</div>
+        <div class="grid">{more.map((p) => <MiniCard lang={lang} post={p} />)}</div>
       </section>
     )}
     {filmKey && <a class="hubcta" href={`${href(lang, 'trip-planner/')}?d=${filmKey}`}>🗺️ <span><strong>{tx('Plan a trip around this drama', '이 드라마로 여행 일정 짜기')}</strong><small>{tx('Add more dramas and get a day-by-day route with taxi cards in Korean and stamps for every spot you visit', '다른 드라마도 추가하면 하루하루 코스와 한국어 택시 카드가 나와요')}</small></span> →</a>}
@@ -206,41 +230,9 @@ const favGroup = [...(idolGroups as any)['boy-groups'], ...(idolGroups as any)['
         <a href={href(lang, 'festivals/')}>{tx('Festivals in Korea', '한국 축제')}</a>
       </p>
     )}
-    {/* One affiliate box at most (labelled "Ad · Affiliate links", rel="sponsored"). */}
-    {affBox === 'deals' && <PostDeals lang={lang} slug={slug} extra={dealExtra} />}
-    {affBox === 'stay' && <StayBox lang={lang} places={POST_STAYS[slug] ?? []} />}
-    {affBox === 'travel' && <AffiliateBox lang={lang} group="travel" />}
-    {affBox === 'learn' && <AffiliateBox lang={lang} group="learn" />}
-    {affBox === 'shopping' && <AffiliateBox lang={lang} group="shopping" />}
-    <div class="postacts">
-      <button type="button" class="savebtn" data-save data-u={href(lang, `posts/${slug}/`)} data-t={d.title} data-c={d.series === 'europe' ? 'europe' : d.category} data-on={d.category === 'travel' ? tx('🧳 In your trip cart', '🧳 여행 장바구니에 담김') : tx('❤️ Saved', '❤️ 저장됨')} data-off={d.category === 'travel' ? tx('🧳 Add to trip cart', '🧳 여행 장바구니에 담기') : tx('🤍 Save', '🤍 저장하기')} aria-pressed="false">{tx('🤍 Save', '🤍 저장하기')}</button>
-      {d.category === 'travel' && <a class="cartlink" data-cartlink data-tpl={tx('🧳 My trip cart ({n}) →', '🧳 내 여행 장바구니 ({n}) →')} href={href(lang, 'me/') + '#cart'} hidden></a>}
-      {favGroup && <button type="button" class="savebtn" data-favg={favGroup.id} data-on={tx('💜 {g} is in my favourites', '💜 {g} 최애 등록됨').replace('{g}', lang === 'ko' ? favGroup.ko : favGroup.name)} data-off={tx('🤍 Add {g} to my favourites', '🤍 {g} 최애로 등록').replace('{g}', lang === 'ko' ? favGroup.ko : favGroup.name)} aria-pressed="false">{tx('🤍 Add {g} to my favourites', '🤍 {g} 최애로 등록').replace('{g}', lang === 'ko' ? favGroup.ko : favGroup.name)}</button>}
-      {favGroup && <a class="cartlink hublink" href={href(lang, `artist/${favGroup.id}/`)}>{tx('🌟 All about {g}: members, birthdays, concerts →', '🌟 {g} 모아보기: 멤버 생일, 콘서트 →').replace('{g}', lang === 'ko' ? favGroup.ko : favGroup.name)}</a>}
-    </div>
-    <ShareBar lang={lang} title={d.title} image={img ?? `${import.meta.env.BASE_URL}covers/${slug}-${contentLang}.jpg`} />
     <Support lang={lang} />
-    {lang !== 'en' && lang !== 'ko' && !fallback && (
-      <p class="trfix">✍️ {({
-        es: 'Este artículo está traducido del coreano y del inglés. ¿Has encontrado un error o una frase rara en el texto en español? Escríbelo abajo en los comentarios y lo corregimos. ¡Gracias!',
-        de: 'Dieser Artikel wurde aus dem Koreanischen und Englischen übersetzt. Hast du einen Fehler oder einen holprigen Satz im deutschen Text entdeckt? Schreib es unten in die Kommentare, dann korrigieren wir es. Danke!',
-        hu: 'Ezt a cikket koreairól és angolról fordítottuk. Hibát vagy furcsa mondatot találtál a magyar szövegben? Írd meg lent egy hozzászólásban, és kijavítjuk. Köszönjük!',
-        id: 'Artikel ini diterjemahkan dari bahasa Korea dan Inggris. Menemukan kesalahan atau kalimat yang aneh? Tulis di komentar di bawah, kami akan memperbaikinya. Terima kasih!',
-        ja: 'この記事は韓国語・英語から翻訳しています。日本語の誤りや不自然な表現に気づいたら、下のコメントで教えてください。すぐに直します！',
-      } as Record<string, string>)[lang] ?? 'This article is translated. Spotted a mistake? Tell us in the comments below and we will fix it.'} <a href="#comments">↓</a></p>
-    )}
-    <Engagement lang={lang} />
   </article>
 
-  {more[0] && (
-    <a class="nextbar" href={href(lang, `posts/${postSlug(more[0].id)}/`)} hidden>
-      <small>{tx('Up next', '다음 글')}</small><strong>{more[0].data.title}</strong><span aria-hidden="true">→</span>
-      <button type="button" aria-label="close">×</button>
-    </a>
-  )}
-  {more[0] && <script is:inline>(function(){var b=document.querySelector('.nextbar');if(!b)return;var closed=false;try{closed=localStorage.getItem('kc-nb')}catch(e){}
-    b.querySelector('button').addEventListener('click',function(e){e.preventDefault();e.stopPropagation();b.hidden=true;closed=true;try{localStorage.setItem('kc-nb','1')}catch(e){}});
-    addEventListener('scroll',function(){if(closed)return;var h=document.documentElement;var r=(h.scrollTop+innerHeight)/h.scrollHeight;b.hidden=!(r>0.7&&r<0.97)},{passive:true});})();</script>}
   <SpeakScript />
 </Base>
 
@@ -345,12 +337,7 @@ const favGroup = [...(idolGroups as any)['boy-groups'], ...(idolGroups as any)['
 
 <style>
   .readnext { margin: 28px 0 8px; } .readnext h2 { margin-bottom: 12px; }
-  .readnext .grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 14px; }
-  .nextbar { position:fixed; left:12px; right:12px; bottom:12px; z-index:40; max-width:560px; margin:0 auto; display:flex; align-items:center; gap:10px; padding:10px 12px 10px 16px; background:#16161c; color:#fff; border-radius:14px; text-decoration:none; box-shadow:0 10px 30px rgba(0,0,0,.3); }
-  .nextbar[hidden] { display:none; }
-  .nextbar small { color:#ffb3c0; font-weight:800; white-space:nowrap; font-size:.75rem; }
-  .nextbar strong { flex:1; font-size:.9rem; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
-  .nextbar button { background:none; border:0; color:#aaa; font-size:1.3rem; cursor:pointer; padding:0 4px; }
+  .readnext .grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 10px; }
   .phead { margin:28px 0 8px; padding:0 0 18px; border-bottom:1px solid var(--line); }
   .phead h1 { margin: 6px 0; }
   .cat { font-weight:800; font-size:.8rem; text-transform:uppercase; letter-spacing:.06em; text-decoration:none; }
@@ -402,10 +389,22 @@ const favGroup = [...(idolGroups as any)['boy-groups'], ...(idolGroups as any)['
   .strip { display:flex; gap:12px; overflow-x:auto; scroll-snap-type:x mandatory; padding-bottom:10px; }
   .strip img { flex: 0 0 auto; align-self: flex-start; width: min(300px, 72vw); height: auto; aspect-ratio: 4 / 5; border-radius: 18px; scroll-snap-align: start; box-shadow: var(--shadow); }
   .corner { margin-top: 32px; }
+  .corner .words { grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap:8px; }
+  .corner :global(.word) { padding:10px 12px; box-shadow:none; }
+  .corner :global(.word .ko) { font-size:1.2rem; }
+  .corner :global(.word .mean) { margin:2px 0 4px; font-size:.92rem; }
+  /* Fan vote on posts: one slim line, not a big banner. */
+  .post :global(.fanbox .vote) { padding:8px 12px; border-radius:14px; box-shadow:none; }
+  .post :global(.fanbox .vote img) { width:56px; height:40px; }
+  .post :global(.fanbox .vote small) { display:none; }
+  .post :global(.fanbox .vote strong) { font-size:.95rem; }
   .words, .grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap:14px; }
   .trfix { margin: 22px 0 0; padding: 10px 14px; border-radius: 12px; background: var(--bg2, #f3f0ec); font-size: .88rem; color: var(--muted); }
   .sources { font-size:.85rem; color: var(--muted); margin-top: 28px; }
-  .sources h3 { margin-bottom: 4px; }
+  .sources summary { cursor:pointer; font-weight:700; } .sources ul { margin:6px 0 0; }
+  .actrow { margin: 22px 0; padding: 12px 14px; background:#fff; border:1px solid var(--line); border-radius: var(--radius); }
+  .actrow .postacts { margin:0 0 8px; }
+  .actrow :global(.share) { margin:0; padding:0; border:0; background:none; }
   .hubcta { display:flex; align-items:center; gap:12px; margin:22px 0; padding:14px 18px; border-radius:16px; background:#0a0a0f; color:#fff; text-decoration:none; font-size:1.3rem; }
   .hubcta span { display:flex; flex-direction:column; flex:1; } .hubcta strong { font-size:1rem; } .hubcta small { color:#ccc; font-size:.85rem; }
   .hubcta:hover { outline:2px solid var(--accent); }
