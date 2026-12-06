@@ -42,3 +42,5 @@ series: europe
 **설날**과 **추석**: 귀성, 세배, 떡국. [설날 가이드](/ko/posts/seollal-korean-lunar-new-year/)
 
 더 보기: [메리 크리스마스 한국어](/ko/posts/merry-christmas-in-korean/) · [크리스마스 K-드라마](/ko/posts/best-christmas-kdramas/)
+
+헝가리 이야기: [헝가리 노트 #4: 한국 vs 헝가리 크리스마스](/ko/posts/hungary-notes-christmas-korea-vs-hungary/)

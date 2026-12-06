@@ -46,3 +46,5 @@ At **Seollal** (Lunar New Year) and **Chuseok** (harvest festival): long trips h
 **메리 크리스마스** (*meri keuriseumaseu*) is all you need. More: [How to say Merry Christmas in Korean](/posts/merry-christmas-in-korean/)
 
 Watching instead of travelling? [Best Christmas K-dramas](/posts/best-christmas-kdramas/)
+
+Living in Hungary? [Hungary Notes #4: Christmas in Korea vs Hungary (24 December is now a holiday)](/posts/hungary-notes-christmas-korea-vs-hungary/)

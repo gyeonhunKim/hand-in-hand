@@ -46,3 +46,5 @@ A **Szollalkor** (holdújév) és a **Csuszokkor** (aratási ünnep): hosszú ha
 A **메리 크리스마스** (*meri keuriseumaseu*) pont elég. Továbbiak: [Hogyan mondjuk koreaiul, hogy Boldog karácsonyt](/hu/posts/merry-christmas-in-korean/)
 
 Inkább nézed, mint utazol? [A legjobb karácsonyi K-drámák](/hu/posts/best-christmas-kdramas/)
+
+Magyar jegyzetek #4: [Karácsony Koreában és Magyarországon](/hu/posts/hungary-notes-christmas-korea-vs-hungary/)
