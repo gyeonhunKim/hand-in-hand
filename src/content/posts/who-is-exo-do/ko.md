@@ -61,3 +61,5 @@ sources:
 - 더 보기: [1월 생일 아이돌 전체](/ko/posts/kpop-january-2027-guide/) · [생일카페 가이드](/ko/posts/kpop-birthday-cafe-guide/)
 
 내용은 공식 발표, 영화진흥위원회 데이터베이스, 주요 매체 기사를 바탕으로 했어요 (출처 참고).
+
+예능 속 도경수: [광수·경수·우빈의 콩콩 시리즈와 ‘우리 지금 떠나Na’](/ko/posts/kong-kong-series-lee-kwang-soo-do-kyung-soo-na-young-seok/)

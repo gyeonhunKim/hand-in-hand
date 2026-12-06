@@ -66,3 +66,5 @@ sources:
 </div>
 
 *구독자 수와 일정은 바뀌니 각 공식 채널을 확인하세요.*
+
+나영석 PD 콘텐츠: [콩콩 시리즈와 ‘우리 지금 떠나Na’](/ko/posts/kong-kong-series-lee-kwang-soo-do-kyung-soo-na-young-seok/)

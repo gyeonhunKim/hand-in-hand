@@ -1,6 +1,9 @@
 {
  "_note": "Reader-facing site updates (newest first). Shown in the footer (latest one) and on /updates/. en + ko required; other languages optional (fall back to en). link = path without language prefix.",
  "items": [
+  {"date": "2026-12-06", "link": "posts/kong-kong-series-lee-kwang-soo-do-kyung-soo-na-young-seok/",
+   "en": "New: Lee Kwang-soo, D.O. and Kim Woo-bin's Kong Kong series in watch order, plus Na Young-seok's new YouTube trip to Tokyo.",
+   "ko": "새 글: 광수·경수·우빈의 콩콩 시리즈 정주행 순서와 나영석 ‘우리 지금 떠나Na’ 도쿄 여행."},
   {"date": "2026-12-06", "link": "posts/kim-soo-hyun-dramas-guide/",
    "en": "New: Kim Soo-hyun dramas guide. From My Love from the Star to Queen of Tears, in the order we'd watch them, plus his AAA 2026 Timeless Artist award.",
    "ko": "새 글: 김수현 드라마 정주행 가이드. 별에서 온 그대부터 눈물의 여왕까지 추천 순서, AAA 2026 타임리스 아티스트 수상까지."},

@@ -70,3 +70,5 @@ The title of Pinggyego in one sentence: **"핑계 김에 얼굴 보자"** (*ping
 </div>
 
 *Subscriber counts and schedules change; check each official channel.*
+
+More from Na Young-seok's channel: [the Kong Kong series and “Let's Go Now”](/posts/kong-kong-series-lee-kwang-soo-do-kyung-soo-na-young-seok/).

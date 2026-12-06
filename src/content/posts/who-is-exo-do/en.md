@@ -74,3 +74,5 @@ D.O.'s voice is often the one carrying EXO's ballads and soft R&B tracks, so lis
 - More: [all January idol birthdays](/posts/kpop-january-2027-guide/) · [birthday café guide](/posts/kpop-birthday-cafe-guide/)
 
 Facts here come from official announcements, the Korean Film Council database and major outlets (see sources).
+
+D.O. on variety shows: [Lee Kwang-soo, D.O. and Kim Woo-bin's Kong Kong series + the new Tokyo trip](/posts/kong-kong-series-lee-kwang-soo-do-kyung-soo-na-young-seok/).
