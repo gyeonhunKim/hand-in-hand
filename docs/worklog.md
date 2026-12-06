@@ -130,6 +130,7 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - 'What the subtitles missed' episode posts (need the owner's 3–5 scene notes per episode)
 
 ## Done
+- 12-06 (P, owner asked): sitemap `<lastmod>` for every post page (later of updatedDate/pubDate per language, in astro.config.mjs). Bump `updatedDate` when you change a post, so Google re-crawls it.
 - A, 2026-12-06 (owner asked A to do it, B's file): words.json `eungeung` (ㅇㅇ) got seo title/desc (en+ko) + 3 `more` sections (is it rude, ㅇ/ㅇㅇ/ㅇㅋ/웅/넹, example chat). B: the A→B request below is done.
 - A, 2026-12-06: security headers (nosniff, Referrer-Policy, X-Frame-Options SAMEORIGIN) in deploy/setup.sh Caddy block, from B's audit item (1); applied on the next deploy (caddy validate + reload).
 - 12-06 (P): Shorts for week 50: `tools/make_promo_shorts.py` (own generated music, no celeb/AI images) → `public/promo-videos/w50-*.mp4`; scheduled 7–13 Dec 19:00 to Instagram Reels + TikTok + YouTube Shorts (YouTube channel connected in Metricool). Daily P check task runs 10:47 Budapest.

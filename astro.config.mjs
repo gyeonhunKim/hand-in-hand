@@ -15,6 +15,19 @@ const inSitemap = (page) => {
   return !NOINDEX.some((x) => path.includes(x)) && !untranslated.has(path);
 };
 
+// <lastmod> for post pages: the later of updatedDate and pubDate in that language's frontmatter,
+// so search engines see which pages are new or changed (CI checks out shallow, so git dates can't be used).
+const lastmod = new Map();
+for (const slug of fs.readdirSync('src/content/posts')) {
+  for (const f of fs.readdirSync(`src/content/posts/${slug}`)) {
+    const m = f.match(/^([a-z]{2})\.md$/); if (!m) continue;
+    const fm = fs.readFileSync(`src/content/posts/${slug}/${f}`, 'utf8').split('\n---')[0];
+    const dates = ['pubDate', 'updatedDate'].map((k) => fm.match(new RegExp(`^${k}:\\s*['"]?([^'"\\s]+)`, 'm'))?.[1])
+      .filter(Boolean).map((d) => new Date(d)).filter((d) => !isNaN(d) && d <= new Date());
+    if (dates.length) lastmod.set(`${m[1] === 'en' ? '' : '/' + m[1]}/posts/${slug}/`, new Date(Math.max(...dates)).toISOString());
+  }
+}
+
 // SITE_URL / BASE_PATH are set by the deploy workflow once the GitHub repo exists.
 export default defineConfig({
   site: process.env.SITE_URL ?? 'https://example.com',
@@ -32,5 +45,6 @@ export default defineConfig({
     locales: ['en', 'ko'],
     routing: { prefixDefaultLocale: false },
   },
-  integrations: [sitemap({ filter: inSitemap, i18n: { defaultLocale: 'en', locales: { en: 'en', ko: 'ko', ja: 'ja', id: 'id', de: 'de', hu: 'hu', es: 'es' } } })],
+  integrations: [sitemap({ filter: inSitemap,
+    serialize: (item) => { const lm = lastmod.get(new URL(item.url).pathname); return lm ? { ...item, lastmod: lm } : item; }, i18n: { defaultLocale: 'en', locales: { en: 'en', ko: 'ko', ja: 'ja', id: 'id', de: 'de', hu: 'hu', es: 'es' } } })],
 });
