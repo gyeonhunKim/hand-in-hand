@@ -2,7 +2,6 @@
 import { mk } from '../i18n/tr';
 import Base from '../layouts/Base.astro';
 import PostCard from './PostCard.astro';
-import MiniCard from './MiniCard.astro';
 import groupsData from '../data/idol-groups.json';
 import starsData from '../data/stars.json';
 import SpeakScript from './SpeakScript.astro';
@@ -54,14 +53,12 @@ const take = (f: (p: any) => boolean, n: number, needImg = false) => { const out
 const isTravel = (p: any) => p.data.category === 'travel' && p.data.series !== 'europe';
 const isEurope = (p: any) => p.data.series === 'europe';
 const isLearn = (p: any) => p.data.category === 'learn';
-const full3 = (a: any[]) => a.length >= 3 ? a.slice(0, Math.floor(a.length / 3) * 3) : a;
 const sec = {
   travel: { cards: take(isTravel, 3), minis: [] as any[] },
-  culture: { cards: stars, minis: full3(take((p) => p.data.category === 'beauty', 3, true)) },
+  culture: { cards: stars, minis: [] as any[] },
   learn: { cards: take(isLearn, 3), minis: [] as any[] },
   europe: { cards: take(isEurope, 3), minis: [] as any[] },
 };
-sec.travel.minis = full3(take(isTravel, 3)); sec.learn.minis = full3(take(isLearn, 3)); sec.europe.minis = full3(take(isEurope, 3));
 // Our series: a small row of links, so returning readers find each series.
 const seriesDefs = [
   { s: 'idoltrip', icon: '🎒', to: 'idol-trips/' }, { s: 'hot', icon: '🔥', to: 'hot/' }, { s: 'top5', icon: '🏆', to: 'top5/' }, { s: 'local', icon: '🧭', to: 'local/' }, { s: 'europe', icon: '🌍', to: 'from-europe/' },
@@ -104,33 +101,22 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
     const sc = (sec as any)[d.key];
     if (!sc.cards.length) return null;
     return (
-      <section class={`dsec ${d.key}`} id={`sec-${d.key}`}>
+      <section class={`dsec ${d.key}${d.key === 'europe' ? ' small' : ''}`} id={`sec-${d.key}`}>
         <div class="shead">
           <h2><span class="num">0{i + 1}</span>{d.name}</h2>
           <span class="sicon"><img src={`/stickers/kc/icon-${d.icon}.webp`} alt="" width="56" height="56" loading="lazy" decoding="async" /></span>
           <span class="sub">{d.text}</span>
-          {d.key === 'culture' && <a class="votecta" href={href(lang, 'vote/')}>🗳️ {tx('Daily fan vote', '오늘의 최애 투표')} →</a>}
           <a class="see" href={href(lang, d.to)}>{t.seeAll}</a>
         </div>
-        {d.key === 'travel' && (
-  <a class="tripcta" href={href(lang, 'my-trip/')}>
-            <span class="ti">✈️</span>
-            <span><strong>{tx('Plan your real trip to Korea', '진짜 한국 여행 계획하기')}</strong><small>{tx('Your dates + recent flight prices from your city + your hotel → total cost, festivals on your dates, D-day →', '날짜 + 내 도시 출발 항공권 가격 + 숙소 → 총경비, 그 기간 축제, D-day →')}</small></span>
-          </a>
-        )}
         {d.key === 'culture' && (
           <div class="vleaders" data-vleaders hidden>
             <p class="vl-t">{tx('🏆 No.1 this month (live)', '🏆 이번 달 1위 (실시간)')}</p>
             <div class="vl-row">{voteBoards.map((b) => <a class="vl" data-vl={b.key} href={href(lang, 'vote/')} hidden><img alt="" loading="lazy" /><span><small>{b.label}</small><b></b></span></a>)}</div>
           </div>
         )}
-        <div class="grid">{sc.cards.map((p: any) => <PostCard lang={lang} post={p} seen={seenImgs} />)}</div>
-        {sc.minis.length > 0 && (
-          <>
-            {d.key === 'culture' && <p class="minilabel"><a href={href(lang, 'topics/beauty/')}>💄 {tx('K-beauty', 'K-뷰티')} →</a></p>}
-            <div class="minis">{sc.minis.map((p: any) => <MiniCard lang={lang} post={p} />)}</div>
-          </>
-        )}
+        {d.key === 'europe'
+          ? <ul class="elist">{sc.cards.map((p: any) => <li><a href={href(lang, `posts/${slugOf(p)}/`)}>{p.data.title}</a></li>)}</ul>
+          : <div class="grid">{sc.cards.map((p: any) => <PostCard lang={lang} post={p} seen={seenImgs} />)}</div>}
       </section>
     );
   })}
@@ -148,7 +134,7 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
   {seriesRow.length > 0 && (
     <section class="series">
       <h2>{tx('📚 Our series', '📚 KChingu 시리즈')}</h2>
-      <div class="srow">{seriesRow.map((x) => <a href={href(lang, x.to)}><b>{x.icon} {x.name}</b><small>{x.last}</small><i>{x.n}{tx(' posts', '편')}</i></a>)}</div>
+      <div class="srow">{seriesRow.map((x) => <a href={href(lang, x.to)}>{x.icon} {x.name} <i>{x.n}</i></a>)}</div>
     </section>
   )}
 
@@ -228,8 +214,6 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
   @media (max-width:640px) { .hero { flex-direction:column; align-items:flex-start; } .crew { width:min(170px,48vw); align-self:center; } }
   .sicon { position:relative; display:inline-flex; align-items:center; align-self:center; }
   .sicon img { width:44px; height:44px; object-fit:contain; display:block; }
-  .tripcta { display:flex; gap:14px; align-items:center; margin:18px 0 6px; padding:16px 18px; border-radius:18px; background: linear-gradient(135deg, #eef1ff, #fff0f4); border:1px solid var(--line); text-decoration:none; color: var(--text); }
-  .tripcta .ti { font-size:2.2rem; } .tripcta strong { display:block; font-size:1.1rem; } .tripcta small { color: var(--muted); font-weight:600; }
   .hero h1 { margin:0 0 8px; font-size: clamp(1.8rem, 4.6vw, 2.7rem); line-height:1.2; }
   .lead { color: var(--muted); font-size:1.05rem; margin:0; }
   .nw { white-space:nowrap; }
@@ -249,14 +233,8 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
   .shead .num { font-size:.85rem; font-weight:800; color: var(--accent); letter-spacing:.04em; font-variant-numeric: tabular-nums; }
   .shead .sub { color: var(--muted); font-size:.9rem; }
   .shead .see { margin-left:auto; }
-  .shead .votecta { align-self:center; }
-  .dsec .grid + .minis, .dsec .minilabel + .minis { margin-top:12px; }
-  .minilabel { margin:18px 0 0; font-weight:800; font-size:.95rem; } .minilabel a { color: var(--text); text-decoration:none; } .minilabel a:hover { color: var(--accent); }
-  .dsec .tripcta { margin: 0 0 14px; }
   .dnum { position:absolute; top:12px; left:14px; z-index:2; font-size:.78rem; font-weight:900; letter-spacing:.06em; color:#fff; background: rgba(0,0,0,.35); backdrop-filter: blur(4px); padding:3px 8px; border-radius:999px; }
   @media (max-width: 640px) { .shead .sub { display:none; } }
-  .votecta { display:inline-flex; align-items:center; gap:4px; padding:8px 14px; border-radius:999px; background: var(--accent-soft); color: var(--accent); font-weight:800; font-size:.9rem; text-decoration:none; transition: background .15s, color .15s; }
-  .votecta:hover { background: var(--accent); color:#fff; }
   .vleaders { margin: 0 0 16px; } .vl-t { margin:0 0 8px; font-weight:800; font-size:.95rem; }
   .vl-row { display:grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap:8px; }
   .vl { display:flex; align-items:center; gap:8px; padding:6px 10px 6px 6px; border-radius:14px; background:#fff; border:1px solid var(--line); text-decoration:none; color:var(--text); }
@@ -270,13 +248,11 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
     .dsec .grid::-webkit-scrollbar { display:none; }
     .dsec .grid > :global(*) { flex:0 0 80%; scroll-snap-align:start; min-width:0; }
   }
-  .minis { display:grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap:10px; }
-  @media (max-width: 520px) { .minis { grid-template-columns: 1fr; } }
-  .popular ol { list-style: none; counter-reset: pl; padding: 0; margin: 0; display: grid; gap: 8px; }
+  .popular ol { list-style: none; counter-reset: pl; padding: 0; margin: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; }
   .popular ol[hidden] { display: none; }
   .popular :global(li) { counter-increment: pl; display: flex; align-items: center; gap: 10px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 12px; background: var(--card, #fff); }
   .popular :global(li)::before { content: counter(pl); flex: 0 0 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; background: var(--accent); color: #fff; font-weight: 800; font-size: .85rem; }
-  .popular :global(li a) { flex: 1; min-width: 0; color: var(--text); text-decoration: none; font-weight: 700; font-size: .95rem; line-height: 1.35; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .popular :global(li a) { flex: 1; min-width: 0; overflow-wrap: anywhere; color: var(--text); text-decoration: none; font-weight: 700; font-size: .95rem; line-height: 1.35; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
   .popular :global(li a:hover) { color: var(--accent); }
   .popular :global(.pmeta) { flex: 0 0 auto; color: var(--muted); font-weight: 500; font-size: .8rem; white-space: nowrap; }
   .ptabs { display: flex; gap: 6px; overflow-x: auto; margin: 0 0 12px; scrollbar-width: none; }
@@ -287,12 +263,14 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
   .ownerstats b { color:#ffd84d; } .ownerstats small { color:#bbb; margin-left:6px; }
   @media (max-width: 900px) { .doors { grid-template-columns: repeat(2, 1fr); } }
   @media (max-width: 520px) { .door { aspect-ratio: 1 / 1; } .shade { background: linear-gradient(180deg, rgba(0,0,0,0) 25%, rgba(10,8,14,.85) 100%); } .dtext { left:12px; right:12px; bottom:10px; } .dtext strong { font-size:1.1rem; line-height:1.2; } .dtext span { display:none; } }
-  .series .srow { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 8px; }
-  @media (min-width: 1000px) { .series .srow { grid-template-columns: repeat(5, 1fr); } }
-  @media (max-width: 640px) { .series .srow { grid-template-columns: 1fr 1fr; } .series .srow small { display: none; } .series .srow a { padding: 10px 12px; } }
-  .series .srow a { display: flex; flex-direction: column; gap: 3px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 14px; color: inherit; text-decoration: none; background: var(--card, #fff); }
+  /* Europe: smaller on purpose (owner 12-06): a short title list, no big cards. */
+  .dsec.small h2 { font-size: 1.15rem; }
+  .dsec.small .sub { display: none; }
+  .elist { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: 6px; }
+  .elist a { display: block; padding: 9px 12px; border: 1px solid var(--line); border-radius: 12px; background: var(--card, #fff); color: var(--text); text-decoration: none; font-weight: 600; font-size: .9rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .elist a:hover { border-color: var(--accent); }
+  .series .srow { display: flex; flex-wrap: wrap; gap: 8px; }
+  .series .srow a { display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px; border: 1px solid var(--line); border-radius: 999px; color: var(--text); text-decoration: none; background: var(--card, #fff); font-weight: 700; font-size: .9rem; }
   .series .srow a:hover { border-color: var(--accent); }
-  .series .srow b { font-size: .95rem; }
-  .series .srow small { color: var(--muted); font-size: .78rem; display: -webkit-box; -webkit-line-clamp: 1; -webkit-box-orient: vertical; overflow: hidden; }
-  .series .srow i { font-style: normal; color: var(--muted); font-size: .72rem; }
+  .series .srow i { font-style: normal; color: var(--muted); font-weight: 600; font-size: .78rem; }
 </style>
