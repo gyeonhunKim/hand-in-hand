@@ -34,7 +34,8 @@ for md in sorted((ROOT / 'src/content/posts').glob('*/en.md')):
     dst = out / f'{md.parent.name}.jpg'
     if dst.exists() and dst.stat().st_mtime > md.stat().st_mtime and '--force' not in sys.argv: continue
     fm = front(md.read_text()); img = fm.get('image', '')
-    photo = ROOT / 'public' / img.lstrip('/') if img.startswith('/photos/') else None
+    # Celebrity CC photos (cc-*) stay inside articles only: never on pins (promo use), so those posts get a text card.
+    photo = ROOT / 'public' / img.lstrip('/') if img.startswith('/photos/') and not img.startswith('/photos/cc-') else None
     m_ = re.search(r'<p class="muted"[^>]*>(?:Photo|사진): (.*?)</p>', md.read_text())
     credit = re.sub(r'<[^>]+>', '', m_.group(1)).replace(', via Wikimedia Commons', ', Wikimedia Commons') if m_ else ''
     credit = re.sub(r'\s*\([^)]*\)\s*$', '', credit)
