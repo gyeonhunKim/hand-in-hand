@@ -83,3 +83,5 @@ He enlisted in December 2023 and was discharged in **June 2025**, along with fel
 More BTS: [Who are BTS](/posts/who-are-bts/)
 
 *Facts from official announcements and major outlets (see sources).*
+
+The oldest member: [Who is BTS's Jin?](/posts/who-is-bts-jin/)

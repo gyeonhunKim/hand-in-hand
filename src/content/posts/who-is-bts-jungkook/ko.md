@@ -55,3 +55,5 @@ sources:
 **정국아 생일 축하해! / 황금막내 / 정국 사랑해!**
 
 함께 보기: [방탄소년단 소개](/ko/posts/who-are-bts/) · [2026 스포티파이 K팝 TOP 20](/ko/posts/spotify-wrapped-2026-kpop-artists/)
+
+맏형 이야기: [방탄소년단 진은 누구?](/ko/posts/who-is-bts-jin/)

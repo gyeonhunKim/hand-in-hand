@@ -1,6 +1,9 @@
 {
  "_note": "Reader-facing site updates (newest first). Shown in the footer (latest one) and on /updates/. en + ko required; other languages optional (fall back to en). link = path without language prefix.",
  "items": [
+  {"date": "2026-12-06", "link": "posts/who-is-bts-jin/",
+   "en": "New: Who is BTS's Jin? Happy birthday (4 December)! Profile, “Worldwide Handsome”, solo songs from Epiphany to Echo, and the first member back from the army.",
+   "ko": "새 글: 방탄소년단 진은 누구? 생일(12월 4일) 축하해요! 프로필, 월드와이드 핸섬, Epiphany부터 Echo까지, 가장 먼저 전역한 맏형."},
   {"date": "2026-12-06", "link": "posts/kong-kong-series-lee-kwang-soo-do-kyung-soo-na-young-seok/",
    "en": "New: Lee Kwang-soo, D.O. and Kim Woo-bin's Kong Kong series in watch order, plus Na Young-seok's new YouTube trip to Tokyo.",
    "ko": "새 글: 광수·경수·우빈의 콩콩 시리즈 정주행 순서와 나영석 ‘우리 지금 떠나Na’ 도쿄 여행."},

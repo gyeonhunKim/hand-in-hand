@@ -92,3 +92,5 @@ sources:
 더 보기: [방탄소년단은 누구](/posts/who-are-bts/) · [지민](/posts/who-is-bts-jimin/) · [정국](/posts/who-is-bts-jungkook/) · [BTS 성지 순례](/posts/bts-places-in-korea-army-guide/)
 
 *공식 발표와 주요 언론 기준 (출처 참고). 활동만 소개하고 루머나 사생활은 다루지 않아요.*
+
+맏형 이야기: [방탄소년단 진은 누구?](/ko/posts/who-is-bts-jin/)

@@ -92,3 +92,5 @@ V enlisted on **11 December 2023** and served in the Army's military police spec
 More BTS: [Who are BTS](/posts/who-are-bts/) · [Jimin](/posts/who-is-bts-jimin/) · [Jung Kook](/posts/who-is-bts-jungkook/) · [BTS places in Korea](/posts/bts-places-in-korea-army-guide/)
 
 *Facts from official announcements and major outlets (see sources). Only his work, no rumours or private life.*
+
+The oldest member: [Who is BTS's Jin?](/posts/who-is-bts-jin/)

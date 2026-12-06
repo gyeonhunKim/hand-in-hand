@@ -34,7 +34,7 @@ If K-pop has a front door, it's **BTS** (방탄소년단, *Bangtan Sonyeondan*).
 | Member | Korean name | Birthday |
 |---|---|---|
 | **RM** (leader) | 김남준 Kim Namjoon | 12 September 1994 |
-| **Jin** | 김석진 Kim Seokjin | 4 December 1992 |
+| **[Jin](/posts/who-is-bts-jin/)** | 김석진 Kim Seokjin | 4 December 1992 |
 | **SUGA** | 민윤기 Min Yoongi | 9 March 1993 |
 | **j-hope** | 정호석 Jung Hoseok | 18 February 1994 |
 | **Jimin** | 박지민 Park Jimin | 13 October 1995 |
