@@ -1,6 +1,9 @@
 {
  "_note": "Reader-facing site updates (newest first). Shown in the footer (latest one) and on /updates/. en + ko required; other languages optional (fall back to en). link = path without language prefix.",
  "items": [
+  {"date": "2026-12-06", "link": "writing-practice/",
+   "en": "New free tool: make your own Korean tracing worksheet. Type your bias's name or any Korean, then print it or save it as a PDF.",
+   "ko": "새 무료 도구: 나만의 한글 따라 쓰기 연습지 만들기. 최애 이름이나 아무 한국어를 넣고 인쇄하거나 PDF로 저장하세요."},
   {"date": "2026-12-06", "link": "free/",
    "en": "New free download: Korean writing practice with stroke order (A4, 3 pages). Every consonant and vowel, built stroke by stroke, then trace and write.",
    "ko": "새 무료 자료: 획순으로 배우는 한글 쓰기 연습지 (A4, 3쪽). 자음·모음을 한 획씩 쌓아 쓰고 따라 쓰기."},

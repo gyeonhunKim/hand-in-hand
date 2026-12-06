@@ -1,0 +1,199 @@
+---
+// /writing-practice/: make your own Korean tracing worksheet (any word, name or line), print or save as PDF.
+// Runs entirely in the browser: nothing is sent to the server. Share links carry the text in the URL.
+import { mk } from '../i18n/tr';
+import Base from '../layouts/Base.astro';
+import { href, type Lang } from '../i18n/ui';
+import shop from '../data/shop.json';
+interface Props { lang: Lang }
+const { lang } = Astro.props; const tx = mk(lang); const ko = lang === 'ko';
+const B = import.meta.env.BASE_URL;
+const wb = shop.products.find((p: any) => p.id === 'hangul-writing-workbook') as any;
+const title = tx('Korean Tracing Worksheet Maker: Free Hangul Writing Practice Sheets (Print or PDF)', '한글 따라 쓰기 연습지 만들기: 원하는 단어로 무료 학습지 (인쇄·PDF)');
+const desc = tx('Type any Korean word, your bias’s name or a lyric-free fan message and get a printable Hangul tracing worksheet in seconds. Free, no sign-up, nothing uploaded.',
+  '원하는 한국어 단어, 최애 이름, 팬 메시지를 넣으면 따라 쓰기 연습지가 바로 만들어져요. 무료, 가입 없음, 아무것도 서버로 보내지 않아요.');
+const PRESETS = [
+  [tx('Fan words', '팬 단어'), '사랑해 | I love you\n고마워 | thank you\n화이팅 | you can do it!\n보고 싶어 | I miss you\n최고 | the best\n응원해 | I support you'],
+  [tx('Birthday message', '생일 메시지'), '생일 축하해 | happy birthday\n태어나 줘서 고마워 | thank you for being born\n오늘의 주인공 | today’s star\n꽃길만 걷자 | only flower paths ahead'],
+  [tx('Numbers 1–10', '숫자 1–10'), '일 이 삼 사 오 | 1 2 3 4 5 (Sino-Korean)\n육 칠 팔 구 십 | 6 7 8 9 10\n하나 둘 셋 | 1 2 3 (native)\n넷 다섯 | 4 5'],
+  [tx('Consonants', '자음'), 'ㄱ ㄴ ㄷ ㄹ ㅁ ㅂ ㅅ\nㅇ ㅈ ㅊ ㅋ ㅌ ㅍ ㅎ'],
+  [tx('Vowels', '모음'), 'ㅏ ㅑ ㅓ ㅕ ㅗ\nㅛ ㅜ ㅠ ㅡ ㅣ'],
+  [tx('Travel', '여행'), '안녕하세요 | hello\n감사합니다 | thank you\n이거 주세요 | this one, please\n얼마예요? | how much is it?'],
+];
+const L = {
+  sheetTitle: tx('My Korean writing practice', '나의 한글 쓰기 연습'),
+  practice: tx('Write it yourself', '혼자 써 보기'),
+};
+---
+<Base lang={lang} title={title} description={desc} altPath="writing-practice/" image={`${B}guides/korean-writing-practice.webp`}>
+  <div class="wp-intro">
+    <h1>{tx('✍️ Make your own Korean tracing worksheet', '✍️ 나만의 한글 따라 쓰기 연습지 만들기')}</h1>
+    <p class="lead">{tx('Type anything in Korean: your bias’s name, a fan message, words from your class. You get a worksheet with the model, grey letters to trace and empty boxes to write on your own. Print it, or choose “Save as PDF” and write on it with a tablet.',
+      '최애 이름, 팬 메시지, 수업 단어 등 아무 한국어나 넣어 보세요. 견본 글자, 따라 쓸 회색 글자, 혼자 써 볼 빈칸이 있는 연습지가 만들어져요. 인쇄하거나 "PDF로 저장"을 골라 태블릿에 써도 돼요.')}</p>
+    <p class="muted small">🔒 {tx('Everything happens in your browser. Nothing you type is sent to us or saved.', '모든 작업이 브라우저 안에서만 이루어져요. 입력한 내용은 저장되거나 전송되지 않아요.')}</p>
+  </div>
+
+  <div class="wp-tool">
+    <div class="wp-form">
+      <label class="lbl" for="wp-title">{tx('Sheet title', '연습지 제목')}</label>
+      <input id="wp-title" maxlength="60" value={L.sheetTitle} />
+      <label class="lbl" for="wp-text">{tx('Your Korean, one line each (optional meaning after |)', '한 줄에 하나씩 (| 뒤에 뜻을 적어도 돼요)')}</label>
+      <textarea id="wp-text" rows="7" spellcheck="false" placeholder={'사랑해 | I love you\n김치\n생일 축하해'}></textarea>
+      <p class="warn" id="wp-warn" hidden></p>
+      <div class="presets"><span class="muted small">{tx('Try:', '예시:')}</span>{PRESETS.map(([n, t]) => <button type="button" class="chip" data-t={t}>{n}</button>)}</div>
+      <div class="opts">
+        <label>{tx('Box size', '칸 크기')} <select id="wp-size"><option value="s">{tx('Small', '작게')}</option><option value="m" selected>{tx('Medium', '보통')}</option><option value="l">{tx('Large', '크게')}</option></select></label>
+        <label>{tx('Grey copies', '따라 쓰기')} <select id="wp-grey"><option>1</option><option selected>2</option><option>3</option></select></label>
+        <label>{tx('Extra empty rows', '빈 줄 추가')} <select id="wp-rows"><option>0</option><option selected>1</option><option>2</option></select></label>
+        <label><input type="checkbox" id="wp-guide" checked /> {tx('Guide lines', '가이드 선')}</label>
+      </div>
+      <div class="acts">
+        <button type="button" class="btn" id="wp-print">🖨️ {tx('Print / Save as PDF', '인쇄 / PDF 저장')}</button>
+        <button type="button" class="btn ghost" id="wp-link">🔗 {tx('Copy link to this sheet', '이 연습지 링크 복사')}</button>
+        <span class="muted small" id="wp-copied" hidden>{tx('Link copied!', '링크를 복사했어요!')}</span>
+      </div>
+    </div>
+    <aside class="wp-more">
+      <b>{tx('New to Hangul?', '한글이 처음이라면?')}</b>
+      <p>{tx('Learn stroke order first with the free 3-page sheet: every consonant and vowel, stroke by stroke.', '먼저 무료 3쪽 연습지로 획순을 익혀 보세요. 자음·모음 전부 한 획씩.')}</p>
+      <a class="btn ghost" href={`${B}guides/korean-writing-practice.pdf`} download>⬇️ {tx('Free stroke-order PDF', '무료 획순 PDF')}</a>
+      {wb && <p>{tx('Want more? The', '더 하고 싶다면?')} <a href={wb.buyUrl || href(lang, 'shop/')} target="_blank" rel="noopener">{tx(wb.en[0], wb.ko[0])}</a>{tx(` (${wb.pages} pages, ${wb.price}): syllable chart, batchim, numbers, fan words and your name.`, ` (${wb.pages}쪽, ${wb.price}): 음절표, 받침, 숫자, 팬 단어, 내 이름 쓰기.`)}</p>}
+    </aside>
+  </div>
+
+  <h2 class="pv-h">{tx('Preview', '미리보기')}</h2>
+  <div id="wp-sheet" class="sheet" data-practice={L.practice}>
+    <div class="sh-top"><span class="sh-logo"><i>K</i>chingu</span><span>kchingu.net/writing-practice</span></div>
+    <h3 id="sh-title"></h3>
+    <div id="sh-body"></div>
+    <div class="sh-foot">{tx('Made with the free worksheet maker at kchingu.net', 'kchingu.net 무료 연습지 만들기로 만들었어요')}</div>
+  </div>
+
+  <section class="wp-faq">
+    <h2>{tx('How to use it', '사용법')}</h2>
+    <ul>
+      <li>{tx('Write the black letter first, then go over the grey letters, then fill the empty boxes on your own.', '검은 견본 글자를 먼저 보고, 회색 글자를 따라 쓴 다음, 빈칸은 혼자 채워 보세요.')}</li>
+      <li>{tx('Korean leaves a space between words; an empty box in the row is that space.', '한국어는 단어 사이를 띄어 써요. 줄 중간의 빈칸이 띄어쓰기예요.')}</li>
+      <li>{tx('Don’t know how to spell a name in Hangul? Ask in', '이름을 한글로 어떻게 쓰는지 모르겠다면')} <a href={href(lang, 'ask/')}>{tx('Ask a Korean', '한국인에게 물어보기')}</a>{tx('.', '에 물어보세요.')}</li>
+      <li>{tx('Free for personal use and classrooms. Share the link with your study group.', '개인 공부와 수업에 무료로 쓰세요. 스터디 친구에게 링크를 공유해도 돼요.')}</li>
+    </ul>
+  </section>
+</Base>
+
+<script>
+  const $ = (id: string) => document.getElementById(id)!;
+  const text = $('wp-text') as HTMLTextAreaElement, titleIn = $('wp-title') as HTMLInputElement;
+  const size = $('wp-size') as HTMLSelectElement, grey = $('wp-grey') as HTMLSelectElement, rows = $('wp-rows') as HTMLSelectElement, guide = $('wp-guide') as HTMLInputElement;
+  const body = $('sh-body'), sheet = $('wp-sheet'), warn = $('wp-warn');
+  const COLS: Record<string, number> = { s: 15, m: 11, l: 9 };
+  const MAX_LINES = 30, MAX_CHARS = 40;
+  const isKo = (c: string) => /[가-힣ㄱ-ㆎ]/.test(c);
+
+  const q = new URLSearchParams(location.search);
+  if (q.get('t')) text.value = q.get('t')!.slice(0, 2000);
+  else text.value = '사랑해 | I love you\n생일 축하해 | happy birthday\n화이팅 | you can do it!';
+  if (q.get('title')) titleIn.value = q.get('title')!.slice(0, 60);
+  for (const k of ['size', 'grey', 'rows'] as const) { const v = q.get(k); const el = { size, grey, rows }[k]; if (v && [...el.options].some((o) => o.value === v)) el.value = v; }
+  if (q.get('guide') === '0') guide.checked = false;
+
+  function box(ch: string, cls: string) {
+    const d = document.createElement('div'); d.className = 'bx ' + cls;
+    if (ch && ch !== ' ') { const s = document.createElement('span'); s.textContent = ch; d.append(s); }
+    return d;
+  }
+  function render() {
+    const cols = COLS[size.value]; const g = +grey.value; const extra = +rows.value;
+    sheet.className = `sheet sz-${size.value}${guide.checked ? ' guides' : ''}`;
+    $('sh-title').textContent = titleIn.value.trim();
+    body.replaceChildren();
+    const lines = text.value.split('\n').map((l) => l.trim()).filter(Boolean).slice(0, MAX_LINES);
+    let nonKo = false;
+    for (const line of lines) {
+      const [wordRaw, ...noteParts] = line.split('|');
+      const word = wordRaw.trim().replace(/\s+/g, ' ').slice(0, MAX_CHARS); const note = noteParts.join('|').trim().slice(0, 80);
+      if (!word) continue;
+      if ([...word].some((c) => c !== ' ' && !isKo(c))) nonKo = true;
+      const chars = [...word];
+      const wrap = document.createElement('div'); wrap.className = 'ln';
+      const lab = document.createElement('div'); lab.className = 'lab';
+      const b = document.createElement('b'); b.textContent = word; lab.append(b);
+      if (note) { const s = document.createElement('span'); s.textContent = ' · ' + note; lab.append(s); }
+      wrap.append(lab);
+      // sequence: ink once, grey copies (space box between copies), then fill with empty boxes to the end of the row
+      const seq: [string, string][] = chars.map((c) => [c, 'ink']);
+      // short words: copies side by side with a gap; long words: each copy starts on a new row
+      const sideBySide = (chars.length + 1) * (g + 1) <= cols;
+      for (let i = 0; i < g; i++) {
+        if (sideBySide) { if (seq.length % cols) seq.push(['', 'sp']); }
+        else while (seq.length % cols) seq.push(['', '']);
+        chars.forEach((c) => seq.push([c, 'grey']));
+      }
+      while (seq.length % cols) seq.push(['', '']);
+      for (let i = 0; i < extra * cols; i++) seq.push(['', '']);
+      const grid = document.createElement('div'); grid.className = 'grid'; grid.style.setProperty('--cols', String(cols));
+      for (const [c, cls] of seq) grid.append(box(c, cls));
+      wrap.append(grid); body.append(wrap);
+    }
+    if (!lines.length) { const p = document.createElement('p'); p.className = 'empty'; p.textContent = '…'; body.append(p); }
+    warn.hidden = !nonKo;
+    warn.textContent = document.documentElement.lang === 'ko' ? '한글이 아닌 글자도 그대로 넣었어요.' : 'Some characters aren’t Korean; they are shown as typed.';
+    const p = new URLSearchParams({ t: text.value.slice(0, 2000), title: titleIn.value, size: size.value, grey: grey.value, rows: rows.value, guide: guide.checked ? '1' : '0' });
+    history.replaceState(null, '', location.pathname + '?' + p.toString());
+  }
+  for (const el of [text, titleIn, size, grey, rows, guide]) el.addEventListener('input', render);
+  for (const el of [size, grey, rows, guide]) el.addEventListener('change', render);
+  document.querySelectorAll<HTMLButtonElement>('.presets .chip').forEach((b) => b.addEventListener('click', () => { text.value = b.dataset.t || ''; render(); }));
+  $('wp-print').addEventListener('click', () => window.print());
+  $('wp-link').addEventListener('click', async () => { try { await navigator.clipboard.writeText(location.href); $('wp-copied').hidden = false; setTimeout(() => ($('wp-copied').hidden = true), 2000); } catch { prompt('Copy:', location.href); } });
+  render();
+</script>
+
+<style>
+  .wp-intro .lead { max-width: 720px; } .small { font-size: .86rem; }
+  .wp-tool { display:grid; grid-template-columns: 1fr 260px; gap: 18px; margin: 14px 0 6px; }
+  .wp-form, .wp-more { background:#fff; border:1px solid var(--line); border-radius: var(--radius); padding: 16px; }
+  .lbl { display:block; font-weight:700; font-size:.9rem; margin: 8px 0 4px; }
+  .wp-form input:not([type=checkbox]), .wp-form textarea, .wp-form select { width:100%; box-sizing:border-box; font: inherit; padding: 8px 10px; border:1px solid var(--line); border-radius: 8px; background:#fff; }
+  .wp-form textarea { font-size: 1.05rem; line-height: 1.5; }
+  .opts select { width:auto !important; padding: 4px 6px !important; }
+  .presets { display:flex; flex-wrap:wrap; gap:6px; align-items:center; margin: 10px 0; }
+  .chip { border:1px solid var(--line); background:#faf8fb; border-radius: 99px; padding: 4px 10px; font: inherit; font-size:.85rem; cursor:pointer; }
+  .chip:hover { border-color: var(--accent); }
+  .opts { display:flex; flex-wrap:wrap; gap: 10px 16px; font-size:.9rem; margin: 6px 0 12px; }
+  .acts { display:flex; flex-wrap:wrap; gap: 8px; align-items:center; }
+  .btn { background: var(--text); color:#fff; text-decoration:none; font-weight:700; padding:9px 16px; border-radius:8px; border:0; font: inherit; font-weight:700; cursor:pointer; display:inline-block; }
+  .btn.ghost { background:#fff; color: var(--text); border:1px solid var(--line); }
+  .warn { color: var(--accent); font-size:.85rem; margin: 4px 0 0; }
+  .wp-more { font-size: .9rem; } .wp-more p { margin: 6px 0 10px; }
+  .pv-h { margin-top: 22px; }
+  .wp-faq { margin-top: 26px; } .wp-faq li { margin: 6px 0; }
+  @media (max-width: 760px) { .wp-tool { grid-template-columns: 1fr; } }
+</style>
+
+<style is:global>
+/* the sheet is built by the script, so its styles can't be scoped */
+  #wp-sheet { background:#fff; border:1px solid var(--line); border-radius: 6px; padding: 18px 20px; max-width: 760px; color:#1c1a1f; }
+  #wp-sheet .sh-top { display:flex; justify-content:space-between; font-size:.8rem; color:#726c76; font-weight:700; }
+  #wp-sheet .sh-logo { color:#1c1a1f; font-weight:900; font-size:1rem; } #wp-sheet .sh-logo i { -webkit-print-color-adjust: exact; print-color-adjust: exact; font-style:normal; background:#c8243f; color:#fff; border-radius:4px; padding:0 5px; margin-right:2px; }
+  #wp-sheet h3 { margin: 8px 0 10px; font-size: 1.35rem; }
+  #wp-sheet .ln { margin: 0 0 12px; break-inside: avoid; }
+  #wp-sheet .lab { font-size:.85rem; color:#4f55c9; margin-bottom: 3px; } #wp-sheet .lab b { color:#1c1a1f; font-size:1rem; } #wp-sheet .lab span { font-weight:600; }
+  #wp-sheet .grid { display:grid; grid-template-columns: repeat(var(--cols), 1fr); border-left:1px solid #cfc8d3; border-top:1px solid #cfc8d3; }
+  #wp-sheet .bx { position:relative; aspect-ratio:1; border-right:1px solid #cfc8d3; border-bottom:1px solid #cfc8d3; display:flex; align-items:center; justify-content:center; }
+  #wp-sheet.guides .bx { background: linear-gradient(#e4dfe7, #e4dfe7) center/100% 1px no-repeat, linear-gradient(#e4dfe7, #e4dfe7) center/1px 100% no-repeat; }
+  #wp-sheet .bx span { font-weight: 400; line-height:1; font-size: 2.1rem; }
+  #wp-sheet.sz-s .bx span { font-size: 1.55rem; } #wp-sheet.sz-l .bx span { font-size: 2.7rem; }
+  #wp-sheet .bx.ink span { color:#1c1a1f; } #wp-sheet .bx.grey span { color:#cfc8d3; }
+  #wp-sheet .sh-foot { margin-top: 10px; font-size:.75rem; color:#726c76; }
+  #wp-sheet .empty { color:#726c76; }
+  @media (max-width: 760px) { #wp-sheet .bx span { font-size: 1.4rem; } #wp-sheet.sz-s .bx span { font-size: 1rem; } #wp-sheet.sz-l .bx span { font-size: 1.8rem; } }
+  @media print {
+    @page { size: A4; margin: 12mm; }
+    body > *:not(main), main > *:not(#wp-sheet) { display: none !important; }
+    main.wrap { padding: 0 !important; margin: 0 !important; max-width: none !important; }
+    #wp-sheet { width: 100%; max-width: none; border: 0; padding: 0; }
+    #wp-sheet .bx span { font-size: 24pt !important; } #wp-sheet.sz-s .bx span { font-size: 17pt !important; } #wp-sheet.sz-l .bx span { font-size: 31pt !important; }
+    #wp-sheet.guides .bx { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    #wp-sheet .bx.grey span { color:#bdb5c2 !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  }
+</style>
