@@ -1,6 +1,9 @@
 {
  "_note": "Reader-facing site updates (newest first). Shown in the footer (latest one) and on /updates/. en + ko required; other languages optional (fall back to en). link = path without language prefix.",
  "items": [
+  {"date": "2026-12-06", "link": "posts/learn-korean-with-golden-kpop-demon-hunters/",
+   "en": "New: Learn Korean with “Golden”. What 영원히 깨질 수 없는 means, how to say it, and 10 Korean words from KPop Demon Hunters, with a quiz.",
+   "ko": "새 글: ‘골든’으로 한국어. ‘영원히 깨질 수 없는’ 뜻과 발음, 케데헌 속 한국어 10개, 퀴즈까지."},
   {"date": "2026-12-06", "link": "posts/blackpink-places-in-korea-blink-guide/",
    "en": "New: BLACKPINK places in Korea. YG in Hapjeong, BLACKPINK House spots, the National Museum's 2026 Deadline project, the “How You Like That” hanbok and the “As If It's Your Last” amphitheatre.",
    "ko": "새 글: 블랙핑크 성지순례. 합정 YG, 블랙핑크 하우스 장소, 국립중앙박물관 데드라인 협업, ‘How You Like That’ 한복, ‘마지막처럼’ 노천극장."},

@@ -46,3 +46,5 @@ BTS 노래는 영어 제목과 한국어 제목이 다른 경우가 많고, 한�
 4. **직접 써 보기:** 한국어 댓글, 보라해 💜, 멤버 생일엔 "생일 축하해"
 
 더 보기: [BTS 입문 가이드](/ko/posts/who-are-bts/) · [K-pop 팬 용어](/ko/posts/top5-kpop-fan-words/) · [사랑 표현](/ko/posts/korean-love-words/)
+
+‘골든’ 속 한국어 풀이: [‘골든’으로 한국어 배우기](/ko/posts/learn-korean-with-golden-kpop-demon-hunters/)

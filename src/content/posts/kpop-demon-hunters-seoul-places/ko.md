@@ -99,3 +99,5 @@ sources:
 **케데헌 2 나오나요?** 네, 2026년 3월 넷플릭스와 소니가 확정했어요. 공개일은 미정이에요.
 
 더 보기: [BTS 뮤비 촬영지 여행](/ko/posts/bts-mv-filming-locations-korea/) · [서울 야경 명소](/ko/posts/seoul-night-views/) · [블랙핑크 성지순례](/ko/posts/blackpink-places-in-korea-blink-guide/)
+
+‘골든’ 속 한국어 풀이: [‘골든’으로 한국어 배우기](/ko/posts/learn-korean-with-golden-kpop-demon-hunters/)

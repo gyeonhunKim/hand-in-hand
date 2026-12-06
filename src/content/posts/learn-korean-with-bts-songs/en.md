@@ -62,3 +62,5 @@ More: [Who are BTS?](/posts/who-are-bts/) · [K-pop fan words](/posts/top5-kpop-
 **노래** (*norae*) = song · **제목** (*jemok*) = title · **가사** (*gasa*) = lyrics · **이 노래 제목이 뭐예요?** = What's the title of this song?
 
 </div>
+
+Learn the Korean line in “Golden”: [Learn Korean with “Golden”](/posts/learn-korean-with-golden-kpop-demon-hunters/).
