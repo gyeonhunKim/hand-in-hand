@@ -71,3 +71,5 @@ sources:
 외국인 친구에게 알려 줄 말: **촬영지** = filming location / **여기가 촬영지예요?** / **사진 찍어 주실 수 있어요?**
 
 </div>
+
+주연 배우의 다른 작품: [김수현 드라마 가이드](/ko/posts/kim-soo-hyun-dramas-guide/)

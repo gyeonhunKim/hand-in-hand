@@ -50,6 +50,8 @@ According to Hankyung, it reached about **4 million views in its first three day
 
 On stage, both thanked the people who made the show. Go Youn-jung said she wouldn't forget the award and hoped to show a better side of herself next year; Kim Seon-ho thanked the viewers, the staff and his co-star, and said he had been happy while filming. (Wording differs slightly between Korean reports, so we paraphrase rather than quote.)
 
+Also on day 1, **Kim Soo-hyun** received the **AAA Timeless Artist** award and said he would repay fans “with good acting”. His work, in the order we'd watch it: [Kim Soo-hyun dramas guide](/posts/kim-soo-hyun-dramas-guide/).
+
 **Start watching:** our [Go Youn-jung dramas guide](/posts/go-youn-jung-dramas-guide/) puts *Can This Love Be Translated?* first, then *Alchemy of Souls*, *Moving* and *Resident Playbook*.
 
 ## The music winners

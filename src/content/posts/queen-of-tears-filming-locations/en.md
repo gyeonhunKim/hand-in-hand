@@ -71,3 +71,5 @@ Mungyeong is famous in Korea for omija (five-flavour berry). Try an omija drink 
 **촬영지** (*chwaryeongji*) = filming location. **여기가 촬영지예요?** (*yeogiga chwaryeongjiyeyo?*) = Is this the filming location? **사진 찍어 주실 수 있어요?** = Could you take a photo for me?
 
 </div>
+
+More of the lead actor's work: [Kim Soo-hyun dramas guide](/posts/kim-soo-hyun-dramas-guide/).
