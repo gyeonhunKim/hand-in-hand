@@ -71,7 +71,7 @@ const nav: { key: string; to: string; en?: string; ko?: string; ja?: string; id?
   <title>{fullTitle}</title>
   <meta name="description" content={metaDesc} />
   <meta name="theme-color" content="#faf8f6" />
-  {noindex && <meta name="robots" content="noindex" />}
+  {noindex ? <meta name="robots" content="noindex" /> : <meta name="robots" content="max-image-preview:large" />}
   <link rel="canonical" href={canonical} />
   <link rel="alternate" hreflang={htmlLang ?? lang} href={canonical} />
   {altPath !== null && pageLangs.filter((l) => l !== lang).map((l) => <link rel="alternate" hreflang={l} href={new URL(href(l, altPath ?? ''), Astro.site)} />)}
