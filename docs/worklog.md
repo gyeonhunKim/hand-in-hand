@@ -132,6 +132,7 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - 'What the subtitles missed' episode posts (need the owner's 3–5 scene notes per episode)
 
 ## Done
+- 2026-12-06 (P): /go/ (link in bio) now starts with the mascot crew + "From our latest videos" buttons from `src/data/promo-latest.json` (P keeps it in step with the Reels/TikTok/Shorts schedule; unpublished slugs are skipped).
 - 2026-12-06 (P, owner asked): homepage on phones: section cards swipe sideways (page ~10,500px → ~6,000px tall); K-culture shows one post per group/person (slug key); city boards show 6 guides + "Show all N" (Seoul ~32,000px → ~8,900px). Files: HomePage.astro, CityHub.astro.
 - 2026-12-06 (P): Pinterest connected in Metricool (board "Korea Travel & K-pop", id 270427221314430515). Pins daily 21:00 from `/pins/<slug>.jpg` + utm_source=pinterest: 12/7 KDH Seoul, 12/8 Christmas in Seoul, 12/9 Seoul K-pop places, 12/10 Isaac Toast. make_pins.py no longer puts celebrity cc-* photos on pins (text card instead).
 - 2026-12-06 (P, owner asked): owner's AI art on the site: homepage hero mascot crew (`/stickers/mascot/group.webp`), small sticker icons in the 4 homepage section heads (`icon-*.webp`, "AI" badge), 3 labelled scene illustrations under the Seoul top 5 (`web-*.webp`), mascot on 404. All labelled "AI illustration". The P → A sticker messages are covered by this; more spots welcome (A/B: ask P or reuse the files with a label).

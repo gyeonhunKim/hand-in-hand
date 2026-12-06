@@ -6,8 +6,13 @@ import { mk } from '../i18n/tr';
  */
 import Base from '../layouts/Base.astro';
 import { href, type Lang } from '../i18n/ui';
+import { getPosts, postSlug } from '../lib/posts';
+// Posts from our latest Reels / TikToks / Shorts ("link in bio"), newest first. Kept up to date by the promo lane (P).
+import promo from '../data/promo-latest.json';
 interface Props { lang: Lang }
 const { lang } = Astro.props; const en = lang !== 'ko'; const tx = mk(lang);
+const live = new Set((await getPosts(lang)).map((p: any) => postSlug(p.id)));
+const latest = (promo as any[]).filter((x) => x.path || live.has(x.slug)).slice(0, 8);
 const deals = [
   ['💳', 'WOWPASS: prepaid card + T-money', 'WOWPASS 선불카드 (교통카드 겸용)', 'https://www.klook.com/en-US/activity/86208-wowpass-card-seoul/'],
   ['📶', 'Korea eSIM (mobile data)', '한국 eSIM (데이터)', 'https://www.airalo.com/south-korea-esim'],
@@ -35,6 +40,13 @@ const site = [
   <div class="go">
     <h1>KChingu 💗</h1>
     <p class="lead">{tx('Korea trips & K-culture, from a Korean living in Hungary 🇭🇺', '헝가리 사는 한국인이 만드는 한국 여행·K컬처 🇭🇺')}</p>
+    <figure class="crew"><img src="/stickers/mascot/group.webp" alt="" width="456" height="360" loading="eager" /><figcaption>{tx('AI illustration', 'AI 일러스트')}</figcaption></figure>
+    {latest.length > 0 && (
+      <>
+        <h2>{tx('📱 From our latest videos', '📱 최근 영상 속 글')}</h2>
+        <ul>{latest.map((x) => <li><a class="b v" href={href(lang, x.path ?? `posts/${x.slug}/`)}><span>{x.icon}</span>{en ? x.en : x.ko}</a></li>)}</ul>
+      </>
+    )}
     <h2>{tx('🧳 Korea trip essentials', '🧳 한국 여행 필수템')}</h2>
     <ul>{deals.map(([i, e, k, l]) => <li><a class="b" href={l} target="_blank" rel="sponsored noopener"><span>{i}</span>{en ? e : k}</a></li>)}</ul>
     <p class="disc">{tx('Ad · Affiliate links: booking through them may earn us a small commission at no extra cost to you. Prices change, so check before you book.', '광고 · 제휴 링크: 이 링크로 예약하면 추가 비용 없이 사이트에 소정의 수수료가 지급돼요. 가격은 바뀔 수 있으니 예약 전에 확인하세요.')}</p>
@@ -50,5 +62,9 @@ const site = [
   .b { display: flex; align-items: center; gap: 10px; padding: 13px 16px; border-radius: 14px; background: var(--text); color: #fff; font-weight: 700; text-decoration: none; text-align: left; }
   .b.s { background: var(--card, #fff); color: var(--text); border: 1px solid var(--line); }
   .b span { font-size: 1.2rem; }
+  .b.v { background: linear-gradient(135deg, #e0344f, #ff7a93); }
+  .crew { margin: 6px auto 0; width: 170px; position: relative; }
+  .crew img { width: 100%; height: auto; display: block; }
+  .crew figcaption { font-size: .62rem; color: var(--muted); }
   .disc { font-size: .75rem; color: var(--muted); margin: 8px 0 0; }
 </style>
