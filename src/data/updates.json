@@ -2,8 +2,8 @@
  "_note": "Reader-facing site updates (newest first). Shown in the footer (latest one) and on /updates/. en + ko required; other languages optional (fall back to en). link = path without language prefix.",
  "items": [
   {"date": "2026-12-06", "link": "free/",
-   "en": "New free download: Korean writing practice sheets (A4, 9 pages). Trace Hangul, numbers and K-pop fan words like 사랑해, then write on your own.",
-   "ko": "새 무료 자료: 한글 쓰기 연습지 (A4, 9쪽). 자음·모음, 숫자, 사랑해 같은 팬 단어를 따라 쓰고 혼자 써 보기."},
+   "en": "New free download: Korean writing practice with stroke order (A4, 3 pages). Every consonant and vowel, built stroke by stroke, then trace and write.",
+   "ko": "새 무료 자료: 획순으로 배우는 한글 쓰기 연습지 (A4, 3쪽). 자음·모음을 한 획씩 쌓아 쓰고 따라 쓰기."},
   {"date": "2026-12-05", "link": "posts/daiso-korea-beauty-guide/",
    "en": "New: Daiso Korea beauty guide. Skincare and makeup under ₩5,000, the brands with Daiso-only lines, 2026's best sellers and how to find sold-out items.",
    "ko": "새 글: 다이소 화장품 가이드. 5,000원 이하 스킨케어·메이크업, 다이소 전용 라인 브랜드, 2026 판매 1위, 품절템 찾는 법."},

@@ -28,6 +28,20 @@
     "여행 한국어 생존팩",
     "꼭 필요한 12문장, 식당, 카페, 쇼핑·택스리펀, 교통, 편의점, 숙소, 응급 상황, 숫자, 그리고 보여주기 카드."
    ]
+  },
+  {
+   "id": "hangul-writing-workbook",
+   "price": "€3.99",
+   "pages": 10,
+   "buyUrl": "",
+   "en": [
+    "Hangul Writing Workbook",
+    "Stroke order for every letter, then trace and write: consonants, vowels, double consonants, the full syllable chart, syllable blocks and batchim, numbers, K-pop fan words, your name in Hangul and a free writing grid."
+   ],
+   "ko": [
+    "한글 쓰기 워크북",
+    "모든 자모의 획순부터 따라 쓰기까지: 자음, 모음, 쌍자음·복합모음, 가나다 음절표, 받침, 숫자, K-pop 팬 단어, 내 이름 한글로 쓰기, 자유 연습 칸."
+   ]
   }
  ]
 }

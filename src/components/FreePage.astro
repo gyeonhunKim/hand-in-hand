@@ -62,11 +62,11 @@ const lead = en
   </section>
 
   <section class="res" id="writing">
-    <img src={`${B}downloads/korean-writing-practice.png`} alt={tx('Korean writing practice sheet: first page', '한글 쓰기 연습지 첫 페이지')} loading="lazy" />
+    <img src={`${B}guides/korean-writing-practice.webp`} alt={tx('Korean writing practice sheet: first page', '한글 쓰기 연습지 첫 페이지')} loading="lazy" />
     <div>
-      <h2>{tx('✍️ Korean writing practice sheets (A4, 9 pages)', '✍️ 한글 쓰기 연습지 (A4, 9쪽)')}</h2>
-      <p class="muted">{tx('Trace the grey letters, then write on your own in the guide boxes: every consonant and vowel, Sino-Korean and native Korean numbers, and 10 K-pop fan words like 사랑해 and 생일 축하해. Print it or write on it with a tablet.', '회색 글자를 따라 쓰고 빈칸에 혼자 써 보는 연습지예요. 자음·모음 전부, 한자어·고유어 숫자, 사랑해·생일 축하해 같은 K-pop 팬 단어 10개. 인쇄하거나 태블릿에 바로 써도 돼요.')}</p>
-      <div class="dl"><a class="btn" href={`${B}downloads/korean-writing-practice.pdf`} download>⬇️ PDF</a> <a class="btn ghost" href={href(lang, 'learn/')}>{tx('Korean words →', '한국어 단어 →')}</a></div>
+      <h2>{tx('✍️ Korean writing practice with stroke order (A4, 3 pages)', '✍️ 획순으로 배우는 한글 쓰기 연습지 (A4, 3쪽)')}</h2>
+      <p class="muted">{tx('All 14 consonants and 10 vowels with numbered stroke order and arrows. Build each letter stroke by stroke, trace the grey letters, then write on your own in the guide boxes. Print it or write on it with a tablet.', '자음 14개와 모음 10개를 번호와 화살표로 된 획순으로 배워요. 한 획씩 쌓아 쓰고, 회색 글자를 따라 쓴 다음, 빈칸에 혼자 써 보세요. 인쇄하거나 태블릿에 바로 써도 돼요.')}</p>
+      <div class="dl"><a class="btn" href={`${B}guides/korean-writing-practice.pdf`} download>⬇️ PDF</a> <a class="btn ghost" href={href(lang, 'shop/')}>{tx('Full 10-page workbook →', '10쪽 전체 워크북 →')}</a></div>
     </div>
   </section>
 
@@ -81,7 +81,7 @@ const lead = en
   </section>
 
   <aside class="plus">
-    <div class="plus-h"><b>{tx('📘 Want a bit more?', '📘 조금 더 필요하다면')}</b><span class="muted">{tx('Two short paid PDFs by the same Korean. They keep this site running; everything above stays free.', '같은 한국인이 만든 짧은 유료 PDF 2종. 사이트 운영에 큰 힘이 돼요. 위 자료는 계속 무료예요.')}</span></div>
+    <div class="plus-h"><b>{tx('📘 Want a bit more?', '📘 조금 더 필요하다면')}</b><span class="muted">{tx('Short paid PDFs by the same Korean. They keep this site running; everything above stays free.', '같은 한국인이 만든 짧은 유료 PDF. 사이트 운영에 큰 힘이 돼요. 위 자료는 계속 무료예요.')}</span></div>
     <div class="plus-items">
       {Object.values(P).map((p: any) => (
         <a class="plus-item" href={p.buyUrl || href(lang, 'shop/')} target="_blank" rel="noopener">
