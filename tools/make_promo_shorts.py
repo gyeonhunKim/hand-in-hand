@@ -199,7 +199,7 @@ def render(name, slides):
             chrome(fr, k, n, pr)
             if ai: fr.alpha_composite(ai, (W - ai.width - 50, 112))
             if credit:
-                ImageDraw.Draw(fr).text((W // 2, H - 60), credit, font=F('Bold', 30 if len(credit) < 50 else 26), fill=(235, 235, 235), anchor='mm')
+                ImageDraw.Draw(fr).text((60, H - 60) if last else (W // 2, H - 60), credit, font=F('Bold', 24 if last else 30 if len(credit) < 50 else 26), fill=(235, 235, 235), anchor='lm' if last else 'mm')
             if num:
                 a = 1 if big else ease((t - 0.02) / 0.22); sc = 0.6 + 0.4 * a
                 nm = fade_alpha(num.resize((max(1, int(num.width * sc)), max(1, int(num.height * sc)))), a)
@@ -315,6 +315,14 @@ V = {
   dict(bg='art-study-desk', t='Revenue so far: [$0]'),
   dict(bg='art-subway-map', t='Building it was the [easy] part'),
   dict(bg='art-speech-bubbles', cta='Follow the journey · kchingu.net', t='Getting people to [find it] is way harder'),
+ ],
+ 'w51-seoul-first-trip': [
+  dict(RIVER, t='5 Seoul spots for your [first trip]'),
+  dict(TOWER, n=1, t='[N Seoul Tower]: ride the cable car up at night'),
+  dict(bg='kto-bukchon-alley', credit=KTO('bukchon-alley'), n=2, t='[Bukchon]: hanok alleys. Keep it quiet, people live here'),
+  dict(bg='kto-hongdae', credit=KTO('hongdae'), n=3, t='[Hongdae]: buskers, shops and late nights'),
+  dict(bg='kto-tteokbokki', credit=KTO('tteokbokki'), n=4, t='[Tteokbokki] from a street stall'),
+  dict(bg='kto-banpo-bridge', credit=KTO('banpo-bridge'), n=5, cta='Seoul guide · link in bio', t='[Han River]: picnics and night views'),
  ],
 }
 
