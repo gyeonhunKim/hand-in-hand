@@ -55,3 +55,5 @@ Many K-pop groups change or split around year seven, when the first contracts en
 </div>
 
 *This is a Korean fan's view. Release and tour details: check BLACKPINK's official channels.*
+
+Visiting Korea? [BLACKPINK places in Korea: a BLINK's guide](/posts/blackpink-places-in-korea-blink-guide/) (YG, BLACKPINK House, the National Museum).

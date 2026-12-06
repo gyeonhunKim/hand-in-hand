@@ -56,3 +56,5 @@ sources:
 </div>
 
 *한국 팬의 생각이에요. 발매와 투어 정보는 블랙핑크 공식 채널에서 확인하세요.*
+
+한국 여행 간다면: [블랙핑크 성지순례 가이드](/ko/posts/blackpink-places-in-korea-blink-guide/) (YG, 블랙핑크 하우스, 국립중앙박물관)

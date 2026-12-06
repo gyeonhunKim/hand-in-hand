@@ -71,3 +71,5 @@ More on the year: [BLACKPINK in 2026: Deadline and 10 years](/posts/blackpink-de
 👉 More: [K-pop fandom names](/posts/kpop-fandom-names-list/) · [K-pop lightstick guide](/posts/kpop-lightstick-guide/) · [K-pop concerts in Europe 2027](/posts/kpop-concerts-europe-2027/)
 
 *Facts from official announcements and major outlets (see sources). Tour and release details: check BLACKPINK's official channels.*
+
+Visiting Korea? [BLACKPINK places in Korea: a BLINK's guide](/posts/blackpink-places-in-korea-blink-guide/) (YG, BLACKPINK House, the National Museum).

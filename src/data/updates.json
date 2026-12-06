@@ -1,6 +1,9 @@
 {
  "_note": "Reader-facing site updates (newest first). Shown in the footer (latest one) and on /updates/. en + ko required; other languages optional (fall back to en). link = path without language prefix.",
  "items": [
+  {"date": "2026-12-06", "link": "posts/blackpink-places-in-korea-blink-guide/",
+   "en": "New: BLACKPINK places in Korea. YG in Hapjeong, BLACKPINK House spots, the National Museum's 2026 Deadline project, the “How You Like That” hanbok and the “As If It's Your Last” amphitheatre.",
+   "ko": "새 글: 블랙핑크 성지순례. 합정 YG, 블랙핑크 하우스 장소, 국립중앙박물관 데드라인 협업, ‘How You Like That’ 한복, ‘마지막처럼’ 노천극장."},
   {"date": "2026-12-06", "link": "posts/kpop-demon-hunters-seoul-places/",
    "en": "New: KPop Demon Hunters in real life. 6 Seoul places from the film (Naksan Park, Namsan, Bukchon, the museum's tiger and magpie), a one-day route, and the Oscars and sequel news.",
    "ko": "새 글: 케데헌 성지순례. 낙산공원, 남산, 북촌, 박물관 까치호랑이까지 영화 속 서울 6곳과 하루 코스, 아카데미·속편 소식."},

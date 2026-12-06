@@ -98,4 +98,4 @@ Seoul has also put multilingual AI guide signs called **Soul Spot** at K-content
 
 **Is there a KPop Demon Hunters 2?** Yes, Netflix and Sony confirmed it in March 2026. No release date yet.
 
-More K-culture trips: [BTS music video locations](/posts/bts-mv-filming-locations-korea/) · [Seoul night views](/posts/seoul-night-views/) · [Who are BLACKPINK?](/posts/who-are-blackpink/)
+More K-culture trips: [BTS music video locations](/posts/bts-mv-filming-locations-korea/) · [Seoul night views](/posts/seoul-night-views/) · [BLACKPINK places in Korea](/posts/blackpink-places-in-korea-blink-guide/)

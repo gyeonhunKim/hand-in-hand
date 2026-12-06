@@ -63,3 +63,5 @@ sources:
 👉 더 보기: [K-pop 팬덤명 모음](/posts/kpop-fandom-names-list/) · [응원봉 가이드](/posts/kpop-lightstick-guide/) · [유럽 K-pop 콘서트 2027](/posts/kpop-concerts-europe-2027/)
 
 *공식 발표와 주요 언론 기준 (출처 참고). 투어·발매 정보는 블랙핑크 공식 채널에서 확인하세요.*
+
+한국 여행 간다면: [블랙핑크 성지순례 가이드](/ko/posts/blackpink-places-in-korea-blink-guide/) (YG, 블랙핑크 하우스, 국립중앙박물관)
