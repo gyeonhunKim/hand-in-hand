@@ -85,3 +85,5 @@ BTS won six awards in total, without attending, because of their world tour. Oth
 - **수상 소감** (*susang sogam*): acceptance speech · **1위 축하해!**: congrats on first place. [How to say congratulations in Korean](/posts/how-to-say-congratulations-in-korean/)
 
 More: [Korean music award shows explained](/posts/korean-music-award-shows-explained/) · [K-pop 2026 year in review](/posts/kpop-2026-year-in-review/)
+
+**AAA 2026 day 1 results:** ATEEZ, RIIZE, ITZY, Kim Seon-ho and Go Youn-jung won grand prizes. [Winners and details](/posts/aaa-2026-kaohsiung-kim-seon-ho-go-youn-jung/).

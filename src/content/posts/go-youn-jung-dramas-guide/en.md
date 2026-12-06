@@ -74,3 +74,5 @@ The Hong sisters' fantasy epic. In **Part 2 (*Light and Shadow*)** she takes ove
 We'll add new projects here once they're officially announced.
 
 **More dramas:** [Most anticipated K-dramas of 2027](/posts/most-anticipated-kdramas-2027/) · [Byeon Woo-seok dramas](/posts/byeon-woo-seok-dramas-guide/)
+
+**News:** Go Youn-jung won Actress of the Year (OTT), Asia Celebrity and Best Couple at AAA 2026 in Kaohsiung. [All day-1 winners](/posts/aaa-2026-kaohsiung-kim-seon-ho-go-youn-jung/).

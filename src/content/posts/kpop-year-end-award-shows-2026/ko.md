@@ -84,3 +84,5 @@ BTS는 월드투어 중이라 불참했지만 총 6관왕. **에이티즈**(베�
 - **대상**, **본상**, **신인상**, **수상 소감**, **1위 축하해!** [축하 표현 정리](/ko/posts/how-to-say-congratulations-in-korean/)
 
 더 보기: [음악 시상식 정리](/ko/posts/korean-music-award-shows-explained/) · [2026 K-팝 결산](/ko/posts/kpop-2026-year-in-review/)
+
+**AAA 2026 첫날 결과:** 에이티즈·라이즈·있지·김선호·고윤정 대상. [수상자 자세히 보기](/ko/posts/aaa-2026-kaohsiung-kim-seon-ho-go-youn-jung/)

@@ -65,3 +65,5 @@ sources:
 공식 발표가 나오면 여기에 추가할게요.
 
 **더 보기:** [2027 기대작 K-드라마](/posts/most-anticipated-kdramas-2027/) · [변우석 드라마 정리](/posts/byeon-woo-seok-dramas-guide/)
+
+**소식:** 고윤정이 AAA 2026(가오슝)에서 올해의 여우주연상(OTT), 아시아 셀러브리티, 베스트 커플상까지 3관왕에 올랐어요. [첫날 수상자 총정리](/ko/posts/aaa-2026-kaohsiung-kim-seon-ho-go-youn-jung/)
