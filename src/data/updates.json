@@ -1,6 +1,9 @@
 {
  "_note": "Reader-facing site updates (newest first). Shown in the footer (latest one) and on /updates/. en + ko required; other languages optional (fall back to en). link = path without language prefix.",
  "items": [
+  {"date": "2026-12-06", "link": "posts/embarrassing-korean-words/",
+   "en": "New: embarrassing Korean words. 고추, 노포, 시발점, 십팔, 니가 and more: what they really mean and how not to blush.",
+   "ko": "새 글: 민망한 한국어 단어. 고추, 노포, 시발점, 십팔, 니가 등 진짜 뜻과 민망하지 않게 쓰는 법."},
   {
    "date": "2026-12-06",
    "link": "topics/kpop/",
