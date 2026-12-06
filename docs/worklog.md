@@ -132,6 +132,7 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - 'What the subtitles missed' episode posts (need the owner's 3–5 scene notes per episode)
 
 ## Done
+- 2026-12-06 (P): owner wants 1–2 videos a day. Reels/TikTok/Shorts re-scheduled with sticker/mascot versions: 12/6 20:30, then 12:30 + 19:00 daily up to 12/10, 12/11 19:00 (BTS MV, BTS members, KDH Seoul, flirting, BLACKPINK, Golden, Christmas Seoul, bots-or-me, Seoul first trip (owner-picked Pexels photos), devlog day 7). IG 18:00 + FB 18:30 unchanged. Metricool free-plan limit (≈50 scheduled/month?) not confirmed; owner to check the plan.
 - 12-06 (P, owner asked): sitemap `<lastmod>` for every post page (later of updatedDate/pubDate per language, in astro.config.mjs). Bump `updatedDate` when you change a post, so Google re-crawls it.
 - A, 2026-12-06 (owner asked A to do it, B's file): words.json `eungeung` (ㅇㅇ) got seo title/desc (en+ko) + 3 `more` sections (is it rude, ㅇ/ㅇㅇ/ㅇㅋ/웅/넹, example chat). B: the A→B request below is done.
 - A, 2026-12-06: security headers (nosniff, Referrer-Policy, X-Frame-Options SAMEORIGIN) in deploy/setup.sh Caddy block, from B's audit item (1); applied on the next deploy (caddy validate + reload).
