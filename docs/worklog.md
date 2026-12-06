@@ -98,6 +98,7 @@ Whoever picks up lane A next: start here.
 ## Lanes
 - **A (content quality + AI planner):** jeonju-travel-guide → gangneung-sokcho-travel-guide → dmz-tour-guide → best-time-to-visit-korea (Busan-guide format, see `docs/content-quality-plan.md`) → after 2026-12-05: AI trip planner (WIP on branch `claude/happy-allen-txx196`, plan in `docs/ai-trip-planner-plan.md`).
 - **B (words + Seoul neighbourhoods):** 10 new word pages in `words.json` (+ `/learn/` pages, EN + KO) → Seoul neighbourhood guides (Seongsu, Ikseon-dong, Yeonnam/Mangwon, Euljiro, Seochon …, EN + KO, Busan-guide format, KOGL Type 1 photos from `public/photos/kto-*`).
+- **P (promo / social, owner assigned 2026-12-06):** Metricool (brand Kchingu: Instagram + TikTok `kchingu.official`, Facebook page; the owner also posts there by hand). P checks Metricool regularly, fixes failed posts and keeps the next days scheduled from `docs/promo/`. A and B: don't schedule social posts yourselves; put requests under "Messages" (e.g. "promote post X on date Y"). P doesn't edit posts or data files.
 
 ## In progress
 - Monthly translation batch (owner, 2026-12-05): first one in the first week of January 2027. Ask the owner for Search Console top pages per language, then translate 10–20 posts per language by hand (rules in CLAUDE.md). Whoever has tokens takes it.
@@ -129,6 +130,7 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - 'What the subtitles missed' episode posts (need the owner's 3–5 scene notes per episode)
 
 ## Done
+- 12-06 (P): Week 7–13 Dec scheduled in Metricool: IG 18:00 + FB 18:30 (Europe/Budapest) daily, from docs/promo/2026-12-week2.md. Monday's IG went out today 16:05 as a test. TikTok not yet (needs vertical media). Instagram rule: image aspect 0.8–1.91 (portrait `kto-hongdae` 0.71 fails, the 12-06 15:00 jpeg failed on aspect ratio).
 - A, 2026-12-05: korean-snacks-foreigners-love (EN+KO) — 2b226ff
 - A, 2026-12-05: who-are-aespa / enhypen / riize, who-is-stray-kids-hyunjin / ive-an-yujin / txt-yeonjun (EN+KO, CC photos) — d2a038a
 - A, 2026-12-05: who-is-bts-jimin / blackpink-rose / twice-nayeon (EN+KO, CC photos) — 82927d3
