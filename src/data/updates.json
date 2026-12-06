@@ -1,6 +1,9 @@
 {
  "_note": "Reader-facing site updates (newest first). Shown in the footer (latest one) and on /updates/. en + ko required; other languages optional (fall back to en). link = path without language prefix.",
  "items": [
+  {"date": "2026-12-06", "link": "posts/who-are-monsta-x/",
+   "en": "New: MONSTA X explained. Members and birthdays, MONBEBE, the songs to start with and their 2026: THE X : NEXUS tour and MAGIC.",
+   "ko": "새 글: 몬스타엑스 소개. 멤버 생일, 몬베베, 입문곡, 2026 THE X : NEXUS 투어와 MAGIC까지."},
   {"date": "2026-12-06", "link": "posts/embarrassing-korean-words/",
    "en": "New: embarrassing Korean words. 고추, 노포, 시발점, 십팔, 니가 and more: what they really mean and how not to blush.",
    "ko": "새 글: 민망한 한국어 단어. 고추, 노포, 시발점, 십팔, 니가 등 진짜 뜻과 민망하지 않게 쓰는 법."},
