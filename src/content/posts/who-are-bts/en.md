@@ -35,8 +35,8 @@ If K-pop has a front door, it's **BTS** (방탄소년단, *Bangtan Sonyeondan*).
 |---|---|---|
 | **[RM](/posts/who-is-bts-rm/)** (leader) | 김남준 Kim Namjoon | 12 September 1994 |
 | **[Jin](/posts/who-is-bts-jin/)** | 김석진 Kim Seokjin | 4 December 1992 |
-| **SUGA** | 민윤기 Min Yoongi | 9 March 1993 |
-| **j-hope** | 정호석 Jung Hoseok | 18 February 1994 |
+| **[SUGA](/posts/who-is-bts-suga/)** | 민윤기 Min Yoongi | 9 March 1993 |
+| **[j-hope](/posts/who-is-bts-jhope/)** | 정호석 Jung Hoseok | 18 February 1994 |
 | **Jimin** | 박지민 Park Jimin | 13 October 1995 |
 | **V** | 김태형 Kim Taehyung | 30 December 1995 |
 | **Jung Kook** (maknae) | 전정국 Jeon Jungkook | 1 September 1997 |

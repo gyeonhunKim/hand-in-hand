@@ -66,4 +66,4 @@ sources:
 
 **전역일은?** 2025년 6월, 뷔와 같은 날.
 
-더 보기: [방탄소년단 입문](/ko/posts/who-are-bts/) · [진](/ko/posts/who-is-bts-jin/) · [지민](/ko/posts/who-is-bts-jimin/) · [뷔](/ko/posts/who-is-bts-v/) · [정국](/ko/posts/who-is-bts-jungkook/)
+더 보기: [방탄소년단 입문](/ko/posts/who-are-bts/) · [진](/ko/posts/who-is-bts-jin/) · [슈가](/ko/posts/who-is-bts-suga/) · [제이홉](/ko/posts/who-is-bts-jhope/) · [지민](/ko/posts/who-is-bts-jimin/) · [뷔](/ko/posts/who-is-bts-v/) · [정국](/ko/posts/who-is-bts-jungkook/)

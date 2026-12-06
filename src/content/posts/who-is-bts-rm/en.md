@@ -67,4 +67,4 @@ In Korea, you can follow his taste at the **National Museum of Modern and Contem
 
 **When did RM finish military service?** June 2025, on the same day as V.
 
-More BTS: [Who are BTS](/posts/who-are-bts/) · [Jin](/posts/who-is-bts-jin/) · [Jimin](/posts/who-is-bts-jimin/) · [V](/posts/who-is-bts-v/) · [Jung Kook](/posts/who-is-bts-jungkook/) · [Learn Korean with BTS songs](/posts/learn-korean-with-bts-songs/)
+More BTS: [Who are BTS](/posts/who-are-bts/) · [Jin](/posts/who-is-bts-jin/) · [SUGA](/posts/who-is-bts-suga/) · [j-hope](/posts/who-is-bts-jhope/) · [Jimin](/posts/who-is-bts-jimin/) · [V](/posts/who-is-bts-v/) · [Jung Kook](/posts/who-is-bts-jungkook/) · [Learn Korean with BTS songs](/posts/learn-korean-with-bts-songs/)

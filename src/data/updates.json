@@ -1,6 +1,7 @@
 {
  "_note": "Reader-facing site updates (newest first). Shown in the footer (latest one) and on /updates/. en + ko required; other languages optional (fall back to en). link = path without language prefix.",
  "items": [
+  {"date": "2026-12-06", "link": "posts/who-are-bts/", "en": "New: profiles of BTS's SUGA (Agust D, the Min Yoon-gi Treatment Center) and j-hope (Hope on the Stage); all 7 members now have a page", "ko": "새 글: 방탄소년단 슈가(Agust D, 민윤기 치료센터)·제이홉(HOPE ON THE STAGE) 프로필. 이제 7명 모두 소개 글이 있어요"},
   {"date": "2026-12-06", "link": "posts/who-is-bts-rm/", "en": "New: who is BTS's RM? Profile, solo albums and his SFMOMA art show", "ko": "새 글: 방탄소년단 RM은 누구? 프로필, 솔로 앨범, SFMOMA 전시"},
   {"date": "2026-12-06", "link": "posts/who-is-bts-jin/",
    "en": "New: Who is BTS's Jin? Happy birthday (4 December)! Profile, “Worldwide Handsome”, solo songs from Epiphany to Echo, and the first member back from the army.",
