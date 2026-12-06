@@ -164,8 +164,8 @@ def render(name, slides):
         nlines = words[-1][2] + 1; block = lh * nlines
         top = int(H * (0.40 if big else 0.56)) - block // 2
         num = pill(str(s['n']), F('Black', 60), PINK, 'white') if 'n' in s else None
-        cta = pill('Full guide · link in bio', F('Black', 46), ACCENT, (20, 20, 20)) if last else None
-        url = pill('kchingu.net', F('Bold', 40), (255, 255, 255, 235), (20, 20, 20)) if last else None
+        cta = pill(s.get('cta', 'Full guide · link in bio'), F('Black', 46), ACCENT, (20, 20, 20)) if last else None
+        url = pill('kchingu.net', F('Bold', 40), (255, 255, 255, 235), (20, 20, 20)) if last and 'kchingu.net' not in s.get('cta', '') else None
         ai = pill('AI illustration', ai_font, (0, 0, 0, 150), (255, 255, 255)) if s.get('ai') else None
         credit = s.get('credit', '')
         fx, fy = s.get('focus', (0.5, 0.5)); z0, z1 = s.get('zoom', (1.04, 1.16) if k % 2 == 0 else (1.16, 1.04))
@@ -202,7 +202,7 @@ def render(name, slides):
                     b = 1 + 0.04 * np.sin(t * 6)
                     c2 = fade_alpha(cta.resize((int(cta.width * b), int(cta.height * b))), a)
                     fr.alpha_composite(c2, (CX - c2.width // 2, y + 60))
-                    fr.alpha_composite(fade_alpha(url, a), (CX - url.width // 2, y + 60 + cta.height + 30))
+                    if url: fr.alpha_composite(fade_alpha(url, a), (CX - url.width // 2, y + 60 + cta.height + 30))
             fr = fr.convert('RGB')
             if prev is not None and i < nf: fr = Image.blend(prev, fr, (i + 1) / (nf + 1))
             p.stdin.write(fr.tobytes())
@@ -272,6 +272,21 @@ V = {
   dict(bg='art-tickets-blue', n=3, t='[Young Forever]: Mosan Airfield, Jecheon'),
   dict(bg='art-music-stage', n=4, t='[Daechwita]: Daejanggeum Park, Yongin'),
   dict(bg='art-suitcase-trip', t='How to get there + [ARMY etiquette]'),
+ ],
+ # Threads dev-log series (owner's own posts on @kchingu.official used as the script)
+ 'w51-bots-or-me': [
+  dict(bg='art-study-desk', t='I built my website in [7 languages]'),
+  dict(bg='art-calendar', t='Kept checking [Google Search Console]'),
+  dict(bg='art-confetti-stage', t='Got excited every time the [visitor count] went up'),
+  dict(bg='art-study-desk', focus=(0.3, 0.5), t='Then I realized most visitors were [bots]... or [me]'),
+  dict(bg='kc-budapest-night', cta='Follow the journey · kchingu.net', t='Apparently even the bots are [interested in Korea]'),
+ ],
+ 'w51-devlog-day7': [
+  dict(bg='kc-budapest-castle-river-night', t='Day 7 of building a Korea travel site [alone] in Budapest'),
+  dict(bg='art-calendar', t='Server, domain, 2 AI accounts, API: about [$100] spent'),
+  dict(bg='art-study-desk', t='Revenue so far: [$0]'),
+  dict(bg='art-subway-map', t='Building it was the [easy] part'),
+  dict(bg='art-speech-bubbles', cta='Follow the journey · kchingu.net', t='Getting people to [find it] is way harder'),
  ],
 }
 
