@@ -306,6 +306,36 @@ const favGroup = [...(idolGroups as any)['boy-groups'], ...(idolGroups as any)['
   });
 </script>
 
+<script is:inline>
+  // Quizzes in posts (.kquiz > .kq[data-a]): answer buttons, reveal the explanation, count the score. Labels come from the post itself, so it works in every language.
+  document.querySelectorAll('.content .kquiz').forEach((qz) => {
+    const labels = (qz.dataset.labels || '').split('|'), items = [...qz.querySelectorAll('.kq')]; let right = 0, done = 0;
+    const res = document.createElement('div'); res.className = 'kq-res'; res.hidden = true; qz.append(res);
+    items.forEach((q) => {
+      q.classList.add('js'); const box = document.createElement('div'); box.className = 'kq-opts';
+      labels.forEach((l, i) => {
+        const b = document.createElement('button'); b.type = 'button'; b.textContent = l;
+        b.onclick = () => {
+          const ok = String(i) === q.dataset.a; if (ok) right++; done++;
+          box.querySelectorAll('button').forEach((x, j) => { x.disabled = true; if (String(j) === q.dataset.a) x.classList.add('right'); else if (x === b) x.classList.add('wrong'); });
+          q.classList.add('done');
+          if (done === items.length) {
+            res.hidden = false; res.innerHTML = '<b></b><span></span><br><button type="button"></button>';
+            res.querySelector('b').textContent = (qz.dataset.result || '{n} / {t}').replace('{n}', right).replace('{t}', items.length);
+            res.querySelector('span').textContent = qz.dataset.note || '';
+            const sb = res.querySelector('button'); sb.textContent = qz.dataset.share || 'Share';
+            sb.onclick = async () => { const t = res.querySelector('b').textContent + ' ' + location.href.split('?')[0].split('#')[0];
+              try { if (navigator.share) return await navigator.share({ text: t }); } catch (e) { return; }
+              try { await navigator.clipboard.writeText(t); sb.textContent = '✓'; } catch (e) {} };
+          }
+        };
+        box.append(b);
+      });
+      q.querySelector('.kq-why').before(box);
+    });
+  });
+</script>
+
 <style>
   .readnext { margin: 28px 0 8px; } .readnext h2 { margin-bottom: 12px; }
   .readnext .grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 14px; }

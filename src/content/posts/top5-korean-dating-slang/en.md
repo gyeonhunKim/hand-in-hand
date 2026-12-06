@@ -51,3 +51,5 @@ Short for **모태솔로**: someone who has **never been in a relationship**. Ko
 ## Try it on a Korean friend
 
 Ask them: **"요즘 썸 타는 사람 있어?"** (*yojeum sseom taneun saram isseo?*): "Is there anyone you're in a 'something' with these days?" Watch them panic. 😆
+
+**Next:** flirting lines like 라면 먹고 갈래, 어장관리, the “Hongdae boy” meme and a quiz in [Korean dating slang 2026](/posts/korean-dating-slang-2026/).

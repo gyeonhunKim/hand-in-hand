@@ -1,6 +1,9 @@
 {
  "_note": "Reader-facing site updates (newest first). Shown in the footer (latest one) and on /updates/. en + ko required; other languages optional (fall back to en). link = path without language prefix.",
  "items": [
+  {"date": "2026-12-06", "link": "posts/korean-dating-slang-2026/",
+   "en": "New: Korean dating slang 2026. What 라면 먹고 갈래 really means, 썸 and 어장관리, the Hongdae boy meme vs reality, and a “flirting or friendly?” quiz. In 7 languages.",
+   "ko": "새 글: 2026 한국 연애 신조어. ‘라면 먹고 갈래’의 진짜 뜻, 썸·어장관리, 홍대보이 밈과 현실, ‘플러팅일까 친절일까’ 퀴즈. 7개 언어."},
   {"date": "2026-12-06", "link": "posts/who-are-monsta-x/",
    "en": "New: MONSTA X explained. Members and birthdays, MONBEBE, the songs to start with and their 2026: THE X : NEXUS tour and MAGIC.",
    "ko": "새 글: 몬스타엑스 소개. 멤버 생일, 몬베베, 입문곡, 2026 THE X : NEXUS 투어와 MAGIC까지."},

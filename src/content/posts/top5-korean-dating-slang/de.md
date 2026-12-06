@@ -51,3 +51,5 @@ Abkürzung für **모태솔로**: jemand, der **noch nie in einer Beziehung war*
 ## Probier es bei einem koreanischen Freund aus
 
 Frag ihn: **"요즘 썸 타는 사람 있어?"** (*yojeum sseom taneun saram isseo?*): "Gibt es zurzeit jemanden, mit dem du in einer 'Something'-Phase bist?" Schau zu, wie er in Panik gerät. 😆
+
+**Weiter:** 라면 먹고 갈래, 어장관리, das „Hongdae boy“-Meme und ein Quiz im [koreanischen Dating-Slang 2026](/de/posts/korean-dating-slang-2026/).

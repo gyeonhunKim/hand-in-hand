@@ -51,3 +51,5 @@ Singkatan dari **모태솔로**: orang yang **belum pernah pacaran**. Orang Kore
 ## Coba tanyakan ke teman Koreamu
 
 Tanyakan: **"요즘 썸 타는 사람 있어?"** (*yojeum sseom taneun saram isseo?*): "Akhir-akhir ini ada orang yang lagi kamu 'something'-in?" Lihat saja dia panik. 😆
+
+**Berikutnya:** 라면 먹고 갈래, 어장관리, meme “Hongdae boy”, dan kuis di [slang pacaran Korea 2026](/id/posts/korean-dating-slang-2026/).

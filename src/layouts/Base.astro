@@ -502,4 +502,35 @@ const nav: { key: string; to: string; en?: string; ko?: string; ja?: string; id?
   .kcorner { background: #fff; border:1px solid var(--line); border-left:4px solid var(--lilac); border-radius: var(--radius); padding: 6px 18px 10px; margin: 24px 0; }
   .kcorner::before { content: "📚 Korean corner · 한국어 한 스푼"; display:block; font-weight:800; color: var(--lilac); font-size:.85rem; margin-top:10px; }
   .kcorner strong[lang="ko"], .kcorner b { font-size:1.15em; }
+  /* Fictional chat screenshot in markdown: <div class="kchat" data-label="KakaoTalk · fictional example"><p class="them">…</p><p class="me">…</p></div> */
+  .kchat { background:#b2c7da; border-radius:18px; padding:12px 12px 8px; margin:22px 0; max-width:440px; display:flex; flex-direction:column; gap:6px; font-size:.97rem; }
+  .kchat::before { content: attr(data-label); display:block; font-size:.72rem; font-weight:800; color:#3d4b59; letter-spacing:.03em; margin:0 2px 4px; }
+  .kchat.dm { background:#fafafa; border:1px solid var(--line); }
+  .kchat p { margin:0; max-width:80%; padding:8px 12px; border-radius:4px 16px 16px 16px; background:#fff; color:#111; line-height:1.45; }
+  .kchat p.me { align-self:flex-end; background:#fee500; border-radius:16px 4px 16px 16px; }
+  .kchat.dm p.me { background:#3797f0; color:#fff; }
+  .kchat.dm p.them { background:#efefef; }
+  .kchat p small { display:block; font-size:.8em; opacity:.75; margin-top:2px; }
+  .kchat p.note { align-self:center; max-width:none; background:rgba(0,0,0,.08); color:#333; font-size:.78rem; padding:3px 10px; border-radius:999px; }
+  .kchat.dm p.note { background:#eee; }
+  /* Nuance card for one expression: <div class="nuance" data-tone="flirty|careful|friendly|rude">…</div> */
+  .nuance { background:#fff; border:1px solid var(--line); border-top:5px solid #e86a92; border-radius: var(--radius); padding: 4px 18px 10px; margin: 18px 0; }
+  .nuance[data-tone="careful"] { border-top-color:#e8a33a; } .nuance[data-tone="friendly"] { border-top-color:#3aa876; } .nuance[data-tone="rude"] { border-top-color:#c0392b; }
+  .nuance .nu-k { font-size:1.35rem; font-weight:800; margin:12px 0 2px; } .nuance .nu-k span { display:block; font-size:.85rem; font-weight:600; color: var(--muted); }
+  .nuance p { margin:6px 0; } .nuance .nu-tag { display:inline-block; font-size:.75rem; font-weight:800; border-radius:999px; padding:2px 10px; background:#fde8ef; color:#b8325e; }
+  .nuance[data-tone="careful"] .nu-tag { background:#fdf1dc; color:#8a5a00; } .nuance[data-tone="friendly"] .nu-tag { background:#e2f5ec; color:#1d7048; } .nuance[data-tone="rude"] .nu-tag { background:#fbe3e0; color:#9b2a1e; }
+  /* Quiz: <div class="kquiz" data-labels="A|B|C" data-result="{n}/{t}" data-share="Share"><div class="kq" data-a="0|1|2"><p class="kq-q">…</p><p class="kq-why">…</p></div>…</div> */
+  .kquiz { margin: 22px 0; counter-reset: kq; }
+  .kq { background:#fff; border:2px solid var(--line); border-radius:18px; padding:14px 16px; margin:12px 0; }
+  .kq-q { font-weight:800; margin:0 0 10px; } .kq-q::before { counter-increment: kq; content: counter(kq) ". "; color: var(--accent); }
+  .kq-opts { display:grid; grid-template-columns:1fr; gap:8px; margin-bottom:6px; }
+  @media (min-width: 560px) { .kq-opts { grid-template-columns:repeat(3, 1fr); } }
+  .kq-opts button { border:2px solid var(--line); background:var(--bg); border-radius:12px; padding:10px; font:inherit; font-weight:700; cursor:pointer; min-height:46px; color:var(--text); }
+  .kq-opts button:hover { border-color: var(--accent); }
+  .kq-opts button.right { border-color:#3aa876; background:#e2f5ec; } .kq-opts button.wrong { border-color:#e0344f; background:#fff0f3; }
+  .kq-opts button:disabled { cursor:default; }
+  .kq.js .kq-why { display:none; } .kq.done .kq-why { display:block; }
+  .kq-why { margin:8px 0 0; font-size:.97rem; }
+  .kq-res { background:#16161c; color:#fff; border-radius:18px; padding:16px; text-align:center; margin:14px 0; }
+  .kq-res b { font-size:1.4rem; display:block; margin-bottom:4px; } .kq-res button { margin-top:10px; border:0; border-radius:999px; padding:8px 16px; font:inherit; font-weight:800; background:#fee500; color:#111; cursor:pointer; }
 </style>

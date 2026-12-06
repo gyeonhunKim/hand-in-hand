@@ -51,3 +51,5 @@ Abreviatura de **모태솔로**: alguien que **nunca ha tenido pareja**. Los cor
 ## Pruébalo con un amigo coreano
 
 Pregúntale: **"요즘 썸 타는 사람 있어?"** (*yojeum sseom taneun saram isseo?*): "¿Estás en una etapa de 'algo' con alguien últimamente?" Mira cómo entra en pánico. 😆
+
+**Siguiente:** 라면 먹고 갈래, 어장관리, el meme del “Hongdae boy” y un test en [jerga coreana del amor 2026](/es/posts/korean-dating-slang-2026/).

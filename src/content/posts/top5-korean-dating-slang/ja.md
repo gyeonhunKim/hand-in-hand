@@ -51,3 +51,5 @@ words: ["sseom", "mildang", "mossol", "ikssip", "simkung"]
 ## 韓国人の友達に聞いてみよう
 
 こう聞いてみてください。**「요즘 썸 타는 사람 있어?」**(*yojeum sseom taneun saram isseo?*):「最近『サム』中の人いる?」。慌てる姿が見られますよ。😆
+
+**次はこちら：** 「라면 먹고 갈래」、어장관리、「ホンデボーイ」ミーム、クイズは[韓国の恋愛スラング2026](/ja/posts/korean-dating-slang-2026/)で。

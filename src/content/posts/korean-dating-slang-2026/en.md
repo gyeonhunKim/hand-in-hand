@@ -1,0 +1,240 @@
+---
+title: "Korean Dating Slang 2026: From “Netflix and Chill” to Hongdae Boys — What Koreans Really Mean"
+description: "What does 라면 먹고 갈래 (“want some ramen?”) really mean? Korean flirting lines, situationship words like 썸 and 어장관리, the Hongdae boy meme explained, red-flag words and a 10-question “flirting or friendly?” quiz."
+category: learn
+sticker: tiger
+thumb: "라면 먹고 갈래?"
+image: /photos/kto-hongdae.webp
+pubDate: 2026-12-06T08:40:00Z
+sources:
+  - { title: "KOCCA: the “ramyeon” line of One Fine Spring Day (2001) (checked 2026-12-06)", url: "https://www.kocca.kr/n_content/kocca_vol31/vol31/09.html" }
+  - { title: "Wikipedia: One Fine Spring Day (2001 film) (checked 2026-12-06)", url: "https://en.wikipedia.org/wiki/One_Fine_Spring_Day" }
+  - { title: "Sports Seoul via Nate: Shin Eun-soo calls a co-star a “유죄인간” (Sep 2025)", url: "https://news.nate.com/view/20250909n02403" }
+  - { title: "Pax Economy TV: Lee Seok-hoon on his “유죄 인간” nickname (checked 2026-12-06)", url: "http://www.paxetv.com/news/articleView.html?idxno=243851" }
+  - { title: "Vogue Korea: the 2026 tvN drama My Guilty Human (나의 유죄인간) (Nov 2026)", url: "https://www.vogue.co.kr/2026/11/13/%ed%97%88%ec%88%a0%ed%95%98%ec%a7%80%eb%a7%8c-%eb%a7%a4%eb%a0%a5-%ec%9e%88%eb%8b%a4-%eb%82%98%ec%9d%98-%ec%9c%a0%ec%a3%84%ec%9d%b8%ea%b0%84/" }
+  - { title: "Mirinae: “플러팅” and “플러팅 장인” in everyday Korean (checked 2026-12-06)", url: "https://mirinae.io/blogs/?p=2677" }
+  - { title: "The Korea Herald: behind the “Hongdae guy” meme, a nightlife safety question (Nov 2025)", url: "https://www.koreaherald.com/article/10622982" }
+  - { title: "The Star: “Are you ‘open mindeu’?” (30 Nov 2025)", url: "https://www.thestar.com.my/news/focus/2025/11/30/are-you-open-mindeu" }
+  - { title: "Wikipedia: Hongdae guy (checked 2026-12-06)", url: "https://en.wikipedia.org/wiki/Hongdae_guy" }
+  - { title: "Kyongbuk Maeil: column on 홍대병 (Nov 2024)", url: "https://kbmaeil.com/article/202411250411860" }
+  - { title: "Segye Ilbo: Duo survey on breakup styles, “just disappearing” least wanted (Apr 2019)", url: "https://www.segye.com/newsView/20190423508692" }
+---
+
+“Want to come up for some ramen?” In Korea that line has a famous second meaning, a bit like “Netflix and chill”. But Korean dating slang moves fast, and some of what you'll find on TikTok is ten or twenty years old. This guide sorts it out: **what each phrase really means, how current it is, and when it's just a friendly question.** 💘
+
+**Quick note before we start.** Every phrase below can be innocent. Koreans really do offer friends ramen. Words show interest at most; they never show consent, and they never replace simply asking. The chats in this post are **fictional examples** we wrote, not real screenshots.
+
+> New to the basics (썸, 밀당, 읽씹)? Start with our [Top 5 Korean dating slang](/posts/top5-korean-dating-slang/) and come back.
+
+## How current is each word? (checked December 2026)
+
+| Phrase | Age | Still used? |
+|---|---|---|
+| 라면 먹고 갈래? | from a 2001 film | Everyone knows it, but it's a **classic joke** now, not fresh slang |
+| 우리 집 고양이 보고 갈래? | 2010s internet joke | Mostly said ironically |
+| 뭐 해? 안 자? / 자니? | evergreen | Yes, as the textbook “late-night text” |
+| 플러팅 / 플러팅 장인 | 2020s | Yes, very common |
+| 유죄인간 | early 2020s | Yes; also the title of a 2026 tvN drama |
+| 썸 · 어장관리 · 읽씹 · 금사빠 | 2010s | Yes, everyday words by now |
+| 환승연애 | TV show since 2021 | Yes, the show made it common |
+| Hongdae boy / Hongdae guy | meme, viral around 2025 | Mostly in English, on TikTok and Instagram |
+
+## Part 1: Classic flirting lines (and what they really mean)
+
+<figure class="photo"><img src="/photos/art-convenience-store-night.webp" alt="A convenience store at night" width="1200" height="800" loading="lazy" /><figcaption>Late night, cup ramen, “just one more drink”: the setting of a lot of Korean flirting. Illustration: KChingu</figcaption></figure>
+
+<div class="nuance" data-tone="flirty">
+<p class="nu-k">라면 먹고 갈래? <span>ramyeon meokgo gallae? · “Want to eat ramen before you go?”</span></p>
+<p><span class="nu-tag">Classic · a bit dated</span></p>
+<p><b>Real meaning:</b> “Do you want to come in and stay a while?” Korea's version of “Netflix and chill”.</p>
+<p><b>Where it comes from:</b> the 2001 film <i>One Fine Spring Day</i> (봄날은 간다). In the film Lee Young-ae's character actually asks “라면 먹을래요?” (“Will you have ramen?”); fans remembered it as 라면 먹고 갈래, and the line became shorthand for an invitation inside.</p>
+<p><b>Nuance:</b> today most Koreans say it as a joke <i>about</i> flirting. Said seriously, it can sound cheesy.</p>
+<p><b>Careful:</b> sometimes it really is ramen. Saying yes to ramen is saying yes to ramen, nothing more.</p>
+</div>
+
+<div class="kchat" data-label="KakaoTalk · fictional example">
+<p class="them">오늘 재밌었어 ㅎㅎ<small>Today was fun</small></p>
+<p class="them">집 앞인데… 라면 먹고 갈래? 😏<small>I'm at my place… ramen?</small></p>
+<p class="me">ㅋㅋㅋ 2001년이야? 다음에!<small>LOL is it 2001? Next time!</small></p>
+</div>
+
+<div class="nuance" data-tone="flirty">
+<p class="nu-k">우리 집 고양이 보고 갈래? <span>uri jip goyangi bogo gallae? · “Want to see my cat?”</span></p>
+<p><span class="nu-tag">Joke version</span></p>
+<p><b>Real meaning:</b> the same invitation with a cuter excuse. Online people joke “there is no cat”.</p>
+<p><b>Nuance:</b> playful and self-aware. If they really have a cat, you'll be shown 300 photos of it first.</p>
+<p><b>Careful:</b> same rule. Wanting to see a cat isn't agreeing to anything else.</p>
+</div>
+
+<div class="nuance" data-tone="careful">
+<p class="nu-k">자고 갈래? <span>jago gallae? · “Want to sleep over?”</span></p>
+<p><span class="nu-tag">Direct</span></p>
+<p><b>Real meaning:</b> between friends or family, literally “stay the night” (it's late, the last subway is gone). Between two people on a date, it's a much more direct invitation than ramen.</p>
+<p><b>Careful:</b> context is everything. If you're unsure, ask, or just say “괜찮아, 집에 갈게” (I'm fine, I'll go home).</p>
+</div>
+
+<div class="nuance" data-tone="flirty">
+<p class="nu-k">뭐 해? 안 자? <span>mwo hae? an ja? · “What are you doing? Not asleep?”</span></p>
+<p><span class="nu-tag">Late-night text</span></p>
+<p><b>Real meaning:</b> at noon, small talk. At 1 a.m., “I'm thinking about you”. Its cousin <b>자니?</b> (“you asleep?”) is the famous drunk text from an ex.</p>
+<p><b>Careful:</b> one 1 a.m. text means little. A pattern of texts <i>only</i> late at night, never by day, is worth noticing.</p>
+</div>
+
+<div class="nuance" data-tone="flirty">
+<p class="nu-k">너 내 스타일이야 <span>neo nae seutairiya · “You're my style”</span></p>
+<p><span class="nu-tag">Straightforward</span></p>
+<p><b>Real meaning:</b> “You're my type.” Clear interest, not slang at all, just borrowed English (스타일).</p>
+<p><b>Nuance:</b> friends also say it about clothes or taste (“그 옷 완전 내 스타일”). When it's about <i>you</i>, it's a compliment with intent.</p>
+</div>
+
+<div class="nuance" data-tone="friendly">
+<p class="nu-k">플러팅 / 플러팅 장인 <span>peulleoting / peulleoting jangin · “flirting / flirting master”</span></p>
+<p><span class="nu-tag">Very common</span></p>
+<p><b>Meaning:</b> 플러팅 is just English “flirting”. A 장인 is a master craftsman, so a 플러팅 장인 is someone who flirts naturally and well, with small kindnesses and well-timed compliments.</p>
+<p><b>Use:</b> “쟤 플러팅 장인이야” = “they're a flirting pro”. Teasing, usually not mean.</p>
+</div>
+
+<div class="nuance" data-tone="friendly">
+<p class="nu-k">유죄인간 <span>yujoe-ingan · “a guilty human”</span></p>
+<p><span class="nu-tag">Current · a compliment</span></p>
+<p><b>Meaning:</b> someone who makes people's hearts flutter, often without meaning to. They're “guilty” of being too charming. Korean outlets have used it for singers and actors (Lee Seok-hoon of SG Wannabe has talked about the nickname), and in 2026 tvN even titled a drama <i>나의 유죄인간</i>.</p>
+<p><b>Nuance:</b> a 유죄인간 is nice to <i>everyone</i>. Their kindness alone doesn't mean they're interested in you in particular.</p>
+</div>
+
+<div class="nuance" data-tone="careful">
+<p class="nu-k">여우 / 폭스남 · 폭스녀 <span>yeou / pokseu-nam · pokseu-nyeo · “fox / fox guy · fox girl”</span></p>
+<p><span class="nu-tag">Know it, use it carefully</span></p>
+<p><b>Meaning:</b> 여우 (fox) is the long-standing word for someone who's charming and good at push-and-pull, sometimes on purpose. You'll also see 폭스남/폭스녀 online, but the everyday word is still just <b>여우</b> or <b>여우짓</b> (“fox moves”).</p>
+<p><b>Careful:</b> it can be affectionate (“여우 같아 ㅋㅋ”) or a put-down, so don't call a stranger 여우.</p>
+</div>
+
+**Newer words you'll actually hear:** 삼귀다 (the step before 사귀다 “dating”, a pun on 3 before 4), 자만추 (“I want to meet someone naturally, not through apps”), and 현커 (a “real couple” from a dating show who are still together off-screen).
+
+## Part 2: The Hongdae boy, meme vs. reality
+
+<img class="illus wide" src="/photos/kto-hongdae.webp" alt="Hongdae's busy streets in Seoul" width="849" height="1200" loading="lazy" />
+
+*Hongdae's busy streets. Photo: Korea Tourism Organization / 라이브스튜디오 김학리 (KOGL Type 1).*
+
+**Hongdae** (홍대) is the area around Hongik University in western Seoul: indie music clubs, buskers, cheap food, dance clubs and K-pop dance covers on the street. For many visitors it's the first night out in Korea.
+
+**The meme.** “Hongdae boy” (or “Hongdae guy”) went viral on TikTok and Instagram around 2025. According to The Korea Herald, it grew from staged parody videos of a man in a black leather jacket approaching foreign women with lines like “Are you open-minded?” (“open mindeu?”). Foreign commenters piled in with “this happened to me” stories, and that recognition is what made it funny.
+
+**What's fact and what's meme**
+
+| The meme says | What we can actually say |
+|---|---|
+| Hongdae boys are a type of Korean man | It's a **stereotype from parody videos**. Hongdae is full of students, musicians, couples and families; most men there are just out with friends. |
+| They all ask “are you open-minded?” | The line comes from the parodies. Reports quote foreign women who say they heard similar pickup lines, but no one has counted how common it is. |
+| It's just a joke | The Korea Herald reported that the mood shifted in 2025 after a foreign YouTuber said she was attacked in Hongdae, and experts it quoted called the meme a sign that nightlife may not feel as safe. |
+
+**Hongdae boy vs. K-drama boyfriend.** K-drama leads remember your coffee order and walk you home; the meme “Hongdae boy” wants to know if you're “open-minded” in the first five minutes. Neither is real life: real Korean men are as varied as men anywhere.
+
+**Don't confuse it with 홍대병** (Hongdae disease). Koreans use 홍대병 for something totally different: liking things *because* nobody else knows them, the indie-hipster attitude (“I liked that band before they were famous”). It's about taste, not dating.
+
+<div class="kchat dm" data-label="Instagram DM · fictional example">
+<p class="them">hiii 🙂 where are you from?</p>
+<p class="them">are you open minded? 😏 my friend have party near Hongdae</p>
+<p class="me">Not interested, thanks!</p>
+<p class="note">You can block and move on. You don't owe anyone a reason.</p>
+</div>
+
+### Safety tips for a night out in Hongdae
+
+- Go with friends, agree on a time to leave together, and share your live location.
+- Watch your drink; get a new one if you lost sight of it.
+- “No” or “싫어요” (sireoyo, “I don't want to”) is a full sentence. You don't need to be polite to someone who won't take it.
+- The last subway leaves around midnight (check the exact time in Naver Map or KakaoMap); plan your ride home. Taxi apps (Kakao T, Uber in Seoul) show the car and plate.
+- **Emergency: 112** (police), **119** (ambulance/fire). **1330** is the Korea Travel Hotline, with interpreters in several languages. More in our [solo travel in Korea guide](/posts/solo-travel-korea/).
+
+## Part 3: Red flags and green flags, in Korean
+
+<div class="nuance" data-tone="careful">
+<p class="nu-k">어장관리 <span>eojang-gwalli · “fish-farm management”</span></p>
+<p><b>Meaning:</b> keeping several people interested (fish in your pond) without committing to any of them. Someone who does it is an 어장관리남/녀. <b>Red flag.</b></p>
+</div>
+
+<div class="kchat" data-label="KakaoTalk · fictional example">
+<p class="them">자기 전에 생각나서 연락했어 🌙<small>Thought of you before bed</small></p>
+<p class="me">그럼 이번 주말에 볼래?<small>Then want to meet this weekend?</small></p>
+<p class="them">아 이번 주는 좀 바빠서 ㅠ 담에!<small>Ah, busy this week. Next time!</small></p>
+<p class="note">Three weeks of “next time” = 어장관리 vibes</p>
+</div>
+
+<div class="nuance" data-tone="friendly">
+<p class="nu-k">썸 / 썸붕 <span>sseom / sseom-bung</span></p>
+<p><b>Meaning:</b> 썸 is the “something” stage before officially dating: Korea's situationship, but usually expected to lead somewhere. 썸붕 (썸 + 붕괴 “collapse”) is when it falls apart before it starts.</p>
+</div>
+
+<div class="nuance" data-tone="careful">
+<p class="nu-k">읽씹 / 안읽씹 <span>ik-ssip / an-ik-ssip</span></p>
+<p><b>Meaning:</b> 읽씹 = read and ignored (left on read). 안읽씹 = not even opened and ignored. On KakaoTalk, the little yellow <b>1</b> next to your message disappears once it's read, so everyone knows.</p>
+</div>
+
+<div class="kchat" data-label="KakaoTalk · fictional example">
+<p class="me">어제 말한 전시 같이 갈래? 🖼️<small>Want to go to that exhibition together?</small></p>
+<p class="note">1 → (gone) · read at 13:02 · no reply</p>
+<p class="me">??<small>(that's 읽씹)</small></p>
+</div>
+
+<div class="nuance" data-tone="careful">
+<p class="nu-k">잠수이별 <span>jamsu-ibyeol · “submarine breakup”</span></p>
+<p><b>Meaning:</b> ghosting: ending a relationship by going silent (잠수 타다 = to dive under). In a Duo survey reported by Segye Ilbo in 2019, “just disappearing” was the breakup style people least wanted to receive (42.7%).</p>
+</div>
+
+<div class="nuance" data-tone="careful">
+<p class="nu-k">환승연애 / 환승이별 <span>hwanseung-yeonae · “transfer dating”</span></p>
+<p><b>Meaning:</b> like transferring trains: moving straight from one partner to the next, sometimes with overlap. 환승연애 is also the name of a popular TVING dating show (since 2021) where exes meet again, which made the word everyday.</p>
+</div>
+
+<div class="nuance" data-tone="rude">
+<p class="nu-k">여미새 / 남미새 <span>yeo-mi-sae / nam-mi-sae</span></p>
+<p><span class="nu-tag">Rude, contains a swear word</span></p>
+<p><b>Meaning:</b> short for “crazy about women / men”, with 새끼 (a swear word) at the end: someone whose life revolves around chasing the other sex. Understand it, but <b>don't call anyone this</b>.</p>
+</div>
+
+<div class="nuance" data-tone="friendly">
+<p class="nu-k">금사빠 · 철벽 · 직진남 / 직진녀</p>
+<p><b>금사빠</b> (geum-sa-ppa): someone who falls in love fast. <b>철벽</b> (cheol-byeok, “iron wall”): someone who blocks every flirting attempt. <b>직진남/직진녀</b> (“straight-ahead guy/girl”): someone who says how they feel and asks you out clearly, which most Koreans call a <b>green flag</b>.</p>
+</div>
+
+**Quick read:** 직진 and clear plans (a day, a place) are green flags. Texts only after midnight, endless “next time”, pressure to drink or to leave your friends are red flags, in any language.
+
+## Part 4: Quiz: is he flirting or just being friendly?
+
+Ten situations. Pick an answer, then read why. Remember: **one phrase can't prove what someone wants**; it's a hint at most. When in doubt, ask.
+
+<div class="kquiz" data-labels="😊 Just friendly|💘 Maybe flirting|⚠️ Be careful" data-result="You read {n} of {t} situations like a Korean!" data-note="Still: when in doubt, just ask." data-share="Share my score">
+<div class="kq" data-a="0"><p class="kq-q">A coworker asks “밥 먹었어?” (“Did you eat?”) at lunchtime.</p><p class="kq-why"><b>Just friendly.</b> 밥 먹었어? is a normal Korean greeting, like “how are you?”.</p></div>
+<div class="kq" data-a="1"><p class="kq-q">He texts “뭐 해? 안 자?” at 1 a.m. for the third night in a row, and you also chat during the day.</p><p class="kq-why"><b>Maybe flirting.</b> Late-night texts plus daytime interest is a classic 썸 sign. Only late at night and never by day would be a different story.</p></div>
+<div class="kq" data-a="1"><p class="kq-q">After your second date he says, laughing, “라면 먹고 갈래? ㅋㅋ”.</p><p class="kq-why"><b>Maybe flirting.</b> It's the famous line, said as a joke. It's an invitation, not a promise of anything: you can laugh and say “다음에” (next time).</p></div>
+<div class="kq" data-a="2"><p class="kq-q">A stranger in a club, ten minutes after saying hi: “Are you open-minded? Let's go to my place.”</p><p class="kq-why"><b>Be careful.</b> This is the meme line for a reason. Stay with your friends, say no clearly, and leave if he doesn't accept it.</p></div>
+<div class="kq" data-a="1"><p class="kq-q">A classmate looks at your outfit and says “너 완전 내 스타일이야”.</p><p class="kq-why"><b>Maybe flirting.</b> It can mean “I love your style”, but said to you, with eye contact, it often means “you're my type”.</p></div>
+<div class="kq" data-a="0"><p class="kq-q">He's warm, funny and compliments everyone in your study group, you included.</p><p class="kq-why"><b>Just friendly.</b> That's a 유죄인간: charming to all. Look for what he does only for you.</p></div>
+<div class="kq" data-a="2"><p class="kq-q">She only wants to meet after 11 p.m., never introduces you to friends, and cancels day plans.</p><p class="kq-why"><b>Be careful.</b> Not a crime, but a sign you may be one fish in an 어장. Ask what you are to each other.</p></div>
+<div class="kq" data-a="0"><p class="kq-q">A younger Korean friend calls you 언니/누나 and shares their snacks.</p><p class="kq-why"><b>Just friendly.</b> Sibling titles are how Koreans show closeness between friends. Sharing food is basic friendship.</p></div>
+<div class="kq" data-a="1"><p class="kq-q">He remembers the exhibition you mentioned last week and asks, “토요일 2시 어때?” (“Saturday 2 p.m.?”).</p><p class="kq-why"><b>Maybe flirting.</b> Remembering details and suggesting a clear time and place is 직진: a green flag.</p></div>
+<div class="kq" data-a="2"><p class="kq-q">He keeps refilling your glass, says “한 잔만 더!” after you said you're done, and asks you to leave your friends.</p><p class="kq-why"><b>Be careful.</b> Pressure to drink and to separate from friends is a red flag anywhere. Say no, stay with your group.</p></div>
+</div>
+
+## Say it yourself
+
+- Interested: “나도 너랑 더 얘기하고 싶어” (I want to talk with you more too).
+- Not interested: “고마운데 난 관심 없어” (Thanks, but I'm not interested).
+- Unsure: “혹시 이거 데이트야?” (Is this a date, by any chance?). Koreans find this cute, not weird.
+
+Practise writing them by hand in our [Korean writing practice sheet maker](/writing-practice/), and check the words that sound rude by accident in [embarrassing Korean words](/posts/embarrassing-korean-words/). Ready for the sweet part? See [how to say “I love you” in Korean](/posts/how-to-say-i-love-you-in-korean/) and our [Korean love words chart](/posts/korean-love-words/).
+
+## FAQ
+
+**What does 라면 먹고 갈래 mean?** Literally “want to eat ramen before you go?”. Since the 2001 film One Fine Spring Day it has also meant “want to come in?”, Korea's “Netflix and chill”. Today it's mostly used as a joke.
+
+**What is a Hongdae boy?** An internet meme, viral around 2025, about men in Seoul's Hongdae nightlife area approaching foreign women with lines like “are you open-minded?”. It's a stereotype from parody videos, not a description of Korean men in general.
+
+**What is a situationship in Korean?** 썸 (sseom). Someone you're in a 썸 with is your 썸남 (guy) or 썸녀 (girl).
+
+**What does 유죄인간 mean?** A “guilty human”: someone so charming they make hearts flutter, often without trying. It's a compliment.
+
+**Is 여미새 / 남미새 a bad word?** Yes. It ends in a swear word. Know what it means, but don't use it about people.
+
+**Can one phrase tell me if a Korean is flirting?** No. Look at the pattern (daytime interest, clear plans, respect for your “no”) and when in doubt, ask.
