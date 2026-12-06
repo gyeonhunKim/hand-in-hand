@@ -902,17 +902,111 @@
       "ko": "눈 바로 아래 볼록한 살. 귀엽고 어려 보인다고 여겨서, 한국 메이크업에서는 밝은 펄과 연한 음영으로 강조해요."
     },
     "from": [
-      "korean-makeup-2026"
+      "korean-makeup-2026",
+      "top5-korean-aegyo-phrases"
     ],
     "level": "beginner",
     "seo": {
       "title": {
-        "en": "Aegyosal Meaning in English: the Under-Eye Puff Koreans Love"
+        "en": "Aegyosal Meaning in English: the Under-Eye Puff Koreans Love",
+        "ko": "애교살 뜻: 눈 밑 애교살, 외국인 친구에게 설명하기"
       },
       "desc": {
-        "en": "What is aegyosal (애교살)? The small puffy line under the eyes that Koreans see as cute and youthful. What it means in English and how K-pop makeup makes it pop."
+        "en": "What is aegyosal (애교살)? The small puffy line under the eyes that Koreans see as cute and youthful. What it means in English and how K-pop makeup makes it pop.",
+        "ko": "애교살은 웃을 때 눈 밑에 도톰하게 생기는 부분이에요. 영어로 뭐라고 하는지, 다크서클과 차이, 애교살 메이크업 3단계, 애교와의 차이를 정리했어요."
       }
-    }
+    },
+    "example": {
+      "ko": "웃을 때 애교살이 예뻐요.",
+      "romanization": "useul ttae aegyosari yeppeoyo.",
+      "en": "Your aegyosal looks lovely when you smile."
+    },
+    "more": [
+      {
+        "h": {
+          "en": "Aegyosal in English",
+          "ko": "애교살은 영어로?"
+        },
+        "p": {
+          "en": "There is no single English word. People say \"under-eye puff\", \"eye smile fold\" or \"under-eye bags\", but bags sounds tired, while aegyosal sounds cute. Literally it is 애교 (aegyo, acting cute) + 살 (sal, flesh): \"cute flesh\". In Japanese it is called namida-bukuro (涙袋), \"tear bag\".",
+          "ko": "딱 맞는 영어 단어는 없어요. \"under-eye puff\", \"eye smile fold\"라고 하거나 \"under-eye bags\"라고도 하는데, bags는 피곤해 보인다는 느낌이고 애교살은 귀엽다는 느낌이에요. 글자 그대로는 애교 + 살이에요. 일본어로는 나미다부쿠로(涙袋, 눈물주머니)라고 해요."
+        }
+      },
+      {
+        "h": {
+          "en": "Aegyosal vs dark circles and eye bags",
+          "ko": "애교살 vs 다크서클, 눈밑 지방"
+        },
+        "p": {
+          "en": "Aegyosal sits right under the lash line and gets bigger when you smile. Dark circles (다크서클) are a shadow below that, and puffy under-eye fat (눈밑 지방) is lower and doesn't change with a smile. That's why Korean makeup brightens aegyosal but covers dark circles.",
+          "ko": "애교살은 속눈썹 바로 아래에 있고 웃으면 더 도톰해져요. 다크서클은 그 아래 그늘이고, 눈밑 지방은 더 아래에 있어서 웃어도 모양이 그대로예요. 그래서 한국 메이크업은 애교살은 밝히고 다크서클은 가려요."
+        }
+      },
+      {
+        "h": {
+          "en": "Aegyosal makeup in 3 steps",
+          "ko": "애교살 메이크업 3단계"
+        },
+        "p": {
+          "en": "1) Pat a light shimmer (champagne or pale pink) on the puffy part. 2) Draw a very thin, soft shadow line just under it with a light brown pencil. 3) Blend with a fingertip until it looks natural. Smile in the mirror to find exactly where it sits.",
+          "ko": "1) 도톰한 부분에 밝은 펄(샴페인, 연핑크)을 톡톡. 2) 그 바로 아래에 연갈색 펜슬로 아주 얇고 연한 음영 라인. 3) 손끝으로 자연스럽게 펴 주기. 거울 보고 웃으면 위치가 정확히 보여요."
+        }
+      },
+      {
+        "h": {
+          "en": "Aegyo vs aegyosal",
+          "ko": "애교 vs 애교살"
+        },
+        "p": {
+          "en": "Aegyo (애교) is acting cute: a baby voice and cute gestures. Aegyosal is the under-eye fold. They share a word because the fold makes a smile look cute.",
+          "ko": "애교는 귀엽게 구는 것, 애교살은 눈 밑 볼록한 부분이에요. 웃는 얼굴을 귀여워 보이게 해서 같은 단어를 써요."
+        }
+      }
+    ],
+    "examples": [
+      {
+        "ko": "애교살 메이크업 하는 법 알려 줘.",
+        "romanization": "aegyosal meikeueop haneun beop allyeo jwo.",
+        "en": "Show me how to do aegyosal makeup."
+      },
+      {
+        "ko": "애교살 펜슬 어디서 사요?",
+        "romanization": "aegyosal penseul eodiseo sayo?",
+        "en": "Where can I buy an aegyosal pencil?"
+      }
+    ],
+    "faq": [
+      {
+        "q": {
+          "en": "What does aegyosal mean?",
+          "ko": "애교살은 무슨 뜻이에요?"
+        },
+        "a": {
+          "en": "Aegyosal (애교살) is the small puffy fold right under the lower lashes that shows when you smile. In Korea it looks cute and youthful.",
+          "ko": "웃을 때 아래 속눈썹 바로 밑에 도톰하게 생기는 부분이에요. 귀엽고 어려 보인다고 여겨요."
+        }
+      },
+      {
+        "q": {
+          "en": "Is aegyosal the same as eye bags?",
+          "ko": "애교살이랑 눈밑 지방은 같아요?"
+        },
+        "a": {
+          "en": "No. Aegyosal is right under the lashes and grows when you smile; eye bags sit lower and look tired.",
+          "ko": "아니요. 애교살은 속눈썹 바로 밑이고 웃으면 커져요. 눈밑 지방은 더 아래에 있고 피곤해 보여요."
+        }
+      },
+      {
+        "q": {
+          "en": "How do you pronounce aegyosal?",
+          "ko": "애교살 발음은?"
+        },
+        "a": {
+          "en": "Ae-gyo-sal, three syllables: \"eh-gyo-sal\".",
+          "ko": "애-교-살, 세 음절이에요."
+        }
+      }
+    ]
   },
   {
     "id": "mulgwang",
