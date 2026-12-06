@@ -1,6 +1,9 @@
 {
  "_note": "Reader-facing site updates (newest first). Shown in the footer (latest one) and on /updates/. en + ko required; other languages optional (fall back to en). link = path without language prefix.",
  "items": [
+  {"date": "2026-12-06", "link": "posts/who-are-katseye/",
+   "en": "New: Who are KATSEYE? Members and birthdays (happy birthday, Yoonchae!), the Grammy nominations, and their first Seoul concert on 4 Feb 2027. Plus: Who are ILLIT?",
+   "ko": "새 글: 캣츠아이는 누구? 멤버 생일(윤채 생일 축하!), 그래미 후보, 2027년 2월 4일 첫 서울 공연. 그리고 아일릿 그룹 소개도."},
   {"date": "2026-12-06", "link": "posts/aaa-2026-kaohsiung-kim-seon-ho-go-youn-jung/",
    "en": "New: AAA 2026 in Kaohsiung, day 1. Kim Seon-ho and Go Youn-jung take the acting grand prizes; ATEEZ, RIIZE and ITZY win in music.",
    "ko": "새 글: AAA 2026 가오슝 첫날. 김선호·고윤정 연기 대상, 에이티즈·라이즈·있지 가요 대상."},

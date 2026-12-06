@@ -50,3 +50,5 @@ sources:
 3. 콘서트 전: [K-pop 콘서트 매너와 응원법](/ko/posts/kpop-concert-etiquette-fanchant/)
 
 더 보기: [에스파 닝닝](/ko/posts/who-is-aespa-ningning/) · [엔하이픈 니키](/ko/posts/who-is-enhypen-ni-ki/)
+
+그룹 전체 소개: [아일릿은 누구? 멤버, 생일, 입문곡](/ko/posts/who-are-illit/)

@@ -54,3 +54,5 @@ Wonhee is from **Busan**, Korea's second city by the sea. If you're a fan headin
 3. Concert-bound? [K-pop concert etiquette & fanchants](/posts/kpop-concert-etiquette-fanchant/)
 
 More: [aespa's Ningning](/posts/who-is-aespa-ningning/) · [ENHYPEN's Ni-ki](/posts/who-is-enhypen-ni-ki/)
+
+The whole group: [Who are ILLIT? Members, birthdays and songs](/posts/who-are-illit/).
