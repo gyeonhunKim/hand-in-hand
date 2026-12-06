@@ -172,7 +172,7 @@ def render(name, slides):
         big = k == 0; last = k == n - 1
         words, lh = build_text(s['t'], big)
         nlines = words[-1][2] + 1; block = lh * nlines
-        top = int(H * (0.40 if big else 0.44 if last else 0.56)) - block // 2
+        top = int(H * (0.40 if big else 0.44 if last else 0.56)) - block // 2 + (180 if big and s.get('st') else 0)
         num = pill(str(s['n']), F('Black', 60), PINK, 'white') if 'n' in s else None
         cta = pill(s.get('cta', 'Full guide · link in bio'), F('Black', 46), ACCENT, (20, 20, 20)) if last else None
         url = pill('kchingu.net', F('Bold', 40), (255, 255, 255, 235), (20, 20, 20)) if last and 'kchingu.net' not in s.get('cta', '') else None
@@ -180,6 +180,9 @@ def render(name, slides):
         credit = s.get('credit', '')
         mas = mascot(s.get('mascot', MASCOTS[zlib.crc32(name.encode()) % 4])) if last and s.get('mascot', 1) else None
         st = sticker(s['st']) if s.get('st') else None
+        if st:  # keep it below the logo row
+            avail = top - 60 - (110 if 'n' in s else 0) - 230
+            if st.height > avail: st = st.resize((max(1, int(st.width * avail / st.height)), max(1, avail)), Image.LANCZOS)
         stl = pill('AI illustration', F('Bold', 24), (0, 0, 0, 150), (255, 255, 255))
         mlabel = pill('AI illustration', F('Bold', 24), (0, 0, 0, 150), (255, 255, 255)) if mas else None
         fx, fy = s.get('focus', (0.5, 0.5)); z0, z1 = s.get('zoom', (1.04, 1.16) if k % 2 == 0 else (1.16, 1.04))
@@ -248,7 +251,7 @@ V = {
   dict(bg='art-hearts', t='How is Christmas [where you live?] Tell us in the comments'),
  ],
  'w50-bts-members': [
-  dict(bg='art-lightstick-ocean', t='New to [BTS?] Meet the 7 members'),
+  dict(bg='art-lightstick-ocean', st='lightstick', t='New to [BTS?] Meet the 7 members'),
   dict(bg='art-music-stage', n=1, t='[RM]: the leader, with an art show at SFMOMA'),
   dict(bg='art-confetti-stage', n=2, t='[Jin] · [SUGA] (Agust D) · [j-hope]'),
   dict(bg='art-lightstick-ocean', n=3, focus=(0.3, 0.5), t='[Jimin] · [V] · [Jung Kook]'),
@@ -270,7 +273,7 @@ V = {
   dict(bg='art-hearts', focus=(0.3, 0.5), st='hangeul', t='More dating slang + a [10-question quiz]'),
  ],
  'w50-blackpink-places': [
-  dict(bg='art-lightstick-ocean', focus=(0.7, 0.5), t='BLINKs: save this before your [Korea] trip'),
+  dict(bg='art-lightstick-ocean', focus=(0.7, 0.5), st='lightstick', t='BLINKs: save this before your [Korea] trip'),
   dict(bg='art-seoul-rooftop-night', n=1, t='[YG building] in Hapjeong (from outside)'),
   dict(bg='art-hearts', n=2, t='[BLACKPINK House] filming spots'),
   dict(bg='art-photocards', n=3, t='The museum that celebrated [DEADLINE]'),
@@ -291,7 +294,7 @@ V = {
   dict(bg='art-seoul-rooftop-night', t='Seoul Christmas spots + [dates]'),
  ],
  'w50-bts-mv-locations': [
-  dict(bg='art-lightstick-ocean', t='Stand where [BTS] filmed these music videos'),
+  dict(bg='art-lightstick-ocean', st='lightstick', t='Stand where [BTS] filmed these music videos'),
   dict(bg='art-subway-map', n=1, t='[Spring Day]: Iryeong Station. Trains run again since 2025'),
   dict(bg='art-film-reel', n=2, t='[Save Me]: Saemangeum, Buan'),
   dict(bg='art-tickets-blue', n=3, t='[Young Forever]: Mosan Airfield, Jecheon'),
