@@ -96,6 +96,6 @@ Yes, from 12 December 2023 to 11 June 2025.
 | 보라해 💜 | borahae | I purple you |
 | 우리 망개떡 최고! | uri manggaetteok choego! | Our rice cake is the best! |
 
-More BTS: [Who are BTS](/posts/who-are-bts/) · [Jin](/posts/who-is-bts-jin/) · [V](/posts/who-is-bts-v/) · [Jung Kook](/posts/who-is-bts-jungkook/) · [BTS places in Korea](/posts/bts-places-in-korea-army-guide/)
+More BTS: [Who are BTS](/posts/who-are-bts/) · [RM](/posts/who-is-bts-rm/) · [Jin](/posts/who-is-bts-jin/) · [V](/posts/who-is-bts-v/) · [Jung Kook](/posts/who-is-bts-jungkook/) · [BTS places in Korea](/posts/bts-places-in-korea-army-guide/)
 
 *Facts from official announcements and major outlets (see sources).*

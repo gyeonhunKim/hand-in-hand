@@ -64,6 +64,7 @@ Whoever picks up lane A next: start here. Owner talks in Korean, wants short ans
 - 2026-12-06 (A): new post who-is-bts-jin (en, ko): 2 CC photos (cc-bts-jin-2019 Dispatch CC BY 3.0, cc-bts-jin-2025-mc Marie Claire Korea CC BY 4.0), timeline, songs, FAQ; birthday 4 Dec (thanked fans on Weverse during ARIRANG tour); no 2026 birthday cafés listed (none confirmed). Linked from who-are-bts table, Jimin/V/Jung Kook posts. Still missing: RM, SUGA, j-hope posts.
 - 2026-12-06 (A): Japanese search tweaks (owner's Search Console: 指ハート, ドギョンス ハングル, 日本語 愛嬌 フレーズ, goblin sea): ja titles for who-is-exo-do (+ Hangul table 도경수/디오), top5-korean-aegyo-phrases (+ JA nuance table), korean-finger-heart-and-gestures (+ how-to steps); goblin-filming-locations en/ja title+description now say red-scarf beach / sea at Jumunjin.
 - 12-06 (A): korean-dating-slang-2026 (7 langs + faqs.json): 고양이 보러 갈래 now leads as the current line; 라면 먹고 갈래 framed as the 2001 classic used until ~2020 (owner feedback).
+- 12-06 (A): New who-is-bts-rm (en+ko; 1 CC photo, add cc-bts-rm-2025 Milan MC Korea CC BY 4.0 when Commons stops 429); links from who-are-bts, Jin, Jimin. Next: SUGA, j-hope.
 - **Next ideas (not started):**
   - Add a "follow this idol in Korea" box to profiles, linking to `/idol-trips/` and venues.
   - Next profiles: Jimin, Han, Haechan, An Yujin, Mingyu (verify birthdays, sources, lawsuit-safe).

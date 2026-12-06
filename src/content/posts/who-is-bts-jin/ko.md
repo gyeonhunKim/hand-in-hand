@@ -79,4 +79,4 @@ sources:
 
 외국인 친구에게 알려 줄 한마디: **“진, 생일 축하해요!”** 생일 카페는 위치가 확인된 것만 소개해요: [K-팝 생일 카페 가이드](/ko/posts/kpop-birthday-cafe-guide/)
 
-더 보기: [방탄소년단 입문](/ko/posts/who-are-bts/) · [지민](/ko/posts/who-is-bts-jimin/) · [뷔](/ko/posts/who-is-bts-v/) · [정국](/ko/posts/who-is-bts-jungkook/) · [BTS 뮤비 촬영지](/ko/posts/bts-mv-filming-locations-korea/)
+더 보기: [방탄소년단 입문](/ko/posts/who-are-bts/) · [RM](/ko/posts/who-is-bts-rm/) · [지민](/ko/posts/who-is-bts-jimin/) · [뷔](/ko/posts/who-is-bts-v/) · [정국](/ko/posts/who-is-bts-jungkook/) · [BTS 뮤비 촬영지](/ko/posts/bts-mv-filming-locations-korea/)
