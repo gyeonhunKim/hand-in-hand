@@ -11,7 +11,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 FD = ROOT / 'node_modules/pretendard/dist/public/static/alternative'
 F = lambda w, s: ImageFont.truetype(str(FD / f'Pretendard-{w}.ttf'), s)
-W, H, FPS, SLIDE, LAST, FADE = 1080, 1920, 30, 2.6, 3.2, 0.3
+W, H, FPS, SLIDE, LAST, FADE = 1080, 1920, 30, 2.1, 3.0, 0.2
 OUT = ROOT / 'public/promo-videos'; OUT.mkdir(parents=True, exist_ok=True)
 META = json.loads((ROOT / 'src/data/kto-credits.json').read_text())
 KTO = lambda n: f'Photo: Korea Tourism Organization / {META[n]["by"]} (KOGL Type 1)'
@@ -58,24 +58,26 @@ def text_lines(tokens, font, maxw, d):
     if cur: lines.append(cur)
     return lines
 
-def line_img(line, font):
-    d = ImageDraw.Draw(Image.new('L', (1, 1)))
-    sp = d.textlength(' ', font=font); words = [(w, hl, d.textlength(w, font=font), g and j > 0) for j, (w, hl, g) in enumerate(line)]
-    tw = int(sum(x for _, _, x, _ in words) + sum(0 if g else sp for _, _, _, g in words[1:])); th = int(font.size * 1.3); pad = 30
-    im = Image.new('RGBA', (tw + pad * 2, th + pad * 2), (0, 0, 0, 0))
-    sh = Image.new('RGBA', im.size, (0, 0, 0, 0)); sd = ImageDraw.Draw(sh); d = ImageDraw.Draw(im)
-    x = pad
-    for j, (w, hl, ww, g) in enumerate(words):
-        if j and not g: x += sp
-        sd.text((x + 4, pad + 6), w, font=font, fill=(0, 0, 0, 220))
-        d.text((x, pad), w, font=font, fill=ACCENT if hl else (255, 255, 255), stroke_width=3, stroke_fill=(0, 0, 0, 140))
-        x += ww
+def word_img(w, hl, font):
+    d = ImageDraw.Draw(Image.new('L', (1, 1))); ww = int(d.textlength(w, font=font)); th = int(font.size * 1.3); pad = 30
+    im = Image.new('RGBA', (ww + pad * 2, th + pad * 2), (0, 0, 0, 0)); sh = im.copy()
+    ImageDraw.Draw(sh).text((pad + 4, pad + 6), w, font=font, fill=(0, 0, 0, 220))
+    ImageDraw.Draw(im).text((pad, pad), w, font=font, fill=ACCENT if hl else (255, 255, 255), stroke_width=3, stroke_fill=(0, 0, 0, 140))
     return Image.alpha_composite(sh.filter(ImageFilter.GaussianBlur(8)), im)
 
 def build_text(text, big):
+    """Lay out words; returns [(img, x, line_index)] with x as the word's left edge (centred lines), and the line height."""
     font = F('Black', 100 if big else 82)
-    d = ImageDraw.Draw(Image.new('L', (1, 1)))
-    return [line_img(l, font) for l in text_lines(parse(text), font, W - SAFE_L - SAFE_R, d)]
+    d = ImageDraw.Draw(Image.new('L', (1, 1))); sp = d.textlength(' ', font=font)
+    out = []
+    for li, line in enumerate(text_lines(parse(text), font, W - SAFE_L - SAFE_R, d)):
+        widths = [d.textlength(w, font=font) for w, _, _ in line]
+        total = sum(widths) + sum(0 if g else sp for (_, _, g) in line[1:])
+        x = CX - total / 2
+        for j, ((w, hl, g), ww) in enumerate(zip(line, widths)):
+            if j and not g: x += sp
+            out.append((word_img(w, hl, font), int(x) - 30, li)); x += ww
+    return out, int(font.size * 1.3)
 
 def pill(text, font, fill, fg):
     d = ImageDraw.Draw(Image.new('L', (1, 1))); tw = d.textlength(text, font=font)
@@ -133,9 +135,20 @@ def bgm(path, seconds, seed):
     with wave.open(str(path), 'wb') as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes(out.tobytes())
 
+def load_bg(b):
+    """A photo/illustration (public/photos/<b>.webp) or a video clip (public/promo-clips/<b>.mp4, cropped to 9:16)."""
+    if b.endswith('.mp4'):
+        raw = subprocess.run(['ffmpeg', '-loglevel', 'error', '-i', str(ROOT / 'public/promo-clips' / b), '-vf',
+                              f'scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS}', '-t', '6',
+                              '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], capture_output=True, check=True).stdout
+        n = len(raw) // (W * H * 3)
+        return [Image.frombuffer('RGB', (W, H), raw[i * W * H * 3:(i + 1) * W * H * 3]) for i in range(n)]
+    im = Image.open(ROOT / f'public/photos/{b}.webp').convert('RGB')
+    return im.filter(ImageFilter.GaussianBlur(2)) if b.startswith('art-') else im
+
 def render(name, slides):
     path = OUT / f'{name}.mp4'
-    durs = [SLIDE] * (len(slides) - 1) + [LAST]
+    durs = [s.get('d', SLIDE) for s in slides[:-1]] + [slides[-1].get('d', LAST)]
     music = ROOT / f'social/{name}-bgm.wav'; music.parent.mkdir(exist_ok=True)
     bgm(music, sum(durs), zlib.crc32(name.encode()))
     cmd = ['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
@@ -143,37 +156,48 @@ def render(name, slides):
            '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', str(path)]
     p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     prev = None; n = len(slides)
-    imgs = {s['bg']: Image.open(ROOT / f'public/photos/{s["bg"]}.webp').convert('RGB') for s in slides}
-    imgs = {b: (im.filter(ImageFilter.GaussianBlur(2)) if b.startswith('art-') else im) for b, im in imgs.items()}
-    black = Image.new('RGB', (W, H))
+    bgs = {s['bg']: load_bg(s['bg']) for s in slides}
+    black = Image.new('RGB', (W, H)); ai_font = F('Bold', 28)
     for k, s in enumerate(slides):
         big = k == 0; last = k == n - 1
-        lines = build_text(s['t'], big)
-        lh = lines[0].height - 40; block = lh * len(lines)
+        words, lh = build_text(s['t'], big)
+        nlines = words[-1][2] + 1; block = lh * nlines
         top = int(H * (0.40 if big else 0.56)) - block // 2
         num = pill(str(s['n']), F('Black', 60), PINK, 'white') if 'n' in s else None
         cta = pill('Full guide · link in bio', F('Black', 46), ACCENT, (20, 20, 20)) if last else None
         url = pill('kchingu.net', F('Bold', 40), (255, 255, 255, 235), (20, 20, 20)) if last else None
+        ai = pill('AI illustration', ai_font, (0, 0, 0, 150), (255, 255, 255)) if s.get('ai') else None
         credit = s.get('credit', '')
         fx, fy = s.get('focus', (0.5, 0.5)); z0, z1 = s.get('zoom', (1.04, 1.16) if k % 2 == 0 else (1.16, 1.04))
-        nfr = int(durs[k] * FPS); nf = int(FADE * FPS)
+        nfr = int(durs[k] * FPS); nf = int(FADE * FPS); bg = bgs[s['bg']]
         for i in range(nfr):
             t = i / FPS; pr = i / (nfr - 1)
-            fr = Image.composite(black, cover(imgs[s['bg']], z0 + (z1 - z0) * pr, fx, fy), shade()).convert('RGBA')
+            punch = 0.07 * (1 - ease(t / 0.35)) if k else 0  # quick zoom-in punch on each cut
+            if isinstance(bg, list):
+                frame = bg[min(i, len(bg) - 1)]
+                if punch: frame = cover(frame, 1 + punch, 0.5, 0.5)
+            else:
+                frame = cover(bg, z0 + (z1 - z0) * pr + punch, fx, fy)
+            fr = Image.composite(black, frame, shade()).convert('RGBA')
             chrome(fr, k, n, pr)
+            if ai: fr.alpha_composite(ai, (W - ai.width - 50, 112))
             if credit:
                 ImageDraw.Draw(fr).text((W // 2, H - 60), credit, font=F('Bold', 30 if len(credit) < 50 else 26), fill=(235, 235, 235), anchor='mm')
-            y = top
             if num:
-                a = ease((t - 0.05) / 0.3); sc = 0.6 + 0.4 * a
+                a = 1 if big else ease((t - 0.02) / 0.22); sc = 0.6 + 0.4 * a
                 nm = fade_alpha(num.resize((max(1, int(num.width * sc)), max(1, int(num.height * sc)))), a)
-                fr.alpha_composite(nm, (CX - nm.width // 2, y - 130 + (num.height - nm.height) // 2))
-            for j, li in enumerate(lines):
-                a = ease((t - 0.12 - j * 0.09) / 0.35)
-                if a > 0: fr.alpha_composite(fade_alpha(li, a), (CX - li.width // 2, int(y - 20 + 50 * (1 - a))))
-                y += lh
+                fr.alpha_composite(nm, (CX - nm.width // 2, top - 130 + (num.height - nm.height) // 2))
+            for j, (wi, x, li) in enumerate(words):
+                # word-by-word pop; the first slide shows its text from frame 0 so the thumbnail has the hook
+                a = 1 if big and i == 0 else ease((t - 0.06 - j * 0.055) / 0.22)
+                if a <= 0: continue
+                sc = 0.75 + 0.25 * a
+                w2 = wi if sc >= 0.999 else wi.resize((max(1, int(wi.width * sc)), max(1, int(wi.height * sc))))
+                fr.alpha_composite(fade_alpha(w2, a) if a < 1 else w2,
+                                   (x + (wi.width - w2.width) // 2, top + li * lh - 20 + (wi.height - w2.height) // 2 + int(30 * (1 - a))))
             if cta:
-                a = ease((t - 0.5) / 0.4)
+                y = top + block
+                a = ease((t - 0.4) / 0.35)
                 if a > 0:
                     b = 1 + 0.04 * np.sin(t * 6)
                     c2 = fade_alpha(cta.resize((int(cta.width * b), int(cta.height * b))), a)
@@ -199,7 +223,7 @@ V = {
   dict(bg='art-hearts', t='How is Christmas [where you live?] Tell us in the comments'),
  ],
  'w50-bts-members': [
-  dict(bg='art-lightstick-ocean', t='New to [BTS?] Start here'),
+  dict(bg='art-lightstick-ocean', t='New to [BTS?] Meet the 7 members'),
   dict(bg='art-music-stage', n=1, t='[RM]: the leader, with an art show at SFMOMA'),
   dict(bg='art-confetti-stage', n=2, t='[Jin] · [SUGA] (Agust D) · [j-hope]'),
   dict(bg='art-lightstick-ocean', n=3, focus=(0.3, 0.5), t='[Jimin] · [V] · [Jung Kook]'),
@@ -214,35 +238,35 @@ V = {
   dict(bg='art-han-river-night', t='+ a [jjimjilbang] and [Myeongdong]. Map and tips:'),
  ],
  'w50-korean-flirting': [
-  dict(bg='art-speech-bubbles', t='How Koreans [flirt]: then vs now'),
+  dict(bg='art-speech-bubbles', t="Koreans don't say ramen anymore. They say [cat]"),
   dict(bg='art-korean-table', n=2001, t='[라면 먹고 갈래?] "Want some ramen before you go?"'),
   dict(bg='art-hearts', n='Now', t='[우리 집 고양이 보러 갈래?] "Want to come see my cat?"'),
   dict(bg='art-speech-bubbles', focus=(0.7, 0.5), t='Plot twist: [there is no cat]'),
   dict(bg='art-hearts', focus=(0.3, 0.5), t='More dating slang + a [10-question quiz]'),
  ],
  'w50-blackpink-places': [
-  dict(bg='art-lightstick-ocean', focus=(0.7, 0.5), t='[BLACKPINK] places in Korea for BLINKs'),
+  dict(bg='art-lightstick-ocean', focus=(0.7, 0.5), t='BLINKs: save this before your [Korea] trip'),
   dict(bg='art-seoul-rooftop-night', n=1, t='[YG building] in Hapjeong (from outside)'),
   dict(bg='art-hearts', n=2, t='[BLACKPINK House] filming spots'),
   dict(bg='art-photocards', n=3, t='The museum that celebrated [DEADLINE]'),
   dict(bg='art-confetti-stage', t='Addresses + [what is still open]'),
  ],
  'w50-golden-korean': [
-  dict(bg='art-music-stage', t='The Korean line in [Golden], explained'),
+  dict(bg='art-music-stage', t='What does the Korean line in [Golden] mean?'),
   dict(bg='art-lightstick-ocean', n=1, t='[영원히] (yeong-won-hi) = forever'),
   dict(bg='art-confetti-stage', n=2, t="[깨질 수 없는] = that can't be broken"),
   dict(bg='art-music-stage', n=3, focus=(0.3, 0.5), t='[영원히 깨질 수 없는] = that can never be broken'),
   dict(bg='art-speech-bubbles', t='[10 more words] from the film + a quiz'),
  ],
  'w50-christmas-seoul': [
-  dict(RIVER, t='What Koreans [actually do] on Christmas'),
+  dict(RIVER, t='In Korea, Christmas is [not] a family day'),
   dict(bg='art-hearts', n=1, t="It's a [couples'] day: date night"),
   dict(bg='art-korean-table', n=2, t='[Christmas cake] from the bakery'),
   dict(RIVER, n=3, zoom=(1.15, 1.3), t='[City lights] and night walks'),
   dict(bg='art-seoul-rooftop-night', t='Seoul Christmas spots + [dates]'),
  ],
  'w50-bts-mv-locations': [
-  dict(bg='art-lightstick-ocean', t='[BTS] music video places you can actually visit'),
+  dict(bg='art-lightstick-ocean', t='Stand where [BTS] filmed these music videos'),
   dict(bg='art-subway-map', n=1, t='[Spring Day]: Iryeong Station. Trains run again since 2025'),
   dict(bg='art-film-reel', n=2, t='[Save Me]: Saemangeum, Buan'),
   dict(bg='art-tickets-blue', n=3, t='[Young Forever]: Mosan Airfield, Jecheon'),
