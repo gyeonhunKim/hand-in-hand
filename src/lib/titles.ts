@@ -15,8 +15,9 @@ export async function getTitles(lang: Lang) {
   return all.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
 }
 
+/** Only titles with a checked availability file have one; look up quietly (getEntry warns on misses). */
 export async function getAvailability(slug: string) {
-  return (await getEntry('availability', slug))?.data;
+  return (await getCollection('availability')).find((e) => e.id === slug)?.data;
 }
 
 /** True when the same title exists (and is published) in the other language. */
