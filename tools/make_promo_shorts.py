@@ -151,6 +151,11 @@ def mascot(name):
     m = Image.open(ROOT / f'public/stickers/mascot/{name}.webp').convert('RGBA')
     h = 500; return m.resize((int(m.width * h / m.height), h), Image.LANCZOS)
 
+def sticker(n):
+    """Owner's AI-made item stickers (public/stickers/kc/<n>.webp), shown above the caption with an AI label."""
+    m = Image.open(ROOT / f'public/stickers/kc/{n}.webp').convert('RGBA')
+    sc = min(600 / m.width, 520 / m.height); return m.resize((int(m.width * sc), int(m.height * sc)), Image.LANCZOS)
+
 def render(name, slides):
     path = OUT / f'{name}.mp4'
     durs = [s.get('d', SLIDE) for s in slides[:-1]] + [slides[-1].get('d', LAST)]
@@ -174,6 +179,8 @@ def render(name, slides):
         ai = pill('AI illustration', ai_font, (0, 0, 0, 150), (255, 255, 255)) if s.get('ai') else None
         credit = s.get('credit', '')
         mas = mascot(s.get('mascot', MASCOTS[zlib.crc32(name.encode()) % 4])) if last and s.get('mascot', 1) else None
+        st = sticker(s['st']) if s.get('st') else None
+        stl = pill('AI illustration', F('Bold', 24), (0, 0, 0, 150), (255, 255, 255))
         mlabel = pill('AI illustration', F('Bold', 24), (0, 0, 0, 150), (255, 255, 255)) if mas else None
         fx, fy = s.get('focus', (0.5, 0.5)); z0, z1 = s.get('zoom', (1.04, 1.16) if k % 2 == 0 else (1.16, 1.04))
         nfr = int(durs[k] * FPS); nf = int(FADE * FPS); bg = bgs[s['bg']]
@@ -210,6 +217,12 @@ def render(name, slides):
                     c2 = fade_alpha(cta.resize((int(cta.width * b), int(cta.height * b))), a)
                     fr.alpha_composite(c2, (CX - c2.width // 2, y + 60))
                     if url: fr.alpha_composite(fade_alpha(url, a), (CX - url.width // 2, y + 60 + cta.height + 30))
+            if st:
+                a = ease((t - 0.05) / 0.3); sc = 0.7 + 0.3 * a; fl = int(10 * np.sin(t * 3))
+                s2 = fade_alpha(st.resize((max(1, int(st.width * sc)), max(1, int(st.height * sc)))), a)
+                sy = top - 60 - st.height - (110 if num else 0)
+                fr.alpha_composite(s2, (CX - s2.width // 2, sy + (st.height - s2.height) // 2 + fl))
+                if a > 0.6 and not mas: fr.alpha_composite(stl, (W - stl.width - 50, 112))
             if mas:
                 a = ease((t - 0.25) / 0.45); bob = int(8 * np.sin(t * 5))
                 mx = W - SAFE_R - mas.width + 60; my = H - mas.height - 30 + int(260 * (1 - a)) + bob
@@ -239,7 +252,7 @@ V = {
   dict(bg='art-music-stage', n=1, t='[RM]: the leader, with an art show at SFMOMA'),
   dict(bg='art-confetti-stage', n=2, t='[Jin] · [SUGA] (Agust D) · [j-hope]'),
   dict(bg='art-lightstick-ocean', n=3, focus=(0.3, 0.5), t='[Jimin] · [V] · [Jung Kook]'),
-  dict(bg='art-photocards', t='Birthdays, solo songs and [where to start]'),
+  dict(bg='art-photocards', st='photocards', t='Birthdays, solo songs and [where to start]'),
  ],
  'w50-kpop-demon-hunters-seoul': [
   dict(TOWER, t='[KPop Demon Hunters] places you can visit in Seoul'),
@@ -247,14 +260,14 @@ V = {
   dict(TOWER, n=2, zoom=(1.1, 1.25), t='[N Seoul Tower] (the stadium is fictional!)'),
   dict(bg='kto-bukchon-roofs', credit=KTO('bukchon-roofs'), n=3, t='[Bukchon] hanok village'),
   dict(bg='art-photocards', n=4, t='National Museum: the [MU:DS] shop'),
-  dict(bg='art-han-river-night', t='+ a [jjimjilbang] and [Myeongdong]. Map and tips:'),
+  dict(bg='art-han-river-night', st='street-food', t='+ a [jjimjilbang] and [Myeongdong]. Map and tips:'),
  ],
  'w50-korean-flirting': [
   dict(bg='art-speech-bubbles', t="Koreans don't say ramen anymore. They say [cat]"),
   dict(bg='art-korean-table', n=2001, t='[라면 먹고 갈래?] "Want some ramen before you go?"'),
   dict(bg='art-hearts', n='Now', t='[우리 집 고양이 보러 갈래?] "Want to come see my cat?"'),
   dict(bg='art-speech-bubbles', focus=(0.7, 0.5), t='Plot twist: [there is no cat]'),
-  dict(bg='art-hearts', focus=(0.3, 0.5), t='More dating slang + a [10-question quiz]'),
+  dict(bg='art-hearts', focus=(0.3, 0.5), st='hangeul', t='More dating slang + a [10-question quiz]'),
  ],
  'w50-blackpink-places': [
   dict(bg='art-lightstick-ocean', focus=(0.7, 0.5), t='BLINKs: save this before your [Korea] trip'),
@@ -268,7 +281,7 @@ V = {
   dict(bg='art-lightstick-ocean', n=1, t='[영원히] (yeong-won-hi) = forever'),
   dict(bg='art-confetti-stage', n=2, t="[깨질 수 없는] = that can't be broken"),
   dict(bg='art-music-stage', n=3, focus=(0.3, 0.5), t='[영원히 깨질 수 없는] = that can never be broken'),
-  dict(bg='art-speech-bubbles', t='[10 more words] from the film + a quiz'),
+  dict(bg='art-speech-bubbles', st='hangeul', t='[10 more words] from the film + a quiz'),
  ],
  'w50-christmas-seoul': [
   dict(RIVER, t='In Korea, Christmas is [not] a family day'),
