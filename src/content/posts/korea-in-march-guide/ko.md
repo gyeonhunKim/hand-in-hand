@@ -2,11 +2,13 @@
 title: "2027년 3월 한국 여행: 날씨, 옷차림, 매화·산수유·첫 벚꽃, 봄꽃 축제"
 description: "3월에 한국에 간다면? 날씨와 옷차림, 남쪽의 매화·산수유 축제, 제주·부산·진해의 첫 벚꽃, 미세먼지, 화이트데이, 삼일절 연휴, 어디로 가면 좋은지 정리했어요."
 category: travel
-sticker: flag
+sticker: tiger
 thumb: "3월 한국 · 봄꽃"
-pubDate: 2026-12-06T06:00:00Z
+pubDate: 2026-12-04T08:10:00Z
+updatedDate: 2026-12-06T00:00:00Z
 image: /photos/kto-hanbok-spring.webp
 sources:
+  - { title: "에어코리아 (대기질 공식)", url: "https://www.airkorea.or.kr/" }
   - { title: "기상청 보도자료: 2026년 서울 벚꽃 3월 29일 개화", url: "https://www.weather.go.kr/kma/flexer/html/press/2026/03/29/ATC202603291603412_b86c30ac-d966-46d4-94a2-02c312fb8a7f.hwp.files/Sections1.html" }
   - { title: "머니투데이: 광양매화축제 2026년 3월 13–22일", url: "https://www.mt.co.kr/policy/2026/03/05/2026030309067884462" }
   - { title: "주간경향: 구례산수유꽃축제 (2026년 3월)", url: "https://weekly.khan.co.kr/article/202603240600001" }
@@ -31,7 +33,7 @@ sources:
 - **얇은 패딩**이나 **트렌치코트 + 따뜻한 이너**. 3월 초 서울은 겨울 코트가 필요할 때도 있어요
 - **목도리**: 아침저녁이 추워요
 - **편한 신발**: 꽃 축제는 언덕길을 많이 걸어요
-- 미세먼지 대비 **마스크**(KF94는 편의점·약국 어디서나 팔아요)
+- 미세먼지 대비 **마스크**(KF94는 편의점·약국 어디서나 팔아요). 대기질은 [에어코리아](https://www.airkorea.or.kr/)에서 확인
 
 ## 2027년 3월 공휴일·기념일
 
@@ -60,8 +62,8 @@ sources:
 ## 3월에 할 것
 
 - **마지막 스키:** 강원도 스키 시즌은 3월 초에 끝나요. [서울 근교 스키장](/ko/posts/ski-resorts-near-seoul/)
-- **이른 봄 제주:** 유채꽃, 녹차밭, 4월보다 한산해요. [제주 여행 가이드](/ko/posts/jeju-travel-guide/)
-- **붐비기 전 부산:** 바다, 시장, 첫 벚꽃. [부산 여행 가이드](/ko/posts/busan-travel-guide/)
+- **이른 봄 제주:** 유채꽃, 녹차밭, 4월보다 한산해요. [제주 여행 가이드](/ko/posts/jeju-travel-guide/) · [제주 숙소](/ko/posts/where-to-stay-in-jeju/)
+- **붐비기 전 부산:** 바다, 시장, 첫 벚꽃. [부산 여행 가이드](/ko/posts/busan-travel-guide/) · [부산 숙소](/ko/posts/where-to-stay-in-busan/)
 - **한복 입고 고궁:** 걷기 좋은 날씨가 시작돼요. [서울 고궁 가이드](/ko/posts/seoul-palaces-guide/) · [한복 가이드](/ko/posts/hanbok-guide/)
 - **미세먼지 플랜 B:** 뿌연 날엔 실내로: 박물관, 코엑스, 카페, 찜질방. [비 오는(먼지 낀) 날 서울](/ko/posts/rainy-day-seoul/)
 

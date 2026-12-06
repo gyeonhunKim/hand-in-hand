@@ -4,9 +4,11 @@ description: "Visiting Korea in February? A Korean's guide: how cold it is, what
 category: travel
 sticker: tiger
 thumb: "2월 한국 · 설날"
-pubDate: 2026-12-06T06:00:00Z
-image: /photos/kto-seongsan.webp
+pubDate: 2026-12-04T08:00:00Z
+updatedDate: 2026-12-06T00:00:00Z
+image: /photos/kto-changdeokgung-snow.webp
 sources:
+  - { title: "KB Think: 2027 calendar and public holidays (Korean)", url: "https://kbthink.com/life/daily/2027-calendar-holidays.html" }
   - { title: "Korea Astronomy and Space Science Institute: 2027 lunar calendar (Seollal 7 Feb)", url: "https://astro.kasi.re.kr/kor/life/post/calendarData?search_year=2027" }
   - { title: "Dallyeok: Jeongwol Daeboreum 2027 (21 Feb, not a public holiday)", url: "https://dallyeok.com/holiday/daeboreum/2027/" }
   - { title: "Twig24: 33rd Taebaeksan Snow Festival opens 31 January 2026", url: "https://www.twig24.com/news/2026/01/29/20260129500130" }
@@ -37,9 +39,9 @@ Check the forecast before you go: [Korea Meteorological Administration](https://
 
 **Seollal (설날)**, the Lunar New Year, is Korea's biggest holiday. In 2027 it falls on **Sunday 7 February**, and the holiday runs **Saturday 6 to Tuesday 9 February** (the 9th is a substitute holiday).
 
-- **Trains and buses sell out** weeks ahead: millions of Koreans travel to their hometowns. Book KTX tickets as early as you can, or avoid long trips on 5–6 and 8–9 February.
+- **Trains and buses sell out** weeks ahead: millions of Koreans travel to their hometowns. Book KTX tickets as early as you can, or avoid long trips on 5–6 and 8–9 February. [How to book KTX as a foreigner](/posts/how-to-book-ktx-foreigner/)
 - **What closes:** some small restaurants, family-run shops and traditional markets close for one to three days.
-- **What stays open:** big malls, department stores, palaces, museums and most tourist spots. Many palaces and folk villages hold free traditional games and events.
+- **What stays open:** big malls, department stores, palaces, museums and most tourist spots. Many palaces and folk villages hold free traditional games and events, and palace entry is free if you wear a hanbok. [Hanbok guide](/posts/hanbok-guide/)
 - **The good side:** Seoul gets quiet, with emptier roads and calmer cafés.
 
 More: [Seollal explained](/posts/seollal-korean-lunar-new-year/) · [Korean public holidays 2027](/posts/korean-public-holidays-2027/)

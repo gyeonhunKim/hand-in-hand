@@ -2,11 +2,13 @@
 title: "Korea in March 2027: Weather, What to Wear, Plum & Early Cherry Blossoms, Festivals"
 description: "Visiting Korea in March? A Korean's guide: the weather and what to wear, plum and yellow sansuyu festivals in the south, the first cherry blossoms in Jeju, Busan and Jinhae, fine dust, White Day, the 1 March holiday and where to go."
 category: travel
-sticker: flag
+sticker: tiger
 thumb: "3월 한국 · 봄꽃"
-pubDate: 2026-12-06T06:00:00Z
+pubDate: 2026-12-04T08:10:00Z
+updatedDate: 2026-12-06T00:00:00Z
 image: /photos/kto-hanbok-spring.webp
 sources:
+  - { title: "AirKorea (official air quality)", url: "https://www.airkorea.or.kr/eng" }
   - { title: "Korea Meteorological Administration press release: Seoul cherry blossoms bloomed on 29 March 2026", url: "https://www.weather.go.kr/kma/flexer/html/press/2026/03/29/ATC202603291603412_b86c30ac-d966-46d4-94a2-02c312fb8a7f.hwp.files/Sections1.html" }
   - { title: "Money Today: Gwangyang Maehwa Festival, 13–22 March 2026", url: "https://www.mt.co.kr/policy/2026/03/05/2026030309067884462" }
   - { title: "Weekly Kyunghyang: Gurye Sansuyu Flower Festival (March 2026)", url: "https://weekly.khan.co.kr/article/202603240600001" }
@@ -31,7 +33,7 @@ Check the forecast before you go: [Korea Meteorological Administration](https://
 - A **light padded jacket** or a **trench coat with a warm layer** underneath; early March can still need a winter coat in Seoul
 - A **scarf**: mornings and evenings are cold
 - **Comfortable shoes**: flower festivals mean a lot of walking on hills
-- A **mask** for fine-dust days (KF94 masks are sold in every convenience store and pharmacy)
+- A **mask** for fine-dust days (KF94 masks are sold in every convenience store and pharmacy); check the air on [AirKorea](https://www.airkorea.or.kr/eng)
 
 ## Holidays and dates in March 2027
 
@@ -60,8 +62,8 @@ Gwangyang and Gurye are close to each other, so you can see both in one weekend 
 ## Things to do in March
 
 - **Last ski days:** early March is the end of the season in Gangwon. [Ski resorts near Seoul](/posts/ski-resorts-near-seoul/)
-- **Jeju in early spring:** canola fields, green tea fields and fewer crowds than April. [Jeju travel guide](/posts/jeju-travel-guide/)
-- **Busan before the crowds:** sea views, markets and the first blossoms. [Busan travel guide](/posts/busan-travel-guide/)
+- **Jeju in early spring:** canola fields, green tea fields and fewer crowds than April. [Jeju travel guide](/posts/jeju-travel-guide/) · [Where to stay in Jeju](/posts/where-to-stay-in-jeju/)
+- **Busan before the crowds:** sea views, markets and the first blossoms. [Busan travel guide](/posts/busan-travel-guide/) · [Where to stay in Busan](/posts/where-to-stay-in-busan/)
 - **Palaces in hanbok:** the weather gets nicer for walking around Gyeongbokgung and Bukchon. [Seoul palaces guide](/posts/seoul-palaces-guide/) · [Hanbok guide](/posts/hanbok-guide/)
 - **Fine-dust plan B:** on hazy days, go indoors: museums, COEX, cafés and a jjimjilbang. [Rainy (and dusty) day in Seoul](/posts/rainy-day-seoul/)
 

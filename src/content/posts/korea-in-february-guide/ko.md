@@ -4,9 +4,11 @@ description: "2월에 한국에 간다면? 날씨와 옷차림, 2027년 설 연�
 category: travel
 sticker: tiger
 thumb: "2월 한국 · 설날"
-pubDate: 2026-12-06T06:00:00Z
-image: /photos/kto-seongsan.webp
+pubDate: 2026-12-04T08:00:00Z
+updatedDate: 2026-12-06T00:00:00Z
+image: /photos/kto-changdeokgung-snow.webp
 sources:
+  - { title: "KB Think: 2027년 달력과 공휴일", url: "https://kbthink.com/life/daily/2027-calendar-holidays.html" }
   - { title: "한국천문연구원: 2027년 음력 달력 (설날 2월 7일)", url: "https://astro.kasi.re.kr/kor/life/post/calendarData?search_year=2027" }
   - { title: "달력이 왔다: 2027년 정월대보름 (2월 21일, 공휴일 아님)", url: "https://dallyeok.com/holiday/daeboreum/2027/" }
   - { title: "트윅24: 제33회 태백산 눈축제 2026년 1월 31일 개막", url: "https://www.twig24.com/news/2026/01/29/20260129500130" }
@@ -37,9 +39,9 @@ sources:
 
 **설날**은 한국에서 가장 큰 명절이에요. 2027년에는 **2월 7일(일)**이고, 연휴는 **2월 6일(토)부터 9일(화)까지**예요(9일은 대체공휴일).
 
-- **기차·버스 매진:** 수백만 명이 고향에 가요. KTX는 최대한 빨리 예매하고, 5\~6일과 8\~9일에는 장거리 이동을 피하는 게 좋아요.
+- **기차·버스 매진:** 수백만 명이 고향에 가요. KTX는 최대한 빨리 예매하고, 5\~6일과 8\~9일에는 장거리 이동을 피하는 게 좋아요. [외국인 KTX 예매 방법](/ko/posts/how-to-book-ktx-foreigner/)
 - **닫는 곳:** 작은 식당, 가족이 하는 가게, 전통시장 일부가 1\~3일 쉬어요.
-- **여는 곳:** 대형 쇼핑몰, 백화점, 고궁, 박물관, 주요 관광지는 대부분 열어요. 고궁과 민속촌에서는 무료 전통놀이 행사도 많이 해요.
+- **여는 곳:** 대형 쇼핑몰, 백화점, 고궁, 박물관, 주요 관광지는 대부분 열어요. 고궁과 민속촌에서는 무료 전통놀이 행사도 많이 하고, 한복을 입으면 고궁 입장이 무료예요. [한복 가이드](/ko/posts/hanbok-guide/)
 - **좋은 점:** 서울이 한산해져서 길도 카페도 여유로워요.
 
 더 보기: [설날 이야기](/ko/posts/seollal-korean-lunar-new-year/) · [2027년 공휴일](/ko/posts/korean-public-holidays-2027/)
