@@ -1,24 +1,49 @@
 {
  "_note": "Reader-facing site updates (newest first). Shown in the footer (latest one) and on /updates/. en + ko required; other languages optional (fall back to en). link = path without language prefix.",
  "items": [
-  {"date": "2026-12-06", "link": "writing-practice/",
+  {
+   "date": "2026-12-06",
+   "link": "topics/kpop/",
+   "en": "Idol profiles now have a timeline and FAQ (Karina, Hoshi, Jung Kook, Felix, Wonyoung, Han, Mingyu, NewJeans).",
+   "ko": "아이돌 프로필에 타임라인과 자주 묻는 질문을 추가했어요 (카리나, 호시, 정국, 필릭스, 장원영, 한, 민규, 뉴진스).",
+   "ja": "アイドルプロフィールに年表とFAQを追加しました。"
+  },
+  {
+   "date": "2026-12-06",
+   "link": "writing-practice/",
    "en": "New free tool: make your own Korean tracing worksheet. Type your bias's name or any Korean, then print it or save it as a PDF.",
-   "ko": "새 무료 도구: 나만의 한글 따라 쓰기 연습지 만들기. 최애 이름이나 아무 한국어를 넣고 인쇄하거나 PDF로 저장하세요."},
-  {"date": "2026-12-06", "link": "free/",
+   "ko": "새 무료 도구: 나만의 한글 따라 쓰기 연습지 만들기. 최애 이름이나 아무 한국어를 넣고 인쇄하거나 PDF로 저장하세요."
+  },
+  {
+   "date": "2026-12-06",
+   "link": "free/",
    "en": "New free download: Korean writing practice with stroke order (A4, 3 pages). Every consonant and vowel, built stroke by stroke, then trace and write.",
-   "ko": "새 무료 자료: 획순으로 배우는 한글 쓰기 연습지 (A4, 3쪽). 자음·모음을 한 획씩 쌓아 쓰고 따라 쓰기."},
-  {"date": "2026-12-05", "link": "posts/daiso-korea-beauty-guide/",
+   "ko": "새 무료 자료: 획순으로 배우는 한글 쓰기 연습지 (A4, 3쪽). 자음·모음을 한 획씩 쌓아 쓰고 따라 쓰기."
+  },
+  {
+   "date": "2026-12-05",
+   "link": "posts/daiso-korea-beauty-guide/",
    "en": "New: Daiso Korea beauty guide. Skincare and makeup under ₩5,000, the brands with Daiso-only lines, 2026's best sellers and how to find sold-out items.",
-   "ko": "새 글: 다이소 화장품 가이드. 5,000원 이하 스킨케어·메이크업, 다이소 전용 라인 브랜드, 2026 판매 1위, 품절템 찾는 법."},
-  {"date": "2026-12-05", "link": "artist/",
+   "ko": "새 글: 다이소 화장품 가이드. 5,000원 이하 스킨케어·메이크업, 다이소 전용 라인 브랜드, 2026 판매 1위, 품절템 찾는 법."
+  },
+  {
+   "date": "2026-12-05",
+   "link": "artist/",
    "en": "New: artist pages for 26 K-pop groups. Members and birthdays, upcoming concerts and events, a beginner's guide and member profiles on one page.",
-   "ko": "새 기능: K-pop 26개 그룹 아티스트 페이지. 멤버 생일, 다가오는 콘서트·이벤트, 입문 가이드, 멤버 프로필을 한 페이지에."},
-  {"date": "2026-12-05", "link": "posts/kpop-agencies-explained/",
+   "ko": "새 기능: K-pop 26개 그룹 아티스트 페이지. 멤버 생일, 다가오는 콘서트·이벤트, 입문 가이드, 멤버 프로필을 한 페이지에."
+  },
+  {
+   "date": "2026-12-05",
+   "link": "posts/kpop-agencies-explained/",
    "en": "New: K-pop agencies explained. SM, YG, JYP and HYBE, their styles and groups, and the new global groups from NiziU to KATSEYE.",
-   "ko": "새 글: K-pop 4대 기획사 정리. SM·YG·JYP·하이브의 색깔과 대표 그룹, 니쥬부터 캣츠아이까지 글로벌 그룹 이야기."},
-  {"date": "2026-12-05", "link": "posts/who-are-stray-kids/",
+   "ko": "새 글: K-pop 4대 기획사 정리. SM·YG·JYP·하이브의 색깔과 대표 그룹, 니쥬부터 캣츠아이까지 글로벌 그룹 이야기."
+  },
+  {
+   "date": "2026-12-05",
+   "link": "posts/who-are-stray-kids/",
    "en": "Stray Kids guide, now with every member's birthday, their story, the songs to start with and the 2027 Europe stadium dates. Jimin and Rosé profiles are bigger too.",
-   "ko": "스트레이 키즈 가이드 보강: 멤버 생일, 데뷔부터 지금까지, 추천곡, 2027 유럽 스타디움 일정. 지민·로제 프로필도 풍성해졌어요."},
+   "ko": "스트레이 키즈 가이드 보강: 멤버 생일, 데뷔부터 지금까지, 추천곡, 2027 유럽 스타디움 일정. 지민·로제 프로필도 풍성해졌어요."
+  },
   {
    "date": "2026-12-05",
    "link": "posts/korea-travel-budget/",

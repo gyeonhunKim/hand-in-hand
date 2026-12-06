@@ -50,6 +50,28 @@ He enlisted in December 2023 and was discharged in **June 2025**, along with fel
 - BTS were the **No. 1 K-pop artist** on Spotify for the third year in a row and **5th among all artists worldwide**.
 - The **ARIRANG world tour** runs through 2026 into 2027: [K-pop concert calendar](/concerts/).
 
+## Timeline
+
+| When | What |
+|---|---|
+| 1 Sep 1997 | Born in Busan |
+| 13 Jun 2013 | BTS debut (BIGHIT) |
+| Jul 2023 | "Seven" (feat. Latto), No. 1 on the Billboard Hot 100 |
+| Nov 2023 | First solo album GOLDEN |
+| Dec 2023 | Enlists |
+| Jun 2025 | Discharged, with Jimin |
+| 2026 | BTS album ARIRANG with "SWIM" |
+
+## FAQ
+
+**What is Jung Kook's real name?** Jeon Jung-kook (전정국).
+
+**Why "golden maknae"?** He is the youngest member and fans say he is good at everything: see above.
+
+**Has Jung Kook finished military service?** Yes, he was discharged in June 2025.
+
+**What's BTS's fandom called?** ARMY (아미).
+
 ## Birthday: 1 September
 
 | Korean | Romanisation | Meaning |

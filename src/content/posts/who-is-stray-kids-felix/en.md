@@ -46,6 +46,26 @@ Fans often say his speaking voice is so low it doesn't match his bright smile. H
 
 **God's Menu**, **Thunderous**, **MANIAC**, **S-Class**, **LALALALA**, **Chk Chk Boom**: listen for Felix's low lines.
 
+## Timeline
+
+| When | What |
+|---|---|
+| 15 Sep 2000 | Born in Sydney, Australia |
+| 2017 | Appears on the Mnet survival show Stray Kids |
+| 25 Mar 2018 | Stray Kids debut |
+| Aug 2023 | Louis Vuitton house ambassador |
+| Mar 2026 | adidas global icon and ambassador |
+
+## FAQ
+
+**What is Felix's Korean name?** Lee Yong-bok (이용복).
+
+**Where is Felix from?** Sydney, Australia.
+
+**Why is his voice so famous?** His very deep rap voice contrasts with his bright image: see above.
+
+**What's Stray Kids' fandom called?** STAY (스테이).
+
 ## Birthday: 15 September
 
 | Korean | Romanisation | Meaning |

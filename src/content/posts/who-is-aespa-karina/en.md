@@ -55,6 +55,27 @@ In **Spotify Wrapped 2026**, aespa were the **12th** most-streamed K-pop artist 
 
 Her episode of Lee Young-ji's talk show *No Prepare* (차쥐뿔) is one of the show's most-watched, with over **25 million views**. The title calls her **최강의 사기캐 유지민**: "Yu Ji-min, the most overpowered character", gaming slang for someone good at everything. Puns explained: [No Prepare most-watched episodes](/posts/no-prepare-most-watched-episodes/).
 
+## Timeline
+
+| When | What |
+|---|---|
+| 11 Apr 2000 | Born in Suwon, Gyeonggi |
+| 17 Nov 2020 | aespa debut with "Black Mamba" (SM) |
+| 2024 | First solo song "UP" |
+| Mar 2026 | "2026 KARINA B-day PARTY" fan event, YES24 LIVE HALL |
+| Aug 2026 | SYNK : COMPLæXITY world tour opens at Gocheok Sky Dome |
+| Jan–Feb 2027 | aespa tour in Europe |
+
+## FAQ
+
+**What is Karina's real name?** Yu Ji-min (유지민).
+
+**Is Karina aespa's leader?** Yes, and the main dancer.
+
+**What's aespa's fandom called?** MY (마이).
+
+**Does Karina have solo songs?** Yes: "UP" (2024) and a new solo stage on the 2026 tour.
+
 ## Birthday: 11 April
 
 Around her birthday, fans in Seoul run **birthday cafés** (생카) with cup sleeves and photocards: [K-pop birthday café guide](/posts/kpop-birthday-cafe-guide/).

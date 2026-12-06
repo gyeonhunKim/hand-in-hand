@@ -53,6 +53,27 @@ His episode of Lee Young-ji's *No Prepare* (차쥐뿔) is the show's **most-watc
 
 **Don't Wanna Cry**, **Very Nice**, **HOT**, **Super**, **God of Music**, **MAESTRO**: watch the performance videos to see why Hoshi leads the choreography team.
 
+## Timeline
+
+| When | What |
+|---|---|
+| 15 Jun 1996 | Born in Namyangju, Gyeonggi |
+| 26 May 2015 | SEVENTEEN debut |
+| 2021 | First solo single "Spider" |
+| 2023 | "Fighting" with BooSeokSoon (DK, Seungkwan) |
+| 16 Sep 2025 | Enlists for military service |
+| End of Nov 2026 | Discharged (announced 1 Dec 2026) |
+
+## FAQ
+
+**What is Hoshi's real name?** Kwon Soon-young (권순영).
+
+**Why is Hoshi called a tiger?** The tiger is his signature character and fan symbol: see "Why the tiger?" above.
+
+**Is Hoshi back from the military?** Yes, he was discharged at the end of November 2026, as announced on 1 December 2026.
+
+**What's SEVENTEEN's fandom called?** CARAT (캐럿).
+
 ## Birthday: 15 June
 
 | Korean | Romanisation | Meaning |

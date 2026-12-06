@@ -47,6 +47,25 @@ She placed **1st** on *Produce 48* (2018) at 14 and became IZ*ONE's centre. Afte
 - **World tour:** IVE's second world tour, **"Show What I Am"**, ran through 2026.
 - **Fashion:** she attended her first **Dior** show in Paris in September 2026 (Korea Times).
 
+## Timeline
+
+| When | What |
+|---|---|
+| 31 Aug 2004 | Born in Seoul |
+| 2018 | 1st place on Produce 48, debuts in IZ*ONE (Oct 2018) |
+| Apr 2021 | IZ*ONE ends |
+| 1 Dec 2021 | IVE debut with "ELEVEN" |
+| 2026 | "BANG BANG" (co-wrote lyrics), Song of the Year at the Melon Music Awards |
+| Sep 2026 | First Dior show in Paris |
+
+## FAQ
+
+**Was Wonyoung in IZ*ONE?** Yes, 2018–2021, after placing 1st on Produce 48.
+
+**What does "Lucky Vicky" mean?** A phrase linked to her always-positive attitude: see the table below.
+
+**What's IVE's fandom called?** DIVE (다이브).
+
 ## Birthday: 31 August
 
 | Korean | Romanisation | Meaning |
