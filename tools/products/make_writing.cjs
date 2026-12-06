@@ -95,7 +95,7 @@ const foot = (txt, n, of) => `<div class="foot"><span>${txt}</span><span>${n} / 
 const RULES = 'Start each stroke at the number, follow the arrow. Strokes go top to bottom, left to right. Write the coloured stroke, then trace the grey letters, then write on your own.';
 const pAlphabet = (first) => [
   `${head('Consonants 1: ㄱ ~ ㅇ', RULES, first)}${CONS.slice(0, 8).map((r) => strokeRow(r)).join('')}`,
-  `${head('Consonants 2: ㅈ ~ ㅎ', 'ㅊ and ㅎ start with a short tick on top. ㅇ is one circle, drawn counter-clockwise from the top.')}${CONS.slice(8).map((r) => strokeRow(r)).join('')}
+  `${head('Consonants 2: ㅈ ~ ㅎ', 'ㅊ and ㅎ start with a short tick on top. ㅇ is one circle, drawn counter-clockwise from the top. Some books and fonts write ㅈ and ㅊ with a separate top line (3 and 4 strokes): both are correct.')}${CONS.slice(8).map((r) => strokeRow(r)).join('')}
    <div class="tip"><b>Good to know:</b> ㅇ is silent at the start of a syllable (아 = "a") and sounds "ng" at the bottom (강 = "gang").</div>`,
   `${head('Vowels', 'Long line first for ㅏ ㅑ, short lines first for ㅓ ㅕ. For ㅗ ㅛ the short line comes first, for ㅜ ㅠ the long one.')}<div class="tight">${VOWS.map((r) => strokeRow(r)).join('')}</div>`,
 ];

@@ -37,7 +37,7 @@ const PRODUCTS = [
         ['안녕하세요! [나라]에서 왔어요.', 'an-nyeong-ha-se-yo! [na-ra]-e-seo wa-sseo-yo', 'Hello! I came from [country].'], ['처음 왔어요. 너무 떨려요!', 'cheo-eum wa-sseo-yo. neo-mu tteol-lyeo-yo!', 'It’s my first time. I’m so nervous!'],
         ['노래 덕분에 힘이 났어요.', 'no-rae deok-bu-ne hi-mi na-sseo-yo', 'Your songs gave me strength.'], ['항상 응원해요!', 'hang-sang eung-won-hae-yo!', 'I always support you!'],
         ['제 이름 불러 주세요!', 'je i-reum bul-leo ju-se-yo!', 'Please call my name!'], ['하트 해 주세요!', 'ha-teu hae ju-se-yo!', 'Please make a heart!'],
-        ['[이름]라고 써 주세요.', '[i-reum]-ra-go sseo ju-se-yo', 'Please write "[name]".'], ['건강 잘 챙기세요!', 'geon-gang jal chaeng-gi-se-yo!', 'Take care of your health!'],
+        ['[이름](이)라고 써 주세요.', '[i-reum]-(i)ra-go sseo ju-se-yo', 'Please write "[name]".', '이라고 after a final consonant: 민준이라고, 소피아라고'], ['건강 잘 챙기세요!', 'geon-gang jal chaeng-gi-se-yo!', 'Take care of your health!'],
         ['다음에 또 올게요!', 'da-eu-me tto ol-ge-yo!', 'I’ll come again!'], ['오늘 진짜 멋있어요 / 예뻐요!', 'o-neul jin-jja meo-si-sseo-yo / ye-ppeo-yo!', 'You look so cool / pretty today!'],
       ]},
       { h: '5. Weverse & Bubble messages', intro: 'Comments and replies that sound like a Korean fan wrote them.', rows: [
@@ -46,8 +46,8 @@ const PRODUCTS = [
         ['[나라]에도 와 주세요!', '[na-ra]-e-do wa ju-se-yo!', 'Please come to [country] too!'], ['ㅋㅋㅋ / ㅎㅎ', 'kkk / hh', 'lol / hehe'], ['ㅠㅠ', '(crying eyes)', 'touched, sad or overwhelmed'],
       ]},
       { h: '6. Fan letter template', intro: 'Fill in the brackets. Polite speech is safest in a letter.', rows: [
-        ['[이름]에게', '[i-reum]-e-ge', 'To [name]', 'opening line'], ['안녕하세요, 저는 [나라]에 사는 [이름]이에요.', 'an-nyeong-ha-se-yo, jeo-neun [na-ra]-e sa-neun [i-reum]-i-e-yo', 'Hello, I’m [name] and I live in [country].'],
-        ['[연도]부터 팬이었어요.', '[yeon-do]-bu-teo pae-ni-eo-sseo-yo', 'I’ve been a fan since [year].'], ['[노래]를 처음 듣고 입덕했어요.', '[no-rae]-reul cheo-eum deut-go ip-deo-kae-sseo-yo', 'I became a fan when I first heard [song].'],
+        ['[이름]에게', '[i-reum]-e-ge', 'To [name]', 'opening line'], ['안녕하세요, 저는 [나라]에 사는 [이름]이에요/예요.', 'an-nyeong-ha-se-yo, jeo-neun [na-ra]-e sa-neun [i-reum]-i-e-yo / -ye-yo', 'Hello, I’m [name] and I live in [country].', '이에요 after a final consonant (민준이에요), 예요 after a vowel (소피아예요)'],
+        ['[연도]부터 팬이었어요.', '[yeon-do]-bu-teo pae-ni-eo-sseo-yo', 'I’ve been a fan since [year].'], ['[노래]을/를 처음 듣고 입덕했어요.', '[no-rae]-eul/reul cheo-eum deut-go ip-deo-kae-sseo-yo', 'I became a fan when I first heard [song].', '을 after a final consonant, 를 after a vowel'],
         ['힘들 때마다 큰 위로가 됐어요.', 'him-deul ttae-ma-da keun wi-ro-ga dwae-sseo-yo', 'You comforted me whenever things were hard.'], ['언젠가 꼭 직접 보고 싶어요.', 'eon-jen-ga kkok jik-jeop bo-go si-peo-yo', 'I really hope to see you in person one day.'],
         ['항상 건강하고 행복하세요.', 'hang-sang geon-gang-ha-go haeng-bo-ka-se-yo', 'Always be healthy and happy.'], ['[이름] 올림 / 드림', '[i-reum] ol-lim / deu-rim', 'From [name] (polite sign-off)', 'closing line'],
       ]},
@@ -67,7 +67,7 @@ const PRODUCTS = [
     title: 'Korea Trip Survival Korean', ko: '여행 한국어', sub: 'The phrases you actually need in Korea: restaurants, cafés, shopping, transport, convenience stores, hotels and emergencies, plus show-the-phone cards',
     pills: ['Romanisation', 'Show-the-phone cards', 'By a native Korean'],
     sections: [
-      { h: '1. The 12 phrases that do 80% of the work', intro: 'Learn these and you can get through almost any day.', rows: [
+      { h: '1. The 12 phrases that do most of the work', intro: 'Learn these and you can get through almost any day.', rows: [
         ['안녕하세요', 'an-nyeong-ha-se-yo', 'hello'], ['감사합니다', 'gam-sa-ham-ni-da', 'thank you'], ['죄송합니다 / 저기요', 'joe-song-ham-ni-da / jeo-gi-yo', 'sorry / excuse me (to call someone)'], ['네 / 아니요', 'ne / a-ni-yo', 'yes / no'],
         ['이거 주세요', 'i-geo ju-se-yo', 'this one, please (point!)'], ['얼마예요?', 'eol-ma-ye-yo?', 'how much is it?'], ['어디예요?', 'eo-di-ye-yo?', 'where is it?'], ['화장실 어디예요?', 'hwa-jang-sil eo-di-ye-yo?', 'where is the toilet?'],
         ['괜찮아요', 'gwaen-cha-na-yo', 'it’s OK / no thanks'], ['잠깐만요', 'jam-kkan-man-yo', 'just a moment'], ['한국어 잘 못해요', 'han-gu-geo jal mo-tae-yo', 'I don’t speak Korean well'], ['영어 메뉴 있어요?', 'yeong-eo me-nyu i-sseo-yo?', 'do you have an English menu?'],
@@ -88,11 +88,11 @@ const PRODUCTS = [
         ['영수증 주세요', 'yeong-su-jeung ju-se-yo', 'a receipt, please'], ['그냥 구경하는 거예요', 'geu-nyang gu-gyeong-ha-neun geo-ye-yo', 'I’m just looking'],
       ]},
       { h: '5. Getting around', intro: 'Subway, buses, taxis and trains.', rows: [
-        ['[장소] 어떻게 가요?', '[jang-so] eo-tteo-ke ga-yo?', 'how do I get to [place]?'], ['여기로 가 주세요', 'yeo-gi-ro ga ju-se-yo', 'please go here (show the address)', 'taxi'], ['여기서 내려 주세요', 'yeo-gi-seo nae-ryeo ju-se-yo', 'please let me out here'],
+        ['[장소]에 어떻게 가요?', '[jang-so]-e eo-tteo-ke ga-yo?', 'how do I get to [place]?'], ['여기로 가 주세요', 'yeo-gi-ro ga ju-se-yo', 'please go here (show the address)', 'taxi'], ['여기서 내려 주세요', 'yeo-gi-seo nae-ryeo ju-se-yo', 'please let me out here'],
         ['이 버스 [장소] 가요?', 'i beo-seu [jang-so] ga-yo?', 'does this bus go to [place]?'], ['몇 번 출구예요?', 'myeot beon chul-gu-ye-yo?', 'which exit number?'], ['티머니 충전해 주세요', 'ti-meo-ni chung-jeon-hae ju-se-yo', 'please top up my T-money card'],
         ['환승', 'hwan-seung', 'transfer'], ['역', 'yeok', 'station'], ['출구 / 입구', 'chul-gu / ip-gu', 'exit / entrance'], ['왼쪽 / 오른쪽 / 직진', 'oen-jjok / o-reun-jjok / jik-jin', 'left / right / straight'],
       ]},
-      { h: '6. Convenience stores', intro: 'GS25, CU, 7-Eleven: open 24 hours, everywhere.', rows: [
+      { h: '6. Convenience stores', intro: 'GS25, CU, 7-Eleven: on every corner, most open 24 hours.', rows: [
         ['데워 주세요', 'de-wo ju-se-yo', 'please heat it up', 'or use the microwave yourself'], ['젓가락 주세요', 'jeot-ga-rak ju-se-yo', 'chopsticks, please'], ['봉투 주세요', 'bong-tu ju-se-yo', 'a bag, please'],
         ['1+1 / 2+1', 'won-peul-leo-won / tu-peul-leo-won', 'buy one get one / buy two get one'], ['뜨거운 물 어디 있어요?', 'tteu-geo-un mul eo-di i-sseo-yo?', 'where is the hot water? (for ramyeon)'], ['교통카드 충전돼요?', 'gyo-tong-ka-deu chung-jeon-dwae-yo?', 'can I top up a transport card here?'],
       ]},
@@ -128,8 +128,8 @@ const css = (accent) => `
 .cover .sub{font-size:12pt;color:#555;margin:0 0 6mm} .pill{display:inline-block;border:1.5px solid ${accent};color:${accent};font-weight:700;border-radius:99px;padding:1mm 4mm;font-size:9pt;margin:0 2mm 2mm 0}
 .cover .by{margin-top:auto;font-size:9pt;color:#726c76} .logo{font-weight:900;color:#1c1a1f;font-size:13pt}.logo i{font-style:normal;background:#e0344f;color:#fff;border-radius:5px;padding:0 5px;margin-right:2px}
 h2{font-weight:900;font-size:16pt;margin:0 0 1mm;color:${accent}} .intro{color:#726c76;margin:0 0 3mm}
-section{break-inside:auto;margin-bottom:7mm}
-table{width:100%;border-collapse:collapse} tr{break-inside:avoid} td{padding:2mm 2mm;border-bottom:1px solid #ece7e2;vertical-align:top}
+section{break-inside:auto;margin-bottom:7mm} .keep{break-inside:avoid}
+table{width:100%;border-collapse:collapse} tr{break-inside:avoid} td{padding:1.7mm 2mm;border-bottom:1px solid #ece7e2;vertical-align:top}
 td.k{font-weight:700;font-size:12pt;width:34%} td.r{color:${accent};font-size:9pt;width:27%} td.e{width:39%} .n{display:block;color:#8a838e;font-size:8pt}
 .cards{display:grid;grid-template-columns:1fr 1fr;gap:5mm;page-break-before:always} .card{border:2px solid ${accent};border-radius:5mm;height:58mm;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:4mm}
 .card b{font-size:24pt;font-weight:900} .card span{color:#726c76;margin-top:2mm}
@@ -139,7 +139,8 @@ const html = (p) => `<!doctype html><html><head><meta charset="utf-8"><style>${c
 <div class="cover"><div class="img" style="background-image:url('${ART(p.art)}')"></div>
 <h1>${esc(p.title)}</h1><p class="ko">${esc(p.ko)}</p><p class="sub">${esc(p.sub)}</p><div><span class="pill">${p.sections.reduce((n, x) => n + x.rows.length, 0)} words &amp; phrases</span>${p.pills.map((x) => `<span class="pill">${esc(x)}</span>`).join('')}</div>
 <p class="by"><span class="logo"><i>K</i>chingu</span> · written and checked by a native Korean · kchingu.net<br>For your personal use. Please don’t share or resell this file. © ${new Date().getFullYear()} KChingu</p></div>
-${p.sections.map((s) => `<section><h2>${esc(s.h)}</h2>${s.intro ? `<p class="intro">${esc(s.intro)}</p>` : ''}<table>${s.rows.map(([k, r, e, n]) => `<tr><td class="k" lang="ko">${esc(k)}</td><td class="r">${esc(r)}</td><td class="e">${esc(e)}${n ? `<span class="n">${esc(n)}</span>` : ''}</td></tr>`).join('')}</table></section>`).join('')}
+${p.sections.map((s) => { const tr = ([k, r, e, n]) => `<tr><td class="k" lang="ko">${esc(k)}</td><td class="r">${esc(r)}</td><td class="e">${esc(e)}${n ? `<span class="n">${esc(n)}</span>` : ''}</td></tr>`;
+  return `<section><div class="keep"><h2>${esc(s.h)}</h2>${s.intro ? `<p class="intro">${esc(s.intro)}</p>` : ''}<table>${s.rows.slice(0, 3).map(tr).join('')}</table></div>${s.rows.length > 3 ? `<table>${s.rows.slice(3).map(tr).join('')}</table>` : ''}</section>`; }).join('')}
 ${p.cards ? `<div class="cards">${p.cards.map(([k, e]) => `<div class="card"><b lang="ko">${esc(k)}</b><span>${esc(e)}</span></div>`).join('')}</div><p class="intro" style="margin-top:4mm">Show-the-phone cards: open this page and turn your screen to the person you’re talking to.</p>` : ''}
 <div class="end"><h2>감사합니다! Thank you!</h2><p>Questions or a phrase you couldn’t find? Free corrections at <b>kchingu.net/correct</b>. Writing to your idol? <b>kchingu.net/fan-korean</b>.</p>
 <p class="intro">Romanisation follows how the words sound, split into syllables to make them easier to read aloud.</p></div>
