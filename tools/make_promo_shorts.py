@@ -324,6 +324,13 @@ V = {
   dict(bg='px-tteokbokki', credit='Photo: Anya Dunes / Pexels', n=4, t='[Tteokbokki] from a street stall'),
   dict(bg='px-han-river-sunset', credit='Photo: vignesh srivatsav / Pexels', n=5, cta='Seoul guide · link in bio', t='[Han River]: sunset picnics and night views'),
  ],
+ 'w51-isaac-toast': [
+  dict(bg='kto-gwangjang-market', credit=KTO('gwangjang-market'), t='A video of someone [making toast] got 10M views in Korea'),
+  dict(bg='art-korean-table', t='No idol. No drama. Just a part-timer at [Isaac Toast]'),
+  dict(bg='art-speech-bubbles', st='hangeul', t='Koreans call it [일머리] = knowing the next step before anyone asks'),
+  dict(bg='art-confetti-stage', t='Then the company gave the worker [₩5 million] and an award'),
+  dict(bg='art-snack-table', cta='Full story + how to order · link in bio', t='Order like a local: [햄치즈 하나 주세요]'),
+ ],
 }
 
 if __name__ == '__main__':
