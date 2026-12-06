@@ -1,6 +1,6 @@
 ---
-title: "Goblin Filming Locations: Where It Was Filmed and How to Visit"
-description: "A Korean's guide to the Goblin filming locations in Gangneung & Seoul: addresses, which scenes were shot where, how to get there from Seoul and a one-day route."
+title: "Goblin Filming Locations: the Red Scarf Beach in Jumunjin and How to Visit"
+description: "A Korean's guide to the Goblin filming locations: the famous red-scarf scene by the sea at Jumunjin breakwater (Gangneung) and the Seoul spots, with addresses, how to get there from Seoul and a one-day route."
 category: travel
 sticker: tower
 image: /covers/title-goblin.jpg
