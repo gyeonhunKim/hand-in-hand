@@ -49,6 +49,7 @@ The group debuted with seven members. **Wonho** left in October 2019, as Starshi
 - **They write.** Joohoney and I.M are credited on many of their songs, and members have released solo music.
 - **Loyalty.** MONBEBE waited through every member's military service, and the group came back together each time.
 
+<figure class="photo"><img src="/photos/cc-monsta-x-shownu-hyungwon-2023.webp" alt="Shownu and Hyungwon (unit SHOWNU X HYUNGWON) at SBS Radio" loading="lazy" /><figcaption>Shownu and Hyungwon (unit SHOWNU X HYUNGWON) at SBS Radio, 2023. Photo: SBS Radio 에라오 / <a href="https://commons.wikimedia.org/wiki/File:Shownu_X_Hyungwon_at_SBS_Radio_in_August_2023.jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0" rel="nofollow">CC BY 3.0</a></figcaption></figure>
 
 ## A short timeline
 
@@ -84,6 +85,7 @@ The group debuted with seven members. **Wonho** left in October 2019, as Starshi
 - **Solo stages at the 2026 Seoul shows** (Starnews): Shownu "Around & Go", Kihyun "Howling", Hyungwon "No Air", Minhyuk "Reaching", I.M "Error 404", Joohoney "STING".
 - **Hyungwon** also works as a DJ under the name **H.ONE**.
 
+<figure class="photo"><img src="/photos/cc-monsta-x-joohoney-2020.webp" alt="Joohoney" loading="lazy" /><figcaption>Joohoney, 2020. Photo: SBS Radio / <a href="https://commons.wikimedia.org/wiki/File:Monsta_X_Joohoney_Nov_12,_2020_(2).jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0" rel="nofollow">CC BY 3.0</a></figcaption></figure>
 
 ## Seeing MONSTA X in Europe
 

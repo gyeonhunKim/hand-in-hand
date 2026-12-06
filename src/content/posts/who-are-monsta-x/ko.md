@@ -49,6 +49,7 @@ sources:
 - **직접 만드는 음악.** 주헌과 아이엠이 많은 곡에 참여했고, 멤버들 솔로 음악도 있어요.
 - **의리.** 몬베베는 멤버들의 군 복무를 모두 기다렸고, 그룹은 매번 다시 모였어요.
 
+<figure class="photo"><img src="/photos/cc-monsta-x-shownu-hyungwon-2023.webp" alt="SBS 라디오의 셔누와 형원 (유닛 셔누X형원)" loading="lazy" /><figcaption>SBS 라디오의 셔누와 형원 (유닛 셔누X형원), 2023. 사진: SBS Radio 에라오 / <a href="https://commons.wikimedia.org/wiki/File:Shownu_X_Hyungwon_at_SBS_Radio_in_August_2023.jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0" rel="nofollow">CC BY 3.0</a></figcaption></figure>
 
 ## 짧은 연대기
 
@@ -84,6 +85,7 @@ sources:
 - **2026 서울 공연 솔로 무대**(스타뉴스): 셔누 "Around & Go", 기현 "Howling", 형원 "No Air", 민혁 "Reaching", 아이엠 "Error 404", 주헌 "STING".
 - **형원**은 **H.ONE**이라는 이름으로 DJ 활동도 해요.
 
+<figure class="photo"><img src="/photos/cc-monsta-x-joohoney-2020.webp" alt="주헌" loading="lazy" /><figcaption>주헌, 2020. 사진: SBS Radio / <a href="https://commons.wikimedia.org/wiki/File:Monsta_X_Joohoney_Nov_12,_2020_(2).jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0" rel="nofollow">CC BY 3.0</a></figcaption></figure>
 
 ## 유럽에서 몬스타엑스 보기
 
