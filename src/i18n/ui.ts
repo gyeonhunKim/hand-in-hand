@@ -27,6 +27,8 @@ export const PINTEREST_VERIFY = '6d814e9c9c29687a2e319c3fd31cb921';
 export const BING_VERIFY = '';
 // Google Search Console HTML-tag verification code (the content="..." value). Public, not a secret.
 export const GOOGLE_VERIFY = '';
+// Naver Search Advisor verification (content of the naver-site-verification meta tag). Public, not a secret. Empty = no tag.
+export const NAVER_VERIFY = '';
 export const ADSENSE_CLIENT = 'ca-pub-8008642036768846';
 
 const baseUi = {
