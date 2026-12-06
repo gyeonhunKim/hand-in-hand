@@ -43,7 +43,11 @@ const voteBoards = [
 const voteItems = Object.fromEntries(voteBoards.map((b) => [b.key, Object.fromEntries(b.list.map((g: any) => [g.id, { n: en ? g.name : g.ko, img: g.photo?.src ?? '', a: g.type ? `star-${g.id}` : g.id }]))]));
 // Traffic comes from K-pop fans: idols, music and "who's in it" drama posts (not filming guides).
 // Only posts with a real photo (owner, 12-05): no text-only cards in this section.
-const stars = posts.filter((p: any) => !!p.data.image && (['idols', 'music'].includes(p.data.category) || (p.data.category === 'dramas' && !/filming-locations|day-trip/.test(slugOf(p))))).slice(0, 6);
+// One post per group/person (owner, 12-06): not four BTS members in a row. Key = first word of the slug after "who-is/who-are".
+const groupKey = (p: any) => slugOf(p).replace(/^who-(is|are)-/, '').split('-')[0];
+const usedKeys = new Set<string>();
+const stars = posts.filter((p: any) => !!p.data.image && (['idols', 'music'].includes(p.data.category) || (p.data.category === 'dramas' && !/filming-locations|day-trip/.test(slugOf(p)))))
+  .filter((p: any) => { const k = groupKey(p); if (usedKeys.has(k)) return false; usedKeys.add(k); return true; }).slice(0, 6);
 // Below the buttons: four sections (secDefs order). Each = newest cards + a compact list, no post twice.
 const shown = new Set<any>(stars);
 // needImg: only the K-culture section hides posts without a photo (owner, 12-05).
@@ -251,6 +255,12 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
   .vl span { display:flex; flex-direction:column; min-width:0; } .vl small { color:var(--muted); font-size:.72rem; } .vl b { font-size:.92rem; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
   .see { font-size:.9rem; font-weight:700; margin-left:8px; text-decoration:none; }
   .grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap:16px; }
+  /* Phones: section cards swipe sideways instead of stacking (owner, 12-06: the homepage was ~13 screens long). */
+  @media (max-width:640px) {
+    .dsec .grid { display:flex; overflow-x:auto; scroll-snap-type:x mandatory; gap:12px; padding-bottom:8px; -webkit-overflow-scrolling:touch; scrollbar-width:none; }
+    .dsec .grid::-webkit-scrollbar { display:none; }
+    .dsec .grid > :global(*) { flex:0 0 80%; scroll-snap-align:start; min-width:0; }
+  }
   .minis { display:grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap:10px; }
   @media (max-width: 520px) { .minis { grid-template-columns: 1fr; } }
   .popular ol { padding-left: 1.3em; margin: 0; display: grid; gap: 8px; }
