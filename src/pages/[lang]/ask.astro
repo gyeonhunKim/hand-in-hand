@@ -1,6 +1,0 @@
----
-import AskPage from '../../components/AskPage.astro';
-import { EXTRA_LANGS, type Lang } from '../../i18n/ui';
-export function getStaticPaths() { return EXTRA_LANGS.map((lang) => ({ params: { lang } })); }
----
-<AskPage lang={Astro.params.lang as Lang} />

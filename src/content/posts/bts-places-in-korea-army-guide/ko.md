@@ -62,3 +62,5 @@ sources:
 BTS가 처음이라면 👉 [BTS 입문 가이드](/ko/posts/who-are-bts/)
 
 *영업시간, 포토존, 출입은 바뀔 수 있어요. 방문 전 확인하세요. BTS·하이브와 관계없는 글이에요.*
+
+**다음 글:** 봄날·Save Me·Young Forever·대취타 뮤비 속 장소: [BTS 뮤직비디오 촬영지 여행](/ko/posts/bts-mv-filming-locations-korea/)

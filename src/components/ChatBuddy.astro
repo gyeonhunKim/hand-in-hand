@@ -12,14 +12,14 @@ const cfg = {
   en, index: `/search/${(lang === 'ko' ? 'ko' : 'en')}.json`,
   groups: top.map((n) => g.find((x: any) => x.name === n)).filter(Boolean).map((x: any) => ({ id: x.id, n: en ? x.name : x.ko, q: [x.name, x.ko] })),
   links: {
-    myTrip: href(lang, 'my-trip/'), planner: href(lang, 'trip-planner/'), ask: href(lang, 'ask/'), vote: href(lang, 'vote/'),
+    myTrip: href(lang, 'my-trip/'), planner: href(lang, 'trip-planner/'), vote: href(lang, 'vote/'),
     idolTrips: href(lang, 'idol-trips/'), filming: href(lang, 'filming-locations/'), learn: href(lang, 'learn/'), quiz: href(lang, 'quiz/'),
     festivals: href(lang, 'festivals/'), correct: href(lang, 'correct/'),
   },
   T: en ? {
     open: 'Ask your Korean friend', title: 'KChingu', sub: 'Your Korean friend · answers from our guides',
     hi: 'Hi! 👋 I’m your Korean friend. What can I help you with?',
-    trip: '✈️ Plan a Korea trip', kpop: '💜 K-pop', learn: '📚 Learn Korean', drama: '🎬 K-dramas', ask: '💬 Ask a real Korean',
+    trip: '✈️ Plan a Korea trip', kpop: '💜 K-pop', learn: '📚 Learn Korean', drama: '🎬 K-dramas',
     when: 'Nice! When are you going? 🗓️', notSure: 'Not sure yet',
     days: 'How many days?', d1: '3–4 days', d2: '5–7 days', d3: '8+ days',
     love: 'What do you love most?', lKpop: 'K-pop', lDrama: 'K-dramas', lFood: 'Food', lNature: 'Beaches & nature', lShop: 'Shopping & beauty',
@@ -28,13 +28,13 @@ const cfg = {
     kpopDone: 'For {g} fans 👇', voteCard: '🗳️ Vote for {g} today', idolCard: '🎒 Travel like an idol',
     learnQ: 'What do you want to learn?', lw1: 'K-drama words', lw2: 'Slang', lw3: 'Travel phrases', lw4: '🎯 Take the Korean quiz', lw5: '✍️ Get my Korean checked',
     dramaDone: 'K-drama fan? 🎬', filmCard: '📍 K-drama filming locations map',
-    found: 'I found these 👇', none: 'Hmm, I don’t have a guide on that yet 😅 A real Korean can answer it for you:', askCard: '💬 Ask a Korean (free)',
+    found: 'I found these 👇', none: 'Hmm, I don’t have a guide on that yet 😅 Maybe one of these helps:', plannerCard: '✈️ Korea trip planner', learnCard: '📚 Learn Korean',
     more: 'Anything else?', restart: '↺ Start over', placeholder: 'Type a question…', send: 'Send',
     months: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'],
   } : {
     open: '한국인 친구에게 물어보기', title: 'KChingu', sub: '한국인 친구 · 우리 가이드에서 찾아 줘요',
     hi: '안녕하세요! 👋 한국인 친구예요. 뭘 도와줄까요?',
-    trip: '✈️ 한국 여행 계획', kpop: '💜 K-pop', learn: '📚 한국어', drama: '🎬 K-드라마', ask: '💬 진짜 한국인에게 질문',
+    trip: '✈️ 한국 여행 계획', kpop: '💜 K-pop', learn: '📚 한국어', drama: '🎬 K-드라마',
     when: '좋아요! 언제 가요? 🗓️', notSure: '아직 미정',
     days: '며칠 가요?', d1: '3–4일', d2: '5–7일', d3: '8일 이상',
     love: '제일 좋아하는 건?', lKpop: 'K-pop', lDrama: 'K-드라마', lFood: '음식', lNature: '바다·자연', lShop: '쇼핑·뷰티',
@@ -43,7 +43,7 @@ const cfg = {
     kpopDone: '{g} 팬이라면 👇', voteCard: '🗳️ 오늘 {g}에 투표하기', idolCard: '🎒 아이돌 따라 한국 여행',
     learnQ: '뭘 배우고 싶어요?', lw1: 'K-드라마 단어', lw2: '슬랭', lw3: '여행 회화', lw4: '🎯 한국어 퀴즈 풀기', lw5: '✍️ 내 한국어 첨삭받기',
     dramaDone: 'K-드라마 팬이군요 🎬', filmCard: '📍 K-드라마 촬영지 지도',
-    found: '이런 글이 있어요 👇', none: '음, 아직 그 주제 글은 없어요 😅 진짜 한국인이 답해 줄 수 있어요:', askCard: '💬 한국인에게 질문하기 (무료)',
+    found: '이런 글이 있어요 👇', none: '음, 아직 그 주제 글은 없어요 😅 이런 건 어때요:', plannerCard: '✈️ 한국 여행 플래너', learnCard: '📚 한국어 배우기',
     more: '또 궁금한 거 있어요?', restart: '↺ 처음부터', placeholder: '질문을 입력하세요…', send: '보내기',
     months: ['1월', '2월', '3월', '4월', '5월', '6월', '7월', '8월', '9월', '10월', '11월', '12월'],
   },
@@ -99,7 +99,7 @@ const cfg = {
 
     function start() {
       bot(T.hi);
-      choices([[T.trip, tripWhen], [T.kpop, kpop], [T.learn, learn], [T.drama, drama], [T.ask, () => { cards([{ t: T.askCard, u: L.ask }]); anythingElse(); }]]);
+      choices([[T.trip, tripWhen], [T.kpop, kpop], [T.learn, learn], [T.drama, drama]]);
     }
     // ---- trip ----
     function tripWhen() {
@@ -179,7 +179,7 @@ const cfg = {
       const hits = await search([q], 4);
       setTimeout(() => {
         if (hits.length) { bot(T.found); cards(hits); }
-        else { bot(T.none); cards([{ t: T.askCard, u: L.ask }]); }
+        else { bot(T.none); cards([{ t: T.plannerCard, u: L.planner }, { t: T.learnCard, u: L.learn }]); }
         anythingElse();
       }, 250);
     });

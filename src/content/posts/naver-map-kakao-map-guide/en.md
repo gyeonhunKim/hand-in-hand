@@ -46,3 +46,5 @@ Because of rules on exporting Korea's detailed map data, Google Maps in Korea ha
 ## More apps
 
 [The Korea travel apps you need](/posts/korea-travel-apps/) · [Getting around Korea](/posts/getting-around-korea/)
+
+**Google Maps update:** in 2026 Google got approval to use detailed Korean map data, but directions haven't launched yet. Details: [Korea's digital Galapagos](/posts/korea-digital-galapagos/).

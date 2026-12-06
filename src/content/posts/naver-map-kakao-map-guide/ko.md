@@ -46,3 +46,5 @@ sources:
 ## 더 보기
 
 [한국 여행 필수 앱](/ko/posts/korea-travel-apps/) · [한국 교통 가이드](/ko/posts/getting-around-korea/)
+
+**구글 지도 소식:** 2026년 고정밀 지도 반출 허가가 났지만 길찾기는 아직 출시 전이에요. 자세히: [한국의 디지털 갈라파고스](/ko/posts/korea-digital-galapagos/)

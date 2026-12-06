@@ -76,3 +76,5 @@ Honest note: food delivery apps like Baemin are hard to use without a Korean pho
 **길 좀 알려 주세요** (*gil jom allyeo juseyo*) = Can you show me the way, please? Koreans will often open Naver Map and show you!
 
 </div>
+
+**Why Korea needs its own apps** (and the 2026 Google Maps update): [Korea's digital Galapagos](/posts/korea-digital-galapagos/).

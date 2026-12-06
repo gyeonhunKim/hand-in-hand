@@ -1,6 +1,12 @@
 {
  "_note": "Reader-facing site updates (newest first). Shown in the footer (latest one) and on /updates/. en + ko required; other languages optional (fall back to en). link = path without language prefix.",
  "items": [
+  {"date": "2026-12-06", "link": "posts/bts-mv-filming-locations-korea/",
+   "en": "New: BTS music video filming locations in Korea. The “Spring Day” station (by train again since 2025), Save Me's Saemangeum, Young Forever and Daechwita.",
+   "ko": "새 글: BTS 뮤직비디오 촬영지 여행. 교외선으로 다시 갈 수 있는 ‘봄날’ 일영역, ‘Save Me’ 새만금, Young Forever, 대취타."},
+  {"date": "2026-12-06", "link": "posts/korea-digital-galapagos/",
+   "en": "New: Korea's digital Galapagos. Why Naver Map, Naver and KakaoTalk instead of Google Maps, Google and WhatsApp, and where the 2026 Google Maps decision stands.",
+   "ko": "새 글: 한국의 디지털 갈라파고스. 구글맵·구글·왓츠앱 대신 네이버 지도·네이버·카톡을 쓰는 이유와 2026년 구글 지도 반출 소식."},
   {"date": "2026-12-06", "link": "posts/who-are-katseye/",
    "en": "New: Who are KATSEYE? Members and birthdays (happy birthday, Yoonchae!), the Grammy nominations, and their first Seoul concert on 4 Feb 2027. Plus: Who are ILLIT?",
    "ko": "새 글: 캣츠아이는 누구? 멤버 생일(윤채 생일 축하!), 그래미 후보, 2027년 2월 4일 첫 서울 공연. 그리고 아일릿 그룹 소개도."},

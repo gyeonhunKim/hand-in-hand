@@ -68,3 +68,5 @@ New to BTS? 👉 [Who are BTS? The beginner's guide](/posts/who-are-bts/)
 </div>
 
 *Opening hours, photo zones and access change; check before you go. Not affiliated with BTS or HYBE.*
+
+**Next:** the places from BTS music videos (Spring Day, Save Me, Young Forever, Daechwita): [BTS MV filming locations in Korea](/posts/bts-mv-filming-locations-korea/).
