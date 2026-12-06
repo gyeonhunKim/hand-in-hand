@@ -1,6 +1,7 @@
 {
  "_note": "Reader-facing site updates (newest first). Shown in the footer (latest one) and on /updates/. en + ko required; other languages optional (fall back to en). link = path without language prefix.",
  "items": [
+  {"date": "2026-12-06", "link": "posts/kbeauty-in-european-drugstores/", "en": "New: K-beauty in European shops. What dm, Rossmann, Douglas, Boots and Sephora carry, specialist shops, Budapest tips and what to still buy in Korea", "ko": "새 글: 유럽 매장에서 사는 K-뷰티. dm·로스만·더글라스·부츠·세포라, 전문 숍, 부다페스트 팁, 그래도 한국에서 살 것"},
   {"date": "2026-12-06", "link": "korean-name/", "en": "New tool: Your name in Korean. Type your name and see it in Hangul, with romanization, a listen button and a writing worksheet", "ko": "새 도구: 외국 이름 한글 변환기. 영문 이름을 넣으면 한글 표기, 로마자, 발음 듣기, 따라 쓰기 연습지까지"},
   {"date": "2026-12-06", "link": "posts/tws-shinyu-hometown-yesan-trip/", "en": "Follow Idols Around Korea: TWS Shinyu's hometown Yesan (lake bridge, market, temple, apples). The series now also includes our BTS, BLACKPINK and Seoul K-pop place guides", "ko": "아이돌 따라 한국 여행: 투어스 신유의 고향 예산(출렁다리, 시장, 수덕사, 사과). BTS·블랙핑크·서울 K-pop 성지 글도 이제 시리즈에서 볼 수 있어요"},
   {"date": "2026-12-06", "link": "posts/korea-in-march-guide/", "en": "Bigger month-by-month travel guides: Korea in February and March now have festival dates (snow, plum, sansuyu, Jinhae cherry blossoms), Daeboreum and what to wear", "ko": "월별 여행 가이드 보강: 2월·3월 한국 여행에 축제 날짜(눈축제, 매화, 산수유, 진해 벚꽃), 정월대보름, 옷차림을 더했어요"},
