@@ -317,12 +317,12 @@ V = {
   dict(bg='art-speech-bubbles', cta='Follow the journey · kchingu.net', t='Getting people to [find it] is way harder'),
  ],
  'w51-seoul-first-trip': [
-  dict(RIVER, t='5 Seoul spots for your [first trip]'),
+  dict(bg='px-seoul-namsan-bridge-night', credit='Photo: Hyeok Jang / Pexels', focus=(0.74, 0.5), t='5 Seoul spots for your [first trip]'),
   dict(TOWER, n=1, t='[N Seoul Tower]: ride the cable car up at night'),
-  dict(bg='kto-bukchon-alley', credit=KTO('bukchon-alley'), n=2, t='[Bukchon]: hanok alleys. Keep it quiet, people live here'),
+  dict(bg='px-bukchon-alley', credit='Photo: Jakob Jin / Pexels', n=2, t='[Bukchon]: hanok alleys. Keep it quiet, people live here'),
   dict(bg='kto-hongdae', credit=KTO('hongdae'), n=3, t='[Hongdae]: buskers, shops and late nights'),
-  dict(bg='kto-tteokbokki', credit=KTO('tteokbokki'), n=4, t='[Tteokbokki] from a street stall'),
-  dict(bg='kto-banpo-bridge', credit=KTO('banpo-bridge'), n=5, cta='Seoul guide · link in bio', t='[Han River]: picnics and night views'),
+  dict(bg='px-tteokbokki', credit='Photo: Anya Dunes / Pexels', n=4, t='[Tteokbokki] from a street stall'),
+  dict(bg='px-han-river-sunset', credit='Photo: vignesh srivatsav / Pexels', n=5, cta='Seoul guide · link in bio', t='[Han River]: sunset picnics and night views'),
  ],
 }
 
