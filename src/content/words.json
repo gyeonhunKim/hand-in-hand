@@ -1548,6 +1548,48 @@
     "level": "beginner",
     "from": [
       "top5-korean-texting-abbreviations"
+    ],
+    "seo": {
+      "title": {
+        "en": "ㅇㅇ Meaning: What 'ㅇㅇ' Means in Korean Texts (and Is It Rude?)",
+        "ko": "ㅇㅇ 뜻: 응응, 카톡에서 'ㅇㅇ' 답장은 무례할까?"
+      },
+      "desc": {
+        "en": "ㅇㅇ is short for 응응, \"yeah yeah\", the most common reply in Korean chats. What it means, who you can send it to, and ㅇ vs ㅇㅇ vs ㅇㅋ, explained by a Korean.",
+        "ko": "ㅇㅇ는 '응응'의 초성이에요. 친구끼리는 괜찮지만 윗사람에게는 왜 피하는지, ㅇ·ㅇㅇ·ㅇㅋ·넹 차이까지 예문으로 정리했어요."
+      }
+    },
+    "more": [
+      {
+        "h": {
+          "en": "Is it rude to reply ㅇㅇ?",
+          "ko": "'ㅇㅇ' 답장은 무례한가요?"
+        },
+        "p": {
+          "en": "Between friends it's totally normal. To a teacher, boss or anyone older you'd write 네 (ne, \"yes\") instead, because 응 is casual speech (banmal). A single ㅇ can feel a bit cold, even between friends.",
+          "ko": "친구끼리는 아주 흔한 답이에요. 다만 '응'이 반말이라 선생님, 상사, 윗사람에게는 '네'라고 써요. 'ㅇ' 하나만 보내면 친구 사이에서도 좀 차갑게 느껴질 수 있어요."
+        }
+      },
+      {
+        "h": {
+          "en": "ㅇ, ㅇㅇ, ㅇㅋ, 웅, 넹: what's the difference?",
+          "ko": "ㅇ, ㅇㅇ, ㅇㅋ, 웅, 넹은 뭐가 달라요?"
+        },
+        "p": {
+          "en": "ㅇ: the shortest \"yep\", can sound curt. ㅇㅇ: a normal \"yeah\". ㅇㅋ: \"OK\" (오케이). 웅 / 응응: a softer, cuter \"yeah\". 넹 / 네네: a friendly polite \"yes\", safe with people you don't know well.",
+          "ko": "ㅇ: 가장 짧은 대답이라 무뚝뚝하게 보일 수 있어요. ㅇㅇ: 보통의 '응'. ㅇㅋ: '오케이'. 웅·응응: 더 부드럽고 귀여운 느낌. 넹·네네: 친근한 존댓말이라 잘 모르는 사람에게도 무난해요."
+        }
+      },
+      {
+        "h": {
+          "en": "Example chat",
+          "ko": "예시 대화"
+        },
+        "p": {
+          "en": "A: 내일 7시에 홍대? (Hongdae at 7 tomorrow?) B: ㅇㅇ (yeah). With an older coworker: A: 내일 회의 10시예요. (The meeting is at 10 tomorrow.) B: 네 알겠습니다! (Yes, got it!)",
+          "ko": "친구: \"내일 7시에 홍대?\" → \"ㅇㅇ\". 회사 선배: \"내일 회의 10시예요.\" → \"네 알겠습니다!\""
+        }
+      }
     ]
   },
   {
