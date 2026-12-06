@@ -39,7 +39,9 @@ It is also the childish word for a little boy's private part. Older Koreans used
 
 **노포** (老鋪) is a restaurant or shop that has been open for decades: a short menu, old tables, regulars who have come for 30 years. Young Koreans love them, and "노포 감성" (*old-shop vibe*) is a compliment. The word came from Japanese (*shinise*, 老舗) and is read the Korean way.
 
-It's not rude, but it's a classic mix-up for visitors to Busan: **노포** is also **Nopo station**, the northern end of Busan Metro Line 1, next to Busan's Central Bus Terminal. "노포 가요" can mean "let's go to an old restaurant" or "I'm going to Nopo." Check which one your friend means!
+So why do some Koreans grin at it? Add one syllable and you get **노포경**, which sounds like **포경** (*pogyeong*), the medical word behind **포경수술** (*circumcision*). Say "노포" and a joker may answer "…경?". Silly, but now you know why your friend laughed.
+
+It's also a classic mix-up for visitors to Busan: **노포** is also **Nopo station**, the northern end of Busan Metro Line 1, next to Busan's Central Bus Terminal. "노포 가요" can mean "let's go to an old restaurant" or "I'm going to Nopo." Check which one your friend means!
 
 ## 3. 시발점 (*sibaljeom*): the starting point
 
