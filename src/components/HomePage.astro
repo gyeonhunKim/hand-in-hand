@@ -22,10 +22,10 @@ const doors = [
   { key: 'events', to: 'kpop-korea-now/', img: P('art-ai-concert-crowd'), name: tx('K-pop Events', 'K-pop 이벤트'), text: tx('Concerts, pop-ups and birthday cafés in Korea now', '지금 한국의 콘서트, 팝업, 생일 카페') },
   { key: 'trip', to: 'trip-planner/', img: P('art-ai-trip-desk'), name: tx('Plan Your Trip', '여행 계획하기'), text: tx('Days, budget and where to stay', '일정, 경비, 숙소까지') },
 ];
-// Sections below the buttons: K-culture first, then travel; Learn and Europe further down.
+// Sections below the buttons, in the top menu's order (owner 12-06): travel, K-culture, learn, Europe.
 const secDefs = [
-  { key: 'culture', icon: 'lightstick', to: 'topics/kpop/', name: tx('K-Culture', 'K-컬처'), text: tx('K-pop, idols and the stars of new dramas', 'K-pop, 아이돌, 드라마 속 배우') },
   { key: 'travel', icon: 'street-food', to: 'topics/travel/', name: tx('Korea Travel', '한국 여행'), text: tx('Seoul, Busan, Jeju and K-drama spots', '서울 · 부산 · 제주, 드라마 촬영지') },
+  { key: 'culture', icon: 'lightstick', to: 'topics/kpop/', name: tx('K-Culture', 'K-컬처'), text: tx('K-pop, idols and the stars of new dramas', 'K-pop, 아이돌, 드라마 속 배우') },
   { key: 'learn', icon: 'hangeul', to: 'learn/', name: tx('Learn Korean', '한국어'), text: tx('The words Koreans really use', '한국인이 진짜 쓰는 말') },
   { key: 'europe', icon: 'totes', to: 'from-europe/', name: tx('My Life in Europe', '나의 유럽 생활'), text: tx('A Korean living in Budapest', '부다페스트 사는 한국인') },
 ];
