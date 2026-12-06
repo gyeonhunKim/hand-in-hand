@@ -1,9 +1,9 @@
 ---
-title: "Koreanischer Dating-Slang 2026: Von „Noch auf eine Ramen rein?“ bis zum Hongdae Boy – was Koreaner wirklich meinen"
-description: "Was 라면 먹고 갈래 („Noch Ramen essen?“) wirklich bedeutet, koreanische Flirtsprüche, Situationship-Wörter wie 썸 und 어장관리, das Hongdae-Boy-Meme ohne Pauschalurteile erklärt, Red Flags und ein Quiz mit 10 Fragen: Flirtet er oder ist er nur nett?"
+title: "Koreanischer Dating-Slang 2026: Von „Willst du meine Katze sehen?“ bis zum Hongdae Boy – was Koreaner wirklich meinen"
+description: "Was 고양이 보러 갈래 („Willst du meine Katze sehen?“) wirklich bedeutet und warum 라면 먹고 갈래 heute nach 2001 klingt, koreanische Flirtsprüche, Wörter wie 썸 und 어장관리, das Hongdae-Boy-Meme, Red Flags und ein Quiz mit 10 Fragen."
 category: learn
 sticker: tiger
-thumb: "라면 먹고 갈래?"
+thumb: "고양이 보러 갈래?"
 image: /photos/kto-hongdae.webp
 pubDate: 2026-12-06T08:40:00Z
 sources:
@@ -18,7 +18,7 @@ sources:
   - { title: "Segye Ilbo: Duo-Umfrage, am wenigsten gewünschte Trennung ist „einfach verschwinden“ (Apr. 2019)", url: "https://www.segye.com/newsView/20190423508692" }
 ---
 
-„Kommst du noch auf eine Ramen rein?“ In Korea hat dieser Satz eine berühmte zweite Bedeutung, ungefähr wie „Netflix and chill“. Koreanischer Dating-Slang ändert sich aber schnell, und manches, was auf TikTok als neu gilt, ist zwanzig Jahre alt. Hier sortieren wir: **was jeder Ausdruck wirklich bedeutet, wie aktuell er ist und wann er einfach nur freundlich gemeint ist.** 💘
+„Willst du noch meine Katze sehen?“ Im heutigen Korea ist das die augenzwinkernde Art, jemanden zu sich einzuladen, ungefähr wie „Netflix and chill“. Die ältere Version, „Isst du noch Ramen, bevor du gehst?“, stammt aus einem Film von 2001 und war bis etwa 2020 überall; heute klingt sie etwas altmodisch. Koreanischer Dating-Slang ändert sich schnell, und manches, was auf TikTok als neu gilt, ist zwanzig Jahre alt. Hier sortieren wir: **was jeder Ausdruck wirklich bedeutet, wie aktuell er ist und wann er einfach nur freundlich gemeint ist.** 💘
 
 **Vorweg.** Jeder Satz unten kann völlig harmlos sein, manchmal ist Ramen einfach Ramen. Worte zeigen höchstens Interesse; sie sind nie eine Zustimmung und ersetzen nicht das Nachfragen. Die Chats in diesem Artikel sind **erfundene Beispiele** von uns, keine echten Screenshots.
 
@@ -28,8 +28,8 @@ sources:
 
 | Ausdruck | Herkunft | Noch üblich? |
 |---|---|---|
-| 라면 먹고 갈래? | Film von 2001 | Jeder kennt ihn, heute eher ein **Klassiker-Witz** |
-| 우리 집 고양이 보고 갈래? | Internetwitz der 2010er | Meist ironisch |
+| 라면 먹고 갈래? | Film von 2001 | Bis etwa 2020 sehr verbreitet; heute **altmodisch** |
+| 우리 집 고양이 보러 갈래? | Internetwitz der 2010er | **Heute am häufigsten**, halb im Scherz |
 | 뭐 해? 안 자? / 자니? | zeitlos | Ja, die typische Nachricht spät in der Nacht |
 | 플러팅 / 플러팅 장인 | 2020er | Ja, sehr verbreitet |
 | 유죄인간 | frühe 2020er | Ja; auch Titel eines tvN-Dramas von 2026 |
@@ -42,23 +42,24 @@ sources:
 <figure class="photo"><img src="/photos/art-convenience-store-night.webp" alt="Ein Convenience Store bei Nacht" width="1200" height="800" loading="lazy" /><figcaption>Spät nachts, Becher-Ramen, „nur noch ein Glas“: die Kulisse für viel koreanisches Flirten. Illustration: KChingu</figcaption></figure>
 
 <div class="nuance" data-tone="flirty">
-<p class="nu-k">라면 먹고 갈래? <span>ramyeon meokgo gallae? · „Isst du noch Ramen, bevor du gehst?“</span></p>
-<p><span class="nu-tag">Klassiker · etwas angestaubt</span></p>
-<p><b>Eigentliche Bedeutung:</b> „Willst du noch mit reinkommen?“ – Koreas „Netflix and chill“.</p>
-<p><b>Herkunft:</b> der Film <i>One Fine Spring Day</i> (봄날은 간다, 2001). Die Figur von Lee Young-ae sagt eigentlich „라면 먹을래요?“ („Möchtest du Ramen?“), in Erinnerung blieb aber 라면 먹고 갈래.</p>
-<p><b>Nuance:</b> heute meist als Witz über die Filmszene. Ernst gemeint klingt es schnell kitschig.</p>
-<p><b>Achtung:</b> Ja zu Ramen heißt Ja zu Ramen, sonst nichts.</p>
+<p class="nu-k">우리 집 고양이 보러 갈래? <span>„Willst du meine Katze sehen?“</span></p>
+<p><span class="nu-tag">Heute am häufigsten · verspielt</span></p>
+<p><b>Bedeutung:</b> dieselbe Einladung mit süßerer Ausrede. Im Netz witzelt man: „Es gibt keine Katze.“ Eine Katze anschauen heißt nicht, etwas anderem zuzustimmen.</p>
 </div>
 
 <div class="kchat" data-label="KakaoTalk · erfundenes Beispiel">
 <p class="them">오늘 재밌었어 ㅎㅎ<small>War heute schön</small></p>
-<p class="them">집 앞인데… 라면 먹고 갈래? 😏<small>Bin vor meiner Tür… Ramen?</small></p>
-<p class="me">ㅋㅋㅋ 2001년이야? 다음에!<small>Haha, sind wir in 2001? Ein andermal!</small></p>
+<p class="them">집 앞인데… 우리 집 고양이 보러 갈래? 🐱<small>Bin gleich bei mir… willst du meine Katze sehen?</small></p>
+<p class="me">ㅋㅋㅋ 고양이 진짜 있는 거지? 다음에!<small>Haha, die Katze gibt's aber wirklich, oder? Ein andermal!</small></p>
 </div>
 
 <div class="nuance" data-tone="flirty">
-<p class="nu-k">우리 집 고양이 보고 갈래? <span>„Willst du meine Katze sehen?“</span></p>
-<p><b>Bedeutung:</b> dieselbe Einladung mit süßerer Ausrede. Im Netz witzelt man: „Es gibt keine Katze.“ Eine Katze anschauen heißt nicht, etwas anderem zuzustimmen.</p>
+<p class="nu-k">라면 먹고 갈래? <span>ramyeon meokgo gallae? · „Isst du noch Ramen, bevor du gehst?“</span></p>
+<p><span class="nu-tag">Klassiker · beliebt bis ~2020</span></p>
+<p><b>Eigentliche Bedeutung:</b> „Willst du noch mit reinkommen?“ – Koreas „Netflix and chill“.</p>
+<p><b>Herkunft:</b> der Film <i>One Fine Spring Day</i> (봄날은 간다, 2001). Die Figur von Lee Young-ae sagt eigentlich „라면 먹을래요?“ („Möchtest du Ramen?“), in Erinnerung blieb aber 라면 먹고 갈래.</p>
+<p><b>Nuance:</b> heute meist als Witz über die Filmszene. Ernst gemeint klingt es schnell kitschig.</p>
+<p><b>Achtung:</b> Ja zu Ramen heißt Ja zu Ramen, sonst nichts.</p>
 </div>
 
 <div class="nuance" data-tone="careful">

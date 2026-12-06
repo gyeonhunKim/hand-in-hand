@@ -1,9 +1,9 @@
 ---
-title: "Slang Pacaran Korea 2026: Dari “Mau Makan Ramyeon Dulu?” sampai Hongdae Boy, Apa Arti Sebenarnya?"
-description: "Arti sebenarnya 라면 먹고 갈래 (“mau makan ramyeon dulu?”), kalimat gombal Korea, istilah situationship seperti 썸 dan 어장관리, meme Hongdae boy dijelaskan tanpa menggeneralisasi, red flag, dan kuis 10 soal: dia naksir atau cuma ramah?"
+title: "Slang Pacaran Korea 2026: Dari “Mau Lihat Kucingku?” sampai Hongdae Boy, Apa Arti Sebenarnya?"
+description: "Arti sebenarnya 고양이 보러 갈래 (“mau lihat kucingku?”) dan kenapa 라면 먹고 갈래 sekarang terdengar jadul, kalimat gombal Korea, istilah situationship seperti 썸 dan 어장관리, meme Hongdae boy, red flag, dan kuis 10 soal."
 category: learn
 sticker: tiger
-thumb: "라면 먹고 갈래?"
+thumb: "고양이 보러 갈래?"
 image: /photos/kto-hongdae.webp
 pubDate: 2026-12-06T08:40:00Z
 sources:
@@ -18,7 +18,7 @@ sources:
   - { title: "Segye Ilbo: survei Duo, cara putus yang paling tidak diinginkan adalah “menghilang” (Apr 2019)", url: "https://www.segye.com/newsView/20190423508692" }
 ---
 
-“Mau mampir makan ramyeon dulu?” Di Korea, kalimat ini punya makna kedua yang terkenal, mirip “Netflix and chill”. Tapi slang pacaran Korea cepat berubah, dan sebagian yang viral di TikTok sebenarnya sudah berumur 20 tahun. Di sini kami rapikan: **arti tiap kalimat, masih dipakai atau tidak, dan kapan itu cuma keramahan biasa.** 💘
+“Mau mampir lihat kucingku?” Di Korea sekarang, ini cara iseng untuk mengajak seseorang mampir, mirip “Netflix and chill”. Versi lamanya, “mau makan ramyeon dulu?”, berasal dari film tahun 2001 dan dipakai di mana-mana sampai sekitar 2020; sekarang terdengar agak jadul. Slang pacaran Korea cepat berubah, dan sebagian yang viral di TikTok sebenarnya sudah berumur 20 tahun. Di sini kami rapikan: **arti tiap kalimat, masih dipakai atau tidak, dan kapan itu cuma keramahan biasa.** 💘
 
 **Catatan dulu.** Semua kalimat di bawah bisa saja polos. Kadang ramyeon ya cuma ramyeon. Kata-kata paling jauh menunjukkan ketertarikan; bukan persetujuan, dan tidak menggantikan bertanya langsung. Semua chat di artikel ini adalah **contoh fiktif** buatan kami, bukan tangkapan layar asli.
 
@@ -28,8 +28,8 @@ sources:
 
 | Kalimat | Asal | Masih dipakai? |
 |---|---|---|
-| 라면 먹고 갈래? | film tahun 2001 | Semua tahu, tapi sekarang lebih ke **lelucon klasik** |
-| 우리 집 고양이 보고 갈래? | lelucon internet 2010-an | Kebanyakan bercanda |
+| 라면 먹고 갈래? | film tahun 2001 | Banyak dipakai sampai sekitar 2020; sekarang terdengar **jadul** |
+| 우리 집 고양이 보러 갈래? | lelucon internet 2010-an | **Paling sering didengar sekarang**, setengah bercanda |
 | 뭐 해? 안 자? / 자니? | dari dulu | Ya, chat tengah malam klasik |
 | 플러팅 / 플러팅 장인 | 2020-an | Ya, sangat umum |
 | 유죄인간 | awal 2020-an | Ya; juga judul drama tvN 2026 |
@@ -42,23 +42,24 @@ sources:
 <figure class="photo"><img src="/photos/art-convenience-store-night.webp" alt="Minimarket di malam hari" width="1200" height="800" loading="lazy" /><figcaption>Tengah malam, ramyeon cup, “satu gelas lagi”: latar banyak momen PDKT ala Korea. Ilustrasi: KChingu</figcaption></figure>
 
 <div class="nuance" data-tone="flirty">
-<p class="nu-k">라면 먹고 갈래? <span>ramyeon meokgo gallae? · “Mau makan ramyeon dulu sebelum pulang?”</span></p>
-<p><span class="nu-tag">Klasik · agak jadul</span></p>
-<p><b>Arti sebenarnya:</b> “Mau masuk dan mampir sebentar?” Versi Korea dari “Netflix and chill”.</p>
-<p><b>Asal:</b> film <i>One Fine Spring Day</i> (봄날은 간다, 2001). Tokoh Lee Young-ae sebenarnya bilang “라면 먹을래요?” (“Mau ramyeon?”), tapi orang mengingatnya sebagai 라면 먹고 갈래.</p>
-<p><b>Nuansa:</b> sekarang lebih sering diucapkan sebagai candaan, memparodikan adegan itu. Kalau serius, bisa terdengar cringe.</p>
-<p><b>Hati-hati:</b> bilang iya untuk ramyeon artinya iya untuk ramyeon, bukan yang lain. Kalau kamu tidak ingin masuk ke rumah seseorang, tolak saja dengan sopan.</p>
+<p class="nu-k">우리 집 고양이 보러 갈래? <span>“Mau lihat kucingku?”</span></p>
+<p><span class="nu-tag">Paling dipakai sekarang · iseng</span></p>
+<p><b>Arti:</b> ajakan yang sama dengan alasan yang lebih imut. Di internet orang bercanda “kucingnya nggak ada”. Mau lihat kucing bukan berarti setuju pada hal lain.</p>
 </div>
 
 <div class="kchat" data-label="KakaoTalk · contoh fiktif">
 <p class="them">오늘 재밌었어 ㅎㅎ<small>Hari ini seru</small></p>
-<p class="them">집 앞인데… 라면 먹고 갈래? 😏<small>Udah di depan rumahku… mau ramyeon?</small></p>
-<p class="me">ㅋㅋㅋ 2001년이야? 다음에!<small>Wkwk ini tahun 2001? Lain kali ya!</small></p>
+<p class="them">집 앞인데… 우리 집 고양이 보러 갈래? 🐱<small>Udah dekat rumahku… mau lihat kucingku?</small></p>
+<p class="me">ㅋㅋㅋ 고양이 진짜 있는 거지? 다음에!<small>Wkwk kucingnya beneran ada kan? Lain kali ya!</small></p>
 </div>
 
 <div class="nuance" data-tone="flirty">
-<p class="nu-k">우리 집 고양이 보고 갈래? <span>“Mau lihat kucingku?”</span></p>
-<p><b>Arti:</b> ajakan yang sama dengan alasan yang lebih imut. Di internet orang bercanda “kucingnya nggak ada”. Mau lihat kucing bukan berarti setuju pada hal lain.</p>
+<p class="nu-k">라면 먹고 갈래? <span>ramyeon meokgo gallae? · “Mau makan ramyeon dulu sebelum pulang?”</span></p>
+<p><span class="nu-tag">Klasik · populer sampai ~2020</span></p>
+<p><b>Arti sebenarnya:</b> “Mau masuk dan mampir sebentar?” Versi Korea dari “Netflix and chill”.</p>
+<p><b>Asal:</b> film <i>One Fine Spring Day</i> (봄날은 간다, 2001). Tokoh Lee Young-ae sebenarnya bilang “라면 먹을래요?” (“Mau ramyeon?”), tapi orang mengingatnya sebagai 라면 먹고 갈래.</p>
+<p><b>Nuansa:</b> sekarang lebih sering diucapkan sebagai candaan, memparodikan adegan itu. Kalau serius, bisa terdengar cringe.</p>
+<p><b>Hati-hati:</b> bilang iya untuk ramyeon artinya iya untuk ramyeon, bukan yang lain. Kalau kamu tidak ingin masuk ke rumah seseorang, tolak saja dengan sopan.</p>
 </div>
 
 <div class="nuance" data-tone="careful">

@@ -1,9 +1,9 @@
 ---
-title: "Koreai randiszleng 2026: a „feljössz egy ramenre?”-től a Hongdae boyig – mit jelent valójában?"
-description: "Mit jelent valójában a 라면 먹고 갈래 („eszel egy ramyeont?”), koreai csajozós/pasizós mondatok, situationship-szavak, mint a 썸 és a 어장관리, a Hongdae boy mém általánosítás nélkül, intő jelek és egy 10 kérdéses kvíz: flörtöl vagy csak kedves?"
+title: "Koreai randiszleng 2026: a „megnézed a macskámat?”-tól a Hongdae boyig – mit jelent valójában?"
+description: "Mit jelent valójában a 고양이 보러 갈래 („megnézed a macskámat?”), és miért hangzik ma 2001-esnek a 라면 먹고 갈래, koreai flörtölős mondatok, szavak, mint a 썸 és a 어장관리, a Hongdae boy mém, intő jelek és egy 10 kérdéses kvíz."
 category: learn
 sticker: tiger
-thumb: "라면 먹고 갈래?"
+thumb: "고양이 보러 갈래?"
 image: /photos/kto-hongdae.webp
 pubDate: 2026-12-06T08:40:00Z
 sources:
@@ -18,7 +18,7 @@ sources:
   - { title: "Segye Ilbo: Duo-felmérés, a legkevésbé kívánt szakítás az „eltűnés” (2019. ápr.)", url: "https://www.segye.com/newsView/20190423508692" }
 ---
 
-„Feljössz még egy ramenre?” Koreában ennek a mondatnak híres második jelentése van, nagyjából mint a „Netflix and chill”-nek. A koreai randiszleng viszont gyorsan változik, és amit a TikTok újdonságként árul, az néha húszéves. Itt rendet teszünk: **mit jelent valójában az egyes kifejezés, mennyire friss, és mikor csak egyszerű kedvesség.** 💘
+„Feljössz megnézni a macskámat?” A mai Koreában így hívnak fel valakit félig viccesen, nagyjából mint a „Netflix and chill”. A régebbi változat, a „feljössz egy ramenre?”, egy 2001-es filmből jön, és kb. 2020-ig mindenhol hallani lehetett; ma már kicsit régimódi. A koreai randiszleng gyorsan változik, és amit a TikTok újdonságként árul, az néha húszéves. Itt rendet teszünk: **mit jelent valójában az egyes kifejezés, mennyire friss, és mikor csak egyszerű kedvesség.** 💘
 
 **Előre szólunk.** Bármelyik mondat lehet teljesen ártatlan; néha a ramen tényleg csak ramen. A szavak legfeljebb érdeklődést mutatnak, beleegyezést soha, és nem helyettesítik a kérdezést. A cikkben szereplő chatek **általunk kitalált példák**, nem valódi képernyőképek.
 
@@ -28,8 +28,8 @@ sources:
 
 | Kifejezés | Eredet | Használják még? |
 |---|---|---|
-| 라면 먹고 갈래? | 2001-es film | Mindenki ismeri, ma inkább **klasszikus poén** |
-| 우리 집 고양이 보고 갈래? | 2010-es évekbeli netes vicc | Többnyire viccből |
+| 라면 먹고 갈래? | 2001-es film | Kb. 2020-ig nagyon gyakori; ma **régimódi** |
+| 우리 집 고양이 보러 갈래? | 2010-es évekbeli netes vicc | **Ma ezt hallod a leggyakrabban**, félig viccből |
 | 뭐 해? 안 자? / 자니? | örökzöld | Igen, a tipikus éjféli üzenet |
 | 플러팅 / 플러팅 장인 | 2020-as évek | Igen, nagyon gyakori |
 | 유죄인간 | 2020-as évek eleje | Igen; egy 2026-os tvN-dráma címe is |
@@ -42,23 +42,24 @@ sources:
 <figure class="photo"><img src="/photos/art-convenience-store-night.webp" alt="Éjszakai kisbolt" width="1200" height="800" loading="lazy" /><figcaption>Késő éjjel, poharas ramen, „csak még egy pohárral”: a koreai flört gyakori díszlete. Illusztráció: KChingu</figcaption></figure>
 
 <div class="nuance" data-tone="flirty">
-<p class="nu-k">라면 먹고 갈래? <span>ramjon mokko kalle? · „Eszel egy ramyeont, mielőtt elmész?”</span></p>
-<p><span class="nu-tag">Klasszikus · kicsit régi</span></p>
-<p><b>Valódi jelentés:</b> „Nem jössz be még egy kicsit?” A koreai „Netflix and chill”.</p>
-<p><b>Eredet:</b> a <i>One Fine Spring Day</i> (봄날은 간다, 2001) című film. Lee Young-ae szereplője valójában azt mondja: „라면 먹을래요?” („Kérsz ramyeont?”), de az emlékezetben 라면 먹고 갈래 maradt.</p>
-<p><b>Árnyalat:</b> ma többnyire viccből mondják, a jelenetet parodizálva. Komolyan mondva kissé giccses.</p>
-<p><b>Figyelem:</b> igent mondani a ramenre annyit jelent, hogy igent mondtál a ramenre, semmi mást.</p>
+<p class="nu-k">우리 집 고양이 보러 갈래? <span>„Megnézed a macskámat?”</span></p>
+<p><span class="nu-tag">Ma a leggyakoribb · játékos</span></p>
+<p><b>Jelentés:</b> ugyanaz a meghívás, cukibb ürüggyel. A neten azzal viccelnek, hogy „nincs is macska”. Ha megnézed a macskát, az nem jelent beleegyezést másba.</p>
 </div>
 
 <div class="kchat" data-label="KakaoTalk · kitalált példa">
 <p class="them">오늘 재밌었어 ㅎㅎ<small>Jó volt ma</small></p>
-<p class="them">집 앞인데… 라면 먹고 갈래? 😏<small>Itt vagyok a házam előtt… ramen?</small></p>
-<p class="me">ㅋㅋㅋ 2001년이야? 다음에!<small>Haha, 2001 van? Majd máskor!</small></p>
+<p class="them">집 앞인데… 우리 집 고양이 보러 갈래? 🐱<small>Mindjárt otthon vagyok… megnézed a macskámat?</small></p>
+<p class="me">ㅋㅋㅋ 고양이 진짜 있는 거지? 다음에!<small>Haha, ugye tényleg van macska? Majd máskor!</small></p>
 </div>
 
 <div class="nuance" data-tone="flirty">
-<p class="nu-k">우리 집 고양이 보고 갈래? <span>„Megnézed a macskámat?”</span></p>
-<p><b>Jelentés:</b> ugyanaz a meghívás, cukibb ürüggyel. A neten azzal viccelnek, hogy „nincs is macska”. Ha megnézed a macskát, az nem jelent beleegyezést másba.</p>
+<p class="nu-k">라면 먹고 갈래? <span>ramjon mokko kalle? · „Eszel egy ramyeont, mielőtt elmész?”</span></p>
+<p><span class="nu-tag">Klasszikus · kb. 2020-ig divatos</span></p>
+<p><b>Valódi jelentés:</b> „Nem jössz be még egy kicsit?” A koreai „Netflix and chill”.</p>
+<p><b>Eredet:</b> a <i>One Fine Spring Day</i> (봄날은 간다, 2001) című film. Lee Young-ae szereplője valójában azt mondja: „라면 먹을래요?” („Kérsz ramyeont?”), de az emlékezetben 라면 먹고 갈래 maradt.</p>
+<p><b>Árnyalat:</b> ma többnyire viccből mondják, a jelenetet parodizálva. Komolyan mondva kissé giccses.</p>
+<p><b>Figyelem:</b> igent mondani a ramenre annyit jelent, hogy igent mondtál a ramenre, semmi mást.</p>
 </div>
 
 <div class="nuance" data-tone="careful">

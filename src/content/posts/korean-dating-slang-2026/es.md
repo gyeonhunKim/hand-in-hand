@@ -1,9 +1,9 @@
 ---
-title: "Jerga coreana del amor 2026: de “¿subes a comer ramen?” al Hongdae boy, lo que de verdad significan"
-description: "Qué significa de verdad 라면 먹고 갈래 (“¿comemos ramen?”), frases para ligar en coreano, palabras de situationship como 썸 y 어장관리, el meme del Hongdae boy explicado sin generalizar, banderas rojas y un test de 10 preguntas: ¿está ligando o solo es amable?"
+title: "Jerga coreana del amor 2026: de “¿vienes a ver a mi gato?” al Hongdae boy, lo que de verdad significan"
+description: "Qué significa de verdad 고양이 보러 갈래 (“¿vienes a ver a mi gato?”) y por qué 라면 먹고 갈래 ya suena a 2001, frases para ligar en coreano, palabras como 썸 y 어장관리, el meme del Hongdae boy, banderas rojas y un test de 10 preguntas."
 category: learn
 sticker: tiger
-thumb: "라면 먹고 갈래?"
+thumb: "고양이 보러 갈래?"
 image: /photos/kto-hongdae.webp
 pubDate: 2026-12-06T08:40:00Z
 sources:
@@ -18,7 +18,7 @@ sources:
   - { title: "Segye Ilbo: encuesta de Duo, la ruptura menos deseada es “desaparecer” (abr. 2019)", url: "https://www.segye.com/newsView/20190423508692" }
 ---
 
-“¿Quieres subir a comer ramen?” En Corea esa frase tiene un doble sentido famoso, parecido al “Netflix and chill”. Pero la jerga coreana del amor cambia rápido, y parte de lo que circula en TikTok tiene veinte años. Aquí lo ordenamos: **qué significa cada frase, si se sigue usando y cuándo es solo amabilidad.** 💘
+“¿Vienes a ver a mi gato?” En la Corea de hoy es la forma pícara de invitar a alguien a casa, parecida al “Netflix and chill”. La versión antigua, “¿comes ramen antes de irte?”, viene de una película de 2001 y se usó muchísimo hasta más o menos 2020; ahora suena un poco anticuada. La jerga coreana del amor cambia rápido, y parte de lo que circula en TikTok tiene veinte años. Aquí lo ordenamos: **qué significa cada frase, si se sigue usando y cuándo es solo amabilidad.** 💘
 
 **Antes de empezar.** Todas estas frases pueden ser inocentes: a veces el ramen es solo ramen. Las palabras, como mucho, muestran interés; nunca son consentimiento y no sustituyen a preguntar. Los chats de este artículo son **ejemplos inventados** por nosotros, no capturas reales.
 
@@ -28,8 +28,8 @@ sources:
 
 | Frase | Origen | ¿Se usa hoy? |
 |---|---|---|
-| 라면 먹고 갈래? | película de 2001 | Todo el mundo la conoce, pero hoy es un **chiste clásico** |
-| 우리 집 고양이 보고 갈래? | broma de internet de los 2010 | Sobre todo en broma |
+| 라면 먹고 갈래? | película de 2001 | Se usó muchísimo hasta ~2020; hoy suena **anticuada** |
+| 우리 집 고양이 보러 갈래? | broma de internet de los 2010 | **La que más se oye hoy**, medio en broma |
 | 뭐 해? 안 자? / 자니? | de siempre | Sí, el típico mensaje de madrugada |
 | 플러팅 / 플러팅 장인 | años 2020 | Sí, muy común |
 | 유죄인간 | principios de los 2020 | Sí; también título de un drama de tvN de 2026 |
@@ -42,23 +42,24 @@ sources:
 <figure class="photo"><img src="/photos/art-convenience-store-night.webp" alt="Una tienda de conveniencia de noche" width="1200" height="800" loading="lazy" /><figcaption>Madrugada, ramen de vaso y “solo una copa más”: el escenario de mucho ligoteo coreano. Ilustración: KChingu</figcaption></figure>
 
 <div class="nuance" data-tone="flirty">
-<p class="nu-k">라면 먹고 갈래? <span>ramyeon meokgo gallae? · “¿Comes ramen antes de irte?”</span></p>
-<p><span class="nu-tag">Clásica · algo pasada</span></p>
-<p><b>Significado real:</b> “¿Quieres entrar un rato?”. El “Netflix and chill” coreano.</p>
-<p><b>Origen:</b> la película <i>One Fine Spring Day</i> (봄날은 간다, 2001). En realidad el personaje de Lee Young-ae dice “라면 먹을래요?” (“¿Quieres ramen?”), pero la gente la recuerda como 라면 먹고 갈래.</p>
-<p><b>Matiz:</b> hoy casi siempre se dice en broma, parodiando la escena. En serio puede sonar cursi.</p>
-<p><b>Ojo:</b> decir sí al ramen es decir sí al ramen, nada más.</p>
+<p class="nu-k">우리 집 고양이 보러 갈래? <span>“¿Quieres ver a mi gato?”</span></p>
+<p><span class="nu-tag">La más usada hoy · en broma</span></p>
+<p><b>Significado:</b> la misma invitación con una excusa más tierna. En internet se bromea con que “no hay gato”. Ir a ver un gato no es aceptar nada más.</p>
 </div>
 
 <div class="kchat" data-label="KakaoTalk · ejemplo inventado">
 <p class="them">오늘 재밌었어 ㅎㅎ<small>Hoy me lo pasé bien</small></p>
-<p class="them">집 앞인데… 라면 먹고 갈래? 😏<small>Estoy en mi casa… ¿ramen?</small></p>
-<p class="me">ㅋㅋㅋ 2001년이야? 다음에!<small>Jajaja, ¿estamos en 2001? ¡Otro día!</small></p>
+<p class="them">집 앞인데… 우리 집 고양이 보러 갈래? 🐱<small>Estoy cerca de casa… ¿vienes a ver a mi gato?</small></p>
+<p class="me">ㅋㅋㅋ 고양이 진짜 있는 거지? 다음에!<small>Jajaja, el gato existe, ¿verdad? ¡Otro día!</small></p>
 </div>
 
 <div class="nuance" data-tone="flirty">
-<p class="nu-k">우리 집 고양이 보고 갈래? <span>“¿Quieres ver a mi gato?”</span></p>
-<p><b>Significado:</b> la misma invitación con una excusa más tierna. En internet se bromea con que “no hay gato”. Ir a ver un gato no es aceptar nada más.</p>
+<p class="nu-k">라면 먹고 갈래? <span>ramyeon meokgo gallae? · “¿Comes ramen antes de irte?”</span></p>
+<p><span class="nu-tag">Clásica · de moda hasta ~2020</span></p>
+<p><b>Significado real:</b> “¿Quieres entrar un rato?”. El “Netflix and chill” coreano.</p>
+<p><b>Origen:</b> la película <i>One Fine Spring Day</i> (봄날은 간다, 2001). En realidad el personaje de Lee Young-ae dice “라면 먹을래요?” (“¿Quieres ramen?”), pero la gente la recuerda como 라면 먹고 갈래.</p>
+<p><b>Matiz:</b> hoy casi siempre se dice en broma, parodiando la escena. En serio puede sonar cursi.</p>
+<p><b>Ojo:</b> decir sí al ramen es decir sí al ramen, nada más.</p>
 </div>
 
 <div class="nuance" data-tone="careful">
