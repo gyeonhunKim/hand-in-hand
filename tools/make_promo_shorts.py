@@ -146,6 +146,11 @@ def load_bg(b):
     im = Image.open(ROOT / f'public/photos/{b}.webp').convert('RGB')
     return im.filter(ImageFilter.GaussianBlur(2)) if b.startswith('art-') else im
 
+MASCOTS = ['mina', 'jun', 'sora', 'minho']  # owner's AI-made mascot characters (public/stickers/mascot, labelled on screen)
+def mascot(name):
+    m = Image.open(ROOT / f'public/stickers/mascot/{name}.webp').convert('RGBA')
+    h = 500; return m.resize((int(m.width * h / m.height), h), Image.LANCZOS)
+
 def render(name, slides):
     path = OUT / f'{name}.mp4'
     durs = [s.get('d', SLIDE) for s in slides[:-1]] + [slides[-1].get('d', LAST)]
@@ -162,12 +167,14 @@ def render(name, slides):
         big = k == 0; last = k == n - 1
         words, lh = build_text(s['t'], big)
         nlines = words[-1][2] + 1; block = lh * nlines
-        top = int(H * (0.40 if big else 0.56)) - block // 2
+        top = int(H * (0.40 if big else 0.44 if last else 0.56)) - block // 2
         num = pill(str(s['n']), F('Black', 60), PINK, 'white') if 'n' in s else None
         cta = pill(s.get('cta', 'Full guide · link in bio'), F('Black', 46), ACCENT, (20, 20, 20)) if last else None
         url = pill('kchingu.net', F('Bold', 40), (255, 255, 255, 235), (20, 20, 20)) if last and 'kchingu.net' not in s.get('cta', '') else None
         ai = pill('AI illustration', ai_font, (0, 0, 0, 150), (255, 255, 255)) if s.get('ai') else None
         credit = s.get('credit', '')
+        mas = mascot(s.get('mascot', MASCOTS[zlib.crc32(name.encode()) % 4])) if last and s.get('mascot', 1) else None
+        mlabel = pill('AI illustration', F('Bold', 24), (0, 0, 0, 150), (255, 255, 255)) if mas else None
         fx, fy = s.get('focus', (0.5, 0.5)); z0, z1 = s.get('zoom', (1.04, 1.16) if k % 2 == 0 else (1.16, 1.04))
         nfr = int(durs[k] * FPS); nf = int(FADE * FPS); bg = bgs[s['bg']]
         for i in range(nfr):
@@ -203,6 +210,11 @@ def render(name, slides):
                     c2 = fade_alpha(cta.resize((int(cta.width * b), int(cta.height * b))), a)
                     fr.alpha_composite(c2, (CX - c2.width // 2, y + 60))
                     if url: fr.alpha_composite(fade_alpha(url, a), (CX - url.width // 2, y + 60 + cta.height + 30))
+            if mas:
+                a = ease((t - 0.25) / 0.45); bob = int(8 * np.sin(t * 5))
+                mx = W - SAFE_R - mas.width + 60; my = H - mas.height - 30 + int(260 * (1 - a)) + bob
+                fr.alpha_composite(fade_alpha(mas, min(1, a * 1.5)), (mx, my))
+                if a > 0.5: fr.alpha_composite(mlabel, (mx + mas.width // 2 - mlabel.width // 2, H - 52))
             fr = fr.convert('RGB')
             if prev is not None and i < nf: fr = Image.blend(prev, fr, (i + 1) / (nf + 1))
             p.stdin.write(fr.tobytes())
