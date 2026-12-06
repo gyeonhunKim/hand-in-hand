@@ -1,0 +1,141 @@
+---
+// /korean-name/: "My name in Korean": English / European / Asian names → Hangul, in the browser (nothing sent anywhere).
+// Engine: src/lib/hangul-name.js (common-name dictionary first, then a rule-based guess labelled "approximate").
+import { mk } from '../i18n/tr';
+import Base from '../layouts/Base.astro';
+import { href, type Lang } from '../i18n/ui';
+interface Props { lang: Lang }
+const { lang } = Astro.props; const tx = mk(lang);
+const title = tx('Your Name in Korean: Free Hangul Name Converter (with Pronunciation)', '영어 이름 한글 표기 변환기: 외국 이름을 한글로 (발음 듣기)');
+const desc = tx('Type your name and see it in Korean Hangul in one second, with romanization, a listen button and other spellings. 400+ common first names and surnames with their usual Korean spelling, plus a free writing worksheet.',
+  '영어·유럽·인도네시아·일본 이름을 넣으면 한글 표기가 바로 나와요. 로마자, 발음 듣기, 다른 표기까지. 흔한 이름·성 400개 이상은 실제로 많이 쓰는 표기로 보여 줘요.');
+const examples = ['Emma', 'Liam', 'Sofia', 'Lukas', 'Olivia', 'Putri', 'Mateo', 'Chloe', 'Anna Smith'];
+const T = {
+  known: tx('✅ The usual Korean spelling of this name', '✅ 실제로 많이 쓰는 표기'),
+  approx: tx('🤔 Approximate: Korean spells names by sound, so ask a Korean friend if it sounds right', '🤔 대략적인 표기: 이름은 소리대로 적으니, 발음이 맞는지 한국인 친구에게 확인해 보세요'),
+  also: tx('Also written', '다른 표기'),
+  copied: tx('Copied!', '복사했어요!'),
+  empty: tx('Type a name in English letters (A–Z).', '영문 알파벳(A–Z)으로 이름을 입력해 주세요.'),
+};
+const faq = [
+  [tx('Is this my "official" Korean name?', '이게 공식 한글 이름인가요?'),
+   tx('It is how Koreans would write your name in Hangul, by sound. There is no single official spelling for foreign first names: the National Institute of the Korean Language has rules, but name tags, K-pop stage names and cafés often use popular spellings. Pick the one that sounds most like you.', '외국 이름을 소리대로 한글로 적은 표기예요. 국립국어원 외래어 표기법이 있지만, 이름표나 아이돌 활동명, 카페에서는 흔히 쓰는 표기도 많이 써요. 내 발음에 가장 가까운 걸 고르면 돼요.')],
+  [tx('Why does my name have two spellings?', '왜 표기가 두 가지인가요?'),
+   tx('Because the same letters sound different in different languages. English "Paul" is 폴, German "Paul" is 파울. Choose how you say your name.', '같은 철자도 언어마다 발음이 달라서예요. 영어 Paul은 폴, 독일어 Paul은 파울. 내가 말하는 발음을 따르세요.')],
+  [tx('Does a Korean name have the family name first?', '한국 이름은 성이 먼저인가요?'),
+   tx('Korean names put the family name first (김민지 = Kim Minji). For a foreign name, Koreans usually keep your order: Anna Smith → 안나 스미스.', '네, 한국 이름은 성이 먼저예요(김민지). 외국 이름은 보통 원래 순서대로 써요: Anna Smith → 안나 스미스.')],
+  [tx('Is my name sent anywhere?', '입력한 이름이 어딘가로 전송되나요?'),
+   tx('No. The converter runs in your browser; nothing is saved or uploaded.', '아니요. 변환은 브라우저 안에서만 이루어지고, 저장하거나 전송하지 않아요.')],
+];
+const jsonLd = { '@context': 'https://schema.org', '@graph': [
+  { '@type': 'WebApplication', name: title, url: `https://kchingu.net${href(lang, 'korean-name/')}`, applicationCategory: 'EducationalApplication', operatingSystem: 'Any', offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' }, inLanguage: lang },
+  { '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
+] };
+---
+<Base lang={lang} title={title} description={desc} altPath="korean-name/" jsonLd={jsonLd}>
+  <div class="kn">
+    <h1>{tx('🇰🇷 Your name in Korean', '🇰🇷 외국 이름을 한글로')}</h1>
+    <p class="lead">{tx('Type your name in English letters and see how Koreans write it in Hangul.', '영문 이름을 넣으면 한국에서 어떻게 적는지 한글로 보여 줘요.')}</p>
+    <form class="kn-form" data-form>
+      <input type="text" name="n" maxlength="60" autocomplete="off" spellcheck="false" placeholder={tx('e.g. Emma or Anna Smith', '예: Emma, Anna Smith')} aria-label={tx('Your name', '이름')} />
+      <button type="submit">{tx('Convert', '변환')}</button>
+    </form>
+    <p class="kn-ex">{examples.map((e) => <button type="button" data-ex={e}>{e}</button>)}</p>
+
+    <div class="kn-out" data-out hidden aria-live="polite">
+      <p class="kn-ko" data-ko></p>
+      <p class="kn-rom" data-rom></p>
+      <ul class="kn-words" data-words></ul>
+      <p class="kn-acts">
+        <button type="button" data-speak>🔊 {tx('Listen', '듣기')}</button>
+        <button type="button" data-copy>📋 {tx('Copy', '복사')}</button>
+        <a data-practice href={href(lang, 'writing-practice/')}>✍️ {tx('Practise writing it', '따라 쓰기 연습지')}</a>
+      </p>
+    </div>
+    <p class="kn-err" data-err hidden>{T.empty}</p>
+
+    <section class="kn-info">
+      <h2>{tx('How Korean writes foreign names', '외국 이름은 어떻게 적을까')}</h2>
+      <ul>
+        <li>{tx('Korean spells names by sound, not spelling: Sophie → 소피 (the "ph" is just f).', '철자가 아니라 소리대로 적어요: Sophie → 소피 (ph는 f 소리).')}</li>
+        <li>{tx('Korean has no f, v, z or th: they become ㅍ, ㅂ, ㅈ and ㅅ/ㄷ (Victor → 빅터, Zoe → 조이).', '한국어엔 f, v, z, th가 없어서 ㅍ, ㅂ, ㅈ, ㅅ/ㄷ로 적어요 (Victor → 빅터, Zoe → 조이).')}</li>
+        <li>{tx('Stray consonants get a soft "eu" (ㅡ): Chris → 크리스, Max → 맥스.', '받침으로 못 쓰는 자음엔 ㅡ를 붙여요: Chris → 크리스, Max → 맥스.')}</li>
+        <li>{tx('An L in the middle often doubles: Ella → 엘라, Lily → 릴리.', '가운데 L은 겹쳐 적는 경우가 많아요: Ella → 엘라, Lily → 릴리.')}</li>
+      </ul>
+      <p>{tx('More rules and 80 common names: ', '규칙과 흔한 이름 80개: ')}<a href={href(lang, 'posts/write-your-name-in-korean/')}>{tx('How to write your name in Korean', '내 이름 한글로 쓰는 법')}</a> · <a href={href(lang, 'posts/korean-names-explained/')}>{tx('How Korean names work', '한국 이름의 구조')}</a></p>
+    </section>
+
+    <section class="kn-faq">
+      <h2>FAQ</h2>
+      {faq.map(([q, a]) => <details><summary>{q}</summary><p>{a}</p></details>)}
+    </section>
+  </div>
+  <script type="application/json" data-kn-t set:html={JSON.stringify(T)} />
+</Base>
+
+<script>
+  import { convert, romanize } from '../lib/hangul-name.js';
+  const T = JSON.parse(document.querySelector('[data-kn-t]')!.textContent || '{}');
+  const form = document.querySelector<HTMLFormElement>('[data-form]')!;
+  const input = form.querySelector('input')!;
+  const out = document.querySelector<HTMLElement>('[data-out]')!;
+  const err = document.querySelector<HTMLElement>('[data-err]')!;
+  const practice = document.querySelector<HTMLAnchorElement>('[data-practice]')!;
+  const base = practice.getAttribute('href')!;
+  let current = '';
+  function run(name: string, push = true) {
+    const res = convert(name);
+    if (!res.length) { out.hidden = true; err.hidden = false; return; }
+    err.hidden = true; out.hidden = false;
+    current = res.map((r) => r.ko[0]).join(' ');
+    out.querySelector('[data-ko]')!.textContent = current;
+    out.querySelector('[data-rom]')!.textContent = res.map((r) => romanize(r.ko[0])).join(' / ');
+    const ul = out.querySelector('[data-words]')!;
+    ul.replaceChildren(...res.map((r) => {
+      const li = document.createElement('li');
+      const b = document.createElement('b'); b.textContent = `${r.word} → ${r.ko[0]}`;
+      const note = document.createElement('small'); note.textContent = r.known ? T.known : T.approx; note.className = r.known ? 'ok' : 'ap';
+      li.append(b);
+      if (r.ko.length > 1) { const alt = document.createElement('span'); alt.textContent = ` · ${T.also}: ${r.ko.slice(1).join(', ')}`; li.append(alt); }
+      li.append(document.createElement('br'), note); return li;
+    }));
+    practice.href = `${base}?${new URLSearchParams({ t: `${current} | ${name.trim()}`, title: name.trim().slice(0, 60) })}`;
+    if (push) history.replaceState(null, '', `?n=${encodeURIComponent(name.trim())}`);
+  }
+  form.addEventListener('submit', (e) => { e.preventDefault(); run(input.value); });
+  document.querySelectorAll<HTMLButtonElement>('[data-ex]').forEach((b) => b.addEventListener('click', () => { input.value = b.dataset.ex!; run(input.value); }));
+  document.querySelector('[data-speak]')!.addEventListener('click', () => {
+    try { const u = new SpeechSynthesisUtterance(current); u.lang = 'ko-KR'; u.rate = 0.8; speechSynthesis.cancel(); speechSynthesis.speak(u); } catch {}
+  });
+  const copyBtn = document.querySelector<HTMLButtonElement>('[data-copy]')!;
+  copyBtn.addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText(current); const t = copyBtn.textContent; copyBtn.textContent = '✅ ' + T.copied; setTimeout(() => (copyBtn.textContent = t), 1500); } catch {}
+  });
+  const q = new URLSearchParams(location.search).get('n');
+  if (q) { input.value = q.slice(0, 60); run(input.value, false); }
+</script>
+
+<style>
+  .kn { max-width: 640px; margin: 0 auto; }
+  .lead { color: var(--muted); margin-top: -4px; }
+  .kn-form { display: flex; gap: 8px; margin: 18px 0 10px; }
+  .kn-form input { flex: 1; min-width: 0; font: inherit; font-size: 1.1rem; padding: 12px 14px; border: 2px solid var(--line); border-radius: 14px; background: var(--card, #fff); color: var(--text); }
+  .kn-form input:focus { outline: none; border-color: var(--accent); }
+  .kn-form button { font: inherit; font-weight: 800; padding: 0 20px; border: 0; border-radius: 14px; background: var(--accent); color: #fff; cursor: pointer; }
+  .kn-ex { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 18px; }
+  .kn-ex button { font: inherit; font-size: .85rem; padding: 5px 12px; border: 1px solid var(--line); border-radius: 999px; background: var(--card, #fff); color: var(--text); cursor: pointer; }
+  .kn-out { text-align: center; padding: 22px 18px; border: 1px solid var(--line); border-radius: 18px; background: linear-gradient(135deg, #fff5f7, #f3f0ff); }
+  .kn-ko { font-size: clamp(2.4rem, 11vw, 3.6rem); font-weight: 900; margin: 0; line-height: 1.2; word-break: keep-all; }
+  .kn-rom { color: var(--muted); margin: 4px 0 12px; }
+  .kn-words { list-style: none; padding: 0; margin: 0 0 14px; display: grid; gap: 8px; text-align: left; }
+  .kn-words :global(li) { background: var(--card, #fff); border-radius: 12px; padding: 10px 12px; font-size: .95rem; }
+  .kn-words :global(small) { font-size: .8rem; color: var(--muted); }
+  .kn-words :global(small.ok) { color: #1d7a45; }
+  .kn-acts { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 0; }
+  .kn-acts button, .kn-acts a { font: inherit; font-weight: 700; font-size: .9rem; padding: 9px 14px; border: 1px solid var(--line); border-radius: 999px; background: var(--card, #fff); color: var(--text); text-decoration: none; cursor: pointer; }
+  .kn-err { color: var(--accent); }
+  .kn-info, .kn-faq { margin-top: 28px; }
+  .kn-info li { margin-bottom: 6px; }
+  .kn-faq details { border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px; margin-bottom: 8px; background: var(--card, #fff); }
+  .kn-faq summary { font-weight: 700; cursor: pointer; }
+</style>

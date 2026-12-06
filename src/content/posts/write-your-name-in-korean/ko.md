@@ -100,6 +100,8 @@ pubDate: 2026-12-03T10:51:00Z
 - 👉 [호텔 한국어](/ko/posts/korean-phrases-for-hotels/)
 
 ## 써 보기
+👉 **자동 변환기:** 영문 이름을 넣으면 한글 표기와 발음이 바로 나와요: [외국 이름 한글 변환기](/ko/korean-name/)
+
 댓글에 이름을 한글로 써 보라고 하세요. 제가 확인해 드릴게요! 💬
 
 <div class="kcorner">

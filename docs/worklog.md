@@ -133,6 +133,7 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - 'What the subtitles missed' episode posts (need the owner's 3–5 scene notes per episode)
 
 ## Done
+- 2026-12-06 (P, owner): tool `/korean-name/` (en, ko): name → Hangul. `src/lib/hangul-name.js` = 400+ name/surname dictionary (usual spellings, alts) + rule-based guess (labelled approximate) + romanize; listen (speechSynthesis), copy, link to /writing-practice/ with ?t=. Linked from write-your-name-in-korean + footer. Ideas next: idol birthday calendar, per-member birthday pages.
 - 2026-12-06 (P, owner): idol-trip series: + tws-shinyu-hometown-yesan-trip (en, ko; Yeongoji S2 ep5 + Weverse "예산 사과 신유"); added `series: idoltrip` to bts-mv-filming-locations-korea, bts-places-in-korea-army-guide, blackpink-places-in-korea-blink-guide, seoul-kpop-places-guide, kpop-demon-hunters-seoul-places (all langs).
 - 2026-12-06 (P, owner): **no more per-image "AI illustration" labels** (removed from home, /go/, city hub, 404, weekly post, video generator). AI use is disclosed once on /about/ ("Illustrations"). Rule in CLAUDE.md updated; still never real idols/people, never shown as a photo of a real place. (Supersedes the label rule in the P → A messages.)
 - 2026-12-06 (owner): **Priority = Google Search traffic first; social/ads are support only.** P: social posts should send people to evergreen, searchable posts; weekly roundup stays.

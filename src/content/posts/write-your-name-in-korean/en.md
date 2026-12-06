@@ -102,7 +102,9 @@ In Seoul you can have your name carved on a **name stamp (도장, *dojang*)** or
 - 👉 [Korean phrases for hotels](/posts/korean-phrases-for-hotels/)
 
 ## Try it
-Write your name in Hangul in the comments and I'll check it! 💬
+👉 **Instant converter:** type your name and see it in Hangul, with a listen button: [Your name in Korean](/korean-name/)
+
+Then write your name in Hangul in the comments and I'll check it! 💬
 
 <div class="kcorner">
 
