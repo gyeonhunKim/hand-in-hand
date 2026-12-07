@@ -67,6 +67,6 @@ sources:
 
 **쯔위가 막내예요?** 네, 1999년생 막내예요.
 
-더 보기: [트와이스는 누구?](/ko/posts/who-are-twice/) · [나연](/ko/posts/who-is-twice-nayeon/) · [사나](/ko/posts/who-is-twice-sana/) · [K-팝 콘서트 에티켓](/ko/posts/kpop-concert-etiquette-fanchant/)
+더 보기: [트와이스는 누구?](/ko/posts/who-are-twice/) · [모모](/ko/posts/who-is-twice-momo/) · [나연](/ko/posts/who-is-twice-nayeon/) · [사나](/ko/posts/who-is-twice-sana/) · [K-팝 콘서트 에티켓](/ko/posts/kpop-concert-etiquette-fanchant/)
 
 *공식 발표와 주요 언론 기준이에요 (출처 참고).*

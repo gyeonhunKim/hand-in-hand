@@ -1,6 +1,7 @@
 {
  "_note": "Reader-facing site updates (newest first). Shown in the footer (latest one) and on /updates/. en + ko required; other languages optional (fall back to en). link = path without language prefix.",
  "items": [
+  {"date": "2026-12-07", "link": "posts/who-is-stray-kids-bang-chan/", "en": "New K-pop profiles: Stray Kids' leader Bang Chan (3RACHA, Chan's Room) and TWICE's Momo (the dance machine, MISAMO)", "ko": "새 K-팝 프로필: 스트레이 키즈 리더 방찬(쓰리라차, 찬이의 방), 트와이스 모모(댄스 머신, 미사모)"},
   {"date": "2026-12-07", "link": "posts/kdrama-fan-trip-seoul-3-days/", "en": "New: K-drama fan trip to Seoul in 3 days: filming spots, drama moments (hanbok, Namsan, Han River ramyeon) and a Suwon day trip", "ko": "새 글: K-드라마 팬 서울 3일 코스. 촬영지, 드라마 속 장면 따라 하기(한복, 남산, 한강 라면), 수원 당일치기"},
   {"date": "2026-12-07", "link": "posts/who-are-red-velvet/", "en": "New group guides: Who are i-dle ((G)I-DLE) and Who are Red Velvet: members, birthdays, fandoms and songs to start with", "ko": "새 그룹 가이드: 아이들((여자)아이들), 레드벨벳. 멤버, 생일, 팬덤, 입문 노래"},
   {"date": "2026-12-07", "link": "posts/who-are-nct/", "en": "New: Who are NCT? NCT 127, NCT DREAM, WayV and NCT WISH explained, with the 2026 line-ups, birthdays and songs to start with", "ko": "새 글: NCT 한 번에 정리. NCT 127·NCT DREAM·WayV·NCT WISH, 2026년 멤버, 생일, 입문 노래"},

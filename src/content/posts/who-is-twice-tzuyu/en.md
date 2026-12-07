@@ -67,6 +67,6 @@ Birthday cafés pop up in Seoul around members' birthdays; fan accounts announce
 
 **Is Tzuyu the youngest in TWICE?** Yes, she's the maknae, born in 1999.
 
-More: [Who are TWICE](/posts/who-are-twice/) · [Nayeon](/posts/who-is-twice-nayeon/) · [Sana](/posts/who-is-twice-sana/) · [K-pop concert etiquette](/posts/kpop-concert-etiquette-fanchant/)
+More: [Who are TWICE](/posts/who-are-twice/) · [Momo](/posts/who-is-twice-momo/) · [Nayeon](/posts/who-is-twice-nayeon/) · [Sana](/posts/who-is-twice-sana/) · [K-pop concert etiquette](/posts/kpop-concert-etiquette-fanchant/)
 
 *Facts from official announcements and major outlets (see sources).*

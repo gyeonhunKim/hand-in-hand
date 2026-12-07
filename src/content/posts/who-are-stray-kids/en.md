@@ -38,7 +38,7 @@ If you've seen a stadium full of lightsticks shouting "STAY!", that's **Stray Ki
 
 | Member | Korean | Born | Role |
 |---|---|---|---|
-| **Bang Chan** | 방찬 | 3 Oct 1997, grew up in Sydney | Leader, producer (3RACHA) |
+| **Bang Chan** ([profile](/posts/who-is-stray-kids-bang-chan/)) | 방찬 | 3 Oct 1997, grew up in Sydney | Leader, producer (3RACHA) |
 | **Lee Know** | 리노 | 25 Oct 1998 | Main dancer |
 | **Changbin** | 창빈 | 11 Aug 1999 | Rapper, producer (3RACHA) |
 | **Hyunjin** | 현진 | 20 Mar 2000 | Dancer, rapper → [profile](/posts/who-is-stray-kids-hyunjin/) |

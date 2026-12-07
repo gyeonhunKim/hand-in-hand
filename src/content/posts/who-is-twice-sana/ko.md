@@ -71,6 +71,6 @@ sources:
 
 **사나가 연기도 해요?** JYP가 2026년 7월, 사토 타케루와 함께하는 영화 「냥이」(가제)로 연기 데뷔한다고 발표했어요. 개봉 정보는 공식 발표를 확인하세요.
 
-더 보기: [트와이스는 누구?](/ko/posts/who-are-twice/) · [나연](/ko/posts/who-is-twice-nayeon/) · [쯔위](/ko/posts/who-is-twice-tzuyu/) · [K-팝 콘서트 에티켓](/ko/posts/kpop-concert-etiquette-fanchant/)
+더 보기: [트와이스는 누구?](/ko/posts/who-are-twice/) · [모모](/ko/posts/who-is-twice-momo/) · [나연](/ko/posts/who-is-twice-nayeon/) · [쯔위](/ko/posts/who-is-twice-tzuyu/) · [K-팝 콘서트 에티켓](/ko/posts/kpop-concert-etiquette-fanchant/)
 
 *공식 발표와 주요 언론 기준이에요 (출처 참고).*

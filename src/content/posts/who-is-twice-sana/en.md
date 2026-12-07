@@ -71,6 +71,6 @@ Fans in Seoul usually celebrate members' birthdays with **birthday cafés** (cup
 
 **Is Sana acting?** JYP announced in July 2026 that she will make her acting debut in the film *Nyangi* (working title) with Takeru Satoh. Release details: check official announcements.
 
-More: [Who are TWICE](/posts/who-are-twice/) · [Nayeon](/posts/who-is-twice-nayeon/) · [Tzuyu](/posts/who-is-twice-tzuyu/) · [K-pop concert etiquette](/posts/kpop-concert-etiquette-fanchant/)
+More: [Who are TWICE](/posts/who-are-twice/) · [Momo](/posts/who-is-twice-momo/) · [Nayeon](/posts/who-is-twice-nayeon/) · [Tzuyu](/posts/who-is-twice-tzuyu/) · [K-pop concert etiquette](/posts/kpop-concert-etiquette-fanchant/)
 
 *Facts from official announcements and major outlets (see sources).*
