@@ -99,7 +99,24 @@ const nav: { key: string; to: string; en?: string; ko?: string; ja?: string; id?
       // Cookie-free page view count (no IP stored; see /privacy/). The owner's browser is skipped: /admin/ sets kchingu-nostats (older owner browsers have kchingu-admin-keep).
       // (Not 'kchingu-me': that key holds every visitor's My KChingu data, written on their first page, which stopped all later views from counting.)
       try { if (!localStorage.getItem('kchingu-nostats') && !localStorage.getItem('kchingu-admin-keep')) fetch('/api/hit', { method: 'POST', keepalive: true, headers: { 'content-type': 'application/json' },
-        body: JSON.stringify({ path: location.pathname, ref: document.referrer, utm: new URLSearchParams(location.search).get('utm_source') }) }); } catch (e) {}
+        body: JSON.stringify({ path: location.pathname, ref: document.referrer, utm: new URLSearchParams(location.search).get('utm_source'), tz: (Intl.DateTimeFormat().resolvedOptions().timeZone || '') }) }); } catch (e) {}
+      // Affiliate / booking link clicks (marked rel="sponsored", or a booking site): page, link host and which box, so we can see what readers actually use.
+      // Capture phase, before Travelpayouts Drive rewrites or redirects the link. No visitor code is sent.
+      (function () {
+        var AFF = /(^|\.)(klook\.com|airalo\.com|trip\.com|agoda\.com|booking\.com|getyourguide\.com|kkday\.com|tp\.media|travelpayouts\.com|amazon\.[a-z.]+|amzn\.to)$/;
+        var send = function (e) {
+          try {
+            if (localStorage.getItem('kchingu-nostats') || localStorage.getItem('kchingu-admin-keep')) return;
+            var a = e.target && e.target.closest && e.target.closest('a[href]'); if (!a) return;
+            var u = new URL(a.href, location.href); if (u.host === location.host || !/^https?:$/.test(u.protocol)) return;
+            if (!/\bsponsored\b/.test(a.rel || '') && !AFF.test(u.hostname)) return;
+            var b = a.closest('[data-box]'); var box = b ? b.getAttribute('data-box') : a.closest('.content') ? 'inline' : 'other';
+            fetch('/api/out', { method: 'POST', keepalive: true, headers: { 'content-type': 'application/json' }, body: JSON.stringify({ path: location.pathname, host: u.hostname, box: box }) });
+          } catch (x) {}
+        };
+        document.addEventListener('click', send, true);
+        document.addEventListener('auxclick', function (e) { if (e.button === 1) send(e); }, true);
+      })();
     </script>
   )}
   {import.meta.env.PROD && !noindex && <Fragment set:html={`<script nowprocket data-noptimize="1" data-cfasync="false" data-wpfc-render="false" seraph-accel-crit="1" data-no-defer="1" data-cmp-ab="2">

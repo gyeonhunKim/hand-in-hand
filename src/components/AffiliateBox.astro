@@ -8,7 +8,7 @@ const { lang, group } = Astro.props; const en = lang !== 'ko'; const tx = mk(lan
 const items = (aff as any)[group].filter((i: any) => i.link);
 ---
 {items.length > 0 && (
-  <div class="aff">
+  <div class="aff" data-box={`aff-${group}`}>
     <p class="h">{(group === 'travel' ? tx('Book your trip', '예약하기') : group === 'shopping' ? tx('Shop online', '온라인 구매') : tx('Keep learning', '더 배우기'))}</p>
     <ul>{items.map((i: any) => <li>{i.icon} <a href={i.link} target="_blank" rel="sponsored noopener">{tx(i.en, i.ko)}</a></li>)}</ul>
     <p class="disc">{tx('Ad · Affiliate links: if you book or buy through them we may earn a small commission, at no extra cost to you. It helps keep KChingu free.', '광고 · 제휴 링크: 이 링크로 예약·구매하면 추가 비용 없이 사이트에 소정의 수수료가 지급돼요. KChingu를 무료로 운영하는 데 도움이 돼요.')}</p>

@@ -126,6 +126,23 @@ app.MapPost("/api/hit", (HitIn input, HttpContext http) =>
     var day = DateTime.UtcNow.ToString("yyyy-MM-dd");
     var visitor = Convert.ToHexString(SHA256.HashData(Encoding.UTF8.GetBytes($"{salt}|{day}|{http.Connection.RemoteIpAddress}|{ua}")))[..24];
     db.AddHit(day, path, refHost, visitor);
+    // Rough country: the browser's time zone (e.g. "Asia/Jakarta"), not the IP. Counted per day, never per visitor.
+    var tz = input.Tz ?? "";
+    if (Regex.IsMatch(tz, @"^[A-Za-z_]+(/[A-Za-z0-9_\-+]+){0,2}$") && tz.Length <= 40) db.AddTz(day, tz);
+    return Results.NoContent();
+});
+
+// Clicks on affiliate / booking links (Klook, Airalo, Trip.com...): which page and which box sent them.
+// Only page path, link host and box name are kept, counted per day: no visitor code, no IP.
+app.MapPost("/api/out", (OutIn input, HttpContext http) =>
+{
+    var path = input.Path ?? ""; var host = (input.Host ?? "").ToLowerInvariant(); var box = input.Box ?? "";
+    if (path.Length > 200 || !Regex.IsMatch(path, @"^/[a-z0-9/_\-]*$") || path.StartsWith("/admin")) return Results.NoContent();
+    if (host.Length > 80 || !Regex.IsMatch(host, @"^[a-z0-9.\-]+$")) return Results.NoContent();
+    if (!Regex.IsMatch(box, @"^[a-z0-9\-]{0,24}$")) box = "";
+    var ua = http.Request.Headers.UserAgent.ToString();
+    if (Regex.IsMatch(ua, "bot|crawl|spider|preview|headless|inspectiontool|lighthouse|pagespeed", RegexOptions.IgnoreCase)) return Results.NoContent();
+    db.AddOut(DateTime.UtcNow.ToString("yyyy-MM-dd"), path, host, box);
     return Results.NoContent();
 });
 
@@ -311,7 +328,8 @@ app.Run();
 
 record ReactionIn(string Page, string Kind);
 record VoteIn(string Board, string? Item);
-record HitIn(string? Path, string? Ref, string? Utm);
+record HitIn(string? Path, string? Ref, string? Utm, string? Tz);
+record OutIn(string? Path, string? Host, string? Box);
 record CommentIn(string Page, string? Name, string? Text, string? Website, string? Password);
 record CommentEdit(string? Password, string? Text);
 record CommentOut(long Id, string Name, string Text, DateTime CreatedAt, bool Editable, bool Edited, bool Member = false, bool Mine = false);
@@ -378,6 +396,8 @@ sealed class Db
             CREATE TABLE IF NOT EXISTS daily (day TEXT PRIMARY KEY, visitors INTEGER NOT NULL DEFAULT 0);
             CREATE TABLE IF NOT EXISTS votes (board TEXT NOT NULL, item TEXT NOT NULL, voter TEXT NOT NULL, ip TEXT NOT NULL, day TEXT NOT NULL, PRIMARY KEY (board, item, voter, day));
             CREATE INDEX IF NOT EXISTS ix_votes_ip ON votes(ip, day);
+            CREATE TABLE IF NOT EXISTS outclicks (day TEXT NOT NULL, path TEXT NOT NULL, host TEXT NOT NULL, box TEXT NOT NULL DEFAULT '', clicks INTEGER NOT NULL DEFAULT 0, PRIMARY KEY (day, path, host, box));
+            CREATE TABLE IF NOT EXISTS tzs (day TEXT NOT NULL, tz TEXT NOT NULL, views INTEGER NOT NULL DEFAULT 0, PRIMARY KEY (day, tz));
             """);
         var cols = Query("PRAGMA table_info(comments)", r => r.GetString(1)).ToHashSet();
         if (!cols.Contains("pw_hash")) Exec("ALTER TABLE comments ADD COLUMN pw_hash TEXT");
@@ -515,6 +535,13 @@ sealed class Db
         Exec("INSERT INTO daily(day, visitors) VALUES($d, (SELECT COUNT(*) FROM visitors WHERE day=$d)) ON CONFLICT(day) DO UPDATE SET visitors = excluded.visitors", ("$d", day));
     }
 
+    public void AddOut(string day, string path, string host, string box) =>
+        Exec("INSERT INTO outclicks(day, path, host, box, clicks) VALUES($d,$p,$h,$b,1) ON CONFLICT(day, path, host, box) DO UPDATE SET clicks = clicks + 1",
+            ("$d", day), ("$p", path), ("$h", host), ("$b", box));
+
+    public void AddTz(string day, string tz) =>
+        Exec("INSERT INTO tzs(day, tz, views) VALUES($d,$t,1) ON CONFLICT(day, tz) DO UPDATE SET views = views + 1", ("$d", day), ("$t", tz));
+
     public object Stats(int days)
     {
         // "days" includes today: days=7 means today and the 6 days before it.
@@ -552,7 +579,19 @@ sealed class Db
             FROM visitors WHERE day >= $y GROUP BY day, b
             """, r => new { day = r.GetString(0), bucket = r.GetString(1), visitors = r.GetInt64(2), views = r.GetInt64(3) }, ("$y", DateTime.UtcNow.AddDays(-1).ToString("yyyy-MM-dd")));
         var dropped = Scalar("SELECT SUM(dropped) FROM daily WHERE day >= $s", ("$s", since));
-        return new { days, daily, pages, referrers = refs, direct, internalViews, previous = prev, langs = new { ko }, sourcesDaily, prevSources, landings, prevPages, depth, dropped, cap = HeavyVisitorCap };
+        // Affiliate clicks: per day, per program (link host), per page and per box.
+        var outDaily = Query("SELECT day, SUM(clicks) FROM outclicks WHERE day >= $s GROUP BY day", r => new { day = r.GetString(0), clicks = r.GetInt64(1) }, ("$s", since));
+        var outHosts = Query("SELECT host, SUM(clicks) c FROM outclicks WHERE day >= $s GROUP BY host ORDER BY c DESC LIMIT 20", r => new { host = r.GetString(0), clicks = r.GetInt64(1) }, ("$s", since));
+        var outPages = Query("SELECT path, SUM(clicks) c FROM outclicks WHERE day >= $s GROUP BY path ORDER BY c DESC LIMIT 30", r => new { path = r.GetString(0), clicks = r.GetInt64(1) }, ("$s", since));
+        var outBoxes = Query("SELECT box, SUM(clicks) c FROM outclicks WHERE day >= $s GROUP BY box ORDER BY c DESC", r => new { box = r.GetString(0), clicks = r.GetInt64(1) }, ("$s", since));
+        var outPrev = Scalar("SELECT SUM(clicks) FROM outclicks WHERE day >= $p AND day < $s", ("$p", prevSince), ("$s", since));
+        var timezones = Query("SELECT tz, SUM(views) v FROM tzs WHERE day >= $s GROUP BY tz ORDER BY v DESC LIMIT 40", r => new { tz = r.GetString(0), views = r.GetInt64(1) }, ("$s", since));
+        // Views per site language (URL prefix); English has no prefix.
+        var langViews = Query("""
+            SELECT CASE WHEN path GLOB '/[a-z][a-z]/*' OR path GLOB '/[a-z][a-z]' THEN substr(path, 2, 2) ELSE 'en' END l, SUM(views)
+            FROM hits WHERE day >= $s GROUP BY l
+            """, r => new { lang = r.GetString(0), views = r.GetInt64(1) }, ("$s", since));
+        return new { days, daily, pages, referrers = refs, direct, internalViews, previous = prev, langs = new { ko }, sourcesDaily, prevSources, landings, prevPages, depth, dropped, cap = HeavyVisitorCap, outDaily, outHosts, outPages, outBoxes, outPrev, timezones, langViews };
     }
 
     public void SetHidden(long id, bool hidden) => Exec("UPDATE comments SET hidden=$h WHERE id=$id", ("$h", hidden ? 1 : 0), ("$id", id));

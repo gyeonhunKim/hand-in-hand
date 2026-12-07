@@ -93,7 +93,7 @@ const jsonLd = { '@context': 'https://schema.org', '@type': 'WebApplication', na
       <div class="offers" data-offers></div>
       <div class="days" data-days hidden><p class="lbl">{T.cheapDays}</p><div class="strip" data-strip></div><p class="muted small">{T.tapDay}</p></div>
       <div class="links">
-        <a class="ghost" data-avs target="_blank" rel="sponsored noopener">{T.aviasales}</a>
+        <a class="ghost" data-avs target="_blank" rel="sponsored noopener" data-box="flights">{T.aviasales}</a>
         <a class="ghost" data-gfl target="_blank" rel="noopener">{T.google}</a>
       </div>
       <label class="manual">{T.manual}<span class="money"><input type="number" min="0" step="1" inputmode="numeric" data-f="fp" /><b data-curl></b></span></label>
@@ -107,7 +107,7 @@ const jsonLd = { '@context': 'https://schema.org', '@type': 'WebApplication', na
         <label>{T.nightly}<span class="money"><input type="number" min="0" step="1" inputmode="numeric" data-f="hp" /><b data-curl></b></span></label>
       </div>
       <p class="muted small">{T.nightlyHint}</p>
-      <a class="ghost" data-klook target="_blank" rel="sponsored noopener">🏨 {T.hotels}</a>
+      <a class="ghost" data-klook target="_blank" rel="sponsored noopener" data-box="flights">🏨 {T.hotels}</a>
     </section>
 
     <section class="card">
@@ -257,7 +257,7 @@ const jsonLd = { '@context': 'https://schema.org', '@type': 'WebApplication', na
       const el = document.createElement('div'); el.className = 'offer';
       const h = Math.floor(o.duration / 60), m = o.duration % 60;
       const stops = o.transfers === 0 ? T.direct : (ko ? `경유 ${o.transfers}회` : `${o.transfers} stop${o.transfers > 1 ? 's' : ''}`);
-      el.innerHTML = `<div class="o1"><b class="price"></b><small>${T.perPerson}</small></div><div class="o2"><span class="air"></span><span class="meta"></span></div><div class="o3"><button type="button" class="use"></button><a class="go" target="_blank" rel="sponsored noopener"></a></div>`;
+      el.innerHTML = `<div class="o1"><b class="price"></b><small>${T.perPerson}</small></div><div class="o2"><span class="air"></span><span class="meta"></span></div><div class="o3"><button type="button" class="use"></button><a class="go" target="_blank" rel="sponsored noopener" data-box="flights"></a></div>`;
       el.querySelector('.price')!.textContent = fmt(o.price);
       el.querySelector('.air')!.textContent = AIRLINES[o.airline] || o.airline;
       el.querySelector('.meta')!.textContent = `${stops}${o.duration ? ` · ${h}h ${m}m` : ''} · ${o.departAt.slice(5, 10)}${o.returnAt ? ' → ' + o.returnAt.slice(5, 10) : ''}`;

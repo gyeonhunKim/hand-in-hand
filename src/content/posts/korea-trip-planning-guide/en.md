@@ -5,11 +5,24 @@ category: travel
 sticker: palace
 thumb: "첫 한국 여행"
 image: /photos/kto-gyeongbokgung.webp
+updatedDate: 2026-12-07T22:30:00Z
 pubDate: 2026-12-01T05:30:00Z
 ---
 <img class="inline-sticker" src="/stickers/cat/waving.webp" alt="" width="110" height="110" />
 
 Your Korean chingu's checklist for a first trip to Korea. Save it! ✈️🇰🇷
+
+## Before-you-fly checklist
+
+| When | To do | Guide |
+|---|---|---|
+| 2–3 months before | Pick dates (avoid Seollal and Chuseok) and book flights and hotels | [Best time to visit](/posts/best-time-to-visit-korea/) · [Where to stay in Seoul](/posts/where-to-stay-in-seoul/) |
+| 1 month before | Check K-ETA or visa for your passport; set a daily budget | [K-ETA](/posts/korea-travel-k-eta-2027/) · [Korea travel budget](/posts/korea-travel-budget/) |
+| 1 week before | Fill in the e-Arrival card online; buy an eSIM; install Naver Map, KakaoMap and Papago | [eSIM, SIM or pocket Wi-Fi](/posts/korea-esim-sim-pocket-wifi/) · [Travel apps](/posts/korea-travel-apps/) |
+| Before you land | Decide on T-money or WOWPASS, and how you'll get from the airport | [T-money vs WOWPASS](/posts/tmoney-vs-wowpass/) · [Incheon Airport to Seoul](/posts/incheon-airport-to-seoul/) |
+| On the trip | Cards work almost everywhere; keep some cash for markets; ask for tax refunds | [Money in Korea](/posts/money-in-korea-cards-cash/) · [Tax refund](/posts/korea-tax-refund-shopping-guide/) |
+
+The details for each step are below. 👇
 
 ## 1. When to go
 - **Spring (April)** and **autumn (October–early November)**: the best weather. Cherry blossoms in spring, red and gold leaves in autumn.

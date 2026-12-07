@@ -76,6 +76,14 @@
       <div class="card"><h3>Language</h3><div id="langs"></div></div>
       <div class="card"><h3>Sections <small>(from the top 30 pages)</small></h3><ul class="bars" id="sections"></ul></div>
     </div>
+    <div class="grid2" style="margin-top:12px">
+      <div class="card"><h3>💸 Affiliate clicks <small id="outSum"></small></h3><ul class="bars" id="outHosts"></ul>
+        <p class="note">Clicks on booking links (Klook, Airalo, Trip.com…), counted from 2026-12-07. Bookings and commission are only in each program's own dashboard (Travelpayouts, Klook, Airalo).</p>
+        <details><summary>By box</summary><ul class="bars" id="outBoxes"></ul></details>
+        <details><summary>By page</summary><ul class="bars" id="outPages"></ul></details></div>
+      <div class="card"><h3>🌍 Countries <small>(browser time zone, from 2026-12-07)</small></h3><ul class="bars" id="tzs"></ul>
+        <p class="note">Rough guide: a time zone like Asia/Jakarta means Indonesia. No IP lookup.</p></div>
+    </div>
   </section>
   <h2>📬 Email subscribers <small id="subcount"></small></h2>
   <p class="muted" style="font-size:.85rem">Opted in on /me/. Send only KChingu news, put an unsubscribe line in every email ("unsubscribe: kchingu.net/me/"), and use BCC.</p>
@@ -183,6 +191,27 @@
       const sec = {}; const name = (p) => { const q = p.replace(/^\/ko(?=\/|$)/, '') || '/'; if (q === '/' ) return 'Home'; const m = q.split('/')[1]; return { posts: 'Articles', topics: 'Topic pages', free: 'Free downloads', quiz: 'Daily quiz', news: 'News', learn: 'Learn', top5: 'Top 5', dramas: 'Dramas', events: 'Events', correct: 'Corrections' }[m] || m; };
       for (const p of s.pages) sec[name(p.path)] = (sec[name(p.path)] || 0) + p.views;
       bars(document.getElementById('sections'), Object.entries(sec).sort((a, b) => b[1] - a[1]).map(([k, v]) => ({ k, v })), 0);
+      // All 7 site languages (URL prefix), when the API sends them.
+      if (s.langViews && s.langViews.length) {
+        const LN = { en: 'English', ko: 'Korean', ja: 'Japanese', id: 'Indonesian', de: 'German', es: 'Spanish', hu: 'Hungarian' };
+        const lv = s.langViews.slice().sort((a, b) => b.views - a.views);
+        const ul = document.createElement('ul'); ul.className = 'bars'; ul.style.marginTop = '8px';
+        document.getElementById('langs').appendChild(ul);
+        bars(ul, lv.map((x) => ({ k: LN[x.lang] || x.lang, v: x.views })), lv.reduce((a, x) => a + x.views, 0));
+      }
+      // Affiliate clicks and countries.
+      const out = (s.outDaily || []).reduce((a, x) => a + x.clicks, 0);
+      document.getElementById('outSum').textContent = `${fmt(out)} clicks · ${views ? ((1000 * out) / views).toFixed(1) : '0'} per 1,000 page views` + (s.outPrev ? ` · previous ${statsDays} days: ${fmt(s.outPrev)}` : '');
+      const PROG = (h) => (h.match(/(klook|airalo|trip|agoda|booking|getyourguide|kkday|amazon|amzn|travelpayouts|tp)\.[a-z.]+$/) || [h])[0];
+      const byProg = {}; for (const x of s.outHosts || []) { const k = PROG(x.host); byProg[k] = (byProg[k] || 0) + x.clicks; }
+      bars(document.getElementById('outHosts'), Object.entries(byProg).sort((a, b) => b[1] - a[1]).map(([k, v]) => ({ k, v })), out);
+      bars(document.getElementById('outBoxes'), (s.outBoxes || []).map((x) => ({ k: x.box || '(none)', v: x.clicks })), out);
+      bars(document.getElementById('outPages'), (s.outPages || []).map((x) => ({ k: t[x.path] || x.path, title: x.path, v: x.clicks })), out);
+      const TZC = { 'Asia/Seoul': 'Korea', 'Asia/Tokyo': 'Japan', 'Asia/Jakarta': 'Indonesia', 'Asia/Makassar': 'Indonesia', 'Asia/Jayapura': 'Indonesia', 'Asia/Manila': 'Philippines', 'Asia/Bangkok': 'Thailand', 'Asia/Ho_Chi_Minh': 'Vietnam', 'Asia/Saigon': 'Vietnam', 'Asia/Kuala_Lumpur': 'Malaysia', 'Asia/Singapore': 'Singapore', 'Asia/Taipei': 'Taiwan', 'Asia/Hong_Kong': 'Hong Kong', 'Asia/Shanghai': 'China', 'Asia/Kolkata': 'India', 'Asia/Calcutta': 'India', 'Europe/Budapest': 'Hungary', 'Europe/Berlin': 'Germany', 'Europe/Vienna': 'Austria', 'Europe/Zurich': 'Switzerland', 'Europe/Madrid': 'Spain', 'Europe/London': 'UK', 'Europe/Paris': 'France', 'Europe/Rome': 'Italy', 'Europe/Amsterdam': 'Netherlands', 'Europe/Warsaw': 'Poland', 'Europe/Istanbul': 'Türkiye', 'America/Mexico_City': 'Mexico', 'America/Sao_Paulo': 'Brazil', 'America/Argentina/Buenos_Aires': 'Argentina', 'America/Bogota': 'Colombia', 'America/Lima': 'Peru', 'America/Santiago': 'Chile', 'Australia/Sydney': 'Australia', 'Australia/Melbourne': 'Australia' };
+      const cc = (z) => TZC[z] || (z.startsWith('America/') && /New_York|Chicago|Denver|Los_Angeles|Phoenix|Detroit|Anchorage|Indiana|Kentucky/.test(z) ? 'USA' : z.startsWith('America/') && /Toronto|Vancouver|Edmonton|Winnipeg|Halifax/.test(z) ? 'Canada' : z);
+      const byC = {}; for (const x of s.timezones || []) { const k = cc(x.tz); byC[k] = (byC[k] || 0) + x.views; }
+      const tzTot = Object.values(byC).reduce((a, b) => a + b, 0);
+      bars(document.getElementById('tzs'), Object.entries(byC).sort((a, b) => b[1] - a[1]).slice(0, 20).map(([k, v]) => ({ k, v })), tzTot);
       lastStats = s; lastTitles = t; sources(); landingsView(); risingView();
       depthView(s);
     }

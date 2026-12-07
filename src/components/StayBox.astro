@@ -8,7 +8,7 @@ const { lang, places, title } = Astro.props; const en = lang !== 'ko'; const tx 
 const list = places.map((k) => STAYS[k]).filter(Boolean);
 ---
 {list.length > 0 && (
-  <aside class="stay">
+  <aside class="stay" data-box="stay">
     <p class="h">🏨 {title ?? (tx('Where to stay', '어디서 묵을까'))}</p>
     {list.map((p) => (
       <div class="p">

@@ -5,11 +5,24 @@ category: travel
 sticker: palace
 thumb: "첫 한국 여행"
 image: /photos/kto-gyeongbokgung.webp
+updatedDate: 2026-12-07T22:30:00Z
 pubDate: 2026-12-01T05:30:00Z
 ---
 <img class="inline-sticker" src="/stickers/cat/waving.webp" alt="" width="110" height="110" />
 
 한국 여행을 처음 오는 외국인 친구에게 그대로 보내 줄 수 있는 체크리스트예요. 저장해 두세요! ✈️🇰🇷
+
+## 출국 전 체크리스트
+
+| 언제 | 할 일 | 가이드 |
+|---|---|---|
+| 2\~3개월 전 | 날짜 정하기(설·추석 피하기), 항공권·숙소 예약 | [한국 여행 언제 갈까](/ko/posts/best-time-to-visit-korea/) · [서울 숙소 어디가 좋을까](/ko/posts/where-to-stay-in-seoul/) |
+| 1개월 전 | 내 여권에 K-ETA나 비자가 필요한지 확인, 하루 예산 정하기 | [K-ETA](/ko/posts/korea-travel-k-eta-2027/) · [한국 여행 예산](/ko/posts/korea-travel-budget/) |
+| 1주 전 | 전자입국신고서(e-Arrival) 작성, eSIM 구매, 네이버 지도·카카오맵·파파고 설치 | [eSIM·유심·포켓 와이파이](/ko/posts/korea-esim-sim-pocket-wifi/) · [여행 앱](/ko/posts/korea-travel-apps/) |
+| 도착 전 | 티머니와 와우패스 중 고르기, 공항에서 시내 가는 법 정하기 | [티머니 vs 와우패스](/ko/posts/tmoney-vs-wowpass/) · [인천공항에서 서울 가기](/ko/posts/incheon-airport-to-seoul/) |
+| 여행 중 | 카드는 거의 어디서나 돼요. 시장용 현금 조금, 택스 리펀드 챙기기 | [한국 돈 쓰는 법](/ko/posts/money-in-korea-cards-cash/) · [택스 리펀드](/ko/posts/korea-tax-refund-shopping-guide/) |
+
+단계별 자세한 내용은 아래에 있어요. 👇
 
 ## 1. 언제 갈까
 - <strong>봄(4월)</strong>과 **가을(10월\~11월 초)**: 날씨가 가장 좋아요. 봄엔 벚꽃, 가을엔 붉고 노란 단풍.
