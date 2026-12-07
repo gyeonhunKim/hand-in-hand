@@ -5,7 +5,8 @@ category: music
 sticker: cat/party
 thumb: "연말 시상식 · 가요대전"
 pubDate: 2026-12-03T01:00:00Z
-updatedDate: 2026-12-05T10:00:00Z
+updatedDate: 2026-12-07T14:45:00Z
+live: true
 image: /photos/art-music-stage.webp
 sources:
   - { title: "Bandwagon: BTS win 6 while IVE, CORTIS & aespa take top honours at MMA2026", url: "https://www.bandwagon.asia/articles/bts-domin-6-awards-as-ive-cortis-aespa-take-top-honours-at-melon-music-awards-2026" }
@@ -17,10 +18,15 @@ sources:
   - { title: "Seoul Economic Daily: MMA2026 held over two days for the first time", url: "https://en.sedaily.com/culture/2026/06/09/mma2026-goes-two-days-for-first-time-connecting-k-pop-fans" }
   - { title: "Sports Kyunghyang: 30th SBS Gayo Daejeon previews a Christmas festival", url: "https://sports.khan.co.kr/en/article/202610201410007" }
   - { title: "Korea JoongAng Daily: 41st Golden Disc Awards to be held for 2 days in Hanoi", url: "https://www.koreajoongangdaily.com/entertainment/41st-golden-disc-awards-to-be-held-for-2-days-in-hanoi-in-january/12859862" }
+  - { title: "Soompi: Winners of 2026 Asia Artist Awards, day 2", url: "https://www.soompi.com/article/1894303wpp/winners-of-2026-asia-artist-awards-day-2" }
+  - { title: "KpopStarz: TXT wins Artist of the Year at AAA 2026 day 2", url: "https://www.kpopstarz.com/articles/323494/20261206/txt-artist-year-2026-asia-artist-awards.htm" }
+  - { title: "My Daily: Minho, Karina and Dohoon to host 2026 MBC Gayo Daejejeon on 31 Dec", url: "https://www.mydaily.co.kr/page/view/2026120708265271627" }
+  - { title: "Newsinside: Choo Young-woo and Bang Ji-min to host 2026 KBS Song Festival", url: "https://www.newsinside.kr/news/articleView.html?idxno=5050389" }
+  - { title: "Gukje News: 2026 year-end broadcaster shows schedule", url: "https://www.gukjenews.com/news/articleView.html?idxno=3765141" }
 ---
 December is the busiest month of the K-pop year: every big broadcaster and music platform holds its own show, and your group might be on several. Here's the 2026–2027 season in one list. 🏆
 
-> Quick answer: **AAA** 5–6 Dec (Kaohsiung) → **SBS Gayo Daejeon** 24–25 Dec (KINTEX) → **KBS / MBC** year-end shows (late Dec, dates TBC) → **Golden Disc Awards** 9–10 Jan 2027 (Hanoi).
+> Quick answer: **AAA** 5–6 Dec (Kaohsiung) → **SBS Gayo Daejeon** 24–25 Dec (KINTEX) → **KBS Song Festival** 18 Dec → **MBC Gayo Daejejeon** 31 Dec → **Golden Disc Awards** 9–10 Jan 2027 (Hanoi).
 
 ## The 2026–2027 calendar
 
@@ -28,10 +34,10 @@ December is the busiest month of the K-pop year: every big broadcaster and music
 |---|---|---|---|
 | **Melon Music Awards (MMA2026)** | 14–15 Nov 2026 ✅ done | Gocheok Sky Dome, Seoul | awards |
 | **MAMA AWARDS** | 20–21 Nov 2026 ✅ done | Kyocera Dome Osaka, Japan | awards |
-| **Asia Artist Awards (AAA)** | 5–6 Dec 2026 | Kaohsiung National Stadium, Taiwan | awards |
+| **Asia Artist Awards (AAA)** | 5–6 Dec 2026 ✅ done | Kaohsiung National Stadium, Taiwan | awards |
 | **SBS Gayo Daejeon** | 24–25 Dec 2026 | KINTEX, Goyang (near Seoul) | festival, no awards |
-| **KBS Song Festival** | late December (TBC) | TBC | festival |
-| **MBC Gayo Daejejeon** | usually 31 Dec (TBC) | TBC | festival |
+| **KBS Song Festival** | Fri 18 Dec 2026, 7 pm KST (as reported) | KBS Arena, Seoul | festival, live on KBS 2TV |
+| **MBC Gayo Daejejeon "SHOUT OUT"** | Thu 31 Dec 2026, 8:50 pm KST | MBC | festival |
 | **Golden Disc Awards (41st)** | 9–10 Jan 2027 | Vietnam Exposition Center, Hanoi | awards |
 
 Dates come from the organisers' announcements via the outlets in the sources. Check each show's official channels for start times and final line-ups.
@@ -86,4 +92,15 @@ BTS won six awards in total, without attending, because of their world tour. Oth
 
 More: [Korean music award shows explained](/posts/korean-music-award-shows-explained/) · [K-pop 2026 year in review](/posts/kpop-2026-year-in-review/)
 
-**AAA 2026 day 1 results:** ATEEZ, RIIZE, ITZY, Kim Seon-ho and Go Youn-jung won grand prizes. [Winners and details](/posts/aaa-2026-kaohsiung-kim-seon-ho-go-youn-jung/).
+## AAA 2026 results (5–6 Dec, Kaohsiung)
+
+- **Day 1:** ATEEZ, RIIZE, ITZY, Kim Seon-ho and Go Youn-jung won grand prizes. [Winners and details](/posts/aaa-2026-kaohsiung-kim-seon-ho-go-youn-jung/)
+- **Day 2:** **CORTIS** won two grand prizes, Music Frontier of the Year and **Song of the Year** ("REDRED"); **TXT** won **Artist of the Year** (and Best Vocal Performance with NMIXX); **NMIXX** won Performance of the Year (Soompi, KpopStarz). Reports differ on the day-2 acting grand prizes, so check the official AAA list.
+
+## Coming up: the TV year-end festivals
+
+- **KBS Song Festival:** Friday **18 December**, 7 pm KST at KBS Arena in Seoul, live on KBS 2TV, hosted by actor **Choo Young-woo** and **Bang Ji-min** (as reported by Korean media; line-up to be announced).
+- **MBC Gayo Daejejeon "SHOUT OUT":** **31 December**, 8:50 pm KST, hosted by SHINee's **Minho**, aespa's **Karina** and **Dohoon** (My Daily). Karina hosting? Read about her nickname: [What does Jang-Ka-Seol mean?](/posts/what-does-jang-ka-seol-mean/)
+- **SBS Gayo Daejeon:** 24–25 December at KINTEX.
+
+We'll keep this page updated as line-ups are announced.
