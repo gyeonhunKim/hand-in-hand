@@ -53,7 +53,7 @@ K-pop의 정문이 있다면 그건 **방탄소년단**이에요. 해외 친구�
 ## 군백기와 컴백 (2022\~2026)
 - 2022년 말부터 멤버들이 차례로 **병역 의무**를 했어요. 진이 2024년 6월 처음 전역했고, 2025년 6월 슈가의 대체복무가 끝나면서 7명 모두 마쳤어요 (NBC News).
 - **2026년 3월 20일** 정규 5집 **ARIRANG**(타이틀곡 **"SWIM"**) 발매, 다음 날 **광화문·경복궁** 앞에서 공연했어요 (코리아타임스). 👉 [앨범 이름이 왜 아리랑일까](/ko/posts/bts-arirang-explained/)
-- **ARIRANG 월드투어**는 2026년 4월 고양종합운동장에서 시작해 2027년까지 이어져요. 👉 [동남아 K-pop 공연](/ko/posts/kpop-concerts-southeast-asia-2027/)
+- **ARIRANG 월드투어**는 2026년 4월 고양종합운동장에서 시작해 2027년까지 이어져요. 👉 [동남아 K-pop 공연](/ko/posts/kpop-concerts-southeast-asia-2027/) · [아리랑 투어 한국 공연 총정리](/ko/posts/bts-arirang-tour-korea-guide/)
 - 2026년 빌보드 연말 차트 **톱 아티스트 듀오/그룹 1위** (코리아헤럴드). 👉 [2026 K-pop 결산](/ko/posts/kpop-2026-year-in-review/)
 
 <div class="yt" data-img="/photos/cc-grp-bts.webp" data-id="b4iVv91Z6lY" data-artist="BTS" data-song="SWIM · Official MV" data-hue="210"></div>

@@ -53,7 +53,7 @@ If K-pop has a front door, it's **BTS** (방탄소년단, *Bangtan Sonyeondan*).
 ## The break and the return (2022–2026)
 - From late 2022, the members did their **mandatory military service** one by one. Jin was the first to finish (June 2024), and with SUGA's alternative service ending in **June 2025**, all seven were done (NBC News).
 - On **20 March 2026** BTS released their 5th studio album **ARIRANG**, with the lead single **"SWIM"**, and the next day performed in front of **Gwanghwamun and Gyeongbokgung** in central Seoul (Korea Times). 👉 [Why the album is called ARIRANG](/posts/bts-arirang-explained/)
-- The **ARIRANG world tour** opened at Goyang Stadium in April 2026 and runs into 2027. 👉 [BTS and K-pop concerts in Southeast Asia](/posts/kpop-concerts-southeast-asia-2027/)
+- The **ARIRANG world tour** opened at Goyang Stadium in April 2026 and runs into 2027. 👉 [BTS and K-pop concerts in Southeast Asia](/posts/kpop-concerts-southeast-asia-2027/) · [BTS ARIRANG tour in Korea: shows, Seoul encore, tickets](/posts/bts-arirang-tour-korea-guide/)
 - On Billboard's 2026 year-end charts, BTS topped **Top Artists – Duo/Group** (Korea Herald). 👉 [K-pop 2026 year in review](/posts/kpop-2026-year-in-review/)
 
 <div class="yt" data-img="/photos/cc-grp-bts.webp" data-id="b4iVv91Z6lY" data-artist="BTS" data-song="SWIM · Official MV" data-hue="210"></div>
