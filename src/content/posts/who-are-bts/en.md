@@ -41,7 +41,7 @@ If K-pop has a front door, it's **BTS** (방탄소년단, *Bangtan Sonyeondan*).
 | **V** | 김태형 Kim Taehyung | 30 December 1995 |
 | **Jung Kook** (maknae) | 전정국 Jeon Jungkook | 1 September 1997 |
 
-🎂 **4 December is Jin's birthday**: 생일 축하해요, 진! (*saengil chukahaeyo, Jin!*) Fans celebrate with birthday cafés and subway ads. 👉 [K-pop birthday café guide](/posts/kpop-birthday-cafe-guide/)
+🎂 **4 December is Jin's birthday**: 생일 축하해요, 진! (*saengil chukahaeyo, Jin!*) Fans celebrate with birthday cafés and subway ads. 👉 [K-pop birthday café guide](/posts/kpop-birthday-cafe-guide/) · [BTS birthdays calendar](/posts/bts-birthdays-calendar/)
 
 ## Why BTS changed K-pop
 - **Songs about real life.** From school pressure to self-love and loneliness, their lyrics feel personal, and many fans say the music helped them through hard times.

@@ -1,6 +1,7 @@
 {
  "_note": "Reader-facing site updates (newest first). Shown in the footer (latest one) and on /updates/. en + ko required; other languages optional (fall back to en). link = path without language prefix.",
  "items": [
+    { "date": "2026-12-07", "link": "posts/bts-birthdays-calendar/", "en": "New: BTS birthdays calendar (V is next, 30 Dec), ARMY Day, FESTA and how fans celebrate in Seoul.", "ko": "새 글: BTS 생일 달력(다음은 12/30 뷔), 아미 데이, 페스타, 서울 생일카페 문화." },
     { "date": "2026-12-07", "link": "posts/bts-members-cheat-sheet-beginners/", "en": "New: BTS members cheat sheet for new fans: rap line vs vocal line, hyung vs maknae line, BT21 characters and one solo song each.", "ko": "새 글: BTS 입문 치트시트: 랩라인·보컬라인, 형라인·막내라인, BT21 캐릭터, 멤버별 솔로곡." },
     { "date": "2026-12-07", "link": "posts/bts-arirang-tour-korea-guide/", "en": "New: BTS ARIRANG tour in Korea: every Korea show so far, is there a Seoul encore, tickets and stadium guide.", "ko": "새 글: BTS 아리랑 투어 한국 공연 총정리: 지금까지 공연, 서울 앵콜 여부, 티켓팅과 공연장 가는 법." },
     { "date": "2026-12-07", "en": "Translated today's new guides: food, snack and ramyeon picks, Myeongdong and Hongdae food routes (ja, id, de, es, hu), plus BTS variety and K-pop audition guides (ja, id).", "ko": "오늘 새 글 번역: 음식·과자·라면 추천, 명동·홍대 맛집 동선(일·인니·독·스·헝), BTS 예능·K팝 오디션 가이드(일·인니)." },

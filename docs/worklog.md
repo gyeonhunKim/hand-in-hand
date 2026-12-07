@@ -103,6 +103,7 @@ Whoever picks up lane A next: start here.
 - **P (promo / social, owner 2026-12-07 corrected):** Metricool (brand Kchingu, blogId 8587258): IG + FB + TikTok + YouTube Shorts + Pinterest; daily scheduled check keeps 3 days covered. Carousels/shorts link to published posts only.
 
 ## In progress
+- A 12-07: new `bts-birthdays-calendar` (en/ko), linked from who-are-bts. No specific café listings (fan-run, unverified). Click-tracking commit pushed (18a8041) after owner OK.
 - A 12-07 (local commit, NOT pushed: owner must OK the deploy): affiliate click tracking (`/api/out`, `data-box` on every booking box, admin "Affiliate clicks" card), time-zone country stats + all-7-language split in admin, privacy text updated, booking boxes for 12 new guides (post-deals.json + POST_STAYS, existing links only), before-you-fly checklist in korea-trip-planning-guide.
 - A 12-07: new `bts-members-cheat-sheet-beginners` (en/ko): lines, BT21, one solo song each (Billboard/Korea Times sources). Linked from who-are-bts. Next: BTS birthdays.
 - A 12-07: new `bts-arirang-tour-korea-guide` (en/ko). Facts from Korea Times, Asiae, JoongAng, Star News, GMA, Ticketmaster via search (Wikipedia/nate unreachable). Seoul encore = not announced as of 12-07; update when BigHit posts. Next: BTS beginner intro, then birthdays.
