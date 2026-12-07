@@ -1,6 +1,7 @@
 {
  "_note": "Reader-facing site updates (newest first). Shown in the footer (latest one) and on /updates/. en + ko required; other languages optional (fall back to en). link = path without language prefix.",
  "items": [
+  {"date": "2026-12-07", "link": "posts/seoul-clubbing-areas-guide/", "en": "New: Seoul clubbing by area: Itaewon, Hongdae or Gangnam? The vibe of each, Korean nightlife words, age/ID rules and getting home", "ko": "새 글: 서울 클럽 지역별 분위기, 이태원·홍대·강남 중 어디로? 밤문화 단어, 나이·신분증 규칙, 귀가 방법까지"},
   {"date": "2026-12-07", "link": "posts/korea-top-50-tier-list/", "en": "New: Korea Top 50: places, food and experiences ranked S / A / B / hidden gems, one line each, linked to the full guides", "ko": "새 글: 한국 가면 꼭 가봐야 할 TOP 50, 여행지·맛집·체험을 S/A/B/숨은 명소 티어로 한 줄씩 정리하고 자세한 가이드로 연결"},
   {"date": "2026-12-07", "link": "posts/korean-pick-seochon-vs-bukchon/", "en": "Where to eat nearby: one local pick with address and hours added to our neighbourhood and day-trip guides (Seochon, Naksan, Seongsu, Ikseon-dong, Huinnyeoul, Suwon, Gangneung)", "ko": "근처 맛집 추가: 동네·당일치기 가이드(서촌, 낙산, 성수, 익선동, 흰여울, 수원, 강릉)에 주소·영업시간과 함께 한국인 추천 맛집을 넣었어요"},
   {"date": "2026-12-07", "link": "posts/myeongdong-where-to-eat-route/", "en": "New format: staying in Myeongdong? One place per craving (kalguksu, rotisserie chicken, gomtang, galchi), each tagged Must-go / Recommended / Love it or not by traveller rating, plus a 1-day walking route with Namsan", "ko": "새 형식: 명동에 묵는다면 메뉴별로 딱 한 곳(칼국수, 전기구이 통닭, 곰탕, 갈치조림). 평점으로 강력추천·추천·호불호를 나누고 남산까지 걷는 하루 동선도"},

@@ -153,6 +153,7 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - 'What the subtitles missed' episode posts (need the owner's 3–5 scene notes per episode)
 
 ## Done
+- 12-07 P (owner request): new post seoul-clubbing-areas-guide en+ko (area vibes, nightlife words, age/ID/safety rules; no individual clubs named, because they open and close often).
 - 12-07 P (owner request): new post korea-top-50-tier-list en+ko (50 items in tiers S10/A15/B15/hidden 10, each linked to an existing post); added backlinks from bucket-list, places-foreigners-love, trip-planning-guide and top5-seoul.
 - 12-07 P: added a "nearby restaurants" section (address and hours, verified by search) to 7 posts en+ko: seochon, naksan, seongsu, ikseon, huinnyeoul, suwon, gangneung. The ja/id/hu/de/es versions need updating in the next translation batch.
 - P 12-07 (owner asked, A's lane: FYI): expanded the 12 thinnest top5 posts en+ko (~250-380 → ~650-950 words EN, updatedDate 12-07): kdrama-words, korean-skincare-label-words, kpop-fan-words, korean-year-end-new-year, korean-restaurant-phrases, singers-every-korean-knows, korean-dating-slang, korean-aegyo-phrases, korean-compliments, korean-cafe-words, korean-gamer-words, konglish-words. Added quick answer, extra word tables, culture, phrases, FAQ, /learn and post links (published only). ja/id/hu/de/es: refresh in translation batch. Remaining top5 (400+ words) not touched.
