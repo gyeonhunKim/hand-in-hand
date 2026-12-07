@@ -1,11 +1,18 @@
 ---
-title: "K-pop 세대 정리: 1세대부터 5세대까지 쉽게"
+title: "K-pop 세대 정리 (2026): 1–5세대 연도, 방탄·트와이스는 몇 세대?"
 description: "2세대, 3세대, 4세대 아이돌이 무슨 뜻인지 외국인 친구에게 알려 주세요. H.O.T.부터 5세대까지 대표 그룹, 세대별로 바뀐 것, 한국 사람들이 \"내 세대\"에 향수를 느끼는 이유까지."
 category: idols
 sticker: tiger
 thumb: "1세대 · 5세대"
 image: /photos/art-photocards.webp
 pubDate: 2026-12-03T12:10:00Z
+updatedDate: 2026-12-07T00:00:00Z
+sources:
+  - { title: "위키백과: K-pop (역사와 아이돌 세대)", url: "https://en.wikipedia.org/wiki/K-pop" }
+  - { title: "위키백과: 한국 아이돌", url: "https://en.wikipedia.org/wiki/Korean_idol" }
+  - { title: "연합뉴스(다음): [팩트체크] K팝은 벌써 5세대에 들어섰나 (2023)", url: "https://v.daum.net/v/20230711143456400" }
+  - { title: "NYLON: K-pop 5세대란 무엇인가", url: "https://www.nylon.com/entertainment/k-pops-fifth-generation-is-here-what-does-that-mean" }
+  - { title: "데일리안: 신인 티 벗은 5세대 남돌", url: "https://www.dailian.co.kr/news/view/1656590/" }
 ---
 외국인 팬들도 "3세대 그룹", "4세대 걸그룹"이라는 말을 많이 써요. 🎤 세대별 대표 그룹과 무엇이 바뀌었는지 이렇게 설명해 주세요. (경계는 팬마다 달라요. 흔한 기준이에요.)
 
@@ -38,8 +45,40 @@ SNS와 라이브 방송으로 팬과 직접 소통. BTS의 스타디움과 미�
 ## 5세대
 숏폼으로 먼저 알려지고 다국적 멤버가 많아요. 4세대와 경계는 아직 논쟁 중.
 
+## 우리 그룹은 몇 세대?
+
+괄호는 데뷔 연도예요. 2012년이나 2018년처럼 경계에 데뷔한 그룹은 어느 쪽으로 보기도 해요.
+
+| 세대 | 그룹 (데뷔 연도) |
+|---|---|
+| **1세대** | H.O.T. (1996), Sechs Kies (1997), S.E.S. (1997), Fin.K.L (1998), Shinhwa (1998), g.o.d (1999), BoA (2000) |
+| **2세대** | TVXQ (2003), Super Junior (2005), BIGBANG (2006), Wonder Girls (2007), Girls' Generation (2007), KARA (2007), SHINee (2008), 2PM (2008), 2NE1 (2009), f(x) (2009), Apink (2011) |
+| **3세대** | EXO (2012), BTS (2013), Red Velvet (2014), MAMAMOO (2014), GOT7 (2014), SEVENTEEN (2015), TWICE (2015), MONSTA X (2015), NCT (2016), BLACKPINK (2016) |
+| **4세대** | Stray Kids (2018), ATEEZ (2018), ITZY (2019), TXT (2019), aespa (2020), ENHYPEN (2020), TREASURE (2020), STAYC (2020), IVE (2021), LE SSERAFIM (2022), NewJeans (2022), NMIXX (2022) |
+| **5세대** | ZEROBASEONE (2023), RIIZE (2023), BOYNEXTDOOR (2023), KISS OF LIFE (2023), BABYMONSTER (2024), TWS (2024), ILLIT (2024), CORTIS (2025) |
+
+정리하면 **방탄소년단**과 **트와이스**는 **3세대**, **빅뱅**과 **소녀시대**는 **2세대**, **엔하이픈**과 **스트레이 키즈**는 **4세대**, **제로베이스원**과 **투어스**는 **5세대**예요.
+
+## 지금은 몇 세대일까?
+
+2026년 기준으로 팬들과 언론은 대부분 **5세대**라고 해요. **2023년** 이후 데뷔한 제로베이스원, 라이즈, 보이넥스트도어 같은 그룹이에요. 처음엔 논란이 있었지만(언론이 "정말 5세대가 시작됐나" 팩트체크까지 했어요) 지금은 가장 새로운 그룹을 부르는 말로 자리 잡았어요. 6세대는 아직 기준이 없어요.
+
 ## 한국 사람에게 세대란
 <strong>"2세대 아이돌"</strong>은 많은 30대에게 "내 학창 시절". 노래방에서 부르는 노래로 나이가 보인다고 외국인 친구에게 알려 주세요.
+
+## 자주 묻는 질문
+
+**방탄소년단은 몇 세대?** 3세대 (2013년 데뷔).
+
+**트와이스는 몇 세대?** 3세대 (2015년 데뷔).
+
+**빅뱅은 몇 세대?** 2세대 (2006년 데뷔).
+
+**소녀시대는 몇 세대?** 2세대 (2007년 데뷔).
+
+**엔하이픈은 몇 세대?** 4세대 (2020년 데뷔).
+
+**세대는 누가 정해요?** 공식 기준은 없어요. 팬과 언론이 쓰는 말이라 경계는 늘 논쟁거리예요.
 
 ## 한국에서 직접 보려면
 👉 [서울 K-팝 콘서트장과 숙소](/ko/posts/seoul-kpop-concert-venues-where-to-stay/) · [서울 K-팝 성지](/ko/posts/seoul-kpop-places-guide/) · [응원법](/ko/posts/kpop-concert-etiquette-fanchant/)
