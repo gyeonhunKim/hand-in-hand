@@ -30,6 +30,8 @@ Ten years after *Signal*, one of the most loved Korean thrillers ever, the walki
 Starring **Kim Woo-bin**. Check your local streaming service for international availability.
 <div class="yt" data-id="DrUWWPN8-9g" data-artist="Gift" data-song="tvN · 5 Dec" data-hue="300"></div>
 
+👉 [Gift: everything to know + baseball in Korea](/posts/gift-kim-woo-bin-baseball-drama/)
+
 ## Sacred Jewel · JTBC · 5 December
 Also starting this month on JTBC.
 

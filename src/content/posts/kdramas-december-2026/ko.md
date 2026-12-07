@@ -30,6 +30,8 @@ sources:
 **김우빈** 주연이에요. 해외 시청처는 나라별 OTT에서 확인하세요.
 <div class="yt" data-id="DrUWWPN8-9g" data-artist="Gift" data-song="tvN · 12/5" data-hue="300"></div>
 
+👉 [기프트 총정리 + 한국 야구장 가는 법](/ko/posts/gift-kim-woo-bin-baseball-drama/)
+
 ## JTBC 새 드라마 · 12월 5일
 JTBC에서도 이번 달 새 드라마가 시작돼요.
 
