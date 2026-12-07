@@ -4,6 +4,8 @@ import pathlib, re, sys
 from PIL import Image, ImageDraw
 from make_social_pack import card, wrap, f, BLACK, BOLD, PAL, LABEL, EMOJI
 from social_common import front, ROOT
+import json
+KTO = json.loads((ROOT / 'src/data/kto-credits.json').read_text())
 
 def photo_pin(fm, photo, dst, credit='', W=1000, H=1500):
     cat = 'top5' if fm.get('series') == 'top5' else fm.get('category', 'learn')
@@ -42,6 +44,9 @@ for md in sorted((ROOT / 'src/content/posts').glob('*/en.md')):
     if not credit and photo:  # KTO photos: "*Caption. Photo: Korea Tourism Organization / Name (KOGL Type 1).*" for the cover photo
         k = re.search(r'src="' + re.escape(img) + r'"[^\n]*\n\n\*[^*\n]*?Photo: (Korea Tourism Organization / [^(*]+?) \(KOGL Type 1\)', md.read_text())
         if k: credit = k.group(1).replace('Korea Tourism Organization', 'KTO') + ' (KOGL Type 1)'
+    if not credit and photo and photo.stem.startswith('kto-'):  # cover credit not in the body: fall back to kto-credits.json
+        by = KTO.get(photo.stem[4:], {}).get('by')
+        if by: credit = f'KTO / {by} (KOGL Type 1)'
     if photo and photo.exists(): photo_pin(fm, photo, dst, credit)
     else: card(fm, 1000, 1500, dst)
     n += 1
