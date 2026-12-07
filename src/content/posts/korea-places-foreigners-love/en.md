@@ -65,3 +65,5 @@ For the honest version of what to skip, read 👉 [Overrated vs underrated in Se
 **사진 찍어 주실 수 있어요?** (*sajin jjigeo jusil su isseoyo?*) = Could you take a photo for me? Koreans are famously good photographers. 📸
 
 </div>
+
+Can't decide? 👉 [Korea Top 50, ranked in tiers](/posts/korea-top-50-tier-list/)

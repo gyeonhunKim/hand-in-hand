@@ -64,3 +64,5 @@ image: /photos/kto-banpo-bridge.webp
 외국인 친구에게 알려 줄 말: **해 봤어요!** / **아직 안 해 봤어요.**
 
 </div>
+
+고민된다면 👉 [한국 가면 꼭 가봐야 할 TOP 50 티어표](/ko/posts/korea-top-50-tier-list/)

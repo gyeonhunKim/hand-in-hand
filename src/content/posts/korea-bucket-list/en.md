@@ -64,3 +64,5 @@ Share your ticked list with a Korean friend: we love seeing visitors enjoy the "
 **해 봤어요!** (*hae bwasseoyo*) = I've done it! **아직 안 해 봤어요** (*ajik an hae bwasseoyo*) = I haven't tried it yet.
 
 </div>
+
+Can't decide? 👉 [Korea Top 50, ranked in tiers](/posts/korea-top-50-tier-list/)

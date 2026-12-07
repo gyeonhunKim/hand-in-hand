@@ -70,3 +70,5 @@ What I tell my friends:
 The 3 phrases you'll use most: **안녕하세요** (hello), **감사합니다** (thank you), **이거 주세요** (this one, please). 👉 [Survival Korean chart](/posts/korean-word-charts/)
 
 </div>
+
+Can't decide? 👉 [Korea Top 50, ranked in tiers](/posts/korea-top-50-tier-list/)

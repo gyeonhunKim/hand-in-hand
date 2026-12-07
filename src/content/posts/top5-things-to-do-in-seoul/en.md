@@ -64,3 +64,5 @@ And one rule: **don't over-plan.** Seoul is best between the sights, in a random
 **여기 가 보고 싶어요** (*yeogi ga bogo sipeoyo*) = I want to go here. Show a photo on your phone and say it: Koreans will happily point you the right way.
 
 </div>
+
+Can't decide? 👉 [Korea Top 50, ranked in tiers](/posts/korea-top-50-tier-list/)

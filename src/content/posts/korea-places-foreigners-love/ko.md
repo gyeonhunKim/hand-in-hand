@@ -65,3 +65,5 @@ image: /photos/kto-bukchon-roofs.webp
 외국인 친구에게 알려 줄 문장: **사진 찍어 주실 수 있어요?** 한국 사람들은 사진을 정말 잘 찍어 주기로 유명해요. 📸
 
 </div>
+
+고민된다면 👉 [한국 가면 꼭 가봐야 할 TOP 50 티어표](/ko/posts/korea-top-50-tier-list/)

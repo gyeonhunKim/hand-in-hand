@@ -64,3 +64,5 @@ image: /photos/kto-gyeongbokgung.webp
 외국인 친구에게 알려 줄 문장: **여기 가 보고 싶어요.** 휴대폰 사진을 보여 주면서 말하면 한국 사람들이 친절하게 길을 알려 줄 거예요.
 
 </div>
+
+고민된다면 👉 [한국 가면 꼭 가봐야 할 TOP 50 티어표](/ko/posts/korea-top-50-tier-list/)
