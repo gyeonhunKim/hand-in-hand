@@ -81,7 +81,7 @@ Which bags exactly? My own lists, ranked: 👉 [A Korean's snack tier list](/pos
 | **Myeongdong** | K-beauty flagships, character socks, snacks, all in one walk | [Myeongdong: where to eat](/posts/myeongdong-where-to-eat-route/) |
 | **Hongdae** | Indie fashion, stationery, K-pop shops, Daiso | [Hongdae: where to eat](/posts/hongdae-where-to-eat-route/) |
 | **Seongsu** | Pop-up stores, concept shops, Korean designer brands | [Seongsu: where to eat](/posts/seongsu-where-to-eat-route/) |
-| **Gangnam / COEX** | Big malls, Starfield Library, K-pop goods at COEX | [Gangnam: where to eat](/posts/gangnam-where-to-eat-route/) |
+| **Samseong (COEX)** · **Gangnam** | COEX mall and Starfield Library at Samseong; Gangnam Station for big street shopping | [Gangnam: where to eat](/posts/gangnam-where-to-eat-route/) |
 | **Insadong** | Traditional gifts, tea, hanji, Ssamziegil | [Ikseon-dong vs Insadong](/posts/korean-pick-ikseon-dong-vs-insadong/) |
 
 <div class="localtip">

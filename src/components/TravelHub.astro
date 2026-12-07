@@ -36,14 +36,25 @@ const lead = t.topicLeads.travel;
 const seenImgs = new Set<string>(); // no repeated thumbnails on one page
 ---
 <Base lang={lang} title={title} description={lead} altPath="topics/travel/" image={P('kto-bukchon-roofs')}>
-  <section class="mapsec">
-    <p class="kick">🗺️ {tx('Map: where to go in Korea', '지도로 보는 한국 여행지')}</p>
+  <section class="thead">
     <h1>{tx('Visit Korea like you have a Korean friend', '한국인 친구가 짜 주는 한국 여행')}</h1>
     <p class="lead">{lead}</p>
-    <KoreaMap lang={lang} live={[...live]} />
+    <nav class="jump" aria-label={tx('On this page', '이 페이지에서')}>
+      <a href="#map">🗺️ {tx('Pick on the map', '지도로 고르기')}</a>
+      <a href="#dest">✈️ {tx('Destinations', '여행지')}</a>
+      <a href={href(lang, 'area/')}>📍 {tx('By neighbourhood', '동네별로 보기')}</a>
+      <a href="#tools">🧰 {tx('Trip tools', '여행 도구')}</a>
+    </nav>
   </section>
 
-  <section>
+  <section id="all">
+    <h2><img class="sti" src="/stickers/v2/suitcase.webp" alt="" width="40" height="40" loading="lazy" />{tx('All travel guides', '여행 글 전체')}</h2>
+    <div class="grid" data-more-grid>{posts.map((p, i) => <div class:list={['gi', { hide: i >= 12 }]}><PostCard lang={lang} post={p} seen={seenImgs} /></div>)}</div>
+    {posts.length > 12 && <p class="morewrap"><button type="button" class="morebtn" data-more>{tx('Show more guides', '여행 글 더 보기')} <span data-left>({posts.length - 12})</span></button></p>}
+  </section>
+
+
+  <section id="dest">
     <h2><img class="sti" src="/stickers/v2/plane.webp" alt="" width="40" height="40" loading="lazy" />{tx('Destinations', '여행지')}</h2>
     <div class="dest">
       {dest.map((d) => (
@@ -64,7 +75,12 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
     </section>
   )}
 
-  <section>
+  <section class="mapsec" id="map">
+    <h2>🗺️ {tx('Map: where to go in Korea', '지도로 보는 한국 여행지')}</h2>
+    <KoreaMap lang={lang} live={[...live]} />
+  </section>
+
+  <section id="tools">
     <h2><img class="sti" src="/stickers/v2/suitcase.webp" alt="" width="40" height="40" loading="lazy" />{tx('Trip tools', '여행 도구')}</h2>
     <div class="tools">
       <a class="tool" href={href(lang, 'my-trip/')}><span class="ti">✈️</span><span><strong>{tx('Plan your real trip', '진짜 여행 계획하기')}</strong><small>{tx('Your dates, recent flight prices from your city, your hotel → total cost and D-day →', '내 날짜, 내 도시 출발 항공권 가격, 숙소 → 총경비와 D-day →')}</small></span></a>
@@ -78,11 +94,6 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
 
   <PlanTrip lang={lang} />
 
-  <section>
-    <h2><img class="sti" src="/stickers/v2/suitcase.webp" alt="" width="40" height="40" loading="lazy" />{tx('All travel guides', '여행 글 전체')}</h2>
-    <div class="grid" data-more-grid>{posts.map((p, i) => <div class:list={['gi', { hide: i >= 12 }]}><PostCard lang={lang} post={p} seen={seenImgs} /></div>)}</div>
-    {posts.length > 12 && <p class="morewrap"><button type="button" class="morebtn" data-more>{tx('Show more guides', '여행 글 더 보기')} <span data-left>({posts.length - 12})</span></button></p>}
-  </section>
 </Base>
 <script>
   const btn = document.querySelector<HTMLButtonElement>('[data-more]');
@@ -100,7 +111,14 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
   .ti { font-size:1.6rem; line-height:1; flex-shrink:0; width:40px; height:40px; display:grid; place-items:center; border-radius:12px; background: var(--accent-soft); }
   .tool strong { display:block; font-size:1rem; margin-bottom:2px; }
   .tool small { color: var(--muted); font-size:.84rem; line-height:1.4; display:block; }
-  .mapsec { margin-top: 22px; }
+  .mapsec { margin-top: 22px; scroll-margin-top: 110px; }
+  .thead { margin-top: 22px; }
+  .thead h1 { margin: 4px 0 6px; font-size: clamp(1.5rem, 3vw, 2rem); }
+  .thead .lead { margin: 0 0 10px; color: var(--muted); max-width: 760px; }
+  .jump { display:flex; flex-wrap:wrap; gap:8px; margin: 0 0 4px; }
+  .jump a { padding: 7px 13px; border-radius:999px; border:1.5px solid var(--line); background:#fff; color: var(--text); text-decoration:none; font-weight:700; font-size:.88rem; }
+  .jump a:hover { border-color: var(--accent); color: var(--accent); }
+  #all, #dest, #tools { scroll-margin-top: 110px; }
   .mapsec h1 { margin: 4px 0 6px; font-size: clamp(1.5rem, 3vw, 2rem); }
   .mapsec .lead { margin: 0 0 6px; color: var(--muted); max-width: 760px; }
   .mapsec .kick { color: var(--accent); margin:0; }

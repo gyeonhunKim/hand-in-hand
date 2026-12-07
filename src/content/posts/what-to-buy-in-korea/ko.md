@@ -98,7 +98,7 @@ updatedDate: 2026-12-07T23:10:00Z
 | **명동** | K-뷰티 매장, 캐릭터 양말, 과자를 한 번에 | [명동 맛집 동선](/ko/posts/myeongdong-where-to-eat-route/) |
 | **홍대** | 인디 패션, 문구, K-pop 숍, 다이소 | [홍대 맛집 동선](/ko/posts/hongdae-where-to-eat-route/) |
 | **성수** | 팝업스토어, 편집숍, 국내 디자이너 브랜드 | [성수 맛집 동선](/ko/posts/seongsu-where-to-eat-route/) |
-| **강남·코엑스** | 대형 쇼핑몰, 별마당 도서관, 코엑스 K-pop 굿즈 | [강남 맛집 동선](/ko/posts/gangnam-where-to-eat-route/) |
+| **삼성(코엑스)** · **강남역** | 삼성역 코엑스몰과 별마당 도서관, 강남역 거리 쇼핑 | [강남 맛집 동선](/ko/posts/gangnam-where-to-eat-route/) |
 | **인사동** | 전통 선물, 차, 한지, 쌈지길 | [익선동 vs 인사동](/ko/posts/korean-pick-ikseon-dong-vs-insadong/) |
 
 <div class="localtip">
