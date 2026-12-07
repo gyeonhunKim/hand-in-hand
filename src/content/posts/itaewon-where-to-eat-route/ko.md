@@ -73,6 +73,6 @@ sources:
 
 **무슬림 여행자에게 이태원 괜찮아요?** 네. 서울중앙성원이 있고 그 아래 골목에 할랄 식당이 모여 있어요.
 
-**다른 동네는?** [명동](/ko/posts/myeongdong-where-to-eat-route/) · [홍대](/ko/posts/hongdae-where-to-eat-route/) · [성수](/ko/posts/seongsu-where-to-eat-route/)
+**다른 동네는?** [명동](/ko/posts/myeongdong-where-to-eat-route/) · [홍대](/ko/posts/hongdae-where-to-eat-route/) · [성수](/ko/posts/seongsu-where-to-eat-route/) · [강남](/ko/posts/gangnam-where-to-eat-route/)
 
 *평점: 트립어드바이저, 2026년 12월 확인. 방문 전 영업시간을 꼭 확인하세요.*

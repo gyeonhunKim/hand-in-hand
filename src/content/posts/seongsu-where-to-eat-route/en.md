@@ -75,6 +75,6 @@ The café that made Seongsu famous: a half-ruined old factory with **pandoro** b
 
 **Is Café Onion worth the queue?** For the building and the bread, yes once. Go on a weekday morning.
 
-**Other areas?** [Myeongdong: where to eat + route](/posts/myeongdong-where-to-eat-route/) · [Hongdae: where to eat + route](/posts/hongdae-where-to-eat-route/) · [Itaewon: where to eat + route](/posts/itaewon-where-to-eat-route/) · [Seongsu vs Gangnam](/posts/korean-pick-seongsu-vs-gangnam/)
+**Other areas?** [Myeongdong: where to eat + route](/posts/myeongdong-where-to-eat-route/) · [Hongdae: where to eat + route](/posts/hongdae-where-to-eat-route/) · [Itaewon: where to eat + route](/posts/itaewon-where-to-eat-route/) · [Seongsu vs Gangnam](/posts/korean-pick-seongsu-vs-gangnam/) · [Gangnam](/posts/gangnam-where-to-eat-route/)
 
 *Ratings: Tripadvisor, checked December 2026. Always check opening hours before you go.*

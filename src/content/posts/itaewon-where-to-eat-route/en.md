@@ -73,6 +73,6 @@ The streets below **Seoul Central Mosque** have the most halal restaurants in Ko
 
 **Is Itaewon good for Muslim travellers?** Yes: Seoul Central Mosque is here, with halal restaurants on the streets below it.
 
-**Other areas?** [Myeongdong](/posts/myeongdong-where-to-eat-route/) · [Hongdae](/posts/hongdae-where-to-eat-route/) · [Seongsu](/posts/seongsu-where-to-eat-route/)
+**Other areas?** [Myeongdong](/posts/myeongdong-where-to-eat-route/) · [Hongdae](/posts/hongdae-where-to-eat-route/) · [Seongsu](/posts/seongsu-where-to-eat-route/) · [Gangnam](/posts/gangnam-where-to-eat-route/)
 
 *Ratings: Tripadvisor, checked December 2026. Always check opening hours before you go.*

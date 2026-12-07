@@ -75,6 +75,6 @@ sources:
 
 **어니언 줄 설 만해요?** 건물과 빵 때문에 한 번은요. 평일 오전이 좋아요.
 
-**다른 동네는?** [명동 맛집 + 동선](/ko/posts/myeongdong-where-to-eat-route/) · [홍대 맛집 + 동선](/ko/posts/hongdae-where-to-eat-route/) · [이태원 맛집 + 동선](/ko/posts/itaewon-where-to-eat-route/) · [성수 vs 강남](/ko/posts/korean-pick-seongsu-vs-gangnam/)
+**다른 동네는?** [명동 맛집 + 동선](/ko/posts/myeongdong-where-to-eat-route/) · [홍대 맛집 + 동선](/ko/posts/hongdae-where-to-eat-route/) · [이태원 맛집 + 동선](/ko/posts/itaewon-where-to-eat-route/) · [성수 vs 강남](/ko/posts/korean-pick-seongsu-vs-gangnam/) · [강남](/ko/posts/gangnam-where-to-eat-route/)
 
 *평점: 트립어드바이저, 2026년 12월 확인. 방문 전 영업시간을 꼭 확인하세요.*
