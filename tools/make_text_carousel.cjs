@@ -16,13 +16,35 @@ const SETS = {
       { type: 'end', h: 'Your favourite<br>IVE song? 👇', cta: '📌 Save this for 31 August 🎂<br>Full profile, timeline & FAQ: <b>link in bio</b> · kchingu.net' },
     ],
   },
+  // From korea-winter-travel-guide (en) + the free seoul-winter-checklist PDF.
+  'seoul-winter-en': {
+    c: '#1f6fb2', slides: [
+      { type: 'cover', kicker: 'Korea travel · 겨울', h: 'Seoul in winter:<br>what to pack', ko: '겨울 서울', lead: 'Nights of −5 to −10°C. A Korean\'s packing list in 6 slides →' },
+      { h: 'How cold is it?', rows: [['Daytime', 'Often around 0°C'], ['Night', '−5 to −10°C'], ['Cold waves', 'A few each year below −15°C, with wind'], ['Coldest', 'January']] },
+      { h: 'Pack this', rows: [['롱패딩', 'A long padded coat: knee-length, like Koreans wear'], ['Layers', 'Subways, shops and cafés are very warm inside'], ['Extras', 'Gloves, hat, scarf, non-slip shoes'], ['Skin', 'Lip balm + rich moisturiser for the dry air']] },
+      { h: 'The Korean trick', rows: [['핫팩', 'Hot packs: hand warmers from any convenience store'], ['How', 'Buy a few, keep one in each pocket. Every Korean does this']] },
+      { h: 'Eat this in winter', chips: ['붕어빵 fish bread', '호떡 syrup pancake', '군고구마 sweet potato', '김치찌개', '설렁탕', '삼계탕'] },
+      { type: 'end', h: 'Going to Seoul<br>this winter? ❄️', cta: '📌 Save this for your trip<br>Free printable checklist: <b>kchingu.net/free</b><br>Full winter guide: link in bio' },
+    ],
+  },
+  // From kpop-concert-etiquette-fanchant (en), sections 7, 8 and 10.
+  'concert-korean-en': {
+    c: '#6741d9', slides: [
+      { type: 'cover', kicker: 'K-pop concert · 콘서트', h: 'What idols say<br>on stage', ko: '무대 위 한국어', lead: 'And what to shout back. Your first concert in 6 slides →' },
+      { h: 'Idols say → you shout', rows: [['사랑해요!', 'I love you! → shout 사랑해요! back'], ['보고 싶었어요!', 'I missed you! → 보고 싶었어!'], ['소리 질러!', 'Make some noise! → scream'], ['안 들려요!', 'I can\'t hear you! → louder!']] },
+      { h: 'At the end of the show', rows: [['같이 불러 줘요!', 'Sing with us! → sing the chorus'], ['또 올게요!', 'We\'ll come back! → 또 와요!'], ['조심히 들어가세요!', 'Get home safely! → 고마워요!']] },
+      { h: 'Words you\'ll see', chips: ['응원법 fan chant', '떼창 sing-along', '응원봉 lightstick', '첫콘 · 막콘', '앵콜 encore', '굿즈 merch'] },
+      { h: 'Bring', rows: [['Ticket + ID', 'Many shows check the name matches'], ['Lightstick', 'Official one + spare batteries'], ['Power bank', 'Tickets and maps are on your phone'], ['Layers', 'Cold queues, hot arenas']] },
+      { type: 'end', h: 'Your first<br>concert? 🎤', cta: '📌 Save this before the show<br>Free printable cheat sheet: <b>kchingu.net/free</b><br>Full concert guide: link in bio' },
+    ],
+  },
 };
 
 const css = (c) => `
 @font-face{font-family:P;src:url('file://${F}/Pretendard-SemiBold.ttf');font-weight:600}
 @font-face{font-family:P;src:url('file://${F}/Pretendard-Bold.ttf');font-weight:700}
 @font-face{font-family:P;src:url('file://${F}/Pretendard-Black.ttf');font-weight:900}
-*{box-sizing:border-box}html,body{margin:0}
+*{box-sizing:border-box;word-break:keep-all}html,body{margin:0}
 .s{width:1080px;height:1350px;position:relative;overflow:hidden;font-family:P,sans-serif;color:#1c1a1f;background:#fbf8f5;padding:110px 80px}
 .cover{background:${c};color:#fff}
 .logo{position:absolute;left:80px;bottom:60px;font-weight:900;font-size:34px}.logo i{font-style:normal;background:#e0344f;color:#fff;border-radius:8px;padding:0 9px;margin-right:3px}
