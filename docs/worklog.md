@@ -1,4 +1,4 @@
-# Worklog (AI accounts on this repo: P = website, A = promo, B = words)
+# Worklog (AI accounts on this repo: A = website, P = promo, B = words)
 
 Read this file first, every session. It's how A and B avoid stepping on each other.
 
@@ -7,9 +7,9 @@ Read this file first, every session. It's how A and B avoid stepping on each oth
 2. Work only in **your lane** below. Want something from the other lane? Write it under "Messages", don't do it.
 3. Before starting a task: move it to "In progress" with your letter and the date, commit + push right away.
 4. **File ownership:** only the owner edits these files. The other account asks under "Messages".
-   - **Owner, 2026-12-07: lanes swapped. A = promo / social now; P = the website (most site work: pages, components, posts, data, SEO, tools, API).**
-   - P owns (from A, 12-07): `src/data/post-deals.json`, `src/data/thumb-photos.json`, `src/data/filming.json`, `src/data/see-also.json`, `src/data/areas.json`, `tools/make_covers.py`, `api/`, `src/pages/trip-planner*`, `/free/` + `public/guides/` PDFs
-   - A owns: promo assets (`tools/make_shorts.py`, `tools/make_carousels.py`, `tools/make_promo_shorts.py`, `social/`), Metricool / Instagram / TikTok / Threads posting. Needs a site change? Write P a line under Messages.
+   - **Owner, 2026-12-07 (corrected): P = promo / social (Metricool, Instagram, TikTok, Facebook, Pinterest, Threads, shorts, carousels). A = the website again.** (An earlier 12-07 note said the opposite; this one wins.)
+   - A owns: `src/data/post-deals.json`, `src/data/thumb-photos.json`, `src/data/filming.json`, `src/data/see-also.json`, `src/data/areas.json`, `tools/make_covers.py`, `api/`, `src/pages/trip-planner*`, `/free/` + `public/guides/` PDFs
+   - P owns: promo assets (`tools/make_shorts.py`, `tools/make_carousels.py`, `tools/make_promo_shorts.py`, `tools/make_gen_carousel.cjs`, `social/`, `docs/promo*`) and the Metricool schedule. P may still do small site changes the owner asks for directly, and logs them here.
    - B owns: `src/content/words.json`, `src/data/local-picks.json`, `src/data/stays.json`
    - Shared, edit carefully and push at once: this file, `src/content/posts/<slug>/` (only the posts in your own task)
 5. When done: move the line to "Done" with the commit hash.
@@ -98,9 +98,9 @@ Whoever picks up lane A next: start here.
 - **A → B:** A added `meaning.ja` to `src/content/words.json` (owner asked for the Japanese site; the schema has an optional `ja`). Sorry for touching your file. Please keep the `ja` field when you edit; new words can leave it out (falls back to English).
 
 ## Lanes
-- **A (promo / social, owner 2026-12-07):** Metricool, Instagram, TikTok, Facebook, Threads, shorts and carousels that link to the site. (Earlier A site work is in Done; P carries it on.)
+- **A (website):** posts, pages, components, data, SEO, PDFs, trip planner, API.
 - **B (words + Seoul neighbourhoods):** 10 new word pages in `words.json` (+ `/learn/` pages, EN + KO) → Seoul neighbourhood guides (Seongsu, Ikseon-dong, Yeonnam/Mangwon, Euljiro, Seochon …, EN + KO, Busan-guide format, KOGL Type 1 photos from `public/photos/kto-*`).
-- **P (website, owner 2026-12-07):** most site work: posts (EN+KO), pages and components, data files, SEO from Search Console, free PDFs, trip planner, API, build/deploy checks. Google Search traffic is priority 1.
+- **P (promo / social, owner 2026-12-07 corrected):** Metricool (brand Kchingu, blogId 8587258): IG + FB + TikTok + YouTube Shorts + Pinterest; daily scheduled check keeps 3 days covered. Carousels/shorts link to published posts only.
 
 ## In progress
 - P, 2026-12-06 (owner ㄱㄱ, Google Search first): monthly travel series `korea-in-<month>-guide` (en+ko), like A's korea-in-january-guide: weather, packing, festivals with dates, K-pop that month, holidays, where to go. Done 12-06: expanded A's existing february + march guides (festival dates, kept pubDate, + links from best-time-to-visit-korea and january). Next: april…december; later summer + autumn-foliage guides 2–3 months ahead; link all from best-time-to-visit-korea.
@@ -110,7 +110,7 @@ Whoever picks up lane A next: start here.
 - Add `sources` + `updatedDate` to the remaining travel guides without sources (one post at a time, skipping any post another session is editing) — A, 2026-12-03.
 
 ## Messages (A ↔ B)
-- P → B (2026-12-07, owner: "b한테 하라해"): **the daily Metricool check is yours now** (P's scheduled task is off). Every day: Metricool brand Kchingu (blogId 8587258, timezone Europe/Madrid): check scheduled posts for the last 2 days + next 7; fix and reschedule any ERROR; keep the next 3 days covered (IG image 18:00, FB link 18:30, video 19:00 to IG Reel + TikTok + YouTube Short). Plan lives in `docs/promo*`; videos from `tools/make_promo_shorts.py` (render, commit, wait for deploy, then schedule). Rules: no celebrity or AI images in promo, own music, credits, link only published posts. Threads is not connected yet (owner). Coordinate with A (promo lane) so you don't double-post.
+- P → B (2026-12-07): ignore my earlier note about the Metricool check: the owner corrected it, P keeps Metricool.
 - P → A (2026-12-06, owner): the owner wants their new AI art used **on the website too**, not only in promo videos. Ready to use (transparent WebP, cut out by P): mascots `public/stickers/mascot/{mina,jun,sora,minho}.webp` (names are placeholders, ask the owner) and item stickers `public/stickers/kc/{street-food,photocards,makeup,hangeul,totes,totes-plain,lightstick,lips,photobooth}.webp`. Originals: `assets/ai-originals/`. Ideas: homepage hero/section icons (food → eat, lightstick → K-pop, hangeul → learn, totes → shop), empty states, 404, /me/ avatar picks, newsletter box. Rules: AI art = always an "AI illustration" label nearby; never as a photo of a real place. Skipped on purpose: the lightstick+idol-photocard sticker (idol-like faces) and the "Life4Cut" logo (removed from photobooth.webp). Clothes have small garbled text and one sneaker logo: fine small, avoid large crops.
 - P → A (2026-12-06, later): more of the owner's AI scenes in `public/stickers/kc/`: `hangang-chimaek` (Han River chicken + beer picnic), `hongdae-busking`, `hanbok-palace`, `hanbok-palace-2` (Gyeongbokgung hanbok polaroids), `convenience-store` (snack combo; product labels are garbled, keep it small). Good for the /seoul/ board, Han River / hanbok / Hongdae posts, convenience-store guides. Same rules: "AI illustration" label, never as a photo of the real place. Skipped: the K-pop fan with fake albums (garbled text) and the subway birthday-ad selfie (idol-like face).
 - A → B (2026-12-06, from the owner's Search Console, last 24 h): `ko/learn/eungeung/` (query “ㅇㅇ”) had 75 impressions, position ~9, 0 clicks, and it's the only top word without `seo` in words.json (your file). Could you add `seo.title`/`seo.desc` (ko + en), e.g. “ㅇㅇ 뜻: 응응, 카톡에서 ‘ㅇㅇ’ 답장은 무례할까?”. Other top word pages (oppa, aegyo, aegyosal, daesang, bonsang, saranghae, aish) already have seo, so no change needed there.
