@@ -1,5 +1,5 @@
 ---
-title: "지금 군 복무 중인 K-pop 아이돌 (2026년 12월): 누가, 언제 돌아올까"
+title: "지금 군 복무 중인 K-pop 아이돌 (2026년 12월): 복무 중, 전역, 2027 복귀 달력"
 description: "2026년 12월 기준 군 복무 중인 K-pop 아이돌과 복귀 예상 시기. 세븐틴, NCT, 스트레이 키즈를 소속사 공식 발표 날짜로만 정리했어요. 이미 돌아온 멤버까지."
 category: idols
 sticker: hanguk
@@ -7,7 +7,7 @@ thumb: "K-pop · 군대 2026"
 image: /photos/art-calendar.webp
 live: true
 pubDate: 2026-12-05T12:30:00Z
-updatedDate: 2026-12-07T08:15:00Z
+updatedDate: 2026-12-07T23:10:00Z
 words: [comeback, maknae]
 sources:
   - { title: "NME: SEVENTEEN's Hoshi and Woozi military enlistment dates announced (July 2025)", url: "https://www.nme.com/news/music/seventeen-hoshis-and-woozis-military-enlistment-dates-announced-3876753" }
@@ -20,6 +20,8 @@ sources:
   - { title: "Sports Kyunghyang: NCT's Jaehyun discharged (3 May 2026)", url: "https://sports.khan.co.kr/en/article/202605030959007/" }
   - { title: "Soompi: Stray Kids' Lee Know announces plans for military enlistment (November 2026)", url: "https://www.soompi.com/article/1884471wpp/stray-kids-lee-know-announces-plans-for-military-enlistment" }
   - { title: "Korea Times: After BTS and SEVENTEEN, how will Stray Kids navigate military hiatus?", url: "https://www.koreatimes.co.kr/entertainment/k-pop/20261113/after-bts-and-seventeen-how-will-stray-kids-navigate-military-hiatus" }
+  - { title: "Korea Times: SEVENTEEN's Hoshi discharged from military due to injury (1 December 2026)", url: "https://www.koreatimes.co.kr/entertainment/k-pop/20261201/seventeens-hoshi-discharged-from-military-due-to-injury" }
+  - { title: "Korea JoongAng Daily: Wonwoo to release solo track; set to finish service on 2 January 2027", url: "https://www.koreajoongangdaily.com/entertainment/seventeens-wonwoo-to-unveil-solo-track-spring-summer-fall-winter-on-friday/12778461" }
   - { title: "Military Manpower Administration (official, English)", url: "https://www.mma.go.kr/eng/" }
 ---
 
@@ -38,14 +40,16 @@ sources:
 | 멤버 | 입대 | 복귀 예상 |
 |---|---|---|
 | **정한** | 2024년 9월 26일 | ✅ 복귀: 2026년 6월 25일 소집해제 |
-| **원우** | 2025년 4월 3일 | 플레디스 발표 예정 |
+| **원우** | 2025년 4월 3일 (사회복무) | 2027년 1월 2일 소집해제 예정(보도) |
 | **우지** | 2025년 9월 15일 (육군 현역) | 2027년 3월쯤 |
-| **호시** | 2025년 9월 16일 (육군 현역) | 2027년 3월쯤 |
+| **호시** | 2025년 9월 16일 (육군 현역) | ✅ 복귀: 2026년 11월 30일 전역 (아래 참고) |
 | **버논** | 2026년 8월 20일 | 플레디스 발표 예정 |
 | **도겸** | 2026년 9월 8일 (육군 현역) | 2028년 3월쯤 |
 | **민규** | 2026년 9월 10일 | 2028년 중반쯤 ([자세히](/ko/posts/seventeen-mingyu-military-service/)) |
 | **승관** | 2026년 10월 26일 (육군 군악대) | 2028년 4월쯤 |
 | **디노** | 2026년 10월 26일 (육군 군악대) | 2028년 4월쯤 |
+
+**호시:** 플레디스는 2026년 12월 1일, 호시가 수술을 받은 무릎 부상에 대한 군의 판단에 따라 11월 30일자로 조기 전역했다고 발표했어요. 소속사가 밝힌 내용만 옮겼어요. 추측은 삼가 주세요.
 
 플레디스는 팬들에게 입대식이나 복무지에 **찾아오지 말아 달라**고 부탁했어요. 복무 중인 멤버는 그룹 활동에 참여하지 않지만, 미리 찍어 둔 콘텐츠는 계속 나와요. 기다리는 동안 호시가 궁금하다면 [세븐틴 호시는 누구?](/ko/posts/who-is-seventeen-hoshi/)
 
@@ -76,6 +80,24 @@ JYP엔터테인먼트는 **2026년 11월 5일**, **리노**가 **2027년 1분기
 
 <figure class="photo"><img src="/photos/cc-v-2025-discharge.webp" alt="전역식 날의 RM과 뷔" loading="lazy" /><figcaption>2025년 6월 10일 전역 날의 RM과 뷔. 사진: K-POPIT 케이팝잇 TV10 / <a href="https://commons.wikimedia.org/wiki/File:BTS_RM_and_V_military_discharge,_10_June_2025_03.png" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>
 
+## 2027 복귀 달력
+
+| 언제 | 누가 | 상태 |
+|---|---|---|
+| **2027년 1월 2일** | 세븐틴 **원우** | 소집해제 예정(보도) |
+| **2027년 1분기** | 스트레이 키즈 **리노** | *입대* (JYP: 1분기, 정확한 날짜는 추후 발표) |
+| **2027년 3월쯤** | 세븐틴 **우지** | 육군 18개월 기준 |
+| **2027년 6월쯤** | NCT **도영**, **정우** | 육군 18개월 기준 |
+| **2028년** | 세븐틴 **도겸**, **민규**, **승관**, **디노**, **버논**(발표 예정) | 그 이후 |
+
+"쯤"은 보통의 복무 기간으로 계산한 거예요. 공식 날짜가 아니고, 소속사가 가까워지면 확정해요.
+
+## 이미 돌아온 멤버 (2025\~2026)
+
+- **방탄소년단**: 2025년 6월까지 7명 전원.
+- **세븐틴**: 정한(2026년 6월), 호시(2026년 11월).
+- **NCT**: 태용, 재현(2026년 5월).
+
 ## 팬들이 기다리는 법 (다정하게)
 
 - **부대에 찾아가지 않기.** 안전과 군인의 사생활을 위해 소속사가 입대일과 복무지 방문을 자제해 달라고 해요.
@@ -88,6 +110,12 @@ JYP엔터테인먼트는 **2026년 11월 5일**, **리노**가 **2027년 1분기
 **K-pop 아이돌은 다 군대에 가요?** 한국 남자는 거의 다 가요. 다른 나라 국적만 가진 사람은 한국 병역 대상이 아니에요.
 
 **복무 중에도 노래가 나와요?** 직접 활동은 못 하지만, 입대 전에 녹음·촬영한 노래와 영상은 나올 수 있어요.
+
+**호시 전역했어요?** 네. 플레디스가 2026년 12월 1일, 11월 30일자 전역을 발표했어요. 👉 [세븐틴 호시는 누구?](/ko/posts/who-is-seventeen-hoshi/)
+
+**원우는 언제 소집해제해요?** 2027년 1월 2일로 보도됐어요.
+
+**2027년에 입대하는 아이돌은?** 지금까지 발표된 건 스트레이 키즈 리노(2027년 1분기)예요. 다른 소속사 발표가 나오면 추가할게요.
 
 **왜 정확한 전역일을 몰라요?** 휴가 등으로 복무 기간이 조금 달라질 수 있어서, 소속사가 가까워지면 확정해요.
 

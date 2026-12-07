@@ -1,9 +1,10 @@
 ---
-title: "LDM Beauty Devices, Korea's Hottest Home Skincare Gadget (Not an Ad): How They Work, Evidence, Models, What to Check"
-description: "Korea's skin clinic 'LDM water-drop lifting', at home? A Korean explains what LDM devices are, why they're selling out, what the evidence really says, the main models and prices, and what to check before you buy."
+title: "LDM Device Guide (2026): What LDM Is, Does It Work, THOME The Glow vs Quadcera, and How to Use It (Not an Ad)"
+description: "Korea's skin clinic 'LDM water-drop lifting', at home? A Korean explains what an LDM device is, LDM vs HIFU and RF, what the evidence really says, THOME The Glow vs Quadcera prices, how a typical routine works, and what to check before you buy."
 category: beauty
 sticker: beauty/serum
 pubDate: 2026-12-05T08:10:00Z
+updatedDate: 2026-12-07T23:10:00Z
 words: ["homecare", "oliveyoung", "mulgwang"]
 sources:
   - { title: "Herald Economy (Korean): the light device everyone wants (THOME The Glow sales)", url: "https://www.heraldk.com/article/2025101401400026385" }
@@ -96,6 +97,33 @@ These are the two brands Koreans mention most. **This is a list, not a ranking o
 
 Danawa's round-up put the main models at **₩500,000 to ₩1,000,000+**. Real prices change with sales, bundles (gel, pouch) and whether you buy duty-free or on home shopping, so **check right before you buy.**
 
+## How do you use one? (a typical routine)
+
+Every model is a little different, so **your manual wins**. But most LDM home devices are used roughly like this:
+
+1. **Cleanse** and dry your face.
+2. Spread a **thin layer of gel** (or the watery product the maker recommends). Ultrasound needs something between the head and the skin.
+3. **Glide slowly** in small upward strokes, one area at a time (cheeks, forehead, jawline). Don't press hard and don't stay on one spot.
+4. Keep to the **time in the manual**, often only a few minutes per area.
+5. Wipe off the gel, then do your usual **toner, moisturiser** and, in the morning, **sunscreen**.
+6. **Clean the head** after each use and let it dry.
+
+Skip the eye area unless the manual says the device is made for it.
+
+<figure class="photo"><img src="/photos/art-skincare-shelf.webp" alt="Skincare bottles on a bathroom shelf" loading="lazy" /><figcaption>The device is one step; your usual skincare still does most of the work. Illustration: KChingu</figcaption></figure>
+
+## THOME The Glow or Quadcera?
+
+We don't rank them (no brand sent us anything), but these are the questions Koreans ask when choosing:
+
+| Ask yourself | Why it matters |
+|---|---|
+| **Budget**, with the gel included | Bundles and sales move the price a lot |
+| **Weight and size** | You'll hold it for several minutes; The Glow's body is reported at 137 g |
+| **Modes and frequencies** | Some models add modes; check what each one is described to do |
+| **Warranty abroad** | Important if you live outside Korea |
+| **English manual** | So you can follow the time and frequency rules |
+
 ## How is it different from other beauty devices?
 
 <img class="inline-sticker" src="/stickers/beauty/headband.webp" alt="" loading="lazy" />
@@ -175,6 +203,15 @@ No. Home devices are weaker and the research is still thin. Think of it as an ex
 
 **Can I use it every day?**
 It depends on the model. Follow the manual.
+
+**Is LDM the same as HIFU (Ulthera)?**
+No. HIFU focuses strong ultrasound into hot spots under the skin; LDM switches between several gentler frequencies without making hot spots.
+
+**Is LDM the same as RF?**
+No. RF uses electrical energy to warm the skin. LDM uses ultrasound.
+
+**Which is better, THOME The Glow or Quadcera?**
+We don't rank them. Compare price with gel, weight, modes, warranty and whether you get an English manual.
 
 **Do men use them?**
 Yes, they're for anyone.

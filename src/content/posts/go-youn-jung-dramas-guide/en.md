@@ -1,19 +1,49 @@
 ---
-title: "Go Youn-jung Dramas: Our Developer's #1 Pick (Where to Start and What to Watch Next)"
-description: "Why Go Youn-jung (고윤정) is the one actor our site's developer recommends to everyone: Alchemy of Souls, Moving, Resident Playbook and Netflix's Can This Love Be Translated?, in the order we'd watch them, with official trailers."
+title: "Go Youn-jung Dramas and Movies: Every Role in Order, Where to Watch, and What's Next (Moving 2, Nambeol)"
+description: "Go Youn-jung (고윤정) explained by a Korean: profile, every drama and movie from He Is Psychometric and Sweet Home to Can This Love Be Translated?, where to watch, our viewing order with official trailers, and her next projects Moving 2 and Nambeol."
 category: dramas
 sticker: cat/party
 thumb: "개발자 원픽 · 고윤정"
 image: /photos/art-film-reel.webp
 pubDate: 2026-12-06T08:00:00Z
+updatedDate: 2026-12-07T23:10:00Z
 sources:
   - { title: "Netflix Korea: Can This Love Be Translated? main trailer (Korean)", url: "https://about.netflix.com/ko/news/can-this-love-be-translated-main-trailer" }
   - { title: "Money Today: Kim Seon-ho and Go Youn-jung in Can This Love Be Translated? (Korean)", url: "https://www.mt.co.kr/entertainment/2026/01/13/2026011312047233950" }
   - { title: "SBS Star: Go Youn-jung levels up again with Can This Love Be Translated?", url: "https://sbsstar.net/article/N1008420204/go-younjung-levels-up-again-with-can-this-love-be-translated-expanding-her-range-with-every-role" }
+  - { title: "SBS Star: Go Youn-jung to star in Moving 2 and Nambeol", url: "https://sbsstar.net/article/N1008655004/go-younjung-to-star-in-moving-2-and-nambeol-bridging-ott-and-the-big-screen" }
+  - { title: "Sports Kyunghyang (Korean): Go Youn-jung joins Lee Byung-hun in Nambeol", url: "https://sports.khan.co.kr/article/202607080911003" }
 ---
 Every site has a bias. Ours: if you ask the Korean developer behind KChingu "which actor should I watch?", the answer is always the same: **Go Youn-jung** (고윤정). Not because of one big hit, but because every role is completely different, and she makes each one feel easy. Here's the guide we'd give a friend. 💛
 
 *(This is an opinion piece: the facts below are from Netflix, Disney+ and Korean press; the ranking is ours.)*
+
+## Go Youn-jung at a glance
+
+| | |
+|---|---|
+| **Name** | Go Youn-jung (고윤정) |
+| **Born** | 22 April 1996, Seoul |
+| **Studied** | Contemporary art at Seoul Women's University |
+| **Acting debut** | *He Is Psychometric* (tvN, 2019) |
+| **Film debut** | *Hunt* (2022), directed by Lee Jung-jae |
+| **Known for** | *Moving*, *Alchemy of Souls*, *Resident Playbook*, *Can This Love Be Translated?* |
+
+## Every drama and movie, in order
+
+| Year | Title | Role | Where to watch* |
+|---|---|---|---|
+| 2019 | *He Is Psychometric* (사이코메트리 그녀석) | debut role | tvN |
+| 2020 | *Sweet Home* (스위트홈) | Park Yu-ri | Netflix |
+| 2022 | *Hunt* (헌트), film | film debut | cinemas, then streaming |
+| 2022–23 | *Alchemy of Souls* Part 2 (환혼: 빛과 그림자) | Naksu | Netflix |
+| 2023 | *Moving* (무빙) | Jang Hui-soo | Disney+ |
+| 2025 | *Resident Playbook* (언젠가는 슬기로울 전공의생활) | Oh Yi-young | Netflix |
+| 2026 | *Can This Love Be Translated?* (이 사랑 통역 되나요?) | Cha Moo-hee | Netflix |
+| Next | *Moving* Season 2 (무빙 2) | Jang Hui-soo | Disney+ |
+| Next | *Nambeol* (남벌), film | Ae-ryeong | cinemas |
+
+*Streaming depends on your country.
 
 ## Why she's our #1 pick
 
@@ -70,8 +100,19 @@ The Hong sisters' fantasy epic. In **Part 2 (*Light and Shadow*)** she takes ove
 **Is Go Youn-jung on Netflix?**
 *Can This Love Be Translated?*, *Resident Playbook* and *Alchemy of Souls* are on Netflix in many countries; *Moving* is on Disney+. Availability depends on where you live.
 
+## What's next: Moving 2 and Nambeol
+
+- **Moving Season 2 (Disney+):** she returns as **Jang Hui-soo**. Korean press has reported a 2027 release; no exact date yet.
+- **Nambeol (남벌), film:** cinematographer **Lee Mo-gae**'s first film as director, opposite **Lee Byung-hun**. She plays **Ae-ryeong**, who loses her family in a pirate raid and goes to war to rescue her younger brother held on Tsushima. Casting was announced in July 2026; no release date yet.
+
 **What's she doing next?**
-We'll add new projects here once they're officially announced.
+*Moving* Season 2 on Disney+ and the film *Nambeol* with Lee Byung-hun. Neither has an official release date yet.
+
+**When is Go Youn-jung's birthday?**
+22 April (born 1996).
+
+**What was her first drama?**
+*He Is Psychometric* (tvN, 2019). Many international fans first noticed her in Netflix's *Sweet Home* (2020).
 
 **More dramas:** [Most anticipated K-dramas of 2027](/posts/most-anticipated-kdramas-2027/) · [Byeon Woo-seok dramas](/posts/byeon-woo-seok-dramas-guide/)
 

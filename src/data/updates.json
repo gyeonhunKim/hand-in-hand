@@ -1,6 +1,7 @@
 {
  "_note": "Reader-facing site updates (newest first). Shown in the footer (latest one) and on /updates/. en + ko required; other languages optional (fall back to en). link = path without language prefix.",
  "items": [
+    { "date": "2026-12-07", "link": "posts/kpop-idols-military-service-now/", "en": "Updated: K-pop idols in the military (Hoshi is back, Wonwoo returns 2 Jan, 2027 return calendar), Go Youn-jung filmography and next projects, What to buy in Korea (20 souvenirs, shopping by area) and the LDM device guide (how to use it).", "ko": "업데이트: 군 복무 중인 아이돌(호시 전역, 원우 1/2 소집해제, 2027 복귀 달력), 고윤정 출연작·차기작, 한국 쇼핑 리스트 20(동네별 쇼핑), LDM 기기 사용법." },
     { "date": "2026-12-07", "link": "posts/bts-birthdays-calendar/", "en": "New: BTS birthdays calendar (V is next, 30 Dec), ARMY Day, FESTA and how fans celebrate in Seoul.", "ko": "새 글: BTS 생일 달력(다음은 12/30 뷔), 아미 데이, 페스타, 서울 생일카페 문화." },
     { "date": "2026-12-07", "link": "posts/bts-members-cheat-sheet-beginners/", "en": "New: BTS members cheat sheet for new fans: rap line vs vocal line, hyung vs maknae line, BT21 characters and one solo song each.", "ko": "새 글: BTS 입문 치트시트: 랩라인·보컬라인, 형라인·막내라인, BT21 캐릭터, 멤버별 솔로곡." },
     { "date": "2026-12-07", "link": "posts/bts-arirang-tour-korea-guide/", "en": "New: BTS ARIRANG tour in Korea: every Korea show so far, is there a Seoul encore, tickets and stadium guide.", "ko": "새 글: BTS 아리랑 투어 한국 공연 총정리: 지금까지 공연, 서울 앵콜 여부, 티켓팅과 공연장 가는 법." },

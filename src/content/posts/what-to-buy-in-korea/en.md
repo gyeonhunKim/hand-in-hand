@@ -1,11 +1,11 @@
 ---
-title: "What to Buy in Korea (2027): 15 Souvenirs Koreans Actually Recommend (and Where to Find Them)"
-description: "Not sure what to bring home from Korea? A Korean lists the best souvenirs: K-beauty, snacks, cute character goods, socks, traditional gifts. Where to buy them, prices and tax-refund tips."
+title: "What to Buy in Korea (2027): 20 Souvenirs Koreans Actually Recommend, Where to Buy Them and What They Cost"
+description: "Not sure what to bring home from Korea? A Korean lists 20 souvenirs worth buying: K-beauty, snacks and ramyeon, character socks, Daiso finds, traditional gifts, beauty devices. Where to buy by area, rough prices, tax refund and EU customs tips."
 category: travel
 sticker: pouch
 thumb: "쇼핑 · 선물"
 pubDate: 2026-12-01T10:20:00Z
-updatedDate: 2026-12-04T09:45:00Z
+updatedDate: 2026-12-07T23:10:00Z
 
 ---
 The suitcase always comes home fuller than it left. Here's what I tell friends to buy in Korea. 🛍️
@@ -39,6 +39,8 @@ Where: **Olive Young** (올리브영), Korea's biggest health & beauty chain, ha
 7. **Instant ramyeon** (라면): try flavours you can't get at home.
 Where: any **supermarket** (cheaper than convenience stores). 👉 [Snacks to bring home](/posts/korean-snacks-to-bring-home/)
 
+Which bags exactly? My own lists, ranked: 👉 [A Korean's snack tier list](/posts/korean-owner-snack-picks/) · [6 ramyeon a Korean actually eats](/posts/korean-owner-ramyeon-picks/)
+
 ## Cute & useful
 8. **Character socks** (캐릭터 양말): a few thousand won a pair at street stalls in Myeongdong.
 9. **Stationery**: pens, notebooks, stickers. Korea's stationery game is strong.
@@ -50,6 +52,13 @@ Where: any **supermarket** (cheaper than convenience stores). 👉 [Snacks to br
 13. **Mother-of-pearl** (자개) items and **hanji** (한지, Korean paper) crafts from **Insadong**.
 14. **Traditional teas** (유자차 yuja tea, 보리차 barley tea).
 15. **A small hanbok accessory**: a norigae (노리개) charm.
+
+## 5 more ideas Koreans buy (16–20)
+16. **A home beauty device**: the big-ticket K-beauty buy. Ask about the **tax refund**, an English manual and overseas warranty before you pay. 👉 [LDM device guide](/posts/ldm-beauty-device-guide-2026/) · [K-beauty devices 2026](/posts/kbeauty-devices-2026/)
+17. **Pharmacy favourites** (약국): spot patches, soothing ointments and hangover helpers. 👉 [Korean pharmacy must-buys](/posts/korean-pharmacy-must-buys/)
+18. **Kitchen tools**: long metal chopsticks, a small ramyeon pot, scissors for meat. Cheap at Daiso and markets. 👉 [What a Korean abroad brings home](/posts/korean-abroad-shopping-list-home/)
+19. **Hangul goods**: notebooks, totes and stamps printed with Korean letters, from museum shops and stationery stores. 👉 [Write your name in Korean](/posts/write-your-name-in-korean/)
+20. **Soju or makgeolli**: flavoured soju is a fun gift, but check your country's alcohol allowance first (the EU allows 1 L of spirits *or* 2 L of drinks under 22%). Makgeolli is often unpasteurised and needs the fridge, so it travels badly.
 
 ## Gifts by person (and budget)
 
@@ -64,6 +73,22 @@ Where: any **supermarket** (cheaper than convenience stores). 👉 [Snacks to br
 **Insadong** is the place for traditional gifts in Seoul: hanji paper, ceramics, tea and calligraphy brushes, with **Ssamziegil** as its spiral-shaped craft mall.
 
 <figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Illustration: KChingu</figcaption></figure>
+
+## Where to shop by area
+
+| Area | Best for | Eat there too |
+|---|---|---|
+| **Myeongdong** | K-beauty flagships, character socks, snacks, all in one walk | [Myeongdong: where to eat](/posts/myeongdong-where-to-eat-route/) |
+| **Hongdae** | Indie fashion, stationery, K-pop shops, Daiso | [Hongdae: where to eat](/posts/hongdae-where-to-eat-route/) |
+| **Seongsu** | Pop-up stores, concept shops, Korean designer brands | [Seongsu: where to eat](/posts/seongsu-where-to-eat-route/) |
+| **Gangnam / COEX** | Big malls, Starfield Library, K-pop goods at COEX | [Gangnam: where to eat](/posts/gangnam-where-to-eat-route/) |
+| **Insadong** | Traditional gifts, tea, hanji, Ssamziegil | [Ikseon-dong vs Insadong](/posts/korean-pick-ikseon-dong-vs-insadong/) |
+
+<div class="localtip">
+
+🇰🇷 **Honest tip from a Korean:** the same sheet mask can cost more on a busy tourist street than at an Olive Young or supermarket a few minutes away. For K-pop goods, buy from official stores, record shops or the agency's pop-ups; unofficial goods are everywhere around tourist streets.
+
+</div>
 
 ## For K-pop fans
 - **Albums** with photocards, often with extra **pre-order benefit** cards in Korea. 👉 [Photocards explained](/posts/kpop-photocard-guide/)
@@ -109,6 +134,12 @@ Myeongdong (K-beauty, socks, snacks in one walk), Insadong (traditional gifts) a
 
 **Can I buy souvenirs at Incheon Airport?**
 Yes, but the choice is smaller and some things cost more. Buy the main gifts in the city.
+
+**What snacks should I buy in Korea?**
+Honey Butter Chip, Turtle Chips (꼬북칩), spicy Saeukkang and a few ramyeon you can't get at home. 👉 [My snack tier list](/posts/korean-owner-snack-picks/)
+
+**What should I buy at Olive Young?**
+Sunscreen, sheet masks, lip tints and whatever is on 1+1. 👉 [Olive Young must-buys](/posts/olive-young-must-buys/)
 
 **What should I not bring back?**
 Meat and dairy products into the EU, and anything liquid in your hand luggage over 100 ml.
