@@ -1,6 +1,7 @@
 {
  "_note": "Reader-facing site updates (newest first). Shown in the footer (latest one) and on /updates/. en + ko required; other languages optional (fall back to en). link = path without language prefix.",
  "items": [
+  {"date": "2026-12-07", "link": "posts/korean-owner-food-picks/", "en": "New: 11 Korean foods a Korean says you must eat (kimchi jjigae, yangnyeom chicken, old-school donkatsu, tuna kimbap, Yupdduk…), each with spice level and halal, vegetarian and no-pork notes", "ko": "새 글: 한국인 운영자가 고른 꼭 먹어야 할 음식 11가지(김치찌개, 양념치킨, 경양식 돈까스, 참치김밥, 엽떡 등). 맵기와 할랄·채식·돼지고기 표시까지"},
   {"date": "2026-12-07", "link": "posts/hongdae-where-to-eat-route/", "en": "Staying in Hongdae? One rated pick per craving (Hongdae Dakgalbi, Kyochon, Okdongsik, Mangwon Market) and a day from the Han River to busking, karaoke and late-night chimaek", "ko": "홍대에 묵는다면: 평점 등급으로 고른 메뉴별 한 곳(홍대닭갈비, 교촌, 옥동식, 망원시장)과 한강·버스킹·노래방·치맥까지 하루 동선"},
   {"date": "2026-12-07", "link": "posts/seoul-clubbing-areas-guide/", "en": "New: Seoul clubbing by area: Itaewon, Hongdae or Gangnam? The vibe of each, Korean nightlife words, age/ID rules and getting home", "ko": "새 글: 서울 클럽 지역별 분위기, 이태원·홍대·강남 중 어디로? 밤문화 단어, 나이·신분증 규칙, 귀가 방법까지"},
   {"date": "2026-12-07", "link": "posts/korea-top-50-tier-list/", "en": "New: Korea Top 50: places, food and experiences ranked S / A / B / hidden gems, one line each, linked to the full guides", "ko": "새 글: 한국 가면 꼭 가봐야 할 TOP 50, 여행지·맛집·체험을 S/A/B/숨은 명소 티어로 한 줄씩 정리하고 자세한 가이드로 연결"},

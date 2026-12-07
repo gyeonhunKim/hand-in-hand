@@ -55,6 +55,8 @@ How I'd plan a "first taste of Korea" for a friend:
 
 </div>
 
+👉 A Korean's own picks: [11 Korean foods you must eat](/posts/korean-owner-food-picks/)
+
 ## Keep eating
 - Where to find the real thing: [Korean street food guide](/posts/korean-street-food-guide/)
 - The famous places foreigners love: [Seoul restaurants foreigners love](/posts/seoul-restaurants-foreigners-love/)

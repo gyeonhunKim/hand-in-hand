@@ -55,6 +55,8 @@ pubDate: 2026-12-01T15:40:00Z
 
 </div>
 
+👉 한국인 운영자의 추천: [꼭 먹어야 할 음식 11가지](/ko/posts/korean-owner-food-picks/)
+
 ## 더 먹으러 가기
 - 진짜를 맛볼 곳: [한국 길거리 음식](/ko/posts/korean-street-food-guide/)
 - 외국인이 좋아하는 유명 맛집: [외국인이 좋아하는 서울 맛집](/ko/posts/seoul-restaurants-foreigners-love/)
