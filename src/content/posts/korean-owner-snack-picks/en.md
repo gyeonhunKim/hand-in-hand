@@ -78,3 +78,5 @@ Sealed snacks are usually fine. See [Korean snacks to bring home](/posts/korean-
 
 **What about real food?**
 👉 [11 foods a Korean says you must eat](/posts/korean-owner-food-picks/)
+
+👉 Next: [6 ramyeon a Korean actually eats](/posts/korean-owner-ramyeon-picks/)

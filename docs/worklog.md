@@ -103,6 +103,7 @@ Whoever picks up lane A next: start here.
 - **P (promo / social, owner 2026-12-07 corrected):** Metricool (brand Kchingu, blogId 8587258): IG + FB + TikTok + YouTube Shorts + Pinterest; daily scheduled check keeps 3 days covered. Carousels/shorts link to published posts only.
 
 ## In progress
+- 2026-12-07 A: New korean-owner-ramyeon-picks (en+ko, spice scale). New art-ramyeon-{red,jjajang,bibim,carbo,jjamppong} from tools/make_art_ramyeon.py (no packaging).
 - 2026-12-07 A: New korean-owner-snack-picks (en+ko, owner's tier list). Illustrations only: snack package shots are copyrighted; add owner kc- snack photos when sent. Dr.You brownie: product name from owner, not verified by search.
 - 2026-12-07 A: Owner asked to drop kc-kimchi-jjigae (bad photo). Replaced everywhere (gukbap KTO / new kc-pork-bbq-plate / kc-chicken-banban); 11-food post cover = kc-chicken-banban. New owner photos also in public/photos: kc-chicken-boneless, kc-chadol-beef, kc-pork-thick-cut, kc-truffle-jjajangmyeon (unused yet, location unknown: no place claims in captions).
 - A 12-07 (owner asked): posts schema `level` (beginner/intermediate/advanced, learn posts only; none = culture). Badge on PostCard thumbnail (src/lib/levels.ts), level chips on /learn/ (?level=). New learn posts: set `level:` in every language file.

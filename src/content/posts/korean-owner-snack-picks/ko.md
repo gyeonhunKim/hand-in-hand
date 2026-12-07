@@ -78,3 +78,5 @@ S = 무조건 사기 · A = 장바구니에 넣기 · B = 취향 따라
 
 **밥은요?**
 👉 [한국인이 추천하는 꼭 먹어야 할 음식 11가지](/ko/posts/korean-owner-food-picks/)
+
+👉 다음: [한국인 운영자가 진짜 먹는 라면 6가지](/ko/posts/korean-owner-ramyeon-picks/)

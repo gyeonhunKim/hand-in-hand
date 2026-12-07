@@ -1,6 +1,7 @@
 {
  "_note": "Reader-facing site updates (newest first). Shown in the footer (latest one) and on /updates/. en + ko required; other languages optional (fall back to en). link = path without language prefix.",
  "items": [
+    { "date": "2026-12-07", "en": "New: 6 Korean ramyeon a Korean actually eats, with a spice scale.", "ko": "새 글: 한국인 운영자가 진짜 먹는 라면 6가지 (맵기 표)." },
     { "date": "2026-12-07", "en": "New: a Korean's snack tier list (S, A, B), from Honey Butter Chip to Spicy Shrimp Crackers.", "ko": "새 글: 한국인 운영자의 과자 티어표 (S·A·B), 허니버터칩부터 매운새우깡까지." },
     { "date": "2026-12-07", "en": "Fresh photos: Korean fried chicken (half-and-half) and Korean BBQ in our food guides.", "ko": "음식 글 사진 교체: 반반 치킨, 한국식 고기구이 사진으로 새로 바꿨어요." },
   {"date": "2026-12-07", "link": "posts/itaewon-where-to-eat-route/", "en": "Itaewon: where to eat + a 1-day Itaewon Class route (Maple Tree House BBQ, Vatos kimchi fries, Noksapyeong bridge, Haebangchon, the DanBam rooftop at sunset)", "ko": "이태원 맛집 + 이태원 클라쓰 하루 동선(메이플트리하우스, 바토스 김치 프라이, 녹사평 육교, 해방촌, 단밤 루프탑 노을)"},
