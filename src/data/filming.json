@@ -527,8 +527,8 @@
    37.1,
    127.77
   ],
-  "region_en": "Chungju (and Switzerland)",
-  "region_ko": "충주 (그리고 스위스)",
+  "region_en": "Chungju, Pocheon, Busan (and Switzerland)",
+  "region_ko": "충주, 포천, 부산 (그리고 스위스)",
   "time_en": "Half a day in Chungju",
   "time_ko": "충주 반나절",
   "get_en": "Bus from Seoul to Chungju (about 1 hour 40 minutes), then a taxi to Binaeseom. In Switzerland, Iseltwald is about 20 minutes by bus from Interlaken Ost.",
@@ -546,6 +546,28 @@
     "scene_ko": "드라마에 나온 남한강 하천섬. 억새와 갈대 들판이 펼쳐져요.",
     "tip_en": "It is a protected wetland: park in the car park and walk in. Autumn, when the silver grass turns gold, is the best time.",
     "tip_ko": "국가 내륙습지보호지역이라 차량은 못 들어가요. 주차장에 세우고 걸어 들어가세요. 억새가 물드는 가을이 가장 좋아요."
+   },
+   {
+    "en": "Hantan River Sky Bridge",
+    "ko": "포천 한탄강 하늘다리",
+    "area_en": "Pocheon, Gyeonggi-do",
+    "area_ko": "경기 포천",
+    "addr": "Bidulginang-gil, Yeongbuk-myeon, Pocheon (영북면 비둘기낭길)",
+    "scene_en": "Introduced as the spot of Se-ri and Jeong-hyeok's date: a suspension bridge over a basalt canyon.",
+    "scene_ko": "세리와 정혁의 데이트 장소로 소개된 협곡 위 출렁다리.",
+    "tip_en": "Free; combine with Bidulginang Falls for a half day from Seoul.",
+    "tip_ko": "무료. 비둘기낭 폭포와 묶으면 서울에서 반나절."
+   },
+   {
+    "en": "Commodore Hotel Busan",
+    "ko": "부산 코모도호텔",
+    "area_en": "Jung-gu, Busan",
+    "area_ko": "부산 중구",
+    "addr": "151 Junggu-ro, Jung-gu, Busan (중구 중구로 151)",
+    "scene_en": "Played the 'Pyongyang' hotel where Jeong-hyeok and Se-ri stay.",
+    "scene_ko": "정혁과 세리가 묵는 '평양' 호텔로 나왔어요.",
+    "tip_en": "A working hotel near Nampo-dong and Jagalchi Market.",
+    "tip_ko": "영업 중인 호텔, 남포동·자갈치시장 근처."
    },
    {
     "en": "Iseltwald pier, Lake Brienz",
