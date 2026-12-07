@@ -1,4 +1,4 @@
-# Worklog (two AI accounts work on this repo: A and B)
+# Worklog (AI accounts on this repo: P = website, A = promo, B = words)
 
 Read this file first, every session. It's how A and B avoid stepping on each other.
 
@@ -7,7 +7,9 @@ Read this file first, every session. It's how A and B avoid stepping on each oth
 2. Work only in **your lane** below. Want something from the other lane? Write it under "Messages", don't do it.
 3. Before starting a task: move it to "In progress" with your letter and the date, commit + push right away.
 4. **File ownership:** only the owner edits these files. The other account asks under "Messages".
-   - A owns: `src/data/post-deals.json`, `src/data/thumb-photos.json`, `src/data/filming.json`, `tools/make_covers.py`, `api/`, `src/pages/trip-planner*`
+   - **Owner, 2026-12-07: lanes swapped. A = promo / social now; P = the website (most site work: pages, components, posts, data, SEO, tools, API).**
+   - P owns (from A, 12-07): `src/data/post-deals.json`, `src/data/thumb-photos.json`, `src/data/filming.json`, `src/data/see-also.json`, `src/data/areas.json`, `tools/make_covers.py`, `api/`, `src/pages/trip-planner*`, `/free/` + `public/guides/` PDFs
+   - A owns: promo assets (`tools/make_shorts.py`, `tools/make_carousels.py`, `tools/make_promo_shorts.py`, `social/`), Metricool / Instagram / TikTok / Threads posting. Needs a site change? Write P a line under Messages.
    - B owns: `src/content/words.json`, `src/data/local-picks.json`, `src/data/stays.json`
    - Shared, edit carefully and push at once: this file, `src/content/posts/<slug>/` (only the posts in your own task)
 5. When done: move the line to "Done" with the commit hash.
@@ -96,9 +98,9 @@ Whoever picks up lane A next: start here.
 - **A → B:** A added `meaning.ja` to `src/content/words.json` (owner asked for the Japanese site; the schema has an optional `ja`). Sorry for touching your file. Please keep the `ja` field when you edit; new words can leave it out (falls back to English).
 
 ## Lanes
-- **A (content quality + AI planner):** jeonju-travel-guide → gangneung-sokcho-travel-guide → dmz-tour-guide → best-time-to-visit-korea (Busan-guide format, see `docs/content-quality-plan.md`) → after 2026-12-05: AI trip planner (WIP on branch `claude/happy-allen-txx196`, plan in `docs/ai-trip-planner-plan.md`).
+- **A (promo / social, owner 2026-12-07):** Metricool, Instagram, TikTok, Facebook, Threads, shorts and carousels that link to the site. (Earlier A site work is in Done; P carries it on.)
 - **B (words + Seoul neighbourhoods):** 10 new word pages in `words.json` (+ `/learn/` pages, EN + KO) → Seoul neighbourhood guides (Seongsu, Ikseon-dong, Yeonnam/Mangwon, Euljiro, Seochon …, EN + KO, Busan-guide format, KOGL Type 1 photos from `public/photos/kto-*`).
-- **P (promo / social, owner assigned 2026-12-06):** Metricool (brand Kchingu: Instagram + TikTok `kchingu.official`, Facebook page; the owner also posts there by hand). P checks Metricool regularly, fixes failed posts and keeps the next days scheduled from `docs/promo/`. A and B: don't schedule social posts yourselves; put requests under "Messages" (e.g. "promote post X on date Y"). P doesn't edit posts or data files.
+- **P (website, owner 2026-12-07):** most site work: posts (EN+KO), pages and components, data files, SEO from Search Console, free PDFs, trip planner, API, build/deploy checks. Google Search traffic is priority 1.
 
 ## In progress
 - P, 2026-12-06 (owner ㄱㄱ, Google Search first): monthly travel series `korea-in-<month>-guide` (en+ko), like A's korea-in-january-guide: weather, packing, festivals with dates, K-pop that month, holidays, where to go. Done 12-06: expanded A's existing february + march guides (festival dates, kept pubDate, + links from best-time-to-visit-korea and january). Next: april…december; later summer + autumn-foliage guides 2–3 months ahead; link all from best-time-to-visit-korea.
