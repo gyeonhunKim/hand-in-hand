@@ -59,6 +59,8 @@ The year is the group's debut. Groups that debuted around a border (like 2012 or
 
 So: **BTS** and **TWICE** are **3rd gen**, **BIGBANG** and **Girls' Generation** are **2nd gen**, **ENHYPEN** and **Stray Kids** are **4th gen**, and **ZEROBASEONE** and **TWS** are **5th gen**.
 
+> 🖨️ **Get the chart on one page:** the table above as a printable A4 poster. [K-pop Generations Chart (free PDF)](/guides/kpop-generations-chart.pdf)
+
 ## What K-pop generation are we in now?
 
 In 2026, most fans and Korean media talk about the **5th generation**: groups that debuted from **2023** on, like ZEROBASEONE, RIIZE and BOYNEXTDOOR. The label was argued about at first (Korean media even fact-checked whether the 5th gen had really started), but it's now the common way to describe the newest groups. Nobody has drawn a clear line for a 6th gen yet.

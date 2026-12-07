@@ -70,6 +70,8 @@ This is where many first-timers get it wrong.
 - Read the official notice and listen to staff. In Korea, staff may ask you to delete footage if filming isn't allowed.
 - Even when phones are allowed, keep them low. The person behind you paid for the view too.
 
+> 🖨️ **Print it or save it to your phone:** [K-pop Concert Cheat Sheet (free PDF)](/guides/kpop-concert-cheatsheet.pdf): checklist, how fan chants work, stage Korean and what to shout back, on one page.
+
 ## 7. What to bring
 
 | Bring | Why |

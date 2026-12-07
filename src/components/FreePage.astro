@@ -70,6 +70,42 @@ const lead = en
     </div>
   </section>
 
+  <section class="res" id="generations">
+    <img src={`${B}guides/${en ? 'kpop-generations-chart' : 'kpop-generations-chart-ko'}.webp`} alt={tx('K-pop Generations Chart: printable A4 poster', 'K-pop 세대 차트 A4 포스터')} loading="lazy" />
+    <div>
+      <h2>{tx('🎤 K-pop Generations Chart (A4 poster)', '🎤 K-pop 세대 차트 (A4 포스터)')}</h2>
+      <p class="muted">{tx('1st to 5th gen on one page: years, what changed and 48 key groups with their debut year. Which gen is BTS, TWICE or your group?', '1세대부터 5세대까지 한 장에: 시기, 바뀐 것, 대표 그룹 48팀과 데뷔 연도. 방탄·트와이스는 몇 세대일까?')}</p>
+      <div class="dl"><a class="btn" href={`${B}guides/${en ? 'kpop-generations-chart' : 'kpop-generations-chart-ko'}.pdf`} download>⬇️ PDF</a> {!en && <a class="btn ghost" href={`${B}guides/kpop-generations-chart.pdf`} download>English</a>} <a class="btn ghost" href={href(lang, 'posts/kpop-generations-explained/')}>{tx('Read online →', '온라인으로 보기 →')}</a></div>
+    </div>
+  </section>
+
+  <section class="res" id="birthdays">
+    <img src={`${B}guides/idol-birthday-calendar-2027.webp`} alt={tx('2027 K-pop Idol Birthday Calendar: first page', '2027 아이돌 생일 캘린더 첫 페이지')} loading="lazy" />
+    <div>
+      <h2>{tx('🎂 2027 K-pop Idol Birthday Calendar (A4, 2 pages)', '🎂 2027 아이돌 생일 캘린더 (A4, 2쪽)')}</h2>
+      <p class="muted">{tx('98 members of 15 groups (BTS, Stray Kids, SEVENTEEN, BLACKPINK, TWICE, aespa, IVE and more), month by month, with the 2027 weekday and the age they turn. From official profiles.', '방탄소년단, 스트레이 키즈, 세븐틴, 블랙핑크, 트와이스, 에스파, 아이브 등 15개 그룹 98명의 생일을 달별로. 2027년 요일과 나이까지. 공식 프로필 기준이에요.')}</p>
+      <div class="dl"><a class="btn" href={`${B}guides/idol-birthday-calendar-2027.pdf`} download>⬇️ PDF</a> <a class="btn ghost" href={href(lang, 'posts/kpop-birthday-cafe-guide/')}>{tx('Birthday café guide →', '생일카페 가이드 →')}</a></div>
+    </div>
+  </section>
+
+  <section class="res" id="concert">
+    <img src={`${B}guides/kpop-concert-cheatsheet.webp`} alt={tx('K-pop Concert Cheat Sheet', 'K-pop 콘서트 치트시트')} loading="lazy" />
+    <div>
+      <h2>{tx('📣 K-pop Concert Cheat Sheet (A4)', '📣 K-pop 콘서트 치트시트 (A4, 영어)')}</h2>
+      <p class="muted">{tx('Before-the-show checklist, how fan chants work, what idols say on stage, what to shout back and the words you\'ll see, with Hangul and pronunciation.', '외국인 팬용 한 장: 공연 전 체크리스트, 응원법 요령, 무대에서 아이돌이 하는 말과 대답, 콘서트 용어(한글 + 발음).')}</p>
+      <div class="dl"><a class="btn" href={`${B}guides/kpop-concert-cheatsheet.pdf`} download>⬇️ PDF</a> <a class="btn ghost" href={href(lang, 'posts/kpop-concert-etiquette-fanchant/')}>{tx('Full concert guide →', '콘서트 가이드 →')}</a></div>
+    </div>
+  </section>
+
+  <section class="res" id="winter">
+    <img src={`${B}guides/${en ? 'seoul-winter-checklist' : 'seoul-winter-checklist-ko'}.webp`} alt={tx('Seoul in Winter Trip Checklist', '겨울 서울 여행 체크리스트')} loading="lazy" />
+    <div>
+      <h2>{tx('❄️ Seoul in Winter Trip Checklist (A4)', '❄️ 겨울 서울 여행 체크리스트 (A4)')}</h2>
+      <p class="muted">{tx('What to pack for −10°C, what to book (Seollal 2027), what to do and eat, and four Korean phrases for the cold.', '−10°C 짐 싸기, 예약할 것(2027 설날), 할 것과 먹을 것, 추위에 쓰는 한국어까지.')}</p>
+      <div class="dl"><a class="btn" href={`${B}guides/${en ? 'seoul-winter-checklist' : 'seoul-winter-checklist-ko'}.pdf`} download>⬇️ PDF</a> {!en && <a class="btn ghost" href={`${B}guides/seoul-winter-checklist.pdf`} download>English</a>} <a class="btn ghost" href={href(lang, 'posts/korea-winter-travel-guide/')}>{tx('Winter guide →', '겨울 여행 가이드 →')}</a></div>
+    </div>
+  </section>
+
   <section class="res">
     <img src={`${B}downloads/korea-trip-checklist.png`} alt="" loading="lazy" />
     <div>
@@ -109,7 +145,7 @@ const lead = en
   .res { display:grid; grid-template-columns: 220px 1fr; gap: 22px; align-items:start; background:#fff; border:1px solid var(--line); border-radius: var(--radius); padding: 18px; margin: 18px 0; }
   .res img { width:100%; border-radius: 8px; border:1px solid var(--line); }
   .res h2 { margin: 0 0 6px; }
-  .dl { display:flex; gap:8px; }
+  .dl { display:flex; flex-wrap:wrap; gap:8px; }
   .btn { background: var(--text); color:#fff; text-decoration:none; font-weight:700; padding:9px 16px; border-radius:8px; }
   .btn.ghost { background:#fff; color: var(--text); border:1px solid var(--line); }
   .packs { border-collapse: collapse; margin: 8px 0; }

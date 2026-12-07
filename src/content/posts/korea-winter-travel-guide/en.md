@@ -25,6 +25,8 @@ The air is very dry, and the sky is usually clear and blue. Snow in Seoul comes 
 - **Lip balm and a rich moisturiser** for the dry air. (Easy to buy at any Olive Young.)
 - **Hot packs** (핫팩): disposable hand warmers from any convenience store. Cheap and lifesaving.
 
+> ✅ **Printable checklist:** [Seoul in Winter Trip Checklist (free PDF)](/guides/seoul-winter-checklist.pdf): what to pack, what to book, what to do and eat, on one A4 page.
+
 ## Where to go
 
 ### Ski and snow in Gangwon

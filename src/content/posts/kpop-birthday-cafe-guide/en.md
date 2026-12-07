@@ -37,6 +37,8 @@ What's offered differs at every café, and popular items run out early.
 
 <figure class="photo"><img src="/photos/art-music-stage.webp" alt="A music show stage" loading="lazy" /><figcaption>A music show stage. Illustration: KChingu</figcaption></figure>
 
+> 🎂 **Free printable:** [2027 K-pop Idol Birthday Calendar (PDF)](/guides/idol-birthday-calendar-2027.pdf): 98 members of 15 groups with the 2027 weekday, so you can plan your café day.
+
 ## Where they cluster
 - **Hongdae / Sangsu / Yeonnam**: the biggest hub, dozens of small cafés.
 - **Seongsu**: trendy cafés and pop-ups. 👉 [Seongsu guide](/posts/seongsu-seoul-guide/)
