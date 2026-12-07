@@ -136,14 +136,16 @@
    "name": "Shuhua",
    "ko": "슈화",
    "group": "i-dle",
-   "y": 2000
+   "y": 2000,
+   "post": "who-are-i-dle"
   },
   {
    "d": "01-10",
    "name": "Park Gunwook",
    "ko": "박건욱",
    "group": "ZEROBASEONE",
-   "y": 2005
+   "y": 2005,
+   "post": "who-are-zerobaseone"
   },
   {
    "d": "01-12",
@@ -173,7 +175,8 @@
    "name": "Isa",
    "ko": "이사",
    "group": "STAYC",
-   "y": 2002
+   "y": 2002,
+   "post": "who-are-stayc"
   },
   {
    "d": "01-25",
@@ -187,14 +190,16 @@
    "name": "Sullyoon",
    "ko": "설윤",
    "group": "NMIXX",
-   "y": 2004
+   "y": 2004,
+   "post": "who-are-nmixx"
   },
   {
    "d": "01-31",
    "name": "Miyeon",
    "ko": "미연",
    "group": "i-dle",
-   "y": 1997
+   "y": 1997,
+   "post": "who-are-i-dle"
   },
   {
    "d": "02-01",
@@ -431,6 +436,14 @@
    "y": 1989
   },
   {
+   "d": "12-14",
+   "name": "Kim Jiwoong",
+   "ko": "김지웅",
+   "group": "ZEROBASEONE",
+   "y": 1998,
+   "post": "who-are-zerobaseone"
+  },
+  {
    "d": "12-27",
    "name": "Taecyeon",
    "ko": "택연",
@@ -442,7 +455,8 @@
    "name": "Sana",
    "ko": "사나",
    "group": "TWICE",
-   "y": 1996
+   "y": 1996,
+   "post": "who-is-twice-sana"
   },
   {
    "d": "12-30",
@@ -450,14 +464,15 @@
    "ko": "뷔",
    "group": "BTS",
    "y": 1995,
-   "post": "who-are-bts"
+   "post": "who-is-bts-v"
   },
   {
    "d": "12-30",
    "name": "Joshua",
    "ko": "조슈아",
    "group": "SEVENTEEN",
-   "y": 1995
+   "y": 1995,
+   "post": "who-are-seventeen"
   }
  ]
 }
