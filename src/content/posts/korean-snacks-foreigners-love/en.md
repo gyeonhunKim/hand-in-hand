@@ -110,3 +110,5 @@ Packaged snacks are usually fine to take home. Products with **meat or milk** ca
 | 맛있다! | masitda! | It's delicious! |
 
 *This is a Korean's personal pick, not a paid ranking. Flavours and prices change: check in store.*
+
+👉 Want a Korean's personal ranking? [My snack tier list](/posts/korean-owner-snack-picks/)

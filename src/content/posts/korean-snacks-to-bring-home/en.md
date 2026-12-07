@@ -55,3 +55,5 @@ Packaged snacks, noodles (without meat), seaweed and tea are fine. **Products co
 **과자** (*gwaja*) = snack. **이거 맛있어요!** (*igeo masisseoyo*) = This is delicious!
 
 </div>
+
+👉 Want a Korean's personal ranking? [My snack tier list](/posts/korean-owner-snack-picks/)

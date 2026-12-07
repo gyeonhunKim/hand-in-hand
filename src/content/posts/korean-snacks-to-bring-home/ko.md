@@ -56,3 +56,5 @@ updatedDate: 2026-12-02T07:20:00Z
 **과자** = snack. 외국인 친구가 맛보고 하면 좋은 말: **이거 맛있어요!**
 
 </div>
+
+👉 운영자 개인 순위가 궁금하면? [한국인 운영자의 과자 티어표](/ko/posts/korean-owner-snack-picks/)
