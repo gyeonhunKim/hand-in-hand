@@ -62,3 +62,6 @@ Original member Jinni left the group in December 2022, as JYP announced at the t
 One vote per group per day: [vote for NMIXX](/vote/#nmixx).
 
 More: [ITZY explained](/posts/who-are-itzy/) · [IVE explained](/posts/who-are-ive/) · [K-pop fandom names list](/posts/kpop-fandom-names-list/) · [K-pop concerts in Europe 2027](/posts/kpop-concerts-europe-2027/)
+
+👉 K-pop slang: [What does Jang-Ka-Seol (장카설) mean?](/posts/what-does-jang-ka-seol-mean/)
+

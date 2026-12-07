@@ -53,3 +53,6 @@ ELEVEN, LOVE DIVE, After LIKE, I AM, Kitsch, BANG BANG.
 **원영아 생일 축하해! / 장원영 사랑해! / 럭키비키**
 
 함께 보기: [아이브 소개](/ko/posts/who-are-ive/)
+
+👉 K-팝 용어: [장카설 뜻](/ko/posts/what-does-jang-ka-seol-mean/)
+

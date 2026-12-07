@@ -56,3 +56,6 @@ Black Mamba, Next Level, Spicy, Supernova, Whiplash, 그리고 정규 2집 Lemon
 **지민아 생일 축하해! / 카리나 사랑해! / 우리 리더 최고**
 
 함께 보기: [윈터](/ko/posts/who-is-aespa-winter/) · [닝닝](/ko/posts/who-is-aespa-ningning/)
+
+👉 K-팝 용어: [장카설 뜻](/ko/posts/what-does-jang-ka-seol-mean/)
+

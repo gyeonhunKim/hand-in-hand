@@ -58,3 +58,6 @@ sources:
 그룹마다 하루 한 표: [있지에 투표하기](/ko/vote/#itzy).
 
 더 보기: [르세라핌 총정리](/ko/posts/who-are-le-sserafim/) · [아이브 총정리](/ko/posts/who-are-ive/) · [아일릿 원희](/ko/posts/who-is-illit-wonhee/)
+
+👉 K-팝 용어: [장카설 뜻](/ko/posts/what-does-jang-ka-seol-mean/) · [장카설유와 유나](/ko/posts/jang-ka-seol-yu-itzy-yuna/)
+

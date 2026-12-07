@@ -58,3 +58,6 @@ sources:
 One vote per group per day: [vote for ITZY](/vote/#itzy).
 
 More: [LE SSERAFIM explained](/posts/who-are-le-sserafim/) · [IVE explained](/posts/who-are-ive/) · [ILLIT's Wonhee](/posts/who-is-illit-wonhee/)
+
+👉 K-pop slang: [What does Jang-Ka-Seol (장카설) mean?](/posts/what-does-jang-ka-seol-mean/) · [Jang-Ka-Seol-Yu and Yuna](/posts/jang-ka-seol-yu-itzy-yuna/)
+

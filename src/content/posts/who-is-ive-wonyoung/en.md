@@ -76,4 +76,7 @@ She placed **1st** on *Produce 48* (2018) at 14 and became IZ*ONE's centre. Afte
 
 More: [Who are IVE](/posts/who-are-ive/)
 
+👉 K-pop slang: [What does Jang-Ka-Seol (장카설) mean?](/posts/what-does-jang-ka-seol-mean/)
+
+
 *Facts from official announcements and major outlets (see sources).*

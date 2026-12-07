@@ -62,3 +62,6 @@ sources:
 그룹별 하루 한 표: [엔믹스에 투표하기](/ko/vote/#nmixx)
 
 더 보기: [ITZY는 누구?](/ko/posts/who-are-itzy/) · [IVE는 누구?](/ko/posts/who-are-ive/) · [K-pop 팬덤명 모음](/ko/posts/kpop-fandom-names-list/)
+
+👉 K-팝 용어: [장카설 뜻](/ko/posts/what-does-jang-ka-seol-mean/)
+

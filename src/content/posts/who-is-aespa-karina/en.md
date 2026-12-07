@@ -88,4 +88,7 @@ Around her birthday, fans in Seoul run **birthday cafés** (생카) with cup sle
 
 More aespa: [Winter](/posts/who-is-aespa-winter/) · [Ningning](/posts/who-is-aespa-ningning/)
 
+👉 K-pop slang: [What does Jang-Ka-Seol (장카설) mean?](/posts/what-does-jang-ka-seol-mean/)
+
+
 *Facts from official announcements and major outlets (see sources).*
