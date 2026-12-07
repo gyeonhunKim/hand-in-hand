@@ -1,4 +1,5 @@
 ---
+import { musicEvent } from '../lib/eventLd';
 // /artist/<id>/: everything we have on one group in one place. Built from data files + our posts (see src/lib/artists.ts).
 import Base from '../layouts/Base.astro';
 import MiniCard from './MiniCard.astro';
@@ -19,16 +20,18 @@ const desc = ko
   ? `${a.ko} 팬을 위한 한 페이지: ${a.fandom ? `팬덤 ${a.fandom}, ` : ''}${a.debut ? `${a.debut}년 데뷔, ` : ''}멤버 생일, 다가오는 공연, 입문 가이드와 멤버 프로필.`
   : `Everything on ${a.name} in one place: ${a.fandom ? `fandom ${a.fandom}, ` : ''}${a.debut ? `debut ${a.debut}, ` : ''}member birthdays, upcoming concerts, a beginner's guide and member profiles.`;
 const upcoming = [
-  ...d.concerts.map((c: any) => ({ s: c.start, e: c.end, what: c.tour ? `${c.tour}` : tx('Concert', '콘서트'), where: [c.venue, c.city].filter(Boolean).join(', '), post: c.post, src: c.source, icon: '🎤' })),
-  ...d.events.map((e: any) => ({ s: e.start, e: e.end, what: ko ? e.ko : e.en, where: [e.place, e.area].filter(Boolean).join(', '), post: e.post, src: e.source, icon: e.type === 'fanmeet' ? '💜' : e.type === 'release' ? '💿' : e.type === 'popup' ? '🛍️' : '📅' })),
+  ...d.concerts.map((c: any) => ({ s: c.start, e: c.end, what: c.tour ? `${c.tour}` : tx('Concert', '콘서트'), where: [c.venue, c.city].filter(Boolean).join(', '), post: c.post, src: c.source, icon: '🎤', live: true, place: c.venue, city: c.city, country: c.country })),
+  ...d.events.map((e: any) => ({ s: e.start, e: e.end, what: ko ? e.ko : e.en, where: [e.place, e.area].filter(Boolean).join(', '), post: e.post, src: e.source, icon: e.type === 'fanmeet' ? '💜' : e.type === 'release' ? '💿' : e.type === 'popup' ? '🛍️' : '📅', live: e.type === 'concert' || e.type === 'fanmeet', place: e.place, area: e.area, country: 'KR' })),
 ].sort((x, y) => x.s.localeCompare(y.s)).slice(0, 25);
+// Only real shows (concerts, fan meetings) are Events; releases and pop-ups are not.
+const liveEv = upcoming.filter((u: any) => u.live);
 const memberPosts = d.members;
 const memberSlugs = new Set(memberPosts.map((p: any) => postSlug(p.id)));
 const jsonLd = {
   '@context': 'https://schema.org', '@type': 'MusicGroup', name: a.name, alternateName: a.ko,
   ...(a.debut ? { foundingDate: String(a.debut) } : {}),
   ...(d.birthdays.length ? { member: d.birthdays.map((b: any) => ({ '@type': 'Person', name: b.name, alternateName: b.ko })) } : {}),
-  ...(upcoming.length ? { event: upcoming.slice(0, 10).map((u) => ({ '@type': 'MusicEvent', name: `${a.name} – ${u.what}`, startDate: u.s, endDate: u.e || u.s, location: { '@type': 'Place', name: u.where || a.name } })) } : {}),
+  ...(liveEv.length ? { event: liveEv.slice(0, 10).map((u) => musicEvent({ name: `${a.name} – ${u.what}`, start: u.s, end: u.e, artist: a.name, place: u.place, city: u.city, area: u.area, country: u.country, url: u.src })) } : {}),
 };
 ---
 <Base lang={lang} title={title} description={desc} altPath={`artist/${a.id}/`} jsonLd={jsonLd} image={a.photo?.src}>

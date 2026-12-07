@@ -1,4 +1,5 @@
 ---
+import { musicEvent } from '../lib/eventLd';
 // /concerts/: everything for a K-pop concert trip on one page (schedules, tickets, venues & hotels, at the show).
 import Base from '../layouts/Base.astro';
 import PostCard from './PostCard.astro';
@@ -32,10 +33,7 @@ const months: [string, any[]][] = [];
 for (const c of shows) { const m = monthOf(c.start); const last = months[months.length - 1]; if (last && last[0] === m) last[1].push(c); else months.push([m, [c]]); }
 const flag = (cc: string) => cc.toUpperCase().replace(/./g, (ch) => String.fromCodePoint(127397 + ch.charCodeAt(0)));
 // Structured data: upcoming shows as MusicEvents (helps search engines show dates).
-const jsonLd = { '@context': 'https://schema.org', '@type': 'ItemList', name: title, itemListElement: shows.slice(0, 60).map((c, i) => ({ '@type': 'ListItem', position: i + 1, item: {
-  '@type': 'MusicEvent', name: `${c.artist}${c.tour ? ' – ' + c.tour : ''} (${c.city})`, startDate: c.start, endDate: c.end, eventStatus: 'https://schema.org/EventScheduled', eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
-  performer: { '@type': 'MusicGroup', name: c.artist }, url: c.source,
-  location: { '@type': 'Place', name: c.venue || c.city, address: { '@type': 'PostalAddress', addressLocality: c.city, addressCountry: c.country } } } })) };
+const jsonLd = { '@context': 'https://schema.org', '@type': 'ItemList', name: title, itemListElement: shows.slice(0, 60).map((c, i) => ({ '@type': 'ListItem', position: i + 1, item: musicEvent({ name: `${c.artist}${c.tour ? ' – ' + c.tour : ''} (${c.city})`, start: c.start, end: c.end, artist: c.artist, place: c.venue, city: c.city, country: c.country, url: c.source, organizer: c.organizer })})) };
 const REGIONS = [['all', tx('All', '전체')], ['kr', tx('Korea', '한국')], ['as', tx('Asia & Oceania', '아시아·오세아니아')], ['eu', tx('Europe', '유럽')], ['am', tx('Americas', '아메리카')]];
 ---
 <Base lang={lang} title={title} description={lead} altPath="concerts/" jsonLd={jsonLd}>
