@@ -1,6 +1,7 @@
 {
  "_note": "Reader-facing site updates (newest first). Shown in the footer (latest one) and on /updates/. en + ko required; other languages optional (fall back to en). link = path without language prefix.",
  "items": [
+  {"date": "2026-12-07", "link": "posts/who-are-red-velvet/", "en": "New group guides: Who are i-dle ((G)I-DLE) and Who are Red Velvet: members, birthdays, fandoms and songs to start with", "ko": "새 그룹 가이드: 아이들((여자)아이들), 레드벨벳. 멤버, 생일, 팬덤, 입문 노래"},
   {"date": "2026-12-07", "link": "posts/who-are-nct/", "en": "New: Who are NCT? NCT 127, NCT DREAM, WayV and NCT WISH explained, with the 2026 line-ups, birthdays and songs to start with", "ko": "새 글: NCT 한 번에 정리. NCT 127·NCT DREAM·WayV·NCT WISH, 2026년 멤버, 생일, 입문 노래"},
   {"date": "2026-12-07", "link": "posts/who-is-twice-sana/", "en": "New K-pop profiles: TWICE's Sana (birthday 29 December, MISAMO, first film role) and Tzuyu (solo debut abouTZU)", "ko": "새 K-팝 프로필: 트와이스 사나(12월 29일 생일, 미사모, 첫 영화)와 쯔위(솔로 데뷔 abouTZU)"},
   {"date": "2026-12-07", "link": "posts/korea-in-june-guide/", "en": "New: Korea in June 2027 (early summer, rainy season, Gangneung Danoje, Jeju hydrangeas, beaches)", "ko": "새 글: 2027년 6월 한국 여행(초여름, 장마, 강릉단오제, 제주 수국, 해변)"},
