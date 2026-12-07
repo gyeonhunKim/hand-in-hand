@@ -83,6 +83,7 @@ What I tell friends who come for the dramas:
 </div>
 
 ## More K-drama travel
+- 3-day plan: 👉 [K-drama fan trip to Seoul: 3 days](/posts/kdrama-fan-trip-seoul-3-days/)
 - Day trips: 👉 [Gangneung K-drama day trip](/posts/gangneung-kdrama-day-trip/) · [Suwon K-drama day trip](/posts/suwon-kdrama-day-trip/)
 - Getting around: 👉 [Getting around Korea](/posts/getting-around-korea/)
 

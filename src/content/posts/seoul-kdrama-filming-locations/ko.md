@@ -83,6 +83,7 @@ words: [daebak, gwaenchana]
 </div>
 
 ## 드라마 여행 더 보기
+- 3일 코스: 👉 [K-드라마 팬 서울 3일 여행](/ko/posts/kdrama-fan-trip-seoul-3-days/)
 - 당일치기: 👉 [강릉 드라마 당일치기](/ko/posts/gangneung-kdrama-day-trip/) · [수원 드라마 당일치기](/ko/posts/suwon-kdrama-day-trip/)
 - 교통: 👉 [한국 교통 가이드](/ko/posts/getting-around-korea/)
 
