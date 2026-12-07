@@ -4,6 +4,7 @@ description: "Todos los conciertos de K-pop que llegan a Europa en 2027, mes a m
 category: idols
 sticker: tower
 image: /photos/art-tickets-blue.webp
+live: true
 pubDate: 2026-11-30T20:30:00Z
 updatedDate: 2026-12-05T19:30:00Z
 words: ["tiketing", "ttechang", "eungwonbong"]

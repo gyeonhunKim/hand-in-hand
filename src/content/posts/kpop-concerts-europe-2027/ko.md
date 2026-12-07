@@ -4,6 +4,7 @@ description: "2027년 유럽 K-pop 공연 월별 정리: 에스파(1월), 엔하
 category: idols
 sticker: tower
 image: /photos/art-tickets-blue.webp
+live: true
 pubDate: 2026-11-30T20:30:00Z
 updatedDate: 2026-12-05T19:30:00Z
 words: ["tiketing", "ttechang", "eungwonbong"]

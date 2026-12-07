@@ -136,6 +136,7 @@ const favGroup = [...(idolGroups as any)['boy-groups'], ...(idolGroups as any)['
         </p>
       </div>
     </header>
+    {d.live && <p class="livebox"><span class="livedot"></span><b>{({ ko: '계속 업데이트하는 글', ja: '随時更新中', id: 'Terus diperbarui', hu: 'Folyamatosan frissítjük', de: 'Wird laufend aktualisiert', es: 'Se actualiza continuamente' } as Record<string, string>)[lang] ?? 'Live page: kept up to date'}</b> <span class="liveupd">· {({ ko: '마지막 업데이트', ja: '最終更新', id: 'Terakhir diperbarui', hu: 'Utoljára frissítve', de: 'Zuletzt aktualisiert', es: 'Última actualización' } as Record<string, string>)[lang] ?? 'Last updated'} <time datetime={lastMod.toISOString()}>{fmt(lastMod)}</time></span></p>}
     {showHero && <img class:list={['hero-image', { wide: d.category === 'travel' }]} src={img} alt={d.title} />}
     {heroCredit && <p class="herocredit">{heroCredit.replace('Photos:', 'Photo:')}</p>}
     {lang === 'en' && <QuickAnswer slug={slug} part="summary" />}
@@ -408,6 +409,11 @@ const favGroup = [...(idolGroups as any)['boy-groups'], ...(idolGroups as any)['
   .hubcta { display:flex; align-items:center; gap:12px; margin:22px 0; padding:14px 18px; border-radius:16px; background:#0a0a0f; color:#fff; text-decoration:none; font-size:1.3rem; }
   .hubcta span { display:flex; flex-direction:column; flex:1; } .hubcta strong { font-size:1rem; } .hubcta small { color:#ccc; font-size:.85rem; }
   .hubcta:hover { outline:2px solid var(--accent); }
+  .livebox { display:block; margin:10px 0 14px; padding:10px 14px; border-radius:12px; background:#fff4f4; border:1px solid #ffd3d3; color:#7a1c1c; font-size:.92rem; }
+  .livedot { display:inline-block; vertical-align:middle; margin-right:8px; width:9px; height:9px; border-radius:50%; background:#e53935; box-shadow:0 0 0 0 rgba(229,57,53,.6); animation: livepulse 1.6s infinite; flex:none; }
+  .liveupd { white-space:nowrap; color:#9a4a4a; }
+  @keyframes livepulse { 0% { box-shadow:0 0 0 0 rgba(229,57,53,.55); } 70% { box-shadow:0 0 0 8px rgba(229,57,53,0); } 100% { box-shadow:0 0 0 0 rgba(229,57,53,0); } }
+  @media (prefers-reduced-motion: reduce) { .livedot { animation:none; } }
   .dates .fresh { display:inline-block; margin-left:8px; padding:1px 8px; border-radius:999px; background:#e7f8ee; color:#137a3a; font-size:.78rem; font-weight:800; }
   .lastmod { margin:22px 0 8px; font-size:.82rem; color:var(--muted); }
   .bridge { margin: 14px 0; line-height: 1.8; font-size: .95rem; }

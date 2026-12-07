@@ -4,6 +4,7 @@ description: "2026–27 스키 시즌 개장일, 서울에서 당일로 가는 �
 category: travel
 sticker: hanguk
 thumb: "스키장 · 겨울"
+live: true
 pubDate: 2026-12-03T09:00:00Z
 updatedDate: 2026-12-07T07:30:00Z
 sources:

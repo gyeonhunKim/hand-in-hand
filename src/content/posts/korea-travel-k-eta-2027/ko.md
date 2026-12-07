@@ -4,6 +4,7 @@ description: "외국인 친구가 한국에 간다면 꼭 알려 주세요. K-ET
 category: travel
 sticker: tower
 image: /photos/kto-seoul-sunset-tower.webp
+live: true
 pubDate: 2026-11-30T23:00:00Z
 updatedDate: 2026-12-05T10:20:00Z
 words: ["yeokgwon", "ipguk", "gonghang"]

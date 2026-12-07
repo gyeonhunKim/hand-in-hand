@@ -4,6 +4,7 @@ description: "A Szöulhoz legközelebbi sícentrumok egynapos vagy hétvégi kir
 category: travel
 sticker: hanguk
 thumb: "스키장 · 겨울"
+live: true
 pubDate: 2026-12-03T09:00:00Z
 sources:
   - { title: "Klook: Seoul ski guide (resorts near Seoul)", url: "https://www.klook.com/blog/seoul-ski" }

@@ -4,6 +4,7 @@ description: "Apakah kamu perlu K-ETA untuk ke Korea pada 2027? Kementerian Keha
 category: travel
 sticker: tower
 image: /photos/kto-seoul-sunset-tower.webp
+live: true
 pubDate: 2026-11-30T23:00:00Z
 updatedDate: 2026-12-05T10:20:00Z
 words: ["yeokgwon", "ipguk", "gonghang"]

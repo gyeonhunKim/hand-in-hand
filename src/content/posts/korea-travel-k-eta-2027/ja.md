@@ -4,6 +4,7 @@ description: "2027年に韓国へ行くのにK-ETAは必要?韓国法務部は�
 category: travel
 sticker: tower
 image: /photos/kto-seoul-sunset-tower.webp
+live: true
 pubDate: 2026-11-30T23:00:00Z
 updatedDate: 2026-12-05T10:20:00Z
 words: ["yeokgwon", "ipguk", "gonghang"]

@@ -4,6 +4,7 @@ description: "곧 나올 드라마의 연기돌: Portraits of Delusion의 수지
 category: dramas
 sticker: tiger
 image: /photos/art-film-reel.webp
+live: true
 pubDate: 2026-12-03T13:00:00Z
 sources:
   - { title: "Netflix: Tantara date announcement", url: "https://about.netflix.com/news/tantara-date-announcement" }

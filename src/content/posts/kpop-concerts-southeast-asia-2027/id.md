@@ -4,6 +4,7 @@ description: "Konser K-pop apa saja yang akan datang ke Asia Tenggara musim ding
 category: idols
 sticker: tower
 image: /photos/art-tickets-blue.webp
+live: true
 pubDate: 2026-12-03T12:20:00Z
 updatedDate: 2026-12-05T10:00:00Z
 words: ["tiketing", "ttechang", "eungwonbong"]

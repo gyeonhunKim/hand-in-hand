@@ -4,6 +4,7 @@ description: "The 2026–27 ski season in Korea: which resorts are open, the clo
 category: travel
 sticker: hanguk
 thumb: "스키장 · 겨울"
+live: true
 pubDate: 2026-12-03T09:00:00Z
 updatedDate: 2026-12-07T07:30:00Z
 sources:

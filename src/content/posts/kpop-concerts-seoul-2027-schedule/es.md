@@ -5,6 +5,7 @@ category: idols
 sticker: cat/party
 thumb: "서울 콘서트 일정 · 2027"
 image: /photos/art-calendar.webp
+live: true
 pubDate: 2026-12-05T07:40:00Z
 updatedDate: 2026-12-05T07:40:00Z
 sources:

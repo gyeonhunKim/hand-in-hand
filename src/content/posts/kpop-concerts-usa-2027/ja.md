@@ -4,6 +4,7 @@ description: "2027年にアメリカで開かれるK-POPコンサートは？5�
 category: idols
 sticker: tower
 image: /photos/art-tickets-blue.webp
+live: true
 pubDate: 2026-12-03T12:20:00Z
 words: ["tiketing", "ttechang", "eungwonbong"]
 sources:

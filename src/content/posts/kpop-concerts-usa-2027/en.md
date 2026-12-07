@@ -4,6 +4,7 @@ description: "Which K-pop concerts are coming to the US in 2027? TXT's STEAL THE
 category: idols
 sticker: tower
 image: /photos/art-tickets-blue.webp
+live: true
 pubDate: 2026-12-03T12:20:00Z
 words: ["tiketing", "ttechang", "eungwonbong"]
 sources:

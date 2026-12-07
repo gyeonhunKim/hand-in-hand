@@ -4,6 +4,7 @@ description: "¿Qué conciertos de K-pop llegan a Estados Unidos en 2027? La gir
 category: idols
 sticker: tower
 image: /photos/art-tickets-blue.webp
+live: true
 pubDate: 2026-12-03T12:20:00Z
 words: ["tiketing", "ttechang", "eungwonbong"]
 sources:

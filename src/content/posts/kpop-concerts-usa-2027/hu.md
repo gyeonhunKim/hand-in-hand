@@ -4,6 +4,7 @@ description: "Milyen K-pop koncertek jönnek az USA-ba 2027-ben? A TXT STEAL THE
 category: idols
 sticker: tower
 image: /photos/art-tickets-blue.webp
+live: true
 pubDate: 2026-12-03T12:20:00Z
 words: ["tiketing", "ttechang", "eungwonbong"]
 sources:

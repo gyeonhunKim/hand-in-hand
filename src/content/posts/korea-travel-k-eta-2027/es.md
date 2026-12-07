@@ -4,6 +4,7 @@ description: "¿Necesitas el K-ETA para viajar a Corea en 2027? El Ministerio de
 category: travel
 sticker: tower
 image: /photos/kto-seoul-sunset-tower.webp
+live: true
 pubDate: 2026-11-30T23:00:00Z
 updatedDate: 2026-12-05T10:20:00Z
 words: ["yeokgwon", "ipguk", "gonghang"]

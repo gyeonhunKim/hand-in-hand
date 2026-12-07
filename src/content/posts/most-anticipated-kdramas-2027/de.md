@@ -4,6 +4,7 @@ description: "Die koreanischen Dramen, die 2027 kommen und auf die Fans warten: 
 category: dramas
 sticker: tiger
 image: /photos/art-film-reel.webp
+live: true
 pubDate: 2026-12-02T13:00:00Z
 sources:
   - { title: "What's on Netflix: most anticipated 2027 Netflix K-dramas", url: "https://www.whats-on-netflix.com/news/k-dramas/most-anticipated-2027-netflix-k-dramas-all-of-us-are-dead-the-dealer/" }

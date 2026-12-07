@@ -5,7 +5,9 @@ category: idols
 sticker: hanguk
 thumb: "K-pop · 군대 2026"
 image: /photos/art-calendar.webp
+live: true
 pubDate: 2026-12-05T12:30:00Z
+updatedDate: 2026-12-07T08:15:00Z
 words: [comeback, maknae]
 sources:
   - { title: "NME: SEVENTEEN's Hoshi and Woozi military enlistment dates announced (July 2025)", url: "https://www.nme.com/news/music/seventeen-hoshis-and-woozis-military-enlistment-dates-announced-3876753" }

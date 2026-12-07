@@ -4,6 +4,7 @@ description: "2027년 미국에 오는 K-pop 공연은? 5월 TXT STEAL THE WIND 
 category: idols
 sticker: tower
 image: /photos/art-tickets-blue.webp
+live: true
 pubDate: 2026-12-03T12:20:00Z
 words: ["tiketing", "ttechang", "eungwonbong"]
 sources:

@@ -110,6 +110,7 @@ const posts = defineCollection({
     image: z.string().optional(),              // e.g. /infographics/korean-colors.png (hero, share image, thumbnail)
     pubDate: z.coerce.date(),
     updatedDate: z.coerce.date().optional(),
+    live: z.boolean().default(false),          // a page we keep updating (schedules, who is serving now…): banner + LIVE badge
     words: z.array(z.string()).default([]),    // Korean corner: ids from words.json
     sources: z.array(z.object({ title: z.string(), url: z.string().url() })).default([]),
     draft: z.boolean().default(false),

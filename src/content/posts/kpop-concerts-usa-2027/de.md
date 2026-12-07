@@ -4,6 +4,7 @@ description: "Welche K-Pop-Konzerte kommen 2027 in die USA? Die STEAL THE WIND T
 category: idols
 sticker: tower
 image: /photos/art-tickets-blue.webp
+live: true
 pubDate: 2026-12-03T12:20:00Z
 words: ["tiketing", "ttechang", "eungwonbong"]
 sources:
