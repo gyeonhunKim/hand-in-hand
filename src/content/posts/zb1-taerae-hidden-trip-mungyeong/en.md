@@ -17,7 +17,7 @@ sources:
 ---
 <p class="muted" style="font-size:.78rem">Photo: adamara / Unsplash: Mungyeong Saejae</p>
 
-Episode 2 of **Follow Idols Around Korea**. This time: **Mungyeong**, where **ZEROBASEONE's Kim Tae-rae** went on Arirang TV's travel show **Hidden Trip 2**. Even most Seoulites have never been, but it is now just 95 minutes from the Seoul area by KTX. 🪂
+Episode 2 of **Follow Idols Around Korea**. This time: **Mungyeong**, where **ZEROBASEONE's Kim Tae-rae** went on Arirang TV's travel show **Hidden Trip 2** ([who are ZEROBASEONE?](/posts/who-are-zerobaseone/)). Even most Seoulites have never been, but it is now just 95 minutes from the Seoul area by KTX. 🪂
 
 > In short: on Hidden Trip 2, Tae-rae introduced **Buyeo**, **Yeosu** and **Mungyeong**. The Mungyeong episode (aired 7 November) visited the **Mungyeong Saejae Open Set**, tried local food and ended with **paragliding**. Of the three, Mungyeong is the easiest to copy as a 1-night, 2-day trip.
 

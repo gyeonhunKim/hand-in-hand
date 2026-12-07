@@ -31,7 +31,7 @@ Planning a winter trip around a concert? Here is **every confirmed K-pop concert
 | Jan 15–16 | **NCT WISH** | 2nd tour 'INTO THE WISH : Face Our WISH' | Gocheok Sky Dome | Melon Ticket Global |
 | Jan 15–17 | **TAEYEON** | 7th solo concert 'F.L.Y.' | KSPO DOME | Melon Ticket |
 | Feb 4 | **KATSEYE** | THE WILDWORLD TOUR | KSPO DOME | see official notice |
-| Feb 5–7 | **ZEROBASEONE** | 2027 World Tour 'INTO THE V' | Seoul (venue in the official notice) | see official notice |
+| Feb 5–7 | **ZEROBASEONE** ([who are ZEROBASEONE?](/posts/who-are-zerobaseone/)) | 2027 World Tour 'INTO THE V' | Seoul (venue in the official notice) | see official notice |
 
 Dates and ticket sites are from official notices and Korean media as of 5 December 2026. **Check the official notice before you book flights**: shows get added, and seats can open up again.
 
