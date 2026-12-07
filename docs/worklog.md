@@ -103,6 +103,7 @@ Whoever picks up lane A next: start here.
 - **P (promo / social, owner 2026-12-07 corrected):** Metricool (brand Kchingu, blogId 8587258): IG + FB + TikTok + YouTube Shorts + Pinterest; daily scheduled check keeps 3 days covered. Carousels/shorts link to published posts only.
 
 ## In progress
+- 2026-12-07 A: Hand translations (handEdited: true), no API: ja 8 (food/snack/ramyeon picks, myeongdong/hongdae/seongsu routes, bts-variety, kpop-audition), id 5 (bts-variety, audition, snack, ramyeon, myeongdong), de/es/hu 5 each (food/snack/ramyeon picks, myeongdong, hongdae). Not translated yet: itaewon/gangnam routes, seongsu (non-ja), working-holiday visa (country-specific).
 - 2026-12-07 A: New gangnam-where-to-eat-route (en+ko): Hanilkwan 4.6 Trip.com, Samwon Garden (Michelin listed), Jinmi naengmyeon 4.2 DocentPro; route COEX → K-Star Road → Apgujeong → Garosu-gil. Cross-linked from the other 4 area posts. (trip.com/visitseoul/timeout not fetchable here: ratings from search snippets.)
 - 2026-12-07 A: New korean-owner-ramyeon-picks (en+ko, spice scale). New art-ramyeon-{red,jjajang,bibim,carbo,jjamppong} from tools/make_art_ramyeon.py (no packaging).
 - 2026-12-07 A: New korean-owner-snack-picks (en+ko, owner's tier list). Illustrations only: snack package shots are copyrighted; add owner kc- snack photos when sent. Dr.You brownie: product name from owner, not verified by search.

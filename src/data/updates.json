@@ -1,6 +1,7 @@
 {
  "_note": "Reader-facing site updates (newest first). Shown in the footer (latest one) and on /updates/. en + ko required; other languages optional (fall back to en). link = path without language prefix.",
  "items": [
+    { "date": "2026-12-07", "en": "Translated today's new guides: food, snack and ramyeon picks, Myeongdong and Hongdae food routes (ja, id, de, es, hu), plus BTS variety and K-pop audition guides (ja, id).", "ko": "오늘 새 글 번역: 음식·과자·라면 추천, 명동·홍대 맛집 동선(일·인니·독·스·헝), BTS 예능·K팝 오디션 가이드(일·인니)." },
     { "date": "2026-12-07", "en": "New: Gangnam where to eat (Hanilkwan bulgogi, Jinmi naengmyeon) + a 1-day K-Star Road route.", "ko": "새 글: 강남 맛집(한일관 불고기, 진미평양냉면) + K-스타로드 하루 동선." },
     { "date": "2026-12-07", "en": "New: 6 Korean ramyeon a Korean actually eats, with a spice scale.", "ko": "새 글: 한국인 운영자가 진짜 먹는 라면 6가지 (맵기 표)." },
     { "date": "2026-12-07", "en": "New: a Korean's snack tier list (S, A, B), from Honey Butter Chip to Spicy Shrimp Crackers.", "ko": "새 글: 한국인 운영자의 과자 티어표 (S·A·B), 허니버터칩부터 매운새우깡까지." },
