@@ -143,6 +143,8 @@ It's a global girl group made by HYBE and Geffen Records using K-pop training an
 
 </div>
 
+👉 Want to become a trainee? [K-pop auditions for foreigners](/posts/kpop-audition-foreigners-guide/)
+
 More: [K-pop generations explained](/posts/kpop-generations-explained/) · [K-pop concerts in Europe 2027](/posts/kpop-concerts-europe-2027/)
 
 *Facts from company announcements and major outlets (see sources). This post explains how the companies work; it doesn't cover business disputes.*

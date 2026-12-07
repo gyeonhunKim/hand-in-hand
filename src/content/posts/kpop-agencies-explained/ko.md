@@ -140,6 +140,8 @@ YG엔터테인먼트예요. 솔로 활동은 멤버별 개인 레이블에서 �
 
 </div>
 
+👉 연습생이 되고 싶다면: [외국인 K-팝 오디션 가이드](/ko/posts/kpop-audition-foreigners-guide/)
+
 더 보기: [K-pop 세대 정리](/ko/posts/kpop-generations-explained/) · [2027 유럽 K-pop 콘서트](/ko/posts/kpop-concerts-europe-2027/)
 
 *회사 발표와 주요 언론 기준으로 정리했어요 (출처 참고). 회사가 어떻게 돌아가는지 설명하는 글이라 경영 분쟁은 다루지 않아요.*
