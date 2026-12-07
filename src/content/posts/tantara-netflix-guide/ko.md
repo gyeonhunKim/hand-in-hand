@@ -40,6 +40,9 @@ sources:
 </div>
 
 ## 더 보기
+- [탄타라 출연진·등장인물](/ko/posts/tantara-cast-characters-guide/)
+- [탄타라 공개 시간·일정](/ko/posts/tantara-release-time-schedule/)
+- [탄타라의 한국: 1960\~80년대 가요 역사 장소](/ko/posts/tantara-music-history-places-korea/)
 - [2026년 12월 새 K-드라마](/ko/posts/kdramas-december-2026/)
 - [2026 K-pop 결산](/ko/posts/kpop-2026-year-in-review/)
 

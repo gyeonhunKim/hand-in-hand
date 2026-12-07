@@ -20,7 +20,7 @@ December is a big month for K-dramas. Here's what's coming, and which one to sta
 ## Tantara (탄타라) · Netflix · 11 December
 The biggest release of the month: **Song Hye-kyo** and **Gong Yoo** together on screen for the first time, plus **Seolhyun** (formerly of the girl group **AOA**) and **Cha Seung-won**. A period drama about two childhood friends from poor families chasing a dream in **Korea's music and showbiz world from the 1960s to the 80s**, written by **Noh Hee-kyung** (*Our Blues*). Netflix is releasing it in parts across December.
 <div class="yt" data-id="jotnnMcKTBU" data-artist="Tantara" data-song="Netflix · 11 Dec" data-hue="35"></div>
-👉 [Our full Tantara guide](/posts/tantara-netflix-guide/)
+👉 [Our full Tantara guide](/posts/tantara-netflix-guide/) · [Cast](/posts/tantara-cast-characters-guide/) · [Release time in your country](/posts/tantara-release-time-schedule/)
 
 ## The Second Signal (시그널 2) · tvN · 7 December
 Ten years after *Signal*, one of the most loved Korean thrillers ever, the walkie-talkie that connects the past and the present is back. **Kim Hye-soo** and **Lee Je-hoon** return, with writer **Kim Eun-hee**. A short season (reported as 8 episodes).

@@ -40,6 +40,9 @@ Why I'm excited as a Korean: Noh Hee-kyung writes people, not heroes, and the 60
 </div>
 
 ## More
+- [Tantara cast and characters](/posts/tantara-cast-characters-guide/)
+- [Tantara release time in your country](/posts/tantara-release-time-schedule/)
+- [Tantara's Korea: real places from 1960s–80s Korean pop](/posts/tantara-music-history-places-korea/)
 - [New K-dramas in December 2026](/posts/kdramas-december-2026/)
 - [K-pop in 2026: the year in review](/posts/kpop-2026-year-in-review/)
 
