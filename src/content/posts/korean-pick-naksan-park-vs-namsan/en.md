@@ -7,6 +7,7 @@ sticker: tower
 thumb: "남산타워 → 낙산공원"
 image: /photos/kto-seoul-sunset-tower.webp
 pubDate: 2026-12-03T12:20:00Z
+updatedDate: 2026-12-07T19:00:00Z
 sources:
   - { title: "Seoul City Wall: Naksan course", url: "https://seoulcitywall.seoul.go.kr/en/wallcourse/2.do" }
   - { title: "Seoul Parks: Naksan Park map (KR/EN)", url: "https://parks.seoul.go.kr/maps/naksan/naksan_map_KR&EN.pdf" }
@@ -51,6 +52,13 @@ Ihwa Mural Village is a **residential area**: people live in those houses. Keep 
 - **Dinner.** Back in Hyehwa, or in Dongdaemun if you walked down: perfect for late-night shopping too.
 
 Bonus: Naksan is most beautiful in **autumn** and on clear winter nights. Summer evenings are hot on the stairs; bring water.
+
+## Where to eat nearby (a Korean's pick)
+
+### ☕ Coffee before the walk: Hakrim Dabang (학림다방)
+A café open since 1956, upstairs on Daehak-ro: wooden booths, classical music and old-school cream cake. A good warm-up before the climb to Naksan.
+
+📍 2F, 119 Daehak-ro, Jongno-gu (Hyehwa Stn exit 3) · 🕒 from about 10:00 until late. Hours change, so check before you go.
 
 ## Where to stay nearby
 

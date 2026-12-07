@@ -7,6 +7,7 @@ sticker: squid
 thumb: "해운대 → 흰여울마을"
 image: /photos/kto-gwangalli.webp
 pubDate: 2026-12-03T12:20:00Z
+updatedDate: 2026-12-07T19:00:00Z
 sources:
   - { title: "Korea To Do: Huinnyeoul Culture Village", url: "https://www.koreatodo.com/huinnyeoul-culture-village" }
   - { title: "Korea To Do: Jeoryeong Coastal Trail", url: "https://www.koreatodo.com/jeoryeong-coastal-trail-haerang-gil" }
@@ -50,6 +51,18 @@ sources:
 
 ## 매너
 **사람이 사는 마을**. 조용히, 창문 들여다보거나 문 앞에 앉지 않기, 쓰레기는 가져가기. 좁은 길에선 주민께 양보.
+
+## 근처 맛집 (한국인 추천)
+
+### 🍜 바다 보며 라면: 흰여울점빵
+절벽길 위 작은 가게. 바다를 보며 먹는 라면 한 그릇으로 유명해요. 자리가 적으니 붐비는 시간은 피하세요.
+
+📍 영도구 흰여울길 121 · 🕒 12시쯤부터 재료 소진 시까지. 영업시간은 바뀔 수 있으니 가기 전에 확인하세요.
+
+### 🐡 복국: 금수복국 해운대 본점
+부산 사람들의 해장 복국. 미쉐린 가이드에 오른 본점이고, 1층은 24시간이에요.
+
+📍 해운대구 중동1로43번길 23 · 🕒 1층 24시간, 2층 11:00\~22:00 (브레이크 15:00\~17:00). 영업시간은 바뀔 수 있으니 가기 전에 확인하세요.
 
 ## 숙소
 

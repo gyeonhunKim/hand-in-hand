@@ -7,6 +7,7 @@ sticker: palace
 thumb: "인사동 → 익선동"
 image: /photos/kto-ikseondong.webp
 pubDate: 2026-12-03T12:20:00Z
+updatedDate: 2026-12-07T19:00:00Z
 ---
 <p class="muted" style="font-size:.78rem">사진: 한국관광공사 / 김지호 (공공누리 제1유형)</p>
 
@@ -45,6 +46,13 @@ pubDate: 2026-12-03T12:20:00Z
 5. 밤 **종로3가 포차** 👉 [술자리 예절](/ko/posts/korean-drinking-etiquette/)
 
 👉 [익선동 가이드](/ko/posts/ikseon-dong-seoul-guide/)
+
+## 근처 맛집 (한국인 추천)
+
+### 🥟 만두·떡볶이: 창화당
+한옥 골목 안 레트로 분식집. 바삭한 군만두와 옛날 떡볶이로 유명해요. 문 앞 대기 명단에 이름 적고 골목 구경하다 오면 돼요.
+
+📍 종로구 수표로28길 (종로3가역 근처) · 🕒 11:30\~21:00쯤. 영업시간은 바뀔 수 있으니 가기 전에 확인하세요.
 
 ## 숙소
 

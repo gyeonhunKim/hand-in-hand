@@ -5,6 +5,7 @@ category: travel
 sticker: tower
 image: /photos/kto-banghwasuryujeong-night.webp
 pubDate: 2026-12-02T06:07:00Z
+updatedDate: 2026-12-07T19:00:00Z
 ---
 <img class="inline-sticker" src="/stickers/v2/chicken.webp" alt="" width="110" height="110" />
 
@@ -59,6 +60,11 @@ pubDate: 2026-12-02T06:07:00Z
 ## 6. 저녁: 수원 통닭거리
 
 남쪽 **팔달문** 근처 **통닭거리**에는 수십 년째 큰 솥에 통닭을 튀기는 노포들이 있어요. **후라이드 반 양념 반**에 맥주 한 잔이면 완벽한 마무리.
+
+### 🍗 추천: 진미통닭
+통닭거리에서 가장 유명한 집 중 하나. 넉넉한 양의 바삭한 통닭에 똥집튀김이 함께 나와요. 주말엔 줄을 각오하세요.
+
+📍 팔달구 정조로800번길 21 · 🕒 12:00\~24:00쯤, 월요일 휴무가 잦아요. 영업시간은 바뀔 수 있으니 가기 전에 확인하세요.
 
 ## 한 줄 코스
 

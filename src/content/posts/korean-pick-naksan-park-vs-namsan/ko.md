@@ -7,6 +7,7 @@ sticker: tower
 thumb: "남산타워 → 낙산공원"
 image: /photos/kto-seoul-sunset-tower.webp
 pubDate: 2026-12-03T12:20:00Z
+updatedDate: 2026-12-07T19:00:00Z
 sources:
   - { title: "한양도성 낙산 구간", url: "https://seoulcitywall.seoul.go.kr/en/wallcourse/2.do" }
   - { title: "서울의 공원: 낙산공원 지도", url: "https://parks.seoul.go.kr/maps/naksan/naksan_map_KR&EN.pdf" }
@@ -51,6 +52,13 @@ sources:
 - **저녁** 혜화나 동대문에서, 동대문은 심야 쇼핑까지
 
 가을과 맑은 겨울밤이 최고, 여름엔 물 챙기기.
+
+## 근처 맛집 (한국인 추천)
+
+### ☕ 산책 전 커피: 학림다방
+1956년부터 대학로 2층을 지켜 온 다방. 나무 의자, 클래식 음악, 옛날식 크림케이크. 낙산 오르기 전에 들르기 좋아요.
+
+📍 종로구 대학로 119 2층 (혜화역 3번 출구) · 🕒 오전 10시쯤부터 늦게까지. 영업시간은 바뀔 수 있으니 가기 전에 확인하세요.
 
 ## 근처 숙소
 

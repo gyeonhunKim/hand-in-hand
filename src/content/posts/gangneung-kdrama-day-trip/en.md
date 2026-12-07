@@ -5,6 +5,7 @@ category: travel
 sticker: tower
 image: /photos/kto-goblin-breakwater.webp
 pubDate: 2026-12-02T06:06:00Z
+updatedDate: 2026-12-07T19:00:00Z
 ---
 <img class="inline-sticker" src="/stickers/cat/camera.webp" alt="" width="110" height="110" />
 
@@ -49,6 +50,11 @@ Gangneung became Korea’s coffee capital thanks to a row of cafés facing **Anm
 My tip: if you have time, have **순두부** (soft tofu) in **Chodang village** before or after the coffee. Gangneung’s tofu is made with seawater and tastes completely different from Seoul’s.
 
 </div>
+
+### 🍲 Tofu lunch: Donghwa Garden (동화가든), Chodang
+Famous for **jjamppong sundubu**, soft tofu in a spicy seafood broth. The wait is managed on the Tabling app or the machine at the door.
+
+📍 15 Chodangsundubu-gil 77beon-gil, Gangneung · 🕒 about 07:00\~19:00 (break 16:00\~17:00), may close Wednesdays. Hours change, so check before you go.
 
 ## Late afternoon · Okgye and Jeongdongjin (south)
 

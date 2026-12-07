@@ -5,6 +5,7 @@ category: travel
 sticker: tower
 image: /photos/kto-banghwasuryujeong-night.webp
 pubDate: 2026-12-02T06:07:00Z
+updatedDate: 2026-12-07T19:00:00Z
 ---
 <img class="inline-sticker" src="/stickers/v2/chicken.webp" alt="" width="110" height="110" />
 
@@ -59,6 +60,11 @@ What I’d do: walk a section of the **fortress wall** after dark. It’s lit up
 ## 6. Dinner: Suwon chicken street
 
 Walk south to **Paldalmun** gate and the **통닭거리** (*tongdak geori*, chicken street), where old-school restaurants have fried whole chickens in big pots for decades. Order **후라이드 반 양념 반** (half plain, half spicy-sweet) and a beer: the perfect end to the day.
+
+### 🍗 Our pick: Jinmi Tongdak (진미통닭)
+One of the best-known shops on the street: big portions of crispy whole chicken with fried gizzards on the side. Expect a queue on weekends.
+
+📍 21 Jeongjo-ro 800beon-gil, Paldal-gu · 🕒 about 12:00\~24:00, often closed Mondays. Hours change, so check before you go.
 
 ## The route in one line
 

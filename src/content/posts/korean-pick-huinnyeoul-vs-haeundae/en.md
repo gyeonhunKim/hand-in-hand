@@ -7,6 +7,7 @@ sticker: squid
 thumb: "해운대 → 흰여울마을"
 image: /photos/kto-gwangalli.webp
 pubDate: 2026-12-03T12:20:00Z
+updatedDate: 2026-12-07T19:00:00Z
 sources:
   - { title: "Korea To Do: Huinnyeoul Culture Village", url: "https://www.koreatodo.com/huinnyeoul-culture-village" }
   - { title: "Korea To Do: Jeoryeong Coastal Trail", url: "https://www.koreatodo.com/jeoryeong-coastal-trail-haerang-gil" }
@@ -50,6 +51,18 @@ Busan's famous city beach, big hotels, and the colourful **Blueline Park Sky Cap
 
 ## Etiquette
 Huinnyeoul is a **village where people live**. Keep your voice down, don't peek into windows or sit on doorsteps, and take your rubbish with you. The lane is narrow: step aside for residents.
+
+## Where to eat nearby (a Korean's pick)
+
+### 🍜 Ramyeon with a sea view: Huinnyeoul Jeombbang (흰여울점빵)
+A tiny shop on the cliff path famous for simple instant ramyeon eaten facing the sea. Few seats, so go off-peak.
+
+📍 121 Huinnyeoul-gil, Yeongdo-gu · 🕒 from about 12:00 until sold out. Hours change, so check before you go.
+
+### 🐡 Blowfish soup: Geumsu Bokguk (금수복국), Haeundae
+The classic clear blowfish soup Busan people eat for a hangover, at the Michelin-listed main branch. The first floor is open 24 hours.
+
+📍 23 Jungdong 1-ro 43beon-gil, Haeundae-gu · 🕒 1F 24 h; 2F 11:00\~22:00 (break 15:00\~17:00). Hours change, so check before you go.
 
 ## Where to stay
 

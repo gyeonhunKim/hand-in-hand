@@ -7,6 +7,7 @@ sticker: palace
 thumb: "인사동 → 익선동"
 image: /photos/kto-ikseondong.webp
 pubDate: 2026-12-03T12:20:00Z
+updatedDate: 2026-12-07T19:00:00Z
 ---
 <p class="muted" style="font-size:.78rem">Photo: Korea Tourism Organization / 김지호 (KOGL Type 1)</p>
 
@@ -45,6 +46,13 @@ It's famous as Seoul's traditional street, and it's central. But today the main 
 5. **Night:** **Jongno 3-ga tent bars** 👉 [Korean drinking etiquette](/posts/korean-drinking-etiquette/)
 
 The full guide 👉 [Ikseon-dong guide](/posts/ikseon-dong-seoul-guide/)
+
+## Where to eat nearby (a Korean's pick)
+
+### 🥟 Mandu and tteokbokki: Changhwadang (창화당)
+A small retro snack shop in the hanok alleys, known for crispy fried dumplings and old-school tteokbokki. Write your name on the waiting list at the door and wander until it's your turn.
+
+📍 Supyo-ro 28-gil, Jongno-gu (near Jongno 3-ga Stn) · 🕒 about 11:30\~21:00. Hours change, so check before you go.
 
 ## Where to stay
 

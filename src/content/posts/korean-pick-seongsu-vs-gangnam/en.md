@@ -7,6 +7,7 @@ sticker: bubbletea
 thumb: "강남 → 성수"
 image: /photos/kto-gangnam.webp
 pubDate: 2026-12-03T12:20:00Z
+updatedDate: 2026-12-07T19:00:00Z
 ---
 <p class="muted" style="font-size:.78rem">Photo: Korea Tourism Organization / 카멜프레스 (KOGL Type 1)</p>
 
@@ -48,6 +49,13 @@ The song made the name world-famous, so people expect something special. In real
 5. **Evening:** dinner in Seongsu, or a riverside walk at Ttukseom Hangang Park.
 
 Still want Gangnam? Add **COEX** the next day. The full guide 👉 [Seongsu guide](/posts/seongsu-seoul-guide/)
+
+## Where to eat nearby (a Korean's pick)
+
+### 🐖 Jokbal: Seongsu Jokbal (성수족발)
+The neighbourhood's legendary braised pig's trotters, soft and not too sweet, eaten wrapped in lettuce. Expect a queue at dinner; going mid-afternoon helps.
+
+📍 7 Achasan-ro 7-gil, Seongdong-gu (Seongsu Stn exit 1) · 🕒 about 12:00\~22:00. Hours change, so check before you go.
 
 ## Where to stay
 

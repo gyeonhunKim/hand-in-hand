@@ -7,6 +7,7 @@ sticker: hanbok
 thumb: "북촌 → 서촌"
 image: /photos/kto-gyeongbokgung.webp
 pubDate: 2026-12-03T12:20:00Z
+updatedDate: 2026-12-07T19:00:00Z
 ---
 <p class="muted" style="font-size:.78rem">Photo: Korea Tourism Organization / 김창수 (KOGL Type 1)</p>
 
@@ -46,6 +47,13 @@ The photos: rows of tiled hanok roofs with Seoul's towers behind them. And it's 
 4. **Evening:** the **Sejong Village Food Culture Street** near Exit 2: grilled meat, jeon and makgeolli with office workers after 6 p.m.
 
 The full guide 👉 [Seochon guide](/posts/seochon-seoul-guide/)
+
+## Where to eat nearby (a Korean's pick)
+
+### 🍲 Samgyetang: Tosokchon (토속촌삼계탕)
+The famous ginseng chicken soup a few steps from the station: a whole young chicken stuffed with rice, in a thick nutty broth. Queues look long but move fast.
+
+📍 5 Jahamun-ro 5-gil, Jongno-gu (Gyeongbokgung Stn exit 2) · 🕒 10:00\~22:00, last order 21:00. Hours change, so check before you go.
 
 ## Where to stay
 
