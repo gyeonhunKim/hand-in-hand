@@ -86,6 +86,6 @@ May is **university festival season**: K-pop groups and soloists perform at camp
 
 ## Is May a good time to visit?
 
-Yes, many Koreans say it's the best month: warm, green and mostly dry. Just **avoid the holiday days** at theme parks and book hotels early for the **Buddha's Birthday long weekend**. [Where to stay in Seoul](/posts/where-to-stay-in-seoul/) · [Korea in April](/posts/korea-in-april-guide/) · [Best time to visit Korea](/posts/best-time-to-visit-korea/)
+Yes, many Koreans say it's the best month: warm, green and mostly dry. Just **avoid the holiday days** at theme parks and book hotels early for the **Buddha's Birthday long weekend**. [Where to stay in Seoul](/posts/where-to-stay-in-seoul/) · [Korea in April](/posts/korea-in-april-guide/) · [Korea in June](/posts/korea-in-june-guide/) · [Best time to visit Korea](/posts/best-time-to-visit-korea/)
 
 *Festival dates change every year, so check the official sites before you go.*

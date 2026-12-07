@@ -86,6 +86,6 @@ sources:
 
 ## 5월에 가도 좋을까?
 
-네, 한국 사람들도 1년 중 최고로 꼽는 달이에요. 따뜻하고 푸르고 비도 적어요. 다만 **공휴일엔 놀이공원을 피하고**, **부처님오신날 연휴** 숙소는 일찍 예약하세요. [서울 숙소 고르기](/ko/posts/where-to-stay-in-seoul/) · [4월 한국 여행](/ko/posts/korea-in-april-guide/) · [한국 여행 언제가 좋을까](/ko/posts/best-time-to-visit-korea/)
+네, 한국 사람들도 1년 중 최고로 꼽는 달이에요. 따뜻하고 푸르고 비도 적어요. 다만 **공휴일엔 놀이공원을 피하고**, **부처님오신날 연휴** 숙소는 일찍 예약하세요. [서울 숙소 고르기](/ko/posts/where-to-stay-in-seoul/) · [4월 한국 여행](/ko/posts/korea-in-april-guide/) · [6월 한국 여행](/ko/posts/korea-in-june-guide/) · [한국 여행 언제가 좋을까](/ko/posts/best-time-to-visit-korea/)
 
 *축제 날짜는 해마다 바뀌니 가기 전에 공식 사이트를 확인하세요.*
