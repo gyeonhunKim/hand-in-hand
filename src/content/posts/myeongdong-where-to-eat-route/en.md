@@ -80,7 +80,7 @@ Forget fried for once: this Myeongdong classic does **rotisserie chicken** (鞝勱
 
 **Is Myeongdong street food worth it?** For snacks and fun, yes; it's pricier than markets. For a full meal, sit down at one of the places above.
 
-**Where else should I eat in Seoul?** [Seoul restaurants foreigners love](/posts/seoul-restaurants-foreigners-love/) 路 [Korean fried chicken guide](/posts/korean-fried-chicken-chimaek-guide/) 路 [Mangwon Market vs Myeongdong](/posts/korean-pick-mangwon-market-vs-myeongdong/)
+**Where else should I eat in Seoul?** Staying in Hongdae? [Hongdae: where to eat + route](/posts/hongdae-where-to-eat-route/) 路 [Seoul restaurants foreigners love](/posts/seoul-restaurants-foreigners-love/) 路 [Korean fried chicken guide](/posts/korean-fried-chicken-chimaek-guide/) 路 [Mangwon Market vs Myeongdong](/posts/korean-pick-mangwon-market-vs-myeongdong/)
 
 More: [Where to stay in Seoul](/posts/where-to-stay-in-seoul/) 路 [How Koreans find good restaurants](/posts/how-koreans-find-good-restaurants/)
 

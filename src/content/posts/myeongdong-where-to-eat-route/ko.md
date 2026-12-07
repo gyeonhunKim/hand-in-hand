@@ -80,7 +80,7 @@ sources:
 
 **명동 길거리 음식 괜찮아요?** 간식과 재미로는 좋아요. 시장보다 비싸요. 식사는 위의 가게에 앉아서 드세요.
 
-**서울 다른 맛집은?** [외국인이 좋아하는 서울 맛집](/ko/posts/seoul-restaurants-foreigners-love/) · [치킨·치맥 가이드](/ko/posts/korean-fried-chicken-chimaek-guide/) · [망원시장 vs 명동](/ko/posts/korean-pick-mangwon-market-vs-myeongdong/)
+**서울 다른 맛집은?** [홍대 맛집 + 동선](/ko/posts/hongdae-where-to-eat-route/) · [외국인이 좋아하는 서울 맛집](/ko/posts/seoul-restaurants-foreigners-love/) · [치킨·치맥 가이드](/ko/posts/korean-fried-chicken-chimaek-guide/) · [망원시장 vs 명동](/ko/posts/korean-pick-mangwon-market-vs-myeongdong/)
 
 더 보기: [서울 숙소 지역 고르기](/ko/posts/where-to-stay-in-seoul/) · [한국인이 맛집 찾는 법](/ko/posts/how-koreans-find-good-restaurants/)
 

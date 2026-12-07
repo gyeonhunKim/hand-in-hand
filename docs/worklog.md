@@ -103,7 +103,7 @@ Whoever picks up lane A next: start here.
 - **P (promo / social, owner 2026-12-07 corrected):** Metricool (brand Kchingu, blogId 8587258): IG + FB + TikTok + YouTube Shorts + Pinterest; daily scheduled check keeps 3 days covered. Carousels/shorts link to published posts only.
 
 ## In progress
-- A 12-07: owner format for area food posts: one pick per craving, tier by traveller rating (4.5+ Must-go/강력추천, 4.0 Recommended/추천, 3.5 Love it or not/호불호; Tripadvisor via Visit Seoul, dated), then a walking route with things to do. Done: myeongdong-where-to-eat-route. Next: Hongdae (Okdongsik Tripadvisor 4.3, only 6 reviews: find more rated picks).
+- A 12-07: owner format for area food posts: one pick per craving, tier by traveller rating (4.5+ Must-go/강력추천, 4.0 Recommended/추천, 3.5 Love it or not/호불호; Tripadvisor via Visit Seoul, dated), then a walking route with things to do. Done: myeongdong-where-to-eat-route. Done: hongdae-where-to-eat-route too. Next: tiers on seoul-restaurants-foreigners-love, more areas (Gangnam, Seongsu, Busan).
 - A 12-07: BTS special bts-variety-shows-members-guide (en+ko) + On screen/MV in all 7 member posts. RM and SUGA MV IDs not verified (YouTube blocked here), so no embed for them; add later.
 - A 12-07: new kpop-audition-foreigners-guide, korea-working-holiday-visa-guide (en+ko). Agency-buildings topic already covered by seoul-kpop-places-guide.
 - Owner 12-07: A is the **content** account (new posts + strengthening existing ones), not maintenance.
