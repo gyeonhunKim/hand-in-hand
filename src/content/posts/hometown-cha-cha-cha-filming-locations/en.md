@@ -1,5 +1,5 @@
 ---
-title: "Hometown Cha-Cha-Cha Filming Locations: Where It Was Filmed and How to Visit"
+title: "Hometown Cha-Cha-Cha Filming Locations in Pohang: Where It Was Filmed (Addresses & Route)"
 description: "A Korean's guide to the Hometown Cha-Cha-Cha filming locations in Pohang (Cheongha & Guryongpo): addresses, which scenes were shot where, how to get there from Seoul and a one-day route."
 category: travel
 sticker: tower

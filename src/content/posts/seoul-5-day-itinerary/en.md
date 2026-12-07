@@ -1,5 +1,5 @@
 ---
-title: "5 Days in Seoul: A First-Timer's Itinerary by a Korean (Palaces, K-pop, Food, Han River)"
+title: "Seoul Itinerary 5 Days (2026): A First-Timer's Day-by-Day Plan by a Korean"
 description: "A 5-day Seoul itinerary from a Korean: palaces and hanok villages, Myeongdong and Namsan Tower, Hongdae, the Han River, Seongsu and a day trip. With food tips for every day."
 category: travel
 sticker: tower
