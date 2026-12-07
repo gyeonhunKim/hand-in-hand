@@ -204,6 +204,8 @@ const favGroup = [...(idolGroups as any)['boy-groups'], ...(idolGroups as any)['
     </div>
     <ShareBar lang={lang} title={d.title} image={img ?? `${import.meta.env.BASE_URL}covers/${slug}-${contentLang}.jpg`} />
     </div>
+    {/* Quiet support line (owner 12-07: same size, a bit higher: right after save/share, before comments and read-next). */}
+    <Support lang={lang} />
     {lang !== 'en' && lang !== 'ko' && !fallback && (
       <p class="trfix">✍️ {({
         es: 'Este artículo está traducido del coreano y del inglés. ¿Has encontrado un error o una frase rara en el texto en español? Escríbelo abajo en los comentarios y lo corregimos. ¡Gracias!',
@@ -214,7 +216,7 @@ const favGroup = [...(idolGroups as any)['boy-groups'], ...(idolGroups as any)['
       } as Record<string, string>)[lang] ?? 'This article is translated. Spotted a mistake? Tell us in the comments below and we will fix it.'} <a href="#comments">↓</a></p>
     )}
     <Engagement lang={lang} />
-    {/* Related links at the very end (owner 12-05: let people just read): read next, fan/trip links, then the quiet support line. */}
+    {/* Related links at the very end (owner 12-05: let people just read): read next, fan/trip links, (support line now sits above, after save/share). */}
     {more.length > 0 && (
       <section class="readnext">
         <h2>{tx('👉 Read next', '👉 이어서 읽기')}</h2>
@@ -231,7 +233,6 @@ const favGroup = [...(idolGroups as any)['boy-groups'], ...(idolGroups as any)['
         <a href={href(lang, 'festivals/')}>{tx('Festivals in Korea', '한국 축제')}</a>
       </p>
     )}
-    <Support lang={lang} />
   </article>
 
   <SpeakScript />
