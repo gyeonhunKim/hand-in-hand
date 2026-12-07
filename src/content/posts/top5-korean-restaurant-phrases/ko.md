@@ -5,10 +5,13 @@ category: learn
 series: top5
 sticker: bibimbap
 pubDate: 2026-11-30T20:31:00Z
+updatedDate: 2026-12-07T18:00:00Z
 words: ["yeogiyo", "imo", "masisseoyo", "gyesan", "deol-maepge"]
 ---
 
 한국 식당에서는 **직원이 먼저 와서 챙겨 주지 않아요**. 손님이 불러야 해요. 이 다섯 가지 표현만 알면 배부르고 기분 좋게 식당을 나설 수 있어요. 🍜
+
+> **한 줄 요약:** 여기요(직원 부르기), 이모(작은 식당 사장님), 덜 맵게 해 주세요, 맛있어요, 계산해 주세요. 계산은 보통 카운터에서 하고, 팁은 없다는 것까지 외국인 친구에게 알려 주세요.
 
 ## <span class="num">1</span> 여기요! (yeogiyo): 저기요!
 
@@ -51,3 +54,46 @@ words: ["yeogiyo", "imo", "masisseoyo", "gyesan", "deol-maepge"]
 👉 호텔에서: [호텔 한국어: 체크인, 짐 맡기기, 문제 생겼을 때](/ko/posts/korean-phrases-for-hotels/)
 
 > 📱 말하기 어려우면 화면으로 보여 주세요 👉 [보여 주는 한국어 카드](/ko/show-korean/)
+
+## 들어가서 나올 때까지
+
+| 순간 | 한국어 | 영어로 |
+|---|---|---|
+| 직원 인사 | 어서 오세요! | Welcome! |
+| 인원 질문 | 몇 분이세요? | How many people? |
+| 대답 | 두 명이요. | Two people. |
+| 메뉴판 | 메뉴판 주세요. | The menu, please. |
+| 주문 | 이거 하나 주세요. / 이거 2인분 주세요. | One of this / two portions |
+| 물 | 물 좀 주세요. | Some water, please. |
+| 반찬 | 반찬 더 주세요. | More side dishes. |
+| 포장 | 포장해 주세요. | To go, please. |
+| 나갈 때 | 잘 먹었습니다! | Thank you for the meal! |
+
+고깃집은 **2인분부터** 주문받는 곳이 많다고 꼭 알려 주세요. 👉 [한국 고기구이 가이드](/ko/posts/korean-bbq-guide/)
+
+## 자주 쓰는 질문
+
+- **추천 메뉴 뭐예요?**
+- **이거 매워요?**
+- **고기 안 들어가요?** 👉 [한국 비건 여행](/ko/posts/vegetarian-vegan-korea-guide/)
+- **카드 돼요?**
+- **화장실 어디예요?**
+- **따로 계산할게요.**
+
+## 외국인이 놀라는 것들
+
+- 물은 무료, 대부분 셀프
+- 수저는 테이블 서랍이나 통 안에
+- 테이블 태블릿 주문: '주문하기', '직원 호출' 버튼
+- 1인분이 안 되는 메뉴가 있으니 '1인 메뉴', '혼밥 환영'을 찾기 👉 [혼밥 뜻](/ko/learn/honbap/)
+- 한 사람이 다 내고 다음에 상대가 사는 문화: **제가 낼게요** 👉 [내가 낼게 뜻](/ko/learn/naega-naelge/)
+
+👉 [한국인이 맛집 찾는 법](/ko/posts/how-koreans-find-good-restaurants/) · [술자리 예절](/ko/posts/korean-drinking-etiquette/)
+
+## 자주 묻는 질문
+
+**팁을 줘야 해요?**
+아니요, 한국에는 팁 문화가 없어요.
+
+**고급 레스토랑에서도 '이모'라고 불러요?**
+아니요, 작은 식당에서만 쓰고 고급 식당에서는 '저기요'나 눈짓으로 불러요.

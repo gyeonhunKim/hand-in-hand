@@ -5,7 +5,9 @@ category: learn
 series: top5
 sticker: flag
 pubDate: 2026-12-03T12:20:00Z
+updatedDate: 2026-12-07T18:00:00Z
 ---
+
 Koreans use lots of English, but some of it was made in Korea. It's called **콩글리시** (Konglish). 😄 You'll hear these on day one of your trip, so here's what they really mean.
 
 > Quick answer: **핸드폰** = mobile phone, **아이쇼핑** = window shopping, **셀카** = selfie, **노트북** = laptop, **원룸** = studio flat. Plus **파이팅** = you can do it, and **서비스** = free extra.
@@ -53,3 +55,58 @@ Shopping and restaurant Korean 👉 [shopping phrases](/posts/top5-korean-shoppi
 **서비스예요!** (*seobiseu-yeyo*) = It's on the house! The happiest sentence in a Korean restaurant. Answer: **감사합니다!**
 
 </div>
+
+## 15 more Konglish words
+
+| Konglish | Sounds like | Means |
+|---|---|---|
+| 헬스 *helseu* | health | the gym (헬스장) |
+| 미팅 *miting* | meeting | a group blind date (students) |
+| 커닝 *keoning* | cunning | cheating on a test |
+| 사인 *sain* | sign | autograph, signature |
+| 파마 *pama* | perm | permed hair |
+| 와이셔츠 *waisyeocheu* | Y-shirt | a dress shirt |
+| 핸들 *haendeul* | handle | steering wheel |
+| 오토바이 *otobai* | auto-bi(ke) | motorbike |
+| 백미러 *baengmireo* | back mirror | rear-view mirror |
+| 썬팅 *sseonting* | sunting | tinted car windows |
+| 셀프 *selpeu* | self | self-service |
+| 마트 *mateu* | mart | supermarket |
+| 아이돌 *aidol* | idol | K-pop star (same meaning, now global) |
+| 매니저 *maenijeo* | manager | an idol's road manager |
+| 멘붕 *menbung* | mental 붕괴 | a mental breakdown (joking) |
+
+**멘붕** is a fun mix: English **mental** + Korean **붕괴** (collapse). "시험 보고 멘붕 왔어" = "I had a meltdown after the exam."
+
+## Konglish quiz
+
+What do these mean in Korea? (answers below)
+
+1. 아이쇼핑
+2. 서비스
+3. 원샷
+4. 사이다
+
+*Answers: 1. window shopping, 2. something free from the shop, 3. bottoms up, 4. lemon-lime soda (or a satisfying plot twist)*
+
+## Konglish in K-pop and K-dramas
+
+Idols say **파이팅!** before every stage, fans talk about an idol's **비주얼** (visual: looks), and drama characters say **사이다** when the villain finally gets what they deserve. 👉 [What does 파이팅 mean?](/learn/hwaiting/) · [비주얼](/learn/bijueol/) · [스킨십](/learn/skinship/) · [셀카](/learn/selca/)
+
+## How to use Konglish as a visitor
+
+Use it! Koreans will understand **핸드폰, 셀카, 노트북** more easily than the "correct" English words. Say them with Korean pronunciation (**핸드폰** *haendeupon*, not "hand phone") and you'll sound natural. 👉 [Oxford dictionary Korean words](/posts/korean-words-in-the-oxford-dictionary/)
+
+## FAQ
+
+**What is Konglish?**
+English-looking words made or changed in Korea, like **핸드폰** (mobile phone) or **아이쇼핑** (window shopping).
+
+**What does 파이팅 mean in Korean?**
+"You can do it!": a cheer before an exam, a game or a stage. Also spelled **화이팅**.
+
+**What does 서비스 mean in a Korean restaurant?**
+Something free from the owner, like extra side dishes or a drink.
+
+**Why do Koreans call a laptop a notebook?**
+The word **노트북** came from "notebook computer". A paper notebook is **공책**.

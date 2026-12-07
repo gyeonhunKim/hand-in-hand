@@ -5,10 +5,13 @@ category: learn
 series: top5
 sticker: hanbok
 pubDate: 2026-11-30T20:42:00Z
+updatedDate: 2026-12-07T18:00:00Z
 words: ["ipdeok", "deokjil", "jikkaem", "ttechang", "bonjin"]
 ---
 
 해외 팬들은 "bias", "stan"이라고 해요. 한국 팬들에게는 그들만의 단어가 있어요. 이 다섯 개만 알면 한국 팬 댓글을 이해하고, 직접 써 볼 수도 있어요. ⭐
+
+> **한 줄 요약:** 입덕(팬이 됨), 덕질(팬 활동), 직캠(멤버 한 명만 찍은 영상), 떼창(관객 합창), 본진(제일 좋아하는 그룹). 외국인 팬들은 'bias, stan'이라고 하니 비교해서 알려 주면 좋아해요.
 
 ## <span class="num">1</span> 입덕 (ipdeok): 팬이 되는 순간
 
@@ -49,3 +52,47 @@ words: ["ipdeok", "deokjil", "jikkaem", "ttechang", "bonjin"]
 보너스: **최애**는 가장 좋아하는 멤버예요. 두 번째로 좋아하는 멤버는 **차애**예요. 한국 팬에게 물어보세요: **"최애 누구야?"**
 
 </div>
+
+## 팬 용어 20개 더
+
+| 한국어 | 영어로 |
+|---|---|
+| 덕후 / 덕 | devoted fan |
+| 탈덕 / 휴덕 | leaving / pausing a fandom |
+| 성덕 | a fan who met their idol (or works in the industry) |
+| 머글 | non-fan ("muggle") |
+| 영업 | getting friends into your group |
+| 최애 / 차애 | bias / second bias |
+| 포카 / 앨범깡 | photocard / opening many albums |
+| 응원봉 / 응원법 | lightstick / fan chant |
+| 컴백 / 음방 | comeback / music show |
+| 스밍 / 총공 | streaming / fandom-wide streaming or voting |
+| 팬싸 / 사녹 | fansign / music show pre-recording |
+| 홈마 | fan photographer |
+| 떡밥 | new content for fans |
+| 짤 | meme image, GIF |
+| 생카 | birthday café |
+
+👉 [최애 뜻](/ko/learn/choeae/) · [포카 뜻](/ko/learn/poka/) · [응원봉 뜻](/ko/learn/eungwonbong/) · [생카 뜻](/ko/learn/saengil-cafe/)
+
+## 문장으로 알려 주기
+
+- **최애 누구야?**
+- **나 요즘 ○○한테 입덕했어.**
+- **이번 컴백 떡밥 미쳤다.**
+- **음방 1위 축하해!**
+- **포카 교환해요.**
+
+👉 [콘서트 매너와 응원법](/ko/posts/kpop-concert-etiquette-fanchant/) · [응원봉 가이드](/ko/posts/kpop-lightstick-guide/) · [포토카드 가이드](/ko/posts/kpop-photocard-guide/) · [생일카페 가이드](/ko/posts/kpop-birthday-cafe-guide/) · [음악방송 방청](/ko/posts/how-to-attend-kpop-music-show/)
+
+## 조심해야 할 말
+
+**사생**은 아이돌의 사생활을 침해하는 팬을 뜻해요. 농담으로 쓰는 말이 아니라 한국 팬들 사이에서 강한 비판의 말이라는 것도 꼭 알려 주세요. 👉 [K-pop 팬덤 문화](/ko/posts/top5-kpop-fandom-culture/)
+
+## 자주 묻는 질문
+
+**'성덕'은 무슨 뜻이에요?**
+'성공한 덕후'. 좋아하는 아이돌을 직접 만났거나, 그 분야에서 일하게 된 팬을 말해요.
+
+**'머글'은 나쁜 말이에요?**
+아니요, 팬이 아닌 사람을 웃으며 부르는 말이에요.

@@ -5,10 +5,13 @@ category: learn
 series: top5
 sticker: tiger
 pubDate: 2026-11-30T20:40:00Z
+updatedDate: 2026-12-07T18:00:00Z
 words: ["sseom", "mildang", "mossol", "ikssip", "simkung"]
 ---
 
 한국 연애에는 연애만의 단어가 있고, K-드라마는 그걸 전부 써요. 이 다섯 개만 알면 로맨스 드라마 줄거리의 절반은 이해할 수 있어요. 💘
+
+> **한 줄 요약:** 썸(사귀기 전 단계), 밀당(밀고 당기기), 모쏠(모태솔로), 읽씹(읽고 답 안 함), 심쿵(심장 쿵). 외국인 친구가 K-드라마 로맨스를 볼 때 꼭 필요한 다섯 단어예요.
 
 ## <span class="num">1</span> 썸 (sseom): 썸 단계
 
@@ -53,3 +56,40 @@ words: ["sseom", "mildang", "mossol", "ikssip", "simkung"]
 이렇게 물어보세요: **"요즘 썸 타는 사람 있어?"** 당황하는 모습을 볼 수 있을 거예요. 😆
 
 **다음 글:** ‘라면 먹고 갈래’, 어장관리, ‘홍대보이’ 밈, 퀴즈까지 [2026 한국 연애 신조어](/ko/posts/korean-dating-slang-2026/)에서.
+
+## 연애 단어 12개 더
+
+| 한국어 | 영어로 |
+|---|---|
+| 고백 | confession of love |
+| 사귀다 | to date |
+| 남친 / 여친 | boyfriend / girlfriend |
+| 소개팅 | blind date set up by friends |
+| 커플템 | matching couple items |
+| 100일 | 100-day anniversary |
+| 자기야 | honey |
+| 연애 | dating, romance |
+| 이별 / 헤어지다 | break-up / to break up |
+| 환승연애 | jumping straight to a new partner |
+| 설레다 | to have butterflies |
+| 안읽씹 | ignoring without reading |
+
+👉 [고백 뜻](/ko/learn/gobaek/) · [자기야 뜻](/ko/learn/jagiya/) · [커플템 뜻](/ko/learn/keopeultem/) · [설레다 뜻](/ko/learn/seolleda/)
+
+## 한국 연애의 순서
+
+1. 소개팅이나 지인 소개
+2. 썸
+3. 고백 ("우리 사귈래?")
+4. 사귀기 시작 (1일부터 세기)
+5. 100일, 200일, 1주년
+
+커플이 사귄 날부터 날짜를 센다는 건 외국인 친구들이 정말 신기해해요. 👉 [한국어 사랑 단어와 기념일](/ko/posts/korean-love-words/)
+
+## 자주 묻는 질문
+
+**'썸 탄다'는 무슨 뜻이에요?**
+서로 좋아하는 게 보이지만 아직 사귀지는 않는 단계라는 뜻이에요.
+
+**소개팅은 흔해요?**
+네, 친구가 소개해 주는 소개팅은 한국에서 아주 흔한 만남 방식이에요.
