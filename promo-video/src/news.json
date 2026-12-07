@@ -6,27 +6,32 @@
       {
         "who": "ENHYPEN",
         "t": "1st music show win for [\"I Want You\"] on Music Bank",
-        "src": "Soompi"
+        "src": "Soompi",
+        "e": "🏆"
       },
       {
         "who": "MBC Music Festival",
         "t": "aespa's [Karina], SHINee's [Minho] & TWS's [Dohoon] will host",
-        "src": "Soompi"
+        "src": "Soompi",
+        "e": "🎙️"
       },
       {
         "who": "BLACKPINK's Lisa",
         "t": "Just dropped a [Christmas single]",
-        "src": "Yonhap"
+        "src": "Yonhap",
+        "e": "🎄"
       },
       {
         "who": "Girls' Generation-TTS",
         "t": "\"Twinkle\" MV hits [100 million] views",
-        "src": "Soompi"
+        "src": "Soompi",
+        "e": "📈"
       },
       {
         "who": "Billboard World Albums",
         "t": "BTS, Stray Kids, TXT, ATEEZ, ENHYPEN & more take the [top spots]",
-        "src": "Soompi"
+        "src": "Soompi",
+        "e": "💿"
       }
     ],
     "end": "K-pop news [updated every day]",
@@ -40,22 +45,26 @@
       {
         "who": "Billboard year-end 2026",
         "t": "BTS are [no.1] on the Top Duo/Group chart",
-        "src": "The Korea Times"
+        "src": "The Korea Times",
+        "e": "🥇"
       },
       {
         "who": "Spotify Wrapped 2026",
         "t": "BTS: the [5th] most-streamed artist in the world",
-        "src": "Yonhap"
+        "src": "Yonhap",
+        "e": "🎧"
       },
       {
         "who": "Apple Music Top Songs 2026",
         "t": "BTS's [\"SWIM\"] made the list, next to \"Golden\"",
-        "src": "The Korea Times"
+        "src": "The Korea Times",
+        "e": "🎵"
       },
       {
         "who": "Billboard World Albums",
         "t": "BTS among 10 K-pop acts at the [top of the chart]",
-        "src": "Soompi"
+        "src": "Soompi",
+        "e": "💿"
       }
     ],
     "end": "Every BTS update, [every day]",
@@ -69,22 +78,26 @@
       {
         "who": "9 December",
         "t": "[NMIXX] make their Japanese debut",
-        "src": "Korea JoongAng Daily"
+        "src": "Korea JoongAng Daily",
+        "e": "🇯🇵"
       },
       {
         "who": "9 December",
         "t": "Birthdays: SHINee's [Minho], ENHYPEN's [Ni-ki], ITZY's [Yuna]",
-        "src": "official profiles"
+        "src": "official profiles",
+        "e": "🎂"
       },
       {
         "who": "18 December · Seoul",
         "t": "[DAY6] special concert \"The Present\" on a 360° stage",
-        "src": "Sports Kyunghyang"
+        "src": "Sports Kyunghyang",
+        "e": "🎤"
       },
       {
         "who": "18 January 2027",
         "t": "[ZEROBASEONE] new album, world tour from Seoul in Feb",
-        "src": "Sports Kyunghyang"
+        "src": "Sports Kyunghyang",
+        "e": "💿"
       }
     ],
     "end": "Your K-pop calendar, [updated daily]",

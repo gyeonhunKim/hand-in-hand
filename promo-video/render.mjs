@@ -9,6 +9,6 @@ const out = path.resolve('../social/videos'); fs.mkdirSync(out, { recursive: tru
 for (const id of ids) {
   const composition = await selectComposition({ serveUrl, id, browserExecutable });
   const file = path.join(out, `${id}.mp4`);
-  await renderMedia({ composition, serveUrl, codec: 'h264', outputLocation: file, browserExecutable, concurrency: 4 });
+  await renderMedia({ composition, serveUrl, codec: 'h264', crf: 20, outputLocation: file, browserExecutable, concurrency: 4 });
   console.log('ok', file);
 }

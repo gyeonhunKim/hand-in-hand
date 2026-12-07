@@ -155,6 +155,7 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - 'What the subtitles missed' episode posts (need the owner's 3–5 scene notes per episode)
 
 ## Done
+- 12-07 P (owner: shorts quality + same music everywhere): new template promo-video/src/CardShort.jsx (shorts-v3.json: crisp photo/big-Hangul/emoji card over a blurred tinted copy, marker highlights, swipe + whoosh/pop/ding SFX, branded end card). NewsShort and Generations redesigned too. tools/bgm_styles.py: 7 music styles (dance, lofi, acoustic, synthwave, trap, pop, news), rotated so neighbours differ. The 19 scheduled videos were re-rendered as public/promo-videos/*-v3.mp4 and swapped in Metricool (16) and Buffer (10). Quick look: `node still.mjs <id>:<frames>`.
 - 12-07 P (owner request): new post seoul-clubbing-areas-guide en+ko (area vibes, nightlife words, age/ID/safety rules; no individual clubs named, because they open and close often).
 - 12-07 P (owner request): new post korea-top-50-tier-list en+ko (50 items in tiers S10/A15/B15/hidden 10, each linked to an existing post); added backlinks from bucket-list, places-foreigners-love, trip-planning-guide and top5-seoul.
 - 12-07 P: added a "nearby restaurants" section (address and hours, verified by search) to 7 posts en+ko: seochon, naksan, seongsu, ikseon, huinnyeoul, suwon, gangneung. The ja/id/hu/de/es versions need updating in the next translation batch.

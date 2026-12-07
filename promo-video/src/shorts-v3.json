@@ -1,0 +1,487 @@
+{
+ "w50-korean-flirting": [
+  {
+   "theme": "pink",
+   "emoji": "🍜 ➜ 🐱",
+   "t": "Koreans don't say ramen anymore. They say [cat]"
+  },
+  {
+   "n": 2001,
+   "big": "라면 먹고 갈래?",
+   "sub": "ra-myeon meok-go gal-lae?",
+   "t": "The classic line: “Want some [ramen] before you go?”"
+  },
+  {
+   "n": "Now",
+   "big": "고양이 보러 갈래?",
+   "sub": "go-yang-i bo-reo gal-lae?",
+   "t": "Now: “Want to come see my [cat]?”"
+  },
+  {
+   "emoji": "🙈",
+   "t": "Plot twist: [there is no cat]"
+  },
+  {
+   "emoji": "💌",
+   "t": "More dating slang + a [10-question quiz]",
+   "cta": "Quiz · link in bio",
+   "mascot": "sora"
+  }
+ ],
+ "w50-blackpink-places": [
+  {
+   "theme": "pink",
+   "img": "art-ai-concert-crowd",
+   "focus": [
+    0.35,
+    0.5
+   ],
+   "t": "BLINKs: save this before your [Korea] trip"
+  },
+  {
+   "n": 1,
+   "big": "YG",
+   "sub": "Hapjeong, Seoul · from outside",
+   "t": "The [YG building] in Hapjeong (from outside)"
+  },
+  {
+   "n": 2,
+   "emoji": "🏠💗",
+   "t": "[BLACKPINK House] filming spots"
+  },
+  {
+   "n": 3,
+   "emoji": "🏛️🖤",
+   "t": "The museum that celebrated [DEADLINE]"
+  },
+  {
+   "emoji": "📍",
+   "t": "Addresses + [what is still open]",
+   "cta": "BLINK guide · link in bio",
+   "mascot": "mina"
+  }
+ ],
+ "w50-golden-korean": [
+  {
+   "theme": "gold",
+   "emoji": "🎤✨",
+   "t": "What does the Korean line in [Golden] mean?"
+  },
+  {
+   "n": 1,
+   "big": "영원히",
+   "sub": "yeong-won-hi",
+   "t": "[영원히] = forever"
+  },
+  {
+   "n": 2,
+   "big": "깨질 수 없는",
+   "sub": "kkae-jil su eom-neun",
+   "t": "[깨질 수 없는] = that can’t be broken"
+  },
+  {
+   "n": 3,
+   "big": "영원히 깨질 수 없는",
+   "t": "Together: [that can never be broken]"
+  },
+  {
+   "emoji": "📖",
+   "t": "[10 more words] from the film + a quiz",
+   "cta": "Quiz · link in bio",
+   "mascot": "jun"
+  }
+ ],
+ "w50-christmas-seoul": [
+  {
+   "theme": "night",
+   "img": "kto-seoul-night-river",
+   "credit": "Photo: Korea Tourism Organization / 정규진 (KOGL Type 1)",
+   "t": "In Korea, Christmas is [not] a family day"
+  },
+  {
+   "n": 1,
+   "emoji": "💑",
+   "t": "It’s a [couples’] day: date night"
+  },
+  {
+   "n": 2,
+   "emoji": "🎂",
+   "t": "[Christmas cake] from the bakery"
+  },
+  {
+   "n": 3,
+   "img": "px-seoul-namsan-bridge-night",
+   "credit": "Photo: Hyeok Jang / Pexels",
+   "t": "[City lights] and night walks"
+  },
+  {
+   "emoji": "🎄",
+   "t": "Seoul Christmas spots + [dates]",
+   "cta": "Full guide · link in bio",
+   "mascot": "mina"
+  }
+ ],
+ "w51-bots-or-me": [
+  {
+   "theme": "teal",
+   "big": "7",
+   "sub": "languages",
+   "t": "I built my website in [7 languages]"
+  },
+  {
+   "emoji": "📈",
+   "t": "Kept checking [Google Search Console]"
+  },
+  {
+   "emoji": "🎉",
+   "t": "Got excited every time the [visitor count] went up"
+  },
+  {
+   "emoji": "🤖",
+   "t": "Then I realized most visitors were [bots]... or [me]"
+  },
+  {
+   "emoji": "🤖🇰🇷",
+   "t": "Apparently even the bots are [interested in Korea]",
+   "cta": "Follow the journey · kchingu.net",
+   "mascot": "jun"
+  }
+ ],
+ "w51-devlog-day7": [
+  {
+   "theme": "teal",
+   "img": "kc-budapest-castle-river-night",
+   "t": "Day 7 of building a Korea travel site [alone] in Budapest"
+  },
+  {
+   "big": "$100",
+   "sub": "spent so far",
+   "t": "Server, domain, 2 AI accounts, API: about [$100]"
+  },
+  {
+   "big": "$0",
+   "sub": "earned so far",
+   "t": "Revenue so far: [$0]"
+  },
+  {
+   "emoji": "🛠️",
+   "t": "Building it was the [easy] part"
+  },
+  {
+   "emoji": "🔍",
+   "t": "Getting people to [find it] is way harder",
+   "cta": "Follow the journey · kchingu.net",
+   "mascot": "jun"
+  }
+ ],
+ "w51-seoul-first-trip": [
+  {
+   "theme": "blue",
+   "img": "px-seoul-namsan-bridge-night",
+   "credit": "Photo: Hyeok Jang / Pexels",
+   "t": "5 Seoul spots for your [first trip]"
+  },
+  {
+   "n": 1,
+   "img": "us-namsan-tower-cable-night",
+   "credit": "Photo: Harry Angara / Unsplash",
+   "t": "[N Seoul Tower]: ride the cable car up at night"
+  },
+  {
+   "n": 2,
+   "img": "px-bukchon-alley",
+   "credit": "Photo: Jakob Jin / Pexels",
+   "t": "[Bukchon]: hanok alleys. Keep it quiet, people live here"
+  },
+  {
+   "n": 3,
+   "img": "kto-hongdae",
+   "credit": "Photo: Korea Tourism Organization / 라이브스튜디오 김학리 (KOGL Type 1)",
+   "t": "[Hongdae]: buskers, shops and late nights"
+  },
+  {
+   "n": 4,
+   "img": "px-tteokbokki",
+   "credit": "Photo: Anya Dunes / Pexels",
+   "t": "[Tteokbokki] from a street stall"
+  },
+  {
+   "n": 5,
+   "img": "px-han-river-sunset",
+   "credit": "Photo: vignesh srivatsav / Pexels",
+   "t": "[Han River]: sunset picnics and night views"
+  },
+  {
+   "emoji": "🇰🇷",
+   "t": "Your [first Seoul trip], sorted",
+   "cta": "Seoul guide · link in bio",
+   "mascot": "sora"
+  }
+ ],
+ "w51-isaac-toast": [
+  {
+   "theme": "food",
+   "img": "kto-gwangjang-market",
+   "credit": "Photo: Korea Tourism Organization / IR 스튜디오 (KOGL Type 1)",
+   "t": "A video of someone [making toast] got 10M views in Korea"
+  },
+  {
+   "emoji": "🍞",
+   "t": "No idol. No drama. Just a part-timer at [Isaac Toast]"
+  },
+  {
+   "big": "일머리",
+   "sub": "il-meo-ri",
+   "t": "= knowing the [next step] before anyone asks"
+  },
+  {
+   "emoji": "🏆",
+   "t": "Then the company gave the worker [₩5 million] and an award"
+  },
+  {
+   "emoji": "🥪",
+   "t": "Order like a local: [햄치즈 하나 주세요]",
+   "cta": "Full story · link in bio",
+   "mascot": "minho"
+  }
+ ],
+ "w51-concert-korean": [
+  {
+   "theme": "pink",
+   "img": "art-ai-concert-crowd",
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "t": "Korean you’ll hear at a [K-pop concert]"
+  },
+  {
+   "n": 1,
+   "big": "소리 질러!",
+   "sub": "so-ri jil-leo!",
+   "t": "= Make some [noise]!"
+  },
+  {
+   "n": 2,
+   "big": "같이 불러 주세요",
+   "sub": "ga-chi bul-leo ju-se-yo",
+   "t": "= Sing with us, [please]"
+  },
+  {
+   "n": 3,
+   "big": "보고 싶었어요",
+   "sub": "bo-go si-peo-sseo-yo",
+   "t": "= I [missed] you"
+  },
+  {
+   "n": 4,
+   "big": "앵콜! 앵콜!",
+   "sub": "aeng-kol!",
+   "t": "Fans shout back: [Encore!]"
+  },
+  {
+   "emoji": "📄",
+   "t": "Get the free [concert cheat sheet]",
+   "cta": "Free PDF · kchingu.net/free",
+   "mascot": "mina"
+  }
+ ],
+ "w51-seoul-winter": [
+  {
+   "theme": "blue",
+   "img": "kto-changdeokgung-snow",
+   "credit": "Photo: Korea Tourism Organization / 이재형 (KOGL Type 1)",
+   "t": "Seoul in winter: [−10°C] at night"
+  },
+  {
+   "n": 1,
+   "big": "롱패딩",
+   "sub": "long padded coat",
+   "t": "Pack a [long padded coat]"
+  },
+  {
+   "n": 2,
+   "emoji": "🧣",
+   "t": "Thin layers: inside is [very warm]"
+  },
+  {
+   "n": 3,
+   "big": "핫팩",
+   "sub": "hot packs",
+   "t": "Buy [hot packs] at any convenience store"
+  },
+  {
+   "n": 4,
+   "img": "kto-hotteok",
+   "credit": "Photo: Korea Tourism Organization / 전형준 (KOGL Type 1)",
+   "t": "Eat [붕어빵] and [호떡] from street stalls"
+  },
+  {
+   "emoji": "❄️",
+   "t": "Free [Seoul winter checklist]",
+   "cta": "Free PDF · kchingu.net/free",
+   "mascot": "sora"
+  }
+ ],
+ "w51-wonyoung": [
+  {
+   "theme": "pink",
+   "img": "art-ai-concert-crowd",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "t": "Who is [Jang Wonyoung]? IVE’s centre in 15 seconds"
+  },
+  {
+   "n": 2018,
+   "big": "1st",
+   "sub": "Produce 48 · age 14",
+   "t": "[1st place] on Produce 48 at 14, then IZ*ONE"
+  },
+  {
+   "n": 2021,
+   "big": "ELEVEN",
+   "sub": "IVE’s debut song",
+   "t": "IVE debuts with [ELEVEN]"
+  },
+  {
+   "n": 2026,
+   "big": "BANG BANG",
+   "sub": "Song of the Year · MMA",
+   "t": "She co-wrote [BANG BANG]: Song of the Year at the MMAs"
+  },
+  {
+   "emoji": "🎂",
+   "t": "Birthday: [31 August]. Say [원영아 생일 축하해!]",
+   "cta": "Full profile · link in bio",
+   "mascot": "jun"
+  }
+ ],
+ "w51-korean-name": [
+  {
+   "theme": "gold",
+   "emoji": "✍️",
+   "t": "What’s [your name] in Korean?"
+  },
+  {
+   "big": "대니얼",
+   "sub": "Daniel",
+   "t": "[Daniel] → dae-ni-eol"
+  },
+  {
+   "big": "소피아",
+   "sub": "Sophia",
+   "t": "[Sophia] → so-pi-a"
+  },
+  {
+   "big": "올리비아",
+   "sub": "Olivia",
+   "t": "[Olivia] → ol-li-bi-a"
+  },
+  {
+   "emoji": "🔊",
+   "t": "Type yours and [hear it] in Korean",
+   "cta": "Free tool · kchingu.net/korean-name",
+   "mascot": "sora"
+  }
+ ],
+ "w52-jang-ka-seol": [
+  {
+   "theme": "pink",
+   "big": "장카설",
+   "t": "What does [장카설] mean in K-pop?"
+  },
+  {
+   "emoji": "💬",
+   "t": "A [fan-made] word: the first syllables of 3 names"
+  },
+  {
+   "big": "장",
+   "sub": "Jang Won-young · IVE",
+   "t": "[Jang] Won-young (IVE)"
+  },
+  {
+   "big": "카",
+   "sub": "Karina · aespa",
+   "t": "[Karina] (aespa)"
+  },
+  {
+   "big": "설",
+   "sub": "Sullyoon · NMIXX",
+   "t": "[Sullyoon] (NMIXX)"
+  },
+  {
+   "emoji": "✂️",
+   "t": "Koreans [shorten everything]. Where it came from:",
+   "cta": "Full story · link in bio",
+   "mascot": "mina"
+  }
+ ],
+ "w52-bang-chan": [
+  {
+   "theme": "night",
+   "img": "art-ai-concert-crowd",
+   "focus": [
+    0.7,
+    0.5
+   ],
+   "t": "Who is [Bang Chan]? Stray Kids’ leader in 15 seconds"
+  },
+  {
+   "n": 2010,
+   "big": "Sydney",
+   "sub": "JYP audition",
+   "t": "Passed a JYP audition in [Sydney]"
+  },
+  {
+   "big": "7 years",
+   "sub": "as a trainee",
+   "t": "About [seven years] as a trainee"
+  },
+  {
+   "n": 2018,
+   "big": "District 9",
+   "sub": "debut as leader",
+   "t": "Debut as leader with [District 9]"
+  },
+  {
+   "big": "3RACHA",
+   "sub": "with Changbin & Han",
+   "t": "Writes and produces with [Changbin] and [Han]"
+  },
+  {
+   "emoji": "🐺",
+   "t": "Birthday: [3 October]. Fandom: [STAY]",
+   "cta": "Full profile · link in bio",
+   "mascot": "jun"
+  }
+ ],
+ "w52-tangsuyuk": [
+  {
+   "theme": "food",
+   "big": "부먹 vs 찍먹",
+   "t": "Korea’s biggest food fight: [부먹] or [찍먹]?"
+  },
+  {
+   "big": "부먹",
+   "sub": "bu-meok · pour",
+   "t": "[Pour] the sauce: soft and full of flavour"
+  },
+  {
+   "big": "찍먹",
+   "sub": "jjik-meok · dip",
+   "t": "[Dip] each piece: crispy forever"
+  },
+  {
+   "emoji": "🙅",
+   "t": "The rule: [never pour] without asking"
+  },
+  {
+   "emoji": "🥢",
+   "t": "Ask first: [부먹? 찍먹?] Which team are you?",
+   "cta": "Vote · link in bio",
+   "mascot": "minho"
+  }
+ ]
+}

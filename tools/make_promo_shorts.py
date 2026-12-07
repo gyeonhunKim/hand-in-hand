@@ -101,6 +101,11 @@ def chrome(im, k, n, p):
 
 SR = 44100
 def bgm(path, seconds, seed):
+    """Own music in one of several styles (tools/bgm_styles.py), picked from the seed."""
+    import bgm_styles
+    return bgm_styles.make(path, seconds, bgm_styles.STYLES[seed % len(bgm_styles.STYLES)], seed)
+
+def bgm_old(path, seconds, seed):
     """Light pop loop made from scratch (pad + arpeggio + bass + soft beat), so no one else owns it."""
     rng = np.random.default_rng(seed)
     bpm = [100, 108, 116, 124][seed % 4]; beat = 60 / bpm; root = 48 + [0, 2, 5, 7, 9][seed % 5]

@@ -1,5 +1,5 @@
 // 19 s vertical short: hook (3 s) → 5 generations (2.6 s each) → answer + CTA (3 s). Text only, own music.
-import { AbsoluteFill, Sequence, Audio, staticFile, useCurrentFrame, useVideoConfig, spring, interpolate } from 'remotion';
+import { AbsoluteFill, Sequence, Audio, Img, staticFile, useCurrentFrame, useVideoConfig, spring, interpolate } from 'remotion';
 import GEN from './gen.json';
 
 const font = `@font-face{font-family:P;src:url('${staticFile('Pretendard-Bold.ttf')}');font-weight:700}
@@ -47,6 +47,7 @@ const Gen = ({ g, L }) => {
           </span>
         ))}
       </div>
+      <div style={{ position: 'absolute', right: 40, bottom: 60, fontSize: 620, fontWeight: 900, lineHeight: 1, color: 'transparent', WebkitTextStroke: `6px ${g.c}`, opacity: 0.35 * pop(f, fps, 4), transform: `translateY(${(1 - pop(f, fps, 4)) * 200}px)` }}>{g[L][0].match(/\d/)?.[0]}</div>
       <Logo />
     </AbsoluteFill>
   );
@@ -59,6 +60,7 @@ const End = ({ L }) => {
       <div style={{ fontSize: 110, fontWeight: 900, lineHeight: 1.1, transform: `scale(${pop(f, fps)})`, transformOrigin: 'left' }}>{t.end}</div>
       <div style={{ fontSize: 64, fontWeight: 900, marginTop: 70, opacity: pop(f, fps, 10) }}>{t.end2}</div>
       <div style={{ marginTop: 120, background: '#fff', color: '#1c1a1f', borderRadius: 30, padding: '36px 44px', fontSize: 52, fontWeight: 900, opacity: pop(f, fps, 20) }}>{t.cta}</div>
+      <Img src={staticFile('stickers/mascot/mina.webp')} style={{ position: 'absolute', right: 70, bottom: 40, height: 460, transform: `translateY(${(1 - pop(f, fps, 12)) * 400}px)` }} />
       <Logo light />
     </AbsoluteFill>
   );
@@ -67,9 +69,9 @@ const End = ({ L }) => {
 export const Generations = ({ L }) => (
   <AbsoluteFill style={{ fontFamily: 'P, sans-serif' }}>
     <style>{font}</style>
-    <Audio src={staticFile('bgm-generations.wav')} volume={0.8} />
-    <Sequence durationInFrames={90}><Hook L={L} /></Sequence>
-    {GEN.map((g, i) => <Sequence key={i} from={90 + i * 78} durationInFrames={78}><Gen g={g} L={L} /></Sequence>)}
-    <Sequence from={480} durationInFrames={90}><End L={L} /></Sequence>
+    <Audio src={staticFile('bgm-generations.wav')} volume={0.55} />
+    <Sequence durationInFrames={90}><Audio src={staticFile('sfx/pop.wav')} volume={0.5} /><Hook L={L} /></Sequence>
+    {GEN.map((g, i) => <Sequence key={i} from={90 + i * 78} durationInFrames={78}><Audio src={staticFile('sfx/whoosh.wav')} volume={0.3} /><Gen g={g} L={L} /></Sequence>)}
+    <Sequence from={480} durationInFrames={90}><Audio src={staticFile('sfx/ding.wav')} volume={0.3} /><End L={L} /></Sequence>
   </AbsoluteFill>
 );
