@@ -3,6 +3,7 @@ title: "베이비몬스터(BABYMONSTER)는 누구? 멤버, 팬덤 몬스티즈, 
 description: "YG 걸그룹 베이비몬스터 입문 가이드. 한국·일본·태국 출신 멤버 7명, 팬덤명 몬스티즈(MONSTIEZ), 처음 들을 노래(SHEESH, DRIP, 춤), 2026~27 CHOOM 월드투어까지."
 category: idols
 sticker: cat/party
+updatedDate: 2026-12-07T15:20:00Z
 pubDate: 2026-12-04T07:55:00Z
 image: /photos/cc-grp-babymonster.webp
 sources:
@@ -55,6 +56,18 @@ sources:
 4. 그다음: [응원법과 콘서트 매너](/ko/posts/kpop-concert-etiquette-fanchant/)
 
 <div class="yt" data-img="/photos/cc-grp-babymonster.webp" data-id="x3eqqoZPV_E" data-artist="BABYMONSTER" data-song="CHOOM · Official MV" data-hue="330"></div>
+
+## 자주 묻는 질문
+
+**멤버는 몇 명?** 7명: 루카, 파리타, 아사, 아현, 라미, 로라, 치키타.
+
+**막내는?** 치키타.
+
+**CHOOM 뜻은?** 그냥 "춤"이에요.
+
+**팬덤 이름은?** 몬스티즈(MONSTIEZ).
+
+**유럽 공연은?** YG가 유럽·아메리카 일정은 추후 발표한다고 했어요. 확정되면 [2027 유럽 K-팝 콘서트](/ko/posts/kpop-concerts-europe-2027/)에 넣을게요.
 
 ## 몬스티즈라면 투표하기 🗳️
 

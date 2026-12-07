@@ -3,6 +3,7 @@ title: "Who Are BABYMONSTER? Members, Fandom MONSTIEZ, Hits & the CHOOM World To
 description: "BABYMONSTER explained by a Korean: YG's 7 members from Korea, Japan and Thailand, the fandom name MONSTIEZ, songs to start with (SHEESH, DRIP, CHOOM) and the 2026–27 CHOOM world tour."
 category: idols
 sticker: cat/party
+updatedDate: 2026-12-07T15:20:00Z
 pubDate: 2026-12-04T07:55:00Z
 image: /photos/cc-grp-babymonster.webp
 sources:
@@ -55,6 +56,18 @@ YG's first new girl group since BLACKPINK, seven members from three countries, a
 4. Then: [how to buy K-pop concert tickets in Korea](/posts/how-to-buy-kpop-concert-tickets-korea/) · [fanchants](/posts/kpop-concert-etiquette-fanchant/).
 
 <div class="yt" data-img="/photos/cc-grp-babymonster.webp" data-id="x3eqqoZPV_E" data-artist="BABYMONSTER" data-song="CHOOM · Official MV" data-hue="330"></div>
+
+## FAQ
+
+**How do you say BABYMONSTER in Korean?** 베이비몬스터 (*beibimonseuteo*).
+
+**How many members are there?** Seven: Ruka, Pharita, Asa, Ahyeon, Rami, Rora and Chiquita.
+
+**Who is the youngest?** Chiquita, the maknae.
+
+**What does CHOOM mean?** 춤 (*chum*) is simply "dance" in Korean.
+
+**Is BABYMONSTER coming to Europe?** YG said Europe and the Americas would be announced later. We add dates to [K-pop concerts in Europe 2027](/posts/kpop-concerts-europe-2027/) when they're official.
 
 ## Are you a MONSTIEZ? Vote for them 🗳️
 

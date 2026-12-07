@@ -4,12 +4,14 @@ description: "스트레이 키즈 현진 입문 가이드: 프로필, 생일(3�
 category: idols
 sticker: cat/party
 image: /photos/cc-star-hyunjin.webp
+updatedDate: 2026-12-07T15:20:00Z
 pubDate: 2026-12-05T15:00:00Z
 words: ["choeae", "saranghae", "hwaiting"]
 sources:
   - { title: "Wikipedia: Hyunjin", url: "https://en.wikipedia.org/wiki/Hyunjin" }
   - { title: "Sportskeeda: Hyunjin drops self-written single 'Long for you' on SKZ-RECORD", url: "https://sportskeeda.com/pop-culture/news-stray-kids-hyunjin-drops-emotional-digital-single-long-you-part-skz-record-series-youtube" }
   - { title: "Korea Times: After BTS and SEVENTEEN, how will Stray Kids navigate military hiatus?", url: "https://www.koreatimes.co.kr/entertainment/k-pop/20261113/after-bts-and-seventeen-how-will-stray-kids-navigate-military-hiatus" }
+  - { title: "GMA: Lee Know of Stray Kids to begin military service in 2027", url: "https://www.gmanetwork.com/entertainment/showbiznews/lee-know-of-stray-kids-to-begin-mandatory-military-service-in-2027/140885" }
 ---
 
 **현진**(황현진)은 스트레이 키즈의 메인 댄서예요. 긴 머리를 넘기는 동작, 풍부한 표정, 팬들이 "예술"이라고 부르는 무대 장악력이 특징이에요. 무대 밖에서는 그림을 그리고 자작곡도 써요. ✨
@@ -39,6 +41,30 @@ sources:
 ## 스키즈 입문곡
 
 **「신메뉴」**, **「소리꾼」**, **「MANIAC」**, **「특 (S-Class)」**, **「락 (樂)」**, **「Chk Chk Boom」**. 무대 영상을 보면 현진이 왜 비주얼 댄서인지 알 수 있어요. 2026년 말부터 멤버들이 차례로 입대해요: [지금 군 복무 중인 아이돌](/ko/posts/kpop-idols-military-service-now/)
+
+## 현진 연표
+
+| 시기 | 내용 |
+|---|---|
+| 2017년 | 엠넷 서바이벌 〈스트레이 키즈〉 출연, 그룹 결성 |
+| 2018년 3월 25일 | 『I Am NOT』으로 정식 데뷔 |
+| 2020년 | 「神메뉴」 |
+| 2021년 | 「소리꾼」 |
+| 2022년 | 「MANIAC」, 『ODDINARY』로 빌보드 200 첫 1위 |
+| 2024년 | 「Chk Chk Boom」 |
+| SKZ-RECORD | 자작 솔로곡, 「Long for you」 등 |
+
+## 자주 묻는 질문
+
+**현진 본명은?** 황현진. 해외 팬들이 "Hwang Hyunjin"으로 많이 검색해요.
+
+**생일은?** 2000년 3월 20일.
+
+**포지션은?** 메인 댄서, 보컬, 랩.
+
+**그림 그리는 거 맞아요?** 네. 그림이 대표 취미이고 팬들에게 작품을 자주 보여 줘요.
+
+**현진 군대는?** 2026년 12월 기준 JYP가 발표한 입대 일정은 없어요. 스키즈 첫 입대 멤버는 리노로, 2027년 1분기예요(JYP, GMA 보도). 최신 목록: [군 복무 중인 아이돌](/ko/posts/kpop-idols-military-service-now/).
 
 ## 생일: 3월 20일
 
