@@ -308,10 +308,10 @@
   ],
   "region_en": "Itaewon, Seoul",
   "region_ko": "서울 이태원",
-  "time_en": "An evening in Itaewon",
-  "time_ko": "이태원에서 저녁 한나절",
-  "get_en": "Subway Line 6 to Noksapyeong Station (exit 3) or Itaewon Station.",
-  "get_ko": "지하철 6호선 녹사평역 3번 출구나 이태원역.",
+  "time_en": "3–4 hours, late afternoon to evening",
+  "time_ko": "3~4시간, 늦은 오후부터 저녁",
+  "get_en": "Subway Line 6 to Noksapyeong Station (exits 1–3), about 20 minutes from Myeongdong.",
+  "get_ko": "지하철 6호선 녹사평역 1~3번 출구, 명동에서 약 20분.",
   "intro_en": "Park Seo-joon’s revenge story put a pedestrian bridge with a Namsan view on every K-drama fan’s list.",
   "intro_ko": "박서준의 복수극 덕분에 남산이 보이는 육교가 모든 드라마 팬의 리스트에 올랐어요.",
   "spots": [
@@ -334,8 +334,41 @@
     "addr": "Around Noksapyeong-daero 40-gil, Itaewon-dong (이태원동 녹사평대로40길 일대)",
     "scene_en": "The first DanBam, the small pub where the story starts.",
     "scene_ko": "이야기가 시작되는 첫 단밤 포차.",
-    "tip_en": "Businesses here change often: check the current shop on Naver Map before you go.",
-    "tip_ko": "가게가 자주 바뀌니 네이버 지도로 현재 상호를 확인하고 가세요."
+    "tip_en": "It is an ordinary building now: snap the street and walk on.",
+    "tip_ko": "지금은 평범한 건물이에요. 골목 사진만 찍고 다음으로."
+   },
+   {
+    "en": "Haebangchon & Sinheung Market",
+    "ko": "해방촌 신흥시장",
+    "area_en": "Yongsan-gu, Seoul",
+    "area_ko": "서울 용산구",
+    "addr": "Haebangchon, Yongsan-2ga-dong, above Noksapyeong Station exit 2 (용산2가동 해방촌)",
+    "scene_en": "The hillside neighbourhood and old market alleys seen in the drama.",
+    "scene_ko": "드라마에 나온 언덕 동네와 오래된 시장 골목.",
+    "tip_en": "About 15 minutes uphill from the bridge; small cafés and bars inside the covered market.",
+    "tip_ko": "육교에서 오르막으로 15분. 지붕 덮인 시장 안에 작은 카페와 바가 있어요."
+   },
+   {
+    "en": "The second DanBam (rooftop bar Oriole)",
+    "ko": "두 번째 단밤 (루프톱 바 오리올)",
+    "area_en": "Haebangchon, Seoul",
+    "area_ko": "서울 해방촌",
+    "addr": "Around 43 Sinheung-ro 20-gil, Yongsan-gu (신흥로20길 43 부근)",
+    "scene_en": "DanBam's bigger second home with a rooftop and the Namsan view, from around episode 8.",
+    "scene_ko": "8화 무렵부터 나오는, 옥상과 남산 뷰가 있는 두 번째 단밤.",
+    "tip_en": "End the walk here with a drink; check opening hours and the current name on Naver Map.",
+    "tip_ko": "산책 마무리로 한잔. 영업시간과 현재 상호는 네이버 지도로 확인하세요."
+   },
+   {
+    "en": "G Guest House",
+    "ko": "G 게스트하우스",
+    "area_en": "Itaewon, Seoul",
+    "area_ko": "서울 이태원",
+    "addr": "14-38 Bogwang-ro 60-gil, Yongsan-gu (용산구 보광로60길 14-38)",
+    "scene_en": "Used for a scene with Jo Yi-seo.",
+    "scene_ko": "조이서가 나오는 장면을 찍은 곳.",
+    "tip_en": "A working guesthouse: some fans stay a night; otherwise look from outside.",
+    "tip_ko": "운영 중인 게스트하우스예요. 묵지 않으면 밖에서만 봐 주세요."
    }
   ],
   "also_en": "",
