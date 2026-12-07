@@ -107,6 +107,8 @@ sources:
 
 **다른 촬영지랑 묶을 수 있어요?** 네, 바로 위가 남산과 N서울타워예요. 서울 가이드에 2일 코스가 있어요.
 
+👉 걷고 나서 배고프면: [이태원 맛집 + 하루 동선](/ko/posts/itaewon-where-to-eat-route/)
+
 ## 더 많은 드라마 여행
 
 - [서울 K-드라마 촬영지 (2일 코스 + 숙소)](/ko/posts/seoul-kdrama-filming-locations/)

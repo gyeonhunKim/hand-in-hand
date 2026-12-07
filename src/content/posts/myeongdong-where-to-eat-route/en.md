@@ -89,7 +89,7 @@ The BBQ dinner of the trip: pork and beef grilled over **real charcoal** at your
 
 **Is Myeongdong street food worth it?** For snacks and fun, yes; it's pricier than markets. For a full meal, sit down at one of the places above.
 
-**Where else should I eat in Seoul?** Staying in Hongdae? [Hongdae: where to eat + route](/posts/hongdae-where-to-eat-route/) · [Seongsu: where to eat + route](/posts/seongsu-where-to-eat-route/) · [Seoul restaurants foreigners love](/posts/seoul-restaurants-foreigners-love/) · [Korean fried chicken guide](/posts/korean-fried-chicken-chimaek-guide/) · [Mangwon Market vs Myeongdong](/posts/korean-pick-mangwon-market-vs-myeongdong/)
+**Where else should I eat in Seoul?** Staying in Hongdae? [Hongdae: where to eat + route](/posts/hongdae-where-to-eat-route/) · [Seongsu: where to eat + route](/posts/seongsu-where-to-eat-route/) · [Itaewon: where to eat + route](/posts/itaewon-where-to-eat-route/) · [Seoul restaurants foreigners love](/posts/seoul-restaurants-foreigners-love/) · [Korean fried chicken guide](/posts/korean-fried-chicken-chimaek-guide/) · [Mangwon Market vs Myeongdong](/posts/korean-pick-mangwon-market-vs-myeongdong/)
 
 More: [Where to stay in Seoul](/posts/where-to-stay-in-seoul/) · [How Koreans find good restaurants](/posts/how-koreans-find-good-restaurants/)
 

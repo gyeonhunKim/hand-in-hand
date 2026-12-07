@@ -107,6 +107,8 @@ Park Sae-ro-yi (Park Seo-joon) opens a small pub called **DanBam** (단밤, "swe
 
 **Can I combine it with other drama spots?** Yes: Namsan and N Seoul Tower are right above, and our Seoul guide has a 2-day route.
 
+👉 Hungry after the walk? [Itaewon: where to eat + a 1-day route](/posts/itaewon-where-to-eat-route/)
+
 ## More K-drama trips
 
 - [K-drama filming locations in Seoul (2-day route + where to stay)](/posts/seoul-kdrama-filming-locations/)

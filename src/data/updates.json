@@ -1,6 +1,7 @@
 {
  "_note": "Reader-facing site updates (newest first). Shown in the footer (latest one) and on /updates/. en + ko required; other languages optional (fall back to en). link = path without language prefix.",
  "items": [
+  {"date": "2026-12-07", "link": "posts/itaewon-where-to-eat-route/", "en": "Itaewon: where to eat + a 1-day Itaewon Class route (Maple Tree House BBQ, Vatos kimchi fries, Noksapyeong bridge, Haebangchon, the DanBam rooftop at sunset)", "ko": "이태원 맛집 + 이태원 클라쓰 하루 동선(메이플트리하우스, 바토스 김치 프라이, 녹사평 육교, 해방촌, 단밤 루프탑 노을)"},
   {"date": "2026-12-07", "link": "posts/seongsu-where-to-eat-route/", "en": "Seongsu: where to eat + a 1-day route (24-hour gamjatang, the pork-galbi alley, Café Onion, Seoul Forest, KWANGYA). Myeongdong now has a Must-go charcoal BBQ pick too (4.9)", "ko": "성수 맛집 + 하루 동선(24시간 감자탕, 돼지갈비 골목, 어니언, 서울숲, 광야). 명동 편에는 강력추천 숯불구이(4.9) 추가"},
   {"date": "2026-12-07", "link": "learn/", "en": "Learn Korean by level: every lesson now has a Beginner / Intermediate / Advanced badge, and the Korean page has level filters (plus Culture)", "ko": "레벨별 한국어 공부: 모든 한국어 글에 초급·중급·고급 표시를 달고, 한국어 페이지에서 레벨별(그리고 문화)로 골라 볼 수 있어요"},
   {"date": "2026-12-07", "link": "posts/korean-owner-food-picks/", "en": "New: 11 Korean foods a Korean says you must eat (kimchi jjigae, yangnyeom chicken, old-school donkatsu, tuna kimbap, Yupdduk…), each with a spice level", "ko": "새 글: 한국인 운영자가 고른 꼭 먹어야 할 음식 11가지(김치찌개, 양념치킨, 경양식 돈까스, 참치김밥, 엽떡 등). 맵기 표시까지"},
