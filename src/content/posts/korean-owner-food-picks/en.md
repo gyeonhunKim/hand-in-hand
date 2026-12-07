@@ -53,7 +53,7 @@ A big crispy **green-onion pancake**. **Haemul-pajeon** has seafood. On rainy da
 
 ## 9. Kimchi-jeon (김치전) · 🌶️
 
-Same idea with chopped kimchi: tangy, crispy edges. Sometimes there's meat in it too..
+Same idea with chopped kimchi: tangy, crispy edges. Sometimes there's meat in it too.
 
 ## 10. Yupdduk (엽기떡볶이) · 🌶️🌶️🌶️
 
