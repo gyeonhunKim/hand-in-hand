@@ -103,6 +103,7 @@ Whoever picks up lane A next: start here.
 - **P (promo / social, owner 2026-12-07 corrected):** Metricool (brand Kchingu, blogId 8587258): IG + FB + TikTok + YouTube Shorts + Pinterest; daily scheduled check keeps 3 days covered. Carousels/shorts link to published posts only.
 
 ## In progress
+- Owner 12-07: A is the **content** account (new posts + strengthening existing ones), not maintenance.
 - A 12-07: Search Console head terms (wonyoung, hwang hyunjin, seungkwan, babymonster…) get impressions but 0 clicks. Added timeline+FAQ to hyunjin, seungkwan; FAQ to babymonster. Next: long-tail titles once owner sends 28-day positions.
 - A 12-07: who-are-itzy en+ko expanded (birthdays, timeline, songs guide, FAQ, Yuna photo, solo debuts). ja/id/de/es/hu now stale: refresh in the 3rd-week translation batch.
 - A, 2026-12-07: snow-day-trips-from-seoul (en+ko, live) DONE; kpop-year-end-award-shows-2026 updated (AAA day 2, KBS 18 Dec, MBC 31 Dec; live). TODO: Taebaek snow festival + Pyeongchang trout 2027 dates when official; KBS/MBC/SBS line-ups.
