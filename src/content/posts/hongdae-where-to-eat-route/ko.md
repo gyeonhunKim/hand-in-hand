@@ -74,6 +74,6 @@ sources:
 
 **안 매운 것도 있어요?** 옥동식 돼지곰탕, 교촌 간장·허니.
 
-**다른 동네는?** [명동 맛집 + 동선](/ko/posts/myeongdong-where-to-eat-route/) · [치킨·치맥 가이드](/ko/posts/korean-fried-chicken-chimaek-guide/)
+**다른 동네는?** [명동 맛집 + 동선](/ko/posts/myeongdong-where-to-eat-route/) · [성수 맛집 + 동선](/ko/posts/seongsu-where-to-eat-route/) · [치킨·치맥 가이드](/ko/posts/korean-fried-chicken-chimaek-guide/)
 
 *평점: 트립어드바이저·트립닷컴 여행자 평점, 2026년 12월 확인. 방문 전 영업시간을 꼭 확인하세요.*

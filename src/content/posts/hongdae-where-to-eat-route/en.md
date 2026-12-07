@@ -74,6 +74,6 @@ A local market one stop from Hapjeong: **dakgangjeong** (sweet crispy chicken), 
 
 **Is there anything not spicy?** Okdongsik's pork soup, and Kyochon's soy garlic or honey chicken.
 
-**Where else?** Staying across town? [Myeongdong: where to eat + route](/posts/myeongdong-where-to-eat-route/) · [Korean fried chicken guide](/posts/korean-fried-chicken-chimaek-guide/)
+**Where else?** Staying across town? [Myeongdong: where to eat + route](/posts/myeongdong-where-to-eat-route/) · [Seongsu: where to eat + route](/posts/seongsu-where-to-eat-route/) · [Korean fried chicken guide](/posts/korean-fried-chicken-chimaek-guide/)
 
 *Ratings: Tripadvisor and Trip.com traveller ratings checked December 2026. Always check opening hours before you go.*

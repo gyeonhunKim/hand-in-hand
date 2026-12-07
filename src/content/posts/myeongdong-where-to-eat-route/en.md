@@ -4,6 +4,7 @@ description: "No endless lists: a Korean picks one place per craving near Myeong
 category: travel
 sticker: tower
 thumb: "Myeongdong · eat here"
+updatedDate: 2026-12-07T19:30:00Z
 pubDate: 2026-12-07T16:50:00Z
 image: /photos/kto-chicken.webp
 sources:
@@ -13,6 +14,8 @@ sources:
   - { title: "Visit Seoul (official): Namdaemun Galchi-jorim Alley", url: "https://english.visitseoul.net/shopping/NamdaemunGalchijorimAlley/ENP041949" }
   - { title: "Tripadvisor: Hadongkwan", url: "https://www.tripadvisor.com/Restaurant_Review-g294197-d2219129-Reviews-Hadongkwan-Seoul.html" }
   - { title: "Hani Seoul: Myeongdong restaurants chosen by Koreans (KakaoMap scores)", url: "https://www.haniseoul.com/travels/korea/myeongdong-restaurants-guide" }
+  - { title: "Tripadvisor: Korean restaurants in Seongsu-dong list (Daol Charcoal Grill, Myeongdong branch)", url: "https://www.tripadvisor.com/Restaurants-g294197-c10661-zfn15566266-Seoul.html" }
+  - { title: "Wanderlog: Daol Charcoal Grill (Myeongdong)", url: "https://wanderlog.com/place/details/8292934/다올-숯불구이" }
 ---
 Staying in Myeongdong and tired of "50 best restaurants" lists? Here's the opposite: **one place per craving**, with a rating so you know what you're walking into, and a route so you're never zig-zagging. 🍜🍗
 
@@ -42,6 +45,11 @@ Forget fried for once: this Myeongdong classic does **rotisserie chicken** (전�
 
 <figure class="photo"><img src="/photos/kto-chicken.webp" alt="Korean fried chicken, plain and yangnyeom" width="940" height="627" loading="lazy" /><figcaption>Want fried instead? Any chicken-and-beer place in the side streets works. Photo: Korea Tourism Organization / 장현호 (KOGL Type 1)</figcaption></figure>
 
+### 🥩 Korean BBQ: Daol Charcoal Grill (다올숯불구이) · 💯 4.9
+
+The BBQ dinner of the trip: pork and beef grilled over **real charcoal** at your table, with staff who help you cook. 4.9 from about 600 Tripadvisor reviews, one of the best-rated BBQ places in Seoul.
+📍 8-11 Myeongdong 8-gil · about 11:00\~23:00. Busy at dinner: go early.
+
 ### 🥣 Breakfast soup: Hadongkwan (하동관) · 🤔 3.7
 
 **Gomtang**: clear beef-bone soup with rice, a Seoul institution since the 1930s. Why "love it or not"? It's **plain on purpose** (you season it yourself with salt and green onion) and travellers rate its value lower (3.7, value 3.1 on Tripadvisor). If you like gentle, clean flavours, it's the perfect cold-morning breakfast.
@@ -68,19 +76,20 @@ Forget fried for once: this Myeongdong classic does **rotisserie chicken** (전�
 | **13:30** | Walk up to **Namsan**, or take the **cable car**: [Naksan vs Namsan](/posts/korean-pick-naksan-park-vs-namsan/) | |
 | **16:30** | **N Seoul Tower** at sunset, then down | |
 | **18:30** | **Myeongdong Cathedral**, then the shopping streets. Street-food stalls open in the evening | 👍 **Myeongdong Kyoja** kalguksu |
-| **21:00** | Back to the hotel | 👍 **Yeongyang Center** chicken to take away |
+| **20:00** | Still hungry? | 💯 **Daol** charcoal BBQ |
+| **21:30** | Back to the hotel | 👍 **Yeongyang Center** chicken to take away |
 
 <figure class="photo"><img src="/photos/us-namsan-tower-cable-night.webp" alt="N Seoul Tower and the Namsan cable car at night" width="1400" height="788" loading="lazy" /><figcaption>Namsan is a 15-minute walk from Myeongdong. Photo: Harry Angara / Unsplash</figcaption></figure>
 
 ## FAQ
 
-**What's the one thing to eat in Myeongdong?** Kalguksu and mandu at Myeongdong Kyoja. It's the safest first meal.
+**What's the one thing to eat in Myeongdong?** Kalguksu and mandu at Myeongdong Kyoja for a quick meal; charcoal BBQ at Daol for the big dinner.
 
 **Is there good chicken in Myeongdong?** Yes: Yeongyang Center's rotisserie chicken, a Myeongdong classic.
 
 **Is Myeongdong street food worth it?** For snacks and fun, yes; it's pricier than markets. For a full meal, sit down at one of the places above.
 
-**Where else should I eat in Seoul?** Staying in Hongdae? [Hongdae: where to eat + route](/posts/hongdae-where-to-eat-route/) · [Seoul restaurants foreigners love](/posts/seoul-restaurants-foreigners-love/) · [Korean fried chicken guide](/posts/korean-fried-chicken-chimaek-guide/) · [Mangwon Market vs Myeongdong](/posts/korean-pick-mangwon-market-vs-myeongdong/)
+**Where else should I eat in Seoul?** Staying in Hongdae? [Hongdae: where to eat + route](/posts/hongdae-where-to-eat-route/) · [Seongsu: where to eat + route](/posts/seongsu-where-to-eat-route/) · [Seoul restaurants foreigners love](/posts/seoul-restaurants-foreigners-love/) · [Korean fried chicken guide](/posts/korean-fried-chicken-chimaek-guide/) · [Mangwon Market vs Myeongdong](/posts/korean-pick-mangwon-market-vs-myeongdong/)
 
 More: [Where to stay in Seoul](/posts/where-to-stay-in-seoul/) · [How Koreans find good restaurants](/posts/how-koreans-find-good-restaurants/)
 
