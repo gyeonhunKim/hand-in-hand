@@ -143,6 +143,7 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - 'What the subtitles missed' episode posts (need the owner's 3–5 scene notes per episode)
 
 ## Done
+- P 12-07 daily check: next 3 days covered (12-07~10, every slot). Fixed 12-11 double slot: generations carousel → IG 12-14 18:00, FB → 12-15 18:30 (free printables angle). 3 IG ERRORs on 12-06 (owner's manual multilingual posts, image aspect ratio rejected; FB went out) left for the owner, not reposted.
 - P 12-07: generations carousel (tools/make_gen_carousel.cjs; images in public/promo-img/) scheduled in Metricool: IG carousel 12-11 18:00, FB link 18:30. Blog (hungary-dev-blo): dev log #9 + free K-pop printables post. Note: kchingu.net is blocked from the sandbox proxy, so check deploys with gh, not curl.
 - P 12-07 (owner): 4 free printables (tools/guide/make_fan_pdfs.cjs → public/guides/: kpop-generations-chart(-ko), idol-birthday-calendar-2027 from artist-members.json, kpop-concert-cheatsheet, seoul-winter-checklist(-ko)); sections on /free/ (FreePage.astro, A: FYI); mid-body links in generations (ko table now Hangul), birthday-cafe, concert-etiquette, winter guide. If artist-members.json birthdays change, re-run the script.
 - P 12-07: kpop-generations-explained checked/expanded (sources, which-gen table, FAQ) ba107fe; GSC title fixes seoul-5-day-itinerary, hometown-cha-cha-cha 52c000d. Learn word seo titles already in words.json (B).
