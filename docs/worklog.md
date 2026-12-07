@@ -133,6 +133,7 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - 'What the subtitles missed' episode posts (need the owner's 3–5 scene notes per episode)
 
 ## Done
+- P 12-07: kpop-generations-explained checked/expanded (sources, which-gen table, FAQ) ba107fe; GSC title fixes seoul-5-day-itinerary, hometown-cha-cha-cha 52c000d. Learn word seo titles already in words.json (B).
 - 2026-12-06 (P, owner: K-beauty + Europe): post kbeauty-in-european-drugstores (en, ko; series europe): dm/Rossmann (COSRX, Anua, Balea/Isana Korean-style lines), Douglas, Boots/Superdrug, Sephora × Olive Young zones, Purida/MiiN, Budapest; what to buy in Korea. TODO when buy-kbeauty-in-europe-customs-2026 (12-14) and korean-skincare-routine-order (12-11) go live: link them from it.
 - 2026-12-06 (P, owner): tool `/korean-name/` (en, ko): name → Hangul. `src/lib/hangul-name.js` = 400+ name/surname dictionary (usual spellings, alts) + rule-based guess (labelled approximate) + romanize; listen (speechSynthesis), copy, link to /writing-practice/ with ?t=. Linked from write-your-name-in-korean + footer. Ideas next: idol birthday calendar, per-member birthday pages.
 - 2026-12-06 (P, owner): idol-trip series: + tws-shinyu-hometown-yesan-trip (en, ko; Yeongoji S2 ep5 + Weverse "예산 사과 신유"); added `series: idoltrip` to bts-mv-filming-locations-korea, bts-places-in-korea-army-guide, blackpink-places-in-korea-blink-guide, seoul-kpop-places-guide, kpop-demon-hunters-seoul-places (all langs).
