@@ -22,8 +22,6 @@ Sok külföldi barátomat vittem már étterembe Koreában, és a kedvenceik meg
 | **잡채** (japchae) | üvegtészta zöldségekkel | édes, sós és nem csípős |
 
 ## 🍲 „Nem gondoltam volna, hogy ennyire szeretni fogom”
-![Kimchi jjigae tofuval és spammel kőedényben](/photos/kc-kimchi-jjigae.webp)
-*Kimchi jjigae, a leves, ami után a koreaiak a legjobban sóvárognak külföldön. Fotó: KChingu.*
 
 - **순두부찌개** (puha tofus leves): forrón érkezik, a tojást te magad töröd bele.
 - **삼계탕** (ginszenges csirkeleves): egy egész kis csirke rizzsel töltve; lágy és megnyugtató.

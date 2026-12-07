@@ -25,8 +25,6 @@ Keduanya adalah babi dengan pendamping yang asam: kimchi di Korea, acar dan kubi
 *Dan di Korea, bossam bisa **diantar ke rumah**: satu set lengkap dengan bawang putih panggang, kucai, kimchi putih, dan lobak acar.*
 
 ## Comfort food
-![Kimchi jjigae dengan tahu dan spam](/photos/kc-kimchi-jjigae.webp)
-*Korea: **kimchi jjigae** (김치찌개) dengan tahu dan spam, mendidih di dalam pot batu.*
 
 ![Pork chop Jerman dengan salad kentang](/photos/kc-german-pork-potato-salad.webp)
 *Jerman: pork chop dengan salad kentang dan bir dingin.*

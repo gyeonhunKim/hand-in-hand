@@ -25,8 +25,6 @@ Mindkettő sertéshús valami savanykás köretgel: Koreában kimchivel, Közép
 *Koreában ráadásul **házhoz is lehet rendelni**: teljes szett sült fokhagymával, snidlinggel, fehér kimchivel és savanyított retekkel.*
 
 ## Lélekmelengető kaják
-![Kimchi jjigae tofuval és spammel](/photos/kc-kimchi-jjigae.webp)
-*Korea: **kimchi jjigae** (김치찌개) tofuval és spammel, kőedényben fortyogva.*
 
 ![Német sertésszelet burgonyasalátával](/photos/kc-german-pork-potato-salad.webp)
 *Németország: sertésszelet burgonyasalátával és hideg sörrel.*

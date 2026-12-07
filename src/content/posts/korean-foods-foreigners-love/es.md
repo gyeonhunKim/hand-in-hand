@@ -22,8 +22,6 @@ He llevado a muchos amigos extranjeros a comer en Corea, y sus favoritos son sor
 | **잡채** (japchae) | fideos de batata con verduras | dulce, sabroso y no pica |
 
 ## 🍲 Los "no esperaba que me gustara tanto"
-![Kimchi jjigae con tofu y spam en una olla de piedra](/photos/kc-kimchi-jjigae.webp)
-*Kimchi jjigae, el guiso que más echan de menos los coreanos en el extranjero. Foto: KChingu.*
 
 - **순두부찌개** (guiso de tofu suave): llega hirviendo, con un huevo que rompes tú mismo.
 - **삼계탕** (sopa de pollo con ginseng): un pollito entero relleno de arroz; suave y reconfortante.

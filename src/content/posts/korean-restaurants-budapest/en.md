@@ -5,7 +5,7 @@ category: travel
 series: europe
 sticker: hanguk
 thumb: "부다페스트 한식 TOP 3"
-image: /photos/kc-kimchi-jjigae.webp
+image: /photos/kc-pork-bbq-plate.webp
 pubDate: 2026-12-04T10:40:00Z
 sources:
   - { title: "Intravel: The Gangnam, Budapest", url: "https://intravel.net/budapest/restaurants-cafes/the-gangnam" }
@@ -14,7 +14,8 @@ sources:
 ---
 I'm a Korean living in Budapest. **Where do I go when I miss Korean food?** Here's my honest top 3, with the dishes I actually order. 🇰🇷🇭🇺
 
-![Kimchi jjigae with tofu and spam in a stone pot](/photos/kc-kimchi-jjigae.webp)
+![Pork for the table grill with onion and mushroom](/photos/kc-pork-bbq-plate.webp)
+*Pork for the table grill at a Korean BBQ, with onion and king oyster mushroom. Photo: KChingu.*
 
 ## 1. The Gangnam (더강남) — my No. 1
 

@@ -22,8 +22,6 @@ Aku sudah sering mengajak teman-teman asing makan di Korea, dan makanan favorit 
 | **잡채** (japchae) | bihun kaca dengan sayuran | manis, gurih, dan tidak pedas |
 
 ## 🍲 "Tak kusangka aku bakal suka ini"
-![Kimchi jjigae dengan tahu dan spam dalam pot batu](/photos/kc-kimchi-jjigae.webp)
-*Kimchi jjigae, sup yang paling dirindukan orang Korea saat di luar negeri. Foto: KChingu.*
 
 - **순두부찌개** (sup tahu lembut): datang dalam keadaan mendidih, dengan telur yang kamu pecahkan sendiri.
 - **삼계탕** (sup ayam ginseng): satu ayam kecil utuh diisi nasi; lembut dan menenangkan.

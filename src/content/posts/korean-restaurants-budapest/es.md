@@ -5,7 +5,7 @@ category: travel
 series: europe
 sticker: hanguk
 thumb: "부다페스트 한식 TOP 3"
-image: /photos/kc-kimchi-jjigae.webp
+image: /photos/kc-pork-bbq-plate.webp
 pubDate: 2026-12-04T10:40:00Z
 sources:
   - { title: "Intravel: The Gangnam, Budapest", url: "https://intravel.net/budapest/restaurants-cafes/the-gangnam" }
@@ -14,7 +14,6 @@ sources:
 ---
 Soy un coreano que vive en Budapest. **¿Adónde voy cuando echo de menos la comida coreana?** Este es mi top 3 sincero, con los platos que pido de verdad. 🇰🇷🇭🇺
 
-![Kimchi jjigae con tofu y spam en una olla de piedra](/photos/kc-kimchi-jjigae.webp)
 
 ## 1. The Gangnam (더강남) — mi número 1
 

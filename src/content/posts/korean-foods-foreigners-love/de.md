@@ -22,8 +22,6 @@ Ich war in Korea mit vielen ausländischen Freunden essen, und ihre Favoriten si
 | **잡채** (Japchae) | Glasnudeln mit Gemüse | süß, herzhaft und nicht scharf |
 
 ## 🍲 „Damit hätte ich nicht gerechnet, dass ich das so liebe“
-![Kimchi jjigae mit Tofu und Spam im Steintopf](/photos/kc-kimchi-jjigae.webp)
-*Kimchi jjigae, der Eintopf, den Koreaner im Ausland am meisten vermissen. Foto: KChingu.*
 
 - **순두부찌개** (Eintopf mit weichem Tofu): kommt kochend heiß an, mit einem Ei, das du selbst aufschlägst.
 - **삼계탕** (Ginseng-Hühnersuppe): ein ganzes kleines Hähnchen, mit Reis gefüllt; mild und wohltuend.

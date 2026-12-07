@@ -25,8 +25,6 @@ Beides ist Schweinefleisch mit etwas Saurem dazu: in Korea Kimchi, in Mitteleuro
 *Und in Korea kannst du es dir **liefern lassen**: ein komplettes Set mit geröstetem Knoblauch, Schnittlauch, weißem Kimchi und eingelegtem Rettich.*
 
 ## Comfort Food
-![Kimchi Jjigae mit Tofu und Spam](/photos/kc-kimchi-jjigae.webp)
-*Korea: **Kimchi Jjigae** (김치찌개) mit Tofu und Spam, blubbernd im Steintopf.*
 
 ![Ein deutsches Schweinekotelett mit Kartoffelsalat](/photos/kc-german-pork-potato-salad.webp)
 *Deutschland: ein Schweinekotelett mit Kartoffelsalat und einem kühlen Bier.*

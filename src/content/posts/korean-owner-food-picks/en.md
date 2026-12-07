@@ -5,7 +5,7 @@ category: travel
 sticker: bubbletea
 thumb: "Must-eat · a Korean's picks"
 pubDate: 2026-12-07T19:05:00Z
-image: /photos/kto-chicken.webp
+image: /photos/kc-chicken-banban.webp
 sources:
   - { title: "ddaily: Mom's Touch spring Thigh Burger festival (White Garlic Thigh Burger)", url: "https://m.ddaily.co.kr/page/view/2026040709494013559" }
 ---
@@ -13,7 +13,7 @@ Every "must-eat Korean food" list says bibimbap and bulgogi. Fine, but that's no
 
 🌶️ Spice: 0 (none) to 🌶️🌶️🌶️ (painful)
 
-<figure class="photo"><img src="/photos/kto-chicken.webp" alt="Korean fried chicken, plain and yangnyeom" width="940" height="627" loading="eager" /><figcaption>Plain and yangnyeom chicken, the classic 반반. Photo: Korea Tourism Organization / 장현호 (KOGL Type 1)</figcaption></figure>
+<figure class="photo"><img src="/photos/kc-chicken-banban.webp" alt="Yangnyeom and plain fried chicken in a delivery box, with pickled radish" width="1122" height="1200" loading="eager" /><figcaption>Half yangnyeom, half plain: the classic 반반, with pickled radish cubes (치킨무). Photo: KChingu</figcaption></figure>
 
 ## 1. Kimchi jjigae (김치찌개) · 🌶️🌶️
 
@@ -34,6 +34,8 @@ Seaweed rice roll with **tuna mayo** and perilla leaf. The best cheap lunch in K
 ## 5. Dakgangjeong (닭강정) · 0\~🌶️
 
 Crunchy boneless chicken bites glazed in sweet sauce, sold in cups at **markets** (Mangwon, Sokcho Jungang Market). Eat it hot, walking.
+
+<figure class="photo"><img src="/photos/kc-chicken-boneless.webp" alt="Boneless fried chicken bites in a paper box" width="1122" height="1200" loading="lazy" /><figcaption>Boneless fried chicken (순살). Dakgangjeong is bites like these, glazed in sweet sauce. Photo: KChingu</figcaption></figure>
 
 ## 6. Mom's Touch Thigh Burger (맘스터치 싸이버거) · 0\~🌶️
 

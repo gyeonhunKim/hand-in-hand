@@ -5,7 +5,7 @@ category: travel
 series: europe
 sticker: hanguk
 thumb: "부다페스트 한식 TOP 3"
-image: /photos/kc-kimchi-jjigae.webp
+image: /photos/kc-pork-bbq-plate.webp
 pubDate: 2026-12-04T10:40:00Z
 sources:
   - { title: "Intravel: The Gangnam, Budapest", url: "https://intravel.net/budapest/restaurants-cafes/the-gangnam" }
@@ -14,7 +14,8 @@ sources:
 ---
 부다페스트에 사는 한국인입니다. **한식이 그리울 때 어디 가냐고요?** 제가 직접 가서 먹은 메뉴로 솔직한 TOP 3 정리했어요. 🇰🇷🇭🇺
 
-![뚝배기에 담긴 두부와 스팸이 들어간 김치찌개](/photos/kc-kimchi-jjigae.webp)
+![양파·버섯과 함께 나온 구이용 돼지고기](/photos/kc-pork-bbq-plate.webp)
+*고기 구워 먹는 한국식 BBQ: 양파·새송이와 함께 나온 돼지고기. 사진: KChingu.*
 
 ## 1위. 더강남 (The Gangnam)
 

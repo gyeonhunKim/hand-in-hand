@@ -1,6 +1,6 @@
 ---
 title: "Korean Food vs European Pub Food: A Korean's Honest Photo Comparison"
-description: "Bossam vs Czech ribs, kimchi jjigae vs a German pork chop, a chicken-mayo rice bowl vs a burger: a Korean living in Europe compares real meals from both sides, with photos, and explains what Europeans should try first in Korea."
+description: "Bossam vs Czech ribs, hot soup and rice vs a German pork chop, a chicken-mayo rice bowl vs a burger: a Korean living in Europe compares real meals from both sides, with photos, and explains what Europeans should try first in Korea."
 category: travel
 series: europe
 sticker: hanguk
@@ -25,8 +25,8 @@ Both are pork with something sour on the side: kimchi in Korea, pickles and cabb
 *And in Korea, it can be **delivered**: a full set with roasted garlic, chives, white kimchi and pickled radish.*
 
 ## Comfort food
-![Kimchi jjigae with tofu and spam](/photos/kc-kimchi-jjigae.webp)
-*Korea: **kimchi jjigae** (김치찌개) with tofu and spam, bubbling in a stone pot.*
+![A bowl of Korean gukbap](/photos/kto-gukbap.webp)
+*Korea: a hot bowl of **gukbap** (국밥), soup + rice. Photo: Korea Tourism Organization / 토라이 리퍼블릭 (KOGL Type 1)*
 
 ![A German pork chop with potato salad](/photos/kc-german-pork-potato-salad.webp)
 *Germany: a pork chop with potato salad and a cold beer.*

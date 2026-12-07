@@ -25,8 +25,6 @@ Ambos son cerdo con algo ácido al lado: kimchi en Corea, encurtidos y repollo e
 *Y en Corea te lo pueden **llevar a casa**: un set completo con ajo asado, cebollino, kimchi blanco y rábano encurtido.*
 
 ## Comfort food
-![Kimchi jjigae con tofu y spam](/photos/kc-kimchi-jjigae.webp)
-*Corea: **kimchi jjigae** (김치찌개) con tofu y spam, burbujeando en un cuenco de piedra.*
 
 ![Una chuleta de cerdo alemana con ensalada de patata](/photos/kc-german-pork-potato-salad.webp)
 *Alemania: una chuleta de cerdo con ensalada de patata y una cerveza fría.*

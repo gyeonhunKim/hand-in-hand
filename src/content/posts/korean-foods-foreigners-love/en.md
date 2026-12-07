@@ -21,9 +21,15 @@ I've taken a lot of foreign friends out to eat in Korea, and their favourites ar
 | **김밥** (gimbap) | seaweed rice rolls | cheap, healthy, perfect for trains and picnics |
 | **잡채** (japchae) | glass noodles with vegetables | sweet, savoury and not spicy |
 
+![Half yangnyeom, half plain Korean fried chicken](/photos/kc-chicken-banban.webp)
+*Half yangnyeom, half plain (반반): order it like this on your first night. Photo: KChingu.*
+
+![A plate of pork for the table grill, with onion and mushroom](/photos/kc-pork-bbq-plate.webp)
+*Pork for the table grill, with onion and king oyster mushroom. Photo: KChingu.*
+
 ## 🍲 The "I didn't expect to love this"
-![Kimchi jjigae with tofu and spam in a stone pot](/photos/kc-kimchi-jjigae.webp)
-*Kimchi jjigae, the stew Koreans miss most abroad. Photo: KChingu.*
+![A bowl of Korean gukbap](/photos/kto-gukbap.webp)
+*Gukbap: soup and rice, the comfort food Koreans miss most abroad. Photo: Korea Tourism Organization / 토라이 리퍼블릭 (KOGL Type 1)*
 
 - **순두부찌개** (soft tofu stew): arrives boiling, with an egg you crack in yourself.
 - **삼계탕** (ginseng chicken soup): a whole small chicken stuffed with rice; gentle and comforting.

@@ -5,7 +5,7 @@ category: travel
 sticker: bubbletea
 thumb: "꼭 먹어야 할 음식 · 운영자 픽"
 pubDate: 2026-12-07T19:05:00Z
-image: /photos/kto-chicken.webp
+image: /photos/kc-chicken-banban.webp
 sources:
   - { title: "디지털데일리: 맘스터치 봄 한정 싸이페스티벌(화이트갈릭싸이버거)", url: "https://m.ddaily.co.kr/page/view/2026040709494013559" }
 ---
@@ -13,7 +13,7 @@ sources:
 
 🌶️ 맵기: 0(안 매움)\~🌶️🌶️🌶️(고통)
 
-<figure class="photo"><img src="/photos/kto-chicken.webp" alt="후라이드와 양념 치킨" width="940" height="627" loading="eager" /><figcaption>후라이드와 양념, 클래식 반반. 사진: 한국관광공사 / 장현호 (공공누리 제1유형)</figcaption></figure>
+<figure class="photo"><img src="/photos/kc-chicken-banban.webp" alt="배달 상자에 담긴 양념치킨과 후라이드, 치킨무" width="1122" height="1200" loading="eager" /><figcaption>양념 반, 후라이드 반. 치킨무까지 클래식 반반. 사진: KChingu</figcaption></figure>
 
 ## 1. 김치찌개 · 🌶️🌶️
 
@@ -34,6 +34,8 @@ sources:
 ## 5. 닭강정 · 0\~🌶️
 
 달콤한 소스를 입힌 바삭한 순살 닭. **시장**(망원시장, 속초중앙시장)에서 컵에 담아 팔아요. 뜨거울 때 걸으면서.
+
+<figure class="photo"><img src="/photos/kc-chicken-boneless.webp" alt="종이 상자에 담긴 순살 후라이드" width="1122" height="1200" loading="lazy" /><figcaption>순살 후라이드. 이런 순살에 달콤한 소스를 입히면 닭강정이에요. 사진: KChingu</figcaption></figure>
 
 ## 6. 맘스터치 싸이버거 · 0\~🌶️
 
