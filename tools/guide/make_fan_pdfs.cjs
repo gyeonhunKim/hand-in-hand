@@ -209,7 +209,8 @@ const DOCS = [
   ['kpop-concert-cheatsheet', concertCss, concertHtml()],
   ['seoul-winter-checklist', winterCss, winterHtml(false)], ['seoul-winter-checklist-ko', winterCss, winterHtml(true)],
 ];
-(async () => {
+module.exports = { GEN };
+if (require.main === module) (async () => {
   fs.mkdirSync(OUT, { recursive: true });
   const b = await chromium.launch(); const p = await b.newPage();
   for (const [name, extra, body] of DOCS) {
