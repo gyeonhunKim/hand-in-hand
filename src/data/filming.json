@@ -294,11 +294,22 @@
     "ko": "나희도 집",
     "area_en": "Jeonju",
     "area_ko": "전주",
-    "addr": "5-19 Omokdae-gil, Wansan-gu, Jeonju (전주시 완산구 오목대길 5-19)",
+    "addr": "99 Girin-daero, Wansan-gu, Jeonju (전주시 완산구 기린대로 99)",
     "scene_en": "Hee-do’s family home, right by the Hanok Village.",
     "scene_ko": "한옥마을 바로 옆, 희도네 집.",
-    "tip_en": "It’s in a residential lane: quick photo, quiet voices.",
-    "tip_ko": "주택가 골목이라 사진만 빠르게, 조용히."
+    "tip_en": "Private property (a former guesthouse): photos from the street only.",
+    "tip_ko": "사유지(게스트하우스였던 곳)라 길에서 사진만 찍어 주세요."
+   },
+   {
+    "en": "Comic-book shop (Sori Bangatgan)",
+    "ko": "만화책 가게 (소리방앗간)",
+    "area_en": "Seohak-dong, Jeonju",
+    "area_ko": "전주 서학동",
+    "addr": "63 Seohak 3-gil, Wansan-gu, Jeonju (전주시 완산구 서학3길 63)",
+    "scene_en": "The shop where Hee-do rents comic books.",
+    "scene_ko": "희도가 만화책을 빌리던 가게.",
+    "tip_en": "In the quiet Seohak-dong Art Village, 10 minutes' walk from Hanbyeok Tunnel.",
+    "tip_ko": "조용한 서학동 예술마을, 한벽굴에서 걸어서 10분."
    },
    {
     "en": "Geumjin Beach",
