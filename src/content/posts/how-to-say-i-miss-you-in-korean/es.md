@@ -2,6 +2,7 @@
 title: "Cómo decir te extraño en coreano: 보고 싶어, 보고 싶어요 (con pronunciación)"
 description: "¿Cómo se dice te extraño en coreano? Un coreano te explica bogo sipeo, bogo sipeoyo y bogo sipseumnida, qué significan literalmente, cómo responder y qué canciones de K-pop y carteles de fans lo usan."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "보고 싶어"
 pubDate: 2026-12-03T12:20:00Z

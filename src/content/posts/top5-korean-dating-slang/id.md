@@ -2,6 +2,7 @@
 title: "5 Slang Pacaran Korea Teratas: 썸, 밀당, 모쏠, 읽씹, 심쿵 (Apa Artinya?)"
 description: "Apa arti 썸 (sseom)? Atau 읽씹? Lima slang pacaran Korea yang wajib diketahui setiap penggemar K-drama, dijelaskan oleh seorang Korea, lengkap dengan contoh yang benar-benar bisa kamu pakai."
 category: learn
+level: intermediate
 series: top5
 sticker: tiger
 pubDate: 2026-11-30T20:40:00Z

@@ -2,6 +2,7 @@
 title: "Guía de pronunciación coreana: los sonidos que más cuestan a los extranjeros (ㅓ vs ㅗ, ㄱ ㅋ ㄲ, batchim) y cómo se dice realmente Seúl"
 description: "Un coreano explica los sonidos del coreano más difíciles para los extranjeros: ㅓ vs ㅗ, ㅡ, ㄹ, consonantes simples vs aspiradas vs tensas, batchim y las reglas de pronunciación que cambian la escritura (음악 → 으막, 합니다 → 함니다), además de cómo decir Seúl, Gyeongbokgung y Hongdae como un local."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "발음 · 어 오"
 pubDate: 2026-12-03T11:51:00Z

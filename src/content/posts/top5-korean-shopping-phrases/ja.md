@@ -2,6 +2,7 @@
 title: "韓国語ショッピングフレーズ トップ5:얼마예요、깎아 주세요、입어 봐도 돼요?ほか"
 description: "韓国(またはヨーロッパの韓国系のお店)でショッピング?韓国人が毎日使う5つのフレーズをご紹介します。値段、値引き、試着、カード払い、袋について。"
 category: learn
+level: beginner
 series: top5
 sticker: pouch
 pubDate: 2026-12-01T04:45:00Z

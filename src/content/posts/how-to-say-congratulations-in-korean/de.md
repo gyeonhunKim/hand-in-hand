@@ -2,6 +2,7 @@
 title: "Glückwünsche auf Koreanisch: 축하해, 축하합니다, 축하드려요 (+ Antworten, Kartentexte & Fan-Kommentare)"
 description: "So sagst du auf Koreanisch Glückwunsch zu einem Sieg, Abschluss, neuen Job, einer Hochzeit, Beförderung, einem Idol-Award oder zur Entlassung aus dem Militärdienst: chukahae, chukahamnida, chukadeuryeoyo, wie du antwortest, was in eine Karte gehört und welche Bräuche es in Korea gibt."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "축하해 · 축하드려요"
 pubDate: 2026-12-03T01:00:00Z

@@ -2,6 +2,7 @@
 title: "Top 5 Konglish-Wörter, die Ausländer verwirren: 핸드폰, 아이쇼핑, 셀카, 노트북, 원룸"
 description: "Konglish = in Korea gemachtes Englisch. Ein Koreaner erklärt fünf \"englische\" Wörter, die in Korea etwas anderes bedeuten, als du denkst (hand phone, eye shopping, selca, notebook, one-room), dazu fighting, service, open run und mehr, was du auf einer Reise hören wirst."
 category: learn
+level: intermediate
 series: top5
 sticker: flag
 pubDate: 2026-12-03T12:20:00Z

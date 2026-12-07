@@ -2,6 +2,7 @@
 title: "ㅋㅋㅋ vs ㅎㅎ: Cara Orang Korea Tertawa di Chat (dan Arti ㅠㅠ, ㄷㄷ, ㅇㅇ)"
 description: "Apa arti ㅋㅋㅋ? Apakah ㅎㅎ berbeda? Seorang Korea menjelaskan tawa dalam chat bahasa Korea (dan kenapa satu ㅋ saja terasa dingin), plus reaksi singkat yang paling umum berupa konsonan saja: ㅠㅠ, ㄷㄷ, ㅇㅇ, ㄱㄱ, ㅇㅋ, ㅊㅋ, lengkap dengan contoh chat."
 category: learn
+level: intermediate
 sticker: hanguk
 thumb: "ㅋㅋㅋ · ㅎㅎ"
 pubDate: 2026-12-03T12:20:00Z

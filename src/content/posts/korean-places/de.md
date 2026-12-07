@@ -2,6 +2,7 @@
 title: "Orte auf Koreanisch: 편의점, 병원, 지하철역, 공항 + \"Wo ist…?\""
 description: "Orte auf Koreanisch: eine kostenlose Übersicht von einem Koreaner mit Hangul, Aussprache und Bedeutung. Wohin gehst du?"
 category: learn
+level: beginner
 sticker: tower
 image: /infographics/korean-places.png
 pubDate: 2026-12-01T05:05:00Z

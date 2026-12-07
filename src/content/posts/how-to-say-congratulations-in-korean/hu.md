@@ -2,6 +2,7 @@
 title: "Hogy mondd koreaiul, hogy gratulálok: 축하해, 축하합니다, 축하드려요(+ válaszok, üdvözlőkártya-szövegek és rajongói kommentek)"
 description: "Hogyan mondj gratulálok koreaiul egy győzelemhez, diplomaosztóhoz, új álláshoz, esküvőhöz, előléptetéshez, egy idol díjához vagy a leszereléshez: chukahae, chukahamnida, chukadeuryeoyo, hogyan válaszolj, mit írj a kártyára, és milyen koreai gratulációs szokásokat érdemes ismerni."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "축하해 · 축하드려요"
 pubDate: 2026-12-03T01:00:00Z

@@ -2,6 +2,7 @@
 title: "Állatok koreaiul: 강아지, 고양이, 호랑이, 토끼 kiejtéssel"
 description: "Állatok koreaiul: ingyenes táblázat egy anyanyelvi koreaitól hangul írással, kiejtéssel és jelentéssel. Te melyiket szereted a legjobban?"
 category: learn
+level: beginner
 sticker: tiger
 image: /infographics/korean-animals.png
 pubDate: 2026-12-01T05:02:00Z

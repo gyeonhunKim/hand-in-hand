@@ -2,6 +2,7 @@
 title: "Hogy mondod koreaiul, hogy viszontlátásra? 안녕히 가세요 vs 안녕히 계세요 (és lazán: 잘 가, 안녕)"
 description: "Hogyan búcsúznak a koreaiak? Egy koreai elmagyarázza az annyeonghi gaseyo és annyeonghi gyeseyo közti különbséget (ki megy, ki marad), a laza jal ga és annyeong formákat, a viszlátot, és mit mondj telefonon vagy egy boltban."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "안녕히 가세요 · 계세요"
 pubDate: 2026-12-04T12:00:00Z

@@ -2,6 +2,7 @@
 title: "Korean Swear Words in K-Dramas: What They Mean (and Which Ones Never to Say)"
 description: "Heard 'aish', 'michin' or a bleeped 'shi-' in a K-drama? A Korean explains the swear words and rude words you hear on screen, what they really mean, how strong they are, and which ones are fine with friends and which you should never say."
 category: learn
+level: intermediate
 sticker: hanguk
 thumb: "아이씨 · 미친 · 욕 해설"
 pubDate: 2026-12-04T17:20:00Z

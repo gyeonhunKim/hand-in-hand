@@ -2,6 +2,7 @@
 title: "외국인 친구에게 알려 주는 '보고 싶어': 보고 싶어, 보고 싶어요, 보고 싶습니다"
 description: "한국어로 I miss you는? 보고 싶어의 세 가지 말투, 더 강하게 말하는 법, 대답하는 법, 팬들이 쓰는 '보고 싶었어요'까지 외국인 친구에게 알려 주세요."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "보고 싶어"
 pubDate: 2026-12-03T12:20:00Z

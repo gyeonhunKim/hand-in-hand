@@ -2,6 +2,7 @@
 title: "How to Say Yes and No in Korean: 네, 응, 아니요 (and the 'Yes' That Means No)"
 description: "How do you say yes and no in Korean? A Korean explains ne, ye, eung, aniyo and ani, the tricky answer to negative questions, and the casual sounds Koreans use instead, with pronunciation."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "네 · 아니요"
 pubDate: 2026-12-03T12:20:00Z

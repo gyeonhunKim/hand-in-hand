@@ -2,6 +2,7 @@
 title: "Top 5 koreai szó az ünnepekre és újévre: 연말, 송년회, 새해 복 많이 받으세요, 떡국, 해돋이"
 description: "Hogyan ünneplik a koreaiak az év végét és az újévet? Öt koreai szó decemberre és januárra, az évzáró bulitól a rizssüteményleves ig, egy koreai magyarázatával, benne azzal is, hogyan mondd koreaiul, hogy boldog új évet."
 category: learn
+level: intermediate
 series: top5
 sticker: pouch
 pubDate: 2026-12-03T11:00:00Z

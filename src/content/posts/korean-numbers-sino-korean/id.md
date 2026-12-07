@@ -2,6 +2,7 @@
 title: "Angka Korea (Sino-Korea): 일, 이, 삼 dari 1 sampai 10.000, untuk Harga, Tanggal, dan Nomor Telepon"
 description: "Pelajari angka Sino-Korea (일, 이, 삼…) beserta pelafalannya: 1–10, puluhan, ratusan, 만 (10.000), dan cara orang Korea memakainya untuk harga dalam won, tanggal, menit, lantai, dan nomor telepon. Dijelaskan oleh orang Korea asli."
 category: learn
+level: beginner
 sticker: hanguk
 image: /infographics/korean-numbers-sino.png
 pubDate: 2026-12-03T11:30:00Z

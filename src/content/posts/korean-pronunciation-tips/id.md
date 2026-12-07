@@ -2,6 +2,7 @@
 title: "Panduan Pelafalan Bahasa Korea: Bunyi yang Sulit bagi Orang Asing (ㅓ vs ㅗ, ㄱ ㅋ ㄲ, Batchim) dan Cara Mengucapkan Seoul yang Benar"
 description: "Seorang Korea menjelaskan bunyi bahasa Korea yang paling sulit bagi orang asing: ㅓ vs ㅗ, ㅡ, ㄹ, konsonan biasa vs aspirasi vs tegang, batchim, dan aturan bunyi yang mengubah ejaan (음악 → 으막, 합니다 → 함니다), plus cara mengucapkan Seoul, Gyeongbokgung, dan Hongdae seperti orang lokal."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "발음 · 어 오"
 pubDate: 2026-12-03T11:51:00Z

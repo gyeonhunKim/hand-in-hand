@@ -2,6 +2,7 @@
 title: "Hogy mondod koreaiul, hogy boldog születésnapot? 생일 축하해, 생일 축하합니다 és a születésnapi dal"
 description: "Hogyan mondják koreaiul, hogy boldog születésnapot? Egy koreai elmagyarázza a saengil chukahae, saengil chukahamnida és saengsin formákat, a koreai születésnapi dal szövegét, mit írj egy kártyára, és hogyan ünneplik a rajongók az idolok születésnapját."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "생일 축하해"
 pubDate: 2026-12-04T12:00:00Z

@@ -2,6 +2,7 @@
 title: "Tanulj koreaiul a BTS-szel: 12 dalcím és ami mögöttük van"
 description: "Mit jelent a 봄날? Miért hívják a Boy With Luv-ot koreaiul 작은 것들을 위한 시-nek? Egy koreai elmagyaráz 12 BTS-dalcímet és albumcímet szavanként, kiejtéssel és a mindennapi használattal együtt."
 category: learn
+level: intermediate
 sticker: hanguk
 thumb: "BTS로 한국어"
 pubDate: 2026-12-04T09:35:00Z

@@ -2,6 +2,7 @@
 title: "Learn Hangul in 30 Minutes: The Korean Alphabet Explained by a Korean (With Audio)"
 description: "Hangul is the easiest writing system to learn. A native Korean explains the Korean alphabet step by step: 14 consonants, the basic vowels, how syllable blocks work, and your first words to read, with audio."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "한글 · 30분"
 pubDate: 2026-12-01T09:09:00Z

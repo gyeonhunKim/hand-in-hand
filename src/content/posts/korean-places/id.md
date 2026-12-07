@@ -2,6 +2,7 @@
 title: "Tempat dalam Bahasa Korea: 편의점, 병원, 지하철역, 공항 + \"Di mana…?\""
 description: "Tempat dalam bahasa Korea: bagan gratis dari seorang Korea asli lengkap dengan Hangul, cara baca, dan artinya. Kamu mau pergi ke mana?"
 category: learn
+level: beginner
 sticker: tower
 image: /infographics/korean-places.png
 pubDate: 2026-12-01T05:05:00Z

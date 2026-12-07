@@ -2,6 +2,7 @@
 title: "Cara Bilang Selamat Malam dan Selamat Pagi dalam Bahasa Korea: 잘 자, 안녕히 주무세요, 좋은 아침"
 description: "Bagaimana mengucapkan selamat malam dalam bahasa Korea? Orang Korea menjelaskan jal ja, jal jayo dan annyeonghi jumuseyo, plus selamat pagi, mimpi indah, dan pesan sebelum tidur dari pasangan dan idola, lengkap dengan cara baca."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "잘 자 · 좋은 아침"
 pubDate: 2026-12-04T10:00:00Z

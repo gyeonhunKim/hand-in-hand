@@ -2,6 +2,7 @@
 title: "Koreanische Schimpfwörter in K-Dramas: Was sie bedeuten (und welche du niemals sagen solltest)"
 description: "Hast du in einem K-Drama „aish\", „michin\" oder ein weggepiepstes „shi-\" gehört? Ein Koreaner erklärt die Schimpfwörter und groben Wörter, die du auf dem Bildschirm hörst: was sie wirklich bedeuten, wie stark sie sind, welche unter Freunden okay sind und welche du nie sagen solltest."
 category: learn
+level: intermediate
 sticker: hanguk
 thumb: "아이씨 · 미친 · 욕 해설"
 pubDate: 2026-12-04T17:20:00Z

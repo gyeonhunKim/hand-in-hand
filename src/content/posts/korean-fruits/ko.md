@@ -2,6 +2,7 @@
 title: "외국인 친구에게 알려 주는 한국어 과일 이름 30개: 발음, 시장에서 사는 법, 제철 과일"
 description: "사과, 딸기, 귤부터 참외, 샤인머스캣, 한라봉까지. 외국인 친구에게 보내 줄 과일 단어, 시장 표현, 제철 과일 정리."
 category: learn
+level: beginner
 sticker: bibimbap
 image: /infographics/korean-fruits.png
 pubDate: 2026-12-01T05:04:00Z

@@ -2,6 +2,7 @@
 title: "Tabel Hangul Gratis untuk Dicetak (PDF): Alfabet Korea beserta Cara Pengucapannya"
 description: "Unduh tabel Hangul gratis yang bisa dicetak, dibuat oleh seorang Korea: 14 konsonan, 5 konsonan ganda, 10 vokal, dan 11 vokal gabungan beserta cara pengucapannya, dalam satu halaman A4. Tersedia dalam PDF dan PNG."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "한글 · 표"
 image: /downloads/hangul-chart.png

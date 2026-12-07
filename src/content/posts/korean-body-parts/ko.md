@@ -2,6 +2,7 @@
 title: "외국인 친구에게 알려 주는 한국어 신체 부위 단어 30개와 약국 표현"
 description: "머리, 눈, 손, 발부터 '머리가 아파요' 같은 약국 표현까지. 외국인 친구에게 보내 주세요."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "머리 · 어깨"
 image: /infographics/korean-body-parts.png

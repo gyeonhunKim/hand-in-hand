@@ -2,6 +2,7 @@
 title: "Wie sagt man auf Koreanisch Tschüss: 안녕히 가세요 vs 안녕히 계세요 (und lässig 잘 가, 안녕)"
 description: "Wie verabschiedet man sich auf Koreanisch? Ein Koreaner erklärt annyeonghi gaseyo vs annyeonghi gyeseyo (wer geht, wer bleibt), lockeres jal ga und annyeong, bis später und was du am Telefon oder im Laden sagst."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "안녕히 가세요 · 계세요"
 pubDate: 2026-12-03T01:00:00Z

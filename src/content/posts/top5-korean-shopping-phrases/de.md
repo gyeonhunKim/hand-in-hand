@@ -2,6 +2,7 @@
 title: "Die Top 5 der koreanischen Shopping-Sätze: 얼마예요, 깎아 주세요, 입어 봐도 돼요? & mehr"
 description: "Du gehst in Korea (oder in einem koreanischen Laden in Europa) shoppen? Fünf Sätze, die ein Koreaner jeden Tag benutzt: Preis, Rabatt, Anprobe, Kartenzahlung und Tüten."
 category: learn
+level: beginner
 series: top5
 sticker: pouch
 pubDate: 2026-12-01T04:45:00Z

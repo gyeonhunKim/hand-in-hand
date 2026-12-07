@@ -2,6 +2,7 @@
 title: "5 Kata Konglish Teratas yang Bikin Orang Asing Bingung: 핸드폰, 아이쇼핑, 셀카, 노트북, 원룸"
 description: "Konglish = bahasa Inggris buatan Korea. Seorang Korea menjelaskan lima kata \"Inggris\" yang artinya tidak seperti yang kamu kira di Korea (hand phone, eye shopping, selca, notebook, one-room), plus fighting, service, open run dan lainnya yang akan kamu dengar saat traveling."
 category: learn
+level: intermediate
 series: top5
 sticker: flag
 pubDate: 2026-12-03T12:20:00Z

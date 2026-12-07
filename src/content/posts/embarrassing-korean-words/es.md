@@ -2,6 +2,7 @@
 title: "Palabras coreanas que dan vergüenza: 10 homónimos y palabras que suenan parecido que todo estudiante debería conocer (고추, 노포, 십팔…)"
 description: "Palabras coreanas con dos significados o que suenan a algo grosero: 고추, 노포, 시발점, 십팔, 니가, 보지 마, 개-, 존맛 y más. Qué significan de verdad, por qué los coreanos se ríen y cómo usarlas sin ponerte rojo, explicado por un coreano."
 category: learn
+level: advanced
 sticker: hanguk
 thumb: "민망 단어 · 동음이의어"
 pubDate: 2026-12-06T07:30:00Z

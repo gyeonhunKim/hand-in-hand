@@ -2,6 +2,7 @@
 title: "Belajar Hangul dalam 30 Menit: Alfabet Korea Dijelaskan Orang Korea (dengan Audio)"
 description: "Hangul adalah sistem tulisan yang paling mudah dipelajari. Orang Korea asli menjelaskan alfabet Korea langkah demi langkah: 14 konsonan, vokal dasar, cara kerja blok suku kata, dan kata pertama yang bisa kamu baca, dengan audio."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "한글 · 30분"
 pubDate: 2026-12-01T09:09:00Z

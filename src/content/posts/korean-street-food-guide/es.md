@@ -2,6 +2,7 @@
 title: "Guía de comida callejera coreana: 10 cosas que comer en un mercado de Corea (con sus nombres en coreano)"
 description: "Tteokbokki, eomuk, hotteok, gyeranppang, tornado potato… Un coreano te presenta 10 comidas callejeras que probar en Corea, qué son y cómo pedirlas."
 category: learn
+level: beginner
 sticker: skewers
 pubDate: 2026-12-01T04:44:00Z
 ---

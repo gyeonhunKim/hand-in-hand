@@ -2,6 +2,7 @@
 title: "Warna dalam Bahasa Korea: 빨간색, 파란색, 노란색… beserta Cara Bacanya"
 description: "Warna dalam Bahasa Korea: tabel gratis dari orang Korea asli lengkap dengan Hangul, cara baca, dan artinya. Apa warna favoritmu?"
 category: learn
+level: beginner
 sticker: flag
 image: /infographics/korean-colors.png
 pubDate: 2026-12-20T05:00:00Z

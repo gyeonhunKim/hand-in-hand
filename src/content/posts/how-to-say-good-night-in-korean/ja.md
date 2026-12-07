@@ -2,6 +2,7 @@
 title: "韓国語の「おやすみ」「おはよう」の言い方:잘 자、안녕히 주무세요、좋은 아침"
 description: "韓国語で「おやすみ」はどう言う?韓国人が jal ja、jal jayo、annyeonghi jumuseyo の使い分けに加え、おはよう、いい夢を、カップルやアイドルが送る寝る前のメッセージまで、発音つきで解説します。"
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "잘 자 · 좋은 아침"
 pubDate: 2026-12-03T12:20:00Z

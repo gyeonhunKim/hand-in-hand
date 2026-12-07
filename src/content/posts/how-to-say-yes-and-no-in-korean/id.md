@@ -2,6 +2,7 @@
 title: "Cara Bilang Ya dan Tidak dalam Bahasa Korea: 네, 응, 아니요 (dan 'Ya' yang Artinya Tidak)"
 description: "Bagaimana mengucapkan ya dan tidak dalam bahasa Korea? Orang Korea menjelaskan ne, ye, eung, aniyo dan ani, cara menjawab pertanyaan negatif yang membingungkan, dan bunyi santai yang dipakai orang Korea, lengkap dengan cara baca."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "네 · 아니요"
 pubDate: 2026-12-04T10:00:00Z

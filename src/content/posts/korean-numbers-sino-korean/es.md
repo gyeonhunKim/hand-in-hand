@@ -2,6 +2,7 @@
 title: "Números en coreano (sino-coreanos): 일, 이, 삼 del 1 al 10.000, con precios, fechas y números de teléfono"
 description: "Aprende los números sino-coreanos (일, 이, 삼…) con su pronunciación: del 1 al 10, decenas, centenas, 만 (10.000) y cómo los usan los coreanos para precios en wones, fechas, minutos, pisos y números de teléfono. Te lo explica un coreano."
 category: learn
+level: beginner
 sticker: hanguk
 image: /infographics/korean-numbers-sino.png
 pubDate: 2026-12-03T11:30:00Z

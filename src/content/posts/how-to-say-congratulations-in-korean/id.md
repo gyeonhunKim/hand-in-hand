@@ -2,6 +2,7 @@
 title: "Cara Mengucapkan Selamat dalam Bahasa Korea: 축하해, 축하합니다, 축하드려요(+ Cara Membalas, Pesan di Kartu & Komentar Fans)"
 description: "Cara mengucapkan selamat dalam bahasa Korea untuk kemenangan, kelulusan, pekerjaan baru, pernikahan, promosi jabatan, penghargaan idol, atau selesainya wajib militer: chukahae, chukahamnida, chukadeuryeoyo, cara membalas, apa yang ditulis di kartu, dan kebiasaan ucapan selamat di Korea."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "축하해 · 축하드려요"
 pubDate: 2026-12-03T01:00:00Z

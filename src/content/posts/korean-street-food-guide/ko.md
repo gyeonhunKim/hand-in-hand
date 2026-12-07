@@ -2,6 +2,7 @@
 title: "외국인 친구에게 추천하는 한국 길거리 음식 20가지: 주문법, 시장 추천, 채식 팁"
 description: "떡볶이, 어묵, 호떡, 계란빵부터 핫도그, 빈대떡, 씨앗호떡까지. 외국인 친구에게 한국 길거리 음식과 주문 표현, 추천 시장, 채식 주의점을 설명하기 좋게 정리했어요."
 category: learn
+level: beginner
 sticker: skewers
 pubDate: 2026-12-01T04:44:00Z
 updatedDate: 2026-12-05T12:10:00Z

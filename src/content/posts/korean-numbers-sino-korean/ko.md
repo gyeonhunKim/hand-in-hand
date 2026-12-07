@@ -2,6 +2,7 @@
 title: "외국인 친구에게 알려 주는 한자어 숫자: 일, 이, 삼부터 만까지 (가격, 날짜, 전화번호)"
 description: "외국인 친구에게 한자어 숫자를 알려 주세요. 1~10, 십·백·천·만, 원화 가격, 날짜, 분, 층, 전화번호 읽는 법까지."
 category: learn
+level: beginner
 sticker: hanguk
 image: /infographics/korean-numbers-sino.png
 pubDate: 2026-12-03T11:30:00Z

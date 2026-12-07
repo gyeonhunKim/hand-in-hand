@@ -2,6 +2,7 @@
 title: "외국인 친구 이름 한글로 쓰는 법: 쉬운 규칙과 이름 80개"
 description: "John, Sarah, Emma, Michael, Lukas는 한글로 어떻게 쓸까요? 외국인 친구에게 외국 이름을 한글로 쓰는 규칙을 단계별로 알려 주세요. 자주 쓰는 이름 80개와 자기소개 표현까지."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "내 이름 · 한글"
 pubDate: 2026-12-03T10:51:00Z

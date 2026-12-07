@@ -2,6 +2,7 @@
 title: "韓国語で天気を言ってみよう:寒い・暑い・雨・雪の表現"
 description: "韓国語の天気表現を、韓国人が作った無料チャートでご紹介。ハングル、発音、意味つきです。あなたの地域の天気はどうですか?"
 category: learn
+level: beginner
 sticker: tower
 image: /infographics/korean-weather.png
 pubDate: 2026-12-21T05:00:00Z

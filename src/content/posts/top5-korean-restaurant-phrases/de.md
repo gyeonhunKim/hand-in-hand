@@ -2,6 +2,7 @@
 title: "Die 5 wichtigsten koreanischen Sätze im Restaurant: 여기요, 이모, 맛있어요 (So wirst du bedient)"
 description: "Wie rufst du in Korea den Kellner? Was bedeutet 이모 im Restaurant? Fünf koreanische Restaurant-Sätze, die ein Koreaner wirklich benutzt, mit Aussprache, damit du selbstbewusst bestellen kannst."
 category: learn
+level: beginner
 series: top5
 sticker: bibimbap
 pubDate: 2026-11-30T20:31:00Z

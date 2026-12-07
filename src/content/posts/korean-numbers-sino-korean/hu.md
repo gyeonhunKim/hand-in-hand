@@ -2,6 +2,7 @@
 title: "Koreai számok (kínai-koreai): 일, 이, 삼 – 1-től 10 000-ig, árakkal, dátumokkal és telefonszámokkal"
 description: "Tanuld meg a kínai-koreai számokat (일, 이, 삼…) kiejtéssel: 1–10, tízesek, százasok, 만 (10 000), és hogy a koreaiak hogyan használják őket wonban megadott árakhoz, dátumokhoz, percekhez, emeletekhez és telefonszámokhoz. Egy született koreai magyarázza el."
 category: learn
+level: beginner
 sticker: hanguk
 image: /infographics/korean-numbers-sino.png
 pubDate: 2026-12-03T11:30:00Z

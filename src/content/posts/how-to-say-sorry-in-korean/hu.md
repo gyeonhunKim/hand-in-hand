@@ -2,6 +2,7 @@
 title: "Hogy mondod koreaiul, hogy bocsánat? 죄송합니다, 미안해요, 저기요 és 실례합니다 (elnézést)"
 description: "Hogyan kérj bocsánatot és szólíts meg valakit koreaiul? Egy koreai elmagyarázza a joesonghamnida, mianhaeyo és mianhae közti különbséget, a 저기요 és a 실례합니다 használatát, hogyan furakodj át a metrón, és mit válaszolnak a koreaiak egy bocsánatkérésre."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "죄송합니다 · 저기요"
 pubDate: 2026-12-04T12:00:00Z

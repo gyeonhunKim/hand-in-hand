@@ -2,6 +2,7 @@
 title: "„Ich liebe dich\" auf Koreanisch sagen: 사랑해, 사랑해요, 사랑합니다 (Aussprache, Texten und K-Pop)"
 description: "Wie sagt man auf Koreanisch „Ich liebe dich\"? Ein Koreaner erklärt saranghae, saranghaeyo und saranghamnida, zu wem du welche Form sagst, wie man sie ausspricht, wie du „Ich dich auch\", „Ich mag dich\" und „Ich vermisse dich\" sagst und wie Koreaner es in Nachrichten schreiben."
 category: learn
+level: beginner
 sticker: beauty/kbeauty-heart
 thumb: "사랑해 · 사랑해요"
 pubDate: 2026-12-03T10:50:00Z

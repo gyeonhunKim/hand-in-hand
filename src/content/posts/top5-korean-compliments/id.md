@@ -2,6 +2,7 @@
 title: "5 Pujian Bahasa Korea Teratas: 예쁘다, 잘생겼다, 멋있다, 귀엽다, 최고"
 description: "Bagaimana cara memuji seseorang dalam bahasa Korea? Lima pujian yang disukai semua orang Korea, bentuk sopan dan santai, apa yang diucapkan untuk makanan dan tempat, dan cara menjawab saat orang Korea bilang \"No no~\"."
 category: learn
+level: beginner
 series: top5
 sticker: flag
 pubDate: 2026-12-03T12:20:00Z

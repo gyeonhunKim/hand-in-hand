@@ -2,6 +2,7 @@
 title: "Koreanisches Streetfood: 10 Dinge, die du auf einem koreanischen Markt essen solltest (mit koreanischen Namen)"
 description: "Tteokbokki, eomuk, hotteok, gyeranppang, Tornado-Kartoffel… Ein Koreaner stellt 10 Streetfood-Klassiker für Korea vor: was sie sind und wie du sie bestellst."
 category: learn
+level: beginner
 sticker: skewers
 pubDate: 2026-12-01T04:44:00Z
 ---

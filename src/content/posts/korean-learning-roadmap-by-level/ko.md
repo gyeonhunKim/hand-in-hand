@@ -2,6 +2,7 @@
 title: "한국어 공부, 뭐부터? 레벨별 학습 로드맵 (단계마다 무료 레슨)"
 description: "한국어를 어디서부터 시작하고 다음엔 뭘 해야 할까요? 한글부터 K-드라마 슬랭까지, 레벨별로 정리한 학습 순서와 단계별 무료 레슨, TOPIK과의 관계까지."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "레벨별 로드맵"
 pubDate: 2026-12-07T06:00:00Z

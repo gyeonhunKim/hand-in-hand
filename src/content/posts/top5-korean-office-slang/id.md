@@ -2,6 +2,7 @@
 title: "5 Slang Kantor Korea Terpopuler: 칼퇴, 야근, 회식, 월급루팡, 불금 (Apa Artinya?)"
 description: "Apa arti 칼퇴? Atau 회식, 월급루팡, 불금? Lima kata yang dipakai semua pekerja kantoran Korea, dijelaskan oleh seorang Korea yang bekerja di kantor, lengkap dengan contoh."
 category: learn
+level: advanced
 series: top5
 sticker: tower
 pubDate: 2026-12-01T05:00:00Z

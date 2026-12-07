@@ -2,6 +2,7 @@
 title: "Top 5 Korean Dating Slang: 썸, 밀당, 모쏠, 읽씹, 심쿵 (What Do They Mean?)"
 description: "What does 썸 (sseom) mean? Or 읽씹? Five Korean dating slang words every K-drama fan should know, explained by a Korean, with examples you can actually use."
 category: learn
+level: intermediate
 series: top5
 sticker: tiger
 pubDate: 2026-11-30T20:40:00Z

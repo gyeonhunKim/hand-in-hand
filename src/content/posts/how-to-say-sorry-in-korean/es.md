@@ -2,6 +2,7 @@
 title: "Cómo pedir perdón en coreano: 죄송합니다, 미안해요, 저기요 y 실례합니다 (Disculpe)"
 description: "¿Cómo se dice perdón y disculpe en coreano? Un coreano te explica joesonghamnida, mianhaeyo y mianhae, la diferencia entre 저기요 y 실례합니다, cómo abrirte paso entre la gente en el metro y cómo responden los coreanos a una disculpa."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "죄송합니다 · 저기요"
 pubDate: 2026-12-03T12:20:00Z

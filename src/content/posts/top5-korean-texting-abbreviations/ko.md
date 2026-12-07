@@ -2,6 +2,7 @@
 title: "외국인 친구가 꼭 물어보는 카톡 초성 TOP 5 + 20개: ㅇㅇ, ㅇㅋ, ㄹㅇ, ㄱㅅ, ㅠㅠ, ㄴㄴ, ㅊㅋ, ㅇㅈ"
 description: "ㅇㅇ, ㅇㅋ, ㄹㅇ, ㄱㅅ, ㅠㅠ부터 ㄴㄴ, ㅊㅋ, ㅇㅈ까지. 자음만 보내는 한국 카톡과 읽씹, 숫자 1, 네/넵/넹 차이까지 외국인 친구에게 설명해 주세요."
 category: learn
+level: intermediate
 series: top5
 sticker: skewers
 thumb: "ㅇㅇ · ㅇㅋ"

@@ -2,6 +2,7 @@
 title: "Animals in Korean: 30 Animal Names (강아지, 고양이, 호랑이) + Animal Sounds & the Korean Zodiac"
 description: "Animals in Korean by a native Korean: 30 animal names in Hangul with pronunciation, Korean animal sounds (멍멍, 야옹), the 12 zodiac animals (띠), and the animals K-pop idols are compared to."
 category: learn
+level: beginner
 sticker: tiger
 image: /infographics/korean-animals.png
 pubDate: 2026-12-01T05:02:00Z

@@ -2,6 +2,7 @@
 title: "10 koreai álláskeresős szleng: chwijunsaeng, spec, jonbeo és más szavak"
 description: "A szavak, amelyeket a fiatal koreaiak használnak, ha az álláskeresésről beszélnek: 취준생, 스펙, 좋소, 공시생, 중고신입, 존버, 쉬었음 청년 és más kifejezések jelentéssel, példamondatokkal és a mögöttük álló számokkal."
 category: learn
+level: advanced
 series: hot
 sticker: tower
 thumb: "취준생 · job-hunt slang"

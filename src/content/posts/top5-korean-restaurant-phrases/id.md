@@ -2,6 +2,7 @@
 title: "5 Frasa Korea Teratas di Restoran: 여기요, 이모, 맛있어요 (Ucapkan Ini dan Kamu Langsung Dilayani)"
 description: "Bagaimana cara memanggil pelayan di Korea? Apa arti 이모 di restoran? Lima frasa restoran Korea yang benar-benar dipakai orang Korea, lengkap dengan cara pengucapannya, supaya kamu bisa memesan dengan percaya diri."
 category: learn
+level: beginner
 series: top5
 sticker: bibimbap
 pubDate: 2026-11-30T20:31:00Z

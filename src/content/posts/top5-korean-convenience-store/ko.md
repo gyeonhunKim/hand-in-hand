@@ -2,6 +2,7 @@
 title: "외국인 친구가 한국 오면 편의점에서 꼭 사게 할 것 TOP 5 + 계절 간식, 한강라면, 편의점 한국어"
 description: "바나나우유, 삼각김밥, 컵라면, 원플러스원, 도시락에 호빵·한강라면·T-money 충전까지. 외국인 친구에게 알려 주는 한국 편의점 필수템과 계산대 표현."
 category: learn
+level: beginner
 series: top5
 sticker: skewers
 pubDate: 2026-11-30T20:30:00Z

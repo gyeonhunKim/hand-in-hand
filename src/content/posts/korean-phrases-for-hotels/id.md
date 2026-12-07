@@ -2,6 +2,7 @@
 title: "Frasa Bahasa Korea untuk Hotel: Check-in, Check-out, Penitipan Koper, dan Masalah di Kamar (dengan Cara Pengucapan)"
 description: "Pelajari bahasa Korea yang benar-benar kamu pakai di hotel di Korea: check-in dan check-out, penitipan bagasi, Wi-Fi, sarapan, masalah di kamar, dan late check-out, lengkap dengan romanisasi, bentuk sopan yang dipakai orang Korea, dan tips dari seorang Korea."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "체크인 · 짐 맡기기"
 pubDate: 2026-12-03T10:40:00Z

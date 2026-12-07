@@ -2,6 +2,7 @@
 title: "Korean Shopping Phrases: 얼마예요, 깎아 주세요, 입어 봐도 돼요? + Sizes, Refunds, Tax Refund & K-beauty Store Korean"
 description: "Going shopping in Korea? A Korean explains the phrases you'll use every day: price, discount, trying on, paying by card, bags, sizes, exchanges and refunds, tax-free shopping, and what staff say at K-beauty stores like Olive Young."
 category: learn
+level: beginner
 series: top5
 sticker: pouch
 pubDate: 2026-12-01T04:45:00Z

@@ -2,6 +2,7 @@
 title: "Las 5 palabras coreanas que oyes en todos los K-dramas: 헐, 아이고, 어떡해, 잠깐만, 괜찮아"
 description: "¿Qué significa 헐? ¿Y 아이고, 어떡해? Las cinco palabras coreanas que oyes en todos los K-dramas, qué significan de verdad y cuándo las dicen los coreanos, explicadas por un coreano."
 category: learn
+level: beginner
 series: top5
 sticker: palace
 pubDate: 2026-11-30T20:41:00Z

@@ -2,6 +2,7 @@
 title: "Die Wochentage auf Koreanisch (월요일 bis 일요일): Jeder Tag ist nach einem Element benannt"
 description: "Die Wochentage: eine kostenlose Übersicht von einem Koreaner mit Hangul, Aussprache und Bedeutung. Jeder Tag ist nach einem Element benannt!"
 category: learn
+level: beginner
 sticker: tower
 image: /infographics/korean-days-of-the-week.png
 pubDate: 2026-12-18T05:00:00Z

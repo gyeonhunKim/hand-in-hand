@@ -2,6 +2,7 @@
 title: "Top 5 cumplidos en coreano: 예쁘다, 잘생겼다, 멋있다, 귀엽다, 최고"
 description: "¿Cómo se hace un cumplido en coreano? Cinco cumplidos que a todos los coreanos les encanta oír, formas educadas e informales, qué decir sobre la comida y los lugares, y cómo responder cuando un coreano te dice \"No no~\"."
 category: learn
+level: beginner
 series: top5
 sticker: flag
 pubDate: 2026-12-03T12:20:00Z

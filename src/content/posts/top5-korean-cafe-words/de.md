@@ -2,6 +2,7 @@
 title: "Die Top 5 der koreanischen Café-Wörter: 아아, 얼죽아, 카공, 포장, 디저트 맛집"
 description: "Was ist 아아? Warum trinken Koreaner im Winter Iced Americano (얼죽아)? Was ist 카공? Fünf Café-Wörter, die ein Koreaner jeden Tag benutzt, wie du in einem koreanischen Café bestellst und Seouls beste Café-Viertel."
 category: learn
+level: intermediate
 series: top5
 sticker: bubbletea
 pubDate: 2026-12-03T12:20:00Z

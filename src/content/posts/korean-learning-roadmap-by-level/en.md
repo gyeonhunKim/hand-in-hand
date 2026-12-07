@@ -2,6 +2,7 @@
 title: "How to Learn Korean Step by Step: A Level-by-Level Roadmap (Free Lessons for Each Stage)"
 description: "Where do you start with Korean, and what comes next? A native Korean's roadmap from Hangul to K-drama slang, level by level, with free lessons for each stage and how it maps to TOPIK."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "레벨별 로드맵"
 pubDate: 2026-12-07T06:00:00Z

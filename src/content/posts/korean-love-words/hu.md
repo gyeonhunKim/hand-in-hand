@@ -2,6 +2,7 @@
 title: "Szerelmes szavak koreaiul: 사랑해, 보고 싶어, 자기야 kiejtéssel"
 description: "Szerelmes szavak koreaiul: ingyenes táblázat egy anyanyelvi koreaitól hangul írással, kiejtéssel és jelentéssel. A szerelmednek, a párodnak, a biasodnak"
 category: learn
+level: intermediate
 sticker: beauty/cat
 image: /infographics/korean-love-words.png
 pubDate: 2026-12-01T05:06:00Z

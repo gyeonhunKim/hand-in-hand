@@ -2,6 +2,7 @@
 title: "5 Kata Musim Dingin Korea Teratas: 붕어빵, 호떡, 군고구마, 롱패딩, 핫팩"
 description: "Lima kata yang diucapkan semua orang Korea dari Desember sampai Februari: roti berbentuk ikan, pancake manis, ubi jalar panggang, mantel panjang berlapis bulu, dan penghangat tangan. Dijelaskan oleh seorang Korea."
 category: learn
+level: intermediate
 series: top5
 sticker: bibimbap
 pubDate: 2026-12-01T04:00:00Z

@@ -2,6 +2,7 @@
 title: "Cómo decir felicidades en coreano: 축하해, 축하합니다, 축하드려요(+ respuestas, mensajes para tarjetas y comentarios de fans)"
 description: "Cómo decir felicidades en coreano por un triunfo, una graduación, un nuevo trabajo, una boda, un ascenso, el premio de un idol o el fin del servicio militar: chukahae, chukahamnida, chukadeuryeoyo, cómo responder, qué escribir en una tarjeta y las costumbres coreanas de felicitación."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "축하해 · 축하드려요"
 pubDate: 2026-12-03T01:00:00Z

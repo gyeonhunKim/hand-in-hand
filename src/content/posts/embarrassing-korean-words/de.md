@@ -2,6 +2,7 @@
 title: "Peinliche koreanische Wörter: 10 Homonyme und ähnlich klingende Wörter, die jeder Lernende kennen sollte (고추, 노포, 십팔…)"
 description: "Koreanische Wörter mit zwei Bedeutungen oder solche, die nach etwas Unhöflichem klingen: 고추, 노포, 시발점, 십팔, 니가, 보지 마, 개-, 존맛 und mehr. Was sie wirklich bedeuten, warum Koreaner kichern und wie du sie ohne Rotwerden benutzt, erklärt von einem Koreaner."
 category: learn
+level: advanced
 sticker: hanguk
 thumb: "민망 단어 · 동음이의어"
 pubDate: 2026-12-06T07:30:00Z

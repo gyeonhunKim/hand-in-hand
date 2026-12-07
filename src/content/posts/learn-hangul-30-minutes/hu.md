@@ -2,6 +2,7 @@
 title: "Tanuld meg a hangult 30 perc alatt: a koreai ábécé egy koreai magyarázatával (hanggal)"
 description: "A hangul a legkönnyebben megtanulható írásrendszer. Egy koreai lépésről lépésre elmagyarázza a koreai ábécét: 14 mássalhangzó, az alap magánhangzók, hogyan működnek a szótagblokkok, és az első szavak, amiket el tudsz olvasni, hanggal."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "한글 · 30분"
 pubDate: 2026-12-04T12:00:00Z

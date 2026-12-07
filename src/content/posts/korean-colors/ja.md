@@ -2,6 +2,7 @@
 title: "韓国語の色:빨간색、파란색、노란색… 発音つき"
 description: "韓国語の色の無料チャートを、韓国人のネイティブが作成しました。ハングル、発音、意味つきです。あなたの好きな色は何ですか?"
 category: learn
+level: beginner
 sticker: flag
 image: /infographics/korean-colors.png
 pubDate: 2026-12-20T05:00:00Z

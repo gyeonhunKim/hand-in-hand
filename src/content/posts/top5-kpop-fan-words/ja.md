@@ -2,6 +2,7 @@
 title: "韓国人ファンが使うK-popファン用語トップ5:입덕、덕질、직캠、떼창、본진"
 description: "입덕って?덕질って?본진って?韓国のK-popファンが毎日使う5つの言葉を韓国人が解説します。本物の韓国ファンのように話してみましょう。"
 category: learn
+level: intermediate
 series: top5
 sticker: hanbok
 pubDate: 2026-11-30T20:42:00Z

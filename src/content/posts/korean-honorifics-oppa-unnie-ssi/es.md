@@ -2,6 +2,7 @@
 title: "Honoríficos en coreano: oppa, unnie, hyung, noona, -ssi, sunbae (quién llama a quién cómo)"
 description: "¿Cuál es la diferencia entre oppa y hyung? ¿Cuándo se usa -ssi o -nim? Un coreano te explica los honoríficos y los títulos que se oyen en los K-dramas y el K-pop, con una tabla sencilla."
 category: learn
+level: intermediate
 sticker: hanbok
 pubDate: 2026-12-03T08:00:00Z
 words: ["oppa", "eonni", "hyeong", "nuna", "ssi", "seonbae"]

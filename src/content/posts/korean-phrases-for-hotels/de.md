@@ -2,6 +2,7 @@
 title: "Koreanische Sätze fürs Hotel: Check-in, Check-out, Gepäck und Probleme (mit Aussprache)"
 description: "Lerne das Koreanisch, das du im Hotel in Korea wirklich brauchst: Check-in und Check-out, Gepäckaufbewahrung, WLAN, Frühstück, Probleme im Zimmer und späten Check-out, mit Romanisierung, den höflichen Formen, die Koreaner verwenden, und Tipps von einem Koreaner."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "체크인 · 짐 맡기기"
 pubDate: 2026-12-03T10:40:00Z

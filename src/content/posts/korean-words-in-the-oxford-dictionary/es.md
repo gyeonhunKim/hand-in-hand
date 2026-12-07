@@ -2,6 +2,7 @@
 title: "Palabras coreanas en el Oxford English Dictionary: las 26 de 2021 (Hallyu, Mukbang, Aegyo, Daebak, Chimaek…) explicadas"
 description: "En septiembre de 2021, el Oxford English Dictionary añadió 26 palabras de origen coreano. Un coreano te explica todas: hallyu, K-drama, mukbang, aegyo, daebak, skinship, fighting, chimaek, banchan, noona, trot, manhwa y más, además de otras palabras coreanas que ya estaban en inglés."
 category: learn
+level: intermediate
 sticker: hanguk
 pubDate: 2026-12-01T04:20:00Z
 updatedDate: 2026-12-05T12:30:00Z

@@ -2,6 +2,7 @@
 title: "Hogyan írd le a neved koreaiul (hangul)? Egyszerű szabályok + 80 gyakori név"
 description: "Hogyan írjuk koreaiul, hogy John, Sarah, Emma, Michael vagy Lukas? Egy koreai elmagyarázza az angol és európai nevek hangulos leírásának egyszerű szabályait lépésről lépésre, 80 gyakori névvel és bemutatkozással."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "내 이름 · 한글"
 pubDate: 2026-12-03T10:51:00Z

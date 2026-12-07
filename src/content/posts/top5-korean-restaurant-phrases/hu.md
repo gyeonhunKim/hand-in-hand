@@ -2,6 +2,7 @@
 title: "Az 5 legfontosabb koreai kifejezés étteremben: 여기요, 이모, 맛있어요 (Mondd ki őket, és már szolgálnak is ki)"
 description: "Hogyan hívd a pincért Koreában? Mit jelent az 이모 egy étteremben? Öt koreai éttermi kifejezés, amit egy koreai tényleg használ, kiejtéssel, hogy magabiztosan rendelhess."
 category: learn
+level: beginner
 series: top5
 sticker: bibimbap
 pubDate: 2026-11-30T20:31:00Z

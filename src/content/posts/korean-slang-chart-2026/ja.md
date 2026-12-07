@@ -2,6 +2,7 @@
 title: "韓国語スラング2026まとめ表:밤티、럭키비키、킹받네、갓생ほか"
 description: "韓国語スラング2026:韓国人が作った無料の早見表。ハングル、発音、意味つき。韓国の若者が実際に使っている言葉です。"
 category: learn
+level: advanced
 sticker: hanguk
 image: /infographics/korean-slang-2026.png
 pubDate: 2026-12-22T05:00:00Z

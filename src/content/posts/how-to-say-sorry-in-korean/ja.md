@@ -2,6 +2,7 @@
 title: "韓国語で謝る・呼びかける方法：죄송합니다、미안해요、저기요、실례합니다（すみません）"
 description: "韓国語で「ごめんなさい」「すみません」はどう言う？韓国人が、joesonghamnida・mianhaeyo・mianhae、저기요と실례합니다の違い、地下鉄で人の間を通るときの言い方、謝られたときの韓国人の返事を解説します。"
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "죄송합니다 · 저기요"
 pubDate: 2026-12-03T12:20:00Z

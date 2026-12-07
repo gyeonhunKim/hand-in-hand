@@ -2,6 +2,7 @@
 title: "Hogy mondod koreaiul, hogy köszönöm? 감사합니다, 고마워요, 고마워 (és mikor melyiket)"
 description: "Hogyan mondják koreaiul, hogy köszönöm? Egy koreai elmagyarázza a gamsahamnida, gomawoyo és gomawo közti különbséget, kinek melyiket mondd, hogyan válaszolnak rá a koreaiak, és milyen helyzetekben fogod használni egy koreai utazáson: boltban, taxiban, étteremben, szállodában."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "감사합니다 · 고마워"
 pubDate: 2026-12-04T12:00:00Z

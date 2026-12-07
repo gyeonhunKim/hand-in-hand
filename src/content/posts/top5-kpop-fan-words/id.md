@@ -2,6 +2,7 @@
 title: "5 Kata Fandom K-pop Teratas yang Dipakai Fans Korea: 입덕, 덕질, 직캠, 떼창, 본진"
 description: "Apa arti 입덕? 덕질? 본진? Lima kata yang dipakai fans K-pop Korea setiap hari, dijelaskan oleh orang Korea, supaya kamu bisa ngobrol seperti fans Korea sungguhan."
 category: learn
+level: intermediate
 series: top5
 sticker: hanbok
 pubDate: 2026-11-30T20:42:00Z

@@ -2,6 +2,7 @@
 title: "Hogy mondod koreaiul, hogy jó éjszakát és jó reggelt? 잘 자, 안녕히 주무세요, 좋은 아침"
 description: "Hogyan mondják koreaiul, hogy jó éjszakát? Egy koreai elmagyarázza a jal ja, jal jayo és annyeonghi jumuseyo formákat, plusz a jó reggelt, a szép álmokat, és az esti üzeneteket, amiket a párok és az idolok küldenek, kiejtéssel."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "잘 자 · 좋은 아침"
 pubDate: 2026-12-04T12:00:00Z

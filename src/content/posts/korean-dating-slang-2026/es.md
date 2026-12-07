@@ -2,6 +2,7 @@
 title: "Jerga coreana del amor 2026: de “¿vienes a ver a mi gato?” al Hongdae boy, lo que de verdad significan"
 description: "Qué significa de verdad 고양이 보러 갈래 (“¿vienes a ver a mi gato?”) y por qué 라면 먹고 갈래 ya suena a 2001, frases para ligar en coreano, palabras como 썸 y 어장관리, el meme del Hongdae boy, banderas rojas y un test de 10 preguntas."
 category: learn
+level: advanced
 sticker: tiger
 thumb: "고양이 보러 갈래?"
 image: /photos/kto-hongdae.webp

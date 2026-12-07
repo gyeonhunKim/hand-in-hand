@@ -2,6 +2,7 @@
 title: "El clima en coreano: cómo decir que hace frío, calor, llueve o nieva"
 description: "Palabras coreanas del clima: una tabla gratuita hecha por un coreano nativo con Hangul, pronunciación y significado. ¿Qué tiempo hace donde vives?"
 category: learn
+level: beginner
 sticker: tower
 image: /infographics/korean-weather.png
 pubDate: 2026-12-21T05:00:00Z

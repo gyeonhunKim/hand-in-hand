@@ -2,6 +2,7 @@
 title: "Koreai kifejezések szállodához: bejelentkezés, kijelentkezés, poggyász és problémák (kiejtéssel)"
 description: "Tanuld meg azt a koreait, amit tényleg használni fogsz egy koreai szállodában: be- és kijelentkezés, csomagmegőrzés, Wi-Fi, reggeli, szobaproblémák és késői kijelentkezés, átírással, a személyzettel használt udvarias formákkal és egy koreai tippjeivel."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "체크인 · 짐 맡기기"
 pubDate: 2026-12-03T10:40:00Z

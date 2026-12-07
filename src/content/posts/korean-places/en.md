@@ -2,6 +2,7 @@
 title: "Places in Korean: 30+ Place Words (편의점, 지하철역, 화장실) + How to Ask \"Where Is…?\" and Understand Directions"
 description: "Places in Korean by a native Korean: 30+ place names in Hangul with pronunciation, how to ask 어디예요?, understand directions (left, right, straight, exit numbers), and the place words on Seoul signs."
 category: learn
+level: beginner
 sticker: tower
 image: /infographics/korean-places.png
 pubDate: 2026-12-01T05:05:00Z

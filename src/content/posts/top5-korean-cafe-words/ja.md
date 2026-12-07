@@ -2,6 +2,7 @@
 title: "韓国カフェ用語トップ5:아아、얼죽아、카공、포장、디저트 맛집"
 description: "아아って何?なぜ韓国人は冬でもアイスアメリカーノを飲むの(얼죽아)?카공とは?韓国人が毎日使うカフェ用語5つ、韓国のカフェでの注文のしかた、ソウルのおすすめカフェエリアを紹介します。"
 category: learn
+level: intermediate
 series: top5
 sticker: bubbletea
 pubDate: 2026-12-03T12:20:00Z

@@ -2,6 +2,7 @@
 title: "Hogyan mondjuk koreaiul, hogy „Boldog karácsonyt”: 메리 크리스마스 és 15 karácsonyi szó"
 description: "Hogyan mondjuk koreaiul, hogy Boldog karácsonyt? Egy koreai elmagyarázza a 메리 크리스마스 kifejezést, az udvarias 즐거운 성탄절 보내세요 köszöntést, a karácsonyi szavakat, mint a 산타 할아버지 és a 화이트 크리스마스, mit érdemes írni a képeslapra, és hogyan töltik valójában a karácsonyt a koreaiak."
 category: learn
+level: beginner
 sticker: cat/party
 thumb: "메리 크리스마스"
 pubDate: 2026-12-03T11:15:00Z

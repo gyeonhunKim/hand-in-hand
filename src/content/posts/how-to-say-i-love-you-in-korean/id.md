@@ -2,6 +2,7 @@
 title: "Cara Bilang \"Aku Cinta Kamu\" dalam Bahasa Korea: 사랑해, 사랑해요, 사랑합니다 (Pengucapan, Chat, dan K-pop)"
 description: "Bagaimana cara bilang aku cinta kamu dalam bahasa Korea? Orang Korea menjelaskan saranghae, saranghaeyo, dan saranghamnida, diucapkan ke siapa, cara melafalkannya, cara bilang aku juga cinta kamu, aku suka kamu, dan aku kangen kamu, serta cara orang Korea menulisnya di chat."
 category: learn
+level: beginner
 sticker: beauty/kbeauty-heart
 thumb: "사랑해 · 사랑해요"
 pubDate: 2026-12-03T10:50:00Z

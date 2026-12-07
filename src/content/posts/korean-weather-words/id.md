@@ -2,6 +2,7 @@
 title: "Cuaca dalam Bahasa Korea: Cara Bilang Dingin, Panas, Hujan, atau Salju"
 description: "Kosakata cuaca bahasa Korea: chart gratis dari orang Korea asli lengkap dengan Hangul, cara baca, dan artinya. Bagaimana cuaca di tempatmu?"
 category: learn
+level: beginner
 sticker: tower
 image: /infographics/korean-weather.png
 pubDate: 2026-12-21T05:00:00Z

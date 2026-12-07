@@ -2,6 +2,7 @@
 title: "韓国語の「場所」: 편의점, 병원, 지하철역, 공항 + 「…はどこですか?」"
 description: "韓国語の「場所」を表す単語を、韓国人が作った無料チャートで学ぼう。ハングル、発音、意味つき。どこに行きますか?"
 category: learn
+level: beginner
 sticker: tower
 image: /infographics/korean-places.png
 pubDate: 2026-12-01T05:05:00Z

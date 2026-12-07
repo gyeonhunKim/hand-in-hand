@@ -2,6 +2,7 @@
 title: "2026年に若い韓国人が使う韓国語スラングTOP5(韓国人の友達に笑われるかも)"
 description: "밤티、ㅈㅈ、아자스、킹받네、럭키비키:今まさに若い韓国人が使っている韓国語スラング5つを、韓国人が使い方や使ってはいけない場面と一緒に解説します。"
 category: learn
+level: intermediate
 series: top5
 sticker: hanguk
 pubDate: 2026-11-30T20:30:00Z

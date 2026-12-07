@@ -2,6 +2,7 @@
 title: "Korean Office Slang: 칼퇴, 야근, 회식, 월급루팡, 불금 + 15 More Work Words from K-dramas"
 description: "What does 칼퇴 mean? Or 회식, 월급루팡, 불금, 사바사, 꼰대? Korean office workers have their own language. A Korean explains 20 work words with examples, job titles (대리, 과장, 부장), and polite workplace phrases you hear in every office K-drama."
 category: learn
+level: advanced
 series: top5
 sticker: tower
 pubDate: 2026-12-01T05:00:00Z

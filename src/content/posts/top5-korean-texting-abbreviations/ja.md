@@ -2,6 +2,7 @@
 title: "韓国語のLINE・チャット略語トップ5:ㅇㅇ、ㅇㅋ、ㄹㅇ、ㄱㅅ、ㅠㅠ(どんな意味?)"
 description: "韓国語の ㅇㅇ ってどんな意味?ㄹㅇ、ㄱㅅ、ㅠㅠ は?韓国人は子音だけでメッセージを送ります。よく見かける5つを、韓国人がわかりやすく解説します。"
 category: learn
+level: intermediate
 series: top5
 sticker: skewers
 thumb: "ㅇㅇ · ㅇㅋ"

@@ -2,6 +2,7 @@
 title: "K-드라마에 매번 나오는 한국어 TOP 5: 헐, 아이고, 어떡해, 잠깐만, 괜찮아"
 description: "자막마다 다르게 번역되는 드라마 단골 대사 다섯 개. 외국인 친구에게 진짜 뜻을 알려 주세요."
 category: learn
+level: beginner
 series: top5
 sticker: palace
 pubDate: 2026-11-30T20:41:00Z

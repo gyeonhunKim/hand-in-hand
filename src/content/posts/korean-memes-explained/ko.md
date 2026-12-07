@@ -2,6 +2,7 @@
 title: "외국인 친구에게 설명하는 한국 밈 10개: 중꺾마, 오히려 좋아, 알잘딱깔센"
 description: "아이돌 라이브 방송에서 '오히려 좋아', '가보자고'를 듣고 궁금해하는 외국인 친구에게. 한국 밈과 인터넷 유행어 10개의 뜻, 유래, 쓰는 법을 예문과 함께 정리했어요."
 category: learn
+level: advanced
 sticker: hanguk
 pubDate: 2026-12-03T12:20:00Z
 sources:

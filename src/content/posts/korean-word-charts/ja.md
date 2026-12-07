@@ -2,6 +2,7 @@
 title: "無料の韓国語ワードチャート:気持ち・K-ドラマのリアクション・サバイバルフレーズ・食べ物・K-popファン用語"
 description: "韓国人ネイティブが作った無料の韓国語単語チャート5枚。ハングル・発音・意味つきの45語を収録。保存して、印刷して、シェアしてね。"
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "단어표"
 pubDate: 2026-11-30T23:30:00Z

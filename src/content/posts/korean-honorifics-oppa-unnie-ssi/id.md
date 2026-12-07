@@ -2,6 +2,7 @@
 title: "Panggilan Hormat dalam Bahasa Korea: Oppa, Unnie, Hyung, Noona, -ssi, Sunbae (Siapa Memanggil Siapa)"
 description: "Apa beda oppa dan hyung? Kapan memakai -ssi atau -nim? Orang Korea menjelaskan panggilan hormat dan sebutan nama yang kamu dengar di K-drama dan K-pop, dengan tabel sederhana."
 category: learn
+level: intermediate
 sticker: hanbok
 pubDate: 2026-12-03T08:00:00Z
 words: ["oppa", "eonni", "hyeong", "nuna", "ssi", "seonbae"]

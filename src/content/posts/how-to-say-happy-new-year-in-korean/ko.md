@@ -2,6 +2,7 @@
 title: "새해 복 많이 받으세요, 외국인 친구에게 뜻과 발음 설명하기"
 description: "새해 복 많이 받으세요의 뜻과 발음, 반말 버전, 새해 문자 문구, 양력 1월 1일과 설날에 두 번 하는 이유까지."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "새해 복 많이 받으세요"
 pubDate: 2026-12-03T01:00:00Z

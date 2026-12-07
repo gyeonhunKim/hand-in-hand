@@ -2,6 +2,7 @@
 title: "해외 팬에게 알려 주는 K-pop 덕질 용어 TOP 5: 입덕, 덕질, 직캠, 떼창, 본진"
 description: "입덕, 덕질, 직캠, 떼창, 본진. 해외 팬들이 궁금해하는 한국 팬덤 용어 다섯 개."
 category: learn
+level: intermediate
 series: top5
 sticker: hanbok
 pubDate: 2026-11-30T20:42:00Z

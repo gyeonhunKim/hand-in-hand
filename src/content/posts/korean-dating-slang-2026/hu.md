@@ -2,6 +2,7 @@
 title: "Koreai randiszleng 2026: a „megnézed a macskámat?”-tól a Hongdae boyig – mit jelent valójában?"
 description: "Mit jelent valójában a 고양이 보러 갈래 („megnézed a macskámat?”), és miért hangzik ma 2001-esnek a 라면 먹고 갈래, koreai flörtölős mondatok, szavak, mint a 썸 és a 어장관리, a Hongdae boy mém, intő jelek és egy 10 kérdéses kvíz."
 category: learn
+level: advanced
 sticker: tiger
 thumb: "고양이 보러 갈래?"
 image: /photos/kto-hongdae.webp

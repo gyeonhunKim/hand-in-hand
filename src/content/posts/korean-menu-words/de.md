@@ -2,6 +2,7 @@
 title: "Wie du eine koreanische Speisekarte liest: 30 Wörter (Jjigae, Tang, Bokkeum, Gui…), die jedes Restaurant entschlüsseln"
 description: "Du kannst eine koreanische Speisekarte nicht lesen? Ein Koreaner erklärt die 30 Wörter, mit denen du fast jeden Gerichtsnamen verstehst: Zubereitungsarten (gui, bokkeum, jjim, jeon), Suppen und Eintöpfe (guk, tang, jjigae), Hauptzutaten, Schärfegrade, Portionswörter und Tricks für Menütafeln, mit echten Beispielen."
 category: learn
+level: beginner
 sticker: bibimbap
 thumb: "찌개 · 볶음 · 구이"
 pubDate: 2026-12-03T12:20:00Z

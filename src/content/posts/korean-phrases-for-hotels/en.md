@@ -2,6 +2,7 @@
 title: "Korean Phrases for Hotels: Check-in, Check-out, Luggage and Problems (with Pronunciation)"
 description: "Learn the Korean you'll actually use at a hotel in Korea: check-in and check-out, luggage storage, Wi-Fi, breakfast, room problems and late check-out, with romanisation, the polite forms Koreans use and tips from a Korean."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "체크인 · 짐 맡기기"
 pubDate: 2026-12-03T10:40:00Z

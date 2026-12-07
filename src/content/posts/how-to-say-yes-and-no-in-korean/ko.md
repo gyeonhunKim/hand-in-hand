@@ -2,6 +2,7 @@
 title: "외국인 친구가 헷갈려하는 한국어 '네'와 '아니요': 부정 질문에 대답하는 법"
 description: "한국어 네, 예, 응, 아니요, 아니의 차이와 외국인이 가장 헷갈려하는 부정 질문 대답법, 문자에서 쓰는 ㅇㅇ, ㄴㄴ까지 외국인 친구에게 알려 주세요."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "네 · 아니요"
 pubDate: 2026-12-03T12:20:00Z

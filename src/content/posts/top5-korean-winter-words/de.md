@@ -2,6 +2,7 @@
 title: "Die Top 5 der koreanischen Winterwörter: 붕어빵, 호떡, 군고구마, 롱패딩, 핫팩"
 description: "Die fünf Wörter, die jeder Koreaner von Dezember bis Februar sagt: fischförmiges Gebäck, süße Pfannkuchen, gebackene Süßkartoffeln, der lange Steppmantel und Handwärmer. Erklärt von einem Koreaner."
 category: learn
+level: intermediate
 series: top5
 sticker: bibimbap
 pubDate: 2026-12-01T04:00:00Z

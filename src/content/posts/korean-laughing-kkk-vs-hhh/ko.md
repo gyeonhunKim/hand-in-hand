@@ -2,6 +2,7 @@
 title: "ㅋㅋㅋ vs ㅎㅎ: 외국인 친구에게 알려 주는 한국 채팅 자음"
 description: "ㅋㅋㅋ와 ㅎㅎ의 차이, ㅠㅠ, ㄷㄷ, ㅇㅇ, ㄱㄱ 뜻을 외국인 친구에게 설명하듯 정리했어요."
 category: learn
+level: intermediate
 sticker: hanguk
 thumb: "ㅋㅋㅋ · ㅎㅎ"
 pubDate: 2026-12-03T12:20:00Z

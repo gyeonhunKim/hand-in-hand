@@ -2,6 +2,7 @@
 title: "Drinks in Korean: Coffee, Tea, Soju & Café Orders (아이스 아메리카노 주세요) with Pronunciation"
 description: "Drinks in Korean by a native Korean: drink names in Hangul with pronunciation, how to order at a Korean café (size, ice, takeaway), Korean teas, convenience-store drinks, and soju and beer phrases."
 category: learn
+level: beginner
 sticker: bubbletea
 image: /infographics/korean-drinks.png
 pubDate: 2026-12-01T05:03:00Z

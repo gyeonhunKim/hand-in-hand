@@ -2,6 +2,7 @@
 title: "Bebidas en coreano: 커피, 차, 물, 맥주, 소주 + Cómo pedir"
 description: "Bebidas en coreano: una tabla gratuita hecha por un coreano nativo con hangul, pronunciación y significado. Pide tu bebida en coreano"
 category: learn
+level: beginner
 sticker: bubbletea
 image: /infographics/korean-drinks.png
 pubDate: 2026-12-01T05:03:00Z

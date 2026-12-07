@@ -2,6 +2,7 @@
 title: "Die 5 wichtigsten koreanischen Chat-Abkürzungen: ㅇㅇ, ㅇㅋ, ㄹㅇ, ㄱㅅ, ㅠㅠ (Was bedeuten sie?)"
 description: "Was bedeutet ㅇㅇ auf Koreanisch? Oder ㄹㅇ, ㄱㅅ, ㅠㅠ? Koreaner schreiben in Konsonanten. Hier sind die fünf, die dir am häufigsten begegnen, erklärt von einem Koreaner."
 category: learn
+level: intermediate
 series: top5
 sticker: skewers
 thumb: "ㅇㅇ · ㅇㅋ"

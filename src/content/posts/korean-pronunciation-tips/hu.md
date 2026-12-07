@@ -2,6 +2,7 @@
 title: "Koreai kiejtési útmutató: a hangok, amelyeket a külföldiek nehezen tanulnak meg (ㅓ vs ㅗ, ㄱ ㅋ ㄲ, batchim), és hogyan mondják valójában, hogy Szöul"
 description: "Egy koreai elmagyarázza a külföldiek számára legnehezebb koreai hangokat: ㅓ vs ㅗ, ㅡ, ㄹ, egyszerű, hehezetes és feszes mássalhangzók, batchim, valamint a leírást megváltoztató hangszabályok (음악 → 으막, 합니다 → 함니다). Azt is megtudod, hogyan mondd úgy a Szöul (Seoul), Kjongbokkung (Gyeongbokgung) és Hongde (Hongdae) szavakat, mint a helyiek."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "발음 · 어 오"
 pubDate: 2026-12-03T11:51:00Z

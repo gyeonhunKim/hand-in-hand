@@ -2,6 +2,7 @@
 title: "10 palabras de jerga coreana sobre buscar trabajo: Chwijunsaeng, Spec, Jonbeo y más"
 description: "Las palabras que usan los jóvenes coreanos cuando hablan de buscar trabajo: 취준생, 스펙, 좋소, 공시생, 중고신입, 존버, 쉬었음 청년 y más, con significados, frases de ejemplo y las cifras que hay detrás."
 category: learn
+level: advanced
 series: hot
 sticker: tower
 thumb: "취준생 · job-hunt slang"

@@ -2,6 +2,7 @@
 title: "외국인 친구에게 알려 주는 '사랑해' 말하는 법: 사랑해, 사랑해요, 사랑합니다 (발음, 문자, K-팝)"
 description: "사랑해, 사랑해요, 사랑합니다는 누구에게 쓸까요? 외국인 친구에게 발음, '나도 사랑해', 좋아해, 보고 싶어, 고백 문화, 한국 사람들이 문자로 쓰는 법까지 알려 주세요."
 category: learn
+level: beginner
 sticker: beauty/kbeauty-heart
 thumb: "사랑해 · 사랑해요"
 pubDate: 2026-12-03T10:50:00Z

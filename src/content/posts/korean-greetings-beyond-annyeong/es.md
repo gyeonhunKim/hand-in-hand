@@ -2,6 +2,7 @@
 title: "Saludos en coreano más allá de Annyeong: 20 hola y adiós que los coreanos usan de verdad"
 description: "Ya conoces annyeonghaseyo. Un coreano te explica los saludos que se usan de verdad: informal vs. formal, ¿has comido?, cuánto tiempo sin verte, gracias por el trabajo de hoy, las dos despedidas, lo que dicen en las tiendas, las reverencias, los saludos por teléfono y mensaje, y los deseos en días festivos."
 category: learn
+level: beginner
 sticker: hanguk
 pubDate: 2026-12-03T11:50:00Z
 thumb: "안녕하세요 · 수고하셨습니다"

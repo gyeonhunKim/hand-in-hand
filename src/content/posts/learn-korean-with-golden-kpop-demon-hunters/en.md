@@ -2,6 +2,7 @@
 title: "Learn Korean with “Golden”: What 영원히 깨질 수 없는 Means (and 10 KPop Demon Hunters Words)"
 description: "The Korean line everyone sings in KPop Demon Hunters' “Golden”, word by word: 영원히 깨질 수 없는, how to pronounce it, the grammar inside, and 10 more Korean words from the film (혼문, 저승사자, 사자, 갓, 까치, 호랑이). With a quiz."
 category: learn
+level: intermediate
 sticker: hanguk
 thumb: "골든으로 한국어"
 image: /photos/art-music-stage.webp

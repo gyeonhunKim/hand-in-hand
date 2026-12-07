@@ -2,6 +2,7 @@
 title: "외국인 친구가 제일 헷갈리는 한국어 가족 호칭: 언니·오빠·누나·형, 이모·고모·삼촌까지"
 description: "한국인이 직접 만든 무료 단어표: 엄마, 아빠부터 언니·오빠·누나·형, 외가와 친가, 이모·고모·삼촌, 시어머니·장모님, 그리고 식당 이모와 K-pop 형 라인까지. 외국인 친구에게 그대로 보내 주세요."
 category: learn
+level: beginner
 sticker: hanbok
 image: /infographics/korean-family-words.png
 pubDate: 2026-12-19T05:00:00Z

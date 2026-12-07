@@ -2,6 +2,7 @@
 title: "Top 5 palabras de fans de K-pop que usan los fans coreanos: 입덕, 덕질, 직캠, 떼창, 본진"
 description: "¿Qué significa 입덕? ¿Y 덕질? ¿Y 본진? Cinco palabras que los fans coreanos de K-pop usan todos los días, explicadas por un coreano, para que hables como un auténtico fan coreano."
 category: learn
+level: intermediate
 series: top5
 sticker: hanbok
 pubDate: 2026-11-30T20:42:00Z

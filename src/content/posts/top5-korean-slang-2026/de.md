@@ -2,6 +2,7 @@
 title: "Die Top 5 der koreanischen Slang-Wörter, die junge Koreaner 2026 benutzen (deine koreanischen Freunde werden lachen)"
 description: "밤티, ㅈㅈ, 아자스, 킹받네, 럭키비키: fünf koreanische Slang-Wörter, die junge Koreaner gerade wirklich benutzen, erklärt von einem Koreaner, mit Aussprache und Hinweisen, wann du sie lieber nicht verwendest."
 category: learn
+level: intermediate
 series: top5
 sticker: hanguk
 pubDate: 2026-11-30T20:30:00Z

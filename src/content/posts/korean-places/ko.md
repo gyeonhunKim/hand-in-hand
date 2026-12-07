@@ -2,6 +2,7 @@
 title: "외국인 친구에게 알려 주는 한국어 장소 이름과 길 묻기 표현"
 description: "편의점, 지하철역, 화장실부터 길 묻기, 방향 표현, 지하철 출구 번호까지. 외국인 친구에게 보내 주세요."
 category: learn
+level: beginner
 sticker: tower
 image: /infographics/korean-places.png
 pubDate: 2026-12-01T05:05:00Z

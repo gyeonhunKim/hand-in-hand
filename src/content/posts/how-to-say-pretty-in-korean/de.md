@@ -2,6 +2,7 @@
 title: "Hübsch, süß & gutaussehend auf Koreanisch sagen: 예뻐, 귀여워, 잘생겼다, 멋있다"
 description: "Wie sagt man „hübsch“ auf Koreanisch, dazu süß, wunderschön, gutaussehend und cool: yeppeo, gwiyeowo, areumdawo, jalsaenggyeotda und meosisseo, mit Aussprache, höflichen Formen und den Komplimenten, die Fans an Idols schreiben."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "예뻐 · 귀여워 · 멋있다"
 pubDate: 2026-12-03T01:00:00Z

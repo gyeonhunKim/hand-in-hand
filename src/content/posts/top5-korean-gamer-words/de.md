@@ -2,6 +2,7 @@
 title: "Top 5 koreanische Gamer-Wörter: PC방, 캐리, 버스, 트롤, 존버"
 description: "Du zockst mit Koreanern? Fünf koreanische Gaming-Wörter, die du in jedem Match hörst (PC bang, carry, bus, troll, jonbeo), Chat-Kürzel wie ㅈㅈ und ㄱㄱ und die Orte, an denen Gamer in Seoul abhängen, von PC bangs bis zur Esports-Arena LoL Park."
 category: learn
+level: intermediate
 series: top5
 sticker: flag
 pubDate: 2026-12-03T12:20:00Z

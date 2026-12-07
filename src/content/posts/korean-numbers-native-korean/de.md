@@ -2,6 +2,7 @@
 title: "Koreanische Zahlen (rein koreanisch): 하나, 둘, 셋 von 1 bis 99, für Alter, Uhrzeit und Zählen"
 description: "Lerne die rein koreanischen Zahlen (하나, 둘, 셋…) mit Aussprache: 1–10, die Zehner bis 99, wie sie sich vor Zählwörtern verändern (한 개, 두 명, 스무 살) und wann Koreaner sie benutzen: Alter, Uhrzeit, Dinge und Personen zählen."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "하나 · 둘"
 image: /infographics/korean-numbers-native.png

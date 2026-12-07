@@ -2,6 +2,7 @@
 title: "Kostenlose Hangul-Tabelle zum Ausdrucken (PDF): das koreanische Alphabet mit Aussprache"
 description: "Lade eine kostenlose, druckbare Hangul-Tabelle von einem Koreaner herunter: alle 14 Konsonanten, 5 Doppelkonsonanten, 10 Vokale und 11 zusammengesetzte Vokale mit Aussprache, auf einer A4-Seite. PDF und PNG."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "한글 · 표"
 image: /downloads/hangul-chart.png

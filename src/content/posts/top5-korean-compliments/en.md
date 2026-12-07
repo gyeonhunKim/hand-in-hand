@@ -2,6 +2,7 @@
 title: "Top 5 Korean Compliments: 예쁘다, 잘생겼다, 멋있다, 귀엽다, 최고"
 description: "How do you compliment someone in Korean? Five compliments every Korean loves to hear, polite and casual forms, what to say about food and places, and how to answer when a Korean says \"No no~\"."
 category: learn
+level: beginner
 series: top5
 sticker: flag
 pubDate: 2026-12-03T12:20:00Z

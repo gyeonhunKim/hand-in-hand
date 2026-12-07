@@ -2,6 +2,7 @@
 title: "How to Say Goodbye in Korean: 안녕히 가세요 vs 안녕히 계세요 (and Casual 잘 가, 안녕)"
 description: "How do you say goodbye in Korean? A Korean explains annyeonghi gaseyo vs annyeonghi gyeseyo (who leaves, who stays), casual jal ga and annyeong, see you later, and what to say on the phone or in a shop."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "안녕히 가세요 · 계세요"
 pubDate: 2026-12-03T01:00:00Z

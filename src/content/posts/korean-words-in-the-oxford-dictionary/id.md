@@ -2,6 +2,7 @@
 title: "Kata Korea di Oxford English Dictionary: Semua 26 Kata dari 2021 (Hallyu, Mukbang, Aegyo, Daebak, Chimaek…) Dijelaskan"
 description: "Pada September 2021, Oxford English Dictionary menambahkan 26 kata asal Korea. Seorang Korea menjelaskan semuanya: hallyu, K-drama, mukbang, aegyo, daebak, skinship, fighting, chimaek, banchan, noona, trot, manhwa dan masih banyak lagi, plus kata-kata Korea lama yang sudah ada di dalam bahasa Inggris."
 category: learn
+level: intermediate
 sticker: hanguk
 pubDate: 2026-12-01T04:20:00Z
 updatedDate: 2026-12-05T12:30:00Z

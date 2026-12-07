@@ -2,6 +2,7 @@
 title: "외국인 친구에게 알려 줄 쇼핑 한국어: 얼마예요, 깎아 주세요, 입어 봐도 돼요? + 사이즈, 환불, 택스 리펀드"
 description: "명동, 홍대에서 쇼핑하는 외국인 친구에게 알려 주면 좋은 문장: 가격, 흥정, 입어 보기, 결제, 사이즈, 교환·환불, 택스 리펀드, 직원이 하는 말까지."
 category: learn
+level: beginner
 series: top5
 sticker: pouch
 pubDate: 2026-12-01T04:45:00Z

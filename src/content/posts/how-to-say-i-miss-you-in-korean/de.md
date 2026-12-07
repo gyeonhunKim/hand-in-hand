@@ -2,6 +2,7 @@
 title: "Ich vermisse dich auf Koreanisch: 보고 싶어, 보고 싶어요 (mit Aussprache)"
 description: "Wie sagt man auf Koreanisch „Ich vermisse dich“? Ein Koreaner erklärt bogo sipeo, bogo sipeoyo und bogo sipseumnida, was sie wörtlich bedeuten, wie du antwortest und welche K-Pop-Songs und Fan-Schilder den Ausdruck nutzen."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "보고 싶어"
 pubDate: 2026-12-03T12:20:00Z

@@ -2,6 +2,7 @@
 title: "韓国のミーム10選を解説：중꺾마、오히려 좋아、알잘딱깔센ほか（アイドルがライブで言っている言葉）"
 description: "アイドルのライブ配信で「ohiryeo joa」や「gabojago」を耳にしたことはありませんか？韓国人が、韓国のミームやネットでよく使われるフレーズ10個の意味・由来・使い方を例文つきで解説します。"
 category: learn
+level: advanced
 sticker: hanguk
 pubDate: 2026-12-03T12:20:00Z
 sources:

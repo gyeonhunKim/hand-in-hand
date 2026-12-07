@@ -2,6 +2,7 @@
 title: "예뻐·귀여워·잘생겼다·멋있다 영어로? 외국인 친구에게 칭찬 표현 설명하기"
 description: "예뻐, 귀여워, 아름다워, 잘생겼다, 멋있다의 차이와 존댓말, 더 세게 말하는 법, 팬들이 아이돌에게 쓰는 칭찬까지 정리."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "예뻐 · 귀여워 · 멋있다"
 pubDate: 2026-12-03T01:00:00Z

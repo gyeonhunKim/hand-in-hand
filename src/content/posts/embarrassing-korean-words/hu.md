@@ -2,6 +2,7 @@
 title: "Kínos koreai szavak: 10 azonos alakú és hasonló hangzású szó, amit minden tanulónak ismernie kell (고추, 노포, 십팔…)"
 description: "Koreai szavak, amelyeknek két jelentésük van, vagy durvának hangzanak: 고추, 노포, 시발점, 십팔, 니가, 보지 마, 개-, 존맛 és a többi. Mit jelentenek valójában, miért kuncognak rajtuk a koreaiak, és hogyan használd őket elpirulás nélkül, egy koreai magyarázatával."
 category: learn
+level: advanced
 sticker: hanguk
 thumb: "민망 단어 · 동음이의어"
 pubDate: 2026-12-06T07:30:00Z

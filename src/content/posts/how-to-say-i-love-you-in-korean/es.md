@@ -2,6 +2,7 @@
 title: "Cómo decir «te quiero» y «te amo» en coreano: 사랑해, 사랑해요, 사랑합니다 (pronunciación, mensajes y K-pop)"
 description: "¿Cómo se dice te quiero o te amo en coreano? Un coreano te explica saranghae, saranghaeyo y saranghamnida, a quién decirle cada uno, cómo pronunciarlos, cómo responder «yo también», decir «me gustas» y «te extraño», y cómo lo escriben los coreanos en mensajes."
 category: learn
+level: beginner
 sticker: beauty/kbeauty-heart
 thumb: "사랑해 · 사랑해요"
 pubDate: 2026-12-03T10:50:00Z

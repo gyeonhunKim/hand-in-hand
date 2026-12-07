@@ -2,6 +2,7 @@
 title: "Ja und Nein auf Koreanisch: 네, 응, 아니요 (und das „Ja“, das Nein bedeutet)"
 description: "Wie sagt man Ja und Nein auf Koreanisch? Ein Koreaner erklärt ne, ye, eung, aniyo und ani, die knifflige Antwort auf verneinte Fragen und die lockeren Laute, die Koreaner stattdessen benutzen, mit Aussprache."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "네 · 아니요"
 pubDate: 2026-12-03T12:20:00Z

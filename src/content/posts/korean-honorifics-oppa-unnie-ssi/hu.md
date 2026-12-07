@@ -2,6 +2,7 @@
 title: "Koreai megszólítások: oppa, unnie, hyung, noona, -ssi, sunbae (ki kit hogyan hív)"
 description: "Mi a különbség az oppa és a hyung között? Mikor használd a -ssi vagy a -nim végződést? Egy koreai elmagyarázza a K-drámákban és a K-popban hallható koreai megszólításokat, egy egyszerű táblázattal."
 category: learn
+level: intermediate
 sticker: hanbok
 pubDate: 2026-12-04T12:00:00Z
 words: ["oppa", "eonni", "hyeong", "nuna", "ssi", "seonbae"]

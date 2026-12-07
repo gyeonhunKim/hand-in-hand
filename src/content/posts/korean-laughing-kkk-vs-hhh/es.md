@@ -2,6 +2,7 @@
 title: "ㅋㅋㅋ vs ㅎㅎ: Cómo se ríen los coreanos por mensaje (y qué significan ㅠㅠ, ㄷㄷ, ㅇㅇ)"
 description: "¿Qué significa ㅋㅋㅋ? ¿Es diferente ㅎㅎ? Un coreano te explica las risas en los mensajes de texto en coreano (y por qué una sola ㅋ suena fría), además de las reacciones solo con consonantes más comunes: ㅠㅠ, ㄷㄷ, ㅇㅇ, ㄱㄱ, ㅇㅋ, ㅊㅋ, con ejemplos de chats."
 category: learn
+level: intermediate
 sticker: hanguk
 thumb: "ㅋㅋㅋ · ㅎㅎ"
 pubDate: 2026-12-03T12:20:00Z

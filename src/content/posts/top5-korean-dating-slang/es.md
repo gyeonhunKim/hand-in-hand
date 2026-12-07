@@ -2,6 +2,7 @@
 title: "Top 5 de jerga coreana del amor: 썸, 밀당, 모쏠, 읽씹, 심쿵 (¿qué significan?)"
 description: "¿Qué significa 썸 (sseom)? ¿Y 읽씹? Cinco palabras de jerga coreana sobre el amor que todo fan de los K-dramas debería conocer, explicadas por un coreano, con ejemplos que de verdad puedes usar."
 category: learn
+level: intermediate
 series: top5
 sticker: tiger
 pubDate: 2026-11-30T20:40:00Z

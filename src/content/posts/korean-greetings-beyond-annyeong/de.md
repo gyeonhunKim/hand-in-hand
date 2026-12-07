@@ -2,6 +2,7 @@
 title: "Koreanische Begrüßungen jenseits von Annyeong: 20 Hallos und Abschiede, die Koreaner wirklich benutzen"
 description: "Du kennst annyeonghaseyo. Ein Koreaner erklärt die Begrüßungen, die Koreaner wirklich benutzen: locker vs. höflich, hast du schon gegessen?, lange nicht gesehen, danke für die gute Arbeit heute, die zwei Abschiede, was das Personal im Geschäft sagt, Verbeugen, Begrüßungen am Telefon und per Nachricht sowie Feiertagswünsche."
 category: learn
+level: beginner
 sticker: hanguk
 pubDate: 2026-12-03T11:50:00Z
 thumb: "안녕하세요 · 수고하셨습니다"

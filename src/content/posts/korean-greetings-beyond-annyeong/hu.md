@@ -2,6 +2,7 @@
 title: "Koreai köszönések az annyeongon túl: 20 köszönés és búcsú, amit a koreaiak tényleg használnak"
 description: "Az annyeonghaseyót már ismered. Egy koreai elmagyarázza, hogyan köszönnek tényleg a koreaiak: tegező és udvarias formák, ettél már?, rég nem láttalak, köszönöm a mai munkát, a kétféle búcsú, mit mondanak az eladók, meghajlás, telefonos és üzenetes köszönések, ünnepi jókívánságok."
 category: learn
+level: beginner
 sticker: hanguk
 pubDate: 2026-12-04T12:00:00Z
 thumb: "안녕하세요 · 수고하셨습니다"

@@ -2,6 +2,7 @@
 title: "Colours in Korean: 25 Colour Words (빨간색, 파란색, 노란색) + How to Use Them, with Pronunciation"
 description: "Colours in Korean by a native Korean: 25 colour words in Hangul with pronunciation, 빨간색 vs 빨간, why the green traffic light is 'blue', the five traditional colours (오방색), K-pop fandom colours and personal colour."
 category: learn
+level: beginner
 sticker: flag
 image: /infographics/korean-colors.png
 pubDate: 2026-12-20T05:00:00Z

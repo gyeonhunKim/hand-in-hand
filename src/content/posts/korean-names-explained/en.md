@@ -2,6 +2,7 @@
 title: "Korean Names Explained: Why So Many Kims, Name Order, Meanings and How to Address People"
 description: "Why are there so many Kims, Lees and Parks? A Korean explains how Korean names work: family name first, clans (본관), meanings, generation names, popular names today, how to address people with -씨 and titles, and why married women keep their names."
 category: learn
+level: intermediate
 sticker: hanbok
 pubDate: 2026-12-03T11:55:00Z
 thumb: "김 · 이 · 박"

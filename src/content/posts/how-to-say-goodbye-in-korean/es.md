@@ -2,6 +2,7 @@
 title: "Cómo decir adiós en coreano: 안녕히 가세요 vs 안녕히 계세요 (y los informales 잘 가, 안녕)"
 description: "¿Cómo se dice adiós en coreano? Un coreano te explica annyeonghi gaseyo vs annyeonghi gyeseyo (quién se va y quién se queda), el informal jal ga y annyeong, hasta luego, y qué decir por teléfono o en una tienda."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "안녕히 가세요 · 계세요"
 pubDate: 2026-12-03T01:00:00Z

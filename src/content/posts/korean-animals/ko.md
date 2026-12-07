@@ -2,6 +2,7 @@
 title: "외국인 친구에게 알려 주는 한국어 동물 이름 30개와 동물 소리, 띠"
 description: "강아지, 고양이, 호랑이부터 한국식 동물 소리(멍멍, 야옹), 12띠, 아이돌 동물상까지. 외국인 친구에게 보내 주세요."
 category: learn
+level: beginner
 sticker: tiger
 image: /infographics/korean-animals.png
 pubDate: 2026-12-01T05:02:00Z

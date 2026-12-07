@@ -2,6 +2,7 @@
 title: "K-ドラマでよく聞く韓国の食べ物ワード トップ5:치맥、혼밥、먹방、소맥、라면 먹고 갈래?"
 description: "치맥ってどういう意味? K-ドラマの「라면 먹고 갈래?」(ラーメン食べていく?)に隠された意味とは? 韓国人が発音つきで解説する、韓国の食べ物ワードとフレーズ5選です。"
 category: learn
+level: intermediate
 series: top5
 sticker: bibimbap
 pubDate: 2026-12-15T05:00:00Z

@@ -2,6 +2,7 @@
 title: "Las 5 frases de compras en coreano: 얼마예요, 깎아 주세요, 입어 봐도 돼요? y más"
 description: "¿Vas de compras a Corea (o a una tienda coreana en Europa)? Cinco frases que un coreano usa todos los días: precio, descuento, probarse ropa, pagar con tarjeta y bolsas."
 category: learn
+level: beginner
 series: top5
 sticker: pouch
 pubDate: 2026-12-01T04:45:00Z

@@ -2,6 +2,7 @@
 title: "韓国語の愛の言葉：사랑해、보고 싶어、자기야を発音つきで"
 description: "韓国語の愛の言葉を、ネイティブの韓国人が作った無料チャートでご紹介。ハングル、発音、意味つき。片思いの相手にも、恋人にも、推しにも"
 category: learn
+level: intermediate
 sticker: beauty/cat
 image: /infographics/korean-love-words.png
 pubDate: 2026-12-01T05:06:00Z

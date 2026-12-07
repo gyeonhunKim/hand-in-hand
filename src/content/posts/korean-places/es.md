@@ -2,6 +2,7 @@
 title: "Lugares en coreano: 편의점, 병원, 지하철역, 공항 + \"¿Dónde está…?\""
 description: "Lugares en coreano: una tabla gratuita de un coreano nativo con Hangul, pronunciación y significado. ¿A dónde vas?"
 category: learn
+level: beginner
 sticker: tower
 image: /infographics/korean-places.png
 pubDate: 2026-12-01T05:05:00Z

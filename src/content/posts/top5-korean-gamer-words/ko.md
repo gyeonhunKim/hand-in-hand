@@ -2,6 +2,7 @@
 title: "외국인 게이머에게 알려 줄 한국 게임 용어 TOP 5: PC방, 캐리, 버스, 트롤, 존버"
 description: "한국인과 게임하는 외국인 친구에게 PC방, 캐리, 버스, 트롤, 존버와 ㅈㅈ, ㄱㄱ 같은 채팅 용어, 서울 PC방과 롤파크까지 알려 주세요."
 category: learn
+level: intermediate
 series: top5
 sticker: flag
 pubDate: 2026-12-03T12:20:00Z

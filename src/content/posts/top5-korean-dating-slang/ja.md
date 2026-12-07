@@ -2,6 +2,7 @@
 title: "韓国の恋愛スラング TOP5:썸, 밀당, 모쏠, 읽씹, 심쿵(どういう意味?)"
 description: "썸(sseom)ってどういう意味?読んだのに返信がない「읽씹」は?K-ドラマファンなら知っておきたい韓国の恋愛スラング5選を、韓国人が使える例文つきで解説します。"
 category: learn
+level: intermediate
 series: top5
 sticker: tiger
 pubDate: 2026-11-30T20:40:00Z

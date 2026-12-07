@@ -2,6 +2,7 @@
 title: "외국인이 헷갈리는 콩글리시 TOP 5: 핸드폰, 아이쇼핑, 셀카, 노트북, 원룸"
 description: "외국인 친구가 한국에서 헷갈려하는 콩글리시 다섯 개와 보너스 단어."
 category: learn
+level: intermediate
 series: top5
 sticker: flag
 pubDate: 2026-12-03T12:20:00Z

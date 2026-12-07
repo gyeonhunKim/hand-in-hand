@@ -2,6 +2,7 @@
 title: "How to Say \"I Love You\" in Korean: 사랑해, 사랑해요, 사랑합니다 (Pronunciation, Texting and K-pop)"
 description: "How do you say I love you in Korean? A Korean explains saranghae, saranghaeyo and saranghamnida, who to say each one to, how to pronounce it, how to say I love you too, I like you and I miss you, and how Koreans text it."
 category: learn
+level: beginner
 sticker: beauty/kbeauty-heart
 thumb: "사랑해 · 사랑해요"
 pubDate: 2026-12-03T10:50:00Z

@@ -2,6 +2,7 @@
 title: "How to Say Happy Birthday in Korean: 생일 축하해, 생일 축하합니다 & the Birthday Song"
 description: "How do you say happy birthday in Korean? A Korean explains saengil chukahae, saengil chukahamnida and saengsin, the Korean birthday song lyrics, what to write in a card, and how fans celebrate idol birthdays."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "생일 축하해"
 pubDate: 2026-12-03T01:00:00Z

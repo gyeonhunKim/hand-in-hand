@@ -2,6 +2,7 @@
 title: "Top 5 Korean Phrases for Restaurants: 여기요, 이모, 맛있어요 (Say These and Get Served)"
 description: "How do you call the waiter in Korea? What does 이모 mean in a restaurant? Five Korean restaurant phrases a Korean actually uses, with pronunciation, so you can order with confidence."
 category: learn
+level: beginner
 series: top5
 sticker: bibimbap
 pubDate: 2026-11-30T20:31:00Z

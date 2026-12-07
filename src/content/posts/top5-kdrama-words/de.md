@@ -2,6 +2,7 @@
 title: "Die Top 5 koreanischen Wörter, die du in jedem K-Drama hörst: 헐, 아이고, 어떡해, 잠깐만, 괜찮아"
 description: "Was bedeutet 헐? Oder 아이고, 어떡해? Die fünf koreanischen Wörter, die du in jedem K-Drama hörst, was sie wirklich bedeuten und wann Koreaner sie sagen, erklärt von einem Koreaner."
 category: learn
+level: beginner
 series: top5
 sticker: palace
 pubDate: 2026-11-30T20:41:00Z

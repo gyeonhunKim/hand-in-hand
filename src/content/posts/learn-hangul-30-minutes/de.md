@@ -2,6 +2,7 @@
 title: "Hangul in 30 Minuten lernen: Das koreanische Alphabet, erklärt von einem Koreaner (mit Audio)"
 description: "Hangul ist das einfachste Schriftsystem zum Lernen. Ein Koreaner erklärt dir das koreanische Alphabet Schritt für Schritt: 14 Konsonanten, die Grundvokale, wie Silbenblöcke funktionieren und deine ersten Wörter zum Lesen, mit Audio."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "한글 · 30분"
 pubDate: 2026-12-01T09:09:00Z

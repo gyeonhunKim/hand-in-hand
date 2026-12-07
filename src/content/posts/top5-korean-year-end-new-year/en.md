@@ -2,6 +2,7 @@
 title: "Top 5 Korean Words for the Holidays & New Year: 연말, 송년회, 새해 복 많이 받으세요, 떡국, 해돋이"
 description: "How do Koreans celebrate the end of the year and New Year? Five Korean words for December and January, from year-end parties to rice cake soup, explained by a Korean, with how to say Happy New Year in Korean."
 category: learn
+level: intermediate
 series: top5
 sticker: pouch
 pubDate: 2026-12-03T11:00:00Z

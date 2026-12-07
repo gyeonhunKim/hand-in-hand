@@ -2,6 +2,7 @@
 title: "Minuman dalam Bahasa Korea: 커피, 차, 물, 맥주, 소주 + Cara Memesannya"
 description: "Minuman dalam bahasa Korea: tabel gratis dari orang Korea asli lengkap dengan Hangul, pelafalan, dan artinya. Pesan minumanmu dalam bahasa Korea"
 category: learn
+level: beginner
 sticker: bubbletea
 image: /infographics/korean-drinks.png
 pubDate: 2026-12-01T05:03:00Z

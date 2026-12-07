@@ -2,6 +2,7 @@
 title: "Cara Bilang Terima Kasih dalam Bahasa Korea: 감사합니다, 고마워요, 고마워 (dan Kapan Memakainya)"
 description: "Bagaimana cara bilang terima kasih dalam bahasa Korea? Orang Korea menjelaskan gamsahamnida, gomawoyo, dan gomawo, mana yang dipakai ke siapa, cara menjawab \"sama-sama\", dan ucapan terima kasih sehari-hari saat liburan ke Korea: toko, taksi, restoran, dan hotel."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "감사합니다 · 고마워"
 pubDate: 2026-12-03T12:20:00Z

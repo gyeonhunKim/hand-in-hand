@@ -2,6 +2,7 @@
 title: "Cara Bilang Selamat Ulang Tahun dalam Bahasa Korea: 생일 축하해, 생일 축하합니다 & Lagu Ulang Tahun"
 description: "Bagaimana mengucapkan selamat ulang tahun dalam bahasa Korea? Orang Korea menjelaskan saengil chukahae, saengil chukahamnida dan saengsin, lirik lagu ulang tahun Korea, apa yang ditulis di kartu, dan cara fans merayakan ulang tahun idola."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "생일 축하해"
 pubDate: 2026-12-04T10:00:00Z

@@ -2,6 +2,7 @@
 title: "How to Say \"Merry Christmas\" in Korean: 메리 크리스마스 and 15 Christmas Words"
 description: "How do you say Merry Christmas in Korean? A Korean explains 메리 크리스마스, the polite 즐거운 성탄절 보내세요, Christmas words like 산타 할아버지 and 화이트 크리스마스, what to write in a card, and how Koreans actually spend Christmas."
 category: learn
+level: beginner
 sticker: cat/party
 thumb: "메리 크리스마스"
 pubDate: 2026-12-03T11:15:00Z

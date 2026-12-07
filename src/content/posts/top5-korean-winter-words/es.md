@@ -2,6 +2,7 @@
 title: "Top 5 palabras coreanas del invierno: 붕어빵, 호떡, 군고구마, 롱패딩, 핫팩"
 description: "Las cinco palabras que todos los coreanos dicen de diciembre a febrero: el pan con forma de pez, las tortitas dulces, los boniatos asados, el abrigo acolchado largo y los calentadores de manos. Explicadas por un coreano."
 category: learn
+level: intermediate
 series: top5
 sticker: bibimbap
 pubDate: 2026-12-01T04:00:00Z

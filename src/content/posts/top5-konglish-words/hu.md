@@ -2,6 +2,7 @@
 title: "Az 5 leggyakoribb konglish szó, ami összezavarja a külföldieket: 핸드폰, 아이쇼핑, 셀카, 노트북, 원룸"
 description: "A konglish = Koreában gyártott angol. Egy koreai elmagyaráz öt „angol” szót, amelyek Koreában nem azt jelentik, amire gondolnál (hand phone, eye shopping, selca, notebook, one-room), plusz a fighting, service, open run és még sok más, amit utazás közben hallani fogsz."
 category: learn
+level: intermediate
 series: top5
 sticker: flag
 pubDate: 2026-12-03T12:20:00Z

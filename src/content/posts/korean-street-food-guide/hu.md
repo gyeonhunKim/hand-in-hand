@@ -2,6 +2,7 @@
 title: "Koreai streetfood-útmutató: 10 étel, amit érdemes megkóstolni egy koreai piacon (koreai nevekkel)"
 description: "Tteokbokki, eomuk, hotteok, gyeranppang, tornado potato… Egy koreai összegyűjtött 10 streetfoodot, amit Koreában érdemes kipróbálni: mik ezek, és hogyan rendeld meg őket."
 category: learn
+level: beginner
 sticker: skewers
 pubDate: 2026-12-01T04:44:00Z
 ---

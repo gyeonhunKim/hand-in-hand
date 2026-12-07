@@ -7,6 +7,7 @@ import SpeakScript from './SpeakScript.astro';
 import PostCard from './PostCard.astro';
 import { getPosts, listPosts } from '../lib/posts';
 import { ui, href, type Lang } from '../i18n/ui';
+import { levelLabel, levelIcon } from '../lib/levels';
 interface Props { lang: Lang }
 const { lang } = Astro.props; const tx = mk(lang); const t = ui[lang];
 const words = await getCollection('words');
@@ -18,11 +19,12 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
   <section class="hero"><h1>{t.learnTitle}</h1><p class="lead">{t.learnLead}</p>
     <nav class="lq"><a href={href(lang, 'posts/korean-learning-roadmap-by-level/')}>🧭 {tx('Where to start: roadmap', '레벨별 학습 로드맵')}</a><a href={href(lang, 'quiz/')}>📝 {t.topics.quiz}</a><a href={href(lang, 'top5/')}>🍿 Top 5</a><a href={href(lang, 'free/')}>🗺️ {t.topics.free}</a></nav></section>
   <div class="lsearch"><input type="search" id="lsq" placeholder={tx('🔍 Search: saranghae, slang, hangul, honorifics…', '🔍 검색: 사랑해, 욕, 존댓말, 한글…')} aria-label={lang === 'ko' ? '한국어 글·단어 검색' : 'Search Korean lessons and words'} autocomplete="off" /><p class="lcount" id="lscount" aria-live="polite"></p></div>
-  {posts.length > 0 && <section class="pg" data-per="12"><div class="grid posts">{posts.map((p) => <PostCard lang={lang} post={p} seen={seenImgs} />)}</div><nav class="pager" aria-label={tx('Pages', '페이지')}></nav></section>}
+  <nav class="lvf" aria-label={tx('Filter by level', '레벨별 보기')}>{(['all', 'beginner', 'intermediate', 'advanced', 'culture'] as const).map((k) => <button type="button" data-lv={k} aria-pressed={k === 'all' ? 'true' : 'false'}>{k !== 'all' && levelIcon[k] + ' '}{levelLabel(lang, k)}</button>)}</nav>
+  {posts.length > 0 && <section class="pg" data-per="12" data-kind="posts"><div class="grid posts">{posts.map((p) => <PostCard lang={lang} post={p} seen={seenImgs} />)}</div><nav class="pager" aria-label={tx('Pages', '페이지')}></nav></section>}
   {levels.map((lv) => {
     const list = words.filter((w) => w.data.level === lv);
     return list.length > 0 && (
-      <section class="pg" data-per="24">
+      <section class="pg" data-per="24" data-kind="words" data-lv={lv}>
         <h2>{t.levels[lv]}</h2>
         <div class="grid">{list.map((w) => <WordCard lang={lang} word={w} />)}</div>
         <nav class="pager" aria-label={tx('Pages', '페이지')}></nav>
@@ -55,12 +57,23 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
       s.pager.appendChild(b);
     }
   }
+  let level = new URLSearchParams(location.search).get('level') || 'all';
+  const okLevel = (s: (typeof secs)[number], el: HTMLElement) => level === 'all' || (s.sec.dataset.kind === 'posts' ? el.dataset.level === level : s.sec.dataset.lv === level);
+  document.querySelectorAll<HTMLButtonElement>('.lvf button').forEach((b) => {
+    b.setAttribute('aria-pressed', String(b.dataset.lv === level));
+    b.addEventListener('click', () => {
+      level = b.dataset.lv || 'all';
+      document.querySelectorAll('.lvf button').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+      const u = new URL(location.href); if (level === 'all') u.searchParams.delete('level'); else u.searchParams.set('level', level); history.replaceState(null, '', u);
+      secs.forEach((s) => (s.page = 0)); run();
+    });
+  });
   function run() {
     const words = norm(q?.value || '').length ? (q!.value.trim().split(/\s+/).map(norm).filter(Boolean)) : [];
     let total = 0;
-    secs.forEach((s) => { const hits = s.items.filter((_, i) => words.every((w) => s.text[i].includes(w))); total += hits.length; draw(s, hits); });
+    secs.forEach((s) => { const hits = s.items.filter((el, i) => okLevel(s, el) && words.every((w) => s.text[i].includes(w))); total += hits.length; draw(s, hits); });
     if (count) count.textContent = words.length ? (ko ? `${total}개 찾음` : document.documentElement.lang === 'ja' ? `${total}件` : document.documentElement.lang === 'id' ? `${total} ditemukan` : document.documentElement.lang === 'hu' ? `${total} találat` : document.documentElement.lang === 'de' ? `${total} gefunden` : document.documentElement.lang === 'es' ? `${total} resultados` : `${total} found`) : '';
-    if (none) none.hidden = !(words.length && total === 0);
+    if (none) none.hidden = total !== 0;
   }
   let tm: number | undefined;
   q?.addEventListener('input', () => { clearTimeout(tm); secs.forEach((s) => (s.page = 0)); tm = window.setTimeout(run, 120); });
@@ -84,4 +97,7 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
   .lq { display:flex; flex-wrap:wrap; gap:8px; margin-top:14px; }
   .lq a { padding:8px 14px; border-radius:999px; background:#fff; border:1px solid var(--line); font-weight:700; text-decoration:none; color:var(--text); }
   .lq a:hover { border-color:var(--accent); }
+  .lvf { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 16px; }
+  .lvf button { padding:7px 14px; border-radius:999px; border:1px solid var(--line); background:#fff; color:var(--text); font-weight:700; cursor:pointer; font-size:.9rem; }
+  .lvf button[aria-pressed="true"] { background:var(--accent); border-color:var(--accent); color:#fff; }
 </style>

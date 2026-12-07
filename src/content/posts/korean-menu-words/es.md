@@ -2,6 +2,7 @@
 title: "Cómo leer un menú coreano: 30 palabras (jjigae, tang, bokkeum, gui…) que descifran cualquier restaurante"
 description: "¿No sabes leer un menú coreano? Un coreano te explica las 30 palabras que abren casi cualquier nombre de plato: métodos de cocción (gui, bokkeum, jjim, jeon), sopas y guisos (guk, tang, jjigae), ingredientes principales, niveles de picante, palabras de porciones y trucos de las pizarras de menú, con ejemplos reales."
 category: learn
+level: beginner
 sticker: bibimbap
 thumb: "찌개 · 볶음 · 구이"
 pubDate: 2026-12-03T12:20:00Z

@@ -2,6 +2,7 @@
 title: "Helyek koreaiul: 편의점, 병원, 지하철역, 공항 + \"Hol van…?\""
 description: "Helyek koreaiul: ingyenes táblázat egy anyanyelvi koreaitól hangul írással, kiejtéssel és jelentéssel. Hová mész?"
 category: learn
+level: beginner
 sticker: tower
 image: /infographics/korean-places.png
 pubDate: 2026-12-01T05:05:00Z

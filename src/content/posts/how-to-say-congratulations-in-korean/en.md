@@ -2,6 +2,7 @@
 title: "How to Say Congratulations in Korean: 축하해, 축하합니다, 축하드려요 (+ Replies, Card Messages & Fan Comments)"
 description: "How to say congratulations in Korean for a win, a graduation, a new job, a wedding, a promotion, an idol's award or military discharge: chukahae, chukahamnida, chukadeuryeoyo, how to reply, what to write in a card, and Korean congratulation customs."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "축하해 · 축하드려요"
 pubDate: 2026-12-03T01:00:00Z

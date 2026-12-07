@@ -2,6 +2,7 @@
 title: "Cómo decir sí y no en coreano: 네, 응, 아니요 (y el «sí» que significa no)"
 description: "¿Cómo se dice sí y no en coreano? Un coreano te explica ne, ye, eung, aniyo y ani, la respuesta complicada a las preguntas negativas y los sonidos informales que usan los coreanos, con pronunciación."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "네 · 아니요"
 pubDate: 2026-12-03T12:20:00Z

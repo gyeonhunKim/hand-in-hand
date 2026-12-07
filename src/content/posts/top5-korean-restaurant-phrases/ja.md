@@ -2,6 +2,7 @@
 title: "韓国のレストランで使える韓国語フレーズ5選：여기요、이모、맛있어요（これで注文もスムーズ）"
 description: "韓国で店員さんを呼ぶには？レストランでの「이모」はどんな意味？韓国人が実際に使うレストランの韓国語フレーズを、発音つきで5つ紹介します。自信を持って注文しましょう。"
 category: learn
+level: beginner
 series: top5
 sticker: bibimbap
 pubDate: 2026-11-30T20:31:00Z

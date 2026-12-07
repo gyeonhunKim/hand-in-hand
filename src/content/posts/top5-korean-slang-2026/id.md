@@ -2,6 +2,7 @@
 title: "Top 5 Slang Korea yang Dipakai Anak Muda Korea di 2026 (Teman Koreamu Pasti Ketawa)"
 description: "밤티, ㅈㅈ, 아자스, 킹받네, 럭키비키: lima slang Korea yang benar-benar dipakai anak muda Korea sekarang, dijelaskan oleh orang Korea, dengan cara baca dan kapan sebaiknya tidak dipakai."
 category: learn
+level: intermediate
 series: top5
 sticker: hanguk
 pubDate: 2026-12-04T10:00:00Z

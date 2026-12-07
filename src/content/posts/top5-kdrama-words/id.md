@@ -2,6 +2,7 @@
 title: "5 Kata Korea Teratas yang Selalu Kamu Dengar di K-Drama: 헐, 아이고, 어떡해, 잠깐만, 괜찮아"
 description: "Apa arti 헐? Atau 아이고, 어떡해? Lima kata Korea yang selalu muncul di K-drama, arti sebenarnya, dan kapan orang Korea mengucapkannya, dijelaskan oleh seorang Korea."
 category: learn
+level: beginner
 series: top5
 sticker: palace
 pubDate: 2026-11-30T20:41:00Z

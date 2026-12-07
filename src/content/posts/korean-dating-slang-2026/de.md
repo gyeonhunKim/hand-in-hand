@@ -2,6 +2,7 @@
 title: "Koreanischer Dating-Slang 2026: Von „Willst du meine Katze sehen?“ bis zum Hongdae Boy – was Koreaner wirklich meinen"
 description: "Was 고양이 보러 갈래 („Willst du meine Katze sehen?“) wirklich bedeutet und warum 라면 먹고 갈래 heute nach 2001 klingt, koreanische Flirtsprüche, Wörter wie 썸 und 어장관리, das Hongdae-Boy-Meme, Red Flags und ein Quiz mit 10 Fragen."
 category: learn
+level: advanced
 sticker: tiger
 thumb: "고양이 보러 갈래?"
 image: /photos/kto-hongdae.webp

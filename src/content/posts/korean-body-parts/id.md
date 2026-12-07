@@ -2,6 +2,7 @@
 title: "Bagian Tubuh dalam Bahasa Korea: 머리, 눈, 코, 입, 손, 발 beserta Pelafalannya"
 description: "Bagian Tubuh dalam Bahasa Korea: tabel gratis dari orang Korea asli lengkap dengan Hangul, pelafalan, dan artinya. Tunjuk dan ucapkan dalam bahasa Korea!"
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "머리 · 어깨"
 image: /infographics/korean-body-parts.png

@@ -2,6 +2,7 @@
 title: "Hogyan mondd koreaiul, hogy hiányzol: 보고 싶어, 보고 싶어요 (kiejtéssel)"
 description: "Hogyan mondjuk koreaiul, hogy hiányzol? Egy koreai elmagyarázza a bogo sipeo, bogo sipeoyo és bogo sipseumnida jelentését, szó szerinti értelmét, hogyan lehet válaszolni rá, és mely K-pop dalok meg rajongói táblák használják."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "보고 싶어"
 pubDate: 2026-12-03T12:20:00Z

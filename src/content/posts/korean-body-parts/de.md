@@ -2,6 +2,7 @@
 title: "Körperteile auf Koreanisch: 머리, 눈, 코, 입, 손, 발 mit Aussprache"
 description: "Körperteile auf Koreanisch: eine kostenlose Übersicht von einem Koreaner mit Hangul, Aussprache und Bedeutung. Zeig darauf und sag es auf Koreanisch!"
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "머리 · 어깨"
 image: /infographics/korean-body-parts.png

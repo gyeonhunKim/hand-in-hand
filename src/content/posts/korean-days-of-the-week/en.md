@@ -2,6 +2,7 @@
 title: "Days of the Week in Korean (월요일 to 일요일): Each One Is Named After an Element + Today, Tomorrow & Weekend Words"
 description: "Days of the week in Korean by a native Korean: 월요일 to 일요일 with pronunciation, the elements behind each day, today/tomorrow/weekend words, how to say 'on Monday', 불금 and 월요병, and which K-pop music show airs on which day."
 category: learn
+level: beginner
 sticker: tower
 image: /infographics/korean-days-of-the-week.png
 pubDate: 2026-12-18T05:00:00Z

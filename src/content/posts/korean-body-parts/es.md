@@ -2,6 +2,7 @@
 title: "Partes del cuerpo en coreano: 머리, 눈, 코, 입, 손, 발 con pronunciación"
 description: "Partes del cuerpo en coreano: una tabla gratuita hecha por un coreano nativo con Hangul, pronunciación y significado. ¡Señala y dilo en coreano!"
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "머리 · 어깨"
 image: /infographics/korean-body-parts.png

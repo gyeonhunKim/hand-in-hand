@@ -2,6 +2,7 @@
 title: "Korean for Japanese Speakers: Why It's Easier, 5 Common Pitfalls, and Hangul Kentei vs TOPIK"
 description: "Same word order, particles and Sino-Korean words: Korean is one of the easiest languages for Japanese speakers. A Korean explains how to use that head start, the pronunciation traps (batchim, tense and aspirated consonants), a study order and the two main exams."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "일본어 · 한국어"
 pubDate: 2026-12-05T08:45:00Z

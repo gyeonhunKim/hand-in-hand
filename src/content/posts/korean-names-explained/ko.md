@@ -2,6 +2,7 @@
 title: "외국인 친구에게 설명하는 한국 이름: 왜 김씨가 많을까, 성이 먼저, 부르는 법"
 description: "왜 김, 이, 박이 이렇게 많을까? 성이 먼저 오는 이름, 본관, 이름의 뜻, 돌림자, 요즘 인기 이름, -씨와 호칭, 결혼해도 성을 안 바꾸는 이유까지 외국인 친구에게 알려 주세요."
 category: learn
+level: intermediate
 sticker: hanbok
 pubDate: 2026-12-03T11:55:00Z
 thumb: "김 · 이 · 박"

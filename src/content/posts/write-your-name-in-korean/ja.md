@@ -2,6 +2,7 @@
 title: "韓国語(ハングル)で名前を書く方法:簡単ルール+よくある名前80選"
 description: "John、Sarah、Emma、Michael、Lukasはハングルでどう書く?英語やヨーロッパの名前をハングルで書くための簡単なルールを、韓国人がステップごとに解説します。よくある名前80個のリストと自己紹介のしかたも紹介します。"
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "내 이름 · 한글"
 pubDate: 2026-12-03T10:51:00Z

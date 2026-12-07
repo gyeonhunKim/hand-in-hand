@@ -2,6 +2,7 @@
 title: "ㅋㅋㅋ vs ㅎㅎ: Hogyan nevetnek a koreaiak üzenetben (és mit jelent a ㅠㅠ, ㄷㄷ, ㅇㅇ)"
 description: "Mit jelent a ㅋㅋㅋ? A ㅎㅎ más? Egy koreai elmagyarázza a koreai szöveges nevetést (és hogy miért hat hidegen egyetlen ㅋ), plusz a leggyakoribb csak mássalhangzókból álló reakciókat: ㅠㅠ, ㄷㄷ, ㅇㅇ, ㄱㄱ, ㅇㅋ, ㅊㅋ, példa chatekkel."
 category: learn
+level: intermediate
 sticker: hanguk
 thumb: "ㅋㅋㅋ · ㅎㅎ"
 pubDate: 2026-12-03T12:20:00Z

@@ -2,6 +2,7 @@
 title: "Koreanische Slang-Tabelle 2026: 밤티, 럭키비키, 킹받네, 갓생 und mehr"
 description: "Koreanischer Slang 2026: eine kostenlose Tabelle von einem Koreaner mit Hangul, Aussprache und Bedeutung. Das sagen junge Koreaner wirklich."
 category: learn
+level: advanced
 sticker: hanguk
 image: /infographics/korean-slang-2026.png
 pubDate: 2026-12-22T05:00:00Z

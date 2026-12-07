@@ -2,6 +2,7 @@
 title: "Hewan dalam Bahasa Korea: 강아지, 고양이, 호랑이, 토끼 beserta Cara Bacanya"
 description: "Hewan dalam bahasa Korea: tabel gratis dari orang Korea asli lengkap dengan Hangul, cara baca, dan artinya. Hewan mana yang jadi favoritmu?"
 category: learn
+level: beginner
 sticker: tiger
 image: /infographics/korean-animals.png
 pubDate: 2026-12-01T05:02:00Z

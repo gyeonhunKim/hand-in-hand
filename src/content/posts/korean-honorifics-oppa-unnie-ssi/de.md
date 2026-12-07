@@ -2,6 +2,7 @@
 title: "Koreanische Anredeformen erklärt: Oppa, Unnie, Hyung, Noona, -ssi, Sunbae (Wer sagt was zu wem)"
 description: "Was ist der Unterschied zwischen oppa und hyung? Wann benutzt du -ssi oder -nim? Ein Koreaner erklärt dir die koreanischen Anredeformen und Namenstitel aus K-Dramas und K-Pop, mit einer einfachen Übersicht."
 category: learn
+level: intermediate
 sticker: hanbok
 pubDate: 2026-12-03T08:00:00Z
 words: ["oppa", "eonni", "hyeong", "nuna", "ssi", "seonbae"]

@@ -2,6 +2,7 @@
 title: "Top 5 koreai vásárlós mondat: 얼마예요, 깎아 주세요, 입어 봐도 돼요? és még több"
 description: "Vásárolni mennél Koreában (vagy egy koreai boltban Európában)? Öt mondat, amelyet egy koreai nap mint nap használ: ár, kedvezmény, felpróbálás, kártyás fizetés és szatyor."
 category: learn
+level: beginner
 series: top5
 sticker: pouch
 pubDate: 2026-12-01T04:45:00Z

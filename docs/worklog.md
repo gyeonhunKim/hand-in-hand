@@ -103,6 +103,7 @@ Whoever picks up lane A next: start here.
 - **P (promo / social, owner 2026-12-07 corrected):** Metricool (brand Kchingu, blogId 8587258): IG + FB + TikTok + YouTube Shorts + Pinterest; daily scheduled check keeps 3 days covered. Carousels/shorts link to published posts only.
 
 ## In progress
+- A 12-07 (owner asked): posts schema `level` (beginner/intermediate/advanced, learn posts only; none = culture). Badge on PostCard thumbnail (src/lib/levels.ts), level chips on /learn/ (?level=). New learn posts: set `level:` in every language file.
 - A 12-07: korean-owner-food-picks (owner's list: kimchi jjigae, yangnyeom chicken, donkatsu, tuna kimbap, dakgangjeong, Mom's Touch, sundae-guk, pajeon, kimchi-jeon, Yupdduk, Bongus) with spice/halal/veg tags.
 - A 12-07: owner format for area food posts: one pick per craving, tier by traveller rating (4.5+ Must-go/강력추천, 4.0 Recommended/추천, 3.5 Love it or not/호불호; Tripadvisor via Visit Seoul, dated), then a walking route with things to do. Done: myeongdong-where-to-eat-route. Done: hongdae-where-to-eat-route too. Next: tiers on seoul-restaurants-foreigners-love, more areas (Gangnam, Seongsu, Busan).
 - A 12-07: BTS special bts-variety-shows-members-guide (en+ko) + On screen/MV in all 7 member posts. RM and SUGA MV IDs not verified (YouTube blocked here), so no embed for them; add later.

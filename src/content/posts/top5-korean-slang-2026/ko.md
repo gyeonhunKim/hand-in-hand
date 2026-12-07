@@ -2,6 +2,7 @@
 title: "외국인 친구한테 알려 주면 빵 터지는 요즘 한국 슬랭 TOP 5 (2026)"
 description: "밤티, ㅈㅈ, 아자스, 킹받네, 럭키비키. 요즘 10대·20대가 진짜 쓰는 말 다섯 개와 뜻, 유래, 쓰면 안 되는 상황까지."
 category: learn
+level: intermediate
 series: top5
 sticker: hanguk
 pubDate: 2026-11-30T20:30:00Z

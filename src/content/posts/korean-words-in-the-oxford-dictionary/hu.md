@@ -2,6 +2,7 @@
 title: "Koreai szavak az Oxford English Dictionaryben: mind a 26 a 2021-es frissítésből (Hallyu, Mukbang, Aegyo, Daebak, Chimaek…) magyarázattal"
 description: "2021 szeptemberében az Oxford English Dictionary 26 koreai eredetű szóval bővült. Egy koreai elmagyarázza mindet: hallyu, K-drama, mukbang, aegyo, daebak, skinship, fighting, chimaek, banchan, noona, trot, manhwa és még sok más, plusz a korábban már az angolban lévő koreai szavak."
 category: learn
+level: intermediate
 sticker: hanguk
 pubDate: 2026-12-01T04:20:00Z
 updatedDate: 2026-12-05T12:30:00Z

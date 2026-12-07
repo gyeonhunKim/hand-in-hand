@@ -2,6 +2,7 @@
 title: "Korean Street Food Guide: 20 Things to Eat at a Korean Market (Names, How to Order, Where to Go)"
 description: "Tteokbokki, eomuk, hotteok, gyeranppang, Korean corn dogs, bindaetteok, dalgona… A Korean lists 20 street foods to try in Korea, what they are, how to order in Korean, the best markets in Seoul and Busan, and tips for vegetarians."
 category: learn
+level: beginner
 sticker: skewers
 pubDate: 2026-12-01T04:44:00Z
 updatedDate: 2026-12-05T12:10:00Z

@@ -2,6 +2,7 @@
 title: "Bagan Slang Korea 2026: 밤티, 럭키비키, 킹받네, 갓생 dan Lainnya"
 description: "Slang Korea 2026: bagan gratis dari orang Korea asli lengkap dengan Hangul, cara baca, dan artinya. Apa yang benar-benar diucapkan anak muda Korea."
 category: learn
+level: advanced
 sticker: hanguk
 image: /infographics/korean-slang-2026.png
 pubDate: 2026-12-22T05:00:00Z

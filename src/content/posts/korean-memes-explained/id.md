@@ -2,6 +2,7 @@
 title: "10 Meme Korea yang Dijelaskan: 중꺾마, 오히려 좋아, 알잘딱깔센 & Lainnya (Yang Sering Diucapkan Idol saat Live)"
 description: "Pernah dengar idol bilang 'ohiryeo joa' atau 'gabojago' di live stream? Seorang Korea menjelaskan 10 meme dan ungkapan internet Korea: artinya, asal-usulnya, dan cara memakainya, lengkap dengan contoh."
 category: learn
+level: advanced
 sticker: hanguk
 pubDate: 2026-12-03T12:20:00Z
 sources:

@@ -2,6 +2,7 @@
 title: "축하해·축하합니다·축하드려요, 외국인 친구에게 상황별로 설명하기 (+대답, 카드 문구, 전역 축하)"
 description: "축하 표현의 높임 차이와 졸업·취업·결혼·승진·개업·데뷔·전역 때 쓰는 말, 대답하는 법, 카드 문구, 축의금·화환 문화까지 정리."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "축하해 · 축하드려요"
 pubDate: 2026-12-03T01:00:00Z

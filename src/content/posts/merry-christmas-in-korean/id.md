@@ -2,6 +2,7 @@
 title: "Cara Mengucapkan \"Selamat Natal\" dalam Bahasa Korea: 메리 크리스마스 dan 15 Kosakata Natal"
 description: "Bagaimana cara bilang Selamat Natal dalam bahasa Korea? Seorang Korea menjelaskan 메리 크리스마스, ungkapan sopan 즐거운 성탄절 보내세요, kosakata Natal seperti 산타 할아버지 dan 화이트 크리스마스, apa yang bisa ditulis di kartu Natal, dan bagaimana orang Korea sebenarnya merayakan Natal."
 category: learn
+level: beginner
 sticker: cat/party
 thumb: "메리 크리스마스"
 pubDate: 2026-12-03T11:15:00Z

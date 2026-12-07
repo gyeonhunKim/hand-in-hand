@@ -2,6 +2,7 @@
 title: "10 koreanische Memes erklärt: 중꺾마, 오히려 좋아, 알잘딱깔센 & mehr (Was Idols im Live-Stream sagen)"
 description: "Du hast einen Idol im Live-Stream „ohiryeo joa“ oder „gabojago“ sagen hören? Ein Koreaner erklärt 10 koreanische Memes und Internetausdrücke: was sie bedeuten, woher sie kommen und wie du sie benutzt, mit Beispielen."
 category: learn
+level: advanced
 sticker: hanguk
 pubDate: 2026-12-03T12:20:00Z
 sources:

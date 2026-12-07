@@ -2,6 +2,7 @@
 title: "Hari dalam Seminggu dalam Bahasa Korea (월요일 sampai 일요일): Setiap Hari Dinamai dari Sebuah Unsur"
 description: "Hari dalam Seminggu: tabel gratis dari orang Korea asli lengkap dengan Hangul, cara baca, dan artinya. Setiap hari dinamai dari sebuah unsur!"
 category: learn
+level: beginner
 sticker: tower
 image: /infographics/korean-days-of-the-week.png
 pubDate: 2026-12-18T05:00:00Z

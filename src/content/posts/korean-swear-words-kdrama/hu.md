@@ -2,6 +2,7 @@
 title: "Koreai káromkodások a K-dramákban: mit jelentenek (és melyiket ne mondd soha)"
 description: "Hallottál már a K-dramában „aish”-t, „michint” vagy egy bippelt „shi-”-t? Egy koreai elmagyarázza a képernyőn hallott káromkodásokat és durva szavakat: mit jelentenek valójában, mennyire erősek, melyik oké a barátok között, és melyiket ne mondd soha."
 category: learn
+level: intermediate
 sticker: hanguk
 thumb: "아이씨 · 미친 · 욕 해설"
 pubDate: 2026-12-04T17:20:00Z

@@ -2,6 +2,7 @@
 title: "A 5 leggyakoribb koreai chatrövidítés: ㅇㅇ, ㅇㅋ, ㄹㅇ, ㄱㅅ, ㅠㅠ (Mit jelentenek?)"
 description: "Mit jelent a ㅇㅇ koreaiul? Vagy a ㄹㅇ, ㄱㅅ, ㅠㅠ? A koreaiak mássalhangzókkal üzenetelnek. Itt van az az öt, amivel a leggyakrabban fogsz találkozni, egy koreai magyarázatával."
 category: learn
+level: intermediate
 series: top5
 sticker: skewers
 thumb: "ㅇㅇ · ㅇㅋ"

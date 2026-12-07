@@ -2,6 +2,7 @@
 title: "Cara Bilang Selamat Tahun Baru dalam Bahasa Korea: 새해 복 많이 받으세요 (Arti & Cara Baca)"
 description: "Cara bilang Selamat Tahun Baru dalam bahasa Korea: saehae bok mani badeuseyo, versi santainya, arti harfiahnya, pesan tahun baru, dan kapan orang Korea mengucapkannya (1 Januari dan Seollal)."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "새해 복 많이 받으세요"
 pubDate: 2026-12-04T10:00:00Z

@@ -2,6 +2,7 @@
 title: "How to Say Thank You in Korean: 감사합니다, 고마워요, 고마워 (and When to Use Each)"
 description: "How do you say thank you in Korean? A Korean explains gamsahamnida, gomawoyo and gomawo, which one to use with whom, how to say \"you're welcome\", and the thank-yous you'll use every day on a trip to Korea: shops, taxis, restaurants and hotels."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "감사합니다 · 고마워"
 pubDate: 2026-12-03T12:20:00Z

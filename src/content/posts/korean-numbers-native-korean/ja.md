@@ -2,6 +2,7 @@
 title: "韓国語の数字(固有語数詞):하나, 둘, 셋 を1から99まで|年齢・時刻・ものの数え方"
 description: "固有語数詞(하나, 둘, 셋…)を発音つきで解説。1〜10、99までの十の位、助数詞の前での変化(한 개, 두 명, 스무 살)、そして年齢・時刻・ものや人を数るときの使い方までまとめました。"
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "하나 · 둘"
 image: /infographics/korean-numbers-native.png

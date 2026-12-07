@@ -2,6 +2,7 @@
 title: "Palabrotas coreanas en los K-dramas: qué significan (y cuáles no debes decir nunca)"
 description: "¿Has oído 'aish', 'michin' o un 'shi-' censurado en un K-drama? Un coreano te explica las palabrotas y palabras groseras que se oyen en pantalla, qué significan de verdad, qué tan fuertes son y cuáles están bien con amigos y cuáles nunca debes decir."
 category: learn
+level: intermediate
 sticker: hanguk
 thumb: "아이씨 · 미친 · 욕 해설"
 pubDate: 2026-12-04T17:20:00Z

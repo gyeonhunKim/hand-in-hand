@@ -2,6 +2,7 @@
 title: "韓国語の「はい」と「いいえ」:네、응、아니요(そして「はい」なのに「いいえ」の意味になる返事)"
 description: "韓国語で「はい」「いいえ」はどう言う?韓国人が、ne・ye・eung・aniyo・aniの使い分けと、否定疑問文への返事のややこしいポイント、友達同士で使うカジュアルな音を、発音つきで解説します。"
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "네 · 아니요"
 pubDate: 2026-12-03T12:20:00Z

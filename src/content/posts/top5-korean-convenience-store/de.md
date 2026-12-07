@@ -2,6 +2,7 @@
 title: "Die Top 5 im koreanischen Convenience Store (편의점) – ausgewählt von einem Koreaner"
 description: "Du reist nach Korea? Hier sind die 5 Dinge, die Koreaner im 편의점 (Convenience Store) wirklich kaufen: Bananenmilch, Dreiecks-Kimbap, Cup-Nudeln und die Magie von 1+1, dazu die koreanischen Wörter, die du brauchst."
 category: learn
+level: beginner
 series: top5
 sticker: skewers
 pubDate: 2026-11-30T20:30:00Z

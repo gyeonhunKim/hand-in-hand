@@ -2,6 +2,7 @@
 title: "Koreai családtagok megnevezése: Eomma, Appa, Halmeoni… (és hogy az Oppa miért attól függ, ki mondja)"
 description: "Koreai családtagok megnevezése: ingyenes táblázat egy született koreaitól hangul írással, kiejtéssel és jelentéssel. Ki kicsoda egy koreai családban."
 category: learn
+level: beginner
 sticker: hanbok
 image: /infographics/korean-family-words.png
 pubDate: 2026-12-19T05:00:00Z

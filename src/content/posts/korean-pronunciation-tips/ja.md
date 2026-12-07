@@ -2,6 +2,7 @@
 title: "韓国語の発音ガイド:外国人が苦手な音(ㅓ vs ㅗ、ㄱ ㅋ ㄲ、パッチム)と「ソウル」の本当の言い方"
 description: "韓国人が、外国人にとって難しい韓国語の音を解説します。ㅓ vs ㅗ、ㅡ、ㄹ、平音・激音・濃音の違い、パッチム、そして表記と発音が変わる音のルール(음악 → 으막、합니다 → 함니다)。さらにソウル、景福宮(Gyeongbokgung)、弘大(Hongdae)を現地の人のように言うコツも紹介します。"
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "발음 · 어 오"
 pubDate: 2026-12-03T11:51:00Z

@@ -2,6 +2,7 @@
 title: "외국인 친구에게 알려 주는 한국어 '잘 자'와 '좋은 아침': 잘 자, 안녕히 주무세요"
 description: "한국어로 굿나잇은? 잘 자, 잘 자요, 안녕히 주무세요의 차이와 아침 인사, 연인과 아이돌이 보내는 잘 자 메시지까지 외국인 친구에게 알려 주세요."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "잘 자 · 좋은 아침"
 pubDate: 2026-12-03T12:20:00Z

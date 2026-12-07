@@ -2,6 +2,7 @@
 import { ui, href, type Lang, locale, localCover } from '../i18n/ui';
 import { postSlug } from '../lib/posts';
 import { small } from '../lib/img';
+import { levelLabel, levelIcon } from '../lib/levels';
 import fs from 'node:fs';
 import path from 'node:path';
 interface Props { lang: Lang; post: any; badge?: string; seen?: Set<string> }
@@ -21,8 +22,8 @@ const isNew = now.getTime() - d.pubDate.getTime() < 3 * 86_400_000;
 const isUpdated = !isNew && !d.live && d.updatedDate && now.getTime() - d.updatedDate.getTime() < 7 * 86_400_000;
 const fmt = (x: Date) => x.toLocaleDateString(locale(lang), { month: 'short', day: 'numeric' });
 ---
-<a class={`pcard ${d.category}`} href={href(lang, `posts/${postSlug(post.id)}/`)}>
-  <div class={`art ${cover ? 'has-cover' : ''} ${portrait ? 'portrait' : ''}`} style={portrait && cover ? `--bgimg:url(${small(cover)})` : undefined}>{cover ? <img class="cover" src={small(cover)} alt="" loading="lazy" decoding="async" /> : <img src={`${import.meta.env.BASE_URL}stickers/${d.sticker}.webp`} alt="" loading="lazy" />}</div>
+<a class={`pcard ${d.category}`} href={href(lang, `posts/${postSlug(post.id)}/`)} data-level={d.category === 'learn' ? (d.level ?? 'culture') : undefined}>
+  <div class={`art ${cover ? 'has-cover' : ''} ${portrait ? 'portrait' : ''}`} style={portrait && cover ? `--bgimg:url(${small(cover)})` : undefined}>{cover ? <img class="cover" src={small(cover)} alt="" loading="lazy" decoding="async" /> : <img src={`${import.meta.env.BASE_URL}stickers/${d.sticker}.webp`} alt="" loading="lazy" />}{d.level && <span class={`lvl lvl-${d.level}`}>{levelIcon[d.level as 'beginner']} {levelLabel(lang, d.level)}</span>}</div>
   <div class="body">
     <span class="cat">{d.series === 'idoltrip' ? t.topics.idoltrip : d.series === 'hot' ? t.topics.hot : d.series === 'local' ? t.topics.local : d.series === 'top5' ? t.topics.top5 : d.series === 'europe' ? t.topics.europe : t.topics[d.category as 'beauty']}{isNew && <b class="new">NEW</b>}{isUpdated && <b class="new upd">{lang === 'ko' ? '업데이트' : 'UPDATED'}</b>}{d.live && <b class="new live">{lang === 'ko' ? '🔴 계속 업데이트' : '🔴 LIVE'}</b>}{badge && <b class="badge">{badge}</b>}</span>
     <h3>{d.title}</h3>
@@ -33,7 +34,7 @@ const fmt = (x: Date) => x.toLocaleDateString(locale(lang), { month: 'short', da
 <style>
   .pcard { display:flex; flex-direction:column; background:#fff; border:1px solid var(--line); border-radius:var(--radius); overflow:hidden; color:var(--text); text-decoration:none; transition: box-shadow .15s, transform .15s; }
   .pcard:hover { box-shadow: var(--shadow); transform: translateY(-2px); }
-  .art { aspect-ratio: 16 / 9; display:grid; place-items:center; background: var(--bg2); overflow:hidden; }
+  .art { position:relative; aspect-ratio: 16 / 9; display:grid; place-items:center; background: var(--bg2); overflow:hidden; }
   .art img { height:60%; width:auto; }
   .art.portrait { position:relative; }
   .art.portrait::before { content:''; position:absolute; inset:-20px; background: var(--bgimg) center/cover; filter: blur(18px) brightness(.85); }
@@ -49,4 +50,8 @@ const fmt = (x: Date) => x.toLocaleDateString(locale(lang), { month: 'short', da
   .date { font-size:.78rem; }
   .upd { background:#1d3fa3 !important; }
   .live { background:#fff !important; color:#c62828 !important; border:1px solid #f3b4b4; }
+  .lvl { position:absolute; top:8px; left:8px; z-index:2; font-size:.72rem; font-weight:800; padding:3px 9px; border-radius:999px; color:#fff; box-shadow:0 1px 4px rgba(0,0,0,.25); }
+  .lvl-beginner { background:#2e7d32; }
+  .lvl-intermediate { background:#ef8a00; }
+  .lvl-advanced { background:#c62828; }
 </style>

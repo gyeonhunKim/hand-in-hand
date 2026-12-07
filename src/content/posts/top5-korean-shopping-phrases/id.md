@@ -2,6 +2,7 @@
 title: "5 Ungkapan Belanja dalam Bahasa Korea: 얼마예요, 깎아 주세요, 입어 봐도 돼요? & Lainnya"
 description: "Mau belanja di Korea (atau di toko Korea di Eropa)? Ini lima ungkapan yang dipakai orang Korea setiap hari: harga, diskon, mencoba pakaian, bayar pakai kartu, dan kantong belanja."
 category: learn
+level: beginner
 series: top5
 sticker: pouch
 pubDate: 2026-12-01T04:45:00Z

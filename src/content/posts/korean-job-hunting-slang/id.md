@@ -2,6 +2,7 @@
 title: "10 Slang Korea soal Cari Kerja: Chwijunsaeng, Spec, Jonbeo, dan Lainnya"
 description: "Kata-kata yang dipakai anak muda Korea saat membahas cari kerja: 취준생, 스펙, 좋소, 공시생, 중고신입, 존버, 쉬었음 청년 dan lainnya, lengkap dengan arti, contoh kalimat, dan angka di baliknya."
 category: learn
+level: advanced
 series: hot
 sticker: tower
 thumb: "취준생 · job-hunt slang"

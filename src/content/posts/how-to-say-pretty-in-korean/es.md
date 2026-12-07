@@ -2,6 +2,7 @@
 title: "Cómo decir guapa, mono y guapo en coreano: 예뻐, 귀여워, 잘생겼다, 멋있다"
 description: "Cómo decir bonita en coreano, además de linda, hermosa, guapo y genial: yeppeo, gwiyeowo, areumdawo, jalsaenggyeotda y meosisseo, con pronunciación, formas educadas y los cumplidos que los fans escriben a los ídolos."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "예뻐 · 귀여워 · 멋있다"
 pubDate: 2026-12-03T01:00:00Z

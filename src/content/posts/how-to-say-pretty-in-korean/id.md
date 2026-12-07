@@ -2,6 +2,7 @@
 title: "Cara Bilang Cantik, Imut & Ganteng dalam Bahasa Korea: 예뻐, 귀여워, 잘생겼다, 멋있다"
 description: "Cara bilang cantik dalam bahasa Korea, plus imut, indah, ganteng dan keren: yeppeo, gwiyeowo, areumdawo, jalsaenggyeotda dan meosisseo, dengan cara baca, bentuk sopan, dan pujian yang ditulis fans untuk idola."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "예뻐 · 귀여워 · 멋있다"
 pubDate: 2026-12-04T10:00:00Z

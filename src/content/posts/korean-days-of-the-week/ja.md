@@ -2,6 +2,7 @@
 title: "韓国語の曜日(월요일〜일요일):すべての曜日は「元素」にちなんだ名前です"
 description: "韓国語の曜日を、ハングル・発音・意味つきでまとめた無料の一覧表。韓国人が作りました。どの曜日も元素にちなんだ名前なんです!"
 category: learn
+level: beginner
 sticker: tower
 image: /infographics/korean-days-of-the-week.png
 pubDate: 2026-12-18T05:00:00Z

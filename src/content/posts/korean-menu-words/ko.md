@@ -2,6 +2,7 @@
 title: "외국인 친구에게 알려 주는 한국 메뉴판 읽는 법: 찌개, 탕, 볶음, 구이 등 30단어"
 description: "한국 음식 이름은 재료 + 조리법. 외국인 친구가 영어 없는 식당 메뉴판도 읽을 수 있게 조리법, 국물 요리, 재료, 매운맛, 인분 같은 30단어를 알려 주세요."
 category: learn
+level: beginner
 sticker: bibimbap
 thumb: "찌개 · 볶음 · 구이"
 pubDate: 2026-12-03T12:20:00Z

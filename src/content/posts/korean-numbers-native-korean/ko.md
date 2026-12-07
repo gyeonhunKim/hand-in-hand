@@ -2,6 +2,7 @@
 title: "외국인 친구에게 알려 주는 고유어 숫자: 하나, 둘, 셋부터 아흔아홉까지 (나이, 시간, 개수)"
 description: "외국인 친구에게 고유어 숫자를 알려 주세요. 1~10, 스물·서른 같은 십 단위, 한 개·두 명·스무 살처럼 바뀌는 형태, 나이·시간·개수에 쓰는 법까지."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "하나 · 둘"
 image: /infographics/korean-numbers-native.png

@@ -2,6 +2,7 @@
 title: "How to Read a Korean Menu: 30 Words (Jjigae, Tang, Bokkeum, Gui…) That Decode Any Restaurant"
 description: "Can't read a Korean menu? A Korean explains the 30 words that unlock almost any dish name: cooking methods (gui, bokkeum, jjim, jeon), soups and stews (guk, tang, jjigae), main ingredients, spice levels, portion words and menu-board tricks, with real dish examples."
 category: learn
+level: beginner
 sticker: bibimbap
 thumb: "찌개 · 볶음 · 구이"
 pubDate: 2026-12-03T12:20:00Z

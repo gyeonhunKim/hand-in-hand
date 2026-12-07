@@ -2,6 +2,7 @@
 title: "Farben auf Koreanisch: 빨간색, 파란색, 노란색… mit Aussprache"
 description: "Koreanische Farben: eine kostenlose Tabelle von einem Koreaner mit Hangul, Aussprache und Bedeutung. Was ist deine Lieblingsfarbe?"
 category: learn
+level: beginner
 sticker: flag
 image: /infographics/korean-colors.png
 pubDate: 2026-12-20T05:00:00Z

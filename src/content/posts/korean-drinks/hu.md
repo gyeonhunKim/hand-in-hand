@@ -2,6 +2,7 @@
 title: "Italok koreaiul: 커피, 차, 물, 맥주, 소주 + hogyan rendelj"
 description: "Italok koreaiul: ingyenes táblázat egy anyanyelvi koreaitól hangul írásmóddal, kiejtéssel és jelentéssel. Rendeld meg az italodat koreaiul!"
 category: learn
+level: beginner
 sticker: bubbletea
 image: /infographics/korean-drinks.png
 pubDate: 2026-12-01T05:03:00Z

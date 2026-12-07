@@ -2,6 +2,7 @@
 title: "Cara Menulis Namamu dalam Bahasa Korea (Hangul): Aturan Mudah + 80 Nama Umum"
 description: "Bagaimana cara menulis John, Sarah, Emma, Michael atau Lukas dalam bahasa Korea? Seorang Korea menjelaskan aturan sederhana menulis nama Inggris dan Eropa dalam Hangul, langkah demi langkah, lengkap dengan daftar 80 nama umum dan cara memperkenalkan diri."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "내 이름 · 한글"
 pubDate: 2026-12-03T10:51:00Z

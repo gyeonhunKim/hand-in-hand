@@ -2,6 +2,7 @@
 title: "외국인 친구에게 알려 줄 한국어 칭찬 TOP 5: 예쁘다, 잘생겼다, 멋있다, 귀엽다, 최고"
 description: "외국인 친구가 한국인을 칭찬하고 싶을 때 쓸 수 있는 다섯 가지 표현과 존댓말, 반말 차이."
 category: learn
+level: beginner
 series: top5
 sticker: flag
 pubDate: 2026-12-03T12:20:00Z

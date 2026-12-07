@@ -2,6 +2,7 @@
 title: "Koreanische Aussprache: Die Laute, die Ausländern schwerfallen (ㅓ vs ㅗ, ㄱ ㅋ ㄲ, Batchim) und wie man Seoul wirklich sagt"
 description: "Ein Koreaner erklärt die schwierigsten koreanischen Laute für Ausländer: ㅓ vs ㅗ, ㅡ, ㄹ, einfache vs behauchte vs gespannte Konsonanten, Batchim und die Ausspracheregeln, die die Schreibung verändern (음악 → 으막, 합니다 → 함니다). Dazu: So sagst du Seoul, Gyeongbokgung und Hongdae wie ein Einheimischer."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "발음 · 어 오"
 pubDate: 2026-12-03T11:51:00Z

@@ -2,6 +2,7 @@
 title: "Obst auf Koreanisch: 사과, 딸기, 수박, 귤 mit Aussprache"
 description: "Obst auf Koreanisch: eine kostenlose Übersicht von einem Koreaner mit Hangul, Aussprache und Bedeutung. Süße Wörter für süße Chingus"
 category: learn
+level: beginner
 sticker: bibimbap
 image: /infographics/korean-fruits.png
 pubDate: 2026-12-01T05:04:00Z

@@ -2,6 +2,7 @@
 title: "Cara Bilang Selamat Tinggal dalam Bahasa Korea: 안녕히 가세요 vs 안녕히 계세요 (dan yang Santai: 잘 가, 안녕)"
 description: "Bagaimana mengucapkan selamat tinggal dalam bahasa Korea? Orang Korea menjelaskan annyeonghi gaseyo vs annyeonghi gyeseyo (siapa yang pergi, siapa yang tinggal), jal ga dan annyeong yang santai, sampai jumpa, dan apa yang diucapkan di telepon atau di toko."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "안녕히 가세요 · 계세요"
 pubDate: 2026-12-04T10:00:00Z

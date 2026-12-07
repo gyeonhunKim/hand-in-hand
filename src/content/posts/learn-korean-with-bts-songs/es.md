@@ -2,6 +2,7 @@
 title: "Aprende coreano con BTS: 12 títulos de canciones y lo que significan de verdad"
 description: "¿Qué significa 봄날? ¿Por qué Boy With Luv se llama 작은 것들을 위한 시 en coreano? Un coreano te explica 12 títulos de canciones y álbumes de BTS palabra por palabra, con pronunciación y cómo usar las palabras en la vida real."
 category: learn
+level: intermediate
 sticker: hanguk
 thumb: "BTS로 한국어"
 pubDate: 2026-12-04T09:35:00Z

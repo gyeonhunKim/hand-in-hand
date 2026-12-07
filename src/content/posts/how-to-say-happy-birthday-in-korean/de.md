@@ -2,6 +2,7 @@
 title: "Alles Gute zum Geburtstag auf Koreanisch: 생일 축하해, 생일 축하합니다 & das koreanische Geburtstagslied"
 description: "Wie sagt man auf Koreanisch „Alles Gute zum Geburtstag“? Ein Koreaner erklärt saengil chukahae, saengil chukahamnida und saengsin, den Text des koreanischen Geburtstagslieds, was du in eine Karte schreiben kannst und wie Fans die Geburtstage ihrer Idols feiern."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "생일 축하해"
 pubDate: 2026-12-03T01:00:00Z

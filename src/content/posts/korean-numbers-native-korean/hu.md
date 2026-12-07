@@ -2,6 +2,7 @@
 title: "Koreai számok (tősgyökeres koreai): 하나, 둘, 셋 1-től 99-ig – életkorhoz, órához és számoláshoz"
 description: "Tanuld meg a tősgyökeres koreai számokat (하나, 둘, 셋…) kiejtéssel: 1–10, a tízesek 99-ig, hogyan változnak a számlálószavak előtt (한 개, 두 명, 스무 살), és mikor használják őket a koreaiak: életkor, órák, tárgyak és emberek számolása."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "하나 · 둘"
 image: /infographics/korean-numbers-native.png

@@ -2,6 +2,7 @@
 title: "5 Singkatan Chat Korea Paling Populer: ㅇㅇ, ㅇㅋ, ㄹㅇ, ㄱㅅ, ㅠㅠ (Apa Artinya?)"
 description: "Apa arti ㅇㅇ dalam bahasa Korea? Atau ㄹㅇ, ㄱㅅ, ㅠㅠ? Orang Korea suka chat pakai konsonan saja. Ini lima yang paling sering kamu temui, dijelaskan oleh seorang Korea."
 category: learn
+level: intermediate
 series: top5
 sticker: skewers
 thumb: "ㅇㅇ · ㅇㅋ"

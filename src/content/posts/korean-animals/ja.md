@@ -2,6 +2,7 @@
 title: "韓国語で動物を言ってみよう:강아지、고양이、호랑이、토끼(発音つき)"
 description: "韓国語の動物名を、ネイティブの韓国人が作った無料チャートで紹介。ハングル、発音、意味つきです。あなたのお気に入りはどれ?"
 category: learn
+level: beginner
 sticker: tiger
 image: /infographics/korean-animals.png
 pubDate: 2026-12-01T05:02:00Z

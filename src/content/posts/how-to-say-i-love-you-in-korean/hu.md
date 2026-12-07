@@ -2,6 +2,7 @@
 title: "Hogy mondod koreaiul, hogy szeretlek? 사랑해, 사랑해요, 사랑합니다 (kiejtés, üzenetek és K-pop)"
 description: "Hogyan mondják koreaiul, hogy szeretlek? Egy koreai elmagyarázza a saranghae, saranghaeyo és saranghamnida közti különbséget, kinek melyiket mondd, hogyan ejtsd, hogyan mondd, hogy én is szeretlek, tetszel és hiányzol, és hogyan írják üzenetben a koreaiak."
 category: learn
+level: beginner
 sticker: beauty/kbeauty-heart
 thumb: "사랑해 · 사랑해요"
 pubDate: 2026-12-04T12:00:00Z

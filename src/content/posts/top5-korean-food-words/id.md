@@ -2,6 +2,7 @@
 title: "5 Kata Makanan Korea yang Selalu Didengar Penggemar K-Drama: 치맥, 혼밥, 먹방, 소맥, 라면 먹고 갈래?"
 description: "Apa arti 치맥? Apa makna tersembunyi dari '라면 먹고 갈래?' (mau makan ramyeon dulu?) di K-drama? Lima kata dan ungkapan makanan Korea dijelaskan oleh orang Korea, lengkap dengan cara pengucapannya."
 category: learn
+level: intermediate
 series: top5
 sticker: bibimbap
 pubDate: 2026-12-15T05:00:00Z

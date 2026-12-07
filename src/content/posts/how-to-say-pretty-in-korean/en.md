@@ -2,6 +2,7 @@
 title: "How to Say Pretty, Cute & Handsome in Korean: 예뻐, 귀여워, 잘생겼다, 멋있다"
 description: "How to say pretty in Korean, plus cute, beautiful, handsome and cool: yeppeo, gwiyeowo, areumdawo, jalsaenggyeotda and meosisseo, with pronunciation, polite forms and the compliments fans write to idols."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "예뻐 · 귀여워 · 멋있다"
 pubDate: 2026-12-03T01:00:00Z

@@ -2,6 +2,7 @@
 title: "韓国語で「あけましておめでとう」は?새해 복 많이 받으세요(意味と発音)"
 description: "韓国語で新年の挨拶をする方法を紹介します。saehae bok mani badeuseyo、友達向けのカジュアルな言い方、直訳の意味、新年のメッセージ、そして韓国人がいつ言うのか(1月1日とソルラル)まで解説します。"
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "새해 복 많이 받으세요"
 pubDate: 2026-12-03T01:00:00Z

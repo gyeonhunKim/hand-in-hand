@@ -2,6 +2,7 @@
 title: "K-드라마에 나오는 한국 욕, 무슨 뜻일까? (절대 따라 하면 안 되는 말 포함)"
 description: "드라마에서 들리는 '아이씨', '미쳤어', 삐 처리된 '시-'. 외국인이 자주 묻는 한국 욕과 거친 말을 뜻, 세기, 친구끼리 써도 되는지, 절대 쓰면 안 되는지로 정리했어요."
 category: learn
+level: intermediate
 sticker: hanguk
 thumb: "아이씨 · 미친 · 욕 해설"
 pubDate: 2026-12-04T17:20:00Z

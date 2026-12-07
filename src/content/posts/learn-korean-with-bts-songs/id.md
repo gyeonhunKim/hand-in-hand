@@ -2,6 +2,7 @@
 title: "Belajar Bahasa Korea dari BTS: 12 Judul Lagu dan Arti Sebenarnya"
 description: "Apa arti 봄날? Kenapa Boy With Luv disebut 작은 것들을 위한 시 dalam bahasa Korea? Seorang Korea menjelaskan 12 judul lagu dan album BTS kata demi kata, lengkap dengan cara baca dan cara memakainya dalam kehidupan sehari-hari."
 category: learn
+level: intermediate
 sticker: hanguk
 thumb: "BTS로 한국어"
 pubDate: 2026-12-04T09:35:00Z

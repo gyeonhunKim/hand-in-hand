@@ -2,6 +2,7 @@
 title: "Frohes neues Jahr auf Koreanisch: 새해 복 많이 받으세요 (Bedeutung & Aussprache)"
 description: "So sagst du Frohes neues Jahr auf Koreanisch: saehae bok mani badeuseyo, die lockere Variante, die wörtliche Bedeutung, Neujahrs-Nachrichten und wann Koreaner es sagen (1. Januar und Seollal)."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "새해 복 많이 받으세요"
 pubDate: 2026-12-03T01:00:00Z

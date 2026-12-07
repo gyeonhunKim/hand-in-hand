@@ -2,6 +2,7 @@
 title: "韓国の冬の単語トップ5:붕어빵、호떡、군고구마、롱패딩、핫팩"
 description: "12月から2月まで、韓国人なら誰もが口にする5つの単語。鯛焼き風のパン、甘いパンケーキ、焼き芋、ロングダウンコート、使い捨てカイロを、韓国人が解説します。"
 category: learn
+level: intermediate
 series: top5
 sticker: bibimbap
 pubDate: 2026-12-01T04:00:00Z

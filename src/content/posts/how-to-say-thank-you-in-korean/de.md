@@ -2,6 +2,7 @@
 title: "Danke auf Koreanisch sagen: 감사합니다, 고마워요, 고마워 (und wann du was benutzt)"
 description: "Wie sagt man auf Koreanisch Danke? Ein Koreaner erklärt gamsahamnida, gomawoyo und gomawo, welches du bei wem benutzt, wie man \"Bitte\" sagt und welche Dankesformeln du auf einer Reise durch Korea jeden Tag brauchst: in Geschäften, Taxis, Restaurants und Hotels."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "감사합니다 · 고마워"
 pubDate: 2026-12-03T12:20:00Z

@@ -2,6 +2,7 @@
 title: "A 5 legfontosabb K-pop rajongói szó, amit a koreai fanok használnak: 입덕, 덕질, 직캠, 떼창, 본진"
 description: "Mit jelent az 입덕? A 덕질? A 본진? Öt szó, amit a koreai K-pop rajongók mindennap használnak, egy koreai magyarázatával, hogy úgy beszélhess, mint egy igazi koreai fan."
 category: learn
+level: intermediate
 series: top5
 sticker: hanbok
 pubDate: 2026-11-30T20:42:00Z

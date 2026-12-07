@@ -2,6 +2,7 @@
 title: "韓国語で果物を言ってみよう:사과、딸기、수박、귤の発音つき"
 description: "韓国人ネイティブが作った無料の果物チャート。ハングル、発音、意味つき。甘いチングのための甘い単語たち"
 category: learn
+level: beginner
 sticker: bibimbap
 image: /infographics/korean-fruits.png
 pubDate: 2026-12-01T05:04:00Z

@@ -2,6 +2,7 @@
 title: "Tabla de Hangul imprimible gratis (PDF): el alfabeto coreano con pronunciación"
 description: "Descarga una tabla de Hangul gratuita e imprimible, hecha por un coreano: las 14 consonantes, 5 consonantes dobles, 10 vocales y 11 vocales compuestas con su pronunciación, en una sola página A4. PDF y PNG."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "한글 · 표"
 image: /downloads/hangul-chart.png

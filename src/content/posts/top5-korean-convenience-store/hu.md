@@ -2,6 +2,7 @@
 title: "Az 5 legjobb dolog, amit érdemes megvenni egy koreai kisboltban (편의점) – egy koreai válogatásában"
 description: "Koreába utazol? Íme az 5 dolog, amit a koreaiak tényleg megvesznek a 편의점-ban (kisboltban): banántej, háromszög kimbap, pohártészta és az 1+1 varázsa, a szükséges koreai szavakkal."
 category: learn
+level: beginner
 series: top5
 sticker: skewers
 pubDate: 2026-11-30T20:30:00Z

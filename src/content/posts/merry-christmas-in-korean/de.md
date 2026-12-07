@@ -2,6 +2,7 @@
 title: "Wie sagt man „Frohe Weihnachten“ auf Koreanisch: 메리 크리스마스 und 15 Weihnachtswörter"
 description: "Wie sagt man Frohe Weihnachten auf Koreanisch? Ein Koreaner erklärt 메리 크리스마스, das höfliche 즐거운 성탄절 보내세요, Weihnachtswörter wie 산타 할아버지 und 화이트 크리스마스, was du in eine Karte schreiben kannst und wie Koreaner Weihnachten wirklich verbringen."
 category: learn
+level: beginner
 sticker: cat/party
 thumb: "메리 크리스마스"
 pubDate: 2026-12-03T11:15:00Z

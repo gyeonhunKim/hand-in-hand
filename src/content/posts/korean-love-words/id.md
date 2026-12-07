@@ -2,6 +2,7 @@
 title: "Kata-Kata Cinta dalam Bahasa Korea: 사랑해, 보고 싶어, 자기야 beserta Cara Pengucapannya"
 description: "Kata-Kata Cinta dalam Bahasa Korea: bagan gratis dari seorang Korea asli dengan Hangul, cara pengucapan, dan artinya. Untuk gebetanmu, pasanganmu, atau bias-mu"
 category: learn
+level: intermediate
 sticker: beauty/cat
 image: /infographics/korean-love-words.png
 pubDate: 2026-12-01T05:06:00Z

@@ -2,6 +2,7 @@
 title: "Cómo decir gracias en coreano: 감사합니다, 고마워요, 고마워 (y cuándo usar cada una)"
 description: "¿Cómo se dice gracias en coreano? Un coreano te explica gamsahamnida, gomawoyo y gomawo, cuál usar con cada persona, cómo decir \"de nada\" y los agradecimientos que usarás a diario en un viaje a Corea: tiendas, taxis, restaurantes y hoteles."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "감사합니다 · 고마워"
 pubDate: 2026-12-03T12:20:00Z

@@ -2,6 +2,7 @@
 title: "외국인 친구에게 알려 주는 한국어 음료 이름과 카페 주문법"
 description: "커피, 차, 맥주, 소주부터 카페 주문 표현(사이즈, 얼음, 포장)과 한국 전통차까지. 외국인 친구에게 보내 주세요."
 category: learn
+level: beginner
 sticker: bubbletea
 image: /infographics/korean-drinks.png
 pubDate: 2026-12-01T05:03:00Z

@@ -2,6 +2,7 @@
 title: "일본인이 한국어를 빨리 배우는 이유: 일본어 화자가 유리한 점, 자주 틀리는 5가지, 한검 vs TOPIK"
 description: "어순도 조사도 한자어도 비슷한 한국어는 일본인에게 가장 배우기 쉬운 외국어 중 하나예요. 일본어 화자의 강점, 받침·격음·경음처럼 자주 막히는 발음, 공부 순서, 한글능력검정과 TOPIK 차이를 정리했어요."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "일본어 · 한국어"
 pubDate: 2026-12-05T08:45:00Z

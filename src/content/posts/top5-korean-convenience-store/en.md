@@ -2,6 +2,7 @@
 title: "Korean Convenience Store Guide (편의점): Top 5 Must-Buys + Seasonal Snacks, Services & Phrases, Picked by a Korean"
 description: "Going to Korea? What Koreans actually buy at the 편의점: banana milk, triangle kimbap, cup noodles, 1+1 deals and dosirak, plus winter treats, Han River ramyeon, T-money top-ups, alcohol rules and the Korean phrases you need at the counter."
 category: learn
+level: beginner
 series: top5
 sticker: skewers
 pubDate: 2026-11-30T20:30:00Z

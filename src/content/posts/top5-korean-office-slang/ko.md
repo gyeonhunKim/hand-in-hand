@@ -2,6 +2,7 @@
 title: "외국인 친구에게 알려 주는 한국 직장인 슬랭: 칼퇴, 야근, 회식, 월급루팡, 불금 + 직급, 회사 인사말"
 description: "오피스 드라마가 두 배로 재밌어지는 직장인 단어 20개, 대리·과장·부장 직급, 회사에서 쓰는 인사말까지."
 category: learn
+level: advanced
 series: top5
 sticker: tower
 pubDate: 2026-12-01T05:00:00Z

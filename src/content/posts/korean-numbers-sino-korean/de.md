@@ -2,6 +2,7 @@
 title: "Koreanische Zahlen (sino-koreanisch): 일, 이, 삼 von 1 bis 10.000, mit Preisen, Daten und Telefonnummern"
 description: "Lerne die sino-koreanischen Zahlen (일, 이, 삼…) mit Aussprache: 1–10, Zehner, Hunderter, 만 (10.000) und wie Koreaner sie für Preise in Won, Daten, Minuten, Stockwerke und Telefonnummern verwenden. Ein Koreaner erklärt es dir."
 category: learn
+level: beginner
 sticker: hanguk
 image: /infographics/korean-numbers-sino.png
 pubDate: 2026-12-03T11:30:00Z

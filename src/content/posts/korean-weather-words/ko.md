@@ -2,6 +2,7 @@
 title: "외국인 친구에게 알려 주는 한국어 날씨 표현: 추워요, 비가 와요부터 미세먼지·장마·첫눈까지"
 description: "한국인이 직접 만든 무료 단어표: 기본 날씨 표현, 일기예보에 꼭 나오는 단어(미세먼지, 장마, 한파, 체감온도, 일교차), 날씨 스몰토크, 비 오는 날 파전과 첫눈 이야기까지. 외국인 친구에게 그대로 보내 주세요."
 category: learn
+level: beginner
 sticker: tower
 image: /infographics/korean-weather.png
 pubDate: 2026-12-21T05:00:00Z

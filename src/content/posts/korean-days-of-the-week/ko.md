@@ -2,6 +2,7 @@
 title: "외국인 친구가 신기해하는 한국어 요일 이름: 월화수목금토일의 비밀 + 어제·모레·주말 표현"
 description: "한국인이 직접 만든 무료 단어표: 요일 이름과 그 속에 숨은 해·달·오행, 그저께부터 모레까지, '월요일에' 쓰는 법, 불금·월요병·빨간 날, 요일별 음악방송까지. 외국인 친구에게 그대로 보내 주세요."
 category: learn
+level: beginner
 sticker: tower
 image: /infographics/korean-days-of-the-week.png
 pubDate: 2026-12-18T05:00:00Z

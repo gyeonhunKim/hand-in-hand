@@ -2,6 +2,7 @@
 title: "Liebesworte auf Koreanisch: 사랑해, 보고 싶어, 자기야 mit Aussprache"
 description: "Liebesworte auf Koreanisch: eine kostenlose Übersicht von einem Koreaner mit Hangul, Aussprache und Bedeutung. Für deinen Schwarm, deine Partnerin oder deinen Partner, deinen Bias"
 category: learn
+level: intermediate
 sticker: beauty/cat
 image: /infographics/korean-love-words.png
 pubDate: 2026-12-01T05:06:00Z

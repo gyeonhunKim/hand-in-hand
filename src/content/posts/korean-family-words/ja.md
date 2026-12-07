@@ -2,6 +2,7 @@
 title: "韓国語の家族の呼び方：Eomma, Appa, Halmeoni…（そしてOppaは誰が言うかで変わる理由）"
 description: "韓国語の家族の呼び方：ネイティブの韓国人が作った、ハングル・発音・意味つきの無料チャート。韓国の家族では誰が誰なのかがわかります。"
 category: learn
+level: beginner
 sticker: hanbok
 image: /infographics/korean-family-words.png
 pubDate: 2026-12-19T05:00:00Z

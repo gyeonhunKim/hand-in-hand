@@ -2,6 +2,7 @@
 title: "10 memes coreanos explicados: 중꺾마, 오히려 좋아, 알잘딱깔센 y más (lo que dicen los idols en directo)"
 description: "¿Has oído a un idol decir 'ohiryeo joa' o 'gabojago' en un directo? Un coreano te explica 10 memes y frases de internet coreanas: qué significan, de dónde vienen y cómo usarlas, con ejemplos."
 category: learn
+level: advanced
 sticker: hanguk
 pubDate: 2026-12-03T12:20:00Z
 sources:

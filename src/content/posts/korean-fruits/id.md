@@ -2,6 +2,7 @@
 title: "Buah dalam Bahasa Korea: 사과, 딸기, 수박, 귤 beserta Cara Bacanya"
 description: "Buah dalam bahasa Korea: tabel gratis dari penutur asli Korea lengkap dengan Hangul, cara baca, dan artinya. Kata-kata manis untuk chingu yang manis"
 category: learn
+level: beginner
 sticker: bibimbap
 image: /infographics/korean-fruits.png
 pubDate: 2026-12-01T05:04:00Z

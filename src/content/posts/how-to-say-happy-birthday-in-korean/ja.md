@@ -2,6 +2,7 @@
 title: "韓国語で「お誕生日おめでとう」は？생일 축하해・생일 축하합니다・誕生日の歌"
 description: "韓国語で「お誕生日おめでとう」はどう言う？韓国人が saengil chukahae、saengil chukahamnida、saengsin の使い分け、韓国の誕生日ソングの歌詞、カードに書く一言、ファンがアイドルの誕生日をどうお祝いするかを解説します。"
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "생일 축하해"
 pubDate: 2026-12-03T01:00:00Z

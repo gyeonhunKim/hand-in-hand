@@ -2,6 +2,7 @@
 title: "Korean Pronunciation Guide: the Sounds Foreigners Find Hard (ㅓ vs ㅗ, ㄱ ㅋ ㄲ, Batchim) and How Seoul Is Really Said"
 description: "A Korean explains the hardest Korean sounds for foreigners: ㅓ vs ㅗ, ㅡ, ㄹ, plain vs aspirated vs tense consonants, batchim, and the sound rules that change spelling (음악 → 으막, 합니다 → 함니다), plus how to say Seoul, Gyeongbokgung and Hongdae like a local."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "발음 · 어 오"
 pubDate: 2026-12-03T11:51:00Z

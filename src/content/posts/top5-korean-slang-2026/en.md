@@ -2,6 +2,7 @@
 title: "Top 5 Korean Slang Words Young Koreans Use in 2026 (Your Korean Friends Will Laugh)"
 description: "밤티, ㅈㅈ, 아자스, 킹받네, 럭키비키: five Korean slang words young Koreans actually use right now, explained by a Korean, with how to say them and when not to."
 category: learn
+level: intermediate
 series: top5
 sticker: hanguk
 pubDate: 2026-11-30T20:30:00Z

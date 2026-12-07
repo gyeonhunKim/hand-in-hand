@@ -2,6 +2,7 @@
 title: "韓国のオフィススラング トップ5:칼퇴、야근、회식、월급루팡、불금(どんな意味?)"
 description: "칼퇴ってどういう意味?회식、월급루팡、불금は?韓国のオフィスで働く韓国人が、韓国の会社員なら誰もが使う5つの言葉を例文つきで解説します。"
 category: learn
+level: advanced
 series: top5
 sticker: tower
 pubDate: 2026-12-01T05:00:00Z

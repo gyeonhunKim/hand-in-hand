@@ -2,6 +2,7 @@
 title: "Színek koreaiul: 빨간색, 파란색, 노란색… kiejtéssel"
 description: "Koreai színek: ingyenes táblázat egy anyanyelvi koreaitól hangul írással, kiejtéssel és jelentéssel. Mi a kedvenc színed?"
 category: learn
+level: beginner
 sticker: flag
 image: /infographics/korean-colors.png
 pubDate: 2026-12-20T05:00:00Z

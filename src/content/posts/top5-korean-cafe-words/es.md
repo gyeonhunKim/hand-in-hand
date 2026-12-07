@@ -2,6 +2,7 @@
 title: "Top 5 palabras de café coreanas: 아아, 얼죽아, 카공, 포장, 디저트 맛집"
 description: "¿Qué es 아아? ¿Por qué los coreanos toman americano helado en invierno (얼죽아)? ¿Qué es 카공? Cinco palabras de café que un coreano usa a diario, cómo pedir en una cafetería coreana y los mejores barrios de cafés de Seúl."
 category: learn
+level: intermediate
 series: top5
 sticker: bubbletea
 pubDate: 2026-12-03T12:20:00Z

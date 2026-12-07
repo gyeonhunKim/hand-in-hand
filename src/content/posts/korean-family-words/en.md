@@ -2,6 +2,7 @@
 title: "Korean Family Words: Eomma, Appa, Halmeoni… (and Why Oppa Depends on Who Says It) + Aunts, Uncles & K-pop Hyung Line"
 description: "Korean family words by a native Korean: mom, dad, grandparents, siblings (언니, 오빠, 누나, 형), aunts and uncles on each side (이모, 고모, 삼촌), in-laws, and why Koreans call friends, idols and restaurant owners by family names."
 category: learn
+level: beginner
 sticker: hanbok
 image: /infographics/korean-family-words.png
 pubDate: 2026-12-19T05:00:00Z

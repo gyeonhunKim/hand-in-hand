@@ -2,6 +2,7 @@
 title: "Cómo decir feliz cumpleaños en coreano: 생일 축하해, 생일 축하합니다y la canción de cumpleaños"
 description: "¿Cómo se dice feliz cumpleaños en coreano? Un coreano te explica saengil chukahae, saengil chukahamnida y saengsin, la letra de la canción de cumpleaños coreana, qué escribir en una tarjeta y cómo celebran los fans los cumpleaños de sus ídolos."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "생일 축하해"
 pubDate: 2026-12-03T01:00:00Z

@@ -2,6 +2,7 @@
 title: "10 Korean Job-Hunting Slang Words: Chwijunsaeng, Spec, Jonbeo and More"
 description: "The words young Koreans use when they talk about finding a job: 취준생, 스펙, 좋소, 공시생, 중고신입, 존버, 쉬었음 청년 and more, with meanings, example sentences and the numbers behind them."
 category: learn
+level: advanced
 series: hot
 sticker: tower
 thumb: "취준생 · job-hunt slang"

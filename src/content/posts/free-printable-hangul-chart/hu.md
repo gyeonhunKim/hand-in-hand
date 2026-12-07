@@ -2,6 +2,7 @@
 title: "Ingyenes nyomtatható hangul táblázat (PDF): a koreai ábécé kiejtéssel"
 description: "Töltsd le az ingyenes, nyomtatható hangul táblázatot, amelyet egy koreai készített: mind a 14 mássalhangzó, az 5 kettős mássalhangzó, a 10 magánhangzó és a 11 összetett magánhangzó kiejtéssel, egyetlen A4-es oldalon. PDF és PNG."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "한글 · 표"
 image: /downloads/hangul-chart.png

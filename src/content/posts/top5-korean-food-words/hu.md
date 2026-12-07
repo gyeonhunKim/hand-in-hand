@@ -2,6 +2,7 @@
 title: "A 5 koreai ételes szó, amit minden K-dráma-rajongó hall: 치맥, 혼밥, 먹방, 소맥, 라면 먹고 갈래?"
 description: "Mit jelent a 치맥? Mi a rejtett jelentése a '라면 먹고 갈래?' (ramyont enni?) mondatnak a K-drámákban? Öt koreai étel-szó és kifejezés egy koreai magyarázatával, kiejtéssel."
 category: learn
+level: intermediate
 series: top5
 sticker: bibimbap
 pubDate: 2026-12-15T05:00:00Z

@@ -2,6 +2,7 @@
 title: "外国人が混乱する콩글리시トップ5:핸드폰、아이쇼핑、셀카、노트북、원룸"
 description: "콩글리시(コングリッシュ)=韓国で作られた英語。韓国人が、韓国では思っているのと意味が違う5つの「英語」(hand phone、eye shopping、selca、notebook、one-room)と、旅行中によく耳にする fighting、service、open run などを解説します。"
 category: learn
+level: intermediate
 series: top5
 sticker: flag
 pubDate: 2026-12-03T12:20:00Z

@@ -2,6 +2,7 @@
 title: "외국인 친구에게 알려 주는 한국 연애 슬랭 TOP 5: 썸, 밀당, 모쏠, 읽씹, 심쿵"
 description: "썸, 밀당, 모쏠, 읽씹, 심쿵. 드라마에 꼭 나오는 연애 단어 다섯 개를 외국인 친구에게 설명해 주는 법."
 category: learn
+level: intermediate
 series: top5
 sticker: tiger
 pubDate: 2026-11-30T20:40:00Z

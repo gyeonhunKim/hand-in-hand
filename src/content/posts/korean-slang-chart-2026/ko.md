@@ -2,6 +2,7 @@
 title: "외국인 친구에게 알려 주는 2026 한국 신조어: 밤티, 럭키비키, 킹받네, 갓생 + 15개 더"
 description: "한국인이 직접 만든 무료 단어표: 2026년에도 쓰는 신조어 24개(밤티, 럭키비키, 킹받네, 갓생, 오운완, 꾸안꾸, 점메추, 너 T야?), 카톡 예시, 써도 되는 상대, 이제는 좀 옛날 말이 된 표현까지. 외국인 친구에게 그대로 보내 주세요."
 category: learn
+level: advanced
 sticker: hanguk
 image: /infographics/korean-slang-2026.png
 pubDate: 2026-12-22T05:00:00Z

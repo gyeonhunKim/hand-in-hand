@@ -2,6 +2,7 @@
 title: "Fruits in Korean: 30+ Fruit Names (사과, 딸기, 귤, 수박) with Pronunciation, Phrases & Market Tips"
 description: "Fruits in Korean by a native Korean: 30+ fruit names in Hangul with pronunciation, how to buy fruit at a Korean market (한 개, 한 바구니), seasonal fruits (Jeju 귤, 참외, 샤인머스캣) and fruit words in K-pop."
 category: learn
+level: beginner
 sticker: bibimbap
 image: /infographics/korean-fruits.png
 pubDate: 2026-12-01T05:04:00Z

@@ -2,6 +2,7 @@
 title: "외국인 친구에게 알려 주는 한국어 사랑 표현: 고백, 애칭, 커플 문화까지"
 description: "사랑해, 보고 싶어, 자기야부터 고백 표현, 애칭, 100일·커플 문화, 드라마 명대사 스타일 표현까지. 외국인 친구에게 보내 주세요."
 category: learn
+level: intermediate
 sticker: beauty/cat
 image: /infographics/korean-love-words.png
 pubDate: 2026-12-01T05:06:00Z

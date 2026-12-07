@@ -2,6 +2,7 @@
 title: "Los nombres coreanos explicados: por qué hay tantos Kim, el orden, los significados y cómo dirigirte a las personas"
 description: "¿Por qué hay tantos Kim, Lee y Park? Un coreano te explica cómo funcionan los nombres coreanos: el apellido va primero, los clanes (본관), los significados, los nombres de generación, los nombres populares hoy, cómo dirigirte a la gente con -씨 y títulos, y por qué las mujeres casadas conservan su nombre."
 category: learn
+level: intermediate
 sticker: hanbok
 pubDate: 2026-12-03T11:55:00Z
 thumb: "김 · 이 · 박"

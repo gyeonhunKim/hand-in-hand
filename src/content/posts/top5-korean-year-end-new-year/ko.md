@@ -2,6 +2,7 @@
 title: "외국인 친구에게 알려 주는 연말·새해 한국어 TOP 5: 연말, 송년회, 새해 복 많이 받으세요, 떡국, 해돋이"
 description: "12월과 1월에 꼭 쓰는 한국어 다섯 개. 그리고 외국인 친구들이 놀라는 한국 크리스마스 이야기."
 category: learn
+level: intermediate
 series: top5
 sticker: pouch
 pubDate: 2026-12-03T11:00:00Z

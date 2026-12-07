@@ -2,6 +2,7 @@
 title: "Tablas gratuitas de vocabulario coreano: emociones, reacciones de K-drama, frases para viajar, comida y palabras de fans del K-pop"
 description: "Cinco tablas gratuitas de vocabulario coreano hechas por un coreano nativo: 45 palabras con Hangul, pronunciación y significado. Guárdalas, imprímelas y compártelas."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "단어표"
 pubDate: 2026-11-30T23:30:00Z

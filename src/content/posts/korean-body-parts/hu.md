@@ -2,6 +2,7 @@
 title: "Testrészek koreaiul: 머리, 눈, 코, 입, 손, 발– kiejtéssel"
 description: "Testrészek koreaiul: ingyenes táblázat egy koreai anyanyelvűtől hangul írással, kiejtéssel és jelentéssel. Mutass rá, és mondd ki koreaiul!"
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "머리 · 어깨"
 image: /infographics/korean-body-parts.png

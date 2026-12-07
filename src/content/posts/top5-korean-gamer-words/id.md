@@ -2,6 +2,7 @@
 title: "5 Kata Gamer Korea Teratas: PC방, 캐리, 버스, 트롤, 존버"
 description: "Main game bareng orang Korea? Ini lima kata gaming Korea yang bakal kamu dengar di setiap match (PC bang, carry, bus, troll, jonbeo), singkatan chat seperti ㅈㅈ dan ㄱㄱ, plus tempat nongkrong para gamer di Seoul, dari PC bang sampai arena esports LoL Park."
 category: learn
+level: intermediate
 series: top5
 sticker: flag
 pubDate: 2026-12-03T12:20:00Z

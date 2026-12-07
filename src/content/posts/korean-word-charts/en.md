@@ -2,6 +2,7 @@
 title: "Free Korean Word Charts: Feelings, K-Drama Reactions, Survival Phrases, Food & K-pop Fan Words"
 description: "Five free Korean vocabulary charts made by a native Korean: 45 words with Hangul, pronunciation and meaning. Save them, print them, share them."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "단어표"
 pubDate: 2026-11-30T23:30:00Z

@@ -2,6 +2,7 @@
 title: "Korean Slang 2026 Chart: 밤티, 럭키비키, 킹받네, 갓생 + 15 More Words Young Koreans Really Use"
 description: "Korean slang 2026 by a native Korean: 24 slang words in Hangul with pronunciation and meaning (밤티, 럭키비키, 킹받네, 갓생, 오운완, 꾸안꾸, 점메추, 너 T야?), example chats, who you can say them to, and which ones sound dated."
 category: learn
+level: advanced
 sticker: hanguk
 image: /infographics/korean-slang-2026.png
 pubDate: 2026-12-22T05:00:00Z

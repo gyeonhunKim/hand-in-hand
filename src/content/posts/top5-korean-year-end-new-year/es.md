@@ -2,6 +2,7 @@
 title: "Top 5 palabras coreanas para las fiestas y el Año Nuevo: 연말, 송년회, 새해 복 많이 받으세요, 떡국, 해돋이"
 description: "¿Cómo celebran los coreanos el fin de año y el Año Nuevo? Cinco palabras coreanas para diciembre y enero, desde las fiestas de fin de año hasta la sopa de pasteles de arroz, explicadas por un coreano, con la forma de decir Feliz Año Nuevo en coreano."
 category: learn
+level: intermediate
 series: top5
 sticker: pouch
 pubDate: 2026-12-03T11:00:00Z

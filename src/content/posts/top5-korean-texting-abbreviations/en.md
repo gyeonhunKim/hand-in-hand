@@ -2,6 +2,7 @@
 title: "Korean Texting Abbreviations: ㅇㅇ, ㅇㅋ, ㄹㅇ, ㄱㅅ, ㅠㅠ + 20 More (ㄴㄴ, ㅊㅋ, ㅇㅈ) & KakaoTalk Culture"
 description: "What does ㅇㅇ mean in Korean? Or ㄹㅇ, ㄱㅅ, ㅠㅠ, ㄴㄴ, ㅊㅋ, ㅇㅈ? A Korean explains 25 consonant abbreviations, how polite each one is, and KakaoTalk culture: the unread '1', 읽씹, 네 vs 넵 vs 넹."
 category: learn
+level: intermediate
 series: top5
 sticker: skewers
 thumb: "ㅇㅇ · ㅇㅋ"

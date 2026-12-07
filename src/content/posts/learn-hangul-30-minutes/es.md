@@ -2,6 +2,7 @@
 title: "Aprende el Hangul en 30 minutos: el alfabeto coreano explicado por un coreano (con audio)"
 description: "El hangul es el sistema de escritura más fácil de aprender. Un coreano nativo te explica el alfabeto coreano paso a paso: 14 consonantes, las vocales básicas, cómo funcionan los bloques silábicos y tus primeras palabras para leer, con audio."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "한글 · 30분"
 pubDate: 2026-12-01T09:09:00Z

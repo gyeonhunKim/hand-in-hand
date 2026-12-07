@@ -2,6 +2,7 @@
 title: "Gyümölcsök koreaiul: 사과, 딸기, 수박, 귤 kiejtéssel"
 description: "Gyümölcsök koreaiul: ingyenes táblázat egy anyanyelvi koreaitól hangul írással, kiejtéssel és jelentéssel. Édes szavak édes chingukhoz"
 category: learn
+level: beginner
 sticker: bibimbap
 image: /infographics/korean-fruits.png
 pubDate: 2026-12-01T05:04:00Z

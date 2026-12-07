@@ -2,6 +2,7 @@
 title: "Top 5 koreai téli szó: 붕어빵, 호떡, 군고구마, 롱패딩, 핫팩"
 description: "Az az öt szó, amit minden koreai használ decembertől februárig: halformájú sütemény, édes palacsinta, sült édesburgonya, hosszú pehelykabát és kézmelegítő. Egy koreai magyarázatával."
 category: learn
+level: intermediate
 series: top5
 sticker: bibimbap
 pubDate: 2026-12-01T04:00:00Z

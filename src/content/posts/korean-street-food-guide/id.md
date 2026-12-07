@@ -2,6 +2,7 @@
 title: "Panduan Jajanan Kaki Lima Korea: 10 Makanan yang Wajib Dicoba di Pasar Korea (dengan Nama Koreanya)"
 description: "Tteokbokki, eomuk, hotteok, gyeranppang, tornado potato… Seorang Korea membagikan 10 jajanan kaki lima yang bisa kamu coba di Korea, apa saja itu, dan cara memesannya."
 category: learn
+level: beginner
 sticker: skewers
 pubDate: 2026-12-01T04:44:00Z
 ---

@@ -2,6 +2,7 @@
 title: "외국인 친구에게 알려 주는 드라마 속 음식 단어 TOP 5: 치맥, 혼밥, 먹방, 소맥, 라면 먹고 갈래? + 음식 표현 15개"
 description: "치맥, 혼밥, 먹방, 소맥, 그리고 '라면 먹고 갈래?'의 진짜 의미. 야식, 맛집, 단짠, 맵찔이, '밥 먹었어?' 인사, 맛 표현, 식당 표현까지. 외국인 친구에게 알려 주면 빵 터지는 음식 표현."
 category: learn
+level: intermediate
 series: top5
 sticker: bibimbap
 pubDate: 2026-12-15T05:00:00Z

@@ -2,6 +2,7 @@
 title: "Los días de la semana en coreano (월요일 a 일요일): cada uno lleva el nombre de un elemento"
 description: "Los días de la semana: una tabla gratuita hecha por un coreano nativo con hangul, pronunciación y significado. ¡Cada día lleva el nombre de un elemento!"
 category: learn
+level: beginner
 sticker: tower
 image: /infographics/korean-days-of-the-week.png
 pubDate: 2026-12-18T05:00:00Z

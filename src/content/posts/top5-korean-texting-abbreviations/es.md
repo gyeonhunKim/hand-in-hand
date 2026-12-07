@@ -2,6 +2,7 @@
 title: "Las 5 abreviaturas coreanas más usadas al chatear: ㅇㅇ, ㅇㅋ, ㄹㅇ, ㄱㅅ, ㅠㅠ (¿qué significan?)"
 description: "¿Qué significa ㅇㅇ en coreano? ¿Y ㄹㅇ, ㄱㅅ, ㅠㅠ? Los coreanos escriben en consonantes. Aquí tienes las cinco que más verás, explicadas por un coreano."
 category: learn
+level: intermediate
 series: top5
 sticker: skewers
 thumb: "ㅇㅇ · ㅇㅋ"

@@ -2,6 +2,7 @@
 title: "Cómo decir buenas noches y buenos días en coreano: 잘 자, 안녕히 주무세요, 좋은 아침"
 description: "¿Cómo se dice buenas noches en coreano? Un coreano te explica jal ja, jal jayo y annyeonghi jumuseyo, además de buenos días, dulces sueños y los mensajes de buenas noches que se mandan las parejas y los idols, con pronunciación."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "잘 자 · 좋은 아침"
 pubDate: 2026-12-03T12:20:00Z

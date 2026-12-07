@@ -2,6 +2,7 @@
 title: "‘골든’으로 한국어: 전 세계가 따라 부르는 ‘영원히 깨질 수 없는’ 풀이와 케데헌 단어 10개"
 description: "케데헌 ‘Golden’ 속 한국어 구절 ‘영원히 깨질 수 없는’을 외국인 친구에게 설명하는 법: 뜻, 발음([엄는]), 문법(-ㄹ 수 없다, 깨다/깨지다), 그리고 혼문·저승사자·사자·갓·까치 등 영화 속 한국어 10개. 퀴즈 포함."
 category: learn
+level: intermediate
 sticker: hanguk
 thumb: "골든으로 한국어"
 image: /photos/art-music-stage.webp

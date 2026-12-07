@@ -2,6 +2,7 @@
 title: "Cara Bilang Maaf dalam Bahasa Korea: 죄송합니다, 미안해요, 저기요, dan 실례합니다 (Permisi)"
 description: "Bagaimana cara bilang maaf dan permisi dalam bahasa Korea? Orang Korea menjelaskan joesonghamnida, mianhaeyo, dan mianhae, beda 저기요 dan 실례합니다, cara minta jalan di kereta bawah tanah, dan cara orang Korea menjawab permintaan maaf."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "죄송합니다 · 저기요"
 pubDate: 2026-12-03T12:20:00Z

@@ -2,6 +2,7 @@
 title: "韓国語で「おめでとう」の言い方：축하해・축하합니다・축하드려요（返事・カードのメッセージ・ファンコメントも）"
 description: "勝利、卒業、就職、結婚式、昇進、推しの受賞や除隊まで、韓国語で「おめでとう」を伝える方法を紹介します。chukahae、chukahamnida、chukadeuryeoyo の使い分け、返事の仕方、カードに書く言葉、韓国のお祝いの習慣もまとめました。"
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "축하해 · 축하드려요"
 pubDate: 2026-12-03T01:00:00Z

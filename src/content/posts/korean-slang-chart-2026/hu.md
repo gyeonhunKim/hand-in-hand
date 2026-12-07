@@ -2,6 +2,7 @@
 title: "Koreai szleng 2026 táblázat: 밤티, 럭키비키, 킹받네, 갓생 és még több"
 description: "Koreai szleng 2026: ingyenes táblázat egy született koreaitól hangul írással, kiejtéssel és jelentéssel. Amit a fiatal koreaiak tényleg mondanak."
 category: learn
+level: advanced
 sticker: hanguk
 image: /infographics/korean-slang-2026.png
 pubDate: 2026-12-22T05:00:00Z

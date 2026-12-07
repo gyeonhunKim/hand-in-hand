@@ -2,6 +2,7 @@
 title: "韓国語の別れの挨拶:안녕히 가세요 と 안녕히 계세요の違い(カジュアルな 잘 가、안녕も)"
 description: "韓国語で「さようなら」はどう言う?韓国人が、annyeonghi gaseyo と annyeonghi gyeseyo の違い(去る人と残る人)、カジュアルな jal ga や annyeong、「また後で」、電話やお店での言い方を解説します。"
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "안녕히 가세요 · 계세요"
 pubDate: 2026-12-03T01:00:00Z

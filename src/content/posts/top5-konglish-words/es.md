@@ -2,6 +2,7 @@
 title: "Las 5 palabras en konglish que confunden a los extranjeros: 핸드폰, 아이쇼핑, 셀카, 노트북, 원룸"
 description: "Konglish = inglés inventado en Corea. Un coreano te explica cinco palabras \"en inglés\" que en Corea no significan lo que crees (hand phone, eye shopping, selca, notebook, one-room), además de fighting, service, open run y más que oirás en tu viaje."
 category: learn
+level: intermediate
 series: top5
 sticker: flag
 pubDate: 2026-12-03T12:20:00Z

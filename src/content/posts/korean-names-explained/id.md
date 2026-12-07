@@ -2,6 +2,7 @@
 title: "Penjelasan Nama Korea: Kenapa Banyak Sekali yang Bermarga Kim, Urutan Nama, Arti Nama, dan Cara Menyapa Orang"
 description: "Kenapa ada begitu banyak orang bermarga Kim, Lee, dan Park? Seorang Korea menjelaskan cara kerja nama Korea: nama keluarga di depan, klan (본관), arti nama, suku kata generasi, nama populer saat ini, cara menyapa orang dengan -씨 dan gelar, serta alasan perempuan yang menikah tetap memakai nama aslinya."
 category: learn
+level: intermediate
 sticker: hanbok
 pubDate: 2026-12-03T11:55:00Z
 thumb: "김 · 이 · 박"

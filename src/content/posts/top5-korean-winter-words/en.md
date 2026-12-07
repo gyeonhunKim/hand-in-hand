@@ -2,6 +2,7 @@
 title: "Korean Winter Words: 붕어빵, 호떡, 군고구마, 롱패딩, 핫팩 + 20 More for Snow, Cold & Cosy Days"
 description: "The words every Korean says from December to February: fish-shaped bread, sweet pancakes, roasted sweet potatoes, the long padded coat and hand warmers, plus snow and weather words, winter foods, the heated floor (ondol), and phrases for cold days. Explained by a Korean."
 category: learn
+level: intermediate
 series: top5
 sticker: bibimbap
 pubDate: 2026-12-01T04:00:00Z

@@ -2,6 +2,7 @@
 title: "Las 5 palabras coreanas sobre comida que todo fan de K-dramas oye: 치맥, 혼밥, 먹방, 소맥, 라면 먹고 갈래?"
 description: "¿Qué significa 치맥? ¿Cuál es el significado oculto de '라면 먹고 갈래?' (¿quieres un ramen?) en los K-dramas? Cinco palabras y frases coreanas sobre comida explicadas por un coreano, con pronunciación."
 category: learn
+level: intermediate
 series: top5
 sticker: bibimbap
 pubDate: 2026-12-15T05:00:00Z

@@ -2,6 +2,7 @@
 title: "How to Say Good Night and Good Morning in Korean: 잘 자, 안녕히 주무세요, 좋은 아침"
 description: "How do you say good night in Korean? A Korean explains jal ja, jal jayo and annyeonghi jumuseyo, plus good morning, sweet dreams and the bedtime texts couples and idols send, with pronunciation."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "잘 자 · 좋은 아침"
 pubDate: 2026-12-03T12:20:00Z

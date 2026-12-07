@@ -2,6 +2,7 @@
 title: "BTSで学ぶ韓国語:曲名12個の本当の意味"
 description: "봄날ってどういう意味?Boy With Luvはなぜ韓国語で작은 것들을 위한 시なの?韓国人がBTSの曲名・アルバム名12個を一語ずつ、発音や実際の使い方と一緒に解説します。"
 category: learn
+level: intermediate
 sticker: hanguk
 thumb: "BTS로 한국어"
 pubDate: 2026-12-04T09:35:00Z

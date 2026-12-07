@@ -2,6 +2,7 @@
 title: "Korean Greetings Beyond Annyeong: 20 Hellos and Goodbyes Koreans Actually Use"
 description: "You know annyeonghaseyo. A Korean explains the greetings Koreans really use: casual vs polite, did you eat?, long time no see, good work today, the two goodbyes, what shop staff say, bowing, phone and text greetings, and holiday wishes."
 category: learn
+level: beginner
 sticker: hanguk
 pubDate: 2026-12-03T11:50:00Z
 thumb: "안녕하세요 · 수고하셨습니다"

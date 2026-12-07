@@ -2,6 +2,7 @@
 title: "A 5 legjobb koreai bók: 예쁘다, 잘생겼다, 멋있다, 귀엽다, 최고"
 description: "Hogyan mondj bókot koreaiul? Öt bók, amit minden koreai szívesen hall, udvarias és bizalmas alakok, mit mondj ételre és helyekre, és hogyan válaszolj, ha a koreai azt feleli: \"No no~\"."
 category: learn
+level: beginner
 series: top5
 sticker: flag
 pubDate: 2026-12-03T12:20:00Z

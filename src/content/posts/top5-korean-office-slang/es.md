@@ -2,6 +2,7 @@
 title: "Top 5 de la jerga de oficina coreana: 칼퇴, 야근, 회식, 월급루팡, 불금 (¿qué significan?)"
 description: "¿Qué significa 칼퇴? ¿Y 회식, 월급루팡, 불금? Cinco palabras que usa todo oficinista coreano, explicadas por un coreano que trabaja en una oficina, con ejemplos."
 category: learn
+level: advanced
 series: top5
 sticker: tower
 pubDate: 2026-12-01T05:00:00Z

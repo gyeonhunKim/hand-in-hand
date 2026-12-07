@@ -2,6 +2,7 @@
 title: "How to Write Your Name in Korean (Hangul): Easy Rules + 80 Common Names"
 description: "How do you write John, Sarah, Emma, Michael or Lukas in Korean? A Korean explains the simple rules for writing English and European names in Hangul, step by step, with a list of 80 common names and how to introduce yourself."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "내 이름 · 한글"
 pubDate: 2026-12-03T10:51:00Z

@@ -2,6 +2,7 @@
 title: "韓国語の数字(漢数詞):일, 이, 삼 で1から10,000まで|値段・日付・電話番号の言い方"
 description: "漢数詞(일, 이, 삼…)を発音つきで学びましょう。1〜10、十の位、百の位、만(10,000)、そして韓国人がウォンの値段・日付・分・階数・電話番号にどう使うかを、韓国人がやさしく解説します。"
 category: learn
+level: beginner
 sticker: hanguk
 image: /infographics/korean-numbers-sino.png
 pubDate: 2026-12-03T11:30:00Z

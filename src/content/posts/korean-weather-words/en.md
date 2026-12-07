@@ -2,6 +2,7 @@
 title: "Weather in Korean: How to Say It's Cold, Hot, Raining or Snowing + Fine Dust, Monsoon & First Snow"
 description: "Korean weather words by a native Korean: sunny, cloudy, rain, snow, hot and cold in Hangul with pronunciation, small-talk phrases, Korea's weather words you'll see in forecasts (미세먼지, 장마, 한파, 체감온도) and the K-drama magic of 첫눈."
 category: learn
+level: beginner
 sticker: tower
 image: /infographics/korean-weather.png
 pubDate: 2026-12-21T05:00:00Z

@@ -2,6 +2,7 @@
 title: "年末年始に使える韓国語トップ5:연말, 송년회, 새해 복 많이 받으세요, 떡국, 해돋이"
 description: "韓国人は年末と新年をどう過ごすの?年末の集まりからお餅のスープまで、12月と1月に使える韓国語5つを韓国人がご紹介します。韓国語での「あけましておめでとう」の言い方もわかります。"
 category: learn
+level: intermediate
 series: top5
 sticker: pouch
 pubDate: 2026-12-03T11:00:00Z

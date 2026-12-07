@@ -2,6 +2,7 @@
 title: "Frutas en coreano: 사과, 딸기, 수박, 귤 con pronunciación"
 description: "Frutas en coreano: una tabla gratuita hecha por un coreano nativo con Hangul, pronunciación y significado. Palabras dulces para chingus dulces"
 category: learn
+level: beginner
 sticker: bibimbap
 image: /infographics/korean-fruits.png
 pubDate: 2026-12-01T05:04:00Z

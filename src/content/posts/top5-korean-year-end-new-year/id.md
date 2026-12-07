@@ -2,6 +2,7 @@
 title: "5 Kosakata Korea Teratas untuk Liburan Akhir Tahun & Tahun Baru: 연말, 송년회, 새해 복 많이 받으세요, 떡국, 해돋이"
 description: "Bagaimana orang Korea merayakan akhir tahun dan Tahun Baru? Lima kosakata Korea untuk Desember dan Januari, dari pesta akhir tahun sampai sup kue beras, dijelaskan oleh seorang Korea, lengkap dengan cara mengucapkan Selamat Tahun Baru dalam bahasa Korea."
 category: learn
+level: intermediate
 series: top5
 sticker: pouch
 pubDate: 2026-12-03T11:00:00Z

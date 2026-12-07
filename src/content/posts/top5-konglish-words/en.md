@@ -2,6 +2,7 @@
 title: "Top 5 Konglish Words That Confuse Foreigners: 핸드폰, 아이쇼핑, 셀카, 노트북, 원룸"
 description: "Konglish = Korean-made English. A Korean explains five \"English\" words that don't mean what you think in Korea (hand phone, eye shopping, selca, notebook, one-room), plus fighting, service, open run and more you'll hear on a trip."
 category: learn
+level: intermediate
 series: top5
 sticker: flag
 pubDate: 2026-12-03T12:20:00Z

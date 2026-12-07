@@ -2,6 +2,7 @@
 title: "Los colores en coreano: 빨간색, 파란색, 노란색… con pronunciación"
 description: "Los colores en coreano: una tabla gratuita hecha por un coreano nativo con Hangul, pronunciación y significado. ¿Cuál es tu color favorito?"
 category: learn
+level: beginner
 sticker: flag
 image: /infographics/korean-colors.png
 pubDate: 2026-12-20T05:00:00Z

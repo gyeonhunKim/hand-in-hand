@@ -2,6 +2,7 @@
 title: "Az 5 legfontosabb koreai randizós szleng: 썸, 밀당, 모쏠, 읽씹, 심쿵 (Mit jelentenek?)"
 description: "Mit jelent a 썸 (sseom)? Vagy a 읽씹? Öt koreai randizós szleng, amit minden K-drama-rajongónak ismernie kell – egy koreai magyarázatával és olyan példákkal, amiket tényleg használhatsz."
 category: learn
+level: intermediate
 series: top5
 sticker: tiger
 pubDate: 2026-11-30T20:40:00Z

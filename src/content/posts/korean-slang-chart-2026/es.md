@@ -2,6 +2,7 @@
 title: "Tabla de jerga coreana 2026: 밤티, 럭키비키, 킹받네, 갓생 y más"
 description: "Jerga coreana 2026: una tabla gratuita hecha por un coreano nativo con Hangul, pronunciación y significado. Lo que dicen de verdad los jóvenes coreanos."
 category: learn
+level: advanced
 sticker: hanguk
 image: /infographics/korean-slang-2026.png
 pubDate: 2026-12-22T05:00:00Z

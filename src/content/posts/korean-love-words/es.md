@@ -2,6 +2,7 @@
 title: "Palabras de amor en coreano: 사랑해, 보고 싶어, 자기야 con pronunciación"
 description: "Palabras de amor en coreano: una tabla gratuita hecha por un coreano nativo con Hangul, pronunciación y significado. Para tu crush, tu pareja, tu bias"
 category: learn
+level: intermediate
 sticker: beauty/cat
 image: /infographics/korean-love-words.png
 pubDate: 2026-12-01T05:06:00Z

@@ -2,6 +2,7 @@
 title: "Kostenlose Korean-Wortkarten: Gefühle, K-Drama-Reaktionen, Survival-Sätze, Essen & K-Pop-Fan-Wörter"
 description: "Fünf kostenlose Koreanisch-Vokabelkarten von einem Koreaner: 45 Wörter mit Hangul, Aussprache und Bedeutung. Speichern, ausdrucken, teilen."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "단어표"
 pubDate: 2026-11-30T23:30:00Z

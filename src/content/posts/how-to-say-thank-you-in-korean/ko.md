@@ -2,6 +2,7 @@
 title: "외국인 친구에게 알려 주는 한국어 감사 인사: 감사합니다, 고마워요, 고마워"
 description: "감사합니다, 고마워요, 고마워를 누구에게 쓰는지, \"천만에요\" 대신 한국 사람이 실제로 하는 대답, 여행 중 매일 쓰는 감사 표현까지 외국인 친구에게 알려 주세요."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "감사합니다 · 고마워"
 pubDate: 2026-12-03T12:20:00Z

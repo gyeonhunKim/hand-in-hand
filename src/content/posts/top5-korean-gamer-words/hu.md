@@ -2,6 +2,7 @@
 title: "Az 5 legfontosabb koreai gamerszó: PC방, 캐리, 버스, 트롤, 존버"
 description: "Koreaiakkal játszol? Öt koreai gamerszó, amit minden meccsen hallani fogsz (PC bang, carry, busz, troll, jonbeo), chatrövidítések, mint a ㅈㅈ és a ㄱㄱ, és hogy hová járnak a gamerek Szöulban, a PC bangoktól a LoL Park e-sport arénáig."
 category: learn
+level: intermediate
 series: top5
 sticker: flag
 pubDate: 2026-12-03T12:20:00Z

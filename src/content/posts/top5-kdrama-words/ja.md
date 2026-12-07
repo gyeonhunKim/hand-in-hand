@@ -2,6 +2,7 @@
 title: "K-ドラマで必ず耳にする韓国語トップ5:헐、아이고、어떡해、잠깐만、괜찮아"
 description: "헐ってどういう意味?아이고、어떡해は?K-ドラマで必ず耳にする5つの韓国語を、本当の意味と韓国人が使うタイミングとともに、韓国人が解説します。"
 category: learn
+level: beginner
 series: top5
 sticker: palace
 pubDate: 2026-11-30T20:41:00Z

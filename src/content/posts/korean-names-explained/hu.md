@@ -2,6 +2,7 @@
 title: "Koreai nevek magyarázata: miért van ennyi Kim, névsorrend, jelentések és hogyan szólítsd meg az embereket"
 description: "Miért van ennyi Kim, Lee és Park? Egy koreai elmagyarázza, hogyan működnek a koreai nevek: elöl a családnév, a klánok (본관), jelentések, nemzedéknevek, mai népszerű nevek, a megszólítás -씨 utótaggal és titulusokkal, és hogy a házas nők miért tartják meg a nevüket."
 category: learn
+level: intermediate
 sticker: hanbok
 pubDate: 2026-12-03T11:55:00Z
 thumb: "김 · 이 · 박"

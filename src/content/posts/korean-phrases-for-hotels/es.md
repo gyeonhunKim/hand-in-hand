@@ -2,6 +2,7 @@
 title: "Frases en coreano para hoteles: check-in, check-out, equipaje y problemas (con pronunciación)"
 description: "Aprende el coreano que de verdad usarás en un hotel en Corea: check-in y check-out, consigna de equipaje, Wi-Fi, desayuno, problemas en la habitación y late check-out, con romanización, las formas de cortesía que usan los coreanos y consejos de un coreano."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "체크인 · 짐 맡기기"
 pubDate: 2026-12-03T10:40:00Z

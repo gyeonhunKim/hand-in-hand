@@ -2,6 +2,7 @@
 title: "한국 카페 단어 TOP 5: 아아, 얼죽아, 카공, 포장, 디저트 맛집"
 description: "외국인 친구에게 아아, 얼죽아, 카공을 설명해 보세요. 매일 쓰는 카페 단어 다섯 개."
 category: learn
+level: intermediate
 series: top5
 sticker: bubbletea
 pubDate: 2026-12-03T12:20:00Z

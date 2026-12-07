@@ -2,6 +2,7 @@
 title: "Body Parts in Korean: 30 Words (머리, 눈, 손, 발) + Pharmacy & \"It Hurts\" Phrases"
 description: "Body parts in Korean by a native Korean: 30 words in Hangul with pronunciation, the 'Head, Shoulders, Knees and Toes' song, how to say 'my head hurts' (머리가 아파요) at a pharmacy, and body words in K-pop slang."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "머리 · 어깨"
 image: /infographics/korean-body-parts.png

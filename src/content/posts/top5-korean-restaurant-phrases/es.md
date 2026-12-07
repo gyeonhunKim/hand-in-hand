@@ -2,6 +2,7 @@
 title: "Las 5 frases en coreano para restaurantes: 여기요, 이모, 맛있어요 (dilas y te atenderán)"
 description: "¿Cómo se llama al camarero en Corea? ¿Qué significa 이모 en un restaurante? Cinco frases de restaurante que un coreano usa de verdad, con pronunciación, para que pidas con confianza."
 category: learn
+level: beginner
 series: top5
 sticker: bibimbap
 pubDate: 2026-11-30T20:31:00Z

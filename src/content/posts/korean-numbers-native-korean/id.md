@@ -2,6 +2,7 @@
 title: "Angka Korea (Native Korean): 하나, 둘, 셋 dari 1 sampai 99, untuk Umur, Jam, dan Menghitung"
 description: "Pelajari angka native Korean (하나, 둘, 셋…) beserta pelafalannya: 1–10, puluhan sampai 99, perubahannya sebelum kata bilangan (한 개, 두 명, 스무 살), dan kapan orang Korea memakainya: umur, jam, menghitung benda dan orang."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "하나 · 둘"
 image: /infographics/korean-numbers-native.png

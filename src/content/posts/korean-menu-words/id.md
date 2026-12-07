@@ -2,6 +2,7 @@
 title: "Cara Membaca Menu Korea: 30 Kata (Jjigae, Tang, Bokkeum, Gui…) yang Membuka Rahasia Restoran Mana Pun"
 description: "Tidak bisa membaca menu Korea? Seorang Korea menjelaskan 30 kata yang membuka hampir semua nama hidangan: cara memasak (gui, bokkeum, jjim, jeon), sup dan semur (guk, tang, jjigae), bahan utama, tingkat kepedasan, kata untuk porsi, dan trik papan menu, lengkap dengan contoh hidangan asli."
 category: learn
+level: beginner
 sticker: bibimbap
 thumb: "찌개 · 볶음 · 구이"
 pubDate: 2026-12-03T12:20:00Z

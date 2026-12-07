@@ -2,6 +2,7 @@
 title: "5 Barang Teratas yang Wajib Dibeli di Minimarket Korea (편의점), Pilihan Orang Korea"
 description: "Mau ke Korea? Ini 5 barang yang benar-benar dibeli orang Korea di 편의점 (minimarket): susu pisang, kimbap segitiga, mi cup, dan keajaiban 1+1, lengkap dengan kosakata Korea yang kamu butuhkan."
 category: learn
+level: beginner
 series: top5
 sticker: skewers
 pubDate: 2026-11-30T20:30:00Z

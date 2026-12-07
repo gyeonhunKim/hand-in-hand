@@ -2,6 +2,7 @@
 title: "Wetter auf Koreanisch: So sagst du, dass es kalt, heiß, regnerisch oder verschneit ist"
 description: "Koreanische Wetter-Wörter: eine kostenlose Übersicht von einem Koreaner mit Hangul, Aussprache und Bedeutung. Wie ist das Wetter bei dir?"
 category: learn
+level: beginner
 sticker: tower
 image: /infographics/korean-weather.png
 pubDate: 2026-12-21T05:00:00Z

@@ -2,6 +2,7 @@
 title: "Entschuldigung auf Koreanisch: 죄송합니다, 미안해요, 저기요 und 실례합니다 (Excuse Me)"
 description: "Wie sagst du auf Koreanisch „Entschuldigung“ und „Verzeihung“? Ein Koreaner erklärt joesonghamnida, mianhaeyo und mianhae, den Unterschied zwischen 저기요 und 실례합니다, wie du dich in der U-Bahn an Leuten vorbeischiebst und wie Koreaner auf eine Entschuldigung antworten."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "죄송합니다 · 저기요"
 pubDate: 2026-12-03T12:20:00Z

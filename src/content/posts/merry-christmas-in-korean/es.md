@@ -2,6 +2,7 @@
 title: "Cómo decir \"Feliz Navidad\" en coreano: 메리 크리스마스 y 15 palabras navideñas"
 description: "¿Cómo se dice Feliz Navidad en coreano? Un coreano te explica 메리 크리스마스, la versión educada 즐거운 성탄절 보내세요, palabras de Navidad como 산타 할아버지 y 화이트 크리스마스, qué escribir en una tarjeta y cómo pasan realmente la Navidad los coreanos."
 category: learn
+level: beginner
 sticker: cat/party
 thumb: "메리 크리스마스"
 pubDate: 2026-12-03T11:15:00Z

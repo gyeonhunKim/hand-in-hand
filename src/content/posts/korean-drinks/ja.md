@@ -2,6 +2,7 @@
 title: "韓国語の飲み物:커피、차、물、맥주、소주 + 注文のしかた"
 description: "韓国語の飲み物を、韓国人が作った無料の一覧表でチェック。ハングル・発音・意味つき。飲み物を韓国語で注文してみましょう"
 category: learn
+level: beginner
 sticker: bubbletea
 image: /infographics/korean-drinks.png
 pubDate: 2026-12-01T05:03:00Z

@@ -2,6 +2,7 @@
 title: "韓国語でありがとうは？감사합니다・고마워요・고마워の使い分け"
 description: "韓国語で「ありがとう」はどう言う？韓国人が감사합니다(gamsahamnida)、고마워요(gomawoyo)、고마워(gomawo)の違いと使い分け、「どういたしまして」の言い方、そして韓国旅行でお店・タクシー・レストラン・ホテルで毎日使うお礼フレーズを解説します。"
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "감사합니다 · 고마워"
 pubDate: 2026-12-03T12:20:00Z

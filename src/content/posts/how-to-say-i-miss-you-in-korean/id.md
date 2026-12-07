@@ -2,6 +2,7 @@
 title: "Cara Bilang Aku Kangen Kamu dalam Bahasa Korea: 보고 싶어, 보고 싶어요 (dengan Pengucapan)"
 description: "Bagaimana cara bilang aku kangen kamu dalam bahasa Korea? Orang Korea menjelaskan bogo sipeo, bogo sipeoyo, dan bogo sipseumnida, arti harfiahnya, cara menjawab, serta lagu K-pop dan banner fans yang memakainya."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "보고 싶어"
 pubDate: 2026-12-03T12:20:00Z

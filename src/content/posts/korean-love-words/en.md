@@ -2,6 +2,7 @@
 title: "Love Words in Korean: 사랑해, 보고 싶어, 자기야 + Cute Couple Phrases, Confessions & Korean Dating Culture"
 description: "Love words in Korean by a native Korean: 사랑해, 좋아해, 보고 싶어 and 30 more romantic phrases with pronunciation, how to confess (고백), Korean couple anniversaries (100일), pet names, and the love lines you hear in K-dramas and K-pop."
 category: learn
+level: intermediate
 sticker: beauty/cat
 image: /infographics/korean-love-words.png
 pubDate: 2026-12-01T05:06:00Z

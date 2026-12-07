@@ -2,6 +2,7 @@
 title: "안녕히 가세요 vs 안녕히 계세요, 외국인에게 설명하기 (반말 작별 인사까지)"
 description: "외국인이 가장 헷갈리는 안녕히 가세요와 안녕히 계세요의 차이, 반말 작별 인사, 가게·전화에서 쓰는 말까지 정리."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "안녕히 가세요 · 계세요"
 pubDate: 2026-12-03T01:00:00Z

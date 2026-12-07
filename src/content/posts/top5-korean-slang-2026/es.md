@@ -2,6 +2,7 @@
 title: "Top 5 de palabras de slang coreano que usan los jóvenes coreanos en 2026 (tus amigos coreanos se van a reír)"
 description: "밤티, ㅈㅈ, 아자스, 킹받네, 럭키비키: cinco palabras de slang coreano que los jóvenes coreanos usan de verdad ahora mismo, explicadas por un coreano, con cómo decirlas y cuándo no usarlas."
 category: learn
+level: intermediate
 series: top5
 sticker: hanguk
 pubDate: 2026-11-30T20:30:00Z

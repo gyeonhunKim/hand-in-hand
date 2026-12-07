@@ -2,6 +2,7 @@
 title: "Die Top 5 der koreanischen Büro-Slangwörter: 칼퇴, 야근, 회식, 월급루팡, 불금 (Was bedeuten sie?)"
 description: "Was bedeutet 칼퇴? Oder 회식, 월급루팡, 불금? Fünf Wörter, die jeder koreanische Büroangestellte benutzt, erklärt von einem Koreaner, der selbst im Büro arbeitet, mit Beispielen."
 category: learn
+level: advanced
 series: top5
 sticker: tower
 pubDate: 2026-12-01T05:00:00Z

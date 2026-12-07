@@ -2,6 +2,7 @@
 title: "생일 축하해를 영어 쓰는 친구에게 가르치는 법: 생일 축하해·축하합니다·생신 차이"
 description: "외국인 친구에게 '생일 축하해' 설명하기: 반말·존댓말·생신의 차이, 생일 노래 가사, 카드 문구, 아이돌 생일 문화까지."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "생일 축하해"
 pubDate: 2026-12-03T01:00:00Z

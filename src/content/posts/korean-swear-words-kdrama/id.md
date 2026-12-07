@@ -2,6 +2,7 @@
 title: "Kata Umpatan Korea di K-Drama: Artinya dan Mana yang Tidak Boleh Kamu Ucapkan"
 description: "Pernah dengar 'aish', 'michin' atau 'shi-' yang disensor di K-drama? Seorang Korea menjelaskan kata umpatan dan kata kasar yang kamu dengar di layar, arti sebenarnya, seberapa kasar, mana yang boleh dipakai dengan teman dekat dan mana yang tidak boleh kamu ucapkan."
 category: learn
+level: intermediate
 sticker: hanguk
 thumb: "아이씨 · 미친 · 욕 해설"
 pubDate: 2026-12-04T17:20:00Z

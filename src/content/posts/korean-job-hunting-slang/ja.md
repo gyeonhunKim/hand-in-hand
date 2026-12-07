@@ -2,6 +2,7 @@
 title: "韓国の就活スラング10選:チュィジュンセン、スペック、ジョンボなど"
 description: "韓国の若者が就職活動の話でよく使う言葉、취준생、스펙、좋소、공시생、중고신입、존버、쉬었음 청년などを、意味・例文・関連する数字つきで紹介します。"
 category: learn
+level: advanced
 series: hot
 sticker: tower
 thumb: "취준생 · job-hunt slang"

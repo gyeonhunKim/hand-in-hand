@@ -2,6 +2,7 @@
 title: "How to Say I Miss You in Korean: 보고 싶어, 보고 싶어요 (with Pronunciation)"
 description: "How do you say I miss you in Korean? A Korean explains bogo sipeo, bogo sipeoyo and bogo sipseumnida, what it literally means, how to answer, and the K-pop songs and fan signs that use it."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "보고 싶어"
 pubDate: 2026-12-03T12:20:00Z

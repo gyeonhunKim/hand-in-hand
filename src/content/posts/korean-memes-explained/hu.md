@@ -2,6 +2,7 @@
 title: "10 koreai mém magyarázata: 중꺾마, 오히려 좋아, 알잘딱깔센 és még több (amit az idolok élő adásban mondanak)"
 description: "Hallottad már, hogy egy idol élő adásban azt mondja: 'ohiryeo joa' vagy 'gabojago'? Egy koreai elmagyaráz 10 koreai mémet és internetes kifejezést: mit jelentenek, honnan jöttek és hogyan használd őket, példákkal."
 category: learn
+level: advanced
 sticker: hanguk
 pubDate: 2026-12-03T12:20:00Z
 sources:

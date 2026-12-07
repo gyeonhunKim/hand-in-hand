@@ -2,6 +2,7 @@
 title: "Időjárás koreaiul: így mondd, hogy hideg van, meleg van, esik az eső vagy havazik"
 description: "Koreai időjárási szavak: ingyenes táblázat egy koreaitól, hangul írásmóddal, kiejtéssel és jelentéssel. Milyen az idő nálad?"
 category: learn
+level: beginner
 sticker: tower
 image: /infographics/korean-weather.png
 pubDate: 2026-12-21T05:00:00Z

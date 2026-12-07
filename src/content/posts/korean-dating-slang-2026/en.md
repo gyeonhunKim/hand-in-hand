@@ -2,6 +2,7 @@
 title: "Korean Dating Slang 2026: “Want to See My Cat?”, Flirting Words and the Hongdae Boy Meme — What Koreans Really Mean"
 description: "What does 고양이 보러 갈래 (“want to see my cat?”) really mean, and why does 라면 먹고 갈래 now sound like 2001? Korean flirting lines, situationship words like 썸 and 어장관리, the Hongdae boy meme, red flags and a 10-question quiz."
 category: learn
+level: advanced
 sticker: tiger
 thumb: "고양이 보러 갈래?"
 image: /photos/kto-hongdae.webp

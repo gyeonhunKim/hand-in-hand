@@ -2,6 +2,7 @@
 title: "韓国語の呼び方を徹底解説:オッパ、ウンニ、ヒョン、ヌナ、-ssi、ソンベ(誰が誰を何と呼ぶ?)"
 description: "オッパとヒョンの違いは?-ssiと-nimはいつ使う?韓国人が、K-dramaやK-popでよく聞く韓国語の敬称や呼び方を、わかりやすい表つきで解説します。"
 category: learn
+level: intermediate
 sticker: hanbok
 pubDate: 2026-12-03T08:00:00Z
 words: ["oppa", "eonni", "hyeong", "nuna", "ssi", "seonbae"]

@@ -2,6 +2,7 @@
 title: "외국인 친구에게 알려 주는 한국 식당 필수 표현 TOP 5: 여기요, 이모, 맛있어요"
 description: "직원 부르는 법부터 계산까지. 한국 식당에서 외국인 친구가 바로 쓸 수 있는 말 다섯 개."
 category: learn
+level: beginner
 series: top5
 sticker: bibimbap
 pubDate: 2026-11-30T20:31:00Z

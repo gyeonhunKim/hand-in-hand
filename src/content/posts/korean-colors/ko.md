@@ -2,6 +2,7 @@
 title: "외국인 친구에게 알려 주는 한국어 색깔 이름 25가지: 빨간색·빨간·빨개요 차이까지"
 description: "한국인이 직접 만든 무료 단어표: 색깔 이름 25가지, '빨간색 / 빨간 / 빨개요' 쓰는 법, 초록불을 파란불이라고 부르는 이유, 오방색, K-pop 팬덤 색, 퍼스널 컬러까지. 외국인 친구에게 그대로 보내 주세요."
 category: learn
+level: beginner
 sticker: flag
 image: /infographics/korean-colors.png
 pubDate: 2026-12-20T05:00:00Z

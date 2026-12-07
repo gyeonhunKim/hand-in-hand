@@ -2,6 +2,7 @@
 title: "Salam Korea Selain Annyeong: 20 Ucapan Halo dan Selamat Tinggal yang Benar-benar Dipakai Orang Korea"
 description: "Kamu sudah tahu annyeonghaseyo. Orang Korea menjelaskan salam yang benar-benar dipakai: santai vs sopan, sudah makan?, lama tidak bertemu, terima kasih atas kerja kerasnya, dua cara bilang selamat tinggal, apa yang diucapkan pegawai toko, membungkuk, salam di telepon dan chat, serta ucapan hari raya."
 category: learn
+level: beginner
 sticker: hanguk
 pubDate: 2026-12-03T11:50:00Z
 thumb: "안녕하세요 · 수고하셨습니다"

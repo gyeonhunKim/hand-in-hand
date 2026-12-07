@@ -2,6 +2,7 @@
 title: "2026 한국 연애 신조어: ‘고양이 보러 갈래?’부터 ‘홍대보이’까지, 진짜 뜻은?"
 description: "요즘 플러팅 ‘고양이 보러 갈래?’와 2020년쯤까지 유행한 ‘라면 먹고 갈래’의 뜻과 유래, 플러팅 장인·유죄인간 같은 요즘 표현, ‘홍대보이’ 밈의 사실과 과장, 어장관리·잠수이별 같은 레드 플래그 단어, 10문항 퀴즈."
 category: learn
+level: advanced
 sticker: tiger
 thumb: "고양이 보러 갈래?"
 image: /photos/kto-hongdae.webp

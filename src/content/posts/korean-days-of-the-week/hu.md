@@ -2,6 +2,7 @@
 title: "A hét napjai koreaiul (월요일–일요일): mindegyik egy elemről kapta a nevét"
 description: "A hét napjai: ingyenes táblázat egy anyanyelvi koreaitól hangul írásmóddal, kiejtéssel és jelentéssel. Minden nap egy elemről kapta a nevét!"
 category: learn
+level: beginner
 sticker: tower
 image: /infographics/korean-days-of-the-week.png
 pubDate: 2026-12-18T05:00:00Z

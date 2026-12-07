@@ -2,6 +2,7 @@
 title: "Hogy mondod koreaiul, hogy boldog új évet? 새해 복 많이 받으세요 (jelentés és kiejtés)"
 description: "Hogyan mondják koreaiul, hogy boldog új évet: saehae bok mani badeuseyo, a tegező változat, mit jelent szó szerint, újévi üzenetek, és mikor mondják a koreaiak (január 1-jén és Szollalkor)."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "새해 복 많이 받으세요"
 pubDate: 2026-12-04T12:00:00Z

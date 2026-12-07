@@ -2,6 +2,7 @@
 title: "외국인 친구에게 알려 주는 한국 겨울 단어: 붕어빵, 호떡, 군고구마, 롱패딩, 핫팩 + 첫눈, 온돌"
 description: "12월부터 2월까지 한국인이 매일 쓰는 겨울 단어와 날씨 표현, 겨울 음식, 온돌·전기장판 문화, 추운 날 인사까지 외국인 친구에게 설명하듯 정리했어요."
 category: learn
+level: intermediate
 series: top5
 sticker: bibimbap
 pubDate: 2026-12-01T04:00:00Z

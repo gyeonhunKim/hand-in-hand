@@ -2,6 +2,7 @@
 title: "韓国のゲーマー用語TOP5:PC방、캐리、버스、트롤、존버"
 description: "韓国人とゲームをする予定はありますか?どの試合でも耳にする韓国語のゲーム用語5つ(PC방、캐리、버스、트롤、존버)に加え、ㅈㅈやㄱㄱなどのチャット略語、PC방からLoL Parkのeスポーツアリーナまで、ソウルのゲーマースポットもご紹介します。"
 category: learn
+level: intermediate
 series: top5
 sticker: flag
 pubDate: 2026-12-03T12:20:00Z

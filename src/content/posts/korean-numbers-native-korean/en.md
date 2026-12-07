@@ -2,6 +2,7 @@
 title: "Korean Numbers (Native Korean): 하나, 둘, 셋 from 1 to 99, for Age, Time and Counting"
 description: "Learn native Korean numbers (하나, 둘, 셋…) with pronunciation: 1–10, tens up to 99, how they change before counters (한 개, 두 명, 스무 살), and when Koreans use them: age, hours, counting things and people."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "하나 · 둘"
 image: /infographics/korean-numbers-native.png

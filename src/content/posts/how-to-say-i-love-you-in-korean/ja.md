@@ -2,6 +2,7 @@
 title: "韓国語で「愛してる」はどう言う? 사랑해, 사랑해요, 사랑합니다(発音・メッセージ・K-pop)"
 description: "韓国語で「愛してる」はどう言うの? 韓国人が、saranghae・saranghaeyo・saranghamnidaの使い分け、発音、「私も愛してる」「好きです」「会いたい」の言い方、そして韓国人がメッセージでどう送るかを解説します。"
 category: learn
+level: beginner
 sticker: beauty/kbeauty-heart
 thumb: "사랑해 · 사랑해요"
 pubDate: 2026-12-03T10:50:00Z

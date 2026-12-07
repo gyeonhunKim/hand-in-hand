@@ -2,6 +2,7 @@
 title: "Slang Pacaran Korea 2026: Dari “Mau Lihat Kucingku?” sampai Hongdae Boy, Apa Arti Sebenarnya?"
 description: "Arti sebenarnya 고양이 보러 갈래 (“mau lihat kucingku?”) dan kenapa 라면 먹고 갈래 sekarang terdengar jadul, kalimat gombal Korea, istilah situationship seperti 썸 dan 어장관리, meme Hongdae boy, red flag, dan kuis 10 soal."
 category: learn
+level: advanced
 sticker: tiger
 thumb: "고양이 보러 갈래?"
 image: /photos/kto-hongdae.webp

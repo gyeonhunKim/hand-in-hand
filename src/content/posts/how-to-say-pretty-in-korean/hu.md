@@ -2,6 +2,7 @@
 title: "Hogy mondod koreaiul, hogy szép, cuki és jóképű? 예뻐, 귀여워, 잘생겼다, 멋있다"
 description: "Hogyan mondják koreaiul, hogy szép, plusz cuki, gyönyörű, jóképű és menő: yeppeo, gwiyeowo, areumdawo, jalsaenggyeotda és meosisseo, kiejtéssel, udvarias formákkal és a bókokkal, amiket a rajongók írnak az idoloknak."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "예뻐 · 귀여워 · 멋있다"
 pubDate: 2026-12-04T12:00:00Z

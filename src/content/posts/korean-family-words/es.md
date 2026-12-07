@@ -2,6 +2,7 @@
 title: "Palabras coreanas de la familia: Eomma, Appa, Halmeoni… (y por qué Oppa depende de quién lo diga)"
 description: "Palabras coreanas de la familia: una tabla gratuita hecha por un coreano nativo con Hangul, pronunciación y significado. Quién es quién en una familia coreana."
 category: learn
+level: beginner
 sticker: hanbok
 image: /infographics/korean-family-words.png
 pubDate: 2026-12-19T05:00:00Z

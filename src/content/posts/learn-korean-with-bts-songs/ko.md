@@ -2,6 +2,7 @@
 title: "외국인 친구에게 알려 주는 BTS 노래 제목 속 한국어 12가지"
 description: "봄날, 작은 것들을 위한 시, 피 땀 눈물, 쩔어, 고민보다 Go… BTS 노래 제목을 한 단어씩 풀어서 외국인 친구에게 설명하기 좋게 정리했어요."
 category: learn
+level: intermediate
 sticker: hanguk
 thumb: "BTS로 한국어"
 pubDate: 2026-12-04T09:35:00Z

@@ -2,6 +2,7 @@
 title: "韓国語で「会いたい」はどう言う？ 보고 싶어・보고 싶어요（発音つき）"
 description: "韓国語で「会いたい」「恋しい」はどう言う？ 韓国人が bogo sipeo、bogo sipeoyo、bogo sipseumnida の意味や直訳、返事の仕方、そしてこの言葉が出てくるK-POPの曲やファンサインを紹介します。"
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "보고 싶어"
 pubDate: 2026-12-03T12:20:00Z

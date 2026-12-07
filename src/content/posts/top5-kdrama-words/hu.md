@@ -2,6 +2,7 @@
 title: "Az 5 leggyakoribb koreai szó, amit minden K-drámában hallasz: 헐, 아이고, 어떡해, 잠깐만, 괜찮아"
 description: "Mit jelent a 헐? Vagy az 아이고, 어떡해? Az öt koreai szó, amit minden K-drámában hallasz: mit jelentenek valójában, és mikor használják őket a koreaiak – egy koreai magyarázatával."
 category: learn
+level: beginner
 series: top5
 sticker: palace
 pubDate: 2026-11-30T20:41:00Z

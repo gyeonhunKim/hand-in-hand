@@ -2,6 +2,7 @@
 title: "Números coreanos (nativos): 하나, 둘, 셋 del 1 al 99, para edad, hora y contar"
 description: "Aprende los números nativos coreanos (하나, 둘, 셋…) con su pronunciación: del 1 al 10, las decenas hasta el 99, cómo cambian antes de los contadores (한 개, 두 명, 스무 살) y cuándo los usan los coreanos: edad, horas, contar cosas y personas."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "하나 · 둘"
 image: /infographics/korean-numbers-native.png

@@ -2,6 +2,7 @@
 title: "Cómo decir Feliz Año Nuevo en coreano: 새해 복 많이 받으세요 (significado y pronunciación)"
 description: "Cómo decir Feliz Año Nuevo en coreano: saehae bok mani badeuseyo, la versión informal, qué significa literalmente, mensajes de texto de Año Nuevo y cuándo lo dicen los coreanos (1 de enero y Seollal)."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "새해 복 많이 받으세요"
 pubDate: 2026-12-03T01:00:00Z

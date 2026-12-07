@@ -2,6 +2,7 @@
 title: "한국 취준생 신조어 10개: 좋소, 스펙, 존버, 중고신입… 외국인 친구에게 설명하기"
 description: "요즘 한국 20대가 취업 이야기할 때 쓰는 말 10개. 취준생, 스펙, 좋소, 대기업, 공시생, 중고신입, 존버, 쉬었음 청년까지 뜻과 예문, 그리고 왜 이런 말이 생겼는지 통계로 정리했어요."
 category: learn
+level: advanced
 series: hot
 sticker: tower
 thumb: "취준생 신조어 · 좋소 스펙 존버"

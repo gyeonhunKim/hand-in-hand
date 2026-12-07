@@ -2,6 +2,7 @@
 title: "Top 5 koreanische Wörter für die Feiertage & das neue Jahr: 연말, 송년회, 새해 복 많이 받으세요, 떡국, 해돋이"
 description: "Wie feiern Koreaner das Jahresende und Neujahr? Fünf koreanische Wörter für Dezember und Januar, von Jahresendpartys bis zur Reiskuchensuppe, erklärt von einem Koreaner, dazu wie du auf Koreanisch „Frohes neues Jahr“ sagst."
 category: learn
+level: intermediate
 series: top5
 sticker: pouch
 pubDate: 2026-12-03T11:00:00Z

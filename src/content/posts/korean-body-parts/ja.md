@@ -2,6 +2,7 @@
 title: "韓国語の体の部位：머리、눈、코、입、손、발を発音つきで覚えよう"
 description: "韓国語の体の部位を、韓国人が作った無料チャートで学びましょう。ハングル、発音、意味つき。指さしながら韓国語で言ってみよう！"
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "머리 · 어깨"
 image: /infographics/korean-body-parts.png

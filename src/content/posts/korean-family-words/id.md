@@ -2,6 +2,7 @@
 title: "Kata untuk Keluarga dalam Bahasa Korea: Eomma, Appa, Halmeoni… (dan Mengapa Oppa Bergantung pada Siapa yang Mengucapkannya)"
 description: "Kata untuk Keluarga dalam Bahasa Korea: bagan gratis dari seorang Korea asli lengkap dengan Hangul, pelafalan, dan artinya. Siapa itu siapa dalam keluarga Korea."
 category: learn
+level: beginner
 sticker: hanbok
 image: /infographics/korean-family-words.png
 pubDate: 2026-12-19T05:00:00Z

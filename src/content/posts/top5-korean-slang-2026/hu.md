@@ -2,6 +2,7 @@
 title: "Top 5 koreai szleng, amit a fiatal koreaiak 2026-ban használnak (a koreai barátaid nevetni fognak)"
 description: "밤티, ㅈㅈ, 아자스, 킹받네, 럭키비키: öt koreai szleng szó, amit a fiatal koreaiak tényleg használnak, egy koreai magyarázatával arról, hogyan kell kimondani őket, és mikor ne használd őket."
 category: learn
+level: intermediate
 series: top5
 sticker: hanguk
 pubDate: 2026-11-30T20:30:00Z

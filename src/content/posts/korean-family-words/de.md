@@ -2,6 +2,7 @@
 title: "Koreanische Familienwörter: Eomma, Appa, Halmeoni… (und warum Oppa davon abhängt, wer es sagt)"
 description: "Koreanische Familienwörter: eine kostenlose Übersicht von einem Koreaner mit Hangul, Aussprache und Bedeutung. Wer ist wer in einer koreanischen Familie."
 category: learn
+level: beginner
 sticker: hanbok
 image: /infographics/korean-family-words.png
 pubDate: 2026-12-19T05:00:00Z

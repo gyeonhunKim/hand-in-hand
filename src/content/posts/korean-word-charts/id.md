@@ -2,6 +2,7 @@
 title: "Chart Kosakata Korea Gratis: Perasaan, Reaksi K-Drama, Frasa Survival, Makanan & Kata-kata Fans K-pop"
 description: "Lima chart kosakata Korea gratis buatan orang Korea asli: 45 kata lengkap dengan Hangul, cara baca, dan artinya. Simpan, cetak, dan bagikan!"
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "단어표"
 pubDate: 2026-11-30T23:30:00Z

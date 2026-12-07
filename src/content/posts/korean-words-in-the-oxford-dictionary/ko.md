@@ -2,6 +2,7 @@
 title: "옥스퍼드 영어사전에 들어간 한국어 26개 전체: 한류, 먹방, 애교, 대박, 치맥, 스킨십"
 description: "2021년 9월 옥스퍼드 영어사전에 한국어에서 온 단어 26개가 추가됐어요. 26개 전체 목록과 그 전에 이미 들어간 단어, 다음 후보까지 정리했습니다."
 category: learn
+level: intermediate
 sticker: hanguk
 pubDate: 2026-12-01T04:20:00Z
 updatedDate: 2026-12-05T12:30:00Z

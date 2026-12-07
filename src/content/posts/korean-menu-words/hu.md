@@ -2,6 +2,7 @@
 title: "Hogyan olvass koreai étlapot? 30 szó (jjigae, tang, bokkeum, gui…), amivel bármelyik étterem étlapja megfejthető"
 description: "Nem tudsz koreai étlapot olvasni? Egy koreai elmagyarázza azt a 30 szót, amellyel szinte minden ételnév megfejthető: elkészítési módok (gui, bokkeum, jjim, jeon), levesek és raguk (guk, tang, jjigae), fő alapanyagok, csípősségi szintek, adagszavak és étlaptáblás trükkök, valódi ételpéldákkal."
 category: learn
+level: beginner
 sticker: bibimbap
 thumb: "찌개 · 볶음 · 구이"
 pubDate: 2026-12-03T12:20:00Z

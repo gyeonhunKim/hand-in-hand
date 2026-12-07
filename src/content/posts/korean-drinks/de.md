@@ -2,6 +2,7 @@
 title: "Getränke auf Koreanisch: 커피, 차, 물, 맥주, 소주 + So bestellst du"
 description: "Getränke auf Koreanisch: eine kostenlose Übersicht von einem Koreaner mit Hangul, Aussprache und Bedeutung. Bestelle dein Getränk auf Koreanisch"
 category: learn
+level: beginner
 sticker: bubbletea
 image: /infographics/korean-drinks.png
 pubDate: 2026-12-01T05:03:00Z

@@ -2,6 +2,7 @@
 title: "5 Kata Kafe Korea Teratas: 아아, 얼죽아, 카공, 포장, 디저트 맛집"
 description: "Apa itu 아아? Kenapa orang Korea minum iced americano di musim dingin (얼죽아)? Apa itu 카공? Lima kata kafe yang dipakai orang Korea setiap hari, cara memesan di kafe Korea, dan kawasan kafe terbaik di Seoul."
 category: learn
+level: intermediate
 series: top5
 sticker: bubbletea
 pubDate: 2026-12-03T12:20:00Z

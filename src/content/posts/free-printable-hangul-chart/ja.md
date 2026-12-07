@@ -2,6 +2,7 @@
 title: "無料で印刷できるハングル表(PDF):発音つき韓国語アルファベット"
 description: "韓国人が作った、無料で印刷できるハングル表をダウンロードできます。基本子音14個、二重子音5個、基本母音10個、合成母音11個を発音つきでA4・1ページにまとめました。PDFとPNG形式です。"
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "한글 · 표"
 image: /downloads/hangul-chart.png

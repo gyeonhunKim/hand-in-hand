@@ -2,6 +2,7 @@
 title: "Las 5 mejores cosas para comprar en una tienda de conveniencia coreana (편의점), elegidas por un coreano"
 description: "¿Vas a Corea? Estas son las 5 cosas que los coreanos compran de verdad en el 편의점 (tienda de conveniencia): leche de banana, kimbap triangular, fideos instantáneos en vaso y la magia del 1+1, con las palabras en coreano que necesitas."
 category: learn
+level: beginner
 series: top5
 sticker: skewers
 pubDate: 2026-11-30T20:30:00Z

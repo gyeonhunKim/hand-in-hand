@@ -2,6 +2,7 @@
 title: "Top 5 koreai irodai szleng: 칼퇴, 야근, 회식, 월급루팡, 불금 (Mit jelentenek?)"
 description: "Mit jelent a 칼퇴? Vagy a 회식, 월급루팡, 불금? Öt szó, amit minden koreai irodista használ – egy irodában dolgozó koreai magyarázza el, példákkal."
 category: learn
+level: advanced
 series: top5
 sticker: tower
 pubDate: 2026-12-01T05:00:00Z

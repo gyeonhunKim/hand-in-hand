@@ -2,6 +2,7 @@
 title: "Tiere auf Koreanisch: 30 Tiernamen (강아지, 고양이, 호랑이) + Tierlaute & das koreanische Tierkreiszeichen"
 description: "Tiere auf Koreanisch von einem Koreaner erklärt: 30 Tiernamen in Hangul mit Aussprache, koreanische Tierlaute (멍멍, 야옹), die 12 Tierkreiszeichen (띠) und die Tiere, mit denen K-Pop-Idols verglichen werden."
 category: learn
+level: beginner
 sticker: tiger
 image: /infographics/korean-animals.png
 pubDate: 2026-12-01T05:02:00Z

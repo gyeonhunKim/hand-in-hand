@@ -2,6 +2,7 @@
 title: "Hogyan mondjunk igent és nemet koreaiul: 네, 응, 아니요 (és az „igen”, ami nemet jelent)"
 description: "Hogyan mondjuk koreaiul, hogy igen és nem? Egy koreai elmagyarázza a ne, ye, eung, aniyo és ani szavakat, a tagadó kérdésekre adott trükkös választ és a hétköznapi hangokat, kiejtéssel."
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "네 · 아니요"
 pubDate: 2026-12-03T12:20:00Z

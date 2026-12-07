@@ -2,6 +2,7 @@
 title: "韓国人が選ぶ！韓国のコンビニ(편의점)で買うべきものTOP5"
 description: "韓国旅行の予定はありますか？韓国人が実際に편의점(コンビニ)で買っているもの5つを紹介します。バナナ牛乳、三角キンパ、カップ麺、そして1+1の魔法。覚えておきたい韓国語も一緒にどうぞ。"
 category: learn
+level: beginner
 series: top5
 sticker: skewers
 pubDate: 2026-11-30T20:30:00Z

@@ -2,6 +2,7 @@
 title: "Ingyenes koreai szókártyák: érzések, K-dráma reakciók, túlélőmondatok, ételek és K-pop rajongói szavak"
 description: "Öt ingyenes koreai szókincstábla egy született koreaitól: 45 szó hangul írással, kiejtéssel és jelentéssel. Mentsd el, nyomtasd ki, oszd meg!"
 category: learn
+level: beginner
 sticker: hanguk
 thumb: "단어표"
 pubDate: 2026-11-30T23:30:00Z
