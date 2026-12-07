@@ -32,7 +32,7 @@ updatedDate: 2026-12-02T07:20:00Z
 ## 세관 (EU)
 포장된 과자, 고기가 안 든 라면, 김, 차는 괜찮아요. 다만 **고기나 우유 성분이 든 제품**(일부 라면 스프, 우유 캔디)은 EU 입국 시 제한될 수 있으니 짐 싸기 전에 확인하세요.
 
-👉 과자마다 무슨 맛인지 궁금하다면: [외국인이 좋아하는 한국 과자 15가지](/posts/korean-snacks-foreigners-love/)
+👉 과자마다 무슨 맛인지 궁금하다면: [외국인이 좋아하는 한국 과자 15가지](/ko/posts/korean-snacks-foreigners-love/)
 
 <figure class="photo"><img src="/photos/art-korean-table.webp" alt="밥, 찌개, 반찬이 놓인 한국식 밥상" loading="lazy" /><figcaption>밥, 찌개, 반찬이 놓인 한국식 밥상. 일러스트: KChingu</figcaption></figure>
 

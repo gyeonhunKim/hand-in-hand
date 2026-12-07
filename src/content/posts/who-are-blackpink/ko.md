@@ -30,10 +30,10 @@ sources:
 
 | 멤버 | 생일 | 포인트 |
 |---|---|---|
-| **지수** | 1995년 1월 3일 | 맏언니, 배우·솔로 가수 ([프로필](/posts/who-is-blackpink-jisoo/)) |
-| **제니** | 1996년 1월 16일 | 래퍼·보컬, 솔로 앨범 『Ruby』 ([프로필](/posts/who-is-blackpink-jennie/)) |
-| **로제** | 1997년 2월 11일 | 메인 보컬, 브루노 마스와 「APT.」 세계적 히트 ([프로필](/posts/who-is-blackpink-rose/)) |
-| **리사** | 1997년 3월 27일 | 메인 댄서·막내, 태국 출신 ([프로필](/posts/who-is-blackpink-lisa/)) |
+| **지수** | 1995년 1월 3일 | 맏언니, 배우·솔로 가수 ([프로필](/ko/posts/who-is-blackpink-jisoo/)) |
+| **제니** | 1996년 1월 16일 | 래퍼·보컬, 솔로 앨범 『Ruby』 ([프로필](/ko/posts/who-is-blackpink-jennie/)) |
+| **로제** | 1997년 2월 11일 | 메인 보컬, 브루노 마스와 「APT.」 세계적 히트 ([프로필](/ko/posts/who-is-blackpink-rose/)) |
+| **리사** | 1997년 3월 27일 | 메인 댄서·막내, 태국 출신 ([프로필](/ko/posts/who-is-blackpink-lisa/)) |
 
 <figure class="photo"><img src="/photos/cc-star-jisoo.webp" alt="지수" loading="lazy" /><figcaption>지수, 2022. 사진: Off the page / <a href="https://commons.wikimedia.org/wiki/File:Jisoo_in_2022.jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/" rel="nofollow">CC BY 4.0</a></figcaption></figure>
 
@@ -58,9 +58,9 @@ sources:
 - 미니앨범 **『Deadline』**이 **2026년 2월 27일**에 나왔어요.
 - **2026년 8월 8일**은 **데뷔 10주년**이었어요. 네 명 그대로 10년을 채우는 건 K-pop에서 흔치 않아요.
 
-더 보기: [블랙핑크 2026: Deadline과 10주년](/posts/blackpink-deadline-2026/)
+더 보기: [블랙핑크 2026: Deadline과 10주년](/ko/posts/blackpink-deadline-2026/)
 
-👉 더 보기: [K-pop 팬덤명 모음](/posts/kpop-fandom-names-list/) · [응원봉 가이드](/posts/kpop-lightstick-guide/) · [유럽 K-pop 콘서트 2027](/posts/kpop-concerts-europe-2027/)
+👉 더 보기: [K-pop 팬덤명 모음](/ko/posts/kpop-fandom-names-list/) · [응원봉 가이드](/ko/posts/kpop-lightstick-guide/) · [유럽 K-pop 콘서트 2027](/ko/posts/kpop-concerts-europe-2027/)
 
 *공식 발표와 주요 언론 기준 (출처 참고). 투어·발매 정보는 블랙핑크 공식 채널에서 확인하세요.*
 

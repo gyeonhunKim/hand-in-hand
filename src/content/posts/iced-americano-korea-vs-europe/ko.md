@@ -25,7 +25,7 @@ sources:
 - **빨리 마실 수 있어서.** 회의 사이 5분이면 끝.
 - **저가 커피 브랜드 덕분에.** 메가커피, 컴포즈, 빽다방은 큰 사이즈 아아를 싸게 팔아요. 가격은 매장에서 확인하세요.
 - **한국 음식과 잘 어울려서.** 맵고 기름진 점심 뒤에 시원하고 쓴 커피 한 잔.
-- **카페가 어디에나 있어서.** 자세한 건 [한국 카페 문화](/posts/korean-cafe-culture/) 글에.
+- **카페가 어디에나 있어서.** 자세한 건 [한국 카페 문화](/ko/posts/korean-cafe-culture/) 글에.
 
 ## 유럽: 히든 메뉴 느낌
 
@@ -59,4 +59,4 @@ sources:
 **한국인은 왜 겨울에도 아이스를 마셔요?**
 실내 난방(온돌, 따뜻한 사무실)이 잘 돼 있어서 안에서는 찬 음료가 오히려 시원해요. 그리고 습관이죠.
 
-**더 보기:** [유럽인이 한국에서 신기해하는 것들](/posts/things-europeans-find-strange-in-korea/) · [카페 한국어 TOP 5](/posts/top5-korean-cafe-words/)
+**더 보기:** [유럽인이 한국에서 신기해하는 것들](/ko/posts/things-europeans-find-strange-in-korea/) · [카페 한국어 TOP 5](/ko/posts/top5-korean-cafe-words/)

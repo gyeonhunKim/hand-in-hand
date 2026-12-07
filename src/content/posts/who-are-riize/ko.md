@@ -53,7 +53,7 @@ sources:
 - 두 번째 미니앨범이 **2026년 6월 15일** 나왔어요.
 - 3주년 팬미팅에서 **10월 26일** 디지털 싱글과 **2027년 봄** 정규 2집 계획을 발표했어요 (Soompi).
 
-서울 콘서트 가신다면: [서울 K-pop 공연장과 숙소](/posts/seoul-kpop-concert-venues-where-to-stay/)
+서울 콘서트 가신다면: [서울 K-pop 공연장과 숙소](/ko/posts/seoul-kpop-concert-venues-where-to-stay/)
 
 ## 팬들이 쓰는 말
 
@@ -63,6 +63,6 @@ sources:
 | 이모셔널 팝 | 라이즈만의 감성 |
 | 라이즈 완전체 | 멤버 모두 함께 |
 
-👉 더 보기: [K-pop 팬덤명 모음](/posts/kpop-fandom-names-list/) · [K-pop 세대 정리](/posts/kpop-generations-explained/)
+👉 더 보기: [K-pop 팬덤명 모음](/ko/posts/kpop-fandom-names-list/) · [K-pop 세대 정리](/ko/posts/kpop-generations-explained/)
 
 *공식 발표와 주요 언론 기준 (출처 참고).*

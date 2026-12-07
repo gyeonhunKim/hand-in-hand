@@ -44,7 +44,7 @@ sources:
 
 ## 4. 환혼 (tvN·넷플릭스, 2022\~2023)
 
-홍자매의 판타지 대작. <strong>파트 2 '빛과 그림자'</strong>에서 전설의 암살자 **낙수**로 등장해 이재욱과 호흡을 맞춰요. 파트 1부터 보면 등장 장면이 훨씬 세게 와닿아요. 자세한 건 [이재욱 드라마 가이드](/posts/lee-jae-wook-dramas-guide/)에.
+홍자매의 판타지 대작. <strong>파트 2 '빛과 그림자'</strong>에서 전설의 암살자 **낙수**로 등장해 이재욱과 호흡을 맞춰요. 파트 1부터 보면 등장 장면이 훨씬 세게 와닿아요. 자세한 건 [이재욱 드라마 가이드](/ko/posts/lee-jae-wook-dramas-guide/)에.
 
 ## 취향별 추천
 
@@ -64,6 +64,6 @@ sources:
 **다음 작품은요?**
 공식 발표가 나오면 여기에 추가할게요.
 
-**더 보기:** [2027 기대작 K-드라마](/posts/most-anticipated-kdramas-2027/) · [변우석 드라마 정리](/posts/byeon-woo-seok-dramas-guide/)
+**더 보기:** [2027 기대작 K-드라마](/ko/posts/most-anticipated-kdramas-2027/) · [변우석 드라마 정리](/ko/posts/byeon-woo-seok-dramas-guide/)
 
 **소식:** 고윤정이 AAA 2026(가오슝)에서 올해의 여우주연상(OTT), 아시아 셀러브리티, 베스트 커플상까지 3관왕에 올랐어요. [첫날 수상자 총정리](/ko/posts/aaa-2026-kaohsiung-kim-seon-ho-go-youn-jung/)

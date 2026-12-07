@@ -38,7 +38,7 @@ sources:
 
 ## 스키즈 입문곡
 
-**「신메뉴」**, **「소리꾼」**, **「MANIAC」**, **「특 (S-Class)」**, **「락 (樂)」**, **「Chk Chk Boom」**. 무대 영상을 보면 현진이 왜 비주얼 댄서인지 알 수 있어요. 2026년 말부터 멤버들이 차례로 입대해요: [지금 군 복무 중인 아이돌](/posts/kpop-idols-military-service-now/)
+**「신메뉴」**, **「소리꾼」**, **「MANIAC」**, **「특 (S-Class)」**, **「락 (樂)」**, **「Chk Chk Boom」**. 무대 영상을 보면 현진이 왜 비주얼 댄서인지 알 수 있어요. 2026년 말부터 멤버들이 차례로 입대해요: [지금 군 복무 중인 아이돌](/ko/posts/kpop-idols-military-service-now/)
 
 ## 생일: 3월 20일
 
@@ -48,6 +48,6 @@ sources:
 | 스테이 사랑해 | 스테이 사랑해 |
 | 현진 파이팅! | 현진 힘내 |
 
-더 보기: [스트레이 키즈는 누구](/posts/who-are-stray-kids/) · [필릭스](/posts/who-is-stray-kids-felix/)
+더 보기: [스트레이 키즈는 누구](/ko/posts/who-are-stray-kids/) · [필릭스](/ko/posts/who-is-stray-kids-felix/)
 
 *공식 발표와 주요 언론 기준 (출처 참고).*

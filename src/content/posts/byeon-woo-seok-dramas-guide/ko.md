@@ -31,7 +31,7 @@ sources:
 인기 이유: 웃기면서 슬픈 타임슬립 로맨스, 차갑지 않고 다정한 남주, 케이팝 팬이라면 바로 공감하는 아이돌 설정.
 
 - tvN 16부작(2024년 4\~5월), 웹소설 *내일의 으뜸* 원작
-- 촬영지에 가보고 싶다면 → [선재 업고 튀어 촬영지](/posts/lovely-runner-filming-locations/)
+- 촬영지에 가보고 싶다면 → [선재 업고 튀어 촬영지](/ko/posts/lovely-runner-filming-locations/)
 
 ## 2026년: 21세기 대군부인 (아이유 주연)
 
@@ -59,11 +59,11 @@ sources:
 포스터에는 팬클럽에 대한 감사의 의미로 산타 복장을 한 변우석이 등장해요. 팬미팅은 콘서트가 아니라 토크, 게임, 노래 몇 곡으로 구성돼요.
 
 <div class="localtip">
-<strong>꿀팁:</strong> 이번 투어 서울 공연은 선예매에서 매진됐기 때문에 위버스 멤버십이 중요해요. <a href="/posts/how-to-buy-kpop-concert-tickets-korea/">케이팝 티켓팅 가이드</a>도 참고하세요. 가격과 좌석은 예매 전 멜론티켓에서 꼭 확인하세요.
+<strong>꿀팁:</strong> 이번 투어 서울 공연은 선예매에서 매진됐기 때문에 위버스 멤버십이 중요해요. <a href="/ko/posts/how-to-buy-kpop-concert-tickets-korea/">케이팝 티켓팅 가이드</a>도 참고하세요. 가격과 좌석은 예매 전 멜론티켓에서 꼭 확인하세요.
 </div>
 
 ## 다음 작품
 
 실사판 ***나 혼자만 레벨업*** 출연이 알려졌지만 공개 일정은 아직 발표되지 않았어요. 공식 소식이 나오면 업데이트할게요.
 
-**더 보기:** [아이돌 출신 배우 드라마](/posts/kdramas-with-idol-actors/) · [2027 기대작 K-드라마](/posts/most-anticipated-kdramas-2027/)
+**더 보기:** [아이돌 출신 배우 드라마](/ko/posts/kdramas-with-idol-actors/) · [2027 기대작 K-드라마](/ko/posts/most-anticipated-kdramas-2027/)

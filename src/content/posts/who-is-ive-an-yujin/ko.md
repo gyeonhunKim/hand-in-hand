@@ -28,11 +28,11 @@ sources:
 ## 「프로듀스48」에서 아이브 리더까지
 
 - 2018년 서바이벌 **「프로듀스48」**에 나와 프로젝트 그룹 **아이즈원**(2018\~2021)으로 데뷔했어요.
-- 아이즈원 활동이 끝난 뒤 2021년 12월 **장원영**과 함께 **아이브**로 다시 데뷔해 리더가 됐어요 ([장원영 프로필](/posts/who-is-ive-wonyoung/)).
+- 아이즈원 활동이 끝난 뒤 2021년 12월 **장원영**과 함께 **아이브**로 다시 데뷔해 리더가 됐어요 ([장원영 프로필](/ko/posts/who-is-ive-wonyoung/)).
 
 ## 예능 퀸: 「지구오락실」
 
-tvN 여행 게임 예능 **「지구오락실」**에서 이은지·미미·이영지와 함께 출연해요. 빠른 순발력과 유머로 K-pop 팬이 아닌 사람들에게도 이름을 알렸어요. 이영지 이야기: [이영지 토크쇼 정리](/posts/lee-young-ji-talk-show-explained/)
+tvN 여행 게임 예능 **「지구오락실」**에서 이은지·미미·이영지와 함께 출연해요. 빠른 순발력과 유머로 K-pop 팬이 아닌 사람들에게도 이름을 알렸어요. 이영지 이야기: [이영지 토크쇼 정리](/ko/posts/lee-young-ji-talk-show-explained/)
 
 <figure class="photo"><img src="/photos/cc-ive-2023.webp" alt="아이브" loading="lazy" /><figcaption>아이브, 2023. 사진: 티비텐 TV10 / <a href="https://commons.wikimedia.org/wiki/File:2023_MMA_IVE.jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>
 
@@ -42,7 +42,7 @@ tvN 여행 게임 예능 **「지구오락실」**에서 이은지·미미·이�
 2. **「After LIKE」** (2022), **「I AM」** (2023)
 3. **「Baddie」** (2023), **「해야 (HEYA)」** (2024), **「REBEL HEART」**·**「ATTITUDE」** (2025)
 
-전체 멤버: [아이브는 누구](/posts/who-are-ive/)
+전체 멤버: [아이브는 누구](/ko/posts/who-are-ive/)
 
 ## 생일: 9월 1일
 
@@ -51,6 +51,6 @@ tvN 여행 게임 예능 **「지구오락실」**에서 이은지·미미·이�
 | 유진아 생일 축하해! | 생일 축하 |
 | 다이브 사랑해 | 다이브 사랑해 |
 
-더 보기: [K-pop 팬덤명 모음](/posts/kpop-fandom-names-list/)
+더 보기: [K-pop 팬덤명 모음](/ko/posts/kpop-fandom-names-list/)
 
 *공식 발표와 주요 언론 기준 (출처 참고).*

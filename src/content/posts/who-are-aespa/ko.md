@@ -29,10 +29,10 @@ sources:
 
 | 멤버 | 생일 | 메모 |
 |---|---|---|
-| **카리나** (리더) | 2000년 4월 11일 | [프로필](/posts/who-is-aespa-karina/) |
+| **카리나** (리더) | 2000년 4월 11일 | [프로필](/ko/posts/who-is-aespa-karina/) |
 | **지젤** | 2000년 10월 30일 | 일본에서 성장, 래퍼 |
-| **윈터** | 2001년 1월 1일 | 메인 보컬 ([프로필](/posts/who-is-aespa-winter/)) |
-| **닝닝** | 2002년 10월 23일 | 중국 출신 막내 ([프로필](/posts/who-is-aespa-ningning/)) |
+| **윈터** | 2001년 1월 1일 | 메인 보컬 ([프로필](/ko/posts/who-is-aespa-winter/)) |
+| **닝닝** | 2002년 10월 23일 | 중국 출신 막내 ([프로필](/ko/posts/who-is-aespa-ningning/)) |
 
 <figure class="photo"><img src="/photos/cc-star-karina.webp" alt="카리나" loading="lazy" /><figcaption>카리나, 2024. 사진: 10Asia / <a href="https://commons.wikimedia.org/wiki/File:Aespa_Karina_2024_MMA_2.jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>
 
@@ -52,7 +52,7 @@ sources:
 
 ## 2027 유럽 투어
 
-2027년 런던 O2 등 유럽 아레나 공연이 잡혀 있어요. 가는 법과 숙소: [에스파 유럽 투어 2027 가이드](/posts/aespa-europe-tour-2027-where-to-stay/)
+2027년 런던 O2 등 유럽 아레나 공연이 잡혀 있어요. 가는 법과 숙소: [에스파 유럽 투어 2027 가이드](/ko/posts/aespa-europe-tour-2027-where-to-stay/)
 
 ## 팬들이 쓰는 말
 
@@ -61,6 +61,6 @@ sources:
 | 쇠맛 | 묵직하고 미래적인 에스파 사운드 |
 | 마이 사랑해 | 마이 사랑해 |
 
-👉 더 보기: [K-pop 팬덤명 모음](/posts/kpop-fandom-names-list/) · [K-pop 세대 정리](/posts/kpop-generations-explained/)
+👉 더 보기: [K-pop 팬덤명 모음](/ko/posts/kpop-fandom-names-list/) · [K-pop 세대 정리](/ko/posts/kpop-generations-explained/)
 
 *공식 발표와 주요 언론 기준 (출처 참고). 투어 일정은 공식 채널에서 확인하세요.*

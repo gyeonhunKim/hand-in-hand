@@ -69,6 +69,6 @@ sources:
 | 샤샤샤 | 「CHEER UP」의 "shy shy shy" |
 | 원스 사랑해 | 원스 사랑해 |
 
-👉 더 보기: [K-pop 팬덤명 모음](/posts/kpop-fandom-names-list/) · [콘서트 매너와 응원법](/posts/kpop-concert-etiquette-fanchant/) · [K-pop 세대 정리](/posts/kpop-generations-explained/)
+👉 더 보기: [K-pop 팬덤명 모음](/ko/posts/kpop-fandom-names-list/) · [콘서트 매너와 응원법](/ko/posts/kpop-concert-etiquette-fanchant/) · [K-pop 세대 정리](/ko/posts/kpop-generations-explained/)
 
 *공식 발표와 주요 언론 기준 (출처 참고). 투어 일정은 바뀔 수 있으니 공식 채널에서 확인하세요.*

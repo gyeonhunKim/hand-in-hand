@@ -43,14 +43,14 @@ sources:
 1. **배민 설치** 후 언어를 영어로 변경
 2. **한국 번호 없이 둘러보기** 가능
 3. **해외 카드·애플페이 결제** (일부 카드는 추가 인증에서 실패할 수 있으니 미리 테스트)
-4. **주소는 한국어로** — 숙소 예약 내역이나 [네이버 지도](/posts/naver-map-kakao-map-guide/)에서 복사
+4. **주소는 한국어로** — 숙소 예약 내역이나 [네이버 지도](/ko/posts/naver-map-kakao-map-guide/)에서 복사
 5. **요청사항**: "문 앞에 놔주세요"
 
-데이터가 없다면 [eSIM 가이드](/posts/korea-esim-sim-pocket-wifi/) 참고.
+데이터가 없다면 [eSIM 가이드](/ko/posts/korea-esim-sim-pocket-wifi/) 참고.
 
 ## 한강 배달존
 
-한강에 돗자리 깔고 치킨 시키기는 서울 여름밤의 정석이에요. 공원마다 **배달존**이 있어서 거기서 라이더를 만나요. 2026년엔 서울시가 외국인도 한국 유심 없이 해외 카드·디지털 지갑으로 주문할 수 있게 연계 서비스를 시작했어요. [치맥 가이드](/posts/korean-fried-chicken-chimaek-guide/)도 같이 보세요.
+한강에 돗자리 깔고 치킨 시키기는 서울 여름밤의 정석이에요. 공원마다 **배달존**이 있어서 거기서 라이더를 만나요. 2026년엔 서울시가 외국인도 한국 유심 없이 해외 카드·디지털 지갑으로 주문할 수 있게 연계 서비스를 시작했어요. [치맥 가이드](/ko/posts/korean-fried-chicken-chimaek-guide/)도 같이 보세요.
 
 <div class="localtip">
 <strong>에티켓:</strong> 팁 없음. 문 앞에 두고 사진을 보내주는 경우가 많으니 폰 확인하기. 호텔이면 호수와 로비 수령 여부를 적어주세요. 배달비와 최소 주문 금액은 가게마다 달라요. 앱에서 확인하세요.
@@ -70,6 +70,6 @@ sources:
 2. **족발·보쌈**
 3. **짜장면 + 탕수육**
 4. **떡볶이 + 튀김**
-5. **아이스 아메리카노** — 커피도 배달돼요. [아아, 한국 vs 유럽](/posts/iced-americano-korea-vs-europe/)
+5. **아이스 아메리카노** — 커피도 배달돼요. [아아, 한국 vs 유럽](/ko/posts/iced-americano-korea-vs-europe/)
 
-**더 보기:** [한국 여행 필수 앱](/posts/korea-travel-apps/) · [한국 음식 vs 유럽 펍 음식](/posts/korean-food-vs-european-pub-food/)
+**더 보기:** [한국 여행 필수 앱](/ko/posts/korea-travel-apps/) · [한국 음식 vs 유럽 펍 음식](/ko/posts/korean-food-vs-european-pub-food/)

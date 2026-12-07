@@ -78,4 +78,4 @@ sources:
 **오징어 게임 같은 건가요?**
 '갇혀서 게임한다'는 설정만 비슷해요. 다치는 사람 없이 퍼즐, 투표, 협상이에요.
 
-**더 보기:** [한국 유튜브 토크쇼](/posts/korean-youtube-talk-shows-2026/) · [2027 기대작 K-드라마](/posts/most-anticipated-kdramas-2027/)
+**더 보기:** [한국 유튜브 토크쇼](/ko/posts/korean-youtube-talk-shows-2026/) · [2027 기대작 K-드라마](/ko/posts/most-anticipated-kdramas-2027/)

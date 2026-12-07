@@ -55,7 +55,7 @@ sources:
 
 ## 한국에서 만난 리사: 부산국제영화제
 
-2025년 9월 리사는 매년 가을 해운대 영화의전당에서 열리는 **부산국제영화제**(BIFF) 레드카펫에 섰어요. 한국 영화제를 직접 보고 싶다면: [부산 여행 가이드](/posts/busan-travel-guide/)
+2025년 9월 리사는 매년 가을 해운대 영화의전당에서 열리는 **부산국제영화제**(BIFF) 레드카펫에 섰어요. 한국 영화제를 직접 보고 싶다면: [부산 여행 가이드](/ko/posts/busan-travel-guide/)
 
 <figure class="photo"><img src="/photos/cc-lisa-2025.webp" alt="부산국제영화제의 리사" loading="lazy" /><figcaption>부산국제영화제의 리사, 2025. 사진: Outhere505 / <a href="https://commons.wikimedia.org/wiki/File:Lalisa_Manobal_at_the_Busan_International_Film_Festival_2025_01.jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow">CC BY-SA 4.0</a></figcaption></figure>
 
@@ -81,6 +81,6 @@ sources:
 | 우리 막내 | 우리 막내 |
 | 리사 파이팅! | 리사 힘내! |
 
-더 보기: [블랙핑크는 누구](/posts/who-are-blackpink/) · [제니](/posts/who-is-blackpink-jennie/) · [로제](/posts/who-is-blackpink-rose/) · [지수](/posts/who-is-blackpink-jisoo/)
+더 보기: [블랙핑크는 누구](/ko/posts/who-are-blackpink/) · [제니](/ko/posts/who-is-blackpink-jennie/) · [로제](/ko/posts/who-is-blackpink-rose/) · [지수](/ko/posts/who-is-blackpink-jisoo/)
 
 *공식 발표와 주요 언론 기준 (출처 참고). 발매·공연 일정은 공식 채널에서 확인하세요.*

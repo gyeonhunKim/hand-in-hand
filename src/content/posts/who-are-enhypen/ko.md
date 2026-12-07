@@ -31,12 +31,12 @@ sources:
 
 | 멤버 | 생일 | 메모 |
 |---|---|---|
-| **정원** (리더) | 2004년 2월 9일 | [프로필](/posts/who-is-enhypen-jungwon/) |
+| **정원** (리더) | 2004년 2월 9일 | [프로필](/ko/posts/who-is-enhypen-jungwon/) |
 | **제이** | 2002년 4월 20일 | 미국에서 성장 |
 | **제이크** | 2002년 11월 15일 | 호주에서 성장 |
 | **성훈** | 2002년 12월 8일 | 피겨스케이팅 선수 출신 |
 | **선우** | 2003년 6월 24일 | |
-| **니키** | 2005년 12월 9일 | 일본 출신 막내 ([프로필](/posts/who-is-enhypen-ni-ki/)) |
+| **니키** | 2005년 12월 9일 | 일본 출신 막내 ([프로필](/ko/posts/who-is-enhypen-ni-ki/)) |
 
 2026년 3월 희승이 솔로 활동을 위해 팀을 떠난다고 빌리프랩이 발표했어요 (코리아타임스). 엔하이픈은 6인으로 활동해요.
 
@@ -64,6 +64,6 @@ sources:
 | 뱀파이어 콘셉트 | 엔하이픈의 대표 콘셉트 |
 | 막내 니키 | 막내 니키 |
 
-👉 더 보기: [K-pop 팬덤명 모음](/posts/kpop-fandom-names-list/) · [K-pop 세대 정리](/posts/kpop-generations-explained/)
+👉 더 보기: [K-pop 팬덤명 모음](/ko/posts/kpop-fandom-names-list/) · [K-pop 세대 정리](/ko/posts/kpop-generations-explained/)
 
 *공식 발표와 주요 언론 기준 (출처 참고).*

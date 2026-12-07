@@ -52,7 +52,7 @@ sources:
 |---|---|---|
 | 2016 | **「Stigma」** | 『WINGS』 수록 솔로곡, 가성이 매력 |
 | 2019 | **「풍경」·「Winter Bear」** | 직접 쓴 잔잔한 곡, 입문 1순위 |
-| 2020 | **「Sweet Night」** | 「이태원 클라쓰」 OST ([촬영지](/posts/itaewon-class-filming-locations/)) |
+| 2020 | **「Sweet Night」** | 「이태원 클라쓰」 OST ([촬영지](/ko/posts/itaewon-class-filming-locations/)) |
 | 2021 | **「Christmas Tree」** | 「그 해 우리는」 OST, 미국 빌보드 핫100 진입 |
 | 2023 | **『Layover』**: 「Slow Dancing」, 「Love Me Again」, 「Rainy Days」 | 재즈·R&B, 밤에 듣기 좋은 앨범 |
 | 2024 | **「겨울을 걷는다 (Winter Ahead)」** (박효신) | 2026년 스포티파이 7억 스트리밍 돌파 |
@@ -62,12 +62,12 @@ sources:
 ## 화면 속 뷔
 
 - **「화랑」** (KBS, 2016): 첫 드라마, 신라 청춘 사극
-- **「인 더 숲 BTS ver.」**: 강원도 시골에서 쉬는 BTS. 그 지역 여행: [BTS 인 더 숲 여행 가이드](/posts/bts-in-the-soop-gangwon-trip/)
+- **「인 더 숲 BTS ver.」**: 강원도 시골에서 쉬는 BTS. 그 지역 여행: [BTS 인 더 숲 여행 가이드](/ko/posts/bts-in-the-soop-gangwon-trip/)
 - **「서진이네」** (tvN, 2023): 식당 인턴으로 열심히 일하는 모습이 화제였어요.
 
 ## 군 복무
 
-**2023년 12월 11일** 입대해 육군 군사경찰 특임대에서 복무했고, **2025년 6월 10일** RM과 같은 날 전역했어요. 둘이 나란히 경례하는 모습을 팬들이 함께 지켜봤죠. 2025년 6월 일곱 명 모두 복무를 마쳤고, 2026년 3월 **『ARIRANG』**으로 돌아왔어요: [제목의 의미](/posts/bts-arirang-explained/)
+**2023년 12월 11일** 입대해 육군 군사경찰 특임대에서 복무했고, **2025년 6월 10일** RM과 같은 날 전역했어요. 둘이 나란히 경례하는 모습을 팬들이 함께 지켜봤죠. 2025년 6월 일곱 명 모두 복무를 마쳤고, 2026년 3월 **『ARIRANG』**으로 돌아왔어요: [제목의 의미](/ko/posts/bts-arirang-explained/)
 
 <figure class="photo"><img src="/photos/cc-v-2025-discharge.webp" alt="전역하는 날의 RM과 뷔" loading="lazy" /><figcaption>전역하는 날의 RM과 뷔, 2025. 사진: K-POPIT 케이팝잇 TV10 / <a href="https://commons.wikimedia.org/wiki/File:BTS_RM_and_V_military_discharge,_10_June_2025_03.png" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0" rel="nofollow">CC BY 3.0</a></figcaption></figure>
 
@@ -89,7 +89,7 @@ sources:
 | 보라해 💜 | 오래 사랑해 |
 | 태태 | 팬들이 부르는 애칭 |
 
-더 보기: [방탄소년단은 누구](/posts/who-are-bts/) · [지민](/posts/who-is-bts-jimin/) · [정국](/posts/who-is-bts-jungkook/) · [BTS 성지 순례](/posts/bts-places-in-korea-army-guide/)
+더 보기: [방탄소년단은 누구](/ko/posts/who-are-bts/) · [지민](/ko/posts/who-is-bts-jimin/) · [정국](/ko/posts/who-is-bts-jungkook/) · [BTS 성지 순례](/ko/posts/bts-places-in-korea-army-guide/)
 
 *공식 발표와 주요 언론 기준 (출처 참고). 활동만 소개하고 루머나 사생활은 다루지 않아요.*
 

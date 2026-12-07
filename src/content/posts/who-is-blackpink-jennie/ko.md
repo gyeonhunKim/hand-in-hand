@@ -67,7 +67,7 @@ sources:
 
 ## 블랙핑크와 솔로, 동시에
 
-2023년 말 YG는 블랙핑크 네 멤버 모두 **그룹 활동** 재계약을 했다고 발표했어요. 솔로 활동은 각자의 레이블에서 해요. 그래서 제니는 OA에서 솔로곡을 내면서 2026년 『Deadline』처럼 블랙핑크로도 돌아와요. 더 보기: [블랙핑크는 누구](/posts/who-are-blackpink/)
+2023년 말 YG는 블랙핑크 네 멤버 모두 **그룹 활동** 재계약을 했다고 발표했어요. 솔로 활동은 각자의 레이블에서 해요. 그래서 제니는 OA에서 솔로곡을 내면서 2026년 『Deadline』처럼 블랙핑크로도 돌아와요. 더 보기: [블랙핑크는 누구](/ko/posts/who-are-blackpink/)
 
 ## 자주 묻는 질문
 
@@ -87,6 +87,6 @@ sources:
 | 제니 최고! | 제니가 최고 |
 | 사랑해 | 사랑해 |
 
-더 보기: [블랙핑크는 누구](/posts/who-are-blackpink/) · [로제](/posts/who-is-blackpink-rose/) · [리사](/posts/who-is-blackpink-lisa/) · [지수](/posts/who-is-blackpink-jisoo/)
+더 보기: [블랙핑크는 누구](/ko/posts/who-are-blackpink/) · [로제](/ko/posts/who-is-blackpink-rose/) · [리사](/ko/posts/who-is-blackpink-lisa/) · [지수](/ko/posts/who-is-blackpink-jisoo/)
 
 *공식 발표와 주요 언론 기준 (출처 참고). 루머나 사생활은 다루지 않고 활동만 소개해요.*

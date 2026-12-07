@@ -31,9 +31,9 @@ sources:
 
 ## 3. 한국 한정 메뉴와 굿즈
 
-- **제주 매장** 한정 음료·푸드 ([제주 여행 가이드](/posts/jeju-travel-guide/))
+- **제주 매장** 한정 음료·푸드 ([제주 여행 가이드](/ko/posts/jeju-travel-guide/))
 - 몇 달마다 바뀌는 **시즌 음료**
-- 도시·시즌 **텀블러와 컵**은 인기 기념품 ([한국에서 살 것](/posts/what-to-buy-in-korea/))
+- 도시·시즌 **텀블러와 컵**은 인기 기념품 ([한국에서 살 것](/ko/posts/what-to-buy-in-korea/))
 - **e-프리퀀시**: 스탬프를 모아 사은품을 받는 이벤트. 연말 **플래너**는 거의 겨울 연례행사예요.
 
 ## 4. 한국 vs 유럽
@@ -45,10 +45,10 @@ sources:
 | 주문 | 앱 주문 비중 큼 | 주로 카운터 |
 | 아이스 음료 | 사계절 | 여름 위주 |
 
-그래서 유럽에 사는 한국인에게 스타벅스는 '아아가 확실히 나오는 곳'이기도 해요. [아아, 한국 vs 유럽](/posts/iced-americano-korea-vs-europe/) 참고.
+그래서 유럽에 사는 한국인에게 스타벅스는 '아아가 확실히 나오는 곳'이기도 해요. [아아, 한국 vs 유럽](/ko/posts/iced-americano-korea-vs-europe/) 참고.
 
 <div class="localtip">
-<strong>꿀팁:</strong> 한국 카페는 오래 앉아 있어도 괜찮아요. 노트북이나 가방으로 자리 맡는 것도 흔하지만 여권은 꼭 몸에 지니세요. 저렴한 커피는 메가커피, 컴포즈 같은 저가 브랜드로. <a href="/posts/korean-cafe-culture/">한국 카페 문화</a>도 참고하세요.
+<strong>꿀팁:</strong> 한국 카페는 오래 앉아 있어도 괜찮아요. 노트북이나 가방으로 자리 맡는 것도 흔하지만 여권은 꼭 몸에 지니세요. 저렴한 커피는 메가커피, 컴포즈 같은 저가 브랜드로. <a href="/ko/posts/korean-cafe-culture/">한국 카페 문화</a>도 참고하세요.
 </div>
 
-**더 보기:** [한국 배달 문화](/posts/korea-food-delivery-guide/) · [유럽인이 한국에서 신기해하는 것들](/posts/things-europeans-find-strange-in-korea/)
+**더 보기:** [한국 배달 문화](/ko/posts/korea-food-delivery-guide/) · [유럽인이 한국에서 신기해하는 것들](/ko/posts/things-europeans-find-strange-in-korea/)

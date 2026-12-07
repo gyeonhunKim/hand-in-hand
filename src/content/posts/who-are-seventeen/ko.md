@@ -40,7 +40,7 @@ sources:
 
 <figure class="photo"><img src="/photos/cc-star-mingyu.webp" alt="민규" loading="lazy" /><figcaption>민규, 2024. 사진: SEVENTEEN / <a href="https://commons.wikimedia.org/wiki/File:Mingyu_Bvlgari.png" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>
 
-프로필: [호시](/posts/who-is-seventeen-hoshi/) · [승관](/posts/who-is-seventeen-seungkwan/) · [민규 군 복무](/posts/seventeen-mingyu-military-service/)
+프로필: [호시](/ko/posts/who-is-seventeen-hoshi/) · [승관](/ko/posts/who-is-seventeen-seungkwan/) · [민규 군 복무](/ko/posts/seventeen-mingyu-military-service/)
 
 ## 입문곡
 
@@ -56,7 +56,7 @@ sources:
 
 ## 2026년 세븐틴: 군 복무
 
-멤버들이 차례로 입대하고 있어요. **정한**이 2026년 6월 처음으로 전역했고, **호시**는 2026년 11월 말 전역했어요. 플레디스 발표 기준 전체 표는 [지금 군 복무 중인 아이돌](/posts/kpop-idols-military-service-now/)에서 보세요.
+멤버들이 차례로 입대하고 있어요. **정한**이 2026년 6월 처음으로 전역했고, **호시**는 2026년 11월 말 전역했어요. 플레디스 발표 기준 전체 표는 [지금 군 복무 중인 아이돌](/ko/posts/kpop-idols-military-service-now/)에서 보세요.
 
 ## 팬들이 쓰는 말
 
@@ -66,6 +66,6 @@ sources:
 | 캐럿 사랑해 | 캐럿 사랑해 |
 | 아주 NICE! | 「아주 NICE」 떼창 |
 
-👉 더 보기: [K-pop 팬덤명 모음](/posts/kpop-fandom-names-list/) · [콘서트 매너와 응원법](/posts/kpop-concert-etiquette-fanchant/)
+👉 더 보기: [K-pop 팬덤명 모음](/ko/posts/kpop-fandom-names-list/) · [콘서트 매너와 응원법](/ko/posts/kpop-concert-etiquette-fanchant/)
 
 *공식 발표와 주요 언론 기준 (출처 참고). 일정은 플레디스·위버스 공지를 확인하세요.*

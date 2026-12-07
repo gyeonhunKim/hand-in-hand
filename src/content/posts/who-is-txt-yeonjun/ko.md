@@ -42,7 +42,7 @@ sources:
 2. **「Blue Hour」** (2020), **「0X1=LOVESONG」** (2021)
 3. **「Sugar Rush Ride」** (2023), **「Deja Vu」**·**「Over The Moon」** (2024)
 
-전체 멤버: [투바투는 누구](/posts/who-are-txt/)
+전체 멤버: [투바투는 누구](/ko/posts/who-are-txt/)
 
 ## 생일: 9월 13일
 
@@ -52,6 +52,6 @@ sources:
 | 모아 사랑해 | 모아 사랑해 |
 | 연준 파이팅! | 연준 힘내 |
 
-더 보기: [K-pop 세대 정리](/posts/kpop-generations-explained/)
+더 보기: [K-pop 세대 정리](/ko/posts/kpop-generations-explained/)
 
 *공식 발표와 주요 언론 기준 (출처 참고).*

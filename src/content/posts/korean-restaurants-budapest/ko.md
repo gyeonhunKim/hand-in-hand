@@ -31,7 +31,7 @@ sources:
 - **주소:** Liliom utca 39, 1092 Budapest (9구, 식당 정보 사이트 기준)
 - 사이트마다 영업시간이 다르게 나와서 가기 전에 꼭 확인하세요
 
-**이럴 때:** 3명 이상 모임, 외국인 친구에게 한국식 고깃집 보여주고 싶을 때. [한국 BBQ 가이드](/posts/korean-bbq-guide/)도 참고.
+**이럴 때:** 3명 이상 모임, 외국인 친구에게 한국식 고깃집 보여주고 싶을 때. [한국 BBQ 가이드](/ko/posts/korean-bbq-guide/)도 참고.
 
 ## 3위. 류식당 (The Ryu)
 
@@ -54,4 +54,4 @@ sources:
 <strong>꿀팁:</strong> 영업시간, 가격, 메뉴는 바뀔 수 있어요. 특히 월요일·공휴일엔 구글 지도나 전화로 확인하고 가세요.
 </div>
 
-**부다페스트 더 보기:** [부다페스트 온천](/posts/budapest-thermal-baths-guide/) · [부다페스트 크리스마스 마켓](/posts/budapest-christmas-market-guide/) · [부다페스트 근교 여행](/posts/day-trips-from-budapest/) · [한국 음식 vs 유럽 펍 음식](/posts/korean-food-vs-european-pub-food/)
+**부다페스트 더 보기:** [부다페스트 온천](/ko/posts/budapest-thermal-baths-guide/) · [부다페스트 크리스마스 마켓](/ko/posts/budapest-christmas-market-guide/) · [부다페스트 근교 여행](/ko/posts/day-trips-from-budapest/) · [한국 음식 vs 유럽 펍 음식](/ko/posts/korean-food-vs-european-pub-food/)
