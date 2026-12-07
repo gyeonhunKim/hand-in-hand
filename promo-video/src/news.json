@@ -1,0 +1,95 @@
+{
+  "news-kpop-w50": {
+    "date": "DEC 2026 · WEEK 50",
+    "hook": "K-pop news you [missed] this week",
+    "items": [
+      {
+        "who": "ENHYPEN",
+        "t": "1st music show win for [\"I Want You\"] on Music Bank",
+        "src": "Soompi"
+      },
+      {
+        "who": "MBC Music Festival",
+        "t": "aespa's [Karina], SHINee's [Minho] & TWS's [Dohoon] will host",
+        "src": "Soompi"
+      },
+      {
+        "who": "BLACKPINK's Lisa",
+        "t": "Just dropped a [Christmas single]",
+        "src": "Yonhap"
+      },
+      {
+        "who": "Girls' Generation-TTS",
+        "t": "\"Twinkle\" MV hits [100 million] views",
+        "src": "Soompi"
+      },
+      {
+        "who": "Billboard World Albums",
+        "t": "BTS, Stray Kids, TXT, ATEEZ, ENHYPEN & more take the [top spots]",
+        "src": "Soompi"
+      }
+    ],
+    "end": "K-pop news [updated every day]",
+    "mascot": "mina",
+    "seed": 5
+  },
+  "news-bts-dec": {
+    "date": "BTS · DECEMBER 2026",
+    "hook": "BTS news [right now]",
+    "items": [
+      {
+        "who": "Billboard year-end 2026",
+        "t": "BTS are [no.1] on the Top Duo/Group chart",
+        "src": "The Korea Times"
+      },
+      {
+        "who": "Spotify Wrapped 2026",
+        "t": "BTS: the [5th] most-streamed artist in the world",
+        "src": "Yonhap"
+      },
+      {
+        "who": "Apple Music Top Songs 2026",
+        "t": "BTS's [\"SWIM\"] made the list, next to \"Golden\"",
+        "src": "The Korea Times"
+      },
+      {
+        "who": "Billboard World Albums",
+        "t": "BTS among 10 K-pop acts at the [top of the chart]",
+        "src": "Soompi"
+      }
+    ],
+    "end": "Every BTS update, [every day]",
+    "mascot": "jun",
+    "seed": 6
+  },
+  "news-coming-w50": {
+    "date": "COMING UP · 8–18 DEC",
+    "hook": "K-pop this week: [what's coming]",
+    "items": [
+      {
+        "who": "9 December",
+        "t": "[NMIXX] make their Japanese debut",
+        "src": "Korea JoongAng Daily"
+      },
+      {
+        "who": "9 December",
+        "t": "Birthdays: SHINee's [Minho], ENHYPEN's [Ni-ki], ITZY's [Yuna]",
+        "src": "official profiles"
+      },
+      {
+        "who": "18 December · Seoul",
+        "t": "[DAY6] special concert \"The Present\" on a 360° stage",
+        "src": "Sports Kyunghyang"
+      },
+      {
+        "who": "18 January 2027",
+        "t": "[ZEROBASEONE] new album, world tour from Seoul in Feb",
+        "src": "Sports Kyunghyang"
+      }
+    ],
+    "end": "Your K-pop calendar, [updated daily]",
+    "mascot": "sora",
+    "seed": 7,
+    "cta": "kchingu.net/kpop-korea-now"
+  }
+}
