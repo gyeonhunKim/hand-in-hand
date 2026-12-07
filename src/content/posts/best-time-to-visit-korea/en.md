@@ -44,7 +44,7 @@ The short answer: **April** or **mid-October to early November**. Clear skies, c
 
 Temperatures are rough averages for Seoul; Busan and Jeju are milder in winter.
 
-**Month-by-month guides:** [January](/posts/korea-in-january-guide/) · [February](/posts/korea-in-february-guide/) · [March](/posts/korea-in-march-guide/) · [April](/posts/korea-in-april-guide/) (more months coming)
+**Month-by-month guides:** [January](/posts/korea-in-january-guide/) · [February](/posts/korea-in-february-guide/) · [March](/posts/korea-in-march-guide/) · [April](/posts/korea-in-april-guide/) · [May](/posts/korea-in-may-guide/) (more months coming)
 
 <img class="illus wide" src="/photos/kto-naejangsan.webp" alt="Naejangsan in autumn" width="940" height="627" loading="lazy" />
 

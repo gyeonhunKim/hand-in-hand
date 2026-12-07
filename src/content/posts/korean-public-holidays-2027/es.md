@@ -13,9 +13,11 @@ pubDate: 2026-12-01T04:41:00Z
 | Año Nuevo | 신정 | 1 de ene | viajes para ver el amanecer |
 | Año Nuevo Lunar | 설날 | 7 de feb (festivo del 6 al 9 de feb, incluido el día sustitutivo) | familia, 떡국, reverencias a los mayores |
 | Día del Movimiento de Independencia | 삼일절 | 1 de mar | día nacional de conmemoración |
+| Día del Trabajo | 노동절 | 1 de may (sáb) | festivo para todos desde 2026 |
 | Día del Niño | 어린이날 | 5 de may | parques y parques de atracciones llenos |
 | Cumpleaños de Buda | 부처님오신날 | 13 de may | festivales de linternas |
 | Día de los Caídos | 현충일 | 6 de jun | homenaje a los caídos |
+| Día de la Constitución | 제헌절 | 17 de jul (sáb) | de nuevo festivo desde 2026 |
 | Día de la Liberación | 광복절 | 15 de ago | fiesta nacional |
 | Chuseok | 추석 | 15 de sep (con días alrededor) | familia, 송편, viaje de vuelta a casa |
 | Día de la Fundación Nacional | 개천절 | 3 de oct | fiesta nacional |

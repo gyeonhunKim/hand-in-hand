@@ -13,9 +13,11 @@ Berencana liburan ke Korea? Hari libur itu penting: saat **Seollal** dan **Chuse
 | Tahun Baru | 신정 | 1 Jan | perjalanan melihat matahari terbit |
 | Tahun Baru Imlek | 설날 | 7 Feb (libur 6–9 Feb, termasuk hari pengganti) | keluarga, 떡국, memberi hormat kepada orang yang lebih tua |
 | Hari Gerakan Kemerdekaan | 삼일절 | 1 Mar | hari peringatan nasional |
+| Hari Buruh | 노동절 | 1 Mei (Sab) | libur nasional untuk semua sejak 2026 |
 | Hari Anak | 어린이날 | 5 Mei | taman dan taman hiburan ramai |
 | Hari Lahir Buddha | 부처님오신날 | 13 Mei | festival lampion |
 | Hari Peringatan | 현충일 | 6 Jun | mengenang para pahlawan |
+| Hari Konstitusi | 제헌절 | 17 Jul (Sab) | kembali jadi libur sejak 2026 |
 | Hari Pembebasan | 광복절 | 15 Agu | hari libur nasional |
 | Chuseok | 추석 | 15 Sep (dengan hari-hari di sekitarnya) | keluarga, 송편, pulang kampung |
 | Hari Pendirian Bangsa | 개천절 | 3 Okt | hari libur nasional |

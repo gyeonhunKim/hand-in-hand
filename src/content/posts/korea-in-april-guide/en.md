@@ -82,6 +82,6 @@ Spring is a busy season for comebacks and concerts, and outdoor university and c
 
 ## Is April a good time to visit?
 
-Yes, it's one of the best months: mild, mostly dry and full of flowers. The downside is that it's **peak season**: hotels near the blossom spots fill up and prices go up, so **book early**, especially for the first two weekends. If you want blossoms in Seoul, aim for the **first week of April** and follow the official forecast that comes out in late winter. [Where to stay in Seoul](/posts/where-to-stay-in-seoul/) · [Korea in March](/posts/korea-in-march-guide/) · [Best time to visit Korea](/posts/best-time-to-visit-korea/)
+Yes, it's one of the best months: mild, mostly dry and full of flowers. The downside is that it's **peak season**: hotels near the blossom spots fill up and prices go up, so **book early**, especially for the first two weekends. If you want blossoms in Seoul, aim for the **first week of April** and follow the official forecast that comes out in late winter. [Where to stay in Seoul](/posts/where-to-stay-in-seoul/) · [Korea in March](/posts/korea-in-march-guide/) · [Korea in May](/posts/korea-in-may-guide/) · [Best time to visit Korea](/posts/best-time-to-visit-korea/)
 
 *Festival dates and bloom dates change every year, so check the official sites before you go.*

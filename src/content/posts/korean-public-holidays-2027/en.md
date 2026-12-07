@@ -5,6 +5,8 @@ category: learn
 sticker: flag
 thumb: "공휴일 · 명절"
 pubDate: 2026-12-01T04:41:00Z
+sources:
+  - { title: "Weekly Kyunghyang: Labour Day (1 May) and Constitution Day (17 July) become public holidays from 2026", url: "https://weekly.khan.co.kr/article/202604281408001" }
 ---
 Planning a trip to Korea? Holidays matter: on **Seollal** and **Chuseok** the whole country travels home. 🗓️ (Dates below are for 2027; lunar holidays move every year and substitute holidays can be added, so always check an official calendar.)
 
@@ -13,9 +15,11 @@ Planning a trip to Korea? Holidays matter: on **Seollal** and **Chuseok** the wh
 | New Year's Day | 신정 | Jan 1 | sunrise trips |
 | Lunar New Year | 설날 | Feb 7 (holiday Feb 6–9, incl. substitute day) | family, 떡국, bowing to elders |
 | Independence Movement Day | 삼일절 | Mar 1 | national memorial day |
+| Labour Day | 노동절 | May 1 (Sat) | public holiday for everyone since 2026 |
 | Children's Day | 어린이날 | May 5 | busy parks and amusement parks |
 | Buddha's Birthday | 부처님오신날 | May 13 | lantern festivals |
 | Memorial Day | 현충일 | Jun 6 | remembrance |
+| Constitution Day | 제헌절 | Jul 17 (Sat) | a public holiday again since 2026 |
 | Liberation Day | 광복절 | Aug 15 | national holiday |
 | Chuseok | 추석 | Sep 15 (with days around it) | family, 송편, travel home |
 | National Foundation Day | 개천절 | Oct 3 | national holiday |

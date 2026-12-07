@@ -13,9 +13,11 @@ Du planst eine Reise nach Korea? Dann sind die Feiertage wichtig: An **Seollal**
 | Neujahrstag | 신정 | 1. Jan | Fahrten zum Sonnenaufgang |
 | Mondneujahr | 설날 | 7. Feb (Feiertage 6.–9. Feb, inkl. Ersatztag) | Familie, 떡국, Verbeugung vor den Älteren |
 | Tag der Unabhängigkeitsbewegung | 삼일절 | 1. Mär | nationaler Gedenktag |
+| Tag der Arbeit | 노동절 | 1. Mai (Sa) | seit 2026 gesetzlicher Feiertag für alle |
 | Kindertag | 어린이날 | 5. Mai | volle Parks und Vergnügungsparks |
 | Buddhas Geburtstag | 부처님오신날 | 13. Mai | Laternenfeste |
 | Gedenktag | 현충일 | 6. Jun | Gedenken |
+| Verfassungstag | 제헌절 | 17. Jul (Sa) | seit 2026 wieder Feiertag |
 | Befreiungstag | 광복절 | 15. Aug | nationaler Feiertag |
 | Chuseok | 추석 | 15. Sep (mit den Tagen drumherum) | Familie, 송편, Reise nach Hause |
 | Nationaler Gründungstag | 개천절 | 3. Okt | nationaler Feiertag |

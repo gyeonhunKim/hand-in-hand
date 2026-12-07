@@ -13,9 +13,11 @@ Koreai utazást tervezel? Az ünnepnapok fontosak: **Szollal** (Seollal) és **C
 | Újév napja | 신정 | jan. 1. | napfelkelte-túrák |
 | Holdújév | 설날 | febr. 7. (ünnepnapok: febr. 6–9., a pótnappal együtt) | család, 떡국, főhajtás az idősebbek előtt |
 | Függetlenségi Mozgalom napja | 삼일절 | márc. 1. | nemzeti emléknap |
+| A munka ünnepe | 노동절 | máj. 1. (szo) | 2026 óta mindenkinek munkaszüneti nap |
 | Gyermeknap | 어린이날 | máj. 5. | zsúfolt parkok és vidámparkok |
 | Buddha születésnapja | 부처님오신날 | máj. 13. | lámpásfesztiválok |
 | Emléknap | 현충일 | jún. 6. | megemlékezés |
+| Az alkotmány napja | 제헌절 | júl. 17. (szo) | 2026 óta újra ünnepnap |
 | Felszabadulás napja | 광복절 | aug. 15. | nemzeti ünnep |
 | Csuszok | 추석 | szept. 15. (a környező napokkal együtt) | család, 송편, hazautazás |
 | Az államalapítás napja | 개천절 | okt. 3. | nemzeti ünnep |
