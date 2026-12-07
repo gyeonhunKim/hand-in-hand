@@ -47,6 +47,8 @@ sources:
 
 플레디스는 팬들에게 입대식이나 복무지에 **찾아오지 말아 달라**고 부탁했어요. 복무 중인 멤버는 그룹 활동에 참여하지 않지만, 미리 찍어 둔 콘텐츠는 계속 나와요. 기다리는 동안 호시가 궁금하다면 [세븐틴 호시는 누구?](/ko/posts/who-is-seventeen-hoshi/)
 
+<figure class="photo"><img src="/photos/cc-grp-seventeen.webp" alt="세븐틴" loading="lazy" /><figcaption>세븐틴, 2025. 사진: Seventeen / <a href="https://commons.wikimedia.org/wiki/File:Seventeen_Carat_Land_24.jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>
+
 ## NCT: 두 멤버가 복무 중
 
 | 멤버 | 입대 | 복귀 예상 |
@@ -58,15 +60,19 @@ sources:
 
 SM엔터테인먼트가 두 사람의 2025년 12월 입대를 같은 날 발표했고, 둘은 함께 훈련소에 들어갔어요.
 
-<figure class="photo"><img src="/photos/art-confetti-stage.webp" alt="무대 위 꽃가루" loading="lazy" /><figcaption>무대 위 꽃가루. 일러스트: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/cc-grp-nct-127.webp" alt="무대 위 NCT 127 유타" loading="lazy" /><figcaption>무대 위 NCT 127 유타, 2025. 사진: SammyJewel / <a href="https://commons.wikimedia.org/wiki/File:Yuta_Nakamoto_NCT_127_Chain_2025.png" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>
 
 ## 스트레이 키즈: 2027년 첫 입대
 
 JYP엔터테인먼트는 **2026년 11월 5일**, **리노**가 **2027년 1분기**에 병역 의무를 시작한다고 발표했어요. 스트레이 키즈 첫 입대 멤버예요. 정확한 날짜와 복무 형태는 아직 발표되지 않았고, 입대일 이후 투어 공연에는 참여하지 않아요. 스테이라면 [필릭스는 누구?](/ko/posts/who-is-stray-kids-felix/)도 읽어 보세요.
 
+<figure class="photo"><img src="/photos/cc-grp-stray-kids.webp" alt="스트레이 키즈" loading="lazy" /><figcaption>스트레이 키즈, 2026. 사진: 티비텐 TV10 / <a href="https://commons.wikimedia.org/wiki/File:Stray_Kids_in_2026.png" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/" rel="nofollow">CC BY 4.0</a></figcaption></figure>
+
 ## 방탄소년단: 전원 복귀
 
 방탄소년단 일곱 명은 **2025년 6월**까지 모두 복무를 마쳤어요. 멤버별 날짜는 [BTS와 군 복무 정리](/ko/posts/bts-military-service-explained/)에 있어요.
+
+<figure class="photo"><img src="/photos/cc-v-2025-discharge.webp" alt="전역식 날의 RM과 뷔" loading="lazy" /><figcaption>2025년 6월 10일 전역 날의 RM과 뷔. 사진: K-POPIT 케이팝잇 TV10 / <a href="https://commons.wikimedia.org/wiki/File:BTS_RM_and_V_military_discharge,_10_June_2025_03.png" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>
 
 ## 팬들이 기다리는 법 (다정하게)
 

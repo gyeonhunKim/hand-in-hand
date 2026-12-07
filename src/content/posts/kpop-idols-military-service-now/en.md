@@ -47,6 +47,8 @@ SEVENTEEN have the most members away at once. In order of enlistment:
 
 Pledis asked fans **not to go** to enlistment ceremonies or service sites. Members who are serving don't take part in group activities, but pre-recorded content keeps coming. Want to know Hoshi better while you wait? Read [who is SEVENTEEN's Hoshi](/posts/who-is-seventeen-hoshi/).
 
+<figure class="photo"><img src="/photos/cc-grp-seventeen.webp" alt="SEVENTEEN" loading="lazy" /><figcaption>SEVENTEEN, 2025. Photo: Seventeen / <a href="https://commons.wikimedia.org/wiki/File:Seventeen_Carat_Land_24.jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>
+
 ## NCT: two members serving
 
 | Member | Started | Expected back |
@@ -58,15 +60,19 @@ Pledis asked fans **not to go** to enlistment ceremonies or service sites. Membe
 
 SM Entertainment announced both December 2025 enlistments on the same day, and the two went to basic training together.
 
-<figure class="photo"><img src="/photos/art-confetti-stage.webp" alt="Confetti on stage" loading="lazy" /><figcaption>Confetti on stage. Illustration: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/cc-grp-nct-127.webp" alt="Yuta of NCT 127 on stage" loading="lazy" /><figcaption>Yuta of NCT 127 on stage, 2025. Photo: SammyJewel / <a href="https://commons.wikimedia.org/wiki/File:Yuta_Nakamoto_NCT_127_Chain_2025.png" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>
 
 ## Stray Kids: the first member goes in 2027
 
 JYP Entertainment announced on **5 November 2026** that **Lee Know** will start his mandatory service in the **first quarter of 2027**. He is the first Stray Kids member to enlist. The exact date and type of service haven't been announced yet, and he won't be on tour stops after his enlistment date. Stray Kids fans: here's [who Felix is](/posts/who-is-stray-kids-felix/), from a Korean.
 
+<figure class="photo"><img src="/photos/cc-grp-stray-kids.webp" alt="Stray Kids" loading="lazy" /><figcaption>Stray Kids, 2026. Photo: 티비텐 TV10 / <a href="https://commons.wikimedia.org/wiki/File:Stray_Kids_in_2026.png" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/" rel="nofollow">CC BY 4.0</a></figcaption></figure>
+
 ## BTS: everyone is back
 
 All seven BTS members finished their service by **June 2025**. The whole story (with dates for each member) is in [BTS and military service explained](/posts/bts-military-service-explained/).
+
+<figure class="photo"><img src="/photos/cc-v-2025-discharge.webp" alt="RM and V on discharge day" loading="lazy" /><figcaption>RM and V on their discharge day, 10 June 2025. Photo: K-POPIT 케이팝잇 TV10 / <a href="https://commons.wikimedia.org/wiki/File:BTS_RM_and_V_military_discharge,_10_June_2025_03.png" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>
 
 ## How fans wait (the kind way)
 
