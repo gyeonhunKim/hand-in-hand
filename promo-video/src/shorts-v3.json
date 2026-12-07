@@ -483,5 +483,153 @@
    "cta": "Vote · link in bio",
    "mascot": "minho"
   }
+ ],
+ "w51-bts-korean-titles": [
+  {
+   "theme": "night",
+   "emoji": "💜🇰🇷",
+   "t": "BTS song titles [in Korean], word by word"
+  },
+  {
+   "n": 1,
+   "big": "봄날",
+   "sub": "bomnal · Spring Day",
+   "t": "봄 [spring] + 날 [day] = better days ahead"
+  },
+  {
+   "n": 2,
+   "big": "피 땀 눈물",
+   "sub": "pi ttam nunmul",
+   "t": "[Blood] · [sweat] · [tears]"
+  },
+  {
+   "n": 3,
+   "big": "소우주",
+   "sub": "sowuju · Mikrokosmos",
+   "t": "소 [small] + 우주 [universe]"
+  },
+  {
+   "n": 4,
+   "big": "방탄소년단",
+   "sub": "bangtan sonyeondan",
+   "t": "[Bulletproof] boy scouts = BTS"
+  },
+  {
+   "emoji": "🎧",
+   "t": "All [12 titles] + how to say them",
+   "cta": "Learn Korean with BTS · link in bio",
+   "mascot": "mina"
+  }
+ ],
+ "w51-bts-places": [
+  {
+   "theme": "night",
+   "img": "kto-gyeongbokgung",
+   "credit": "Photo: Korea Tourism Organization / 김창수 (KOGL Type 1)",
+   "t": "ARMY: [4 BTS places] to visit in Korea"
+  },
+  {
+   "n": 1,
+   "big": "HYBE",
+   "sub": "Yongsan, Seoul · outside only",
+   "t": "The [HYBE building] in Yongsan"
+  },
+  {
+   "n": 2,
+   "img": "kto-gyeongbokgung",
+   "credit": "Photo: Korea Tourism Organization / 김창수 (KOGL Type 1)",
+   "t": "[Gwanghwamun]: the 2026 comeback stage"
+  },
+  {
+   "n": 3,
+   "emoji": "🚏🌊",
+   "t": "The [\"You Never Walk Alone\"] bus stop, Gangneung"
+  },
+  {
+   "n": 4,
+   "img": "kto-haeundae-capsule",
+   "credit": "Photo: Korea Tourism Organization / 송현우 (KOGL Type 1)",
+   "t": "[Busan]: Jimin & Jung Kook's hometown"
+  },
+  {
+   "emoji": "📍",
+   "t": "Stations, routes + [ARMY etiquette]",
+   "cta": "BTS trip guide · link in bio",
+   "mascot": "mina"
+  }
+ ],
+ "w51-bts-arirang-korea": [
+  {
+   "theme": "pink",
+   "img": "art-ai-concert-crowd",
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "t": "Will BTS do a [Seoul encore]? 💜"
+  },
+  {
+   "n": 1,
+   "big": "3.21",
+   "sub": "Gwanghwamun Square · free show",
+   "t": "[Gwanghwamun]: 22,000 free places"
+  },
+  {
+   "n": 2,
+   "big": "132,000",
+   "sub": "Goyang Stadium · April 2026",
+   "t": "[Goyang]: world tour opening, sold out"
+  },
+  {
+   "n": 3,
+   "big": "6.13",
+   "sub": "Busan Asiad · debut anniversary",
+   "t": "[Busan]: night 2 = BTS's birthday"
+  },
+  {
+   "n": 4,
+   "emoji": "🤔",
+   "t": "Seoul encore? [Not announced yet]"
+  },
+  {
+   "emoji": "🎫",
+   "t": "How tickets worked + [what to do if it's announced]",
+   "cta": "ARIRANG tour guide · link in bio",
+   "mascot": "mina"
+  }
+ ],
+ "w52-bts-v-birthday": [
+  {
+   "theme": "night",
+   "emoji": "🎂💜",
+   "t": "V's birthday is [30 December]: 4 facts"
+  },
+  {
+   "n": 1,
+   "emoji": "🤫",
+   "t": "He was BTS's [hidden member] before debut"
+  },
+  {
+   "n": 2,
+   "big": "보라해",
+   "sub": "borahae · I purple you",
+   "t": "He coined [\"borahae\"] in 2016"
+  },
+  {
+   "n": 3,
+   "emoji": "🐻❄️",
+   "t": "[\"Winter Bear\"]: self-written, free on SoundCloud"
+  },
+  {
+   "n": 4,
+   "emoji": "🎄",
+   "t": "[\"Christmas Tree\"] made the Billboard Hot 100"
+  },
+  {
+   "emoji": "💜",
+   "t": "Profile, songs + [where to start]",
+   "cta": "Who is V? · link in bio",
+   "mascot": "mina"
+  }
  ]
 }
