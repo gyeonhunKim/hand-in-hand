@@ -73,6 +73,6 @@ March is a busy comeback month after the quiet Seollal season, and concerts for 
 
 ## Is March a good time to visit?
 
-Yes, especially **late March**: flowers in the south, mild days, and hotel prices lower than in April's peak. Early March can still feel like winter in Seoul. If cherry blossoms in Seoul are your main goal, aim for the **last days of March to the first week of April**, and watch the official forecast that comes out in February–March. [Korea in February](/posts/korea-in-february-guide/) · [Best time to visit Korea](/posts/best-time-to-visit-korea/)
+Yes, especially **late March**: flowers in the south, mild days, and hotel prices lower than in April's peak. Early March can still feel like winter in Seoul. If cherry blossoms in Seoul are your main goal, aim for the **last days of March to the first week of April**, and watch the official forecast that comes out in February–March. [Korea in February](/posts/korea-in-february-guide/) · [Korea in April](/posts/korea-in-april-guide/) · [Best time to visit Korea](/posts/best-time-to-visit-korea/)
 
 *Festival dates and bloom dates change every year, so check the official sites before you go.*
