@@ -1,6 +1,7 @@
 {
  "_note": "Reader-facing site updates (newest first). Shown in the footer (latest one) and on /updates/. en + ko required; other languages optional (fall back to en). link = path without language prefix.",
  "items": [
+  {"date": "2026-12-07", "link": "posts/who-are-nct/", "en": "New: Who are NCT? NCT 127, NCT DREAM, WayV and NCT WISH explained, with the 2026 line-ups, birthdays and songs to start with", "ko": "새 글: NCT 한 번에 정리. NCT 127·NCT DREAM·WayV·NCT WISH, 2026년 멤버, 생일, 입문 노래"},
   {"date": "2026-12-07", "link": "posts/who-is-twice-sana/", "en": "New K-pop profiles: TWICE's Sana (birthday 29 December, MISAMO, first film role) and Tzuyu (solo debut abouTZU)", "ko": "새 K-팝 프로필: 트와이스 사나(12월 29일 생일, 미사모, 첫 영화)와 쯔위(솔로 데뷔 abouTZU)"},
   {"date": "2026-12-07", "link": "posts/korea-in-june-guide/", "en": "New: Korea in June 2027 (early summer, rainy season, Gangneung Danoje, Jeju hydrangeas, beaches)", "ko": "새 글: 2027년 6월 한국 여행(초여름, 장마, 강릉단오제, 제주 수국, 해변)"},
   {"date": "2026-12-07", "link": "posts/ski-resorts-near-seoul/", "en": "Updated: Skiing near Seoul 2026–27, now 9 resorts with this season's opening dates, KTX and shuttle-bus tips and ski-resort Korean", "ko": "업데이트: 2026–27 서울 근교 스키장, 9곳으로 늘리고 이번 시즌 개장일, KTX·셔틀 정보, 스키장 한국어 추가"},

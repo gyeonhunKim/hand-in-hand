@@ -58,7 +58,7 @@ sources:
 | **도영** | 2025년 12월 8일 (육군 현역) | 2027년 6월쯤 |
 | **정우** | 2025년 12월 8일 (육군 군악대) | 2027년 6월쯤 |
 
-SM엔터테인먼트가 두 사람의 2025년 12월 입대를 같은 날 발표했고, 둘은 함께 훈련소에 들어갔어요.
+SM엔터테인먼트가 두 사람의 2025년 12월 입대를 같은 날 발표했고, 둘은 함께 훈련소에 들어갔어요. NCT가 처음이라면 [NCT 한 번에 정리](/ko/posts/who-are-nct/)부터.
 
 <figure class="photo"><img src="/photos/cc-grp-nct-127.webp" alt="무대 위 NCT 127 유타" loading="lazy" /><figcaption>무대 위 NCT 127 유타, 2025. 사진: SammyJewel / <a href="https://commons.wikimedia.org/wiki/File:Yuta_Nakamoto_NCT_127_Chain_2025.png" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>
 

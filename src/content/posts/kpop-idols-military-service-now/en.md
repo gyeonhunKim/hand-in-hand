@@ -58,7 +58,7 @@ Pledis asked fans **not to go** to enlistment ceremonies or service sites. Membe
 | **Doyoung** | 8 Dec 2025 (Army, active duty) | around June 2027 |
 | **Jungwoo** | 8 Dec 2025 (Army band) | around June 2027 |
 
-SM Entertainment announced both December 2025 enlistments on the same day, and the two went to basic training together.
+SM Entertainment announced both December 2025 enlistments on the same day, and the two went to basic training together. New to NCT? Start with [who are NCT](/posts/who-are-nct/).
 
 <figure class="photo"><img src="/photos/cc-grp-nct-127.webp" alt="Yuta of NCT 127 on stage" loading="lazy" /><figcaption>Yuta of NCT 127 on stage, 2025. Photo: SammyJewel / <a href="https://commons.wikimedia.org/wiki/File:Yuta_Nakamoto_NCT_127_Chain_2025.png" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>
 
