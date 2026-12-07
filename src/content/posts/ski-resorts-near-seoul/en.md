@@ -115,4 +115,6 @@ What I tell my friends:
 
 👉 More cold-weather ideas: [Korea winter travel guide](/posts/korea-winter-travel-guide/) · [Korea in January](/posts/korea-in-january-guide/) · [Korea in February](/posts/korea-in-february-guide/)
 
-*Opening dates, shuttle schedules and prices change every season, so check the official sites before you go.*
+*Opening dates, shuttle schedules and prices change every season, so check the official sites before you go.*👉 Not a skier? [Where to see snow near Seoul: 7 day trips](/posts/snow-day-trips-from-seoul/)
+
+

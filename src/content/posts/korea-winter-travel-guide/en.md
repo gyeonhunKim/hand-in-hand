@@ -39,6 +39,8 @@ The air is very dry, and the sky is usually clear and blue. Snow in Seoul comes 
 
 Festival dates change with the weather (the ice has to be thick enough), so check before you go.
 
+👉 [Where to see snow near Seoul: 7 day trips](/posts/snow-day-trips-from-seoul/)
+
 ### Jeju in winter
 Milder weather, **tangerine (귤) picking** on farms in December and January, red **camellia** flowers, and the snowy top of Hallasan. A great escape from the Seoul cold. 👉 [Jeju travel guide](/posts/jeju-travel-guide/)
 

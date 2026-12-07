@@ -115,4 +115,6 @@ sources:
 
 👉 겨울 여행 더 보기: [한국 겨울 여행 가이드](/ko/posts/korea-winter-travel-guide/) · [1월 한국 여행](/ko/posts/korea-in-january-guide/) · [2월 한국 여행](/ko/posts/korea-in-february-guide/)
 
-*개장일, 셔틀 시간표, 가격은 시즌마다 바뀌니 가기 전에 공식 사이트를 확인하세요.*
+*개장일, 셔틀 시간표, 가격은 시즌마다 바뀌니 가기 전에 공식 사이트를 확인하세요.*👉 스키 말고 눈 구경만? [서울 근교 눈 구경 여행 7곳](/ko/posts/snow-day-trips-from-seoul/)
+
+
