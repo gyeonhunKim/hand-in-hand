@@ -4,6 +4,7 @@ description: "방탄소년단 뷔 입문 가이드: 프로필, 생일(12월 30�
 category: idols
 sticker: cat/party
 image: /photos/cc-star-v.webp
+updatedDate: 2026-12-07T16:35:00Z
 pubDate: 2026-12-05T13:15:00Z
 words: ["saranghae", "choeae", "maknae"]
 sources:
@@ -64,6 +65,11 @@ sources:
 - **「화랑」** (KBS, 2016): 첫 드라마, 신라 청춘 사극
 - **「인 더 숲 BTS ver.」**: 강원도 시골에서 쉬는 BTS. 그 지역 여행: [BTS 인 더 숲 여행 가이드](/ko/posts/bts-in-the-soop-gangwon-trip/)
 - **「서진이네」** (tvN, 2023): 식당 인턴으로 열심히 일하는 모습이 화제였어요.
+
+
+<div class="yt" data-img="/photos/cc-star-v.webp" data-id="HYzyRHAHJl8" data-artist="V" data-song="Love Me Again · 공식 뮤비" data-hue="200"></div>
+
+👉 멤버 7명의 예능과 뮤비를 한 페이지에: [BTS 특별전: 멤버·예능 총정리](/ko/posts/bts-variety-shows-members-guide/)
 
 ## 군 복무
 

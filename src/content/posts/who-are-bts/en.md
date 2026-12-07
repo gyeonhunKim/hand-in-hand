@@ -83,4 +83,4 @@ One vote per group per day: [vote for BTS](/vote/#bts).
 
 *Facts follow official announcements and major outlets; check BTS's official channels for the latest.*
 
-More BTS: [The BTS Meal throwback](/posts/bts-meal-mcdonalds-throwback/) · [BTS and military service explained](/posts/bts-military-service-explained/)
+More BTS: [BTS special: all 7 members, MVs & variety shows](/posts/bts-variety-shows-members-guide/) · [The BTS Meal throwback](/posts/bts-meal-mcdonalds-throwback/) · [BTS and military service explained](/posts/bts-military-service-explained/)

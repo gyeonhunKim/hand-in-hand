@@ -4,6 +4,7 @@ description: "BTS's leader RM (Kim Nam-joon) explained by a Korean: profile, bir
 category: idols
 sticker: cat/party
 image: /photos/cc-bts-rm-2015.webp
+updatedDate: 2026-12-07T16:35:00Z
 pubDate: 2026-12-06T12:40:00Z
 words: ["choeae", "saranghae"]
 sources:
@@ -54,6 +55,14 @@ sources:
 RM is known for visiting museums on his days off. His show ***Between You and Me*** at SFMOMA in San Francisco mixes Korean modern art from his own collection with the museum's. **3 October 2026 to 7 February 2027**, timed tickets required; check SFMOMA's site before you go.
 
 In Korea, you can follow his taste at the **National Museum of Modern and Contemporary Art (MMCA)** in Seoul and the **Leeum Museum**. More BTS spots: [BTS places in Korea](/posts/bts-places-in-korea-army-guide/).
+
+## On screen
+
+- **Run BTS!** and **Run BTS! 2.0** (2026): BTS's own variety show.
+- ***Problematic Men*** (tvN, 2015): the quiz show that made him known as a "genius" idol.
+- ***RM: Right People, Wrong Place*** (2024): documentary film about making his album *Right Place, Wrong Person*.
+
+👉 All seven members' shows and MVs in one page: [BTS special: variety shows & members guide](/posts/bts-variety-shows-members-guide/)
 
 ## FAQ
 

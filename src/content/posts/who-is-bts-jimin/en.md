@@ -4,6 +4,7 @@ description: "BTS's Jimin (지민, Park Ji-min) explained by a Korean: profile, 
 category: idols
 sticker: cat/party
 image: /photos/cc-star-jimin.webp
+updatedDate: 2026-12-07T16:35:00Z
 pubDate: 2026-12-05T14:30:00Z
 words: ["saranghae", "choeae", "hwaiting"]
 sources:
@@ -65,6 +66,11 @@ He was also among the winners at the **2026 iHeartRadio Music Awards** (Soompi).
 
 - **Run BTS!** and **In the SOOP BTS ver.**: the BTS variety shows where you see his playful side. Want to visit the area? [BTS In the SOOP trip guide](/posts/bts-in-the-soop-gangwon-trip/)
 - **Are You Sure?!** (Disney+): a travel show with Jung Kook. Season 1 (2024) went to New York, Jeju and Sapporo; season 2 (December 2025) followed a 12-day trip from Switzerland to Vietnam (Rolling Stone, Soompi).
+
+
+<div class="yt" data-img="/photos/cc-star-jimin.webp" data-id="nOI67IDlNMQ" data-artist="Jimin" data-song="Like Crazy · Official MV" data-hue="280"></div>
+
+👉 All seven members' shows and MVs in one page: [BTS special: variety shows & members guide](/posts/bts-variety-shows-members-guide/)
 
 ## Military service
 

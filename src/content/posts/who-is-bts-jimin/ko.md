@@ -4,6 +4,7 @@ description: "방탄소년단 지민 입문 가이드: 프로필, 생일(10월 1
 category: idols
 sticker: cat/party
 image: /photos/cc-star-jimin.webp
+updatedDate: 2026-12-07T16:35:00Z
 pubDate: 2026-12-05T14:30:00Z
 words: ["saranghae", "choeae", "hwaiting"]
 sources:
@@ -65,6 +66,11 @@ sources:
 
 - **달려라 방탄**, **인 더 숲 BTS ver.**: 장난기 많은 모습을 볼 수 있는 BTS 예능. 촬영지에 가 보고 싶다면 👉 [인 더 숲 강원 여행](/ko/posts/bts-in-the-soop-gangwon-trip/)
 - **『이게 맞아?!』** (디즈니+): 정국과 함께하는 여행 예능. 시즌 1(2024)은 뉴욕·제주·삿포로, 시즌 2(2025년 12월)는 스위스에서 베트남까지 12일 여행 (Rolling Stone, Soompi).
+
+
+<div class="yt" data-img="/photos/cc-star-jimin.webp" data-id="nOI67IDlNMQ" data-artist="Jimin" data-song="Like Crazy · 공식 뮤비" data-hue="280"></div>
+
+👉 멤버 7명의 예능과 뮤비를 한 페이지에: [BTS 특별전: 멤버·예능 총정리](/ko/posts/bts-variety-shows-members-guide/)
 
 ## 군 복무
 

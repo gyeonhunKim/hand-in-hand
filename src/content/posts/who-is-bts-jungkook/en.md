@@ -4,6 +4,7 @@ description: "BTS's Jung Kook (정국, Jeon Jung-kook) explained by a Korean: pr
 category: idols
 sticker: cat/party
 image: /photos/cc-star-jungkook.webp
+updatedDate: 2026-12-07T16:35:00Z
 pubDate: 2026-12-05T10:30:00Z
 words: ["maknae", "choeae", "saranghae"]
 sources:
@@ -61,6 +62,16 @@ He enlisted in December 2023 and was discharged in **June 2025**, along with fel
 | Dec 2023 | Enlists |
 | Jun 2025 | Discharged, with Jimin |
 | 2026 | BTS album ARIRANG with "SWIM" |
+
+## On screen
+
+- **Run BTS!** and **Run BTS! 2.0** (2026).
+- ***Are You Sure?!*** (Disney+, 2024 and 2025): travel show with Jimin.
+- ***JUNG KOOK: I AM STILL*** (2024): concert-documentary film.
+
+<div class="yt" data-img="/photos/cc-star-jungkook.webp" data-id="QU9c0053UAU" data-artist="Jung Kook" data-song="Seven (feat. Latto) · Official MV" data-hue="0"></div>
+
+👉 All seven members' shows and MVs in one page: [BTS special: variety shows & members guide](/posts/bts-variety-shows-members-guide/)
 
 ## FAQ
 

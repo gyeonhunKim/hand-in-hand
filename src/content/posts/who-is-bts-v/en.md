@@ -4,6 +4,7 @@ description: "BTS's V (뷔, Kim Tae-hyung) explained by a Korean: profile, birth
 category: idols
 sticker: cat/party
 image: /photos/cc-star-v.webp
+updatedDate: 2026-12-07T16:35:00Z
 pubDate: 2026-12-05T13:15:00Z
 words: ["saranghae", "choeae", "maknae"]
 sources:
@@ -64,6 +65,11 @@ At a 2016 fan meeting, V said purple is the last colour of the rainbow, so it me
 - **Hwarang** (KBS, 2016): his first drama, a historical youth story.
 - **In the SOOP BTS ver.**: BTS relaxing in the countryside of Gangwon Province. Want to visit the area? [BTS In the SOOP trip guide](/posts/bts-in-the-soop-gangwon-trip/).
 - **Jinny's Kitchen** (tvN, 2023): he worked as the restaurant's intern, and Koreans loved how hard he tried.
+
+
+<div class="yt" data-img="/photos/cc-star-v.webp" data-id="HYzyRHAHJl8" data-artist="V" data-song="Love Me Again · Official MV" data-hue="200"></div>
+
+👉 All seven members' shows and MVs in one page: [BTS special: variety shows & members guide](/posts/bts-variety-shows-members-guide/)
 
 ## Military service
 

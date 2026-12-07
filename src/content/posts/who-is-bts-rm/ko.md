@@ -4,6 +4,7 @@ description: "방탄소년단 리더 RM 총정리: 프로필, 생일(9월 12일)
 category: idols
 sticker: cat/party
 image: /photos/cc-bts-rm-2015.webp
+updatedDate: 2026-12-07T16:35:00Z
 pubDate: 2026-12-06T12:40:00Z
 words: ["choeae", "saranghae"]
 sources:
@@ -53,6 +54,14 @@ sources:
 쉬는 날 미술관 가는 걸로 유명하죠. 샌프란시스코 현대미술관(SFMOMA) 전시 ***Between You and Me***는 그가 모은 한국 근현대 미술과 미술관 소장품을 함께 보여 줘요. **2026년 10월 3일\~2027년 2월 7일**, 시간 지정 예약 필수. 가기 전에 공식 사이트를 확인하세요.
 
 한국에선 **국립현대미술관(서울관)**, **리움미술관**에서 그의 취향을 따라가 볼 수 있어요. 방탄 성지: [BTS 한국 성지 가이드](/ko/posts/bts-places-in-korea-army-guide/)
+
+## 예능·다큐
+
+- **달려라 방탄**과 **달려라 방탄 2.0**(2026): BTS 자체 예능.
+- tvN **〈문제적 남자〉**(2015): "뇌섹남" 이미지를 만든 퀴즈 예능.
+- 다큐 영화 **〈RM: Right People, Wrong Place〉**(2024): 앨범 『Right Place, Wrong Person』 제작기.
+
+👉 멤버 7명의 예능과 뮤비를 한 페이지에: [BTS 특별전: 멤버·예능 총정리](/ko/posts/bts-variety-shows-members-guide/)
 
 ## 자주 묻는 질문
 

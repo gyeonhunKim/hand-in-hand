@@ -4,6 +4,7 @@ description: "방탄소년단 진 총정리: 프로필, 생일(12월 4일), ‘�
 category: idols
 sticker: cat/party
 image: /photos/cc-bts-jin-2019.webp
+updatedDate: 2026-12-07T16:35:00Z
 pubDate: 2026-12-06T12:05:00Z
 words: ["saengil-cafe", "choeae", "saranghae"]
 sources:
@@ -62,6 +63,15 @@ sources:
 ## 가장 먼저 돌아온 맏형
 
 맏형 진은 **2022년 12월** 가장 먼저 입대했고, **2024년 6월 12일** 전역해 다음 날 페스타에서 팬 1,000명을 안아 줬어요. 2025년 6월에는 일곱 명 모두 복무를 마쳤죠: [BTS 군 복무 정리](/ko/posts/bts-military-service-explained/)
+
+## 예능·다큐
+
+- **달려라 방탄**과 **달려라 방탄 2.0**(2026).
+- 넷플릭스 **〈기안장〉**(2025): 기안84, 지예은과 함께 섬 숙소 운영.
+
+<div class="yt" data-img="/photos/cc-bts-jin-2019.webp" data-id="c6ASQOwKkhk" data-artist="Jin" data-song="The Astronaut · 공식 뮤비" data-hue="220"></div>
+
+👉 멤버 7명의 예능과 뮤비를 한 페이지에: [BTS 특별전: 멤버·예능 총정리](/ko/posts/bts-variety-shows-members-guide/)
 
 ## 자주 묻는 질문
 

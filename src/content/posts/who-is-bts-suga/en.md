@@ -4,6 +4,7 @@ description: "BTS's SUGA (Min Yoon-gi) explained by a Korean: profile, birthday 
 category: idols
 sticker: cat/party
 image: /photos/cc-grp-bts.webp
+updatedDate: 2026-12-07T16:35:00Z
 pubDate: 2026-12-06T13:05:00Z
 words: ["choeae", "saranghae"]
 sources:
@@ -51,6 +52,14 @@ sources:
 ## The Min Yoon-gi Treatment Center
 
 In June 2025 SUGA gave **5 billion won** (about €3 million) to Severance Hospital, the largest gift from an artist in the hospital group's history, according to the hospital. The center in Sinchon offers music and social-skills therapy for children with autism; SUGA had volunteered teaching music to the children. Fans followed with their own donations.
+
+## On screen
+
+- **Run BTS!** and **Run BTS! 2.0** (2026).
+- ***Suchwita*** (BangtanTV, from 2022): his talk show with drinks and fellow artists.
+- ***SUGA: Road to D-DAY*** (Disney+, 2023): documentary about his album *D-DAY*.
+
+👉 All seven members' shows and MVs in one page: [BTS special: variety shows & members guide](/posts/bts-variety-shows-members-guide/)
 
 ## FAQ
 

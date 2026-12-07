@@ -4,6 +4,7 @@ description: "방탄소년단 정국(전정국)을 외국인 친구에게 소개
 category: idols
 sticker: cat/party
 image: /photos/cc-star-jungkook.webp
+updatedDate: 2026-12-07T16:35:00Z
 pubDate: 2026-12-05T10:30:00Z
 words: ["maknae", "choeae", "saranghae"]
 sources:
@@ -44,6 +45,16 @@ sources:
 | 2023.12 | 입대 |
 | 2025.6 | 전역 (지민과 함께) |
 | 2026 | BTS 앨범 ARIRANG |
+
+## 예능·다큐
+
+- **달려라 방탄**과 **달려라 방탄 2.0**(2026).
+- 지민과 함께한 여행 예능 **〈이게 맞아?!〉**(디즈니+, 2024·2025).
+- 공연 다큐 영화 **〈JUNG KOOK: I AM STILL〉**(2024).
+
+<div class="yt" data-img="/photos/cc-star-jungkook.webp" data-id="QU9c0053UAU" data-artist="Jung Kook" data-song="Seven (feat. Latto) · 공식 뮤비" data-hue="0"></div>
+
+👉 멤버 7명의 예능과 뮤비를 한 페이지에: [BTS 특별전: 멤버·예능 총정리](/ko/posts/bts-variety-shows-members-guide/)
 
 ## 자주 묻는 질문
 

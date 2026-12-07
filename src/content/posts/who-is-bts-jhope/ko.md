@@ -4,6 +4,7 @@ description: "방탄소년단 제이홉 총정리: 프로필, 생일(2월 18일)
 category: idols
 sticker: cat/party
 image: /photos/cc-grp-bts.webp
+updatedDate: 2026-12-07T16:35:00Z
 pubDate: 2026-12-06T13:10:00Z
 words: ["choeae", "saranghae"]
 sources:
@@ -46,6 +47,16 @@ sources:
 4. **‘Sweet Dreams’**(2025): 부드러운 R&B.
 
 <figure class="photo"><img src="/photos/art-dance-floor.webp" alt="댄스 플로어" width="1200" height="800" loading="lazy" /><figcaption>스트릿 댄서 출신 제이홉. <i>HOPE ON THE STREET</i>는 그 뿌리로 돌아간 다큐예요. 일러스트: KChingu</figcaption></figure>
+
+## 예능·다큐
+
+- **달려라 방탄**과 **달려라 방탄 2.0**(2026).
+- 다큐 **〈j-hope IN THE BOX〉**(2023): 『Jack in the Box』 제작기.
+- 댄스 다큐 **〈HOPE ON THE STREET〉**(2024).
+
+<div class="yt" data-img="/photos/cc-grp-bts.webp" data-id="r6WbbU_lLCA" data-artist="j-hope" data-song="on the street (with J. Cole) · 공식 뮤비" data-hue="40"></div>
+
+👉 멤버 7명의 예능과 뮤비를 한 페이지에: [BTS 특별전: 멤버·예능 총정리](/ko/posts/bts-variety-shows-members-guide/)
 
 ## 자주 묻는 질문
 

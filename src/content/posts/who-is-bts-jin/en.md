@@ -4,6 +4,7 @@ description: "BTS's Jin (진, Kim Seok-jin) explained by a Korean: profile, birt
 category: idols
 sticker: cat/party
 image: /photos/cc-bts-jin-2019.webp
+updatedDate: 2026-12-07T16:35:00Z
 pubDate: 2026-12-06T12:05:00Z
 words: ["saengil-cafe", "choeae", "saranghae"]
 sources:
@@ -63,6 +64,15 @@ Learn the Korean in BTS songs: [Learn Korean with BTS songs](/posts/learn-korean
 ## The first one back
 
 Korean men have to do military service, and Jin, the oldest, went first in **December 2022**. When he came out on **12 June 2024**, he went straight to BTS's anniversary event the next day and hugged 1,000 fans. By June 2025 all seven had finished: [BTS military service explained](/posts/bts-military-service-explained/).
+
+## On screen
+
+- **Run BTS!** and **Run BTS! 2.0** (2026).
+- ***Kian's Bizarre B&B*** (Netflix, 2025): he runs an island guesthouse with Kian84 and Ji Ye-eun.
+
+<div class="yt" data-img="/photos/cc-bts-jin-2019.webp" data-id="c6ASQOwKkhk" data-artist="Jin" data-song="The Astronaut · Official MV" data-hue="220"></div>
+
+👉 All seven members' shows and MVs in one page: [BTS special: variety shows & members guide](/posts/bts-variety-shows-members-guide/)
 
 ## FAQ
 

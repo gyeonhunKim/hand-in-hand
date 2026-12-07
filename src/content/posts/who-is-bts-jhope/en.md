@@ -4,6 +4,7 @@ description: "BTS's j-hope (Jung Ho-seok) explained by a Korean: profile, birthd
 category: idols
 sticker: cat/party
 image: /photos/cc-grp-bts.webp
+updatedDate: 2026-12-07T16:35:00Z
 pubDate: 2026-12-06T13:10:00Z
 words: ["choeae", "saranghae"]
 sources:
@@ -51,6 +52,16 @@ sources:
 ## Why “hope”?
 
 He chose the name to be a source of hope for fans, and it fits: in BTS he leads the dance practice and keeps the mood up. Fans often call him the group's sunshine.
+
+## On screen
+
+- **Run BTS!** and **Run BTS! 2.0** (2026).
+- ***j-hope IN THE BOX*** (2023): documentary about making *Jack in the Box*.
+- ***HOPE ON THE STREET*** (2024): dance docuseries visiting street-dance scenes.
+
+<div class="yt" data-img="/photos/cc-grp-bts.webp" data-id="r6WbbU_lLCA" data-artist="j-hope" data-song="on the street (with J. Cole) · Official MV" data-hue="40"></div>
+
+👉 All seven members' shows and MVs in one page: [BTS special: variety shows & members guide](/posts/bts-variety-shows-members-guide/)
 
 ## FAQ
 
