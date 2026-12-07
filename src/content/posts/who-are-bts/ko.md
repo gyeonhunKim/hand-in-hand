@@ -59,6 +59,8 @@ K-pop의 정문이 있다면 그건 **방탄소년단**이에요. 해외 친구�
 <div class="yt" data-img="/photos/cc-grp-bts.webp" data-id="b4iVv91Z6lY" data-artist="BTS" data-song="SWIM · Official MV" data-hue="210"></div>
 
 ## 처음이라면 여기서 시작
+멤버 구분이 아직 어렵다면 👉 [BTS 입문 치트시트: 라인, BT21, 멤버별 솔로곡](/ko/posts/bts-members-cheat-sheet-beginners/)
+
 1. **"Dynamite"** (2020): 밝은 영어 곡, 입문용 최고
 2. **"작은 것들을 위한 시"** (2019)
 3. **"봄날"** (2017): 한국 사람들이 제일 사랑하는 BTS 노래

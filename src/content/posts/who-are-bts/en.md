@@ -59,6 +59,8 @@ If K-pop has a front door, it's **BTS** (방탄소년단, *Bangtan Sonyeondan*).
 <div class="yt" data-img="/photos/cc-grp-bts.webp" data-id="b4iVv91Z6lY" data-artist="BTS" data-song="SWIM · Official MV" data-hue="210"></div>
 
 ## Start here if you're new
+Can't tell the seven apart yet? 👉 [BTS members cheat sheet: lines, BT21, one solo song each](/posts/bts-members-cheat-sheet-beginners/)
+
 1. **"Dynamite"** (2020): bright, English, the easiest way in.
 2. **"Boy With Luv"** (작은 것들을 위한 시, 2019): sweet and catchy.
 3. **"Spring Day"** (봄날, 2017): the song Koreans love most; it's been on the charts for years.
