@@ -52,6 +52,6 @@ Her front teeth and big eyes earned her the nickname **토끼** (*tokki*, rabbit
 | 팝팝팝! | pap pap pap! | The "POP!" chant |
 | 원스 사랑해 | wonseu saranghae | ONCE, we love you |
 
-More: [Who are TWICE](/posts/who-are-twice/) · [K-pop concert etiquette](/posts/kpop-concert-etiquette-fanchant/)
+More: [Who are TWICE](/posts/who-are-twice/) · [Sana](/posts/who-is-twice-sana/) · [Tzuyu](/posts/who-is-twice-tzuyu/) · [K-pop concert etiquette](/posts/kpop-concert-etiquette-fanchant/)
 
 *Facts from official announcements and major outlets (see sources).*

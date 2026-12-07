@@ -33,12 +33,12 @@ sources:
 | **Nayeon** ([profile](/posts/who-is-twice-nayeon/)) | 나연 | 22 September 1995 | Korea |
 | **Jeongyeon** | 정연 | 1 November 1996 | Korea |
 | **Momo** | 모모 | 9 November 1996 | Japan |
-| **Sana** | 사나 | 29 December 1996 | Japan |
+| **Sana** ([profile](/posts/who-is-twice-sana/)) | 사나 | 29 December 1996 | Japan |
 | **Jihyo** (leader) | 지효 | 1 February 1997 | Korea |
 | **Mina** | 미나 | 24 March 1997 | Japan (born in the US) |
 | **Dahyun** | 다현 | 28 May 1998 | Korea |
 | **Chaeyoung** | 채영 | 23 April 1999 | Korea |
-| **Tzuyu** (maknae) | 쯔위 | 14 June 1999 | Taiwan |
+| **Tzuyu** (maknae, [profile](/posts/who-is-twice-tzuyu/)) | 쯔위 | 14 June 1999 | Taiwan |
 
 <figure class="photo"><img src="/photos/cc-star-nayeon.webp" alt="Nayeon" loading="lazy" /><figcaption>Nayeon, 2025. Photo: K-POPIT 케이팝잇 / <a href="https://commons.wikimedia.org/wiki/File:20250417_Im_Nayeon_02.jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>
 

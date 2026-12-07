@@ -30,15 +30,15 @@ sources:
 
 | 멤버 | 생일 | 출신 |
 |---|---|---|
-| **나연** ([프로필](/posts/who-is-twice-nayeon/)) | 1995년 9월 22일 | 한국 |
+| **나연** ([프로필](/ko/posts/who-is-twice-nayeon/)) | 1995년 9월 22일 | 한국 |
 | **정연** | 1996년 11월 1일 | 한국 |
 | **모모** | 1996년 11월 9일 | 일본 |
-| **사나** | 1996년 12월 29일 | 일본 |
+| **사나** ([프로필](/ko/posts/who-is-twice-sana/)) | 1996년 12월 29일 | 일본 |
 | **지효** (리더) | 1997년 2월 1일 | 한국 |
 | **미나** | 1997년 3월 24일 | 일본 (미국 출생) |
 | **다현** | 1998년 5월 28일 | 한국 |
 | **채영** | 1999년 4월 23일 | 한국 |
-| **쯔위** (막내) | 1999년 6월 14일 | 대만 |
+| **쯔위** (막내, [프로필](/ko/posts/who-is-twice-tzuyu/)) | 1999년 6월 14일 | 대만 |
 
 <figure class="photo"><img src="/photos/cc-star-nayeon.webp" alt="나연" loading="lazy" /><figcaption>나연, 2025. 사진: K-POPIT 케이팝잇 / <a href="https://commons.wikimedia.org/wiki/File:20250417_Im_Nayeon_02.jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>
 
