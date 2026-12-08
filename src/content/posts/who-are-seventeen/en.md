@@ -31,7 +31,7 @@ sources:
 | Unit | Members |
 |---|---|
 | **Hip-hop** | S.Coups (leader), Wonwoo, Mingyu, Vernon |
-| **Vocal** | Woozi (main producer), Jeonghan, Joshua, DK, Seungkwan |
+| **Vocal** | Woozi (main producer), Jeonghan, [Joshua](/posts/who-is-seventeen-joshua/), DK, Seungkwan |
 | **Performance** | Hoshi, Jun, The8, Dino |
 
 Birthdays at a glance: S.Coups 8 Aug 1995 · Jeonghan 4 Oct 1995 · Joshua 30 Dec 1995 · Jun 10 Jun 1996 · Hoshi 15 Jun 1996 · Wonwoo 17 Jul 1996 · Woozi 22 Nov 1996 · DK 18 Feb 1997 · Mingyu 6 Apr 1997 · The8 7 Nov 1997 · Seungkwan 16 Jan 1998 · Vernon 18 Feb 1998 · Dino 11 Feb 1999.

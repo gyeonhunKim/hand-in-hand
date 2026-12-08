@@ -48,18 +48,19 @@ The full guide with how to watch: [K-pop year-end award shows 2026](/posts/kpop-
 
 | Date | Idol | Group |
 |---|---|---|
-| 4 Dec | **Jin** (1992) | BTS |
+| 4 Dec | **[Jin](/posts/who-is-bts-jin/)** (1992) | BTS |
 | 4 Dec | **Doyoung** (2003) | TREASURE |
 | 5 Dec | **Soobin** (2000) | TXT |
 | 5 Dec | **Yuri** (1989) | Girls' Generation |
+| 8 Dec | **[Sunghoon](/posts/who-is-enhypen-sunghoon/)** (2002) | ENHYPEN |
 | 9 Dec | **Minho** (1991) | SHINee |
-| 9 Dec | **Ni-ki** (2005) | ENHYPEN |
+| 9 Dec | **[Ni-ki](/posts/who-is-enhypen-ni-ki/)** (2005) | ENHYPEN |
 | 9 Dec | **Yuna** (2003) | ITZY |
 | 14 Dec | **Onew** (1989) | SHINee |
 | 27 Dec | **Taecyeon** (1988) | 2PM |
-| 29 Dec | **Sana** (1996) | TWICE |
-| 30 Dec | **V** (1995) | BTS |
-| 30 Dec | **Joshua** (1995) | SEVENTEEN |
+| 29 Dec | **[Sana](/posts/who-is-twice-sana/)** (1996) | TWICE |
+| 30 Dec | **[V](/posts/who-is-bts-v/)** (1995) | BTS |
+| 30 Dec | **[Joshua](/posts/who-is-seventeen-joshua/)** (1995) | SEVENTEEN |
 
 In Seoul, fans celebrate with **birthday cafés** (생일카페): a café decorated with photos, free cup sleeves and photo cards. [What is a birthday café?](/learn/saengil-cafe/) · How to write the message: [Happy birthday in Korean](/posts/how-to-say-happy-birthday-in-korean/)
 
