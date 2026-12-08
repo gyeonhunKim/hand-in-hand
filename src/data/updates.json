@@ -3,6 +3,12 @@
  "items": [
     {
       "date": "2026-12-08",
+      "en": "New: a Korean's top 8 Korean movies, from Parasite and A Hard Day to Train to Busan and Extreme Job.",
+      "ko": "새 글: 한국인이 추천하는 한국 영화 TOP 8. 기생충, 끝까지 간다, 부산행, 극한직업까지.",
+      "link": "posts/best-korean-movies-korean-picks/"
+    },
+    {
+      "date": "2026-12-08",
       "en": "New: 15 unique Korean foods only Koreans eat, from kongguksu and sannakji to gulgukbap and birthday seaweed soup.",
       "ko": "새 글: 한국인만 먹는 음식 15가지. 콩국수, 산낙지, 굴국밥, 생일 미역국까지.",
       "link": "posts/unique-korean-foods/"
