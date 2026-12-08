@@ -34,7 +34,7 @@ sources:
 | **Jungwon** (leader) | 정원 | 9 February 2004 | [Profile](/posts/who-is-enhypen-jungwon/) |
 | **Jay** | 제이 | 20 April 2002 | Grew up in the US |
 | **Jake** | 제이크 | 15 November 2002 | Grew up in Australia |
-| **Sunghoon** | 성훈 | 8 December 2002 | Former figure skater |
+| **Sunghoon** | 성훈 | 8 December 2002 | Former figure skater ([profile](/posts/who-is-enhypen-sunghoon/)) |
 | **Sunoo** | 선우 | 24 June 2003 | |
 | **Ni-ki** | 니키 | 9 December 2005 | From Japan, maknae ([profile](/posts/who-is-enhypen-ni-ki/)) |
 
