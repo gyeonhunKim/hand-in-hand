@@ -103,6 +103,7 @@ Whoever picks up lane A next: start here.
 - **P (promo / social, owner 2026-12-07 corrected):** Metricool (brand Kchingu, blogId 8587258): IG + FB + TikTok + YouTube Shorts + Pinterest; daily scheduled check keeps 3 days covered. Carousels/shorts link to published posts only.
 
 ## In progress
+- 12-08 A: new who-is-shinee-minho (en/ko, 2 CC photos); kpop-korea-live.json birthdays now link Rosé/j-hope/Jin/Joshua/Minho profiles + Sunghoon row. Scheduled daily task (create_trigger) was refused by permissions; owner must allow it.
 - 12-08 A (owner: 3 swipe cards look thin on mobile): home travel/learn sections now 5 cards (phones swipe 5; desktop still shows 3), culture already 6.
 - 12-08 A: new best-korean-movies-korean-picks (owner ranking, en/ko). No posters/stills; trailers as <a class="yt"> YouTube-search cards (youtube.com unreachable from sandbox, so no IDs/oEmbed check).
 - 12-08 A (owner: ad boxes all look the same): PostDeals now has 4 looks picked by slug hash (list / tiles / ticket / pick), Ad badge + disclosure + rel=sponsored kept on all.

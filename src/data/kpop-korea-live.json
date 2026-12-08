@@ -243,7 +243,8 @@
    "name": "Rosé",
    "ko": "로제",
    "group": "BLACKPINK",
-   "y": 1997
+   "y": 1997,
+   "post": "who-is-blackpink-rose"
   },
   {
    "d": "02-11",
@@ -265,7 +266,7 @@
    "ko": "제이홉",
    "group": "BTS",
    "y": 1994,
-   "post": "who-are-bts"
+   "post": "who-is-bts-jhope"
   },
   {
    "d": "02-18",
@@ -382,7 +383,8 @@
    "name": "Jin",
    "ko": "진",
    "group": "BTS",
-   "y": 1992
+   "y": 1992,
+   "post": "who-is-bts-jin"
   },
   {
    "d": "12-04",
@@ -406,11 +408,20 @@
    "y": 1989
   },
   {
+   "d": "12-08",
+   "name": "Sunghoon",
+   "ko": "성훈",
+   "group": "ENHYPEN",
+   "y": 2002,
+   "post": "who-is-enhypen-sunghoon"
+  },
+  {
    "d": "12-09",
    "name": "Minho",
    "ko": "민호",
    "group": "SHINee",
-   "y": 1991
+   "y": 1991,
+   "post": "who-is-shinee-minho"
   },
   {
    "d": "12-09",
@@ -472,7 +483,7 @@
    "ko": "조슈아",
    "group": "SEVENTEEN",
    "y": 1995,
-   "post": "who-are-seventeen"
+   "post": "who-is-seventeen-joshua"
   }
  ]
 }

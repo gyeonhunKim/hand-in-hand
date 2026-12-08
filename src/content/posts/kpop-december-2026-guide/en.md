@@ -53,7 +53,7 @@ The full guide with how to watch: [K-pop year-end award shows 2026](/posts/kpop-
 | 5 Dec | **Soobin** (2000) | TXT |
 | 5 Dec | **Yuri** (1989) | Girls' Generation |
 | 8 Dec | **[Sunghoon](/posts/who-is-enhypen-sunghoon/)** (2002) | ENHYPEN |
-| 9 Dec | **Minho** (1991) | SHINee |
+| 9 Dec | **[Minho](/posts/who-is-shinee-minho/)** (1991) | SHINee |
 | 9 Dec | **[Ni-ki](/posts/who-is-enhypen-ni-ki/)** (2005) | ENHYPEN |
 | 9 Dec | **Yuna** (2003) | ITZY |
 | 14 Dec | **Onew** (1989) | SHINee |
