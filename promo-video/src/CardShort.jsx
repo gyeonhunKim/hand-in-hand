@@ -121,10 +121,40 @@ const Badge = ({ n, f, fps, theme }) => {
   );
 };
 
+
+// Phone-screen slide (12-08): a real kchingu.net screenshot (public/screens/<screen>.png, 1170x2532)
+// in a phone frame, optional tap ripple (tap [x,y] as fractions) and a zoom into a detail (zoom [x,y,scale]).
+const ScreenSlide = ({ s, k, n, f, fps, p, theme, hook }) => {
+  const W = 660, H = Math.round(W * 2532 / 1170), top = 560;
+  const inn = spring({ frame: f, fps, config: { damping: 14 } });
+  const [zx, zy, zs] = s.zoom ?? [0.5, 0.5, 1];
+  const z = 1 + (zs - 1) * interpolate(f, [24, 50], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.inOut(Easing.cubic) });
+  const tf = f - 14; const tp = s.tap ? Math.max(0, Math.min(1, tf / 18)) : 0;
+  const len = s.t.length;
+  return (
+    <AbsoluteFill style={{ overflow: 'hidden' }}>
+      <Background s={{}} theme={theme} />
+      <Top k={k} n={n} p={p} />
+      <div style={{ position: 'absolute', left: 70, right: 70, top: 200, height: 330, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+        <Caption text={s.t} size={hook ? (len > 40 ? 84 : 96) : len > 45 ? 70 : len > 30 ? 78 : 88} step={1.2} />
+      </div>
+      <div style={{ position: 'absolute', left: (1080 - W) / 2 - 16, top: top - 16, width: W + 32, height: H + 32, borderRadius: 74, background: '#0b0b10', boxShadow: '0 40px 90px rgba(0,0,0,.55), 0 0 0 3px rgba(255,255,255,.18)', transform: `translateY(${(1 - inn) * 260}px) scale(${0.94 + 0.06 * inn})`, transformOrigin: '50% 0%' }}>
+        <div style={{ position: 'absolute', inset: 16, borderRadius: 60, overflow: 'hidden', background: '#fff' }}>
+          <Img src={staticFile(`screens/${s.screen}.png`)} style={{ width: W, height: H, transform: `scale(${z})`, transformOrigin: `${zx * 100}% ${zy * 100}%` }} />
+          {s.tap && tf >= 0 && tf < 26 && (
+            <div style={{ position: 'absolute', left: s.tap[0] * W - 60, top: s.tap[1] * H - 60, width: 120, height: 120, borderRadius: '50%', border: '8px solid rgba(255,216,77,.95)', background: 'rgba(255,216,77,.25)', transform: `scale(${0.4 + 0.9 * tp})`, opacity: 1 - Math.max(0, (tf - 12) / 14) }} />
+          )}
+        </div>
+      </div>
+    </AbsoluteFill>
+  );
+};
+
 const Slide = ({ s, k, n, dur, theme }) => {
   const f = useCurrentFrame(); const { fps } = useVideoConfig();
   const p = Math.min(1, f / (dur - 1)); const hook = k === 0, last = k === n - 1;
   const len = s.t.length;
+  if (s.screen) return <ScreenSlide s={s} k={k} n={n} f={f} fps={fps} p={p} theme={theme} hook={hook} />;
   if (hook && s.img) {
     // full-bleed opener: slow push-in, huge caption
     const zoom = 1.12 + 0.1 * p; const [fx, fy] = s.focus ?? [0.5, 0.5];
