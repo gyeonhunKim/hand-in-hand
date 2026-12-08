@@ -150,7 +150,7 @@ app.MapPost("/api/out", (OutIn input, HttpContext http) =>
 app.MapGet("/api/admin/stats", (HttpRequest req, int? days) => IsAdmin(req) ? Results.Ok(db.Stats(Math.Clamp(days ?? 30, 1, 400))) : Results.Unauthorized());
 
 // Fan polls (/vote/): one vote per person, item and day; totals are public. Rankings run per calendar month (UTC):
-// "counts" is this month, "prev" the final top 3 of last month (hall of fame).
+// "counts" is this month, "prev" the final top 3 of last month (hall of fame), "prevTotal" all of last month's votes.
 string IpKey(HttpContext http) => Convert.ToHexString(SHA256.HashData(Encoding.UTF8.GetBytes($"{salt}|{http.Connection.RemoteIpAddress}")))[..32];
 // Votes need a (free) account: one vote per account, item and day. Signed-out visitors can still see the rankings.
 string? VoterAccount(HttpContext http) => accounts.UserFor(http.Request) is { } uid ? "u:" + uid : null;
@@ -160,8 +160,10 @@ app.MapGet("/api/votes", (string board, HttpContext http) =>
 object VoteState(string board, string voter)
 {
     var now = DateTime.UtcNow; var month = now.ToString("yyyy-MM"); var prevMonth = now.AddMonths(-1).ToString("yyyy-MM");
-    var prev = db.VoteCounts(board, prevMonth).OrderByDescending(x => x.Value).Take(3).Select(x => new { item = x.Key, votes = x.Value });
-    return new { month, prevMonth, counts = db.VoteCounts(board, month), prev, today = db.VotedToday(board, voter) };
+    var prevCounts = db.VoteCounts(board, prevMonth);
+    var prev = prevCounts.OrderByDescending(x => x.Value).Take(3).Select(x => new { item = x.Key, votes = x.Value });
+    // prevTotal = all of last month's votes on this board, so result cards (tools/make_vote_cards.cjs) can show a share in %.
+    return new { month, prevMonth, counts = db.VoteCounts(board, month), prev, prevTotal = prevCounts.Values.Sum(), today = db.VotedToday(board, voter) };
 }
 app.MapPost("/api/votes", (VoteIn input, HttpContext http) =>
 {

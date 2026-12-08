@@ -1,0 +1,11 @@
+{
+  "sample": true,
+  "_note": "Made-up numbers for a design preview only. Cards made from this file carry a SAMPLE stamp. Never post them.",
+  "month": "2026-12",
+  "boards": {
+    "boy-groups": { "total": 4210, "top": [{ "item": "bts", "votes": 1534 }, { "item": "stray-kids", "votes": 802 }, { "item": "seventeen", "votes": 611 }] },
+    "girl-groups": { "total": 3120, "top": [{ "item": "blackpink", "votes": 940 }, { "item": "aespa", "votes": 702 }, { "item": "ive", "votes": 488 }] },
+    "male-stars": { "total": 3880, "top": [{ "item": "v", "votes": 1102 }, { "item": "jungkook", "votes": 997 }, { "item": "byeon-woo-seok", "votes": 431 }] },
+    "female-stars": { "total": 2950, "top": [{ "item": "jang-won-young", "votes": 811 }, { "item": "jennie", "votes": 742 }, { "item": "karina", "votes": 503 }] }
+  }
+}
