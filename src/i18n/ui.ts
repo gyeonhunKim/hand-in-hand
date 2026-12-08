@@ -20,7 +20,7 @@ export const locale = (lang: Lang) => LANGS.find((l) => l.code === lang)?.locale
 export const SITE_NAME = 'KChingu';
 export const SITE_DOMAIN = 'kchingu.net';
 export const AUTHOR = 'KChingu';   // shown as the author: the site name, no personal name
-export const CONTACT_EMAIL = 'gyeonghun657@gmail.com';
+export const CONTACT_EMAIL = 'hello@kchingu.net';
 // Google AdSense publisher ID (public). Ads load only in the production build.
 // Donation page (e.g. https://ko-fi.com/yourname). Empty = the support box stays hidden.
 export const SUPPORT_URL = 'https://ko-fi.com/kchingu';

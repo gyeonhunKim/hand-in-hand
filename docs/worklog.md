@@ -420,3 +420,4 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - 12-08 P: 4 more word shorts (love/family/store/react) + 3 unused shorts (jang-ka-seol, bang-chan, tangsuyuk) → Buffer YouTube 12-11..17 16:00 (YouTube 10/10).
 - 12-08 P: TikTok focus (owner: best response there): TikTok-only photo carousels 12-11..16 16:00 (concert Korean, generations, Seoul winter, Wonyoung, word cards); 4 word shorts IG+TikTok 12-17..20 16:00.
 - 12-08 P (owner: A overloaded, P helps with content): new post bts-army-words-borahae-meaning (en+ko, 12 ARMY words, sourced) + updates.json line.
+- 12-08 P: CONTACT_EMAIL → hello@kchingu.net (Cloudflare Email Routing → owner's Gmail; personal Gmail no longer public).
