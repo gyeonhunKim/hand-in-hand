@@ -6,7 +6,7 @@ level: beginner
 sticker: hanguk
 thumb: "축하해 · 축하드려요"
 pubDate: 2026-12-03T01:00:00Z
-updatedDate: 2026-12-05T12:10:00Z
+updatedDate: 2026-12-08T00:00:00Z
 words: [daesang, bonsang, saengil]
 srcHash: "f2120ffbd3b0"
 ---
@@ -37,6 +37,10 @@ Durch die Verschmelzung von ㄱ + ㅎ klingt 축하 wie *chu-ka*.
 
 Fans füllen die Kommentarspalten mit:
 - **1위 축하해!** (*il-wi*): Glückwunsch zum ersten Platz
+- **수상 축하해요!** (*su-sang chu-ka-hae-yo*): Glückwunsch zur Auszeichnung (수상 = einen Preis gewinnen)
+- **신인상 축하해!** (*sin-in-sang*): Glückwunsch zum Newcomer-Award
+- **상 받은 거 진짜 축하해** (*sang ba-deun geo*): ich freue mich so, dass du den Preis gewonnen hast
+- Zum Kopieren: **수상 축하해요! 앞으로도 응원할게요 💜** (Glückwunsch zum Preis! Ich unterstütze dich weiter)
 - **대상 축하해요!**: Glückwunsch zum Hauptpreis. [Was ist ein Daesang?](/learn/daesang/)
 - **너무 자랑스러워** (*ja-rang-seu-reo-wo*): Ich bin so stolz auf dich
 - **꽃길만 걷자** (*kkot-gil-man geot-ja*): Lass uns nur Blumenwege gehen

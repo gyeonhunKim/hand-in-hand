@@ -1,12 +1,12 @@
 ---
 title: "韓国語で「おめでとう」の言い方：축하해・축하합니다・축하드려요（返事・カードのメッセージ・ファンコメントも）"
-description: "勝利、卒業、就職、結婚式、昇進、推しの受賞や除隊まで、韓国語で「おめでとう」を伝える方法を紹介します。chukahae、chukahamnida、chukadeuryeoyo の使い分け、返事の仕方、カードに書く言葉、韓国のお祝いの習慣もまとめました。"
+description: "勝利、卒業、就職、結婚式、昇進、推しの受賞（수상 축하해요）や除隊まで、韓国語で「おめでとう」を伝える方法を紹介します。chukahae、chukahamnida、chukadeuryeoyo の使い分け、返事の仕方、カードに書く言葉、韓国のお祝いの習慣もまとめました。"
 category: learn
 level: beginner
 sticker: hanguk
 thumb: "축하해 · 축하드려요"
 pubDate: 2026-12-03T01:00:00Z
-updatedDate: 2026-12-05T12:10:00Z
+updatedDate: 2026-12-08T00:00:00Z
 words: [daesang, bonsang, saengil]
 srcHash: "f2120ffbd3b0"
 ---
@@ -37,6 +37,10 @@ srcHash: "f2120ffbd3b0"
 
 ファンのコメント欄はこんな言葉でいっぱいになります。
 - **1위 축하해!** (*il-wi*)：1位おめでとう
+- **수상 축하해요!** (*su-sang chu-ka-hae-yo*)：受賞おめでとうございます（수상＝受賞）
+- **신인상 축하해!** (*sin-in-sang*)：新人賞おめでとう
+- **상 받은 거 진짜 축하해** (*sang ba-deun geo*)：賞を取って本当におめでとう
+- コピペ用コメント：**수상 축하해요! 앞으로도 응원할게요 💜**（受賞おめでとうございます！これからも応援しています）
 - **대상 축하해요!**：大賞おめでとうございます。[대상（デサン）とは？](/learn/daesang/)
 - **너무 자랑스러워** (*ja-rang-seu-reo-wo*)：すごく誇らしいよ
 - **꽃길만 걷자** (*kkot-gil-man geot-ja*)：花道だけを歩こう
