@@ -103,6 +103,7 @@ Whoever picks up lane A next: start here.
 - **P (promo / social, owner 2026-12-07 corrected):** Metricool (brand Kchingu, blogId 8587258): IG + FB + TikTok + YouTube Shorts + Pinterest; daily scheduled check keeps 3 days covered. Carousels/shorts link to published posts only.
 
 ## In progress
+- A 12-08: /updates/ shows only the last 7 days (owner OK); updates.json keeps everything. Footer unchanged (latest line).
 - A 12-08: how-to-say-congratulations-in-korean (all 7 langs): award phrases 수상 축하해요 / 신인상 / copy-paste fan comment (Search Console: ja "受賞おめでとう 韓国語").
 - A 12-07: 7 new posts (en/ko): bts-restaurants-pilgrimage-seoul (only places backed by AP/Herald/JoongAng/KT; no family businesses or sightings), han-river-parks-seoul-guide, lotte-world-vs-everland, korean-particles-eun-neun-vs-i-ga, topik-2027-schedule-guide (round dates beyond 110th marked "check"), bts-arirang-tour-gross-billboard ($755.8M, Jin donation), kpop-new-boy-groups-2027 (oftheblue 1/11 confirmed; SM/YG/HYBE marked unconfirmed). Pandas: twins last public day 12-11.
 - A 12-07: gangnam-where-to-eat-route rewritten by area (Gangnam Stn / Seolleung-Samseong COEX / Gangnam-gu Office-Cheongdam / Apgujeong-Sinsa) + Suin-Bundang day route; added Gebang Sikdang (Bib), Nongmin Baekam Sundae, Seonjeongneung. Travel hub (/topics/travel/): all guides first, map moved down behind a "Pick on the map" jump chip.

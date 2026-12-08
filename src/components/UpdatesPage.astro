@@ -9,13 +9,17 @@ const { lang } = Astro.props; const tx = mk(lang);
 const text = (u: any) => u[lang] ?? (lang === 'ko' ? u.ko : u.en);
 const fmt = (d: string) => new Date(d + 'T12:00:00Z').toLocaleDateString(locale(lang), { day: 'numeric', month: 'long', year: 'numeric' });
 const groups: [string, any[]][] = [];
-for (const u of data.items) { const g = groups.at(-1); if (g && g[0] === u.date) g[1].push(u); else groups.push([u.date, [u]]); }
+// Show only the last 7 days (site rebuilds every 3 h); if nothing that recent, show the newest day.
+const cutoff = new Date(Date.now() - 7 * 864e5).toISOString().slice(0, 10);
+const recent = data.items.filter((u: any) => u.date >= cutoff);
+const shown = recent.length ? recent : data.items.filter((u: any) => u.date === data.items[0]?.date);
+for (const u of shown) { const g = groups.at(-1); if (g && g[0] === u.date) g[1].push(u); else groups.push([u.date, [u]]); }
 const title = tx("What's new on KChingu", 'KChingu 업데이트 소식');
 ---
 <Base lang={lang} title={title} description={tx('New pages, guides and improvements on KChingu, newest first.', 'KChingu의 새 페이지, 새 글, 개선 사항을 최신순으로 정리했어요.')} altPath="updates/">
   <main class:list={["wrap upd", { ko: lang === "ko" }]}>
     <h1>🆕 {title}</h1>
-    <p class="lead">{tx('New pages, guides and improvements, newest first.', '새 페이지, 새 글, 개선 사항을 최신순으로 모았어요.')}</p>
+    <p class="lead">{tx('New pages, guides and improvements from the last 7 days, newest first.', '최근 7일 동안의 새 페이지, 새 글, 개선 사항을 최신순으로 모았어요.')}</p>
     {groups.map(([d, items]) => (
       <section>
         <h2><time datetime={d}>{fmt(d)}</time></h2>
