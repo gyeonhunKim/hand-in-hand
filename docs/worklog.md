@@ -103,6 +103,7 @@ Whoever picks up lane A next: start here.
 - **P (promo / social, owner 2026-12-07 corrected):** Metricool (brand Kchingu, blogId 8587258): IG + FB + TikTok + YouTube Shorts + Pinterest; daily scheduled check keeps 3 days covered. Carousels/shorts link to published posts only.
 
 ## In progress
+- 12-08 A: new post bt21-characters-seoul-store-guide (en+ko) to match P's w52-bts-bt21 short (12-24). P: you can point that short's X/bio link to /posts/bt21-characters-seoul-store-guide/. All other scheduled BTS/BP shorts already have matching posts.
 - 12-08 A: zh batch 2: olive-young-must-buys, korea-tax-refund-shopping-guide, daiso-korea-best-items, korea-skin-clinic-treatments-guide, electronics-to-buy-in-korea (zh.md). Next: Myeongdong/Hongdae routes, daiso-korea-beauty-guide, kbeauty-sunscreen-guide.
 - 12-08 A: SEO titles/descriptions for who-is-ive-wonyoung + who-is-stray-kids-hyunjin (name first, age, Dec 2026 news: AAA host, IVE 5th anniv, THIS & THAT), en+ko.
 - A 12-08 (owner OK): added Traditional Chinese `zh` (URL /zh/, hreflang + <html lang> zh-Hant, locale zh-TW, flag tw.svg). UI: src/i18n/dict/zh.json (same 265 keys as ja) + extra-ui.json zh; credits, Fresh badge, home h1, localtip label, word-break normal for zh. Sitemap/indexnow include zh. First posts translated: what-to-buy-in-korea, korea-plastic-surgery-trip-guide (zh.md, Taiwan customs note on meat products). Next zh batch: olive-young, tax refund, skin clinic, electronics, Myeongdong/Hongdae, daiso. Translations by hand in sessions (no API).

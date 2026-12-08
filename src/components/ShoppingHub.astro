@@ -18,7 +18,7 @@ const SECTIONS: { title: Record<string, string>; slugs: string[] }[] = [
   { title: { en: '🍜 Snacks and food to bring home', ko: '🍜 사 갈 과자·음식', ja: '🍜 お土産のお菓子・食べ物', id: '🍜 Camilan dan makanan untuk oleh-oleh', hu: '🍜 Nasik és ételek hazavinni', de: '🍜 Snacks und Essen zum Mitnehmen', es: '🍜 Snacks y comida para llevar', zh: '🍜 帶回家的零食與食物' },
     slugs: ['korean-snacks-to-bring-home', 'korean-owner-snack-picks', 'korean-snacks-foreigners-love', 'korean-owner-ramyeon-picks', 'top5-korean-convenience-store'] },
   { title: { en: '👕 Fashion, K-pop merch and markets', ko: '👕 패션·K팝 굿즈·시장', ja: '👕 ファッション・K-POPグッズ・市場', id: '👕 Fashion, merchandise K-pop, dan pasar', hu: '👕 Divat, K-pop merch és piacok', de: '👕 Mode, K-Pop-Merch und Märkte', es: '👕 Moda, merch de K-pop y mercados', zh: '👕 服飾、K-POP周邊與市場' },
-    slugs: ['korean-fashion-shopping-budget', 'kpop-merch-shopping-guide', 'korean-pick-mangwon-market-vs-myeongdong'] },
+    slugs: ['korean-fashion-shopping-budget', 'kpop-merch-shopping-guide', 'bt21-characters-seoul-store-guide', 'korean-pick-mangwon-market-vs-myeongdong'] },
 ];
 const own = await listPosts(lang);
 const en = lang === 'en' || lang === 'ko' ? [] : await listPosts('en');
