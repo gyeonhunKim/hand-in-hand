@@ -1,6 +1,8 @@
 ---
 title: "Who Are TXT (TOMORROW X TOGETHER)? Members, Fandom MOA & the STEAL THE WIND Tour"
 description: "TXT explained by a Korean: all 5 members, the fandom name MOA, their biggest songs, the 2026 album PERFECT STORM and the STEAL THE WIND world tour, plus which MVs to watch first."
+seoTitle: "TXT Members & Fandom Name MOA (2026 Guide)"
+seoDescription: "TXT's fandom name is MOA (모아). Meet all 5 members, their biggest songs, the 2026 album PERFECT STORM and the STEAL THE WIND world tour."
 category: idols
 sticker: cat/party
 pubDate: 2026-12-03T01:00:00Z

@@ -1,6 +1,8 @@
 ---
 title: "Who Are LE SSERAFIM? Members, Fandom FEARNOT & the PUREFLOW World Tour"
 description: "LE SSERAFIM explained by a Korean: all 5 members, the fandom name FEARNOT, hits like ANTIFRAGILE and EASY, the 2026 album PUREFLOW pt.1 and their first European tour."
+seoTitle: "LE SSERAFIM Members & Fandom Name FEARNOT"
+seoDescription: "LE SSERAFIM's fandom name is FEARNOT (피어나). Meet all 5 members, hits like ANTIFRAGILE and EASY, PUREFLOW pt.1 and their first Europe tour."
 category: idols
 sticker: cat/party
 pubDate: 2026-12-03T01:00:00Z

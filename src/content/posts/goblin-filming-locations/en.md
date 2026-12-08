@@ -1,6 +1,8 @@
 ---
 title: "Goblin Filming Locations: the Red Scarf Breakwater, the Bookshop, the School & the Buckwheat Field"
 description: "A Korean's guide to the Goblin (Guardian: The Lonely and Great God) filming locations: the breakwater at Yeongjin Beach in Gangneung, Hanmi Bookstore in Incheon, Jungang High School in Seoul and Hagwon Farm in Gochang, with addresses, scenes, routes from Seoul and FAQ."
+seoTitle: "Goblin Filming Locations: Beach, Bookshop & More"
+seoDescription: "Where Goblin was filmed: the red-scarf breakwater at Yeongjin Beach, Hanmi Bookstore, Jungang High School and the buckwheat field. Addresses and route."
 category: travel
 sticker: tower
 image: /covers/title-goblin.jpg

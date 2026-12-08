@@ -1,6 +1,8 @@
 ---
 title: "K-Drama Fan Trip to Seoul: a 3-Day Itinerary (Filming Spots, Drama Moments and a Suwon Day Trip)"
 description: "A 3-day Seoul itinerary for K-drama fans by a Korean: Goblin, Vincenzo and Itaewon Class spots on day 1, drama moments (hanbok at the palace, Namsan Tower, Han River ramyeon, jjimjilbang) on day 2, and Lovely Runner's Suwon on day 3, plus where to stay and tips."
+seoTitle: "K-Drama Fan Trip to Seoul: 3-Day Itinerary"
+seoDescription: "3 days in Seoul for K-drama fans: Goblin, Vincenzo and Itaewon Class spots, hanbok at a palace, Han River ramyeon and Lovely Runner's Suwon."
 category: travel
 sticker: hanbok
 thumb: "드라마 여행 · 3일"

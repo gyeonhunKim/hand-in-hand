@@ -1,6 +1,8 @@
 ---
 title: "K-Drama Filming Locations in Korea You Can Actually Visit"
 description: "A Korean's list of K-drama filming locations you can visit in Korea: Goblin's Jumunjin breakwater, Hometown Cha-Cha-Cha's seaside town, Jeju, palaces, Nami Island and more."
+seoTitle: "K-Drama Filming Locations in Korea to Visit"
+seoDescription: "K-drama filming locations you can really visit: Goblin's breakwater, Hometown Cha-Cha-Cha's seaside town, Jeju, palaces and Nami Island, by a Korean."
 category: travel
 sticker: squid
 image: /photos/kto-woo-hackberry.webp

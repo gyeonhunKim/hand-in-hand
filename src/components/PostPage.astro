@@ -122,7 +122,7 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [{ ...jsonLdPost, '
 // Group profile or member profile post → one-tap "add to my favourites" (home then shows this group first).
 const favGroup = [...(idolGroups as any)['boy-groups'], ...(idolGroups as any)['girl-groups']].find((g: any) => slug === g.post || slug === `who-are-${g.id}` || slug.startsWith(`who-is-${g.id}-`));
 ---
-<Base lang={lang} htmlLang={fallback ? contentLang : undefined} title={d.title} description={d.description} altPath={`posts/${slug}/`} langs={await postLangs(slug)} canonicalPath={fallback ? href('en', `posts/${slug}/`) : undefined} article={{ published: d.pubDate, section: d.category }} jsonLd={jsonLd} image={img ?? `${import.meta.env.BASE_URL}covers/${slug}-${contentLang}.jpg`}>
+<Base lang={lang} htmlLang={fallback ? contentLang : undefined} title={d.seoTitle ?? d.title} description={d.seoDescription ?? d.description} altPath={`posts/${slug}/`} langs={await postLangs(slug)} canonicalPath={fallback ? href('en', `posts/${slug}/`) : undefined} article={{ published: d.pubDate, section: d.category }} jsonLd={jsonLd} image={img ?? `${import.meta.env.BASE_URL}covers/${slug}-${contentLang}.jpg`}>
   <article class="post">
     <header class={`phead ${d.category}`}>
       <div>

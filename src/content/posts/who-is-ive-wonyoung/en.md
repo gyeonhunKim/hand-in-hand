@@ -1,6 +1,8 @@
 ---
 title: "Wonyoung (Jang Won-young, IVE): Profile, Age, Birthday & 2026 News"
 description: "Wonyoung (장원영) of IVE: age 22, birthday 31 August 2004, IZ*ONE to IVE, \"BANG BANG\" (Song of the Year 2026), AAA 2026 host, Dior and the best songs to start with."
+seoTitle: "Wonyoung (IVE): Age, Birthday & Profile 2026"
+seoDescription: "Jang Won-young (장원영) of IVE: born 31 Aug 2004, age 22. From IZ*ONE to IVE, 'BANG BANG' (Song of the Year 2026), AAA host and songs to start with."
 category: idols
 sticker: cat/party
 image: /photos/cc-star-jang-won-young.webp
