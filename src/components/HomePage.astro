@@ -57,7 +57,7 @@ const seriesRow = seriesDefs.map((x) => { const list = posts.filter((p: any) => 
 // "Most loved" (owner, 12-06): tabs per section, always 5 posts each. Ranked by reactions + comments from /api/popular;
 // posts with no reactions yet fill the rest (newest first), shown with 0 so the box is never empty.
 const secOf = (p: any) => isEurope(p) ? 'europe' : isTravel(p) ? 'travel' : isLearn(p) ? 'learn' : ['idols', 'music', 'dramas', 'beauty'].includes(p.data.category) ? 'culture' : '';
-const loved = secDefs.map((d) => ({ key: d.key, name: d.name, items: posts.filter((p: any) => secOf(p) === d.key).slice(0, 40).map((p: any) => ({ u: href(lang, `posts/${slugOf(p)}/`), t: p.data.title })) })).filter((x) => x.items.length);
+const loved = secDefs.map((d) => ({ key: d.key, name: d.name, items: posts.filter((p: any) => secOf(p) === d.key).map((p: any) => ({ u: href(lang, `posts/${slugOf(p)}/`), t: p.data.title })) })).filter((x) => x.items.length);
 const seenImgs = new Set<string>(); // no repeated thumbnails on one page
 ---
 <Base lang={lang} altPath="" jsonLd={{ '@context': 'https://schema.org', '@graph': [
@@ -106,10 +106,14 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
   })}
 
   <section class="popular" data-popular>
-    <h2>❤️ {t.popular}</h2>
+    <h2>🏆 {tx('Top posts', '인기글')}</h2>
+    <div class="pmode" role="tablist">
+      <button type="button" role="tab" data-pmode="views" aria-selected="true">👀 {tx('Most viewed', '최고 조회수')}</button>
+      <button type="button" role="tab" data-pmode="likes" aria-selected="false">❤️ {tx('Most liked', '최고 좋아요')}</button>
+    </div>
     <div class="ptabs" role="tablist">{loved.map((x, i) => <button type="button" role="tab" data-ptab={x.key} aria-selected={i === 0 ? 'true' : 'false'}>{x.name}</button>)}</div>
     {loved.map((x, i) => (
-      <ol data-plist={x.key} hidden={i !== 0}>{x.items.slice(0, 5).map((it) => <li><a href={it.u}>{it.t}</a><span class="pmeta">❤️ 0 · 💬 0</span></li>)}</ol>
+      <ol data-plist={x.key} hidden={i !== 0}>{x.items.slice(0, 5).map((it) => <li><a href={it.u}>{it.t}</a></li>)}</ol>
     ))}
     <script type="application/json" data-loved set:html={JSON.stringify(Object.fromEntries(loved.map((x) => [x.key, x.items])))} />
   </section>
@@ -136,20 +140,47 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
       tabs.forEach((x) => x.setAttribute('aria-selected', String(x === b)));
       box.querySelectorAll<HTMLElement>('[data-plist]').forEach((l) => { l.hidden = l.dataset.plist !== b.dataset.ptab; });
     }));
-    fetch('/api/popular?limit=20').then((r) => r.ok ? r.json() : []).then((rows: { page: string; reactions: number; comments: number }[]) => {
-      const score = new Map(rows.map((r) => [r.page, r]));
+    // Two rankings (owner, 12-08): "Most viewed" (views, last 30 days, from /api/trending) and "Most liked" (reactions + comments, /api/popular).
+    // Hit paths exist only for /posts/ and /ko/posts/, so other languages are matched by slug (the English page's views).
+    const slugKey = (u: string) => (u.match(/\/posts\/([^/]+)\//) || [])[1] || u;
+    const koPage = document.documentElement.lang === 'ko';
+    let mode = 'views';
+    let viewRank = new Map<string, number>();
+    let likes = new Map<string, { r: number; c: number }>();
+    const render = () => {
       for (const [key, items] of Object.entries(loved)) {
         const list = box.querySelector<HTMLElement>(`[data-plist="${key}"]`); if (!list) continue;
-        const ranked = items.map((it, i) => ({ ...it, i, r: score.get(it.u)?.reactions ?? 0, c: score.get(it.u)?.comments ?? 0 }))
-          .sort((x, y) => (y.r + y.c) - (x.r + x.c) || x.i - y.i).slice(0, 5);
+        const rows = items.map((it, i) => {
+          const k = slugKey(it.u); const l = likes.get(it.u) ?? likes.get(k) ?? { r: 0, c: 0 };
+          return { ...it, i, v: viewRank.get(k) ?? 9999, r: l.r, c: l.c };
+        });
+        const ranked = (mode === 'views'
+          ? rows.sort((x, y) => x.v - y.v || x.i - y.i)
+          : rows.sort((x, y) => (y.r + y.c) - (x.r + x.c) || x.v - y.v || x.i - y.i)).slice(0, 5);
         list.replaceChildren(...ranked.map((it) => {
           const li = document.createElement('li');
-          const a = document.createElement('a'); a.href = it.u; a.textContent = it.t;
-          const meta = document.createElement('span'); meta.className = 'pmeta'; meta.textContent = `❤️ ${it.r} · 💬 ${it.c}`;
-          li.append(a, meta); return li;
+          const a = document.createElement('a'); a.href = it.u; a.textContent = it.t; li.append(a);
+          if (mode === 'likes' && it.r + it.c > 0) { const meta = document.createElement('span'); meta.className = 'pmeta'; meta.textContent = `❤️ ${it.r} · 💬 ${it.c}`; li.append(meta); }
+          if (mode === 'views' && it.v < 9999) { const meta = document.createElement('span'); meta.className = 'pmeta'; meta.textContent = '🔥'; li.append(meta); }
+          return li;
         }));
       }
-    }).catch(() => {});
+    };
+    const modes = box.querySelectorAll<HTMLButtonElement>('[data-pmode]');
+    modes.forEach((b) => b.addEventListener('click', () => {
+      mode = b.dataset.pmode || 'views';
+      modes.forEach((x) => x.setAttribute('aria-selected', String(x === b)));
+      render();
+    }));
+    Promise.all([
+      fetch('/api/trending?days=30').then((r) => r.ok ? r.json() : []).catch(() => []),
+      fetch('/api/popular?limit=20').then((r) => r.ok ? r.json() : []).catch(() => []),
+    ]).then(([trend, pop]: [string[], { page: string; reactions: number; comments: number }[]]) => {
+      const mine = trend.filter((p) => koPage ? p.startsWith('/ko/') : !p.startsWith('/ko/'));
+      [...mine, ...trend].forEach((p, i) => { const k = slugKey(p); if (!viewRank.has(k)) viewRank.set(k, i); });
+      pop.forEach((r) => { likes.set(r.page, { r: r.reactions, c: r.comments }); const k = slugKey(r.page); const o = likes.get(k) ?? { r: 0, c: 0 }; likes.set(k, { r: o.r + r.reactions, c: o.c + r.comments }); });
+      render();
+    });
   }
 </script>
 
@@ -211,6 +242,9 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
     .dsec .grid::-webkit-scrollbar { display:none; }
     .dsec .grid > :global(*) { flex:0 0 80%; scroll-snap-align:start; min-width:0; }
   }
+  .pmode { display:flex; gap:8px; margin:0 0 10px; flex-wrap:wrap; }
+  .pmode button { font:inherit; font-weight:800; font-size:.95rem; padding:7px 14px; border-radius:999px; border:1.5px solid var(--line); background:var(--panel); color:var(--text); cursor:pointer; }
+  .pmode button[aria-selected="true"] { background:var(--accent); border-color:var(--accent); color:#fff; }
   .popular ol { list-style: none; counter-reset: pl; padding: 0; margin: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; }
   .popular ol[hidden] { display: none; }
   .popular :global(li) { counter-increment: pl; display: flex; align-items: center; gap: 10px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 12px; background: var(--card, #fff); }
