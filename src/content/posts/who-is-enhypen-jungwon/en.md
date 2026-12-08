@@ -26,6 +26,7 @@ He's not the oldest member, but he's the one who speaks first. **Jungwon** has l
 | **Stage name** | Jungwon (정원) |
 | **Real name** | Yang Jungwon (양정원) |
 | **Born** | 9 February 2004 |
+| **Age** | 22 (as of December 2026) |
 | **Group** | ENHYPEN, leader. Six members since Heeseung left in March 2026: Jungwon, Jay, Jake, Sunghoon, Sunoo, Ni-ki |
 | **Debut** | 30 November 2020 |
 | **How he got in** | Mnet survival show *I-LAND* (2020), first place in the final line-up |

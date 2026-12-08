@@ -23,6 +23,7 @@ sources:
 |---|---|
 | **Name** | Chou Tzu-yu (周子瑜), stage name Tzuyu (쯔위) |
 | **Born** | 14 June 1999, Tainan, Taiwan |
+| **Age** | 27 (as of December 2026) |
 | **Group** | TWICE (트와이스), JYP Entertainment: maknae |
 | **Debut** | 20 October 2015 |
 | **Solo debut** | 6 September 2024, *abouTZU* |

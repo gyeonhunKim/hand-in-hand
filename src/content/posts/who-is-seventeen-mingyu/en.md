@@ -19,6 +19,7 @@ sources:
 |---|---|
 | **Name** | Kim Min-gyu (김민규) |
 | **Born** | 6 April 1997, Anyang (Gyeonggi) |
+| **Age** | 29 (as of December 2026) |
 | **Group** | SEVENTEEN (세븐틴), PLEDIS Entertainment |
 | **Debut** | 26 May 2015 with "Adore U" |
 | **Unit** | Hip-hop unit (with S.Coups, Wonwoo and Vernon) |

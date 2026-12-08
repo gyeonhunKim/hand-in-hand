@@ -26,6 +26,7 @@ Happy belated birthday, Jin! 🎂 BTS's oldest member turned a year older on **4
 |---|---|
 | **Name** | Kim Seok-jin (김석진), stage name Jin (진) |
 | **Born** | 4 December 1992, Gwacheon, Gyeonggi Province |
+| **Age** | 34 (as of December 2026) |
 | **Group** | BTS (방탄소년단), BIGHIT MUSIC: vocalist, the oldest member (맏형) |
 | **Debut** | 13 June 2013 |
 | **Fandom** | ARMY (아미) |

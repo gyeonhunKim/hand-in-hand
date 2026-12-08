@@ -22,6 +22,7 @@ sources:
 |---|---|
 | **Name** | Christopher Bang, Korean name Bang Chan (방찬) |
 | **Born** | 3 October 1997; grew up in Sydney, Australia |
+| **Age** | 29 (as of December 2026) |
 | **Group** | Stray Kids (스트레이 키즈), JYP Entertainment: leader |
 | **Producing team** | **3RACHA** (with Changbin and Han), Bang Chan as "CB97" |
 | **Debut** | 25 March 2018 |

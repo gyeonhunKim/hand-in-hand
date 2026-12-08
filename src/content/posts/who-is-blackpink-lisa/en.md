@@ -23,6 +23,7 @@ sources:
 |---|---|
 | **Name** | Lalisa Manobal (리사) |
 | **Born** | 27 March 1997, Buriram, Thailand |
+| **Age** | 29 (as of December 2026) |
 | **Group** | BLACKPINK, YG Entertainment: main dancer, rapper, maknae (youngest) |
 | **Solo label** | LLOUD, her own company |
 | **Debut** | 8 August 2016 |

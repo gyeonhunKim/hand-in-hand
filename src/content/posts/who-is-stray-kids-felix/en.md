@@ -24,6 +24,7 @@ sources:
 |---|---|
 | **Name** | Felix Lee; Korean name Lee Yong-bok (이용복) |
 | **Born** | 15 September 2000, Sydney, Australia |
+| **Age** | 26 (as of December 2026) |
 | **Group** | Stray Kids (스트레이 키즈), JYP Entertainment: rapper, dancer |
 | **Debut** | 25 March 2018 |
 | **Fandom** | STAY (스테이) |

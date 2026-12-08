@@ -23,6 +23,7 @@ sources:
 |---|---|
 | **Name** | Kwon Soon-young (권순영), stage name Hoshi (호시) |
 | **Born** | 15 June 1996, Namyangju, Gyeonggi Province |
+| **Age** | 30 (as of December 2026) |
 | **Group** | SEVENTEEN (세븐틴), Pledis Entertainment: performance team leader |
 | **Debut** | 26 May 2015 |
 | **Fandom** | CARAT (캐럿) |

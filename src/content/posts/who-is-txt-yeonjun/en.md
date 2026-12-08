@@ -21,6 +21,7 @@ sources:
 |---|---|
 | **Name** | Choi Yeon-jun (최연준), stage name Yeonjun (연준) |
 | **Born** | 13 September 1999, Seoul |
+| **Age** | 27 (as of December 2026) |
 | **Group** | TOMORROW X TOGETHER (투모로우바이투게더), BIGHIT MUSIC: eldest member, dancer, rapper, vocalist |
 | **Debut** | 4 March 2019 |
 | **Fandom** | MOA (모아) |

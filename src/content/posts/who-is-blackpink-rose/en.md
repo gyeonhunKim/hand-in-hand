@@ -27,6 +27,7 @@ sources:
 |---|---|
 | **Name** | Roseanne Park (박채영), stage name Rosé (로제) |
 | **Born** | 11 February 1997, Auckland, New Zealand; grew up in Melbourne, Australia |
+| **Age** | 29 (as of December 2026) |
 | **Group** | BLACKPINK, YG Entertainment: main vocalist |
 | **Solo label** | THEBLACKLABEL, with Atlantic Records |
 | **Debut** | 8 August 2016 |

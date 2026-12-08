@@ -23,6 +23,7 @@ Ask international aespa fans who carries the high notes, and the answer comes fa
 | **Stage name** | Ningning (닝닝) |
 | **Real name** | Ning Yizhuo (宁艺卓) |
 | **Born** | 23 October 2002, Harbin, China |
+| **Age** | 24 (as of December 2026) |
 | **Group** | aespa (SM Entertainment): Karina, Giselle, Winter, Ningning |
 | **Position** | Main vocal, maknae (youngest) |
 | **Debut** | 17 November 2020, with "Black Mamba" |

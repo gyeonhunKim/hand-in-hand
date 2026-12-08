@@ -25,6 +25,7 @@ sources:
 |---|---|
 | **Name** | Hwang Hyun-jin (황현진), stage name Hyunjin (현진) |
 | **Born** | 20 March 2000, Seoul |
+| **Age** | 26 (as of December 2026) |
 | **Group** | Stray Kids (스트레이 키즈), JYP Entertainment: main dancer, vocalist, rapper |
 | **Debut** | 25 March 2018 |
 | **Fandom** | STAY (스테이) |

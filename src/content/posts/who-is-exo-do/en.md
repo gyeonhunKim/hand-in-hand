@@ -25,6 +25,7 @@ sources:
 |---|---|
 | **Name** | Doh Kyung-soo (도경수), stage name D.O. |
 | **Born** | 12 January 1993, Seoul |
+| **Age** | 33 (as of December 2026) |
 | **Group** | EXO (debuted 2012) |
 | **Also** | Actor in films and dramas; solo singer |
 

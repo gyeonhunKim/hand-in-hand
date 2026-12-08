@@ -22,6 +22,7 @@ sources:
 |---|---|
 | **Name** | Kim Jennie (김제니) |
 | **Born** | 16 January 1996, Seoul |
+| **Age** | 30 (as of December 2026) |
 | **Grew up** | Seoul, then several years of school in New Zealand as a child |
 | **Group** | BLACKPINK, YG Entertainment: rapper, vocalist |
 | **Solo label** | OA (ODD ATELIER), her own company, founded in 2023 |

@@ -21,6 +21,7 @@ sources:
 |---|---|
 | **Name** | An Yu-jin (안유진) |
 | **Born** | 1 September 2003, Daejeon |
+| **Age** | 23 (as of December 2026) |
 | **Group** | IVE (아이브), Starship Entertainment: leader, vocalist |
 | **Debut** | 2018 with IZ*ONE; 1 December 2021 with IVE |
 | **Fandom** | DIVE (다이브) |

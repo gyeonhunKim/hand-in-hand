@@ -23,6 +23,7 @@ sources:
 |---|---|
 | **Name** | Kim Nam-joon (김남준), stage name RM (formerly Rap Monster) |
 | **Born** | 12 September 1994, Ilsan, Goyang (Gyeonggi Province) |
+| **Age** | 32 (as of December 2026) |
 | **Group** | BTS (방탄소년단), BIGHIT MUSIC: leader, rapper |
 | **Debut** | 13 June 2013 |
 | **Fandom** | ARMY (아미) |

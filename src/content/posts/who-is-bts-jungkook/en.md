@@ -24,6 +24,7 @@ sources:
 |---|---|
 | **Name** | Jeon Jung-kook (전정국), stage name Jung Kook (정국) |
 | **Born** | 1 September 1997, Busan |
+| **Age** | 29 (as of December 2026) |
 | **Group** | BTS (방탄소년단), BIGHIT MUSIC: main vocalist, youngest member |
 | **Debut** | 13 June 2013 |
 | **Fandom** | ARMY (아미) |

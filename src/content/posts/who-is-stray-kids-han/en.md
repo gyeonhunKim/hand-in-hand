@@ -18,6 +18,7 @@ sources:
 |---|---|
 | **Name** | Han Ji-sung (한지성), stage name Han |
 | **Born** | 14 September 2000, Incheon |
+| **Age** | 26 (as of December 2026) |
 | **Group** | Stray Kids (스트레이 키즈), JYP Entertainment |
 | **Debut** | 25 March 2018 with "District 9" |
 | **Role** | Rapper, vocalist, songwriter and producer |

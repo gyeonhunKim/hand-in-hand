@@ -22,6 +22,7 @@ sources:
 |---|---|
 | **Name** | Hirai Momo (平井もも), Korean: 히라이 모모 |
 | **Born** | 9 November 1996, Kyotanabe, Kyoto, Japan |
+| **Age** | 30 (as of December 2026) |
 | **Group** | TWICE (트와이스), JYP Entertainment: main dancer |
 | **Unit** | MISAMO (with Mina and Sana) |
 | **Debut** | 20 October 2015 |

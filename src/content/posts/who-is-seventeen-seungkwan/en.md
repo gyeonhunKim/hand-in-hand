@@ -26,6 +26,7 @@ If you've watched any SEVENTEEN variety clip, you've probably laughed at **Seung
 |---|---|
 | **Name** | Boo Seung-kwan (부승관), stage name Seungkwan |
 | **Born** | 16 January 1998, Busan; grew up on **Jeju Island** |
+| **Age** | 28 (as of December 2026) |
 | **Group** | SEVENTEEN (vocal team) |
 | **Units** | BSS (with Hoshi and DK), DK X Seungkwan |
 

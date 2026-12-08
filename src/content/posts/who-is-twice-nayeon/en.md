@@ -23,6 +23,7 @@ sources:
 |---|---|
 | **Name** | Im Na-yeon (임나연), stage name Nayeon (나연) |
 | **Born** | 22 September 1995, Seoul |
+| **Age** | 31 (as of December 2026) |
 | **Group** | TWICE (트와이스), JYP Entertainment: eldest member, lead vocalist |
 | **Debut** | 20 October 2015 |
 | **Fandom** | ONCE (원스) |

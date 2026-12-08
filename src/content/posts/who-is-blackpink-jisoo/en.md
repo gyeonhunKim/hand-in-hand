@@ -27,6 +27,7 @@ sources:
 |---|---|
 | **Name** | Kim Ji-soo (김지수), stage name Jisoo |
 | **Born** | 3 January 1995 |
+| **Age** | 31 (as of December 2026) |
 | **Group** | BLACKPINK (debuted 2016), oldest member |
 | **Label** | Her own company **BLISSOO** for solo work ("bliss" + Jisoo) |
 | **Also** | Actor in dramas and film |

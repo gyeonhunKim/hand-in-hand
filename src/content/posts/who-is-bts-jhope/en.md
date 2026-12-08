@@ -24,6 +24,7 @@ sources:
 |---|---|
 | **Name** | Jung Ho-seok (정호석), stage name j-hope (제이홉) |
 | **Born** | 18 February 1994, Gwangju |
+| **Age** | 32 (as of December 2026) |
 | **Group** | BTS (방탄소년단), BIGHIT MUSIC: rapper, main dancer |
 | **Debut** | 13 June 2013 |
 | **Fandom** | ARMY (아미) |

@@ -103,6 +103,7 @@ Whoever picks up lane A next: start here.
 - **P (promo / social, owner 2026-12-07 corrected):** Metricool (brand Kchingu, blogId 8587258): IG + FB + TikTok + YouTube Shorts + Pinterest; daily scheduled check keeps 3 days covered. Carousels/shorts link to published posts only.
 
 ## In progress
+- 12-08 A: added "Age" row (en) / "나이" row (ko) to 32 who-is profile tables, "as of December 2026" (Dec birthdays: Ni-ki, V, Sana say "turning N on …"). Update in January (new year = new ages for Jan–Nov birthdays as they pass) or switch to birth year only.
 - 12-08 A: zh batch 4: seongsu/gangnam/itaewon where-to-eat (zh total 15). devils-plan-best-season en/ko pick changed to Season 3 (owner ranks it #1); S1 kept as "best place to start". Other langs of that post still say S1.
 - 12-08 A: zh batch 3: myeongdong/hongdae where-to-eat routes, daiso-korea-beauty-guide, kbeauty-sunscreen-guide (zh.md). zh total 12 posts.
 - 12-08 A: new post best-korean-survival-shows (en+ko), owner's ranking: DP3 > The Genius > Society Game > Bloody Game 3 > 공범. Note: devils-plan-best-season still says "our pick: Season 1"; owner ranks S3 first; ask owner before changing.

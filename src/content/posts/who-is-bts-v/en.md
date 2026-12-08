@@ -24,6 +24,7 @@ sources:
 |---|---|
 | **Name** | Kim Tae-hyung (김태형), stage name V (뷔) |
 | **Born** | 30 December 1995, Daegu; grew up in Geochang, South Gyeongsang |
+| **Age** | 30, turning 31 on 30 December 2026 |
 | **Group** | BTS (방탄소년단), BIGHIT MUSIC: vocalist |
 | **Debut** | 13 June 2013 |
 | **Fandom** | ARMY (아미) |

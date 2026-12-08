@@ -21,6 +21,7 @@ ILLIT exploded in 2024 with one song, **"Magnetic"**. Since then, international 
 |---|---|
 | **Stage name** | Wonhee (원희) |
 | **Born** | 26 June 2007, Busan, Korea |
+| **Age** | 19 (as of December 2026) |
 | **Group** | ILLIT (BELIFT LAB / HYBE): Yunah, Minju, Moka, Wonhee, Iroha |
 | **Debut** | 25 March 2024, with *SUPER REAL ME* and "Magnetic" |
 

@@ -27,6 +27,7 @@ He's not the leader and he's not the oldest. He's the **maknae** (막내, younge
 | **Stage name** | Ni-ki (니키 / ニキ) |
 | **Real name** | Nishimura Riki (西村力) |
 | **Born** | 9 December 2005, Okayama, Japan |
+| **Age** | 20, turning 21 on 9 December 2026 |
 | **Group** | ENHYPEN, the youngest. Six members since Heeseung left in March 2026: Jungwon, Jay, Jake, Sunghoon, Sunoo, Ni-ki |
 | **Debut** | 30 November 2020 |
 | **How he got in** | Mnet survival show *I-LAND* (2020), picked as the final member |

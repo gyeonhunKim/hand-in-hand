@@ -24,6 +24,7 @@ sources:
 |---|---|
 | **Name** | Min Yoon-gi (민윤기), stage names SUGA and Agust D |
 | **Born** | 9 March 1993, Daegu |
+| **Age** | 33 (as of December 2026) |
 | **Group** | BTS (방탄소년단), BIGHIT MUSIC: rapper, producer |
 | **Debut** | 13 June 2013 |
 | **Fandom** | ARMY (아미) |

@@ -26,6 +26,7 @@ sources:
 |---|---|
 | **Name** | Jang Won-young (장원영) |
 | **Born** | 31 August 2004, Seoul |
+| **Age** | 22 (as of December 2026) |
 | **Group** | IVE (아이브), Starship Entertainment |
 | **Before IVE** | IZ*ONE (2018–2021), formed on the show *Produce 48* |
 | **IVE debut** | 1 December 2021 with "ELEVEN" |

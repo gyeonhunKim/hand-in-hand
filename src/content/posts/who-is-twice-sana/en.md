@@ -24,6 +24,7 @@ sources:
 |---|---|
 | **Name** | Minatozaki Sana (湊﨑紗夏), Korean: 미나토자키 사나 |
 | **Born** | 29 December 1996, Osaka, Japan |
+| **Age** | 29, turning 30 on 29 December 2026 |
 | **Group** | TWICE (트와이스), JYP Entertainment |
 | **Unit** | MISAMO (with Mina and Momo) |
 | **Debut** | 20 October 2015 |

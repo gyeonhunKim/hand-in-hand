@@ -25,6 +25,7 @@ sources:
 |---|---|
 | **Name** | Park Ji-min (박지민), stage name Jimin (지민) |
 | **Born** | 13 October 1995, Busan |
+| **Age** | 31 (as of December 2026) |
 | **Group** | BTS (방탄소년단), BIGHIT MUSIC: vocalist, dancer |
 | **Debut** | 13 June 2013 |
 | **Fandom** | ARMY (아미) |

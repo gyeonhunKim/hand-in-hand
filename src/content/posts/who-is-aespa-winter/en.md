@@ -27,6 +27,7 @@ sources:
 |---|---|
 | **Name** | Kim Min-jeong (김민정), stage name Winter (윈터) |
 | **Born** | 1 January 2001, Busan; grew up in Yangsan, South Gyeongsang |
+| **Age** | 25 (as of December 2026) |
 | **Group** | aespa (에스파), SM Entertainment |
 | **Debut** | 17 November 2020 with "Black Mamba" |
 | **Members** | Karina, Giselle, Winter, Ningning |

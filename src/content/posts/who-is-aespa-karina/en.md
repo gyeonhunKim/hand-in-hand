@@ -23,6 +23,7 @@ sources:
 |---|---|
 | **Name** | Yu Ji-min (유지민), stage name Karina (카리나) |
 | **Born** | 11 April 2000, Suwon, Gyeonggi Province |
+| **Age** | 26 (as of December 2026) |
 | **Group** | aespa (에스파), SM Entertainment: leader, main dancer |
 | **Debut** | 17 November 2020 with "Black Mamba" |
 | **Members** | Karina, Giselle, Winter, Ningning |
