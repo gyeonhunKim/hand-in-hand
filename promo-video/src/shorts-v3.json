@@ -1785,5 +1785,546 @@
       "cta": "kchingu.net · link in bio",
       "mascot": "mina"
     }
+  ],
+  "j27-word-newyear": [
+    {
+      "theme": "gold",
+      "emoji": "🤫",
+      "t": "Koreans don't say [\"Happy New Year\"]"
+    },
+    {
+      "big": "새해 복 많이 받으세요",
+      "sub": "sae-hae bok ma-ni ba-deu-se-yo",
+      "t": "They say [this] 🎍"
+    },
+    {
+      "n": 1,
+      "big": "복",
+      "sub": "bok · luck, blessings",
+      "t": "= [Receive a lot of luck] in the new year"
+    },
+    {
+      "n": 2,
+      "big": "새해 복 많이 받아!",
+      "sub": "ba-da · to friends",
+      "t": "To friends: [drop the -세요]"
+    },
+    {
+      "emoji": "💬",
+      "t": "Type it [in the comments] 👇",
+      "cta": "New Year in Korean · link in bio",
+      "mascot": "mina"
+    }
+  ],
+  "j27-winter-birthday": [
+    {
+      "theme": "blue",
+      "emoji": "❄️🎂",
+      "t": "Whose birthday is [1 January]?"
+    },
+    {
+      "big": "윈터",
+      "sub": "Winter · aespa",
+      "t": "aespa's [Winter]!"
+    },
+    {
+      "n": 1,
+      "big": "김민정",
+      "sub": "Kim Min-jeong",
+      "t": "Her [real name]"
+    },
+    {
+      "n": 2,
+      "big": "2020",
+      "sub": "17 November · Black Mamba",
+      "t": "[Debut] with aespa"
+    },
+    {
+      "n": 3,
+      "emoji": "🗓️",
+      "t": "Born on [New Year's Day], in the middle of winter"
+    },
+    {
+      "big": "윈터야 생일 축하해!",
+      "sub": "Happy birthday, Winter!",
+      "t": "Say it [in Korean] 🎉"
+    },
+    {
+      "emoji": "💙",
+      "t": "Her solo songs + [where to start]",
+      "cta": "Who is Winter? · link in bio",
+      "mascot": "mina"
+    }
+  ],
+  "j27-word-nunchi": [
+    {
+      "theme": "teal",
+      "emoji": "👀",
+      "t": "A Korean word [English doesn't have]"
+    },
+    {
+      "big": "눈치",
+      "sub": "nunchi",
+      "t": "= [reading the room]"
+    },
+    {
+      "n": 1,
+      "big": "눈치 없어",
+      "sub": "nunchi eopseo",
+      "t": "[\"You can't read the room\"]"
+    },
+    {
+      "n": 2,
+      "big": "눈치 빠르다",
+      "sub": "nunchi ppareuda",
+      "t": "[Quick] to pick up on things"
+    },
+    {
+      "emoji": "🤔",
+      "t": "Which one [are you]? 👇",
+      "cta": "Learn Korean · link in bio",
+      "mascot": "mina"
+    }
+  ],
+  "j27-golden-disc": [
+    {
+      "theme": "gold",
+      "emoji": "🏆",
+      "t": "K-pop's [first big award show] of 2027"
+    },
+    {
+      "big": "골든디스크",
+      "sub": "Golden Disc Awards · 41st",
+      "t": "The [41st Golden Disc Awards]"
+    },
+    {
+      "n": 1,
+      "emoji": "🇻🇳",
+      "t": "This year in [Hanoi, Vietnam]"
+    },
+    {
+      "n": 2,
+      "big": "9–10 Jan",
+      "sub": "two nights",
+      "t": "[Two days] of shows"
+    },
+    {
+      "emoji": "👇",
+      "t": "Who do you [want to win]?",
+      "cta": "All year-end shows · link in bio",
+      "mascot": "mina"
+    }
+  ],
+  "j27-tool-korean-name": [
+    {
+      "theme": "pink",
+      "emoji": "✍️",
+      "t": "What's [your name] in Korean?"
+    },
+    {
+      "screen": "kn-1",
+      "t": "Type it in [the box]"
+    },
+    {
+      "screen": "kn-2",
+      "zoom": [
+        0.5,
+        0.6,
+        1.25
+      ],
+      "t": "See it in [Hangul] in one second"
+    },
+    {
+      "screen": "kn-3",
+      "tap": [
+        0.38,
+        0.56
+      ],
+      "t": "Tap 🔊 to [hear it]"
+    },
+    {
+      "emoji": "💬",
+      "t": "Free, 400+ names. Or [comment yours] 👇",
+      "cta": "Your name in Korean · link in bio",
+      "mascot": "mina"
+    }
+  ],
+  "j27-word-jeong": [
+    {
+      "theme": "food",
+      "emoji": "🫶",
+      "t": "The Korean feeling [with no English word]"
+    },
+    {
+      "big": "정",
+      "sub": "jeong",
+      "t": "Deep, warm [attachment]"
+    },
+    {
+      "n": 1,
+      "emoji": "⏳",
+      "t": "It [grows over time]: people, even places"
+    },
+    {
+      "n": 2,
+      "big": "정 들었나 봐",
+      "sub": "jeong deureonna bwa",
+      "t": "[\"I guess I've grown attached\"]"
+    },
+    {
+      "emoji": "🍫",
+      "t": "Ask a Korean about [Choco Pie] 😄",
+      "cta": "Learn Korean · link in bio",
+      "mascot": "mina"
+    }
+  ],
+  "j27-do-birthday": [
+    {
+      "theme": "night",
+      "emoji": "🐧🎂",
+      "t": "Idol on stage, [actor on screen]"
+    },
+    {
+      "big": "디오",
+      "sub": "D.O. · EXO",
+      "t": "EXO's [D.O.], birthday 12 January"
+    },
+    {
+      "n": 1,
+      "big": "도경수",
+      "sub": "Doh Kyung-soo",
+      "t": "His [real name]"
+    },
+    {
+      "n": 2,
+      "emoji": "👑",
+      "t": "Start with [100 Days My Prince] (2018)"
+    },
+    {
+      "n": 3,
+      "emoji": "🎬",
+      "t": "Then: [Swing Kids], [The Moon]"
+    },
+    {
+      "big": "연기돌",
+      "sub": "yeongidol",
+      "t": "An idol who's a [real actor]"
+    },
+    {
+      "emoji": "🎂",
+      "t": "All his dramas + films",
+      "cta": "Who is D.O.? · link in bio",
+      "mascot": "mina"
+    }
+  ],
+  "j27-rules-korean-age": [
+    {
+      "theme": "blue",
+      "emoji": "🤯",
+      "t": "Born 31 December. Next day: [2 years old?!]"
+    },
+    {
+      "big": "세는 나이",
+      "sub": "the old \"Korean age\"",
+      "t": "+1 at birth, [+1 every New Year]"
+    },
+    {
+      "n": 1,
+      "big": "만 나이",
+      "sub": "man nai · international age",
+      "t": "Official since [28 June 2023]"
+    },
+    {
+      "n": 2,
+      "emoji": "🙋",
+      "t": "So why do Koreans [still ask your age]?"
+    },
+    {
+      "n": 3,
+      "big": "오빠 · 언니",
+      "sub": "oppa · eonni",
+      "t": "Age decides [how you talk]"
+    },
+    {
+      "emoji": "👇",
+      "t": "How old [would you be]?",
+      "cta": "Korean age explained · link in bio",
+      "mascot": "mina"
+    }
+  ],
+  "j27-seungkwan-birthday": [
+    {
+      "theme": "food",
+      "emoji": "🍊🎂",
+      "t": "The SEVENTEEN member [you laugh at first]"
+    },
+    {
+      "big": "승관",
+      "sub": "Seungkwan · SEVENTEEN",
+      "t": "[Seungkwan], birthday 16 January"
+    },
+    {
+      "n": 1,
+      "emoji": "🏝️",
+      "t": "Grew up on [Jeju Island]"
+    },
+    {
+      "n": 2,
+      "emoji": "✊",
+      "t": "BSS with Hoshi + DK: [\"Fighting\"]"
+    },
+    {
+      "n": 3,
+      "emoji": "🎧",
+      "t": "Fan-favourite OST: [\"Go\"]"
+    },
+    {
+      "big": "승관아 생일 축하해!",
+      "sub": "Happy birthday, Seungkwan!",
+      "t": "Say it [in Korean] 🎉"
+    },
+    {
+      "emoji": "🍊",
+      "t": "Songs to start with + [Jeju places]",
+      "cta": "Who is Seungkwan? · link in bio",
+      "mascot": "mina"
+    }
+  ],
+  "j27-zb1-comeback": [
+    {
+      "theme": "teal",
+      "emoji": "📀",
+      "t": "ZEROSE, [18 January] is coming"
+    },
+    {
+      "big": "제베원",
+      "sub": "ZEROBASEONE · ZB1",
+      "t": "[ZEROBASEONE] comeback"
+    },
+    {
+      "n": 1,
+      "emoji": "📺",
+      "t": "Picked on [Boys Planet] (2023)"
+    },
+    {
+      "n": 2,
+      "big": "In Bloom",
+      "sub": "10 July 2023",
+      "t": "Their [debut song]"
+    },
+    {
+      "n": 3,
+      "emoji": "💿",
+      "t": "New album: [18 January 2027]"
+    },
+    {
+      "emoji": "🎧",
+      "t": "Members, songs + [Seoul tour dates]",
+      "cta": "Who are ZB1? · link in bio",
+      "mascot": "mina"
+    }
+  ],
+  "j27-word-hwaiting": [
+    {
+      "theme": "gold",
+      "emoji": "✊",
+      "t": "Koreans shout [\"fighting!\"] but nobody fights"
+    },
+    {
+      "big": "화이팅",
+      "sub": "hwaiting",
+      "t": "= [you can do it!]"
+    },
+    {
+      "n": 1,
+      "emoji": "📝",
+      "t": "Before exams, games, [concerts]"
+    },
+    {
+      "n": 2,
+      "big": "시험 화이팅!",
+      "sub": "siheom hwaiting!",
+      "t": "[\"Good luck on your exam!\"]"
+    },
+    {
+      "emoji": "💪",
+      "t": "What do you need [hwaiting] for? 👇",
+      "cta": "Learn Korean · link in bio",
+      "mascot": "mina"
+    }
+  ],
+  "j27-rules-january": [
+    {
+      "theme": "blue",
+      "emoji": "🥶",
+      "t": "Going to Korea [in January]?"
+    },
+    {
+      "n": 1,
+      "big": "0°C",
+      "sub": "nights −5 to −10°C",
+      "t": "Seoul by day: [around zero]"
+    },
+    {
+      "n": 2,
+      "big": "롱패딩",
+      "sub": "rong paeding",
+      "t": "Pack the [long padded coat]"
+    },
+    {
+      "n": 3,
+      "big": "핫팩",
+      "sub": "hat paek · hand warmers",
+      "t": "Buy at any [convenience store]"
+    },
+    {
+      "n": 4,
+      "emoji": "💧",
+      "t": "Lip balm: the air is [very dry]"
+    },
+    {
+      "emoji": "❄️",
+      "t": "Cheap, uncrowded, [snowy palaces]",
+      "cta": "Korea in January · link in bio",
+      "mascot": "mina"
+    }
+  ],
+  "j27-rules-tteokguk": [
+    {
+      "theme": "food",
+      "emoji": "🍲",
+      "t": "A Korean asks: [\"How many bowls?\"]"
+    },
+    {
+      "big": "떡국 몇 그릇 먹었어?",
+      "sub": "tteokguk myeot geureut meogeosseo?",
+      "t": "How many bowls of [rice cake soup]?"
+    },
+    {
+      "n": 1,
+      "emoji": "🎂",
+      "t": "Real meaning: [How old are you?]"
+    },
+    {
+      "n": 2,
+      "emoji": "🥣",
+      "t": "Tteokguk on Seollal = [one year older]"
+    },
+    {
+      "n": 3,
+      "big": "설날",
+      "sub": "Seollal · 7 Feb 2027",
+      "t": "Lunar New Year: [Sunday 7 February]"
+    },
+    {
+      "emoji": "👇",
+      "t": "Your answer? [How many bowls?]",
+      "cta": "Seollal explained · link in bio",
+      "mascot": "mina"
+    }
+  ],
+  "j27-sullyoon-birthday": [
+    {
+      "theme": "pink",
+      "emoji": "🎂",
+      "t": "NSWER, [26 January] is her day"
+    },
+    {
+      "big": "설윤",
+      "sub": "Sullyoon · NMIXX",
+      "t": "NMIXX's [Sullyoon]"
+    },
+    {
+      "n": 1,
+      "emoji": "🎧",
+      "t": "JYP's girl group [after ITZY]"
+    },
+    {
+      "n": 2,
+      "big": "O.O",
+      "sub": "22 February 2022",
+      "t": "[Debut song]"
+    },
+    {
+      "n": 3,
+      "big": "장카설",
+      "sub": "Jang · Ka · Seol",
+      "t": "The [\"설\"] in this fan word"
+    },
+    {
+      "big": "설윤아 생일 축하해!",
+      "sub": "Happy birthday, Sullyoon!",
+      "t": "Say it [in Korean] 🎉"
+    },
+    {
+      "emoji": "💗",
+      "t": "Members + [songs to start with]",
+      "cta": "Who are NMIXX? · link in bio",
+      "mascot": "mina"
+    }
+  ],
+  "j27-tool-planner": [
+    {
+      "theme": "teal",
+      "screen": "plan-1",
+      "t": "Plan a [K-drama trip] in 1 minute 🎬"
+    },
+    {
+      "screen": "plan-3",
+      "t": "Tap the [dramas] you love"
+    },
+    {
+      "screen": "plan-5",
+      "t": "Then [Make my plan] →"
+    },
+    {
+      "screen": "plan-6",
+      "t": "A [day-by-day route] + taxi cards 🚕"
+    },
+    {
+      "emoji": "🧧",
+      "t": "Tip: avoid [Seollal week] (6–9 Feb)",
+      "cta": "Free trip planner · link in bio",
+      "mascot": "mina"
+    }
+  ],
+  "j27-miyeon-birthday": [
+    {
+      "theme": "night",
+      "emoji": "🎂",
+      "t": "Neverland, [31 January] is Miyeon's day"
+    },
+    {
+      "big": "미연",
+      "sub": "Miyeon · i-dle",
+      "t": "i-dle's [Miyeon]"
+    },
+    {
+      "n": 1,
+      "emoji": "🎤",
+      "t": "Main vocal: [soft, clear voice]"
+    },
+    {
+      "n": 2,
+      "big": "LATATA",
+      "sub": "2 May 2018",
+      "t": "The group's [debut]"
+    },
+    {
+      "n": 3,
+      "emoji": "✨",
+      "t": "(G)I-DLE is [i-dle] since May 2025"
+    },
+    {
+      "big": "미연아 생일 축하해!",
+      "sub": "Happy birthday, Miyeon!",
+      "t": "Say it [in Korean] 🎉"
+    },
+    {
+      "emoji": "💜",
+      "t": "All 5 members + [songs to start with]",
+      "cta": "Who are i-dle? · link in bio",
+      "mascot": "mina"
+    }
   ]
 }
