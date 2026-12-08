@@ -1669,5 +1669,121 @@
       "cta": "Learn Korean · link in bio",
       "mascot": "mina"
     }
+  ],
+  "w52-brand-who": [
+    {
+      "theme": "night",
+      "emoji": "🤨",
+      "t": "That Korean idol you just scrolled past… [do you even know who they are?]"
+    },
+    {
+      "emoji": "🫣",
+      "t": "Name? Group? [Which generation?] …nothing? 😶"
+    },
+    {
+      "screen": "br-gen-1",
+      "t": "A Korean sorted out [the whole K-pop family tree]"
+    },
+    {
+      "screen": "br-gen-2",
+      "zoom": [
+        0.5,
+        0.45,
+        1.15
+      ],
+      "t": "[1st to 5th gen]: who's who, on one page"
+    },
+    {
+      "screen": "br-film-1",
+      "t": "Then go see it: [K-drama spots] + [Korea travel] guides 🧳"
+    },
+    {
+      "screen": "br-shop-1",
+      "t": "[What to buy in Korea]: K-beauty, snacks, tax refund 🛍️"
+    },
+    {
+      "screen": "br-langs",
+      "tap": [
+        0.88,
+        0.48
+      ],
+      "zoom": [
+        0.85,
+        0.42,
+        1.45
+      ],
+      "t": "All in [8 languages] 🌏"
+    },
+    {
+      "emoji": "🇰🇷",
+      "t": "Your Korean friend for [K-pop, travel & shopping]",
+      "cta": "kchingu.net · link in bio",
+      "mascot": "mina"
+    }
+  ],
+  "w52-brand-quiz": [
+    {
+      "theme": "pink",
+      "emoji": "😏",
+      "t": "Big K-pop fan? [3 questions.] No Googling."
+    },
+    {
+      "n": 1,
+      "big": "막내",
+      "sub": "maknae",
+      "t": "What's a 막내? → [the youngest member]"
+    },
+    {
+      "n": 2,
+      "big": "4th gen?",
+      "sub": "Stray Kids · ATEEZ · aespa",
+      "t": "Which generation? → [4th gen]"
+    },
+    {
+      "n": 3,
+      "big": "2013",
+      "sub": "13 June",
+      "t": "BTS debut year? → [2013]"
+    },
+    {
+      "emoji": "🫠",
+      "t": "Missed one? [A Korean explains it all] for you"
+    },
+    {
+      "screen": "br-gen-2",
+      "zoom": [
+        0.5,
+        0.45,
+        1.15
+      ],
+      "t": "The [K-pop family tree], gen by gen"
+    },
+    {
+      "screen": "br-film-1",
+      "t": "Then go see it: [K-drama spots] + [Korea travel] guides 🧳"
+    },
+    {
+      "screen": "br-shop-1",
+      "t": "[What to buy in Korea]: K-beauty, snacks, tax refund 🛍️"
+    },
+    {
+      "screen": "br-langs",
+      "tap": [
+        0.88,
+        0.48
+      ],
+      "zoom": [
+        0.85,
+        0.42,
+        1.45
+      ],
+      "t": "All in [8 languages] 🌏"
+    },
+    {
+      "emoji": "🇰🇷",
+      "t": "Your Korean friend for [K-pop, travel & shopping]",
+      "cta": "kchingu.net · link in bio",
+      "mascot": "mina"
+    }
   ]
 }
