@@ -30,7 +30,7 @@ const canonical = new URL(canonicalPath ?? Astro.url.pathname, Astro.site);
 const altUrl = altPath === null ? null : new URL(href(other, altPath ?? ''), Astro.site);
 const ogImage = new URL(image ?? `${import.meta.env.BASE_URL}stickers/hanbok.webp`, Astro.site);
 const path = Astro.url.pathname;
-const NAV_ICON: Record<string, string> = { filming: 'clapper', travel: 'plane', learn: 'flag', free: 'map', kpop: 'headphones', dramas: 'tv', top5: 'popcorn', quiz: 'camera', news: 'tv', beauty: 'lipstick', events: 'signpost', planner: 'map', europe: 'globe' };
+const NAV_ICON: Record<string, string> = { filming: 'clapper', travel: 'plane', learn: 'flag', free: 'map', kpop: 'headphones', dramas: 'tv', top5: 'popcorn', quiz: 'camera', news: 'tv', beauty: 'lipstick', events: 'signpost', planner: 'map', europe: 'globe', shopping: 'suitcase' };
 // Header profile panel (click 👤): short summary + way into the full My KChingu page.
 const ME_T = {
   en: { guest: 'Guest', named: '{n}', sub: 'Synced on all your devices', subGuest: 'Saved in this browser only', saved: 'Saved', words: 'Words', streak: 'Day streak',
@@ -58,9 +58,9 @@ const ME_T = {
 // The four main sections (same as the homepage doors).
 const nav: { key: string; to: string; en?: string; ko?: string; ja?: string; id?: string; hu?: string; de?: string; es?: string }[] = [
   { key: 'travel', to: 'topics/travel/' },
+  { key: 'shopping', to: 'korea-shopping/', en: 'Shopping', ko: '한국 쇼핑', ja: 'ショッピング', id: 'Belanja', hu: 'Vásárlás', de: 'Shopping', es: 'Compras' },
   { key: 'kpop', to: 'topics/kpop/', en: 'K-Culture', ko: 'K-컬처', ja: 'Kカルチャー', id: 'K-Culture', hu: 'K-kultúra', de: 'K-Kultur', es: 'K-Cultura' },
   { key: 'learn', to: 'learn/' },
-  { key: 'europe', to: 'from-europe/', en: 'My Life in Europe', ko: '나의 유럽 생활', ja: 'ヨーロッパ暮らし', id: 'Hidupku di Eropa', hu: 'Életem Európában', de: 'Mein Leben in Europa', es: 'Mi vida en Europa' },
 ];
 ---
 <!doctype html>

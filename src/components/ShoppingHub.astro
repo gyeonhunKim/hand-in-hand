@@ -1,0 +1,47 @@
+---
+// /korea-shopping/: hand-picked shopping guides (what to buy, K-beauty, gadgets, snacks, fashion), grouped by section.
+// Only published posts show; other languages fall back to the English post when there's no translation.
+import Base from '../layouts/Base.astro';
+import PostCard from './PostCard.astro';
+import { href, type Lang } from '../i18n/ui';
+import { listPosts, postSlug } from '../lib/posts';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const L = (o: Record<string, string>) => o[lang] ?? o.en;
+const SECTIONS: { title: Record<string, string>; slugs: string[] }[] = [
+  { title: { en: '🛍️ Start here', ko: '🛍️ 여기서 시작', ja: '🛍️ まずはここから', id: '🛍️ Mulai di sini', hu: '🛍️ Kezdd itt', de: '🛍️ Hier anfangen', es: '🛍️ Empieza aquí' },
+    slugs: ['what-to-buy-in-korea', 'korea-tax-refund-shopping-guide', 'top5-korean-shopping-phrases'] },
+  { title: { en: '💄 K-beauty', ko: '💄 K-뷰티', ja: '💄 Kビューティー', id: '💄 K-beauty', hu: '💄 K-beauty', de: '💄 K-Beauty', es: '💄 K-beauty' },
+    slugs: ['olive-young-must-buys', 'daiso-korea-beauty-guide', 'kbeauty-sunscreen-guide', 'kbeauty-devices-2026', 'ldm-beauty-device-guide-2026', 'korean-pharmacy-must-buys'] },
+  { title: { en: '📱 Electronics and gadgets', ko: '📱 전자기기·가젯', ja: '📱 家電・ガジェット', id: '📱 Elektronik dan gadget', hu: '📱 Elektronika és kütyük', de: '📱 Elektronik und Gadgets', es: '📱 Electrónica y gadgets' },
+    slugs: ['electronics-to-buy-in-korea', 'daiso-korea-best-items'] },
+  { title: { en: '🍜 Snacks and food to bring home', ko: '🍜 사 갈 과자·음식', ja: '🍜 お土産のお菓子・食べ物', id: '🍜 Camilan dan makanan untuk oleh-oleh', hu: '🍜 Nasik és ételek hazavinni', de: '🍜 Snacks und Essen zum Mitnehmen', es: '🍜 Snacks y comida para llevar' },
+    slugs: ['korean-snacks-to-bring-home', 'korean-owner-snack-picks', 'korean-snacks-foreigners-love', 'korean-owner-ramyeon-picks', 'top5-korean-convenience-store'] },
+  { title: { en: '👕 Fashion, K-pop merch and markets', ko: '👕 패션·K팝 굿즈·시장', ja: '👕 ファッション・K-POPグッズ・市場', id: '👕 Fashion, merchandise K-pop, dan pasar', hu: '👕 Divat, K-pop merch és piacok', de: '👕 Mode, K-Pop-Merch und Märkte', es: '👕 Moda, merch de K-pop y mercados' },
+    slugs: ['korean-fashion-shopping-budget', 'kpop-merch-shopping-guide', 'korean-pick-mangwon-market-vs-myeongdong'] },
+];
+const own = await listPosts(lang);
+const en = lang === 'en' || lang === 'ko' ? [] : await listPosts('en');
+const find = (s: string) => own.find((p) => postSlug(p.id) === s) ?? en.find((p) => postSlug(p.id) === s);
+const groups = SECTIONS.map((g) => ({ title: L(g.title), posts: g.slugs.map(find).filter(Boolean) })).filter((g) => g.posts.length);
+const title = L({ en: 'Shopping in Korea: What to Buy, Where and How', ko: '한국 쇼핑: 뭘, 어디서, 어떻게', ja: '韓国ショッピング：何を・どこで・どう買う？', id: 'Belanja di Korea: Apa, di Mana, dan Bagaimana', hu: 'Vásárlás Koreában: mit, hol és hogyan', de: 'Shopping in Korea: was, wo und wie', es: 'Compras en Corea: qué, dónde y cómo' });
+const lead = L({ en: 'K-beauty, gadgets, snacks and souvenirs, picked by a Korean, with tax refund tips.', ko: 'K-뷰티, 전자기기, 과자, 기념품까지. 한국인이 고른 쇼핑 가이드와 택스리펀 팁.', ja: 'Kビューティー、ガジェット、お菓子、お土産まで。韓国人が選んだ買い物ガイドと免税のコツ。', id: 'K-beauty, gadget, camilan, dan oleh-oleh pilihan orang Korea, plus tips tax refund.', hu: 'K-beauty, kütyük, nasik és ajándékok egy koreai válogatásában, adó-visszatérítési tippekkel.', de: 'K-Beauty, Gadgets, Snacks und Souvenirs, aus koreanischer Sicht ausgewählt, mit Tipps zur Steuerrückerstattung.', es: 'K-beauty, gadgets, snacks y recuerdos elegidos con mirada coreana, con consejos de devolución de impuestos.' });
+const seen = new Set<string>();
+---
+<Base lang={lang} title={title} description={lead} altPath="korea-shopping/">
+  <section class="thero"><h1><img class="sti" src="/stickers/v2/suitcase.webp" alt="" width="48" height="48" />{title}</h1><p>{lead}</p></section>
+  {groups.map((g) => (
+    <section class="shg">
+      <h2>{g.title}</h2>
+      <div class="grid">{g.posts.map((p) => <PostCard lang={lang} post={p} seen={seen} />)}</div>
+    </section>
+  ))}
+  <p class="more"><a href={href(lang, 'topics/travel/')}>{L({ en: 'All Korea travel guides →', ko: '한국 여행 글 전체 보기 →', ja: '韓国旅行の記事をすべて見る →', id: 'Semua panduan wisata Korea →', hu: 'Az összes koreai utazási útmutató →', de: 'Alle Korea-Reiseguides →', es: 'Todas las guías de viaje a Corea →' })}</a></p>
+</Base>
+<style>
+  .thero { margin:28px 0 8px; padding:0 0 18px; border-bottom:1px solid var(--line); }
+  .thero h1 { margin:0 0 6px; } .thero p { margin:0; color:var(--muted); font-size:1.05rem; }
+  .shg h2 { margin:28px 0 12px; font-size:1.25rem; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(260px, 1fr)); gap:16px; }
+  .more { margin:28px 0; font-weight:700; } .more a { color:var(--accent); }
+</style>
