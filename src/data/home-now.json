@@ -1,0 +1,42 @@
+{
+  "_note": "Home page 'Korea now' box (mobile: replaces the mascot). Maintained by hand (P). Items with a date (YYYY-MM-DD, KST) disappear the day after 'end' (or 'date') at build and in the browser. month = 12 | 01 (which month tab). Only facts already in our posts (sourced there). Bump 'updated' on every edit.",
+  "updated": "2026-12-08",
+  "months": [
+    { "key": "12", "en": "December", "ko": "12월" },
+    { "key": "01", "en": "January", "ko": "1월" }
+  ],
+  "tabs": [
+    { "key": "kpop", "icon": "🎤", "en": "K-pop", "ko": "K-pop", "more": "kpop-korea-now/", "moreEn": "All K-pop events in Korea", "moreKo": "한국 K-pop 일정 전체" },
+    { "key": "screen", "icon": "🎬", "en": "Dramas & comebacks", "ko": "드라마·컴백", "more": "posts/kdramas-december-2026/", "moreEn": "New K-dramas this month", "moreKo": "이번 달 새 드라마" },
+    { "key": "travel", "icon": "🧳", "en": "Trip ideas", "ko": "여행 테마", "more": "topics/travel/", "moreEn": "All Korea travel guides", "moreKo": "한국 여행 가이드 전체" }
+  ],
+  "items": [
+    { "tab": "kpop", "month": "12", "date": "2026-12-09", "en": "NMIXX: Japanese debut album N=MIXX", "ko": "NMIXX 일본 데뷔 앨범 'N=MIXX'", "link": "posts/kpop-december-2026-guide/" },
+    { "tab": "kpop", "month": "12", "date": "2026-12-18", "en": "DAY6 special concert \"The Present\" (360° stage)", "ko": "DAY6 스페셜 콘서트 'The Present' (360° 무대)", "link": "posts/seoul-kpop-concert-venues-where-to-stay/" },
+    { "tab": "kpop", "month": "12", "date": "2026-12-24", "en": "THE BOYZ concert, first with all nine members", "ko": "더보이즈 콘서트, 9명 완전체 첫 공연", "link": "posts/seoul-kpop-concert-venues-where-to-stay/" },
+    { "tab": "kpop", "month": "12", "date": "2026-12-24", "end": "2026-12-25", "en": "SBS Gayo Daejeon at KINTEX", "ko": "SBS 가요대전 (킨텍스)", "link": "posts/kpop-year-end-award-shows-2026/" },
+    { "tab": "kpop", "month": "12", "date": "2026-12-30", "en": "🎂 BTS V's birthday", "ko": "🎂 BTS 뷔 생일", "link": "posts/who-is-bts-v/" },
+    { "tab": "kpop", "month": "01", "date": "2027-01-01", "en": "🎂 aespa Winter's birthday", "ko": "🎂 에스파 윈터 생일", "link": "posts/who-is-aespa-winter/" },
+    { "tab": "kpop", "month": "01", "date": "2027-01-03", "en": "🎂 BLACKPINK Jisoo's birthday", "ko": "🎂 블랙핑크 지수 생일", "link": "posts/who-is-blackpink-jisoo/" },
+    { "tab": "kpop", "month": "01", "date": "2027-01-09", "end": "2027-01-10", "en": "Golden Disc Awards in Hanoi", "ko": "골든디스크 어워즈 (하노이)", "link": "posts/kpop-year-end-award-shows-2026/" },
+    { "tab": "kpop", "month": "01", "date": "2027-01-18", "en": "ZEROBASEONE full-group comeback", "ko": "제로베이스원 완전체 컴백", "link": "posts/kpop-january-2027-guide/" },
+    { "tab": "kpop", "month": "01", "date": "2027-01-29", "end": "2027-01-31", "en": "Hanteo Music Awards + H-CON at KINTEX", "ko": "한터뮤직어워즈 + H-CON (킨텍스)", "link": "posts/kpop-january-2027-guide/" },
+
+    { "tab": "screen", "month": "12", "date": "2026-12-05", "en": "Gift (tvN): Kim Woo-bin's baseball drama", "ko": "기프트 (tvN): 김우빈 야구 드라마", "link": "posts/gift-kim-woo-bin-baseball-drama/" },
+    { "tab": "screen", "month": "12", "date": "2026-12-07", "en": "The Second Signal (tvN): Signal is back after 10 years", "ko": "시그널 2 (tvN): 10년 만의 귀환", "link": "posts/kdramas-december-2026/" },
+    { "tab": "screen", "month": "12", "date": "2026-12-09", "en": "NMIXX: N=MIXX (Japan)", "ko": "NMIXX 'N=MIXX' (일본)", "link": "posts/kpop-december-2026-guide/" },
+    { "tab": "screen", "month": "12", "date": "2026-12-11", "en": "Tantara (Netflix): Song Hye-kyo × Gong Yoo", "ko": "탄타라 (넷플릭스): 송혜교 × 공유", "link": "posts/tantara-netflix-guide/" },
+    { "tab": "screen", "month": "01", "date": "2027-01-06", "en": "Portraits of Delusion (Disney+)", "ko": "Portraits of Delusion (디즈니+)", "link": "posts/most-anticipated-kdramas-2027/" },
+    { "tab": "screen", "month": "01", "date": "2027-01-18", "en": "ZEROBASEONE new album", "ko": "제로베이스원 새 앨범", "link": "posts/kpop-january-2027-guide/" },
+    { "tab": "screen", "month": "01", "en": "The most anticipated K-dramas of 2027", "ko": "2027 가장 기대되는 K-드라마", "link": "posts/most-anticipated-kdramas-2027/" },
+
+    { "tab": "travel", "month": "12", "date": "2026-12-25", "en": "🎄 Christmas lights & markets in Seoul", "ko": "🎄 서울 크리스마스 불빛·마켓", "link": "posts/christmas-in-seoul-2026/" },
+    { "tab": "travel", "month": "12", "date": "2026-12-31", "en": "🔔 New Year's Eve in Seoul: the Bosingak bell", "ko": "🔔 서울에서 맞는 새해: 보신각 타종", "link": "posts/new-years-eve-in-seoul/" },
+    { "tab": "travel", "month": "12", "en": "🍊 Jeju in winter: tangerines and quiet beaches", "ko": "🍊 겨울 제주: 귤과 조용한 바다", "link": "posts/jeju-in-winter-guide/" },
+    { "tab": "travel", "month": "12", "en": "🐟 Winter street food: bungeoppang, hotteok", "ko": "🐟 겨울 길거리 음식: 붕어빵, 호떡", "link": "posts/korean-winter-street-food/" },
+    { "tab": "travel", "month": "01", "en": "⛷️ Ski resorts near Seoul", "ko": "⛷️ 서울 근교 스키장", "link": "posts/ski-resorts-near-seoul/" },
+    { "tab": "travel", "month": "01", "en": "🧣 Korea in January: weather & what to pack", "ko": "🧣 1월의 한국: 날씨와 짐 싸기", "link": "posts/korea-in-january-guide/" },
+    { "tab": "travel", "month": "01", "en": "🎆 Winter festivals in Korea", "ko": "🎆 한국 겨울 축제", "link": "festivals/" },
+    { "tab": "travel", "month": "01", "en": "🧧 Seollal: plan your trip around the holiday", "ko": "🧧 설날: 연휴 피해서 여행 짜기", "link": "posts/seollal-korean-lunar-new-year/" }
+  ]
+}

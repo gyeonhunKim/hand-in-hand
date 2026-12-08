@@ -422,3 +422,4 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - 12-08 P (owner: A overloaded, P helps with content): new post bts-army-words-borahae-meaning (en+ko, 12 ARMY words, sourced) + updates.json line.
 - 12-08 P: CONTACT_EMAIL → hello@kchingu.net (Cloudflare Email Routing → owner's Gmail; personal Gmail no longer public).
 - 12-08 P content: new post how-to-write-kpop-fan-letter-in-korean (en+ko, learn/beginner, template + 30 phrases, no agency-specific claims) + updates.json. Planned (P): checked overlaps — BTS 2026 recap / fandom names / lightsticks already exist (A), so skipped.
+- 12-08 P (owner request): home 'Korea now' box (src/components/NowBox.astro + src/data/home-now.json): tabs K-pop / dramas & comebacks / trip ideas × Dec/Jan, 'live · updated' label, past items hidden at build + in browser; mobile hides the mascot. P maintains the JSON (refresh before 01-01: add Feb, drop Dec).

@@ -3,6 +3,12 @@
  "items": [
     {
       "date": "2026-12-08",
+      "en": "New on the home page: 'Korea now', the K-pop schedule, new dramas and comebacks, and trip ideas for December and January, updated as dates are announced.",
+      "ko": "홈 화면에 '지금 한국' 추가: 12월·1월 K-pop 일정, 새 드라마·컴백, 여행 테마를 발표되는 대로 업데이트해요.",
+      "link": ""
+    },
+    {
+      "date": "2026-12-08",
       "en": "New: how to write a K-pop fan letter in Korean, with a copy-and-fill template and 30 phrases.",
       "ko": "새 글: 한국어로 케이팝 팬레터 쓰는 법. 채워 쓰는 템플릿과 표현 30개.",
       "link": "posts/how-to-write-kpop-fan-letter-in-korean/"

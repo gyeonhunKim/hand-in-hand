@@ -1,0 +1,95 @@
+---
+// "Korea now" box on the home page (owner 12-08): K-pop schedule, dramas & comebacks, trip ideas for this month and next.
+// On mobile it takes the mascot's place. Data: src/data/home-now.json (hand-maintained). Past items are dropped at build
+// and again in the browser (CI rebuilds every 3 h), so the list stays current between edits.
+import data from '../data/home-now.json';
+import { href, type Lang } from '../i18n/ui';
+import { mk } from '../i18n/tr';
+interface Props { lang: Lang }
+const { lang } = Astro.props; const tx = mk(lang); const ko = lang === 'ko';
+const todayKst = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
+const alive = (it: any) => !it.date || (it.end || it.date) >= todayKst;
+const items = (data.items as any[]).filter(alive);
+const nowMonth = todayKst.slice(5, 7);
+const firstMonth = data.months.some((m) => m.key === nowMonth) ? nowMonth : data.months[0].key;
+const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+const fmt = (d?: string) => { if (!d) return ''; const m = +d.slice(5, 7), day = +d.slice(8, 10); return ko ? `${m}.${day}` : `${day} ${MON[m - 1]}`; };
+const fmtRange = (it: any) => {
+  if (!it.end || it.end === it.date) return fmt(it.date);
+  const same = it.end.slice(5, 7) === it.date.slice(5, 7); const d2 = +it.end.slice(8, 10);
+  if (!same) return `${fmt(it.date)}–${fmt(it.end)}`;
+  return ko ? `${fmt(it.date)}–${d2}` : `${+it.date.slice(8, 10)}–${d2} ${MON[+it.date.slice(5, 7) - 1]}`;
+};
+const upd = data.updated; const updLabel = ko ? `${+upd.slice(5, 7)}월 ${+upd.slice(8, 10)}일 수정` : `updated ${fmt(upd)}`;
+---
+<section class="nowbox" data-nowbox aria-label={tx('Korea now: schedule and trip ideas', '지금 한국: 일정과 여행 테마')}>
+  <div class="nb-head">
+    <strong><span class="live" aria-hidden="true"></span>{tx('Korea now', '지금 한국')}</strong>
+    <span class="upd">{tx('Live', '실시간')} · {updLabel}</span>
+  </div>
+  <div class="nb-tabs" role="tablist">
+    {data.tabs.map((t, i) => <button type="button" role="tab" class="nb-tab" data-tab={t.key} aria-selected={i === 0 ? 'true' : 'false'}>{t.icon} {tx(t.en, t.ko)}</button>)}
+  </div>
+  <div class="nb-months">
+    {data.months.map((m) => <button type="button" class="nb-mon" data-mon={m.key} aria-pressed={m.key === firstMonth ? 'true' : 'false'}>{tx(m.en, m.ko)}</button>)}
+  </div>
+  {data.tabs.map((t, i) => (
+    <div class="nb-panel" data-panel={t.key} hidden={i !== 0}>
+      {data.months.map((m) => {
+        const list = items.filter((it) => it.tab === t.key && it.month === m.key);
+        return (
+          <ul class="nb-list" data-list={m.key} hidden={m.key !== firstMonth}>
+            {list.length ? list.map((it) => (
+              <li data-end={it.end || it.date || ''}>
+                <a href={href(lang, it.link)}>{it.date && <span class="d">{fmtRange(it)}</span>}<span class="t">{tx(it.en, it.ko)}</span></a>
+              </li>
+            )) : <li class="empty">{tx('More soon: we add new dates as they are announced.', '발표되는 대로 추가할게요.')}</li>}
+          </ul>
+        );
+      })}
+      <a class="nb-more" href={href(lang, t.more)}>{tx(t.moreEn, t.moreKo)} →</a>
+    </div>
+  ))}
+</section>
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-nowbox]').forEach((box) => {
+    const today = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
+    box.querySelectorAll<HTMLElement>('li[data-end]').forEach((li) => { const e = li.dataset.end; if (e && e < today) li.remove(); });
+    let tab = box.querySelector<HTMLElement>('.nb-tab')?.dataset.tab || '';
+    let mon = box.querySelector<HTMLElement>('.nb-mon[aria-pressed="true"]')?.dataset.mon || '';
+    const show = () => {
+      box.querySelectorAll<HTMLElement>('.nb-tab').forEach((b) => b.setAttribute('aria-selected', String(b.dataset.tab === tab)));
+      box.querySelectorAll<HTMLElement>('.nb-mon').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.mon === mon)));
+      box.querySelectorAll<HTMLElement>('.nb-panel').forEach((p) => { p.hidden = p.dataset.panel !== tab; });
+      box.querySelectorAll<HTMLElement>('.nb-list').forEach((l) => { l.hidden = l.dataset.list !== mon; });
+    };
+    box.querySelectorAll<HTMLElement>('.nb-tab').forEach((b) => b.addEventListener('click', () => { tab = b.dataset.tab || tab; show(); }));
+    box.querySelectorAll<HTMLElement>('.nb-mon').forEach((b) => b.addEventListener('click', () => { mon = b.dataset.mon || mon; show(); }));
+  });
+</script>
+
+<style>
+  .nowbox { border:1px solid var(--line); border-radius: var(--radius); padding:12px 14px 10px; background: var(--panel); margin:0 0 18px; }
+  .nb-head { display:flex; align-items:center; justify-content:space-between; gap:8px; margin-bottom:8px; }
+  .nb-head strong { font-size:1.05rem; display:flex; align-items:center; gap:7px; }
+  .live { width:9px; height:9px; border-radius:50%; background:#e5484d; box-shadow:0 0 0 0 rgba(229,72,77,.6); animation: nbpulse 1.8s infinite; }
+  @keyframes nbpulse { 0% { box-shadow:0 0 0 0 rgba(229,72,77,.55); } 70% { box-shadow:0 0 0 8px rgba(229,72,77,0); } 100% { box-shadow:0 0 0 0 rgba(229,72,77,0); } }
+  @media (prefers-reduced-motion: reduce) { .live { animation:none; } }
+  .upd { font-size:.74rem; color: var(--muted); white-space:nowrap; }
+  .nb-tabs { display:flex; gap:6px; overflow-x:auto; scrollbar-width:none; }
+  .nb-tabs::-webkit-scrollbar { display:none; }
+  .nb-tab { flex:0 0 auto; border:1px solid var(--line); background:transparent; color:inherit; border-radius:999px; padding:6px 12px; font:inherit; font-size:.86rem; font-weight:700; cursor:pointer; }
+  .nb-tab[aria-selected="true"] { background: var(--accent); border-color: var(--accent); color:#fff; }
+  .nb-months { display:flex; gap:14px; margin:9px 2px 2px; }
+  .nb-mon { border:0; background:none; padding:2px 0; font:inherit; font-size:.85rem; color: var(--muted); cursor:pointer; border-bottom:2px solid transparent; }
+  .nb-mon[aria-pressed="true"] { color:inherit; font-weight:800; border-bottom-color: var(--accent); }
+  .nb-list { list-style:none; margin:6px 0 0; padding:0; }
+  .nb-list li { border-top:1px dashed var(--line); }
+  .nb-list li:first-child { border-top:0; }
+  .nb-list a { display:flex; gap:10px; align-items:baseline; padding:7px 2px; text-decoration:none; color:inherit; font-size:.92rem; line-height:1.35; }
+  .nb-list a:hover .t { text-decoration:underline; }
+  .nb-list .d { flex:0 0 auto; min-width:52px; font-size:.78rem; font-weight:800; color: var(--accent); font-variant-numeric: tabular-nums; }
+  .nb-list .empty { font-size:.85rem; color: var(--muted); padding:8px 2px; }
+  .nb-more { display:inline-block; margin-top:4px; font-size:.84rem; font-weight:700; }
+</style>

@@ -6,6 +6,7 @@ import SpeakScript from './SpeakScript.astro';
 import TodayStrip from './TodayStrip.astro';
 import FavHome from './FavHome.astro';
 import TripCartHome from './TripCartHome.astro';
+import NowBox from './NowBox.astro';
 import { ui, href, type Lang } from '../i18n/ui';
 import { listPosts } from '../lib/posts';
 import { ktoCredit } from '../lib/credits';
@@ -73,6 +74,7 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
     </div>
     <figure class="crew"><img src="/stickers/mascot/group.webp" alt={tx('The KChingu crew: four illustrated friends with a lightstick, tote bags and street food', 'KChingu 친구들: 응원봉, 에코백, 길거리 음식을 든 일러스트 캐릭터 넷')} width="456" height="360" loading="eager" decoding="async" /></figure>
   </section>
+  <NowBox lang={lang} />
 
   <nav class="doors" aria-label={tx('Main sections', '주요 메뉴')}>
     {doors.map((d, i) => (
@@ -210,7 +212,7 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
   .crew { margin:0; flex:0 0 auto; position:relative; width:min(300px,32vw); }
   .crew img { width:100%; height:auto; display:block; filter:drop-shadow(0 6px 14px rgba(0,0,0,.12)); }
   .crew figcaption { position:absolute; right:0; bottom:-4px; font-size:.62rem; font-weight:700; color:var(--muted); background:rgba(255,255,255,.85); padding:1px 7px; border-radius:999px; }
-  @media (max-width:640px) { .hero { flex-direction:column; align-items:flex-start; } .crew { width:min(170px,48vw); align-self:center; } }
+  @media (max-width:640px) { .hero { flex-direction:column; align-items:flex-start; margin-bottom:12px; } .crew { display:none; } } /* owner 12-08: mobile shows the 'Korea now' box instead of the mascot */
   .sicon { position:relative; display:inline-flex; align-items:center; align-self:center; }
   .sicon img { width:44px; height:44px; object-fit:contain; display:block; }
   .hero h1 { margin:0 0 8px; font-size: clamp(1.8rem, 4.6vw, 2.7rem); line-height:1.2; }
