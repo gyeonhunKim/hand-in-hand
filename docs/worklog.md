@@ -103,6 +103,7 @@ Whoever picks up lane A next: start here.
 - **P (promo / social, owner 2026-12-07 corrected):** Metricool (brand Kchingu, blogId 8587258): IG + FB + TikTok + YouTube Shorts + Pinterest; daily scheduled check keeps 3 days covered. Carousels/shorts link to published posts only.
 
 ## In progress
+- A 12-08: new korea-plastic-surgery-trip-guide (en/ko): swelling timeline (ASPS/BAPRAS ranges), UNNI/Yeoshin app prices (no numbers invented), consultation tour, specialist sign rule, OR CCTV, 1577-7129 / K-medi.
 - A 12-08: new electronics-to-buy-in-korea (en/ko): Fold8/Flip8 Korea prices, Buds4/Buds On, beauty devices, Daiso/3-in-1 chargers, tax refund >₩1M, warranty, power bank rules.
 - A 12-08: /updates/ shows only the last 7 days (owner OK); updates.json keeps everything. Footer unchanged (latest line).
 - A 12-08: how-to-say-congratulations-in-korean (all 7 langs): award phrases 수상 축하해요 / 신인상 / copy-paste fan comment (Search Console: ja "受賞おめでとう 韓国語").
