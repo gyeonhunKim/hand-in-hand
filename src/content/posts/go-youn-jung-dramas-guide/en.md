@@ -1,12 +1,12 @@
 ---
-title: "Go Youn-jung Dramas and Movies: Every Role in Order, Where to Watch, and What's Next (Moving 2, Nambeol)"
-description: "Go Youn-jung (고윤정) explained by a Korean: profile, every drama and movie from He Is Psychometric and Sweet Home to Can This Love Be Translated?, where to watch, our viewing order with official trailers, and her next projects Moving 2 and Nambeol."
+title: "Go Youn-jung (고윤정): Profile, Age, Dramas in Order, AAA 2026 & Upcoming Projects 2027"
+description: "Go Youn-jung (고윤정), born 22 April 1996: every drama and movie in order (Sweet Home, Alchemy of Souls, Moving, Can This Love Be Translated?), where to watch, AAA 2026 Actress of the Year, and what's next in 2027: Moving 2 and Nambeol."
 category: dramas
 sticker: cat/party
 thumb: "개발자 원픽 · 고윤정"
 image: /photos/art-film-reel.webp
 pubDate: 2026-12-06T08:00:00Z
-updatedDate: 2026-12-07T23:10:00Z
+updatedDate: 2026-12-08T07:50:00Z
 sources:
   - { title: "Netflix Korea: Can This Love Be Translated? main trailer (Korean)", url: "https://about.netflix.com/ko/news/can-this-love-be-translated-main-trailer" }
   - { title: "Money Today: Kim Seon-ho and Go Youn-jung in Can This Love Be Translated? (Korean)", url: "https://www.mt.co.kr/entertainment/2026/01/13/2026011312047233950" }
@@ -23,7 +23,8 @@ Every site has a bias. Ours: if you ask the Korean developer behind KChingu "whi
 | | |
 |---|---|
 | **Name** | Go Youn-jung (고윤정) |
-| **Born** | 22 April 1996, Seoul |
+| **Born** | 22 April 1996, Seoul (age 30) |
+| **Latest** | Actress of the Year (OTT) at AAA 2026, Kaohsiung (December 2026) |
 | **Studied** | Contemporary art at Seoul Women's University |
 | **Acting debut** | *He Is Psychometric* (tvN, 2019) |
 | **Film debut** | *Hunt* (2022), directed by Lee Jung-jae |
