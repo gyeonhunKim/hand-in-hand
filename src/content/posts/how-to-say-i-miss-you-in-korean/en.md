@@ -91,7 +91,7 @@ In texts, Koreans often drop the ending and write **보고 싶다** or **보고�
 
 ## In songs you may know
 
-- **"보고 싶다"** by Kim Bum-soo (2002) is one of the most famous Korean ballads, the theme of the drama *Stairway to Heaven*. Koreans still sing it at **noraebang**. 👉 [Noraebang guide](/posts/noraebang-guide/)
+- **"보고 싶다"** by Kim Bum-soo (2002) is one of the most famous Korean ballads, the theme of the drama *Stairway to Heaven*. Koreans still sing it at **noraebang**. 👉 [Noraebang guide](/posts/noraebang-coin-noraebang-guide/)
 - BTS's **"Spring Day"** (봄날) opens with **보고 싶다**, and ARMY quote that line whenever the members are away.
 
 <div class="localtip">

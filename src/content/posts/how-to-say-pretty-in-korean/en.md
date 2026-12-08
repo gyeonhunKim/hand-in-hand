@@ -69,7 +69,7 @@ To an older person or a stranger, add **-요**: **예뻐요**, **멋있어요**.
 
 Koreans often brush a compliment off first, then say thank you:
 
-- **아니에요~ 감사해요!** (*a-ni-e-yo, gam-sa-hae-yo*): Oh no, thank you!
+- **아니에요\~ 감사해요!** (*a-ni-e-yo, gam-sa-hae-yo*): Oh no, thank you!
 - **에이, 아니에요** (*e-i, a-ni-e-yo*): Come on, not really.
 - **너도!** / **그쪽도요!** (*neo-do / geu-jjok-do-yo*): You too! (casual / polite)
 

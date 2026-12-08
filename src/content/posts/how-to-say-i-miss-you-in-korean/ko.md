@@ -73,7 +73,7 @@ words: [bogo-sipeo, saranghae, jagiya]
 
 ## 노래로 알려 주기
 
-김범수의 **〈보고 싶다〉**(2002, 드라마 천국의 계단 OST)와 BTS **〈봄날〉**의 첫 소절 "보고 싶다"를 들려주면 오래 기억해요. 👉 [노래방 가이드](/ko/posts/noraebang-guide/)
+김범수의 **〈보고 싶다〉**(2002, 드라마 천국의 계단 OST)와 BTS **〈봄날〉**의 첫 소절 "보고 싶다"를 들려주면 오래 기억해요. 👉 [노래방 가이드](/ko/posts/noraebang-coin-noraebang-guide/)
 
 <div class="localtip">
 
