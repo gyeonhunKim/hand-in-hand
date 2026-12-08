@@ -103,6 +103,7 @@ Whoever picks up lane A next: start here.
 - **P (promo / social, owner 2026-12-07 corrected):** Metricool (brand Kchingu, blogId 8587258): IG + FB + TikTok + YouTube Shorts + Pinterest; daily scheduled check keeps 3 days covered. Carousels/shorts link to published posts only.
 
 ## In progress
+- 12-08 A: new unique-korean-foods (en/ko, owner idea: very-Korean foods, no hongeo), linked from korean-foods-foreigners-love.
 - 12-08 A: new who-is-seventeen-joshua (en/ko, 2 CC photos); December guide birthday table now links profiles + Sunghoon row.
 - 12-08 A: new who-is-enhypen-sunghoon (en/ko, birthday 12-08, 2 CC photos), linked from who-are-enhypen.
 - 12-08 A: es kdrama-ost-guide title for "que es ost en kpop".

@@ -63,6 +63,8 @@ How I'd plan a "first taste of Korea" for a friend:
 
 👉 A Korean's own picks: [11 Korean foods you must eat](/posts/korean-owner-food-picks/)
 
+👉 More foods only Koreans eat (kongguksu, gulgukbap, dakbal…): [15 unique Korean foods](/posts/unique-korean-foods/)
+
 ## Keep eating
 - Where to find the real thing: [Korean street food guide](/posts/korean-street-food-guide/)
 - The famous places foreigners love: [Seoul restaurants foreigners love](/posts/seoul-restaurants-foreigners-love/)

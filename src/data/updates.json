@@ -3,6 +3,12 @@
  "items": [
     {
       "date": "2026-12-08",
+      "en": "New: 15 unique Korean foods only Koreans eat, from kongguksu and sannakji to gulgukbap and birthday seaweed soup.",
+      "ko": "새 글: 한국인만 먹는 음식 15가지. 콩국수, 산낙지, 굴국밥, 생일 미역국까지.",
+      "link": "posts/unique-korean-foods/"
+    },
+    {
+      "date": "2026-12-08",
       "en": "New on the home page: 'Korea now', the K-pop schedule, new dramas and comebacks, and trip ideas for December and January, updated as dates are announced.",
       "ko": "홈 화면에 '지금 한국' 추가: 12월·1월 K-pop 일정, 새 드라마·컴백, 여행 테마를 발표되는 대로 업데이트해요.",
       "link": ""
