@@ -19,6 +19,8 @@ import faqs from '../data/faqs.json';
 import places from '../data/places.json';
 import AffiliateBox from './AffiliateBox.astro';
 import PostDeals from './PostDeals.astro';
+import OliveYoungBox from './OliveYoungBox.astro';
+import aff from '../data/affiliates.json';
 import LocalPicks from './LocalPicks.astro';
 import TopWeek from './TopWeek.astro';
 import StayBox from './StayBox.astro';
@@ -61,8 +63,12 @@ const dealItems = ((postDeals as any)[slug] ?? []) as any[];
 const stayPick = (POST_STAYS[slug] ?? []).map((k) => (STAYS as any)[k]).find((p: any) => p?.klook);
 const dealExtra = stayPick && !dealItems.some((x: any) => x.link === stayPick.klook) ? [{ icon: '🏨', en: `Hotels in ${stayPick.en}`, ko: `${stayPick.ko} 숙소 보기`, link: stayPick.klook }] : [];
 const SHOP = ['what-to-buy-in-korea', 'korean-snacks-to-bring-home', 'olive-young-must-buys', 'daiso-korea-best-items', 'kpop-merch-shopping-guide'];
-const affBox = dealItems.length ? 'deals' : POST_STAYS[slug]?.length ? 'stay'
+// Olive Young Global (affiliates.json → oliveyoung): only the listed K-beauty/shopping posts, never one that promises "no affiliate links" (skip).
+const OY = (aff as any).oliveyoung ?? {};
+const showOY = !!OY.link && !(OY.skip ?? []).includes(slug) && (OY.posts ?? []).includes(slug);
+let affBox = dealItems.length ? 'deals' : POST_STAYS[slug]?.length ? 'stay'
   : (d.category === 'beauty' || SHOP.includes(slug)) ? 'shopping' : d.category === 'learn' ? 'learn' : (d.category === 'travel' && d.series !== 'europe') ? 'travel' : '';
+if (showOY && affBox === 'shopping') affBox = ''; // the Olive Young box is the shopping box there
 const toc = headings.filter((h) => h.depth === 2);
 const place = d.category === 'travel' ? places.find((p) => p.slug === slug) : undefined;
 const words = (await getCollection('words')).filter((w) => d.words.includes(w.id));
@@ -189,7 +195,8 @@ const favGroup = [...(idolGroups as any)['boy-groups'], ...(idolGroups as any)['
         <p class="lastmod">🕒 {tx('Last updated', '마지막 업데이트')}: <time datetime={lastMod.toISOString()}>{fmt(lastMod)}</time> ({ago}). {tx('Prices, opening hours and transport can change, so double-check before you go.', '가격, 운영 시간, 교통 정보는 바뀔 수 있으니 방문 전에 한 번 더 확인하세요.')}</p>
       </section>
     )}
-    {/* One affiliate box at most (labelled "Ad · Affiliate links", rel="sponsored"). */}
+    {/* One affiliate box at most (labelled "Ad · Affiliate links", rel="sponsored"); beauty/shopping posts may add the Olive Young box. */}
+    {showOY && <OliveYoungBox lang={lang} />}
     {affBox === 'deals' && <PostDeals lang={lang} slug={slug} extra={dealExtra} />}
     {affBox === 'stay' && <StayBox lang={lang} places={POST_STAYS[slug] ?? []} />}
     {affBox === 'travel' && <AffiliateBox lang={lang} group="travel" />}
