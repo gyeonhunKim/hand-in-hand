@@ -1,15 +1,18 @@
 ---
-title: "Who Is IVE's Jang Won-young? Profile, Birthday 31 August, IZ*ONE to IVE, BANG BANG & 2026"
-description: "IVE's Jang Won-young (장원영) explained by a Korean: profile, birthday (31 August), Produce 48 and IZ*ONE, IVE's biggest songs, 2026's song-of-the-year \"BANG BANG\", the Show What I Am world tour, Dior, and Korean fan phrases."
+title: "Wonyoung (Jang Won-young, IVE): Profile, Age, Birthday & 2026 News"
+description: "Wonyoung (장원영) of IVE: age 22, birthday 31 August 2004, IZ*ONE to IVE, \"BANG BANG\" (Song of the Year 2026), AAA 2026 host, Dior and the best songs to start with."
 category: idols
 sticker: cat/party
 image: /photos/cc-star-jang-won-young.webp
 pubDate: 2026-12-05T10:40:00Z
+updatedDate: 2026-12-08T06:20:00Z
 words: ["choeae", "saengil-cafe", "maknae"]
 sources:
   - { title: "Wikipedia: Jang Won-young", url: "https://en.wikipedia.org/wiki/Jang_Won-young" }
   - { title: "allkpop: Jang Wonyoung writes lyrics for pre-release track BANG BANG (January 2026)", url: "https://www.allkpop.com/article/2026/01/ives-jang-wonyoung-participates-in-lyrics-for-pre-release-track-bang-bang-ahead-of-february-comeback" }
   - { title: "Korea Times: Jang Won-young's first Dior show (September 2026)", url: "https://www.koreatimes.co.kr/entertainment/20260930/ive-member-jang-won-youngs-first-dior-show-and-a-meeting-with-blackpinks-jisoo" }
+  - { title: "Sports Kyunghyang: Jang Won-young hosts AAA 2026 for the sixth year (December 2026)", url: "https://sports.khan.co.kr/en/article/202612041020007" }
+  - { title: "Sports Kyunghyang: IVE 5th anniversary (December 2026)", url: "https://sports.khan.co.kr/en/article/202612022105007" }
   - { title: "Sports Kyunghyang: IVE 2027 season's greetings", url: "https://sports.khan.co.kr/en/article/202611241135007" }
 ---
 
@@ -46,6 +49,8 @@ She placed **1st** on *Produce 48* (2018) at 14 and became IZ*ONE's centre. Afte
 - **"BANG BANG":** Wonyoung co-wrote lyrics for IVE's pre-release track ahead of their February comeback. The song won **Song of the Year** at the 2026 Melon Music Awards: [2026 award winners](/posts/kpop-year-end-award-shows-2026/).
 - **World tour:** IVE's second world tour, **"Show What I Am"**, ran through 2026.
 - **Fashion:** she attended her first **Dior** show in Paris in September 2026 (Korea Times).
+- **IVE turns 5:** IVE marked its 5th debut anniversary on **1 December 2026** with a fan live; the agency counts 11 grand prizes so far (Sports Kyunghyang).
+- **AAA 2026 host:** Wonyoung hosted the **Asia Artist Awards 2026** at Kaohsiung National Stadium, Taiwan (5–6 December), her sixth year in a row as MC (Sports Kyunghyang).
 
 ## Timeline
 
@@ -57,8 +62,13 @@ She placed **1st** on *Produce 48* (2018) at 14 and became IZ*ONE's centre. Afte
 | 1 Dec 2021 | IVE debut with "ELEVEN" |
 | 2026 | "BANG BANG" (co-wrote lyrics), Song of the Year at the Melon Music Awards |
 | Sep 2026 | First Dior show in Paris |
+| Dec 2026 | IVE's 5th anniversary; hosts AAA 2026 for the sixth year |
 
 ## FAQ
+
+**How old is Wonyoung?** She was born on 31 August 2004, so she is **22** (as of December 2026).
+
+**Is Wonyoung the leader of IVE?** No, Ahn Yu-jin is the leader. Wonyoung is often called the centre.
 
 **Was Wonyoung in IZ*ONE?** Yes, 2018–2021, after placing 1st on Produce 48.
 

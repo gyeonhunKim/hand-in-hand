@@ -1,16 +1,17 @@
 ---
-title: "Who Is Stray Kids' Hyunjin (Hwang Hyun-jin)? Profile, Birthday 20 March, Dancing, Painting & SKZ-RECORD"
-description: "Stray Kids' Hyunjin (현진, Hwang Hyun-jin) explained by a Korean: profile, birthday (20 March), his role as main dancer, his art and painting, self-written solo songs on SKZ-RECORD, and Stray Kids songs to start with."
+title: "Hwang Hyunjin (Stray Kids): Profile, Age, Birthday 20 March, Art & 2026"
+description: "Hwang Hyunjin (황현진) of Stray Kids: age 26, birthday 20 March 2000, main dancer, painter, self-written SKZ-RECORD songs, 2026 album THIS & THAT and military FAQ."
 category: idols
 sticker: cat/party
 image: /photos/cc-star-hyunjin.webp
-updatedDate: 2026-12-07T15:20:00Z
+updatedDate: 2026-12-08T06:20:00Z
 pubDate: 2026-12-05T15:00:00Z
 words: ["choeae", "saranghae", "hwaiting"]
 sources:
   - { title: "Wikipedia: Hyunjin", url: "https://en.wikipedia.org/wiki/Hyunjin" }
   - { title: "Sportskeeda: Hyunjin drops self-written single 'Long for you' on SKZ-RECORD", url: "https://sportskeeda.com/pop-culture/news-stray-kids-hyunjin-drops-emotional-digital-single-long-you-part-skz-record-series-youtube" }
   - { title: "Korea Times: After BTS and SEVENTEEN, how will Stray Kids navigate military hiatus?", url: "https://www.koreatimes.co.kr/entertainment/k-pop/20261113/after-bts-and-seventeen-how-will-stray-kids-navigate-military-hiatus" }
+  - { title: "Korea Times: Stray Kids return with mini album THIS & THAT (August 2026)", url: "https://www.koreatimes.co.kr/entertainment/k-pop/20260806/stray-kids-returns-with-genre-fluid-mini-album-this-that" }
   - { title: "GMA: Lee Know of Stray Kids to begin military service in 2027", url: "https://www.gmanetwork.com/entertainment/showbiznews/lee-know-of-stray-kids-to-begin-mandatory-military-service-in-2027/140885" }
 ---
 
@@ -42,6 +43,10 @@ Stray Kids release members' own songs through **SKZ-RECORD** on YouTube. Hyunjin
 
 **"God's Menu"**, **"Thunderous"**, **"MANIAC"**, **"S-Class"**, **"LALALALA"** and **"Chk Chk Boom"**: watch the performance videos to see why Hyunjin is called the group's visual dancer. Members are starting military service one after another from late 2026: [who is serving now](/posts/kpop-idols-military-service-now/).
 
+## Hyunjin in 2026
+
+Stray Kids released the pre-release single **"RUN IT"** on 24 June and their 10th mini album **THIS & THAT** on 7 August 2026, with the title track "This & That" produced by 3RACHA (Korea Times). Hyunjin opened the album's concept photo series.
+
 ## Hyunjin timeline
 
 | When | What |
@@ -52,6 +57,7 @@ Stray Kids release members' own songs through **SKZ-RECORD** on YouTube. Hyunjin
 | 2021 | "Thunderous" |
 | 2022 | "MANIAC"; *ODDINARY* becomes Stray Kids' first No. 1 on the Billboard 200 |
 | 2024 | "Chk Chk Boom" |
+| Aug 2026 | 10th mini album *THIS & THAT* |
 | SKZ-RECORD | Self-written solo songs, including "Long for you" |
 
 ## FAQ
@@ -59,6 +65,8 @@ Stray Kids release members' own songs through **SKZ-RECORD** on YouTube. Hyunjin
 **What is Hyunjin's real name?** Hwang Hyun-jin (황현진). That's why fans search "Hwang Hyunjin".
 
 **When is Hyunjin's birthday?** 20 March 2000.
+
+**How old is Hyunjin?** 26 (born 20 March 2000; as of December 2026).
 
 **What is his position in Stray Kids?** Main dancer, also vocalist and rapper.
 

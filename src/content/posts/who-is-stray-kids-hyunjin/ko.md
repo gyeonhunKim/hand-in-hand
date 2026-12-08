@@ -1,16 +1,17 @@
 ---
-title: "스트레이 키즈 현진(황현진)은 누구? 프로필·생일 3월 20일·춤·그림·SKZ-RECORD"
-description: "스트레이 키즈 현진 입문 가이드: 프로필, 생일(3월 20일), 메인 댄서, 그림 그리는 현진, SKZ-RECORD 자작곡, 스키즈 입문곡까지."
+title: "황현진(스트레이 키즈 현진) 프로필: 나이·생일 3월 20일·춤·그림·2026"
+description: "스트레이 키즈 황현진 프로필: 2000년 3월 20일생, 메인 댄서, 그림, SKZ-RECORD 자작곡, 2026 미니 10집 THIS & THAT, 입대 FAQ."
 category: idols
 sticker: cat/party
 image: /photos/cc-star-hyunjin.webp
-updatedDate: 2026-12-07T15:20:00Z
+updatedDate: 2026-12-08T06:20:00Z
 pubDate: 2026-12-05T15:00:00Z
 words: ["choeae", "saranghae", "hwaiting"]
 sources:
   - { title: "Wikipedia: Hyunjin", url: "https://en.wikipedia.org/wiki/Hyunjin" }
   - { title: "Sportskeeda: Hyunjin drops self-written single 'Long for you' on SKZ-RECORD", url: "https://sportskeeda.com/pop-culture/news-stray-kids-hyunjin-drops-emotional-digital-single-long-you-part-skz-record-series-youtube" }
   - { title: "Korea Times: After BTS and SEVENTEEN, how will Stray Kids navigate military hiatus?", url: "https://www.koreatimes.co.kr/entertainment/k-pop/20261113/after-bts-and-seventeen-how-will-stray-kids-navigate-military-hiatus" }
+  - { title: "Korea Times: Stray Kids return with mini album THIS & THAT (August 2026)", url: "https://www.koreatimes.co.kr/entertainment/k-pop/20260806/stray-kids-returns-with-genre-fluid-mini-album-this-that" }
   - { title: "GMA: Lee Know of Stray Kids to begin military service in 2027", url: "https://www.gmanetwork.com/entertainment/showbiznews/lee-know-of-stray-kids-to-begin-mandatory-military-service-in-2027/140885" }
 ---
 
@@ -42,6 +43,10 @@ sources:
 
 **「신메뉴」**, **「소리꾼」**, **「MANIAC」**, **「특 (S-Class)」**, **「락 (樂)」**, **「Chk Chk Boom」**. 무대 영상을 보면 현진이 왜 비주얼 댄서인지 알 수 있어요. 2026년 말부터 멤버들이 차례로 입대해요: [지금 군 복무 중인 아이돌](/ko/posts/kpop-idols-military-service-now/)
 
+## 2026년 현진
+
+6월 24일 선공개곡 「RUN IT」, 8월 7일 미니 10집 『THIS & THAT』 발매. 타이틀곡 「This & That」은 3RACHA 프로듀싱 (코리아타임스). 콘셉트 포토 첫 주자가 현진이었어요.
+
 ## 현진 연표
 
 | 시기 | 내용 |
@@ -52,11 +57,14 @@ sources:
 | 2021년 | 「소리꾼」 |
 | 2022년 | 「MANIAC」, 『ODDINARY』로 빌보드 200 첫 1위 |
 | 2024년 | 「Chk Chk Boom」 |
+| 2026년 8월 | 미니 10집 『THIS & THAT』 |
 | SKZ-RECORD | 자작 솔로곡, 「Long for you」 등 |
 
 ## 자주 묻는 질문
 
 **현진 본명은?** 황현진. 해외 팬들이 "Hwang Hyunjin"으로 많이 검색해요.
+
+**나이?** 2000년 3월 20일생, 2026년 12월 기준 만 26세.
 
 **생일은?** 2000년 3월 20일.
 
