@@ -45,9 +45,9 @@ const isTravel = (p: any) => p.data.category === 'travel' && p.data.series !== '
 const isEurope = (p: any) => p.data.series === 'europe';
 const isLearn = (p: any) => p.data.category === 'learn';
 const sec = {
-  travel: { cards: take(isTravel, 3), minis: [] as any[] },
+  travel: { cards: take(isTravel, 5), minis: [] as any[] },
   culture: { cards: stars, minis: [] as any[] },
-  learn: { cards: take(isLearn, 3), minis: [] as any[] },
+  learn: { cards: take(isLearn, 5), minis: [] as any[] },
   europe: { cards: take(isEurope, 3), minis: [] as any[] },
 };
 // Our series: a small row of links, so returning readers find each series.
@@ -244,6 +244,8 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
     .dsec .grid::-webkit-scrollbar { display:none; }
     .dsec .grid > :global(*) { flex:0 0 80%; scroll-snap-align:start; min-width:0; }
   }
+  /* Owner 12-08: 3 cards looked thin when swiping, so sections carry 5 on phones; desktop keeps one tidy row of 3. */
+  @media (min-width:641px) { .dsec:not(.culture) .grid > :global(:nth-child(n+4)) { display:none; } }
   .pmode { display:flex; gap:8px; margin:0 0 10px; flex-wrap:wrap; }
   .pmode button { font:inherit; font-weight:800; font-size:.95rem; padding:7px 14px; border-radius:999px; border:1.5px solid var(--line); background:var(--panel); color:var(--text); cursor:pointer; }
   .pmode button[aria-selected="true"] { background:var(--accent); border-color:var(--accent); color:#fff; }
