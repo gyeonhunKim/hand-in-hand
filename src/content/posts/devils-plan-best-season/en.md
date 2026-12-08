@@ -1,11 +1,12 @@
 ---
 title: "The Devil's Plan: Seasons 1, 2 and 3 Compared — Which Is the Best Season?"
-description: "Netflix's Korean brain-game show The Devil's Plan, season by season: the original (with SEVENTEEN's Seungkwan), Death Room (with Go legend Lee Se-dol), and the all-star Dead Again (2026). Cast, format, where to start and our pick for the best season."
+description: "Netflix's Korean brain-game show The Devil's Plan, season by season: the original (with SEVENTEEN's Seungkwan), Death Room (with Go legend Lee Se-dol), and the all-star Dead Again (2026). Cast, format, where to start and our pick for the best season (Season 3)."
 category: dramas
 sticker: cat/party
 thumb: "데블스 플랜 · 최고의 시즌은?"
 image: /photos/art-film-reel.webp
 pubDate: 2026-12-04T12:00:00Z
+updatedDate: 2026-12-08T09:20:00Z
 sources:
   - { title: "Netflix Tudum: The Devil's Plan Death Room cast and rules", url: "https://www.netflix.com/tudum/articles/the-devils-plan-death-room-release-date-news" }
   - { title: "Wikitree: Devil's Plan 3 cast and release date (Korean)", url: "https://www.wikitree.co.kr/articles/1173346" }
@@ -59,13 +60,13 @@ Netflix reported about **2 million views** in its first week and a No. 9 spot on
 | Mood | Friendly, clever | Ruthless | All-star rematch |
 | Start here if… | You're new | You want drama | You know The Genius |
 
-## Our pick: the best season is… Season 1
+## Our pick: the best season is… Season 3
 
-- **Best for new viewers.** The rules are explained clearly and the format isn't overloaded.
-- **Best balance.** Strategy, logic and friendship, without the cruelty of the Death Room.
-- **Seungkwan.** If you're a K-pop fan, seeing an idol play these games is half the fun.
+- **Legends against legends.** Survival-show stars from *The Genius* and *Society Game* in one house means every alliance is a big decision.
+- **The best final yet.** Tense to the last game (no spoilers here).
+- **Something for new fans too.** Shindong, JaeJae and Stella Jang give K-pop and variety fans a way in.
 
-Season 3 is the runner-up for anyone who already knows the players from *The Genius*: seeing the old legends together again is a treat.
+**Season 1 is still the best place to start** if you're completely new: the rules are explained clearly, the mood is friendly, and SEVENTEEN's Seungkwan is there.
 
 <div class="poll" data-q="Which Devil's Plan season is the best?" data-a="Season 1 (the original)" data-b="Season 3 (Dead Again)"></div>
 
