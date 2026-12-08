@@ -1368,5 +1368,176 @@
    "cta": "My Korea trip · link in bio",
    "mascot": "mina"
   }
+ ],
+ "w52-show-korean": [
+  {
+   "theme": "teal",
+   "screen": "sk-1",
+   "t": "Can't speak Korean? [Show this] instead 📱"
+  },
+  {
+   "screen": "sk-2",
+   "zoom": [
+    0.5,
+    0.36,
+    1.3
+   ],
+   "t": "Type [where you're going]"
+  },
+  {
+   "screen": "sk-3",
+   "t": "Tap → a [big card] for the taxi driver 🚕"
+  },
+  {
+   "screen": "sk-4",
+   "tap": [
+    0.5,
+    1.3691035989336493
+   ],
+   "t": "At a restaurant? Tap [a card]"
+  },
+  {
+   "screen": "sk-5",
+   "t": "안 맵게 해 주세요 = [Not spicy, please] 🌶️"
+  },
+  {
+   "screen": "sk-7",
+   "t": "Pharmacy? [Headache] 💊"
+  },
+  {
+   "emoji": "📱",
+   "t": "Free, [no app], no pronunciation",
+   "cta": "Show-this-in-Korean cards · link in bio",
+   "mascot": "mina"
+  }
+ ],
+ "w52-words-fan": [
+  {
+   "theme": "pink",
+   "emoji": "💜🎤",
+   "t": "K-pop fan words [in Korean] 💜"
+  },
+  {
+   "n": 1,
+   "big": "입덕",
+   "sub": "ipdeok",
+   "t": "[Falling into] a fandom"
+  },
+  {
+   "n": 2,
+   "big": "응원봉",
+   "sub": "eungwonbong",
+   "t": "Your official [lightstick]"
+  },
+  {
+   "n": 3,
+   "big": "굿즈",
+   "sub": "gutjeu",
+   "t": "[Goods]: official merch"
+  },
+  {
+   "emoji": "📚",
+   "t": "168 words with [audio + examples]",
+   "cta": "Learn Korean · link in bio",
+   "mascot": "mina"
+  }
+ ],
+ "w52-words-texting": [
+  {
+   "theme": "blue",
+   "emoji": "📱💬",
+   "t": "Korean [texting slang] 📱"
+  },
+  {
+   "n": 1,
+   "big": "읽씹",
+   "sub": "ikssip",
+   "t": "[Left on read]"
+  },
+  {
+   "n": 2,
+   "big": "ㄹㅇ",
+   "sub": "rieol",
+   "t": "[For real] / literally"
+  },
+  {
+   "n": 3,
+   "big": "킹받네",
+   "sub": "kingbanne",
+   "t": "[So annoying!] (in a funny way)"
+  },
+  {
+   "emoji": "📚",
+   "t": "168 words with [audio + examples]",
+   "cta": "Learn Korean · link in bio",
+   "mascot": "mina"
+  }
+ ],
+ "w52-words-kdrama": [
+  {
+   "theme": "night",
+   "emoji": "🎬✨",
+   "t": "Words you hear [in every K-drama] 🎬"
+  },
+  {
+   "n": 1,
+   "big": "깐부",
+   "sub": "kkanbu",
+   "t": "A partner who [shares everything]"
+  },
+  {
+   "n": 2,
+   "big": "대박",
+   "sub": "daebak",
+   "t": "[Awesome!] / no way!"
+  },
+  {
+   "n": 3,
+   "big": "어머",
+   "sub": "eomeo",
+   "t": "[Oh my!]"
+  },
+  {
+   "n": 4,
+   "screen": "word-1",
+   "t": "Every word has [its own page]"
+  },
+  {
+   "emoji": "📚",
+   "t": "168 words with [audio + examples]",
+   "cta": "Learn Korean · link in bio",
+   "mascot": "mina"
+  }
+ ],
+ "w52-words-yearend": [
+  {
+   "theme": "gold",
+   "emoji": "🎉🥂",
+   "t": "Korean words for [the end of the year] 🎉"
+  },
+  {
+   "n": 1,
+   "big": "송년회",
+   "sub": "songnyeonhoe",
+   "t": "[Year-end party] (Koreans have many!)"
+  },
+  {
+   "n": 2,
+   "big": "대상",
+   "sub": "daesang",
+   "t": "[Grand prize]: award show season"
+  },
+  {
+   "n": 3,
+   "big": "몇 살?",
+   "sub": "myeot sal? · 몇 살이에요?",
+   "t": "[How old are you?]"
+  },
+  {
+   "emoji": "📚",
+   "t": "168 words with [audio + examples]",
+   "cta": "Learn Korean · link in bio",
+   "mascot": "mina"
+  }
  ]
 }
