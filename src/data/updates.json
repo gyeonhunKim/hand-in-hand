@@ -1,6 +1,12 @@
 {
  "_note": "Reader-facing site updates (newest first). Shown in the footer (latest one) and on /updates/. en + ko required; other languages optional (fall back to en). link = path without language prefix.",
  "items": [
+    {
+      "date": "2026-12-08",
+      "en": "Chinese (Traditional): 5 more shopping guides, including Olive Young, tax refund, Daiso, skin clinics and electronics.",
+      "ko": "중국어(번체): 올리브영, 택스리펀, 다이소, 피부과, 전자기기 등 쇼핑 가이드 5편 추가.",
+      "zh": "繁體中文：新增 5 篇購物攻略，包括 Olive Young、退稅、大創、皮膚科和 3C 電子產品。"
+    },
     { "date": "2026-12-08", "link": "korea-shopping/", "en": "KChingu now speaks Traditional Chinese (繁體中文): the menus and our first guides, starting with what to buy in Korea and plastic surgery in Korea.", "ko": "번체 중국어(대만·홍콩) 버전을 열었어요: 메뉴와 첫 가이드(한국 쇼핑 리스트, 성형여행)부터.", "zh": "KChingu 推出繁體中文版！先從選單和第一批指南開始：韓國必買伴手禮、外國人去韓國整形。" },
     { "date": "2026-12-08", "link": "korea-shopping/", "en": "New: a Shopping section in the menu, with all our guides on what to buy in Korea (K-beauty, gadgets, snacks, fashion) in one place.", "ko": "새 메뉴: 한국 쇼핑. K-뷰티, 전자기기, 과자, 패션까지 한국 쇼핑 가이드를 한곳에 모았어요." },
     { "date": "2026-12-08", "link": "posts/korea-plastic-surgery-trip-guide/", "en": "New: plastic surgery in Korea as a foreigner: how long swelling lasts, real prices in apps, consultation tours and a safety checklist.", "ko": "새 글: 외국인을 위한 한국 성형여행 가이드: 부기 기간, 앱으로 보는 실제 가격, 상담 투어, 안전 체크리스트." },
