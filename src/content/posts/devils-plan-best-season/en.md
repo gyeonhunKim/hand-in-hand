@@ -70,6 +70,8 @@ Season 3 is the runner-up for anyone who already knows the players from *The Gen
 <div class="poll" data-q="Which Devil's Plan season is the best?" data-a="Season 1 (the original)" data-b="Season 3 (Dead Again)"></div>
 
 
+👉 Spoilers inside: [Jang Dong-min's full survival-show record](/posts/jang-dong-min-survival-show-record/)
+
 ## FAQ
 
 **Do I need to watch in order?**

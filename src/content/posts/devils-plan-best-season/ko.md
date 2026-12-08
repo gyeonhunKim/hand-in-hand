@@ -70,6 +70,8 @@ sources:
 <div class="poll" data-q="데블스 플랜 최고의 시즌은?" data-a="시즌 1 (오리지널)" data-b="시즌 3 (데드 어게인)"></div>
 
 
+👉 스포일러 있음: [장동민 서바이벌 우승 기록 총정리](/ko/posts/jang-dong-min-survival-show-record/)
+
 ## FAQ
 
 **순서대로 봐야 하나요?**
