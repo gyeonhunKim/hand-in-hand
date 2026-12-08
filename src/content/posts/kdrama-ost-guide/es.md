@@ -1,5 +1,5 @@
 ---
-title: "Explicación de los OST de K-dramas: por qué las bandas sonoras coreanas llegan tanto al corazón (+ OST famosos y consejos para el noraebang)"
+title: "¿Qué es un OST en el K-pop y los K-dramas? Por qué las bandas sonoras coreanas llegan tanto al corazón (+ OST famosos y consejos para el noraebang)"
 description: "¿Por qué los OST de los K-dramas llegan tanto al corazón? Un coreano te explica cómo se publican los OST por partes, el sonido de las baladas, los OST famosos de Goblin, Crash Landing on You y Queen of Tears, las palabras coreanas de los títulos y cómo cantarlos en el noraebang."
 category: music
 sticker: bubbletea
