@@ -419,3 +419,4 @@ Traffic comes from **Korean learning, K-pop and K-drama**; money comes from **ho
 - 12-08 P: Korean-card promo: 5 shorts (show-korean, words fan/texting/kdrama/yearend) → Metricool 12:30 on 12-19/21/23/25/26; 5 IG word cards (promo-img/words) → Buffer IG 12-23..27 18:00.
 - 12-08 P: 4 more word shorts (love/family/store/react) + 3 unused shorts (jang-ka-seol, bang-chan, tangsuyuk) → Buffer YouTube 12-11..17 16:00 (YouTube 10/10).
 - 12-08 P: TikTok focus (owner: best response there): TikTok-only photo carousels 12-11..16 16:00 (concert Korean, generations, Seoul winter, Wonyoung, word cards); 4 word shorts IG+TikTok 12-17..20 16:00.
+- 12-08 P (owner: A overloaded, P helps with content): new post bts-army-words-borahae-meaning (en+ko, 12 ARMY words, sourced) + updates.json line.
