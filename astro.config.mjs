@@ -4,7 +4,7 @@ import fs from 'node:fs';
 
 // Posts under /ja/, /id/, /de/, /hu/, /es/ without their own translation show the English text with a canonical
 // to the English page: keep them out of the sitemap (only canonical URLs belong there).
-const EXTRA = ['ja', 'id', 'de', 'hu', 'es'];
+const EXTRA = ['ja', 'id', 'de', 'hu', 'es', 'zh'];
 const untranslated = new Set();
 for (const slug of fs.readdirSync('src/content/posts')) for (const l of EXTRA)
   if (!fs.existsSync(`src/content/posts/${slug}/${l}.md`)) untranslated.add(`/${l}/posts/${slug}/`);
@@ -46,5 +46,5 @@ export default defineConfig({
     routing: { prefixDefaultLocale: false },
   },
   integrations: [sitemap({ filter: inSitemap,
-    serialize: (item) => { const lm = lastmod.get(new URL(item.url).pathname); return lm ? { ...item, lastmod: lm } : item; }, i18n: { defaultLocale: 'en', locales: { en: 'en', ko: 'ko', ja: 'ja', id: 'id', de: 'de', hu: 'hu', es: 'es' } } })],
+    serialize: (item) => { const lm = lastmod.get(new URL(item.url).pathname); return lm ? { ...item, lastmod: lm } : item; }, i18n: { defaultLocale: 'en', locales: { en: 'en', ko: 'ko', ja: 'ja', id: 'id', de: 'de', hu: 'hu', es: 'es', zh: 'zh-Hant' } } })],
 });

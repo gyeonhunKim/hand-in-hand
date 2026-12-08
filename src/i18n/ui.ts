@@ -1,16 +1,19 @@
-export type Lang = 'en' | 'ko' | 'ja' | 'es' | 'id' | 'vi' | 'hu' | 'de';
+export type Lang = 'en' | 'ko' | 'ja' | 'es' | 'id' | 'vi' | 'hu' | 'de' | 'zh';
 
 /** Languages of the site, ordered by expected readers (English, Korean, then the biggest K-pop/travel audiences). Extra languages (not en/ko) only appear once they have translated posts. */
 export const LANGS: { code: Lang; name: string; locale: string; flag: string }[] = [
   { code: 'en', name: 'English', locale: 'en-GB', flag: 'gb' },
   { code: 'ko', name: '한국어', locale: 'ko-KR', flag: 'kr' },
   { code: 'ja', name: '日本語', locale: 'ja-JP', flag: 'jp' },
+  { code: 'zh', name: '繁體中文', locale: 'zh-TW', flag: 'tw' },
   { code: 'es', name: 'Español', locale: 'es-ES', flag: 'es' },
   { code: 'id', name: 'Bahasa Indonesia', locale: 'id-ID', flag: 'id' },
   { code: 'de', name: 'Deutsch', locale: 'de-DE', flag: 'de' },
   { code: 'hu', name: 'Magyar', locale: 'hu-HU', flag: 'hu' },
 ];
 export const EXTRA_LANGS = LANGS.filter((l) => l.code !== 'en' && l.code !== 'ko').map((l) => l.code);
+/** hreflang / <html lang> value: zh is Traditional Chinese (Taiwan, Hong Kong). */
+export const hreflangOf = (lang: string) => (lang === 'zh' ? 'zh-Hant' : lang);
 export const locale = (lang: Lang) => LANGS.find((l) => l.code === lang)?.locale ?? 'en-GB';
 
 // Working name: change it here and it changes everywhere.
@@ -183,7 +186,7 @@ export const ui: Record<Lang, any> = { ...baseUi, ...Object.fromEntries(EXTRA_LA
 export function existsInExtra(path: string) {
   const p = path.replace(/^\//, '');
   return p === '' || /^posts\/[^/]+\/?$/.test(p) || /^topics\/(travel|kpop|beauty|idols|music)\/?$/.test(p)
-    || ['top5/', 'concerts/', 'kpop-korea-now/', 'updates/', 'local/', 'hot/', 'idol-trips/', 'learn/', 'from-europe/', 'me/', 'vote/', 'correct/'].includes(p);
+    || ['korea-shopping/', 'top5/', 'concerts/', 'kpop-korea-now/', 'updates/', 'local/', 'hot/', 'idol-trips/', 'learn/', 'from-europe/', 'me/', 'vote/', 'correct/'].includes(p);
 }
 // Free downloads have their own per-language pages.
 const FREE_PAGES = ['es', 'id', 'hu', 'de'];

@@ -1,6 +1,7 @@
 {
  "_note": "Reader-facing site updates (newest first). Shown in the footer (latest one) and on /updates/. en + ko required; other languages optional (fall back to en). link = path without language prefix.",
  "items": [
+    { "date": "2026-12-08", "link": "korea-shopping/", "en": "KChingu now speaks Traditional Chinese (繁體中文): the menus and our first guides, starting with what to buy in Korea and plastic surgery in Korea.", "ko": "번체 중국어(대만·홍콩) 버전을 열었어요: 메뉴와 첫 가이드(한국 쇼핑 리스트, 성형여행)부터.", "zh": "KChingu 推出繁體中文版！先從選單和第一批指南開始：韓國必買伴手禮、外國人去韓國整形。" },
     { "date": "2026-12-08", "link": "korea-shopping/", "en": "New: a Shopping section in the menu, with all our guides on what to buy in Korea (K-beauty, gadgets, snacks, fashion) in one place.", "ko": "새 메뉴: 한국 쇼핑. K-뷰티, 전자기기, 과자, 패션까지 한국 쇼핑 가이드를 한곳에 모았어요." },
     { "date": "2026-12-08", "link": "posts/korea-plastic-surgery-trip-guide/", "en": "New: plastic surgery in Korea as a foreigner: how long swelling lasts, real prices in apps, consultation tours and a safety checklist.", "ko": "새 글: 외국인을 위한 한국 성형여행 가이드: 부기 기간, 앱으로 보는 실제 가격, 상담 투어, 안전 체크리스트." },
     { "date": "2026-12-08", "link": "posts/electronics-to-buy-in-korea/", "en": "New: electronics to buy in Korea: Galaxy Z Fold8 (Korea is the cheapest market), Galaxy Buds, beauty devices and small gadgets, with tax refund, warranty and power bank rules.", "ko": "새 글: 한국에서 사 갈 전자기기: 갤럭시 Z 폴드8(한국이 세계 최저가), 버즈, 뷰티 디바이스, 소소한 가젯, 택스리펀·보증·보조배터리 규정." },

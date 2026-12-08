@@ -3,7 +3,7 @@ import { mk } from '../i18n/tr';
 import 'pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css';
 import ChatBuddy from '../components/ChatBuddy.astro';
 import updates from '../data/updates.json';
-import { SITE_NAME, ADSENSE_CLIENT, PINTEREST_VERIFY, BING_VERIFY, GOOGLE_VERIFY, NAVER_VERIFY, ui, href, LANGS, EXTRA_LANGS, existsInExtra, type Lang } from '../i18n/ui';
+import { SITE_NAME, ADSENSE_CLIENT, PINTEREST_VERIFY, BING_VERIFY, GOOGLE_VERIFY, NAVER_VERIFY, ui, href, LANGS, EXTRA_LANGS, existsInExtra, hreflangOf, type Lang } from '../i18n/ui';
 interface Props { lang: Lang; title?: string; description?: string; altPath?: string | null; jsonLd?: object; image?: string; noindex?: boolean; htmlLang?: string; langs?: Lang[]; canonicalPath?: string; article?: { published: Date; section?: string } }
 const { lang, title, description = ui[lang].tagline, altPath = '', jsonLd, image, noindex = false, htmlLang, langs, canonicalPath, article } = Astro.props; const tx = mk(lang);
 // Search snippets cut off around 155-160 characters: end long descriptions at a word boundary (og:description keeps the full text).
@@ -58,13 +58,13 @@ const ME_T = {
 // The four main sections (same as the homepage doors).
 const nav: { key: string; to: string; en?: string; ko?: string; ja?: string; id?: string; hu?: string; de?: string; es?: string }[] = [
   { key: 'travel', to: 'topics/travel/' },
-  { key: 'shopping', to: 'korea-shopping/', en: 'Shopping', ko: '한국 쇼핑', ja: 'ショッピング', id: 'Belanja', hu: 'Vásárlás', de: 'Shopping', es: 'Compras' },
-  { key: 'kpop', to: 'topics/kpop/', en: 'K-Culture', ko: 'K-컬처', ja: 'Kカルチャー', id: 'K-Culture', hu: 'K-kultúra', de: 'K-Kultur', es: 'K-Cultura' },
+  { key: 'shopping', to: 'korea-shopping/', en: 'Shopping', ko: '한국 쇼핑', ja: 'ショッピング', id: 'Belanja', hu: 'Vásárlás', de: 'Shopping', es: 'Compras', zh: '韓國購物' },
+  { key: 'kpop', to: 'topics/kpop/', en: 'K-Culture', ko: 'K-컬처', ja: 'Kカルチャー', id: 'K-Culture', hu: 'K-kultúra', de: 'K-Kultur', es: 'K-Cultura', zh: 'K文化' },
   { key: 'learn', to: 'learn/' },
 ];
 ---
 <!doctype html>
-<html lang={htmlLang ?? lang}>
+<html lang={hreflangOf(htmlLang ?? lang)}>
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -73,8 +73,8 @@ const nav: { key: string; to: string; en?: string; ko?: string; ja?: string; id?
   <meta name="theme-color" content="#faf8f6" />
   {noindex ? <meta name="robots" content="noindex" /> : <meta name="robots" content="max-image-preview:large" />}
   <link rel="canonical" href={canonical} />
-  <link rel="alternate" hreflang={htmlLang ?? lang} href={canonical} />
-  {altPath !== null && pageLangs.filter((l) => l !== (htmlLang ?? lang)).map((l) => <link rel="alternate" hreflang={l} href={new URL(href(l, altPath ?? ''), Astro.site)} />)}
+  <link rel="alternate" hreflang={hreflangOf(htmlLang ?? lang)} href={canonical} />
+  {altPath !== null && pageLangs.filter((l) => l !== (htmlLang ?? lang)).map((l) => <link rel="alternate" hreflang={hreflangOf(l)} href={new URL(href(l, altPath ?? ''), Astro.site)} />)}
   {altPath !== null && pageLangs.length > 1 && pageLangs.includes('en') && <link rel="alternate" hreflang="x-default" href={new URL(href('en', altPath ?? ''), Astro.site)} />}
   <meta property="og:title" content={fullTitle} />
   <meta property="og:description" content={description} />
@@ -516,6 +516,9 @@ const nav: { key: string; to: string; en?: string; ko?: string; ja?: string; id?
   .localtip { background: #fff; border:1px solid var(--line); border-left:4px solid var(--accent); border-radius: var(--radius); padding: 6px 18px 10px; margin: 24px 0; }
   .localtip::before { content: "🇰🇷 A Korean's pick"; display:block; font-weight:800; color: var(--accent); font-size:.85rem; margin-top:10px; }
   [lang="ko"] .localtip::before { content: "🇰🇷 한국인 추천"; }
+  [lang="zh-Hant"] .localtip::before { content: "🇰🇷 韓國人推薦"; }
+  /* Chinese has no spaces: keep-all would only break lines at punctuation. */
+  html[lang="zh-Hant"] body { word-break: normal; line-break: strict; }
   /* Korean corner box usable inside any markdown post: <div class="kcorner">…</div> */
   .kcorner { background: #fff; border:1px solid var(--line); border-left:4px solid var(--lilac); border-radius: var(--radius); padding: 6px 18px 10px; margin: 24px 0; }
   .kcorner::before { content: "📚 Korean corner · 한국어 한 스푼"; display:block; font-weight:800; color: var(--lilac); font-size:.85rem; margin-top:10px; }

@@ -9,7 +9,7 @@ KEY = (ROOT / 'tools/indexnow.key').read_text().strip()
 HOST = 'kchingu.net'
 now = dt.datetime.now(dt.timezone.utc)
 urls = [f'https://{HOST}/', f'https://{HOST}/ko/', f'https://{HOST}/topics/travel/', f'https://{HOST}/news/']
-urls += [f'https://{HOST}/{l}/{p}' for l in ('ja', 'id', 'hu', 'de', 'es') for p in ('', 'concerts/', 'kpop-korea-now/', 'learn/', 'updates/')]
+urls += [f'https://{HOST}/{l}/{p}' for l in ('ja', 'zh', 'id', 'hu', 'de', 'es') for p in ('', 'concerts/', 'kpop-korea-now/', 'learn/', 'updates/')]
 for slug, fm, d in posts(now):
     if now - d < dt.timedelta(days=3):
         urls.append(f'https://{HOST}/posts/{slug}/'); urls.append(f'https://{HOST}/ko/posts/{slug}/')
