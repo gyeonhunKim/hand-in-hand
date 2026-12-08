@@ -1,10 +1,11 @@
 ---
-title: "BTS und der Militärdienst erklärt: Warum alle 7 gedient haben, die Zeitleiste und die Wehrpflicht in Korea einfach erklärt"
-description: "Warum hatten BTS eine Pause? Ein Koreaner erklärt Koreas Wehrpflicht, das Gesetz von 2020, das Popstars einen Aufschub erlaubte, Einberufung und Entlassung jedes Mitglieds, wie ARMY gewartet hat, und die Wörter (입대, 전역, 군백기), die du auch bei anderen Gruppen immer wieder hören wirst."
+title: "Wann waren BTS beim Militär? Die Daten aller 7 Mitglieder (Einberufung & Entlassung)"
+description: "Wann gingen BTS zum Militär? Jin ging als Erster (Dezember 2022), bis Juni 2025 waren alle 7 entlassen. Die Daten jedes Mitglieds, das „BTS-Gesetz“ von 2020, keine Befreiung und die Wörter 입대, 전역, 군백기, erklärt von einem Koreaner."
 category: idols
 sticker: hanguk
 thumb: "BTS · 군대"
 pubDate: 2026-12-04T09:38:00Z
+updatedDate: 2026-12-08T07:15:00Z
 image: /photos/cc-star-v.webp
 words: [comeback, maknae]
 sources:
@@ -54,6 +55,8 @@ SUGA diente als Ersatzdienstleistender, wie seine Agentur mitteilte. Jimin und J
 ## Und dann: ARIRANG
 Nachdem im Juni 2025 alle zurück waren, veröffentlichten BTS am **20. März 2026** **ARIRANG** und starteten eine Welttournee. 👉 [Warum das Album ARIRANG heißt](/de/posts/bts-arirang-explained/)
 
+Bis Oktober 2026 spielte die ARIRANG-Tour vor 3,8 Millionen Fans **755,8 Millionen US-Dollar** ein (Billboard Boxscore). 👉 [Die Tour-Zahlen erklärt](/de/posts/bts-arirang-tour-gross-billboard/)
+
 <div class="yt" data-img="/photos/cc-grp-bts.webp" data-id="b4iVv91Z6lY" data-artist="BTS" data-song="SWIM · Official MV" data-hue="210"></div>
 
 ## Wörter, die du immer wieder hören wirst (bei jeder Gruppe)
@@ -73,5 +76,17 @@ Nachdem im Juni 2025 alle zurück waren, veröffentlichten BTS am **20. März 20
 **전역 축하해요!** (*jeonyeok chukahaeyo!*) = Glückwunsch zum Ende deines Dienstes! · **기다릴게요** (*gidarilgeyo*) = Ich warte auf dich 💜
 
 </div>
+
+## FAQ
+
+**Wann waren BTS beim Militär?** Von Dezember 2022 (Jin ging als Erster) bis Juni 2025 (die letzten Entlassungen).
+
+**Sind alle BTS-Mitglieder fertig?** Ja. Bis Juni 2025 hatten alle sieben ihren Dienst beendet (NBC News).
+
+**Wurden BTS befreit?** Nein. Das Gesetz von 2020 erlaubte nur einen Aufschub bis 30; alle sieben haben gedient.
+
+**Wer ging zuerst?** Jin, im Dezember 2022. Er kam im Juni 2024 auch als Erster zurück.
+
+**Wer dient gerade?** 👉 [K-Pop-Idols, die gerade beim Militär sind](/de/posts/kpop-idols-military-service-now/)
 
 *Die Fakten folgen offiziellen Mitteilungen und großen Nachrichtenmedien. Dieser Beitrag geht nicht auf individuelle Gründe oder Gesundheit ein; bitte respektiere die Privatsphäre der Mitglieder.*

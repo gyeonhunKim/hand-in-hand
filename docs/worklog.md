@@ -103,6 +103,7 @@ Whoever picks up lane A next: start here.
 - **P (promo / social, owner 2026-12-07 corrected):** Metricool (brand Kchingu, blogId 8587258): IG + FB + TikTok + YouTube Shorts + Pinterest; daily scheduled check keeps 3 days covered. Carousels/shorts link to published posts only.
 
 ## In progress
+- 12-08 A: bts-military-service-explained en/ko/de: question titles ("When did BTS serve in the military?", GSC query), FAQ, ARIRANG tour gross line + link.
 - 12-08 A: who-is-enhypen-ni-ki en/ko/de/ja: name-first titles, 2026 section (THE SIN : PARALLEL WORLD, DAY & NIGHT film, MAMA Fans' Choice), age FAQ, for his 12-09 birthday (de page had 106 impressions).
 - 12-08 A: new post bt21-characters-seoul-store-guide (en+ko) to match P's w52-bts-bt21 short (12-24). P: you can point that short's X/bio link to /posts/bt21-characters-seoul-store-guide/. All other scheduled BTS/BP shorts already have matching posts.
 - 12-08 A: zh batch 2: olive-young-must-buys, korea-tax-refund-shopping-guide, daiso-korea-best-items, korea-skin-clinic-treatments-guide, electronics-to-buy-in-korea (zh.md). Next: Myeongdong/Hongdae routes, daiso-korea-beauty-guide, kbeauty-sunscreen-guide.

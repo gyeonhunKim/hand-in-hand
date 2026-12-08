@@ -1,10 +1,11 @@
 ---
-title: "BTS and Military Service Explained: Why All 7 Served, the Timeline, and Korean Conscription in Plain English"
-description: "Why did BTS go on hiatus? A Korean explains Korea's mandatory military service, the 2020 law that let pop stars postpone it, each member's enlistment and discharge, how ARMY waited, and the words (입대, 전역, 군백기) you'll keep hearing for other groups too."
+title: "When Did BTS Serve in the Military? Dates for All 7 Members (Enlisted & Discharged)"
+description: "When did BTS go to the military? Jin enlisted first (Dec 2022) and all 7 were discharged by June 2025. Each member's dates, the 2020 'BTS law', no exemption, and the words 입대, 전역, 군백기, explained by a Korean."
 category: idols
 sticker: hanguk
 thumb: "BTS · 군대"
 pubDate: 2026-12-04T09:38:00Z
+updatedDate: 2026-12-08T07:15:00Z
 image: /photos/cc-star-v.webp
 words: [comeback, maknae]
 sources:
@@ -54,6 +55,8 @@ SUGA served as a social service agent, as his agency announced. Jimin and Jung K
 ## And then: ARIRANG
 With everyone back by June 2025, BTS released **ARIRANG** on **20 March 2026** and started a world tour. 👉 [Why the album is called ARIRANG](/posts/bts-arirang-explained/)
 
+By October 2026 the ARIRANG tour had grossed **$755.8 million** from 3.8 million fans (Billboard Boxscore). 👉 [The tour numbers explained](/posts/bts-arirang-tour-gross-billboard/)
+
 <div class="yt" data-img="/photos/cc-grp-bts.webp" data-id="b4iVv91Z6lY" data-artist="BTS" data-song="SWIM · Official MV" data-hue="210"></div>
 
 ## Words you'll keep hearing (for every group)
@@ -73,5 +76,17 @@ With everyone back by June 2025, BTS released **ARIRANG** on **20 March 2026** a
 **전역 축하해요!** (*jeonyeok chukahaeyo!*) = Congratulations on finishing your service! · **기다릴게요** (*gidarilgeyo*) = I'll wait for you 💜
 
 </div>
+
+## FAQ
+
+**When did BTS serve in the military?** Between December 2022 (Jin enlisted first) and June 2025 (the last members were discharged).
+
+**Are all BTS members done with military service?** Yes. All seven had finished by June 2025 (NBC News).
+
+**Did BTS get an exemption?** No. The 2020 law only let them postpone enlistment until 30; all seven served.
+
+**Which BTS member enlisted first?** Jin, in December 2022. He was also the first back, in June 2024.
+
+**Who is serving now?** Other groups are going in one after another: [K-pop idols in the military right now](/posts/kpop-idols-military-service-now/).
 
 *Facts follow official announcements and major news outlets. This post doesn't discuss individual reasons or health; please respect the members' privacy.*
