@@ -1,9 +1,10 @@
 ---
-title: "Who Is ENHYPEN's Ni-ki? The Japanese Maknae Behind the Tokyo Dome Shows (Birthday 9 December)"
-description: "ENHYPEN's Ni-ki (니키, Nishimura Riki) explained by a Korean: from Okayama to I-LAND, why overseas fans love him, the Tokyo Dome kick-off of ENHYPEN's first Japan dome tour, his 9 December birthday and the Korean fan words you need."
+title: "Ni-ki (ENHYPEN): Profile, Age, Birthday 9 December, Tokyo Dome & 2026"
+description: "Ni-ki (니키, Nishimura Riki) of ENHYPEN: born 9 December 2005 (turns 21), from Okayama to I-LAND, THE SIN : PARALLEL WORLD, MAMA 2026, the Tokyo Dome tour and Korean birthday-café words."
 category: idols
 sticker: cat/party
 pubDate: 2026-12-03T12:20:00Z
+updatedDate: 2026-12-08T07:05:00Z
 image: /photos/cc-niki-2024.webp
 sources:
   - { title: "Sports Kyunghyang: ENHYPEN kick off four-dome tour at Tokyo Dome", url: "https://sports.khan.co.kr/en/article/202612011156007/" }
@@ -11,6 +12,9 @@ sources:
   - { title: "Natalie: NI-KI press conference after Tokyo Dome", url: "https://natalie.mu/music/news/700953" }
   - { title: "Korea Times: Heeseung announces departure from ENHYPEN", url: "https://www.koreatimes.co.kr/entertainment/k-pop/20260310/enhypens-heeseung-announces-departure-from-group" }
   - { title: "Wikipedia: Ni-Ki", url: "https://en.wikipedia.org/wiki/Ni-Ki" }
+  - { title: "Korea Times: ENHYPEN close THE SIN series with spinoff single in November (2026)", url: "https://www.koreatimes.co.kr/entertainment/k-pop/20261026/enhypen-to-close-the-sin-series-with-spinoff-single-in-november" }
+  - { title: "Sports Kyunghyang: Ni-ki unveils DAY & NIGHT concept film (November 2026)", url: "https://sports.khan.co.kr/en/article/202611110004007" }
+  - { title: "Korea Times: ENHYPEN take Fans' Choice of the Year at 2026 MAMA", url: "https://www.koreatimes.co.kr/entertainment/20261121/bts-wins-5-mama-awards-as-enhypen-takes-fans-choice-of-the-year" }
 ---
 He's not the leader and he's not the oldest. He's the **maknae** (막내, youngest), and for a lot of fans outside Korea he's the reason they started watching ENHYPEN. Here's who **Ni-ki** is, and why his name is everywhere this week. 💜
 
@@ -43,6 +47,12 @@ After Tokyo Dome he told Japanese press the crowd's energy was "amazing", that h
 
 **Next dome dates:** Nagoya (26–27 December), Fukuoka (6–7 February 2027), Osaka (19–20 February 2027). Check the official ENHYPEN channels for tickets.
 
+## Ni-ki in 2026
+
+- **THE SIN series:** ENHYPEN released *THE SIN* chapters in January and August, then closed the story with the spinoff single **THE SIN : PARALLEL WORLD** (digital 20 November, CD 23 November 2026; Korea Times). Ni-ki's solo **"DAY & NIGHT" concept film** came out on 9 November (Sports Kyunghyang).
+- **MAMA 2026:** ENHYPEN won **Fans' Choice of the Year** in Osaka on 20 November, the second year in a row (Korea Times).
+- **Japan dome tour:** Tokyo Dome on 1–2 December, more domes into February 2027 (see above).
+
 ## 9 December: Ni-ki's birthday
 
 Korean fans celebrate idol birthdays in a big way, and it's something you can join if you're in Seoul:
@@ -57,6 +67,16 @@ Exact cafés and dates change every year, so **check fan accounts on X before yo
 🇰🇷 **Words you'll see this week:** **막내** (*maknae*, the youngest member) · **생일 축하해** (*saengil chukahae*, happy birthday, casual) · **생카** (*saengka*, short for birthday café) · **직캠** (*jikkaem*, a fancam focused on one member).
 
 </div>
+
+## FAQ
+
+**How old is Ni-ki?** He was born on 9 December 2005, so he turns **21** on 9 December 2026.
+
+**Is Ni-ki Japanese?** Yes, he's from Okayama, Japan, and is ENHYPEN's only Japanese member.
+
+**Is Ni-ki the youngest in ENHYPEN?** Yes, he's the maknae.
+
+**What is Ni-ki's real name?** Nishimura Riki (西村力).
 
 ## Start here if you're new
 

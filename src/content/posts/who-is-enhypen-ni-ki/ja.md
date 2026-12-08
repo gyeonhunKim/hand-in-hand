@@ -1,9 +1,10 @@
 ---
-title: "ENHYPEN ニキってどんな人？東京ドーム公演の日本人マンネ（誕生日12月9日）"
-description: "ENHYPENのニキ（니키、西村力）を韓国人が解説。岡山からI-LANDへ、海外ファンに愛される理由、初の日本4大ドームツアーの東京ドーム公演、12月9日の誕生日、知っておきたい韓国のファン用語まで。"
+title: "ENHYPEN ニキ（西村力）プロフィール：年齢・誕生日12月9日・東京ドーム・2026年"
+description: "ENHYPENのニキ（니키、西村力）：2005年12月9日生まれ（21歳に）、岡山からI-LANDへ、THE SIN : PARALLEL WORLD、2026 MAMA、日本4大ドームツアー、韓国のセンイルカフェ用語まで。"
 category: idols
 sticker: cat/party
 pubDate: 2026-12-03T12:20:00Z
+updatedDate: 2026-12-08T07:05:00Z
 image: /photos/cc-niki-2024.webp
 sources:
   - { title: "Sports Kyunghyang: ENHYPEN kick off four-dome tour at Tokyo Dome", url: "https://sports.khan.co.kr/en/article/202612011156007/" }
@@ -11,6 +12,9 @@ sources:
   - { title: "音楽ナタリー: NI-KI 東京ドーム公演後の会見", url: "https://natalie.mu/music/news/700953" }
   - { title: "Korea Times: Heeseung announces departure from ENHYPEN", url: "https://www.koreatimes.co.kr/entertainment/k-pop/20260310/enhypens-heeseung-announces-departure-from-group" }
   - { title: "Wikipedia: Ni-Ki", url: "https://en.wikipedia.org/wiki/Ni-Ki" }
+  - { title: "Korea Times: ENHYPEN close THE SIN series with spinoff single in November (2026)", url: "https://www.koreatimes.co.kr/entertainment/k-pop/20261026/enhypen-to-close-the-sin-series-with-spinoff-single-in-november" }
+  - { title: "Sports Kyunghyang: Ni-ki unveils DAY & NIGHT concept film (November 2026)", url: "https://sports.khan.co.kr/en/article/202611110004007" }
+  - { title: "Korea Times: ENHYPEN take Fans' Choice of the Year at 2026 MAMA", url: "https://www.koreatimes.co.kr/entertainment/20261121/bts-wins-5-mama-awards-as-enhypen-takes-fans-choice-of-the-year" }
 ---
 リーダーでも最年長でもない。グループの**マンネ**（막내、末っ子）で、韓国の外では「ENHYPENを見始めたきっかけはニキ」というファンがとても多いメンバーです。**ニキ**がどんな人なのか、そして今週あちこちで名前を見かける理由をまとめました。💜
 
@@ -42,6 +46,12 @@ sources:
 
 **この先のドーム公演:** 名古屋（12月26日・27日）、福岡（2027年2月6日・7日）、大阪（2027年2月19日・20日）。チケットはENHYPENの公式チャンネルで確認してください。
 
+## 2026年のニキ
+
+- **THE SINシリーズ：** 1月と8月に『THE SIN』を発表し、スピンオフシングル**『THE SIN : PARALLEL WORLD』**（11月20日配信、23日CD）でシリーズを締めくくりました（Korea Times）。ニキの**「DAY & NIGHT」コンセプトフィルム**は11月9日公開（Sports Kyunghyang）。
+- **2026 MAMA：** 11月20日、大阪で**Fans' Choice of the Year**を2年連続受賞（Korea Times）。
+- **日本ドームツアー：** 12月1〜2日の東京ドームから2027年2月まで。
+
 ## 12月9日はニキの誕生日
 
 韓国のファンはアイドルの誕生日をとても大きくお祝いします。ソウルにいれば参加もできます。
@@ -56,6 +66,16 @@ sources:
 🇰🇷 **今週よく見る韓国語:** **막내**（マンネ、末っ子メンバー）· **생일 축하해**（センイル チュカヘ、誕生日おめでとう・タメ口）· **생카**（センカ、誕生日カフェの略）· **직캠**（チッケム、1人だけを撮ったファンカム）
 
 </div>
+
+## よくある質問
+
+**ニキは何歳？** 2005年12月9日生まれで、2026年12月9日に**21歳**。
+
+**日本人？** はい、岡山県出身で、ENHYPEN唯一の日本人メンバーです。
+
+**最年少？** はい、マンネ（末っ子）です。
+
+**本名は？** 西村力（にしむら りき）。
 
 ## はじめての人はここから
 

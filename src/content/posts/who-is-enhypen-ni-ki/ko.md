@@ -1,15 +1,19 @@
 ---
-title: "엔하이픈 니키는 누구? 도쿄돔 공연의 일본인 막내 (12월 9일 생일)"
-description: "외국인 친구에게 엔하이픈 니키(니시무라 리키)를 소개한다면: 오카야마에서 I-LAND까지, 해외 인기 이유, 첫 일본 4대 돔 투어 도쿄돔 개막, 12월 9일 생일, 생카 문화."
+title: "엔하이픈 니키 프로필: 나이·생일 12월 9일·도쿄돔·2026 근황"
+description: "엔하이픈 니키(니시무라 리키) 프로필: 2005년 12월 9일생, 오카야마에서 I-LAND까지, THE SIN : PARALLEL WORLD, 2026 MAMA, 일본 돔 투어, 생카 문화."
 category: idols
 sticker: cat/party
 pubDate: 2026-12-03T12:20:00Z
+updatedDate: 2026-12-08T07:05:00Z
 image: /photos/cc-niki-2024.webp
 sources:
   - { title: "스포츠경향: 엔하이픈 4대 돔 투어 도쿄돔 개막", url: "https://sports.khan.co.kr/en/article/202612011156007/" }
   - { title: "allkpop: ENHYPEN Japan 4-dome tour", url: "https://www.allkpop.com/article/2026/12/enhypen-kick-off-first-japan-4-dome-tour-with-two-nights-at-tokyo-dome" }
   - { title: "나탈리: NI-KI 도쿄돔 후 인터뷰", url: "https://natalie.mu/music/news/700953" }
   - { title: "코리아타임스: 희승 엔하이픈 탈퇴", url: "https://www.koreatimes.co.kr/entertainment/k-pop/20260310/enhypens-heeseung-announces-departure-from-group" }
+  - { title: "Korea Times: ENHYPEN close THE SIN series with spinoff single in November (2026)", url: "https://www.koreatimes.co.kr/entertainment/k-pop/20261026/enhypen-to-close-the-sin-series-with-spinoff-single-in-november" }
+  - { title: "Sports Kyunghyang: Ni-ki unveils DAY & NIGHT concept film (November 2026)", url: "https://sports.khan.co.kr/en/article/202611110004007" }
+  - { title: "Korea Times: ENHYPEN take Fans' Choice of the Year at 2026 MAMA", url: "https://www.koreatimes.co.kr/entertainment/20261121/bts-wins-5-mama-awards-as-enhypen-takes-fans-choice-of-the-year" }
 ---
 리더도, 맏형도 아니에요. **막내**인데, 해외 팬들 중엔 니키 때문에 엔하이픈을 보기 시작한 사람이 많아요. 이번 주 니키 이름이 계속 보이는 이유를 정리했어요. 💜
 
@@ -42,6 +46,12 @@ sources:
 
 **남은 돔 일정:** 나고야(12/26\~27), 후쿠오카(2027/2/6\~7), 오사카(2/19\~20). 티켓은 공식 채널 확인.
 
+## 2026년 니키
+
+- **THE SIN 시리즈:** 1월과 8월에 『THE SIN』을 내고, 스핀오프 싱글 **『THE SIN : PARALLEL WORLD』**(11월 20일 음원, 23일 음반)로 시리즈를 마무리했어요 (코리아타임스). 니키의 **'DAY & NIGHT' 콘셉트 필름**은 11월 9일 공개 (스포츠경향).
+- **2026 MAMA:** 11월 20일 오사카에서 **올해의 팬스 초이스** 2년 연속 수상 (코리아타임스).
+- **일본 돔 투어:** 12월 1\~2일 도쿄돔을 시작으로 2027년 2월까지.
+
 ## 12월 9일, 니키 생일
 
 외국인 팬이 서울에 있다면 같이 즐길 수 있는 문화예요.
@@ -52,6 +62,16 @@ sources:
 장소와 날짜는 매년 달라지니 **가기 전에 팬 계정 확인**하세요.
 
 외국인 친구에게 알려 줄 말: **막내**, **생일 축하해**, **생카**, **직캠**(한 멤버만 찍은 영상).
+
+## 자주 묻는 질문
+
+**니키 나이?** 2005년 12월 9일생, 2026년 12월 9일에 만 21세.
+
+**일본인이에요?** 네, 일본 오카야마 출신, 엔하이픈 유일의 일본인 멤버.
+
+**막내예요?** 네, 엔하이픈 막내예요.
+
+**본명?** 니시무라 리키(西村力).
 
 ## 입문 순서
 
