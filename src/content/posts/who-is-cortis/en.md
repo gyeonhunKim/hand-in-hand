@@ -1,5 +1,5 @@
 ---
-title: "Who Is CORTIS? BigHit's Self-Producing Boy Group, Explained by a Korean"
+title: "CORTIS (BigHit): Members, Profiles & Where to Start"
 description: "New to CORTIS? A Korean introduces BigHit Music's five-member group: the members, what makes them different (they write, produce, film and choreograph), their first year, and where to start listening."
 category: idols
 sticker: tiger

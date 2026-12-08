@@ -103,6 +103,7 @@ Whoever picks up lane A next: start here.
 - **P (promo / social, owner 2026-12-07 corrected):** Metricool (brand Kchingu, blogId 8587258): IG + FB + TikTok + YouTube Shorts + Pinterest; daily scheduled check keeps 3 days covered. Carousels/shorts link to published posts only.
 
 ## In progress
+- 12-08 A: bulk retitle of 30 who-is-* posts (en+ko): "Name (Group, real name): Profile, Age, Birthday … & keyword" so name-only searches match (GSC: wonyoung/hyunjin/go youn-jung had 160–245 impr, 0 clicks). Other languages unchanged. Check CTR in GSC around 12-20.
 - 12-08 A: new post korean-date-ideas (en+ko, owner idea): 15 date ideas + couple culture, links to existing culture/travel posts. P: carousel/short topic.
 - 12-08 A: go-youn-jung-dramas-guide en/ko: name-first title with age, AAA 2026, 2027 projects (GSC: "go youn-jung" 229 impr / 0 clicks).
 - 12-08 A: new post jang-dong-min-survival-show-record (en+ko, owner is a big fan; owner pick: Bloody Game 3). Spoiler post; linked from devils-plan-best-season. P: good short topic (5 titles in a row → lost DP3 final).

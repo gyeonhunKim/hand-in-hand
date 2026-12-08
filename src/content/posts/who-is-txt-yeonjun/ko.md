@@ -1,5 +1,5 @@
 ---
-title: "투바투 연준(최연준)은 누구? 프로필·생일 9월 13일·솔로곡·TXT"
+title: "연준(투바투, 최연준) 프로필: 나이·생일 9월 13일·솔로곡·TXT"
 description: "투모로우바이투게더 연준 입문 가이드: 프로필, 생일(9월 13일), '4세대 잇보이'라 불리는 이유, 믹스테이프 「GGUM」과 솔로 앨범 『NO LABELS: PART 01』, 투바투 입문곡."
 category: idols
 sticker: cat/party

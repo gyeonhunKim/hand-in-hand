@@ -1,5 +1,5 @@
 ---
-title: "Who Is TWICE's Momo (Hirai Momo)? Profile, Birthday 9 November, Dance Machine & MISAMO"
+title: "Momo (TWICE, Hirai Momo): Profile, Age, Birthday 9 November, Dance & MISAMO"
 description: "TWICE's Momo (모모, Hirai Momo) explained by a Korean: profile, birthday (9 November), the girl from Kyoto who became K-pop's 'dance machine', her comeback on SIXTEEN, the Japanese unit MISAMO, songs to watch for her dancing and Korean fan phrases."
 category: idols
 sticker: cat/party

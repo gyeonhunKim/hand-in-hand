@@ -1,5 +1,5 @@
 ---
-title: "트와이스 쯔위(저우쯔위)는 누구? 프로필, 생일 6월 14일, 솔로 데뷔 abouTZU와 Run Away"
+title: "쯔위(트와이스, 저우쯔위) 프로필: 나이·생일 6월 14일·솔로 abouTZU·Run Away"
 description: "트와이스 쯔위 프로필을 외국인 친구에게 소개해요: 생일(6월 14일), 대만 타이난 출신 막내, 솔로 데뷔 「abouTZU」와 「Run Away」, 입문 노래, 자주 묻는 질문과 팬 한국어."
 category: idols
 sticker: cat/party

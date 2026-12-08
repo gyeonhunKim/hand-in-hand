@@ -1,5 +1,5 @@
 ---
-title: "Who Is BTS's j-hope (Jung Ho-seok)? Profile, Solo Songs, Hope on the Stage & 2026"
+title: "j-hope (BTS, Jung Ho-seok): Profile, Age, Birthday 18 February, Solo Songs & 2026"
 description: "BTS's j-hope (Jung Ho-seok) explained by a Korean: profile, birthday (18 February), main dancer, Hope World and Jack in the Box, the Lollapalooza headline set, his first solo world tour Hope on the Stage, and BTS in 2026."
 category: idols
 sticker: cat/party

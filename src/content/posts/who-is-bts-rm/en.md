@@ -1,5 +1,5 @@
 ---
-title: "Who Is BTS's RM (Kim Nam-joon)? Profile, Solo Albums, Art Exhibition & 2026"
+title: "RM (BTS, Kim Nam-joon): Profile, Age, Birthday 12 September, Solo Albums & Art Exhibition"
 description: "BTS's leader RM (Kim Nam-joon) explained by a Korean: profile, birthday (12 September), from Rap Monster to RM, solo albums Indigo and Right Place, Wrong Person, his army band service, and the RM x SFMOMA art show (to 7 Feb 2027)."
 category: idols
 sticker: cat/party

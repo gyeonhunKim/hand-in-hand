@@ -1,5 +1,5 @@
 ---
-title: "블랙핑크 지수는 누구? 프로필, 드라마, 솔로곡, 생일 1월 3일"
+title: "지수(블랙핑크, 김지수) 프로필: 나이·생일 1월 3일·드라마·솔로곡"
 description: "블랙핑크 지수 정리: 프로필, 생일(1월 3일), 솔로곡 꽃(Flower)과 Earthquake, 드라마 설강화·뉴토피아·넷플릭스 월간남친, 개인 레이블 블리수."
 category: idols
 sticker: cat/party

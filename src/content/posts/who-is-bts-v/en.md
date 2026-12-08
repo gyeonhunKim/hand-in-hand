@@ -1,5 +1,5 @@
 ---
-title: "Who Is BTS's V (Kim Tae-hyung)? Profile, Birthday 30 December, Solo Songs, Borahae & 2026"
+title: "V (BTS, Kim Tae-hyung): Profile, Age, Birthday 30 December, Solo Songs & 2026"
 description: "BTS's V (뷔, Kim Tae-hyung) explained by a Korean: profile, birthday (30 December), why he coined 'borahae' (I purple you), his solo album Layover, OST hits from Itaewon Class and Our Beloved Summer, military service, and BTS in 2026."
 category: idols
 sticker: cat/party

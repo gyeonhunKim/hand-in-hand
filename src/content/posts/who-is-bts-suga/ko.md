@@ -1,5 +1,5 @@
 ---
-title: "방탄소년단 슈가(민윤기)는 누구? 프로필, Agust D, 솔로곡, 2026년"
+title: "슈가(방탄소년단, 민윤기) 프로필: 나이·생일 3월 9일·Agust D·솔로곡"
 description: "방탄소년단 슈가 총정리: 프로필, 생일(3월 9일), 래퍼이자 프로듀서, Agust D 3부작과 D-DAY, 자폐 아동을 위한 세브란스 ‘민윤기 치료센터’, 2026년 ARIRANG까지."
 category: idols
 sticker: cat/party

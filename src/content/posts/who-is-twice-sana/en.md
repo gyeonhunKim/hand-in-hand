@@ -1,5 +1,5 @@
 ---
-title: "Who Is TWICE's Sana (Minatozaki Sana)? Profile, Birthday 29 December, MISAMO & Her Acting Debut (2026)"
+title: "Sana (TWICE, Minatozaki Sana): Profile, Age, Birthday 29 December, MISAMO & Acting Debut"
 description: "TWICE's Sana (사나, Minatozaki Sana) explained by a Korean: profile, birthday (29 December), how a girl from Osaka joined TWICE, the famous 'shy shy shy', the Japanese unit MISAMO, her first film role and Korean birthday phrases."
 category: idols
 sticker: cat/party

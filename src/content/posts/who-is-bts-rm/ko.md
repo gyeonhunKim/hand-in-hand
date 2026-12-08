@@ -1,5 +1,5 @@
 ---
-title: "방탄소년단 RM(김남준)은 누구? 프로필, 솔로 앨범, 미술 전시, 2026년"
+title: "RM(방탄소년단, 김남준) 프로필: 나이·생일 9월 12일·솔로 앨범·미술 전시"
 description: "방탄소년단 리더 RM 총정리: 프로필, 생일(9월 12일), 랩몬스터에서 RM으로, 솔로 앨범 Indigo·Right Place, Wrong Person, 군악대 복무, 샌프란시스코 RM x SFMOMA 전시(2027년 2월 7일까지)."
 category: idols
 sticker: cat/party

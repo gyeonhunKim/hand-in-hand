@@ -1,5 +1,5 @@
 ---
-title: "Who Is ILLIT's Wonhee? The Busan-Born Member Fans Can't Stop Clipping"
+title: "Wonhee (ILLIT): Profile, Age, Birthday 26 June & Busan"
 description: "ILLIT's Wonhee (원희) explained by a Korean: her profile, ILLIT's 'Magnetic' debut, the BREAK EVEN mini album, the PRESS START♥ encore in Japan, No Prepare, her hometown Busan and the Korean fan words you need."
 category: idols
 sticker: cat/party

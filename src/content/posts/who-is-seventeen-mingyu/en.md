@@ -1,5 +1,5 @@
 ---
-title: "Who Is SEVENTEEN's Mingyu? Profile, Birthday 6 April, Hip-Hop Unit & Military Service"
+title: "Mingyu (SEVENTEEN, Kim Min-gyu): Profile, Age, Birthday 6 April, Hip-Hop Unit & Military Service"
 description: "SEVENTEEN's Mingyu (Kim Min-gyu, 김민규) explained by a Korean: profile, birthday (6 April), the hip-hop unit, SEVENTEEN songs to start with, and his alternative military service from September 2026 as PLEDIS announced it."
 category: idols
 sticker: cat/party

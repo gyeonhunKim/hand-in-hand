@@ -1,5 +1,5 @@
 ---
-title: "Who Is TXT's Yeonjun (Choi Yeon-jun)? Profile, Birthday 13 September, Solo Music & TXT"
+title: "Yeonjun (TXT, Choi Yeon-jun): Profile, Age, Birthday 13 September & Solo Music"
 description: "TOMORROW X TOGETHER's Yeonjun (연준, Choi Yeon-jun) explained by a Korean: profile, birthday (13 September), why he's called the 'It Boy' of the 4th generation, his solo mixtape GGUM and solo album NO LABELS: PART 01, TXT songs to start with, and Korean fan phrases."
 category: idols
 sticker: cat/party

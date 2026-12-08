@@ -1,5 +1,5 @@
 ---
-title: "Who Is TWICE's Tzuyu (Chou Tzu-yu)? Profile, Birthday 14 June, Solo Debut abouTZU & Run Away"
+title: "Tzuyu (TWICE, Chou Tzu-yu): Profile, Age, Birthday 14 June, abouTZU & Run Away"
 description: "TWICE's Tzuyu (쯔위, Chou Tzu-yu) explained by a Korean: profile, birthday (14 June), TWICE's maknae from Taiwan, her solo debut abouTZU and 'Run Away', a songs guide, FAQ and Korean fan phrases."
 category: idols
 sticker: cat/party

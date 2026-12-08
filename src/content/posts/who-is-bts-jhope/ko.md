@@ -1,5 +1,5 @@
 ---
-title: "방탄소년단 제이홉(정호석)은 누구? 프로필, 솔로곡, HOPE ON THE STAGE, 2026년"
+title: "제이홉(방탄소년단, 정호석) 프로필: 나이·생일 2월 18일·솔로곡·2026"
 description: "방탄소년단 제이홉 총정리: 프로필, 생일(2월 18일), 메인 댄서, Hope World·Jack in the Box, 롤라팔루자 헤드라이너, 첫 솔로 월드투어 HOPE ON THE STAGE, 2026년 ARIRANG까지."
 category: idols
 sticker: cat/party

@@ -1,5 +1,5 @@
 ---
-title: "Who Is aespa's Ningning? The Main Vocalist and Maknae, Explained by a Korean"
+title: "Ningning (aespa, Ning Yizhuo): Profile, Age, Birthday 23 October & Main Vocal"
 description: "aespa's Ningning (닝닝, Ning Yizhuo) explained by a Korean: her profile, her role as aespa's main vocal and youngest member, her 2026 solo stage on the SYNK: COMPLæXITY tour, Gucci, No Prepare, and the Korean fan words you need."
 category: idols
 sticker: cat/party

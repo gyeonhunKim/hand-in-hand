@@ -1,5 +1,5 @@
 ---
-title: "외국인 친구에게 소개하는 방탄소년단 정국: 프로필, 생일 9월 1일, 솔로곡 Seven·GOLDEN"
+title: "정국(방탄소년단, 전정국) 프로필: 나이·생일 9월 1일·Seven·GOLDEN·2026"
 description: "방탄소년단 정국(전정국)을 외국인 친구에게 소개하는 프로필. 생일, 황금막내, 솔로 앨범 GOLDEN과 빌보드 1위 'Seven', 전역, 2026년 앨범 '아리랑'과 월드투어."
 category: idols
 sticker: cat/party

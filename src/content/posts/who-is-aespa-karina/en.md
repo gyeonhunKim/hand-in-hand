@@ -1,5 +1,5 @@
 ---
-title: "Who Is aespa's Karina (Yu Ji-min)? Profile, Birthday 11 April, Solo Song, aespa Hits & 2026 Tour"
+title: "Karina (aespa, Yu Ji-min): Profile, Age, Birthday 11 April, Solo Song & 2026 Tour"
 description: "aespa's leader Karina (카리나, Yu Ji-min) explained by a Korean: profile, birthday (11 April), her solo song \"UP\", aespa songs to start with, the 2026–27 SYNK : COMPLæXITY tour, her famous No Prepare episode, and Korean fan phrases."
 category: idols
 sticker: cat/party

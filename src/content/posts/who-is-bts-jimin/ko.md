@@ -1,5 +1,5 @@
 ---
-title: "방탄소년단 지민(박지민)은 누구? 프로필·생일 10월 13일·「Like Crazy」·「Who」·2026"
+title: "지민(방탄소년단, 박지민) 프로필: 나이·생일 10월 13일·「Like Crazy」·「Who」·2026"
 description: "방탄소년단 지민 입문 가이드: 프로필, 생일(10월 13일), 부산예고 현대무용 출신, 솔로 앨범 『FACE』·『MUSE』, 빌보드 핫100 1위 「Like Crazy」, 「Who」, 군 복무, 2026년 BTS까지."
 category: idols
 sticker: cat/party

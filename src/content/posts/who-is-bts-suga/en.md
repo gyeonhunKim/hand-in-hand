@@ -1,5 +1,5 @@
 ---
-title: "Who Is BTS's SUGA (Min Yoon-gi)? Profile, Agust D, Solo Songs & 2026"
+title: "SUGA (BTS, Min Yoon-gi): Profile, Age, Birthday 9 March, Agust D & Solo Songs"
 description: "BTS's SUGA (Min Yoon-gi) explained by a Korean: profile, birthday (9 March), producer and rapper, the Agust D trilogy and D-DAY, the Min Yoon-gi Treatment Center for autistic children, and BTS in 2026."
 category: idols
 sticker: cat/party

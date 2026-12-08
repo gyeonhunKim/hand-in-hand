@@ -1,5 +1,5 @@
 ---
-title: "아일릿 원희는 누구? 부산 출신 멤버, 외국인 친구에게 소개하기"
+title: "원희(아일릿) 프로필: 나이·생일 6월 26일·부산 출신"
 description: "외국인 친구에게 아일릿 원희를 소개한다면: 프로필, 'Magnetic' 데뷔, 미니 5집 BREAK EVEN, PRESS START♥ 앙코르 일본 공연, 차쥐뿔, 고향 부산, 팬 용어."
 category: idols
 sticker: cat/party

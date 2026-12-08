@@ -1,5 +1,5 @@
 ---
-title: "Who Is aespa's Winter (Kim Min-jeong)? Profile, Birthday 1 Jan, Solo Songs, aespa Hits & 2027 Tour"
+title: "Winter (aespa, Kim Min-jeong): Profile, Age, Birthday 1 January, Solo Songs & 2027 Tour"
 description: "aespa's Winter (윈터, Kim Min-jeong) explained by a Korean: profile, birthday (1 January), where she grew up, her 2026 solo songs Speed of Summer and Saddle Up, aespa's biggest songs to start with, where to see her on the 2027 Europe tour, and Korean fan phrases."
 category: idols
 sticker: cat/party

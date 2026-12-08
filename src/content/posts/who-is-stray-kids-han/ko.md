@@ -1,5 +1,5 @@
 ---
-title: "외국인 친구에게 소개하는 스트레이 키즈 한: 프로필, 생일 9월 14일, 쓰리라차, 솔로 'back to life'"
+title: "한(스트레이 키즈, 한지성) 프로필: 나이·생일 9월 14일·쓰리라차·솔로 'back to life'"
 description: "스트레이 키즈 한(한지성)을 외국인 친구에게 소개하는 프로필. 생일, 프로듀싱 팀 쓰리라차, 스키즈 입문곡, 2026년 솔로 싱글 'back to life'."
 category: idols
 sticker: cat/party

@@ -1,5 +1,5 @@
 ---
-title: "Who Is Stray Kids' Han? Profile, Birthday 14 September, 3RACHA & Solo \"back to life\""
+title: "Han (Stray Kids, Han Ji-sung): Profile, Age, Birthday 14 September, 3RACHA & back to life"
 description: "Stray Kids' Han (Han Ji-sung, 한지성) explained by a Korean: profile, birthday (14 September), 3RACHA producer trio, Stray Kids songs to start with, his 2026 solo single \"back to life\", and Korean fan phrases."
 category: idols
 sticker: cat/party

@@ -1,5 +1,5 @@
 ---
-title: "Who Is ENHYPEN's Jungwon? The Leader Who Came First on I-LAND (Birthday 9 February)"
+title: "Jungwon (ENHYPEN, Yang Jung-won): Profile, Age, Birthday 9 February & I-LAND Leader"
 description: "ENHYPEN's leader Jungwon (정원, Yang Jungwon) explained by a Korean: I-LAND, why fans call him the group's anchor, his 2026 Seoul Garden Show ambassador role, the dome tour, his 9 February birthday and the Korean fan words you need."
 category: idols
 sticker: cat/party

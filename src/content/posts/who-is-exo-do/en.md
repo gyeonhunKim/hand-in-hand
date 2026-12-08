@@ -1,5 +1,5 @@
 ---
-title: "Who Is EXO's D.O. (Doh Kyung-soo)? Singer, Actor, Birthday 12 Jan"
+title: "D.O. (EXO, Doh Kyung-soo): Profile, Age, Birthday 12 January, Songs & Dramas"
 description: "EXO's D.O. (도경수) explained by a Korean: profile, birthday (12 January), his dramas and films (100 Days My Prince, Swing Kids, Bad Prosecutor, The Moon, The Manipulated), and his solo albums Bliss and DOPAMINE."
 category: idols
 sticker: cat/party

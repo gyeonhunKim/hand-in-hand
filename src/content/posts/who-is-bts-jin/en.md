@@ -1,5 +1,5 @@
 ---
-title: "Who Is BTS's Jin (Kim Seok-jin)? Profile, Birthday 4 December, Solo Songs & 2026"
+title: "Jin (BTS, Kim Seok-jin): Profile, Age, Birthday 4 December, Solo Songs & 2026"
 description: "BTS's Jin (진, Kim Seok-jin) explained by a Korean: profile, birthday (4 December), “Worldwide Handsome”, solo songs from Epiphany and The Astronaut to Happy and Echo, being the first member back from the army, and BTS in 2026."
 category: idols
 sticker: cat/party

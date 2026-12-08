@@ -1,5 +1,5 @@
 ---
-title: "Who Is SEVENTEEN's Hoshi (Kwon Soon-young)? Profile, Birthday 15 June, Tiger Nickname, Solo Songs & 2026"
+title: "Hoshi (SEVENTEEN, Kwon Soon-young): Profile, Age, Birthday 15 June, Tiger & Solo Songs"
 description: "SEVENTEEN's Hoshi (호시, Kwon Soon-young) explained by a Korean: profile, birthday (15 June), why he's the tiger (호랑해!), his performance-team role, solo songs \"Spider\" and \"Boyfriend\", BSS, the most-watched No Prepare episode, and his return from military service."
 category: idols
 sticker: tiger

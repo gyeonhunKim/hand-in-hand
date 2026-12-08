@@ -1,5 +1,5 @@
 ---
-title: "방탄소년단 진(김석진)은 누구? 프로필, 생일 12월 4일, 솔로곡, 2026년"
+title: "진(방탄소년단, 김석진) 프로필: 나이·생일 12월 4일·솔로곡·2026"
 description: "방탄소년단 진 총정리: 프로필, 생일(12월 4일), ‘월드와이드 핸섬’, Epiphany·The Astronaut부터 Happy·Echo까지 솔로곡, 멤버 중 첫 전역, 2026년 ARIRANG까지. 외국인 아미 친구에게 보내기 좋게."
 category: idols
 sticker: cat/party

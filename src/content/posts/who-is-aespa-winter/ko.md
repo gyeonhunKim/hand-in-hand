@@ -1,5 +1,5 @@
 ---
-title: "에스파 윈터(김민정)는 누구? 프로필, 생일 1월 1일, 솔로곡, 에스파 입문곡, 2027 투어"
+title: "윈터(에스파, 김민정) 프로필: 나이·생일 1월 1일·솔로곡·2027 투어"
 description: "에스파 윈터(김민정) 정리: 프로필, 생일(1월 1일), 자란 곳, 2026년 솔로곡 Speed of Summer와 Saddle Up, 팬이라면 알아 둘 한국어."
 category: idols
 sticker: cat/party

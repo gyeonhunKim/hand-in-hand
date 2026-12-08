@@ -1,5 +1,5 @@
 ---
-title: "Who Is BLACKPINK's Jennie (Kim Jennie)? Profile, Birthday 16 January, Solo Album Ruby & 2026"
+title: "Jennie (BLACKPINK, Kim Jennie): Profile, Age, Birthday 16 January, Ruby & 2026"
 description: "BLACKPINK's Jennie (제니) explained by a Korean: profile, birthday (16 January), her story from YG trainee to solo star, songs from 'SOLO' to the album Ruby, her label OA, acting in The Idol, Apartment404, fashion, FAQ and Korean birthday phrases."
 category: idols
 sticker: flag

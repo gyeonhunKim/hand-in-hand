@@ -1,5 +1,5 @@
 ---
-title: "Who Is BLACKPINK's Lisa (Lalisa Manobal)? Profile, Birthday 27 March, Solo Songs, The White Lotus & 2026"
+title: "Lisa (BLACKPINK, Lalisa Manobal): Profile, Age, Birthday 27 March, Solo Songs & The White Lotus"
 description: "BLACKPINK's Lisa (리사) explained by a Korean: profile, birthday (27 March), from a Thai audition to K-pop's top dancer, solo songs from LALISA and MONEY to Alter Ego and PRESS PLAY, The White Lotus, Busan International Film Festival, her 2026 Las Vegas residency, FAQ."
 category: idols
 sticker: flag

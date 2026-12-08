@@ -1,5 +1,5 @@
 ---
-title: "Who Is Stray Kids' Bang Chan (Christopher Bang)? Profile, Birthday 3 October, 3RACHA & Chan's Room"
+title: "Bang Chan (Stray Kids, Christopher Bang): Profile, Age, Birthday 3 October, 3RACHA & Chan's Room"
 description: "Stray Kids' leader Bang Chan (방찬, Christopher Bang) explained by a Korean: profile, birthday (3 October), growing up in Sydney, seven years as a JYP trainee, producing with 3RACHA, the live show Chan's Room, his birthday donations and Korean fan phrases."
 category: idols
 sticker: cat/party

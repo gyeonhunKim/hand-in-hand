@@ -1,5 +1,5 @@
 ---
-title: "Who Is BLACKPINK's Jisoo (Kim Ji-soo)? Profile, Birthday 3 Jan, Solo Songs, Dramas & BLACKPINK in 2026"
+title: "Jisoo (BLACKPINK, Kim Ji-soo): Profile, Age, Birthday 3 January, Dramas & Solo Songs"
 description: "BLACKPINK's Jisoo (지수) explained by a Korean: profile, birthday (3 January), her solo songs Flower and Earthquake, her dramas Snowdrop, Newtopia and Netflix's Boyfriend on Demand, and her own label BLISSOO."
 category: idols
 sticker: cat/party

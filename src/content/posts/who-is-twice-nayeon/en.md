@@ -1,5 +1,5 @@
 ---
-title: "Who Is TWICE's Nayeon (Im Na-yeon)? Profile, Birthday 22 September, POP!, ABCD & NA-sty (2026)"
+title: "Nayeon (TWICE, Im Na-yeon): Profile, Age, Birthday 22 September, POP!, ABCD & NA-sty"
 description: "TWICE's Nayeon (나연, Im Na-yeon) explained by a Korean: profile, birthday (22 September), TWICE's eldest member, her solo songs POP! and ABCD, the 2026 single NA-sty, the upcoming album NA-stier, and Korean fan phrases."
 category: idols
 sticker: cat/party
