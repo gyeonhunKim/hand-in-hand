@@ -1,1543 +1,1673 @@
 {
- "w50-korean-flirting": [
-  {
-   "theme": "pink",
-   "emoji": "🍜 ➜ 🐱",
-   "t": "Koreans don't say ramen anymore. They say [cat]"
-  },
-  {
-   "n": 2001,
-   "big": "라면 먹고 갈래?",
-   "sub": "ra-myeon meok-go gal-lae?",
-   "t": "The classic line: “Want some [ramen] before you go?”"
-  },
-  {
-   "n": "Now",
-   "big": "고양이 보러 갈래?",
-   "sub": "go-yang-i bo-reo gal-lae?",
-   "t": "Now: “Want to come see my [cat]?”"
-  },
-  {
-   "emoji": "🙈",
-   "t": "Plot twist: [there is no cat]"
-  },
-  {
-   "emoji": "💌",
-   "t": "More dating slang + a [10-question quiz]",
-   "cta": "Quiz · link in bio",
-   "mascot": "sora"
-  }
- ],
- "w50-blackpink-places": [
-  {
-   "theme": "pink",
-   "img": "art-ai-concert-crowd",
-   "focus": [
-    0.35,
-    0.5
-   ],
-   "t": "BLINKs: save this before your [Korea] trip"
-  },
-  {
-   "n": 1,
-   "big": "YG",
-   "sub": "Hapjeong, Seoul · from outside",
-   "t": "The [YG building] in Hapjeong (from outside)"
-  },
-  {
-   "n": 2,
-   "emoji": "🏠💗",
-   "t": "[BLACKPINK House] filming spots"
-  },
-  {
-   "n": 3,
-   "emoji": "🏛️🖤",
-   "t": "The museum that celebrated [DEADLINE]"
-  },
-  {
-   "emoji": "📍",
-   "t": "Addresses + [what is still open]",
-   "cta": "BLINK guide · link in bio",
-   "mascot": "mina"
-  }
- ],
- "w50-golden-korean": [
-  {
-   "theme": "gold",
-   "emoji": "🎤✨",
-   "t": "What does the Korean line in [Golden] mean?"
-  },
-  {
-   "n": 1,
-   "big": "영원히",
-   "sub": "yeong-won-hi",
-   "t": "[영원히] = forever"
-  },
-  {
-   "n": 2,
-   "big": "깨질 수 없는",
-   "sub": "kkae-jil su eom-neun",
-   "t": "[깨질 수 없는] = that can’t be broken"
-  },
-  {
-   "n": 3,
-   "big": "영원히 깨질 수 없는",
-   "t": "Together: [that can never be broken]"
-  },
-  {
-   "emoji": "📖",
-   "t": "[10 more words] from the film + a quiz",
-   "cta": "Quiz · link in bio",
-   "mascot": "jun"
-  }
- ],
- "w50-christmas-seoul": [
-  {
-   "theme": "night",
-   "img": "kto-seoul-night-river",
-   "credit": "Photo: Korea Tourism Organization / 정규진 (KOGL Type 1)",
-   "t": "In Korea, Christmas is [not] a family day"
-  },
-  {
-   "n": 1,
-   "emoji": "💑",
-   "t": "It’s a [couples’] day: date night"
-  },
-  {
-   "n": 2,
-   "emoji": "🎂",
-   "t": "[Christmas cake] from the bakery"
-  },
-  {
-   "n": 3,
-   "img": "px-seoul-namsan-bridge-night",
-   "credit": "Photo: Hyeok Jang / Pexels",
-   "t": "[City lights] and night walks"
-  },
-  {
-   "emoji": "🎄",
-   "t": "Seoul Christmas spots + [dates]",
-   "cta": "Full guide · link in bio",
-   "mascot": "mina"
-  }
- ],
- "w51-bots-or-me": [
-  {
-   "theme": "teal",
-   "big": "7",
-   "sub": "languages",
-   "t": "I built my website in [7 languages]"
-  },
-  {
-   "emoji": "📈",
-   "t": "Kept checking [Google Search Console]"
-  },
-  {
-   "emoji": "🎉",
-   "t": "Got excited every time the [visitor count] went up"
-  },
-  {
-   "emoji": "🤖",
-   "t": "Then I realized most visitors were [bots]... or [me]"
-  },
-  {
-   "emoji": "🤖🇰🇷",
-   "t": "Apparently even the bots are [interested in Korea]",
-   "cta": "Follow the journey · kchingu.net",
-   "mascot": "jun"
-  }
- ],
- "w51-devlog-day7": [
-  {
-   "theme": "teal",
-   "img": "kc-budapest-castle-river-night",
-   "t": "Day 7 of building a Korea travel site [alone] in Budapest"
-  },
-  {
-   "big": "$100",
-   "sub": "spent so far",
-   "t": "Server, domain, 2 AI accounts, API: about [$100]"
-  },
-  {
-   "big": "$0",
-   "sub": "earned so far",
-   "t": "Revenue so far: [$0]"
-  },
-  {
-   "emoji": "🛠️",
-   "t": "Building it was the [easy] part"
-  },
-  {
-   "emoji": "🔍",
-   "t": "Getting people to [find it] is way harder",
-   "cta": "Follow the journey · kchingu.net",
-   "mascot": "jun"
-  }
- ],
- "w51-seoul-first-trip": [
-  {
-   "theme": "blue",
-   "img": "px-seoul-namsan-bridge-night",
-   "credit": "Photo: Hyeok Jang / Pexels",
-   "t": "5 Seoul spots for your [first trip]"
-  },
-  {
-   "n": 1,
-   "img": "us-namsan-tower-cable-night",
-   "credit": "Photo: Harry Angara / Unsplash",
-   "t": "[N Seoul Tower]: ride the cable car up at night"
-  },
-  {
-   "n": 2,
-   "img": "px-bukchon-alley",
-   "credit": "Photo: Jakob Jin / Pexels",
-   "t": "[Bukchon]: hanok alleys. Keep it quiet, people live here"
-  },
-  {
-   "n": 3,
-   "img": "kto-hongdae",
-   "credit": "Photo: Korea Tourism Organization / 라이브스튜디오 김학리 (KOGL Type 1)",
-   "t": "[Hongdae]: buskers, shops and late nights"
-  },
-  {
-   "n": 4,
-   "img": "px-tteokbokki",
-   "credit": "Photo: Anya Dunes / Pexels",
-   "t": "[Tteokbokki] from a street stall"
-  },
-  {
-   "n": 5,
-   "img": "px-han-river-sunset",
-   "credit": "Photo: vignesh srivatsav / Pexels",
-   "t": "[Han River]: sunset picnics and night views"
-  },
-  {
-   "emoji": "🇰🇷",
-   "t": "Your [first Seoul trip], sorted",
-   "cta": "Seoul guide · link in bio",
-   "mascot": "sora"
-  }
- ],
- "w51-isaac-toast": [
-  {
-   "theme": "food",
-   "img": "kto-gwangjang-market",
-   "credit": "Photo: Korea Tourism Organization / IR 스튜디오 (KOGL Type 1)",
-   "t": "A video of someone [making toast] got 10M views in Korea"
-  },
-  {
-   "emoji": "🍞",
-   "t": "No idol. No drama. Just a part-timer at [Isaac Toast]"
-  },
-  {
-   "big": "일머리",
-   "sub": "il-meo-ri",
-   "t": "= knowing the [next step] before anyone asks"
-  },
-  {
-   "emoji": "🏆",
-   "t": "Then the company gave the worker [₩5 million] and an award"
-  },
-  {
-   "emoji": "🥪",
-   "t": "Order like a local: [햄치즈 하나 주세요]",
-   "cta": "Full story · link in bio",
-   "mascot": "minho"
-  }
- ],
- "w51-concert-korean": [
-  {
-   "theme": "pink",
-   "img": "art-ai-concert-crowd",
-   "focus": [
-    0.6,
-    0.5
-   ],
-   "t": "Korean you’ll hear at a [K-pop concert]"
-  },
-  {
-   "n": 1,
-   "big": "소리 질러!",
-   "sub": "so-ri jil-leo!",
-   "t": "= Make some [noise]!"
-  },
-  {
-   "n": 2,
-   "big": "같이 불러 주세요",
-   "sub": "ga-chi bul-leo ju-se-yo",
-   "t": "= Sing with us, [please]"
-  },
-  {
-   "n": 3,
-   "big": "보고 싶었어요",
-   "sub": "bo-go si-peo-sseo-yo",
-   "t": "= I [missed] you"
-  },
-  {
-   "n": 4,
-   "big": "앵콜! 앵콜!",
-   "sub": "aeng-kol!",
-   "t": "Fans shout back: [Encore!]"
-  },
-  {
-   "emoji": "📄",
-   "t": "Get the free [concert cheat sheet]",
-   "cta": "Free PDF · kchingu.net/free",
-   "mascot": "mina"
-  }
- ],
- "w51-seoul-winter": [
-  {
-   "theme": "blue",
-   "img": "kto-changdeokgung-snow",
-   "credit": "Photo: Korea Tourism Organization / 이재형 (KOGL Type 1)",
-   "t": "Seoul in winter: [−10°C] at night"
-  },
-  {
-   "n": 1,
-   "big": "롱패딩",
-   "sub": "long padded coat",
-   "t": "Pack a [long padded coat]"
-  },
-  {
-   "n": 2,
-   "emoji": "🧣",
-   "t": "Thin layers: inside is [very warm]"
-  },
-  {
-   "n": 3,
-   "big": "핫팩",
-   "sub": "hot packs",
-   "t": "Buy [hot packs] at any convenience store"
-  },
-  {
-   "n": 4,
-   "img": "kto-hotteok",
-   "credit": "Photo: Korea Tourism Organization / 전형준 (KOGL Type 1)",
-   "t": "Eat [붕어빵] and [호떡] from street stalls"
-  },
-  {
-   "emoji": "❄️",
-   "t": "Free [Seoul winter checklist]",
-   "cta": "Free PDF · kchingu.net/free",
-   "mascot": "sora"
-  }
- ],
- "w51-wonyoung": [
-  {
-   "theme": "pink",
-   "img": "art-ai-concert-crowd",
-   "focus": [
-    0.5,
-    0.5
-   ],
-   "t": "Who is [Jang Wonyoung]? IVE’s centre in 15 seconds"
-  },
-  {
-   "n": 2018,
-   "big": "1st",
-   "sub": "Produce 48 · age 14",
-   "t": "[1st place] on Produce 48 at 14, then IZ*ONE"
-  },
-  {
-   "n": 2021,
-   "big": "ELEVEN",
-   "sub": "IVE’s debut song",
-   "t": "IVE debuts with [ELEVEN]"
-  },
-  {
-   "n": 2026,
-   "big": "BANG BANG",
-   "sub": "Song of the Year · MMA",
-   "t": "She co-wrote [BANG BANG]: Song of the Year at the MMAs"
-  },
-  {
-   "emoji": "🎂",
-   "t": "Birthday: [31 August]. Say [원영아 생일 축하해!]",
-   "cta": "Full profile · link in bio",
-   "mascot": "jun"
-  }
- ],
- "w51-korean-name": [
-  {
-   "theme": "gold",
-   "emoji": "✍️",
-   "t": "What’s [your name] in Korean?"
-  },
-  {
-   "big": "대니얼",
-   "sub": "Daniel",
-   "t": "[Daniel] → dae-ni-eol"
-  },
-  {
-   "big": "소피아",
-   "sub": "Sophia",
-   "t": "[Sophia] → so-pi-a"
-  },
-  {
-   "big": "올리비아",
-   "sub": "Olivia",
-   "t": "[Olivia] → ol-li-bi-a"
-  },
-  {
-   "emoji": "🔊",
-   "t": "Type yours and [hear it] in Korean",
-   "cta": "Free tool · kchingu.net/korean-name",
-   "mascot": "sora"
-  }
- ],
- "w52-jang-ka-seol": [
-  {
-   "theme": "pink",
-   "big": "장카설",
-   "t": "What does [장카설] mean in K-pop?"
-  },
-  {
-   "emoji": "💬",
-   "t": "A [fan-made] word: the first syllables of 3 names"
-  },
-  {
-   "big": "장",
-   "sub": "Jang Won-young · IVE",
-   "t": "[Jang] Won-young (IVE)"
-  },
-  {
-   "big": "카",
-   "sub": "Karina · aespa",
-   "t": "[Karina] (aespa)"
-  },
-  {
-   "big": "설",
-   "sub": "Sullyoon · NMIXX",
-   "t": "[Sullyoon] (NMIXX)"
-  },
-  {
-   "emoji": "✂️",
-   "t": "Koreans [shorten everything]. Where it came from:",
-   "cta": "Full story · link in bio",
-   "mascot": "mina"
-  }
- ],
- "w52-bang-chan": [
-  {
-   "theme": "night",
-   "img": "art-ai-concert-crowd",
-   "focus": [
-    0.7,
-    0.5
-   ],
-   "t": "Who is [Bang Chan]? Stray Kids’ leader in 15 seconds"
-  },
-  {
-   "n": 2010,
-   "big": "Sydney",
-   "sub": "JYP audition",
-   "t": "Passed a JYP audition in [Sydney]"
-  },
-  {
-   "big": "7 years",
-   "sub": "as a trainee",
-   "t": "About [seven years] as a trainee"
-  },
-  {
-   "n": 2018,
-   "big": "District 9",
-   "sub": "debut as leader",
-   "t": "Debut as leader with [District 9]"
-  },
-  {
-   "big": "3RACHA",
-   "sub": "with Changbin & Han",
-   "t": "Writes and produces with [Changbin] and [Han]"
-  },
-  {
-   "emoji": "🐺",
-   "t": "Birthday: [3 October]. Fandom: [STAY]",
-   "cta": "Full profile · link in bio",
-   "mascot": "jun"
-  }
- ],
- "w52-tangsuyuk": [
-  {
-   "theme": "food",
-   "big": "부먹 vs 찍먹",
-   "t": "Korea’s biggest food fight: [부먹] or [찍먹]?"
-  },
-  {
-   "big": "부먹",
-   "sub": "bu-meok · pour",
-   "t": "[Pour] the sauce: soft and full of flavour"
-  },
-  {
-   "big": "찍먹",
-   "sub": "jjik-meok · dip",
-   "t": "[Dip] each piece: crispy forever"
-  },
-  {
-   "emoji": "🙅",
-   "t": "The rule: [never pour] without asking"
-  },
-  {
-   "emoji": "🥢",
-   "t": "Ask first: [부먹? 찍먹?] Which team are you?",
-   "cta": "Vote · link in bio",
-   "mascot": "minho"
-  }
- ],
- "w51-bts-korean-titles": [
-  {
-   "theme": "night",
-   "emoji": "💜🇰🇷",
-   "t": "BTS song titles [in Korean], word by word"
-  },
-  {
-   "n": 1,
-   "big": "봄날",
-   "sub": "bomnal · Spring Day",
-   "t": "봄 [spring] + 날 [day] = better days ahead"
-  },
-  {
-   "n": 2,
-   "big": "피 땀 눈물",
-   "sub": "pi ttam nunmul",
-   "t": "[Blood] · [sweat] · [tears]"
-  },
-  {
-   "n": 3,
-   "big": "소우주",
-   "sub": "sowuju · Mikrokosmos",
-   "t": "소 [small] + 우주 [universe]"
-  },
-  {
-   "n": 4,
-   "big": "방탄소년단",
-   "sub": "bangtan sonyeondan",
-   "t": "[Bulletproof] boy scouts = BTS"
-  },
-  {
-   "emoji": "🎧",
-   "t": "All [12 titles] + how to say them",
-   "cta": "Learn Korean with BTS · link in bio",
-   "mascot": "mina"
-  }
- ],
- "w51-bts-places": [
-  {
-   "theme": "night",
-   "img": "kto-gyeongbokgung",
-   "credit": "Photo: Korea Tourism Organization / 김창수 (KOGL Type 1)",
-   "t": "ARMY: [4 BTS places] to visit in Korea"
-  },
-  {
-   "n": 1,
-   "big": "HYBE",
-   "sub": "Yongsan, Seoul · outside only",
-   "t": "The [HYBE building] in Yongsan"
-  },
-  {
-   "n": 2,
-   "img": "kto-gyeongbokgung",
-   "credit": "Photo: Korea Tourism Organization / 김창수 (KOGL Type 1)",
-   "t": "[Gwanghwamun]: the 2026 comeback stage"
-  },
-  {
-   "n": 3,
-   "emoji": "🚏🌊",
-   "t": "The [\"You Never Walk Alone\"] bus stop, Gangneung"
-  },
-  {
-   "n": 4,
-   "img": "kto-haeundae-capsule",
-   "credit": "Photo: Korea Tourism Organization / 송현우 (KOGL Type 1)",
-   "t": "[Busan]: Jimin & Jung Kook's hometown"
-  },
-  {
-   "emoji": "📍",
-   "t": "Stations, routes + [ARMY etiquette]",
-   "cta": "BTS trip guide · link in bio",
-   "mascot": "mina"
-  }
- ],
- "w51-bts-arirang-korea": [
-  {
-   "theme": "pink",
-   "img": "art-ai-concert-crowd",
-   "focus": [
-    0.4,
-    0.5
-   ],
-   "t": "Will BTS do a [Seoul encore]? 💜"
-  },
-  {
-   "n": 1,
-   "big": "3.21",
-   "sub": "Gwanghwamun Square · free show",
-   "t": "[Gwanghwamun]: 22,000 free places"
-  },
-  {
-   "n": 2,
-   "big": "132,000",
-   "sub": "Goyang Stadium · April 2026",
-   "t": "[Goyang]: world tour opening, sold out"
-  },
-  {
-   "n": 3,
-   "big": "6.13",
-   "sub": "Busan Asiad · debut anniversary",
-   "t": "[Busan]: night 2 = BTS's birthday"
-  },
-  {
-   "n": 4,
-   "emoji": "🤔",
-   "t": "Seoul encore? [Not announced yet]"
-  },
-  {
-   "emoji": "🎫",
-   "t": "How tickets worked + [what to do if it's announced]",
-   "cta": "ARIRANG tour guide · link in bio",
-   "mascot": "mina"
-  }
- ],
- "w52-bts-v-birthday": [
-  {
-   "theme": "night",
-   "emoji": "🎂💜",
-   "t": "V's birthday is [30 December]: 4 facts"
-  },
-  {
-   "n": 1,
-   "emoji": "🤫",
-   "t": "He was BTS's [hidden member] before debut"
-  },
-  {
-   "n": 2,
-   "big": "보라해",
-   "sub": "borahae · I purple you",
-   "t": "He coined [\"borahae\"] in 2016"
-  },
-  {
-   "n": 3,
-   "emoji": "🐻❄️",
-   "t": "[\"Winter Bear\"]: self-written, free on SoundCloud"
-  },
-  {
-   "n": 4,
-   "emoji": "🎄",
-   "t": "[\"Christmas Tree\"] made the Billboard Hot 100"
-  },
-  {
-   "emoji": "💜",
-   "t": "Profile, songs + [where to start]",
-   "cta": "Who is V? · link in bio",
-   "mascot": "mina"
-  }
- ],
- "w52-bts-7-members": [
-  {
-   "theme": "night",
-   "img": "art-ai-concert-crowd",
-   "focus": [
-    0.4,
-    0.5
-   ],
-   "t": "New to BTS? [7 members] + birthdays 💜"
-  },
-  {
-   "n": 1,
-   "big": "RM · Jin",
-   "sub": "12 Sep 1994 · 4 Dec 1992",
-   "t": "[RM] is the leader, [Jin] the eldest"
-  },
-  {
-   "n": 2,
-   "big": "SUGA · j-hope",
-   "sub": "9 Mar 1993 · 18 Feb 1994",
-   "t": "The [rap line] with RM"
-  },
-  {
-   "n": 3,
-   "big": "Jimin · V",
-   "sub": "13 Oct 1995 · 30 Dec 1995",
-   "t": "Born the [same year], 1995"
-  },
-  {
-   "n": 4,
-   "big": "Jung Kook",
-   "sub": "1 Sep 1997 · the maknae",
-   "t": "The [youngest]: the golden maknae"
-  },
-  {
-   "emoji": "💜",
-   "t": "Profiles + [songs to start with]",
-   "cta": "Who are BTS? · link in bio",
-   "mascot": "mina"
-  }
- ],
- "w52-bts-mv-locations": [
-  {
-   "theme": "blue",
-   "emoji": "🎬🚉",
-   "t": "BTS [music video] spots you can visit"
-  },
-  {
-   "n": 1,
-   "big": "일영역",
-   "sub": "Iryeong Station, Yangju",
-   "t": "[\"Spring Day\"]: a real train station"
-  },
-  {
-   "n": 2,
-   "big": "새만금",
-   "sub": "Saemangeum, Buan",
-   "t": "[\"Save Me\"]: the endless seawall"
-  },
-  {
-   "n": 3,
-   "big": "대장금 파크",
-   "sub": "Daejanggeum Park, Yongin",
-   "t": "Agust D [\"Daechwita\"]"
-  },
-  {
-   "n": 4,
-   "emoji": "🚏🌊",
-   "t": "[\"You Never Walk Alone\"] bus stop"
-  },
-  {
-   "emoji": "💜",
-   "t": "How to get there + [ARMY etiquette]",
-   "cta": "BTS MV locations · link in bio",
-   "mascot": "mina"
-  }
- ],
- "w52-bts-jungkook": [
-  {
-   "theme": "gold",
-   "emoji": "🐰✨",
-   "t": "Why is Jung Kook the [golden maknae]?"
-  },
-  {
-   "n": 1,
-   "big": "황금막내",
-   "sub": "hwanggeum maknae",
-   "t": "황금 [golden] + 막내 [youngest]"
-  },
-  {
-   "n": 2,
-   "emoji": "🎤🕺🎨",
-   "t": "Fans say he's good at [everything]"
-  },
-  {
-   "n": 3,
-   "big": "Seven",
-   "sub": "July 2023",
-   "t": "[No. 1] on the Billboard Hot 100"
-  },
-  {
-   "n": 4,
-   "big": "GOLDEN",
-   "sub": "first solo album, 2023",
-   "t": "Start with [\"Standing Next to You\"]"
-  },
-  {
-   "emoji": "💜",
-   "t": "Full profile + [birthday]",
-   "cta": "Who is Jung Kook? · link in bio",
-   "mascot": "mina"
-  }
- ],
- "w52-bts-military-words": [
-  {
-   "theme": "teal",
-   "emoji": "🪖💜",
-   "t": "BTS & military service: [4 words] ARMY learned"
-  },
-  {
-   "n": 1,
-   "big": "입대",
-   "sub": "ipdae",
-   "t": "[Enlisting]"
-  },
-  {
-   "n": 2,
-   "big": "전역",
-   "sub": "jeonyeok",
-   "t": "[Discharge]: finishing service"
-  },
-  {
-   "n": 3,
-   "big": "군백기",
-   "sub": "gunbaekgi",
-   "t": "The [hiatus] while members serve"
-  },
-  {
-   "n": 4,
-   "big": "완전체",
-   "sub": "wanjeonche",
-   "t": "The [full group], together again"
-  },
-  {
-   "emoji": "💜",
-   "t": "Why all 7 served + [the timeline]",
-   "cta": "BTS military guide · link in bio",
-   "mascot": "mina"
-  }
- ],
- "w52-bts-jimin": [
-  {
-   "theme": "pink",
-   "emoji": "🐥💜",
-   "t": "Jimin in [15 seconds]"
-  },
-  {
-   "n": 1,
-   "big": "Busan",
-   "sub": "born 13 October 1995",
-   "t": "Moved from [Busan] to Seoul as a trainee"
-  },
-  {
-   "n": 2,
-   "big": "Lie",
-   "sub": "WINGS, 2016",
-   "t": "His first solo track: [dance theatre]"
-  },
-  {
-   "n": 3,
-   "big": "Like Crazy",
-   "sub": "FACE, 2023",
-   "t": "[No. 1] on the Billboard Hot 100"
-  },
-  {
-   "n": 4,
-   "emoji": "🎶",
-   "t": "[\"Promise\"]: co-written, free on SoundCloud"
-  },
-  {
-   "emoji": "💜",
-   "t": "Profile, songs + [where to start]",
-   "cta": "Who is Jimin? · link in bio",
-   "mascot": "mina"
-  }
- ],
- "w52-bts-in-the-soop": [
-  {
-   "theme": "teal",
-   "emoji": "🌲🏡",
-   "t": "BTS [In the SOOP]: where was it filmed?"
-  },
-  {
-   "n": 1,
-   "big": "S1 · 2020",
-   "sub": "Lake 192, Chuncheon",
-   "t": "[Season 1]: a lake house in Chuncheon"
-  },
-  {
-   "n": 2,
-   "big": "S2 · 2021",
-   "sub": "Pyeongchang",
-   "t": "[Season 2]: a property in Pyeongchang"
-  },
-  {
-   "n": 3,
-   "emoji": "🚏🌊",
-   "t": "Add the [BTS bus stop] on the coast"
-  },
-  {
-   "n": 4,
-   "emoji": "🗓️",
-   "t": "A [2-day plan] from Seoul"
-  },
-  {
-   "emoji": "💜",
-   "t": "Routes + [rough costs]",
-   "cta": "In the SOOP trip · link in bio",
-   "mascot": "mina"
-  }
- ],
- "w52-bts-jin": [
-  {
-   "theme": "night",
-   "emoji": "🐹🌙",
-   "t": "Jin: BTS's [eldest], in 15 seconds"
-  },
-  {
-   "n": 1,
-   "big": "월드와이드 핸섬",
-   "sub": "Worldwide Handsome",
-   "t": "His [famous] nickname"
-  },
-  {
-   "n": 2,
-   "big": "Super Tuna",
-   "sub": "birthday song, 2021",
-   "t": "The [fun song] he made for fans"
-  },
-  {
-   "n": 3,
-   "big": "The Astronaut",
-   "sub": "2022 · with Coldplay",
-   "t": "First [solo single]"
-  },
-  {
-   "n": 4,
-   "emoji": "🤗",
-   "t": "First back from service: [hugged 1,000 fans]"
-  },
-  {
-   "emoji": "💜",
-   "t": "Profile + [solo songs]",
-   "cta": "Who is Jin? · link in bio",
-   "mascot": "mina"
-  }
- ],
- "w52-bts-bt21": [
-  {
-   "theme": "pink",
-   "emoji": "🐨🦙🍪",
-   "t": "Remember BTS with [BT21] 🎄"
-  },
-  {
-   "n": 1,
-   "big": "KOYA · RJ",
-   "sub": "RM · Jin",
-   "t": "Sleepy [koala] · [alpaca]"
-  },
-  {
-   "n": 2,
-   "big": "SHOOKY · MANG",
-   "sub": "SUGA · j-hope",
-   "t": "[Cookie] · masked [dancer]"
-  },
-  {
-   "n": 3,
-   "big": "CHIMMY · TATA",
-   "sub": "Jimin · V",
-   "t": "[Puppy] · alien [prince]"
-  },
-  {
-   "n": 4,
-   "big": "COOKY",
-   "sub": "Jung Kook",
-   "t": "The [bunny]"
-  },
-  {
-   "emoji": "💜",
-   "t": "The full [cheat sheet]",
-   "cta": "BTS for beginners · link in bio",
-   "mascot": "mina"
-  }
- ],
- "w52-bts-rm": [
-  {
-   "theme": "blue",
-   "emoji": "🐨📚",
-   "t": "RM: the leader in [15 seconds]"
-  },
-  {
-   "n": 1,
-   "big": "Rap Monster",
-   "sub": "debut name, 2013",
-   "t": "Became [RM] in 2017"
-  },
-  {
-   "n": 2,
-   "emoji": "🎙️🌍",
-   "t": "2018: BTS's [UN speech], in English"
-  },
-  {
-   "n": 3,
-   "big": "Indigo",
-   "sub": "first solo album, 2022",
-   "t": "Start with [\"Wild Flower\"]"
-  },
-  {
-   "n": 4,
-   "emoji": "🎷",
-   "t": "Served in an [army band] (saxophone!)"
-  },
-  {
-   "emoji": "💜",
-   "t": "Profile + [solo albums]",
-   "cta": "Who is RM? · link in bio",
-   "mascot": "mina"
-  }
- ],
- "w52-bts-suga": [
-  {
-   "theme": "night",
-   "emoji": "🍪🎹",
-   "t": "SUGA = [Agust D]? Here's why"
-  },
-  {
-   "n": 1,
-   "big": "Agust D",
-   "sub": "= DT SUGA backwards",
-   "t": "DT = [Daegu Town], his hometown"
-  },
-  {
-   "n": 2,
-   "big": "Daechwita",
-   "sub": "D-2, 2020",
-   "t": "The [Agust D] song everyone knows"
-  },
-  {
-   "n": 3,
-   "big": "eight",
-   "sub": "IU, 2020",
-   "t": "He [produced] it for IU"
-  },
-  {
-   "n": 4,
-   "emoji": "💜🏥",
-   "t": "Donated [5 billion won] for a youth autism center"
-  },
-  {
-   "emoji": "💜",
-   "t": "Profile + [where to start]",
-   "cta": "Who is SUGA? · link in bio",
-   "mascot": "mina"
-  }
- ],
- "w52-bts-jhope": [
-  {
-   "theme": "gold",
-   "emoji": "🐿️☀️",
-   "t": "j-hope: from [street dancer] to headliner"
-  },
-  {
-   "n": 1,
-   "big": "Gwangju",
-   "sub": "born 18 February 1994",
-   "t": "A [street dancer] before debut"
-  },
-  {
-   "n": 2,
-   "big": "Lollapalooza",
-   "sub": "Chicago, July 2022",
-   "t": "First Korean to [headline] the main stage"
-  },
-  {
-   "n": 3,
-   "big": "MORE",
-   "sub": "Jack in the Box, 2022",
-   "t": "Start with his [first solo album]"
-  },
-  {
-   "n": 4,
-   "emoji": "🌍🎤",
-   "t": "2025: solo world tour [Hope on the Stage]"
-  },
-  {
-   "emoji": "💜",
-   "t": "Profile + [solo songs]",
-   "cta": "Who is j-hope? · link in bio",
-   "mascot": "mina"
-  }
- ],
- "w52-bts-variety": [
-  {
-   "theme": "pink",
-   "emoji": "📺💜",
-   "t": "Where to watch BTS [variety shows]"
-  },
-  {
-   "n": 1,
-   "big": "Run BTS!",
-   "sub": "2015–2022",
-   "t": "Games, cooking, missions: [start here]"
-  },
-  {
-   "n": 2,
-   "big": "Run BTS! 2.0",
-   "sub": "since 7 April 2026",
-   "t": "Back after [three years]"
-  },
-  {
-   "n": 3,
-   "big": "Bon Voyage",
-   "sub": "2016–2019",
-   "t": "Four seasons of [travel]"
-  },
-  {
-   "n": 4,
-   "emoji": "🌲",
-   "t": "[In the SOOP]: a slow week in the countryside"
-  },
-  {
-   "emoji": "💜",
-   "t": "Watching order for [new fans]",
-   "cta": "BTS shows guide · link in bio",
-   "mascot": "mina"
-  }
- ],
- "w52-bp-rose": [
-  {
-   "theme": "pink",
-   "emoji": "🌹🎸",
-   "t": "Rosé solo: [where to start]"
-  },
-  {
-   "n": 1,
-   "big": "On the Ground",
-   "sub": "R, 2021",
-   "t": "Her [solo debut]: quiet verse, huge chorus"
-  },
-  {
-   "n": 2,
-   "big": "Gone",
-   "sub": "2021",
-   "t": "A [guitar ballad] for her voice"
-  },
-  {
-   "n": 3,
-   "big": "APT.",
-   "sub": "with Bruno Mars, 2024",
-   "t": "[No. 3] on the Billboard Hot 100"
-  },
-  {
-   "n": 4,
-   "emoji": "🏆",
-   "t": "VMAs [Song of the Year]: a K-pop first"
-  },
-  {
-   "emoji": "🖤💗",
-   "t": "Profile + [her story]",
-   "cta": "Who is Rosé? · link in bio",
-   "mascot": "mina"
-  }
- ],
- "w52-bp-lisa": [
-  {
-   "theme": "gold",
-   "emoji": "🇹🇭💛",
-   "t": "Lisa solo: [where to start]"
-  },
-  {
-   "n": 1,
-   "big": "LALISA",
-   "sub": "2021",
-   "t": "A [Guinness record] for 24-hour views"
-  },
-  {
-   "n": 2,
-   "big": "MONEY",
-   "sub": "2021",
-   "t": "Her [dance challenge] song"
-  },
-  {
-   "n": 3,
-   "big": "Rockstar",
-   "sub": "LLOUD, 2024",
-   "t": "Filmed in [Bangkok's Chinatown]"
-  },
-  {
-   "n": 4,
-   "emoji": "🎬🌴",
-   "t": "Acting debut in [The White Lotus]"
-  },
-  {
-   "emoji": "🖤💗",
-   "t": "Profile + [her story]",
-   "cta": "Who is Lisa? · link in bio",
-   "mascot": "mina"
-  }
- ],
- "w01-bp-jisoo": [
-  {
-   "theme": "night",
-   "emoji": "🎂🌸",
-   "t": "Jisoo's birthday is [3 January]: start here"
-  },
-  {
-   "n": 1,
-   "big": "Flower",
-   "sub": "ME, 2023",
-   "t": "Her [first solo] song"
-  },
-  {
-   "n": 2,
-   "big": "Earthquake",
-   "sub": "AMORTAGE, 2025",
-   "t": "Her [mini album] title track"
-  },
-  {
-   "n": 3,
-   "big": "Snowdrop",
-   "sub": "drama, 2021",
-   "t": "Her [first lead role]"
-  },
-  {
-   "n": 4,
-   "emoji": "📺💗",
-   "t": "2026: Netflix [Boyfriend on Demand]"
-  },
-  {
-   "emoji": "🖤💗",
-   "t": "Profile, songs + [dramas]",
-   "cta": "Who is Jisoo? · link in bio",
-   "mascot": "mina"
-  }
- ],
- "w03-bp-jennie": [
-  {
-   "theme": "pink",
-   "emoji": "🎂🐰",
-   "t": "Jennie's birthday is [16 January]: start here"
-  },
-  {
-   "n": 1,
-   "big": "SOLO",
-   "sub": "2018",
-   "t": "The [first solo] by a BLACKPINK member"
-  },
-  {
-   "n": 2,
-   "big": "Mantra",
-   "sub": "OA, 2024",
-   "t": "First song from [her own label]"
-  },
-  {
-   "n": 3,
-   "big": "Ruby",
-   "sub": "2025",
-   "t": "First [full album] + Coachella solo set"
-  },
-  {
-   "n": 4,
-   "emoji": "🎤",
-   "t": "Fans first heard her on [G-Dragon's \"Black\"]"
-  },
-  {
-   "emoji": "🖤💗",
-   "t": "Profile + [her story]",
-   "cta": "Who is Jennie? · link in bio",
-   "mascot": "mina"
-  }
- ],
- "w51-trip-cost": [
-  {
-   "theme": "blue",
-   "screen": "cost-1",
-   "t": "[A week in Korea]: how much? 💸"
-  },
-  {
-   "screen": "cost-2",
-   "t": "Pick your [days, cities] and style"
-  },
-  {
-   "screen": "cost-3",
-   "tap": [
-    0.6767828525641025,
-    0.6377369668246445
-   ],
-   "t": "Want [Jeju] too? Tap it"
-  },
-  {
-   "screen": "cost-4",
-   "tap": [
-    0.30631009615384613,
-    0.7290987855450237
-   ],
-   "t": "Add a [Korean BBQ night] 🥩"
-  },
-  {
-   "screen": "cost-6",
-   "zoom": [
-    0.5,
-    0.45,
-    1.25
-   ],
-   "t": "Get a [day-by-day budget] in won"
-  },
-  {
-   "emoji": "💸",
-   "t": "Free, no sign-up: [plan yours]",
-   "cta": "Trip cost simulator · link in bio",
-   "mascot": "mina"
-  }
- ],
- "w51-trip-quiz": [
-  {
-   "theme": "pink",
-   "screen": "quiz-1",
-   "t": "Which [Korean city] matches you? 🇰🇷"
-  },
-  {
-   "screen": "quiz-2",
-   "tap": [
-    0.5,
-    0.6845379146919431
-   ],
-   "t": "[6 quick questions], no sign-up"
-  },
-  {
-   "screen": "quiz-4",
-   "tap": [
-    0.5,
-    0.7665136255924171
-   ],
-   "t": "What do you [bring home]?"
-  },
-  {
-   "screen": "quiz-6",
-   "tap": [
-    0.5,
-    0.6845379146919431
-   ],
-   "t": "Pick a [K-drama mood] 🎬"
-  },
-  {
-   "screen": "quiz-7",
-   "zoom": [
-    0.5,
-    0.62,
-    1.3
-   ],
-   "t": "I got [Seoul] 🗼 What's yours?"
-  },
-  {
-   "emoji": "🗺️",
-   "t": "Take the quiz, [comment your city] 👇",
-   "cta": "City quiz · link in bio",
-   "mascot": "mina"
-  }
- ],
- "w51-trip-kdrama": [
-  {
-   "theme": "night",
-   "screen": "map-1",
-   "t": "Visit the [real K-drama locations] 🎬"
-  },
-  {
-   "screen": "map-2",
-   "t": "[Every drama] on one map"
-  },
-  {
-   "screen": "plan-3",
-   "tap": [
-    0.26794871794871794,
-    0.33829791172985785
-   ],
-   "t": "Pick the dramas [you love]"
-  },
-  {
-   "screen": "plan-4",
-   "tap": [
-    0.26794871794871794,
-    0.5839380924170616
-   ],
-   "t": "[Tangerines] too? Jeju is added 🍊"
-  },
-  {
-   "screen": "plan-6",
-   "zoom": [
-    0.5,
-    0.5,
-    1.2
-   ],
-   "t": "Get a [day-by-day route] + taxi cards"
-  },
-  {
-   "emoji": "🎬",
-   "t": "Free K-drama [trip planner]",
-   "cta": "K-drama trip planner · link in bio",
-   "mascot": "mina"
-  }
- ],
- "w52-trip-europe": [
-  {
-   "theme": "teal",
-   "screen": "mytrip-1",
-   "t": "Flying to Korea [from Europe]? ✈️"
-  },
-  {
-   "screen": "mytrip-1",
-   "zoom": [
-    0.5,
-    0.72,
-    1.6
-   ],
-   "t": "Your airport, [your dates]"
-  },
-  {
-   "screen": "mytrip-2",
-   "t": "Real [flight prices] + your hotel"
-  },
-  {
-   "emoji": "✈️",
-   "t": "The [total cost] of your trip",
-   "cta": "My Korea trip · link in bio",
-   "mascot": "mina"
-  }
- ],
- "w52-show-korean": [
-  {
-   "theme": "teal",
-   "screen": "sk-1",
-   "t": "Can't speak Korean? [Show this] instead 📱"
-  },
-  {
-   "screen": "sk-2",
-   "zoom": [
-    0.5,
-    0.36,
-    1.3
-   ],
-   "t": "Type [where you're going]"
-  },
-  {
-   "screen": "sk-3",
-   "t": "Tap → a [big card] for the taxi driver 🚕"
-  },
-  {
-   "screen": "sk-4",
-   "tap": [
-    0.5,
-    1.3691035989336493
-   ],
-   "t": "At a restaurant? Tap [a card]"
-  },
-  {
-   "screen": "sk-5",
-   "t": "안 맵게 해 주세요 = [Not spicy, please] 🌶️"
-  },
-  {
-   "screen": "sk-7",
-   "t": "Pharmacy? [Headache] 💊"
-  },
-  {
-   "emoji": "📱",
-   "t": "Free, [no app], no pronunciation",
-   "cta": "Show-this-in-Korean cards · link in bio",
-   "mascot": "mina"
-  }
- ],
- "w52-words-fan": [
-  {
-   "theme": "pink",
-   "emoji": "💜🎤",
-   "t": "K-pop fan words [in Korean] 💜"
-  },
-  {
-   "n": 1,
-   "big": "입덕",
-   "sub": "ipdeok",
-   "t": "[Falling into] a fandom"
-  },
-  {
-   "n": 2,
-   "big": "응원봉",
-   "sub": "eungwonbong",
-   "t": "Your official [lightstick]"
-  },
-  {
-   "n": 3,
-   "big": "굿즈",
-   "sub": "gutjeu",
-   "t": "[Goods]: official merch"
-  },
-  {
-   "emoji": "📚",
-   "t": "168 words with [audio + examples]",
-   "cta": "Learn Korean · link in bio",
-   "mascot": "mina"
-  }
- ],
- "w52-words-texting": [
-  {
-   "theme": "blue",
-   "emoji": "📱💬",
-   "t": "Korean [texting slang] 📱"
-  },
-  {
-   "n": 1,
-   "big": "읽씹",
-   "sub": "ikssip",
-   "t": "[Left on read]"
-  },
-  {
-   "n": 2,
-   "big": "ㄹㅇ",
-   "sub": "rieol",
-   "t": "[For real] / literally"
-  },
-  {
-   "n": 3,
-   "big": "킹받네",
-   "sub": "kingbanne",
-   "t": "[So annoying!] (in a funny way)"
-  },
-  {
-   "emoji": "📚",
-   "t": "168 words with [audio + examples]",
-   "cta": "Learn Korean · link in bio",
-   "mascot": "mina"
-  }
- ],
- "w52-words-kdrama": [
-  {
-   "theme": "night",
-   "emoji": "🎬✨",
-   "t": "Words you hear [in every K-drama] 🎬"
-  },
-  {
-   "n": 1,
-   "big": "깐부",
-   "sub": "kkanbu",
-   "t": "A partner who [shares everything]"
-  },
-  {
-   "n": 2,
-   "big": "대박",
-   "sub": "daebak",
-   "t": "[Awesome!] / no way!"
-  },
-  {
-   "n": 3,
-   "big": "어머",
-   "sub": "eomeo",
-   "t": "[Oh my!]"
-  },
-  {
-   "n": 4,
-   "screen": "word-1",
-   "t": "Every word has [its own page]"
-  },
-  {
-   "emoji": "📚",
-   "t": "168 words with [audio + examples]",
-   "cta": "Learn Korean · link in bio",
-   "mascot": "mina"
-  }
- ],
- "w52-words-yearend": [
-  {
-   "theme": "gold",
-   "emoji": "🎉🥂",
-   "t": "Korean words for [the end of the year] 🎉"
-  },
-  {
-   "n": 1,
-   "big": "송년회",
-   "sub": "songnyeonhoe",
-   "t": "[Year-end party] (Koreans have many!)"
-  },
-  {
-   "n": 2,
-   "big": "대상",
-   "sub": "daesang",
-   "t": "[Grand prize]: award show season"
-  },
-  {
-   "n": 3,
-   "big": "몇 살?",
-   "sub": "myeot sal? · 몇 살이에요?",
-   "t": "[How old are you?]"
-  },
-  {
-   "emoji": "📚",
-   "t": "168 words with [audio + examples]",
-   "cta": "Learn Korean · link in bio",
-   "mascot": "mina"
-  }
- ]
+  "w50-korean-flirting": [
+    {
+      "theme": "pink",
+      "emoji": "🍜 ➜ 🐱",
+      "t": "Koreans don't say ramen anymore. They say [cat]"
+    },
+    {
+      "n": 2001,
+      "big": "라면 먹고 갈래?",
+      "sub": "ra-myeon meok-go gal-lae?",
+      "t": "The classic line: “Want some [ramen] before you go?”"
+    },
+    {
+      "n": "Now",
+      "big": "고양이 보러 갈래?",
+      "sub": "go-yang-i bo-reo gal-lae?",
+      "t": "Now: “Want to come see my [cat]?”"
+    },
+    {
+      "emoji": "🙈",
+      "t": "Plot twist: [there is no cat]"
+    },
+    {
+      "emoji": "💌",
+      "t": "More dating slang + a [10-question quiz]",
+      "cta": "Quiz · link in bio",
+      "mascot": "sora"
+    }
+  ],
+  "w50-blackpink-places": [
+    {
+      "theme": "pink",
+      "img": "art-ai-concert-crowd",
+      "focus": [
+        0.35,
+        0.5
+      ],
+      "t": "BLINKs: save this before your [Korea] trip"
+    },
+    {
+      "n": 1,
+      "big": "YG",
+      "sub": "Hapjeong, Seoul · from outside",
+      "t": "The [YG building] in Hapjeong (from outside)"
+    },
+    {
+      "n": 2,
+      "emoji": "🏠💗",
+      "t": "[BLACKPINK House] filming spots"
+    },
+    {
+      "n": 3,
+      "emoji": "🏛️🖤",
+      "t": "The museum that celebrated [DEADLINE]"
+    },
+    {
+      "emoji": "📍",
+      "t": "Addresses + [what is still open]",
+      "cta": "BLINK guide · link in bio",
+      "mascot": "mina"
+    }
+  ],
+  "w50-golden-korean": [
+    {
+      "theme": "gold",
+      "emoji": "🎤✨",
+      "t": "What does the Korean line in [Golden] mean?"
+    },
+    {
+      "n": 1,
+      "big": "영원히",
+      "sub": "yeong-won-hi",
+      "t": "[영원히] = forever"
+    },
+    {
+      "n": 2,
+      "big": "깨질 수 없는",
+      "sub": "kkae-jil su eom-neun",
+      "t": "[깨질 수 없는] = that can’t be broken"
+    },
+    {
+      "n": 3,
+      "big": "영원히 깨질 수 없는",
+      "t": "Together: [that can never be broken]"
+    },
+    {
+      "emoji": "📖",
+      "t": "[10 more words] from the film + a quiz",
+      "cta": "Quiz · link in bio",
+      "mascot": "jun"
+    }
+  ],
+  "w50-christmas-seoul": [
+    {
+      "theme": "night",
+      "img": "kto-seoul-night-river",
+      "credit": "Photo: Korea Tourism Organization / 정규진 (KOGL Type 1)",
+      "t": "In Korea, Christmas is [not] a family day"
+    },
+    {
+      "n": 1,
+      "emoji": "💑",
+      "t": "It’s a [couples’] day: date night"
+    },
+    {
+      "n": 2,
+      "emoji": "🎂",
+      "t": "[Christmas cake] from the bakery"
+    },
+    {
+      "n": 3,
+      "img": "px-seoul-namsan-bridge-night",
+      "credit": "Photo: Hyeok Jang / Pexels",
+      "t": "[City lights] and night walks"
+    },
+    {
+      "emoji": "🎄",
+      "t": "Seoul Christmas spots + [dates]",
+      "cta": "Full guide · link in bio",
+      "mascot": "mina"
+    }
+  ],
+  "w51-bots-or-me": [
+    {
+      "theme": "teal",
+      "big": "7",
+      "sub": "languages",
+      "t": "I built my website in [7 languages]"
+    },
+    {
+      "emoji": "📈",
+      "t": "Kept checking [Google Search Console]"
+    },
+    {
+      "emoji": "🎉",
+      "t": "Got excited every time the [visitor count] went up"
+    },
+    {
+      "emoji": "🤖",
+      "t": "Then I realized most visitors were [bots]... or [me]"
+    },
+    {
+      "emoji": "🤖🇰🇷",
+      "t": "Apparently even the bots are [interested in Korea]",
+      "cta": "Follow the journey · kchingu.net",
+      "mascot": "jun"
+    }
+  ],
+  "w51-devlog-day7": [
+    {
+      "theme": "teal",
+      "img": "kc-budapest-castle-river-night",
+      "t": "Day 7 of building a Korea travel site [alone] in Budapest"
+    },
+    {
+      "big": "$100",
+      "sub": "spent so far",
+      "t": "Server, domain, 2 AI accounts, API: about [$100]"
+    },
+    {
+      "big": "$0",
+      "sub": "earned so far",
+      "t": "Revenue so far: [$0]"
+    },
+    {
+      "emoji": "🛠️",
+      "t": "Building it was the [easy] part"
+    },
+    {
+      "emoji": "🔍",
+      "t": "Getting people to [find it] is way harder",
+      "cta": "Follow the journey · kchingu.net",
+      "mascot": "jun"
+    }
+  ],
+  "w51-seoul-first-trip": [
+    {
+      "theme": "blue",
+      "img": "px-seoul-namsan-bridge-night",
+      "credit": "Photo: Hyeok Jang / Pexels",
+      "t": "5 Seoul spots for your [first trip]"
+    },
+    {
+      "n": 1,
+      "img": "us-namsan-tower-cable-night",
+      "credit": "Photo: Harry Angara / Unsplash",
+      "t": "[N Seoul Tower]: ride the cable car up at night"
+    },
+    {
+      "n": 2,
+      "img": "px-bukchon-alley",
+      "credit": "Photo: Jakob Jin / Pexels",
+      "t": "[Bukchon]: hanok alleys. Keep it quiet, people live here"
+    },
+    {
+      "n": 3,
+      "img": "kto-hongdae",
+      "credit": "Photo: Korea Tourism Organization / 라이브스튜디오 김학리 (KOGL Type 1)",
+      "t": "[Hongdae]: buskers, shops and late nights"
+    },
+    {
+      "n": 4,
+      "img": "px-tteokbokki",
+      "credit": "Photo: Anya Dunes / Pexels",
+      "t": "[Tteokbokki] from a street stall"
+    },
+    {
+      "n": 5,
+      "img": "px-han-river-sunset",
+      "credit": "Photo: vignesh srivatsav / Pexels",
+      "t": "[Han River]: sunset picnics and night views"
+    },
+    {
+      "emoji": "🇰🇷",
+      "t": "Your [first Seoul trip], sorted",
+      "cta": "Seoul guide · link in bio",
+      "mascot": "sora"
+    }
+  ],
+  "w51-isaac-toast": [
+    {
+      "theme": "food",
+      "img": "kto-gwangjang-market",
+      "credit": "Photo: Korea Tourism Organization / IR 스튜디오 (KOGL Type 1)",
+      "t": "A video of someone [making toast] got 10M views in Korea"
+    },
+    {
+      "emoji": "🍞",
+      "t": "No idol. No drama. Just a part-timer at [Isaac Toast]"
+    },
+    {
+      "big": "일머리",
+      "sub": "il-meo-ri",
+      "t": "= knowing the [next step] before anyone asks"
+    },
+    {
+      "emoji": "🏆",
+      "t": "Then the company gave the worker [₩5 million] and an award"
+    },
+    {
+      "emoji": "🥪",
+      "t": "Order like a local: [햄치즈 하나 주세요]",
+      "cta": "Full story · link in bio",
+      "mascot": "minho"
+    }
+  ],
+  "w51-concert-korean": [
+    {
+      "theme": "pink",
+      "img": "art-ai-concert-crowd",
+      "focus": [
+        0.6,
+        0.5
+      ],
+      "t": "Korean you’ll hear at a [K-pop concert]"
+    },
+    {
+      "n": 1,
+      "big": "소리 질러!",
+      "sub": "so-ri jil-leo!",
+      "t": "= Make some [noise]!"
+    },
+    {
+      "n": 2,
+      "big": "같이 불러 주세요",
+      "sub": "ga-chi bul-leo ju-se-yo",
+      "t": "= Sing with us, [please]"
+    },
+    {
+      "n": 3,
+      "big": "보고 싶었어요",
+      "sub": "bo-go si-peo-sseo-yo",
+      "t": "= I [missed] you"
+    },
+    {
+      "n": 4,
+      "big": "앵콜! 앵콜!",
+      "sub": "aeng-kol!",
+      "t": "Fans shout back: [Encore!]"
+    },
+    {
+      "emoji": "📄",
+      "t": "Get the free [concert cheat sheet]",
+      "cta": "Free PDF · kchingu.net/free",
+      "mascot": "mina"
+    }
+  ],
+  "w51-seoul-winter": [
+    {
+      "theme": "blue",
+      "img": "kto-changdeokgung-snow",
+      "credit": "Photo: Korea Tourism Organization / 이재형 (KOGL Type 1)",
+      "t": "Seoul in winter: [−10°C] at night"
+    },
+    {
+      "n": 1,
+      "big": "롱패딩",
+      "sub": "long padded coat",
+      "t": "Pack a [long padded coat]"
+    },
+    {
+      "n": 2,
+      "emoji": "🧣",
+      "t": "Thin layers: inside is [very warm]"
+    },
+    {
+      "n": 3,
+      "big": "핫팩",
+      "sub": "hot packs",
+      "t": "Buy [hot packs] at any convenience store"
+    },
+    {
+      "n": 4,
+      "img": "kto-hotteok",
+      "credit": "Photo: Korea Tourism Organization / 전형준 (KOGL Type 1)",
+      "t": "Eat [붕어빵] and [호떡] from street stalls"
+    },
+    {
+      "emoji": "❄️",
+      "t": "Free [Seoul winter checklist]",
+      "cta": "Free PDF · kchingu.net/free",
+      "mascot": "sora"
+    }
+  ],
+  "w51-wonyoung": [
+    {
+      "theme": "pink",
+      "img": "art-ai-concert-crowd",
+      "focus": [
+        0.5,
+        0.5
+      ],
+      "t": "Who is [Jang Wonyoung]? IVE’s centre in 15 seconds"
+    },
+    {
+      "n": 2018,
+      "big": "1st",
+      "sub": "Produce 48 · age 14",
+      "t": "[1st place] on Produce 48 at 14, then IZ*ONE"
+    },
+    {
+      "n": 2021,
+      "big": "ELEVEN",
+      "sub": "IVE’s debut song",
+      "t": "IVE debuts with [ELEVEN]"
+    },
+    {
+      "n": 2026,
+      "big": "BANG BANG",
+      "sub": "Song of the Year · MMA",
+      "t": "She co-wrote [BANG BANG]: Song of the Year at the MMAs"
+    },
+    {
+      "emoji": "🎂",
+      "t": "Birthday: [31 August]. Say [원영아 생일 축하해!]",
+      "cta": "Full profile · link in bio",
+      "mascot": "jun"
+    }
+  ],
+  "w51-korean-name": [
+    {
+      "theme": "gold",
+      "emoji": "✍️",
+      "t": "What’s [your name] in Korean?"
+    },
+    {
+      "big": "대니얼",
+      "sub": "Daniel",
+      "t": "[Daniel] → dae-ni-eol"
+    },
+    {
+      "big": "소피아",
+      "sub": "Sophia",
+      "t": "[Sophia] → so-pi-a"
+    },
+    {
+      "big": "올리비아",
+      "sub": "Olivia",
+      "t": "[Olivia] → ol-li-bi-a"
+    },
+    {
+      "emoji": "🔊",
+      "t": "Type yours and [hear it] in Korean",
+      "cta": "Free tool · kchingu.net/korean-name",
+      "mascot": "sora"
+    }
+  ],
+  "w52-jang-ka-seol": [
+    {
+      "theme": "pink",
+      "big": "장카설",
+      "t": "What does [장카설] mean in K-pop?"
+    },
+    {
+      "emoji": "💬",
+      "t": "A [fan-made] word: the first syllables of 3 names"
+    },
+    {
+      "big": "장",
+      "sub": "Jang Won-young · IVE",
+      "t": "[Jang] Won-young (IVE)"
+    },
+    {
+      "big": "카",
+      "sub": "Karina · aespa",
+      "t": "[Karina] (aespa)"
+    },
+    {
+      "big": "설",
+      "sub": "Sullyoon · NMIXX",
+      "t": "[Sullyoon] (NMIXX)"
+    },
+    {
+      "emoji": "✂️",
+      "t": "Koreans [shorten everything]. Where it came from:",
+      "cta": "Full story · link in bio",
+      "mascot": "mina"
+    }
+  ],
+  "w52-bang-chan": [
+    {
+      "theme": "night",
+      "img": "art-ai-concert-crowd",
+      "focus": [
+        0.7,
+        0.5
+      ],
+      "t": "Who is [Bang Chan]? Stray Kids’ leader in 15 seconds"
+    },
+    {
+      "n": 2010,
+      "big": "Sydney",
+      "sub": "JYP audition",
+      "t": "Passed a JYP audition in [Sydney]"
+    },
+    {
+      "big": "7 years",
+      "sub": "as a trainee",
+      "t": "About [seven years] as a trainee"
+    },
+    {
+      "n": 2018,
+      "big": "District 9",
+      "sub": "debut as leader",
+      "t": "Debut as leader with [District 9]"
+    },
+    {
+      "big": "3RACHA",
+      "sub": "with Changbin & Han",
+      "t": "Writes and produces with [Changbin] and [Han]"
+    },
+    {
+      "emoji": "🐺",
+      "t": "Birthday: [3 October]. Fandom: [STAY]",
+      "cta": "Full profile · link in bio",
+      "mascot": "jun"
+    }
+  ],
+  "w52-tangsuyuk": [
+    {
+      "theme": "food",
+      "big": "부먹 vs 찍먹",
+      "t": "Korea’s biggest food fight: [부먹] or [찍먹]?"
+    },
+    {
+      "big": "부먹",
+      "sub": "bu-meok · pour",
+      "t": "[Pour] the sauce: soft and full of flavour"
+    },
+    {
+      "big": "찍먹",
+      "sub": "jjik-meok · dip",
+      "t": "[Dip] each piece: crispy forever"
+    },
+    {
+      "emoji": "🙅",
+      "t": "The rule: [never pour] without asking"
+    },
+    {
+      "emoji": "🥢",
+      "t": "Ask first: [부먹? 찍먹?] Which team are you?",
+      "cta": "Vote · link in bio",
+      "mascot": "minho"
+    }
+  ],
+  "w51-bts-korean-titles": [
+    {
+      "theme": "night",
+      "emoji": "💜🇰🇷",
+      "t": "BTS song titles [in Korean], word by word"
+    },
+    {
+      "n": 1,
+      "big": "봄날",
+      "sub": "bomnal · Spring Day",
+      "t": "봄 [spring] + 날 [day] = better days ahead"
+    },
+    {
+      "n": 2,
+      "big": "피 땀 눈물",
+      "sub": "pi ttam nunmul",
+      "t": "[Blood] · [sweat] · [tears]"
+    },
+    {
+      "n": 3,
+      "big": "소우주",
+      "sub": "sowuju · Mikrokosmos",
+      "t": "소 [small] + 우주 [universe]"
+    },
+    {
+      "n": 4,
+      "big": "방탄소년단",
+      "sub": "bangtan sonyeondan",
+      "t": "[Bulletproof] boy scouts = BTS"
+    },
+    {
+      "emoji": "🎧",
+      "t": "All [12 titles] + how to say them",
+      "cta": "Learn Korean with BTS · link in bio",
+      "mascot": "mina"
+    }
+  ],
+  "w51-bts-places": [
+    {
+      "theme": "night",
+      "img": "kto-gyeongbokgung",
+      "credit": "Photo: Korea Tourism Organization / 김창수 (KOGL Type 1)",
+      "t": "ARMY: [4 BTS places] to visit in Korea"
+    },
+    {
+      "n": 1,
+      "big": "HYBE",
+      "sub": "Yongsan, Seoul · outside only",
+      "t": "The [HYBE building] in Yongsan"
+    },
+    {
+      "n": 2,
+      "img": "kto-gyeongbokgung",
+      "credit": "Photo: Korea Tourism Organization / 김창수 (KOGL Type 1)",
+      "t": "[Gwanghwamun]: the 2026 comeback stage"
+    },
+    {
+      "n": 3,
+      "emoji": "🚏🌊",
+      "t": "The [\"You Never Walk Alone\"] bus stop, Gangneung"
+    },
+    {
+      "n": 4,
+      "img": "kto-haeundae-capsule",
+      "credit": "Photo: Korea Tourism Organization / 송현우 (KOGL Type 1)",
+      "t": "[Busan]: Jimin & Jung Kook's hometown"
+    },
+    {
+      "emoji": "📍",
+      "t": "Stations, routes + [ARMY etiquette]",
+      "cta": "BTS trip guide · link in bio",
+      "mascot": "mina"
+    }
+  ],
+  "w51-bts-arirang-korea": [
+    {
+      "theme": "pink",
+      "img": "art-ai-concert-crowd",
+      "focus": [
+        0.4,
+        0.5
+      ],
+      "t": "Will BTS do a [Seoul encore]? 💜"
+    },
+    {
+      "n": 1,
+      "big": "3.21",
+      "sub": "Gwanghwamun Square · free show",
+      "t": "[Gwanghwamun]: 22,000 free places"
+    },
+    {
+      "n": 2,
+      "big": "132,000",
+      "sub": "Goyang Stadium · April 2026",
+      "t": "[Goyang]: world tour opening, sold out"
+    },
+    {
+      "n": 3,
+      "big": "6.13",
+      "sub": "Busan Asiad · debut anniversary",
+      "t": "[Busan]: night 2 = BTS's birthday"
+    },
+    {
+      "n": 4,
+      "emoji": "🤔",
+      "t": "Seoul encore? [Not announced yet]"
+    },
+    {
+      "emoji": "🎫",
+      "t": "How tickets worked + [what to do if it's announced]",
+      "cta": "ARIRANG tour guide · link in bio",
+      "mascot": "mina"
+    }
+  ],
+  "w52-bts-v-birthday": [
+    {
+      "theme": "night",
+      "emoji": "🎂💜",
+      "t": "V's birthday is [30 December]: 4 facts"
+    },
+    {
+      "n": 1,
+      "emoji": "🤫",
+      "t": "He was BTS's [hidden member] before debut"
+    },
+    {
+      "n": 2,
+      "big": "보라해",
+      "sub": "borahae · I purple you",
+      "t": "He coined [\"borahae\"] in 2016"
+    },
+    {
+      "n": 3,
+      "emoji": "🐻❄️",
+      "t": "[\"Winter Bear\"]: self-written, free on SoundCloud"
+    },
+    {
+      "n": 4,
+      "emoji": "🎄",
+      "t": "[\"Christmas Tree\"] made the Billboard Hot 100"
+    },
+    {
+      "emoji": "💜",
+      "t": "Profile, songs + [where to start]",
+      "cta": "Who is V? · link in bio",
+      "mascot": "mina"
+    }
+  ],
+  "w52-bts-7-members": [
+    {
+      "theme": "night",
+      "img": "art-ai-concert-crowd",
+      "focus": [
+        0.4,
+        0.5
+      ],
+      "t": "New to BTS? [7 members] + birthdays 💜"
+    },
+    {
+      "n": 1,
+      "big": "RM · Jin",
+      "sub": "12 Sep 1994 · 4 Dec 1992",
+      "t": "[RM] is the leader, [Jin] the eldest"
+    },
+    {
+      "n": 2,
+      "big": "SUGA · j-hope",
+      "sub": "9 Mar 1993 · 18 Feb 1994",
+      "t": "The [rap line] with RM"
+    },
+    {
+      "n": 3,
+      "big": "Jimin · V",
+      "sub": "13 Oct 1995 · 30 Dec 1995",
+      "t": "Born the [same year], 1995"
+    },
+    {
+      "n": 4,
+      "big": "Jung Kook",
+      "sub": "1 Sep 1997 · the maknae",
+      "t": "The [youngest]: the golden maknae"
+    },
+    {
+      "emoji": "💜",
+      "t": "Profiles + [songs to start with]",
+      "cta": "Who are BTS? · link in bio",
+      "mascot": "mina"
+    }
+  ],
+  "w52-bts-mv-locations": [
+    {
+      "theme": "blue",
+      "emoji": "🎬🚉",
+      "t": "BTS [music video] spots you can visit"
+    },
+    {
+      "n": 1,
+      "big": "일영역",
+      "sub": "Iryeong Station, Yangju",
+      "t": "[\"Spring Day\"]: a real train station"
+    },
+    {
+      "n": 2,
+      "big": "새만금",
+      "sub": "Saemangeum, Buan",
+      "t": "[\"Save Me\"]: the endless seawall"
+    },
+    {
+      "n": 3,
+      "big": "대장금 파크",
+      "sub": "Daejanggeum Park, Yongin",
+      "t": "Agust D [\"Daechwita\"]"
+    },
+    {
+      "n": 4,
+      "emoji": "🚏🌊",
+      "t": "[\"You Never Walk Alone\"] bus stop"
+    },
+    {
+      "emoji": "💜",
+      "t": "How to get there + [ARMY etiquette]",
+      "cta": "BTS MV locations · link in bio",
+      "mascot": "mina"
+    }
+  ],
+  "w52-bts-jungkook": [
+    {
+      "theme": "gold",
+      "emoji": "🐰✨",
+      "t": "Why is Jung Kook the [golden maknae]?"
+    },
+    {
+      "n": 1,
+      "big": "황금막내",
+      "sub": "hwanggeum maknae",
+      "t": "황금 [golden] + 막내 [youngest]"
+    },
+    {
+      "n": 2,
+      "emoji": "🎤🕺🎨",
+      "t": "Fans say he's good at [everything]"
+    },
+    {
+      "n": 3,
+      "big": "Seven",
+      "sub": "July 2023",
+      "t": "[No. 1] on the Billboard Hot 100"
+    },
+    {
+      "n": 4,
+      "big": "GOLDEN",
+      "sub": "first solo album, 2023",
+      "t": "Start with [\"Standing Next to You\"]"
+    },
+    {
+      "emoji": "💜",
+      "t": "Full profile + [birthday]",
+      "cta": "Who is Jung Kook? · link in bio",
+      "mascot": "mina"
+    }
+  ],
+  "w52-bts-military-words": [
+    {
+      "theme": "teal",
+      "emoji": "🪖💜",
+      "t": "BTS & military service: [4 words] ARMY learned"
+    },
+    {
+      "n": 1,
+      "big": "입대",
+      "sub": "ipdae",
+      "t": "[Enlisting]"
+    },
+    {
+      "n": 2,
+      "big": "전역",
+      "sub": "jeonyeok",
+      "t": "[Discharge]: finishing service"
+    },
+    {
+      "n": 3,
+      "big": "군백기",
+      "sub": "gunbaekgi",
+      "t": "The [hiatus] while members serve"
+    },
+    {
+      "n": 4,
+      "big": "완전체",
+      "sub": "wanjeonche",
+      "t": "The [full group], together again"
+    },
+    {
+      "emoji": "💜",
+      "t": "Why all 7 served + [the timeline]",
+      "cta": "BTS military guide · link in bio",
+      "mascot": "mina"
+    }
+  ],
+  "w52-bts-jimin": [
+    {
+      "theme": "pink",
+      "emoji": "🐥💜",
+      "t": "Jimin in [15 seconds]"
+    },
+    {
+      "n": 1,
+      "big": "Busan",
+      "sub": "born 13 October 1995",
+      "t": "Moved from [Busan] to Seoul as a trainee"
+    },
+    {
+      "n": 2,
+      "big": "Lie",
+      "sub": "WINGS, 2016",
+      "t": "His first solo track: [dance theatre]"
+    },
+    {
+      "n": 3,
+      "big": "Like Crazy",
+      "sub": "FACE, 2023",
+      "t": "[No. 1] on the Billboard Hot 100"
+    },
+    {
+      "n": 4,
+      "emoji": "🎶",
+      "t": "[\"Promise\"]: co-written, free on SoundCloud"
+    },
+    {
+      "emoji": "💜",
+      "t": "Profile, songs + [where to start]",
+      "cta": "Who is Jimin? · link in bio",
+      "mascot": "mina"
+    }
+  ],
+  "w52-bts-in-the-soop": [
+    {
+      "theme": "teal",
+      "emoji": "🌲🏡",
+      "t": "BTS [In the SOOP]: where was it filmed?"
+    },
+    {
+      "n": 1,
+      "big": "S1 · 2020",
+      "sub": "Lake 192, Chuncheon",
+      "t": "[Season 1]: a lake house in Chuncheon"
+    },
+    {
+      "n": 2,
+      "big": "S2 · 2021",
+      "sub": "Pyeongchang",
+      "t": "[Season 2]: a property in Pyeongchang"
+    },
+    {
+      "n": 3,
+      "emoji": "🚏🌊",
+      "t": "Add the [BTS bus stop] on the coast"
+    },
+    {
+      "n": 4,
+      "emoji": "🗓️",
+      "t": "A [2-day plan] from Seoul"
+    },
+    {
+      "emoji": "💜",
+      "t": "Routes + [rough costs]",
+      "cta": "In the SOOP trip · link in bio",
+      "mascot": "mina"
+    }
+  ],
+  "w52-bts-jin": [
+    {
+      "theme": "night",
+      "emoji": "🐹🌙",
+      "t": "Jin: BTS's [eldest], in 15 seconds"
+    },
+    {
+      "n": 1,
+      "big": "월드와이드 핸섬",
+      "sub": "Worldwide Handsome",
+      "t": "His [famous] nickname"
+    },
+    {
+      "n": 2,
+      "big": "Super Tuna",
+      "sub": "birthday song, 2021",
+      "t": "The [fun song] he made for fans"
+    },
+    {
+      "n": 3,
+      "big": "The Astronaut",
+      "sub": "2022 · with Coldplay",
+      "t": "First [solo single]"
+    },
+    {
+      "n": 4,
+      "emoji": "🤗",
+      "t": "First back from service: [hugged 1,000 fans]"
+    },
+    {
+      "emoji": "💜",
+      "t": "Profile + [solo songs]",
+      "cta": "Who is Jin? · link in bio",
+      "mascot": "mina"
+    }
+  ],
+  "w52-bts-bt21": [
+    {
+      "theme": "pink",
+      "emoji": "🐨🦙🍪",
+      "t": "Remember BTS with [BT21] 🎄"
+    },
+    {
+      "n": 1,
+      "big": "KOYA · RJ",
+      "sub": "RM · Jin",
+      "t": "Sleepy [koala] · [alpaca]"
+    },
+    {
+      "n": 2,
+      "big": "SHOOKY · MANG",
+      "sub": "SUGA · j-hope",
+      "t": "[Cookie] · masked [dancer]"
+    },
+    {
+      "n": 3,
+      "big": "CHIMMY · TATA",
+      "sub": "Jimin · V",
+      "t": "[Puppy] · alien [prince]"
+    },
+    {
+      "n": 4,
+      "big": "COOKY",
+      "sub": "Jung Kook",
+      "t": "The [bunny]"
+    },
+    {
+      "emoji": "💜",
+      "t": "The full [cheat sheet]",
+      "cta": "BTS for beginners · link in bio",
+      "mascot": "mina"
+    }
+  ],
+  "w52-bts-rm": [
+    {
+      "theme": "blue",
+      "emoji": "🐨📚",
+      "t": "RM: the leader in [15 seconds]"
+    },
+    {
+      "n": 1,
+      "big": "Rap Monster",
+      "sub": "debut name, 2013",
+      "t": "Became [RM] in 2017"
+    },
+    {
+      "n": 2,
+      "emoji": "🎙️🌍",
+      "t": "2018: BTS's [UN speech], in English"
+    },
+    {
+      "n": 3,
+      "big": "Indigo",
+      "sub": "first solo album, 2022",
+      "t": "Start with [\"Wild Flower\"]"
+    },
+    {
+      "n": 4,
+      "emoji": "🎷",
+      "t": "Served in an [army band] (saxophone!)"
+    },
+    {
+      "emoji": "💜",
+      "t": "Profile + [solo albums]",
+      "cta": "Who is RM? · link in bio",
+      "mascot": "mina"
+    }
+  ],
+  "w52-bts-suga": [
+    {
+      "theme": "night",
+      "emoji": "🍪🎹",
+      "t": "SUGA = [Agust D]? Here's why"
+    },
+    {
+      "n": 1,
+      "big": "Agust D",
+      "sub": "= DT SUGA backwards",
+      "t": "DT = [Daegu Town], his hometown"
+    },
+    {
+      "n": 2,
+      "big": "Daechwita",
+      "sub": "D-2, 2020",
+      "t": "The [Agust D] song everyone knows"
+    },
+    {
+      "n": 3,
+      "big": "eight",
+      "sub": "IU, 2020",
+      "t": "He [produced] it for IU"
+    },
+    {
+      "n": 4,
+      "emoji": "💜🏥",
+      "t": "Donated [5 billion won] for a youth autism center"
+    },
+    {
+      "emoji": "💜",
+      "t": "Profile + [where to start]",
+      "cta": "Who is SUGA? · link in bio",
+      "mascot": "mina"
+    }
+  ],
+  "w52-bts-jhope": [
+    {
+      "theme": "gold",
+      "emoji": "🐿️☀️",
+      "t": "j-hope: from [street dancer] to headliner"
+    },
+    {
+      "n": 1,
+      "big": "Gwangju",
+      "sub": "born 18 February 1994",
+      "t": "A [street dancer] before debut"
+    },
+    {
+      "n": 2,
+      "big": "Lollapalooza",
+      "sub": "Chicago, July 2022",
+      "t": "First Korean to [headline] the main stage"
+    },
+    {
+      "n": 3,
+      "big": "MORE",
+      "sub": "Jack in the Box, 2022",
+      "t": "Start with his [first solo album]"
+    },
+    {
+      "n": 4,
+      "emoji": "🌍🎤",
+      "t": "2025: solo world tour [Hope on the Stage]"
+    },
+    {
+      "emoji": "💜",
+      "t": "Profile + [solo songs]",
+      "cta": "Who is j-hope? · link in bio",
+      "mascot": "mina"
+    }
+  ],
+  "w52-bts-variety": [
+    {
+      "theme": "pink",
+      "emoji": "📺💜",
+      "t": "Where to watch BTS [variety shows]"
+    },
+    {
+      "n": 1,
+      "big": "Run BTS!",
+      "sub": "2015–2022",
+      "t": "Games, cooking, missions: [start here]"
+    },
+    {
+      "n": 2,
+      "big": "Run BTS! 2.0",
+      "sub": "since 7 April 2026",
+      "t": "Back after [three years]"
+    },
+    {
+      "n": 3,
+      "big": "Bon Voyage",
+      "sub": "2016–2019",
+      "t": "Four seasons of [travel]"
+    },
+    {
+      "n": 4,
+      "emoji": "🌲",
+      "t": "[In the SOOP]: a slow week in the countryside"
+    },
+    {
+      "emoji": "💜",
+      "t": "Watching order for [new fans]",
+      "cta": "BTS shows guide · link in bio",
+      "mascot": "mina"
+    }
+  ],
+  "w52-bp-rose": [
+    {
+      "theme": "pink",
+      "emoji": "🌹🎸",
+      "t": "Rosé solo: [where to start]"
+    },
+    {
+      "n": 1,
+      "big": "On the Ground",
+      "sub": "R, 2021",
+      "t": "Her [solo debut]: quiet verse, huge chorus"
+    },
+    {
+      "n": 2,
+      "big": "Gone",
+      "sub": "2021",
+      "t": "A [guitar ballad] for her voice"
+    },
+    {
+      "n": 3,
+      "big": "APT.",
+      "sub": "with Bruno Mars, 2024",
+      "t": "[No. 3] on the Billboard Hot 100"
+    },
+    {
+      "n": 4,
+      "emoji": "🏆",
+      "t": "VMAs [Song of the Year]: a K-pop first"
+    },
+    {
+      "emoji": "🖤💗",
+      "t": "Profile + [her story]",
+      "cta": "Who is Rosé? · link in bio",
+      "mascot": "mina"
+    }
+  ],
+  "w52-bp-lisa": [
+    {
+      "theme": "gold",
+      "emoji": "🇹🇭💛",
+      "t": "Lisa solo: [where to start]"
+    },
+    {
+      "n": 1,
+      "big": "LALISA",
+      "sub": "2021",
+      "t": "A [Guinness record] for 24-hour views"
+    },
+    {
+      "n": 2,
+      "big": "MONEY",
+      "sub": "2021",
+      "t": "Her [dance challenge] song"
+    },
+    {
+      "n": 3,
+      "big": "Rockstar",
+      "sub": "LLOUD, 2024",
+      "t": "Filmed in [Bangkok's Chinatown]"
+    },
+    {
+      "n": 4,
+      "emoji": "🎬🌴",
+      "t": "Acting debut in [The White Lotus]"
+    },
+    {
+      "emoji": "🖤💗",
+      "t": "Profile + [her story]",
+      "cta": "Who is Lisa? · link in bio",
+      "mascot": "mina"
+    }
+  ],
+  "w01-bp-jisoo": [
+    {
+      "theme": "night",
+      "emoji": "🎂🌸",
+      "t": "Jisoo's birthday is [3 January]: start here"
+    },
+    {
+      "n": 1,
+      "big": "Flower",
+      "sub": "ME, 2023",
+      "t": "Her [first solo] song"
+    },
+    {
+      "n": 2,
+      "big": "Earthquake",
+      "sub": "AMORTAGE, 2025",
+      "t": "Her [mini album] title track"
+    },
+    {
+      "n": 3,
+      "big": "Snowdrop",
+      "sub": "drama, 2021",
+      "t": "Her [first lead role]"
+    },
+    {
+      "n": 4,
+      "emoji": "📺💗",
+      "t": "2026: Netflix [Boyfriend on Demand]"
+    },
+    {
+      "emoji": "🖤💗",
+      "t": "Profile, songs + [dramas]",
+      "cta": "Who is Jisoo? · link in bio",
+      "mascot": "mina"
+    }
+  ],
+  "w03-bp-jennie": [
+    {
+      "theme": "pink",
+      "emoji": "🎂🐰",
+      "t": "Jennie's birthday is [16 January]: start here"
+    },
+    {
+      "n": 1,
+      "big": "SOLO",
+      "sub": "2018",
+      "t": "The [first solo] by a BLACKPINK member"
+    },
+    {
+      "n": 2,
+      "big": "Mantra",
+      "sub": "OA, 2024",
+      "t": "First song from [her own label]"
+    },
+    {
+      "n": 3,
+      "big": "Ruby",
+      "sub": "2025",
+      "t": "First [full album] + Coachella solo set"
+    },
+    {
+      "n": 4,
+      "emoji": "🎤",
+      "t": "Fans first heard her on [G-Dragon's \"Black\"]"
+    },
+    {
+      "emoji": "🖤💗",
+      "t": "Profile + [her story]",
+      "cta": "Who is Jennie? · link in bio",
+      "mascot": "mina"
+    }
+  ],
+  "w51-trip-cost": [
+    {
+      "theme": "blue",
+      "screen": "cost-1",
+      "t": "[A week in Korea]: how much? 💸"
+    },
+    {
+      "screen": "cost-2",
+      "t": "Pick your [days, cities] and style"
+    },
+    {
+      "screen": "cost-3",
+      "tap": [
+        0.6767828525641025,
+        0.6377369668246445
+      ],
+      "t": "Want [Jeju] too? Tap it"
+    },
+    {
+      "screen": "cost-4",
+      "tap": [
+        0.30631009615384613,
+        0.7290987855450237
+      ],
+      "t": "Add a [Korean BBQ night] 🥩"
+    },
+    {
+      "screen": "cost-6",
+      "zoom": [
+        0.5,
+        0.45,
+        1.25
+      ],
+      "t": "Get a [day-by-day budget] in won"
+    },
+    {
+      "emoji": "💸",
+      "t": "Free, no sign-up: [plan yours]",
+      "cta": "Trip cost simulator · link in bio",
+      "mascot": "mina"
+    }
+  ],
+  "w51-trip-quiz": [
+    {
+      "theme": "pink",
+      "screen": "quiz-1",
+      "t": "Which [Korean city] matches you? 🇰🇷"
+    },
+    {
+      "screen": "quiz-2",
+      "tap": [
+        0.5,
+        0.6845379146919431
+      ],
+      "t": "[6 quick questions], no sign-up"
+    },
+    {
+      "screen": "quiz-4",
+      "tap": [
+        0.5,
+        0.7665136255924171
+      ],
+      "t": "What do you [bring home]?"
+    },
+    {
+      "screen": "quiz-6",
+      "tap": [
+        0.5,
+        0.6845379146919431
+      ],
+      "t": "Pick a [K-drama mood] 🎬"
+    },
+    {
+      "screen": "quiz-7",
+      "zoom": [
+        0.5,
+        0.62,
+        1.3
+      ],
+      "t": "I got [Seoul] 🗼 What's yours?"
+    },
+    {
+      "emoji": "🗺️",
+      "t": "Take the quiz, [comment your city] 👇",
+      "cta": "City quiz · link in bio",
+      "mascot": "mina"
+    }
+  ],
+  "w51-trip-kdrama": [
+    {
+      "theme": "night",
+      "screen": "map-1",
+      "t": "Visit the [real K-drama locations] 🎬"
+    },
+    {
+      "screen": "map-2",
+      "t": "[Every drama] on one map"
+    },
+    {
+      "screen": "plan-3",
+      "tap": [
+        0.26794871794871794,
+        0.33829791172985785
+      ],
+      "t": "Pick the dramas [you love]"
+    },
+    {
+      "screen": "plan-4",
+      "tap": [
+        0.26794871794871794,
+        0.5839380924170616
+      ],
+      "t": "[Tangerines] too? Jeju is added 🍊"
+    },
+    {
+      "screen": "plan-6",
+      "zoom": [
+        0.5,
+        0.5,
+        1.2
+      ],
+      "t": "Get a [day-by-day route] + taxi cards"
+    },
+    {
+      "emoji": "🎬",
+      "t": "Free K-drama [trip planner]",
+      "cta": "K-drama trip planner · link in bio",
+      "mascot": "mina"
+    }
+  ],
+  "w52-trip-europe": [
+    {
+      "theme": "teal",
+      "screen": "mytrip-1",
+      "t": "Flying to Korea [from Europe]? ✈️"
+    },
+    {
+      "screen": "mytrip-1",
+      "zoom": [
+        0.5,
+        0.72,
+        1.6
+      ],
+      "t": "Your airport, [your dates]"
+    },
+    {
+      "screen": "mytrip-2",
+      "t": "Real [flight prices] + your hotel"
+    },
+    {
+      "emoji": "✈️",
+      "t": "The [total cost] of your trip",
+      "cta": "My Korea trip · link in bio",
+      "mascot": "mina"
+    }
+  ],
+  "w52-show-korean": [
+    {
+      "theme": "teal",
+      "screen": "sk-1",
+      "t": "Can't speak Korean? [Show this] instead 📱"
+    },
+    {
+      "screen": "sk-2",
+      "zoom": [
+        0.5,
+        0.36,
+        1.3
+      ],
+      "t": "Type [where you're going]"
+    },
+    {
+      "screen": "sk-3",
+      "t": "Tap → a [big card] for the taxi driver 🚕"
+    },
+    {
+      "screen": "sk-4",
+      "tap": [
+        0.5,
+        1.3691035989336493
+      ],
+      "t": "At a restaurant? Tap [a card]"
+    },
+    {
+      "screen": "sk-5",
+      "t": "안 맵게 해 주세요 = [Not spicy, please] 🌶️"
+    },
+    {
+      "screen": "sk-7",
+      "t": "Pharmacy? [Headache] 💊"
+    },
+    {
+      "emoji": "📱",
+      "t": "Free, [no app], no pronunciation",
+      "cta": "Show-this-in-Korean cards · link in bio",
+      "mascot": "mina"
+    }
+  ],
+  "w52-words-fan": [
+    {
+      "theme": "pink",
+      "emoji": "💜🎤",
+      "t": "K-pop fan words [in Korean] 💜"
+    },
+    {
+      "n": 1,
+      "big": "입덕",
+      "sub": "ipdeok",
+      "t": "[Falling into] a fandom"
+    },
+    {
+      "n": 2,
+      "big": "응원봉",
+      "sub": "eungwonbong",
+      "t": "Your official [lightstick]"
+    },
+    {
+      "n": 3,
+      "big": "굿즈",
+      "sub": "gutjeu",
+      "t": "[Goods]: official merch"
+    },
+    {
+      "emoji": "📚",
+      "t": "168 words with [audio + examples]",
+      "cta": "Learn Korean · link in bio",
+      "mascot": "mina"
+    }
+  ],
+  "w52-words-texting": [
+    {
+      "theme": "blue",
+      "emoji": "📱💬",
+      "t": "Korean [texting slang] 📱"
+    },
+    {
+      "n": 1,
+      "big": "읽씹",
+      "sub": "ikssip",
+      "t": "[Left on read]"
+    },
+    {
+      "n": 2,
+      "big": "ㄹㅇ",
+      "sub": "rieol",
+      "t": "[For real] / literally"
+    },
+    {
+      "n": 3,
+      "big": "킹받네",
+      "sub": "kingbanne",
+      "t": "[So annoying!] (in a funny way)"
+    },
+    {
+      "emoji": "📚",
+      "t": "168 words with [audio + examples]",
+      "cta": "Learn Korean · link in bio",
+      "mascot": "mina"
+    }
+  ],
+  "w52-words-kdrama": [
+    {
+      "theme": "night",
+      "emoji": "🎬✨",
+      "t": "Words you hear [in every K-drama] 🎬"
+    },
+    {
+      "n": 1,
+      "big": "깐부",
+      "sub": "kkanbu",
+      "t": "A partner who [shares everything]"
+    },
+    {
+      "n": 2,
+      "big": "대박",
+      "sub": "daebak",
+      "t": "[Awesome!] / no way!"
+    },
+    {
+      "n": 3,
+      "big": "어머",
+      "sub": "eomeo",
+      "t": "[Oh my!]"
+    },
+    {
+      "n": 4,
+      "screen": "word-1",
+      "t": "Every word has [its own page]"
+    },
+    {
+      "emoji": "📚",
+      "t": "168 words with [audio + examples]",
+      "cta": "Learn Korean · link in bio",
+      "mascot": "mina"
+    }
+  ],
+  "w52-words-yearend": [
+    {
+      "theme": "gold",
+      "emoji": "🎉🥂",
+      "t": "Korean words for [the end of the year] 🎉"
+    },
+    {
+      "n": 1,
+      "big": "송년회",
+      "sub": "songnyeonhoe",
+      "t": "[Year-end party] (Koreans have many!)"
+    },
+    {
+      "n": 2,
+      "big": "대상",
+      "sub": "daesang",
+      "t": "[Grand prize]: award show season"
+    },
+    {
+      "n": 3,
+      "big": "몇 살?",
+      "sub": "myeot sal? · 몇 살이에요?",
+      "t": "[How old are you?]"
+    },
+    {
+      "emoji": "📚",
+      "t": "168 words with [audio + examples]",
+      "cta": "Learn Korean · link in bio",
+      "mascot": "mina"
+    }
+  ],
+  "w52-words-love": [
+    {
+      "theme": "pink",
+      "emoji": "💘",
+      "t": "Korean dating words [from K-dramas] 💘"
+    },
+    {
+      "n": 1,
+      "big": "썸",
+      "sub": "sseom",
+      "t": "[\"Something\"]: the stage before dating"
+    },
+    {
+      "n": 2,
+      "big": "밀당",
+      "sub": "mildang",
+      "t": "[Push and pull]: playing hard to get"
+    },
+    {
+      "n": 3,
+      "big": "심쿵",
+      "sub": "simkung",
+      "t": "[Heart-thump] when it's too cute"
+    },
+    {
+      "emoji": "📚",
+      "t": "168 words with [audio + examples]",
+      "cta": "Learn Korean · link in bio",
+      "mascot": "mina"
+    }
+  ],
+  "w52-words-family": [
+    {
+      "theme": "teal",
+      "emoji": "👫",
+      "t": "Oppa, unnie, hyung, noona: [who says what?]"
+    },
+    {
+      "n": 1,
+      "big": "오빠",
+      "sub": "oppa",
+      "t": "Older brother [said by a girl]"
+    },
+    {
+      "n": 2,
+      "big": "언니",
+      "sub": "eonni",
+      "t": "Older sister [said by a girl]"
+    },
+    {
+      "n": 3,
+      "big": "형",
+      "sub": "hyeong",
+      "t": "Older brother [said by a guy]"
+    },
+    {
+      "n": 4,
+      "big": "누나",
+      "sub": "nuna",
+      "t": "Older sister [said by a guy]"
+    },
+    {
+      "emoji": "📚",
+      "t": "168 words with [audio + examples]",
+      "cta": "Learn Korean · link in bio",
+      "mascot": "mina"
+    }
+  ],
+  "w52-words-store": [
+    {
+      "theme": "blue",
+      "emoji": "🏪",
+      "t": "Korean for [the convenience store] 🏪"
+    },
+    {
+      "n": 1,
+      "big": "편의점",
+      "sub": "pyeonuijeom",
+      "t": "[Convenience store]: on every corner"
+    },
+    {
+      "n": 2,
+      "big": "1+1",
+      "sub": "won peulleoseu won",
+      "t": "[Buy one, get one free] 🎉"
+    },
+    {
+      "n": 3,
+      "big": "삼각김밥",
+      "sub": "samgakgimbap",
+      "t": "[Triangle kimbap]: pull tab 1, 2, 3"
+    },
+    {
+      "emoji": "📚",
+      "t": "168 words with [audio + examples]",
+      "cta": "Learn Korean · link in bio",
+      "mascot": "mina"
+    }
+  ],
+  "w52-words-react": [
+    {
+      "theme": "night",
+      "emoji": "😱",
+      "t": "Korean reactions [you hear every day] 😱"
+    },
+    {
+      "n": 1,
+      "big": "헐",
+      "sub": "heol",
+      "t": "[OMG / no way!]"
+    },
+    {
+      "n": 2,
+      "big": "아이고",
+      "sub": "aigo",
+      "t": "[Oh dear / oof]"
+    },
+    {
+      "n": 3,
+      "big": "어떡해",
+      "sub": "eotteokae",
+      "t": "[What do I do?!] (every K-drama)"
+    },
+    {
+      "emoji": "📚",
+      "t": "168 words with [audio + examples]",
+      "cta": "Learn Korean · link in bio",
+      "mascot": "mina"
+    }
+  ]
 }
