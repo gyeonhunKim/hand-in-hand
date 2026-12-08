@@ -61,6 +61,8 @@ My take as a fan: the legend lost, but it was a great final. And honestly, one s
 
 Wavve is a Korean service and isn't available everywhere; check what your country's streaming services carry.
 
+👉 More shows like this: [Best Korean survival shows, ranked](/posts/best-korean-survival-shows/)
+
 ## FAQ
 
 **How many survival shows has Jang Dong-min won?** Five in a row: The Genius: Black Garnet, The Genius: Grand Final, Society Game 2, Bloody Game 3 and Betting on Fact.

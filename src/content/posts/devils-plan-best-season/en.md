@@ -72,6 +72,8 @@ Season 3 is the runner-up for anyone who already knows the players from *The Gen
 
 👉 Spoilers inside: [Jang Dong-min's full survival-show record](/posts/jang-dong-min-survival-show-record/)
 
+👉 More shows like this: [Best Korean survival shows, ranked](/posts/best-korean-survival-shows/)
+
 ## FAQ
 
 **Do I need to watch in order?**

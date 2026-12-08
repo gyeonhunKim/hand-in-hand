@@ -72,6 +72,8 @@ sources:
 
 👉 스포일러 있음: [장동민 서바이벌 우승 기록 총정리](/ko/posts/jang-dong-min-survival-show-record/)
 
+👉 비슷한 예능: [두뇌 서바이벌 예능 순위](/ko/posts/best-korean-survival-shows/)
+
 ## FAQ
 
 **순서대로 봐야 하나요?**

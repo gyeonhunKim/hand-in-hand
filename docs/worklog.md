@@ -103,6 +103,7 @@ Whoever picks up lane A next: start here.
 - **P (promo / social, owner 2026-12-07 corrected):** Metricool (brand Kchingu, blogId 8587258): IG + FB + TikTok + YouTube Shorts + Pinterest; daily scheduled check keeps 3 days covered. Carousels/shorts link to published posts only.
 
 ## In progress
+- 12-08 A: new post best-korean-survival-shows (en+ko), owner's ranking: DP3 > The Genius > Society Game > Bloody Game 3 > 공범. Note: devils-plan-best-season still says "our pick: Season 1"; owner ranks S3 first; ask owner before changing.
 - 12-08 A (site, owner OK): home "Most loved" box → "🏆 Top posts" with two modes: 👀 Most viewed (/api/trending?days=30, other langs matched by slug) and ❤️ Most liked (/api/popular). All section posts are candidates now (was newest 40). Dict keys added for 6 langs.
 - 12-08 A: bulk retitle of 30 who-is-* posts (en+ko): "Name (Group, real name): Profile, Age, Birthday … & keyword" so name-only searches match (GSC: wonyoung/hyunjin/go youn-jung had 160–245 impr, 0 clicks). Other languages unchanged. Check CTR in GSC around 12-20.
 - 12-08 A: new post korean-date-ideas (en+ko, owner idea): 15 date ideas + couple culture, links to existing culture/travel posts. P: carousel/short topic.
