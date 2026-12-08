@@ -1,23 +1,85 @@
 ---
 import { mk } from '../i18n/tr';
 // Post-specific booking links (Klook etc.; converted to affiliate links by Travelpayouts Drive).
+// Owner 12-08: the boxes all looked the same, so each post gets one of four looks (picked from the slug, stable per page):
+// list (classic), tiles (cards with a button), ticket (coupon with pill buttons), pick (one big "start here" button + small links; no popularity claims, we have no booking data).
+// The "Ad · Affiliate links" label and rel="sponsored" stay on every look.
 import deals from '../data/post-deals.json';
 import type { Lang } from '../i18n/ui';
-interface Props { lang: Lang; slug: string; extra?: { icon: string; en: string; ko: string; link: string }[] }
-const { lang, slug, extra = [] } = Astro.props; const en = lang !== 'ko'; const tx = mk(lang);
-const items = [...extra, ...(((deals as any)[slug] ?? []) as { icon: string; en: string; ko: string; link: string }[])];
+type Item = { icon: string; en: string; ko: string; link: string };
+interface Props { lang: Lang; slug: string; extra?: Item[] }
+const { lang, slug, extra = [] } = Astro.props; const tx = mk(lang);
+const items: Item[] = [...extra, ...(((deals as any)[slug] ?? []) as Item[])];
+let h = 0; for (const c of slug) h = (h * 31 + c.charCodeAt(0)) >>> 0;
+const looks = ['list', 'tiles', 'ticket', 'pick'] as const;
+let look = looks[h % looks.length];
+if (look === 'pick' && items.length < 2) look = 'tiles';
+const heads: Record<string, [string, string]> = {
+  list: ['🧳 Book what this guide mentions', '🧳 이 글에 나온 것 예약하기'],
+  tiles: ['✨ Handy for this trip', '✨ 이 여행에 쓸모 있는 것'],
+  ticket: ['🎟️ Book ahead, skip the hassle', '🎟️ 미리 예약하면 편해요'],
+  pick: ['💡 Our pick for this guide', '💡 이 글의 추천 예약'],
+};
+const [hEn, hKo] = heads[look];
+const S = { target: '_blank', rel: 'sponsored noopener' };
 ---
 {items.length > 0 && (
-  <aside class="deals" data-box="deals">
-    <p class="h">{tx('🧳 Book what this guide mentions', '🧳 이 글에 나온 것 예약하기')}</p>
-    <ul>{items.map((i) => <li><span>{i.icon}</span> <a href={i.link} target="_blank" rel="sponsored noopener">{tx(i.en, i.ko)}</a></li>)}</ul>
+  <aside class={`deals ${look}`} data-box="deals" data-look={look}>
+    <p class="h">{tx(hEn, hKo)} <span class="ad">{tx('Ad', '광고')}</span></p>
+    {look === 'list' && (
+      <ul>{items.map((i) => <li><span class="ic">{i.icon}</span> <a href={i.link} {...S}>{tx(i.en, i.ko)}</a></li>)}</ul>
+    )}
+    {look === 'tiles' && (
+      <div class="grid">{items.map((i) => (
+        <a class="tile" href={i.link} {...S}><span class="big">{i.icon}</span><span class="t">{tx(i.en, i.ko)}</span><span class="go">{tx('See options →', '보러 가기 →')}</span></a>
+      ))}</div>
+    )}
+    {look === 'ticket' && (
+      <div class="pills">{items.map((i) => <a class="pill" href={i.link} {...S}>{i.icon} {tx(i.en, i.ko)}</a>)}</div>
+    )}
+    {look === 'pick' && (
+      <>
+        <a class="hero" href={items[0].link} {...S}><span class="big">{items[0].icon}</span><span><small>{tx('Start here', '여기부터')}</small><b>{tx(items[0].en, items[0].ko)}</b></span><span class="arr">→</span></a>
+        <p class="more">{tx('Also useful:', '이것도 있어요:')} {items.slice(1).map((i, n) => <>{n > 0 && ' · '}<a href={i.link} {...S}>{i.icon} {tx(i.en, i.ko)}</a></>)}</p>
+      </>
+    )}
     <p class="disc">{tx('Ad · Affiliate links: if you book through them we may earn a small commission, at no extra cost to you. Prices and availability change, so check before you book.', '광고 · 제휴 링크: 이 링크로 예약하면 추가 비용 없이 사이트에 소정의 수수료가 지급돼요. 가격과 운영 여부는 바뀔 수 있으니 예약 전에 확인하세요.')}</p>
   </aside>
 )}
 <style>
-  .deals { margin: 22px 0; padding: 14px 16px; border: 1px solid var(--line); border-radius: 14px; background: var(--card, #fff); }
-  .h { font-weight: 800; margin: 0 0 6px; }
-  ul { list-style: none; margin: 0; padding: 0; } li { margin: 6px 0; } span { display: inline-block; width: 1.4em; }
+  .deals { margin: 22px 0; padding: 14px 16px; border: 1px solid var(--line); border-radius: 14px; background: var(--panel, #fff); }
+  .h { font-weight: 800; margin: 0 0 8px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .ad { font-size: .65rem; font-weight: 700; letter-spacing: .05em; padding: 1px 6px; border-radius: 6px; border: 1px solid var(--line); color: var(--muted); }
+  .disc { font-size: .75rem; color: var(--muted); margin: 10px 0 0; }
   a { font-weight: 700; }
-  .disc { font-size: .75rem; color: var(--muted); margin: 8px 0 0; }
+
+  /* list */
+  ul { list-style: none; margin: 0; padding: 0; } li { margin: 6px 0; } .ic { display: inline-block; width: 1.4em; }
+
+  /* tiles */
+  .tiles { background: linear-gradient(135deg, var(--accent-soft, #fbe6e9), var(--panel, #fff) 70%); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 10px; }
+  .tile { display: flex; flex-direction: column; gap: 6px; padding: 12px; border-radius: 12px; background: var(--panel, #fff); border: 1px solid var(--line); color: var(--text); text-decoration: none; transition: transform .15s, box-shadow .15s; }
+  .tile:hover { transform: translateY(-2px); box-shadow: 0 6px 16px rgba(0,0,0,.08); }
+  .tile .big { font-size: 1.6rem; line-height: 1; }
+  .tile .t { font-size: .9rem; line-height: 1.35; flex: 1; }
+  .tile .go { font-size: .8rem; color: var(--accent, #c8243f); }
+
+  /* ticket */
+  .ticket { border: 2px dashed var(--gold, #e8a316); background: #fff8e8; position: relative; }
+  .ticket::before, .ticket::after { content: ''; position: absolute; top: 50%; width: 18px; height: 18px; margin-top: -9px; border-radius: 50%; background: var(--bg, #faf8f6); border: 2px dashed var(--gold, #e8a316); }
+  .ticket::before { left: -11px; } .ticket::after { right: -11px; }
+  .pills { display: flex; flex-wrap: wrap; gap: 8px; }
+  .pill { display: inline-block; padding: 7px 14px; border-radius: 999px; background: #fff; border: 1px solid var(--gold, #e8a316); color: #7a4d00; text-decoration: none; font-size: .88rem; }
+  .pill:hover { background: var(--gold, #e8a316); color: #fff; }
+
+  /* pick */
+  .pick { border-color: var(--lilac, #4f55c9); background: #f3f3ff; }
+  .hero { display: flex; align-items: center; gap: 12px; padding: 12px 14px; border-radius: 12px; background: var(--lilac, #4f55c9); color: #fff; text-decoration: none; }
+  .hero .big { font-size: 1.8rem; line-height: 1; }
+  .hero small { display: block; font-size: .7rem; opacity: .85; text-transform: uppercase; letter-spacing: .06em; }
+  .hero b { font-size: 1rem; }
+  .hero .arr { margin-left: auto; font-size: 1.3rem; }
+  .hero:hover { filter: brightness(1.08); }
+  .more { margin: 10px 0 0; font-size: .9rem; }
 </style>
