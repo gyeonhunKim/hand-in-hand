@@ -1,0 +1,248 @@
+{
+ "_note": "Photos on the K-pop bias world cup cards (/kpop-bias-game/, home box). Member item id -> a free-licensed Wikimedia Commons portrait already used and credited in that member's profile post (public/photos/cc-*.webp). Credit is shown on the card and in the page's photo credits. Star sets use stars.json photos. One clear single-person photo per member; check that photo matches the name.",
+ "bts--jin": {
+  "src": "/photos/cc-bts-jin-2025-mc.webp",
+  "author": "Marie Claire Korea",
+  "file": "https://commons.wikimedia.org/wiki/File:Jin_for_Marie_Claire_Korea_x_Fred%27s_60th_anniversary_15.png",
+  "licence": "CC BY 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
+ },
+ "bts--rm": {
+  "src": "/photos/cc-bts-rm-2015.webp",
+  "author": "TooMuch",
+  "file": "https://commons.wikimedia.org/wiki/File:Rap_Monster_performing_at_the_Air_Force_One_concert,_20_September_2015_01.jpg",
+  "licence": "CC BY 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
+ },
+ "bts--jimin": {
+  "src": "/photos/cc-star-jimin.webp",
+  "author": "K-POPIT 케이팝잇 TV10",
+  "file": "https://commons.wikimedia.org/wiki/File:Jimin_on_the_way_to_SBS_Radio,_31_March_2023_(2).jpg",
+  "licence": "CC BY 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/3.0/"
+ },
+ "bts--v": {
+  "src": "/photos/cc-star-v.webp",
+  "author": "티비텐",
+  "file": "https://commons.wikimedia.org/wiki/File:BTS's_V_20251004_03.jpg",
+  "licence": "CC BY 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/3.0/"
+ },
+ "bts--jung-kook": {
+  "src": "/photos/cc-star-jungkook.webp",
+  "author": "Samsung Saudi Arabia",
+  "file": "https://commons.wikimedia.org/wiki/File:Jungkook_x_Samsung_Galaxy_August_2021.png",
+  "licence": "CC BY 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/3.0/"
+ },
+ "blackpink--jisoo": {
+  "src": "/photos/cc-star-jisoo.webp",
+  "author": "Off the page",
+  "file": "https://commons.wikimedia.org/wiki/File:Jisoo_in_2022.jpg",
+  "licence": "CC BY 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "blackpink--jennie": {
+  "src": "/photos/cc-star-jennie.webp",
+  "author": "티비텐",
+  "file": "https://commons.wikimedia.org/wiki/File:Blackpink's_Jennie_in_Chanel_Coco_Crush,_July_3,_2024_(1).png",
+  "licence": "CC BY 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/3.0/"
+ },
+ "blackpink--rose": {
+  "src": "/photos/cc-star-rose.webp",
+  "author": "TV10",
+  "file": "https://commons.wikimedia.org/wiki/File:Blackpink_Rosé_Rimowa_2.jpg",
+  "licence": "CC BY 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/3.0/"
+ },
+ "blackpink--lisa": {
+  "src": "/photos/cc-star-lisa.webp",
+  "author": "티비텐 (TV10)",
+  "file": "https://commons.wikimedia.org/wiki/File:Blackpink_Lisa_at_Bvulgari_Avrora_Awards_2022.png",
+  "licence": "CC BY 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/3.0/"
+ },
+ "twice--nayeon": {
+  "src": "/photos/cc-star-nayeon.webp",
+  "author": "K-POPIT 케이팝잇",
+  "file": "https://commons.wikimedia.org/wiki/File:20250417_Im_Nayeon_02.jpg",
+  "licence": "CC BY 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/3.0/"
+ },
+ "twice--sana": {
+  "src": "/photos/cc-star-sana.webp",
+  "author": "mang2goon",
+  "file": "https://commons.wikimedia.org/wiki/File:Sana_Minatozaki_2022.jpg",
+  "licence": "CC BY 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/3.0/"
+ },
+ "twice--tzuyu": {
+  "src": "/photos/cc-star-tzuyu.webp",
+  "author": "티비텐",
+  "file": "https://commons.wikimedia.org/wiki/File:20240305_Chou_Tzuyu_周子瑜_02.jpg",
+  "licence": "CC BY 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/3.0/"
+ },
+ "aespa--karina": {
+  "src": "/photos/cc-star-karina.webp",
+  "author": "10Asia",
+  "file": "https://commons.wikimedia.org/wiki/File:Aespa_Karina_2024_MMA_2.jpg",
+  "licence": "CC BY 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/3.0/"
+ },
+ "aespa--winter": {
+  "src": "/photos/cc-star-winter.webp",
+  "author": "티비텐",
+  "file": "https://commons.wikimedia.org/wiki/File:Winter_aespa_(에스파)_231124_Love_Your_W.png",
+  "licence": "CC BY 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/3.0/"
+ },
+ "aespa--ningning": {
+  "src": "/photos/cc-ningning-2026.webp",
+  "author": "티비텐 TV10",
+  "file": "https://commons.wikimedia.org/wiki/File:Ningning_at_Seoul_Discovery_Expedition_event_on_March_11,_2026_02.jpg",
+  "licence": "CC BY 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "seventeen--hoshi": {
+  "src": "/photos/cc-star-hoshi.webp",
+  "author": "티비텐",
+  "file": "https://commons.wikimedia.org/wiki/File:Hoshi_of_Seventeen,_July_19,_2024.png",
+  "licence": "CC BY 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/3.0/"
+ },
+ "seventeen--mingyu": {
+  "src": "/photos/cc-star-mingyu.webp",
+  "author": "SEVENTEEN",
+  "file": "https://commons.wikimedia.org/wiki/File:Mingyu_Bvlgari.png",
+  "licence": "CC BY 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/3.0/"
+ },
+ "seventeen--joshua": {
+  "src": "/photos/cc-joshua-2024.webp",
+  "author": "TV Ten",
+  "file": "https://commons.wikimedia.org/wiki/File:Joshua_240612.png",
+  "licence": "CC BY 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/3.0/"
+ },
+ "stray-kids--felix": {
+  "src": "/photos/cc-star-felix.webp",
+  "author": "K-POPIT 케이팝잇",
+  "file": "https://commons.wikimedia.org/wiki/File:Felix_of_Stray_Kids_at_Incheon_Airport,_18_May_2026_(3).png",
+  "licence": "CC BY 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "stray-kids--hyunjin": {
+  "src": "/photos/cc-star-hyunjin.webp",
+  "author": "티비텐",
+  "file": "https://commons.wikimedia.org/wiki/File:Hyunjin_of_Stray_Kids,_December_4,_2024.png",
+  "licence": "CC BY 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/3.0/"
+ },
+ "stray-kids--han": {
+  "src": "/photos/cc-star-han.webp",
+  "author": "K-POPIT 케이팝잇",
+  "file": "https://commons.wikimedia.org/wiki/File:Han_of_Stray_Kids,_June_20,_2026_(1).png",
+  "licence": "CC BY 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "enhypen--jungwon": {
+  "src": "/photos/cc-jungwon-2024.webp",
+  "author": "티비텐 TV10",
+  "file": "https://commons.wikimedia.org/wiki/File:Jungwon_of_Enhypen,_October_7,_2024.png",
+  "licence": "CC BY 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/3.0/"
+ },
+ "enhypen--sunghoon": {
+  "src": "/photos/cc-sunghoon-2026.webp",
+  "author": "K-POPIT 케이팝잇",
+  "file": "https://commons.wikimedia.org/wiki/File:Sunghoon_of_Enhypen,_January_10,_2026_(1).png",
+  "licence": "CC BY 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "enhypen--ni-ki": {
+  "src": "/photos/cc-niki-2024.webp",
+  "author": "K-POPIT 케이팝잇 티비텐",
+  "file": "https://commons.wikimedia.org/wiki/File:Ni-Ki_at_Love_Your_W_event_October_14_2024.png",
+  "licence": "CC BY 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/3.0/"
+ },
+ "txt--yeonjun": {
+  "src": "/photos/cc-star-yeonjun.webp",
+  "author": "K-POPIT 케이팝잇",
+  "file": "https://commons.wikimedia.org/wiki/File:2026-10-29_Yeonjun_in_Seoul_03.jpg",
+  "licence": "CC BY 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "ive--an-yujin": {
+  "src": "/photos/cc-star-an-yu-jin.webp",
+  "author": "TenAsia",
+  "file": "https://commons.wikimedia.org/wiki/File:An_Yu-jin_at_the_2024_Melon_Music_Awards.png",
+  "licence": "CC BY 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/3.0/"
+ },
+ "ive--jang-wonyoung": {
+  "src": "/photos/cc-star-jang-won-young.webp",
+  "author": "K-POPIT 케이팝잇",
+  "file": "https://commons.wikimedia.org/wiki/File:Jang_Won-young_of_Ive,_October_15,_2025.png",
+  "licence": "CC BY 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "le-sserafim--kazuha": {
+  "src": "/photos/cc-star-kazuha.webp",
+  "author": "티비텐",
+  "file": "https://commons.wikimedia.org/wiki/File:20230630_Nakamura_Kazuha_(LE_SSERAFIM).png",
+  "licence": "CC BY 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/3.0/"
+ },
+ "ateez--san": {
+  "src": "/photos/cc-star-san.webp",
+  "author": "티비텐",
+  "file": "https://commons.wikimedia.org/wiki/File:San_in_June_2025.png",
+  "licence": "CC BY 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/3.0/"
+ },
+ "itzy--yuna": {
+  "src": "/photos/cc-star-yuna.webp",
+  "author": "K-POPIT 케이팝잇",
+  "file": "https://commons.wikimedia.org/wiki/File:18112025_YUNA_ITZY_2.png",
+  "licence": "CC BY 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "monsta-x--joohoney": {
+  "src": "/photos/cc-monsta-x-joohoney-2020.webp",
+  "author": "SBS Radio",
+  "file": "https://commons.wikimedia.org/wiki/File:Monsta_X_Joohoney_Nov_12,_2020_(2).jpg",
+  "licence": "CC BY 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
+ },
+ "illit--minju": {
+  "src": "/photos/cc-illit-minju-2026.webp",
+  "author": "K-POPIT 케이팝잇",
+  "file": "https://commons.wikimedia.org/wiki/File:07072026_ILLIT_MINJU_Kerastase_PhotoCall_1.png",
+  "licence": "CC BY 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
+ },
+ "illit--moka": {
+  "src": "/photos/cc-illit-moka-2026.webp",
+  "author": "K-POPIT 케이팝잇",
+  "file": "https://commons.wikimedia.org/wiki/File:26022026_ILLIT_MOKA_Estee_Lauder_3.png",
+  "licence": "CC BY 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
+ },
+ "illit--wonhee": {
+  "src": "/photos/cc-star-wonhee.webp",
+  "author": "K-POPIT 케이팝잇",
+  "file": "https://commons.wikimedia.org/wiki/File:2605206_ILLIT_WONHEE_CHANEL_Photo_Call_6.jpg",
+  "licence": "CC BY 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "katseye--sophia": {
+  "src": "/photos/cc-katseye-sophia-2025.webp",
+  "author": "David Lee",
+  "file": "https://commons.wikimedia.org/wiki/File:Katseye_Sophia_in_Seattle_(cropped).jpg",
+  "licence": "CC BY 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
+ }
+}
