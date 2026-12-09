@@ -4,6 +4,7 @@
 // quick starts (girl / boy mixes, popular groups) and this week's top 3 from /api/worldcup/stats (hidden when there is no data).
 import { mk } from '../i18n/tr';
 import memberData from '../data/artist-members.json';
+import photoData from '../data/bias-photos.json';
 import { ARTISTS } from '../lib/artists';
 import { BIAS_COLORS, biasSlug } from '../lib/biasgame';
 import { href, type Lang } from '../i18n/ui';
@@ -12,8 +13,10 @@ const { lang } = Astro.props; const tx = mk(lang); const ko = lang === 'ko';
 const game = href(lang, 'kpop-bias-game/');
 const lineups = (memberData as any).groups as Record<string, { name: string; ko: string }[]>;
 const inGame = ARTISTS.filter((a) => (lineups[a.id]?.length ?? 0) >= 4);
-// Compact list for the live match and the top 3: [id, name, group, colour, kind].
-const members = inGame.flatMap((a) => lineups[a.id].map((m) => [`${a.id}--${biasSlug(m.name)}`, ko ? m.ko : m.name, ko ? a.ko : a.name, BIAS_COLORS[a.id] ?? '#e0407a', a.kind]));
+// Compact list for the live match and the top 3: [id, name, group, colour, kind, photo, credit]. The live match prefers members with a
+// (credited, free-licensed) photo; see bias-photos.json.
+const PH = photoData as any;
+const members = inGame.flatMap((a) => lineups[a.id].map((m) => { const i = `${a.id}--${biasSlug(m.name)}`, p = PH[i]; return [i, ko ? m.ko : m.name, ko ? a.ko : a.name, BIAS_COLORS[a.id] ?? '#e0407a', a.kind, p?.src ?? '', p ? `📷 ${p.author} / Wikimedia Commons, ${p.licence}` : '']; }));
 const total = members.length;
 const quick = ['bts', 'blackpink', 'stray-kids', 'seventeen', 'twice', 'aespa', 'ive', 'enhypen', 'txt', 'le-sserafim']
   .map((id) => inGame.find((a) => a.id === id)).filter(Boolean) as typeof inGame;
@@ -46,18 +49,21 @@ const T = { rank: tx('This week’s most-picked', '이번 주 최다 우승'), s
 <script type="application/json" data-hwc-d set:html={JSON.stringify({ m: members, game, T })} />
 <script>
   const box = document.querySelector<HTMLElement>('[data-hwc-vs]');
-  const D = JSON.parse(document.querySelector('[data-hwc-d]')?.textContent || '{}') as { m: [string, string, string, string, string][]; game: string; T: Record<string, string> };
+  const D = JSON.parse(document.querySelector('[data-hwc-d]')?.textContent || '{}') as { m: [string, string, string, string, string, string, string][]; game: string; T: Record<string, string> };
   if (box && D.m?.length) {
     const r = (n: number) => { const b = new Uint32Array(1); crypto.getRandomValues(b); return b[0] % n; };
-    const a = D.m[r(D.m.length)];
-    const pool = D.m.filter((x) => x[4] === a[4] && x[2] !== a[2]);
+    const withPh = D.m.filter((x) => x[5]);
+    const a = (withPh.length ? withPh : D.m)[r(withPh.length || D.m.length)];
+    const pool = withPh.filter((x) => x[4] === a[4] && x[2] !== a[2]);
     const b = pool.length ? pool[r(pool.length)] : D.m[r(D.m.length)];
     const cards = [...box.querySelectorAll<HTMLAnchorElement>('[data-hwc-card]')];
     [a, b].forEach((m, i) => {
       const c = cards[i]; c.style.setProperty('--c', m[3]);
       c.href = `${D.game}?g=mix-${m[4]}&n=16&play=1&with=${encodeURIComponent(m[0])}`;
       const n = document.createElement('strong'), g = document.createElement('small'), mono = document.createElement('i');
-      mono.textContent = [...m[1]][0]; n.textContent = m[1]; g.textContent = m[2]; c.append(mono, n, g);
+      mono.textContent = [...m[1]][0]; n.textContent = m[1]; g.textContent = m[2];
+      if (m[5]) { const img = document.createElement('img'); img.src = m[5]; img.alt = ''; img.className = 'ph'; const cr = document.createElement('em'); cr.textContent = m[6]; c.classList.add('photo'); c.append(img, n, g, cr); }
+      else c.append(mono, n, g);
       c.setAttribute('aria-label', `${m[1]} (${m[2]})`);
     });
     const byId = new Map(D.m.map((m) => [m[0], m]));
@@ -94,9 +100,14 @@ const T = { rank: tx('This week’s most-picked', '이번 주 최다 우승'), s
   .hwc-card :global(i) { font-style: normal; width: 46px; height: 46px; border-radius: 50%; display: grid; place-items: center; font-size: 1.4rem; font-weight: 900; background: rgba(255,255,255,.22); box-shadow: inset 0 0 0 2px rgba(255,255,255,.45); margin-bottom: 4px; }
   .hwc-card :global(strong) { font-size: 1.15rem; font-weight: 900; line-height: 1.15; }
   .hwc-card :global(small) { font-size: .72rem; font-weight: 800; opacity: .9; }
+  .hwc-card.photo { position: relative; overflow: hidden; justify-content: flex-end; min-height: 200px; padding-bottom: 20px; }
+  .hwc-card.photo::before { content: ''; position: absolute; inset: 0; z-index: 1; background: linear-gradient(180deg, rgba(0,0,0,0) 40%, color-mix(in srgb, var(--c) 55%, #000) 100%); }
+  .hwc-card.photo > :global(*) { position: relative; z-index: 2; }
+  .hwc-card :global(img.ph) { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 18%; z-index: 0; }
+  .hwc-card :global(em) { position: absolute; bottom: 4px; left: 4px; right: 4px; font-style: normal; font-size: .5rem; opacity: .75; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .hwc-x { font-style: italic; font-size: .85rem; background: #1d1530; border-radius: 999px; padding: 6px 4px; }
   .hwc-rank { margin-top: 12px; padding: 10px 12px; border-radius: 14px; background: rgba(0,0,0,.22); }
   .hwc-rank p { margin: 0 0 4px; font-weight: 900; font-size: .85rem; }
   .hwc-rank ol { margin: 0; padding-left: 1.3em; font-size: .9rem; } .hwc-rank :global(small) { opacity: .8; }
-  @media (max-width: 720px) { .hwc { grid-template-columns: 1fr; padding: 18px; gap: 14px; } .hwc-card { min-height: 128px; } }
+  @media (max-width: 720px) { .hwc { grid-template-columns: 1fr; padding: 18px; gap: 14px; } .hwc-card { min-height: 128px; } .hwc-card.photo { min-height: 210px; } }
 </style>
