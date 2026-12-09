@@ -1,6 +1,6 @@
 ---
 title: "K-Beauty in European Shops: What You Can Buy at dm, Rossmann, Douglas, Boots & Sephora (2026)"
-description: "Where to find Korean skincare in Europe without ordering from Korea: dm and Rossmann (COSRX, Anua, their own Korean-inspired lines), Douglas, Boots and Superdrug, Sephora's Olive Young zones, specialist shops, Budapest tips, and what's still better to buy in Korea. Not an ad."
+description: "Where to find Korean skincare in Europe without ordering from Korea: dm and Rossmann (COSRX, Anua, their own Korean-inspired lines), Douglas, Boots and Superdrug, Sephora's Olive Young zones, specialist shops, Budapest tips, and what's still better to buy in Korea. Not sponsored."
 category: beauty
 series: europe
 sticker: beauty/shopping-bag
@@ -20,7 +20,7 @@ sources:
   - { title: "Trade Magazin (HU): Rossmann's K-beauty event at the Korean Cultural Centre, Budapest", url: "https://trademagazin.hu/en/a-koreai-szepsegfilozofia-nyomaban-a-rossmann" }
   - { title: "Daily News Hungary: K-beauty pop-up culture in Budapest", url: "https://dailynewshungary.com/k-beauty-pop-up-culture-budapest" }
 ---
-> **Not an ad.** We don't earn anything from these shops. Ranges change all the time and differ by country, so check your local store or website.
+> **Not sponsored.** We don't earn anything from these shops. The only affiliate link is the Olive Young Global box at the end (marked Ad). Ranges change all the time and differ by country, so check your local store or website.
 
 Good news if you live in Europe: you no longer have to order every Korean toner from Seoul. Over 2025–2026, **dm, Rossmann, Douglas, Boots and Sephora** all made more space for Korean skincare. Here's where to look, from a Korean living in Budapest, and what I'd still buy in Korea. 💄
 

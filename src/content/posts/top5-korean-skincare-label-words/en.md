@@ -49,7 +49,7 @@ Two more you'll see: **진정** (*jinjeong*) = soothing, for irritated or red sk
 
 </div>
 
-*Not an ad: we don't get paid by any brand. These are just the words.*
+*Not sponsored: no brand pays us. These are just the words. The only affiliate link is the Olive Young Global box at the end (marked Ad).*
 
 ## 20 more words on Korean beauty labels
 

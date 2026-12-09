@@ -196,7 +196,7 @@ const favGroup = [...(idolGroups as any)['boy-groups'], ...(idolGroups as any)['
       </section>
     )}
     {/* One affiliate box at most (labelled "Ad · Affiliate links", rel="sponsored"); beauty/shopping posts may add the Olive Young box. */}
-    {showOY && <OliveYoungBox lang={lang} />}
+    {showOY && <OliveYoungBox lang={lang} slug={slug} />}
     {affBox === 'deals' && <PostDeals lang={lang} slug={slug} extra={dealExtra} />}
     {affBox === 'stay' && <StayBox lang={lang} places={POST_STAYS[slug] ?? []} />}
     {affBox === 'travel' && <AffiliateBox lang={lang} group="travel" />}
