@@ -1,6 +1,8 @@
 ---
 title: "르세라핌은 누구? 멤버·팬덤 FEARNOT·PUREFLOW 월드투어 총정리"
 description: "르세라핌 한눈에 보기: 멤버 5명, 팬덤 피어나(FEARNOT), ANTIFRAGILE·EASY 같은 대표곡, 2026년 정규 2집 PUREFLOW pt.1과 첫 유럽 투어."
+seoTitle: "르세라핌 멤버·팬덤명 피어나(FEARNOT)"
+seoDescription: "르세라핌 팬덤명은 피어나(FEARNOT). 멤버 5명, ANTIFRAGILE·EASY 대표곡, 정규 2집 PUREFLOW pt.1, 첫 유럽 투어."
 category: idols
 sticker: cat/party
 pubDate: 2026-12-03T01:00:00Z
@@ -55,6 +57,8 @@ sources:
 
 ## 피어나라면 투표하세요 🗳️
 
-그룹마다 하루 한 표: [르세라핌에 투표하기](/ko/vote/#le-sserafim).
+👑 르세라핌 최애는 누구? [르세라핌 최애 월드컵](/ko/kpop-bias-game/?g=le-sserafim)에서 둘 중 한 명씩 골라 찾아보세요.
 
 더 보기: [아이브 총정리](/ko/posts/who-are-ive/) · [있지 총정리](/ko/posts/who-are-itzy/) · [에스파 닝닝](/ko/posts/who-is-aespa-ningning/)
+
+🎫 **르세라핌 공연 보러 가기:** 날짜·공연장·숙소 정리: [인도 2027](/ko/posts/kpop-concerts-india-2027/)

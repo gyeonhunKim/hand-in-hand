@@ -73,7 +73,7 @@ Después, sumérgete en el coreano que hay detrás de las canciones: 👉 [Apren
 HYBE en Yongsan, el restaurante de los días de trainee, la famosa parada de autobús junto al mar… 👉 [Lugares de BTS en Corea: la guía de viaje para ARMY](/es/posts/bts-places-in-korea-army-guide/)
 
 ## ¿Eres ARMY? Vota 🗳️
-Un voto por grupo al día: [vota por BTS](/vote/#bts).
+👑 ¿Quién es tu bias de BTS? Descúbrelo en nuestro [mundial de bias de BTS](/kpop-bias-game/?g=bts): elige 1 de 2 hasta que quede un solo miembro.
 
 <div class="kcorner">
 

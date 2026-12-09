@@ -1,6 +1,8 @@
 ---
 title: "정원(엔하이픈, 양정원) 프로필: 나이·생일 2월 9일·I-LAND 1위 리더"
 description: "엔하이픈 리더 정원(양정원)을 한국인이 소개해요. I-LAND, 팬들이 '팀의 중심'이라 부르는 이유, 2026 서울국제정원박람회 홍보대사, 돔 투어, 2월 9일 생일까지."
+seoTitle: "엔하이픈 정원 프로필: 나이·생일·리더"
+seoDescription: "엔하이픈 리더 정원(양정원): 2월 9일생 프로필, I-LAND, '팀의 중심'이라 불리는 이유, 2026 서울국제정원박람회 홍보대사, 돔 투어."
 category: idols
 sticker: cat/party
 pubDate: 2026-12-03T12:20:00Z
@@ -62,3 +64,5 @@ sources:
 1. 위 데뷔곡 뮤비를 보고 *I-LAND* 파이널 영상을 보세요.
 2. "정원 직캠"으로 검색해 개인 직캠을 보세요.
 3. 공연 간다면 응원법부터: [K-pop 콘서트 매너와 응원법](/ko/posts/kpop-concert-etiquette-fanchant/).
+
+🎫 **엔하이픈 공연 보러 가기:** 날짜·공연장·숙소 정리: [인도네시아 2027](/ko/posts/kpop-concerts-indonesia-2027/) · [인도 2027](/ko/posts/kpop-concerts-india-2027/) · [유럽 2027](/ko/posts/kpop-concerts-europe-2027/) · [동남아 2027](/ko/posts/kpop-concerts-southeast-asia-2027/)

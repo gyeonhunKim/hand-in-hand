@@ -1,6 +1,8 @@
 ---
 title: "K-pop Concerts in Seoul 2027: Schedule for December–February (NCT WISH, TAEYEON, KATSEYE, ZEROBASEONE, MAMAMOO) + Tickets & Hotels"
 description: "Every confirmed K-pop concert in Seoul from New Year's Eve 2026 to February 2027, with venues, dates, ticket sites and where to stay: MAMAMOO, EXO-KASE, NCT WISH, TAEYEON, KATSEYE, ZEROBASEONE and more. Updated regularly by a Korean."
+seoTitle: "K-pop Concerts in Seoul 2027: Dates & Tickets"
+seoDescription: "All confirmed K-pop concerts in Seoul, Dec 2026 to Feb 2027: MAMAMOO, NCT WISH, TAEYEON, KATSEYE, ZEROBASEONE and more, with venues and ticket sites."
 category: idols
 sticker: cat/party
 thumb: "서울 콘서트 일정 · 2027"

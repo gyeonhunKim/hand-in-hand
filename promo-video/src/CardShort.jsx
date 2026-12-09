@@ -2,7 +2,7 @@
 // big captions with marker-style highlights, swipe transitions with sound, branded end card.
 // Slide fields: t (caption, [highlight]), img (public/photos/<img>.webp), credit, n (badge),
 // big (+ sub): giant text card instead of a photo (Hangul, names, prices), emoji: emoji card,
-// focus [x,y] for the hook crop, cta + mascot on the last slide, theme (first slide, optional).
+// vo: narration text (tools/make_voiceover.py renders public/vo/<id>-<k>.wav and sets d), focus [x,y] for the hook crop, cta + mascot on the last slide, theme (first slide, optional).
 import { AbsoluteFill, Sequence, Audio, Img, staticFile, useCurrentFrame, useVideoConfig, spring, interpolate, Easing } from 'remotion';
 
 export const FPS = 30, HOOK = 2.5, SLIDE = 2.7, LAST = 3.4, XF = 9;
@@ -219,12 +219,13 @@ export const CardShort = ({ name, slides }) => {
   return (
     <AbsoluteFill style={{ fontFamily: 'P, sans-serif', background: '#000' }}>
       <style>{fontCss}</style>
-      <Audio src={staticFile(`bgm/${name}.wav`)} volume={0.55} />
+      <Audio src={staticFile(`bgm/${name}.wav`)} volume={slides.some((x) => x.vo) ? 0.18 : 0.55} />
       {slides.map((s, k) => {
         const from = at; at += d[k]; const start = Math.max(0, from - (k ? XF : 0));
         return (
           <Sequence key={k} from={start} durationInFrames={d[k] + (k ? XF : 0)}>
             <Audio src={staticFile(`sfx/${k === 0 ? 'pop' : k === slides.length - 1 ? 'ding' : 'whoosh'}.wav`)} volume={k === 0 ? 0.5 : 0.3} />
+            {s.vo ? <Sequence from={k ? XF : 4}><Audio src={staticFile(`vo/${name}-${k}.wav`)} volume={1} /></Sequence> : null}
             <Fade first={k === 0}><Slide s={s} k={k} n={slides.length} dur={d[k]} theme={theme} /></Fade>
           </Sequence>
         );

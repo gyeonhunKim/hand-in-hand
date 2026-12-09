@@ -39,7 +39,7 @@ January line-ups usually fill up in December, so this table will grow. Check eac
 | 29 Jan | **Hanteo Music Awards** | KINTEX, Goyang (near Seoul) |
 | 29–31 Jan | **H-CON 2027** (music convention, opens with the Hanteo awards) | KINTEX Exhibition Center 1, Hall 1 |
 
-New to award shows? What a daesang is and how the big ceremonies differ: [Korean music award shows explained](/posts/korean-music-award-shows-explained/) · December's shows: [K-pop year-end award shows 2026](/posts/kpop-year-end-award-shows-2026/)
+Golden Disc lineup, hosts and how to follow: [Golden Disc Awards 2027 guide](/posts/golden-disc-awards-2027/) · New to award shows? What a daesang is and how the big ceremonies differ: [Korean music award shows explained](/posts/korean-music-award-shows-explained/) · December's shows: [K-pop year-end award shows 2026](/posts/kpop-year-end-award-shows-2026/)
 
 ## January birthdays 🎂
 
@@ -72,7 +72,7 @@ Try the [10-question Korean quiz](/quiz/#challenge): slang, drama lines and trav
 
 ## Vote for your January favourite
 
-The fan vote runs as a **monthly season**, with groups and individual stars. 👉 [Vote for the star of January](/vote/)
+👑 Who is your bias? Play our [K-pop bias world cup](/kpop-bias-game/): pick 1 of 2 idols until one is left.
 
 ## In Seoul this month?
 

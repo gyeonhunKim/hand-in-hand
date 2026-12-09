@@ -55,6 +55,6 @@ sources:
 
 ## FEARNOT vagy? Szavazz rájuk 🗳️
 
-Csapatonként naponta egy szavazat: [szavazz a LE SSERAFIM-re](/vote/#le-sserafim).
+👑 Ki a kedvenced a LE SSERAFIM tagjai közül? Derítsd ki a [LE SSERAFIM bias-világbajnokságon](/kpop-bias-game/?g=le-sserafim): kettőből válassz egyet, amíg egy tag marad.
 
 További cikkek: [Kik az IVE?](/hu/posts/who-are-ive/) · [Kik az ITZY?](/hu/posts/who-are-itzy/) · [az aespa Ningningje](/hu/posts/who-is-aespa-ningning/)

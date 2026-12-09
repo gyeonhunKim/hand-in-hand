@@ -1,6 +1,8 @@
 ---
 title: "K-팝 팬덤 이름 총정리 2026: 아미·스테이·블링크·다이브 등 34개"
 description: "K-팝 그룹 34개 팬덤 이름을 한 표로: 방탄소년단 아미, 세븐틴 캐럿부터 아이브 다이브, 르세라핌 피어나까지, 한국어 발음과 뜻."
+seoTitle: "K-팝 팬덤 이름 총정리 2026 (34개 그룹)"
+seoDescription: "아미, 캐럿, 스테이, 블링크, 다이브, 피어나, 모아 등 K-팝 그룹 34개 팬덤 이름을 한 표에 정리. 한국어 발음과 뜻까지."
 category: idols
 sticker: cat/party
 thumb: "팬덤 이름 · 아미 · 블링크"
@@ -83,4 +85,4 @@ K-팝 그룹마다 소속사가 정한 **팬덤명**이 있고, 팬들은 팀 �
 
 ## 팬덤을 모아 주세요 🗳️
 
-이 그룹들 모두 매일 팬 투표에 있어요: [투표하러 가기](/ko/vote/). 공연 보러 간다면: [한국 콘서트 예매 방법](/ko/posts/how-to-buy-kpop-concert-tickets-korea/).
+👑 나의 최애는 누구? [K팝 최애 월드컵](/ko/kpop-bias-game/)에서 찾아보세요. 공연 보러 간다면: [한국 콘서트 예매 방법](/ko/posts/how-to-buy-kpop-concert-tickets-korea/).

@@ -1,6 +1,8 @@
 ---
 title: "Siapa Ni-ki ENHYPEN? Maknae Asal Jepang di Panggung Tokyo Dome (Ulang Tahun 9 Desember)"
 description: "Ni-ki ENHYPEN (니키, Nishimura Riki) dijelaskan orang Korea: dari Okayama ke I-LAND, kenapa ia sangat populer di luar Korea, tur empat dome pertama ENHYPEN di Jepang yang dibuka di Tokyo Dome, ulang tahunnya 9 Desember, dan kata-kata fans Korea yang perlu kamu tahu."
+seoTitle: "Ni-ki (Nishimura Riki) ENHYPEN: Umur & Ulang Tahun"
+seoDescription: "Ni-ki (니키) ENHYPEN, nama asli Nishimura Riki: lahir 9 Desember 2005 di Okayama, Jepang, member termuda. Profil, I-LAND, dan lagu-lagunya."
 category: idols
 sticker: cat/party
 pubDate: 2026-12-03T12:20:00Z

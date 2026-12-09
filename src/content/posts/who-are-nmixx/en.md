@@ -59,7 +59,7 @@ Original member Jinni left the group in December 2022, as JYP announced at the t
 
 ## Are you an NSWER? Vote for them 🗳️
 
-One vote per group per day: [vote for NMIXX](/vote/#nmixx).
+👑 Who is your bias? Play our [K-pop bias world cup](/kpop-bias-game/?g=mix-girl): pick 1 of 2 idols until one is left.
 
 More: [ITZY explained](/posts/who-are-itzy/) · [IVE explained](/posts/who-are-ive/) · [K-pop fandom names list](/posts/kpop-fandom-names-list/) · [K-pop concerts in Europe 2027](/posts/kpop-concerts-europe-2027/)
 

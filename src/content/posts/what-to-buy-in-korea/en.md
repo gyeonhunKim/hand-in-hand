@@ -1,6 +1,8 @@
 ---
 title: "What to Buy in Korea (2027): 20 Souvenirs Koreans Actually Recommend, Where to Buy Them and What They Cost"
 description: "Not sure what to bring home from Korea? A Korean lists 20 souvenirs worth buying: K-beauty, snacks and ramyeon, character socks, Daiso finds, traditional gifts, beauty devices. Where to buy by area, rough prices, tax refund and EU customs tips."
+seoTitle: "What to Buy in Korea: 20 Souvenirs Koreans Love"
+seoDescription: "20 things to buy in Korea, picked by a Korean: K-beauty, snacks, character socks, Daiso finds, traditional gifts. Where to buy, prices and tax refund."
 category: travel
 sticker: pouch
 thumb: "쇼핑 · 선물"

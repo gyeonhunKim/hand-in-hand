@@ -37,7 +37,7 @@ Eine niedliche Art, **귀여워** (süß) zu schreiben bzw. zu sagen. Online seh
 Zwischen Paaren und engen Freunden ja, manchmal, oft als Scherz. Beim Chef oder bei Fremden nie. 😂 Viele Idols sagen offen, dass Aegyo der schwierigste Teil von Varieté-Shows ist.
 
 ## „Süß“ richtig sagen
-**귀여워요** ist das normale Wort, und **예뻐요** heißt „hübsch“ 👉 [Top 5 koreanische Komplimente](/de/posts/top5-korean-compliments/)
+**귀여워요** ist das normale Wort, und **예뻐요** heißt „hübsch“ 👉 [Top 5 koreanische Komplimente](/de/posts/how-to-say-pretty-in-korean/)
 
 <div class="kcorner">
 

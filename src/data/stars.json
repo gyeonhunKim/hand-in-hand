@@ -1,5 +1,5 @@
 {
-  "_note": "Individual star vote (/vote/, boards male-stars and female-stars). Idols and actors mixed. Keep to public, verifiable facts: group or one well-known work. Photos: free-licensed Wikimedia Commons only (same shape as idol-groups.json), or none (initial placeholder). Don't add people in ongoing scandals or legal disputes.",
+  "_note": "Star sets of the K-pop bias world cup (/kpop-bias-game/, sets male-stars and female-stars; ex-/vote/ star boards). Idols and actors mixed. Keep to public, verifiable facts: group or one well-known work. Photos: free-licensed Wikimedia Commons only (same shape as idol-groups.json), or none (initial placeholder). Don't add people in ongoing scandals or legal disputes.",
   "male-stars": [
     {
       "id": "jungkook",

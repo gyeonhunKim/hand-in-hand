@@ -59,6 +59,6 @@ sources:
 
 ## あなたもNSWER？投票しよう 🗳️
 
-1日1グループ1票: [NMIXXに投票](/vote/#nmixx)
+👑 あなたの推しは誰？[K-POP推しワールドカップ](/kpop-bias-game/?g=mix-girl)で2人から1人ずつ選んで決めよう。
 
 ほかにも: [ITZYってどんなグループ？](/ja/posts/who-are-itzy/) · [IVEってどんなグループ？](/ja/posts/who-are-ive/) · [K-POPファンダム名一覧](/ja/posts/kpop-fandom-names-list/) · [ヨーロッパのK-POPコンサート2027](/ja/posts/kpop-concerts-europe-2027/)

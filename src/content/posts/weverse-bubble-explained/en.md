@@ -1,6 +1,8 @@
 ---
 title: "Weverse vs Bubble Explained: What K-pop Fan Apps Are, What They Cost and Which One You Need (2026)"
 description: "New to K-pop and confused by Weverse, Weverse DM and Bubble? A Korean explains what each app does, which agencies use which, rough prices in 2026, fan club memberships and how not to overspend."
+seoTitle: "Weverse vs Bubble: K-pop Fan Apps & Prices"
+seoDescription: "Weverse, Weverse DM or Bubble? What each K-pop fan app does, which agencies use which, rough 2026 prices and fan club memberships."
 category: idols
 sticker: cat/party
 thumb: "위버스 · 버블"

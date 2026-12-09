@@ -1,13 +1,13 @@
 ---
 title: "Urutan Skincare Korea yang Benar (Pagi & Malam), Dijelaskan oleh Orang Korea"
-description: "Dalam urutan apa orang Korea memakai skincare? Double cleansing, toner, essence, serum, krim, dan tabir surya, dijelaskan langkah demi langkah oleh seorang Korea, plus tren 2026 menuju rutinitas yang lebih singkat. Bukan iklan."
+description: "Dalam urutan apa orang Korea memakai skincare? Double cleansing, toner, essence, serum, krim, dan tabir surya, dijelaskan langkah demi langkah oleh seorang Korea, plus tren 2026 menuju rutinitas yang lebih singkat. Bukan konten sponsor."
 category: beauty
 sticker: beauty/toner
 pubDate: 2026-12-11T05:00:00Z
 words: ["keullenjing", "seukin", "esenseu", "mogong", "seonkeurim"]
 ---
 
-> **Bukan iklan.** Tanpa merek, tanpa link afiliasi. Hanya urutan yang benar-benar dipakai orang Korea.
+> **Bukan konten sponsor.** Tanpa rekomendasi merek. Satu-satunya tautan afiliasi adalah kotak Olive Young Global di akhir artikel (bertanda Iklan). Hanya urutan yang benar-benar dipakai orang Korea.
 
 Kamu pasti pernah dengar soal "rutinitas Korea 10 langkah". Kabar baiknya: **kebanyakan orang Korea tidak melakukan sepuluh langkah**, dan di 2026 tren bergerak ke arah **rutinitas yang lebih singkat dengan produk yang lebih sedikit tapi lebih bagus**. Ini urutan klasiknya, jadi kamu bisa memilih yang kamu butuhkan. 🧴
 

@@ -57,6 +57,6 @@ Verträumte Konzepte, Songs übers Erwachsenwerden und fünf Members, die von Ta
 
 ## Bist du ein MOA? Stimm für sie ab 🗳️
 
-Eine Stimme pro Gruppe und Tag: [vote for TXT](/vote/#txt).
+👑 Wer ist dein TOMORROW X TOGETHER-Bias? Finde es in unserer [TOMORROW X TOGETHER-Bias-WM](/kpop-bias-game/?g=txt) heraus: Wähle immer 1 von 2, bis ein Mitglied übrig bleibt.
 
 Mehr: [Stray Kids explained](/de/posts/who-are-stray-kids/) · [ATEEZ explained](/de/posts/who-are-ateez/) · [K-pop generations explained](/de/posts/kpop-generations-explained/)

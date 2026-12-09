@@ -57,6 +57,6 @@ sources:
 
 ## MOA vagy? Szavazz rájuk 🗳️
 
-Csapatonként naponta egy szavazat: [vote for TXT](/vote/#txt).
+👑 Ki a kedvenced a TOMORROW X TOGETHER tagjai közül? Derítsd ki a [TOMORROW X TOGETHER bias-világbajnokságon](/kpop-bias-game/?g=txt): kettőből válassz egyet, amíg egy tag marad.
 
 Továbbiak: [Stray Kids explained](/hu/posts/who-are-stray-kids/) · [ATEEZ explained](/hu/posts/who-are-ateez/) · [K-pop generations explained](/hu/posts/kpop-generations-explained/)

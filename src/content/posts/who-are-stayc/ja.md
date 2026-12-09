@@ -64,7 +64,7 @@ sources:
 
 ## あなたもSWITH？投票しよう 🗳️
 
-1日1グループ1票: [STAYCに投票](/vote/#stayc)
+👑 あなたの推しは誰？[K-POP推しワールドカップ](/kpop-bias-game/?g=mix-girl)で2人から1人ずつ選んで決めよう。
 
 ほかにも: [NMIXXってどんなグループ？](/ja/posts/who-are-nmixx/) · [IVEってどんなグループ？](/ja/posts/who-are-ive/) · [K-POPファンダム名一覧](/ja/posts/kpop-fandom-names-list/)
 

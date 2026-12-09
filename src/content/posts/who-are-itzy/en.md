@@ -1,6 +1,8 @@
 ---
 title: "Who Are ITZY? Members, Birthdays, Timeline & Best Songs (2026 Guide)"
 description: "ITZY explained by a Korean: all 5 members, the fandom name MIDZY, hits like DALLA DALLA and WANNABE, the 2026 TUNNEL VISION world tour the mini album Motto, solo debuts and Yuna's 9 December birthday."
+seoTitle: "ITZY Members, Birthdays & Fandom MIDZY"
+seoDescription: "ITZY's fandom name is MIDZY (믿지). All 5 members with birthdays, hits DALLA DALLA and WANNABE, the TUNNEL VISION tour, Motto and solo debuts."
 category: idols
 sticker: cat/party
 pubDate: 2026-12-03T01:00:00Z
@@ -120,7 +122,7 @@ sources:
 
 ## Are you a MIDZY? Vote for them 🗳️
 
-One vote per group per day: [vote for ITZY](/vote/#itzy).
+👑 Who is your ITZY bias? Find out in our [ITZY bias world cup](/kpop-bias-game/?g=itzy): pick 1 of 2 until one member is left.
 
 More: [LE SSERAFIM explained](/posts/who-are-le-sserafim/) · [IVE explained](/posts/who-are-ive/) · [ILLIT's Wonhee](/posts/who-is-illit-wonhee/)
 

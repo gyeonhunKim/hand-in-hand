@@ -1,6 +1,6 @@
 ---
 title: "Beli K-Beauty di Eropa 2026: Olive Young Global, Bea Cukai UE & Cara Menghindari Kejutan"
-description: "Memesan skincare Korea ke Eropa? Sejak Juli 2026 UE mengenakan bea cukai bahkan untuk paket kecil. Apa yang berubah, bagaimana Olive Young Global menagihnya saat checkout, pajak paket tambahan di Prancis, dan tips dari seorang Korea di Eropa. Bukan iklan."
+description: "Memesan skincare Korea ke Eropa? Sejak Juli 2026 UE mengenakan bea cukai bahkan untuk paket kecil. Apa yang berubah, bagaimana Olive Young Global menagihnya saat checkout, pajak paket tambahan di Prancis, dan tips dari seorang Korea di Eropa. Bukan konten sponsor."
 category: beauty
 sticker: beauty/shopping-bag
 pubDate: 2026-12-14T05:00:00Z
@@ -12,7 +12,7 @@ sources:
   - { title: "Olive Young Global: FedEx for selected European countries", url: "https://help.global.oliveyoung.com/hc/en-us/articles/17179167523983--Notice-New-Shipping-Carrier-FedEX-for-Selected-European-Countries" }
 ---
 
-> **Bukan iklan.** Kami tidak mendapat apa pun dari toko mana pun. Aturan dan biaya di bawah ini berasal dari halaman bantuan Olive Young Global per akhir 2026. Selalu cek total di halaman checkout-mu.
+> **Bukan konten sponsor.** Tidak ada toko yang membayar kami untuk menulis ini. Satu-satunya tautan afiliasi adalah kotak Olive Young Global di akhir artikel (bertanda Iklan). Aturan dan biaya di bawah ini berasal dari halaman bantuan Olive Young Global per akhir 2026. Selalu cek total di halaman checkout-mu.
 
 Memesan K-beauty langsung dari Korea jadi sedikit lebih mahal di 2026. Ini yang berubah dan cara menghindari kejutan di depan pintumu. 🛍️
 

@@ -56,6 +56,6 @@ sources:
 
 ## あなたもDIVE？投票しよう 🗳️
 
-最高のガールズグループを決めるファン投票を開催中。1日1グループ1票: [IVEに投票](/vote/#ive)
+👑 IVEの推しは誰？[IVE推しワールドカップ](/kpop-bias-game/?g=ive)で2人から1人ずつ選んで決めよう。
 
 ほかにも: [Stray Kidsってどんなグループ？](/ja/posts/who-are-stray-kids/) · [aespaのニンニン](/ja/posts/who-is-aespa-ningning/) · [ILLITのウォンヒ](/ja/posts/who-is-illit-wonhee/)

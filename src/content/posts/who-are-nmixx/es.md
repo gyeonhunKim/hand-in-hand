@@ -59,6 +59,6 @@ La integrante original Jinni dejó el grupo en diciembre de 2022, según anunci�
 
 ## ¿Eres NSWER? Vota por ellas 🗳️
 
-Un voto por grupo al día: [vota por NMIXX](/vote/#nmixx).
+👑 ¿Quién es tu bias? Juega a nuestro [mundial de bias del K-pop](/kpop-bias-game/?g=mix-girl): elige 1 de 2 idols hasta que quede uno.
 
 Más: [ITZY explicadas](/es/posts/who-are-itzy/) · [IVE explicadas](/es/posts/who-are-ive/) · [lista de nombres de fandoms de K-pop](/es/posts/kpop-fandom-names-list/) · [conciertos de K-pop en Europa 2027](/es/posts/kpop-concerts-europe-2027/)

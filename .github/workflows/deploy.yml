@@ -81,6 +81,8 @@ jobs:
           echo "RELEASE=$RELEASE" >> "$GITHUB_ENV"
           tar -C dist -czf - . | ssh root@"$SERVER_IP" "mkdir -p /var/www/koreakorean/releases/$RELEASE && tar -xzf - -C /var/www/koreakorean/releases/$RELEASE"
           scp deploy/setup.sh root@"$SERVER_IP":/var/www/koreakorean/setup.sh
+          node tools/make_caddy_redirects.mjs > redirects.caddy
+          scp redirects.caddy root@"$SERVER_IP":/var/www/koreakorean/redirects.caddy
 
       - name: Install the API (comments, reactions)
         timeout-minutes: 5

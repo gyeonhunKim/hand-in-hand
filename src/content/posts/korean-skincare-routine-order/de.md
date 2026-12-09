@@ -1,13 +1,13 @@
 ---
 title: "Die koreanische Hautpflege-Routine in der richtigen Reihenfolge (morgens & abends), erklärt von einem Koreaner"
-description: "In welcher Reihenfolge tragen Koreaner ihre Hautpflege auf? Doppelte Reinigung, Toner, Essenz, Serum, Creme und Sonnencreme, Schritt für Schritt erklärt von einem Koreaner, plus der Trend 2026 zu kürzeren Routinen. Keine Werbung."
+description: "In welcher Reihenfolge tragen Koreaner ihre Hautpflege auf? Doppelte Reinigung, Toner, Essenz, Serum, Creme und Sonnencreme, Schritt für Schritt erklärt von einem Koreaner, plus der Trend 2026 zu kürzeren Routinen. Nicht gesponsert."
 category: beauty
 sticker: beauty/toner
 pubDate: 2026-12-11T05:00:00Z
 words: ["keullenjing", "seukin", "esenseu", "mogong", "seonkeurim"]
 ---
 
-> **Keine Werbung.** Keine Marken, keine Affiliate-Links. Nur die Reihenfolge, die Koreaner wirklich benutzen.
+> **Nicht gesponsert.** Keine Markenempfehlungen. Der einzige Affiliate-Link ist die Olive-Young-Global-Box am Ende (als Werbung markiert). Nur die Reihenfolge, die Koreaner wirklich benutzen.
 
 Du hast bestimmt schon von der "10-Schritte-Routine aus Korea" gehört. Die gute Nachricht: **Die meisten Koreaner machen keine zehn Schritte**, und 2026 geht der Trend zu **kürzeren Routinen mit weniger, aber besseren Produkten**. Hier ist die klassische Reihenfolge, damit du dir aussuchen kannst, was du brauchst. 🧴
 

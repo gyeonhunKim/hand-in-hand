@@ -7,6 +7,7 @@ sticker: tiger
 thumb: "고양이 보러 갈래?"
 image: /photos/kto-hongdae.webp
 pubDate: 2026-12-06T08:40:00Z
+updatedDate: 2026-12-09T13:30:00Z
 sources:
   - { title: "KOCCA: a ramenes mondat a One Fine Spring Day (2001) című filmből (ellenőrizve 2026-12-06)", url: "https://www.kocca.kr/n_content/kocca_vol31/vol31/09.html" }
   - { title: "Wikipedia: One Fine Spring Day (ellenőrizve 2026-12-06)", url: "https://en.wikipedia.org/wiki/One_Fine_Spring_Day" }
@@ -23,8 +24,6 @@ sources:
 
 **Előre szólunk.** Bármelyik mondat lehet teljesen ártatlan; néha a ramen tényleg csak ramen. A szavak legfeljebb érdeklődést mutatnak, beleegyezést soha, és nem helyettesítik a kérdezést. A cikkben szereplő chatek **általunk kitalált példák**, nem valódi képernyőképek.
 
-> Most ismerkedsz az alapokkal (썸, 밀당, 읽씹)? Kezdd a [Top 5 koreai randiszlenggel](/hu/posts/top5-korean-dating-slang/).
-
 ## Mennyire friss melyik szó? (ellenőrizve 2026 decemberében)
 
 | Kifejezés | Eredet | Használják még? |
@@ -37,6 +36,50 @@ sources:
 | 썸 · 어장관리 · 읽씹 · 금사빠 | 2010-es évek | Mára hétköznapi szavak |
 | 환승연애 | tévéműsor 2021 óta | Igen, a műsor tette ismertté |
 | Hongdae boy / Hongdae guy | 2025 körül terjedt mém | Főleg angolul, TikTokon és Instagramon |
+
+## Az alapok: 썸, 밀당, 모쏠, 읽씹, 심쿵
+
+### 1. 썸 (sseom): a „valami” szakasz
+
+Az angol **„something”** szóból ered. Minden nap üzenetváltotok, nyilvánvalóan bejösztök egymásnak, de még **nem jártok hivatalosan**. Koreában ennek a szakasznak saját neve és saját igéje is van: **썸 타다** (sseom tada), szó szerint „„valamit lovagolni””.
+
+> 우리 그냥 썸 타는 중이야. *Még csak a „valami” szakaszban vagyunk.*
+
+### 2. 밀당 (mildang): húzd meg, ereszd meg
+
+A **밀고 당기기** rövidítése, ami annyit tesz: „tolás és húzás”. Először gyorsan válaszolsz, aztán lassan. Előbb kedves vagy, aztán hűvös. A klasszikus „megdolgoztatlak” játék.
+
+> 밀당 그만하고 그냥 고백해! *Hagyd abba a játszmázást, és valld már be!*
+
+### 3. 모쏠 (mossol): születése óta szingli
+
+A **모태솔로** rövidítése: valaki, aki **még soha nem volt párkapcsolatban**. A koreaiak állandóan mondják magukra, félig viccelve, félig sírva.
+
+> 나 모쏠이야, 연애 조언은 못 해. *Én még soha nem randiztam, úgyhogy tőlem ne várj randitanácsot.*
+
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="Hearts" loading="lazy" /><figcaption>Hearts. Illusztráció: KChingu</figcaption></figure>
+
+### 4. 읽씹 (ikssip): olvasatlanul hagyva, azaz „seen”-elve
+
+**읽다** (olvasni) + **씹다** (rágni, szlengben: „levegőnek nézni”). A KakaoTalkon az üzeneted mellett egy kis „1” eltűnik, amikor elolvasták. Ha az 1-es eltűnt, de válasz nem jön... az a 읽씹.
+
+> 또 읽씹 당했어. *Megint seen-eltek.*
+
+<div class="kcorner">
+
+**카톡 (katok)** a KakaoTalk, Korea fő csevegőalkalmazása. A koreaiak igeként használják: **카톡해!** (katokae!) = „Írj rám!”
+
+</div>
+
+### 5. 심쿵 (simkung): szívdobbanás
+
+**심장** (szív) + **쿵** (bumm). Az a pillanat, amikor a szíved megdobban, mert valaki valami elviselhetetlenül cukit vagy romantikusat csinált. Gyakorlatilag minden K-drama-epizód vége.
+
+> 방금 그 미소에 심쿵했어. *Attól a mosolytól most megdobbant a szívem.*
+
+### Próbáld ki egy koreai barátodon
+
+Kérdezd meg tőle: **"요즘 썸 타는 사람 있어?"** (*yojeum sseom taneun saram isseo?*): „Van mostanában valakid, akivel „valami” van?” Figyeld, ahogy kétségbeesik. 😆
 
 ## 1. rész: Klasszikus csajozós és pasizós mondatok
 

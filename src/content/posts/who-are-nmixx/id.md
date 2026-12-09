@@ -59,6 +59,6 @@ Member asli Jinni meninggalkan grup pada Desember 2022, seperti diumumkan JYP sa
 
 ## Kamu seorang NSWER? Beri vote untuk mereka 🗳️
 
-Satu vote per grup per hari: [vote untuk NMIXX](/vote/#nmixx).
+👑 Siapa bias kamu? Main [K-pop bias world cup](/kpop-bias-game/?g=mix-girl): pilih 1 dari 2 idol sampai tersisa satu.
 
 Selengkapnya: [Mengenal ITZY](/id/posts/who-are-itzy/) · [Mengenal IVE](/id/posts/who-are-ive/) · [Daftar nama fandom K-pop](/id/posts/kpop-fandom-names-list/) · [Konser K-pop di Eropa 2027](/id/posts/kpop-concerts-europe-2027/)

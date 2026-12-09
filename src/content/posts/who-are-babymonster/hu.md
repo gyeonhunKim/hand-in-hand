@@ -58,6 +58,6 @@ A YG első új lánycsapata a BLACKPINK óta, hét tag három országból, és e
 
 ## MONSTIEZ vagy? Szavazz rájuk 🗳️
 
-Csapatonként naponta egy szavazat: [szavazz a BABYMONSTERre](/vote/#babymonster).
+👑 Ki a kedvenc idolod? Játszd a [K-pop bias-világbajnokságot](/kpop-bias-game/?g=mix-girl): kettőből válassz egyet, amíg egy marad.
 
 További olvasnivaló: [Kik az NMIXX?](/hu/posts/who-are-nmixx/) · [K-pop rajongói nevek listája](/hu/posts/kpop-fandom-names-list/)

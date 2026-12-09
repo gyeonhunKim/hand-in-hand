@@ -55,6 +55,6 @@ sources:
 
 ## MIDZY vagy? Szavazz rájuk 🗳️
 
-Csapatonként naponta egy szavazat: [szavazz az ITZY-re](/vote/#itzy).
+👑 Ki a kedvenced a ITZY tagjai közül? Derítsd ki a [ITZY bias-világbajnokságon](/kpop-bias-game/?g=itzy): kettőből válassz egyet, amíg egy tag marad.
 
 További: [LE SSERAFIM bemutató](/hu/posts/who-are-le-sserafim/) · [IVE bemutató](/hu/posts/who-are-ive/) · [az ILLIT Wonhee-je](/hu/posts/who-is-illit-wonhee/)

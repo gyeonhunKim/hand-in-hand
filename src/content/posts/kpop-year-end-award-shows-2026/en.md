@@ -40,6 +40,8 @@ December is the busiest month of the K-pop year: every big broadcaster and music
 | **MBC Gayo Daejejeon "SHOUT OUT"** | Thu 31 Dec 2026, 8:50 pm KST | MBC | festival |
 | **Golden Disc Awards (41st)** | 9–10 Jan 2027 | Vietnam Exposition Center, Hanoi | awards |
 
+Golden Disc lineup, hosts and how to follow: [Golden Disc Awards 2027 guide](/posts/golden-disc-awards-2027/)
+
 Dates come from the organisers' announcements via the outlets in the sources. Check each show's official channels for start times and final line-ups.
 
 ## Awards vs. festivals

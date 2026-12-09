@@ -1,10 +1,13 @@
 ---
 title: "사나(트와이스, 미나토자키 사나) 프로필: 나이·생일 12월 29일·미사모·첫 영화"
 description: "트와이스 사나 프로필을 외국인 친구에게 소개해요: 생일(12월 29일), 오사카에서 온 멤버, '샤샤샤', 일본 유닛 미사모(MISAMO), 첫 영화 출연, 생일 축하 한국어."
+seoTitle: "사나(미나토자키 사나) 프로필: 생일 12월 29일·미사모"
+seoDescription: "트와이스 사나(미나토자키 사나): 1996년 12월 29일 오사카 출생. '샤샤샤', 일본 유닛 미사모(MISAMO), 첫 영화 출연까지."
 category: idols
 sticker: cat/party
 image: /photos/cc-star-sana.webp
 pubDate: 2026-12-07T07:10:00Z
+updatedDate: 2026-12-09T11:00:00Z
 words: ["choeae", "comeback", "maknae"]
 sources:
   - { title: "Wikipedia: Sana (singer)", url: "https://en.wikipedia.org/wiki/Sana_(singer)" }
@@ -14,7 +17,7 @@ sources:
   - { title: "코리아헤럴드: 사나, 사토 타케루와 첫 영화", url: "https://www.koreaherald.com/article/10803610" }
 ---
 
-**사나**(미나토자키 사나, 湊﨑紗夏)는 **오사카** 출신 트와이스 멤버예요. 밝은 에너지, **"샤샤샤"**, 그리고 2023년부터는 일본 유닛 **미사모(MISAMO)**로도 유명해요. **12월 29일** 생일을 앞두고 외국인 친구에게 소개하는 프로필이에요. 🍑
+**사나**(미나토자키 사나, 湊﨑紗夏)는 **오사카** 출신 트와이스 멤버예요. 밝은 에너지, **"샤샤샤"**, 그리고 2023년부터는 일본 유닛 **미사모(MISAMO)**로도 유명해요. **1996년 12월 29일**생으로, 이번 달 만 30세 생일을 앞두고 외국인 친구에게 소개하는 프로필이에요. 🍑
 
 <figure class="photo"><img src="/photos/cc-star-sana.webp" alt="팬미팅 무대의 사나" loading="eager" /><figcaption>미니 팬미팅의 사나, 2022 (일부 자름). 사진: mang2goon / <a href="https://commons.wikimedia.org/wiki/File:Sana_Minatozaki_2022.jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>
 
@@ -50,6 +53,8 @@ sources:
 
 <figure class="photo"><img src="/photos/cc-grp-twice.webp" alt="무대 위의 트와이스" loading="lazy" /><figcaption>트와이스, 2022. 사진: Steven Anthony Hammock / <a href="https://commons.wikimedia.org/wiki/File:Twice_-_Dickies_Arena,_2022_(cropped).jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="nofollow">CC BY-SA 4.0</a></figcaption></figure>
 
+<div class="poll" data-q="사나와 함께한 트와이스 노래 중 최애는?" data-a="Cheer Up" data-b="TT" data-c="What is Love?" data-d="Strategy"></div>
+
 ## 한국 팬들이 사랑하는 이유
 
 사나는 10대에 한국에 와서 연습생 시절 한국어를 배웠어요. 자연스럽고 장난기 있는 한국어가 매력이고, 「CHEER UP」의 "샤샤샤"는 지금도 밈이에요. 팬들은 친근하게 **사나야**라고 불러요.
@@ -65,6 +70,10 @@ sources:
 | 원스 사랑해 | wonseu saranghae | ONCE, we love you |
 
 ## 자주 묻는 질문
+
+**사나 생일은 언제예요?** 12월 29일(1996년생)이에요. 2026년 12월 29일에 만 30세가 돼요.
+
+**사나 본명은?** 미나토자키 사나(湊﨑紗夏)예요.
 
 **사나는 일본인이에요?** 네, 오사카 출신이고 모모·미나와 함께 트와이스의 일본인 멤버 세 명 중 한 명이에요.
 

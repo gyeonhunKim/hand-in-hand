@@ -61,7 +61,7 @@ Selbstbewusst, R&B-angehaucht und live richtig stark: Das sind **KISS OF LIFE** 
 
 ## Bist du ein KISSY? Stimm für sie ab 🗳️
 
-Eine Stimme pro Gruppe und Tag: [für KISS OF LIFE abstimmen](/vote/#kiss-of-life).
+👑 Wer ist dein Bias? Spiel unsere [K-Pop-Bias-WM](/kpop-bias-game/?g=mix-girl): Wähle immer 1 von 2 Idols, bis eins übrig bleibt.
 
 Mehr: [STAYC erklärt](/de/posts/who-are-stayc/) · [NMIXX erklärt](/de/posts/who-are-nmixx/) · [Liste der K-Pop-Fandom-Namen](/de/posts/kpop-fandom-names-list/)
 

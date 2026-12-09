@@ -1,6 +1,8 @@
 ---
 title: "K-Pop Fan Trip to Seoul: a 3-Day Itinerary (Agencies, KWANGYA, Dance Class, Concerts and Where to Stay)"
 description: "A 3-day Seoul itinerary for K-pop fans by a Korean: Hongdae busking and YG, SM's KWANGYA and the Seongsu pop-ups, a K-pop dance class, album shops, COEX, JYP and Olympic Park concerts, plus where to stay, budget and fan etiquette."
+seoTitle: "K-pop Fan Trip to Seoul: 3-Day Itinerary"
+seoDescription: "3 days in Seoul for K-pop fans: Hongdae and YG, KWANGYA and Seongsu pop-ups, a dance class, album shops, concert venues, where to stay and budget."
 category: travel
 sticker: tower
 thumb: "K-팝 여행 · 3일"

@@ -1,6 +1,8 @@
 ---
 title: "캣츠아이는 누구? 멤버 생일, ‘Gabriela’, 첫 서울 콘서트까지 (2026 가이드)"
 description: "하이브×게펜의 글로벌 걸그룹 캣츠아이(KATSEYE) 총정리: 드림 아카데미 출신 멤버와 생일, 2026 그래미 2개 부문 후보, EP Wild, 월드투어, 2027년 2월 4일 KSPO DOME 첫 한국 공연."
+seoTitle: "캣츠아이 멤버·생일·첫 서울 공연 (2027)"
+seoDescription: "하이브×게펜 글로벌 걸그룹 캣츠아이(KATSEYE): 멤버와 생일, 2026 그래미 2개 부문 후보, 2027년 2월 4일 KSPO DOME 첫 한국 공연."
 category: idols
 sticker: cat/party
 image: /photos/cc-grp-katseye.webp
@@ -67,6 +69,8 @@ K-팝 방식으로 트레이닝받았지만 주로 영어로 노래하고, 멤�
 4. **‘Debut’** (2024): 모든 게 시작된 곡.
 5. 최신 EP **Wild** (2026) 수록곡.
 
+<div class="poll" data-q="캣츠아이에 빠지게 된 노래는?" data-a="Touch" data-b="Gnarly" data-c="Gabriela" data-d="Debut"></div>
+
 ## 첫 서울 공연: 2027년 2월 4일
 
 WILDWORLD TOUR 아시아 일정에 **캣츠아이의 첫 한국 콘서트**가 들어 있어요.
@@ -96,3 +100,5 @@ WILDWORLD TOUR 아시아 일정에 **캣츠아이의 첫 한국 콘서트**가 �
 **서울 콘서트는 언제?** 2027년 2월 4일 KSPO DOME, 첫 한국 공연이에요.
 
 더 보기: [아일릿은 누구?](/ko/posts/who-are-illit/) · [르세라핌은 누구?](/ko/posts/who-are-le-sserafim/) · [있지는 누구?](/ko/posts/who-are-itzy/)
+
+🎫 **캣츠아이 공연 보러 가기:** 날짜·공연장·숙소 정리: [인도 2027](/ko/posts/kpop-concerts-india-2027/) · [필리핀 2027](/ko/posts/kpop-concerts-philippines-2027/)

@@ -71,11 +71,13 @@ K-pop의 정문이 있다면 그건 **방탄소년단**이에요. 해외 친구�
 
 <div class="yt" data-img="/photos/cc-grp-bts.webp" data-id="xEeFrLSkMm8" data-artist="BTS" data-song="Spring Day · Official MV" data-hue="200"></div>
 
+<div class="poll" data-q="입덕 친구에게 처음 보여 줄 BTS 노래는?" data-a="Dynamite" data-b="Boy With Luv" data-c="Spring Day" data-d="SWIM"></div>
+
 ## 아미라면 한국 성지순례도
 하이브 사옥, 연습생 시절 식당, 바닷가 버스정류장… 👉 [BTS 성지순례 가이드](/ko/posts/bts-places-in-korea-army-guide/)
 
 ## 아미라면 투표 🗳️
-그룹당 하루 한 표: [BTS에게 투표하기](/ko/vote/#bts)
+👑 방탄소년단 최애는 누구? [방탄소년단 최애 월드컵](/ko/kpop-bias-game/?g=bts)에서 둘 중 한 명씩 골라 찾아보세요.
 
 <div class="kcorner">
 
@@ -86,3 +88,5 @@ K-pop의 정문이 있다면 그건 **방탄소년단**이에요. 해외 친구�
 *공식 발표와 주요 언론 기준이에요. 최신 소식은 BTS 공식 채널에서 확인하세요.*
 
 BTS 더 보기: [BTS 특별전: 멤버·뮤비·예능](/ko/posts/bts-variety-shows-members-guide/) · [BTS 세트 추억](/ko/posts/bts-meal-mcdonalds-throwback/) · [BTS와 군대](/ko/posts/bts-military-service-explained/)
+
+🎫 **방탄소년단 공연 보러 가기:** 날짜·공연장·숙소 정리: [인도네시아 2027](/ko/posts/kpop-concerts-indonesia-2027/) · [필리핀 2027](/ko/posts/kpop-concerts-philippines-2027/) · [동남아 2027](/ko/posts/kpop-concerts-southeast-asia-2027/)

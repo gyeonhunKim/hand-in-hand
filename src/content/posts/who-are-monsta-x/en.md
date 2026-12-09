@@ -113,6 +113,6 @@ I.M (born 26 January 1996).
 
 ## Are you a MONBEBE? Vote for them 🗳️
 
-One vote per group per day: [vote for MONSTA X](/vote/#monsta-x).
+👑 Who is your MONSTA X bias? Find out in our [MONSTA X bias world cup](/kpop-bias-game/?g=monsta-x): pick 1 of 2 until one member is left.
 
 More: [Stray Kids explained](/posts/who-are-stray-kids/) · [ATEEZ explained](/posts/who-are-ateez/) · [K-pop agencies explained](/posts/kpop-agencies-explained/) · [Which idols are in the military now](/posts/kpop-idols-military-service-now/)

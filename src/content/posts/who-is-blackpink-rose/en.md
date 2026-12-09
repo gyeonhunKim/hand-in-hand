@@ -1,6 +1,8 @@
 ---
 title: "Rosé (BLACKPINK, Roseanne Park): Profile, Age, Birthday 11 February, APT., rosie & Grammys"
 description: "BLACKPINK's Rosé (로제, Roseanne Park) explained by a Korean: profile, birthday (11 February), growing up in New Zealand and Australia, solo songs 'On the Ground' and 'APT.' with Bruno Mars, the album rosie, three Grammy nominations and opening the 2026 Grammys."
+seoTitle: "Rosé (Roseanne Park) BLACKPINK: Age & Profile"
+seoDescription: "Roseanne Park, BLACKPINK's Rosé (로제): birthday 11 February, growing up in NZ and Australia, 'APT.' with Bruno Mars, the album rosie and Grammy nominations."
 category: idols
 sticker: flag
 image: /photos/cc-star-rose.webp

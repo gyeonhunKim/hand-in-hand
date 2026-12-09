@@ -67,3 +67,5 @@ sources:
 👉 더 보기: [K-pop 팬덤명 모음](/ko/posts/kpop-fandom-names-list/) · [K-pop 세대 정리](/ko/posts/kpop-generations-explained/)
 
 *공식 발표와 주요 언론 기준 (출처 참고).*
+
+🎫 **엔하이픈 공연 보러 가기:** 날짜·공연장·숙소 정리: [인도네시아 2027](/ko/posts/kpop-concerts-indonesia-2027/) · [인도 2027](/ko/posts/kpop-concerts-india-2027/) · [유럽 2027](/ko/posts/kpop-concerts-europe-2027/) · [동남아 2027](/ko/posts/kpop-concerts-southeast-asia-2027/)

@@ -1,6 +1,38 @@
 {
  "_note": "Reader-facing site updates (newest first). Shown in the footer (latest one) and on /updates/. en + ko required; other languages optional (fall back to en). link = path without language prefix.",
  "items": [
+  {"date": "2026-12-09", "link": "kpop-bias-game/", "en": "K-pop bias world cup upgrade: worldwide ranking (week, month, all time) with each member's win share and 1:1 win rate, a save-and-share result image, your full bracket, round-of-64 and resume where you left off", "ko": "최애 월드컵 업그레이드: 멤버별 우승 비율·1:1 승률 랭킹(주간·월간·전체), 결과 이미지 저장·공유, 내 대진표, 64강, 이어하기"},
+  {"date": "2026-12-09", "link": "kpop-bias-game/", "en": "New: the fan vote is now the K-pop bias world cup. Pick 1 of 2 idols until only your bias is left (girl groups, boy groups, one group or male/female stars), share your winner and see this month's most-picked members", "ko": "팬 투표가 K팝 최애 월드컵으로 바뀌었어요. 둘 중 한 명씩 골라 끝까지 남는 최애 찾기(걸그룹·보이그룹·그룹별·남녀 스타), 결과 공유와 이번 달 최다 우승 멤버까지"},
+  {"date": "2026-12-09", "link": "kpop-bias-game/", "en": "Fan vote and in-post polls are now one tap, no sign-in: vote for your idol right under their profile and see what other fans picked at once", "ko": "팬 투표와 글 속 투표가 로그인 없이 한 번 탭으로 바뀌었어요. 아이돌 프로필 바로 아래에서 투표하고 다른 팬들의 선택을 바로 확인하세요"},
+  {"date": "2026-12-09", "link": "roulette/", "en": "New games: Roulette wheel (spin to pick lunch, a penalty or who pays) and Draw lots (Korean jebi-ppopgi: pass the phone and pick a paper), next to the Ladder game", "ko": "새 게임: 룰렛 돌리기(점심 메뉴·벌칙·내기)와 제비뽑기(휴대폰 돌려 가며 한 장씩). 사다리타기와 함께 바로 해 보세요"},
+  {"date": "2026-12-09", "link": "posts/flights-from-europe-to-korea-prices/", "en": "New: flights from Europe to Korea, with recent lowest and average fares from 12 cities (London to Warsaw), direct airlines and the cheapest months", "ko": "새 글: 유럽→한국 항공권, 런던부터 바르샤바까지 12개 도시 최근 최저가·평균가, 직항 항공사, 싼 달"},
+  {"date": "2026-12-09", "link": "posts/korea-in-october-guide/", "en": "New: Korea in September to December 2027 (Chuseok, autumn leaves, Busan fireworks, Christmas and New Year), so the month-by-month guide now covers the whole year", "ko": "새 글: 2027년 9~12월 한국 여행(추석, 단풍, 부산불꽃축제, 크리스마스·새해). 월별 가이드 12개월 완성"},
+  {"date": "2026-12-09", "link": "posts/kbeauty-sensitive-acne-skin-picks/", "en": "New: 3 K-beauty products on a Korean's shelf for sensitive, breakout-prone skin (COSRX clear pads, ZEROID Soothing Cream, LABO-H scalp treatment), with our own photos", "ko": "새 글: 트러블·민감 피부에 쓰는 K-뷰티 3가지(코스알엑스 패드, 제로이드 수딩 크림, 라보에이치 두피 트리트먼트), 직접 찍은 사진으로"},
+  {"date": "2026-12-09", "link": "posts/korea-in-july-guide/", "en": "New: Korea in July and August 2027 (rainy season, heatwave, typhoons, beaches, Mud Festival, Liberation Day)", "ko": "새 글: 2027년 7·8월 한국 여행(장마, 폭염, 태풍, 해수욕장, 머드축제, 광복절)"},
+    {
+      "date": "2026-12-09",
+      "en": "New tool: Ladder game (Korean sadari-tagi). Type 2 to 8 names and let the ladder pick who pays for coffee or lunch, right on your phone.",
+      "ko": "새 도구: 사다리타기. 2–8명 이름을 넣으면 커피 내기, 점심 내기 당첨자를 휴대폰에서 바로 뽑아요.",
+      "link": "ladder-game/"
+    },
+    {
+      "date": "2026-12-09",
+      "en": "New profile: SHINee's leader Onew, ahead of his 14 December birthday: TOUGH LOVE, his Asia shows and the January 2027 Tokyo concert.",
+      "ko": "새 프로필: 샤이니 리더 온유. 12월 14일 생일을 앞두고 TOUGH LOVE, 아시아 공연, 2027년 1월 도쿄 콘서트까지.",
+      "link": "posts/who-is-shinee-onew/"
+    },
+    {
+      "date": "2026-12-09",
+      "en": "New: IU World Tour 2027, all 19 dates and venues (Bangkok, Bulacan, Singapore, Tokyo Dome, Jakarta and more). The Philippines, Indonesia and Southeast Asia concert guides now include IU too.",
+      "ko": "새 글: 아이유 2027 월드투어 전체 19회 일정과 공연장(방콕, 불라칸, 싱가포르, 도쿄돔, 자카르타 외). 필리핀·인도네시아·동남아 콘서트 글에도 아이유 일정을 넣었어요.",
+      "link": "posts/iu-world-tour-2027/"
+    },
+    {
+      "date": "2026-12-09",
+      "en": "New: K-pop concert guides for Indonesia, the Philippines and India (BTS, BIGBANG, ENHYPEN, KATSEYE, TXT, Weverse Con Festival Delhi) with venues and where to stay, plus a Golden Disc Awards 2027 guide (date, Hanoi venue, lineup).",
+      "ko": "새 글: 인도네시아·필리핀·인도 K-pop 콘서트 정리(BTS, 빅뱅, 엔하이픈, 캣츠아이, TXT, 위버스콘 페스티벌 델리)와 공연장별 숙소, 그리고 2027 골든디스크어워즈 총정리(날짜, 하노이, 라인업).",
+      "link": "posts/kpop-concerts-indonesia-2027/"
+    },
     {
       "date": "2026-12-09",
       "en": "Updated: 9 Korean phrase lessons (I miss you, yes and no, goodbye, good night, happy birthday, Happy New Year and more) now have pronunciation tips, real situations and FAQs; plus fresh 2026 facts for aespa, RIIZE, An Yu-jin, Nayeon and Yeonjun, and a fuller Jeju car rental guide.",

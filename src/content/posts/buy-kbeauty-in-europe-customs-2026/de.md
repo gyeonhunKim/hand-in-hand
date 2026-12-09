@@ -1,6 +1,6 @@
 ---
 title: "K-Beauty in Europa kaufen 2026: Olive Young Global, EU-Zoll & wie du Überraschungen vermeidest"
-description: "Du bestellst koreanische Hautpflege nach Europa? Seit Juli 2026 erhebt die EU auch auf kleine Pakete Zoll. Was sich geändert hat, wie Olive Young Global ihn an der Kasse berechnet, Frankreichs zusätzliche Paketsteuer und Tipps von einem Koreaner in Europa. Keine Werbung."
+description: "Du bestellst koreanische Hautpflege nach Europa? Seit Juli 2026 erhebt die EU auch auf kleine Pakete Zoll. Was sich geändert hat, wie Olive Young Global ihn an der Kasse berechnet, Frankreichs zusätzliche Paketsteuer und Tipps von einem Koreaner in Europa. Nicht gesponsert."
 category: beauty
 sticker: beauty/shopping-bag
 pubDate: 2026-12-14T05:00:00Z
@@ -12,7 +12,7 @@ sources:
   - { title: "Olive Young Global: FedEx for selected European countries", url: "https://help.global.oliveyoung.com/hc/en-us/articles/17179167523983--Notice-New-Shipping-Carrier-FedEX-for-Selected-European-Countries" }
 ---
 
-> **Keine Werbung.** Wir verdienen an keinem Shop etwas. Die folgenden Regeln und Gebühren stammen von den Hilfeseiten von Olive Young Global, Stand Ende 2026. Schau immer auf die Gesamtsumme an der Kasse.
+> **Nicht gesponsert.** Kein Shop hat uns für diesen Beitrag bezahlt. Der einzige Affiliate-Link ist die Olive-Young-Global-Box am Ende (als Werbung markiert). Die folgenden Regeln und Gebühren stammen von den Hilfeseiten von Olive Young Global, Stand Ende 2026. Schau immer auf die Gesamtsumme an der Kasse.
 
 K-Beauty direkt aus Korea zu bestellen ist 2026 etwas teurer geworden. Hier siehst du, was sich geändert hat und wie du an deiner Haustür keine böse Überraschung erlebst. 🛍️
 

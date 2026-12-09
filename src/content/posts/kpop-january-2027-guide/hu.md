@@ -72,7 +72,7 @@ Próbáld ki a [10 kérdéses koreai kvízt](/quiz/#challenge): szleng, drámás
 
 ## Szavazz a januári kedvencedre
 
-A rajongói szavazás **havi szezonokban** zajlik, csapatok és egyéni sztárok között. 👉 [Szavazz január sztárjára](/vote/)
+👑 Ki a kedvenc idolod? Játszd a [K-pop bias-világbajnokságot](/kpop-bias-game/): kettőből válassz egyet, amíg egy marad.
 
 ## Szöulban jársz ebben a hónapban?
 

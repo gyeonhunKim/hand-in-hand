@@ -1,5 +1,5 @@
 ---
-title: "Dispositivos LDM, el gadget de skincare en casa más de moda en Corea (no es publicidad): cómo funcionan, qué dice la evidencia, modelos y qué revisar"
+title: "Dispositivos LDM, el gadget de skincare en casa más de moda en Corea (sin patrocinio): cómo funcionan, qué dice la evidencia, modelos y qué revisar"
 description: "¿El \"LDM water-drop lifting\" de las clínicas de piel coreanas, en casa? Un coreano explica qué son los dispositivos LDM, por qué se agotan, qué dice realmente la evidencia, los modelos principales con sus precios y qué revisar antes de comprar."
 category: beauty
 sticker: beauty/serum
@@ -20,7 +20,7 @@ sources:
   - { title: "Doctor Now (Korean): what LDM water-drop lifting is", url: "https://doctornow.co.kr/content/magazine/38cd9f29bab14234a121c85f6c067ad9" }
 ---
 
-> **No es publicidad.** Ninguna marca me ha pagado ni me ha enviado nada, y aquí no hay enlaces de afiliado. Es un resumen de noticias e información pública, no un consejo médico. Si tienes alguna afección de la piel o te hiciste un tratamiento hace poco, consulta primero con un dermatólogo.
+> **Sin patrocinio.** Ninguna marca me ha pagado ni me ha enviado nada. El único enlace de afiliado es el recuadro de Olive Young Global al final (marcado como Anuncio). Es un resumen de noticias e información pública, no un consejo médico. Si tienes alguna afección de la piel o te hiciste un tratamiento hace poco, consulta primero con un dermatólogo.
 
 Pasa cinco minutos en comunidades de belleza coreanas, canales de teletienda o YouTube y escucharás una y otra vez una palabra: **LDM**. La idea es simple: el "LDM water-drop lifting" que se hace en las clínicas de piel de Corea, pero **en casa**. 💆‍♀️
 

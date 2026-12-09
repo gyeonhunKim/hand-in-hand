@@ -55,6 +55,6 @@ sources:
 
 ## Bist du ein MIDZY? Stimm für sie ab 🗳️
 
-Eine Stimme pro Gruppe und Tag: [für ITZY abstimmen](/vote/#itzy).
+👑 Wer ist dein ITZY-Bias? Finde es in unserer [ITZY-Bias-WM](/kpop-bias-game/?g=itzy) heraus: Wähle immer 1 von 2, bis ein Mitglied übrig bleibt.
 
 Mehr: [LE SSERAFIM erklärt](/de/posts/who-are-le-sserafim/) · [IVE erklärt](/de/posts/who-are-ive/) · [ILLITs Wonhee](/de/posts/who-is-illit-wonhee/)

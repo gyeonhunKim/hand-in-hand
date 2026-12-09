@@ -1,5 +1,5 @@
 ---
-title: "LDM Device Guide (2026): What LDM Is, Does It Work, THOME The Glow vs Quadcera, and How to Use It (Not an Ad)"
+title: "LDM Device Guide (2026): What LDM Is, Does It Work, THOME The Glow vs Quadcera, and How to Use It (Not Sponsored)"
 description: "Korea's skin clinic 'LDM water-drop lifting', at home? A Korean explains what an LDM device is, LDM vs HIFU and RF, what the evidence really says, THOME The Glow vs Quadcera prices, how a typical routine works, and what to check before you buy."
 category: beauty
 sticker: beauty/serum
@@ -21,7 +21,7 @@ sources:
   - { title: "Doctor Now (Korean): what LDM water-drop lifting is", url: "https://doctornow.co.kr/content/magazine/38cd9f29bab14234a121c85f6c067ad9" }
 ---
 
-> **Not an ad.** No brand paid me or sent me anything, and there are no affiliate links here. This is a summary of news reports and public information, not medical advice. If you have a skin condition or recently had a treatment, see a dermatologist first.
+> **Not sponsored.** No brand paid me or sent me anything. The only affiliate link is the Olive Young Global box at the end (marked Ad). This is a summary of news reports and public information, not medical advice. If you have a skin condition or recently had a treatment, see a dermatologist first.
 
 Spend five minutes on Korean beauty communities, home shopping channels or YouTube right now and you'll hear one word again and again: **LDM**. The idea is simple: the "LDM water-drop lifting" people get at Korean skin clinics, but **at home**. 💆‍♀️
 

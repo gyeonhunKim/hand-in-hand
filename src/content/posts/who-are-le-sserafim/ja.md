@@ -55,6 +55,6 @@ sources:
 
 ## あなたもFEARNOT？投票しよう 🗳️
 
-1日1グループ1票: [LE SSERAFIMに投票](/vote/#le-sserafim)
+👑 LE SSERAFIMの推しは誰？[LE SSERAFIM推しワールドカップ](/kpop-bias-game/?g=le-sserafim)で2人から1人ずつ選んで決めよう。
 
 ほかにも: [IVEってどんなグループ？](/ja/posts/who-are-ive/) · [ITZYってどんなグループ？](/ja/posts/who-are-itzy/) · [aespaのニンニン](/ja/posts/who-is-aespa-ningning/)

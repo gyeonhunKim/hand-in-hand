@@ -95,4 +95,4 @@ Hänge **‑(으)ㄴ 거** an ein Verb: **합격한 거 축하해!** (*hap-gyeo-
 
 ## Weiterlesen
 
-- [Die 5 besten koreanischen Komplimente](/de/posts/top5-korean-compliments/) · [So sagst du Danke](/de/posts/how-to-say-thank-you-in-korean/)
+- [Die 5 besten koreanischen Komplimente](/de/posts/how-to-say-pretty-in-korean/) · [So sagst du Danke](/de/posts/how-to-say-thank-you-in-korean/)

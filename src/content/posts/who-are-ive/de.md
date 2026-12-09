@@ -56,6 +56,6 @@ sources:
 
 ## Bist du ein DIVE? Stimm für sie ab 🗳️
 
-Wir veranstalten eine Fan-Abstimmung für die beste Girlgroup. Eine Stimme pro Gruppe und Tag: [stimm für IVE ab](/vote/#ive).
+👑 Wer ist dein IVE-Bias? Finde es in unserer [IVE-Bias-WM](/kpop-bias-game/?g=ive) heraus: Wähle immer 1 von 2, bis ein Mitglied übrig bleibt.
 
 Mehr: [Stray Kids erklärt](/de/posts/who-are-stray-kids/) · [aespas Ningning](/de/posts/who-is-aespa-ningning/) · [ILLITs Wonhee](/de/posts/who-is-illit-wonhee/)

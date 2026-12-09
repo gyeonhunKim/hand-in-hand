@@ -20,7 +20,7 @@ sources:
   - { title: "Trade Magazin (HU): Rossmann's K-beauty event at the Korean Cultural Centre, Budapest", url: "https://trademagazin.hu/en/a-koreai-szepsegfilozofia-nyomaban-a-rossmann" }
   - { title: "Daily News Hungary: K-beauty pop-up culture in Budapest", url: "https://dailynewshungary.com/k-beauty-pop-up-culture-budapest" }
 ---
-> **Nem reklám.** Semmit sem keresünk ezeken a boltokon. A kínálat folyamatosan változik és országonként más, ezért nézd meg a helyi boltban vagy a weboldalon.
+> **Nem szponzorált.** Semmit sem keresünk ezeken a boltokon. Az egyetlen partnerlink a cikk végi Olive Young Global doboz (Hirdetés jelöléssel). A kínálat folyamatosan változik és országonként más, ezért nézd meg a helyi boltban vagy a weboldalon.
 
 Jó hír, ha Európában élsz: már nem kell minden koreai tonikot Szöulból rendelned. 2025–2026-ban a **dm, a Rossmann, a Douglas, a Boots és a Sephora** is több helyet adott a koreai bőrápolásnak. Íme, hol érdemes keresni, egy Budapesten élő koreaitól, és hogy mit vennék továbbra is Koreában. 💄
 

@@ -1,6 +1,8 @@
 ---
 title: "Who Are KATSEYE? Members, Birthdays, “Gabriela” and Their First Seoul Concert (2026 Guide)"
 description: "KATSEYE explained: the HYBE x Geffen global girl group from Dream Academy, members and birthdays, two 2026 Grammy nominations, the EP Wild, the WILDWORLD TOUR and their first-ever Korea show at KSPO DOME on 4 February 2027."
+seoTitle: "KATSEYE Members, Birthdays & Seoul Concert 2027"
+seoDescription: "KATSEYE (캣츠아이), HYBE x Geffen's global girl group: members and birthdays, 'Gabriela', two 2026 Grammy nominations and the first Seoul show on 4 Feb 2027."
 category: idols
 sticker: cat/party
 image: /photos/cc-grp-katseye.webp
@@ -67,6 +69,8 @@ A girl group trained the K-pop way, but singing mostly in English, with members 
 4. **“Debut”** (2024): where it all began.
 5. Anything from **Wild** (2026), their newest EP.
 
+<div class="poll" data-q="Which KATSEYE song got you hooked?" data-a="Touch" data-b="Gnarly" data-c="Gabriela" data-d="Debut"></div>
+
 ## KATSEYE in Seoul: 4 February 2027
 
 The WILDWORLD TOUR's Asia leg includes **KATSEYE's first-ever concert in Korea**:
@@ -96,3 +100,5 @@ Fans argue about this a lot. The answer we'd give: KATSEYE is a **global pop gro
 **When is KATSEYE's Seoul concert?** 4 February 2027 at KSPO DOME, their first-ever concert in Korea.
 
 More: [Who are ILLIT?](/posts/who-are-illit/) · [Who are LE SSERAFIM?](/posts/who-are-le-sserafim/) · [Who are ITZY?](/posts/who-are-itzy/)
+
+🎫 **See KATSEYE live:** dates, venues and where to stay in our concert guides: [India 2027](/posts/kpop-concerts-india-2027/) · [Philippines 2027](/posts/kpop-concerts-philippines-2027/)
