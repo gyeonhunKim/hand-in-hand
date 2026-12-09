@@ -3,6 +3,12 @@
  "items": [
     {
       "date": "2026-12-09",
+      "en": "New tool: Ladder game (Korean sadari-tagi). Type 2 to 8 names and let the ladder pick who pays for coffee or lunch, right on your phone.",
+      "ko": "새 도구: 사다리타기. 2–8명 이름을 넣으면 커피 내기, 점심 내기 당첨자를 휴대폰에서 바로 뽑아요.",
+      "link": "ladder-game/"
+    },
+    {
+      "date": "2026-12-09",
       "en": "New profile: SHINee's leader Onew, ahead of his 14 December birthday: TOUGH LOVE, his Asia shows and the January 2027 Tokyo concert.",
       "ko": "새 프로필: 샤이니 리더 온유. 12월 14일 생일을 앞두고 TOUGH LOVE, 아시아 공연, 2027년 1월 도쿄 콘서트까지.",
       "link": "posts/who-is-shinee-onew/"
