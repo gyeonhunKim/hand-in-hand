@@ -56,6 +56,6 @@ Kalózjelmezek, hatalmas koreográfiák és filmszerű színpadok: ez az **ATEEZ
 
 ## ATINY vagy? Szavazz rájuk 🗳️
 
-Csapatonként naponta egy szavazat: [szavazz az ATEEZ-re](/vote/#ateez).
+👑 Ki a kedvenced a ATEEZ tagjai közül? Derítsd ki a [ATEEZ bias-világbajnokságon](/kpop-bias-game/?g=ateez): kettőből válassz egyet, amíg egy tag marad.
 
 További cikkek: [Kik a TXT?](/hu/posts/who-are-txt/) · [Kik a Stray Kids?](/hu/posts/who-are-stray-kids/) · [K-pop koreográfiás szavak](/hu/posts/kpop-choreography-words/)

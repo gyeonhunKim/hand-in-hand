@@ -25,7 +25,7 @@ He runs, he swims, he does triathlons on TV, and he still has energy left to hos
 | **Real name** | Choi Min-ho (최민호) |
 | **Born** | 9 December 1991 |
 | **Age** | 34, turning 35 on 9 December 2026 |
-| **Group** | SHINee (Onew, Key, Minho, Taemin) |
+| **Group** | SHINee ([Onew](/posts/who-is-shinee-onew/), Key, Minho, Taemin) |
 | **Debut** | 25 May 2008, with "Replay" |
 | **Also** | Actor and solo singer |
 

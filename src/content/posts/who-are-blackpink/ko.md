@@ -48,6 +48,8 @@ sources:
 
 <div class="yt" data-id="CgCVZdcKcqY" data-artist="BLACKPINK" data-song="JUMP (official MV)" data-hue="330"></div>
 
+<div class="poll" data-q="제일 좋아하는 블랙핑크 활동곡은?" data-a="DDU-DU DDU-DU" data-b="Kill This Love" data-c="How You Like That" data-d="JUMP"></div>
+
 ## 솔로 넷, 그룹 하나
 
 2023년 말 YG는 네 멤버 모두 **그룹 활동** 재계약을 했다고 발표했어요. 솔로 활동은 멤버마다 각자의 레이블에서 해요. 그래서 네 명의 솔로 색깔이 모두 다르고, 다시 모이면 **완전체**가 되는 거예요.

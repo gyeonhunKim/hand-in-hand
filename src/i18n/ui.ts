@@ -186,7 +186,7 @@ export const ui: Record<Lang, any> = { ...baseUi, ...Object.fromEntries(EXTRA_LA
 export function existsInExtra(path: string) {
   const p = path.replace(/^\//, '');
   return p === '' || /^posts\/[^/]+\/?$/.test(p) || /^topics\/(travel|kpop|beauty|idols|music)\/?$/.test(p)
-    || ['korea-shopping/', 'top5/', 'concerts/', 'kpop-korea-now/', 'updates/', 'local/', 'hot/', 'idol-trips/', 'learn/', 'from-europe/', 'me/', 'vote/', 'correct/'].includes(p);
+    || ['korea-shopping/', 'top5/', 'concerts/', 'kpop-korea-now/', 'updates/', 'local/', 'hot/', 'idol-trips/', 'learn/', 'from-europe/', 'me/', 'correct/'].includes(p);
 }
 // Free downloads have their own per-language pages.
 const FREE_PAGES = ['es', 'id', 'hu', 'de'];

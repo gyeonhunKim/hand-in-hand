@@ -140,7 +140,7 @@ Pick a hotel near the venue: [Seoul K-pop concert venues & where to stay](/posts
 
 ## Are you a STAY? Vote for them 🗳️
 
-We run a fan vote for the best boy group. One vote per group per day: [vote for Stray Kids](/vote/#stray-kids).
+👑 Who is your Stray Kids bias? Find out in our [Stray Kids bias world cup](/kpop-bias-game/?g=stray-kids): pick 1 of 2 until one member is left.
 
 More: [Felix](/posts/who-is-stray-kids-felix/) · [Hyunjin](/posts/who-is-stray-kids-hyunjin/) · [Han](/posts/who-is-stray-kids-han/) · [K-pop generations explained](/posts/kpop-generations-explained/)
 

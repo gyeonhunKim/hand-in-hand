@@ -72,7 +72,7 @@ Probier das [Koreanisch-Quiz mit 10 Fragen](/quiz/#challenge) aus: Slang, Drama-
 
 ## Stimm für deinen Favoriten im Januar ab
 
-Das Fan-Voting läuft als **Monatssaison**, mit Gruppen und einzelnen Stars. 👉 [Stimm für den Star des Januars ab](/vote/)
+👑 Wer ist dein Bias? Spiel unsere [K-Pop-Bias-WM](/kpop-bias-game/): Wähle immer 1 von 2 Idols, bis eins übrig bleibt.
 
 ## Diesen Monat in Seoul?
 

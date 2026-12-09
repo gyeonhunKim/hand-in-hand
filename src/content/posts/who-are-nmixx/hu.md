@@ -59,6 +59,6 @@ Az eredeti tag, Jinni 2022 decemberében kilépett a csapatból, ahogy a JYP akk
 
 ## NSWER vagy? Szavazz rájuk 🗳️
 
-Csapatonként naponta egy szavazat: [szavazz az NMIXX-re](/vote/#nmixx).
+👑 Ki a kedvenc idolod? Játszd a [K-pop bias-világbajnokságot](/kpop-bias-game/?g=mix-girl): kettőből válassz egyet, amíg egy marad.
 
 További cikkek: [az ITZY bemutatása](/hu/posts/who-are-itzy/) · [az IVE bemutatása](/hu/posts/who-are-ive/) · [K-pop rajongói nevek listája](/hu/posts/kpop-fandom-names-list/) · [K-pop koncertek Európában 2027](/hu/posts/kpop-concerts-europe-2027/)

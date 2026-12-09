@@ -72,7 +72,7 @@ Try the [10-question Korean quiz](/quiz/#challenge): slang, drama lines and trav
 
 ## Vote for your January favourite
 
-The fan vote runs as a **monthly season**, with groups and individual stars. 👉 [Vote for the star of January](/vote/)
+👑 Who is your bias? Play our [K-pop bias world cup](/kpop-bias-game/): pick 1 of 2 idols until one is left.
 
 ## In Seoul this month?
 

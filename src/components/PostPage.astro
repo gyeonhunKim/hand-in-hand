@@ -33,7 +33,7 @@ import { postSlug, postHasTranslation, getPosts, listPosts, postLangs } from '..
 import { postAreas } from '../lib/areas';
 interface Props { lang: Lang; post: any }
 const { lang, post } = Astro.props; const tx = mk(lang); const t = ui[lang]; const d = post.data;
-const L = { official: tx('OFFICIAL VIDEO', '공식 영상'), done: tx('done', '완료'), share: tx('Share my score', '내 결과 공유'), copied: tx('Copied 💖', '복사했어요 💖'), votes: tx('votes', '표'), pick: tx('Pick one to see the results 👀', '골라야 결과가 보여요 👀'), watch: tx('WATCH ON YOUTUBE', '유튜브에서 보기') };
+const L = { official: tx('OFFICIAL VIDEO', '공식 영상'), done: tx('done', '완료'), share: tx('Share my score', '내 결과 공유'), copied: tx('Copied 💖', '복사했어요 💖'), votes: tx('votes', '표'), pick: tx('One tap to vote and see what other fans picked 👀', '한 번 누르면 다른 팬들의 선택이 바로 보여요 👀'), first: tx('You are one of the first fans to vote 🌱 Share it so more fans join!', '첫 투표자 중 한 명이에요 🌱 공유해서 친구 의견도 들어 보세요!'), you: tx('your pick', '내 선택'), sharePoll: tx('Ask a friend', '친구에게 물어보기'), watch: tx('WATCH ON YOUTUBE', '유튜브에서 보기') };
 // Don't repeat the cover photo at the top when the article already shows it (with its credit) in the body.
 const showHero = d.image && !(post.body ?? '').includes(`src="${d.image}"`);
 // KOGL Type 1 hero photos need a credit; add it unless the post body already credits KTO.
@@ -202,6 +202,8 @@ const favGroup = [...(idolGroups as any)['boy-groups'], ...(idolGroups as any)['
     {affBox === 'travel' && <AffiliateBox lang={lang} group="travel" />}
     {affBox === 'learn' && <AffiliateBox lang={lang} group="learn" />}
     {affBox === 'shopping' && <AffiliateBox lang={lang} group="shopping" />}
+    {/* One-tap fan vote right after the article (participation, 12-09): no sign-in, rank shows at once. */}
+    {['idols', 'music'].includes(d.category) && <FanBox lang={lang} slug={slug} live={livePosts} />}
     <div class="actrow">
     <div class="postacts">
       <button type="button" class="savebtn" data-save data-u={href(lang, `posts/${slug}/`)} data-t={d.title} data-c={d.series === 'europe' ? 'europe' : d.category} data-on={d.category === 'travel' ? tx('🧳 In your trip cart', '🧳 여행 장바구니에 담김') : tx('❤️ Saved', '❤️ 저장됨')} data-off={d.category === 'travel' ? tx('🧳 Add to trip cart', '🧳 여행 장바구니에 담기') : tx('🤍 Save', '🤍 저장하기')} aria-pressed="false">{tx('🤍 Save', '🤍 저장하기')}</button>
@@ -232,7 +234,6 @@ const favGroup = [...(idolGroups as any)['boy-groups'], ...(idolGroups as any)['
     )}
     {filmKey && <a class="hubcta" href={`${href(lang, 'trip-planner/')}?d=${filmKey}`}>🗺️ <span><strong>{tx('Plan a trip around this drama', '이 드라마로 여행 일정 짜기')}</strong><small>{tx('Add more dramas and get a day-by-day route with taxi cards in Korean and stamps for every spot you visit', '다른 드라마도 추가하면 하루하루 코스와 한국어 택시 카드가 나와요')}</small></span> →</a>}
     {GUIDE_POSTS.includes(slug) && <a class="guidecta" href={href(lang, 'free/') + '#seoul-guide'}>📥 <span><strong>{tx('Free PDF: Seoul in 3 Days for K-Drama & K-Pop Fans', '무료 PDF: K-드라마·K-팝 서울 3일 코스')}</strong><small>{tx('Filming spots + agencies + concert venues · times · Korean taxi cards', '촬영지 + 소속사 + 공연장 · 시간표 · 한국어 택시 카드')}</small></span> →</a>}
-    {['idols', 'music'].includes(d.category) && <FanBox lang={lang} slug={slug} live={livePosts} />}
     {['learn', 'beauty'].includes(d.category) && (
       <p class="bridge">{tx('✈️ Thinking of visiting Korea?', '✈️ 한국 여행도 생각 중이라면')}{' '}
         <a href={href(lang, 'filming-locations/')}>{tx('K-drama filming locations', 'K-드라마 촬영지')}</a> ·
@@ -289,28 +290,53 @@ const favGroup = [...(idolGroups as any)['boy-groups'], ...(idolGroups as any)['
 
 
 <script is:inline define:vars={{ ko: lang === 'ko', slug, L }}>
-  // A-or-B polls: <div class="poll" data-q="question" data-a="option A" data-b="option B"></div>. Votes are shared between languages.
+  // One-click polls: <div class="poll" data-q="question" data-a="option A" data-b="option B" [data-c="…" data-d="…"]></div> (2–4 options).
+  // No sign-in: one tap shows everyone's results right away. Votes are shared between languages (one poll per post).
+  // Small totals are never padded with fake numbers: below 10 votes we show only the reader's pick and a "first fans" note (no 100% / 0% bars).
   document.querySelectorAll('.content .poll').forEach((el) => {
     const page = `/posts/${slug}/`, key = 'kchingu-poll-' + slug;
-    const render = (counts, mine) => {
-      const a = counts?.['vote-a'] || 0, b = counts?.['vote-b'] || 0, t = a + b, pa = t ? Math.round((100 * a) / t) : 50;
-      el.innerHTML = `<p class="pq"></p><div class="pbtns"><button data-k="vote-a" class="pa"></button><span class="vs">VS</span><button data-k="vote-b" class="pb"></button></div>` +
-        (mine ? `<div class="pbar"><span style="width:${pa}%"></span></div><p class="pres"><b>A ${pa}%</b> · <b>B ${100 - pa}%</b> · ${t} ${L.votes}</p>` : `<p class="pres">${L.pick}</p>`);
-      el.querySelector('.pq').textContent = el.dataset.q || '';
-      el.querySelector('.pa').textContent = 'A · ' + el.dataset.a; el.querySelector('.pb').textContent = 'B · ' + el.dataset.b;
-      el.querySelectorAll('button').forEach((btn) => {
-        if (mine) { btn.disabled = true; if (btn.dataset.k === mine) btn.classList.add('mine'); return; }
-        btn.onclick = async () => {
-          localStorage.setItem(key, btn.dataset.k); let c = counts;
-          try { const r = await fetch('/api/reactions', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ page, kind: btn.dataset.k }) }); if (r.ok) c = (await r.json()).reactions; } catch (e) {}
-          render(c, btn.dataset.k);
-        };
-      });
+    const opts = ['a', 'b', 'c', 'd'].filter((k) => el.dataset[k]).map((k) => ({ k: 'vote-' + k, label: el.dataset[k] }));
+    if (opts.length < 2) return;
+    const two = opts.length === 2; el.classList.toggle('multi', !two);
+    const share = async (b) => {
+      const url = location.href.split('?')[0].split('#')[0] + '#poll', text = (el.dataset.q || '') + ' ' + url;
+      try { if (navigator.share) return await navigator.share({ text }); } catch (e) { return; }
+      try { await navigator.clipboard.writeText(text); b.textContent = L.copied; } catch (e) {}
     };
-    const mine = localStorage.getItem(key); render({}, mine);
+    const render = (counts, mine) => {
+      const n = opts.map((o) => counts?.[o.k] || 0), t = n.reduce((x, y) => x + y, 0);
+      const pct = n.map((x) => (t ? Math.round((100 * x) / t) : 0));
+      el.id = 'poll'; el.innerHTML = '<p class="pq"></p><div class="pbtns"></div><p class="pres"></p>';
+      el.querySelector('.pq').textContent = el.dataset.q || '';
+      const box = el.querySelector('.pbtns');
+      opts.forEach((o, i) => {
+        if (two && i === 1) { const vs = document.createElement('span'); vs.className = 'vs'; vs.textContent = 'VS'; box.append(vs); }
+        const btn = document.createElement('button'); btn.type = 'button'; btn.className = 'p' + 'abcd'[i]; btn.dataset.k = o.k;
+        const lab = document.createElement('span'); lab.className = 'pl'; lab.textContent = o.label; btn.append(lab);
+        if (mine) {
+          btn.disabled = true; btn.classList.add('shown'); if (o.k === mine) btn.classList.add('mine');
+          if (t >= 10) { btn.style.setProperty('--p', pct[i] + '%'); const v = document.createElement('b'); v.className = 'pp'; v.textContent = pct[i] + '%'; btn.append(v); }
+          if (o.k === mine) { const y = document.createElement('small'); y.textContent = '✓ ' + L.you; lab.append(y); }
+        } else btn.onclick = async () => {
+          try { localStorage.setItem(key, o.k); } catch (e) {}
+          // Count our own vote at once, so the result never waits on the network (the server's numbers replace it).
+          let c = { ...(counts || {}), [o.k]: (counts?.[o.k] || 0) + 1 }; render(c, o.k);
+          try { const r = await fetch('/api/reactions', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ page, kind: o.k }) }); if (r.ok) c = (await r.json()).reactions; } catch (e) {}
+          render(c, o.k);
+        };
+        box.append(btn);
+      });
+      const res = el.querySelector('.pres');
+      if (!mine) { res.textContent = L.pick; return; }
+      res.textContent = t >= 10 ? `${t.toLocaleString()} ${L.votes} · ` : `${L.first} `;
+      const sb = document.createElement('button'); sb.type = 'button'; sb.className = 'pshare'; sb.textContent = '📣 ' + L.sharePoll; sb.onclick = () => share(sb); res.append(sb);
+    };
+    let mine = null; try { mine = localStorage.getItem(key); } catch (e) {}
+    if (mine && !opts.some((o) => o.k === mine)) mine = null;
+    render({}, mine);
     const pre = new URLSearchParams(location.search).get('vote');
-    if (!mine && (pre === 'a' || pre === 'b')) { el.scrollIntoView({ block: 'center' }); setTimeout(() => el.querySelector(pre === 'a' ? '.pa' : '.pb')?.click(), 400); }
-    fetch('/api/engagement?page=' + encodeURIComponent(page)).then((r) => r.ok ? r.json() : null).then((d) => d && render(d.reactions, localStorage.getItem(key))).catch(() => {});
+    if (!mine && pre && opts.some((o) => o.k === 'vote-' + pre)) { el.scrollIntoView({ block: 'center' }); setTimeout(() => el.querySelector(`[data-k="vote-${pre}"]`)?.click(), 400); }
+    fetch('/api/engagement?page=' + encodeURIComponent(page)).then((r) => r.ok ? r.json() : null).then((d) => { if (d) { let m = null; try { m = localStorage.getItem(key); } catch (e) {} render(d.reactions, opts.some((o) => o.k === m) ? m : null); } }).catch(() => {});
   });
 </script>
 
@@ -354,18 +380,24 @@ const favGroup = [...(idolGroups as any)['boy-groups'], ...(idolGroups as any)['
   .bodygrid { display:block; }
   .bodygrid > .side { display:none; }
   @media (min-width: 1100px) { .bodygrid { display:grid; grid-template-columns: minmax(0, 720px) 270px; gap: 36px; align-items: start; } .bodygrid > .side { display:block; position: sticky; top: 90px; } }
-  .content :global(.poll) { background:#fff; border:2px solid var(--line); border-radius:18px; padding:16px; margin:20px 0; }
+  .content :global(.poll) { background:#fff; border:2px solid var(--line); border-radius:18px; padding:16px; margin:20px 0; scroll-margin-top:80px; }
   .content :global(.poll .pq) { font-weight:800; font-size:1.1rem; margin:0 0 12px; text-align:center; }
-  .content :global(.poll .pbtns) { display:grid; grid-template-columns:1fr auto 1fr; gap:10px; align-items:center; }
-  .content :global(.poll button) { border:2px solid var(--line); background:var(--bg); border-radius:14px; padding:14px 10px; font:inherit; font-weight:800; cursor:pointer; min-height:64px; }
-  .content :global(.poll button.pa:hover), .content :global(.poll button.pa.mine) { border-color:#e0344f; background:#fff0f3; }
-  .content :global(.poll button.pb:hover), .content :global(.poll button.pb.mine) { border-color:#257de0; background:#eef5ff; }
-  .content :global(.poll button:disabled) { cursor:default; color:var(--text); }
-  .content :global(.poll button:disabled:not(.mine)) { opacity:.5; }
-  .content :global(.poll .vs) { font-weight:900; color:var(--muted); }
-  .content :global(.poll .pbar) { height:10px; border-radius:5px; background:#257de0; overflow:hidden; margin:14px 0 6px; }
-  .content :global(.poll .pbar span) { display:block; height:100%; background:#e0344f; }
-  .content :global(.poll .pres) { text-align:center; color:var(--muted); font-size:.9rem; margin:8px 0 0; }
+  .content :global(.poll .pbtns) { display:grid; grid-template-columns:1fr auto 1fr; gap:10px; align-items:stretch; }
+  .content :global(.poll.multi .pbtns) { grid-template-columns:1fr 1fr; }
+  .content :global(.poll .vs) { font-weight:900; color:var(--muted); align-self:center; }
+  .content :global(.poll button[data-k]) { position:relative; overflow:hidden; border:2px solid var(--line); background:var(--bg); border-radius:14px; padding:12px 10px; font:inherit; font-weight:800; cursor:pointer; min-height:60px; color:var(--text); display:flex; flex-direction:column; align-items:center; justify-content:center; gap:2px; transition:border-color .15s, transform .1s; }
+  .content :global(.poll button[data-k]:not(:disabled):hover) { border-color:var(--accent); }
+  .content :global(.poll button[data-k]:not(:disabled):active) { transform:scale(.97); }
+  .content :global(.poll button.shown) { cursor:default; background:#fff; }
+  .content :global(.poll button.shown::before) { content:''; position:absolute; inset:0 auto 0 0; width:var(--p, 0%); background:#eef2f7; transition:width .5s ease; z-index:0; }
+  .content :global(.poll button.shown.mine) { border-color:var(--accent); }
+  .content :global(.poll button.shown.mine::before) { background:var(--accent-soft); }
+  .content :global(.poll button > *) { position:relative; z-index:1; }
+  .content :global(.poll .pl small) { display:block; font-size:.72rem; color:var(--accent); font-weight:800; }
+  .content :global(.poll .pp) { font-size:1.25rem; color:var(--accent); }
+  .content :global(.poll .pres) { text-align:center; color:var(--muted); font-size:.9rem; margin:10px 0 0; }
+  .content :global(.poll .pshare) { border:0; background:none; color:var(--accent); font:inherit; font-weight:800; cursor:pointer; padding:2px 4px; }
+  @media (max-width: 420px) { .content :global(.poll.multi .pbtns) { grid-template-columns:1fr; } }
   .content :global(.checkbar) { position:sticky; top:96px; z-index:2; display:flex; gap:10px; align-items:center; flex-wrap:wrap; background:#fff; border:1px solid var(--line); border-radius:12px; padding:8px 12px; margin:12px 0; font-size:.9rem; }
   .content :global(.checkbar .cb) { flex:1; min-width:80px; height:8px; background:var(--line); border-radius:4px; overflow:hidden; }
   .content :global(.checkbar .cb span) { display:block; height:100%; background:var(--accent); }
@@ -402,11 +434,6 @@ const favGroup = [...(idolGroups as any)['boy-groups'], ...(idolGroups as any)['
   .corner :global(.word) { padding:10px 12px; box-shadow:none; }
   .corner :global(.word .ko) { font-size:1.2rem; }
   .corner :global(.word .mean) { margin:2px 0 4px; font-size:.92rem; }
-  /* Fan vote on posts: one slim line, not a big banner. */
-  .post :global(.fanbox .vote) { padding:8px 12px; border-radius:14px; box-shadow:none; }
-  .post :global(.fanbox .vote img) { width:56px; height:40px; }
-  .post :global(.fanbox .vote small) { display:none; }
-  .post :global(.fanbox .vote strong) { font-size:.95rem; }
   .words, .grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap:14px; }
   .trfix { margin: 22px 0 0; padding: 10px 14px; border-radius: 12px; background: var(--bg2, #f3f0ec); font-size: .88rem; color: var(--muted); }
   .sources { font-size:.85rem; color: var(--muted); margin-top: 28px; }

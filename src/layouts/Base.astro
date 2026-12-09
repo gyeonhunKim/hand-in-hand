@@ -59,7 +59,9 @@ const ME_T = {
         full: 'Mein Profil ansehen', logout: 'Abmelden', admin: 'Admin', label: 'Mein KChingu' },
 }[(lang === 'ko' || lang === 'ja' || lang === 'id' || lang === 'hu' || lang === 'de' || lang === 'es' ? lang : 'en') as 'en'];
 // The four main sections (same as the homepage doors).
-const nav: { key: string; to: string; en?: string; ko?: string; ja?: string; id?: string; hu?: string; de?: string; es?: string }[] = [
+const nav: { key: string; to: string; emoji?: string; en?: string; ko?: string; ja?: string; id?: string; hu?: string; de?: string; es?: string }[] = [
+  // Owner 12-09: the bias world cup is the site's main hook, so it leads the menu.
+  { key: 'bias', to: 'kpop-bias-game/', emoji: '👑', en: 'Bias World Cup', ko: '최애 월드컵', ja: '推しワールドカップ', id: 'Bias World Cup', hu: 'Bias-vb', de: 'Bias-WM', es: 'Mundial de bias', zh: '本命世界盃' },
   { key: 'travel', to: 'topics/travel/' },
   { key: 'shopping', to: 'korea-shopping/', en: 'Shopping', ko: '한국 쇼핑', ja: 'ショッピング', id: 'Belanja', hu: 'Vásárlás', de: 'Shopping', es: 'Compras', zh: '韓國購物' },
   { key: 'kpop', to: 'topics/kpop/', en: 'K-Culture', ko: 'K-컬처', ja: 'Kカルチャー', id: 'K-Culture', hu: 'K-kultúra', de: 'K-Kultur', es: 'K-Cultura', zh: 'K文化' },
@@ -136,15 +138,9 @@ const nav: { key: string; to: string; en?: string; ko?: string; ja?: string; id?
       })();
     </script>
   )}
-  {import.meta.env.PROD && !noindex && <Fragment set:html={`<script nowprocket data-noptimize="1" data-cfasync="false" data-wpfc-render="false" seraph-accel-crit="1" data-no-defer="1" data-cmp-ab="2">
-  (function () {
-      var script = document.createElement("script");
-      script.async = 1;
-      script.setAttribute("data-cmp-ab","2");
-      script.src = 'https://emrld.ltd/NjA5NzQx.js?t=609741';
-      document.head.appendChild(script);
-  })();
-</script>`} />}
+  {/* Travelpayouts Drive (emrld.ltd) removed 2026-12-09: Chrome's Abusive Experience Report failed kchingu.net for
+      "unexpected click areas". Drive's "Targeted offers" opens a travel offer in a background tab when a reader clicks
+      anywhere on the page. Re-add only with Targeted offers (and Smart previews) switched off in the Drive settings. */}
 </head>
 <body class={festive ? 'xmas' : undefined}>
   <header class="site-header">
@@ -187,7 +183,7 @@ const nav: { key: string; to: string; en?: string; ko?: string; ja?: string; id?
       {nav.map((n) => {
         const to = href(navLang, n.to);
         return (
-          <a href={to} class:list={['topic', { active: path.startsWith(to) }]}><img class="sti" src={`/stickers/v2/${NAV_ICON[n.key]}.webp`} alt="" width="20" height="20" />{((n as any)[lang] ?? (lang === 'en' ? undefined : n.en)) ?? (t.topics as any)[n.key]}</a>
+          <a href={to} class:list={['topic', { active: path.startsWith(to), hot: !!n.emoji }]}>{n.emoji ? <span class="sti" aria-hidden="true">{n.emoji}</span> : <img class="sti" src={`/stickers/v2/${NAV_ICON[n.key]}.webp`} alt="" width="20" height="20" />}{((n as any)[lang] ?? (lang === 'en' ? undefined : n.en)) ?? (t.topics as any)[n.key]}</a>
         );
       })}
     </nav>
@@ -253,7 +249,7 @@ const nav: { key: string; to: string; en?: string; ko?: string; ja?: string; id?
   <footer class="site-footer">
     <div class="wrap">
       <p>{t.footer}</p>
-      <p class="fmore"><a href={href(navLang, 'seoul/')}>{tx('Seoul', '서울')}</a> · <a href={href(navLang, 'busan/')}>{tx('Busan', '부산')}</a> · <a href={href(navLang, 'jeju/')}>{tx('Jeju', '제주')}</a> · <a href={href(navLang, 'trip-planner/')}>{tx('Trip planner', '여행 플래너')}</a> · <a href={href(navLang, 'from-europe/')}>{tx('From Europe', '유럽에서 한국 가기')}</a> · <a href={href(navLang, 'topics/kpop/')}>{t.topics.kpop}</a> · <a href={href(navLang, 'topics/beauty/')}>{t.topics.beauty}</a> · <a href={href(navLang, 'learn/')}>{t.topics.learn}</a> · <a href={href(navLang, 'korean-name/')}>{tx('Your name in Korean', '이름 한글 변환')}</a> · <a href={href(navLang, 'top5/')}>Top 5</a> · <a href={href(navLang, 'quiz/')}>{t.topics.quiz}</a> · <a href={href(navLang, 'free/')}>{t.topics.free}</a> · <a href={href(navLang, 'news/')}>{t.topics.news}</a> · <a href={href(navLang, 'concerts/')}>{tx('K-pop concerts', 'K-pop 콘서트')}</a> · <a href={href(navLang, 'kpop-korea-now/')}>{tx('K-pop in Korea now', '지금 한국 K-pop')}</a> · <a href={href(navLang, 'kpop-charts/')}>{tx('K-pop charts', 'K-pop 차트')}</a> · <a href={href(navLang, 'shop/')}>{tx('Shop', '숍')}</a></p>
+      <p class="fmore"><a href={href(navLang, 'seoul/')}>{tx('Seoul', '서울')}</a> · <a href={href(navLang, 'busan/')}>{tx('Busan', '부산')}</a> · <a href={href(navLang, 'jeju/')}>{tx('Jeju', '제주')}</a> · <a href={href(navLang, 'trip-planner/')}>{tx('Trip planner', '여행 플래너')}</a> · <a href={href(navLang, 'from-europe/')}>{tx('From Europe', '유럽에서 한국 가기')}</a> · <a href={href(navLang, 'topics/kpop/')}>{t.topics.kpop}</a> · <a href={href(navLang, 'topics/beauty/')}>{t.topics.beauty}</a> · <a href={href(navLang, 'learn/')}>{t.topics.learn}</a> · <a href={href(navLang, 'korean-name/')}>{tx('Your name in Korean', '이름 한글 변환')}</a> · <a href={href(navLang, 'ladder-game/')}>{tx('Ladder game', '사다리타기')}</a> · <a href={href(navLang, 'roulette/')}>{tx('Roulette', '룰렛')}</a> · <a href={href(navLang, 'draw-lots/')}>{tx('Draw lots', '제비뽑기')}</a> · <a href={href(navLang, 'kpop-bias-game/')}>{tx('K-pop bias world cup', 'K팝 최애 월드컵')}</a> · <a href={href(navLang, 'top5/')}>Top 5</a> · <a href={href(navLang, 'quiz/')}>{t.topics.quiz}</a> · <a href={href(navLang, 'free/')}>{t.topics.free}</a> · <a href={href(navLang, 'news/')}>{t.topics.news}</a> · <a href={href(navLang, 'concerts/')}>{tx('K-pop concerts', 'K-pop 콘서트')}</a> · <a href={href(navLang, 'kpop-korea-now/')}>{tx('K-pop in Korea now', '지금 한국 K-pop')}</a> · <a href={href(navLang, 'kpop-charts/')}>{tx('K-pop charts', 'K-pop 차트')}</a> · <a href={href(navLang, 'shop/')}>{tx('Shop', '숍')}</a></p>
       {lastUpd && <p class="fupd"><a href={href(navLang, 'updates/')}><b>🆕 {tx("What's new", '업데이트')}</b> · <time datetime={lastUpd.date}>{lastUpd.date.slice(5).replace('-', '/')}</time> · <span>{lastUpdText}</span> <u>{tx('All updates', '전체 보기')} →</u></a></p>}
       <p><a href={href(navLang, 'about/')}>{t.about}</a> · <a href={href(navLang, 'correct/')}>✍️ {t.topics.correct}</a> · <a href={href(navLang, 'privacy/')}>{tx('Privacy', '개인정보처리방침')}</a> · © {new Date().getFullYear()} {SITE_NAME}</p>
     </div>
@@ -483,6 +479,7 @@ const nav: { key: string; to: string; en?: string; ko?: string; ja?: string; id?
   /* sticker icons (public/stickers/v2) next to headings and menu items */
   .sti { display:inline-block; width:1.35em; height:1.35em; object-fit:contain; vertical-align:-0.3em; margin-right:.35em; }
   .topic .sti { width:1.15em; height:1.15em; margin-right:.25em; vertical-align:-0.22em; }
+  .topic.hot { color:var(--accent); } .topic.hot .sti { display:inline-block; width:auto; height:auto; vertical-align:baseline; }
   .illus { display:block; width:100%; max-width:380px; height:auto; border-radius:16px; margin:16px 0 4px; box-shadow: var(--shadow); }
   .illus.wide { max-width:560px; }
   /* Music cards in posts: <div class="yt" data-id="VIDEO_ID" data-artist=".." data-song=".." data-hue="330"></div> (click-to-play, privacy-friendly)

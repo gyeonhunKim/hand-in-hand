@@ -95,4 +95,4 @@ A **전역 축하해요** az a mondat, amit a rajongók akkor írnak, amikor egy
 
 ## Kapcsolódó
 
-- [A 5 legjobb koreai bók](/hu/posts/top5-korean-compliments/) · [Hogyan mondd, hogy köszönöm](/hu/posts/how-to-say-thank-you-in-korean/)
+- [A 5 legjobb koreai bók](/hu/posts/how-to-say-pretty-in-korean/) · [Hogyan mondd, hogy köszönöm](/hu/posts/how-to-say-thank-you-in-korean/)

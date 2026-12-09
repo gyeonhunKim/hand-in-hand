@@ -6,7 +6,7 @@ seoDescription: "BTS's V (Kim Tae-hyung, 뷔): born 30 December 1995. His profil
 category: idols
 sticker: cat/party
 image: /photos/cc-star-v.webp
-updatedDate: 2026-12-07T16:35:00Z
+updatedDate: 2026-12-09T11:00:00Z
 pubDate: 2026-12-05T13:15:00Z
 words: ["saranghae", "choeae", "maknae"]
 sources:
@@ -16,7 +16,9 @@ sources:
   - { title: "The Korea Times: review of BTS's ARIRANG (20 March 2026)", url: "https://www.koreatimes.co.kr/entertainment/bts-arirang/20260320/bts-revisits-roots-swims-forward-on-new-album-arirang" }
 ---
 
-**V** (뷔), real name **Kim Tae-hyung** (김태형), is the BTS member with the deep, warm voice, the one who gave ARMY their favourite word **보라해** (*borahae*, "I purple you"), and a singer whose drama OSTs every Korean knows. His birthday is **30 December**. Here's his story, explained by a Korean. 💜
+**V's birthday is 30 December.** He was born on 30 December 1995 in Daegu, so he turns **31 on 30 December 2026**.
+
+**V** (뷔), real name **Kim Tae-hyung** (김태형), is the BTS member with the deep, warm voice, the one who gave ARMY their favourite word **보라해** (*borahae*, "I purple you"), and a singer whose drama OSTs every Korean knows. Here's his story, explained by a Korean. 💜
 
 <figure class="photo"><img src="/photos/cc-star-v.webp" alt="V" loading="eager" /><figcaption>V, 2025. Photo: 티비텐 / <a href="https://commons.wikimedia.org/wiki/File:BTS's_V_20251004_03.jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>
 
@@ -63,6 +65,8 @@ At a 2016 fan meeting, V said purple is the last colour of the rainbow, so it me
 
 <figure class="photo"><img src="/photos/cc-v-2019-bbmas.webp" alt="V" loading="lazy" /><figcaption>V, 2019. Photo: Dispatch / <a href="https://commons.wikimedia.org/wiki/File:V_on_the_Billboard_Music_Awards_red_carpet,_1_May_2019_02.jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0" rel="nofollow">CC BY 3.0</a></figcaption></figure>
 
+<div class="poll" data-q="Which V song is on repeat for you?" data-a="Winter Bear" data-b="Christmas Tree" data-c="Slow Dancing" data-d="Winter Ahead"></div>
+
 ## On screen
 
 - **Hwarang** (KBS, 2016): his first drama, a historical youth story.
@@ -82,11 +86,13 @@ V enlisted on **11 December 2023** and served in the Army's military police spec
 
 ## FAQ
 
+**When is V's birthday?** 30 December (born 1995). He turns 31 on 30 December 2026.
+
 **What is V's real name?** Kim Tae-hyung (김태형).
 
 **Why is he called V?** It stands for *Victory*; he chose it before debut.
 
-**How old is V?** He was born on 30 December 1995.
+**How old is V?** He was born on 30 December 1995, so he is 30 until his birthday and 31 from 30 December 2026.
 
 **Is V back from the military?** Yes, since 10 June 2025.
 

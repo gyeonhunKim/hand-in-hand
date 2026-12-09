@@ -68,4 +68,4 @@ A rajongói neveket a csapatok ügynöksége jelenti be. Néha bővítik vagy me
 
 ## Mozgósítsd a fandomod 🗳️
 
-Ezek a csapatok mind szerepelnek a napi rajongói szavazásunkon: [szavazz a csapatodra](/vote/). Megnéznéd őket? [Hogyan vegyél koncertjegyet Koreában](/hu/posts/how-to-buy-kpop-concert-tickets-korea/). Európai koncertek: [K-pop koncertek Európában 2027](/hu/posts/kpop-concerts-europe-2027/).
+👑 Ki a kedvenc idolod? Derítsd ki a [K-pop bias-világbajnokságon](/kpop-bias-game/). Megnéznéd őket? [Hogyan vegyél koncertjegyet Koreában](/hu/posts/how-to-buy-kpop-concert-tickets-korea/). Európai koncertek: [K-pop koncertek Európában 2027](/hu/posts/kpop-concerts-europe-2027/).

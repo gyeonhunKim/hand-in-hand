@@ -80,6 +80,6 @@ sources:
 
 ## 6월에 가도 좋을까?
 
-네, 특히 **6월 상순**은 따뜻하고 맑고 아직 건조한 편이고 여름휴가철보다 덜 붐벼요. 하순부터는 습하고 비가 오니 실내 일정도 챙기세요. 항공·숙소는 보통 7\~8월보다 싸요. [서울 숙소 고르기](/ko/posts/where-to-stay-in-seoul/) · [5월 한국 여행](/ko/posts/korea-in-may-guide/) · [한국 여행 언제가 좋을까](/ko/posts/best-time-to-visit-korea/)
+네, 특히 **6월 상순**은 따뜻하고 맑고 아직 건조한 편이고 여름휴가철보다 덜 붐벼요. 하순부터는 습하고 비가 오니 실내 일정도 챙기세요. 항공·숙소는 보통 7\~8월보다 싸요. [서울 숙소 고르기](/ko/posts/where-to-stay-in-seoul/) · [5월 한국 여행](/ko/posts/korea-in-may-guide/) · [7월 한국 여행](/ko/posts/korea-in-july-guide/) · [한국 여행 언제가 좋을까](/ko/posts/best-time-to-visit-korea/)
 
 *축제 날짜와 장마 시작은 해마다 달라요. 가기 전에 확인하세요.*

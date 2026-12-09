@@ -60,6 +60,6 @@ Wenn du schon mal ein Stadion voller roter Lightsticks gesehen hast, in dem alle
 
 ## Bist du ein STAY? Stimm für sie ab 🗳️
 
-Wir veranstalten ein Fan-Voting für die beste Boygroup. Eine Stimme pro Gruppe und Tag: [stimm für Stray Kids ab](/vote/#stray-kids).
+👑 Wer ist dein Stray Kids-Bias? Finde es in unserer [Stray Kids-Bias-WM](/kpop-bias-game/?g=stray-kids) heraus: Wähle immer 1 von 2, bis ein Mitglied übrig bleibt.
 
 Mehr: [IVE erklärt](/de/posts/who-are-ive/) · [ENHYPENs Jungwon](/de/posts/who-is-enhypen-jungwon/) · [K-Pop-Generationen erklärt](/de/posts/kpop-generations-explained/)

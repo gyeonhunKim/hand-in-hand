@@ -55,6 +55,6 @@ Hat barát, akik tényleg olyanok, mint a szomszéd srácok: hétköznapokról s
 
 ## ONEDOOR vagy? Szavazz rájuk 🗳️
 
-Egy szavazat csapatonként naponta: [szavazz a BOYNEXTDOOR-ra](/vote/#boynextdoor).
+👑 Ki a kedvenc idolod? Játszd a [K-pop bias-világbajnokságot](/kpop-bias-game/?g=mix-boy): kettőből válassz egyet, amíg egy marad.
 
 További cikkek: [Kik azok a TWS?](/hu/posts/who-are-tws/) · [Kik azok a TXT?](/hu/posts/who-are-txt/) · [K-pop rajongótáborok nevei](/hu/posts/kpop-fandom-names-list/)

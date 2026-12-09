@@ -60,6 +60,6 @@ Pernah lihat stadion penuh lightstick merah yang meneriakkan "STAY!"? Itu **Stra
 
 ## Kamu seorang STAY? Vote untuk mereka 🗳️
 
-Kami mengadakan voting fans untuk boy group terbaik. Satu suara per grup per hari: [vote untuk Stray Kids](/vote/#stray-kids).
+👑 Siapa bias Stray Kids kamu? Cari tahu di [bias world cup Stray Kids](/kpop-bias-game/?g=stray-kids): pilih 1 dari 2 sampai tersisa satu member.
 
 Baca juga: [Mengenal IVE](/id/posts/who-are-ive/) · [Jungwon ENHYPEN](/id/posts/who-is-enhypen-jungwon/) · [Generasi K-pop dijelaskan](/id/posts/kpop-generations-explained/)

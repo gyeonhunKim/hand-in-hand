@@ -63,11 +63,11 @@ A teljes útmutató a nézési lehetőségekkel: [K-pop év végi díjátadók 2
 
 Szöulban a rajongók **születésnapi kávézókkal** (생일카페) ünnepelnek: a kávézót fotókkal díszítik, és ingyen poharvédőket meg fotókártyákat osztogatnak. [Mi az a születésnapi kávézó?](/learn/saengil-cafe/) · Hogyan írd meg az üzenetet: [Boldog születésnapot koreaiul](/hu/posts/how-to-say-happy-birthday-in-korean/)
 
-## Szavazz a decemberi kedvencedre
+## Ki a kedvenced decemberben?
 
-A rajongói szavazás most **havi szezonokban** fut, csapatokkal és egyéni sztárokkal (idolokkal és színészekkel). Az előző hónap top 3-ja bekerül a hírességek csarnokába.
+A rajongói szavazás mostantól a **K-pop bias-világbajnokság**: kettőből válassz egyet, amíg egy idol vagy sztár marad. Minden győztes beszámít a havi rangsorba.
 
-👉 [Szavazz a december sztárjára](/vote/)
+👑 Ki a kedvenc idolod? Játszd a [K-pop bias-világbajnokságot](/kpop-bias-game/): kettőből válassz egyet, amíg egy marad.
 
 ## Szöulban jársz ebben a hónapban?
 

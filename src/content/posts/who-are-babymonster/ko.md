@@ -59,6 +59,8 @@ sources:
 
 <div class="yt" data-img="/photos/cc-grp-babymonster.webp" data-id="x3eqqoZPV_E" data-artist="BABYMONSTER" data-song="CHOOM · Official MV" data-hue="330"></div>
 
+<div class="poll" data-q="베이비몬스터 최애 활동곡은?" data-a="SHEESH" data-b="DRIP" data-c="CHOOM"></div>
+
 ## 자주 묻는 질문
 
 **멤버는 몇 명?** 7명: 루카, 파리타, 아사, 아현, 라미, 로라, 치키타.
@@ -73,6 +75,6 @@ sources:
 
 ## 몬스티즈라면 투표하기 🗳️
 
-그룹별 하루 한 표: [베이비몬스터에 투표하기](/ko/vote/#babymonster)
+👑 나의 최애는 누구? [K팝 최애 월드컵](/ko/kpop-bias-game/?g=mix-girl)에서 둘 중 한 명씩 골라 찾아보세요.
 
 더 보기: [엔믹스는 누구?](/ko/posts/who-are-nmixx/) · [K-pop 팬덤명 모음](/ko/posts/kpop-fandom-names-list/)

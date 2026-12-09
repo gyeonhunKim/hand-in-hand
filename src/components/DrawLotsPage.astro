@@ -1,0 +1,237 @@
+---
+// /draw-lots/: 제비뽑기, pass the phone and pick a folded paper: 2–20 lots, 1+ winning lots, runs in the browser only.
+// Fairness: the winning lots are placed with a crypto.getRandomValues Fisher–Yates shuffle for every new draw.
+// Setup can be shared by URL (?n=lots&k=winners&l=label). Sister games: LuckGames.astro.
+import { mk } from '../i18n/tr';
+import Base from '../layouts/Base.astro';
+import LuckGames from './LuckGames.astro';
+import { href, type Lang } from '../i18n/ui';
+interface Props { lang: Lang }
+const { lang } = Astro.props; const tx = mk(lang);
+const title = tx('Draw Lots Online: Pick Straws to See Who Pays (Korean Jebi-ppopgi)', '제비뽑기 온라인: 휴대폰으로 하는 당첨 뽑기·커피 내기');
+const desc = tx('Free online draw lots game (Korean 제비뽑기) for 2 to 20 people. Set how many winning lots, pass the phone around and let everyone pick a folded paper. No sign-up, nothing is sent anywhere.',
+  '2명부터 20명까지 휴대폰 하나로 하는 무료 제비뽑기. 당첨 개수를 정하고 돌아가며 한 장씩 뽑으면 끝. 커피 내기, 청소 당번, 자리 뽑기에 딱. 가입 없이, 입력한 내용은 어디에도 전송되지 않아요.');
+const T = {
+  hit: tx('Winner!', '당첨!'),
+  miss: tx('Blank 👍', '꽝 👍'),
+  nth: tx('Pick #{n}', '{n}번째'),
+  and: tx(' and ', ', '),
+  winners: tx('Pick {list}: {label}', '{list} 뽑은 사람: {label}'),
+  left: tx('{n} lots left · {k} winning', '남은 제비 {n}장 · 당첨 {k}장'),
+  shareText: tx('Draw lots result', '제비뽑기 결과'),
+  copied: tx('Copied!', '복사했어요!'),
+};
+const faq = [
+  [tx('What is jebi-ppopgi (제비뽑기)?', '제비뽑기는 어떻게 하나요?'),
+   tx('It is the Korean way of drawing lots: everyone picks one folded paper, and whoever gets the marked one pays, cleans or goes first. Here the papers are on your screen: pass the phone around and let each person tap one paper.',
+      '접은 종이를 한 장씩 뽑아서 표시된 종이를 뽑은 사람이 쏘거나 당번을 하는 게임이에요. 여기서는 화면 속 종이를 휴대폰을 돌려 가며 한 장씩 누르면 돼요.')],
+  [tx('Is it fair?', '공정한가요?'),
+   tx('Yes. For every new draw the winning papers are shuffled with your browser’s cryptographic random generator, so every paper (and every turn) has the same chance, whether you pick first or last.',
+      '네. 새로 뽑을 때마다 당첨 종이를 브라우저의 암호학적 난수로 섞어서, 먼저 뽑든 나중에 뽑든 모든 종이의 확률이 같아요.')],
+  [tx('Can there be more than one winner?', '당첨을 여러 개 넣을 수 있나요?'),
+   tx('Yes. Choose the number of papers (2 to 20), how many of them win, and what winning means, for example “Buys coffee ☕”.',
+      '네. 종이 수(2~20장), 당첨 개수, 당첨 내용(예: “커피 쏘기 ☕”)을 정할 수 있어요.')],
+  [tx('What is the difference from the ladder game?', '사다리타기와 뭐가 달라요?'),
+   tx('In the ladder game everyone’s name goes in first and the ladder decides. Draw lots is for passing one phone around: no names needed, each person just picks a paper on their turn.',
+      '사다리타기는 이름을 먼저 넣고 사다리가 정해 주고, 제비뽑기는 이름 없이 휴대폰 하나를 돌려 가며 각자 한 장씩 뽑는 방식이에요.')],
+  [tx('Is anything sent anywhere?', '입력한 내용이 어딘가로 전송되나요?'),
+   tx('No. The game runs in your browser. Your last settings are kept only on this device.',
+      '아니요. 게임은 브라우저 안에서만 돌아가요. 마지막 설정만 이 기기에 저장돼요.')],
+];
+const jsonLd = { '@context': 'https://schema.org', '@graph': [
+  { '@type': 'WebApplication', name: title, url: `https://kchingu.net${href(lang, 'draw-lots/')}`, applicationCategory: 'GameApplication', operatingSystem: 'Any', offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' }, inLanguage: lang },
+  { '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
+] };
+const counts = Array.from({ length: 19 }, (_, i) => i + 2);
+---
+<Base lang={lang} title={title} description={desc} altPath="draw-lots/" jsonLd={jsonLd}>
+  <div class="dl">
+    <h1>{tx('🎟️ Draw lots: pass the phone', '🎟️ 제비뽑기: 한 장씩 뽑아요')}</h1>
+    <p class="lead">{tx('No names needed. Set the winning papers, pass the phone, and everyone picks one.', '이름 필요 없이 당첨 개수만 정하고, 휴대폰을 돌려 가며 한 장씩 뽑아요.')}</p>
+
+    <section class="dl-box dl-setup" data-setup>
+      <div class="dl-row">
+        <label>{tx('Papers (people)', '제비 수 (인원)')}
+          <select data-n>{counts.map((c) => <option value={c} selected={c === 4}>{c}</option>)}</select>
+        </label>
+        <label>{tx('Winning', '당첨 개수')}
+          <select data-k><option value="1">1</option></select>
+        </label>
+      </div>
+      <label class="dl-lbl">{tx('What does a winner do?', '당첨되면?')}
+        <input type="text" data-label maxlength="30" value={tx('Pays for coffee ☕', '커피 쏘기 ☕')} />
+      </label>
+      <p class="dl-presets">
+        {[tx('Pays for coffee ☕', '커피 쏘기 ☕'), tx('Pays for lunch 🍜', '점심 쏘기 🍜'), tx('Cleans up 🧹', '청소 당번 🧹'), tx('Goes first 🥇', '1번 순서 🥇')].map((p) => <button type="button" data-preset={p}>{p}</button>)}
+      </p>
+      <button type="button" class="dl-go" data-start>{tx('Fold the papers', '제비 만들기')}</button>
+    </section>
+
+    <section class="dl-box" data-play hidden>
+      <p class="dl-status" data-status aria-live="polite"></p>
+      <div class="dl-grid" data-grid></div>
+      <div class="dl-result" data-result hidden aria-live="polite">
+        <p class="dl-big" data-big></p>
+        <p class="dl-acts"><button type="button" data-share-result>📤 {tx('Share result', '결과 공유')}</button></p>
+      </div>
+      <p class="dl-acts">
+        <button type="button" data-all>👀 {tx('Open all', '전부 열기')}</button>
+        <button type="button" data-new>🎲 {tx('New draw', '새로 뽑기')}</button>
+        <button type="button" data-edit>✏️ {tx('Settings', '설정 바꾸기')}</button>
+        <button type="button" data-share-game>🔗 {tx('Share game', '게임 공유')}</button>
+      </p>
+    </section>
+
+    <LuckGames lang={lang} current="draw-lots" />
+
+    <section class="dl-info">
+      <h2>{tx('How to play', '하는 법')}</h2>
+      <ol>
+        <li>{tx('Choose how many papers (one per person) and how many of them win.', '제비 수(사람 수)와 당첨 개수를 골라요.')}</li>
+        <li>{tx('Write what winning means, then press “Fold the papers”.', '당첨 내용을 적고 “제비 만들기”를 눌러요.')}</li>
+        <li>{tx('Pass the phone: each person taps one paper to open it.', '휴대폰을 돌려 가며 한 사람씩 종이 한 장을 눌러 열어요.')}</li>
+        <li>{tx('Once every winning paper is found, the result shows which turn won. No re-draws!', '당첨 종이가 다 나오면 몇 번째로 뽑은 사람이 당첨인지 나와요. 다시 뽑기 없기!')}</li>
+      </ol>
+      <p>{tx('Travelling in Korea as a group? ', '친구들과 한국 여행 간다면: ')}<a href={href(lang, 'trip-planner/')}>{tx('Trip planner', '여행 플래너')}</a> · <a href={href(lang, 'korea-trip-cost-calculator/')}>{tx('Trip cost calculator', '여행 경비 계산기')}</a> · <a href={href(lang, 'korean-name/')}>{tx('Your name in Korean', '이름 한글 변환')}</a></p>
+    </section>
+
+    <section class="dl-faq">
+      <h2>FAQ</h2>
+      {faq.map(([q, a]) => <details><summary>{q}</summary><p>{a}</p></details>)}
+    </section>
+  </div>
+  <script type="application/json" data-dl-t set:html={JSON.stringify(T)} />
+</Base>
+
+<script>
+  const T = JSON.parse(document.querySelector('[data-dl-t]')!.textContent || '{}');
+  const $ = <E extends Element = HTMLElement>(s: string) => document.querySelector<E>(s)!;
+  const setup = $('[data-setup]'), play = $('[data-play]'), grid = $('[data-grid]'), status = $('[data-status]');
+  const nSel = $<HTMLSelectElement>('[data-n]'), kSel = $<HTMLSelectElement>('[data-k]'), labelIn = $<HTMLInputElement>('[data-label]');
+  const resultBox = $('[data-result]'), big = $('[data-big]');
+  const KEY = 'kc-drawlots';
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  let n = 4, k = 1;
+  let lots: boolean[] = []; // lots[i] = true if paper i wins
+  let order: number[] = []; // order[i] = turn (1-based) paper i was opened on, 0 = still folded
+  let turn = 0;
+  let winTurns: number[] = [];
+
+  function rand(max: number) { // unbiased integer in [0, max)
+    const buf = new Uint32Array(1), lim = Math.floor(0x100000000 / max) * max;
+    do crypto.getRandomValues(buf); while (buf[0] >= lim);
+    return buf[0] % max;
+  }
+  const label = () => labelIn.value.trim() || '☕';
+  function fillK(keep: number) {
+    const max = +nSel.value - 1, cur = Math.max(1, Math.min(keep, max));
+    kSel.replaceChildren(...Array.from({ length: max }, (_, i) => new Option(String(i + 1), String(i + 1), false, i + 1 === cur)));
+  }
+  nSel.addEventListener('change', () => fillK(+kSel.value || 1));
+  document.querySelectorAll<HTMLButtonElement>('[data-preset]').forEach((b) => b.addEventListener('click', () => { labelIn.value = b.dataset.preset!; }));
+
+  function build() {
+    lots = Array.from({ length: n }, (_, i) => i < k);
+    for (let i = n - 1; i > 0; i--) { const j = rand(i + 1); [lots[i], lots[j]] = [lots[j], lots[i]]; }
+    order = Array(n).fill(0); turn = 0; winTurns = [];
+    grid.replaceChildren(...lots.map((_, i) => {
+      const b = document.createElement('button');
+      b.type = 'button'; b.className = 'lot'; b.innerHTML = '<span class="f"></span><span class="b"></span>';
+      b.querySelector('.f')!.textContent = String(i + 1);
+      b.setAttribute('aria-label', `${i + 1}`);
+      b.addEventListener('click', () => open(i));
+      return b;
+    }));
+    resultBox.hidden = true;
+    updateStatus();
+  }
+  function updateStatus() {
+    const left = order.filter((o) => !o).length, kLeft = k - winTurns.length;
+    status.textContent = T.left.replace('{n}', String(left)).replace('{k}', String(kLeft));
+  }
+  function open(i: number, quiet = false) {
+    if (order[i]) return;
+    order[i] = ++turn;
+    const b = grid.children[i] as HTMLButtonElement, back = b.querySelector('.b')!;
+    back.textContent = lots[i] ? `${T.hit} ${label()}` : T.miss;
+    b.classList.add('open'); b.classList.toggle('hit', lots[i]); b.disabled = true;
+    const tag = document.createElement('small'); tag.textContent = T.nth.replace('{n}', String(turn)); back.append(tag);
+    if (lots[i]) winTurns.push(turn);
+    updateStatus();
+    if (winTurns.length === k && resultBox.hidden) showResult(quiet);
+  }
+  function showResult(quiet: boolean) {
+    const list = winTurns.map((t) => T.nth.replace('{n}', String(t))).join(T.and);
+    big.textContent = '🎉 ' + T.winners.replace('{list}', list).replace('{label}', label());
+    resultBox.hidden = false;
+    if (!quiet) resultBox.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'nearest' });
+  }
+
+  function gameUrl() {
+    const u = new URL(location.href.split('?')[0]);
+    u.searchParams.set('n', nSel.value); u.searchParams.set('k', kSel.value); u.searchParams.set('l', labelIn.value.trim());
+    return u.toString();
+  }
+  async function share(text: string, url: string, btn: HTMLButtonElement) {
+    try { if (navigator.share) { await navigator.share({ text, url }); return; } } catch { return; }
+    try { await navigator.clipboard.writeText(`${text}\n${url}`); const t = btn.textContent; btn.textContent = '✅ ' + T.copied; setTimeout(() => (btn.textContent = t), 1500); } catch {}
+  }
+
+  function start() {
+    n = +nSel.value; k = Math.min(+kSel.value || 1, n - 1);
+    try { localStorage.setItem(KEY, JSON.stringify({ n, k, label: labelIn.value })); } catch {}
+    build();
+    setup.hidden = true; play.hidden = false;
+    play.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'start' });
+  }
+  $('[data-start]').addEventListener('click', start);
+  $('[data-new]').addEventListener('click', build);
+  $('[data-edit]').addEventListener('click', () => { play.hidden = true; setup.hidden = false; });
+  $('[data-all]').addEventListener('click', () => { lots.forEach((_, i) => open(i, true)); });
+  const sg = $<HTMLButtonElement>('[data-share-game]'); sg.addEventListener('click', () => share(document.title, gameUrl(), sg));
+  const sr = $<HTMLButtonElement>('[data-share-result]'); sr.addEventListener('click', () => share(`🎟️ ${T.shareText}: ${big.textContent}`, gameUrl(), sr));
+
+  // --- initial state: URL (?n=4&k=1&l=label) wins over the last settings on this device ---
+  (() => {
+    const q = new URLSearchParams(location.search);
+    let saved: { n?: number; k?: number; label?: string } = {};
+    try { saved = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch {}
+    const nn = Math.round(+(q.get('n') ?? saved.n ?? 4));
+    nSel.value = String(nn >= 2 && nn <= 20 ? nn : 4);
+    fillK(Math.round(+(q.get('k') ?? saved.k ?? 1)) || 1);
+    const l = q.get('l') ?? saved.label;
+    if (l) labelIn.value = l.slice(0, 30);
+  })();
+</script>
+
+<style>
+  .dl { max-width: 640px; margin: 0 auto; }
+  .lead { color: var(--muted); margin-top: -4px; }
+  .dl-box { border: 1px solid var(--line); border-radius: 18px; padding: 16px; background: var(--panel); box-shadow: var(--shadow); }
+  .dl-row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 10px; }
+  .dl-row label, .dl-lbl { font-weight: 800; font-size: .9rem; display: grid; gap: 6px; }
+  .dl-box select, .dl-box input[type='text'] { font: inherit; font-size: 1rem; width: 100%; min-width: 0; box-sizing: border-box; padding: 10px 12px; border: 2px solid var(--line); border-radius: 12px; background: var(--panel); color: var(--text); }
+  .dl-box input[type='text']:focus { outline: none; box-shadow: 0 0 0 3px var(--accent-soft); }
+  .dl-presets, .dl-acts { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 16px; }
+  .dl-acts { justify-content: center; margin: 12px 0 0; }
+  .dl-presets button, .dl-acts button { font: inherit; font-size: .85rem; font-weight: 700; padding: 7px 12px; border: 1px solid var(--line); border-radius: 999px; background: var(--panel); color: var(--text); cursor: pointer; }
+  .dl-go { display: block; width: 100%; font: inherit; font-size: 1.1rem; font-weight: 900; padding: 14px; border: 0; border-radius: 14px; background: var(--accent); color: #fff; cursor: pointer; }
+  .dl-status { text-align: center; color: var(--muted); font-weight: 700; margin: 0 0 12px; }
+  .dl-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); gap: 10px; perspective: 800px; }
+  .dl-grid :global(.lot) { position: relative; aspect-ratio: 3 / 4; padding: 0; border: 0; background: none; cursor: pointer; font: inherit; transform-style: preserve-3d; transition: transform .5s ease; }
+  .dl-grid :global(.lot:not(.open):hover) { transform: translateY(-3px) rotate(-2deg); }
+  .dl-grid :global(.lot.open) { transform: rotateY(180deg); cursor: default; }
+  .dl-grid :global(.lot span) { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; padding: 6px; border-radius: 12px; backface-visibility: hidden; -webkit-backface-visibility: hidden; font-weight: 900; text-align: center; word-break: keep-all; overflow-wrap: anywhere; line-height: 1.2; }
+  .dl-grid :global(.lot .f) { background: repeating-linear-gradient(135deg, #fffaf0 0 10px, #f6eedc 10px 20px); border: 2px solid #e2d5b8; color: #9a8a66; font-size: 1.4rem; box-shadow: 0 2px 6px rgba(0,0,0,.08); }
+  .dl-grid :global(.lot .b) { transform: rotateY(180deg); background: var(--bg2); color: var(--muted); border: 2px solid var(--line); font-size: .9rem; }
+  .dl-grid :global(.lot.hit .b) { background: var(--accent); color: #fff; border-color: var(--accent); }
+  .dl-grid :global(.lot small) { font-size: .7rem; font-weight: 700; opacity: .85; }
+  .dl-result { text-align: center; margin: 14px 0 4px; padding: 16px; border-radius: 16px; background: linear-gradient(135deg, #fff5f7, #f3f0ff); }
+  .dl-big { font-size: clamp(1.2rem, 5.5vw, 1.7rem); font-weight: 900; margin: 0; word-break: keep-all; }
+  .dl-info, .dl-faq, .dl :global(.lgm) { margin-top: 28px; }
+  .dl-info li { margin-bottom: 6px; }
+  .dl-faq details { border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px; margin-bottom: 8px; background: var(--panel); }
+  .dl-faq summary { font-weight: 700; cursor: pointer; }
+  @media (prefers-reduced-motion: reduce) { .dl-grid :global(.lot) { transition: none; } }
+</style>

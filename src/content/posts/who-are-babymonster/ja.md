@@ -58,6 +58,6 @@ BLACKPINK以来となるYGの新ガールズグループで、3か国出身の7�
 
 ## あなたもMONSTIEZ？投票しよう 🗳️
 
-1日1グループ1票: [BABYMONSTERに投票](/vote/#babymonster)
+👑 あなたの推しは誰？[K-POP推しワールドカップ](/kpop-bias-game/?g=mix-girl)で2人から1人ずつ選んで決めよう。
 
 ほかにも: [NMIXXってどんなグループ？](/ja/posts/who-are-nmixx/) · [K-POPファンダム名一覧](/ja/posts/kpop-fandom-names-list/)

@@ -55,6 +55,6 @@ Lagu-lagu "aku mencintai diriku sendiri", koreografi tajam, dan penuh attitude: 
 
 ## Kamu seorang MIDZY? Ayo vote! 🗳️
 
-Satu suara per grup per hari: [vote untuk ITZY](/vote/#itzy).
+👑 Siapa bias ITZY kamu? Cari tahu di [bias world cup ITZY](/kpop-bias-game/?g=itzy): pilih 1 dari 2 sampai tersisa satu member.
 
 Baca juga: [Penjelasan tentang LE SSERAFIM](/id/posts/who-are-le-sserafim/) · [Penjelasan tentang IVE](/id/posts/who-are-ive/) · [Wonhee dari ILLIT](/id/posts/who-is-illit-wonhee/)

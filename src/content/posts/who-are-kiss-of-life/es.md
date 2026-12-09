@@ -61,7 +61,7 @@ Seguras de sí mismas, con aire R&B y muy buenas en directo: eso es **KISS OF LI
 
 ## ¿Eres KISSY? Vota por ellas 🗳️
 
-Un voto por grupo al día: [vota por KISS OF LIFE](/vote/#kiss-of-life).
+👑 ¿Quién es tu bias? Juega a nuestro [mundial de bias del K-pop](/kpop-bias-game/?g=mix-girl): elige 1 de 2 idols hasta que quede uno.
 
 Más: [STAYC explicado](/es/posts/who-are-stayc/) · [NMIXX explicado](/es/posts/who-are-nmixx/) · [lista de nombres de fandoms de K-pop](/es/posts/kpop-fandom-names-list/)
 

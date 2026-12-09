@@ -39,7 +39,7 @@ A cute way of writing/saying **귀여워** (cute). Very common online, along wit
 Between couples and close friends, yes, sometimes, often as a joke. With a boss or a stranger, never. 😂 Many idols openly say aegyo is the hardest part of variety shows.
 
 ## Saying "cute" properly
-**귀여워요** is the normal word, and **예뻐요** is "pretty" 👉 [Top 5 Korean compliments](/posts/top5-korean-compliments/)
+**귀여워요** is the normal word, and **예뻐요** is "pretty" 👉 [Top 5 Korean compliments](/posts/how-to-say-pretty-in-korean/)
 
 <div class="kcorner">
 

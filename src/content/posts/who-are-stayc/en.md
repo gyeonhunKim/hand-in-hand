@@ -64,7 +64,7 @@ Bright, catchy, a little cheeky, and vocals that hold up live: that's **STAYC** 
 
 ## Are you a SWITH? Vote for them 🗳️
 
-One vote per group per day: [vote for STAYC](/vote/#stayc).
+👑 Who is your bias? Play our [K-pop bias world cup](/kpop-bias-game/?g=mix-girl): pick 1 of 2 idols until one is left.
 
 More: [NMIXX explained](/posts/who-are-nmixx/) · [IVE explained](/posts/who-are-ive/) · [K-pop fandom names list](/posts/kpop-fandom-names-list/)
 

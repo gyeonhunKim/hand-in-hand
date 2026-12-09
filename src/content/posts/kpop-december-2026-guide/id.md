@@ -63,11 +63,11 @@ Panduan lengkap beserta cara menontonnya: [K-pop year-end award shows 2026](/id/
 
 Di Seoul, para fans merayakannya dengan **birthday café** (생일카페): kafe yang dihias dengan foto, cup sleeve gratis, dan photo card. [Apa itu birthday café?](/learn/saengil-cafe/) · Cara menulis ucapannya: [Happy birthday in Korean](/id/posts/how-to-say-happy-birthday-in-korean/)
 
-## Vote untuk favorit Desembermu
+## Siapa bias kamu bulan Desember?
 
-Vote fans sekarang berjalan sebagai **musim bulanan**, dengan grup dan bintang individu (idol dan aktor). 3 teratas bulan lalu tetap ada di hall of fame.
+Vote fans sekarang jadi **K-pop bias world cup**: pilih 1 dari 2 idol atau bintang sampai tersisa satu. Setiap pemenang masuk ranking bulan ini.
 
-👉 [Vote untuk bintang bulan Desember](/vote/)
+👑 Siapa bias kamu? Main [K-pop bias world cup](/kpop-bias-game/): pilih 1 dari 2 idol sampai tersisa satu.
 
 ## Lagi di Seoul bulan ini?
 

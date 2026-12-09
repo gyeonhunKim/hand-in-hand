@@ -1,6 +1,8 @@
 ---
 title: "캣츠아이는 누구? 멤버 생일, ‘Gabriela’, 첫 서울 콘서트까지 (2026 가이드)"
 description: "하이브×게펜의 글로벌 걸그룹 캣츠아이(KATSEYE) 총정리: 드림 아카데미 출신 멤버와 생일, 2026 그래미 2개 부문 후보, EP Wild, 월드투어, 2027년 2월 4일 KSPO DOME 첫 한국 공연."
+seoTitle: "캣츠아이 멤버·생일·첫 서울 공연 (2027)"
+seoDescription: "하이브×게펜 글로벌 걸그룹 캣츠아이(KATSEYE): 멤버와 생일, 2026 그래미 2개 부문 후보, 2027년 2월 4일 KSPO DOME 첫 한국 공연."
 category: idols
 sticker: cat/party
 image: /photos/cc-grp-katseye.webp
@@ -66,6 +68,8 @@ K-팝 방식으로 트레이닝받았지만 주로 영어로 노래하고, 멤�
 3. **‘Gabriela’** (2025): 그래미 후보곡.
 4. **‘Debut’** (2024): 모든 게 시작된 곡.
 5. 최신 EP **Wild** (2026) 수록곡.
+
+<div class="poll" data-q="캣츠아이에 빠지게 된 노래는?" data-a="Touch" data-b="Gnarly" data-c="Gabriela" data-d="Debut"></div>
 
 ## 첫 서울 공연: 2027년 2월 4일
 

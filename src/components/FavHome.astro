@@ -20,11 +20,11 @@ const T = {
   posts: tx('New posts', '새 글'),
   none: tx('No posts yet, but they are coming.', '아직 글이 없어요. 곧 올라와요.'),
   profile: tx('Profile', '프로필'),
-  vote: tx('Vote', '투표'),
+  vote: tx('Bias world cup', '최애 월드컵'),
   done: tx('Done', '완료'),
 };
 ---
-<section class="favh" id="favh" data-src={`/data/fav-${lang}.json`} data-vote={href(lang, 'vote/')} data-me={href(lang, 'me/')} data-t={JSON.stringify(T)} data-groups={JSON.stringify(groups)} hidden>
+<section class="favh" id="favh" data-src={`/data/fav-${lang}.json`} data-vote={href(lang, 'kpop-bias-game/')} data-me={href(lang, 'me/')} data-t={JSON.stringify(T)} data-groups={JSON.stringify(groups)} hidden>
   <div class="fh-head"><h2 data-fh-title></h2><button type="button" class="fh-edit" data-fh-edit hidden>{T.edit}</button></div>
   <div data-fh-pick hidden>
     <p class="fh-lead">{T.pickLead}</p>
@@ -68,7 +68,7 @@ const T = {
         const ev = g.e.filter((e: any) => e.e >= now).slice(0, 2);
         const evs = ev.length ? `<p class="fh-sub">${T.events}</p><ul class="fh-ev">${ev.map((e: any) => `<li><b>${e.s.slice(5).replace('-', '/')}${e.e !== e.s ? '–' + e.e.slice(5).replace('-', '/') : ''}</b> ${esc(e.t)}${e.p ? ` <small>· ${esc(e.p)}</small>` : ''}</li>`).join('')}</ul>` : '';
         const ps = g.p.length ? `<ul class="fh-ps">${g.p.map((p: any) => `<li><a href="${esc(p.u)}"><img src="${esc(p.i)}" alt="" loading="lazy" width="56" height="42" /><span>${esc(p.t)}</span></a></li>`).join('')}</ul>` : `<p class="fh-none">${T.none}</p>`;
-        const links = [g.prof ? `<a href="${esc(g.prof)}">${T.profile}</a>` : '', `<a href="${box!.dataset.vote}#${id}">🗳️ ${T.vote}</a>`].filter(Boolean).join(' · ');
+        const links = [g.prof ? `<a href="${esc(g.prof)}">${T.profile}</a>` : '', `<a href="${box!.dataset.vote}#${id}">👑 ${T.vote}</a>`].filter(Boolean).join(' · ');
         return `<article class="fh-card"><h3>${esc(g.n)}</h3>${bday}${evs}<p class="fh-sub">${T.posts}</p>${ps}<p class="fh-links">${links}</p></article>`;
       }).join('');
     }

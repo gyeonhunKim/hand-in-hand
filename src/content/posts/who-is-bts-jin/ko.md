@@ -1,10 +1,12 @@
 ---
 title: "진(방탄소년단, 김석진) 프로필: 나이·생일 12월 4일·솔로곡·2026"
 description: "방탄소년단 진 총정리: 프로필, 생일(12월 4일), ‘월드와이드 핸섬’, Epiphany·The Astronaut부터 Happy·Echo까지 솔로곡, 멤버 중 첫 전역, 2026년 ARIRANG까지. 외국인 아미 친구에게 보내기 좋게."
+seoTitle: "진(김석진) 프로필: 생일 12월 4일·나이 (BTS)"
+seoDescription: "방탄소년단 맏형 진(본명 김석진): 1992년 12월 4일생. 프로필, 솔로 앨범, '월드와이드 핸섬', 군 복무, 2026년 활동까지."
 category: idols
 sticker: cat/party
 image: /photos/cc-bts-jin-2019.webp
-updatedDate: 2026-12-07T16:35:00Z
+updatedDate: 2026-12-09T11:00:00Z
 pubDate: 2026-12-06T12:05:00Z
 words: ["saengil-cafe", "choeae", "saranghae"]
 sources:
@@ -15,7 +17,7 @@ sources:
   - { title: "톱스타뉴스: 진, ARIRANG 투어 중 생일 맞아 감사 인사 (2026-12-04)", url: "https://www.topstarnews.net/news/articleView.html?idxno=16292803" }
 ---
 
-진, 생일 축하해요! 🎂 방탄소년단 맏형 진이 **12월 4일** ARIRANG 월드투어 도중 생일을 맞았어요. ‘잘생긴 멤버’로만 아는 외국인 친구에게 보내 주세요. 노래하는 진, 아재개그 장인, 가장 먼저 전역한 멤버, 그리고 방탄의 가장 뭉클한 노래들의 목소리. 💜
+**진**(본명 **김석진**)은 방탄소년단 맏형으로, **1992년 12월 4일**생이에요. 2026년 생일은 ARIRANG 월드투어 도중에 맞았어요. 🎂 ‘잘생긴 멤버’로만 아는 외국인 친구에게 보내 주세요. 노래하는 진, 아재개그 장인, 가장 먼저 전역한 멤버, 그리고 방탄의 가장 뭉클한 노래들의 목소리. 💜
 
 <figure class="photo"><img src="/photos/cc-bts-jin-2019.webp" alt="2019년 레드카펫의 진" loading="eager" /><figcaption>2019 빌보드 뮤직 어워드의 진. 사진: Dispatch / <a href="https://commons.wikimedia.org/wiki/File:Jin_on_the_Billboard_Music_Awards_red_carpet,_1_May_2019.jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0" rel="nofollow">CC BY 3.0</a></figcaption></figure>
 
@@ -60,6 +62,8 @@ sources:
 6. **‘슈퍼 참치’**(2021): 낚시 노래 + 댄스 챌린지. 일단 들어 보세요.
 
 가사로 한국어 공부: [BTS 노래로 한국어 배우기](/ko/posts/learn-korean-with-bts-songs/)
+
+<div class="poll" data-q="제일 좋아하는 진의 노래는?" data-a="Epiphany" data-b="The Astronaut" data-c="Running Wild" data-d="Super Tuna"></div>
 
 ## 가장 먼저 돌아온 맏형
 

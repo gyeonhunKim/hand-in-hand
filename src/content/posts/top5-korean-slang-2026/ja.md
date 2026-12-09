@@ -5,7 +5,9 @@ category: learn
 level: intermediate
 series: top5
 sticker: hanguk
+image: /infographics/korean-slang-2026.png
 pubDate: 2026-11-30T20:30:00Z
+updatedDate: 2026-12-09T13:30:00Z
 words: ["bamti", "jiji", "ajaseu", "kingbatda", "lucky-vicky"]
 sources:
   - { title: "Jobplanet: 밤티 같다고요? 그게 무슨 뜻인데", url: "https://www.jobplanet.co.kr/contents/news-7891" }
@@ -15,6 +17,18 @@ sources:
 ---
 
 教科書の韓国語でメニューは読めます。**でも、このリストがあれば笑いが取れます。** 今まさに若い韓国人がチャットや会話で使っている言葉ばかりです。韓国人の友達に使って、反応を見てみてください。😆
+
+| 韓国語 | 発音 | 意味 |
+|---|---|---|
+| 밤티 | bamti | ダサい / イケてない / いまいち |
+| 럭키비키 | reokkibiki | ラッキー私! |
+| 킹받네 | kingbanne | めちゃくちゃムカつく |
+| 아자스 | ajaseu | ありがとう!(友達同士のみ) |
+| ㅈㅈ | jiji | GG、降参 |
+| 썸 | sseom | 付き合う前のいい感じの段階 |
+| 읽씹 | ikssip | 既読スルー |
+| 심쿵 | simkung | 胸キュン |
+| 갓생 | gatsaeng | 超充実した生活 |
 
 ## <span class="num">1</span> 밤티 (bamti):ダサい、イケてない、「うーん…」
 

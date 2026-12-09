@@ -64,7 +64,7 @@ Fényes, fülbemászó, kicsit pimasz, és olyan vokál, ami élőben is megáll
 
 ## SWITH vagy? Szavazz rájuk 🗳️
 
-Csapatonként naponta egy szavazat: [szavazz a STAYC-re](/vote/#stayc).
+👑 Ki a kedvenc idolod? Játszd a [K-pop bias-világbajnokságot](/kpop-bias-game/?g=mix-girl): kettőből válassz egyet, amíg egy marad.
 
 További: [NMIXX bemutatása](/hu/posts/who-are-nmixx/) · [IVE bemutatása](/hu/posts/who-are-ive/) · [K-pop rajongói nevek listája](/hu/posts/kpop-fandom-names-list/)
 

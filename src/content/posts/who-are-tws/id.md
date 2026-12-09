@@ -58,6 +58,6 @@ TWS adalah boy group baru pertama PLEDIS sejak SEVENTEEN debut pada 2015, makany
 
 ## Kamu seorang 42? Vote untuk mereka 🗳️
 
-Satu vote per grup per hari: [vote untuk TWS](/vote/#tws).
+👑 Siapa bias kamu? Main [K-pop bias world cup](/kpop-bias-game/?g=mix-boy): pilih 1 dari 2 idol sampai tersisa satu.
 
 Baca juga: [Penjelasan BOYNEXTDOOR](/id/posts/who-are-boynextdoor/) · [Penjelasan TXT](/id/posts/who-are-txt/) · [Daftar nama fandom K-pop](/id/posts/kpop-fandom-names-list/)

@@ -56,6 +56,6 @@ sources:
 
 ## DIVE vagy? Szavazz rájuk 🗳️
 
-Rajongói szavazást tartunk a legjobb lánycsapatra. Csapatonként naponta egy szavazat adható le: [szavazz az IVE-ra](/vote/#ive).
+👑 Ki a kedvenced a IVE tagjai közül? Derítsd ki a [IVE bias-világbajnokságon](/kpop-bias-game/?g=ive): kettőből válassz egyet, amíg egy tag marad.
 
 További cikkek: [Ki az a Stray Kids?](/hu/posts/who-are-stray-kids/) · [az aespa Ningningje](/hu/posts/who-is-aespa-ningning/) · [az ILLIT Wonheeje](/hu/posts/who-is-illit-wonhee/)

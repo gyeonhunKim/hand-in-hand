@@ -55,6 +55,6 @@ sources:
 
 ## Bist du ein FEARNOT? Stimm für sie ab 🗳️
 
-Eine Stimme pro Gruppe und Tag: [stimm für LE SSERAFIM ab](/vote/#le-sserafim).
+👑 Wer ist dein LE SSERAFIM-Bias? Finde es in unserer [LE SSERAFIM-Bias-WM](/kpop-bias-game/?g=le-sserafim) heraus: Wähle immer 1 von 2, bis ein Mitglied übrig bleibt.
 
 Mehr: [IVE erklärt](/de/posts/who-are-ive/) · [ITZY erklärt](/de/posts/who-are-itzy/) · [Ningning von aespa](/de/posts/who-is-aespa-ningning/)

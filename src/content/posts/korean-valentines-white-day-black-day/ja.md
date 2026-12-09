@@ -41,7 +41,7 @@ pubDate: 2026-12-03T12:20:00Z
 Nソウルタワーの愛の南京錠、漢江（ハンガン）のピクニック、益善洞（イクソンドン）の韓屋カフェ 👉 [益善洞ガイド](/ja/posts/ikseon-dong-seoul-guide/) · 聖水（ソンス）のカフェ 👉 [聖水ガイド](/ja/posts/seongsu-seoul-guide/)
 
 ## 愛の言葉
-👉 [韓国語で「愛してる」の言い方](/ja/posts/how-to-say-i-love-you-in-korean/) · [韓国のデートスラング](/ja/posts/top5-korean-dating-slang/)
+👉 [韓国語で「愛してる」の言い方](/ja/posts/how-to-say-i-love-you-in-korean/) · [韓国のデートスラング](/ja/posts/korean-dating-slang-2026/)
 
 <div class="kcorner">
 

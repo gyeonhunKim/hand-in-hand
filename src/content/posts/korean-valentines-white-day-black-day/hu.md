@@ -41,7 +41,7 @@ A párok az első randi napjától számolnak: **100일**, 200일, 300일, majd 
 Szerelemlakatok az N Seoul Towerben, piknik a Han-folyó partján, hanok kávézók Ikseon-dongban 👉 [Ikseon-dong kalauz](/hu/posts/ikseon-dong-seoul-guide/) · kávézók Szongszuban (Seongsu) 👉 [Seongsu kalauz](/hu/posts/seongsu-seoul-guide/)
 
 ## Szerelmes szavak
-👉 [Hogyan mondd koreaiul, hogy szeretlek](/hu/posts/how-to-say-i-love-you-in-korean/) · [Koreai randizós szleng](/hu/posts/top5-korean-dating-slang/)
+👉 [Hogyan mondd koreaiul, hogy szeretlek](/hu/posts/how-to-say-i-love-you-in-korean/) · [Koreai randizós szleng](/hu/posts/korean-dating-slang-2026/)
 
 <div class="kcorner">
 

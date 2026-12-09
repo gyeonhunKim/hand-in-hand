@@ -6,6 +6,7 @@ level: beginner
 sticker: hanguk
 thumb: "새해 복 많이 받으세요"
 pubDate: 2026-12-04T10:00:00Z
+updatedDate: 2026-12-09T13:30:00Z
 words: [saehae-bok, tteokguk, haedoji, yeonmal]
 ---
 Bahasa Korea tidak bilang tahun baru yang "bahagia". Yang diucapkan adalah **"terimalah banyak keberuntungan di tahun baru"**. Ini cara mengucapkannya, dan pesan yang benar-benar dikirim orang Korea. 🎍
@@ -42,6 +43,40 @@ Ucapkan dalam satu tarikan napas: *sae-hae-bong-ma-ni-ba-deu-se-yo*. 복 + 많 m
 
 Di hari tahun baru banyak orang Korea makan **tteokguk (떡국)**, sup kue beras, dan sebagian pergi melihat **matahari terbit pertama (해돋이)**. [Malam tahun baru di Seoul](/id/posts/new-years-eve-in-seoul/) · [Jeju di musim dingin](/id/posts/jeju-in-winter-guide/).
 
+## 5 kata Korea untuk akhir tahun & Tahun Baru
+
+### 1. 연말 (yeonmal): musim akhir tahun
+
+Sepanjang Desember disebut **연말**: lampu-lampu hias, acara penghargaan akhir tahun di TV, dan setiap teman bertanya **"연말에 뭐 해?"** (*Kamu ngapain selama libur akhir tahun?*).
+
+### 2. 송년회 (songnyeonhoe): pesta akhir tahun
+
+Pesta untuk "mengantar kepergian tahun", bersama teman, rekan kerja, atau kumpulan teman sekolah lama. Kalender orang Korea di bulan Desember pada dasarnya berisi daftar 송년회.
+
+### 3. 새해 복 많이 받으세요 (saehae bok mani badeuseyo): Selamat Tahun Baru!
+
+Arti harfiahnya "Semoga kamu menerima banyak berkah di tahun yang baru". Ini frasa Korea terpenting di bulan Januari. Dengan teman, versi santainya adalah **새해 복 많이 받아!**
+
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Ilustrasi: KChingu</figcaption></figure>
+
+### 4. 떡국 (tteokguk): sup kue beras Tahun Baru
+
+Kue beras yang diiris tipis dalam kaldu bening. Menurut tradisi, **satu mangkuk membuatmu bertambah satu tahun usia**, jadi anak-anak Korea suka bercanda makan dua mangkuk supaya cepat dewasa.
+
+### 5. 해돋이 (haedoji): matahari terbit pertama
+
+Banyak orang Korea pergi ke **pantai timur** untuk melihat matahari terbit pertama tahun ini pada 1 Januari dan membuat permohonan. Dingin, pagi-pagi sekali, tapi indah.
+
+### Kejutan: Natal di Korea itu untuk pasangan
+
+Di Eropa, Natal adalah waktu bersama keluarga. Di Korea, suasananya lebih mirip **Hari Valentine**: pasangan pergi kencan, restoran penuh dipesan, dan para jomblo bercanda soal "Natal sendirian". Waktu bersama keluarga ada saat **설날** (*Seollal*, Tahun Baru Imlek), pada akhir Januari atau Februari.
+
+<div class="kcorner">
+
+Kirim ini ke temanmu yang orang Korea pada 1 Januari: **"새해 복 많이 받아! 올해도 잘 부탁해!"** (*saehae bok mani bada! olhaedo jal butakae!*): "Selamat Tahun Baru! Mari kita jalani tahun yang hebat bersama!"
+
+</div>
+
 ## Terkait
 
-- [Kosakata akhir tahun dan tahun baru Korea](/id/posts/top5-korean-year-end-new-year/) · [Merry Christmas dalam bahasa Korea](/id/posts/merry-christmas-in-korean/)
+- [Merry Christmas dalam bahasa Korea](/id/posts/merry-christmas-in-korean/)

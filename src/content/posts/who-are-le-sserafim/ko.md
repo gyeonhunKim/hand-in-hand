@@ -57,7 +57,7 @@ sources:
 
 ## 피어나라면 투표하세요 🗳️
 
-그룹마다 하루 한 표: [르세라핌에 투표하기](/ko/vote/#le-sserafim).
+👑 르세라핌 최애는 누구? [르세라핌 최애 월드컵](/ko/kpop-bias-game/?g=le-sserafim)에서 둘 중 한 명씩 골라 찾아보세요.
 
 더 보기: [아이브 총정리](/ko/posts/who-are-ive/) · [있지 총정리](/ko/posts/who-are-itzy/) · [에스파 닝닝](/ko/posts/who-is-aespa-ningning/)
 

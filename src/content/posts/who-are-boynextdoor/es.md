@@ -55,6 +55,6 @@ Seis amigos que parecen, justamente, los chicos de la casa de al lado: canciones
 
 ## ¿Eres ONEDOOR? Vota por ellos 🗳️
 
-Un voto por grupo al día: [vota por BOYNEXTDOOR](/vote/#boynextdoor).
+👑 ¿Quién es tu bias? Juega a nuestro [mundial de bias del K-pop](/kpop-bias-game/?g=mix-boy): elige 1 de 2 idols hasta que quede uno.
 
 Más: [TWS explicado](/es/posts/who-are-tws/) · [TXT explicado](/es/posts/who-are-txt/) · [Lista de nombres de fandoms de K-pop](/es/posts/kpop-fandom-names-list/)

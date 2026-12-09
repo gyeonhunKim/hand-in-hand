@@ -113,6 +113,6 @@ sources:
 
 ## 몬베베라면 투표하기 🗳️
 
-하루 한 번 그룹별로 투표할 수 있어요: [몬스타엑스 투표하기](/ko/vote/#monsta-x)
+👑 몬스타엑스 최애는 누구? [몬스타엑스 최애 월드컵](/ko/kpop-bias-game/?g=monsta-x)에서 둘 중 한 명씩 골라 찾아보세요.
 
 더 보기: [스트레이 키즈 소개](/ko/posts/who-are-stray-kids/) · [에이티즈 소개](/ko/posts/who-are-ateez/) · [K-pop 기획사 이야기](/ko/posts/kpop-agencies-explained/) · [지금 군 복무 중인 아이돌](/ko/posts/kpop-idols-military-service-now/)

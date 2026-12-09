@@ -1,6 +1,6 @@
 """Editorial cover image for every post and language: public/covers/<slug>-<lang>.jpg (1200x675).
 Used on post cards and as the social-share image. Run before `npm run build`."""
-import json, pathlib, re, shutil, sys
+import json, multiprocessing, os, pathlib, re, shutil, sys
 from PIL import Image, ImageDraw, ImageFont
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -108,6 +108,19 @@ def keywords(fm, lang, cat):
         words = re.findall(r'[\uAC00-\uD7A3]{2,}', fm.get('_body', ''))[:1]
     return ' · '.join(words[:2]) if words else {'dramas': '드라마', 'beauty': '뷰티', 'idols': '아이돌', 'music': '음악', 'learn': '한국어', 'travel': '여행', 'top5': 'TOP 5'}.get(cat, '한국')
 
+_GRAD = {}
+def gradient(c1, c2):
+    # Only 7 backgrounds exist; drawing one pixel by pixel is slow, so each is made once and copied (same as make_cards.py).
+    if (c1, c2) not in _GRAD:
+        g = Image.new('RGB', (W, H)); px = g.load()
+        for y in range(H):
+            for x in range(0, W, 4):
+                t = (x / W * 0.6 + y / H * 0.4)
+                col = tuple(int(c1[i] + (c2[i] - c1[i]) * t) for i in range(3))
+                for dx in range(4): px[x + dx, y] = col
+        _GRAD[(c1, c2)] = g
+    return _GRAD[(c1, c2)].copy()
+
 def cover(fm, lang, out, thumb=False):
     cat = 'top5' if fm.get('series') == 'top5' else fm.get('category', 'learn')
     if thumb and cat == 'dramas' and THUMB_PHOTOS.get(out.name.rsplit('-', 2)[0], '').startswith('art-'):  # hand-picked mood illustration beats key art
@@ -123,12 +136,7 @@ def cover(fm, lang, out, thumb=False):
         photo, key = photo_for(fm, out.name.rsplit('-', 2)[0] if out.name.endswith('-card.jpg') else '')
         if photo: photo_thumb(fm, lang, cat, photo, key, out); return
     c1, c2 = PAL.get(cat, PAL['learn'])
-    im = Image.new('RGB', (W, H)); px = im.load()
-    for y in range(H):
-        for x in range(0, W, 4):
-            t = (x / W * 0.6 + y / H * 0.4)
-            col = tuple(int(c1[i] + (c2[i] - c1[i]) * t) for i in range(3))
-            for dx in range(4): px[x + dx, y] = col
+    im = gradient(c1, c2)
     d = ImageDraw.Draw(im)
     # big faint Korean characters from the title as texture on the right
 
@@ -163,22 +171,33 @@ def cover(fm, lang, out, thumb=False):
     d.text((70, H - 62), 'kchingu.net', font=font(SEMI, 24), fill=(255, 200, 210))
     im.save(out, 'JPEG', quality=86, optimize=True)
 
+def make(job):
+    md, out, thumb = job
+    fm = front(md.read_text()); fm['_body'] = md.read_text().split('---', 2)[-1]
+    cover(fm, md.stem, out, thumb)
+
 def main():
     outdir = ROOT / 'public/covers'; outdir.mkdir(parents=True, exist_ok=True)
-    n = 0
+    jobs, th = [], []
     for md in sorted((ROOT / 'src/content/posts').glob('*/*.md')):
         slug, lang = md.parent.name, md.stem
-        if lang == 'th':  # the cover font has no Thai glyphs: reuse the English covers
-            for suffix in ('', '-card'):
-                src = outdir / f'{slug}-en{suffix}.jpg'
-                if src.exists(): shutil.copyfile(src, outdir / f'{slug}-th{suffix}.jpg')
-            continue
+        if lang == 'th':  # the cover font has no Thai glyphs: reuse the English covers (copied after they are made)
+            th.append(slug); continue
         for name, thumb in ((f'{slug}-{lang}.jpg', False), (f'{slug}-{lang}-card.jpg', True)):
             out = outdir / name
             if out.exists() and out.stat().st_mtime > max(md.stat().st_mtime, pathlib.Path(__file__).stat().st_mtime, (ROOT / 'src/data/thumb-photos.json').stat().st_mtime) and '--force' not in sys.argv: continue
-            fm = front(md.read_text()); fm['_body'] = md.read_text().split('---', 2)[-1]
-            cover(fm, lang, out, thumb); n += 1
-    print(f'covers: {n} made')
+            jobs.append((md, out, thumb))
+    # Each image is independent, so they are drawn on all CPU cores; the files are the same as one by one.
+    if len(jobs) > 50 and (os.cpu_count() or 1) > 1:
+        with multiprocessing.Pool() as pool:
+            for _ in pool.imap_unordered(make, jobs, chunksize=16): pass
+    else:
+        for job in jobs: make(job)
+    for slug in th:
+        for suffix in ('', '-card'):
+            src = outdir / f'{slug}-en{suffix}.jpg'
+            if src.exists(): shutil.copyfile(src, outdir / f'{slug}-th{suffix}.jpg')
+    print(f'covers: {len(jobs)} made')
 
 if __name__ == '__main__':
     main()

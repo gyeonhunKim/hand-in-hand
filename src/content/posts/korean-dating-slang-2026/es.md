@@ -7,6 +7,7 @@ sticker: tiger
 thumb: "고양이 보러 갈래?"
 image: /photos/kto-hongdae.webp
 pubDate: 2026-12-06T08:40:00Z
+updatedDate: 2026-12-09T13:30:00Z
 sources:
   - { title: "KOCCA: la frase del ramen de One Fine Spring Day (2001) (consultado 2026-12-06)", url: "https://www.kocca.kr/n_content/kocca_vol31/vol31/09.html" }
   - { title: "Wikipedia: One Fine Spring Day (consultado 2026-12-06)", url: "https://en.wikipedia.org/wiki/One_Fine_Spring_Day" }
@@ -23,8 +24,6 @@ sources:
 
 **Antes de empezar.** Todas estas frases pueden ser inocentes: a veces el ramen es solo ramen. Las palabras, como mucho, muestran interés; nunca son consentimiento y no sustituyen a preguntar. Los chats de este artículo son **ejemplos inventados** por nosotros, no capturas reales.
 
-> ¿Empiezas desde cero (썸, 밀당, 읽씹)? Mira primero nuestro [Top 5 de jerga coreana del amor](/es/posts/top5-korean-dating-slang/).
-
 ## ¿Qué tan actual es cada palabra? (revisado en diciembre de 2026)
 
 | Frase | Origen | ¿Se usa hoy? |
@@ -37,6 +36,50 @@ sources:
 | 썸 · 어장관리 · 읽씹 · 금사빠 | años 2010 | Ya son palabras cotidianas |
 | 환승연애 | programa desde 2021 | Sí, el programa la popularizó |
 | Hongdae boy / Hongdae guy | meme viral hacia 2025 | Sobre todo en inglés, en TikTok e Instagram |
+
+## Lo básico: 썸, 밀당, 모쏠, 읽씹, 심쿵
+
+### 1. 썸 (sseom): la etapa del "algo"
+
+Viene del inglés **"something"** (algo). Os escribís todos los días, es obvio que os gustáis, pero **todavía no sois pareja oficialmente**. En Corea esta etapa tiene su propio nombre y su propio verbo: **썸 타다** (sseom tada), "montarse en un algo".
+
+> 우리 그냥 썸 타는 중이야. *Estamos solo en la etapa del "algo".*
+
+### 2. 밀당 (mildang): tira y afloja
+
+Abreviatura de **밀고 당기기**, "empujar y jalar". Respondes rápido y luego lento. Cariñoso y luego distante. El clásico hacerse el difícil.
+
+> 밀당 그만하고 그냥 고백해! *¡Deja de jugar y confiésate de una vez!*
+
+### 3. 모쏠 (mossol): soltero desde que naciste
+
+Abreviatura de **모태솔로**: alguien que **nunca ha tenido pareja**. Los coreanos lo dicen de sí mismos todo el tiempo, mitad en broma, mitad llorando.
+
+> 나 모쏠이야, 연애 조언은 못 해. *Nunca he tenido pareja, así que de mí no esperes consejos de amor.*
+
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="Hearts" loading="lazy" /><figcaption>Hearts. Ilustración: KChingu</figcaption></figure>
+
+### 4. 읽씹 (ikssip): dejar en visto
+
+**읽다** (leer) + **씹다** (masticar; en jerga, "ignorar"). En KakaoTalk, un pequeño "1" junto a tu mensaje desaparece cuando lo han leído. Cuando el 1 ya no está y no llega respuesta... eso es 읽씹.
+
+> 또 읽씹 당했어. *Me dejaron en visto otra vez.*
+
+<div class="kcorner">
+
+**카톡 (katok)** es KakaoTalk, la principal app de mensajería de Corea. Los coreanos la usan como verbo: **카톡해!** (katokae!) = "¡Escríbeme!"
+
+</div>
+
+### 5. 심쿵 (simkung): latido fuerte
+
+**심장** (corazón) + **쿵** (pum). Ese momento en que el corazón te da un vuelco porque alguien hizo algo insoportablemente tierno o romántico. Básicamente, el final de todos los episodios de K-drama.
+
+> 방금 그 미소에 심쿵했어. *Esa sonrisa me hizo latir el corazón a mil.*
+
+### Pruébalo con un amigo coreano
+
+Pregúntale: **"요즘 썸 타는 사람 있어?"** (*yojeum sseom taneun saram isseo?*): "¿Estás en una etapa de 'algo' con alguien últimamente?" Mira cómo entra en pánico. 😆
 
 ## Parte 1: Las frases clásicas para ligar
 

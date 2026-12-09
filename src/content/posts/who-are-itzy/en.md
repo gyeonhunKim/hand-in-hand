@@ -122,7 +122,7 @@ sources:
 
 ## Are you a MIDZY? Vote for them 🗳️
 
-One vote per group per day: [vote for ITZY](/vote/#itzy).
+👑 Who is your ITZY bias? Find out in our [ITZY bias world cup](/kpop-bias-game/?g=itzy): pick 1 of 2 until one member is left.
 
 More: [LE SSERAFIM explained](/posts/who-are-le-sserafim/) · [IVE explained](/posts/who-are-ive/) · [ILLIT's Wonhee](/posts/who-is-illit-wonhee/)
 

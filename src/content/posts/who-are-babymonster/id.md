@@ -58,6 +58,6 @@ Girl group baru pertama YG sejak BLACKPINK, tujuh member dari tiga negara, dan r
 
 ## Kamu seorang MONSTIEZ? Vote untuk mereka 🗳️
 
-Satu vote per grup per hari: [vote untuk BABYMONSTER](/vote/#babymonster).
+👑 Siapa bias kamu? Main [K-pop bias world cup](/kpop-bias-game/?g=mix-girl): pilih 1 dari 2 idol sampai tersisa satu.
 
 Baca juga: [Mengenal NMIXX](/id/posts/who-are-nmixx/) · [Daftar nama fandom K-pop](/id/posts/kpop-fandom-names-list/)

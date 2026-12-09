@@ -41,7 +41,7 @@ Las parejas cuentan desde el día en que empezaron a salir: **100일**, 200일, 
 Los candados del amor de la Torre N Seoul, picnics en el río Han, cafés en hanok de Ikseon-dong 👉 [Guía de Ikseon-dong](/es/posts/ikseon-dong-seoul-guide/) · cafés en Seongsu 👉 [Guía de Seongsu](/es/posts/seongsu-seoul-guide/)
 
 ## Palabras de amor
-👉 [Cómo decir te quiero en coreano](/es/posts/how-to-say-i-love-you-in-korean/) · [Jerga coreana de citas](/es/posts/top5-korean-dating-slang/)
+👉 [Cómo decir te quiero en coreano](/es/posts/how-to-say-i-love-you-in-korean/) · [Jerga coreana de citas](/es/posts/korean-dating-slang-2026/)
 
 <div class="kcorner">
 

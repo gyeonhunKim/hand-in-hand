@@ -68,4 +68,4 @@ Nama fandom diumumkan oleh agensi masing-masing grup. Kadang grup menambah atau 
 
 ## Dukung fandom-mu 🗳️
 
-Semua grup ini ada di vote harian kami: [vote grupmu](/vote/). Mau nonton mereka? [Cara beli tiket konser di Korea](/id/posts/how-to-buy-kpop-concert-tickets-korea/).
+👑 Siapa bias kamu? Cari tahu di [K-pop bias world cup](/kpop-bias-game/). Mau nonton mereka? [Cara beli tiket konser di Korea](/id/posts/how-to-buy-kpop-concert-tickets-korea/).

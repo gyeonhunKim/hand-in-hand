@@ -59,6 +59,8 @@ YG's first new girl group since BLACKPINK, seven members from three countries, a
 
 <div class="yt" data-img="/photos/cc-grp-babymonster.webp" data-id="x3eqqoZPV_E" data-artist="BABYMONSTER" data-song="CHOOM · Official MV" data-hue="330"></div>
 
+<div class="poll" data-q="Which BABYMONSTER era is your favourite?" data-a="SHEESH" data-b="DRIP" data-c="CHOOM"></div>
+
 ## FAQ
 
 **How do you say BABYMONSTER in Korean?** 베이비몬스터 (*beibimonseuteo*).
@@ -73,6 +75,6 @@ YG's first new girl group since BLACKPINK, seven members from three countries, a
 
 ## Are you a MONSTIEZ? Vote for them 🗳️
 
-One vote per group per day: [vote for BABYMONSTER](/vote/#babymonster).
+👑 Who is your bias? Play our [K-pop bias world cup](/kpop-bias-game/?g=mix-girl): pick 1 of 2 idols until one is left.
 
 More: [NMIXX explained](/posts/who-are-nmixx/) · [K-pop fandom names list](/posts/kpop-fandom-names-list/)
