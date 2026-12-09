@@ -94,4 +94,4 @@ Add **‑(으)ㄴ 거** to a verb: **합격한 거 축하해!** (*hap-gyeo-kan g
 
 ## Related
 
-- [Top 5 Korean compliments](/posts/top5-korean-compliments/) · [How to say thank you](/posts/how-to-say-thank-you-in-korean/)
+- [Top 5 Korean compliments](/posts/how-to-say-pretty-in-korean/) · [How to say thank you](/posts/how-to-say-thank-you-in-korean/)

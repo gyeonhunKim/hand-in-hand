@@ -34,7 +34,7 @@ pubDate: 2026-12-03T12:20:00Z
 남산타워 사랑의 자물쇠, 한강 피크닉, 👉 [익선동](/ko/posts/ikseon-dong-seoul-guide/) · [성수](/ko/posts/seongsu-seoul-guide/)
 
 ## 사랑 표현
-👉 [사랑해 표현](/ko/posts/how-to-say-i-love-you-in-korean/) · [연애 신조어](/ko/posts/top5-korean-dating-slang/)
+👉 [사랑해 표현](/ko/posts/how-to-say-i-love-you-in-korean/) · [연애 신조어](/ko/posts/korean-dating-slang-2026/)
 
 <div class="kcorner">
 

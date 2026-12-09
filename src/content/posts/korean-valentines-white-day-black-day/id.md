@@ -41,7 +41,7 @@ Pasangan menghitung dari hari mereka mulai pacaran: **100일**, 200일, 300일, 
 Gembok cinta di N Seoul Tower, piknik di Sungai Han, kafe hanok di Ikseon-dong 👉 [Panduan Ikseon-dong](/id/posts/ikseon-dong-seoul-guide/) · kafe di Seongsu 👉 [Panduan Seongsu](/id/posts/seongsu-seoul-guide/)
 
 ## Kata-kata cinta
-👉 [Cara bilang aku cinta kamu dalam bahasa Korea](/id/posts/how-to-say-i-love-you-in-korean/) · [Slang kencan Korea](/id/posts/top5-korean-dating-slang/)
+👉 [Cara bilang aku cinta kamu dalam bahasa Korea](/id/posts/how-to-say-i-love-you-in-korean/) · [Slang kencan Korea](/id/posts/korean-dating-slang-2026/)
 
 <div class="kcorner">
 

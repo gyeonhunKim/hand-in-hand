@@ -19,10 +19,15 @@ chmod -R a+rX "$ROOT/releases/$RELEASE"
 MY_IP=$(curl -fsS -4 --max-time 5 https://ifconfig.me 2>/dev/null || hostname -I | awk '{print $1}')
 DNS_IP=$(getent ahostsv4 "$DOMAIN" | awk 'NR==1{print $1}' || true)
 
+# 301s for merged posts (generated from src/data/redirects.json by tools/make_caddy_redirects.mjs, copied by deploy).
+REDIRECTS=""
+[ -s /var/www/koreakorean/redirects.caddy ] && REDIRECTS="    import /var/www/koreakorean/redirects.caddy
+"
+
 SITE_BLOCK="    encode gzip
     @retired path_regexp retired ^/(pt|th|ru|vi)/(.*)$
     redir @retired /{re.retired.2} permanent
-    reverse_proxy /api/* 127.0.0.1:5100
+${REDIRECTS}    reverse_proxy /api/* 127.0.0.1:5100
     root * $ROOT/current
     file_server
     handle_errors {

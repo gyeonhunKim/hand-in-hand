@@ -95,4 +95,4 @@ Tambahkan **‑(으)ㄴ 거** pada kata kerja: **합격한 거 축하해!** (*ha
 
 ## Terkait
 
-- [5 pujian Korea teratas](/id/posts/top5-korean-compliments/) · [Cara mengucapkan terima kasih](/id/posts/how-to-say-thank-you-in-korean/)
+- [5 pujian Korea teratas](/id/posts/how-to-say-pretty-in-korean/) · [Cara mengucapkan terima kasih](/id/posts/how-to-say-thank-you-in-korean/)

@@ -4,6 +4,7 @@
 // so each player has the same chance whatever the rungs look like. Setup can be shared by URL (?p=names&l=label&k=losers).
 import { mk } from '../i18n/tr';
 import Base from '../layouts/Base.astro';
+import LuckGames from './LuckGames.astro';
 import { href, type Lang } from '../i18n/ui';
 interface Props { lang: Lang }
 const { lang } = Astro.props; const tx = mk(lang);
@@ -92,6 +93,8 @@ const counts = [2, 3, 4, 5, 6, 7, 8];
         <button type="button" data-share-game>🔗 {tx('Share game', '게임 공유')}</button>
       </p>
     </section>
+
+    <LuckGames lang={lang} current="ladder-game" />
 
     <section class="lg-info">
       <h2>{tx('How to play', '하는 법')}</h2>

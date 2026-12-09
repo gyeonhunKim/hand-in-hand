@@ -41,7 +41,7 @@ Paare zählen ab dem Tag, an dem sie zusammengekommen sind: **100일**, 200일, 
 Liebesschlösser am N Seoul Tower, Picknicks am Han-Fluss, Hanok-Cafés in Ikseon-dong 👉 [Ikseon-dong-Guide](/de/posts/ikseon-dong-seoul-guide/) · Cafés in Seongsu 👉 [Seongsu-Guide](/de/posts/seongsu-seoul-guide/)
 
 ## Liebesworte
-👉 [Wie du auf Koreanisch „Ich liebe dich“ sagst](/de/posts/how-to-say-i-love-you-in-korean/) · [Koreanischer Dating-Slang](/de/posts/top5-korean-dating-slang/)
+👉 [Wie du auf Koreanisch „Ich liebe dich“ sagst](/de/posts/how-to-say-i-love-you-in-korean/) · [Koreanischer Dating-Slang](/de/posts/korean-dating-slang-2026/)
 
 <div class="kcorner">
 
