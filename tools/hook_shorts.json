@@ -271,5 +271,212 @@
     "min": 3.0
    }
   ]
+ },
+ "hx-subway-korean": {
+  "speed": 1.08,
+  "bgm": "w51-seoul-first-trip.wav",
+  "beats": [
+   {
+    "hook": true,
+    "bg": "art-ai-subway-confused.webp",
+    "dark": 0.2,
+    "cap": "Lost on the Seoul subway? Learn *these 2 words*",
+    "vo": "Lost on the Seoul subway? Just learn these two Korean words.",
+    "cap_y": 1330,
+    "static": true
+   },
+   {
+    "bg": "art-ai-subway-confused.webp",
+    "blur": true,
+    "big": {
+     "card": [
+      "이번 역은",
+      "ibeon yeogeun"
+     ]
+    },
+    "cap": "= *This station is…*",
+    "vo": "{이번 역은}. This station is... and then the station name."
+   },
+   {
+    "bg": "kto-gangnam.webp",
+    "big": {
+     "card": [
+      "내리실 문은",
+      "naerisil muneun"
+     ]
+    },
+    "cap": "= *The doors will open on…*",
+    "vo": "{내리실 문은}. The doors will open on..."
+   },
+   {
+    "bg": "art-ai-subway-confused.webp",
+    "blur": true,
+    "big": {
+     "card": [
+      "왼쪽 · 오른쪽",
+      "oenjjok · oreunjjok"
+     ]
+    },
+    "cap": "*Left* · *right*",
+    "vo": "{왼쪽}, left. {오른쪽}, right."
+   },
+   {
+    "bg": "art-ai-subway-confused.webp",
+    "big": {
+     "emoji": "🚇"
+    },
+    "cap": "Now you'll *never* miss your stop",
+    "vo": "Now you'll never miss your stop."
+   },
+   {
+    "bg": "kto-seoul-night-river.webp",
+    "big": {
+     "emoji": "📌"
+    },
+    "cap": "Save this for Seoul & comment *오른쪽!*",
+    "vo": "Save this for your Seoul trip!",
+    "min": 3.0
+   }
+  ]
+ },
+ "hx-market-korean": {
+  "speed": 1.08,
+  "bgm": "w51-trip-kdrama.wav",
+  "beats": [
+   {
+    "hook": true,
+    "bg": "art-ai-market-bow.webp",
+    "dark": 0.2,
+    "cap": "Do this at a Korean market and *grandmas* will love you",
+    "vo": "Do this at a Korean market, and the grandmas will love you.",
+    "cap_y": 430,
+    "static": true
+   },
+   {
+    "bg": "art-ai-market-bow.webp",
+    "blur": true,
+    "big": {
+     "card": [
+      "안녕하세요",
+      "annyeonghaseyo"
+     ]
+    },
+    "cap": "1. A small bow + *annyeonghaseyo*",
+    "vo": "One. A little bow, and {안녕하세요}."
+   },
+   {
+    "bg": "kto-tteokbokki.webp",
+    "big": {
+     "card": [
+      "이거 얼마예요?",
+      "igeo eolmayeyo?"
+     ]
+    },
+    "cap": "2. *How much is this?*",
+    "vo": "Two. {이거 얼마예요?} How much is this?"
+   },
+   {
+    "bg": "art-ai-market-bow.webp",
+    "blur": true,
+    "big": {
+     "card": [
+      "감사합니다",
+      "gamsahamnida"
+     ]
+    },
+    "cap": "3. Leave with *gamsahamnida*",
+    "vo": "Three. Say {감사합니다} when you leave."
+   },
+   {
+    "bg": "kto-guryongpo-street.webp",
+    "big": {
+     "card": [
+      "많이 파세요",
+      "mani paseyo"
+     ]
+    },
+    "cap": "Bonus: *sell a lot today!*",
+    "vo": "Bonus! {많이 파세요}. It means, sell a lot today. Watch them smile."
+   },
+   {
+    "bg": "art-ai-market-bow.webp",
+    "big": {
+     "emoji": "🛍️"
+    },
+    "cap": "Which one will you try? *Comment!*",
+    "vo": "Which one will you try first? Comment below.",
+    "min": 3.0
+   }
+  ]
+ },
+ "hx-unnie-oppa": {
+  "speed": 1.08,
+  "bgm": "w51-wonyoung.wav",
+  "beats": [
+   {
+    "hook": true,
+    "bg": "art-ai-cafe-korean-study.webp",
+    "dark": 0.2,
+    "cap": "K-pop fans get this *wrong* all the time",
+    "vo": "K-pop fans get this wrong all the time.",
+    "cap_y": 1330,
+    "static": true
+   },
+   {
+    "bg": "art-ai-cafe-korean-study.webp",
+    "blur": true,
+    "big": {
+     "card": [
+      "언니",
+      "eonni"
+     ]
+    },
+    "cap": "Girl → older girl = *unnie*",
+    "vo": "{언니}. A girl calling an older girl."
+   },
+   {
+    "bg": "kto-hongdae.webp",
+    "big": {
+     "card": [
+      "누나",
+      "nuna"
+     ]
+    },
+    "cap": "Boy → older girl = *noona*",
+    "vo": "{누나}. A boy calling an older girl."
+   },
+   {
+    "bg": "art-ai-cafe-korean-study.webp",
+    "blur": true,
+    "big": {
+     "card": [
+      "오빠",
+      "oppa"
+     ]
+    },
+    "cap": "Girl → older guy = *oppa*",
+    "vo": "{오빠}. A girl calling an older guy."
+   },
+   {
+    "bg": "kto-itaewon-street.webp",
+    "big": {
+     "card": [
+      "형",
+      "hyeong"
+     ]
+    },
+    "cap": "Boy → older guy = *hyung*",
+    "vo": "{형}. A boy calling an older guy."
+   },
+   {
+    "bg": "art-ai-cafe-korean-study.webp",
+    "big": {
+     "emoji": "💜"
+    },
+    "cap": "What would *you* call your bias? Comment!",
+    "vo": "So, what would you call your bias? Comment below!",
+    "min": 3.0
+   }
+  ]
  }
 }
