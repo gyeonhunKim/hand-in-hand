@@ -1,8 +1,8 @@
 ---
 title: "K-pop Concerts in Indonesia 2027: BTS at GBK, BIGBANG, ENHYPEN, AKMU, TXT & IU (Jakarta Dates + Tickets)"
 seoTitle: "K-pop Concerts in Jakarta 2026–2027"
-description: "Every confirmed K-pop concert in Jakarta this winter and in 2027: BTS ARIRANG at GBK (26, 27, 29 Dec), BIGBANG at JIS (16 Jan), ENHYPEN at JIS (23 Jan), AKMU (23 Jan), TXT (20 Mar) and IU (reported, May). Venues, prices, ticket sites and tips."
-seoDescription: "K-pop in Jakarta: BTS at GBK (26, 27, 29 Dec), BIGBANG and ENHYPEN at JIS (Jan), AKMU, TXT (20 Mar), IU (May, reported). Venues, prices, tickets."
+description: "Every confirmed K-pop concert in Jakarta this winter and in 2027: BTS ARIRANG at GBK (26, 27, 29 Dec), BIGBANG at JIS (16 Jan), ENHYPEN at JIS (23 Jan), AKMU (23 Jan), TXT (20 Mar) and IU (8–9 May). Venues, prices, ticket sites and tips."
+seoDescription: "K-pop in Jakarta: BTS at GBK (26, 27, 29 Dec), BIGBANG and ENHYPEN at JIS (Jan), AKMU, TXT (20 Mar), IU (8–9 May). Venues, prices, tickets."
 category: idols
 sticker: tower
 image: /photos/art-tickets-blue.webp
@@ -17,6 +17,7 @@ sources:
   - { title: "Indonesia Travel: ENHYPEN World Tour Blood Saga in Jakarta", url: "https://www.indonesia.travel/gb-en/events/event-detail/enhypen-jakarta/" }
   - { title: "SAYS: AKMU Asia tour 2027 dates", url: "https://says.com/my/art-and-music/k-pop-duo-akmu-to-perform-in-kl-in-march-2027" }
   - { title: "kumparan: TXT konser di Jakarta 20 Maret 2027, harga dan cara beli tiket", url: "https://kumparan.com/kumparanhits/txt-bakal-konser-lagi-di-jakarta-20-maret-2027-ini-harga-dan-cara-beli-tiketnya-28f4nCoFNCx" }
+  - { title: "Soompi: IU announces dates and cities for 2027 world tour", url: "https://www.soompi.com/article/1889538wpp/iu-announces-dates-and-cities-for-2027-world-tour" }
   - { title: "CNBC Indonesia: IU umumkan world tour 2027, Jakarta 2 hari di JIS", url: "https://www.cnbcindonesia.com/lifestyle/20261124171831-33-788045/iu-umumkan-world-tour-2027-jakarta-kebagian-2-hari-konser-di-jis" }
 ---
 Jakarta is K-pop's busiest city in Southeast Asia right now: BTS play GBK this month, then BIGBANG and ENHYPEN fill JIS in January. Here's everything confirmed as of **9 December 2026**. 🇮🇩
@@ -32,7 +33,7 @@ Jakarta is K-pop's busiest city in Southeast Asia right now: BTS play GBK this m
 | 23 Jan 2027 | **ENHYPEN** – BLOOD SAGA | Jakarta International Stadium (JIS) |
 | 23 Jan 2027 | **AKMU** – ASIA TOUR 2027 | The Kasablanka Hall |
 | 20 Mar 2027 | **TXT** – STEAL THE WIND | Beach City International Stadium, Ancol |
-| 8–9 May 2027 | **IU** (reported) | Jakarta International Stadium (JIS) |
+| 8–9 May 2027 | **IU** – 2027 world tour | Jakarta International Stadium (JIS) |
 
 ## BTS: ARIRANG (26, 27 and 29 December, GBK)
 
@@ -56,9 +57,9 @@ The sibling duo's ASIA TOUR 2027 starts in Taipei on 16 January and stops at **T
 
 BIGHIT MUSIC announced the Jakarta date on Weverse on 30 November 2026: **Saturday 20 March 2027** at **Beach City International Stadium** in Ancol, North Jakarta. Tickets on **Tiket.com**; reported prices include **Rp3,500,000 (VIP A/B standing)** and **Rp3,750,000 (VVIP)**.
 
-## IU (8–9 May, reported)
+## IU (8–9 May, JIS)
 
-CNBC Indonesia reported on 24 November 2026 that IU's 2027 world tour includes **two days at JIS on 8 and 9 May 2027**, promoted by EDAM Entertainment. Prices and sale dates weren't out yet. We'll update this once the official schedule is published.
+IU's agency EDAM Entertainment announced her 2027 world tour on 23 November 2026, and Jakarta is the last stop of the first leg: **two nights at JIS on 8 and 9 May 2027**. Prices and sale dates weren't out yet at the time of writing. All dates: [IU world tour 2027](/posts/iu-world-tour-2027/)
 
 <figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Illustration: KChingu</figcaption></figure>
 
@@ -83,7 +84,7 @@ Coming from another city? Book a free-cancellation room the day you get your tic
 26, 27 and 29 December 2026 at Gelora Bung Karno (GBK) Main Stadium, as part of the ARIRANG world tour. Tickets were sold on Tiket.com and are reported sold out.
 
 **Which K-pop concerts are at JIS in 2027?**
-BIGBANG on 16 January, ENHYPEN on 23 January, and IU on 8–9 May 2027 (reported by CNBC Indonesia; official schedule pending).
+BIGBANG on 16 January, ENHYPEN on 23 January, and IU on 8–9 May 2027.
 
 **How much are ENHYPEN tickets in Jakarta?**
 From Rp1,450,000 (CAT 7) to Rp3,650,000 (VIP A & B), before tax and platform fees, on Loket.com.
