@@ -436,9 +436,40 @@ def korean_table():
     save(im, 'art-korean-table')
 
 
+def gadget_desk():
+    """Gadget flat lay: foldable phone, earbuds case, fitness band, 3-in-1 charger stand, suction mount (no logos, no text)."""
+    im = grad((236, 232, 246), (214, 208, 232)); d = ImageDraw.Draw(im)
+    d.rounded_rectangle([90, 150, 470, 650], radius=36, fill=(40, 42, 54)); d.line([(280, 160), (280, 640)], fill=(70, 72, 88), width=6)   # open foldable
+    d.rounded_rectangle([110, 170, 450, 630], radius=26, fill=(120, 150, 230)); d.line([(280, 170), (280, 630)], fill=(150, 175, 240), width=4)
+    for i, c in enumerate([(255, 140, 180), (255, 210, 110), (130, 220, 190), (190, 150, 255)]):
+        x, y = 140 + (i % 2) * 160, 210 + (i // 2) * 120; d.rounded_rectangle([x, y, x + 120, y + 90], radius=18, fill=c)
+    d.rounded_rectangle([560, 450, 760, 620], radius=60, fill=(250, 250, 252)); d.line([(570, 510), (750, 510)], fill=(215, 215, 225), width=4)   # earbuds case
+    d.ellipse([650, 560, 670, 580], fill=(120, 220, 150))
+    d.rounded_rectangle([830, 520, 1130, 600], radius=40, fill=(255, 170, 200)); d.rounded_rectangle([930, 500, 1030, 620], radius=26, fill=(40, 42, 54))   # band
+    d.rounded_rectangle([945, 515, 1015, 605], radius=16, fill=(90, 200, 240))
+    d.rounded_rectangle([600, 360, 1120, 400], radius=20, fill=(250, 250, 252)); d.rectangle([840, 140, 880, 370], fill=(250, 250, 252))   # 3-in-1 stand
+    d.ellipse([780, 110, 940, 270], fill=(250, 250, 252)); d.ellipse([805, 135, 915, 245], outline=(200, 200, 215), width=6)
+    d.ellipse([640, 300, 720, 360], fill=(230, 230, 238)); d.ellipse([1010, 300, 1090, 360], fill=(230, 230, 238))
+    d.ellipse([560, 700, 720, 780], fill=(60, 60, 72)); d.rectangle([625, 670, 655, 720], fill=(60, 60, 72)); d.ellipse([595, 650, 685, 690], fill=(90, 90, 105))   # suction mount
+    save(im, 'art-gadget-desk')
+
+
+def phone_battery():
+    """Phone with a big battery symbol and a small screwdriver (repair mood, no logos, no text)."""
+    im = grad((214, 240, 228), (186, 224, 206)); d = ImageDraw.Draw(im)
+    d.rounded_rectangle([420, 90, 780, 730], radius=56, fill=(36, 38, 48)); d.rounded_rectangle([440, 110, 760, 710], radius=42, fill=(250, 250, 252))
+    d.rounded_rectangle([555, 130, 645, 158], radius=14, fill=(36, 38, 48))
+    d.rounded_rectangle([500, 280, 700, 560], radius=22, outline=(36, 38, 48), width=14); d.rounded_rectangle([565, 250, 635, 284], radius=8, fill=(36, 38, 48))
+    d.rounded_rectangle([522, 470, 678, 540], radius=10, fill=(250, 90, 80))
+    d.polygon([(610, 310), (560, 420), (600, 420), (585, 500), (645, 380), (605, 380)], fill=(255, 200, 60))
+    d.rounded_rectangle([850, 520, 1080, 556], radius=18, fill=(240, 120, 100)); d.rectangle([1080, 530, 1180, 546], fill=(170, 175, 190))
+    for x, y, c in [(150, 200, (255, 236, 120)), (230, 560, (255, 170, 200)), (980, 220, (170, 200, 250))]: d.ellipse([x, y, x + 60, y + 60], fill=c)
+    save(im, 'art-phone-battery')
+
+
 if __name__ == '__main__':
     for fn in (lightstick_ocean, music_stage, seoul_rooftop, convenience_store, han_river, noraebang, photocards, rain_umbrella,
-               confetti_stage, album_stack, hearts, calendar, dance_floor, talk_show, film_reel, snack_shelf, snack_table, study_desk, speech_bubbles, skincare_shelf, subway_map, suitcase_trip, korean_table): fn()
+               confetti_stage, album_stack, hearts, calendar, dance_floor, talk_show, film_reel, snack_shelf, snack_table, study_desk, speech_bubbles, skincare_shelf, subway_map, suitcase_trip, korean_table, gadget_desk, phone_battery): fn()
     tickets('art-tickets-blue', (16, 24, 60), (30, 50, 110), (120, 170, 255), 21)
     tickets('art-tickets-orange', (60, 24, 16), (110, 50, 30), (255, 170, 90), 22)
     tickets('art-tickets-green', (14, 50, 40), (30, 96, 80), (130, 230, 180), 23)
