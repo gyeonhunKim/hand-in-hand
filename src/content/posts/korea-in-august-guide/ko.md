@@ -67,6 +67,6 @@ sources:
 
 ## 8월, 가도 될까?
 
-**바다와 밤 문화라면 좋아요.** 서울을 하루 종일 걷는 여행이라면 힘들어요. 여름에만 갈 수 있다면(유럽 방학!) **항공권과 숙소는 일찍**, 한낮은 실내로, 태풍 대비 하루 여유를. 8월 말부터는 가격이 다시 내려가요. [7월 한국](/ko/posts/korea-in-july-guide/) · [한국 여행 가기 좋은 때](/ko/posts/best-time-to-visit-korea/) · [한국 여행 경비](/ko/posts/korea-travel-budget/)
+**바다와 밤 문화라면 좋아요.** 서울을 하루 종일 걷는 여행이라면 힘들어요. 여름에만 갈 수 있다면(유럽 방학!) **항공권과 숙소는 일찍**, 한낮은 실내로, 태풍 대비 하루 여유를. 8월 말부터는 가격이 다시 내려가요. [7월 한국](/ko/posts/korea-in-july-guide/) · [9월 한국](/ko/posts/korea-in-september-guide/) · [한국 여행 가기 좋은 때](/ko/posts/best-time-to-visit-korea/) · [한국 여행 경비](/ko/posts/korea-travel-budget/)
 
 *공휴일, 축제 날짜, 태풍은 해마다 달라지니 가기 전에 확인하세요.*

@@ -8,7 +8,7 @@ export const POST_STAYS: Record<string, string[]> = {
   // 12-07 new guides
   'myeongdong-where-to-eat-route': ['seoul'], 'gangnam-where-to-eat-route': ['seoul'], 'hongdae-where-to-eat-route': ['seoul'], 'seongsu-where-to-eat-route': ['seoul'],
   'itaewon-where-to-eat-route': ['seoul'], 'kdrama-fan-trip-seoul-3-days': ['seoul'], 'bts-arirang-tour-korea-guide': ['busan', 'seoul'], 'snow-day-trips-from-seoul': ['seoul'],
-  'korea-in-april-guide': ['seoul', 'busan'], 'korea-in-may-guide': ['seoul', 'busan'], 'korea-in-june-guide': ['seoul', 'busan'], 'korea-in-july-guide': ['seoul', 'busan'], 'korea-in-august-guide': ['seoul', 'busan'], 'korea-top-50-tier-list': ['seoul', 'busan', 'jeju'],
+  'korea-in-april-guide': ['seoul', 'busan'], 'korea-in-may-guide': ['seoul', 'busan'], 'korea-in-june-guide': ['seoul', 'busan'], 'korea-in-july-guide': ['seoul', 'busan'], 'korea-in-august-guide': ['seoul', 'busan'], 'korea-in-september-guide': ['seoul', 'busan'], 'korea-in-october-guide': ['seoul', 'busan'], 'korea-in-november-guide': ['seoul', 'busan'], 'korea-in-december-guide': ['seoul', 'busan'], 'flights-from-europe-to-korea-prices': ['seoul'], 'korea-top-50-tier-list': ['seoul', 'busan', 'jeju'],
   'where-to-stay-in-seoul': ['seoul'], 'seoul-5-day-itinerary': ['seoul'], 'top5-things-to-do-in-seoul': ['seoul'], 'seoul-night-views': ['seoul'],
   'seoul-palaces-guide': ['seoul'], 'seoul-kpop-places-guide': ['seoul'], 'korea-trip-planning-guide': ['seoul', 'busan'], 'korea-7-day-itinerary': ['seoul', 'gyeongju', 'busan'],
   'incheon-airport-to-seoul': ['seoul'], 'solo-travel-korea': ['seoul'], 'best-places-solo-travel-korea': ['seoul', 'busan', 'jeonju', 'gangneung', 'jeju'],
