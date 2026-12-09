@@ -173,6 +173,34 @@ app.MapPost("/api/votes", (VoteIn input, HttpContext http) =>
     return Results.Ok(VoteState(input.Board, voter));
 });
 
+// K-pop bias world cup (/kpop-bias-game/): one row per finished game and one per 1:1 match, so the site can show
+// each member's win share and 1:1 win rate (week / month / all time). No sign-in; voter = the same salted hash as votes.
+// Limits: 30 games per voter and 150 per network per day; a game is 3-127 matches between valid item ids.
+var wcCache = new ConcurrentDictionary<string, (DateTime At, object Data)>();
+app.MapPost("/api/worldcup", (WorldCupIn input, HttpContext http) =>
+{
+    var m = input.Matches;
+    if (!Rules.ItemPattern.IsMatch(input.Set ?? "") || m is null || m.Length < 3 || m.Length > 127) return Results.BadRequest();
+    if (m.Any(x => x is null || x.Length != 2 || !Rules.ItemPattern.IsMatch(x[0] ?? "") || !Rules.ItemPattern.IsMatch(x[1] ?? "") || x[0] == x[1])) return Results.BadRequest();
+    // A real bracket: n players, n-1 matches, every loser loses once, the last winner never loses.
+    var losers = m.Select(x => x[1]).ToList(); var champ = m[^1][0];
+    if (losers.Distinct().Count() != losers.Count || losers.Contains(champ)) return Results.BadRequest();
+    var voter = Voter4Votes(http); var ip = IpKey(http);
+    if (db.WorldCupGamesToday(voter, ip) is var (mine, net) && (mine >= 30 || net >= 150)) return Results.StatusCode(429);
+    db.AddWorldCup(input.Set!, champ, m.Select(x => (x[0], x[1])).ToList(), voter, ip);
+    wcCache.Clear();
+    return Results.Ok(new { ok = true });
+});
+app.MapGet("/api/worldcup/stats", (string? period) =>
+{
+    var p = period is "week" or "all" ? period : "month";
+    if (wcCache.TryGetValue(p, out var c) && DateTime.UtcNow - c.At < TimeSpan.FromSeconds(60)) return Results.Ok(c.Data);
+    var since = p switch { "week" => DateTime.UtcNow.AddDays(-6).ToString("yyyy-MM-dd"), "all" => "0000", _ => DateTime.UtcNow.ToString("yyyy-MM-01") };
+    var data = db.WorldCupStats(since);
+    wcCache[p] = (DateTime.UtcNow, data);
+    return Results.Ok(data);
+});
+
 // Most loved pages (reactions + comments), for the "popular" box on the home page.
 app.MapGet("/api/popular", (int? limit) => Results.Ok(db.Popular(Math.Clamp(limit ?? 6, 1, 20))));
 
@@ -330,6 +358,7 @@ app.Run();
 
 record ReactionIn(string Page, string Kind);
 record VoteIn(string Board, string? Item);
+record WorldCupIn(string? Set, string[][]? Matches);
 record HitIn(string? Path, string? Ref, string? Utm, string? Tz, bool? Wd);
 record OutIn(string? Path, string? Host, string? Box);
 record CommentIn(string Page, string? Name, string? Text, string? Website, string? Password);
@@ -400,6 +429,10 @@ sealed class Db
             CREATE INDEX IF NOT EXISTS ix_votes_ip ON votes(ip, day);
             CREATE TABLE IF NOT EXISTS outclicks (day TEXT NOT NULL, path TEXT NOT NULL, host TEXT NOT NULL, box TEXT NOT NULL DEFAULT '', clicks INTEGER NOT NULL DEFAULT 0, PRIMARY KEY (day, path, host, box));
             CREATE TABLE IF NOT EXISTS tzs (day TEXT NOT NULL, tz TEXT NOT NULL, views INTEGER NOT NULL DEFAULT 0, PRIMARY KEY (day, tz));
+            CREATE TABLE IF NOT EXISTS wc_games (id INTEGER PRIMARY KEY AUTOINCREMENT, day TEXT NOT NULL, set_id TEXT NOT NULL, winner TEXT NOT NULL, voter TEXT NOT NULL, ip TEXT NOT NULL);
+            CREATE INDEX IF NOT EXISTS ix_wc_games_day ON wc_games(day);
+            CREATE TABLE IF NOT EXISTS wc_matches (game INTEGER NOT NULL, day TEXT NOT NULL, winner TEXT NOT NULL, loser TEXT NOT NULL);
+            CREATE INDEX IF NOT EXISTS ix_wc_matches_day ON wc_matches(day);
             """);
         var cols = Query("PRAGMA table_info(comments)", r => r.GetString(1)).ToHashSet();
         if (!cols.Contains("pw_hash")) Exec("ALTER TABLE comments ADD COLUMN pw_hash TEXT");
@@ -465,6 +498,32 @@ sealed class Db
     public List<string> VotedToday(string board, string voter) =>
         Query("SELECT item FROM votes WHERE board=$b AND voter=$v AND day=$d", r => r.GetString(0), ("$b", board), ("$v", voter), ("$d", Today()));
     public long IpVotesToday(string ip) => Query("SELECT COUNT(*) FROM votes WHERE ip=$i AND day=$d", r => r.GetInt64(0), ("$i", ip), ("$d", Today()))[0];
+    public (long Mine, long Net) WorldCupGamesToday(string voter, string ip) =>
+        Query("SELECT COALESCE(SUM(voter=$v),0), COUNT(*) FROM wc_games WHERE day=$d AND (voter=$v OR ip=$i)", r => (r.GetInt64(0), r.GetInt64(1)), ("$v", voter), ("$i", ip), ("$d", Today()))[0];
+    public void AddWorldCup(string set, string winner, List<(string W, string L)> matches, string voter, string ip)
+    {
+        using var c = Open(); using var tx = c.BeginTransaction();
+        using var g = c.CreateCommand(); g.Transaction = tx;
+        g.CommandText = "INSERT INTO wc_games(day, set_id, winner, voter, ip) VALUES($d,$s,$w,$v,$i) RETURNING id";
+        g.Parameters.AddWithValue("$d", Today()); g.Parameters.AddWithValue("$s", set); g.Parameters.AddWithValue("$w", winner); g.Parameters.AddWithValue("$v", voter); g.Parameters.AddWithValue("$i", ip);
+        var id = (long)g.ExecuteScalar()!;
+        using var m = c.CreateCommand(); m.Transaction = tx;
+        m.CommandText = "INSERT INTO wc_matches(game, day, winner, loser) VALUES($g,$d,$w,$l)";
+        var pg = m.Parameters.AddWithValue("$g", id); var pd = m.Parameters.AddWithValue("$d", Today());
+        var pw = m.Parameters.Add("$w", SqliteType.Text); var pl = m.Parameters.Add("$l", SqliteType.Text);
+        foreach (var (w, l) in matches) { pw.Value = w; pl.Value = l; m.ExecuteNonQuery(); }
+        tx.Commit();
+    }
+    /// <summary>World cup totals since a day ("yyyy-MM-dd"): games, wins per item, and [won, played] 1:1 matches per item.</summary>
+    public object WorldCupStats(string since)
+    {
+        var games = Query("SELECT COUNT(*) FROM wc_games WHERE day >= $s", r => r.GetInt64(0), ("$s", since))[0];
+        var wins = Query("SELECT winner, COUNT(*) FROM wc_games WHERE day >= $s GROUP BY winner", r => (r.GetString(0), r.GetInt64(1)), ("$s", since)).ToDictionary(x => x.Item1, x => x.Item2);
+        var won = Query("SELECT winner, COUNT(*) FROM wc_matches WHERE day >= $s GROUP BY winner", r => (r.GetString(0), r.GetInt64(1)), ("$s", since)).ToDictionary(x => x.Item1, x => x.Item2);
+        var lost = Query("SELECT loser, COUNT(*) FROM wc_matches WHERE day >= $s GROUP BY loser", r => (r.GetString(0), r.GetInt64(1)), ("$s", since)).ToDictionary(x => x.Item1, x => x.Item2);
+        var matches = won.Keys.Union(lost.Keys).ToDictionary(k => k, k => new[] { won.GetValueOrDefault(k), won.GetValueOrDefault(k) + lost.GetValueOrDefault(k) });
+        return new { since, games, wins, matches };
+    }
     public void AddVote(string board, string item, string voter, string ip) =>
         Exec("INSERT OR IGNORE INTO votes(board, item, voter, ip, day) VALUES($b,$i,$v,$ip,$d)", ("$b", board), ("$i", item), ("$v", voter), ("$ip", ip), ("$d", Today()));
 
