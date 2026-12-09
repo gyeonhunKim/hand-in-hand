@@ -38,6 +38,16 @@ const SETS = {
       { type: 'end', h: 'Your first<br>concert? 🎤', cta: '📌 Save this before the show<br>Free printable cheat sheet: <b>kchingu.net/free</b><br>Full concert guide: link in bio' },
     ],
   },
+  // From kpop-concerts-indonesia-2027, -philippines-2027, -india-2027 (en), merged 12-09. Windsor-only IG post.
+  'asia-concerts-en': {
+    c: '#4c3fd1', slides: [
+      { type: 'cover', kicker: 'K-pop concerts · 콘서트', h: 'K-pop is coming<br>to Asia', ko: '2026–2027', lead: 'Jakarta, Manila, New Delhi: every confirmed date in 5 slides →' },
+      { h: 'Jakarta 🇮🇩', rows: [['26, 27, 29 Dec', 'BTS · ARIRANG · GBK Main Stadium'], ['16 Jan', 'BIGBANG · 20th anniversary tour · JIS'], ['23 Jan', 'ENHYPEN · BLOOD SAGA · JIS'], ['23 Jan', 'AKMU · Asia tour · The Kasablanka Hall'], ['20 Mar', 'TXT · STEAL THE WIND · Ancol']] },
+      { h: 'Manila & Cebu 🇵🇭', rows: [['29 Jan', 'KATSEYE · SM Mall of Asia Arena'], ['7 Feb', 'KATSEYE · SM Seaside Arena, Cebu'], ['20 Feb', 'BIGBANG · XX : COSMOS · Parañaque'], ['20 Feb', 'Young K (DAY6) · Quezon City'], ['13, 14, 16 Mar', 'BTS · ARIRANG · Philippine Sports Stadium, Bulacan']] },
+      { h: 'India 🇮🇳', rows: [['24 Jan', 'KATSEYE · Lollapalooza India, Mumbai'], ['27–28 Mar', 'Weverse Con Festival · New Delhi (Dwarka)'], ['Line-up', 'ENHYPEN, TXT, LE SSERAFIM, Hwasa and more']] },
+      { type: 'end', h: 'Which show<br>are you going to? 👇', cta: '📌 Save this for ticketing day<br>Venues, ticket sites & tips for each country: <b>link in bio</b> · kchingu.net<br><span style="font-size:30px;opacity:.7">Dates as announced. Check before you buy.</span>' },
+    ],
+  },
 };
 
 const css = (c) => `
