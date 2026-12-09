@@ -620,7 +620,7 @@
     "vid": "promo-video/public/clips/grok-host-spicy-tteokbokki.mp4",
     "vid_at": 3.0,
     "dark": 0.2,
-    "cap": "Your spice level, 1 to 10? Comment! 🌶️",
+    "cap": "Your spice level, 1 to 10? Comment!",
     "vo": "Your spice level, one to ten? Tell me in the comments!",
     "cap_y": 1450,
     "min": 3.0
@@ -821,7 +821,7 @@
     "vid": "promo-video/public/clips/grok-host-hanriver-picnic.mp4",
     "vid_at": 4.0,
     "dark": 0.2,
-    "cap": "Would *you* try this? 🍜 Comment!",
+    "cap": "Would *you* try this?  Comment!",
     "vo": "Would you try this? Tell me in the comments!",
     "cap_y": 1450,
     "min": 3.0
@@ -890,6 +890,408 @@
     "dark": 0.2,
     "cap": "Did you know this? *Yes* or *no*? Comment!",
     "vo": "Did you know this? Yes or no? Comment!",
+    "cap_y": 1450,
+    "min": 3.0
+   }
+  ]
+ },
+ "hx-concert-tips": {
+  "speed": 1.08,
+  "bgm": "w51-concert-korean.wav",
+  "beats": [
+   {
+    "hook": true,
+    "vid": "promo-video/public/clips/grok-host-concert-queue.mp4",
+    "vid_at": 0,
+    "dark": 0.12,
+    "cap": "First K-pop concert in Seoul? *Don't forget this*",
+    "vo": "First K-pop concert in Seoul? Don't forget this.",
+    "cap_y": 1450,
+    "min": 2.6
+   },
+   {
+    "vid": "promo-video/public/clips/grok-host-concert-queue.mp4",
+    "vid_at": 1.5,
+    "blur": true,
+    "dark": 0.5,
+    "big": {
+     "card": [
+      "신분증",
+      "sin-bun-jeung"
+     ]
+    },
+    "cap": "Bring your *ID / passport*: tickets are often checked",
+    "vo": "Bring your ID. {신분증}. Tickets are often checked against your name."
+   },
+   {
+    "vid": "promo-video/public/clips/grok-host-concert-queue.mp4",
+    "vid_at": 2.6,
+    "blur": true,
+    "dark": 0.5,
+    "big": {
+     "card": [
+      "MD",
+      "merch line"
+     ]
+    },
+    "cap": "Merch lines start *hours* early",
+    "vo": "Merch lines can start hours before the show. Go early."
+   },
+   {
+    "vid": "promo-video/public/clips/grok-host-concert-queue.mp4",
+    "vid_at": 3.6,
+    "blur": true,
+    "dark": 0.5,
+    "big": {
+     "card": [
+      "응원법",
+      "eung-won-beop"
+     ]
+    },
+    "cap": "Learn the *fan chant* before you go",
+    "vo": "And learn the fan chant, {응원법}, before you go."
+   },
+   {
+    "vid": "promo-video/public/clips/grok-host-concert-queue.mp4",
+    "vid_at": 4.4,
+    "dark": 0.2,
+    "cap": "Whose concert is on *your* list? Comment!",
+    "vo": "Whose concert is on your list? Comment below!",
+    "cap_y": 1450,
+    "min": 3.0
+   }
+  ]
+ },
+ "hx-birthday-cafe": {
+  "speed": 1.08,
+  "bgm": "w51-wonyoung.wav",
+  "beats": [
+   {
+    "hook": true,
+    "vid": "promo-video/public/clips/grok-host-birthday-cafe.mp4",
+    "vid_at": 0,
+    "dark": 0.12,
+    "cap": "K-pop fans in Korea do *this* for idol birthdays",
+    "vo": "K-pop fans in Korea do this for idol birthdays.",
+    "cap_y": 1450,
+    "min": 2.6
+   },
+   {
+    "vid": "promo-video/public/clips/grok-host-birthday-cafe.mp4",
+    "vid_at": 1.5,
+    "blur": true,
+    "dark": 0.5,
+    "big": {
+     "card": [
+      "생일카페",
+      "saeng-il ka-pe"
+     ]
+    },
+    "cap": "*Birthday café*: fans decorate a whole cafe",
+    "vo": "{생일카페}. Fans rent and decorate a whole cafe."
+   },
+   {
+    "vid": "promo-video/public/clips/grok-host-birthday-cafe.mp4",
+    "vid_at": 2.6,
+    "blur": true,
+    "dark": 0.5,
+    "big": {
+     "card": [
+      "컵홀더",
+      "keop-hol-deo"
+     ]
+    },
+    "cap": "Buy a drink, get a *cup sleeve*",
+    "vo": "Buy a drink, and you get a special cup sleeve. {컵홀더}."
+   },
+   {
+    "vid": "promo-video/public/clips/grok-host-birthday-cafe.mp4",
+    "vid_at": 3.6,
+    "blur": true,
+    "dark": 0.5,
+    "big": {
+     "card": [
+      "특전",
+      "teuk-jeon"
+     ]
+    },
+    "cap": "Plus free *goodies*",
+    "vo": "Plus free goodies. {특전}."
+   },
+   {
+    "vid": "promo-video/public/clips/grok-host-birthday-cafe.mp4",
+    "vid_at": 4.0,
+    "dark": 0.2,
+    "cap": "Whose birthday café would *you* visit?",
+    "vo": "Whose birthday cafe would you visit? Comment!",
+    "cap_y": 1450,
+    "min": 3.0
+   }
+  ]
+ },
+ "hx-bukchon-rule": {
+  "speed": 1.08,
+  "bgm": "w51-seoul-first-trip.wav",
+  "beats": [
+   {
+    "hook": true,
+    "vid": "promo-video/public/clips/grok-host-bukchon-quiet.mp4",
+    "vid_at": 0,
+    "dark": 0.12,
+    "cap": "Don't visit this Seoul spot *after 5pm*",
+    "vo": "Don't visit this Seoul spot after five p.m.",
+    "cap_y": 1450,
+    "min": 2.6
+   },
+   {
+    "vid": "promo-video/public/clips/grok-host-bukchon-quiet.mp4",
+    "vid_at": 1.5,
+    "blur": true,
+    "dark": 0.5,
+    "big": {
+     "card": [
+      "북촌 한옥마을",
+      "buk-chon ha-nok-ma-eul"
+     ]
+    },
+    "cap": "*Bukchon Hanok Village*: people live here",
+    "vo": "{북촌 한옥마을}. Real people live here."
+   },
+   {
+    "vid": "promo-video/public/clips/grok-host-bukchon-quiet.mp4",
+    "vid_at": 2.6,
+    "blur": true,
+    "dark": 0.5,
+    "big": {
+     "card": [
+      "10:00–17:00",
+      "tourist hours"
+     ]
+    },
+    "cap": "Red zone: tourists *10am–5pm* only",
+    "vo": "In the red zone, tourists can visit only from ten to five."
+   },
+   {
+    "vid": "promo-video/public/clips/grok-host-bukchon-quiet.mp4",
+    "vid_at": 3.6,
+    "blur": true,
+    "dark": 0.5,
+    "big": {
+     "card": [
+      "조용히",
+      "jo-yong-hi"
+     ]
+    },
+    "cap": "Fine up to *₩100,000*. Keep it quiet!",
+    "vo": "Break it and you can be fined. So keep it quiet. {조용히}."
+   },
+   {
+    "vid": "promo-video/public/clips/grok-host-bukchon-quiet.mp4",
+    "vid_at": 4.4,
+    "dark": 0.2,
+    "cap": "Did you know? Check before you go!",
+    "vo": "Did you know this? Check before you go!",
+    "cap_y": 1450,
+    "min": 3.0
+   }
+  ]
+ },
+ "hx-first-seoul": {
+  "speed": 1.08,
+  "bgm": "w51-trip-cost.wav",
+  "beats": [
+   {
+    "hook": true,
+    "vid": "promo-video/public/clips/grok-host-airport-confused.mp4",
+    "vid_at": 0,
+    "dark": 0.12,
+    "cap": "Just landed in Seoul and *Google Maps* is useless?",
+    "vo": "Just landed in Seoul and Google Maps is useless?",
+    "cap_y": 1450,
+    "min": 2.6
+   },
+   {
+    "vid": "promo-video/public/clips/grok-host-airport-confused.mp4",
+    "vid_at": 1.5,
+    "blur": true,
+    "dark": 0.5,
+    "big": {
+     "card": [
+      "네이버 지도",
+      "Naver Map"
+     ]
+    },
+    "cap": "Use *Naver Map* or *KakaoMap*",
+    "vo": "Download {네이버 지도}, Naver Map, or KakaoMap."
+   },
+   {
+    "vid": "promo-video/public/clips/grok-host-airport-confused.mp4",
+    "vid_at": 2.6,
+    "blur": true,
+    "dark": 0.5,
+    "big": {
+     "card": [
+      "티머니",
+      "T-money"
+     ]
+    },
+    "cap": "Get a *T-money* card at a convenience store",
+    "vo": "Get a {티머니} card at any convenience store, for subway and bus."
+   },
+   {
+    "vid": "promo-video/public/clips/grok-host-airport-confused.mp4",
+    "vid_at": 3.6,
+    "blur": true,
+    "dark": 0.5,
+    "big": {
+     "card": [
+      "현금",
+      "hyeon-geum"
+     ]
+    },
+    "cap": "Keep a little *cash* for street food",
+    "vo": "And keep a little cash, {현금}, for street food."
+   },
+   {
+    "vid": "promo-video/public/clips/grok-host-airport-confused.mp4",
+    "vid_at": 4.6,
+    "dark": 0.2,
+    "cap": "First time in Korea? Tell me your *plan*!",
+    "vo": "First time in Korea? Tell me your plan in the comments!",
+    "cap_y": 1450,
+    "min": 3.0
+   }
+  ]
+ },
+ "hx-seoul-winter": {
+  "speed": 1.08,
+  "bgm": "w51-seoul-winter.wav",
+  "beats": [
+   {
+    "hook": true,
+    "vid": "promo-video/public/clips/grok-host-winter-palace.mp4",
+    "vid_at": 0,
+    "dark": 0.12,
+    "cap": "Seoul in winter is *colder* than you think",
+    "vo": "Seoul in winter is colder than you think.",
+    "cap_y": 1450,
+    "min": 2.6
+   },
+   {
+    "vid": "promo-video/public/clips/grok-host-winter-palace.mp4",
+    "vid_at": 1.5,
+    "blur": true,
+    "dark": 0.5,
+    "big": {
+     "card": [
+      "영하 10도",
+      "yeong-ha sip-do"
+     ]
+    },
+    "cap": "Cold waves can hit *−10°C*",
+    "vo": "Cold waves can hit minus ten. {영하 10도}."
+   },
+   {
+    "vid": "promo-video/public/clips/grok-host-winter-palace.mp4",
+    "vid_at": 2.6,
+    "blur": true,
+    "dark": 0.5,
+    "big": {
+     "card": [
+      "롱패딩",
+      "rong-pae-ding"
+     ]
+    },
+    "cap": "Locals wear a *long padded coat*",
+    "vo": "Locals wear a long padded coat. {롱패딩}."
+   },
+   {
+    "vid": "promo-video/public/clips/grok-host-winter-palace.mp4",
+    "vid_at": 3.6,
+    "blur": true,
+    "dark": 0.5,
+    "big": {
+     "card": [
+      "핫팩",
+      "hat-paek"
+     ]
+    },
+    "cap": "Hand warmers at every *convenience store*",
+    "vo": "And grab hand warmers, {핫팩}, at any convenience store."
+   },
+   {
+    "vid": "promo-video/public/clips/grok-host-winter-palace.mp4",
+    "vid_at": 4.4,
+    "dark": 0.2,
+    "cap": "Snow or no snow? When are *you* visiting?",
+    "vo": "Would you visit Seoul in winter? Comment!",
+    "cap_y": 1450,
+    "min": 3.0
+   }
+  ]
+ },
+ "hx-jjimjilbang": {
+  "speed": 1.08,
+  "bgm": "w52-tangsuyuk.wav",
+  "beats": [
+   {
+    "hook": true,
+    "vid": "promo-video/public/clips/grok-host-jjimjilbang.mp4",
+    "vid_at": 0,
+    "dark": 0.12,
+    "cap": "Korean sauna snacks you *have* to try",
+    "vo": "Korean sauna snacks you have to try.",
+    "cap_y": 1450,
+    "min": 2.6
+   },
+   {
+    "vid": "promo-video/public/clips/grok-host-jjimjilbang.mp4",
+    "vid_at": 1.5,
+    "blur": true,
+    "dark": 0.5,
+    "big": {
+     "card": [
+      "식혜",
+      "sik-hye"
+     ]
+    },
+    "cap": "*Sikhye*: sweet rice drink, ice cold",
+    "vo": "{식혜}. Sweet rice drink, ice cold."
+   },
+   {
+    "vid": "promo-video/public/clips/grok-host-jjimjilbang.mp4",
+    "vid_at": 2.6,
+    "blur": true,
+    "dark": 0.5,
+    "big": {
+     "card": [
+      "맥반석 계란",
+      "maek-ban-seok gye-ran"
+     ]
+    },
+    "cap": "*Baked eggs*: brown and smoky",
+    "vo": "{맥반석 계란}. Baked eggs, brown and smoky."
+   },
+   {
+    "vid": "promo-video/public/clips/grok-host-jjimjilbang.mp4",
+    "vid_at": 3.6,
+    "blur": true,
+    "dark": 0.5,
+    "big": {
+     "card": [
+      "양머리",
+      "yang-meo-ri"
+     ]
+    },
+    "cap": "And the *sheep-head towel*!",
+    "vo": "And don't forget the sheep head towel. {양머리}."
+   },
+   {
+    "vid": "promo-video/public/clips/grok-host-jjimjilbang.mp4",
+    "vid_at": 3.0,
+    "dark": 0.2,
+    "cap": "Sikhye or eggs? Pick one!",
+    "vo": "Sikhye or eggs? Pick one in the comments!",
     "cap_y": 1450,
     "min": 3.0
    }
