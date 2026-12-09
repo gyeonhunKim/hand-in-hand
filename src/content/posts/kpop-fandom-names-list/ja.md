@@ -68,4 +68,4 @@ K-POPのグループには必ず**ファンダム名**（팬덤명、ペンド�
 
 ## ファンダムを応援しよう 🗳️
 
-これらのグループはすべて毎日のファン投票に参加しています: [推しグループに投票](/vote/)。見に行くなら: [韓国でコンサートチケットを買う方法](/ja/posts/how-to-buy-kpop-concert-tickets-korea/)
+👑 あなたの推しは誰？[K-POP推しワールドカップ](/kpop-bias-game/)で決めよう。見に行くなら: [韓国でコンサートチケットを買う方法](/ja/posts/how-to-buy-kpop-concert-tickets-korea/)

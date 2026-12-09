@@ -57,7 +57,7 @@ sources:
 
 ## Are you a FEARNOT? Vote for them 🗳️
 
-One vote per group per day: [vote for LE SSERAFIM](/vote/#le-sserafim).
+👑 Who is your LE SSERAFIM bias? Find out in our [LE SSERAFIM bias world cup](/kpop-bias-game/?g=le-sserafim): pick 1 of 2 until one member is left.
 
 More: [IVE explained](/posts/who-are-ive/) · [ITZY explained](/posts/who-are-itzy/) · [aespa's Ningning](/posts/who-is-aespa-ningning/)
 

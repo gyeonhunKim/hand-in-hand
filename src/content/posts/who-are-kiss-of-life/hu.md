@@ -61,7 +61,7 @@ Magabiztos, R&B-s hangulatú, és élőben nagyon jó: ez a **KISS OF LIFE** (�
 
 ## KISSY vagy? Szavazz rájuk 🗳️
 
-Csapatonként naponta egy szavazat: [szavazz a KISS OF LIFE-ra](/vote/#kiss-of-life).
+👑 Ki a kedvenc idolod? Játszd a [K-pop bias-világbajnokságot](/kpop-bias-game/?g=mix-girl): kettőből válassz egyet, amíg egy marad.
 
 Továbbiak: [Kik a STAYC?](/hu/posts/who-are-stayc/) · [Kik az NMIXX?](/hu/posts/who-are-nmixx/) · [K-pop rajongói nevek listája](/hu/posts/kpop-fandom-names-list/)
 

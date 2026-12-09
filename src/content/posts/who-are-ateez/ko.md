@@ -56,6 +56,6 @@ sources:
 
 ## 에이티니라면 투표하세요 🗳️
 
-그룹마다 하루 한 표: [에이티즈에 투표하기](/ko/vote/#ateez).
+👑 에이티즈 최애는 누구? [에이티즈 최애 월드컵](/ko/kpop-bias-game/?g=ateez)에서 둘 중 한 명씩 골라 찾아보세요.
 
 더 보기: [투바투 총정리](/ko/posts/who-are-txt/) · [스트레이 키즈 총정리](/ko/posts/who-are-stray-kids/) · [K-팝 안무 용어](/ko/posts/kpop-choreography-words/)

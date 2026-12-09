@@ -55,6 +55,6 @@ Energía de "no le tengo miedo a nada", conceptos duros tipo montaje de entrenam
 
 ## ¿Eres FEARNOT? Vota por ellas 🗳️
 
-Un voto por grupo al día: [vota por LE SSERAFIM](/vote/#le-sserafim).
+👑 ¿Quién es tu bias de LE SSERAFIM? Descúbrelo en nuestro [mundial de bias de LE SSERAFIM](/kpop-bias-game/?g=le-sserafim): elige 1 de 2 hasta que quede un solo miembro.
 
 Más: [IVE explicado](/es/posts/who-are-ive/) · [ITZY explicado](/es/posts/who-are-itzy/) · [Ningning de aespa](/es/posts/who-is-aespa-ningning/)

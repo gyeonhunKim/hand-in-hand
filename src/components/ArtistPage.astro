@@ -53,7 +53,9 @@ const jsonLd = {
       </ul>
       <p class="acts">
         {d.guideSlug && <a class="btn" href={href(lang, `posts/${d.guideSlug}/`)}>{tx(`Who are ${a.name}? Start here →`, `${a.ko} 입문 가이드 →`)}</a>}
-        <a class="btn ghost" href={href(lang, `vote/#${a.id}`)}>🗳️ {tx(`Vote for ${a.name}`, `${a.ko}에 투표하기`)}</a>
+        {d.fullLineup && d.birthdays.length >= 4
+          ? <a class="btn ghost" href={href(lang, `kpop-bias-game/?g=${a.id}`)}>👑 {tx(`${a.name} bias world cup`, `${a.ko} 최애 월드컵`)}</a>
+          : <a class="btn ghost" href={href(lang, `kpop-bias-game/?g=${a.kind === 'boy' ? 'mix-boy' : 'mix-girl'}`)}>👑 {tx('K-pop bias world cup', 'K팝 최애 월드컵')}</a>}
       </p>
     </div>
   </section>

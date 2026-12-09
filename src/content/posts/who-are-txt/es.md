@@ -57,6 +57,6 @@ Conceptos oníricos, canciones sobre crecer y cinco miembros que están juntos d
 
 ## ¿Eres MOA? Vota por ellos 🗳️
 
-Un voto por grupo al día: [vota por TXT](/vote/#txt).
+👑 ¿Quién es tu bias de TOMORROW X TOGETHER? Descúbrelo en nuestro [mundial de bias de TOMORROW X TOGETHER](/kpop-bias-game/?g=txt): elige 1 de 2 hasta que quede un solo miembro.
 
 Más: [Stray Kids explained](/es/posts/who-are-stray-kids/) · [ATEEZ explained](/es/posts/who-are-ateez/) · [K-pop generations explained](/es/posts/kpop-generations-explained/)

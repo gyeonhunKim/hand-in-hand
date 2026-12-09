@@ -55,6 +55,6 @@ Sechs Freunde, die sich anfühlen wie, nun ja, die Jungs von nebenan: Songs übe
 
 ## Bist du ein ONEDOOR? Stimme für sie ab 🗳️
 
-Eine Stimme pro Gruppe und Tag: [stimme für BOYNEXTDOOR ab](/vote/#boynextdoor).
+👑 Wer ist dein Bias? Spiel unsere [K-Pop-Bias-WM](/kpop-bias-game/?g=mix-boy): Wähle immer 1 von 2 Idols, bis eins übrig bleibt.
 
 Mehr: [TWS erklärt](/de/posts/who-are-tws/) · [TXT erklärt](/de/posts/who-are-txt/) · [Liste der K-Pop-Fandom-Namen](/de/posts/kpop-fandom-names-list/)

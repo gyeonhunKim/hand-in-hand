@@ -122,7 +122,7 @@ sources:
 
 ## 믿지라면 투표하세요 🗳️
 
-그룹마다 하루 한 표: [있지에 투표하기](/ko/vote/#itzy).
+👑 있지 최애는 누구? [있지 최애 월드컵](/ko/kpop-bias-game/?g=itzy)에서 둘 중 한 명씩 골라 찾아보세요.
 
 더 보기: [르세라핌 총정리](/ko/posts/who-are-le-sserafim/) · [아이브 총정리](/ko/posts/who-are-ive/) · [아일릿 원희](/ko/posts/who-is-illit-wonhee/)
 

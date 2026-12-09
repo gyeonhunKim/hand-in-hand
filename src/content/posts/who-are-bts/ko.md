@@ -77,7 +77,7 @@ K-pop의 정문이 있다면 그건 **방탄소년단**이에요. 해외 친구�
 하이브 사옥, 연습생 시절 식당, 바닷가 버스정류장… 👉 [BTS 성지순례 가이드](/ko/posts/bts-places-in-korea-army-guide/)
 
 ## 아미라면 투표 🗳️
-그룹당 하루 한 표: [BTS에게 투표하기](/ko/vote/#bts)
+👑 방탄소년단 최애는 누구? [방탄소년단 최애 월드컵](/ko/kpop-bias-game/?g=bts)에서 둘 중 한 명씩 골라 찾아보세요.
 
 <div class="kcorner">
 

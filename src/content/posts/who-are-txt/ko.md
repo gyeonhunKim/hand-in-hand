@@ -59,7 +59,7 @@ sources:
 
 ## 모아라면 투표하세요 🗳️
 
-그룹마다 하루 한 표: [투바투에 투표하기](/ko/vote/#txt).
+👑 투모로우바이투게더 최애는 누구? [투모로우바이투게더 최애 월드컵](/ko/kpop-bias-game/?g=txt)에서 둘 중 한 명씩 골라 찾아보세요.
 
 더 보기: [스트레이 키즈 총정리](/ko/posts/who-are-stray-kids/) · [에이티즈 총정리](/ko/posts/who-are-ateez/) · [K-팝 세대 정리](/ko/posts/kpop-generations-explained/)
 

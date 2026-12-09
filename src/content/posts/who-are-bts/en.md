@@ -77,7 +77,7 @@ Then dive into the Korean behind the songs: 👉 [Learn Korean with BTS song tit
 HYBE in Yongsan, the trainee-days restaurant, the famous bus stop by the sea… 👉 [BTS places in Korea: the ARMY travel guide](/posts/bts-places-in-korea-army-guide/)
 
 ## Are you ARMY? Vote 🗳️
-One vote per group per day: [vote for BTS](/vote/#bts).
+👑 Who is your BTS bias? Find out in our [BTS bias world cup](/kpop-bias-game/?g=bts): pick 1 of 2 until one member is left.
 
 <div class="kcorner">
 

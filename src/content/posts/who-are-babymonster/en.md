@@ -75,6 +75,6 @@ YG's first new girl group since BLACKPINK, seven members from three countries, a
 
 ## Are you a MONSTIEZ? Vote for them 🗳️
 
-One vote per group per day: [vote for BABYMONSTER](/vote/#babymonster).
+👑 Who is your bias? Play our [K-pop bias world cup](/kpop-bias-game/?g=mix-girl): pick 1 of 2 idols until one is left.
 
 More: [NMIXX explained](/posts/who-are-nmixx/) · [K-pop fandom names list](/posts/kpop-fandom-names-list/)

@@ -56,6 +56,6 @@ Aura "ini aku, akulah orangnya", konsep yang berkilau, dan lagu-lagu yang nempel
 
 ## Kamu seorang DIVE? Vote untuk mereka 🗳️
 
-Kami mengadakan voting fans untuk girl group terbaik. Satu suara per grup per hari: [vote untuk IVE](/vote/#ive).
+👑 Siapa bias IVE kamu? Cari tahu di [bias world cup IVE](/kpop-bias-game/?g=ive): pilih 1 dari 2 sampai tersisa satu member.
 
 Baca juga: [Penjelasan Stray Kids](/id/posts/who-are-stray-kids/) · [Ningning aespa](/id/posts/who-is-aespa-ningning/) · [Wonhee ILLIT](/id/posts/who-is-illit-wonhee/)

@@ -56,6 +56,6 @@ Disfraces de piratas, coreografías enormes y escenarios que parecen sacados de 
 
 ## ¿Eres ATINY? Vota por ellos 🗳️
 
-Un voto por grupo al día: [vota por ATEEZ](/vote/#ateez).
+👑 ¿Quién es tu bias de ATEEZ? Descúbrelo en nuestro [mundial de bias de ATEEZ](/kpop-bias-game/?g=ateez): elige 1 de 2 hasta que quede un solo miembro.
 
 Más: [Quiénes son TXT](/es/posts/who-are-txt/) · [Quiénes son Stray Kids](/es/posts/who-are-stray-kids/) · [Palabras de coreografía K-pop](/es/posts/kpop-choreography-words/)

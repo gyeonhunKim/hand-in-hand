@@ -1,5 +1,5 @@
 {
-  "_note": "Fan poll on /vote/. id = vote key (never rename once live). Facts: group name, fandom name, debut year only. post = a published KChingu post slug about the group (optional).",
+  "_note": "Groups for artist hubs, FanBox and My KChingu (the /vote/ fan poll became /kpop-bias-game/ on 2026-12-09; old vote rows keep these ids, never rename). Facts: group name, fandom name, debut year only. post = a published KChingu post slug about the group (optional).",
   "boy-groups": [
     {
       "id": "bts",

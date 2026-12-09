@@ -63,11 +63,11 @@ Den ausführlichen Guide mit Infos, wie du zuschauen kannst: [K-Pop-Year-End-Awa
 
 In Seoul feiern Fans mit **Geburtstagscafés** (생일카페): Ein Café wird mit Fotos dekoriert, es gibt kostenlose Becherhüllen und Photocards. [Was ist ein Geburtstagscafé?](/learn/saengil-cafe/) · So schreibst du die Glückwünsche: [Alles Gute zum Geburtstag auf Koreanisch](/de/posts/how-to-say-happy-birthday-in-korean/)
 
-## Stimme für deinen Favoriten im Dezember ab
+## Wer ist dein Bias im Dezember?
 
-Die Fan-Abstimmung läuft jetzt als **Monatssaison** mit Gruppen und einzelnen Stars (Idols und Schauspieler). Die Top 3 des letzten Monats bleiben in der Hall of Fame.
+Die Fan-Abstimmung ist jetzt die **K-Pop-Bias-WM**: Wähle immer 1 von 2 Idols oder Stars, bis eins übrig bleibt. Jeder Sieger zählt für das Ranking des Monats.
 
-👉 [Stimme für den Star des Monats Dezember ab](/vote/)
+👑 Wer ist dein Bias? Spiel unsere [K-Pop-Bias-WM](/kpop-bias-game/): Wähle immer 1 von 2 Idols, bis eins übrig bleibt.
 
 ## Diesen Monat in Seoul?
 

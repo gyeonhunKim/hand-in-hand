@@ -35,10 +35,10 @@ const next = bdays.find((b: any) => b.d > md) ?? bdays[0];
     <strong data-bn>{b0.length ? b0.map((b: any) => b.n).join(', ') : next.n}</strong>
     <span data-bg>{b0.length ? b0.map((b: any) => b.g).join(', ') : `${next.g} · ${next.d.replace('-', '/')}`}</span>
   </a>
-  <a class="tcard ask" href={href(lang, 'vote/')}>
-    <small>{tx('K-pop vote', 'K-pop 투표')}</small>
-    <strong>{tx('Vote for your bias 🗳️', '최애에게 한 표 🗳️')}</strong>
-    <span>{tx('One vote per group per day →', '그룹마다 하루 한 표 →')}</span>
+  <a class="tcard ask" href={href(lang, 'kpop-bias-game/')}>
+    <small>{tx('K-pop game', 'K-pop 게임')}</small>
+    <strong>{tx('Bias world cup 👑', '최애 월드컵 👑')}</strong>
+    <span>{tx('Pick 1 of 2 until your bias is left →', '둘 중 하나씩, 끝까지 남는 최애는? →')}</span>
   </a>
   <script type="application/json" data-today set:html={JSON.stringify({ words, bdays, l: { today: tx('Idol birthday today', '오늘 생일인 아이돌'), next: tx('Next idol birthday', '다음 아이돌 생일') } })} />
 </section>

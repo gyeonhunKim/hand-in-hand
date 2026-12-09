@@ -63,11 +63,11 @@ La guía completa con cómo verlos: [Galas de premios de fin de año del K-pop 2
 
 En Seúl, los fans lo celebran con **cafés de cumpleaños** (생일카페): una cafetería decorada con fotos, protectores de vasos gratis y photocards. [¿Qué es un café de cumpleaños?](/learn/saengil-cafe/) · Cómo escribir el mensaje: [Feliz cumpleaños en coreano](/es/posts/how-to-say-happy-birthday-in-korean/)
 
-## Vota por tu favorito de diciembre
+## ¿Quién es tu bias este diciembre?
 
-La votación de fans ahora funciona como una **temporada mensual**, con grupos y estrellas individuales (idols y actores). El top 3 del mes pasado se queda en el salón de la fama.
+La votación de fans ahora es el **mundial de bias del K-pop**: elige 1 de 2 idols o estrellas hasta que quede uno. Cada ganador cuenta en el ranking del mes.
 
-👉 [Vota por la estrella de diciembre](/vote/)
+👑 ¿Quién es tu bias? Juega a nuestro [mundial de bias del K-pop](/kpop-bias-game/): elige 1 de 2 idols hasta que quede uno.
 
 ## ¿Estás en Seúl este mes?
 

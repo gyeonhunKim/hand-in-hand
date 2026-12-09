@@ -71,4 +71,4 @@ Fandom names are announced by each group's agency. Groups sometimes add or chang
 
 ## Rally your fandom 🗳️
 
-All these groups are in our daily fan vote: [vote for your group](/vote/). Going to see them? [How to buy concert tickets in Korea](/posts/how-to-buy-kpop-concert-tickets-korea/).
+👑 Who is your bias? Find out in our [K-pop bias world cup](/kpop-bias-game/). Going to see them? [How to buy concert tickets in Korea](/posts/how-to-buy-kpop-concert-tickets-korea/).

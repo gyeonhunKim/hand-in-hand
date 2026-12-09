@@ -61,7 +61,7 @@ Confident, R&B-flavoured, and very good live: that's **KISS OF LIFE** (키스오
 
 ## Are you a KISSY? Vote for them 🗳️
 
-One vote per group per day: [vote for KISS OF LIFE](/vote/#kiss-of-life).
+👑 Who is your bias? Play our [K-pop bias world cup](/kpop-bias-game/?g=mix-girl): pick 1 of 2 idols until one is left.
 
 More: [STAYC explained](/posts/who-are-stayc/) · [NMIXX explained](/posts/who-are-nmixx/) · [K-pop fandom names list](/posts/kpop-fandom-names-list/)
 

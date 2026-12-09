@@ -60,6 +60,6 @@ sources:
 
 ## あなたもSTAY？投票しよう 🗳️
 
-最高のボーイズグループを決めるファン投票を開催中。1日1グループ1票: [Stray Kidsに投票](/vote/#stray-kids)
+👑 Stray Kidsの推しは誰？[Stray Kids推しワールドカップ](/kpop-bias-game/?g=stray-kids)で2人から1人ずつ選んで決めよう。
 
 ほかにも: [IVEってどんなグループ？](/ja/posts/who-are-ive/) · [ENHYPENのジョンウォン](/ja/posts/who-is-enhypen-jungwon/) · [K-POPの世代をわかりやすく](/ja/posts/kpop-generations-explained/)
