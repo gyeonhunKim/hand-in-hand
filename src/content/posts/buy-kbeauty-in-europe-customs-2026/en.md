@@ -1,6 +1,6 @@
 ---
 title: "Buying K-Beauty in Europe in 2026: Olive Young Global, EU Customs Duty & How to Avoid Surprises"
-description: "Ordering Korean skincare to Europe? Since July 2026 the EU charges customs duty even on small parcels. What changed, how Olive Young Global charges it at checkout, France's extra parcel tax, and tips from a Korean in Europe. Not an ad."
+description: "Ordering Korean skincare to Europe? Since July 2026 the EU charges customs duty even on small parcels. What changed, how Olive Young Global charges it at checkout, France's extra parcel tax, and tips from a Korean in Europe. Not sponsored."
 category: beauty
 sticker: beauty/shopping-bag
 pubDate: 2026-12-14T05:00:00Z
@@ -12,7 +12,7 @@ sources:
   - { title: "Olive Young Global: FedEx for selected European countries", url: "https://help.global.oliveyoung.com/hc/en-us/articles/17179167523983--Notice-New-Shipping-Carrier-FedEX-for-Selected-European-Countries" }
 ---
 
-> **Not an ad.** We don't earn anything from any shop. Rules and fees below are from Olive Young Global's help pages as of late 2026. Always check your checkout total.
+> **Not sponsored.** No shop paid us to write this. The only affiliate link is the Olive Young Global box at the end (marked Ad). Rules and fees below are from Olive Young Global's help pages as of late 2026. Always check your checkout total.
 
 Ordering K-beauty straight from Korea got a little more expensive in 2026. Here's what changed and how to avoid surprises at your door. 🛍️
 

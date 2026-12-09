@@ -1,5 +1,5 @@
 ---
-title: "Perangkat K-Beauty yang Lagi Dibicarakan Semua Orang di 2026 (Bukan Iklan): Medicube Booster Pro, Masker LED & Lainnya"
+title: "Perangkat K-Beauty yang Lagi Dibicarakan Semua Orang di 2026 (Bukan Sponsor): Medicube Booster Pro, Masker LED & Lainnya"
 description: "Perangkat kecantikan Korea apa saja yang populer di 2026? Ulasan jujur tanpa sponsor dari seorang Korea: Medicube AGE-R Booster Pro, Booster Pro X2, masker LED dari Amorepacific, plus hal-hal yang perlu dicek sebelum membeli di Eropa."
 category: beauty
 sticker: beauty/sheet-mask
@@ -12,7 +12,7 @@ sources:
   - { title: "Asia Economy: Amorepacific ONFACE LED Mask launch", url: "https://view.asiae.co.kr/en/article/2025110709490763882" }
 ---
 
-> **Bukan iklan.** Tidak ada brand yang membayar kami, mengirimkan produk, atau memberi link afiliasi. Kami tidak mendapat apa pun kalau kamu membeli. Ini hanya gambaran tentang apa yang sedang populer, bukan rekomendasi medis.
+> **Bukan konten sponsor.** Tidak ada brand yang membayar kami atau mengirimkan produk. Satu-satunya tautan afiliasi adalah kotak Olive Young Global di akhir artikel (bertanda Iklan). Ini hanya gambaran tentang apa yang sedang populer, bukan rekomendasi medis.
 
 Di Korea, **홈케어** (*homkeeo*, "home care") sangat besar: perawatan kulit ala salon di rumah, sering kali dengan bantuan alat. Berikut yang sedang ramai dibicarakan di 2026, dan apa yang perlu kamu pikirkan sebelum mengeluarkan uang. 💆
 
