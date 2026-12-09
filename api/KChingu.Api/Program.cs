@@ -116,14 +116,16 @@ app.MapPost("/api/hit", (HitIn input, HttpContext http) =>
     var path = input.Path ?? "";
     if (path.Length > 200 || !Regex.IsMatch(path, @"^/[a-z0-9/_\-]*$") || path.StartsWith("/admin")) return Results.NoContent();
     var ua = http.Request.Headers.UserAgent.ToString();
-    if (Regex.IsMatch(ua, "bot|crawl|spider|preview|headless|inspectiontool|lighthouse|pagespeed", RegexOptions.IgnoreCase)) return Results.NoContent();
+    var day = DateTime.UtcNow.ToString("yyyy-MM-dd");
+    // Bots are skipped but counted per day, so /admin/ can show how many were filtered.
+    // Wd = the page's script saw an automated browser (navigator.webdriver: Puppeteer, Playwright, Selenium).
+    if (BotFilter.IsBot(http.Request) || input.Wd == true) { db.AddBot(day); return Results.NoContent(); }
     string? refHost = null;
     // A click from one of our own pages is "internal", not "direct": otherwise every 2nd/3rd page view looked like direct traffic.
     if (Uri.TryCreate(input.Ref ?? "", UriKind.Absolute, out var r)) refHost = r.Host.EndsWith("kchingu.net") ? "internal" : r.Host.ToLowerInvariant();
     // Apps (Telegram, Instagram...) often hide the referrer; a utm_source tag still tells us where the visit came from.
     var utm = (input.Utm ?? "").Trim().ToLowerInvariant();
     if (refHost is null && Regex.IsMatch(utm, @"^[a-z0-9_.\-]{1,40}$")) refHost = "utm:" + utm;
-    var day = DateTime.UtcNow.ToString("yyyy-MM-dd");
     var visitor = Convert.ToHexString(SHA256.HashData(Encoding.UTF8.GetBytes($"{salt}|{day}|{http.Connection.RemoteIpAddress}|{ua}")))[..24];
     db.AddHit(day, path, refHost, visitor);
     // Rough country: the browser's time zone (e.g. "Asia/Jakarta"), not the IP. Counted per day, never per visitor.
@@ -140,8 +142,7 @@ app.MapPost("/api/out", (OutIn input, HttpContext http) =>
     if (path.Length > 200 || !Regex.IsMatch(path, @"^/[a-z0-9/_\-]*$") || path.StartsWith("/admin")) return Results.NoContent();
     if (host.Length > 80 || !Regex.IsMatch(host, @"^[a-z0-9.\-]+$")) return Results.NoContent();
     if (!Regex.IsMatch(box, @"^[a-z0-9\-]{0,24}$")) box = "";
-    var ua = http.Request.Headers.UserAgent.ToString();
-    if (Regex.IsMatch(ua, "bot|crawl|spider|preview|headless|inspectiontool|lighthouse|pagespeed", RegexOptions.IgnoreCase)) return Results.NoContent();
+    if (BotFilter.IsBot(http.Request)) return Results.NoContent();
     db.AddOut(DateTime.UtcNow.ToString("yyyy-MM-dd"), path, host, box);
     return Results.NoContent();
 });
@@ -328,7 +329,7 @@ app.Run();
 
 record ReactionIn(string Page, string Kind);
 record VoteIn(string Board, string? Item);
-record HitIn(string? Path, string? Ref, string? Utm, string? Tz);
+record HitIn(string? Path, string? Ref, string? Utm, string? Tz, bool? Wd);
 record OutIn(string? Path, string? Host, string? Box);
 record CommentIn(string Page, string? Name, string? Text, string? Website, string? Password);
 record CommentEdit(string? Password, string? Text);
@@ -405,7 +406,10 @@ sealed class Db
         if (!cols.Contains("user_id")) Exec("ALTER TABLE comments ADD COLUMN user_id TEXT");
         // Page views per visitor code (today only) and views dropped from heavy visitors (likely bots).
         if (!Query("PRAGMA table_info(visitors)", r => r.GetString(1)).Contains("views")) Exec("ALTER TABLE visitors ADD COLUMN views INTEGER NOT NULL DEFAULT 0");
-        if (!Query("PRAGMA table_info(daily)", r => r.GetString(1)).Contains("dropped")) Exec("ALTER TABLE daily ADD COLUMN dropped INTEGER NOT NULL DEFAULT 0");
+        var dailyCols = Query("PRAGMA table_info(daily)", r => r.GetString(1)).ToHashSet();
+        if (!dailyCols.Contains("dropped")) Exec("ALTER TABLE daily ADD COLUMN dropped INTEGER NOT NULL DEFAULT 0");
+        // Page views skipped as bots (bot user agent, missing browser headers, or an automated browser).
+        if (!dailyCols.Contains("bots")) Exec("ALTER TABLE daily ADD COLUMN bots INTEGER NOT NULL DEFAULT 0");
     }
 
     public static string LoadOrCreateSalt(string path)
@@ -526,14 +530,22 @@ sealed class Db
         if (seen > HeavyVisitorCap)
         {
             Exec("INSERT INTO daily(day, visitors, dropped) VALUES($d, 0, 1) ON CONFLICT(day) DO UPDATE SET dropped = dropped + 1", ("$d", day));
+            // The moment a visitor passes the cap, take them out of today's visitor count.
+            if (seen == HeavyVisitorCap + 1)
+                Exec("UPDATE daily SET visitors = (SELECT COUNT(*) FROM visitors WHERE day=$d AND views <= $cap) WHERE day=$d", ("$d", day), ("$cap", HeavyVisitorCap));
             return;
         }
         Exec("INSERT INTO hits(day, path, ref, views) VALUES($d,$p,$r,1) ON CONFLICT(day, path, ref) DO UPDATE SET views = views + 1",
             ("$d", day), ("$p", path), ("$r", refHost ?? ""));
         // Visitor codes are only needed for today's unique count; older ones are dropped.
         Exec("DELETE FROM visitors WHERE day < $old", ("$old", DateTime.UtcNow.AddDays(-2).ToString("yyyy-MM-dd")));
-        Exec("INSERT INTO daily(day, visitors) VALUES($d, (SELECT COUNT(*) FROM visitors WHERE day=$d)) ON CONFLICT(day) DO UPDATE SET visitors = excluded.visitors", ("$d", day));
+        // Heavy visitors (more than the cap) are not people, so they don't count as visitors either.
+        Exec("INSERT INTO daily(day, visitors) VALUES($d, (SELECT COUNT(*) FROM visitors WHERE day=$d AND views <= $cap)) ON CONFLICT(day) DO UPDATE SET visitors = excluded.visitors",
+            ("$d", day), ("$cap", HeavyVisitorCap));
     }
+
+    public void AddBot(string day) =>
+        Exec("INSERT INTO daily(day, visitors, bots) VALUES($d, 0, 1) ON CONFLICT(day) DO UPDATE SET bots = bots + 1", ("$d", day));
 
     public void AddOut(string day, string path, string host, string box) =>
         Exec("INSERT INTO outclicks(day, path, host, box, clicks) VALUES($d,$p,$h,$b,1) ON CONFLICT(day, path, host, box) DO UPDATE SET clicks = clicks + 1",
@@ -579,6 +591,7 @@ sealed class Db
             FROM visitors WHERE day >= $y GROUP BY day, b
             """, r => new { day = r.GetString(0), bucket = r.GetString(1), visitors = r.GetInt64(2), views = r.GetInt64(3) }, ("$y", DateTime.UtcNow.AddDays(-1).ToString("yyyy-MM-dd")));
         var dropped = Scalar("SELECT SUM(dropped) FROM daily WHERE day >= $s", ("$s", since));
+        var bots = Scalar("SELECT SUM(bots) FROM daily WHERE day >= $s", ("$s", since));
         // Affiliate clicks: per day, per program (link host), per page and per box.
         var outDaily = Query("SELECT day, SUM(clicks) FROM outclicks WHERE day >= $s GROUP BY day", r => new { day = r.GetString(0), clicks = r.GetInt64(1) }, ("$s", since));
         var outHosts = Query("SELECT host, SUM(clicks) c FROM outclicks WHERE day >= $s GROUP BY host ORDER BY c DESC LIMIT 20", r => new { host = r.GetString(0), clicks = r.GetInt64(1) }, ("$s", since));
@@ -591,7 +604,7 @@ sealed class Db
             SELECT CASE WHEN path GLOB '/[a-z][a-z]/*' OR path GLOB '/[a-z][a-z]' THEN substr(path, 2, 2) ELSE 'en' END l, SUM(views)
             FROM hits WHERE day >= $s GROUP BY l
             """, r => new { lang = r.GetString(0), views = r.GetInt64(1) }, ("$s", since));
-        return new { days, daily, pages, referrers = refs, direct, internalViews, previous = prev, langs = new { ko }, sourcesDaily, prevSources, landings, prevPages, depth, dropped, cap = HeavyVisitorCap, outDaily, outHosts, outPages, outBoxes, outPrev, timezones, langViews };
+        return new { days, daily, pages, referrers = refs, direct, internalViews, previous = prev, langs = new { ko }, sourcesDaily, prevSources, landings, prevPages, depth, dropped, bots, cap = HeavyVisitorCap, outDaily, outHosts, outPages, outBoxes, outPrev, timezones, langViews };
     }
 
     public void SetHidden(long id, bool hidden) => Exec("UPDATE comments SET hidden=$h WHERE id=$id", ("$h", hidden ? 1 : 0), ("$id", id));
