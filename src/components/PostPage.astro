@@ -131,7 +131,7 @@ const favGroup = [...(idolGroups as any)['boy-groups'], ...(idolGroups as any)['
         <p class="muted dates">
           {tx('Published', '작성')} <time datetime={d.pubDate.toISOString()}>{fmt(d.pubDate)}</time>
           {d.updatedDate && <> · 🔄 {tx('Updated', '업데이트')} <time datetime={d.updatedDate.toISOString()}>{fmt(d.updatedDate)}</time></>}
-          <span data-views hidden> · 👀 <b></b> {tx('views', '조회')}</span>
+          <span data-views style="visibility:hidden"> · 👀 <b>000</b> {tx('views', '조회')}</span>
           {ageDays <= 14 && <span class="fresh">{lang === 'ko' ? `최신 · ${ago}` : lang === 'ja' ? `新着 · ${ago}` : lang === 'zh' ? `最新 · ${ago}` : lang === 'id' ? `Baru · ${ago}` : lang === 'hu' ? `Friss · ${ago}` : lang === 'de' ? `Neu · ${ago}` : lang === 'es' ? `Nuevo · ${ago}` : `Fresh · ${ago}`}</span>}
         </p>
       </div>
