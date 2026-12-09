@@ -88,3 +88,11 @@ Photos: Korea Tourism Organization / 정규진, 장현호 (KOGL Type 1)
 예외는 아래 영상들입니다(-v2 없이 이 주소 그대로).
 - 세대 영상: `w51-generations-en.mp4`
 - 새 쇼츠: `w51-wonyoung.mp4`, `w51-concert-korean.mp4`, `w51-korean-name.mp4`, `w51-seoul-winter.mp4`
+
+---
+
+## 한도 도달 (12-08 16:00부터, 12-09 점검)
+Metricool이 12-08 16:00부터 "You have reached your Metricool account limit" 오류를 냅니다. 그 뒤 예약된 글은 1월 1일 전까지 모두 실패합니다(예약은 지우지 않음, 사장님 지시).
+직접 올릴 때는 Metricool 플래너에서 해당 글의 텍스트를 복사하고, 영상은 아래 파일을 쓰세요.
+- 12-08 실패: BLACKPINK 쇼츠(`w50-blackpink-places-v2.mp4`), BTS 인스타/페북, K-pop this week 릴스, 크리스마스 핀
+- 하루 우선순위(손으로 1~2개만 올린다면): 19:00 쇼츠 → 18:00 인스타 이미지. 페북·핀은 건너뛰어도 됩니다(핀은 RSS 자동 게시 추천).
