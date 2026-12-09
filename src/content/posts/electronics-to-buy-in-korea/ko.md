@@ -94,7 +94,7 @@ sources:
 | **다이소** | 저렴한 케이블, 충전기, 거치대 |
 | **캐릭터숍, 홍대, 성수** | 케이스, 스트랩, 귀여운 충전기 |
 
-👉 [한국에서 사 갈 것 20가지](/ko/posts/what-to-buy-in-korea/)
+👉 [한국에서 사 갈 것 20가지](/ko/posts/what-to-buy-in-korea/) · [폴드8·버즈·맥세이프 용품 한국 vs 헝가리 가격](/ko/posts/korean-abroad-shopping-list-electronics/)
 
 ## 자주 묻는 질문
 

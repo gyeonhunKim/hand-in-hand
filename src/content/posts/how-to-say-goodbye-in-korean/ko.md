@@ -1,11 +1,12 @@
 ---
-title: "안녕히 가세요 vs 안녕히 계세요, 외국인에게 설명하기 (반말 작별 인사까지)"
+title: "안녕히 가세요 vs 계세요, 외국인에게 설명하기"
 description: "외국인이 가장 헷갈리는 안녕히 가세요와 안녕히 계세요의 차이, 반말 작별 인사, 가게·전화에서 쓰는 말까지 정리."
 category: learn
 level: beginner
 sticker: hanguk
 thumb: "안녕히 가세요 · 계세요"
 pubDate: 2026-12-03T01:00:00Z
+updatedDate: 2026-12-09T06:00:00Z
 words: [annyeong, annyeonghaseyo, chingu]
 ---
 한국어 작별 인사는 존댓말이 **두 가지**예요. **누가 떠나는지**만 알면 쉬워요. 👋
@@ -23,6 +24,13 @@ words: [annyeong, annyeonghaseyo, chingu]
 
 **가게에서:** 내가 나가니까 **안녕히 계세요**, 직원은 **안녕히 가세요**. 그냥 **감사합니다** 하고 나가도 괜찮아요.
 
+## 외우는 요령
+
+- **가세요** = **가다**(떠나다). 떠나는 사람에게.
+- **계세요** = **계시다**(있다의 높임말). 남는 사람에게.
+
+둘 다 떠나면 둘 다 **안녕히 가세요**. 빨리 말하면 '안녕히'의 ㅎ이 거의 안 들려서 *an-nyeong-i*처럼 들린다는 것도 알려 주세요.
+
 ## 반말 작별 인사
 
 - **안녕** (만날 때도 헤어질 때도)
@@ -32,11 +40,37 @@ words: [annyeong, annyeonghaseyo, chingu]
 
 <figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="말풍선" loading="lazy" /><figcaption>말풍선. 일러스트: KChingu</figcaption></figure>
 
+## 상황별 작별 인사
+
+| 상황 | 내가 | 상대가 |
+|---|---|---|
+| 가게·식당에서 나갈 때 | **안녕히 계세요** / **감사합니다** | **안녕히 가세요** / **또 오세요** |
+| 택시에서 내릴 때 | **감사합니다** (수고하세요) | **안녕히 가세요** |
+| 집에 온 손님이 갈 때 | **조심히 가세요** | **안녕히 계세요** |
+| 퇴근할 때 | **먼저 가보겠습니다** | **수고하셨습니다** |
+| 친구와 헤어질 때 | **잘 가! 도착하면 연락해** | **응, 너도 조심히 가** |
+
+**수고하세요**는 직원에게 흔히 쓰지만, 윗사람에게는 어색하게 들릴 수 있어서 **감사합니다**가 가장 안전하다고 알려 주세요.
+
 ## 전화 끊을 때
 
 **네, 들어가세요**, **끊을게요**. 친구끼리는 **응, 끊어**.
 
+## 문자로 작별 인사
+
+**잘 자** · **연락할게** · **다음에 봐요** · **ㅂㅂ** 👉 [ㅋㅋㅋ vs ㅎㅎ](/ko/posts/korean-laughing-kkk-vs-hhh/)
+
+윗사람에게는 **내일 봬요**처럼 '봬요'를 써요.
+
+## 자주 묻는 질문
+
+**안녕은 인사인가요, 작별인가요?** 둘 다예요. 만날 때도 헤어질 때도 써요. 👉 [안녕 뜻](/ko/learn/annyeong/)
+
+**가세요와 계세요를 바꿔 말하면?** 다들 이해하고 웃어 줄 거예요. 외국인이 가장 많이 하는 실수예요.
+
+**가장 공손한 작별 인사는?** **안녕히 가십시오 / 계십시오**. 방송, 호텔, 항공사에서 써요.
+
 ## 함께 보기
 
 - [안녕 말고 다른 인사](/ko/posts/korean-greetings-beyond-annyeong/) · [잘 자 표현](/ko/posts/how-to-say-good-night-in-korean/)
-- [오빠·언니·씨 호칭 정리](/ko/posts/korean-honorifics-oppa-unnie-ssi/)
+- [오빠·언니·씨 호칭 정리](/ko/posts/korean-honorifics-oppa-unnie-ssi/) · [네와 아니요](/ko/posts/how-to-say-yes-and-no-in-korean/) · [고맙다는 말](/ko/posts/how-to-say-thank-you-in-korean/)

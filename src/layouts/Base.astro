@@ -20,7 +20,10 @@ const everyLang = altPath !== null && !/^posts\//.test((altPath ?? '').replace(/
 const pageLangs: Lang[] = langs ?? (altPath === null ? [lang] : everyLang ? LANGS.map((l) => l.code) : lang === 'en' || lang === 'ko' ? [lang, other] : [lang]);
 // Language menu: stay on the same page when it exists in that language, otherwise go to that language's home.
 const menu = LANGS.map((l) => {
-  const same = altPath !== null && (EXTRA_LANGS.includes(l.code) ? existsInExtra(altPath ?? '') : pageLangs.includes(l.code) || l.code === lang);
+  // Posts pass `langs` (the languages that really have a translation): don't link the English-fallback copies
+  // (/de/posts/x/ etc., canonical to English), so crawlers don't spend their budget on ~2,000 duplicate URLs.
+  const same = altPath !== null && (langs ? pageLangs.includes(l.code) || l.code === lang
+    : EXTRA_LANGS.includes(l.code) ? existsInExtra(altPath ?? '') : pageLangs.includes(l.code) || l.code === lang);
   return { ...l, url: same ? href(l.code, altPath ?? '') : href(l.code) };
 });
 // Menu and footer links: in this language where the page exists (href() falls back to English otherwise).
