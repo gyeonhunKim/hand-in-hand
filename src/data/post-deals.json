@@ -2254,5 +2254,45 @@
    "ko": "한국 eSIM (지도·번역용 데이터)",
    "link": "https://www.airalo.com/south-korea-esim"
   }
+ ],
+ "korea-in-july-guide": [
+  {
+   "icon": "🚆",
+   "en": "AREX airport train ticket (Incheon ↔ Seoul Station)",
+   "ko": "공항철도(AREX) 직통열차 티켓",
+   "link": "https://www.klook.com/activity/1163-airport-to-seoul-city-center-arex-train-incheon/"
+  },
+  {
+   "icon": "📶",
+   "en": "Korea eSIM (mobile data for maps and translation)",
+   "ko": "한국 eSIM (지도·번역용 데이터)",
+   "link": "https://www.airalo.com/south-korea-esim"
+  },
+  {
+   "icon": "🚄",
+   "en": "KTX & Korail tickets / KORAIL PASS",
+   "ko": "KTX·코레일 승차권 / 코레일 패스",
+   "link": "https://www.klook.com/korea-rail/"
+  }
+ ],
+ "korea-in-august-guide": [
+  {
+   "icon": "🚆",
+   "en": "AREX airport train ticket (Incheon ↔ Seoul Station)",
+   "ko": "공항철도(AREX) 직통열차 티켓",
+   "link": "https://www.klook.com/activity/1163-airport-to-seoul-city-center-arex-train-incheon/"
+  },
+  {
+   "icon": "📶",
+   "en": "Korea eSIM (mobile data for maps and translation)",
+   "ko": "한국 eSIM (지도·번역용 데이터)",
+   "link": "https://www.airalo.com/south-korea-esim"
+  },
+  {
+   "icon": "🚄",
+   "en": "KTX & Korail tickets / KORAIL PASS",
+   "ko": "KTX·코레일 승차권 / 코레일 패스",
+   "link": "https://www.klook.com/korea-rail/"
+  }
  ]
 }

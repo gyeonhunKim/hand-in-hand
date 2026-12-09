@@ -1,6 +1,8 @@
 {
  "_note": "Reader-facing site updates (newest first). Shown in the footer (latest one) and on /updates/. en + ko required; other languages optional (fall back to en). link = path without language prefix.",
  "items": [
+  {"date": "2026-12-09", "link": "posts/kbeauty-sensitive-acne-skin-picks/", "en": "New: 3 K-beauty products on a Korean's shelf for sensitive, breakout-prone skin (COSRX clear pads, ZEROID Soothing Cream, LABO-H scalp treatment), with our own photos", "ko": "새 글: 트러블·민감 피부에 쓰는 K-뷰티 3가지(코스알엑스 패드, 제로이드 수딩 크림, 라보에이치 두피 트리트먼트), 직접 찍은 사진으로"},
+  {"date": "2026-12-09", "link": "posts/korea-in-july-guide/", "en": "New: Korea in July and August 2027 (rainy season, heatwave, typhoons, beaches, Mud Festival, Liberation Day)", "ko": "새 글: 2027년 7·8월 한국 여행(장마, 폭염, 태풍, 해수욕장, 머드축제, 광복절)"},
     {
       "date": "2026-12-09",
       "en": "New tool: Ladder game (Korean sadari-tagi). Type 2 to 8 names and let the ladder pick who pays for coffee or lunch, right on your phone.",
