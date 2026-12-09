@@ -1,6 +1,8 @@
 ---
 title: "¿Quién es Ni-ki de ENHYPEN? El maknae japonés detrás de los shows del Tokyo Dome (cumpleaños: 9 de diciembre)"
 description: "Ni-ki (니키, Nishimura Riki) de ENHYPEN, explicado por un coreano: de Okayama a I-LAND, por qué lo adoran los fans de todo el mundo, el arranque en el Tokyo Dome de la primera gira de domos de ENHYPEN en Japón, su cumpleaños el 9 de diciembre y las palabras coreanas de fan que necesitas."
+seoTitle: "Ni-ki (Nishimura Riki): edad, cumpleaños y perfil"
+seoDescription: "Ni-ki (니키) de ENHYPEN, nombre real Nishimura Riki: nació el 9 de diciembre de 2005 en Okayama (Japón) y es el menor del grupo. Perfil, I-LAND y canciones."
 category: idols
 sticker: cat/party
 pubDate: 2026-12-03T12:20:00Z

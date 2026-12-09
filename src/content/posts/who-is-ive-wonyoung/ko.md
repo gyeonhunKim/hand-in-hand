@@ -7,7 +7,7 @@ category: idols
 sticker: cat/party
 image: /photos/cc-star-jang-won-young.webp
 pubDate: 2026-12-05T10:40:00Z
-updatedDate: 2026-12-08T06:20:00Z
+updatedDate: 2026-12-09T11:00:00Z
 words: ["choeae", "saengil-cafe", "maknae"]
 sources:
   - { title: "Wikipedia: Jang Won-young", url: "https://en.wikipedia.org/wiki/Jang_Won-young" }
@@ -17,7 +17,7 @@ sources:
   - { title: "Sports Kyunghyang: IVE 5th anniversary (2026년 12월)", url: "https://sports.khan.co.kr/en/article/202612022105007" }
 ---
 
-**장원영**은 열네 살 때부터 스타였어요. 외국인 친구에게 이렇게 소개해 주세요.
+**장원영**은 걸그룹 **아이브(IVE)** 멤버로, **2004년 8월 31일**생(2026년 기준 만 22세)이에요. 열네 살 때 아이즈원으로 데뷔해 지금은 아이브의 센터예요. 외국인 친구에게 이렇게 소개해 주세요.
 
 | | |
 |---|---|
@@ -53,6 +53,8 @@ ELEVEN, LOVE DIVE, After LIKE, I AM, Kitsch, BANG BANG.
 | 2026.12 | 아이브 5주년, AAA 6년 연속 MC |
 
 ## 자주 묻는 질문
+
+**장원영 생일은?** 8월 31일이에요.
 
 **나이?** 2004년 8월 31일생, 2026년 12월 기준 만 22세.
 

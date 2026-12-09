@@ -1,6 +1,8 @@
 ---
 title: "K-pop Idols in the Military Right Now (December 2026): Who's Serving, Who's Back, and the 2027 Return Calendar"
 description: "Which K-pop idols are doing military service in December 2026, and when are they expected back? SEVENTEEN, NCT and Stray Kids, with dates only as their agencies announced them, plus who has already returned."
+seoTitle: "K-pop Idols in the Military Now (Dec 2026)"
+seoDescription: "Which K-pop idols are doing military service in December 2026 and when they return: SEVENTEEN, NCT, Stray Kids and more, with dates as agencies announced them."
 category: idols
 sticker: hanguk
 thumb: "K-pop · 군대 2026"

@@ -1,10 +1,12 @@
 ---
 title: "SUGA (BTS, Min Yoon-gi): Profile, Age, Birthday 9 March, Agust D & Solo Songs"
 description: "BTS's SUGA (Min Yoon-gi) explained by a Korean: profile, birthday (9 March), producer and rapper, the Agust D trilogy and D-DAY, the Min Yoon-gi Treatment Center for autistic children, and BTS in 2026."
+seoTitle: "BTS SUGA (Min Yoon-gi): Birthday, Age & Agust D"
+seoDescription: "BTS's SUGA (슈가), real name Min Yoon-gi: born 9 March 1993 in Daegu. Rapper, producer, the Agust D trilogy and D-DAY, solo songs and BTS in 2026."
 category: idols
 sticker: cat/party
 image: /photos/cc-grp-bts.webp
-updatedDate: 2026-12-07T16:35:00Z
+updatedDate: 2026-12-09T11:00:00Z
 pubDate: 2026-12-06T13:05:00Z
 words: ["choeae", "saranghae"]
 sources:
@@ -14,7 +16,7 @@ sources:
   - { title: "Seoul Shinmun: SUGA's donation to Severance Hospital (23 June 2025)", url: "https://www.seoul.co.kr/news/life/2025/06/23/20250623500055" }
 ---
 
-**SUGA** (슈가), real name **Min Yoon-gi** (민윤기), is BTS's rapper and one of its main producers. Calm on camera, fierce on the mic, and, as **Agust D**, the author of some of K-pop's most personal rap albums. 💜
+**SUGA** (슈가), real name **Min Yoon-gi** (민윤기), born **9 March 1993** in Daegu, is BTS's rapper and one of its main producers. Calm on camera, fierce on the mic, and, as **Agust D**, the author of some of K-pop's most personal rap albums. 💜
 
 <figure class="photo"><img src="/photos/cc-grp-bts.webp" alt="SUGA with BTS" width="640" height="589" loading="eager" /><figcaption>BTS in 2022, SUGA among the seven. Photo: Samsung Saudi Arabia / <a href="https://commons.wikimedia.org/wiki/File:BTS_for_Samsung_Galaxy,_2022.jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>
 

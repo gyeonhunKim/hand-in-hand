@@ -1,6 +1,8 @@
 ---
 title: "Who Are KATSEYE? Members, Birthdays, “Gabriela” and Their First Seoul Concert (2026 Guide)"
 description: "KATSEYE explained: the HYBE x Geffen global girl group from Dream Academy, members and birthdays, two 2026 Grammy nominations, the EP Wild, the WILDWORLD TOUR and their first-ever Korea show at KSPO DOME on 4 February 2027."
+seoTitle: "KATSEYE Members, Birthdays & Seoul Concert 2027"
+seoDescription: "KATSEYE (캣츠아이), HYBE x Geffen's global girl group: members and birthdays, 'Gabriela', two 2026 Grammy nominations and the first Seoul show on 4 Feb 2027."
 category: idols
 sticker: cat/party
 image: /photos/cc-grp-katseye.webp

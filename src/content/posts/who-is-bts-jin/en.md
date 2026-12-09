@@ -1,10 +1,12 @@
 ---
 title: "Jin (BTS, Kim Seok-jin): Profile, Age, Birthday 4 December, Solo Songs & 2026"
 description: "BTS's Jin (진, Kim Seok-jin) explained by a Korean: profile, birthday (4 December), “Worldwide Handsome”, solo songs from Epiphany and The Astronaut to Happy and Echo, being the first member back from the army, and BTS in 2026."
+seoTitle: "BTS Jin (Kim Seok-jin): Birthday, Age & Profile"
+seoDescription: "BTS's Jin (진), real name Kim Seok-jin (김석진): born 4 December 1992, the oldest member. Profile, solo albums, 'Worldwide Handsome', military service and 2026."
 category: idols
 sticker: cat/party
 image: /photos/cc-bts-jin-2019.webp
-updatedDate: 2026-12-07T16:35:00Z
+updatedDate: 2026-12-09T11:00:00Z
 pubDate: 2026-12-06T12:05:00Z
 words: ["saengil-cafe", "choeae", "saranghae"]
 sources:
@@ -16,7 +18,7 @@ sources:
   - { title: "TopStar News: Jin thanks fans on his birthday during the ARIRANG tour (4 Dec 2026)", url: "https://www.topstarnews.net/news/articleView.html?idxno=16292803" }
 ---
 
-Happy belated birthday, Jin! 🎂 BTS's oldest member turned a year older on **4 December**, in the middle of the ARIRANG world tour. If you only know him as “the handsome one”, here's who **Jin** (진, Kim Seok-jin) is: the singer, the dad-joke king, the first member back from the army, and the voice behind some of BTS's most emotional songs. 💜
+**Jin** (진), real name **Kim Seok-jin** (김석진), is BTS's oldest member, born on **4 December 1992**. He celebrated his 2026 birthday in the middle of the ARIRANG world tour. 🎂 If you only know him as “the handsome one”, here's who he is: the singer, the dad-joke king, the first member back from the army, and the voice behind some of BTS's most emotional songs. 💜
 
 <figure class="photo"><img src="/photos/cc-bts-jin-2019.webp" alt="Jin on a red carpet in 2019" loading="eager" /><figcaption>Jin at the Billboard Music Awards, 2019. Photo: Dispatch / <a href="https://commons.wikimedia.org/wiki/File:Jin_on_the_Billboard_Music_Awards_red_carpet,_1_May_2019.jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0" rel="nofollow">CC BY 3.0</a></figcaption></figure>
 
