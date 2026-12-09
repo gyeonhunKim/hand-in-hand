@@ -138,9 +138,9 @@ const loginBtn = tx('Sign in to comment', '로그인하고 댓글 쓰기');
     fetch(`/api/engagement?page=${encodeURIComponent(page)}`, { headers: AUTH }).then((r) => r.ok ? r.json() : null).then((d) => {
       if (!d) return;
       setCounts(d.reactions); d.comments.forEach(addComment);
-      // View count in the post header: shown as soon as there is at least one view.
+      // View count in the post header: shown as soon as there is at least one view (its space is reserved, so the page doesn't jump).
       const v = document.querySelector<HTMLElement>('[data-views]');
-      if (v && typeof d.views === 'number' && d.views >= 1) { v.querySelector('b')!.textContent = d.views.toLocaleString(); v.hidden = false; }
+      if (v && typeof d.views === 'number' && d.views >= 1) { v.querySelector('b')!.textContent = d.views.toLocaleString(); v.style.visibility = 'visible'; }
     }).catch(() => {});
     markMine();
 

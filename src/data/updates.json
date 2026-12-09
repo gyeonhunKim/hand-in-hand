@@ -2,6 +2,12 @@
  "_note": "Reader-facing site updates (newest first). Shown in the footer (latest one) and on /updates/. en + ko required; other languages optional (fall back to en). link = path without language prefix.",
  "items": [
     {
+      "date": "2026-12-09",
+      "en": "Updated: 9 Korean phrase lessons (I miss you, yes and no, goodbye, good night, happy birthday, Happy New Year and more) now have pronunciation tips, real situations and FAQs; plus fresh 2026 facts for aespa, RIIZE, An Yu-jin, Nayeon and Yeonjun, and a fuller Jeju car rental guide.",
+      "ko": "업데이트: 한국어 표현 글 9개(보고 싶어, 네/아니요, 작별 인사, 잘 자, 생일·새해 인사 등)에 발음, 상황별 표현, 자주 묻는 질문 추가. 에스파·라이즈·안유진·나연·연준 2026년 소식, 제주 렌터카 가이드 보강.",
+      "link": "posts/how-to-say-i-miss-you-in-korean/"
+    },
+    {
       "date": "2026-12-08",
       "en": "New: electronics I buy in Korea vs Hungary (Fold8, Buds4 Pro, MagSafe gear, with EU customs maths), and iPhone battery replacement prices in Korea vs Hungary.",
       "ko": "새 글: 한국 가면 사 오는 전자기기, 헝가리 가격 비교(폴드8, 버즈4 프로, 맥세이프 용품, EU 세관 계산까지)와 아이폰 배터리 교체 한국 vs 헝가리 가격.",

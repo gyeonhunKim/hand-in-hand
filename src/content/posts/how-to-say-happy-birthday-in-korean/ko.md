@@ -1,11 +1,12 @@
 ---
-title: "생일 축하해를 영어 쓰는 친구에게 가르치는 법: 생일 축하해·축하합니다·생신 차이"
+title: "외국인 친구에게 알려 주는 생일 축하해·축하합니다·생신 차이"
 description: "외국인 친구에게 '생일 축하해' 설명하기: 반말·존댓말·생신의 차이, 생일 노래 가사, 카드 문구, 아이돌 생일 문화까지."
 category: learn
 level: beginner
 sticker: hanguk
 thumb: "생일 축하해"
 pubDate: 2026-12-03T01:00:00Z
+updatedDate: 2026-12-09T06:00:00Z
 words: [saengil, miyeokguk, saengil-cafe, myeot-sal]
 ---
 친구 생일, 최애 생일, 인스타 생일 댓글. 외국인 친구가 제일 많이 물어보는 '생일 축하해'를 상황별로 정리했어요. 🎂
@@ -23,6 +24,12 @@ words: [saengil, miyeokguk, saengil-cafe, myeot-sal]
 
 외국인은 '축하'를 *chuk-ha*로 읽기 쉬운데, 실제로는 ㄱ과 ㅎ이 합쳐져 *chu-ka*로 소리 나요.
 
+## 이름이나 호칭 붙이기
+
+받침이 있으면 **아**, 없으면 **야**: **지민아, 생일 축하해!** · **유나야, 생일 축하해!** · **언니, 생일 축하해요!** · **선생님, 생신 축하드려요!**
+
+외국인 친구가 가장 헷갈려하는 부분이라 같이 알려 주면 좋아요. 👉 [한국 호칭 정리](/ko/posts/korean-honorifics-oppa-unnie-ssi/)
+
 ## 한국 생일 노래 🎵
 
 멜로디는 'Happy Birthday to You'와 같아요.
@@ -33,6 +40,8 @@ words: [saengil, miyeokguk, saengil-cafe, myeot-sal]
 
 <figure class="photo"><img src="/photos/art-hearts.webp" alt="하트" loading="lazy" /><figcaption>하트. 일러스트: KChingu</figcaption></figure>
 
+**왜 미역국일까?** 출산 후 산모가 먹는 음식이라, 생일에 어머니를 기억하는 의미가 있다고 설명해 주세요. "미역국 먹었어?"가 "오늘 생일이야?"라는 뜻이 되기도 하고요. 👉 [미역국 뜻](/ko/learn/miyeokguk/)
+
 ## 카드·댓글 문구
 
 - **생일 축하해! 행복한 하루 보내!**
@@ -40,9 +49,25 @@ words: [saengil, miyeokguk, saengil-cafe, myeot-sal]
 - **늘 건강하세요**: 어른께.
 - **오늘의 주인공**.
 
+## 늦게, 미리, 대답
+
+- **늦었지만 생일 축하해!** · **미리 생일 축하해!**
+- 대답: **고마워!** / **감사합니다!**
+- **생일이 언제예요?** → **제 생일은 3월 14일이에요** (날짜는 한자어 숫자) 👉 [한자어 숫자](/ko/posts/korean-numbers-sino-korean/)
+
 ## 아이돌 생일
 
-팬들은 **생일카페**를 열고, 지하철 광고를 걸고, 이름을 트렌드에 올려요. 더 보기: [한국 생일 문화](/ko/posts/korean-birthday-culture/).
+팬들은 **생일카페**를 열고, 지하철 광고를 걸고, 이름을 트렌드에 올려요. 더 보기: [한국 생일 문화](/ko/posts/korean-birthday-culture/) · [생일카페 가이드](/ko/posts/kpop-birthday-cafe-guide/).
+
+팬들이 생일 당일 올리는 말: **○○아 생일 축하해! 태어나 줘서 고마워 💜** · **세상에서 제일 행복한 하루 보내요!** · **HBD** + 이름 해시태그
+
+## 자주 묻는 질문
+
+**생신은 언제 쓰나요?** 부모님, 조부모님 같은 어른의 생일에 쓰는 높임말이에요. 자기 생일에는 쓰지 않아요.
+
+**'축하'는 어떻게 발음하나요?** ㄱ과 ㅎ이 합쳐져 **[추카]**로 소리 나요.
+
+**요즘도 생일에 한국 나이를 세나요?** 2023년 6월부터 법적·행정적으로 만 나이를 쓰고, 일상에서도 만 나이로 말하는 사람이 많아졌어요. 👉 [한국 나이 설명](/ko/posts/korean-age-explained/)
 
 ## 함께 보기
 

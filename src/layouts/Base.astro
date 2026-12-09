@@ -20,7 +20,10 @@ const everyLang = altPath !== null && !/^posts\//.test((altPath ?? '').replace(/
 const pageLangs: Lang[] = langs ?? (altPath === null ? [lang] : everyLang ? LANGS.map((l) => l.code) : lang === 'en' || lang === 'ko' ? [lang, other] : [lang]);
 // Language menu: stay on the same page when it exists in that language, otherwise go to that language's home.
 const menu = LANGS.map((l) => {
-  const same = altPath !== null && (EXTRA_LANGS.includes(l.code) ? existsInExtra(altPath ?? '') : pageLangs.includes(l.code) || l.code === lang);
+  // Posts pass `langs` (the languages that really have a translation): don't link the English-fallback copies
+  // (/de/posts/x/ etc., canonical to English), so crawlers don't spend their budget on ~2,000 duplicate URLs.
+  const same = altPath !== null && (langs ? pageLangs.includes(l.code) || l.code === lang
+    : EXTRA_LANGS.includes(l.code) ? existsInExtra(altPath ?? '') : pageLangs.includes(l.code) || l.code === lang);
   return { ...l, url: same ? href(l.code, altPath ?? '') : href(l.code) };
 });
 // Menu and footer links: in this language where the page exists (href() falls back to English otherwise).
@@ -98,8 +101,22 @@ const nav: { key: string; to: string; en?: string; ko?: string; ja?: string; id?
     <script is:inline>
       // Cookie-free page view count (no IP stored; see /privacy/). The owner's browser is skipped: /admin/ sets kchingu-nostats (older owner browsers have kchingu-admin-keep).
       // (Not 'kchingu-me': that key holds every visitor's My KChingu data, written on their first page, which stopped all later views from counting.)
-      try { if (!localStorage.getItem('kchingu-nostats') && !localStorage.getItem('kchingu-admin-keep')) fetch('/api/hit', { method: 'POST', keepalive: true, headers: { 'content-type': 'application/json' },
-        body: JSON.stringify({ path: location.pathname, ref: document.referrer, utm: new URLSearchParams(location.search).get('utm_source'), tz: (Intl.DateTimeFormat().resolvedOptions().timeZone || '') }) }); } catch (e) {}
+      // Sent only once the page is built and actually on screen (not prerendered or in a hidden tab), so most bots that
+      // never render the page aren't counted. Automated browsers (navigator.webdriver) are reported as bots and not counted.
+      (function () {
+        try {
+          if (localStorage.getItem('kchingu-nostats') || localStorage.getItem('kchingu-admin-keep')) return;
+          var sent = false;
+          var hit = function () {
+            if (sent || document.visibilityState !== 'visible') return;
+            sent = true;
+            fetch('/api/hit', { method: 'POST', keepalive: true, headers: { 'content-type': 'application/json' },
+              body: JSON.stringify({ path: location.pathname, ref: document.referrer, utm: new URLSearchParams(location.search).get('utm_source'), tz: (Intl.DateTimeFormat().resolvedOptions().timeZone || ''), wd: navigator.webdriver === true }) });
+          };
+          var start = function () { setTimeout(hit, 800); document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible') setTimeout(hit, 800); }); };
+          if (document.readyState !== 'loading') start(); else document.addEventListener('DOMContentLoaded', start);
+        } catch (e) {}
+      })();
       // Affiliate / booking link clicks (marked rel="sponsored", or a booking site): page, link host and which box, so we can see what readers actually use.
       // Capture phase, before Travelpayouts Drive rewrites or redirects the link. No visitor code is sent.
       (function () {

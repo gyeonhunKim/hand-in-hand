@@ -1,12 +1,13 @@
 ---
-title: "외국인 친구에게 알려 주는 한국어 '잘 자'와 '좋은 아침': 잘 자, 안녕히 주무세요"
+title: "외국인에게 알려 주는 '잘 자'와 '안녕히 주무세요'"
 description: "한국어로 굿나잇은? 잘 자, 잘 자요, 안녕히 주무세요의 차이와 아침 인사, 연인과 아이돌이 보내는 잘 자 메시지까지 외국인 친구에게 알려 주세요."
 category: learn
 level: beginner
 sticker: hanguk
 thumb: "잘 자 · 좋은 아침"
 pubDate: 2026-12-03T12:20:00Z
-words: [annyeong, saranghae, jagiya]
+updatedDate: 2026-12-09T06:00:00Z
+words: [annyeong, saranghae, jagiya, bogo-sipeo]
 ---
 아이돌이 라이브를 끝낼 때, 연인이 매일 밤 보내는 그 말. 외국인 친구에게 **잘 자**와 **좋은 아침**을 누구에게 어떻게 쓰는지 알려 주세요. 🌙
 
@@ -24,6 +25,10 @@ words: [annyeong, saranghae, jagiya]
 
 <figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="말풍선" loading="lazy" /><figcaption>말풍선. 일러스트: KChingu</figcaption></figure>
 
+**왜 동사가 바뀔까?** 어른에게는 '자다' 대신 높임말 **주무시다**를 써요. 먹다 → **드시다**, 있다 → **계시다**처럼요. 외국인 친구에게 이 세 개만 알려 줘도 홈스테이에서 칭찬받아요. 👉 [한국어 호칭과 존댓말](/ko/posts/korean-honorifics-oppa-unnie-ssi/)
+
+**다른 밤 인사:** 푹 자 · 꿀잠 자 · 좋은 밤 되세요(공손, 호텔·라디오) · 오늘 고생했어, 푹 쉬어 · 먼저 잘게(단톡방)
+
 ## 아침 인사
 
 한국어엔 딱 정해진 "굿모닝"이 없어요. '안녕하세요'라고 하거나 잘 잤는지 물어요.
@@ -35,6 +40,16 @@ words: [annyeong, saranghae, jagiya]
 | **안녕히 주무셨어요?** | 어른께 |
 | **굿모닝** | 문자에서 자주 써요 |
 
+아침에 **밥 먹었어?**라고 묻는 것도 실제 질문이라기보다 안부 인사라는 걸 알려 주세요. 👉 [안녕 말고 다른 인사](/ko/posts/korean-greetings-beyond-annyeong/)
+
+## 한국 가정에 머물 때
+
+> **나:** 안녕히 주무세요!
+> **친구 어머니:** 그래, 잘 자요. 이불 더 필요하면 말해요.
+> **다음 날 아침, 나:** 안녕히 주무셨어요?
+> **친구 어머니:** 응, 잘 잤어요? 아침 먹어요!
+
+
 ## 연인끼리 보내는 잘 자 메시지
 
 - **잘 자, 자기야** · **꿈에서 만나** · **사랑해, 잘 자** · **내일 봐**
@@ -45,4 +60,12 @@ words: [annyeong, saranghae, jagiya]
 
 </div>
 
-더 보기: [안녕 말고 다른 인사](/ko/posts/korean-greetings-beyond-annyeong/) · [고맙다는 말](/ko/posts/how-to-say-thank-you-in-korean/) · [사랑한다는 말](/ko/posts/how-to-say-i-love-you-in-korean/)
+## 자주 묻는 질문
+
+**잘 자와 잘 자요의 차이는?** 뜻은 같고, 잘 자요가 존댓말이에요.
+
+**친구 부모님께 잘 자요라고 해도 되나요?** 공손하긴 하지만 부족해요. 어른께는 **안녕히 주무세요**.
+
+**"Sweet dreams"는 한국어로?** **좋은 꿈 꿔**, 존댓말로 **좋은 꿈 꾸세요**.
+
+더 보기: [작별 인사](/ko/posts/how-to-say-goodbye-in-korean/) · [보고 싶어](/ko/posts/how-to-say-i-miss-you-in-korean/) · [안녕 말고 다른 인사](/ko/posts/korean-greetings-beyond-annyeong/) · [고맙다는 말](/ko/posts/how-to-say-thank-you-in-korean/) · [사랑한다는 말](/ko/posts/how-to-say-i-love-you-in-korean/)

@@ -1,11 +1,12 @@
 ---
-title: "새해 복 많이 받으세요, 외국인 친구에게 뜻과 발음 설명하기"
+title: "새해 복 많이 받으세요, 외국인에게 뜻과 발음 설명하기"
 description: "새해 복 많이 받으세요의 뜻과 발음, 반말 버전, 새해 문자 문구, 양력 1월 1일과 설날에 두 번 하는 이유까지."
 category: learn
 level: beginner
 sticker: hanguk
 thumb: "새해 복 많이 받으세요"
 pubDate: 2026-12-03T01:00:00Z
+updatedDate: 2026-12-09T06:00:00Z
 words: [saehae-bok, tteokguk, haedoji, yeonmal]
 ---
 한국어는 "행복한 새해"가 아니라 <strong>"새해에 복을 많이 받으라"</strong>고 해요. 외국인 친구에게 설명하기 좋게 정리했어요. 🎍
@@ -15,7 +16,9 @@ words: [saehae-bok, tteokguk, haedoji, yeonmal]
 ## 단어별 뜻
 
 - **새해**: new year · **복**: luck, blessing · **많이**: a lot · **받으세요**: please receive
-- 발음은 *새해 봉마니 바드세요*처럼 이어져요.
+- 발음은 *새해 봉마니 바드세요*처럼 이어져요. '많이'의 ㅎ은 소리 나지 않는다는 것도 알려 주세요.
+
+왜 "행복"이 아니라 "복"일까요? 밥그릇, 수저, 베개, 설날 **복주머니**까지 福 자가 들어가는 한국 문화에서 '한 해 동안 복을 받으라'는 말이 가장 따뜻한 덕담이라고 설명해 주면 좋아요.
 
 ## 다른 새해 인사
 
@@ -28,12 +31,46 @@ words: [saehae-bok, tteokguk, haedoji, yeonmal]
 
 <figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="말풍선" loading="lazy" /><figcaption>말풍선. 일러스트: KChingu</figcaption></figure>
 
+## 대답하기
+
+- **네, 새해 복 많이 받으세요!** (그대로 돌려주기)
+- 친구에겐 **너도!**
+
+## 복사해서 보내는 새해 문자
+
+| 받는 사람 | 문구 |
+|---|---|
+| 친구 | **새해 복 많이 받아! 올해도 잘 부탁해 😊** |
+| 선생님·집주인 | **선생님, 새해 복 많이 받으세요. 늘 건강하세요!** |
+| 직장 | **지난해 감사했습니다. 새해 복 많이 받으십시오.** |
+| 친구 부모님 | **어머님, 아버님, 새해 복 많이 받으세요!** |
+| 아이돌 | **2027년에도 꽃길만 걸어요! 늘 응원할게요 💜** |
+
+👉 [한국어 팬레터 쓰는 법](/ko/posts/how-to-write-kpop-fan-letter-in-korean/)
+
+## 연말 인사
+
+- **올 한 해 수고 많으셨어요**
+- **올해 정말 고마웠어**
+- **좋은 연말 보내세요** 👉 [연말 뜻](/ko/learn/yeonmal/)
+
 ## 언제 말할까?
 
-**두 번!** 양력 **1월 1일**과 음력 **설날**(2027년은 2월 초). 설날엔 세배하며 이 인사를 하고 세뱃돈을 받기도 해요. 더 보기: [설날 정리](/ko/posts/seollal-korean-lunar-new-year/).
+**두 번!** 양력 **1월 1일**과 음력 **설날**(2027년은 2월 7일). 설날엔 세배하며 이 인사를 하고 세뱃돈을 받기도 해요. 더 보기: [설날 정리](/ko/posts/seollal-korean-lunar-new-year/).
+
+2027년은 **양띠** 해라서 설날 무렵 연하장에 양 그림이 많이 보여요.
 
 새해 첫날엔 **떡국**을 먹고, **해돋이**를 보러 가기도 해요. [서울 새해맞이](/ko/posts/new-years-eve-in-seoul/) · [겨울 제주](/ko/posts/jeju-in-winter-guide/).
+
+## 자주 묻는 질문
+
+**12월에 미리 말해도 되나요?** 네. 12월 중순부터, 특히 연내에 다시 못 볼 사람에게 많이 해요.
+
+**설날에도 똑같이 말하나요?** 네, 같은 인사예요. 세배할 때가 가장 중요한 순간이에요.
+
+**영어로 해피 뉴이어라고 해도 되나요?** 젊은 층 문자에서는 흔하지만, 외국인 친구가 '새해 복 많이 받으세요'라고 하면 한국 사람은 다 좋아해요.
 
 ## 함께 보기
 
 - [연말·새해 단어](/ko/posts/top5-korean-year-end-new-year/) · [메리 크리스마스 한국어](/ko/posts/merry-christmas-in-korean/)
+- [설날 정리](/ko/posts/seollal-korean-lunar-new-year/) · [생일 축하 표현](/ko/posts/how-to-say-happy-birthday-in-korean/) · [떡국 뜻](/ko/learn/tteokguk/)
