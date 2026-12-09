@@ -58,3 +58,5 @@ Ask international aespa fans who carries the high notes, and the answer comes fa
 3. Going to a concert? Learn the fan chants first: [K-pop concert etiquette & fanchants](/posts/kpop-concert-etiquette-fanchant/).
 
 More: [ENHYPEN's Ni-ki, explained](/posts/who-is-enhypen-ni-ki/) · [K-pop generations explained](/posts/kpop-generations-explained/)
+
+🎫 **See aespa live:** dates, venues and where to stay in our concert guides: [Europe 2027](/posts/kpop-concerts-europe-2027/)

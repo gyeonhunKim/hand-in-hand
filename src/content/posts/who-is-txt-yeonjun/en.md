@@ -97,3 +97,5 @@ All the members: [Who are TXT](/posts/who-are-txt/)
 More: [K-pop generations explained](/posts/kpop-generations-explained/) · [How to write a K-pop fan letter in Korean](/posts/how-to-write-kpop-fan-letter-in-korean/) · [How to say happy birthday in Korean](/posts/how-to-say-happy-birthday-in-korean/)
 
 *Facts from official announcements and major outlets (see sources).*
+
+🎫 **See TXT live:** dates, venues and where to stay in our concert guides: [Indonesia 2027](/posts/kpop-concerts-indonesia-2027/) · [India 2027](/posts/kpop-concerts-india-2027/) · [Europe 2027](/posts/kpop-concerts-europe-2027/) · [Golden Disc Awards 2027](/posts/golden-disc-awards-2027/)

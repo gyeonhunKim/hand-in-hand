@@ -93,3 +93,5 @@ More aespa: [Winter](/posts/who-is-aespa-winter/) · [Ningning](/posts/who-is-ae
 
 
 *Facts from official announcements and major outlets (see sources).*
+
+🎫 **See aespa live:** dates, venues and where to stay in our concert guides: [Europe 2027](/posts/kpop-concerts-europe-2027/)

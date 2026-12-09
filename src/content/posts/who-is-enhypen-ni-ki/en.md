@@ -88,3 +88,5 @@ Exact cafés and dates change every year, so **check fan accounts on X before yo
 3. Learn the fan chants before a concert: [K-pop concert etiquette & fanchants](/posts/kpop-concert-etiquette-fanchant/).
 
 More fan culture, explained by a Korean: [How Koreans celebrate birthdays](/posts/korean-birthday-culture/) · [K-pop generations explained](/posts/kpop-generations-explained/).
+
+🎫 **See ENHYPEN live:** dates, venues and where to stay in our concert guides: [Indonesia 2027](/posts/kpop-concerts-indonesia-2027/) · [India 2027](/posts/kpop-concerts-india-2027/) · [Europe 2027](/posts/kpop-concerts-europe-2027/) · [Southeast Asia 2027](/posts/kpop-concerts-southeast-asia-2027/)

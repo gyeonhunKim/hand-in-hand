@@ -86,3 +86,5 @@ K-pop의 정문이 있다면 그건 **방탄소년단**이에요. 해외 친구�
 *공식 발표와 주요 언론 기준이에요. 최신 소식은 BTS 공식 채널에서 확인하세요.*
 
 BTS 더 보기: [BTS 특별전: 멤버·뮤비·예능](/ko/posts/bts-variety-shows-members-guide/) · [BTS 세트 추억](/ko/posts/bts-meal-mcdonalds-throwback/) · [BTS와 군대](/ko/posts/bts-military-service-explained/)
+
+🎫 **방탄소년단 공연 보러 가기:** 날짜·공연장·숙소 정리: [인도네시아 2027](/ko/posts/kpop-concerts-indonesia-2027/) · [필리핀 2027](/ko/posts/kpop-concerts-philippines-2027/) · [동남아 2027](/ko/posts/kpop-concerts-southeast-asia-2027/)
