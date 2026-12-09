@@ -67,6 +67,6 @@ Summer festivals, outdoor concerts and **summer songs** (Korea loves a summer so
 
 ## Is August a good time to visit?
 
-For **beaches and nightlife, yes**. For long walking days in Seoul, it's hard. If you can only travel in summer (European school holidays!), **book flights and hotels early**, plan indoor middays, and leave room for a typhoon day. Prices drop again from late August. [Korea in July](/posts/korea-in-july-guide/) · [Best time to visit Korea](/posts/best-time-to-visit-korea/) · [Korea travel budget](/posts/korea-travel-budget/)
+For **beaches and nightlife, yes**. For long walking days in Seoul, it's hard. If you can only travel in summer (European school holidays!), **book flights and hotels early**, plan indoor middays, and leave room for a typhoon day. Prices drop again from late August. [Korea in July](/posts/korea-in-july-guide/) · [Korea in September](/posts/korea-in-september-guide/) · [Best time to visit Korea](/posts/best-time-to-visit-korea/) · [Korea travel budget](/posts/korea-travel-budget/)
 
 *Holiday dates, festival dates and typhoons change every year, so check before you go.*

@@ -1,6 +1,8 @@
 {
  "_note": "Reader-facing site updates (newest first). Shown in the footer (latest one) and on /updates/. en + ko required; other languages optional (fall back to en). link = path without language prefix.",
  "items": [
+  {"date": "2026-12-09", "link": "posts/flights-from-europe-to-korea-prices/", "en": "New: flights from Europe to Korea, with recent lowest and average fares from 12 cities (London to Warsaw), direct airlines and the cheapest months", "ko": "새 글: 유럽→한국 항공권, 런던부터 바르샤바까지 12개 도시 최근 최저가·평균가, 직항 항공사, 싼 달"},
+  {"date": "2026-12-09", "link": "posts/korea-in-october-guide/", "en": "New: Korea in September to December 2027 (Chuseok, autumn leaves, Busan fireworks, Christmas and New Year), so the month-by-month guide now covers the whole year", "ko": "새 글: 2027년 9~12월 한국 여행(추석, 단풍, 부산불꽃축제, 크리스마스·새해). 월별 가이드 12개월 완성"},
   {"date": "2026-12-09", "link": "posts/kbeauty-sensitive-acne-skin-picks/", "en": "New: 3 K-beauty products on a Korean's shelf for sensitive, breakout-prone skin (COSRX clear pads, ZEROID Soothing Cream, LABO-H scalp treatment), with our own photos", "ko": "새 글: 트러블·민감 피부에 쓰는 K-뷰티 3가지(코스알엑스 패드, 제로이드 수딩 크림, 라보에이치 두피 트리트먼트), 직접 찍은 사진으로"},
   {"date": "2026-12-09", "link": "posts/korea-in-july-guide/", "en": "New: Korea in July and August 2027 (rainy season, heatwave, typhoons, beaches, Mud Festival, Liberation Day)", "ko": "새 글: 2027년 7·8월 한국 여행(장마, 폭염, 태풍, 해수욕장, 머드축제, 광복절)"},
     {
