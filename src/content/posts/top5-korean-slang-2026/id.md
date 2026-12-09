@@ -5,7 +5,9 @@ category: learn
 level: intermediate
 series: top5
 sticker: hanguk
+image: /infographics/korean-slang-2026.png
 pubDate: 2026-12-04T10:00:00Z
+updatedDate: 2026-12-09T13:30:00Z
 words: ["bamti", "jiji", "ajaseu", "kingbatda", "lucky-vicky"]
 sources:
   - { title: "Jobplanet: 밤티 같다고요? 그게 무슨 뜻인데", url: "https://www.jobplanet.co.kr/contents/news-7891" }
@@ -15,6 +17,18 @@ sources:
 ---
 
 Bahasa Korea dari buku pelajaran cukup untuk membaca menu. **Daftar ini akan membuat orang tertawa.** Ini kata-kata yang benar-benar diketik dan diucapkan anak muda Korea sekarang. Coba satu ke teman Koreamu dan lihat ekspresinya. 😆
+
+| Korea | Cara baca | Arti |
+|---|---|---|
+| 밤티 | bamti | jelek / norak / biasa aja |
+| 럭키비키 | reokkibiki | beruntung banget aku! |
+| 킹받네 | kingbanne | nyebelin banget |
+| 아자스 | ajaseu | makasih! (hanya untuk teman) |
+| ㅈㅈ | jiji | GG, aku menyerah |
+| 썸 | sseom | tahap sebelum pacaran |
+| 읽씹 | ikssip | dibaca doang tapi nggak dibalas |
+| 심쿵 | simkung | jantung berdebar |
+| 갓생 | gatsaeng | hidup super produktif |
 
 ## <span class="num">1</span> 밤티 (bamti): jelek, norak, "meh"
 

@@ -5,7 +5,9 @@ category: learn
 level: intermediate
 series: top5
 sticker: hanguk
+image: /infographics/korean-slang-2026.png
 pubDate: 2026-11-30T20:30:00Z
+updatedDate: 2026-12-09T13:30:00Z
 words: ["bamti", "jiji", "ajaseu", "kingbatda", "lucky-vicky"]
 sources:
   - { title: "Jobplanet: 밤티 같다고요? 그게 무슨 뜻인데", url: "https://www.jobplanet.co.kr/contents/news-7891" }
@@ -15,6 +17,18 @@ sources:
 ---
 
 Mit Lehrbuch-Koreanisch kommst du durch eine Speisekarte. **Mit dieser Liste bringst du jemanden zum Lachen.** Das sind Wörter, die junge Koreaner gerade wirklich tippen und sagen. Probier eines an einem koreanischen Freund aus und schau dir sein Gesicht an. 😆
+
+| Koreanisch | Aussprache | Bedeutung |
+|---|---|---|
+| 밤티 | bamti | hässlich / kitschig / naja |
+| 럭키비키 | reokkibiki | Glück gehabt! |
+| 킹받네 | kingbanne | sooo nervig |
+| 아자스 | ajaseu | danke! (nur unter Freunden) |
+| ㅈㅈ | jiji | GG, ich gebe auf |
+| 썸 | sseom | die Phase vor dem Dating |
+| 읽씹 | ikssip | gelesen, aber nicht geantwortet |
+| 심쿵 | simkung | Herzklopfen |
+| 갓생 | gatsaeng | ein super produktives Leben |
 
 ## <span class="num">1</span> 밤티 (bamti): hässlich, kitschig, "naja"
 

@@ -115,7 +115,7 @@ It's rude slang, fine among friends, not with older people or at work.
 ## Keep learning
 
 - [Top 5 Korean slang words in 2026](/posts/top5-korean-slang-2026/)
-- [Top 5 Korean dating slang](/posts/top5-korean-dating-slang/)
+- [Top 5 Korean dating slang](/posts/korean-dating-slang-2026/)
 - [Top 5 aegyo phrases](/posts/top5-korean-aegyo-phrases/)
 - [Make your own Korean tracing worksheet](/writing-practice/)
 

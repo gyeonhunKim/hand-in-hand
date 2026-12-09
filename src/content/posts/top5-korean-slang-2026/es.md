@@ -5,7 +5,9 @@ category: learn
 level: intermediate
 series: top5
 sticker: hanguk
+image: /infographics/korean-slang-2026.png
 pubDate: 2026-11-30T20:30:00Z
+updatedDate: 2026-12-09T13:30:00Z
 words: ["bamti", "jiji", "ajaseu", "kingbatda", "lucky-vicky"]
 sources:
   - { title: "Jobplanet: 밤티 같다고요? 그게 무슨 뜻인데", url: "https://www.jobplanet.co.kr/contents/news-7891" }
@@ -15,6 +17,18 @@ sources:
 ---
 
 El coreano de los libros de texto te salva en un menú. **Esta lista te va a sacar una risa.** Son palabras que los jóvenes coreanos escriben y dicen de verdad ahora mismo. Pruébala con un amigo coreano y mira su cara. 😆
+
+| Coreano | Pronunciación | Significado |
+|---|---|---|
+| 밤티 | bamti | feo / hortera / meh |
+| 럭키비키 | reokkibiki | ¡qué suerte la mía! |
+| 킹받네 | kingbanne | qué rabia me da |
+| 아자스 | ajaseu | ¡gracias! (solo entre amigos) |
+| ㅈㅈ | jiji | GG, me rindo |
+| 썸 | sseom | la etapa previa a salir juntos |
+| 읽씹 | ikssip | dejar en visto |
+| 심쿵 | simkung | latido fuerte del corazón |
+| 갓생 | gatsaeng | una vida superproductiva |
 
 ## <span class="num">1</span> 밤티 (bamti): feo, hortera, "meh"
 

@@ -6,6 +6,7 @@ level: beginner
 sticker: hanguk
 thumb: "새해 복 많이 받으세요"
 pubDate: 2026-12-04T12:00:00Z
+updatedDate: 2026-12-09T13:30:00Z
 words: [saehae-bok, tteokguk, haedoji, yeonmal]
 ---
 A koreai nem „boldog” új évet kíván. Azt mondja: **„kapj sok szerencsét az új évben”**. Megmutatom, hogyan mondd, és milyen üzeneteket küldenek tényleg a koreaiak. 🎍
@@ -42,6 +43,40 @@ Mondd egy levegővel: *sze-he-bong-ma-ni-ba-dü-sze-jo*. A 복 + 많 összeolvad
 
 Újév napján sok koreai **tteokgukot (떡국)**, rizssüteményes levest eszik, és van, aki kimegy megnézni **az év első napfelkeltéjét (해돋이)**. [Szilveszter Szöulban](/hu/posts/new-years-eve-in-seoul/) · [Csedzsu télen](/hu/posts/jeju-in-winter-guide/).
 
+## 5 koreai szó az év végére és újévre
+
+### 1. 연말 (yeonmal): az év vége
+
+Az egész december **연말**: fények, évzáró díjátadók a tévében, és minden barátod megkérdezi, hogy **"연말에 뭐 해?"** (*Mit csinálsz az ünnepek alatt?*).
+
+### 2. 송년회 (songnyeonhoe): évzáró buli
+
+Buli, amellyel „elbúcsúztatjuk az évet” a barátokkal, a munkatársakkal vagy a régi iskolatársakkal. A koreai naptárak decemberben gyakorlatilag csak 송년회-k listájából állnak.
+
+### 3. 새해 복 많이 받으세요 (saehae bok mani badeuseyo): Boldog új évet!
+
+Szó szerint: „Fogadj sok áldást az új évben”. A január legfontosabb koreai mondata. Barátok között a laza változat: **새해 복 많이 받아!**
+
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Illusztráció: KChingu</figcaption></figure>
+
+### 4. 떡국 (tteokguk): újévi rizssüteményleves
+
+Szeletelt rizssütemény tiszta alaplében. A hagyomány szerint **egy tál leves egy évvel öregebbé tesz**, ezért a koreai gyerekek viccelődnek, hogy két tállal is megennének, hogy gyorsabban felnőjenek.
+
+### 5. 해돋이 (haedoji): az év első napfelkeltéje
+
+Sok koreai utazik a **keleti partra**, hogy január 1-jén megnézze az év első napfelkeltét, és kívánjon valamit. Hideg van, korán kell kelni, de gyönyörű.
+
+### Meglepetés: a karácsony Koreában a pároké
+
+Európában a karácsony a családé. Koreában inkább olyan, mint a **Valentin-nap**: a párok randevúznak, az éttermek teltházasak, a szinglik pedig „magányos karácsonyról” viccelődnek. A családi idő a **설날** (*Szollal*, holdújév) idejére esik, január végére vagy februárra.
+
+<div class="kcorner">
+
+Küldd el ezt egy koreai barátodnak január 1-jén: **"새해 복 많이 받아! 올해도 잘 부탁해!"** (*saehae bok mani bada! olhaedo jal butakae!*): „Boldog új évet! Legyen idén is nagyszerű évünk együtt!”
+
+</div>
+
 ## Kapcsolódó
 
-- [Koreai évvégi és újévi szavak](/hu/posts/top5-korean-year-end-new-year/) · [Boldog karácsonyt koreaiul](/hu/posts/merry-christmas-in-korean/)
+- [Boldog karácsonyt koreaiul](/hu/posts/merry-christmas-in-korean/)

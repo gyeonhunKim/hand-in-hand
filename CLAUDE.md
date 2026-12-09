@@ -4,6 +4,7 @@ Korea travel site for foreigners, EN + KO. Core: **K-drama filming locations**, 
 
 ## Stack
 - Astro static site. Posts: `src/content/posts/<slug>/{en,ko}.md` (both languages). Reviews: `src/content/titles/`.
+- Merging posts: delete the old post dir, add `old-slug: new-slug` to `src/data/redirects.json` (301 on the server for every language prefix + fallback pages), point internal links at the new slug.
 - Scheduling: posts with a future `pubDate` go live automatically (CI rebuilds every 3 h). Use a pubDate in the past to publish now.
 - Deploy: push to `main` → GitHub Actions → Hetzner (Caddy). API: `api/KChingu.Api` (.NET, SQLite: comments, reactions, stats).
 - CI generates `public/covers`, `public/pins` (gitignored): `tools/make_covers.py`, `tools/keyart.py` (title art: `title-<slug>.jpg` EN-first, `-ko.jpg` KO-first; use `localCover()`).

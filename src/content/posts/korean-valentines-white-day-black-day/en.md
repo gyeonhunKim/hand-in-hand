@@ -41,7 +41,7 @@ Couples count from the day they started dating: **100일**, 200일, 300일, then
 N Seoul Tower love locks, Han River picnics, Ikseon-dong hanok cafés 👉 [Ikseon-dong guide](/posts/ikseon-dong-seoul-guide/) · cafés in Seongsu 👉 [Seongsu guide](/posts/seongsu-seoul-guide/)
 
 ## Love words
-👉 [How to say I love you in Korean](/posts/how-to-say-i-love-you-in-korean/) · [Korean dating slang](/posts/top5-korean-dating-slang/)
+👉 [How to say I love you in Korean](/posts/how-to-say-i-love-you-in-korean/) · [Korean dating slang](/posts/korean-dating-slang-2026/)
 
 <div class="kcorner">
 

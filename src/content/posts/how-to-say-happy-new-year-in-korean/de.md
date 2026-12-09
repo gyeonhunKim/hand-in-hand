@@ -6,6 +6,7 @@ level: beginner
 sticker: hanguk
 thumb: "새해 복 많이 받으세요"
 pubDate: 2026-12-03T01:00:00Z
+updatedDate: 2026-12-09T13:30:00Z
 words: [saehae-bok, tteokguk, haedoji, yeonmal]
 ---
 Auf Koreanisch wünscht man kein „frohes“ neues Jahr. Man sagt **„Empfange im neuen Jahr viel Glück“**. Hier erfährst du, wie du es sagst und welche Nachrichten Koreaner wirklich verschicken. 🎍
@@ -42,6 +43,40 @@ Sprich es in einem Atemzug: *sae-hae-bong-ma-ni-ba-deu-se-yo*. 복 + 많 verschm
 
 Am Neujahrstag essen viele Koreaner **Tteokguk (떡국)**, Reiskuchensuppe, und manche gehen hinaus, um den **ersten Sonnenaufgang (해돋이)** zu sehen. [Silvester in Seoul](/de/posts/new-years-eve-in-seoul/) · [Jeju im Winter](/de/posts/jeju-in-winter-guide/).
 
+## 5 koreanische Wörter für Jahresende & Neujahr
+
+### 1. 연말 (yeonmal): Jahresende
+
+Der ganze Dezember ist **연말**: Lichterketten, Preisverleihungen im Fernsehen zum Jahresende und jeder Freund fragt dich **"연말에 뭐 해?"** (*Was machst du über die Feiertage?*).
+
+### 2. 송년회 (songnyeonhoe): Jahresabschlussfeier
+
+Eine Party, um das Jahr „zu verabschieden“, mit Freunden, Kollegen oder deiner alten Schulclique. Koreanische Kalender im Dezember sind im Grunde eine Liste von 송년회.
+
+### 3. 새해 복 많이 받으세요 (saehae bok mani badeuseyo): Frohes neues Jahr!
+
+Wörtlich: „Bitte empfange im neuen Jahr viel Segen“. Der wichtigste koreanische Satz im Januar. Unter Freunden sagt man die lockere Version: **새해 복 많이 받아!**
+
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Illustration: KChingu</figcaption></figure>
+
+### 4. 떡국 (tteokguk): Reiskuchensuppe zu Neujahr
+
+Dünn geschnittene Reiskuchen in klarer Brühe. Der Tradition nach **wird man mit einer Schüssel ein Jahr älter**, deshalb scherzen koreanische Kinder, sie würden zwei Schüsseln essen, um schneller erwachsen zu werden.
+
+### 5. 해돋이 (haedoji): der erste Sonnenaufgang
+
+Viele Koreaner reisen an die **Ostküste**, um am 1. Januar den ersten Sonnenaufgang des Jahres zu sehen und sich etwas zu wünschen. Es ist kalt, es ist früh und es ist wunderschön.
+
+### Überraschung: Weihnachten in Korea ist für Paare
+
+In Europa ist Weihnachten Familienzeit. In Korea ist es eher wie **Valentinstag**: Paare gehen auf Dates, Restaurants sind komplett ausgebucht und Singles witzeln über ein „Solo-Weihnachten“. Familienzeit ist an **설날** (*Seollal*, dem Mondneujahr), Ende Januar oder im Februar.
+
+<div class="kcorner">
+
+Schick das am 1. Januar an einen koreanischen Freund: **"새해 복 많이 받아! 올해도 잘 부탁해!"** (*saehae bok mani bada! olhaedo jal butakae!*): „Frohes neues Jahr! Lass uns auch dieses Jahr eine tolle Zeit zusammen haben!“
+
+</div>
+
 ## Verwandte Artikel
 
-- [Koreanische Wörter zum Jahresende und Neujahr](/de/posts/top5-korean-year-end-new-year/) · [Frohe Weihnachten auf Koreanisch](/de/posts/merry-christmas-in-korean/)
+- [Frohe Weihnachten auf Koreanisch](/de/posts/merry-christmas-in-korean/)
