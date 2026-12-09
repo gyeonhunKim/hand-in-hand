@@ -1,10 +1,12 @@
 ---
 title: "Ni-ki (ENHYPEN): Profile, Age, Birthday 9 December, Tokyo Dome & 2026"
 description: "Ni-ki (니키, Nishimura Riki) of ENHYPEN: born 9 December 2005 (turns 21), from Okayama to I-LAND, THE SIN : PARALLEL WORLD, MAMA 2026, the Tokyo Dome tour and Korean birthday-café words."
+seoTitle: "Ni-ki (Nishimura Riki), ENHYPEN: Age & Birthday"
+seoDescription: "ENHYPEN's Ni-ki (니키), real name Nishimura Riki: born 9 December 2005 in Okayama, Japan, the group's youngest. Profile, I-LAND, songs and FAQ."
 category: idols
 sticker: cat/party
 pubDate: 2026-12-03T12:20:00Z
-updatedDate: 2026-12-08T07:05:00Z
+updatedDate: 2026-12-09T11:00:00Z
 image: /photos/cc-niki-2024.webp
 sources:
   - { title: "Sports Kyunghyang: ENHYPEN kick off four-dome tour at Tokyo Dome", url: "https://sports.khan.co.kr/en/article/202612011156007/" }
@@ -16,6 +18,8 @@ sources:
   - { title: "Sports Kyunghyang: Ni-ki unveils DAY & NIGHT concept film (November 2026)", url: "https://sports.khan.co.kr/en/article/202611110004007" }
   - { title: "Korea Times: ENHYPEN take Fans' Choice of the Year at 2026 MAMA", url: "https://www.koreatimes.co.kr/entertainment/20261121/bts-wins-5-mama-awards-as-enhypen-takes-fans-choice-of-the-year" }
 ---
+**Ni-ki** (니키), real name **Nishimura Riki** (西村力), is ENHYPEN's youngest member, born on **9 December 2005** in Okayama, Japan (he turned 21 in December 2026).
+
 He's not the leader and he's not the oldest. He's the **maknae** (막내, youngest), and for a lot of fans outside Korea he's the reason they started watching ENHYPEN. Here's who **Ni-ki** is, and why his name is everywhere this week. 💜
 
 <figure class="photo"><img src="/photos/cc-niki-2024.webp" alt="ENHYPEN's Ni-ki at a fashion event in September 2024" width="900" height="1200" loading="eager" /><figcaption>Ni-ki at a beauty brand event, September 2024. Photo: K-POPIT 케이팝잇 티비텐 / <a href="https://commons.wikimedia.org/wiki/File:Ni-Ki_at_Love_Your_W_event_October_14_2024.png" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>

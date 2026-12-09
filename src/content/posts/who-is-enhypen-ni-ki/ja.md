@@ -1,6 +1,8 @@
 ---
 title: "ENHYPEN ニキ（西村力）プロフィール：年齢・誕生日12月9日・東京ドーム・2026年"
 description: "ENHYPENのニキ（니키、西村力）：2005年12月9日生まれ（21歳に）、岡山からI-LANDへ、THE SIN : PARALLEL WORLD、2026 MAMA、日本4大ドームツアー、韓国のセンイルカフェ用語まで。"
+seoTitle: "ENHYPEN ニキ（西村力）プロフィール：年齢・誕生日"
+seoDescription: "ENHYPENのニキ（本名：西村力）は2005年12月9日、岡山県生まれの最年少メンバー。I-LAND、楽曲、2026年の活動をまとめました。"
 category: idols
 sticker: cat/party
 pubDate: 2026-12-03T12:20:00Z

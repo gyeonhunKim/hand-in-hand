@@ -1,10 +1,12 @@
 ---
 title: "Ni-ki (ENHYPEN): Profil, Alter, Geburtstag am 9. Dezember, Tokyo Dome & 2026"
 description: "Ni-ki (니키, Nishimura Riki) von ENHYPEN: geboren am 9. Dezember 2005 (wird 21), von Okayama zu I-LAND, THE SIN : PARALLEL WORLD, MAMA 2026, die Tokyo-Dome-Tour und koreanische Geburtstagscafé-Wörter."
+seoTitle: "Ni-ki (Nishimura Riki): Alter, Geburtstag & Profil"
+seoDescription: "ENHYPENs Ni-ki (니키), echter Name Nishimura Riki: geboren am 9. Dezember 2005 in Okayama, Japan, der Jüngste der Gruppe. Profil, I-LAND, Songs und FAQ."
 category: idols
 sticker: cat/party
 pubDate: 2026-12-03T12:20:00Z
-updatedDate: 2026-12-08T07:05:00Z
+updatedDate: 2026-12-09T11:00:00Z
 image: /photos/cc-niki-2024.webp
 sources:
   - { title: "Sports Kyunghyang: ENHYPEN kick off four-dome tour at Tokyo Dome", url: "https://sports.khan.co.kr/en/article/202612011156007/" }
