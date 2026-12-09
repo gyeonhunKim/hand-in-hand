@@ -5,11 +5,14 @@ category: idols
 sticker: cat/party
 image: /photos/cc-grp-riize.webp
 pubDate: 2026-12-05T15:00:00Z
+updatedDate: 2026-12-09T06:00:00Z
 words: ["choeae", "maknae", "comeback"]
 sources:
   - { title: "Wikipedia: Riize", url: "https://en.wikipedia.org/wiki/Riize" }
   - { title: "Soompi: RIIZE announces October comeback and 2027 plans for a new full-length album", url: "https://www.soompi.com/article/1870026wpp/riize-announces-october-comeback-and-2027-plans-for-new-full-length-album" }
   - { title: "Weverse (official): RIIZING LOUD finale in Seoul notice", url: "https://weverse.io/riize/notice/32821?hl=ko" }
+  - { title: "SBS Star: 라이즈 미니 2집 II 발매 (2026년 6월)", url: "https://sbsstar.net/article/N1008612015/riize-releases-second-minialbum-a-journey-to-go-further" }
+  - { title: "Soompi: 라이즈 신곡 Insomnia MV (2026년 10월)", url: "https://www.soompi.com/article/1879349wpp/watch-riize-drops-first-teasers-for-october-comeback-with-insomnia" }
 ---
 
 **라이즈**는 2023년 데뷔한 SM엔터테인먼트 보이그룹이에요. 이름은 rise + realize, 스스로 **"이모셔널 팝"**이라고 부르는 성장 이야기 같은 노래가 특징이에요. 🧡
@@ -50,8 +53,34 @@ sources:
 ## 2026년 라이즈
 
 - 첫 월드투어 **RIIZING LOUD**가 **2026년 3월 6\~8일 KSPO DOME** 3회 공연으로 막을 내렸어요 (위버스 공지).
-- 두 번째 미니앨범이 **2026년 6월 15일** 나왔어요.
-- 3주년 팬미팅에서 **10월 26일** 디지털 싱글과 **2027년 봄** 정규 2집 계획을 발표했어요 (Soompi).
+- 미니 2집 **『II』**가 **2026년 6월 15일** 나왔어요. 타이틀곡은 **「Do Your Dance」**.
+- 3주년 팬미팅에서 디지털 싱글과 **2027년 봄** 정규 2집 계획을 발표했어요 (Soompi).
+- **10월 26일** 프롤로그 싱글 **「Insomnia」** 발매. 여섯 멤버의 목소리를 앞세운 어쿠스틱 팝이에요. 정규 2집 제목은 **『EMOTIION』**으로 예고됐어요(날짜는 SM 공지 확인).
+
+## 라이즈 연표
+
+| 시기 | 내용 |
+|---|---|
+| 2023.9.4 | 데뷔 싱글 『Get A Guitar』 |
+| 2023.10 | 「Talk Saxy」 |
+| 2024.1 | 「Love 119」 |
+| 2024.6 | 미니 1집 『RIIZING』, 「Boom Boom Bass」 |
+| 2025.5 | 정규 1집 『ODYSSEY』, 「Fly Up」 |
+| 2025.11 | 싱글 「Fame」 |
+| 2026.3.6\~8 | 월드투어 『RIIZING LOUD』 KSPO DOME 피날레 |
+| 2026.6.15 | 미니 2집 『II』, 「Do Your Dance」 |
+| 2026.10.26 | 디지털 싱글 「Insomnia」 |
+| 2027 봄 | 정규 2집 『EMOTIION』 (예고) |
+
+## 자주 묻는 질문
+
+**라이즈 멤버는 몇 명?** 쇼타로, 은석, 성찬, 원빈, 소희, 앤톤 6명이에요.
+
+**라이즈 막내는?** 앤톤(2004년 3월 21일생). 👉 [막내 뜻](/ko/learn/maknae/)
+
+**라이즈 팬덤 이름은?** 브리즈(BRIIZE). 👉 [K-pop 팬덤 이름 정리](/ko/posts/kpop-fandom-names-list/)
+
+**라이즈 최신곡은?** 2026년 10월 26일 발매한 「Insomnia」예요.
 
 서울 콘서트 가신다면: [서울 K-pop 공연장과 숙소](/ko/posts/seoul-kpop-concert-venues-where-to-stay/)
 
