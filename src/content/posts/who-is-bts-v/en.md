@@ -1,6 +1,8 @@
 ---
 title: "V (BTS, Kim Tae-hyung): Profile, Age, Birthday 30 December, Solo Songs & 2026"
 description: "BTS's V (뷔, Kim Tae-hyung) explained by a Korean: profile, birthday (30 December), why he coined 'borahae' (I purple you), his solo album Layover, OST hits from Itaewon Class and Our Beloved Summer, military service, and BTS in 2026."
+seoTitle: "BTS V: Birthday (30 Dec), Age & Profile"
+seoDescription: "BTS's V (Kim Tae-hyung, 뷔): born 30 December 1995. His profile, 'borahae', solo album Layover, Itaewon Class OST, military service and BTS in 2026."
 category: idols
 sticker: cat/party
 image: /photos/cc-star-v.webp

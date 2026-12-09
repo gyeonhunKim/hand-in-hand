@@ -1,6 +1,8 @@
 ---
 title: "Ningning (aespa, Ning Yizhuo): Profile, Age, Birthday 23 October & Main Vocal"
 description: "aespa's Ningning (닝닝, Ning Yizhuo) explained by a Korean: her profile, her role as aespa's main vocal and youngest member, her 2026 solo stage on the SYNK: COMPLæXITY tour, Gucci, No Prepare, and the Korean fan words you need."
+seoTitle: "Ningning (aespa): Age, Birthday & Profile"
+seoDescription: "aespa's Ningning (닝닝, Ning Yizhuo): born 23 October, main vocal and youngest member. Her 2026 solo stage on the SYNK tour, Gucci and No Prepare."
 category: idols
 sticker: cat/party
 pubDate: 2026-12-03T12:20:00Z

@@ -1,6 +1,8 @@
 ---
 title: "외국인 친구에게 추천하는 전주 여행: 한옥마을, 비빔밥, 막걸리 골목"
 description: "외국인 친구에게 전주 여행을 알려 주세요. 서울에서 KTX·버스로 가는 법, 역에서 한옥마을 가는 법, 볼거리, 한옥 스테이, 1일·2일 코스, 비빔밥·콩나물국밥·막걸리·가맥, 자주 하는 실수까지."
+seoTitle: "전주 여행 코스: 한옥마을·먹거리·가는 법"
+seoDescription: "전주 여행: 서울에서 KTX·버스로 가는 법, 한옥마을, 한옥 스테이, 1일·2일 코스, 비빔밥·콩나물국밥·막걸리·가맥까지."
 category: travel
 sticker: bibimbap
 image: /photos/kto-jeonju-hanok.webp
