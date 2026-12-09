@@ -1,6 +1,8 @@
 ---
 title: "Seongsu-dong Guide by a Korean: Pop-up Stores, Factory Cafés, Seoul Forest & K-pop"
 description: "A Korean's guide to Seongsu-dong, 'the Brooklyn of Seoul': how to get there (Line 2 Seongsu, Suin-Bundang Seoul Forest), Yeonmujang-gil and its pop-up stores, cafés in old factories, Seoul Forest, SM's KWANGYA, a one-day plan, queues and what to eat."
+seoTitle: "Seongsu-dong Seoul Guide: Pop-ups & Cafés"
+seoDescription: "Seongsu, 'the Brooklyn of Seoul': getting there, Yeonmujang-gil pop-up stores, factory cafés, Seoul Forest, SM's KWANGYA and a one-day plan."
 category: travel
 sticker: bubbletea
 thumb: "성수동 · 팝업 성지"

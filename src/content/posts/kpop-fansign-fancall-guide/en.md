@@ -1,6 +1,8 @@
 ---
 title: "K-pop Fansigns and Video Call Fansigns Explained: How They Work, How Winners Are Picked, and Tips for International Fans"
 description: "What is a fansign (팬싸) or a video call fansign (영통팬싸)? A Korean explains how album-lottery events work, in-person vs video call, what international fans need, what to say in Korean, and how to avoid overspending."
+seoTitle: "K-pop Fansign & Video Call Fansign Explained"
+seoDescription: "What is a fansign (팬싸) or video call fansign (영통팬싸)? How the album lottery works, how winners are picked and what international fans need."
 category: idols
 sticker: cat/party
 thumb: "팬싸 · 영통팬싸"
