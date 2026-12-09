@@ -83,7 +83,7 @@ Pregúntale: **"요즘 썸 타는 사람 있어?"** (*yojeum sseom taneun saram 
 
 ## Parte 1: Las frases clásicas para ligar
 
-<figure class="photo"><img src="/photos/art-convenience-store-night.webp" alt="Una tienda de conveniencia de noche" width="1200" height="800" loading="lazy" /><figcaption>Madrugada, ramen de vaso y “solo una copa más”: el escenario de mucho ligoteo coreano. Ilustración: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-store-ramen-rain-window-4x5.webp" alt="Ramyeon de vaso, kimbap triangular y leche de plátano junto a la ventana de una tienda en un día de lluvia" width="864" height="1080" width="1200" height="800" loading="lazy" /><figcaption>Madrugada, ramen de vaso y “solo una copa más”: el escenario de mucho ligoteo coreano. Ilustración: KChingu</figcaption></figure>
 
 <div class="nuance" data-tone="flirty">
 <p class="nu-k">우리 집 고양이 보러 갈래? <span>“¿Quieres ver a mi gato?”</span></p>

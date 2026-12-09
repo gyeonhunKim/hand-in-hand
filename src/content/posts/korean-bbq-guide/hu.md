@@ -57,6 +57,8 @@ Először jársz itt? Rendelj **삼겹살 2인분** (sertéshasaalj kettőnek) �
 - Borravalót nem adunk. Fizess a pultnál kifelé menet.
 - Ki fizet? Bonyolult, és nagyon koreai 👉 [ki fizet Koreában](/hu/posts/culture-clash-who-pays/)
 
+<figure class="photo"><img src="/photos/art-ai-kbbq-scissors-4x5.webp" alt="Csipesz és olló: a koreai BBQ-nál a húst az asztalnál vágják fel." loading="lazy" width="864" height="1080" /><figcaption>Csipesz és olló: a koreai BBQ-nál a húst az asztalnál vágják fel. Illusztráció: KChingu</figcaption></figure>
+
 ## Kifejezések, amikre szükséged lesz
 
 | Koreai | Jelentés |

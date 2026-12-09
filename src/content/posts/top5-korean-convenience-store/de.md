@@ -19,7 +19,7 @@ Die kleine runde Flasche mit Bananenmilch, die Koreaner seit den 1970er-Jahren l
 
 Reis, eine Füllung (Thunfisch-Mayo ist der Klassiker), eingewickelt in Seetang. **Der Trick:** Öffne die Verpackung der Reihe nach, zieh an der Lasche **1**, dann **2** und **3**. So bleibt der Seetang knusprig. Beim ersten Mal scheitern alle. 😅
 
-<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Illustration: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-convenience-store-surprise-4x5.webp" alt="So lange Snackregale sind in koreanischen Convenience Stores normal." loading="lazy" width="864" height="1080" /><figcaption>So lange Snackregale sind in koreanischen Convenience Stores normal. Illustration: KChingu</figcaption></figure>
 
 ## <span class="num">3</span> 컵라면 (keomnamyeon): Cup-Nudeln
 

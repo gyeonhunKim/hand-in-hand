@@ -83,7 +83,7 @@ Frag ihn: **"요즘 썸 타는 사람 있어?"** (*yojeum sseom taneun saram iss
 
 ## Teil 1: Klassische Anmachsprüche und was sie bedeuten
 
-<figure class="photo"><img src="/photos/art-convenience-store-night.webp" alt="Ein Convenience Store bei Nacht" width="1200" height="800" loading="lazy" /><figcaption>Spät nachts, Becher-Ramen, „nur noch ein Glas“: die Kulisse für viel koreanisches Flirten. Illustration: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-store-ramen-rain-window-4x5.webp" alt="Becher-Ramyeon, Dreieck-Kimbap und Bananenmilch am Fenster eines Convenience Stores im Regen" width="864" height="1080" width="1200" height="800" loading="lazy" /><figcaption>Spät nachts, Becher-Ramen, „nur noch ein Glas“: die Kulisse für viel koreanisches Flirten. Illustration: KChingu</figcaption></figure>
 
 <div class="nuance" data-tone="flirty">
 <p class="nu-k">우리 집 고양이 보러 갈래? <span>„Willst du meine Katze sehen?“</span></p>

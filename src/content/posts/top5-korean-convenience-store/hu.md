@@ -19,7 +19,7 @@ A kis, kerek üvegben kapható banánízű tej, amit a koreaiak az 1970-es évek
 
 Rizs, töltelék (a klasszikus a tonhalas majonéz), tengeri algába csomagolva. **A trükk:** a csomagolást sorrendben told fel: először az **1**-es fül, aztán a **2**-es és a **3**-as. Így az alga ropogós marad. Elsőre mindenki elrontja. 😅
 
-<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Illusztráció: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-convenience-store-surprise-4x5.webp" alt="Ilyen hosszú nasipolc teljesen átlagos egy koreai éjjel-nappaliban." loading="lazy" width="864" height="1080" /><figcaption>Ilyen hosszú nasipolc teljesen átlagos egy koreai éjjel-nappaliban. Illusztráció: KChingu</figcaption></figure>
 
 ## <span class="num">3</span> 컵라면 (keomnamyeon): pohártészta
 

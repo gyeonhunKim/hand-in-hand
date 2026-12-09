@@ -42,7 +42,7 @@ Magának a kártyának az ára néhány ezer won, és nem téríthető vissza. K
 ## Az átszállási szabály, amellyel pénzt spórolsz
 Ha kiérinted a kártyát, és **30 percen belül** (késő este, 21 és 7 óra között **1 órán belül**) másik buszra vagy a metróra szállsz, a következő utazás **ingyenes vagy kedvezményes**, legfeljebb négy átszállásig. Ez csak akkor működik, ha leszálláskor **kiérintettél**. Ugyanarra a buszszámra visszaszállni nem számít átszállásnak.
 
-<figure class="photo"><img src="/photos/art-subway-map.webp" alt="Getting around by subway" loading="lazy" /><figcaption>Getting around by subway. Illusztráció: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-subway-confused-4x5.webp" alt="A metrótérkép elsőre ijesztő, egy közlekedési appal könnyű." loading="lazy" width="864" height="1080" /><figcaption>A metrótérkép elsőre ijesztő, egy közlekedési appal könnyű. Illusztráció: KChingu</figcaption></figure>
 
 ## Városok között
 

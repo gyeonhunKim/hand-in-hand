@@ -124,7 +124,7 @@ In Korea, couples really do count days from the day they started dating. Apps ev
 
 ## Part 1: Classic flirting lines (and what they really mean)
 
-<figure class="photo"><img src="/photos/art-convenience-store-night.webp" alt="A convenience store at night" width="1200" height="800" loading="lazy" /><figcaption>Late night, cup ramen, “just one more drink”: the setting of a lot of Korean flirting. Illustration: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-store-ramen-rain-window-4x5.webp" alt="Cup ramyeon, triangle kimbap and banana milk by a rainy convenience store window" width="864" height="1080" width="1200" height="800" loading="lazy" /><figcaption>Late night, cup ramen, “just one more drink”: the setting of a lot of Korean flirting. Illustration: KChingu</figcaption></figure>
 
 <div class="nuance" data-tone="flirty">
 <p class="nu-k">우리 집 고양이 보러 갈래? <span>uri jip goyangi boreo gallae? · “Want to see my cat?”</span></p>

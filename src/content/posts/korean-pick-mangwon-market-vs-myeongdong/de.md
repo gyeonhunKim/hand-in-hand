@@ -39,7 +39,7 @@ Es liegt zentral, ist voller Hotels, und abends füllen sich die Hauptstraßen m
 
 Die Stände legen ihre Öffnungszeiten selbst fest und manche haben an bestimmten Tagen zu, deshalb ist der Markt vom späten Vormittag bis zum frühen Abend am vollsten. Mehr Snacks 👉 [Korean street food guide](/de/posts/korean-street-food-guide/) · Schilder lesen 👉 [How to read a Korean menu](/de/posts/korean-menu-words/)
 
-<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. Illustration: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-market-bow-4x5.webp" alt="Auf dem Markt reichen ein kleines Nicken und ein „Annyeonghaseyo“." loading="lazy" width="864" height="1080" /><figcaption>Auf dem Markt reichen ein kleines Nicken und ein „Annyeonghaseyo“. Illustration: KChingu</figcaption></figure>
 
 ## So kommst du hin
 - **Bahnhof Mangwon** (망원역), **Linie 6**, **Ausgang 2**: etwa 5 Minuten zu Fuß bis zum Markt.

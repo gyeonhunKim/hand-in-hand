@@ -39,7 +39,7 @@ Központi, tele van szállodákkal, és esténként a főutcákat megtöltik a b
 
 A bódék maguk döntenek a nyitvatartásról, és néhány bizonyos napokon zár, ezért a piac késő délelőtttől kora estig a legélénkebb. További nasik 👉 [Koreai streetfood-útmutató](/hu/posts/korean-street-food-guide/) · a feliratok olvasása 👉 [Hogyan olvass koreai étlapot](/hu/posts/korean-menu-words/)
 
-<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. Illusztráció: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-market-bow-4x5.webp" alt="A piacon egy kis biccentés és egy „annyeonghaseyo” sokat számít." loading="lazy" width="864" height="1080" /><figcaption>A piacon egy kis biccentés és egy „annyeonghaseyo” sokat számít. Illusztráció: KChingu</figcaption></figure>
 
 ## Hogyan jutsz oda
 - **Mangvon állomás** (망원역), **6-os vonal**, **2-es kijárat**: kb. 5 perc séta a piacig.

@@ -19,7 +19,7 @@ Botol bulat kecil berisi susu rasa pisang yang sudah disukai orang Korea sejak 1
 
 Nasi dengan isian (tuna mayo adalah yang paling klasik), dibungkus rumput laut. **Triknya:** buka bungkusnya berurutan, tarik tab **1**, lalu **2** dan **3**. Rumput lautnya tetap renyah. Semua orang gagal di percobaan pertama. 😅
 
-<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Ilustrasi: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-convenience-store-surprise-4x5.webp" alt="Rak camilan sepanjang ini biasa di minimarket Korea." loading="lazy" width="864" height="1080" /><figcaption>Rak camilan sepanjang ini biasa di minimarket Korea. Ilustrasi: KChingu</figcaption></figure>
 
 ## <span class="num">3</span> 컵라면 (keomnamyeon): mi cup
 

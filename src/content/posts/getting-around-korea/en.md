@@ -42,7 +42,7 @@ The card itself costs a few thousand won and isn't refundable. Topping up with c
 ## The transfer rule that saves you money
 When you tap out and change to another bus or the subway within **30 minutes** (**1 hour** late at night, from 9 p.m. to 7 a.m.), the next ride is **free or discounted**, up to four transfers. It only works if you **tapped out** when you got off. Changing to the same bus number again doesn't count.
 
-<figure class="photo"><img src="/photos/art-subway-map.webp" alt="Getting around by subway" loading="lazy" /><figcaption>Getting around by subway. Illustration: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-subway-confused-4x5.webp" alt="Line maps look scary at first; a transit app makes them easy." loading="lazy" width="864" height="1080" /><figcaption>Line maps look scary at first; a transit app makes them easy. Illustration: KChingu</figcaption></figure>
 
 ## Between cities
 

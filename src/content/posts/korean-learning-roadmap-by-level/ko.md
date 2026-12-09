@@ -46,7 +46,7 @@ words: ["hangeul", "annyeong", "gamsahamnida", "oppa", "daebak"]
 
 ✅ **다음 단계로:** 음식 주문하고 "얼마예요?" 묻고 가격을 알아들을 수 있으면 레벨 2로!
 
-<figure class="photo"><img src="/photos/art-study-desk.webp" alt="노트가 놓인 공부 책상" loading="lazy" /><figcaption>주말에 몰아서 하는 것보다 매일 20\~30분이 나아요. 일러스트: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-cafe-korean-study-4x5.webp" alt="카페, 공책 한 권, 하루 20분." loading="lazy" width="864" height="1080" /><figcaption>카페, 공책 한 권, 하루 20분. 일러스트: KChingu</figcaption></figure>
 
 ## 레벨 2: 일상 단어 🗓️
 

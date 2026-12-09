@@ -115,7 +115,7 @@ sources:
 
 ## 1부. 고전 플러팅 대사, 진짜 뜻은
 
-<figure class="photo"><img src="/photos/art-convenience-store-night.webp" alt="밤의 편의점" width="1200" height="800" loading="lazy" /><figcaption>늦은 밤, 컵라면, “딱 한 잔만 더”. 한국식 플러팅의 단골 배경. 일러스트: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-store-ramen-rain-window-4x5.webp" alt="비 오는 편의점 창가의 컵라면, 삼각김밥, 바나나우유" width="864" height="1080" width="1200" height="800" loading="lazy" /><figcaption>늦은 밤, 컵라면, “딱 한 잔만 더”. 한국식 플러팅의 단골 배경. 일러스트: KChingu</figcaption></figure>
 
 <div class="nuance" data-tone="flirty">
 <p class="nu-k">우리 집 고양이 보러 갈래? <span>uri jip goyangi boreo gallae?</span></p>

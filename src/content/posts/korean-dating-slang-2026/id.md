@@ -83,7 +83,7 @@ Tanyakan: **"요즘 썸 타는 사람 있어?"** (*yojeum sseom taneun saram iss
 
 ## Bagian 1: Kalimat gombal klasik dan arti sebenarnya
 
-<figure class="photo"><img src="/photos/art-convenience-store-night.webp" alt="Minimarket di malam hari" width="1200" height="800" loading="lazy" /><figcaption>Tengah malam, ramyeon cup, “satu gelas lagi”: latar banyak momen PDKT ala Korea. Ilustrasi: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-store-ramen-rain-window-4x5.webp" alt="Ramyeon cup, kimbap segitiga dan susu pisang di jendela minimarket saat hujan" width="864" height="1080" width="1200" height="800" loading="lazy" /><figcaption>Tengah malam, ramyeon cup, “satu gelas lagi”: latar banyak momen PDKT ala Korea. Ilustrasi: KChingu</figcaption></figure>
 
 <div class="nuance" data-tone="flirty">
 <p class="nu-k">우리 집 고양이 보러 갈래? <span>“Mau lihat kucingku?”</span></p>

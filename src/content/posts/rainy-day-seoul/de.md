@@ -21,6 +21,8 @@ Regen gehört dazu, vor allem in der sommerlichen Monsunzeit (**장마**, *jangm
 6. **Unterirdische Einkaufsstraßen** (지하상가) in Gangnam und Euljiro: günstige Kleidung, Handyhüllen und Snacks, direkt mit der U-Bahn verbunden.
 7. **Kyobo Bookstore** in Gwanghwamun: Koreas größte Buchhandlung, ein Paradies für Schreibwaren und mit K-Pop-Alben.
 
+<figure class="photo"><img src="/photos/art-ai-rainy-pojangmacha-4x5.webp" alt="Bei Regen haben Koreaner Lust auf Pajeon und Makgeolli." loading="lazy" width="864" height="1080" /><figcaption>Bei Regen haben Koreaner Lust auf Pajeon und Makgeolli. Illustration: KChingu</figcaption></figure>
+
 ## 🎤 Spaß
 8. **Lotte World**: der weltberühmte **Indoor**-Freizeitpark. Regen spielt hier keine Rolle.
 9. **Noraebang** (Karaoke-Räume): den ganzen Tag geöffnet; eine Stunde mit Freunden ist der beste Plan für einen verregneten Nachmittag.

@@ -43,7 +43,7 @@ sources:
 ## 돈 아끼는 환승 규칙
 내릴 때 카드를 찍고 **30분 안에**(밤 9시\~아침 7시는 **1시간**) 다른 버스나 지하철로 갈아타면 **무료 또는 할인**, 최대 4번까지. **내릴 때 찍어야만** 적용돼요. 같은 번호 버스로 다시 타는 건 안 돼요.
 
-<figure class="photo"><img src="/photos/art-subway-map.webp" alt="지하철로 이동하기" loading="lazy" /><figcaption>지하철로 이동하기. 일러스트: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-subway-confused-4x5.webp" alt="처음엔 노선도가 막막해도, 지도 앱 하나면 쉬워요." loading="lazy" width="864" height="1080" /><figcaption>처음엔 노선도가 막막해도, 지도 앱 하나면 쉬워요. 일러스트: KChingu</figcaption></figure>
 
 ## 도시 간 이동
 

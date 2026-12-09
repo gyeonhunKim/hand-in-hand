@@ -19,7 +19,7 @@ words: ["pyeonuijeom", "one-plus-one", "samgakgimbap", "keomnamyeon", "banana-uy
 
 ご飯に具(定番はツナマヨ)を入れて、海苔で包んだものです。**コツ：**包装は順番に開けます。タブの**1**、次に**2**、**3**の順です。そうすると海苔がパリパリのままです。初めてだと誰でも失敗します。😅
 
-<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. イラスト: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-convenience-store-surprise-4x5.webp" alt="これくらいのお菓子の棚は韓国のコンビニでは普通です。" loading="lazy" width="864" height="1080" /><figcaption>これくらいのお菓子の棚は韓国のコンビニでは普通です。 イラスト: KChingu</figcaption></figure>
 
 ## <span class="num">3</span> 컵라면 (keomnamyeon): カップ麺
 

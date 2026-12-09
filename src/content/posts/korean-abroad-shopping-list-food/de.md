@@ -22,7 +22,7 @@ Packungen mit **Bibim-naengmyeon** (scharf) und **Mul-naengmyeon** (in eiskalter
 - **Haltbare Reiskuchen** (밀떡, auf Weizenbasis): kein Kühlschrank nötig, perfekt für den Koffer.
 - **Tteokbokki-Saucenpulver** im Stil einer berühmten scharfen Kette: einfach Wasser und die Reiskuchen dazugeben. Restaurantgeschmack zu Hause.
 
-<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. Illustration: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-budapest-ramen-window-4x5.webp" alt="Ramyeon und Kimchi zu Hause in Budapest: darum ist der Koffer voller Essen." loading="lazy" width="864" height="1080" /><figcaption>Ramyeon und Kimchi zu Hause in Budapest: darum ist der Koffer voller Essen. Illustration: KChingu</figcaption></figure>
 
 ## 🥣 Instantsuppen (meine Geheimwaffe)
 - **Suppenblöcke**: gefriergetrocknete Blöcke für Seetangsuppe, Pollacksuppe und Doenjang-Suppe. Heißes Wasser drüber, fertig.
