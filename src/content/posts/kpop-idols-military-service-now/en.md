@@ -76,7 +76,7 @@ JYP Entertainment announced on **5 November 2026** that **Lee Know** will start 
 
 ## BTS: everyone is back
 
-All seven BTS members finished their service by **June 2025**. The whole story (with dates for each member) is in [BTS and military service explained](/posts/bts-military-service-explained/).
+All seven BTS members finished their service by **June 2025**. The whole story (with dates for each member) is in [BTS and military service explained](/posts/bts-military-service-explained/). Now they're on the ARIRANG world tour: Jakarta (26, 27, 29 Dec 2026) and Bulacan, Philippines (13, 14, 16 Mar 2027). 👉 [Indonesia concerts](/posts/kpop-concerts-indonesia-2027/) · [Philippines concerts](/posts/kpop-concerts-philippines-2027/)
 
 <figure class="photo"><img src="/photos/cc-v-2025-discharge.webp" alt="RM and V on discharge day" loading="lazy" /><figcaption>RM and V on their discharge day, 10 June 2025. Photo: K-POPIT 케이팝잇 TV10 / <a href="https://commons.wikimedia.org/wiki/File:BTS_RM_and_V_military_discharge,_10_June_2025_03.png" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>
 

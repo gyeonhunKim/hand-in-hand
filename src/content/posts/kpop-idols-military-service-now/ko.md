@@ -76,7 +76,7 @@ JYP엔터테인먼트는 **2026년 11월 5일**, **리노**가 **2027년 1분기
 
 ## 방탄소년단: 전원 복귀
 
-방탄소년단 일곱 명은 **2025년 6월**까지 모두 복무를 마쳤어요. 멤버별 날짜는 [BTS와 군 복무 정리](/ko/posts/bts-military-service-explained/)에 있어요.
+방탄소년단 일곱 명은 **2025년 6월**까지 모두 복무를 마쳤어요. 멤버별 날짜는 [BTS와 군 복무 정리](/ko/posts/bts-military-service-explained/)에 있어요. 지금은 ARIRANG 월드투어 중이에요. 자카르타(2026년 12월 26, 27, 29일), 필리핀 불라칸(2027년 3월 13, 14, 16일). 👉 [인도네시아 콘서트](/ko/posts/kpop-concerts-indonesia-2027/) · [필리핀 콘서트](/ko/posts/kpop-concerts-philippines-2027/)
 
 <figure class="photo"><img src="/photos/cc-v-2025-discharge.webp" alt="전역식 날의 RM과 뷔" loading="lazy" /><figcaption>2025년 6월 10일 전역 날의 RM과 뷔. 사진: K-POPIT 케이팝잇 TV10 / <a href="https://commons.wikimedia.org/wiki/File:BTS_RM_and_V_military_discharge,_10_June_2025_03.png" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>
 

@@ -1,13 +1,14 @@
 ---
 title: "K-pop Concerts in the Philippines 2027: BTS in Bulacan, BIGBANG, KATSEYE, DAY6's Young K (Manila & Cebu)"
 seoTitle: "K-pop Concerts in the Philippines 2027"
-description: "Every confirmed K-pop concert in the Philippines in 2027: KATSEYE at SM Mall of Asia Arena (29 Jan) and Cebu (7 Feb), BIGBANG and Young K (20 Feb), and BTS ARIRANG at the Philippine Sports Stadium, Bulacan (13, 14 and 16 Mar). Venues, getting there, tickets and tips."
+description: "Every confirmed K-pop concert in the Philippines in 2027: KATSEYE at SM Mall of Asia Arena (29 Jan) and Cebu (7 Feb), IU in Bulacan (30–31 Jan), BIGBANG and Young K (20 Feb), and BTS ARIRANG at the Philippine Sports Stadium, Bulacan (13, 14 and 16 Mar). Venues, getting there, tickets and tips."
 seoDescription: "K-pop in the Philippines 2027: BTS in Bulacan (13, 14, 16 Mar), BIGBANG (20 Feb), KATSEYE in Manila and Cebu, Young K. Venues, how to get there, tickets."
 category: idols
 sticker: tower
 image: /photos/art-tickets-green.webp
 live: true
 pubDate: 2026-12-09T05:35:00Z
+updatedDate: 2026-12-09T07:00:00Z
 words: ["tiketing", "ttechang", "eungwonbong"]
 sources:
   - { title: "Philstar: BTS adds 3rd day to Philippine ARIRANG stop", url: "https://www.philstar.com/headlines/2026/06/17/2535886/bts-adds-3rd-day-philippine-arirang-stop" }
@@ -27,6 +28,7 @@ The Philippines has some of the loudest K-pop crowds in the world, and early 202
 | When | Who | Where |
 |---|---|---|
 | 29 Jan | **KATSEYE** – THE WILDWORLD TOUR | SM Mall of Asia Arena, Pasay |
+| 30–31 Jan | **IU** – 2027 world tour | Philippine Sports Stadium, Bulacan |
 | 7 Feb | **KATSEYE** – THE WILDWORLD TOUR | SM Seaside Arena, Cebu |
 | 20 Feb | **BIGBANG** – XX : COSMOS (20th anniversary) | SMDC Festival Grounds, Parañaque |
 | 20 Feb | **Young K** (DAY6) – YOUNGEST | New Frontier Theater, Quezon City |
@@ -41,6 +43,10 @@ BTS return to the Philippines for the first time in about ten years, as the last
 - **Getting there:** the stadium is next to the Philippine Arena, about 30 km north of Manila via NLEX. Plan your ride back before the show: traffic after a stadium concert can take hours. Official shuttle or a group van is the safest choice.
 
 New to BTS's 2026–2027 era? [BTS ARIRANG explained](/posts/bts-arirang-explained/) · [BTS places in Korea](/posts/bts-places-in-korea-army-guide/)
+
+## IU: 2027 world tour (30–31 January, Bulacan)
+
+IU's first 2027 leg comes to the Philippines right after Bangkok: **30 and 31 January 2027**, reported at the **Philippine Sports Stadium** in Bulacan (the same stadium as BTS in March; reports differed on the venue, so check the promoter's notice). Prices and sale dates hadn't been announced at the time of writing. All cities: [IU world tour 2027](/posts/iu-world-tour-2027/)
 
 ## BIGBANG: XX : COSMOS (20 February, Parañaque)
 
@@ -80,6 +86,9 @@ Reported prices range from PHP 7,500 (Bleachers) to PHP 25,000 (Soundcheck VIP p
 
 **When is BIGBANG's Manila concert?**
 Saturday 20 February 2027 at 7 pm at the SMDC Festival Grounds in Parañaque.
+
+**When is IU's concert in the Philippines?**
+30 and 31 January 2027 in Bulacan, as part of her 2027 world tour.
 
 **Is KATSEYE coming to the Philippines?**
 Yes: SM Mall of Asia Arena on 29 January 2027 and SM Seaside Arena, Cebu on 7 February 2027.
