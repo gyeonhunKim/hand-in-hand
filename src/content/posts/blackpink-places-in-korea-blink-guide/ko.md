@@ -1,6 +1,8 @@
 ---
 title: "블랙핑크 성지순례: YG 사옥, 블랙핑크 하우스, 국립중앙박물관, 뮤비 촬영지 (블링크 가이드)"
 description: "블링크라면 가 볼 한국: 합정 YG 사옥, 홍대·서대문의 ‘블랙핑크 하우스’ 장소, 2026년 데드라인 협업의 국립중앙박물관, ‘How You Like That’ 한복의 단하, ‘마지막처럼’ 노천극장까지. 가는 법과 매너."
+seoTitle: "블랙핑크 성지순례: YG·뮤비 촬영지"
+seoDescription: "합정 YG 사옥, 블랙핑크 하우스 장소, 국립중앙박물관(2026 데드라인), 'How You Like That' 한복 단하, 뮤비 촬영지."
 category: travel
 series: idoltrip
 sticker: hanguk

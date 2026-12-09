@@ -1,6 +1,8 @@
 ---
 title: "베이비몬스터(BABYMONSTER)는 누구? 멤버, 팬덤 몬스티즈, 대표곡, CHOOM 월드투어 (2026)"
 description: "YG 걸그룹 베이비몬스터 입문 가이드. 한국·일본·태국 출신 멤버 7명, 팬덤명 몬스티즈(MONSTIEZ), 처음 들을 노래(SHEESH, DRIP, 춤), 2026~27 CHOOM 월드투어까지."
+seoTitle: "베이비몬스터 멤버·팬덤명·대표곡 (2026)"
+seoDescription: "YG 베이비몬스터 멤버 7명(한국·일본·태국), 팬덤명 몬스티즈(MONSTIEZ), 입문곡 SHEESH·DRIP, 2026~27 CHOOM 월드투어."
 category: idols
 sticker: cat/party
 updatedDate: 2026-12-07T15:20:00Z

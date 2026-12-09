@@ -1,6 +1,8 @@
 ---
 title: "Hwang Hyunjin (Stray Kids): Profile, Age, Birthday 20 March, Art & 2026"
 description: "Hwang Hyunjin (황현진) of Stray Kids: age 26, birthday 20 March 2000, main dancer, painter, self-written SKZ-RECORD songs, 2026 album THIS & THAT and military FAQ."
+seoTitle: "Hwang Hyunjin (Stray Kids): Age, Birthday & Art"
+seoDescription: "Hyunjin (황현진) of Stray Kids: born 20 March 2000, main dancer and painter. His SKZ-RECORD songs, the 2026 album THIS & THAT and a military FAQ."
 category: idols
 sticker: cat/party
 image: /photos/cc-star-hyunjin.webp

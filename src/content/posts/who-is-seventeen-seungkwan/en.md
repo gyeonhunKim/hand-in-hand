@@ -1,6 +1,8 @@
 ---
 title: "Seungkwan (SEVENTEEN, Boo Seung-kwan): Profile, Age, Birthday 16 January & Jeju"
 description: "SEVENTEEN's Seungkwan (승관) explained by a Korean: profile, birthday (16 January), his voice in BSS and DK X Seungkwan, the 'Like Spring' duet with Gummy, Great Escape, his military band service, and his Jeju connection."
+seoTitle: "Seungkwan (SEVENTEEN): Age, Birthday & Profile"
+seoDescription: "Boo Seung-kwan (부승관) of SEVENTEEN: born 16 Jan 1998, grew up on Jeju. BSS, DK X Seungkwan, 'Like Spring' with Gummy and his military band service."
 category: idols
 sticker: cat/party
 image: /photos/cc-grp-seventeen.webp

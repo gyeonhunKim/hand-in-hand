@@ -1,6 +1,8 @@
 ---
 title: "장원영 프로필: 나이·생일 8월 31일·아이즈원에서 아이브까지·2026 근황"
 description: "아이브 장원영 프로필: 2004년 8월 31일생, 아이즈원에서 아이브까지, 2026 MMA 올해의 노래 'BANG BANG', AAA 2026 6년 연속 MC, 디올, 입문곡."
+seoTitle: "장원영 프로필: 나이·생일·아이브 근황 2026"
+seoDescription: "아이브 장원영: 2004년 8월 31일생, 아이즈원에서 아이브까지, 2026 MMA 올해의 노래 'BANG BANG', AAA 2026 MC, 입문곡 정리."
 category: idols
 sticker: cat/party
 image: /photos/cc-star-jang-won-young.webp

@@ -103,6 +103,9 @@ const posts = defineCollection({
   schema: z.object({
     title: z.string(),
     description: z.string(),
+    // Optional search-result title/description (<title>, og:title, meta description only; the H1 keeps `title`). Keep seoTitle ≤ 50 chars (" | KChingu" is added).
+    seoTitle: z.string().optional(),
+    seoDescription: z.string().optional(),
     category: z.enum(['beauty', 'idols', 'music', 'learn', 'dramas', 'travel']),
     series: z.enum(['top5', 'debate', 'europe', 'local', 'hot', 'idoltrip']).optional(),
     level: z.enum(['beginner', 'intermediate', 'advanced']).optional(), // Korean lessons only: badge on the card + filter on /learn/ (no level = culture)

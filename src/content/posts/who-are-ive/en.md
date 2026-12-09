@@ -1,6 +1,8 @@
 ---
 title: "Who Are IVE? Members, Fandom DIVE & 'Looks Can Kill' (2026 Guide)"
 description: "IVE explained by a Korean: all 6 members, the fandom name DIVE, hits like LOVE DIVE and After LIKE, the 2026 album REVIVE+, the SHOW WHAT I AM tour and the new mini album Looks Can Kill."
+seoTitle: "IVE Members & Fandom Name DIVE (2026 Guide)"
+seoDescription: "IVE's fandom name is DIVE (다이브). All 6 members, hits LOVE DIVE and After LIKE, REVIVE+, the SHOW WHAT I AM tour and the new Looks Can Kill."
 category: idols
 sticker: cat/party
 pubDate: 2026-12-03T01:00:00Z

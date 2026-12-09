@@ -1,6 +1,8 @@
 ---
 title: "투모로우바이투게더(TXT)는 누구? 멤버·팬덤 MOA·STEAL THE WIND 투어 총정리"
 description: "투바투 한눈에 보기: 멤버 5명, 팬덤 MOA, 대표곡, 2026년 앨범 PERFECT STORM과 다섯 번째 월드투어 STEAL THE WIND, 입덕용 뮤비."
+seoTitle: "투바투(TXT) 멤버·팬덤명 모아(MOA)"
+seoDescription: "투모로우바이투게더 팬덤명은 모아(MOA). 멤버 5명, 대표곡, 2026 앨범 PERFECT STORM, STEAL THE WIND 월드투어."
 category: idols
 sticker: cat/party
 pubDate: 2026-12-03T01:00:00Z

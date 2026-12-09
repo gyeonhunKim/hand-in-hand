@@ -1,6 +1,8 @@
 ---
 title: "사랑의 불시착 촬영지: 국내(충주, 포천, 부산) + 스위스 (외국인 친구용)"
 description: "사랑의 불시착 촬영지를 한국인이 정리했어요. 충주 비내섬, 포천 한탄강 하늘다리, '평양 호텔'로 나온 부산 코모도호텔, 스위스 이젤발트·시그리스빌의 주소, 장면, 코스, 자주 묻는 질문."
+seoTitle: "사랑의 불시착 촬영지: 국내+스위스"
+seoDescription: "충주 비내섬, 포천 한탄강 하늘다리, '평양 호텔'로 나온 부산 코모도호텔, 스위스 이젤발트·시그리스빌. 주소, 장면, 코스."
 category: travel
 sticker: tower
 image: /covers/title-crash-landing-on-you.jpg
