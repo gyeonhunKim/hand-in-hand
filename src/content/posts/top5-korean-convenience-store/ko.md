@@ -28,7 +28,7 @@ words: ["pyeonuijeom", "one-plus-one", "samgakgimbap", "keomnamyeon", "banana-uy
 
 **1+1**(하나 사면 하나 더)과 **2+1** 스티커를 찾아보세요. 한국 사람들은 진심으로 이걸 보고 간식을 골라요. 음료가 제일 흔해요.
 
-<figure class="photo"><img src="/photos/art-study-desk.webp" alt="공책을 펼친 공부 책상" loading="lazy" /><figcaption>공책을 펼친 공부 책상. 일러스트: KChingu</figcaption></figure>
+<figure class="photo cut"><img src="/stickers/kc/convenience-store.webp" alt="편의점 꿀조합: 삼각김밥, 컵라면, 바나나우유" width="584" height="412" loading="lazy" decoding="async" /><figcaption>편의점 꿀조합: 삼각김밥, 컵라면, 바나나우유. 일러스트: KChingu</figcaption></figure>
 
 ## <span class="num">5</span> 편의점 도시락
 

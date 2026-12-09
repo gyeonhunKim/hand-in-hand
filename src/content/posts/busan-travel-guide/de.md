@@ -72,6 +72,8 @@ Für die meisten Erstbesucher: **Haeundae** für einen Strandurlaub, **Seomyeon*
 
 *Jagalchi Fish Market. Foto: Korea Tourism Organization / 부산관광공사 (KOGL Typ 1).*
 
+<figure class="photo"><img src="/photos/art-ai-busan-beach.webp" alt="Eine Hafenstadt am Hang und ein Strand bei Sonnenuntergang" width="940" height="529" loading="lazy" decoding="async" /><figcaption>Eine Hafenstadt am Hang und ein Strand bei Sonnenuntergang. Illustration: KChingu</figcaption></figure>
+
 ## Ein einfacher 2-Tages-Plan
 - **Tag 1 (Westen):** Gamcheon Culture Village am Vormittag → Mittagessen in Jagalchi → BIFF Square und Gukje Market → abends Gwangalli Beach.
 - **Tag 2 (Osten):** Früh nach Haedong Yonggungsa → Sky Capsule oder Beach Train im Blueline Park → Nachmittag am Haeundae Beach → Abendessen in Haeundae oder Seomyeon.

@@ -73,6 +73,8 @@ sources:
 
 *자갈치시장. 사진: 한국관광공사 / 부산관광공사 (공공누리 제1유형).*
 
+<figure class="photo"><img src="/photos/art-ai-busan-beach.webp" alt="해 질 녘 언덕 마을과 해변" width="940" height="529" loading="lazy" decoding="async" /><figcaption>해 질 녘 언덕 마을과 해변. 일러스트: KChingu</figcaption></figure>
+
 ## 간단한 2일 코스
 - **1일차 (서쪽):** 아침 감천문화마을 → 자갈치 점심 → BIFF 광장과 국제시장 → 밤에 광안리
 - **2일차 (동쪽):** 아침 일찍 해동용궁사 → 블루라인파크 스카이캡슐이나 해변열차 → 오후 해운대해수욕장 → 저녁은 해운대나 서면

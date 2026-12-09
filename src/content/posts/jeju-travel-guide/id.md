@@ -92,6 +92,8 @@ Saranku: **bagi masa menginapmu** (misalnya 2 malam di timur, 2 malam di selatan
 - **Tebing Jusangjeolli** (주상절리) di Jungmun: tiang-tiang lava heksagonal tempat ombak menghantam.
 - **Pasar Maeil Olle** (서귀포매일올레시장): pasar tertutup Seogwipo untuk camilan dan jeruk mandarin.
 
+<figure class="photo"><img src="/photos/art-ai-jeju-landscape.webp" alt="Pohon jeruk, pagar batu, dan bunga canola di tepi laut" width="940" height="529" loading="lazy" decoding="async" /><figcaption>Pohon jeruk, pagar batu, dan bunga canola di tepi laut. Ilustrasi: KChingu</figcaption></figure>
+
 ## Rencana sederhana 3 hari (dengan mobil)
 - **Hari 1 (timur):** Seongsan Ilchulbong saat matahari terbit → naik feri ke Udo (sepeda, es krim kacang) → Seopjikoji → makan malam daging babi hitam. Menginap di Seongsan.
 - **Hari 2 (timur laut → selatan):** kafe pantai Gimnyeong atau Woljeongri → berkendara ke arah dalam pulau → Air Terjun Jeongbang dan Cheonjiyeon → Pasar Maeil Olle. Menginap di Seogwipo.

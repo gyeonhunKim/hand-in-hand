@@ -92,6 +92,8 @@ Mein Tipp: **Teile deinen Aufenthalt auf** (zum Beispiel 2 Nächte im Osten, 2 N
 - **Jusangjeolli-Klippen** (주상절리) in Jungmun: sechseckige Lavasäulen, an denen die Wellen brechen.
 - **Maeil Olle Market** (서귀포매일올레시장): Seogwipos überdachter Markt für Snacks und Mandarinen.
 
+<figure class="photo"><img src="/photos/art-ai-jeju-landscape.webp" alt="Mandarinenbäume, Steinmauern und Rapsblüten am Meer" width="940" height="529" loading="lazy" decoding="async" /><figcaption>Mandarinenbäume, Steinmauern und Rapsblüten am Meer. Illustration: KChingu</figcaption></figure>
+
 ## Ein einfacher 3-Tage-Plan (mit Auto)
 - **Tag 1 (Osten):** Seongsan Ilchulbong bei Sonnenaufgang → mit der Fähre nach Udo (Fahrräder, Erdnuss-Eis) → Seopjikoji → Abendessen mit schwarzem Schwein. Übernachtung in Seongsan.
 - **Tag 2 (Nordosten → Süden):** Strandcafé in Gimnyeong oder Woljeongri → Fahrt ins Landesinnere → Jeongbang- und Cheonjiyeon-Wasserfall → Maeil Olle Market. Übernachtung in Seogwipo.

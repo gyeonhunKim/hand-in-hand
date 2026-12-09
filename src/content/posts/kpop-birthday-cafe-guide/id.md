@@ -37,6 +37,8 @@ Yang ditawarkan berbeda di setiap kafe, dan item populer cepat habis.
 
 <figure class="photo"><img src="/photos/art-music-stage.webp" alt="A music show stage" loading="lazy" /><figcaption>A music show stage. Ilustrasi: KChingu</figcaption></figure>
 
+<figure class="photo"><img src="/photos/art-ai-birthday-table.webp" alt="Meja kafe yang dihias untuk acara ulang tahun idola" width="940" height="627" loading="lazy" decoding="async" /><figcaption>Meja kafe yang dihias untuk acara ulang tahun idola. Ilustrasi: KChingu</figcaption></figure>
+
 ## Di mana saja kafenya berkumpul
 - **Hongdae / Sangsu / Yeonnam**: pusat terbesar, puluhan kafe kecil.
 - **Seongsu**: kafe kekinian dan pop-up. 👉 [Panduan Seongsu](/id/posts/seongsu-seoul-guide/)

@@ -21,6 +21,8 @@ Hujan itu pasti datang, apalagi saat musim hujan musim panas (**장마**, *jangm
 6. **Lorong belanja bawah tanah** (지하상가) di Gangnam dan Euljiro: baju murah, casing ponsel, dan camilan, terhubung langsung ke subway.
 7. **Toko buku Kyobo** di Gwanghwamun: toko buku terbesar di Korea, surganya alat tulis dan album K-pop.
 
+<figure class="photo"><img src="/photos/art-ai-hanok-rain.webp" alt="Gang hanok di sore yang hujan" width="1400" height="788" loading="lazy" decoding="async" /><figcaption>Gang hanok di sore yang hujan. Ilustrasi: KChingu</figcaption></figure>
+
 ## 🎤 Seru-seruan
 8. **Lotte World**: taman hiburan **dalam ruangan** yang terkenal di seluruh dunia. Hujan tidak masalah di sini.
 9. **Noraebang** (ruang karaoke): buka sepanjang hari; satu jam bersama teman adalah rencana terbaik untuk sore yang hujan.

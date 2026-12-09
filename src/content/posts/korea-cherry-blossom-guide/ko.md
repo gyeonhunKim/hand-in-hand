@@ -24,6 +24,8 @@ pubDate: 2026-12-03T09:15:00Z
 
 나무 한 그루가 가장 예쁜 기간은 **일주일 정도**뿐이고, 비바람 부는 하루면 꽃잎이 다 떨어질 수 있어요. 일정에 여유를 두세요.
 
+<figure class="photo"><img src="/photos/art-ai-hanok-sunset.webp" alt="해 질 녘 한옥 골목의 벚꽃" width="1400" height="788" loading="lazy" decoding="async" /><figcaption>해 질 녘 한옥 골목의 벚꽃. 일러스트: KChingu</figcaption></figure>
+
 ## 명소
 
 - **서울 여의도 윤중로**: 국회 옆 벚꽃길의 정석, 봄꽃 축제도 열려요.

@@ -44,10 +44,15 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
 ] };
 const counts = [2, 3, 4, 5, 6, 7, 8];
 ---
-<Base lang={lang} title={title} description={desc} altPath="ladder-game/" jsonLd={jsonLd}>
+<Base lang={lang} title={title} description={desc} altPath="ladder-game/" jsonLd={jsonLd} image="/og/ladder-game.jpg">
   <div class="lg">
-    <h1>{tx('🪜 Ladder game: who pays?', '🪜 사다리타기: 오늘은 누가 쏠까?')}</h1>
-    <p class="lead">{tx('The Korean way to settle “who buys coffee”: type names, start, and let the ladder decide.', '커피 내기, 점심 내기는 사다리로. 이름 넣고 시작하면 사다리가 정해 줘요.')}</p>
+    <div class="game-head">
+      <div>
+      <h1>{tx('🪜 Ladder game: who pays?', '🪜 사다리타기: 오늘은 누가 쏠까?')}</h1>
+      <p class="lead">{tx('The Korean way to settle “who buys coffee”: type names, start, and let the ladder decide.', '커피 내기, 점심 내기는 사다리로. 이름 넣고 시작하면 사다리가 정해 줘요.')}</p>
+      </div>
+      <img class="game-art" src="/photos/art-game-ladder.webp" alt={tx('Four cute animals at the top of a ladder game sheet', '사다리타기 종이 위의 귀여운 동물 넷')} width="320" height="320" loading="eager" decoding="async" />
+    </div>
 
     <section class="lg-setup" data-setup>
       <p class="lg-label">{tx('How many people?', '몇 명이에요?')}</p>

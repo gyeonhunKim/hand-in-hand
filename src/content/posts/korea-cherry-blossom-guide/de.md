@@ -24,6 +24,8 @@ Die Blüte wandert von Süden nach Norden, meist innerhalb von etwa zwei Wochen:
 
 Jeder Baum ist nur **etwa eine Woche** in voller Pracht, und ein regnerischer, windiger Tag kann die Blütenblätter herunterholen. Plane also etwas Spielraum ein.
 
+<figure class="photo"><img src="/photos/art-ai-hanok-sunset.webp" alt="Kirschblüten über einer Hanok-Gasse bei Sonnenuntergang" width="1400" height="788" loading="lazy" decoding="async" /><figcaption>Kirschblüten über einer Hanok-Gasse bei Sonnenuntergang. Illustration: KChingu</figcaption></figure>
+
 ## Die schönsten Spots
 
 - **Yeouido, Seoul** (여의도 윤중로): die klassische Kirschbaumallee neben der Nationalversammlung, mit einem Frühlingsfestival.

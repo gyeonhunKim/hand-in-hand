@@ -92,6 +92,8 @@ Mi sugerencia: **divide tu estancia** (por ejemplo, 2 noches en el este y 2 noch
 - **Acantilados de Jusangjeolli** (주상절리) en Jungmun: columnas hexagonales de lava donde rompen las olas.
 - **Mercado Maeil Olle** (서귀포매일올레시장): el mercado cubierto de Seogwipo, para tentempiés y mandarinas.
 
+<figure class="photo"><img src="/photos/art-ai-jeju-landscape.webp" alt="Mandarinos, muros de piedra y flores de colza junto al mar" width="940" height="529" loading="lazy" decoding="async" /><figcaption>Mandarinos, muros de piedra y flores de colza junto al mar. Ilustración: KChingu</figcaption></figure>
+
 ## Un plan sencillo de 3 días (con coche)
 - **Día 1 (este):** Seongsan Ilchulbong al amanecer → Udo en ferri (bicis, helado de cacahuete) → Seopjikoji → cena de cerdo negro. Duerme en Seongsan.
 - **Día 2 (noreste → sur):** café en la playa de Gimnyeong o Woljeongri → conduce hacia el interior → cascadas de Jeongbang y Cheonjiyeon → mercado Maeil Olle. Duerme en Seogwipo.

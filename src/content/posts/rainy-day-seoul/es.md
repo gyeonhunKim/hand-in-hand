@@ -21,6 +21,8 @@ La lluvia llega, sobre todo durante el monzón de verano (**장마**, *jangma*, 
 6. **Calles comerciales subterráneas** (지하상가) en Gangnam y Euljiro: ropa barata, fundas de móvil y snacks, conectadas con el metro.
 7. **Librería Kyobo** en Gwanghwamun: la librería más grande de Corea, con un paraíso de papelería y álbumes de K-pop.
 
+<figure class="photo"><img src="/photos/art-ai-hanok-rain.webp" alt="Un callejón de hanok en una tarde lluviosa" width="1400" height="788" loading="lazy" decoding="async" /><figcaption>Un callejón de hanok en una tarde lluviosa. Ilustración: KChingu</figcaption></figure>
+
 ## 🎤 Diversión
 8. **Lotte World**: el famoso parque temático **cubierto**. Aquí la lluvia da igual.
 9. **Noraebang** (salas de karaoke): abiertas todo el día; una hora con amigos es el mejor plan para una tarde de lluvia.

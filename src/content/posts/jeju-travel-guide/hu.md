@@ -92,6 +92,8 @@ Az ajánlatom: **oszd meg a szállást** (például 2 éjszaka keleten, 2 éjsza
 - **Jusangjeolli sziklák** (주상절리) Jungmunban: hatszögletű lávaoszlopok, amelyekhez a hullámok csapódnak.
 - **Maeil Olle piac** (서귀포매일올레시장): Szogvipho fedett piaca nasihoz és mandarinhoz.
 
+<figure class="photo"><img src="/photos/art-ai-jeju-landscape.webp" alt="Mandarinfák, kőfalak és repcevirág a tenger mellett" width="940" height="529" loading="lazy" decoding="async" /><figcaption>Mandarinfák, kőfalak és repcevirág a tenger mellett. Illusztráció: KChingu</figcaption></figure>
+
 ## Egy egyszerű 3 napos terv (autóval)
 - **1. nap (kelet):** Szongszan Ilcsulbong napfelkeltekor → Udo komppal (biciklik, mogyorós fagylalt) → Szopdzsikodzsi → fekete sertés vacsora. Alvás Szongszanban.
 - **2. nap (északkelet → dél):** Gimnyeong vagy Woljeongri strand kávézója → autózás a sziget belsejében → Jeongbang- és Cheonjiyeon-vízesés → Maeil Olle piac. Alvás Szogviphóban.

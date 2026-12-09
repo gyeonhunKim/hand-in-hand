@@ -72,6 +72,8 @@ Para la mayoría de quienes vienen por primera vez: **Haeundae** si quieres play
 
 *Mercado de pescado de Jagalchi. Foto: Korea Tourism Organization / 부산관광공사 (KOGL Tipo 1).*
 
+<figure class="photo"><img src="/photos/art-ai-busan-beach.webp" alt="Una ciudad costera en la ladera y una playa al atardecer" width="940" height="529" loading="lazy" decoding="async" /><figcaption>Una ciudad costera en la ladera y una playa al atardecer. Ilustración: KChingu</figcaption></figure>
+
 ## Un plan sencillo de 2 días
 - **Día 1 (oeste):** pueblo cultural de Gamcheon por la mañana → almuerzo en Jagalchi → BIFF Square y mercado de Gukje → playa de Gwangalli por la noche.
 - **Día 2 (este):** Haedong Yonggungsa temprano → Sky Capsule o Beach Train del Blueline Park → tarde en la playa de Haeundae → cena en Haeundae o Seomyeon.

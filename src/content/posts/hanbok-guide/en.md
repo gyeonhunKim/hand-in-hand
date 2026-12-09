@@ -51,6 +51,8 @@ Weddings (families often change into hanbok), a baby's first birthday (**돌잔�
 
 Tip: ask whether the set counts as hanbok for **free palace entry**. Very modified costumes may not.
 
+<figure class="photo cut"><img src="/stickers/kc/hanbok-palace-2.webp" alt="Friends in rented hanbok, polaroid style" width="516" height="576" loading="lazy" decoding="async" /><figcaption>Friends in rented hanbok, polaroid style. Illustration: KChingu</figcaption></figure>
+
 ## Rough prices (2026)
 
 | Option | Rough cost |

@@ -21,6 +21,8 @@ Az eső előfordul, főleg a nyári monszun idején (**장마**, *jangma*, álta
 6. **Földalatti bevásárlóutcák** (지하상가) Gangnamban és Euljiróban: olcsó ruhák, telefontokok és nasik, közvetlenül a metróhoz kapcsolódva.
 7. **Kyobo könyvesbolt** Gwanghwamunnál: Korea legnagyobb könyvesboltja, papírszerparadicsom és K-pop albumok.
 
+<figure class="photo"><img src="/photos/art-ai-hanok-rain.webp" alt="Hanok utca esős estén" width="1400" height="788" loading="lazy" decoding="async" /><figcaption>Hanok utca esős estén. Illusztráció: KChingu</figcaption></figure>
+
 ## 🎤 Szórakozás
 8. **Lotte World**: a világhírű **beltéri** vidámpark. Itt az eső nem számít.
 9. **Noraebang** (karaokeszobák): egész nap nyitva; egy óra a barátokkal a tökéletes esős délutáni program.

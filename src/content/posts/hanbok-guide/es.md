@@ -51,6 +51,8 @@ En bodas (las familias suelen cambiarse a hanbok), en el primer cumpleaños de u
 
 Consejo: pregunta si el conjunto cuenta como hanbok para la **entrada gratis a los palacios**. Los trajes muy modificados quizá no.
 
+<figure class="photo cut"><img src="/stickers/kc/hanbok-palace-2.webp" alt="Amigas con hanbok alquilado, estilo polaroid" width="516" height="576" loading="lazy" decoding="async" /><figcaption>Amigas con hanbok alquilado, estilo polaroid. Ilustración: KChingu</figcaption></figure>
+
 ## Precios aproximados (2026)
 
 | Opción | Coste aproximado |
