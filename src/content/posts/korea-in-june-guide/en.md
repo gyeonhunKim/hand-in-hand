@@ -80,6 +80,6 @@ June is busy for **comebacks before summer** and the start of the **summer festi
 
 ## Is June a good time to visit?
 
-Yes, especially the **first half of June**: warm, sunny and still fairly dry, with fewer crowds than in the summer holidays. From late June expect humidity and rain, so plan indoor options. Flights and hotels are usually cheaper than in July and August. [Where to stay in Seoul](/posts/where-to-stay-in-seoul/) · [Korea in May](/posts/korea-in-may-guide/) · [Best time to visit Korea](/posts/best-time-to-visit-korea/)
+Yes, especially the **first half of June**: warm, sunny and still fairly dry, with fewer crowds than in the summer holidays. From late June expect humidity and rain, so plan indoor options. Flights and hotels are usually cheaper than in July and August. [Where to stay in Seoul](/posts/where-to-stay-in-seoul/) · [Korea in May](/posts/korea-in-may-guide/) · [Korea in July](/posts/korea-in-july-guide/) · [Best time to visit Korea](/posts/best-time-to-visit-korea/)
 
 *Festival dates and the start of the rainy season change every year, so check before you go.*
