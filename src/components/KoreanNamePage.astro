@@ -153,62 +153,88 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
     const c = document.createElement('canvas'); c.width = W; c.height = H;
     const ctx = c.getContext('2d')!;
     try { await document.fonts.ready; } catch {}
-    // background: the result box's pink → lilac, with soft circles
-    const g = ctx.createLinearGradient(0, 0, W, H);
-    g.addColorStop(0, '#ffe3ea'); g.addColorStop(0.55, '#f6eefe'); g.addColorStop(1, '#e4e2ff');
-    ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
-    const dot = (x: number, y: number, r: number, col: string) => { ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2); ctx.fillStyle = col; ctx.fill(); };
-    dot(980, 170, 260, 'rgba(200,36,63,.10)'); dot(90, 1700, 300, 'rgba(79,85,201,.10)'); dot(150, 330, 70, 'rgba(232,163,22,.18)'); dot(950, 1500, 90, 'rgba(31,158,128,.14)');
-    // white card
-    const x0 = 80, y0 = 360, cw = W - 160, ch = 1060, r = 56;
-    ctx.save(); ctx.shadowColor = 'rgba(80,40,90,.16)'; ctx.shadowBlur = 60; ctx.shadowOffsetY = 18;
-    ctx.beginPath(); ctx.roundRect(x0, y0, cw, ch, r); ctx.fillStyle = '#fff'; ctx.fill(); ctx.restore();
+    const RED = '#c8243f', INK = '#1f1a17', SOFT = '#7a6f62';
+    // hanji paper: warm cream + faint fibres (seeded, so the same name gives the same card)
+    ctx.fillStyle = '#f7f1e6'; ctx.fillRect(0, 0, W, H);
+    let seed = 7; for (const ch of current) seed = (seed * 31 + ch.charCodeAt(0)) % 233280;
+    const rnd = () => (seed = (seed * 9301 + 49297) % 233280) / 233280;
+    ctx.lineCap = 'round';
+    for (let i = 0; i < 900; i++) {
+      const x = rnd() * W, y = rnd() * H, l = 6 + rnd() * 26, a = rnd() * Math.PI;
+      ctx.strokeStyle = `rgba(150,120,80,${0.04 + rnd() * 0.07})`; ctx.lineWidth = 1 + rnd() * 1.5;
+      ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x + Math.cos(a) * l, y + Math.sin(a) * l); ctx.stroke();
+    }
+    // double frame
+    ctx.strokeStyle = RED; ctx.lineWidth = 6; ctx.strokeRect(46, 46, W - 92, H - 92);
+    ctx.lineWidth = 2; ctx.strokeRect(64, 64, W - 128, H - 128);
     ctx.textAlign = 'center'; ctx.textBaseline = 'alphabetic';
-    // label pill
-    ctx.font = `800 40px ${FONT}`;
-    const top = T.cardTop as string; const tw = ctx.measureText(top).width + 80;
-    ctx.beginPath(); ctx.roundRect(cx - tw / 2, 200, tw, 84, 42); ctx.fillStyle = '#c8243f'; ctx.fill();
-    ctx.fillStyle = '#fff'; ctx.fillText(top, cx, 257);
-    // original name
-    ctx.fillStyle = '#6b6f80';
-    fit(ctx, currentName, 700, 72, cw - 120); ctx.fillText(currentName, cx, y0 + 190);
-    // arrow
-    ctx.fillStyle = '#c8243f'; ctx.font = `800 64px ${FONT}`; ctx.fillText('↓', cx, y0 + 300);
-    // Hangul (the star)
-    // long names: break between words (up to 3 lines) instead of shrinking to a tiny size
-    ctx.fillStyle = '#1d1f2b';
+    // label + original name
+    ctx.fillStyle = RED; ctx.font = `800 38px ${FONT}`;
+    (ctx as any).letterSpacing = '8px'; ctx.fillText(T.cardTop as string, cx, 260); (ctx as any).letterSpacing = '0px';
+    ctx.fillStyle = SOFT; fit(ctx, currentName, 700, 66, W - 240); ctx.fillText(currentName, cx, 350);
+    // Hangul (the star); long names break between words, up to 3 lines
     const words = current.split(' ');
-    const romWords = currentRom.split(' / ');
     const group = (arr: string[], n: number, sep: string) => { const per = Math.ceil(arr.length / n); const out: string[] = []; for (let i = 0; i < arr.length; i += per) out.push(arr.slice(i, i + per).join(sep)); return out; };
     let n = 1; let ks = 0;
     for (let k = 1; k <= Math.min(3, words.length); k++) {
-      const size = Math.min(...group(words, k, ' ').map((l) => fit(ctx, l, 900, [300, 170, 96][k - 1], cw - 100)));
+      const size = Math.min(...group(words, k, ' ').map((l) => fit(ctx, l, 900, [280, 170, 112][k - 1], W - 220)));
       if (size > ks) { ks = size; n = k; }
       if (size >= 150) break;
     }
     const lines = group(words, n, ' ');
-    ctx.font = `900 ${ks}px ${FONT}`;
-    const lh = ks * 1.15; const midY = y0 + (n === 3 ? 500 : 520); const firstY = midY - (lines.length - 1) * lh / 2 + ks * 0.36;
+    ctx.fillStyle = INK; ctx.font = `900 ${ks}px ${FONT}`;
+    const lh = ks * 1.15; const firstY = 620 - (lines.length - 1) * lh / 2 + ks * 0.36;
     lines.forEach((l, i) => ctx.fillText(l, cx, firstY + i * lh));
-    // romanization, grouped like the Hangul lines
-    ctx.fillStyle = '#4f55c9';
-    const rl = romWords.length === words.length ? group(romWords, n, ' / ') : [currentRom];
-    const rs = Math.min(...rl.map((r) => fit(ctx, r, 700, [56, 44, 38][rl.length - 1], cw - 120)));
-    ctx.font = `700 ${rs}px ${FONT}`;
-    rl.forEach((r, i) => ctx.fillText(r, cx, y0 + 840 - (rl.length - 1 - i) * rs * 1.3));
-    // divider + hashtag
-    ctx.fillStyle = '#f0e6ec'; ctx.fillRect(x0 + 140, y0 + 880, cw - 280, 4);
-    ctx.fillStyle = '#c8243f'; ctx.font = `800 54px ${FONT}`; ctx.fillText('#MyKoreanName', cx, y0 + 975);
-    // question
-    ctx.fillStyle = '#1d1f2b'; fit(ctx, T.cardAsk as string, 900, 76, W - 160); ctx.fillText(T.cardAsk as string, cx, 1560);
+    // syllable tiles: each block with its sound, the "learn something" part of the card
+    const sy: { ko: string; rom: string }[][] = words.map((w) => { const r = romanize(w).split('-'); return [...w].map((ch, i) => ({ ko: ch, rom: r[i] || '' })); });
+    const total = sy.reduce((t, w) => t + w.length, 0);
+    let tilesBottom = 860;
+    if (total <= 14) {
+      const rows: typeof sy[] = [[]]; let cnt = 0;
+      for (const w of sy) { if (cnt && cnt + w.length > 7) { rows.push([]); cnt = 0; } rows[rows.length - 1].push(w); cnt += w.length; }
+      const tw0 = rows.some((r) => r.reduce((t, w) => t + w.length, 0) > 5) ? 108 : 128;
+      const th = Math.min(tw0 * 1.22, (300 - (rows.length - 1) * 16) / rows.length), tw = th / 1.22, gap = 12, wgap = 34;
+      rows.forEach((row, ri) => {
+        const rowW = row.reduce((t, w) => t + w.length * tw + (w.length - 1) * gap, 0) + (row.length - 1) * wgap;
+        let x = cx - rowW / 2; const y = 900 + ri * (th + 16);
+        for (const w of row) {
+          for (const t of w) {
+            ctx.fillStyle = '#fffdf8'; ctx.strokeStyle = 'rgba(200,36,63,.35)'; ctx.lineWidth = 2;
+            ctx.beginPath(); ctx.roundRect(x, y, tw, th, 18); ctx.fill(); ctx.stroke();
+            ctx.fillStyle = INK; ctx.font = `800 ${tw * 0.56}px ${FONT}`; ctx.fillText(t.ko, x + tw / 2, y + th * 0.56);
+            ctx.fillStyle = RED; fit(ctx, t.rom, 700, tw * 0.25, tw - 14); ctx.fillText(t.rom, x + tw / 2, y + th * 0.86);
+            x += tw + gap;
+          }
+          x += wgap - gap;
+        }
+        tilesBottom = y + th;
+      });
+    } else {
+      ctx.fillStyle = RED; const r = words.map((w) => romanize(w)).join(' / ');
+      fit(ctx, r, 700, 44, W - 220); ctx.fillText(r, cx, 970); tilesBottom = 1000;
+    }
+    // red name seal (도장): first word, up to 4 syllables in a grid
+    const sw = [...words[0]]; const sc = sw.length <= 4 ? sw : sw.slice(0, 1);
+    const cols = sc.length === 4 ? 2 : 1, rowsN = Math.ceil(sc.length / cols);
+    const cell = 54, pad = 14, sW = cols * cell + pad * 2, sH = rowsN * cell + pad * 2;
+    ctx.save(); ctx.translate(W - 210, 1570); ctx.rotate(-0.12);
+    ctx.fillStyle = RED; ctx.globalAlpha = 0.92; ctx.beginPath(); ctx.roundRect(-sW / 2, -sH / 2, sW, sH, 12); ctx.fill();
+    ctx.globalAlpha = 1; ctx.strokeStyle = '#f7f1e6'; ctx.lineWidth = 3; ctx.beginPath(); ctx.roundRect(-sW / 2 + 7, -sH / 2 + 7, sW - 14, sH - 14, 8); ctx.stroke();
+    ctx.fillStyle = '#fff6ee'; ctx.font = `900 ${cell * 0.82}px ${FONT}`;
+    sc.forEach((ch, i) => { const col = i % cols, row = Math.floor(i / cols); ctx.fillText(ch, -sW / 2 + pad + col * cell + cell / 2, -sH / 2 + pad + row * cell + cell * 0.8); });
+    ctx.restore();
+    // question + hashtag
+    const qy = 1340;
+    ctx.fillStyle = INK; fit(ctx, T.cardAsk as string, 900, 84, W - 200); ctx.fillText(T.cardAsk as string, cx, qy);
+    ctx.fillStyle = RED; ctx.font = `800 54px ${FONT}`; ctx.fillText('#MyKoreanName', cx, qy + 90);
     // brand: tower logo + KChingu + URL
     const tower = await loadImg('/logo-tower.png');
-    ctx.font = `900 66px ${FONT}`;
-    const brand = 'KChingu'; const bw = ctx.measureText(brand).width; const lw = tower ? 34 : 0; const gap = tower ? 18 : 0;
-    const bx = cx - (bw + lw + gap) / 2;
-    if (tower) ctx.drawImage(tower, bx, 1640, lw, lw * 128 / 49);
-    ctx.textAlign = 'left'; ctx.fillStyle = '#c8243f'; ctx.fillText(brand, bx + lw + gap, 1712);
-    ctx.textAlign = 'center'; ctx.fillStyle = '#6b6f80'; ctx.font = `700 42px ${FONT}`; ctx.fillText(T.url as string, cx, 1790);
+    ctx.font = `900 62px ${FONT}`;
+    const brand = 'KChingu'; const bw = ctx.measureText(brand).width; const lw = tower ? 30 : 0; const gp = tower ? 16 : 0;
+    const bx = cx - (bw + lw + gp) / 2;
+    if (tower) ctx.drawImage(tower, bx, 1508, lw, lw * 128 / 49);
+    ctx.textAlign = 'left'; ctx.fillStyle = RED; ctx.fillText(brand, bx + lw + gp, 1574);
+    ctx.textAlign = 'center'; ctx.fillStyle = SOFT; ctx.font = `700 40px ${FONT}`; ctx.fillText(T.url as string, cx, 1640);
     return new Promise<Blob | null>((ok) => c.toBlob((b) => ok(b), 'image/png'));
   }
   const fileName = () => `my-korean-name-${currentName.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'card'}.png`;
