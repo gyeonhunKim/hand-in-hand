@@ -1,11 +1,12 @@
 ---
 title: "예뻐·귀여워·잘생겼다·멋있다 영어로? 외국인 친구에게 칭찬 표현 설명하기"
-description: "예뻐, 귀여워, 아름다워, 잘생겼다, 멋있다의 차이와 존댓말, 더 세게 말하는 법, 팬들이 아이돌에게 쓰는 칭찬까지 정리."
+description: "예뻐, 귀여워, 아름다워, 잘생겼다, 멋있다의 차이와 발음, 존댓말, 칭찬에 대답하는 법, 팬들이 아이돌에게 쓰는 칭찬까지 외국인 친구에게 알려 주세요."
 category: learn
 level: beginner
 sticker: hanguk
 thumb: "예뻐 · 귀여워 · 멋있다"
 pubDate: 2026-12-03T01:00:00Z
+updatedDate: 2026-12-09T06:00:00Z
 words: [jalsaenggyeotda, bijueol, aegyo, jjang]
 ---
 아이돌 댓글창마다 나오는 **예뻐**, **귀여워**, **잘생겼다**, **멋있다**. 외국인 친구가 헷갈려하는 차이를 정리했어요. 💖
@@ -23,6 +24,23 @@ words: [jalsaenggyeotda, bijueol, aegyo, jjang]
 | **멋있다** | 멋지다 (외모, 행동, 태도) | 멋있어요 |
 
 '예뻐'는 남자에게도 써요. '멋있다'는 행동에도 써서 "발표 멋있었어!"처럼 말해요.
+
+## 발음 알려 주기
+
+- **예뻐**: ㅃ은 바람 없이 세게, *ye-PPEO*.
+- **잘생겼다**: 끝의 ㄷ이 된소리로 **[잘생겯따]**.
+- **멋있다**: 쓰기는 멋+있다지만 읽기는 **[머싣따]**.
+
+## 예쁘다, 아름답다, 곱다
+
+| 단어 | 느낌 | 예 |
+|---|---|---|
+| **예쁘다** | 일상적인 pretty | 사람, 옷, 카페, 사진 |
+| **아름답다** | 조금 문어적인 beautiful | 경치, 음악, 목소리 |
+| **곱다** | 단아하고 고운 | 한복, 피부, 목소리 |
+| **사랑스럽다** | lovely | 성격까지 사랑스러운 사람 |
+
+여행 중엔 장소에도 **"여기 진짜 예쁘다!"**를 써요. 👉 [익선동](/ko/posts/ikseon-dong-seoul-guide/) · [서촌 vs 북촌](/ko/posts/korean-pick-seochon-vs-bukchon/) · [한강공원](/ko/posts/han-river-parks-seoul-guide/)
 
 ## 더 세게
 
@@ -42,7 +60,26 @@ words: [jalsaenggyeotda, bijueol, aegyo, jjang]
 - **무대 찢었다**: 무대를 엄청 잘했다
 - **비주얼 센터**
 
+## 칭찬받았을 때
+
+한국 사람은 칭찬을 한 번 사양하고 고마워하는 경우가 많아요.
+
+- **아니에요\~ 감사해요!**
+- **에이, 아니에요**
+- **너도!** / **그쪽도요!**
+
+**잘 어울려**(it suits you)는 옷, 머리, 안경 어디에나 쓰는 만능 칭찬이라는 것도 알려 주세요. 👉 [서울에서 머리 자르기](/ko/posts/haircut-in-seoul-guide/)
+
+## 자주 묻는 질문
+
+**남자에게 예쁘다고 해도 되나요?** 네. 아이돌처럼 선이 고운 남자에게도 칭찬으로 써요. 보통은 잘생겼다를 더 많이 써요.
+
+**예뻐와 예쁘다의 차이는?** 같은 말이에요. 예쁘다는 기본형(감탄할 때도), 예뻐는 반말, 예뻐요는 존댓말이에요.
+
+**처음 보는 사람에게 예뻐요라고 해도 되나요?** 문법은 맞지만 외모 칭찬은 부담스러울 수 있어요. 옷이나 가방, 가게를 칭찬하는 게 무난해요.
+
 ## 함께 보기
 
 - [한국어 칭찬 TOP 5](/ko/posts/top5-korean-compliments/) · [애교 표현](/ko/posts/top5-korean-aegyo-phrases/)
-- [사랑해 표현 정리](/ko/posts/how-to-say-i-love-you-in-korean/)
+- [사랑해 표현 정리](/ko/posts/how-to-say-i-love-you-in-korean/) · [보고 싶어](/ko/posts/how-to-say-i-miss-you-in-korean/)
+- 단어: [잘생겼다](/ko/learn/jalsaenggyeotda/) · [비주얼](/ko/learn/bijueol/) · [애교](/ko/learn/aegyo/)
