@@ -5,15 +5,15 @@
   "beats": [
    {
     "hook": true,
-    "bg": "kto-tteokbokki.webp",
-    "big": {
-     "emoji": "🍠"
-    },
+    "bg": "art-ai-goguma-saida-woman.webp",
     "cap": "If a Korean calls you a *sweet potato*…",
-    "vo": "If a Korean calls you a sweet potato... it's not a compliment."
+    "vo": "If a Korean calls you a sweet potato... it's not a compliment.",
+    "dark": 0.18,
+    "cap_y": 1330,
+    "size": 96
    },
    {
-    "bg": "kto-ikseondong.webp",
+    "bg": "art-ai-goguma-saida-woman.webp",
     "big": {
      "card": [
       "고구마",
@@ -21,7 +21,8 @@
      ]
     },
     "cap": "Goguma means *frustrating.*",
-    "vo": "Go-goo-ma. It means frustrating."
+    "vo": "Go-goo-ma. It means frustrating.",
+    "blur": true
    },
    {
     "bg": "kto-samgyeopsal.webp",
@@ -40,7 +41,7 @@
     "vo": "That drama couple who never confesses? Total go-goo-ma."
    },
    {
-    "bg": "kto-hongdae.webp",
+    "bg": "art-ai-goguma-saida-woman.webp",
     "big": {
      "card": [
       "사이다",
@@ -48,7 +49,8 @@
      ]
     },
     "cap": "The opposite? *Saida.* Cider!",
-    "vo": "The opposite? Sai-da. Cider!"
+    "vo": "The opposite? Sai-da. Cider!",
+    "blur": true
    },
    {
     "bg": "kto-banpo-bridge.webp",
@@ -75,195 +77,293 @@
   "beats": [
    {
     "hook": true,
-    "bg": "kto-changdeokgung-hanbok.webp",
+    "bg": "art-ai-name-card-hands.webp",
     "big": {
-     "emoji": "👀"
+     "oncard": [
+      "",
+      "?",
+      ""
+     ],
+     "box": [
+      231,
+      908,
+      846,
+      1285
+     ]
     },
     "cap": "Your birth month = your *Korean name*",
-    "vo": "Your birth month is your Korean name. Wait for yours!"
+    "vo": "Your birth month is your Korean name. Wait for yours!",
+    "static": true,
+    "dark": 0.12,
+    "cap_y": 520,
+    "size": 96
    },
    {
-    "bg": "kto-changdeokgung-snow.webp",
+    "bg": "art-ai-name-card-hands.webp",
     "big": {
-     "month": [
+     "oncard": [
       "JAN",
       "하늘",
-      "Haneul",
-      ""
+      "Haneul"
+     ],
+     "box": [
+      231,
+      908,
+      846,
+      1285
      ]
     },
     "cap": "the *sky*",
     "vo": "January. Ha-nool. The sky.",
-    "cap_y": 1130,
-    "size": 84
+    "cap_y": 1480,
+    "size": 88,
+    "static": true,
+    "dark": 0.0
    },
    {
-    "bg": "kto-bukchon-roofs.webp",
+    "bg": "art-ai-name-card-hands.webp",
     "big": {
-     "month": [
+     "oncard": [
       "FEB",
       "다온",
-      "Daon",
-      ""
+      "Daon"
+     ],
+     "box": [
+      231,
+      908,
+      846,
+      1285
      ]
     },
     "cap": "all good things *come*",
     "vo": "February. Da-on. All good things come.",
-    "cap_y": 1130,
-    "size": 84
+    "cap_y": 1480,
+    "size": 88,
+    "static": true,
+    "dark": 0.0
    },
    {
-    "bg": "kto-seokchon-lake.webp",
+    "bg": "art-ai-name-card-hands.webp",
     "big": {
-     "month": [
+     "oncard": [
       "MAR",
       "봄",
-      "Bom",
-      ""
+      "Bom"
+     ],
+     "box": [
+      231,
+      908,
+      846,
+      1285
      ]
     },
     "cap": "*spring*",
     "vo": "March. Bohm. Spring.",
-    "cap_y": 1130,
-    "size": 84
+    "cap_y": 1480,
+    "size": 88,
+    "static": true,
+    "dark": 0.0
    },
    {
-    "bg": "kto-hanbok-spring.webp",
+    "bg": "art-ai-name-card-hands.webp",
     "big": {
-     "month": [
+     "oncard": [
       "APR",
       "나래",
-      "Narae",
-      ""
+      "Narae"
+     ],
+     "box": [
+      231,
+      908,
+      846,
+      1285
      ]
     },
     "cap": "*wings*",
     "vo": "April. Na-reh. Wings.",
-    "cap_y": 1130,
-    "size": 84
+    "cap_y": 1480,
+    "size": 88,
+    "static": true,
+    "dark": 0.0
    },
    {
-    "bg": "kto-seoul-night-river.webp",
+    "bg": "art-ai-name-card-hands.webp",
     "big": {
-     "month": [
+     "oncard": [
       "MAY",
       "별",
-      "Byeol",
-      ""
+      "Byeol"
+     ],
+     "box": [
+      231,
+      908,
+      846,
+      1285
      ]
     },
     "cap": "a *star*",
     "vo": "May. Byuhl. A star.",
-    "cap_y": 1130,
-    "size": 84
+    "cap_y": 1480,
+    "size": 88,
+    "static": true,
+    "dark": 0.0
    },
    {
-    "bg": "kto-saryeoni-forest.webp",
+    "bg": "art-ai-name-card-hands.webp",
     "big": {
-     "month": [
+     "oncard": [
       "JUN",
       "이슬",
-      "Iseul",
-      ""
+      "Iseul"
+     ],
+     "box": [
+      231,
+      908,
+      846,
+      1285
      ]
     },
     "cap": "morning *dew*",
     "vo": "June. Ee-sool. Morning dew.",
-    "cap_y": 1130,
-    "size": 84
+    "cap_y": 1480,
+    "size": 88,
+    "static": true,
+    "dark": 0.0
    },
    {
-    "bg": "kto-hyeopjae.webp",
+    "bg": "art-ai-name-card-hands.webp",
     "big": {
-     "month": [
+     "oncard": [
       "JUL",
       "바다",
-      "Bada",
-      ""
+      "Bada"
+     ],
+     "box": [
+      231,
+      908,
+      846,
+      1285
      ]
     },
     "cap": "the *sea*",
     "vo": "July. Ba-da. The sea.",
-    "cap_y": 1130,
-    "size": 84
+    "cap_y": 1480,
+    "size": 88,
+    "static": true,
+    "dark": 0.0
    },
    {
-    "bg": "kto-gyeongbokgung.webp",
+    "bg": "art-ai-name-card-hands.webp",
     "big": {
-     "month": [
+     "oncard": [
       "AUG",
       "한결",
-      "Hangyeol",
-      ""
+      "Hangyeol"
+     ],
+     "box": [
+      231,
+      908,
+      846,
+      1285
      ]
     },
     "cap": "*always* the same",
     "vo": "August. Han-gyul. Always the same.",
-    "cap_y": 1130,
-    "size": 84
+    "cap_y": 1480,
+    "size": 88,
+    "static": true,
+    "dark": 0.0
    },
    {
-    "bg": "kto-naejangsan.webp",
+    "bg": "art-ai-name-card-hands.webp",
     "big": {
-     "month": [
+     "oncard": [
       "SEP",
       "가을",
-      "Gaeul",
-      ""
+      "Gaeul"
+     ],
+     "box": [
+      231,
+      908,
+      846,
+      1285
      ]
     },
     "cap": "*autumn*",
     "vo": "September. Ga-ool. Autumn.",
-    "cap_y": 1130,
-    "size": 84
+    "cap_y": 1480,
+    "size": 88,
+    "static": true,
+    "dark": 0.0
    },
    {
-    "bg": "kto-seoul-sunset-tower.webp",
+    "bg": "art-ai-name-card-hands.webp",
     "big": {
-     "month": [
+     "oncard": [
       "OCT",
       "노을",
-      "Noeul",
-      ""
+      "Noeul"
+     ],
+     "box": [
+      231,
+      908,
+      846,
+      1285
      ]
     },
     "cap": "*sunset* glow",
     "vo": "October. No-ool. Sunset glow.",
-    "cap_y": 1130,
-    "size": 84
+    "cap_y": 1480,
+    "size": 88,
+    "static": true,
+    "dark": 0.0
    },
    {
-    "bg": "kto-seoraksan-autumn.webp",
+    "bg": "art-ai-name-card-hands.webp",
     "big": {
-     "month": [
+     "oncard": [
       "NOV",
       "솔",
-      "Sol",
-      ""
+      "Sol"
+     ],
+     "box": [
+      231,
+      908,
+      846,
+      1285
      ]
     },
     "cap": "*pine* tree",
     "vo": "November. Sol. Pine tree.",
-    "cap_y": 1130,
-    "size": 84
+    "cap_y": 1480,
+    "size": 88,
+    "static": true,
+    "dark": 0.0
    },
    {
-    "bg": "kto-changdeokgung-snow.webp",
+    "bg": "art-ai-name-card-hands.webp",
     "big": {
-     "month": [
+     "oncard": [
       "DEC",
       "겨울",
-      "Gyeoul",
-      ""
+      "Gyeoul"
+     ],
+     "box": [
+      231,
+      908,
+      846,
+      1285
      ]
     },
     "cap": "*winter*",
     "vo": "December. Gyuh-ool. Winter.",
-    "cap_y": 1130,
-    "size": 84
+    "cap_y": 1480,
+    "size": 88,
+    "static": true,
+    "dark": 0.0
    },
    {
-    "bg": "kto-gyeongbokgung.webp",
+    "bg": "art-ai-name-card-hands.webp",
     "blur": true,
     "big": {
      "grid": [
@@ -322,6 +422,207 @@
     "cap_y": 1390,
     "size": 84,
     "min": 4.0
+   }
+  ]
+ },
+ "hx-asia-concerts": {
+  "speed": 1.1,
+  "bgm": "w51-concert-korean.wav",
+  "beats": [
+   {
+    "hook": true,
+    "bg": "art-ai-concert-lightsticks-purple.webp",
+    "dark": 0.28,
+    "cap": "Is *BTS* coming to your city?",
+    "vo": "Is BTS coming to your city? Asia, check this.",
+    "cap_y": 1250
+   },
+   {
+    "bg": "art-ai-concert-lightsticks-purple.webp",
+    "blur": true,
+    "big": {
+     "card": [
+      "Jakarta",
+      "GBK · Dec 26, 27, 29"
+     ]
+    },
+    "cap": "*BTS* ARIRANG tour in Jakarta",
+    "vo": "Jakarta. BTS at GBK stadium, December twenty-six, twenty-seven and twenty-nine."
+   },
+   {
+    "bg": "art-ai-concert-lightsticks-purple.webp",
+    "big": {
+     "emoji": "🇮🇩"
+    },
+    "cap": "Plus *BIGBANG,* *ENHYPEN* and *TXT*",
+    "vo": "Then BIGBANG in January, ENHYPEN on the twenty-third, and TXT in March."
+   },
+   {
+    "bg": "art-ai-concert-lightsticks-purple.webp",
+    "blur": true,
+    "big": {
+     "card": [
+      "Manila",
+      "Bulacan · Mar 13, 14, 16"
+     ]
+    },
+    "cap": "*BTS* in Manila!",
+    "vo": "Manila! BTS play Bulacan on March thirteenth, fourteenth and sixteenth."
+   },
+   {
+    "bg": "art-ai-concert-lightsticks-purple.webp",
+    "big": {
+     "emoji": "🇵🇭"
+    },
+    "cap": "*KATSEYE* Jan 29 · *BIGBANG* Feb 20",
+    "vo": "Plus KATSEYE on January twenty-ninth, and BIGBANG on February twentieth."
+   },
+   {
+    "bg": "art-ai-concert-lightsticks-purple.webp",
+    "blur": true,
+    "big": {
+     "card": [
+      "New Delhi",
+      "Mar 27 – 28"
+     ]
+    },
+    "cap": "India's first *Weverse Con Festival*",
+    "vo": "And India gets its first Weverse Con Festival, in New Delhi, March twenty-seventh and twenty-eighth."
+   },
+   {
+    "bg": "art-ai-concert-lightsticks-purple.webp",
+    "big": {
+     "emoji": "📍"
+    },
+    "cap": "Is *your city* next? Comment it!",
+    "vo": "Is your city on the list? Comment it below!",
+    "min": 3.0
+   }
+  ]
+ },
+ "hx-rain-pajeon": {
+  "speed": 1.1,
+  "bgm": "w51-seoul-winter.wav",
+  "beats": [
+   {
+    "hook": true,
+    "bg": "art-ai-rainy-pojangmacha.webp",
+    "dark": 0.22,
+    "cap": "Why Koreans crave *pancakes* when it rains",
+    "vo": "Why do Koreans crave pancakes every time it rains?",
+    "cap_y": 1250
+   },
+   {
+    "bg": "art-ai-rainy-pojangmacha.webp",
+    "blur": true,
+    "big": {
+     "card": [
+      "파전",
+      "pajeon"
+     ]
+    },
+    "cap": "*Pajeon:* crispy green onion pancake",
+    "vo": "Pa-jun. A crispy green onion pancake."
+   },
+   {
+    "bg": "art-ai-rainy-pojangmacha.webp",
+    "big": {
+     "emoji": "🌧️"
+    },
+    "cap": "People say rain sounds like *jeon sizzling* in oil",
+    "vo": "People say the sound of rain is just like pancakes sizzling in hot oil."
+   },
+   {
+    "bg": "kto-ikseondong.webp",
+    "big": {
+     "card": [
+      "막걸리",
+      "makgeolli"
+     ]
+    },
+    "cap": "And the classic pair: *makgeolli,* rice wine",
+    "vo": "And the classic pair? Mak-guh-li. Milky rice wine."
+   },
+   {
+    "bg": "kto-guryongpo-street.webp",
+    "big": {
+     "emoji": "🍶"
+    },
+    "cap": "Rain + pajeon + makgeolli = *perfect*",
+    "vo": "Rainy day, pajeon, makgeolli. That's the combo."
+   },
+   {
+    "bg": "art-ai-rainy-pojangmacha.webp",
+    "blur": true,
+    "big": {
+     "emoji": "🤔"
+    },
+    "cap": "Your rainy-day food? *Comment!*",
+    "vo": "What do you eat when it rains? Tell me below.",
+    "min": 3.0
+   }
+  ]
+ },
+ "hx-store-korean": {
+  "speed": 1.08,
+  "bgm": "w51-trip-quiz.wav",
+  "beats": [
+   {
+    "hook": true,
+    "bg": "art-ai-convenience-store-surprise.webp",
+    "dark": 0.2,
+    "cap": "Every tourist freezes at this *Korean question*",
+    "vo": "Every tourist freezes when the cashier asks this.",
+    "cap_y": 1300
+   },
+   {
+    "bg": "art-ai-convenience-store-surprise.webp",
+    "blur": true,
+    "big": {
+     "card": [
+      "봉투 필요하세요?",
+      "bongtu piryohaseyo?"
+     ]
+    },
+    "cap": "= Do you need a *bag?*",
+    "vo": "Bong-too pi-ryo-ha-se-yo? Do you need a bag?"
+   },
+   {
+    "bg": "art-ai-convenience-store-surprise.webp",
+    "big": {
+     "emoji": "👍"
+    },
+    "cap": "Yes = *ne.* No thanks = *gwaenchanayo.*",
+    "vo": "Say neh, for yes. Or gwen-cha-na-yo, for no thanks."
+   },
+   {
+    "bg": "kto-hongdae.webp",
+    "big": {
+     "card": [
+      "영수증 드릴까요?",
+      "yeongsujeung deurilkkayo?"
+     ]
+    },
+    "cap": "= Want the *receipt?*",
+    "vo": "Next one. Yung-soo-jung deu-ril-kka-yo? Do you want the receipt?"
+   },
+   {
+    "bg": "kto-itaewon-street.webp",
+    "big": {
+     "emoji": "😌"
+    },
+    "cap": "Same answer: *ne* or *gwaenchanayo*",
+    "vo": "Same answers. Neh, or gwen-cha-na-yo. Easy."
+   },
+   {
+    "bg": "art-ai-convenience-store-surprise.webp",
+    "blur": true,
+    "big": {
+     "emoji": "💬"
+    },
+    "cap": "Save this & comment *ne!*",
+    "vo": "Save this for your Korea trip, and comment neh if you got it.",
+    "min": 3.0
    }
   ]
  }

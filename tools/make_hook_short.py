@@ -113,8 +113,11 @@ def draw_big(img, big, t, cache):
         x0, y0 = (W - cw) // 2, 640 - ch // 2
         rounded(img, (x0, y0, x0 + cw, y0 + ch), 48, (255, 255, 255))
         d = ImageDraw.Draw(img)
-        d.text((W // 2, y0 + ch * 0.42), ko, font=font(F_BLACK, int(170 * pop)), fill=(20, 20, 30), anchor='mm')
-        d.text((W // 2, y0 + ch * 0.8), ro, font=font(F_BOLD, int(64 * pop)), fill=(110, 60, 200), anchor='mm')
+        def fit(txt, path, size):
+            while size > 20 and d.textlength(txt, font=font(path, size)) > cw - 70: size -= 4
+            return font(path, size)
+        d.text((W // 2, y0 + ch * 0.42), ko, font=fit(ko, F_BLACK, int(170 * pop)), fill=(20, 20, 30), anchor='mm')
+        d.text((W // 2, y0 + ch * 0.8), ro, font=fit(ro, F_BOLD, int(64 * pop)), fill=(110, 60, 200), anchor='mm')
     if 'month' in big:
         mon, ko, ro, mean = big['month']
         d = ImageDraw.Draw(img)
@@ -125,6 +128,12 @@ def draw_big(img, big, t, cache):
         d.text((W // 2, y0 + ch * 0.36), ko, font=font(F_BLACK, int(180 * pop)), fill=(20, 20, 30), anchor='mm')
         d.text((W // 2, y0 + ch * 0.66), ro, font=font(F_BLACK, int(70 * pop)), fill=(110, 60, 200), anchor='mm')
         if mean: d.text((W // 2, y0 + ch * 0.86), mean, font=font(F_BOLD, int(46 * pop)), fill=(120, 120, 130), anchor='mm')
+    if 'oncard' in big:  # text "printed" on a card inside the photo (static beat): box = card rect in frame px
+        x0, y0, x1, y1 = big['box']; cx = (x0 + x1) // 2; d = ImageDraw.Draw(img)
+        mon, ko, ro = big['oncard']; h = y1 - y0
+        if mon: d.text((cx, y0 + h * 0.15), mon, font=font(F_BLACK, int(h * 0.12)), fill=(230, 60, 120), anchor='mm')
+        d.text((cx, y0 + h * 0.47), ko, font=font(F_BLACK, int(h * 0.36 * pop)), fill=(30, 28, 40), anchor='mm')
+        if ro: d.text((cx, y0 + h * 0.76), ro, font=font(F_BOLD, int(h * 0.13)), fill=(110, 60, 200), anchor='mm')
     if 'grid' in big:
         d = ImageDraw.Draw(img)
         mons = 'JAN FEB MAR APR MAY JUN JUL AUG SEP OCT NOV DEC'.split()
@@ -201,8 +210,9 @@ def main():
         src = bgs[bgname]
         # ken burns + punch-in at each cut
         z = 1.0 + 0.10 * (tb / dur) + (0.06 * max(0, 1 - tb / 0.18))
+        if b.get('static'): z = 1.0  # whole photo, 1:1 (frame-sized source) so drawn overlays line up
         cw, chh = int(W * 1.18 / z), int(H * 1.18 / z)
-        cx = (src.width - cw) // 2 + int((bi % 2 * 2 - 1) * 30 * tb / dur)
+        cx = (src.width - cw) // 2 + (0 if b.get('static') else int((bi % 2 * 2 - 1) * 30 * tb / dur))
         cy = (src.height - chh) // 2
         frame = src.crop((cx, cy, cx + cw, cy + chh)).resize((W, H), Image.BILINEAR)
         if b.get('blur'): frame = frame.filter(ImageFilter.GaussianBlur(14))
