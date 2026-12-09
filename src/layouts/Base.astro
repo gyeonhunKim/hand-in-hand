@@ -59,7 +59,9 @@ const ME_T = {
         full: 'Mein Profil ansehen', logout: 'Abmelden', admin: 'Admin', label: 'Mein KChingu' },
 }[(lang === 'ko' || lang === 'ja' || lang === 'id' || lang === 'hu' || lang === 'de' || lang === 'es' ? lang : 'en') as 'en'];
 // The four main sections (same as the homepage doors).
-const nav: { key: string; to: string; en?: string; ko?: string; ja?: string; id?: string; hu?: string; de?: string; es?: string }[] = [
+const nav: { key: string; to: string; emoji?: string; en?: string; ko?: string; ja?: string; id?: string; hu?: string; de?: string; es?: string }[] = [
+  // Owner 12-09: the bias world cup is the site's main hook, so it leads the menu.
+  { key: 'bias', to: 'kpop-bias-game/', emoji: '👑', en: 'Bias World Cup', ko: '최애 월드컵', ja: '推しワールドカップ', id: 'Bias World Cup', hu: 'Bias-vb', de: 'Bias-WM', es: 'Mundial de bias', zh: '本命世界盃' },
   { key: 'travel', to: 'topics/travel/' },
   { key: 'shopping', to: 'korea-shopping/', en: 'Shopping', ko: '한국 쇼핑', ja: 'ショッピング', id: 'Belanja', hu: 'Vásárlás', de: 'Shopping', es: 'Compras', zh: '韓國購物' },
   { key: 'kpop', to: 'topics/kpop/', en: 'K-Culture', ko: 'K-컬처', ja: 'Kカルチャー', id: 'K-Culture', hu: 'K-kultúra', de: 'K-Kultur', es: 'K-Cultura', zh: 'K文化' },
@@ -181,7 +183,7 @@ const nav: { key: string; to: string; en?: string; ko?: string; ja?: string; id?
       {nav.map((n) => {
         const to = href(navLang, n.to);
         return (
-          <a href={to} class:list={['topic', { active: path.startsWith(to) }]}><img class="sti" src={`/stickers/v2/${NAV_ICON[n.key]}.webp`} alt="" width="20" height="20" />{((n as any)[lang] ?? (lang === 'en' ? undefined : n.en)) ?? (t.topics as any)[n.key]}</a>
+          <a href={to} class:list={['topic', { active: path.startsWith(to), hot: !!n.emoji }]}>{n.emoji ? <span class="sti" aria-hidden="true">{n.emoji}</span> : <img class="sti" src={`/stickers/v2/${NAV_ICON[n.key]}.webp`} alt="" width="20" height="20" />}{((n as any)[lang] ?? (lang === 'en' ? undefined : n.en)) ?? (t.topics as any)[n.key]}</a>
         );
       })}
     </nav>
@@ -477,6 +479,7 @@ const nav: { key: string; to: string; en?: string; ko?: string; ja?: string; id?
   /* sticker icons (public/stickers/v2) next to headings and menu items */
   .sti { display:inline-block; width:1.35em; height:1.35em; object-fit:contain; vertical-align:-0.3em; margin-right:.35em; }
   .topic .sti { width:1.15em; height:1.15em; margin-right:.25em; vertical-align:-0.22em; }
+  .topic.hot { color:var(--accent); } .topic.hot .sti { display:inline-block; width:auto; height:auto; vertical-align:baseline; }
   .illus { display:block; width:100%; max-width:380px; height:auto; border-radius:16px; margin:16px 0 4px; box-shadow: var(--shadow); }
   .illus.wide { max-width:560px; }
   /* Music cards in posts: <div class="yt" data-id="VIDEO_ID" data-artist=".." data-song=".." data-hue="330"></div> (click-to-play, privacy-friendly)
