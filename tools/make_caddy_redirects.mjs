@@ -1,4 +1,4 @@
-// Writes a Caddy snippet with permanent (301) redirects for merged/retired posts, from src/data/redirects.json.
+// Writes a Caddy snippet with permanent (301) redirects for merged/retired posts, from src/data/redirects.json (+ a few retired pages below).
 // Deploy copies it to the server; deploy/setup.sh imports it into the site block.
 // Usage: node tools/make_caddy_redirects.mjs > deploy/redirects.caddy
 import fs from 'node:fs';
@@ -13,4 +13,7 @@ for (const [from, to] of Object.entries(posts)) {
   out.push(`@${n} path_regexp ${n} ^${LANG}/posts/${from}/?$`);
   out.push(`redir @${n} {re.${n}.1}/posts/${to}/ permanent`);
 }
+// Retired pages (not posts): the fan vote became the K-pop bias world cup. Korean keeps its prefix; other languages go to English.
+out.push('@vote_ko path_regexp ^/ko/vote/?$', 'redir @vote_ko /ko/kpop-bias-game/ permanent');
+out.push('@vote path_regexp ^(/(?:ja|zh|es|id|de|hu|vi))?/vote/?$', 'redir @vote /kpop-bias-game/ permanent');
 process.stdout.write(out.join('\n') + '\n');

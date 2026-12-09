@@ -44,6 +44,10 @@ export default defineConfig({
     ...MOVED,
     '/events': '/topics/kpop/',
     '/ko/events': '/ko/topics/kpop/',
+    // The fan vote (/vote/) became the K-pop bias world cup (12-09). Server 301s: tools/make_caddy_redirects.mjs.
+    '/vote': '/kpop-bias-game/',
+    '/ko/vote': '/ko/kpop-bias-game/',
+    ...Object.fromEntries(EXTRA.map((l) => [`/${l}/vote`, '/kpop-bias-game/'])),
   },
   base: process.env.BASE_PATH ?? '/',
   trailingSlash: 'always',

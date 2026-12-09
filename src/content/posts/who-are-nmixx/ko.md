@@ -59,7 +59,7 @@ sources:
 
 ## 엔써라면 투표하기 🗳️
 
-그룹별 하루 한 표: [엔믹스에 투표하기](/ko/vote/#nmixx)
+👑 나의 최애는 누구? [K팝 최애 월드컵](/ko/kpop-bias-game/?g=mix-girl)에서 둘 중 한 명씩 골라 찾아보세요.
 
 더 보기: [ITZY는 누구?](/ko/posts/who-are-itzy/) · [IVE는 누구?](/ko/posts/who-are-ive/) · [K-pop 팬덤명 모음](/ko/posts/kpop-fandom-names-list/)
 

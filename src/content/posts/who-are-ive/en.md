@@ -60,6 +60,6 @@ sources:
 
 ## Are you a DIVE? Vote for them 🗳️
 
-We run a fan vote for the best girl group. One vote per group per day: [vote for IVE](/vote/#ive).
+👑 Who is your IVE bias? Find out in our [IVE bias world cup](/kpop-bias-game/?g=ive): pick 1 of 2 until one member is left.
 
 More: [Stray Kids explained](/posts/who-are-stray-kids/) · [aespa's Ningning](/posts/who-is-aespa-ningning/) · [ILLIT's Wonhee](/posts/who-is-illit-wonhee/)

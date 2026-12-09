@@ -61,7 +61,7 @@ sources:
 
 ## あなたもKISSY？投票しよう 🗳️
 
-1日1グループ1票: [KISS OF LIFEに投票](/vote/#kiss-of-life)
+👑 あなたの推しは誰？[K-POP推しワールドカップ](/kpop-bias-game/?g=mix-girl)で2人から1人ずつ選んで決めよう。
 
 ほかにも: [STAYCってどんなグループ？](/ja/posts/who-are-stayc/) · [NMIXXってどんなグループ？](/ja/posts/who-are-nmixx/) · [K-POPファンダム名一覧](/ja/posts/kpop-fandom-names-list/)
 

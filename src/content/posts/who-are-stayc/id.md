@@ -64,7 +64,7 @@ Cerah, catchy, sedikit nakal, dan vokalnya tetap mantap saat live: itulah **STAY
 
 ## Kamu seorang SWITH? Beri mereka vote 🗳️
 
-Satu vote per grup per hari: [vote untuk STAYC](/vote/#stayc).
+👑 Siapa bias kamu? Main [K-pop bias world cup](/kpop-bias-game/?g=mix-girl): pilih 1 dari 2 idol sampai tersisa satu.
 
 Baca juga: [NMIXX dijelaskan](/id/posts/who-are-nmixx/) · [IVE dijelaskan](/id/posts/who-are-ive/) · [Daftar nama fandom K-pop](/id/posts/kpop-fandom-names-list/)
 

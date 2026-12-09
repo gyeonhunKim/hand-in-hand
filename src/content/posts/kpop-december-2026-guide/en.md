@@ -64,11 +64,11 @@ The full guide with how to watch: [K-pop year-end award shows 2026](/posts/kpop-
 
 In Seoul, fans celebrate with **birthday cafés** (생일카페): a café decorated with photos, free cup sleeves and photo cards. [What is a birthday café?](/learn/saengil-cafe/) · How to write the message: [Happy birthday in Korean](/posts/how-to-say-happy-birthday-in-korean/)
 
-## Vote for your December favourite
+## Who is your bias this December?
 
-The fan vote now runs as a **monthly season**, with groups and individual stars (idols and actors). Last month's top 3 stay in the hall of fame.
+Our fan vote is now the **K-pop bias world cup**: pick 1 of 2 idols or stars until one is left. Every winner counts in this month's ranking.
 
-👉 [Vote for the star of December](/vote/)
+👑 Who is your bias? Play our [K-pop bias world cup](/kpop-bias-game/): pick 1 of 2 idols until one is left.
 
 ## In Seoul this month?
 

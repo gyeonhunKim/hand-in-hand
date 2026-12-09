@@ -140,7 +140,7 @@ sources:
 
 ## 스테이라면 투표하세요 🗳️
 
-최고의 보이그룹 팬 투표를 하고 있어요. 그룹당 하루 한 표: [스트레이 키즈에 투표](/ko/vote/#stray-kids)
+👑 스트레이 키즈 최애는 누구? [스트레이 키즈 최애 월드컵](/ko/kpop-bias-game/?g=stray-kids)에서 둘 중 한 명씩 골라 찾아보세요.
 
 더 보기: [필릭스](/ko/posts/who-is-stray-kids-felix/) · [현진](/ko/posts/who-is-stray-kids-hyunjin/) · [한](/ko/posts/who-is-stray-kids-han/) · [K-pop 세대 정리](/ko/posts/kpop-generations-explained/)
 

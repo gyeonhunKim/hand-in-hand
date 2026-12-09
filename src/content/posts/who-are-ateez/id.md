@@ -56,6 +56,6 @@ Kostum bajak laut, koreografi megah, dan panggung yang terlihat seperti film: it
 
 ## Kamu seorang ATINY? Vote mereka 🗳️
 
-Satu vote per grup per hari: [vote untuk ATEEZ](/vote/#ateez).
+👑 Siapa bias ATEEZ kamu? Cari tahu di [bias world cup ATEEZ](/kpop-bias-game/?g=ateez): pilih 1 dari 2 sampai tersisa satu member.
 
 Baca juga: [Mengenal TXT](/id/posts/who-are-txt/) · [Mengenal Stray Kids](/id/posts/who-are-stray-kids/) · [Istilah koreografi K-pop](/id/posts/kpop-choreography-words/)

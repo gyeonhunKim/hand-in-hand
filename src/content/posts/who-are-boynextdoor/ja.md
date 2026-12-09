@@ -55,6 +55,6 @@ sources:
 
 ## あなたもONEDOOR？投票しよう 🗳️
 
-1日1グループ1票: [BOYNEXTDOORに投票](/vote/#boynextdoor)
+👑 あなたの推しは誰？[K-POP推しワールドカップ](/kpop-bias-game/?g=mix-boy)で2人から1人ずつ選んで決めよう。
 
 ほかにも: [TWSってどんなグループ？](/ja/posts/who-are-tws/) · [TXTってどんなグループ？](/ja/posts/who-are-txt/) · [K-POPファンダム名一覧](/ja/posts/kpop-fandom-names-list/)

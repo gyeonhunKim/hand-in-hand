@@ -359,7 +359,7 @@ static class Passwords
 
 static class Rules
 {
-    public static readonly HashSet<string> Boards = ["boy-groups", "girl-groups", "male-stars", "female-stars"];
+    public static readonly HashSet<string> Boards = ["boy-groups", "girl-groups", "male-stars", "female-stars", "worldcup"]; // worldcup: winners of /kpop-bias-game/ (item = <group>--<member>)
     public static readonly Regex ItemPattern = new(@"^[a-z0-9-]{1,40}$", RegexOptions.Compiled);
     public static readonly HashSet<string> Kinds = ["heart", "laugh", "useful", "vote-a", "vote-b", "vote-c", "vote-d"]; // vote-a..d: one-click polls in posts (2-4 options)
     static readonly Regex PagePattern = new(@"^/((ko|es|id|vi)/)?(posts|title)/[a-z0-9-]{1,80}/$", RegexOptions.Compiled);

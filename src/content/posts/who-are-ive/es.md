@@ -56,6 +56,6 @@ Energía de "soy yo, yo soy la elegida", conceptos brillantes y canciones que no
 
 ## ¿Eres un DIVE? Vota por ellas 🗳️
 
-Tenemos una votación de fans para elegir al mejor grupo femenino. Un voto por grupo al día: [vota por IVE](/vote/#ive).
+👑 ¿Quién es tu bias de IVE? Descúbrelo en nuestro [mundial de bias de IVE](/kpop-bias-game/?g=ive): elige 1 de 2 hasta que quede un solo miembro.
 
 Más: [Stray Kids explicados](/es/posts/who-are-stray-kids/) · [Ningning de aespa](/es/posts/who-is-aespa-ningning/) · [Wonhee de ILLIT](/es/posts/who-is-illit-wonhee/)

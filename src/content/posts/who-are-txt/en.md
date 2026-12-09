@@ -59,7 +59,7 @@ Dreamy concepts, songs about growing up, and five members who have been together
 
 ## Are you a MOA? Vote for them 🗳️
 
-One vote per group per day: [vote for TXT](/vote/#txt).
+👑 Who is your TOMORROW X TOGETHER bias? Find out in our [TOMORROW X TOGETHER bias world cup](/kpop-bias-game/?g=txt): pick 1 of 2 until one member is left.
 
 More: [Stray Kids explained](/posts/who-are-stray-kids/) · [ATEEZ explained](/posts/who-are-ateez/) · [K-pop generations explained](/posts/kpop-generations-explained/)
 

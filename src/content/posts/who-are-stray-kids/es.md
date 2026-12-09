@@ -60,6 +60,6 @@ Si alguna vez has visto un estadio lleno de lightsticks rojos gritando "STAY!", 
 
 ## ¿Eres STAY? Vota por ellos 🗳️
 
-Tenemos una votación de fans para el mejor grupo masculino. Un voto por grupo al día: [vota por Stray Kids](/vote/#stray-kids).
+👑 ¿Quién es tu bias de Stray Kids? Descúbrelo en nuestro [mundial de bias de Stray Kids](/kpop-bias-game/?g=stray-kids): elige 1 de 2 hasta que quede un solo miembro.
 
 Más: [Quiénes son IVE](/es/posts/who-are-ive/) · [Jungwon de ENHYPEN](/es/posts/who-is-enhypen-jungwon/) · [Las generaciones del K-pop explicadas](/es/posts/kpop-generations-explained/)

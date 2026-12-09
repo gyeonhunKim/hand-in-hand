@@ -57,6 +57,6 @@ sources:
 
 ## あなたもMOA？投票しよう 🗳️
 
-1日1グループ1票: [TXTに投票](/vote/#txt)
+👑 TOMORROW X TOGETHERの推しは誰？[TOMORROW X TOGETHER推しワールドカップ](/kpop-bias-game/?g=txt)で2人から1人ずつ選んで決めよう。
 
 ほかにも: [Stray Kidsってどんなグループ？](/ja/posts/who-are-stray-kids/) · [ATEEZってどんなグループ？](/ja/posts/who-are-ateez/) · [K-POPの世代をわかりやすく](/ja/posts/kpop-generations-explained/)

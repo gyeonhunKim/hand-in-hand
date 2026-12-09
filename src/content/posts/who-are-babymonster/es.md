@@ -60,6 +60,6 @@ El primer grupo femenino nuevo de YG desde BLACKPINK, siete integrantes de tres 
 
 ## ¿Eres MONSTIEZ? Vota por ellas 🗳️
 
-Un voto por grupo al día: [vota por BABYMONSTER](/vote/#babymonster).
+👑 ¿Quién es tu bias? Juega a nuestro [mundial de bias del K-pop](/kpop-bias-game/?g=mix-girl): elige 1 de 2 idols hasta que quede uno.
 
 Más: [NMIXX explicadas](/es/posts/who-are-nmixx/) · [Lista de nombres de fandoms de K-pop](/es/posts/kpop-fandom-names-list/)

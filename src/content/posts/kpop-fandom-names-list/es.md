@@ -68,4 +68,4 @@ Los nombres de fandom los anuncia la agencia de cada grupo. A veces los grupos a
 
 ## Reúne a tu fandom 🗳️
 
-Todos estos grupos están en nuestra votación diaria de fans: [vota por tu grupo](/vote/). ¿Vas a verlos en concierto? [Cómo comprar entradas de conciertos en Corea](/es/posts/how-to-buy-kpop-concert-tickets-korea/).
+👑 ¿Quién es tu bias? Descúbrelo en nuestro [mundial de bias del K-pop](/kpop-bias-game/). ¿Vas a verlos en concierto? [Cómo comprar entradas de conciertos en Corea](/es/posts/how-to-buy-kpop-concert-tickets-korea/).

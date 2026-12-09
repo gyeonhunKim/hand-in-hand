@@ -55,6 +55,6 @@ Six friends who feel like, well, the boys next door: songs about everyday life, 
 
 ## Are you a ONEDOOR? Vote for them 🗳️
 
-One vote per group per day: [vote for BOYNEXTDOOR](/vote/#boynextdoor).
+👑 Who is your bias? Play our [K-pop bias world cup](/kpop-bias-game/?g=mix-boy): pick 1 of 2 idols until one is left.
 
 More: [TWS explained](/posts/who-are-tws/) · [TXT explained](/posts/who-are-txt/) · [K-pop fandom names list](/posts/kpop-fandom-names-list/)

@@ -56,6 +56,6 @@ Piratenkostüme, riesige Choreografien und Bühnen, die aussehen wie ein Film: D
 
 ## Bist du ein ATINY? Stimm für sie ab 🗳️
 
-Eine Stimme pro Gruppe und Tag: [für ATEEZ abstimmen](/vote/#ateez).
+👑 Wer ist dein ATEEZ-Bias? Finde es in unserer [ATEEZ-Bias-WM](/kpop-bias-game/?g=ateez) heraus: Wähle immer 1 von 2, bis ein Mitglied übrig bleibt.
 
 Mehr: [TXT erklärt](/de/posts/who-are-txt/) · [Stray Kids erklärt](/de/posts/who-are-stray-kids/) · [K-Pop-Choreografie-Wörter](/de/posts/kpop-choreography-words/)

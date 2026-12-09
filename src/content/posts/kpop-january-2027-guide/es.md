@@ -72,7 +72,7 @@ Prueba el [quiz de coreano de 10 preguntas](/quiz/#challenge): jerga, frases de 
 
 ## Vota por tu favorito de enero
 
-La votación de fans funciona como una **temporada mensual**, con grupos y estrellas individuales. 👉 [Vota por la estrella de enero](/vote/)
+👑 ¿Quién es tu bias? Juega a nuestro [mundial de bias del K-pop](/kpop-bias-game/): elige 1 de 2 idols hasta que quede uno.
 
 ## ¿En Seúl este mes?
 

@@ -73,7 +73,7 @@ Aztán merülj el a dalok mögötti koreai nyelvben: 👉 [Tanulj koreaiul a BTS
 A HYBE Yongsanban, az gyakornokéveik étterme, a híres buszmegálló a tengernél… 👉 [BTS-helyszínek Koreában: ARMY útikalauz](/hu/posts/bts-places-in-korea-army-guide/)
 
 ## ARMY vagy? Szavazz 🗳️
-Csapatonként naponta egy szavazat: [szavazz a BTS-re](/vote/#bts).
+👑 Ki a kedvenced a BTS tagjai közül? Derítsd ki a [BTS bias-világbajnokságon](/kpop-bias-game/?g=bts): kettőből válassz egyet, amíg egy tag marad.
 
 <div class="kcorner">
 

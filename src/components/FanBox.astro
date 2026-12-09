@@ -1,50 +1,44 @@
 ---
 import { mk } from '../i18n/tr';
-// End-of-post box for K-pop posts: one-tap fan vote right here (no sign-in, no page change) and one trip step (see them in Seoul).
-// The vote buttons talk to /api/votes (same monthly ranking as /vote/) and show the current rank at once, so the box never needs a login wall.
+// End-of-post box for K-pop posts: play this group's (or star's) bias world cup (/kpop-bias-game/, which replaced the /vote/ fan vote)
+// and one trip step (see them in Seoul). Static links only: the game itself counts winners for the monthly ranking.
 import groups from '../data/idol-groups.json';
 import stars from '../data/stars.json';
+import members from '../data/artist-members.json';
 import { href, type Lang } from '../i18n/ui';
 interface Props { lang: Lang; slug: string; live: Set<string> }
 const { lang, slug, live } = Astro.props; const tx = mk(lang);
 const G = (groups as any); const S = (stars as any);
-const allGroups = [...G['boy-groups'].map((g: any) => ({ ...g, board: 'boy-groups' })), ...G['girl-groups'].map((g: any) => ({ ...g, board: 'girl-groups' }))];
-const allStars = [...S['male-stars'].map((g: any) => ({ ...g, board: 'male-stars' })), ...S['female-stars'].map((g: any) => ({ ...g, board: 'female-stars' }))];
+const allGroups = [...G['boy-groups'].map((g: any) => ({ ...g, mix: 'mix-boy' })), ...G['girl-groups'].map((g: any) => ({ ...g, mix: 'mix-girl' }))];
+const allStars = [...S['male-stars'].map((g: any) => ({ ...g, set: 'male-stars' })), ...S['female-stars'].map((g: any) => ({ ...g, set: 'female-stars' }))];
+const inGame = (id: string) => ((members as any).groups[id]?.length ?? 0) >= 4;
 // Member posts are named who-is-<group>-<member>; a few member ids differ from the slug.
 const alias: Record<string, string> = { 'who-is-ive-wonyoung': 'jang-won-young', 'who-is-ive-an-yujin': 'an-yu-jin', 'who-is-blackpink-rose': 'rose', 'who-is-bts-jungkook': 'jungkook' };
 const star = slug.startsWith('who-is-')
   ? allStars.find((s: any) => s.id === alias[slug] || s.post === slug || slug.endsWith('-' + s.id))
   : undefined;
 const group = allGroups.find((g: any) => g.post === slug || slug === `who-are-${g.id}` || slug.startsWith(`who-is-${g.id}-`));
-const picks = [star && { ...star, anchor: `star-${star.id}` }, group && { ...group, anchor: group.id }].filter(Boolean) as any[];
+// Buttons: the group's own world cup (or its girl/boy mix when the line-up is not in the game yet), and the star set for a star's profile.
 const nameOf = (x: any) => (lang === 'ko' ? x.ko : x.name);
+const picks = [
+  group && { q: `g=${inGame(group.id) ? group.id : group.mix}`, label: inGame(group.id) ? tx('{n} bias world cup', '{n} 최애 월드컵').replace('{n}', nameOf(group)) : tx('{n} in the K-pop world cup', 'K팝 최애 월드컵에서 {n} 찾기').replace('{n}', nameOf(group)) },
+  star && { q: `g=${star.set}`, label: (star.set === 'male-stars' ? tx('Male stars world cup', '남자 스타 월드컵') : tx('Female stars world cup', '여자 스타 월드컵')) },
+].filter(Boolean) as { q: string; label: string }[];
 const trip = [
   ['kpop-fan-trip-seoul-3-days', tx('K-pop fan trip to Seoul: 3 days', 'K-pop 팬 서울 여행 3일 코스')],
   ['seoul-kpop-concert-venues-where-to-stay', tx('Concert venues & where to stay', '서울 공연장 & 근처 숙소')],
   ['seoul-kpop-places-guide', tx('K-pop places in Seoul', '서울 K-pop 명소')],
 ].filter(([s]) => live.has(s));
-const T = {
-  rank: tx('#{r} this month', '이번 달 {r}위'),
-  voted: tx('✓ Voted for {n} today', '✓ 오늘 {n} 투표 완료'),
-  thanks: tx('✓ Thanks! {n} is #{r} this month. Come back tomorrow to vote again.', '✓ 고마워요! {n}은(는) 이번 달 {r}위예요. 내일 또 투표할 수 있어요.'),
-  fail: tx('Could not vote. Please try again.', '투표하지 못했어요. 다시 시도해 주세요.'),
-};
 ---
 <aside class="fanbox">
-  <div class="vote" data-fanvote data-t={JSON.stringify(T)}>
-    <p class="vh"><strong>{tx('🗳️ Fan vote of the month', '🗳️ 이달의 팬 투표')}</strong> <small>{tx('One tap, no sign-up. One vote per day.', '로그인 없이 한 번 탭, 하루 한 표.')}</small></p>
-    {picks.length > 0 ? (
-      <div class="vbtns">
-        {picks.map((p) => (
-          <button type="button" class="vb" data-board={p.board} data-item={p.id} data-name={nameOf(p)}>
-            <span class="vl">{tx('Vote for {n}', '{n}에 투표').replace('{n}', nameOf(p))}</span>
-            <small class="vr" data-rank></small>
-          </button>
-        ))}
-      </div>
-    ) : null}
-    <p class="vmsg" data-msg role="status"></p>
-    <a class="vall" href={href(lang, picks[0] ? `vote/#${picks[0].anchor}` : 'vote/')}>{tx('See the full ranking →', '전체 순위 보기 →')}</a>
+  <div class="vote">
+    <p class="vh"><strong>{tx('👑 Who is your bias?', '👑 나의 최애는?')}</strong> <small>{tx('Pick 1 of 2 until one is left. Winners make the monthly ranking.', '둘 중 하나씩 골라 끝까지! 우승자는 이번 달 순위에 들어가요.')}</small></p>
+    <div class="vbtns">
+      {(picks.length ? picks : [{ q: '', label: tx('Play the K-pop bias world cup', 'K팝 최애 월드컵 하기') }]).map((p) => (
+        <a class="vb" href={href(lang, `kpop-bias-game/${p.q ? '?' + p.q : ''}`)}><span class="vl">{p.label} →</span></a>
+      ))}
+    </div>
+    <a class="vall" href={href(lang, 'kpop-bias-game/#ranking')}>{tx('This month’s most-picked winners →', '이번 달 최다 우승 멤버 →')}</a>
   </div>
   {trip.length > 0 && (
     <div class="trip">
@@ -53,39 +47,12 @@ const T = {
     </div>
   )}
 </aside>
-<script>
-  document.querySelectorAll<HTMLElement>('[data-fanvote]').forEach((box) => {
-    const T = JSON.parse(box.dataset.t!); const msg = box.querySelector<HTMLElement>('[data-msg]')!;
-    let tok: string | null = null; try { tok = localStorage.getItem('kchingu-me-token'); } catch {}
-    const H: Record<string, string> = tok ? { Authorization: 'Bearer ' + tok } : {};
-    const btns = [...box.querySelectorAll<HTMLButtonElement>('.vb')];
-    const rankOf = (d: any, item: string) => 1 + Object.values(d.counts as Record<string, number>).filter((n) => n > (d.counts[item] || 0)).length;
-    const show = (b: HTMLButtonElement, d: any) => {
-      const item = b.dataset.item!; const r = rankOf(d, item);
-      b.querySelector<HTMLElement>('[data-rank]')!.textContent = (d.counts[item] ? T.rank.replace('{r}', r) : '');
-      if (d.today.includes(item)) { b.disabled = true; b.querySelector('.vl')!.textContent = T.voted.replace('{n}', b.dataset.name!); }
-      return r;
-    };
-    const boards = [...new Set(btns.map((b) => b.dataset.board!))];
-    boards.forEach((board) => fetch(`/api/votes?board=${board}`, { headers: H }).then((r) => r.ok ? r.json() : null)
-      .then((d) => d && btns.filter((b) => b.dataset.board === board).forEach((b) => show(b, d))).catch(() => {}));
-    btns.forEach((b) => b.addEventListener('click', async () => {
-      if (b.disabled) return; b.disabled = true; msg.textContent = '';
-      try {
-        const r = await fetch('/api/votes', { method: 'POST', headers: { 'content-type': 'application/json', ...H }, body: JSON.stringify({ board: b.dataset.board, item: b.dataset.item }) });
-        if (!r.ok) throw 0;
-        const rank = show(b, await r.json()); b.classList.add('pop');
-        msg.textContent = T.thanks.replace('{n}', b.dataset.name!).replace('{r}', String(rank));
-      } catch { b.disabled = false; msg.textContent = T.fail; }
-    }));
-  });
-</script>
 <style>
   .fanbox { margin:24px 0; display:grid; gap:10px; }
   .vote { padding:14px 16px; border-radius:18px; color:#fff; background:linear-gradient(135deg,#7c3aed,#ec4899); box-shadow: var(--shadow); }
   .vh { margin:0 0 10px; } .vh strong { font-size:1.05rem; margin-right:6px; } .vh small { opacity:.9; }
   .vbtns { display:flex; flex-wrap:wrap; gap:8px; }
-  .vb { flex:1 1 160px; display:flex; flex-direction:column; align-items:center; gap:2px; border:0; border-radius:14px; padding:12px 14px; background:#fff; color:#7c3aed; font:inherit; font-weight:900; font-size:1rem; cursor:pointer; transition:transform .12s; }
+  .vb { flex:1 1 160px; text-decoration:none; display:flex; flex-direction:column; align-items:center; gap:2px; border:0; border-radius:14px; padding:12px 14px; background:#fff; color:#7c3aed; font:inherit; font-weight:900; font-size:1rem; cursor:pointer; transition:transform .12s; }
   .vb:not(:disabled):hover { transform:translateY(-1px); } .vb:not(:disabled):active { transform:scale(.97); }
   .vb:disabled { background:rgba(255,255,255,.82); color:#5b21b6; cursor:default; }
   .vb.pop { animation: vbpop .45s ease; } @keyframes vbpop { 50% { transform:scale(1.06); } }

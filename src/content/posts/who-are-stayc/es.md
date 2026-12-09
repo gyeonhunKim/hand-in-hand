@@ -64,7 +64,7 @@ Brillantes, pegadizas, un poquito descaradas y con voces que se sostienen en dir
 
 ## ¿Eres SWITH? Vota por ellas 🗳️
 
-Un voto por grupo al día: [vota por STAYC](/vote/#stayc).
+👑 ¿Quién es tu bias? Juega a nuestro [mundial de bias del K-pop](/kpop-bias-game/?g=mix-girl): elige 1 de 2 idols hasta que quede uno.
 
 Más: [NMIXX explicadas](/es/posts/who-are-nmixx/) · [IVE explicadas](/es/posts/who-are-ive/) · [Lista de nombres de fandoms de K-pop](/es/posts/kpop-fandom-names-list/)
 

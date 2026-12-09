@@ -58,6 +58,6 @@ sources:
 
 ## 다이브라면 투표하세요 🗳️
 
-최고의 걸그룹 팬 투표를 하고 있어요. 그룹마다 하루 한 표: [아이브에 투표하기](/ko/vote/#ive).
+👑 아이브 최애는 누구? [아이브 최애 월드컵](/ko/kpop-bias-game/?g=ive)에서 둘 중 한 명씩 골라 찾아보세요.
 
 더 보기: [스트레이 키즈 총정리](/ko/posts/who-are-stray-kids/) · [에스파 닝닝](/ko/posts/who-is-aespa-ningning/) · [아일릿 원희](/ko/posts/who-is-illit-wonhee/)
