@@ -25,7 +25,7 @@ Korea travel site for foreigners, EN + KO. Core: **K-drama filming locations**, 
 - Markdown: GFM turns `~a~` into strikethrough, so write ranges as `9\~21시` / `월\~금` (escaped tilde) in post bodies.
 - Facts: verify locations/addresses by search; say "check before you go" for hours/prices. No invented personal experiences; fictional guides must be labelled.
 - No owner name on the site. Never put tokens/secrets in chat or code.
-- Affiliate links via Travelpayouts Drive (auto-converts joined programs); mark with "광고 · 제휴 링크" and rel="sponsored". Agoda/Booking not approved yet (traffic too low).
+- Affiliate links via Travelpayouts Drive (auto-converts joined programs; script removed 12-09 after Chrome Abusive Experience "unexpected click areas" fail, re-add only with Targeted offers + Smart previews OFF, never any click-anywhere/new-tab feature); mark with "광고 · 제휴 링크" and rel="sponsored". Agoda/Booking not approved yet (traffic too low).
 - Translations (ja, id, hu, de, es): new posts are written EN+KO only. Twice a month (owner, 12-07: 1st and 3rd week), translate a batch by hand in a session (no translate.yml / API cost): 10–20 posts per language, chosen from the owner's Search Console numbers (ja: K-pop, trips from Japan; id: K-pop, halal; hu/de/es: trips from Europe, Korean basics). Skip time-sensitive posts (military lists, prices, monthly concert guides). Untranslated pages fall back to English, so nothing breaks in between.
 - Before commit: `npm run build` + internal link check (no links to unpublished posts). Commit to `main`, `git pull --rebase && git push`.
 
