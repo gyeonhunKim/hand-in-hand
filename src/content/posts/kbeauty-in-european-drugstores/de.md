@@ -1,6 +1,6 @@
 ---
 title: "K-Beauty in europäischen Läden: Was du bei dm, Rossmann, Douglas, Boots & Sephora kaufen kannst (2026)"
-description: "Wo du koreanische Hautpflege in Europa findest, ohne aus Korea zu bestellen: dm und Rossmann (COSRX, Anua, eigene Linien im koreanischen Stil), Douglas, Boots und Superdrug, die Olive-Young-Bereiche bei Sephora, Fachshops, Tipps für Budapest und was du besser in Korea kaufst. Keine Werbung."
+description: "Wo du koreanische Hautpflege in Europa findest, ohne aus Korea zu bestellen: dm und Rossmann (COSRX, Anua, eigene Linien im koreanischen Stil), Douglas, Boots und Superdrug, die Olive-Young-Bereiche bei Sephora, Fachshops, Tipps für Budapest und was du besser in Korea kaufst. Nicht gesponsert."
 category: beauty
 series: europe
 sticker: beauty/shopping-bag
@@ -20,7 +20,7 @@ sources:
   - { title: "Trade Magazin (HU): Rossmann's K-beauty event at the Korean Cultural Centre, Budapest", url: "https://trademagazin.hu/en/a-koreai-szepsegfilozofia-nyomaban-a-rossmann" }
   - { title: "Daily News Hungary: K-beauty pop-up culture in Budapest", url: "https://dailynewshungary.com/k-beauty-pop-up-culture-budapest" }
 ---
-> **Keine Werbung.** Wir verdienen nichts an diesen Läden. Das Sortiment ändert sich ständig und ist in jedem Land anders, also schau bei deinem Laden vor Ort oder auf der Website nach.
+> **Nicht gesponsert.** Wir verdienen nichts an diesen Läden. Der einzige Affiliate-Link ist die Olive-Young-Global-Box am Ende (als Werbung markiert). Das Sortiment ändert sich ständig und ist in jedem Land anders, also schau bei deinem Laden vor Ort oder auf der Website nach.
 
 Gute Nachricht für alle in Europa: Du musst nicht mehr jedes koreanische Gesichtswasser aus Seoul bestellen. 2025–2026 haben **dm, Rossmann, Douglas, Boots und Sephora** alle mehr Platz für koreanische Hautpflege gemacht. Hier steht, wo du suchen solltest, von einem Koreaner, der in Budapest lebt, und was ich trotzdem in Korea kaufen würde. 💄
 

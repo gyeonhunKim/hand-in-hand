@@ -6,12 +6,12 @@ import { href } from '../i18n/ui';
 import aff from '../data/affiliates.json';
 import type { Lang } from '../i18n/ui';
 import { postLangs } from '../lib/posts';
-interface Props { lang: Lang }
-const { lang } = Astro.props; const tx = mk(lang);
+interface Props { lang: Lang; slug?: string }
+const { lang, slug } = Astro.props; const tx = mk(lang);
 const oy = (aff as any).oliveyoung as { link: string };
 // EU customs explainer: link it only once it's published (scheduled posts aren't built).
 const GUIDE = 'buy-kbeauty-in-europe-customs-2026';
-const guideLive = (await postLangs(GUIDE)).length > 0;
+const guideLive = slug !== GUIDE && (await postLangs(GUIDE)).length > 0; // no self-link on the guide itself
 ---
 {oy?.link && (
   <aside class="oy" data-box="oliveyoung">

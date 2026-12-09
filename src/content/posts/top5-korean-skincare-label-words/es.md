@@ -46,4 +46,4 @@ Dos más que verás: **진정** (*jinjeong*) = calmante, para pieles irritadas o
 
 </div>
 
-*No es publicidad: ninguna marca nos paga. Solo son las palabras.*
+*Sin patrocinio: ninguna marca nos paga. Solo son las palabras. El único enlace de afiliado es el recuadro de Olive Young Global al final (marcado como Anuncio).*
