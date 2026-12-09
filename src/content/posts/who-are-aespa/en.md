@@ -105,3 +105,5 @@ The European leg of ***SYNK : COMPLæXITY*** opens at Manchester's **AO Arena on
 👉 More: [K-pop fandom names](/posts/kpop-fandom-names-list/) · [K-pop generations explained](/posts/kpop-generations-explained/)
 
 *Facts from official announcements and major outlets (see sources). Tour dates: check aespa's official channels.*
+
+🎫 **See aespa live:** dates, venues and where to stay in our concert guides: [Europe 2027](/posts/kpop-concerts-europe-2027/)

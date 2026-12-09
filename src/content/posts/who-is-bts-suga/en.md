@@ -75,3 +75,5 @@ In June 2025 SUGA gave **5 billion won** (about €3 million) to Severance Hospi
 **When did SUGA finish military service?** June 2025.
 
 More BTS: [Who are BTS](/posts/who-are-bts/) · [RM](/posts/who-is-bts-rm/) · [Jin](/posts/who-is-bts-jin/) · [j-hope](/posts/who-is-bts-jhope/) · [Jimin](/posts/who-is-bts-jimin/) · [V](/posts/who-is-bts-v/) · [Jung Kook](/posts/who-is-bts-jungkook/)
+
+🎫 **See BTS live:** dates, venues and where to stay in our concert guides: [Indonesia 2027](/posts/kpop-concerts-indonesia-2027/) · [Philippines 2027](/posts/kpop-concerts-philippines-2027/) · [Southeast Asia 2027](/posts/kpop-concerts-southeast-asia-2027/)

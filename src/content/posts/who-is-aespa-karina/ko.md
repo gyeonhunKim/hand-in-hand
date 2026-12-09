@@ -60,3 +60,4 @@ Black Mamba, Next Level, Spicy, Supernova, Whiplash, 그리고 정규 2집 Lemon
 
 👉 K-팝 용어: [장카설 뜻](/ko/posts/what-does-jang-ka-seol-mean/)
 
+🎫 **에스파 공연 보러 가기:** 날짜·공연장·숙소 정리: [유럽 2027](/ko/posts/kpop-concerts-europe-2027/)

@@ -69,3 +69,5 @@ sources:
 함께 보기: [방탄소년단 소개](/ko/posts/who-are-bts/) · [2026 스포티파이 K팝 TOP 20](/ko/posts/spotify-wrapped-2026-kpop-artists/)
 
 맏형 이야기: [방탄소년단 진은 누구?](/ko/posts/who-is-bts-jin/)
+
+🎫 **방탄소년단 공연 보러 가기:** 날짜·공연장·숙소 정리: [인도네시아 2027](/ko/posts/kpop-concerts-indonesia-2027/) · [필리핀 2027](/ko/posts/kpop-concerts-philippines-2027/) · [동남아 2027](/ko/posts/kpop-concerts-southeast-asia-2027/)

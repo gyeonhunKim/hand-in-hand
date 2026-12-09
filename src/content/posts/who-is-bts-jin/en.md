@@ -94,3 +94,5 @@ Korean men have to do military service, and Jin, the oldest, went first in **Dec
 To wish him happy birthday in Korean: **진, 생일 축하해요!** (*Jin, saengil chukahaeyo!*). Fans often hold birthday cafés around his birthday; we only list ones with confirmed locations: [K-pop birthday café guide](/posts/kpop-birthday-cafe-guide/).
 
 More BTS: [Who are BTS](/posts/who-are-bts/) · [RM](/posts/who-is-bts-rm/) · [Jimin](/posts/who-is-bts-jimin/) · [V](/posts/who-is-bts-v/) · [Jung Kook](/posts/who-is-bts-jungkook/) · [BTS MV filming locations](/posts/bts-mv-filming-locations-korea/)
+
+🎫 **See BTS live:** dates, venues and where to stay in our concert guides: [Indonesia 2027](/posts/kpop-concerts-indonesia-2027/) · [Philippines 2027](/posts/kpop-concerts-philippines-2027/) · [Southeast Asia 2027](/posts/kpop-concerts-southeast-asia-2027/)

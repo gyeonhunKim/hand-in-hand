@@ -96,3 +96,5 @@ WILDWORLD TOUR 아시아 일정에 **캣츠아이의 첫 한국 콘서트**가 �
 **서울 콘서트는 언제?** 2027년 2월 4일 KSPO DOME, 첫 한국 공연이에요.
 
 더 보기: [아일릿은 누구?](/ko/posts/who-are-illit/) · [르세라핌은 누구?](/ko/posts/who-are-le-sserafim/) · [있지는 누구?](/ko/posts/who-are-itzy/)
+
+🎫 **캣츠아이 공연 보러 가기:** 날짜·공연장·숙소 정리: [인도 2027](/ko/posts/kpop-concerts-india-2027/) · [필리핀 2027](/ko/posts/kpop-concerts-philippines-2027/)

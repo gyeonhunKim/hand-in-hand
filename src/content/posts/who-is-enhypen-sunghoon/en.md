@@ -94,3 +94,5 @@ Around his birthday, fans in Seoul run **생일 카페** (*saengil kape*, birthd
 **Who else is in ENHYPEN?** Jungwon ([profile](/posts/who-is-enhypen-jungwon/)), Jay, Jake, Sunghoon, Sunoo and Ni-ki ([profile](/posts/who-is-enhypen-ni-ki/)), whose birthday is tomorrow, 9 December.
 
 Going to a show? Learn the chants first: [K-pop concert etiquette & fanchants](/posts/kpop-concert-etiquette-fanchant/).
+
+🎫 **See ENHYPEN live:** dates, venues and where to stay in our concert guides: [Indonesia 2027](/posts/kpop-concerts-indonesia-2027/) · [India 2027](/posts/kpop-concerts-india-2027/) · [Europe 2027](/posts/kpop-concerts-europe-2027/) · [Southeast Asia 2027](/posts/kpop-concerts-southeast-asia-2027/)

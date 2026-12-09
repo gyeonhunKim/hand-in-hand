@@ -83,3 +83,5 @@ sources:
 3. 콘서트 전 응원법 익히기: [K-pop 콘서트 매너와 응원법](/ko/posts/kpop-concert-etiquette-fanchant/)
 
 더 보기: [한국 생일 문화](/ko/posts/korean-birthday-culture/) · [K-pop 세대 정리](/ko/posts/kpop-generations-explained/)
+
+🎫 **엔하이픈 공연 보러 가기:** 날짜·공연장·숙소 정리: [인도네시아 2027](/ko/posts/kpop-concerts-indonesia-2027/) · [인도 2027](/ko/posts/kpop-concerts-india-2027/) · [유럽 2027](/ko/posts/kpop-concerts-europe-2027/) · [동남아 2027](/ko/posts/kpop-concerts-southeast-asia-2027/)

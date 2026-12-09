@@ -106,3 +106,5 @@ Yes, from 12 December 2023 to 11 June 2025.
 More BTS: [Who are BTS](/posts/who-are-bts/) · [RM](/posts/who-is-bts-rm/) · [Jin](/posts/who-is-bts-jin/) · [V](/posts/who-is-bts-v/) · [Jung Kook](/posts/who-is-bts-jungkook/) · [BTS places in Korea](/posts/bts-places-in-korea-army-guide/)
 
 *Facts from official announcements and major outlets (see sources).*
+
+🎫 **See BTS live:** dates, venues and where to stay in our concert guides: [Indonesia 2027](/posts/kpop-concerts-indonesia-2027/) · [Philippines 2027](/posts/kpop-concerts-philippines-2027/) · [Southeast Asia 2027](/posts/kpop-concerts-southeast-asia-2027/)

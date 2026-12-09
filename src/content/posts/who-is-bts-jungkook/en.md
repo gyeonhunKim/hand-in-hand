@@ -97,3 +97,5 @@ More BTS: [Who are BTS](/posts/who-are-bts/)
 *Facts from official announcements and major outlets (see sources).*
 
 The oldest member: [Who is BTS's Jin?](/posts/who-is-bts-jin/)
+
+🎫 **See BTS live:** dates, venues and where to stay in our concert guides: [Indonesia 2027](/posts/kpop-concerts-indonesia-2027/) · [Philippines 2027](/posts/kpop-concerts-philippines-2027/) · [Southeast Asia 2027](/posts/kpop-concerts-southeast-asia-2027/)

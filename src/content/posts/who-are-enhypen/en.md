@@ -67,3 +67,5 @@ In March 2026, Heeseung announced that he was leaving the group to work solo, as
 👉 More: [K-pop fandom names](/posts/kpop-fandom-names-list/) · [K-pop generations explained](/posts/kpop-generations-explained/)
 
 *Facts from official announcements and major outlets (see sources).*
+
+🎫 **See ENHYPEN live:** dates, venues and where to stay in our concert guides: [Indonesia 2027](/posts/kpop-concerts-indonesia-2027/) · [India 2027](/posts/kpop-concerts-india-2027/) · [Europe 2027](/posts/kpop-concerts-europe-2027/) · [Southeast Asia 2027](/posts/kpop-concerts-southeast-asia-2027/)

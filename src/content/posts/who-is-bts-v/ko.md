@@ -103,3 +103,5 @@ sources:
 *공식 발표와 주요 언론 기준 (출처 참고). 활동만 소개하고 루머나 사생활은 다루지 않아요.*
 
 맏형 이야기: [방탄소년단 진은 누구?](/ko/posts/who-is-bts-jin/)
+
+🎫 **방탄소년단 공연 보러 가기:** 날짜·공연장·숙소 정리: [인도네시아 2027](/ko/posts/kpop-concerts-indonesia-2027/) · [필리핀 2027](/ko/posts/kpop-concerts-philippines-2027/) · [동남아 2027](/ko/posts/kpop-concerts-southeast-asia-2027/)
