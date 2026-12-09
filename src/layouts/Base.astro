@@ -2,6 +2,7 @@
 import { mk } from '../i18n/tr';
 import 'pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css';
 import ChatBuddy from '../components/ChatBuddy.astro';
+import MobileNav from '../components/MobileNav.astro';
 import updates from '../data/updates.json';
 import { SITE_NAME, ADSENSE_CLIENT, PINTEREST_VERIFY, BING_VERIFY, GOOGLE_VERIFY, NAVER_VERIFY, ui, href, LANGS, EXTRA_LANGS, existsInExtra, hreflangOf, type Lang } from '../i18n/ui';
 interface Props { lang: Lang; title?: string; description?: string; altPath?: string | null; jsonLd?: object; image?: string; noindex?: boolean; htmlLang?: string; langs?: Lang[]; canonicalPath?: string; article?: { published: Date; section?: string } }
@@ -192,6 +193,7 @@ const nav: { key: string; to: string; emoji?: string; en?: string; ko?: string; 
   {festive && <script is:inline>(function(){var s=document.querySelector('.snow');if(!s)return;try{if(sessionStorage.getItem('kc-snow')){s.remove();return}sessionStorage.setItem('kc-snow','1')}catch(e){}setTimeout(function(){s.remove()},12000)})();</script>}
   <main class="wrap"><slot /></main>
   {(lang === 'en' || lang === 'ko') && !/\/admin\//.test(Astro.url.pathname) && <ChatBuddy lang={lang} />}
+  {!/\/admin\//.test(Astro.url.pathname) && <MobileNav lang={navLang} path={path} />}
   <script is:inline define:vars={{ indexUrl: `${import.meta.env.BASE_URL}search/${lang === 'ko' ? 'ko' : 'en'}.json`, noHits: lang !== 'ko' ? 'Nothing found. Try another word!' : '검색 결과가 없어요. 다른 단어로 찾아보세요!' }}>
     (() => {
       const box = document.getElementById('search'); if (!box) return;
@@ -475,6 +477,8 @@ const nav: { key: string; to: string; emoji?: string; en?: string; ko?: string; 
   .lang { border:1px solid var(--line); background:#fff; padding:4px 12px; border-radius:999px; color:var(--text); text-decoration:none; font-size:.85rem; font-weight:600; }
   .topics { display:flex; gap:0; overflow-x:auto; padding-bottom:4px; scrollbar-width:none; }
   .topics::-webkit-scrollbar { display:none; }
+  /* Phones: the bottom tab bar (MobileNav.astro) replaces this row, so the sticky header is one short row. */
+  @media (max-width: 760px) { .topics { display:none; } }
   .topic { white-space:nowrap; padding:6px 2px; margin-right:14px; color:var(--muted); text-decoration:none; font-weight:700; font-size:.92rem; border-bottom:2px solid transparent; }
   /* sticker icons (public/stickers/v2) next to headings and menu items */
   .sti { display:inline-block; width:1.35em; height:1.35em; object-fit:contain; vertical-align:-0.3em; margin-right:.35em; }
