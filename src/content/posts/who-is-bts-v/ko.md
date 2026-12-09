@@ -65,6 +65,8 @@ sources:
 
 <figure class="photo"><img src="/photos/cc-v-2019-bbmas.webp" alt="뷔" loading="lazy" /><figcaption>뷔, 2019. 사진: Dispatch / <a href="https://commons.wikimedia.org/wiki/File:V_on_the_Billboard_Music_Awards_red_carpet,_1_May_2019_02.jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0" rel="nofollow">CC BY 3.0</a></figcaption></figure>
 
+<div class="poll" data-q="요즘 가장 많이 듣는 뷔 노래는?" data-a="Winter Bear" data-b="Christmas Tree" data-c="Slow Dancing" data-d="Winter Ahead"></div>
+
 ## 화면 속 뷔
 
 - **「화랑」** (KBS, 2016): 첫 드라마, 신라 청춘 사극

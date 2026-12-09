@@ -52,6 +52,8 @@ After Tokyo Dome he told Japanese press the crowd's energy was "amazing", that h
 
 **Next dome dates:** Nagoya (26–27 December), Fukuoka (6–7 February 2027), Osaka (19–20 February 2027). Check the official ENHYPEN channels for tickets.
 
+<div class="poll" data-q="How did you first find Ni-ki?" data-a="His dance clips" data-b="I-LAND" data-c="ENHYPEN&#x27;s songs" data-d="A friend showed me"></div>
+
 ## Ni-ki in 2026
 
 - **THE SIN series:** ENHYPEN released *THE SIN* chapters in January and August, then closed the story with the spinoff single **THE SIN : PARALLEL WORLD** (digital 20 November, CD 23 November 2026; Korea Times). Ni-ki's solo **"DAY & NIGHT" concept film** came out on 9 November (Sports Kyunghyang).

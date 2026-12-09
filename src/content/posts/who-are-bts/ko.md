@@ -71,6 +71,8 @@ K-pop의 정문이 있다면 그건 **방탄소년단**이에요. 해외 친구�
 
 <div class="yt" data-img="/photos/cc-grp-bts.webp" data-id="xEeFrLSkMm8" data-artist="BTS" data-song="Spring Day · Official MV" data-hue="200"></div>
 
+<div class="poll" data-q="입덕 친구에게 처음 보여 줄 BTS 노래는?" data-a="Dynamite" data-b="Boy With Luv" data-c="Spring Day" data-d="SWIM"></div>
+
 ## 아미라면 한국 성지순례도
 하이브 사옥, 연습생 시절 식당, 바닷가 버스정류장… 👉 [BTS 성지순례 가이드](/ko/posts/bts-places-in-korea-army-guide/)
 

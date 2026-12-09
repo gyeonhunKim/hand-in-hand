@@ -64,6 +64,8 @@ Jin gave himself the nickname, with a big smile, and it stuck. Koreans love it b
 
 Learn the Korean in BTS songs: [Learn Korean with BTS songs](/posts/learn-korean-with-bts-songs/).
 
+<div class="poll" data-q="Your favourite Jin song?" data-a="Epiphany" data-b="The Astronaut" data-c="Running Wild" data-d="Super Tuna"></div>
+
 ## The first one back
 
 Korean men have to do military service, and Jin, the oldest, went first in **December 2022**. When he came out on **12 June 2024**, he went straight to BTS's anniversary event the next day and hugged 1,000 fans. By June 2025 all seven had finished: [BTS military service explained](/posts/bts-military-service-explained/).

@@ -71,6 +71,8 @@ Then dive into the Korean behind the songs: 👉 [Learn Korean with BTS song tit
 
 <div class="yt" data-img="/photos/cc-grp-bts.webp" data-id="xEeFrLSkMm8" data-artist="BTS" data-song="Spring Day · Official MV" data-hue="200"></div>
 
+<div class="poll" data-q="Which BTS song would you show a new fan first?" data-a="Dynamite" data-b="Boy With Luv" data-c="Spring Day" data-d="SWIM"></div>
+
 ## Visiting Korea as an ARMY?
 HYBE in Yongsan, the trainee-days restaurant, the famous bus stop by the sea… 👉 [BTS places in Korea: the ARMY travel guide](/posts/bts-places-in-korea-army-guide/)
 

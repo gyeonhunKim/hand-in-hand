@@ -65,6 +65,8 @@ At a 2016 fan meeting, V said purple is the last colour of the rainbow, so it me
 
 <figure class="photo"><img src="/photos/cc-v-2019-bbmas.webp" alt="V" loading="lazy" /><figcaption>V, 2019. Photo: Dispatch / <a href="https://commons.wikimedia.org/wiki/File:V_on_the_Billboard_Music_Awards_red_carpet,_1_May_2019_02.jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0" rel="nofollow">CC BY 3.0</a></figcaption></figure>
 
+<div class="poll" data-q="Which V song is on repeat for you?" data-a="Winter Bear" data-b="Christmas Tree" data-c="Slow Dancing" data-d="Winter Ahead"></div>
+
 ## On screen
 
 - **Hwarang** (KBS, 2016): his first drama, a historical youth story.

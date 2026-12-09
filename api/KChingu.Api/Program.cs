@@ -152,11 +152,12 @@ app.MapGet("/api/admin/stats", (HttpRequest req, int? days) => IsAdmin(req) ? Re
 // Fan polls (/vote/): one vote per person, item and day; totals are public. Rankings run per calendar month (UTC):
 // "counts" is this month, "prev" the final top 3 of last month (hall of fame).
 string IpKey(HttpContext http) => Convert.ToHexString(SHA256.HashData(Encoding.UTF8.GetBytes($"{salt}|{http.Connection.RemoteIpAddress}")))[..32];
-// Votes need a (free) account: one vote per account, item and day. Signed-out visitors can still see the rankings.
-string? VoterAccount(HttpContext http) => accounts.UserFor(http.Request) is { } uid ? "u:" + uid : null;
+// One click, no sign-in (a login wall stopped almost everyone from voting): one vote per voter, item and day.
+// Signed-in readers vote as their account; everyone else as the same salted IP + browser hash used for reactions.
+string Voter4Votes(HttpContext http) => accounts.UserFor(http.Request) is { } uid ? "u:" + uid : "a:" + Voter(http);
 app.MapGet("/api/votes", (string board, HttpContext http) =>
     !Rules.Boards.Contains(board) ? Results.BadRequest() :
-    Results.Ok(VoteState(board, VoterAccount(http) ?? "-")));
+    Results.Ok(VoteState(board, Voter4Votes(http))));
 object VoteState(string board, string voter)
 {
     var now = DateTime.UtcNow; var month = now.ToString("yyyy-MM"); var prevMonth = now.AddMonths(-1).ToString("yyyy-MM");
@@ -166,7 +167,7 @@ object VoteState(string board, string voter)
 app.MapPost("/api/votes", (VoteIn input, HttpContext http) =>
 {
     if (!Rules.Boards.Contains(input.Board) || !Rules.ItemPattern.IsMatch(input.Item ?? "")) return Results.BadRequest();
-    if (VoterAccount(http) is not { } voter) return Results.Json(new { error = "login" }, statusCode: 401);
+    var voter = Voter4Votes(http);
     if (db.IpVotesToday(IpKey(http)) >= 300) return Results.StatusCode(429); // anti-abuse per network (many accounts on one network)
     db.AddVote(input.Board, input.Item!, voter, IpKey(http));
     return Results.Ok(VoteState(input.Board, voter));
@@ -360,7 +361,7 @@ static class Rules
 {
     public static readonly HashSet<string> Boards = ["boy-groups", "girl-groups", "male-stars", "female-stars"];
     public static readonly Regex ItemPattern = new(@"^[a-z0-9-]{1,40}$", RegexOptions.Compiled);
-    public static readonly HashSet<string> Kinds = ["heart", "laugh", "useful", "vote-a", "vote-b"]; // vote-a/b: A-or-B polls in posts
+    public static readonly HashSet<string> Kinds = ["heart", "laugh", "useful", "vote-a", "vote-b", "vote-c", "vote-d"]; // vote-a..d: one-click polls in posts (2-4 options)
     static readonly Regex PagePattern = new(@"^/((ko|es|id|vi)/)?(posts|title)/[a-z0-9-]{1,80}/$", RegexOptions.Compiled);
 
     public static string? ValidPage(string? page) => page is not null && PagePattern.IsMatch(page) ? page : null;
@@ -505,7 +506,7 @@ sealed class Db
 
     public List<PopularOut> Popular(int limit) => Query("""
         SELECT page, SUM(r) + 2 * SUM(c) AS score, SUM(r), SUM(c) FROM (
-          SELECT page, COUNT(*) AS r, 0 AS c FROM reactions GROUP BY page
+          SELECT page, COUNT(*) AS r, 0 AS c FROM reactions WHERE kind NOT LIKE 'vote-%' GROUP BY page
           UNION ALL
           SELECT page, 0, COUNT(*) FROM comments WHERE hidden=0 GROUP BY page)
         GROUP BY page ORDER BY score DESC LIMIT $l

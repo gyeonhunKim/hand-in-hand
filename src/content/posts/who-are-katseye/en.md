@@ -69,6 +69,8 @@ A girl group trained the K-pop way, but singing mostly in English, with members 
 4. **“Debut”** (2024): where it all began.
 5. Anything from **Wild** (2026), their newest EP.
 
+<div class="poll" data-q="Which KATSEYE song got you hooked?" data-a="Touch" data-b="Gnarly" data-c="Gabriela" data-d="Debut"></div>
+
 ## KATSEYE in Seoul: 4 February 2027
 
 The WILDWORLD TOUR's Asia leg includes **KATSEYE's first-ever concert in Korea**:

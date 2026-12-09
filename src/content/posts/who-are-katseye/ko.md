@@ -69,6 +69,8 @@ K-팝 방식으로 트레이닝받았지만 주로 영어로 노래하고, 멤�
 4. **‘Debut’** (2024): 모든 게 시작된 곡.
 5. 최신 EP **Wild** (2026) 수록곡.
 
+<div class="poll" data-q="캣츠아이에 빠지게 된 노래는?" data-a="Touch" data-b="Gnarly" data-c="Gabriela" data-d="Debut"></div>
+
 ## 첫 서울 공연: 2027년 2월 4일
 
 WILDWORLD TOUR 아시아 일정에 **캣츠아이의 첫 한국 콘서트**가 들어 있어요.
