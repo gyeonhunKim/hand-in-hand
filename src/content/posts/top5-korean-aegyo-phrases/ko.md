@@ -37,7 +37,7 @@ updatedDate: 2026-12-07T18:00:00Z
 연인, 친한 친구끼리 장난으로 가끔. 상사나 처음 보는 사람에게는 절대. 😂
 
 ## "귀엽다" 제대로
-👉 [한국어 칭찬 TOP 5](/ko/posts/top5-korean-compliments/)
+👉 [한국어 칭찬 TOP 5](/ko/posts/how-to-say-pretty-in-korean/)
 
 <div class="kcorner">
 

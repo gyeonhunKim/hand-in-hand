@@ -1,0 +1,10 @@
+{
+  "_note": "Merged or retired posts: old slug -> new slug. Used by astro.config.mjs (fallback HTML redirect pages) and by tools/make_caddy_redirects.mjs (real 301s on the server, all language prefixes). Never reuse an old slug for a new post.",
+  "posts": {
+    "daiso-korea-guide": "daiso-korea-best-items",
+    "top5-korean-dating-slang": "korean-dating-slang-2026",
+    "top5-korean-compliments": "how-to-say-pretty-in-korean",
+    "top5-korean-year-end-new-year": "how-to-say-happy-new-year-in-korean",
+    "korean-slang-chart-2026": "top5-korean-slang-2026"
+  }
+}

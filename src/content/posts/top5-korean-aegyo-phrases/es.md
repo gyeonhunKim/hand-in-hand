@@ -37,7 +37,7 @@ Una forma tierna de escribir o decir **귀여워** (lindo). Es muy común en int
 Entre parejas y amigos cercanos, sí, a veces, muchas veces en broma. Con tu jefe o con un desconocido, jamás. 😂 Muchos idols dicen abiertamente que el aegyo es lo más difícil de los programas de variedades.
 
 ## Cómo decir "lindo" correctamente
-**귀여워요** es la palabra normal, y **예뻐요** es "bonito/a" 👉 [Top 5 cumplidos en coreano](/es/posts/top5-korean-compliments/)
+**귀여워요** es la palabra normal, y **예뻐요** es "bonito/a" 👉 [Top 5 cumplidos en coreano](/es/posts/how-to-say-pretty-in-korean/)
 
 <div class="kcorner">
 

@@ -28,13 +28,20 @@ for (const slug of fs.readdirSync('src/content/posts')) {
   }
 }
 
+// Merged posts: old slug -> new slug, for every language prefix. Absolute destinations: Astro drops the leading
+// slash of a destination that matches the dynamic /[lang]/posts/ route (url=ja/posts/… would resolve wrongly).
+const SITE = process.env.SITE_URL ?? 'https://example.com';
+const MOVED = {};
+for (const [from, to] of Object.entries(JSON.parse(fs.readFileSync('src/data/redirects.json', 'utf8')).posts))
+  for (const pre of ['', '/ko', ...EXTRA]) MOVED[`${pre}/posts/${from}`] = new URL(`${pre}/posts/${to}/`, SITE).href;
+
 // SITE_URL / BASE_PATH are set by the deploy workflow once the GitHub repo exists.
 export default defineConfig({
-  site: process.env.SITE_URL ?? 'https://example.com',
-  // Merged or retired pages keep working for old links.
+  site: SITE,
+  // Merged or retired pages keep working for old links. Posts: src/data/redirects.json (every language prefix);
+  // the server answers those with a real 301 first (tools/make_caddy_redirects.mjs), these pages are the fallback.
   redirects: {
-    '/posts/daiso-korea-guide': '/posts/daiso-korea-best-items/',
-    '/ko/posts/daiso-korea-guide': '/ko/posts/daiso-korea-best-items/',
+    ...MOVED,
     '/events': '/topics/kpop/',
     '/ko/events': '/ko/topics/kpop/',
   },

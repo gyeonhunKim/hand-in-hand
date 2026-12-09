@@ -115,7 +115,7 @@ sources:
 ## 더 배워 보기
 
 - [2026 한국어 신조어 TOP 5](/ko/posts/top5-korean-slang-2026/)
-- [연애 신조어 TOP 5](/ko/posts/top5-korean-dating-slang/)
+- [연애 신조어 TOP 5](/ko/posts/korean-dating-slang-2026/)
 - [애교 표현 TOP 5](/ko/posts/top5-korean-aegyo-phrases/)
 - [나만의 한글 따라 쓰기 연습지 만들기](/ko/writing-practice/)
 

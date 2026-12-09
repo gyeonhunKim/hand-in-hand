@@ -115,7 +115,7 @@ Es ist unhöflicher Slang, okay unter Freunden, nicht bei Älteren oder bei der 
 ## Weiterlernen
 
 - [Top 5 koreanische Slangwörter 2026](/de/posts/top5-korean-slang-2026/)
-- [Top 5 koreanischer Dating-Slang](/de/posts/top5-korean-dating-slang/)
+- [Top 5 koreanischer Dating-Slang](/de/posts/korean-dating-slang-2026/)
 - [Top 5 Aegyo-Sätze](/de/posts/top5-korean-aegyo-phrases/)
 - [Erstelle dein eigenes Hangul-Übungsblatt](/writing-practice/)
 

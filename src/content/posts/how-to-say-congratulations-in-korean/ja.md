@@ -95,4 +95,4 @@ srcHash: "f2120ffbd3b0"
 
 ## 関連記事
 
-- [韓国語の褒め言葉トップ5](/ja/posts/top5-korean-compliments/) · [韓国語で「ありがとう」の言い方](/ja/posts/how-to-say-thank-you-in-korean/)
+- [韓国語の褒め言葉トップ5](/ja/posts/how-to-say-pretty-in-korean/) · [韓国語で「ありがとう」の言い方](/ja/posts/how-to-say-thank-you-in-korean/)

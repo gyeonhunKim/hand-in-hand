@@ -115,7 +115,7 @@ Es argot maleducado, bien entre amigos, no con gente mayor ni en el trabajo.
 ## Sigue aprendiendo
 
 - [Top 5 palabras de argot coreano en 2026](/es/posts/top5-korean-slang-2026/)
-- [Top 5 argot coreano para ligar](/es/posts/top5-korean-dating-slang/)
+- [Top 5 argot coreano para ligar](/es/posts/korean-dating-slang-2026/)
 - [Top 5 frases de aegyo](/es/posts/top5-korean-aegyo-phrases/)
 - [Crea tu propia hoja para practicar hangul](/writing-practice/)
 

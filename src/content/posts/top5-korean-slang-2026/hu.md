@@ -5,7 +5,9 @@ category: learn
 level: intermediate
 series: top5
 sticker: hanguk
+image: /infographics/korean-slang-2026.png
 pubDate: 2026-11-30T20:30:00Z
+updatedDate: 2026-12-09T13:30:00Z
 words: ["bamti", "jiji", "ajaseu", "kingbatda", "lucky-vicky"]
 sources:
   - { title: "Jobplanet: 밤티 같다고요? 그게 무슨 뜻인데", url: "https://www.jobplanet.co.kr/contents/news-7891" }
@@ -15,6 +17,18 @@ sources:
 ---
 
 A tankönyvi koreaiból egy étlapot még megértesz. **Ezzel a listával viszont megnevettetheted a koreai barátaidat.** Ezeket a szavakat a fiatal koreaiak tényleg írják és mondják most. Próbálj ki egyet egy koreai barátodon, és figyeld az arcát! 😆
+
+| Koreai | Kiejtés | Jelentés |
+|---|---|---|
+| 밤티 | bamti | csúnya / ízléstelen / közepes |
+| 럭키비키 | reokkibiki | de szerencsés vagyok! |
+| 킹받네 | kingbanne | olyan idegesítő |
+| 아자스 | ajaseu | köszi! (csak barátok közt) |
+| ㅈㅈ | jiji | GG, feladom |
+| 썸 | sseom | a randizás előtti szakasz |
+| 읽씹 | ikssip | látta, de nem válaszolt |
+| 심쿵 | simkung | szívdobbanás |
+| 갓생 | gatsaeng | szuperproduktív élet |
 
 ## <span class="num">1</span> 밤티 (bamti): ronda, ízléstelen, "nem túl jó"
 
