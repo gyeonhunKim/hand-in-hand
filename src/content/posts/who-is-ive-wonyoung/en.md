@@ -7,7 +7,7 @@ category: idols
 sticker: cat/party
 image: /photos/cc-star-jang-won-young.webp
 pubDate: 2026-12-05T10:40:00Z
-updatedDate: 2026-12-08T06:20:00Z
+updatedDate: 2026-12-09T11:00:00Z
 words: ["choeae", "saengil-cafe", "maknae"]
 sources:
   - { title: "Wikipedia: Jang Won-young", url: "https://en.wikipedia.org/wiki/Jang_Won-young" }
@@ -18,7 +18,7 @@ sources:
   - { title: "Sports Kyunghyang: IVE 2027 season's greetings", url: "https://sports.khan.co.kr/en/article/202611241135007" }
 ---
 
-**Jang Won-young** (장원영), often written **Wonyoung**, has been a star since she was 14. She's IVE's centre, a fashion favourite and one of the most influential young women in Korean pop culture. Here's the profile, from a Korean.
+**Jang Won-young** (장원영), often written **Wonyoung**, is a member of the girl group **IVE**, born on **31 August 2004** (age 22). She has been a star since she was 14: first in IZ*ONE, now as IVE's centre, a fashion favourite and one of the most influential young women in Korean pop culture. Here's the profile, from a Korean.
 
 <figure class="photo"><img src="/photos/cc-star-jang-won-young.webp" alt="Jang Won-young" loading="eager" /><figcaption>Jang Won-young, 2025. Photo: K-POPIT 케이팝잇 / <a href="https://commons.wikimedia.org/wiki/File:Jang_Won-young_of_Ive,_October_15,_2025.png" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/" rel="nofollow">CC BY 4.0</a></figcaption></figure>
 
@@ -68,6 +68,10 @@ She placed **1st** on *Produce 48* (2018) at 14 and became IZ*ONE's centre. Afte
 | Dec 2026 | IVE's 5th anniversary; hosts AAA 2026 for the sixth year |
 
 ## FAQ
+
+**What is Wonyoung's full name?** Jang Won-young (장원영). Wonyoung is her given name; Jang is her family name.
+
+**When is Wonyoung's birthday?** 31 August (born 2004).
 
 **How old is Wonyoung?** She was born on 31 August 2004, so she is **22** (as of December 2026).
 

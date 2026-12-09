@@ -1,6 +1,8 @@
 ---
 title: "Go Youn-jung sorozatai: a fejlesztőnk abszolút befutója (hol kezdd, és mit nézz utána)"
 description: "Miért ajánlja minden ismerősének Go Youn-jungot (고윤정) az oldalunk fejlesztője: Alchemy of Souls, Moving, Resident Playbook és a Netflix Can This Love Be Translated? című sorozata abban a sorrendben, ahogyan mi néznénk őket, hivatalos előzetesekkel."
+seoTitle: "Go Youn-jung drámái: hol kezdd és mit nézz"
+seoDescription: "Go Youn-jung (고윤정) drámái a mi nézési sorrendünkben: Can This Love Be Translated?, Moving, Resident Playbook és Alchemy of Souls, hivatalos előzetesekkel."
 category: dramas
 sticker: cat/party
 thumb: "개발자 원픽 · 고윤정"

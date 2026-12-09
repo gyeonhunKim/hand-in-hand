@@ -1,6 +1,8 @@
 ---
 title: "¿Quiénes son BABYMONSTER? Integrantes, fandom MONSTIEZ, éxitos y la gira mundial CHOOM (guía 2026)"
 description: "BABYMONSTER explicado por un coreano: las 7 integrantes de YG de Corea, Japón y Tailandia, el nombre del fandom MONSTIEZ, canciones para empezar (SHEESH, DRIP, CHOOM) y la gira mundial CHOOM 2026–27."
+seoTitle: "BABYMONSTER: integrantes, fandom y canciones (2026)"
+seoDescription: "Las 7 integrantes de BABYMONSTER (Corea, Japón y Tailandia), el fandom MONSTIEZ, canciones para empezar (SHEESH, DRIP) y la gira mundial CHOOM 2026–27."
 category: idols
 sticker: cat/party
 pubDate: 2026-12-04T07:55:00Z

@@ -1,10 +1,12 @@
 ---
 title: "엔하이픈 니키 프로필: 나이·생일 12월 9일·도쿄돔·2026 근황"
 description: "엔하이픈 니키(니시무라 리키) 프로필: 2005년 12월 9일생, 오카야마에서 I-LAND까지, THE SIN : PARALLEL WORLD, 2026 MAMA, 일본 돔 투어, 생카 문화."
+seoTitle: "니키(니시무라 리키) 프로필: 나이·생일 12월 9일"
+seoDescription: "엔하이픈 막내 니키(본명 니시무라 리키): 2005년 12월 9일 일본 오카야마 출생. I-LAND, THE SIN : PARALLEL WORLD, 2026 근황, FAQ."
 category: idols
 sticker: cat/party
 pubDate: 2026-12-03T12:20:00Z
-updatedDate: 2026-12-08T07:05:00Z
+updatedDate: 2026-12-09T11:00:00Z
 image: /photos/cc-niki-2024.webp
 sources:
   - { title: "스포츠경향: 엔하이픈 4대 돔 투어 도쿄돔 개막", url: "https://sports.khan.co.kr/en/article/202612011156007/" }
@@ -15,6 +17,8 @@ sources:
   - { title: "Sports Kyunghyang: Ni-ki unveils DAY & NIGHT concept film (November 2026)", url: "https://sports.khan.co.kr/en/article/202611110004007" }
   - { title: "Korea Times: ENHYPEN take Fans' Choice of the Year at 2026 MAMA", url: "https://www.koreatimes.co.kr/entertainment/20261121/bts-wins-5-mama-awards-as-enhypen-takes-fans-choice-of-the-year" }
 ---
+**니키**(본명 **니시무라 리키**, 西村力)는 엔하이픈 막내로, **2005년 12월 9일** 일본 오카야마에서 태어났어요.
+
 리더도, 맏형도 아니에요. **막내**인데, 해외 팬들 중엔 니키 때문에 엔하이픈을 보기 시작한 사람이 많아요. 이번 주 니키 이름이 계속 보이는 이유를 정리했어요. 💜
 
 <figure class="photo"><img src="/photos/cc-niki-2024.webp" alt="2024년 9월 행사에 참석한 엔하이픈 니키" width="900" height="1200" loading="eager" /><figcaption>2024년 9월 뷰티 브랜드 행사의 니키. 사진: K-POPIT 케이팝잇 티비텐 / <a href="https://commons.wikimedia.org/wiki/File:Ni-Ki_at_Love_Your_W_event_October_14_2024.png" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>

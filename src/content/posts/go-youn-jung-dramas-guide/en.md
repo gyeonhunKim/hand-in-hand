@@ -1,12 +1,14 @@
 ---
 title: "Go Youn-jung (고윤정): Profile, Age, Dramas in Order, AAA 2026 & Upcoming Projects 2027"
 description: "Go Youn-jung (고윤정), born 22 April 1996: every drama and movie in order (Sweet Home, Alchemy of Souls, Moving, Can This Love Be Translated?), where to watch, AAA 2026 Actress of the Year, and what's next in 2027: Moving 2 and Nambeol."
+seoTitle: "Go Youn-jung: Dramas in Order, Age & Profile"
+seoDescription: "Go Youn-jung (고윤정), born 22 April 1996: all her dramas and films in order, from Sweet Home and Alchemy of Souls to Moving, where to watch and what's next."
 category: dramas
 sticker: cat/party
 thumb: "개발자 원픽 · 고윤정"
 image: /photos/art-film-reel.webp
 pubDate: 2026-12-06T08:00:00Z
-updatedDate: 2026-12-08T07:50:00Z
+updatedDate: 2026-12-09T11:00:00Z
 sources:
   - { title: "Netflix Korea: Can This Love Be Translated? main trailer (Korean)", url: "https://about.netflix.com/ko/news/can-this-love-be-translated-main-trailer" }
   - { title: "Money Today: Kim Seon-ho and Go Youn-jung in Can This Love Be Translated? (Korean)", url: "https://www.mt.co.kr/entertainment/2026/01/13/2026011312047233950" }
@@ -14,6 +16,8 @@ sources:
   - { title: "SBS Star: Go Youn-jung to star in Moving 2 and Nambeol", url: "https://sbsstar.net/article/N1008655004/go-younjung-to-star-in-moving-2-and-nambeol-bridging-ott-and-the-big-screen" }
   - { title: "Sports Kyunghyang (Korean): Go Youn-jung joins Lee Byung-hun in Nambeol", url: "https://sports.khan.co.kr/article/202607080911003" }
 ---
+**Go Youn-jung** (고윤정) is a Korean actress born on **22 April 1996**, known for *Moving*, *Alchemy of Souls*, *Resident Playbook* and *Can This Love Be Translated?*. Her full list of dramas in order is [below](#every-drama-and-movie-in-order).
+
 Every site has a bias. Ours: if you ask the Korean developer behind KChingu "which actor should I watch?", the answer is always the same: **Go Youn-jung** (고윤정). Not because of one big hit, but because every role is completely different, and she makes each one feel easy. Here's the guide we'd give a friend. 💛
 
 *(This is an opinion piece: the facts below are from Netflix, Disney+ and Korean press; the ranking is ours.)*
@@ -96,15 +100,15 @@ The Hong sisters' fantasy epic. In **Part 2 (*Light and Shadow*)** she takes ove
 <strong>Learn a word:</strong> fans call their favourite <strong>원픽</strong> (<em>won-pik</em>, "one pick") or <strong>최애</strong> (<em>choe-ae</em>, "most loved"). So this whole post is one Korean's 원픽. See <a href="/learn/choeae/">최애</a>.
 </div>
 
-## FAQ
-
-**Is Go Youn-jung on Netflix?**
-*Can This Love Be Translated?*, *Resident Playbook* and *Alchemy of Souls* are on Netflix in many countries; *Moving* is on Disney+. Availability depends on where you live.
-
 ## What's next: Moving 2 and Nambeol
 
 - **Moving Season 2 (Disney+):** she returns as **Jang Hui-soo**. Korean press has reported a 2027 release; no exact date yet.
 - **Nambeol (남벌), film:** cinematographer **Lee Mo-gae**'s first film as director, opposite **Lee Byung-hun**. She plays **Ae-ryeong**, who loses her family in a pirate raid and goes to war to rescue her younger brother held on Tsushima. Casting was announced in July 2026; no release date yet.
+
+## FAQ
+
+**Is Go Youn-jung on Netflix?**
+*Can This Love Be Translated?*, *Resident Playbook* and *Alchemy of Souls* are on Netflix in many countries; *Moving* is on Disney+. Availability depends on where you live.
 
 **What's she doing next?**
 *Moving* Season 2 on Disney+ and the film *Nambeol* with Lee Byung-hun. Neither has an official release date yet.
