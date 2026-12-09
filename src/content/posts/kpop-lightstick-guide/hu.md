@@ -35,7 +35,7 @@ A legtöbb név **봉**-ra (*bong*, pálca) végződik. A dizájn az új verzió
 
 **Csináld meg egy-két nappal előtte**, frissítsd a firmware-t otthon, és vigyél **új elemeket**: a helyszínen tömeg van, és a párosítás ott lassú lehet. Koncerten kívül az **önálló mód (self mode)** lehetővé teszi, hogy te válaszd ki a színeket.
 
-<figure class="photo"><img src="/photos/art-music-stage.webp" alt="A music show stage" loading="lazy" /><figcaption>A music show stage. Illusztráció: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-lightstick-crowd.webp" alt="Lightstickektől ragyogó koncertterem" width="940" height="627" loading="lazy" decoding="async" /><figcaption>Lightstickektől ragyogó koncertterem. Illusztráció: KChingu</figcaption></figure>
 
 ## Hol vegyél
 - **Hivatalos boltok** (az ügynökségek shopjai, Weverse Shop és más hivatalos webshopok), **koncerten az MD-pultoknál**, valamint K-pop boltokban Szöulban. 👉 [K-pop merch vásárlási útmutató](/hu/posts/kpop-merch-shopping-guide/)

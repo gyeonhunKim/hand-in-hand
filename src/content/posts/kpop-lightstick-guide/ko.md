@@ -35,7 +35,7 @@ K-pop 콘서트에선 공연장 전체가 음악에 맞춰 색이 바뀌는 빛�
 
 **하루 이틀 전에** 집에서 펌웨어 업데이트까지 해 두고, **새 건전지** 챙기기. 현장은 붐벼서 연결이 느릴 수 있어요.
 
-<figure class="photo"><img src="/photos/art-music-stage.webp" alt="음악방송 무대" loading="lazy" /><figcaption>음악방송 무대. 일러스트: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-lightstick-crowd.webp" alt="응원봉 불빛으로 가득한 공연장" width="940" height="627" loading="lazy" decoding="async" /><figcaption>응원봉 불빛으로 가득한 공연장. 일러스트: KChingu</figcaption></figure>
 
 ## 구매처
 - **공식 스토어**(소속사 샵, 위버스샵 등), **콘서트 MD 부스**, 서울 K-pop 스토어 👉 [K-pop 굿즈 쇼핑](/ko/posts/kpop-merch-shopping-guide/)

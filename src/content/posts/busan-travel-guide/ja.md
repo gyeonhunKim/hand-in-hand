@@ -72,6 +72,8 @@ sources:
 
 *チャガルチ市場。写真: 韓国観光公社 / 부산관광공사 (公共ヌリ第1類型)。*
 
+<figure class="photo"><img src="/photos/art-ai-busan-beach.webp" alt="夕暮れの坂の街と海辺" width="940" height="529" loading="lazy" decoding="async" /><figcaption>夕暮れの坂の街と海辺. イラスト: KChingu</figcaption></figure>
+
 ## シンプルな2日間プラン
 - **1日目(西):** 午前は甘川文化村 → チャガルチでランチ → BIFF広場と国際市場 → 夜は広安里ビーチ。
 - **2日目(東):** 朝早く海東龍宮寺 → ブルーラインパークのスカイカプセルかビーチトレイン → 午後は海雲台ビーチ → 夕食は海雲台か西面で。

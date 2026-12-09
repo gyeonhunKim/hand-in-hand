@@ -39,6 +39,8 @@ sources:
 
 > 🎂 **무료 인쇄용:** [2027 아이돌 생일 캘린더 (PDF)](/guides/idol-birthday-calendar-2027.pdf). 15개 그룹 98명의 생일과 2027년 요일을 한 번에 볼 수 있어요.
 
+<figure class="photo"><img src="/photos/art-ai-birthday-table.webp" alt="생일 카페 이벤트로 꾸민 카페 테이블" width="940" height="627" loading="lazy" decoding="async" /><figcaption>생일 카페 이벤트로 꾸민 카페 테이블. 일러스트: KChingu</figcaption></figure>
+
 ## 어디에 많을까
 - **홍대·상수·연남**: 제일 많은 곳
 - **성수**: 트렌디한 카페와 팝업 👉 [성수 가이드](/ko/posts/seongsu-seoul-guide/)

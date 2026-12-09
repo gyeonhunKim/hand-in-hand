@@ -37,6 +37,8 @@ Was angeboten wird, ist in jedem Café anders, und beliebte Sachen sind früh we
 
 <figure class="photo"><img src="/photos/art-music-stage.webp" alt="A music show stage" loading="lazy" /><figcaption>A music show stage. Illustration: KChingu</figcaption></figure>
 
+<figure class="photo"><img src="/photos/art-ai-birthday-table.webp" alt="Ein Café-Tisch, dekoriert für ein Fan-Geburtstagsevent" width="940" height="627" loading="lazy" decoding="async" /><figcaption>Ein Café-Tisch, dekoriert für ein Fan-Geburtstagsevent. Illustration: KChingu</figcaption></figure>
+
 ## Wo sich die Cafés häufen
 - **Hongdae / Sangsu / Yeonnam**: der größte Hotspot, Dutzende kleine Cafés.
 - **Seongsu**: trendige Cafés und Pop-ups. 👉 [Seongsu-Guide](/de/posts/seongsu-seoul-guide/)

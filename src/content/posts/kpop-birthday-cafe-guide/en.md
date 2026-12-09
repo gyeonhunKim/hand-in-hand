@@ -39,6 +39,8 @@ What's offered differs at every café, and popular items run out early.
 
 > 🎂 **Free printable:** [2027 K-pop Idol Birthday Calendar (PDF)](/guides/idol-birthday-calendar-2027.pdf): 98 members of 15 groups with the 2027 weekday, so you can plan your café day.
 
+<figure class="photo"><img src="/photos/art-ai-birthday-table.webp" alt="A café table set for a fan birthday event" width="940" height="627" loading="lazy" decoding="async" /><figcaption>A café table set for a fan birthday event. Illustration: KChingu</figcaption></figure>
+
 ## Where they cluster
 - **Hongdae / Sangsu / Yeonnam**: the biggest hub, dozens of small cafés.
 - **Seongsu**: trendy cafés and pop-ups. 👉 [Seongsu guide](/posts/seongsu-seoul-guide/)
