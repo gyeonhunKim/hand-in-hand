@@ -1,6 +1,8 @@
 ---
 title: "트와이스는 누구? 9명 멤버·생일·팬덤 원스·입문곡·2026 월드투어"
 description: "트와이스(TWICE) 입문 가이드: 아홉 멤버의 생일과 국적, 「식스틴」으로 결성된 이야기, 팬덤 원스, 입문곡, 미사모, 2026 THIS IS FOR 월드투어까지."
+seoTitle: "트와이스 멤버 9명: 생일·국적·팬덤 원스"
+seoDescription: "트와이스 멤버 9명의 생일과 국적, 「식스틴」 결성 이야기, 팬덤명 원스(ONCE), 입문곡, 미사모, 2026 THIS IS FOR 월드투어."
 category: idols
 sticker: cat/party
 image: /photos/cc-grp-twice.webp

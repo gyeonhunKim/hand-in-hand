@@ -1,6 +1,8 @@
 ---
 title: "When Did BTS Serve in the Military? Dates for All 7 Members (Enlisted & Discharged)"
 description: "When did BTS go to the military? Jin enlisted first (Dec 2022) and all 7 were discharged by June 2025. Each member's dates, the 2020 'BTS law', no exemption, and the words 입대, 전역, 군백기, explained by a Korean."
+seoTitle: "BTS Military Service: All 7 Members' Dates"
+seoDescription: "BTS military service dates for every member: Jin enlisted first (Dec 2022), all 7 were discharged by June 2025. Plus the 'BTS law' and why no exemption."
 category: idols
 sticker: hanguk
 thumb: "BTS · 군대"
