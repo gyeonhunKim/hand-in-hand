@@ -1,6 +1,8 @@
 ---
 title: "외국인 친구에게 알려 주는 한국 K-드라마 촬영지"
 description: "도깨비 주문진 방파제, 갯마을 차차차 포항 청하, 제주, 고궁, 남이섬까지 외국인 친구가 갈 수 있는 촬영지."
+seoTitle: "한국 K-드라마 촬영지 가볼 만한 곳"
+seoDescription: "도깨비 주문진 방파제, 갯마을 차차차 포항 청하, 제주, 고궁, 남이섬까지 실제로 가 볼 수 있는 드라마 촬영지."
 category: travel
 sticker: squid
 image: /photos/kto-woo-hackberry.webp

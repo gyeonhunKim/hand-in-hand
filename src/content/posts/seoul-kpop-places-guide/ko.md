@@ -1,6 +1,8 @@
 ---
 title: "외국인 K-pop 팬 친구를 위한 서울 성지순례 가이드: 소속사, 음악방송, 팝업, 2일 코스"
 description: "외국인 팬 친구가 서울에 온다면? 하이브, SM(광야), JYP, YG 주소와 가까운 역, 외국인 음악방송 방청법, 팝업 성지, 2일 코스, 꼭 알려 줘야 할 팬 에티켓."
+seoTitle: "서울 K-pop 성지순례: 소속사·음방·팝업"
+seoDescription: "하이브, SM(광야), JYP, YG 주소와 가까운 역, 외국인이 음악방송 보는 법, 팝업 위치, 2일 코스, 팬 매너."
 category: travel
 series: idoltrip
 sticker: tower

@@ -1,6 +1,8 @@
 ---
 title: "황현진(스트레이 키즈 현진) 프로필: 나이·생일 3월 20일·춤·그림·2026"
 description: "스트레이 키즈 황현진 프로필: 2000년 3월 20일생, 메인 댄서, 그림, SKZ-RECORD 자작곡, 2026 미니 10집 THIS & THAT, 입대 FAQ."
+seoTitle: "황현진 프로필: 나이·생일·그림 (스트레이 키즈)"
+seoDescription: "스트레이 키즈 현진: 2000년 3월 20일생, 메인 댄서이자 화가, SKZ-RECORD 자작곡, 2026 THIS & THAT, 입대 FAQ."
 category: idols
 sticker: cat/party
 image: /photos/cc-star-hyunjin.webp

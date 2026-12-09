@@ -1,6 +1,8 @@
 ---
 title: "승관(세븐틴, 부승관) 프로필: 나이·생일 1월 16일·제주에서 자란 메인보컬"
 description: "외국인 팬 친구에게 보내기 좋은 세븐틴 승관 소개: 프로필, 1월 16일 생일, 부석순과 도겸X승관, 거미와의 듀엣 'Like Spring', 대탈출, 군악대 복무, 그리고 제주 이야기."
+seoTitle: "승관 프로필: 나이·생일·제주 (세븐틴)"
+seoDescription: "세븐틴 승관(부승관): 1998년 1월 16일생, 제주에서 자람. 부석순, 도겸X승관, 거미와의 'Like Spring', 군악대 복무."
 category: idols
 sticker: cat/party
 image: /photos/cc-grp-seventeen.webp

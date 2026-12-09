@@ -1,6 +1,8 @@
 ---
 title: "아이브는 누구? 멤버·팬덤 DIVE·『Looks Can Kill』 총정리 (2026)"
 description: "아이브 한눈에 보기: 멤버 6명, 팬덤 DIVE, LOVE DIVE·After LIKE 같은 히트곡, 2026년 정규 2집 REVIVE+, SHOW WHAT I AM 투어, 새 미니앨범 Looks Can Kill."
+seoTitle: "아이브 멤버·팬덤명 다이브(DIVE) 2026"
+seoDescription: "아이브 팬덤명은 다이브(DIVE). 멤버 6명, LOVE DIVE·After LIKE, 정규 2집 REVIVE+, SHOW WHAT I AM 투어, Looks Can Kill."
 category: idols
 sticker: cat/party
 pubDate: 2026-12-03T01:00:00Z
