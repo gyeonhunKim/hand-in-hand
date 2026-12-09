@@ -24,6 +24,8 @@ A virágzás délről észak felé halad, általában nagyjából két hét alat
 
 Minden fa csak **körülbelül egy hétig** van a legszebb formájában, és egyetlen esős, szeles nap letarolhatja a szirmokat. Hagyj magadnak egy kis rugalmasságot.
 
+<figure class="photo"><img src="/photos/art-ai-hanok-sunset.webp" alt="Cseresznyevirág egy hanok utca felett naplementekor" width="1400" height="788" loading="lazy" decoding="async" /><figcaption>Cseresznyevirág egy hanok utca felett naplementekor. Illusztráció: KChingu</figcaption></figure>
+
 ## A legjobb helyek
 
 - **Jeouido, Szöul** (여의도 윤중로): a klasszikus cseresznyefasor a Nemzetgyűlés mellett, tavaszi fesztivállal.

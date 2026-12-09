@@ -51,6 +51,8 @@ Pernikahan (keluarga sering berganti ke hanbok), ulang tahun pertama bayi (**돌
 
 Tips: tanyakan apakah set yang kamu pilih dihitung sebagai hanbok untuk **masuk istana gratis**. Kostum yang sudah sangat dimodifikasi mungkin tidak termasuk.
 
+<figure class="photo cut"><img src="/stickers/kc/hanbok-palace-2.webp" alt="Teman-teman memakai hanbok sewaan, gaya polaroid" width="516" height="576" loading="lazy" decoding="async" /><figcaption>Teman-teman memakai hanbok sewaan, gaya polaroid. Ilustrasi: KChingu</figcaption></figure>
+
 ## Perkiraan harga (2026)
 
 | Pilihan | Perkiraan biaya |

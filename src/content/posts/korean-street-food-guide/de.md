@@ -26,6 +26,8 @@ Koreanisches Streetfood ist günstig, schnell und richtig lecker. Hier sind 10 D
 ## Die berühmte Kombi
 **떡튀순** (*tteok-twi-sun*) = **떡**볶이 + **튀**김 + **순**대. Tunk das twigim in die tteokbokki-Soße. Vertrau mir.
 
+<figure class="photo cut"><img src="/stickers/kc/street-food.webp" alt="Spieße, Tteokbokki und Fischküchlein" width="332" height="207" loading="lazy" decoding="async" /><figcaption>Spieße, Tteokbokki und Fischküchlein. Illustration: KChingu</figcaption></figure>
+
 ## Gratis Brühe!
 Am eomuk-Stand ist die heiße Brühe meistens kostenlos. Nimm dir einen Pappbecher und bediene dich (höflich natürlich).
 

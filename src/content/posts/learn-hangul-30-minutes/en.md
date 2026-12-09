@@ -46,7 +46,7 @@ The basic vowels come from three ideas: a dot (the sky), a flat line (the earth)
 | ㅣ | i |
 | ㅐ / ㅔ | e (almost the same today) |
 
-<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Illustration: KChingu</figcaption></figure>
+<figure class="photo cut"><img src="/stickers/kc/hangeul.webp" alt="안녕 친구 (“hi, friend”) written in Hangul with a brush" width="286" height="210" loading="lazy" decoding="async" /><figcaption>안녕 친구 (“hi, friend”) written in Hangul with a brush. Illustration: KChingu</figcaption></figure>
 
 ## 3. Blocks: how letters become syllables
 

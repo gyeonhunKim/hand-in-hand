@@ -51,6 +51,8 @@ sources:
 
 ヒント:そのセットが**宮殿の無料入場**の対象となる韓服か、確認しておきましょう。大きくアレンジされた衣装は対象外のことがあります。
 
+<figure class="photo cut"><img src="/stickers/kc/hanbok-palace-2.webp" alt="レンタル韓服の友だち、ポラロイド風" width="516" height="576" loading="lazy" decoding="async" /><figcaption>レンタル韓服の友だち、ポラロイド風. イラスト: KChingu</figcaption></figure>
+
 ## おおよその料金(2026年)
 
 | オプション | おおよその料金 |

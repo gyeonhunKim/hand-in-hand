@@ -33,6 +33,8 @@ updatedDate: 2026-12-05T12:10:00Z
 ## 어디로
 서울 **광장시장** 같은 전통시장, 또는 지하철역 근처 아무 노점.
 
+<figure class="photo cut"><img src="/stickers/kc/street-food.webp" alt="꼬치, 떡볶이, 어묵" width="332" height="207" loading="lazy" decoding="async" /><figcaption>꼬치, 떡볶이, 어묵. 일러스트: KChingu</figcaption></figure>
+
 ## 더 추천할 10가지
 핫도그(설탕 묻힌 한국식 핫도그), 닭강정, 빈대떡, 마약김밥, 꽈배기, 군고구마, 군밤, 달고나, 씨앗호떡(부산), 십원빵.
 

@@ -26,6 +26,8 @@ La comida callejera coreana es barata, rápida y muy rica. Aquí tienes 10 para 
 ## El combo famoso
 **떡튀순** (*tteok-twi-sun*) = **떡**볶이 + **튀**김 + **순**대. Moja el twigim en la salsa del tteokbokki. Confía en mí.
 
+<figure class="photo cut"><img src="/stickers/kc/street-food.webp" alt="Brochetas, tteokbokki y pastel de pescado" width="332" height="207" loading="lazy" decoding="async" /><figcaption>Brochetas, tteokbokki y pastel de pescado. Ilustración: KChingu</figcaption></figure>
+
 ## ¡Caldo gratis!
 En un puesto de eomuk, el caldo caliente suele ser gratis. Toma un vasito de papel y sírvete (con educación).
 

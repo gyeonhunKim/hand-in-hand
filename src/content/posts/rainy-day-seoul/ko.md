@@ -21,6 +21,8 @@ pubDate: 2026-12-01T20:06:00Z
 6. **지하상가**(강남, 을지로): 싼 옷, 폰케이스, 간식. 지하철과 연결돼요.
 7. **교보문고 광화문점**: 한국 최대 서점. 문구 천국에 K-pop 앨범까지.
 
+<figure class="photo"><img src="/photos/art-ai-hanok-rain.webp" alt="비 오는 저녁의 한옥 골목" width="1400" height="788" loading="lazy" decoding="async" /><figcaption>비 오는 저녁의 한옥 골목. 일러스트: KChingu</figcaption></figure>
+
 ## 🎤 재미
 8. **롯데월드**: 세계적으로 유명한 **실내** 놀이공원. 비가 와도 상관없어요.
 9. **노래방**: 하루 종일 열어요. 친구들과 한 시간이면 최고의 비 오는 오후예요.

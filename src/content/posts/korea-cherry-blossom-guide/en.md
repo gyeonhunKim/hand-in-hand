@@ -24,6 +24,8 @@ Blossoms move from south to north, usually over about two weeks:
 
 Each tree is at its best for only **about a week**, and one rainy, windy day can bring the petals down. Leave some flexibility.
 
+<figure class="photo"><img src="/photos/art-ai-hanok-sunset.webp" alt="Cherry blossoms over a hanok lane at sunset" width="1400" height="788" loading="lazy" decoding="async" /><figcaption>Cherry blossoms over a hanok lane at sunset. Illustration: KChingu</figcaption></figure>
+
 ## Best spots
 
 - **Yeouido, Seoul** (여의도 윤중로): the classic avenue of cherry trees by the National Assembly, with a spring festival.

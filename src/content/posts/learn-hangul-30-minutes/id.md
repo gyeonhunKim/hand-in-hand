@@ -46,7 +46,7 @@ Vokal dasar berasal dari tiga ide: titik (langit), garis datar (bumi), dan garis
 | ㅣ | i |
 | ㅐ / ㅔ | e (hampir sama sekarang) |
 
-<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Ilustrasi: KChingu</figcaption></figure>
+<figure class="photo cut"><img src="/stickers/kc/hangeul.webp" alt="안녕 친구 (“hai, teman”) ditulis dalam Hangul dengan kuas" width="286" height="210" loading="lazy" decoding="async" /><figcaption>안녕 친구 (“hai, teman”) ditulis dalam Hangul dengan kuas. Ilustrasi: KChingu</figcaption></figure>
 
 ## 3. Blok: dari huruf jadi suku kata
 
