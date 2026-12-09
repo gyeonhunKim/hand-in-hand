@@ -1,0 +1,328 @@
+{
+ "hx-goguma-saida": {
+  "speed": 1.1,
+  "bgm": "w50-korean-flirting.wav",
+  "beats": [
+   {
+    "hook": true,
+    "bg": "kto-tteokbokki.webp",
+    "big": {
+     "emoji": "🍠"
+    },
+    "cap": "If a Korean calls you a *sweet potato*…",
+    "vo": "If a Korean calls you a sweet potato... it's not a compliment."
+   },
+   {
+    "bg": "kto-ikseondong.webp",
+    "big": {
+     "card": [
+      "고구마",
+      "goguma"
+     ]
+    },
+    "cap": "Goguma means *frustrating.*",
+    "vo": "Go-goo-ma. It means frustrating."
+   },
+   {
+    "bg": "kto-samgyeopsal.webp",
+    "big": {
+     "emoji": "😩"
+    },
+    "cap": "Like eating dry sweet potato with *no water.* Your chest feels *stuck.*",
+    "vo": "Like eating a dry sweet potato with no water. Your chest feels stuck."
+   },
+   {
+    "bg": "kto-seoul-night-river.webp",
+    "big": {
+     "emoji": "💔"
+    },
+    "cap": "The drama couple who *never confesses?* Total goguma.",
+    "vo": "That drama couple who never confesses? Total go-goo-ma."
+   },
+   {
+    "bg": "kto-hongdae.webp",
+    "big": {
+     "card": [
+      "사이다",
+      "saida"
+     ]
+    },
+    "cap": "The opposite? *Saida.* Cider!",
+    "vo": "The opposite? Sai-da. Cider!"
+   },
+   {
+    "bg": "kto-banpo-bridge.webp",
+    "big": {
+     "emoji": "🥤"
+    },
+    "cap": "That ice-cold soda feeling when the villain *finally loses.*",
+    "vo": "That ice-cold soda feeling when the villain finally loses."
+   },
+   {
+    "bg": "kto-gangnam.webp",
+    "big": {
+     "emoji": "🤔"
+    },
+    "cap": "Your week: *goguma* or *saida?* Comment!",
+    "vo": "So, how's your week? Go-goo-ma, or sai-da? Tell me in the comments.",
+    "min": 3.2
+   }
+  ]
+ },
+ "hx-birth-month-name": {
+  "speed": 1.15,
+  "bgm": "w51-korean-name.wav",
+  "beats": [
+   {
+    "hook": true,
+    "bg": "kto-changdeokgung-hanbok.webp",
+    "big": {
+     "emoji": "👀"
+    },
+    "cap": "Your birth month = your *Korean name*",
+    "vo": "Your birth month is your Korean name. Wait for yours!"
+   },
+   {
+    "bg": "kto-changdeokgung-snow.webp",
+    "big": {
+     "month": [
+      "JAN",
+      "하늘",
+      "Haneul",
+      ""
+     ]
+    },
+    "cap": "the *sky*",
+    "vo": "January. Ha-nool. The sky.",
+    "cap_y": 1130,
+    "size": 84
+   },
+   {
+    "bg": "kto-bukchon-roofs.webp",
+    "big": {
+     "month": [
+      "FEB",
+      "다온",
+      "Daon",
+      ""
+     ]
+    },
+    "cap": "all good things *come*",
+    "vo": "February. Da-on. All good things come.",
+    "cap_y": 1130,
+    "size": 84
+   },
+   {
+    "bg": "kto-seokchon-lake.webp",
+    "big": {
+     "month": [
+      "MAR",
+      "봄",
+      "Bom",
+      ""
+     ]
+    },
+    "cap": "*spring*",
+    "vo": "March. Bohm. Spring.",
+    "cap_y": 1130,
+    "size": 84
+   },
+   {
+    "bg": "kto-hanbok-spring.webp",
+    "big": {
+     "month": [
+      "APR",
+      "나래",
+      "Narae",
+      ""
+     ]
+    },
+    "cap": "*wings*",
+    "vo": "April. Na-reh. Wings.",
+    "cap_y": 1130,
+    "size": 84
+   },
+   {
+    "bg": "kto-seoul-night-river.webp",
+    "big": {
+     "month": [
+      "MAY",
+      "별",
+      "Byeol",
+      ""
+     ]
+    },
+    "cap": "a *star*",
+    "vo": "May. Byuhl. A star.",
+    "cap_y": 1130,
+    "size": 84
+   },
+   {
+    "bg": "kto-saryeoni-forest.webp",
+    "big": {
+     "month": [
+      "JUN",
+      "이슬",
+      "Iseul",
+      ""
+     ]
+    },
+    "cap": "morning *dew*",
+    "vo": "June. Ee-sool. Morning dew.",
+    "cap_y": 1130,
+    "size": 84
+   },
+   {
+    "bg": "kto-hyeopjae.webp",
+    "big": {
+     "month": [
+      "JUL",
+      "바다",
+      "Bada",
+      ""
+     ]
+    },
+    "cap": "the *sea*",
+    "vo": "July. Ba-da. The sea.",
+    "cap_y": 1130,
+    "size": 84
+   },
+   {
+    "bg": "kto-gyeongbokgung.webp",
+    "big": {
+     "month": [
+      "AUG",
+      "한결",
+      "Hangyeol",
+      ""
+     ]
+    },
+    "cap": "*always* the same",
+    "vo": "August. Han-gyul. Always the same.",
+    "cap_y": 1130,
+    "size": 84
+   },
+   {
+    "bg": "kto-naejangsan.webp",
+    "big": {
+     "month": [
+      "SEP",
+      "가을",
+      "Gaeul",
+      ""
+     ]
+    },
+    "cap": "*autumn*",
+    "vo": "September. Ga-ool. Autumn.",
+    "cap_y": 1130,
+    "size": 84
+   },
+   {
+    "bg": "kto-seoul-sunset-tower.webp",
+    "big": {
+     "month": [
+      "OCT",
+      "노을",
+      "Noeul",
+      ""
+     ]
+    },
+    "cap": "*sunset* glow",
+    "vo": "October. No-ool. Sunset glow.",
+    "cap_y": 1130,
+    "size": 84
+   },
+   {
+    "bg": "kto-seoraksan-autumn.webp",
+    "big": {
+     "month": [
+      "NOV",
+      "솔",
+      "Sol",
+      ""
+     ]
+    },
+    "cap": "*pine* tree",
+    "vo": "November. Sol. Pine tree.",
+    "cap_y": 1130,
+    "size": 84
+   },
+   {
+    "bg": "kto-changdeokgung-snow.webp",
+    "big": {
+     "month": [
+      "DEC",
+      "겨울",
+      "Gyeoul",
+      ""
+     ]
+    },
+    "cap": "*winter*",
+    "vo": "December. Gyuh-ool. Winter.",
+    "cap_y": 1130,
+    "size": 84
+   },
+   {
+    "bg": "kto-gyeongbokgung.webp",
+    "blur": true,
+    "big": {
+     "grid": [
+      [
+       "하늘",
+       "Haneul"
+      ],
+      [
+       "다온",
+       "Daon"
+      ],
+      [
+       "봄",
+       "Bom"
+      ],
+      [
+       "나래",
+       "Narae"
+      ],
+      [
+       "별",
+       "Byeol"
+      ],
+      [
+       "이슬",
+       "Iseul"
+      ],
+      [
+       "바다",
+       "Bada"
+      ],
+      [
+       "한결",
+       "Hangyeol"
+      ],
+      [
+       "가을",
+       "Gaeul"
+      ],
+      [
+       "노을",
+       "Noeul"
+      ],
+      [
+       "솔",
+       "Sol"
+      ],
+      [
+       "겨울",
+       "Gyeoul"
+      ]
+     ]
+    },
+    "cap": "Comment *yours!*",
+    "vo": "Missed it? Pause here. Then comment your Korean name!",
+    "cap_y": 1390,
+    "size": 84,
+    "min": 4.0
+   }
+  ]
+ }
+}
