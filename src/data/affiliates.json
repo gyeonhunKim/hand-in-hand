@@ -77,5 +77,29 @@
    "program": "Amazon Associates",
    "link": ""
   }
- ]
+ ],
+ "oliveyoung": {
+  "_how": "Olive Young Global affiliate (owner joined 2026-12-08, ~13% commission, PayPal monthly over US$20). OliveYoungBox shows this link at the end of the posts listed in 'posts' (K-beauty products readers can order online; not clinics, haircuts or surgery). Empty link = box hidden everywhere.",
+  "link": "https://global.oliveyoung.com/if/rd?su=QX6S4Y3E",
+  "posts": [
+   "olive-young-must-buys",
+   "what-to-buy-in-korea",
+   "daiso-korea-beauty-guide",
+   "kbeauty-sunscreen-guide",
+   "kbeauty-winter-skincare",
+   "kbeauty-glass-skin-explained",
+   "korean-makeup-2026",
+   "korean-skincare-ingredients",
+   "korean-hair-care-words"
+  ],
+  "_skip": "These posts promise 'Not an ad / no affiliate links' in their text (all languages). Remove a slug only after that line is changed in every language file.",
+  "skip": [
+   "buy-kbeauty-in-europe-customs-2026",
+   "kbeauty-devices-2026",
+   "ldm-beauty-device-guide-2026",
+   "korean-skincare-routine-order",
+   "kbeauty-in-european-drugstores",
+   "top5-korean-skincare-label-words"
+  ]
+ }
 }

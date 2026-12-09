@@ -49,3 +49,5 @@ My honest tips for shopping like a Korean:
 **가성비** (*gaseongbi*) = value for money. Koreans love saying **가성비 최고!** (*gaseongbi choego*, best value ever!) about a good buy.
 
 </div>
+
+Next episode 👉 [Electronics I buy in Korea vs Hungary](/posts/korean-abroad-shopping-list-electronics/)
