@@ -2,7 +2,8 @@
 // /kpop-bias-game/: 최애 월드컵 (K-pop bias world cup). Pick 1 of 2, round after round, until one bias is left.
 // Members come from artist-members.json (official line-ups) via artistData(), so every result links to our own
 // member profile (when we have one), the group hub and the Korean writing sheet. Star sets (idols + actors) come from stars.json.
-// No photos (agency / photographer rights): designed text cards. Card colours are our own palette, not official fandom colours.
+// Photos: only free-licensed Wikimedia Commons portraits we already credit in profile posts (bias-photos.json, stars.json), credited on
+// each card and in the photo credits at the bottom; members without one get a designed text card. Card colours are our own palette.
 // Brackets: 4–64 entries, crypto shuffle; sets that are not a power of 2 get byes in the first round.
 // Every finished game posts its 1:1 matches to /api/worldcup; /api/worldcup/stats gives win share + 1:1 win rate (week / month / all).
 // An unfinished game is kept on this device (resume). Share link: ?g=<set>&n=<size>&w=<winner>; ?play=1 starts at once (home box), &with=<id> puts that member in the bracket. Share image: <canvas>, nothing uploaded.
@@ -11,6 +12,7 @@ import Base from '../layouts/Base.astro';
 import LuckGames from './LuckGames.astro';
 import memberData from '../data/artist-members.json';
 import stars from '../data/stars.json';
+import photoData from '../data/bias-photos.json';
 import { ARTISTS, artistData, hubArtists } from '../lib/artists';
 import { getPosts, postSlug } from '../lib/posts';
 import { href, type Lang } from '../i18n/ui';
@@ -20,7 +22,11 @@ const { lang } = Astro.props; const tx = mk(lang);
 
 const COLORS = BIAS_COLORS, slug = biasSlug;
 const hub = new Set((await hubArtists(lang)).map((a) => a.id));
-type Mem = { i: string; n: string; k: string; b?: string; p?: string; w?: string };
+type Ph = { src: string; author: string; file: string; licence: string; licenceUrl: string };
+type Mem = { i: string; n: string; k: string; b?: string; p?: string; w?: string; ph?: { s: string; a: string; l: string } };
+const PH = photoData as unknown as Record<string, Ph>;
+const credits: (Ph & { who: string })[] = [];
+const ph = (id: string, who: string, x?: Ph) => { if (!x?.src) return undefined; credits.push({ ...x, who }); return { s: x.src, a: x.author, l: x.licence }; };
 const groups: { id: string; name: string; ko: string; kind: 'boy' | 'girl' | 'star'; hub: boolean; c?: string; m: Mem[] }[] = [];
 for (const a of ARTISTS) {
   const lineup = (memberData as any).groups[a.id] as { name: string; ko: string; born: string }[] | undefined;
@@ -28,7 +34,7 @@ for (const a of ARTISTS) {
   const d = await artistData(a, lang);
   groups.push({
     id: a.id, name: a.name, ko: a.ko, kind: a.kind, hub: hub.has(a.id), c: COLORS[a.id],
-    m: lineup.map((m) => ({ i: `${a.id}--${slug(m.name)}`, n: m.name, k: m.ko, b: m.born.replace(/-/g, '.'), p: d.birthdays.find((x: any) => x.name === m.name)?.post })),
+    m: lineup.map((m) => { const i = `${a.id}--${slug(m.name)}`; return { i, n: m.name, k: m.ko, b: m.born.replace(/-/g, '.'), p: d.birthdays.find((x: any) => x.name === m.name)?.post, ph: ph(i, `${lang === 'ko' ? m.ko : m.name} (${lang === 'ko' ? a.ko : a.name})`, PH[i]) }; }),
   });
 }
 const idolCount = groups.reduce((s, g) => s + g.m.length, 0);
@@ -37,9 +43,11 @@ const idols = [...groups];
 const posts = new Set((await getPosts(lang)).map((p) => postSlug(p.id)));
 const starSets = (['male-stars', 'female-stars'] as const).map((key) => ({
   id: key, name: key === 'male-stars' ? 'Male stars' : 'Female stars', ko: key === 'male-stars' ? '남자 스타' : '여자 스타', kind: 'star' as const, hub: false, c: COLORS[key],
-  m: ((stars as any)[key] as any[]).map((x) => ({ i: `star--${x.id}`, n: x.name, k: x.ko, w: lang === 'ko' ? x.ko_known : x.en_known, p: x.post && posts.has(x.post) ? x.post : undefined })),
+  m: ((stars as any)[key] as any[]).map((x) => ({ i: `star--${x.id}`, n: x.name, k: x.ko, w: lang === 'ko' ? x.ko_known : x.en_known, p: x.post && posts.has(x.post) ? x.post : undefined, ph: ph(`star--${x.id}`, lang === 'ko' ? x.ko : x.name, x.photo) })),
 }));
 groups.push(...starSets);
+const photoCount = idols.reduce((n, g) => n + g.m.filter((m) => m.ph).length, 0);
+const creditList = [...new Map(credits.map((c) => [c.src, c])).values()];
 const boys = idols.filter((g) => g.kind === 'boy'), girls = idols.filter((g) => g.kind === 'girl');
 const count = (gs: typeof groups) => gs.reduce((s, g) => s + g.m.length, 0);
 const gname = (g: { name: string; ko: string }) => (lang === 'ko' ? g.ko : g.name);
@@ -85,9 +93,9 @@ const faq = [
   [tx('What do “win share” and “1:1 win rate” mean?', '우승 비율과 1:1 승률은 뭐예요?'),
    tx('Win share: of all world cups won by the members shown, how many this member won. 1:1 win rate: how often fans picked this member when they met someone in a match. Both count only finished world cups, anonymously.',
       '우승 비율은 표에 있는 멤버들의 우승 중 이 멤버가 차지한 비율, 1:1 승률은 대결에서 이 멤버가 선택된 비율이에요. 끝까지 마친 월드컵만, 익명으로 집계해요.')],
-  [tx('Why are there no photos?', '왜 사진이 없어요?'),
-   tx('Idol photos belong to agencies and photographers, so we only use names. It also keeps the game fair: you pick by what you know and love, not by one photo.',
-      '아이돌 사진은 소속사와 사진작가의 저작물이라 이름만 넣었어요. 사진 한 장보다 내가 아는 모습으로 고르게 돼서 더 공정하기도 해요.')],
+  [tx('Where are the photos from?', '사진은 어디서 왔어요?'),
+   tx(`We only use photos with a free licence from Wikimedia Commons (CC BY / CC BY-SA), credited on every card and in the list at the bottom of this page. ${photoCount} of ${idolCount} members have one so far; the others get a name card until a free photo is available. No agency, broadcast or press photos.`,
+      `위키미디어 공용의 자유 이용 사진(CC BY / CC BY-SA)만 쓰고, 카드마다 그리고 이 페이지 맨 아래에 출처를 적어요. 지금은 ${idolCount}명 중 ${photoCount}명이 사진이 있고, 나머지는 자유 이용 사진이 생길 때까지 이름 카드로 나와요. 소속사·방송·언론 사진은 쓰지 않아요.`)],
   [tx('What happened to the fan vote?', '팬 투표는 어디 갔어요?'),
    tx('The old one-tap fan vote is now this world cup: instead of tapping a name, you pick your bias match by match, and every result counts in the ranking.',
       '예전 팬 투표는 최애 월드컵으로 바뀌었어요. 이름을 한 번 누르는 대신 1:1로 골라 끝까지 가고, 그 결과가 랭킹에 들어가요.')],
@@ -161,10 +169,12 @@ const data = { groups: groups.map((g) => ({ ...g, h: g.hub ? href(lang, `artist/
 
     <section class="bg-result" data-result hidden aria-live="polite">
       <div class="bg-champ">
+        <img class="bg-champ-img" data-champ-img alt="" hidden />
         <p class="bg-champ-mono" data-champ-mono aria-hidden="true"></p>
         <p class="bg-champ-k">👑 {T.winner}</p>
         <p class="bg-champ-n" data-champ-n></p>
         <p class="bg-champ-sub" data-champ-sub></p>
+        <p class="bg-champ-cr" data-champ-cr></p>
       </div>
       <p class="bg-champ-stat" data-champ-stat></p>
       <p class="bg-links" data-links></p>
@@ -227,6 +237,11 @@ const data = { groups: groups.map((g) => ({ ...g, h: g.hub ? href(lang, `artist/
       <h2>FAQ</h2>
       {faq.map(([q, a]) => <details><summary>{q}</summary><p>{a}</p></details>)}
     </section>
+
+    <details class="bg-credits">
+      <summary>{tx(`📷 Photo credits (${creditList.length})`, `📷 사진 출처 (${creditList.length})`)}</summary>
+      <ul>{creditList.map((c) => <li>{c.who}: {tx('Photo', '사진')}: {c.author} / <a href={c.file} rel="nofollow">Wikimedia Commons</a>, <a href={c.licenceUrl} rel="nofollow">{c.licence}</a></li>)}</ul>
+    </details>
   </div>
   <script type="application/json" data-bg-t set:html={JSON.stringify(T)} />
   <script type="application/json" data-bg-d set:html={JSON.stringify(data)} />
@@ -234,7 +249,7 @@ const data = { groups: groups.map((g) => ({ ...g, h: g.hub ? href(lang, `artist/
 
 <script>
   type G = { id: string; name: string; ko: string; kind: string; c?: string; h: string; m: any[] };
-  type M = { i: string; n: string; k: string; b?: string; p?: string; w?: string; g: G };
+  type M = { i: string; n: string; k: string; b?: string; p?: string; w?: string; ph?: { s: string; a: string; l: string }; g: G };
   type Stats = { games: number; wins: Record<string, number>; matches: Record<string, [number, number]> };
   const T = JSON.parse(document.querySelector('[data-bg-t]')!.textContent || '{}');
   const D = JSON.parse(document.querySelector('[data-bg-d]')!.textContent || '{}') as { groups: G[]; post: string; write: string };
@@ -332,17 +347,21 @@ const data = { groups: groups.map((g) => ({ ...g, h: g.hub ? href(lang, `artist/
     b.style.setProperty('--c', color(m));
     b.replaceChildren();
     const add = (cls: string, text: string) => { const s = document.createElement('span'); s.className = cls; s.textContent = text; b.append(s); return s; };
+    b.classList.toggle('photo', !!m.ph);
+    if (m.ph) { const img = document.createElement('img'); img.className = 'bc-img'; img.src = m.ph.s; img.alt = ''; img.decoding = 'async'; b.append(img); }
     add('bc-tag', label(m));
-    add('bc-mono', mono(m)).setAttribute('aria-hidden', 'true');
+    if (!m.ph) add('bc-mono', mono(m)).setAttribute('aria-hidden', 'true');
     add('bc-main', mName(m));
     if (altName(m)) add('bc-alt', altName(m));
     if (m.b) add('bc-b', '🎂 ' + m.b);
     add('bc-rate', '');
+    if (m.ph) add('bc-cr', `📷 ${m.ph.a} · ${m.ph.l}`);
     b.setAttribute('aria-label', `${mName(m)} (${label(m)})`);
   }
   function render(enter = false) {
     const a = st.round[st.i * 2], b = st.round[st.i * 2 + 1];
     fill(cards[0], a); fill(cards[1], b);
+    [st.round[st.i * 2 + 2], st.round[st.i * 2 + 3], st.next[st.next.length - 1]].forEach((m) => { if (m?.ph) new Image().src = m.ph.s; }); // preload the next match
     cards.forEach((c) => { c.classList.remove('win', 'lose', 'enter'); if (enter && !reduced) { void c.offsetWidth; c.classList.add('enter'); } });
     const matches = st.round.length / 2;
     $('[data-round]').textContent = roundName(st.size);
@@ -399,11 +418,19 @@ const data = { groups: groups.map((g) => ({ ...g, h: g.hub ? href(lang, `artist/
     if (m.g.h) a(m.g.h, T.hub.replace('{g}', gName(m.g)));
     if (/[가-힣]/.test(m.k)) a(`${D.write}?t=${encodeURIComponent(`${m.k} | ${m.n}`)}&title=${encodeURIComponent(m.k)}`, T.write.replace('{k}', m.k));
   }
+  function avatar(m: M) {
+    const el = document.createElement(m.ph ? 'img' : 'span'); el.className = 'av'; el.style.setProperty('--c', color(m));
+    if (m.ph) { (el as HTMLImageElement).src = m.ph.s; (el as HTMLImageElement).alt = ''; (el as HTMLImageElement).loading = 'lazy'; } else el.textContent = mono(m);
+    return el;
+  }
   const lostAt = (sz: number) => st.log.filter((x) => x[2] === sz).map((x) => byId.get(x[1])!);
   function finish(w: M) {
     champ = w; play.hidden = true; result.hidden = false; dropRun();
     result.style.setProperty('--c', color(w));
-    $('[data-champ-mono]').textContent = mono(w);
+    $('[data-champ-mono]').textContent = w.ph ? '' : mono(w);
+    const ci = $<HTMLImageElement>('[data-champ-img]'); ci.hidden = !w.ph; if (w.ph) ci.src = w.ph.s;
+    $('[data-champ-cr]').textContent = w.ph ? `📷 ${w.ph.a} / Wikimedia Commons · ${w.ph.l}` : '';
+    $('.bg-champ').classList.toggle('photo', !!w.ph);
     $('[data-champ-n]').textContent = mName(w);
     $('[data-champ-sub]').textContent = [altName(w), label(w), w.b ? '🎂 ' + w.b : ''].filter(Boolean).join(' · ');
     links(w);
@@ -411,7 +438,7 @@ const data = { groups: groups.map((g) => ({ ...g, h: g.hub ? href(lang, `artist/
     [[w], lostAt(2), lostAt(4)].forEach((ms, r) => ms.forEach((m) => {
       const li = document.createElement('li'); li.style.setProperty('--c', color(m));
       const i = document.createElement('i'), b = document.createElement('b'), s = document.createElement('small');
-      i.textContent = ['🥇', '🥈', '🥉'][r]; b.textContent = mName(m); s.textContent = label(m); li.append(i, b, s); pod.append(li);
+      i.textContent = ['🥇', '🥈', '🥉'][r]; b.textContent = mName(m); s.textContent = label(m); li.append(i, avatar(m), b, s); pod.append(li);
     }));
     bracket();
     // How fans worldwide crowned this member (all time), before this game is counted.
@@ -469,6 +496,7 @@ const data = { groups: groups.map((g) => ({ ...g, h: g.hub ? href(lang, `artist/
   }
 
   // Result image (1080×1350, Instagram portrait), drawn here and never uploaded.
+  const loadImg = (src: string) => new Promise<HTMLImageElement | null>((res) => { const im = new Image(); im.onload = () => res(im); im.onerror = () => res(null); im.src = src; });
   async function image(): Promise<Blob | null> {
     if (!champ) return null;
     try { await document.fonts.ready; } catch {}
@@ -478,21 +506,37 @@ const data = { groups: groups.map((g) => ({ ...g, h: g.hub ? href(lang, `artist/
     const c = color(champ);
     const bg = x.createLinearGradient(0, 0, W, H); bg.addColorStop(0, c); bg.addColorStop(1, '#1d1530'); x.fillStyle = bg; x.fillRect(0, 0, W, H);
     x.textAlign = 'center'; x.textBaseline = 'middle';
-    x.globalAlpha = .07; x.fillStyle = '#fff'; x.font = f(900, 760); x.fillText(mono(champ), W / 2, 560); x.globalAlpha = 1;
-    x.fillStyle = 'rgba(255,255,255,.85)'; x.font = f(800, 40); x.fillText(T.imgTitle, W / 2, 110);
-    x.font = f(400, 150); x.fillText('👑', W / 2, 290);
-    x.fillStyle = '#fff'; x.font = f(800, 46); x.fillText(T.imgMy, W / 2, 440);
-    const name = mName(champ); let px = 200; x.font = f(900, px); while (x.measureText(name).width > W - 120 && px > 70) { px -= 8; x.font = f(900, px); }
-    x.fillText(name, W / 2, 580);
-    x.font = f(700, 52); x.fillStyle = 'rgba(255,255,255,.9)'; x.fillText([altName(champ), label(champ)].filter(Boolean).join(' · '), W / 2, 720, W - 120);
-    let y = 870;
+    const photo = champ.ph ? await loadImg(champ.ph.s) : null;
+    let nameY = 580;
+    if (photo) {
+      // Photo on top (cover crop, faces sit in the upper part), fading into the colour.
+      const ph = 900, r = Math.max(W / photo.width, ph / photo.height), dw = photo.width * r, dh = photo.height * r;
+      x.save(); x.beginPath(); x.rect(0, 0, W, ph); x.clip();
+      x.drawImage(photo, (W - dw) / 2, Math.min(0, (ph - dh) * 0.2), dw, dh); x.restore();
+      const fade = x.createLinearGradient(0, 420, 0, ph); fade.addColorStop(0, 'rgba(29,21,48,0)'); fade.addColorStop(1, c); x.fillStyle = fade; x.fillRect(0, 420, W, ph - 420);
+      const low = x.createLinearGradient(0, ph, 0, H); low.addColorStop(0, c); low.addColorStop(1, '#1d1530'); x.fillStyle = low; x.fillRect(0, ph, W, H - ph);
+      x.fillStyle = 'rgba(0,0,0,.35)'; x.fillRect(0, 0, W, 150);
+      x.fillStyle = '#fff'; x.font = f(800, 40); x.fillText(T.imgTitle, W / 2, 80);
+      x.font = f(800, 46); x.fillText('👑 ' + T.imgMy, W / 2, 700);
+      nameY = 810;
+    } else {
+      x.globalAlpha = .07; x.fillStyle = '#fff'; x.font = f(900, 760); x.fillText(mono(champ), W / 2, 560); x.globalAlpha = 1;
+      x.fillStyle = 'rgba(255,255,255,.85)'; x.font = f(800, 40); x.fillText(T.imgTitle, W / 2, 110);
+      x.font = f(400, 150); x.fillText('👑', W / 2, 290);
+      x.fillStyle = '#fff'; x.font = f(800, 46); x.fillText(T.imgMy, W / 2, 440);
+    }
+    const name = mName(champ); let px = photo ? 150 : 200; x.fillStyle = '#fff'; x.font = f(900, px); while (x.measureText(name).width > W - 120 && px > 70) { px -= 8; x.font = f(900, px); }
+    x.shadowColor = 'rgba(0,0,0,.35)'; x.shadowBlur = 18; x.fillText(name, W / 2, nameY); x.shadowBlur = 0;
+    x.font = f(700, 48); x.fillStyle = 'rgba(255,255,255,.92)'; x.fillText([altName(champ), label(champ)].filter(Boolean).join(' · '), W / 2, nameY + (photo ? 105 : 140), W - 120);
+    let y = photo ? 1050 : 870;
     ([[T.runner, lostAt(2)], [T.semi, lostAt(4)]] as [string, M[]][]).forEach(([h, ms]) => {
       if (!ms.length) return;
       x.fillStyle = 'rgba(255,255,255,.14)'; x.beginPath();
-      if ((x as any).roundRect) (x as any).roundRect(120, y - 50, W - 240, 100, 50); else x.rect(120, y - 50, W - 240, 100);
-      x.fill(); x.fillStyle = '#fff'; x.font = f(700, 40); x.fillText(`${h}: ${ms.map(mName).join(' · ')}`, W / 2, y, W - 300); y += 130;
+      if ((x as any).roundRect) (x as any).roundRect(120, y - 45, W - 240, 90, 45); else x.rect(120, y - 45, W - 240, 90);
+      x.fill(); x.fillStyle = '#fff'; x.font = f(700, 38); x.fillText(`${h}: ${ms.map(mName).join(' · ')}`, W / 2, y, W - 300); y += 110;
     });
-    x.fillStyle = 'rgba(255,255,255,.8)'; x.font = f(700, 38); x.fillText('kchingu.net/kpop-bias-game', W / 2, H - 80);
+    x.fillStyle = 'rgba(255,255,255,.85)'; x.font = f(700, 36); x.fillText('kchingu.net/kpop-bias-game', W / 2, H - 70);
+    if (champ.ph) { x.font = f(500, 22); x.fillStyle = 'rgba(255,255,255,.7)'; x.fillText(`Photo: ${champ.ph.a} / Wikimedia Commons, ${champ.ph.l}`, W / 2, H - 28, W - 80); }
     return new Promise((res) => cv.toBlob(res, 'image/png'));
   }
   async function saveImage(btn: HTMLButtonElement) {
@@ -529,7 +573,7 @@ const data = { groups: groups.map((g) => ({ ...g, h: g.hub ? href(lang, `artist/
       const share = pct(r.wins, winSum);
       const td = () => { const d = document.createElement('td'); tr.append(d); return d; };
       td().textContent = String(k + 1);
-      const who = td(); const a = document.createElement(r.m.p ? 'a' : 'b'); a.textContent = mName(r.m); if (r.m.p) (a as HTMLAnchorElement).href = `${D.post}${r.m.p}/`;
+      const who = td(); who.append(avatar(r.m)); const a = document.createElement(r.m.p ? 'a' : 'b'); a.textContent = mName(r.m); if (r.m.p) (a as HTMLAnchorElement).href = `${D.post}${r.m.p}/`;
       const sm = document.createElement('small'); sm.textContent = label(r.m); who.append(a, sm);
       const bar = td(); const sp = document.createElement('span'); sp.className = 'bar'; sp.style.setProperty('--w', String(share)); sp.style.setProperty('--c', color(r.m)); bar.append(sp, `${share}%`);
       td().textContent = r.played ? `${pct(r.won, r.played)}%` : '–';
@@ -629,6 +673,13 @@ const data = { groups: groups.map((g) => ({ ...g, h: g.hub ? href(lang, `artist/
   .bc :global(.bc-b) { font-size: .78rem; opacity: .88; margin-top: 4px; }
   .bc :global(.bc-rate) { position: absolute; bottom: 8px; left: 8px; right: 8px; font-size: .8rem; font-weight: 900; padding: 3px 0; border-radius: 999px; background: rgba(0,0,0,.25); animation: fade .25s; }
   .bc :global(.bc-rate:empty) { display: none; }
+  .bc.photo { justify-content: flex-end; padding-bottom: 30px; background: #1d1530; }
+  .bc.photo::before { content: ''; position: absolute; inset: 0; z-index: 1; background: linear-gradient(180deg, rgba(0,0,0,.25) 0%, rgba(0,0,0,0) 22%, rgba(0,0,0,0) 45%, color-mix(in srgb, var(--c) 55%, #000) 100%); }
+  .bc.photo > :global(*:not(.bc-img)) { position: relative; z-index: 2; }
+  .bc.photo > :global(.bc-tag), .bc.photo > :global(.bc-rate) { position: absolute; }
+  .bc :global(.bc-img) { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 18%; z-index: 0; }
+  .bc.photo :global(.bc-rate) { bottom: auto; top: 44px; }
+  .bc :global(.bc-cr) { position: absolute !important; bottom: 6px; left: 6px; right: 6px; font-size: .55rem; opacity: .75; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .bg-acts { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin: 16px 0 0; }
   .bg-acts button { font: inherit; font-size: .88rem; font-weight: 700; padding: 8px 14px; border: 1px solid var(--line); border-radius: 999px; background: var(--panel); color: var(--text); cursor: pointer; }
   .bg-acts button.pri { background: #1d1530; color: #fff; border-color: #1d1530; font-size: 1rem; padding: 12px 18px; }
@@ -643,7 +694,13 @@ const data = { groups: groups.map((g) => ({ ...g, h: g.hub ? href(lang, `artist/
 
   .bg-result { --c: #e0407a; position: relative; overflow: hidden; scroll-margin-top: 110px; margin-top: 14px; padding: 18px; border-radius: 22px; background: var(--panel); border: 1px solid var(--line); box-shadow: var(--shadow); text-align: center; }
   .bg-champ { position: relative; overflow: hidden; border-radius: 20px; padding: 22px 14px 26px; color: #fff; background: radial-gradient(120% 90% at 50% 0%, color-mix(in srgb, var(--c) 65%, #fff) 0%, var(--c) 45%, #1d1530 120%); }
-  .bg-champ p { margin: 0; position: relative; }
+  .bg-champ p { margin: 0; position: relative; z-index: 2; }
+  .bg-champ.photo { min-height: 420px; display: flex; flex-direction: column; justify-content: flex-end; }
+  .bg-champ-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 18%; z-index: 0; }
+  .bg-champ.photo::before { content: ''; position: absolute; inset: 0; z-index: 1; background: linear-gradient(180deg, rgba(0,0,0,.35) 0%, rgba(0,0,0,0) 25%, rgba(0,0,0,0) 45%, color-mix(in srgb, var(--c) 60%, #000) 100%); }
+  .bg-champ.photo .bg-champ-k { position: absolute; top: 16px; left: 0; right: 0; }
+  .bg-champ-cr { font-size: .62rem; opacity: .75; margin-top: 8px !important; }
+  .bg-champ-cr:empty { display: none; }
   .bg-champ-k { font-weight: 900; letter-spacing: .08em; font-size: .95rem; opacity: .95; }
   .bg-champ .bg-champ-mono { position: absolute; inset: 0; display: grid; place-items: center; font-size: 13rem; font-weight: 900; opacity: .1; line-height: 1; }
   .bg-champ .bg-champ-n { font-size: clamp(2.2rem, 11vw, 3.6rem); font-weight: 900; line-height: 1.1; margin: 10px 0 6px; text-shadow: 0 3px 12px rgba(0,0,0,.2); word-break: keep-all; }
@@ -653,8 +710,13 @@ const data = { groups: groups.map((g) => ({ ...g, h: g.hub ? href(lang, `artist/
   .bg-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin: 12px 0 0; }
   .bg-links :global(a) { display: inline-block; padding: 8px 14px; border-radius: 12px; border: 1px solid var(--accent); color: var(--accent); background: var(--panel); font-weight: 800; font-size: .9rem; text-decoration: none; }
   .bg-podium { list-style: none; padding: 0; margin: 16px auto 0; max-width: 420px; display: grid; gap: 6px; text-align: left; }
-  .bg-podium :global(li) { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 10px; padding: 8px 12px; border-radius: 12px; background: color-mix(in srgb, var(--c) 12%, var(--panel)); border-left: 5px solid var(--c); }
+  .bg-podium :global(li) { display: grid; grid-template-columns: auto auto 1fr auto; align-items: center; gap: 10px; padding: 8px 12px; border-radius: 12px; background: color-mix(in srgb, var(--c) 12%, var(--panel)); border-left: 5px solid var(--c); }
   .bg-podium :global(li i) { font-style: normal; font-size: 1.2rem; } .bg-podium :global(li small) { color: var(--muted); }
+  .bg :global(.av) { width: 34px; height: 34px; border-radius: 50%; object-fit: cover; object-position: 50% 18%; display: grid; place-items: center; background: var(--c); color: #fff; font-weight: 900; font-size: .9rem; flex: none; }
+  .bg-table :global(td:nth-child(2) .av) { float: left; margin: 2px 10px 0 0; }
+  .bg-credits { margin-top: 24px; font-size: .82rem; color: var(--muted); }
+  .bg-credits summary { cursor: pointer; font-weight: 700; }
+  .bg-credits ul { padding-left: 1.2em; } .bg-credits li { margin: 2px 0; }
   .bg-bracket { margin: 14px auto 0; max-width: 520px; text-align: left; border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px; }
   .bg-bracket summary { font-weight: 800; cursor: pointer; }
   .bg-bracket :global(h3) { font-size: .9rem; margin: 12px 0 4px; color: var(--accent); }
