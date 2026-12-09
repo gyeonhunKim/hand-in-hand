@@ -162,26 +162,32 @@ def make(slug, out_root=None, ext='png', lang='en', width=None, out_dir=None):
     (out / 'caption.txt').write_text('\n'.join(lines), encoding='utf-8')
     return out, total
 
+def site_cards(slug):
+    """Cards for the site (one post): returns the log line."""
+    # Only already-published posts: scheduled ones must not appear on the site early.
+    from datetime import datetime, timezone
+    fm = frontmatter((ROOT / 'src/content/posts' / slug / 'en.md').read_text(encoding='utf-8'))
+    when = datetime.fromisoformat(fm['pubDate'].replace('Z', '+00:00'))
+    if when.tzinfo is None: when = when.replace(tzinfo=timezone.utc)
+    if fm['draft'] or when > datetime.now(timezone.utc): return f'{slug}: not published yet, skipped'
+    out, n = make(slug, ROOT / 'public/ig', 'jpg')  # English 1080 px JPEG for Instagram
+    done = []
+    for lang in SITE_LANGS:  # 600 px WebP for the post page: public/ig/<slug>/<lang>/NN.webp
+        o, k = make(slug, ext='webp', lang=lang, width=600, out_dir=ROOT / 'public/ig' / slug / lang)
+        if k: done.append(lang)
+    return f'{slug}: {n} cards; site: {", ".join(done)}'
+
 if __name__ == '__main__':
     args = sys.argv[1:]
     site = '--site' in args
     args = [a for a in args if a != '--site']
     has_words = lambda p: re.search(r'^words:\s*\[\s*"', (p / 'en.md').read_text(encoding='utf-8'), re.M)
     slugs = args or sorted(p.name for p in (ROOT / 'src/content/posts').iterdir() if (p / 'en.md').exists() and has_words(p))
-    for slug in slugs:
-        if site:
-            # Only already-published posts: scheduled ones must not appear on the site early.
-            from datetime import datetime, timezone
-            fm = frontmatter((ROOT / 'src/content/posts' / slug / 'en.md').read_text(encoding='utf-8'))
-            when = datetime.fromisoformat(fm['pubDate'].replace('Z', '+00:00'))
-            if when.tzinfo is None: when = when.replace(tzinfo=timezone.utc)
-            if fm['draft'] or when > datetime.now(timezone.utc): print(f'{slug}: not published yet, skipped'); continue
-        if site:
-            out, n = make(slug, ROOT / 'public/ig', 'jpg')  # English 1080 px JPEG for Instagram
-            done = []
-            for lang in SITE_LANGS:  # 600 px WebP for the post page: public/ig/<slug>/<lang>/NN.webp
-                o, k = make(slug, ext='webp', lang=lang, width=600, out_dir=ROOT / 'public/ig' / slug / lang)
-                if k: done.append(lang)
-            print(f'{slug}: {n} cards; site: {", ".join(done)}')
-        else:
+    if site:
+        # Each post's cards are independent: draw them on all CPU cores (same files, same log order).
+        import multiprocessing
+        with multiprocessing.Pool() as pool:
+            for line in pool.imap(site_cards, slugs): print(line)
+    else:
+        for slug in slugs:
             out, n = make(slug); print(f'{slug}: {n} cards')
