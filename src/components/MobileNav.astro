@@ -93,13 +93,40 @@ const groups: { title: string; items: { to: string; icon: string; label: string;
     document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !sheet.hidden) set(false); });
     addEventListener('pageshow', () => { if (!sheet.hidden) set(false); });
   }
+
+  // AdSense bottom anchor ad: never touch the ad; move the tab bar up above it while it is shown
+  // (and back down when it is closed or collapsed). The gap is --bnav-ad on <html>; --bnav-h includes it.
+  const root = document.documentElement;
+  const mq = matchMedia('(max-width: 760px)');
+  let adH = -1, tick = 0;
+  const measure = () => {
+    tick = 0;
+    let h = 0;
+    if (mq.matches) {
+      document.querySelectorAll<HTMLElement>('ins.adsbygoogle[data-anchor-status], ins.adsbygoogle[data-anchor-shown]').forEach((ad) => {
+        const cs = getComputedStyle(ad);
+        if (cs.position !== 'fixed' || cs.display === 'none' || cs.visibility === 'hidden') return;
+        const r = ad.getBoundingClientRect();
+        if (r.height > 0 && r.bottom >= innerHeight - 2 && r.top < innerHeight && r.top > innerHeight / 2) h = Math.max(h, innerHeight - r.top);
+      });
+    }
+    h = Math.round(h);
+    if (h !== adH) { adH = h; h ? root.style.setProperty('--bnav-ad', h + 'px') : root.style.removeProperty('--bnav-ad'); dispatchEvent(new Event('resize')); } // resize: ChatBuddy re-lifts
+  };
+  const later = () => { if (!tick) tick = requestAnimationFrame(measure); };
+  const ro = 'ResizeObserver' in window ? new ResizeObserver(later) : null;
+  const seen = new WeakSet<Element>();
+  const watch = () => document.querySelectorAll('ins.adsbygoogle').forEach((el) => { if (ro && !seen.has(el)) { seen.add(el); ro.observe(el); } });
+  new MutationObserver(() => { watch(); later(); }).observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ['data-anchor-status', 'data-anchor-shown', 'style', 'aria-hidden'] });
+  addEventListener('resize', later); addEventListener('scroll', later, { passive: true });
+  watch(); measure();
 </script>
 <style is:global>
   .bnav, .bsheet { display:none; }
   @media (max-width: 760px) {
-    :root { --bnav-h: calc(58px + env(safe-area-inset-bottom)); }
+    :root { --bnav-bar: calc(58px + env(safe-area-inset-bottom)); --bnav-ad: 0px; --bnav-h: calc(var(--bnav-bar) + var(--bnav-ad)); }
     body { padding-bottom: var(--bnav-h); }
-    .bnav { display:flex; position:fixed; left:0; right:0; bottom:0; z-index:45; height:var(--bnav-h); padding:0 4px env(safe-area-inset-bottom);
+    .bnav { display:flex; position:fixed; left:0; right:0; bottom:var(--bnav-ad); z-index:45; height:var(--bnav-bar); padding:0 4px env(safe-area-inset-bottom);
       background:rgba(255,255,255,.96); backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px); border-top:1px solid var(--line); box-shadow:0 -4px 18px rgba(0,0,0,.05); }
     .bn { flex:1; min-width:0; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:1px; padding:0; border:0; background:none; font:inherit;
       color:var(--muted); text-decoration:none; font-size:.68rem; font-weight:700; line-height:1.2; cursor:pointer; -webkit-tap-highlight-color:transparent; }
