@@ -356,5 +356,103 @@
     "why_ko": "M14 한 정거장, 기차 편리"
    }
   ]
+ },
+ "jakarta": {
+  "en": "Jakarta",
+  "ko": "자카르타",
+  "q": "Jakarta",
+  "areas": [
+   {
+    "en": "Senayan",
+    "ko": "스나얀",
+    "q": "Senayan, Jakarta",
+    "why_en": "walk to GBK Stadium",
+    "why_ko": "GBK 스타디움까지 걸어서"
+   },
+   {
+    "en": "Ancol",
+    "ko": "안촐",
+    "q": "Ancol, North Jakarta",
+    "why_en": "closest to JIS and Beach City Stadium",
+    "why_ko": "JIS·비치 시티 스타디움과 가장 가까움"
+   },
+   {
+    "en": "Kelapa Gading",
+    "ko": "클라파 가딩",
+    "q": "Kelapa Gading, Jakarta",
+    "why_en": "North Jakarta base for JIS, malls and food",
+    "why_ko": "JIS 가는 북자카르타 거점, 쇼핑몰·맛집"
+   }
+  ]
+ },
+ "manila": {
+  "en": "Manila",
+  "ko": "마닐라",
+  "q": "Manila",
+  "areas": [
+   {
+    "en": "Pasay (Bay Area)",
+    "ko": "파사이(베이 에어리어)",
+    "q": "Pasay, Metro Manila",
+    "why_en": "walk to SM Mall of Asia Arena",
+    "why_ko": "SM 몰 오브 아시아 아레나까지 걸어서"
+   },
+   {
+    "en": "Quezon City",
+    "ko": "케손시티",
+    "q": "Quezon City",
+    "why_en": "closest side of Manila for Bulacan (NLEX)",
+    "why_ko": "불라칸 가기 가장 가까운 쪽(NLEX)"
+   },
+   {
+    "en": "Cubao (Araneta City)",
+    "ko": "쿠바오(아라네타 시티)",
+    "q": "Cubao, Quezon City",
+    "why_en": "walk to New Frontier Theater, MRT-3 and LRT-2",
+    "why_ko": "뉴 프론티어 시어터까지 걸어서, MRT-3·LRT-2"
+   }
+  ]
+ },
+ "mumbai": {
+  "en": "Mumbai",
+  "ko": "뭄바이",
+  "q": "Mumbai",
+  "areas": [
+   {
+    "en": "Lower Parel",
+    "ko": "로어 파렐",
+    "q": "Lower Parel, Mumbai",
+    "why_en": "next to Mahalaxmi Racecourse",
+    "why_ko": "마할락슈미 경마장 바로 옆"
+   },
+   {
+    "en": "Worli",
+    "ko": "워를리",
+    "q": "Worli, Mumbai",
+    "why_en": "short ride to Mahalaxmi, sea views",
+    "why_ko": "마할락슈미까지 금방, 바다 전망"
+   }
+  ]
+ },
+ "new-delhi": {
+  "en": "New Delhi",
+  "ko": "뉴델리",
+  "q": "New Delhi",
+  "areas": [
+   {
+    "en": "Aerocity",
+    "ko": "에어로시티",
+    "q": "Aerocity, New Delhi",
+    "why_en": "Airport Express line to Yashobhoomi",
+    "why_ko": "공항 익스프레스로 야쇼부미까지"
+   },
+   {
+    "en": "Dwarka",
+    "ko": "드와르카",
+    "q": "Dwarka, New Delhi",
+    "why_en": "closest to Yashobhoomi",
+    "why_ko": "야쇼부미와 가장 가까움"
+   }
+  ]
  }
 }

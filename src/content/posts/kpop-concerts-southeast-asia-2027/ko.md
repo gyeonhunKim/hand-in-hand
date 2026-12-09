@@ -6,6 +6,7 @@ sticker: tower
 image: /photos/art-tickets-blue.webp
 live: true
 pubDate: 2026-12-03T12:20:00Z
+updatedDate: 2026-12-09T05:50:00Z
 words: ["tiketing", "ttechang", "eungwonbong"]
 sources:
   - { title: "Ticketmaster: BTS ARIRANG 아시아·호주 공연장 발표", url: "https://discover.ticketmaster.com.au/music/bts-reveal-venues-and-on-sale-details-for-asia-and-australia-legs-of-bts-world-tour-arirang-21726" }
@@ -36,12 +37,12 @@ sources:
 - **엔하이픈 Blood Saga:** 2027년 3월 14일, 내셔널 스타디움
 
 ### 🇮🇩 자카르타
-- **BTS ARIRANG:** 2026년 12월 26\~27일
+- **BTS ARIRANG:** 2026년 12월 26, 27, 29일, GBK 메인 스타디움 (3회차 추가)
 - **엔하이픈 Blood Saga:** 2027년 1월 23일, 자카르타 국제경기장
 - **TXT STEAL THE WIND:** 2027년 3월 20일
 
 ### 🇵🇭 마닐라 근교
-- **BTS ARIRANG:** 2027년 3월 13\~14일, 필리핀 스포츠 스타디움(불라칸). 아시아 투어 마지막 공연
+- **BTS ARIRANG:** 2027년 3월 13, 14, 16일, 필리핀 스포츠 스타디움(불라칸). 아시아 투어 마지막 공연
 
 <figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="콘서트장의 응원봉 물결" loading="lazy" /><figcaption>콘서트장의 응원봉 물결. 일러스트: KChingu</figcaption></figure>
 
@@ -54,7 +55,7 @@ sources:
 | 1월 23일 | 엔하이픈 | 자카르타 |
 | 2월 27일 | 태연 | 방콕 |
 | 3월 13일 | TXT | 쿠알라룸푸르 |
-| 3월 13\~14일 | BTS | 불라칸 (마닐라 근교) |
+| 3월 13, 14, 16일 | BTS | 불라칸 (마닐라 근교) |
 | 3월 14일 | 엔하이픈 | 싱가포르 |
 | 3월 20일 | TXT | 자카르타 |
 
@@ -70,5 +71,7 @@ sources:
 🇰🇷 **공연 용어:** **티켓팅** · **떼창** · **응원봉** · **막콘** (투어 마지막 공연)
 
 </div>
+
+나라별 날짜·공연장·숙소 정리: [인도네시아 2027](/ko/posts/kpop-concerts-indonesia-2027/) · [필리핀 2027](/ko/posts/kpop-concerts-philippines-2027/) · [인도 2027](/ko/posts/kpop-concerts-india-2027/)
 
 다른 지역: [2027 미국 K-pop 콘서트](/ko/posts/kpop-concerts-usa-2027/) · [2027 유럽 K-pop 콘서트](/ko/posts/kpop-concerts-europe-2027/) · 서울 공연이 꿈이라면: [서울 콘서트장 가는 법과 숙소](/ko/posts/seoul-kpop-concert-venues-where-to-stay/) · 엔하이픈 입문: [정원은 누구?](/ko/posts/who-is-enhypen-jungwon/)
