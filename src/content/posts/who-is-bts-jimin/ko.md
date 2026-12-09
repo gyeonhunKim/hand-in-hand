@@ -106,3 +106,5 @@ sources:
 더 보기: [방탄소년단 입문](/ko/posts/who-are-bts/) · [RM](/ko/posts/who-is-bts-rm/) · [진](/ko/posts/who-is-bts-jin/) · [뷔](/ko/posts/who-is-bts-v/) · [정국](/ko/posts/who-is-bts-jungkook/) · [한국 BTS 성지](/ko/posts/bts-places-in-korea-army-guide/)
 
 *공식 발표와 주요 언론 기준으로 정리했어요 (출처 참고).*
+
+🎫 **방탄소년단 공연 보러 가기:** 날짜·공연장·숙소 정리: [인도네시아 2027](/ko/posts/kpop-concerts-indonesia-2027/) · [필리핀 2027](/ko/posts/kpop-concerts-philippines-2027/) · [동남아 2027](/ko/posts/kpop-concerts-southeast-asia-2027/)

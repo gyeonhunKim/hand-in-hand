@@ -8,6 +8,7 @@ sticker: tower
 image: /photos/art-tickets-green.webp
 live: true
 pubDate: 2026-12-09T05:35:00Z
+updatedDate: 2026-12-09T07:00:00Z
 words: ["tiketing", "ttechang", "eungwonbong"]
 sources:
   - { title: "Philstar: BTS 필리핀 ARIRANG 3회차 추가", url: "https://www.philstar.com/headlines/2026/06/17/2535886/bts-adds-3rd-day-philippine-arirang-stop" }
@@ -27,6 +28,7 @@ sources:
 | 언제 | 누구 | 어디 |
 |---|---|---|
 | 1월 29일 | **캣츠아이** THE WILDWORLD TOUR | SM 몰 오브 아시아 아레나, 파사이 |
+| 1월 30\~31일 | **아이유** 2027 월드투어 | 필리핀 스포츠 스타디움, 불라칸 |
 | 2월 7일 | **캣츠아이** THE WILDWORLD TOUR | SM 시사이드 아레나, 세부 |
 | 2월 20일 | **빅뱅** XX : COSMOS (20주년) | SMDC 페스티벌 그라운즈, 파라냐케 |
 | 2월 20일 | **영케이**(데이식스) YOUNGEST | 뉴 프론티어 시어터, 케손시티 |
@@ -41,6 +43,10 @@ BTS가 약 10년 만에 필리핀에 가요. 아시아 투어 마지막 도시�
 - **가는 법:** 필리핀 아레나 바로 옆이고, 마닐라에서 NLEX로 북쪽 약 30km예요. 공연 끝나고 돌아오는 길을 미리 정해 두세요. 경기장 공연 뒤 교통 체증은 몇 시간 걸릴 수 있어요. 공식 셔틀이나 일행끼리 밴을 잡는 게 가장 안전해요.
 
 BTS 2026\~2027 활동이 궁금하면: [BTS ARIRANG 정리](/ko/posts/bts-arirang-explained/) · [한국의 BTS 성지](/ko/posts/bts-places-in-korea-army-guide/)
+
+## 아이유 2027 월드투어 (1월 30\~31일, 불라칸)
+
+아이유 2027 투어가 방콕 다음으로 필리핀에 와요. **2027년 1월 30, 31일**, 불라칸 **필리핀 스포츠 스타디움**으로 보도됐어요(3월 BTS와 같은 경기장이에요. 매체마다 공연장이 달라서 주최사 공지를 확인하세요). 가격과 예매 일정은 이 글을 쓰는 시점엔 아직이에요. 전체 도시: [아이유 2027 월드투어](/ko/posts/iu-world-tour-2027/)
 
 ## 빅뱅 XX : COSMOS (2월 20일, 파라냐케)
 
@@ -80,6 +86,9 @@ BTS 2026\~2027 활동이 궁금하면: [BTS ARIRANG 정리](/ko/posts/bts-ariran
 
 **빅뱅 마닐라 콘서트는 언제예요?**
 2027년 2월 20일(토) 오후 7시, 파라냐케 SMDC 페스티벌 그라운즈예요.
+
+**아이유 필리핀 공연은 언제예요?**
+2027년 1월 30, 31일 불라칸이에요. 2027 월드투어 일정이에요.
 
 **캣츠아이가 필리핀에 오나요?**
 네. 2027년 1월 29일 SM 몰 오브 아시아 아레나, 2월 7일 세부 SM 시사이드 아레나예요.

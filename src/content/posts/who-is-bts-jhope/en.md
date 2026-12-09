@@ -77,3 +77,5 @@ He chose the name to be a source of hope for fans, and it fits: in BTS he leads 
 **When did j-hope finish military service?** 17 October 2024.
 
 More BTS: [Who are BTS](/posts/who-are-bts/) · [RM](/posts/who-is-bts-rm/) · [Jin](/posts/who-is-bts-jin/) · [SUGA](/posts/who-is-bts-suga/) · [Jimin](/posts/who-is-bts-jimin/) · [V](/posts/who-is-bts-v/) · [Jung Kook](/posts/who-is-bts-jungkook/)
+
+🎫 **See BTS live:** dates, venues and where to stay in our concert guides: [Indonesia 2027](/posts/kpop-concerts-indonesia-2027/) · [Philippines 2027](/posts/kpop-concerts-philippines-2027/) · [Southeast Asia 2027](/posts/kpop-concerts-southeast-asia-2027/)

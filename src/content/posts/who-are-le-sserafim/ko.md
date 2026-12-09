@@ -60,3 +60,5 @@ sources:
 그룹마다 하루 한 표: [르세라핌에 투표하기](/ko/vote/#le-sserafim).
 
 더 보기: [아이브 총정리](/ko/posts/who-are-ive/) · [있지 총정리](/ko/posts/who-are-itzy/) · [에스파 닝닝](/ko/posts/who-is-aespa-ningning/)
+
+🎫 **르세라핌 공연 보러 가기:** 날짜·공연장·숙소 정리: [인도 2027](/ko/posts/kpop-concerts-india-2027/)

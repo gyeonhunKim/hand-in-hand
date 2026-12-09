@@ -96,3 +96,5 @@ Fans argue about this a lot. The answer we'd give: KATSEYE is a **global pop gro
 **When is KATSEYE's Seoul concert?** 4 February 2027 at KSPO DOME, their first-ever concert in Korea.
 
 More: [Who are ILLIT?](/posts/who-are-illit/) · [Who are LE SSERAFIM?](/posts/who-are-le-sserafim/) · [Who are ITZY?](/posts/who-are-itzy/)
+
+🎫 **See KATSEYE live:** dates, venues and where to stay in our concert guides: [India 2027](/posts/kpop-concerts-india-2027/) · [Philippines 2027](/posts/kpop-concerts-philippines-2027/)

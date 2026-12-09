@@ -60,3 +60,5 @@ sources:
 One vote per group per day: [vote for LE SSERAFIM](/vote/#le-sserafim).
 
 More: [IVE explained](/posts/who-are-ive/) · [ITZY explained](/posts/who-are-itzy/) · [aespa's Ningning](/posts/who-is-aespa-ningning/)
+
+🎫 **See LE SSERAFIM live:** dates, venues and where to stay in our concert guides: [India 2027](/posts/kpop-concerts-india-2027/)

@@ -62,3 +62,5 @@ Dreamy concepts, songs about growing up, and five members who have been together
 One vote per group per day: [vote for TXT](/vote/#txt).
 
 More: [Stray Kids explained](/posts/who-are-stray-kids/) · [ATEEZ explained](/posts/who-are-ateez/) · [K-pop generations explained](/posts/kpop-generations-explained/)
+
+🎫 **See TXT live:** dates, venues and where to stay in our concert guides: [Indonesia 2027](/posts/kpop-concerts-indonesia-2027/) · [India 2027](/posts/kpop-concerts-india-2027/) · [Europe 2027](/posts/kpop-concerts-europe-2027/) · [Golden Disc Awards 2027](/posts/golden-disc-awards-2027/)

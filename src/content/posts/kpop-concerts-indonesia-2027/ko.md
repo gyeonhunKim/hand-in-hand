@@ -1,8 +1,8 @@
 ---
 title: "2026~2027 인도네시아 K-pop 콘서트: BTS GBK, 빅뱅, 엔하이픈, 악뮤, TXT, 아이유 (자카르타 일정·예매)"
 seoTitle: "자카르타 K-pop 콘서트 일정 2026~2027"
-description: "이번 겨울과 2027년 자카르타에서 확정된 K-pop 공연: BTS ARIRANG GBK(12/26, 27, 29), 빅뱅 JIS(1/16), 엔하이픈 JIS(1/23), 악뮤(1/23), TXT(3/20), 아이유(5월, 보도). 공연장, 가격, 예매처, 팁."
-seoDescription: "자카르타 K-pop: BTS GBK(12/26·27·29), 빅뱅·엔하이픈 JIS(1월), 악뮤, TXT(3/20), 아이유(5월, 보도). 공연장, 가격, 예매."
+description: "이번 겨울과 2027년 자카르타에서 확정된 K-pop 공연: BTS ARIRANG GBK(12/26, 27, 29), 빅뱅 JIS(1/16), 엔하이픈 JIS(1/23), 악뮤(1/23), TXT(3/20), 아이유(5/8~9). 공연장, 가격, 예매처, 팁."
+seoDescription: "자카르타 K-pop: BTS GBK(12/26·27·29), 빅뱅·엔하이픈 JIS(1월), 악뮤, TXT(3/20), 아이유(5/8~9). 공연장, 가격, 예매."
 category: idols
 sticker: tower
 image: /photos/art-tickets-blue.webp
@@ -17,6 +17,7 @@ sources:
   - { title: "Indonesia Travel: 엔하이픈 Blood Saga 자카르타", url: "https://www.indonesia.travel/gb-en/events/event-detail/enhypen-jakarta/" }
   - { title: "SAYS: 악뮤 2027 아시아 투어 일정", url: "https://says.com/my/art-and-music/k-pop-duo-akmu-to-perform-in-kl-in-march-2027" }
   - { title: "kumparan: TXT 2027년 3월 20일 자카르타 공연, 가격과 예매", url: "https://kumparan.com/kumparanhits/txt-bakal-konser-lagi-di-jakarta-20-maret-2027-ini-harga-dan-cara-beli-tiketnya-28f4nCoFNCx" }
+  - { title: "Soompi: 아이유 2027 월드투어 날짜와 도시 발표", url: "https://www.soompi.com/article/1889538wpp/iu-announces-dates-and-cities-for-2027-world-tour" }
   - { title: "CNBC Indonesia: 아이유 2027 월드투어, 자카르타 JIS 2회", url: "https://www.cnbcindonesia.com/lifestyle/20261124171831-33-788045/iu-umumkan-world-tour-2027-jakarta-kebagian-2-hari-konser-di-jis" }
 ---
 지금 동남아에서 K-pop 공연이 제일 많은 도시는 자카르타예요. 이번 달 BTS가 GBK에서, 1월엔 빅뱅과 엔하이픈이 JIS에서 공연해요. **2026년 12월 9일 기준**으로 정리했어요. 🇮🇩
@@ -32,7 +33,7 @@ sources:
 | 2027년 1월 23일 | **엔하이픈** BLOOD SAGA | 자카르타 국제경기장(JIS) |
 | 2027년 1월 23일 | **악뮤** ASIA TOUR 2027 | 더 카사블랑카 홀 |
 | 2027년 3월 20일 | **TXT** STEAL THE WIND | 비치 시티 국제경기장, 안촐 |
-| 2027년 5월 8\~9일 | **아이유** (보도) | 자카르타 국제경기장(JIS) |
+| 2027년 5월 8\~9일 | **아이유** 2027 월드투어 | 자카르타 국제경기장(JIS) |
 
 ## BTS ARIRANG (12월 26, 27, 29일, GBK)
 
@@ -56,9 +57,9 @@ sources:
 
 빅히트 뮤직이 2026년 11월 30일 위버스로 자카르타 공연을 발표했어요. **2027년 3월 20일(토)**, 북자카르타 안촐의 **비치 시티 국제경기장**이에요. 예매는 **Tiket.com**, 보도된 가격은 **Rp3,500,000(VIP A/B 스탠딩)**, **Rp3,750,000(VVIP)** 등이에요.
 
-## 아이유 (5월 8\~9일, 보도)
+## 아이유 (5월 8\~9일, JIS)
 
-CNBC 인도네시아가 2026년 11월 24일, 아이유 2027 월드투어에 **2027년 5월 8, 9일 JIS 2회 공연**이 있다고 보도했어요(EDAM 엔터테인먼트). 가격과 예매 일정은 아직이에요. 공식 일정이 나오면 업데이트할게요.
+이담엔터테인먼트가 2026년 11월 23일 아이유 2027 월드투어를 발표했는데, 자카르타가 1차 일정 마지막 도시예요. **2027년 5월 8, 9일 JIS 2회 공연**이에요. 가격과 예매 일정은 이 글을 쓰는 시점엔 아직이에요. 전체 일정: [아이유 2027 월드투어](/ko/posts/iu-world-tour-2027/)
 
 <figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="콘서트장의 응원봉 물결" loading="lazy" /><figcaption>콘서트장의 응원봉 물결. 일러스트: KChingu</figcaption></figure>
 
@@ -83,7 +84,7 @@ CNBC 인도네시아가 2026년 11월 24일, 아이유 2027 월드투어에 **20
 2026년 12월 26, 27, 29일, 겔로라 붕 카르노(GBK) 메인 스타디움이에요. Tiket.com에서 팔렸고 매진으로 보도됐어요.
 
 **2027년 JIS에서 하는 K-pop 공연은?**
-빅뱅 1월 16일, 엔하이픈 1월 23일, 아이유 2027년 5월 8\~9일(CNBC 인도네시아 보도, 공식 일정 대기)이에요.
+빅뱅 1월 16일, 엔하이픈 1월 23일, 아이유 2027년 5월 8\~9일이에요.
 
 **엔하이픈 자카르타 티켓 가격은?**
 Loket.com에서 Rp1,450,000(CAT 7)부터 Rp3,650,000(VIP A·B)까지예요. 세금과 수수료는 별도예요.

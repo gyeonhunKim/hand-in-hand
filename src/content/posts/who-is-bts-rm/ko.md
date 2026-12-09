@@ -77,3 +77,5 @@ sources:
 **전역일은?** 2025년 6월, 뷔와 같은 날.
 
 더 보기: [방탄소년단 입문](/ko/posts/who-are-bts/) · [진](/ko/posts/who-is-bts-jin/) · [슈가](/ko/posts/who-is-bts-suga/) · [제이홉](/ko/posts/who-is-bts-jhope/) · [지민](/ko/posts/who-is-bts-jimin/) · [뷔](/ko/posts/who-is-bts-v/) · [정국](/ko/posts/who-is-bts-jungkook/)
+
+🎫 **방탄소년단 공연 보러 가기:** 날짜·공연장·숙소 정리: [인도네시아 2027](/ko/posts/kpop-concerts-indonesia-2027/) · [필리핀 2027](/ko/posts/kpop-concerts-philippines-2027/) · [동남아 2027](/ko/posts/kpop-concerts-southeast-asia-2027/)

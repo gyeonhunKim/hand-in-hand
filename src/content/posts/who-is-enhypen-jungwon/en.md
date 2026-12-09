@@ -64,3 +64,5 @@ If you're in Seoul around his birthday, look for **생일 카페** (*saengil kap
 1. Watch the debut MV above, then the *I-LAND* finale clips.
 2. Search "정원 직캠" for his solo fancams.
 3. Going to a show? Learn the chants first: [K-pop concert etiquette & fanchants](/posts/kpop-concert-etiquette-fanchant/).
+
+🎫 **See ENHYPEN live:** dates, venues and where to stay in our concert guides: [Indonesia 2027](/posts/kpop-concerts-indonesia-2027/) · [India 2027](/posts/kpop-concerts-india-2027/) · [Europe 2027](/posts/kpop-concerts-europe-2027/) · [Southeast Asia 2027](/posts/kpop-concerts-southeast-asia-2027/)

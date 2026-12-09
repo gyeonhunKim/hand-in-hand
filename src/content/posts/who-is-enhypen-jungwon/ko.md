@@ -64,3 +64,5 @@ sources:
 1. 위 데뷔곡 뮤비를 보고 *I-LAND* 파이널 영상을 보세요.
 2. "정원 직캠"으로 검색해 개인 직캠을 보세요.
 3. 공연 간다면 응원법부터: [K-pop 콘서트 매너와 응원법](/ko/posts/kpop-concert-etiquette-fanchant/).
+
+🎫 **엔하이픈 공연 보러 가기:** 날짜·공연장·숙소 정리: [인도네시아 2027](/ko/posts/kpop-concerts-indonesia-2027/) · [인도 2027](/ko/posts/kpop-concerts-india-2027/) · [유럽 2027](/ko/posts/kpop-concerts-europe-2027/) · [동남아 2027](/ko/posts/kpop-concerts-southeast-asia-2027/)

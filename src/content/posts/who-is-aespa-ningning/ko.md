@@ -54,3 +54,5 @@ sources:
 3. 콘서트 전 응원법: [K-pop 콘서트 매너와 응원법](/ko/posts/kpop-concert-etiquette-fanchant/)
 
 더 보기: [엔하이픈 니키는 누구?](/ko/posts/who-is-enhypen-ni-ki/) · [K-pop 세대 정리](/ko/posts/kpop-generations-explained/)
+
+🎫 **에스파 공연 보러 가기:** 날짜·공연장·숙소 정리: [유럽 2027](/ko/posts/kpop-concerts-europe-2027/)
