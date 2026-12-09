@@ -1,0 +1,243 @@
+[
+ {
+  "id": "seoul-palaces",
+  "path": "/posts/seoul-palaces-guide/",
+  "kind": "photo",
+  "photo": "kto-gyeongbokgung",
+  "credit": "KTO / 김창수 (KOGL Type 1)",
+  "label": "SEOUL TRAVEL",
+  "head": "Seoul's 5 Palaces",
+  "sub": "Which one to visit, free entry in hanbok & guard ceremony times",
+  "title": "Seoul Palaces Guide: Which of the 5 to Visit + Free Hanbok Entry",
+  "desc": "Gyeongbokgung, Changdeokgung, Deoksugung, Changgyeonggung or Gyeonghuigung? A Korean explains which Seoul palace to visit, how free entry in hanbok works and when to see the royal guard ceremony. Save for your Korea trip. Photo: Korea Tourism Organization / 김창수 (KOGL Type 1)"
+ },
+ {
+  "id": "gyeongju",
+  "path": "/posts/gyeongju-travel-guide/",
+  "kind": "photo",
+  "photo": "kto-bulguksa",
+  "credit": "KTO / 윤석운 (KOGL Type 1)",
+  "label": "KOREA TRAVEL",
+  "head": "Gyeongju in 2 Days",
+  "sub": "Bulguksa, Silla tombs, Wolji Pond at night & where to stay",
+  "title": "Gyeongju Travel Guide: 2-Day Itinerary, Bulguksa & Where to Stay",
+  "desc": "Gyeongju, Korea's 1,000-year Silla capital: how to get there by KTX or from Busan, a 2-day itinerary (royal tombs, Cheomseongdae, Wolji Pond at night, Bulguksa, Seokguram), where to stay and what to eat. Photo: Korea Tourism Organization / 윤석운 (KOGL Type 1)"
+ },
+ {
+  "id": "jeonju",
+  "path": "/posts/jeonju-travel-guide/",
+  "kind": "photo",
+  "photo": "kto-jeonju-hanok",
+  "credit": "KTO / 김찬영 (KOGL Type 1)",
+  "label": "KOREA TRAVEL",
+  "head": "Jeonju Hanok Village",
+  "sub": "Easy day trip from Seoul + the bibimbap city's must-eats",
+  "title": "Jeonju Hanok Village: Day Trip from Seoul & What to Eat",
+  "desc": "Plan a Jeonju day trip from Seoul: the KTX, 700 traditional hanok houses, hanbok photo spots and the food Jeonju is famous for (bibimbap, kongnamul gukbap, makgeolli alleys). Written by a Korean. Photo: Korea Tourism Organization / 김찬영 (KOGL Type 1)",
+  "anchor": 1
+ },
+ {
+  "id": "hanbok",
+  "path": "/posts/hanbok-guide/",
+  "kind": "photo",
+  "photo": "kto-changdeokgung-hanbok",
+  "credit": "KTO / 서문교 (KOGL Type 1)",
+  "label": "SEOUL TRAVEL",
+  "head": "Hanbok Rental in Seoul",
+  "sub": "Prices, how it works & the palaces you enter for free",
+  "title": "Hanbok Rental in Seoul: Prices, Tips & Free Palace Entry",
+  "desc": "Want to wear hanbok in Seoul? A Korean explains how hanbok rental works near Gyeongbokgung, typical prices, what's included, photo tips and the palaces you can enter for free in hanbok. Photo: Korea Tourism Organization / 서문교 (KOGL Type 1)"
+ },
+ {
+  "id": "budget",
+  "path": "/posts/korea-travel-budget/",
+  "kind": "photo",
+  "photo": "kto-samgyeopsal",
+  "credit": "KTO / 프레임스튜디오 (KOGL Type 1)",
+  "label": "TRIP PLANNING",
+  "head": "How Much Is a Trip to Korea?",
+  "sub": "Daily budgets for 3 travel styles, by a Korean",
+  "title": "Korea Trip Cost 2026: Daily Budget for Food, Hotels & Transport",
+  "desc": "How expensive is Korea? Real 2026 prices for hotels, food, coffee, transport and sightseeing, daily budgets for backpacker, mid-range and comfortable travellers, a sample 7-day budget and the costs people forget. Photo: Korea Tourism Organization / 프레임스튜디오 (KOGL Type 1)"
+ },
+ {
+  "id": "seoul-5-days",
+  "path": "/posts/seoul-5-day-itinerary/",
+  "kind": "photo",
+  "photo": "kto-seoul-sunset-tower",
+  "credit": "KTO / 안영관 (KOGL Type 1)",
+  "label": "SEOUL ITINERARY",
+  "head": "Seoul in 5 Days",
+  "sub": "A first-timer's day-by-day plan from a Korean",
+  "title": "Seoul Itinerary 5 Days: First-Timer's Day-by-Day Plan",
+  "desc": "Your first trip to Seoul, planned day by day: palaces and Bukchon, Myeongdong and N Seoul Tower, Hongdae, Seongsu, the Han River and a day trip, with transport tips and where to stay. By a Korean. Photo: Korea Tourism Organization / 안영관 (KOGL Type 1)"
+ },
+ {
+  "id": "march",
+  "path": "/posts/korea-in-march-guide/",
+  "kind": "photo",
+  "photo": "kto-seokchon-lake",
+  "credit": "KTO / 송승욱 (KOGL Type 1)",
+  "label": "KOREA IN SPRING",
+  "head": "Korea in March",
+  "sub": "Weather, what to wear & the first cherry blossoms",
+  "title": "Korea in March 2027: Weather, What to Wear & Early Cherry Blossoms",
+  "desc": "Visiting Korea in March? The weather and what to pack, plum and sansuyu festivals in the south, the first cherry blossoms in Jeju, Busan and Jinhae, fine dust, White Day and where to go. Photo: Korea Tourism Organization / 송승욱 (KOGL Type 1)"
+ },
+ {
+  "id": "restaurants",
+  "path": "/posts/how-koreans-find-good-restaurants/",
+  "kind": "photo",
+  "photo": "kto-gukbap",
+  "credit": "KTO / 토라이 리퍼블릭 (KOGL Type 1)",
+  "label": "EAT LIKE A LOCAL",
+  "head": "How Koreans Find Good Restaurants",
+  "sub": "The Kakao Map rating rule locals actually use",
+  "title": "How Koreans Find Good Restaurants: The Kakao Map Rating Rule",
+  "desc": "Koreans don't pick restaurants on Google reviews. A Korean shares the local secret: Kakao Map scores are brutally strict, so a high one almost guarantees a great meal. Plus how to read Naver reviews and avoid tourist traps. Photo: Korea Tourism Organization / 토라이 리퍼블릭 (KOGL Type 1)"
+ },
+ {
+  "id": "east-coast",
+  "path": "/posts/gangneung-sokcho-travel-guide/",
+  "kind": "photo",
+  "photo": "kto-heonhwaro-coast",
+  "credit": "KTO / 황성훈 (KOGL Type 1)",
+  "label": "KOREA TRAVEL",
+  "head": "Gangneung & Sokcho",
+  "sub": "Korea's east coast: Seoraksan, coffee street & beaches",
+  "title": "Gangneung & Sokcho Travel Guide: Korea's East Coast",
+  "desc": "Escape Seoul to Korea's east coast: Seoraksan National Park, Gangneung's Anmok coffee street, Jeongdongjin sunrise, seaside roads and beaches, plus how to get there and where to stay. By a Korean. Photo: Korea Tourism Organization / 황성훈 (KOGL Type 1)"
+ },
+ {
+  "id": "hometown-chachacha",
+  "path": "/posts/hometown-cha-cha-cha-filming-locations/",
+  "kind": "photo",
+  "photo": "kto-wolpo-beach",
+  "credit": "KTO / 이원직 (KOGL Type 1)",
+  "label": "K-DRAMA LOCATIONS",
+  "head": "Hometown Cha-Cha-Cha Filming Locations",
+  "sub": "Pohang addresses + a one-day route from Seoul",
+  "title": "Hometown Cha-Cha-Cha Filming Locations in Pohang (Map & Route)",
+  "desc": "Visit Gongjin from Hometown Cha-Cha-Cha in real life: the Pohang filming locations in Cheongha and Guryongpo, which scenes were shot where, how to get there from Seoul and a one-day route. Photo: Korea Tourism Organization / 이원직 (KOGL Type 1)"
+ },
+ {
+  "id": "goblin",
+  "path": "/posts/goblin-filming-locations/",
+  "kind": "photo",
+  "photo": "kto-goblin-breakwater",
+  "credit": "KTO / 김지호 (KOGL Type 1)",
+  "label": "K-DRAMA LOCATIONS",
+  "head": "Goblin Filming Locations",
+  "sub": "The red-scarf breakwater, the bookshop & the school",
+  "title": "Goblin Filming Locations: Jumunjin Breakwater, Bookshop & More",
+  "desc": "Stand where Goblin's most famous scene was filmed: the Jumunjin breakwater in Gangneung, plus the bookshop, the school and the buckwheat field, with addresses and how to visit. Photo: Korea Tourism Organization / 김지호 (KOGL Type 1)"
+ },
+ {
+  "id": "lovely-runner",
+  "path": "/posts/lovely-runner-filming-locations/",
+  "kind": "photo",
+  "photo": "kto-hwahongmun",
+  "credit": "KTO / 장재찬 (KOGL Type 1)",
+  "label": "K-DRAMA LOCATIONS",
+  "head": "Lovely Runner Filming Locations",
+  "sub": "Suwon's Haenggung-dong + a one-day route from Seoul",
+  "title": "Lovely Runner Filming Locations in Suwon: Where It Was Filmed",
+  "desc": "The Lovely Runner filming locations in Suwon's Haenggung-dong and Hwaseong Fortress: addresses, which scenes were shot where, how to get there from Seoul and a one-day route. Photo: Korea Tourism Organization / 장재찬 (KOGL Type 1)"
+ },
+ {
+  "id": "concerts-europe",
+  "path": "/posts/kpop-concerts-europe-2027/",
+  "kind": "text",
+  "label": "K-POP IN EUROPE",
+  "head": "K-pop Concerts in Europe 2027",
+  "bullets": [
+   "All confirmed dates in one list",
+   "Stray Kids, ENHYPEN, aespa, ATEEZ, TXT & more",
+   "Cities, venues & ticket tips"
+  ],
+  "theme": "music",
+  "title": "K-pop Concerts in Europe 2027: All Dates, Cities & Tickets",
+  "desc": "Every confirmed K-pop concert in Europe for 2027 in one list: Stray Kids, ENHYPEN, aespa, ATEEZ, TXT, BABYMONSTER and more, with cities, venues and ticket tips. Updated as tours are announced."
+ },
+ {
+  "id": "lightsticks",
+  "path": "/posts/kpop-lightstick-guide/",
+  "kind": "text",
+  "label": "K-POP CONCERTS",
+  "head": "K-pop Lightsticks Explained",
+  "bullets": [
+   "What a lightstick is",
+   "How concert sync works",
+   "Where to buy a real one"
+  ],
+  "theme": "idols",
+  "title": "K-pop Lightsticks Explained: Concert Sync & Where to Buy",
+  "desc": "First K-pop concert? What official lightsticks are, how Bluetooth concert sync works, how to pair yours, and where to buy a real one (not a fake). A beginner's guide by a Korean."
+ },
+ {
+  "id": "fansigns",
+  "path": "/posts/kpop-fansign-fancall-guide/",
+  "kind": "text",
+  "label": "K-POP FAN GUIDE",
+  "head": "How K-pop Fansigns Work",
+  "bullets": [
+   "In-person vs video call fansigns",
+   "How winners are picked",
+   "Tips for international fans"
+  ],
+  "theme": "beauty",
+  "title": "K-pop Fansigns & Video Call Fansigns Explained",
+  "desc": "How do K-pop fansigns and video call fansigns work? How album-buying events pick winners, what happens on the day, and tips for international fans who want to meet their idol. By a Korean."
+ },
+ {
+  "id": "weverse-bubble",
+  "path": "/posts/weverse-bubble-explained/",
+  "kind": "text",
+  "label": "K-POP FAN APPS",
+  "head": "Weverse vs Bubble",
+  "bullets": [
+   "What each app does",
+   "What it costs",
+   "Which one you actually need"
+  ],
+  "theme": "learn",
+  "title": "Weverse vs Bubble: K-pop Fan Apps, Prices & Which You Need",
+  "desc": "Weverse or Bubble: which K-pop fan app do you need? What each one does, what it costs per month and which one is worth it, explained simply by a Korean."
+ },
+ {
+  "id": "word-oppa",
+  "path": "/learn/oppa/",
+  "kind": "word",
+  "word": "oppa",
+  "label": "KOREAN WORD",
+  "title": "Oppa Meaning: What 오빠 Really Means (and Who Can Say It)",
+  "desc": "What does oppa (오빠) mean in Korean? Who can say it, who it's said to (brother, boyfriend, idol), how to pronounce it and an example sentence. Learn Korean words K-pop fans use."
+ },
+ {
+  "id": "word-saranghae",
+  "path": "/learn/saranghae/",
+  "kind": "word",
+  "word": "saranghae",
+  "label": "KOREAN WORD",
+  "title": "Saranghae Meaning: How to Say I Love You in Korean (사랑해)",
+  "desc": "사랑해 (saranghae) means I love you. Learn the casual, polite (saranghaeyo) and formal (saranghamnida) forms, how to pronounce them and when to use each one."
+ },
+ {
+  "id": "word-aegyosal",
+  "path": "/learn/aegyosal/",
+  "kind": "word",
+  "word": "aegyosal",
+  "label": "K-BEAUTY WORD",
+  "title": "Aegyosal Meaning: The Korean Under-Eye Makeup Look (애교살)",
+  "desc": "What is aegyosal (애교살)? The puffy line under your eyes that Koreans find cute and youthful, and why Korean makeup highlights it with shimmer and a soft shadow. With pronunciation and an example."
+ },
+ {
+  "id": "word-annyeonghaseyo",
+  "path": "/learn/annyeonghaseyo/",
+  "kind": "word",
+  "word": "annyeonghaseyo",
+  "label": "KOREAN WORD",
+  "title": "Annyeonghaseyo: How to Say Hello in Korean (안녕하세요)",
+  "desc": "안녕하세요 (annyeonghaseyo) is the polite way to say hello in Korean. What it literally means, how to pronounce it, when to use it vs annyeong, and a sample sentence for your Korea trip."
+ }
+]
