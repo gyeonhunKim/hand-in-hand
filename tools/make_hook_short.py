@@ -31,10 +31,65 @@ def tts(beats, voice, speed):
     k = Kokoro(f'{kd}/kokoro-v1.0.onnx', f'{kd}/voices-v1.0.bin')
     out = []
     for b in beats:
-        a, sr = k.create(b['vo'], voice=voice, speed=speed, lang='en-us')
-        assert sr == SR
-        out.append(a.astype(np.float32))
+        parts = re.split(r'\{(.+?)\}', b['vo'])  # {한국어} = said by the Korean voice
+        segs = []
+        for i, txt in enumerate(parts):
+            if not txt.strip(): continue
+            if i % 2:
+                a = ko_tts(txt)
+                segs += [np.zeros(int(0.06 * SR), np.float32), a, np.zeros(int(0.1 * SR), np.float32)]
+            else:
+                a, sr = k.create(txt.strip(), voice=voice, speed=speed, lang='en-us'); assert sr == SR
+                segs.append(a.astype(np.float32))
+        out.append(np.concatenate(segs))
     return out
+
+_KO = None
+def ko_tts(text):
+    """Korean words: Microsoft Edge neural voice (free, needs speech.platform.bing.com; voice $KO_VOICE,
+    default ko-KR-SunHiNeural), else the offline Mimic3 voice below."""
+    try:
+        import tempfile
+        tmp = tempfile.mktemp(suffix='.mp3')
+        cmd = ['edge-tts', '--voice', os.environ.get('KO_VOICE', 'ko-KR-SunHiNeural'), '--rate=-5%', '--text', text, '--write-media', tmp]
+        if os.environ.get('HTTPS_PROXY'): cmd[1:1] = ['--proxy', os.environ['HTTPS_PROXY']]
+        subprocess.run(cmd, check=True, capture_output=True, timeout=60)
+        raw = subprocess.run(['ffmpeg', '-loglevel', 'error', '-i', tmp, '-f', 'f32le', '-ac', '1', '-ar', str(SR), '-'], check=True, capture_output=True).stdout
+        a = np.frombuffer(raw, np.float32).copy()
+        nz = np.where(np.abs(a) > np.abs(a).max() * 0.03)[0]
+        if len(nz): a = a[max(0, nz[0] - 600):nz[-1] + 1500]
+        return a / max(1e-6, np.abs(a).max()) * 0.8
+    except Exception as e:
+        print('edge-tts failed, offline Korean voice:', e)
+    return ko_tts_offline(text)
+
+def ko_tts_offline(text):
+    """Korean words: Mimic3 KSS voice (vits-mimic3-ko_KO-kss_low from the sherpa-onnx GitHub releases, dir $KO_TTS_DIR,
+    default /tmp/ko/vits-mimic3-ko_KO-kss_low), phonemes from the espeak-ng that kokoro-onnx already ships."""
+    global _KO
+    import onnxruntime as ort, espeakng_loader
+    from phonemizer.backend.espeak.wrapper import EspeakWrapper
+    if _KO is None:
+        EspeakWrapper.set_library(espeakng_loader.get_library_path()); EspeakWrapper.set_data_path(espeakng_loader.get_data_path())
+        d = os.environ.get('KO_TTS_DIR', '/tmp/ko/vits-mimic3-ko_KO-kss_low')
+        tok = {}
+        for line in open(f'{d}/tokens.txt', encoding='utf-8'):
+            p = line.rstrip('\n').rsplit(' ', 1)
+            if len(p) == 2: tok[p[0] if p[0] else ' '] = int(p[1])
+        _KO = (tok, ort.InferenceSession(f'{d}/ko_KO-kss_low.onnx'))
+    tok, sess = _KO
+    from phonemizer import phonemize
+    ph = phonemize(text, language='ko', backend='espeak', preserve_punctuation=True, with_stress=True).strip()
+    ids = [tok['^']]
+    for c in ph:
+        if c in tok: ids += [tok[c], tok['_']]
+    ids.append(tok['$'])
+    a = sess.run(None, {'input': np.array([ids], dtype=np.int64), 'input_lengths': np.array([len(ids)], dtype=np.int64),
+                        'scales': np.array([0.667, 1.05, 0.8], dtype=np.float32)})[0].squeeze().astype(np.float32)
+    nz = np.where(np.abs(a) > np.abs(a).max() * 0.03)[0]
+    if len(nz): a = a[max(0, nz[0] - 600):nz[-1] + 1500]  # trim the model's long silences
+    a = np.interp(np.arange(0, len(a), 22050 / SR), np.arange(len(a)), a).astype(np.float32)
+    return a / max(1e-6, np.abs(a).max()) * 0.8
 
 def load_bg(name):
     im = Image.open(ROOT / 'public/photos' / name).convert('RGB')

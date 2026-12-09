@@ -21,7 +21,7 @@
      ]
     },
     "cap": "Goguma means *frustrating.*",
-    "vo": "Go-goo-ma. It means frustrating.",
+    "vo": "{고구마}. It means frustrating.",
     "blur": true
    },
    {
@@ -38,7 +38,7 @@
      "emoji": "💔"
     },
     "cap": "The drama couple who *never confesses?* Total goguma.",
-    "vo": "That drama couple who never confesses? Total go-goo-ma."
+    "vo": "That drama couple who never confesses? Total {고구마}."
    },
    {
     "bg": "art-ai-goguma-saida-woman.webp",
@@ -49,7 +49,7 @@
      ]
     },
     "cap": "The opposite? *Saida.* Cider!",
-    "vo": "The opposite? Sai-da. Cider!",
+    "vo": "The opposite? {사이다}. Cider!",
     "blur": true
    },
    {
@@ -66,7 +66,7 @@
      "emoji": "🤔"
     },
     "cap": "Your week: *goguma* or *saida?* Comment!",
-    "vo": "So, how's your week? Go-goo-ma, or sai-da? Tell me in the comments.",
+    "vo": "So, how's your week? {고구마}, or {사이다}? Tell me in the comments.",
     "min": 3.2
    }
   ]
@@ -114,7 +114,7 @@
      ]
     },
     "cap": "the *sky*",
-    "vo": "January. Ha-nool. The sky.",
+    "vo": "January. {하늘}.",
     "cap_y": 1480,
     "size": 88,
     "static": true,
@@ -136,7 +136,7 @@
      ]
     },
     "cap": "all good things *come*",
-    "vo": "February. Da-on. All good things come.",
+    "vo": "February. {다온}.",
     "cap_y": 1480,
     "size": 88,
     "static": true,
@@ -158,7 +158,7 @@
      ]
     },
     "cap": "*spring*",
-    "vo": "March. Bohm. Spring.",
+    "vo": "March. {봄}.",
     "cap_y": 1480,
     "size": 88,
     "static": true,
@@ -180,7 +180,7 @@
      ]
     },
     "cap": "*wings*",
-    "vo": "April. Na-reh. Wings.",
+    "vo": "April. {나래}.",
     "cap_y": 1480,
     "size": 88,
     "static": true,
@@ -202,7 +202,7 @@
      ]
     },
     "cap": "a *star*",
-    "vo": "May. Byuhl. A star.",
+    "vo": "May. {별}.",
     "cap_y": 1480,
     "size": 88,
     "static": true,
@@ -224,7 +224,7 @@
      ]
     },
     "cap": "morning *dew*",
-    "vo": "June. Ee-sool. Morning dew.",
+    "vo": "June. {이슬}.",
     "cap_y": 1480,
     "size": 88,
     "static": true,
@@ -246,7 +246,7 @@
      ]
     },
     "cap": "the *sea*",
-    "vo": "July. Ba-da. The sea.",
+    "vo": "July. {바다}.",
     "cap_y": 1480,
     "size": 88,
     "static": true,
@@ -268,7 +268,7 @@
      ]
     },
     "cap": "*always* the same",
-    "vo": "August. Han-gyul. Always the same.",
+    "vo": "August. {한결}.",
     "cap_y": 1480,
     "size": 88,
     "static": true,
@@ -290,7 +290,7 @@
      ]
     },
     "cap": "*autumn*",
-    "vo": "September. Ga-ool. Autumn.",
+    "vo": "September. {가을}.",
     "cap_y": 1480,
     "size": 88,
     "static": true,
@@ -312,7 +312,7 @@
      ]
     },
     "cap": "*sunset* glow",
-    "vo": "October. No-ool. Sunset glow.",
+    "vo": "October. {노을}.",
     "cap_y": 1480,
     "size": 88,
     "static": true,
@@ -334,7 +334,7 @@
      ]
     },
     "cap": "*pine* tree",
-    "vo": "November. Sol. Pine tree.",
+    "vo": "November. {솔}.",
     "cap_y": 1480,
     "size": 88,
     "static": true,
@@ -356,7 +356,7 @@
      ]
     },
     "cap": "*winter*",
-    "vo": "December. Gyuh-ool. Winter.",
+    "vo": "December. {겨울}.",
     "cap_y": 1480,
     "size": 88,
     "static": true,
@@ -522,7 +522,7 @@
      ]
     },
     "cap": "*Pajeon:* crispy green onion pancake",
-    "vo": "Pa-jun. A crispy green onion pancake."
+    "vo": "{파전}. A crispy green onion pancake."
    },
    {
     "bg": "art-ai-rainy-pojangmacha.webp",
@@ -541,7 +541,7 @@
      ]
     },
     "cap": "And the classic pair: *makgeolli,* rice wine",
-    "vo": "And the classic pair? Mak-guh-li. Milky rice wine."
+    "vo": "And the classic pair? {막걸리}. Milky rice wine."
    },
    {
     "bg": "kto-guryongpo-street.webp",
@@ -585,7 +585,7 @@
      ]
     },
     "cap": "= Do you need a *bag?*",
-    "vo": "Bong-too pi-ryo-ha-se-yo? Do you need a bag?"
+    "vo": "{봉투 필요하세요?} Do you need a bag?"
    },
    {
     "bg": "art-ai-convenience-store-surprise.webp",
@@ -593,7 +593,7 @@
      "emoji": "👍"
     },
     "cap": "Yes = *ne.* No thanks = *gwaenchanayo.*",
-    "vo": "Say neh, for yes. Or gwen-cha-na-yo, for no thanks."
+    "vo": "Say {네}, for yes. Or {괜찮아요}, for no thanks."
    },
    {
     "bg": "kto-hongdae.webp",
@@ -604,7 +604,7 @@
      ]
     },
     "cap": "= Want the *receipt?*",
-    "vo": "Next one. Yung-soo-jung deu-ril-kka-yo? Do you want the receipt?"
+    "vo": "Next one. {영수증 드릴까요?} Do you want the receipt?"
    },
    {
     "bg": "kto-itaewon-street.webp",
@@ -612,7 +612,7 @@
      "emoji": "😌"
     },
     "cap": "Same answer: *ne* or *gwaenchanayo*",
-    "vo": "Same answers. Neh, or gwen-cha-na-yo. Easy."
+    "vo": "Same answers. {네}, or {괜찮아요}. Easy."
    },
    {
     "bg": "art-ai-convenience-store-surprise.webp",
@@ -621,7 +621,7 @@
      "emoji": "💬"
     },
     "cap": "Save this & comment *ne!*",
-    "vo": "Save this for your Korea trip, and comment neh if you got it.",
+    "vo": "Save this for your Korea trip, and comment {네} if you got it.",
     "min": 3.0
    }
   ]
