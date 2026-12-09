@@ -52,6 +52,8 @@ sources:
 
 <figure class="photo"><img src="/photos/art-music-stage.webp" alt="A concert stage" width="1200" height="800" loading="lazy" /><figcaption>“Daechwita” and “Haegeum” both borrow from traditional Korean music. Illustration: KChingu</figcaption></figure>
 
+<div class="poll" data-q="Which SUGA / Agust D song do you love most?" data-a="Daechwita" data-b="Haegeum" data-c="People Pt.2" data-d="AMYGDALA"></div>
+
 ## The Min Yoon-gi Treatment Center
 
 In June 2025 SUGA gave **5 billion won** (about €3 million) to Severance Hospital, the largest gift from an artist in the hospital group's history, according to the hospital. The center in Sinchon offers music and social-skills therapy for children with autism; SUGA had volunteered teaching music to the children. Fans followed with their own donations.

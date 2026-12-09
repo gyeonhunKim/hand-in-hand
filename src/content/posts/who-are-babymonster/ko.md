@@ -59,6 +59,8 @@ sources:
 
 <div class="yt" data-img="/photos/cc-grp-babymonster.webp" data-id="x3eqqoZPV_E" data-artist="BABYMONSTER" data-song="CHOOM · Official MV" data-hue="330"></div>
 
+<div class="poll" data-q="베이비몬스터 최애 활동곡은?" data-a="SHEESH" data-b="DRIP" data-c="CHOOM"></div>
+
 ## 자주 묻는 질문
 
 **멤버는 몇 명?** 7명: 루카, 파리타, 아사, 아현, 라미, 로라, 치키타.

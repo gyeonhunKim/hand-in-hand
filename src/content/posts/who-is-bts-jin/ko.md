@@ -63,6 +63,8 @@ sources:
 
 가사로 한국어 공부: [BTS 노래로 한국어 배우기](/ko/posts/learn-korean-with-bts-songs/)
 
+<div class="poll" data-q="제일 좋아하는 진의 노래는?" data-a="Epiphany" data-b="The Astronaut" data-c="Running Wild" data-d="Super Tuna"></div>
+
 ## 가장 먼저 돌아온 맏형
 
 맏형 진은 **2022년 12월** 가장 먼저 입대했고, **2024년 6월 12일** 전역해 다음 날 페스타에서 팬 1,000명을 안아 줬어요. 2025년 6월에는 일곱 명 모두 복무를 마쳤죠: [BTS 군 복무 정리](/ko/posts/bts-military-service-explained/)

@@ -51,6 +51,8 @@ sources:
 
 <figure class="photo"><img src="/photos/art-music-stage.webp" alt="공연 무대" width="1200" height="800" loading="lazy" /><figcaption>‘대취타’와 ‘해금’은 모두 국악에서 영감을 받았어요. 일러스트: KChingu</figcaption></figure>
 
+<div class="poll" data-q="가장 좋아하는 슈가(Agust D) 노래는?" data-a="Daechwita" data-b="Haegeum" data-c="People Pt.2" data-d="AMYGDALA"></div>
+
 ## 민윤기 치료센터
 
 2025년 6월 슈가는 세브란스병원에 **50억 원**을 기부했어요. 병원에 따르면 연세의료원에 아티스트가 낸 기부금 중 역대 최고액이에요. 신촌에 문을 연 센터는 자폐 아동을 위한 음악·사회성 치료 등을 운영하고, 슈가는 아이들에게 직접 악기를 가르치는 봉사도 했다고 보도됐어요. 소식 뒤 팬들의 기부도 이어졌죠.

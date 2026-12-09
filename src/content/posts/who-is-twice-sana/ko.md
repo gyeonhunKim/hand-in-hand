@@ -53,6 +53,8 @@ sources:
 
 <figure class="photo"><img src="/photos/cc-grp-twice.webp" alt="무대 위의 트와이스" loading="lazy" /><figcaption>트와이스, 2022. 사진: Steven Anthony Hammock / <a href="https://commons.wikimedia.org/wiki/File:Twice_-_Dickies_Arena,_2022_(cropped).jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="nofollow">CC BY-SA 4.0</a></figcaption></figure>
 
+<div class="poll" data-q="사나와 함께한 트와이스 노래 중 최애는?" data-a="Cheer Up" data-b="TT" data-c="What is Love?" data-d="Strategy"></div>
+
 ## 한국 팬들이 사랑하는 이유
 
 사나는 10대에 한국에 와서 연습생 시절 한국어를 배웠어요. 자연스럽고 장난기 있는 한국어가 매력이고, 「CHEER UP」의 "샤샤샤"는 지금도 밈이에요. 팬들은 친근하게 **사나야**라고 불러요.

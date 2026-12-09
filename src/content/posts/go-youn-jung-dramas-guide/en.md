@@ -87,6 +87,8 @@ A spin-off of *Hospital Playlist*. She plays **Oh Yi-young**, a first-year obste
 
 The Hong sisters' fantasy epic. In **Part 2 (*Light and Shadow*)** she takes over as **Naksu**, the legendary assassin, opposite Lee Jae-wook. If you finish Part 1 first, her entrance hits harder. More on the show in our [Lee Jae-wook guide](/posts/lee-jae-wook-dramas-guide/).
 
+<div class="poll" data-q="Which Go Youn-jung drama is your favourite?" data-a="Can This Love Be Translated?" data-b="Moving" data-c="Resident Playbook" data-d="Alchemy of Souls"></div>
+
 ## Our viewing order
 
 | If you like… | Start with |

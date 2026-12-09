@@ -48,6 +48,8 @@ sources:
 
 <div class="yt" data-id="CgCVZdcKcqY" data-artist="BLACKPINK" data-song="JUMP (official MV)" data-hue="330"></div>
 
+<div class="poll" data-q="Your favourite BLACKPINK era?" data-a="DDU-DU DDU-DU" data-b="Kill This Love" data-c="How You Like That" data-d="JUMP"></div>
+
 ## Four solo careers, one group
 
 At the end of 2023, YG announced that all four members renewed their contracts for **group** activities, while each member now runs solo work through her own label. That's why you see four very different solo styles, and then all four back on stage as **완전체** (*wanjeonche*, the full group).

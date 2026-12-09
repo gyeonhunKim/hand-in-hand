@@ -47,6 +47,8 @@ She placed **1st** on *Produce 48* (2018) at 14 and became IZ*ONE's centre. Afte
 | 2023 | I AM, Kitsch |
 | 2026 | **BANG BANG** |
 
+<div class="poll" data-q="Your favourite IVE song?" data-a="LOVE DIVE" data-b="After LIKE" data-c="I AM" data-d="BANG BANG"></div>
+
 ## Wonyoung in 2026
 
 - **"BANG BANG":** Wonyoung co-wrote lyrics for IVE's pre-release track ahead of their February comeback. The song won **Song of the Year** at the 2026 Melon Music Awards: [2026 award winners](/posts/kpop-year-end-award-shows-2026/).

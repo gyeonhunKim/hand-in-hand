@@ -1,26 +1,51 @@
 ---
 import { mk } from '../i18n/tr';
-// End-of-post box for K-pop posts: one fan action (vote for the group today) and one trip step (see them in Seoul).
-// Fans click what lets them *do* something for their idol; the trip card is where the travel funnel starts.
+// End-of-post box for K-pop posts: one-tap fan vote right here (no sign-in, no page change) and one trip step (see them in Seoul).
+// The vote buttons talk to /api/votes (same monthly ranking as /vote/) and show the current rank at once, so the box never needs a login wall.
 import groups from '../data/idol-groups.json';
+import stars from '../data/stars.json';
 import { href, type Lang } from '../i18n/ui';
 interface Props { lang: Lang; slug: string; live: Set<string> }
-const { lang, slug, live } = Astro.props; const en = lang !== 'ko'; const tx = mk(lang);
-const all = [...(groups as any)['boy-groups'], ...(groups as any)['girl-groups']];
-const g = all.find((x: any) => x.post === slug);
+const { lang, slug, live } = Astro.props; const tx = mk(lang);
+const G = (groups as any); const S = (stars as any);
+const allGroups = [...G['boy-groups'].map((g: any) => ({ ...g, board: 'boy-groups' })), ...G['girl-groups'].map((g: any) => ({ ...g, board: 'girl-groups' }))];
+const allStars = [...S['male-stars'].map((g: any) => ({ ...g, board: 'male-stars' })), ...S['female-stars'].map((g: any) => ({ ...g, board: 'female-stars' }))];
+// Member posts are named who-is-<group>-<member>; a few member ids differ from the slug.
+const alias: Record<string, string> = { 'who-is-ive-wonyoung': 'jang-won-young', 'who-is-ive-an-yujin': 'an-yu-jin', 'who-is-blackpink-rose': 'rose', 'who-is-bts-jungkook': 'jungkook' };
+const star = slug.startsWith('who-is-')
+  ? allStars.find((s: any) => s.id === alias[slug] || s.post === slug || slug.endsWith('-' + s.id))
+  : undefined;
+const group = allGroups.find((g: any) => g.post === slug || slug === `who-are-${g.id}` || slug.startsWith(`who-is-${g.id}-`));
+const picks = [star && { ...star, anchor: `star-${star.id}` }, group && { ...group, anchor: group.id }].filter(Boolean) as any[];
+const nameOf = (x: any) => (lang === 'ko' ? x.ko : x.name);
 const trip = [
   ['kpop-fan-trip-seoul-3-days', tx('K-pop fan trip to Seoul: 3 days', 'K-pop 팬 서울 여행 3일 코스')],
   ['seoul-kpop-concert-venues-where-to-stay', tx('Concert venues & where to stay', '서울 공연장 & 근처 숙소')],
   ['seoul-kpop-places-guide', tx('K-pop places in Seoul', '서울 K-pop 명소')],
 ].filter(([s]) => live.has(s));
+const T = {
+  rank: tx('#{r} this month', '이번 달 {r}위'),
+  voted: tx('✓ Voted for {n} today', '✓ 오늘 {n} 투표 완료'),
+  thanks: tx('✓ Thanks! {n} is #{r} this month. Come back tomorrow to vote again.', '✓ 고마워요! {n}은(는) 이번 달 {r}위예요. 내일 또 투표할 수 있어요.'),
+  fail: tx('Could not vote. Please try again.', '투표하지 못했어요. 다시 시도해 주세요.'),
+};
 ---
 <aside class="fanbox">
-  <a class="vote" href={href(lang, g ? `vote/#${g.id}` : 'vote/')}>
-    {g?.photo ? <img src={g.photo.src} alt="" loading="lazy" decoding="async" /> : <span class="ic">🗳️</span>}
-    <span><strong>{g ? (en ? `Vote for ${g.name} today` : `오늘 ${g.name}에 투표하기`) : (tx('K-pop fan vote: who is the best?', 'K-pop 팬 투표: 최고는 누구?'))}</strong>
-    <small>{tx('One vote per group every day. Help your fandom climb the ranking!', '그룹마다 하루 한 표. 팬덤 순위를 올려 주세요!')}</small></span>
-    <b aria-hidden="true">→</b>
-  </a>
+  <div class="vote" data-fanvote data-t={JSON.stringify(T)}>
+    <p class="vh"><strong>{tx('🗳️ Fan vote of the month', '🗳️ 이달의 팬 투표')}</strong> <small>{tx('One tap, no sign-up. One vote per day.', '로그인 없이 한 번 탭, 하루 한 표.')}</small></p>
+    {picks.length > 0 ? (
+      <div class="vbtns">
+        {picks.map((p) => (
+          <button type="button" class="vb" data-board={p.board} data-item={p.id} data-name={nameOf(p)}>
+            <span class="vl">{tx('Vote for {n}', '{n}에 투표').replace('{n}', nameOf(p))}</span>
+            <small class="vr" data-rank></small>
+          </button>
+        ))}
+      </div>
+    ) : null}
+    <p class="vmsg" data-msg role="status"></p>
+    <a class="vall" href={href(lang, picks[0] ? `vote/#${picks[0].anchor}` : 'vote/')}>{tx('See the full ranking →', '전체 순위 보기 →')}</a>
+  </div>
   {trip.length > 0 && (
     <div class="trip">
       <p class="h">{tx('✈️ Want to see them in Seoul?', '✈️ 서울에서 직접 보고 싶다면')}</p>
@@ -28,13 +53,45 @@ const trip = [
     </div>
   )}
 </aside>
+<script>
+  document.querySelectorAll<HTMLElement>('[data-fanvote]').forEach((box) => {
+    const T = JSON.parse(box.dataset.t!); const msg = box.querySelector<HTMLElement>('[data-msg]')!;
+    let tok: string | null = null; try { tok = localStorage.getItem('kchingu-me-token'); } catch {}
+    const H: Record<string, string> = tok ? { Authorization: 'Bearer ' + tok } : {};
+    const btns = [...box.querySelectorAll<HTMLButtonElement>('.vb')];
+    const rankOf = (d: any, item: string) => 1 + Object.values(d.counts as Record<string, number>).filter((n) => n > (d.counts[item] || 0)).length;
+    const show = (b: HTMLButtonElement, d: any) => {
+      const item = b.dataset.item!; const r = rankOf(d, item);
+      b.querySelector<HTMLElement>('[data-rank]')!.textContent = (d.counts[item] ? T.rank.replace('{r}', r) : '');
+      if (d.today.includes(item)) { b.disabled = true; b.querySelector('.vl')!.textContent = T.voted.replace('{n}', b.dataset.name!); }
+      return r;
+    };
+    const boards = [...new Set(btns.map((b) => b.dataset.board!))];
+    boards.forEach((board) => fetch(`/api/votes?board=${board}`, { headers: H }).then((r) => r.ok ? r.json() : null)
+      .then((d) => d && btns.filter((b) => b.dataset.board === board).forEach((b) => show(b, d))).catch(() => {}));
+    btns.forEach((b) => b.addEventListener('click', async () => {
+      if (b.disabled) return; b.disabled = true; msg.textContent = '';
+      try {
+        const r = await fetch('/api/votes', { method: 'POST', headers: { 'content-type': 'application/json', ...H }, body: JSON.stringify({ board: b.dataset.board, item: b.dataset.item }) });
+        if (!r.ok) throw 0;
+        const rank = show(b, await r.json()); b.classList.add('pop');
+        msg.textContent = T.thanks.replace('{n}', b.dataset.name!).replace('{r}', String(rank));
+      } catch { b.disabled = false; msg.textContent = T.fail; }
+    }));
+  });
+</script>
 <style>
   .fanbox { margin:24px 0; display:grid; gap:10px; }
-  .vote { display:flex; gap:12px; align-items:center; padding:12px 14px; border-radius:18px; text-decoration:none; color:#fff; background:linear-gradient(135deg,#7c3aed,#ec4899); box-shadow: var(--shadow); }
-  .vote img { width:84px; height:58px; object-fit:cover; object-position:50% 30%; border-radius:12px; flex:none; }
-  .vote .ic { font-size:2rem; }
-  .vote span { flex:1; } .vote strong { display:block; font-size:1.05rem; } .vote small { opacity:.9; }
-  .vote b { font-size:1.4rem; }
+  .vote { padding:14px 16px; border-radius:18px; color:#fff; background:linear-gradient(135deg,#7c3aed,#ec4899); box-shadow: var(--shadow); }
+  .vh { margin:0 0 10px; } .vh strong { font-size:1.05rem; margin-right:6px; } .vh small { opacity:.9; }
+  .vbtns { display:flex; flex-wrap:wrap; gap:8px; }
+  .vb { flex:1 1 160px; display:flex; flex-direction:column; align-items:center; gap:2px; border:0; border-radius:14px; padding:12px 14px; background:#fff; color:#7c3aed; font:inherit; font-weight:900; font-size:1rem; cursor:pointer; transition:transform .12s; }
+  .vb:not(:disabled):hover { transform:translateY(-1px); } .vb:not(:disabled):active { transform:scale(.97); }
+  .vb:disabled { background:rgba(255,255,255,.82); color:#5b21b6; cursor:default; }
+  .vb.pop { animation: vbpop .45s ease; } @keyframes vbpop { 50% { transform:scale(1.06); } }
+  .vr { color:#be185d; font-weight:800; font-size:.78rem; min-height:1em; }
+  .vmsg { margin:8px 0 0; font-weight:700; font-size:.92rem; } .vmsg:empty { display:none; }
+  .vall { display:inline-block; margin-top:8px; color:#fff; font-weight:800; font-size:.9rem; }
   .trip { padding:12px 16px; border-radius:16px; border:1px solid var(--line); background:#fff; }
   .trip .h { font-weight:800; margin:0 0 4px; } .trip ul { list-style:none; margin:0; padding:0; } .trip li { margin:5px 0; } .trip a { font-weight:700; }
 </style>

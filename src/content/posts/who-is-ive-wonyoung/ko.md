@@ -36,6 +36,8 @@ sources:
 ## 입문곡
 ELEVEN, LOVE DIVE, After LIKE, I AM, Kitsch, BANG BANG.
 
+<div class="poll" data-q="제일 좋아하는 아이브 노래는?" data-a="LOVE DIVE" data-b="After LIKE" data-c="I AM" data-d="BANG BANG"></div>
+
 ## 2026년
 선공개곡 'BANG BANG' 작사 참여, 이 곡으로 2026 멜론뮤직어워드 올해의 노래. 두 번째 월드투어 'Show What I Am', 9월 첫 디올 쇼.
 

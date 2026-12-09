@@ -53,6 +53,8 @@ sources:
 
 <figure class="photo"><img src="/photos/cc-grp-twice.webp" alt="TWICE on stage" loading="lazy" /><figcaption>TWICE, 2022. Photo: Steven Anthony Hammock / <a href="https://commons.wikimedia.org/wiki/File:Twice_-_Dickies_Arena,_2022_(cropped).jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="nofollow">CC BY-SA 4.0</a></figcaption></figure>
 
+<div class="poll" data-q="Your favourite TWICE era with Sana?" data-a="Cheer Up" data-b="TT" data-c="What is Love?" data-d="Strategy"></div>
+
 ## Why Korean fans love her
 
 Sana moved to Korea as a teenager and learned Korean as a trainee. Korean fans love how natural and playful her Korean sounds, and her line from "Cheer Up" ("샤샤샤", *sha sha sha*, as Koreans hear it) is still a meme. Fans often call her **사나** or **사나야** (*Sana-ya*, the friendly form).

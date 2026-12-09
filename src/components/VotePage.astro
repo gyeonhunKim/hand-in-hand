@@ -22,7 +22,6 @@ const desc = tx('Monthly fan vote: the best K-pop boy group and girl group, plus
   <section class="vhero">
     <h1>{tx('🗳️ K-pop Fan Vote', '🗳️ K-pop 팬 투표')}</h1>
     <p class="lead">{tx('Who is the best this month? You decide. Vote for every group and star you love, once per name, every day. Rankings restart on the 1st of every month.', '이번 달 최고는 누구? 여러분이 정해요. 좋아하는 그룹과 스타 모두에 하루 한 표씩, 매일 투표할 수 있어요. 매달 1일에 순위가 새로 시작돼요.')}</p>
-    <p class="vlogin" data-vlogin hidden>🔐 {tx('Voting needs a free account so every vote is a real fan.', '진짜 팬 한 명 = 한 표가 되도록, 투표는 무료 로그인 후에 할 수 있어요.')} <a data-vlogin-a href={`${href(lang, 'me/')}?next=${href(lang, 'vote/')}`}>{tx('Sign in with Google (10 seconds) →', '구글로 로그인 (10초) →')}</a></p>
   </section>
   <div class="season"><span data-season-name>{tx('🏆 This month', '🏆 이번 달 시즌')}</span> <b data-countdown></b></div>
   <div class="hof" data-hof hidden><span class="hof-t">{tx('👑 Last month', '👑 지난달 순위')}</span> <span data-hof-list></span></div>
@@ -74,11 +73,9 @@ const desc = tx('Monthly fan vote: the best K-pop boy group and girl group, plus
   const T = ja ? { voted: '投票済み ✓', vote: '投票', limit: '今日はこのネットワークからの投票が多すぎます。明日またどうぞ！', fail: '投票できませんでした。もう一度お試しください。' } : en ? { voted: 'Voted ✓', vote: 'Vote', limit: 'Too many votes from your network today. Try tomorrow!', fail: 'Could not vote. Please try again.' }
                : { voted: '투표 완료 ✓', vote: '투표', limit: '오늘 이 네트워크에서 투표가 너무 많아요. 내일 다시 해 주세요!', fail: '투표하지 못했어요. 다시 시도해 주세요.' };
   const note = document.querySelector('[data-vnote]');
-  // Votes need an account (see My KChingu). The token is the one stored by src/lib/me-client.ts.
+  // One click, no sign-in. Signed-in readers still vote as their account (token stored by src/lib/me-client.ts).
   let tok = null; try { tok = localStorage.getItem('kchingu-me-token'); } catch (e) {}
   const authH = tok ? { Authorization: 'Bearer ' + tok } : {};
-  const loginBox = document.querySelector('[data-vlogin]');
-  if (!tok && loginBox) loginBox.hidden = false;
   const cache = {}; let current = document.querySelector('[data-vtab]').dataset.vtab;
   // Season countdown: the month ends at 00:00 UTC on the 1st (09:00 in Korea).
   const now = new Date(); const end = Date.UTC(now.getUTCFullYear(), now.getUTCMonth() + 1, 1);
@@ -122,11 +119,9 @@ const desc = tx('Monthly fan vote: the best K-pop boy group and girl group, plus
     list.addEventListener('click', async (e) => {
       const btn = e.target.closest('.vbtn'); if (!btn || btn.disabled) return;
       const item = btn.closest('.vrow').dataset.item;
-      if (!tok) { loginBox.hidden = false; loginBox.classList.add('pulse'); loginBox.scrollIntoView({ behavior: 'smooth', block: 'center' }); setTimeout(() => loginBox.classList.remove('pulse'), 1600); return; }
       btn.disabled = true;
       try {
         const r = await fetch('/api/votes', { method: 'POST', headers: { 'Content-Type': 'application/json', ...authH }, body: JSON.stringify({ board, item }) });
-        if (r.status === 401) { tok = null; try { localStorage.removeItem('kchingu-me-token'); } catch (e) {} loginBox.hidden = false; btn.disabled = false; return; }
         if (r.status === 429) { note.textContent = T.limit; btn.disabled = false; return; }
         if (!r.ok) throw 0; render(board, await r.json());
       } catch (err) { note.textContent = T.fail; btn.disabled = false; }
@@ -172,10 +167,6 @@ const desc = tx('Monthly fan vote: the best K-pop boy group and girl group, plus
   .n { font-size:.95rem; }
   .vbtn { font: inherit; font-weight:800; background: var(--accent); color:#fff; border:0; border-radius:999px; padding:7px 14px; cursor:pointer; white-space:nowrap; }
   .vbtn:disabled { background: var(--bg2); color: var(--muted); cursor: default; }
-  .vlogin { margin:12px 0 0; padding:10px 14px; border-radius:12px; background:#fff7f0; border:1px solid #f3d6bf; font-size:.92rem; }
-  .vlogin a { font-weight:800; }
-  .vlogin.pulse { animation: vpulse .8s ease 2; }
-  @keyframes vpulse { 50% { transform: scale(1.03); box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 30%, transparent); } }
   .vnote { font-size:.85rem; color: var(--muted); max-width: 760px; }
   .vshare { margin: 10px 0 20px; }
   @media (max-width: 520px) { .vrow { grid-template-columns: 22px 72px 1fr auto; gap:8px; padding:9px 10px; } .thumb { width:72px; height:54px; } .vrow.star .thumb { height:92px; } .who small { display:block; } }
