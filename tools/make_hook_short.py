@@ -7,7 +7,9 @@ from frame 0, cuts every ~2 s, uses big word-by-word captions and ends on a comm
   python3 tools/make_hook_short.py <id> [--voice af_heart]   → social/videos/<id>.mp4
 Specs: tools/hook_shorts.json. Beat keys: vo (spoken), cap (caption, *word* = yellow),
 bg (public/photos file), big ({emoji} | {card:[ko, roman]} | {month:[MON, ko, roman, meaning]} | {grid:[[ko,roman],...]}),
-hook (show the whole caption at once), min (minimum seconds).
+hook (show the whole caption at once), min (minimum seconds),
+vid (video clip instead of bg, path relative to the repo, e.g. promo-video/public/clips/grok-host-*.mp4 from the Grok
+image-to-video API; plays from vid_at seconds, holds the last frame), static, blur, dark, cap_y, size.
 Photos: only KTO KOGL Type 1 / kc-* / free-licence ones (credit them in the post caption). AI voice → AI label on.
 """
 import json, os, sys, pathlib, subprocess, re
@@ -95,6 +97,17 @@ def load_bg(name):
     im = Image.open(ROOT / 'public/photos' / name).convert('RGB')
     s = max(W * 1.18 / im.width, H * 1.18 / im.height)
     return im.resize((int(im.width * s), int(im.height * s)), Image.LANCZOS)
+
+_VID = {}
+def vid_frames(path):
+    """Decode a clip once at 540x960 (cover-cropped, 30 fps); frames are upscaled per output frame."""
+    if path not in _VID:
+        w, h = W // 2, H // 2
+        raw = subprocess.run(['ffmpeg', '-loglevel', 'error', '-i', str(ROOT / path), '-vf',
+                              f'fps={FPS},scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h}',
+                              '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], check=True, capture_output=True).stdout
+        _VID[path] = np.frombuffer(raw, np.uint8).reshape(-1, h, w, 3)
+    return _VID[path]
 
 def emoji_img(ch, size):
     f = ImageFont.truetype(EMOJI, 109)
@@ -257,19 +270,27 @@ def main():
                            '-i', str(wav), '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-pix_fmt', 'yuv420p',
                            '-c:a', 'aac', '-b:a', '160k', '-shortest', '-movflags', '+faststart', str(out)], stdin=subprocess.PIPE)
     last_bg = None
+    for b in beats:
+        if b.get('vid'): vid_frames(b['vid'])
     for f in range(n):
         t = f / FPS
         bi = int(np.searchsorted(starts, t, side='right') - 1)
         b = beats[bi]; tb = t - starts[bi]; dur = durs[bi]
-        bgname = b.get('bg') or last_bg; last_bg = bgname
-        src = bgs[bgname]
+        if b.get('vid'):
+            fr = vid_frames(b['vid']); k = min(len(fr) - 1, int((b.get('vid_at', 0) + tb) * FPS))
+            frame = Image.fromarray(fr[k]).resize((W, H), Image.BICUBIC)
+        else:
+            frame = None
+            bgname = b.get('bg') or last_bg; last_bg = bgname
+            src = bgs[bgname]
         # ken burns + punch-in at each cut
         z = 1.0 + 0.10 * (tb / dur) + (0.06 * max(0, 1 - tb / 0.18))
         if b.get('static'): z = 1.0  # whole photo, 1:1 (frame-sized source) so drawn overlays line up
-        cw, chh = int(W * 1.18 / z), int(H * 1.18 / z)
-        cx = (src.width - cw) // 2 + (0 if b.get('static') else int((bi % 2 * 2 - 1) * 30 * tb / dur))
-        cy = (src.height - chh) // 2
-        frame = src.crop((cx, cy, cx + cw, cy + chh)).resize((W, H), Image.BILINEAR)
+        if frame is None:
+            cw, chh = int(W * 1.18 / z), int(H * 1.18 / z)
+            cx = (src.width - cw) // 2 + (0 if b.get('static') else int((bi % 2 * 2 - 1) * 30 * tb / dur))
+            cy = (src.height - chh) // 2
+            frame = src.crop((cx, cy, cx + cw, cy + chh)).resize((W, H), Image.BILINEAR)
         if b.get('blur'): frame = frame.filter(ImageFilter.GaussianBlur(14))
         dark = Image.new('RGB', (W, H), (10, 8, 20))
         frame = Image.blend(frame, dark, b.get('dark', 0.42))
