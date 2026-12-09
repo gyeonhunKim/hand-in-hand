@@ -1,6 +1,8 @@
 ---
 title: "갯마을 차차차 촬영지: 실제 촬영 장소와 가는 법 (외국인 친구용)"
 description: "갯마을 차차차 촬영지를 한국인이 정리했어요. 포항 (청하 · 구룡포)의 실제 주소, 장면, 서울에서 가는 법, 하루 코스까지 외국인 친구에게 알려 주세요."
+seoTitle: "갯마을 차차차 촬영지: 포항 청하·구룡포"
+seoDescription: "갯마을 차차차 촬영지 정리: 포항 청하·구룡포의 실제 주소, 장면별 장소, 서울에서 가는 법, 하루 코스."
 category: travel
 sticker: tower
 image: /covers/title-hometown-cha-cha-cha.jpg

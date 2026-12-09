@@ -1,6 +1,8 @@
 ---
 title: "K-Pop Generations Explained (2026): 1st to 5th Gen Years, Which Gen Is BTS, TWICE & Your Group"
 description: "What K-pop generation are we in, and which gen is BTS, TWICE or ENHYPEN? What do fans mean by 2nd, 3rd or 4th gen? A Korean explains the K-pop generations from H.O.T. to the newest 5th gen groups, with example groups, what changed in each era, and why Koreans feel nostalgic about \"my generation\"."
+seoTitle: "K-pop Generations: 1st to 5th Gen Groups List"
+seoDescription: "Which K-pop generation is BTS, TWICE or ENHYPEN? A Korean explains 1st to 5th gen with years, example groups and what changed in each era."
 category: idols
 sticker: tiger
 thumb: "1세대 · 5세대"

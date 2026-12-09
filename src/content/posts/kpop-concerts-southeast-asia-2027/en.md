@@ -6,6 +6,7 @@ sticker: tower
 image: /photos/art-tickets-blue.webp
 live: true
 pubDate: 2026-12-03T12:20:00Z
+updatedDate: 2026-12-09T05:50:00Z
 words: ["tiketing", "ttechang", "eungwonbong"]
 sources:
   - { title: "Ticketmaster: BTS reveal venues for Asia and Australia legs of ARIRANG", url: "https://discover.ticketmaster.com.au/music/bts-reveal-venues-and-on-sale-details-for-asia-and-australia-legs-of-bts-world-tour-arirang-21726" }
@@ -36,12 +37,12 @@ Southeast Asia is one of K-pop's biggest touring regions, and this winter is pac
 - **ENHYPEN – Blood Saga:** 14 March 2027, National Stadium
 
 ### 🇮🇩 Jakarta
-- **BTS – ARIRANG:** 26–27 December 2026
+- **BTS – ARIRANG:** 26, 27 and 29 December 2026, GBK Main Stadium (third night added)
 - **ENHYPEN – Blood Saga:** 23 January 2027, Jakarta International Stadium
 - **TXT – STEAL THE WIND:** 20 March 2027
 
 ### 🇵🇭 Manila area
-- **BTS – ARIRANG:** 13–14 March 2027, Philippine Sports Stadium (Bulacan), the last stop of the Asia leg
+- **BTS – ARIRANG:** 13, 14 and 16 March 2027, Philippine Sports Stadium (Bulacan), the last stop of the Asia leg
 
 <figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Illustration: KChingu</figcaption></figure>
 
@@ -54,7 +55,7 @@ Southeast Asia is one of K-pop's biggest touring regions, and this winter is pac
 | 23 Jan 2027 | ENHYPEN | Jakarta |
 | 27 Feb 2027 | Taeyeon | Bangkok |
 | 13 Mar 2027 | TXT | Kuala Lumpur |
-| 13–14 Mar 2027 | BTS | Bulacan (Manila area) |
+| 13, 14, 16 Mar 2027 | BTS | Bulacan (Manila area) |
 | 14 Mar 2027 | ENHYPEN | Singapore |
 | 20 Mar 2027 | TXT | Jakarta |
 
@@ -70,5 +71,7 @@ Southeast Asia is one of K-pop's biggest touring regions, and this winter is pac
 🇰🇷 **Concert words:** **티켓팅** (*tiketing*, the ticket rush) · **떼창** (*ttechang*, crowd singalong) · **응원봉** (*eungwonbong*, lightstick) · **막콘** (*makkon*, the last show of a tour).
 
 </div>
+
+Country guides with every date, venue and hotel area: [Indonesia 2027](/posts/kpop-concerts-indonesia-2027/) · [Philippines 2027](/posts/kpop-concerts-philippines-2027/) · [India 2027](/posts/kpop-concerts-india-2027/)
 
 Other regions: [K-pop concerts in the USA 2027](/posts/kpop-concerts-usa-2027/) · [K-pop concerts in Europe 2027](/posts/kpop-concerts-europe-2027/) · Want to see a show in Seoul? [Seoul concert venues & where to stay](/posts/seoul-kpop-concert-venues-where-to-stay/). New to ENHYPEN? [Who is Jungwon?](/posts/who-is-enhypen-jungwon/)

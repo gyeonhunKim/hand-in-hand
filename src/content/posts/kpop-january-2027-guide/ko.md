@@ -39,6 +39,8 @@ sources:
 | 1/29 | **한터뮤직어워즈** | 고양 킨텍스 |
 | 1/29\~31 | **H-CON 2027** (한터뮤직어워즈로 시작하는 음악 컨벤션) | 킨텍스 제1전시장 1홀 |
 
+골든디스크 라인업·MC·시청 방법: [2027 골든디스크어워즈 총정리](/ko/posts/golden-disc-awards-2027/)
+
 대상·본상이 뭔지, 시상식마다 뭐가 다른지: [한국 음악 시상식 정리](/ko/posts/korean-music-award-shows-explained/) · 12월 무대: [2026 연말 시상식 총정리](/ko/posts/kpop-year-end-award-shows-2026/)
 
 ## 1월 생일 아이돌 🎂

@@ -1,6 +1,8 @@
 ---
 title: "뷔(방탄소년단, 김태형) 프로필: 나이·생일 12월 30일·솔로곡·보라해·2026"
 description: "방탄소년단 뷔 입문 가이드: 프로필, 생일(12월 30일), '보라해'를 만든 이야기, 솔로 앨범 『Layover』, 「이태원 클라쓰」·「그 해 우리는」 OST, 군 복무, 2026년 BTS까지."
+seoTitle: "뷔 프로필: 생일 12월 30일·나이·솔로곡 (BTS)"
+seoDescription: "방탄소년단 뷔(김태형): 12월 30일생 프로필, '보라해' 이야기, 솔로 앨범 『Layover』, 드라마 OST, 군 복무, 2026년 BTS까지."
 category: idols
 sticker: cat/party
 image: /photos/cc-star-v.webp
