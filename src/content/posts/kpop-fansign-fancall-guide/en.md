@@ -6,6 +6,7 @@ seoDescription: "What is a fansign (팬싸) or video call fansign (영통팬싸)
 category: idols
 sticker: cat/party
 thumb: "팬싸 · 영통팬싸"
+updatedDate: 2026-12-09T08:45:00Z
 pubDate: 2026-12-04T09:50:00Z
 image: /photos/art-photocards.webp
 sources:
@@ -49,10 +50,46 @@ Some fans win with one album; some buy many and don't. Korean media have reporte
 - **"사랑해요!"** (*saranghaeyo*) = I love you! 💜
 Prepare **one short question** and write your name on a sticky note: things go fast. 👉 [Korean love words](/posts/korean-love-words/) · [Korean greetings](/posts/korean-greetings-beyond-annyeong/)
 
+## Fansign vs fan meeting vs lucky draw
+
+| | Fansign (팬싸) | Fan meeting (팬미팅) | Lucky draw (럭키드로우) |
+|---|---|---|---|
+| **How you get in** | Album lottery | Buy a ticket | Buy an album at an event shop |
+| **What you get** | A signature and a short talk | A show with games, talk and songs | A random extra photocard |
+| **Meet the idol?** | Yes, one to one | From your seat | No |
+| **Cost is fixed?** | No (more albums = more entries) | Yes | Yes, per album |
+
+## On the day (in-person)
+1. **Check the notice again** the night before: time, venue, what to bring, banned items.
+2. **Bring your ID** (passport for international fans) and the purchase proof the shop asks for.
+3. Staff usually check in winners and give an **order number**. Wait in line by number.
+4. At the table you have **a few seconds per member**. Put your name on a sticky note so they can write it.
+5. **Recording and photos** depend on the event: follow staff instructions.
+
 ## Don't go broke
 - Set a **budget before** the event and stick to it.
 - Remember: a fansign is a **bonus**, not a test of how much you love them.
 - Alternatives with fixed prices: **concerts**, **fan meetings**, **pop-ups** and free **birthday cafés**. 👉 [Birthday café guide](/posts/kpop-birthday-cafe-guide/) · [How to attend a music show](/posts/how-to-attend-kpop-music-show/)
+
+## FAQ
+
+**How do K-pop fansigns work?**
+Most are lotteries. You buy the album from the shop named in the event notice during the purchase period, each copy counts as one entry, and the shop announces the winners, usually the night before.
+
+**How many albums do I need to win a fansign?**
+There's no fixed number. It depends on how many people enter and how many albums they buy. Some fans win with one album and some don't win with many, so set a budget first.
+
+**Can international fans go to a fansign?**
+Some events accept overseas orders, especially video call fansigns. In-person fansigns in Korea need you to be there with your passport. Check the notice for each event.
+
+**What is a video call fansign (영통팬싸)?**
+An online fansign: winners get a one-to-one video call with the idol, usually about 1–2 minutes, through an app at a set time in Korean time (KST).
+
+**What's the difference between a fansign and a fan meeting?**
+A fansign is a lottery for a short one-to-one moment. A fan meeting is a ticketed show with talk, games and songs, watched from your seat.
+
+**What should I say at a fansign?**
+Keep it short: your name, where you're from and one question or message. "안녕하세요! 저는 ___예요" (Hi, I'm ___) and "항상 응원해요" (I always support you) work well.
 
 More: [Weverse vs Bubble explained](/posts/weverse-bubble-explained/) · [Photocards explained](/posts/kpop-photocard-guide/)
 

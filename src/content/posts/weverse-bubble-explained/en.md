@@ -6,6 +6,7 @@ seoDescription: "Weverse, Weverse DM or Bubble? What each K-pop fan app does, wh
 category: idols
 sticker: cat/party
 thumb: "위버스 · 버블"
+updatedDate: 2026-12-09T08:45:00Z
 pubDate: 2026-12-04T09:50:00Z
 image: /photos/art-seoul-rooftop-night.webp
 sources:
@@ -49,6 +50,13 @@ It feels like texting with your idol: they send messages, photos and voice notes
 - **Want daily contact?** One **DM/Bubble** for your **최애** (favourite) is enough.
 - **Want to stay free?** Weverse posts and lives already give you a lot.
 
+## How to start on Weverse (5 steps)
+1. Download **Weverse** (iOS/Android) or open weverse.io in a browser.
+2. Sign up with an email or a social login.
+3. Search your group and **join its community** (free).
+4. Turn on **notifications** for the artist and for notices, so you see pre-sale news.
+5. Only then decide if you want a paid extra: **membership** (pre-sales, member content) or **DM** (messages).
+
 ## How not to overspend
 - Start with **one** subscription and give it a month.
 - Remember albums, photocards and merch add up too. 👉 [Photocards explained](/posts/kpop-photocard-guide/)
@@ -59,6 +67,26 @@ It feels like texting with your idol: they send messages, photos and voice notes
 - **디엠** (*diem*) = DM · **라이브** (*raibeu*) = live
 - **멤버십** (*membeosip*) = fan club membership
 - **선예매** (*seonyemae*) = pre-sale
+
+## FAQ
+
+**Is Weverse free?**
+Yes. Joining a community, reading artist posts and watching most lives is free. The shop, fan club memberships and Weverse DM cost extra.
+
+**How much is Bubble?**
+About ₩5,000, or around US$4.49, a month per artist since July 2025. Prices vary by country, store and app vs web.
+
+**Are Bubble and Weverse DM messages private?**
+No. They feel private, but the artist writes once and every subscriber receives the same message, with the app showing each fan's own name.
+
+**Do I need a fan club membership to buy concert tickets?**
+Not always, but many groups give members a pre-sale before the general sale. If you want concert tickets, a membership usually helps more than DM.
+
+**Which app does my group use?**
+HYBE groups and many others are on Weverse; SM, JYP and many other agencies' artists are on Bubble. It changes over time, so check your group's official links.
+
+**How do I cancel a Bubble or DM subscription?**
+Cancel it in the store you paid with (App Store or Google Play subscriptions, or the web account if you bought there). Deleting the app doesn't cancel it.
 
 More: [Fansigns and video calls explained](/posts/kpop-fansign-fancall-guide/) · [K-pop fan words](/posts/top5-kpop-fan-words/) · [Fandom names list](/posts/kpop-fandom-names-list/)
 
