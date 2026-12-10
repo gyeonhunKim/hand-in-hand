@@ -88,6 +88,8 @@
   <h2>📬 Email subscribers <small id="subcount"></small></h2>
   <p class="muted" style="font-size:.85rem">Opted in on /me/. Send only KChingu news, put an unsubscribe line in every email ("unsubscribe: kchingu.net/me/"), and use BCC.</p>
   <p><button type="button" id="subcopy" hidden>Copy all emails</button> <button type="button" id="subcopyen" hidden>Copy EN</button> <button type="button" id="subcopyko" hidden>Copy KO</button> <span id="subout"></span></p>
+  <p style="font-size:.9rem"><b>💜 Weekly "My groups' news" email:</b> <span id="dgst">…</span> <button type="button" id="dgtest" hidden>Send me a test</button> <span id="dgout"></span><br>
+    <small class="muted">Monday ~07 UTC to people who opted in from 2026-12-10, only when their groups have news. Turn on: SMTP_* secrets + repository variable DIGEST_ON=true. Test = your own admin account (turn on emails on /me/ first).</small></p>
   <h2>Ask a Korean <small id="qflags"></small></h2>
   <ul id="qlist" style="padding:0"></ul>
   <h2>Korean corrections <small id="cflags"></small></h2>
@@ -297,6 +299,12 @@
       const list = await r.json(); document.getElementById('subcount').textContent = `(${list.length})`;
       const copy = (id, f) => { const b = document.getElementById(id); b.hidden = list.length === 0; b.onclick = async () => { const e = list.filter(f).map((x) => x.email).join(', '); await navigator.clipboard.writeText(e); document.getElementById('subout').textContent = 'copied ' + (e ? e.split(', ').length : 0); }; };
       copy('subcopy', () => true); copy('subcopyen', (x) => x.lang !== 'ko'); copy('subcopyko', (x) => x.lang === 'ko');
+      const d = await fetch('/api/admin/digest', { headers: H(token) }).then((x) => x.ok ? x.json() : null).catch(() => null);
+      if (d) {
+        document.getElementById('dgst').textContent = `${d.on ? 'ON' : 'OFF'} · ${d.eligible} eligible · last run: ${d.lastRun ? new Date(d.lastRun).toLocaleString() + ' (' + d.lastResult + ')' : 'never'}`;
+        const b = document.getElementById('dgtest'); b.hidden = false;
+        b.onclick = async () => { const x = await fetch('/api/admin/digest/test', { method: 'POST', headers: H(token) }); const j = await x.json().catch(() => ({})); document.getElementById('dgout').textContent = x.ok ? `sent ${j.sent}, nothing new ${j.empty}, failed ${j.failed}` : 'error ' + x.status; };
+      }
     }
     async function loadQuestions(token) {
       const r = await fetch('/api/admin/questions', { headers: H(token) });

@@ -107,7 +107,7 @@ const posts = defineCollection({
     seoTitle: z.string().optional(),
     seoDescription: z.string().optional(),
     category: z.enum(['beauty', 'idols', 'music', 'learn', 'dramas', 'travel']),
-    series: z.enum(['top5', 'debate', 'europe', 'local', 'hot', 'idoltrip']).optional(),
+    series: z.enum(['top5', 'debate', 'europe', 'local', 'hot', 'idoltrip', 'beyond']).optional(),
     level: z.enum(['beginner', 'intermediate', 'advanced']).optional(), // Korean lessons only: badge on the card + filter on /learn/ (no level = culture)
     sticker: z.string().default('hanguk'),     // file in public/stickers (without .webp)
     thumb: z.string().optional(),              // Korean keyword(s) on the card thumbnail, e.g. "교통 · 티머니" (else picked from the text)

@@ -56,6 +56,7 @@ sources:
 | 12/9 | **[니키](/ko/posts/who-is-enhypen-ni-ki/)**(2005) | 엔하이픈 |
 | 12/9 | **유나**(2003) | 있지 |
 | 12/14 | **[온유](/ko/posts/who-is-shinee-onew/)**(1989) | 샤이니 |
+| 12/14 | **[김지웅](/ko/posts/who-is-zerobaseone-kim-jiwoong/)**(1998) | 제로베이스원 |
 | 12/27 | **택연**(1988) | 2PM |
 | 12/29 | **[사나](/ko/posts/who-is-twice-sana/)**(1996) | 트와이스 |
 | 12/30 | **[뷔](/ko/posts/who-is-bts-v/)**(1995) | 방탄소년단 |

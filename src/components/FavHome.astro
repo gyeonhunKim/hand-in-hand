@@ -22,6 +22,14 @@ const T = {
   profile: tx('Profile', '프로필'),
   vote: tx('Bias world cup', '최애 월드컵'),
   done: tx('Done', '완료'),
+  news: tx('Latest news', '최신 소식'),
+  video: tx('Video', '영상'),
+  noNews: tx('No headlines in the last two weeks.', '최근 2주 동안 소식이 없어요.'),
+  allNews: tx('All news', '소식 전체'),
+  official: tx('Official', '공식'),
+  mail: tx("📬 Get your groups' news by email every Monday", '📬 내 최애 소식, 매주 월요일 이메일로 받기'),
+  mailNote: tx('Only when there is news. Unsubscribe any time.', '소식이 있을 때만 보내요. 언제든 해지할 수 있어요.'),
+  newsNote: tx('Headlines link to the original article. Collected automatically from news sites and official YouTube channels.', '제목을 누르면 원문으로 가요. 뉴스 사이트와 공식 유튜브 채널에서 자동으로 모아요.'),
 };
 ---
 <section class="favh" id="favh" data-src={`/data/fav-${lang}.json`} data-vote={href(lang, 'kpop-bias-game/')} data-me={href(lang, 'me/')} data-t={JSON.stringify(T)} data-groups={JSON.stringify(groups)} hidden>
@@ -32,6 +40,8 @@ const T = {
     <p class="fh-row"><button type="button" class="fh-link" data-fh-more>{T.more}</button> <button type="button" class="fh-done" data-fh-done hidden>{T.done}</button></p>
   </div>
   <div class="fh-cards" data-fh-cards></div>
+  <p class="fh-note" data-fh-note hidden>{T.newsNote}</p>
+  <a class="fh-mail" data-fh-mail href={href(lang, 'me/#me-account')} hidden><b>{T.mail}</b><small>{T.mailNote}</small></a>
 </section>
 <script>
   import { load, toggleFav } from '../lib/me-client';
@@ -57,6 +67,7 @@ const T = {
       q('[data-fh-title]').textContent = fav.length ? `💜 ${T.mine}` : `💜 ${T.pick}`;
       q('[data-fh-pick]').hidden = !picking; q('[data-fh-edit]').hidden = !fav.length || editing; q('[data-fh-done]').hidden = !editing;
       if (picking) chips(fav);
+      q('[data-fh-note]').hidden = q('[data-fh-mail]').hidden = !fav.length;
       if (!fav.length) { q('[data-fh-cards]').innerHTML = ''; return; }
       const d = await getData(); const today = md(); const now = iso();
       q('[data-fh-cards]').innerHTML = fav.filter((id) => d[id]).map((id) => {
@@ -68,8 +79,16 @@ const T = {
         const ev = g.e.filter((e: any) => e.e >= now).slice(0, 2);
         const evs = ev.length ? `<p class="fh-sub">${T.events}</p><ul class="fh-ev">${ev.map((e: any) => `<li><b>${e.s.slice(5).replace('-', '/')}${e.e !== e.s ? '–' + e.e.slice(5).replace('-', '/') : ''}</b> ${esc(e.t)}${e.p ? ` <small>· ${esc(e.p)}</small>` : ''}</li>`).join('')}</ul>` : '';
         const ps = g.p.length ? `<ul class="fh-ps">${g.p.map((p: any) => `<li><a href="${esc(p.u)}"><img src="${esc(p.i)}" alt="" loading="lazy" width="56" height="42" /><span>${esc(p.t)}</span></a></li>`).join('')}</ul>` : `<p class="fh-none">${T.none}</p>`;
+        // Latest news: up to 4 rows (at most 2 videos so headlines are not pushed out), 2 lines each.
+        let nv = 0; const nws = (g.news || []).filter((i: any) => i.k !== 'v' || nv++ < 2).slice(0, 4);
+        const md2 = (d: string) => `${+d.slice(5, 7)}/${+d.slice(8, 10)}`;
+        const news = `<p class="fh-sub">📰 ${T.news}</p>` + (nws.length ? `<ul class="fh-nw">${nws.map((i: any) => `<li><a href="${esc(i.u)}" target="_blank" rel="noopener nofollow">${esc(i.t)}</a><small>${i.k === 'v' ? `<span class="fh-tag v">▶ ${T.video}</span>` : ''}${esc(i.s)} · ${md2(i.d)}</small></li>`).join('')}</ul>` : `<p class="fh-none">${T.noNews}</p>`)
+          + (g.hub && (g.news || []).length > nws.length ? `<p class="fh-all"><a href="${esc(g.hub)}#news">${T.allNews} →</a></p>` : '');
+        const sns = g.sns || {}; const snsL: [string, string][] = [['weverse', 'Weverse'], ['x', 'X'], ['instagram', 'Instagram'], ['youtube', 'YouTube']];
+        const snsRow = snsL.filter(([k]) => sns[k]).map(([k, n]) => `<a href="${esc(sns[k])}" target="_blank" rel="noopener nofollow">${n}</a>`).join('');
+        const official = snsRow ? `<p class="fh-sns"><span>${T.official}</span>${snsRow}</p>` : '';
         const links = [g.prof ? `<a href="${esc(g.prof)}">${T.profile}</a>` : '', `<a href="${box!.dataset.vote}#${id}">👑 ${T.vote}</a>`].filter(Boolean).join(' · ');
-        return `<article class="fh-card"><h3>${esc(g.n)}</h3>${bday}${evs}<p class="fh-sub">${T.posts}</p>${ps}<p class="fh-links">${links}</p></article>`;
+        return `<article class="fh-card"><h3>${esc(g.n)}</h3>${bday}${news}${official}${evs}<p class="fh-sub">${T.posts}</p>${ps}<p class="fh-links">${links}</p></article>`;
       }).join('');
     }
     q('[data-fh-chips]').addEventListener('click', (e) => { const b = (e.target as Element).closest<HTMLButtonElement>('[data-g]'); if (!b) return; toggleFav(b.dataset.g!); if (!editing && load().fav.length) editing = true; render(); });
@@ -104,5 +123,18 @@ const T = {
   .fh-cards :global(.fh-ps img) { width:56px; height:42px; object-fit:cover; border-radius:8px; flex:none; background: var(--bg2); }
   .fh-cards :global(.fh-ps span) { display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
   .fh-cards :global(.fh-none) { color: var(--muted); font-size:.88rem; margin:0; }
+  .fh-cards :global(.fh-nw li) { padding:6px 0; border-top:1px solid var(--line); } .fh-cards :global(.fh-nw li:first-child) { border-top:0; padding-top:0; }
+  .fh-cards :global(.fh-nw a) { color: var(--text); text-decoration:none; font-weight:600; font-size:.9rem; line-height:1.35; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+  .fh-cards :global(.fh-nw a:hover) { color: var(--accent); }
+  .fh-cards :global(.fh-nw small) { display:block; color: var(--muted); font-size:.76rem; margin-top:2px; }
+  .fh-cards :global(.fh-tag) { display:inline-block; font-weight:800; font-size:.7rem; border-radius:5px; padding:0 5px; margin-right:5px; }
+  .fh-cards :global(.fh-tag.v) { background:#fde8e8; color:#c4302b; }
+  .fh-cards :global(.fh-all) { margin:6px 0 0; font-size:.85rem; font-weight:700; }
+  .fh-cards :global(.fh-sns) { display:flex; flex-wrap:wrap; gap:6px; align-items:center; margin:8px 0 0; font-size:.78rem; }
+  .fh-cards :global(.fh-sns span) { color: var(--muted); font-weight:700; }
+  .fh-cards :global(.fh-sns a) { border:1px solid var(--line); background:#fff; border-radius:999px; padding:3px 10px; text-decoration:none; font-weight:700; color: var(--text); }
+  .fh-note { color: var(--muted); font-size:.78rem; margin:10px 0 0; }
+  .fh-mail { display:flex; flex-direction:column; gap:2px; margin-top:12px; padding:12px 14px; border:1.5px solid var(--accent); border-radius:14px; text-decoration:none; color: var(--text); background:#fff; }
+  .fh-mail small { color: var(--muted); }
   .fh-cards :global(.fh-links) { margin:10px 0 0; font-size:.88rem; font-weight:700; }
 </style>
