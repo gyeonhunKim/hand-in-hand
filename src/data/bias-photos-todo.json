@@ -1,0 +1,1364 @@
+{
+ "_note": "Bias world cup members still without a photo. tools/fetch_bias_photos.py (GitHub Actions: bias-photos.yml, runs when this file changes on a claude/* branch or by hand) takes `file` or searches Commons by `names` + `group` (title must not name another member), keeps only free licences, saves public/photos/cc-bias-*.webp and moves the item to bias-photos.json. Check every new photo by eye. Items left here show a name card.",
+ "stray-kids--bang-chan": {
+  "file": "File:Bang Chan of Stray Kids, October 15, 2025.png",
+  "names": [
+   "Bang Chan"
+  ],
+  "group": [
+   "Stray Kids",
+   "SKZ",
+   "스트레이 키즈"
+  ],
+  "exclude": [
+   "Lee Know",
+   "Minho",
+   "Lee Min-ho",
+   "Changbin",
+   "Hyunjin",
+   "Han",
+   "Jisung",
+   "Felix",
+   "Seungmin",
+   "I.N",
+   "Jeongin",
+   "Yang Jeong-in"
+  ]
+ },
+ "stray-kids--lee-know": {
+  "file": "File:Lee Know of Stray Kids at Incheon Airport, May 3, 2024.png",
+  "names": [
+   "Lee Know",
+   "Minho",
+   "Lee Min-ho"
+  ],
+  "group": [
+   "Stray Kids",
+   "SKZ",
+   "스트레이 키즈"
+  ],
+  "exclude": [
+   "Bang Chan",
+   "Changbin",
+   "Hyunjin",
+   "Han",
+   "Jisung",
+   "Felix",
+   "Seungmin",
+   "I.N",
+   "Jeongin",
+   "Yang Jeong-in"
+  ]
+ },
+ "stray-kids--changbin": {
+  "file": "File:Changbin of Stray Kids, December 4, 2024.png",
+  "names": [
+   "Changbin"
+  ],
+  "group": [
+   "Stray Kids",
+   "SKZ",
+   "스트레이 키즈"
+  ],
+  "exclude": [
+   "Bang Chan",
+   "Lee Know",
+   "Minho",
+   "Lee Min-ho",
+   "Hyunjin",
+   "Han",
+   "Jisung",
+   "Felix",
+   "Seungmin",
+   "I.N",
+   "Jeongin",
+   "Yang Jeong-in"
+  ]
+ },
+ "stray-kids--seungmin": {
+  "file": "File:Seungmin of Stray Kids, October 15, 2025.png",
+  "names": [
+   "Seungmin"
+  ],
+  "group": [
+   "Stray Kids",
+   "SKZ",
+   "스트레이 키즈"
+  ],
+  "exclude": [
+   "Bang Chan",
+   "Lee Know",
+   "Minho",
+   "Lee Min-ho",
+   "Changbin",
+   "Hyunjin",
+   "Han",
+   "Jisung",
+   "Felix",
+   "I.N",
+   "Jeongin",
+   "Yang Jeong-in"
+  ]
+ },
+ "stray-kids--i-n": {
+  "file": "File:I.N of Stray Kids, March 2, 2025.png",
+  "names": [
+   "I.N",
+   "Jeongin",
+   "Yang Jeong-in"
+  ],
+  "group": [
+   "Stray Kids",
+   "SKZ",
+   "스트레이 키즈"
+  ],
+  "exclude": [
+   "Bang Chan",
+   "Lee Know",
+   "Minho",
+   "Lee Min-ho",
+   "Changbin",
+   "Hyunjin",
+   "Han",
+   "Jisung",
+   "Felix",
+   "Seungmin"
+  ]
+ },
+ "bts--suga": {
+  "names": [
+   "SUGA"
+  ],
+  "group": [
+   "BTS",
+   "방탄소년단"
+  ],
+  "exclude": [
+   "Jin",
+   "j-hope",
+   "Jimin",
+   "Jung Kook"
+  ]
+ },
+ "bts--j-hope": {
+  "names": [
+   "j-hope"
+  ],
+  "group": [
+   "BTS",
+   "방탄소년단"
+  ],
+  "exclude": [
+   "Jin",
+   "SUGA",
+   "Jimin",
+   "Jung Kook"
+  ]
+ },
+ "twice--jeongyeon": {
+  "file": "File:Twice Jeongyeon in 2023 01.jpg",
+  "names": [
+   "Jeongyeon",
+   "Yoo Jeong-yeon"
+  ],
+  "group": [
+   "TWICE",
+   "트와이스"
+  ],
+  "full": [
+   "Yoo Jeong-yeon"
+  ],
+  "exclude": [
+   "Nayeon",
+   "Momo",
+   "Hirai Momo",
+   "Sana",
+   "Jihyo",
+   "Park Ji-hyo",
+   "Mina",
+   "Myoui Mina",
+   "Dahyun",
+   "Kim Da-hyun",
+   "Chaeyoung",
+   "Son Chae-young",
+   "Tzuyu"
+  ]
+ },
+ "twice--momo": {
+  "file": "File:TWICE MOMO April 2024.jpg",
+  "names": [
+   "Momo",
+   "Hirai Momo"
+  ],
+  "group": [
+   "TWICE",
+   "트와이스"
+  ],
+  "full": [
+   "Hirai Momo"
+  ],
+  "exclude": [
+   "Nayeon",
+   "Jeongyeon",
+   "Yoo Jeong-yeon",
+   "Sana",
+   "Jihyo",
+   "Park Ji-hyo",
+   "Mina",
+   "Myoui Mina",
+   "Dahyun",
+   "Kim Da-hyun",
+   "Chaeyoung",
+   "Son Chae-young",
+   "Tzuyu"
+  ]
+ },
+ "twice--jihyo": {
+  "file": "File:Park Jihyo for Pearly Gates Korea 01.jpg",
+  "names": [
+   "Jihyo",
+   "Park Ji-hyo"
+  ],
+  "group": [
+   "TWICE",
+   "트와이스"
+  ],
+  "full": [
+   "Park Jihyo"
+  ],
+  "exclude": [
+   "Nayeon",
+   "Jeongyeon",
+   "Yoo Jeong-yeon",
+   "Momo",
+   "Hirai Momo",
+   "Sana",
+   "Mina",
+   "Myoui Mina",
+   "Dahyun",
+   "Kim Da-hyun",
+   "Chaeyoung",
+   "Son Chae-young",
+   "Tzuyu"
+  ]
+ },
+ "twice--mina": {
+  "file": "File:Mina Myoui for Pearly Gates Korea.jpg",
+  "names": [
+   "Mina",
+   "Myoui Mina"
+  ],
+  "group": [
+   "TWICE",
+   "트와이스"
+  ],
+  "full": [
+   "Mina Myoui",
+   "Myoui Mina"
+  ],
+  "exclude": [
+   "Nayeon",
+   "Jeongyeon",
+   "Yoo Jeong-yeon",
+   "Momo",
+   "Hirai Momo",
+   "Sana",
+   "Jihyo",
+   "Park Ji-hyo",
+   "Dahyun",
+   "Kim Da-hyun",
+   "Chaeyoung",
+   "Son Chae-young",
+   "Tzuyu"
+  ]
+ },
+ "twice--dahyun": {
+  "names": [
+   "Dahyun",
+   "Kim Da-hyun"
+  ],
+  "group": [
+   "TWICE",
+   "트와이스"
+  ],
+  "full": [
+   "Kim Da-hyun"
+  ],
+  "exclude": [
+   "Nayeon",
+   "Jeongyeon",
+   "Yoo Jeong-yeon",
+   "Momo",
+   "Hirai Momo",
+   "Sana",
+   "Jihyo",
+   "Park Ji-hyo",
+   "Mina",
+   "Myoui Mina",
+   "Chaeyoung",
+   "Son Chae-young",
+   "Tzuyu"
+  ]
+ },
+ "twice--chaeyoung": {
+  "file": "File:20220121—Chaeyoung 채영 Campaign Film, Pearlygates x Twice 2022.jpg",
+  "names": [
+   "Chaeyoung",
+   "Son Chae-young"
+  ],
+  "group": [
+   "TWICE",
+   "트와이스"
+  ],
+  "full": [
+   "Son Chaeyoung",
+   "Son Chae-young"
+  ],
+  "exclude": [
+   "Nayeon",
+   "Jeongyeon",
+   "Yoo Jeong-yeon",
+   "Momo",
+   "Hirai Momo",
+   "Sana",
+   "Jihyo",
+   "Park Ji-hyo",
+   "Mina",
+   "Myoui Mina",
+   "Dahyun",
+   "Kim Da-hyun",
+   "Tzuyu"
+  ]
+ },
+ "aespa--giselle": {
+  "names": [
+   "Giselle"
+  ],
+  "group": [
+   "aespa",
+   "에스파"
+  ],
+  "exclude": [
+   "Karina",
+   "Winter",
+   "Ningning"
+  ]
+ },
+ "seventeen--s-coups": {
+  "names": [
+   "S.Coups",
+   "S. Coups",
+   "Seungcheol"
+  ],
+  "group": [
+   "SEVENTEEN",
+   "세븐틴"
+  ],
+  "exclude": [
+   "Jeonghan",
+   "Joshua",
+   "Jun",
+   "Wen Junhui",
+   "Hoshi",
+   "Wonwoo",
+   "Woozi",
+   "Dokyeom",
+   "DoKyeom",
+   "Lee Seok-min",
+   "Mingyu",
+   "The8",
+   "Seungkwan",
+   "Vernon",
+   "Dino"
+  ]
+ },
+ "seventeen--jeonghan": {
+  "names": [
+   "Jeonghan"
+  ],
+  "group": [
+   "SEVENTEEN",
+   "세븐틴"
+  ],
+  "exclude": [
+   "S.Coups",
+   "S. Coups",
+   "Seungcheol",
+   "Joshua",
+   "Jun",
+   "Wen Junhui",
+   "Hoshi",
+   "Wonwoo",
+   "Woozi",
+   "Dokyeom",
+   "DoKyeom",
+   "Lee Seok-min",
+   "Mingyu",
+   "The8",
+   "Seungkwan",
+   "Vernon",
+   "Dino"
+  ]
+ },
+ "seventeen--jun": {
+  "names": [
+   "Jun",
+   "Wen Junhui"
+  ],
+  "group": [
+   "SEVENTEEN",
+   "세븐틴"
+  ],
+  "exclude": [
+   "S.Coups",
+   "S. Coups",
+   "Seungcheol",
+   "Jeonghan",
+   "Joshua",
+   "Hoshi",
+   "Wonwoo",
+   "Woozi",
+   "Dokyeom",
+   "DoKyeom",
+   "Lee Seok-min",
+   "Mingyu",
+   "The8",
+   "Seungkwan",
+   "Vernon",
+   "Dino"
+  ]
+ },
+ "seventeen--wonwoo": {
+  "names": [
+   "Wonwoo"
+  ],
+  "group": [
+   "SEVENTEEN",
+   "세븐틴"
+  ],
+  "exclude": [
+   "S.Coups",
+   "S. Coups",
+   "Seungcheol",
+   "Jeonghan",
+   "Joshua",
+   "Jun",
+   "Wen Junhui",
+   "Hoshi",
+   "Woozi",
+   "Dokyeom",
+   "DoKyeom",
+   "Lee Seok-min",
+   "Mingyu",
+   "The8",
+   "Seungkwan",
+   "Vernon",
+   "Dino"
+  ]
+ },
+ "seventeen--woozi": {
+  "names": [
+   "Woozi"
+  ],
+  "group": [
+   "SEVENTEEN",
+   "세븐틴"
+  ],
+  "exclude": [
+   "S.Coups",
+   "S. Coups",
+   "Seungcheol",
+   "Jeonghan",
+   "Joshua",
+   "Jun",
+   "Wen Junhui",
+   "Hoshi",
+   "Wonwoo",
+   "Dokyeom",
+   "DoKyeom",
+   "Lee Seok-min",
+   "Mingyu",
+   "The8",
+   "Seungkwan",
+   "Vernon",
+   "Dino"
+  ]
+ },
+ "seventeen--dk": {
+  "names": [
+   "DK",
+   "Dokyeom",
+   "DoKyeom",
+   "Lee Seok-min"
+  ],
+  "group": [
+   "SEVENTEEN",
+   "세븐틴"
+  ],
+  "exclude": [
+   "S.Coups",
+   "S. Coups",
+   "Seungcheol",
+   "Jeonghan",
+   "Joshua",
+   "Jun",
+   "Wen Junhui",
+   "Hoshi",
+   "Wonwoo",
+   "Woozi",
+   "Mingyu",
+   "The8",
+   "Seungkwan",
+   "Vernon",
+   "Dino"
+  ]
+ },
+ "seventeen--the8": {
+  "names": [
+   "The8"
+  ],
+  "group": [
+   "SEVENTEEN",
+   "세븐틴"
+  ],
+  "exclude": [
+   "S.Coups",
+   "S. Coups",
+   "Seungcheol",
+   "Jeonghan",
+   "Joshua",
+   "Jun",
+   "Wen Junhui",
+   "Hoshi",
+   "Wonwoo",
+   "Woozi",
+   "Dokyeom",
+   "DoKyeom",
+   "Lee Seok-min",
+   "Mingyu",
+   "Seungkwan",
+   "Vernon",
+   "Dino"
+  ]
+ },
+ "seventeen--seungkwan": {
+  "names": [
+   "Seungkwan"
+  ],
+  "group": [
+   "SEVENTEEN",
+   "세븐틴"
+  ],
+  "exclude": [
+   "S.Coups",
+   "S. Coups",
+   "Seungcheol",
+   "Jeonghan",
+   "Joshua",
+   "Jun",
+   "Wen Junhui",
+   "Hoshi",
+   "Wonwoo",
+   "Woozi",
+   "Dokyeom",
+   "DoKyeom",
+   "Lee Seok-min",
+   "Mingyu",
+   "The8",
+   "Vernon",
+   "Dino"
+  ]
+ },
+ "seventeen--vernon": {
+  "names": [
+   "Vernon"
+  ],
+  "group": [
+   "SEVENTEEN",
+   "세븐틴"
+  ],
+  "exclude": [
+   "S.Coups",
+   "S. Coups",
+   "Seungcheol",
+   "Jeonghan",
+   "Joshua",
+   "Jun",
+   "Wen Junhui",
+   "Hoshi",
+   "Wonwoo",
+   "Woozi",
+   "Dokyeom",
+   "DoKyeom",
+   "Lee Seok-min",
+   "Mingyu",
+   "The8",
+   "Seungkwan",
+   "Dino"
+  ]
+ },
+ "seventeen--dino": {
+  "names": [
+   "Dino"
+  ],
+  "group": [
+   "SEVENTEEN",
+   "세븐틴"
+  ],
+  "exclude": [
+   "S.Coups",
+   "S. Coups",
+   "Seungcheol",
+   "Jeonghan",
+   "Joshua",
+   "Jun",
+   "Wen Junhui",
+   "Hoshi",
+   "Wonwoo",
+   "Woozi",
+   "Dokyeom",
+   "DoKyeom",
+   "Lee Seok-min",
+   "Mingyu",
+   "The8",
+   "Seungkwan",
+   "Vernon"
+  ]
+ },
+ "enhypen--heeseung": {
+  "names": [
+   "Heeseung"
+  ],
+  "group": [
+   "ENHYPEN",
+   "엔하이픈"
+  ],
+  "exclude": [
+   "Jay",
+   "Jake",
+   "Sunghoon",
+   "Sunoo",
+   "Jungwon",
+   "Ni-ki"
+  ]
+ },
+ "enhypen--jay": {
+  "names": [
+   "Jay"
+  ],
+  "group": [
+   "ENHYPEN",
+   "엔하이픈"
+  ],
+  "exclude": [
+   "Heeseung",
+   "Jake",
+   "Sunghoon",
+   "Sunoo",
+   "Jungwon",
+   "Ni-ki"
+  ]
+ },
+ "enhypen--jake": {
+  "names": [
+   "Jake"
+  ],
+  "group": [
+   "ENHYPEN",
+   "엔하이픈"
+  ],
+  "exclude": [
+   "Heeseung",
+   "Jay",
+   "Sunghoon",
+   "Sunoo",
+   "Jungwon",
+   "Ni-ki"
+  ]
+ },
+ "enhypen--sunoo": {
+  "names": [
+   "Sunoo"
+  ],
+  "group": [
+   "ENHYPEN",
+   "엔하이픈"
+  ],
+  "exclude": [
+   "Heeseung",
+   "Jay",
+   "Jake",
+   "Sunghoon",
+   "Jungwon",
+   "Ni-ki"
+  ]
+ },
+ "txt--soobin": {
+  "names": [
+   "Soobin"
+  ],
+  "group": [
+   "TXT",
+   "TOMORROW X TOGETHER",
+   "Tomorrow by Together"
+  ],
+  "exclude": [
+   "Yeonjun",
+   "Beomgyu",
+   "Taehyun",
+   "Huening Kai",
+   "Hueningkai",
+   "HueningKai"
+  ]
+ },
+ "txt--beomgyu": {
+  "names": [
+   "Beomgyu"
+  ],
+  "group": [
+   "TXT",
+   "TOMORROW X TOGETHER",
+   "Tomorrow by Together"
+  ],
+  "exclude": [
+   "Yeonjun",
+   "Soobin",
+   "Taehyun",
+   "Huening Kai",
+   "Hueningkai",
+   "HueningKai"
+  ]
+ },
+ "txt--taehyun": {
+  "names": [
+   "Taehyun"
+  ],
+  "group": [
+   "TXT",
+   "TOMORROW X TOGETHER",
+   "Tomorrow by Together"
+  ],
+  "exclude": [
+   "Yeonjun",
+   "Soobin",
+   "Beomgyu",
+   "Huening Kai",
+   "Hueningkai",
+   "HueningKai"
+  ]
+ },
+ "txt--huening-kai": {
+  "names": [
+   "Huening Kai",
+   "Hueningkai",
+   "HueningKai"
+  ],
+  "group": [
+   "TXT",
+   "TOMORROW X TOGETHER",
+   "Tomorrow by Together"
+  ],
+  "exclude": [
+   "Yeonjun",
+   "Soobin",
+   "Beomgyu",
+   "Taehyun"
+  ]
+ },
+ "ive--gaeul": {
+  "names": [
+   "Gaeul"
+  ],
+  "group": [
+   "IVE",
+   "아이브"
+  ],
+  "exclude": [
+   "An Yujin",
+   "Rei",
+   "Jang Wonyoung",
+   "Liz",
+   "Leeseo"
+  ]
+ },
+ "ive--rei": {
+  "names": [
+   "Rei"
+  ],
+  "group": [
+   "IVE",
+   "아이브"
+  ],
+  "exclude": [
+   "Gaeul",
+   "An Yujin",
+   "Jang Wonyoung",
+   "Liz",
+   "Leeseo"
+  ]
+ },
+ "ive--liz": {
+  "names": [
+   "Liz"
+  ],
+  "group": [
+   "IVE",
+   "아이브"
+  ],
+  "exclude": [
+   "Gaeul",
+   "An Yujin",
+   "Rei",
+   "Jang Wonyoung",
+   "Leeseo"
+  ]
+ },
+ "ive--leeseo": {
+  "names": [
+   "Leeseo"
+  ],
+  "group": [
+   "IVE",
+   "아이브"
+  ],
+  "exclude": [
+   "Gaeul",
+   "An Yujin",
+   "Rei",
+   "Jang Wonyoung",
+   "Liz"
+  ]
+ },
+ "le-sserafim--sakura": {
+  "names": [
+   "Sakura"
+  ],
+  "group": [
+   "LE SSERAFIM",
+   "르세라핌"
+  ],
+  "exclude": [
+   "Chaewon",
+   "Kim Chae-won",
+   "Yunjin",
+   "Huh Yun-jin",
+   "Heo Yun-jin",
+   "Kazuha",
+   "Eunchae",
+   "Hong Eun-chae"
+  ]
+ },
+ "le-sserafim--kim-chaewon": {
+  "names": [
+   "Chaewon",
+   "Kim Chae-won"
+  ],
+  "group": [
+   "LE SSERAFIM",
+   "르세라핌"
+  ],
+  "exclude": [
+   "Sakura",
+   "Yunjin",
+   "Huh Yun-jin",
+   "Heo Yun-jin",
+   "Kazuha",
+   "Eunchae",
+   "Hong Eun-chae"
+  ]
+ },
+ "le-sserafim--huh-yunjin": {
+  "names": [
+   "Yunjin",
+   "Huh Yun-jin",
+   "Heo Yun-jin"
+  ],
+  "group": [
+   "LE SSERAFIM",
+   "르세라핌"
+  ],
+  "exclude": [
+   "Sakura",
+   "Chaewon",
+   "Kim Chae-won",
+   "Kazuha",
+   "Eunchae",
+   "Hong Eun-chae"
+  ]
+ },
+ "le-sserafim--hong-eunchae": {
+  "names": [
+   "Eunchae",
+   "Hong Eun-chae"
+  ],
+  "group": [
+   "LE SSERAFIM",
+   "르세라핌"
+  ],
+  "exclude": [
+   "Sakura",
+   "Chaewon",
+   "Kim Chae-won",
+   "Yunjin",
+   "Huh Yun-jin",
+   "Heo Yun-jin",
+   "Kazuha"
+  ]
+ },
+ "ateez--seonghwa": {
+  "names": [
+   "Seonghwa"
+  ],
+  "group": [
+   "ATEEZ",
+   "에이티즈"
+  ],
+  "exclude": [
+   "Hongjoong",
+   "Yunho",
+   "Yeosang",
+   "San",
+   "Mingi",
+   "Wooyoung",
+   "Jongho"
+  ]
+ },
+ "ateez--hongjoong": {
+  "names": [
+   "Hongjoong"
+  ],
+  "group": [
+   "ATEEZ",
+   "에이티즈"
+  ],
+  "exclude": [
+   "Seonghwa",
+   "Yunho",
+   "Yeosang",
+   "San",
+   "Mingi",
+   "Wooyoung",
+   "Jongho"
+  ]
+ },
+ "ateez--yunho": {
+  "names": [
+   "Yunho"
+  ],
+  "group": [
+   "ATEEZ",
+   "에이티즈"
+  ],
+  "exclude": [
+   "Seonghwa",
+   "Hongjoong",
+   "Yeosang",
+   "San",
+   "Mingi",
+   "Wooyoung",
+   "Jongho"
+  ]
+ },
+ "ateez--yeosang": {
+  "names": [
+   "Yeosang"
+  ],
+  "group": [
+   "ATEEZ",
+   "에이티즈"
+  ],
+  "exclude": [
+   "Seonghwa",
+   "Hongjoong",
+   "Yunho",
+   "San",
+   "Mingi",
+   "Wooyoung",
+   "Jongho"
+  ]
+ },
+ "ateez--mingi": {
+  "names": [
+   "Mingi"
+  ],
+  "group": [
+   "ATEEZ",
+   "에이티즈"
+  ],
+  "exclude": [
+   "Seonghwa",
+   "Hongjoong",
+   "Yunho",
+   "Yeosang",
+   "San",
+   "Wooyoung",
+   "Jongho"
+  ]
+ },
+ "ateez--wooyoung": {
+  "names": [
+   "Wooyoung"
+  ],
+  "group": [
+   "ATEEZ",
+   "에이티즈"
+  ],
+  "exclude": [
+   "Seonghwa",
+   "Hongjoong",
+   "Yunho",
+   "Yeosang",
+   "San",
+   "Mingi",
+   "Jongho"
+  ]
+ },
+ "ateez--jongho": {
+  "names": [
+   "Jongho"
+  ],
+  "group": [
+   "ATEEZ",
+   "에이티즈"
+  ],
+  "exclude": [
+   "Seonghwa",
+   "Hongjoong",
+   "Yunho",
+   "Yeosang",
+   "San",
+   "Mingi",
+   "Wooyoung"
+  ]
+ },
+ "itzy--yeji": {
+  "names": [
+   "Yeji"
+  ],
+  "group": [
+   "ITZY",
+   "있지"
+  ],
+  "exclude": [
+   "Lia",
+   "Ryujin",
+   "Chaeryeong",
+   "Yuna"
+  ]
+ },
+ "itzy--lia": {
+  "names": [
+   "Lia"
+  ],
+  "group": [
+   "ITZY",
+   "있지"
+  ],
+  "exclude": [
+   "Yeji",
+   "Ryujin",
+   "Chaeryeong",
+   "Yuna"
+  ]
+ },
+ "itzy--ryujin": {
+  "names": [
+   "Ryujin"
+  ],
+  "group": [
+   "ITZY",
+   "있지"
+  ],
+  "exclude": [
+   "Yeji",
+   "Lia",
+   "Chaeryeong",
+   "Yuna"
+  ]
+ },
+ "itzy--chaeryeong": {
+  "names": [
+   "Chaeryeong"
+  ],
+  "group": [
+   "ITZY",
+   "있지"
+  ],
+  "exclude": [
+   "Yeji",
+   "Lia",
+   "Ryujin",
+   "Yuna"
+  ]
+ },
+ "monsta-x--shownu": {
+  "names": [
+   "Shownu"
+  ],
+  "group": [
+   "MONSTA X",
+   "몬스타엑스"
+  ],
+  "exclude": [
+   "Minhyuk",
+   "Kihyun",
+   "Hyungwon",
+   "Joohoney",
+   "I.M",
+   "Changkyun",
+   "Im Chang-kyun"
+  ]
+ },
+ "monsta-x--minhyuk": {
+  "names": [
+   "Minhyuk"
+  ],
+  "group": [
+   "MONSTA X",
+   "몬스타엑스"
+  ],
+  "exclude": [
+   "Shownu",
+   "Kihyun",
+   "Hyungwon",
+   "Joohoney",
+   "I.M",
+   "Changkyun",
+   "Im Chang-kyun"
+  ]
+ },
+ "monsta-x--kihyun": {
+  "names": [
+   "Kihyun"
+  ],
+  "group": [
+   "MONSTA X",
+   "몬스타엑스"
+  ],
+  "exclude": [
+   "Shownu",
+   "Minhyuk",
+   "Hyungwon",
+   "Joohoney",
+   "I.M",
+   "Changkyun",
+   "Im Chang-kyun"
+  ]
+ },
+ "monsta-x--hyungwon": {
+  "names": [
+   "Hyungwon"
+  ],
+  "group": [
+   "MONSTA X",
+   "몬스타엑스"
+  ],
+  "exclude": [
+   "Shownu",
+   "Minhyuk",
+   "Kihyun",
+   "Joohoney",
+   "I.M",
+   "Changkyun",
+   "Im Chang-kyun"
+  ]
+ },
+ "monsta-x--i-m": {
+  "names": [
+   "I.M",
+   "Changkyun",
+   "Im Chang-kyun"
+  ],
+  "group": [
+   "MONSTA X",
+   "몬스타엑스"
+  ],
+  "exclude": [
+   "Shownu",
+   "Minhyuk",
+   "Kihyun",
+   "Hyungwon",
+   "Joohoney"
+  ]
+ },
+ "illit--yunah": {
+  "names": [
+   "Yunah"
+  ],
+  "group": [
+   "ILLIT",
+   "아일릿"
+  ],
+  "exclude": [
+   "Minju",
+   "Moka",
+   "Wonhee",
+   "Iroha"
+  ]
+ },
+ "illit--iroha": {
+  "names": [
+   "Iroha"
+  ],
+  "group": [
+   "ILLIT",
+   "아일릿"
+  ],
+  "exclude": [
+   "Yunah",
+   "Minju",
+   "Moka",
+   "Wonhee"
+  ]
+ },
+ "katseye--manon": {
+  "names": [
+   "Manon"
+  ],
+  "group": [
+   "KATSEYE"
+  ],
+  "exclude": [
+   "Sophia",
+   "Daniela",
+   "Lara",
+   "Megan",
+   "Yoonchae"
+  ]
+ },
+ "katseye--daniela": {
+  "names": [
+   "Daniela"
+  ],
+  "group": [
+   "KATSEYE"
+  ],
+  "exclude": [
+   "Manon",
+   "Sophia",
+   "Lara",
+   "Megan",
+   "Yoonchae"
+  ]
+ },
+ "katseye--lara": {
+  "names": [
+   "Lara"
+  ],
+  "group": [
+   "KATSEYE"
+  ],
+  "exclude": [
+   "Manon",
+   "Sophia",
+   "Daniela",
+   "Megan",
+   "Yoonchae"
+  ]
+ },
+ "katseye--megan": {
+  "names": [
+   "Megan"
+  ],
+  "group": [
+   "KATSEYE"
+  ],
+  "exclude": [
+   "Manon",
+   "Sophia",
+   "Daniela",
+   "Lara",
+   "Yoonchae"
+  ]
+ },
+ "katseye--yoonchae": {
+  "names": [
+   "Yoonchae"
+  ],
+  "group": [
+   "KATSEYE"
+  ],
+  "exclude": [
+   "Manon",
+   "Sophia",
+   "Daniela",
+   "Lara",
+   "Megan"
+  ]
+ },
+ "cortis--james": {
+  "names": [
+   "James"
+  ],
+  "group": [
+   "CORTIS",
+   "코르티스"
+  ],
+  "exclude": [
+   "Juhoon",
+   "Martin",
+   "Seonghyeon",
+   "Keonho"
+  ]
+ },
+ "cortis--juhoon": {
+  "names": [
+   "Juhoon"
+  ],
+  "group": [
+   "CORTIS",
+   "코르티스"
+  ],
+  "exclude": [
+   "James",
+   "Martin",
+   "Seonghyeon",
+   "Keonho"
+  ]
+ },
+ "cortis--martin": {
+  "names": [
+   "Martin"
+  ],
+  "group": [
+   "CORTIS",
+   "코르티스"
+  ],
+  "exclude": [
+   "James",
+   "Juhoon",
+   "Seonghyeon",
+   "Keonho"
+  ]
+ },
+ "cortis--seonghyeon": {
+  "names": [
+   "Seonghyeon"
+  ],
+  "group": [
+   "CORTIS",
+   "코르티스"
+  ],
+  "exclude": [
+   "James",
+   "Juhoon",
+   "Martin",
+   "Keonho"
+  ]
+ },
+ "cortis--keonho": {
+  "names": [
+   "Keonho"
+  ],
+  "group": [
+   "CORTIS",
+   "코르티스"
+  ],
+  "exclude": [
+   "James",
+   "Juhoon",
+   "Martin",
+   "Seonghyeon"
+  ]
+ }
+}
