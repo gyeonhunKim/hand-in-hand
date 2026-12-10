@@ -1,0 +1,42 @@
+name: Bias world cup photos
+
+# Fetches free-licensed Commons photos for members listed in src/data/bias-photos-todo.json (tools/fetch_bias_photos.py)
+# and commits them back to the same branch. Runs in Actions because Commons rate-limits the shared IP of AI sessions.
+# Triggered by a push that changes the todo list on a work branch, or by hand. Never pushes to main: merge the PR after checking the photos.
+on:
+  push:
+    branches: ['claude/**']
+    paths: ['src/data/bias-photos-todo.json', 'tools/fetch_bias_photos.py']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: bias-photos-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    if: github.ref != 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Fetch photos
+        run: |
+          pip install --quiet pillow
+          python3 tools/fetch_bias_photos.py | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Commit
+        run: |
+          if [ -n "$(git status --porcelain src/data public/photos)" ]; then
+            git config user.name "kchingu-bot"; git config user.email "actions@users.noreply.github.com"
+            git add src/data/bias-photos.json src/data/bias-photos-todo.json public/photos
+            git commit -m "Bias world cup: photos from Wikimedia Commons"
+            git push origin HEAD:${{ github.ref_name }}
+          else
+            echo "nothing new"
+          fi
