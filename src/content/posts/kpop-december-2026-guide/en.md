@@ -57,6 +57,7 @@ The full guide with how to watch: [K-pop year-end award shows 2026](/posts/kpop-
 | 9 Dec | **[Ni-ki](/posts/who-is-enhypen-ni-ki/)** (2005) | ENHYPEN |
 | 9 Dec | **Yuna** (2003) | ITZY |
 | 14 Dec | **[Onew](/posts/who-is-shinee-onew/)** (1989) | SHINee |
+| 14 Dec | **[Kim Ji-woong](/posts/who-is-zerobaseone-kim-jiwoong/)** (1998) | ZEROBASEONE |
 | 27 Dec | **Taecyeon** (1988) | 2PM |
 | 29 Dec | **[Sana](/posts/who-is-twice-sana/)** (1996) | TWICE |
 | 30 Dec | **[V](/posts/who-is-bts-v/)** (1995) | BTS |
