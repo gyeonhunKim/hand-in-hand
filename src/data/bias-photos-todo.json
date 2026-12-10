@@ -1,25 +1,5 @@
 {
  "_note": "Bias world cup members still without a photo. tools/fetch_bias_photos.py (GitHub Actions: bias-photos.yml, runs when this file changes on a claude/* branch or by hand) takes `file` or searches Commons by `names` + `group` (title must not name another member), keeps only free licences, saves public/photos/cc-bias-*.webp and moves the item to bias-photos.json. Check every new photo by eye. Items left here show a name card.",
- "nct-dream--renjun": {
-  "names": [
-   "Renjun",
-   "Ren Jun"
-  ],
-  "group": [
-   "NCT Dream",
-   "NCT"
-  ],
-  "exclude": [
-   "Jeno",
-   "Haechan",
-   "Jaemin",
-   "Chenle",
-   "Jisung"
-  ],
-  "full": [
-   "Huang Renjun"
-  ]
- },
  "nct-dream--jeno": {
   "names": [
    "Jeno"
@@ -40,69 +20,6 @@
    "Lee Je-no"
   ]
  },
- "nct-dream--haechan": {
-  "names": [
-   "Haechan",
-   "Hae-chan",
-   "Donghyuck"
-  ],
-  "group": [
-   "NCT Dream",
-   "NCT"
-  ],
-  "exclude": [
-   "Renjun",
-   "Jeno",
-   "Jaemin",
-   "Chenle",
-   "Jisung"
-  ],
-  "full": [
-   "Lee Haechan",
-   "Lee Donghyuck",
-   "Lee Dong-hyuck"
-  ]
- },
- "nct-dream--jaemin": {
-  "names": [
-   "Jaemin",
-   "Jae-min"
-  ],
-  "group": [
-   "NCT Dream",
-   "NCT"
-  ],
-  "exclude": [
-   "Renjun",
-   "Jeno",
-   "Haechan",
-   "Chenle",
-   "Jisung"
-  ],
-  "full": [
-   "Na Jaemin",
-   "Na Jae-min"
-  ]
- },
- "nct-dream--chenle": {
-  "names": [
-   "Chenle"
-  ],
-  "group": [
-   "NCT Dream",
-   "NCT"
-  ],
-  "exclude": [
-   "Renjun",
-   "Jeno",
-   "Haechan",
-   "Jaemin",
-   "Jisung"
-  ],
-  "full": [
-   "Zhong Chenle"
-  ]
- },
  "nct-dream--jisung": {
   "names": [
    "Jisung",
@@ -121,24 +38,6 @@
   ],
   "full": [
    "Park Jisung NCT"
-  ]
- },
- "wayv--kun": {
-  "names": [
-   "Kun",
-   "Qian Kun"
-  ],
-  "group": [
-   "WayV",
-   "NCT"
-  ],
-  "exclude": [
-   "Xiaojun",
-   "Hendery",
-   "YangYang"
-  ],
-  "full": [
-   "Qian Kun"
   ]
  },
  "wayv--xiaojun": {
@@ -174,23 +73,6 @@
   ],
   "full": [
    "Wong Kunhang"
-  ]
- },
- "wayv--yangyang": {
-  "names": [
-   "Yangyang",
-   "Liu Yangyang"
-  ],
-  "group": [
-   "WayV",
-   "NCT"
-  ],
-  "exclude": [
-   "Xiaojun",
-   "Hendery"
-  ],
-  "full": [
-   "Liu Yangyang"
   ]
  },
  "nct-wish--sion": {
@@ -238,22 +120,6 @@
    "Sion",
    "Riku",
    "Jaehee",
-   "Sakuya"
-  ]
- },
- "nct-wish--jaehee": {
-  "names": [
-   "Jaehee"
-  ],
-  "group": [
-   "NCT Wish",
-   "NCT WISH",
-   "NCT"
-  ],
-  "exclude": [
-   "Sion",
-   "Riku",
-   "Yushi",
    "Sakuya"
   ]
  },
@@ -355,28 +221,6 @@
    "So Junghwan"
   ]
  },
- "treasure--park-jeongwoo": {
-  "names": [
-   "Jeongwoo",
-   "Jeong-woo",
-   "Jungwoo"
-  ],
-  "group": [
-   "Treasure",
-   "트레저"
-  ],
-  "exclude": [
-   "Choi Hyunsuk",
-   "Jihoon",
-   "Yoshi",
-   "Junkyu",
-   "Yoon Jaehyuk",
-   "Asahi",
-   "Doyoung",
-   "Haruto",
-   "So Junghwan"
-  ]
- },
  "babymonster--rami": {
   "names": [
    "Rami"
@@ -405,24 +249,6 @@
   ],
   "exclude": [
    "Minnie",
-   "Soyeon",
-   "Yuqi",
-   "Shuhua",
-   "Just Me"
-  ]
- },
- "i-dle--minnie": {
-  "names": [
-   "Minnie",
-   "Nicha"
-  ],
-  "group": [
-   "I-dle",
-   "(G)I-dle",
-   "Gidle"
-  ],
-  "exclude": [
-   "Miyeon",
    "Soyeon",
    "Yuqi",
    "Shuhua",
