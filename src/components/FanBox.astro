@@ -4,14 +4,14 @@ import { mk } from '../i18n/tr';
 // and one trip step (see them in Seoul). Static links only: the game itself counts winners for the monthly ranking.
 import groups from '../data/idol-groups.json';
 import stars from '../data/stars.json';
-import members from '../data/artist-members.json';
+import { groupInGame } from '../lib/biasgame';
 import { href, type Lang } from '../i18n/ui';
 interface Props { lang: Lang; slug: string; live: Set<string> }
 const { lang, slug, live } = Astro.props; const tx = mk(lang);
 const G = (groups as any); const S = (stars as any);
 const allGroups = [...G['boy-groups'].map((g: any) => ({ ...g, mix: 'mix-boy' })), ...G['girl-groups'].map((g: any) => ({ ...g, mix: 'mix-girl' }))];
 const allStars = [...S['male-stars'].map((g: any) => ({ ...g, set: 'male-stars' })), ...S['female-stars'].map((g: any) => ({ ...g, set: 'female-stars' }))];
-const inGame = (id: string) => ((members as any).groups[id]?.length ?? 0) >= 4;
+const inGame = groupInGame; // own set only when 4+ members have a credited photo
 // Member posts are named who-is-<group>-<member>; a few member ids differ from the slug.
 const alias: Record<string, string> = { 'who-is-ive-wonyoung': 'jang-won-young', 'who-is-ive-an-yujin': 'an-yu-jin', 'who-is-blackpink-rose': 'rose', 'who-is-bts-jungkook': 'jungkook' };
 const star = slug.startsWith('who-is-')

@@ -16,7 +16,7 @@ import photoData from '../data/bias-photos.json';
 import { ARTISTS, artistData, hubArtists } from '../lib/artists';
 import { getPosts, postSlug } from '../lib/posts';
 import { href, type Lang } from '../i18n/ui';
-import { BIAS_COLORS, biasSlug } from '../lib/biasgame';
+import { BIAS_COLORS, biasSlug, withPhoto } from '../lib/biasgame';
 interface Props { lang: Lang }
 const { lang } = Astro.props; const tx = mk(lang);
 
@@ -29,8 +29,8 @@ const credits: (Ph & { who: string })[] = [];
 const ph = (id: string, who: string, x?: Ph) => { if (!x?.src) return undefined; credits.push({ ...x, who }); return { s: x.src, a: x.author, l: x.licence }; };
 const groups: { id: string; name: string; ko: string; kind: 'boy' | 'girl' | 'star'; hub: boolean; c?: string; m: Mem[] }[] = [];
 for (const a of ARTISTS) {
-  const lineup = (memberData as any).groups[a.id] as { name: string; ko: string; born: string }[] | undefined;
-  if (!lineup || lineup.length < 4) continue;
+  const lineup = withPhoto(a.id, (memberData as any).groups[a.id] as { name: string; ko: string; born: string }[] | undefined, PH);
+  if (lineup.length < 4) continue;
   const d = await artistData(a, lang);
   groups.push({
     id: a.id, name: a.name, ko: a.ko, kind: a.kind, hub: hub.has(a.id), c: COLORS[a.id],

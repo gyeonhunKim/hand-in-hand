@@ -8,18 +8,18 @@ import memberData from '../data/artist-members.json';
 import photoData from '../data/bias-photos.json';
 import stars from '../data/stars.json';
 import { ARTISTS } from '../lib/artists';
-import { BIAS_COLORS, biasSlug } from '../lib/biasgame';
+import { BIAS_COLORS, biasSlug, withPhoto } from '../lib/biasgame';
 import { href, type Lang } from '../i18n/ui';
 interface Props { lang: Lang }
 const { lang } = Astro.props; const tx = mk(lang); const ko = lang === 'ko';
 const game = href(lang, 'kpop-bias-game/');
 const lineups = (memberData as any).groups as Record<string, { name: string; ko: string }[]>;
-const inGame = ARTISTS.filter((a) => (lineups[a.id]?.length ?? 0) >= 4);
+const PH = photoData as any;
+const inGame = ARTISTS.filter((a) => withPhoto(a.id, lineups[a.id], PH).length >= 4);
 // Compact rows: [id, name, group or best-known work, colour, 'girl'|'boy', photo, credit, live]. live=1: may appear in the live match
 // (group members); star-set rows (0) are only for the leaderboard. Photos: credited free-licensed Commons portraits (bias-photos.json, stars.json).
-const PH = photoData as any;
 const cr = (p: any) => (p?.src ? `📷 ${p.author} / Wikimedia Commons, ${p.licence}` : '');
-const members = inGame.flatMap((a) => lineups[a.id].map((m) => { const i = `${a.id}--${biasSlug(m.name)}`, p = PH[i]; return [i, ko ? m.ko : m.name, ko ? a.ko : a.name, BIAS_COLORS[a.id] ?? '#e0407a', a.kind, p?.src ?? '', cr(p), 1]; }));
+const members = inGame.flatMap((a) => withPhoto(a.id, lineups[a.id], PH).map((m) => { const i = `${a.id}--${biasSlug(m.name)}`, p = PH[i]; return [i, ko ? m.ko : m.name, ko ? a.ko : a.name, BIAS_COLORS[a.id] ?? '#e0407a', a.kind, p?.src ?? '', cr(p), 1]; }));
 const starRows = (['female-stars', 'male-stars'] as const).flatMap((k) => ((stars as any)[k] as any[]).map((x) => [`star--${x.id}`, ko ? x.ko : x.name, ko ? x.ko_known : x.en_known, BIAS_COLORS[k] ?? '#e0407a', k === 'female-stars' ? 'girl' : 'boy', x.photo?.src ?? '', cr(x.photo), 0]));
 const total = members.length + starRows.length;
 const T = { wins: tx('👑 {c} wins', '👑 {c}회 우승'), win1: tx('👑 1 win', '👑 1회 우승'), month: tx('This month', '이번 달'), all: tx('All time', '전체 기간'), empty: tx('Be the first to crown #1!', '첫 1등을 정해 주세요!') };
