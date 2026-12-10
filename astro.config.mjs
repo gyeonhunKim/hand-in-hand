@@ -9,7 +9,10 @@ const untranslated = new Set();
 for (const slug of fs.readdirSync('src/content/posts')) for (const l of EXTRA)
   if (!fs.existsSync(`src/content/posts/${slug}/${l}.md`)) untranslated.add(`/${l}/posts/${slug}/`);
 // noindex pages (redirect helpers, personal results) don't belong there either.
-const NOINDEX = ['/admin', '/news/', '/pinit/', '/correct/result/'];
+const NOINDEX = ['/admin', '/news/', '/pinit/', '/correct/result/', '/me/'];
+// Hub pages still in English in some languages (keep in sync with EN_ONLY in src/i18n/ui.ts): canonical to English.
+const EN_ONLY = { 'kpop-korea-now/': ['ja', 'zh', 'es', 'id', 'de', 'hu'], 'from-europe/': ['es', 'id', 'de', 'hu'], 'correct/': ['zh', 'es', 'id', 'de', 'hu'] };
+for (const [p, ls] of Object.entries(EN_ONLY)) for (const l of ls) untranslated.add(`/${l}/${p}`);
 const inSitemap = (page) => {
   const path = new URL(page).pathname.replace(/^\/+/, '/');
   return !NOINDEX.some((x) => path.includes(x)) && !untranslated.has(path);

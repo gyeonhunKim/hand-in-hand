@@ -32,9 +32,9 @@ const T = { wins: tx('{n} wins', '{n}회 우승'), win1: tx('1 win', '1회 우�
   </header>
   <div class="hwc-play">
     <div class="hwc-vs" data-hwc-vs>
-      <a class="hwc-card" data-hwc-card href={game}></a>
+      <a class="hwc-card" data-hwc-card href={game} aria-label={tx('Play the K-pop bias world cup', 'K팝 최애 월드컵 하기')}></a>
       <b class="hwc-x" aria-hidden="true">VS</b>
-      <a class="hwc-card" data-hwc-card href={game}></a>
+      <a class="hwc-card" data-hwc-card href={game} aria-label={tx('Play the K-pop bias world cup', 'K팝 최애 월드컵 하기')}></a>
     </div>
     <div class="hwc-ctas">
       <a class="hwc-go girl" href={`${game}?g=mix-girl&n=16&play=1`}>💗 {tx('Girl groups · 16', '걸그룹 16강')}</a>

@@ -4,7 +4,7 @@ import { SITE_NAME, CONTACT_EMAIL } from '../i18n/ui';
 const lang = 'en';
 const updated = '4 December 2026';
 ---
-<Base lang={lang} title={lang !== 'ko' ? 'Privacy policy' : '개인정보처리방침'} altPath="privacy/">
+<Base lang={lang} title={lang !== 'ko' ? 'Privacy policy' : '개인정보처리방침'} description={lang !== 'ko' ? `How ${SITE_NAME} handles your data: cookie-free page counts, sign-in, comments, ads and affiliate links.` : `${SITE_NAME} 개인정보 처리 방법: 쿠키 없는 방문 집계, 로그인, 댓글, 광고와 제휴 링크.`} altPath="privacy/">
   {lang !== 'ko' ? (
     <article class="doc">
       <h1>Privacy policy</h1>

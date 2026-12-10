@@ -64,7 +64,7 @@ const T = lang === 'ja' ? JA : en ? {
   voteHint: '로그인 완료! 이제 투표할 수 있어요.', back: '← 보던 곳으로 돌아가기', actH: '💬 내 질문 · 첨삭', actQ: '한국인에게 물어본 질문', actC: '한국어 첨삭', actNone: '아직 없어요.', actAsk: '질문하러 가기 →', actCorrect: '첨삭 받으러 가기 →', stNew: '답변 기다리는 중', stAnswered: '답변 완료 ✓', stSkipped: '이번엔 선택되지 않았어요', stPending: '확인 중…', stSent: '완료 ✓', stOpen: '결과 보기', stShow: '답변 보기', actSignin: '로그인하면 내 질문과 첨삭이 여기에 모여요.', nickLabel: '닉네임 (댓글에 보여요). 1번 바꿀 수 있어요:', nickBtn: '바꾸기', setH: '계정 설정', dl: '내려받기', rNick: '닉네임', rNickNote: '댓글과 질문에 표시돼요. 1번 바꿀 수 있어요.', rNickDone: '변경 완료', rNews: '이메일 소식', rData: '내 데이터', rDataNote: '계정에 저장된 모든 데이터를 파일로 받아요.', rSign: '구글 계정으로 로그인됨', danger: '계정 삭제', dangerNote: '계정과 저장한 것, 댓글, 질문, 첨삭이 모두 영구 삭제돼요.', cancel: '취소', nickOk: '바꿨어요 ✓', nickErr: { length: '2~20자로 해 주세요.', chars: '글자, 숫자, 띄어쓰기, . _ - 만 쓸 수 있어요.', taken: '이미 있는 닉네임이에요.', once: '이미 1번 바꿨어요.', fail: '오류가 났어요.' },
 };
 ---
-<Base lang={lang} title={T.title} description={T.desc} altPath="me/">
+<Base lang={lang} title={T.title} description={T.desc} altPath="me/" noindex>
   <div id="me" data-lang={lang} data-t={JSON.stringify(T)} data-words={JSON.stringify(words)} data-index={`/search/${(lang === 'ko' ? 'ko' : 'en')}.json`} data-planner={href(lang, 'trip-planner/')} data-cost={href(lang, 'my-trip/')} data-wordsurl={href(lang, 'learn/')} data-quiz={href(lang, 'quiz/')} data-wordbase={href(lang, 'learn/')} data-groups={JSON.stringify(groups)} data-films={JSON.stringify(filmMap)} data-zones={ZONES.join(',')} data-vote={href(lang, 'kpop-bias-game/')} data-postbase={href(lang, 'posts/')} data-resultbase={href(lang, 'correct/result/')}>
     <h1>{T.h1}</h1>
     <p class="lead" id="me-hi">{T.lead}</p>
