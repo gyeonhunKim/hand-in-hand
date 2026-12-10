@@ -60,6 +60,7 @@ jobs:
           (cd tools && python3 make_social_pack.py)  # weekly Instagram/TikTok pack at /social/
           (cd tools && python3 make_pins.py)         # 2:3 Pinterest images for /pinterest.xml
           python3 tools/fetch_news.py || true   # latest K-news headlines (links only)
+          python3 tools/fetch_group_videos.py || true   # new videos on official YouTube channels (RSS, no key) for 'My groups' news'
           python3 tools/fetch_kpop_charts.py || true   # K-pop charts by country (iTunes K-Pop genre RSS, no key)
           TOURAPI_KEY="${{ secrets.TOURAPI_KEY }}" TOURAPI_EN_KEY="${{ secrets.TOURAPI_EN_KEY }}" python3 tools/fetch_festivals.py || true   # festivals from KTO TourAPI
           SITE_URL="https://$DOMAIN" BASE_PATH=/ npm run build
@@ -95,6 +96,8 @@ jobs:
           SMTP_PASS: ${{ secrets.SMTP_PASS }}
           SMTP_FROM: ${{ secrets.SMTP_FROM }}
           CORRECTION_AUTO: ${{ vars.CORRECTION_AUTO }}
+          # optional: weekly 'My groups' news' email; needs the SMTP_* secrets too. Repository variable DIGEST_ON=true turns it on.
+          DIGEST_ON: ${{ vars.DIGEST_ON }}
           # optional, for /my-trip/: real flight prices (Travelpayouts API token; empty = search links only)
           TRAVELPAYOUTS_TOKEN: ${{ secrets.TRAVELPAYOUTS_TOKEN }}
           # optional, for "My KChingu" sign-in: Google OAuth web client id (public, not a secret; empty = sign-in hidden)
@@ -110,12 +113,13 @@ jobs:
               printf 'AdminToken=%s\n' "$ADMIN_TOKEN"
               [ -n "$SMTP_HOST" ] && printf 'SmtpHost=%s\nSmtpPort=%s\nSmtpUser=%s\nSmtpPass=%s\nSmtpFrom=%s\n' "$SMTP_HOST" "${SMTP_PORT:-587}" "$SMTP_USER" "$SMTP_PASS" "${SMTP_FROM:-$SMTP_USER}"
               [ "$CORRECTION_AUTO" = "true" ] && printf 'CorrectionAuto=true\n'
+              [ "$DIGEST_ON" = "true" ] && printf 'DigestOn=true\n'
               [ -n "$TRAVELPAYOUTS_TOKEN" ] && printf 'TravelpayoutsToken=%s\n' "$TRAVELPAYOUTS_TOKEN"
               [ -n "$GOOGLE_CLIENT_ID" ] && printf 'GoogleClientId=%s\n' "$GOOGLE_CLIENT_ID"
               [ -n "$ADMIN_EMAILS" ] && printf 'AdminEmails=%s\n' "$ADMIN_EMAILS"
               printf 'SiteUrl=https://%s\n' "$DOMAIN"
             } | ssh root@"$SERVER_IP" 'umask 077; cat > /etc/kchingu-api.env'
-            echo "API settings: AI drafts=off, email=$([ -n "$SMTP_HOST" ] && echo on || echo off), auto-send=${CORRECTION_AUTO:-false}, flight prices=$([ -n "$TRAVELPAYOUTS_TOKEN" ] && echo on || echo off), google sign-in=$([ -n "$GOOGLE_CLIENT_ID" ] && echo on || echo off), admin emails=$([ -n "$ADMIN_EMAILS" ] && echo on || echo off)"
+            echo "API settings: AI drafts=off, email=$([ -n "$SMTP_HOST" ] && echo on || echo off), auto-send=${CORRECTION_AUTO:-false}, weekly digest=${DIGEST_ON:-false}, flight prices=$([ -n "$TRAVELPAYOUTS_TOKEN" ] && echo on || echo off), google sign-in=$([ -n "$GOOGLE_CLIENT_ID" ] && echo on || echo off), admin emails=$([ -n "$ADMIN_EMAILS" ] && echo on || echo off)"
           fi
           ssh root@"$SERVER_IP" "bash /opt/kchingu-api/setup-api.sh '$RELEASE'"
 

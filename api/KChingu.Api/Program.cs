@@ -356,6 +356,11 @@ app.MapGet("/api/flights", async (string? from, string? to, string? depart, stri
 // "My KChingu" accounts: Google sign-in, synced saved items / trip cart / Korean progress (see Accounts.cs).
 app.MapAccounts(accounts, builder.Configuration["GoogleClientId"], IsAdmin, adminEmails);
 
+// Weekly "My groups' news" email (off unless DigestOn=true and SMTP is set; see Digest.cs).
+var digest = new Digest(Path.Combine(dataDir, "kchingu.db"), salt, siteUrl, mailer, builder.Configuration, app.Logger);
+digest.Start(app.Lifetime.ApplicationStopping);
+app.MapDigest(digest, accounts, IsAdmin);
+
 app.Run();
 
 record ReactionIn(string Page, string Kind);

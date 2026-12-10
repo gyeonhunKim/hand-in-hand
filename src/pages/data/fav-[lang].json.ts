@@ -6,6 +6,8 @@ import live from '../../data/kpop-korea-live.json';
 import { LANGS, href, type Lang } from '../../i18n/ui';
 import { getPosts, postSlug } from '../../lib/posts';
 import { small } from '../../lib/img';
+import { groupNews, groupLinks } from '../../lib/group-news';
+import { hubArtists } from '../../lib/artists';
 
 export function getStaticPaths() { return LANGS.map((l) => ({ params: { lang: l.code } })); }
 
@@ -17,6 +19,7 @@ export const GET: APIRoute = async ({ params }) => {
   const groups = [...(groupsData as any)['boy-groups'], ...(groupsData as any)['girl-groups']];
   const posts = await getPosts(lang);
   const out: Record<string, any> = {};
+  const hubs = new Set((await hubArtists(lang)).map((a) => a.id));
   for (const g of groups) {
     const id = norm(g.id), nm = norm(g.name);
     const isMine = (who: string) => { const w = norm(who); return w === nm || w === id || (w.length >= 3 && id.startsWith(w)); };
@@ -28,7 +31,11 @@ export const GET: APIRoute = async ({ params }) => {
     }));
     const b = (live as any).birthdays.filter((x: any) => isMine(x.group)).map((x: any) => ({ d: x.d, n: ko ? x.ko : x.name }));
     const ev = (live as any).events.filter((x: any) => re.test(x.who) || isMine(x.who)).map((x: any) => ({ s: x.start, e: x.end ?? x.start, t: ko ? x.ko : x.en, p: x.place }));
-    out[g.id] = { n: ko ? g.ko : g.name, prof: g.post && posts.some((p: any) => postSlug(p.id) === g.post) ? href(lang, `posts/${g.post}/`) : null, b, e: ev, p: ps };
+    // "My groups' news" (headlines + official videos; the reader's detail level is applied in the browser).
+    const kst = (d: string) => new Date(Date.parse(d) + 9 * 3600e3).toISOString().slice(0, 10);
+    const n = groupNews(g.id, lang, 20).map((i) => ({ t: i.t, u: i.u, s: i.s, d: kst(i.d), k: i.k }));
+    out[g.id] = { n: ko ? g.ko : g.name, prof: g.post && posts.some((p: any) => postSlug(p.id) === g.post) ? href(lang, `posts/${g.post}/`) : null, b, e: ev, p: ps,
+      news: n, hub: hubs.has(g.id) ? href(lang, `artist/${g.id}/`) : null, sns: groupLinks(g.id) };
   }
   return new Response(JSON.stringify(out), { headers: { 'Content-Type': 'application/json' } });
 };
