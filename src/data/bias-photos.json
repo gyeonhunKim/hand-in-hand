@@ -1,5 +1,5 @@
 {
- "_note": "Photos on the K-pop bias world cup cards (/kpop-bias-game/, home box). Member item id -> a free-licensed Wikimedia Commons portrait already used and credited in that member's profile post (public/photos/cc-*.webp). Credit is shown on the card and in the page's photo credits. Star sets use stars.json photos. One clear single-person photo per member; check that photo matches the name.",
+ "_note": "Photos on the K-pop bias world cup cards (/kpop-bias-game/, home box). Member item id -> one free-licensed (CC0 / PD / CC BY / CC BY-SA) Wikimedia Commons portrait, public/photos/cc-*.webp (profile-post photos, or cc-bias-* fetched by tools/fetch_bias_photos.py from src/data/bias-photos-todo.json). Credit is shown on the card and in the page's photo credits. Star sets use stars.json photos. One clear single-person photo per member; check by eye that the photo matches the name.",
  "bts--jin": {
   "src": "/photos/cc-bts-jin-2025-mc.webp",
   "author": "Marie Claire Korea",
@@ -660,7 +660,7 @@
  },
  "ateez--yeosang": {
   "src": "/photos/cc-bias-ateez-yeosang.webp",
-  "author": "Crop/edit: User:SR5 Original: 디스패치 / Dispatch",
+  "author": "Dispatch (crop: SR5)",
   "file": "https://commons.wikimedia.org/wiki/File:Kang_Yeo-sang.png",
   "licence": "CC BY 3.0",
   "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
