@@ -38,7 +38,7 @@ sources:
 | Member | Korean | Born | Note |
 |---|---|---|---|
 | **Sung Han-bin** | 성한빈 | 13 June 2001 | Leader (chosen by the members in May 2023) |
-| **Kim Ji-woong** | 김지웅 | 14 December 1998 | The eldest. Birthday next week! 🎂 |
+| **[Kim Ji-woong](/posts/who-is-zerobaseone-kim-jiwoong/)** | 김지웅 | 14 December 1998 | The eldest. Birthday next week! 🎂 |
 | **Seok Matthew** | 석매튜 | 28 May 2002 | Korean-Canadian |
 | **Kim Tae-rae** | 김태래 | 14 July 2002 | Vocalist; went to Mungyeong on *Hidden Trip 2* |
 | **Park Gun-wook** | 박건욱 | 10 January 2005 | Maknae (youngest) |

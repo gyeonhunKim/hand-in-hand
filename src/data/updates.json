@@ -2,6 +2,12 @@
  "_note": "Reader-facing site updates (newest first). Shown in the footer (latest one) and on /updates/. en + ko required; other languages optional (fall back to en). link = path without language prefix.",
  "items": [
   {"date": "2026-12-10", "link": "artist/", "en": "New: follow your groups. Tap 🤍 Follow on a group page and home shows their latest news in two lines (headlines from news sites + new official YouTube videos, linked to the original), plus official Weverse/X/Instagram buttons. Optional weekly email on My KChingu", "ko": "새 기능: 최애 그룹 팔로우. 그룹 페이지에서 🤍 팔로우를 누르면 홈에 최신 소식이 2줄로 떠요(뉴스 헤드라인과 공식 유튜브 새 영상, 원문 링크). 공식 위버스·X·인스타 바로가기도 있어요. 원하면 내 KChingu에서 매주 이메일로도 받아요"},
+    {
+      "date": "2026-12-10",
+      "en": "New profile: ZEROBASEONE's Kim Ji-woong, ahead of his 14 December birthday: actor first, ZB1's eldest, and his film debut 'Siren'.",
+      "ko": "새 프로필: 제로베이스원 김지웅. 12월 14일 생일을 앞두고, 배우 출신 맏형과 첫 영화 '사이렌'까지.",
+      "link": "posts/who-is-zerobaseone-kim-jiwoong/"
+    },
   {"date": "2026-12-10", "link": "posts/cortis-redred-members-guide/", "en": "New: CORTIS “REDRED” explained: the song, the members who write and choreograph it (Martin, James and co.), birthdays and their MAMA and MMA 2026 grand prizes. CORTIS are now in the bias world cup too", "ko": "새 글: 코르티스 '레드레드' 총정리. 노래, 작곡·안무를 직접 하는 멤버들(마틴, 제임스 외), 생일, MAMA·MMA 2026 대상까지. 최애 월드컵에도 코르티스 추가"},
   {"date": "2026-12-09", "link": "kpop-bias-game/", "en": "The bias world cup now opens the home page: tap the idol you like more to start at once, and see the fans' top 3 women and men", "ko": "홈 화면 맨 위에 최애 월드컵: 더 좋은 쪽을 누르면 바로 시작, 팬들이 고른 여자·남자 1·2·3위도 한눈에"},
   {"date": "2026-12-09", "link": "kpop-bias-game/", "en": "K-pop bias world cup upgrade: worldwide ranking (week, month, all time) with each member's win share and 1:1 win rate, a save-and-share result image, your full bracket, round-of-64 and resume where you left off", "ko": "최애 월드컵 업그레이드: 멤버별 우승 비율·1:1 승률 랭킹(주간·월간·전체), 결과 이미지 저장·공유, 내 대진표, 64강, 이어하기"},
