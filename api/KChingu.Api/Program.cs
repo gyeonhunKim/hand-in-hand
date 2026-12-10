@@ -338,7 +338,7 @@ app.MapPost("/api/admin/questions/{id:long}/delete", (long id, HttpRequest req) 
 });
 
 // ---- Real flight prices for /my-trip/ ----
-var flights = new FlightPrices(builder.Configuration["TravelpayoutsToken"], builder.Configuration["TravelpayoutsMarker"] ?? "609741", app.Logger);
+var flights = new FlightPrices(builder.Configuration["TravelpayoutsToken"], builder.Configuration["TravelpayoutsMarker"] ?? "815061", app.Logger);
 var flightCalls = new ConcurrentDictionary<string, (int Count, DateTime Since)>();
 app.MapGet("/api/flights", async (string? from, string? to, string? depart, string? ret, string? cur, HttpContext http) =>
 {
