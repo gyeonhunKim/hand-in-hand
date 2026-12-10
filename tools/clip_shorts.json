@@ -1,0 +1,100 @@
+{
+ "seonbi-ep1": {
+  "tag": "JOSEON MAN IN SEOUL · EP 1",
+  "bgm": "pop",
+  "seed": 7,
+  "bgm_vol": 0.2,
+  "clip_vol": 0.6,
+  "clips": [
+   {
+    "vid": "promo-video/public/clips/grok-seonbi-door.mp4",
+    "from": 0,
+    "to": 6,
+    "caps": [
+     {
+      "t": 0,
+      "to": 2.4,
+      "text": "A *Joseon scholar* wakes up in 2026 Seoul",
+      "y": 1420
+     },
+     {
+      "t": 2.4,
+      "text": "The door opened *BY ITSELF?!*",
+      "y": 1420
+     }
+    ],
+    "sfx": [
+     [
+      0,
+      "boom"
+     ],
+     [
+      2.4,
+      "boing"
+     ]
+    ]
+   },
+   {
+    "vid": "promo-video/public/clips/grok-seonbi-subway.mp4",
+    "from": 0,
+    "to": 6,
+    "caps": [
+     {
+      "t": 0,
+      "to": 2.6,
+      "text": "Subway doors open...",
+      "y": 1420
+     },
+     {
+      "t": 2.6,
+      "text": "He *thanks* them. Every. Time.",
+      "y": 1420
+     }
+    ],
+    "sfx": [
+     [
+      0,
+      "whoosh"
+     ],
+     [
+      2.6,
+      "ding"
+     ]
+    ]
+   },
+   {
+    "vid": "promo-video/public/clips/grok-seonbi-chicken.mp4",
+    "from": 0,
+    "to": 6,
+    "caps": [
+     {
+      "t": 0,
+      "to": 2.6,
+      "text": "First time: *fried chicken*",
+      "y": 1420
+     },
+     {
+      "t": 2.6,
+      "text": "He is *never* going back to 1700s",
+      "y": 1420
+     }
+    ],
+    "sfx": [
+     [
+      0,
+      "whoosh"
+     ],
+     [
+      2.4,
+      "sparkle"
+     ]
+    ]
+   }
+  ],
+  "end": {
+   "sec": 2.5,
+   "text": "Where should he go *next?*",
+   "sub": "jjimjilbang · coin karaoke · PC bang"
+  }
+ }
+}
