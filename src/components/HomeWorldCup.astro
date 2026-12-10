@@ -22,7 +22,7 @@ const cr = (p: any) => (p?.src ? `📷 ${p.author} / Wikimedia Commons, ${p.lice
 const members = inGame.flatMap((a) => lineups[a.id].map((m) => { const i = `${a.id}--${biasSlug(m.name)}`, p = PH[i]; return [i, ko ? m.ko : m.name, ko ? a.ko : a.name, BIAS_COLORS[a.id] ?? '#e0407a', a.kind, p?.src ?? '', cr(p), 1]; }));
 const starRows = (['female-stars', 'male-stars'] as const).flatMap((k) => ((stars as any)[k] as any[]).map((x) => [`star--${x.id}`, ko ? x.ko : x.name, ko ? x.ko_known : x.en_known, BIAS_COLORS[k] ?? '#e0407a', k === 'female-stars' ? 'girl' : 'boy', x.photo?.src ?? '', cr(x.photo), 0]));
 const total = members.length + starRows.length;
-const T = { wins: tx('{n} wins', '{n}회 우승'), win1: tx('1 win', '1회 우승'), month: tx('This month', '이번 달'), all: tx('All time', '전체 기간'), empty: tx('Be the first to crown #1!', '첫 1등을 정해 주세요!') };
+const T = { wins: tx('👑 {n}%', '👑 {n}%'), month: tx('This month', '이번 달'), all: tx('All time', '전체 기간'), empty: tx('Be the first to crown #1!', '첫 1등을 정해 주세요!') };
 ---
 <section class="hwc" aria-labelledby="hwc-h">
   <header class="hwc-head">
@@ -77,7 +77,7 @@ const T = { wins: tx('{n} wins', '{n}회 우승'), win1: tx('1 win', '1회 우�
   // Leaderboard: top 3 women and men by wins (ties: 1:1 wins). This month; all-time when either side has fewer than 3 winners.
   const byId = new Map((D.m ?? []).map((m) => [m[0], m]));
   const lists = { girl: document.querySelector('[data-hwc-top="girl"]'), boy: document.querySelector('[data-hwc-top="boy"]') };
-  type S = { wins?: Record<string, number>; matches?: Record<string, [number, number]> } | null;
+  type S = { games?: number; wins?: Record<string, number>; matches?: Record<string, [number, number]> } | null;
   const top = (s: S, kind: string) => Object.entries(s?.wins ?? {}).filter(([i, n]) => n > 0 && byId.get(i)?.[4] === kind)
     .sort((x, y) => y[1] - x[1] || (s?.matches?.[y[0]]?.[0] ?? 0) - (s?.matches?.[x[0]]?.[0] ?? 0)).slice(0, 3);
   const draw = (s: S, period: string) => {
@@ -91,7 +91,7 @@ const T = { wins: tx('{n} wins', '{n}회 우승'), win1: tx('1 win', '1회 우�
         if (m) {
           li.style.setProperty('--c', m[3]);
           const av = el('span', 'av'); if (m[5]) { const img = el('img'); img.src = m[5]; img.alt = ''; img.loading = 'lazy'; img.title = m[6]; av.append(img); } else av.textContent = [...m[1]][0];
-          const tx = el('span', 'tx'); tx.append(el('b', '', m[1]), el('small', '', m[2]), el('small', 'w', hit[1] === 1 ? D.T.win1 : D.T.wins.replace('{n}', String(hit[1]))));
+          const tx = el('span', 'tx'); tx.append(el('b', '', m[1]), el('small', '', m[2]), ...(s?.games ? [el('small', 'w', D.T.wins.replace('{n}', String(Math.round((100 * hit[1]) / s.games))))] : [])); // share only, no raw counts (owner 12-10)
           li.append(medal, av, tx);
         } else { li.className = 'empty'; li.append(medal, el('span', 'av', '?'), el('span', 'tx', p === 0 ? D.T.empty : '—')); }
         ol.append(li);

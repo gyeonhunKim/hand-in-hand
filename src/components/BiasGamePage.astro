@@ -76,7 +76,7 @@ const T = {
   imgMy: tx('MY BIAS', '나의 최애'),
   runner: tx('Runner-up', '준우승'), semi: tx('Semi-finals', '4강'),
   noData: tx('No results for this period yet. Finish a world cup to put your bias on the board!', '아직 이 기간 결과가 없어요. 월드컵을 끝까지 해서 첫 순위를 만들어 주세요!'),
-  basis: tx('Based on {g} finished world cups.', '완료된 월드컵 {g}판 기준.'),
+  basis: tx('Based on world cups finished by fans worldwide.', '전 세계 팬들이 끝낸 월드컵 기준.'),
   few: tx('Still only a few results, so the order changes fast.', '아직 결과가 적어서 순위가 빨리 바뀌어요.'),
   sets: { 'mix-girl': tx('Girl groups', '걸그룹'), 'mix-boy': tx('Boy groups', '보이그룹'), 'mix-all': tx('Everyone', '전체') } as Record<string, string>,
 };
@@ -581,7 +581,7 @@ const data = { groups: groups.map((g) => ({ ...g, h: g.hub ? href(lang, `artist/
     });
     table.hidden = rows.length === 0;
     more.hidden = rows.length <= shownRows;
-    note.textContent = rows.length === 0 ? T.noData : `${T.basis.replace('{g}', String(s.games))}${s.games < 30 ? ' ' + T.few : ''}`;
+    note.textContent = rows.length === 0 ? T.noData : `${T.basis}${s.games < 30 ? ' ' + T.few : ''}`; // no raw game count (owner 12-10)
   }
   $$<HTMLButtonElement>('[data-period]').forEach((b) => b.addEventListener('click', () => {
     period = b.dataset.period!; shownRows = 20;
