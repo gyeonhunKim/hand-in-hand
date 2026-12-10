@@ -1,11 +1,23 @@
 {
- "_note": "Travelpayouts tracked links (no Drive script: Chrome's Abusive Experience check failed it on 12-09). After `astro build`, tools/affiliate-links.mjs rewrites every href to these shops in dist/ into https://tp.media/r?marker&trs&p&u&campaign_id. Fill trs (project id) and each program's p + campaign_id from one link made in the Travelpayouts dashboard (Tools > Links). A program without p/campaign_id stays a plain link. The marker is public (it is in every tracked link); never put the API token here.",
- "marker": "609741",
- "trs": "",
+ "_note": "Travelpayouts tracked links (no Drive script: Chrome's Abusive Experience check failed it on 12-09). After `astro build`, tools/affiliate-links.mjs rewrites every href to these shops in dist/ into https://tp.media/r?marker&trs&p&u&campaign_id. marker 815061 / trs 609741 (Kchingu project) and Klook/Airalo p + campaign_id checked 12-10 (tp.media redirects to the shop with our sub-id). KKday/Trip.com: add p + campaign_id when known (Trip.com needs more traffic). A program without p/campaign_id stays a plain link. The marker is public (it is in every tracked link); never put the API token here.",
+ "marker": "815061",
+ "trs": "609741",
  "programs": {
-  "klook.com": { "p": "", "campaign_id": "" },
-  "airalo.com": { "p": "", "campaign_id": "" },
-  "trip.com": { "p": "", "campaign_id": "" },
-  "kkday.com": { "p": "", "campaign_id": "" }
+  "klook.com": {
+   "p": "4110",
+   "campaign_id": "137"
+  },
+  "airalo.com": {
+   "p": "8310",
+   "campaign_id": "541"
+  },
+  "trip.com": {
+   "p": "",
+   "campaign_id": ""
+  },
+  "kkday.com": {
+   "p": "",
+   "campaign_id": ""
+  }
  }
 }
