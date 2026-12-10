@@ -39,6 +39,7 @@ sources:
 |---|---|---|
 | 2023 | **"Seven"** (feat. Latto) | Debuted at **No. 1 on the US Billboard Hot 100** |
 | 2023 | **GOLDEN** (album) | His first solo album, with "Standing Next to You" |
+| 2026 | **"Love is Blind"** (Code Kunst feat. Jung Kook) | Double title track of Code Kunst's album *Prankstar*; revealed on I Live Alone: [the story](/posts/i-live-alone-code-kunst-jungkook-love-is-blind/) |
 
 In **Spotify Wrapped 2026** he was the **10th** most-streamed K-pop artist worldwide as a soloist: [full top 20](/posts/spotify-wrapped-2026-kpop-artists/).
 
