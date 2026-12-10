@@ -242,7 +242,32 @@ def main():
         if fx.ndim > 1: fx = fx.mean(1)
         if fsr != SR: fx = np.interp(np.arange(0, len(fx), fsr / SR), np.arange(len(fx)), fx).astype(np.float32)
         for s in starts[1:]:
-            i = max(0, int((s - 0.05) * SR)); mix[i:i + len(fx)] += fx[:len(mix) - i] * 0.25
+            i = max(0, int((s - 0.05) * SR)); mix[i:i + len(fx)] += fx[:len(mix) - i] * 0.18
+    # sound effects (synth ones from tools/make_sfx.py): boom on the hook, pop when a card pops in,
+    # ding on the closing question; beat key "sfx": "name" | [name, offset_s, vol] | list of those
+    def load_fx(name):
+        q = PV / 'sfx' / f'{name}.wav'
+        if not q.exists(): return None
+        a, r = sf.read(q, dtype='float32')
+        if a.ndim > 1: a = a.mean(1)
+        if r != SR: a = np.interp(np.arange(0, len(a), r / SR), np.arange(len(a)), a).astype(np.float32)
+        return a
+    def put(name, at, vol):
+        a = load_fx(name)
+        if a is None: return
+        i = max(0, int(at * SR)); a = a[:len(mix) - i]; mix[i:i + len(a)] += a * vol
+    if not spec.get('no_auto_sfx'):
+        for bi, (b, s) in enumerate(zip(beats, starts)):
+            if b.get('hook') and bi == 0: put('syn-boom', 0.0, 0.35)
+            if b.get('big', {}).get('card') or b.get('big', {}).get('emoji'): put('syn-pop', s + 0.02, 0.4)
+            if bi == len(beats) - 1: put('syn-ding', s + 0.05, 0.3)
+    for b, s in zip(beats, starts):
+        fx = b.get('sfx')
+        if not fx: continue
+        if isinstance(fx, str) or (isinstance(fx, list) and fx and isinstance(fx[0], str) and len(fx) == 3 and not isinstance(fx[1], str)): fx = [fx]
+        for e in fx:
+            if isinstance(e, str): e = [e, 0, 0.4]
+            put(e[0], s + e[1], e[2])
     mix = mix / max(1.0, np.abs(mix).max() / 0.95)
     tmp = ROOT / 'social/videos'; tmp.mkdir(parents=True, exist_ok=True)
     wav = tmp / f'{sid}.wav'; sf.write(wav, mix[:int(total * SR)], SR)

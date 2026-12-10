@@ -505,7 +505,14 @@
      ]
     },
     "cap": "*ㅋㅋㅋ* = laughing. Not mad!",
-    "vo": "Relax. {크크크} is just laughing. Like lol."
+    "vo": "Relax. {크크크} is just laughing. Like lol.",
+    "sfx": [
+     [
+      "syn-boing",
+      0.9,
+      0.3
+     ]
+    ]
    },
    {
     "vid": "promo-video/public/clips/grok-host-shock-phone-night.mp4",
@@ -586,7 +593,14 @@
      ]
     },
     "cap": "*Maewoyo!* = It's spicy!",
-    "vo": "{매워요!} It's spicy!"
+    "vo": "{매워요!} It's spicy!",
+    "sfx": [
+     [
+      "syn-scratch",
+      0.0,
+      0.25
+     ]
+    ]
    },
    {
     "vid": "promo-video/public/clips/grok-host-spicy-tteokbokki.mp4",
@@ -840,7 +854,14 @@
     "cap": "I sat in the *wrong seat* on the Seoul subway",
     "vo": "I sat in the wrong seat on the Seoul subway.",
     "cap_y": 1450,
-    "min": 2.6
+    "min": 2.6,
+    "sfx": [
+     [
+      "syn-scratch",
+      1.4,
+      0.2
+     ]
+    ]
    },
    {
     "vid": "promo-video/public/clips/grok-host-subway-embarrassed.mp4",
@@ -907,7 +928,14 @@
     "cap": "First K-pop concert in Seoul? *Don't forget this*",
     "vo": "First K-pop concert in Seoul? Don't forget this.",
     "cap_y": 1450,
-    "min": 2.6
+    "min": 2.6,
+    "sfx": [
+     [
+      "syn-sparkle",
+      1.2,
+      0.25
+     ]
+    ]
    },
    {
     "vid": "promo-video/public/clips/grok-host-concert-queue.mp4",
@@ -1002,7 +1030,14 @@
      ]
     },
     "cap": "Buy a drink, get a *cup sleeve*",
-    "vo": "Buy a drink, and you get a special cup sleeve. {컵홀더}."
+    "vo": "Buy a drink, and you get a special cup sleeve. {컵홀더}.",
+    "sfx": [
+     [
+      "syn-sparkle",
+      0.3,
+      0.3
+     ]
+    ]
    },
    {
     "vid": "promo-video/public/clips/grok-host-birthday-cafe.mp4",
@@ -1083,7 +1118,14 @@
      ]
     },
     "cap": "Fine up to *₩100,000*. Keep it quiet!",
-    "vo": "Break it and you can be fined. So keep it quiet. {조용히}."
+    "vo": "Break it and you can be fined. So keep it quiet. {조용히}.",
+    "sfx": [
+     [
+      "syn-scratch",
+      0.0,
+      0.25
+     ]
+    ]
    },
    {
     "vid": "promo-video/public/clips/grok-host-bukchon-quiet.mp4",
@@ -1108,7 +1150,14 @@
     "cap": "Just landed in Seoul and *Google Maps* is useless?",
     "vo": "Just landed in Seoul and Google Maps is useless?",
     "cap_y": 1450,
-    "min": 2.6
+    "min": 2.6,
+    "sfx": [
+     [
+      "syn-boing",
+      1.6,
+      0.3
+     ]
+    ]
    },
    {
     "vid": "promo-video/public/clips/grok-host-airport-confused.mp4",
@@ -1284,7 +1333,14 @@
      ]
     },
     "cap": "And the *sheep-head towel*!",
-    "vo": "And don't forget the sheep head towel. {양머리}."
+    "vo": "And don't forget the sheep head towel. {양머리}.",
+    "sfx": [
+     [
+      "syn-boing",
+      0.4,
+      0.3
+     ]
+    ]
    },
    {
     "vid": "promo-video/public/clips/grok-host-jjimjilbang.mp4",
