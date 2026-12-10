@@ -177,6 +177,28 @@ sealed class Mailer(IConfiguration cfg, ILogger log)
     string? Host => cfg["SmtpHost"];
     public bool Enabled => !string.IsNullOrWhiteSpace(Host) && !string.IsNullOrWhiteSpace(cfg["SmtpUser"]);
 
+    /// Any HTML email (used by the weekly "My groups' news" digest). Extra headers, e.g. List-Unsubscribe.
+    public async Task<bool> SendHtml(string to, string subject, string html, IDictionary<string, string>? headers = null)
+    {
+        if (!Enabled) return false;
+        try
+        {
+            using var msg = new MailMessage(cfg["SmtpFrom"] ?? cfg["SmtpUser"]!, to, subject, html) { IsBodyHtml = true };
+            if (headers is not null) foreach (var (k, v) in headers) msg.Headers.Add(k, v);
+            using var smtp = new SmtpClient(Host, int.TryParse(cfg["SmtpPort"], out var port) ? port : 587)
+            {
+                EnableSsl = true, Credentials = new NetworkCredential(cfg["SmtpUser"], cfg["SmtpPass"]),
+            };
+            await smtp.SendMailAsync(msg);
+            return true;
+        }
+        catch (Exception e)
+        {
+            log.LogError(e, "Sending email failed");
+            return false;
+        }
+    }
+
     public async Task<bool> SendCorrection(string to, string name, string lang, string link, CorrectionResult r)
     {
         if (!Enabled) return false;

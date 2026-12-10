@@ -7,6 +7,7 @@ import { href, locale, type Lang } from '../i18n/ui';
 import { mk } from '../i18n/tr';
 import { artistData, type Artist } from '../lib/artists';
 import { postSlug } from '../lib/posts';
+import { groupNews, groupLinks } from '../lib/group-news';
 interface Props { lang: Lang; artist: Artist }
 const { lang, artist: a } = Astro.props; const tx = mk(lang); const ko = lang === 'ko';
 const d = await artistData(a, lang);
@@ -26,6 +27,12 @@ const upcoming = [
 // Only real shows (concerts, fan meetings) are Events; releases and pop-ups are not.
 const liveEv = upcoming.filter((u: any) => u.live);
 const memberPosts = d.members;
+// "My groups' news": headlines (link to the original article) + new videos on official YouTube channels, last 14 days.
+const news = groupNews(a.id, lang, 8);
+const sns = groupLinks(a.id);
+const snsList = ([['weverse', 'Weverse'], ['x', 'X'], ['instagram', 'Instagram'], ['youtube', 'YouTube']] as const).filter(([k]) => (sns as any)[k]);
+const fmtDay = (iso: string) => new Date(iso).toLocaleDateString(loc, { day: 'numeric', month: 'short', timeZone: 'Asia/Seoul' });
+const followOn = tx(`💜 Following ${a.name}`, `💜 ${a.ko} 팔로우 중`), followOff = tx(`🤍 Follow ${a.name}`, `🤍 ${a.ko} 팔로우`);
 const memberSlugs = new Set(memberPosts.map((p: any) => postSlug(p.id)));
 const jsonLd = {
   '@context': 'https://schema.org', '@type': 'MusicGroup', name: a.name, alternateName: a.ko,
@@ -52,12 +59,25 @@ const jsonLd = {
         {upcoming.length > 0 && <li>🎤 {tx('Upcoming dates', '다가오는 일정')}: <b>{upcoming.length}</b></li>}
       </ul>
       <p class="acts">
+        <button type="button" class="btn follow" data-favg={a.id} data-on={followOn} data-off={followOff} aria-pressed="false">{followOff}</button>
         {d.guideSlug && <a class="btn" href={href(lang, `posts/${d.guideSlug}/`)}>{tx(`Who are ${a.name}? Start here →`, `${a.ko} 입문 가이드 →`)}</a>}
         {d.fullLineup && d.birthdays.length >= 4
           ? <a class="btn ghost" href={href(lang, `kpop-bias-game/?g=${a.id}`)}>👑 {tx(`${a.name} bias world cup`, `${a.ko} 최애 월드컵`)}</a>
           : <a class="btn ghost" href={href(lang, `kpop-bias-game/?g=${a.kind === 'boy' ? 'mix-boy' : 'mix-girl'}`)}>👑 {tx('K-pop bias world cup', 'K팝 최애 월드컵')}</a>}
       </p>
     </div>
+  </section>
+
+  <section class="blk" id="news">
+    <h2>📰 {tx(`${a.name} news`, `${a.ko} 최신 소식`)}</h2>
+    {news.length ? (
+      <ul class="nw">{news.map((i) => (
+        <li><a href={i.u} target="_blank" rel="noopener nofollow">{i.t}</a>
+        <small>{i.k === 'v' && <span class="vtag">▶ {tx('Video', '영상')}</span>}{i.s} · {fmtDay(i.d)}</small></li>
+      ))}</ul>
+    ) : <p class="note">{tx('No headlines in the last two weeks.', '최근 2주 동안 소식이 없어요.')}</p>}
+    {snsList.length > 0 && <p class="sns"><span>{tx('Official accounts', '공식 계정')}</span>{snsList.map(([k, n]) => <a href={(sns as any)[k]} target="_blank" rel="noopener nofollow">{n}</a>)}</p>}
+    <p class="note">{tx('Headlines from news sites and official YouTube channels, collected automatically; they open the original. Follow to see them on the home page and, if you like, get them by email every Monday.', '뉴스 사이트와 공식 유튜브 채널에서 자동으로 모은 제목이고, 누르면 원문으로 가요. 팔로우하면 홈에서 바로 보이고, 원하면 매주 월요일 이메일로도 받아요.')} <a href={href(lang, 'me/#me-account')}>{tx('Email settings →', '이메일 설정 →')}</a></p>
   </section>
 
   {d.birthdays.length > 0 && (
@@ -132,6 +152,26 @@ const jsonLd = {
   .up { list-style:none; padding:0; margin:0; } .up li { display:grid; grid-template-columns:150px 1fr auto; gap:10px; padding:10px 0; border-bottom:1px solid var(--line); align-items:baseline; }
   .up .d { font-weight:700; font-size:.9rem; } .up .w small { display:block; color:var(--muted); } .up .l { font-size:.85rem; white-space:nowrap; }
   .note { color:var(--muted); font-size:.85rem; }
+  .btn.follow { border:1px solid var(--accent); cursor:pointer; font:inherit; font-weight:700; }
+  .btn.follow[aria-pressed="false"] { background:#fff; color:var(--accent); }
+  .nw { list-style:none; padding:0; margin:0; display:grid; grid-template-columns:repeat(auto-fill, minmax(300px, 1fr)); column-gap:22px; }
+  .nw li { padding:9px 0; border-bottom:1px solid var(--line); }
+  .nw a { color:var(--text); text-decoration:none; font-weight:600; line-height:1.35; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+  .nw a:hover { color:var(--accent); }
+  .nw small { display:block; color:var(--muted); font-size:.78rem; margin-top:2px; }
+  .vtag { display:inline-block; font-weight:800; font-size:.7rem; border-radius:5px; padding:0 5px; margin-right:5px; background:#fde8e8; color:#c4302b; }
+  .sns { display:flex; flex-wrap:wrap; gap:6px; align-items:center; margin:12px 0 4px; font-size:.85rem; }
+  .sns span { color:var(--muted); font-weight:700; margin-right:4px; }
+  .sns a { border:1px solid var(--line); background:#fff; border-radius:999px; padding:4px 12px; text-decoration:none; font-weight:700; color:var(--text); }
   .trip ul { padding-left:18px; } .trip li { margin:6px 0; }
   @media (max-width:640px) { .ahero { grid-template-columns:1fr; } .ahero h1 { font-size:1.6rem; } .up li { grid-template-columns:1fr; gap:2px; } }
 </style>
+<script>
+  import { load, toggleFav } from '../lib/me-client';
+  document.querySelectorAll<HTMLButtonElement>('[data-favg]').forEach((b) => {
+    const id = b.dataset.favg!;
+    const paint = () => { const on = (load().fav || []).includes(id); b.setAttribute('aria-pressed', String(on)); b.textContent = on ? b.dataset.on! : b.dataset.off!; };
+    paint(); window.addEventListener('kchingu-me', paint);
+    b.addEventListener('click', () => { toggleFav(id); paint(); });
+  });
+</script>

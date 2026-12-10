@@ -1,0 +1,22 @@
+{
+  "_note": "Official sources per group for 'My groups' news'. youtube = official channel ids; tools/fetch_group_videos.py only uses a channel when its RSS feed title contains `name` (so a wrong id is skipped, never shown). labels = agency channels shared by many groups: a video counts for a group only if its title names the group. links = the group's official SNS pages (link buttons only, we never copy posts). Add a link only after checking it is the official account.",
+  "labels": [
+    { "id": "UC3IZKseVpdzPSBaWxBxundA", "name": "HYBE LABELS" },
+    { "id": "UCEf_Bc-KVd7onSeifS3py9g", "name": "SMTOWN" },
+    { "id": "UCaO6TYtlC8U5ttz62hTrZgg", "name": "JYP" }
+  ],
+  "groups": {
+    "bts": { "youtube": [{ "id": "UCLkAepWjdylmXSltofFvsYQ", "name": "BANGTANTV" }], "links": { "x": "https://x.com/BTS_twt", "instagram": "https://www.instagram.com/bts.bighitofficial/", "weverse": "https://weverse.io/bts" } },
+    "blackpink": { "youtube": [{ "id": "UCOmHUn--16B90oW2L6FRR3A", "name": "BLACKPINK" }], "links": { "x": "https://x.com/ygofficialblink", "instagram": "https://www.instagram.com/blackpinkofficial/" } },
+    "twice": { "youtube": [{ "id": "UCzgxx_DM2Dcb9Y1spb9mUJA", "name": "TWICE" }], "links": { "x": "https://x.com/JYPETWICE", "instagram": "https://www.instagram.com/twicetagram/" } },
+    "stray-kids": { "youtube": [{ "id": "UC9rMiEjNaCSsebs31MRDCRA", "name": "Stray Kids" }], "links": { "x": "https://x.com/Stray_Kids", "instagram": "https://www.instagram.com/realstraykids/" } },
+    "seventeen": { "youtube": [{ "id": "UCfkXDY7vwkcJ8ddFGz8KusA", "name": "SEVENTEEN" }], "links": { "x": "https://x.com/pledis_17", "instagram": "https://www.instagram.com/saythename_17/", "weverse": "https://weverse.io/seventeen" } },
+    "enhypen": { "youtube": [{ "id": "UCArLZtok93cO5R9RI4_Y5Jw", "name": "ENHYPEN" }], "links": { "x": "https://x.com/ENHYPEN", "instagram": "https://www.instagram.com/enhypen/", "weverse": "https://weverse.io/enhypen" } },
+    "txt": { "youtube": [{ "id": "UCtiObj3CsEAdNU6ZPWDsddQ", "name": "TOMORROW X TOGETHER" }], "links": { "x": "https://x.com/TXT_members", "instagram": "https://www.instagram.com/txt_bighit/", "weverse": "https://weverse.io/txt" } },
+    "aespa": { "youtube": [{ "id": "UC9GtSLeksfK4yuJ_g1lgQbg", "name": "aespa" }], "links": { "x": "https://x.com/aespa_official", "instagram": "https://www.instagram.com/aespa_official/" } },
+    "le-sserafim": { "youtube": [{ "id": "UCs-QBT4qkj_YiQw1ZntDO3g", "name": "LE SSERAFIM" }], "links": { "x": "https://x.com/le_sserafim", "instagram": "https://www.instagram.com/le_sserafim/", "weverse": "https://weverse.io/lesserafim" } },
+    "ive": { "youtube": [{ "id": "UC-Fnix71vRP64WXeo0ikd0Q", "name": "IVE" }] },
+    "newjeans": { "youtube": [{ "id": "UCMki_UkHb4qSc0qyEcOHHJw", "name": "NewJeans" }] },
+    "itzy": { "youtube": [{ "id": "UCDhM2k2Cua-JdobAh5moMFg", "name": "ITZY" }], "links": { "x": "https://x.com/ITZYofficial", "instagram": "https://www.instagram.com/itzy.all.in.us/" } }
+  }
+}
