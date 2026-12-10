@@ -17,6 +17,10 @@ sources:
   - { title: "kpopping: Prankstar 트랙리스트", url: "https://kpopping.com/musicalbum/2026-prankstar" }
   - { title: "Topstarnews: ‘Love is Blind’ 멜론 TOP100 20위 진입 (영어)", url: "https://global.topstarnews.net/en/articleView.html?idxno=16292819" }
   - { title: "kidolnews: ‘Love is Blind’ 차트 성적 (2026-12-04, 영어)", url: "https://kidolnews.com/2026/12/04/code-kunst-jungkook-love-is-blind-prankstar-charts-en/" }
+  - { title: "코리아헤럴드: 정국·코드쿤스트 스포티파이 기록 (영어)", url: "https://www.koreaherald.com/article/10961194" }
+  - { title: "위키백과: Code Kunst (영어)", url: "https://en.wikipedia.org/wiki/Code_Kunst" }
+  - { title: "위키백과: Jungkook 컬래버 (영어)", url: "https://en.wikipedia.org/wiki/Jungkook" }
+  - { title: "Apple TV: I Live Alone 자막 언어", url: "https://tv.apple.com/se/show/i-live-alone/umc.cmc.pvx5277s27990ldeekqheze0?l=en" }
 ---
 
 이번 주 ‘나 혼자 산다’와 ‘정국’이 같이 검색어에 오른 이유, 먼저 정리할게요. **정국이 직접 출연한 건 아니에요.** 나온 건 **목소리**예요. 프로듀서 **코드쿤스트**가 3년 만의 정규 앨범을 마무리하는 하루가 방송됐고, 그 안의 한 곡을 부른 사람이 BTS 정국이었다는 게 공개됐어요.
@@ -45,9 +49,50 @@ sources:
 - **‘Prankstar’ (Feat. DPR IAN)**
 - **‘Love is Blind’ (Feat. Jung Kook of BTS)**
 
-크러쉬, 김민하, 우즈, 데이식스 영케이, 콜드, 방예담, 드비타, 조이스 라이스 등도 참여했어요. 앨범 콘셉트는 방송에서 웃음을 주는 ‘예능인 코쿤’과 그 뒤의 개인적인 이야기. ‘나 혼자 산다’가 보여 주는 바로 그 모습이죠.
+전체 트랙리스트(14곡):
 
-‘Love is Blind’는 발매 당시 **별도 뮤직비디오가 없어서**, 이번 방송이 곡 작업 과정을 처음 본 기회였던 팬도 많았어요.
+| # | 곡 | 피처링 |
+|---|---|---|
+| 1 | Pls | |
+| 2 | **Prankstar** (타이틀) | DPR IAN |
+| 3 | **Love is Blind** (타이틀) | 방탄소년단 정국 |
+| 4 | Kaylee | 방예담 |
+| 5 | Eyes | 크러쉬 |
+| 6 | Candy Interlude | Bryan Chase, Cero Ismael |
+| 7 | Writings On the Wall | Mack Keane |
+| 8 | Body Language | 조이스 라이스 |
+| 9 | Angel Number 999 | 김민하 |
+| 10 | I Touch Myself | 드비타 |
+| 11 | Look What You've Done | 드비타 |
+| 12 | Bittersweet Life | 콜드 |
+| 13 | Sink! | 우즈 |
+| 14 | Home | 영케이 (데이식스) | 앨범 콘셉트는 방송에서 웃음을 주는 ‘예능인 코쿤’과 그 뒤의 개인적인 이야기. ‘나 혼자 산다’가 보여 주는 바로 그 모습이죠.
+
+‘Love is Blind’는 3분 18초. 발매 당시 **별도 뮤직비디오 없이** 레이블이 비주얼 아트워크 영상만 올려서, 이번 방송이 곡 작업 과정을 처음 본 기회였던 팬도 많았어요.
+
+## 코드쿤스트는 누구?
+
+나혼산 속 ‘소식좌 코쿤’만 안다면, 본업은 이래요.
+
+- **본업은 프로듀서.** 본명 **조성우**. **2013년** 싱글 ‘Lemonade’로 데뷔한 국내 대표 힙합 프로듀서이고, 크루 **레짓 군즈(Legit Goons)** 멤버예요.
+- **소속사.** 2015년 하이그라운드(에픽하이 타블로가 이끈 레이블), 2018년\~2024년 4월 **AOMG**. 2024년 그레이, 우원재와 함께 **두오버(duover)**를 세웠어요.
+- **정규 앨범.** ‘Crumple’(2015), ‘Muggles' Mansion’(2017), ‘People’(2020), ‘Remember Archive’(2023), 그리고 ‘Prankstar’(2026). 거의 곡마다 다른 보컬을 섭외하는 스타일이에요.
+- **방송.** 2018년 **쇼미더머니 777** 프로듀서로 나왔고 이후 시즌에도 출연했어요. 2021년 한국힙합어워즈 **올해의 프로듀서**. 나혼산에는 몇 년째 무지개 회원으로 출연 중이에요.
+
+## 정국의 컬래버 역사
+
+‘한국 아티스트와 처음’이라는 말은 목록을 보면 더 실감 나요. ‘Love is Blind’ 전까지 정국의 피처링·듀엣은 모두 해외 아티스트와 했어요.
+
+| 연도 | 곡 | 함께한 아티스트 |
+|---|---|---|
+| 2022 | ‘Left and Right’ | 찰리 푸스 |
+| 2022 | ‘Dreamers’ (2022 카타르 월드컵 공식 사운드트랙) | 개막식에서 파하드 알쿠바이시와 공연 |
+| 2023 | ‘Seven’ | 라토 |
+| 2023 | ‘3D’ | 잭 할로 (이후 저스틴 팀버레이크 버전) |
+| 2023 | ‘Too Much’ | 더 키드 라로이, 센트럴 시 |
+| 2023 | ‘Standing Next to You’ (리믹스) | 어셔 |
+| 2023 | ‘Please Don't Change’ | DJ 스네이크 |
+| **2026** | **‘Love is Blind’** | **코드쿤스트** |
 
 ## 팬 반응 (숫자로 보면)
 
@@ -55,7 +100,7 @@ sources:
 
 - **아이튠즈:** 월드와이드 아이튠즈 송 차트 1위. 1위 국가·지역 수는 매체에 따라 **70\~85곳**으로 보도됐어요.
 - **멜론:** **TOP100 20위**로 진입, 올해 솔로 아티스트 최고 진입 순위로 보도됐어요.
-- **스포티파이:** 발매 첫날 데일리 톱 송 글로벌 차트에 진입했어요.
+- **스포티파이:** 발매 첫날 데일리 톱 송 글로벌 차트에 진입했고, 첫 15시간 약 377만 회 재생됐어요(코리아헤럴드). 정확한 순위는 매체마다 달라서 적지 않았어요.
 
 <figure class="photo"><img src="/photos/cc-star-jungkook.webp" alt="정국" loading="lazy" /><figcaption>정국, 2021년(방송 장면 아님). 사진: Samsung Saudi Arabia / <a href="https://commons.wikimedia.org/wiki/File:Jungkook_x_Samsung_Galaxy_August_2021.png" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>
 
@@ -66,6 +111,16 @@ sources:
 정국이 궁금하다면 [정국 프로필](/ko/posts/who-is-bts-jungkook/)(생일, 솔로곡, 2026년 활동)부터 보세요. 예능 속 BTS가 더 보고 싶다면 [BTS 멤버별 예능 가이드](/ko/posts/bts-variety-shows-members-guide/), 이번 회 스튜디오에 있던 민호는 [민호 프로필](/ko/posts/who-is-shinee-minho/)에 있어요.
 
 **내 최애가 누군지 헷갈린다면?** [K팝 최애 월드컵](/ko/kpop-bias-game/?g=bts)에서 끝까지 남는 멤버를 확인해 보세요.
+
+## 다시보기·해외 자막
+
+- **국내:** MBC 금요일 밤 11시대 방송, MBC 다시보기 서비스.
+- **해외 친구에게 추천할 때:** Apple TV에서 영어 자막으로 제공되는 나라가 있고, 팬 데이터베이스에는 Viki·Kocowa도 올라 있어요. 지역마다 다르니 구독 전에 확인하세요.
+- **676회** 또는 ‘코드쿤스트 Prankstar’로 찾으면 돼요.
+
+## 서울 여행 중이라면: DDP
+
+리스닝 세션이 열린 **DDP(동대문디자인플라자)**는 자하 하디드가 설계한 은색 곡선 건물이에요. 겉은 무료로 둘러볼 수 있고 밤 조명도 예뻐요. **동대문역사문화공원역**(2·4·5호선)에서 내리면 돼요. 전시와 팝업은 자주 바뀌니 가기 전에 DDP 홈페이지를 확인하세요. 바로 옆 [을지로](/ko/posts/euljiro-seoul-guide/)와 묶어서 다니기 좋아요.
 
 ## 자주 묻는 질문
 

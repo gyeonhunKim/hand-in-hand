@@ -16,6 +16,10 @@ sources:
   - { title: "kpopping: Prankstar tracklist", url: "https://kpopping.com/musicalbum/2026-prankstar" }
   - { title: "Topstarnews: 'Love is Blind' debuts at No. 20 on Melon TOP100", url: "https://global.topstarnews.net/en/articleView.html?idxno=16292819" }
   - { title: "kidolnews: 'Love is Blind' charts (2026-12-04)", url: "https://kidolnews.com/2026/12/04/code-kunst-jungkook-love-is-blind-prankstar-charts-en/" }
+  - { title: "The Korea Herald: Jungkook + Code Kunst collab garners Spotify record", url: "https://www.koreaherald.com/article/10961194" }
+  - { title: "Wikipedia: Code Kunst", url: "https://en.wikipedia.org/wiki/Code_Kunst" }
+  - { title: "Wikipedia: Jungkook (collaborations)", url: "https://en.wikipedia.org/wiki/Jungkook" }
+  - { title: "Apple TV: I Live Alone (subtitle languages)", url: "https://tv.apple.com/se/show/i-live-alone/umc.cmc.pvx5277s27990ldeekqheze0?l=en" }
 ---
 
 If you saw "Jung Kook" and "I Live Alone" (나 혼자 산다) trending together this week, here's the short version: **Jung Kook didn't appear on the show in person.** His **voice** did. MBC's I Live Alone followed producer **Code Kunst** (코드쿤스트) through the final days of his new album, and the mystery vocal on one of the title tracks turned out to be BTS's maknae.
@@ -44,9 +48,50 @@ Here's what Korean outlets reported from the broadcast. We only list scenes that
 - **"Prankstar" (feat. DPR IAN)**
 - **"Love is Blind" (feat. Jung Kook of BTS)**
 
-Other guests include Crush, Kim Minha, WOODZ, DAY6's Young K, Colde, Bang Yedam, DeVita and Joyce Wrice. Code Kunst described the album's idea as the TV joker the public knows, plus the private life behind that image, which is exactly the side I Live Alone shows.
+The full tracklist (14 songs):
 
-There was **no separate music video** for "Love is Blind" at release, so the episode was many fans' first look at how the song was made.
+| # | Song | Featuring |
+|---|---|---|
+| 1 | Pls | |
+| 2 | **Prankstar** (title) | DPR IAN |
+| 3 | **Love is Blind** (title) | Jung Kook of BTS |
+| 4 | Kaylee | Bang Yedam |
+| 5 | Eyes | Crush |
+| 6 | Candy Interlude | Bryan Chase, Cero Ismael |
+| 7 | Writings On the Wall | Mack Keane |
+| 8 | Body Language | Joyce Wrice |
+| 9 | Angel Number 999 | Kim Minha |
+| 10 | I Touch Myself | DeVita |
+| 11 | Look What You've Done | DeVita |
+| 12 | Bittersweet Life | Colde |
+| 13 | Sink! | WOODZ |
+| 14 | Home | Young K (DAY6) | Code Kunst described the album's idea as the TV joker the public knows, plus the private life behind that image, which is exactly the side I Live Alone shows.
+
+"Love is Blind" runs 3:18. There was **no separate music video** at release (the label posted a visual artwork video instead), so the episode was many fans' first look at how the song was made.
+
+## Who is Code Kunst?
+
+If you only know him as the quiet, slightly awkward guy on I Live Alone, here's the day job:
+
+- **Producer first.** Code Kunst (코드쿤스트, real name **Jo Sung-woo**) debuted in **2013** with the single "Lemonade" and is one of Korea's best-known hip-hop producers. He's a member of the crew **Legit Goons**.
+- **Labels.** HIGHGRND (2015, the label linked to Epik High's Tablo), then **AOMG** (2018 to April 2024). In 2024 he set up the agency **duover** with Gray and Woo Won Jae.
+- **Albums.** *Crumple* (2015), *Muggles' Mansion* (2017), *People* (2020), *Remember Archive* (2023) and now *Prankstar* (2026). His albums are built like this one: his production, a different guest on almost every track.
+- **TV.** He was a producer-judge on **Show Me the Money 777** (2018) and returned in later seasons, and won **Producer of the Year** at the Korean Hip-hop Awards in 2021. On I Live Alone he's been a regular "rainbow member" for years, known for eating very little and working late.
+
+## Jung Kook's collaborations so far
+
+That "first with a Korean artist" line makes more sense when you see his list. Before "Love is Blind", his features and duets were with artists from abroad:
+
+| Year | Song | With |
+|---|---|---|
+| 2022 | "Left and Right" | Charlie Puth |
+| 2022 | "Dreamers" (FIFA World Cup Qatar 2022 soundtrack) | performed at the opening ceremony with Fahad Al-Kubaisi |
+| 2023 | "Seven" | Latto |
+| 2023 | "3D" | Jack Harlow (later a version with Justin Timberlake) |
+| 2023 | "Too Much" | The Kid LAROI, Central Cee |
+| 2023 | "Standing Next to You" (remix) | Usher |
+| 2023 | "Please Don't Change" | DJ Snake |
+| **2026** | **"Love is Blind"** | **Code Kunst** |
 
 ## How fans reacted (in numbers)
 
@@ -54,7 +99,7 @@ The clearest reaction came from the charts. Figures differ a little by outlet an
 
 - **iTunes:** No. 1 on the Worldwide iTunes Song chart; outlets counted No. 1 in **70 to 85** countries and regions.
 - **Melon:** debuted at **No. 20 on the TOP100**, reported as the highest debut by a solo act on that chart this year.
-- **Spotify:** entered the Daily Top Songs Global chart on its first day.
+- **Spotify:** entered the Daily Top Songs Global chart on its first day, with about 3.77 million plays in its first 15 hours (The Korea Herald). Outlets disagree on the exact rank, so we leave it out.
 
 <figure class="photo"><img src="/photos/cc-star-jungkook.webp" alt="Jung Kook" loading="lazy" /><figcaption>Jung Kook, 2021 (not from the episode). Photo: Samsung Saudi Arabia / <a href="https://commons.wikimedia.org/wiki/File:Jungkook_x_Samsung_Galaxy_August_2021.png" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>
 
@@ -65,6 +110,16 @@ As a TV episode, this one works because it isn't a celebrity cameo. You get the 
 New to Jung Kook? Start with [our Jung Kook profile](/posts/who-is-bts-jungkook/) (birthday, solo songs, 2026). If you want more BTS on Korean TV, see [BTS on variety shows](/posts/bts-variety-shows-members-guide/). Minho, who was in the studio this week, has [his own profile](/posts/who-is-shinee-minho/) too.
 
 **Can't decide who your bias is?** Play the [K-pop bias world cup](/kpop-bias-game/?g=bts) and see who's left at the end.
+
+## How to watch it with English subtitles
+
+- **In Korea:** MBC, Fridays at about 11 PM KST, plus MBC's replay services.
+- **Abroad:** Apple TV lists I Live Alone with English subtitles in several countries, and fan databases list Viki and Kocowa. Catalogues and new-episode timing depend on your region, so check before you subscribe.
+- Search for **episode 676**, or "Code Kunst Prankstar".
+
+## Going to Seoul? Visit DDP
+
+The listening session took place at **DDP** (Dongdaemun Design Plaza), the silver, curvy Zaha Hadid building in Dongdaemun. It's free to walk around and it's lit up at night. Get off at **Dongdaemun History & Culture Park** station (Lines 2, 4, 5). Exhibitions and pop-ups change all the time, so check DDP's site before you go. It pairs well with [Euljiro](/posts/euljiro-seoul-guide/), right next door.
 
 ## FAQ
 
