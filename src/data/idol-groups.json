@@ -131,6 +131,22 @@
       }
     },
     {
+      "id": "wayv",
+      "post": "who-are-nct",
+      "name": "WayV",
+      "ko": "웨이션브이",
+      "fandom": "WayZenNi",
+      "debut": 2019
+    },
+    {
+      "id": "nct-wish",
+      "post": "who-are-nct",
+      "name": "NCT WISH",
+      "ko": "엔시티 위시",
+      "fandom": "NCTzen",
+      "debut": 2024
+    },
+    {
       "id": "treasure",
       "name": "TREASURE",
       "ko": "트레저",

@@ -37,7 +37,7 @@ for (const a of ARTISTS) {
     m: lineup.map((m) => { const i = `${a.id}--${slug(m.name)}`; return { i, n: m.name, k: m.ko, b: m.born.replace(/-/g, '.'), p: d.birthdays.find((x: any) => x.name === m.name)?.post, ph: ph(i, `${lang === 'ko' ? m.ko : m.name} (${lang === 'ko' ? a.ko : a.name})`, PH[i]) }; }),
   });
 }
-const idolCount = groups.reduce((s, g) => s + g.m.length, 0);
+const idolCount = new Set(groups.flatMap((g) => g.m.map((m) => `${m.n}|${m.b ?? ''}`))).size;
 const idols = [...groups];
 // Star sets (idols and actors, ex-/vote/ star boards). w = their group or best-known work, shown instead of a group.
 const posts = new Set((await getPosts(lang)).map((p) => postSlug(p.id)));
@@ -49,7 +49,7 @@ groups.push(...starSets);
 const photoCount = idols.reduce((n, g) => n + g.m.filter((m) => m.ph).length, 0);
 const creditList = [...new Map(credits.map((c) => [c.src, c])).values()];
 const boys = idols.filter((g) => g.kind === 'boy'), girls = idols.filter((g) => g.kind === 'girl');
-const count = (gs: typeof groups) => gs.reduce((s, g) => s + g.m.length, 0);
+const count = (gs: typeof groups) => new Set(gs.flatMap((g) => g.m.map((m) => `${m.n}|${m.b ?? ''}`))).size; // people, not cards (Haechan: NCT 127 + DREAM)
 const gname = (g: { name: string; ko: string }) => (lang === 'ko' ? g.ko : g.name);
 
 const title = tx('K-pop Bias Game: Pick Your Bias World Cup (BTS, Stray Kids, TWICE, SEVENTEEN…)', 'K팝 최애 월드컵: 아이돌 이상형 월드컵 16강·32강 (BTS·스키즈·트와이스·세븐틴…)');
@@ -284,7 +284,10 @@ const data = { groups: groups.map((g) => ({ ...g, h: g.hub ? href(lang, `artist/
   let set = 'mix-girl', size = 16;
   const setBtns = $$<HTMLButtonElement>('[data-set]'), sizeBtns = $$<HTMLButtonElement>('[data-size]');
   const sizeRow = $('[data-size-row]');
-  const poolOf = (s: string) => (s.startsWith('mix-') ? ALL.filter((m) => m.g.kind !== 'star' && (s === 'mix-all' || m.g.kind === s.slice(4))) : ALL.filter((m) => m.g.id === s));
+  // Mixes: one card per person (Haechan is in both NCT 127 and NCT DREAM). Group sets keep their full line-up.
+  const who = (m: M) => `${m.n}|${m.b ?? ''}`;
+  const uniq = (ms: M[]) => { const seen = new Set<string>(); return ms.filter((m) => !seen.has(who(m)) && !!seen.add(who(m))); };
+  const poolOf = (s: string) => (s.startsWith('mix-') ? uniq(ALL.filter((m) => m.g.kind !== 'star' && (s === 'mix-all' || m.g.kind === s.slice(4)))) : ALL.filter((m) => m.g.id === s));
   function chooseSize(n: number) {
     const max = poolOf(set).length;
     const ok = sizeBtns.map((b) => +b.dataset.size!).filter((x) => x <= max);
@@ -304,8 +307,8 @@ const data = { groups: groups.map((g) => ({ ...g, h: g.hub ? href(lang, `artist/
     const all = shuffle([...poolOf(set)]);
     if (!set.startsWith('mix-')) return all;
     const out = all.slice(0, Math.min(size, all.length));
-    const w = all.find((m) => m.i === withId);
-    if (w && !out.includes(w)) out[rand(out.length)] = w;
+    const w = byId.get(withId);
+    if (w && w.g.kind !== 'star' && (set === 'mix-all' || w.g.kind === set.slice(4)) && !out.some((m) => who(m) === who(w))) out[rand(out.length)] = w;
     withId = '';
     return shuffle(out);
   }
