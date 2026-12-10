@@ -52,8 +52,8 @@ const count = (gs: typeof groups) => new Set(gs.flatMap((g) => g.m.map((m) => `$
 const gname = (g: { name: string; ko: string }) => (lang === 'ko' ? g.ko : g.name);
 
 const title = tx('K-pop Bias Game: Pick Your Bias World Cup (BTS, Stray Kids, TWICE, SEVENTEEN…)', 'K팝 최애 월드컵: 아이돌 이상형 월드컵 16강·32강 (BTS·스키즈·트와이스·세븐틴…)');
-const desc = tx(`Free K-pop bias game: pick one of two idols, round after round, until only your bias is left. ${idols.length} groups, ${idolCount} members, plus idol & actor star sets. See each member's win rate, save your result card and compare with fans worldwide.`,
-  `둘 중 한 명씩 골라 끝까지 남는 최애를 찾는 무료 K팝 최애 월드컵. ${idols.length}개 그룹 ${idolCount}명과 남녀 스타(아이돌·배우). 멤버별 우승 비율·1:1 승률, 결과 이미지 저장, 전 세계 팬 랭킹까지.`);
+const desc = tx('Free K-pop bias game: pick one of two idols, round after round, until only your bias is left. {g} groups, {m} members, plus idol & actor star sets. See each member\'s win rate, save your result card and compare with fans worldwide.',
+  '둘 중 한 명씩 골라 끝까지 남는 최애를 찾는 무료 K팝 최애 월드컵. {g}개 그룹 {m}명과 남녀 스타(아이돌·배우). 멤버별 우승 비율·1:1 승률, 결과 이미지 저장, 전 세계 팬 랭킹까지.').replace('{g}', String(idols.length)).replace('{m}', String(idolCount));
 const T = {
   ko: lang === 'ko',
   round: tx('Round of {n}', '{n}강'), qf: tx('Quarter-final', '8강'), sf: tx('Semi-final', '준결승'), final: tx('Final', '결승'),
@@ -88,14 +88,14 @@ const faq = [
    tx('Your bias is your favourite member of a group. In Korean it is 최애 (choe-ae, “most loved”); your second favourite is 차애 (cha-ae).',
       '가장 좋아하는 멤버를 최애(最愛), 두 번째를 차애라고 해요. 영어권 팬들은 bias라고 불러요.')],
   [tx('Which groups are in the game?', '어떤 그룹이 들어 있나요?'),
-   tx(`${idols.map((g) => g.name).join(', ')}, plus two star sets (male and female stars, idols and actors). We use current line-ups from official profiles and add more groups over time.`,
-      `${idols.map((g) => g.ko).join(', ')}, 그리고 남자·여자 스타(아이돌·배우) 세트. 공식 프로필 기준 현재 멤버로 구성했고, 그룹은 계속 늘려 갈게요.`)],
+   tx('{list}, plus two star sets (male and female stars, idols and actors). We use current line-ups from official profiles and add more groups over time.',
+      '{list}, 그리고 남자·여자 스타(아이돌·배우) 세트. 공식 프로필 기준 현재 멤버로 구성했고, 그룹은 계속 늘려 갈게요.').replace('{list}', idols.map((g) => (lang === 'ko' ? g.ko : g.name)).join(', '))],
   [tx('What do “win share” and “1:1 win rate” mean?', '우승 비율과 1:1 승률은 뭐예요?'),
    tx('Win share: of all world cups won by the members shown, how many this member won. 1:1 win rate: how often fans picked this member when they met someone in a match. Both count only finished world cups, anonymously.',
       '우승 비율은 표에 있는 멤버들의 우승 중 이 멤버가 차지한 비율, 1:1 승률은 대결에서 이 멤버가 선택된 비율이에요. 끝까지 마친 월드컵만, 익명으로 집계해요.')],
   [tx('Where are the photos from?', '사진은 어디서 왔어요?'),
-   tx(`We only use photos with a free licence from Wikimedia Commons (CC BY / CC BY-SA), credited on every card and in the list at the bottom of this page. Every member in the game has one (${idolCount} so far); members without a free photo yet are left out until one is available. No agency, broadcast or press photos.`,
-      `위키미디어 공용의 자유 이용 사진(CC BY / CC BY-SA)만 쓰고, 카드마다 그리고 이 페이지 맨 아래에 출처를 적어요. 게임에 나오는 ${idolCount}명은 모두 사진이 있고, 아직 자유 이용 사진이 없는 멤버는 사진이 생길 때까지 빠져 있어요. 소속사·방송·언론 사진은 쓰지 않아요.`)],
+   tx('We only use photos with a free licence from Wikimedia Commons (CC BY / CC BY-SA), credited on every card and in the list at the bottom of this page. Every member in the game has one ({m} so far); members without a free photo yet are left out until one is available. No agency, broadcast or press photos.',
+      '위키미디어 공용의 자유 이용 사진(CC BY / CC BY-SA)만 쓰고, 카드마다 그리고 이 페이지 맨 아래에 출처를 적어요. 게임에 나오는 {m}명은 모두 사진이 있고, 아직 자유 이용 사진이 없는 멤버는 사진이 생길 때까지 빠져 있어요. 소속사·방송·언론 사진은 쓰지 않아요.').replace('{m}', String(idolCount))],
   [tx('What happened to the fan vote?', '팬 투표는 어디 갔어요?'),
    tx('The old one-tap fan vote is now this world cup: instead of tapping a name, you pick your bias match by match, and every result counts in the ranking.',
       '예전 팬 투표는 최애 월드컵으로 바뀌었어요. 이름을 한 번 누르는 대신 1:1로 골라 끝까지 가고, 그 결과가 랭킹에 들어가요.')],
@@ -138,7 +138,7 @@ const data = { groups: groups.map((g) => ({ ...g, h: g.hub ? href(lang, `artist/
       <div data-size-row>
         <h2 class="bg-h">{tx('2. Bracket size', '2. 몇 강?')}</h2>
         <div class="bg-sizes" role="radiogroup">
-          {[8, 16, 32, 64].map((n) => <button type="button" role="radio" data-size={n} aria-checked={n === 16 ? 'true' : 'false'}><b>{tx(`Round of ${n}`, `${n}강`)}</b><small>{tx(`${n - 1} picks`, `${n - 1}번 선택`)}</small></button>)}
+          {[8, 16, 32, 64].map((n) => <button type="button" role="radio" data-size={n} aria-checked={n === 16 ? 'true' : 'false'}><b>{tx('Round of {n}', '{n}강').replace('{n}', String(n))}</b><small>{tx('{n} picks', '{n}번 선택').replace('{n}', String(n - 1))}</small></button>)}
         </div>
       </div>
       <button type="button" class="bg-go" data-start>{tx('Start the world cup', '월드컵 시작')} →</button>
@@ -239,7 +239,7 @@ const data = { groups: groups.map((g) => ({ ...g, h: g.hub ? href(lang, `artist/
     </section>
 
     <details class="bg-credits">
-      <summary>{tx(`📷 Photo credits (${creditList.length})`, `📷 사진 출처 (${creditList.length})`)}</summary>
+      <summary>{tx('📷 Photo credits ({n})', '📷 사진 출처 ({n})').replace('{n}', String(creditList.length))}</summary>
       <ul>{creditList.map((c) => <li>{c.who}: {tx('Photo', '사진')}: {c.author} / <a href={c.file} rel="nofollow">Wikimedia Commons</a>, <a href={c.licenceUrl} rel="nofollow">{c.licence}</a></li>)}</ul>
     </details>
   </div>

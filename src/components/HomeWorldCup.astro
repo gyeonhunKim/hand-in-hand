@@ -28,7 +28,7 @@ const T = { wins: tx('👑 {c} wins', '👑 {c}회 우승'), win1: tx('👑 1 wi
   <header class="hwc-head">
     <p class="hwc-kicker">{tx('🔥 K-POP BIAS WORLD CUP', '🔥 지금 제일 핫한 게임')}</p>
     <h2 id="hwc-h">{tx('👑 Who is your real bias?', '👑 K팝 최애 월드컵')}</h2>
-    <p class="hwc-lead">{tx(`Tap the one you like more and the game starts. ${total} idols & stars.`, `더 좋은 쪽을 누르면 바로 시작! 아이돌·스타 ${total}명.`)}</p>
+    <p class="hwc-lead">{tx('Tap the one you like more and the game starts. {n} idols & stars.', '더 좋은 쪽을 누르면 바로 시작! 아이돌·스타 {n}명.').replace('{n}', String(total))}</p>
   </header>
   <div class="hwc-play">
     <div class="hwc-vs" data-hwc-vs>
