@@ -28,6 +28,8 @@ La lluvia llega, sobre todo durante el monzón de verano (**장마**, *jangma*, 
 9. **Noraebang** (salas de karaoke): abiertas todo el día; una hora con amigos es el mejor plan para una tarde de lluvia.
 10. **Una clase de cocina**: prepara kimchi, bibimbap o tteokbokki y cómetelo.
 
+<figure class="photo"><img src="/photos/art-ai-rainy-pojangmacha-4x5.webp" alt="Con lluvia, a los coreanos se les antoja pajeon con makgeolli." loading="lazy" width="864" height="1080" /><figcaption>Con lluvia, a los coreanos se les antoja pajeon con makgeolli. Ilustración: KChingu</figcaption></figure>
+
 ## 🧖 Tranquilo y acogedor
 11. **Un jjimjilbang**: salas calientes, suelos cálidos, huevos y sikhye. Perfecto cuando estás mojado y con frío. 👉 [Guía del jjimjilbang](/es/posts/jjimjilbang-guide/)
 12. **Ruta de cafés**: Seúl tiene cafés para cada estado de ánimo: cafés de juegos de mesa, cafés con libros, cafeterías de postres y, en Seongsu, cafés en antiguas fábricas.

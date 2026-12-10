@@ -44,7 +44,7 @@ Csedzsu nagy szállodanegyede a déli parton, a közelében a Jungmun-stranddal,
 - **Kevésbé jó:** drágább, és többnyire a szállodákban eszel vagy autóval mész máshová.
 - **Válaszd, ha:** resortban szeretnél pihenni, vagy gyerekekkel utazol.
 
-<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Illusztráció: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-guesthouse-checkin-4x5.webp" alt="Bejelentkezés egy kis vendégházban." loading="lazy" width="864" height="1080" /><figcaption>Bejelentkezés egy kis vendégházban. Illusztráció: KChingu</figcaption></figure>
 
 ## Szogvipo város: a déli part autó nélkül
 Kis kikötőváros az **Olle Marketkel** (utcai street food), a **Cheonjiyeon** és **Jeongbang** vízeséssel, valamint a Saeseom-híddal éjszaka. A 600-as limuzinbusz Jungmun után ide is továbbmegy.

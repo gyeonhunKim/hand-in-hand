@@ -28,6 +28,8 @@ pubDate: 2026-12-01T20:06:00Z
 9. **노래방**: 하루 종일 열어요. 친구들과 한 시간이면 최고의 비 오는 오후예요.
 10. **쿠킹 클래스**: 김치, 비빔밥, 떡볶이를 만들고 먹어요.
 
+<figure class="photo"><img src="/photos/art-ai-rainy-pojangmacha-4x5.webp" alt="비 오는 날엔 파전에 막걸리가 생각나요." loading="lazy" width="864" height="1080" /><figcaption>비 오는 날엔 파전에 막걸리가 생각나요. 일러스트: KChingu</figcaption></figure>
+
 ## 🧖 느리고 아늑하게
 11. **찜질방**: 뜨거운 방, 따뜻한 바닥, 맥반석 달걀, 식혜. 비에 젖고 추울 때 딱이에요. 👉 [찜질방 가이드](/ko/posts/jjimjilbang-guide/)
 12. **카페 투어**: 보드게임 카페, 북카페, 디저트 카페, 성수의 공장 카페까지 서울엔 모든 기분에 맞는 카페가 있어요.

@@ -46,7 +46,7 @@ Below is our roadmap in five levels. Each level lists **free KChingu lessons** i
 
 ✅ **You're ready for Level 2 when** you could order food, ask "얼마예요?" and understand the price.
 
-<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>20–30 minutes a day beats one long weekend session. Illustration: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-cafe-korean-study-4x5.webp" alt="A café, a notebook and 20 minutes a day." loading="lazy" width="864" height="1080" /><figcaption>A café, a notebook and 20 minutes a day. Illustration: KChingu</figcaption></figure>
 
 ## Level 2: Everyday words 🗓️
 

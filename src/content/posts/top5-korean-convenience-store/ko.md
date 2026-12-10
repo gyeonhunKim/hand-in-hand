@@ -34,6 +34,8 @@ words: ["pyeonuijeom", "one-plus-one", "samgakgimbap", "keomnamyeon", "banana-uy
 
 **도시락**은 밥과 반찬 여러 가지가 들어 있는 한 끼 세트예요. 싸고 생각보다 맛있어요. 매장 전자레인지에 데워 드세요.
 
+<figure class="photo"><img src="/photos/art-ai-convenience-store-surprise-4x5.webp" alt="이 정도 과자 진열대는 한국 편의점에선 기본이에요." loading="lazy" width="864" height="1080" /><figcaption>이 정도 과자 진열대는 한국 편의점에선 기본이에요. 일러스트: KChingu</figcaption></figure>
+
 ## 계절 간식
 겨울엔 계산대 옆 **호빵**과 일부 매장의 **군고구마**, 여름엔 1+1 아이스크림, 그리고 핫바와 컵 과일.
 

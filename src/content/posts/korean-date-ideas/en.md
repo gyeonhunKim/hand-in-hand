@@ -37,7 +37,7 @@ Namsan Tower with its love locks, or the quieter Naksan Park on the old city wal
 ### 7. Palace walks
 A walk along the **stone wall road** (돌담길) by Deoksugung Palace is a classic, especially in autumn. Some couples rent **hanbok** and visit a palace together. 👉 [Seoul palaces guide](/posts/seoul-palaces-guide/)
 
-<figure class="photo"><img src="/photos/art-han-river-night.webp" alt="An illustration of the Han River at night" loading="lazy" /><figcaption>Illustration: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-han-river-picnic-4x5.webp" alt="Chicken and drinks on a mat by the Han River at sunset." loading="lazy" width="864" height="1080" /><figcaption>Chicken and drinks on a mat by the Han River at sunset. Illustration: KChingu</figcaption></figure>
 
 ## Theme parks
 

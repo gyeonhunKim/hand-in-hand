@@ -57,6 +57,8 @@ Pertama kali? Pesan **삼겹살 2인분** (perut babi untuk dua orang) dan **목
 - Tidak ada tip. Bayar di kasir saat keluar.
 - Siapa yang bayar? Rumit, dan sangat Korea 👉 [siapa yang bayar di Korea](/id/posts/culture-clash-who-pays/)
 
+<figure class="photo"><img src="/photos/art-ai-kbbq-scissors-4x5.webp" alt="Penjepit dan gunting: di BBQ Korea, daging dipotong langsung di meja." loading="lazy" width="864" height="1080" /><figcaption>Penjepit dan gunting: di BBQ Korea, daging dipotong langsung di meja. Ilustrasi: KChingu</figcaption></figure>
+
 ## Frasa yang perlu kamu tahu
 
 | Korea | Arti |

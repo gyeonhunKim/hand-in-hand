@@ -23,7 +23,7 @@ Koreanische (und japanische) Sonnencremes zeigen **PA** an, einen UVA-Wert. Mehr
 - **백탁** (*baektak*): weißer Film auf der Haut. "백탁 없음" = kein weißer Film
 - **워터프루프**: wasserfest
 
-<figure class="photo"><img src="/photos/art-skincare-shelf.webp" alt="Skincare on a shelf" loading="lazy" /><figcaption>Skincare on a shelf. Illustration: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-skincare-shelf-pick-4x5.webp" alt="Hautpflege aus dem K-Beauty-Regal aussuchen." loading="lazy" width="864" height="1080" /><figcaption>Hautpflege aus dem K-Beauty-Regal aussuchen. Illustration: KChingu</figcaption></figure>
 
 ## Kaufen in Europa
 Die EU-Regeln für Kosmetik sind anders, deshalb kann dieselbe Marke in Europa eine andere Formel verkaufen. Achte auf das EU-Etikett und kaufe bei offiziellen Händlern.

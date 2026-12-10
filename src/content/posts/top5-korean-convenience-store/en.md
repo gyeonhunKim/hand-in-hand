@@ -44,6 +44,8 @@ Look for **1+1** (buy one, get one free) and **2+1** stickers. Koreans genuinely
 | 아이스크림 | aiseukeurim | Korean ice cream bars: often 1+1 or discounted in summer |
 | 컵 과일 | keop gwail | cut fruit in a cup |
 
+<figure class="photo"><img src="/photos/art-ai-convenience-store-surprise-4x5.webp" alt="Snack aisles this long are normal in a Korean convenience store." loading="lazy" width="864" height="1080" /><figcaption>Snack aisles this long are normal in a Korean convenience store. Illustration: KChingu</figcaption></figure>
+
 ## Han River ramyeon 🍜
 
 At convenience stores in Seoul's **Han River parks**, you'll find **automatic ramyeon machines**: buy a packet of noodles in a foil bowl, put it in the machine, and it cooks it for you. Eating ramyeon by the river at night is a very Korean moment (it's also all over K-dramas).

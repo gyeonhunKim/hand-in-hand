@@ -33,7 +33,7 @@ Starbucks Corea tiene varias **tiendas temáticas por región**. Dos fáciles de
 
 Hay otras, como Yangpyeong DTR, The Bukhangang R y Daegu Jongno Gotaek (en una casa tradicional). Los horarios y menús cambian, así que consulta antes de ir.
 
-<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. Ilustración: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-rainy-cafe-latte-4x5.webp" alt="Un latte de fresa y tarta junto a la ventana de un café en un día de lluvia." loading="lazy" width="864" height="1080" /><figcaption>Un latte de fresa y tarta junto a la ventana de un café en un día de lluvia. Ilustración: KChingu</figcaption></figure>
 
 ## 3. Menús y merchandising solo de Corea
 

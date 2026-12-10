@@ -19,7 +19,7 @@ sources:
 - **장점:** 지하철·버스 **환승 할인**, 동전 필요 없음
 - 디자인이 다양해서 기념품으로 사는 친구도 많아요. 😄
 
-<figure class="photo"><img src="/photos/art-subway-map.webp" alt="지하철로 이동하기" loading="lazy" /><figcaption>지하철로 이동하기. 일러스트: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-subway-gate-tap-4x5.webp" alt="개찰구에서 카드를 찍고, 나갈 때도 한 번 더." loading="lazy" width="864" height="1080" /><figcaption>개찰구에서 카드를 찍고, 나갈 때도 한 번 더. 일러스트: KChingu</figcaption></figure>
 
 ## 와우패스: 외국인용 선불 여행 카드
 여행객을 위해 만든 카드로, 세 가지가 합쳐져 있어요.

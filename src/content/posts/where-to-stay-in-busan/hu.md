@@ -45,7 +45,7 @@ Puszan belvárosa, ahol az **1-es és a 2-es vonal találkozik**. Földalatti be
 - **Kevésbé jó:** nincs tenger, nyüzsgő és zajos.
 - **Válaszd, ha:** szűkebb a költségvetésed, vagy egynapos kirándulásokat tervezel (Gyeongju, Gijang).
 
-<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Illusztráció: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-guesthouse-checkin-4x5.webp" alt="Bejelentkezés egy kis vendégházban." loading="lazy" width="864" height="1080" /><figcaption>Bejelentkezés egy kis vendégházban. Illusztráció: KChingu</figcaption></figure>
 
 ## Nampo-dong: a régi Puszan
 A régi kikötőnegyed: **Jagalchi halpiac**, Gukje piac, a BIFF Square streetfoodja és a Busan Tower. A Gamcheon Kulturális Falu egy rövid taxiútra van.

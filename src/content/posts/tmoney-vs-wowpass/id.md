@@ -19,7 +19,7 @@ Dua kartu selalu muncul di setiap rencana liburan ke Korea: **T-money** dan **WO
 - **Kenapa dipakai:** kamu dapat **diskon transfer** antara kereta dan bus, dan tidak perlu uang koin.
 - **Bonus:** banyak desain lucu. Orang Korea mengoleksinya. 😄
 
-<figure class="photo"><img src="/photos/art-subway-map.webp" alt="Getting around by subway" loading="lazy" /><figcaption>Getting around by subway. Ilustrasi: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-subway-gate-tap-4x5.webp" alt="Tempelkan kartu di gerbang, dan tempelkan lagi saat keluar." loading="lazy" width="864" height="1080" /><figcaption>Tempelkan kartu di gerbang, dan tempelkan lagi saat keluar. Ilustrasi: KChingu</figcaption></figure>
 
 ## WOWPASS: kartu prabayar untuk wisatawan asing
 **WOWPASS** dibuat untuk pengunjung. Isinya tiga fungsi:

@@ -22,7 +22,7 @@ Paquetes de **bibim-naengmyeon** (picante) y de **mul-naengmyeon** (en caldo hel
 - **Pastelitos de arroz de larga conservación** (밀떡, a base de trigo): no necesitan nevera, perfectos para la maleta.
 - **Salsa de tteokbokki en polvo** al estilo de una famosa cadena picante: solo añades agua y los pastelitos de arroz. Sabor de restaurante en casa.
 
-<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. Ilustración: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-budapest-ramen-window-4x5.webp" alt="Ramyeon y kimchi en casa, en Budapest: por eso la maleta vuelve llena de comida." loading="lazy" width="864" height="1080" /><figcaption>Ramyeon y kimchi en casa, en Budapest: por eso la maleta vuelve llena de comida. Ilustración: KChingu</figcaption></figure>
 
 ## 🥣 Sopas instantáneas (mi arma secreta)
 - **Sopas en bloque**: bloques liofilizados de sopa de algas, sopa de abadejo y sopa de doenjang. Echas agua caliente y listo.

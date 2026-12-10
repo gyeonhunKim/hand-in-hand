@@ -23,7 +23,7 @@ Korean (and Japanese) sunscreens show **PA**, a UVA rating. More plus signs = mo
 - **백탁** (*baektak*): white cast. "백탁 없음" = no white cast
 - **워터프루프**: waterproof
 
-<figure class="photo"><img src="/photos/art-skincare-shelf.webp" alt="Skincare on a shelf" loading="lazy" /><figcaption>Skincare on a shelf. Illustration: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-skincare-shelf-pick-4x5.webp" alt="Picking skincare off a K-beauty shelf." loading="lazy" width="864" height="1080" /><figcaption>Picking skincare off a K-beauty shelf. Illustration: KChingu</figcaption></figure>
 
 ## Buying in Europe
 EU rules for cosmetics are different, so the same brand can sell a different formula in Europe. Check the EU label and buy from official sellers.

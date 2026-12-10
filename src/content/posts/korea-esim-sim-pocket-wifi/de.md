@@ -29,7 +29,7 @@ Verkauft an Schaltern an den Flughäfen **Incheon, Gimpo und Gimhae (Busan)** od
 - **Am besten für:** längere Aufenthalte oder wenn du eine **koreanische 010-Nummer** willst. Manche koreanische Apps und Websites verlangen zur Verifizierung eine koreanische Telefonnummer.
 - **Nachteil:** Du tauschst deine heimische SIM aus (außer dein Handy hat zwei Slots), und an den Schaltern kann es Schlangen geben.
 
-<figure class="photo"><img src="/photos/art-subway-map.webp" alt="Getting around by subway" loading="lazy" /><figcaption>Getting around by subway. Illustration: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-night-bus-phone-4x5.webp" alt="Nachrichten tippen im Nachtbus in Seoul." loading="lazy" width="864" height="1080" /><figcaption>Nachrichten tippen im Nachtbus in Seoul. Illustration: KChingu</figcaption></figure>
 
 ## Option 3: Pocket-WLAN (für Gruppen und Familien)
 Ein kleiner Router, den du am Flughafen mietest und mit dir herumträgst.

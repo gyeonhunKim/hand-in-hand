@@ -39,7 +39,7 @@ sources:
 
 営業時間は店ごとに違い、決まった曜日に休む店もあるので、市場がいちばんにぎわうのは午前遅めから夕方です。ほかのおやつは 👉 [韓国ストリートフードガイド](/ja/posts/korean-street-food-guide/) · 看板の読み方は 👉 [韓国語メニューの読み方](/ja/posts/korean-menu-words/)
 
-<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. イラスト: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-market-bow-4x5.webp" alt="市場では軽い会釈と「アンニョンハセヨ」だけで十分です。" loading="lazy" width="864" height="1080" /><figcaption>市場では軽い会釈と「アンニョンハセヨ」だけで十分です。 イラスト: KChingu</figcaption></figure>
 
 ## 行き方
 - **望遠駅**(망원역)、**6号線**、**2番出口**:市場まで徒歩約5分。

@@ -31,7 +31,7 @@ updatedDate: 2026-12-02T06:30:00Z
 - **편의점**에도 기본 상비약(진통제, 소화제, 밴드)이 조금 있어요.
 - 밤늦게는 **공공심야약국** 표시가 있는 약국을 찾고, 심각하면 병원 응급실로 가세요.
 
-<figure class="photo"><img src="/photos/art-skincare-shelf.webp" alt="선반 위 스킨케어" loading="lazy" /><figcaption>선반 위 스킨케어. 일러스트: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-skincare-shelf-pick-4x5.webp" alt="K-뷰티 매장에서 스킨케어 고르기." loading="lazy" width="864" height="1080" /><figcaption>K-뷰티 매장에서 스킨케어 고르기. 일러스트: KChingu</figcaption></figure>
 
 ## 상황별로 뭘 살까
 

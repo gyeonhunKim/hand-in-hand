@@ -29,7 +29,7 @@ pubDate: 2026-12-01T13:15:00Z
 - 공항에서는 첫날 쓸 만큼만 조금 바꾸세요.
 - **깨끗하고 찢어지지 않은 유로 지폐**를 가져오세요. 낡거나 찢어진 지폐는 거절하는 곳이 있어요.
 
-<figure class="photo"><img src="/photos/art-subway-map.webp" alt="지하철로 이동하기" loading="lazy" /><figcaption>지하철로 이동하기. 일러스트: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-subway-gate-tap-4x5.webp" alt="개찰구에서 카드를 찍고, 나갈 때도 한 번 더." loading="lazy" width="864" height="1080" /><figcaption>개찰구에서 카드를 찍고, 나갈 때도 한 번 더. 일러스트: KChingu</figcaption></figure>
 
 ## ATM
 <b>"Global ATM"</b>이나 "해외 카드" 표시가 있는 기계를 찾으세요. 편의점, 지하철역, 은행에 있어요. 본국 은행 수수료와 ATM 수수료가 붙을 수 있으니, 자주 조금씩보다 한 번에 넉넉히 뽑으세요.

@@ -25,6 +25,8 @@ Nasi dengan isian (tuna mayo adalah yang paling klasik), dibungkus rumput laut. 
 
 Diucapkan *keom-na-myeon*. Minimarket Korea punya **dispenser air panas** dan meja-meja kecil, jadi kamu bisa makan langsung di sana, seperti mahasiswa Korea sungguhan tengah malam.
 
+<figure class="photo"><img src="/photos/art-ai-convenience-store-surprise-4x5.webp" alt="Rak camilan sepanjang ini biasa di minimarket Korea." loading="lazy" width="864" height="1080" /><figcaption>Rak camilan sepanjang ini biasa di minimarket Korea. Ilustrasi: KChingu</figcaption></figure>
+
 ## <span class="num">4</span> Apa pun yang ada tulisan 1+1 (원플러스원)
 
 Cari stiker **1+1** (beli satu, gratis satu) dan **2+1**. Orang Korea benar-benar merencanakan belanja camilan mereka berdasarkan promo ini. Yang paling sering ada adalah minuman.

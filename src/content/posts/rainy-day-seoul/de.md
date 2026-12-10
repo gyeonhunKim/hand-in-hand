@@ -28,6 +28,8 @@ Regen gehört dazu, vor allem in der sommerlichen Monsunzeit (**장마**, *jangm
 9. **Noraebang** (Karaoke-Räume): den ganzen Tag geöffnet; eine Stunde mit Freunden ist der beste Plan für einen verregneten Nachmittag.
 10. **Ein Kochkurs**: Mach Kimchi, Bibimbap oder Tteokbokki und iss es anschließend auf.
 
+<figure class="photo"><img src="/photos/art-ai-rainy-pojangmacha-4x5.webp" alt="Bei Regen haben Koreaner Lust auf Pajeon und Makgeolli." loading="lazy" width="864" height="1080" /><figcaption>Bei Regen haben Koreaner Lust auf Pajeon und Makgeolli. Illustration: KChingu</figcaption></figure>
+
 ## 🧖 Entspannt und gemütlich
 11. **Ein Jjimjilbang**: heiße Räume, warme Böden, Eier und Sikhye. Perfekt, wenn du nass und durchgefroren bist. 👉 [Jjimjilbang-Guide](/de/posts/jjimjilbang-guide/)
 12. **Eine Café-Tour**: Seoul hat Cafés für jede Stimmung: Brettspiel-Cafés, Buch-Cafés, Dessert-Cafés und in Seongsu Cafés in alten Fabriken.

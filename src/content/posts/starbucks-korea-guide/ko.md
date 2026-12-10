@@ -27,7 +27,7 @@ sources:
 
 이 밖에 양평DTR점, 더북한강R점, 대구종로고택점 등이 있어요. 영업시간과 메뉴는 방문 전 확인하세요.
 
-<figure class="photo"><img src="/photos/art-korean-table.webp" alt="밥, 찌개, 반찬이 놓인 한국식 밥상" loading="lazy" /><figcaption>밥, 찌개, 반찬이 놓인 한국식 밥상. 일러스트: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-rainy-cafe-latte-4x5.webp" alt="비 오는 카페 창가의 딸기라떼와 케이크." loading="lazy" width="864" height="1080" /><figcaption>비 오는 카페 창가의 딸기라떼와 케이크. 일러스트: KChingu</figcaption></figure>
 
 ## 3. 한국 한정 메뉴와 굿즈
 

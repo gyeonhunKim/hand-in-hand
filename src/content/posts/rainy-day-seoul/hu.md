@@ -28,6 +28,8 @@ Az eső előfordul, főleg a nyári monszun idején (**장마**, *jangma*, álta
 9. **Noraebang** (karaokeszobák): egész nap nyitva; egy óra a barátokkal a tökéletes esős délutáni program.
 10. **Főzőtanfolyam**: készíts kimchit, bibimbapot vagy tteokbokkit, aztán edd meg.
 
+<figure class="photo"><img src="/photos/art-ai-rainy-pojangmacha-4x5.webp" alt="Esőben a koreaiak pajeonra és makgeollira vágynak." loading="lazy" width="864" height="1080" /><figcaption>Esőben a koreaiak pajeonra és makgeollira vágynak. Illusztráció: KChingu</figcaption></figure>
+
 ## 🧖 Lassú és hangulatos
 11. **Jjimjilbang**: forró termek, meleg padló, tojás és sikhye. Tökéletes, ha vizes és fázós vagy. 👉 [Jjimjilbang útmutató](/hu/posts/jjimjilbang-guide/)
 12. **Kávézótúra**: Szöulban minden hangulathoz van kávézó: társasjátékos, könyves, desszertes, Seongsuban pedig régi gyárakban működők.

@@ -23,7 +23,7 @@ updatedDate: 2026-12-08T09:00:00Z
 - **백탁**（*baektak*）：泛白。「백탁 없음」＝不泛白
 - **워터프루프**：防水
 
-<figure class="photo"><img src="/photos/art-skincare-shelf.webp" alt="架上的保養品" loading="lazy" /><figcaption>架上的保養品。插畫：KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-skincare-shelf-pick-4x5.webp" alt="在韓妝貨架上挑保養品。" loading="lazy" width="864" height="1080" /><figcaption>在韓妝貨架上挑保養品。 插畫：KChingu</figcaption></figure>
 
 ## 在國內買要注意
 各國的化妝品法規不同，同一個品牌在不同市場可能賣不同配方。在國內買的話，請確認當地標示並向官方通路購買。

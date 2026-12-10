@@ -25,7 +25,7 @@ Tip: search in Korean (copy-paste the Korean name) for the best results.
 - **Korail Talk** (코레일톡) for KTX trains (there's also the English Korail website).
 - **SRT** for trains from Suseo station in southern Seoul.
 
-<figure class="photo"><img src="/photos/art-subway-map.webp" alt="Getting around by subway" loading="lazy" /><figcaption>Getting around by subway. Illustration: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-night-bus-phone-4x5.webp" alt="Texting on a night bus in Seoul." loading="lazy" width="864" height="1080" /><figcaption>Texting on a night bus in Seoul. Illustration: KChingu</figcaption></figure>
 
 ## Messaging: KakaoTalk
 Every Korean uses **KakaoTalk** (카카오톡). If you make Korean friends, they'll ask: **"카톡 있어요?"** (Do you have KakaoTalk?)

@@ -28,7 +28,7 @@ A las etiquetas de K-beauty les encanta un ingrediente estrella. Aquí te cuento
 - **미백** (*mibaek*): luminosidad (aclarante)
 - **주름 개선** (*jureum gaeseon*): cuidado de las arrugas
 
-<figure class="photo"><img src="/photos/art-skincare-shelf.webp" alt="Skincare on a shelf" loading="lazy" /><figcaption>Skincare on a shelf. Ilustración: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-skincare-shelf-pick-4x5.webp" alt="Eligiendo skincare en una estantería de K-beauty." loading="lazy" width="864" height="1080" /><figcaption>Eligiendo skincare en una estantería de K-beauty. Ilustración: KChingu</figcaption></figure>
 
 ## Elige el ingrediente según tu piel
 

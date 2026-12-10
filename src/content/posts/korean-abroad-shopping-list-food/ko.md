@@ -28,7 +28,7 @@ pubDate: 2026-12-01T18:50:00Z
 - <a href="https://www.coupang.com/vp/products/8411110424" rel="sponsored nofollow noopener" target="_blank">국대떡볶이 실온보관 밀떡</a>: 냉장 안 해도 돼서 캐리어에 딱이에요.
 - <a href="https://link.coupang.com/a/i8u6g8UZ6y" rel="sponsored nofollow noopener" target="_blank">엽떡 스타일 떡볶이 분말 소스</a>: 물과 떡만 넣으면 집에서 그 맛.
 
-<figure class="photo"><img src="/photos/art-korean-table.webp" alt="밥, 찌개, 반찬이 놓인 한국식 밥상" loading="lazy" /><figcaption>밥, 찌개, 반찬이 놓인 한국식 밥상. 일러스트: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-budapest-ramen-window-4x5.webp" alt="부다페스트 집에서 라면과 김치. 캐리어가 음식으로 꽉 차서 돌아오는 이유." loading="lazy" width="864" height="1080" /><figcaption>부다페스트 집에서 라면과 김치. 캐리어가 음식으로 꽉 차서 돌아오는 이유. 일러스트: KChingu</figcaption></figure>
 
 ## 🥣 즉석국 (비장의 무기)
 - <a href="https://www.coupang.com/vp/products/9067739113" rel="sponsored nofollow noopener" target="_blank">오뚜기 블럭국 3종 세트</a>: 미역국, 북엇국, 시래기된장국. 뜨거운 물만 부으면 끝.

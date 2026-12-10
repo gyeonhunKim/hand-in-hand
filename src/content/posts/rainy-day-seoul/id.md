@@ -28,6 +28,8 @@ Hujan itu pasti datang, apalagi saat musim hujan musim panas (**장마**, *jangm
 9. **Noraebang** (ruang karaoke): buka sepanjang hari; satu jam bersama teman adalah rencana terbaik untuk sore yang hujan.
 10. **Kelas memasak**: buat kimchi, bibimbap, atau tteokbokki, lalu makan hasilnya.
 
+<figure class="photo"><img src="/photos/art-ai-rainy-pojangmacha-4x5.webp" alt="Saat hujan, orang Korea ingin makan pajeon dengan makgeolli." loading="lazy" width="864" height="1080" /><figcaption>Saat hujan, orang Korea ingin makan pajeon dengan makgeolli. Ilustrasi: KChingu</figcaption></figure>
+
 ## 🧖 Santai dan nyaman
 11. **Jjimjilbang**: ruangan panas, lantai hangat, telur, dan sikhye. Pas banget saat kamu basah dan kedinginan. 👉 [Panduan jjimjilbang](/id/posts/jjimjilbang-guide/)
 12. **Keliling kafe**: Seoul punya kafe untuk setiap suasana hati: kafe board game, kafe buku, kafe dessert, dan di Seongsu, kafe di bekas pabrik.

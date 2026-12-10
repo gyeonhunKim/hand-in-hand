@@ -29,7 +29,7 @@ eSIMは、スマホにダウンロードして使うデジタルSIMです。プ�
 - **おすすめ:** 長期滞在の方や、**韓国の010番号**がほしい方。韓国のアプリやサイトには、本人確認のために韓国の電話番号を求めるものがあります。
 - **デメリット:** (SIMスロットが2つあるスマホでなければ)普段のSIMを入れ替える必要があります。到着後のカウンターが混むこともあります。
 
-<figure class="photo"><img src="/photos/art-subway-map.webp" alt="Getting around by subway" loading="lazy" /><figcaption>Getting around by subway. イラスト: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-night-bus-phone-4x5.webp" alt="夜のバスでメッセージ中。" loading="lazy" width="864" height="1080" /><figcaption>夜のバスでメッセージ中。 イラスト: KChingu</figcaption></figure>
 
 ## 方法3:ポケットWi-Fi(グループや家族向け)
 空港でレンタルして持ち歩く小型ルーターです。

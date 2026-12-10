@@ -28,7 +28,7 @@ words: [saengil-cafe]
 - **테마 카페:** 보드게임, 동물, 캐릭터, 사진
 - **생일카페:** 아이돌 생일에 팬이 카페를 꾸미고 컵홀더를 나눠 줘요. [생일카페](/ko/learn/saengil-cafe/)
 
-<figure class="photo"><img src="/photos/art-korean-table.webp" alt="밥, 찌개, 반찬이 놓인 한국식 밥상" loading="lazy" /><figcaption>밥, 찌개, 반찬이 놓인 한국식 밥상. 일러스트: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-rainy-cafe-latte-4x5.webp" alt="비 오는 카페 창가의 딸기라떼와 케이크." loading="lazy" width="864" height="1080" /><figcaption>비 오는 카페 창가의 딸기라떼와 케이크. 일러스트: KChingu</figcaption></figure>
 
 ## 매너
 

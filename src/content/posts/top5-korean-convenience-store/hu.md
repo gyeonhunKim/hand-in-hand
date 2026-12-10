@@ -25,6 +25,8 @@ Rizs, töltelék (a klasszikus a tonhalas majonéz), tengeri algába csomagolva.
 
 Úgy ejtsd: *keom-na-myeon*. A koreai kisboltokban van **forróvíz-adagoló** és kis asztalok, így helyben meg tudod enni, mint egy igazi koreai diák éjfélkor.
 
+<figure class="photo"><img src="/photos/art-ai-convenience-store-surprise-4x5.webp" alt="Ilyen hosszú nasipolc teljesen átlagos egy koreai éjjel-nappaliban." loading="lazy" width="864" height="1080" /><figcaption>Ilyen hosszú nasipolc teljesen átlagos egy koreai éjjel-nappaliban. Illusztráció: KChingu</figcaption></figure>
+
 ## <span class="num">4</span> Bármi, amin 1+1 (원플러스원) van
 
 Keresd az **1+1** (végy egyet, kapsz egyet ingyen) és a **2+1** matricákat. A koreaiak tényleg ezek köré tervezik a nasivásárlásaikat. Leggyakrabban italokon találod őket.

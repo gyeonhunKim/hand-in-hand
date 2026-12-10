@@ -25,6 +25,8 @@ Arroz con un relleno (el clásico es atún con mayonesa), envuelto en alga. **El
 
 Se pronuncia *keom-na-myeon*. Las tiendas de conveniencia coreanas tienen **dispensadores de agua caliente** y mesitas, así que puedes comer allí mismo, como un auténtico estudiante coreano a medianoche.
 
+<figure class="photo"><img src="/photos/art-ai-convenience-store-surprise-4x5.webp" alt="Pasillos de snacks así de largos son lo normal en una tienda de conveniencia coreana." loading="lazy" width="864" height="1080" /><figcaption>Pasillos de snacks así de largos son lo normal en una tienda de conveniencia coreana. Ilustración: KChingu</figcaption></figure>
+
 ## <span class="num">4</span> Cualquier cosa con 1+1 (원플러스원)
 
 Busca las etiquetas de **1+1** (compra uno y llévate otro gratis) y **2+1**. Los coreanos planean de verdad sus compras de snacks en función de ellas. Lo más habitual son las bebidas.

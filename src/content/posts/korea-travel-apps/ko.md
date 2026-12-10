@@ -26,7 +26,7 @@ updatedDate: 2026-12-02T06:30:00Z
 - KTX는 **코레일톡**(영어 코레일 웹사이트도 있어요).
 - 서울 남쪽 **수서역**에서 출발하는 기차는 **SRT** 앱.
 
-<figure class="photo"><img src="/photos/art-subway-map.webp" alt="지하철로 이동하기" loading="lazy" /><figcaption>지하철로 이동하기. 일러스트: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-night-bus-phone-4x5.webp" alt="밤 버스에서 카톡 중." loading="lazy" width="864" height="1080" /><figcaption>밤 버스에서 카톡 중. 일러스트: KChingu</figcaption></figure>
 
 ## 메신저: 카카오톡
 한국 사람은 모두 **카카오톡**을 써요. 한국 친구를 사귀면 이렇게 물어볼 거예요: **"카톡 있어요?"**

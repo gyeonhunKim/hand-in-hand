@@ -27,7 +27,7 @@ Dari **오케이** (okei). Kalau mau lebih semangat, diulang: **ㅇㅋㅇㅋ**.
 
 Dari **리얼** (rieol), "real". Pakai untuk setuju banget: kalau seseorang bilang drama ini yang terbaik tahun ini, kamu balas **ㄹㅇ** = "bener banget".
 
-<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Ilustrasi: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-night-bus-phone-4x5.webp" alt="Mengirim pesan di bus malam di Seoul." loading="lazy" width="864" height="1080" /><figcaption>Mengirim pesan di bus malam di Seoul. Ilustrasi: KChingu</figcaption></figure>
 
 ## <span class="num">4</span> ㄱㅅ: makasih
 

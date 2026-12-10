@@ -27,7 +27,7 @@ words: ["eungeung", "okei", "rieol", "gamsa", "yuyu"]
 
 **리얼**(rieol)、「リアル」から来ています。強く同意したいときに使います。たとえば誰かが「このドラマは今年一番だよ」と言ったら、**ㄹㅇ** と返せば「ほんとそれ」という意味になります。
 
-<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. イラスト: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-night-bus-phone-4x5.webp" alt="夜のバスでメッセージ中。" loading="lazy" width="864" height="1080" /><figcaption>夜のバスでメッセージ中。 イラスト: KChingu</figcaption></figure>
 
 ## <span class="num">4</span> ㄱㅅ:ありがとう
 

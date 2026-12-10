@@ -25,6 +25,8 @@ Reis, eine Füllung (Thunfisch-Mayo ist der Klassiker), eingewickelt in Seetang.
 
 Ausgesprochen *keom-na-myeon*. Koreanische Convenience Stores haben **Heißwasserspender** und kleine Tische, du kannst also gleich dort essen, wie ein echter koreanischer Student um Mitternacht.
 
+<figure class="photo"><img src="/photos/art-ai-convenience-store-surprise-4x5.webp" alt="So lange Snackregale sind in koreanischen Convenience Stores normal." loading="lazy" width="864" height="1080" /><figcaption>So lange Snackregale sind in koreanischen Convenience Stores normal. Illustration: KChingu</figcaption></figure>
+
 ## <span class="num">4</span> Alles mit 1+1 (원플러스원)
 
 Achte auf Aufkleber mit **1+1** (eins kaufen, eins gratis dazu) und **2+1**. Koreaner planen ihre Snack-Einkäufe tatsächlich um diese Angebote herum. Am häufigsten gibt es sie bei Getränken.

@@ -25,7 +25,7 @@ updatedDate: 2026-12-07T18:00:00Z
 ## <span class="num">4</span> 노트북: laptop
 종이 노트는 **공책**.
 
-<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="말풍선" loading="lazy" /><figcaption>말풍선. 일러스트: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-goguma-saida-woman-4x5.webp" alt="답답한 전개는 고구마, 속 시원한 한 방은 사이다." loading="lazy" width="864" height="1080" /><figcaption>답답한 전개는 고구마, 속 시원한 한 방은 사이다. 일러스트: KChingu</figcaption></figure>
 
 ## <span class="num">5</span> 원룸: studio flat
 혼자 사는 젊은 사람들의 시작, K-드라마 절반의 배경.

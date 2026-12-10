@@ -83,7 +83,7 @@ Kérdezd meg tőle: **"요즘 썸 타는 사람 있어?"** (*yojeum sseom taneun
 
 ## 1. rész: Klasszikus csajozós és pasizós mondatok
 
-<figure class="photo"><img src="/photos/art-convenience-store-night.webp" alt="Éjszakai kisbolt" width="1200" height="800" loading="lazy" /><figcaption>Késő éjjel, poharas ramen, „csak még egy pohárral”: a koreai flört gyakori díszlete. Illusztráció: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-store-ramen-rain-window-4x5.webp" alt="Poharas ramyeon, háromszög kimbap és banántej egy esős éjjel-nappali ablakánál" width="864" height="1080" width="1200" height="800" loading="lazy" /><figcaption>Késő éjjel, poharas ramen, „csak még egy pohárral”: a koreai flört gyakori díszlete. Illusztráció: KChingu</figcaption></figure>
 
 <div class="nuance" data-tone="flirty">
 <p class="nu-k">우리 집 고양이 보러 갈래? <span>„Megnézed a macskámat?”</span></p>

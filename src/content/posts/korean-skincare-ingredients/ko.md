@@ -29,7 +29,7 @@ updatedDate: 2026-12-02T07:40:00Z
 | 잔주름 | 레티놀, 펩타이드, 인삼 | **주름 개선** |
 | 유분, 모공 | BHA, 티트리 | **모공** |
 
-<figure class="photo"><img src="/photos/art-skincare-shelf.webp" alt="선반 위 스킨케어" loading="lazy" /><figcaption>선반 위 스킨케어. 일러스트: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-skincare-shelf-pick-4x5.webp" alt="K-뷰티 매장에서 스킨케어 고르기." loading="lazy" width="864" height="1080" /><figcaption>K-뷰티 매장에서 스킨케어 고르기. 일러스트: KChingu</figcaption></figure>
 
 ## 한국 사람들이 바르는 순서
 

@@ -31,7 +31,7 @@ words: ["eungeung", "okei", "rieol", "gamsa", "yuyu"]
 
 **감사**에서 왔어요. 편한 사이에서만 써요. 윗사람이나 상사에게는 **감사합니다**를 끝까지 쳐 주세요.
 
-<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="말풍선" loading="lazy" /><figcaption>말풍선. 일러스트: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-night-bus-phone-4x5.webp" alt="밤 버스에서 카톡 중." loading="lazy" width="864" height="1080" /><figcaption>밤 버스에서 카톡 중. 일러스트: KChingu</figcaption></figure>
 
 ## <span class="num">5</span> ㅠㅠ: 우는 표정
 

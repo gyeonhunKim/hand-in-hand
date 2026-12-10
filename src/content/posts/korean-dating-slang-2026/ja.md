@@ -83,7 +83,7 @@ sources:
 
 ## 第1部：定番の口説き文句、本当の意味
 
-<figure class="photo"><img src="/photos/art-convenience-store-night.webp" alt="夜のコンビニ" width="1200" height="800" loading="lazy" /><figcaption>深夜、カップラーメン、「もう一杯だけ」。韓国式の口説きの定番シーン。イラスト：KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-store-ramen-rain-window-4x5.webp" alt="雨の日のコンビニの窓際に、カップラーメンとおにぎりとバナナ牛乳" width="864" height="1080" width="1200" height="800" loading="lazy" /><figcaption>深夜、カップラーメン、「もう一杯だけ」。韓国式の口説きの定番シーン。イラスト：KChingu</figcaption></figure>
 
 <div class="nuance" data-tone="flirty">
 <p class="nu-k">우리 집 고양이 보러 갈래? <span>ウリ チプ コヤンイ ボロ カルレ？ · 「うちの猫見ていく？」</span></p>
