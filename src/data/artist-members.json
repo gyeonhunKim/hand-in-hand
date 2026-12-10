@@ -520,6 +520,13 @@
     "ko": "윤채",
     "born": "2007-12-06"
    }
+  ],
+  "cortis": [
+   {"name": "James", "ko": "제임스", "born": "2005-10-14"},
+   {"name": "Juhoon", "ko": "주훈", "born": "2008-01-03"},
+   {"name": "Martin", "ko": "마틴", "born": "2008-03-20"},
+   {"name": "Seonghyeon", "ko": "성현", "born": "2009-01-13"},
+   {"name": "Keonho", "ko": "건호", "born": "2009-02-14"}
   ]
  }
 }

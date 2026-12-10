@@ -31,7 +31,11 @@ For Korean viewers, that's what feels fresh. The songs and the visuals have the 
 ## Their first year
 - **February 2026:** they headlined the **NBA Crossover Concert Series** at the Los Angeles Convention Center during All-Star weekend, the first K-pop act to do so.
 - **March 2026:** **Best New Artist (K-pop)** at the **iHeartRadio Music Awards** in Los Angeles, their first US award, about seven months after debut.
-- Through 2026, more rookie awards and festival stages, and a big jump in fans outside Korea.
+- **April 2026:** **“REDRED”**, the title song of the 2nd mini album *GREENGREEN* (May), tops Melon and stays at No. 1 on Apple Music Korea for months; GREENGREEN debuts at No. 3 on the Billboard 200.
+- **July–August 2026:** first tour, *PUT YOUR PHONE DOWN*, from Incheon to North America.
+- **November 2026:** their first **daesang** (grand prize): Record of the Year at the Melon Music Awards and Song of the Year at MAMA, both for REDRED.
+
+Members and birthdays: James (14 Oct 2005), Juhoon (3 Jan 2008), Martin (20 Mar 2008, leader), Seonghyeon (13 Jan 2009), Keonho (14 Feb 2009). Fandom: **COER**. 👉 The full story of the song, who writes and who choreographs: [CORTIS “REDRED” explained](/posts/cortis-redred-members-guide/).
 
 Not bad for a group that was still a rookie a year ago. 🏆
 
@@ -39,9 +43,10 @@ Not bad for a group that was still a rookie a year ago. 🏆
 Here's my view as a Korean: CORTIS feel **natural**. They joke around, they look like they enjoy what they do, and their music doesn't try too hard. Korean viewers have watched many perfect, polished groups; a group that feels relaxed and creative stands out. People also enjoy watching young members grow up in public, and many Korean fans "raise" a rookie group like this from the start.
 
 ## Where to start
-1. **"What You Want"**: the debut, the clearest picture of who they are.
-2. The **"Color Outside the Lines"** EP from start to finish.
-3. Their behind-the-scenes clips on the official channels: it's where you see them making their own videos.
+1. **"REDRED"** (2026): the hit of their year.
+2. **"What You Want"**: the debut, the clearest picture of who they are.
+3. The **"Color Outside the Lines"** EP from start to finish.
+4. Their behind-the-scenes clips on the official channels: it's where you see them making their own videos.
 
 👉 Catch up on the whole year: [K-pop in 2026: the year in review](/posts/kpop-2026-year-in-review/) · New to fan words? [Top 5 K-pop fan words](/posts/top5-kpop-fan-words/)
 
