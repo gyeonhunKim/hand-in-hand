@@ -80,7 +80,7 @@ def frame_hook(s, t, dur):
         d.text((62, y), ln, font=F('Black', 104), fill=INK); y += 118
     d.text((64, y + 6), s['sub'], font=F('Black', 60), fill=acc); y += 92
     d.text((64, y + 6), s['meta'], font=F('SemiBold', 40), fill=GREY)
-    d.text((64, 1580), 'Photos: Korea Tourism Organization (KOGL Type 1)' if s.get('hook_grid') else credit(s['hook_photo']), font=F('SemiBold', 24), fill=GREY)
+    d.text((64, H - 340 if H > 1500 else H - 52), 'Photos: Korea Tourism Organization (KOGL Type 1)' if s.get('hook_grid') else credit(s['hook_photo']), font=F('SemiBold', 24), fill=GREY)
     return img
 
 def frame_stop(s, i, st, t, dur):
@@ -111,7 +111,7 @@ def frame_stop(s, i, st, t, dur):
         L.rounded_rectangle((64, y, 64 + w + 56, y + 66), 33, outline=col(acc), width=3)
         L.text((92, y + 13), txt, font=f, fill=col(acc))
     img.paste(lay, (0, 0), lay)
-    d.text((64, 1580), credit(st['photo']), font=F('SemiBold', 24), fill=GREY)
+    d.text((64, H - 340 if H > 1500 else H - 52), credit(st['photo']), font=F('SemiBold', 24), fill=GREY)
     return img
 
 _thumbs = {}
@@ -119,17 +119,18 @@ def frame_recap(s, t, dur):
     img = Image.new('RGB', (W, H), CREAM); d = ImageDraw.Draw(img); acc = tuple(s['accent'])
     d.text((64, 112), s['kicker'], font=F('Bold', 34), fill=acc)
     d.text((62, 176), s['recap_title'], font=F('Black', 88), fill=INK)
-    y = 330
+    y = 330; th, rh = (168, 196) if H > 1500 else (124, 148)
     for k, st in enumerate(s['stops']):
         a = ease((t - 0.12 * k) / 0.3)
-        if a <= 0: y += 196; continue
-        if st['photo'] not in _thumbs:
-            _thumbs[st['photo']] = cover(photo(st['photo']), 168, 168, 1.0, *st.get('focus', (0.5, 0.5)))
-        x = 64 + round(30 * (1 - a))
-        img.paste(_thumbs[st['photo']], (x, y), mask(168, 168, 28))
-        d.text((x + 200, y + 22), st['time'], font=F('Black', 44), fill=acc)
-        d.text((x + 200, y + 80), st['short'], font=F('Black', 54), fill=INK)
-        y += 196
+        if a <= 0: y += rh; continue
+        tk = (st['photo'], th)
+        if tk not in _thumbs:
+            _thumbs[tk] = cover(photo(st['photo']), th, th, 1.0, *st.get('focus', (0.5, 0.5)))
+        x = 64 + round(30 * (1 - a)); ty = (th - 130) // 2
+        img.paste(_thumbs[tk], (x, y), mask(th, th, 28))
+        d.text((x + th + 32, y + ty + 4), st['time'], font=F('Black', 44), fill=acc)
+        d.text((x + th + 32, y + ty + 62), st['short'], font=F('Black', 54), fill=INK)
+        y += rh
     y += 24
     d.text((64, y), s['question'], font=F('Black', 54), fill=INK)
     d.text((64, y + 84), s['cta'], font=F('Bold', 42), fill=acc)
@@ -171,5 +172,20 @@ def main():
     for f in (silent, aw, bgw): f.unlink(missing_ok=True)
     print(out, f'{total:.1f}s')
 
+
+
+def carousel(sid, outdir):
+    """IG carousel (1080x1350): cover, one slide per stop, recap. python3 tools/make_route_short.py --carousel <id> <dir>"""
+    global H, CY, CH
+    s = json.load(open(ROOT / 'tools/route_shorts.json'))[sid]
+    H, CY, CH = 1350, 196, 600
+    out = pathlib.Path(outdir); out.mkdir(parents=True, exist_ok=True)
+    def crop(im):  # drop the empty lower area / credit line position used by the 9:16 layout
+        return im
+    slides = [frame_hook(s, 0, 1)] + [frame_stop(s, i + 1, st, 1, 1) for i, st in enumerate(s['stops'])] + [frame_recap(s, 9, 1)]
+    for k, im in enumerate(slides, 1):
+        im.save(out / f'{k:02d}.jpg', quality=92)
+    print(out, len(slides))
+
 if __name__ == '__main__':
-    main()
+    carousel(sys.argv[2], sys.argv[3]) if sys.argv[1] == '--carousel' else main()
