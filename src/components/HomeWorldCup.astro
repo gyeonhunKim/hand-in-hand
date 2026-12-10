@@ -22,7 +22,7 @@ const cr = (p: any) => (p?.src ? `📷 ${p.author} / Wikimedia Commons, ${p.lice
 const members = inGame.flatMap((a) => lineups[a.id].map((m) => { const i = `${a.id}--${biasSlug(m.name)}`, p = PH[i]; return [i, ko ? m.ko : m.name, ko ? a.ko : a.name, BIAS_COLORS[a.id] ?? '#e0407a', a.kind, p?.src ?? '', cr(p), 1]; }));
 const starRows = (['female-stars', 'male-stars'] as const).flatMap((k) => ((stars as any)[k] as any[]).map((x) => [`star--${x.id}`, ko ? x.ko : x.name, ko ? x.ko_known : x.en_known, BIAS_COLORS[k] ?? '#e0407a', k === 'female-stars' ? 'girl' : 'boy', x.photo?.src ?? '', cr(x.photo), 0]));
 const total = members.length + starRows.length;
-const T = { wins: tx('👑 {n}%', '👑 {n}%'), month: tx('This month', '이번 달'), all: tx('All time', '전체 기간'), empty: tx('Be the first to crown #1!', '첫 1등을 정해 주세요!') };
+const T = { wins: tx('👑 {c} wins', '👑 {c}회 우승'), win1: tx('👑 1 win', '👑 1회 우승'), month: tx('This month', '이번 달'), all: tx('All time', '전체 기간'), empty: tx('Be the first to crown #1!', '첫 1등을 정해 주세요!') };
 ---
 <section class="hwc" aria-labelledby="hwc-h">
   <header class="hwc-head">
@@ -91,7 +91,7 @@ const T = { wins: tx('👑 {n}%', '👑 {n}%'), month: tx('This month', '이번 
         if (m) {
           li.style.setProperty('--c', m[3]);
           const av = el('span', 'av'); if (m[5]) { const img = el('img'); img.src = m[5]; img.alt = ''; img.loading = 'lazy'; img.title = m[6]; av.append(img); } else av.textContent = [...m[1]][0];
-          const tx = el('span', 'tx'); tx.append(el('b', '', m[1]), el('small', '', m[2]), ...(s?.games ? [el('small', 'w', D.T.wins.replace('{n}', String(Math.round((100 * hit[1]) / s.games))))] : [])); // share only, no raw counts (owner 12-10)
+          const tx = el('span', 'tx'); tx.append(el('b', '', m[1]), el('small', '', m[2]), el('small', 'w', (hit[1] === 1 ? D.T.win1 : D.T.wins).replace('{c}', String(hit[1])))); // win count (owner 12-10); the % is on /kpop-bias-game/
           li.append(medal, av, tx);
         } else { li.className = 'empty'; li.append(medal, el('span', 'av', '?'), el('span', 'tx', p === 0 ? D.T.empty : '—')); }
         ol.append(li);

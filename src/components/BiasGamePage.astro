@@ -69,14 +69,15 @@ const T = {
   hub: tx('All about {g}', '{g} 모아 보기'),
   write: tx('Write “{k}” in Korean', '“{k}” 따라 쓰기'),
   rate: tx('1:1 win rate', '1:1 승률'),
-  champStat: tx('Fans worldwide: wins {w}% of world cups · 1:1 win rate {r}%', '전 세계 팬 기준: 우승 비율 {w}% · 1:1 승률 {r}%'),
+  champStat: tx('Fans worldwide: 👑 {c} wins ({w}% of world cups) · 1:1 win rate {r}%', '전 세계 팬 기준: 👑 {c}회 우승 (우승 비율 {w}%) · 1:1 승률 {r}%'),
+  winsN: tx('👑 {c} wins', '👑 {c}회 우승'), win1: tx('👑 1 win', '👑 1회 우승'),
   champFirst: tx('You are one of the first to crown {n}. 👑', '{n}을(를) 우승시킨 첫 팬 중 한 명이에요. 👑'),
   resume: tx('Unfinished world cup: {set}, {r} ({d}/{t} picks)', '하던 월드컵이 있어요: {set}, {r} ({d}/{t}번 선택)'),
   imgTitle: tx('K-POP BIAS WORLD CUP', 'K팝 최애 월드컵'),
   imgMy: tx('MY BIAS', '나의 최애'),
   runner: tx('Runner-up', '준우승'), semi: tx('Semi-finals', '4강'),
   noData: tx('No results for this period yet. Finish a world cup to put your bias on the board!', '아직 이 기간 결과가 없어요. 월드컵을 끝까지 해서 첫 순위를 만들어 주세요!'),
-  basis: tx('Based on world cups finished by fans worldwide.', '전 세계 팬들이 끝낸 월드컵 기준.'),
+  basis: tx('Based on {g} finished world cups.', '완료된 월드컵 {g}판 기준.'),
   few: tx('Still only a few results, so the order changes fast.', '아직 결과가 적어서 순위가 빨리 바뀌어요.'),
   sets: { 'mix-girl': tx('Girl groups', '걸그룹'), 'mix-boy': tx('Boy groups', '보이그룹'), 'mix-all': tx('Everyone', '전체') } as Record<string, string>,
 };
@@ -211,7 +212,7 @@ const data = { groups: groups.map((g) => ({ ...g, h: g.hub ? href(lang, `artist/
         </select>
       </div>
       <table class="bg-table" data-rank-table hidden>
-        <thead><tr><th>#</th><th>{tx('Member', '멤버')}</th><th>{tx('Win share', '우승 비율')}</th><th>{tx('1:1 win rate', '1:1 승률')}</th></tr></thead>
+        <thead><tr><th>#</th><th>{tx('Member', '멤버')}</th><th>{tx('Wins', '우승')}</th><th>{tx('1:1 win rate', '1:1 승률')}</th></tr></thead>
         <tbody data-rank-body></tbody>
       </table>
       <p class="note" data-rank-note>{tx('Loading the ranking…', '랭킹을 불러오는 중…')}</p>
@@ -443,7 +444,7 @@ const data = { groups: groups.map((g) => ({ ...g, h: g.hub ? href(lang, `artist/
     bracket();
     // How fans worldwide crowned this member (all time), before this game is counted.
     const sAll = stats.all, wins = sAll?.wins?.[w.i] ?? 0, rate = rateOf(w.i);
-    $('[data-champ-stat]').textContent = !sAll ? '' : sAll.games >= 10 && wins ? T.champStat.replace('{w}', String(pct(wins, sAll.games))).replace('{r}', String(rate ?? '–')) : T.champFirst.replace('{n}', mName(w));
+    $('[data-champ-stat]').textContent = !sAll ? '' : wins ? T.champStat.replace('{c}', String(wins)).replace('{w}', String(pct(wins, sAll.games))).replace('{r}', String(rate ?? '–')) : T.champFirst.replace('{n}', mName(w));
     result.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'start' });
     confetti(color(w));
     submit();
@@ -575,13 +576,13 @@ const data = { groups: groups.map((g) => ({ ...g, h: g.hub ? href(lang, `artist/
       td().textContent = String(k + 1);
       const who = td(); who.append(avatar(r.m)); const a = document.createElement(r.m.p ? 'a' : 'b'); a.textContent = mName(r.m); if (r.m.p) (a as HTMLAnchorElement).href = `${D.post}${r.m.p}/`;
       const sm = document.createElement('small'); sm.textContent = label(r.m); who.append(a, sm);
-      const bar = td(); const sp = document.createElement('span'); sp.className = 'bar'; sp.style.setProperty('--w', String(share)); sp.style.setProperty('--c', color(r.m)); bar.append(sp, `${share}%`);
+      const bar = td(); const sp = document.createElement('span'); sp.className = 'bar'; sp.style.setProperty('--w', String(share)); sp.style.setProperty('--c', color(r.m)); bar.append(sp, `${share}%`); if (r.wins) { const c = document.createElement('small'); c.className = 'cnt'; c.textContent = (r.wins === 1 ? T.win1 : T.winsN).replace('{c}', String(r.wins)); bar.append(c); }
       td().textContent = r.played ? `${pct(r.won, r.played)}%` : '–';
       body.append(tr);
     });
     table.hidden = rows.length === 0;
     more.hidden = rows.length <= shownRows;
-    note.textContent = rows.length === 0 ? T.noData : `${T.basis}${s.games < 30 ? ' ' + T.few : ''}`; // no raw game count (owner 12-10)
+    note.textContent = rows.length === 0 ? T.noData : `${T.basis.replace('{g}', String(s.games))}${s.games < 30 ? ' ' + T.few : ''}`;
   }
   $$<HTMLButtonElement>('[data-period]').forEach((b) => b.addEventListener('click', () => {
     period = b.dataset.period!; shownRows = 20;
@@ -749,6 +750,7 @@ const data = { groups: groups.map((g) => ({ ...g, h: g.hub ? href(lang, `artist/
   .bg-table :global(td:nth-child(2) a), .bg-table :global(td:nth-child(2) b) { font-weight: 800; display: block; color: var(--text); }
   .bg-table :global(td:nth-child(2) small) { color: var(--muted); }
   .bg-table :global(td:nth-child(3)) { width: 112px; white-space: nowrap; font-weight: 800; }
+  .bg-table :global(td:nth-child(3) .cnt) { display: block; font-size: .78rem; color: var(--muted); font-weight: 700; margin-top: 2px; }
   .bg-table :global(td:nth-child(4)) { width: 64px; text-align: right; }
   .bg-table th:nth-child(4) { text-align: right; }
   .bg-table :global(.bar) { display: inline-block; vertical-align: middle; height: 8px; width: calc(var(--w) * .6px); min-width: 3px; border-radius: 4px; background: var(--c); margin-right: 6px; }
