@@ -33,7 +33,7 @@ sources:
 
 ほかにも、楊平(ヤンピョン)DTR、ザ・北漢江(ブッカンガン)R、大邱鍾路古宅(伝統家屋の店舗)などがあります。営業時間やメニューは変わるので、行く前に確認してください。
 
-<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. イラスト: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-rainy-cafe-latte-4x5.webp" alt="雨のカフェの窓際で、いちごラテとケーキ。" loading="lazy" width="864" height="1080" /><figcaption>雨のカフェの窓際で、いちごラテとケーキ。 イラスト: KChingu</figcaption></figure>
 
 ## 3. 韓国限定のメニューとグッズ
 

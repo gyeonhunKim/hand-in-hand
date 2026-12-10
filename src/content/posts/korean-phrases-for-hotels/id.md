@@ -58,7 +58,7 @@ Kebanyakan hotel menyimpan tas gratis sebelum check-in dan setelah check-out. Di
 
 **안 돼요** (*an dwaeyo*) = "tidak berfungsi" adalah frasa paling berguna di sini: tinggal taruh bendanya di depannya.
 
-<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Ilustrasi: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-guesthouse-checkin-4x5.webp" alt="Check-in di guesthouse kecil." loading="lazy" width="864" height="1080" /><figcaption>Check-in di guesthouse kecil. Ilustrasi: KChingu</figcaption></figure>
 
 ## Check-out
 

@@ -45,7 +45,7 @@ This is the one thing everyone wants to try. The riverside convenience stores (G
 
 **Honest Korean tip:** the magic isn't the noodles (it's the same ramyeon as at home), it's eating them outdoors with the river view. Pick a spicy classic like Shin Ramyun if you like heat. 👉 [Our ramyeon picks](/posts/korean-owner-ramyeon-picks/)
 
-<figure class="photo"><img src="/photos/art-han-river-night.webp" alt="An illustration of the Han River at night with lit bridges" loading="lazy" /><figcaption>Illustration: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-han-river-picnic-4x5.webp" alt="Chicken and drinks on a mat by the Han River at sunset." loading="lazy" width="864" height="1080" /><figcaption>Chicken and drinks on a mat by the Han River at sunset. Illustration: KChingu</figcaption></figure>
 
 ## Chimaek by the river: delivery zones 🍗🍺
 

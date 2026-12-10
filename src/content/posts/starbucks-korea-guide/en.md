@@ -33,7 +33,7 @@ Starbucks Korea has a set of **region-themed stores**. Two easy ones from Seoul:
 
 Others include the Yangpyeong DTR, The Bukhangang R and Daegu Jongno Gotaek (in a traditional house). Hours and menus change, so check before you go.
 
-<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. Illustration: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-rainy-cafe-latte-4x5.webp" alt="A strawberry latte and cake by a rainy café window." loading="lazy" width="864" height="1080" /><figcaption>A strawberry latte and cake by a rainy café window. Illustration: KChingu</figcaption></figure>
 
 ## 3. Korea-only menus and merch
 

@@ -26,7 +26,7 @@ pubDate: 2026-12-21T05:00:00Z
 
 En Corea, la charla casual suele empezar con el clima: **오늘 날씨 좋네요!** (*oneul nalssi jonneyo!*, ¡Qué buen tiempo hace hoy!). Y en invierno oirás mucho **너무 추워요!**. **시원해요** es mágico: significa fresco de forma agradable, ¡pero los coreanos también lo dicen después de tomar una sopa caliente!
 
-<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Ilustración: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-rainy-cafe-latte-4x5.webp" alt="Un latte de fresa y tarta junto a la ventana de un café en un día de lluvia." loading="lazy" width="864" height="1080" /><figcaption>Un latte de fresa y tarta junto a la ventana de un café en un día de lluvia. Ilustración: KChingu</figcaption></figure>
 
 ## El clima de Corea según la estación
 

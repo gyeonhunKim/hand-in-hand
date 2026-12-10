@@ -26,7 +26,7 @@ Bagaimana cuaca di tempatmu? Simpan chart ini, bagikan ke teman belajarmu, dan l
 
 Basa-basi orang Korea sering dimulai dengan membahas cuaca: **오늘 날씨 좋네요!** (*oneul nalssi jonneyo!*, Cuacanya bagus hari ini!). Dan di musim dingin kamu akan sering mendengar **너무 추워요!** **시원해요** itu ajaib: artinya sejuk yang nyaman, tapi orang Korea juga mengucapkannya setelah makan sup panas!
 
-<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Ilustrasi: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-rainy-cafe-latte-4x5.webp" alt="Latte stroberi dan kue di jendela kafe saat hujan." loading="lazy" width="864" height="1080" /><figcaption>Latte stroberi dan kue di jendela kafe saat hujan. Ilustrasi: KChingu</figcaption></figure>
 
 ## Cuaca Korea per musim
 

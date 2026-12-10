@@ -45,7 +45,7 @@ K드라마에 꼭 나오는 장면: 밤 강가 돗자리, 김 나는 컵라면, 
 
 **솔직한 팁:** 맛의 비밀은 라면이 아니라(집에서 먹는 그 라면) 강을 보며 밖에서 먹는다는 거예요. 👉 [한국인의 라면 추천](/ko/posts/korean-owner-ramyeon-picks/)
 
-<figure class="photo"><img src="/photos/art-han-river-night.webp" alt="불 켜진 다리가 보이는 한강 야경 일러스트" loading="lazy" /><figcaption>일러스트: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-han-river-picnic-4x5.webp" alt="해 질 녘 한강에서 돗자리 펴고 치킨." loading="lazy" width="864" height="1080" /><figcaption>해 질 녘 한강에서 돗자리 펴고 치킨. 일러스트: KChingu</figcaption></figure>
 
 ## 강가 치맥: 배달존 🍗🍺
 

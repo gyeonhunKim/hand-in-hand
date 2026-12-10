@@ -58,7 +58,7 @@ Die meisten Hotels bewahren Gepäck vor dem Check-in und nach dem Check-out kost
 
 **안 돼요** (*an dwaeyo*) = „funktioniert nicht“ ist hier der nützlichste Ausdruck: Setz einfach das Gerät davor.
 
-<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Illustration: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-guesthouse-checkin-4x5.webp" alt="Check-in in einem kleinen Gästehaus." loading="lazy" width="864" height="1080" /><figcaption>Check-in in einem kleinen Gästehaus. Illustration: KChingu</figcaption></figure>
 
 ## Auschecken
 

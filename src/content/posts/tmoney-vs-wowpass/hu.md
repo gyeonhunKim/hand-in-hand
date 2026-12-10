@@ -19,7 +19,7 @@ A **T-money** az a kártya, amit a koreaiak a metrón, a buszon és sok taxiban 
 - **Miért jó:** **átszállási kedvezményt** kapsz metró és busz között, és nem kell aprópénz.
 - **Bónusz:** rengeteg cuki dizájn. A koreaiak gyűjtik. 😄
 
-<figure class="photo"><img src="/photos/art-subway-map.webp" alt="Getting around by subway" loading="lazy" /><figcaption>Getting around by subway. Illusztráció: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-subway-gate-tap-4x5.webp" alt="Érintsd a kártyát a kapuhoz, és kilépéskor újra." loading="lazy" width="864" height="1080" /><figcaption>Érintsd a kártyát a kapuhoz, és kilépéskor újra. Illusztráció: KChingu</figcaption></figure>
 
 ## WOWPASS: feltölthető kártya külföldieknek
 A **WOWPASS** látogatóknak készült. Három dolgot tud:

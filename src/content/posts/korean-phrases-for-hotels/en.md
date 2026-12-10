@@ -58,7 +58,7 @@ Most hotels keep bags before check-in and after check-out for free. Some areas a
 
 **안 돼요** (*an dwaeyo*) = "doesn't work" is the most useful phrase here: put the thing in front of it.
 
-<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Illustration: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-guesthouse-checkin-4x5.webp" alt="Checking in at a small guesthouse." loading="lazy" width="864" height="1080" /><figcaption>Checking in at a small guesthouse. Illustration: KChingu</figcaption></figure>
 
 ## Checking out
 

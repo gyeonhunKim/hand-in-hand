@@ -28,7 +28,7 @@ pubDate: 2026-12-21T05:00:00Z
 
 '시원해요'는 뜨거운 국물을 먹고도 써요. 외국인 친구들이 제일 헷갈려 하는 표현이에요.
 
-<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="말풍선" loading="lazy" /><figcaption>말풍선. 일러스트: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-rainy-cafe-latte-4x5.webp" alt="비 오는 카페 창가의 딸기라떼와 케이크." loading="lazy" width="864" height="1080" /><figcaption>비 오는 카페 창가의 딸기라떼와 케이크. 일러스트: KChingu</figcaption></figure>
 
 ## 날씨 단어 더 보기
 

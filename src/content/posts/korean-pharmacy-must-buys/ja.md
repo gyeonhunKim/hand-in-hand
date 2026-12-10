@@ -30,7 +30,7 @@ updatedDate: 2026-12-02T06:30:00Z
 - **コンビニ**では、基本的な薬(鎮痛剤、消化剤、絆創膏)が少しだけ売られています。
 - 夜遅くは、**「공공심야약국」**(深夜営業の薬局)の看板がある薬局を探すか、重い症状なら病院の救急室へ行きましょう。
 
-<figure class="photo"><img src="/photos/art-skincare-shelf.webp" alt="Skincare on a shelf" loading="lazy" /><figcaption>Skincare on a shelf. イラスト: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-skincare-shelf-pick-4x5.webp" alt="Kビューティーの棚でスキンケア選び。" loading="lazy" width="864" height="1080" /><figcaption>Kビューティーの棚でスキンケア選び。 イラスト: KChingu</figcaption></figure>
 
 ## シチュエーション別・買うもの
 

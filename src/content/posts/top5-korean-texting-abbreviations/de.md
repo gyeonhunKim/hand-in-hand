@@ -27,7 +27,7 @@ Von **오케이** (okei). Für mehr Begeisterung doppelt: **ㅇㅋㅇㅋ**.
 
 Von **리얼** (rieol), "real". Damit stimmst du voll zu: Jemand sagt, dieses Drama sei das beste des Jahres, und du antwortest **ㄹㅇ** = "so wahr".
 
-<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Illustration: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-night-bus-phone-4x5.webp" alt="Nachrichten tippen im Nachtbus in Seoul." loading="lazy" width="864" height="1080" /><figcaption>Nachrichten tippen im Nachtbus in Seoul. Illustration: KChingu</figcaption></figure>
 
 ## <span class="num">4</span> ㄱㅅ: danke
 

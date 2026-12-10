@@ -58,7 +58,7 @@ A legtöbb szálloda ingyen megőrzi a csomagokat bejelentkezés előtt és kije
 
 A **안 돼요** (*an dwaeyo*) = „nem működik" itt a leghasznosabb kifejezés: told elé azt, ami nem működik.
 
-<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Illusztráció: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-guesthouse-checkin-4x5.webp" alt="Bejelentkezés egy kis vendégházban." loading="lazy" width="864" height="1080" /><figcaption>Bejelentkezés egy kis vendégházban. Illusztráció: KChingu</figcaption></figure>
 
 ## Kijelentkezés
 

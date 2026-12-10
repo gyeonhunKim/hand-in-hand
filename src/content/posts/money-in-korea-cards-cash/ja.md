@@ -29,7 +29,7 @@ pubDate: 2026-12-01T13:15:00Z
 - 空港では初日に必要な分だけ少額を両替しましょう。
 - **きれいで傷のないユーロ紙幣**を持っていきましょう。古い紙幣や破れた紙幣は断られることがあります。
 
-<figure class="photo"><img src="/photos/art-subway-map.webp" alt="Getting around by subway" loading="lazy" /><figcaption>Getting around by subway. イラスト: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-subway-gate-tap-4x5.webp" alt="改札でカードをタッチ、出るときももう一度。" loading="lazy" width="864" height="1080" /><figcaption>改札でカードをタッチ、出るときももう一度。 イラスト: KChingu</figcaption></figure>
 
 ## ATM
 **「Global ATM」**や「Foreign card」と書かれた機械を探しましょう。コンビニ、地下鉄の駅、銀行にあります。銀行の手数料に加えてATM側でも手数料がかかることがあるので、まとまった金額をたまに引き出すのがおすすめです。

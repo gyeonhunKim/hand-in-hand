@@ -45,7 +45,7 @@ El centro de Busan, donde **se cruzan las líneas 1 y 2**. Hay galerías comerci
 - **Lo no tan bueno:** no hay mar, es una zona concurrida y ruidosa.
 - **Elígela si:** tienes un presupuesto ajustado o harás excursiones de un día (Gyeongju, Gijang).
 
-<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Ilustración: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-guesthouse-checkin-4x5.webp" alt="Check-in en una pequeña casa de huéspedes." loading="lazy" width="864" height="1080" /><figcaption>Check-in en una pequeña casa de huéspedes. Ilustración: KChingu</figcaption></figure>
 
 ## Nampo-dong: la Busan de antes
 La zona del puerto antiguo: el **mercado de pescado de Jagalchi**, el mercado Gukje, la comida callejera de BIFF Square y la torre de Busan. La aldea cultural de Gamcheon queda a un trayecto corto en taxi.

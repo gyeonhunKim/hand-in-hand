@@ -44,7 +44,7 @@ sources:
 - **イマイチな点:** 割高で、食事はホテル内か車で出かけることが多くなります。
 - **こんな人に:** リゾート滞在をしたい人や、子ども連れの人。
 
-<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. イラスト: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-guesthouse-checkin-4x5.webp" alt="小さなゲストハウスでチェックイン。" loading="lazy" width="864" height="1080" /><figcaption>小さなゲストハウスでチェックイン。 イラスト: KChingu</figcaption></figure>
 
 ## 西帰浦市: 車なしで楽しむ南側
 **オルレ市場**(屋台グルメ)、**天地淵(천지연)**と**正房(정방)**の滝、夜のセソム橋(새섬)がある小さな港町です。リムジンバス600番は中文の後、ここまで続きます。

@@ -29,7 +29,7 @@ Korea ist eines der **kartenfreundlichsten** Länder der Welt. Koreaner zahlen e
 - Am Flughafen wechselst du am besten nur wenig für deinen ersten Tag.
 - Nimm **saubere, unbeschädigte Euro-Scheine** mit; manche Stellen lehnen alte oder eingerissene Scheine ab.
 
-<figure class="photo"><img src="/photos/art-subway-map.webp" alt="Getting around by subway" loading="lazy" /><figcaption>Getting around by subway. Illustration: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-subway-gate-tap-4x5.webp" alt="Karte am Drehkreuz antippen und beim Rausgehen noch einmal." loading="lazy" width="864" height="1080" /><figcaption>Karte am Drehkreuz antippen und beim Rausgehen noch einmal. Illustration: KChingu</figcaption></figure>
 
 ## Geldautomaten
 Such nach Automaten mit der Aufschrift **"Global ATM"** oder "Foreign card". Du findest sie in Convenience Stores, U-Bahn-Stationen und Banken. Deine Bank kann eine Gebühr verlangen, und der Automat eventuell auch; hebe lieber seltener, dafür größere Beträge ab.

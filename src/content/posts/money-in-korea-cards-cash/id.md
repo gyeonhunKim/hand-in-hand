@@ -29,7 +29,7 @@ Korea adalah salah satu negara paling **ramah kartu** di dunia. Orang Korea memb
 - Di bandara, tukar sedikit saja untuk hari pertamamu.
 - Bawa **uang kertas euro yang bersih dan tidak rusak**; beberapa tempat menolak uang yang lusuh atau sobek.
 
-<figure class="photo"><img src="/photos/art-subway-map.webp" alt="Getting around by subway" loading="lazy" /><figcaption>Getting around by subway. Ilustrasi: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-subway-gate-tap-4x5.webp" alt="Tempelkan kartu di gerbang, dan tempelkan lagi saat keluar." loading="lazy" width="864" height="1080" /><figcaption>Tempelkan kartu di gerbang, dan tempelkan lagi saat keluar. Ilustrasi: KChingu</figcaption></figure>
 
 ## ATM
 Cari mesin bertanda **"Global ATM"** atau "Foreign card". Mesinnya ada di minimarket, stasiun subway, dan bank. Banknya mungkin mengenakan biaya, dan ATM-nya juga bisa menambah biaya; tarik jumlah yang lebih besar tapi lebih jarang.
