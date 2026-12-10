@@ -1,6 +1,7 @@
 {
  "_note": "Reader-facing site updates (newest first). Shown in the footer (latest one) and on /updates/. en + ko required; other languages optional (fall back to en). link = path without language prefix.",
  "items": [
+  {"date": "2026-12-10", "link": "posts/olive-young-global-sign-up-guide/", "en": "New: how to join Olive Young Global from abroad, what new members get and how the referral program really works (coupons, not cash)", "ko": "새 글: 해외에서 올리브영 글로벌 가입하는 법, 신규 회원 혜택, 친구추천 제도의 실제 조건(현금 아닌 쿠폰)"},
   {"date": "2026-12-10", "link": "kpop-bias-game/", "en": "Bias world cup: every member of all 16 groups now has a credited photo (68 new free-licensed portraits, from S.COUPS to CORTIS)", "ko": "최애 월드컵: 16개 그룹 멤버 전원 사진 완성 (출처 표기한 자유 이용 사진 68장 추가, 에스쿱스부터 코르티스까지)"},
   {"date": "2026-12-10", "link": "posts/kpop-comeback-cycle-explained/", "en": "New: why K-pop fans know everything first. The comeback machine decoded, from the schedule poster and teasers to the 6 PM KST drop, first-week sales and the 1st win, with the fan words for each step and a time-zone table", "ko": "새 글: K팝 팬은 왜 모든 걸 먼저 알까. 스케줄러와 티저부터 오후 6시 발매, 초동, 첫 1위까지 컴백 과정 해부, 단계별 팬 용어와 해외 시차표"},
   {"date": "2026-12-10", "link": "beyond/", "en": "New series hub: Korea, Beyond the Ordinary. A day in Seoul on $10, 9 Korean words English can't translate, and a Joseon scholar who wakes up in 2026 Seoul", "ko": "새 시리즈 모음: 뻔하지 않은 한국. 서울 10달러로 하루 버티기, 영어로 번역 안 되는 한국어 9개, 2026년 서울에서 깨어난 조선 선비"},
