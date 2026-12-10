@@ -1,5 +1,5 @@
 """'Keep ONE' bias-cup short (lane P, 12-10): a play-along 1:1 game that promotes /kpop-bias-game/ without looking
-like an ad. Hook "You can only keep ONE", 8 rapid matchups with a shrinking timer (viewer picks in their head),
+like an ad. Hook "You can only keep ONE", 3 rapid matchups + final with a shrinking timer (viewer picks in their head),
 final = the two current #1s from /api/worldcup/stats, then "the real one has 16 rounds" → kchingu.net.
 Names as text only (no idol photos, clips, music, AI faces); no vote counts or % (owner 12-10).
 
@@ -13,9 +13,8 @@ sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from make_rank_short import (ROOT, W, H, FPS, SR, PV, F_BLACK, F_BOLD, YEL, WHITE, PINK, font, load_people, top3,
                              bg_frame, text_c, emoji, pill, fit, tts_all, sfx)
 
-PAIRS = [('blackpink--jennie', 'blackpink--lisa'), ('stray-kids--felix', 'stray-kids--hyunjin'), ('aespa--karina', 'aespa--winter'),
-         ('bts--jung-kook', 'bts--v'), ('ive--an-yujin', 'ive--jang-wonyoung'), ('ateez--san', 'ateez--jongho'),
-         ('txt--yeonjun', 'txt--soobin')]
+PAIRS = [('blackpink--jennie', 'blackpink--lisa'), ('bts--jung-kook', 'bts--v'), ('aespa--karina', 'aespa--winter')]  # + final = 4 rounds
+ROUNDS = len(PAIRS) + 1
 TOP, BOT = (255, 92, 168), (150, 110, 255)
 
 def name_block(img, p, cy, col):
@@ -27,7 +26,7 @@ def name_block(img, p, cy, col):
 
 def matchup(base, a, b, t, dur, rnd, final=False):
     img = base.copy(); d = ImageDraw.Draw(img)
-    pill(d, 120, 'FINAL ROUND · both #1 right now' if final else f'ROUND {rnd} / 8 · keep ONE', font(F_BOLD, 44), YEL if final else PINK, (30, 10, 50) if final else WHITE)
+    pill(d, 120, 'FINAL ROUND · both #1 right now' if final else f'ROUND {rnd} / {ROUNDS} · keep ONE', font(F_BOLD, 44), YEL if final else PINK, (30, 10, 50) if final else WHITE)
     name_block(img, a, 640, TOP)
     vs = font(F_BLACK, 140); text_c(d, 890, 'VS', vs, YEL, 10)
     name_block(img, b, 1330, BOT)
@@ -64,7 +63,7 @@ def phone(img, name, t, y=520, w=640):
 def cta(base, step, t=0):
     img = base.copy(); d = ImageDraw.Draw(img)
     if step == 0:
-        text_c(d, 760, 'That was 8 rounds.', font(F_BLACK, 104), WHITE, 9)
+        text_c(d, 760, f'That was {ROUNDS} rounds.', font(F_BLACK, 104), WHITE, 9)
         emoji(img, '😮‍💨', W // 2, 1020, 150) if False else emoji(img, '😵', W // 2, 1020, 150)
         return img
     if step == 1:
@@ -97,8 +96,8 @@ def main():
         A, B = people[x], people[y]
         segs.append((f"{A['name']}, or {B['name']}?", (lambda A, B, i: lambda t, d: matchup(base, A, B, t, d, i))(A, B, i), 1.6, 'syn-tick', True))
     segs.append((f"Final round. Both number one right now. {g1['name']}, or {b1['name']}?",
-                 lambda t, d: matchup(base, g1, b1, t, d, 8, True), 0, 'syn-riser', True))
-    segs += [("That was eight rounds.", lambda t, d: cta(base, 0), 0, 'syn-scratch', False),
+                 lambda t, d: matchup(base, g1, b1, t, d, ROUNDS, True), 0, 'syn-riser', True))
+    segs += [("That was four rounds.", lambda t, d: cta(base, 0), 0, 'syn-scratch', False),
              ("The real one has sixteen rounds.", lambda t, d: cta(base, 1, t), 1.8, 'whoosh', True),
              ("Plus a live fan ranking. It's the K-pop bias cup on kchingu dot net.", lambda t, d: cta(base, 2, t), 0, 'syn-pop', True),
              ("So, who did you keep? Comment below!", lambda t, d: cta(base, 3, t), 2.2, 'syn-ding', True)]
