@@ -10,4 +10,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: |
-          for u in https://klook.tpm.lv/6TdsWQZm https://airalo.tpm.lv/0Dk4Ojiz; do echo "== $u"; curl -s -o /dev/null -D - -L --max-redirs 6 -A "Mozilla/5.0" "$u" | grep -i '^location' ; done
+          K=$(python3 -c "import urllib.parse;print(urllib.parse.quote('https://www.klook.com/en-US/activity/29601-dmz-tour-seoul/',safe=''))")
+          A=$(python3 -c "import urllib.parse;print(urllib.parse.quote('https://www.airalo.com/south-korea-esim',safe=''))")
+          for u in https://kkday.tpm.lv/nYh7k2Bi \
+            "https://tp.media/r?marker=609741&trs=815061&p=4110&u=$K&campaign_id=137" \
+            "https://tp.media/r?marker=609741&trs=815061&p=8310&u=$A&campaign_id=541" \
+            "https://tp.media/r?marker=609741&trs=815061&u=$K&campaign_id=137" ; do echo "== $u"; curl -s -o /dev/null -D - -L --max-redirs 6 -A "Mozilla/5.0" "$u" | grep -iE '^(location|HTTP)' ; done
