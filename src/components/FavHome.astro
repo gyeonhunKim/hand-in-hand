@@ -1,7 +1,7 @@
 ---
 // Home: "My favourites". Uses the `fav` list from My KChingu (browser storage, synced to the account after Google sign-in).
 // Nobody picked yet → a one-tap group picker. Picked → next birthdays, events in Korea and new posts for those groups,
-// loaded from /data/fav-<lang>.json only for readers who picked. No login needed.
+// loaded from /data/fav-<lang>.json. Nobody picked → latest headlines of all groups ("K-pop news now") above the picker. No login needed.
 import groupsData from '../data/idol-groups.json';
 import { href, type Lang } from '../i18n/ui';
 import { mk } from '../i18n/tr';
@@ -29,11 +29,14 @@ const T = {
   official: tx('Official', '공식'),
   mail: tx("📬 Get your groups' news by email every Monday", '📬 내 최애 소식, 매주 월요일 이메일로 받기'),
   mailNote: tx('Only when there is news. Unsubscribe any time.', '소식이 있을 때만 보내요. 언제든 해지할 수 있어요.'),
+  hot: tx('K-pop news now', 'K팝 실시간 소식'),
+  hotPick: tx('💜 Follow your groups to see only their news, sorted by group:', '💜 최애 그룹을 팔로우하면 그 그룹 소식만 모아 보여 줘요:'),
   newsNote: tx('Headlines link to the original article. Collected automatically from news sites and official YouTube channels.', '제목을 누르면 원문으로 가요. 뉴스 사이트와 공식 유튜브 채널에서 자동으로 모아요.'),
 };
 ---
 <section class="favh" id="favh" data-src={`/data/fav-${lang}.json`} data-vote={href(lang, 'kpop-bias-game/')} data-me={href(lang, 'me/')} data-t={JSON.stringify(T)} data-groups={JSON.stringify(groups)} hidden>
   <div class="fh-head"><h2 data-fh-title></h2><button type="button" class="fh-edit" data-fh-edit hidden>{T.edit}</button></div>
+  <div class="fh-hot" data-fh-hot hidden></div>
   <div data-fh-pick hidden>
     <p class="fh-lead">{T.pickLead}</p>
     <div class="fh-chips" data-fh-chips></div>
@@ -68,8 +71,20 @@ const T = {
       q('[data-fh-pick]').hidden = !picking; q('[data-fh-edit]').hidden = !fav.length || editing; q('[data-fh-done]').hidden = !editing;
       if (picking) chips(fav);
       q('[data-fh-note]').hidden = q('[data-fh-mail]').hidden = !fav.length;
-      if (!fav.length) { q('[data-fh-cards]').innerHTML = ''; return; }
-      const d = await getData(); const today = md(); const now = iso();
+      const d = await getData();
+      // Nobody followed yet: show the latest headlines of all groups first, so the news zone is visible to everyone.
+      const hot = q('[data-fh-hot]'); hot.hidden = !!fav.length;
+      if (!fav.length) {
+        q('[data-fh-title]').textContent = `📰 ${T.hot}`;
+        const seenU = new Set<string>(); const all: any[] = [];
+        for (const [id, g] of Object.entries<any>(d)) for (const i of g.news || []) if (i.k !== 'v' && !seenU.has(i.u)) { seenU.add(i.u); all.push({ ...i, g: g.n, id }); }
+        all.sort((a, b) => b.d.localeCompare(a.d));
+        const md2 = (x: string) => `${+x.slice(5, 7)}/${+x.slice(8, 10)}`;
+        hot.innerHTML = all.length ? `<ul class="fh-nw">${all.slice(0, 6).map((i) => `<li><a href="${esc(i.u)}" target="_blank" rel="noopener nofollow">${esc(i.t)}</a><small><span class="fh-tag g">${esc(i.g)}</span>${esc(i.s)} · ${md2(i.d)}</small></li>`).join('')}</ul><p class="fh-lead">${T.hotPick}</p>` : `<p class="fh-lead">${T.hotPick}</p>`;
+        q('[data-fh-pick] .fh-lead').hidden = true;
+        q('[data-fh-cards]').innerHTML = ''; return;
+      }
+      q('[data-fh-pick] .fh-lead').hidden = false; const today = md(); const now = iso();
       q('[data-fh-cards]').innerHTML = fav.filter((id) => d[id]).map((id) => {
         const g = d[id];
         const bs = [...g.b].sort((a: any, b: any) => a.d.localeCompare(b.d));
@@ -133,8 +148,14 @@ const T = {
   .fh-cards :global(.fh-sns) { display:flex; flex-wrap:wrap; gap:6px; align-items:center; margin:8px 0 0; font-size:.78rem; }
   .fh-cards :global(.fh-sns span) { color: var(--muted); font-weight:700; }
   .fh-cards :global(.fh-sns a) { border:1px solid var(--line); background:#fff; border-radius:999px; padding:3px 10px; text-decoration:none; font-weight:700; color: var(--text); }
+  .fh-hot :global(.fh-nw) { list-style:none; margin:10px 0 4px; padding:0; display:grid; grid-template-columns:repeat(auto-fill, minmax(300px, 1fr)); column-gap:22px; }
+  .fh-hot :global(.fh-nw li) { padding:8px 0; border-bottom:1px solid var(--line); }
+  .fh-hot :global(.fh-nw a) { color: var(--text); text-decoration:none; font-weight:600; font-size:.92rem; line-height:1.35; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+  .fh-hot :global(.fh-nw a:hover) { color: var(--accent); }
+  .fh-hot :global(.fh-nw small) { display:block; color: var(--muted); font-size:.76rem; margin-top:2px; }
+  .fh-hot :global(.fh-tag) { display:inline-block; font-weight:800; font-size:.7rem; border-radius:5px; padding:0 5px; margin-right:5px; background: var(--accent-soft); color: var(--accent); }
   .fh-note { color: var(--muted); font-size:.78rem; margin:10px 0 0; }
   .fh-mail { display:flex; flex-direction:column; gap:2px; margin-top:12px; padding:12px 14px; border:1.5px solid var(--accent); border-radius:14px; text-decoration:none; color: var(--text); background:#fff; }
-  .fh-mail small { color: var(--muted); }
+  .fh-mail small { color: var(--muted); } .fh-mail[hidden] { display:none; }
   .fh-cards :global(.fh-links) { margin:10px 0 0; font-size:.88rem; font-weight:700; }
 </style>
