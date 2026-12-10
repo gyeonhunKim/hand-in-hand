@@ -5,7 +5,7 @@ import { SITE_NAME, CONTACT_EMAIL, href, type Lang } from '../i18n/ui';
 interface Props { lang: Lang }
 const { lang } = Astro.props; const en = lang !== 'ko';
 ---
-<Base lang={lang} title={en ? `About ${SITE_NAME}: who makes it and how` : `${SITE_NAME} 소개: 누가, 어떻게 만드나요`} altPath="about/">
+<Base lang={lang} title={en ? `About ${SITE_NAME}: who makes it and how` : `${SITE_NAME} 소개: 누가, 어떻게 만드나요`} description={en ? `Who makes ${SITE_NAME} and how: a Korean living in Europe, how we check facts, use photos and AI, and how to contact us.` : `${SITE_NAME}를 누가 어떻게 만드는지: 유럽에 사는 한국인, 사실 확인과 사진·AI 사용 원칙, 연락 방법.`} altPath="about/">
   {en ? (
     <article class="about">
       <h1>About {SITE_NAME}</h1>

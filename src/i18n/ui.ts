@@ -183,8 +183,17 @@ export const ui: Record<Lang, any> = { ...baseUi, ...Object.fromEntries(EXTRA_LA
 
 /** Builds a link inside the site for a language, respecting the base path. */
 /** Paths that exist in the extra languages (es/id/vi): home, every post, the main topic pages and Top 5. */
-export function existsInExtra(path: string) {
+// Pages that are still English in some extra languages (title + body): those copies point their canonical at the English
+// page and are left out of hreflang, links and the sitemap, like untranslated posts (SEO audit 12-10: they were indexed
+// as duplicates of the English page). Remove a language here once the page is translated for it.
+export const EN_ONLY: Record<string, string[]> = {
+  'kpop-korea-now/': ['ja', 'zh', 'es', 'id', 'de', 'hu'],
+  'from-europe/': ['es', 'id', 'de', 'hu'],
+  'correct/': ['zh', 'es', 'id', 'de', 'hu'],
+};
+export function existsInExtra(path: string, lang?: string) {
   const p = path.replace(/^\//, '');
+  if (lang && EN_ONLY[p]?.includes(lang)) return false;
   return p === '' || /^posts\/[^/]+\/?$/.test(p) || /^topics\/(travel|kpop|beauty|idols|music)\/?$/.test(p)
     || ['korea-shopping/', 'top5/', 'concerts/', 'kpop-korea-now/', 'updates/', 'local/', 'hot/', 'idol-trips/', 'learn/', 'from-europe/', 'me/', 'correct/'].includes(p);
 }
@@ -195,7 +204,7 @@ export function href(lang: Lang, path = '') {
   const base = import.meta.env.BASE_URL.replace(/\/$/, '');
   if (lang !== 'en' && lang !== 'ko') {
     if (path.replace(/^\//, '') === 'free/' && FREE_PAGES.includes(lang)) return `${base}/free/${lang}/`;
-    if (!existsInExtra(path)) lang = 'en';  // everything else is English-only for now
+    if (!existsInExtra(path, lang)) lang = 'en';  // everything else is English-only for now
   }
   const prefix = lang === 'en' ? '' : `/${lang}`;
   const clean = path.replace(/^\//, '');

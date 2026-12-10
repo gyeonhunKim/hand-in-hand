@@ -18,19 +18,23 @@ const other: Lang = lang === 'ko' ? 'en' : lang === 'en' ? 'ko' : 'en';
 // Languages this page exists in (alternates). Default: this language, plus the other of en/ko when altPath is given.
 // Pages that exist in every site language (hubs, home, concerts...) list all of them for hreflang; posts pass `langs`.
 const everyLang = altPath !== null && !/^posts\//.test((altPath ?? '').replace(/^\//, '')) && existsInExtra(altPath ?? '');
-const pageLangs: Lang[] = langs ?? (altPath === null ? [lang] : everyLang ? LANGS.map((l) => l.code) : lang === 'en' || lang === 'ko' ? [lang, other] : [lang]);
+const pageLangs: Lang[] = langs ?? (altPath === null ? [lang] : everyLang ? LANGS.map((l) => l.code).filter((l) => existsInExtra(altPath ?? '', l) || !EXTRA_LANGS.includes(l)) : lang === 'en' || lang === 'ko' ? [lang, other] : [lang]);
 // Language menu: stay on the same page when it exists in that language, otherwise go to that language's home.
 const menu = LANGS.map((l) => {
   // Posts pass `langs` (the languages that really have a translation): don't link the English-fallback copies
   // (/de/posts/x/ etc., canonical to English), so crawlers don't spend their budget on ~2,000 duplicate URLs.
   const same = altPath !== null && (langs ? pageLangs.includes(l.code) || l.code === lang
-    : EXTRA_LANGS.includes(l.code) ? existsInExtra(altPath ?? '') : pageLangs.includes(l.code) || l.code === lang);
+    : EXTRA_LANGS.includes(l.code) ? existsInExtra(altPath ?? '', l.code) : pageLangs.includes(l.code) || l.code === lang);
   return { ...l, url: same ? href(l.code, altPath ?? '') : href(l.code) };
 });
 // Menu and footer links: in this language where the page exists (href() falls back to English otherwise).
 const navLang: Lang = lang;
 const lastUpd: any = updates.items[0]; const lastUpdText: string = lastUpd ? (lastUpd[lang] ?? (lang === 'ko' ? lastUpd.ko : lastUpd.en)) : '';
-const canonical = new URL(canonicalPath ?? Astro.url.pathname, Astro.site);
+// An extra-language copy of a page that is still English there (EN_ONLY in ui.ts): canonical to the English page.
+const enOnlyHere = everyLang && EXTRA_LANGS.includes(lang) && !existsInExtra(altPath ?? '', lang);
+const canonical = new URL(canonicalPath ?? (enOnlyHere ? href('en', altPath ?? '') : Astro.url.pathname), Astro.site);
+// hreflang only on pages that are their own canonical (Google ignores it on the others, and it pointed at the wrong URL).
+const selfCanonical = canonical.pathname === new URL(Astro.url.pathname, Astro.site).pathname;
 const altUrl = altPath === null ? null : new URL(href(other, altPath ?? ''), Astro.site);
 const ogImage = new URL(image ?? `${import.meta.env.BASE_URL}stickers/hanbok.webp`, Astro.site);
 const path = Astro.url.pathname;
@@ -79,9 +83,9 @@ const nav: { key: string; to: string; emoji?: string; en?: string; ko?: string; 
   <meta name="theme-color" content="#faf8f6" />
   {noindex ? <meta name="robots" content="noindex" /> : <meta name="robots" content="max-image-preview:large" />}
   <link rel="canonical" href={canonical} />
-  <link rel="alternate" hreflang={hreflangOf(htmlLang ?? lang)} href={canonical} />
-  {altPath !== null && pageLangs.filter((l) => l !== (htmlLang ?? lang)).map((l) => <link rel="alternate" hreflang={hreflangOf(l)} href={new URL(href(l, altPath ?? ''), Astro.site)} />)}
-  {altPath !== null && pageLangs.length > 1 && pageLangs.includes('en') && <link rel="alternate" hreflang="x-default" href={new URL(href('en', altPath ?? ''), Astro.site)} />}
+  {selfCanonical && <link rel="alternate" hreflang={hreflangOf(htmlLang ?? lang)} href={canonical} />}
+  {selfCanonical && altPath !== null && pageLangs.filter((l) => l !== (htmlLang ?? lang)).map((l) => <link rel="alternate" hreflang={hreflangOf(l)} href={new URL(href(l, altPath ?? ''), Astro.site)} />)}
+  {selfCanonical && altPath !== null && pageLangs.length > 1 && pageLangs.includes('en') && <link rel="alternate" hreflang="x-default" href={new URL(href('en', altPath ?? ''), Astro.site)} />}
   <meta property="og:title" content={fullTitle} />
   <meta property="og:description" content={description} />
   <meta property="og:type" content={article ? 'article' : 'website'} />
