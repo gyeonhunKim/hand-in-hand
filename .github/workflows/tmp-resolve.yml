@@ -1,0 +1,13 @@
+name: tmp resolve short links
+on:
+  push:
+    branches: ['claude/**']
+    paths: ['.github/workflows/tmp-resolve.yml']
+permissions:
+  contents: read
+jobs:
+  r:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          for u in https://klook.tpm.lv/6TdsWQZm https://airalo.tpm.lv/0Dk4Ojiz; do echo "== $u"; curl -s -o /dev/null -D - -L --max-redirs 6 -A "Mozilla/5.0" "$u" | grep -i '^location' ; done
