@@ -88,6 +88,7 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
     ))}
   </nav>
   <p class="pcredit">{ktoCredit(doors.map((d) => d.img), lang)}</p>
+  <FavHome lang={lang} />
   <TodayStrip lang={lang} />
   <TripCartHome lang={lang} />
 
@@ -128,8 +129,6 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
       <div class="srow">{seriesRow.map((x) => <a href={href(lang, x.to)}>{x.icon} {x.name} <i>{x.n}</i></a>)}</div>
     </section>
   )}
-
-  <FavHome lang={lang} />
 
   <SpeakScript />
 </Base>
