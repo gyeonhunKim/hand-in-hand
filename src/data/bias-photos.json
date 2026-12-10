@@ -385,13 +385,6 @@
   "licence": "CC BY 3.0",
   "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
  },
- "seventeen--vernon": {
-  "src": "/photos/cc-bias-seventeen-vernon.webp",
-  "author": "U.S. Senate. Office of Senate Curator.?",
-  "file": "https://commons.wikimedia.org/wiki/File:Mt._Vernon_-_April_Twenty_Ninth-_Nineteen_Seventeen-_International_Reunion_at_the_Shrine_of_Liberty_-_DPLA_-_071b929119b49613a5bd413e1a51e263.jpg",
-  "licence": "Public domain",
-  "licenceUrl": ""
- },
  "seventeen--dino": {
   "src": "/photos/cc-bias-seventeen-dino.webp",
   "author": "Seventeen",
@@ -482,13 +475,6 @@
   "file": "https://commons.wikimedia.org/wiki/File:221013_Hong_Eun_Chae_(LE_SSERAFIM)_Airport_Departure.jpg",
   "licence": "CC BY 3.0",
   "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
- },
- "ateez--seonghwa": {
-  "src": "/photos/cc-bias-ateez-seonghwa.webp",
-  "author": "Diahasy",
-  "file": "https://commons.wikimedia.org/wiki/File:Seonghwa_ATEEZ_di_Kpop_Land_Indonesia.jpg",
-  "licence": "CC BY-SA 4.0",
-  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
  },
  "ateez--hongjoong": {
   "src": "/photos/cc-bias-ateez-hongjoong.webp",

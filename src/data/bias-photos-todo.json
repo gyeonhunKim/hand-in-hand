@@ -1,253 +1,48 @@
 {
  "_note": "Bias world cup members still without a photo. tools/fetch_bias_photos.py (GitHub Actions: bias-photos.yml, runs when this file changes on a claude/* branch or by hand) takes `file` or searches Commons by `names` + `group` (title must not name another member), keeps only free licences, saves public/photos/cc-bias-*.webp and moves the item to bias-photos.json. Check every new photo by eye. Items left here show a name card.",
  "seventeen--s-coups": {
-  "names": [
-   "S.Coups",
-   "S. Coups",
-   "Seungcheol"
-  ],
-  "group": [
-   "SEVENTEEN",
-   "세븐틴"
-  ],
-  "exclude": [
-   "Jeonghan",
-   "Joshua",
-   "Jun",
-   "Wen Junhui",
-   "Hoshi",
-   "Wonwoo",
-   "Woozi",
-   "Dokyeom",
-   "DoKyeom",
-   "Lee Seok-min",
-   "Mingyu",
-   "The8",
-   "Seungkwan",
-   "Vernon",
-   "Dino"
-  ]
+  "file": "File:S.Coups Rimowa 240415.png"
  },
  "seventeen--the8": {
-  "names": [
-   "The8"
-  ],
-  "group": [
-   "SEVENTEEN",
-   "세븐틴"
-  ],
-  "exclude": [
-   "S.Coups",
-   "S. Coups",
-   "Seungcheol",
-   "Jeonghan",
-   "Joshua",
-   "Jun",
-   "Wen Junhui",
-   "Hoshi",
-   "Wonwoo",
-   "Woozi",
-   "Dokyeom",
-   "DoKyeom",
-   "Lee Seok-min",
-   "Mingyu",
-   "Seungkwan",
-   "Vernon",
-   "Dino"
-  ]
+  "file": "File:The8 231118.png"
  },
  "enhypen--jake": {
-  "names": [
-   "Jake"
-  ],
-  "group": [
-   "ENHYPEN",
-   "엔하이픈"
-  ],
-  "exclude": [
-   "Heeseung",
-   "Jay",
-   "Sunghoon",
-   "Sunoo",
-   "Jungwon",
-   "Ni-ki"
-  ]
+  "file": "File:Sim Jae-yun, 2022.jpg"
  },
  "txt--soobin": {
-  "names": [
-   "Soobin"
-  ],
-  "group": [
-   "TXT",
-   "TOMORROW X TOGETHER",
-   "Tomorrow by Together"
-  ],
-  "exclude": [
-   "Yeonjun",
-   "Beomgyu",
-   "Taehyun",
-   "Huening Kai",
-   "Hueningkai",
-   "HueningKai"
-  ]
+  "file": "File:Choi Soo-bin at POLÈNE photocall in 2026.jpg"
  },
  "txt--beomgyu": {
-  "names": [
-   "Beomgyu"
-  ],
-  "group": [
-   "TXT",
-   "TOMORROW X TOGETHER",
-   "Tomorrow by Together"
-  ],
-  "exclude": [
-   "Yeonjun",
-   "Soobin",
-   "Taehyun",
-   "Huening Kai",
-   "Hueningkai",
-   "HueningKai"
-  ]
+  "file": "File:Choi Beom-gyu at a Dior event in 2025 01.jpg"
  },
  "txt--huening-kai": {
-  "names": [
-   "Huening Kai",
-   "Hueningkai",
-   "HueningKai"
-  ],
-  "group": [
-   "TXT",
-   "TOMORROW X TOGETHER",
-   "Tomorrow by Together"
-  ],
-  "exclude": [
-   "Yeonjun",
-   "Soobin",
-   "Beomgyu",
-   "Taehyun"
-  ]
+  "file": "File:Huening Kai at the Seoul Fashion Week 2024.jpg"
  },
  "ateez--yeosang": {
-  "names": [
-   "Yeosang"
-  ],
-  "group": [
-   "ATEEZ",
-   "에이티즈"
-  ],
-  "exclude": [
-   "Seonghwa",
-   "Hongjoong",
-   "Yunho",
-   "San",
-   "Mingi",
-   "Wooyoung",
-   "Jongho"
-  ]
+  "file": "File:Kang Yeo-sang.png"
  },
  "ateez--jongho": {
-  "names": [
-   "Jongho"
-  ],
-  "group": [
-   "ATEEZ",
-   "에이티즈"
-  ],
-  "exclude": [
-   "Seonghwa",
-   "Hongjoong",
-   "Yunho",
-   "Yeosang",
-   "San",
-   "Mingi",
-   "Wooyoung"
-  ]
+  "file": "File:Jongho in July 2019.png"
  },
  "monsta-x--shownu": {
-  "names": [
-   "Shownu"
-  ],
-  "group": [
-   "MONSTA X",
-   "몬스타엑스"
-  ],
-  "exclude": [
-   "Minhyuk",
-   "Kihyun",
-   "Hyungwon",
-   "Joohoney",
-   "I.M",
-   "Changkyun",
-   "Im Chang-kyun"
-  ]
+  "file": "File:Shownu at Delvaux in May 2023 (cropped).jpg"
  },
  "monsta-x--minhyuk": {
-  "names": [
-   "Minhyuk"
-  ],
-  "group": [
-   "MONSTA X",
-   "몬스타엑스"
-  ],
-  "exclude": [
-   "Shownu",
-   "Kihyun",
-   "Hyungwon",
-   "Joohoney",
-   "I.M",
-   "Changkyun",
-   "Im Chang-kyun"
-  ]
+  "file": "File:Lee Min-hyuk at Old School Public Broadcasting in October 2016.jpg"
  },
  "monsta-x--kihyun": {
-  "names": [
-   "Kihyun"
-  ],
-  "group": [
-   "MONSTA X",
-   "몬스타엑스"
-  ],
-  "exclude": [
-   "Shownu",
-   "Minhyuk",
-   "Hyungwon",
-   "Joohoney",
-   "I.M",
-   "Changkyun",
-   "Im Chang-kyun"
-  ]
+  "file": "File:190424 Kihyun The Fact Music Awards (1).png"
  },
  "monsta-x--hyungwon": {
-  "names": [
-   "Hyungwon"
-  ],
-  "group": [
-   "MONSTA X",
-   "몬스타엑스"
-  ],
-  "exclude": [
-   "Shownu",
-   "Minhyuk",
-   "Kihyun",
-   "Joohoney",
-   "I.M",
-   "Changkyun",
-   "Im Chang-kyun"
-  ]
+  "file": "File:2025-05-28 Hyungwon at Gimpo International Airport 02 (cropped).jpg"
  },
  "katseye--manon": {
-  "names": [
-   "Manon"
-  ],
-  "group": [
-   "KATSEYE"
-  ],
-  "exclude": [
-   "Sophia",
-   "Daniela",
-   "Lara",
-   "Megan",
-   "Yoonchae"
-  ]
+  "file": "File:Manon Bannerman 2025 (cropped).jpeg"
+ },
+ "seventeen--vernon": {
+  "file": "File:Vernon Estee Lauder 240807.png"
+ },
+ "ateez--seonghwa": {
+  "file": "File:2026-04-02 Seonghwa for Marie Claire Korea 01.jpg"
  }
 }

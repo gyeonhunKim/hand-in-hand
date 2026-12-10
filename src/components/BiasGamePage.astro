@@ -663,11 +663,18 @@ const data = { groups: groups.map((g) => ({ ...g, h: g.hub ? href(lang, `artist/
   .bc.enter[data-pick='0'] { animation: inL .35s ease-out; } .bc.enter[data-pick='1'] { animation: inR .35s ease-out; }
   @keyframes inL { from { transform: translateX(-30px) scale(.96); opacity: 0; } } @keyframes inR { from { transform: translateX(30px) scale(.96); opacity: 0; } }
   .bc.win { transform: scale(1.04); box-shadow: 0 0 0 4px #ffd54a, 0 12px 30px color-mix(in srgb, var(--c) 45%, transparent); }
-  .bc.win::after { content: '👑'; position: absolute; top: 34px; right: 10px; font-size: 1.6rem; animation: pop .35s ease-out; }
+  .bc.win::after { content: '👑'; position: absolute; top: 34px; right: 10px; font-size: 1.6rem; z-index: 3; animation: pop .35s ease-out; }
   @keyframes pop { from { transform: scale(0) rotate(-30deg); } }
   .bc.lose { opacity: .35; filter: grayscale(.85); transform: scale(.93); }
   .bc :global(.bc-tag) { position: absolute; top: 12px; left: 12px; right: 12px; font-size: .72rem; font-weight: 800; letter-spacing: .03em; padding: 4px 10px; border-radius: 999px; background: rgba(0,0,0,.2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .bc :global(.bc-mono) { width: 76px; height: 76px; border-radius: 50%; display: grid; place-items: center; font-size: 2.3rem; font-weight: 900; background: rgba(255,255,255,.22); box-shadow: inset 0 0 0 3px rgba(255,255,255,.45); margin-bottom: 8px; }
+  .bc :global(.bc-mono) { width: 84px; height: 84px; border-radius: 50%; display: grid; place-items: center; font-size: 2.4rem; font-weight: 900; background: linear-gradient(160deg, rgba(255,255,255,.34), rgba(255,255,255,.1)); box-shadow: inset 0 0 0 3px rgba(255,255,255,.55), 0 0 0 6px rgba(255,255,255,.12), 0 8px 18px rgba(0,0,0,.18); margin-bottom: 10px; text-shadow: 0 2px 6px rgba(0,0,0,.2); }
+  /* Name card (no free photo yet): soft sparkle + stripe pattern behind a ringed initial, so it reads as a designed card, not a missing image. */
+  .bc:not(.photo)::before { content: ''; position: absolute; inset: 0; z-index: 0; pointer-events: none;
+    background: radial-gradient(circle at 18% 30%, rgba(255,255,255,.55) 0 1.5px, transparent 2.5px), radial-gradient(circle at 82% 22%, rgba(255,255,255,.45) 0 2px, transparent 3px),
+      radial-gradient(circle at 74% 78%, rgba(255,255,255,.4) 0 1.5px, transparent 2.5px), radial-gradient(circle at 26% 84%, rgba(255,255,255,.3) 0 2px, transparent 3px),
+      radial-gradient(60% 45% at 50% 42%, rgba(255,255,255,.18), transparent 70%), repeating-linear-gradient(135deg, rgba(255,255,255,.05) 0 12px, transparent 12px 24px); }
+  .bc:not(.photo) > :global(.bc-mono), .bc:not(.photo) > :global(.bc-main), .bc:not(.photo) > :global(.bc-alt), .bc:not(.photo) > :global(.bc-b) { position: relative; z-index: 1; }
+  .bc:not(.photo) > :global(.bc-tag), .bc:not(.photo) > :global(.bc-rate) { z-index: 1; }
   .bc :global(.bc-main) { font-size: clamp(1.35rem, 6vw, 2.1rem); font-weight: 900; line-height: 1.12; text-shadow: 0 2px 8px rgba(0,0,0,.18); }
   .bc :global(.bc-alt) { font-size: 1rem; font-weight: 700; opacity: .92; }
   .bc :global(.bc-b) { font-size: .78rem; opacity: .88; margin-top: 4px; }
@@ -753,7 +760,7 @@ const data = { groups: groups.map((g) => ({ ...g, h: g.hub ? href(lang, `artist/
   .bg-faq summary { font-weight: 700; cursor: pointer; }
   @media (max-width: 460px) {
     .bg-box { padding: 14px; } .bc { min-height: 250px; padding: 40px 6px 26px; border-radius: 18px; } .bg-vs { gap: 4px; }
-    .bc :global(.bc-mono) { width: 60px; height: 60px; font-size: 1.8rem; } .bg-x { font-size: .85rem; padding: 6px 4px; }
+    .bc :global(.bc-mono) { width: 64px; height: 64px; font-size: 1.85rem; } .bg-x { font-size: .85rem; padding: 6px 4px; }
   }
   @media (prefers-reduced-motion: reduce) { .bc, .bg-bar i, .bg-sets button { transition: none; } .bc.enter, .bc.win::after, .bg-stage, .bg-stage-h, .bc :global(.bc-rate) { animation: none; } }
 </style>
