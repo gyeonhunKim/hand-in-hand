@@ -199,7 +199,7 @@ export function existsInExtra(path: string, lang?: string) {
   const p = path.replace(/^\//, '');
   if (lang && EN_ONLY[p]?.includes(lang)) return false;
   return p === '' || /^posts\/[^/]+\/?$/.test(p) || /^topics\/(travel|kpop|beauty|idols|music)\/?$/.test(p)
-    || ['korea-shopping/', 'top5/', 'concerts/', 'kpop-korea-now/', 'updates/', 'local/', 'hot/', 'idol-trips/', 'learn/', 'from-europe/', 'me/', 'correct/'].includes(p);
+    || ['korea-shopping/', 'top5/', 'concerts/', 'kpop-korea-now/', 'updates/', 'local/', 'hot/', 'idol-trips/', 'learn/', 'from-europe/', 'me/', 'correct/', 'kpop-bias-game/'].includes(p);
 }
 // Free downloads have their own per-language pages.
 const FREE_PAGES = ['es', 'id', 'hu', 'de'];
