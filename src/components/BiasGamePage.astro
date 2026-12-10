@@ -46,7 +46,6 @@ const starSets = (['male-stars', 'female-stars'] as const).map((key) => ({
   m: ((stars as any)[key] as any[]).map((x) => ({ i: `star--${x.id}`, n: x.name, k: x.ko, w: lang === 'ko' ? x.ko_known : x.en_known, p: x.post && posts.has(x.post) ? x.post : undefined, ph: ph(`star--${x.id}`, lang === 'ko' ? x.ko : x.name, x.photo) })),
 }));
 groups.push(...starSets);
-const photoCount = idols.reduce((n, g) => n + g.m.filter((m) => m.ph).length, 0);
 const creditList = [...new Map(credits.map((c) => [c.src, c])).values()];
 const boys = idols.filter((g) => g.kind === 'boy'), girls = idols.filter((g) => g.kind === 'girl');
 const count = (gs: typeof groups) => new Set(gs.flatMap((g) => g.m.map((m) => `${m.n}|${m.b ?? ''}`))).size; // people, not cards (Haechan: NCT 127 + DREAM)
@@ -95,8 +94,8 @@ const faq = [
    tx('Win share: of all world cups won by the members shown, how many this member won. 1:1 win rate: how often fans picked this member when they met someone in a match. Both count only finished world cups, anonymously.',
       '우승 비율은 표에 있는 멤버들의 우승 중 이 멤버가 차지한 비율, 1:1 승률은 대결에서 이 멤버가 선택된 비율이에요. 끝까지 마친 월드컵만, 익명으로 집계해요.')],
   [tx('Where are the photos from?', '사진은 어디서 왔어요?'),
-   tx(`We only use photos with a free licence from Wikimedia Commons (CC BY / CC BY-SA), credited on every card and in the list at the bottom of this page. ${photoCount} of ${idolCount} members have one so far; the others get a name card until a free photo is available. No agency, broadcast or press photos.`,
-      `위키미디어 공용의 자유 이용 사진(CC BY / CC BY-SA)만 쓰고, 카드마다 그리고 이 페이지 맨 아래에 출처를 적어요. 지금은 ${idolCount}명 중 ${photoCount}명이 사진이 있고, 나머지는 자유 이용 사진이 생길 때까지 이름 카드로 나와요. 소속사·방송·언론 사진은 쓰지 않아요.`)],
+   tx(`We only use photos with a free licence from Wikimedia Commons (CC BY / CC BY-SA), credited on every card and in the list at the bottom of this page. Every member in the game has one (${idolCount} so far); members without a free photo yet are left out until one is available. No agency, broadcast or press photos.`,
+      `위키미디어 공용의 자유 이용 사진(CC BY / CC BY-SA)만 쓰고, 카드마다 그리고 이 페이지 맨 아래에 출처를 적어요. 게임에 나오는 ${idolCount}명은 모두 사진이 있고, 아직 자유 이용 사진이 없는 멤버는 사진이 생길 때까지 빠져 있어요. 소속사·방송·언론 사진은 쓰지 않아요.`)],
   [tx('What happened to the fan vote?', '팬 투표는 어디 갔어요?'),
    tx('The old one-tap fan vote is now this world cup: instead of tapping a name, you pick your bias match by match, and every result counts in the ranking.',
       '예전 팬 투표는 최애 월드컵으로 바뀌었어요. 이름을 한 번 누르는 대신 1:1로 골라 끝까지 가고, 그 결과가 랭킹에 들어가요.')],
