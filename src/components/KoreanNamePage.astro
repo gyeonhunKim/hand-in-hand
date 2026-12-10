@@ -16,6 +16,11 @@ const T = {
   also: tx('Also written', '다른 표기'),
   copied: tx('Copied!', '복사했어요!'),
   empty: tx('Type a name in English letters (A–Z).', '영문 알파벳(A–Z)으로 이름을 입력해 주세요.'),
+  // share card (drawn on a canvas in the browser)
+  cardTop: tx('MY NAME IN KOREAN', '내 이름을 한글로'),
+  cardAsk: tx("What's yours?", '내 이름은 한글로 뭘까?'),
+  shareText: tx('My name in Korean is {ko} 🇰🇷 What\'s yours? #MyKoreanName', '내 이름을 한글로 쓰면 {ko} 🇰🇷 너는? #MyKoreanName'),
+  saved: tx('Saved!', '저장했어요!'),
 };
 const faq = [
   [tx('Is this my "official" Korean name?', '이게 공식 한글 이름인가요?'),
@@ -51,6 +56,17 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
         <button type="button" data-copy>📋 {tx('Copy', '복사')}</button>
         <a data-practice href={href(lang, 'writing-practice/')}>✍️ {tx('Practise writing it', '따라 쓰기 연습지')}</a>
       </p>
+      <div class="kn-card">
+        <button type="button" class="kn-card-make" data-card-make>📸 {tx('Make a share card', '공유 카드 만들기')}</button>
+        <div class="kn-card-box" data-card-box hidden>
+          <img data-card-img alt={tx('Your Korean name card', '내 한글 이름 카드')} width="1080" height="1920" />
+          <p class="kn-card-btns">
+            <button type="button" data-card-share hidden>📤 {tx('Share', '공유하기')}</button>
+            <button type="button" data-card-save>⬇️ {tx('Save image', '이미지 저장')}</button>
+          </p>
+          <p class="kn-card-tip">{tx('Post it to your story with #MyKoreanName and ask your friends theirs!', '#MyKoreanName 태그로 스토리에 올리고 친구 이름도 물어보세요!')}</p>
+        </div>
+      </div>
     </div>
     <p class="kn-err" data-err hidden>{T.empty}</p>
 
@@ -70,7 +86,7 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
       {faq.map(([q, a]) => <details><summary>{q}</summary><p>{a}</p></details>)}
     </section>
   </div>
-  <script type="application/json" data-kn-t set:html={JSON.stringify(T)} />
+  <script type="application/json" data-kn-t set:html={JSON.stringify({ ...T, lang, url: `kchingu.net${href(lang, 'korean-name/')}` })} />
 </Base>
 
 <script>
@@ -83,13 +99,18 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
   const practice = document.querySelector<HTMLAnchorElement>('[data-practice]')!;
   const base = practice.getAttribute('href')!;
   let current = '';
+  let currentName = '';
+  let currentRom = '';
   function run(name: string, push = true) {
+    resetCard();
     const res = convert(name);
     if (!res.length) { out.hidden = true; err.hidden = false; return; }
     err.hidden = true; out.hidden = false;
     current = res.map((r) => r.ko[0]).join(' ');
     out.querySelector('[data-ko]')!.textContent = current;
-    out.querySelector('[data-rom]')!.textContent = res.map((r) => romanize(r.ko[0])).join(' / ');
+    currentName = name.trim().replace(/\s+/g, ' ');
+    currentRom = res.map((r) => romanize(r.ko[0])).join(' / ');
+    out.querySelector('[data-rom]')!.textContent = currentRom;
     const ul = out.querySelector('[data-words]')!;
     ul.replaceChildren(...res.map((r) => {
       const li = document.createElement('li');
@@ -111,6 +132,132 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
   copyBtn.addEventListener('click', async () => {
     try { await navigator.clipboard.writeText(current); const t = copyBtn.textContent; copyBtn.textContent = '✅ ' + T.copied; setTimeout(() => (copyBtn.textContent = t), 1500); } catch {}
   });
+  // ---- share card: 1080×1920 (9:16, story / reel size), drawn locally, nothing uploaded ----
+  const FONT = '"Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", "Noto Sans CJK KR", sans-serif';
+  const cardBox = document.querySelector<HTMLElement>('[data-card-box]')!;
+  const cardImg = document.querySelector<HTMLImageElement>('[data-card-img]')!;
+  const shareBtn = document.querySelector<HTMLButtonElement>('[data-card-share]')!;
+  const saveBtn = document.querySelector<HTMLButtonElement>('[data-card-save]')!;
+  let cardBlob: Blob | null = null; let cardUrl = '';
+  function resetCard() { cardBox.hidden = true; cardBlob = null; if (cardUrl) { URL.revokeObjectURL(cardUrl); cardUrl = ''; } }
+  function fit(ctx: CanvasRenderingContext2D, text: string, weight: number, max: number, width: number) {
+    let size = max;
+    do { ctx.font = `${weight} ${size}px ${FONT}`; if (ctx.measureText(text).width <= width) break; size -= 4; } while (size > 24);
+    return size;
+  }
+  function loadImg(src: string) {
+    return new Promise<HTMLImageElement | null>((ok) => { const i = new Image(); i.onload = () => ok(i); i.onerror = () => ok(null); i.src = src; });
+  }
+  async function drawCard() {
+    const W = 1080, H = 1920, cx = W / 2;
+    const c = document.createElement('canvas'); c.width = W; c.height = H;
+    const ctx = c.getContext('2d')!;
+    try { await document.fonts.ready; } catch {}
+    const RED = '#c8243f', INK = '#1f1a17', SOFT = '#7a6f62';
+    // hanji paper: warm cream + faint fibres (seeded, so the same name gives the same card)
+    ctx.fillStyle = '#f7f1e6'; ctx.fillRect(0, 0, W, H);
+    let seed = 7; for (const ch of current) seed = (seed * 31 + ch.charCodeAt(0)) % 233280;
+    const rnd = () => (seed = (seed * 9301 + 49297) % 233280) / 233280;
+    ctx.lineCap = 'round';
+    for (let i = 0; i < 900; i++) {
+      const x = rnd() * W, y = rnd() * H, l = 6 + rnd() * 26, a = rnd() * Math.PI;
+      ctx.strokeStyle = `rgba(150,120,80,${0.04 + rnd() * 0.07})`; ctx.lineWidth = 1 + rnd() * 1.5;
+      ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x + Math.cos(a) * l, y + Math.sin(a) * l); ctx.stroke();
+    }
+    // double frame
+    ctx.strokeStyle = RED; ctx.lineWidth = 6; ctx.strokeRect(46, 46, W - 92, H - 92);
+    ctx.lineWidth = 2; ctx.strokeRect(64, 64, W - 128, H - 128);
+    ctx.textAlign = 'center'; ctx.textBaseline = 'alphabetic';
+    // label + original name
+    ctx.fillStyle = RED; ctx.font = `800 38px ${FONT}`;
+    (ctx as any).letterSpacing = '8px'; ctx.fillText(T.cardTop as string, cx, 260); (ctx as any).letterSpacing = '0px';
+    ctx.fillStyle = SOFT; fit(ctx, currentName, 700, 66, W - 240); ctx.fillText(currentName, cx, 350);
+    // Hangul (the star); long names break between words, up to 3 lines
+    const words = current.split(' ');
+    const group = (arr: string[], n: number, sep: string) => { const per = Math.ceil(arr.length / n); const out: string[] = []; for (let i = 0; i < arr.length; i += per) out.push(arr.slice(i, i + per).join(sep)); return out; };
+    let n = 1; let ks = 0;
+    for (let k = 1; k <= Math.min(3, words.length); k++) {
+      const size = Math.min(...group(words, k, ' ').map((l) => fit(ctx, l, 900, [280, 170, 112][k - 1], W - 220)));
+      if (size > ks) { ks = size; n = k; }
+      if (size >= 150) break;
+    }
+    const lines = group(words, n, ' ');
+    ctx.fillStyle = INK; ctx.font = `900 ${ks}px ${FONT}`;
+    const lh = ks * 1.15; const firstY = 620 - (lines.length - 1) * lh / 2 + ks * 0.36;
+    lines.forEach((l, i) => ctx.fillText(l, cx, firstY + i * lh));
+    // syllable tiles: each block with its sound, the "learn something" part of the card
+    const sy: { ko: string; rom: string }[][] = words.map((w) => { const r = romanize(w).split('-'); return [...w].map((ch, i) => ({ ko: ch, rom: r[i] || '' })); });
+    const total = sy.reduce((t, w) => t + w.length, 0);
+    let tilesBottom = 860;
+    if (total <= 14) {
+      const rows: typeof sy[] = [[]]; let cnt = 0;
+      for (const w of sy) { if (cnt && cnt + w.length > 7) { rows.push([]); cnt = 0; } rows[rows.length - 1].push(w); cnt += w.length; }
+      const tw0 = rows.some((r) => r.reduce((t, w) => t + w.length, 0) > 5) ? 108 : 128;
+      const th = Math.min(tw0 * 1.22, (300 - (rows.length - 1) * 16) / rows.length), tw = th / 1.22, gap = 12, wgap = 34;
+      rows.forEach((row, ri) => {
+        const rowW = row.reduce((t, w) => t + w.length * tw + (w.length - 1) * gap, 0) + (row.length - 1) * wgap;
+        let x = cx - rowW / 2; const y = 900 + ri * (th + 16);
+        for (const w of row) {
+          for (const t of w) {
+            ctx.fillStyle = '#fffdf8'; ctx.strokeStyle = 'rgba(200,36,63,.35)'; ctx.lineWidth = 2;
+            ctx.beginPath(); ctx.roundRect(x, y, tw, th, 18); ctx.fill(); ctx.stroke();
+            ctx.fillStyle = INK; ctx.font = `800 ${tw * 0.56}px ${FONT}`; ctx.fillText(t.ko, x + tw / 2, y + th * 0.56);
+            ctx.fillStyle = RED; fit(ctx, t.rom, 700, tw * 0.25, tw - 14); ctx.fillText(t.rom, x + tw / 2, y + th * 0.86);
+            x += tw + gap;
+          }
+          x += wgap - gap;
+        }
+        tilesBottom = y + th;
+      });
+    } else {
+      ctx.fillStyle = RED; const r = words.map((w) => romanize(w)).join(' / ');
+      fit(ctx, r, 700, 44, W - 220); ctx.fillText(r, cx, 970); tilesBottom = 1000;
+    }
+    // red name seal (도장): first word, up to 4 syllables in a grid
+    const sw = [...words[0]]; const sc = sw.length <= 4 ? sw : sw.slice(0, 1);
+    const cols = sc.length === 4 ? 2 : 1, rowsN = Math.ceil(sc.length / cols);
+    const cell = 54, pad = 14, sW = cols * cell + pad * 2, sH = rowsN * cell + pad * 2;
+    ctx.save(); ctx.translate(W - 210, 1570); ctx.rotate(-0.12);
+    ctx.fillStyle = RED; ctx.globalAlpha = 0.92; ctx.beginPath(); ctx.roundRect(-sW / 2, -sH / 2, sW, sH, 12); ctx.fill();
+    ctx.globalAlpha = 1; ctx.strokeStyle = '#f7f1e6'; ctx.lineWidth = 3; ctx.beginPath(); ctx.roundRect(-sW / 2 + 7, -sH / 2 + 7, sW - 14, sH - 14, 8); ctx.stroke();
+    ctx.fillStyle = '#fff6ee'; ctx.font = `900 ${cell * 0.82}px ${FONT}`;
+    sc.forEach((ch, i) => { const col = i % cols, row = Math.floor(i / cols); ctx.fillText(ch, -sW / 2 + pad + col * cell + cell / 2, -sH / 2 + pad + row * cell + cell * 0.8); });
+    ctx.restore();
+    // question + hashtag
+    const qy = 1340;
+    ctx.fillStyle = INK; fit(ctx, T.cardAsk as string, 900, 84, W - 200); ctx.fillText(T.cardAsk as string, cx, qy);
+    ctx.fillStyle = RED; ctx.font = `800 54px ${FONT}`; ctx.fillText('#MyKoreanName', cx, qy + 90);
+    // brand: tower logo + KChingu + URL
+    const tower = await loadImg('/logo-tower.png');
+    ctx.font = `900 62px ${FONT}`;
+    const brand = 'KChingu'; const bw = ctx.measureText(brand).width; const lw = tower ? 30 : 0; const gp = tower ? 16 : 0;
+    const bx = cx - (bw + lw + gp) / 2;
+    if (tower) ctx.drawImage(tower, bx, 1508, lw, lw * 128 / 49);
+    ctx.textAlign = 'left'; ctx.fillStyle = RED; ctx.fillText(brand, bx + lw + gp, 1574);
+    ctx.textAlign = 'center'; ctx.fillStyle = SOFT; ctx.font = `700 40px ${FONT}`; ctx.fillText(T.url as string, cx, 1640);
+    return new Promise<Blob | null>((ok) => c.toBlob((b) => ok(b), 'image/png'));
+  }
+  const fileName = () => `my-korean-name-${currentName.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'card'}.png`;
+  const shareUrl = () => `https://${T.url}?${new URLSearchParams({ n: currentName, utm_source: 'share', utm_medium: 'card', utm_campaign: 'korean-name' })}`;
+  document.querySelector('[data-card-make]')!.addEventListener('click', async () => {
+    resetCard();
+    cardBlob = await drawCard(); if (!cardBlob) return;
+    cardUrl = URL.createObjectURL(cardBlob); cardImg.src = cardUrl; cardBox.hidden = false;
+    const f = new File([cardBlob], fileName(), { type: 'image/png' });
+    shareBtn.hidden = !(navigator.canShare && navigator.canShare({ files: [f] }));
+    cardBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  });
+  saveBtn.addEventListener('click', () => {
+    if (!cardUrl) return;
+    const a = document.createElement('a'); a.href = cardUrl; a.download = fileName(); document.body.append(a); a.click(); a.remove();
+    const t = saveBtn.textContent; saveBtn.textContent = '✅ ' + T.saved; setTimeout(() => (saveBtn.textContent = t), 1500);
+  });
+  shareBtn.addEventListener('click', async () => {
+    if (!cardBlob) return;
+    const f = new File([cardBlob], fileName(), { type: 'image/png' });
+    try { await navigator.share({ files: [f], text: `${(T.shareText as string).replace('{ko}', current)} ${shareUrl()}` }); } catch {}
+  });
+
   const q = new URLSearchParams(location.search).get('n');
   if (q) { input.value = q.slice(0, 60); run(input.value, false); }
 </script>
@@ -133,6 +280,14 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
   .kn-words :global(small.ok) { color: #1d7a45; }
   .kn-acts { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 0; }
   .kn-acts button, .kn-acts a { font: inherit; font-weight: 700; font-size: .9rem; padding: 9px 14px; border: 1px solid var(--line); border-radius: 999px; background: var(--card, #fff); color: var(--text); text-decoration: none; cursor: pointer; }
+  .kn-card { margin-top: 14px; }
+  .kn-card-make { font: inherit; font-weight: 800; font-size: 1rem; padding: 11px 20px; border: 0; border-radius: 999px; background: var(--accent); color: #fff; cursor: pointer; }
+  .kn-card-box { margin-top: 14px; }
+  .kn-card-box img { display: block; width: min(260px, 70vw); height: auto; margin: 0 auto; border-radius: 16px; box-shadow: 0 8px 24px rgba(80,40,90,.18); }
+  .kn-card-btns { display: flex; justify-content: center; gap: 8px; margin: 12px 0 6px; }
+  .kn-card-btns button { font: inherit; font-weight: 700; font-size: .9rem; padding: 9px 16px; border: 1px solid var(--line); border-radius: 999px; background: var(--card, #fff); color: var(--text); cursor: pointer; }
+  .kn-card-btns button[data-card-share] { background: var(--lilac); color: #fff; border-color: var(--lilac); }
+  .kn-card-tip { font-size: .85rem; color: var(--muted); margin: 0; }
   .kn-err { color: var(--accent); }
   .kn-info, .kn-faq { margin-top: 28px; }
   .kn-info li { margin-bottom: 6px; }

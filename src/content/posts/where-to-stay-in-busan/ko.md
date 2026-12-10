@@ -45,7 +45,7 @@ sources:
 - **단점:** 바다가 없고 북적여요.
 - **이런 분께:** 예산이 적거나 경주·기장 당일치기를 하려면.
 
-<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="여행 준비" loading="lazy" /><figcaption>여행 준비. 일러스트: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-guesthouse-checkin-4x5.webp" alt="작은 게스트하우스에서 체크인." loading="lazy" width="864" height="1080" /><figcaption>작은 게스트하우스에서 체크인. 일러스트: KChingu</figcaption></figure>
 
 ## 남포동: 옛 부산
 옛 항구 지역이에요. **자갈치시장**, 국제시장, BIFF 광장 길거리 음식, 부산타워가 있고 감천문화마을도 택시로 가까워요.

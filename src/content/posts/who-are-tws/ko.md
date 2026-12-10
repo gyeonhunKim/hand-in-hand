@@ -58,6 +58,6 @@ sources:
 
 ## 42라면 투표하기 🗳️
 
-그룹별 하루 한 표: [투어스에 투표하기](/ko/vote/#tws)
+👑 나의 최애는 누구? [K팝 최애 월드컵](/ko/kpop-bias-game/?g=mix-boy)에서 둘 중 한 명씩 골라 찾아보세요.
 
 더 보기: [보이넥스트도어는 누구?](/ko/posts/who-are-boynextdoor/) · [TXT는 누구?](/ko/posts/who-are-txt/) · [K-pop 팬덤명 모음](/ko/posts/kpop-fandom-names-list/)

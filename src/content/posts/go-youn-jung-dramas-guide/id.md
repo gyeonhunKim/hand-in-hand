@@ -1,6 +1,8 @@
 ---
 title: "Drama Go Youn-jung: Pilihan Nomor 1 Developer Kami (Mulai dari Mana dan Tonton Apa Selanjutnya)"
 description: "Alasan Go Youn-jung (고윤정) jadi satu-satunya aktris yang direkomendasikan developer situs kami ke semua orang: Alchemy of Souls, Moving, Resident Playbook, dan Can This Love Be Translated? dari Netflix, dalam urutan tonton versi kami, lengkap dengan trailer resmi."
+seoTitle: "Drama Go Youn-jung: Urutan Nonton & Profil"
+seoDescription: "Drama Go Youn-jung (고윤정) dalam urutan nonton kami: Can This Love Be Translated?, Moving, Resident Playbook, dan Alchemy of Souls, dengan trailer resmi."
 category: dramas
 sticker: cat/party
 thumb: "개발자 원픽 · 고윤정"

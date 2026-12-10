@@ -45,7 +45,7 @@ Busan's downtown, where **Lines 1 and 2 meet**. Underground shopping streets, Lo
 - **Not so good:** no sea, busy and noisy.
 - **Pick it if:** you're on a budget or doing day trips (Gyeongju, Gijang).
 
-<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Illustration: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-guesthouse-checkin-4x5.webp" alt="Checking in at a small guesthouse." loading="lazy" width="864" height="1080" /><figcaption>Checking in at a small guesthouse. Illustration: KChingu</figcaption></figure>
 
 ## Nampo-dong: old Busan
 The old port area: **Jagalchi Fish Market**, Gukje Market, BIFF Square street food and Busan Tower. Gamcheon Culture Village is a short taxi ride away.

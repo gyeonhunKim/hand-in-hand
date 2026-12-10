@@ -44,4 +44,4 @@ Még két szó, amivel találkozhatsz: **진정** (*jinjeong*) = nyugtató, az i
 
 </div>
 
-*Nem hirdetés: egyik márka sem fizet nekünk. Ezek csak a szavak.*
+*Nem szponzorált: egyik márka sem fizet nekünk. Ezek csak a szavak. Az egyetlen partnerlink a cikk végi Olive Young Global doboz (Hirdetés jelöléssel).*

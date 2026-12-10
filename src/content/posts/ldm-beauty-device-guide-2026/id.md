@@ -1,5 +1,5 @@
 ---
-title: "Alat Kecantikan LDM, Gadget Perawatan Kulit di Rumah yang Lagi Hits di Korea (Bukan Iklan): Cara Kerja, Bukti, Model, dan yang Perlu Dicek"
+title: "Alat Kecantikan LDM, Gadget Perawatan Kulit di Rumah yang Lagi Hits di Korea (Bukan Sponsor): Cara Kerja, Bukti, Model, dan yang Perlu Dicek"
 description: "\"LDM water-drop lifting\" di klinik kulit Korea, tapi di rumah? Seorang Korea menjelaskan apa itu alat LDM, kenapa selalu sold out, apa kata bukti yang sebenarnya, model utama beserta harganya, dan apa yang perlu dicek sebelum membeli."
 category: beauty
 sticker: beauty/serum
@@ -20,7 +20,7 @@ sources:
   - { title: "Doctor Now (Korean): what LDM water-drop lifting is", url: "https://doctornow.co.kr/content/magazine/38cd9f29bab14234a121c85f6c067ad9" }
 ---
 
-> **Bukan iklan.** Tidak ada merek yang membayar atau mengirimiku apa pun, dan di sini tidak ada tautan afiliasi. Ini hanya rangkuman berita dan informasi publik, bukan saran medis. Kalau kamu punya masalah kulit atau baru saja menjalani perawatan, temui dokter kulit dulu.
+> **Bukan konten sponsor.** Tidak ada merek yang membayar atau mengirimiku apa pun. Satu-satunya tautan afiliasi adalah kotak Olive Young Global di akhir artikel (bertanda Iklan). Ini hanya rangkuman berita dan informasi publik, bukan saran medis. Kalau kamu punya masalah kulit atau baru saja menjalani perawatan, temui dokter kulit dulu.
 
 Coba habiskan lima menit di komunitas kecantikan Korea, saluran home shopping, atau YouTube sekarang, dan kamu akan terus mendengar satu kata: **LDM**. Idenya sederhana: "LDM water-drop lifting" yang biasa dilakukan di klinik kulit Korea, tapi **di rumah**. 💆‍♀️
 

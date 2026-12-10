@@ -23,7 +23,7 @@ updatedDate: 2026-12-02T07:20:00Z
 - **백탁**(*baektak*):白浮き。「백탁 없음」=白浮きなし
 - **워터프루프**:ウォータープルーフ
 
-<figure class="photo"><img src="/photos/art-skincare-shelf.webp" alt="Skincare on a shelf" loading="lazy" /><figcaption>Skincare on a shelf. イラスト: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-skincare-shelf-pick-4x5.webp" alt="Kビューティーの棚でスキンケア選び。" loading="lazy" width="864" height="1080" /><figcaption>Kビューティーの棚でスキンケア選び。 イラスト: KChingu</figcaption></figure>
 
 ## ヨーロッパで買うとき
 EUの化粧品規制は違うため、同じブランドでもヨーロッパでは違う処方で売られていることがあります。EU向けのラベルを確認して、公式の販売元から買いましょう。

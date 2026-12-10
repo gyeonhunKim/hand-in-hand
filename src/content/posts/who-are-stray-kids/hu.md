@@ -60,6 +60,6 @@ Ha láttál már olyan stadiont, tele piros fényrudakkal, ahol mindenki azt kia
 
 ## STAY vagy? Szavazz rájuk 🗳️
 
-Rajongói szavazást tartunk a legjobb fiúcsapatra. Naponta egy szavazat jár csapatonként: [szavazz a Stray Kidsre](/vote/#stray-kids).
+👑 Ki a kedvenced a Stray Kids tagjai közül? Derítsd ki a [Stray Kids bias-világbajnokságon](/kpop-bias-game/?g=stray-kids): kettőből válassz egyet, amíg egy tag marad.
 
 További cikkek: [Kik az IVE?](/hu/posts/who-are-ive/) · [az ENHYPEN Jungwonja](/hu/posts/who-is-enhypen-jungwon/) · [a K-pop generációk magyarázata](/hu/posts/kpop-generations-explained/)

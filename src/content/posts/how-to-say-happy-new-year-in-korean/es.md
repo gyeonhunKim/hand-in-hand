@@ -6,6 +6,7 @@ level: beginner
 sticker: hanguk
 thumb: "새해 복 많이 받으세요"
 pubDate: 2026-12-03T01:00:00Z
+updatedDate: 2026-12-09T13:30:00Z
 words: [saehae-bok, tteokguk, haedoji, yeonmal]
 ---
 En coreano no se dice "feliz" Año Nuevo. Se dice **"recibe mucha suerte en el nuevo año"**. Aquí te explico cómo decirlo y qué mensajes envían realmente los coreanos. 🎍
@@ -42,6 +43,40 @@ Dilo de un tirón: *sae-hae-bong-ma-ni-ba-deu-se-yo*. 복 + 많 se une y suena c
 
 El día de Año Nuevo muchos coreanos comen **tteokguk (떡국)**, sopa de pastel de arroz, y algunos salen a ver el **primer amanecer del año (해돋이)**. [Nochevieja en Seúl](/es/posts/new-years-eve-in-seoul/) · [Jeju en invierno](/es/posts/jeju-in-winter-guide/).
 
+## 5 palabras coreanas de fin de año y Año Nuevo
+
+### 1. 연말 (yeonmal): fin de año
+
+Todo diciembre es **연말**: luces, galas de premios de fin de año en la tele, y todos tus amigos preguntando **"연말에 뭐 해?"** (*¿Qué vas a hacer en las fiestas?*).
+
+### 2. 송년회 (songnyeonhoe): fiesta de fin de año
+
+Una fiesta para "despedir el año", con amigos, compañeros de trabajo o tu antiguo grupo del colegio. Los calendarios coreanos de diciembre son básicamente una lista de 송년회.
+
+### 3. 새해 복 많이 받으세요 (saehae bok mani badeuseyo): ¡Feliz Año Nuevo!
+
+Literalmente "Que recibas muchas bendiciones en el año nuevo". La frase coreana más importante de enero. Con amigos, la versión informal es **새해 복 많이 받아!**
+
+<figure class="photo"><img src="/photos/art-lightstick-ocean.webp" alt="A sea of lightsticks at a concert" loading="lazy" /><figcaption>A sea of lightsticks at a concert. Ilustración: KChingu</figcaption></figure>
+
+### 4. 떡국 (tteokguk): sopa de pasteles de arroz de Año Nuevo
+
+Rodajas de pastel de arroz en un caldo claro. Según la tradición, **un plato te hace un año más viejo**, así que los niños coreanos bromean con comer dos platos para crecer más rápido.
+
+### 5. 해돋이 (haedoji): el primer amanecer
+
+Muchos coreanos viajan a la **costa este** para ver el primer amanecer del año el 1 de enero y pedir un deseo. Hace frío, es muy temprano y es precioso.
+
+### Sorpresa: la Navidad en Corea es para las parejas
+
+En Europa, la Navidad es para estar en familia. En Corea se parece más al **Día de San Valentín**: las parejas salen en citas, los restaurantes están llenos y los solteros bromean sobre una "Navidad en solitario". El tiempo en familia es en **설날** (*Seollal*, el Año Nuevo Lunar), a finales de enero o en febrero.
+
+<div class="kcorner">
+
+Envíale esto a un amigo coreano el 1 de enero: **"새해 복 많이 받아! 올해도 잘 부탁해!"** (*saehae bok mani bada! olhaedo jal butakae!*): "¡Feliz Año Nuevo! ¡Que tengamos un gran año juntos!"
+
+</div>
+
 ## Relacionado
 
-- [Palabras coreanas de fin de año y Año Nuevo](/es/posts/top5-korean-year-end-new-year/) · [Feliz Navidad en coreano](/es/posts/merry-christmas-in-korean/)
+- [Feliz Navidad en coreano](/es/posts/merry-christmas-in-korean/)

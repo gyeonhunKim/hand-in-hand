@@ -55,6 +55,6 @@ Enam sahabat yang terasa seperti, ya, cowok-cowok tetangga sebelah: lagu tentang
 
 ## Kamu seorang ONEDOOR? Vote untuk mereka 🗳️
 
-Satu suara per grup per hari: [vote untuk BOYNEXTDOOR](/vote/#boynextdoor).
+👑 Siapa bias kamu? Main [K-pop bias world cup](/kpop-bias-game/?g=mix-boy): pilih 1 dari 2 idol sampai tersisa satu.
 
 Baca juga: [Mengenal TWS](/id/posts/who-are-tws/) · [Mengenal TXT](/id/posts/who-are-txt/) · [Daftar nama fandom K-pop](/id/posts/kpop-fandom-names-list/)

@@ -58,6 +58,6 @@ TWS fue el primer grupo de chicos nuevo de PLEDIS desde que SEVENTEEN debutó en
 
 ## ¿Eres 42? Vota por ellos 🗳️
 
-Un voto por grupo al día: [vota por TWS](/vote/#tws).
+👑 ¿Quién es tu bias? Juega a nuestro [mundial de bias del K-pop](/kpop-bias-game/?g=mix-boy): elige 1 de 2 idols hasta que quede uno.
 
 Más: [BOYNEXTDOOR explicado](/es/posts/who-are-boynextdoor/) · [TXT explicado](/es/posts/who-are-txt/) · [Lista de nombres de fandoms de K-pop](/es/posts/kpop-fandom-names-list/)

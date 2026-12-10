@@ -38,7 +38,7 @@ const L = en ? {
   cta: '한국 투어·입장권·당일 여행', planner: '한국 여행 계획하기 →',
 };
 ---
-<Base lang={lang} title={L.title} description={L.desc} altPath="festivals/" noindex={list.length === 0}>
+<Base lang={lang} title={L.title} description={L.desc} altPath="festivals/" image="/og/festivals.jpg" noindex={list.length === 0}>
   <h1>{L.h1}</h1>
   <p class="lead">{L.lead}</p>
   {list.length === 0 && <p class="muted">{L.empty}</p>}

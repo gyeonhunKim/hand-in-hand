@@ -39,7 +39,7 @@ Está en el centro, lleno de hoteles, y por la noche las calles principales se l
 
 Cada puesto fija sus propios horarios y algunos cierran ciertos días, así que el mercado está más animado de media mañana a primera hora de la noche. Más snacks 👉 [Guía de comida callejera coreana](/es/posts/korean-street-food-guide/) · aprende a leer los carteles 👉 [Cómo leer un menú coreano](/es/posts/korean-menu-words/)
 
-<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. Ilustración: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-market-bow-4x5.webp" alt="En el mercado, una pequeña reverencia y un “annyeonghaseyo” bastan." loading="lazy" width="864" height="1080" /><figcaption>En el mercado, una pequeña reverencia y un “annyeonghaseyo” bastan. Ilustración: KChingu</figcaption></figure>
 
 ## Cómo llegar
 - **Estación Mangwon** (망원역), **Línea 6**, **Salida 2**: unos 5 minutos a pie hasta el mercado.

@@ -42,7 +42,7 @@ Harga kartunya sendiri beberapa ribu won dan tidak bisa dikembalikan. Isi ulang 
 ## Aturan transfer yang menghemat uangmu
 Kalau kamu tap saat keluar lalu pindah ke bus lain atau subway dalam waktu **30 menit** (**1 jam** larut malam, pukul 9 malam sampai 7 pagi), perjalanan berikutnya **gratis atau diskon**, sampai empat kali transfer. Ini hanya berlaku kalau kamu **tap saat turun**. Pindah ke nomor bus yang sama lagi tidak dihitung.
 
-<figure class="photo"><img src="/photos/art-subway-map.webp" alt="Getting around by subway" loading="lazy" /><figcaption>Getting around by subway. Ilustrasi: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-subway-confused-4x5.webp" alt="Peta jalur memang membingungkan di awal; aplikasi transportasi membuatnya mudah." loading="lazy" width="864" height="1080" /><figcaption>Peta jalur memang membingungkan di awal; aplikasi transportasi membuatnya mudah. Ilustrasi: KChingu</figcaption></figure>
 
 ## Antarkota
 

@@ -26,6 +26,8 @@ A koreai streetfood olcsó, gyors és nagyon finom. Íme 10 étel, amit érdemes
 ## A híres kombó
 **떡튀순** (*tteok-twi-sun*) = **떡**볶이 + **튀**김 + **순**대. Mártsd a twigimet a tteokbokki szószába. Bízz bennem!
 
+<figure class="photo cut"><img src="/stickers/kc/street-food.webp" alt="Nyársak, tteokbokki és halpogácsa" width="332" height="207" loading="lazy" decoding="async" /><figcaption>Nyársak, tteokbokki és halpogácsa. Illusztráció: KChingu</figcaption></figure>
+
 ## Ingyen leves!
 Az eomuk-árusoknál a forró leves általában ingyen van. Végy egy papírpoharat, és szolgáld ki magad (udvariasan).
 

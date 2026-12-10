@@ -46,4 +46,4 @@ Dua kata lagi yang akan kamu temui: **진정** (*jinjeong*) = menenangkan, untuk
 
 </div>
 
-*Bukan iklan: kami tidak dibayar oleh merek mana pun. Ini hanya kata-katanya saja.*
+*Bukan konten sponsor: kami tidak dibayar oleh merek mana pun. Ini hanya kata-katanya saja. Satu-satunya tautan afiliasi adalah kotak Olive Young Global di akhir artikel (bertanda Iklan).*

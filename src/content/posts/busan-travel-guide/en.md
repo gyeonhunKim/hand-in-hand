@@ -72,6 +72,8 @@ For most first-timers: **Haeundae** for a beach trip, **Seomyeon** if you want t
 
 *Jagalchi Fish Market. Photo: Korea Tourism Organization / 부산관광공사 (KOGL Type 1).*
 
+<figure class="photo"><img src="/photos/art-ai-busan-beach.webp" alt="A hillside seaside city and beach at sunset" width="940" height="529" loading="lazy" decoding="async" /><figcaption>A hillside seaside city and beach at sunset. Illustration: KChingu</figcaption></figure>
+
 ## A simple 2-day plan
 - **Day 1 (west):** Gamcheon Culture Village in the morning → Jagalchi lunch → BIFF Square and Gukje Market → Gwangalli Beach at night.
 - **Day 2 (east):** Haedong Yonggungsa early → Blueline Park Sky Capsule or Beach Train → afternoon at Haeundae Beach → dinner in Haeundae or Seomyeon.

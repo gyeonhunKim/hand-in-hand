@@ -19,11 +19,13 @@ La botellita redonda de leche con sabor a banana que los coreanos adoran desde l
 
 Arroz con un relleno (el clásico es atún con mayonesa), envuelto en alga. **El truco:** abre el envoltorio en orden, tira de la pestaña **1**, luego de la **2** y de la **3**. Así el alga se mantiene crujiente. Todo el mundo falla la primera vez. 😅
 
-<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Ilustración: KChingu</figcaption></figure>
+<figure class="photo cut"><img src="/stickers/kc/convenience-store.webp" alt="Combo de tienda de conveniencia: kimbap triangular, ramyeon de vaso y leche de plátano" width="584" height="412" loading="lazy" decoding="async" /><figcaption>Combo de tienda de conveniencia: kimbap triangular, ramyeon de vaso y leche de plátano. Ilustración: KChingu</figcaption></figure>
 
 ## <span class="num">3</span> 컵라면 (keomnamyeon): fideos instantáneos en vaso
 
 Se pronuncia *keom-na-myeon*. Las tiendas de conveniencia coreanas tienen **dispensadores de agua caliente** y mesitas, así que puedes comer allí mismo, como un auténtico estudiante coreano a medianoche.
+
+<figure class="photo"><img src="/photos/art-ai-convenience-store-surprise-4x5.webp" alt="Pasillos de snacks así de largos son lo normal en una tienda de conveniencia coreana." loading="lazy" width="864" height="1080" /><figcaption>Pasillos de snacks así de largos son lo normal en una tienda de conveniencia coreana. Ilustración: KChingu</figcaption></figure>
 
 ## <span class="num">4</span> Cualquier cosa con 1+1 (원플러스원)
 

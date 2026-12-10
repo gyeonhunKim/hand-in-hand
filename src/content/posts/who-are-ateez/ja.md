@@ -56,6 +56,6 @@ sources:
 
 ## あなたもATINY？投票しよう 🗳️
 
-1日1グループ1票: [ATEEZに投票](/vote/#ateez)
+👑 ATEEZの推しは誰？[ATEEZ推しワールドカップ](/kpop-bias-game/?g=ateez)で2人から1人ずつ選んで決めよう。
 
 ほかにも: [TXTってどんなグループ？](/ja/posts/who-are-txt/) · [Stray Kidsってどんなグループ？](/ja/posts/who-are-stray-kids/) · [K-POPの振り付け用語](/ja/posts/kpop-choreography-words/)

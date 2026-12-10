@@ -58,6 +58,6 @@ TWSは2015年のSEVENTEENデビュー以来、PLEDIS初の新ボーイズグル�
 
 ## あなたも42？投票しよう 🗳️
 
-1日1グループ1票: [TWSに投票](/vote/#tws)
+👑 あなたの推しは誰？[K-POP推しワールドカップ](/kpop-bias-game/?g=mix-boy)で2人から1人ずつ選んで決めよう。
 
 ほかにも: [BOYNEXTDOORってどんなグループ？](/ja/posts/who-are-boynextdoor/) · [TXTってどんなグループ？](/ja/posts/who-are-txt/) · [K-POPファンダム名一覧](/ja/posts/kpop-fandom-names-list/)

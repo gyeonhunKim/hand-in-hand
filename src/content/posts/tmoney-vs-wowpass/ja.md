@@ -19,7 +19,7 @@ sources:
 - **使う理由:** 地下鉄とバスの**乗り換え割引**があり、小銭もいりません。
 - **おまけ:** かわいいデザインがたくさん。韓国人はコレクションしています。😄
 
-<figure class="photo"><img src="/photos/art-subway-map.webp" alt="Getting around by subway" loading="lazy" /><figcaption>Getting around by subway. イラスト: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-subway-gate-tap-4x5.webp" alt="改札でカードをタッチ、出るときももう一度。" loading="lazy" width="864" height="1080" /><figcaption>改札でカードをタッチ、出るときももう一度。 イラスト: KChingu</figcaption></figure>
 
 ## WOWPASS: 外国人向けプリペイド旅行カード
 **WOWPASS**は旅行者向けに作られたカードで、3つの機能があります。

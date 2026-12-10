@@ -7,6 +7,7 @@ import TodayStrip from './TodayStrip.astro';
 import FavHome from './FavHome.astro';
 import TripCartHome from './TripCartHome.astro';
 import NowBox from './NowBox.astro';
+import HomeWorldCup from './HomeWorldCup.astro';
 import { ui, href, type Lang } from '../i18n/ui';
 import { listPosts } from '../lib/posts';
 import { ktoCredit } from '../lib/credits';
@@ -67,6 +68,7 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
   { '@type': 'Organization', '@id': 'https://kchingu.net/#org', name: 'KChingu', url: 'https://kchingu.net/', logo: 'https://kchingu.net/favicon.svg',
     knowsAbout: ['K-pop', 'Korea travel', 'Korean language', 'K-dramas', 'Seoul'] },
 ] }}>
+  <HomeWorldCup lang={lang} />
   <section class="hero">
     <div class="htext">
     <h1>{ja ? <>推しみたいに、<span class="nw">韓国を旅しよう</span></> : lang === 'zh' ? <>像你的偶像一樣，<span class="nw">去韓國旅行</span></> : lang === 'id' ? <>Jelajahi Korea seperti <span class="nw">idola K-pop favoritmu</span></> : lang === 'hu' ? <>Fedezd fel Koreát úgy, mint <span class="nw">kedvenc K-pop sztárjaid</span></> : lang === 'es' ? <>Vive Corea como tus <span class="nw">estrellas del K-pop</span></> : lang === 'de' ? <>Erlebe Korea wie deine <span class="nw">liebsten K-Pop-Stars</span></> : en ? <>Experience Korea like your <span class="nw">favorite K-pop stars</span></> : <>최애처럼, <span class="nw">한국을 여행해 보세요</span></>}</h1>

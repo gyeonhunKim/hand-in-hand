@@ -19,7 +19,7 @@ Dos tarjetas aparecen en todos los planes de viaje a Corea: **T-money** y **WOWP
 - **Por qué usarla:** tienes **descuentos por transbordo** entre metro y autobús, y no necesitas monedas.
 - **Extra:** hay un montón de diseños monísimos. Los coreanos las coleccionan. 😄
 
-<figure class="photo"><img src="/photos/art-subway-map.webp" alt="Getting around by subway" loading="lazy" /><figcaption>Getting around by subway. Ilustración: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-subway-gate-tap-4x5.webp" alt="Pasa la tarjeta en el torniquete y otra vez al salir." loading="lazy" width="864" height="1080" /><figcaption>Pasa la tarjeta en el torniquete y otra vez al salir. Ilustración: KChingu</figcaption></figure>
 
 ## WOWPASS: una tarjeta de viaje prepago para extranjeros
 **WOWPASS** está pensada para los visitantes. Combina tres cosas:

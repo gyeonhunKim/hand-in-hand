@@ -39,7 +39,7 @@ Lokasinya di pusat kota, penuh hotel, dan saat malam jalan-jalan utamanya dipenu
 
 Jam buka tiap lapak berbeda-beda dan sebagian tutup di hari tertentu, jadi pasar paling ramai dari menjelang siang sampai sore. Jajanan lainnya 👉 [Panduan street food Korea](/id/posts/korean-street-food-guide/) · belajar membaca papan 👉 [Cara membaca menu Korea](/id/posts/korean-menu-words/)
 
-<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. Ilustrasi: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-market-bow-4x5.webp" alt="Di pasar tradisional, sedikit membungkuk dan “annyeonghaseyo” sudah cukup." loading="lazy" width="864" height="1080" /><figcaption>Di pasar tradisional, sedikit membungkuk dan “annyeonghaseyo” sudah cukup. Ilustrasi: KChingu</figcaption></figure>
 
 ## Cara ke sana
 - **Stasiun Mangwon** (망원역), **Jalur 6**, **Pintu Keluar 2**: sekitar 5 menit jalan kaki ke pasar.

@@ -23,7 +23,7 @@ A „self camera” szavakból. **셀카 찍자!** = Csináljunk egy szelfit! **
 ## <span class="num">4</span> 노트북 (noteubuk): laptop
 Koreában a „notebook” laptopot jelent. A papírfüzet neve **공책** (*gongchaek*).
 
-<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Illusztráció: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-goguma-saida-woman-4x5.webp" alt="A lassú, frusztráló cselekmény 고구마 (édesburgonya), a megkönnyebbülés 사이다 (szóda)." loading="lazy" width="864" height="1080" /><figcaption>A lassú, frusztráló cselekmény 고구마 (édesburgonya), a megkönnyebbülés 사이다 (szóda). Illusztráció: KChingu</figcaption></figure>
 
 ## <span class="num">5</span> 원룸 (wonrum): garzonlakás
 „One room”. Itt kezdi a legtöbb egyedül élő fiatal koreai, és a K-drámák felének is ez a helyszíne.

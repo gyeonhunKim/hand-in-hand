@@ -27,7 +27,7 @@ Az **오케이** (okei) szóból. Lelkesedésből meg szokták duplázni: **ㅇ�
 
 A **리얼** (rieol), vagyis „real" szóból. Akkor használd, ha nagyon egyetértesz: ha valaki azt írja, hogy ez a dráma az év legjobbja, te azt válaszolod, hogy **ㄹㅇ**, azaz „úgy van, tök igaz".
 
-<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Illusztráció: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-night-bus-phone-4x5.webp" alt="Üzenetírás egy esti buszon Szöulban." loading="lazy" width="864" height="1080" /><figcaption>Üzenetírás egy esti buszon Szöulban. Illusztráció: KChingu</figcaption></figure>
 
 ## <span class="num">4</span> ㄱㅅ: kösz
 

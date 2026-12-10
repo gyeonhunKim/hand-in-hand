@@ -64,4 +64,4 @@ words: [daesang, bonsang, saengil]
 
 ## 함께 보기
 
-- [한국어 칭찬 TOP 5](/ko/posts/top5-korean-compliments/) · [고마워 표현 정리](/ko/posts/how-to-say-thank-you-in-korean/)
+- [한국어 칭찬 TOP 5](/ko/posts/how-to-say-pretty-in-korean/) · [고마워 표현 정리](/ko/posts/how-to-say-thank-you-in-korean/)

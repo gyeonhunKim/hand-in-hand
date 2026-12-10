@@ -44,7 +44,7 @@ El distrito de grandes hoteles de Jeju, en la costa sur, con la playa de Jungmun
 - **Lo no tan bueno:** más caro, y casi siempre comerás en los hoteles o tendrás que salir en coche.
 - **Elígela si:** quieres una estancia en resort o viajas con niños.
 
-<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Ilustración: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-guesthouse-checkin-4x5.webp" alt="Check-in en una pequeña casa de huéspedes." loading="lazy" width="864" height="1080" /><figcaption>Check-in en una pequeña casa de huéspedes. Ilustración: KChingu</figcaption></figure>
 
 ## Seogwipo City: el sur sin coche
 Un pequeño pueblo portuario con el **Olle Market** (comida callejera), las cascadas de **Cheonjiyeon** y **Jeongbang**, y el puente Saeseom de noche. El autobús limusina 600 continúa hasta aquí después de Jungmun.

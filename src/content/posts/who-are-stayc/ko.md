@@ -58,7 +58,7 @@ sources:
 
 ## 스윗이라면 투표 🗳️
 
-그룹당 하루 한 표: [스테이씨에게 투표하기](/ko/vote/#stayc)
+👑 나의 최애는 누구? [K팝 최애 월드컵](/ko/kpop-bias-game/?g=mix-girl)에서 둘 중 한 명씩 골라 찾아보세요.
 
 더 보기: [엔믹스는 누구?](/ko/posts/who-are-nmixx/) · [아이브는 누구?](/ko/posts/who-are-ive/) · [K팝 팬덤명 총정리](/ko/posts/kpop-fandom-names-list/)
 

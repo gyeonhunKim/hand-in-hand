@@ -73,7 +73,7 @@ Lalu selami bahasa Korea di balik lagu-lagunya: 👉 [Belajar bahasa Korea lewat
 HYBE di Yongsan, restoran dari masa trainee, halte bus terkenal di tepi laut… 👉 [Tempat BTS di Korea: panduan wisata untuk ARMY](/id/posts/bts-places-in-korea-army-guide/)
 
 ## Kamu ARMY? Vote 🗳️
-Satu suara per grup per hari: [vote untuk BTS](/vote/#bts).
+👑 Siapa bias BTS kamu? Cari tahu di [bias world cup BTS](/kpop-bias-game/?g=bts): pilih 1 dari 2 sampai tersisa satu member.
 
 <div class="kcorner">
 

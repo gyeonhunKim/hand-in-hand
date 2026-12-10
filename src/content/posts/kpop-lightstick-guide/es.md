@@ -35,7 +35,7 @@ La mayoría de los nombres terminan en **봉** (*bong*, palo). Los diseños camb
 
 **Hazlo uno o dos días antes**, actualiza el firmware en casa y lleva **pilas nuevas**: el recinto estará lleno de gente y emparejarlo allí puede ser lento. Fuera de los conciertos, el **modo libre (self mode)** te deja elegir los colores tú mismo.
 
-<figure class="photo"><img src="/photos/art-music-stage.webp" alt="A music show stage" loading="lazy" /><figcaption>A music show stage. Ilustración: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-lightstick-crowd.webp" alt="Una sala de conciertos iluminada por lightsticks" width="940" height="627" loading="lazy" decoding="async" /><figcaption>Una sala de conciertos iluminada por lightsticks. Ilustración: KChingu</figcaption></figure>
 
 ## Dónde comprar
 - **Tiendas oficiales** (tiendas de las agencias, Weverse Shop y otras tiendas online oficiales), **puestos de MD en los conciertos** y tiendas de K-pop en Seúl. 👉 [Guía de compras de merchandising de K-pop](/es/posts/kpop-merch-shopping-guide/)

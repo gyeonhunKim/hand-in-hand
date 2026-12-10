@@ -1,6 +1,8 @@
 ---
 title: "해외 팬에게 설명해 주는 K-pop 시상식: MAMA, MMA, 골든디스크, 연말 가요제 (대상, 본상, 신인상)"
 description: "MAMA, MMA, 골든디스크의 차이와 대상, 본상, 신인상의 뜻. 해외 팬 친구에게 설명하기 좋은 정리."
+seoTitle: "K-pop 시상식 정리: MAMA·MMA·골든디스크"
+seoDescription: "MAMA, MMA, 골든디스크, AAA의 차이와 대상·본상·신인상의 뜻. 수상자 선정 방식과 2026년 결과를 해외 팬에게 설명하기 좋게 정리."
 category: idols
 sticker: tiger
 image: /photos/art-confetti-stage.webp

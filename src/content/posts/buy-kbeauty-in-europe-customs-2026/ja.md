@@ -1,6 +1,6 @@
 ---
 title: "2026年ヨーロッパでK-Beautyを買う方法:Olive Young Global、EU関税、思わぬ出費を避けるコツ"
-description: "韓国スキンケアをヨーロッパに注文する予定ですか?2026年7月から、EUでは少額の荷物にも関税がかかります。変更点、Olive Young Globalがチェックアウト時に徴収する仕組み、フランスの追加の小包税、ヨーロッパ在住の韓国人からのヒントをご紹介します。広告ではありません。"
+description: "韓国スキンケアをヨーロッパに注文する予定ですか?2026年7月から、EUでは少額の荷物にも関税がかかります。変更点、Olive Young Globalがチェックアウト時に徴収する仕組み、フランスの追加の小包税、ヨーロッパ在住の韓国人からのヒントをご紹介します。スポンサー記事ではありません。"
 category: beauty
 sticker: beauty/shopping-bag
 pubDate: 2026-12-14T05:00:00Z
@@ -12,7 +12,7 @@ sources:
   - { title: "Olive Young Global: FedEx for selected European countries", url: "https://help.global.oliveyoung.com/hc/en-us/articles/17179167523983--Notice-New-Shipping-Carrier-FedEX-for-Selected-European-Countries" }
 ---
 
-> **広告ではありません。** どのショップからも報酬は受け取っていません。以下のルールや料金は、2026年後半時点のOlive Young Globalのヘルプページに基づいています。必ずチェックアウト時の合計金額を確認してください。
+> **スポンサー記事ではありません。** どのショップからも依頼や報酬は受けていません。アフィリエイトリンクは記事末尾のOlive Young Globalのボックスだけです(広告表示あり)。以下のルールや料金は、2026年後半時点のOlive Young Globalのヘルプページに基づいています。必ずチェックアウト時の合計金額を確認してください。
 
 2026年、韓国から直接K-Beautyを注文すると、少し高くなりました。何が変わったのか、玄関先でびっくりしないための方法をお伝えします。🛍️
 

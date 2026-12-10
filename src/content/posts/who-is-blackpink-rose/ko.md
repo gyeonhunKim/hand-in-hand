@@ -1,6 +1,8 @@
 ---
 title: "로제(블랙핑크, 박채영) 프로필: 나이·생일 2월 11일·「APT.」·『rosie』·그래미"
 description: "블랙핑크 로제 입문 가이드: 프로필, 생일(2월 11일), 뉴질랜드·호주에서 자란 이야기, 「On the Ground」, 브루노 마스와 「APT.」, 정규 『rosie』, 그래미 3개 부문 후보와 2026 그래미 오프닝 무대."
+seoTitle: "로제 프로필: 나이·생일·APT.·그래미 (블랙핑크)"
+seoDescription: "블랙핑크 로제(박채영): 2월 11일생, 뉴질랜드·호주에서 자란 이야기, 브루노 마스와 「APT.」, 정규 『rosie』, 그래미 후보와 2026 오프닝 무대."
 category: idols
 sticker: flag
 image: /photos/cc-star-rose.webp

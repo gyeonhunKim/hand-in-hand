@@ -1,0 +1,34 @@
+---
+// Olive Young Global affiliate box (owner joined 2026-12-08). Link + which posts show it: src/data/affiliates.json → "oliveyoung".
+// Shown once, at the end of the posts listed there, for readers who want to (re)order K-beauty from abroad. Always labelled "Ad", rel="sponsored nofollow".
+import { mk } from '../i18n/tr';
+import { href } from '../i18n/ui';
+import aff from '../data/affiliates.json';
+import type { Lang } from '../i18n/ui';
+import { postLangs } from '../lib/posts';
+interface Props { lang: Lang; slug?: string }
+const { lang, slug } = Astro.props; const tx = mk(lang);
+const oy = (aff as any).oliveyoung as { link: string };
+// EU customs explainer: link it only once it's published (scheduled posts aren't built).
+const GUIDE = 'buy-kbeauty-in-europe-customs-2026';
+const guideLive = slug !== GUIDE && (await postLangs(GUIDE)).length > 0; // no self-link on the guide itself
+---
+{oy?.link && (
+  <aside class="oy" data-box="oliveyoung">
+    <p class="h">{tx('🛍️ Shop K-beauty from home', '🛍️ 집에서 K-뷰티 쇼핑하기')} <span class="ad">{tx('Ad', '광고')}</span></p>
+    <p class="t">{tx('Olive Young Global is the online shop of Korea\'s biggest beauty store chain. It ships Korean skincare and makeup abroad, including to Europe.', '올리브영 글로벌은 한국 최대 뷰티 매장 올리브영의 해외 온라인몰이에요. 한국 스킨케어·메이크업을 유럽 등 해외로 보내 줘요.')}</p>
+    <a class="go" href={oy.link} target="_blank" rel="sponsored nofollow noopener">{tx('Visit Olive Young Global →', '올리브영 글로벌 바로가기 →')}</a>
+    <p class="tip">{tx('In the EU, duties and VAT are added at checkout, so check the total.', 'EU에서는 관세·부가세가 결제 단계에서 붙으니 최종 금액을 확인하세요.')} {guideLive && <a href={href(lang, `posts/${GUIDE}/`)}>{tx('How it works', '자세히 보기')}</a>}</p>
+    <p class="disc">{tx('Ad · Affiliate link: if you buy through it we may earn a commission, at no extra cost to you. Prices and stock change, so check before you order.', '광고 · 제휴 링크: 이 링크로 구매하면 추가 비용 없이 사이트에 수수료가 지급돼요. 가격과 재고는 바뀔 수 있으니 주문 전에 확인하세요.')}</p>
+  </aside>
+)}
+<style>
+  .oy { margin: 22px 0; padding: 14px 16px; border: 1px solid #b9dfc6; border-radius: 14px; background: linear-gradient(135deg, #eef8f1, var(--panel, #fff) 75%); }
+  .h { font-weight: 800; margin: 0 0 6px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .ad { font-size: .65rem; font-weight: 700; letter-spacing: .05em; padding: 1px 6px; border-radius: 6px; border: 1px solid var(--line); color: var(--muted); }
+  .t { margin: 0 0 10px; font-size: .92rem; line-height: 1.5; }
+  .go { display: inline-block; padding: 9px 16px; border-radius: 999px; background: #2f8a4e; color: #fff; font-weight: 700; text-decoration: none; }
+  .go:hover { filter: brightness(1.08); }
+  .tip { font-size: .82rem; margin: 10px 0 0; }
+  .disc { font-size: .75rem; color: var(--muted); margin: 6px 0 0; }
+</style>

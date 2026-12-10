@@ -1,13 +1,13 @@
 ---
 title: "The Korean Skincare Routine in the Right Order (Morning & Night), Explained by a Korean"
-description: "What order do Koreans apply skincare? Double cleansing, toner, essence, serum, cream and sunscreen, explained step by step by a Korean, plus the 2026 trend toward shorter routines. Not an ad."
+description: "What order do Koreans apply skincare? Double cleansing, toner, essence, serum, cream and sunscreen, explained step by step by a Korean, plus the 2026 trend toward shorter routines. Not sponsored."
 category: beauty
 sticker: beauty/toner
 pubDate: 2026-12-11T05:00:00Z
 words: ["keullenjing", "seukin", "esenseu", "mogong", "seonkeurim"]
 ---
 
-> **Not an ad.** No brands, no affiliate links. Just the order Koreans actually use.
+> **Not sponsored.** No brand recommendations. The only affiliate link is the Olive Young Global box at the end (marked Ad). Just the order Koreans actually use.
 
 You've heard of the "10-step Korean routine". Good news: **most Koreans don't do ten steps**, and in 2026 the trend is moving toward **shorter routines with fewer, better products**. Here's the classic order, so you can pick what you need. 🧴
 

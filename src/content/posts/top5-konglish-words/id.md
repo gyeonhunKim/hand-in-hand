@@ -23,7 +23,7 @@ Dari "self camera". **셀카 찍자!** = Ayo selfie! **셀카봉** = tongsis.
 ## <span class="num">4</span> 노트북 (noteubuk): laptop
 "Notebook" di Korea berarti komputer laptop. Buku tulis kertas disebut **공책** (*gongchaek*).
 
-<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Ilustrasi: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-goguma-saida-woman-4x5.webp" alt="Alur yang bikin gemas disebut 고구마 (ubi), momen yang melegakan disebut 사이다 (soda)." loading="lazy" width="864" height="1080" /><figcaption>Alur yang bikin gemas disebut 고구마 (ubi), momen yang melegakan disebut 사이다 (soda). Ilustrasi: KChingu</figcaption></figure>
 
 ## <span class="num">5</span> 원룸 (wonrum): apartemen studio
 "One room". Tempat kebanyakan anak muda Korea yang tinggal sendiri memulai hidup mandiri, dan latar setengah dari semua K-drama.

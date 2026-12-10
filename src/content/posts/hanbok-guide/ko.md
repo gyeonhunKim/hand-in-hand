@@ -51,6 +51,8 @@ sources:
 
 팁: 이 한복이 **고궁 무료입장** 기준에 맞는지 물어보세요. 많이 변형된 의상은 안 될 수 있어요.
 
+<figure class="photo cut"><img src="/stickers/kc/hanbok-palace-2.webp" alt="한복 대여 체험, 폴라로이드 느낌으로" width="516" height="576" loading="lazy" decoding="async" /><figcaption>한복 대여 체험, 폴라로이드 느낌으로. 일러스트: KChingu</figcaption></figure>
+
 ## 대략 가격 (2026)
 
 | 옵션 | 대략 |

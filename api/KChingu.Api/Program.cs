@@ -116,14 +116,16 @@ app.MapPost("/api/hit", (HitIn input, HttpContext http) =>
     var path = input.Path ?? "";
     if (path.Length > 200 || !Regex.IsMatch(path, @"^/[a-z0-9/_\-]*$") || path.StartsWith("/admin")) return Results.NoContent();
     var ua = http.Request.Headers.UserAgent.ToString();
-    if (Regex.IsMatch(ua, "bot|crawl|spider|preview|headless|inspectiontool|lighthouse|pagespeed", RegexOptions.IgnoreCase)) return Results.NoContent();
+    var day = DateTime.UtcNow.ToString("yyyy-MM-dd");
+    // Bots are skipped but counted per day, so /admin/ can show how many were filtered.
+    // Wd = the page's script saw an automated browser (navigator.webdriver: Puppeteer, Playwright, Selenium).
+    if (BotFilter.IsBot(http.Request) || input.Wd == true) { db.AddBot(day); return Results.NoContent(); }
     string? refHost = null;
     // A click from one of our own pages is "internal", not "direct": otherwise every 2nd/3rd page view looked like direct traffic.
     if (Uri.TryCreate(input.Ref ?? "", UriKind.Absolute, out var r)) refHost = r.Host.EndsWith("kchingu.net") ? "internal" : r.Host.ToLowerInvariant();
     // Apps (Telegram, Instagram...) often hide the referrer; a utm_source tag still tells us where the visit came from.
     var utm = (input.Utm ?? "").Trim().ToLowerInvariant();
     if (refHost is null && Regex.IsMatch(utm, @"^[a-z0-9_.\-]{1,40}$")) refHost = "utm:" + utm;
-    var day = DateTime.UtcNow.ToString("yyyy-MM-dd");
     var visitor = Convert.ToHexString(SHA256.HashData(Encoding.UTF8.GetBytes($"{salt}|{day}|{http.Connection.RemoteIpAddress}|{ua}")))[..24];
     db.AddHit(day, path, refHost, visitor);
     // Rough country: the browser's time zone (e.g. "Asia/Jakarta"), not the IP. Counted per day, never per visitor.
@@ -140,8 +142,7 @@ app.MapPost("/api/out", (OutIn input, HttpContext http) =>
     if (path.Length > 200 || !Regex.IsMatch(path, @"^/[a-z0-9/_\-]*$") || path.StartsWith("/admin")) return Results.NoContent();
     if (host.Length > 80 || !Regex.IsMatch(host, @"^[a-z0-9.\-]+$")) return Results.NoContent();
     if (!Regex.IsMatch(box, @"^[a-z0-9\-]{0,24}$")) box = "";
-    var ua = http.Request.Headers.UserAgent.ToString();
-    if (Regex.IsMatch(ua, "bot|crawl|spider|preview|headless|inspectiontool|lighthouse|pagespeed", RegexOptions.IgnoreCase)) return Results.NoContent();
+    if (BotFilter.IsBot(http.Request)) return Results.NoContent();
     db.AddOut(DateTime.UtcNow.ToString("yyyy-MM-dd"), path, host, box);
     return Results.NoContent();
 });
@@ -149,26 +150,57 @@ app.MapPost("/api/out", (OutIn input, HttpContext http) =>
 app.MapGet("/api/admin/stats", (HttpRequest req, int? days) => IsAdmin(req) ? Results.Ok(db.Stats(Math.Clamp(days ?? 30, 1, 400))) : Results.Unauthorized());
 
 // Fan polls (/vote/): one vote per person, item and day; totals are public. Rankings run per calendar month (UTC):
-// "counts" is this month, "prev" the final top 3 of last month (hall of fame).
+// "counts" is this month, "prev" the final top 3 of last month (hall of fame), "prevTotal" all of last month's votes.
 string IpKey(HttpContext http) => Convert.ToHexString(SHA256.HashData(Encoding.UTF8.GetBytes($"{salt}|{http.Connection.RemoteIpAddress}")))[..32];
-// Votes need a (free) account: one vote per account, item and day. Signed-out visitors can still see the rankings.
-string? VoterAccount(HttpContext http) => accounts.UserFor(http.Request) is { } uid ? "u:" + uid : null;
+// One click, no sign-in (a login wall stopped almost everyone from voting): one vote per voter, item and day.
+// Signed-in readers vote as their account; everyone else as the same salted IP + browser hash used for reactions.
+string Voter4Votes(HttpContext http) => accounts.UserFor(http.Request) is { } uid ? "u:" + uid : "a:" + Voter(http);
 app.MapGet("/api/votes", (string board, HttpContext http) =>
     !Rules.Boards.Contains(board) ? Results.BadRequest() :
-    Results.Ok(VoteState(board, VoterAccount(http) ?? "-")));
+    Results.Ok(VoteState(board, Voter4Votes(http))));
 object VoteState(string board, string voter)
 {
     var now = DateTime.UtcNow; var month = now.ToString("yyyy-MM"); var prevMonth = now.AddMonths(-1).ToString("yyyy-MM");
-    var prev = db.VoteCounts(board, prevMonth).OrderByDescending(x => x.Value).Take(3).Select(x => new { item = x.Key, votes = x.Value });
-    return new { month, prevMonth, counts = db.VoteCounts(board, month), prev, today = db.VotedToday(board, voter) };
+    var prevCounts = db.VoteCounts(board, prevMonth);
+    var prev = prevCounts.OrderByDescending(x => x.Value).Take(3).Select(x => new { item = x.Key, votes = x.Value });
+    // prevTotal = all of last month's votes on this board, so result cards (tools/make_vote_cards.cjs) can show a share in %.
+    return new { month, prevMonth, counts = db.VoteCounts(board, month), prev, prevTotal = prevCounts.Values.Sum(), today = db.VotedToday(board, voter) };
 }
 app.MapPost("/api/votes", (VoteIn input, HttpContext http) =>
 {
     if (!Rules.Boards.Contains(input.Board) || !Rules.ItemPattern.IsMatch(input.Item ?? "")) return Results.BadRequest();
-    if (VoterAccount(http) is not { } voter) return Results.Json(new { error = "login" }, statusCode: 401);
+    var voter = Voter4Votes(http);
     if (db.IpVotesToday(IpKey(http)) >= 300) return Results.StatusCode(429); // anti-abuse per network (many accounts on one network)
     db.AddVote(input.Board, input.Item!, voter, IpKey(http));
     return Results.Ok(VoteState(input.Board, voter));
+});
+
+// K-pop bias world cup (/kpop-bias-game/): one row per finished game and one per 1:1 match, so the site can show
+// each member's win share and 1:1 win rate (week / month / all time). No sign-in; voter = the same salted hash as votes.
+// Limits: 30 games per voter and 150 per network per day; a game is 3-127 matches between valid item ids.
+var wcCache = new ConcurrentDictionary<string, (DateTime At, object Data)>();
+app.MapPost("/api/worldcup", (WorldCupIn input, HttpContext http) =>
+{
+    var m = input.Matches;
+    if (!Rules.ItemPattern.IsMatch(input.Set ?? "") || m is null || m.Length < 3 || m.Length > 127) return Results.BadRequest();
+    if (m.Any(x => x is null || x.Length != 2 || !Rules.ItemPattern.IsMatch(x[0] ?? "") || !Rules.ItemPattern.IsMatch(x[1] ?? "") || x[0] == x[1])) return Results.BadRequest();
+    // A real bracket: n players, n-1 matches, every loser loses once, the last winner never loses.
+    var losers = m.Select(x => x[1]).ToList(); var champ = m[^1][0];
+    if (losers.Distinct().Count() != losers.Count || losers.Contains(champ)) return Results.BadRequest();
+    var voter = Voter4Votes(http); var ip = IpKey(http);
+    if (db.WorldCupGamesToday(voter, ip) is var (mine, net) && (mine >= 30 || net >= 150)) return Results.StatusCode(429);
+    db.AddWorldCup(input.Set!, champ, m.Select(x => (x[0], x[1])).ToList(), voter, ip);
+    wcCache.Clear();
+    return Results.Ok(new { ok = true });
+});
+app.MapGet("/api/worldcup/stats", (string? period) =>
+{
+    var p = period is "week" or "all" ? period : "month";
+    if (wcCache.TryGetValue(p, out var c) && DateTime.UtcNow - c.At < TimeSpan.FromSeconds(60)) return Results.Ok(c.Data);
+    var since = p switch { "week" => DateTime.UtcNow.AddDays(-6).ToString("yyyy-MM-dd"), "all" => "0000", _ => DateTime.UtcNow.ToString("yyyy-MM-01") };
+    var data = db.WorldCupStats(since);
+    wcCache[p] = (DateTime.UtcNow, data);
+    return Results.Ok(data);
 });
 
 // Most loved pages (reactions + comments), for the "popular" box on the home page.
@@ -328,7 +360,8 @@ app.Run();
 
 record ReactionIn(string Page, string Kind);
 record VoteIn(string Board, string? Item);
-record HitIn(string? Path, string? Ref, string? Utm, string? Tz);
+record WorldCupIn(string? Set, string[][]? Matches);
+record HitIn(string? Path, string? Ref, string? Utm, string? Tz, bool? Wd);
 record OutIn(string? Path, string? Host, string? Box);
 record CommentIn(string Page, string? Name, string? Text, string? Website, string? Password);
 record CommentEdit(string? Password, string? Text);
@@ -357,9 +390,9 @@ static class Passwords
 
 static class Rules
 {
-    public static readonly HashSet<string> Boards = ["boy-groups", "girl-groups", "male-stars", "female-stars"];
+    public static readonly HashSet<string> Boards = ["boy-groups", "girl-groups", "male-stars", "female-stars", "worldcup"]; // worldcup: winners of /kpop-bias-game/ (item = <group>--<member>)
     public static readonly Regex ItemPattern = new(@"^[a-z0-9-]{1,40}$", RegexOptions.Compiled);
-    public static readonly HashSet<string> Kinds = ["heart", "laugh", "useful", "vote-a", "vote-b"]; // vote-a/b: A-or-B polls in posts
+    public static readonly HashSet<string> Kinds = ["heart", "laugh", "useful", "vote-a", "vote-b", "vote-c", "vote-d"]; // vote-a..d: one-click polls in posts (2-4 options)
     static readonly Regex PagePattern = new(@"^/((ko|es|id|vi)/)?(posts|title)/[a-z0-9-]{1,80}/$", RegexOptions.Compiled);
 
     public static string? ValidPage(string? page) => page is not null && PagePattern.IsMatch(page) ? page : null;
@@ -398,6 +431,10 @@ sealed class Db
             CREATE INDEX IF NOT EXISTS ix_votes_ip ON votes(ip, day);
             CREATE TABLE IF NOT EXISTS outclicks (day TEXT NOT NULL, path TEXT NOT NULL, host TEXT NOT NULL, box TEXT NOT NULL DEFAULT '', clicks INTEGER NOT NULL DEFAULT 0, PRIMARY KEY (day, path, host, box));
             CREATE TABLE IF NOT EXISTS tzs (day TEXT NOT NULL, tz TEXT NOT NULL, views INTEGER NOT NULL DEFAULT 0, PRIMARY KEY (day, tz));
+            CREATE TABLE IF NOT EXISTS wc_games (id INTEGER PRIMARY KEY AUTOINCREMENT, day TEXT NOT NULL, set_id TEXT NOT NULL, winner TEXT NOT NULL, voter TEXT NOT NULL, ip TEXT NOT NULL);
+            CREATE INDEX IF NOT EXISTS ix_wc_games_day ON wc_games(day);
+            CREATE TABLE IF NOT EXISTS wc_matches (game INTEGER NOT NULL, day TEXT NOT NULL, winner TEXT NOT NULL, loser TEXT NOT NULL);
+            CREATE INDEX IF NOT EXISTS ix_wc_matches_day ON wc_matches(day);
             """);
         var cols = Query("PRAGMA table_info(comments)", r => r.GetString(1)).ToHashSet();
         if (!cols.Contains("pw_hash")) Exec("ALTER TABLE comments ADD COLUMN pw_hash TEXT");
@@ -405,7 +442,10 @@ sealed class Db
         if (!cols.Contains("user_id")) Exec("ALTER TABLE comments ADD COLUMN user_id TEXT");
         // Page views per visitor code (today only) and views dropped from heavy visitors (likely bots).
         if (!Query("PRAGMA table_info(visitors)", r => r.GetString(1)).Contains("views")) Exec("ALTER TABLE visitors ADD COLUMN views INTEGER NOT NULL DEFAULT 0");
-        if (!Query("PRAGMA table_info(daily)", r => r.GetString(1)).Contains("dropped")) Exec("ALTER TABLE daily ADD COLUMN dropped INTEGER NOT NULL DEFAULT 0");
+        var dailyCols = Query("PRAGMA table_info(daily)", r => r.GetString(1)).ToHashSet();
+        if (!dailyCols.Contains("dropped")) Exec("ALTER TABLE daily ADD COLUMN dropped INTEGER NOT NULL DEFAULT 0");
+        // Page views skipped as bots (bot user agent, missing browser headers, or an automated browser).
+        if (!dailyCols.Contains("bots")) Exec("ALTER TABLE daily ADD COLUMN bots INTEGER NOT NULL DEFAULT 0");
     }
 
     public static string LoadOrCreateSalt(string path)
@@ -460,6 +500,32 @@ sealed class Db
     public List<string> VotedToday(string board, string voter) =>
         Query("SELECT item FROM votes WHERE board=$b AND voter=$v AND day=$d", r => r.GetString(0), ("$b", board), ("$v", voter), ("$d", Today()));
     public long IpVotesToday(string ip) => Query("SELECT COUNT(*) FROM votes WHERE ip=$i AND day=$d", r => r.GetInt64(0), ("$i", ip), ("$d", Today()))[0];
+    public (long Mine, long Net) WorldCupGamesToday(string voter, string ip) =>
+        Query("SELECT COALESCE(SUM(voter=$v),0), COUNT(*) FROM wc_games WHERE day=$d AND (voter=$v OR ip=$i)", r => (r.GetInt64(0), r.GetInt64(1)), ("$v", voter), ("$i", ip), ("$d", Today()))[0];
+    public void AddWorldCup(string set, string winner, List<(string W, string L)> matches, string voter, string ip)
+    {
+        using var c = Open(); using var tx = c.BeginTransaction();
+        using var g = c.CreateCommand(); g.Transaction = tx;
+        g.CommandText = "INSERT INTO wc_games(day, set_id, winner, voter, ip) VALUES($d,$s,$w,$v,$i) RETURNING id";
+        g.Parameters.AddWithValue("$d", Today()); g.Parameters.AddWithValue("$s", set); g.Parameters.AddWithValue("$w", winner); g.Parameters.AddWithValue("$v", voter); g.Parameters.AddWithValue("$i", ip);
+        var id = (long)g.ExecuteScalar()!;
+        using var m = c.CreateCommand(); m.Transaction = tx;
+        m.CommandText = "INSERT INTO wc_matches(game, day, winner, loser) VALUES($g,$d,$w,$l)";
+        var pg = m.Parameters.AddWithValue("$g", id); var pd = m.Parameters.AddWithValue("$d", Today());
+        var pw = m.Parameters.Add("$w", SqliteType.Text); var pl = m.Parameters.Add("$l", SqliteType.Text);
+        foreach (var (w, l) in matches) { pw.Value = w; pl.Value = l; m.ExecuteNonQuery(); }
+        tx.Commit();
+    }
+    /// <summary>World cup totals since a day ("yyyy-MM-dd"): games, wins per item, and [won, played] 1:1 matches per item.</summary>
+    public object WorldCupStats(string since)
+    {
+        var games = Query("SELECT COUNT(*) FROM wc_games WHERE day >= $s", r => r.GetInt64(0), ("$s", since))[0];
+        var wins = Query("SELECT winner, COUNT(*) FROM wc_games WHERE day >= $s GROUP BY winner", r => (r.GetString(0), r.GetInt64(1)), ("$s", since)).ToDictionary(x => x.Item1, x => x.Item2);
+        var won = Query("SELECT winner, COUNT(*) FROM wc_matches WHERE day >= $s GROUP BY winner", r => (r.GetString(0), r.GetInt64(1)), ("$s", since)).ToDictionary(x => x.Item1, x => x.Item2);
+        var lost = Query("SELECT loser, COUNT(*) FROM wc_matches WHERE day >= $s GROUP BY loser", r => (r.GetString(0), r.GetInt64(1)), ("$s", since)).ToDictionary(x => x.Item1, x => x.Item2);
+        var matches = won.Keys.Union(lost.Keys).ToDictionary(k => k, k => new[] { won.GetValueOrDefault(k), won.GetValueOrDefault(k) + lost.GetValueOrDefault(k) });
+        return new { since, games, wins, matches };
+    }
     public void AddVote(string board, string item, string voter, string ip) =>
         Exec("INSERT OR IGNORE INTO votes(board, item, voter, ip, day) VALUES($b,$i,$v,$ip,$d)", ("$b", board), ("$i", item), ("$v", voter), ("$ip", ip), ("$d", Today()));
 
@@ -501,7 +567,7 @@ sealed class Db
 
     public List<PopularOut> Popular(int limit) => Query("""
         SELECT page, SUM(r) + 2 * SUM(c) AS score, SUM(r), SUM(c) FROM (
-          SELECT page, COUNT(*) AS r, 0 AS c FROM reactions GROUP BY page
+          SELECT page, COUNT(*) AS r, 0 AS c FROM reactions WHERE kind NOT LIKE 'vote-%' GROUP BY page
           UNION ALL
           SELECT page, 0, COUNT(*) FROM comments WHERE hidden=0 GROUP BY page)
         GROUP BY page ORDER BY score DESC LIMIT $l
@@ -526,14 +592,22 @@ sealed class Db
         if (seen > HeavyVisitorCap)
         {
             Exec("INSERT INTO daily(day, visitors, dropped) VALUES($d, 0, 1) ON CONFLICT(day) DO UPDATE SET dropped = dropped + 1", ("$d", day));
+            // The moment a visitor passes the cap, take them out of today's visitor count.
+            if (seen == HeavyVisitorCap + 1)
+                Exec("UPDATE daily SET visitors = (SELECT COUNT(*) FROM visitors WHERE day=$d AND views <= $cap) WHERE day=$d", ("$d", day), ("$cap", HeavyVisitorCap));
             return;
         }
         Exec("INSERT INTO hits(day, path, ref, views) VALUES($d,$p,$r,1) ON CONFLICT(day, path, ref) DO UPDATE SET views = views + 1",
             ("$d", day), ("$p", path), ("$r", refHost ?? ""));
         // Visitor codes are only needed for today's unique count; older ones are dropped.
         Exec("DELETE FROM visitors WHERE day < $old", ("$old", DateTime.UtcNow.AddDays(-2).ToString("yyyy-MM-dd")));
-        Exec("INSERT INTO daily(day, visitors) VALUES($d, (SELECT COUNT(*) FROM visitors WHERE day=$d)) ON CONFLICT(day) DO UPDATE SET visitors = excluded.visitors", ("$d", day));
+        // Heavy visitors (more than the cap) are not people, so they don't count as visitors either.
+        Exec("INSERT INTO daily(day, visitors) VALUES($d, (SELECT COUNT(*) FROM visitors WHERE day=$d AND views <= $cap)) ON CONFLICT(day) DO UPDATE SET visitors = excluded.visitors",
+            ("$d", day), ("$cap", HeavyVisitorCap));
     }
+
+    public void AddBot(string day) =>
+        Exec("INSERT INTO daily(day, visitors, bots) VALUES($d, 0, 1) ON CONFLICT(day) DO UPDATE SET bots = bots + 1", ("$d", day));
 
     public void AddOut(string day, string path, string host, string box) =>
         Exec("INSERT INTO outclicks(day, path, host, box, clicks) VALUES($d,$p,$h,$b,1) ON CONFLICT(day, path, host, box) DO UPDATE SET clicks = clicks + 1",
@@ -579,6 +653,7 @@ sealed class Db
             FROM visitors WHERE day >= $y GROUP BY day, b
             """, r => new { day = r.GetString(0), bucket = r.GetString(1), visitors = r.GetInt64(2), views = r.GetInt64(3) }, ("$y", DateTime.UtcNow.AddDays(-1).ToString("yyyy-MM-dd")));
         var dropped = Scalar("SELECT SUM(dropped) FROM daily WHERE day >= $s", ("$s", since));
+        var bots = Scalar("SELECT SUM(bots) FROM daily WHERE day >= $s", ("$s", since));
         // Affiliate clicks: per day, per program (link host), per page and per box.
         var outDaily = Query("SELECT day, SUM(clicks) FROM outclicks WHERE day >= $s GROUP BY day", r => new { day = r.GetString(0), clicks = r.GetInt64(1) }, ("$s", since));
         var outHosts = Query("SELECT host, SUM(clicks) c FROM outclicks WHERE day >= $s GROUP BY host ORDER BY c DESC LIMIT 20", r => new { host = r.GetString(0), clicks = r.GetInt64(1) }, ("$s", since));
@@ -591,7 +666,7 @@ sealed class Db
             SELECT CASE WHEN path GLOB '/[a-z][a-z]/*' OR path GLOB '/[a-z][a-z]' THEN substr(path, 2, 2) ELSE 'en' END l, SUM(views)
             FROM hits WHERE day >= $s GROUP BY l
             """, r => new { lang = r.GetString(0), views = r.GetInt64(1) }, ("$s", since));
-        return new { days, daily, pages, referrers = refs, direct, internalViews, previous = prev, langs = new { ko }, sourcesDaily, prevSources, landings, prevPages, depth, dropped, cap = HeavyVisitorCap, outDaily, outHosts, outPages, outBoxes, outPrev, timezones, langViews };
+        return new { days, daily, pages, referrers = refs, direct, internalViews, previous = prev, langs = new { ko }, sourcesDaily, prevSources, landings, prevPages, depth, dropped, bots, cap = HeavyVisitorCap, outDaily, outHosts, outPages, outBoxes, outPrev, timezones, langViews };
     }
 
     public void SetHidden(long id, bool hidden) => Exec("UPDATE comments SET hidden=$h WHERE id=$id", ("$h", hidden ? 1 : 0), ("$id", id));

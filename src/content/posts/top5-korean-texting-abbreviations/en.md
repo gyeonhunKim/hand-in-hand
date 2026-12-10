@@ -32,7 +32,7 @@ From **리얼** (rieol), "real". Use it to agree hard: someone says this drama i
 
 From **감사** (gamsa), "thanks". Casual only. With someone older or your boss, type the full **감사합니다**.
 
-<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Illustration: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-night-bus-phone-4x5.webp" alt="Texting on a night bus in Seoul." loading="lazy" width="864" height="1080" /><figcaption>Texting on a night bus in Seoul. Illustration: KChingu</figcaption></figure>
 
 ## <span class="num">5</span> ㅠㅠ: crying
 

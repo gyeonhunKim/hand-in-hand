@@ -72,7 +72,7 @@ Coba [kuis bahasa Korea 10 soal](/quiz/#challenge): slang, kalimat drama, dan ka
 
 ## Vote favorit Januari kamu
 
-Vote penggemar berjalan dalam **musim bulanan**, dengan grup dan bintang individu. 👉 [Vote bintang bulan Januari](/vote/)
+👑 Siapa bias kamu? Main [K-pop bias world cup](/kpop-bias-game/): pilih 1 dari 2 idol sampai tersisa satu.
 
 ## Lagi di Seoul bulan ini?
 

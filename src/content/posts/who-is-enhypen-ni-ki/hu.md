@@ -1,6 +1,8 @@
 ---
 title: "Ki az ENHYPEN Ni-kije? A japán maknae és táncos (születésnap: december 9.)"
 description: "Az ENHYPEN Ni-kije (니키, Nishimura Riki) egy koreai magyarázatával: profil, I-LAND, miért népszerű külföldön, a Tokyo Dome-ban induló négydómos japán turné, december 9-i születésnapja és a koreai rajongói szavak."
+seoTitle: "Ni-ki (Nishimura Riki, ENHYPEN): kor, születésnap"
+seoDescription: "Az ENHYPEN Ni-ki-je (니키), valódi nevén Nishimura Riki, 2005. december 9-én született Okayamában, Japánban; ő a csapat legfiatalabb tagja. Profil, I-LAND, dalok."
 category: idols
 sticker: cat/party
 pubDate: 2026-12-04T12:00:00Z

@@ -93,6 +93,8 @@ sources:
 - **중문 대포 주상절리**: 파도가 부딪치는 육각형 용암 기둥.
 - **서귀포매일올레시장**: 간식과 귤을 사기 좋은 지붕 있는 시장.
 
+<figure class="photo"><img src="/photos/art-ai-jeju-landscape.webp" alt="바다 옆 귤나무, 돌담, 유채꽃" width="940" height="529" loading="lazy" decoding="async" /><figcaption>바다 옆 귤나무, 돌담, 유채꽃. 일러스트: KChingu</figcaption></figure>
+
 ## 간단한 3일 코스 (렌터카 기준)
 - **1일차 (동쪽):** 성산일출봉 일출 → 배 타고 우도(자전거, 땅콩 아이스크림) → 섭지코지 → 흑돼지 저녁. 성산 숙박.
 - **2일차 (북동쪽 → 남쪽):** 김녕이나 월정리 해변 카페 → 중산간 도로로 이동 → 정방폭포, 천지연폭포 → 매일올레시장. 서귀포 숙박.

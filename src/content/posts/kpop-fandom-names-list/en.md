@@ -1,6 +1,8 @@
 ---
 title: "K-pop Fandom Names List 2026: ARMY, STAY, BLINK, DIVE & 30 More (With Korean Pronunciation)"
 description: "The fandom names of 34 K-pop groups in one table, from BTS's ARMY and SEVENTEEN's CARAT to IVE's DIVE and LE SSERAFIM's FEARNOT, with how Koreans say them and what some of them mean."
+seoTitle: "K-pop Fandom Names List 2026 (34 Groups)"
+seoDescription: "Every K-pop fandom name in one table: ARMY, CARAT, STAY, BLINK, DIVE, FEARNOT, MOA and 27 more, with Korean pronunciation and what they mean."
 category: idols
 sticker: cat/party
 thumb: "팬덤 이름 · 아미 · 블링크"
@@ -69,4 +71,4 @@ Fandom names are announced by each group's agency. Groups sometimes add or chang
 
 ## Rally your fandom 🗳️
 
-All these groups are in our daily fan vote: [vote for your group](/vote/). Going to see them? [How to buy concert tickets in Korea](/posts/how-to-buy-kpop-concert-tickets-korea/).
+👑 Who is your bias? Find out in our [K-pop bias world cup](/kpop-bias-game/). Going to see them? [How to buy concert tickets in Korea](/posts/how-to-buy-kpop-concert-tickets-korea/).

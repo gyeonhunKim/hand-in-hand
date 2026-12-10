@@ -87,3 +87,5 @@ All upcoming shows: [K-pop concert calendar](/concerts/).
 More aespa 👉 [Who is Ningning](/posts/who-is-aespa-ningning/) · [all January idol birthdays](/posts/kpop-january-2027-guide/) · [K-pop fandom culture explained](/posts/top5-kpop-fandom-culture/)
 
 *Facts here come from official announcements and major outlets (see sources). Tour dates can change: check the official notice.*
+
+🎫 **See aespa live:** dates, venues and where to stay in our concert guides: [Europe 2027](/posts/kpop-concerts-europe-2027/)

@@ -37,7 +37,7 @@ words: [sseom, saranghae]
 ### 7. 고궁 산책
 덕수궁 **돌담길**은 가을 데이트 단골. 커플 **한복** 빌려 고궁에 가기도 해요. 👉 [서울 고궁 가이드](/ko/posts/seoul-palaces-guide/)
 
-<figure class="photo"><img src="/photos/art-han-river-night.webp" alt="한강 야경 일러스트" loading="lazy" /><figcaption>일러스트: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-han-river-picnic-4x5.webp" alt="해 질 녘 한강에서 돗자리 펴고 치킨." loading="lazy" width="864" height="1080" /><figcaption>해 질 녘 한강에서 돗자리 펴고 치킨. 일러스트: KChingu</figcaption></figure>
 
 ## 놀이공원
 

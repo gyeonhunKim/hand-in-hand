@@ -77,5 +77,29 @@
    "program": "Amazon Associates",
    "link": ""
   }
- ]
+ ],
+ "oliveyoung": {
+  "_how": "Olive Young Global affiliate (owner joined 2026-12-08, ~13% commission, PayPal monthly over US$20). OliveYoungBox shows this link at the end of the posts listed in 'posts' (K-beauty products readers can order online; not clinics, haircuts or surgery). Empty link = box hidden everywhere.",
+  "link": "https://global.oliveyoung.com/if/rd?su=QX6S4Y3E",
+  "posts": [
+   "olive-young-must-buys",
+   "what-to-buy-in-korea",
+   "daiso-korea-beauty-guide",
+   "kbeauty-sunscreen-guide",
+   "kbeauty-winter-skincare",
+   "kbeauty-glass-skin-explained",
+   "korean-makeup-2026",
+   "korean-skincare-ingredients",
+   "korean-hair-care-words",
+   "buy-kbeauty-in-europe-customs-2026",
+   "kbeauty-devices-2026",
+   "ldm-beauty-device-guide-2026",
+   "korean-skincare-routine-order",
+   "kbeauty-in-european-drugstores",
+   "top5-korean-skincare-label-words",
+   "kbeauty-sensitive-acne-skin-picks"
+  ],
+  "_skip": "Posts listed here never show the box, e.g. a post whose text promises 'no affiliate links'. Owner 12-09: the 6 former 'Not an ad' beauty posts now say 'Not sponsored' + name the Olive Young box, and show it.",
+  "skip": []
+ }
 }

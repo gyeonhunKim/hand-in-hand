@@ -1,6 +1,6 @@
 ---
 title: "K-beauty vásárlás Európában 2026-ban: Olive Young Global, uniós vám és hogyan kerüld el a kellemetlen meglepetéseket"
-description: "Koreai bőrápolót rendelnél Európába? 2026 júliusa óta az EU még a kis csomagokra is vámot számol fel. Mi változott, hogyan számolja fel az Olive Young Global a pénztárnál, a francia extra csomagadó, és tippek egy Európában élő koreaitól. Nem hirdetés."
+description: "Koreai bőrápolót rendelnél Európába? 2026 júliusa óta az EU még a kis csomagokra is vámot számol fel. Mi változott, hogyan számolja fel az Olive Young Global a pénztárnál, a francia extra csomagadó, és tippek egy Európában élő koreaitól. Nem szponzorált."
 category: beauty
 sticker: beauty/shopping-bag
 pubDate: 2026-12-14T05:00:00Z
@@ -12,7 +12,7 @@ sources:
   - { title: "Olive Young Global: FedEx for selected European countries", url: "https://help.global.oliveyoung.com/hc/en-us/articles/17179167523983--Notice-New-Shipping-Carrier-FedEX-for-Selected-European-Countries" }
 ---
 
-> **Nem hirdetés.** Egyik bolttól sem kapunk semmit. Az alábbi szabályok és díjak az Olive Young Global súgóoldalaiból származnak, 2026 végi állapot szerint. Mindig ellenőrizd a pénztárnál kiírt végösszeget.
+> **Nem szponzorált.** Egyik bolt sem fizetett ezért a cikkért. Az egyetlen partnerlink a cikk végi Olive Young Global doboz (Hirdetés jelöléssel). Az alábbi szabályok és díjak az Olive Young Global súgóoldalaiból származnak, 2026 végi állapot szerint. Mindig ellenőrizd a pénztárnál kiírt végösszeget.
 
 A K-beauty termékek közvetlenül Koreából való rendelése 2026-ban egy kicsit drágább lett. Nézzük, mi változott, és hogyan kerülheted el a kellemetlen meglepetéseket az ajtódnál. 🛍️
 

@@ -61,7 +61,7 @@ Percaya diri, bernuansa R&B, dan jago banget tampil live: itulah **KISS OF LIFE*
 
 ## Kamu seorang KISSY? Vote untuk mereka 🗳️
 
-Satu vote per grup per hari: [vote untuk KISS OF LIFE](/vote/#kiss-of-life).
+👑 Siapa bias kamu? Main [K-pop bias world cup](/kpop-bias-game/?g=mix-girl): pilih 1 dari 2 idol sampai tersisa satu.
 
 Baca juga: [STAYC dijelaskan](/id/posts/who-are-stayc/) · [NMIXX dijelaskan](/id/posts/who-are-nmixx/) · [daftar nama fandom K-pop](/id/posts/kpop-fandom-names-list/)
 

@@ -55,6 +55,6 @@ sources:
 
 ## あなたもMIDZY？投票しよう 🗳️
 
-1日1グループ1票: [ITZYに投票](/vote/#itzy)
+👑 ITZYの推しは誰？[ITZY推しワールドカップ](/kpop-bias-game/?g=itzy)で2人から1人ずつ選んで決めよう。
 
 ほかにも: [LE SSERAFIMってどんなグループ？](/ja/posts/who-are-le-sserafim/) · [IVEってどんなグループ？](/ja/posts/who-are-ive/) · [ILLITのウォンヒ](/ja/posts/who-is-illit-wonhee/)

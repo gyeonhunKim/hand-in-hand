@@ -160,6 +160,8 @@ Yes, the Netflix animated hit is going on tour, with the songs performed live. A
 
 BTS's **ARIRANG world tour** played Europe in **summer 2026** (Madrid, Brussels, London, Munich, Paris). In 2027 the tour continues in Asia and Australia, ending in the Manila area in March. **No 2027 Europe dates have been announced.** We'll add them here the moment they are. 👉 [Who are BTS?](/posts/who-are-bts/) · [BTS concerts in Southeast Asia](/posts/kpop-concerts-southeast-asia-2027/)
 
+<div class="poll" data-q="Which 2027 Europe tour would you travel for?" data-a="aespa" data-b="ENHYPEN" data-c="ATEEZ" data-d="Stray Kids"></div>
+
 ## By city: who's coming where
 
 | City | 2027 |

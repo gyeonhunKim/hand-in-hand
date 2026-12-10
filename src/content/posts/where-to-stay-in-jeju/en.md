@@ -44,7 +44,7 @@ Jeju's big-hotel district on the south coast, with Jungmun Beach, the Jusangjeol
 - **Not so good:** pricier, and you'll mostly eat in hotels or drive out.
 - **Pick it if:** you want a resort stay or travel with kids.
 
-<figure class="photo"><img src="/photos/art-suitcase-trip.webp" alt="Getting ready for a trip" loading="lazy" /><figcaption>Getting ready for a trip. Illustration: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-guesthouse-checkin-4x5.webp" alt="Checking in at a small guesthouse." loading="lazy" width="864" height="1080" /><figcaption>Checking in at a small guesthouse. Illustration: KChingu</figcaption></figure>
 
 ## Seogwipo City: the south without a car
 A small harbour town with **Olle Market** (street food), **Cheonjiyeon** and **Jeongbang** waterfalls, and Saeseom bridge at night. Limousine bus 600 continues here after Jungmun.

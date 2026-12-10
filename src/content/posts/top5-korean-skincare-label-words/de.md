@@ -46,4 +46,4 @@ Zwei weitere begegnen dir noch: **진정** (*jinjeong*) = beruhigend, für gerei
 
 </div>
 
-*Keine Werbung: Wir werden von keiner Marke bezahlt. Das sind einfach nur die Wörter.*
+*Nicht gesponsert: Wir werden von keiner Marke bezahlt. Das sind einfach nur die Wörter. Der einzige Affiliate-Link ist die Olive-Young-Global-Box am Ende (als Werbung markiert).*

@@ -37,7 +37,7 @@ A **귀여워** (cuki) cuki írásmódja/kiejtése. Az interneten nagyon gyakori
 Párok és közeli barátok között igen, néha, gyakran viccből. A főnökkel vagy egy idegennel soha. 😂 Sok idol nyíltan bevallja, hogy az aegyo a legnehezebb része a szórakoztató műsoroknak.
 
 ## Hogyan mondjuk helyesen, hogy "cuki"
-A **귀여워요** a megszokott szó, az **예뻐요** pedig azt jelenti, hogy "szép" 👉 [Top 5 koreai bók](/hu/posts/top5-korean-compliments/)
+A **귀여워요** a megszokott szó, az **예뻐요** pedig azt jelenti, hogy "szép" 👉 [Top 5 koreai bók](/hu/posts/how-to-say-pretty-in-korean/)
 
 <div class="kcorner">
 

@@ -24,7 +24,7 @@ updatedDate: 2026-12-02T07:20:00Z
 | 화장할 때 | 덧바르기용 **선스틱**이나 **선쿠션** | 베이스 안 무너뜨리고 덧발라요 |
 | 운동, 바다 | SPF50+ PA++++ **워터프루프** | 땀 흘려도 유지 |
 
-<figure class="photo"><img src="/photos/art-skincare-shelf.webp" alt="선반 위 스킨케어" loading="lazy" /><figcaption>선반 위 스킨케어. 일러스트: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-skincare-shelf-pick-4x5.webp" alt="K-뷰티 매장에서 스킨케어 고르기." loading="lazy" width="864" height="1080" /><figcaption>K-뷰티 매장에서 스킨케어 고르기. 일러스트: KChingu</figcaption></figure>
 
 ## 한국 사람들이 쓰는 법
 

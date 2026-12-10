@@ -98,7 +98,7 @@ Korea has some of the strictest battery rules in the air:
 | **Daiso** | Cheap cables, chargers, holders |
 | **Character shops, Hongdae, Seongsu** | Cases, straps, cute chargers |
 
-More shopping ideas 👉 [What to buy in Korea: 20 souvenirs](/posts/what-to-buy-in-korea/)
+More shopping ideas 👉 [What to buy in Korea: 20 souvenirs](/posts/what-to-buy-in-korea/) · [Korea vs Hungary prices for Fold8, Buds and MagSafe gear](/posts/korean-abroad-shopping-list-electronics/)
 
 ## FAQ
 

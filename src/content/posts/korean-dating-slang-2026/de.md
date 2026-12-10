@@ -7,6 +7,7 @@ sticker: tiger
 thumb: "고양이 보러 갈래?"
 image: /photos/kto-hongdae.webp
 pubDate: 2026-12-06T08:40:00Z
+updatedDate: 2026-12-09T13:30:00Z
 sources:
   - { title: "KOCCA: der Ramen-Satz aus One Fine Spring Day (2001) (geprüft 2026-12-06)", url: "https://www.kocca.kr/n_content/kocca_vol31/vol31/09.html" }
   - { title: "Wikipedia: One Fine Spring Day (geprüft 2026-12-06)", url: "https://en.wikipedia.org/wiki/One_Fine_Spring_Day" }
@@ -23,8 +24,6 @@ sources:
 
 **Vorweg.** Jeder Satz unten kann völlig harmlos sein, manchmal ist Ramen einfach Ramen. Worte zeigen höchstens Interesse; sie sind nie eine Zustimmung und ersetzen nicht das Nachfragen. Die Chats in diesem Artikel sind **erfundene Beispiele** von uns, keine echten Screenshots.
 
-> Noch ganz am Anfang (썸, 밀당, 읽씹)? Lies zuerst unsere [Top 5 koreanischer Dating-Slang](/de/posts/top5-korean-dating-slang/).
-
 ## Wie aktuell ist welches Wort? (Stand Dezember 2026)
 
 | Ausdruck | Herkunft | Noch üblich? |
@@ -38,9 +37,53 @@ sources:
 | 환승연애 | TV-Show seit 2021 | Ja, durch die Show verbreitet |
 | Hongdae boy / Hongdae guy | Meme, viral um 2025 | Vor allem auf Englisch, auf TikTok und Instagram |
 
+## Die Grundlagen: 썸, 밀당, 모쏠, 읽씹, 심쿵
+
+### 1. 썸 (sseom): die "Something"-Phase
+
+Vom englischen **"something"**. Ihr schreibt euch jeden Tag, mögt euch offensichtlich, seid aber **noch nicht offiziell zusammen**. In Korea hat diese Phase einen eigenen Namen und sogar ein eigenes Verb: **썸 타다** (sseom tada), "ein Something reiten".
+
+> 우리 그냥 썸 타는 중이야. *Wir sind gerade einfach in der "Something"-Phase.*
+
+### 2. 밀당 (mildang): Hin und Her
+
+Abkürzung für **밀고 당기기**, "schieben und ziehen". Mal schnell antworten, dann wieder langsam. Mal warm, mal kühl. Das klassische Spiel mit dem Unnahbarsein.
+
+> 밀당 그만하고 그냥 고백해! *Hör auf mit den Spielchen und gesteh einfach deine Gefühle!*
+
+### 3. 모쏠 (mossol): von Geburt an Single
+
+Abkürzung für **모태솔로**: jemand, der **noch nie in einer Beziehung war**. Koreaner sagen das ständig über sich selbst, halb im Spaß, halb zum Weinen.
+
+> 나 모쏠이야, 연애 조언은 못 해. *Ich hatte noch nie eine Beziehung, also kann ich dir keine Dating-Tipps geben.*
+
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="Hearts" loading="lazy" /><figcaption>Hearts. Illustration: KChingu</figcaption></figure>
+
+### 4. 읽씹 (ikssip): auf "gelesen" gelassen
+
+**읽다** (lesen) + **씹다** (kauen, Slang für "ignorieren"). Bei KakaoTalk verschwindet eine kleine "1" neben deiner Nachricht, sobald sie gelesen wurde. Wenn die 1 weg ist und keine Antwort kommt ... dann ist das 읽씹.
+
+> 또 읽씹 당했어. *Ich wurde schon wieder auf "gelesen" gelassen.*
+
+<div class="kcorner">
+
+**카톡 (katok)** ist KakaoTalk, Koreas wichtigste Messaging-App. Koreaner benutzen es wie ein Verb: **카톡해!** (katokae!) = "Schreib mir!"
+
+</div>
+
+### 5. 심쿵 (simkung): Herzklopfen
+
+**심장** (Herz) + **쿵** (Bumm). Dieser Moment, in dem dein Herz aussetzt, weil jemand etwas unerträglich Süßes oder Romantisches getan hat. Quasi das Ende jeder K-Drama-Folge.
+
+> 방금 그 미소에 심쿵했어. *Bei diesem Lächeln hat mein Herz gerade einen Satz gemacht.*
+
+### Probier es bei einem koreanischen Freund aus
+
+Frag ihn: **"요즘 썸 타는 사람 있어?"** (*yojeum sseom taneun saram isseo?*): "Gibt es zurzeit jemanden, mit dem du in einer 'Something'-Phase bist?" Schau zu, wie er in Panik gerät. 😆
+
 ## Teil 1: Klassische Anmachsprüche und was sie bedeuten
 
-<figure class="photo"><img src="/photos/art-convenience-store-night.webp" alt="Ein Convenience Store bei Nacht" width="1200" height="800" loading="lazy" /><figcaption>Spät nachts, Becher-Ramen, „nur noch ein Glas“: die Kulisse für viel koreanisches Flirten. Illustration: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-store-ramen-rain-window-4x5.webp" alt="Becher-Ramyeon, Dreieck-Kimbap und Bananenmilch am Fenster eines Convenience Stores im Regen" width="864" height="1080" width="1200" height="800" loading="lazy" /><figcaption>Spät nachts, Becher-Ramen, „nur noch ein Glas“: die Kulisse für viel koreanisches Flirten. Illustration: KChingu</figcaption></figure>
 
 <div class="nuance" data-tone="flirty">
 <p class="nu-k">우리 집 고양이 보러 갈래? <span>„Willst du meine Katze sehen?“</span></p>

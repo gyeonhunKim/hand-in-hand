@@ -55,6 +55,6 @@ Himnos de "me quiero a mí misma", coreografías afiladas y mucha actitud: eso e
 
 ## ¿Eres MIDZY? Vota por ellas 🗳️
 
-Un voto por grupo al día: [vota por ITZY](/vote/#itzy).
+👑 ¿Quién es tu bias de ITZY? Descúbrelo en nuestro [mundial de bias de ITZY](/kpop-bias-game/?g=itzy): elige 1 de 2 hasta que quede un solo miembro.
 
 Más: [LE SSERAFIM explicadas](/es/posts/who-are-le-sserafim/) · [IVE explicadas](/es/posts/who-are-ive/) · [Wonhee de ILLIT](/es/posts/who-is-illit-wonhee/)

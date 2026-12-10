@@ -71,11 +71,13 @@ Then dive into the Korean behind the songs: 👉 [Learn Korean with BTS song tit
 
 <div class="yt" data-img="/photos/cc-grp-bts.webp" data-id="xEeFrLSkMm8" data-artist="BTS" data-song="Spring Day · Official MV" data-hue="200"></div>
 
+<div class="poll" data-q="Which BTS song would you show a new fan first?" data-a="Dynamite" data-b="Boy With Luv" data-c="Spring Day" data-d="SWIM"></div>
+
 ## Visiting Korea as an ARMY?
 HYBE in Yongsan, the trainee-days restaurant, the famous bus stop by the sea… 👉 [BTS places in Korea: the ARMY travel guide](/posts/bts-places-in-korea-army-guide/)
 
 ## Are you ARMY? Vote 🗳️
-One vote per group per day: [vote for BTS](/vote/#bts).
+👑 Who is your BTS bias? Find out in our [BTS bias world cup](/kpop-bias-game/?g=bts): pick 1 of 2 until one member is left.
 
 <div class="kcorner">
 
@@ -86,3 +88,5 @@ One vote per group per day: [vote for BTS](/vote/#bts).
 *Facts follow official announcements and major outlets; check BTS's official channels for the latest.*
 
 More BTS: [BTS special: all 7 members, MVs & variety shows](/posts/bts-variety-shows-members-guide/) · [The BTS Meal throwback](/posts/bts-meal-mcdonalds-throwback/) · [BTS and military service explained](/posts/bts-military-service-explained/)
+
+🎫 **See BTS live:** dates, venues and where to stay in our concert guides: [Indonesia 2027](/posts/kpop-concerts-indonesia-2027/) · [Philippines 2027](/posts/kpop-concerts-philippines-2027/) · [Southeast Asia 2027](/posts/kpop-concerts-southeast-asia-2027/)

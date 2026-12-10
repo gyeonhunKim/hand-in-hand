@@ -55,6 +55,6 @@ Energi "aku tak kenal takut", konsep penuh latihan keras ala montase, dan hook y
 
 ## Kamu seorang FEARNOT? Vote mereka 🗳️
 
-Satu vote per grup per hari: [vote untuk LE SSERAFIM](/vote/#le-sserafim).
+👑 Siapa bias LE SSERAFIM kamu? Cari tahu di [bias world cup LE SSERAFIM](/kpop-bias-game/?g=le-sserafim): pilih 1 dari 2 sampai tersisa satu member.
 
 Baca juga: [IVE dijelaskan](/id/posts/who-are-ive/) · [ITZY dijelaskan](/id/posts/who-are-itzy/) · [Ningning dari aespa](/id/posts/who-is-aespa-ningning/)

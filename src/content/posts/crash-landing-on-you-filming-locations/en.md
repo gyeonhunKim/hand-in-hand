@@ -1,6 +1,8 @@
 ---
 title: "Crash Landing on You Filming Locations: Korea (Chungju, Pocheon, Busan) + Switzerland"
 description: "A Korean's guide to the Crash Landing on You filming locations: Binaeseom island in Chungju, the Hantan River Sky Bridge in Pocheon, the 'Pyongyang' hotel in Busan, plus Iseltwald and Sigriswil in Switzerland, with addresses, scenes, routes and FAQ."
+seoTitle: "Crash Landing on You Locations: Korea & Swiss"
+seoDescription: "Where Crash Landing on You was filmed: Binaeseom in Chungju, Hantan River Sky Bridge, the 'Pyongyang' hotel in Busan and Iseltwald in Switzerland."
 category: travel
 sticker: tower
 image: /covers/title-crash-landing-on-you.jpg

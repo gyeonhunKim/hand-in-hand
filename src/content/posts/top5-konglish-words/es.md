@@ -23,7 +23,7 @@ Viene de "self camera". **셀카 찍자!** = ¡Vamos a hacernos un selfie! **셀
 ## <span class="num">4</span> 노트북 (noteubuk): portátil
 En Corea, un "notebook" es un ordenador portátil. Un cuaderno de papel es **공책** (*gongchaek*).
 
-<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Ilustración: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-goguma-saida-woman-4x5.webp" alt="Una trama lenta y frustrante es 고구마 (boniato); el momento que por fin alivia es 사이다 (refresco)." loading="lazy" width="864" height="1080" /><figcaption>Una trama lenta y frustrante es 고구마 (boniato); el momento que por fin alivia es 사이다 (refresco). Ilustración: KChingu</figcaption></figure>
 
 ## <span class="num">5</span> 원룸 (wonrum): estudio
 "One room". Es donde empiezan la mayoría de los jóvenes coreanos que viven solos, y el escenario de la mitad de los K-dramas.

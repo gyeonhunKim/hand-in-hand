@@ -58,7 +58,7 @@ La mayoría de los hoteles guardan las maletas gratis antes del check-in y despu
 
 **안 돼요** (*an dwaeyo*) = "no funciona" es la frase más útil de aquí: pon la cosa delante.
 
-<figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="Chat bubbles" loading="lazy" /><figcaption>Chat bubbles. Ilustración: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-guesthouse-checkin-4x5.webp" alt="Check-in en una pequeña casa de huéspedes." loading="lazy" width="864" height="1080" /><figcaption>Check-in en una pequeña casa de huéspedes. Ilustración: KChingu</figcaption></figure>
 
 ## Check-out
 

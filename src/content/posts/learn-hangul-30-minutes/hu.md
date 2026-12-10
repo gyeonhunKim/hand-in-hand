@@ -48,7 +48,7 @@ Az alap magánhangzók három ötletből jönnek: egy pont (az ég), egy vízszi
 | ㅣ | i |
 | ㅐ / ㅔ | e (ma szinte ugyanaz) |
 
-<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Illusztráció: KChingu</figcaption></figure>
+<figure class="photo cut"><img src="/stickers/kc/hangeul.webp" alt="안녕 친구 („szia, barátom”) ecsettel, hangullal írva" width="286" height="210" loading="lazy" decoding="async" /><figcaption>안녕 친구 („szia, barátom”) ecsettel, hangullal írva. Illusztráció: KChingu</figcaption></figure>
 
 ## 3. Blokkok: hogyan lesz a betűkből szótag
 

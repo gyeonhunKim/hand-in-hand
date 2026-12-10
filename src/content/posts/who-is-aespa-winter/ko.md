@@ -72,3 +72,5 @@ sources:
 - 에스파 더 보기 👉 [닝닝은 누구](/ko/posts/who-is-aespa-ningning/) · [1월 아이돌 생일](/ko/posts/kpop-january-2027-guide/) · [K-pop 팬덤 문화](/ko/posts/top5-kpop-fandom-culture/)
 
 *공식 발표와 주요 매체를 바탕으로 정리했어요(출처 참고). 투어 일정은 바뀔 수 있으니 공식 공지를 확인하세요.*
+
+🎫 **에스파 공연 보러 가기:** 날짜·공연장·숙소 정리: [유럽 2027](/ko/posts/kpop-concerts-europe-2027/)

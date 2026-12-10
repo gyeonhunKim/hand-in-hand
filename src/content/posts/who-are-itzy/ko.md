@@ -1,6 +1,8 @@
 ---
 title: "있지(ITZY) 총정리: 멤버 생일·연표·노래 가이드·월드투어 (2026)"
 description: "있지 한눈에 보기: 멤버 5명, 팬덤 믿지(MIDZY), 달라달라·WANNABE 같은 대표곡, 2026년 월드투어 TUNNEL VISION과 미니앨범 Motto, 예지·유나 솔로, 12월 9일 유나 생일까지."
+seoTitle: "있지(ITZY) 멤버 생일·팬덤명 믿지"
+seoDescription: "있지 팬덤명은 믿지(MIDZY). 멤버 5명과 생일, 달라달라·WANNABE, TUNNEL VISION 월드투어, 미니앨범 Motto, 솔로 활동."
 category: idols
 sticker: cat/party
 pubDate: 2026-12-03T01:00:00Z
@@ -120,7 +122,7 @@ sources:
 
 ## 믿지라면 투표하세요 🗳️
 
-그룹마다 하루 한 표: [있지에 투표하기](/ko/vote/#itzy).
+👑 있지 최애는 누구? [있지 최애 월드컵](/ko/kpop-bias-game/?g=itzy)에서 둘 중 한 명씩 골라 찾아보세요.
 
 더 보기: [르세라핌 총정리](/ko/posts/who-are-le-sserafim/) · [아이브 총정리](/ko/posts/who-are-ive/) · [아일릿 원희](/ko/posts/who-is-illit-wonhee/)
 

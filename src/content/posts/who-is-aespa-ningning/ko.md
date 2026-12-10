@@ -1,6 +1,8 @@
 ---
 title: "닝닝(에스파) 프로필: 나이·생일 10월 23일·메인보컬 막내"
 description: "외국인 친구에게 에스파 닝닝(닝이줘)을 소개한다면: 프로필, 메인보컬이자 막내, 2026 SYNK: COMPLæXITY 투어 솔로 무대, 구찌, 차쥐뿔, 팬 용어까지."
+seoTitle: "닝닝 프로필: 나이·생일·메인보컬 (에스파)"
+seoDescription: "에스파 닝닝(닝이줘): 10월 23일생 메인보컬 막내. 2026 SYNK 투어 솔로 무대, 구찌, 차쥐뿔 출연, 팬 용어까지 정리했어요."
 category: idols
 sticker: cat/party
 pubDate: 2026-12-03T12:20:00Z
@@ -52,3 +54,5 @@ sources:
 3. 콘서트 전 응원법: [K-pop 콘서트 매너와 응원법](/ko/posts/kpop-concert-etiquette-fanchant/)
 
 더 보기: [엔하이픈 니키는 누구?](/ko/posts/who-is-enhypen-ni-ki/) · [K-pop 세대 정리](/ko/posts/kpop-generations-explained/)
+
+🎫 **에스파 공연 보러 가기:** 날짜·공연장·숙소 정리: [유럽 2027](/ko/posts/kpop-concerts-europe-2027/)

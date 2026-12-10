@@ -1,13 +1,29 @@
 ---
 import { mk } from '../i18n/tr';
-// End-of-post box for K-pop posts: one fan action (vote for the group today) and one trip step (see them in Seoul).
-// Fans click what lets them *do* something for their idol; the trip card is where the travel funnel starts.
+// End-of-post box for K-pop posts: play this group's (or star's) bias world cup (/kpop-bias-game/, which replaced the /vote/ fan vote)
+// and one trip step (see them in Seoul). Static links only: the game itself counts winners for the monthly ranking.
 import groups from '../data/idol-groups.json';
+import stars from '../data/stars.json';
+import members from '../data/artist-members.json';
 import { href, type Lang } from '../i18n/ui';
 interface Props { lang: Lang; slug: string; live: Set<string> }
-const { lang, slug, live } = Astro.props; const en = lang !== 'ko'; const tx = mk(lang);
-const all = [...(groups as any)['boy-groups'], ...(groups as any)['girl-groups']];
-const g = all.find((x: any) => x.post === slug);
+const { lang, slug, live } = Astro.props; const tx = mk(lang);
+const G = (groups as any); const S = (stars as any);
+const allGroups = [...G['boy-groups'].map((g: any) => ({ ...g, mix: 'mix-boy' })), ...G['girl-groups'].map((g: any) => ({ ...g, mix: 'mix-girl' }))];
+const allStars = [...S['male-stars'].map((g: any) => ({ ...g, set: 'male-stars' })), ...S['female-stars'].map((g: any) => ({ ...g, set: 'female-stars' }))];
+const inGame = (id: string) => ((members as any).groups[id]?.length ?? 0) >= 4;
+// Member posts are named who-is-<group>-<member>; a few member ids differ from the slug.
+const alias: Record<string, string> = { 'who-is-ive-wonyoung': 'jang-won-young', 'who-is-ive-an-yujin': 'an-yu-jin', 'who-is-blackpink-rose': 'rose', 'who-is-bts-jungkook': 'jungkook' };
+const star = slug.startsWith('who-is-')
+  ? allStars.find((s: any) => s.id === alias[slug] || s.post === slug || slug.endsWith('-' + s.id))
+  : undefined;
+const group = allGroups.find((g: any) => g.post === slug || slug === `who-are-${g.id}` || slug.startsWith(`who-is-${g.id}-`));
+// Buttons: the group's own world cup (or its girl/boy mix when the line-up is not in the game yet), and the star set for a star's profile.
+const nameOf = (x: any) => (lang === 'ko' ? x.ko : x.name);
+const picks = [
+  group && { q: `g=${inGame(group.id) ? group.id : group.mix}`, label: inGame(group.id) ? tx('{n} bias world cup', '{n} 최애 월드컵').replace('{n}', nameOf(group)) : tx('{n} in the K-pop world cup', 'K팝 최애 월드컵에서 {n} 찾기').replace('{n}', nameOf(group)) },
+  star && { q: `g=${star.set}`, label: (star.set === 'male-stars' ? tx('Male stars world cup', '남자 스타 월드컵') : tx('Female stars world cup', '여자 스타 월드컵')) },
+].filter(Boolean) as { q: string; label: string }[];
 const trip = [
   ['kpop-fan-trip-seoul-3-days', tx('K-pop fan trip to Seoul: 3 days', 'K-pop 팬 서울 여행 3일 코스')],
   ['seoul-kpop-concert-venues-where-to-stay', tx('Concert venues & where to stay', '서울 공연장 & 근처 숙소')],
@@ -15,12 +31,15 @@ const trip = [
 ].filter(([s]) => live.has(s));
 ---
 <aside class="fanbox">
-  <a class="vote" href={href(lang, g ? `vote/#${g.id}` : 'vote/')}>
-    {g?.photo ? <img src={g.photo.src} alt="" loading="lazy" decoding="async" /> : <span class="ic">🗳️</span>}
-    <span><strong>{g ? (en ? `Vote for ${g.name} today` : `오늘 ${g.name}에 투표하기`) : (tx('K-pop fan vote: who is the best?', 'K-pop 팬 투표: 최고는 누구?'))}</strong>
-    <small>{tx('One vote per group every day. Help your fandom climb the ranking!', '그룹마다 하루 한 표. 팬덤 순위를 올려 주세요!')}</small></span>
-    <b aria-hidden="true">→</b>
-  </a>
+  <div class="vote">
+    <p class="vh"><strong>{tx('👑 Who is your bias?', '👑 나의 최애는?')}</strong> <small>{tx('Pick 1 of 2 until one is left. Winners make the monthly ranking.', '둘 중 하나씩 골라 끝까지! 우승자는 이번 달 순위에 들어가요.')}</small></p>
+    <div class="vbtns">
+      {(picks.length ? picks : [{ q: '', label: tx('Play the K-pop bias world cup', 'K팝 최애 월드컵 하기') }]).map((p) => (
+        <a class="vb" href={href(lang, `kpop-bias-game/${p.q ? '?' + p.q : ''}`)}><span class="vl">{p.label} →</span></a>
+      ))}
+    </div>
+    <a class="vall" href={href(lang, 'kpop-bias-game/#ranking')}>{tx('This month’s most-picked winners →', '이번 달 최다 우승 멤버 →')}</a>
+  </div>
   {trip.length > 0 && (
     <div class="trip">
       <p class="h">{tx('✈️ Want to see them in Seoul?', '✈️ 서울에서 직접 보고 싶다면')}</p>
@@ -30,11 +49,16 @@ const trip = [
 </aside>
 <style>
   .fanbox { margin:24px 0; display:grid; gap:10px; }
-  .vote { display:flex; gap:12px; align-items:center; padding:12px 14px; border-radius:18px; text-decoration:none; color:#fff; background:linear-gradient(135deg,#7c3aed,#ec4899); box-shadow: var(--shadow); }
-  .vote img { width:84px; height:58px; object-fit:cover; object-position:50% 30%; border-radius:12px; flex:none; }
-  .vote .ic { font-size:2rem; }
-  .vote span { flex:1; } .vote strong { display:block; font-size:1.05rem; } .vote small { opacity:.9; }
-  .vote b { font-size:1.4rem; }
+  .vote { padding:14px 16px; border-radius:18px; color:#fff; background:linear-gradient(135deg,#7c3aed,#ec4899); box-shadow: var(--shadow); }
+  .vh { margin:0 0 10px; } .vh strong { font-size:1.05rem; margin-right:6px; } .vh small { opacity:.9; }
+  .vbtns { display:flex; flex-wrap:wrap; gap:8px; }
+  .vb { flex:1 1 160px; text-decoration:none; display:flex; flex-direction:column; align-items:center; gap:2px; border:0; border-radius:14px; padding:12px 14px; background:#fff; color:#7c3aed; font:inherit; font-weight:900; font-size:1rem; cursor:pointer; transition:transform .12s; }
+  .vb:not(:disabled):hover { transform:translateY(-1px); } .vb:not(:disabled):active { transform:scale(.97); }
+  .vb:disabled { background:rgba(255,255,255,.82); color:#5b21b6; cursor:default; }
+  .vb.pop { animation: vbpop .45s ease; } @keyframes vbpop { 50% { transform:scale(1.06); } }
+  .vr { color:#be185d; font-weight:800; font-size:.78rem; min-height:1em; }
+  .vmsg { margin:8px 0 0; font-weight:700; font-size:.92rem; } .vmsg:empty { display:none; }
+  .vall { display:inline-block; margin-top:8px; color:#fff; font-weight:800; font-size:.9rem; }
   .trip { padding:12px 16px; border-radius:16px; border:1px solid var(--line); background:#fff; }
   .trip .h { font-weight:800; margin:0 0 4px; } .trip ul { list-style:none; margin:0; padding:0; } .trip li { margin:5px 0; } .trip a { font-weight:700; }
 </style>

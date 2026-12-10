@@ -32,7 +32,7 @@ Look for **1+1** (buy one, get one free) and **2+1** stickers. Koreans genuinely
 
 **도시락** (*dosirak*) are packed lunch boxes with rice and several side dishes, cheap and surprisingly good. Heat it in the store microwave.
 
-<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Illustration: KChingu</figcaption></figure>
+<figure class="photo cut"><img src="/stickers/kc/convenience-store.webp" alt="A convenience-store combo: triangle kimbap, cup ramyeon and banana milk" width="584" height="412" loading="lazy" decoding="async" /><figcaption>A convenience-store combo: triangle kimbap, cup ramyeon and banana milk. Illustration: KChingu</figcaption></figure>
 
 ## Seasonal treats
 
@@ -43,6 +43,8 @@ Look for **1+1** (buy one, get one free) and **2+1** stickers. Koreans genuinely
 | 핫바 | hatba | fish-cake or sausage bar, heated |
 | 아이스크림 | aiseukeurim | Korean ice cream bars: often 1+1 or discounted in summer |
 | 컵 과일 | keop gwail | cut fruit in a cup |
+
+<figure class="photo"><img src="/photos/art-ai-convenience-store-surprise-4x5.webp" alt="Snack aisles this long are normal in a Korean convenience store." loading="lazy" width="864" height="1080" /><figcaption>Snack aisles this long are normal in a Korean convenience store. Illustration: KChingu</figcaption></figure>
 
 ## Han River ramyeon 🍜
 

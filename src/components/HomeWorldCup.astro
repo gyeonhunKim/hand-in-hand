@@ -1,0 +1,161 @@
+---
+// Home page lead block for the K-pop bias world cup (owner 12-09: "the site's main hook"; first block of every home page, above the hero).
+// Left: a live first match (two random idols from different groups with photos; tap one to start a world cup with them in it) + two quick starts.
+// Right: fans' top 3 women and top 3 men from /api/worldcup/stats (this month, all-time when the month is thin; empty slots invite a first pick).
+// Owner 12-09: no group chips ("그룹 적힌거 크게 의미없고"), just 여자 1·2·3위 / 남자 1·2·3위.
+import { mk } from '../i18n/tr';
+import memberData from '../data/artist-members.json';
+import photoData from '../data/bias-photos.json';
+import stars from '../data/stars.json';
+import { ARTISTS } from '../lib/artists';
+import { BIAS_COLORS, biasSlug } from '../lib/biasgame';
+import { href, type Lang } from '../i18n/ui';
+interface Props { lang: Lang }
+const { lang } = Astro.props; const tx = mk(lang); const ko = lang === 'ko';
+const game = href(lang, 'kpop-bias-game/');
+const lineups = (memberData as any).groups as Record<string, { name: string; ko: string }[]>;
+const inGame = ARTISTS.filter((a) => (lineups[a.id]?.length ?? 0) >= 4);
+// Compact rows: [id, name, group or best-known work, colour, 'girl'|'boy', photo, credit, live]. live=1: may appear in the live match
+// (group members); star-set rows (0) are only for the leaderboard. Photos: credited free-licensed Commons portraits (bias-photos.json, stars.json).
+const PH = photoData as any;
+const cr = (p: any) => (p?.src ? `📷 ${p.author} / Wikimedia Commons, ${p.licence}` : '');
+const members = inGame.flatMap((a) => lineups[a.id].map((m) => { const i = `${a.id}--${biasSlug(m.name)}`, p = PH[i]; return [i, ko ? m.ko : m.name, ko ? a.ko : a.name, BIAS_COLORS[a.id] ?? '#e0407a', a.kind, p?.src ?? '', cr(p), 1]; }));
+const starRows = (['female-stars', 'male-stars'] as const).flatMap((k) => ((stars as any)[k] as any[]).map((x) => [`star--${x.id}`, ko ? x.ko : x.name, ko ? x.ko_known : x.en_known, BIAS_COLORS[k] ?? '#e0407a', k === 'female-stars' ? 'girl' : 'boy', x.photo?.src ?? '', cr(x.photo), 0]));
+const total = members.length + starRows.length;
+const T = { wins: tx('{n} wins', '{n}회 우승'), win1: tx('1 win', '1회 우승'), month: tx('This month', '이번 달'), all: tx('All time', '전체 기간'), empty: tx('Be the first to crown #1!', '첫 1등을 정해 주세요!') };
+---
+<section class="hwc" aria-labelledby="hwc-h">
+  <header class="hwc-head">
+    <p class="hwc-kicker">{tx('🔥 K-POP BIAS WORLD CUP', '🔥 지금 제일 핫한 게임')}</p>
+    <h2 id="hwc-h">{tx('👑 Who is your real bias?', '👑 K팝 최애 월드컵')}</h2>
+    <p class="hwc-lead">{tx(`Tap the one you like more and the game starts. ${total} idols & stars.`, `더 좋은 쪽을 누르면 바로 시작! 아이돌·스타 ${total}명.`)}</p>
+  </header>
+  <div class="hwc-play">
+    <div class="hwc-vs" data-hwc-vs>
+      <a class="hwc-card" data-hwc-card href={game} aria-label={tx('Play the K-pop bias world cup', 'K팝 최애 월드컵 하기')}></a>
+      <b class="hwc-x" aria-hidden="true">VS</b>
+      <a class="hwc-card" data-hwc-card href={game} aria-label={tx('Play the K-pop bias world cup', 'K팝 최애 월드컵 하기')}></a>
+    </div>
+    <div class="hwc-ctas">
+      <a class="hwc-go girl" href={`${game}?g=mix-girl&n=16&play=1`}>💗 {tx('Girl groups · 16', '걸그룹 16강')}</a>
+      <a class="hwc-go boy" href={`${game}?g=mix-boy&n=16&play=1`}>💙 {tx('Boy groups · 16', '보이그룹 16강')}</a>
+      <a class="hwc-more" href={game}>{tx('More sets →', '더 보기 →')}</a>
+    </div>
+  </div>
+  <div class="hwc-board">
+    <p class="hwc-bh"><b>🏆 {tx('Fans’ top 3', '팬들이 고른 1·2·3위')}</b> <small data-hwc-period>{T.month}</small></p>
+    <div class="hwc-cols">
+      <div><p class="hwc-ch girl">💗 {tx('Women', '여자')}</p><ol data-hwc-top="girl"></ol></div>
+      <div><p class="hwc-ch boy">💙 {tx('Men', '남자')}</p><ol data-hwc-top="boy"></ol></div>
+    </div>
+    <a class="hwc-all" href={`${game}#ranking`}>{tx('Full ranking →', '전체 랭킹 →')}</a>
+  </div>
+</section>
+<script type="application/json" data-hwc-d set:html={JSON.stringify({ m: [...members, ...starRows], game, T })} />
+<script>
+  type Row = [string, string, string, string, string, string, string, number];
+  const D = JSON.parse(document.querySelector('[data-hwc-d]')?.textContent || '{}') as { m: Row[]; game: string; T: Record<string, string> };
+  const el = <K extends keyof HTMLElementTagNameMap>(t: K, cls = '', txt = '') => { const e = document.createElement(t); if (cls) e.className = cls; if (txt) e.textContent = txt; return e; };
+  const box = document.querySelector<HTMLElement>('[data-hwc-vs]');
+  if (box && D.m?.length) {
+    // Live match: two members of different groups, same kind, photos first.
+    const r = (n: number) => { const b = new Uint32Array(1); crypto.getRandomValues(b); return b[0] % n; };
+    const live = D.m.filter((x) => x[7]); const withPh = live.filter((x) => x[5]);
+    const src = withPh.length ? withPh : live; const a = src[r(src.length)];
+    const pool = src.filter((x) => x[4] === a[4] && x[2] !== a[2]);
+    const b = pool.length ? pool[r(pool.length)] : live[r(live.length)];
+    const cards = [...box.querySelectorAll<HTMLAnchorElement>('[data-hwc-card]')];
+    [a, b].forEach((m, i) => {
+      const c = cards[i]; c.style.setProperty('--c', m[3]);
+      c.href = `${D.game}?g=mix-${m[4]}&n=16&play=1&with=${encodeURIComponent(m[0])}`;
+      const n = el('strong', '', m[1]), g = el('small', '', m[2]);
+      if (m[5]) { const img = el('img', 'ph'); img.src = m[5]; img.alt = ''; c.classList.add('photo'); c.append(img, n, g, el('em', '', m[6])); }
+      else c.append(el('i', '', [...m[1]][0]), n, g);
+      c.setAttribute('aria-label', `${m[1]} (${m[2]})`);
+    });
+  }
+  // Leaderboard: top 3 women and men by wins (ties: 1:1 wins). This month; all-time when either side has fewer than 3 winners.
+  const byId = new Map((D.m ?? []).map((m) => [m[0], m]));
+  const lists = { girl: document.querySelector('[data-hwc-top="girl"]'), boy: document.querySelector('[data-hwc-top="boy"]') };
+  type S = { wins?: Record<string, number>; matches?: Record<string, [number, number]> } | null;
+  const top = (s: S, kind: string) => Object.entries(s?.wins ?? {}).filter(([i, n]) => n > 0 && byId.get(i)?.[4] === kind)
+    .sort((x, y) => y[1] - x[1] || (s?.matches?.[y[0]]?.[0] ?? 0) - (s?.matches?.[x[0]]?.[0] ?? 0)).slice(0, 3);
+  const draw = (s: S, period: string) => {
+    const per = document.querySelector('[data-hwc-period]'); if (per) per.textContent = period;
+    (['girl', 'boy'] as const).forEach((k) => {
+      const ol = lists[k]; if (!ol) return; ol.replaceChildren();
+      const t = top(s, k);
+      for (let p = 0; p < 3; p++) {
+        const li = el('li'); const medal = el('span', 'md', ['🥇', '🥈', '🥉'][p]);
+        const hit = t[p]; const m = hit && byId.get(hit[0]);
+        if (m) {
+          li.style.setProperty('--c', m[3]);
+          const av = el('span', 'av'); if (m[5]) { const img = el('img'); img.src = m[5]; img.alt = ''; img.loading = 'lazy'; img.title = m[6]; av.append(img); } else av.textContent = [...m[1]][0];
+          const tx = el('span', 'tx'); tx.append(el('b', '', m[1]), el('small', '', m[2]), el('small', 'w', hit[1] === 1 ? D.T.win1 : D.T.wins.replace('{n}', String(hit[1]))));
+          li.append(medal, av, tx);
+        } else { li.className = 'empty'; li.append(medal, el('span', 'av', '?'), el('span', 'tx', p === 0 ? D.T.empty : '—')); }
+        ol.append(li);
+      }
+    });
+  };
+  if (lists.girl) {
+    draw(null, D.T.month);
+    const get = (p: string) => fetch(`/api/worldcup/stats?period=${p}`).then((x) => (x.ok ? x.json() : null)).catch(() => null);
+    get('month').then(async (s: S) => {
+      if (top(s, 'girl').length >= 3 && top(s, 'boy').length >= 3) return draw(s, D.T.month);
+      const all: S = await get('all'); draw(all ?? s, all ? D.T.all : D.T.month);
+    });
+  }
+</script>
+<style>
+  .hwc { position: relative; overflow: hidden; display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); grid-template-areas: 'head head' 'play board';
+    gap: 14px 22px; margin: 4px 0 22px; padding: 22px 24px 24px; border-radius: 26px; color: #fff;
+    background: radial-gradient(90% 120% at 0% 0%, #ff7aa8 0%, #8a4fe0 50%, #1d1530 100%); box-shadow: 0 14px 34px rgba(90, 40, 160, .28); }
+  .hwc::after { content: '👑'; position: absolute; right: -20px; top: -30px; font-size: 9rem; opacity: .08; transform: rotate(15deg); pointer-events: none; }
+  .hwc-head { grid-area: head; }
+  .hwc-kicker { margin: 0; font-size: .72rem; font-weight: 900; letter-spacing: .12em; opacity: .9; }
+  .hwc h2 { margin: 4px 0 4px; font-size: clamp(1.6rem, 5.4vw, 2.3rem); line-height: 1.1; color: #fff; }
+  .hwc-lead { margin: 0; opacity: .92; font-weight: 700; }
+  .hwc-play { grid-area: play; display: flex; flex-direction: column; gap: 12px; }
+  .hwc-vs { display: grid; grid-template-columns: 1fr auto 1fr; gap: 6px; align-items: center; }
+  .hwc-card { --c: #e0407a; min-height: 250px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; padding: 12px 6px; border-radius: 20px; color: #fff; text-decoration: none; text-align: center; word-break: keep-all;
+    background: radial-gradient(120% 80% at 50% 0%, color-mix(in srgb, var(--c) 70%, #fff) 0%, var(--c) 50%, color-mix(in srgb, var(--c) 55%, #1d1530) 100%); box-shadow: 0 8px 18px rgba(0,0,0,.25); transition: transform .15s; }
+  .hwc-card:hover { transform: translateY(-3px) rotate(-1deg); }
+  .hwc-card :global(i) { font-style: normal; width: 56px; height: 56px; border-radius: 50%; display: grid; place-items: center; font-size: 1.6rem; font-weight: 900; background: rgba(255,255,255,.22); box-shadow: inset 0 0 0 2px rgba(255,255,255,.45); margin-bottom: 4px; }
+  .hwc-card :global(strong) { font-size: 1.2rem; font-weight: 900; line-height: 1.15; }
+  .hwc-card :global(small) { font-size: .74rem; font-weight: 800; opacity: .9; }
+  .hwc-card.photo { position: relative; overflow: hidden; justify-content: flex-end; padding-bottom: 20px; }
+  .hwc-card.photo::before { content: ''; position: absolute; inset: 0; z-index: 1; background: linear-gradient(180deg, rgba(0,0,0,0) 45%, color-mix(in srgb, var(--c) 55%, #000) 100%); }
+  .hwc-card.photo > :global(*) { position: relative; z-index: 2; }
+  .hwc-card :global(img.ph) { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 18%; z-index: 0; }
+  .hwc-card :global(em) { position: absolute; bottom: 4px; left: 4px; right: 4px; font-style: normal; font-size: .5rem; opacity: .75; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .hwc-x { font-style: italic; font-size: .85rem; background: #1d1530; border-radius: 999px; padding: 6px 4px; }
+  .hwc-ctas { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .hwc-go { flex: 1 1 130px; text-align: center; padding: 12px 14px; border-radius: 14px; background: #fff; color: #5b21b6; font-weight: 900; text-decoration: none; box-shadow: 0 6px 16px rgba(0,0,0,.18); transition: transform .12s; }
+  .hwc-go.girl { color: #c2185b; } .hwc-go:hover { transform: translateY(-2px); }
+  .hwc-more { color: #fff; font-weight: 800; font-size: .88rem; padding: 0 4px; }
+  .hwc-board { grid-area: board; display: flex; flex-direction: column; padding: 14px 16px; border-radius: 20px; background: rgba(15, 8, 30, .32); box-shadow: inset 0 0 0 1px rgba(255,255,255,.14); }
+  .hwc-bh { margin: 0 0 10px; display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+  .hwc-bh b { font-size: 1.02rem; } .hwc-bh small { font-size: .72rem; font-weight: 800; opacity: .75; }
+  .hwc-cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; flex: 1; }
+  .hwc-ch { margin: 0 0 6px; font-weight: 900; font-size: .85rem; opacity: .95; }
+  .hwc-cols ol { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 7px; }
+  .hwc-cols :global(li) { --c: #8a4fe0; display: flex; align-items: center; gap: 7px; min-width: 0; padding: 6px 8px 6px 6px; border-radius: 14px; background: rgba(255,255,255,.1); }
+  .hwc-cols :global(li:first-child) { background: rgba(255,255,255,.18); }
+  .hwc-cols :global(.md) { font-size: 1.05rem; flex: none; }
+  .hwc-cols :global(.av) { flex: none; width: 38px; height: 38px; border-radius: 50%; overflow: hidden; display: grid; place-items: center; font-weight: 900; background: var(--c); box-shadow: 0 0 0 2px rgba(255,255,255,.6); }
+  .hwc-cols :global(li:first-child .av) { width: 46px; height: 46px; box-shadow: 0 0 0 2px #ffd54a; }
+  .hwc-cols :global(.av img) { width: 100%; height: 100%; object-fit: cover; object-position: 50% 18%; }
+  .hwc-cols :global(.tx) { display: flex; flex-direction: column; min-width: 0; font-size: .8rem; line-height: 1.2; }
+  .hwc-cols :global(.tx b) { font-size: .92rem; overflow-wrap: anywhere; }
+  .hwc-cols :global(.tx small) { opacity: .78; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .hwc-cols :global(.tx small.w) { opacity: 1; color: #ffd54a; font-weight: 800; font-size: .72rem; }
+  .hwc-cols :global(li.empty) { opacity: .7; } .hwc-cols :global(li.empty .av) { background: rgba(255,255,255,.15); }
+  .hwc-all { align-self: flex-end; margin-top: 10px; color: #fff; font-weight: 800; font-size: .85rem; }
+  @media (max-width: 760px) {
+    .hwc { grid-template-columns: minmax(0, 1fr); grid-template-areas: 'head' 'play' 'board'; padding: 18px 14px; gap: 12px; border-radius: 22px; }
+    .hwc-card { min-height: 200px; } .hwc-go { flex-basis: 40%; padding: 11px 8px; } .hwc-more { flex-basis: 100%; text-align: center; }
+    .hwc-board { padding: 12px; } .hwc-cols { gap: 8px; }
+    .hwc-cols :global(li) { padding: 5px 6px 5px 4px; gap: 5px; } .hwc-cols :global(.av) { width: 32px; height: 32px; } .hwc-cols :global(li:first-child .av) { width: 38px; height: 38px; }
+  }
+</style>

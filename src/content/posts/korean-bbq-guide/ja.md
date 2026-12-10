@@ -57,6 +57,8 @@ pubDate: 2026-12-03T12:20:00Z
 - チップは不要です。帰りにレジで支払います。
 - 誰が払う?ややこしくて、とても韓国的です 👉 [韓国で誰が払うか](/ja/posts/culture-clash-who-pays/)
 
+<figure class="photo"><img src="/photos/art-ai-kbbq-scissors-4x5.webp" alt="トングとハサミで、肉はテーブルでその場で切ります。" loading="lazy" width="864" height="1080" /><figcaption>トングとハサミで、肉はテーブルでその場で切ります。 イラスト: KChingu</figcaption></figure>
+
 ## 使えるフレーズ
 
 | 韓国語 | 意味 |

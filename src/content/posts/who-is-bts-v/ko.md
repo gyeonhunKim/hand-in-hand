@@ -1,10 +1,12 @@
 ---
 title: "뷔(방탄소년단, 김태형) 프로필: 나이·생일 12월 30일·솔로곡·보라해·2026"
 description: "방탄소년단 뷔 입문 가이드: 프로필, 생일(12월 30일), '보라해'를 만든 이야기, 솔로 앨범 『Layover』, 「이태원 클라쓰」·「그 해 우리는」 OST, 군 복무, 2026년 BTS까지."
+seoTitle: "뷔 프로필: 생일 12월 30일·나이·솔로곡 (BTS)"
+seoDescription: "방탄소년단 뷔(김태형): 12월 30일생 프로필, '보라해' 이야기, 솔로 앨범 『Layover』, 드라마 OST, 군 복무, 2026년 BTS까지."
 category: idols
 sticker: cat/party
 image: /photos/cc-star-v.webp
-updatedDate: 2026-12-07T16:35:00Z
+updatedDate: 2026-12-09T11:00:00Z
 pubDate: 2026-12-05T13:15:00Z
 words: ["saranghae", "choeae", "maknae"]
 sources:
@@ -14,7 +16,9 @@ sources:
   - { title: "The Korea Times: review of BTS's ARIRANG (20 March 2026)", url: "https://www.koreatimes.co.kr/entertainment/bts-arirang/20260320/bts-revisits-roots-swims-forward-on-new-album-arirang" }
 ---
 
-**뷔**, 본명 **김태형**은 낮고 따뜻한 목소리의 방탄소년단 멤버예요. 아미가 가장 사랑하는 말 **"보라해"**를 만든 사람이고, 한국 사람이라면 다 아는 드라마 OST를 부른 가수이기도 해요. 생일은 **12월 30일**. 💜
+**뷔 생일은 12월 30일이에요.** 1995년 12월 30일 대구에서 태어났고, **2026년 12월 30일에 만 31세**가 돼요.
+
+**뷔**, 본명 **김태형**은 낮고 따뜻한 목소리의 방탄소년단 멤버예요. 아미가 가장 사랑하는 말 **"보라해"**를 만든 사람이고, 한국 사람이라면 다 아는 드라마 OST를 부른 가수이기도 해요. 💜
 
 <figure class="photo"><img src="/photos/cc-star-v.webp" alt="뷔" loading="eager" /><figcaption>뷔, 2025. 사진: 티비텐 / <a href="https://commons.wikimedia.org/wiki/File:BTS's_V_20251004_03.jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>
 
@@ -61,6 +65,8 @@ sources:
 
 <figure class="photo"><img src="/photos/cc-v-2019-bbmas.webp" alt="뷔" loading="lazy" /><figcaption>뷔, 2019. 사진: Dispatch / <a href="https://commons.wikimedia.org/wiki/File:V_on_the_Billboard_Music_Awards_red_carpet,_1_May_2019_02.jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0" rel="nofollow">CC BY 3.0</a></figcaption></figure>
 
+<div class="poll" data-q="요즘 가장 많이 듣는 뷔 노래는?" data-a="Winter Bear" data-b="Christmas Tree" data-c="Slow Dancing" data-d="Winter Ahead"></div>
+
 ## 화면 속 뷔
 
 - **「화랑」** (KBS, 2016): 첫 드라마, 신라 청춘 사극
@@ -79,6 +85,8 @@ sources:
 <figure class="photo"><img src="/photos/cc-v-2025-discharge.webp" alt="전역하는 날의 RM과 뷔" loading="lazy" /><figcaption>전역하는 날의 RM과 뷔, 2025. 사진: K-POPIT 케이팝잇 TV10 / <a href="https://commons.wikimedia.org/wiki/File:BTS_RM_and_V_military_discharge,_10_June_2025_03.png" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0" rel="nofollow">CC BY 3.0</a></figcaption></figure>
 
 ## 자주 묻는 질문
+
+**뷔 생일은 언제예요?** 12월 30일(1995년생)이에요. 2026년 12월 30일에 만 31세가 돼요.
 
 **뷔 본명은?** 김태형이에요.
 
@@ -101,3 +109,5 @@ sources:
 *공식 발표와 주요 언론 기준 (출처 참고). 활동만 소개하고 루머나 사생활은 다루지 않아요.*
 
 맏형 이야기: [방탄소년단 진은 누구?](/ko/posts/who-is-bts-jin/)
+
+🎫 **방탄소년단 공연 보러 가기:** 날짜·공연장·숙소 정리: [인도네시아 2027](/ko/posts/kpop-concerts-indonesia-2027/) · [필리핀 2027](/ko/posts/kpop-concerts-philippines-2027/) · [동남아 2027](/ko/posts/kpop-concerts-southeast-asia-2027/)

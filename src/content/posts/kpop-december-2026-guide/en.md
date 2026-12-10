@@ -56,7 +56,7 @@ The full guide with how to watch: [K-pop year-end award shows 2026](/posts/kpop-
 | 9 Dec | **[Minho](/posts/who-is-shinee-minho/)** (1991) | SHINee |
 | 9 Dec | **[Ni-ki](/posts/who-is-enhypen-ni-ki/)** (2005) | ENHYPEN |
 | 9 Dec | **Yuna** (2003) | ITZY |
-| 14 Dec | **Onew** (1989) | SHINee |
+| 14 Dec | **[Onew](/posts/who-is-shinee-onew/)** (1989) | SHINee |
 | 27 Dec | **Taecyeon** (1988) | 2PM |
 | 29 Dec | **[Sana](/posts/who-is-twice-sana/)** (1996) | TWICE |
 | 30 Dec | **[V](/posts/who-is-bts-v/)** (1995) | BTS |
@@ -64,11 +64,11 @@ The full guide with how to watch: [K-pop year-end award shows 2026](/posts/kpop-
 
 In Seoul, fans celebrate with **birthday cafés** (생일카페): a café decorated with photos, free cup sleeves and photo cards. [What is a birthday café?](/learn/saengil-cafe/) · How to write the message: [Happy birthday in Korean](/posts/how-to-say-happy-birthday-in-korean/)
 
-## Vote for your December favourite
+## Who is your bias this December?
 
-The fan vote now runs as a **monthly season**, with groups and individual stars (idols and actors). Last month's top 3 stay in the hall of fame.
+Our fan vote is now the **K-pop bias world cup**: pick 1 of 2 idols or stars until one is left. Every winner counts in this month's ranking.
 
-👉 [Vote for the star of December](/vote/)
+👑 Who is your bias? Play our [K-pop bias world cup](/kpop-bias-game/): pick 1 of 2 idols until one is left.
 
 ## In Seoul this month?
 

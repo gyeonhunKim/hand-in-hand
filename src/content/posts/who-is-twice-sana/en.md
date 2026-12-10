@@ -1,10 +1,13 @@
 ---
 title: "Sana (TWICE, Minatozaki Sana): Profile, Age, Birthday 29 December, MISAMO & Acting Debut"
 description: "TWICE's Sana (사나, Minatozaki Sana) explained by a Korean: profile, birthday (29 December), how a girl from Osaka joined TWICE, the famous 'shy shy shy', the Japanese unit MISAMO, her first film role and Korean birthday phrases."
+seoTitle: "Minatozaki Sana (TWICE): Age, Birthday & MISAMO"
+seoDescription: "TWICE's Sana (사나, Minatozaki Sana): born 29 December 1996 in Osaka. Her profile, 'shy shy shy', the Japanese unit MISAMO and her first film role."
 category: idols
 sticker: cat/party
 image: /photos/cc-star-sana.webp
 pubDate: 2026-12-07T07:10:00Z
+updatedDate: 2026-12-09T11:00:00Z
 words: ["choeae", "comeback", "maknae"]
 sources:
   - { title: "Wikipedia: Sana (singer)", url: "https://en.wikipedia.org/wiki/Sana_(singer)" }
@@ -14,7 +17,7 @@ sources:
   - { title: "The Korea Herald: Sana's first film role with Takeru Satoh", url: "https://www.koreaherald.com/article/10803610" }
 ---
 
-**Sana** (사나), full name **Minatozaki Sana** (湊﨑紗夏), is TWICE's member from **Osaka**, known for her bright energy, her cute line **"shy shy shy"** and, since 2023, for the Japanese unit **MISAMO**. Her birthday is coming up on **29 December**, so here's her profile, from a Korean. 🍑
+**Sana** (사나), full name **Minatozaki Sana** (湊﨑紗夏), is TWICE's member from **Osaka**, known for her bright energy, her cute line **"shy shy shy"** and, since 2023, for the Japanese unit **MISAMO**. She was born on **29 December 1996** and turns 30 this month, so here's her profile, from a Korean. 🍑
 
 <figure class="photo"><img src="/photos/cc-star-sana.webp" alt="Sana performing at a fan meeting" loading="eager" /><figcaption>Sana at a mini fan meeting, 2022 (cropped). Photo: mang2goon / <a href="https://commons.wikimedia.org/wiki/File:Sana_Minatozaki_2022.jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>
 
@@ -50,6 +53,8 @@ sources:
 
 <figure class="photo"><img src="/photos/cc-grp-twice.webp" alt="TWICE on stage" loading="lazy" /><figcaption>TWICE, 2022. Photo: Steven Anthony Hammock / <a href="https://commons.wikimedia.org/wiki/File:Twice_-_Dickies_Arena,_2022_(cropped).jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="nofollow">CC BY-SA 4.0</a></figcaption></figure>
 
+<div class="poll" data-q="Your favourite TWICE era with Sana?" data-a="Cheer Up" data-b="TT" data-c="What is Love?" data-d="Strategy"></div>
+
 ## Why Korean fans love her
 
 Sana moved to Korea as a teenager and learned Korean as a trainee. Korean fans love how natural and playful her Korean sounds, and her line from "Cheer Up" ("샤샤샤", *sha sha sha*, as Koreans hear it) is still a meme. Fans often call her **사나** or **사나야** (*Sana-ya*, the friendly form).
@@ -65,6 +70,10 @@ Fans in Seoul usually celebrate members' birthdays with **birthday cafés** (cup
 | 원스 사랑해 | wonseu saranghae | ONCE, we love you |
 
 ## FAQ
+
+**When is Sana's birthday?** 29 December (born 1996). She turns 30 on 29 December 2026.
+
+**What is Sana's full name?** Minatozaki Sana (湊﨑紗夏). Sana is her given name.
 
 **Is Sana Japanese?** Yes, she was born in Osaka and is one of TWICE's three Japanese members (with Momo and Mina).
 

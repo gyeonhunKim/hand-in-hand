@@ -1,12 +1,13 @@
 ---
-title: "새해 복 많이 받으세요, 외국인 친구에게 뜻과 발음 설명하기"
-description: "새해 복 많이 받으세요의 뜻과 발음, 반말 버전, 새해 문자 문구, 양력 1월 1일과 설날에 두 번 하는 이유까지."
+title: "새해 복 많이 받으세요, 외국인에게 뜻과 발음 설명하기 (+ 연말·송년회·떡국·해돋이)"
+description: "새해 복 많이 받으세요의 뜻과 발음, 반말 버전, 새해 문자 문구, 양력 1월 1일과 설날에 두 번 하는 이유, 12월 내내 듣는 연말연시 단어(연말, 송년회, 떡국, 해돋이, 제야의 종)까지."
 category: learn
 level: beginner
 sticker: hanguk
 thumb: "새해 복 많이 받으세요"
 pubDate: 2026-12-03T01:00:00Z
-words: [saehae-bok, tteokguk, haedoji, yeonmal]
+updatedDate: 2026-12-09T13:30:00Z
+words: [saehae-bok, tteokguk, haedoji, yeonmal, songnyeonhoe]
 ---
 한국어는 "행복한 새해"가 아니라 <strong>"새해에 복을 많이 받으라"</strong>고 해요. 외국인 친구에게 설명하기 좋게 정리했어요. 🎍
 
@@ -15,7 +16,9 @@ words: [saehae-bok, tteokguk, haedoji, yeonmal]
 ## 단어별 뜻
 
 - **새해**: new year · **복**: luck, blessing · **많이**: a lot · **받으세요**: please receive
-- 발음은 *새해 봉마니 바드세요*처럼 이어져요.
+- 발음은 *새해 봉마니 바드세요*처럼 이어져요. '많이'의 ㅎ은 소리 나지 않는다는 것도 알려 주세요.
+
+왜 "행복"이 아니라 "복"일까요? 밥그릇, 수저, 베개, 설날 **복주머니**까지 福 자가 들어가는 한국 문화에서 '한 해 동안 복을 받으라'는 말이 가장 따뜻한 덕담이라고 설명해 주면 좋아요.
 
 ## 다른 새해 인사
 
@@ -28,12 +31,91 @@ words: [saehae-bok, tteokguk, haedoji, yeonmal]
 
 <figure class="photo"><img src="/photos/art-speech-bubbles.webp" alt="말풍선" loading="lazy" /><figcaption>말풍선. 일러스트: KChingu</figcaption></figure>
 
+## 대답하기
+
+- **네, 새해 복 많이 받으세요!** (그대로 돌려주기)
+- 친구에겐 **너도!**
+
+## 복사해서 보내는 새해 문자
+
+| 받는 사람 | 문구 |
+|---|---|
+| 친구 | **새해 복 많이 받아! 올해도 잘 부탁해 😊** |
+| 선생님·집주인 | **선생님, 새해 복 많이 받으세요. 늘 건강하세요!** |
+| 직장 | **지난해 감사했습니다. 새해 복 많이 받으십시오.** |
+| 친구 부모님 | **어머님, 아버님, 새해 복 많이 받으세요!** |
+| 아이돌 | **2027년에도 꽃길만 걸어요! 늘 응원할게요 💜** |
+
+👉 [한국어 팬레터 쓰는 법](/ko/posts/how-to-write-kpop-fan-letter-in-korean/)
+
+## 연말 인사
+
+| 언제 | 인사 |
+|---|---|
+| 12월 | **올 한 해 수고 많으셨습니다.** |
+| 12월 (친구) | **올해도 고생 많았어!** / **올해 정말 고마웠어** |
+| 12월 | **좋은 연말 보내세요** |
+| 1월 1일부터 | **새해 복 많이 받으세요!** |
+| 1월 1일부터 | **올해도 잘 부탁드립니다.** |
+| 덕담 | **좋은 일만 가득하길!** |
+
+## 12월 내내 듣는 연말연시 단어
+
+- **연말**: 12월 전체가 연말이에요. 불빛, TV 시상식, 그리고 모든 친구가 묻는 말 **"연말에 뭐 해?"** 👉 [연말 뜻](/ko/learn/yeonmal/)
+- **송년회**: 한 해를 "보내는" 모임. 한국인의 12월 달력은 거의 송년회 목록이라고 알려 주세요.
+- **떡국**: 새해 첫날 먹는 떡 국.
+- **해돋이**: 1월 1일 새해 첫 해를 보며 소원 빌기.
+
+| 한국어 | 영어로 |
+|---|---|
+| 크리스마스 이브 | Christmas Eve (date night) |
+| 제야의 종 | the midnight bell on New Year's Eve |
+| 카운트다운 | countdown |
+| 신정 / 설날(구정) | solar / Lunar New Year |
+| 새해 목표 | New Year's resolution |
+| 다이어리 | planner |
+| 연말정산 | year-end tax settlement |
+| 종무식 / 시무식 | last / first workday ceremony |
+| 시상식 | award show |
+| 해넘이 | last sunset of the year |
+
+12월 31일 자정에 보신각에서 **제야의 종**을 33번 치는 장면은 외국인 친구에게 꼭 보여 주고 싶은 한국의 새해 풍경이에요. 👉 [1월의 한국](/ko/posts/korea-in-january-guide/)
+
+유럽 친구들이 놀라는 사실: 한국 **크리스마스는 커플의 날**(밸런타인데이에 가까움)이고, 가족 명절은 설날이에요. 👉 [메리 크리스마스 한국어](/ko/posts/merry-christmas-in-korean/) · [유럽 vs 한국 크리스마스](/ko/posts/christmas-europe-vs-korea/)
+
 ## 언제 말할까?
 
-**두 번!** 양력 **1월 1일**과 음력 **설날**(2027년은 2월 초). 설날엔 세배하며 이 인사를 하고 세뱃돈을 받기도 해요. 더 보기: [설날 정리](/ko/posts/seollal-korean-lunar-new-year/).
+**두 번!** 양력 **1월 1일**과 음력 **설날**(2027년은 2월 7일). 설날엔 세배하며 이 인사를 하고 세뱃돈을 받기도 해요. 더 보기: [설날 정리](/ko/posts/seollal-korean-lunar-new-year/).
+
+2027년은 **양띠** 해라서 설날 무렵 연하장에 양 그림이 많이 보여요.
 
 새해 첫날엔 **떡국**을 먹고, **해돋이**를 보러 가기도 해요. [서울 새해맞이](/ko/posts/new-years-eve-in-seoul/) · [겨울 제주](/ko/posts/jeju-in-winter-guide/).
 
+## 해돋이 명소
+
+정동진(강릉), 호미곶(포항), 성산일출봉(제주)이 대표적이에요. 기차와 도로가 붐비니 미리 예약하고, 행사 시간은 꼭 확인하라고 알려 주세요.
+
+## 떡국과 나이
+
+예전엔 떡국을 먹으면 한 살 먹는다고 했죠. 2023년 6월부터 만 나이로 통일됐지만, "떡국 두 그릇 먹으면 두 살!" 농담은 여전해요. 👉 [한국 나이 이야기](/ko/posts/korean-age-explained/)
+
+## 연말 TV
+
+연말은 시상식 시즌! 가요대전, 연기대상이 자정까지 이어져요. 👉 [2026 연말 시상식](/ko/posts/kpop-year-end-award-shows-2026/) · [크리스마스 드라마 추천](/ko/posts/best-christmas-kdramas/)
+
+## 자주 묻는 질문
+
+**12월에 미리 말해도 되나요?** 네. 12월 중순부터, 특히 연내에 다시 못 볼 사람에게 많이 해요.
+
+**한국은 1월 1일에도 새해를 축하해요?** 네, 카운트다운과 제야의 종, 해돋이 여행이 있어요. 다만 가족이 모이는 큰 명절은 설날이에요.
+
+**송년회는 뭐예요?** 친구, 직장 동료와 한 해를 보내며 하는 모임이에요.
+
+**설날에도 똑같이 말하나요?** 네, 같은 인사예요. 세배할 때가 가장 중요한 순간이에요.
+
+**영어로 해피 뉴이어라고 해도 되나요?** 젊은 층 문자에서는 흔하지만, 외국인 친구가 '새해 복 많이 받으세요'라고 하면 한국 사람은 다 좋아해요.
+
 ## 함께 보기
 
-- [연말·새해 단어](/ko/posts/top5-korean-year-end-new-year/) · [메리 크리스마스 한국어](/ko/posts/merry-christmas-in-korean/)
+- [메리 크리스마스 한국어](/ko/posts/merry-christmas-in-korean/) · [서울 새해맞이](/ko/posts/new-years-eve-in-seoul/)
+- [설날 정리](/ko/posts/seollal-korean-lunar-new-year/) · [생일 축하 표현](/ko/posts/how-to-say-happy-birthday-in-korean/) · [떡국 뜻](/ko/learn/tteokguk/)

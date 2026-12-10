@@ -57,6 +57,6 @@ Konsep yang dreamy, lagu-lagu tentang proses tumbuh dewasa, dan lima member yang
 
 ## Kamu seorang MOA? Vote untuk mereka 🗳️
 
-Satu vote per grup per hari: [vote untuk TXT](/vote/#txt).
+👑 Siapa bias TOMORROW X TOGETHER kamu? Cari tahu di [bias world cup TOMORROW X TOGETHER](/kpop-bias-game/?g=txt): pilih 1 dari 2 sampai tersisa satu member.
 
 Baca juga: [Mengenal Stray Kids](/id/posts/who-are-stray-kids/) · [Mengenal ATEEZ](/id/posts/who-are-ateez/) · [Generasi K-pop dijelaskan](/id/posts/kpop-generations-explained/)

@@ -6,6 +6,7 @@ level: beginner
 sticker: hanguk
 thumb: "예뻐 · 귀여워 · 멋있다"
 pubDate: 2026-12-03T01:00:00Z
+updatedDate: 2026-12-09T13:30:00Z
 words: [jalsaenggyeotda, bijueol, aegyo, jjang]
 ---
 Los leerás en todas las secciones de comentarios de ídolos: **예뻐**, **귀여워**, **잘생겼다**, **멋있다**. Aquí te explico qué significa cada uno, cómo se dice y cómo evitar sonar grosero con una persona mayor. 💖
@@ -44,7 +45,51 @@ Con una persona mayor o un desconocido, añade **-요**: **예뻐요**, **멋있
 - **무대 찢었다** (*mu-dae jji-jeot-da*): "has destrozado el escenario", una gran actuación
 - **비주얼 센터** (*bijueol senteo*): el miembro que se coloca en el centro por su visual
 
+## Los 5 cumplidos coreanos más usados
+
+### 1. 예뻐요 (yeppeoyo): bonita/o, guapa
+Se usa para personas, ropa, lugares, para casi todo. **진짜 예뻐요!** = ¡Qué bonito de verdad! Si visitas un palacio con hanbok, lo oirás muchísimo.
+
+### 2. 잘생겼어요 (jalsaenggyeosseoyo): guapo
+Significa literalmente "bien formado". Es la palabra favorita de todo fan de K-dramas para el protagonista. Úsala para hombres; para mujeres usa 예뻐요.
+
+### 3. 멋있어요 (meosisseoyo): genial, con estilo, increíble
+Sirve para cualquiera: un outfit chulo, un gran baile, una decisión valiente, una vista preciosa. Es el cumplido multiusos más seguro.
+
+### 4. 귀여워요 (gwiyeowoyo): tierno, mono
+Para bebés, mascotas, idols o tu amigo haciendo aegyo 👉 [frases de aegyo](/es/posts/top5-korean-aegyo-phrases/)
+
+### 5. 최고예요 (choegoyeyo): eres el/la mejor
+O simplemente **최고!** con el pulgar arriba 👍. Perfecto para el dueño del restaurante que te puso banchan gratis.
+
+### Educado vs informal
+
+| Educado (desconocidos, mayores) | Informal (amigos) | Significado |
+|---|---|---|
+| 예뻐요 | 예쁘다! / 예뻐! | bonito/a |
+| 잘생겼어요 | 잘생겼다! | guapo |
+| 멋있어요 | 멋있다! | genial |
+| 귀여워요 | 귀엽다! / 귀여워! | tierno |
+| 최고예요 | 최고! | el/la mejor |
+
+¿No sabes cuál usar? La forma educada siempre es segura 👉 [Los honoríficos coreanos explicados](/es/posts/korean-honorifics-oppa-unnie-ssi/)
+
+### Cumplidos para la comida y los lugares
+- **맛있어요!** (*masisseoyo*) = ¡Está delicioso! Díselo al dueño y se pondrá radiante. 👉 [frases para el restaurante](/es/posts/top5-korean-restaurant-phrases/)
+- **분위기 좋아요** (*bunwigi joayo*) = Qué buen ambiente (cafés, bares).
+- **경치 좋다** (*gyeongchi jota*) = Qué vistas.
+- **한국어 잘하시네요!** = ¡Hablas muy bien coreano! Lo oirás después de decir una sola palabra. 😄
+
+### Cómo reaccionan los coreanos
+Los coreanos suelen responder **아니에요\~** (*anieyo*, "No, no\~"). Es modestia, no desacuerdo. Sonríe y vuelve a hacerle un cumplido.
+
+<div class="kcorner">
+
+**감사합니다!** (*gamsahamnida*) es una respuesta perfecta cuando alguien te hace un cumplido. O hazte el interesante: **알아요\~** (*arayo*, "Lo sé\~") 😎 solo con amigos.
+
+</div>
+
 ## Relacionado
 
-- [Los 5 mejores cumplidos en coreano](/es/posts/top5-korean-compliments/) · [Frases de aegyo en coreano](/es/posts/top5-korean-aegyo-phrases/)
+- [Frases de aegyo en coreano](/es/posts/top5-korean-aegyo-phrases/)
 - [Cómo decir te quiero en coreano](/es/posts/how-to-say-i-love-you-in-korean/)

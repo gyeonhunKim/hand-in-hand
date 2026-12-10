@@ -115,7 +115,7 @@ Durva szleng, barátok között rendben van, idősebbekkel vagy a munkahelyen ne
 ## Tanulj tovább
 
 - [Top 5 koreai szleng 2026-ban](/hu/posts/top5-korean-slang-2026/)
-- [Top 5 koreai randiszleng](/hu/posts/top5-korean-dating-slang/)
+- [Top 5 koreai randiszleng](/hu/posts/korean-dating-slang-2026/)
 - [Top 5 aegyo kifejezés](/hu/posts/top5-korean-aegyo-phrases/)
 - [Készíts saját hangul gyakorlólapot](/writing-practice/)
 

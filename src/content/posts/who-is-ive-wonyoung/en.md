@@ -1,11 +1,13 @@
 ---
 title: "Wonyoung (Jang Won-young, IVE): Profile, Age, Birthday & 2026 News"
 description: "Wonyoung (장원영) of IVE: age 22, birthday 31 August 2004, IZ*ONE to IVE, \"BANG BANG\" (Song of the Year 2026), AAA 2026 host, Dior and the best songs to start with."
+seoTitle: "Wonyoung (IVE): Age, Birthday & Profile 2026"
+seoDescription: "Jang Won-young (장원영) of IVE: born 31 Aug 2004, age 22. From IZ*ONE to IVE, 'BANG BANG' (Song of the Year 2026), AAA host and songs to start with."
 category: idols
 sticker: cat/party
 image: /photos/cc-star-jang-won-young.webp
 pubDate: 2026-12-05T10:40:00Z
-updatedDate: 2026-12-08T06:20:00Z
+updatedDate: 2026-12-09T11:00:00Z
 words: ["choeae", "saengil-cafe", "maknae"]
 sources:
   - { title: "Wikipedia: Jang Won-young", url: "https://en.wikipedia.org/wiki/Jang_Won-young" }
@@ -16,7 +18,7 @@ sources:
   - { title: "Sports Kyunghyang: IVE 2027 season's greetings", url: "https://sports.khan.co.kr/en/article/202611241135007" }
 ---
 
-**Jang Won-young** (장원영), often written **Wonyoung**, has been a star since she was 14. She's IVE's centre, a fashion favourite and one of the most influential young women in Korean pop culture. Here's the profile, from a Korean.
+**Jang Won-young** (장원영), often written **Wonyoung**, is a member of the girl group **IVE**, born on **31 August 2004** (age 22). She has been a star since she was 14: first in IZ*ONE, now as IVE's centre, a fashion favourite and one of the most influential young women in Korean pop culture. Here's the profile, from a Korean.
 
 <figure class="photo"><img src="/photos/cc-star-jang-won-young.webp" alt="Jang Won-young" loading="eager" /><figcaption>Jang Won-young, 2025. Photo: K-POPIT 케이팝잇 / <a href="https://commons.wikimedia.org/wiki/File:Jang_Won-young_of_Ive,_October_15,_2025.png" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0/" rel="nofollow">CC BY 4.0</a></figcaption></figure>
 
@@ -45,6 +47,8 @@ She placed **1st** on *Produce 48* (2018) at 14 and became IZ*ONE's centre. Afte
 | 2023 | I AM, Kitsch |
 | 2026 | **BANG BANG** |
 
+<div class="poll" data-q="Your favourite IVE song?" data-a="LOVE DIVE" data-b="After LIKE" data-c="I AM" data-d="BANG BANG"></div>
+
 ## Wonyoung in 2026
 
 - **"BANG BANG":** Wonyoung co-wrote lyrics for IVE's pre-release track ahead of their February comeback. The song won **Song of the Year** at the 2026 Melon Music Awards: [2026 award winners](/posts/kpop-year-end-award-shows-2026/).
@@ -66,6 +70,10 @@ She placed **1st** on *Produce 48* (2018) at 14 and became IZ*ONE's centre. Afte
 | Dec 2026 | IVE's 5th anniversary; hosts AAA 2026 for the sixth year |
 
 ## FAQ
+
+**What is Wonyoung's full name?** Jang Won-young (장원영). Wonyoung is her given name; Jang is her family name.
+
+**When is Wonyoung's birthday?** 31 August (born 2004).
 
 **How old is Wonyoung?** She was born on 31 August 2004, so she is **22** (as of December 2026).
 

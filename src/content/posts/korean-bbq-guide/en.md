@@ -57,6 +57,8 @@ First time? Order **삼겹살 2인분** (pork belly for two) and **목살 1인�
 - No tipping. Pay at the counter on the way out.
 - Who pays? It's complicated, and very Korean 👉 [who pays in Korea](/posts/culture-clash-who-pays/)
 
+<figure class="photo"><img src="/photos/art-ai-kbbq-scissors-4x5.webp" alt="Tongs and scissors: in Korean BBQ the meat is cut right at the table." loading="lazy" width="864" height="1080" /><figcaption>Tongs and scissors: in Korean BBQ the meat is cut right at the table. Illustration: KChingu</figcaption></figure>
+
 ## Phrases you need
 
 | Korean | Meaning |

@@ -1,6 +1,8 @@
 ---
 title: "Itaewon Class Filming Locations: 5 Spots (DanBam, the Bridge, Haebangchon) + Walking Route"
 description: "A Korean's guide to the Itaewon Class filming locations in Seoul: the Noksapyeong bridge with the Namsan view, the first and second DanBam, Haebangchon's Sinheung Market and the guesthouse, with addresses, scenes, a sunset walking route, food nearby and FAQ."
+seoTitle: "Itaewon Class Filming Locations: 5 Spots + Walk"
+seoDescription: "Itaewon Class filming spots in Seoul: the Noksapyeong bridge, both DanBam bars, Haebangchon's Sinheung Market, with addresses and a sunset walk."
 category: travel
 sticker: tower
 image: /covers/title-itaewon-class.jpg

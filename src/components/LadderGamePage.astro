@@ -1,0 +1,354 @@
+---
+// /ladder-game/: 사다리타기 (Ghost Leg / Amidakuji) to pick who pays: 2–8 players, runs in the browser only.
+// Fairness: the results under the ladder are shuffled with crypto.getRandomValues for every new ladder,
+// so each player has the same chance whatever the rungs look like. Setup can be shared by URL (?p=names&l=label&k=losers).
+import { mk } from '../i18n/tr';
+import Base from '../layouts/Base.astro';
+import LuckGames from './LuckGames.astro';
+import { href, type Lang } from '../i18n/ui';
+interface Props { lang: Lang }
+const { lang } = Astro.props; const tx = mk(lang);
+const title = tx('Ladder Game Online: Pick Who Pays (Korean Sadari-tagi)', '사다리타기 온라인: 커피 내기·점심 내기 당첨자 뽑기');
+const desc = tx('Free online ladder game (Ghost Leg / Korean 사다리타기) for 2 to 8 people. Type names, tap start and see who pays for coffee or lunch. No sign-up, works on your phone, nothing is sent anywhere.',
+  '2명부터 8명까지 바로 하는 무료 사다리타기. 이름 넣고 시작하면 커피 내기, 점심 내기 당첨자가 나와요. 가입 없이 휴대폰에서 바로, 입력한 이름은 어디에도 전송되지 않아요.');
+const T = {
+  player: tx('Player', '참가자'),
+  num: tx('#{n}', '{n}번'),
+  safe: tx('Safe 👍', '통과 👍'),
+  pays: tx('pays', '당첨'),
+  and: tx(' and ', ', '),
+  shareText: tx('Ladder game result', '사다리타기 결과'),
+  copied: tx('Copied!', '복사했어요!'),
+  tapHint: tx('Tap a name to climb down, or show everything at once.', '이름을 누르면 사다리를 타고 내려가요. 한 번에 보려면 "전체 결과"를 누르세요.'),
+};
+const faq = [
+  [tx('What is the ladder game (사다리타기)?', '사다리타기는 어떤 게임인가요?'),
+   tx('It is a lottery drawn as a ladder: each player starts at the top of a vertical line and moves down, crossing over every horizontal rung they meet. Every line ends at a different result, so exactly one player lands on each prize (or penalty). In Korea it is called sadari-tagi (사다리타기, "riding the ladder") and is used to pick who pays, who cleans or who goes first; in Japan it is Amidakuji, in English it is often called Ghost Leg.',
+      '세로줄 위에서 출발해 가로줄을 만날 때마다 옆으로 건너가며 내려가는 제비뽑기예요. 줄마다 끝나는 칸이 다르기 때문에 결과 하나에 꼭 한 사람만 도착해요. 커피 내기, 청소 당번, 순서 정하기에 많이 써요. 일본에서는 아미다쿠지, 영어로는 Ghost Leg라고도 불러요.')],
+  [tx('Is it fair?', '공정한가요?'),
+   tx('Yes. For every new ladder the results at the bottom are shuffled with your browser’s cryptographic random generator, so every player has the same chance of landing on “pays”, whatever the rungs look like.',
+      '네. 새 사다리를 만들 때마다 아래 결과 칸을 브라우저의 암호학적 난수로 섞어서, 가로줄 모양과 상관없이 모든 참가자의 당첨 확률이 같아요.')],
+  [tx('Can more than one person lose?', '당첨자를 여러 명 뽑을 수 있나요?'),
+   tx('Yes. Set how many people pay (or win) and what the result is called, for example “Buys coffee ☕” or “Free lunch 🍜”.',
+      '네. 당첨 인원과 당첨 칸 이름(예: “커피 쏘기 ☕”, “점심 공짜 🍜”)을 바꿀 수 있어요.')],
+  [tx('How do I play with friends on their phones?', '친구들 휴대폰에서도 같이 볼 수 있나요?'),
+   tx('Press “Share game”: the link carries the names and the prize, so everyone opens the same setup. Each phone draws its own ladder, so pick one phone to play on and show the screen, or share the result text.',
+      '“게임 공유”를 누르면 이름과 당첨 내용이 담긴 링크가 만들어져요. 다만 사다리는 휴대폰마다 새로 그려지니, 한 휴대폰으로 같이 보거나 결과 문구를 공유하세요.')],
+  [tx('Are the names sent anywhere?', '입력한 이름이 어딘가로 전송되나요?'),
+   tx('No. The game runs in your browser. The last names you used are kept only on this device so you can play again quickly.',
+      '아니요. 게임은 브라우저 안에서만 돌아가요. 다음에 바로 하도록 마지막 이름만 이 기기에 저장돼요.')],
+];
+const jsonLd = { '@context': 'https://schema.org', '@graph': [
+  { '@type': 'WebApplication', name: title, url: `https://kchingu.net${href(lang, 'ladder-game/')}`, applicationCategory: 'GameApplication', operatingSystem: 'Any', offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' }, inLanguage: lang },
+  { '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
+] };
+const counts = [2, 3, 4, 5, 6, 7, 8];
+---
+<Base lang={lang} title={title} description={desc} altPath="ladder-game/" jsonLd={jsonLd} image="/og/ladder-game.jpg">
+  <div class="lg">
+    <div class="game-head">
+      <div>
+      <h1>{tx('🪜 Ladder game: who pays?', '🪜 사다리타기: 오늘은 누가 쏠까?')}</h1>
+      <p class="lead">{tx('The Korean way to settle “who buys coffee”: type names, start, and let the ladder decide.', '커피 내기, 점심 내기는 사다리로. 이름 넣고 시작하면 사다리가 정해 줘요.')}</p>
+      </div>
+      <img class="game-art" src="/photos/art-game-ladder.webp" alt={tx('Four cute animals at the top of a ladder game sheet', '사다리타기 종이 위의 귀여운 동물 넷')} width="320" height="320" loading="eager" decoding="async" />
+    </div>
+
+    <section class="lg-setup" data-setup>
+      <p class="lg-label">{tx('How many people?', '몇 명이에요?')}</p>
+      <div class="lg-count" role="group" aria-label={tx('Number of players', '참가 인원')}>
+        {counts.map((c) => <button type="button" data-n={c} aria-pressed={c === 3 ? 'true' : 'false'}>{c}</button>)}
+      </div>
+      <p class="lg-label">{tx('Names', '이름')}</p>
+      <div class="lg-names" data-names></div>
+      <div class="lg-prize">
+        <label>{tx('What does the loser do?', '당첨되면?')}
+          <input type="text" data-label maxlength="30" value={tx('Pays for coffee ☕', '커피 쏘기 ☕')} />
+        </label>
+        <label class="lg-k">{tx('How many?', '몇 명?')}
+          <select data-k><option value="1">1</option></select>
+        </label>
+      </div>
+      <p class="lg-presets">
+        {[tx('Pays for coffee ☕', '커피 쏘기 ☕'), tx('Pays for lunch 🍜', '점심 쏘기 🍜'), tx('Buys the chicken 🍗', '치킨 쏘기 🍗'), tx('Does the dishes 🧽', '설거지 🧽')].map((p) => <button type="button" data-preset={p}>{p}</button>)}
+      </p>
+      <button type="button" class="lg-go" data-start>{tx('Start the ladder', '사다리 시작')}</button>
+    </section>
+
+    <section class="lg-play" data-play hidden>
+      <p class="lg-hint">{T.tapHint}</p>
+      <div class="lg-board" data-board>
+        <div class="lg-top" data-top></div>
+        <svg class="lg-svg" data-svg preserveAspectRatio="none" aria-hidden="true"></svg>
+        <div class="lg-bottom" data-bottom></div>
+      </div>
+      <div class="lg-result" data-result hidden aria-live="polite">
+        <p class="lg-big" data-big></p>
+        <p class="lg-acts">
+          <button type="button" data-share-result>📤 {tx('Share result', '결과 공유')}</button>
+          <button type="button" data-again>🔁 {tx('Play again', '다시 하기')}</button>
+        </p>
+      </div>
+      <p class="lg-acts">
+        <button type="button" class="lg-go" data-all>{tx('Show all results', '전체 결과')}</button>
+      </p>
+      <p class="lg-acts">
+        <button type="button" data-new>🎲 {tx('New ladder', '새 사다리')}</button>
+        <button type="button" data-edit>✏️ {tx('Change names', '이름 바꾸기')}</button>
+        <button type="button" data-share-game>🔗 {tx('Share game', '게임 공유')}</button>
+      </p>
+    </section>
+
+    <LuckGames lang={lang} current="ladder-game" />
+
+    <section class="lg-info">
+      <h2>{tx('How to play', '하는 법')}</h2>
+      <ol>
+        <li>{tx('Choose how many people play (2 to 8) and type their names.', '인원(2–8명)을 고르고 이름을 넣어요.')}</li>
+        <li>{tx('Write what the loser does, for example “Pays for coffee”, and how many people it hits.', '당첨 내용(예: 커피 쏘기)과 당첨 인원을 정해요.')}</li>
+        <li>{tx('Press start. Tap a name to follow its line down: every time the line meets a rung, it crosses to the next line.', '시작을 누르고 이름을 탭하면 줄을 따라 내려가요. 가로줄을 만나면 옆 줄로 건너가요.')}</li>
+        <li>{tx('Whoever lands on the prize pays. No arguing: the ladder has spoken.', '당첨 칸에 도착한 사람이 쏘기. 사다리 결과엔 이의 없기!')}</li>
+      </ol>
+      <p>{tx('Visiting Korea with friends? Settle the bill the Korean way, then plan the trip: ', '친구들과 한국 여행 간다면: ')}<a href={href(lang, 'trip-planner/')}>{tx('Trip planner', '여행 플래너')}</a> · <a href={href(lang, 'korea-trip-cost-calculator/')}>{tx('Trip cost calculator', '여행 경비 계산기')}</a> · <a href={href(lang, 'korean-name/')}>{tx('Your name in Korean', '이름 한글 변환')}</a></p>
+    </section>
+
+    <section class="lg-faq">
+      <h2>FAQ</h2>
+      {faq.map(([q, a]) => <details><summary>{q}</summary><p>{a}</p></details>)}
+    </section>
+  </div>
+  <script type="application/json" data-lg-t set:html={JSON.stringify(T)} />
+</Base>
+
+<script>
+  const T = JSON.parse(document.querySelector('[data-lg-t]')!.textContent || '{}');
+  const $ = <E extends Element = HTMLElement>(s: string) => document.querySelector<E>(s)!;
+  const setup = $('[data-setup]'), play = $('[data-play]');
+  const namesBox = $('[data-names]'), labelIn = $<HTMLInputElement>('[data-label]'), kSel = $<HTMLSelectElement>('[data-k]');
+  const svg = $<SVGSVGElement>('[data-svg]'), topRow = $('[data-top]'), bottomRow = $('[data-bottom]');
+  const resultBox = $('[data-result]'), big = $('[data-big]');
+  const COLORS = ['#c8243f', '#4f55c9', '#1f9e80', '#e8a316', '#d0479b', '#2a8fd6', '#7a4fc9', '#e0662a'];
+  const ROWS = 11, W = 100, H = 100; // svg user units: each column is W wide, each row H tall
+  const KEY = 'kc-ladder';
+  const SVGNS = 'http://www.w3.org/2000/svg';
+
+  let n = 3;
+  let names: string[] = [];
+  // rungs[r][c] = true: a rung between line c and c+1 at row r
+  let rungs: boolean[][] = [];
+  let results: boolean[] = []; // results[col] = true if that bottom slot is a "pays" slot
+  let ends: number[] = []; // ends[player] = bottom column
+  let done: boolean[] = [];
+  let busy = false;
+
+  function rand(max: number) { // unbiased integer in [0, max)
+    const buf = new Uint32Array(1), lim = Math.floor(0x100000000 / max) * max;
+    do crypto.getRandomValues(buf); while (buf[0] >= lim);
+    return buf[0] % max;
+  }
+  const clean = (s: string) => s.replace(/[,\u0000-\u001f]/g, '').trim().slice(0, 16);
+  const defName = (i: number) => T.num.replace('{n}', String(i + 1)); // short, fits 8 columns
+  const phName = (i: number) => `${T.player} ${i + 1}`;
+
+  // --- setup ---
+  function renderNames(keep: string[]) {
+    namesBox.replaceChildren(...Array.from({ length: n }, (_, i) => {
+      const inp = document.createElement('input');
+      inp.type = 'text'; inp.maxLength = 16; inp.placeholder = phName(i); inp.value = keep[i] || '';
+      inp.setAttribute('aria-label', phName(i)); inp.style.borderColor = COLORS[i];
+      inp.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); const nx = inp.nextElementSibling as HTMLInputElement | null; nx ? nx.focus() : start(); } });
+      return inp;
+    }));
+    const cur = Math.min(+kSel.value || 1, n - 1);
+    kSel.replaceChildren(...Array.from({ length: n - 1 }, (_, i) => new Option(String(i + 1), String(i + 1), false, i + 1 === cur)));
+  }
+  const readNames = () => [...namesBox.querySelectorAll('input')].map((i, idx) => clean(i.value) || defName(idx));
+  function setCount(c: number) {
+    const keep = [...namesBox.querySelectorAll('input')].map((i) => i.value);
+    n = Math.max(2, Math.min(8, c));
+    document.querySelectorAll<HTMLButtonElement>('[data-n]').forEach((b) => b.setAttribute('aria-pressed', String(+b.dataset.n! === n)));
+    renderNames(keep);
+  }
+  document.querySelectorAll<HTMLButtonElement>('[data-n]').forEach((b) => b.addEventListener('click', () => setCount(+b.dataset.n!)));
+  document.querySelectorAll<HTMLButtonElement>('[data-preset]').forEach((b) => b.addEventListener('click', () => { labelIn.value = b.dataset.preset!; }));
+
+  // --- ladder ---
+  function build() {
+    const k = Math.min(+kSel.value || 1, n - 1);
+    // Fisher–Yates shuffle of k "pays" slots among n bottom columns
+    results = Array.from({ length: n }, (_, i) => i < k);
+    for (let i = n - 1; i > 0; i--) { const j = rand(i + 1); [results[i], results[j]] = [results[j], results[i]]; }
+    rungs = Array.from({ length: ROWS }, () => Array(n - 1).fill(false));
+    for (let r = 1; r < ROWS - 1; r++) for (let c = 0; c < n - 1; c++) {
+      if (c > 0 && rungs[r][c - 1]) continue; // no two rungs touching on the same row
+      rungs[r][c] = rand(100) < 45;
+    }
+    for (let c = 0; c < n - 1; c++) { // every gap gets at least two rungs, so the ladder looks like one
+      let have = rungs.filter((row) => row[c]).length;
+      for (let tries = 0; have < 2 && tries < 50; tries++) {
+        const r = 1 + rand(ROWS - 2);
+        if (!rungs[r][c] && !rungs[r][c - 1] && !rungs[r][c + 1]) { rungs[r][c] = true; have++; }
+      }
+    }
+    ends = names.map((_, i) => trace(i).at(-1)![0]);
+    done = names.map(() => false);
+  }
+  // path as [col, row] points from the top of line `start` to the bottom
+  function trace(start: number): [number, number][] {
+    let c = start; const pts: [number, number][] = [[c, 0]];
+    for (let r = 0; r < ROWS; r++) {
+      if (rungs[r][c]) { pts.push([c, r + 0.5], [c + 1, r + 0.5]); c++; }
+      else if (c > 0 && rungs[r][c - 1]) { pts.push([c, r + 0.5], [c - 1, r + 0.5]); c--; }
+    }
+    pts.push([c, ROWS]);
+    return pts;
+  }
+  const X = (c: number) => c * W + W / 2, Y = (r: number) => r * H;
+  function el<K extends keyof SVGElementTagNameMap>(tag: K, attrs: Record<string, string | number>) {
+    const e = document.createElementNS(SVGNS, tag);
+    for (const [a, v] of Object.entries(attrs)) e.setAttribute(a, String(v));
+    return e;
+  }
+  function draw() {
+    svg.setAttribute('viewBox', `0 0 ${n * W} ${ROWS * H}`);
+    const kids: SVGElement[] = [];
+    for (let c = 0; c < n; c++) kids.push(el('line', { x1: X(c), y1: 0, x2: X(c), y2: ROWS * H, class: 'rail' }));
+    rungs.forEach((row, r) => row.forEach((on, c) => { if (on) kids.push(el('line', { x1: X(c), y1: Y(r + 0.5), x2: X(c + 1), y2: Y(r + 0.5), class: 'rung' })); }));
+    svg.replaceChildren(...kids);
+    topRow.style.gridTemplateColumns = bottomRow.style.gridTemplateColumns = `repeat(${n}, 1fr)`;
+    topRow.replaceChildren(...names.map((nm, i) => {
+      const b = document.createElement('button'); b.type = 'button'; b.textContent = nm; b.style.setProperty('--c', COLORS[i]);
+      b.addEventListener('click', () => run([i])); return b;
+    }));
+    bottomRow.replaceChildren(...results.map(() => { const d = document.createElement('div'); d.className = 'slot'; d.textContent = '?'; return d; }));
+    resultBox.hidden = true;
+  }
+  function animate(i: number, ms: number) {
+    const pts = trace(i).map(([c, r]) => [X(c), Y(r)]);
+    const lens = pts.slice(1).map((p, j) => Math.abs(p[0] - pts[j][0]) + Math.abs(p[1] - pts[j][1]));
+    const total = lens.reduce((a, b) => a + b, 0);
+    const line = el('polyline', { class: 'trail', stroke: COLORS[i], points: `${pts[0]}` });
+    svg.append(line);
+    const t0 = performance.now();
+    return new Promise<void>((res) => {
+      const step = (now: number) => {
+        let d = Math.min(1, (now - t0) / ms) * total; const out = [pts[0]];
+        for (let j = 0; j < lens.length; j++) {
+          if (d >= lens[j]) { out.push(pts[j + 1]); d -= lens[j]; continue; }
+          const f = d / lens[j]; out.push([pts[j][0] + (pts[j + 1][0] - pts[j][0]) * f, pts[j][1] + (pts[j + 1][1] - pts[j][1]) * f]); break;
+        }
+        line.setAttribute('points', out.map((p) => p.join(',')).join(' '));
+        if (now - t0 < ms) requestAnimationFrame(step); else res();
+      };
+      requestAnimationFrame(step);
+    });
+  }
+  function reveal(i: number) {
+    done[i] = true;
+    const col = ends[i], slot = bottomRow.children[col] as HTMLElement;
+    slot.textContent = results[col] ? labelIn.value.trim() || '☕' : T.safe;
+    slot.classList.toggle('hit', results[col]); slot.classList.add('open');
+    slot.style.setProperty('--c', COLORS[i]); slot.title = names[i];
+    (topRow.children[i] as HTMLElement).classList.add('done');
+    if (done.every(Boolean)) showResult();
+  }
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  async function run(list: number[]) {
+    if (busy) return; busy = true;
+    for (const i of list) {
+      if (done[i]) continue;
+      await animate(i, reduced ? 1 : list.length > 1 ? 900 : 1600);
+      reveal(i);
+    }
+    busy = false;
+  }
+  function losers() { return names.filter((_, i) => results[ends[i]]); }
+  function showResult() {
+    const label = labelIn.value.trim() || '☕';
+    big.textContent = `🎉 ${losers().join(T.and)}: ${label}`;
+    resultBox.hidden = false;
+    resultBox.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'nearest' });
+  }
+
+  function gameUrl() {
+    const u = new URL(location.href.split('?')[0]);
+    u.searchParams.set('p', names.join(','));
+    u.searchParams.set('l', labelIn.value.trim());
+    u.searchParams.set('k', kSel.value);
+    return u.toString();
+  }
+  async function share(text: string, url: string, btn: HTMLButtonElement) {
+    try { if (navigator.share) { await navigator.share({ text, url }); return; } } catch { return; }
+    try { await navigator.clipboard.writeText(`${text}\n${url}`); const t = btn.textContent; btn.textContent = '✅ ' + T.copied; setTimeout(() => (btn.textContent = t), 1500); } catch {}
+  }
+
+  function start() {
+    names = readNames();
+    try { localStorage.setItem(KEY, JSON.stringify({ names, label: labelIn.value, k: kSel.value })); } catch {}
+    build(); draw();
+    setup.hidden = true; play.hidden = false;
+    play.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'center' });
+  }
+  $('[data-start]').addEventListener('click', start);
+  $('[data-all]').addEventListener('click', () => run(names.map((_, i) => i)));
+  $('[data-new]').addEventListener('click', () => { if (!busy) { build(); draw(); } });
+  $('[data-again]').addEventListener('click', () => { if (!busy) { build(); draw(); } });
+  $('[data-edit]').addEventListener('click', () => { if (busy) return; play.hidden = true; setup.hidden = false; });
+  const sg = $<HTMLButtonElement>('[data-share-game]'); sg.addEventListener('click', () => share(document.title, gameUrl(), sg));
+  const sr = $<HTMLButtonElement>('[data-share-result]'); sr.addEventListener('click', () => share(`🪜 ${T.shareText}: ${big.textContent}`, gameUrl(), sr));
+
+  // --- initial state: URL (?p=a,b,c&l=label&k=1) wins over the last game on this device ---
+  (() => {
+    const q = new URLSearchParams(location.search);
+    let saved: { names?: string[]; label?: string; k?: string } = {};
+    try { saved = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch {}
+    const fromUrl = q.get('p')?.split(',').map(clean).filter(Boolean);
+    const init = (fromUrl && fromUrl.length >= 2 ? fromUrl : saved.names || []).slice(0, 8);
+    const label = q.get('l') ?? saved.label;
+    if (label) labelIn.value = label.slice(0, 30);
+    n = init.length >= 2 ? init.length : 3;
+    kSel.value = '1';
+    setCount(n);
+    namesBox.querySelectorAll('input').forEach((inp, i) => { if (init[i] && init[i] !== defName(i)) inp.value = init[i]; });
+    const k = q.get('k') ?? saved.k;
+    if (k && +k >= 1 && +k < n) kSel.value = k;
+  })();
+</script>
+
+<style>
+  .lg { max-width: 640px; margin: 0 auto; }
+  .lead { color: var(--muted); margin-top: -4px; }
+  .lg-setup, .lg-play { border: 1px solid var(--line); border-radius: 18px; padding: 16px; background: var(--panel); box-shadow: var(--shadow); }
+  .lg-label { font-weight: 800; margin: 4px 0 8px; }
+  .lg-count { display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; margin-bottom: 14px; }
+  .lg-count button { font: inherit; font-weight: 800; height: 44px; padding: 0; border: 2px solid var(--line); border-radius: 12px; background: var(--bg); color: var(--text); cursor: pointer; }
+  .lg-count button[aria-pressed='true'] { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .lg-names { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin-bottom: 14px; }
+  .lg-names :global(input), .lg-prize input, .lg-prize select { font: inherit; font-size: 1rem; width: 100%; min-width: 0; box-sizing: border-box; padding: 10px 12px; border: 2px solid var(--line); border-radius: 12px; background: var(--panel); color: var(--text); }
+  .lg-names :global(input:focus), .lg-prize input:focus { outline: none; box-shadow: 0 0 0 3px var(--accent-soft); }
+  .lg-prize { display: grid; grid-template-columns: 1fr 90px; gap: 8px; }
+  .lg-prize label { font-weight: 800; font-size: .9rem; display: grid; gap: 6px; }
+  .lg-presets { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 16px; }
+  .lg-presets button, .lg-acts button { font: inherit; font-size: .85rem; font-weight: 700; padding: 7px 12px; border: 1px solid var(--line); border-radius: 999px; background: var(--panel); color: var(--text); cursor: pointer; }
+  .lg-go { display: block; width: 100%; font: inherit; font-size: 1.1rem !important; font-weight: 900 !important; padding: 14px !important; border: 0 !important; border-radius: 14px !important; background: var(--accent) !important; color: #fff !important; cursor: pointer; }
+  .lg-hint { color: var(--muted); font-size: .9rem; margin: 0 0 10px; }
+  .lg-board { user-select: none; }
+  .lg-top, .lg-bottom { display: grid; gap: 4px; }
+  .lg-top :global(button) { font: inherit; font-size: .85rem; font-weight: 800; padding: 8px 2px; min-height: 44px; border: 2px solid var(--c); border-radius: 12px; background: var(--panel); color: var(--c); cursor: pointer; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .lg-top :global(button.done) { background: var(--c); color: #fff; }
+  .lg-svg { display: block; width: 100%; height: clamp(260px, 52vh, 420px); margin: 4px 0; }
+  .lg-svg :global(.rail), .lg-svg :global(.rung) { stroke: #b9b2ad; stroke-width: 4; vector-effect: non-scaling-stroke; stroke-linecap: round; }
+  .lg-svg :global(.trail) { fill: none; stroke-width: 6; vector-effect: non-scaling-stroke; stroke-linecap: round; stroke-linejoin: round; }
+  .lg-bottom :global(.slot) { display: flex; align-items: center; justify-content: center; text-align: center; min-height: 48px; padding: 4px 2px; font-size: .78rem; font-weight: 800; line-height: 1.2; border-radius: 12px; background: var(--bg2); color: var(--muted); word-break: keep-all; overflow-wrap: anywhere; }
+  .lg-bottom :global(.slot.open) { background: var(--panel); border: 2px solid var(--c); color: var(--text); }
+  .lg-bottom :global(.slot.hit) { background: var(--c); color: #fff; animation: pop .4s ease-out; }
+  @keyframes pop { 0% { transform: scale(.8); } 60% { transform: scale(1.12); } 100% { transform: scale(1); } }
+  .lg-result { text-align: center; margin: 14px 0 4px; padding: 16px; border-radius: 16px; background: linear-gradient(135deg, #fff5f7, #f3f0ff); }
+  .lg-big { font-size: clamp(1.3rem, 6vw, 1.8rem); font-weight: 900; margin: 0 0 10px; word-break: keep-all; }
+  .lg-acts { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 12px 0 0; }
+  .lg-info, .lg-faq { margin-top: 28px; }
+  .lg-info li { margin-bottom: 6px; }
+  .lg-faq details { border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px; margin-bottom: 8px; background: var(--panel); }
+  .lg-faq summary { font-weight: 700; cursor: pointer; }
+  @media (prefers-reduced-motion: reduce) { .lg-bottom :global(.slot.hit) { animation: none; } }
+</style>

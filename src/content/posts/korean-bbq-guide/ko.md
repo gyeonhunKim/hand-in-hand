@@ -56,6 +56,8 @@ K-드라마를 보면 꼭 가고 싶어지는 곳, **고깃집**. 🥩 외국인
 - <strong>저기요!</strong>나 호출벨.
 - 팁 없음, 나갈 때 카운터 계산. 누가 내냐면… 👉 [누가 계산할까](/ko/posts/culture-clash-who-pays/)
 
+<figure class="photo"><img src="/photos/art-ai-kbbq-scissors-4x5.webp" alt="고기는 집게와 가위로 테이블에서 바로 잘라 먹어요." loading="lazy" width="864" height="1080" /><figcaption>고기는 집게와 가위로 테이블에서 바로 잘라 먹어요. 일러스트: KChingu</figcaption></figure>
+
 ## 필요한 표현
 
 | 한국어 | 뜻 |

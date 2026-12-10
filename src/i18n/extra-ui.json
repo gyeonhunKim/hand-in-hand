@@ -13,7 +13,9 @@
       "quiz": "Quiz",
       "learn": "Aprender coreano",
       "travel": "Viajar a Corea",
-      "events": "K-Eventos"
+      "events": "K-Eventos",
+      "idols": "Idols",
+      "music": "Música"
     },
     "latest": "Lo último",
     "readMore": "Leer →",
@@ -25,7 +27,11 @@
     "popular": "Lo más querido",
     "footer": "Nunca alojamos ni enlazamos streams no oficiales. Mira en servicios oficiales y apoya a los creadores.",
     "topicLeads": {
-      "travel": "¿Planeas un viaje a Corea? Itinerarios, presupuesto, transporte, apps y el coreano que necesitas, de un coreano que sabe lo que confunde a los turistas."
+      "travel": "¿Planeas un viaje a Corea? Itinerarios, presupuesto, transporte, apps y el coreano que necesitas, de un coreano que sabe lo que confunde a los turistas.",
+      "beauty": "Maquillaje y skincare coreano como lo hacen los coreanos de verdad, con las palabras coreanas que verás en los envases.",
+      "idols": "Noticias de K-pop, comebacks y premios, resumidos por un coreano, con las palabras de fan que necesitas saber.",
+      "music": "Canciones recomendadas y lo que de verdad significan sus letras y títulos. Aprende una palabra coreana con cada canción.",
+      "kpop": "Idols, comebacks, programas musicales, conciertos y cultura fan, explicados por un coreano. Y las palabras coreanas que todo fan del K-pop debería saber."
     },
     "quiz": {
       "title": "Quiz diario de coreano",
@@ -140,7 +146,9 @@
       "quiz": "Kuis",
       "learn": "Belajar bahasa Korea",
       "travel": "Wisata Korea",
-      "events": "K-Event"
+      "events": "K-Event",
+      "idols": "Idol",
+      "music": "Musik"
     },
     "latest": "Terbaru",
     "readMore": "Baca →",
@@ -152,7 +160,11 @@
     "popular": "Paling disukai",
     "footer": "Kami tidak pernah menyediakan atau menautkan streaming ilegal. Tonton di layanan resmi dan dukung para kreator.",
     "topicLeads": {
-      "travel": "Mau liburan ke Korea? Itinerary, biaya, transportasi, aplikasi, dan bahasa Korea yang kamu butuhkan, dari orang Korea yang tahu apa yang bikin turis bingung."
+      "travel": "Mau liburan ke Korea? Itinerary, biaya, transportasi, aplikasi, dan bahasa Korea yang kamu butuhkan, dari orang Korea yang tahu apa yang bikin turis bingung.",
+      "beauty": "Makeup dan skincare Korea seperti yang benar-benar dilakukan orang Korea, lengkap dengan kata Korea yang akan kamu lihat di kemasannya.",
+      "idols": "Berita K-pop, comeback, dan penghargaan, dirangkum oleh orang Korea, dengan kata-kata fan yang perlu kamu tahu.",
+      "music": "Rekomendasi lagu dan arti sebenarnya dari lirik dan judulnya. Belajar satu kata Korea dari setiap lagu.",
+      "kpop": "Idol, comeback, acara musik, konser, dan budaya fandom, dijelaskan oleh orang Korea. Plus kata-kata Korea yang wajib diketahui setiap fan K-pop."
     },
     "quiz": {
       "title": "Kuis bahasa Korea harian",
@@ -296,7 +308,9 @@
       "quiz": "Kvíz",
       "learn": "Koreai nyelv",
       "travel": "Utazás Koreába",
-      "events": "K-események"
+      "events": "K-események",
+      "idols": "Idolok",
+      "music": "Zene"
     },
     "latest": "Legújabb",
     "readMore": "Tovább →",
@@ -308,7 +322,11 @@
     "popular": "A legnépszerűbbek",
     "footer": "Soha nem tárolunk és nem linkelünk illegális streameket. Nézd hivatalos szolgáltatóknál, és támogasd az alkotókat.",
     "topicLeads": {
-      "travel": "Koreába utazol? Útvonalak, költségek, közlekedés, appok és a szükséges koreai, egy koreaitól, aki tudja, mi zavarja össze a turistákat."
+      "travel": "Koreába utazol? Útvonalak, költségek, közlekedés, appok és a szükséges koreai, egy koreaitól, aki tudja, mi zavarja össze a turistákat.",
+      "beauty": "Koreai smink és bőrápolás úgy, ahogy a koreaiak tényleg csinálják, a csomagoláson látható koreai szavakkal.",
+      "idols": "K-pop hírek, comebackek és díjak egy koreai összefoglalásában, a rajongói szavakkal, amiket érdemes tudni.",
+      "music": "Dalajánlók, és hogy mit jelentenek valójában a szövegek és a címek. Minden dallal egy új koreai szó.",
+      "kpop": "Idolok, comebackek, zenei műsorok, koncertek és rajongói kultúra egy koreai magyarázatával. Plusz a koreai szavak, amiket minden K-pop rajongónak tudnia kell."
     },
     "quiz": {
       "title": "Napi koreai kvíz",
@@ -533,7 +551,9 @@
       "quiz": "Quiz",
       "learn": "Koreanisch",
       "travel": "Korea-Reisen",
-      "events": "K-Events"
+      "events": "K-Events",
+      "idols": "Idols",
+      "music": "Musik"
     },
     "latest": "Neueste Beiträge",
     "readMore": "Weiterlesen →",
@@ -545,7 +565,11 @@
     "popular": "Am beliebtesten",
     "footer": "Wir hosten und verlinken niemals illegale Streams. Schau bei offiziellen Anbietern und unterstütze die Macher.",
     "topicLeads": {
-      "travel": "Du reist nach Korea? Routen, Kosten, Verkehr, Apps und das Koreanisch, das du brauchst, von einem Koreaner, der weiß, was Touristen verwirrt."
+      "travel": "Du reist nach Korea? Routen, Kosten, Verkehr, Apps und das Koreanisch, das du brauchst, von einem Koreaner, der weiß, was Touristen verwirrt.",
+      "beauty": "Koreanisches Make-up und Skincare so, wie Koreaner es wirklich machen, mit den koreanischen Wörtern, die du auf der Verpackung siehst.",
+      "idols": "K-Pop-News, Comebacks und Awards, von einem Koreaner zusammengefasst, mit den Fan-Wörtern, die du kennen solltest.",
+      "music": "Songtipps und was Texte und Titel wirklich bedeuten. Mit jedem Song ein koreanisches Wort lernen.",
+      "kpop": "Idols, Comebacks, Musikshows, Konzerte und Fankultur, erklärt von einem Koreaner. Dazu die koreanischen Wörter, die jeder K-Pop-Fan kennen sollte."
     },
     "quiz": {
       "title": "Tägliches Koreanisch-Quiz",

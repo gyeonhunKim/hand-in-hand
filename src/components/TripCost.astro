@@ -197,8 +197,9 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
 </style>
 <style is:global>
   .tc-tot { display:grid; grid-template-columns:repeat(auto-fit,minmax(140px,1fr)); gap:10px; }
-  .tc-tot div { background:var(--text); color:#fff; border-radius:16px; padding:14px 16px; }
-  .tc-tot small { display:block; opacity:.75; font-weight:700; } .tc-tot strong { font-size:1.5rem; font-variant-numeric:tabular-nums; }
+  .tc-tot div { background:var(--text); color:#fff; border-radius:16px; padding:14px 16px; min-width:0; }
+  .tc-tot small { display:block; opacity:.75; font-weight:700; } .tc-tot strong { display:block; font-size:clamp(1.3rem,5.5vw,1.5rem); font-variant-numeric:tabular-nums; white-space:nowrap; }
+  @media (max-width:480px) { .tc-tot { grid-template-columns:1fr; } }
   .tc-bars { margin:14px 0; display:grid; gap:8px; }
   .tc-bar { display:grid; grid-template-columns: minmax(110px, 38%) 1fr auto; align-items:center; gap:10px; font-size:.92rem; }
   .tc-bar i { display:block; height:12px; border-radius:6px; background:var(--accent); }

@@ -58,6 +58,6 @@ A TWS volt a PLEDIS első új fiúcsapata azóta, hogy a SEVENTEEN 2015-ben deb�
 
 ## 42 vagy? Szavazz rájuk 🗳️
 
-Csapatonként naponta egy szavazat: [szavazz a TWS-re](/vote/#tws).
+👑 Ki a kedvenc idolod? Játszd a [K-pop bias-világbajnokságot](/kpop-bias-game/?g=mix-boy): kettőből válassz egyet, amíg egy marad.
 
 További cikkek: [Kik a BOYNEXTDOOR?](/hu/posts/who-are-boynextdoor/) · [Kik a TXT?](/hu/posts/who-are-txt/) · [K-pop rajongótáborok nevei](/hu/posts/kpop-fandom-names-list/)

@@ -1,5 +1,5 @@
 {
-  "_note": "Fan poll on /vote/. id = vote key (never rename once live). Facts: group name, fandom name, debut year only. post = a published KChingu post slug about the group (optional).",
+  "_note": "Groups for artist hubs, FanBox and My KChingu (the /vote/ fan poll became /kpop-bias-game/ on 2026-12-09; old vote rows keep these ids, never rename). Facts: group name, fandom name, debut year only. post = a published KChingu post slug about the group (optional).",
   "boy-groups": [
     {
       "id": "bts",
@@ -266,6 +266,22 @@
         "licence": "CC BY-SA 4.0",
         "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "year": "2022"
+      }
+    },
+    {
+      "id": "cortis",
+      "name": "CORTIS",
+      "ko": "코르티스",
+      "fandom": "COER",
+      "debut": 2025,
+      "post": "who-is-cortis",
+      "photo": {
+        "src": "/photos/cc-grp-cortis.webp",
+        "author": "SBS Radio 에라오",
+        "file": "https://commons.wikimedia.org/wiki/File:CORTIS_at_Cultwo_Show_in_20250914.png",
+        "licence": "CC BY 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "year": "2025"
       }
     }
   ],

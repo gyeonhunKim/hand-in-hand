@@ -2,6 +2,7 @@
 import { mk } from '../i18n/tr';
 import 'pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css';
 import ChatBuddy from '../components/ChatBuddy.astro';
+import MobileNav from '../components/MobileNav.astro';
 import updates from '../data/updates.json';
 import { SITE_NAME, ADSENSE_CLIENT, PINTEREST_VERIFY, BING_VERIFY, GOOGLE_VERIFY, NAVER_VERIFY, ui, href, LANGS, EXTRA_LANGS, existsInExtra, hreflangOf, type Lang } from '../i18n/ui';
 interface Props { lang: Lang; title?: string; description?: string; altPath?: string | null; jsonLd?: object; image?: string; noindex?: boolean; htmlLang?: string; langs?: Lang[]; canonicalPath?: string; article?: { published: Date; section?: string } }
@@ -17,16 +18,23 @@ const other: Lang = lang === 'ko' ? 'en' : lang === 'en' ? 'ko' : 'en';
 // Languages this page exists in (alternates). Default: this language, plus the other of en/ko when altPath is given.
 // Pages that exist in every site language (hubs, home, concerts...) list all of them for hreflang; posts pass `langs`.
 const everyLang = altPath !== null && !/^posts\//.test((altPath ?? '').replace(/^\//, '')) && existsInExtra(altPath ?? '');
-const pageLangs: Lang[] = langs ?? (altPath === null ? [lang] : everyLang ? LANGS.map((l) => l.code) : lang === 'en' || lang === 'ko' ? [lang, other] : [lang]);
+const pageLangs: Lang[] = langs ?? (altPath === null ? [lang] : everyLang ? LANGS.map((l) => l.code).filter((l) => existsInExtra(altPath ?? '', l) || !EXTRA_LANGS.includes(l)) : lang === 'en' || lang === 'ko' ? [lang, other] : [lang]);
 // Language menu: stay on the same page when it exists in that language, otherwise go to that language's home.
 const menu = LANGS.map((l) => {
-  const same = altPath !== null && (EXTRA_LANGS.includes(l.code) ? existsInExtra(altPath ?? '') : pageLangs.includes(l.code) || l.code === lang);
+  // Posts pass `langs` (the languages that really have a translation): don't link the English-fallback copies
+  // (/de/posts/x/ etc., canonical to English), so crawlers don't spend their budget on ~2,000 duplicate URLs.
+  const same = altPath !== null && (langs ? pageLangs.includes(l.code) || l.code === lang
+    : EXTRA_LANGS.includes(l.code) ? existsInExtra(altPath ?? '', l.code) : pageLangs.includes(l.code) || l.code === lang);
   return { ...l, url: same ? href(l.code, altPath ?? '') : href(l.code) };
 });
 // Menu and footer links: in this language where the page exists (href() falls back to English otherwise).
 const navLang: Lang = lang;
 const lastUpd: any = updates.items[0]; const lastUpdText: string = lastUpd ? (lastUpd[lang] ?? (lang === 'ko' ? lastUpd.ko : lastUpd.en)) : '';
-const canonical = new URL(canonicalPath ?? Astro.url.pathname, Astro.site);
+// An extra-language copy of a page that is still English there (EN_ONLY in ui.ts): canonical to the English page.
+const enOnlyHere = everyLang && EXTRA_LANGS.includes(lang) && !existsInExtra(altPath ?? '', lang);
+const canonical = new URL(canonicalPath ?? (enOnlyHere ? href('en', altPath ?? '') : Astro.url.pathname), Astro.site);
+// hreflang only on pages that are their own canonical (Google ignores it on the others, and it pointed at the wrong URL).
+const selfCanonical = canonical.pathname === new URL(Astro.url.pathname, Astro.site).pathname;
 const altUrl = altPath === null ? null : new URL(href(other, altPath ?? ''), Astro.site);
 const ogImage = new URL(image ?? `${import.meta.env.BASE_URL}stickers/hanbok.webp`, Astro.site);
 const path = Astro.url.pathname;
@@ -56,7 +64,9 @@ const ME_T = {
         full: 'Mein Profil ansehen', logout: 'Abmelden', admin: 'Admin', label: 'Mein KChingu' },
 }[(lang === 'ko' || lang === 'ja' || lang === 'id' || lang === 'hu' || lang === 'de' || lang === 'es' ? lang : 'en') as 'en'];
 // The four main sections (same as the homepage doors).
-const nav: { key: string; to: string; en?: string; ko?: string; ja?: string; id?: string; hu?: string; de?: string; es?: string }[] = [
+const nav: { key: string; to: string; emoji?: string; en?: string; ko?: string; ja?: string; id?: string; hu?: string; de?: string; es?: string }[] = [
+  // Owner 12-09: the bias world cup is the site's main hook, so it leads the menu.
+  { key: 'bias', to: 'kpop-bias-game/', emoji: '👑', en: 'Bias World Cup', ko: '최애 월드컵', ja: '推しワールドカップ', id: 'Bias World Cup', hu: 'Bias-vb', de: 'Bias-WM', es: 'Mundial de bias', zh: '本命世界盃' },
   { key: 'travel', to: 'topics/travel/' },
   { key: 'shopping', to: 'korea-shopping/', en: 'Shopping', ko: '한국 쇼핑', ja: 'ショッピング', id: 'Belanja', hu: 'Vásárlás', de: 'Shopping', es: 'Compras', zh: '韓國購物' },
   { key: 'kpop', to: 'topics/kpop/', en: 'K-Culture', ko: 'K-컬처', ja: 'Kカルチャー', id: 'K-Culture', hu: 'K-kultúra', de: 'K-Kultur', es: 'K-Cultura', zh: 'K文化' },
@@ -73,9 +83,9 @@ const nav: { key: string; to: string; en?: string; ko?: string; ja?: string; id?
   <meta name="theme-color" content="#faf8f6" />
   {noindex ? <meta name="robots" content="noindex" /> : <meta name="robots" content="max-image-preview:large" />}
   <link rel="canonical" href={canonical} />
-  <link rel="alternate" hreflang={hreflangOf(htmlLang ?? lang)} href={canonical} />
-  {altPath !== null && pageLangs.filter((l) => l !== (htmlLang ?? lang)).map((l) => <link rel="alternate" hreflang={hreflangOf(l)} href={new URL(href(l, altPath ?? ''), Astro.site)} />)}
-  {altPath !== null && pageLangs.length > 1 && pageLangs.includes('en') && <link rel="alternate" hreflang="x-default" href={new URL(href('en', altPath ?? ''), Astro.site)} />}
+  {selfCanonical && <link rel="alternate" hreflang={hreflangOf(htmlLang ?? lang)} href={canonical} />}
+  {selfCanonical && altPath !== null && pageLangs.filter((l) => l !== (htmlLang ?? lang)).map((l) => <link rel="alternate" hreflang={hreflangOf(l)} href={new URL(href(l, altPath ?? ''), Astro.site)} />)}
+  {selfCanonical && altPath !== null && pageLangs.length > 1 && pageLangs.includes('en') && <link rel="alternate" hreflang="x-default" href={new URL(href('en', altPath ?? ''), Astro.site)} />}
   <meta property="og:title" content={fullTitle} />
   <meta property="og:description" content={description} />
   <meta property="og:type" content={article ? 'article' : 'website'} />
@@ -98,8 +108,22 @@ const nav: { key: string; to: string; en?: string; ko?: string; ja?: string; id?
     <script is:inline>
       // Cookie-free page view count (no IP stored; see /privacy/). The owner's browser is skipped: /admin/ sets kchingu-nostats (older owner browsers have kchingu-admin-keep).
       // (Not 'kchingu-me': that key holds every visitor's My KChingu data, written on their first page, which stopped all later views from counting.)
-      try { if (!localStorage.getItem('kchingu-nostats') && !localStorage.getItem('kchingu-admin-keep')) fetch('/api/hit', { method: 'POST', keepalive: true, headers: { 'content-type': 'application/json' },
-        body: JSON.stringify({ path: location.pathname, ref: document.referrer, utm: new URLSearchParams(location.search).get('utm_source'), tz: (Intl.DateTimeFormat().resolvedOptions().timeZone || '') }) }); } catch (e) {}
+      // Sent only once the page is built and actually on screen (not prerendered or in a hidden tab), so most bots that
+      // never render the page aren't counted. Automated browsers (navigator.webdriver) are reported as bots and not counted.
+      (function () {
+        try {
+          if (localStorage.getItem('kchingu-nostats') || localStorage.getItem('kchingu-admin-keep')) return;
+          var sent = false;
+          var hit = function () {
+            if (sent || document.visibilityState !== 'visible') return;
+            sent = true;
+            fetch('/api/hit', { method: 'POST', keepalive: true, headers: { 'content-type': 'application/json' },
+              body: JSON.stringify({ path: location.pathname, ref: document.referrer, utm: new URLSearchParams(location.search).get('utm_source'), tz: (Intl.DateTimeFormat().resolvedOptions().timeZone || ''), wd: navigator.webdriver === true }) });
+          };
+          var start = function () { setTimeout(hit, 800); document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible') setTimeout(hit, 800); }); };
+          if (document.readyState !== 'loading') start(); else document.addEventListener('DOMContentLoaded', start);
+        } catch (e) {}
+      })();
       // Affiliate / booking link clicks (marked rel="sponsored", or a booking site): page, link host and which box, so we can see what readers actually use.
       // Capture phase, before Travelpayouts Drive rewrites or redirects the link. No visitor code is sent.
       (function () {
@@ -119,15 +143,9 @@ const nav: { key: string; to: string; en?: string; ko?: string; ja?: string; id?
       })();
     </script>
   )}
-  {import.meta.env.PROD && !noindex && <Fragment set:html={`<script nowprocket data-noptimize="1" data-cfasync="false" data-wpfc-render="false" seraph-accel-crit="1" data-no-defer="1" data-cmp-ab="2">
-  (function () {
-      var script = document.createElement("script");
-      script.async = 1;
-      script.setAttribute("data-cmp-ab","2");
-      script.src = 'https://emrld.ltd/NjA5NzQx.js?t=609741';
-      document.head.appendChild(script);
-  })();
-</script>`} />}
+  {/* Travelpayouts Drive (emrld.ltd) removed 2026-12-09: Chrome's Abusive Experience Report failed kchingu.net for
+      "unexpected click areas". Drive's "Targeted offers" opens a travel offer in a background tab when a reader clicks
+      anywhere on the page. Re-add only with Targeted offers (and Smart previews) switched off in the Drive settings. */}
 </head>
 <body class={festive ? 'xmas' : undefined}>
   <header class="site-header">
@@ -170,7 +188,7 @@ const nav: { key: string; to: string; en?: string; ko?: string; ja?: string; id?
       {nav.map((n) => {
         const to = href(navLang, n.to);
         return (
-          <a href={to} class:list={['topic', { active: path.startsWith(to) }]}><img class="sti" src={`/stickers/v2/${NAV_ICON[n.key]}.webp`} alt="" width="20" height="20" />{((n as any)[lang] ?? (lang === 'en' ? undefined : n.en)) ?? (t.topics as any)[n.key]}</a>
+          <a href={to} class:list={['topic', { active: path.startsWith(to), hot: !!n.emoji }]}>{n.emoji ? <span class="sti" aria-hidden="true">{n.emoji}</span> : <img class="sti" src={`/stickers/v2/${NAV_ICON[n.key]}.webp`} alt="" width="20" height="20" />}{((n as any)[lang] ?? (lang === 'en' ? undefined : n.en)) ?? (t.topics as any)[n.key]}</a>
         );
       })}
     </nav>
@@ -179,6 +197,7 @@ const nav: { key: string; to: string; en?: string; ko?: string; ja?: string; id?
   {festive && <script is:inline>(function(){var s=document.querySelector('.snow');if(!s)return;try{if(sessionStorage.getItem('kc-snow')){s.remove();return}sessionStorage.setItem('kc-snow','1')}catch(e){}setTimeout(function(){s.remove()},12000)})();</script>}
   <main class="wrap"><slot /></main>
   {(lang === 'en' || lang === 'ko') && !/\/admin\//.test(Astro.url.pathname) && <ChatBuddy lang={lang} />}
+  {!/\/admin\//.test(Astro.url.pathname) && <MobileNav lang={navLang} path={path} />}
   <script is:inline define:vars={{ indexUrl: `${import.meta.env.BASE_URL}search/${lang === 'ko' ? 'ko' : 'en'}.json`, noHits: lang !== 'ko' ? 'Nothing found. Try another word!' : '검색 결과가 없어요. 다른 단어로 찾아보세요!' }}>
     (() => {
       const box = document.getElementById('search'); if (!box) return;
@@ -236,7 +255,7 @@ const nav: { key: string; to: string; en?: string; ko?: string; ja?: string; id?
   <footer class="site-footer">
     <div class="wrap">
       <p>{t.footer}</p>
-      <p class="fmore"><a href={href(navLang, 'seoul/')}>{tx('Seoul', '서울')}</a> · <a href={href(navLang, 'busan/')}>{tx('Busan', '부산')}</a> · <a href={href(navLang, 'jeju/')}>{tx('Jeju', '제주')}</a> · <a href={href(navLang, 'trip-planner/')}>{tx('Trip planner', '여행 플래너')}</a> · <a href={href(navLang, 'from-europe/')}>{tx('From Europe', '유럽에서 한국 가기')}</a> · <a href={href(navLang, 'topics/kpop/')}>{t.topics.kpop}</a> · <a href={href(navLang, 'topics/beauty/')}>{t.topics.beauty}</a> · <a href={href(navLang, 'learn/')}>{t.topics.learn}</a> · <a href={href(navLang, 'korean-name/')}>{tx('Your name in Korean', '이름 한글 변환')}</a> · <a href={href(navLang, 'top5/')}>Top 5</a> · <a href={href(navLang, 'quiz/')}>{t.topics.quiz}</a> · <a href={href(navLang, 'free/')}>{t.topics.free}</a> · <a href={href(navLang, 'news/')}>{t.topics.news}</a> · <a href={href(navLang, 'concerts/')}>{tx('K-pop concerts', 'K-pop 콘서트')}</a> · <a href={href(navLang, 'kpop-korea-now/')}>{tx('K-pop in Korea now', '지금 한국 K-pop')}</a> · <a href={href(navLang, 'kpop-charts/')}>{tx('K-pop charts', 'K-pop 차트')}</a> · <a href={href(navLang, 'shop/')}>{tx('Shop', '숍')}</a></p>
+      <p class="fmore"><a href={href(navLang, 'seoul/')}>{tx('Seoul', '서울')}</a> · <a href={href(navLang, 'busan/')}>{tx('Busan', '부산')}</a> · <a href={href(navLang, 'jeju/')}>{tx('Jeju', '제주')}</a> · <a href={href(navLang, 'trip-planner/')}>{tx('Trip planner', '여행 플래너')}</a> · <a href={href(navLang, 'from-europe/')}>{tx('From Europe', '유럽에서 한국 가기')}</a> · <a href={href(navLang, 'topics/kpop/')}>{t.topics.kpop}</a> · <a href={href(navLang, 'topics/beauty/')}>{t.topics.beauty}</a> · <a href={href(navLang, 'learn/')}>{t.topics.learn}</a> · <a href={href(navLang, 'korean-name/')}>{tx('Your name in Korean', '이름 한글 변환')}</a> · <a href={href(navLang, 'ladder-game/')}>{tx('Ladder game', '사다리타기')}</a> · <a href={href(navLang, 'roulette/')}>{tx('Roulette', '룰렛')}</a> · <a href={href(navLang, 'draw-lots/')}>{tx('Draw lots', '제비뽑기')}</a> · <a href={href(navLang, 'kpop-bias-game/')}>{tx('K-pop bias world cup', 'K팝 최애 월드컵')}</a> · <a href={href(navLang, 'top5/')}>Top 5</a> · <a href={href(navLang, 'quiz/')}>{t.topics.quiz}</a> · <a href={href(navLang, 'free/')}>{t.topics.free}</a> · <a href={href(navLang, 'news/')}>{t.topics.news}</a> · <a href={href(navLang, 'concerts/')}>{tx('K-pop concerts', 'K-pop 콘서트')}</a> · <a href={href(navLang, 'kpop-korea-now/')}>{tx('K-pop in Korea now', '지금 한국 K-pop')}</a> · <a href={href(navLang, 'kpop-charts/')}>{tx('K-pop charts', 'K-pop 차트')}</a> · <a href={href(navLang, 'shop/')}>{tx('Shop', '숍')}</a></p>
       {lastUpd && <p class="fupd"><a href={href(navLang, 'updates/')}><b>🆕 {tx("What's new", '업데이트')}</b> · <time datetime={lastUpd.date}>{lastUpd.date.slice(5).replace('-', '/')}</time> · <span>{lastUpdText}</span> <u>{tx('All updates', '전체 보기')} →</u></a></p>}
       <p><a href={href(navLang, 'about/')}>{t.about}</a> · <a href={href(navLang, 'correct/')}>✍️ {t.topics.correct}</a> · <a href={href(navLang, 'privacy/')}>{tx('Privacy', '개인정보처리방침')}</a> · © {new Date().getFullYear()} {SITE_NAME}</p>
     </div>
@@ -462,10 +481,13 @@ const nav: { key: string; to: string; en?: string; ko?: string; ja?: string; id?
   .lang { border:1px solid var(--line); background:#fff; padding:4px 12px; border-radius:999px; color:var(--text); text-decoration:none; font-size:.85rem; font-weight:600; }
   .topics { display:flex; gap:0; overflow-x:auto; padding-bottom:4px; scrollbar-width:none; }
   .topics::-webkit-scrollbar { display:none; }
+  /* Phones: the bottom tab bar (MobileNav.astro) replaces this row, so the sticky header is one short row. */
+  @media (max-width: 760px) { .topics { display:none; } }
   .topic { white-space:nowrap; padding:6px 2px; margin-right:14px; color:var(--muted); text-decoration:none; font-weight:700; font-size:.92rem; border-bottom:2px solid transparent; }
   /* sticker icons (public/stickers/v2) next to headings and menu items */
   .sti { display:inline-block; width:1.35em; height:1.35em; object-fit:contain; vertical-align:-0.3em; margin-right:.35em; }
   .topic .sti { width:1.15em; height:1.15em; margin-right:.25em; vertical-align:-0.22em; }
+  .topic.hot { color:var(--accent); } .topic.hot .sti { display:inline-block; width:auto; height:auto; vertical-align:baseline; }
   .illus { display:block; width:100%; max-width:380px; height:auto; border-radius:16px; margin:16px 0 4px; box-shadow: var(--shadow); }
   .illus.wide { max-width:560px; }
   /* Music cards in posts: <div class="yt" data-id="VIDEO_ID" data-artist=".." data-song=".." data-hue="330"></div> (click-to-play, privacy-friendly)
@@ -485,6 +507,12 @@ const nav: { key: string; to: string; en?: string; ko?: string; ja?: string; id?
   figure.photo { margin:18px auto 22px; max-width:420px; }
   figure.photo img { width:100%; height:auto; border-radius:14px; display:block; box-shadow: var(--shadow); }
   figure.photo figcaption { font-size:.76rem; color: var(--muted); margin-top:6px; line-height:1.4; }
+  figure.photo.cut { max-width:340px; }
+  figure.photo.cut img { box-shadow:none; border-radius:0; }
+  .game-head { display:flex; align-items:center; gap:14px; }
+  .game-head > div { flex:1; min-width:0; }
+  .game-art { flex:none; width:120px; height:auto; border-radius:18px; box-shadow: var(--shadow); }
+  @media (min-width: 700px) { .game-art { width:160px; } }
   .yt iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
   .clock { display:inline-flex; align-items:center; gap:4px; font-size:.82rem; color:var(--muted); background:#fff; border:1px solid var(--line); border-radius:999px; padding:5px 11px; white-space:nowrap; }
   .clock .cic { font-style:normal; font-size:.95em; }

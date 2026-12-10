@@ -6,6 +6,7 @@ level: beginner
 sticker: hanguk
 thumb: "예뻐 · 귀여워 · 멋있다"
 pubDate: 2026-12-04T12:00:00Z
+updatedDate: 2026-12-09T13:30:00Z
 words: [jalsaenggyeotda, bijueol, aegyo, jjang]
 ---
 Minden idol kommentszekciójában ezeket olvasod: **예뻐**, **귀여워**, **잘생겼다**, **멋있다**. Megmutatom, mit jelent mindegyik, hogyan mondd, és hogyan ne hangozz udvariatlannak egy idősebbel. 💖
@@ -44,7 +45,51 @@ Idősebbnek vagy idegennek tedd hozzá a **-요**-t: **예뻐요**, **멋있어�
 - **무대 찢었다** (*mu-de csi-dzsot-da*): „szétszaggattad a színpadot”, fantasztikus fellépés
 - **비주얼 센터** (*bijueol senteo*): a tag, aki a vizuálja miatt áll középen
 
+## Az 5 leggyakoribb koreai bók
+
+### 1. 예뻐요 (yeppeoyo): szép
+Emberre, ruhára, helyre, bármire mondhatod. **진짜 예뻐요!** = Tényleg nagyon szép! Ha hanbokban látogatsz meg egy palotát, sokszor hallod majd.
+
+### 2. 잘생겼어요 (jalsaenggyeosseoyo): jóképű
+Szó szerint "jól kiformált". Minden K-drámarajongó kedvenc szava a főszereplő fiúra. Férfiakra használd; nőkre a 예뻐요 való.
+
+### 3. 멋있어요 (meosisseoyo): menő, stílusos, fantasztikus
+Bárkire mondhatod: menő ruhára, nagyszerű táncra, bátor döntésre, gyönyörű kilátásra. A legbiztonságosabb, univerzális bók.
+
+### 4. 귀여워요 (gwiyeowoyo): aranyos
+Babákra, házi kedvencekre, idolokra, a barátodra, ha éppen aegyót csinál 👉 [aegyo kifejezések](/hu/posts/top5-korean-aegyo-phrases/)
+
+### 5. 최고예요 (choegoyeyo): te vagy a legjobb
+Vagy egyszerűen **최고!** felfelé mutató hüvelykujjal 👍. Remek az étterem tulajdonosának, aki ingyen adott köretet.
+
+### Udvarias vagy bizalmas
+
+| Udvarias (idegenekkel, idősebbekkel) | Bizalmas (barátokkal) | Jelentés |
+|---|---|---|
+| 예뻐요 | 예쁘다! / 예뻐! | szép |
+| 잘생겼어요 | 잘생겼다! | jóképű |
+| 멋있어요 | 멋있다! | menő |
+| 귀여워요 | 귀엽다! / 귀여워! | aranyos |
+| 최고예요 | 최고! | a legjobb |
+
+Nem tudod, melyiket használd? Az udvarias forma mindig biztonságos 👉 [A koreai tiszteletnyelv magyarázata](/hu/posts/korean-honorifics-oppa-unnie-ssi/)
+
+### Bókok ételre és helyekre
+- **맛있어요!** (*masisseoyo*) = Finom! Mondd a tulajdonosnak, és ragyogni fog. 👉 [éttermi kifejezések](/hu/posts/top5-korean-restaurant-phrases/)
+- **분위기 좋아요** (*bunwigi joayo*) = Jó a hangulat (kávézókban, bárokban).
+- **경치 좋다** (*gyeongchi jota*) = Micsoda kilátás!
+- **한국어 잘하시네요!** = Jól beszélsz koreaiul! Ezt egyetlen szó után is meghallod. 😄
+
+### Hogyan reagálnak a koreaiak?
+A koreaiak gyakran azt válaszolják: **아니에요\~** (*anieyo*, "Á, dehogy\~"). Ez szerénység, nem egyet nem értés. Csak mosolyogj, és dicsérd meg őket te is.
+
+<div class="kcorner">
+
+**감사합니다!** (*gamsahamnida*) tökéletes válasz, ha valaki bókol neked. Vagy játszd a lazát: **알아요\~** (*arayo*, "Tudom\~") 😎 csak barátok között.
+
+</div>
+
 ## Kapcsolódó
 
-- [Top 5 koreai bók](/hu/posts/top5-korean-compliments/) · [Koreai aegyo kifejezések](/hu/posts/top5-korean-aegyo-phrases/)
+- [Koreai aegyo kifejezések](/hu/posts/top5-korean-aegyo-phrases/)
 - [Hogy mondod koreaiul, hogy szeretlek](/hu/posts/how-to-say-i-love-you-in-korean/)

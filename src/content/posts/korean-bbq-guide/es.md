@@ -57,6 +57,8 @@ El barbacoa coreano (**고기집**, *gogijip*, "casa de carne") es la comida que
 - No se da propina. Se paga en la caja al salir.
 - ¿Quién paga? Es complicado, y muy coreano 👉 [quién paga en Corea](/es/posts/culture-clash-who-pays/)
 
+<figure class="photo"><img src="/photos/art-ai-kbbq-scissors-4x5.webp" alt="Pinzas y tijeras: en la barbacoa coreana la carne se corta en la mesa." loading="lazy" width="864" height="1080" /><figcaption>Pinzas y tijeras: en la barbacoa coreana la carne se corta en la mesa. Ilustración: KChingu</figcaption></figure>
+
 ## Frases que necesitas
 
 | Coreano | Significado |

@@ -1,6 +1,8 @@
 ---
 title: "베이비몬스터(BABYMONSTER)는 누구? 멤버, 팬덤 몬스티즈, 대표곡, CHOOM 월드투어 (2026)"
 description: "YG 걸그룹 베이비몬스터 입문 가이드. 한국·일본·태국 출신 멤버 7명, 팬덤명 몬스티즈(MONSTIEZ), 처음 들을 노래(SHEESH, DRIP, 춤), 2026~27 CHOOM 월드투어까지."
+seoTitle: "베이비몬스터 멤버·팬덤명·대표곡 (2026)"
+seoDescription: "YG 베이비몬스터 멤버 7명(한국·일본·태국), 팬덤명 몬스티즈(MONSTIEZ), 입문곡 SHEESH·DRIP, 2026~27 CHOOM 월드투어."
 category: idols
 sticker: cat/party
 updatedDate: 2026-12-07T15:20:00Z
@@ -57,6 +59,8 @@ sources:
 
 <div class="yt" data-img="/photos/cc-grp-babymonster.webp" data-id="x3eqqoZPV_E" data-artist="BABYMONSTER" data-song="CHOOM · Official MV" data-hue="330"></div>
 
+<div class="poll" data-q="베이비몬스터 최애 활동곡은?" data-a="SHEESH" data-b="DRIP" data-c="CHOOM"></div>
+
 ## 자주 묻는 질문
 
 **멤버는 몇 명?** 7명: 루카, 파리타, 아사, 아현, 라미, 로라, 치키타.
@@ -71,6 +75,6 @@ sources:
 
 ## 몬스티즈라면 투표하기 🗳️
 
-그룹별 하루 한 표: [베이비몬스터에 투표하기](/ko/vote/#babymonster)
+👑 나의 최애는 누구? [K팝 최애 월드컵](/ko/kpop-bias-game/?g=mix-girl)에서 둘 중 한 명씩 골라 찾아보세요.
 
 더 보기: [엔믹스는 누구?](/ko/posts/who-are-nmixx/) · [K-pop 팬덤명 모음](/ko/posts/kpop-fandom-names-list/)

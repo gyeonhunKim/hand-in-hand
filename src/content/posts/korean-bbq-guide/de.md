@@ -57,6 +57,8 @@ Zum ersten Mal? Bestell **삼겹살 2인분** (Schweinebauch für zwei) und **�
 - Kein Trinkgeld. Du zahlst auf dem Weg nach draußen an der Kasse.
 - Wer zahlt? Das ist kompliziert und sehr koreanisch 👉 [Wer zahlt in Korea](/de/posts/culture-clash-who-pays/)
 
+<figure class="photo"><img src="/photos/art-ai-kbbq-scissors-4x5.webp" alt="Zange und Schere: Beim Korean BBQ wird das Fleisch direkt am Tisch geschnitten." loading="lazy" width="864" height="1080" /><figcaption>Zange und Schere: Beim Korean BBQ wird das Fleisch direkt am Tisch geschnitten. Illustration: KChingu</figcaption></figure>
+
 ## Sätze, die du brauchst
 
 | Koreanisch | Bedeutung |

@@ -1,6 +1,8 @@
 ---
 title: "K-Drama Filming Locations in Seoul: a 2-Day Route and Where to Stay"
 description: "K-drama filming locations in Seoul you can visit on the subway: Goblin's Deoksugung stone wall road, Vincenzo's Sewoon Sangga, Itaewon Class's Noksapyeong bridge, Parasite's stairs and Squid Game's Ssangmun-dong, grouped by area, with a 2-day route and the best area to stay."
+seoTitle: "Seoul K-Drama Filming Locations: 2-Day Route"
+seoDescription: "K-drama spots in Seoul by subway: Goblin's Deoksugung wall road, Vincenzo's Sewoon Sangga, Itaewon Class, Parasite's stairs. 2-day route + where to stay."
 category: travel
 sticker: hanbok
 thumb: "드라마 촬영지 · 서울"

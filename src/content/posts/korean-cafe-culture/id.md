@@ -28,7 +28,7 @@ Korea punya salah satu kepadatan kafe tertinggi di dunia, dan kafe di sana bukan
 - **Kafe bertema:** kafe board game, hewan, karakter, dan kafe foto.
 - **Birthday cafe (생일카페):** para fans menyewa kafe untuk ulang tahun seorang idol, lengkap dengan foto, banner, dan cup sleeve gratis. [Birthday cafe K-pop](/learn/saengil-cafe/)
 
-<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. Ilustrasi: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-rainy-cafe-latte-4x5.webp" alt="Latte stroberi dan kue di jendela kafe saat hujan." loading="lazy" width="864" height="1080" /><figcaption>Latte stroberi dan kue di jendela kafe saat hujan. Ilustrasi: KChingu</figcaption></figure>
 
 ## Etika
 

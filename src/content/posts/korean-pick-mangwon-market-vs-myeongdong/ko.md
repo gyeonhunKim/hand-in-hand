@@ -33,7 +33,7 @@ sources:
 ## 먹을 것
 닭강정, 고로케, 떡볶이, 호떡(뜨거우니 조심), 과일컵, 전. 가게마다 쉬는 날이 달라요. 👉 [길거리 음식](/ko/posts/korean-street-food-guide/) · [메뉴판 읽기](/ko/posts/korean-menu-words/)
 
-<figure class="photo"><img src="/photos/art-korean-table.webp" alt="밥, 찌개, 반찬이 놓인 한국식 밥상" loading="lazy" /><figcaption>밥, 찌개, 반찬이 놓인 한국식 밥상. 일러스트: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-market-bow-4x5.webp" alt="전통시장에서는 가볍게 고개 숙여 “안녕하세요” 한마디면 충분해요." loading="lazy" width="864" height="1080" /><figcaption>전통시장에서는 가볍게 고개 숙여 “안녕하세요” 한마디면 충분해요. 일러스트: KChingu</figcaption></figure>
 
 ## 가는 법
 - **6호선 망원역 2번 출구**, 시장까지 5분

@@ -56,6 +56,6 @@ Pirate costumes, huge choreography and stages that look like a movie: that's **A
 
 ## Are you an ATINY? Vote for them 🗳️
 
-One vote per group per day: [vote for ATEEZ](/vote/#ateez).
+👑 Who is your ATEEZ bias? Find out in our [ATEEZ bias world cup](/kpop-bias-game/?g=ateez): pick 1 of 2 until one member is left.
 
 More: [TXT explained](/posts/who-are-txt/) · [Stray Kids explained](/posts/who-are-stray-kids/) · [K-pop choreography words](/posts/kpop-choreography-words/)

@@ -22,7 +22,7 @@ Asian supermarkets abroad sell Shin Ramyun, but not the fun ones:
 - **Shelf-stable rice cakes** (밀떡, wheat-based): no fridge needed, perfect for a suitcase.
 - **Tteokbokki sauce powder** in the style of a famous spicy chain: just add water and the rice cakes. Restaurant taste at home.
 
-<figure class="photo"><img src="/photos/art-korean-table.webp" alt="A Korean meal: rice, stew and side dishes" loading="lazy" /><figcaption>A Korean meal: rice, stew and side dishes. Illustration: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-budapest-ramen-window-4x5.webp" alt="Ramyeon and kimchi at home in Budapest: why the suitcase comes back full of food." loading="lazy" width="864" height="1080" /><figcaption>Ramyeon and kimchi at home in Budapest: why the suitcase comes back full of food. Illustration: KChingu</figcaption></figure>
 
 ## 🥣 Instant soups (my secret weapon)
 - **Block soups**: freeze-dried blocks of seaweed soup, pollack soup and doenjang soup. Pour hot water, done.

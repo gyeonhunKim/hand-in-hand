@@ -42,7 +42,7 @@ sources:
 ## お金を節約できる乗り換えルール
 降りるときにタッチして、**30分以内**(夜9時から朝7時までは**1時間以内**)に別のバスや地下鉄に乗り換えると、次の乗車は**無料または割引**になります(最大4回の乗り換えまで)。降りるときに**タッチした**場合だけ有効です。同じ番号のバスに乗り換えても対象外です。
 
-<figure class="photo"><img src="/photos/art-subway-map.webp" alt="Getting around by subway" loading="lazy" /><figcaption>Getting around by subway. イラスト: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-subway-confused-4x5.webp" alt="最初は路線図に戸惑っても、乗換アプリがあれば簡単です。" loading="lazy" width="864" height="1080" /><figcaption>最初は路線図に戸惑っても、乗換アプリがあれば簡単です。 イラスト: KChingu</figcaption></figure>
 
 ## 都市間の移動
 

@@ -24,6 +24,8 @@ La floración avanza de sur a norte, normalmente en unas dos semanas:
 
 Cada árbol está en su mejor momento solo **durante una semana más o menos**, y un día de lluvia y viento puede tirar todos los pétalos. Deja algo de margen.
 
+<figure class="photo"><img src="/photos/art-ai-hanok-sunset.webp" alt="Cerezos en flor sobre un callejón de hanok al atardecer" width="1400" height="788" loading="lazy" decoding="async" /><figcaption>Cerezos en flor sobre un callejón de hanok al atardecer. Ilustración: KChingu</figcaption></figure>
+
 ## Los mejores lugares
 
 - **Yeouido, Seúl** (여의도 윤중로): la avenida clásica de cerezos junto a la Asamblea Nacional, con un festival de primavera.

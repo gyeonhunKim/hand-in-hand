@@ -46,7 +46,7 @@ Las vocales básicas nacen de tres ideas: un punto (el cielo), una línea horizo
 | ㅣ | i |
 | ㅐ / ㅔ | e (hoy casi iguales) |
 
-<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. Ilustración: KChingu</figcaption></figure>
+<figure class="photo cut"><img src="/stickers/kc/hangeul.webp" alt="안녕 친구 (“hola, amigo”) escrito en hangul con pincel" width="286" height="210" loading="lazy" decoding="async" /><figcaption>안녕 친구 (“hola, amigo”) escrito en hangul con pincel. Ilustración: KChingu</figcaption></figure>
 
 ## 3. Bloques: cómo las letras se convierten en sílabas
 

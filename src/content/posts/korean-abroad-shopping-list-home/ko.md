@@ -49,3 +49,5 @@ pubDate: 2026-12-03T09:00:00Z
 외국인 친구에게 알려 줄 말: **가성비** = 가격 대비 성능. 좋은 걸 싸게 사면 **가성비 최고!**
 
 </div>
+
+다음 편 👉 [한국 가면 사 오는 전자기기: 헝가리 가격 비교](/ko/posts/korean-abroad-shopping-list-electronics/)

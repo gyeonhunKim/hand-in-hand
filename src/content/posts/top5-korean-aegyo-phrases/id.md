@@ -37,7 +37,7 @@ Cara imut untuk menulis/mengucapkan **귀여워** (imut). Sangat umum di interne
 Antara pasangan dan teman dekat, ya, kadang-kadang, sering kali sebagai lelucon. Dengan atasan atau orang asing, tidak pernah. 😂 Banyak idol terang-terangan bilang aegyo adalah bagian tersulit dari variety show.
 
 ## Mengatakan "imut" dengan benar
-**귀여워요** adalah kata yang biasa dipakai, dan **예뻐요** artinya "cantik" 👉 [5 pujian bahasa Korea teratas](/id/posts/top5-korean-compliments/)
+**귀여워요** adalah kata yang biasa dipakai, dan **예뻐요** artinya "cantik" 👉 [5 pujian bahasa Korea teratas](/id/posts/how-to-say-pretty-in-korean/)
 
 <div class="kcorner">
 

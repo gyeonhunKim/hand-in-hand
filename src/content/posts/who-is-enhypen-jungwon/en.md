@@ -1,6 +1,8 @@
 ---
 title: "Jungwon (ENHYPEN, Yang Jung-won): Profile, Age, Birthday 9 February & I-LAND Leader"
 description: "ENHYPEN's leader Jungwon (정원, Yang Jungwon) explained by a Korean: I-LAND, why fans call him the group's anchor, his 2026 Seoul Garden Show ambassador role, the dome tour, his 9 February birthday and the Korean fan words you need."
+seoTitle: "Jungwon (ENHYPEN): Age, Birthday & Profile"
+seoDescription: "ENHYPEN leader Jungwon (정원, Yang Jung-won): born 9 February. I-LAND, why fans call him the anchor, his 2026 garden show ambassador role and the dome tour."
 category: idols
 sticker: cat/party
 pubDate: 2026-12-03T12:20:00Z
@@ -62,3 +64,5 @@ If you're in Seoul around his birthday, look for **생일 카페** (*saengil kap
 1. Watch the debut MV above, then the *I-LAND* finale clips.
 2. Search "정원 직캠" for his solo fancams.
 3. Going to a show? Learn the chants first: [K-pop concert etiquette & fanchants](/posts/kpop-concert-etiquette-fanchant/).
+
+🎫 **See ENHYPEN live:** dates, venues and where to stay in our concert guides: [Indonesia 2027](/posts/kpop-concerts-indonesia-2027/) · [India 2027](/posts/kpop-concerts-india-2027/) · [Europe 2027](/posts/kpop-concerts-europe-2027/) · [Southeast Asia 2027](/posts/kpop-concerts-southeast-asia-2027/)

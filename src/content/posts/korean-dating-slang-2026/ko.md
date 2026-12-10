@@ -7,6 +7,8 @@ sticker: tiger
 thumb: "고양이 보러 갈래?"
 image: /photos/kto-hongdae.webp
 pubDate: 2026-12-06T08:40:00Z
+words: ["sseom", "mildang", "mossol", "ikssip", "simkung"]
+updatedDate: 2026-12-09T13:30:00Z
 sources:
   - { title: "한국콘텐츠진흥원: 영화 ‘봄날은 간다’(2001)의 라면 대사 (2026-12-06 확인)", url: "https://www.kocca.kr/n_content/kocca_vol31/vol31/09.html" }
   - { title: "Wikipedia: One Fine Spring Day (2026-12-06 확인)", url: "https://en.wikipedia.org/wiki/One_Fine_Spring_Day" }
@@ -25,8 +27,6 @@ sources:
 
 **먼저 한 가지.** 아래 표현은 전부 그냥 순수한 말일 수도 있어요. 라면은 진짜 라면일 때도 많고요. 말은 기껏해야 ‘관심의 힌트’일 뿐 동의가 아니고, 직접 묻는 것을 대신하지도 못해요. 글 속 대화는 모두 **저희가 만든 가상 예시**예요. 실제 캡처가 아닙니다.
 
-> 썸, 밀당, 읽씹 같은 기본 단어부터 보고 싶다면 [한국 연애 신조어 TOP 5](/ko/posts/top5-korean-dating-slang/)를 먼저 보세요.
-
 ## 표현별 ‘유통기한’ (2026년 12월 확인)
 
 | 표현 | 나온 시기 | 지금은? |
@@ -40,9 +40,82 @@ sources:
 | 환승연애 | 2021년부터 방송 | 프로그램 덕에 일상어가 됨 |
 | 홍대보이 (Hongdae boy/guy) | 2025년 무렵 유행한 밈 | 주로 영어권 틱톡·인스타그램 |
 
+## 기본 연애 신조어: 썸, 밀당, 모쏠, 읽씹, 심쿵
+
+### 1. 썸 (sseom): 썸 단계
+
+영어 <b>"something"</b>에서 왔어요. 매일 연락하고 서로 좋아하는 게 뻔히 보이는데, 아직 **공식적으로 사귀지는 않는** 단계예요. 한국에서는 이 단계에 이름도 있고 동사도 있어요. **썸 타다**.
+
+> 우리 그냥 썸 타는 중이야.
+
+### 2. 밀당 (mildang): 밀고 당기기
+
+**밀고 당기기**의 줄임말이에요. 답장을 빨리 하다가 느리게, 다정하다가 차갑게. 전형적인 튕기기죠.
+
+> 밀당 그만하고 그냥 고백해!
+
+### 3. 모쏠 (mossol): 모태솔로
+
+**모태솔로**의 줄임말로, **한 번도 연애해 본 적 없는** 사람이에요. 한국 사람들은 반은 농담, 반은 울면서 자기 자신을 이렇게 불러요.
+
+> 나 모쏠이야, 연애 조언은 못 해.
+
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="하트" loading="lazy" /><figcaption>하트. 일러스트: KChingu</figcaption></figure>
+
+### 4. 읽씹 (ikssip): 읽고 씹기
+
+**읽다** + **씹다**(무시하다는 뜻의 속어). 카카오톡에서는 상대가 메시지를 읽으면 옆의 숫자 "1"이 사라져요. 1은 사라졌는데 답장이 없다면... 그게 읽씹이에요.
+
+> 또 읽씹 당했어.
+
+<div class="kcorner">
+
+**카톡**은 한국의 대표 메신저 카카오톡이에요. 한국 사람들은 동사처럼 써요. **카톡해!** = "연락해!"
+
+</div>
+
+### 5. 심쿵 (simkung): 심장이 쿵
+
+**심장** + **쿵**. 누군가 너무 귀엽거나 로맨틱한 행동을 해서 심장이 쿵 내려앉는 순간이에요. 사실상 모든 K-드라마 회차의 엔딩이죠.
+
+> 방금 그 미소에 심쿵했어.
+
+### 한국 친구에게 써 보세요
+
+이렇게 물어보세요: **"요즘 썸 타는 사람 있어?"** 당황하는 모습을 볼 수 있을 거예요. 😆
+
+### 연애 단어 12개 더
+
+| 한국어 | 영어로 |
+|---|---|
+| 고백 | confession of love |
+| 사귀다 | to date |
+| 남친 / 여친 | boyfriend / girlfriend |
+| 소개팅 | blind date set up by friends |
+| 커플템 | matching couple items |
+| 100일 | 100-day anniversary |
+| 자기야 | honey |
+| 연애 | dating, romance |
+| 이별 / 헤어지다 | break-up / to break up |
+| 환승연애 | jumping straight to a new partner |
+| 설레다 | to have butterflies |
+| 안읽씹 | ignoring without reading |
+
+👉 [고백 뜻](/ko/learn/gobaek/) · [자기야 뜻](/ko/learn/jagiya/) · [커플템 뜻](/ko/learn/keopeultem/) · [설레다 뜻](/ko/learn/seolleda/)
+
+### 한국 연애의 순서
+
+1. 소개팅이나 지인 소개
+2. 썸
+3. 고백 ("우리 사귈래?")
+4. 사귀기 시작 (1일부터 세기)
+5. 100일, 200일, 1주년
+
+커플이 사귄 날부터 날짜를 센다는 건 외국인 친구들이 정말 신기해해요. 👉 [한국어 사랑 단어와 기념일](/ko/posts/korean-love-words/)
+
 ## 1부. 고전 플러팅 대사, 진짜 뜻은
 
-<figure class="photo"><img src="/photos/art-convenience-store-night.webp" alt="밤의 편의점" width="1200" height="800" loading="lazy" /><figcaption>늦은 밤, 컵라면, “딱 한 잔만 더”. 한국식 플러팅의 단골 배경. 일러스트: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-store-ramen-rain-window-4x5.webp" alt="비 오는 편의점 창가의 컵라면, 삼각김밥, 바나나우유" width="864" height="1080" width="1200" height="800" loading="lazy" /><figcaption>늦은 밤, 컵라면, “딱 한 잔만 더”. 한국식 플러팅의 단골 배경. 일러스트: KChingu</figcaption></figure>
 
 <div class="nuance" data-tone="flirty">
 <p class="nu-k">우리 집 고양이 보러 갈래? <span>uri jip goyangi boreo gallae?</span></p>
@@ -226,6 +299,12 @@ sources:
 손으로 써 보고 싶다면 [한글 쓰기 연습지 만들기](/ko/writing-practice/), 잘못 말하면 민망한 단어는 [민망한 한국어 단어](/ko/posts/embarrassing-korean-words/)에서 확인하세요. 달달한 표현은 [한국어로 사랑해 말하는 법](/ko/posts/how-to-say-i-love-you-in-korean/)과 [한국어 사랑 표현 차트](/ko/posts/korean-love-words/)에 있어요.
 
 ## 자주 묻는 질문
+
+**'밀당'은 무슨 뜻이에요?** '밀고 당기기'의 줄임말. 답장을 빨리 하다가 느리게, 다정하다가 차갑게 하는 거예요.
+
+**'모쏠'은요?** '모태솔로', 한 번도 연애해 본 적 없는 사람. 보통 자기 자신을 두고 농담처럼 말해요.
+
+**소개팅은 흔해요?** 네, 친구가 소개해 주는 소개팅은 한국에서 아주 흔한 만남 방식이에요.
 
 **‘라면 먹고 갈래’ 뜻은?** 말 그대로 라면 먹고 가겠냐는 말이지만, 2001년 영화 ‘봄날은 간다’ 이후 “들어와서 더 있다 갈래?”라는 뜻으로도 쓰여요. 2020년쯤까지 정말 많이 썼고, 요즘은 좀 옛날 느낌이라 주로 농담으로 써요. 요즘 버전은 ‘우리 집 고양이 보러 갈래?’예요.
 

@@ -7,6 +7,7 @@ sticker: tiger
 thumb: "고양이 보러 갈래?"
 image: /photos/kto-hongdae.webp
 pubDate: 2026-12-06T08:40:00Z
+updatedDate: 2026-12-09T13:30:00Z
 sources:
   - { title: "KOCCA: dialog ramyeon di film One Fine Spring Day (2001) (dicek 2026-12-06)", url: "https://www.kocca.kr/n_content/kocca_vol31/vol31/09.html" }
   - { title: "Wikipedia: One Fine Spring Day (dicek 2026-12-06)", url: "https://en.wikipedia.org/wiki/One_Fine_Spring_Day" }
@@ -23,8 +24,6 @@ sources:
 
 **Catatan dulu.** Semua kalimat di bawah bisa saja polos. Kadang ramyeon ya cuma ramyeon. Kata-kata paling jauh menunjukkan ketertarikan; bukan persetujuan, dan tidak menggantikan bertanya langsung. Semua chat di artikel ini adalah **contoh fiktif** buatan kami, bukan tangkapan layar asli.
 
-> Baru mulai (썸, 밀당, 읽씹)? Baca dulu [Top 5 slang pacaran Korea](/id/posts/top5-korean-dating-slang/).
-
 ## Seberapa baru tiap kata? (dicek Desember 2026)
 
 | Kalimat | Asal | Masih dipakai? |
@@ -38,9 +37,53 @@ sources:
 | 환승연애 | acara TV sejak 2021 | Ya, dipopulerkan acaranya |
 | Hongdae boy / Hongdae guy | meme viral sekitar 2025 | Kebanyakan dalam bahasa Inggris, di TikTok dan Instagram |
 
+## Dasar-dasar: 썸, 밀당, 모쏠, 읽씹, 심쿵
+
+### 1. 썸 (sseom): tahap "something"
+
+Dari kata bahasa Inggris **"something"**. Kalian chat setiap hari, jelas saling suka, tapi **belum resmi pacaran**. Di Korea, tahap ini punya namanya sendiri, dan kata kerjanya sendiri: **썸 타다** (sseom tada), "menunggangi sebuah something".
+
+> 우리 그냥 썸 타는 중이야. *Kami lagi di tahap "something" saja.*
+
+### 2. 밀당 (mildang): tarik ulur
+
+Singkatan dari **밀고 당기기**, "mendorong dan menarik". Balas cepat, lalu lambat. Hangat, lalu dingin. Jual mahal yang klasik.
+
+> 밀당 그만하고 그냥 고백해! *Berhenti main tarik ulur dan langsung nyatakan perasaanmu!*
+
+### 3. 모쏠 (mossol): jomblo sejak lahir
+
+Singkatan dari **모태솔로**: orang yang **belum pernah pacaran**. Orang Korea sering mengatakannya tentang diri sendiri, setengah bercanda, setengah menangis.
+
+> 나 모쏠이야, 연애 조언은 못 해. *Aku belum pernah pacaran, jadi jangan minta saran cinta dariku.*
+
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="Hearts" loading="lazy" /><figcaption>Hearts. Ilustrasi: KChingu</figcaption></figure>
+
+### 4. 읽씹 (ikssip): dibaca doang
+
+**읽다** (membaca) + **씹다** (mengunyah, slang untuk "mengabaikan"). Di KakaoTalk, angka "1" kecil di samping pesanmu akan hilang kalau pesannya sudah dibaca. Kalau angka 1 sudah hilang tapi balasan tak kunjung datang... itulah 읽씹.
+
+> 또 읽씹 당했어. *Aku dibaca doang lagi.*
+
+<div class="kcorner">
+
+**카톡 (katok)** adalah KakaoTalk, aplikasi pesan utama di Korea. Orang Korea memakainya seperti kata kerja: **카톡해!** (katokae!) = "Chat aku ya!"
+
+</div>
+
+### 5. 심쿵 (simkung): jantung berdebar
+
+**심장** (jantung) + **쿵** (bunyi berdebum). Saat jantungmu serasa jatuh karena seseorang melakukan hal yang imut atau romantis banget. Pada dasarnya, akhir hampir setiap episode K-drama.
+
+> 방금 그 미소에 심쿵했어. *Senyum barusan itu bikin jantungku berdebar.*
+
+### Coba tanyakan ke teman Koreamu
+
+Tanyakan: **"요즘 썸 타는 사람 있어?"** (*yojeum sseom taneun saram isseo?*): "Akhir-akhir ini ada orang yang lagi kamu 'something'-in?" Lihat saja dia panik. 😆
+
 ## Bagian 1: Kalimat gombal klasik dan arti sebenarnya
 
-<figure class="photo"><img src="/photos/art-convenience-store-night.webp" alt="Minimarket di malam hari" width="1200" height="800" loading="lazy" /><figcaption>Tengah malam, ramyeon cup, “satu gelas lagi”: latar banyak momen PDKT ala Korea. Ilustrasi: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-store-ramen-rain-window-4x5.webp" alt="Ramyeon cup, kimbap segitiga dan susu pisang di jendela minimarket saat hujan" width="864" height="1080" width="1200" height="800" loading="lazy" /><figcaption>Tengah malam, ramyeon cup, “satu gelas lagi”: latar banyak momen PDKT ala Korea. Ilustrasi: KChingu</figcaption></figure>
 
 <div class="nuance" data-tone="flirty">
 <p class="nu-k">우리 집 고양이 보러 갈래? <span>“Mau lihat kucingku?”</span></p>

@@ -1,13 +1,13 @@
 ---
 title: "A koreai bőrápolási rutin helyes sorrendben (reggel és este) – egy koreai magyarázatával"
-description: "Milyen sorrendben viszik fel a koreaiak a bőrápolási termékeket? Dupla tisztítás, tonik, esszencia, szérum, krém és fényvédő – lépésről lépésre egy koreai magyarázatával, plusz a 2026-os trend a rövidebb rutinok felé. Nem hirdetés."
+description: "Milyen sorrendben viszik fel a koreaiak a bőrápolási termékeket? Dupla tisztítás, tonik, esszencia, szérum, krém és fényvédő – lépésről lépésre egy koreai magyarázatával, plusz a 2026-os trend a rövidebb rutinok felé. Nem szponzorált."
 category: beauty
 sticker: beauty/toner
 pubDate: 2026-12-11T05:00:00Z
 words: ["keullenjing", "seukin", "esenseu", "mogong", "seonkeurim"]
 ---
 
-> **Nem hirdetés.** Nincsenek márkák, nincsenek partnerlinkek. Csak az a sorrend, amit a koreaiak tényleg használnak.
+> **Nem szponzorált.** Nincsenek márkaajánlások. Az egyetlen partnerlink a cikk végi Olive Young Global doboz (Hirdetés jelöléssel). Csak az a sorrend, amit a koreaiak tényleg használnak.
 
 Biztosan hallottál már a „10 lépéses koreai rutinról". Jó hír: **a legtöbb koreai nem csinál tíz lépést**, és 2026-ban a trend a **rövidebb rutinok felé mutat, kevesebb, de jobb termékkel**. Íme a klasszikus sorrend, hogy ki tudd választani, mire van szükséged. 🧴
 

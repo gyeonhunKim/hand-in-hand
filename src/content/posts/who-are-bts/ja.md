@@ -73,7 +73,7 @@ K-POPに玄関があるとしたら、それは**BTS**（방탄소년단、防�
 龍山（ヨンサン）のHYBE、練習生時代の食堂、海辺の有名なバス停…… 👉 [韓国のBTSゆかりの地：ARMY旅行ガイド](/ja/posts/bts-places-in-korea-army-guide/)
 
 ## あなたもARMY？投票しよう 🗳️
-1日1グループ1票: [BTSに投票](/vote/#bts)
+👑 BTSの推しは誰？[BTS推しワールドカップ](/kpop-bias-game/?g=bts)で2人から1人ずつ選んで決めよう。
 
 <div class="kcorner">
 

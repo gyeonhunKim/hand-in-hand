@@ -7,6 +7,8 @@ sticker: tiger
 thumb: "고양이 보러 갈래?"
 image: /photos/kto-hongdae.webp
 pubDate: 2026-12-06T08:40:00Z
+words: ["sseom", "mildang", "mossol", "ikssip", "simkung"]
+updatedDate: 2026-12-09T13:30:00Z
 sources:
   - { title: "KOCCA: the “ramyeon” line of One Fine Spring Day (2001) (checked 2026-12-06)", url: "https://www.kocca.kr/n_content/kocca_vol31/vol31/09.html" }
   - { title: "Wikipedia: One Fine Spring Day (2001 film) (checked 2026-12-06)", url: "https://en.wikipedia.org/wiki/One_Fine_Spring_Day" }
@@ -25,8 +27,6 @@ sources:
 
 **Quick note before we start.** Every phrase below can be innocent. Koreans really do offer friends ramen. Words show interest at most; they never show consent, and they never replace simply asking. The chats in this post are **fictional examples** we wrote, not real screenshots.
 
-> New to the basics (썸, 밀당, 읽씹)? Start with our [Top 5 Korean dating slang](/posts/top5-korean-dating-slang/) and come back.
-
 ## How current is each word? (checked December 2026)
 
 | Phrase | Age | Still used? |
@@ -40,9 +40,91 @@ sources:
 | 환승연애 | TV show since 2021 | Yes, the show made it common |
 | Hongdae boy / Hongdae guy | meme, viral around 2025 | Mostly in English, on TikTok and Instagram |
 
+## The basics: 썸, 밀당, 모쏠, 읽씹, 심쿵
+
+### 1. 썸 (sseom): the "something" stage
+
+From the English **"something"**. You text every day, you obviously like each other, but you're **not officially dating** yet. In Korea this stage has its own name, and its own verb: **썸 타다** (sseom tada), "to ride a something".
+
+> 우리 그냥 썸 타는 중이야. *We're just in the "something" stage.*
+
+### 2. 밀당 (mildang): push and pull
+
+Short for **밀고 당기기**, "pushing and pulling". Replying fast, then slow. Warm, then cool. Classic playing hard to get.
+
+> 밀당 그만하고 그냥 고백해! *Stop playing games and just confess!*
+
+### 3. 모쏠 (mossol): single since birth
+
+Short for **모태솔로**: someone who has **never been in a relationship**. Koreans say it about themselves all the time, half joking, half crying.
+
+> 나 모쏠이야, 연애 조언은 못 해. *I've never dated, so no dating advice from me.*
+
+<figure class="photo"><img src="/photos/art-hearts.webp" alt="Hearts" loading="lazy" /><figcaption>Hearts. Illustration: KChingu</figcaption></figure>
+
+### 4. 읽씹 (ikssip): left on read
+
+**읽다** (to read) + **씹다** (to chew, slang for "ignore"). On KakaoTalk, a little "1" next to your message disappears when it's read. When the 1 is gone and no reply comes... that's 읽씹.
+
+> 또 읽씹 당했어. *I got left on read again.*
+
+<div class="kcorner">
+
+**카톡 (katok)** is KakaoTalk, Korea's main messaging app. Koreans use it like a verb: **카톡해!** (katokae!) = "Text me!"
+
+</div>
+
+### 5. 심쿵 (simkung): heart-thump
+
+**심장** (heart) + **쿵** (thump). That moment your heart drops because someone did something unbearably cute or romantic. Basically every K-drama episode ending.
+
+> 방금 그 미소에 심쿵했어. *That smile just made my heart thump.*
+
+### Try it on a Korean friend
+
+Ask them: **"요즘 썸 타는 사람 있어?"** (*yojeum sseom taneun saram isseo?*): "Is there anyone you're in a 'something' with these days?" Watch them panic. 😆
+
+### 12 more Korean dating words
+
+| Korean | Pronunciation | Meaning |
+|---|---|---|
+| 고백 | gobaek | a confession of love (the official start of dating) |
+| 사귀다 | sagwida | to date, be in a relationship |
+| 남친 / 여친 | namchin / yeochin | boyfriend / girlfriend |
+| 소개팅 | sogaeting | a blind date set up by friends |
+| 커플템 | keopeultem | matching couple items |
+| 100일 | baegil | the 100-day anniversary |
+| 자기야 | jagiya | honey, babe |
+| 연애 | yeonae | dating, romance |
+| 이별 / 헤어지다 | ibyeol / heeojida | a break-up / to break up |
+| 환승연애 | hwanseung-yeonae | "transfer dating": jumping straight to a new partner |
+| 설레다 | seolleda | to have butterflies |
+| 안읽씹 | anikssip | ignoring without even reading (worse than 읽씹) |
+
+👉 [What does 고백 mean?](/learn/gobaek/) · [자기야](/learn/jagiya/) · [커플템](/learn/keopeultem/) · [100일](/learn/baegil/) · [설레다](/learn/seolleda/) · [밀당](/learn/mildang/) · [모쏠](/learn/mossol/)
+
+### The Korean dating timeline
+
+1. **소개팅** (blind date) or meeting through friends
+2. **썸** (texting every day, going out, not official)
+3. **고백** (one person confesses: "우리 사귈래?", *shall we date?*)
+4. **사귀다** (officially a couple; day 1 starts counting)
+5. **100일, 200일, 1주년** (anniversaries, with gifts)
+
+In Korea, couples really do count days from the day they started dating. Apps even show "D+100". 👉 [Korean love words and anniversaries](/posts/korean-love-words/)
+
+### Phrases from the chats
+
+> **A:** 너 요즘 썸 타지? *You're in a "something" with someone, right?*
+> **B:** 아니야… 그냥 친구야 *No… we're just friends*
+> **A:** 매일 카톡하는데? *But you text every day?*
+
+> **A:** 어제 소개팅 어땠어? *How was the blind date?*
+> **B:** 심쿵했어 💓 근데 아직 연락이 없어 *My heart thumped, but no message yet*
+
 ## Part 1: Classic flirting lines (and what they really mean)
 
-<figure class="photo"><img src="/photos/art-convenience-store-night.webp" alt="A convenience store at night" width="1200" height="800" loading="lazy" /><figcaption>Late night, cup ramen, “just one more drink”: the setting of a lot of Korean flirting. Illustration: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-store-ramen-rain-window-4x5.webp" alt="Cup ramyeon, triangle kimbap and banana milk by a rainy convenience store window" width="864" height="1080" width="1200" height="800" loading="lazy" /><figcaption>Late night, cup ramen, “just one more drink”: the setting of a lot of Korean flirting. Illustration: KChingu</figcaption></figure>
 
 <div class="nuance" data-tone="flirty">
 <p class="nu-k">우리 집 고양이 보러 갈래? <span>uri jip goyangi boreo gallae? · “Want to see my cat?”</span></p>
@@ -227,6 +309,16 @@ Ten situations. Pick an answer, then read why. Remember: **one phrase can't prov
 Practise writing them by hand in our [Korean writing practice sheet maker](/writing-practice/), and check the words that sound rude by accident in [embarrassing Korean words](/posts/embarrassing-korean-words/). Ready for the sweet part? See [how to say “I love you” in Korean](/posts/how-to-say-i-love-you-in-korean/) and our [Korean love words chart](/posts/korean-love-words/).
 
 ## FAQ
+
+**What does 밀당 mean?** Short for 밀고 당기기, "push and pull": replying fast then slow, warm then cool. Playing hard to get.
+
+**What does 모쏠 mean?** **모태솔로**, single since birth: someone who has never dated. Usually said about yourself as a joke.
+
+**What does 읽씹 mean?** Left on read: 읽다 (read) + 씹다 (chew, slang for ignore). On KakaoTalk the "1" next to your message disappears, but no reply comes.
+
+**What is 소개팅?** A blind date arranged by a friend, very common in Korea.
+
+**Do Korean couples celebrate 100 days?** Yes. **100일** is a big anniversary, often with a gift or a special date.
 
 **What does 라면 먹고 갈래 mean?** Literally “want to eat ramen before you go?”. Since the 2001 film One Fine Spring Day it has also meant “want to come in?”, Korea's “Netflix and chill”. It was common until around 2020; today it sounds dated, and the line you'll hear now is 고양이 보러 갈래 (“want to see my cat?”).
 

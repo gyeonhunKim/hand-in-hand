@@ -1,10 +1,12 @@
 ---
 title: "슈가(방탄소년단, 민윤기) 프로필: 나이·생일 3월 9일·Agust D·솔로곡"
 description: "방탄소년단 슈가 총정리: 프로필, 생일(3월 9일), 래퍼이자 프로듀서, Agust D 3부작과 D-DAY, 자폐 아동을 위한 세브란스 ‘민윤기 치료센터’, 2026년 ARIRANG까지."
+seoTitle: "슈가(민윤기) 프로필: 생일 3월 9일·Agust D (BTS)"
+seoDescription: "방탄소년단 슈가(본명 민윤기): 1993년 3월 9일 대구 출생. 래퍼이자 프로듀서, Agust D 3부작과 D-DAY, 솔로곡, 2026년 ARIRANG까지."
 category: idols
 sticker: cat/party
 image: /photos/cc-grp-bts.webp
-updatedDate: 2026-12-07T16:35:00Z
+updatedDate: 2026-12-09T11:00:00Z
 pubDate: 2026-12-06T13:05:00Z
 words: ["choeae", "saranghae"]
 sources:
@@ -14,7 +16,7 @@ sources:
   - { title: "서울신문: 세브란스에 50억 기부 (2025-06-23)", url: "https://www.seoul.co.kr/news/life/2025/06/23/20250623500055" }
 ---
 
-방탄소년단 래퍼이자 주요 프로듀서 **슈가**(본명 **민윤기**). 카메라 앞에선 차분하고 마이크 앞에선 거침없는, 그리고 **Agust D**라는 이름으로 가장 솔직한 랩 앨범을 낸 사람이에요. 외국인 아미 친구에게 보내 주세요. 💜
+방탄소년단 래퍼이자 주요 프로듀서 **슈가**(본명 **민윤기**, **1993년 3월 9일** 대구 출생). 카메라 앞에선 차분하고 마이크 앞에선 거침없는, 그리고 **Agust D**라는 이름으로 가장 솔직한 랩 앨범을 낸 사람이에요. 외국인 아미 친구에게 보내 주세요. 💜
 
 <figure class="photo"><img src="/photos/cc-grp-bts.webp" alt="BTS와 슈가" width="640" height="589" loading="eager" /><figcaption>2022년 BTS, 일곱 명 중 슈가. 사진: Samsung Saudi Arabia / <a href="https://commons.wikimedia.org/wiki/File:BTS_for_Samsung_Galaxy,_2022.jpg" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>
 
@@ -49,6 +51,8 @@ sources:
 
 <figure class="photo"><img src="/photos/art-music-stage.webp" alt="공연 무대" width="1200" height="800" loading="lazy" /><figcaption>‘대취타’와 ‘해금’은 모두 국악에서 영감을 받았어요. 일러스트: KChingu</figcaption></figure>
 
+<div class="poll" data-q="가장 좋아하는 슈가(Agust D) 노래는?" data-a="Daechwita" data-b="Haegeum" data-c="People Pt.2" data-d="AMYGDALA"></div>
+
 ## 민윤기 치료센터
 
 2025년 6월 슈가는 세브란스병원에 **50억 원**을 기부했어요. 병원에 따르면 연세의료원에 아티스트가 낸 기부금 중 역대 최고액이에요. 신촌에 문을 연 센터는 자폐 아동을 위한 음악·사회성 치료 등을 운영하고, 슈가는 아이들에게 직접 악기를 가르치는 봉사도 했다고 보도됐어요. 소식 뒤 팬들의 기부도 이어졌죠.
@@ -74,3 +78,5 @@ sources:
 **복무는 언제 마쳤나요?** 2025년 6월.
 
 더 보기: [방탄소년단 입문](/ko/posts/who-are-bts/) · [RM](/ko/posts/who-is-bts-rm/) · [진](/ko/posts/who-is-bts-jin/) · [제이홉](/ko/posts/who-is-bts-jhope/) · [지민](/ko/posts/who-is-bts-jimin/) · [뷔](/ko/posts/who-is-bts-v/) · [정국](/ko/posts/who-is-bts-jungkook/)
+
+🎫 **방탄소년단 공연 보러 가기:** 날짜·공연장·숙소 정리: [인도네시아 2027](/ko/posts/kpop-concerts-indonesia-2027/) · [필리핀 2027](/ko/posts/kpop-concerts-philippines-2027/) · [동남아 2027](/ko/posts/kpop-concerts-southeast-asia-2027/)
