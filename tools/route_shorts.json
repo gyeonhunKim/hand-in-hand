@@ -1,0 +1,180 @@
+{
+ "rt-old-seoul-walk": {
+  "kicker": "SEOUL · 1-DAY ROUTE",
+  "accent": [
+   178,
+   52,
+   44
+  ],
+  "title": "Old Seoul in 1 day",
+  "sub": "No metro. Just walk.",
+  "meta": "5 stops · about 5 km · Wed–Sun",
+  "hook_photo": "bukchon-roofs",
+  "bgm": "acoustic",
+  "seed": 11,
+  "stops": [
+   {
+    "time": "09:00",
+    "name": "Gyeongbokgung Palace",
+    "ko": "경복궁",
+    "short": "Gyeongbokgung",
+    "photo": "gyeongbokgung",
+    "tips": [
+     "Wear hanbok, get in free",
+     "Closed on Tuesdays"
+    ],
+    "next": "15 min walk"
+   },
+   {
+    "time": "10:30",
+    "name": "Bukchon Hanok Village",
+    "ko": "북촌한옥마을",
+    "short": "Bukchon",
+    "photo": "bukchon-alley",
+    "focus": [
+     0.5,
+     0.65
+    ],
+    "tips": [
+     "Visitors 10:00–17:00 only",
+     "People live here, keep it quiet"
+    ],
+    "next": "10 min walk"
+   },
+   {
+    "time": "12:00",
+    "name": "Changdeokgung Secret Garden",
+    "ko": "창덕궁 후원",
+    "short": "Secret Garden",
+    "photo": "changdeokgung-snow",
+    "tips": [
+     "Book a garden tour slot online",
+     "Closed on Mondays"
+    ],
+    "next": "10 min walk"
+   },
+   {
+    "time": "14:00",
+    "name": "Ikseon-dong",
+    "ko": "익선동",
+    "short": "Ikseon-dong",
+    "photo": "ikseondong",
+    "tips": [
+     "Late lunch in 1920s hanok alleys",
+     "Cafés hidden inside old houses"
+    ],
+    "next": "20 min walk"
+   },
+   {
+    "time": "17:00",
+    "name": "Gwangjang Market",
+    "ko": "광장시장",
+    "short": "Gwangjang Market",
+    "photo": "gwangjang-market",
+    "tips": [
+     "Dinner: bindaetteok + mayak gimbap",
+     "Bring some cash for small stalls"
+    ]
+   }
+  ],
+  "recap_title": "Save this route",
+  "question": "Which stop would you skip?",
+  "cta": "Palace tips + map → kchingu.net"
+ },
+ "rt-busan-no-car": {
+  "kicker": "BUSAN · 1-DAY ROUTE",
+  "accent": [
+   24,
+   104,
+   168
+  ],
+  "title": "Busan in 1 day",
+  "sub": "Subway + bus only.",
+  "meta": "5 stops · temple to night beach",
+  "hook_photo": "haedong-yonggungsa",
+  "bgm": "lofi",
+  "seed": 5,
+  "stops": [
+   {
+    "time": "08:00",
+    "name": "Haedong Yonggungsa",
+    "ko": "해동용궁사",
+    "short": "Yonggungsa Temple",
+    "photo": "haedong-yonggungsa",
+    "tips": [
+     "A temple on the sea rocks, free",
+     "Bus 181 from Haeundae Station"
+    ],
+    "next": "Bus back toward Haeundae"
+   },
+   {
+    "time": "10:30",
+    "name": "Haeundae Sky Capsule",
+    "ko": "해운대 스카이캡슐",
+    "short": "Sky Capsule",
+    "photo": "haeundae-capsule",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "tips": [
+     "Mipo → Cheongsapo along the sea",
+     "Book a time slot ahead"
+    ],
+    "next": "About 1 hr by subway + bus"
+   },
+   {
+    "time": "13:30",
+    "name": "Gamcheon Culture Village",
+    "ko": "감천문화마을",
+    "short": "Gamcheon Village",
+    "photo": "gamcheon",
+    "focus": [
+     0.62,
+     0.5
+    ],
+    "tips": [
+     "Pastel houses stacked on a hill",
+     "Free, but wear comfy shoes"
+    ],
+    "next": "20 min by bus"
+   },
+   {
+    "time": "16:00",
+    "name": "Jagalchi Market",
+    "ko": "자갈치시장",
+    "short": "Jagalchi Market",
+    "photo": "jagalchi",
+    "focus": [
+     0.12,
+     0.5
+    ],
+    "tips": [
+     "Pick fish downstairs, eat it upstairs",
+     "Early dinner by the harbour"
+    ],
+    "next": "40 min by subway"
+   },
+   {
+    "time": "19:00",
+    "name": "Gwangalli Beach",
+    "ko": "광안리해수욕장",
+    "short": "Gwangalli Beach",
+    "photo": "gwangalli",
+    "tips": [
+     "Gwangan Bridge lights up after dark",
+     "Saturdays: drone show 7 & 9 pm"
+    ]
+   }
+  ],
+  "recap_title": "Save this route",
+  "question": "Temple sunrise or market dinner?",
+  "cta": "Full Busan guide → kchingu.net",
+  "hook_grid": [
+   "haedong-yonggungsa",
+   "gamcheon",
+   "haeundae-capsule",
+   "gwangalli"
+  ]
+ }
+}
