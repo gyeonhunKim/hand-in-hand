@@ -46,18 +46,41 @@ def hook(base):
     emoji(img, '⏱️', W // 2, 1500, 170)
     return img
 
-def cta(base, step):
+SHOTS = ROOT / 'promo-video/public/screens'   # bias-cup-{play,rank,setup}.jpg: kchingu.net captured with Playwright,
+                                               # idol photos blurred (34px) and win/% columns hidden (see make_pick_short docstring)
+def phone(img, name, t, y=520, w=640):
+    from PIL import Image
+    sh = Image.open(SHOTS / f'bias-cup-{name}.jpg').convert('RGB')
+    z = 1 + 0.05 * min(1, t / 3)                       # slow push-in
+    ww = int(w * z); hh = int(sh.height * ww / sh.width)
+    sh = sh.resize((ww, hh), Image.LANCZOS)
+    hh = min(hh, H - y - 40)
+    sh = sh.crop((0, 0, ww, hh))
+    m = Image.new('L', (ww, hh), 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, ww - 1, hh - 1), radius=48, fill=255)
+    x = (W - ww) // 2
+    ImageDraw.Draw(img).rounded_rectangle((x - 14, y - 14, x + ww + 14, y + hh + 14), radius=60, fill=(20, 12, 30))
+    img.paste(sh, (x, y), m)
+
+def cta(base, step, t=0):
     img = base.copy(); d = ImageDraw.Draw(img)
-    text_c(d, 360, 'That was 8 rounds.', font(F_BLACK, 96), WHITE, 9)
-    if step >= 1:
-        text_c(d, 500, 'The real one has 16', font(F_BLACK, 96), YEL, 9)
-        text_c(d, 620, "and a live fan ranking", font(F_BLACK, 80), WHITE, 8)
-    if step >= 2:
-        pill(d, 860, 'K-pop bias cup', font(F_BLACK, 70), YEL, (30, 10, 50))
-        text_c(d, 1000, 'kchingu.net', font(F_BLACK, 120), WHITE, 10)
-    if step >= 3:
-        text_c(d, 1300, 'Who did you keep?', font(F_BLACK, 100), PINK, 10)
-        emoji(img, '👇', W // 2, 1530, 130)
+    if step == 0:
+        text_c(d, 760, 'That was 8 rounds.', font(F_BLACK, 104), WHITE, 9)
+        emoji(img, '😮‍💨', W // 2, 1020, 150) if False else emoji(img, '😵', W // 2, 1020, 150)
+        return img
+    if step == 1:
+        text_c(d, 200, 'The real one:', font(F_BLACK, 96), WHITE, 9)
+        text_c(d, 320, '16 rounds', font(F_BLACK, 110), YEL, 10)
+        phone(img, 'play', t)
+    elif step == 2:
+        text_c(d, 200, '+ a live', font(F_BLACK, 96), WHITE, 9)
+        text_c(d, 320, 'fan ranking', font(F_BLACK, 110), YEL, 10)
+        phone(img, 'rank', t)
+    else:
+        text_c(d, 200, 'Who did you', font(F_BLACK, 96), WHITE, 9)
+        text_c(d, 320, 'keep? 👇'.replace(' 👇', ''), font(F_BLACK, 110), PINK, 10)
+        phone(img, 'setup', t)
+        d = ImageDraw.Draw(img)
+        pill(d, 1700, 'kchingu.net · bias cup', font(F_BLACK, 66), YEL, (30, 10, 50))
     return img
 
 def main():
@@ -76,9 +99,9 @@ def main():
     segs.append((f"Final round. Both number one right now. {g1['name']}, or {b1['name']}?",
                  lambda t, d: matchup(base, g1, b1, t, d, 8, True), 0, 'syn-riser', True))
     segs += [("That was eight rounds.", lambda t, d: cta(base, 0), 0, 'syn-scratch', False),
-             ("The real one has sixteen, and a live fan ranking.", lambda t, d: cta(base, 1), 0, 'whoosh', False),
-             ("It's the K-pop bias cup on kchingu dot net.", lambda t, d: cta(base, 2), 0, 'syn-pop', False),
-             ("So, who did you keep? Comment below!", lambda t, d: cta(base, 3), 2.0, 'syn-ding', False)]
+             ("The real one has sixteen rounds.", lambda t, d: cta(base, 1, t), 1.8, 'whoosh', True),
+             ("Plus a live fan ranking. It's the K-pop bias cup on kchingu dot net.", lambda t, d: cta(base, 2, t), 0, 'syn-pop', True),
+             ("So, who did you keep? Comment below!", lambda t, d: cta(base, 3, t), 2.2, 'syn-ding', True)]
     vo = tts_all([s[0] for s in segs], a.voice, 1.2)
     tmp = pathlib.Path(tempfile.mkdtemp()); n = 0
     durs = [max(len(v) / SR + 0.12, m) for v, (_, _, m, _, _) in zip(vo, segs)]
