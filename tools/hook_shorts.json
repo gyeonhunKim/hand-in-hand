@@ -1352,5 +1352,166 @@
     "min": 3.0
    }
   ]
+ },
+ "hx-pov-2am-seoul": {
+  "speed": 1.08,
+  "bgm": "w51-seoul-first-trip.wav",
+  "beats": [
+   {
+    "hook": true,
+    "vid": "promo-video/public/clips/grok-host-shock-phone-night.mp4",
+    "vid_at": 0,
+    "dark": 0.12,
+    "cap": "POV: it's *2am* in Seoul and you're *starving*",
+    "vo": "P.O.V. It's 2 a.m. in Seoul, and you're starving.",
+    "cap_y": 1450,
+    "min": 2.4
+   },
+   {
+    "bg": "art-ai-convenience-store-surprise.webp",
+    "dark": 0.25,
+    "cap": "Step 1: the convenience store is *open.* Of course it is.",
+    "vo": "Step one. The convenience store is open. Of course it is.",
+    "cap_y": 1450
+   },
+   {
+    "bg": "art-ai-store-ramen-rain-window.webp",
+    "dark": 0.25,
+    "cap": "Cup ramyeon + *free hot water* + a seat by the window",
+    "vo": "Grab a cup of ramyeon. The hot water is free, and there's a seat by the window.",
+    "cap_y": 1450
+   },
+   {
+    "bg": "art-ai-store-ramen-rain-window.webp",
+    "blur": true,
+    "dark": 0.45,
+    "big": {
+     "card": [
+      "삼각김밥",
+      "samgak gimbap"
+     ]
+    },
+    "cap": "Add a *triangle kimbap.* Under 2,000 won.",
+    "vo": "Add a triangle kimbap. {삼각김밥}. Usually under two thousand won."
+   },
+   {
+    "bg": "kto-chicken.webp",
+    "dark": 0.3,
+    "cap": "Still hungry? In many areas *fried chicken* still delivers.",
+    "vo": "Still hungry? In a lot of neighborhoods, fried chicken still delivers at this hour.",
+    "cap_y": 1450
+   },
+   {
+    "bg": "art-ai-kbbq-scissors.webp",
+    "blur": true,
+    "dark": 0.45,
+    "big": {
+     "card": [
+      "물은 셀프",
+      "mul-eun selpeu"
+     ]
+    },
+    "cap": "Lunch tomorrow: water is *self-serve,* side dishes *refill free*",
+    "vo": "And at lunch tomorrow? Water is self-serve. {물은 셀프}. And side dishes usually refill for free."
+   },
+   {
+    "vid": "promo-video/public/clips/grok-host-shock-phone-night.mp4",
+    "vid_at": 3.0,
+    "dark": 0.2,
+    "cap": "So, 2am in Seoul: *ramyeon* or *chicken?*",
+    "vo": "So. 2 a.m. in Seoul. Ramyeon, or chicken?",
+    "cap_y": 1450,
+    "min": 2.8
+   }
+  ]
+ },
+ "hx-korea-vs-europe": {
+  "speed": 1.1,
+  "bgm": "w50-christmas-korea-hungary.wav",
+  "beats": [
+   {
+    "hook": true,
+    "vid": "promo-video/public/clips/grok-host-airport-confused.mp4",
+    "vid_at": 0,
+    "dark": 0.12,
+    "cap": "POV: you moved from *Seoul* to *Europe.* Who does it better?",
+    "vo": "P.O.V. You just moved from Seoul to Europe. So, who does it better?",
+    "cap_y": 1450,
+    "min": 2.6
+   },
+   {
+    "bg": "art-ai-convenience-store-surprise.webp",
+    "blur": true,
+    "dark": 0.45,
+    "big": {
+     "card": [
+      "KR 1 : 0 EU",
+      "Round 1 · Sunday"
+     ]
+    },
+    "cap": "Sunday in Germany? Most shops *closed.* Seoul? *Open.*",
+    "vo": "Round one. Sunday. In Germany, most shops are closed. In Seoul? Open. Point Korea."
+   },
+   {
+    "bg": "art-ai-kbbq-scissors.webp",
+    "blur": true,
+    "dark": 0.45,
+    "big": {
+     "card": [
+      "KR 2 : 0 EU",
+      "Round 2 · Water"
+     ]
+    },
+    "cap": "Restaurant water: *free* in Korea. In much of Europe, *you pay.*",
+    "vo": "Round two. Water. Free at restaurants in Korea. In a lot of Europe, you pay for it. Point Korea."
+   },
+   {
+    "bg": "art-ai-budapest-ramen-window.webp",
+    "blur": true,
+    "dark": 0.45,
+    "big": {
+     "card": [
+      "KR 2 : 1 EU",
+      "Round 3 · Holidays"
+     ]
+    },
+    "cap": "Paid leave: EU minimum *4 weeks.* Korea starts at *15 days.*",
+    "vo": "Round three. Holidays. The E.U. guarantees at least four weeks of paid leave. In Korea, it starts at fifteen days. Point Europe."
+   },
+   {
+    "bg": "art-ai-subway-gate-tap-4x5.webp",
+    "blur": true,
+    "dark": 0.45,
+    "big": {
+     "card": [
+      "KR 3 : 1 EU",
+      "Round 4 · Toilets"
+     ]
+    },
+    "cap": "Subway toilets: *free* in Seoul. Many European stations? *Pay to pee.*",
+    "vo": "Round four. Public toilets. Free in Seoul subway stations. In many European stations? Pay to pee. Point Korea."
+   },
+   {
+    "bg": "art-ai-budapest-ramen-window.webp",
+    "dark": 0.3,
+    "big": {
+     "card": [
+      "KR 3 : 2 EU",
+      "Round 5 · Old towns"
+     ]
+    },
+    "cap": "Dinner on a *500-year-old* street? Point *Europe.*",
+    "vo": "Round five. Grabbing dinner on a street that's five hundred years old? Point Europe."
+   },
+   {
+    "vid": "promo-video/public/clips/grok-host-airport-confused.mp4",
+    "vid_at": 3.0,
+    "dark": 0.2,
+    "cap": "Korea *3,* Europe *2.* Fair, or *totally wrong?*",
+    "vo": "Korea three, Europe two. Fair? Or totally wrong?",
+    "cap_y": 1450,
+    "min": 2.8
+   }
+  ]
  }
 }
