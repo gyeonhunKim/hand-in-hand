@@ -1,7 +1,7 @@
 ---
-// Home: "My favourites". Uses the `fav` list from My KChingu (browser storage, synced to the account after Google sign-in).
-// Nobody picked yet → a one-tap group picker. Picked → next birthdays, events in Korea and new posts for those groups,
-// loaded from /data/fav-<lang>.json. Nobody picked → latest headlines of all groups ("K-pop news now") above the picker. No login needed.
+// Home news box. Uses the `fav` list from My KChingu (browser storage, synced to the account after Google sign-in).
+// Owner 12-10: keep it short. Always one list of 6 headlines from /data/fav-<lang>.json: all groups, or only the followed ones.
+// Groups are picked in a popup (<dialog>). Per-group birthdays/events/posts live on the artist hubs and /me/, not here. No login needed.
 import groupsData from '../data/idol-groups.json';
 import { href, type Lang } from '../i18n/ui';
 import { mk } from '../i18n/tr';
@@ -10,9 +10,9 @@ const { lang } = Astro.props; const tx = mk(lang); const ko = lang === 'ko';
 const groups = [...(groupsData as any)['boy-groups'], ...(groupsData as any)['girl-groups']].map((g: any) => ({ id: g.id, n: ko ? g.ko : g.name }));
 const T = {
   pick: tx('Pick your favourite groups', '최애 그룹을 골라 보세요'),
-  pickLead: tx('Tap one or more. Home then shows their birthdays, events in Korea and new posts first. Saved in this browser; sign in to keep it on every device.', '하나 이상 눌러 보세요. 홈에 최애의 생일, 한국 이벤트, 새 글이 먼저 보여요. 이 브라우저에 저장되고, 로그인하면 모든 기기에서 이어져요.'),
+  pickLead: tx('Tap one or more. The news box then shows only their headlines. Saved in this browser; sign in to keep it on every device.', '하나 이상 눌러 보세요. 소식 칸에 그 그룹 소식만 보여요. 이 브라우저에 저장되고, 로그인하면 모든 기기에서 이어져요.'),
   more: tx('All groups', '전체 그룹'),
-  mine: tx('My favourites', '내 최애'),
+  mine: tx('My groups’ news', '내 최애 소식'),
   edit: tx('Edit', '편집'),
   bday: tx('Next birthday', '다음 생일'),
   today: tx('Birthday today! 🎂', '오늘 생일! 🎂'),
@@ -30,21 +30,23 @@ const T = {
   mail: tx("📬 Get your groups' news by email every Monday", '📬 내 최애 소식, 매주 월요일 이메일로 받기'),
   mailNote: tx('Only when there is news. Unsubscribe any time.', '소식이 있을 때만 보내요. 언제든 해지할 수 있어요.'),
   hot: tx('K-pop news now', 'K팝 실시간 소식'),
+  follow: tx('Follow groups', '그룹 팔로우'),
+  close: tx('Close', '닫기'),
+  mailShort: tx('📬 Weekly email', '📬 매주 이메일로 받기'),
   hotPick: tx('💜 Follow your groups to see only their news, sorted by group:', '💜 최애 그룹을 팔로우하면 그 그룹 소식만 모아 보여 줘요:'),
   newsNote: tx('Headlines link to the original article. Collected automatically from news sites and official YouTube channels.', '제목을 누르면 원문으로 가요. 뉴스 사이트와 공식 유튜브 채널에서 자동으로 모아요.'),
 };
 ---
-<section class="favh" id="favh" data-src={`/data/fav-${lang}.json`} data-vote={href(lang, 'kpop-bias-game/')} data-me={href(lang, 'me/')} data-t={JSON.stringify(T)} data-groups={JSON.stringify(groups)} hidden>
-  <div class="fh-head"><h2 data-fh-title></h2><button type="button" class="fh-edit" data-fh-edit hidden>{T.edit}</button></div>
-  <div class="fh-hot" data-fh-hot hidden></div>
-  <div data-fh-pick hidden>
+<section class="favh" id="favh" data-src={`/data/fav-${lang}.json`} data-t={JSON.stringify(T)} data-groups={JSON.stringify(groups)} hidden>
+  <div class="fh-head"><h2 data-fh-title></h2><button type="button" class="fh-open" data-fh-open aria-haspopup="dialog"></button></div>
+  <div class="fh-hot" data-fh-hot></div>
+  <p class="fh-note" data-fh-note hidden>{T.newsNote} <a href={href(lang, 'me/#me-account')}>{T.mailShort}</a></p>
+  <dialog class="fh-dlg" data-fh-dlg aria-labelledby="fh-dlg-h">
+    <div class="fh-dhead"><h3 id="fh-dlg-h">{T.pick}</h3><button type="button" class="fh-x" data-fh-close aria-label={T.close}>✕</button></div>
     <p class="fh-lead">{T.pickLead}</p>
     <div class="fh-chips" data-fh-chips></div>
-    <p class="fh-row"><button type="button" class="fh-link" data-fh-more>{T.more}</button> <button type="button" class="fh-done" data-fh-done hidden>{T.done}</button></p>
-  </div>
-  <div class="fh-cards" data-fh-cards></div>
-  <p class="fh-note" data-fh-note hidden>{T.newsNote}</p>
-  <a class="fh-mail" data-fh-mail href={href(lang, 'me/#me-account')} hidden><b>{T.mail}</b><small>{T.mailNote}</small></a>
+    <p class="fh-row"><button type="button" class="fh-done" data-fh-close>{T.done}</button></p>
+  </dialog>
 </section>
 <script>
   import { load, toggleFav } from '../lib/me-client';
@@ -53,63 +55,38 @@ const T = {
     const T = JSON.parse(box.dataset.t!); const G: { id: string; n: string }[] = JSON.parse(box.dataset.groups!);
     const q = <E extends Element = HTMLElement>(s: string) => box.querySelector(s) as unknown as E;
     const esc = (s: string) => s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]!));
-    let data: Record<string, any> | null = null; let editing = false; let all = false;
-    const md = () => { const d = new Date(); return `${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
-    const iso = () => { const d = new Date(); return `${d.getFullYear()}-${md()}`; };
+    const md2 = (x: string) => `${+x.slice(5, 7)}/${+x.slice(8, 10)}`;
+    let data: Record<string, any> | null = null;
     const getData = async () => data ?? (data = await fetch(box.dataset.src!).then((r) => r.ok ? r.json() : {}).catch(() => ({})));
-    function chips(fav: string[]) {
-      const list = all || editing ? G : G.slice(0, 12);
-      const order = [...list.filter((g) => fav.includes(g.id)), ...list.filter((g) => !fav.includes(g.id))];
-      q('[data-fh-chips]').innerHTML = order.map((g) => `<button type="button" data-g="${g.id}" aria-pressed="${fav.includes(g.id)}">${esc(g.n)}</button>`).join('');
-      q('[data-fh-more]').hidden = all || editing;
-    }
-    async function render() {
+    const dlg = q<HTMLDialogElement>('[data-fh-dlg]');
+    function chips() {
       const fav = load().fav || [];
-      box!.hidden = false;
-      const picking = !fav.length || editing;
-      q('[data-fh-title]').textContent = fav.length ? `💜 ${T.mine}` : `💜 ${T.pick}`;
-      q('[data-fh-pick]').hidden = !picking; q('[data-fh-edit]').hidden = !fav.length || editing; q('[data-fh-done]').hidden = !editing;
-      if (picking) chips(fav);
-      q('[data-fh-note]').hidden = q('[data-fh-mail]').hidden = !fav.length;
-      const d = await getData();
-      // Nobody followed yet: show the latest headlines of all groups first, so the news zone is visible to everyone.
-      const hot = q('[data-fh-hot]'); hot.hidden = !!fav.length;
-      if (!fav.length) {
-        q('[data-fh-title]').textContent = `📰 ${T.hot}`;
-        const seenU = new Set<string>(); const all: any[] = [];
-        for (const [id, g] of Object.entries<any>(d)) for (const i of g.news || []) if (i.k !== 'v' && !seenU.has(i.u)) { seenU.add(i.u); all.push({ ...i, g: g.n, id }); }
-        all.sort((a, b) => b.d.localeCompare(a.d));
-        const md2 = (x: string) => `${+x.slice(5, 7)}/${+x.slice(8, 10)}`;
-        hot.innerHTML = all.length ? `<ul class="fh-nw">${all.slice(0, 6).map((i) => `<li><a href="${esc(i.u)}" target="_blank" rel="noopener nofollow">${esc(i.t)}</a><small><span class="fh-tag g">${esc(i.g)}</span>${esc(i.s)} · ${md2(i.d)}</small></li>`).join('')}</ul><p class="fh-lead">${T.hotPick}</p>` : `<p class="fh-lead">${T.hotPick}</p>`;
-        q('[data-fh-pick] .fh-lead').hidden = true;
-        q('[data-fh-cards]').innerHTML = ''; return;
-      }
-      q('[data-fh-pick] .fh-lead').hidden = false; const today = md(); const now = iso();
-      q('[data-fh-cards]').innerHTML = fav.filter((id) => d[id]).map((id) => {
-        const g = d[id];
-        const bs = [...g.b].sort((a: any, b: any) => a.d.localeCompare(b.d));
-        const bToday = bs.filter((b: any) => b.d === today); const bNext = bs.find((b: any) => b.d > today) ?? bs[0];
-        const bday = bToday.length ? `<p class="fh-b on">${T.today} <b>${esc(bToday.map((b: any) => b.n).join(', '))}</b></p>`
-          : bNext ? `<p class="fh-b">${T.bday}: <b>${esc(bNext.n)}</b> · ${bNext.d.replace('-', '/')}</p>` : '';
-        const ev = g.e.filter((e: any) => e.e >= now).slice(0, 2);
-        const evs = ev.length ? `<p class="fh-sub">${T.events}</p><ul class="fh-ev">${ev.map((e: any) => `<li><b>${e.s.slice(5).replace('-', '/')}${e.e !== e.s ? '–' + e.e.slice(5).replace('-', '/') : ''}</b> ${esc(e.t)}${e.p ? ` <small>· ${esc(e.p)}</small>` : ''}</li>`).join('')}</ul>` : '';
-        const ps = g.p.length ? `<ul class="fh-ps">${g.p.map((p: any) => `<li><a href="${esc(p.u)}"><img src="${esc(p.i)}" alt="" loading="lazy" width="56" height="42" /><span>${esc(p.t)}</span></a></li>`).join('')}</ul>` : `<p class="fh-none">${T.none}</p>`;
-        // Latest news: up to 4 rows (at most 2 videos so headlines are not pushed out), 2 lines each.
-        let nv = 0; const nws = (g.news || []).filter((i: any) => i.k !== 'v' || nv++ < 2).slice(0, 4);
-        const md2 = (d: string) => `${+d.slice(5, 7)}/${+d.slice(8, 10)}`;
-        const news = `<p class="fh-sub">📰 ${T.news}</p>` + (nws.length ? `<ul class="fh-nw">${nws.map((i: any) => `<li><a href="${esc(i.u)}" target="_blank" rel="noopener nofollow">${esc(i.t)}</a><small>${i.k === 'v' ? `<span class="fh-tag v">▶ ${T.video}</span>` : ''}${esc(i.s)} · ${md2(i.d)}</small></li>`).join('')}</ul>` : `<p class="fh-none">${T.noNews}</p>`)
-          + (g.hub && (g.news || []).length > nws.length ? `<p class="fh-all"><a href="${esc(g.hub)}#news">${T.allNews} →</a></p>` : '');
-        const sns = g.sns || {}; const snsL: [string, string][] = [['weverse', 'Weverse'], ['x', 'X'], ['instagram', 'Instagram'], ['youtube', 'YouTube']];
-        const snsRow = snsL.filter(([k]) => sns[k]).map(([k, n]) => `<a href="${esc(sns[k])}" target="_blank" rel="noopener nofollow">${n}</a>`).join('');
-        const official = snsRow ? `<p class="fh-sns"><span>${T.official}</span>${snsRow}</p>` : '';
-        const links = [g.prof ? `<a href="${esc(g.prof)}">${T.profile}</a>` : '', `<a href="${box!.dataset.vote}#${id}">👑 ${T.vote}</a>`].filter(Boolean).join(' · ');
-        return `<article class="fh-card"><h3>${esc(g.n)}</h3>${bday}${news}${official}${evs}<p class="fh-sub">${T.posts}</p>${ps}<p class="fh-links">${links}</p></article>`;
-      }).join('');
+      q('[data-fh-chips]').innerHTML = G.map((g) => `<button type="button" data-g="${g.id}" aria-pressed="${fav.includes(g.id)}">${esc(g.n)}</button>`).join('');
     }
-    q('[data-fh-chips]').addEventListener('click', (e) => { const b = (e.target as Element).closest<HTMLButtonElement>('[data-g]'); if (!b) return; toggleFav(b.dataset.g!); if (!editing && load().fav.length) editing = true; render(); });
-    q('[data-fh-more]').addEventListener('click', () => { all = true; render(); });
-    q('[data-fh-edit]').addEventListener('click', () => { editing = true; render(); });
-    q('[data-fh-done]').addEventListener('click', () => { editing = false; all = false; render(); });
+    // One short headline list (owner, 12-10): all groups, or only the followed groups. Picking happens in a popup.
+    async function render() {
+      const fav: string[] = load().fav || [];
+      box!.hidden = false;
+      q('[data-fh-title]').textContent = fav.length ? `📰 ${T.mine}` : `📰 ${T.hot}`;
+      q('[data-fh-open]').textContent = fav.length ? `⭐ ${T.edit} (${fav.length})` : `⭐ ${T.follow}`;
+      q('[data-fh-note]').hidden = !fav.length;
+      const d = await getData();
+      const ids = fav.length ? fav.filter((id) => d[id]) : Object.keys(d);
+      // Per group, newest first; then take round-robin so one busy group (e.g. BTS) does not fill all 6 rows.
+      const seenU = new Set<string>(); const lists = ids.map((id) => (d[id].news || []).filter((i: any) => i.k !== 'v').map((i: any) => ({ ...i, g: d[id].n })).sort((a: any, b: any) => b.d.localeCompare(a.d)));
+      const items: any[] = [];
+      for (let r = 0; items.length < 6 && lists.some((l) => l.length); r++) for (const l of lists) { while (l.length && seenU.has(l[0].u)) l.shift(); const i = l.shift(); if (i && items.length < 6) { seenU.add(i.u); items.push(i); } }
+      if (!fav.length) { items.length = 0; seenU.clear(); for (const id of ids) for (const i of d[id].news || []) if (i.k !== 'v' && !seenU.has(i.u)) { seenU.add(i.u); items.push({ ...i, g: d[id].n }); } }
+      items.sort((a, b) => b.d.localeCompare(a.d));
+      q('[data-fh-hot]').innerHTML = items.length
+        ? `<ul class="fh-nw">${items.slice(0, 6).map((i) => `<li><a href="${esc(i.u)}" target="_blank" rel="noopener nofollow">${esc(i.t)}</a><small><span class="fh-tag">${esc(i.g)}</span>${esc(i.s)} · ${md2(i.d)}</small></li>`).join('')}</ul>`
+        : `<p class="fh-lead">${T.noNews}</p>`;
+    }
+    q('[data-fh-open]').addEventListener('click', () => { chips(); if (dlg.showModal) dlg.showModal(); else dlg.setAttribute('open', ''); });
+    box.querySelectorAll('[data-fh-close]').forEach((b) => b.addEventListener('click', () => dlg.close ? dlg.close() : dlg.removeAttribute('open')));
+    dlg.addEventListener('click', (e) => { if (e.target === dlg) dlg.close(); }); // tap outside closes
+    dlg.addEventListener('close', () => render());
+    q('[data-fh-chips]').addEventListener('click', (e) => { const b = (e.target as Element).closest<HTMLButtonElement>('[data-g]'); if (!b) return; toggleFav(b.dataset.g!); chips(); });
     window.addEventListener('kchingu-me', () => render());
     render();
   }
@@ -118,44 +95,24 @@ const T = {
   .favh { margin: 26px 0 0; padding: 16px 18px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--panel); }
   .fh-head { display:flex; align-items:center; gap:10px; }
   .fh-head h2 { margin:0; font-size:1.2rem; }
-  .fh-edit, .fh-link, .fh-done { margin-left:auto; border:0; background:none; color: var(--accent); font-weight:700; cursor:pointer; font-size:.9rem; padding:8px 4px; }
-  .fh-link { margin-left:0; } .fh-done { background: var(--accent); color:#fff; border-radius:999px; padding:8px 16px; }
+  .fh-open { margin-left:auto; flex:none; border:1.5px solid var(--line); background:#fff; color: var(--text); border-radius:999px; font-weight:700; cursor:pointer; font-size:.85rem; padding:6px 12px; min-height:36px; }
+  .fh-open:hover { border-color: var(--accent); color: var(--accent); }
+  .fh-done { margin-left:auto; border:0; background: var(--accent); color:#fff; border-radius:999px; padding:10px 22px; font-weight:700; cursor:pointer; font-size:.95rem; }
+  .fh-dlg { width:min(520px, calc(100vw - 24px)); max-height:min(80vh, 640px); border:0; border-radius:18px; padding:18px; box-shadow:0 20px 60px rgba(0,0,0,.25); }
+  .fh-dlg::backdrop { background: rgba(20,20,30,.45); }
+  .fh-dhead { display:flex; align-items:center; gap:10px; } .fh-dhead h3 { margin:0; font-size:1.15rem; }
+  .fh-x { margin-left:auto; border:0; background:none; font-size:1.2rem; cursor:pointer; padding:6px 10px; color: var(--muted); }
+  .fh-row { position:sticky; bottom:-18px; background:#fff; padding:10px 0 0; }
   .fh-lead { color: var(--muted); font-size:.9rem; margin:6px 0 10px; }
-  .fh-row { display:flex; align-items:center; gap:10px; margin:8px 0 0; }
+  .fh-row { display:flex; align-items:center; gap:10px; margin:12px 0 0; }
   .fh-chips { display:flex; flex-wrap:wrap; gap:8px; }
   .fh-chips :global(button) { min-height:40px; padding:8px 14px; border-radius:999px; border:1.5px solid var(--line); background:#fff; font-weight:700; font-size:.9rem; cursor:pointer; color: var(--text); }
   .fh-chips :global(button[aria-pressed="true"]) { background: var(--accent); border-color: var(--accent); color:#fff; }
-  .fh-cards { display:grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap:12px; margin-top:12px; }
-  .fh-cards:empty { display:none; }
-  .fh-cards :global(.fh-card) { border:1px solid var(--line); border-radius:14px; padding:12px 14px; background: var(--bg); }
-  .fh-cards :global(h3) { margin:0 0 6px; font-size:1.1rem; }
-  .fh-cards :global(.fh-b) { margin:0 0 6px; font-size:.9rem; } .fh-cards :global(.fh-b.on) { color: var(--accent); font-weight:700; }
-  .fh-cards :global(.fh-sub) { margin:10px 0 4px; font-size:.72rem; font-weight:800; letter-spacing:.04em; text-transform:uppercase; color: var(--muted); }
-  .fh-cards :global(ul) { list-style:none; margin:0; padding:0; display:grid; gap:6px; }
-  .fh-cards :global(.fh-ev li) { font-size:.88rem; } .fh-cards :global(.fh-ev small) { color: var(--muted); }
-  .fh-cards :global(.fh-ps a) { display:flex; gap:10px; align-items:center; color: var(--text); text-decoration:none; font-size:.88rem; font-weight:600; line-height:1.35; }
-  .fh-cards :global(.fh-ps a:hover span) { color: var(--accent); }
-  .fh-cards :global(.fh-ps img) { width:56px; height:42px; object-fit:cover; border-radius:8px; flex:none; background: var(--bg2); }
-  .fh-cards :global(.fh-ps span) { display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
-  .fh-cards :global(.fh-none) { color: var(--muted); font-size:.88rem; margin:0; }
-  .fh-cards :global(.fh-nw li) { padding:6px 0; border-top:1px solid var(--line); } .fh-cards :global(.fh-nw li:first-child) { border-top:0; padding-top:0; }
-  .fh-cards :global(.fh-nw a) { color: var(--text); text-decoration:none; font-weight:600; font-size:.9rem; line-height:1.35; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
-  .fh-cards :global(.fh-nw a:hover) { color: var(--accent); }
-  .fh-cards :global(.fh-nw small) { display:block; color: var(--muted); font-size:.76rem; margin-top:2px; }
-  .fh-cards :global(.fh-tag) { display:inline-block; font-weight:800; font-size:.7rem; border-radius:5px; padding:0 5px; margin-right:5px; }
-  .fh-cards :global(.fh-tag.v) { background:#fde8e8; color:#c4302b; }
-  .fh-cards :global(.fh-all) { margin:6px 0 0; font-size:.85rem; font-weight:700; }
-  .fh-cards :global(.fh-sns) { display:flex; flex-wrap:wrap; gap:6px; align-items:center; margin:8px 0 0; font-size:.78rem; }
-  .fh-cards :global(.fh-sns span) { color: var(--muted); font-weight:700; }
-  .fh-cards :global(.fh-sns a) { border:1px solid var(--line); background:#fff; border-radius:999px; padding:3px 10px; text-decoration:none; font-weight:700; color: var(--text); }
   .fh-hot :global(.fh-nw) { list-style:none; margin:10px 0 4px; padding:0; display:grid; grid-template-columns:repeat(auto-fill, minmax(300px, 1fr)); column-gap:22px; }
   .fh-hot :global(.fh-nw li) { padding:8px 0; border-bottom:1px solid var(--line); }
   .fh-hot :global(.fh-nw a) { color: var(--text); text-decoration:none; font-weight:600; font-size:.92rem; line-height:1.35; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
   .fh-hot :global(.fh-nw a:hover) { color: var(--accent); }
   .fh-hot :global(.fh-nw small) { display:block; color: var(--muted); font-size:.76rem; margin-top:2px; }
   .fh-hot :global(.fh-tag) { display:inline-block; font-weight:800; font-size:.7rem; border-radius:5px; padding:0 5px; margin-right:5px; background: var(--accent-soft); color: var(--accent); }
-  .fh-note { color: var(--muted); font-size:.78rem; margin:10px 0 0; }
-  .fh-mail { display:flex; flex-direction:column; gap:2px; margin-top:12px; padding:12px 14px; border:1.5px solid var(--accent); border-radius:14px; text-decoration:none; color: var(--text); background:#fff; }
-  .fh-mail small { color: var(--muted); } .fh-mail[hidden] { display:none; }
-  .fh-cards :global(.fh-links) { margin:10px 0 0; font-size:.88rem; font-weight:700; }
+  .fh-note { color: var(--muted); font-size:.78rem; margin:10px 0 0; } .fh-note a { font-weight:700; }
 </style>
