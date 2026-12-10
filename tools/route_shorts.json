@@ -8,7 +8,7 @@
   ],
   "title": "Old Seoul in 1 day",
   "sub": "No metro. Just walk.",
-  "meta": "5 stops · about 5 km · Wed–Sun",
+  "meta": "4 stops · about 3 km · Wed–Sun",
   "hook_photo": "bukchon-roofs",
   "bgm": "acoustic",
   "seed": 11,
@@ -26,7 +26,7 @@
     "next": "15 min walk"
    },
    {
-    "time": "10:30",
+    "time": "11:00",
     "name": "Bukchon Hanok Village",
     "ko": "북촌한옥마을",
     "short": "Bukchon",
@@ -42,7 +42,7 @@
     "next": "10 min walk"
    },
    {
-    "time": "12:00",
+    "time": "13:00",
     "name": "Changdeokgung Secret Garden",
     "ko": "창덕궁 후원",
     "short": "Secret Garden",
@@ -54,32 +54,21 @@
     "next": "10 min walk"
    },
    {
-    "time": "14:00",
+    "time": "16:00",
     "name": "Ikseon-dong",
     "ko": "익선동",
     "short": "Ikseon-dong",
     "photo": "ikseondong",
     "tips": [
-     "Late lunch in 1920s hanok alleys",
-     "Cafés hidden inside old houses"
-    ],
-    "next": "20 min walk"
-   },
-   {
-    "time": "17:00",
-    "name": "Gwangjang Market",
-    "ko": "광장시장",
-    "short": "Gwangjang Market",
-    "photo": "gwangjang-market",
-    "tips": [
-     "Dinner: bindaetteok + mayak gimbap",
-     "Bring some cash for small stalls"
+     "Hanok cafés + dinner in 1920s alleys",
+     "Prettiest just after sunset"
     ]
    }
   ],
   "recap_title": "Save this route",
   "question": "Which stop would you skip?",
-  "cta": "Palace tips + map → kchingu.net"
+  "cta": "Palace tips + map → kchingu.net",
+  "stop_dur": 3.6
  },
  "rt-busan-no-car": {
   "kicker": "BUSAN · 1-DAY ROUTE",
