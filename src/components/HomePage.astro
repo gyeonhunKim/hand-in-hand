@@ -53,7 +53,7 @@ const sec = {
 };
 // Our series: a small row of links, so returning readers find each series.
 const seriesDefs = [
-  { s: 'idoltrip', icon: '🎒', to: 'idol-trips/' }, { s: 'hot', icon: '🔥', to: 'hot/' }, { s: 'top5', icon: '🏆', to: 'top5/' }, { s: 'local', icon: '🧭', to: 'local/' }, { s: 'europe', icon: '🌍', to: 'from-europe/' },
+  { s: 'beyond', icon: '✨', to: 'beyond/' }, { s: 'idoltrip', icon: '🎒', to: 'idol-trips/' }, { s: 'hot', icon: '🔥', to: 'hot/' }, { s: 'top5', icon: '🏆', to: 'top5/' }, { s: 'local', icon: '🧭', to: 'local/' }, { s: 'europe', icon: '🌍', to: 'from-europe/' },
 ];
 const seriesRow = seriesDefs.map((x) => { const list = posts.filter((p: any) => p.data.series === x.s); return { ...x, n: list.length, name: t.topics[x.s as 'top5'], last: list[0]?.data.title ?? '' }; }).filter((x) => x.n);
 // "Most loved" (owner, 12-06): tabs per section, always 5 posts each. Ranked by reactions + comments from /api/popular;
