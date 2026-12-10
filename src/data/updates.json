@@ -1,6 +1,7 @@
 {
  "_note": "Reader-facing site updates (newest first). Shown in the footer (latest one) and on /updates/. en + ko required; other languages optional (fall back to en). link = path without language prefix.",
  "items": [
+  {"date": "2026-12-10", "link": "posts/kpop-comeback-cycle-explained/", "en": "New: why K-pop fans know everything first. The comeback machine decoded, from the schedule poster and teasers to the 6 PM KST drop, first-week sales and the 1st win, with the fan words for each step and a time-zone table", "ko": "새 글: K팝 팬은 왜 모든 걸 먼저 알까. 스케줄러와 티저부터 오후 6시 발매, 초동, 첫 1위까지 컴백 과정 해부, 단계별 팬 용어와 해외 시차표"},
   {"date": "2026-12-10", "link": "beyond/", "en": "New series hub: Korea, Beyond the Ordinary. A day in Seoul on $10, 9 Korean words English can't translate, and a Joseon scholar who wakes up in 2026 Seoul", "ko": "새 시리즈 모음: 뻔하지 않은 한국. 서울 10달러로 하루 버티기, 영어로 번역 안 되는 한국어 9개, 2026년 서울에서 깨어난 조선 선비"},
   {"date": "2026-12-10", "link": "artist/", "en": "New: follow your groups. Tap 🤍 Follow on a group page and home shows their latest news in two lines (headlines from news sites + new official YouTube videos, linked to the original), plus official Weverse/X/Instagram buttons. Optional weekly email on My KChingu", "ko": "새 기능: 최애 그룹 팔로우. 그룹 페이지에서 🤍 팔로우를 누르면 홈에 최신 소식이 2줄로 떠요(뉴스 헤드라인과 공식 유튜브 새 영상, 원문 링크). 공식 위버스·X·인스타 바로가기도 있어요. 원하면 내 KChingu에서 매주 이메일로도 받아요"},
     {
