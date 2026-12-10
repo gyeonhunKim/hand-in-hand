@@ -89,6 +89,7 @@ sources:
 - [한국 약국 필수템](/ko/posts/korean-pharmacy-must-buys/)
 - [다이소 꿀템](/ko/posts/daiso-korea-best-items/)
 - [다이소 화장품 가이드](/ko/posts/daiso-korea-beauty-guide/)
+- [귀국 후엔? 올리브영 글로벌 가입 방법과 신규 혜택](/ko/posts/olive-young-global-sign-up-guide/)
 
 <div class="kcorner">
 
