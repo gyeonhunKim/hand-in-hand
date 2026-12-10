@@ -267,6 +267,22 @@
         "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "year": "2022"
       }
+    },
+    {
+      "id": "cortis",
+      "name": "CORTIS",
+      "ko": "코르티스",
+      "fandom": "COER",
+      "debut": 2025,
+      "post": "who-is-cortis",
+      "photo": {
+        "src": "/photos/cc-grp-cortis.webp",
+        "author": "SBS Radio 에라오",
+        "file": "https://commons.wikimedia.org/wiki/File:CORTIS_at_Cultwo_Show_in_20250914.png",
+        "licence": "CC BY 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "year": "2025"
+      }
     }
   ],
   "girl-groups": [
