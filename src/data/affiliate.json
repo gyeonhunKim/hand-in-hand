@@ -1,0 +1,11 @@
+{
+ "_note": "Travelpayouts tracked links (no Drive script: Chrome's Abusive Experience check failed it on 12-09). After `astro build`, tools/affiliate-links.mjs rewrites every href to these shops in dist/ into https://tp.media/r?marker&trs&p&u&campaign_id. Fill trs (project id) and each program's p + campaign_id from one link made in the Travelpayouts dashboard (Tools > Links). A program without p/campaign_id stays a plain link. The marker is public (it is in every tracked link); never put the API token here.",
+ "marker": "609741",
+ "trs": "",
+ "programs": {
+  "klook.com": { "p": "", "campaign_id": "" },
+  "airalo.com": { "p": "", "campaign_id": "" },
+  "trip.com": { "p": "", "campaign_id": "" },
+  "kkday.com": { "p": "", "campaign_id": "" }
+ }
+}
