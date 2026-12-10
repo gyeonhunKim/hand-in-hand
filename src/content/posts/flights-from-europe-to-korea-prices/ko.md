@@ -79,6 +79,8 @@ sources:
 
 한국 연휴도 봐야 해요. **설**(2027년 2월 6\~9일)과 **추석**(2027년 9월 14\~16일) 즈음엔 항공권과 국내 기차가 꽉 차요. [2027 한국 공휴일](/ko/posts/korean-public-holidays-2027/) · [한국 여행 가기 좋은 때](/ko/posts/best-time-to-visit-korea/)
 
+<figure class="photo"><img src="/photos/art-ai-europe-korea-flight.webp" alt="유럽 구시가지에서 한국 한옥까지, 비행기로" width="940" height="529" loading="lazy" decoding="async" /><figcaption>유럽 구시가지에서 한국 한옥까지, 비행기로. 일러스트: KChingu</figcaption></figure>
+
 ## 더 싸게 사는 법
 
 1. 보통 날짜는 **2\~4개월 전**, 7\~8월이나 크리스마스는 5\~6개월 전에 예약.

@@ -35,7 +35,7 @@ K-POPのコンサートでは、会場が音楽に合わせて色を変える光
 
 **1〜2日前に済ませておく**こと。ファームウェアは家で更新し、**新しい電池**を持参。会場は混雑していて、現地でのペアリングは時間がかかることがあります。コンサート以外では**セルフモード**で好きな色を選べます。
 
-<figure class="photo"><img src="/photos/art-music-stage.webp" alt="A music show stage" loading="lazy" /><figcaption>A music show stage. イラスト: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-lightstick-crowd.webp" alt="ペンライトの光に包まれたコンサート会場" width="940" height="627" loading="lazy" decoding="async" /><figcaption>ペンライトの光に包まれたコンサート会場. イラスト: KChingu</figcaption></figure>
 
 ## 買える場所
 - **公式ストア**（事務所のショップ、Weverse Shopなどの公式オンラインストア）、**コンサートのグッズブース**、ソウルのK-POPショップ。👉 [K-POPグッズ買い物ガイド](/ja/posts/kpop-merch-shopping-guide/)

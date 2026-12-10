@@ -412,8 +412,8 @@ const jsonLd = { '@context': 'https://schema.org', '@type': 'WebApplication', na
   .fest { padding-left: 1.1em; margin: 0; } .fest :global(li) { margin: 4px 0; } .fest :global(small) { color: var(--muted); }
   .check { padding-left: 1.1em; columns: 2; margin: 0 0 14px; } .check li { margin: 3px 0; }
   .btn { font: inherit; font-weight: 800; background: var(--accent); color: #fff; border: 0; border-radius: 999px; padding: 11px 18px; cursor: pointer; }
-  .bar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 50; display: flex; align-items: baseline; justify-content: center; gap: 10px; flex-wrap: wrap; background: #fff; border-top: 1px solid var(--line); box-shadow: 0 -6px 20px rgba(0,0,0,.06); padding: 10px 16px calc(10px + env(safe-area-inset-bottom)); transition: transform .2s; }
-  .bar.hide { transform: translateY(110%); }
+  .bar { position: fixed; left: 0; right: 0; bottom: var(--bnav-h, 0px); z-index: 50; display: flex; align-items: baseline; justify-content: center; gap: 10px; flex-wrap: wrap; background: #fff; border-top: 1px solid var(--line); box-shadow: 0 -6px 20px rgba(0,0,0,.06); padding: 10px 16px calc(10px + env(safe-area-inset-bottom)); transition: transform .2s; }
+  .bar.hide { transform: translateY(calc(110% + var(--bnav-h, 0px))); }
   .bar b { font-size: 1.3rem; color: var(--accent); } .bar small { color: var(--muted); }
   [hidden] { display: none !important; }
   @media (max-width: 520px) { .grid { grid-template-columns: 1fr 1fr; } .check { columns: 1; } .bars :global(.b) { grid-template-columns: 6.5em 1fr auto; } }

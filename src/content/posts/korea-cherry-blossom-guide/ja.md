@@ -24,6 +24,8 @@ pubDate: 2026-12-03T09:15:00Z
 
 1本の木が見頃を迎えるのは**およそ1週間**だけで、雨と風の強い日が1日あれば花びらが散ってしまうこともあります。日程には余裕を持たせてくださいね。
 
+<figure class="photo"><img src="/photos/art-ai-hanok-sunset.webp" alt="夕暮れの韓屋の路地に咲く桜" width="1400" height="788" loading="lazy" decoding="async" /><figcaption>夕暮れの韓屋の路地に咲く桜. イラスト: KChingu</figcaption></figure>
+
 ## おすすめスポット
 
 - **ソウル・汝矣島**（여의도 윤중로）：国会議事堂のそばに桜並木が続く定番スポットで、春のお祭りも開かれます。

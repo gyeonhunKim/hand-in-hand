@@ -24,6 +24,8 @@ Sakura mekar dari selatan ke utara, biasanya dalam rentang sekitar dua minggu:
 
 Setiap pohon hanya berada di puncak keindahannya selama **sekitar satu minggu**, dan satu hari yang hujan dan berangin bisa membuat kelopaknya berguguran. Sisakan fleksibilitas dalam rencanamu.
 
+<figure class="photo"><img src="/photos/art-ai-hanok-sunset.webp" alt="Bunga sakura di gang hanok saat senja" width="1400" height="788" loading="lazy" decoding="async" /><figcaption>Bunga sakura di gang hanok saat senja. Ilustrasi: KChingu</figcaption></figure>
+
 ## Tempat terbaik
 
 - **Yeouido, Seoul** (여의도 윤중로): jalan klasik dengan deretan pohon sakura di dekat Gedung Majelis Nasional, lengkap dengan festival musim semi.

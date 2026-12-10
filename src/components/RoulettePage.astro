@@ -46,10 +46,15 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
   { '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
 ] };
 ---
-<Base lang={lang} title={title} description={desc} altPath="roulette/" jsonLd={jsonLd}>
+<Base lang={lang} title={title} description={desc} altPath="roulette/" jsonLd={jsonLd} image="/og/roulette.jpg">
   <div class="rl">
-    <h1>{tx('🎡 Roulette: spin to decide', '🎡 룰렛 돌리기: 돌려서 정하자')}</h1>
-    <p class="lead">{tx('Lunch menu, penalty or who pays: type the options and let the wheel pick.', '점심 메뉴, 벌칙, 커피 내기까지. 항목 넣고 돌리면 룰렛이 정해 줘요.')}</p>
+    <div class="game-head">
+      <div>
+      <h1>{tx('🎡 Roulette: spin to decide', '🎡 룰렛 돌리기: 돌려서 정하자')}</h1>
+      <p class="lead">{tx('Lunch menu, penalty or who pays: type the options and let the wheel pick.', '점심 메뉴, 벌칙, 커피 내기까지. 항목 넣고 돌리면 룰렛이 정해 줘요.')}</p>
+      </div>
+      <img class="game-art" src="/photos/art-game-roulette.webp" alt={tx('A pastel prize wheel with snacks, bubble tea and a ticket, about to spin', '떡볶이, 버블티, 티켓이 그려진 파스텔 룰렛')} width="320" height="320" loading="eager" decoding="async" />
+    </div>
 
     <section class="rl-box">
       <div class="rl-stage">

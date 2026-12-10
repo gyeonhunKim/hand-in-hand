@@ -190,12 +190,12 @@ const cfg = {
     root.querySelector('[data-cb-close]')!.addEventListener('click', close);
     document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !panel.hidden) close(); });
 
-    // Stay above other bottom bars (post "next" bar, trip total bar, quiz sheet).
+    // Stay above other bottom bars (phone tab bar, trip total bar, quiz sheet); bars may be stacked above the tab bar.
     const lift = () => {
       let h = 0;
-      document.querySelectorAll<HTMLElement>('.nextbar, .bar, .sheet').forEach((b) => {
+      document.querySelectorAll<HTMLElement>('.bnav, .nextbar, .bar, .sheet').forEach((b) => {
         if (b.hidden || getComputedStyle(b).position !== 'fixed') return;
-        const r = b.getBoundingClientRect(); if (r.height && r.bottom >= innerHeight - 20 && r.top < innerHeight) h = Math.max(h, innerHeight - r.top);
+        const r = b.getBoundingClientRect(); if (r.height && r.bottom >= innerHeight - 140 && r.top < innerHeight) h = Math.max(h, innerHeight - r.top);
       });
       root.style.setProperty('--cb-lift', `${Math.round(h)}px`);
     };

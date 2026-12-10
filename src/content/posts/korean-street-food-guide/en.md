@@ -48,6 +48,8 @@ At an eomuk stall, the hot broth is usually free. Take a paper cup and help your
 ## Where to go
 Traditional markets like **광장시장** (Gwangjang Market) in Seoul, or any street stall near a subway station.
 
+<figure class="photo cut"><img src="/stickers/kc/street-food.webp" alt="Skewers, tteokbokki and fish cakes" width="332" height="207" loading="lazy" decoding="async" /><figcaption>Skewers, tteokbokki and fish cakes. Illustration: KChingu</figcaption></figure>
+
 ## More places to try
 | Where | Why |
 |---|---|

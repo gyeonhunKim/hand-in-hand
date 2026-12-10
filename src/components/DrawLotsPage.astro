@@ -44,10 +44,15 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
 ] };
 const counts = Array.from({ length: 19 }, (_, i) => i + 2);
 ---
-<Base lang={lang} title={title} description={desc} altPath="draw-lots/" jsonLd={jsonLd}>
+<Base lang={lang} title={title} description={desc} altPath="draw-lots/" jsonLd={jsonLd} image="/og/draw-lots.jpg">
   <div class="dl">
-    <h1>{tx('🎟️ Draw lots: pass the phone', '🎟️ 제비뽑기: 한 장씩 뽑아요')}</h1>
-    <p class="lead">{tx('No names needed. Set the winning papers, pass the phone, and everyone picks one.', '이름 필요 없이 당첨 개수만 정하고, 휴대폰을 돌려 가며 한 장씩 뽑아요.')}</p>
+    <div class="game-head">
+      <div>
+      <h1>{tx('🎟️ Draw lots: pass the phone', '🎟️ 제비뽑기: 한 장씩 뽑아요')}</h1>
+      <p class="lead">{tx('No names needed. Set the winning papers, pass the phone, and everyone picks one.', '이름 필요 없이 당첨 개수만 정하고, 휴대폰을 돌려 가며 한 장씩 뽑아요.')}</p>
+      </div>
+      <img class="game-art" src="/photos/art-game-draw-lots.webp" alt={tx('A hand pulling a paper lot with a star from a glass jar', '유리병에서 별이 그려진 제비를 뽑는 손')} width="320" height="320" loading="eager" decoding="async" />
+    </div>
 
     <section class="dl-box dl-setup" data-setup>
       <div class="dl-row">

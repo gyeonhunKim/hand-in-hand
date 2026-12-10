@@ -19,11 +19,13 @@ words: ["pyeonuijeom", "one-plus-one", "samgakgimbap", "keomnamyeon", "banana-uy
 
 ご飯に具(定番はツナマヨ)を入れて、海苔で包んだものです。**コツ：**包装は順番に開けます。タブの**1**、次に**2**、**3**の順です。そうすると海苔がパリパリのままです。初めてだと誰でも失敗します。😅
 
-<figure class="photo"><img src="/photos/art-ai-convenience-store-surprise-4x5.webp" alt="これくらいのお菓子の棚は韓国のコンビニでは普通です。" loading="lazy" width="864" height="1080" /><figcaption>これくらいのお菓子の棚は韓国のコンビニでは普通です。 イラスト: KChingu</figcaption></figure>
+<figure class="photo cut"><img src="/stickers/kc/convenience-store.webp" alt="コンビニの定番セット：三角キンパ、カップラーメン、バナナ牛乳" width="584" height="412" loading="lazy" decoding="async" /><figcaption>コンビニの定番セット：三角キンパ、カップラーメン、バナナ牛乳. イラスト: KChingu</figcaption></figure>
 
 ## <span class="num">3</span> 컵라면 (keomnamyeon): カップ麺
 
 発音は *keom-na-myeon* です。韓国のコンビニには**お湯の給湯機**と小さなテーブルがあるので、その場で食べられます。真夜中の韓国の学生になった気分で楽しめます。
+
+<figure class="photo"><img src="/photos/art-ai-convenience-store-surprise-4x5.webp" alt="これくらいのお菓子の棚は韓国のコンビニでは普通です。" loading="lazy" width="864" height="1080" /><figcaption>これくらいのお菓子の棚は韓国のコンビニでは普通です。 イラスト: KChingu</figcaption></figure>
 
 ## <span class="num">4</span> 1+1(원플러스원)が付いているもの全部
 

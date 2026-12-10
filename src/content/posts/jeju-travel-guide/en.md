@@ -92,6 +92,8 @@ My suggestion: **split your stay** (for example 2 nights east, 2 nights south or
 - **Jusangjeolli Cliffs** (주상절리) in Jungmun: hexagonal lava columns where the waves crash.
 - **Maeil Olle Market** (서귀포매일올레시장): Seogwipo's covered market for snacks and tangerines.
 
+<figure class="photo"><img src="/photos/art-ai-jeju-landscape.webp" alt="Tangerine trees, stone walls and canola flowers by the sea" width="940" height="529" loading="lazy" decoding="async" /><figcaption>Tangerine trees, stone walls and canola flowers by the sea. Illustration: KChingu</figcaption></figure>
+
 ## A simple 3-day plan (with a car)
 - **Day 1 (east):** Seongsan Ilchulbong at sunrise → Udo by ferry (bikes, peanut ice cream) → Seopjikoji → black pork dinner. Sleep in Seongsan.
 - **Day 2 (north-east → south):** Gimnyeong or Woljeongri beach café → drive inland → Jeongbang and Cheonjiyeon Falls → Maeil Olle Market. Sleep in Seogwipo.

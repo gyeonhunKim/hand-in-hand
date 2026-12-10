@@ -21,12 +21,14 @@ Rain happens, especially during the summer monsoon (**장마**, *jangma*, usuall
 6. **Underground shopping streets** (지하상가) at Gangnam and Euljiro: cheap clothes, phone cases and snacks, connected to the subway.
 7. **Kyobo Bookstore** at Gwanghwamun: Korea's biggest bookshop, with stationery heaven and K-pop albums.
 
-<figure class="photo"><img src="/photos/art-ai-rainy-pojangmacha-4x5.webp" alt="Rain makes Koreans crave pajeon and makgeolli." loading="lazy" width="864" height="1080" /><figcaption>Rain makes Koreans crave pajeon and makgeolli. Illustration: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-hanok-rain.webp" alt="A hanok lane on a rainy evening" width="1400" height="788" loading="lazy" decoding="async" /><figcaption>A hanok lane on a rainy evening. Illustration: KChingu</figcaption></figure>
 
 ## 🎤 Fun
 8. **Lotte World**: the world-famous **indoor** theme park. Rain doesn't matter in here.
 9. **Noraebang** (karaoke rooms): open all day; an hour with friends is the best rainy-afternoon plan.
 10. **A cooking class**: make kimchi, bibimbap or tteokbokki and eat it.
+
+<figure class="photo"><img src="/photos/art-ai-rainy-pojangmacha-4x5.webp" alt="Rain makes Koreans crave pajeon and makgeolli." loading="lazy" width="864" height="1080" /><figcaption>Rain makes Koreans crave pajeon and makgeolli. Illustration: KChingu</figcaption></figure>
 
 ## 🧖 Slow and cosy
 11. **A jjimjilbang**: hot rooms, warm floors, eggs and sikhye. Perfect when you're wet and cold. 👉 [Jjimjilbang guide](/posts/jjimjilbang-guide/)

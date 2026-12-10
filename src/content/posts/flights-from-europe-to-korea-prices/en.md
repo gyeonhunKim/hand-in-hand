@@ -79,6 +79,8 @@ Flights are the biggest cost of a Korea trip from Europe. I'm a Korean living in
 
 Korean holidays matter too: around **Seollal** (6–9 Feb 2027) and **Chuseok** (14–16 Sep 2027) flights and trains inside Korea are packed. [Korean public holidays 2027](/posts/korean-public-holidays-2027/) · [Best time to visit Korea](/posts/best-time-to-visit-korea/)
 
+<figure class="photo"><img src="/photos/art-ai-europe-korea-flight.webp" alt="From a European old town to a Korean hanok, by plane" width="940" height="529" loading="lazy" decoding="async" /><figcaption>From a European old town to a Korean hanok, by plane. Illustration: KChingu</figcaption></figure>
+
 ## How to get a cheaper ticket
 
 1. **Book 2–4 months ahead** for normal dates, 5–6 months for July–August or Christmas.

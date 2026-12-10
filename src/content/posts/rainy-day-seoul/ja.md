@@ -21,12 +21,14 @@ pubDate: 2026-12-01T20:06:00Z
 6. **地下商店街**(지하상가)(江南や乙支路):安い服、スマホケース、軽食が揃っていて、地下鉄とつながっています。
 7. **教保文庫**(光化門):韓国最大の書店で、文房具の天国であり、K-popのアルバムもあります。
 
-<figure class="photo"><img src="/photos/art-ai-rainy-pojangmacha-4x5.webp" alt="雨の日はパジョンとマッコリが恋しくなります。" loading="lazy" width="864" height="1080" /><figcaption>雨の日はパジョンとマッコリが恋しくなります。 イラスト: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-hanok-rain.webp" alt="雨の夕方の韓屋の路地" width="1400" height="788" loading="lazy" decoding="async" /><figcaption>雨の夕方の韓屋の路地. イラスト: KChingu</figcaption></figure>
 
 ## 🎤 楽しむ
 8. **ロッテワールド**:世界的に有名な**屋内**テーマパークです。ここなら雨は関係ありません。
 9. **ノレバン**(カラオケ):一日中開いていて、友達と過ごす1時間は雨の午後の最高のプランです。
 10. **料理教室**:キムチ、ビビンバ、トッポッキを作って、食べましょう。
+
+<figure class="photo"><img src="/photos/art-ai-rainy-pojangmacha-4x5.webp" alt="雨の日はパジョンとマッコリが恋しくなります。" loading="lazy" width="864" height="1080" /><figcaption>雨の日はパジョンとマッコリが恋しくなります。 イラスト: KChingu</figcaption></figure>
 
 ## 🧖 ゆったり、居心地よく
 11. **チムジルバン**:熱い部屋、温かい床、卵、シッケ。濡れて体が冷えたときにぴったりです。👉 [チムジルバンガイド](/ja/posts/jjimjilbang-guide/)

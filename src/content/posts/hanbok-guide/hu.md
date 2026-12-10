@@ -51,6 +51,8 @@ Esküvőkön (a családtagok gyakran hanbokba öltöznek), a kisbaba első szül
 
 Tipp: kérdezd meg, hogy a kiválasztott szett hanboknak számít-e az **ingyenes palotabelépéshez**. A nagyon átalakított jelmezek lehet, hogy nem.
 
+<figure class="photo cut"><img src="/stickers/kc/hanbok-palace-2.webp" alt="Barátok bérelt hanbokban, polaroid stílusban" width="516" height="576" loading="lazy" decoding="async" /><figcaption>Barátok bérelt hanbokban, polaroid stílusban. Illusztráció: KChingu</figcaption></figure>
+
 ## Nagyjából mennyibe kerül (2026)
 
 | Lehetőség | Hozzávetőleges ár |

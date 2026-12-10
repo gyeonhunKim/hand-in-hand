@@ -26,6 +26,8 @@ Jajanan kaki lima Korea itu murah, cepat, dan enak banget. Ini 10 yang bisa kamu
 ## Kombinasi terkenal
 **떡튀순** (*tteok-twi-sun*) = **떡**볶이 + **튀**김 + **순**대. Celupkan twigim ke saus tteokbokki. Percayalah padaku.
 
+<figure class="photo cut"><img src="/stickers/kc/street-food.webp" alt="Sate, tteokbokki, dan kue ikan" width="332" height="207" loading="lazy" decoding="async" /><figcaption>Sate, tteokbokki, dan kue ikan. Ilustrasi: KChingu</figcaption></figure>
+
 ## Kuah gratis!
 Di kios eomuk, kuah panasnya biasanya gratis. Ambil saja gelas kertas dan tuang sendiri (dengan sopan ya).
 

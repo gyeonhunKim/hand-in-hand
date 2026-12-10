@@ -46,7 +46,7 @@ words: ["hangeul", "jaeum", "moeum", "chingu", "daebak"]
 | ㅣ | i |
 | ㅐ / ㅔ | e(今はほぼ同じ発音) |
 
-<figure class="photo"><img src="/photos/art-study-desk.webp" alt="A study desk with a notebook" loading="lazy" /><figcaption>A study desk with a notebook. イラスト: KChingu</figcaption></figure>
+<figure class="photo cut"><img src="/stickers/kc/hangeul.webp" alt="筆で書いたハングル「안녕 친구」（やあ、友だち）" width="286" height="210" loading="lazy" decoding="async" /><figcaption>筆で書いたハングル「안녕 친구」（やあ、友だち）. イラスト: KChingu</figcaption></figure>
 
 ## 3. ブロック:文字が音節になる仕組み
 

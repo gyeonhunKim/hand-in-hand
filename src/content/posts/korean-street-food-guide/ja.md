@@ -26,6 +26,8 @@ pubDate: 2026-12-01T04:44:00Z
 ## 定番の組み合わせ
 **떡튀순** (*tteok-twi-sun*) = **떡**볶이 + **튀**김 + **순**대。튀김をトッポッキのソースにつけて食べてみてください。騙されたと思って!
 
+<figure class="photo cut"><img src="/stickers/kc/street-food.webp" alt="串焼き、トッポッキ、おでん" width="332" height="207" loading="lazy" decoding="async" /><figcaption>串焼き、トッポッキ、おでん. イラスト: KChingu</figcaption></figure>
+
 ## だしは無料!
 オムクの屋台では、熱いだしはたいてい無料です。紙コップを取って、(マナーを守って)ご自由にどうぞ。
 

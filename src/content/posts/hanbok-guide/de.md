@@ -51,6 +51,8 @@ Bei Hochzeiten (oft ziehen sich die Familien einen Hanbok an), zum ersten Geburt
 
 Tipp: Frag nach, ob das Set als Hanbok für den **freien Palasteintritt** zählt. Stark abgewandelte Kostüme zählen vielleicht nicht.
 
+<figure class="photo cut"><img src="/stickers/kc/hanbok-palace-2.webp" alt="Freundinnen in geliehenem Hanbok, im Polaroid-Stil" width="516" height="576" loading="lazy" decoding="async" /><figcaption>Freundinnen in geliehenem Hanbok, im Polaroid-Stil. Illustration: KChingu</figcaption></figure>
+
 ## Grobe Preise (2026)
 
 | Option | Grobe Kosten |

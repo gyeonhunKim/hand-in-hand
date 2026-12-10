@@ -72,6 +72,8 @@ Untuk kebanyakan yang baru pertama kali ke sini: **Haeundae** kalau mau liburan 
 
 *Pasar Ikan Jagalchi. Foto: Korea Tourism Organization / 부산관광공사 (KOGL Tipe 1).*
 
+<figure class="photo"><img src="/photos/art-ai-busan-beach.webp" alt="Kota pesisir berbukit dan pantai saat senja" width="940" height="529" loading="lazy" decoding="async" /><figcaption>Kota pesisir berbukit dan pantai saat senja. Ilustrasi: KChingu</figcaption></figure>
+
 ## Rencana sederhana 2 hari
 - **Hari 1 (barat):** Desa Budaya Gamcheon di pagi hari → makan siang di Jagalchi → BIFF Square dan Pasar Gukje → Pantai Gwangalli di malam hari.
 - **Hari 2 (timur):** Haedong Yonggungsa pagi-pagi → Sky Capsule atau Beach Train di Blueline Park → sore di Pantai Haeundae → makan malam di Haeundae atau Seomyeon.

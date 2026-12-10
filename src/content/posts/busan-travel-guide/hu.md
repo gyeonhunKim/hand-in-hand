@@ -72,6 +72,8 @@ A legtöbb első látogatónak: **Haeundae**, ha stranddal szeretnéd összeköt
 
 *Jagalchi halpiac. Fotó: Korea Tourism Organization / 부산관광공사 (KOGL 1. típus).*
 
+<figure class="photo"><img src="/photos/art-ai-busan-beach.webp" alt="Domboldali tengerparti város és strand naplementekor" width="940" height="529" loading="lazy" decoding="async" /><figcaption>Domboldali tengerparti város és strand naplementekor. Illusztráció: KChingu</figcaption></figure>
+
 ## Egy egyszerű 2 napos terv
 - **1. nap (nyugat):** Gamcheon kultúrfalu délelőtt → ebéd a Jagalchiban → BIFF tér és Gukje piac → este Gwangalli strand.
 - **2. nap (kelet):** korán Haedong Yonggungsa → Blueline Park Sky Capsule vagy Beach Train → délután a Haeundae strandon → vacsora Haeundaeban vagy Seomyeonban.

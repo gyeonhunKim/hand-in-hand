@@ -1,0 +1,156 @@
+---
+// Phones only (≤760px): a fixed bottom tab bar (thumb reach) + a "Menu" sheet with every section.
+// The scrolling topic row in the header is hidden at this width (Base.astro), so the header is one short row.
+// Owner 12-09: the bias world cup is the main hook, so it is the raised centre tab; games come first in the sheet.
+// Other fixed bottom bars sit above it with `bottom: var(--bnav-h, 0px)` (set on :root below).
+import { href, type Lang } from '../i18n/ui';
+import { mk } from '../i18n/tr';
+interface Props { lang: Lang; path: string }
+const { lang, path } = Astro.props;
+const tx = mk(lang);
+const H = (to: string) => href(lang, to);
+const home = H('');
+const on = (to: string) => (to === home ? path === home : path.startsWith(to));
+
+const tabs = [
+  { to: home, icon: '🏠', label: tx('Home', '홈') },
+  { to: H('topics/kpop/'), icon: '🎤', label: 'K-pop' },
+  { to: H('kpop-bias-game/'), icon: '👑', label: tx('Bias Cup', '최애 월드컵'), main: true },
+  { to: H('topics/travel/'), icon: '✈️', label: tx('Travel', '여행') },
+];
+
+const groups: { title: string; items: { to: string; icon: string; label: string; hot?: boolean }[] }[] = [
+  { title: tx('Games', '게임'), items: [
+    { to: 'kpop-bias-game/', icon: '👑', label: tx('Bias World Cup', '최애 월드컵'), hot: true },
+    { to: 'ladder-game/', icon: '🪜', label: tx('Ladder game', '사다리타기') },
+    { to: 'roulette/', icon: '🎡', label: tx('Roulette', '룰렛') },
+    { to: 'draw-lots/', icon: '🎟️', label: tx('Draw lots', '제비뽑기') },
+    { to: 'trip-quiz/', icon: '🧭', label: tx('Trip quiz', '여행 성향 퀴즈') },
+    { to: 'korean-name/', icon: '✍️', label: tx('Your name in Korean', '이름 한글 변환') },
+    { to: 'quiz/', icon: '❓', label: tx('Daily Korean quiz', '오늘의 한국어 퀴즈') },
+  ] },
+  { title: 'K-pop', items: [
+    { to: 'topics/kpop/', icon: '🎧', label: tx('All K-Culture', 'K-컬처 전체') },
+    { to: 'concerts/', icon: '🎫', label: tx('K-pop concerts', 'K-pop 콘서트') },
+    { to: 'kpop-korea-now/', icon: '📅', label: tx('K-pop in Korea now', '지금 한국 K-pop') },
+    { to: 'kpop-charts/', icon: '📈', label: tx('K-pop charts', 'K-pop 차트') },
+    { to: 'news/', icon: '📰', label: tx('K-News', 'K-뉴스') },
+    { to: 'idol-trips/', icon: '📸', label: tx('Travel like an idol', '아이돌 따라 여행') },
+  ] },
+  { title: tx('Korea travel', '한국 여행'), items: [
+    { to: 'topics/travel/', icon: '✈️', label: tx('All travel', '여행 전체') },
+    { to: 'seoul/', icon: '🏙️', label: tx('Seoul', '서울') },
+    { to: 'busan/', icon: '🌊', label: tx('Busan', '부산') },
+    { to: 'jeju/', icon: '🍊', label: tx('Jeju', '제주') },
+    { to: 'filming-locations/', icon: '🎬', label: tx('Filming locations', '드라마 촬영지') },
+    { to: 'trip-planner/', icon: '🗺️', label: tx('Trip planner', '여행 플래너') },
+    { to: 'from-europe/', icon: '🇪🇺', label: tx('From Europe', '유럽에서 한국 가기') },
+    { to: 'korea-trip-cost-calculator/', icon: '💰', label: tx('Trip cost calculator', '여행 경비 계산기') },
+  ] },
+  { title: tx('Shopping & Korean', '쇼핑 · 한국어'), items: [
+    { to: 'korea-shopping/', icon: '🛍️', label: tx('Shopping', '한국 쇼핑') },
+    { to: 'learn/', icon: '🇰🇷', label: tx('Learn Korean', '한국어 배우기') },
+    { to: 'top5/', icon: '🏆', label: 'Top 5' },
+    { to: 'free/', icon: '📄', label: tx('Free PDFs', '무료 자료') },
+  ] },
+];
+---
+<nav class="bnav" aria-label={tx('Main menu', '메인 메뉴')} data-bnav>
+  {tabs.map((t) => (
+    <a href={t.to} class:list={['bn', { main: t.main, on: on(t.to) }]} aria-current={on(t.to) ? 'page' : undefined}>
+      <span class="bi" aria-hidden="true">{t.icon}</span><span class="bl">{t.label}</span>
+    </a>
+  ))}
+  <button type="button" class="bn" aria-expanded="false" aria-controls="bsheet" data-bopen>
+    <span class="bi" aria-hidden="true">☰</span><span class="bl">{tx('Menu', '메뉴')}</span>
+  </button>
+</nav>
+<div class="bsheet" id="bsheet" role="dialog" aria-modal="true" aria-label={tx('All sections', '전체 메뉴')} hidden data-bsheet>
+  <div class="bs-back" data-bclose></div>
+  <div class="bs-panel">
+    <div class="bs-head"><b>{tx('All sections', '전체 메뉴')}</b><button type="button" class="bs-x" aria-label={tx('Close', '닫기')} data-bclose>✕</button></div>
+    {groups.map((g) => (
+      <section>
+        <h2>{g.title}</h2>
+        <div class="bs-grid">
+          {g.items.map((i) => <a href={H(i.to)} class:list={{ hot: i.hot }}><span aria-hidden="true">{i.icon}</span>{i.label}</a>)}
+        </div>
+      </section>
+    ))}
+  </div>
+</div>
+<script>
+  const sheet = document.querySelector<HTMLElement>('[data-bsheet]');
+  const btn = document.querySelector<HTMLButtonElement>('[data-bopen]');
+  if (sheet && btn) {
+    const set = (open: boolean) => {
+      sheet.hidden = !open; btn.setAttribute('aria-expanded', String(open));
+      document.documentElement.classList.toggle('bs-lock', open);
+      if (open) sheet.querySelector<HTMLElement>('.bs-x')?.focus(); else btn.focus({ preventScroll: true });
+    };
+    btn.addEventListener('click', () => set(sheet.hidden));
+    sheet.querySelectorAll('[data-bclose]').forEach((el) => el.addEventListener('click', () => set(false)));
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !sheet.hidden) set(false); });
+    addEventListener('pageshow', () => { if (!sheet.hidden) set(false); });
+  }
+
+  // AdSense bottom anchor ad: never touch the ad; move the tab bar up above it while it is shown
+  // (and back down when it is closed or collapsed). The gap is --bnav-ad on <html>; --bnav-h includes it.
+  const root = document.documentElement;
+  const mq = matchMedia('(max-width: 760px)');
+  let adH = -1, tick = 0;
+  const measure = () => {
+    tick = 0;
+    let h = 0;
+    if (mq.matches) {
+      document.querySelectorAll<HTMLElement>('ins.adsbygoogle[data-anchor-status], ins.adsbygoogle[data-anchor-shown]').forEach((ad) => {
+        const cs = getComputedStyle(ad);
+        if (cs.position !== 'fixed' || cs.display === 'none' || cs.visibility === 'hidden') return;
+        const r = ad.getBoundingClientRect();
+        if (r.height > 0 && r.bottom >= innerHeight - 2 && r.top < innerHeight && r.top > innerHeight / 2) h = Math.max(h, innerHeight - r.top);
+      });
+    }
+    h = Math.round(h);
+    if (h !== adH) { adH = h; h ? root.style.setProperty('--bnav-ad', h + 'px') : root.style.removeProperty('--bnav-ad'); dispatchEvent(new Event('resize')); } // resize: ChatBuddy re-lifts
+  };
+  const later = () => { if (!tick) tick = requestAnimationFrame(measure); };
+  const ro = 'ResizeObserver' in window ? new ResizeObserver(later) : null;
+  const seen = new WeakSet<Element>();
+  const watch = () => document.querySelectorAll('ins.adsbygoogle').forEach((el) => { if (ro && !seen.has(el)) { seen.add(el); ro.observe(el); } });
+  new MutationObserver(() => { watch(); later(); }).observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ['data-anchor-status', 'data-anchor-shown', 'style', 'aria-hidden'] });
+  addEventListener('resize', later); addEventListener('scroll', later, { passive: true });
+  watch(); measure();
+</script>
+<style is:global>
+  .bnav, .bsheet { display:none; }
+  @media (max-width: 760px) {
+    :root { --bnav-bar: calc(58px + env(safe-area-inset-bottom)); --bnav-ad: 0px; --bnav-h: calc(var(--bnav-bar) + var(--bnav-ad)); }
+    body { padding-bottom: var(--bnav-h); }
+    .bnav { display:flex; position:fixed; left:0; right:0; bottom:var(--bnav-ad); z-index:45; height:var(--bnav-bar); padding:0 4px env(safe-area-inset-bottom);
+      background:rgba(255,255,255,.96); backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px); border-top:1px solid var(--line); box-shadow:0 -4px 18px rgba(0,0,0,.05); }
+    .bn { flex:1; min-width:0; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:1px; padding:0; border:0; background:none; font:inherit;
+      color:var(--muted); text-decoration:none; font-size:.68rem; font-weight:700; line-height:1.2; cursor:pointer; -webkit-tap-highlight-color:transparent; }
+    .bn .bi { font-size:1.3rem; line-height:1; }
+    .bn .bl { max-width:100%; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; padding:0 2px; }
+    .bn.on { color:var(--accent); }
+    .bn.main .bi { display:grid; place-items:center; width:46px; height:46px; margin-top:-22px; border-radius:50%; font-size:1.45rem;
+      background:linear-gradient(135deg,#f0619a,#8b5cf6); box-shadow:0 4px 14px rgba(139,92,246,.4); border:3px solid #fff; }
+    .bn.main { color:#7c3aed; }
+    .bsheet:not([hidden]) { display:block; position:fixed; inset:0; z-index:90; }
+    .bs-back { position:absolute; inset:0; background:rgba(0,0,0,.35); }
+    .bs-panel { position:absolute; left:0; right:0; bottom:0; max-height:86vh; max-height:86dvh; overflow-y:auto; overscroll-behavior:contain; background:#fff; border-radius:20px 20px 0 0;
+      padding:6px 16px calc(18px + env(safe-area-inset-bottom)); animation:bs-up .2s ease-out; }
+    @keyframes bs-up { from { transform:translateY(30px); opacity:.6; } }
+    @media (prefers-reduced-motion: reduce) { .bs-panel { animation:none; } }
+    .bs-head { position:sticky; top:0; display:flex; justify-content:space-between; align-items:center; padding:10px 0 6px; background:#fff; font-size:1.05rem; }
+    .bs-x { width:36px; height:36px; border:0; border-radius:50%; background:var(--bg2); font-size:1rem; cursor:pointer; }
+    .bsheet h2 { margin:12px 0 6px; font-size:.78rem; color:var(--muted); letter-spacing:.04em; text-transform:uppercase; }
+    .bs-grid { display:grid; grid-template-columns:1fr 1fr; gap:6px; }
+    .bs-grid a { display:flex; align-items:center; gap:8px; min-height:44px; padding:8px 10px; border-radius:12px; background:var(--bg2); color:var(--text); text-decoration:none; font-weight:700; font-size:.88rem; line-height:1.25; }
+    .bs-grid a span { font-size:1.15rem; }
+    .bs-grid a.hot { grid-column:1 / -1; background:linear-gradient(135deg,#fde2ef,#ede4ff); color:#6d28d9; }
+    html.bs-lock { overflow:hidden; }
+    /* Owner stats pill on the home page sits above the bar. */
+    .ownerstats { bottom:calc(14px + var(--bnav-h)) !important; }
+  }
+</style>

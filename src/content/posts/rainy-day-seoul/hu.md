@@ -21,12 +21,14 @@ Az eső előfordul, főleg a nyári monszun idején (**장마**, *jangma*, álta
 6. **Földalatti bevásárlóutcák** (지하상가) Gangnamban és Euljiróban: olcsó ruhák, telefontokok és nasik, közvetlenül a metróhoz kapcsolódva.
 7. **Kyobo könyvesbolt** Gwanghwamunnál: Korea legnagyobb könyvesboltja, papírszerparadicsom és K-pop albumok.
 
-<figure class="photo"><img src="/photos/art-ai-rainy-pojangmacha-4x5.webp" alt="Esőben a koreaiak pajeonra és makgeollira vágynak." loading="lazy" width="864" height="1080" /><figcaption>Esőben a koreaiak pajeonra és makgeollira vágynak. Illusztráció: KChingu</figcaption></figure>
+<figure class="photo"><img src="/photos/art-ai-hanok-rain.webp" alt="Hanok utca esős estén" width="1400" height="788" loading="lazy" decoding="async" /><figcaption>Hanok utca esős estén. Illusztráció: KChingu</figcaption></figure>
 
 ## 🎤 Szórakozás
 8. **Lotte World**: a világhírű **beltéri** vidámpark. Itt az eső nem számít.
 9. **Noraebang** (karaokeszobák): egész nap nyitva; egy óra a barátokkal a tökéletes esős délutáni program.
 10. **Főzőtanfolyam**: készíts kimchit, bibimbapot vagy tteokbokkit, aztán edd meg.
+
+<figure class="photo"><img src="/photos/art-ai-rainy-pojangmacha-4x5.webp" alt="Esőben a koreaiak pajeonra és makgeollira vágynak." loading="lazy" width="864" height="1080" /><figcaption>Esőben a koreaiak pajeonra és makgeollira vágynak. Illusztráció: KChingu</figcaption></figure>
 
 ## 🧖 Lassú és hangulatos
 11. **Jjimjilbang**: forró termek, meleg padló, tojás és sikhye. Tökéletes, ha vizes és fázós vagy. 👉 [Jjimjilbang útmutató](/hu/posts/jjimjilbang-guide/)
