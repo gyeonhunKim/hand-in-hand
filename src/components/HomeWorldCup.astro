@@ -1,8 +1,8 @@
 ---
 // Home page lead block for the K-pop bias world cup (owner 12-09: "the site's main hook"; first block of every home page, above the hero).
 // Left: a live first match (two random idols from different groups with photos; tap one to start a world cup with them in it) + two quick starts.
-// Right: fans' top 3 women and top 3 men from /api/worldcup/stats (this month, all-time when the month is thin; empty slots invite a first pick).
-// Owner 12-09: no group chips ("그룹 적힌거 크게 의미없고"), just 여자 1·2·3위 / 남자 1·2·3위.
+// Right: fans' top 5 women and top 5 men from /api/worldcup/stats (this month, all-time when the month is thin; empty slots invite a first pick).
+// Owner 12-09: no group chips ("그룹 적힌거 크게 의미없고"), just 여자 / 남자 ranks. Owner 12-11: top 5 per side, tidier mobile header.
 import { mk } from '../i18n/tr';
 import memberData from '../data/artist-members.json';
 import photoData from '../data/bias-photos.json';
@@ -22,13 +22,13 @@ const cr = (p: any) => (p?.src ? `📷 ${p.author} / Wikimedia Commons, ${p.lice
 const members = inGame.flatMap((a) => lineups[a.id].map((m) => { const i = `${a.id}--${biasSlug(m.name)}`, p = PH[i]; return [i, ko ? m.ko : m.name, ko ? a.ko : a.name, BIAS_COLORS[a.id] ?? '#e0407a', a.kind, p?.src ?? '', cr(p), 1]; }));
 const starRows = (['female-stars', 'male-stars'] as const).flatMap((k) => ((stars as any)[k] as any[]).map((x) => [`star--${x.id}`, ko ? x.ko : x.name, ko ? x.ko_known : x.en_known, BIAS_COLORS[k] ?? '#e0407a', k === 'female-stars' ? 'girl' : 'boy', x.photo?.src ?? '', cr(x.photo), 0]));
 const total = members.length + starRows.length;
-const T = { wins: tx('👑 {c} wins', '👑 {c}회 우승'), win1: tx('👑 1 win', '👑 1회 우승'), month: tx('This month', '이번 달'), all: tx('All time', '전체 기간'), empty: tx('Be the first to crown #1!', '첫 1등을 정해 주세요!') };
+const T = { wins: tx('👑 {c}', '👑 {c}회'), win1: tx('👑 1', '👑 1회'), month: tx('This month', '이번 달'), all: tx('All time', '전체 기간'), empty: tx('Be the first to crown #1!', '첫 1등을 정해 주세요!') };
 ---
 <section class="hwc" aria-labelledby="hwc-h">
   <header class="hwc-head">
     <p class="hwc-kicker">{tx('🔥 K-POP BIAS WORLD CUP', '🔥 지금 제일 핫한 게임')}</p>
     <h2 id="hwc-h">{tx('👑 Who is your real bias?', '👑 K팝 최애 월드컵')}</h2>
-    <p class="hwc-lead">{tx('Tap the one you like more and the game starts. {n} idols & stars.', '더 좋은 쪽을 누르면 바로 시작! 아이돌·스타 {n}명.').replace('{n}', String(total))}</p>
+    <p class="hwc-lead"><span class="full">{tx('Tap the one you like more and the game starts. {n} idols & stars.', '더 좋은 쪽을 누르면 바로 시작! 아이돌·스타 {n}명.').replace('{n}', String(total))}</span><span class="short">{tx('Tap one to start · {n} idols & stars', '하나 누르면 바로 시작 · {n}명').replace('{n}', String(total))}</span></p>
   </header>
   <div class="hwc-play">
     <div class="hwc-vs" data-hwc-vs>
@@ -43,7 +43,7 @@ const T = { wins: tx('👑 {c} wins', '👑 {c}회 우승'), win1: tx('👑 1 wi
     </div>
   </div>
   <div class="hwc-board">
-    <p class="hwc-bh"><b>🏆 {tx('Fans’ top 3', '팬들이 고른 1·2·3위')}</b> <small data-hwc-period>{T.month}</small></p>
+    <p class="hwc-bh"><b>🏆 {tx('Fans’ top 5', '팬들이 고른 TOP 5')}</b> <small data-hwc-period>{T.month}</small></p>
     <div class="hwc-cols">
       <div><p class="hwc-ch girl">💗 {tx('Women', '여자')}</p><ol data-hwc-top="girl"></ol></div>
       <div><p class="hwc-ch boy">💙 {tx('Men', '남자')}</p><ol data-hwc-top="boy"></ol></div>
@@ -74,24 +74,26 @@ const T = { wins: tx('👑 {c} wins', '👑 {c}회 우승'), win1: tx('👑 1 wi
       c.setAttribute('aria-label', `${m[1]} (${m[2]})`);
     });
   }
-  // Leaderboard: top 3 women and men by wins (ties: 1:1 wins). This month; all-time when either side has fewer than 3 winners.
+  // Leaderboard: top 5 women and men by wins (ties: 1:1 wins). This month; all-time when either side has fewer than 5 winners.
   const byId = new Map((D.m ?? []).map((m) => [m[0], m]));
   const lists = { girl: document.querySelector('[data-hwc-top="girl"]'), boy: document.querySelector('[data-hwc-top="boy"]') };
+  const N = 5;
   type S = { games?: number; wins?: Record<string, number>; matches?: Record<string, [number, number]> } | null;
   const top = (s: S, kind: string) => Object.entries(s?.wins ?? {}).filter(([i, n]) => n > 0 && byId.get(i)?.[4] === kind)
-    .sort((x, y) => y[1] - x[1] || (s?.matches?.[y[0]]?.[0] ?? 0) - (s?.matches?.[x[0]]?.[0] ?? 0)).slice(0, 3);
+    .sort((x, y) => y[1] - x[1] || (s?.matches?.[y[0]]?.[0] ?? 0) - (s?.matches?.[x[0]]?.[0] ?? 0)).slice(0, N);
   const draw = (s: S, period: string) => {
     const per = document.querySelector('[data-hwc-period]'); if (per) per.textContent = period;
     (['girl', 'boy'] as const).forEach((k) => {
       const ol = lists[k]; if (!ol) return; ol.replaceChildren();
       const t = top(s, k);
-      for (let p = 0; p < 3; p++) {
-        const li = el('li'); const medal = el('span', 'md', ['🥇', '🥈', '🥉'][p]);
+      for (let p = 0; p < N; p++) {
+        const li = el('li'); const medal = el('span', p < 3 ? 'md' : 'md num', ['🥇', '🥈', '🥉'][p] ?? String(p + 1));
         const hit = t[p]; const m = hit && byId.get(hit[0]);
         if (m) {
           li.style.setProperty('--c', m[3]);
           const av = el('span', 'av'); if (m[5]) { const img = el('img'); img.src = m[5]; img.alt = ''; img.loading = 'lazy'; img.title = m[6]; av.append(img); } else av.textContent = [...m[1]][0];
-          const tx = el('span', 'tx'); tx.append(el('b', '', m[1]), el('small', '', m[2]), el('small', 'w', (hit[1] === 1 ? D.T.win1 : D.T.wins).replace('{c}', String(hit[1])))); // win count (owner 12-10); the % is on /kpop-bias-game/
+          const tx = el('span', 'tx'); const sub = el('small'); sub.append(el('span', 'g', m[2]), el('span', 'w', (hit[1] === 1 ? D.T.win1 : D.T.wins).replace('{c}', String(hit[1])))); // group · win count on one line (owner 12-10 wins; 12-11 tidier); the % is on /kpop-bias-game/
+          tx.append(el('b', '', m[1]), sub);
           li.append(medal, av, tx);
         } else { li.className = 'empty'; li.append(medal, el('span', 'av', '?'), el('span', 'tx', p === 0 ? D.T.empty : '—')); }
         ol.append(li);
@@ -102,7 +104,7 @@ const T = { wins: tx('👑 {c} wins', '👑 {c}회 우승'), win1: tx('👑 1 wi
     draw(null, D.T.month);
     const get = (p: string) => fetch(`/api/worldcup/stats?period=${p}`).then((x) => (x.ok ? x.json() : null)).catch(() => null);
     get('month').then(async (s: S) => {
-      if (top(s, 'girl').length >= 3 && top(s, 'boy').length >= 3) return draw(s, D.T.month);
+      if (top(s, 'girl').length >= N && top(s, 'boy').length >= N) return draw(s, D.T.month);
       const all: S = await get('all'); draw(all ?? s, all ? D.T.all : D.T.month);
     });
   }
@@ -149,13 +151,20 @@ const T = { wins: tx('👑 {c} wins', '👑 {c}회 우승'), win1: tx('👑 1 wi
   .hwc-cols :global(.tx) { display: flex; flex-direction: column; min-width: 0; font-size: .8rem; line-height: 1.2; }
   .hwc-cols :global(.tx b) { font-size: .92rem; overflow-wrap: anywhere; }
   .hwc-cols :global(.tx small) { opacity: .78; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .hwc-cols :global(.tx small.w) { opacity: 1; color: #ffd54a; font-weight: 800; font-size: .72rem; }
+  .hwc-cols :global(.tx small) { display: flex; gap: 5px; align-items: baseline; }
+  .hwc-cols :global(.tx small .g) { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+  .hwc-cols :global(.tx small .w) { flex: none; color: #ffd54a; font-weight: 800; }
+  .hwc-cols :global(.md.num) { width: 1.05rem; text-align: center; font-size: .85rem; font-weight: 900; opacity: .8; }
+  .hwc-lead .short { display: none; }
   .hwc-cols :global(li.empty) { opacity: .7; } .hwc-cols :global(li.empty .av) { background: rgba(255,255,255,.15); }
   .hwc-all { align-self: flex-end; margin-top: 10px; color: #fff; font-weight: 800; font-size: .85rem; }
   @media (max-width: 760px) {
     .hwc { grid-template-columns: minmax(0, 1fr); grid-template-areas: 'head' 'play' 'board'; padding: 18px 14px; gap: 12px; border-radius: 22px; }
     .hwc-card { min-height: 200px; } .hwc-go { flex-basis: 40%; padding: 11px 8px; } .hwc-more { flex-basis: 100%; text-align: center; }
-    .hwc-board { padding: 12px; } .hwc-cols { gap: 8px; }
+    .hwc-kicker { display: none; } .hwc h2 { margin: 0 0 2px; font-size: 1.55rem; }
+    .hwc-lead { font-size: .88rem; } .hwc-lead .full { display: none; } .hwc-lead .short { display: inline; }
+    .hwc-board { padding: 12px 10px; } .hwc-cols { gap: 8px; } .hwc-cols ol { gap: 5px; }
+    .hwc-cols :global(.tx) { font-size: .74rem; } .hwc-cols :global(.tx b) { font-size: .86rem; }
     .hwc-cols :global(li) { padding: 5px 6px 5px 4px; gap: 5px; } .hwc-cols :global(.av) { width: 32px; height: 32px; } .hwc-cols :global(li:first-child .av) { width: 38px; height: 38px; }
   }
 </style>
