@@ -1,3 +1,312 @@
 {
- "_note": "Bias world cup members still without a photo. tools/fetch_bias_photos.py (GitHub Actions: bias-photos.yml, runs when this file changes on a claude/* branch or by hand) takes `file` or searches Commons by `names` + `group` (title must not name another member), keeps only free licences, saves public/photos/cc-bias-*.webp and moves the item to bias-photos.json. Check every new photo by eye. Items left here show a name card."
+ "_note": "Bias world cup members still without a photo. tools/fetch_bias_photos.py (GitHub Actions: bias-photos.yml, runs when this file changes on a claude/* branch or by hand) takes `file` or searches Commons by `names` + `group` (title must not name another member), keeps only free licences, saves public/photos/cc-bias-*.webp and moves the item to bias-photos.json. Check every new photo by eye. Items left here show a name card.",
+ "bts--jin": {
+  "more": 4
+ },
+ "bts--rm": {
+  "more": 4
+ },
+ "bts--jimin": {
+  "more": 4
+ },
+ "bts--v": {
+  "more": 4
+ },
+ "bts--jung-kook": {
+  "more": 4
+ },
+ "blackpink--jisoo": {
+  "more": 4
+ },
+ "blackpink--jennie": {
+  "more": 4
+ },
+ "blackpink--rose": {
+  "more": 4
+ },
+ "blackpink--lisa": {
+  "more": 4
+ },
+ "twice--nayeon": {
+  "more": 4
+ },
+ "twice--sana": {
+  "more": 4
+ },
+ "twice--tzuyu": {
+  "more": 4
+ },
+ "aespa--karina": {
+  "more": 4
+ },
+ "aespa--winter": {
+  "more": 4
+ },
+ "aespa--ningning": {
+  "more": 4
+ },
+ "seventeen--hoshi": {
+  "more": 4
+ },
+ "seventeen--mingyu": {
+  "more": 4
+ },
+ "seventeen--joshua": {
+  "more": 4
+ },
+ "stray-kids--felix": {
+  "more": 4
+ },
+ "stray-kids--hyunjin": {
+  "more": 4
+ },
+ "stray-kids--han": {
+  "more": 4
+ },
+ "enhypen--jungwon": {
+  "more": 4
+ },
+ "enhypen--sunghoon": {
+  "more": 4
+ },
+ "enhypen--ni-ki": {
+  "more": 4
+ },
+ "txt--yeonjun": {
+  "more": 4
+ },
+ "ive--an-yujin": {
+  "more": 4
+ },
+ "ive--jang-wonyoung": {
+  "more": 4
+ },
+ "le-sserafim--kazuha": {
+  "more": 4
+ },
+ "ateez--san": {
+  "more": 4
+ },
+ "itzy--yuna": {
+  "more": 4
+ },
+ "monsta-x--joohoney": {
+  "more": 4
+ },
+ "illit--minju": {
+  "more": 4
+ },
+ "illit--moka": {
+  "more": 4
+ },
+ "illit--wonhee": {
+  "more": 4
+ },
+ "katseye--sophia": {
+  "more": 4
+ },
+ "stray-kids--bang-chan": {
+  "more": 4
+ },
+ "stray-kids--lee-know": {
+  "more": 4
+ },
+ "stray-kids--changbin": {
+  "more": 4
+ },
+ "stray-kids--seungmin": {
+  "more": 4
+ },
+ "stray-kids--i-n": {
+  "more": 4
+ },
+ "bts--suga": {
+  "more": 4
+ },
+ "bts--j-hope": {
+  "more": 4
+ },
+ "twice--jeongyeon": {
+  "more": 4
+ },
+ "twice--momo": {
+  "more": 4
+ },
+ "twice--jihyo": {
+  "more": 4
+ },
+ "twice--mina": {
+  "more": 4
+ },
+ "twice--dahyun": {
+  "more": 4
+ },
+ "twice--chaeyoung": {
+  "more": 4
+ },
+ "aespa--giselle": {
+  "more": 4
+ },
+ "seventeen--jeonghan": {
+  "more": 4
+ },
+ "seventeen--jun": {
+  "more": 4
+ },
+ "seventeen--wonwoo": {
+  "more": 4
+ },
+ "seventeen--woozi": {
+  "more": 4
+ },
+ "seventeen--dk": {
+  "more": 4
+ },
+ "seventeen--seungkwan": {
+  "more": 4
+ },
+ "seventeen--dino": {
+  "more": 4
+ },
+ "enhypen--heeseung": {
+  "more": 4
+ },
+ "enhypen--jay": {
+  "more": 4
+ },
+ "enhypen--sunoo": {
+  "more": 4
+ },
+ "txt--taehyun": {
+  "more": 4
+ },
+ "ive--gaeul": {
+  "more": 4
+ },
+ "ive--rei": {
+  "more": 4
+ },
+ "ive--liz": {
+  "more": 4
+ },
+ "ive--leeseo": {
+  "more": 4
+ },
+ "le-sserafim--sakura": {
+  "more": 4
+ },
+ "le-sserafim--kim-chaewon": {
+  "more": 4
+ },
+ "le-sserafim--huh-yunjin": {
+  "more": 4
+ },
+ "le-sserafim--hong-eunchae": {
+  "more": 4
+ },
+ "ateez--hongjoong": {
+  "more": 4
+ },
+ "ateez--yunho": {
+  "more": 4
+ },
+ "ateez--mingi": {
+  "more": 4
+ },
+ "ateez--wooyoung": {
+  "more": 4
+ },
+ "itzy--yeji": {
+  "more": 4
+ },
+ "itzy--lia": {
+  "more": 4
+ },
+ "itzy--ryujin": {
+  "more": 4
+ },
+ "itzy--chaeryeong": {
+  "more": 4
+ },
+ "monsta-x--i-m": {
+  "more": 4
+ },
+ "illit--yunah": {
+  "more": 4
+ },
+ "illit--iroha": {
+  "more": 4
+ },
+ "katseye--daniela": {
+  "more": 4
+ },
+ "katseye--lara": {
+  "more": 4
+ },
+ "katseye--megan": {
+  "more": 4
+ },
+ "katseye--yoonchae": {
+  "more": 4
+ },
+ "cortis--james": {
+  "more": 4
+ },
+ "cortis--juhoon": {
+  "more": 4
+ },
+ "cortis--martin": {
+  "more": 4
+ },
+ "cortis--seonghyeon": {
+  "more": 4
+ },
+ "cortis--keonho": {
+  "more": 4
+ },
+ "seventeen--s-coups": {
+  "more": 4
+ },
+ "seventeen--the8": {
+  "more": 4
+ },
+ "enhypen--jake": {
+  "more": 4
+ },
+ "txt--soobin": {
+  "more": 4
+ },
+ "txt--beomgyu": {
+  "more": 4
+ },
+ "txt--huening-kai": {
+  "more": 4
+ },
+ "ateez--yeosang": {
+  "more": 4
+ },
+ "ateez--jongho": {
+  "more": 4
+ },
+ "monsta-x--shownu": {
+  "more": 4
+ },
+ "monsta-x--minhyuk": {
+  "more": 4
+ },
+ "monsta-x--kihyun": {
+  "more": 4
+ },
+ "monsta-x--hyungwon": {
+  "more": 4
+ },
+ "katseye--manon": {
+  "more": 4
+ },
+ "seventeen--vernon": {
+  "more": 4
+ },
+ "ateez--seonghwa": {
+  "more": 4
+ }
 }

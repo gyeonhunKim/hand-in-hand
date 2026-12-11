@@ -7,6 +7,12 @@ For each item it uses the given file, or searches Commons for a single-person fi
 public/photos/cc-bias-<item>.webp (max 960 px wide), credited in src/data/bias-photos.json, and removed from the todo list.
 Items with no usable file stay in the todo list (the game shows a name card for them).
 
+Extra photos (a different photo each new game): {"more": N, "skip": ["File:..."]} on an item that already has a photo adds up to N more
+free-licensed single-person files from the member's Commons category (found from the categories of their current photo; set "cat"
+to override) or, failing that, from a search. One file per photo set (title minus trailing numbers), newest first, portrait first.
+Saved as public/photos/cc-bias-<item>-<n>.webp and listed under "more" of the item in bias-photos.json. "skip" lists files that were
+checked and rejected by eye, so a re-run does not take them again.
+
 Runs in GitHub Actions (.github/workflows/bias-photos.yml) because Commons rate-limits some shared IPs; works locally too:
     python3 tools/fetch_bias_photos.py [--dry-run]
 After it ran, look at every new photo: it must show that one member, clearly, with no watermark.
@@ -80,6 +86,76 @@ def search(spec):
     return (best[1], best[2]) if best else (None, None)
 
 
+def members():
+    g = json.load(open('src/data/artist-members.json', encoding='utf-8'))['groups']
+    slug = lambda x: re.sub(r'^-|-$', '', re.sub(r'[^a-z0-9]+', '-', unicodedata.normalize('NFD', x).encode('ascii', 'ignore').decode().lower()))
+    return {f'{gid}--{slug(m["name"])}': (m['name'], [o['name'] for o in ms if o['name'] != m['name']], gid) for gid, ms in g.items() for m in ms}
+
+
+def setkey(title):
+    """Photo set of a file: its title without extension, trailing numbers, dates and crop marks."""
+    t = re.sub(r'\.[a-z]+$', '', title[5:].lower())
+    t = re.sub(r'\(cropped\)|cropped|\(\d+\)|[\s_,-]+\d{1,3}$', '', t)
+    return re.sub(r'[\s_,-]+\d{1,3}$', '', t).strip()
+
+
+def more(item, spec, entry, who):
+    name, others, gid = who
+    cur = 'File:' + urllib.parse.unquote(entry['file'].split('File:')[1]).replace('_', ' ')
+    have = {cur} | {'File:' + urllib.parse.unquote(x['file'].split('File:')[1]).replace('_', ' ') for x in entry.get('more', [])}
+    skip = set(spec.get('skip', [])) | have
+    cats = [spec['cat']] if spec.get('cat') else []
+    if not cats:
+        r = get({'action': 'query', 'titles': cur, 'prop': 'categories', 'cllimit': 100, 'clshow': '!hidden'})
+        cats = [c['title'] for p in r['query']['pages'] for c in p.get('categories', []) if has(c['title'], [name])]
+    names = [name] + [re.sub(r'\s*\(.*?\)', '', c[9:]) for c in cats]
+    titles = []
+    for c in cats[:3]:
+        r = get({'action': 'query', 'list': 'categorymembers', 'cmtitle': c, 'cmtype': 'file|subcat', 'cmlimit': 500})
+        for x in r['query']['categorymembers']:
+            if x['ns'] == 6: titles.append(x['title'])
+            elif x['ns'] == 14 and has(x['title'], names) and len(titles) < 400:
+                sub = get({'action': 'query', 'list': 'categorymembers', 'cmtitle': x['title'], 'cmtype': 'file', 'cmlimit': 200})
+                titles += [y['title'] for y in sub['query']['categorymembers']]
+    if not titles:
+        r = get({'action': 'query', 'list': 'search', 'srsearch': f'{name} {gid.replace("-", " ")}', 'srnamespace': 6, 'srlimit': 50, 'srprop': ''})
+        titles = [x['title'] for x in r['query']['search'] if has(x['title'], [gid.replace('-', ' ')])]
+    exclude = [o for o in others if len(o) > 2] + spec.get('exclude', [])
+    ok = [t for t in dict.fromkeys(titles) if t not in skip and not BAD.search(t) and re.search(r'\.(jpe?g|png|webp)$', t, re.I)
+          and has(t, names) and not has(t, exclude) and ' and ' not in norm(t) and ' & ' not in t and ' with ' not in norm(t)]
+    sets = {setkey(t) for t in have}
+    picks = []
+    for i in range(0, min(len(ok), 150), 40):
+        for t, ii in info(ok[i:i + 40]).items():
+            w, h = ii['width'], ii['height']
+            if not free(ii) or w < 500 or h < w * 0.75:
+                continue
+            yrs = re.findall(r'20\d\d', t)
+            picks.append(((int(yrs[-1]) if yrs else 2000) + (0.5 if h >= w else 0) + (0.3 if 'cropped' in t.lower() else 0), t, ii))
+        time.sleep(1)
+    out = []
+    for _, t, ii in sorted(picks, key=lambda x: -x[0]):
+        if len(out) >= spec['more'] or setkey(t) in sets:
+            continue
+        sets.add(setkey(t)); out.append((t, ii))
+    return out
+
+
+def save(ii, src):
+    if DRY:
+        return
+    im = Image.open(io.BytesIO(fetch(ii.get('thumburl') or ii['url']))).convert('RGB')
+    if im.width > 960:
+        im = im.resize((960, round(im.height * 960 / im.width)), Image.LANCZOS)
+    im.save('public' + src, 'WEBP', quality=80, method=6)
+
+
+def credit(ii, src):
+    m = ii['extmetadata']
+    return {'src': src, 'author': author(ii), 'file': ii['descriptionurl'],
+            'licence': m['LicenseShortName']['value'].strip(), 'licenceUrl': m.get('LicenseUrl', {}).get('value', '')}
+
+
 def author(ii):
     m = ii.get('extmetadata', {})
     a = re.sub(r'<[^>]+>', '', html.unescape(m.get('Artist', {}).get('value', ''))).strip()
@@ -90,8 +166,28 @@ def main():
     todo = json.load(open(TODO, encoding='utf-8'))
     photos = json.load(open(PHOTOS, encoding='utf-8'))
     done, failed = [], []
+    who = members()
     for item, spec in list(todo.items()):
-        if item.startswith('_') or item in photos:
+        if item.startswith('_'):
+            continue
+        if spec.get('more') and item in photos:
+            try:
+                got = more(item, spec, photos[item], who.get(item, (item.split('--')[-1].replace('-', ' '), [], item.split('--')[0])))
+                lst = photos[item].setdefault('more', [])
+                for t, ii in got:
+                    n = len(lst) + 2
+                    src = f'/photos/cc-bias-{item.replace("--", "-")}-{n}.webp'
+                    save(ii, src); lst.append(credit(ii, src)); time.sleep(1)
+                    print('more:', item, n, '<-', t, '|', lst[-1]['licence'], '|', lst[-1]['author'])
+                if not lst:
+                    del photos[item]['more']
+                print(f'more done: {item}: {len(got)} new, {1 + len(lst)} photos in all')
+                del todo[item]; done.append(item)
+            except Exception as e:
+                failed.append(item); print('error:', item, e)
+            time.sleep(2)
+            continue
+        if item in photos:
             continue
         try:
             if spec.get('file'):
