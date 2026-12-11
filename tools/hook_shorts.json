@@ -1413,5 +1413,98 @@
     "min": 3.0
    }
   ]
+ },
+ "hx-why-i-built": {
+  "bgm": "w51-seoul-winter.wav",
+  "bgm_vol": 0.35,
+  "calm": true,
+  "no_auto_sfx": true,
+  "beats": [
+   {
+    "hook": true,
+    "bg": "kc-budapest-sunset-castle.webp",
+    "cap": "I'm a Korean living in *Budapest*.",
+    "vo": "",
+    "min": 3.0,
+    "dark": 0.25,
+    "size": 80,
+    "cap_y": 1500,
+    "static": true
+   },
+   {
+    "hook": true,
+    "bg": "kc-budapest-night.webp",
+    "cap": "Here, I met so many people who *love Korea*.",
+    "vo": "",
+    "min": 3.0,
+    "dark": 0.35,
+    "size": 80,
+    "cap_y": 1500
+   },
+   {
+    "hook": true,
+    "bg": "kc-budapest-cafe-iced-coffee.webp",
+    "cap": "Where to eat. What to say. How to see a *concert*.",
+    "vo": "",
+    "min": 3.0,
+    "dark": 0.35,
+    "size": 80,
+    "cap_y": 1500,
+    "static": true
+   },
+   {
+    "hook": true,
+    "bg": "kc-budapest-cafe-iced-coffee.webp",
+    "blur": true,
+    "dark": 0.55,
+    "shot": "promo-video/public/screens/learn-1.png",
+    "shot_h": 1150,
+    "shot_y": 170,
+    "cap": "So I started building a *small site* for them.",
+    "vo": "",
+    "min": 2.8,
+    "size": 74,
+    "cap_y": 1560
+   },
+   {
+    "hook": true,
+    "bg": "kc-budapest-night.webp",
+    "blur": true,
+    "dark": 0.55,
+    "shot": "promo-video/public/screens/plan-1.png",
+    "shot_h": 1150,
+    "shot_y": 170,
+    "cap": "Korean words. *Trip plans*. K-pop dates.",
+    "vo": "",
+    "min": 2.8,
+    "size": 74,
+    "cap_y": 1560
+   },
+   {
+    "hook": true,
+    "bg": "kc-budapest-sunset-castle.webp",
+    "blur": true,
+    "dark": 0.55,
+    "shot": "promo-video/public/screens/br-langs.png",
+    "shot_h": 1150,
+    "shot_y": 170,
+    "cap": "In *8 languages*. Free. One page at a time.",
+    "vo": "",
+    "min": 2.8,
+    "size": 74,
+    "cap_y": 1560
+   },
+   {
+    "hook": true,
+    "bg": "kc-hungary-cat-window.webp",
+    "cap": "From Budapest, for anyone who loves Korea. *kchingu.net*",
+    "vo": "",
+    "min": 3.4,
+    "dark": 0.3,
+    "size": 80,
+    "cap_y": 1500,
+    "static": true
+   }
+  ]
  }
 }

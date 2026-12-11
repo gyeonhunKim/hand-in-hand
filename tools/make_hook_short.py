@@ -33,6 +33,8 @@ def tts(beats, voice, speed):
     k = Kokoro(f'{kd}/kokoro-v1.0.onnx', f'{kd}/voices-v1.0.bin')
     out = []
     for b in beats:
+        if not b.get('vo', '').strip():  # silent beat (text only): min seconds of silence
+            out.append(np.zeros(int(b.get('min', 2.5) * SR), np.float32)); continue
         parts = re.split(r'\{(.+?)\}', b['vo'])  # {한국어} = said by the Korean voice
         segs = []
         for i, txt in enumerate(parts):
@@ -321,6 +323,15 @@ def main():
         if b.get('blur'): frame = frame.filter(ImageFilter.GaussianBlur(14))
         dark = Image.new('RGB', (W, H), (10, 8, 20))
         frame = Image.blend(frame, dark, b.get('dark', 0.42))
+        if b.get('shot'):  # phone screenshot card over the (blurred) background
+            key = ('shot', b['shot'])
+            if key not in cache:
+                sh = Image.open(ROOT / b['shot']).convert('RGB'); hh = b.get('shot_h', 1250)
+                sh = sh.resize((int(sh.width * hh / sh.height), hh), Image.LANCZOS)
+                m = Image.new('L', sh.size, 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, sh.width, sh.height), 48, fill=255)
+                cache[key] = (sh, m)
+            sh, m = cache[key]
+            frame.paste(sh, ((W - sh.width) // 2, b.get('shot_y', 150)), m)
         if b.get('big'): draw_big(frame, b['big'], tb, cache)
         for (c0, c1, ws) in cap_t[bi]:
             if c0 <= t < c1:
