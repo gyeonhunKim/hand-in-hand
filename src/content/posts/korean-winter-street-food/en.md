@@ -59,4 +59,4 @@ Some stalls are hard to find because they move around; Koreans even use map apps
 - **"얼마예요?"** (*eolmayeyo?*), "How much?"
 - **"현금만 돼요?"** (*hyeongeumman dwaeyo?*), "Cash only?"
 
-More: [Korea in January](/posts/korea-in-january-guide/) · [Korean foods foreigners love](/posts/korean-foods-foreigners-love/) · [Korean café culture](/posts/korean-cafe-culture/)
+More: [How Koreans actually do winter](/posts/how-koreans-do-winter/) · [Korea in January](/posts/korea-in-january-guide/) · [Korean foods foreigners love](/posts/korean-foods-foreigners-love/) · [Korean café culture](/posts/korean-cafe-culture/)
