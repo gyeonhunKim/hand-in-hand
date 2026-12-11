@@ -1,6 +1,9 @@
 {
  "_note": "Reader-facing site updates (newest first). Shown in the footer (latest one) and on /updates/. en + ko required; other languages optional (fall back to en). link = path without language prefix.",
  "items": [
+  {"date": "2026-12-11", "link": "posts/stray-kids-skz-replay-2026-pt2/", "en": "New: Stray Kids' SKZ-REPLAY 2026 Pt.2 (17 Dec): release time in your time zone, the 21-track list and the new song 'Irreplaceable'", "ko": "새 글: 스트레이 키즈 'SKZ-REPLAY 2026 Pt.2'(12월 17일) 나라별 발매 시간, 21곡 트랙리스트, 신곡 'Irreplaceable'"},
+  {"date": "2026-12-11", "link": "posts/exo-kase-kai-sehun-waking-up-the-city/", "en": "New: who are EXO-KASE? Kai and Sehun's new unit, the album Waking Up The City and the SILENT CITY fan concert tour", "ko": "새 글: 엑소 카이세훈(EXO-KASE) 총정리. 카이·세훈 유닛, 앨범 'Waking Up The City', 팬콘 투어 SILENT CITY"},
+  {"date": "2026-12-11", "link": "posts/who-are-hearts2hearts/", "en": "New: who are Hearts2Hearts? SM's 8-member girl group, members and birthdays, the songs to start with and what's next", "ko": "새 글: 하츠투하츠는 누구? SM 8인조 걸그룹 멤버·생일, 입문곡, 다음 컴백 계획"},
   {"date": "2026-12-10", "link": "posts/i-live-alone-code-kunst-jungkook-love-is-blind/", "en": "New: Jung Kook on I Live Alone? What really happened in Code Kunst's episode (4 Dec), the story behind \"Love is Blind\" and how it charted", "ko": "새 글: 나 혼자 산다 코드쿤스트 편 리뷰. 정국 목소리의 정체, ‘Love is Blind’ 비하인드와 차트 성적"},
   {"date": "2026-12-10", "link": "posts/olive-young-global-sign-up-guide/", "en": "New: how to join Olive Young Global from abroad, what new members get and how the referral program really works (coupons, not cash)", "ko": "새 글: 해외에서 올리브영 글로벌 가입하는 법, 신규 회원 혜택, 친구추천 제도의 실제 조건(현금 아닌 쿠폰)"},
   {"date": "2026-12-10", "link": "kpop-bias-game/", "en": "Bias world cup: every member of all 16 groups now has a credited photo (68 new free-licensed portraits, from S.COUPS to CORTIS)", "ko": "최애 월드컵: 16개 그룹 멤버 전원 사진 완성 (출처 표기한 자유 이용 사진 68장 추가, 에스쿱스부터 코르티스까지)"},
