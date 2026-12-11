@@ -5,8 +5,10 @@ import memberData from '../data/artist-members.json';
 export const BIAS_COLORS: Record<string, string> = {
   bts: '#7b5cd6', seventeen: '#e98aa4', 'stray-kids': '#d83a3a', enhypen: '#b3263a', txt: '#3aa3e0', ateez: '#f06a2a', 'monsta-x': '#4a5f8c', cortis: '#d8342c',
   'nct-127': '#2fbf71', 'nct-dream': '#7ccf3a', wayv: '#1c9c8a', 'nct-wish': '#4fc3e8', treasure: '#2b7de9', riize: '#e8742c',
+  boynextdoor: '#3fa34d', zerobaseone: '#4a8fe7', tws: '#5ab4f0', shinee: '#38c6b5',
   blackpink: '#ec4f8c', twice: '#ff7a59', aespa: '#6c4cf5', ive: '#e0407a', 'le-sserafim': '#1f9e8f', itzy: '#f2a20c', illit: '#f27fb3', katseye: '#a64bd6',
   babymonster: '#c2185b', 'i-dle': '#9b30d9', 'red-velvet': '#d6244a', nmixx: '#2c4fd6',
+  'kiss-of-life': '#e03a5f', stayc: '#f26b9b', hearts2hearts: '#f0588a', 'girls-generation': '#e86fa8',
   'male-stars': '#2f6fdb', 'female-stars': '#e2557c',
 };
 /** Item id part for a member name: "Bang Chan" -> "bang-chan", "Rosé" -> "rose". Never change: ids are stored in the API. */

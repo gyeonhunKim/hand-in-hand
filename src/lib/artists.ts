@@ -9,7 +9,7 @@ import type { Lang } from '../i18n/ui';
 
 // Other spellings used in our data or in post titles.
 const ALIASES: Record<string, string[]> = {
-  txt: ['TXT', 'TOMORROW X TOGETHER'], 'i-dle': ['i-dle', '(G)I-DLE', 'G)I-DLE'], 'nct-127': ['NCT 127'], 'nct-dream': ['NCT DREAM'], wayv: ['WayV', 'WAYV'], 'nct-wish': ['NCT WISH'],
+  txt: ['TXT', 'TOMORROW X TOGETHER'], 'i-dle': ['i-dle', '(G)I-DLE', 'G)I-DLE'], 'nct-127': ['NCT 127'], 'nct-dream': ['NCT DREAM'], wayv: ['WayV', 'WAYV'], 'nct-wish': ['NCT WISH'], zerobaseone: ['ZEROBASEONE', 'ZB1'], hearts2hearts: ['Hearts2Hearts', 'H2H'],
   'girls-generation': ["Girls' Generation", 'SNSD'], seventeen: ['SEVENTEEN', 'Seventeen'], aespa: ['aespa', 'Aespa'],
 };
 const norm = (s: string) => s.toLowerCase().replace(/[^a-z0-9가-힣]/g, '');

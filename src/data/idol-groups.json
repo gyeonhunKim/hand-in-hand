@@ -209,6 +209,14 @@
       }
     },
     {
+      "id": "zerobaseone",
+      "post": "who-are-zerobaseone",
+      "name": "ZEROBASEONE",
+      "ko": "제로베이스원",
+      "fandom": "ZEROSE",
+      "debut": 2023
+    },
+    {
       "id": "monsta-x",
       "name": "MONSTA X",
       "ko": "몬스타엑스",
@@ -568,6 +576,14 @@
         "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
         "year": "2015"
       }
+    },
+    {
+      "id": "hearts2hearts",
+      "post": "who-are-hearts2hearts",
+      "name": "Hearts2Hearts",
+      "ko": "하츠투하츠",
+      "fandom": "S2U",
+      "debut": 2025
     }
   ]
 }
