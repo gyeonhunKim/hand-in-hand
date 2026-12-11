@@ -1352,5 +1352,102 @@
     "min": 3.0
    }
   ]
+ },
+ "hx-kpop-2026-numbers": {
+  "speed": 1.1,
+  "bgm": "news-kpop-w50.wav",
+  "beats": [
+   {
+    "hook": true,
+    "bg": "art-ai-concert-lightsticks-purple.webp",
+    "dark": 0.3,
+    "cap": "*40 days* at No. 1… and that's NOT the craziest K-pop number of 2026",
+    "vo": "Forty days at number one. And that's not even the craziest K-pop number of 2026.",
+    "cap_y": 1250,
+    "size": 92
+   },
+   {
+    "bg": "art-ai-concert-lightsticks-purple.webp",
+    "blur": true,
+    "big": {
+     "card": [
+      "40 DAYS",
+      "IVE · BANG BANG · Melon #1"
+     ]
+    },
+    "cap": "*IVE* ruled Korea's chart for 40 days",
+    "vo": "IVE's Bang Bang. Forty days at number one in Korea."
+   },
+   {
+    "bg": "art-ai-lightstick-hand.webp",
+    "blur": true,
+    "big": {
+     "card": [
+      "10 DAYS",
+      "I.O.I · first song in 9 years"
+     ]
+    },
+    "cap": "*I.O.I* came back after 9 years… No. 1 in *10 days*",
+    "vo": "I.O.I came back after nine years, and hit number one in ten days."
+   },
+   {
+    "bg": "art-album-stack.webp",
+    "blur": true,
+    "big": {
+     "card": [
+      "1.2M",
+      "CORTIS · albums sold on DAY ONE"
+     ]
+    },
+    "cap": "*CORTIS:* 1.2 million albums. In *one day.*",
+    "vo": "CORTIS sold one point two million albums. In one day."
+   },
+   {
+    "bg": "art-ai-concert-crowd.webp",
+    "blur": true,
+    "big": {
+     "card": [
+      "9 IN A ROW",
+      "Stray Kids · Billboard 200 #1"
+     ]
+    },
+    "cap": "*Stray Kids:* 9 No. 1 albums in a row in the US",
+    "vo": "Stray Kids. Nine number one albums in a row in America."
+   },
+   {
+    "bg": "art-film-reel.webp",
+    "blur": true,
+    "big": {
+     "card": [
+      "2 OSCARS",
+      "Golden · KPop Demon Hunters"
+     ]
+    },
+    "cap": "A *cartoon* girl group won *Oscars*",
+    "vo": "A cartoon girl group won Oscars. Golden."
+   },
+   {
+    "bg": "art-confetti-stage.webp",
+    "blur": true,
+    "big": {
+     "card": [
+      "0 DAYS",
+      "BTS · SWIM · Hot 100 #1"
+     ]
+    },
+    "cap": "*BTS?* Zero days. SWIM *debuted* at No. 1",
+    "vo": "And BTS? Zero days. Swim debuted at number one on the Hot 100.",
+    "sfx": "syn-boom"
+   },
+   {
+    "bg": "art-ai-lightstick-crowd.webp",
+    "big": {
+     "emoji": "🏆"
+    },
+    "cap": "Our picks: *IVE* & *BTS.* Who's YOUR group of 2026?",
+    "vo": "Our picks? IVE and BTS. Who's your group of the year? Comment.",
+    "min": 3.4
+   }
+  ]
  }
 }
