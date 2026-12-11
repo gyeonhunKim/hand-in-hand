@@ -1,0 +1,391 @@
+---
+// /snail-race/: 달팽이 레이스. Type 2–8 names (or pick K-food / fandom presets), pick your snail, watch a random race.
+// Fairness: every race gets a 32-bit seed from crypto.getRandomValues; the finishing order is a Fisher–Yates shuffle
+// from that seed, and each snail's naps / dashes are then scripted so it reaches the line in its drawn place.
+// So every snail has the same chance, and the same seed replays the same race: share links carry ?i=names&r=seed.
+// Runs in the browser only. Sister games: LuckGames.astro.
+import { mk } from '../i18n/tr';
+import Base from '../layouts/Base.astro';
+import LuckGames from './LuckGames.astro';
+import { href, type Lang } from '../i18n/ui';
+interface Props { lang: Lang }
+const { lang } = Astro.props; const tx = mk(lang);
+const title = tx('Snail Race Game Online: Random Race to Pick a Winner (or Who Pays)', '달팽이 레이스 게임 온라인: 이름 넣고 달팽이 경주로 당첨·꼴찌 정하기');
+const desc = tx('Free online snail race for 2 to 8 racers. Type names, pick your snail and watch them crawl, nap and dash to the finish. Winner gets the prize, last place pays. Share a replay link with friends. No sign-up.',
+  '2명부터 8명까지 이름을 넣고 달팽이 경주로 정하는 무료 게임. 내 달팽이를 찍고, 졸다가 질주하는 레이스를 구경하세요. 1등은 당첨, 꼴찌는 벌칙! 친구에게 같은 경주 다시보기 링크도 보낼 수 있어요. 가입 없음.');
+const presets = {
+  food: tx('Tteokbokki\nKimbap\nHotteok\nBungeoppang\nMandu\nDalgona', '떡볶이\n김밥\n호떡\n붕어빵\n만두\n달고나'),
+  fandom: 'ARMY\nBLINK\nSTAY\nCARAT\nONCE\nMY\nENGENE\nMOA',
+  names: tx('Player 1\nPlayer 2\nPlayer 3\nPlayer 4', '참가자 1\n참가자 2\n참가자 3\n참가자 4'),
+  lunch: tx('Kimchi stew\nJjajangmyeon\nFried chicken\nBibimbap\nRamyeon', '김치찌개\n짜장면\n치킨\n비빔밥\n라면'),
+};
+const T = {
+  needTwo: tx('Add at least 2 racers (one per line).', '참가자를 2명 이상 넣어 주세요 (한 줄에 하나).'),
+  pickHint: tx('Tap a snail to cheer for it (optional), then press Start.', '응원할 달팽이를 눌러 찍고(선택) 출발을 누르세요.'),
+  yourPick: tx('Your pick: {x}', '내 픽: {x}'),
+  lead: [tx('{x} takes the lead!', '{x} 선두로!'), tx('{x} slides ahead!', '{x} 치고 나간다!'), tx('Here comes {x}!', '{x} 역전!'), tx('{x} is in front now!', '{x}, 지금 1위!')],
+  nap: tx('{x} fell asleep 💤', '{x} 졸고 있어요 💤'),
+  dash: tx('{x} found a turbo leaf 💨', '{x} 터보 발동 💨'),
+  wins: tx('{x} wins! 🏆', '{x} 우승! 🏆'),
+  go: tx('GO!', '출발!'),
+  last: tx('Last place', '꼴찌'),
+  pickWon: tx('Your snail won! 🎉', '내 달팽이가 1등! 🎉'),
+  pickPlace: tx('Your snail ({x}) finished #{n}', '내 달팽이({x})는 {n}등'),
+  pickLast: tx('Your snail ({x}) came last 😅', '내 달팽이({x})는 꼴찌 😅'),
+  replay: tx('A friend sent you this race. Press Start to watch the replay.', '친구가 보낸 경주예요. 출발을 누르면 같은 경주를 다시 봐요.'),
+  shareText: tx('Snail race result', '달팽이 레이스 결과'),
+  copied: tx('Copied!', '복사했어요!'),
+  imgTitle: tx('SNAIL RACE RESULT', '달팽이 레이스 결과'),
+  place: tx('#{n}', '{n}등'),
+};
+const faq = [
+  [tx('How does the snail race work?', '달팽이 레이스는 어떻게 하나요?'),
+   tx('Type 2 to 8 names (people, lunch menus, penalties), tap the snail you cheer for if you like, and press Start. The snails crawl, nap and dash; the first one over the line wins and the last one can do the penalty.',
+      '이름을 2~8개 넣고(사람, 점심 메뉴, 벌칙), 원하면 응원할 달팽이를 찍은 뒤 출발을 눌러요. 달팽이들이 기어가다 졸기도 하고 질주도 해요. 먼저 들어온 달팽이가 1등, 꼴찌는 벌칙!')],
+  [tx('Is it fair?', '공정한가요?'),
+   tx('Yes. Before the start, the finishing order is drawn with your browser’s cryptographic random generator, so every snail has exactly the same chance. Lane, name and which snail you pick change nothing; the naps and dashes are only the show on the way there.',
+      '네. 출발 전에 브라우저의 암호학적 난수로 순위를 먼저 뽑아서, 모든 달팽이의 확률이 똑같아요. 레인, 이름, 내가 찍은 달팽이는 결과에 영향이 없고, 졸기·질주는 그 결과까지 가는 연출이에요.')],
+  [tx('Can my friends see the same race?', '친구도 같은 경주를 볼 수 있나요?'),
+   tx('Yes. “Share result” makes a link with the names and the race number, so your friend watches exactly the same race (same naps, same photo finish) on their phone.',
+      '네. “결과 공유”를 누르면 이름과 경주 번호가 담긴 링크가 만들어져서, 친구 휴대폰에서도 똑같은 경주(같은 졸기, 같은 막판 역전)가 재생돼요.')],
+  [tx('What can I use it for?', '어디에 쓰면 좋아요?'),
+   tx('Who pays for coffee, who goes first, what to eat for lunch, or just a race between K-food snails or fandom names while you wait.',
+      '커피 내기, 순서 정하기, 점심 메뉴 고르기, 아니면 그냥 K-푸드 달팽이나 팬덤끼리 경주 붙여 보기!')],
+  [tx('Are my names sent anywhere?', '입력한 이름이 어딘가로 전송되나요?'),
+   tx('No. The race runs in your browser. Your last list stays only on this device.',
+      '아니요. 경주는 브라우저 안에서만 돌아가요. 마지막 목록만 이 기기에 저장돼요.')],
+];
+const jsonLd = { '@context': 'https://schema.org', '@graph': [
+  { '@type': 'WebApplication', name: title, url: `https://kchingu.net${href(lang, 'snail-race/')}`, applicationCategory: 'GameApplication', operatingSystem: 'Any', offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' }, inLanguage: lang },
+  { '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
+] };
+---
+<Base lang={lang} title={title} description={desc} altPath="snail-race/" jsonLd={jsonLd} image="/og/snail-race.jpg">
+  <div class="sr">
+    <div class="game-head">
+      <div>
+      <h1>{tx('🐌 Snail race: who crawls home first?', '🐌 달팽이 레이스: 누가 먼저 도착할까?')}</h1>
+      <p class="lead">{tx('Put in names, pick your snail and watch. They nap, they dash, and the result is pure luck.', '이름 넣고, 내 달팽이 찍고, 구경하기. 졸다가 질주하다가, 결과는 오로지 운!')}</p>
+      </div>
+      <img class="game-art" src="/photos/art-game-snail-race.webp" alt={tx('Three cartoon snails with colourful shells racing to a checkered finish line', '알록달록한 껍데기의 만화 달팽이 세 마리가 체크무늬 결승선으로 경주하는 그림')} width="320" height="320" loading="eager" decoding="async" />
+    </div>
+
+    <section class="sr-box">
+      <div class="sr-track" data-track aria-label={tx('Race track', '경주 트랙')}>
+        <div class="sr-finish" aria-hidden="true"></div>
+        <div class="sr-count" data-count hidden aria-hidden="true"></div>
+      </div>
+      <p class="sr-call" data-call aria-live="polite"></p>
+      <p class="sr-acts sr-main">
+        <button type="button" class="sr-go" data-start>🏁 {tx('Start', '출발')}</button>
+      </p>
+
+      <div class="sr-result" data-result hidden>
+        <ol class="sr-rank" data-rank></ol>
+        <p class="sr-pick" data-pickres></p>
+        <p class="sr-acts">
+          <button type="button" data-share>📤 {tx('Share result', '결과 공유')}</button>
+          <button type="button" data-img>🖼️ {tx('Save image', '이미지 저장')}</button>
+          <button type="button" data-again>🔁 {tx('New race', '다시 경주')}</button>
+        </p>
+      </div>
+
+      <label class="sr-label" for="sr-items">{tx('Racers (one per line, 2 to 8)', '참가자 (한 줄에 하나, 2~8개)')}</label>
+      <textarea id="sr-items" data-items rows="5" spellcheck="false"></textarea>
+      <p class="sr-presets">
+        <button type="button" data-preset="food">🍢 {tx('K-food snails', 'K-푸드 달팽이')}</button>
+        <button type="button" data-preset="fandom">💜 {tx('Fandoms', '팬덤')}</button>
+        <button type="button" data-preset="names">👥 {tx('Names', '이름')}</button>
+        <button type="button" data-preset="lunch">🍜 {tx('Lunch menu', '점심 메뉴')}</button>
+      </p>
+    </section>
+
+    <LuckGames lang={lang} current="snail-race" />
+
+    <section class="sr-info">
+      <h2>{tx('How to play', '하는 법')}</h2>
+      <ol>
+        <li>{tx('Type the racers, one per line, or tap a preset such as “K-food snails”.', '참가자를 한 줄에 하나씩 넣거나 “K-푸드 달팽이” 같은 예시를 눌러요.')}</li>
+        <li>{tx('Tap the snail you cheer for (optional) and press Start.', '응원할 달팽이를 누르고(선택) 출발!')}</li>
+        <li>{tx('First over the line wins, last place does the penalty. Share the result and your friends can watch the same race.', '1등은 당첨, 꼴찌는 벌칙. 결과를 공유하면 친구도 같은 경주를 볼 수 있어요.')}</li>
+      </ol>
+      <p>{tx('Racing K-food? Try the real thing: ', '진짜 맛도 궁금하다면: ')}<a href={href(lang, 'local/')}>{tx('Local picks', '현지인 추천')}</a> · <a href={href(lang, 'trip-planner/')}>{tx('Trip planner', '여행 플래너')}</a></p>
+    </section>
+
+    <section class="sr-faq">
+      <h2>FAQ</h2>
+      {faq.map(([q, a]) => <details><summary>{q}</summary><p>{a}</p></details>)}
+    </section>
+  </div>
+  <script type="application/json" data-sr-t set:html={JSON.stringify(T)} />
+  <script type="application/json" data-sr-presets set:html={JSON.stringify(presets)} />
+</Base>
+
+<script>
+  const T = JSON.parse(document.querySelector('[data-sr-t]')!.textContent || '{}');
+  const PRESETS: Record<string, string> = JSON.parse(document.querySelector('[data-sr-presets]')!.textContent || '{}');
+  const $ = <E extends Element = HTMLElement>(s: string) => document.querySelector<E>(s)!;
+  const track = $('[data-track]'), call = $('[data-call]'), startBtn = $<HTMLButtonElement>('[data-start]');
+  const itemsIn = $<HTMLTextAreaElement>('[data-items]'), resultBox = $('[data-result]'), rankList = $('[data-rank]');
+  const countEl = $('[data-count]'), pickRes = $('[data-pickres]');
+  const COLORS = ['#e8445f', '#4f6bed', '#1fae86', '#f2a516', '#c34fd6', '#2a9fd6', '#ef7a2a', '#7c8a20'];
+  const KEY = 'kc-snail-race', MAX = 8, SEGS = 10;
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  let items: string[] = [];
+  let pick = -1;            // lane the reader cheers for
+  let busy = false;
+  let seed = 0;             // seed of the race on screen (0 = none yet)
+  let friendSeed = 0;       // seed from a shared link, used once
+  let order: number[] = []; // lanes in finishing order
+  let lanes: { el: HTMLElement; snail: HTMLElement; fx: HTMLElement }[] = [];
+
+  const cryptoU32 = () => crypto.getRandomValues(new Uint32Array(1))[0] || 1;
+  function prng(a: number) { // mulberry32: same seed → same race
+    return () => { a |= 0; a = (a + 0x6d2b79f5) | 0; let t = Math.imul(a ^ (a >>> 15), 1 | a); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+  }
+  const clean = (s: string) => s.replace(/[,\u0000-\u001f]/g, '').trim().slice(0, 24);
+  const parse = (s: string) => s.split(/\n/).map(clean).filter(Boolean).slice(0, MAX);
+  const short = (s: string, n: number) => (s.length > n ? s.slice(0, n - 1) + '…' : s);
+
+  const snailSvg = (c: string) => `<svg viewBox="0 0 64 40" aria-hidden="true"><path class="body" d="M4 34c0-3 3-5 8-5h30c6 0 9-3 11-8l2-6c1-2 4-2 4 1v6c0 8-5 14-14 14H8c-3 0-4-1-4-2z" fill="#f6d58a" stroke="#8a6a2a" stroke-width="1.5"/><path d="M53 15l-3-10M58 15l2-10" stroke="#8a6a2a" stroke-width="1.8" stroke-linecap="round"/><circle cx="50" cy="4.5" r="2.6" fill="#2b2530"/><circle cx="60" cy="4.5" r="2.6" fill="#2b2530"/><circle cx="27" cy="18" r="14" fill="${c}" stroke="#2b2530" stroke-width="1.8"/><path d="M27 18a2 2 0 0 1 4 0a4 4 0 0 1-8 0a6 6 0 0 1 12 0a8 8 0 0 1-16 0a10 10 0 0 1 20 0" fill="none" stroke="rgba(255,255,255,.75)" stroke-width="2" stroke-linecap="round"/></svg>`;
+
+  function build() {
+    track.querySelectorAll('.sr-lane').forEach((e) => e.remove());
+    lanes = items.map((name, i) => {
+      const el = document.createElement('button');
+      el.type = 'button'; el.className = 'sr-lane' + (i === pick ? ' picked' : ''); el.style.setProperty('--c', COLORS[i % COLORS.length]);
+      el.setAttribute('aria-pressed', String(i === pick)); el.setAttribute('aria-label', name);
+      const snail = document.createElement('span'); snail.className = 'sr-snail';
+      snail.innerHTML = `<span class="sr-name">${i === pick ? '⭐ ' : ''}</span><span class="sr-fx"></span>${snailSvg(COLORS[i % COLORS.length])}`;
+      (snail.querySelector('.sr-name') as HTMLElement).append(short(name, 12));
+      el.append(snail);
+      el.addEventListener('click', () => { if (busy) return; pick = pick === i ? -1 : i; build(); hint(); });
+      track.insertBefore(el, countEl);
+      return { el, snail, fx: snail.querySelector('.sr-fx') as HTMLElement };
+    });
+    startBtn.disabled = items.length < 2;
+  }
+  function hint() {
+    if (items.length < 2) call.textContent = T.needTwo;
+    else if (friendSeed) call.textContent = T.replay;
+    else call.textContent = pick >= 0 ? T.yourPick.replace('{x}', items[pick]) : T.pickHint;
+  }
+  function setItems(list: string[], writeBack = true) {
+    items = list.slice(0, MAX); if (pick >= items.length) pick = -1;
+    if (writeBack) itemsIn.value = items.join('\n');
+    seed = 0; resultBox.hidden = true; build(); hint(); place(items.map(() => 0));
+  }
+  function save() { try { localStorage.setItem(KEY, JSON.stringify({ items: itemsIn.value })); } catch {} }
+
+  // Snail x position: p in [0,1] of the free track width
+  let lastPs: number[] = [];
+  function place(ps: number[]) {
+    lastPs = ps;
+    const w = track.clientWidth - 76 - 18; // snail width, finish strip
+    lanes.forEach((l, i) => { l.snail.style.transform = `translateX(${Math.max(0, ps[i] ?? 0) * w}px)`; });
+  }
+
+  // A race script: finishing order + per-snail piecewise-linear progress that reaches 1 at its finish time.
+  function script(s: number, n: number) {
+    const r = prng(s);
+    const ord = [...Array(n).keys()];
+    for (let i = n - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [ord[i], ord[j]] = [ord[j], ord[i]]; }
+    const b0 = 9 + r() * 2, base = reduced ? 2.2 : b0; // winner's time in seconds (always draw, so replays match)
+    const fin: number[] = Array(n); let t = base;
+    ord.forEach((lane, k) => { const g = 0.35 + r() * 0.75; if (k) t += reduced ? 0.15 : g; fin[lane] = t; });
+    const plans = [...Array(n).keys()].map((lane) => {
+      const w = Array.from({ length: SEGS }, () => 0.45 + r());
+      const kind: ('' | 'nap' | 'dash')[] = Array(SEGS).fill('');
+      if (r() < 0.6) { const k = 1 + Math.floor(r() * (SEGS - 3)); w[k] = 0; kind[k] = 'nap'; }
+      if (r() < 0.6) { const k = 2 + Math.floor(r() * (SEGS - 3)); if (!kind[k]) { w[k] *= 3.2; kind[k] = 'dash'; } }
+      const sum = w.reduce((a, b) => a + b, 0); let acc = 0;
+      const cum = [0, ...w.map((v) => (acc += v / sum))];
+      return { T: fin[lane], cum, kind };
+    });
+    return { ord, plans, end: Math.max(...fin) };
+  }
+  const progress = (pl: { T: number; cum: number[] }, t: number) => {
+    if (t >= pl.T) return 1;
+    const x = (t / pl.T) * SEGS, k = Math.floor(x);
+    return pl.cum[k] + (pl.cum[k + 1] - pl.cum[k]) * (x - k);
+  };
+  const segKind = (pl: { T: number; kind: string[] }, t: number) => (t >= pl.T ? '' : pl.kind[Math.floor((t / pl.T) * SEGS)] || '');
+
+  async function countdown() {
+    if (reduced) return;
+    countEl.hidden = false;
+    for (const s of ['3', '2', '1', T.go]) { countEl.textContent = s; countEl.classList.remove('pop'); void countEl.offsetWidth; countEl.classList.add('pop'); await new Promise((r) => setTimeout(r, s === T.go ? 450 : 650)); }
+    countEl.hidden = true;
+  }
+
+  async function start() {
+    if (busy || items.length < 2) return;
+    save(); busy = true; startBtn.disabled = true; resultBox.hidden = true;
+    seed = friendSeed || cryptoU32(); friendSeed = 0;
+    const { ord, plans, end } = script(seed, items.length); order = ord;
+    place(items.map(() => 0)); track.classList.add('racing');
+    lanes.forEach((l) => l.el.classList.remove('done', 'won'));
+    await countdown();
+    let leader = -1, lastCall = -9, t0 = performance.now(), finished = new Set<number>(), r = prng(seed ^ 0x9e3779b9);
+    const frame = (now: number) => {
+      const t = (now - t0) / 1000, ps = plans.map((pl) => progress(pl, t));
+      place(ps);
+      plans.forEach((pl, i) => {
+        const k = segKind(pl, t), fx = lanes[i].fx, txt = k === 'nap' ? '💤' : k === 'dash' ? '💨' : '';
+        if (fx.textContent !== txt) {
+          fx.textContent = txt; lanes[i].snail.classList.toggle('nap', k === 'nap');
+          if (txt && t - lastCall > 1.2 && finished.size === 0) { call.textContent = (k === 'nap' ? T.nap : T.dash).replace('{x}', items[i]); lastCall = t; }
+        }
+        if (ps[i] >= 1 && !finished.has(i)) { finished.add(i); lanes[i].el.classList.add('done'); if (finished.size === 1) { lanes[i].el.classList.add('won'); call.textContent = T.wins.replace('{x}', items[i]); } }
+      });
+      if (finished.size === 0) {
+        const lead = ps.indexOf(Math.max(...ps));
+        if (lead !== leader && t > 1 && t - lastCall > 1.4) { leader = lead; lastCall = t; call.textContent = T.lead[Math.floor(r() * T.lead.length)].replace('{x}', items[lead]); }
+      }
+      if (t < end + 0.3) requestAnimationFrame(frame); else done();
+    };
+    requestAnimationFrame(frame);
+  }
+
+  function done() {
+    busy = false; startBtn.disabled = false; track.classList.remove('racing');
+    lanes.forEach((l) => { l.fx.textContent = ''; l.snail.classList.remove('nap'); });
+    const medal = ['🥇', '🥈', '🥉'], n = order.length;
+    rankList.replaceChildren(...order.map((lane, k) => {
+      const li = document.createElement('li'); li.style.setProperty('--c', COLORS[lane % COLORS.length]);
+      const tag = k < 3 ? medal[k] : T.place.replace('{n}', String(k + 1));
+      li.innerHTML = `<span class="sr-m"></span><b></b>${k === n - 1 && n > 2 ? `<em>${T.last}</em>` : ''}`;
+      (li.querySelector('.sr-m') as HTMLElement).textContent = tag; (li.querySelector('b') as HTMLElement).textContent = items[lane];
+      if (lane === pick) li.classList.add('mine');
+      return li;
+    }));
+    if (pick >= 0) {
+      const k = order.indexOf(pick);
+      pickRes.textContent = k === 0 ? T.pickWon : k === n - 1 ? T.pickLast.replace('{x}', items[pick]) : T.pickPlace.replace('{x}', items[pick]).replace('{n}', String(k + 1));
+    } else pickRes.textContent = '';
+    resultBox.hidden = false;
+    resultBox.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'nearest' });
+  }
+
+  function raceUrl(withSeed: boolean) {
+    const u = new URL(location.href.split('?')[0]);
+    u.searchParams.set('i', items.join(','));
+    if (withSeed && seed) u.searchParams.set('r', seed.toString(36));
+    return u.toString();
+  }
+  const resultText = () => `🐌 ${T.shareText}: ${order.slice(0, 3).map((l, k) => `${['🥇', '🥈', '🥉'][k]} ${items[l]}`).join('  ')}`;
+  function flash(btn: HTMLButtonElement, txt: string) { const t = btn.textContent; btn.textContent = txt; setTimeout(() => (btn.textContent = t), 1500); }
+  async function share(btn: HTMLButtonElement) {
+    const text = resultText(), url = raceUrl(true);
+    try { if (navigator.share) { await navigator.share({ text, url }); return; } } catch { return; }
+    try { await navigator.clipboard.writeText(`${text}\n${url}`); flash(btn, '✅ ' + T.copied); } catch {}
+  }
+
+  // Result image (1080×1350), drawn here and never uploaded.
+  async function image(): Promise<Blob | null> {
+    try { await document.fonts.ready; } catch {}
+    const W = 1080, H = 1350, cv = document.createElement('canvas'); cv.width = W; cv.height = H;
+    const x = cv.getContext('2d')!, font = getComputedStyle(document.body).fontFamily;
+    const f = (w: number, px: number) => `${w} ${px}px ${font}`;
+    const bg = x.createLinearGradient(0, 0, 0, H); bg.addColorStop(0, '#bfe7a8'); bg.addColorStop(1, '#3f8f4f'); x.fillStyle = bg; x.fillRect(0, 0, W, H);
+    x.textAlign = 'center'; x.textBaseline = 'middle';
+    x.font = f(900, 120); x.fillText('🐌', W / 2, 130);
+    x.fillStyle = '#1d3a22'; x.font = f(900, 64); x.fillText(T.imgTitle, W / 2, 250);
+    const n = order.length, rowH = Math.min(118, 860 / n), top = 330;
+    order.forEach((lane, k) => {
+      const y = top + k * rowH + rowH / 2, c = COLORS[lane % COLORS.length];
+      x.fillStyle = k === 0 ? '#fff8d6' : 'rgba(255,255,255,.82)'; x.beginPath();
+      if ((x as any).roundRect) (x as any).roundRect(90, y - rowH / 2 + 8, W - 180, rowH - 16, 26); else x.rect(90, y - rowH / 2 + 8, W - 180, rowH - 16);
+      x.fill();
+      x.fillStyle = c; x.beginPath(); x.arc(170, y, rowH * 0.3, 0, Math.PI * 2); x.fill();
+      x.fillStyle = '#fff'; x.font = f(900, rowH * 0.3); x.fillText(String(k + 1), 170, y + 2);
+      x.textAlign = 'left'; x.fillStyle = '#1d1a22'; let px = Math.round(rowH * 0.4); x.font = f(900, px);
+      const nm = items[lane]; while (x.measureText(nm).width > W - 420 && px > 24) { px -= 3; x.font = f(900, px); }
+      x.fillText(nm, 240, y + 2);
+      x.textAlign = 'right'; x.font = f(800, rowH * 0.3);
+      x.fillText(k < 3 ? ['🥇', '🥈', '🥉'][k] : k === n - 1 && n > 2 ? T.last : '', W - 130, y + 2);
+      x.textAlign = 'center';
+    });
+    x.fillStyle = 'rgba(255,255,255,.92)'; x.font = f(800, 38); x.fillText('kchingu.net/snail-race', W / 2, H - 80);
+    return new Promise((res) => cv.toBlob(res, 'image/png'));
+  }
+  async function saveImage(btn: HTMLButtonElement) {
+    const blob = await image(); if (!blob) return;
+    const file = new File([blob], 'kchingu-snail-race.png', { type: 'image/png' });
+    if (matchMedia('(pointer: coarse)').matches && navigator.canShare?.({ files: [file] })) { try { await navigator.share({ files: [file], text: resultText() }); } catch {} return; }
+    const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = file.name; document.body.append(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(a.href), 4000); flash(btn, '✅');
+  }
+
+  startBtn.addEventListener('click', start);
+  $('[data-again]').addEventListener('click', () => { if (friendSeed) friendSeed = 0; start(); });
+  const sb = $<HTMLButtonElement>('[data-share]'); sb.addEventListener('click', () => share(sb));
+  const ib = $<HTMLButtonElement>('[data-img]'); ib.addEventListener('click', () => saveImage(ib));
+  itemsIn.addEventListener('input', () => { if (!busy) { friendSeed = 0; setItems(parse(itemsIn.value), false); save(); } });
+  document.querySelectorAll<HTMLButtonElement>('[data-preset]').forEach((b) => b.addEventListener('click', () => {
+    if (busy) return; friendSeed = 0; pick = -1; setItems(parse(PRESETS[b.dataset.preset!] || '')); save();
+  }));
+  addEventListener('resize', () => { if (!busy) place(lastPs); });
+
+  // --- initial state: shared link (?i=a,b&r=seed) wins over the last list on this device, then K-food snails ---
+  (() => {
+    const q = new URLSearchParams(location.search);
+    let saved: { items?: string } = {};
+    try { saved = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch {}
+    const fromUrl = q.get('i')?.split(',').map(clean).filter(Boolean).slice(0, MAX);
+    const r = parseInt(q.get('r') || '', 36);
+    if (fromUrl && fromUrl.length >= 2) { if (r > 0 && r < 2 ** 32) friendSeed = r; setItems(fromUrl); }
+    else if (saved.items && parse(saved.items).length >= 2) setItems(parse(saved.items));
+    else setItems(parse(PRESETS.food));
+  })();
+</script>
+
+<style>
+  .sr { max-width: 680px; margin: 0 auto; }
+  .lead { color: var(--muted); margin-top: -4px; }
+  .sr-box { border: 1px solid var(--line); border-radius: 18px; padding: 16px; background: var(--panel); box-shadow: var(--shadow); }
+  .sr-track { position: relative; border-radius: 14px; padding: 6px 0; background: repeating-linear-gradient(180deg, #8fcf7a 0 52px, #84c46f 52px 104px); overflow: hidden; }
+  .sr-finish { position: absolute; top: 0; bottom: 0; right: 0; width: 18px; background: conic-gradient(#222 25%, #fff 0 50%, #222 0 75%, #fff 0) 0 0 / 12px 12px; opacity: .9; }
+  .sr-track :global(.sr-lane) { display: block; position: relative; width: 100%; height: 52px; padding: 0; border: 0; border-bottom: 2px dashed rgba(255,255,255,.45); background: none; cursor: pointer; font: inherit; text-align: left; }
+  .sr-track :global(.sr-lane:last-of-type) { border-bottom: 0; }
+  .sr-track :global(.sr-lane.picked) { background: rgba(255,255,255,.28); }
+  .sr-track.racing :global(.sr-lane) { cursor: default; }
+  .sr-track :global(.sr-snail) { position: absolute; left: 0; bottom: 3px; width: 76px; display: block; will-change: transform; }
+  .sr-track :global(.sr-snail svg) { display: block; width: 60px; height: 38px; margin-left: 6px; }
+  .sr-track.racing :global(.sr-snail:not(.nap) .body) { animation: sr-wiggle .5s ease-in-out infinite alternate; transform-origin: 30% 100%; }
+  .sr-track :global(.sr-lane.done .sr-snail .body) { animation: none !important; }
+  .sr-track :global(.sr-name) { position: absolute; left: 4px; top: -13px; max-width: 140px; white-space: nowrap; font-size: .72rem; font-weight: 800; color: #1d2a18; background: rgba(255,255,255,.85); border-left: 4px solid var(--c); border-radius: 6px; padding: 0 5px; line-height: 1.35; }
+  .sr-track :global(.sr-fx) { position: absolute; left: -8px; top: 6px; font-size: 1.1rem; }
+  .sr-track :global(.sr-snail.nap .sr-fx) { left: 52px; top: -4px; }
+  .sr-track :global(.sr-lane.won .sr-name) { background: #ffe066; }
+  .sr-track :global(.sr-lane.won .sr-name)::after { content: ' 🏆'; }
+  @keyframes sr-wiggle { from { transform: scaleX(1); } to { transform: scaleX(1.08); } }
+  .sr-count[hidden] { display: none; }
+  .sr-count { position: absolute; inset: 0; display: grid; place-items: center; font-size: 3.4rem; font-weight: 900; color: #fff; text-shadow: 0 3px 10px rgba(0,0,0,.35); pointer-events: none; z-index: 3; }
+  .sr-count.pop { animation: sr-pop .6s ease-out; }
+  @keyframes sr-pop { from { transform: scale(1.8); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+  .sr-call { text-align: center; font-weight: 800; min-height: 1.4em; margin: 10px 0 4px; }
+  .sr-acts { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; margin: 10px 0; }
+  .sr-acts button, .sr-presets button { font: inherit; font-size: .85rem; font-weight: 700; padding: 7px 12px; border: 1px solid var(--line); border-radius: 999px; background: var(--panel); color: var(--text); cursor: pointer; }
+  .sr-acts .sr-go { font-size: 1.05rem; padding: 10px 28px; background: var(--accent); border-color: var(--accent); color: #fff; }
+  .sr-acts .sr-go:disabled { opacity: .5; cursor: default; }
+  .sr-result { margin: 6px 0; padding: 14px; border-radius: 16px; background: linear-gradient(135deg, #fffbe6, #eef9ea); }
+  .sr-rank { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+  .sr-rank :global(li) { display: flex; align-items: center; gap: 10px; padding: 7px 12px; border-radius: 12px; background: rgba(255,255,255,.85); border-left: 6px solid var(--c); color: #1d1a22; }
+  .sr-rank :global(li:first-child) { font-size: 1.2rem; }
+  .sr-rank :global(li.mine) { box-shadow: 0 0 0 2px var(--accent); }
+  .sr-rank :global(.sr-m) { min-width: 2.2em; font-weight: 800; }
+  .sr-rank :global(b) { overflow-wrap: anywhere; }
+  .sr-rank :global(em) { margin-left: auto; font-style: normal; font-size: .8rem; font-weight: 800; color: #c8243f; }
+  .sr-pick { text-align: center; font-weight: 800; margin: 10px 0 0; min-height: 0; }
+  .sr-pick:empty { display: none; }
+  .sr-label { display: block; font-weight: 800; margin: 14px 0 6px; }
+  .sr-box textarea { font: inherit; font-size: 1rem; width: 100%; box-sizing: border-box; padding: 10px 12px; border: 2px solid var(--line); border-radius: 12px; background: var(--panel); color: var(--text); resize: vertical; }
+  .sr-box textarea:focus { outline: none; box-shadow: 0 0 0 3px var(--accent-soft); }
+  .sr-presets { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 0; }
+  .sr-info, .sr-faq { margin-top: 28px; }
+  .sr-info li { margin-bottom: 6px; }
+  .sr-faq details { border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px; margin-bottom: 8px; background: var(--panel); }
+  .sr-faq summary { font-weight: 700; cursor: pointer; }
+</style>
