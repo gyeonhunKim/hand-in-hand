@@ -1352,5 +1352,84 @@
     "min": 3.0
    }
   ]
+ },
+ "hx-bias-cup-monthly": {
+  "speed": 1.08,
+  "bgm": "w51-wonyoung.wav",
+  "beats": [
+   {
+    "hook": true,
+    "vid": "promo-video/public/clips/grok-host-concert-queue.mp4",
+    "vid_at": 0,
+    "dark": 0.12,
+    "cap": "Your bias could be on our *homepage* this month",
+    "vo": "Your bias could be on our homepage this month.",
+    "cap_y": 1450,
+    "min": 2.6,
+    "sfx": [
+     [
+      "syn-sparkle",
+      1.2,
+      0.25
+     ]
+    ]
+   },
+   {
+    "vid": "promo-video/public/clips/grok-host-concert-queue.mp4",
+    "vid_at": 2.0,
+    "blur": true,
+    "dark": 0.5,
+    "big": {
+     "card": [
+      "최애",
+      "choe-ae = your #1"
+     ]
+    },
+    "cap": "Step 1: pick your *bias*",
+    "vo": "Step one. Pick your bias. Your {최애}."
+   },
+   {
+    "vid": "promo-video/public/clips/grok-host-birthday-cafe.mp4",
+    "vid_at": 0.5,
+    "blur": true,
+    "dark": 0.5,
+    "big": {
+     "emoji": "⚔️"
+    },
+    "cap": "16 rounds. Keep only *ONE*",
+    "vo": "Sixteen rounds. You can only keep one."
+   },
+   {
+    "vid": "promo-video/public/clips/grok-host-birthday-cafe.mp4",
+    "vid_at": 2.0,
+    "blur": true,
+    "dark": 0.5,
+    "big": {
+     "emoji": "👑"
+    },
+    "cap": "Girls *top 3* + boys *top 3* go on the homepage",
+    "vo": "The top three girls and top three boys go right on our homepage."
+   },
+   {
+    "vid": "promo-video/public/clips/grok-host-birthday-cafe.mp4",
+    "vid_at": 3.5,
+    "blur": true,
+    "dark": 0.5,
+    "big": {
+     "emoji": "🔄"
+    },
+    "cap": "It *resets* every month",
+    "vo": "And it resets every month. New month, new chance."
+   },
+   {
+    "vid": "promo-video/public/clips/grok-host-concert-queue.mp4",
+    "vid_at": 4.4,
+    "dark": 0.2,
+    "cap": "Make your bias *#1* · kchingu.net",
+    "vo": "Go make your bias number one.",
+    "cap_y": 1450,
+    "min": 3.0
+   }
+  ]
  }
 }
