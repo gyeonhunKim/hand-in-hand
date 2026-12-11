@@ -73,7 +73,8 @@
    "Seok Matthew",
    "Kim Tae-rae",
    "Park Gun-wook"
-  ]
+  ],
+  "file": "File:Kim Ji-woong at KCON Japan 2024.jpg"
  },
  "zerobaseone--sung-han-bin": {
   "names": [
@@ -90,7 +91,8 @@
    "Seok Matthew",
    "Kim Tae-rae",
    "Park Gun-wook"
-  ]
+  ],
+  "file": "File:Sung Hanbin at 2024 KCON Japan.png"
  },
  "zerobaseone--seok-matthew": {
   "names": [
@@ -106,7 +108,8 @@
    "Sung Han-bin",
    "Kim Tae-rae",
    "Park Gun-wook"
-  ]
+  ],
+  "file": "File:230513 Matthew Seok.jpg"
  },
  "zerobaseone--kim-tae-rae": {
   "names": [
@@ -123,7 +126,8 @@
    "Sung Han-bin",
    "Seok Matthew",
    "Park Gun-wook"
-  ]
+  ],
+  "file": "File:230513 Kim Tae-rae (김태래).jpg"
  },
  "zerobaseone--park-gun-wook": {
   "names": [
@@ -140,7 +144,8 @@
    "Sung Han-bin",
    "Seok Matthew",
    "Kim Tae-rae"
-  ]
+  ],
+  "file": "File:230513 Park Gun-wook (박건욱).jpg"
  },
  "hearts2hearts--carmen": {
   "names": [
@@ -158,7 +163,8 @@
    "A-na",
    "Ian",
    "Ye-on"
-  ]
+  ],
+  "file": "File:Carmen di Musinsa Beauty Festa Pop-Up Store 2025.jpg"
  },
  "hearts2hearts--stella": {
   "names": [
@@ -176,7 +182,8 @@
    "A-na",
    "Ian",
    "Ye-on"
-  ]
+  ],
+  "file": "File:Stella di Musinsa Beauty Festa Pop-Up Store 2025.jpg"
  },
  "hearts2hearts--ye-on": {
   "names": [
@@ -195,7 +202,8 @@
    "Juun",
    "A-na",
    "Ian"
-  ]
+  ],
+  "file": "File:Ye-on di Musinsa Beauty Festa Pop-Up Store 2025.jpg"
  },
  "girls-generation--sunny": {
   "names": [
@@ -203,9 +211,8 @@
    "Sunny"
   ],
   "group": [
-   "Girls' Generation",
-   "Girls Generation",
-   "SNSD"
+   "SNSD",
+   "Girls Generation"
   ],
   "exclude": [
    "Taeyeon",
@@ -223,9 +230,8 @@
    "Tiffany"
   ],
   "group": [
-   "Girls' Generation",
-   "Girls Generation",
-   "SNSD"
+   "SNSD",
+   "Girls Generation"
   ],
   "exclude": [
    "Taeyeon",
