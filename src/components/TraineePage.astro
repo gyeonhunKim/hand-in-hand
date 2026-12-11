@@ -1,0 +1,489 @@
+---
+// /kpop-trainee/: K-pop trainee simulator. Make a FICTIONAL trainee (name, position, look), train 3 times a day for 6 days
+// (vocal, dance, rap, variety, rest), answer one POV situation card per day, then the debut evaluation on day 7 with a share card.
+// Legal: no real idols, names or faces anywhere in the game (the avatar is our own SVG). Runs in the browser; state in localStorage.
+// Paid hook (not used in v1): LOOKS entries may carry `pack: '<id>'`; owned packs come from localStorage 'kc-trainee-packs'
+// (a Ko-fi / Stripe unlock would write it). Cosmetic only, never stats: stats must stay free so the debut grade can't be bought.
+import { mk } from '../i18n/tr';
+import Base from '../layouts/Base.astro';
+import LuckGames from './LuckGames.astro';
+import { href, type Lang } from '../i18n/ui';
+interface Props { lang: Lang }
+const { lang } = Astro.props; const tx = mk(lang);
+const L = (p: string) => href(lang, p);
+const title = tx('K-pop Trainee Simulator: Raise Your Own Idol and Debut in 7 Days', 'K팝 연습생 키우기 게임: 7일 만에 내 아이돌 데뷔시키기');
+const desc = tx('Free K-pop idol simulator. Create your own trainee, pick a position and a look, train vocal, dance, rap and variety for 6 days, survive practice-room situations and face the debut evaluation on day 7. Share your debut card. No sign-up.',
+  '무료 K팝 아이돌 키우기 게임. 나만의 연습생을 만들고 포지션과 스타일을 고른 뒤 6일 동안 보컬·댄스·랩·예능을 연습하고, 연습실 돌발 상황을 넘겨 7일째 데뷔 평가를 받아요. 데뷔 카드 공유까지, 가입 없음.');
+
+const POS = [
+  { id: 'v', icon: '🎤', name: tx('Main vocal', '메인보컬') },
+  { id: 'd', icon: '💃', name: tx('Main dancer', '메인댄서') },
+  { id: 'r', icon: '🎧', name: tx('Main rapper', '메인래퍼') },
+  { id: 'c', icon: '✨', name: tx('Visual & center', '비주얼·센터') },
+];
+const STATS = { v: tx('Vocal', '보컬'), d: tx('Dance', '댄스'), r: tx('Rap', '랩'), c: tx('Charm', '예능감'), s: tx('Stamina', '체력') };
+const ACTS = [
+  { id: 'v', icon: '🎤', name: tx('Vocal', '보컬'), msg: [tx('High note practice. The mirror cried a little.', '고음 연습. 거울도 살짝 울었어요.'), tx('Breathing drills until 10 PM.', '밤 10시까지 호흡 연습.'), tx('The vocal coach said “again” only 4 times. Progress!', '보컬 쌤이 “다시”를 4번밖에 안 했어요. 발전!')] },
+  { id: 'd', icon: '💃', name: tx('Dance', '댄스'), msg: [tx('Same 8 counts, 50 times. Now it’s in your sleep.', '같은 8카운트 50번. 이제 자면서도 춰요.'), tx('Your body roll finally looks like a body roll.', '웨이브가 드디어 웨이브처럼 보여요.'), tx('Mirror practice, sweat everywhere.', '거울 앞 칼군무 연습, 땀 범벅.')] },
+  { id: 'r', icon: '🎧', name: tx('Rap', '랩'), msg: [tx('You wrote 16 bars on the subway home.', '집에 가는 지하철에서 16마디를 썼어요.'), tx('Fast part, no breath, no mistakes. Almost.', '속사포 파트, 숨 안 쉬고 실수 없이. 거의.'), tx('The producer nodded once. That’s huge.', '프로듀서가 고개를 한 번 끄덕였어요. 엄청난 일.')] },
+  { id: 'c', icon: '📺', name: tx('Variety', '예능'), msg: [tx('Self-intro practice: 30 seconds, 3 jokes, 1 wink.', '자기소개 연습: 30초, 개그 3개, 윙크 1번.'), tx('Camera practice: you finally stopped looking at the floor.', '카메라 연습: 드디어 바닥 안 보고 말해요.'), tx('Mock interview. Your aegyo made the staff laugh.', '모의 인터뷰. 애교에 스태프가 빵 터졌어요.')] },
+  { id: 's', icon: '😴', name: tx('Rest', '휴식'), msg: [tx('A nap on the practice-room floor. Best sleep ever.', '연습실 바닥에서 꿀잠.'), tx('Banana milk and a 20-minute nap.', '바나나우유 하나 마시고 20분 낮잠.')] },
+];
+// One POV situation per day (days 1–6, drawn from this list). e: effects (v d r c s = stats, f = fans). w: Korean word page.
+const EVENTS = [
+  { q: tx('POV: the CEO walks into the practice room without warning.', 'POV: 대표님이 예고 없이 연습실에 들어왔다.'),
+    a: [{ t: tx('Bow, then keep dancing like nothing happened', '인사하고 아무 일 없다는 듯 계속 춤'), e: { d: 5, c: 1 } }, { t: tx('Freeze and shout “Annyeonghaseyo!” way too loud', '얼어서 “안녕하세요!”를 너무 크게 외침'), e: { c: 6, f: 80 } }], w: 'annyeonghaseyo', wk: '안녕하세요' },
+  { q: tx('2 AM. Another trainee is crying alone in the stairwell.', '새벽 2시. 다른 연습생이 계단에서 혼자 울고 있다.'),
+    a: [{ t: tx('Sit with them and share a banana milk', '옆에 앉아서 바나나우유 나눠 마시기'), e: { c: 5, s: -10 } }, { t: tx('Leave a sticky note: “hwaiting!” and go to sleep', '“화이팅!” 포스트잇 붙이고 자러 가기'), e: { c: 2, s: 15 } }], w: 'hwaiting', wk: '화이팅' },
+  { q: tx('A senior trainee who debuts next month says: “show me your part.”', '다음 달 데뷔하는 선배가 “네 파트 한번 해 봐”라고 한다.'),
+    a: [{ t: tx('Do it right now, nerves and all', '떨려도 지금 바로 한다'), e: { v: 4, d: 3 } }, { t: tx('“Sunbae, can I show you tomorrow?” and practise all night', '“선배님, 내일 보여드려도 돼요?” 하고 밤새 연습'), e: { v: 6, s: -15 } }], w: 'seonbae', wk: '선배' },
+  { q: tx('The company posts a 10-second clip of your practice. People are talking.', '회사가 내 연습 영상 10초를 올렸다. 반응이 온다.'),
+    a: [{ t: tx('Ask to film a proper fancam-style version', '제대로 직캠 버전으로 다시 찍자고 하기'), e: { d: 3, f: 300 } }, { t: tx('Read every comment until 3 AM', '새벽 3시까지 댓글 하나하나 읽기'), e: { f: 120, s: -15 } }], w: 'jikkaem', wk: '직캠' },
+  { q: tx('“Who wants to stand center for the test video?”', '“테스트 영상 센터 하고 싶은 사람?”'),
+    a: [{ t: tx('Raise your hand first', '제일 먼저 손 든다'), e: { c: 4, f: 200 } }, { t: tx('Push the youngest trainee forward', '막내를 앞으로 밀어 준다'), e: { c: 6 } }], w: 'senteo', wk: '센터' },
+  { q: tx('11 PM. The convenience store downstairs is calling your name.', '밤 11시. 숙소 아래 편의점이 나를 부른다.'),
+    a: [{ t: tx('Triangle gimbap + cup ramyeon, no regrets', '삼각김밥 + 컵라면, 후회 없음'), e: { s: 20 } }, { t: tx('Stay and run the choreography one more time', '남아서 안무 한 번만 더'), e: { d: 4, s: -10 } }], w: 'samgakgimbap', wk: '삼각김밥' },
+  { q: tx('A variety show needs one trainee for a 10-second cameo.', '예능 프로그램에서 연습생 한 명이 10초 출연할 기회가 왔다.'),
+    a: [{ t: tx('Go! Do the cutest aegyo of your life', '간다! 인생 애교 발사'), e: { c: 7, f: 400 } }, { t: tx('Stay and finish your rap verse', '남아서 랩 가사 마무리'), e: { r: 6 } }], w: 'aegyo', wk: '애교' },
+  { q: tx('The vocal coach says your tone is “special”. You can’t tell if it’s good.', '보컬 쌤이 음색이 “특이하다”고 했다. 칭찬인지 모르겠다.'),
+    a: [{ t: tx('Ask directly: “Is that good or bad?”', '바로 물어본다: “좋은 거예요, 나쁜 거예요?”'), e: { v: 5, c: 2 } }, { t: tx('Record 30 covers to find out yourself', '커버 30곡 녹음해서 직접 확인'), e: { v: 7, s: -15 } }], w: 'yeonseupsaeng', wk: '연습생' },
+];
+const T = {
+  pos: POS, stats: STATS, acts: ACTS, events: EVENTS,
+  learn: L('learn/'),
+  needName: tx('Give your trainee a stage name first.', '먼저 예명을 지어 주세요.'),
+  day: tx('Day {d} / 7', '{d}일차 / 7'), slot: tx('Training {n} / 3', '연습 {n} / 3'),
+  tired: tx('Exhausted… only half of it stuck. Rest a little!', '너무 지쳐서 반만 남았어요. 좀 쉬어요!'),
+  rested: tx('Stamina +{n}', '체력 +{n}'),
+  night: tx('Night falls. Lights out in the dorm 🌙', '밤이 됐어요. 숙소 소등 🌙'),
+  eventWord: tx('Korean word of the day:', '오늘의 한국어:'),
+  fans: tx('fans', '팬'),
+  evalGo: tx('Go to the debut evaluation', '데뷔 평가 받으러 가기'),
+  evalTitle: tx('Debut evaluation', '데뷔 평가'),
+  judges: [tx('Vocal coach', '보컬 트레이너'), tx('Dance coach', '댄스 트레이너'), tx('CEO', '대표님')],
+  low: tx('needs more time', '조금 더 필요해'), mid: tx('solid', '안정적'), high: tx('wow', '놀라워'),
+  grades: {
+    S: [tx('CENTER DEBUT', '센터 데뷔'), tx('{x} debuts as the center of a brand-new group. The practice room is already quiet without you.', '{x}, 신인 그룹의 센터로 데뷔! 벌써 연습실이 허전해요.')],
+    A: [tx('DEBUT CONFIRMED', '데뷔 확정'), tx('{x} made the debut line-up. Showcase next month!', '{x}, 데뷔조 확정! 다음 달 쇼케이스예요.')],
+    B: [tx('PRE-DEBUT TEAM', '데뷔조 후보'), tx('{x} joins the pre-debut survival line-up. One more push!', '{x}, 데뷔 서바이벌 라인업 합류. 한 번만 더!')],
+    C: [tx('ONE MORE SEASON', '한 시즌 더'), tx('Not this month. The CEO says {x} is close: one more season and you’re there.', '이번 달은 아니에요. 대표님 말로는 {x}, 거의 다 왔대요. 한 시즌만 더!')],
+  },
+  shareText: tx('My K-pop trainee {x} got “{g}” at the debut evaluation 🎤 Can yours beat it?', '내 연습생 {x}, 데뷔 평가 결과 “{g}” 🎤 너의 연습생은?'),
+  copied: tx('Copied!', '복사했어요!'),
+  cardTop: tx('DEBUT EVALUATION', '데뷔 평가'),
+  friend: tx('A friend’s trainee', '친구의 연습생'),
+  sure: tx('Start over with a new trainee? This one will be gone.', '새 연습생으로 다시 시작할까요? 지금 연습생은 사라져요.'),
+  score: tx('Score {n}', '점수 {n}'),
+};
+const faq = [
+  [tx('How does the K-pop trainee game work?', 'K팝 연습생 키우기는 어떻게 하나요?'),
+   tx('Create a trainee (stage name, position, hair, outfit), then train three times a day for six days: vocal, dance, rap, variety or rest. Each day brings one practice-room situation with two choices. On day 7 the coaches and the CEO score you and you get your debut result and a card to share.',
+      '연습생(예명, 포지션, 헤어, 의상)을 만들고 6일 동안 하루 3번 연습해요: 보컬, 댄스, 랩, 예능, 휴식 중에서. 매일 연습실 돌발 상황이 하나씩 나오고 둘 중 하나를 골라요. 7일째에 트레이너와 대표님이 평가하고 데뷔 결과와 공유 카드를 받아요.')],
+  [tx('How do I get a center debut?', '센터 데뷔는 어떻게 해요?'),
+   tx('Your position’s main skill counts most, but the CEO also looks at all-round skills and fans. Training while exhausted only half works, so rest at the right time.',
+      '포지션의 주특기 점수가 제일 중요하지만, 대표님은 전체 실력과 팬 수도 봐요. 지친 상태로 연습하면 절반만 남으니 쉬는 타이밍도 중요해요.')],
+  [tx('Is my trainee a real idol?', '실제 아이돌이 나오나요?'),
+   tx('No. Every trainee is fictional and the art is our own drawing. To meet real idols, play the K-pop bias world cup.',
+      '아니요. 모든 연습생은 가상 인물이고 그림도 직접 그린 거예요. 실제 아이돌은 K팝 최애 월드컵에서 만나요.')],
+  [tx('Is my progress saved?', '진행 상황이 저장되나요?'),
+   tx('Yes, on this device only (nothing is sent anywhere). Close the page and your trainee is waiting when you come back.',
+      '네, 이 기기에만 저장돼요(어디에도 전송되지 않아요). 창을 닫아도 다시 오면 연습생이 기다리고 있어요.')],
+];
+const jsonLd = { '@context': 'https://schema.org', '@graph': [
+  { '@type': 'WebApplication', name: title, url: `https://kchingu.net${href(lang, 'kpop-trainee/')}`, applicationCategory: 'GameApplication', operatingSystem: 'Any', offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' }, inLanguage: lang },
+  { '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
+] };
+---
+<Base lang={lang} title={title} description={desc} altPath="kpop-trainee/" jsonLd={jsonLd} image="/og/kpop-trainee.jpg">
+  <div class="tr">
+    <div class="game-head">
+      <div>
+      <h1>{tx('🎤 K-pop trainee simulator: can you debut in 7 days?', '🎤 K팝 연습생 키우기: 7일 안에 데뷔할 수 있을까?')}</h1>
+      <p class="lead">{tx('Make your own trainee, survive the practice room and face the debut evaluation. Every trainee is fictional, every choice is yours.', '나만의 연습생을 만들고, 연습실에서 버티고, 데뷔 평가를 받아요. 연습생은 모두 가상 인물, 선택은 전부 내 몫.')}</p>
+      </div>
+      <img class="game-art" src="/photos/art-game-trainee.webp" alt={tx('Illustration of a cheerful cartoon trainee in a lavender hoodie holding a mic in a mirrored dance practice room', '거울 있는 댄스 연습실에서 라벤더 후드티를 입고 마이크를 든 만화풍 연습생 일러스트')} width="320" height="320" loading="eager" decoding="async" />
+    </div>
+
+    <!-- friend's shared card (?n=…) -->
+    <section class="tr-box tr-friend" data-friend hidden>
+      <p class="tr-tag">{tx('A friend sent you their debut card', '친구가 데뷔 카드를 보냈어요')}</p>
+      <img data-friend-img alt="" width="540" height="675" />
+      <p class="tr-acts"><button type="button" class="tr-go" data-friend-go>🎤 {tx('Raise your own trainee', '나도 연습생 키우기')}</button></p>
+    </section>
+
+    <!-- 1. create -->
+    <section class="tr-box" data-step="make" hidden>
+      <div class="tr-make">
+        <div class="tr-av big" data-av-make></div>
+        <div class="tr-form">
+          <label class="tr-lbl" for="tr-name">{tx('Stage name', '예명')}</label>
+          <input id="tr-name" data-name maxlength="14" autocomplete="off" placeholder={tx('e.g. Yuna, Jay, Nova', '예: 유나, 제이, 노바')} />
+          <p class="tr-lbl">{tx('Position', '포지션')}</p>
+          <div class="tr-pick" data-opt="pos">{POS.map((p, i) => <button type="button" data-i={i}>{p.icon} {p.name}</button>)}</div>
+          <p class="tr-lbl">{tx('Hair', '헤어')}</p>
+          <div class="tr-pick" data-opt="hair">{[tx('Short', '숏컷'), tx('Long', '긴 머리'), tx('Bun', '똥머리'), tx('Wavy', '웨이브')].map((n, i) => <button type="button" data-i={i}>{n}</button>)}</div>
+          <div class="tr-sw" data-opt="hc" aria-label={tx('Hair colour', '머리 색')}></div>
+          <p class="tr-lbl">{tx('Outfit', '의상')}</p>
+          <div class="tr-pick" data-opt="fit">{[tx('Hoodie', '후드티'), tx('Stage jacket', '무대 재킷'), tx('Tracksuit', '트레이닝복')].map((n, i) => <button type="button" data-i={i}>{n}</button>)}</div>
+          <div class="tr-sw" data-opt="oc" aria-label={tx('Outfit colour', '의상 색')}></div>
+          <p class="tr-lbl">{tx('Skin', '피부')}</p>
+          <div class="tr-sw" data-opt="sk" aria-label={tx('Skin tone', '피부 톤')}></div>
+        </div>
+      </div>
+      <p class="tr-msg" data-make-msg aria-live="polite"></p>
+      <p class="tr-acts"><button type="button" class="tr-go" data-begin>🚪 {tx('Enter the practice room', '연습실 입장')}</button></p>
+    </section>
+
+    <!-- 2. train -->
+    <section class="tr-box" data-step="train" hidden>
+      <div class="tr-top">
+        <div class="tr-av" data-av-train></div>
+        <div class="tr-who">
+          <b data-who></b>
+          <span class="tr-day"><span data-day></span> · <span data-slot></span></span>
+          <span class="tr-fans">💜 <span data-fans></span></span>
+        </div>
+      </div>
+      <div class="tr-bars" data-bars></div>
+      <div class="tr-event" data-event hidden>
+        <p class="tr-q" data-q></p>
+        <div class="tr-ans" data-ans></div>
+      </div>
+      <div data-actbox>
+        <div class="tr-actions" data-actions></div>
+        <p class="tr-msg" data-msg aria-live="polite"></p>
+        <p class="tr-word" data-word hidden></p>
+      </div>
+      <p class="tr-acts" data-evalbox hidden><button type="button" class="tr-go" data-eval>🏆 {tx('Go to the debut evaluation', '데뷔 평가 받으러 가기')}</button></p>
+    </section>
+
+    <!-- 3. result -->
+    <section class="tr-box" data-step="result" hidden>
+      <h2 class="tr-h">{tx('Day 7: debut evaluation', '7일차: 데뷔 평가')}</h2>
+      <ul class="tr-judges" data-judges></ul>
+      <div class="tr-grade" data-grade hidden>
+        <p class="tr-gl" data-gl></p>
+        <p data-gt></p>
+        <img class="tr-card" data-card alt={tx('Debut card', '데뷔 카드')} width="540" height="675" />
+        <p class="tr-acts">
+          <button type="button" data-share>📤 {tx('Share result', '결과 공유')}</button>
+          <button type="button" data-img>🖼️ {tx('Save card', '카드 저장')}</button>
+          <button type="button" data-new>🔁 {tx('New trainee', '새 연습생')}</button>
+        </p>
+        <div class="tr-next">
+          <a href={L('kpop-bias-game/')}><span class="ti">👑</span><b>{tx('Now meet the real ones', '이제 진짜 아이돌 차례')}</b><small>{tx('K-pop bias world cup: pick 1 of 2 until your bias is left', 'K팝 최애 월드컵: 둘 중 하나씩 골라 최애 찾기')}</small></a>
+          <a href={L('posts/kpop-agencies-explained/')}><span class="ti">🏢</span><b>{tx('How real trainees debut', '진짜 연습생은 어떻게 데뷔할까')}</b><small>{tx('Agencies and the idol system, explained', '기획사와 아이돌 시스템 정리')}</small></a>
+          <a href={L('learn/yeonseupsaeng/')}><span class="ti">📚</span><b>{tx('Trainee Korean', '연습생 한국어')}</b><small>{tx('연습생, 센터, 막내 and more fan words', '연습생, 센터, 막내 등 팬 용어')}</small></a>
+        </div>
+      </div>
+    </section>
+
+    <LuckGames lang={lang} current="kpop-trainee" />
+
+    <section class="tr-info">
+      <h2>{tx('How to play', '하는 법')}</h2>
+      <ol>
+        <li>{tx('Name your trainee and pick a position, hair and outfit.', '예명을 짓고 포지션, 헤어, 의상을 골라요.')}</li>
+        <li>{tx('Each day: answer one practice-room situation, then train 3 times. Training while exhausted only half works.', '매일 연습실 상황 하나에 답하고 3번 연습해요. 지친 상태에선 연습 효과가 절반!')}</li>
+        <li>{tx('Day 7: the debut evaluation. Share your card and see if your friends can beat it.', '7일차: 데뷔 평가. 카드를 공유하고 친구 결과와 비교해 보세요.')}</li>
+      </ol>
+    </section>
+    <section class="tr-faq">
+      <h2>FAQ</h2>
+      {faq.map(([q, a]) => <details><summary>{q}</summary><p>{a}</p></details>)}
+    </section>
+  </div>
+  <script type="application/json" data-tr-t set:html={JSON.stringify(T)} />
+</Base>
+
+<script>
+  const T = JSON.parse(document.querySelector('[data-tr-t]')!.textContent || '{}');
+  const $ = <E extends Element = HTMLElement>(s: string, r: ParentNode = document) => r.querySelector<E>(s)!;
+  const KEY = 'kc-trainee', DAYS = 6, SLOTS = 3;
+  const SKIN = ['#fde2cc', '#f3c9a0', '#d9a06a', '#a86f45'];
+  const HAIR = ['#2b2530', '#6b3e26', '#e9c46a', '#f08fb4', '#8e9cf0', '#d9d9e3'];
+  const FIT = ['#ff5d8f', '#6c5ce7', '#1fae86', '#2b2530', '#f2a516', '#f4f4f8'];
+  // Cosmetic packs hook: add looks with pack ids here later; owned() decides if they show as selectable.
+  const owned = (pack?: string) => { if (!pack) return true; try { return (JSON.parse(localStorage.getItem('kc-trainee-packs') || '[]') as string[]).includes(pack); } catch { return false; } };
+  void owned;
+
+  type Look = { hair: number; hc: number; fit: number; oc: number; sk: number };
+  type St = { v: number; d: number; r: number; c: number; s: number };
+  type Game = { name: string; pos: number; look: Look; st: St; fans: number; day: number; slot: number; ev: number[]; evDone: boolean; result?: { g: string; score: number } };
+  let g: Game | null = null;
+  let draft: { name: string; pos: number; look: Look } = { name: '', pos: 0, look: { hair: 0, hc: 0, fit: 0, oc: 0, sk: 0 } };
+
+  const rnd = (a: number, b: number) => a + Math.floor(Math.random() * (b - a + 1));
+  const clamp = (n: number) => Math.max(0, Math.min(100, Math.round(n)));
+  const esc = (s: string) => s.replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
+  const save = () => { try { localStorage.setItem(KEY, JSON.stringify(g)); } catch {} };
+
+  // --- our own avatar (no real people) ---
+  function avatar(l: Look, pos = -1) {
+    const sk = SKIN[l.sk], hc = HAIR[l.hc], oc = FIT[l.oc], dark = l.oc === 3 ? '#555' : 'rgba(0,0,0,.18)';
+    const back = l.hair === 1 ? `<path d="M28 58c0-22 14-36 32-36s32 14 32 36v44c0 6-6 8-10 4V70H38v36c-4 4-10 2-10-4z" fill="${hc}"/>`
+      : l.hair === 3 ? `<path d="M26 60c0-24 15-38 34-38s34 14 34 38c0 12 4 20-2 28-4-6-6-10-6-18H40c0 8-2 12-6 18-6-8-8-16-8-28z" fill="${hc}"/>` : '';
+    const bun = l.hair === 2 ? `<circle cx="60" cy="20" r="11" fill="${hc}"/>` : '';
+    const front = l.hair === 0 ? `<path d="M29 58c-1-21 13-34 31-34s32 13 31 34c-6-9-14-12-22-13-2 5-8 8-18 9 4-3 6-6 6-9-10 2-20 6-28 13z" fill="${hc}"/>`
+      : l.hair === 3 ? `<path d="M29 58c-1-21 13-34 31-34s32 13 31 34c-4-8-10-12-16-14-6 6-22 9-34 6-6 2-10 5-12 8z" fill="${hc}"/>`
+      : `<path d="M30 60C29 36 43 24 60 24s31 12 30 36q-4-12-12-14q-6 6-14 0q-7 7-14 0q-7 6-12 2q-5 4-8 12z" fill="${hc}"/>`;
+    const locks = l.hair === 1 ? `<path d="M31 50q-5 28 3 50l7-2q-6-20-2-44zM89 50q5 28-3 50l-7-2q6-20 2-44z" fill="${hc}"/>` : '';
+    const fit = l.fit === 0 ? `<path d="M14 140c0-24 18-34 46-34s46 10 46 34z" fill="${oc}"/><path d="M42 108c4 10 32 10 36 0" fill="none" stroke="${dark}" stroke-width="3"/><path d="M54 116v12M66 116v12" stroke="${dark}" stroke-width="2.5" stroke-linecap="round"/>`
+      : l.fit === 1 ? `<path d="M14 140c0-24 18-34 46-34s46 10 46 34z" fill="${oc}"/><path d="M50 106l10 22 10-22" fill="#fff"/><path d="M50 106l10 22-14 12M70 106l-10 22 14 12" fill="none" stroke="${dark}" stroke-width="2.5"/><circle cx="34" cy="122" r="3" fill="#ffd54a"/><circle cx="86" cy="122" r="3" fill="#ffd54a"/>`
+      : `<path d="M14 140c0-24 18-34 46-34s46 10 46 34z" fill="${oc}"/><path d="M30 112l-6 28M90 112l6 28" stroke="#fff" stroke-width="4"/><path d="M60 106v34" stroke="${dark}" stroke-width="2.5"/>`;
+    const mic = pos === 0 ? `<path d="M88 64c6 8 4 18-8 22" fill="none" stroke="#2b2530" stroke-width="2.5"/><circle cx="79" cy="86" r="3.5" fill="#2b2530"/>` : '';
+    return `<svg viewBox="0 0 120 140" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">${back}${bun}${fit}<rect x="52" y="86" width="16" height="22" rx="6" fill="${sk}"/><ellipse cx="60" cy="62" rx="29" ry="31" fill="${sk}"/><ellipse cx="31" cy="64" rx="4" ry="6" fill="${sk}"/><ellipse cx="89" cy="64" rx="4" ry="6" fill="${sk}"/>${front}${locks}<ellipse cx="48" cy="66" rx="4.6" ry="5.6" fill="#2b2530"/><ellipse cx="72" cy="66" rx="4.6" ry="5.6" fill="#2b2530"/><circle cx="49.6" cy="64" r="1.7" fill="#fff"/><circle cx="73.6" cy="64" r="1.7" fill="#fff"/><ellipse cx="41" cy="76" rx="5" ry="3" fill="#ff8fab" opacity=".55"/><ellipse cx="79" cy="76" rx="5" ry="3" fill="#ff8fab" opacity=".55"/><path d="M54 79c3 4 9 4 12 0" fill="none" stroke="#b5485d" stroke-width="2.4" stroke-linecap="round"/>${mic}</svg>`;
+  }
+
+  // --- create screen ---
+  const steps = { make: $('[data-step="make"]'), train: $('[data-step="train"]'), result: $('[data-step="result"]') };
+  const show = (k: keyof typeof steps) => (Object.keys(steps) as (keyof typeof steps)[]).forEach((s) => (steps[s].hidden = s !== k));
+  const nameIn = $<HTMLInputElement>('[data-name]');
+  function swatches(sel: string, colors: string[], key: keyof Look) {
+    const box = $(`[data-opt="${sel}"]`);
+    box.replaceChildren(...colors.map((c, i) => { const b = document.createElement('button'); b.type = 'button'; b.style.background = c; b.dataset.i = String(i); b.setAttribute('aria-label', c); b.addEventListener('click', () => { draft.look[key] = i; drawMake(); }); return b; }));
+  }
+  swatches('hc', HAIR, 'hc'); swatches('oc', FIT, 'oc'); swatches('sk', SKIN, 'sk');
+  const pickers: [string, (i: number) => void, () => number][] = [
+    ['pos', (i) => (draft.pos = i), () => draft.pos], ['hair', (i) => (draft.look.hair = i), () => draft.look.hair], ['fit', (i) => (draft.look.fit = i), () => draft.look.fit],
+  ];
+  pickers.forEach(([k, set]) => $(`[data-opt="${k}"]`).querySelectorAll<HTMLButtonElement>('button').forEach((b) => b.addEventListener('click', () => { set(+b.dataset.i!); drawMake(); })));
+  function drawMake() {
+    $('[data-av-make]').innerHTML = avatar(draft.look, draft.pos);
+    pickers.forEach(([k, , get]) => $(`[data-opt="${k}"]`).querySelectorAll<HTMLButtonElement>('button').forEach((b) => b.setAttribute('aria-pressed', String(+b.dataset.i! === get()))));
+    (['hc', 'oc', 'sk'] as const).forEach((k) => $(`[data-opt="${k}"]`).querySelectorAll<HTMLButtonElement>('button').forEach((b) => b.setAttribute('aria-pressed', String(+b.dataset.i! === draft.look[k]))));
+  }
+  function begin() {
+    const name = nameIn.value.replace(/[\u0000-\u001f]/g, '').trim().slice(0, 14);
+    if (!name) { $('[data-make-msg]').textContent = T.needName; nameIn.focus(); return; }
+    const st: St = { v: rnd(10, 20), d: rnd(10, 20), r: rnd(10, 20), c: rnd(10, 20), s: 100 };
+    const main = (['v', 'd', 'r', 'c'] as const)[draft.pos]; st[main] += 10;
+    const pool = [...Array(T.events.length).keys()];
+    for (let i = pool.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [pool[i], pool[j]] = [pool[j], pool[i]]; }
+    g = { name, pos: draft.pos, look: { ...draft.look }, st, fans: rnd(20, 60), day: 1, slot: 0, ev: pool.slice(0, DAYS), evDone: false };
+    save(); train('');
+  }
+
+  // --- training screen ---
+  const actBox = $('[data-actions]');
+  actBox.replaceChildren(...T.acts.map((a: any) => { const b = document.createElement('button'); b.type = 'button'; b.dataset.a = a.id; b.innerHTML = `<span>${a.icon}</span>${esc(a.name)}`; b.addEventListener('click', () => act(a.id)); return b; }));
+  function bars() {
+    const keys = ['v', 'd', 'r', 'c', 's'] as const;
+    $('[data-bars]').innerHTML = keys.map((k) => `<div class="tr-bar${k === 's' ? ' s' : ''}${g && (['v', 'd', 'r', 'c'] as const)[g.pos] === k ? ' main' : ''}"><span>${esc(T.stats[k])}</span><i><b style="width:${g!.st[k]}%"></b></i><em>${g!.st[k]}</em></div>`).join('');
+  }
+  function train(msg: string) {
+    if (!g) return; show('train');
+    $('[data-av-train]').innerHTML = avatar(g.look, g.pos);
+    $('[data-who]').textContent = `${g.name} · ${T.pos[g.pos].icon} ${T.pos[g.pos].name}`;
+    $('[data-fans]').textContent = `${g.fans.toLocaleString()} ${T.fans}`;
+    const over = g.day > DAYS;
+    $('[data-day]').textContent = T.day.replace('{d}', String(Math.min(g.day, 7)));
+    $('[data-slot]').textContent = over ? T.evalTitle : T.slot.replace('{n}', String(Math.min(g.slot + 1, SLOTS)));
+    bars();
+    const ev = $('[data-event]'), needEv = !over && !g.evDone;
+    ev.hidden = !needEv; $('[data-actbox]').hidden = needEv || over; $('[data-evalbox]').hidden = !over;
+    if (needEv) {
+      const e = T.events[g.ev[g.day - 1]];
+      $('[data-q]').textContent = e.q;
+      $('[data-ans]').replaceChildren(...e.a.map((a: any) => { const b = document.createElement('button'); b.type = 'button'; b.textContent = a.t; b.addEventListener('click', () => answer(a.e, e)); return b; }));
+    }
+    $('[data-msg]').textContent = msg;
+  }
+  function apply(e: Record<string, number>) {
+    const out: string[] = [];
+    for (const [k, n] of Object.entries(e)) {
+      if (k === 'f') { g!.fans += n; out.push(`💜 +${n}`); continue; }
+      (g!.st as any)[k] = clamp((g!.st as any)[k] + n); out.push(`${T.stats[k]} ${n > 0 ? '+' : ''}${n}`);
+    }
+    return out.join(' · ');
+  }
+  function answer(e: Record<string, number>, ev: any) {
+    if (!g) return; g.evDone = true; const fx = apply(e); save(); train(fx);
+    const w = $('[data-word]'); w.hidden = false;
+    w.innerHTML = `📚 ${esc(T.eventWord)} <a href="${T.learn}${ev.w}/">${esc(ev.wk)}</a>`;
+  }
+  function act(id: string) {
+    if (!g || g.day > DAYS || !g.evDone) return;
+    const a = T.acts.find((x: any) => x.id === id); let line = a.msg[rnd(0, a.msg.length - 1)];
+    if (id === 's') { const n = rnd(30, 40); g.st.s = clamp(g.st.s + n); g.st.c = clamp(g.st.c + 1); line += ` (${T.rested.replace('{n}', n)})`; }
+    else {
+      const main = (['v', 'd', 'r', 'c'] as const)[g.pos] === id;
+      let n = rnd(6, 10) + (main ? 3 : 0); const tired = g.st.s < 30; if (tired) n = Math.ceil(n / 2);
+      (g.st as any)[id] = clamp((g.st as any)[id] + n); g.st.s = clamp(g.st.s - rnd(17, 22));
+      const fans = id === 'c' ? rnd(80, 160) : rnd(10, 40); g.fans += fans;
+      line = tired ? T.tired : line; line += ` ${T.stats[id]} +${n} · 💜 +${fans}`;
+    }
+    g.slot++;
+    if (g.slot >= SLOTS) { g.slot = 0; g.day++; g.evDone = false; g.st.s = clamp(g.st.s + 25); line += ` ${T.night}`; $('[data-word]').hidden = true; }
+    save(); train(line);
+  }
+
+  // --- debut evaluation ---
+  const gradeOf = (score: number) => (score >= 77 ? 'S' : score >= 66 ? 'A' : score >= 54 ? 'B' : 'C');
+  function scoreOf(x: Game) {
+    const main = x.st[(['v', 'd', 'r', 'c'] as const)[x.pos]], avg = (x.st.v + x.st.d + x.st.r + x.st.c) / 4;
+    return Math.round(0.45 * main + 0.55 * avg + Math.min(x.fans / 250, 8));
+  }
+  const lvl = (n: number) => (n >= 70 ? T.high : n >= 40 ? T.mid : T.low);
+  async function evaluate(anim = true) {
+    if (!g) return; show('result');
+    const score = scoreOf(g), gr = gradeOf(score); g.result = { g: gr, score }; save();
+    const jl = $('[data-judges]'); jl.replaceChildren(); $('[data-grade]').hidden = true;
+    const lines = [[T.judges[0], g.st.v], [T.judges[1], Math.round((g.st.d + g.st.r) / 2)], [T.judges[2], g.st.c]] as [string, number][];
+    for (const [who, n] of lines) {
+      const li = document.createElement('li'); li.innerHTML = `<b>${esc(who)}</b><span>“${esc(lvl(n))}”</span>`; jl.append(li);
+      if (anim) await new Promise((r) => setTimeout(r, 700));
+    }
+    $('[data-gl]').textContent = T.grades[gr][0];
+    $('[data-gl]').className = `tr-gl g-${gr}`;
+    $('[data-gt]').textContent = T.grades[gr][1].replace('{x}', g.name) + ' ' + T.score.replace('{n}', String(score));
+    const blob = await card(cardData(g)); if (blob) $<HTMLImageElement>('[data-card]').src = URL.createObjectURL(blob);
+    $('[data-grade]').hidden = false;
+  }
+
+  // --- share card (1080×1350), drawn here, never uploaded ---
+  type CardD = { name: string; pos: number; look: Look; st: St; g: string };
+  const cardData = (x: Game): CardD => ({ name: x.name, pos: x.pos, look: x.look, st: x.st, g: x.result!.g });
+  function loadSvg(svg: string) { return new Promise<HTMLImageElement>((res, rej) => { const i = new Image(); i.onload = () => res(i); i.onerror = rej; i.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg); }); }
+  async function card(d: CardD): Promise<Blob | null> {
+    try { await document.fonts.ready; } catch {}
+    const W = 1080, H = 1350, cv = document.createElement('canvas'); cv.width = W; cv.height = H;
+    const x = cv.getContext('2d')!, font = getComputedStyle(document.body).fontFamily, f = (w: number, px: number) => `${w} ${px}px ${font}`;
+    const bg = x.createLinearGradient(0, 0, W, H); bg.addColorStop(0, '#2a1b4d'); bg.addColorStop(1, '#ff5d8f'); x.fillStyle = bg; x.fillRect(0, 0, W, H);
+    for (let i = 0; i < 40; i++) { x.fillStyle = `rgba(255,255,255,${0.1 + ((i * 37) % 10) / 30})`; x.beginPath(); x.arc((i * 211) % W, (i * 97) % 520, 2 + (i % 3), 0, 7); x.fill(); }
+    x.textAlign = 'center'; x.textBaseline = 'middle';
+    x.fillStyle = 'rgba(255,255,255,.85)'; x.font = f(800, 40); x.fillText(T.cardTop, W / 2, 90);
+    x.fillStyle = 'rgba(255,255,255,.16)'; x.beginPath(); x.arc(W / 2, 360, 220, 0, 7); x.fill();
+    try { const im = await loadSvg(avatar(d.look, d.pos)); x.drawImage(im, W / 2 - 200, 140, 400, 467); } catch {}
+    x.fillStyle = '#fff'; let px = 92; x.font = f(900, px); while (x.measureText(d.name).width > W - 160 && px > 40) { px -= 4; x.font = f(900, px); }
+    x.fillText(d.name, W / 2, 680);
+    x.font = f(700, 40); x.fillStyle = 'rgba(255,255,255,.9)'; x.fillText(`${T.pos[d.pos].icon} ${T.pos[d.pos].name}`, W / 2, 750);
+    const label = T.grades[d.g][0]; x.font = f(900, 66); const bw = x.measureText(label).width + 90;
+    x.fillStyle = d.g === 'S' ? '#ffd54a' : d.g === 'A' ? '#fff' : 'rgba(255,255,255,.85)'; x.beginPath();
+    if ((x as any).roundRect) (x as any).roundRect(W / 2 - bw / 2, 800, bw, 110, 55); else x.rect(W / 2 - bw / 2, 800, bw, 110); x.fill();
+    x.fillStyle = '#2a1b4d'; x.fillText(label, W / 2, 858);
+    (['v', 'd', 'r', 'c'] as const).forEach((k, i) => {
+      const y = 980 + i * 64; x.textAlign = 'left'; x.fillStyle = '#fff'; x.font = f(800, 34); x.fillText(T.stats[k], 150, y);
+      x.fillStyle = 'rgba(255,255,255,.25)'; x.fillRect(360, y - 14, 480, 28); x.fillStyle = '#ffd54a'; x.fillRect(360, y - 14, 4.8 * d.st[k], 28);
+      x.textAlign = 'right'; x.fillStyle = '#fff'; x.fillText(String(d.st[k]), 930, y); x.textAlign = 'center';
+    });
+    x.fillStyle = 'rgba(255,255,255,.92)'; x.font = f(800, 38); x.fillText('kchingu.net/kpop-trainee', W / 2, H - 60);
+    return new Promise((res) => cv.toBlob(res, 'image/png'));
+  }
+  function shareUrl(d: CardD) {
+    const u = new URL(location.href.split('?')[0]);
+    u.searchParams.set('n', d.name); u.searchParams.set('p', String(d.pos));
+    u.searchParams.set('l', [d.look.hair, d.look.hc, d.look.fit, d.look.oc, d.look.sk].join(''));
+    u.searchParams.set('s', [d.st.v, d.st.d, d.st.r, d.st.c].join('-')); u.searchParams.set('g', d.g);
+    return u.toString();
+  }
+  const shareText = () => T.shareText.replace('{x}', g!.name).replace('{g}', T.grades[g!.result!.g][0]);
+  function flash(btn: HTMLButtonElement, txt: string) { const t = btn.textContent; btn.textContent = txt; setTimeout(() => (btn.textContent = t), 1500); }
+  async function share(btn: HTMLButtonElement) {
+    if (!g?.result) return; const text = shareText(), url = shareUrl(cardData(g));
+    try { if (navigator.share) { await navigator.share({ text, url }); return; } } catch { return; }
+    try { await navigator.clipboard.writeText(`${text}\n${url}`); flash(btn, '✅ ' + T.copied); } catch {}
+  }
+  async function saveCard(btn: HTMLButtonElement) {
+    if (!g?.result) return; const blob = await card(cardData(g)); if (!blob) return;
+    const file = new File([blob], 'kchingu-debut-card.png', { type: 'image/png' });
+    if (matchMedia('(pointer: coarse)').matches && navigator.canShare?.({ files: [file] })) { try { await navigator.share({ files: [file], text: shareText() }); } catch {} return; }
+    const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = file.name; document.body.append(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(a.href), 4000); flash(btn, '✅');
+  }
+  function fresh() {
+    g = null; try { localStorage.removeItem(KEY); } catch {}
+    nameIn.value = ''; $('[data-make-msg]').textContent = ''; draft.look = { hair: rnd(0, 3), hc: rnd(0, 5), fit: rnd(0, 2), oc: rnd(0, 5), sk: rnd(0, 3) };
+    drawMake(); show('make');
+  }
+
+  $('[data-begin]').addEventListener('click', begin);
+  nameIn.addEventListener('keydown', (e) => { if (e.key === 'Enter') begin(); });
+  $('[data-eval]').addEventListener('click', () => evaluate(true));
+  const sb = $<HTMLButtonElement>('[data-share]'); sb.addEventListener('click', () => share(sb));
+  const ib = $<HTMLButtonElement>('[data-img]'); ib.addEventListener('click', () => saveCard(ib));
+  $('[data-new]').addEventListener('click', fresh);
+  $('[data-friend-go]').addEventListener('click', () => { $('[data-friend]').hidden = true; history.replaceState(null, '', location.pathname); if (!g) fresh(); else if (g.result) evaluate(false); else train(''); });
+
+  // --- start: friend's card from the URL, else resume, else a new trainee ---
+  (async () => {
+    try { g = JSON.parse(localStorage.getItem(KEY) || 'null'); } catch { g = null; }
+    if (g && (!g.st || !g.look || typeof g.day !== 'number')) g = null;
+    const q = new URLSearchParams(location.search), n = q.get('n')?.slice(0, 14), gr = q.get('g') || '';
+    const l = (q.get('l') || '').split('').map(Number), s = (q.get('s') || '').split('-').map(Number), p = +(q.get('p') || 0);
+    if (n && T.grades[gr] && l.length === 5 && s.length === 4 && s.every((v) => v >= 0 && v <= 100) && p >= 0 && p < 4) {
+      const look = { hair: l[0] % 4, hc: l[1] % 6, fit: l[2] % 3, oc: l[3] % 6, sk: l[4] % 4 };
+      const blob = await card({ name: n, pos: p, look, st: { v: s[0], d: s[1], r: s[2], c: s[3], s: 0 }, g: gr });
+      if (blob) { const im = $<HTMLImageElement>('[data-friend-img]'); im.src = URL.createObjectURL(blob); im.alt = `${T.friend}: ${n}`; $('[data-friend]').hidden = false; return; }
+    }
+    if (!g) fresh(); else if (g.result) evaluate(false); else train('');
+  })();
+</script>
+
+<style>
+  .tr { max-width: 680px; margin: 0 auto; }
+  .lead { color: var(--muted); margin-top: -4px; }
+  .tr-box { border: 1px solid var(--line); border-radius: 18px; padding: 16px; background: var(--panel); box-shadow: var(--shadow); margin-bottom: 14px; }
+  .tr-box[hidden] { display: none; }
+  .tr-tag { text-align: center; font-weight: 800; margin: 0 0 10px; }
+  .tr-friend img, .tr-card { display: block; width: 100%; max-width: 360px; height: auto; margin: 0 auto; border-radius: 14px; box-shadow: var(--shadow); }
+  .tr-make { display: grid; grid-template-columns: 180px 1fr; gap: 16px; align-items: start; }
+  @media (max-width: 560px) { .tr-make { grid-template-columns: 1fr; } .tr-av.big { width: 150px; margin: 0 auto; } }
+  .tr-av { border-radius: 50%; background: radial-gradient(circle at 50% 40%, #fff1f6, #e8defd); overflow: hidden; aspect-ratio: 1; }
+  .tr-av :global(svg) { display: block; width: 100%; height: 100%; }
+  .tr-av.big { width: 180px; }
+  .tr-lbl { display: block; font-weight: 800; font-size: .85rem; margin: 10px 0 5px; }
+  .tr-form .tr-lbl:first-child { margin-top: 0; }
+  .tr-form input { width: 100%; font: inherit; font-size: 1rem; padding: 9px 12px; border: 2px solid var(--line); border-radius: 12px; background: var(--panel); color: var(--text); box-sizing: border-box; }
+  .tr-form input:focus { outline: none; box-shadow: 0 0 0 3px var(--accent-soft); }
+  .tr-pick { display: flex; flex-wrap: wrap; gap: 6px; }
+  .tr-pick button, .tr-acts button, .tr-ans button { font: inherit; font-size: .85rem; font-weight: 700; padding: 7px 12px; border: 1px solid var(--line); border-radius: 999px; background: var(--panel); color: var(--text); cursor: pointer; }
+  .tr-pick button[aria-pressed='true'] { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .tr-sw { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; }
+  .tr-sw :global(button) { width: 30px; height: 30px; border-radius: 50%; border: 2px solid var(--line); cursor: pointer; padding: 0; }
+  .tr-sw :global(button[aria-pressed='true']) { box-shadow: 0 0 0 3px var(--accent); border-color: #fff; }
+  .tr-acts { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; margin: 12px 0 0; }
+  .tr-acts[hidden] { display: none; }
+  .tr-acts .tr-go { font-size: 1.05rem; padding: 10px 26px; background: var(--accent); border-color: var(--accent); color: #fff; }
+  .tr-msg { text-align: center; font-weight: 700; min-height: 1.4em; margin: 10px 0 0; }
+  .tr-top { display: flex; gap: 12px; align-items: center; }
+  .tr-top .tr-av { width: 84px; flex: none; }
+  .tr-who { display: grid; gap: 2px; }
+  .tr-day { font-size: .85rem; color: var(--muted); font-weight: 700; }
+  .tr-fans { font-size: .85rem; font-weight: 800; }
+  .tr-bars { display: grid; gap: 5px; margin: 12px 0; }
+  .tr-bars :global(.tr-bar) { display: grid; grid-template-columns: 64px 1fr 30px; gap: 8px; align-items: center; font-size: .82rem; font-weight: 700; }
+  .tr-bars :global(.tr-bar.main span)::after { content: ' ★'; color: var(--accent); }
+  .tr-bars :global(i) { height: 10px; border-radius: 99px; background: var(--bg2); overflow: hidden; }
+  .tr-bars :global(i b) { display: block; height: 100%; border-radius: 99px; background: linear-gradient(90deg, #a78bfa, #ff5d8f); transition: width .4s; }
+  .tr-bars :global(.tr-bar.s i b) { background: linear-gradient(90deg, #34d399, #10b981); }
+  .tr-bars :global(em) { font-style: normal; text-align: right; }
+  .tr-event { border-radius: 14px; padding: 12px; background: linear-gradient(135deg, #fff1f6, #efe9ff); color: #1d1a22; }
+  .tr-q { font-weight: 800; margin: 0 0 10px; }
+  .tr-ans { display: grid; gap: 6px; }
+  .tr-ans :global(button) { border-radius: 12px; text-align: left; background: #fff; color: #1d1a22; border: 1px solid #ddd3f3; padding: 9px 12px; }
+  .tr-actions { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+  .tr-actions :global(button) { display: grid; justify-items: center; gap: 2px; font: inherit; font-size: .78rem; font-weight: 800; padding: 10px 2px; border: 1px solid var(--line); border-radius: 14px; background: var(--panel); color: var(--text); cursor: pointer; }
+  .tr-actions :global(button span) { font-size: 1.5rem; }
+  .tr-actions :global(button:active) { transform: scale(.96); }
+  .tr-word { text-align: center; font-size: .9rem; margin: 8px 0 0; }
+  .tr-word[hidden] { display: none; }
+  .tr-h { margin: 0 0 10px; text-align: center; }
+  .tr-judges { list-style: none; padding: 0; margin: 0 0 10px; display: grid; gap: 6px; }
+  .tr-judges :global(li) { display: flex; justify-content: space-between; padding: 8px 12px; border-radius: 12px; background: var(--bg2); animation: tr-in .4s ease-out; }
+  @keyframes tr-in { from { opacity: 0; transform: translateY(6px); } }
+  .tr-grade { text-align: center; }
+  .tr-grade[hidden] { display: none; }
+  .tr-gl { font-size: 1.7rem; font-weight: 900; margin: 6px 0 4px; letter-spacing: .02em; animation: tr-pop .6s ease-out; }
+  .tr-gl.g-S { color: #d4a000; } .tr-gl.g-A { color: var(--accent); }
+  @keyframes tr-pop { from { transform: scale(1.6); opacity: 0; } }
+  .tr-next { display: grid; gap: 8px; margin-top: 16px; text-align: left; }
+  .tr-next a { display: grid; grid-template-columns: auto 1fr; column-gap: 10px; align-items: center; padding: 10px 14px; border: 1px solid var(--line); border-radius: 14px; color: var(--text); text-decoration: none; }
+  .tr-next a:hover { border-color: var(--accent); }
+  .tr-next .ti { grid-row: span 2; font-size: 1.6rem; }
+  .tr-next small { color: var(--muted); }
+  .tr-info, .tr-faq { margin-top: 28px; }
+  .tr-info li { margin-bottom: 6px; }
+  .tr-faq details { border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px; margin-bottom: 8px; background: var(--panel); }
+  .tr-faq summary { font-weight: 700; cursor: pointer; }
+</style>
