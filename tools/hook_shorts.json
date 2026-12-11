@@ -1601,12 +1601,17 @@
    },
    {
     "bg": "art-ai-concert-lightsticks-purple.webp",
+    "dark": 0.5,
     "big": {
-     "emoji": "🏆"
+     "card": [
+      "kchingu.net",
+      "full 2026 recap + bias world cup"
+     ]
     },
-    "cap": "Who's *YOUR* group of 2026? Comment!",
-    "vo": "Who's your group of the year? Comment!",
-    "min": 3.2
+    "cap": "Who's *YOUR* group of 2026? Vote your *bias of the year* 👑",
+    "vo": "Who's your group of the year? The full recap, and the bias world cup, are on K-chingu dot net.",
+    "min": 4.0,
+    "sfx": "syn-sparkle"
    }
   ]
  }
