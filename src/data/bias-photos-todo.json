@@ -1,3 +1,365 @@
 {
- "_note": "Bias world cup members still without a photo. tools/fetch_bias_photos.py (GitHub Actions: bias-photos.yml, runs when this file changes on a claude/* branch or by hand) takes `file` or searches Commons by `names` + `group` (title must not name another member), keeps only free licences, saves public/photos/cc-bias-*.webp and moves the item to bias-photos.json. Check every new photo by eye. Items left here show a name card."
+ "_note": "Bias world cup members still without a photo. tools/fetch_bias_photos.py (GitHub Actions: bias-photos.yml, runs when this file changes on a claude/* branch or by hand) takes `file` or searches Commons by `names` + `group` (title must not name another member), keeps only free licences, saves public/photos/cc-bias-*.webp and moves the item to bias-photos.json. Check every new photo by eye. Items left here show a name card.",
+ "bts--rm": {
+  "more": 4,
+  "loose": true
+ },
+ "bts--jimin": {
+  "more": 4,
+  "loose": true
+ },
+ "bts--jung-kook": {
+  "more": 4,
+  "loose": true
+ },
+ "blackpink--jennie": {
+  "more": 3,
+  "loose": true,
+  "skip": [
+   "File:Jennie at Chanel Event in 2024.png"
+  ]
+ },
+ "blackpink--rose": {
+  "more": 4,
+  "loose": true
+ },
+ "blackpink--lisa": {
+  "more": 3,
+  "loose": true
+ },
+ "twice--nayeon": {
+  "more": 3,
+  "loose": true,
+  "skip": [
+   "File:Nayeon of Twice at a Stand Oil event, April 17, 2025.png",
+   "File:NAYEON (나연) – STAND OIL – 2025.04.17 – P4.jpg",
+   "File:NAYEON (나연) – STAND OIL – 2025.04.17 – P3.jpg"
+  ]
+ },
+ "twice--tzuyu": {
+  "more": 4,
+  "loose": true,
+  "skip": [
+   "File:Tzuyu at Gucci Ancora on 05032024 (1).png"
+  ]
+ },
+ "seventeen--hoshi": {
+  "more": 4,
+  "loose": true,
+  "skip": [
+   "File:Hoshi Diesel 240719.jpg"
+  ]
+ },
+ "seventeen--mingyu": {
+  "more": 4,
+  "loose": true
+ },
+ "seventeen--joshua": {
+  "more": 4,
+  "loose": true
+ },
+ "stray-kids--felix": {
+  "more": 3,
+  "loose": true
+ },
+ "stray-kids--han": {
+  "more": 3,
+  "loose": true,
+  "skip": [
+   "File:20062026 Stray Kids HAN Airport Departure 3.jpg"
+  ]
+ },
+ "enhypen--jungwon": {
+  "more": 3,
+  "loose": true
+ },
+ "enhypen--sunghoon": {
+  "more": 4,
+  "loose": true
+ },
+ "enhypen--ni-ki": {
+  "more": 3,
+  "loose": true
+ },
+ "txt--yeonjun": {
+  "more": 3,
+  "loose": true
+ },
+ "ive--an-yujin": {
+  "more": 3,
+  "loose": true
+ },
+ "le-sserafim--kazuha": {
+  "more": 3,
+  "loose": true
+ },
+ "ateez--san": {
+  "more": 4,
+  "loose": true
+ },
+ "monsta-x--joohoney": {
+  "more": 4,
+  "loose": true
+ },
+ "illit--minju": {
+  "more": 3,
+  "loose": true
+ },
+ "illit--moka": {
+  "more": 3,
+  "loose": true,
+  "skip": [
+   "File:ILLIT MOKA Estee Lauder (cropped 56% horizontally, 40% vertically, 74% areawise, brightness 3, saturation -1 using CropTool2).png",
+   "File:ILLIT MOKA Estee Lauder.png"
+  ]
+ },
+ "katseye--sophia": {
+  "more": 4,
+  "loose": true
+ },
+ "stray-kids--bang-chan": {
+  "more": 3,
+  "loose": true,
+  "skip": [
+   "File:Stray Kids' Bang Chan at ICN Airport in July 2025 02.jpg",
+   "File:Bang Chan (Stray Kids) at Incheon Airport in July 2025.jpg"
+  ]
+ },
+ "stray-kids--i-n": {
+  "more": 4,
+  "loose": true
+ },
+ "bts--j-hope": {
+  "more": 4,
+  "loose": true,
+  "skip": [
+   "File:BTS J-Hope military discharge, 17 October 2024 02.png"
+  ]
+ },
+ "twice--jeongyeon": {
+  "more": 4,
+  "loose": true,
+  "skip": [
+   "File:230415 Tour \"Ready to Be\" Jeongyeon Solo Performance 07 (cropped).png"
+  ]
+ },
+ "twice--momo": {
+  "more": 4,
+  "loose": true
+ },
+ "twice--mina": {
+  "more": 3,
+  "loose": true,
+  "skip": [
+   "File:230415 Mina's final speech at \"Ready to Be\" Tour 02.png"
+  ]
+ },
+ "twice--dahyun": {
+  "more": 4,
+  "loose": true,
+  "skip": [
+   "File:Dahyun in 2017 Fan meeting.jpg",
+   "File:Dahyun in 2017.jpg"
+  ]
+ },
+ "twice--chaeyoung": {
+  "more": 4,
+  "loose": true
+ },
+ "aespa--giselle": {
+  "more": 4,
+  "loose": true
+ },
+ "seventeen--jeonghan": {
+  "more": 4,
+  "loose": true
+ },
+ "seventeen--jun": {
+  "more": 4,
+  "loose": true,
+  "skip": [
+   "File:Seventeen Jun Psycho.png"
+  ]
+ },
+ "seventeen--wonwoo": {
+  "more": 3,
+  "loose": true
+ },
+ "seventeen--woozi": {
+  "more": 4,
+  "loose": true
+ },
+ "seventeen--dk": {
+  "more": 4,
+  "loose": true
+ },
+ "seventeen--seungkwan": {
+  "more": 4,
+  "loose": true
+ },
+ "enhypen--jay": {
+  "more": 4,
+  "loose": true
+ },
+ "enhypen--sunoo": {
+  "more": 4,
+  "loose": true
+ },
+ "txt--taehyun": {
+  "more": 4,
+  "loose": true
+ },
+ "ive--gaeul": {
+  "more": 4,
+  "loose": true,
+  "skip": [
+   "File:Ive Gaeul at Seoul Fashion Week, 1 September 2025 01.png"
+  ]
+ },
+ "ive--rei": {
+  "more": 3,
+  "loose": true
+ },
+ "ive--liz": {
+  "more": 3,
+  "loose": true,
+  "skip": [
+   "File:Liz of IVE \"Show What I Am\" World Tour Kuala Lumpur.jpg",
+   "File:Liz of IVE \"Show What I Am\" Kuala Lumpur 01.jpg",
+   "File:260719 LIZ (Kim Jiwon).png"
+  ]
+ },
+ "le-sserafim--sakura": {
+  "more": 3,
+  "loose": true,
+  "skip": [
+   "File:AKB48 Autumn Festival at Daimaru Tokyo Miyawaki Sakura's Costume for Kibouteki Refrain (52508212009).jpg"
+  ]
+ },
+ "le-sserafim--kim-chaewon": {
+  "more": 4,
+  "loose": true
+ },
+ "le-sserafim--hong-eunchae": {
+  "more": 3,
+  "loose": true
+ },
+ "ateez--hongjoong": {
+  "more": 4,
+  "loose": true
+ },
+ "ateez--yunho": {
+  "more": 3,
+  "loose": true
+ },
+ "ateez--mingi": {
+  "more": 4,
+  "loose": true
+ },
+ "ateez--wooyoung": {
+  "more": 4,
+  "loose": true
+ },
+ "itzy--lia": {
+  "more": 4,
+  "loose": true
+ },
+ "itzy--ryujin": {
+  "more": 4,
+  "loose": true
+ },
+ "monsta-x--i-m": {
+  "more": 3,
+  "loose": true
+ },
+ "illit--iroha": {
+  "more": 4,
+  "loose": true
+ },
+ "cortis--james": {
+  "more": 4,
+  "loose": true
+ },
+ "cortis--juhoon": {
+  "more": 4,
+  "loose": true
+ },
+ "cortis--martin": {
+  "more": 3,
+  "loose": true
+ },
+ "cortis--seonghyeon": {
+  "more": 4,
+  "loose": true
+ },
+ "cortis--keonho": {
+  "more": 3,
+  "loose": true
+ },
+ "seventeen--s-coups": {
+  "more": 3,
+  "loose": true,
+  "skip": [
+   "File:S.Coups Follow 240330.jpg"
+  ]
+ },
+ "seventeen--the8": {
+  "more": 4,
+  "loose": true
+ },
+ "enhypen--jake": {
+  "more": 4,
+  "loose": true
+ },
+ "txt--soobin": {
+  "more": 4,
+  "loose": true
+ },
+ "txt--beomgyu": {
+  "more": 4,
+  "loose": true
+ },
+ "txt--huening-kai": {
+  "more": 4,
+  "loose": true
+ },
+ "ateez--yeosang": {
+  "more": 4,
+  "loose": true
+ },
+ "ateez--jongho": {
+  "more": 4,
+  "loose": true
+ },
+ "monsta-x--shownu": {
+  "more": 4,
+  "loose": true
+ },
+ "monsta-x--minhyuk": {
+  "more": 4,
+  "loose": true
+ },
+ "monsta-x--kihyun": {
+  "more": 4,
+  "loose": true,
+  "skip": [
+   "File:190424 Kihyun The Fact Music Awards (3) (derived).jpg"
+  ]
+ },
+ "monsta-x--hyungwon": {
+  "more": 4,
+  "loose": true
+ },
+ "katseye--manon": {
+  "more": 3,
+  "loose": true
+ },
+ "seventeen--vernon": {
+  "more": 3,
+  "loose": true
+ },
+ "ateez--seonghwa": {
+  "more": 4,
+  "loose": true
+ }
 }

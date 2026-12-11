@@ -83,31 +83,17 @@
   "more": [
    {
     "src": "/photos/cc-bias-blackpink-jisoo-2.webp",
-    "author": "Off the Page",
-    "file": "https://commons.wikimedia.org/wiki/File:Jisoo_20220329_2.jpg",
-    "licence": "CC BY 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
-   },
-   {
-    "src": "/photos/cc-bias-blackpink-jisoo-3.webp",
     "author": "Marie Claire Korea",
     "file": "https://commons.wikimedia.org/wiki/File:Jisoo_for_Marie_Claire_Korea_X_Dior_on_21092022_(3).png",
     "licence": "CC BY 3.0",
     "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
    },
    {
-    "src": "/photos/cc-bias-blackpink-jisoo-4.webp",
+    "src": "/photos/cc-bias-blackpink-jisoo-3.webp",
     "author": "Marie Claire Korea",
     "file": "https://commons.wikimedia.org/wiki/File:Jisoo_for_Marie_Claire_Korea_on_14092022_(3).png",
     "licence": "CC BY 3.0",
     "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
-   },
-   {
-    "src": "/photos/cc-bias-blackpink-jisoo-5.webp",
-    "author": "Off the page",
-    "file": "https://commons.wikimedia.org/wiki/File:Kim_Jisoo_(2).jpg",
-    "licence": "CC BY 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
    }
   ]
  },
@@ -122,13 +108,6 @@
     "src": "/photos/cc-bias-blackpink-jennie-2.webp",
     "author": "티비텐",
     "file": "https://commons.wikimedia.org/wiki/File:Jennie_Kim_2024_(facecrop).png",
-    "licence": "CC BY 3.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
-   },
-   {
-    "src": "/photos/cc-bias-blackpink-jennie-3.webp",
-    "author": "https://www.youtube.com/@_TV10",
-    "file": "https://commons.wikimedia.org/wiki/File:Jennie_at_Chanel_Event_in_2024.png",
     "licence": "CC BY 3.0",
     "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
    }
@@ -166,29 +145,8 @@
   "more": [
    {
     "src": "/photos/cc-bias-twice-nayeon-2.webp",
-    "author": "K-POPIT 케이팝잇",
-    "file": "https://commons.wikimedia.org/wiki/File:Nayeon_of_Twice_at_a_Stand_Oil_event,_April_17,_2025.png",
-    "licence": "CC BY 3.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
-   },
-   {
-    "src": "/photos/cc-bias-twice-nayeon-3.webp",
-    "author": "티비텐 (TV10)",
-    "file": "https://commons.wikimedia.org/wiki/File:NAYEON_(%EB%82%98%EC%97%B0)_%E2%80%93_STAND_OIL_%E2%80%93_2025.04.17_%E2%80%93_P4.jpg",
-    "licence": "CC BY 3.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
-   },
-   {
-    "src": "/photos/cc-bias-twice-nayeon-4.webp",
     "author": "티비텐 (TV10)",
     "file": "https://commons.wikimedia.org/wiki/File:NAYEON_(%EB%82%98%EC%97%B0)_%E2%80%93_STAND_OIL_%E2%80%93_2025.04.17_%E2%80%93_P1.jpg",
-    "licence": "CC BY 3.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
-   },
-   {
-    "src": "/photos/cc-bias-twice-nayeon-5.webp",
-    "author": "티비텐 (TV10)",
-    "file": "https://commons.wikimedia.org/wiki/File:NAYEON_(%EB%82%98%EC%97%B0)_%E2%80%93_STAND_OIL_%E2%80%93_2025.04.17_%E2%80%93_P3.jpg",
     "licence": "CC BY 3.0",
     "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
    }
@@ -222,16 +180,7 @@
   "author": "티비텐",
   "file": "https://commons.wikimedia.org/wiki/File:20240305_Chou_Tzuyu_周子瑜_02.jpg",
   "licence": "CC BY 3.0",
-  "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
-  "more": [
-   {
-    "src": "/photos/cc-bias-twice-tzuyu-2.webp",
-    "author": "티비텐",
-    "file": "https://commons.wikimedia.org/wiki/File:Tzuyu_at_Gucci_Ancora_on_05032024_(1).png",
-    "licence": "CC BY 3.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
-   }
-  ]
+  "licenceUrl": "https://creativecommons.org/licenses/by/3.0/"
  },
  "aespa--karina": {
   "src": "/photos/cc-star-karina.webp",
@@ -249,20 +198,13 @@
    },
    {
     "src": "/photos/cc-bias-aespa-karina-3.webp",
-    "author": "10Asia",
-    "file": "https://commons.wikimedia.org/wiki/File:Aespa_Karina_2024_MMA_2_(cropped).jpg",
-    "licence": "CC BY 3.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
-   },
-   {
-    "src": "/photos/cc-bias-aespa-karina-4.webp",
     "author": "티비텐",
     "file": "https://commons.wikimedia.org/wiki/File:Aespa_Karina_%EC%B9%B4%EB%A6%AC%EB%82%98_20240618_03.png",
     "licence": "CC BY 3.0",
     "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
    },
    {
-    "src": "/photos/cc-bias-aespa-karina-5.webp",
+    "src": "/photos/cc-bias-aespa-karina-4.webp",
     "author": "sublimitas viii",
     "file": "https://commons.wikimedia.org/wiki/File:241019_aespa_Karina_@_2024_K-WONDER_CONCERT_IN_TAOYUAN.jpg",
     "licence": "CC BY-SA 4.0",
@@ -280,26 +222,12 @@
    {
     "src": "/photos/cc-bias-aespa-winter-2.webp",
     "author": "K-POPIT 케이팝잇",
-    "file": "https://commons.wikimedia.org/wiki/File:Aespa%27s_Winter_8_(cropped).jpg",
-    "licence": "CC BY 3.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
-   },
-   {
-    "src": "/photos/cc-bias-aespa-winter-3.webp",
-    "author": "K-POPIT 케이팝잇",
     "file": "https://commons.wikimedia.org/wiki/File:230601_Winter_(aespa).jpg",
     "licence": "CC BY 3.0",
     "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
    },
    {
-    "src": "/photos/cc-bias-aespa-winter-4.webp",
-    "author": "4ever__only",
-    "file": "https://commons.wikimedia.org/wiki/File:Winter_for_Synk_Hyper_Line_World_Tour_in_Atlanta_on_230825.jpg",
-    "licence": "CC BY-SA 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-   },
-   {
-    "src": "/photos/cc-bias-aespa-winter-5.webp",
+    "src": "/photos/cc-bias-aespa-winter-3.webp",
     "author": "4ever__only",
     "file": "https://commons.wikimedia.org/wiki/File:Winter_at_Synk_Hyper_Line_World_Tour_in_Atlanta_on_230825_(1).jpg",
     "licence": "CC BY-SA 4.0",
@@ -349,16 +277,7 @@
   "author": "티비텐",
   "file": "https://commons.wikimedia.org/wiki/File:Hoshi_of_Seventeen,_July_19,_2024.png",
   "licence": "CC BY 3.0",
-  "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
-  "more": [
-   {
-    "src": "/photos/cc-bias-seventeen-hoshi-2.webp",
-    "author": "TV Ten",
-    "file": "https://commons.wikimedia.org/wiki/File:Hoshi_Diesel_240719.jpg",
-    "licence": "CC BY 3.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
-   }
-  ]
+  "licenceUrl": "https://creativecommons.org/licenses/by/3.0/"
  },
  "seventeen--mingyu": {
   "src": "/photos/cc-star-mingyu.webp",
@@ -438,13 +357,6 @@
     "src": "/photos/cc-bias-stray-kids-han-2.webp",
     "author": "K-POPIT 케이팝잇",
     "file": "https://commons.wikimedia.org/wiki/File:Han_of_Stray_Kids_at_the_40th_Golden_Disc_Awards,_January_10,_2026_(1).png",
-    "licence": "CC BY 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
-   },
-   {
-    "src": "/photos/cc-bias-stray-kids-han-3.webp",
-    "author": "K-POPIT 케이팝잇",
-    "file": "https://commons.wikimedia.org/wiki/File:20062026_Stray_Kids_HAN_Airport_Departure_3.jpg",
     "licence": "CC BY 4.0",
     "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
    }
@@ -636,22 +548,8 @@
   "more": [
    {
     "src": "/photos/cc-bias-illit-moka-2.webp",
-    "author": "티비텐",
-    "file": "https://commons.wikimedia.org/wiki/File:ILLIT_MOKA_Estee_Lauder_(cropped_56%25_horizontally,_40%25_vertically,_74%25_areawise,_brightness_3,_saturation_-1_using_CropTool2).png",
-    "licence": "CC BY 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
-   },
-   {
-    "src": "/photos/cc-bias-illit-moka-3.webp",
     "author": "theMEGASTUDY",
     "file": "https://commons.wikimedia.org/wiki/File:251106_Sakai_Moka_from_ILLIT.png",
-    "licence": "CC BY 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
-   },
-   {
-    "src": "/photos/cc-bias-illit-moka-4.webp",
-    "author": "티비텐",
-    "file": "https://commons.wikimedia.org/wiki/File:ILLIT_MOKA_Estee_Lauder.png",
     "licence": "CC BY 4.0",
     "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
    }
@@ -684,13 +582,6 @@
     "file": "https://commons.wikimedia.org/wiki/File:ILLIT_Wonhee_April_2024.jpg",
     "licence": "CC BY 3.0",
     "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
-   },
-   {
-    "src": "/photos/cc-bias-illit-wonhee-5.webp",
-    "author": "티비텐",
-    "file": "https://commons.wikimedia.org/wiki/File:ILLIT_WONHEE_CHANEL_Photo_Call_(cropped).png",
-    "licence": "CC BY 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
    }
   ]
  },
@@ -711,21 +602,7 @@
    {
     "src": "/photos/cc-bias-stray-kids-bang-chan-2.webp",
     "author": "티비텐",
-    "file": "https://commons.wikimedia.org/wiki/File:Stray_Kids%27_Bang_Chan_at_ICN_Airport_in_July_2025_02.jpg",
-    "licence": "CC BY 3.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
-   },
-   {
-    "src": "/photos/cc-bias-stray-kids-bang-chan-3.webp",
-    "author": "티비텐",
     "file": "https://commons.wikimedia.org/wiki/File:Bang_Chan_at_ICN_Airport,_July_08,_2025_01.jpg",
-    "licence": "CC BY 3.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
-   },
-   {
-    "src": "/photos/cc-bias-stray-kids-bang-chan-4.webp",
-    "author": "티비텐",
-    "file": "https://commons.wikimedia.org/wiki/File:Bang_Chan_(Stray_Kids)_at_Incheon_Airport_in_July_2025.jpg",
     "licence": "CC BY 3.0",
     "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
    }
@@ -741,28 +618,14 @@
    {
     "src": "/photos/cc-bias-stray-kids-lee-know-2.webp",
     "author": "티비텐",
-    "file": "https://commons.wikimedia.org/wiki/File:20240503_Lee_Know_of_Stray_Kids.png",
+    "file": "https://commons.wikimedia.org/wiki/File:Lee_Know_in_Incheon_Airport,_September_7,_2024.png",
     "licence": "CC BY 3.0",
     "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
    },
    {
     "src": "/photos/cc-bias-stray-kids-lee-know-3.webp",
     "author": "티비텐",
-    "file": "https://commons.wikimedia.org/wiki/File:Lee_Know_in_Incheon_Airport,_September_7,_2024.png",
-    "licence": "CC BY 3.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
-   },
-   {
-    "src": "/photos/cc-bias-stray-kids-lee-know-4.webp",
-    "author": "티비텐",
     "file": "https://commons.wikimedia.org/wiki/File:Lee_Know_of_Stray_Kids,_December_4,_2024.png",
-    "licence": "CC BY 3.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
-   },
-   {
-    "src": "/photos/cc-bias-stray-kids-lee-know-5.webp",
-    "author": "티비텐",
-    "file": "https://commons.wikimedia.org/wiki/File:Lee_Know_in_Incheon_Airport,_September_7,_2024_(upscaled).png",
     "licence": "CC BY 3.0",
     "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
    }
@@ -858,20 +721,13 @@
    },
    {
     "src": "/photos/cc-bias-bts-suga-3.webp",
-    "author": "dispatchsns",
-    "file": "https://commons.wikimedia.org/wiki/File:Suga_at_at_Asia_Artist_Awards_red_carpet_on_November_28,_2018.png",
-    "licence": "CC BY 3.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
-   },
-   {
-    "src": "/photos/cc-bias-bts-suga-4.webp",
     "author": "Dispatch",
     "file": "https://commons.wikimedia.org/wiki/File:Suga_for_Dispatch_photoshoot_on_%22Idol%22_music_video_set,_19_July_2018_03.jpg",
     "licence": "CC BY 3.0",
     "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
    },
    {
-    "src": "/photos/cc-bias-bts-suga-5.webp",
+    "src": "/photos/cc-bias-bts-suga-4.webp",
     "author": "KOREA Dispatch",
     "file": "https://commons.wikimedia.org/wiki/File:180524_Suga_at_a_press_conference_for_Love_Yourself_Tear_(2).png",
     "licence": "CC BY 3.0",
@@ -884,32 +740,14 @@
   "author": "티비텐",
   "file": "https://commons.wikimedia.org/wiki/File:J-Hope_of_BTS,_November_22,_2024.png",
   "licence": "CC BY 3.0",
-  "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
-  "more": [
-   {
-    "src": "/photos/cc-bias-bts-j-hope-2.webp",
-    "author": "K-POPIT 케이팝잇 TV10",
-    "file": "https://commons.wikimedia.org/wiki/File:BTS_J-Hope_military_discharge,_17_October_2024_02.png",
-    "licence": "CC BY 3.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
-   }
-  ]
+  "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
  },
  "twice--jeongyeon": {
   "src": "/photos/cc-bias-twice-jeongyeon.webp",
   "author": "파리게이츠",
   "file": "https://commons.wikimedia.org/wiki/File:Twice_Jeongyeon_in_2023_01.jpg",
   "licence": "CC BY 3.0",
-  "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
-  "more": [
-   {
-    "src": "/photos/cc-bias-twice-jeongyeon-2.webp",
-    "author": "On the street",
-    "file": "https://commons.wikimedia.org/wiki/File:230415_Tour_%22Ready_to_Be%22_Jeongyeon_Solo_Performance_07_(cropped).png",
-    "licence": "CC BY 3.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
-   }
-  ]
+  "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
  },
  "twice--momo": {
   "src": "/photos/cc-bias-twice-momo.webp",
@@ -927,20 +765,13 @@
   "more": [
    {
     "src": "/photos/cc-bias-twice-jihyo-2.webp",
-    "author": "David Lee from Redmond, WA, USA",
-    "file": "https://commons.wikimedia.org/wiki/File:Twice_in_Seattle_2026_-_TWICE._Jihyo_(55045327170).jpg",
-    "licence": "CC BY 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
-   },
-   {
-    "src": "/photos/cc-bias-twice-jihyo-3.webp",
     "author": "티비텐",
     "file": "https://commons.wikimedia.org/wiki/File:TWICE_Jihyo_Fred_May_2024.jpg",
     "licence": "CC BY 3.0",
     "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
    },
    {
-    "src": "/photos/cc-bias-twice-jihyo-4.webp",
+    "src": "/photos/cc-bias-twice-jihyo-3.webp",
     "author": "파리게이츠",
     "file": "https://commons.wikimedia.org/wiki/File:TWICE%27s_Park_Jihyo_on_the_set_of_22SS_PEARLY_GATES_X_TWICE_TV_CF_%27BEHIND_FILM%27_17.png",
     "licence": "CC BY 3.0",
@@ -961,13 +792,6 @@
     "file": "https://commons.wikimedia.org/wiki/File:20230711_TWICE%27s_Mina_Myoui_01.png",
     "licence": "CC BY 3.0",
     "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
-   },
-   {
-    "src": "/photos/cc-bias-twice-mina-3.webp",
-    "author": "On the street",
-    "file": "https://commons.wikimedia.org/wiki/File:230415_Mina%27s_final_speech_at_%22Ready_to_Be%22_Tour_02.png",
-    "licence": "CC BY 3.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
    }
   ]
  },
@@ -976,23 +800,7 @@
   "author": "월아조운's",
   "file": "https://commons.wikimedia.org/wiki/File:Kim_Da-hyun_at_Lotte_Family_Concert_on_May_20,_2017_(1)_(cropped).jpg",
   "licence": "CC BY 4.0",
-  "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
-  "more": [
-   {
-    "src": "/photos/cc-bias-twice-dahyun-2.webp",
-    "author": "https://mcjoun.tistory.com/",
-    "file": "https://commons.wikimedia.org/wiki/File:Dahyun_in_2017_Fan_meeting.jpg",
-    "licence": "CC BY 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
-   },
-   {
-    "src": "/photos/cc-bias-twice-dahyun-3.webp",
-    "author": "McJoun",
-    "file": "https://commons.wikimedia.org/wiki/File:Dahyun_in_2017.jpg",
-    "licence": "CC BY 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
-   }
-  ]
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
  },
  "twice--chaeyoung": {
   "src": "/photos/cc-bias-twice-chaeyoung.webp",
@@ -1020,16 +828,7 @@
   "author": "Han Cinema",
   "file": "https://commons.wikimedia.org/wiki/File:KCon_2017_LA_Seventeen_(Jun).jpg",
   "licence": "CC BY-SA 3.0",
-  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-  "more": [
-   {
-    "src": "/photos/cc-bias-seventeen-jun-2.webp",
-    "author": "Seventeen Jun",
-    "file": "https://commons.wikimedia.org/wiki/File:Seventeen_Jun_Psycho.png",
-    "licence": "CC BY 3.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
-   }
-  ]
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
  },
  "seventeen--wonwoo": {
   "src": "/photos/cc-bias-seventeen-wonwoo.webp",
@@ -1147,16 +946,7 @@
   "author": "티비텐 TV10",
   "file": "https://commons.wikimedia.org/wiki/File:Ive_Gaeul_at_Seoul_Fashion_Week,_1_September_2025_03_(cropped).png",
   "licence": "CC BY 3.0",
-  "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
-  "more": [
-   {
-    "src": "/photos/cc-bias-ive-gaeul-2.webp",
-    "author": "티비텐 TV10",
-    "file": "https://commons.wikimedia.org/wiki/File:Ive_Gaeul_at_Seoul_Fashion_Week,_1_September_2025_01.png",
-    "licence": "CC BY 3.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
-   }
-  ]
+  "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
  },
  "ive--rei": {
   "src": "/photos/cc-bias-ive-rei.webp",
@@ -1187,27 +977,6 @@
     "file": "https://commons.wikimedia.org/wiki/File:Liz_of_Ive,_July_19,_2026_(1).png",
     "licence": "CC BY 4.0",
     "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
-   },
-   {
-    "src": "/photos/cc-bias-ive-liz-3.webp",
-    "author": "Qhairy",
-    "file": "https://commons.wikimedia.org/wiki/File:Liz_of_IVE_%22Show_What_I_Am%22_World_Tour_Kuala_Lumpur.jpg",
-    "licence": "CC BY 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
-   },
-   {
-    "src": "/photos/cc-bias-ive-liz-4.webp",
-    "author": "Qhairy",
-    "file": "https://commons.wikimedia.org/wiki/File:Liz_of_IVE_%22Show_What_I_Am%22_Kuala_Lumpur_01.jpg",
-    "licence": "CC BY 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
-   },
-   {
-    "src": "/photos/cc-bias-ive-liz-5.webp",
-    "author": "Upload: K-POPIT 케이팝잇",
-    "file": "https://commons.wikimedia.org/wiki/File:260719_LIZ_(Kim_Jiwon).png",
-    "licence": "CC BY 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
    }
   ]
  },
@@ -1220,20 +989,13 @@
   "more": [
    {
     "src": "/photos/cc-bias-ive-leeseo-2.webp",
-    "author": "K-POPIT 케이팝잇",
-    "file": "https://commons.wikimedia.org/wiki/File:Leeseo_of_Ive,_March_19,_2026_(2).png",
-    "licence": "CC BY 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
-   },
-   {
-    "src": "/photos/cc-bias-ive-leeseo-3.webp",
     "author": "David Lee",
     "file": "https://commons.wikimedia.org/wiki/File:20260807_Leeseo_IVE_in_Seattle.jpg",
     "licence": "CC BY 4.0",
     "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
    },
    {
-    "src": "/photos/cc-bias-ive-leeseo-4.webp",
+    "src": "/photos/cc-bias-ive-leeseo-3.webp",
     "author": "K-POPIT 케이팝잇",
     "file": "https://commons.wikimedia.org/wiki/File:29052026_IVE_LEESEO_CARLYN_PHOTO_CALL_1.png",
     "licence": "CC BY 4.0",
@@ -1250,13 +1012,6 @@
   "more": [
    {
     "src": "/photos/cc-bias-le-sserafim-sakura-2.webp",
-    "author": "Dick Thomas Johnson from Tokyo, Japan",
-    "file": "https://commons.wikimedia.org/wiki/File:AKB48_Autumn_Festival_at_Daimaru_Tokyo_Miyawaki_Sakura%27s_Costume_for_Kibouteki_Refrain_(52508212009).jpg",
-    "licence": "CC BY 2.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by/2.0"
-   },
-   {
-    "src": "/photos/cc-bias-le-sserafim-sakura-3.webp",
     "author": "K-POPIT 케이팝잇",
     "file": "https://commons.wikimedia.org/wiki/File:221013_Sakura_(LE_SSERAFIM)_Airport_Departure.jpg",
     "licence": "CC BY 3.0",
@@ -1521,19 +1276,12 @@
    {
     "src": "/photos/cc-bias-katseye-lara-2.webp",
     "author": "David Lee",
-    "file": "https://commons.wikimedia.org/wiki/File:Lara_Raj_in_2026.jpg",
-    "licence": "CC BY 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
-   },
-   {
-    "src": "/photos/cc-bias-katseye-lara-3.webp",
-    "author": "David Lee",
     "file": "https://commons.wikimedia.org/wiki/File:Katseye_Lara_in_Seattle_(cropped)_cropped_45%25_horizontally,_48%25_vertically,_72%25_areawise_using_CropTool2.jpg",
     "licence": "CC BY 4.0",
     "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
    },
    {
-    "src": "/photos/cc-bias-katseye-lara-4.webp",
+    "src": "/photos/cc-bias-katseye-lara-3.webp",
     "author": "티비텐 TV10",
     "file": "https://commons.wikimedia.org/wiki/File:Lara_Raj_240913_2.jpg",
     "licence": "CC BY 3.0",
@@ -1557,24 +1305,10 @@
    },
    {
     "src": "/photos/cc-bias-katseye-megan-3.webp",
-    "author": "David Lee",
-    "file": "https://commons.wikimedia.org/wiki/File:Megan_Skiendiel_in_November_2026_(cropped).jpg",
-    "licence": "CC BY 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
-   },
-   {
-    "src": "/photos/cc-bias-katseye-megan-4.webp",
     "author": "K-POPIT 케이팝잇TV10",
     "file": "https://commons.wikimedia.org/wiki/File:Megan_(Katseye)_Music_Bank_2024_1.jpg",
     "licence": "CC BY 3.0",
     "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
-   },
-   {
-    "src": "/photos/cc-bias-katseye-megan-5.webp",
-    "author": "David Lee",
-    "file": "https://commons.wikimedia.org/wiki/File:Katseye_Megan_in_Seattle_(cropped)_cropped_29%25_horizontally,_39%25_vertically,_57%25_areawise_using_CropTool2.jpg",
-    "licence": "CC BY 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
    }
   ]
  },
@@ -1681,13 +1415,6 @@
     "file": "https://commons.wikimedia.org/wiki/File:S.Coups_Loewe_240725.png",
     "licence": "CC BY 3.0",
     "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
-   },
-   {
-    "src": "/photos/cc-bias-seventeen-s-coups-3.webp",
-    "author": "Seventeen",
-    "file": "https://commons.wikimedia.org/wiki/File:S.Coups_Follow_240330.jpg",
-    "licence": "CC BY 3.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
    }
   ]
  },
@@ -1759,16 +1486,7 @@
   "author": "NewsInStar",
   "file": "https://commons.wikimedia.org/wiki/File:190424_Kihyun_The_Fact_Music_Awards_(1).png",
   "licence": "CC BY 3.0",
-  "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
-  "more": [
-   {
-    "src": "/photos/cc-bias-monsta-x-kihyun-2.webp",
-    "author": "NewsInStar",
-    "file": "https://commons.wikimedia.org/wiki/File:190424_Kihyun_The_Fact_Music_Awards_(3)_(derived).jpg",
-    "licence": "CC BY 3.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
-   }
-  ]
+  "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
  },
  "monsta-x--hyungwon": {
   "src": "/photos/cc-bias-monsta-x-hyungwon.webp",

@@ -11,7 +11,8 @@ Extra photos (a different photo each new game): {"more": N, "skip": ["File:..."]
 free-licensed single-person files from the member's Commons category (found from the categories of their current photo; set "cat"
 to override) or, failing that, from a search. One file per photo set (title minus trailing numbers), newest first, portrait first.
 Saved as public/photos/cc-bias-<item>-<n>.webp and listed under "more" of the item in bias-photos.json. "skip" lists files that were
-checked and rejected by eye, so a re-run does not take them again.
+checked and rejected by eye, so a re-run does not take them again. "loose": true also takes search results, files in the member's
+own category whose title doesn't name them, and wider photos (for members with few photos; check these by eye even more carefully).
 
 Runs in GitHub Actions (.github/workflows/bias-photos.yml) because Commons rate-limits some shared IPs; works locally too:
     python3 tools/fetch_bias_photos.py [--dry-run]
@@ -117,18 +118,19 @@ def more(item, spec, entry, who):
             elif x['ns'] == 14 and has(x['title'], names) and len(titles) < 400:
                 sub = get({'action': 'query', 'list': 'categorymembers', 'cmtitle': x['title'], 'cmtype': 'file', 'cmlimit': 200})
                 titles += [y['title'] for y in sub['query']['categorymembers']]
-    if not titles:
+    incat = set(titles)
+    if not titles or spec.get('loose'):
         r = get({'action': 'query', 'list': 'search', 'srsearch': f'{name} {gid.replace("-", " ")}', 'srnamespace': 6, 'srlimit': 50, 'srprop': ''})
-        titles = [x['title'] for x in r['query']['search'] if has(x['title'], [gid.replace('-', ' ')])]
+        titles += [x['title'] for x in r['query']['search'] if has(x['title'], [gid.replace('-', ' ')])]
     exclude = [o for o in others if len(o) > 2] + spec.get('exclude', [])
     ok = [t for t in dict.fromkeys(titles) if t not in skip and not BAD.search(t) and re.search(r'\.(jpe?g|png|webp)$', t, re.I)
-          and has(t, names) and not has(t, exclude) and ' and ' not in norm(t) and ' & ' not in t and ' with ' not in norm(t)]
+          and (has(t, names) or (spec.get('loose') and t in incat and len(cats) == 1)) and not has(t, exclude) and ' and ' not in norm(t) and ' & ' not in t and ' with ' not in norm(t)]
     sets = {setkey(t) for t in have}
     picks = []
     for i in range(0, min(len(ok), 150), 40):
         for t, ii in info(ok[i:i + 40]).items():
             w, h = ii['width'], ii['height']
-            if not free(ii) or w < 500 or h < w * 0.75:
+            if not free(ii) or w < 500 or h < w * (0.6 if spec.get('loose') else 0.75):
                 continue
             yrs = re.findall(r'20\d\d', t)
             picks.append(((int(yrs[-1]) if yrs else 2000) + (0.5 if h >= w else 0) + (0.3 if 'cropped' in t.lower() else 0), t, ii))
