@@ -415,14 +415,74 @@
   "author": "SEVENTEEN",
   "file": "https://commons.wikimedia.org/wiki/File:Mingyu_Bvlgari.png",
   "licence": "CC BY 3.0",
-  "licenceUrl": "https://creativecommons.org/licenses/by/3.0/"
+  "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "more": [
+   {
+    "src": "/photos/cc-bias-seventeen-mingyu-2.webp",
+    "author": "Bearas",
+    "file": "https://commons.wikimedia.org/wiki/File:2023_m._pasaulio_%C5%A1iuolaikin%C4%97s_penkiakov%C4%97s_%C4%8Dempionatas_20230827_115617_Zhang_Mingyu.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   {
+    "src": "/photos/cc-bias-seventeen-mingyu-3.webp",
+    "author": "Seventeen",
+    "file": "https://commons.wikimedia.org/wiki/File:Scoups_Mingyu_2022.jpg",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
+   },
+   {
+    "src": "/photos/cc-bias-seventeen-mingyu-4.webp",
+    "author": "무하wooriming_mucha",
+    "file": "https://commons.wikimedia.org/wiki/File:Cho_Mingyu,_Mystique_concert,_2022-09-19.jpg",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
+   },
+   {
+    "src": "/photos/cc-bias-seventeen-mingyu-5.webp",
+    "author": "Dispatch",
+    "file": "https://commons.wikimedia.org/wiki/File:Kim_Min-gyu_at_Incheon_International_Airport_in_December_2019.png",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
+   }
+  ]
  },
  "seventeen--joshua": {
   "src": "/photos/cc-joshua-2024.webp",
   "author": "TV Ten",
   "file": "https://commons.wikimedia.org/wiki/File:Joshua_240612.png",
   "licence": "CC BY 3.0",
-  "licenceUrl": "https://creativecommons.org/licenses/by/3.0/"
+  "licenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+  "more": [
+   {
+    "src": "/photos/cc-bias-seventeen-joshua-2.webp",
+    "author": "Tuxyso",
+    "file": "https://commons.wikimedia.org/wiki/File:Joshua_Tree_National_Park_2013.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+   },
+   {
+    "src": "/photos/cc-bias-seventeen-joshua-3.webp",
+    "author": "Dietmar Rabich",
+    "file": "https://commons.wikimedia.org/wiki/File:Joshua_Tree_National_Park_(California,_USA)_--_2012_--_5688.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   {
+    "src": "/photos/cc-bias-seventeen-joshua-4.webp",
+    "author": "Dietmar Rabich",
+    "file": "https://commons.wikimedia.org/wiki/File:Joshua_Tree_National_Park_(California,_USA)_--_2012_--_5689.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   {
+    "src": "/photos/cc-bias-seventeen-joshua-5.webp",
+    "author": "Dmadeo",
+    "file": "https://commons.wikimedia.org/wiki/File:Joshua-foer-2007_(cropped).png",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+   }
+  ]
  },
  "stray-kids--felix": {
   "src": "/photos/cc-star-felix.webp",
@@ -535,7 +595,16 @@
   "author": "K-POPIT 케이팝잇",
   "file": "https://commons.wikimedia.org/wiki/File:Sunghoon_of_Enhypen,_January_10,_2026_(1).png",
   "licence": "CC BY 4.0",
-  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/"
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "more": [
+   {
+    "src": "/photos/cc-bias-enhypen-sunghoon-2.webp",
+    "author": "SBS Radio",
+    "file": "https://commons.wikimedia.org/wiki/File:Park_Sunghoon_(1).jpg",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
+   }
+  ]
  },
  "enhypen--ni-ki": {
   "src": "/photos/cc-niki-2024.webp",
@@ -1201,14 +1270,67 @@
   "author": "K-POPIT 케이팝잇 TV10",
   "file": "https://commons.wikimedia.org/wiki/File:SEVENTEEN_Jeonghan_Acqua_Di_Parma.png",
   "licence": "CC BY 3.0",
-  "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
+  "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+  "more": [
+   {
+    "src": "/photos/cc-bias-seventeen-jeonghan-2.webp",
+    "author": "Seventeen",
+    "file": "https://commons.wikimedia.org/wiki/File:Jeonghan_Follow_240330_2.jpg",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
+   },
+   {
+    "src": "/photos/cc-bias-seventeen-jeonghan-3.webp",
+    "author": "SEVENTEEN",
+    "file": "https://commons.wikimedia.org/wiki/File:Jeong_Han_BEHIND.png",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
+   },
+   {
+    "src": "/photos/cc-bias-seventeen-jeonghan-4.webp",
+    "author": "SEVENTEEN",
+    "file": "https://commons.wikimedia.org/wiki/File:Jeonghan_Banila.png",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
+   }
+  ]
  },
  "seventeen--jun": {
   "src": "/photos/cc-bias-seventeen-jun.webp",
   "author": "Han Cinema",
   "file": "https://commons.wikimedia.org/wiki/File:KCon_2017_LA_Seventeen_(Jun).jpg",
   "licence": "CC BY-SA 3.0",
-  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "more": [
+   {
+    "src": "/photos/cc-bias-seventeen-jun-2.webp",
+    "author": "Peulle",
+    "file": "https://commons.wikimedia.org/wiki/File:Egyptian_Goose_Urzig_Mosel_jun_2018_(1).jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   {
+    "src": "/photos/cc-bias-seventeen-jun-3.webp",
+    "author": "Petter Ulleland",
+    "file": "https://commons.wikimedia.org/wiki/File:Burg_Cochem_jun_2018.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   {
+    "src": "/photos/cc-bias-seventeen-jun-4.webp",
+    "author": "Petter Ulleland",
+    "file": "https://commons.wikimedia.org/wiki/File:Bernkastel-Kues_jun_2018_(1).jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   {
+    "src": "/photos/cc-bias-seventeen-jun-5.webp",
+    "author": "Petter Ulleland",
+    "file": "https://commons.wikimedia.org/wiki/File:Burg_Landshut_jun_2018_(2).jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  ]
  },
  "seventeen--wonwoo": {
   "src": "/photos/cc-bias-seventeen-wonwoo.webp",
@@ -1231,21 +1353,111 @@
   "author": "Han Cinema",
   "file": "https://commons.wikimedia.org/wiki/File:KCon_2017_LA_Seventeen_(Woozi).jpg",
   "licence": "CC BY-SA 3.0",
-  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "more": [
+   {
+    "src": "/photos/cc-bias-seventeen-woozi-2.webp",
+    "author": "Marie Claire Korea",
+    "file": "https://commons.wikimedia.org/wiki/File:20220112%E2%80%94Woozi_Marie_Claire_Korea_interview.jpg",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
+   },
+   {
+    "src": "/photos/cc-bias-seventeen-woozi-3.webp",
+    "author": "HONEYCHIPS",
+    "file": "https://commons.wikimedia.org/wiki/File:Woozi_at_a_fansign_in_October_2015_01.jpg",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
+   },
+   {
+    "src": "/photos/cc-bias-seventeen-woozi-4.webp",
+    "author": "Marie Claire Korea",
+    "file": "https://commons.wikimedia.org/wiki/File:WOOZI_220112.png",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
+   },
+   {
+    "src": "/photos/cc-bias-seventeen-woozi-5.webp",
+    "author": "Seventeen",
+    "file": "https://commons.wikimedia.org/wiki/File:Ruby_Woozi.png",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
+   }
+  ]
  },
  "seventeen--dk": {
   "src": "/photos/cc-bias-seventeen-dk.webp",
   "author": "Han Cinema",
   "file": "https://commons.wikimedia.org/wiki/File:KCon_2017_LA_Seventeen_(DK).jpg",
   "licence": "CC BY-SA 3.0",
-  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "more": [
+   {
+    "src": "/photos/cc-bias-seventeen-dk-2.webp",
+    "author": "Dietmar Rabich",
+    "file": "https://commons.wikimedia.org/wiki/File:Kopenhagen_(DK),_Peblinge-See,_S%C3%B8pavillonen_--_2017_--_1453.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   {
+    "src": "/photos/cc-bias-seventeen-dk-3.webp",
+    "author": "Dietmar Rabich",
+    "file": "https://commons.wikimedia.org/wiki/File:Kopenhagen_(DK),_Nationalmuseum_--_2017_--_1473-9.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   {
+    "src": "/photos/cc-bias-seventeen-dk-4.webp",
+    "author": "Dietmar Rabich",
+    "file": "https://commons.wikimedia.org/wiki/File:Kopenhagen_(DK),_Runder_Turm_--_2017_--_1633.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   {
+    "src": "/photos/cc-bias-seventeen-dk-5.webp",
+    "author": "Dietmar Rabich",
+    "file": "https://commons.wikimedia.org/wiki/File:Kopenhagen_(DK),_Copenhagen_Admiral_Hotel_--_2017_--_1712.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  ]
  },
  "seventeen--seungkwan": {
   "src": "/photos/cc-bias-seventeen-seungkwan.webp",
   "author": "Seventeen",
   "file": "https://commons.wikimedia.org/wiki/File:Boo_Seungkwan_at_Seventeen_Street_Event_231112.png",
   "licence": "CC BY 3.0",
-  "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
+  "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+  "more": [
+   {
+    "src": "/photos/cc-bias-seventeen-seungkwan-2.webp",
+    "author": "Seventeen",
+    "file": "https://commons.wikimedia.org/wiki/File:Seungkwan_Caratland_2025.jpg",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
+   },
+   {
+    "src": "/photos/cc-bias-seventeen-seungkwan-3.webp",
+    "author": "뉴스인스타 (News In Star)",
+    "file": "https://commons.wikimedia.org/wiki/File:Boo_Seung-kwan_going_to_a_Music_Bank_recording_in_March_2018.png",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
+   },
+   {
+    "src": "/photos/cc-bias-seventeen-seungkwan-4.webp",
+    "author": "Yellow Hyacinth",
+    "file": "https://commons.wikimedia.org/wiki/File:Boo_Seung-kwan_at_Sukira_in_February_2016_02.jpg",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
+   },
+   {
+    "src": "/photos/cc-bias-seventeen-seungkwan-5.webp",
+    "author": "Yellow Hyacinth",
+    "file": "https://commons.wikimedia.org/wiki/File:Boo_Seung-kwan_at_a_fanmeeting_in_November_2015.jpg",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
+   }
+  ]
  },
  "seventeen--dino": {
   "src": "/photos/cc-bias-seventeen-dino.webp",
@@ -1319,7 +1531,37 @@
   "author": "티비텐",
   "file": "https://commons.wikimedia.org/wiki/File:TXT_Taehyun_at_a_Dior_Sauvage_Campaign_(cropped).jpg",
   "licence": "CC BY 3.0",
-  "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
+  "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+  "more": [
+   {
+    "src": "/photos/cc-bias-txt-taehyun-2.webp",
+    "author": "https://www.youtube.com/@_TV10",
+    "file": "https://commons.wikimedia.org/wiki/File:Kang_Taehyun_at_a_Dior_event,_April_18,_2025.png",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
+   },
+   {
+    "src": "/photos/cc-bias-txt-taehyun-3.webp",
+    "author": "Dispatch",
+    "file": "https://commons.wikimedia.org/wiki/File:Kang_Tae-hyun_at_Soribada_Awards_on_August_23,_2019.png",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
+   },
+   {
+    "src": "/photos/cc-bias-txt-taehyun-4.webp",
+    "author": "Kinocine PARKJAEHWAN",
+    "file": "https://commons.wikimedia.org/wiki/File:Taehyun1.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   {
+    "src": "/photos/cc-bias-txt-taehyun-5.webp",
+    "author": "Kinocine PARKJAEHWAN",
+    "file": "https://commons.wikimedia.org/wiki/File:Taehyun2.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  ]
  },
  "ive--gaeul": {
   "src": "/photos/cc-bias-ive-gaeul.webp",
@@ -1483,7 +1725,37 @@
   "author": "MUSHROOM COMPANY",
   "file": "https://commons.wikimedia.org/wiki/File:Kim_Chaewon_LE_SSERAFIM_220923.jpg",
   "licence": "CC BY 3.0",
-  "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
+  "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+  "more": [
+   {
+    "src": "/photos/cc-bias-le-sserafim-kim-chaewon-2.webp",
+    "author": "PlayIN",
+    "file": "https://commons.wikimedia.org/wiki/File:220428_Le_Sserafim_Kim_Chae-won_(1).jpg",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
+   },
+   {
+    "src": "/photos/cc-bias-le-sserafim-kim-chaewon-3.webp",
+    "author": "Marie Claire Korea",
+    "file": "https://commons.wikimedia.org/wiki/File:20230306_Kim_Chae-won_for_Marie_Claire_Korea.png",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
+   },
+   {
+    "src": "/photos/cc-bias-le-sserafim-kim-chaewon-4.webp",
+    "author": "Marie Claire Korea",
+    "file": "https://commons.wikimedia.org/wiki/File:Kim_Chae-won_for_Marie_Claire_Korea_in_2020.jpg",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
+   },
+   {
+    "src": "/photos/cc-bias-le-sserafim-kim-chaewon-5.webp",
+    "author": "Hey Day",
+    "file": "https://commons.wikimedia.org/wiki/File:Kim_Chae-won_at_Jamsil_Baseball_Stadium_on_October_06,_2018_(1).jpg",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
+   }
+  ]
  },
  "le-sserafim--huh-yunjin": {
   "src": "/photos/cc-bias-le-sserafim-huh-yunjin.webp",
@@ -1529,7 +1801,16 @@
   "author": "Diahasy",
   "file": "https://commons.wikimedia.org/wiki/File:Hongjoong_ATEEZ_di_Kpop_Land_Indonesia.jpg",
   "licence": "CC BY-SA 4.0",
-  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "more": [
+   {
+    "src": "/photos/cc-bias-ateez-hongjoong-2.webp",
+    "author": "Sandales2Mingi",
+    "file": "https://commons.wikimedia.org/wiki/File:HONGJOONG_-_ATEEZ.png",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+   }
+  ]
  },
  "ateez--yunho": {
   "src": "/photos/cc-bias-ateez-yunho.webp",
@@ -1552,14 +1833,32 @@
   "author": "Marie Claire Korea",
   "file": "https://commons.wikimedia.org/wiki/File:Mingi_(ATEEZ)_in_October_2024.png",
   "licence": "CC BY 3.0",
-  "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
+  "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+  "more": [
+   {
+    "src": "/photos/cc-bias-ateez-mingi-2.webp",
+    "author": "pinkllamanade",
+    "file": "https://commons.wikimedia.org/wiki/File:240803_Ateez_03.jpg",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+   }
+  ]
  },
  "ateez--wooyoung": {
   "src": "/photos/cc-bias-ateez-wooyoung.webp",
   "author": "TV10",
   "file": "https://commons.wikimedia.org/wiki/File:Wooyoung_(Ateez)_in_February_2026.png",
   "licence": "CC BY 4.0",
-  "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+  "more": [
+   {
+    "src": "/photos/cc-bias-ateez-wooyoung-2.webp",
+    "author": "Kalli Mcelhaney",
+    "file": "https://commons.wikimedia.org/wiki/File:Wooyoung_in_2022.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0"
+   }
+  ]
  },
  "itzy--yeji": {
   "src": "/photos/cc-bias-itzy-yeji.webp",
@@ -1633,7 +1932,37 @@
   "author": "K-POPIT 케이팝잇",
   "file": "https://commons.wikimedia.org/wiki/File:ITZY%27s_Shin_Ryujin_in_August_2023_01.jpg",
   "licence": "CC BY 3.0",
-  "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
+  "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+  "more": [
+   {
+    "src": "/photos/cc-bias-itzy-ryujin-2.webp",
+    "author": "https://youtube.com/@tenasia10",
+    "file": "https://commons.wikimedia.org/wiki/File:Shin_Ryu-jin_(%EC%8B%A0%EB%A5%98%EC%A7%84)_220729(1).jpg",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
+   },
+   {
+    "src": "/photos/cc-bias-itzy-ryujin-3.webp",
+    "author": "Robbie Klinkenberg",
+    "file": "https://commons.wikimedia.org/wiki/File:20240501_ITZY_Amsterdam_concert_09_Ryujin.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   {
+    "src": "/photos/cc-bias-itzy-ryujin-4.webp",
+    "author": "mocha0417",
+    "file": "https://commons.wikimedia.org/wiki/File:Shin_Ryu-jin_at_graduation_from_Hanlim_Multi_Art_School_on_February_7,_2020_(3).jpg",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
+   },
+   {
+    "src": "/photos/cc-bias-itzy-ryujin-5.webp",
+    "author": "Kinocine",
+    "file": "https://commons.wikimedia.org/wiki/File:Shin_Ryu-jin_at_a_showcase_debut_on_February_12,_2019.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  ]
  },
  "itzy--chaeryeong": {
   "src": "/photos/cc-bias-itzy-chaeryeong.webp",
@@ -1716,7 +2045,37 @@
   "author": "K-POPIT 케이팝잇",
   "file": "https://commons.wikimedia.org/wiki/File:27082026_Iroha_ILLIT_Airport_Departure_1.png",
   "licence": "CC BY 4.0",
-  "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+  "more": [
+   {
+    "src": "/photos/cc-bias-illit-iroha-2.webp",
+    "author": "7ru57",
+    "file": "https://commons.wikimedia.org/wiki/File:Uche_Okpa-Iroha_circa_2019.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   {
+    "src": "/photos/cc-bias-illit-iroha-3.webp",
+    "author": "2for6",
+    "file": "https://commons.wikimedia.org/wiki/File:Takumi_Iroha_2016.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   {
+    "src": "/photos/cc-bias-illit-iroha-4.webp",
+    "author": "Sushiya",
+    "file": "https://commons.wikimedia.org/wiki/File:Heisei_Iroha_Maru_2015.JPG",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   {
+    "src": "/photos/cc-bias-illit-iroha-5.webp",
+    "author": "Kotarou Kagamine",
+    "file": "https://commons.wikimedia.org/wiki/File:Hanasaku_Iroha_cosplayer_at_AnimeNEXT_2012_Day_1.jpg",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0"
+   }
+  ]
  },
  "katseye--daniela": {
   "src": "/photos/cc-bias-katseye-daniela.webp",
@@ -1866,7 +2225,37 @@
   "author": "SBS Radio 에라오",
   "file": "https://commons.wikimedia.org/wiki/File:SEONGHYEON_of_CORTIS_at_Cultwo_Show_in_20250914.png",
   "licence": "CC BY 3.0",
-  "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
+  "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+  "more": [
+   {
+    "src": "/photos/cc-bias-cortis-seonghyeon-2.webp",
+    "author": "Polyglot97",
+    "file": "https://commons.wikimedia.org/wiki/File:Seonghyeon_Kim_at_Henan_TV%E2%80%99s_%E2%80%9CChinese_Character_Heroes%22_(%E6%B1%89%E5%AD%97%E8%8B%B1%E9%9B%84)_in_2014..jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   {
+    "src": "/photos/cc-bias-cortis-seonghyeon-3.webp",
+    "author": "안우석",
+    "file": "https://commons.wikimedia.org/wiki/File:Seonghyeon-dong_Community_Service_Center_20140608_123327.jpg",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+   },
+   {
+    "src": "/photos/cc-bias-cortis-seonghyeon-4.webp",
+    "author": "Polyglot97",
+    "file": "https://commons.wikimedia.org/wiki/File:Seonghyeon_Kim_%22Chinese_Character_Heroes%22.JPG",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   {
+    "src": "/photos/cc-bias-cortis-seonghyeon-5.webp",
+    "author": "rajapaksha87@yahoo.c…",
+    "file": "https://commons.wikimedia.org/wiki/File:Seonghyeon-ro,_Ilsandong-gu,_Goyang-si,_Gyeonggi-do,_South_Korea_-_panoramio.jpg",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
+   }
+  ]
  },
  "cortis--keonho": {
   "src": "/photos/cc-bias-cortis-keonho.webp",
@@ -1912,63 +2301,263 @@
   "author": "Seventeen / Pledis",
   "file": "https://commons.wikimedia.org/wiki/File:The8_231118.png",
   "licence": "CC BY 3.0",
-  "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
+  "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+  "more": [
+   {
+    "src": "/photos/cc-bias-seventeen-the8-2.webp",
+    "author": "SHAQ Photo",
+    "file": "https://commons.wikimedia.org/wiki/File:The8_leaving_a_Music_Bank_recording_in_December_2016_(cropped).jpg",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
+   },
+   {
+    "src": "/photos/cc-bias-seventeen-the8-3.webp",
+    "author": "SHAQ Photo",
+    "file": "https://commons.wikimedia.org/wiki/File:The8_-_2016_Gaon_Chart_K-pop_Awards_red_carpet.jpg",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
+   }
+  ]
  },
  "enhypen--jake": {
   "src": "/photos/cc-bias-enhypen-jake.webp",
   "author": "SBS Radio",
   "file": "https://commons.wikimedia.org/wiki/File:Sim_Jae-yun,_2022.jpg",
   "licence": "CC BY 3.0",
-  "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
+  "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+  "more": [
+   {
+    "src": "/photos/cc-bias-enhypen-jake-2.webp",
+    "author": "Unknown authorUnknown author",
+    "file": "https://commons.wikimedia.org/wiki/File:Jake_Johnson_(2025).png",
+    "licence": "Public domain",
+    "licenceUrl": ""
+   },
+   {
+    "src": "/photos/cc-bias-enhypen-jake-3.webp",
+    "author": "Keith Allison from Hanover, MD, USA",
+    "file": "https://commons.wikimedia.org/wiki/File:Jake_Odorizzi_on_Opening_Day_2018_(39296446270).jpg",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+   },
+   {
+    "src": "/photos/cc-bias-enhypen-jake-4.webp",
+    "author": "Mattythewhite",
+    "file": "https://commons.wikimedia.org/wiki/File:Jake_Carroll_15-08-2015_1.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   {
+    "src": "/photos/cc-bias-enhypen-jake-5.webp",
+    "author": "Stratus Cumulus",
+    "file": "https://commons.wikimedia.org/wiki/File:Jake_Leith_2015_portrait.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  ]
  },
  "txt--soobin": {
   "src": "/photos/cc-bias-txt-soobin.webp",
   "author": "K-POPIT 케이팝잇",
   "file": "https://commons.wikimedia.org/wiki/File:Choi_Soo-bin_at_POL%C3%88NE_photocall_in_2026.jpg",
   "licence": "CC BY 4.0",
-  "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+  "more": [
+   {
+    "src": "/photos/cc-bias-txt-soobin-2.webp",
+    "author": "K-POPIT 케이팝잇",
+    "file": "https://commons.wikimedia.org/wiki/File:Choi_Soo-bin_at_a_Dior_event_in_2025_02.jpg",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
+   },
+   {
+    "src": "/photos/cc-bias-txt-soobin-3.webp",
+    "author": "ForKhanhiuoi",
+    "file": "https://commons.wikimedia.org/wiki/File:SOOBIN_-_LIVE_CONCERT_ALL-ROUNDER_THE_FINAL_2025.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   {
+    "src": "/photos/cc-bias-txt-soobin-4.webp",
+    "author": "Yanee134",
+    "file": "https://commons.wikimedia.org/wiki/File:SOOBIN_-_Concert_ATVNCG_Day_3_-_2025.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   {
+    "src": "/photos/cc-bias-txt-soobin-5.webp",
+    "author": "YeaH1 Channel",
+    "file": "https://commons.wikimedia.org/wiki/File:SOOBIN_ATVNCG2024.jpg",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
+   }
+  ]
  },
  "txt--beomgyu": {
   "src": "/photos/cc-bias-txt-beomgyu.webp",
   "author": "K-POPIT 케이팝잇",
   "file": "https://commons.wikimedia.org/wiki/File:Choi_Beom-gyu_at_a_Dior_event_in_2025_01.jpg",
   "licence": "CC BY 3.0",
-  "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
+  "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+  "more": [
+   {
+    "src": "/photos/cc-bias-txt-beomgyu-2.webp",
+    "author": "Dispatch",
+    "file": "https://commons.wikimedia.org/wiki/File:Beomgyu_at_Soribada_Awards_on_August_23,_2019.png",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
+   },
+   {
+    "src": "/photos/cc-bias-txt-beomgyu-3.webp",
+    "author": "Kinocine",
+    "file": "https://commons.wikimedia.org/wiki/File:Beomgyu1_(cropped).jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  ]
  },
  "txt--huening-kai": {
   "src": "/photos/cc-bias-txt-huening-kai.webp",
   "author": "티비텐",
   "file": "https://commons.wikimedia.org/wiki/File:Huening_Kai_at_the_Seoul_Fashion_Week_2024.jpg",
   "licence": "CC BY 3.0",
-  "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
+  "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+  "more": [
+   {
+    "src": "/photos/cc-bias-txt-huening-kai-2.webp",
+    "author": "K-POPIT 케이팝잇",
+    "file": "https://commons.wikimedia.org/wiki/File:HueningKai_at_Ferragamo_photocall,_August_2026.jpg",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
+   },
+   {
+    "src": "/photos/cc-bias-txt-huening-kai-3.webp",
+    "author": "K-POPIT 케이팝잇",
+    "file": "https://commons.wikimedia.org/wiki/File:HueningKai_at_a_Dior_event_in_2025_01.jpg",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
+   },
+   {
+    "src": "/photos/cc-bias-txt-huening-kai-4.webp",
+    "author": "Kinocine PARKJAEHWAN",
+    "file": "https://commons.wikimedia.org/wiki/File:Huening_Kai_at_a_showcase_debut_on_March_5,_2019.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   {
+    "src": "/photos/cc-bias-txt-huening-kai-5.webp",
+    "author": "Dispatch",
+    "file": "https://commons.wikimedia.org/wiki/File:Huening_Kai_at_Soribada_Awards_on_August_23,_2019.png",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
+   }
+  ]
  },
  "ateez--yeosang": {
   "src": "/photos/cc-bias-ateez-yeosang.webp",
   "author": "Dispatch (crop: SR5)",
   "file": "https://commons.wikimedia.org/wiki/File:Kang_Yeo-sang.png",
   "licence": "CC BY 3.0",
-  "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
+  "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+  "more": [
+   {
+    "src": "/photos/cc-bias-ateez-yeosang-2.webp",
+    "author": "Maggiearie",
+    "file": "https://commons.wikimedia.org/wiki/File:Kang_Yeosang_2025.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   {
+    "src": "/photos/cc-bias-ateez-yeosang-3.webp",
+    "author": "Sandales2Mingi",
+    "file": "https://commons.wikimedia.org/wiki/File:YEOSANG_-_ATEEZ.jpg",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+   }
+  ]
  },
  "ateez--jongho": {
   "src": "/photos/cc-bias-ateez-jongho.webp",
   "author": "NewsInStar",
   "file": "https://commons.wikimedia.org/wiki/File:Jongho_in_July_2019.png",
   "licence": "CC BY 3.0",
-  "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
+  "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+  "more": [
+   {
+    "src": "/photos/cc-bias-ateez-jongho-2.webp",
+    "author": "pinkllamanade",
+    "file": "https://commons.wikimedia.org/wiki/File:240803_Jongho_(cropped).jpg",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+   },
+   {
+    "src": "/photos/cc-bias-ateez-jongho-3.webp",
+    "author": "TITIJONG",
+    "file": "https://commons.wikimedia.org/wiki/File:JONGHO.png",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   },
+   {
+    "src": "/photos/cc-bias-ateez-jongho-4.webp",
+    "author": "pinkllamanade",
+    "file": "https://commons.wikimedia.org/wiki/File:240803_Jongho_of_Ateez.jpeg",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+   }
+  ]
  },
  "monsta-x--shownu": {
   "src": "/photos/cc-bias-monsta-x-shownu.webp",
   "author": "K-POPIT 케이팝잇",
   "file": "https://commons.wikimedia.org/wiki/File:Shownu_at_Delvaux_in_May_2023_(cropped).jpg",
   "licence": "CC BY 3.0",
-  "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
+  "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+  "more": [
+   {
+    "src": "/photos/cc-bias-monsta-x-shownu-2.webp",
+    "author": "Pink-seoul-judo",
+    "file": "https://commons.wikimedia.org/wiki/File:Shownu_blur.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  ]
  },
  "monsta-x--minhyuk": {
   "src": "/photos/cc-bias-monsta-x-minhyuk.webp",
   "author": "Monsta x",
   "file": "https://commons.wikimedia.org/wiki/File:Lee_Min-hyuk_at_Old_School_Public_Broadcasting_in_October_2016.jpg",
   "licence": "CC BY 4.0",
-  "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+  "more": [
+   {
+    "src": "/photos/cc-bias-monsta-x-minhyuk-2.webp",
+    "author": "147 Company",
+    "file": "https://commons.wikimedia.org/wiki/File:Monsta_X_at_a_fanmeet_in_May_2016_01.jpg",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
+   },
+   {
+    "src": "/photos/cc-bias-monsta-x-minhyuk-3.webp",
+    "author": "SHAQ Photo",
+    "file": "https://commons.wikimedia.org/wiki/File:Lee_Min-hyuk_at_an_fansign_in_November_2016_01.jpg",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
+   },
+   {
+    "src": "/photos/cc-bias-monsta-x-minhyuk-4.webp",
+    "author": "Little Boy",
+    "file": "https://commons.wikimedia.org/wiki/File:150904_BTOB_Lee_Minhyuk.jpg",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
+   },
+   {
+    "src": "/photos/cc-bias-monsta-x-minhyuk-5.webp",
+    "author": "Wikimedia Commons contributor",
+    "file": "https://commons.wikimedia.org/wiki/File:Lee_Minhyuk.jpg",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  ]
  },
  "monsta-x--kihyun": {
   "src": "/photos/cc-bias-monsta-x-kihyun.webp",
@@ -1982,7 +2571,37 @@
   "author": "티비텐 TV10",
   "file": "https://commons.wikimedia.org/wiki/File:2025-05-28_Hyungwon_at_Gimpo_International_Airport_02_(cropped).jpg",
   "licence": "CC BY 4.0",
-  "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+  "more": [
+   {
+    "src": "/photos/cc-bias-monsta-x-hyungwon-2.webp",
+    "author": "Marie Claire Korea",
+    "file": "https://commons.wikimedia.org/wiki/File:Hyungwon_-_HMBD_Campaign_by_Marie_Claire_Korea_in_February_2023.png",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
+   },
+   {
+    "src": "/photos/cc-bias-monsta-x-hyungwon-3.webp",
+    "author": "Marie Claire Korea",
+    "file": "https://commons.wikimedia.org/wiki/File:HYUNGWON_MarieClarieKorea_2021.png",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
+   },
+   {
+    "src": "/photos/cc-bias-monsta-x-hyungwon-4.webp",
+    "author": "147 Company",
+    "file": "https://commons.wikimedia.org/wiki/File:Hyungwon_at_a_fanmeet_in_May_2016_01.jpg",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
+   },
+   {
+    "src": "/photos/cc-bias-monsta-x-hyungwon-5.webp",
+    "author": "F28STAR",
+    "file": "https://commons.wikimedia.org/wiki/File:Chae_Hyung-won_at_Old_School_Public_Broadcasting_in_October_2016.jpg",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
+   }
+  ]
  },
  "katseye--manon": {
   "src": "/photos/cc-bias-katseye-manon.webp",
@@ -2028,6 +2647,15 @@
   "author": "Marie Claire Korea",
   "file": "https://commons.wikimedia.org/wiki/File:2026-04-02_Seonghwa_for_Marie_Claire_Korea_01.jpg",
   "licence": "CC BY 4.0",
-  "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
+  "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+  "more": [
+   {
+    "src": "/photos/cc-bias-ateez-seonghwa-2.webp",
+    "author": "Marie Claire Korea",
+    "file": "https://commons.wikimedia.org/wiki/File:2026-04-02_Seonghwa_for_Marie_Claire_Korea_02_(cropped).jpg",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
+   }
+  ]
  }
 }
