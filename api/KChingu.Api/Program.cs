@@ -147,6 +147,7 @@ app.MapPost("/api/out", (OutIn input, HttpContext http) =>
     return Results.NoContent();
 });
 
+app.MapGet("/api/admin/now", (HttpRequest req) => IsAdmin(req) ? Results.Ok(db.NowStats()) : Results.Unauthorized());
 app.MapGet("/api/admin/stats", (HttpRequest req, int? days) => IsAdmin(req) ? Results.Ok(db.Stats(Math.Clamp(days ?? 30, 1, 400))) : Results.Unauthorized());
 
 // Fan polls (/vote/): one vote per person, item and day; totals are public. Rankings run per calendar month (UTC):
@@ -478,6 +479,8 @@ sealed class Db
         if (!cols.Contains("user_id")) Exec("ALTER TABLE comments ADD COLUMN user_id TEXT");
         // Page views per visitor code (today only) and views dropped from heavy visitors (likely bots).
         if (!Query("PRAGMA table_info(visitors)", r => r.GetString(1)).Contains("views")) Exec("ALTER TABLE visitors ADD COLUMN views INTEGER NOT NULL DEFAULT 0");
+        // Minute of the UTC day of a visitor's first view, for "yesterday by this time" on the owner's home counter.
+        if (!Query("PRAGMA table_info(visitors)", r => r.GetString(1)).Contains("first_min")) Exec("ALTER TABLE visitors ADD COLUMN first_min INTEGER");
         var dailyCols = Query("PRAGMA table_info(daily)", r => r.GetString(1)).ToHashSet();
         if (!dailyCols.Contains("dropped")) Exec("ALTER TABLE daily ADD COLUMN dropped INTEGER NOT NULL DEFAULT 0");
         // Page views skipped as bots (bot user agent, missing browser headers, or an automated browser).
@@ -651,7 +654,9 @@ sealed class Db
 
     public void AddHit(string day, string path, string? refHost, string visitor)
     {
-        Exec("INSERT INTO visitors(day, visitor, views) VALUES($d,$v,1) ON CONFLICT(day, visitor) DO UPDATE SET views = views + 1", ("$d", day), ("$v", visitor));
+        var now = DateTime.UtcNow;
+        Exec("INSERT INTO visitors(day, visitor, views, first_min) VALUES($d,$v,1,$m) ON CONFLICT(day, visitor) DO UPDATE SET views = views + 1",
+            ("$d", day), ("$v", visitor), ("$m", now.Hour * 60 + now.Minute));
         var seen = Query("SELECT views FROM visitors WHERE day=$d AND visitor=$v", r => r.GetInt64(0), ("$d", day), ("$v", visitor)).FirstOrDefault();
         if (seen > HeavyVisitorCap)
         {
@@ -679,6 +684,29 @@ sealed class Db
 
     public void AddTz(string day, string tz) =>
         Exec("INSERT INTO tzs(day, tz, views) VALUES($d,$t,1) ON CONFLICT(day, tz) DO UPDATE SET views = views + 1", ("$d", day), ("$t", tz));
+
+    // Owner's home counter: today so far vs. yesterday by the same time of day, plus new visitors per hour (UTC) for both days.
+    // Uses the visitor codes kept for two days; yesterday's "by now" is null until a full day has first_min recorded.
+    public object NowStats()
+    {
+        var utc = DateTime.UtcNow;
+        string d0 = utc.ToString("yyyy-MM-dd"), d1 = utc.AddDays(-1).ToString("yyyy-MM-dd");
+        var min = utc.Hour * 60 + utc.Minute;
+        long Scalar(string sql, params (string, object)[] ps) => Query(sql, r => r.IsDBNull(0) ? 0 : r.GetInt64(0), ps).FirstOrDefault();
+        var todayVisitors = Scalar("SELECT visitors FROM daily WHERE day=$d", ("$d", d0));
+        var todayViews = Scalar("SELECT SUM(views) FROM hits WHERE day=$d", ("$d", d0));
+        var yesterdayVisitors = Scalar("SELECT visitors FROM daily WHERE day=$d", ("$d", d1));
+        var yesterdayViews = Scalar("SELECT SUM(views) FROM hits WHERE day=$d", ("$d", d1));
+        // Only trust "by now" when yesterday's visitors all have a first-view time (i.e. the whole day ran on this version).
+        var yUntimed = Scalar("SELECT COUNT(*) FROM visitors WHERE day=$d AND first_min IS NULL", ("$d", d1));
+        long? yesterdayByNow = yUntimed > 0 ? null
+            : Scalar("SELECT COUNT(*) FROM visitors WHERE day=$d AND views <= $cap AND first_min <= $m", ("$d", d1), ("$cap", HeavyVisitorCap), ("$m", min));
+        var today = new long[24]; var yesterday = new long[24];
+        foreach (var (day, h, n) in Query("SELECT day, first_min / 60, COUNT(*) FROM visitors WHERE day IN ($a,$b) AND views <= $cap AND first_min IS NOT NULL GROUP BY day, first_min / 60",
+            r => (r.GetString(0), r.GetInt32(1), r.GetInt64(2)), ("$a", d0), ("$b", d1), ("$cap", HeavyVisitorCap)))
+            if (h is >= 0 and < 24) (day == d0 ? today : yesterday)[h] = n;
+        return new { now = utc, minute = min, todayVisitors, todayViews, yesterdayVisitors, yesterdayViews, yesterdayByNow, hours = new { today, yesterday, yesterdayComplete = yUntimed == 0 } };
+    }
 
     public object Stats(int days)
     {
