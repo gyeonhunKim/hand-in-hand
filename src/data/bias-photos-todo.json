@@ -1,3 +1,61 @@
 {
- "_note": "Bias world cup members still without a photo. tools/fetch_bias_photos.py (GitHub Actions: bias-photos.yml, runs when this file changes on a claude/* branch or by hand) takes `file` or searches Commons by `names` + `group` (title must not name another member), keeps only free licences, saves public/photos/cc-bias-*.webp and moves the item to bias-photos.json. Check every new photo by eye. Items left here show a name card."
+ "_note": "Bias world cup members still without a photo. tools/fetch_bias_photos.py (GitHub Actions: bias-photos.yml, runs when this file changes on a claude/* branch or by hand) takes `file` or searches Commons by `names` + `group` (title must not name another member), keeps only free licences, saves public/photos/cc-bias-*.webp and moves the item to bias-photos.json. Check every new photo by eye. Members left here are not in the game until they get a photo (owner 12-10: no name cards); artist hubs still list them.",
+ "treasure--jihoon": {
+  "names": [
+   "Jihoon",
+   "Ji-hoon"
+  ],
+  "group": [
+   "Treasure",
+   "트레저"
+  ],
+  "exclude": [
+   "Choi Hyunsuk",
+   "Yoshi",
+   "Junkyu",
+   "Yoon Jaehyuk",
+   "Asahi",
+   "Doyoung",
+   "Haruto",
+   "Park Jeongwoo",
+   "So Junghwan"
+  ]
+ },
+ "treasure--junkyu": {
+  "names": [
+   "Junkyu",
+   "Jun-kyu"
+  ],
+  "group": [
+   "Treasure",
+   "트레저"
+  ],
+  "exclude": [
+   "Choi Hyunsuk",
+   "Jihoon",
+   "Yoshi",
+   "Yoon Jaehyuk",
+   "Asahi",
+   "Doyoung",
+   "Haruto",
+   "Park Jeongwoo",
+   "So Junghwan"
+  ]
+ },
+ "babymonster--rami": {
+  "names": [
+   "Rami"
+  ],
+  "group": [
+   "Babymonster",
+   "Baby Monster"
+  ],
+  "exclude": [
+   "Ruka",
+   "Pharita",
+   "Ahyeon",
+   "Rora",
+   "Chiquita"
+  ]
+ }
 }

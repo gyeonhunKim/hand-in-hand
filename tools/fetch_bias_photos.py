@@ -61,12 +61,18 @@ def free(ii):
 
 
 def search(spec):
-    q = f'{spec["names"][0]} {spec["group"][0]}'
-    r = get({'action': 'query', 'list': 'search', 'srsearch': q, 'srnamespace': 6, 'srlimit': 50, 'srprop': ''})
-    titles = [x['title'] for x in r['query']['search']]
-    ok = [t for t in titles if not BAD.search(t) and has(t, spec['names']) and (has(t, spec['group']) or has(t, spec.get('full', [])))
+    # Every name spelling x group spelling (plus the bare full names); the first query alone misses many files.
+    qs = [f'{n} {g}' for n in spec['names'] for g in spec['group']] + spec.get('full', [])
+    titles = []
+    for q in qs[:8]:
+        r = get({'action': 'query', 'list': 'search', 'srsearch': q, 'srnamespace': 6, 'srlimit': 50, 'srprop': ''})
+        titles += [x['title'] for x in r['query']['search'] if x['title'] not in titles]
+        time.sleep(1)
+    ok = [t for t in titles if not BAD.search(t) and has(t, spec['names']) and (has(t, spec['group']) or has(t, spec.get('full', [])) or spec.get('loose'))
           and not has(t, spec.get('exclude', [])) and not re.search(r'\b(and|with|&|x)\b.*\b(and|with|&)\b', norm(t)) and ' and ' not in norm(t) and ' & ' not in t]
     if not ok:
+        # Show what Commons has, so a person can pick a `file` by hand.
+        print('  candidates:', ' | '.join(t for t in titles if has(t, spec['names']))[:1500] or '-')
         return None, None
     best = None
     for t, ii in info(ok[:40]).items():
@@ -77,6 +83,8 @@ def search(spec):
         score = (2 if h >= w else 0) + (1 if w >= 900 else 0) + (1 if 'cropped' in t.lower() else 0) + ((int(yrs[-1]) - 2000) / 100 if yrs else 0)
         if best is None or score > best[0]:
             best = (score, t, ii)
+    if not best:
+        print('  candidates (not free):', ' | '.join(ok)[:1500])
     return (best[1], best[2]) if best else (None, None)
 
 

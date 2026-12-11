@@ -16,7 +16,7 @@ import photoData from '../data/bias-photos.json';
 import { ARTISTS, artistData, hubArtists } from '../lib/artists';
 import { getPosts, postSlug } from '../lib/posts';
 import { href, type Lang } from '../i18n/ui';
-import { BIAS_COLORS, biasSlug } from '../lib/biasgame';
+import { BIAS_COLORS, biasSlug, withPhoto } from '../lib/biasgame';
 interface Props { lang: Lang }
 const { lang } = Astro.props; const tx = mk(lang);
 
@@ -29,15 +29,15 @@ const credits: (Ph & { who: string })[] = [];
 const ph = (id: string, who: string, x?: Ph) => { if (!x?.src) return undefined; credits.push({ ...x, who }); return { s: x.src, a: x.author, l: x.licence }; };
 const groups: { id: string; name: string; ko: string; kind: 'boy' | 'girl' | 'star'; hub: boolean; c?: string; m: Mem[] }[] = [];
 for (const a of ARTISTS) {
-  const lineup = (memberData as any).groups[a.id] as { name: string; ko: string; born: string }[] | undefined;
-  if (!lineup || lineup.length < 4) continue;
+  const lineup = withPhoto(a.id, (memberData as any).groups[a.id] as { name: string; ko: string; born: string }[] | undefined, PH);
+  if (lineup.length < 4) continue;
   const d = await artistData(a, lang);
   groups.push({
     id: a.id, name: a.name, ko: a.ko, kind: a.kind, hub: hub.has(a.id), c: COLORS[a.id],
     m: lineup.map((m) => { const i = `${a.id}--${slug(m.name)}`; return { i, n: m.name, k: m.ko, b: m.born.replace(/-/g, '.'), p: d.birthdays.find((x: any) => x.name === m.name)?.post, ph: ph(i, `${lang === 'ko' ? m.ko : m.name} (${lang === 'ko' ? a.ko : a.name})`, PH[i]) }; }),
   });
 }
-const idolCount = groups.reduce((s, g) => s + g.m.length, 0);
+const idolCount = new Set(groups.flatMap((g) => g.m.map((m) => `${m.n}|${m.b ?? ''}`))).size;
 const idols = [...groups];
 // Star sets (idols and actors, ex-/vote/ star boards). w = their group or best-known work, shown instead of a group.
 const posts = new Set((await getPosts(lang)).map((p) => postSlug(p.id)));
@@ -46,10 +46,9 @@ const starSets = (['male-stars', 'female-stars'] as const).map((key) => ({
   m: ((stars as any)[key] as any[]).map((x) => ({ i: `star--${x.id}`, n: x.name, k: x.ko, w: lang === 'ko' ? x.ko_known : x.en_known, p: x.post && posts.has(x.post) ? x.post : undefined, ph: ph(`star--${x.id}`, lang === 'ko' ? x.ko : x.name, x.photo) })),
 }));
 groups.push(...starSets);
-const photoCount = idols.reduce((n, g) => n + g.m.filter((m) => m.ph).length, 0);
 const creditList = [...new Map(credits.map((c) => [c.src, c])).values()];
 const boys = idols.filter((g) => g.kind === 'boy'), girls = idols.filter((g) => g.kind === 'girl');
-const count = (gs: typeof groups) => gs.reduce((s, g) => s + g.m.length, 0);
+const count = (gs: typeof groups) => new Set(gs.flatMap((g) => g.m.map((m) => `${m.n}|${m.b ?? ''}`))).size; // people, not cards (Haechan: NCT 127 + DREAM)
 const gname = (g: { name: string; ko: string }) => (lang === 'ko' ? g.ko : g.name);
 
 const title = tx('K-pop Bias Game: Pick Your Bias World Cup (BTS, Stray Kids, TWICE, SEVENTEEN…)', 'K팝 최애 월드컵: 아이돌 이상형 월드컵 16강·32강 (BTS·스키즈·트와이스·세븐틴…)');
@@ -95,8 +94,8 @@ const faq = [
    tx('Win share: of all world cups won by the members shown, how many this member won. 1:1 win rate: how often fans picked this member when they met someone in a match. Both count only finished world cups, anonymously.',
       '우승 비율은 표에 있는 멤버들의 우승 중 이 멤버가 차지한 비율, 1:1 승률은 대결에서 이 멤버가 선택된 비율이에요. 끝까지 마친 월드컵만, 익명으로 집계해요.')],
   [tx('Where are the photos from?', '사진은 어디서 왔어요?'),
-   tx('We only use photos with a free licence from Wikimedia Commons (CC BY / CC BY-SA), credited on every card and in the list at the bottom of this page. {p} of {m} members have one so far; the others get a name card until a free photo is available. No agency, broadcast or press photos.',
-      '위키미디어 공용의 자유 이용 사진(CC BY / CC BY-SA)만 쓰고, 카드마다 그리고 이 페이지 맨 아래에 출처를 적어요. 지금은 {m}명 중 {p}명이 사진이 있고, 나머지는 자유 이용 사진이 생길 때까지 이름 카드로 나와요. 소속사·방송·언론 사진은 쓰지 않아요.').replace('{p}', String(photoCount)).replace('{m}', String(idolCount))],
+   tx('We only use photos with a free licence from Wikimedia Commons (CC BY / CC BY-SA), credited on every card and in the list at the bottom of this page. Every member in the game has one ({m} so far); members without a free photo yet are left out until one is available. No agency, broadcast or press photos.',
+      '위키미디어 공용의 자유 이용 사진(CC BY / CC BY-SA)만 쓰고, 카드마다 그리고 이 페이지 맨 아래에 출처를 적어요. 게임에 나오는 {m}명은 모두 사진이 있고, 아직 자유 이용 사진이 없는 멤버는 사진이 생길 때까지 빠져 있어요. 소속사·방송·언론 사진은 쓰지 않아요.').replace('{m}', String(idolCount))],
   [tx('What happened to the fan vote?', '팬 투표는 어디 갔어요?'),
    tx('The old one-tap fan vote is now this world cup: instead of tapping a name, you pick your bias match by match, and every result counts in the ranking.',
       '예전 팬 투표는 최애 월드컵으로 바뀌었어요. 이름을 한 번 누르는 대신 1:1로 골라 끝까지 가고, 그 결과가 랭킹에 들어가요.')],
@@ -284,7 +283,10 @@ const data = { groups: groups.map((g) => ({ ...g, h: g.hub ? href(lang, `artist/
   let set = 'mix-girl', size = 16;
   const setBtns = $$<HTMLButtonElement>('[data-set]'), sizeBtns = $$<HTMLButtonElement>('[data-size]');
   const sizeRow = $('[data-size-row]');
-  const poolOf = (s: string) => (s.startsWith('mix-') ? ALL.filter((m) => m.g.kind !== 'star' && (s === 'mix-all' || m.g.kind === s.slice(4))) : ALL.filter((m) => m.g.id === s));
+  // Mixes: one card per person (Haechan is in both NCT 127 and NCT DREAM). Group sets keep their full line-up.
+  const who = (m: M) => `${m.n}|${m.b ?? ''}`;
+  const uniq = (ms: M[]) => { const seen = new Set<string>(); return ms.filter((m) => !seen.has(who(m)) && !!seen.add(who(m))); };
+  const poolOf = (s: string) => (s.startsWith('mix-') ? uniq(ALL.filter((m) => m.g.kind !== 'star' && (s === 'mix-all' || m.g.kind === s.slice(4)))) : ALL.filter((m) => m.g.id === s));
   function chooseSize(n: number) {
     const max = poolOf(set).length;
     const ok = sizeBtns.map((b) => +b.dataset.size!).filter((x) => x <= max);
@@ -304,8 +306,8 @@ const data = { groups: groups.map((g) => ({ ...g, h: g.hub ? href(lang, `artist/
     const all = shuffle([...poolOf(set)]);
     if (!set.startsWith('mix-')) return all;
     const out = all.slice(0, Math.min(size, all.length));
-    const w = all.find((m) => m.i === withId);
-    if (w && !out.includes(w)) out[rand(out.length)] = w;
+    const w = byId.get(withId);
+    if (w && w.g.kind !== 'star' && (set === 'mix-all' || w.g.kind === set.slice(4)) && !out.some((m) => who(m) === who(w))) out[rand(out.length)] = w;
     withId = '';
     return shuffle(out);
   }
