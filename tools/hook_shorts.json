@@ -1354,29 +1354,23 @@
   ]
  },
  "hx-bias-cup-monthly": {
-  "speed": 1.08,
+  "speed": 1.05,
   "bgm": "w51-wonyoung.wav",
+  "calm": true,
+  "no_auto_sfx": true,
   "beats": [
    {
     "hook": true,
-    "vid": "promo-video/public/clips/grok-host-concert-queue.mp4",
-    "vid_at": 0,
-    "dark": 0.12,
+    "bg": "art-ai-host-phone-crown.webp",
+    "static": true,
+    "dark": 0.1,
     "cap": "Your bias could be on our *homepage* this month",
     "vo": "Your bias could be on our homepage this month.",
-    "cap_y": 1450,
-    "min": 2.6,
-    "sfx": [
-     [
-      "syn-sparkle",
-      1.2,
-      0.25
-     ]
-    ]
+    "cap_y": 1500,
+    "min": 2.6
    },
    {
-    "vid": "promo-video/public/clips/grok-host-concert-queue.mp4",
-    "vid_at": 2.0,
+    "bg": "art-ai-host-phone-crown.webp",
     "blur": true,
     "dark": 0.5,
     "big": {
@@ -1385,49 +1379,37 @@
       "choe-ae = your #1"
      ]
     },
-    "cap": "Step 1: pick your *bias*",
-    "vo": "Step one. Pick your bias. Your {최애}."
+    "cap": "Pick your *bias*",
+    "vo": "Pick your bias. Your {최애}."
    },
    {
-    "vid": "promo-video/public/clips/grok-host-birthday-cafe.mp4",
-    "vid_at": 0.5,
+    "bg": "art-ai-host-phone-crown.webp",
     "blur": true,
     "dark": 0.5,
-    "big": {
-     "emoji": "⚔️"
-    },
     "cap": "16 rounds. Keep only *ONE*",
     "vo": "Sixteen rounds. You can only keep one."
    },
    {
-    "vid": "promo-video/public/clips/grok-host-birthday-cafe.mp4",
-    "vid_at": 2.0,
+    "bg": "art-ai-host-phone-crown.webp",
     "blur": true,
     "dark": 0.5,
-    "big": {
-     "emoji": "👑"
-    },
     "cap": "Girls *top 3* + boys *top 3* go on the homepage",
     "vo": "The top three girls and top three boys go right on our homepage."
    },
    {
-    "vid": "promo-video/public/clips/grok-host-birthday-cafe.mp4",
-    "vid_at": 3.5,
+    "bg": "art-ai-host-phone-crown.webp",
     "blur": true,
     "dark": 0.5,
-    "big": {
-     "emoji": "🔄"
-    },
-    "cap": "It *resets* every month",
-    "vo": "And it resets every month. New month, new chance."
+    "cap": "New month, *new ranking*",
+    "vo": "And every month, it starts again."
    },
    {
-    "vid": "promo-video/public/clips/grok-host-concert-queue.mp4",
-    "vid_at": 4.4,
-    "dark": 0.2,
-    "cap": "Make your bias *#1* · kchingu.net",
+    "bg": "art-ai-host-phone-crown.webp",
+    "static": true,
+    "dark": 0.15,
+    "cap": "kchingu.net · bias cup",
     "vo": "Go make your bias number one.",
-    "cap_y": 1450,
+    "cap_y": 1500,
     "min": 3.0
    }
   ]

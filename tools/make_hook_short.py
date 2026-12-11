@@ -166,14 +166,15 @@ def draw_words(img, words, cy, size, scale=1.0):
 def rounded(img, box, r, fill):
     ImageDraw.Draw(img).rounded_rectangle(box, r, fill=fill)
 
+CALM = False  # spec "calm": true → no pop-in, no punch zoom at cuts (owner 12-11: popping feels off-putting)
 def draw_big(img, big, t, cache):
-    pop = min(1.0, 0.82 + t * 1.8) if t < 0.1 else 1.0  # quick pop-in
+    pop = 1.0 if CALM else (min(1.0, 0.82 + t * 1.8) if t < 0.1 else 1.0)  # quick pop-in
     if 'emoji' in big:
         key = ('e', big['emoji'])
         if key not in cache: cache[key] = emoji_img(big['emoji'], 420)
         e = cache[key]
         if pop != 1: e = e.resize((int(e.width * pop), int(e.height * pop)))
-        bob = int(10 * np.sin(t * 5))
+        bob = 0 if CALM else int(10 * np.sin(t * 5))
         img.paste(e, ((W - e.width) // 2, 640 - e.height // 2 + bob), e)
     if 'card' in big:
         ko, ro = big['card']
@@ -218,6 +219,7 @@ def main():
     voice = sys.argv[sys.argv.index('--voice') + 1] if '--voice' in sys.argv else 'af_heart'
     spec = json.loads((ROOT / 'tools/hook_shorts.json').read_text())[sid]
     beats = spec['beats']
+    global CALM; CALM = bool(spec.get('calm'))
     vos = tts(beats, voice, spec.get('speed', 1.1))
     gap = 0.12
     durs = [max(b.get('min', 0), len(v) / SR + gap) for b, v in zip(beats, vos)]
@@ -309,7 +311,7 @@ def main():
             bgname = b.get('bg') or last_bg; last_bg = bgname
             src = bgs[bgname]
         # ken burns + punch-in at each cut
-        z = 1.0 + 0.10 * (tb / dur) + (0.06 * max(0, 1 - tb / 0.18))
+        z = 1.0 + 0.10 * (tb / dur) + (0 if CALM else 0.06 * max(0, 1 - tb / 0.18))
         if b.get('static'): z = 1.0  # whole photo, 1:1 (frame-sized source) so drawn overlays line up
         if frame is None:
             cw, chh = int(W * 1.18 / z), int(H * 1.18 / z)
@@ -322,7 +324,7 @@ def main():
         if b.get('big'): draw_big(frame, b['big'], tb, cache)
         for (c0, c1, ws) in cap_t[bi]:
             if c0 <= t < c1:
-                sc = 1.0 if b.get('hook') else (1.12 - 0.12 * min(1, (t - c0) / 0.08))
+                sc = 1.0 if (b.get('hook') or CALM) else (1.12 - 0.12 * min(1, (t - c0) / 0.08))
                 size = b.get('size', 100 if b.get('hook') else 92)
                 cyy = b.get('cap_y', 1180 if b.get('big') else 860)
                 draw_words(frame, ws, cyy, size, sc)
