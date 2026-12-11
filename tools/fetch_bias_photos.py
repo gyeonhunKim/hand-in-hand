@@ -118,9 +118,12 @@ def more(item, spec, entry, who):
     if not cats:
         r = get({'action': 'query', 'titles': cur, 'prop': 'categories', 'cllimit': 100, 'clshow': '!hidden'})
         cats = [c['title'] for p in r['query']['pages'] for c in p.get('categories', []) if hasname(c['title'], [name])]
-    names = [name] + [re.sub(r'\s*\(.*?\)', '', c[9:]) for c in cats]
+    # "Category:Joshua Hong in 2024" -> also the person's own category, which holds the other years.
+    cats += [c2 for c in cats if (c2 := re.sub(r' in (19|20)\d\d$', '', c)) != c and c2 not in cats]
+    cats.sort(key=lambda c: bool(re.search(r' in (19|20)\d\d$', c)))  # person's own category first
+    names = [name] + [re.sub(r'\s*\(.*?\)| in (19|20)\d\d$', '', c[9:]) for c in cats]
     titles = []
-    for c in cats[:3]:
+    for c in cats[:4]:
         r = get({'action': 'query', 'list': 'categorymembers', 'cmtitle': c, 'cmtype': 'file|subcat', 'cmlimit': 500})
         for x in r['query']['categorymembers']:
             if x['ns'] == 6: titles.append(x['title'])
