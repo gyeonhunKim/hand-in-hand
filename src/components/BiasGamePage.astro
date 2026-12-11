@@ -128,10 +128,12 @@ const data = { groups: groups.map((g) => ({ ...g, h: g.hub ? href(lang, `artist/
         <button type="button" data-set="mix-boy" aria-pressed="false" style="--c:#3a6fe0">💙 {tx('Boy groups', '보이그룹')} <small>{count(boys)}</small></button>
         <button type="button" data-set="mix-all" aria-pressed="false" style="--c:#8a4fe0">🌈 {tx('Everyone', '전체')} <small>{idolCount}</small></button>
       </div>
-      <p class="bg-sub-h">{tx('One group', '한 그룹만')}</p>
-      <div class="bg-sets">
-        {idols.map((g) => <button type="button" data-set={g.id} aria-pressed="false" style={`--c:${g.c ?? '#e0407a'}`}>{gname(g)} <small>{g.m.length}</small></button>)}
-      </div>
+      <details class="bg-fold" data-fold>
+        <summary class="bg-sub-h">{tx('One group', '한 그룹만')} <small>{idols.length}</small> <b data-fold-pick></b></summary>
+        <div class="bg-sets">
+          {idols.map((g) => <button type="button" data-set={g.id} aria-pressed="false" style={`--c:${g.c ?? '#e0407a'}`}>{gname(g)} <small>{g.m.length}</small></button>)}
+        </div>
+      </details>
       <p class="bg-sub-h">{tx('Stars: idols & actors', '스타: 아이돌·배우')}</p>
       <div class="bg-sets">
         {starSets.map((g) => <button type="button" data-set={g.id} aria-pressed="false" style={`--c:${g.c}`}>{g.id === 'male-stars' ? '⭐' : '🌟'} {gname(g)} <small>{g.m.length}</small></button>)}
@@ -298,6 +300,10 @@ const data = { groups: groups.map((g) => ({ ...g, h: g.hub ? href(lang, `artist/
     if (!setBtns.some((b) => b.dataset.set === s)) return false;
     set = s; setBtns.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.set === s)));
     sizeRow.hidden = !s.startsWith('mix-'); chooseSize(size);
+    // One-group list folds on mobile (owner 12-11); the summary names the picked group, and a picked group keeps it open.
+    const gb = setBtns.find((b) => b.dataset.set === s && b.closest('[data-fold]'));
+    $('[data-fold-pick]').textContent = gb ? `· ${gb.firstChild?.textContent?.trim()}` : '';
+    if (gb) $<HTMLDetailsElement>('[data-fold]').open = true;
     return true;
   }
   setBtns.forEach((b) => b.addEventListener('click', () => choose(b.dataset.set!)));
@@ -598,6 +604,7 @@ const data = { groups: groups.map((g) => ({ ...g, h: g.hub ? href(lang, `artist/
   filterSel.addEventListener('change', () => { markKind(); shownRows = 20; drawRank(); });
   $('[data-rank-more]').addEventListener('click', () => { shownRows += 30; drawRank(); });
 
+  if (matchMedia('(min-width: 761px)').matches) $<HTMLDetailsElement>('[data-fold]').open = true;
   // ---------- initial state: URL (?g=set&n=size&w=winner) > old /vote/#anchor > last settings ----------
   (() => {
     const q = new URLSearchParams(location.search);
@@ -640,6 +647,12 @@ const data = { groups: groups.map((g) => ({ ...g, h: g.hub ? href(lang, `artist/
   .bg-box { scroll-margin-top: 110px; border: 1px solid var(--line); border-radius: 22px; padding: 18px; background: var(--panel); box-shadow: var(--shadow); margin-top: 14px; }
   .bg-h { font-size: 1.05rem; margin: 2px 0 10px; }
   .bg-sub-h { font-size: .8rem; font-weight: 800; color: var(--muted); margin: 12px 0 6px; letter-spacing: .04em; }
+  .bg-fold > summary { cursor: pointer; list-style: none; display: flex; align-items: center; gap: 6px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 12px; }
+  .bg-fold > summary::-webkit-details-marker { display: none; }
+  .bg-fold > summary::after { content: '▾'; margin-left: auto; font-size: 1rem; transition: transform .15s; }
+  .bg-fold[open] > summary::after { transform: rotate(180deg); }
+  .bg-fold > summary small { font-weight: 600; } .bg-fold > summary b { color: var(--accent); }
+  @media (min-width: 761px) { .bg-fold > summary { border: 0; padding: 0; } .bg-fold > summary::after { content: none; } }
   .bg-sets { display: flex; flex-wrap: wrap; gap: 6px; }
   .bg-sets button { --c: var(--accent); font: inherit; font-size: .88rem; font-weight: 800; padding: 8px 13px; border: 2px solid color-mix(in srgb, var(--c) 35%, transparent); border-radius: 999px; background: var(--panel); color: var(--text); cursor: pointer; transition: transform .12s; }
   .bg-sets button:hover { transform: translateY(-1px); border-color: var(--c); }

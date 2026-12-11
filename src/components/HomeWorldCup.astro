@@ -39,10 +39,6 @@ const T = { wins: tx('👑 {c}', '👑 {c}회'), win1: tx('👑 1', '👑 1회')
     <div class="hwc-ctas">
       <a class="hwc-go girl" href={`${game}?g=mix-girl&n=16&play=1`}>💗 {tx('Girl groups · 16', '걸그룹 16강')}</a>
       <a class="hwc-go boy" href={`${game}?g=mix-boy&n=16&play=1`}>💙 {tx('Boy groups · 16', '보이그룹 16강')}</a>
-      <select class="hwc-group" data-hwc-group aria-label={tx('World cup of one group', '그룹별 월드컵')}>
-        <option value="">{tx('🎤 One group only…', '🎤 그룹별 월드컵 고르기…')}</option>
-        {inGame.map((a) => <option value={a.id}>{ko ? a.ko : a.name}</option>)}
-      </select>
       <a class="hwc-more" href={game}>{tx('More sets →', '더 보기 →')}</a>
     </div>
   </div>
@@ -78,10 +74,6 @@ const T = { wins: tx('👑 {c}', '👑 {c}회'), win1: tx('👑 1', '👑 1회')
       c.setAttribute('aria-label', `${m[1]} (${m[2]})`);
     });
   }
-  // Group world cup picker (owner 12-11): straight into that group's game.
-  document.querySelector<HTMLSelectElement>('[data-hwc-group]')?.addEventListener('change', (e) => {
-    const v = (e.target as HTMLSelectElement).value; if (v) location.href = `${D.game}?g=${encodeURIComponent(v)}&play=1`;
-  });
   // Leaderboard: top 5 women and men by wins (ties: 1:1 wins). This month; all-time when either side has fewer than 5 winners.
   const byId = new Map((D.m ?? []).map((m) => [m[0], m]));
   const lists = { girl: document.querySelector('[data-hwc-top="girl"]'), boy: document.querySelector('[data-hwc-top="boy"]') };
@@ -143,8 +135,6 @@ const T = { wins: tx('👑 {c}', '👑 {c}회'), win1: tx('👑 1', '👑 1회')
   .hwc-ctas { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
   .hwc-go { flex: 1 1 130px; text-align: center; padding: 12px 14px; border-radius: 14px; background: #fff; color: #5b21b6; font-weight: 900; text-decoration: none; box-shadow: 0 6px 16px rgba(0,0,0,.18); transition: transform .12s; }
   .hwc-go.girl { color: #c2185b; } .hwc-go:hover { transform: translateY(-2px); }
-  .hwc-group { flex: 1 1 100%; font: inherit; font-size: .92rem; font-weight: 800; padding: 11px 12px; border: 0; border-radius: 14px; background: rgba(255,255,255,.18); color: #fff; box-shadow: inset 0 0 0 1px rgba(255,255,255,.35); cursor: pointer; }
-  .hwc-group option { color: #1d1530; }
   .hwc-more { color: #fff; font-weight: 800; font-size: .88rem; padding: 0 4px; }
   .hwc-board { grid-area: board; display: flex; flex-direction: column; padding: 14px 16px; border-radius: 20px; background: rgba(15, 8, 30, .32); box-shadow: inset 0 0 0 1px rgba(255,255,255,.14); }
   .hwc-bh { margin: 0 0 10px; display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
