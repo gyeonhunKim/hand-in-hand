@@ -1341,14 +1341,16 @@
   "author": "sublimitas viii",
   "file": "https://commons.wikimedia.org/wiki/File:20260827_HEARTS2HEARTS_Yuha_@_K-World_Dream_Awards.jpg",
   "licence": "CC BY-SA 4.0",
-  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "note": "cropped"
  },
  "hearts2hearts--juun": {
   "src": "/photos/cc-bias-hearts2hearts-juun.webp",
   "author": "sublimitas viii",
   "file": "https://commons.wikimedia.org/wiki/File:20260827_HEARTS2HEARTS_Juun_@_K-World_Dream_Awards.jpg",
   "licence": "CC BY-SA 4.0",
-  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "note": "cropped"
  },
  "hearts2hearts--a-na": {
   "src": "/photos/cc-bias-hearts2hearts-a-na.webp",
@@ -1362,7 +1364,8 @@
   "author": "sublimitas viii",
   "file": "https://commons.wikimedia.org/wiki/File:20260827_HEARTS2HEARTS_Ian_@_K-World_Dream_Awards_(5).jpg",
   "licence": "CC BY-SA 4.0",
-  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "note": "cropped"
  },
  "girls-generation--taeyeon": {
   "src": "/photos/cc-bias-girls-generation-taeyeon.webp",
