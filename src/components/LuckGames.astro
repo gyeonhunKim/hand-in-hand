@@ -1,13 +1,14 @@
 ---
-// "More games" box shared by the browser-only games (ladder, roulette, draw lots, K-pop bias world cup), so each links to the others.
+// "More games" box shared by the browser-only games (ladder, roulette, draw lots, K-pop bias world cup, dream group), so each links to the others.
 import { mk } from '../i18n/tr';
 import { href, type Lang } from '../i18n/ui';
-interface Props { lang: Lang; current: 'ladder-game' | 'roulette' | 'draw-lots' | 'kpop-bias-game' }
+interface Props { lang: Lang; current: 'ladder-game' | 'roulette' | 'draw-lots' | 'kpop-bias-game' | 'kpop-dream-group' }
 const { lang, current } = Astro.props; const tx = mk(lang);
 const games = [
   { path: 'ladder-game', icon: '🪜', name: tx('Ladder game', '사다리타기'), sub: tx('Names at the top, prizes at the bottom', '이름 넣고 사다리 타고 내려가기') },
   { path: 'roulette', icon: '🎡', name: tx('Roulette wheel', '룰렛 돌리기'), sub: tx('Spin to pick a name or a lunch menu', '점심 메뉴, 벌칙, 사람 정하기') },
   { path: 'kpop-bias-game', icon: '👑', name: tx('K-pop bias world cup', 'K팝 최애 월드컵'), sub: tx('Pick 1 of 2 idols until your bias is left', '둘 중 하나씩 골라 최애 찾기') },
+  { path: 'kpop-dream-group', icon: '✨', name: tx('K-pop dream group maker', 'K팝 드림 그룹 만들기'), sub: tx('One idol per role, then name your group', '역할마다 한 명씩 뽑아 나만의 그룹') },
   { path: 'draw-lots', icon: '🎟️', name: tx('Draw lots', '제비뽑기'), sub: tx('Pass the phone and pick a paper', '휴대폰 돌려 가며 한 장씩 뽑기') },
 ].filter((g) => g.path !== current);
 ---
