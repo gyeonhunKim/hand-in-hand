@@ -1,0 +1,621 @@
+---
+// /kpop-dream-group/: K팝 드림 그룹 만들기 (K-pop dream group builder). Pick one idol per role (leader, main vocal, main dancer,
+// main rapper, visual), name the group and get a shareable result card. The roles are the player's own picks for fun, never a
+// claim about anyone's official position in their real group.
+// Members + photos are the bias world cup's (artist-members.json + bias-photos.json, free-licensed Wikimedia Commons, credited).
+// Each finished line-up posts its 5 picks to /api/dreamgroup (no group name, no sign-in); /api/dreamgroup/stats gives how many
+// fans picked each member for each role (month / all time), shown after a pick, on the result and in the "fans' picks" box.
+// Share link: ?k=<girl|boy|mix>&m=<id>,<id>,<id>,<id>,<id>&n=<group name> shows a friend's group. The image is drawn in the browser.
+import { mk } from '../i18n/tr';
+import Base from '../layouts/Base.astro';
+import LuckGames from './LuckGames.astro';
+import memberData from '../data/artist-members.json';
+import photoData from '../data/bias-photos.json';
+import { ARTISTS, artistData, hubArtists } from '../lib/artists';
+import { href, type Lang } from '../i18n/ui';
+import { BIAS_COLORS, biasSlug } from '../lib/biasgame';
+interface Props { lang: Lang }
+const { lang } = Astro.props; const tx = mk(lang);
+
+type Ph = { src: string; author: string; file: string; licence: string; licenceUrl: string };
+const PH = photoData as unknown as Record<string, Ph>;
+const hub = new Set((await hubArtists(lang)).map((a) => a.id));
+const credits: (Ph & { who: string })[] = [];
+const groups: { id: string; name: string; ko: string; kind: 'boy' | 'girl'; c: string; h: string; m: { i: string; n: string; k: string; p?: string; ph?: { s: string; a: string; l: string } }[] }[] = [];
+for (const a of ARTISTS) {
+  const lineup = (memberData as any).groups[a.id] as { name: string; ko: string }[] | undefined;
+  if (!lineup || lineup.length < 4) continue;
+  const d = await artistData(a, lang);
+  groups.push({
+    id: a.id, name: a.name, ko: a.ko, kind: a.kind, c: BIAS_COLORS[a.id] ?? '#e0407a', h: hub.has(a.id) ? href(lang, `artist/${a.id}/`) : '',
+    m: lineup.map((m) => {
+      const i = `${a.id}--${biasSlug(m.name)}`, x = PH[i];
+      if (x?.src) credits.push({ ...x, who: `${lang === 'ko' ? m.ko : m.name} (${lang === 'ko' ? a.ko : a.name})` });
+      return { i, n: m.name, k: m.ko, p: d.birthdays.find((b: any) => b.name === m.name)?.post, ph: x?.src ? { s: x.src, a: x.author, l: x.licence } : undefined };
+    }),
+  });
+}
+const memberCount = groups.reduce((s, g) => s + g.m.length, 0);
+const creditList = [...new Map(credits.map((c) => [c.src, c])).values()];
+
+const ROLES = [
+  { id: 'leader', icon: '👑', name: tx('Leader', '리더') },
+  { id: 'vocal', icon: '🎤', name: tx('Main vocal', '메인보컬') },
+  { id: 'dance', icon: '💃', name: tx('Main dancer', '메인댄서') },
+  { id: 'rap', icon: '🔥', name: tx('Main rapper', '메인래퍼') },
+  { id: 'visual', icon: '✨', name: tx('Visual', '비주얼') },
+];
+const KINDS = [
+  { id: 'girl', icon: '💗', name: tx('Girl group', '걸그룹'), c: '#ec4f8c' },
+  { id: 'boy', icon: '💙', name: tx('Boy group', '보이그룹'), c: '#3a6fe0' },
+  { id: 'mix', icon: '🌈', name: tx('Co-ed group', '혼성 그룹'), c: '#8a4fe0' },
+];
+
+const title = tx('K-pop Dream Group Maker: Build Your Own Idol Group (Leader, Vocal, Dancer, Rapper, Visual)', 'K팝 드림 그룹 만들기: 리더·메인보컬·메인댄서·메인래퍼·비주얼로 나만의 아이돌 조합');
+const desc = tx('Free K-pop game: pick one idol for each role from {g} groups ({m} members), name your dream group and share the result card. See which idols fans pick most as leader, main vocal, dancer, rapper and visual.',
+  '{g}개 그룹 {m}명 중에서 역할마다 한 명씩 골라 나만의 드림 그룹을 만들고, 그룹 이름을 지어 결과 카드로 공유하는 무료 K팝 게임. 팬들이 리더·메인보컬·댄서·래퍼·비주얼로 가장 많이 고른 아이돌도 확인해요.').replace('{g}', String(groups.length)).replace('{m}', String(memberCount));
+const T = {
+  ko: lang === 'ko',
+  roles: Object.fromEntries(ROLES.map((r) => [r.id, r.name])),
+  kinds: Object.fromEntries(KINDS.map((k) => [k.id, k.name])),
+  step: tx('Pick your {r}', '{r} 고르기'),
+  all: tx('All', '전체'),
+  none: tx('No one found. Try another name.', '찾는 멤버가 없어요. 다른 이름으로 검색해 보세요.'),
+  inGroup: tx('Already in your group as {r}', '이미 {r}로 뽑았어요'),
+  popPick: tx('{p}% of fans also picked {n} as {r}', '팬 {p}%도 {n}을(를) {r}로 골랐어요'),
+  popTop: tx('Fans’ #1 {r} pick!', '팬들이 가장 많이 고른 {r}!'),
+  popFirst: tx('A rare pick: be the first to make {n} {r}', '희귀 조합! {n}을(를) {r}로 고른 첫 팬'),
+  slotPct: tx('{p}% of fans', '팬 {p}%'),
+  slotTop: tx('Fans’ #1', '팬 1위'),
+  myGroup: tx('My K-pop dream group', '나의 K팝 드림 그룹'),
+  friendGroup: tx('A friend’s K-pop dream group', '친구의 K팝 드림 그룹'),
+  shareText: tx('My K-pop dream group “{n}”: {list} ✨ Build yours!', '내 K팝 드림 그룹 “{n}”: {list} ✨ 너도 만들어 봐!'),
+  copied: tx('Copied!', '복사했어요!'),
+  imgTitle: tx('MY K-POP DREAM GROUP', '나의 K팝 드림 그룹'),
+  photos: tx('Photos', '사진'),
+  noData: tx('No line-ups for this period yet. Build a group to start the board!', '아직 이 기간 결과가 없어요. 첫 드림 그룹을 만들어 주세요!'),
+  basis: tx('Based on {t} dream groups.', '드림 그룹 {t}개 기준.'),
+  few: tx('Still only a few, so the picks change fast.', '아직 적어서 순위가 빨리 바뀌어요.'),
+  defName: tx('Dream Team', '드림팀'),
+};
+const faq = [
+  [tx('How does the K-pop dream group maker work?', 'K팝 드림 그룹 만들기는 어떻게 해요?'),
+   tx('Choose a girl group, boy group or co-ed line-up, then pick one idol for each of the five roles: leader, main vocal, main dancer, main rapper and visual. Name your group and save or share the result card.',
+      '걸그룹·보이그룹·혼성 중 하나를 고르고, 리더·메인보컬·메인댄서·메인래퍼·비주얼 다섯 역할에 한 명씩 뽑아요. 그룹 이름을 지으면 결과 카드를 저장하고 공유할 수 있어요.')],
+  [tx('Are these the members’ real positions?', '멤버들의 실제 포지션인가요?'),
+   tx('No. The roles in your dream group are only your own picks for fun, not a statement about anyone’s official position in their group. Every member is great at more than one thing.',
+      '아니요. 드림 그룹의 역할은 재미로 고르는 나만의 조합이고, 실제 그룹의 공식 포지션과는 관계없어요. 모든 멤버가 여러 가지를 잘해요.')],
+  [tx('What does “fans picked” mean?', '“팬 몇 %”는 무슨 뜻이에요?'),
+   tx('Of all dream groups of the same type (girl, boy or co-ed) made in the period, how many put this idol in this role. Only the five picks are counted, anonymously; your group name is never sent.',
+      '같은 종류(걸그룹·보이그룹·혼성)로 만든 드림 그룹 중 이 멤버를 이 역할로 뽑은 비율이에요. 다섯 명의 선택만 익명으로 집계하고, 그룹 이름은 전송하지 않아요.')],
+  [tx('Which groups can I pick from?', '어떤 그룹에서 고를 수 있어요?'),
+   tx('{list}. We use current line-ups from official profiles and add more groups over time.', '{list}. 공식 프로필 기준 현재 멤버로 구성했고, 그룹은 계속 늘려 갈게요.').replace('{list}', groups.map((g) => (lang === 'ko' ? g.ko : g.name)).join(', '))],
+  [tx('Where are the photos from?', '사진은 어디서 왔어요?'),
+   tx('Only photos with a free licence from Wikimedia Commons, credited on the result card and in the list at the bottom of this page. No agency, broadcast or press photos.',
+      '위키미디어 공용의 자유 이용 사진만 쓰고, 결과 카드와 이 페이지 맨 아래에 출처를 적어요. 소속사·방송·언론 사진은 쓰지 않아요.')],
+];
+const jsonLd = { '@context': 'https://schema.org', '@graph': [
+  { '@type': 'WebApplication', name: title, url: `https://kchingu.net${href(lang, 'kpop-dream-group/')}`, applicationCategory: 'GameApplication', operatingSystem: 'Any', offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' }, inLanguage: lang },
+  { '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
+] };
+const data = { groups, roles: ROLES.map((r) => ({ id: r.id, icon: r.icon })), post: href(lang, 'posts/') };
+---
+<Base lang={lang} title={title} description={desc} altPath="kpop-dream-group/" jsonLd={jsonLd} image="/stickers/kpop-bias-game.jpg">
+  <div class="dg">
+    <header class="dg-hero">
+      <p class="dg-kicker">{tx('K-POP DREAM GROUP', 'K-POP DREAM GROUP')}</p>
+      <h1>{tx('✨ Build your dream group', '✨ K팝 드림 그룹 만들기')}</h1>
+      <p class="lead">{tx('One idol for each role, then a name. Who leads your group, who sings, who dances?', '역할마다 한 명씩 뽑고 그룹 이름까지! 내 그룹의 리더, 메인보컬, 메인댄서는 누구?')}</p>
+    </header>
+
+    <section class="dg-box" data-setup>
+      <h2 class="dg-h">{tx('What kind of group?', '어떤 그룹을 만들까요?')}</h2>
+      <div class="dg-kinds">
+        {KINDS.map((k) => <button type="button" data-kind={k.id} style={`--c:${k.c}`}><span>{k.icon}</span><b>{k.name}</b></button>)}
+      </div>
+      <p class="dg-roles-row">{ROLES.map((r) => <span>{r.icon} {r.name}</span>)}</p>
+      <button type="button" class="dg-rand" data-random>🎲 {tx('Surprise me: random dream group', '랜덤 드림 그룹 뽑기')}</button>
+    </section>
+
+    <section class="dg-box" data-pickbox hidden>
+      <ol class="dg-slots" data-slots></ol>
+      <div class="dg-top-row">
+        <h2 class="dg-h" data-step-h></h2>
+        <button type="button" class="dg-mini" data-pick-rand>🎲 {tx('Random', '랜덤')}</button>
+      </div>
+      <input class="dg-search" type="search" data-search placeholder={tx('Search a name or group', '이름이나 그룹 검색')} aria-label={tx('Search a name or group', '이름이나 그룹 검색')} />
+      <div class="dg-chips" data-chips></div>
+      <div class="dg-grid" data-grid></div>
+      <p class="note" data-empty hidden></p>
+      <div class="dg-toast" data-toast hidden aria-live="polite"></div>
+      <div class="dg-acts"><button type="button" data-back>← {tx('Back', '이전')}</button></div>
+    </section>
+
+    <section class="dg-box" data-namebox hidden>
+      <ol class="dg-slots" data-slots2></ol>
+      <h2 class="dg-h">{tx('Name your group', '그룹 이름을 지어요')}</h2>
+      <input class="dg-name" type="text" maxlength="24" data-name placeholder={tx('Your group name', '그룹 이름')} aria-label={tx('Your group name', '그룹 이름')} />
+      <p class="dg-sugg" data-sugg></p>
+      <button type="button" class="dg-go" data-debut>{tx('Debut! 🎉', '데뷔! 🎉')}</button>
+      <div class="dg-acts"><button type="button" data-back2>← {tx('Back', '이전')}</button></div>
+    </section>
+
+    <section class="dg-result" data-result hidden aria-live="polite">
+      <div class="dg-card" data-card>
+        <p class="dg-card-k" data-card-k></p>
+        <p class="dg-card-n" data-card-n></p>
+        <p class="dg-card-t" data-card-t></p>
+        <ol class="dg-lineup" data-lineup></ol>
+      </div>
+      <p class="dg-links" data-links></p>
+      <div class="dg-acts" data-mine>
+        <button type="button" class="pri" data-share>📤 {tx('Share my group', '결과 공유')}</button>
+        <button type="button" class="pri" data-img>📸 {tx('Save result image', '결과 이미지 저장')}</button>
+      </div>
+      <div class="dg-acts" data-mine2>
+        <button type="button" data-edit>✏️ {tx('Change picks', '멤버 바꾸기')}</button>
+        <button type="button" data-new>🔁 {tx('Build another group', '새 그룹 만들기')}</button>
+      </div>
+      <div class="dg-acts" data-theirs hidden>
+        <button type="button" class="pri" data-new2>✨ {tx('Build my own dream group', '나도 드림 그룹 만들기')}</button>
+      </div>
+      <div class="dg-confetti" data-confetti aria-hidden="true"></div>
+    </section>
+
+    <section class="dg-fans" id="fans-picks" hidden>
+      <h2>{tx('🏆 Fans’ top picks by role', '🏆 역할별 팬 픽 순위')}</h2>
+      <div class="dg-rank-ctl">
+        <div class="dg-tabs" role="tablist">
+          {KINDS.map((k, i) => <button type="button" role="tab" data-fk={k.id} aria-selected={i === 0 ? 'true' : 'false'}>{k.icon} {k.name}</button>)}
+        </div>
+        <div class="dg-tabs" role="tablist">
+          <button type="button" role="tab" data-period="month" aria-selected="true">{tx('This month', '이번 달')}</button>
+          <button type="button" role="tab" data-period="all" aria-selected="false">{tx('All time', '전체 기간')}</button>
+        </div>
+      </div>
+      <div class="dg-fans-grid" data-fans></div>
+      <p class="note" data-fans-note></p>
+    </section>
+
+    <LuckGames lang={lang} current="kpop-dream-group" />
+
+    <section class="dg-info">
+      <h2>{tx('How to play', '하는 법')}</h2>
+      <ol>
+        <li>{tx('Choose a girl group, boy group or co-ed group.', '걸그룹·보이그룹·혼성 그룹 중에서 골라요.')}</li>
+        <li>{tx('Pick one idol for each role. Tap a filled slot at the top to change it.', '역할마다 한 명씩 뽑아요. 위쪽 자리를 누르면 다시 고를 수 있어요.')}</li>
+        <li>{tx('Name your group, debut, then save the card and share it with friends.', '그룹 이름을 짓고 데뷔! 결과 카드를 저장해서 친구와 공유해요.')}</li>
+      </ol>
+      <p class="note">{tx('Just for fun: the roles are your own picks, not anyone’s official position. Every member is great.', '재미로만 해 주세요. 역할은 내가 고른 조합일 뿐 실제 포지션과 관계없어요. 모든 멤버가 소중해요.')}</p>
+      <p>{tx('More for fans: ', '팬이라면 이것도: ')}<a href={href(lang, 'kpop-bias-game/')}>{tx('K-pop bias world cup', 'K팝 최애 월드컵')}</a> · <a href={href(lang, 'kpop-korea-now/')}>{tx('K-pop in Korea now', '지금 한국 K-pop')}</a> · <a href={href(lang, 'idol-trips/')}>{tx('Idol locations', '아이돌 성지')}</a></p>
+    </section>
+
+    <section class="dg-faq">
+      <h2>FAQ</h2>
+      {faq.map(([q, a]) => <details><summary>{q}</summary><p>{a}</p></details>)}
+    </section>
+
+    <details class="dg-credits">
+      <summary>{tx('📷 Photo credits ({n})', '📷 사진 출처 ({n})').replace('{n}', String(creditList.length))}</summary>
+      <ul>{creditList.map((c) => <li>{c.who}: {tx('Photo', '사진')}: {c.author} / <a href={c.file} rel="nofollow">Wikimedia Commons</a>, <a href={c.licenceUrl} rel="nofollow">{c.licence}</a></li>)}</ul>
+    </details>
+  </div>
+  <script type="application/json" data-dg-t set:html={JSON.stringify(T)} />
+  <script type="application/json" data-dg-d set:html={JSON.stringify(data)} />
+</Base>
+
+<script>
+  type G = { id: string; name: string; ko: string; kind: string; c: string; h: string; m: any[] };
+  type M = { i: string; n: string; k: string; p?: string; ph?: { s: string; a: string; l: string }; g: G };
+  type Stats = { teams: Record<string, number>; picks: Record<string, Record<string, number>> };
+  const T = JSON.parse(document.querySelector('[data-dg-t]')!.textContent || '{}');
+  const D = JSON.parse(document.querySelector('[data-dg-d]')!.textContent || '{}') as { groups: G[]; roles: { id: string; icon: string }[]; post: string };
+  const $ = <E extends Element = HTMLElement>(s: string) => document.querySelector<E>(s)!;
+  const $$ = <E extends Element = HTMLElement>(s: string) => [...document.querySelectorAll<E>(s)];
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const setupBox = $('[data-setup]'), pickBox = $('[data-pickbox]'), nameBox = $('[data-namebox]'), result = $('[data-result]');
+  const ROLES = D.roles, KEY = 'kc-dreamgroup';
+  const ALL: M[] = D.groups.flatMap((g) => g.m.map((m) => ({ ...m, g })));
+  const byId = new Map(ALL.map((m) => [m.i, m]));
+  const gName = (g: G) => (T.ko ? g.ko : g.name);
+  const mName = (m: M) => (T.ko ? m.k : m.n);
+  const roleName = (r: string) => T.roles[r] ?? r;
+  const mono = (m: M) => [...(m.k || m.n)][0];
+  const pct = (a: number, b: number) => (b ? Math.round((a / b) * 100) : 0);
+  const rand = (max: number) => { const b = new Uint32Array(1); crypto.getRandomValues(b); return b[0] % max; };
+  const go = (el: Element) => el.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'start' });
+  const cleanName = (s: string) => s.replace(/[\u0000-\u001f<>]/g, '').replace(/\s+/g, ' ').trim().slice(0, 24);
+
+  // ---------- state ----------
+  let kind = 'girl', step = 0, filter = '', picks: (M | null)[] = ROLES.map(() => null), groupName = '';
+  const pool = () => ALL.filter((m) => kind === 'mix' || m.g.kind === kind);
+  const save = () => { try { localStorage.setItem(KEY, JSON.stringify({ kind, picks: picks.map((m) => m?.i ?? ''), name: groupName })); } catch {} };
+
+  // ---------- stats (/api/dreamgroup/stats; the game works without them) ----------
+  const stats: Record<string, Stats | null> = {};
+  async function loadStats(p: string): Promise<Stats | null> {
+    if (p in stats) return stats[p];
+    try { const r = await fetch(`/api/dreamgroup/stats?period=${p}`); stats[p] = r.ok ? await r.json() : null; } catch { stats[p] = null; }
+    return stats[p];
+  }
+  const loading = loadStats('all');
+  /** Share of fans (all time, same kind) who put this member in this role, and whether it is the top pick. Null with too little data. */
+  function pop(k: string, role: string, id: string) {
+    const s = stats.all, total = s?.teams?.[k] ?? 0; if (!s || total < 10) return null;
+    const row = s.picks?.[`${k}:${role}`] ?? {}, n = row[id] ?? 0;
+    const top = Math.max(0, ...Object.values(row));
+    return { p: pct(n, total), n, top: n > 0 && n === top };
+  }
+
+  // ---------- setup ----------
+  function start(k: string) {
+    kind = k; step = 0; filter = ''; picks = ROLES.map(() => null); groupName = '';
+    ($('[data-search]') as HTMLInputElement).value = '';
+    setupBox.hidden = true; result.hidden = true; nameBox.hidden = true; pickBox.hidden = false;
+    chips(); renderPick(); go(pickBox);
+  }
+  $$<HTMLButtonElement>('[data-kind]').forEach((b) => b.addEventListener('click', () => start(b.dataset.kind!)));
+  function randomFill() {
+    const used = new Set(picks.filter(Boolean).map((m) => m!.i));
+    picks = picks.map((m) => { if (m) return m; const left = pool().filter((x) => !used.has(x.i)); const x = left[rand(left.length)]; used.add(x.i); return x; });
+  }
+  $('[data-random]').addEventListener('click', () => {
+    kind = ['girl', 'boy', 'mix'][rand(3)]; picks = ROLES.map(() => null); randomFill();
+    groupName = suggestions()[0]; setupBox.hidden = true; finish();
+  });
+
+  // ---------- slots (top row: who is in the group so far) ----------
+  function avatar(m: M | null, fallback = '') {
+    const el = document.createElement(m?.ph ? 'img' : 'span'); el.className = 'av';
+    if (m) el.style.setProperty('--c', m.g.c);
+    if (m?.ph) { const im = el as HTMLImageElement; im.src = m.ph.s; im.alt = ''; im.loading = 'lazy'; im.decoding = 'async'; } else el.textContent = m ? mono(m) : fallback;
+    return el;
+  }
+  function slots(box: HTMLElement) {
+    box.replaceChildren();
+    ROLES.forEach((r, k) => {
+      const li = document.createElement('li'), b = document.createElement('button'); b.type = 'button';
+      const m = picks[k]; b.className = (k === step && !pickBox.hidden ? 'on ' : '') + (m ? 'full' : '');
+      b.append(avatar(m, r.icon)); const s = document.createElement('small'); s.textContent = m ? mName(m) : roleName(r.id); b.append(s);
+      b.setAttribute('aria-label', `${roleName(r.id)}${m ? ': ' + mName(m) : ''}`);
+      b.addEventListener('click', () => { step = k; nameBox.hidden = true; pickBox.hidden = false; renderPick(); go(pickBox); });
+      li.append(b); box.append(li);
+    });
+  }
+
+  // ---------- picking ----------
+  function chips() {
+    const box = $('[data-chips]'); box.replaceChildren();
+    [{ id: '', label: T.all, c: '' }, ...D.groups.filter((g) => kind === 'mix' || g.kind === kind).map((g) => ({ id: g.id, label: gName(g), c: g.c }))].forEach((x) => {
+      const b = document.createElement('button'); b.type = 'button'; b.textContent = x.label; b.setAttribute('aria-pressed', String(filter === x.id));
+      if (x.c) b.style.setProperty('--c', x.c);
+      b.addEventListener('click', () => { filter = x.id; chips(); grid(); });
+      box.append(b);
+    });
+  }
+  function grid() {
+    const box = $('[data-grid]'), q = ($('[data-search]') as HTMLInputElement).value.trim().toLowerCase();
+    const role = ROLES[step].id;
+    const list = pool().filter((m) => (!filter || m.g.id === filter) && (!q || [m.n, m.k, m.g.name, m.g.ko].some((s) => s.toLowerCase().includes(q))));
+    box.replaceChildren();
+    list.forEach((m) => {
+      const b = document.createElement('button'); b.type = 'button'; b.className = 'mc'; b.style.setProperty('--c', m.g.c);
+      const at = picks.findIndex((x) => x?.i === m.i);
+      if (at === step) b.classList.add('sel');
+      b.append(avatar(m));
+      const n = document.createElement('b'); n.textContent = mName(m); const g = document.createElement('small'); g.textContent = gName(m.g);
+      b.append(n, g);
+      if (at >= 0 && at !== step) { b.disabled = true; b.title = T.inGroup.replace('{r}', roleName(ROLES[at].id)); const t = document.createElement('i'); t.textContent = ROLES[at].icon; b.append(t); }
+      b.setAttribute('aria-label', `${mName(m)} (${gName(m.g)})`);
+      b.addEventListener('click', () => choose(m, role));
+      box.append(b);
+    });
+    const e = $('[data-empty]'); e.hidden = list.length > 0; e.textContent = T.none;
+  }
+  function renderPick() {
+    const r = ROLES[step];
+    $('[data-step-h]').textContent = `${step + 1}/${ROLES.length} · ${r.icon} ${T.step.replace('{r}', roleName(r.id))}`;
+    slots($('[data-slots]')); grid();
+    $('[data-toast]').hidden = true;
+  }
+  let busy = false;
+  function choose(m: M, role: string) {
+    if (busy) return;
+    picks[step] = m; save(); busy = true;
+    const toast = $('[data-toast]'), p = pop(kind, role, m.i);
+    toast.textContent = !p ? '' : p.top ? T.popTop.replace('{r}', roleName(role)) : p.n ? T.popPick.replace('{p}', String(p.p)).replace('{n}', mName(m)).replace('{r}', roleName(role)) : T.popFirst.replace('{n}', mName(m)).replace('{r}', roleName(role));
+    toast.hidden = !toast.textContent;
+    slots($('[data-slots]')); grid();
+    setTimeout(() => { busy = false; next(); }, reduced ? 60 : toast.hidden ? 280 : 1100);
+  }
+  function next() {
+    const k = picks.findIndex((x) => !x);
+    if (k >= 0) { step = k; ($('[data-search]') as HTMLInputElement).value = ''; renderPick(); if (pickBox.getBoundingClientRect().top < 0) go(pickBox); return; }
+    showName();
+  }
+  $('[data-search]').addEventListener('input', grid);
+  $('[data-pick-rand]').addEventListener('click', () => {
+    const used = new Set(picks.filter((x, k) => x && k !== step).map((x) => x!.i));
+    const left = pool().filter((x) => !used.has(x.i) && (!filter || x.g.id === filter));
+    if (left.length) choose(left[rand(left.length)], ROLES[step].id);
+  });
+  $('[data-back]').addEventListener('click', () => {
+    if (step > 0) { step--; renderPick(); return; }
+    pickBox.hidden = true; setupBox.hidden = false; go(setupBox);
+  });
+
+  // ---------- name ----------
+  // Made-up name parts (English words, like most K-pop names). Kept generic so they are not an existing group's name.
+  const A = ['Neon', 'Velvet', 'Lunar', 'Crystal', 'Golden', 'Midnight', 'Cherry', 'Electric', 'Silver', 'Cosmic', 'Sunny', 'Dreamy', 'Starlit', 'Royal', 'Pastel', 'Wild'];
+  const B = ['Halo', 'Orbit', 'Bloom', 'Prism', 'Flare', 'Comet', 'Wave', 'Crown', 'Mirage', 'Echo', 'Spark', 'Nova', 'Petal', 'Pulse', 'Riot', 'Muse'];
+  const suggestions = () => [0, 1, 2].map(() => `${A[rand(A.length)]} ${B[rand(B.length)]}`);
+  function sugg() {
+    const box = $('[data-sugg]'); box.replaceChildren();
+    suggestions().forEach((s) => { const b = document.createElement('button'); b.type = 'button'; b.textContent = s; b.addEventListener('click', () => { ($('[data-name]') as HTMLInputElement).value = s; }); box.append(b); });
+    const r = document.createElement('button'); r.type = 'button'; r.className = 'dice'; r.textContent = '🎲'; r.setAttribute('aria-label', 'More names'); r.addEventListener('click', sugg); box.append(r);
+  }
+  function showName() {
+    pickBox.hidden = true; nameBox.hidden = false; slots($('[data-slots2]')); sugg();
+    ($('[data-name]') as HTMLInputElement).value = groupName; go(nameBox);
+  }
+  $('[data-debut]').addEventListener('click', () => { groupName = cleanName(($('[data-name]') as HTMLInputElement).value) || suggestions()[0]; finish(); });
+  $('[data-name]').addEventListener('keydown', (e) => { if ((e as KeyboardEvent).key === 'Enter') $('[data-debut]').click(); });
+  $('[data-back2]').addEventListener('click', () => { step = ROLES.length - 1; nameBox.hidden = true; pickBox.hidden = false; renderPick(); go(pickBox); });
+
+  // ---------- result ----------
+  let friend = false;
+  async function finish(isFriend = false) {
+    friend = isFriend; nameBox.hidden = true; pickBox.hidden = true; result.hidden = false;
+    $('[data-mine]').hidden = isFriend; $('[data-mine2]').hidden = isFriend; $('[data-theirs]').hidden = !isFriend;
+    if (!isFriend) save();
+    await Promise.race([loading, new Promise((r) => setTimeout(r, 1500))]);
+    drawCard();
+    go(result);
+    if (!isFriend) { confetti(); submit(); }
+  }
+  function drawCard() {
+    const card = $('[data-card]'); card.style.setProperty('--c', ({ girl: '#ec4f8c', boy: '#3a6fe0', mix: '#8a4fe0' } as any)[kind]);
+    $('[data-card-k]').textContent = friend ? T.friendGroup : T.myGroup;
+    $('[data-card-n]').textContent = groupName || T.defName;
+    $('[data-card-t]').textContent = T.kinds[kind];
+    const ol = $('[data-lineup]'); ol.replaceChildren();
+    picks.forEach((m, k) => {
+      if (!m) return;
+      const li = document.createElement('li'); li.style.setProperty('--c', m.g.c);
+      const role = document.createElement('span'); role.className = 'r'; role.textContent = `${ROLES[k].icon} ${roleName(ROLES[k].id)}`;
+      const who = document.createElement(m.p ? 'a' : 'b'); who.className = 'w'; who.textContent = mName(m); if (m.p) (who as HTMLAnchorElement).href = `${D.post}${m.p}/`;
+      const g = document.createElement('small'); g.textContent = gName(m.g);
+      const p = pop(kind, ROLES[k].id, m.i), f = document.createElement('em');
+      f.textContent = p && p.n ? (p.top ? T.slotTop : T.slotPct.replace('{p}', String(p.p))) : '';
+      const cr = document.createElement('span'); cr.className = 'cr'; cr.textContent = m.ph ? `📷 ${m.ph.a} · ${m.ph.l}` : '';
+      li.append(avatar(m), role, who, g, f, cr); ol.append(li);
+    });
+    const links = $('[data-links]'); links.replaceChildren();
+    [...new Map(picks.filter(Boolean).map((m) => [m!.g.id, m!.g])).values()].filter((g) => g.h).slice(0, 5).forEach((g) => {
+      const a = document.createElement('a'); a.href = g.h; a.textContent = gName(g); a.style.setProperty('--c', g.c); links.append(a);
+    });
+  }
+  function confetti() {
+    if (reduced) return;
+    const box = $('[data-confetti]'); box.replaceChildren();
+    const cols = picks.map((m) => m!.g.c).concat(['#ffd54a', '#ffffff']);
+    for (let i = 0; i < 60; i++) {
+      const s = document.createElement('i'); s.style.left = `${rand(100)}%`; s.style.background = cols[i % cols.length];
+      s.style.animationDelay = `${rand(600)}ms`; s.style.animationDuration = `${1600 + rand(1400)}ms`; box.append(s);
+    }
+    setTimeout(() => box.replaceChildren(), 3400);
+  }
+  let submitted = '';
+  function submit() {
+    const key = kind + picks.map((m) => m!.i).join();
+    if (submitted === key) return; submitted = key;
+    fetch('/api/dreamgroup', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ kind, picks: picks.map((m, k) => [ROLES[k].id, m!.i]) }) })
+      .then((r) => { if (r.ok) { delete stats[period]; drawFans(); } }).catch(() => {});
+  }
+  function shareUrl() {
+    const u = new URL(location.href.split('?')[0].split('#')[0]);
+    u.searchParams.set('k', kind); u.searchParams.set('m', picks.map((m) => m!.i).join(',')); u.searchParams.set('n', groupName);
+    return u.toString();
+  }
+  const shareMsg = () => T.shareText.replace('{n}', groupName).replace('{list}', picks.map((m) => mName(m!)).join(', '));
+  const flash = (btn: HTMLButtonElement, text: string) => { const t = btn.textContent; btn.textContent = text; setTimeout(() => (btn.textContent = t), 1500); };
+  async function share(btn: HTMLButtonElement) {
+    const url = shareUrl();
+    try { if (navigator.share) { await navigator.share({ text: shareMsg(), url }); return; } } catch { return; }
+    try { await navigator.clipboard.writeText(`${shareMsg()}\n${url}`); flash(btn, '✅ ' + T.copied); } catch {}
+  }
+
+  // Result image (1080×1350, Instagram portrait), drawn here and never uploaded.
+  const loadImg = (src: string) => new Promise<HTMLImageElement | null>((res) => { const im = new Image(); im.onload = () => res(im); im.onerror = () => res(null); im.src = src; });
+  async function image(): Promise<Blob | null> {
+    try { await document.fonts.ready; } catch {}
+    const W = 1080, H = 1350, cv = document.createElement('canvas'); cv.width = W; cv.height = H;
+    const x = cv.getContext('2d')!; const font = getComputedStyle(document.body).fontFamily;
+    const f = (w: number, px: number) => `${w} ${px}px ${font}`;
+    const c = ({ girl: '#ec4f8c', boy: '#3a6fe0', mix: '#8a4fe0' } as any)[kind];
+    const bg = x.createLinearGradient(0, 0, W, H); bg.addColorStop(0, c); bg.addColorStop(1, '#1d1530'); x.fillStyle = bg; x.fillRect(0, 0, W, H);
+    x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillStyle = 'rgba(255,255,255,.88)'; x.font = f(800, 38); x.fillText('✨ ' + T.imgTitle, W / 2, 86);
+    const name = groupName || T.defName; let px = 120; x.fillStyle = '#fff'; x.font = f(900, px);
+    while (x.measureText(name).width > W - 120 && px > 56) { px -= 6; x.font = f(900, px); }
+    x.shadowColor = 'rgba(0,0,0,.3)'; x.shadowBlur = 16; x.fillText(name, W / 2, 200); x.shadowBlur = 0;
+    x.font = f(700, 36); x.fillStyle = 'rgba(255,255,255,.8)'; x.fillText(T.kinds[kind], W / 2, 290);
+    const imgs = await Promise.all(picks.map((m) => (m?.ph ? loadImg(m.ph.s) : Promise.resolve(null))));
+    const rowH = 172, top = 350, R = 66;
+    picks.forEach((m, k) => {
+      if (!m) return; const y = top + k * rowH + rowH / 2;
+      x.fillStyle = 'rgba(255,255,255,.12)'; x.beginPath();
+      if ((x as any).roundRect) (x as any).roundRect(70, y - 74, W - 140, 148, 74); else x.rect(70, y - 74, W - 140, 148);
+      x.fill();
+      const cx = 70 + 80; x.save(); x.beginPath(); x.arc(cx, y, R, 0, Math.PI * 2); x.closePath(); x.fillStyle = m.g.c; x.fill(); x.clip();
+      const im = imgs[k];
+      if (im) { const r = Math.max((2 * R) / im.width, (2 * R) / im.height), dw = im.width * r, dh = im.height * r; x.drawImage(im, cx - dw / 2, y - R - Math.max(0, (dh - 2 * R) * 0.15), dw, dh); }
+      else { x.fillStyle = '#fff'; x.font = f(900, 64); x.textAlign = 'center'; x.fillText(mono(m), cx, y + 4); }
+      x.restore();
+      x.strokeStyle = m.g.c; x.lineWidth = 6; x.beginPath(); x.arc(cx, y, R + 3, 0, Math.PI * 2); x.stroke();
+      x.textAlign = 'left'; const tx0 = cx + R + 34;
+      x.fillStyle = 'rgba(255,255,255,.85)'; x.font = f(800, 30); x.fillText(`${ROLES[k].icon} ${roleName(ROLES[k].id)}`, tx0, y - 38);
+      x.fillStyle = '#fff'; let np = 58; x.font = f(900, np); const nm = mName(m); while (x.measureText(nm).width > W - tx0 - 100 && np > 34) { np -= 4; x.font = f(900, np); }
+      x.fillText(nm, tx0, y + 10);
+      x.fillStyle = 'rgba(255,255,255,.78)'; x.font = f(700, 30); x.fillText(gName(m.g), tx0, y + 52, W - tx0 - 100);
+      x.textAlign = 'center';
+    });
+    x.fillStyle = 'rgba(255,255,255,.88)'; x.font = f(800, 34); x.fillText('kchingu.net/kpop-dream-group', W / 2, H - 92);
+    const cr = picks.filter((m) => m?.ph).map((m) => `${m!.ph!.a} (${m!.ph!.l})`);
+    if (cr.length) {
+      x.font = f(500, 19); x.fillStyle = 'rgba(255,255,255,.68)';
+      const line = `${T.photos}: ${[...new Set(cr)].join(' · ')} / Wikimedia Commons`;
+      const words = line.split(' '); const lines: string[] = []; let cur = '';
+      words.forEach((w) => { const t = cur ? cur + ' ' + w : w; if (x.measureText(t).width > W - 100 && cur) { lines.push(cur); cur = w; } else cur = t; }); if (cur) lines.push(cur);
+      lines.slice(0, 3).forEach((l, i) => x.fillText(l, W / 2, H - 52 + i * 22 - (Math.min(lines.length, 3) - 1) * 11));
+    }
+    return new Promise((res) => cv.toBlob(res, 'image/png'));
+  }
+  async function saveImage(btn: HTMLButtonElement) {
+    const blob = await image(); if (!blob) return;
+    const file = new File([blob], `kchingu-dream-group.png`, { type: 'image/png' });
+    if (matchMedia('(pointer: coarse)').matches && navigator.canShare?.({ files: [file] })) { try { await navigator.share({ files: [file], text: shareMsg() }); } catch {} return; }
+    const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = file.name; document.body.append(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(a.href), 4000); flash(btn, '✅');
+  }
+  const sb = $<HTMLButtonElement>('[data-share]'); sb.addEventListener('click', () => share(sb));
+  const ib = $<HTMLButtonElement>('[data-img]'); ib.addEventListener('click', () => saveImage(ib));
+  $('[data-edit]').addEventListener('click', () => { result.hidden = true; step = 0; pickBox.hidden = false; chips(); renderPick(); go(pickBox); });
+  const fresh = () => { result.hidden = true; pickBox.hidden = true; nameBox.hidden = true; setupBox.hidden = false; if (friend) history.replaceState(null, '', location.pathname); friend = false; go(setupBox); };
+  $('[data-new]').addEventListener('click', fresh); $('[data-new2]').addEventListener('click', fresh);
+
+  // ---------- fans' picks by role ----------
+  let period = 'month', fk = 'girl';
+  async function drawFans() {
+    const s = await loadStats(period), sec = $('#fans-picks');
+    if (!s) { sec.hidden = true; return; }
+    sec.hidden = false;
+    const total = s.teams?.[fk] ?? 0, box = $('[data-fans]'); box.replaceChildren();
+    if (total > 0) ROLES.forEach((r) => {
+      const row = Object.entries(s.picks?.[`${fk}:${r.id}`] ?? {}).filter(([i]) => byId.has(i)).sort((a, b) => b[1] - a[1]).slice(0, 3);
+      const col = document.createElement('div'); col.className = 'fr';
+      const h = document.createElement('h3'); h.textContent = `${r.icon} ${roleName(r.id)}`; col.append(h);
+      const ol = document.createElement('ol');
+      row.forEach(([i, n]) => {
+        const m = byId.get(i)!, li = document.createElement('li'); li.style.setProperty('--c', m.g.c);
+        const b = document.createElement('b'); b.textContent = mName(m); const sm = document.createElement('small'); sm.textContent = `${gName(m.g)} · ${pct(n, total)}%`;
+        const t = document.createElement('span'); t.append(b, sm); li.append(avatar(m), t); ol.append(li);
+      });
+      col.append(ol); box.append(col);
+    });
+    $('[data-fans-note]').textContent = total === 0 ? T.noData : `${T.basis.replace('{t}', String(total))}${total < 30 ? ' ' + T.few : ''}`;
+  }
+  $$<HTMLButtonElement>('[data-fk]').forEach((b) => b.addEventListener('click', () => { fk = b.dataset.fk!; $$('[data-fk]').forEach((x) => x.setAttribute('aria-selected', String(x === b))); drawFans(); }));
+  $$<HTMLButtonElement>('[data-period]').forEach((b) => b.addEventListener('click', () => { period = b.dataset.period!; $$('[data-period]').forEach((x) => x.setAttribute('aria-selected', String(x === b))); drawFans(); }));
+
+  // ---------- initial state: a friend's link (?k=&m=&n=) ----------
+  (() => {
+    const q = new URLSearchParams(location.search);
+    const ms = (q.get('m') ?? '').split(',').map((i) => byId.get(i));
+    const k = q.get('k') ?? '';
+    if (['girl', 'boy', 'mix'].includes(k) && ms.length === ROLES.length && ms.every(Boolean) && new Set(ms.map((m) => m!.i)).size === ROLES.length) {
+      kind = k; picks = ms as M[]; groupName = cleanName(q.get('n') ?? ''); setupBox.hidden = true; finish(true);
+    }
+    drawFans();
+  })();
+</script>
+
+<style>
+  .dg { max-width: 720px; margin: 0 auto; }
+  .dg-hero { text-align: center; padding: 6px 0 10px; }
+  .dg-kicker { margin: 0; font-size: .78rem; font-weight: 900; letter-spacing: .18em; color: var(--accent); }
+  .dg-hero h1 { margin: 4px 0 6px; font-size: clamp(1.8rem, 7vw, 2.6rem); }
+  .lead { color: var(--muted); margin: 0 auto; max-width: 520px; }
+  .dg-box { position: relative; scroll-margin-top: 110px; border: 1px solid var(--line); border-radius: 22px; padding: 18px; background: var(--panel); box-shadow: var(--shadow); margin-top: 14px; }
+  .dg-h { font-size: 1.05rem; margin: 2px 0 10px; }
+  .dg-kinds { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+  .dg-kinds button { --c: var(--accent); font: inherit; display: grid; gap: 4px; justify-items: center; padding: 18px 6px; border: 0; border-radius: 18px; cursor: pointer; color: #fff; background: linear-gradient(160deg, color-mix(in srgb, var(--c) 75%, #fff), var(--c) 55%, color-mix(in srgb, var(--c) 60%, #1d1530)); box-shadow: 0 6px 16px color-mix(in srgb, var(--c) 35%, transparent); transition: transform .12s; }
+  .dg-kinds button:hover { transform: translateY(-2px); }
+  .dg-kinds span { font-size: 2rem; } .dg-kinds b { font-size: 1rem; }
+  .dg-roles-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin: 14px 0 0; }
+  .dg-roles-row span { font-size: .8rem; font-weight: 800; padding: 4px 10px; border-radius: 999px; background: var(--bg2); color: var(--muted); }
+  .dg-rand { display: block; width: 100%; margin-top: 14px; font: inherit; font-weight: 800; padding: 12px; border-radius: 14px; border: 2px dashed var(--line); background: transparent; color: var(--text); cursor: pointer; }
+  .dg-slots { list-style: none; margin: 0 0 12px; padding: 0; display: grid; grid-template-columns: repeat(5, 1fr); gap: 4px; }
+  .dg-slots :global(button) { font: inherit; width: 100%; display: grid; justify-items: center; gap: 3px; padding: 6px 2px; border: 2px solid transparent; border-radius: 14px; background: var(--bg2); color: var(--text); cursor: pointer; }
+  .dg-slots :global(button.on) { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 10%, var(--panel)); }
+  .dg-slots :global(small) { font-size: .68rem; font-weight: 800; max-width: 100%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: var(--muted); }
+  .dg-slots :global(button.full small) { color: var(--text); }
+  .dg-slots :global(button:not(.full) .av) { background: var(--panel); color: var(--muted); border: 2px dashed var(--line); }
+  .dg-top-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+  .dg-top-row .dg-h { margin: 0; }
+  .dg-mini { font: inherit; font-size: .82rem; font-weight: 800; padding: 6px 12px; border-radius: 999px; border: 1px solid var(--line); background: var(--panel); color: var(--text); cursor: pointer; white-space: nowrap; }
+  .dg-search, .dg-name { width: 100%; box-sizing: border-box; font: inherit; font-size: 1rem; padding: 10px 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); color: var(--text); margin: 10px 0 8px; }
+  .dg-name { font-size: 1.2rem; font-weight: 800; text-align: center; }
+  .dg-chips { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 6px; scrollbar-width: thin; }
+  .dg-chips :global(button) { --c: var(--accent); flex: none; font: inherit; font-size: .82rem; font-weight: 800; padding: 6px 12px; border-radius: 999px; border: 2px solid color-mix(in srgb, var(--c) 35%, transparent); background: var(--panel); color: var(--text); cursor: pointer; }
+  .dg-chips :global(button[aria-pressed='true']) { background: var(--c); border-color: var(--c); color: #fff; }
+  .dg-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(98px, 1fr)); gap: 8px; margin-top: 8px; }
+  .dg-grid :global(.mc) { --c: var(--accent); position: relative; font: inherit; display: grid; justify-items: center; gap: 2px; padding: 10px 4px 8px; border: 2px solid transparent; border-radius: 16px; background: color-mix(in srgb, var(--c) 9%, var(--panel)); color: var(--text); cursor: pointer; transition: transform .12s; min-width: 0; }
+  .dg-grid :global(.mc:hover) { transform: translateY(-2px); border-color: var(--c); }
+  .dg-grid :global(.mc .av) { width: 66px; height: 66px; font-size: 1.5rem; margin-bottom: 4px; box-shadow: 0 0 0 3px var(--panel), 0 0 0 5px color-mix(in srgb, var(--c) 50%, transparent); }
+  .dg-grid :global(.mc b) { font-size: .88rem; line-height: 1.15; max-width: 100%; overflow-wrap: anywhere; }
+  .dg-grid :global(.mc small) { font-size: .7rem; color: var(--muted); max-width: 100%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .dg-grid :global(.mc.sel) { border-color: var(--c); background: color-mix(in srgb, var(--c) 22%, var(--panel)); }
+  .dg-grid :global(.mc:disabled) { opacity: .4; cursor: default; transform: none; }
+  .dg-grid :global(.mc i) { position: absolute; top: 6px; right: 8px; font-style: normal; }
+  .dg :global(.av) { --c: var(--accent); width: 40px; height: 40px; border-radius: 50%; object-fit: cover; object-position: 50% 18%; display: grid; place-items: center; background: var(--c); color: #fff; font-weight: 900; font-size: 1rem; flex: none; }
+  .dg-toast { position: sticky; bottom: 76px; margin: 10px auto 0; width: fit-content; max-width: 100%; padding: 10px 16px; border-radius: 999px; background: #1d1530; color: #fff; font-weight: 800; font-size: .9rem; text-align: center; box-shadow: 0 8px 20px rgba(0,0,0,.25); animation: pop .3s ease-out; z-index: 5; }
+  .dg-toast[hidden] { display: none; }
+  @keyframes pop { from { transform: scale(.8); opacity: 0; } }
+  .dg-sugg { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin: 4px 0 0; }
+  .dg-sugg :global(button) { font: inherit; font-size: .88rem; font-weight: 800; padding: 7px 13px; border-radius: 999px; border: 1px solid var(--line); background: var(--bg2); color: var(--text); cursor: pointer; }
+  .dg-go { display: block; width: 100%; font: inherit; font-size: 1.15rem; font-weight: 900; padding: 16px; border: 0; border-radius: 16px; background: linear-gradient(135deg, var(--accent), #8a4fe0); color: #fff; cursor: pointer; margin-top: 16px; box-shadow: 0 6px 18px color-mix(in srgb, var(--accent) 35%, transparent); }
+  .dg-acts { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin: 14px 0 0; }
+  .dg-acts[hidden] { display: none; }
+  .dg-acts button { font: inherit; font-size: .88rem; font-weight: 700; padding: 8px 14px; border: 1px solid var(--line); border-radius: 999px; background: var(--panel); color: var(--text); cursor: pointer; }
+  .dg-acts button.pri { background: #1d1530; color: #fff; border-color: #1d1530; font-size: 1rem; padding: 12px 18px; }
+
+  .dg-result { position: relative; overflow: hidden; scroll-margin-top: 110px; margin-top: 14px; padding: 14px; border-radius: 22px; background: var(--panel); border: 1px solid var(--line); box-shadow: var(--shadow); text-align: center; }
+  .dg-card { --c: #ec4f8c; border-radius: 20px; padding: 20px 12px 14px; color: #fff; background: linear-gradient(165deg, var(--c), #1d1530 115%); }
+  .dg-card p { margin: 0; }
+  .dg-card-k { font-weight: 900; letter-spacing: .08em; font-size: .85rem; opacity: .9; }
+  .dg-card-n { font-size: clamp(2rem, 10vw, 3.2rem); font-weight: 900; line-height: 1.1; margin: 6px 0 2px !important; overflow-wrap: anywhere; text-shadow: 0 3px 12px rgba(0,0,0,.2); }
+  .dg-card-t { font-weight: 700; opacity: .85; font-size: .9rem; }
+  .dg-lineup { list-style: none; padding: 0; margin: 14px 0 0; display: grid; gap: 8px; text-align: left; }
+  .dg-lineup :global(li) { display: grid; grid-template-columns: auto 1fr auto; grid-template-areas: 'av r f' 'av w f' 'av g f' 'cr cr cr'; column-gap: 12px; align-items: center; padding: 10px 12px; border-radius: 16px; background: rgba(255,255,255,.13); }
+  .dg-lineup :global(.av) { grid-area: av; width: 64px; height: 64px; font-size: 1.5rem; box-shadow: 0 0 0 3px var(--c); }
+  .dg-lineup :global(.r) { grid-area: r; font-size: .75rem; font-weight: 800; opacity: .85; }
+  .dg-lineup :global(.w) { grid-area: w; font-size: 1.2rem; font-weight: 900; color: #fff; text-decoration: none; line-height: 1.15; }
+  .dg-lineup :global(a.w:hover) { text-decoration: underline; }
+  .dg-lineup :global(small) { grid-area: g; font-size: .8rem; opacity: .8; }
+  .dg-lineup :global(em) { grid-area: f; font-style: normal; font-size: .72rem; font-weight: 800; padding: 3px 8px; border-radius: 999px; background: rgba(0,0,0,.25); white-space: nowrap; }
+  .dg-lineup :global(em:empty) { display: none; }
+  .dg-lineup :global(.cr) { grid-area: cr; font-size: .58rem; opacity: .6; margin-top: 4px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .dg-lineup :global(.cr:empty) { display: none; }
+  .dg-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin: 12px 0 0; }
+  .dg-links :global(a) { --c: var(--accent); padding: 6px 12px; border-radius: 999px; border: 1px solid var(--c); color: var(--text); font-weight: 800; font-size: .85rem; text-decoration: none; }
+  .dg-confetti { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
+  .dg-confetti :global(i) { position: absolute; top: -14px; width: 8px; height: 14px; border-radius: 2px; animation: fall linear forwards; }
+  @keyframes fall { to { top: 105%; transform: rotate(540deg) translateX(30px); } }
+
+  .dg-fans { margin-top: 30px; }
+  .dg-fans[hidden] { display: none; }
+  .dg-rank-ctl { display: flex; flex-wrap: wrap; gap: 8px; justify-content: space-between; margin-bottom: 10px; }
+  .dg-tabs { display: inline-flex; flex-wrap: wrap; background: var(--bg2); border-radius: 999px; padding: 3px; }
+  .dg-tabs button { font: inherit; font-size: .82rem; font-weight: 800; padding: 7px 11px; border: 0; border-radius: 999px; background: transparent; color: var(--muted); cursor: pointer; }
+  .dg-tabs button[aria-selected='true'] { background: var(--panel); color: var(--text); box-shadow: var(--shadow); }
+  .dg-fans-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 10px; }
+  .dg-fans-grid :global(.fr) { border: 1px solid var(--line); border-radius: 16px; padding: 10px 12px; background: var(--panel); }
+  .dg-fans-grid :global(h3) { font-size: .95rem; margin: 0 0 6px; }
+  .dg-fans-grid :global(ol) { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+  .dg-fans-grid :global(li) { display: flex; align-items: center; gap: 8px; }
+  .dg-fans-grid :global(li span) { display: grid; min-width: 0; } .dg-fans-grid :global(li small) { color: var(--muted); font-size: .75rem; }
+  .note { color: var(--muted); font-size: .88rem; }
+  .dg-info, .dg-faq, .dg :global(.lgm) { margin-top: 30px; }
+  .dg-info li { margin-bottom: 6px; }
+  .dg-faq details { border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px; margin-bottom: 8px; background: var(--panel); }
+  .dg-faq summary { font-weight: 700; cursor: pointer; }
+  .dg-credits { margin-top: 24px; font-size: .82rem; color: var(--muted); }
+  .dg-credits summary { cursor: pointer; font-weight: 700; }
+  .dg-credits ul { padding-left: 1.2em; } .dg-credits li { margin: 2px 0; }
+  @media (max-width: 460px) {
+    .dg-box { padding: 12px; } .dg-grid { grid-template-columns: repeat(3, 1fr); gap: 6px; }
+    .dg-grid :global(.mc .av) { width: 58px; height: 58px; }
+    .dg-slots :global(.av) { width: 36px; height: 36px; }
+  }
+  @media (prefers-reduced-motion: reduce) { .dg-kinds button, .dg-grid :global(.mc) { transition: none; } .dg-toast { animation: none; } }
+</style>

@@ -231,7 +231,7 @@ const data = { groups: groups.map((g) => ({ ...g, h: g.hub ? href(lang, `artist/
       <p class="note">{tx('Just for fun: every member is great. Members and birthdays are from official profiles.', '재미로만 해 주세요. 모든 멤버가 소중해요. 멤버와 생일은 공식 프로필 기준이에요.')}</p>
       <h2>{tx('Groups in the game', '참가 그룹')}</h2>
       <p class="bg-glinks">{idols.map((g, i) => <>{i > 0 && ' · '}{g.hub ? <a href={href(lang, `artist/${g.id}/`)}>{gname(g)}</a> : gname(g)}</>)}</p>
-      <p>{tx('Going to Korea for your bias? ', '최애 보러 한국에 간다면: ')}<a href={href(lang, 'kpop-korea-now/')}>{tx('K-pop in Korea now', '지금 한국 K-pop')}</a> · <a href={href(lang, 'idol-trips/')}>{tx('Idol locations', '아이돌 성지')}</a> · <a href={href(lang, 'korean-name/')}>{tx('Your name in Korean', '이름 한글 변환')}</a></p>
+      <p>{tx('Going to Korea for your bias? ', '최애 보러 한국에 간다면: ')}<a href={href(lang, 'kpop-korea-now/')}>{tx('K-pop in Korea now', '지금 한국 K-pop')}</a> · <a href={href(lang, 'idol-trips/')}>{tx('Idol locations', '아이돌 성지')}</a> · <a href={href(lang, 'korean-name/')}>{tx('Your name in Korean', '이름 한글 변환')}</a> · <a href={href(lang, 'kpop-dream-group/')}>{tx('K-pop dream group maker', 'K팝 드림 그룹 만들기')}</a></p>
     </section>
 
     <section class="bg-faq">
