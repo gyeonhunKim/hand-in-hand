@@ -93,6 +93,15 @@ def members():
     return {f'{gid}--{slug(m["name"])}': (m['name'], [o['name'] for o in ms if o['name'] != m['name']], gid) for gid, ms in g.items() for m in ms}
 
 
+def squash(s):
+    return norm(s).replace(' ', '').replace('.', '')
+
+
+def hasname(title, names):
+    """Like has(), but also finds names written with or without spaces/hyphens (Mingyu = Kim Min-gyu), for names of 5+ letters."""
+    return has(title, names) or any(len(squash(n)) >= 5 and squash(n) in squash(title) for n in names)
+
+
 def setkey(title):
     """Photo set of a file: its title without extension, trailing numbers, dates and crop marks."""
     t = re.sub(r'\.[a-z]+$', '', title[5:].lower())
@@ -108,23 +117,23 @@ def more(item, spec, entry, who):
     cats = [spec['cat']] if spec.get('cat') else []
     if not cats:
         r = get({'action': 'query', 'titles': cur, 'prop': 'categories', 'cllimit': 100, 'clshow': '!hidden'})
-        cats = [c['title'] for p in r['query']['pages'] for c in p.get('categories', []) if has(c['title'], [name])]
+        cats = [c['title'] for p in r['query']['pages'] for c in p.get('categories', []) if hasname(c['title'], [name])]
     names = [name] + [re.sub(r'\s*\(.*?\)', '', c[9:]) for c in cats]
     titles = []
     for c in cats[:3]:
         r = get({'action': 'query', 'list': 'categorymembers', 'cmtitle': c, 'cmtype': 'file|subcat', 'cmlimit': 500})
         for x in r['query']['categorymembers']:
             if x['ns'] == 6: titles.append(x['title'])
-            elif x['ns'] == 14 and has(x['title'], names) and len(titles) < 400:
+            elif x['ns'] == 14 and hasname(x['title'], names) and len(titles) < 400:
                 sub = get({'action': 'query', 'list': 'categorymembers', 'cmtitle': x['title'], 'cmtype': 'file', 'cmlimit': 200})
                 titles += [y['title'] for y in sub['query']['categorymembers']]
     incat = set(titles)
     if not titles or spec.get('loose'):
         r = get({'action': 'query', 'list': 'search', 'srsearch': f'{name} {gid.replace("-", " ")}', 'srnamespace': 6, 'srlimit': 50, 'srprop': ''})
-        titles += [x['title'] for x in r['query']['search'] if has(x['title'], [gid.replace('-', ' ')])]
+        titles += [x['title'] for x in r['query']['search'] if has(x['title'], [gid.replace('-', ' ')]) or (spec.get('loose') and hasname(x['title'], [name]))]
     exclude = [o for o in others if len(o) > 2] + spec.get('exclude', [])
     ok = [t for t in dict.fromkeys(titles) if t not in skip and not BAD.search(t) and re.search(r'\.(jpe?g|png|webp)$', t, re.I)
-          and (has(t, names) or (spec.get('loose') and t in incat and len(cats) == 1)) and not has(t, exclude) and ' and ' not in norm(t) and ' & ' not in t and ' with ' not in norm(t)]
+          and (hasname(t, names) or (spec.get('loose') and t in incat and len(cats) == 1)) and not has(t, exclude) and ' and ' not in norm(t) and ' & ' not in t and ' with ' not in norm(t)]
     sets = {setkey(t) for t in have}
     picks = []
     for i in range(0, min(len(ok), 150), 40):
@@ -135,6 +144,7 @@ def more(item, spec, entry, who):
             yrs = re.findall(r'20\d\d', t)
             picks.append(((int(yrs[-1]) if yrs else 2000) + (0.5 if h >= w else 0) + (0.3 if 'cropped' in t.lower() else 0), t, ii))
         time.sleep(1)
+    print(f'  {item}: categories {cats}, {len(titles)} files, {len(ok)} named, {len(picks)} free + big enough')
     out = []
     for _, t, ii in sorted(picks, key=lambda x: -x[0]):
         if len(out) >= spec['more'] or setkey(t) in sets:
