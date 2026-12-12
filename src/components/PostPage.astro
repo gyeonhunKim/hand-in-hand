@@ -93,6 +93,9 @@ const more = (await listPosts(lang)).filter((p) => postSlug(p.id) !== slug)
 }
 // "If a Korean took you" series: list every episode on each episode page.
 const livePosts = new Set((await getPosts(lang)).map((p: any) => postSlug(p.id)));
+// Newest monthly 'Korea travel deals' post (korea-travel-deals-<month>-<year>): linked from the deals box so readers find the current codes.
+const dealsPost = (await getPosts(lang)).filter((p: any) => postSlug(p.id).startsWith('korea-travel-deals-')).sort((a: any, b: any) => +b.data.pubDate - +a.data.pubDate)[0];
+const dealsHref = dealsPost && postSlug(dealsPost.id) !== slug ? href(lang, `posts/${postSlug(dealsPost.id)}/`) : '';
 const episodes = d.series === 'local' ? (await getPosts(lang, (x: any) => x.series === 'local')).sort((a: any, b: any) => +a.data.pubDate - +b.data.pubDate) : [];
 const fmt = (x: Date) => x.toLocaleDateString(locale(lang), { year: 'numeric', month: 'long', day: 'numeric' });
 // "Last updated": readers should see at a glance how fresh the information is (the site rebuilds every 3 hours).
@@ -197,7 +200,7 @@ const favGroup = [...(idolGroups as any)['boy-groups'], ...(idolGroups as any)['
     )}
     {/* One affiliate box at most (labelled "Ad · Affiliate links", rel="sponsored"); beauty/shopping posts may add the Olive Young box. */}
     {showOY && <OliveYoungBox lang={lang} slug={slug} />}
-    {affBox === 'deals' && <PostDeals lang={lang} slug={slug} extra={dealExtra} />}
+    {affBox === 'deals' && <PostDeals lang={lang} slug={slug} extra={dealExtra} monthly={dealsHref} />}
     {affBox === 'stay' && <StayBox lang={lang} places={POST_STAYS[slug] ?? []} />}
     {affBox === 'travel' && <AffiliateBox lang={lang} group="travel" />}
     {affBox === 'learn' && <AffiliateBox lang={lang} group="learn" />}

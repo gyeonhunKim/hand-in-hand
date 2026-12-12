@@ -7,8 +7,9 @@ import { mk } from '../i18n/tr';
 import deals from '../data/post-deals.json';
 import type { Lang } from '../i18n/ui';
 type Item = { icon: string; en: string; ko: string; link: string };
-interface Props { lang: Lang; slug: string; extra?: Item[] }
-const { lang, slug, extra = [] } = Astro.props; const tx = mk(lang);
+interface Props { lang: Lang; slug: string; extra?: Item[]; monthly?: string }
+// monthly: link to the newest 'Korea travel deals' post (current promo codes), plain internal link.
+const { lang, slug, extra = [], monthly = '' } = Astro.props; const tx = mk(lang);
 const items: Item[] = [...extra, ...(((deals as any)[slug] ?? []) as Item[])];
 let h = 0; for (const c of slug) h = (h * 31 + c.charCodeAt(0)) >>> 0;
 const looks = ['list', 'tiles', 'ticket', 'pick'] as const;
@@ -43,6 +44,7 @@ const S = { target: '_blank', rel: 'sponsored noopener' };
         <p class="more">{tx('Also useful:', '이것도 있어요:')} {items.slice(1).map((i, n) => <>{n > 0 && ' · '}<a href={i.link} {...S}>{i.icon} {tx(i.en, i.ko)}</a></>)}</p>
       </>
     )}
+    {monthly && <p class="month"><a href={monthly}>{tx('🏷️ This month\'s Korea travel deals and promo codes →', '🏷️ 이번 달 한국 여행 할인·프로모 코드 모음 →')}</a></p>}
     <p class="disc">{tx('Ad · Affiliate links: if you book through them we may earn a small commission, at no extra cost to you. Prices and availability change, so check before you book.', '광고 · 제휴 링크: 이 링크로 예약하면 추가 비용 없이 사이트에 소정의 수수료가 지급돼요. 가격과 운영 여부는 바뀔 수 있으니 예약 전에 확인하세요.')}</p>
   </aside>
 )}
@@ -50,6 +52,7 @@ const S = { target: '_blank', rel: 'sponsored noopener' };
   .deals { margin: 22px 0; padding: 14px 16px; border: 1px solid var(--line); border-radius: 14px; background: var(--panel, #fff); }
   .h { font-weight: 800; margin: 0 0 8px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
   .ad { font-size: .65rem; font-weight: 700; letter-spacing: .05em; padding: 1px 6px; border-radius: 6px; border: 1px solid var(--line); color: var(--muted); }
+  .month { margin: 10px 0 0; font-size: .88rem; }
   .disc { font-size: .75rem; color: var(--muted); margin: 10px 0 0; }
   a { font-weight: 700; }
 
