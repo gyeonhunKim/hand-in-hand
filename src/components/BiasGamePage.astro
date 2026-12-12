@@ -8,7 +8,10 @@
 // for the whole game (saved with the run, so resume shows the same one); the next game avoids the photo this device saw last time.
 // Brackets: 4–64 entries, crypto shuffle; sets that are not a power of 2 get byes in the first round.
 // Every finished game posts its 1:1 matches to /api/worldcup; /api/worldcup/stats gives win share + 1:1 win rate (week / month / all).
-// An unfinished game is kept on this device (resume). Share link: ?g=<set>&n=<size>&w=<winner>; ?play=1 starts at once (home box), &with=<id> puts that member in the bracket. Share image: <canvas>, nothing uploaded.
+// Top-ranked sets (top-all / top-girl / top-boy): the N members with the most all-time wins (ranking order), shown once the stats load.
+// Friend challenge: ?g=<set>&c=<member ids in bracket order>&p=<my picks, 1 bit per match, hex>. The friend plays the exact same
+// bracket (same members, same first-round match-ups); their result is compared with ours (first-round agreement, top 2) at the end.
+// An unfinished game is kept on this device (resume). Share link: ?g=<set>&w=<winner> (size: always Round of 16 by default); ?play=1 starts at once (home box), &with=<id> puts that member in the bracket. Share image: <canvas>, nothing uploaded.
 import { mk } from '../i18n/tr';
 import Base from '../layouts/Base.astro';
 import LuckGames from './LuckGames.astro';
@@ -86,7 +89,15 @@ const T = {
   basis: tx('Based on {g} finished world cups.', '완료된 월드컵 {g}판 기준.'),
   few: tx('Still only a few results, so the order changes fast.', '아직 결과가 적어서 순위가 빨리 바뀌어요.'),
   tripH: tx('✈️ Going to Korea for {n}?', '🎤 {n} 더 즐기기'),
-  sets: { 'mix-girl': tx('Girl groups', '걸그룹'), 'mix-boy': tx('Boy groups', '보이그룹'), 'mix-all': tx('Everyone', '전체') } as Record<string, string>,
+  sets: { 'mix-girl': tx('Girl groups', '걸그룹'), 'mix-boy': tx('Boy groups', '보이그룹'), 'mix-all': tx('Everyone', '전체'),
+    'top-all': tx('Ranking top: everyone', '랭킹 상위권: 전체'), 'top-girl': tx('Ranking top: girls', '랭킹 상위권: 걸그룹'), 'top-boy': tx('Ranking top: boys', '랭킹 상위권: 보이그룹') } as Record<string, string>,
+  chMsg: tx('I played the K-pop bias world cup. Play the exact same bracket and see how much our taste matches! 👑', '최애 월드컵 했어! 나랑 똑같은 대진으로 해 보고 취향 얼마나 겹치는지 확인해 봐 👑'),
+  chIn: tx('A friend sent you a challenge: {set}, {n} members. You get exactly the same bracket as your friend: the same members and the same first-round match-ups. Their result stays hidden until you finish.', '친구가 도전장을 보냈어요: {set}, {n}명. 친구와 똑같은 대진이에요. 멤버도, 1라운드 대진도 같아요. 친구 결과는 끝까지 하면 공개돼요.'),
+  cmpH: tx('You vs your friend (same bracket)', '나 vs 친구 (같은 대진)'),
+  cmpMe: tx('Me', '나'), cmpFr: tx('Friend', '친구'),
+  cmpSame: tx('Same bias! 💞', '최애가 같아요! 💞'),
+  cmpDiff: tx('Different biases. Every member is great. 😉', '최애가 달라요. 모두 소중하니까요 😉'),
+  cmpRate: tx('Taste match {p}%: you picked the same member in {a} of {b} first-round matches.', '취향 일치도 {p}%: 1라운드 {b}번 중 {a}번 같은 멤버를 골랐어요.'),
 };
 const faq = [
   [tx('What is a bias world cup (최애 월드컵)?', '최애 월드컵(이상형 월드컵)이 뭐예요?'),
@@ -101,6 +112,12 @@ const faq = [
   [tx('What do “win share” and “1:1 win rate” mean?', '우승 비율과 1:1 승률은 뭐예요?'),
    tx('Win share: of all world cups won by the members shown, how many this member won. 1:1 win rate: how often fans picked this member when they met someone in a match. Both count only finished world cups, anonymously.',
       '우승 비율은 표에 있는 멤버들의 우승 중 이 멤버가 차지한 비율, 1:1 승률은 대결에서 이 멤버가 선택된 비율이에요. 끝까지 마친 월드컵만, 익명으로 집계해요.')],
+  [tx('How does the friend challenge work?', '친구 도전장은 어떻게 해요?'),
+   tx('After a world cup, tap “Challenge a friend” and send the link. Your friend plays exactly the same bracket: the same members, and the same match-ups in the first round (later rounds depend on their own picks). Your result stays hidden until they finish; then both results are shown side by side with a taste match score. Your picks travel inside the link only, nothing is stored.',
+      '월드컵을 끝낸 뒤 “친구에게 도전장”을 눌러 링크를 보내요. 친구는 나와 똑같은 대진으로 해요. 멤버와 1라운드 대진이 같고, 그다음 라운드는 친구의 선택에 따라 달라져요. 내 결과는 친구가 끝낼 때까지 숨겨지고, 끝나면 둘의 결과와 취향 일치도가 나란히 나와요. 내 선택은 링크 안에만 들어 있고 따로 저장하지 않아요.')],
+  [tx('What is the “ranking top” world cup?', '“랭킹 상위권” 월드컵은 뭐예요?'),
+   tx('A bracket made only of the members fans crowned most in the all-time ranking, so every match is between favourites. It follows the ranking, so the line-up changes as fans play.',
+      '전체 기간 랭킹에서 가장 많이 우승한 멤버들끼리만 붙는 대진이에요. 랭킹을 따라가서 팬들이 플레이할수록 멤버가 바뀌어요.')],
   [tx('Where are the photos from?', '사진은 어디서 왔어요?'),
    tx('We only use photos with a free licence from Wikimedia Commons (CC BY / CC BY-SA), credited on every card and in the list at the bottom of this page. {p} of {m} members have one so far; the others get a name card until a free photo is available. No agency, broadcast or press photos.',
       '위키미디어 공용의 자유 이용 사진(CC BY / CC BY-SA)만 쓰고, 카드마다 그리고 이 페이지 맨 아래에 출처를 적어요. 지금은 {m}명 중 {p}명이 사진이 있고, 나머지는 자유 이용 사진이 생길 때까지 이름 카드로 나와요. 소속사·방송·언론 사진은 쓰지 않아요.').replace('{p}', String(photoCount)).replace('{m}', String(idolCount)) + (morePhotos ? ' ' + tx('{n} members have several photos: each new game shows a different one, and it stays the same until the final.', '{n}명은 사진이 여러 장이라 새 판을 할 때마다 다른 사진이 나오고, 한 판 안에서는 결승까지 같은 사진이에요.').replace('{n}', String(morePhotos)) : '')],
@@ -140,6 +157,10 @@ const data = { alias: starAliases(stars as any, (memberData as any).groups, ARTI
       <p class="lead">{tx('Two idols, one choice. Keep picking until only your bias is left, then see how fans worldwide picked.', '둘 중 한 명만! 끝까지 남은 멤버가 나의 최애. 전 세계 팬들은 누굴 골랐는지도 확인해요.')}</p>
     </header>
     <p class="bg-friend" data-friend hidden></p>
+    <div class="bg-friend bg-chal" data-chal hidden>
+      <p class="bg-chal-h">🤝 <span data-chal-t></span></p>
+      <button type="button" class="bg-go" data-chal-go>{tx('Accept the challenge', '도전 시작')} →</button>
+    </div>
     <p class="bg-resume" data-resume hidden><span data-resume-t></span> <button type="button" data-resume-go>▶ {tx('Continue', '이어하기')}</button> <button type="button" data-resume-drop aria-label={tx('Discard', '버리기')}>✕</button></p>
 
     <section class="bg-box" data-setup>
@@ -156,6 +177,15 @@ const data = { alias: starAliases(stars as any, (memberData as any).groups, ARTI
           {idols.map((g) => <button type="button" data-set={g.id} aria-pressed="false" style={`--c:${g.c ?? '#e0407a'}`}>{gname(g)} <small>{g.m.length}</small></button>)}
         </div>
       </details>
+      <div data-top-row hidden>
+        <p class="bg-sub-h">{tx('🏆 Ranking top only', '🏆 랭킹 상위권끼리만')}</p>
+        <div class="bg-sets">
+          <button type="button" data-set="top-all" aria-pressed="false" style="--c:#d99a00">🏆 {tx('Everyone', '전체')}</button>
+          <button type="button" data-set="top-girl" aria-pressed="false" style="--c:#ec4f8c">💗 {tx('Girls', '걸그룹')}</button>
+          <button type="button" data-set="top-boy" aria-pressed="false" style="--c:#3a6fe0">💙 {tx('Boys', '보이그룹')}</button>
+        </div>
+        <p class="bg-mini">{tx('Only the members fans worldwide crowned most (all-time ranking), so every match is a tough one. The line-up follows the ranking as it changes.', '전 세계 팬 랭킹(전체 기간) 상위 멤버끼리만 붙어서 매 판이 어려워요. 랭킹이 바뀌면 대진도 같이 바뀌어요.')}</p>
+      </div>
       <p class="bg-sub-h">{tx('Stars: idols & actors', '스타: 아이돌·배우')}</p>
       <div class="bg-sets">
         {starSets.map((g) => <button type="button" data-set={g.id} aria-pressed="false" style={`--c:${g.c}`}>{g.id === 'male-stars' ? '⭐' : '🌟'} {gname(g)} <small>{g.m.length}</small></button>)}
@@ -203,6 +233,12 @@ const data = { alias: starAliases(stars as any, (memberData as any).groups, ARTI
       </div>
       <p class="bg-champ-stat" data-champ-stat></p>
       <p class="bg-links" data-links></p>
+      <section class="bg-cmp" data-cmp hidden>
+        <h2 class="bg-h">{tx('You vs your friend (same bracket)', '나 vs 친구 (같은 대진)')}</h2>
+        <p class="bg-cmp-v" data-cmp-v></p>
+        <div class="bg-cmp-cols" data-cmp-cols></div>
+        <p class="bg-cmp-r" data-cmp-r></p>
+      </section>
       <div class="bg-acts">
         <button type="button" class="pri" data-share>📤 {tx('Share my bias', '결과 공유')}</button>
         <button type="button" class="pri" data-img>📸 {tx('Save result image', '결과 이미지 저장')}</button>
@@ -210,6 +246,10 @@ const data = { alias: starAliases(stars as any, (memberData as any).groups, ARTI
       <div class="bg-trip" data-trip data-box="bias-trip" hidden>
         <p class="bg-trip-h" data-trip-h></p>
         <p class="bg-trip-l" data-trip-l></p>
+      </div>
+      <div class="bg-chal-box">
+        <button type="button" class="pri" data-chal-share>🤝 {tx('Challenge a friend: same bracket', '친구에게 같은 대진으로 도전장')}</button>
+        <p class="bg-mini">{tx('Your friend gets exactly this bracket: the same members and the same first-round match-ups. Your picks stay hidden until they finish, then you both see how much your taste matches.', '친구도 지금 이 대진 그대로 해요. 멤버도, 1라운드 대진도 똑같아요. 내 선택은 친구가 끝까지 할 때까지 숨겨지고, 끝나면 둘의 취향이 얼마나 겹치는지 보여 줘요.')}</p>
       </div>
       <ol class="bg-podium" data-podium></ol>
       <details class="bg-bracket">
@@ -258,6 +298,7 @@ const data = { alias: starAliases(stars as any, (memberData as any).groups, ARTI
         <li>{tx('Choose a mix (girl groups, boy groups or everyone) and a bracket size, one group, or a star set.', '걸그룹·보이그룹·전체 믹스와 몇 강인지 고르거나, 한 그룹 또는 스타 세트를 골라요.')}</li>
         <li>{tx('Tap the one you like more. Changed your mind? Undo. Closed the tab? Continue where you left off.', '더 좋은 쪽을 눌러요. 마음이 바뀌면 되돌리기, 창을 닫아도 이어하기가 돼요.')}</li>
         <li>{tx('The last one standing is your bias. Save the result image, share it and compare with the ranking.', '마지막에 남은 멤버가 나의 최애! 결과 이미지를 저장·공유하고 랭킹과 비교해 보세요.')}</li>
+        <li>{tx('Send a friend the same bracket with “Challenge a friend” and compare your picks when they finish.', '“친구에게 도전장”으로 같은 대진을 보내고, 친구가 끝내면 서로의 선택을 비교해 보세요.')}</li>
       </ol>
       <p class="note">{tx('Just for fun: every member is great. Members and birthdays are from official profiles.', '재미로만 해 주세요. 모든 멤버가 소중해요. 멤버와 생일은 공식 프로필 기준이에요.')}</p>
       <h2>{tx('Groups in the game', '참가 그룹')}</h2>
@@ -333,7 +374,11 @@ const data = { alias: starAliases(stars as any, (memberData as any).groups, ARTI
   let set = 'mix-girl', size = 16;
   const setBtns = $$<HTMLButtonElement>('[data-set]'), sizeBtns = $$<HTMLButtonElement>('[data-size]');
   const sizeRow = $('[data-size-row]');
-  const poolOf = (s: string) => (s.startsWith('mix-') ? ALL.filter((m) => m.g.kind !== 'star' && (s === 'mix-all' || m.g.kind === s.slice(4))) : ALL.filter((m) => m.g.id === s));
+  const sized = (s: string) => s.startsWith('mix-') || s.startsWith('top-');
+  const poolOf = (s: string): M[] => {
+    if (s.startsWith('top-')) return stats.all ? ranked(stats.all, (m) => m.g.kind !== 'star' && (s === 'top-all' || m.g.kind === s.slice(4))).map((r) => r.m).slice(0, 64) : [];
+    return s.startsWith('mix-') ? ALL.filter((m) => m.g.kind !== 'star' && (s === 'mix-all' || m.g.kind === s.slice(4))) : ALL.filter((m) => m.g.id === s);
+  };
   function chooseSize(n: number) {
     const max = poolOf(set).length;
     const ok = sizeBtns.map((b) => +b.dataset.size!).filter((x) => x <= max);
@@ -343,7 +388,7 @@ const data = { alias: starAliases(stars as any, (memberData as any).groups, ARTI
   function choose(s: string) {
     if (!setBtns.some((b) => b.dataset.set === s)) return false;
     set = s; setBtns.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.set === s)));
-    sizeRow.hidden = !s.startsWith('mix-'); chooseSize(size);
+    sizeRow.hidden = !sized(s); chooseSize(size);
     // One-group list folds on mobile (owner 12-11); the summary names the picked group, and a picked group keeps it open.
     const gb = setBtns.find((b) => b.dataset.set === s && b.closest('[data-fold]'));
     $('[data-fold-pick]').textContent = gb ? `· ${gb.firstChild?.textContent?.trim()}` : '';
@@ -354,6 +399,7 @@ const data = { alias: starAliases(stars as any, (memberData as any).groups, ARTI
   sizeBtns.forEach((b) => b.addEventListener('click', () => chooseSize(+b.dataset.size!)));
   let withId = ''; // a member picked on the home page: make sure they are in the bracket
   function pool(): M[] {
+    if (set.startsWith('top-')) return shuffle(poolOf(set).slice(0, size)); // the top N of the ranking, in random match-ups
     const all = shuffle([...poolOf(set)]);
     if (!set.startsWith('mix-')) return all;
     const out = all.slice(0, Math.min(size, all.length));
@@ -371,14 +417,31 @@ const data = { alias: starAliases(stars as any, (memberData as any).groups, ARTI
     return stats[p];
   }
   const rateOf = (id: string) => { const m = stats.all?.matches?.[sid(id)]; return m && m[1] >= 5 ? pct(m[0], m[1]) : null; };
+  // Ranking order (table and top sets): wins, then 1:1 wins (not the rate: 1 of 1 would beat 40 of 50), then the rate.
+  function ranked(s: Stats, keep: (m: M) => boolean) {
+    const ids = new Set([...Object.keys(s.wins || {}), ...Object.keys(s.matches || {})]);
+    return [...ids].map((i) => byId.get(i)).filter((m): m is M => !!m && keep(m)).map((m) => {
+      const [won, played] = s.matches?.[m.i] ?? [0, 0]; return { m, wins: s.wins?.[m.i] ?? 0, won, played };
+    }).sort((a, b) => b.wins - a.wins || b.won - a.won || pct(b.won, b.played) - pct(a.won, a.played));
+  }
+  // Top sets need the ranking: show each one once it has at least 8 members.
+  function showTop() {
+    let any = false;
+    setBtns.filter((b) => b.dataset.set!.startsWith('top-')).forEach((b) => { const n = poolOf(b.dataset.set!).length; b.hidden = n < 8; any ||= n >= 8; });
+    $('[data-top-row]').hidden = !any;
+    if (set.startsWith('top-')) chooseSize(size);
+  }
 
   // ---------- bracket ----------
   type S = { round: M[]; size: number; next: M[]; byes: M[]; i: number; log: [string, string, number][] };
+  type Ch = { o: string[]; p: string }; // a friend's challenge: bracket order + their picks (hex bits)
+  let order: string[] = [], chal: Ch | null = null;
   let st: S; let hist: string[] = []; let total = 0, done = 0, champ: M | null = null, busy = false;
-  const snap = () => JSON.stringify({ set, size, round: st.round.map((m) => m.i), rsize: st.size, next: st.next.map((m) => m.i), byes: st.byes.map((m) => m.i), i: st.i, log: st.log, done, total, pics });
+  const snap = () => JSON.stringify({ set, size, round: st.round.map((m) => m.i), rsize: st.size, next: st.next.map((m) => m.i), byes: st.byes.map((m) => m.i), i: st.i, log: st.log, done, total, pics, o: order, ch: chal });
   function load(s: string) {
     const o = JSON.parse(s); const g = (a: string[]) => a.map((i) => byId.get(i)!);
     st = { round: g(o.round), size: o.rsize, next: g(o.next), byes: g(o.byes), i: o.i, log: o.log }; done = o.done; total = o.total;
+    order = o.o || []; chal = o.ch || null;
     deal([...st.round, ...st.next, ...st.byes, ...st.log.flatMap((x) => [x[0], x[1]]).map((i) => byId.get(i)!).filter(Boolean)], o.pics || {});
   }
   const saveRun = () => { try { localStorage.setItem(RUN, JSON.stringify({ cur: snap(), hist: hist.slice(-40) })); } catch {} };
@@ -389,13 +452,14 @@ const data = { alias: starAliases(stars as any, (memberData as any).groups, ARTI
     render(true);
     play.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'start' });
   }
-  function begin() {
-    const ms = pool(); const n = ms.length; let sz = 1; while (sz < n) sz *= 2;
+  function begin(fixed?: M[], ch?: Ch) {
+    const ms = fixed ?? pool(); const n = ms.length;
+    order = ms.map((m) => m.i); chal = ch ?? null; $('[data-chal]').hidden = true; let sz = 1; while (sz < n) sz *= 2;
     deal(ms);
     const playing = 2 * (n - sz / 2); // first-round players; the others get a bye
     st = { round: ms.slice(0, playing), size: sz, next: [], byes: ms.slice(playing), i: 0, log: [] };
     total = n - 1; done = 0; hist = []; champ = null;
-    try { localStorage.setItem(KEY, JSON.stringify({ set, size })); } catch {}
+    if (!fixed) try { localStorage.setItem(KEY, JSON.stringify({ set })); } catch {}
     saveRun(); showPlay();
   }
   const roundName = (n: number) => (n === 2 ? T.final : n === 4 ? T.sf : n === 8 ? T.qf : T.round.replace('{n}', String(n)));
@@ -515,7 +579,7 @@ const data = { alias: starAliases(stars as any, (memberData as any).groups, ARTI
       const i = document.createElement('i'), b = document.createElement('b'), s = document.createElement('small');
       i.textContent = ['🥇', '🥈', '🥉'][r]; b.textContent = mName(m); s.textContent = label(m); li.append(i, avatar(m), b, s); pod.append(li);
     }));
-    bracket();
+    bracket(); compare();
     // How fans worldwide crowned this member (all time), before this game is counted.
     const sAll = stats.all, wins = sAll?.wins?.[sid(w.i)] ?? 0, rate = rateOf(w.i);
     $('[data-champ-stat]').textContent = !sAll ? '' : wins ? T.champStat.replace('{c}', String(wins)).replace('{w}', String(pct(wins, sAll.games))).replace('{r}', String(rate ?? '–')) : T.champFirst.replace('{n}', mName(w));
@@ -535,6 +599,37 @@ const data = { alias: starAliases(stars as any, (memberData as any).groups, ARTI
       });
       box.append(ul);
     });
+  }
+  // Replays a bracket from its order: pick(a, b, k) returns the winner of match k. Same rules as begin()/pick() (byes, rounds).
+  function replay(o: string[], pickW: (a: string, b: string, k: number) => string) {
+    const n = o.length; let sz = 1; while (sz < n) sz *= 2;
+    const playing = 2 * (n - sz / 2), log: [string, string, number][] = [], bits: number[] = [];
+    let round = o.slice(0, playing), byes = o.slice(playing), rs = sz;
+    while (round.length) {
+      const next: string[] = [];
+      for (let i = 0; i < round.length; i += 2) { const a = round[i], b = round[i + 1], w = pickW(a, b, log.length); bits.push(w === b ? 1 : 0); log.push([w, w === b ? a : b, rs]); next.push(w); }
+      const all = [...next, ...byes]; byes = [];
+      if (all.length < 2) break;
+      round = all; rs = all.length;
+    }
+    return { log, bits, first: playing / 2 };
+  }
+  const toHex = (b: number[]) => { let h = ''; for (let i = 0; i < b.length; i += 4) h += (b[i] * 8 + (b[i + 1] ?? 0) * 4 + (b[i + 2] ?? 0) * 2 + (b[i + 3] ?? 0)).toString(16); return h; };
+  const bitAt = (h: string, k: number) => (parseInt(h[k >> 2] || '0', 16) >> (3 - (k & 3))) & 1;
+  function compare() {
+    const box = $('[data-cmp]'); box.hidden = !chal; if (!chal || !champ) return;
+    const fr = replay(chal.o, (a, b, k) => (bitAt(chal!.p, k) ? b : a)), me = st.log;
+    const top2 = (log: [string, string, number][]) => [byId.get(log[log.length - 1][0])!, byId.get(log[log.length - 1][1])!];
+    const [fc] = top2(fr.log), same = fc.i === champ.i;
+    $('[data-cmp-v]').textContent = same ? T.cmpSame : T.cmpDiff;
+    const cols = $('[data-cmp-cols]'); cols.replaceChildren();
+    ([[T.cmpMe, top2(me)], [T.cmpFr, top2(fr.log)]] as [string, M[]][]).forEach(([h, ms]) => {
+      const col = document.createElement('div'); const hh = document.createElement('b'); hh.textContent = h; col.append(hh);
+      ms.forEach((m, r) => { const row = document.createElement('p'); row.style.setProperty('--c', color(m)); const nm = document.createElement('span'); nm.textContent = `${['👑', '🥈'][r]} ${mName(m)}`; const sm = document.createElement('small'); sm.textContent = label(m); row.append(avatar(m), nm, sm); col.append(row); });
+      cols.append(col);
+    });
+    let a = 0; for (let k = 0; k < fr.first; k++) if (me[k]?.[0] === fr.log[k][0]) a++;
+    $('[data-cmp-r]').textContent = T.cmpRate.replace('{p}', String(pct(a, fr.first))).replace('{a}', String(a)).replace('{b}', String(fr.first));
   }
   function confetti(c: string) {
     if (reduced) return;
@@ -557,9 +652,22 @@ const data = { alias: starAliases(stars as any, (memberData as any).groups, ARTI
   }
   function shareUrl() {
     const u = new URL(location.href.split('?')[0].split('#')[0]);
-    u.searchParams.set('g', set); if (set.startsWith('mix-')) u.searchParams.set('n', String(size));
+    u.searchParams.set('g', set);
     if (champ) u.searchParams.set('w', champ.i);
     return u.toString();
+  }
+  function chalUrl() {
+    const u = new URL(location.href.split('?')[0].split('#')[0]);
+    u.searchParams.set('g', set);
+    u.searchParams.set('c', order.join('.'));
+    u.searchParams.set('p', toHex(replay(order, (a, b, k) => (st.log[k]?.[0] === b ? b : a)).bits));
+    return u.toString().replace(/%2C|%2E/g, '.');
+  }
+  async function chalShare(btn: HTMLButtonElement) {
+    if (!champ || !order.length) return;
+    const url = chalUrl();
+    try { if (navigator.share) { await navigator.share({ text: T.chMsg, url }); return; } } catch { return; }
+    try { await navigator.clipboard.writeText(`${T.chMsg}\n${url}`); flash(btn, '✅ ' + T.copied); } catch {}
   }
   const flash = (btn: HTMLButtonElement, text: string) => { const t = btn.textContent; btn.textContent = text; setTimeout(() => (btn.textContent = t), 1500); };
   const shareMsg = () => T.shareText.replace('{n}', mName(champ!)).replace('{g}', label(champ!));
@@ -623,11 +731,12 @@ const data = { alias: starAliases(stars as any, (memberData as any).groups, ARTI
     setTimeout(() => URL.revokeObjectURL(a.href), 4000); flash(btn, '✅');
   }
   const sb = $<HTMLButtonElement>('[data-share]'); sb.addEventListener('click', () => share(sb));
+  const cb = $<HTMLButtonElement>('[data-chal-share]'); cb.addEventListener('click', () => chalShare(cb));
   const ib = $<HTMLButtonElement>('[data-img]'); ib.addEventListener('click', () => saveImage(ib));
-  $('[data-again]').addEventListener('click', begin);
+  $('[data-again]').addEventListener('click', () => begin());
   const edit = () => { play.hidden = true; result.hidden = true; setup.hidden = false; stage.hidden = true; setup.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'start' }); };
   $('[data-edit]').addEventListener('click', edit); $('[data-edit2]').addEventListener('click', edit);
-  $('[data-start]').addEventListener('click', begin);
+  $('[data-start]').addEventListener('click', () => begin());
 
   // ---------- ranking ----------
   let period = 'month', shownRows = 20;
@@ -641,10 +750,7 @@ const data = { alias: starAliases(stars as any, (memberData as any).groups, ARTI
     const s = await loadStats(period); const body = $('[data-rank-body]'), note = $('[data-rank-note]'), table = $('[data-rank-table]'), more = $('[data-rank-more]');
     if (!s) { $('#ranking').hidden = true; return; }
     $('#ranking').hidden = false;
-    const ids = new Set([...Object.keys(s.wins || {}), ...Object.keys(s.matches || {})]);
-    const rows = [...ids].map((i) => byId.get(i)).filter((m): m is M => !!m && inFilter(m)).map((m) => {
-      const [won, played] = s.matches?.[m.i] ?? [0, 0]; return { m, wins: s.wins?.[m.i] ?? 0, won, played };
-    }).sort((a, b) => b.wins - a.wins || b.won - a.won || pct(b.won, b.played) - pct(a.won, a.played)); // wins, then 1:1 wins (not the rate: 1 of 1 would beat 40 of 50)
+    const rows = ranked(s, inFilter);
     const winSum = rows.reduce((t, r) => t + r.wins, 0);
     body.replaceChildren();
     rows.slice(0, shownRows).forEach((r, k) => {
@@ -675,12 +781,22 @@ const data = { alias: starAliases(stars as any, (memberData as any).groups, ARTI
     const q = new URLSearchParams(location.search);
     let saved: { set?: string; size?: number } = {};
     try { saved = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch {}
-    size = +(q.get('n') ?? saved.size ?? 16) || 16;
+    // Round of 16 is the default every visit (owner 12-12: 32 feels long); 8/32/64 stay one tap away. Only a ?play=1 link (home box) sets the size.
+    size = (q.get('play') === '1' && +(q.get('n') ?? 0)) || 16;
     // Old /vote/#<group> and #star-<id> links (the fan vote became this game) open that group or star set.
     const hash = decodeURIComponent(location.hash.slice(1));
     const fromHash = hash.startsWith('star-') ? byId.get(`star--${hash.slice(5)}`)?.g.id : hash;
     if (!choose(q.get('g') ?? '') && !(fromHash && choose(fromHash)) && !choose(saved.set ?? '')) choose('mix-girl');
-    const w = byId.get(q.get('w') ?? '');
+    // Friend challenge: same members, same order; their picks are compared at the end (kept hidden until then).
+    const co = (q.get('c') ?? '').split(/[.,]/).filter(Boolean), cp = (q.get('p') ?? '').toLowerCase();
+    const cms = co.map((i) => byId.get(i));
+    if (co.length >= 4 && co.length <= 64 && new Set(co).size === co.length && cms.every(Boolean) && /^[0-9a-f]+$/.test(cp) && cp.length === Math.ceil((co.length - 1) / 4)) {
+      const box = $('[data-chal]');
+      $('[data-chal-t]').textContent = T.chIn.replace('{set}', setName(set)).replace('{n}', String(co.length));
+      box.hidden = false;
+      $('[data-chal-go]').addEventListener('click', () => begin(cms as M[], { o: co, p: cp }));
+    }
+    const w = co.length ? undefined : byId.get(q.get('w') ?? '');
     if (w) { const f = $('[data-friend]'); f.textContent = T.friend.replace('{n}', mName(w)).replace('{g}', label(w)); f.hidden = false; }
     // Unfinished game on this device.
     try {
@@ -695,7 +811,7 @@ const data = { alias: starAliases(stars as any, (memberData as any).groups, ARTI
         } else dropRun();
       }
     } catch { dropRun(); }
-    loadStats('all'); drawRank();
+    loadStats('all').then(showTop); drawRank();
     if (q.get('play') === '1') { withId = q.get('with') ?? ''; history.replaceState(null, '', location.pathname + location.search.replace(/[?&](play|with)=[^&]*/g, '').replace(/^&/, '?')); begin(); }
   })();
 </script>
@@ -707,6 +823,21 @@ const data = { alias: starAliases(stars as any, (memberData as any).groups, ARTI
   .bg-hero h1 { margin: 4px 0 6px; font-size: clamp(1.8rem, 7vw, 2.6rem); }
   .lead { color: var(--muted); margin: 0 auto; max-width: 520px; }
   .bg-friend, .bg-resume { padding: 12px 14px; border-radius: 14px; background: linear-gradient(135deg, #fff5f7, #f3f0ff); font-weight: 800; text-align: center; color: #2a2140; }
+  .bg-chal { display: grid; gap: 10px; justify-items: center; }
+  .bg-chal-h { margin: 0; line-height: 1.45; }
+  .bg-chal .bg-go { margin: 0; }
+  .bg-mini { font-size: .8rem; color: var(--muted); margin: 6px 0 0; line-height: 1.45; }
+  .bg-chal-box { text-align: center; margin: 10px 0 4px; }
+  .bg-chal-box .pri { font: inherit; font-weight: 900; padding: 11px 18px; border: 0; border-radius: 999px; background: linear-gradient(135deg, #ff5f8f, #8a4fe0); color: #fff; cursor: pointer; }
+  .bg-chal-box .bg-mini { max-width: 460px; margin: 8px auto 0; }
+  .bg-cmp { border: 2px solid var(--c, var(--accent)); border-radius: 18px; padding: 14px; margin: 12px 0; background: var(--panel); text-align: center; }
+  .bg-cmp-v { font-weight: 900; font-size: 1.1rem; margin: 0 0 10px; }
+  .bg-cmp-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; text-align: left; }
+  .bg-cmp-cols > :global(div) { display: grid; gap: 8px; align-content: start; }
+  .bg-cmp-cols :global(p) { display: grid; grid-template-columns: auto 1fr; column-gap: 8px; align-items: center; margin: 0; }
+  .bg-cmp-cols :global(p .av) { grid-row: span 2; }
+  .bg-cmp-cols :global(p span) { font-weight: 800; line-height: 1.2; } .bg-cmp-cols :global(p small) { color: var(--muted); font-size: .78rem; }
+  .bg-cmp-r { margin: 10px 0 0; font-weight: 700; }
   .bg-resume button { font: inherit; font-size: .85rem; font-weight: 800; padding: 6px 12px; border-radius: 999px; border: 0; background: var(--accent); color: #fff; cursor: pointer; margin-left: 4px; }
   .bg-resume button + button { background: transparent; color: #6b6380; }
   .bg-box { scroll-margin-top: 110px; border: 1px solid var(--line); border-radius: 22px; padding: 18px; background: var(--panel); box-shadow: var(--shadow); margin-top: 14px; }

@@ -1,3 +1,168 @@
 {
- "_note": "Bias world cup members still without a photo. tools/fetch_bias_photos.py (GitHub Actions: bias-photos.yml, runs when this file changes on a claude/* branch or by hand) takes `file` or searches Commons by `names` + `group` (title must not name another member), keeps only free licences, saves public/photos/cc-bias-*.webp and moves the item to bias-photos.json. Check every new photo by eye. Items left here show a name card."
+ "_note": "Bias world cup members still without a photo. tools/fetch_bias_photos.py (GitHub Actions: bias-photos.yml, runs when this file changes on a claude/* branch or by hand) takes `file` or searches Commons by `names` + `group` (title must not name another member), keeps only free licences, saves public/photos/cc-bias-*.webp and moves the item to bias-photos.json. Check every new photo by eye. Items left here show a name card.",
+ "nct-dream--renjun": {
+  "names": [
+   "Renjun",
+   "런쥔"
+  ],
+  "group": [
+   "NCT Dream",
+   "NCT DREAM",
+   "NCT"
+  ],
+  "exclude": [
+   "Jeno",
+   "Haechan",
+   "Jaemin",
+   "Chenle",
+   "Jisung"
+  ]
+ },
+ "nct-dream--jeno": {
+  "names": [
+   "Jeno",
+   "제노"
+  ],
+  "group": [
+   "NCT Dream",
+   "NCT DREAM",
+   "NCT"
+  ],
+  "exclude": [
+   "Renjun",
+   "Haechan",
+   "Jaemin",
+   "Chenle",
+   "Jisung"
+  ]
+ },
+ "nct-dream--haechan": {
+  "names": [
+   "Haechan",
+   "해찬"
+  ],
+  "group": [
+   "NCT Dream",
+   "NCT DREAM",
+   "NCT"
+  ],
+  "exclude": [
+   "Renjun",
+   "Jeno",
+   "Jaemin",
+   "Chenle",
+   "Jisung"
+  ]
+ },
+ "nct-dream--jaemin": {
+  "names": [
+   "Jaemin",
+   "재민"
+  ],
+  "group": [
+   "NCT Dream",
+   "NCT DREAM",
+   "NCT"
+  ],
+  "exclude": [
+   "Renjun",
+   "Jeno",
+   "Haechan",
+   "Chenle",
+   "Jisung"
+  ]
+ },
+ "nct-dream--chenle": {
+  "names": [
+   "Chenle",
+   "천러"
+  ],
+  "group": [
+   "NCT Dream",
+   "NCT DREAM",
+   "NCT"
+  ],
+  "exclude": [
+   "Renjun",
+   "Jeno",
+   "Haechan",
+   "Jaemin",
+   "Jisung"
+  ]
+ },
+ "nct-dream--jisung": {
+  "names": [
+   "Jisung",
+   "지성"
+  ],
+  "group": [
+   "NCT Dream",
+   "NCT DREAM",
+   "NCT"
+  ],
+  "exclude": [
+   "Renjun",
+   "Jeno",
+   "Haechan",
+   "Jaemin",
+   "Chenle"
+  ]
+ },
+ "i-dle--miyeon": {
+  "names": [
+   "Miyeon",
+   "미연"
+  ],
+  "group": [
+   "i-dle",
+   "I-dle",
+   "(G)I-dle",
+   "(G)I-DLE",
+   "GIDLE"
+  ],
+  "exclude": [
+   "Minnie",
+   "Soyeon",
+   "Yuqi",
+   "Shuhua"
+  ]
+ },
+ "i-dle--soyeon": {
+  "names": [
+   "Soyeon",
+   "소연"
+  ],
+  "group": [
+   "i-dle",
+   "I-dle",
+   "(G)I-dle",
+   "(G)I-DLE",
+   "GIDLE"
+  ],
+  "exclude": [
+   "Miyeon",
+   "Minnie",
+   "Yuqi",
+   "Shuhua"
+  ]
+ },
+ "babymonster--rami": {
+  "names": [
+   "Rami",
+   "라미"
+  ],
+  "group": [
+   "BABYMONSTER",
+   "BabyMonster",
+   "Babymonster"
+  ],
+  "exclude": [
+   "Ruka",
+   "Pharita",
+   "Asa",
+   "Ahyeon",
+   "Rora",
+   "Chiquita"
+  ]
+ }
 }

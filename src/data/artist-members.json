@@ -522,11 +522,287 @@
    }
   ],
   "cortis": [
-   {"name": "James", "ko": "제임스", "born": "2005-10-14"},
-   {"name": "Juhoon", "ko": "주훈", "born": "2008-01-03"},
-   {"name": "Martin", "ko": "마틴", "born": "2008-03-20"},
-   {"name": "Seonghyeon", "ko": "성현", "born": "2009-01-13"},
-   {"name": "Keonho", "ko": "건호", "born": "2009-02-14"}
+   {
+    "name": "James",
+    "ko": "제임스",
+    "born": "2005-10-14"
+   },
+   {
+    "name": "Juhoon",
+    "ko": "주훈",
+    "born": "2008-01-03"
+   },
+   {
+    "name": "Martin",
+    "ko": "마틴",
+    "born": "2008-03-20"
+   },
+   {
+    "name": "Seonghyeon",
+    "ko": "성현",
+    "born": "2009-01-13"
+   },
+   {
+    "name": "Keonho",
+    "ko": "건호",
+    "born": "2009-02-14"
+   }
+  ],
+  "nct-127": [
+   {
+    "name": "Johnny",
+    "ko": "쟈니",
+    "born": "1995-02-09"
+   },
+   {
+    "name": "Taeyong",
+    "ko": "태용",
+    "born": "1995-07-01"
+   },
+   {
+    "name": "Yuta",
+    "ko": "유타",
+    "born": "1995-10-26"
+   },
+   {
+    "name": "Doyoung",
+    "ko": "도영",
+    "born": "1996-02-01"
+   },
+   {
+    "name": "Jaehyun",
+    "ko": "재현",
+    "born": "1997-02-14"
+   },
+   {
+    "name": "Jungwoo",
+    "ko": "정우",
+    "born": "1998-02-19"
+   },
+   {
+    "name": "Haechan",
+    "ko": "해찬",
+    "born": "2000-06-06"
+   }
+  ],
+  "nct-dream": [
+   {
+    "name": "Renjun",
+    "ko": "런쥔",
+    "born": "2000-03-23"
+   },
+   {
+    "name": "Jeno",
+    "ko": "제노",
+    "born": "2000-04-23"
+   },
+   {
+    "name": "Haechan",
+    "ko": "해찬",
+    "born": "2000-06-06"
+   },
+   {
+    "name": "Jaemin",
+    "ko": "재민",
+    "born": "2000-08-13"
+   },
+   {
+    "name": "Chenle",
+    "ko": "천러",
+    "born": "2001-11-22"
+   },
+   {
+    "name": "Jisung",
+    "ko": "지성",
+    "born": "2002-02-05"
+   }
+  ],
+  "riize": [
+   {
+    "name": "Shotaro",
+    "ko": "쇼타로",
+    "born": "2000-11-25"
+   },
+   {
+    "name": "Eunseok",
+    "ko": "은석",
+    "born": "2001-03-19"
+   },
+   {
+    "name": "Sungchan",
+    "ko": "성찬",
+    "born": "2001-09-13"
+   },
+   {
+    "name": "Wonbin",
+    "ko": "원빈",
+    "born": "2002-03-02"
+   },
+   {
+    "name": "Sohee",
+    "ko": "소희",
+    "born": "2003-11-21"
+   },
+   {
+    "name": "Anton",
+    "ko": "앤톤",
+    "born": "2004-03-21"
+   }
+  ],
+  "boynextdoor": [
+   {
+    "name": "Sungho",
+    "ko": "성호",
+    "born": "2003-09-04"
+   },
+   {
+    "name": "Riwoo",
+    "ko": "리우",
+    "born": "2003-10-22"
+   },
+   {
+    "name": "Jaehyun",
+    "ko": "명재현",
+    "born": "2003-12-04"
+   },
+   {
+    "name": "Taesan",
+    "ko": "태산",
+    "born": "2004-08-10"
+   },
+   {
+    "name": "Leehan",
+    "ko": "이한",
+    "born": "2004-10-20"
+   },
+   {
+    "name": "Woonhak",
+    "ko": "운학",
+    "born": "2006-11-29"
+   }
+  ],
+  "i-dle": [
+   {
+    "name": "Miyeon",
+    "ko": "미연",
+    "born": "1997-01-31"
+   },
+   {
+    "name": "Minnie",
+    "ko": "민니",
+    "born": "1997-10-23"
+   },
+   {
+    "name": "Soyeon",
+    "ko": "소연",
+    "born": "1998-08-26"
+   },
+   {
+    "name": "Yuqi",
+    "ko": "우기",
+    "born": "1999-09-23"
+   },
+   {
+    "name": "Shuhua",
+    "ko": "슈화",
+    "born": "2000-01-06"
+   }
+  ],
+  "red-velvet": [
+   {
+    "name": "Irene",
+    "ko": "아이린",
+    "born": "1991-03-29"
+   },
+   {
+    "name": "Seulgi",
+    "ko": "슬기",
+    "born": "1994-02-10"
+   },
+   {
+    "name": "Wendy",
+    "ko": "웬디",
+    "born": "1994-02-21"
+   },
+   {
+    "name": "Joy",
+    "ko": "조이",
+    "born": "1996-09-03"
+   },
+   {
+    "name": "Yeri",
+    "ko": "예리",
+    "born": "1999-03-05"
+   }
+  ],
+  "stayc": [
+   {
+    "name": "Sumin",
+    "ko": "수민",
+    "born": "2001-03-13"
+   },
+   {
+    "name": "Sieun",
+    "ko": "시은",
+    "born": "2001-08-01"
+   },
+   {
+    "name": "Isa",
+    "ko": "아이사",
+    "born": "2002-01-23"
+   },
+   {
+    "name": "Seeun",
+    "ko": "세은",
+    "born": "2003-06-14"
+   },
+   {
+    "name": "Yoon",
+    "ko": "윤",
+    "born": "2004-04-14"
+   },
+   {
+    "name": "J",
+    "ko": "재이",
+    "born": "2004-12-09"
+   }
+  ],
+  "babymonster": [
+   {
+    "name": "Ruka",
+    "ko": "루카",
+    "born": "2002-03-20"
+   },
+   {
+    "name": "Pharita",
+    "ko": "파리타",
+    "born": "2005-08-26"
+   },
+   {
+    "name": "Asa",
+    "ko": "아사",
+    "born": "2006-04-17"
+   },
+   {
+    "name": "Ahyeon",
+    "ko": "아현",
+    "born": "2007-04-11"
+   },
+   {
+    "name": "Rami",
+    "ko": "라미",
+    "born": "2007-10-17"
+   },
+   {
+    "name": "Rora",
+    "ko": "로라",
+    "born": "2008-08-14"
+   },
+   {
+    "name": "Chiquita",
+    "ko": "치키타",
+    "born": "2009-02-17"
+   }
   ]
  }
 }
