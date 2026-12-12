@@ -1,0 +1,15 @@
+---
+/** Where the name comes from (owner 12-12): K = Korea, chingu (친구) = friend → your Korean friend. Used on the home hero and in the footer. */
+import { mk } from '../i18n/tr';
+import type { Lang } from '../i18n/ui';
+interface Props { lang: Lang; class?: string }
+const { lang, class: cls } = Astro.props; const tx = mk(lang);
+---
+<p class:list={['bname', cls]}><span class="bname-part"><b>K</b> {tx('Korea', 'Korea(한국)')}</span><span class="bname-part"><span class="bname-op" aria-hidden="true">+</span> <b>chingu</b> 친구{lang !== 'ko' && <> {tx('“friend”', '')}</>}</span><span class="bname-part"><span class="bname-op" aria-hidden="true">=</span> <strong>{tx('your Korean friend', '여러분의 한국인 친구')}</strong></span></p>
+<style>
+  .bname { display:flex; flex-wrap:wrap; align-items:center; gap:4px 8px; margin:0; font-size:.86rem; line-height:1.5; color: var(--muted); }
+  .bname-part { display:inline-flex; align-items:baseline; gap:5px; white-space:nowrap; }
+  .bname-part b { color: var(--accent); font-weight:800; letter-spacing:-.01em; }
+  .bname-op { font-weight:700; color:#b9b1b6; }
+  .bname strong { color: var(--text); font-weight:700; white-space:nowrap; }
+</style>
