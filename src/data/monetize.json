@@ -1,0 +1,9 @@
+{
+ "_how": "Rewarded video ads (opt-in 'watch an ad for coins' buttons in games). OFF until 'provider' is set. Supported: 'adsense-h5' = Google AdSense H5 Games Ads (Ad Placement API, adBreak type 'reward'); it uses the site's existing AdSense client (ADSENSE_CLIENT in src/i18n/ui.ts) but the site must first be approved for the H5 Games Ads beta in AdSense (apply via Google's H5 Games Ads form). 'test': true adds data-adbreak-test=\"on\" to the AdSense script (Google's test ads; never leave on in production). The button only appears when Google has an ad ready (beforeReward), so no empty button is ever shown. Ko-fi link: SUPPORT_URL in src/i18n/ui.ts.",
+ "rewarded": {
+  "provider": "",
+  "test": false,
+  "coins": 50,
+  "perDay": 3
+ }
+}

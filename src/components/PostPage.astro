@@ -19,6 +19,7 @@ import QuickAnswer from './QuickAnswer.astro';
 import faqs from '../data/faqs.json';
 import places from '../data/places.json';
 import AffiliateBox from './AffiliateBox.astro';
+import RecoCards from './RecoCards.astro';
 import PostDeals from './PostDeals.astro';
 import GameMission from './GameMission.astro';
 import MiniQuiz from './MiniQuiz.astro';
@@ -214,6 +215,8 @@ const favGroup = [...(idolGroups as any)['boy-groups'], ...(idolGroups as any)['
     {affBox === 'travel' && <AffiliateBox lang={lang} group="travel" />}
     {affBox === 'learn' && <AffiliateBox lang={lang} group="learn" />}
     {affBox === 'shopping' && <AffiliateBox lang={lang} group="shopping" />}
+    {/* Guides with no affiliate box yet (filming-location guides, Europe trip guides): compact trip picks instead (still one box). */}
+    {!affBox && !showOY && (d.category === 'dramas' || d.category === 'travel') && <RecoCards lang={lang} where="post" keys={['esim', 'tours', 'hotels']} />}
     {/* One-tap fan vote right after the article (participation, 12-09): no sign-in, rank shows at once. */}
     {['idols', 'music'].includes(d.category) && <FanBox lang={lang} slug={slug} live={livePosts} />}
     {/* Trainee mission card for travel / K-pop posts: the reader has finished the article, offer the game. */}

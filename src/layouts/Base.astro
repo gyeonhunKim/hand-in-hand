@@ -71,6 +71,9 @@ const nav: { key: string; to: string; emoji?: string; en?: string; ko?: string; 
   { key: 'learn', to: 'learn/' },
 ];
 import BrandMark from '../components/BrandMark.astro';
+import monetize from '../data/monetize.json';
+// H5 Games Ads test mode (rewarded buttons): Google serves test ads only while this is on (src/data/monetize.json).
+const adbreakTest = monetize.rewarded.provider === 'adsense-h5' && monetize.rewarded.test ? 'on' : undefined;
 import BrandName from '../components/BrandName.astro';
 ---
 <!doctype html>
@@ -105,7 +108,7 @@ import BrandName from '../components/BrandName.astro';
   <link rel="icon" href={`${import.meta.env.BASE_URL}favicon-32.png`} type="image/png" sizes="32x32" />
   <link rel="apple-touch-icon" href={`${import.meta.env.BASE_URL}apple-touch-icon.png`} />
   {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
-  {import.meta.env.PROD && <script async is:inline src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT}`} crossorigin="anonymous"></script>}
+  {import.meta.env.PROD && <script async is:inline data-adbreak-test={adbreakTest} src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT}`} crossorigin="anonymous"></script>}
   {import.meta.env.PROD && (
     <script is:inline>
       // Cookie-free page view count (no IP stored; see /privacy/). The owner's browser is skipped: /admin/ sets kchingu-nostats (older owner browsers have kchingu-admin-keep).
@@ -257,8 +260,10 @@ import BrandName from '../components/BrandName.astro';
   <footer class="site-footer">
     <div class="wrap">
       <div class="fbrand"><a class="flogo" href={href(lang)} aria-label="KChingu"><BrandMark size={22} /><span><span class="k">K</span>Chingu</span></a><BrandName lang={lang} class="fname" /></div>
-      <p class="fmore"><a href={href(navLang, 'seoul/')}>{tx('Seoul', '서울')}</a> · <a href={href(navLang, 'busan/')}>{tx('Busan', '부산')}</a> · <a href={href(navLang, 'jeju/')}>{tx('Jeju', '제주')}</a> · <a href={href(navLang, 'trip-planner/')}>{tx('Trip planner', '여행 플래너')}</a> · <a href={href(navLang, 'topics/kpop/')}>{t.topics.kpop}</a> · <a href={href(navLang, 'learn/')}>{t.topics.learn}</a> · <a href={href(navLang, 'kpop-bias-game/')}>{tx('Bias world cup', '최애 월드컵')}</a> · <a href={href(navLang, 'concerts/')}>{tx('Concerts', '콘서트')}</a> · <a href={href(navLang, 'updates/')}>🆕 {tx("What's new", '업데이트')}</a></p>
-      <p class="flegal"><a href={href(navLang, 'about/')}>{t.about}</a> · <a href={href(navLang, 'correct/')}>{t.topics.correct}</a> · <a href={href(navLang, 'privacy/')}>{tx('Privacy', '개인정보')}</a> · © {new Date().getFullYear()} {SITE_NAME}</p>
+      <p class="fmore"><a href={href(navLang, 'seoul/')}>{tx('Seoul', '서울')}</a> · <a href={href(navLang, 'busan/')}>{tx('Busan', '부산')}</a> · <a href={href(navLang, 'jeju/')}>{tx('Jeju', '제주')}</a> · <a href={href(navLang, 'trip-planner/')}>{tx('Trip planner', '여행 플래너')}</a> · <a href={href(navLang, 'topics/kpop/')}>{t.topics.kpop}</a> · <a href={href(navLang, 'learn/')}>{t.topics.learn}</a> · <a href={href(navLang, 'kpop-bias-game/')}>{tx('Bias world cup', '최애 월드컵')}</a> · <a href={href(navLang, 'concerts/')}>{tx('Concerts', '콘서트')}</a> · <a href={href(navLang, 'correct/')}>{t.topics.correct}</a> · <a href={href(navLang, 'updates/')}>🆕 {tx("What's new", '업데이트')}</a></p>
+      {/* Trust links (ad network review, 12-12): about, contact, privacy, terms, affiliate disclosure, always on one short row. */}
+      <nav class="flegal" aria-label={tx('Site information', '사이트 정보')}><a href={href(navLang, 'about/')}>{t.about}</a> · <a href={href(navLang, 'contact/')}>{tx('Contact', '문의하기')}</a> · <a href={href(navLang, 'privacy/')}>{tx('Privacy policy', '개인정보처리방침')}</a> · <a href={href(navLang, 'terms/')}>{tx('Terms of use', '이용약관')}</a> · <a href={href(navLang, 'affiliate-disclosure/')}>{tx('Affiliate disclosure', '제휴 마케팅 고지')}</a></nav>
+      <p class="flegal">© {new Date().getFullYear()} {SITE_NAME}</p>
     </div>
   </footer>
   <script>
@@ -531,7 +536,7 @@ import BrandName from '../components/BrandName.astro';
   .site-footer p { margin:0; }
   .site-footer .fmore { max-width:760px; margin:0 auto 6px; }
   .site-footer a { white-space:nowrap; }
-  .site-footer .flegal { font-size:.75rem; }
+  .site-footer .flegal { font-size:.75rem; margin:0; }
   .site-footer .flegal a { color:var(--muted); }
   .site-footer img { width:56px; height:auto; }
   .fbrand { display:flex; flex-direction:column; align-items:center; gap:6px; margin:4px 0 14px; padding-bottom:14px; border-bottom:1px solid var(--line); }
