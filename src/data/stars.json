@@ -671,6 +671,22 @@
       }
     },
     {
+      "id": "song-hye-kyo",
+      "name": "Song Hye-kyo",
+      "ko": "송혜교",
+      "type": "actor",
+      "en_known": "The Glory",
+      "ko_known": "더 글로리",
+      "photo": {
+        "src": "/photos/cc-act-song-hye-kyo-2025.webp",
+        "author": "K-POPIT 케이팝잇",
+        "file": "https://commons.wikimedia.org/wiki/File:Song_Hye_Kyo_2025_송혜교_01.jpg",
+        "licence": "CC BY 3.0",
+        "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+        "year": "2025"
+      }
+    },
+    {
       "id": "kim-go-eun",
       "name": "Kim Go-eun",
       "ko": "김고은",
