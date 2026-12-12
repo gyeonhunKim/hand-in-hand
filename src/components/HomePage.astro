@@ -70,28 +70,39 @@ import BrandName from './BrandName.astro';
   { '@type': 'Organization', '@id': 'https://kchingu.net/#org', name: 'KChingu', url: 'https://kchingu.net/', logo: 'https://kchingu.net/logo-512.png',
     knowsAbout: ['K-pop', 'Korea travel', 'Korean language', 'K-dramas', 'Seoul'] },
 ] }}>
-  <HomeWorldCup lang={lang} />
-  <HomeTrainee lang={lang} />
+  <!-- First screen (12-12): who we are in one line + two CTAs only, so a first-time visitor knows where to tap in 3 seconds.
+       The bias world cup (best-performing block) follows right under it; the 4 guide doors are CTA 2's target (#guides). -->
   <section class="hero">
     <div class="htext">
-    <h1>{ja ? <>推しみたいに、<span class="nw">韓国を旅しよう</span></> : lang === 'zh' ? <>像你的偶像一樣，<span class="nw">去韓國旅行</span></> : lang === 'id' ? <>Jelajahi Korea seperti <span class="nw">idola K-pop favoritmu</span></> : lang === 'hu' ? <>Fedezd fel Koreát úgy, mint <span class="nw">kedvenc K-pop sztárjaid</span></> : lang === 'es' ? <>Vive Corea como tus <span class="nw">estrellas del K-pop</span></> : lang === 'de' ? <>Erlebe Korea wie deine <span class="nw">liebsten K-Pop-Stars</span></> : en ? <>Experience Korea like your <span class="nw">favorite K-pop stars</span></> : <>최애처럼, <span class="nw">한국을 여행해 보세요</span></>}</h1>
     <BrandName lang={lang} class="hname" />
+    <h1>{ja ? <>推しみたいに、<span class="nw">韓国を旅しよう</span></> : lang === 'zh' ? <>像你的偶像一樣，<span class="nw">去韓國旅行</span></> : lang === 'id' ? <>Jelajahi Korea seperti <span class="nw">idola K-pop favoritmu</span></> : lang === 'hu' ? <>Fedezd fel Koreát úgy, mint <span class="nw">kedvenc K-pop sztárjaid</span></> : lang === 'es' ? <>Vive Corea como tus <span class="nw">estrellas del K-pop</span></> : lang === 'de' ? <>Erlebe Korea wie deine <span class="nw">liebsten K-Pop-Stars</span></> : en ? <>Experience Korea like your <span class="nw">favorite K-pop stars</span></> : <>최애처럼, <span class="nw">한국을 여행해 보세요</span></>}</h1>
     <p class="lead">{tx('A Korean friend shows you the cafés, stages and streets from K-pop and K-dramas, and how to get there.', 'K-pop과 K-드라마 속 카페, 무대, 거리를 한국인 친구가 가는 법까지 알려 줘요.')}</p>
+    <div class="hcta">
+      <a class="hbtn game" href={href(lang, 'kpop-trainee/')} data-hcta-game data-t-cont={`🎤 ${tx('Continue my trainee', '내 연습생 이어 키우기')}`}><span data-hcta-label>🎤 {tx('Start the K-pop trainee game', 'K팝 연습생 키우기 바로 시작')}</span><small>{tx('Free · no sign-up · plays in your browser', '무료 · 가입 없이 브라우저에서 바로')}</small></a>
+      <a class="hbtn guide" href="#guides"><span>🗺️ {tx('Korea travel & K-pop places guide', '한국 여행 & K-pop 성지 가이드 보기')}</span><small>{tx('Idol spots, drama locations, events, trip plans', '아이돌 명소 · 드라마 촬영지 · 이벤트 · 여행 계획')}</small></a>
+    </div>
     </div>
     <figure class="crew"><img src="/stickers/mascot/group.webp" alt={tx('The KChingu crew: four illustrated friends with a lightstick, tote bags and street food', 'KChingu 친구들: 응원봉, 에코백, 길거리 음식을 든 일러스트 캐릭터 넷')} width="456" height="360" loading="eager" decoding="async" /></figure>
   </section>
-  <NowBox lang={lang} />
+  <script>
+    // Returning players (game save in this browser) get "Continue" instead of "Start". Only checks that a save exists, so it survives save-format changes.
+    const b = document.querySelector<HTMLElement>('[data-hcta-game]');
+    try { if (b && localStorage.getItem('kc-trainee')) b.querySelector('[data-hcta-label]')!.textContent = b.dataset.tCont || ''; } catch {}
+  </script>
+  <HomeWorldCup lang={lang} />
 
+  <h2 class="ghead" id="guides">{tx('Korea travel & K-pop places', '한국 여행 & K-pop 성지')}</h2>
   <nav class="doors" aria-label={tx('Main sections', '주요 메뉴')}>
     {doors.map((d, i) => (
       <a class={`door ${d.key}`} href={href(lang, d.to)}>
-                <img src={small(d.img)} alt="" loading="eager" fetchpriority={i === 0 ? 'high' : undefined} decoding="async" width="600" height="400" />
+                <img src={small(d.img)} alt="" loading="lazy" decoding="async" width="600" height="400" />
         <span class="shade"></span>
         <span class="dtext"><strong>{d.name}</strong><span>{d.text}</span></span>
       </a>
     ))}
   </nav>
   <p class="pcredit">{ktoCredit(doors.map((d) => d.img), lang)}</p>
+  <NowBox lang={lang} />
   <FavHome lang={lang} />
   <TodayStrip lang={lang} />
   <TripCartHome lang={lang} />
@@ -133,6 +144,15 @@ import BrandName from './BrandName.astro';
       <div class="srow">{seriesRow.map((x) => <a href={href(lang, x.to)}>{x.icon} {x.name} <i>{x.n}</i></a>)}</div>
     </section>
   )}
+
+  <!-- Come-back hook (12-12), last block before the footer: the trainee game banner (shows a returning player's own trainee)
+       + the existing weekly "my groups' news" email (opt-in on /me/, Google sign-in; no new mail service). -->
+  <section class="comeback" aria-labelledby="cb-h">
+    <h2 id="cb-h">{tx('See you tomorrow? 👋', '내일 또 만나요 👋')}</h2>
+    <p class="cb-sub">{tx('Your trainee is saved in this browser, so you can pick up where you left off.', '연습생은 이 브라우저에 저장돼요. 다음에 와도 그대로 이어서 키울 수 있어요.')}</p>
+    <HomeTrainee lang={lang} />
+    <a class="cb-mail" href={href(lang, 'me/')}>📬 {tx('Get your favourite groups’ news by email every Monday', '최애 그룹 소식, 매주 월요일 이메일로 받기')} <span aria-hidden="true">→</span></a>
+  </section>
 
   <SpeakScript />
 </Base>
@@ -284,17 +304,36 @@ import BrandName from './BrandName.astro';
 </style>
 
 <style>
-  .hero { margin:34px 0 18px; display:flex; align-items:center; gap:18px 28px; }
+  .hero { margin:26px 0 18px; display:flex; align-items:center; gap:18px 28px; }
   .hero .htext { max-width:720px; flex:1 1 auto; }
   .crew { margin:0; flex:0 0 auto; position:relative; width:min(300px,32vw); }
   .crew img { width:100%; height:auto; display:block; filter:drop-shadow(0 6px 14px rgba(0,0,0,.12)); }
   .crew figcaption { position:absolute; right:0; bottom:-4px; font-size:.62rem; font-weight:700; color:var(--muted); background:rgba(255,255,255,.85); padding:1px 7px; border-radius:999px; }
-  @media (max-width:640px) { .hero { flex-direction:column; align-items:flex-start; margin-bottom:12px; } .crew { display:none; } } /* owner 12-08: mobile shows the 'Korea now' box instead of the mascot */
+  @media (max-width:640px) { .hero { flex-direction:column; align-items:stretch; margin:16px 0 14px; } .crew { display:none; } } /* mobile: no mascot, the CTAs fill the first screen */
   .sicon { position:relative; display:inline-flex; align-items:center; align-self:center; }
   .sicon img { width:44px; height:44px; object-fit:contain; display:block; }
-  .hero h1 { margin:0 0 8px; font-size: clamp(1.8rem, 4.6vw, 2.7rem); line-height:1.2; }
-  .lead { color: var(--muted); font-size:1.05rem; margin:0; }
-  .hero :global(.hname) { margin:0 0 10px; }
+  .hero h1 { margin:0 0 8px; font-size: clamp(1.65rem, 4.6vw, 2.7rem); line-height:1.2; letter-spacing:-.015em; text-wrap:balance; }
+  .lead { color: var(--muted); font-size:1.05rem; line-height:1.55; margin:0; }
+  .hero :global(.hname) { margin:0 0 8px; }
+  /* Two CTAs (12-12): big, full-width thumb targets on phones, side by side on wider screens. */
+  .hcta { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-top:18px; max-width:640px; }
+  .hbtn { display:flex; flex-direction:column; justify-content:center; gap:2px; min-height:60px; padding:10px 18px; border-radius:16px; text-decoration:none; font-weight:900; font-size:1.02rem; line-height:1.25; transition:transform .15s, filter .15s; -webkit-tap-highlight-color:transparent; }
+  .hbtn small { font-weight:600; font-size:.78rem; opacity:.85; }
+  .hbtn.game { color:#fff; background:linear-gradient(135deg, #ff5fa2, #a46bff); box-shadow:0 6px 18px rgba(255,95,162,.35); }
+  .hbtn.guide { color:var(--text); background:var(--card, #fff); border:2px solid var(--text); }
+  .hbtn:hover { transform:translateY(-1px); filter:brightness(1.05); }
+  .hbtn:active { transform:scale(.98); }
+  .hbtn:focus-visible { outline:3px solid var(--accent); outline-offset:2px; }
+  @media (max-width:640px) { .hcta { grid-template-columns:1fr; margin-top:16px; } .hbtn { min-height:58px; } .lead { font-size:1rem; } }
+  @media (prefers-reduced-motion: reduce) { .hbtn { transition:none; } .hbtn:hover, .hbtn:active { transform:none; } }
+  html { scroll-behavior:smooth; } @media (prefers-reduced-motion: reduce) { html { scroll-behavior:auto; } }
+  .ghead { margin:30px 0 12px; font-size:1.35rem; scroll-margin-top:72px; }
+  /* Come-back block at the end of the page */
+  .comeback { margin-top:44px; padding:20px 18px 18px; border-radius:20px; background:linear-gradient(135deg, #fff0f7, #f3edff); border:1px solid var(--line); }
+  .comeback h2 { margin:0 0 4px; font-size:1.35rem; }
+  .cb-sub { margin:0 0 6px; color:var(--muted); font-size:.95rem; line-height:1.5; }
+  .cb-mail { display:flex; align-items:center; justify-content:center; gap:8px; min-height:48px; margin-top:10px; padding:10px 16px; border-radius:14px; border:1.5px solid var(--line); background:var(--card, #fff); color:var(--text); font-weight:800; font-size:.95rem; text-align:center; text-decoration:none; }
+  .cb-mail:hover { border-color:var(--accent); color:var(--accent); }
   .nw { white-space:nowrap; }
   .doors { display:grid; grid-template-columns: repeat(4, 1fr); gap:12px; }
   .door { position:relative; display:block; aspect-ratio: 4 / 5; border-radius: var(--radius); overflow:hidden; text-decoration:none; color:#fff; background:#222; }
@@ -340,6 +379,17 @@ import BrandName from './BrandName.astro';
   .ptabs button[aria-selected="true"] { background: var(--text); color: #fff; border-color: var(--text); }
   @media (max-width: 900px) { .doors { grid-template-columns: repeat(2, 1fr); } }
   @media (max-width: 520px) { .door { aspect-ratio: 1 / 1; } .shade { background: linear-gradient(180deg, rgba(0,0,0,0) 25%, rgba(10,8,14,.85) 100%); } .dtext { left:12px; right:12px; bottom:10px; } .dtext strong { font-size:1.1rem; line-height:1.2; } .dtext span { display:none; } }
+  /* Phones (12-12): 44px+ touch targets, roomier list rows, slightly smaller section titles. */
+  @media (max-width:640px) {
+    .pmode button, .ptabs button { min-height:44px; padding:8px 16px; }
+    .series .srow a { min-height:44px; padding:8px 16px; }
+    .see { display:inline-flex; align-items:center; min-height:44px; padding:0 4px; }
+    .elist a { padding:12px 14px; font-size:.95rem; }
+    .popular :global(li) { padding:12px; }
+    .shead h2 { font-size:1.3rem; }
+    .dsec { margin-top:36px; }
+    :global(.nb-tab), :global(.nb-mon) { min-height:44px; }
+  }
   /* Europe: smaller on purpose (owner 12-06): a short title list, no big cards. */
   .dsec.small h2 { font-size: 1.15rem; }
   .dsec.small .sub { display: none; }
