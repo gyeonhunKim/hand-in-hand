@@ -108,44 +108,6 @@
    "Chenle"
   ]
  },
- "i-dle--miyeon": {
-  "names": [
-   "Miyeon",
-   "미연"
-  ],
-  "group": [
-   "i-dle",
-   "I-dle",
-   "(G)I-dle",
-   "(G)I-DLE",
-   "GIDLE"
-  ],
-  "exclude": [
-   "Minnie",
-   "Soyeon",
-   "Yuqi",
-   "Shuhua"
-  ]
- },
- "i-dle--soyeon": {
-  "names": [
-   "Soyeon",
-   "소연"
-  ],
-  "group": [
-   "i-dle",
-   "I-dle",
-   "(G)I-dle",
-   "(G)I-DLE",
-   "GIDLE"
-  ],
-  "exclude": [
-   "Miyeon",
-   "Minnie",
-   "Yuqi",
-   "Shuhua"
-  ]
- },
  "babymonster--rami": {
   "names": [
    "Rami",
