@@ -63,7 +63,7 @@ export async function dressed(g: 'f' | 'm', frame: Frame, colors: { top: string;
   const key = `${g}|${set}|${frame}|${colors.top}|${colors.bottom}|${colors.shoes}|${acc}`;
   if (cache.has(key)) return cache.get(key)!;
   const img = await loadImg(`${BASE}${g}-${set ? set + '-' : ''}${frame}.png`);
-  const pad = 8;
+  const pad = Math.round(img.height / 14);
   const c = document.createElement('canvas'); c.width = img.width + pad * 2; c.height = img.height + pad;
   const x = c.getContext('2d')!; x.imageSmoothingEnabled = false; x.drawImage(img, pad, pad);
   const id = x.getImageData(0, 0, c.width, c.height), d = id.data, H = c.height;
@@ -74,10 +74,19 @@ export async function dressed(g: 'f' | 'm', frame: Frame, colors: { top: string;
     const [h, s, l] = rgbHsl(d[p] / 255, d[p + 1] / 255, d[p + 2] / 255);
     const y = (p / 4 / c.width) | 0;
     let t: [number, number, number] | null = null, ref = 0;
-    const lowBody = !face && y > H * 0.68; // below the jacket hem: light-blue pixels there are jeans highlights
-    if (h > 185 && h < 235 && s > 0.25 && l > 0.5) { if (lowBody) { if (B) { t = B; ref = 0.55; } } else if (T) { t = T; ref = 0.72; } }
-    if (!t && B && !face && h > 195 && h < 245 && s > 0.18 && l <= 0.5 && l > 0.12 && y > H * 0.55) { t = B; ref = 0.32; }
-    else if (!t && S && !face && s < 0.2 && l > 0.6 && y > H * 0.86) { t = S; ref = 0.85; }
+    if (g === 'm') {
+      // boy sheet: navy varsity jacket (cream sleeves stay), black cargo pants, white sneakers
+      if (T && h > 195 && h < 245 && s > 0.22 && l > 0.08 && l < 0.6 && (face || y < H * 0.76)) { t = T; ref = 0.3; }
+      else if (B && !face && s < 0.16 && l < 0.3 && y > H * 0.7 && y < H * 0.93) { t = B; ref = 0.19; }
+      else if (S && !face && s < 0.2 && l > 0.6 && y > H * 0.88) { t = S; ref = 0.82; }
+    } else {
+      // girl sheet: light blue varsity jacket, navy cargo jeans, white sneakers
+      const lowBody = !face && y > H * 0.68; // below the jacket hem: light-blue pixels there are jeans highlights
+      if (h > 185 && h < 240 && s > 0.25 && l > 0.5) { if (lowBody) { if (B) { t = B; ref = 0.55; } } else if (T) { t = T; ref = 0.65; } }
+      if (!t && B && !face && h > 195 && h < 245 && s > 0.18 && l <= 0.5 && l > 0.12 && y > H * 0.64) { t = B; ref = 0.35; }
+      else if (!t && T && !face && h > 195 && h < 245 && s > 0.2 && l <= 0.5 && l > 0.12 && y <= H * 0.64) { t = T; ref = 0.65; } // jacket shading
+      else if (!t && S && !face && s < 0.2 && l > 0.6 && y > H * 0.86) { t = S; ref = 0.82; }
+    }
     if (!t) continue;
     const nl = Math.max(0.03, Math.min(0.97, t[2] + (l - ref) * (t[2] > 0.85 || t[2] < 0.2 ? 0.6 : 1)));
     const [r, g2, b] = hslRgb(t[0], t[1], nl); d[p] = r; d[p + 1] = g2; d[p + 2] = b;
@@ -107,11 +116,11 @@ export async function dressed(g: 'f' | 'm', frame: Frame, colors: { top: string;
   return url;
 }
 
-// Pixel sprites are blown up 4x with hard edges here and the browser then scales them DOWN smoothly.
+// Pixel sprites are blown up (to ~480 px) with hard edges here and the browser then scales them DOWN smoothly.
 // That keeps every pixel the same size on screen (pixelated up-scaling at odd zoom levels makes some pixels
 // wider than others, which looked mushy next to the background).
-const UP = 4;
 function up(src: HTMLCanvasElement | HTMLImageElement) {
+  const UP = Math.max(1, Math.round(480 / src.height)); // ~480 px tall: 4x for the small old sprites, 2x for the new sheets
   const c = document.createElement('canvas'); c.width = src.width * UP; c.height = src.height * UP;
   const x = c.getContext('2d')!; x.imageSmoothingEnabled = false; x.drawImage(src, 0, 0, c.width, c.height);
   return c.toDataURL('image/png');

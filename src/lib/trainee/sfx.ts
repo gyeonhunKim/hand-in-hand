@@ -76,8 +76,9 @@ function pump() {
   while (nextBar < ac.currentTime + 1.2) { scheduleBar(nextBar, bar++); nextBar += BEAT * 4; }
 }
 export function startMusic() {
-  if (muted || playing) return;
-  let ac: AudioContext; try { ac = ctx(); } catch { return; }
+  if (muted) return;
+  let ac: AudioContext; try { ac = ctx(); } catch { return; } // also resumes a suspended context (iPhone)
+  if (playing) return;
   playing = true; nextBar = ac.currentTime + 0.1; bar = 0;
   music!.gain.cancelScheduledValues(ac.currentTime); music!.gain.setValueAtTime(0, ac.currentTime); music!.gain.linearRampToValueAtTime(0.55, ac.currentTime + 1.5);
   pump(); timer = window.setInterval(pump, 300);
