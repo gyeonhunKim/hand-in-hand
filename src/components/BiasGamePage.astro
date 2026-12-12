@@ -12,7 +12,6 @@
 import { mk } from '../i18n/tr';
 import Base from '../layouts/Base.astro';
 import LuckGames from './LuckGames.astro';
-import Support from './Support.astro';
 import memberData from '../data/artist-members.json';
 import stars from '../data/stars.json';
 import photoData from '../data/bias-photos.json';
@@ -251,7 +250,6 @@ const data = { groups: groups.map((g) => ({ ...g, h: g.hub ? href(lang, `artist/
     </section>
 
     <LuckGames lang={lang} current="kpop-bias-game" />
-    <Support lang={lang} />
 
     <section class="bg-info">
       <h2>{tx('How to play', '하는 법')}</h2>

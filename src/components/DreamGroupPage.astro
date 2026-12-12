@@ -9,7 +9,6 @@
 import { mk } from '../i18n/tr';
 import Base from '../layouts/Base.astro';
 import LuckGames from './LuckGames.astro';
-import Support from './Support.astro';
 import memberData from '../data/artist-members.json';
 import photoData from '../data/bias-photos.json';
 import { ARTISTS, artistData, hubArtists } from '../lib/artists';
@@ -179,7 +178,6 @@ const data = { groups, roles: ROLES.map((r) => ({ id: r.id, icon: r.icon })), po
     </section>
 
     <LuckGames lang={lang} current="kpop-dream-group" />
-    <Support lang={lang} />
 
     <section class="dg-info">
       <h2>{tx('How to play', '하는 법')}</h2>
