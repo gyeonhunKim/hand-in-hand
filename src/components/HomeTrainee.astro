@@ -1,15 +1,14 @@
 ---
 // Home entry for the K-pop trainee game (/kpop-trainee/): a banner under the bias world cup, using the owner's own
 // character art (pixel trainees + illustrated portraits) on the practice-room map.
-// Returning players (localStorage 'kc-trainee') see their own dressed trainee, level and today's gift instead.
+// Returning players (localStorage 'kc-trainee') see their own dressed trainee, level and grade instead.
 import { mk } from '../i18n/tr';
 import { href, type Lang } from '../i18n/ui';
 interface Props { lang: Lang }
 const { lang } = Astro.props; const tx = mk(lang);
 ---
 <a class="htr" href={href(lang, 'kpop-trainee/')} data-htr data-lang={lang === 'ko' ? 'ko' : 'en'}
-  data-t-cont={tx('Continue ▶', '이어하기 ▶')} data-t-gift={tx('🎁 Today’s gift is waiting', '🎁 오늘의 출석 선물 도착')}
-  data-t-small={tx('MY TRAINEE', '내 연습생')} data-t-sub={tx('Your trainee is waiting in the practice room', '연습실에서 기다리고 있어요')}>
+  data-t-cont={tx('Continue ▶', '이어하기 ▶')} data-t-small={tx('MY TRAINEE', '내 연습생')} data-t-sub={tx('Your trainee is waiting in the practice room', '연습실에서 기다리고 있어요')}>
   <span class="htr-bg" aria-hidden="true"></span>
   <span class="htr-text">
     <small data-htr-small>🎤 {tx('NEW GAME', '새 게임')}</small>
@@ -27,31 +26,30 @@ const { lang } = Astro.props; const tx = mk(lang);
 </a>
 <script>
   import { dressed } from '../lib/trainee/sprite';
-  import { ITEMS, RANKS } from '../lib/trainee/data';
-  // show the visitor's own trainee (saved by the game in this browser)
+  import { GRADES, gradeOf } from '../lib/trainee/data';
+  // show the visitor's own trainee (saved by the game in this browser; v3 = a group, the active member is shown)
   const el = document.querySelector<HTMLElement>('[data-htr]');
   let s: any = null;
   try { s = JSON.parse(localStorage.getItem('kc-trainee') || 'null'); } catch {}
-  if (el && s && s.v === 2 && s.outfit && s.name) {
+  const m = s?.v === 3 ? s.members?.[s.cur || 0] : s?.v === 2 ? { g: s.g, name: s.name, lv: s.lv || 1, outfit: s.outfit } : null;
+  if (el && m && m.name && m.outfit) {
     const d = el.dataset, ko = d.lang === 'ko';
     const q = (k: string) => el.querySelector<HTMLElement>(`[data-htr-${k}]`)!;
-    const today = new Date().toLocaleDateString('en-CA');
-    const rank = RANKS[Math.min(RANKS.length - 1, s.rank || 0)];
+    const gr = GRADES[gradeOf(m.lv || 1)], n = s.v === 3 ? s.members.length : 1;
     q('small').textContent = `🎤 ${d.tSmall}`;
-    q('title').textContent = `${s.name} · Lv.${s.lv || 1}`;
-    q('sub').textContent = `${ko ? rank.ko : rank.en} · 💗 ${s.fans || 0}` + (s.giftDay !== today ? ` · ${d.tGift}` : ` · ${d.tSub}`);
+    q('title').textContent = `${m.name} · Lv.${m.lv || 1}`;
+    q('sub').textContent = `${ko ? gr.ko : gr.en}${n > 1 ? ` · 👥 ${n}` : ''} · ${d.tSub}`;
     q('cta').textContent = d.tCont || '';
     el.classList.add('mine');
-    const color = (slot: string, id: string) => ITEMS.find((i) => i.id === `${slot}:${id}`)?.color || '';
-    const o = s.outfit, me = q('me');
-    dressed(s.g === 'm' ? 'm' : 'f', 'act1', { set: o.set, hair: o.hair, top: color('top', o.top), bottom: color('bottom', o.bottom), shoes: color('shoes', o.shoes) }, o.acc || 'none')
+    const o = m.outfit, me = q('me');
+    dressed(m.g === 'm' ? 'm' : 'f', 'front0', { set: o.set, hair: o.hair, top: '', bottom: '', shoes: '' }, 'none')
       .then((url) => { const img = new Image(); img.src = url; img.alt = ''; me.append(img); me.hidden = false; })
       .catch(() => {});
   }
 </script>
 <style>
   .htr { position: relative; display: flex; align-items: stretch; min-height: 150px; margin: 14px 0 6px; border-radius: 20px; overflow: hidden; text-decoration: none; color: #fff; background: #3b1d4f; box-shadow: var(--shadow); }
-  .htr-bg { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(59,29,79,.96) 0 38%, rgba(59,29,79,.35) 75%, rgba(59,29,79,.2)), url(/game/trainee/practice2.webp) 60% 80% / cover; }
+  .htr-bg { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(59,29,79,.96) 0 38%, rgba(59,29,79,.35) 75%, rgba(59,29,79,.2)), url(/game/trainee/basement.webp) 60% 80% / cover; }
   .htr-text { position: relative; z-index: 1; display: grid; align-content: center; gap: 3px; padding: 16px 18px; flex: 1 1 55%; min-width: 0; }
   .htr-text small { font-weight: 900; letter-spacing: .06em; color: #ffb3d6; font-size: .72rem; }
   .htr-text b { font-size: 1.35rem; line-height: 1.15; }

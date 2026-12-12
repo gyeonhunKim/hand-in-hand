@@ -10,8 +10,8 @@ export type Frame = 'front0' | 'front1' | 'front2' | 'front3' | 'act0' | 'act1' 
 
 export const BASE = '/game/trainee/sprites/';
 import HAIR from './hair.json';
-/** new-style outfits ('fb3' = sprites/f-b3.png): one bald body per outfit, hair (sprites/{g}-hair{n}.png) drawn on top */
-export const isBody = (set?: string) => !!set && /^[fm]b\d+$/.test(set);
+/** new-style outfits ('fb3' = sprites/f-b3.png, humble 'h2' = sprites/{g}-h2.png): one bald body per outfit, hair (sprites/{g}-hair{n}.png) drawn on top */
+export const isBody = (set?: string) => !!set && /^([fm]b|h)\d+$/.test(set);
 const imgs = new Map<string, Promise<HTMLImageElement>>();
 const cache = new Map<string, string>();
 
@@ -129,7 +129,7 @@ async function body(g: 'f' | 'm', frame: Frame, set: string, hair: string, acc: 
   const face = frame.startsWith('face');
   const key = `B|${set}|${hair}|${acc}|${face ? 'face' : ''}`;
   if (cache.has(key)) return cache.get(key)!;
-  const id = `${set[0]}-${set.slice(1)}`;
+  const id = set[0] === 'h' ? `${g}-${set}` : `${set[0]}-${set.slice(1)}`; // fb3 → f-b3, h2 → f-h2 / m-h2
   const h = (HAIR.hair as Record<string, { dx: number; y: number }>)[hair] ? hair : `${g}1`;
   const [img, hi] = await Promise.all([loadImg(`${BASE}${id}.png`), loadImg(`${BASE}${h[0]}-hair${h.slice(1)}.png`)]);
   const off = (HAIR.hair as Record<string, { dx: number; y: number }>)[h], cx = (HAIR.bodies as Record<string, number>)[id] ?? img.width / 2;
