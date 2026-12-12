@@ -1,6 +1,7 @@
 {
  "_note": "Reader-facing site updates (newest first). Shown in the footer (latest one) and on /updates/. en + ko required; other languages optional (fall back to en). link = path without language prefix.",
  "items": [
+ {"date": "2026-12-12", "link": "posts/textbook-korean-vs-real-korean/", "en": "New: textbook Korean vs real Korean. 15 phrases Koreans rarely say (당신, 안녕하십니까, 그렇습니까?, 천만에요) and what they say instead, with a before-and-after chat", "ko": "새 글: 교과서 한국어 vs 실제 한국어. 한국인은 잘 안 쓰는 표현 15가지(당신, 안녕하십니까, 그렇습니까?, 천만에요)와 대신 쓰는 말, 대화 비교까지"},
   {"date": "2026-12-12", "link": "kpop-bias-game/", "en": "Bias world cup: most members now have several photos, so each new game shows a different one (it stays the same until the final)", "ko": "최애 월드컵: 대부분 멤버가 사진이 여러 장이 됐어요. 새 판마다 다른 사진이 나오고, 한 판 안에서는 결승까지 같은 사진이에요"},
   {"date": "2026-12-11", "link": "posts/how-koreans-do-winter/", "en": "New: how Koreans actually do winter. Hunting bungeoppang stalls with an app, free fish-cake broth, the long-padding uniform, hot floors and tangerines, ice fishing and winter strawberries", "ko": "새 글: 한국인의 겨울나기. 앱으로 붕어빵 사냥, 공짜 어묵 국물, 롱패딩 교복, 온돌과 귤, 산천어 얼음낚시, 겨울 딸기까지"},
   {"date": "2026-12-11", "link": "posts/kpop-2026-year-in-review/", "en": "K-pop 2026 year in review, rewritten in numbers: days at No. 1, first-week sales, tour records, our Girl Group and Boy Group of the Year, the fans' bias of the year from the world cup, and the trip of the year", "ko": "2026 K팝 연말 결산을 숫자로 새로 정리했어요: 1위 일수, 초동, 투어 기록, 올해의 걸그룹·보이그룹, 최애 월드컵으로 본 올해의 최애, 올해의 여행지까지"},
