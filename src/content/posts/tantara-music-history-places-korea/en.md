@@ -5,8 +5,11 @@ category: travel
 sticker: cat/suitcase
 image: /photos/art-film-reel.webp
 thumb: "탄타라 · 그 시절 장소"
+seoTitle: "Tantara Filming Locations & Real 1960s–80s Places"
+seoDescription: "Where was Tantara filmed? What's known about the sets (Hongseong, Changwon), plus real places from 1960s–80s Korean pop you can visit in Seoul and Gyeongju."
 live: true
 pubDate: 2026-12-07T09:37:00Z
+updatedDate: 2026-12-12T18:30:00Z
 sources:
   - { title: "Wikipedia: Tantara (TV series)", url: "https://en.wikipedia.org/wiki/Tantara_(TV_series)" }
   - { title: "The Week: Tantara explores the post-war rise of Korean showbiz", url: "https://www.theweek.in/news/entertainment/2026/10/25/tantara-netflix-k-drama-release.html" }
@@ -14,13 +17,25 @@ sources:
   - { title: "Wikipedia: K Pop Museum", url: "https://en.wikipedia.org/wiki/K_Pop_Museum" }
   - { title: "Korea JoongAng Daily: From guitar picks to pianos, Nakwon sells it all", url: "https://www.koreajoongangdaily.com/korea/from-guitar-picks-to-pianos-nakwon-sells-it-all/11307575" }
   - { title: "Seoul Media Hub: 낙원에는 음악과 낭만이 흐른다", url: "https://mediahub.seoul.go.kr/archives/1504471" }
+  - { title: "Hizine: Tantara (former Hongseong Girls' High School set)", url: "https://hizine.net/en/titles/tantara/" }
+  - { title: "MyDramaList News: Tantara reveals sets recreating 1960s–80s Korean showbiz", url: "https://news.mydramalist.com/article/29512-tantara-production-stills-song-hye-kyo-gong-yoo" }
   - { title: "Sejong Center for the Performing Arts (official)", url: "https://www.sejongpac.or.kr/" }
 ---
 <img class="inline-sticker" src="/stickers/cat/camera.webp" alt="" width="110" height="110" />
 
 Netflix's **Tantara** follows two friends trying to make it in **Korean showbiz from the 1960s to the 1980s**, the years when Korean pop music, TV and stardom were born. You can't travel back in time, but you can still walk through the places where that world happened. Here's a trip for Tantara fans. 🎸
 
-> **Filming locations:** Tantara's own filming locations haven't been officially announced yet. We'll add them here as soon as they're confirmed after the release. The places below are **real historical places from the era**, not claimed filming spots.
+> The places in this guide are **real historical places from the era**, not claimed filming spots. What's known about the filming itself is in the next section.
+
+## Where was Tantara filmed?
+
+Netflix hasn't published a list of filming locations (checked 12 December 2026, after Part 1 came out). What has been reported:
+
+- **Former Hongseong Girls' High School, Hongseong (South Chungcheong):** Korean reports say the production rented this closed school and rebuilt it as a large 1960s–80s showbiz set, with support from the Chungnam Content Promotion Agency. It's a **closed set, not open to visitors**.
+- **Changwon (South Gyeongsang):** Korean media mentioned filming around Jungang-dong, without saying which scenes.
+- **Built sets:** the stills Netflix released show the 1960s village and market (made with tin cans and can lids like the ones handed out at army bases after the war) and a Myeongdong street, both **built sets**.
+
+So for now there's no "stand where Min-ja stood" spot to visit. When visitable locations are confirmed, we'll add them here. Until then, the places below let you walk through the real world Tantara is about.
 
 ## Seoul
 
@@ -81,11 +96,20 @@ Ask a Korean parent or grandparent about the songs of the 70s and 80s, and you'l
 
 </div>
 
+## FAQ
+
+**Where was Tantara filmed?** Netflix hasn't published official locations. Korean reports mention a large period set at the former Hongseong Girls' High School in Hongseong and filming in Changwon; the 1960s village and Myeongdong street are built sets.
+
+**Can I visit the Tantara set?** No. The reported sets aren't open to visitors. You can visit real places from that era, such as Nakwon Instrument Arcade and Sejong Center in Seoul or the K Pop Museum in Gyeongju.
+
+**Where did Korean pop music start?** Many singers of the 1950s–60s started on US Eighth Army stages around Yongsan and other bases, then moved to radio, TV and big halls like Sejong Center (1978).
+
 ## More Tantara
 
 - [Tantara cast and characters](/posts/tantara-cast-characters-guide/)
 - [Tantara release time and schedule](/posts/tantara-release-time-schedule/)
 - [Tantara: everything to know](/posts/tantara-netflix-guide/)
+- 🎤 Make your own star: [K-pop trainee game](/kpop-trainee/)
 
 <div class="kcorner">
 

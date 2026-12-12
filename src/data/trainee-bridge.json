@@ -1,0 +1,129 @@
+{
+  "_note": "Post → K-pop trainee game links (GameMission.astro, MiniQuiz.astro). places: first whose `match` regex hits the post slug wins. mission.task = which practice pays it (dance / vocal / practice = either). quiz: answer = index of the right option. pools: fallback questions by post category (one picked per post from its slug). Keep facts checkable; no people questions (lawsuit-safe rule).",
+  "coins": { "mission": 30, "quiz": 20 },
+  "places": [
+    {
+      "id": "hongdae", "match": "hongdae|yeonnam|mangwon|mapo",
+      "icon": "🎸", "en": "Hongdae", "ko": "홍대",
+      "mission": { "task": "dance", "en": "Street busking in Hongdae: clear one dance practice", "ko": "홍대 버스킹: 댄스 연습 1번 클리어" },
+      "quiz": { "en": { "q": "Hongdae, Seoul's busking and indie music area, is named after…", "o": ["Hongik University", "a river", "a K-pop agency"], "why": "Hongdae is short for Hongik Daehakgyo (Hongik University)." },
+                "ko": { "q": "버스킹과 인디 음악으로 유명한 '홍대'라는 이름은 어디서 왔을까요?", "o": ["홍익대학교", "강 이름", "기획사 이름"], "why": "홍대는 홍익대학교를 줄인 말이에요." }, "answer": 0 }
+    },
+    {
+      "id": "busan", "match": "busan|haeundae|gamcheon",
+      "icon": "🌊", "en": "Busan", "ko": "부산",
+      "mission": { "task": "vocal", "en": "Beach stage in Busan: clear one vocal practice", "ko": "부산 해변 무대: 보컬 연습 1번 클리어" },
+      "quiz": { "en": { "q": "Which of these is a famous beach in Busan?", "o": ["Haeundae", "Myeongdong", "Insadong"], "why": "Haeundae is Busan's best-known beach. Myeongdong and Insadong are in Seoul." },
+                "ko": { "q": "다음 중 부산의 유명한 해수욕장은?", "o": ["해운대", "명동", "인사동"], "why": "해운대는 부산의 대표 해수욕장이에요. 명동과 인사동은 서울이에요." }, "answer": 0 }
+    },
+    {
+      "id": "jeju", "match": "jeju",
+      "icon": "🍊", "en": "Jeju", "ko": "제주",
+      "mission": { "task": "vocal", "en": "Ocean-view recording in Jeju: clear one vocal practice", "ko": "제주 오션뷰 녹음: 보컬 연습 1번 클리어" },
+      "quiz": { "en": { "q": "What is the name of the mountain in the middle of Jeju, South Korea's highest peak?", "o": ["Hallasan", "Namsan", "Seoraksan"], "why": "Hallasan (1,947 m) is the highest mountain in South Korea." },
+                "ko": { "q": "제주도 한가운데 있는, 남한에서 가장 높은 산은?", "o": ["한라산", "남산", "설악산"], "why": "한라산(1,947m)은 남한에서 가장 높은 산이에요." }, "answer": 0 }
+    },
+    {
+      "id": "gyeongju", "match": "gyeongju",
+      "icon": "🏯", "en": "Gyeongju", "ko": "경주",
+      "mission": { "task": "dance", "en": "Hanbok dance shoot in Gyeongju: clear one dance practice", "ko": "경주 한복 댄스 촬영: 댄스 연습 1번 클리어" },
+      "quiz": { "en": { "q": "Gyeongju was the capital of which ancient Korean kingdom?", "o": ["Silla", "Joseon", "Goryeo"], "why": "Gyeongju was the capital of Silla for about 1,000 years." },
+                "ko": { "q": "경주는 어느 나라의 수도였을까요?", "o": ["신라", "조선", "고려"], "why": "경주는 약 천 년 동안 신라의 수도였어요." }, "answer": 0 }
+    },
+    {
+      "id": "jeonju", "match": "jeonju",
+      "icon": "🍚", "en": "Jeonju", "ko": "전주",
+      "mission": { "task": "vocal", "en": "Hanok village vocal session in Jeonju: clear one vocal practice", "ko": "전주 한옥마을 보컬 세션: 보컬 연습 1번 클리어" },
+      "quiz": { "en": { "q": "Jeonju is most famous for which dish?", "o": ["Bibimbap", "Dakgalbi", "Naengmyeon"], "why": "Jeonju bibimbap is the city's signature dish." },
+                "ko": { "q": "전주 하면 가장 유명한 음식은?", "o": ["비빔밥", "닭갈비", "냉면"], "why": "전주비빔밥은 전주의 대표 음식이에요." }, "answer": 0 }
+    },
+    {
+      "id": "gangneung", "match": "gangneung|sokcho|goblin",
+      "icon": "☕", "en": "Gangneung", "ko": "강릉",
+      "mission": { "task": "practice", "en": "Seaside music video in Gangneung: clear one practice", "ko": "강릉 바닷가 뮤비 촬영: 연습 1번 클리어" },
+      "quiz": { "en": { "q": "Gangneung's Anmok Beach is known for a street full of…", "o": ["cafés", "night clubs", "K-pop agencies"], "why": "Anmok Beach has Gangneung's famous coffee street, lined with cafés." },
+                "ko": { "q": "강릉 안목해변은 무엇이 모인 거리로 유명할까요?", "o": ["카페", "클럽", "기획사"], "why": "안목해변에는 카페가 줄지어 있는 강릉 커피거리가 있어요." }, "answer": 0 }
+    },
+    {
+      "id": "han-river", "match": "han-river",
+      "icon": "🌉", "en": "Han River", "ko": "한강",
+      "mission": { "task": "vocal", "en": "Han River night busking: clear one vocal practice", "ko": "한강 밤 버스킹: 보컬 연습 1번 클리어" },
+      "quiz": { "en": { "q": "Which Han River bridge has the Moonlight Rainbow Fountain?", "o": ["Banpo Bridge", "Golden Gate Bridge", "Tower Bridge"], "why": "The Moonlight Rainbow Fountain runs along the sides of Banpo Bridge." },
+                "ko": { "q": "달빛무지개분수가 있는 한강 다리는?", "o": ["반포대교", "금문교", "타워브리지"], "why": "달빛무지개분수는 반포대교 양옆에서 나와요." }, "answer": 0 }
+    },
+    {
+      "id": "myeongdong", "match": "myeongdong",
+      "icon": "🛍️", "en": "Myeongdong", "ko": "명동",
+      "mission": { "task": "dance", "en": "Street-food stage in Myeongdong: clear one dance practice", "ko": "명동 길거리 무대: 댄스 연습 1번 클리어" },
+      "quiz": { "en": { "q": "Which landmark is in Myeongdong?", "o": ["Myeongdong Cathedral", "Bulguksa Temple", "Haeundae Beach"], "why": "Myeongdong Cathedral stands in the middle of the shopping area. Bulguksa is in Gyeongju, Haeundae in Busan." },
+                "ko": { "q": "다음 중 명동에 있는 곳은?", "o": ["명동성당", "불국사", "해운대"], "why": "명동성당은 명동 한가운데 있어요. 불국사는 경주, 해운대는 부산이에요." }, "answer": 0 }
+    },
+    {
+      "id": "seongsu", "match": "seongsu",
+      "icon": "🏭", "en": "Seongsu", "ko": "성수",
+      "mission": { "task": "dance", "en": "Pop-up store showcase in Seongsu: clear one dance practice", "ko": "성수 팝업 쇼케이스: 댄스 연습 1번 클리어" },
+      "quiz": { "en": { "q": "Many of Seongsu-dong's cafés and pop-up stores are in old…", "o": ["factories and warehouses", "palaces", "ski lodges"], "why": "Seongsu was a factory area (shoes, printing); old buildings became cafés and pop-ups." },
+                "ko": { "q": "성수동 카페와 팝업스토어는 원래 어떤 건물이었던 곳이 많을까요?", "o": ["공장과 창고", "궁궐", "스키장 숙소"], "why": "성수는 수제화·인쇄 공장 지역이었고, 그 건물들이 카페와 팝업으로 바뀌었어요." }, "answer": 0 }
+    },
+    {
+      "id": "incheon", "match": "incheon",
+      "icon": "✈️", "en": "Incheon", "ko": "인천",
+      "mission": { "task": "practice", "en": "Airport fan send-off in Incheon: clear one practice", "ko": "인천공항 출국길: 연습 1번 클리어" },
+      "quiz": { "en": { "q": "Which train runs from Incheon Airport straight into Seoul Station?", "o": ["AREX", "KTX Gangneung line", "Busan Metro"], "why": "AREX (Airport Railroad) links Incheon Airport and Seoul Station." },
+                "ko": { "q": "인천공항에서 서울역까지 바로 가는 열차는?", "o": ["공항철도(AREX)", "KTX 강릉선", "부산 지하철"], "why": "공항철도(AREX)가 인천공항과 서울역을 이어요." }, "answer": 0 }
+    },
+    {
+      "id": "seoul", "match": "seoul|gangnam|itaewon|euljiro|ikseon|insadong|seochon|namsan|palace",
+      "icon": "🗼", "en": "Seoul", "ko": "서울",
+      "mission": { "task": "practice", "en": "Seoul showcase stage: clear one practice", "ko": "서울 쇼케이스 무대: 연습 1번 클리어" },
+      "quiz": { "en": { "q": "N Seoul Tower stands on top of which mountain?", "o": ["Namsan", "Hallasan", "Bukhansan"], "why": "N Seoul Tower is on Namsan, in the centre of Seoul." },
+                "ko": { "q": "N서울타워는 어느 산 위에 있을까요?", "o": ["남산", "한라산", "북한산"], "why": "N서울타워는 서울 한가운데 남산 위에 있어요." }, "answer": 0 }
+    }
+  ],
+  "kpop": {
+    "id": "kpop", "icon": "🎤", "en": "K-pop", "ko": "K팝",
+    "mission": { "task": "dance", "en": "Agency audition: clear one dance practice", "ko": "기획사 오디션: 댄스 연습 1번 클리어" }
+  },
+  "travel": {
+    "id": "trip", "icon": "🧳", "en": "Korea trip", "ko": "한국 여행",
+    "mission": { "task": "practice", "en": "Day-off trip, then back to the practice room: clear one practice", "ko": "휴가 다녀와서 연습실 복귀: 연습 1번 클리어" }
+  },
+  "pools": {
+    "travel": [
+      { "en": { "q": "What is the name of South Korea's currency?", "o": ["Won", "Yen", "Yuan"], "why": "Korea uses the won (₩, KRW)." },
+        "ko": { "q": "한국의 화폐 단위는?", "o": ["원", "엔", "위안"], "why": "한국은 원(₩, KRW)을 써요." }, "answer": 0 },
+      { "en": { "q": "Which of these is the largest of Seoul's five grand palaces?", "o": ["Gyeongbokgung", "Bulguksa", "Lotte World"], "why": "Gyeongbokgung is the largest of the five Joseon palaces in Seoul." },
+        "ko": { "q": "서울 5대 궁궐 중 가장 큰 곳은?", "o": ["경복궁", "불국사", "롯데월드"], "why": "경복궁은 서울 5대 궁궐 중 가장 커요." }, "answer": 0 },
+      { "en": { "q": "Which card do you tap on Seoul's subway and buses?", "o": ["T-money", "Oyster", "Suica"], "why": "T-money is Korea's transport card. Oyster is London, Suica is Japan." },
+        "ko": { "q": "서울 지하철·버스에서 찍는 교통카드는?", "o": ["티머니", "오이스터", "스이카"], "why": "티머니가 한국 교통카드예요. 오이스터는 런던, 스이카는 일본이에요." }, "answer": 0 },
+      { "en": { "q": "Tipping in Korean restaurants is…", "o": ["not expected", "15–20%", "10% by law"], "why": "Tipping isn't part of Korean restaurant culture; the price on the menu is what you pay." },
+        "ko": { "q": "한국 식당에서 팁은?", "o": ["보통 안 줘요", "15~20%", "법으로 10%"], "why": "한국 식당은 팁 문화가 없어서 메뉴 가격대로 내면 돼요." }, "answer": 0 },
+      { "en": { "q": "Korea's tourist helpline (English, Japanese, Chinese and more) is…", "o": ["1330", "911", "112"], "why": "1330 is the Korea Travel Hotline run by the Korea Tourism Organization." },
+        "ko": { "q": "외국인 관광객을 위한 한국 관광 안내 전화번호는?", "o": ["1330", "911", "112"], "why": "1330은 한국관광공사가 운영하는 관광 안내 전화예요." }, "answer": 0 },
+      { "en": { "q": "'Chimaek', a Han River picnic favourite, is…", "o": ["fried chicken + beer", "kimchi + rice", "coffee + cake"], "why": "Chi(cken) + maek(ju, beer) = chimaek." },
+        "ko": { "q": "한강 피크닉 단골 메뉴 '치맥'은?", "o": ["치킨 + 맥주", "김치 + 밥", "커피 + 케이크"], "why": "치킨 + 맥주 = 치맥!" }, "answer": 0 }
+    ],
+    "kpop": [
+      { "en": { "q": "In a K-pop group, the 'maknae' is…", "o": ["the youngest member", "the leader", "the main dancer"], "why": "Maknae (막내) means the youngest." },
+        "ko": { "q": "K팝 그룹에서 '막내'는?", "o": ["가장 어린 멤버", "리더", "메인 댄서"], "why": "막내는 가장 나이가 어린 멤버예요." }, "answer": 0 },
+      { "en": { "q": "When a K-pop artist releases new music, fans call it a…", "o": ["comeback", "debut", "encore"], "why": "Every new release after debut is a 'comeback'." },
+        "ko": { "q": "데뷔 후 새 앨범을 내고 활동을 시작하는 걸 뭐라고 할까요?", "o": ["컴백", "데뷔", "앙코르"], "why": "데뷔 후 새 활동은 '컴백'이라고 해요." }, "answer": 0 },
+      { "en": { "q": "What is the name of BTS's fandom?", "o": ["ARMY", "BLINK", "ONCE"], "why": "ARMY is BTS's fandom. BLINK is BLACKPINK's, ONCE is TWICE's." },
+        "ko": { "q": "BTS 팬덤 이름은?", "o": ["아미(ARMY)", "블링크(BLINK)", "원스(ONCE)"], "why": "아미는 BTS, 블링크는 블랙핑크, 원스는 트와이스 팬덤이에요." }, "answer": 0 },
+      { "en": { "q": "Inkigayo, the Sunday music show, airs on which channel?", "o": ["SBS", "Mnet", "Netflix"], "why": "Inkigayo is SBS's music show. M Countdown is on Mnet." },
+        "ko": { "q": "음악방송 '인기가요'는 어느 방송사 프로그램일까요?", "o": ["SBS", "Mnet", "넷플릭스"], "why": "인기가요는 SBS, 엠카운트다운은 Mnet이에요." }, "answer": 0 },
+      { "en": { "q": "What is the name of Stray Kids' fandom?", "o": ["STAY", "MY", "CARAT"], "why": "STAY is Stray Kids' fandom. MY is aespa's, CARAT is SEVENTEEN's." },
+        "ko": { "q": "스트레이 키즈 팬덤 이름은?", "o": ["스테이(STAY)", "마이(MY)", "캐럿(CARAT)"], "why": "스테이는 스키즈, 마이는 에스파, 캐럿은 세븐틴 팬덤이에요." }, "answer": 0 },
+      { "en": { "q": "Fans wave this at concerts, and each group has its own design:", "o": ["light stick", "fan towel", "glow necklace"], "why": "Official light sticks are designed for each group." },
+        "ko": { "q": "콘서트에서 흔들고, 그룹마다 디자인이 다른 공식 굿즈는?", "o": ["응원봉", "슬로건 타월", "야광 목걸이"], "why": "응원봉은 그룹마다 공식 디자인이 따로 있어요." }, "answer": 0 }
+    ],
+    "learn": [
+      { "en": { "q": "Who created Hangul, the Korean alphabet?", "o": ["King Sejong", "Admiral Yi Sun-sin", "King Gwanggaeto"], "why": "King Sejong the Great created Hangul in the 15th century." },
+        "ko": { "q": "한글을 만든 사람은?", "o": ["세종대왕", "이순신 장군", "광개토대왕"], "why": "15세기에 세종대왕이 한글을 만들었어요." }, "answer": 0 },
+      { "en": { "q": "'Daebak' (대박) means…", "o": ["awesome!", "goodbye", "I'm hungry"], "why": "대박 is what Koreans say when something is amazing." },
+        "ko": { "q": "'대박'을 영어로 옮기면?", "o": ["awesome!", "goodbye", "I'm hungry"], "why": "대박은 정말 멋지거나 놀라울 때 쓰는 말이에요." }, "answer": 0 },
+      { "en": { "q": "'Gamsahamnida' (감사합니다) means…", "o": ["thank you", "excuse me", "how much?"], "why": "감사합니다 is the polite 'thank you'." },
+        "ko": { "q": "'감사합니다'를 영어로 하면?", "o": ["thank you", "excuse me", "how much?"], "why": "감사합니다는 정중한 'thank you'예요." }, "answer": 0 }
+    ]
+  }
+}

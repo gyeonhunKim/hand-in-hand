@@ -7,7 +7,7 @@ category: idols
 sticker: cat/party
 image: /photos/cc-star-jisoo.webp
 pubDate: 2026-12-04T15:50:00Z
-updatedDate: 2026-12-05T09:50:00Z
+updatedDate: 2026-12-12T18:30:00Z
 words: ["yeongidol", "saengil-cafe", "choeae"]
 sources:
   - { title: "UPI: Jisoo and Zayn release 'Eyes Closed'", url: "https://www.upi.com/Entertainment_News/Music/2025/10/10/jisoo-zayn-eyes-closed-song-music-video/2181760100049/" }
@@ -33,6 +33,21 @@ sources:
 | **Group** | BLACKPINK (debuted 2016), oldest member |
 | **Label** | Her own company **BLISSOO** for solo work ("bliss" + Jisoo) |
 | **Also** | Actor in dramas and film |
+
+## Her story in eight moments
+
+| When | What happened |
+|---|---|
+| **3 Jan 1995** | Born in Korea |
+| **8 Aug 2016** | Debuts in BLACKPINK with "Whistle" and "Boombayah", as the oldest member |
+| **Dec 2021** | First lead role, in the drama *Snowdrop* |
+| **31 Mar 2023** | First solo release, the single album *ME* with **"Flower"** |
+| **Feb 2024** | Starts her own company, **BLISSOO**, for solo work (Korea Times) |
+| **14 Feb 2025** | Mini album *AMORTAGE*, "Earthquake" |
+| **2025** | Zombie romcom *Newtopia*, the film *Omniscient Reader*, and "Eyes Closed" with ZAYN (10 Oct) |
+| **2026** | BLACKPINK's EP **DEADLINE** (27 Feb) and Netflix's ***Boyfriend on Demand*** (from 6 Mar) |
+
+<figure class="photo"><img src="/photos/cc-bias-blackpink-jisoo-2.webp" alt="Jisoo at a Marie Claire Korea and Dior event in September 2022" loading="lazy" /><figcaption>Jisoo, September 2022. Photo: Marie Claire Korea / <a href="https://commons.wikimedia.org/wiki/File:Jisoo_for_Marie_Claire_Korea_X_Dior_on_21092022_(3).png" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0" rel="nofollow">CC BY 3.0</a></figcaption></figure>
 
 ## Her solo music
 
@@ -68,6 +83,20 @@ Koreans call idols who act seriously **연기돌** (yeongidol). [What yeongidol 
 | 2025 | **Newtopia** (Coupang Play) | Zombie romcom with Park Jong-min |
 | 2025 | **Omniscient Reader** (film) | Based on the hit webtoon |
 | 2026 | **Boyfriend on Demand** (Netflix, from 6 March) | Webtoon producer Seo Mi-rae, with Seo In-guk |
+
+<figure class="photo"><img src="/photos/cc-bias-blackpink-jisoo-3.webp" alt="Jisoo at a Marie Claire Korea shoot in September 2022" loading="lazy" /><figcaption>Jisoo, September 2022. Photo: Marie Claire Korea / <a href="https://commons.wikimedia.org/wiki/File:Jisoo_for_Marie_Claire_Korea_on_14092022_(3).png" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0" rel="nofollow">CC BY 3.0</a></figcaption></figure>
+
+## FAQ
+
+**How old is Jisoo?** She was born on 3 January 1995, so she is 31 (December 2026) and turns 32 in January 2027.
+
+**Is Jisoo the oldest in BLACKPINK?** Yes, she is the group's oldest member, the 맏언니 (*mad-eonni*).
+
+**What is Jisoo's solo label?** BLISSOO, her own company, set up in 2024 for her solo work.
+
+**What are Jisoo's solo songs?** "Flower" (2023), "Earthquake" (2025) and "Eyes Closed" with ZAYN (2025).
+
+**Which Jisoo drama should I watch first?** *Boyfriend on Demand* (Netflix, 2026) is the easiest to find worldwide; *Snowdrop* was her first lead role.
 
 ## Fan Korean you'll need
 

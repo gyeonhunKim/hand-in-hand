@@ -3,12 +3,13 @@
 // Left: a live first match (two random idols from different groups with photos; tap one to start a world cup with them in it) + two quick starts.
 // Right: fans' top 5 women and top 5 men from /api/worldcup/stats (this month, all-time when the month is thin; empty slots invite a first pick).
 // Owner 12-09: no group chips ("그룹 적힌거 크게 의미없고"), just 여자 / 남자 ranks. Owner 12-11: top 5 per side, tidier mobile header.
+// Owner 12-12: bigger podium faces on PC; star-set rows that are a group member (star--ni-ki) are merged into the member (mergeAliases).
 import { mk } from '../i18n/tr';
 import memberData from '../data/artist-members.json';
 import photoData from '../data/bias-photos.json';
 import stars from '../data/stars.json';
 import { ARTISTS } from '../lib/artists';
-import { BIAS_COLORS, biasSlug } from '../lib/biasgame';
+import { BIAS_COLORS, biasSlug, starAliases } from '../lib/biasgame';
 import { href, type Lang } from '../i18n/ui';
 interface Props { lang: Lang }
 const { lang } = Astro.props; const tx = mk(lang); const ko = lang === 'ko';
@@ -51,10 +52,11 @@ const T = { wins: tx('👑 {c}', '👑 {c}회'), win1: tx('👑 1', '👑 1회')
     <a class="hwc-all" href={`${game}#ranking`}>{tx('Full ranking →', '전체 랭킹 →')}</a>
   </div>
 </section>
-<script type="application/json" data-hwc-d set:html={JSON.stringify({ m: [...members, ...starRows], game, T })} />
+<script type="application/json" data-hwc-d set:html={JSON.stringify({ m: [...members, ...starRows], game, T, alias: starAliases(stars as any, lineups, ARTISTS) })} />
 <script>
+  import { mergeAliases } from '../lib/biasgame';
   type Row = [string, string, string, string, string, string, string, number];
-  const D = JSON.parse(document.querySelector('[data-hwc-d]')?.textContent || '{}') as { m: Row[]; game: string; T: Record<string, string> };
+  const D = JSON.parse(document.querySelector('[data-hwc-d]')?.textContent || '{}') as { m: Row[]; game: string; T: Record<string, string>; alias: Record<string, string> };
   const el = <K extends keyof HTMLElementTagNameMap>(t: K, cls = '', txt = '') => { const e = document.createElement(t); if (cls) e.className = cls; if (txt) e.textContent = txt; return e; };
   const box = document.querySelector<HTMLElement>('[data-hwc-vs]');
   if (box && D.m?.length) {
@@ -102,7 +104,7 @@ const T = { wins: tx('👑 {c}', '👑 {c}회'), win1: tx('👑 1', '👑 1회')
   };
   if (lists.girl) {
     draw(null, D.T.month);
-    const get = (p: string) => fetch(`/api/worldcup/stats?period=${p}`).then((x) => (x.ok ? x.json() : null)).catch(() => null);
+    const get = (p: string) => fetch(`/api/worldcup/stats?period=${p}`).then((x) => (x.ok ? x.json() : null)).then((s) => mergeAliases(s, D.alias ?? {})).catch(() => null); // star--ni-ki + enhypen--ni-ki = one row (owner 12-12 bug)
     get('month').then(async (s: S) => {
       if (top(s, 'girl').length >= N && top(s, 'boy').length >= N) return draw(s, D.T.month);
       const all: S = await get('all'); draw(all ?? s, all ? D.T.all : D.T.month);
@@ -169,7 +171,9 @@ const T = { wins: tx('👑 {c}', '👑 {c}회'), win1: tx('👑 1', '👑 1회')
   }
   /* Desktop (owner 12-11: home looked oversized on PC): tighter box, smaller title and cards. Phones untouched. */
   @media (min-width: 901px) {
-    .hwc { padding: 16px 20px 18px; gap: 10px 20px; border-radius: 22px; box-shadow: 0 8px 22px rgba(90, 40, 160, .2); }
+    /* Owner 12-12: same box size, but a bigger ranking so the top-5 faces read. The board now spans the title row too (that corner was empty) and gets an equal column. */
+    .hwc { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-areas: 'head board' 'play board'; grid-template-rows: auto 1fr;
+      padding: 16px 20px 18px; gap: 10px 20px; border-radius: 22px; box-shadow: 0 8px 22px rgba(90, 40, 160, .2); }
     .hwc::after { font-size: 6rem; }
     .hwc h2 { font-size: 1.65rem; margin: 2px 0 2px; }
     .hwc-lead { font-size: .92rem; }
@@ -177,10 +181,18 @@ const T = { wins: tx('👑 {c}', '👑 {c}회'), win1: tx('👑 1', '👑 1회')
     .hwc-card { min-height: 0; aspect-ratio: 1 / 1; max-height: 200px; border-radius: 16px; padding-bottom: 16px; }
     .hwc-card :global(strong) { font-size: 1.05rem; }
     .hwc-go { padding: 9px 12px; border-radius: 12px; font-size: .92rem; }
-    .hwc-board { padding: 10px 14px; border-radius: 16px; }
-    .hwc-cols ol { gap: 5px; }
-    .hwc-cols :global(li) { padding: 4px 8px 4px 5px; border-radius: 12px; }
-    .hwc-cols :global(.av) { width: 32px; height: 32px; } .hwc-cols :global(li:first-child .av) { width: 36px; height: 36px; }
+    .hwc-board { position: relative; z-index: 1; padding: 10px 14px; border-radius: 16px; }
+    .hwc-bh { margin-bottom: 6px; } .hwc-ch { margin-bottom: 5px; }
+    .hwc-cols { gap: 10px; } .hwc-cols ol { gap: 5px; }
+    .hwc-cols :global(li) { gap: 9px; padding: 3px 8px 3px 4px; border-radius: 14px; }
+    /* Owner 12-12 (2nd): podium faces bigger, box a little taller. 1st 72px, 2nd/3rd 62px (silver/bronze ring), 4th/5th 42px. */
+    .hwc-cols :global(.av) { width: 42px; height: 42px; }
+    .hwc-cols :global(li:nth-child(-n+3) .av) { width: 62px; height: 62px; } .hwc-cols :global(li:nth-child(-n+3) .tx b) { font-size: 1.06rem; }
+    .hwc-cols :global(li:nth-child(2) .av) { box-shadow: 0 0 0 3px #d9dde6; } .hwc-cols :global(li:nth-child(3) .av) { box-shadow: 0 0 0 3px #e0a46a; }
+    .hwc-cols :global(li:first-child .av) { width: 72px; height: 72px; box-shadow: 0 0 0 3px #ffd54a, 0 0 18px rgba(255, 213, 74, .45); }
+    .hwc-cols :global(li:first-child .tx b) { font-size: 1.15rem; }
+    .hwc-cols :global(li:nth-child(n+4)) { padding-top: 2px; padding-bottom: 2px; }
+    .hwc-cols :global(.tx b) { font-size: .95rem; }
     .hwc-all { margin-top: 6px; }
   }
 </style>
