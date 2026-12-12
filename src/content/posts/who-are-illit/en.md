@@ -1,6 +1,8 @@
 ---
 title: "Who Are ILLIT? Members, Birthdays, “Magnetic” and BREAK EVEN (2026 Guide)"
 description: "ILLIT (아일릿) explained by a Korean: the five members and their birthdays, the fandom GLLIT, how “Magnetic” made them famous, every mini album up to 2026's BREAK EVEN, the PRESS START♥ encore in Japan and the songs to start with."
+seoTitle: "ILLIT Members, Birthdays & Fandom GLLIT (2026)"
+seoDescription: "ILLIT (아일릿): the 5 members and their birthdays, fandom name GLLIT, how Magnetic made them famous, BREAK EVEN and the songs to start with."
 category: idols
 sticker: cat/party
 image: /photos/cc-grp-illit.webp

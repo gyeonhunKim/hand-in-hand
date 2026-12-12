@@ -1,6 +1,8 @@
 ---
 title: "Acara Penghargaan Akhir Tahun K-pop 2026–2027: Tanggal, Lokasi & Cara Menonton (AAA, SBS Gayo, Golden Disc)"
 description: "Semua acara akhir tahun K-pop dalam satu tempat: pemenang daesang MMA dan MAMA 2026 (BTS, IVE, CORTIS, aespa, ENHYPEN), AAA di Kaohsiung (5–6 Des), SBS Gayo Daejeon di KINTEX (24–25 Des), festival akhir tahun KBS dan MBC, serta Golden Disc Awards di Hanoi (9–10 Jan 2027)."
+seoTitle: "Acara Awards K-pop 2026–2027: Jadwal & Lokasi"
+seoDescription: "Jadwal acara awards K-pop akhir tahun: pemenang MMA dan MAMA 2026, AAA Kaohsiung, SBS Gayo Daejeon (24–25 Des), Golden Disc dan cara menonton."
 category: music
 sticker: cat/party
 thumb: "연말 시상식 · 가요대전"

@@ -1,6 +1,8 @@
 ---
 title: "Jisoo (BLACKPINK, Kim Ji-soo): Profile, Age, Birthday 3 January, Dramas & Solo Songs"
 description: "BLACKPINK's Jisoo (지수) explained by a Korean: profile, birthday (3 January), her solo songs Flower and Earthquake, her dramas Snowdrop, Newtopia and Netflix's Boyfriend on Demand, and her own label BLISSOO."
+seoTitle: "Jisoo (BLACKPINK, Kim Ji-soo): Age & Profile"
+seoDescription: "BLACKPINK's Jisoo (Kim Ji-soo, 김지수), born 3 January 1995. Solo songs Flower and Earthquake, dramas Snowdrop and Boyfriend on Demand, and FAQ."
 category: idols
 sticker: cat/party
 image: /photos/cc-star-jisoo.webp

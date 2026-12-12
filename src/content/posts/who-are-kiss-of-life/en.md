@@ -1,6 +1,8 @@
 ---
 title: "Who Are KISS OF LIFE? Members, Fandom KISSY & the Songs to Start With (2026 Guide)"
 description: "KISS OF LIFE explained by a Korean: the 4 members, the fandom name KISSY, why their debut was unusual, the songs to start with (Midas Touch, Sticky, Who is she, SWEAT) and what they did in 2026."
+seoTitle: "KISS OF LIFE Members & Fandom Name KISSY"
+seoDescription: "KISS OF LIFE's fandom name is KISSY. The 4 members, why their debut was unusual, songs to start with (Midas Touch, Sticky, SWEAT) and their 2026."
 category: idols
 sticker: cat/party
 pubDate: 2026-12-04T09:12:00Z

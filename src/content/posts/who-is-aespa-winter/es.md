@@ -1,6 +1,8 @@
 ---
 title: "¿Quién es Winter de aespa (Kim Min-jeong)? Perfil, cumpleaños el 1 de enero, canciones en solitario, éxitos de aespa y gira 2027"
 description: "Winter de aespa (윈터, Kim Min-jeong) explicada por un coreano: perfil, cumpleaños (1 de enero), dónde creció, sus canciones en solitario de 2026 Speed of Summer y Saddle Up, los mayores éxitos de aespa para empezar, dónde verla en la gira europea de 2027 y frases coreanas para fans."
+seoTitle: "Winter (aespa, Kim Min-jeong): edad y perfil"
+seoDescription: "¿Cuántos años tiene Winter de aespa? Kim Min-jeong (윈터) nació el 1 de enero de 2001. Perfil, canciones en solitario, éxitos de aespa y gira 2027."
 category: idols
 sticker: cat/party
 image: /photos/cc-star-winter.webp

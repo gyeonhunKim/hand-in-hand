@@ -1,6 +1,8 @@
 ---
 title: "Wer ist ILLITs Wonhee? Das aus Busan stammende Mitglied, das Fans nicht aufhören zu clippen"
 description: "ILLITs Wonhee (원희), erklärt von einem Koreaner: ihr Profil, ILLITs Debüt mit „Magnetic\", das Mini-Album BREAK EVEN, die PRESS START♥-Zugabe in Japan, No Prepare, ihre Heimatstadt Busan und die koreanischen Fan-Wörter, die du kennen solltest."
+seoTitle: "Wonhee (ILLIT): Alter, Geburtstag & Profil"
+seoDescription: "ILLITs Wonhee (원희): geboren am 26. Juni 2007 in Busan. Profil, Debüt mit Magnetic, BREAK EVEN, No Prepare und warum Fans ihre Clips lieben."
 category: idols
 sticker: cat/party
 image: /photos/cc-star-wonhee.webp

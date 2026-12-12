@@ -1,6 +1,8 @@
 ---
 title: "Siapa Winter aespa (Kim Min-jeong)? Profil, Ulang Tahun 1 Jan, Lagu Solo, Hit aespa & Tur 2027"
 description: "Winter aespa (윈터, Kim Min-jeong) dijelaskan oleh seorang Korea: profil, ulang tahun (1 Januari), tempat ia dibesarkan, lagu solo 2026 Speed of Summer dan Saddle Up, lagu aespa terbesar untuk mulai, di mana melihatnya di tur Eropa 2027, dan frasa Korea untuk fans."
+seoTitle: "Winter aespa (Kim Min-jeong): Umur & Profil"
+seoDescription: "Winter aespa (윈터, Kim Min-jeong) lahir 1 Januari 2001. Profil, lagu solo 2026, lagu aespa untuk mulai dan tur 2027."
 category: idols
 sticker: cat/party
 image: /photos/cc-star-winter.webp
