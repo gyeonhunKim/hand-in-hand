@@ -1,3 +1,852 @@
 {
- "_note": "Bias world cup members still without a photo. tools/fetch_bias_photos.py (GitHub Actions: bias-photos.yml, runs when this file changes on a claude/* branch or by hand) takes `file` or searches Commons by `names` + `group` (title must not name another member), keeps only free licences, saves public/photos/cc-bias-*.webp and moves the item to bias-photos.json. Check every new photo by eye. Items left here show a name card."
+ "_note": "Bias world cup members still without a photo. tools/fetch_bias_photos.py (GitHub Actions: bias-photos.yml, runs when this file changes on a claude/* branch or by hand) takes `file` or searches Commons by `names` + `group` (title must not name another member), keeps only free licences, saves public/photos/cc-bias-*.webp and moves the item to bias-photos.json. Check every new photo by eye. Items left here show a name card.",
+ "nct-127--johnny": {
+  "names": [
+   "Johnny",
+   "쟈니"
+  ],
+  "group": [
+   "NCT 127",
+   "NCT"
+  ],
+  "exclude": [
+   "Taeyong",
+   "Yuta",
+   "Doyoung",
+   "Jaehyun",
+   "Jungwoo",
+   "Haechan"
+  ]
+ },
+ "nct-127--taeyong": {
+  "names": [
+   "Taeyong",
+   "태용"
+  ],
+  "group": [
+   "NCT 127",
+   "NCT"
+  ],
+  "exclude": [
+   "Johnny",
+   "Yuta",
+   "Doyoung",
+   "Jaehyun",
+   "Jungwoo",
+   "Haechan"
+  ]
+ },
+ "nct-127--yuta": {
+  "names": [
+   "Yuta",
+   "유타"
+  ],
+  "group": [
+   "NCT 127",
+   "NCT"
+  ],
+  "exclude": [
+   "Johnny",
+   "Taeyong",
+   "Doyoung",
+   "Jaehyun",
+   "Jungwoo",
+   "Haechan"
+  ]
+ },
+ "nct-127--doyoung": {
+  "names": [
+   "Doyoung",
+   "도영"
+  ],
+  "group": [
+   "NCT 127",
+   "NCT"
+  ],
+  "exclude": [
+   "Johnny",
+   "Taeyong",
+   "Yuta",
+   "Jaehyun",
+   "Jungwoo",
+   "Haechan"
+  ]
+ },
+ "nct-127--jaehyun": {
+  "names": [
+   "Jaehyun",
+   "재현"
+  ],
+  "group": [
+   "NCT 127",
+   "NCT"
+  ],
+  "exclude": [
+   "Johnny",
+   "Taeyong",
+   "Yuta",
+   "Doyoung",
+   "Jungwoo",
+   "Haechan"
+  ]
+ },
+ "nct-127--jungwoo": {
+  "names": [
+   "Jungwoo",
+   "정우"
+  ],
+  "group": [
+   "NCT 127",
+   "NCT"
+  ],
+  "exclude": [
+   "Johnny",
+   "Taeyong",
+   "Yuta",
+   "Doyoung",
+   "Jaehyun",
+   "Haechan"
+  ]
+ },
+ "nct-127--haechan": {
+  "names": [
+   "Haechan",
+   "해찬"
+  ],
+  "group": [
+   "NCT 127",
+   "NCT"
+  ],
+  "exclude": [
+   "Johnny",
+   "Taeyong",
+   "Yuta",
+   "Doyoung",
+   "Jaehyun",
+   "Jungwoo"
+  ]
+ },
+ "nct-dream--renjun": {
+  "names": [
+   "Renjun",
+   "런쥔"
+  ],
+  "group": [
+   "NCT Dream",
+   "NCT DREAM",
+   "NCT"
+  ],
+  "exclude": [
+   "Jeno",
+   "Haechan",
+   "Jaemin",
+   "Chenle",
+   "Jisung"
+  ]
+ },
+ "nct-dream--jeno": {
+  "names": [
+   "Jeno",
+   "제노"
+  ],
+  "group": [
+   "NCT Dream",
+   "NCT DREAM",
+   "NCT"
+  ],
+  "exclude": [
+   "Renjun",
+   "Haechan",
+   "Jaemin",
+   "Chenle",
+   "Jisung"
+  ]
+ },
+ "nct-dream--haechan": {
+  "names": [
+   "Haechan",
+   "해찬"
+  ],
+  "group": [
+   "NCT Dream",
+   "NCT DREAM",
+   "NCT"
+  ],
+  "exclude": [
+   "Renjun",
+   "Jeno",
+   "Jaemin",
+   "Chenle",
+   "Jisung"
+  ]
+ },
+ "nct-dream--jaemin": {
+  "names": [
+   "Jaemin",
+   "재민"
+  ],
+  "group": [
+   "NCT Dream",
+   "NCT DREAM",
+   "NCT"
+  ],
+  "exclude": [
+   "Renjun",
+   "Jeno",
+   "Haechan",
+   "Chenle",
+   "Jisung"
+  ]
+ },
+ "nct-dream--chenle": {
+  "names": [
+   "Chenle",
+   "천러"
+  ],
+  "group": [
+   "NCT Dream",
+   "NCT DREAM",
+   "NCT"
+  ],
+  "exclude": [
+   "Renjun",
+   "Jeno",
+   "Haechan",
+   "Jaemin",
+   "Jisung"
+  ]
+ },
+ "nct-dream--jisung": {
+  "names": [
+   "Jisung",
+   "지성"
+  ],
+  "group": [
+   "NCT Dream",
+   "NCT DREAM",
+   "NCT"
+  ],
+  "exclude": [
+   "Renjun",
+   "Jeno",
+   "Haechan",
+   "Jaemin",
+   "Chenle"
+  ]
+ },
+ "riize--shotaro": {
+  "names": [
+   "Shotaro",
+   "쇼타로"
+  ],
+  "group": [
+   "RIIZE",
+   "Riize"
+  ],
+  "exclude": [
+   "Eunseok",
+   "Sungchan",
+   "Wonbin",
+   "Sohee",
+   "Anton"
+  ]
+ },
+ "riize--eunseok": {
+  "names": [
+   "Eunseok",
+   "은석"
+  ],
+  "group": [
+   "RIIZE",
+   "Riize"
+  ],
+  "exclude": [
+   "Shotaro",
+   "Sungchan",
+   "Wonbin",
+   "Sohee",
+   "Anton"
+  ]
+ },
+ "riize--sungchan": {
+  "names": [
+   "Sungchan",
+   "성찬"
+  ],
+  "group": [
+   "RIIZE",
+   "Riize"
+  ],
+  "exclude": [
+   "Shotaro",
+   "Eunseok",
+   "Wonbin",
+   "Sohee",
+   "Anton"
+  ]
+ },
+ "riize--wonbin": {
+  "names": [
+   "Wonbin",
+   "원빈"
+  ],
+  "group": [
+   "RIIZE",
+   "Riize"
+  ],
+  "exclude": [
+   "Shotaro",
+   "Eunseok",
+   "Sungchan",
+   "Sohee",
+   "Anton"
+  ]
+ },
+ "riize--sohee": {
+  "names": [
+   "Sohee",
+   "소희"
+  ],
+  "group": [
+   "RIIZE",
+   "Riize"
+  ],
+  "exclude": [
+   "Shotaro",
+   "Eunseok",
+   "Sungchan",
+   "Wonbin",
+   "Anton"
+  ]
+ },
+ "riize--anton": {
+  "names": [
+   "Anton",
+   "앤톤"
+  ],
+  "group": [
+   "RIIZE",
+   "Riize"
+  ],
+  "exclude": [
+   "Shotaro",
+   "Eunseok",
+   "Sungchan",
+   "Wonbin",
+   "Sohee"
+  ]
+ },
+ "boynextdoor--sungho": {
+  "names": [
+   "Sungho",
+   "성호"
+  ],
+  "group": [
+   "BOYNEXTDOOR",
+   "BoyNextDoor",
+   "Boynextdoor"
+  ],
+  "exclude": [
+   "Riwoo",
+   "Jaehyun",
+   "Taesan",
+   "Leehan",
+   "Woonhak"
+  ]
+ },
+ "boynextdoor--riwoo": {
+  "names": [
+   "Riwoo",
+   "리우"
+  ],
+  "group": [
+   "BOYNEXTDOOR",
+   "BoyNextDoor",
+   "Boynextdoor"
+  ],
+  "exclude": [
+   "Sungho",
+   "Jaehyun",
+   "Taesan",
+   "Leehan",
+   "Woonhak"
+  ]
+ },
+ "boynextdoor--jaehyun": {
+  "names": [
+   "Jaehyun",
+   "명재현"
+  ],
+  "group": [
+   "BOYNEXTDOOR",
+   "BoyNextDoor",
+   "Boynextdoor"
+  ],
+  "exclude": [
+   "Sungho",
+   "Riwoo",
+   "Taesan",
+   "Leehan",
+   "Woonhak"
+  ]
+ },
+ "boynextdoor--taesan": {
+  "names": [
+   "Taesan",
+   "태산"
+  ],
+  "group": [
+   "BOYNEXTDOOR",
+   "BoyNextDoor",
+   "Boynextdoor"
+  ],
+  "exclude": [
+   "Sungho",
+   "Riwoo",
+   "Jaehyun",
+   "Leehan",
+   "Woonhak"
+  ]
+ },
+ "boynextdoor--leehan": {
+  "names": [
+   "Leehan",
+   "이한"
+  ],
+  "group": [
+   "BOYNEXTDOOR",
+   "BoyNextDoor",
+   "Boynextdoor"
+  ],
+  "exclude": [
+   "Sungho",
+   "Riwoo",
+   "Jaehyun",
+   "Taesan",
+   "Woonhak"
+  ]
+ },
+ "boynextdoor--woonhak": {
+  "names": [
+   "Woonhak",
+   "운학"
+  ],
+  "group": [
+   "BOYNEXTDOOR",
+   "BoyNextDoor",
+   "Boynextdoor"
+  ],
+  "exclude": [
+   "Sungho",
+   "Riwoo",
+   "Jaehyun",
+   "Taesan",
+   "Leehan"
+  ]
+ },
+ "i-dle--miyeon": {
+  "names": [
+   "Miyeon",
+   "미연"
+  ],
+  "group": [
+   "i-dle",
+   "I-dle",
+   "(G)I-dle",
+   "(G)I-DLE",
+   "GIDLE"
+  ],
+  "exclude": [
+   "Minnie",
+   "Soyeon",
+   "Yuqi",
+   "Shuhua"
+  ]
+ },
+ "i-dle--minnie": {
+  "names": [
+   "Minnie",
+   "민니"
+  ],
+  "group": [
+   "i-dle",
+   "I-dle",
+   "(G)I-dle",
+   "(G)I-DLE",
+   "GIDLE"
+  ],
+  "exclude": [
+   "Miyeon",
+   "Soyeon",
+   "Yuqi",
+   "Shuhua"
+  ]
+ },
+ "i-dle--soyeon": {
+  "names": [
+   "Soyeon",
+   "소연"
+  ],
+  "group": [
+   "i-dle",
+   "I-dle",
+   "(G)I-dle",
+   "(G)I-DLE",
+   "GIDLE"
+  ],
+  "exclude": [
+   "Miyeon",
+   "Minnie",
+   "Yuqi",
+   "Shuhua"
+  ]
+ },
+ "i-dle--yuqi": {
+  "names": [
+   "Yuqi",
+   "우기"
+  ],
+  "group": [
+   "i-dle",
+   "I-dle",
+   "(G)I-dle",
+   "(G)I-DLE",
+   "GIDLE"
+  ],
+  "exclude": [
+   "Miyeon",
+   "Minnie",
+   "Soyeon",
+   "Shuhua"
+  ]
+ },
+ "i-dle--shuhua": {
+  "names": [
+   "Shuhua",
+   "슈화"
+  ],
+  "group": [
+   "i-dle",
+   "I-dle",
+   "(G)I-dle",
+   "(G)I-DLE",
+   "GIDLE"
+  ],
+  "exclude": [
+   "Miyeon",
+   "Minnie",
+   "Soyeon",
+   "Yuqi"
+  ]
+ },
+ "red-velvet--irene": {
+  "names": [
+   "Irene",
+   "아이린"
+  ],
+  "group": [
+   "Red Velvet"
+  ],
+  "exclude": [
+   "Seulgi",
+   "Wendy",
+   "Joy",
+   "Yeri"
+  ]
+ },
+ "red-velvet--seulgi": {
+  "names": [
+   "Seulgi",
+   "슬기"
+  ],
+  "group": [
+   "Red Velvet"
+  ],
+  "exclude": [
+   "Irene",
+   "Wendy",
+   "Joy",
+   "Yeri"
+  ]
+ },
+ "red-velvet--wendy": {
+  "names": [
+   "Wendy",
+   "웬디"
+  ],
+  "group": [
+   "Red Velvet"
+  ],
+  "exclude": [
+   "Irene",
+   "Seulgi",
+   "Joy",
+   "Yeri"
+  ]
+ },
+ "red-velvet--joy": {
+  "names": [
+   "Joy",
+   "조이"
+  ],
+  "group": [
+   "Red Velvet"
+  ],
+  "exclude": [
+   "Irene",
+   "Seulgi",
+   "Wendy",
+   "Yeri"
+  ]
+ },
+ "red-velvet--yeri": {
+  "names": [
+   "Yeri",
+   "예리"
+  ],
+  "group": [
+   "Red Velvet"
+  ],
+  "exclude": [
+   "Irene",
+   "Seulgi",
+   "Wendy",
+   "Joy"
+  ]
+ },
+ "stayc--sumin": {
+  "names": [
+   "Sumin",
+   "수민"
+  ],
+  "group": [
+   "STAYC",
+   "StayC"
+  ],
+  "exclude": [
+   "Sieun",
+   "Isa",
+   "Seeun",
+   "Yoon",
+   "J"
+  ]
+ },
+ "stayc--sieun": {
+  "names": [
+   "Sieun",
+   "시은"
+  ],
+  "group": [
+   "STAYC",
+   "StayC"
+  ],
+  "exclude": [
+   "Sumin",
+   "Isa",
+   "Seeun",
+   "Yoon",
+   "J"
+  ]
+ },
+ "stayc--isa": {
+  "names": [
+   "Isa",
+   "아이사"
+  ],
+  "group": [
+   "STAYC",
+   "StayC"
+  ],
+  "exclude": [
+   "Sumin",
+   "Sieun",
+   "Seeun",
+   "Yoon",
+   "J"
+  ]
+ },
+ "stayc--seeun": {
+  "names": [
+   "Seeun",
+   "세은"
+  ],
+  "group": [
+   "STAYC",
+   "StayC"
+  ],
+  "exclude": [
+   "Sumin",
+   "Sieun",
+   "Isa",
+   "Yoon",
+   "J"
+  ]
+ },
+ "stayc--yoon": {
+  "names": [
+   "Yoon",
+   "윤"
+  ],
+  "group": [
+   "STAYC",
+   "StayC"
+  ],
+  "exclude": [
+   "Sumin",
+   "Sieun",
+   "Isa",
+   "Seeun",
+   "J"
+  ]
+ },
+ "stayc--j": {
+  "names": [
+   "J",
+   "재이"
+  ],
+  "group": [
+   "STAYC",
+   "StayC"
+  ],
+  "exclude": [
+   "Sumin",
+   "Sieun",
+   "Isa",
+   "Seeun",
+   "Yoon"
+  ]
+ },
+ "babymonster--ruka": {
+  "names": [
+   "Ruka",
+   "루카"
+  ],
+  "group": [
+   "BABYMONSTER",
+   "BabyMonster",
+   "Babymonster"
+  ],
+  "exclude": [
+   "Pharita",
+   "Asa",
+   "Ahyeon",
+   "Rami",
+   "Rora",
+   "Chiquita"
+  ]
+ },
+ "babymonster--pharita": {
+  "names": [
+   "Pharita",
+   "파리타"
+  ],
+  "group": [
+   "BABYMONSTER",
+   "BabyMonster",
+   "Babymonster"
+  ],
+  "exclude": [
+   "Ruka",
+   "Asa",
+   "Ahyeon",
+   "Rami",
+   "Rora",
+   "Chiquita"
+  ]
+ },
+ "babymonster--asa": {
+  "names": [
+   "Asa",
+   "아사"
+  ],
+  "group": [
+   "BABYMONSTER",
+   "BabyMonster",
+   "Babymonster"
+  ],
+  "exclude": [
+   "Ruka",
+   "Pharita",
+   "Ahyeon",
+   "Rami",
+   "Rora",
+   "Chiquita"
+  ]
+ },
+ "babymonster--ahyeon": {
+  "names": [
+   "Ahyeon",
+   "아현"
+  ],
+  "group": [
+   "BABYMONSTER",
+   "BabyMonster",
+   "Babymonster"
+  ],
+  "exclude": [
+   "Ruka",
+   "Pharita",
+   "Asa",
+   "Rami",
+   "Rora",
+   "Chiquita"
+  ]
+ },
+ "babymonster--rami": {
+  "names": [
+   "Rami",
+   "라미"
+  ],
+  "group": [
+   "BABYMONSTER",
+   "BabyMonster",
+   "Babymonster"
+  ],
+  "exclude": [
+   "Ruka",
+   "Pharita",
+   "Asa",
+   "Ahyeon",
+   "Rora",
+   "Chiquita"
+  ]
+ },
+ "babymonster--rora": {
+  "names": [
+   "Rora",
+   "로라"
+  ],
+  "group": [
+   "BABYMONSTER",
+   "BabyMonster",
+   "Babymonster"
+  ],
+  "exclude": [
+   "Ruka",
+   "Pharita",
+   "Asa",
+   "Ahyeon",
+   "Rami",
+   "Chiquita"
+  ]
+ },
+ "babymonster--chiquita": {
+  "names": [
+   "Chiquita",
+   "치키타"
+  ],
+  "group": [
+   "BABYMONSTER",
+   "BabyMonster",
+   "Babymonster"
+  ],
+  "exclude": [
+   "Ruka",
+   "Pharita",
+   "Asa",
+   "Ahyeon",
+   "Rami",
+   "Rora"
+  ]
+ }
 }
