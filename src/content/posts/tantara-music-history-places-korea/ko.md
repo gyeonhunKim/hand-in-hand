@@ -1,12 +1,15 @@
 ---
-title: "탄타라의 한국: 1960~80년대 가요 역사를 걷는 장소 (서울, 경주)"
+title: "천천히 강렬하게(탄타라) 촬영지와 그 시절 장소: 1960~80년대 가요 역사를 걷는 장소 (서울, 경주)"
 description: "탄타라 재밌게 봤다면 그 시대의 실제 장소로. 1969년 낙원상가, 미8군 무대와 이태원, 1978년 세종문화회관, 을지로 LP 바, 경주 한국대중음악박물관과 가는 법. 촬영지는 확인되는 대로 추가해요."
 category: travel
 sticker: cat/suitcase
 image: /photos/art-film-reel.webp
 thumb: "탄타라 · 그 시절 장소"
+seoTitle: "천천히 강렬하게 촬영지·세트장과 그 시절 장소"
+seoDescription: "천천히 강렬하게(탄타라) 촬영지는 어디? 홍성 옛 홍성여고 세트·창원 촬영 보도 정리와 서울·경주에서 걸어 보는 1960~80년대 가요 역사 장소."
 live: true
 pubDate: 2026-12-07T09:37:00Z
+updatedDate: 2026-12-12T18:30:00Z
 sources:
   - { title: "Wikipedia: Tantara (TV series)", url: "https://en.wikipedia.org/wiki/Tantara_(TV_series)" }
   - { title: "The Week: Tantara explores the post-war rise of Korean showbiz", url: "https://www.theweek.in/news/entertainment/2026/10/25/tantara-netflix-k-drama-release.html" }
@@ -14,13 +17,25 @@ sources:
   - { title: "Wikipedia: K Pop Museum", url: "https://en.wikipedia.org/wiki/K_Pop_Museum" }
   - { title: "Korea JoongAng Daily: From guitar picks to pianos, Nakwon sells it all", url: "https://www.koreajoongangdaily.com/korea/from-guitar-picks-to-pianos-nakwon-sells-it-all/11307575" }
   - { title: "Seoul Media Hub: 낙원에는 음악과 낭만이 흐른다", url: "https://mediahub.seoul.go.kr/archives/1504471" }
+  - { title: "Hizine: Tantara (옛 홍성여고 세트)", url: "https://hizine.net/en/titles/tantara/" }
+  - { title: "MyDramaList News: Tantara reveals sets recreating 1960s–80s Korean showbiz", url: "https://news.mydramalist.com/article/29512-tantara-production-stills-song-hye-kyo-gong-yoo" }
   - { title: "Sejong Center for the Performing Arts (official)", url: "https://www.sejongpac.or.kr/" }
 ---
 <img class="inline-sticker" src="/stickers/cat/camera.webp" alt="" width="110" height="110" />
 
-넷플릭스 **탄타라**는 **1960\~80년대 한국 연예계**에서 성공을 꿈꾸는 두 친구의 이야기예요. 가요, TV, 스타가 탄생하던 시절이죠. 시간 여행은 못 하지만 그 세계가 펼쳐졌던 장소는 지금도 걸어 볼 수 있어요. 해외 탄타라 팬에게 알려 줄 여행 코스예요. 🎸
+넷플릭스 **천천히 강렬하게**(영문 제목 탄타라)는 **1960\~80년대 한국 연예계**에서 성공을 꿈꾸는 두 친구의 이야기예요. 가요, TV, 스타가 탄생하던 시절이죠. 시간 여행은 못 하지만 그 세계가 펼쳐졌던 장소는 지금도 걸어 볼 수 있어요. 해외 탄타라 팬에게 알려 줄 여행 코스예요. 🎸
 
-> **촬영지 안내:** 탄타라 촬영지는 아직 공식적으로 알려지지 않았어요. 공개 후 확인되는 대로 이 글에 추가할게요. 아래는 촬영지가 아니라 **그 시대의 실제 역사적 장소**예요.
+> 이 글의 장소들은 촬영지가 아니라 **그 시대의 실제 역사적 장소**예요. 촬영에 대해 알려진 내용은 바로 아래에 정리했어요.
+
+## 촬영지는 어디예요?
+
+넷플릭스는 공식 촬영지 목록을 내지 않았어요(파트1 공개 후 2026년 12월 12일 확인). 보도된 내용은 이래요.
+
+- **충남 홍성 옛 홍성여고:** 문 닫은 학교를 통째로 빌려 1960\~80년대 연예계 대형 세트로 만들었고, 충남콘텐츠진흥원이 지원했다고 해요. **일반 공개되지 않는 세트**예요.
+- **경남 창원:** 중앙동 일대에서 촬영했다는 보도가 있지만 어떤 장면인지는 알려지지 않았어요.
+- **세트:** 넷플릭스가 공개한 스틸 속 1960년대 판자촌과 시장(전쟁 뒤 미군 부대에서 나온 깡통과 캔 뚜껑으로 지음), 명동 거리는 모두 **지은 세트**예요.
+
+그래서 아직은 "민자가 서 있던 곳"을 찾아갈 수는 없어요. 방문 가능한 촬영지가 확인되면 여기에 추가할게요. 그때까지는 아래 장소에서 드라마의 실제 시대를 걸어 보세요.
 
 ## 서울
 
@@ -81,11 +96,20 @@ sources:
 
 </div>
 
+## 자주 묻는 질문
+
+**천천히 강렬하게(탄타라) 촬영지는 어디예요?** 넷플릭스 공식 발표는 없어요. 충남 홍성 옛 홍성여고에 대형 시대극 세트를 지었고 창원에서도 촬영했다는 보도가 있어요. 1960년대 마을과 명동 거리는 세트예요.
+
+**세트장에 가 볼 수 있어요?** 아니요, 보도된 세트는 일반에 공개되지 않아요. 대신 서울 낙원상가·세종문화회관, 경주 한국대중음악박물관처럼 그 시절의 실제 장소는 갈 수 있어요.
+
+**한국 대중가요는 어디서 시작됐어요?** 1950\~60년대 많은 가수가 용산 등 미8군 무대에서 시작해 라디오, TV, 세종문화회관(1978) 같은 큰 무대로 갔어요.
+
 ## 탄타라 더 보기
 
 - [탄타라 출연진·등장인물](/ko/posts/tantara-cast-characters-guide/)
 - [탄타라 공개 시간·일정](/ko/posts/tantara-release-time-schedule/)
-- [탄타라 총정리](/ko/posts/tantara-netflix-guide/)
+- [천천히 강렬하게(탄타라) 총정리](/ko/posts/tantara-netflix-guide/)
+- 🎤 나만의 스타 키우기: [K팝 연습생 게임](/ko/kpop-trainee/)
 
 <div class="kcorner">
 
