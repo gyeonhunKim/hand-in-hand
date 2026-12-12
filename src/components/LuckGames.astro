@@ -1,10 +1,11 @@
 ---
-// "More games" box shared by the browser-only games (ladder, roulette, draw lots, snail race, K-pop bias world cup, dream group), so each links to the others.
+// "More games" box shared by the browser-only games (ladder, roulette, draw lots, snail race, K-pop bias world cup, dream group, trainee simulator), so each links to the others.
 import { mk } from '../i18n/tr';
 import { href, type Lang } from '../i18n/ui';
-interface Props { lang: Lang; current: 'ladder-game' | 'roulette' | 'draw-lots' | 'snail-race' | 'kpop-bias-game' | 'kpop-dream-group' }
+interface Props { lang: Lang; current: 'ladder-game' | 'roulette' | 'draw-lots' | 'snail-race' | 'kpop-bias-game' | 'kpop-dream-group' | 'kpop-trainee' }
 const { lang, current } = Astro.props; const tx = mk(lang);
 const games = [
+  { path: 'kpop-trainee', icon: '🎤', name: tx('K-pop trainee simulator', 'K팝 연습생 키우기'), sub: tx('Dress up, train and debut', '옷 입히고 연습해서 데뷔까지') },
   { path: 'ladder-game', icon: '🪜', name: tx('Ladder game', '사다리타기'), sub: tx('Names at the top, prizes at the bottom', '이름 넣고 사다리 타고 내려가기') },
   { path: 'roulette', icon: '🎡', name: tx('Roulette wheel', '룰렛 돌리기'), sub: tx('Spin to pick a name or a lunch menu', '점심 메뉴, 벌칙, 사람 정하기') },
   { path: 'snail-race', icon: '🐌', name: tx('Snail race', '달팽이 레이스'), sub: tx('Pick a snail, watch them nap and dash', '내 달팽이 찍고 졸다 질주하는 경주 구경') },

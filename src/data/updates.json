@@ -1,6 +1,7 @@
 {
  "_note": "Reader-facing site updates (newest first). Shown in the footer (latest one) and on /updates/. en + ko required; other languages optional (fall back to en). link = path without language prefix.",
  "items": [
+  {"date": "2026-12-12", "link": "kpop-trainee/", "en": "New game: K-pop trainee simulator. Create your trainee, dress them up, play dance and vocal mini-games, pass the monthly evaluations and choose your debut: group, co-ed or solo", "ko": "새 게임: K팝 연습생 키우기. 나만의 연습생을 만들어 옷을 입히고, 댄스·보컬 미니게임으로 실력을 키워 월말 평가를 통과하면 데뷔 상담! 그룹·혼성·솔로 중에 골라요"},
  {"date": "2026-12-12", "link": "posts/textbook-korean-vs-real-korean/", "en": "New: textbook Korean vs real Korean. 15 phrases Koreans rarely say (당신, 안녕하십니까, 그렇습니까?, 천만에요) and what they say instead, with a before-and-after chat", "ko": "새 글: 교과서 한국어 vs 실제 한국어. 한국인은 잘 안 쓰는 표현 15가지(당신, 안녕하십니까, 그렇습니까?, 천만에요)와 대신 쓰는 말, 대화 비교까지"},
   {"date": "2026-12-12", "link": "kpop-bias-game/", "en": "Bias world cup: most members now have several photos, so each new game shows a different one (it stays the same until the final)", "ko": "최애 월드컵: 대부분 멤버가 사진이 여러 장이 됐어요. 새 판마다 다른 사진이 나오고, 한 판 안에서는 결승까지 같은 사진이에요"},
   {"date": "2026-12-11", "link": "posts/how-koreans-do-winter/", "en": "New: how Koreans actually do winter. Hunting bungeoppang stalls with an app, free fish-cake broth, the long-padding uniform, hot floors and tangerines, ice fishing and winter strawberries", "ko": "새 글: 한국인의 겨울나기. 앱으로 붕어빵 사냥, 공짜 어묵 국물, 롱패딩 교복, 온돌과 귤, 산천어 얼음낚시, 겨울 딸기까지"},
