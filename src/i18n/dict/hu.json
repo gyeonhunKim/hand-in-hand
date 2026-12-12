@@ -211,7 +211,8 @@
 "votes": "szavazat",
 "you": "te",
 "☆ Save word": "☆ Szó mentése",
-"☕ coffee": "☕ kávé",
+"💜 Support KChingu": "💜 Támogasd a KChingut",
+"Donations pay for the server and new content.": "A támogatás a szerver költségeire és új tartalmakra megy.",
 "✈️ Thinking of visiting Korea?": "✈️ Koreába készülsz?",
 "❤️ Saved": "❤️ Elmentve",
 "⭐ Saved": "⭐ Mentve",
@@ -481,5 +482,10 @@
 "More games": "További játékok",
 "Dream group maker": "Álomcsapat-készítő",
 "“friend”": "„barát”",
-"your Korean friend": "a koreai barátod"
+"your Korean friend": "a koreai barátod",
+"✈️ Going to Korea for {n}?": "✈️ Koreába mennél {n} miatt?",
+"📍 {g} places in Korea": "📍 {g} helyszínek Koreában",
+"📍 K-pop fan trip: Seoul in 3 days": "📍 K-pop rajongói út: Szöul 3 nap",
+"🎫 Concerts & events in Korea": "🎫 Koncertek és események Koreában",
+"🏨 Where to stay near the venues": "🏨 Szállás a helyszínek közelében"
 }

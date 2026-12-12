@@ -1,16 +1,17 @@
 ---
 import { mk } from '../i18n/tr';
-// Small, quiet support line at the end of posts: one sentence, a feedback link and a low-key coffee link.
-// No big card, no photo, no guilt.
+// Small, quiet support line at the end of posts and games: one sentence, a feedback link and a low-key donate link (Ko-fi)
+// that says what the money is for (server + new content). No coffee wording (owner, 12-12), no big card, no photo, no guilt.
 import { SUPPORT_URL, href, type Lang } from '../i18n/ui';
 interface Props { lang: Lang; compact?: boolean }
-const { lang } = Astro.props; const en = lang !== 'ko'; const tx = mk(lang);
+const { lang } = Astro.props; const tx = mk(lang);
 ---
 {SUPPORT_URL && (
   <p class="sup">
     {tx('Made by one Korean in Hungary, updated every day. Spotted a mistake or have an idea?', '헝가리 사는 한국인 한 명이 매일 업데이트해요. 틀린 곳이나 아이디어가 있으면 알려 주세요.')}
     {' '}<a href={href(lang, 'about/')}>{tx('Tell me', '의견 남기기')}</a>
-    {' · '}<a href={SUPPORT_URL} target="_blank" rel="noopener">{tx('☕ coffee', '☕ 커피 한 잔')}</a>
+    {' · '}<a href={SUPPORT_URL} target="_blank" rel="noopener">{tx('💜 Support KChingu', '💜 후원하기')}</a>
+    {' '}<span>{tx('Donations pay for the server and new content.', '후원은 서버 유지와 새 콘텐츠 작업에 써요.')}</span>
   </p>
 )}
 <style>

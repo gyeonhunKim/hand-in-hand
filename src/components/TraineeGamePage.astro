@@ -11,6 +11,7 @@
 import { mk } from '../i18n/tr';
 import Base from '../layouts/Base.astro';
 import LuckGames from './LuckGames.astro';
+import Support from './Support.astro';
 import { href, type Lang } from '../i18n/ui';
 interface Props { lang: Lang }
 const { lang } = Astro.props; const tx = mk(lang);
@@ -168,6 +169,7 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
     </div>
 
     <LuckGames lang={lang} current="kpop-trainee" />
+    <Support lang={lang} />
 
     <section class="tg-info">
       <h2>{tx('How to play', '하는 법')}</h2>

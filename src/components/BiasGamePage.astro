@@ -12,6 +12,7 @@
 import { mk } from '../i18n/tr';
 import Base from '../layouts/Base.astro';
 import LuckGames from './LuckGames.astro';
+import Support from './Support.astro';
 import memberData from '../data/artist-members.json';
 import stars from '../data/stars.json';
 import photoData from '../data/bias-photos.json';
@@ -85,6 +86,7 @@ const T = {
   noData: tx('No results for this period yet. Finish a world cup to put your bias on the board!', '아직 이 기간 결과가 없어요. 월드컵을 끝까지 해서 첫 순위를 만들어 주세요!'),
   basis: tx('Based on {g} finished world cups.', '완료된 월드컵 {g}판 기준.'),
   few: tx('Still only a few results, so the order changes fast.', '아직 결과가 적어서 순위가 빨리 바뀌어요.'),
+  tripH: tx('✈️ Going to Korea for {n}?', '🎤 {n} 더 즐기기'),
   sets: { 'mix-girl': tx('Girl groups', '걸그룹'), 'mix-boy': tx('Boy groups', '보이그룹'), 'mix-all': tx('Everyone', '전체') } as Record<string, string>,
 };
 const faq = [
@@ -114,7 +116,21 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
   { '@type': 'WebApplication', name: title, url: `https://kchingu.net${href(lang, 'kpop-bias-game/')}`, applicationCategory: 'GameApplication', operatingSystem: 'Any', offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' }, inLanguage: lang },
   { '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
 ] };
-const data = { groups: groups.map((g) => ({ ...g, h: g.hub ? href(lang, `artist/${g.id}/`) : '' })), post: href(lang, 'posts/'), write: href(lang, 'writing-practice/') };
+// Result card "Going to Korea for your bias?": the group's own places guide when we have one, else the general K-pop fan trip,
+// plus what's on in Korea and where to stay near the venues. Korean readers (mostly in Korea, many young) get no travel or booking
+// pages, only more fan things to do. Untranslated posts link to the English page.
+const PLACES: Record<string, string> = { bts: 'bts-places-in-korea-army-guide', blackpink: 'blackpink-places-in-korea-blink-guide', ateez: 'ateez-san-hometown-namhae-trip', tws: 'tws-shinyu-hometown-yesan-trip' };
+const enPosts = lang === 'en' ? posts : new Set((await getPosts('en')).map((p) => postSlug(p.id)));
+const postUrl = (s: string) => (posts.has(s) ? href(lang, `posts/${s}/`) : enPosts.has(s) ? href('en', `posts/${s}/`) : '');
+const trip = lang === 'ko'
+  ? { places: {}, links: [[href(lang, 'kpop-korea-now/'), '📅 다가오는 공연·생일'], [href(lang, 'kpop-dream-group/'), '🎤 드림 그룹 만들기'], [href(lang, 'kpop-trainee/'), '⭐ 연습생 게임']] }
+  : {
+      places: Object.fromEntries(Object.entries(PLACES).map(([g, s]) => [g, postUrl(s)]).filter(([, u]) => u)),
+      fallback: [postUrl('kpop-fan-trip-seoul-3-days'), tx('📍 K-pop fan trip: Seoul in 3 days', '📍 K팝 팬 서울 3일 여행')],
+      placesLabel: tx('📍 {g} places in Korea', '📍 {g} 한국 성지'),
+      links: [[href(lang, 'kpop-korea-now/'), tx('🎫 Concerts & events in Korea', '🎫 한국 공연·이벤트')], [postUrl('seoul-kpop-concert-venues-where-to-stay'), tx('🏨 Where to stay near the venues', '🏨 공연장 근처 숙소')]].filter(([u]) => u),
+    };
+const data = { groups: groups.map((g) => ({ ...g, h: g.hub ? href(lang, `artist/${g.id}/`) : '' })), post: href(lang, 'posts/'), write: href(lang, 'writing-practice/'), trip };
 ---
 <Base lang={lang} title={title} description={desc} altPath="kpop-bias-game/" jsonLd={jsonLd} image="/stickers/kpop-bias-game.jpg">
   <div class="bg">
@@ -191,6 +207,10 @@ const data = { groups: groups.map((g) => ({ ...g, h: g.hub ? href(lang, `artist/
         <button type="button" class="pri" data-share>📤 {tx('Share my bias', '결과 공유')}</button>
         <button type="button" class="pri" data-img>📸 {tx('Save result image', '결과 이미지 저장')}</button>
       </div>
+      <div class="bg-trip" data-trip data-box="bias-trip" hidden>
+        <p class="bg-trip-h" data-trip-h></p>
+        <p class="bg-trip-l" data-trip-l></p>
+      </div>
       <ol class="bg-podium" data-podium></ol>
       <details class="bg-bracket">
         <summary>{tx('🗂️ My bracket, match by match', '🗂️ 내 대진표 전체 보기')}</summary>
@@ -231,6 +251,7 @@ const data = { groups: groups.map((g) => ({ ...g, h: g.hub ? href(lang, `artist/
     </section>
 
     <LuckGames lang={lang} current="kpop-bias-game" />
+    <Support lang={lang} />
 
     <section class="bg-info">
       <h2>{tx('How to play', '하는 법')}</h2>
@@ -265,7 +286,7 @@ const data = { groups: groups.map((g) => ({ ...g, h: g.hub ? href(lang, `artist/
   type M = { i: string; n: string; k: string; b?: string; p?: string; w?: string; ph?: P; ps?: P[]; g: G };
   type Stats = { games: number; wins: Record<string, number>; matches: Record<string, [number, number]> };
   const T = JSON.parse(document.querySelector('[data-bg-t]')!.textContent || '{}');
-  const D = JSON.parse(document.querySelector('[data-bg-d]')!.textContent || '{}') as { groups: G[]; post: string; write: string };
+  const D = JSON.parse(document.querySelector('[data-bg-d]')!.textContent || '{}') as { groups: G[]; post: string; write: string; trip: { places: Record<string, string>; fallback?: [string, string]; placesLabel?: string; links: [string, string][] } };
   const $ = <E extends Element = HTMLElement>(s: string) => document.querySelector<E>(s)!;
   const $$ = <E extends Element = HTMLElement>(s: string) => [...document.querySelectorAll<E>(s)];
   const setup = $('[data-setup]'), play = $('[data-play]'), result = $('[data-result]'), stage = $('[data-stage]');
@@ -452,6 +473,25 @@ const data = { groups: groups.map((g) => ({ ...g, h: g.hub ? href(lang, `artist/
     if (m.g.h) a(m.g.h, T.hub.replace('{g}', gName(m.g)));
     if (/[가-힣]/.test(m.k)) a(`${D.write}?t=${encodeURIComponent(`${m.k} | ${m.n}`)}&title=${encodeURIComponent(m.k)}`, T.write.replace('{k}', m.k));
   }
+  // "Going to Korea for your bias?" card. Clicks are counted like affiliate clicks (/api/out, box bias-trip, own host) so /admin/
+  // shows how many players go on from the game to the trip pages.
+  function trip(m: M) {
+    const box = $('[data-trip]'), l = $('[data-trip-l]'), t = D.trip; l.replaceChildren();
+    const add = (url: string, text: string) => { if (!url) return; const a = document.createElement('a'); a.href = url; a.textContent = text; l.append(a); };
+    const own = t.places[m.g.id];
+    if (own) add(own, (t.placesLabel || '').replace('{g}', gName(m.g)));
+    else if (t.fallback && m.g.kind !== 'star') add(t.fallback[0], t.fallback[1]);
+    t.links.forEach(([u, x]) => add(u, x));
+    $('[data-trip-h]').textContent = T.tripH.replace('{n}', mName(m));
+    box.hidden = !l.childElementCount;
+  }
+  $('[data-trip]').addEventListener('click', (e) => {
+    if (!(e.target as Element).closest('a')) return;
+    try {
+      if (localStorage.getItem('kchingu-nostats') || localStorage.getItem('kchingu-admin-keep')) return;
+      fetch('/api/out', { method: 'POST', keepalive: true, headers: { 'content-type': 'application/json' }, body: JSON.stringify({ path: location.pathname, host: location.hostname, box: 'bias-trip' }) });
+    } catch (x) {}
+  });
   function avatar(m: M) {
     const el = document.createElement(m.ph ? 'img' : 'span'); el.className = 'av'; el.style.setProperty('--c', color(m));
     if (m.ph) { (el as HTMLImageElement).src = m.ph.s; (el as HTMLImageElement).alt = ''; (el as HTMLImageElement).loading = 'lazy'; } else el.textContent = mono(m);
@@ -467,7 +507,7 @@ const data = { groups: groups.map((g) => ({ ...g, h: g.hub ? href(lang, `artist/
     $('.bg-champ').classList.toggle('photo', !!w.ph);
     $('[data-champ-n]').textContent = mName(w);
     $('[data-champ-sub]').textContent = [altName(w), label(w), w.b ? '🎂 ' + w.b : ''].filter(Boolean).join(' · ');
-    links(w);
+    links(w); trip(w);
     const pod = $('[data-podium]'); pod.replaceChildren();
     [[w], lostAt(2), lostAt(4)].forEach((ms, r) => ms.forEach((m) => {
       const li = document.createElement('li'); li.style.setProperty('--c', color(m));
@@ -759,6 +799,10 @@ const data = { groups: groups.map((g) => ({ ...g, h: g.hub ? href(lang, `artist/
   .bg-champ-sub { font-weight: 700; opacity: .92; }
   .bg-champ-stat { margin: 12px 0 0; font-weight: 800; color: var(--text); }
   .bg-champ-stat:empty { display: none; }
+  .bg-trip { margin: 14px auto 0; max-width: 520px; padding: 12px 14px; border-radius: 16px; background: color-mix(in srgb, var(--c) 8%, var(--panel)); border: 1px dashed color-mix(in srgb, var(--c) 45%, var(--line)); }
+  .bg-trip-h { margin: 0 0 8px; font-weight: 800; font-size: .95rem; }
+  .bg-trip-l { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin: 0; }
+  .bg-trip-l :global(a) { display: inline-block; padding: 7px 12px; border-radius: 12px; background: var(--panel); border: 1px solid var(--line); color: var(--text); font-weight: 700; font-size: .85rem; text-decoration: none; }
   .bg-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin: 12px 0 0; }
   .bg-links :global(a) { display: inline-block; padding: 8px 14px; border-radius: 12px; border: 1px solid var(--accent); color: var(--accent); background: var(--panel); font-weight: 800; font-size: .9rem; text-decoration: none; }
   .bg-podium { list-style: none; padding: 0; margin: 16px auto 0; max-width: 420px; display: grid; gap: 6px; text-align: left; }
