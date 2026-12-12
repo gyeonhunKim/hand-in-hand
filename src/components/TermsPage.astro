@@ -1,0 +1,100 @@
+---
+// Terms of use (en + ko). Written for what the site really does: free guides, optional Google sign-in, comments,
+// browser-only games with play coins, AdSense ads, affiliate links, Ko-fi tips. Keep in step with /privacy/ and /affiliate-disclosure/.
+import Base from '../layouts/Base.astro';
+import { SITE_NAME, CONTACT_EMAIL, href, type Lang } from '../i18n/ui';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const ko = lang === 'ko';
+const mail = `mailto:${CONTACT_EMAIL}`;
+---
+<Base lang={lang} title={ko ? '이용약관' : 'Terms of use'} description={ko ? `${SITE_NAME} 이용약관: 무료 가이드, 선택형 계정, 댓글 규칙, 게임 코인, 광고와 제휴 링크.` : `${SITE_NAME} terms of use: free guides, optional account, comment rules, game coins, ads and affiliate links.`} altPath="terms/">
+  {!ko ? (
+    <article class="doc">
+      <h1>Terms of use</h1>
+      <p class="muted">Last updated: 12 December 2026</p>
+      <p>{SITE_NAME} (kchingu.net) is a free website about Korea: K-pop and K-drama guides, travel guides, Korean lessons and small browser games. By using the site you agree to these terms. If you don't agree, please don't use the site.</p>
+      <h2>Free to use, no account needed</h2>
+      <p>You can read everything and play every game without an account. An optional account (Google sign-in, <a href={href(lang, 'me/')}>My KChingu</a>) lets you comment, ask questions and sync what you saved. You can delete it at any time. What we store is explained in the <a href={href(lang, 'privacy/')}>privacy policy</a>.</p>
+      <h2>Information on the site</h2>
+      <ul>
+        <li>Our guides are general information written in good faith and checked against official or major sources. Prices, opening hours, transport, entry rules and event dates change: <strong>check with the official source before you go or book</strong>.</li>
+        <li>Nothing on the site is legal, medical, financial or immigration advice. For visas and entry rules, follow your embassy and the Korean authorities.</li>
+        <li>Clearly labelled fiction (for example "What if" stories) is fiction.</li>
+      </ul>
+      <h2>Fan site, not an official one</h2>
+      <p>{SITE_NAME} is an independent fan and travel site. We are not affiliated with, endorsed by or speaking for any artist, agency, broadcaster or tourism body. Names of artists, groups, shows and brands belong to their owners and are used only to describe them.</p>
+      <h2>Your comments and posts</h2>
+      <p>You keep the rights to what you write. By posting a comment or question you let us show it on the site, and edit it only to fix formatting or remove personal data. Please don't post:</p>
+      <ul>
+        <li>spam, ads or links to unofficial streams or pirated content;</li>
+        <li>insults, hate or harassment, or another person's private information;</li>
+        <li>rumours or unverified claims about real people (dating, health, scandals).</li>
+      </ul>
+      <p>We may remove comments that break these rules and block accounts that keep doing it.</p>
+      <h2>Games, coins and rewards</h2>
+      <ul>
+        <li>The games are for fun. Your game progress (for example your trainee) is saved only in your browser; clearing site data or switching devices can lose it, and we can't restore it.</li>
+        <li>In-game coins and items are play money. They have no cash value, can't be bought with real money, and can't be sold, exchanged or transferred.</li>
+        <li>Where a game offers "watch an ad for coins", watching is always optional, there is a daily limit, and the reward is only given when the ad provider confirms the ad was watched.</li>
+        <li>Rankings and results (for example the bias world cup) are anonymous totals of fan picks, for fun. They are not an official chart or poll.</li>
+      </ul>
+      <h2>Photos and content</h2>
+      <p>Texts and illustrations are ours. Photos belong to the people credited under them and are used under their licences (Korea Tourism Organization KOGL, Creative Commons, Unsplash, Pixabay, Pexels and our own photos). Please don't copy whole articles; short quotes with a link back are fine. If you hold the rights to something on the site and want it corrected or removed, <a href={href(lang, 'contact/')}>contact us</a> and we will act promptly.</p>
+      <h2>Ads, affiliate links and tips</h2>
+      <p>The site is paid for by Google AdSense ads, affiliate links (always marked <em>Ad · Affiliate link</em>) and voluntary donations through Ko-fi. Bookings and purchases happen on the other company's website under its own terms; we don't sell anything ourselves and aren't a party to that contract. Details: <a href={href(lang, 'affiliate-disclosure/')}>affiliate disclosure</a>.</p>
+      <h2>Links to other sites</h2>
+      <p>We link to official pages, shops and booking sites. We don't control them and aren't responsible for their content or practices.</p>
+      <h2>Availability and liability</h2>
+      <p>We run the site with care but can't promise it is always available or error-free. To the extent the law allows, {SITE_NAME} is provided "as is" and we aren't liable for losses caused by relying on information that changed or was wrong. Nothing in these terms limits rights you have under consumer law where you live.</p>
+      <h2>Changes</h2>
+      <p>We may update these terms when the site changes; the date at the top shows the latest version.</p>
+      <h2>Contact</h2>
+      <p><a href={mail}>{CONTACT_EMAIL}</a> · <a href={href(lang, 'contact/')}>Contact page</a></p>
+    </article>
+  ) : (
+    <article class="doc">
+      <h1>이용약관</h1>
+      <p class="muted">최종 수정: 2026년 12월 12일</p>
+      <p>{SITE_NAME}(kchingu.net)은 한국에 관한 무료 웹사이트예요. K팝·K드라마 가이드, 여행 가이드, 한국어 공부, 간단한 브라우저 게임을 제공해요. 사이트를 이용하면 이 약관에 동의한 것으로 봐요. 동의하지 않으면 이용하지 말아 주세요.</p>
+      <h2>무료, 가입 없이 이용</h2>
+      <p>모든 글과 게임은 가입 없이 이용할 수 있어요. 선택형 계정(구글 로그인, <a href={href(lang, 'me/')}>내 KChingu</a>)이 있으면 댓글·질문을 남기고 저장한 것을 기기 간에 이어 볼 수 있어요. 계정은 언제든 삭제할 수 있고, 저장하는 정보는 <a href={href(lang, 'privacy/')}>개인정보처리방침</a>에 설명돼 있어요.</p>
+      <h2>사이트의 정보</h2>
+      <ul>
+        <li>가이드는 공식·주요 출처를 확인해 선의로 쓴 일반 정보예요. 가격, 운영 시간, 교통, 입국 규정, 행사 날짜는 바뀔 수 있으니 <strong>방문·예약 전에 공식 출처에서 꼭 확인하세요</strong>.</li>
+        <li>사이트의 어떤 내용도 법률·의료·금융·출입국 자문이 아니에요. 비자와 입국 규정은 대사관과 한국 정부 기관 안내를 따르세요.</li>
+        <li>픽션이라고 표시한 글(예: "만약에" 시리즈)은 픽션이에요.</li>
+      </ul>
+      <h2>공식 사이트가 아닌 팬 사이트</h2>
+      <p>{SITE_NAME}은 독립적인 팬·여행 사이트예요. 어떤 아티스트, 소속사, 방송사, 관광 기관과도 제휴·보증 관계가 없고 그들을 대변하지 않아요. 아티스트, 그룹, 작품, 브랜드 이름은 각 권리자의 것이며 설명을 위해서만 써요.</p>
+      <h2>댓글과 게시물</h2>
+      <p>직접 쓴 글의 권리는 작성자에게 있어요. 댓글·질문을 올리면 사이트에 표시하는 것과, 형식 수정이나 개인정보 삭제를 위한 최소한의 편집에 동의하는 거예요. 다음은 올리지 말아 주세요.</p>
+      <ul>
+        <li>스팸, 광고, 불법 스트리밍·불법 복제물 링크</li>
+        <li>욕설, 혐오, 괴롭힘, 다른 사람의 개인정보</li>
+        <li>실존 인물에 대한 루머나 확인되지 않은 주장(열애, 건강, 사건 사고)</li>
+      </ul>
+      <p>규칙을 어긴 댓글은 삭제하고, 반복되면 계정 이용을 막을 수 있어요.</p>
+      <h2>게임, 코인, 보상</h2>
+      <ul>
+        <li>게임은 재미로 즐기는 거예요. 게임 진행(예: 내 연습생)은 이 브라우저에만 저장돼서, 사이트 데이터를 지우거나 기기를 바꾸면 사라질 수 있고 복구해 드릴 수 없어요.</li>
+        <li>게임 속 코인과 아이템은 게임용 포인트예요. 현금 가치가 없고, 실제 돈으로 살 수 없으며, 팔거나 교환·양도할 수 없어요.</li>
+        <li>"광고 보고 코인 받기"가 있는 경우 시청은 언제나 선택이고, 하루 횟수 제한이 있으며, 광고 제공사가 시청 완료를 확인했을 때만 보상이 지급돼요.</li>
+        <li>순위와 결과(예: 최애 월드컵)는 팬들이 고른 결과의 익명 합계로, 재미를 위한 것이에요. 공식 차트나 여론조사가 아니에요.</li>
+      </ul>
+      <h2>사진과 콘텐츠</h2>
+      <p>글과 일러스트는 {SITE_NAME}의 것이에요. 사진은 아래 표시된 저작자의 것이며 각 라이선스(한국관광공사 공공누리, 크리에이티브 커먼즈, Unsplash, Pixabay, Pexels, 직접 찍은 사진)에 따라 써요. 글 전체를 복사하지 말아 주세요. 링크와 함께 짧게 인용하는 건 괜찮아요. 사이트의 내용에 대한 권리자로서 수정·삭제를 원하시면 <a href={href(lang, 'contact/')}>문의</a>해 주세요. 빠르게 처리할게요.</p>
+      <h2>광고, 제휴 링크, 후원</h2>
+      <p>사이트는 구글 애드센스 광고, 제휴 링크(항상 <em>광고 · 제휴 링크</em>로 표시), 자발적인 Ko-fi 후원으로 운영돼요. 예약·구매는 상대 회사 사이트에서 그 회사의 약관에 따라 이뤄지며, {SITE_NAME}은 직접 판매하지 않고 그 계약의 당사자가 아니에요. 자세히: <a href={href(lang, 'affiliate-disclosure/')}>제휴 마케팅 고지</a></p>
+      <h2>외부 링크</h2>
+      <p>공식 페이지, 쇼핑몰, 예약 사이트로 링크해요. 외부 사이트의 내용과 운영에는 책임지지 않아요.</p>
+      <h2>서비스 제공과 책임</h2>
+      <p>정성껏 운영하지만 항상 접속되거나 오류가 없다고 보장할 수는 없어요. 법이 허용하는 범위에서 사이트는 "있는 그대로" 제공되며, 바뀌었거나 틀린 정보로 인한 손해에 책임지지 않아요. 이 약관은 거주 국가의 소비자법상 권리를 제한하지 않아요.</p>
+      <h2>변경</h2>
+      <p>사이트가 바뀌면 약관도 바뀔 수 있어요. 맨 위 날짜가 최신 버전이에요.</p>
+      <h2>연락처</h2>
+      <p><a href={mail}>{CONTACT_EMAIL}</a> · <a href={href(lang, 'contact/')}>문의하기</a></p>
+    </article>
+  )}
+</Base>
+<style>.doc { max-width: 760px; font-size: 1.02rem; }</style>

@@ -1,0 +1,83 @@
+---
+// Affiliate disclosure (en + ko): how the site earns money and how paid links are marked.
+// Programs listed here must match the real ones: src/data/affiliates.json, src/data/affiliate.json (Travelpayouts), Ko-fi (SUPPORT_URL).
+import Base from '../layouts/Base.astro';
+import { SITE_NAME, CONTACT_EMAIL, SUPPORT_URL, href, type Lang } from '../i18n/ui';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const ko = lang === 'ko';
+---
+<Base lang={lang} title={ko ? '제휴 마케팅 고지' : 'Affiliate disclosure'} description={ko ? `${SITE_NAME}의 수익 구조: 구글 애드센스 광고, 표시된 제휴 링크(Klook, Airalo, 올리브영 글로벌), Ko-fi 후원.` : `How ${SITE_NAME} is funded: Google AdSense ads, clearly marked affiliate links (Klook, Airalo, Olive Young Global) and Ko-fi donations.`} altPath="affiliate-disclosure/">
+  {!ko ? (
+    <article class="doc">
+      <h1>Affiliate disclosure</h1>
+      <p class="muted">Last updated: 12 December 2026</p>
+      <p class="lead">Short version: some links on {SITE_NAME} are affiliate links. If you book or buy through them, we may earn a small commission. <strong>You pay the same price</strong>, and it never changes what we write.</p>
+      <h2>How the site is paid for</h2>
+      <ul>
+        <li><strong>Ads</strong> from Google AdSense, shown in marked ad spaces. We don't choose the individual ads.</li>
+        <li><strong>Affiliate links</strong> to booking and shopping sites (below).</li>
+        <li><strong>Donations</strong> through <a href={SUPPORT_URL} target="_blank" rel="noopener">Ko-fi</a> (the 💝 Donate button). They pay for the server and new content work; donating is voluntary and doesn't unlock anything on the site.</li>
+      </ul>
+      <h2>Programs we currently use</h2>
+      <ul>
+        <li><strong>Klook</strong> (hotels, tours, attraction tickets, transport passes) and <strong>Airalo</strong> (eSIM), through the Travelpayouts affiliate network.</li>
+        <li><strong>Olive Young Global</strong> (K-beauty shop), through its affiliate program.</li>
+      </ul>
+      <p>Links to other shops or booking sites (for example flight search) are plain links unless they carry the ad label.</p>
+      <h2>How you can recognise them</h2>
+      <ul>
+        <li>Affiliate boxes and recommendation cards carry an <strong>Ad</strong> or <strong>Ad · Affiliate link</strong> label with a one-line explanation.</li>
+        <li>Affiliate links are tagged <code>rel="sponsored"</code> for search engines.</li>
+        <li>Affiliate clicks pass through the network's redirect (for example tp.media) so the shop can see the visit came from {SITE_NAME}. The shop may set its own cookies under its own privacy policy. We only count clicks per box and day, without anything that identifies you (see the <a href={href(lang, 'privacy/')}>privacy policy</a>).</li>
+      </ul>
+      <h2>Our editorial rules</h2>
+      <ul>
+        <li>We pick what to recommend because it's useful for the trip or topic in the guide, not because of the commission rate.</li>
+        <li>No partner reviews, pays for or approves our articles. If a post is ever sponsored, it will say so at the top.</li>
+        <li>We don't make claims we can't check (for example "best-selling") and we tell you to check prices and availability before you book.</li>
+        <li>No pop-ups, no click-anywhere links and no links that open on their own.</li>
+      </ul>
+      <h2>Rewarded ads in games</h2>
+      <p>Some games may offer an optional "watch an ad for coins" button. The coins are play money with no cash value; watching is never required to play.</p>
+      <h2>Questions</h2>
+      <p>Email <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a> or see the <a href={href(lang, 'contact/')}>contact page</a>.</p>
+    </article>
+  ) : (
+    <article class="doc">
+      <h1>제휴 마케팅 고지</h1>
+      <p class="muted">최종 수정: 2026년 12월 12일</p>
+      <p class="lead">요약: {SITE_NAME}의 일부 링크는 제휴 링크예요. 이 링크로 예약·구매하면 사이트에 소정의 수수료가 지급될 수 있어요. <strong>구매자가 내는 가격은 같고</strong>, 글 내용에도 영향을 주지 않아요.</p>
+      <h2>사이트 운영 수익</h2>
+      <ul>
+        <li><strong>광고</strong>: 구글 애드센스 광고를 광고 영역에 보여 줘요. 개별 광고는 저희가 고르지 않아요.</li>
+        <li><strong>제휴 링크</strong>: 예약·쇼핑 사이트로 가는 링크(아래 참고)</li>
+        <li><strong>후원</strong>: <a href={SUPPORT_URL} target="_blank" rel="noopener">Ko-fi</a>(💝 후원하기 버튼). 서버 유지비와 최신 콘텐츠 작업에 쓰여요. 후원은 자발적이며, 후원한다고 사이트에서 열리는 기능은 없어요.</li>
+      </ul>
+      <h2>현재 이용하는 제휴 프로그램</h2>
+      <ul>
+        <li><strong>Klook</strong>(숙소, 투어, 입장권, 교통 패스)과 <strong>Airalo</strong>(eSIM): Travelpayouts 제휴 네트워크를 통해</li>
+        <li><strong>올리브영 글로벌</strong>(K-뷰티 쇼핑몰): 올리브영 제휴 프로그램을 통해</li>
+      </ul>
+      <p>그 밖의 쇼핑·예약 사이트 링크(예: 항공권 검색)는 광고 표시가 없으면 일반 링크예요.</p>
+      <h2>표시 방법</h2>
+      <ul>
+        <li>제휴 상자와 추천 카드에는 <strong>광고</strong> 또는 <strong>광고 · 제휴 링크</strong> 표시와 한 줄 설명이 붙어요.</li>
+        <li>제휴 링크에는 검색엔진용 <code>rel="sponsored"</code>를 달아요.</li>
+        <li>제휴 링크는 네트워크의 중계 주소(예: tp.media)를 거쳐 쇼핑몰이 {SITE_NAME}에서 온 방문임을 알 수 있게 해요. 쇼핑몰은 자체 개인정보처리방침에 따라 쿠키를 쓸 수 있어요. 저희는 상자별·일별 클릭 수만 세고, 개인을 알아볼 수 있는 정보는 남기지 않아요(<a href={href(lang, 'privacy/')}>개인정보처리방침</a>).</li>
+      </ul>
+      <h2>편집 원칙</h2>
+      <ul>
+        <li>추천은 수수료율이 아니라 그 글의 여행·주제에 쓸모 있는지로 골라요.</li>
+        <li>어떤 제휴사도 글을 검토하거나, 돈을 내거나, 승인하지 않아요. 협찬 글이 생기면 글 맨 위에 밝힐게요.</li>
+        <li>확인할 수 없는 주장(예: "판매 1위")은 쓰지 않고, 예약 전 가격과 운영 여부를 확인하라고 안내해요.</li>
+        <li>팝업, 아무 곳이나 눌러도 열리는 링크, 저절로 열리는 링크는 쓰지 않아요.</li>
+      </ul>
+      <h2>게임 속 보상형 광고</h2>
+      <p>일부 게임에는 선택형 "광고 보고 코인 받기" 버튼이 있을 수 있어요. 코인은 현금 가치가 없는 게임용 포인트이고, 광고를 보지 않아도 게임을 즐길 수 있어요.</p>
+      <h2>문의</h2>
+      <p><a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a> 또는 <a href={href(lang, 'contact/')}>문의하기</a> 페이지</p>
+    </article>
+  )}
+</Base>
+<style>.doc { max-width: 760px; font-size: 1.02rem; } .lead { padding: 12px 14px; border-radius: 12px; background: var(--bg2); }</style>

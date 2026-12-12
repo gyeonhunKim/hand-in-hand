@@ -11,6 +11,7 @@
 import { mk } from '../i18n/tr';
 import Base from '../layouts/Base.astro';
 import LuckGames from './LuckGames.astro';
+import RewardedCoins from './RewardedCoins.astro';
 import { href, type Lang } from '../i18n/ui';
 interface Props { lang: Lang }
 const { lang } = Astro.props; const tx = mk(lang);
@@ -159,6 +160,7 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
           <button type="button" data-act="shop"><span>👗</span><b>{T.actShop}</b><small data-shop-t></small></button>
           <button type="button" data-act="members"><span>👥</span><b>{T.actMembers}</b><small data-mem-t></small></button>
         </div>
+        <RewardedCoins lang={lang} game="trainee" />
       </section>
     </div>
 
@@ -619,6 +621,9 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
     $('[data-dlg]').addEventListener(ev, () => { if (musicOk()) startMusic(); }, { passive: true });
   }
   document.addEventListener('visibilitychange', () => { if (document.hidden) stopMusic(); else if (musicOk() && (navigator as any).userActivation?.hasBeenActive) startMusic(); });
+  // Optional rewarded ad (RewardedCoins.astro; hidden unless src/data/monetize.json sets a provider): coins only, sound off during the ad.
+  window.addEventListener('kc:ad', (e) => { if ((e as CustomEvent).detail === 'start') stopMusic(); else if (musicOk()) startMusic(); });
+  window.addEventListener('kc:reward', (e) => { const n = Number((e as CustomEvent).detail?.coins) || 0; if (!S || n <= 0) return; S.coins += n; save(); sfx('coin'); toast(`🎬 +${n} 🪙`); render(); });
   addEventListener('keydown', (e) => { if (e.key === 'Escape' && !ov.hidden) closeSheet(); });
 
   // ---------- article bonuses (quiz coins, place missions, codes): src/lib/trainee/bonus.ts ----------
