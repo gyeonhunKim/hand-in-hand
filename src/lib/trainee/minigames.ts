@@ -102,6 +102,58 @@ function rr(x: CanvasRenderingContext2D, X: number, Y: number, w: number, h: num
   x.beginPath(); if ((x as any).roundRect) (x as any).roundRect(X, Y, w, h, r); else x.rect(X, Y, w, h);
 }
 
+// ---------- juice: particles, shake, flashes, punchy hit / miss sounds ----------
+type Particle = { x: number; y: number; vx: number; vy: number; life: number; born: number; color: string; size: number; star?: boolean };
+function burst(list: Particle[], X: number, Y: number, color: string, n: number, speed: number, star = false) {
+  const now = performance.now();
+  for (let i = 0; i < n; i++) {
+    const a = Math.random() * Math.PI * 2, v = speed * (0.4 + Math.random() * 0.8);
+    list.push({ x: X, y: Y, vx: Math.cos(a) * v, vy: Math.sin(a) * v - speed * 0.3, life: 380 + Math.random() * 320, born: now, color, size: 2 + Math.random() * 4, star: star && i % 3 === 0 });
+  }
+}
+function drawParticles(x: CanvasRenderingContext2D, list: Particle[], dt: number) {
+  const now = performance.now();
+  for (let i = list.length - 1; i >= 0; i--) {
+    const p = list[i], age = now - p.born;
+    if (age > p.life) { list.splice(i, 1); continue; }
+    p.vy += 900 * dt; p.x += p.vx * dt; p.y += p.vy * dt;
+    const a = 1 - age / p.life; x.globalAlpha = a; x.fillStyle = p.color;
+    if (p.star) { x.font = `${Math.round(p.size * 4)}px system-ui`; x.fillText('✦', p.x, p.y); }
+    else x.fillRect(p.x - p.size / 2, p.y - p.size / 2, p.size, p.size);
+  }
+  x.globalAlpha = 1;
+}
+function shake(el: HTMLElement, px: number, ms: number) {
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  try { el.animate([{ transform: 'translate(0,0)' }, { transform: `translate(${-px}px,${px / 2}px)` }, { transform: `translate(${px}px,${-px / 2}px)` }, { transform: `translate(${-px / 2}px,0)` }, { transform: 'translate(0,0)' }], { duration: ms, easing: 'ease-out' }); } catch {}
+}
+function buzz() { try { navigator.vibrate?.(35); } catch {} }
+/** hit: bright note + noise snap (+ sub thump on PERFECT) */
+function hitSound(ac: AudioContext, out: AudioNode, freq: number, perfect: boolean) {
+  const t = ac.currentTime;
+  tone(ac, out, t, 0.16, freq, 0.13, 'square');
+  tone(ac, out, t, 0.22, freq * 2, 0.05, 'triangle');
+  hiss(ac, out, t, 0.05, perfect ? 0.35 : 0.22, 3000);
+  if (perfect) { const o = ac.createOscillator(), g = ac.createGain(); o.frequency.setValueAtTime(180, t); o.frequency.exponentialRampToValueAtTime(60, t + 0.09); g.gain.setValueAtTime(0.45, t); g.gain.exponentialRampToValueAtTime(0.001, t + 0.12); o.connect(g).connect(out); o.start(t); o.stop(t + 0.14); }
+}
+/** miss: detuned falling buzz + dull thud */
+function missSound(ac: AudioContext, out: AudioNode) {
+  const t = ac.currentTime;
+  for (const d of [0, 18]) { const o = ac.createOscillator(), g = ac.createGain(); o.type = 'sawtooth'; o.detune.value = d; o.frequency.setValueAtTime(220, t); o.frequency.exponentialRampToValueAtTime(70, t + 0.25); g.gain.setValueAtTime(0.09, t); g.gain.exponentialRampToValueAtTime(0.001, t + 0.28); o.connect(g).connect(out); o.start(t); o.stop(t + 0.3); }
+  hiss(ac, out, t, 0.12, 0.18, 300);
+}
+/** combo milestone: quick rising arpeggio */
+function fanfare(ac: AudioContext, out: AudioNode, base: number) {
+  const t = ac.currentTime;
+  [0, 4, 7, 12].forEach((n, i) => tone(ac, out, t + i * 0.055, 0.22, mtof(base + n), 0.09, 'square'));
+}
+function vignette(x: CanvasRenderingContext2D, w: number, h: number, color: string, a: number) {
+  if (a <= 0) return;
+  const g = x.createRadialGradient(w / 2, h / 2, Math.min(w, h) * 0.3, w / 2, h / 2, Math.max(w, h) * 0.75);
+  g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, color.replace('A', String(a)));
+  x.fillStyle = g; x.fillRect(0, 0, w, h);
+}
+
 // =====================================================================
 // DANCE: 4 lanes, arrows fall to the line on the beat.
 // =====================================================================
@@ -143,13 +195,31 @@ export function runDance(o: GameOpts): Promise<GameResult> {
   const end = t0 + bars * 4 * beat + 0.4;
 
   let combo = 0, maxCombo = 0, perfect = 0, great = 0, miss = 0;
-  let flash: { text: string; color: string; at: number } | null = null;
-  const laneFlash = [0, 0, 0, 0];
+  let flash: { text: string; color: string; at: number; big?: boolean } | null = null;
+  const laneFlash = [0, 0, 0, 0], laneMiss = [0, 0, 0, 0];
+  const parts: Particle[] = [], rings: { x: number; y: number; at: number; color: string }[] = [];
+  let missAt = 0, milestoneAt = 0, milestone = 0;
+  const hitPos = (lane: number) => { const lw = w / 4; return { X: lane * lw + lw / 2, Y: h - 46 }; };
   const scale = [60, 62, 64, 67, 69, 72, 74, 76].map((m) => m + song.key);
 
-  function judge(j: 'perfect' | 'great' | 'miss') {
-    if (j === 'miss') { miss++; combo = 0; flash = { text: L.miss, color: '#9aa0b4', at: performance.now() }; }
-    else { combo++; maxCombo = Math.max(maxCombo, combo); if (j === 'perfect') perfect++; else great++; flash = { text: j === 'perfect' ? L.perfect : L.great, color: j === 'perfect' ? '#ff4fa0' : '#38b6ff', at: performance.now() }; }
+  function judge(j: 'perfect' | 'great' | 'miss', lane = -1) {
+    const now = performance.now();
+    if (j === 'miss') {
+      const broke = combo >= 5;
+      miss++; combo = 0; flash = { text: broke ? `${L.miss} 💔` : L.miss, color: '#ff4d6d', at: now };
+      missAt = now; if (lane >= 0) laneMiss[lane] = now;
+      shake(cv, broke ? 9 : 6, 260); missSound(ac, master); buzz();
+    } else {
+      combo++; maxCombo = Math.max(maxCombo, combo); if (j === 'perfect') perfect++; else great++;
+      flash = { text: j === 'perfect' ? L.perfect : L.great, color: j === 'perfect' ? '#ff4fa0' : '#38b6ff', at: now };
+      if (lane >= 0) {
+        const { X, Y } = hitPos(lane);
+        burst(parts, X, Y, COLORS[lane], j === 'perfect' ? 18 : 10, j === 'perfect' ? 420 : 300, j === 'perfect');
+        rings.push({ x: X, y: Y, at: now, color: j === 'perfect' ? '#ffffff' : COLORS[lane] });
+        if (j === 'perfect') shake(cv, 2, 90);
+      }
+      if (combo % 10 === 0) { milestone = combo; milestoneAt = now; fanfare(ac, master, scale[0] + 12); burst(parts, w / 2, h * 0.5, '#ffe066', 30, 520, true); }
+    }
     o.onCombo?.(combo, j);
   }
   function press(lane: number) {
@@ -157,13 +227,16 @@ export function runDance(o: GameOpts): Promise<GameResult> {
     let best: Note | null = null, bd = 9;
     for (const n of notes) { if (n.judged || n.lane !== lane) continue; const d = Math.abs(n.t - now); if (d < bd) { bd = d; best = n; } if (n.t - now > WIN_G) break; }
     if (best && bd <= WIN_G) {
-      best.judged = best.hit = true; judge(bd <= WIN_P ? 'perfect' : 'great');
-      tone(ac, master, ac.currentTime, 0.18, mtof(scale[(lane * 2 + combo) % scale.length] + 12), 0.12, 'square');
+      const pf = bd <= WIN_P; best.judged = best.hit = true; judge(pf ? 'perfect' : 'great', lane);
+      hitSound(ac, master, mtof(scale[(lane * 2 + combo) % scale.length] + 12), pf);
+    } else {
+      // tapping with nothing there: small dull tick + lane goes red, no penalty
+      laneMiss[lane] = performance.now(); tone(ac, master, ac.currentTime, 0.05, 140, 0.06, 'square');
     }
   }
 
   return new Promise((resolve) => {
-    let raf = 0, done = false;
+    let raf = 0, done = false, lastT = performance.now();
     const pads = [...host.querySelectorAll<HTMLButtonElement>('.mg-pad')];
     const onPad = (e: PointerEvent) => { e.preventDefault(); const l = Number((e.currentTarget as HTMLElement).dataset.lane); press(l); };
     pads.forEach((p) => p.addEventListener('pointerdown', onPad));
@@ -184,7 +257,7 @@ export function runDance(o: GameOpts): Promise<GameResult> {
     const frame = () => {
       const now = ac.currentTime - t0;
       // misses
-      for (const n of notes) if (!n.judged && now - n.t > WIN_G) { n.judged = true; judge('miss'); }
+      for (const n of notes) if (!n.judged && now - n.t > WIN_G) { n.judged = true; judge('miss', n.lane); }
       // draw
       x.clearRect(0, 0, w, h);
       const lw = w / 4, hitY = h - 46, pxs = (hitY + 30) / travel;
@@ -192,6 +265,8 @@ export function runDance(o: GameOpts): Promise<GameResult> {
         x.fillStyle = i % 2 ? 'rgba(255,255,255,.05)' : 'rgba(255,255,255,.09)'; x.fillRect(i * lw, 0, lw, h);
         const f = Math.max(0, 1 - (performance.now() - laneFlash[i]) / 180);
         if (f > 0) { x.fillStyle = COLORS[i] + Math.round(f * 90).toString(16).padStart(2, '0'); x.fillRect(i * lw, 0, lw, h); }
+        const fm = Math.max(0, 1 - (performance.now() - laneMiss[i]) / 260);
+        if (fm > 0) { x.fillStyle = `rgba(255,40,80,${fm * 0.35})`; x.fillRect(i * lw, 0, lw, h); }
       }
       // beat pulse on the hit line
       const bp = ((now / beat) % 1 + 1) % 1, pulse = now > 0 ? Math.max(0, 1 - bp * 3) : 0;
@@ -215,11 +290,34 @@ export function runDance(o: GameOpts): Promise<GameResult> {
         x.fillStyle = '#fff'; x.font = `900 ${Math.round(h * 0.16)}px system-ui, sans-serif`; x.fillText(now < 0 ? L.ready : String(Math.max(1, c)), w / 2, h * 0.38);
       }
       // judge text + combo
-      if (flash) {
-        const a = Math.max(0, 1 - (performance.now() - flash.at) / 500);
-        if (a > 0) { x.globalAlpha = a; x.fillStyle = flash.color; x.font = `900 ${Math.round(h * 0.075)}px system-ui, sans-serif`; x.fillText(flash.text, w / 2, h * 0.42 - (1 - a) * 14); x.globalAlpha = 1; }
+      const tn = performance.now(), dt = Math.min(0.05, (tn - lastT) / 1000); lastT = tn;
+      for (let i = rings.length - 1; i >= 0; i--) {
+        const r = rings[i], k = (tn - r.at) / 320; if (k >= 1) { rings.splice(i, 1); continue; }
+        x.globalAlpha = 1 - k; x.strokeStyle = r.color; x.lineWidth = 4 * (1 - k) + 1; x.beginPath(); x.arc(r.x, r.y, 14 + k * lw * 0.55, 0, Math.PI * 2); x.stroke();
       }
-      if (combo >= 3) { x.fillStyle = '#ffe066'; x.font = `900 ${Math.round(h * 0.06)}px system-ui, sans-serif`; x.fillText(`${combo} ${L.combo}`, w / 2, h * 0.53); }
+      x.globalAlpha = 1; drawParticles(x, parts, dt);
+      vignette(x, w, h, 'rgba(255,30,70,A)', Math.max(0, 0.55 * (1 - (tn - missAt) / 320)));
+      if (flash) {
+        const k = (tn - flash.at) / 520, a = Math.max(0, 1 - k);
+        if (a > 0) {
+          const pop = k < 0.12 ? 1.7 - k / 0.12 * 0.7 : 1; // punch in big, settle
+          x.save(); x.translate(w / 2, h * 0.42 - (1 - a) * 10); x.scale(pop, pop);
+          if (flash.color === '#ff4d6d') x.rotate(Math.sin(tn / 30) * 0.05 * a);
+          x.globalAlpha = a; x.shadowColor = flash.color; x.shadowBlur = 18; x.fillStyle = flash.color;
+          x.font = `900 ${Math.round(h * 0.08)}px system-ui, sans-serif`; x.fillText(flash.text, 0, 0); x.restore(); x.globalAlpha = 1;
+        }
+      }
+      if (combo >= 3) {
+        const bump = flash && tn - flash.at < 120 && flash.color !== '#ff4d6d' ? 1.18 : 1;
+        x.save(); x.translate(w / 2, h * 0.53); x.scale(bump, bump);
+        x.fillStyle = combo >= 20 ? '#ff9de2' : '#ffe066'; x.font = `900 ${Math.round(h * (combo >= 10 ? 0.07 : 0.06))}px system-ui, sans-serif`; x.fillText(`${combo} ${L.combo}`, 0, 0); x.restore();
+      }
+      if (milestone && tn - milestoneAt < 900) {
+        const k = (tn - milestoneAt) / 900, s2 = k < 0.15 ? 0.6 + k / 0.15 * 0.8 : 1.4 - (k - 0.15) * 0.3;
+        x.save(); x.translate(w / 2, h * 0.27); x.scale(s2, s2); x.globalAlpha = 1 - k * k;
+        x.shadowColor = '#ffe066'; x.shadowBlur = 24; x.fillStyle = '#fff'; x.font = `900 ${Math.round(h * 0.09)}px system-ui, sans-serif`;
+        x.fillText(`${milestone} COMBO!`, 0, 0); x.restore(); x.globalAlpha = 1;
+      }
       // progress
       const p = Math.min(1, Math.max(0, (ac.currentTime - t0) / (end - t0)));
       x.fillStyle = 'rgba(255,255,255,.2)'; x.fillRect(0, 0, w, 4); x.fillStyle = '#ff7fb6'; x.fillRect(0, 0, w * p, 4);
@@ -274,6 +372,8 @@ export function runVocal(o: GameOpts): Promise<GameResult> {
 
   let y = 0.5, vy = 0, holding = false, onT = 0, allT = 0, streak = 0, maxStreak = 0, lastTick = 0;
   let lastOn = false, sparks: { x: number; y: number; at: number }[] = [];
+  const parts: Particle[] = []; let offAt = -9999, praise: { text: string; at: number } | null = null, nextPraise = 2, chime = 0;
+  const PRAISE = ['NICE ♪', 'GREAT ♪♪', 'PERFECT PITCH ✦', 'GODDESS VOCALS 👑'];
   return new Promise((resolve) => {
     let raf = 0, done = false, prev = performance.now();
     const btn = host.querySelector<HTMLButtonElement>('.mg-hold')!;
@@ -306,13 +406,23 @@ export function runVocal(o: GameOpts): Promise<GameResult> {
       if (cur && now > 0) {
         allT += dt; on = Math.abs(y - yOf(cur.p)) < band;
         if (on) { onT += dt; streak += dt; maxStreak = Math.max(maxStreak, Math.floor(streak)); } else streak = 0;
-        if (on && nowMs - lastTick > 250) { lastTick = nowMs; o.onCombo?.(Math.floor(streak * 2), 'perfect'); sparks.push({ x: w * 0.25, y: y * h, at: nowMs }); }
-        if (!on && lastOn) o.onCombo?.(0, 'miss');
+        if (on && nowMs - lastTick > 250) {
+          lastTick = nowMs; o.onCombo?.(Math.floor(streak * 2), 'perfect'); sparks.push({ x: w * 0.25, y: y * h, at: nowMs });
+          burst(parts, w * 0.25, y * h, chime % 2 ? '#ffe066' : '#ff9de2', 4, 160, true);
+          tone(ac, master, ac.currentTime, 0.12, mtof(SC[chime++ % STEPS] + 24), 0.025, 'sine'); // soft shimmer that climbs
+        }
+        if (on && streak >= nextPraise) { // holding the line: growing praise pops
+          praise = { text: PRAISE[Math.min(PRAISE.length - 1, Math.floor(nextPraise / 2) - 1)], at: nowMs }; nextPraise += 2;
+          fanfare(ac, master, SC[0] + 12); burst(parts, w * 0.25, y * h, '#ffe066', 22, 380, true); shake(cv, 2, 100);
+        }
+        if (!on && lastOn) { o.onCombo?.(0, 'miss'); if (streak === 0 && allT > 0.5) { offAt = nowMs; missSound(ac, master); shake(cv, 5, 220); buzz(); } }
+        if (!on) nextPraise = 2;
       }
       lastOn = on;
       // voice follows the dot
       const semis = (0.9 - y) / 0.8 * (SC[STEPS - 1] - SC[0]) + SC[0];
       vo.frequency.setTargetAtTime(mtof(semis + 12), ac.currentTime, 0.02);
+      vibG.gain.setTargetAtTime(cur && now > 0 && !on ? 14 : 4, ac.currentTime, 0.05); // wobbly voice when off key
       vg.gain.setTargetAtTime(cur && now > 0 ? (on ? 0.09 : 0.05) : 0.0, ac.currentTime, 0.04);
 
       // draw
@@ -324,16 +434,29 @@ export function runVocal(o: GameOpts): Promise<GameResult> {
         if (xe < -10 || xs > w + 10) continue;
         const yy = yOf(n.p) * h, bh = band * 2 * h;
         const active = cur === n;
-        x.fillStyle = active ? (on ? 'rgba(255,224,102,.95)' : 'rgba(255,255,255,.7)') : 'rgba(255,255,255,.35)';
-        rr(x, xs + 2, yy - bh / 2, Math.max(4, xe - xs - 4), bh, bh / 2); x.fill();
+        x.fillStyle = active ? (on ? 'rgba(255,224,102,.95)' : 'rgba(255,110,140,.75)') : 'rgba(255,255,255,.35)';
+        if (active && on) { x.shadowColor = '#ffe066'; x.shadowBlur = 16 + Math.sin(nowMs / 90) * 6; }
+        rr(x, xs + 2, yy - bh / 2, Math.max(4, xe - xs - 4), bh, bh / 2); x.fill(); x.shadowBlur = 0;
       }
       x.strokeStyle = 'rgba(255,255,255,.35)'; x.setLineDash([4, 6]); x.beginPath(); x.moveTo(X0, 0); x.lineTo(X0, h); x.stroke(); x.setLineDash([]);
       // sparks
       sparks = sparks.filter((s) => nowMs - s.at < 700);
       for (const s of sparks) { const a = 1 - (nowMs - s.at) / 700; x.globalAlpha = a; x.fillStyle = '#ffe066'; x.font = '16px system-ui'; x.fillText('✦', s.x - (nowMs - s.at) * 0.12, s.y - 10 - (nowMs - s.at) * 0.03); x.globalAlpha = 1; }
       // the dot
-      x.fillStyle = on ? '#ff4fa0' : '#ffffff'; x.beginPath(); x.arc(X0, y * h, on ? 11 : 9, 0, Math.PI * 2); x.fill();
+      drawParticles(x, parts, dt);
+      const offK = Math.max(0, 1 - (nowMs - offAt) / 400);
+      vignette(x, w, h, 'rgba(255,30,70,A)', offK * 0.5);
+      const jitter = !on && cur && now > 0 ? Math.sin(nowMs / 25) * 2.5 : 0;
+      if (on) { x.shadowColor = '#ff4fa0'; x.shadowBlur = 20; }
+      x.fillStyle = on ? '#ff4fa0' : cur && now > 0 ? '#ff8099' : '#ffffff'; x.beginPath(); x.arc(X0 + jitter, y * h, on ? 12 + Math.sin(nowMs / 80) * 1.5 : 9, 0, Math.PI * 2); x.fill(); x.shadowBlur = 0;
       x.strokeStyle = '#3a2a2a'; x.lineWidth = 2; x.stroke();
+      x.textAlign = 'center'; x.textBaseline = 'middle';
+      if (offK > 0) { x.save(); x.globalAlpha = offK; x.translate(w / 2, h * 0.22); x.rotate(Math.sin(nowMs / 30) * 0.06); x.fillStyle = '#ff4d6d'; x.shadowColor = '#ff4d6d'; x.shadowBlur = 14; x.font = `900 ${Math.round(h * 0.07)}px system-ui, sans-serif`; x.fillText('OFF KEY', 0, 0); x.restore(); x.globalAlpha = 1; }
+      if (praise && nowMs - praise.at < 900) {
+        const k = (nowMs - praise.at) / 900, s2 = k < 0.15 ? 0.6 + k / 0.15 * 0.8 : 1.4 - (k - 0.15) * 0.35;
+        x.save(); x.translate(w / 2, h * 0.22); x.scale(s2, s2); x.globalAlpha = 1 - k * k; x.shadowColor = '#ffe066'; x.shadowBlur = 22; x.fillStyle = '#fff';
+        x.font = `900 ${Math.round(h * 0.075)}px system-ui, sans-serif`; x.fillText(praise.text, 0, 0); x.restore(); x.globalAlpha = 1;
+      }
       x.textAlign = 'center'; x.textBaseline = 'middle';
       if (now < lead && now > -0.6) {
         const c = 4 - Math.floor(Math.max(0, now) / beat);
