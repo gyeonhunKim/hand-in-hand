@@ -18,7 +18,7 @@ import photoData from '../data/bias-photos.json';
 import { ARTISTS, artistData, hubArtists } from '../lib/artists';
 import { getPosts, postSlug } from '../lib/posts';
 import { href, type Lang } from '../i18n/ui';
-import { BIAS_COLORS, biasSlug } from '../lib/biasgame';
+import { BIAS_COLORS, biasSlug, starAliases } from '../lib/biasgame';
 interface Props { lang: Lang }
 const { lang } = Astro.props; const tx = mk(lang);
 
@@ -114,7 +114,8 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
   { '@type': 'WebApplication', name: title, url: `https://kchingu.net${href(lang, 'kpop-bias-game/')}`, applicationCategory: 'GameApplication', operatingSystem: 'Any', offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' }, inLanguage: lang },
   { '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
 ] };
-const data = { groups: groups.map((g) => ({ ...g, h: g.hub ? href(lang, `artist/${g.id}/`) : '' })), post: href(lang, 'posts/'), write: href(lang, 'writing-practice/') };
+// alias: star rows that are a group member (star--ni-ki → enhypen--ni-ki); the ranking counts them as one person.
+const data = { alias: starAliases(stars as any, (memberData as any).groups, ARTISTS), groups: groups.map((g) => ({ ...g, h: g.hub ? href(lang, `artist/${g.id}/`) : '' })), post: href(lang, 'posts/'), write: href(lang, 'writing-practice/') };
 ---
 <Base lang={lang} title={title} description={desc} altPath="kpop-bias-game/" jsonLd={jsonLd} image="/stickers/kpop-bias-game.jpg">
   <div class="bg">
@@ -260,12 +261,14 @@ const data = { groups: groups.map((g) => ({ ...g, h: g.hub ? href(lang, `artist/
 </Base>
 
 <script>
+  import { mergeAliases } from '../lib/biasgame';
   type G = { id: string; name: string; ko: string; kind: string; c?: string; h: string; m: any[] };
   type P = { s: string; a: string; l: string };
   type M = { i: string; n: string; k: string; b?: string; p?: string; w?: string; ph?: P; ps?: P[]; g: G };
   type Stats = { games: number; wins: Record<string, number>; matches: Record<string, [number, number]> };
   const T = JSON.parse(document.querySelector('[data-bg-t]')!.textContent || '{}');
-  const D = JSON.parse(document.querySelector('[data-bg-d]')!.textContent || '{}') as { groups: G[]; post: string; write: string };
+  const D = JSON.parse(document.querySelector('[data-bg-d]')!.textContent || '{}') as { groups: G[]; post: string; write: string; alias: Record<string, string> };
+  const sid = (i: string) => D.alias?.[i] ?? i; // stats key for an item (aliased star rows count as the member)
   const $ = <E extends Element = HTMLElement>(s: string) => document.querySelector<E>(s)!;
   const $$ = <E extends Element = HTMLElement>(s: string) => [...document.querySelectorAll<E>(s)];
   const setup = $('[data-setup]'), play = $('[data-play]'), result = $('[data-result]'), stage = $('[data-stage]');
@@ -345,10 +348,10 @@ const data = { groups: groups.map((g) => ({ ...g, h: g.hub ? href(lang, `artist/
   const stats: Record<string, Stats | null> = {};
   async function loadStats(p: string): Promise<Stats | null> {
     if (p in stats) return stats[p];
-    try { const r = await fetch(`/api/worldcup/stats?period=${p}`); stats[p] = r.ok ? await r.json() : null; } catch { stats[p] = null; }
+    try { const r = await fetch(`/api/worldcup/stats?period=${p}`); stats[p] = r.ok ? mergeAliases(await r.json(), D.alias ?? {}) : null; } catch { stats[p] = null; }
     return stats[p];
   }
-  const rateOf = (id: string) => { const m = stats.all?.matches?.[id]; return m && m[1] >= 5 ? pct(m[0], m[1]) : null; };
+  const rateOf = (id: string) => { const m = stats.all?.matches?.[sid(id)]; return m && m[1] >= 5 ? pct(m[0], m[1]) : null; };
 
   // ---------- bracket ----------
   type S = { round: M[]; size: number; next: M[]; byes: M[]; i: number; log: [string, string, number][] };
@@ -476,7 +479,7 @@ const data = { groups: groups.map((g) => ({ ...g, h: g.hub ? href(lang, `artist/
     }));
     bracket();
     // How fans worldwide crowned this member (all time), before this game is counted.
-    const sAll = stats.all, wins = sAll?.wins?.[w.i] ?? 0, rate = rateOf(w.i);
+    const sAll = stats.all, wins = sAll?.wins?.[sid(w.i)] ?? 0, rate = rateOf(w.i);
     $('[data-champ-stat]').textContent = !sAll ? '' : wins ? T.champStat.replace('{c}', String(wins)).replace('{w}', String(pct(wins, sAll.games))).replace('{r}', String(rate ?? '–')) : T.champFirst.replace('{n}', mName(w));
     result.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'start' });
     confetti(color(w));
