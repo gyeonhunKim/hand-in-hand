@@ -43,7 +43,7 @@ sources:
 
 **안녕하십니까**는 정확한 한국어지만 쓰는 곳이 정해져 있어요. 뉴스("안녕하십니까, 9시 뉴스입니다"), 군대, 면접, 연설 첫마디. 카페 사장님께 하면 보고라도 시작할 것 같은 분위기가 돼요.
 
-나머지는 **안녕하세요**(존댓말), **안녕!**(친구)이면 충분해요. 👉 [외국인 친구에게 알려 줄 인사말](/posts/korean-greetings-beyond-annyeong/)
+나머지는 **안녕하세요**(존댓말), **안녕!**(친구)이면 충분해요. 👉 [외국인 친구에게 알려 줄 인사말](/ko/posts/korean-greetings-beyond-annyeong/)
 
 ## 2. 당신 → 이름 + 씨, 직함, 아니면 생략
 
@@ -55,7 +55,7 @@ sources:
 - **아예 빼기**: 그냥 **어디서 왔어요?** 누구한테 묻는지 다 알아요.
 - 친구나 어린 사람에게는 **너**.
 
-**광고, 노래, 시**에서는 지금도 당신을 써요("당신의 하루를 응원합니다"). 이때는 특정한 사람이 아니라 읽는 "당신" 모두에게 하는 말이에요. 👉 [오빠, 언니, 씨: 한국어 호칭](/posts/korean-honorifics-oppa-unnie-ssi/)
+**광고, 노래, 시**에서는 지금도 당신을 써요("당신의 하루를 응원합니다"). 이때는 특정한 사람이 아니라 읽는 "당신" 모두에게 하는 말이에요. 👉 [오빠, 언니, 씨: 한국어 호칭](/ko/posts/korean-honorifics-oppa-unnie-ssi/)
 
 ## 3. "저는 ○○입니다. 저는 학생입니다." → "○○예요. 학생이에요."
 
@@ -78,7 +78,7 @@ sources:
 - **진짜요?** / **정말요?**
 - **아\~ 네네**
 - **네, 그렇습니다** 대신 **맞아요**
-- 친구끼리는 **헐**, **대박**, **진짜?** 👉 [2026 한국 신조어](/posts/top5-korean-slang-2026/)
+- 친구끼리는 **헐**, **대박**, **진짜?** 👉 [2026 한국 신조어](/ko/posts/top5-korean-slang-2026/)
 
 **-습니까 / -ㅂ니다** 어미 전체가 비슷해요. 일상 존댓말은 **-요**체예요. 갑니다 → **가요**, 좋습니다 → **좋아요**, 괜찮습니까? → **괜찮아요?** 한국 사람은 한 대화 안에서 둘을 섞어 쓰기도 해요. 수다는 -요로, 고맙거나 미안할 땐 **감사합니다**, **죄송합니다**처럼 -ㅂ니다로. 이 두 말은 누구나 매일 써요.
 
@@ -90,7 +90,7 @@ sources:
 - **뭘요** / **에이, 뭘**: 편하게
 - 가게 직원은 그냥 **네\~**나 **감사합니다**로 받기도 해요.
 
-👉 [고맙다는 말 총정리](/posts/how-to-say-thank-you-in-korean/)
+👉 [고맙다는 말 총정리](/ko/posts/how-to-say-thank-you-in-korean/)
 
 ## 6. 무엇, 그것, 저것 → 뭐, 그거, 저거
 
@@ -118,13 +118,13 @@ sources:
 - 당신은 커피를 마십니까? → **커피 마실래요?**
 - 저는 한국어를 조금 합니다 → **한국어 조금 해요**
 
-그래도 조사는 꼭 배워야 해요. 글을 쓸 때, 뜻을 분명히 해야 할 때 중요하거든요. 👉 [은/는 vs 이/가](/posts/korean-particles-eun-neun-vs-i-ga/)
+그래도 조사는 꼭 배워야 해요. 글을 쓸 때, 뜻을 분명히 해야 할 때 중요하거든요. 👉 [은/는 vs 이/가](/ko/posts/korean-particles-eun-neun-vs-i-ga/)
 
 ## 9. 직원 부르기: 실례합니다, 아가씨 → 저기요
 
 **실례합니다**도 쓰는 말이지만, 남의 사무실에 **들어갈 때**나 회의 중에 끼어들 때 써요. 지하철에서 지나갈 땐 **잠깐만요**, 식당에서 직원을 부를 땐 **저기요!** / **여기요!**
 
-옛날 교과서에는 식당 직원을 **아가씨**, **아줌마**라고 부르라고 나오기도 했어요. 요즘은 무례하거나 옛날 말처럼 들릴 수 있어요. **저기요**, 주인에게는 **사장님**이 무난해요. 단골들이 중년 직원을 **이모**라고 부르는 것도 자주 들리는데, 친근한 말이지 꼭 써야 하는 건 아니에요. 👉 [식당에서 쓰는 한국어 TOP 5](/posts/top5-korean-restaurant-phrases/)
+옛날 교과서에는 식당 직원을 **아가씨**, **아줌마**라고 부르라고 나오기도 했어요. 요즘은 무례하거나 옛날 말처럼 들릴 수 있어요. **저기요**, 주인에게는 **사장님**이 무난해요. 단골들이 중년 직원을 **이모**라고 부르는 것도 자주 들리는데, 친근한 말이지 꼭 써야 하는 건 아니에요. 👉 [식당에서 쓰는 한국어 TOP 5](/ko/posts/top5-korean-restaurant-phrases/)
 
 ## 10. "I'm fine, thank you. And you?"
 
@@ -177,9 +177,9 @@ sources:
 
 ## 함께 보기
 
-- [외국인 친구에게 알려 줄 인사말](/posts/korean-greetings-beyond-annyeong/) · [오빠, 언니, 씨: 한국어 호칭](/posts/korean-honorifics-oppa-unnie-ssi/)
-- [고맙다는 말 총정리](/posts/how-to-say-thank-you-in-korean/) · [미안하다는 말 총정리](/posts/how-to-say-sorry-in-korean/)
-- [영어로 번역 안 되는 한국어 9개](/posts/korean-words-no-english-translation/) · [레벨별 한국어 공부 로드맵](/posts/korean-learning-roadmap-by-level/)
+- [외국인 친구에게 알려 줄 인사말](/ko/posts/korean-greetings-beyond-annyeong/) · [오빠, 언니, 씨: 한국어 호칭](/ko/posts/korean-honorifics-oppa-unnie-ssi/)
+- [고맙다는 말 총정리](/ko/posts/how-to-say-thank-you-in-korean/) · [미안하다는 말 총정리](/ko/posts/how-to-say-sorry-in-korean/)
+- [영어로 번역 안 되는 한국어 9개](/ko/posts/korean-words-no-english-translation/) · [레벨별 한국어 공부 로드맵](/ko/posts/korean-learning-roadmap-by-level/)
 
 <div class="kcorner">
 
