@@ -72,6 +72,8 @@ import BrandName from './BrandName.astro';
 ] }}>
   <!-- First screen (12-12): who we are in one line + two CTAs only, so a first-time visitor knows where to tap in 3 seconds.
        The bias world cup (best-performing block) follows right under it; the 4 guide doors are CTA 2's target (#guides). -->
+  <!-- Phones (owner 12-12): bias world cup first, the hero + 2 CTAs right under it (CSS order). Desktop: hero first. -->
+  <div class="top">
   <section class="hero">
     <div class="htext">
     <BrandName lang={lang} class="hname" />
@@ -90,6 +92,7 @@ import BrandName from './BrandName.astro';
     try { if (b && localStorage.getItem('kc-trainee')) b.querySelector('[data-hcta-label]')!.textContent = b.dataset.tCont || ''; } catch {}
   </script>
   <HomeWorldCup lang={lang} />
+  </div>
 
   <h2 class="ghead" id="guides">{tx('Korea travel & K-pop places', '한국 여행 & K-pop 성지')}</h2>
   <nav class="doors" aria-label={tx('Main sections', '주요 메뉴')}>
@@ -309,7 +312,7 @@ import BrandName from './BrandName.astro';
   .crew { margin:0; flex:0 0 auto; position:relative; width:min(300px,32vw); }
   .crew img { width:100%; height:auto; display:block; filter:drop-shadow(0 6px 14px rgba(0,0,0,.12)); }
   .crew figcaption { position:absolute; right:0; bottom:-4px; font-size:.62rem; font-weight:700; color:var(--muted); background:rgba(255,255,255,.85); padding:1px 7px; border-radius:999px; }
-  @media (max-width:640px) { .hero { flex-direction:column; align-items:stretch; margin:16px 0 14px; } .crew { display:none; } } /* mobile: no mascot, the CTAs fill the first screen */
+  @media (max-width:640px) { .top { display:flex; flex-direction:column; } .hero { order:1; flex-direction:column; align-items:stretch; margin:22px 0 6px; } .crew { display:none; } } /* mobile: no mascot, the CTAs fill the first screen */
   .sicon { position:relative; display:inline-flex; align-items:center; align-self:center; }
   .sicon img { width:44px; height:44px; object-fit:contain; display:block; }
   .hero h1 { margin:0 0 8px; font-size: clamp(1.65rem, 4.6vw, 2.7rem); line-height:1.2; letter-spacing:-.015em; text-wrap:balance; }
