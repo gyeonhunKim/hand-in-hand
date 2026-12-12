@@ -1,6 +1,8 @@
 ---
 title: "Felix (Stray Kids, Lee Yong-bok): Profile, Age, Birthday 15 September, Deep Voice & Louis Vuitton"
 description: "Stray Kids' Felix (필릭스, Lee Yong-bok) explained by a Korean: profile, birthday (15 September), growing up in Sydney, his famous deep voice, Louis Vuitton house ambassador and adidas global icon, Stray Kids songs to start with, and Korean fan phrases."
+seoTitle: "Felix (Stray Kids, Lee Yong-bok): Age & Profile"
+seoDescription: "Felix of Stray Kids, real name Lee Yong-bok (이용복): born 15 September 2000, grew up in Sydney. Deep voice, songs to start with, Louis Vuitton and FAQ."
 category: idols
 sticker: cat/party
 image: /photos/cc-star-felix.webp

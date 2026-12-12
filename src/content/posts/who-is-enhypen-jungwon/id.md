@@ -1,6 +1,8 @@
 ---
 title: "Siapa Jungwon ENHYPEN? Leader yang Juara Pertama di I-LAND (Ulang Tahun 9 Februari)"
 description: "Jungwon (정원, Yang Jungwon), leader ENHYPEN, dijelaskan oleh orang Korea: I-LAND, kenapa fans menyebutnya jangkar grup, perannya sebagai duta Seoul Garden Show 2026, tur dome, ulang tahunnya 9 Februari, dan kosakata fans Korea yang perlu kamu tahu."
+seoTitle: "Jungwon ENHYPEN (Yang Jungwon): Umur & Profil"
+seoDescription: "Jungwon (정원, Yang Jungwon), leader ENHYPEN, lahir 9 Februari 2004. Juara I-LAND, perannya sebagai leader, tur dome dan FAQ."
 category: idols
 sticker: cat/party
 pubDate: 2026-12-04T10:00:00Z

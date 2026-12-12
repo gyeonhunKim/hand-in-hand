@@ -1,6 +1,8 @@
 ---
 title: "K-pop Concerts in Southeast Asia 2026–2027: BTS, BIGBANG, ENHYPEN, TXT & Taeyeon (Bangkok, Manila, Jakarta, Singapore, KL)"
 description: "Which K-pop concerts are coming to Southeast Asia this winter and in 2027? BTS ARIRANG, BIGBANG XX : COSMOS, ENHYPEN Blood Saga, TXT STEAL THE WIND and Taeyeon, city by city, with ticket tips from a Korean K-pop fan."
+seoTitle: "K-pop Concerts in Southeast Asia 2026–27"
+seoDescription: "K-pop concerts in Bangkok, Manila, Jakarta, Singapore and Kuala Lumpur, city by city: BTS, BIGBANG, ENHYPEN, TXT, Taeyeon and ticket tips."
 category: idols
 sticker: tower
 image: /photos/art-tickets-blue.webp

@@ -1,6 +1,8 @@
 ---
 title: "Generasi K-Pop Dijelaskan: Grup Gen 1 sampai Gen 5, Apa yang Berubah, dan Siapa Masuk Generasi Mana (oleh Orang Korea)"
 description: "Apa maksud fans dengan K-pop gen 2, gen 3, atau gen 4? Seorang Korea menjelaskan generasi K-pop dari H.O.T. sampai grup gen 5 terbaru, lengkap dengan contoh grup, perubahan di setiap era, dan alasan orang Korea merasa nostalgia dengan \"generasiku\"."
+seoTitle: "Generasi K-pop: Daftar Grup Gen 1 sampai Gen 5"
+seoDescription: "BIGBANG gen berapa? ENHYPEN gen berapa? Daftar generasi K-pop dari H.O.T. sampai grup gen 5, dengan contoh grup dan apa yang berubah tiap era."
 category: idols
 sticker: tiger
 thumb: "1세대 · 5세대"

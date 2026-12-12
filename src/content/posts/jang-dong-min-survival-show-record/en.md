@@ -1,6 +1,8 @@
 ---
 title: "Jang Dong-min: The Comedian Who Won 5 Korean Survival Shows in a Row (Every Title, and the Devil's Plan 3 Final)"
 description: "Who is Jang Dong-min (장동민), the 'GOAT' of Korean brain-survival shows? Every title he won: The Genius: Black Garnet, Grand Final, Society Game 2, Bloody Game 3 and Betting on Fact, how the streak ended in The Devil's Plan 3, and where to start watching."
+seoTitle: "Jang Dong-min: Every Survival Show He Won"
+seoDescription: "Who is Jang Dong-min (장동민)? Every Korean survival show he won, from The Genius to Bloody Game 3, how the streak ended and The Devil's Plan 3 final."
 category: dramas
 sticker: cat/party
 thumb: "장동민 · 서바이벌 GOAT"

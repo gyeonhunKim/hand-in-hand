@@ -1,6 +1,8 @@
 ---
 title: "RM (BTS, Kim Nam-joon): Profile, Age, Birthday 12 September, Solo Albums & Art Exhibition"
 description: "BTS's leader RM (Kim Nam-joon) explained by a Korean: profile, birthday (12 September), from Rap Monster to RM, solo albums Indigo and Right Place, Wrong Person, his army band service, and the RM x SFMOMA art show (to 7 Feb 2027)."
+seoTitle: "RM (BTS, Kim Nam-joon): Age, Birthday & Profile"
+seoDescription: "BTS leader RM, real name Kim Nam-joon (김남준), born 12 September 1994. From Rap Monster to RM, solo albums Indigo and Right Place, Wrong Person, and FAQ."
 category: idols
 sticker: cat/party
 image: /photos/cc-bts-rm-2015.webp
