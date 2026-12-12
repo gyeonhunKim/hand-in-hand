@@ -9,6 +9,7 @@ const { lang } = Astro.props; const en = lang !== 'ko';
   {en ? (
     <article class="about">
       <h1>About {SITE_NAME}</h1>
+      <p class="aname"><strong>Why the name?</strong> <b>K</b> is for Korea, and <b>chingu</b> (친구) is Korean for “friend”. {SITE_NAME} = your Korean friend: someone who tells you what a local would, in plain words.</p>
       <p class="lead">{SITE_NAME} is made by a <strong>Korean developer living in Budapest</strong>. Friends in Europe keep asking the same things: <em>where was that K-drama filmed?</em>, <em>how do I get around Korea?</em>, <em>what's on when I'm there?</em> This site is my answer, explained the way I'd explain it to a friend (친구, <em>chingu</em>).</p>
 
       <h2>How this site is made</h2>
@@ -41,6 +42,7 @@ const { lang } = Astro.props; const en = lang !== 'ko';
   ) : (
     <article class="about">
       <h1>{SITE_NAME} 소개</h1>
+      <p class="aname"><strong>이름의 뜻</strong> <b>K</b>는 Korea(한국), <b>chingu</b>는 우리말 ‘친구’예요. {SITE_NAME} = 외국인 여러분의 한국인 친구. 현지 친구가 알려 주듯 쉽게 설명하는 곳이에요.</p>
       <p class="lead">{SITE_NAME}는 <strong>부다페스트에 사는 한국인 개발자</strong>가 만들어요. 유럽 친구들이 늘 묻는 "그 드라마 어디서 찍었어?", "한국에서 어떻게 다녀?", "가는 동안 뭐 열려?"에 대한 답을, 친구에게 설명하듯 정리하고 있어요.</p>
 
       <h2>이 사이트를 만드는 방법</h2>
@@ -76,4 +78,6 @@ const { lang } = Astro.props; const en = lang !== 'ko';
   .about { max-width: 720px; font-size: 1.05rem; }
   .about .lead { font-size: 1.12rem; }
   .about li { margin-bottom: .5em; }
+  .about .aname { margin:-4px 0 18px; padding:10px 14px; border-radius: var(--radius); background: var(--accent-soft); font-size:.95rem; }
+  .about .aname b { color: var(--accent); }
 </style>

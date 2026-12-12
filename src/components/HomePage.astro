@@ -61,17 +61,19 @@ const seriesRow = seriesDefs.map((x) => { const list = posts.filter((p: any) => 
 const secOf = (p: any) => isEurope(p) ? 'europe' : isTravel(p) ? 'travel' : isLearn(p) ? 'learn' : ['idols', 'music', 'dramas', 'beauty'].includes(p.data.category) ? 'culture' : '';
 const loved = secDefs.map((d) => ({ key: d.key, name: d.name, items: posts.filter((p: any) => secOf(p) === d.key).map((p: any) => ({ u: href(lang, `posts/${slugOf(p)}/`), t: p.data.title })) })).filter((x) => x.items.length);
 const seenImgs = new Set<string>(); // no repeated thumbnails on one page
+import BrandName from './BrandName.astro';
 ---
 <Base lang={lang} altPath="" jsonLd={{ '@context': 'https://schema.org', '@graph': [
   { '@type': 'WebSite', '@id': 'https://kchingu.net/#website', url: 'https://kchingu.net/', name: 'KChingu', inLanguage: ['en', 'ko', 'ja'],
     description: 'K-pop, Korea travel and everyday Korean, explained by a native Korean living in Europe.' },
-  { '@type': 'Organization', '@id': 'https://kchingu.net/#org', name: 'KChingu', url: 'https://kchingu.net/', logo: 'https://kchingu.net/favicon.svg',
+  { '@type': 'Organization', '@id': 'https://kchingu.net/#org', name: 'KChingu', url: 'https://kchingu.net/', logo: 'https://kchingu.net/logo-512.png',
     knowsAbout: ['K-pop', 'Korea travel', 'Korean language', 'K-dramas', 'Seoul'] },
 ] }}>
   <HomeWorldCup lang={lang} />
   <section class="hero">
     <div class="htext">
     <h1>{ja ? <>推しみたいに、<span class="nw">韓国を旅しよう</span></> : lang === 'zh' ? <>像你的偶像一樣，<span class="nw">去韓國旅行</span></> : lang === 'id' ? <>Jelajahi Korea seperti <span class="nw">idola K-pop favoritmu</span></> : lang === 'hu' ? <>Fedezd fel Koreát úgy, mint <span class="nw">kedvenc K-pop sztárjaid</span></> : lang === 'es' ? <>Vive Corea como tus <span class="nw">estrellas del K-pop</span></> : lang === 'de' ? <>Erlebe Korea wie deine <span class="nw">liebsten K-Pop-Stars</span></> : en ? <>Experience Korea like your <span class="nw">favorite K-pop stars</span></> : <>최애처럼, <span class="nw">한국을 여행해 보세요</span></>}</h1>
+    <BrandName lang={lang} class="hname" />
     <p class="lead">{tx('A Korean friend shows you the cafés, stages and streets from K-pop and K-dramas, and how to get there.', 'K-pop과 K-드라마 속 카페, 무대, 거리를 한국인 친구가 가는 법까지 알려 줘요.')}</p>
     </div>
     <figure class="crew"><img src="/stickers/mascot/group.webp" alt={tx('The KChingu crew: four illustrated friends with a lightstick, tote bags and street food', 'KChingu 친구들: 응원봉, 에코백, 길거리 음식을 든 일러스트 캐릭터 넷')} width="456" height="360" loading="eager" decoding="async" /></figure>
@@ -290,6 +292,7 @@ const seenImgs = new Set<string>(); // no repeated thumbnails on one page
   .sicon img { width:44px; height:44px; object-fit:contain; display:block; }
   .hero h1 { margin:0 0 8px; font-size: clamp(1.8rem, 4.6vw, 2.7rem); line-height:1.2; }
   .lead { color: var(--muted); font-size:1.05rem; margin:0; }
+  .hero :global(.hname) { margin:0 0 10px; }
   .nw { white-space:nowrap; }
   .doors { display:grid; grid-template-columns: repeat(4, 1fr); gap:12px; }
   .door { position:relative; display:block; aspect-ratio: 4 / 5; border-radius: var(--radius); overflow:hidden; text-decoration:none; color:#fff; background:#222; }
