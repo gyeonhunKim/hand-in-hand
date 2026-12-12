@@ -6,7 +6,7 @@ seoDescription: "How old is Jung Kook? BTS's maknae Jeon Jung-kook (정국) was 
 category: idols
 sticker: cat/party
 image: /photos/cc-star-jungkook.webp
-updatedDate: 2026-12-07T16:35:00Z
+updatedDate: 2026-12-12T18:30:00Z
 pubDate: 2026-12-05T10:30:00Z
 words: ["maknae", "choeae", "saranghae"]
 sources:
@@ -48,6 +48,8 @@ In **Spotify Wrapped 2026** he was the **10th** most-streamed K-pop artist world
 ## Military service
 
 He enlisted in December 2023 and was discharged in **June 2025**, along with fellow member Jimin.
+
+<figure class="photo"><img src="/photos/cc-bias-bts-jung-kook-2.webp" alt="Jung Kook in February 2026" loading="lazy" /><figcaption>Jung Kook, February 2026. Photo: K-POPIT 케이팝잇 / <a href="https://commons.wikimedia.org/wiki/File:Jung_Kook_of_BTS,_February_12,_2026_(1).png" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow">CC BY 4.0</a></figcaption></figure>
 
 ## BTS in 2026
 

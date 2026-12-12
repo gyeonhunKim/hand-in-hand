@@ -24,7 +24,7 @@ sources:
 | **Group** | LE SSERAFIM (르세라핌), short: 르세 |
 | **Agency** | SOURCE MUSIC (HYBE) |
 | **Debut** | 2 May 2022, with "FEARLESS" |
-| **Members (5)** | Kim Chaewon (leader), Sakura, Huh Yunjin, Kazuha, Hong Eunchae |
+| **Members (5)** | [Kim Chaewon](/posts/who-is-le-sserafim-kim-chaewon/) (leader), Sakura, [Huh Yunjin](/posts/who-is-le-sserafim-huh-yunjin/), Kazuha, Hong Eunchae |
 | **Fandom** | **FEARNOT** |
 
 ## Why fans love them

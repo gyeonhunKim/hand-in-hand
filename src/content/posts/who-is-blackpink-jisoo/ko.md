@@ -5,7 +5,7 @@ category: idols
 sticker: cat/party
 image: /photos/cc-star-jisoo.webp
 pubDate: 2026-12-04T15:50:00Z
-updatedDate: 2026-12-05T09:50:00Z
+updatedDate: 2026-12-12T18:30:00Z
 words: ["yeongidol", "saengil-cafe", "choeae"]
 sources:
   - { title: "UPI: Jisoo and Zayn release 'Eyes Closed'", url: "https://www.upi.com/Entertainment_News/Music/2025/10/10/jisoo-zayn-eyes-closed-song-music-video/2181760100049/" }
@@ -31,6 +31,21 @@ sources:
 | **그룹** | 블랙핑크(2016년 데뷔), 맏언니 |
 | **레이블** | 솔로 활동은 개인 회사 **블리수(BLISSOO)** |
 | **그 외** | 드라마·영화 배우 |
+
+## 여덟 장면으로 보는 지수
+
+| 언제 | 무슨 일 |
+|---|---|
+| **1995년 1월 3일** | 출생 |
+| **2016년 8월 8일** | 블랙핑크 데뷔('휘파람', '붐바야'), 맏언니 |
+| **2021년 12월** | 드라마 '설강화'로 첫 주연 |
+| **2023년 3월 31일** | 첫 솔로 싱글 앨범 'ME', **'꽃 (FLOWER)'** |
+| **2024년 2월** | 개인 레이블 **블리수(BLISSOO)** 설립(코리아타임스) |
+| **2025년 2월 14일** | 미니 앨범 'AMORTAGE', 'Earthquake' |
+| **2025년** | '뉴토피아', 영화 '전지적 독자 시점', ZAYN과 'Eyes Closed'(10월 10일) |
+| **2026년** | 블랙핑크 미니 3집 **DEADLINE**(2월 27일), 넷플릭스 **'월간남친'**(3월 6일) |
+
+<figure class="photo"><img src="/photos/cc-bias-blackpink-jisoo-2.webp" alt="2022년 9월 마리끌레르 코리아 X 디올 행사의 지수" loading="lazy" /><figcaption>2022년 9월의 지수. 사진: Marie Claire Korea / <a href="https://commons.wikimedia.org/wiki/File:Jisoo_for_Marie_Claire_Korea_X_Dior_on_21092022_(3).png" rel="nofollow">위키미디어 공용</a>, <a href="https://creativecommons.org/licenses/by/3.0" rel="nofollow">CC BY 3.0</a></figcaption></figure>
 
 ## 솔로 음악
 
@@ -58,6 +73,20 @@ sources:
 | 2025 | **뉴토피아** (쿠팡플레이) | 박정민과 좀비 로맨틱 코미디 |
 | 2025 | **전지적 독자 시점** (영화) | 인기 웹툰 원작 |
 | 2026 | **월간남친** (넷플릭스, 3월 6일 공개) | 웹툰 PD 서미래 역, 서인국과 함께 |
+
+<figure class="photo"><img src="/photos/cc-bias-blackpink-jisoo-3.webp" alt="2022년 9월 마리끌레르 코리아 화보의 지수" loading="lazy" /><figcaption>2022년 9월의 지수. 사진: Marie Claire Korea / <a href="https://commons.wikimedia.org/wiki/File:Jisoo_for_Marie_Claire_Korea_on_14092022_(3).png" rel="nofollow">위키미디어 공용</a>, <a href="https://creativecommons.org/licenses/by/3.0" rel="nofollow">CC BY 3.0</a></figcaption></figure>
+
+## 자주 묻는 질문
+
+**지수는 몇 살이에요?** 1995년 1월 3일생, 만 31세예요(2026년 12월 기준).
+
+**지수가 블랙핑크 맏언니예요?** 네, 가장 나이가 많은 멤버예요.
+
+**지수 개인 레이블은?** 2024년에 세운 블리수(BLISSOO)예요.
+
+**지수 솔로곡은?** '꽃'(2023), 'Earthquake'(2025), ZAYN과의 'Eyes Closed'(2025).
+
+**지수 드라마 뭐부터 볼까요?** 해외 친구에게는 넷플릭스 '월간남친'(2026)이 보기 쉬워요. 첫 주연작은 '설강화'예요.
 
 ## 팬이라면 알아 둘 한국어
 

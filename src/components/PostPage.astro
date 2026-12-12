@@ -11,6 +11,7 @@ import MiniCard from './MiniCard.astro';
 import Engagement from './Engagement.astro';
 import Support from './Support.astro';
 import FanBox from './FanBox.astro';
+import BiasSpotlight from './BiasSpotlight.astro';
 import seeAlso from '../data/see-also.json';
 import ShareBar from './ShareBar.astro';
 import KoreaMap from './KoreaMap.astro';
@@ -19,6 +20,8 @@ import faqs from '../data/faqs.json';
 import places from '../data/places.json';
 import AffiliateBox from './AffiliateBox.astro';
 import PostDeals from './PostDeals.astro';
+import GameMission from './GameMission.astro';
+import MiniQuiz from './MiniQuiz.astro';
 import OliveYoungBox from './OliveYoungBox.astro';
 import aff from '../data/affiliates.json';
 import LocalPicks from './LocalPicks.astro';
@@ -56,6 +59,8 @@ const filmKey = (filmData as any[]).find((f) => f.guide === postSlug(post.id))?.
 const fallback = contentLang !== lang;  // extra language without a translation yet: English text
 const NOTE: Record<string, string> = { es: 'Este artículo aún no está traducido al español. Mientras tanto, aquí lo tienes en inglés.', id: 'Artikel ini belum diterjemahkan ke Bahasa Indonesia. Sementara ini, silakan baca versi bahasa Inggris.', vi: 'Bài viết này chưa được dịch sang tiếng Việt. Trong lúc chờ, bạn có thể đọc bản tiếng Anh.' };
 const slug = postSlug(post.id);
+// Article → K-pop trainee game (quiz + mission card): only where the game exists (en, ko) and the text is in that language.
+const gameLink = (lang === 'en' || lang === 'ko') && !fallback;
 const GUIDE_POSTS = ['kpop-fan-trip-seoul-3-days', 'seoul-kdrama-filming-locations', 'seoul-kpop-places-guide', 'seoul-kpop-concert-venues-where-to-stay', 'goblin-filming-locations', 'vincenzo-filming-locations', 'itaewon-class-filming-locations', 'parasite-filming-locations', 'kdrama-filming-locations-korea', 'kpop-concerts-europe-2027', 'kpop-december-2026-guide', 'how-to-buy-kpop-concert-tickets-korea', 'seoul-5-day-itinerary', 'korea-trip-planning-guide'];
 const { Content, headings } = await render(post);
 // One affiliate box at the end: post-specific deals (+ the city's hotel link), else hotels, else the general box for the category.
@@ -149,6 +154,8 @@ const favGroup = [...(idolGroups as any)['boy-groups'], ...(idolGroups as any)['
     {showHero && <img class:list={['hero-image', { wide: d.category === 'travel' }]} src={img} alt={d.title} />}
     {heroCredit && <p class="herocredit">{heroCredit.replace('Photos:', 'Photo:')}</p>}
     {lang === 'en' && <QuickAnswer slug={slug} part="summary" />}
+    {/* Member profiles: live place in the fans' bias world cup (gold badge for the top 10). */}
+    {d.category === 'idols' && <BiasSpotlight lang={lang} slug={slug} />}
     {toc.length >= 4 && (
       <details class="toc">
         <summary>{tx('In this guide', '목차')} <small>({toc.length})</small></summary>
@@ -160,6 +167,8 @@ const favGroup = [...(idolGroups as any)['boy-groups'], ...(idolGroups as any)['
       <div class="content" lang={contentLang}><Content /></div>
       <aside class="side"><TopWeek lang={lang} variant="side" /></aside>
     </div>
+    {/* 1-question quiz right after the text (bonus coins for the trainee game); travel / K-pop / learn posts. */}
+    {gameLink && <MiniQuiz lang={lang} slug={slug} category={d.category} />}
     {/* After the article. Order: what belongs to the text (words, FAQ, sources) → 3 related posts (+ next steps) → one affiliate box → save/share → comments. */}
     {areasHere.length > 0 && (
       <p class="areachips">📍 {tx('Neighbourhoods in this guide', '이 글의 동네')}: {areasHere.map((a: any) => <a href={href(lang, `area/${a.slug}/`)}>{lang === 'ko' ? a.ko : a.en}</a>)}</p>
@@ -207,6 +216,8 @@ const favGroup = [...(idolGroups as any)['boy-groups'], ...(idolGroups as any)['
     {affBox === 'shopping' && <AffiliateBox lang={lang} group="shopping" />}
     {/* One-tap fan vote right after the article (participation, 12-09): no sign-in, rank shows at once. */}
     {['idols', 'music'].includes(d.category) && <FanBox lang={lang} slug={slug} live={livePosts} />}
+    {/* Trainee mission card for travel / K-pop posts: the reader has finished the article, offer the game. */}
+    {gameLink && <GameMission lang={lang} slug={slug} category={d.category} />}
     <div class="actrow">
     <div class="postacts">
       <button type="button" class="savebtn" data-save data-u={href(lang, `posts/${slug}/`)} data-t={d.title} data-c={d.series === 'europe' ? 'europe' : d.category} data-on={d.category === 'travel' ? tx('🧳 In your trip cart', '🧳 여행 장바구니에 담김') : tx('❤️ Saved', '❤️ 저장됨')} data-off={d.category === 'travel' ? tx('🧳 Add to trip cart', '🧳 여행 장바구니에 담기') : tx('🤍 Save', '🤍 저장하기')} aria-pressed="false">{tx('🤍 Save', '🤍 저장하기')}</button>
