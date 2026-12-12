@@ -44,7 +44,7 @@ const { lang } = Astro.props; const tx = mk(lang);
     el.classList.add('mine');
     const color = (slot: string, id: string) => ITEMS.find((i) => i.id === `${slot}:${id}`)?.color || '';
     const o = s.outfit, me = q('me');
-    dressed(s.g === 'm' ? 'm' : 'f', 'act1', { set: o.set, top: color('top', o.top), bottom: color('bottom', o.bottom), shoes: color('shoes', o.shoes) }, o.acc || 'none')
+    dressed(s.g === 'm' ? 'm' : 'f', 'act1', { set: o.set, hair: o.hair, top: color('top', o.top), bottom: color('bottom', o.bottom), shoes: color('shoes', o.shoes) }, o.acc || 'none')
       .then((url) => { const img = new Image(); img.src = url; img.alt = ''; me.append(img); me.hidden = false; })
       .catch(() => {});
   }

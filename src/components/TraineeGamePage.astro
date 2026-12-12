@@ -57,7 +57,8 @@ const T = {
   again: tx('Again', '한 번 더'), done: tx('Done', '확인'),
   grades: { S: tx('The coach put her phone down. That’s a first.', '코치님이 폰을 내려놨어요. 처음 있는 일이에요.'), A: tx('Clean. Someone is going to clip that.', '깔끔해요. 누가 이거 숏폼으로 따 가겠는데요.'), B: tx('Fine. “Fine” doesn’t debut, though.', '괜찮아요. 근데 괜찮은 걸로는 데뷔 못 해요.'), C: tx('We don’t talk about this take. Again.', '이 테이크는 없던 걸로 해요. 다시.') },
   wardrobe: tx('Wardrobe', '옷장'),
-  slots: { set: tx('Outfit sets', '세트 의상'), top: tx('Jacket', '재킷'), bottom: tx('Pants', '바지'), shoes: tx('Shoes', '신발'), acc: tx('Accessory', '액세서리') },
+  hairHint: tx('Hairstyles go with the new outfits. Pick one and your trainee changes into the basic new outfit.', '헤어는 새 의상에서 바꿀 수 있어요. 고르면 기본 새 의상으로 갈아입어요.'),
+  slots: { set: tx('Outfit sets', '세트 의상'), hair: tx('Hair', '헤어'), top: tx('Jacket', '재킷'), bottom: tx('Pants', '바지'), shoes: tx('Shoes', '신발'), acc: tx('Accessory', '액세서리') },
   buy: tx('Buy {n}', '{n} 구매'), wear: tx('Wear', '입기'), wearing: tx('Wearing', '착용 중'), owned: tx('Owned', '보유'),
   notEnough: tx('Not enough coins yet.', '코인이 부족해요.'),
   styleN: tx('Style +{n}', '스타일 +{n}'),
@@ -277,7 +278,7 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
 </Base>
 
 <script>
-  import { dressed, crisp, type Frame } from '../lib/trainee/sprite';
+  import { dressed, crisp, isBody, type Frame } from '../lib/trainee/sprite';
   import { ITEMS, SONGS, RANKS, EVALS, STAMINA_MAX, STAMINA_REGEN_MIN, DRINK_PRICE, DRINKS_PER_DAY, DAILY_GIFT, REST_MIN, REST_GAIN, LEVEL_COINS, itemLevel, xpNeed, type Slot, type Song, type Item } from '../lib/trainee/data';
   import { runDance, runVocal, audio, type GameResult } from '../lib/trainee/minigames';
   import { sfx, startMusic, stopMusic, setMuted } from '../lib/trainee/sfx';
@@ -291,9 +292,9 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
   const KEY = 'kc-trainee';
   const REGEN = STAMINA_REGEN_MIN * 60000, RESTMS = REST_MIN * 60000;
   const today = () => new Date().toLocaleDateString('en-CA');
-  const SLOTS: Slot[] = ['set', 'top', 'bottom', 'shoes', 'acc'];
+  const SLOTS: Slot[] = ['set', 'hair', 'top', 'bottom', 'shoes', 'acc'];
   type Outfit = Record<Slot, string>;
-  const START: Outfit = { set: 'none', top: 'sky', bottom: 'denim', shoes: 'white', acc: 'none' };
+  const START: Outfit = { set: 'none', hair: '', top: 'sky', bottom: 'denim', shoes: 'white', acc: 'none' };
   type Day = { date: string; plays: number; vocal: number; dance: number; gradeA: number; rest: number; dress: number; claimed: string[]; bonus?: boolean };
   const newDay = (): Day => ({ date: today(), plays: 0, vocal: 0, dance: 0, gradeA: 0, rest: 0, dress: 0, claimed: [] });
 
@@ -319,18 +320,19 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
 
   const item = (slot: Slot, id: string) => ITEMS.find((i) => i.id === `${slot}:${id}`);
   const hasSet = () => !!S && S.outfit.set !== 'none';
-  const worn = (): Slot[] => hasSet() ? ['set', 'acc'] : ['top', 'bottom', 'shoes', 'acc']; // a set replaces jacket, pants and shoes
-  const visual = () => S ? worn().reduce((a, sl) => a + (item(sl, S!.outfit[sl])?.style || 0), 0) : 0;
-  const conceptCount = (c: string) => S ? worn().filter((sl) => item(sl, S!.outfit[sl])?.concept === c).length + (hasSet() && item('set', S!.outfit.set)?.concept === c ? 2 : 0) : 0;
+  const hairOf = () => (S && S.outfit.hair) || `${S?.g || 'f'}1`;
+  const worn = (): Slot[] => S && isBody(S.outfit.set) ? ['set', 'hair', 'acc'] : hasSet() ? ['set', 'acc'] : ['top', 'bottom', 'shoes', 'acc']; // a set replaces jacket, pants and shoes
+  const visual = () => S ? worn().reduce((a, sl) => a + (item(sl, sl === 'hair' ? hairOf() : S!.outfit[sl])?.style || 0), 0) : 0;
+  const conceptCount = (c: string) => S ? worn().filter((sl) => item(sl, sl === 'hair' ? hairOf() : S!.outfit[sl])?.concept === c).length + (hasSet() && item('set', S!.outfit.set)?.concept === c ? 2 : 0) : 0;
   const stars = (acc: number) => (acc >= 0.92 ? 3 : acc >= 0.8 ? 2 : acc >= 0.6 ? 1 : 0);
   const grade = (acc: number) => (acc >= 0.92 ? 'S' : acc >= 0.8 ? 'A' : acc >= 0.65 ? 'B' : 'C');
   const day = () => { if (!S!.day || S!.day.date !== today()) S!.day = newDay(); return S!.day; };
 
   // ---------- the owner's pixel character, wearing the outfit ----------
-  const colors = (o: Outfit) => ({ set: o.set, top: item('top', o.top)?.color || '', bottom: item('bottom', o.bottom)?.color || '', shoes: item('shoes', o.shoes)?.color || '' });
+  const colors = (o: Outfit, g: 'f' | 'm') => ({ set: o.set, hair: o.hair || `${g}1`, top: item('top', o.top)?.color || '', bottom: item('bottom', o.bottom)?.color || '', shoes: item('shoes', o.shoes)?.color || '' });
   function sprite(frame: Frame, o?: Outfit, g?: 'f' | 'm') {
     const out = o || S?.outfit || START, gg = g || S?.g || 'f';
-    return dressed(gg, frame, colors(out), out.acc);
+    return dressed(gg, frame, colors(out, gg), out.acc);
   }
   async function paint(el: HTMLElement | null, frame: Frame, o?: Outfit, g?: 'f' | 'm') {
     if (!el) return;
@@ -607,9 +609,10 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
       wrap.innerHTML = `<h3>👗 ${esc(T.wardrobe)} <small>✨ ${esc(T.visual)} ${visual()} · 🪙 ${S!.coins} · Lv.${S!.lv}</small></h3>
         <div class="tg-wd-stage"><div class="tg-wd-av" data-wd-av></div><div class="tg-wd-face" data-wd-face></div></div>
         <div class="tg-tabs">${tabs.map((s) => `<button type="button" data-slot="${s}" class="${s === wSlot ? 'on' : ''}">${esc(T.slots[s])}</button>`).join('')}</div>
+        ${wSlot === 'hair' && !isBody(S!.outfit.set) ? `<p class="tg-hint">${esc(T.hairHint)}</p>` : ''}
         <div class="tg-items">${items.map((it: Item) => {
           const id = it.id.split(':')[1], need = itemLevel(it), lock = need > S!.lv!;
-          const own = it.price === 0 || S!.owned.includes(it.id); const on = S!.outfit[it.slot] === id && (it.slot === 'acc' || it.slot === 'set' || !hasSet());
+          const own = it.price === 0 || S!.owned.includes(it.id); const on = it.slot === 'hair' ? hairOf() === id && isBody(S!.outfit.set) : S!.outfit[it.slot] === id && (it.slot === 'acc' || it.slot === 'set' || !hasSet());
           return `<button type="button" class="tg-item${on ? ' on' : ''}${own ? '' : ' lock'}${lock ? ' lvlock' : ''}" data-item="${it.id}">
             <span class="tg-item-av" data-prev="${id}"></span><b>${esc(nm(it))}</b>
             <small>${it.concept ? `${{ fresh: '🍋', hip: '🧢', glam: '💎' }[it.concept]} ` : ''}${esc(fmt(T.styleN, { n: it.style }))}</small>
@@ -617,7 +620,7 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
         }).join('')}</div>`;
       sheet.append(wrap);
       paint($('[data-wd-av]', wrap), 'front0'); paint($('[data-wd-face]', wrap), 'face2');
-      wrap.querySelectorAll<HTMLElement>('[data-prev]').forEach((el) => paint(el, 'front0', { ...S!.outfit, [wSlot]: el.dataset.prev!, ...(['top', 'bottom', 'shoes'].includes(wSlot) ? { set: 'none' } : {}) }));
+      wrap.querySelectorAll<HTMLElement>('[data-prev]').forEach((el) => paint(el, 'front0', { ...S!.outfit, [wSlot]: el.dataset.prev!, ...(['top', 'bottom', 'shoes'].includes(wSlot) ? { set: 'none' } : {}), ...(wSlot === 'hair' && !isBody(S!.outfit.set) ? { set: `${S!.g}b1` } : {}) }));
       wrap.querySelectorAll<HTMLElement>('[data-slot]').forEach((b) => b.onclick = () => { wSlot = b.dataset.slot as Slot; render2(); });
       wrap.querySelectorAll<HTMLElement>('[data-item]').forEach((b) => b.onclick = () => {
         const it = ITEMS.find((i) => i.id === b.dataset.item)!; const own = it.price === 0 || S!.owned.includes(it.id);
@@ -628,6 +631,7 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
         }
         S!.outfit[it.slot] = it.id.split(':')[1];
         if (['top', 'bottom', 'shoes'].includes(it.slot)) S!.outfit.set = 'none'; // picking a piece goes back to mix & match
+        if (it.slot === 'hair' && !isBody(S!.outfit.set)) S!.outfit.set = `${S!.g}b1`; // hair goes on the new (bald-base) outfits
         day().dress++; capNext = 'dress'; save(); render2(); render();
       });
     };
@@ -859,6 +863,7 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
   :global(.tg-cta.sm) { display: inline-block; margin: 0; padding: 10px 20px; font-size: .95rem; }
   :global(.tg-cta:disabled) { opacity: .45; box-shadow: none; cursor: default; }
   .tg-note { text-align: center; color: var(--muted); font-size: .8rem; margin: 10px 0 0; }
+  .tg-sheet :global(.tg-hint) { margin: 0 0 10px; padding: 8px 12px; border-radius: 12px; background: rgba(255,95,162,.12); color: var(--text); font-size: .82rem; }
 
   .tg-hud { display: flex; align-items: center; gap: 10px; padding: 9px 12px; background: linear-gradient(90deg, #3b1d4f, #6a2a74); color: #fff; font-size: .9rem; }
   .tg-who { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
