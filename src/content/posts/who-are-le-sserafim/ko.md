@@ -24,7 +24,7 @@ sources:
 | **그룹** | 르세라핌 (LE SSERAFIM), 줄여서 르세 |
 | **소속사** | 쏘스뮤직 (하이브) |
 | **데뷔** | 2022년 5월 2일, 「FEARLESS」 |
-| **멤버 (5명)** | 김채원(리더), 사쿠라, 허윤진, 카즈하, 홍은채 |
+| **멤버 (5명)** | [김채원](/ko/posts/who-is-le-sserafim-kim-chaewon/)(리더), 사쿠라, [허윤진](/ko/posts/who-is-le-sserafim-huh-yunjin/), 카즈하, 홍은채 |
 | **팬덤** | **FEARNOT (피어나)** |
 
 ## 팬들이 좋아하는 이유

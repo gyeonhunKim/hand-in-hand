@@ -2,11 +2,12 @@
 title: "Tantara di Netflix: Semua yang Perlu Kamu Tahu (Song Hye-kyo, Gong Yoo, Seolhyun) + Sejarah di Baliknya"
 description: "Tantara dari Netflix, dijelaskan oleh seorang Korea: tanggal rilis (11 Desember 2026), para pemeran termasuk Seolhyun mantan anggota AOA, kisah dunia hiburan Korea tahun 1960-an hingga 80-an, penulis Noh Hee-kyung, dan sejarah nyata musik pop Korea di baliknya."
 seoTitle: "Tantara Netflix: Tentang Apa, Pemeran & Jadwal"
-seoDescription: "Tantara tentang apa? Drama Netflix (11 Desember 2026) dengan Song Hye-kyo, Gong Yoo dan Seolhyun: pemeran, cerita dan sejarah nyata di baliknya."
+seoDescription: "Tantara tentang apa? Part 1 (ep 1–8) sudah tayang, Part 2 18 Des, Part 3 25 Des. Pemeran, Song Hye-kyo & Gong Yoo mulai ep 7, cerita dan sejarah nyatanya."
 category: dramas
 sticker: tiger
 image: /photos/art-film-reel.webp
 pubDate: 2026-12-01T20:56:00Z
+updatedDate: 2026-12-12T18:30:00Z
 sources:
   - { title: "Wikipedia: Tantara (TV series)", url: "https://en.wikipedia.org/wiki/Tantara_(TV_series)" }
   - { title: "Netflix: Tantara date announcement", url: "https://about.netflix.com/news/tantara-date-announcement" }
@@ -18,6 +19,8 @@ sources:
 **Tantara** (탄타라) adalah rilisan Korea besar Netflix untuk Desember 2026. Ini semua yang perlu kamu tahu sebelum menekan tombol play. 🎤
 
 > Tanggal rilis diambil dari pengumuman resmi dan media Korea (sumber di bawah). Tanggal bisa berubah dan ketersediaan berbeda di setiap negara, jadi cek layanan streaming-nya ya. Kartu trailer akan membuka pencarian resmi di YouTube.
+
+> **Update, 12 Desember 2026:** **Part 1 (episode 1–8) sudah tayang** sejak 11 Desember dan sehari kemudian langsung **No. 1 di Netflix Korea**. Part 2 (episode 9–15) tayang **18 Desember** dan Part 3 (16–22) **25 Desember**, pukul 15.00 WIB. Di Korea judulnya **천천히 강렬하게** (*Pelan tapi Intens*).
 
 ## Info dasar
 - **Tayang di:** Netflix, mulai **11 Desember 2026**, dirilis secara bertahap.
@@ -40,6 +43,16 @@ Dua sahabat masa kecil dari keluarga miskin bermimpi menjadi besar di **industri
 Kenapa aku excited sebagai orang Korea: Noh Hee-kyung menulis tentang manusia, bukan pahlawan, dan tahun 60-an sampai 80-an adalah masa muda orang tua dan kakek-nenekku. Bagi penggemar K-pop internasional, Tantara adalah kesempatan langka untuk melihat dari mana industri idol zaman sekarang berasal.
 
 </div>
+
+## Pertanyaan yang sering ditanyakan
+
+**Apakah Tantara sudah tayang di Netflix?** Sudah. Part 1 (episode 1–8) tayang 11 Desember 2026; Part 2 (9–15) tayang 18 Desember dan Part 3 (16–22) 25 Desember.
+
+**Song Hye-kyo dan Gong Yoo muncul di episode berapa?** Episode 1–6 menceritakan masa kecil para tokoh dengan aktor cilik; Song Hye-kyo dan Gong Yoo muncul mulai episode 7.
+
+**Kenapa Tantara rating 18+?** Menurut tim produksi, karena cara drama ini menggambarkan kerasnya zaman 1960–80-an (kekerasan, rokok, bahasa kasar), bukan karena konten seksual.
+
+**Apa arti "Tantara"?** 딴따라 (*ttanttara*) adalah kata Korea lama yang agak merendahkan untuk para penghibur.
 
 ## Lainnya
 - [Drama Korea baru di Desember 2026](/id/posts/kdramas-december-2026/)

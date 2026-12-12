@@ -229,6 +229,40 @@ app.MapGet("/api/dreamgroup/stats", (string? period) =>
     return Results.Ok(data);
 });
 
+// K-pop trainee game (/kpop-trainee/): weekly group ranking. The game lives in localStorage; the browser sends its group's
+// leader name, top level, member count and the EXP earned this week under a random id (no sign-in). Values are clamped,
+// names are cut to 14 characters and rude names become "Trainee". One update per browser every 10 s. Resets every ISO week (UTC).
+var trCache = new ConcurrentDictionary<string, (DateTime At, object Data)>();
+var trLast = new ConcurrentDictionary<string, DateTime>();
+string TrWeek() { var d = DateTime.UtcNow; return $"{System.Globalization.ISOWeek.GetYear(d)}-W{System.Globalization.ISOWeek.GetWeekOfYear(d):00}"; }
+app.MapPost("/api/trainee", (TraineeIn t, HttpContext http) =>
+{
+    if (t.Id is null || !Rules.TraineeId.IsMatch(t.Id) || t.G is not ("f" or "m")) return Results.BadRequest();
+    var voter = Voter(http); var now = DateTime.UtcNow;
+    if (trLast.TryGetValue(voter + t.Id, out var at) && now - at < TimeSpan.FromSeconds(10)) return Results.StatusCode(429);
+    trLast[voter + t.Id] = now;
+    if (trLast.Count > 50_000) trLast.Clear();
+    var week = TrWeek();
+    if (t.Week is not null && t.Week != week) return Results.Ok(db.TraineeRank(week, t.Id)); // last week's EXP from a tab left open over Monday
+    int lv = Math.Clamp(t.Lv, 1, 999), members = Math.Clamp(t.Members, 1, 4), score = Math.Clamp(t.Xp, 0, 5_000_000);
+    db.UpsertTrainee(week, t.Id, Rules.TraineeName(t.Name), t.G, lv, members, score, voter);
+    trCache.Clear();
+    return Results.Ok(db.TraineeRank(week, t.Id));
+});
+app.MapGet("/api/trainee/top", (string? id) =>
+{
+    var week = TrWeek();
+    if (!trCache.TryGetValue(week, out var c) || DateTime.UtcNow - c.At > TimeSpan.FromSeconds(30)) { c = (DateTime.UtcNow, db.TraineeTop(week, 20)); trCache[week] = c; }
+    var me = id is not null && Rules.TraineeId.IsMatch(id) ? db.TraineeRank(week, id) : null;
+    return Results.Ok(new { week, top = c.Data, me });
+});
+app.MapGet("/api/admin/trainee", (HttpRequest req) => IsAdmin(req) ? Results.Ok(db.TraineeAdmin(TrWeek())) : Results.Unauthorized());
+app.MapPost("/api/admin/trainee/{row:long}/hide", (long row, HttpRequest req) =>
+{
+    if (!IsAdmin(req)) return Results.Unauthorized();
+    db.HideTrainee(row); trCache.Clear(); return Results.Ok(new { ok = true });
+});
+
 // Most loved pages (reactions + comments), for the "popular" box on the home page.
 app.MapGet("/api/popular", (int? limit) => Results.Ok(db.Popular(Math.Clamp(limit ?? 6, 1, 20))));
 
@@ -393,6 +427,7 @@ record ReactionIn(string Page, string Kind);
 record VoteIn(string Board, string? Item);
 record WorldCupIn(string? Set, string[][]? Matches);
 record DreamGroupIn(string? Kind, string[][]? Picks);
+record TraineeIn(string? Id, string? Name, string? G, int Lv, int Members, int Xp, string? Week);
 record HitIn(string? Path, string? Ref, string? Utm, string? Tz, bool? Wd);
 record OutIn(string? Path, string? Host, string? Box);
 record CommentIn(string Page, string? Name, string? Text, string? Website, string? Password);
@@ -427,6 +462,16 @@ static class Rules
     public static readonly Regex ItemPattern = new(@"^[a-z0-9-]{1,40}$", RegexOptions.Compiled);
     public static readonly HashSet<string> Kinds = ["heart", "laugh", "useful", "vote-a", "vote-b", "vote-c", "vote-d"]; // vote-a..d: one-click polls in posts (2-4 options)
     static readonly Regex PagePattern = new(@"^/((ko|es|id|vi)/)?(posts|title)/[a-z0-9-]{1,80}/$", RegexOptions.Compiled);
+
+    public static readonly Regex TraineeId = new(@"^[a-z0-9]{8,32}$", RegexOptions.Compiled);
+    // rude stage names in the public trainee ranking are shown as "Trainee" (small list; admins can hide more via /api/admin/trainee)
+    static readonly Regex RudeName = new(@"fuck|shit|bitch|cunt|nigg|fag|porn|sex|rape|nazi|hitler|씨발|시발|ㅅㅂ|병신|ㅂㅅ|좆|존나|개새|섹스|보지|자지|느금|애미|니애미", RegexOptions.Compiled | RegexOptions.IgnoreCase);
+    public static string TraineeName(string? name)
+    {
+        var n = Regex.Replace(Regex.Replace(name ?? "", @"[<>\p{C}]", ""), @"\s+", " ").Trim();
+        if (n.Length > 14) n = n[..14];
+        return n.Length == 0 || RudeName.IsMatch(Regex.Replace(n, @"[\s._\-*]", "")) ? "Trainee" : n;
+    }
 
     public static string? ValidPage(string? page) => page is not null && PagePattern.IsMatch(page) ? page : null;
 
@@ -472,6 +517,9 @@ sealed class Db
             CREATE INDEX IF NOT EXISTS ix_dg_teams_day ON dg_teams(day);
             CREATE TABLE IF NOT EXISTS dg_picks (team INTEGER NOT NULL, day TEXT NOT NULL, kind TEXT NOT NULL, role TEXT NOT NULL, item TEXT NOT NULL);
             CREATE INDEX IF NOT EXISTS ix_dg_picks_day ON dg_picks(day);
+            CREATE TABLE IF NOT EXISTS tr_week (week TEXT NOT NULL, pid TEXT NOT NULL, name TEXT NOT NULL, g TEXT NOT NULL, lv INTEGER NOT NULL,
+              members INTEGER NOT NULL, score INTEGER NOT NULL, voter TEXT NOT NULL, updated TEXT NOT NULL, hidden INTEGER NOT NULL DEFAULT 0, PRIMARY KEY (week, pid));
+            CREATE INDEX IF NOT EXISTS ix_tr_week_score ON tr_week(week, hidden, score);
             """);
         var cols = Query("PRAGMA table_info(comments)", r => r.GetString(1)).ToHashSet();
         if (!cols.Contains("pw_hash")) Exec("ALTER TABLE comments ADD COLUMN pw_hash TEXT");
@@ -593,6 +641,28 @@ sealed class Db
         }
         return new { since, teams, picks };
     }
+    public void UpsertTrainee(string week, string pid, string name, string g, int lv, int members, int score, string voter) =>
+        Exec("""
+            INSERT INTO tr_week(week, pid, name, g, lv, members, score, voter, updated) VALUES($w,$p,$n,$g,$l,$m,$s,$v,$t)
+            ON CONFLICT(week, pid) DO UPDATE SET name=excluded.name, g=excluded.g, lv=excluded.lv, members=excluded.members, score=MAX(score, excluded.score), voter=excluded.voter, updated=excluded.updated
+            """, ("$w", week), ("$p", pid), ("$n", name), ("$g", g), ("$l", lv), ("$m", members), ("$s", score), ("$v", voter), ("$t", DateTime.UtcNow.ToString("o")));
+    /// <summary>This week's place of one trainee (1 = best) among visible trainees, or null if it hasn't posted this week.</summary>
+    public object? TraineeRank(string week, string pid)
+    {
+        var mine = Query("SELECT score, hidden FROM tr_week WHERE week=$w AND pid=$p", r => (r.GetInt64(0), r.GetInt64(1)), ("$w", week), ("$p", pid));
+        if (mine.Count == 0) return null;
+        var total = Query("SELECT COUNT(*) FROM tr_week WHERE week=$w AND hidden=0", r => r.GetInt64(0), ("$w", week))[0];
+        var above = Query("SELECT COUNT(*) FROM tr_week WHERE week=$w AND hidden=0 AND score > $s", r => r.GetInt64(0), ("$w", week), ("$s", mine[0].Item1))[0];
+        return new { rank = above + 1, total = Math.Max(total, above + 1) };
+    }
+    public object TraineeTop(string week, int n) =>
+        Query("SELECT name, g, lv, members, score FROM tr_week WHERE week=$w AND hidden=0 ORDER BY score DESC, updated ASC LIMIT $n",
+            r => new { n = r.GetString(0), g = r.GetString(1), lv = r.GetInt64(2), m = r.GetInt64(3), s = r.GetInt64(4) }, ("$w", week), ("$n", n));
+    public object TraineeAdmin(string week) =>
+        Query("SELECT rowid, name, lv, members, score, hidden, updated FROM tr_week WHERE week=$w ORDER BY score DESC LIMIT 200",
+            r => new { row = r.GetInt64(0), name = r.GetString(1), lv = r.GetInt64(2), members = r.GetInt64(3), score = r.GetInt64(4), hidden = r.GetInt64(5) == 1, updated = r.GetString(6) }, ("$w", week));
+    public void HideTrainee(long row) => Exec("UPDATE tr_week SET hidden=1 WHERE rowid=$r", ("$r", row));
+
     public void AddVote(string board, string item, string voter, string ip) =>
         Exec("INSERT OR IGNORE INTO votes(board, item, voter, ip, day) VALUES($b,$i,$v,$ip,$d)", ("$b", board), ("$i", item), ("$v", voter), ("$ip", ip), ("$d", Today()));
 

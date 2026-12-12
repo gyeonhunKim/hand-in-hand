@@ -1,11 +1,13 @@
 ---
-// /kpop-trainee/: K-pop trainee simulator, v1 (trainee stage).
-// Simple raising game on one screen: the owner's pixel trainee in the middle, four big buttons (vocal, dance, rest, dress up).
-// Practice (mini-games in src/lib/trainee/minigames.ts) gives XP + coins → levels unlock outfits (sprite recolour, src/lib/trainee/sprite.ts)
-// → pass the monthly evaluation at the agency (stats + outfit concept + one stage) → C → B → A → debut team →
-// debut counselling: girl/boy group, co-ed or solo (saved; the storylines come in a later version).
-// Come-back hooks: stamina refill, daily missions, attendance streak, a trainee friend (hana/jun/rio/yuna) with a daily gift, XP while away. Everything is saved in localStorage only (no sign-up).
-// Backgrounds: the owner's own illustrations (public/game/trainee/*.webp). Songs are made up and synthesised in the browser.
+// /kpop-trainee/: K-pop trainee game, v3 (owner's spec 12-12: simple, addictive raising loop).
+// - Top bar: level, EXP bar, coins. Nothing else to manage (no stamina, no sub-stats, no missions).
+// - Vocal / dance practice = the mini-games in src/lib/trainee/minigames.ts, unlimited: the score gives EXP + coins at once.
+// - Level → grade: Lv.1-4 basement trainee (basement room), Lv.5-9 debut team (practice room), Lv.10+ K-pop star (stage).
+// - Closet / shop: coins buy the 6 starter outfits (owner's sheet), then stage outfits and hairstyles open at Lv.5 / Lv.10.
+// - Members: when the newest member reaches Lv.5, a new member (girl or boy, name, outfit) can join, up to a group of 4.
+//   Members practise one at a time (tap to switch); coins and the closet are shared.
+// - Weekly ranking: EXP earned this week by the whole group (api/KChingu.Api /api/trainee). Saved in localStorage only (no sign-up).
+// Art: the owner's own pixel sprites and backgrounds (public/game/trainee/). Songs are made up and synthesised in the browser.
 import { mk } from '../i18n/tr';
 import Base from '../layouts/Base.astro';
 import LuckGames from './LuckGames.astro';
@@ -13,38 +15,22 @@ import RewardedCoins from './RewardedCoins.astro';
 import { href, type Lang } from '../i18n/ui';
 interface Props { lang: Lang }
 const { lang } = Astro.props; const tx = mk(lang);
-const title = tx('K-pop Trainee Simulator: Dress Up, Train and Debut (Free Browser Game)', 'K팝 연습생 키우기: 옷 입히고 연습해서 데뷔하는 무료 웹게임');
-const desc = tx('Free K-pop idol trainee game in your browser. Create your trainee, dress them up, play rhythm dance and vocal pitch mini-games, pass the monthly evaluation and choose your debut: group, co-ed or solo. No sign-up, saved on your device.',
-  '브라우저에서 바로 하는 무료 K팝 연습생 게임. 나만의 연습생을 만들고 옷을 입히고, 리듬 댄스·음정 보컬 미니게임으로 실력을 키워 월말 평가를 통과하면 데뷔 상담! 그룹·혼성·솔로 중에 골라요. 가입 없이 이 기기에 저장돼요.');
+const title = tx('K-pop Trainee Game: Practise, Level Up and Debut Your Group (Free Browser Game)', 'K팝 연습생 키우기: 연습하고 레벨 올려서 그룹 데뷔하는 무료 웹게임');
+const desc = tx('Free K-pop trainee game in your browser. Play rhythm dance and vocal pitch mini-games as much as you like, level up from basement trainee to debut team to K-pop star, buy outfits and grow your group to 4 members. No sign-up.',
+  '브라우저에서 바로 하는 무료 K팝 연습생 게임. 댄스·보컬 미니게임을 마음껏 하고 레벨을 올려 반지하 연습생에서 데뷔조, K-Pop 스타까지! 코인으로 옷을 사 입히고 멤버를 4명까지 늘려요. 가입 없음.');
 const T = {
-  dance: tx('Dance', '댄스'), vocal: tx('Vocal', '보컬'), visual: tx('Visual', '비주얼'), fans: tx('Fans', '팬'),
-  stamina: tx('Stamina', '체력'), coins: tx('Coins', '코인'),
-  actVocal: tx('Vocal', '보컬 연습'), actDance: tx('Dance', '댄스 연습'), actRest: tx('Rest', '휴식'), actDress: tx('Styling', '스타일링'),
-  noStamina: tx('Zero stamina. Even idols need to lie on the floor for a bit. Tap Rest.', '체력 0. 아이돌도 가끔은 바닥이랑 한 몸이 돼야 해요. 휴식을 눌러요.'),
-  nextIn: tx('+1 in {m}:{s}', '{m}:{s} 후 +1'),
-  restOk: tx('Ready', '가능'), restIn: tx('{m} min', '{m}분'),
-  restDone: tx('Power nap complete. Stamina +{n}', '연습실 구석 10분 쪽잠 완료. 체력 +{n}'),
-  restWait: tx('You just napped. The manager is watching. Next nap in {m} min, or bribe yourself with an energy drink: +1 stamina for {p} coins ({left} left today).', '방금 잤잖아요. 실장님이 보고 있어요. {m}분 뒤에 또 잘 수 있어요. 아니면 에너지 드링크로 버티기: 코인 {p}개에 체력 +1 (오늘 {left}개 남음).'),
-  drinkBuy: tx('Drink it', '마시기'), drinkNone: tx('Three cans a day is the limit. Your heart says thank you. See you tomorrow.', '하루 세 캔이 한계예요. 심장이 고마워할 거예요. 내일 봐요.'),
-  drinkFull: tx('Stamina’s already full. Go practise, no excuses.', '체력 이미 꽉 찼어요. 핑계 대지 말고 연습하러 가요.'),
+  vocal: tx('Vocal', '보컬'), dance: tx('Dance', '댄스'), coins: tx('Coins', '코인'),
+  actVocal: tx('Vocal practice', '보컬 연습'), actDance: tx('Dance practice', '댄스 연습'), actShop: tx('Closet / shop', '옷장/상점'), actMembers: tx('Members', '멤버 관리'),
+  grades: [tx('Basement trainee', '반지하 연습생'), tx('Debut team', '데뷔조'), tx('K-pop star', 'K-Pop 스타')],
   levelUp: tx('Level up! Lv.{n}', '레벨 업! Lv.{n}'),
-  levelGift: tx('Stamina refilled, +{c} coins. The coach almost smiled.', '체력 풀충전, 코인 +{c}. 코치님이 웃을 뻔했어요.'),
-  unlocked: tx('The stylist unlocked: {x}', '스타일리스트 실장님이 풀어 준 옷: {x}'),
-  missionsT: tx('Today’s missions', '오늘의 미션'),
-  missions: { play3: tx('Practise 3 times (the bare minimum)', '연습 3번 (최소한의 양심)'), vocal2: tx('2 vocal sessions, no lip-syncing', '보컬 연습 2번, 립싱크 금지'), dance2: tx('2 dance sessions', '댄스 연습 2번'), gradeA: tx('Get an A or S. Make the coach nod', 'A 이상 받기, 코치님 끄덕이게'), rest1: tx('Take a nap (it’s a mission, so it counts)', '낮잠 1번 (미션이니까 당당하게)'), dress1: tx('Change outfits for no reason', '이유 없이 옷 갈아입기'), play5: tx('Practise 5 times. Main character energy', '연습 5번, 주인공 서사 쌓기') },
-  claim: tx('Claim', '받기'), claimed: tx('Done', '완료'), allDone: tx('All three done. Overachiever bonus +{c} coins', '미션 올클. 갓생 보너스 코인 +{c}'),
-  mReward: tx('+{c} coins · +{x} XP', '코인 +{c} · 경험치 +{x}'),
-  attend: tx('Day {d} at the agency. Still here, still dreaming. Attendance bonus: +{c} coins.', '연습생 {d}일째. 아직 안 도망갔네요. 출석 보너스: 코인 +{c}.'),
-  dayN: tx('Day {d}', 'D+{d}'),
-  goalEval: tx('Next goal: monthly evaluation → {r}', '다음 목표: 월말 평가 → {r}'),
-  goalReady: tx('Ready! Take the evaluation', '준비 완료! 평가 받기'),
-  goalNot: tx('Not yet. The mirror is waiting', '아직이에요. 거울이 기다려요'),
-  fanArrive: tx('Someone made a fan account for you. 1 follower, 100% loyalty. “I saw you first, remember that.”', '누가 내 홈마 계정을 팠어요. 팔로워 1명, 충성도 100%. “내가 제일 먼저 알아본 거 잊지 마.”'),
-  pickSong: tx('Pick a song', '곡 고르기'),
-  locked: tx('Unlocks at {r}', '{r}부터'),
-  best: tx('Best {n}%', '최고 {n}%'),
-  cost: tx('Uses 1 stamina', '체력 1 사용'),
-  start: tx('Start', '시작'), close: tx('Close', '닫기'), back: tx('Back', '뒤로'), next: tx('Next ▶', '다음 ▶'),
+  levelNew: tx('New in the shop: {x}', '상점에 새로 열림: {x}'),
+  gradeUp: [
+    '',
+    tx('{n} made the debut team! Goodbye, basement. The new practice room even has a window that opens.', '{n} 데뷔조 합류! 잘 있어라 반지하. 새 연습실은 창문도 열려요.'),
+    tx('{n} is a K-pop star now. Stage, lights, light sticks. Someone call their mom.', '{n} 이제 K-Pop 스타예요. 무대, 조명, 응원봉까지. 누가 어머님께 전화 좀 드려요.'),
+  ],
+  memberOpen: tx('The CEO says the group needs a new member. Open Members to scout one!', '대표님이 멤버를 한 명 더 뽑재요. 멤버 관리에서 새 멤버를 영입해요!'),
+  memberShort: tx('{n}/{m}', '{n}/{m}'),
   ready: tx('Ready', '준비'), perfect: tx('PERFECT', 'PERFECT'), great: tx('GREAT', 'GREAT'), miss: tx('MISS', 'MISS'), combo: tx('combo', '콤보'),
   hold: tx('Hold to sing higher', '누르고 있으면 음이 올라가요'),
   quit: tx('Stop', '그만하기'),
@@ -52,129 +38,75 @@ const T = {
   vocalAria: tx('Vocal mini-game: keep the dot on the line', '보컬 미니게임: 점을 선 위에 유지하세요'),
   danceHelp: tx('Tap the arrow when it reaches the line (keyboard: ← ↓ ↑ → or D F J K).', '화살표가 선에 닿을 때 눌러요 (키보드: ← ↓ ↑ → 또는 D F J K).'),
   vocalHelp: tx('Hold (or Space) to go up, let go to come down. Stay on the glowing line.', '누르고 있으면(또는 스페이스) 올라가고, 떼면 내려가요. 빛나는 선 위에 머물러요.'),
-  result: tx('Result', '결과'), accuracy: tx('Accuracy', '정확도'), maxCombo: tx('Max combo', '최대 콤보'),
-  gain: tx('+{n} {stat}', '{stat} +{n}'), gainCoins: tx('+{n} coins', '코인 +{n}'), gainFans: tx('+{n} fans', '팬 +{n}'),
-  mastery: tx('Song mastery', '곡 숙련도'), masteryBonus: tx('mastery bonus +{n}', '숙련 보너스 +{n}'),
-  again: tx('Again', '한 번 더'), done: tx('Done', '확인'),
-  grades: { S: tx('The coach put her phone down. That’s a first.', '코치님이 폰을 내려놨어요. 처음 있는 일이에요.'), A: tx('Clean. Someone is going to clip that.', '깔끔해요. 누가 이거 숏폼으로 따 가겠는데요.'), B: tx('Fine. “Fine” doesn’t debut, though.', '괜찮아요. 근데 괜찮은 걸로는 데뷔 못 해요.'), C: tx('We don’t talk about this take. Again.', '이 테이크는 없던 걸로 해요. 다시.') },
-  wardrobe: tx('Wardrobe', '옷장'),
-  hairHint: tx('Hairstyles go with the new outfits. Pick one and your trainee changes into the basic new outfit.', '헤어는 새 의상에서 바꿀 수 있어요. 고르면 기본 새 의상으로 갈아입어요.'),
-  slots: { set: tx('Outfit sets', '세트 의상'), hair: tx('Hair', '헤어'), top: tx('Jacket', '재킷'), bottom: tx('Pants', '바지'), shoes: tx('Shoes', '신발'), acc: tx('Accessory', '액세서리') },
-  buy: tx('Buy {n}', '{n} 구매'), wear: tx('Wear', '입기'), wearing: tx('Wearing', '착용 중'), owned: tx('Owned', '보유'),
-  notEnough: tx('Not enough coins yet.', '코인이 부족해요.'),
-  styleN: tx('Style +{n}', '스타일 +{n}'),
-  drinkAsk: tx('Energy drink: +1 stamina for {p} coins ({left} left today).', '에너지 드링크: 코인 {p}개로 체력 +1 (오늘 {left}개 남음).'),
-  gift: tx('Daily gift: +{n} coins! See you tomorrow.', '오늘의 출석 선물: 코인 +{n}! 내일 또 와요.'),
-  giftDone: tx('You already got today’s gift. Come back tomorrow.', '오늘 선물은 이미 받았어요. 내일 또 와요.'),
-  evalTitle: tx('Monthly evaluation', '월말 평가'),
-  evalNeed: tx('To apply for {r} you need:', '{r} 평가를 신청하려면:'),
-  evalSkill: tx('Vocal + dance {n}', '보컬 + 댄스 {n}'), evalVisual: tx('Visual {n}', '비주얼 {n}'),
-  evalConcept: tx('This month’s concept: {c}. Each matching item you wear adds +3% to your stage score.', '이번 달 콘셉트: {c}. 콘셉트에 맞는 아이템 하나당 무대 점수 +3%.'),
-  evalStage: tx('The evaluation is one stage of your choice (no stamina). You pass with 70%.', '평가는 원하는 무대 하나(체력 소모 없음). 70% 이상이면 합격.'),
-  evalApply: tx('Apply for the evaluation', '평가 신청하기'), evalNotYet: tx('Not yet. Keep practising!', '아직이에요. 조금 더 연습해요!'),
-  evalPick: tx('Choose your evaluation stage', '평가 무대 고르기'),
-  evalScore: tx('Stage {a}% + concept {c}% = {t}%', '무대 {a}% + 콘셉트 {c}% = {t}%'),
-  share: tx('Share my trainee', '내 연습생 공유'), saveImg: tx('Save image', '이미지 저장'), copied: tx('Copied!', '복사했어요!'),
+  coachDance: tx('Arrows fall on the beat. Tap when they touch the line. Same song, same steps.', '박자에 맞춰 화살표가 떨어져요. 선에 닿을 때 눌러요. 같은 곡은 같은 안무예요.'),
+  coachVocal: tx('Hold to raise your voice, let go to lower it. Stay on the line.', '누르면 음이 올라가고 떼면 내려가요. 선 위에 머물러요.'),
+  accuracy: tx('Accuracy', '정확도'),
+  again: tx('Again', '한 번 더'), done: tx('Done', '확인'), close: tx('Close', '닫기'), next: tx('Next ▶', '다음 ▶'),
+  gradeLine: { S: tx('The coach put her phone down. That’s a first.', '코치님이 폰을 내려놨어요. 처음 있는 일이에요.'), A: tx('Clean. Someone is going to clip that.', '깔끔해요. 누가 이거 숏폼으로 따 가겠는데요.'), B: tx('Fine. “Fine” doesn’t debut, though.', '괜찮아요. 근데 괜찮은 걸로는 데뷔 못 해요.'), C: tx('We don’t talk about this take. Again.', '이 테이크는 없던 걸로 해요. 다시.') },
+  closet: tx('Closet / shop', '옷장/상점'),
+  slots: { set: tx('Outfits', '의상'), hair: tx('Hair', '헤어') },
+  wear: tx('Wear', '입기'), wearing: tx('Wearing', '착용 중'),
+  notEnough: tx('Not enough coins yet. One more song?', '코인이 모자라요. 한 곡 더?'),
+  lockLv: tx('🔒 Lv.{n}', '🔒 Lv.{n}'),
+  lockMsg: tx('{n} needs Lv.{l} for this one.', '{n} Lv.{l}부터 살 수 있어요.'),
+  bought: tx('✨ {x}', '✨ {x}'),
+  members: tx('Members', '멤버 관리'),
+  pick: tx('Practise', '연습시키기'), active: tx('Practising', '연습 중'),
+  newMember: tx('Scout a new member', '새 멤버 영입'),
+  newLocked: tx('🔒 When {n} reaches Lv.{l}, a new member can join.', '🔒 {n} Lv.{l} 되면 새 멤버를 뽑을 수 있어요.'),
+  full: tx('Your group is complete: 4 members.', '4인조 완성!'),
+  ranking: tx('Weekly ranking', '주간 랭킹'),
+  share: tx('Share', '공유'), saveImg: tx('Save card', '카드 저장'), copied: tx('Copied!', '복사했어요!'),
+  // article → game bonuses (src/lib/trainee/bonus.ts)
+  bonus: { btn: tx('🎟️ Bonus code', '🎟️ 보너스 코드'), title: tx('Enter a bonus code', '보너스 코드 입력'), hint: tx('Got a KC-XXXX-XXXX code from an article quiz? Enter it here (valid 3 days, once per code).', '글 퀴즈에서 받은 KC-XXXX-XXXX 코드를 입력하세요 (3일 유효, 코드당 1번).'),
+    ok: tx('Get coins', '코인 받기'), bad: tx('That code doesn’t work (typo or older than 3 days).', '쓸 수 없는 코드예요 (오타 또는 3일 지남).'), used: tx('This code was already used.', '이미 쓴 코드예요.'), cap: tx('That’s today’s bonus limit. Try tomorrow.', '오늘 받을 수 있는 보너스를 다 받았어요. 내일 또 해요.'),
+    got: tx('Bonus code: +{c} coins!', '보너스 코드: 코인 +{c}!'), mission: tx('Mission from an article: {m} → +{c} coins', '글에서 받은 미션: {m} → 코인 +{c}'), paid: tx('{m}: +{c} coins!', '{m}: 코인 +{c}!') },
+  reset: tx('Delete all and start over', '전부 지우고 처음부터'), resetSure: tx('Tap again to delete every member', '한 번 더 누르면 멤버가 전부 삭제돼요'),
   sound: tx('Sound', '소리'),
-  reset: tx('Start over', '처음부터'), resetSure: tx('Tap again to delete this trainee', '한 번 더 누르면 연습생이 삭제돼요'),
-  shareText: tx('My K-pop trainee {n} ({r}) on KChingu', 'KChingu에서 키우는 내 연습생 {n} ({r})'),
-  imgDebut: tx('DEBUT: {p}', '데뷔: {p}'),
-  paths: { group_f: tx('Girl group', '걸그룹'), group_m: tx('Boy group', '보이그룹'), coed: tx('Co-ed group', '혼성 그룹'), solo: tx('Solo artist', '솔로') },
-  pathSub: { group: tx('Debut with members, chemistry and a fandom name.', '멤버들과 함께, 케미와 팬덤 이름까지.'), coed: tx('A rare mixed group: unique concepts, big challenge.', '흔치 않은 혼성 그룹: 독특한 콘셉트, 큰 도전.'), solo: tx('All eyes on you: the hardest road, the biggest spotlight.', '모든 시선이 나에게: 가장 어렵고 가장 빛나는 길.') },
-  chapterSoon: tx('Your debut story starts in the next update. Your trainee is saved, and you can keep training and dressing up until then.', '데뷔 스토리는 다음 업데이트에서 시작돼요. 연습생은 저장돼 있고, 그때까지 계속 연습하고 꾸밀 수 있어요.'),
-  debutCard: tx('Debut confirmed', '데뷔 확정'),
-  nameNeeded: tx('Pick a stage name first.', '예명을 먼저 정해 주세요.'),
-  npc: { manager: tx('Manager Yoon', '윤 실장'), dance: tx('Coach Mina', '미나 코치'), vocal: tx('Coach Seo', '서 코치'), ceo: tx('CEO Park', '박 대표'), hana: tx('Hana (trainee)', '하나 (연습생)'), jun: tx('Jun (trainee, vocal)', '준 (동기 · 보컬)'), rio: tx('Rio (trainee, dance)', '리오 (동기 · 댄스)'), yuna: tx('Yuna (trainee, rap)', '유나 (동기 · 랩)'), fan: tx('Bomi (fan no. 1)', '보미 (팬 1호)') },
-  intro: [
-    tx('{n}? Welcome to KChingu Entertainment. You passed the audition, which 3,000 people didn’t. I’m Manager Yoon.', '{n} 씨? KChingu 엔터테인먼트에 온 걸 환영해요. 3,000명 떨어진 오디션 붙은 거예요. 나는 윤 실장.'),
-    tx('The rules: practise vocals and dance, every session costs stamina, and the monthly evaluation is not a suggestion.', '규칙: 보컬이랑 댄스 연습하고, 연습마다 체력 들고, 월말 평가는 선택이 아니에요.'),
-    tx('Practice pays in coins and XP. Level up and the stylist opens more of the closet. Looking good is part of the job.', '연습하면 코인이랑 경험치가 쌓여요. 레벨이 오르면 스타일리스트가 옷장을 더 열어 줘요. 잘 입는 것도 일이에요.'),
-    tx('Pass three evaluations and the CEO calls you in. Fail and… well, there’s always next month.', '평가 세 번 통과하면 대표님이 불러요. 떨어지면… 뭐, 다음 달도 있으니까요.'),
-  ],
-  coachDance: tx('Arrows fall on the beat. Tap when they touch the line. Same song, same steps: practise and you’ll remember them!', '박자에 맞춰 화살표가 떨어져요. 선에 닿을 때 눌러요. 같은 곡은 같은 안무라서 연습할수록 외워져요!'),
-  coachVocal: tx('Hold to raise your voice, let go to lower it. Stay on the line and you’ll sound great.', '누르면 음이 올라가고 떼면 내려가요. 선 위에 머물면 노래가 예쁘게 나와요.'),
-  evalPass: [
-    tx('Passed! From today you’re {r}. The judges loved your stage.', '합격! 오늘부터 {r}예요. 심사위원들이 무대를 마음에 들어 했어요.'),
-    tx('New songs are open in the practice room. Keep it up!', '연습실에 새 곡이 열렸어요. 계속 힘내요!'),
-  ],
-  evalFail: tx('{t}%. The judges said “hmm”. You need 70%. Retry any time, no stamina needed, no one has to know.', '{t}%. 심사위원들이 “음…” 했어요. 70%가 필요해요. 체력 없이 바로 재도전 가능, 아무도 몰라요.'),
-  ceo: [
-    tx('{n}, sit down. I watched your evaluation. You’re in the debut team.', '{n}, 앉아요. 평가 영상 봤어요. 데뷔조 확정이에요.'),
-    tx('Before we plan your debut, tell me: what kind of artist do you want to be?', '데뷔 준비 전에 하나만 물을게요. 어떤 아티스트가 되고 싶어요?'),
-  ],
-  ceoAfter: tx('Good choice. We’ll start preparing your {p} debut. This is where your real story begins.', '좋아요. {p} 데뷔를 준비해 봅시다. 진짜 이야기는 지금부터예요.'),
-  hanaTips: [
-    tx('Psst, the same song always has the same steps. Practise one until you get 3 stars, then the mastery bonus kicks in.', '쉿, 같은 곡은 안무가 항상 똑같대. 별 3개 될 때까지 한 곡만 파면 숙련 보너스가 붙어.'),
-    tx('The notice board says this month’s concept. Wear matching items for the evaluation, it adds points!', '게시판에 이번 달 콘셉트가 붙어 있어. 평가 때 콘셉트 맞는 옷 입으면 점수 더 받아!'),
-    tx('Coach Mina says higher dance stats make the timing a little easier. Vocal stats work the same for pitch.', '미나 코치님이 그러는데 댄스 스탯이 높으면 타이밍 판정이 조금 넉넉해진대. 보컬도 음정 판정이 그렇고.'),
-    tx('Show up every day. The attendance bonus grows, and the manager notices who’s always here. 👀', '매일 출석해. 보너스도 커지고, 실장님이 누가 맨날 오는지 다 봐. 👀'),
-    tx('I practised until 3 a.m. yesterday… Don’t be like me, stamina comes back on its own. 😴', '어제 새벽 3시까지 연습했어… 나처럼 하지 마. 체력은 알아서 차.'),
-  ],
-  me: { intro: tx('Thank you! I’ll work really hard!', '감사합니다! 정말 열심히 할게요!'), pass: tx('I did it!! Thank you!', '해냈다!! 감사합니다!'), fail: tx('Ah… I’ll practise more.', '아… 더 연습할게요.'), ceo: tx('Really?! Me?!', '정말요?! 제가요?!') },
-  friendTips: {
-    jun: [
-      tx('Before vocal practice I hum for one minute. Try holding the note in the middle of the band, not the edge.', '보컬 연습 전에 1분 허밍해. 음정 띠 가장자리 말고 한가운데를 노려 봐.'),
-      tx('Hey! Want to practise together later? I always do my missions first.', '야! 이따 같이 연습할래? 나는 미션부터 깨고 시작해.'),
-      tx('I left you something by the mirror. Don’t tell the manager. 🍫', '거울 옆에 뭐 놔뒀어. 실장님한테는 비밀. 🍫'),
-    ],
-    rio: [
-      tx('Watch the lanes, not the floor. Your eyes are faster than you think.', '바닥 말고 레인을 봐. 눈이 생각보다 빨라.'),
-      tx('…You were good today. Don’t get cocky.', '…오늘 괜찮더라. 그렇다고 방심하진 마.'),
-      tx('Black looks good on a stage. Just saying.', '무대엔 블랙이 잘 받아. 그냥 그렇다고.'),
-    ],
-    yuna: [
-      tx('Outfits matter in evaluations! Check the concept before you go in.', '평가 땐 옷도 점수야! 들어가기 전에 콘셉트 꼭 확인해.'),
-      tx('Come back tomorrow too, okay? The attendance gift gets bigger every day in a row.', '내일도 와야 돼? 출석 선물은 연속으로 올수록 커져.'),
-      tx('Let’s debut together. Promise! 🤙', '우리 같이 데뷔하자. 약속! 🤙'),
-    ],
+  setup: {
+    title: tx('Pick your first trainee', '첫 연습생 고르기'), titleNew: tx('Scout a new member', '새 멤버 영입'), girl: tx('Girl', '여자'), boy: tx('Boy', '남자'),
+    name: tx('Stage name', '예명'), namePh: tx('e.g. Luna, Jay, Mochi', '예: 루나, 제이, 모찌'), outfit: tx('Outfit', '의상'),
+    go: tx('Start ✨', '시작 ✨'), join: tx('Join the group ✨', '멤버로 합류 ✨'), saved: tx('Saved on this device only. No sign-up.', '이 기기에만 저장돼요. 가입 없음.'),
   },
-  // variety-show caption meme: "나는 이럴 때 이런 선택을 해버려" (in times like this, I just choose this)
+  nameNeeded: tx('Pick a stage name first.', '예명을 먼저 정해 주세요.'),
+  npc: { manager: tx('Manager Yoon', '윤 실장'), dance: tx('Coach Mina', '미나 코치'), vocal: tx('Coach Seo', '서 코치'), ceo: tx('CEO Park', '박 대표') },
+  intro: [
+    tx('{n}? Welcome to KChingu Entertainment. Here’s your grey tracksuit. The practice room is in the semi-basement.', '{n} 씨? KChingu 엔터 온 걸 환영해요. 회색 트레이닝복 받아요. 연습실은 반지하예요.'),
+    tx('Sing and dance as much as you want. Every song gives you EXP and coins. Lv.5 is the debut team, Lv.10 is a star.', '노래하고 춤추고, 하고 싶은 만큼 해요. 곡마다 경험치랑 코인이 나와요. Lv.5면 데뷔조, Lv.10이면 스타.'),
+  ],
+  joinLine: tx('{n} joined the group! Same basement rules: practise, level up, debut.', '{n} 합류! 규칙은 똑같아요. 연습하고, 레벨 올리고, 데뷔.'),
+  meIntro: tx('Thank you! I’ll work really hard!', '감사합니다! 정말 열심히 할게요!'),
   meme: {
     vocal: tx('Times like this? I choose… the high note. 🎤', '나는 이럴 때 고음을 선택해버려 🎤'),
     dance: tx('Times like this? I choose… to dance it out. 💃', '나는 이럴 때 춤을 선택해버려 💃'),
-    rest: tx('Times like this? I choose… a nap instead of practice. 😴', '나는 이럴 때 연습 대신 낮잠을 선택해버려 😴'),
     dress: tx('Times like this? I choose… shopping. 🛍️', '나는 이럴 때 쇼핑을 선택해버려 🛍️'),
-    drink: tx('Times like this? I choose… an energy drink. 🥤', '나는 이럴 때 에너지 드링크를 선택해버려 🥤'),
-    tired: tx('Out of stamina? I choose… to lie on the floor. 🫠', '체력이 없을 땐 바닥에 눕는 걸 선택해버려 🫠'),
-    friend: tx('Times like this? I choose… gossip with my friend. 💬', '나는 이럴 때 수다를 선택해버려 💬'),
     level: tx('Level up? I choose… to show off. ✨', '레벨 업 하면 자랑을 선택해버려 ✨'),
+    member: tx('One member isn’t enough? I choose… a group. 👯', '혼자는 심심하면 그룹을 선택해버려 👯'),
   },
-  fanTalk: [
-    tx('the 0:47 fancam lives rent free in my head', '직캠 0:47초 내 머릿속에 월세 안 내고 살아요'),
-    tx('agency, please promote my trainee properly', '소속사 일 안 하냐 우리 애 홍보 좀'),
-    tx('mom, I found my bias (they’re a trainee)', '엄마 나 최애 생겼어 (연습생임)'),
-    tx('debut when?? I’m begging', '데뷔 언제 해요 제발'),
-    tx('this visual can’t be real', '비주얼 실화냐 CG 아니냐'),
-    tx('practised until 2am again… please sleep', '또 새벽 2시까지 연습했대 제발 자'),
-  ],
-  memeCard: tx('my choice today', '오늘의 선택'),
-  friendGift: tx('{n} dropped by! +{c} coins', '{n} 놀러 왔다! 코인 +{c}'),
-  away: tx('While you were away, {n} kept practising on their own. +{x} XP', '자리 비운 동안 {n} 혼자 자습했어요. 경험치 +{x}'),
-  streak: tx('{s} days in a row!', '{s}일 연속 출석!'),
-  hanaHi: tx('Hi, I’m Hana, I joined last month! Tap me any time and I’ll tell you a trick.', '안녕, 난 하나! 지난달에 들어왔어. 나 누르면 꿀팁 알려 줄게.'),
-  cafe: tx('Your trainee card: share it and grow your fandom!', '내 연습생 카드: 공유해서 팬을 늘려 봐요!'),
-  setup: {
-    title: tx('Create your trainee', '연습생 만들기'), girl: tx('Girl', '여자'), boy: tx('Boy', '남자'),
-    name: tx('Stage name', '예명'), namePh: tx('e.g. Luna, Jay, Mochi', '예: 루나, 제이, 모찌'),
-    go: tx('Start as a trainee ✨', '연습생 시작 ✨'), saved: tx('Saved on this device only. No sign-up.', '이 기기에만 저장돼요. 가입 없음.'),
-  },
-  conceptName: { fresh: tx('Fresh & cute', '청량 & 큐트'), hip: tx('Hip-hop & street', '힙합 & 스트릿'), glam: tx('Glam stage', '화려한 무대') },
+  rankT: tx('Weekly group ranking', '주간 그룹 랭킹'),
+  rankMe: tx('You: #{n} of {t}', '내 순위: {t}팀 중 #{n}'),
+  rankNone: tx('No one on the board yet this week. Play one song and you’re #1.', '이번 주는 아직 아무도 없어요. 한 곡만 해도 1등이에요.'),
+  rankOff: tx('The ranking can’t load right now. Your trainees are safe on this device.', '지금은 랭킹을 불러올 수 없어요. 연습생은 이 기기에 그대로 있어요.'),
+  rankHow: tx('Score = EXP your whole group earned this week. Resets every Monday (UTC). Only stage names and levels are shown.', '점수 = 이번 주에 그룹 전체가 모은 경험치. 매주 월요일(UTC) 초기화. 예명과 레벨만 보여요.'),
+  pts: tx('EXP', 'EXP'),
+  weekXp: tx('This week: {x} EXP', '이번 주: {x} EXP'),
+  shareText: tx('My K-pop trainee group on KChingu: {n}, Lv.{l} {g}', 'KChingu에서 키우는 내 연습생 그룹: {n}, Lv.{l} {g}'),
+  shareRank: tx('My K-pop trainee group: {n}, Lv.{l} {g}, weekly #{k}. Can you beat that?', '내 연습생 그룹: {n}, Lv.{l} {g}, 주간 #{k}. 이길 수 있어?'),
 };
 const faq = [
   [tx('How do I play the K-pop trainee game?', 'K팝 연습생 키우기는 어떻게 하나요?'),
-   tx('Create a trainee and tap the big buttons: vocal and dance practice (short mini-games) give XP and coins, rest refills stamina, and dress up changes the outfit. Level up, clear the daily missions and pass three monthly evaluations to join the debut team.',
-      '연습생을 만들고 큰 버튼만 누르면 돼요. 보컬·댄스 연습(짧은 미니게임)으로 경험치와 코인을 모으고, 휴식으로 체력을 채우고, 꾸미기로 옷을 갈아입어요. 레벨을 올리고 오늘의 미션을 깨고 월말 평가 세 번을 통과하면 데뷔조가 돼요.')],
+   tx('Pick a girl or boy trainee and tap Vocal practice or Dance practice. Each song (about 30 seconds) gives EXP and coins, with no limit. Level up from basement trainee (Lv.1-4) to debut team (Lv.5-9) and K-pop star (Lv.10+), buy outfits in the shop, and scout new members up to a group of 4.',
+      '여자나 남자 연습생을 골라 보컬 연습이나 댄스 연습을 누르면 돼요. 한 곡(약 30초)마다 경험치와 코인을 받고, 횟수 제한은 없어요. 반지하 연습생(Lv.1~4)에서 데뷔조(Lv.5~9), K-Pop 스타(Lv.10~)까지 올리고, 상점에서 옷을 사고, 멤버를 4명까지 늘려요.')],
+  [tx('When can I add a new member?', '새 멤버는 언제 뽑을 수 있나요?'),
+   tx('When your newest member reaches Lv.5 (debut team), the Members screen lets you scout the next one: girl or boy, a stage name and an outfit. Up to 4 members.',
+      '가장 최근에 들어온 멤버가 Lv.5(데뷔조)가 되면 멤버 관리에서 다음 멤버를 뽑을 수 있어요. 성별, 예명, 의상을 정하고 최대 4명까지.')],
   [tx('Do I need an account?', '가입해야 하나요?'),
-   tx('No. Your trainee is saved in this browser on this device. If you clear the browser data or switch phones, the trainee starts over.',
-      '아니요. 연습생은 이 기기의 브라우저에 저장돼요. 브라우저 데이터를 지우거나 기기를 바꾸면 처음부터 시작해요.')],
+   tx('No. Your group is saved in this browser on this device. If you clear the browser data or switch phones, it starts over.',
+      '아니요. 그룹은 이 기기의 브라우저에 저장돼요. 브라우저 데이터를 지우거나 기기를 바꾸면 처음부터 시작해요.')],
   [tx('Is it free? Are there real payments?', '무료인가요? 결제가 있나요?'),
    tx('It’s free and there are no payments. Coins are earned only by playing.', '무료이고 결제는 없어요. 코인은 게임을 해서만 모여요.')],
   [tx('Are the songs real K-pop songs?', '노래는 실제 K팝 곡인가요?'),
-   tx('No. The songs and beats are made up for this game and played by your browser, so you can practise with the sound on anywhere.',
-      '아니요. 곡과 비트는 이 게임용으로 만든 것이고 브라우저가 직접 연주해요.')],
-  [tx('What happens after the debut counselling?', '데뷔 상담 다음은요?'),
-   tx('This is version 1, which ends at the debut choice (group, co-ed or solo). Story chapters for each path come in the next updates. Your choice is saved.',
-      '지금은 1차 버전이라 데뷔 방향 선택(그룹·혼성·솔로)까지예요. 방향별 스토리는 다음 업데이트에서 추가돼요. 선택은 저장돼요.')],
+   tx('No. The songs and beats are made up for this game and played by your browser.', '아니요. 곡과 비트는 이 게임용으로 만든 것이고 브라우저가 직접 연주해요.')],
 ];
 const jsonLd = { '@context': 'https://schema.org', '@graph': [
   { '@type': 'VideoGame', name: title, url: `https://kchingu.net${href(lang, 'kpop-trainee/')}`, applicationCategory: 'GameApplication', gamePlatform: 'Web browser', operatingSystem: 'Any', genre: ['Simulation', 'Rhythm', 'Dress-up'], offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR' }, inLanguage: lang },
@@ -183,66 +115,48 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
 ---
 <Base lang={lang} title={title} description={desc} altPath="kpop-trainee/" jsonLd={jsonLd} image="/og/kpop-trainee.jpg">
   <div class="tg" data-lang={lang}>
-    <h1 class="tg-h1">{tx('🎤 K-pop trainee simulator', '🎤 K팝 연습생 키우기')}</h1>
-    <p class="lead">{tx('Train, dress up and debut. Your trainee lives on this device.', '연습하고, 꾸미고, 데뷔까지. 내 연습생은 이 기기에 저장돼요.')}</p>
+    <h1 class="tg-h1">{tx('🎤 K-pop trainee game', '🎤 K팝 연습생 키우기')}</h1>
+    <p class="lead">{tx('Practise, level up and debut your group. Saved on this device.', '연습하고, 레벨 올리고, 그룹 데뷔까지. 이 기기에 저장돼요.')}</p>
 
     <div class="tg-app" data-app>
-      <!-- create -->
+      <!-- create (first trainee, or a new member) -->
       <section class="tg-setup" data-setup hidden>
-        <h2>{T.setup.title}</h2>
+        <h2 data-setup-title>{T.setup.title}</h2>
         <div class="tg-pick" role="radiogroup" aria-label={T.setup.title}>
-          <button type="button" class="tg-card" data-g="f" role="radio">
-            <img src="/game/trainee/sprites/f-photo.webp" alt={T.setup.girl} width="390" height="516" loading="eager" />
-            <span class="tg-card-px"><img src="/game/trainee/sprites/f-front0.png" alt="" width="64" height="115" /></span>
-            <b>👧 {T.setup.girl}</b>
-          </button>
-          <button type="button" class="tg-card" data-g="m" role="radio">
-            <img src="/game/trainee/sprites/m-photo.webp" alt={T.setup.boy} width="390" height="516" loading="eager" />
-            <span class="tg-card-px"><img src="/game/trainee/sprites/m-front0.png" alt="" width="60" height="117" /></span>
-            <b>👦 {T.setup.boy}</b>
-          </button>
+          <button type="button" class="tg-card" data-g="f" role="radio"><span class="tg-card-av" data-pick-av="f"></span><b>👧 {T.setup.girl}</b></button>
+          <button type="button" class="tg-card" data-g="m" role="radio"><span class="tg-card-av" data-pick-av="m"></span><b>👦 {T.setup.boy}</b></button>
         </div>
         <label class="tg-lbl" for="tg-name">{T.setup.name}</label>
         <input id="tg-name" class="tg-name" data-name maxlength="14" autocomplete="off" placeholder={T.setup.namePh} />
+        <div data-setup-outfit hidden><p class="tg-lbl">{T.setup.outfit}</p><div class="tg-sw2" data-outfits></div></div>
         <p class="tg-warn" data-setup-warn></p>
-        <button type="button" class="tg-cta" data-create>{T.setup.go}</button>
+        <p class="tg-row"><button type="button" class="tg-cta" data-create>{T.setup.go}</button><button type="button" class="tg-link" data-setup-cancel hidden>{T.close}</button></p>
         <p class="tg-note">{T.setup.saved}</p>
       </section>
 
-      <!-- world -->
+      <!-- the practice room -->
       <section class="tg-world" data-world hidden>
         <div class="tg-hud">
-          <span class="tg-who"><b data-hud-name></b> <small data-hud-rank></small></span>
-          <span class="tg-coin" title={T.coins}>🪙 <b data-hud-coins></b></span>
+          <b class="tg-lvl" data-lv></b>
+          <i class="tg-xpbar"><b data-xp></b><small data-xp-t></small></i>
+          <span class="tg-coin" title={T.coins}>🪙 <b data-coins></b></span>
           <button type="button" class="tg-snd" data-snd aria-label={T.sound}>🔊</button>
         </div>
         <div class="tg-stage" data-stage>
-          <div class="tg-lvbox"><b data-lv></b><i><b data-xp></b></i><small data-xp-t></small></div>
-          <div class="tg-day" data-day></div>
-          <button type="button" class="tg-hana" data-hana aria-label={T.npc.hana}></button>
-          <div class="tg-fanspr" data-fanspr aria-hidden="true"></div>
+          <div class="tg-tag" data-tag></div>
+          <div class="tg-crew" data-crew></div>
           <div class="tg-aura" data-aura aria-hidden="true"><i></i><i></i><i></i></div>
           <div class="tg-hero" data-hero></div>
           <div class="tg-bubble" data-bubble hidden></div>
           <div class="tg-cap" data-cap hidden></div>
         </div>
-        <div class="tg-stats">
-          <div class="tg-bar"><span>🎤 {T.vocal}</span><i><b data-bar="vocal"></b></i><em data-val="vocal"></em></div>
-          <div class="tg-bar"><span>💃 {T.dance}</span><i><b data-bar="dance"></b></i><em data-val="dance"></em></div>
-          <div class="tg-bar"><span>✨ {T.visual}</span><i><b data-bar="visual"></b></i><em data-val="visual"></em></div>
-          <div class="tg-bar st"><span>⚡ {T.stamina}</span><span class="tg-hearts" data-hud-st></span><small data-hud-next></small></div>
-          <p class="tg-fans">💗 {T.fans} <b data-val="fans"></b></p>
-        </div>
         <div class="tg-big">
-          <button type="button" data-act="vocal"><span>🎤</span><b>{T.actVocal}</b><small>⚡1</small></button>
-          <button type="button" data-act="dance"><span>💃</span><b>{T.actDance}</b><small>⚡1</small></button>
-          <button type="button" data-act="rest"><span>😴</span><b>{T.actRest}</b><small data-rest-t></small></button>
-          <button type="button" data-act="dress"><span>👗</span><b>{T.actDress}</b><small data-dress-t></small></button>
+          <button type="button" data-act="vocal"><span>🎤</span><b>{T.actVocal}</b></button>
+          <button type="button" data-act="dance"><span>💃</span><b>{T.actDance}</b></button>
+          <button type="button" data-act="shop"><span>👗</span><b>{T.actShop}</b><small data-shop-t></small></button>
+          <button type="button" data-act="members"><span>👥</span><b>{T.actMembers}</b><small data-mem-t></small></button>
         </div>
-        <div class="tg-goalcard" data-goalcard></div>
-        <div class="tg-missions"><h3>📅 {T.missionsT}</h3><ul data-missions></ul></div>
         <RewardedCoins lang={lang} game="trainee" />
-        <p class="tg-foot"><button type="button" class="tg-link" data-share-me>📤 {T.share}</button> <button type="button" class="tg-link" data-reset>{T.reset}</button></p>
       </section>
     </div>
 
@@ -255,7 +169,7 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
     <div class="tg-dlg" data-dlg hidden>
       <div class="tg-dlg-box">
         <div class="tg-dlg-face" data-dlg-face></div>
-        <div class="tg-dlg-body"><b data-dlg-name></b><p data-dlg-text></p><div class="tg-dlg-ch" data-dlg-ch></div><button type="button" class="tg-dlg-next" data-dlg-next>{T.next}</button></div>
+        <div class="tg-dlg-body"><b data-dlg-name></b><p data-dlg-text></p><button type="button" class="tg-dlg-next" data-dlg-next>{T.next}</button></div>
       </div>
     </div>
 
@@ -264,11 +178,11 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
     <section class="tg-info">
       <h2>{tx('How to play', '하는 법')}</h2>
       <ol>
-        <li>{tx('Create your trainee: girl or boy and a stage name.', '연습생 만들기: 여자/남자를 고르고 예명을 정해요.')}</li>
-        <li>{tx('Tap Vocal or Dance: a 30-second mini-game (hold to follow the pitch line, or tap arrows on the beat). Each one uses 1 heart of stamina, and stamina refills over time or with Rest.', '보컬이나 댄스를 눌러요: 30초 미니게임(누르고 떼며 음정 선 따라가기, 또는 박자에 맞춰 화살표). 한 번에 하트 1개, 하트는 시간이 지나거나 휴식하면 다시 차요.')}</li>
-        <li>{tx('Level up with XP: every level refills stamina, gives coins and opens new outfits in Dress up.', '경험치로 레벨 업: 레벨이 오를 때마다 체력이 차고 코인을 받고, 꾸미기에 새 옷이 열려요.')}</li>
-        <li>{tx('Come back every day: attendance gift (bigger every day in a row), three daily missions, a trainee friend with a small gift, and XP your trainee earns while you’re away.', '매일 들러요: 출석 선물(연속일수록 커져요), 오늘의 미션 3개, 놀러 온 동기의 작은 선물, 자리 비운 동안 쌓인 자습 경험치.')}</li>
-        <li>{tx('When the goal card is full, take the monthly evaluation: C → B → A → debut team, and the CEO asks about your debut.', '목표 카드가 다 차면 월말 평가를 받아요. C → B → A → 데뷔조가 되면 대표님이 데뷔 상담을 해요.')}</li>
+        <li>{tx('Pick your first trainee: girl or boy and a stage name.', '첫 연습생 고르기: 여자/남자를 고르고 예명을 정해요.')}</li>
+        <li>{tx('Tap Vocal practice or Dance practice: a 30-second mini-game (hold to follow the pitch line, or tap arrows on the beat). Better score, more EXP and coins. Play as much as you like.', '보컬 연습이나 댄스 연습을 눌러요: 30초 미니게임(누르고 떼며 음정 선 따라가기, 또는 박자에 맞춰 화살표). 점수가 좋을수록 경험치와 코인이 많아요. 횟수 제한 없음.')}</li>
+        <li>{tx('Level up: Lv.1-4 basement trainee, Lv.5-9 debut team, Lv.10+ K-pop star on a real stage.', '레벨 업: Lv.1~4 반지하 연습생, Lv.5~9 데뷔조, Lv.10부터 K-Pop 스타(무대 배경).')}</li>
+        <li>{tx('Closet / shop: buy outfits and hairstyles with coins and put them on right away.', '옷장/상점: 코인으로 옷과 헤어를 사서 바로 입혀요.')}</li>
+        <li>{tx('Members: when your newest member reaches Lv.5, scout the next one. Grow your group to 4 and climb the weekly ranking.', '멤버 관리: 가장 최근 멤버가 Lv.5가 되면 다음 멤버를 뽑아요. 4인조까지 키우고 주간 랭킹에 도전해요.')}</li>
       </ol>
     </section>
     <section class="tg-faq">
@@ -280,10 +194,11 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
 </Base>
 
 <script>
-  import { dressed, crisp, isBody, type Frame } from '../lib/trainee/sprite';
-  import { ITEMS, SONGS, RANKS, EVALS, STAMINA_MAX, STAMINA_REGEN_MIN, DRINK_PRICE, DRINKS_PER_DAY, DAILY_GIFT, REST_MIN, REST_GAIN, LEVEL_COINS, itemLevel, xpNeed, type Slot, type Song, type Item } from '../lib/trainee/data';
+  import { dressed, type Frame } from '../lib/trainee/sprite';
+  import { ITEMS, SONGS, GRADES, MAX_MEMBERS, NEW_MEMBER_LV, gradeOf, unlockLv, xpNeed, type Slot, type Song, type Item } from '../lib/trainee/data';
   import { runDance, runVocal, audio, type GameResult } from '../lib/trainee/minigames';
   import { sfx, startMusic, stopMusic, setMuted } from '../lib/trainee/sfx';
+  import { takeBonuses, pending, redeem, type When } from '../lib/trainee/bonus';
 
   const T = JSON.parse(document.querySelector('[data-tg-t]')!.textContent || '{}');
   const LANG = (document.querySelector('[data-lang]') as HTMLElement).dataset.lang || 'en';
@@ -292,106 +207,72 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
   const esc = (s: string) => s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]!));
   const fmt = (s: string, v: Record<string, string | number>) => s.replace(/\{(\w+)\}/g, (_, k) => String(v[k] ?? ''));
   const KEY = 'kc-trainee';
-  const REGEN = STAMINA_REGEN_MIN * 60000, RESTMS = REST_MIN * 60000;
-  const today = () => new Date().toLocaleDateString('en-CA');
-  const SLOTS: Slot[] = ['set', 'hair', 'top', 'bottom', 'shoes', 'acc'];
-  type Outfit = Record<Slot, string>;
-  const START: Outfit = { set: 'none', hair: '', top: 'sky', bottom: 'denim', shoes: 'white', acc: 'none' };
-  type Day = { date: string; plays: number; vocal: number; dance: number; gradeA: number; rest: number; dress: number; claimed: string[]; bonus?: boolean };
-  const newDay = (): Day => ({ date: today(), plays: 0, vocal: 0, dance: 0, gradeA: 0, rest: 0, dress: 0, claimed: [] });
 
-  interface Save {
-    v: 2; g: 'f' | 'm'; name: string; outfit: Outfit; owned: string[];
-    coins: number; vocal: number; dance: number; fans: number; rank: number;
-    stamina: number; stAt: number; drinkDay: string; drinks: number; giftDay: string;
-    best: Record<string, number>; plays: number; debut?: 'group' | 'coed' | 'solo'; muted?: boolean;
-    lv?: number; xp?: number; meme?: string; days?: number; restAt?: number; day?: Day; fanMet?: boolean; streak?: number; seenAt?: number; friendDay?: string;
-  }
+  // ---------- save (v3: a group of up to 4 members; coins and the closet are shared) ----------
+  type G = 'f' | 'm';
+  interface Outfit { set: string; hair: string }
+  interface Member { id: string; g: G; name: string; lv: number; xp: number; outfit: Outfit; best: Record<string, number> }
+  interface Save { v: 3; members: Member[]; cur: number; coins: number; owned: string[]; muted?: boolean; meme?: string; pid: string; week?: { w: string; xp: number } }
   let S: Save | null = null;
-  const save = () => { try { if (S) { S.seenAt = Date.now(); localStorage.setItem(KEY, JSON.stringify(S)); } } catch {} };
+  const rid = () => Array.from(crypto.getRandomValues(new Uint8Array(12)), (b) => b.toString(36).padStart(2, '0')).join('').slice(0, 20);
+  const START = (g: G): Outfit => ({ set: 'h1', hair: `${g}1` });
+  const save = () => { try { if (S) localStorage.setItem(KEY, JSON.stringify(S)); } catch {} };
   const load = (): Save | null => {
     try {
       const s = JSON.parse(localStorage.getItem(KEY) || 'null');
       if (!s) return null;
-      if (s.v === 1) { s.v = 2; s.outfit = { ...START }; s.owned = []; delete s.look; s.coins += 200; } // v1 trainees keep stats; old SD clothes are refunded as coins
-      if (s.outfit && !s.outfit.set) s.outfit.set = 'none';
-      if (!s.lv) { s.lv = 1 + Math.floor(((s.vocal || 0) + (s.dance || 0)) / 12); s.xp = 0; s.days = s.days || 1; }
-      return s.v === 2 && s.outfit ? s : null;
+      if (s.v === 3 && Array.isArray(s.members) && s.members.length) return s;
+      if (s.v === 2 && s.name) { // v2 (stamina, evaluations…): keep the trainee, level, coins and owned clothes
+        const g: G = s.g === 'm' ? 'm' : 'f', set = /^([fm]b|h)\d+$/.test(s.outfit?.set || '') ? s.outfit.set : 'h1';
+        const m: Member = { id: rid(), g, name: s.name, lv: Math.max(1, s.lv || 1), xp: 0, outfit: { set, hair: s.outfit?.hair || `${g}1` }, best: s.best || {} };
+        return { v: 3, members: [m], cur: 0, coins: s.coins || 0, owned: (s.owned || []).filter((id: string) => ITEMS.some((i) => i.id === id)), muted: s.muted, meme: s.meme, pid: s.pid || rid() };
+      }
+      return null;
     } catch { return null; }
   };
+  const me = () => S!.members[S!.cur];
+  const grade = (m: Member = me()) => gradeOf(m.lv);
+  const topLv = () => Math.max(...S!.members.map((m) => m.lv));
+  const canScout = () => !!S && S.members.length < MAX_MEMBERS && S.members[S.members.length - 1].lv >= NEW_MEMBER_LV;
+  // ISO week in UTC (same key as the server), for the weekly ranking
+  const isoWeek = () => {
+    const d = new Date(); const t = new Date(Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate()));
+    const dn = t.getUTCDay() || 7; t.setUTCDate(t.getUTCDate() + 4 - dn);
+    const y = t.getUTCFullYear(), w = Math.ceil(((t.getTime() - Date.UTC(y, 0, 1)) / 864e5 + 1) / 7);
+    return `${y}-W${String(w).padStart(2, '0')}`;
+  };
+  const weekXp = () => (S?.week && S.week.w === isoWeek() ? S.week.xp : 0);
 
-  const item = (slot: Slot, id: string) => ITEMS.find((i) => i.id === `${slot}:${id}`);
-  const hasSet = () => !!S && S.outfit.set !== 'none';
-  const hairOf = () => (S && S.outfit.hair) || `${S?.g || 'f'}1`;
-  const worn = (): Slot[] => S && isBody(S.outfit.set) ? ['set', 'hair', 'acc'] : hasSet() ? ['set', 'acc'] : ['top', 'bottom', 'shoes', 'acc']; // a set replaces jacket, pants and shoes
-  const visual = () => S ? worn().reduce((a, sl) => a + (item(sl, sl === 'hair' ? hairOf() : S!.outfit[sl])?.style || 0), 0) : 0;
-  const conceptCount = (c: string) => S ? worn().filter((sl) => item(sl, sl === 'hair' ? hairOf() : S!.outfit[sl])?.concept === c).length + (hasSet() && item('set', S!.outfit.set)?.concept === c ? 2 : 0) : 0;
-  const stars = (acc: number) => (acc >= 0.92 ? 3 : acc >= 0.8 ? 2 : acc >= 0.6 ? 1 : 0);
-  const grade = (acc: number) => (acc >= 0.92 ? 'S' : acc >= 0.8 ? 'A' : acc >= 0.65 ? 'B' : 'C');
-  const day = () => { if (!S!.day || S!.day.date !== today()) S!.day = newDay(); return S!.day; };
-
-  // ---------- the owner's pixel character, wearing the outfit ----------
-  const colors = (o: Outfit, g: 'f' | 'm') => ({ set: o.set, hair: o.hair || `${g}1`, top: item('top', o.top)?.color || '', bottom: item('bottom', o.bottom)?.color || '', shoes: item('shoes', o.shoes)?.color || '' });
-  function sprite(frame: Frame, o?: Outfit, g?: 'f' | 'm') {
-    const out = o || S?.outfit || START, gg = g || S?.g || 'f';
-    return dressed(gg, frame, colors(out, gg), out.acc);
-  }
-  async function paint(el: HTMLElement | null, frame: Frame, o?: Outfit, g?: 'f' | 'm') {
+  // ---------- sprites ----------
+  const sprite = (frame: Frame, m: Member = me(), o?: Outfit) => { const out = o || m.outfit; return dressed(m.g, frame, { set: out.set, hair: out.hair, top: '', bottom: '', shoes: '' }, 'none'); };
+  async function paint(el: HTMLElement | null, frame: Frame, m: Member = me(), o?: Outfit) {
     if (!el) return;
     let img = el.querySelector('img');
-    if (!img) { img = document.createElement('img'); img.alt = S?.name || ''; img.className = 'px'; el.append(img); }
-    const tag = `${frame}|${JSON.stringify(o || S?.outfit)}|${g || S?.g}`; img.dataset.tag = tag;
-    const url = await sprite(frame, o, g);
+    if (!img) { img = document.createElement('img'); img.alt = m.name; img.className = 'px'; el.append(img); }
+    const tag = `${frame}|${m.g}|${JSON.stringify(o || m.outfit)}`; img.dataset.tag = tag;
+    const url = await sprite(frame, m, o);
     if (img.dataset.tag === tag) img.src = url;
   }
-  // NPC sprites: plain file first, swapped for the crisp 4x version once it's ready (same look as the player)
-  const npcImg = (who: string, frame: string) => { const src = `/game/trainee/sprites/${who}-${frame}.png`; crisp(src).then((u) => document.querySelectorAll<HTMLImageElement>(`img[data-npc="${who}-${frame}"]`).forEach((i) => { i.src = u; })); return `<img class="px" data-npc="${who}-${frame}" src="${src}" alt="">`; };
-  // face frames on the sheet: smile, serious, surprised, laughing
-  const MOOD: Record<string, Frame> = { smile: 'face0', plain: 'face1', worried: 'face1', tired: 'face1', wow: 'face2', happy: 'face3' };
   const NPC: Record<string, string> = { manager: '👔', dance: '💃', vocal: '🎙️', ceo: '🏢' };
-  const FACES = { smile: 'face0', serious: 'face1', wow: 'face2', happy: 'face3' };
-  const NPCFACE: Record<string, Record<string, string>> = { hana: FACES, fan: FACES, jun: FACES, rio: FACES, yuna: FACES };
-  // one trainee friend drops by each day (2 boys + 2 girls), picked from the date
-  const FRIENDS = ['hana', 'jun', 'rio', 'yuna'] as const;
-  const friendToday = () => { const d = today(); let h = 0; for (const c of d) h = (h * 31 + c.charCodeAt(0)) >>> 0; return FRIENDS[h % FRIENDS.length]; };
-  const FRIEND_GIFT = 15, AWAY_MIN_H = 2, AWAY_XP_H = 4, AWAY_XP_MAX = 40;
 
-  // ---------- stamina ----------
-  function tickStamina() {
-    if (!S) return;
-    const now = Date.now();
-    if (S.stamina >= STAMINA_MAX) { S.stAt = now; return; }
-    const gained = Math.floor((now - S.stAt) / REGEN);
-    if (gained > 0) { S.stamina = Math.min(STAMINA_MAX, S.stamina + gained); S.stAt += gained * REGEN; if (S.stamina >= STAMINA_MAX) S.stAt = now; save(); }
-  }
-
-  // ---------- dialog ----------
-  type Line = { who: string; text: string; mood?: string; choices?: { label: string; sub?: string; val: string }[] };
-  function dialog(lines: Line[]): Promise<string | null> {
-    const box = $('[data-dlg]'), face = $('[data-dlg-face]'), nameEl = $('[data-dlg-name]'), text = $('[data-dlg-text]'), ch = $('[data-dlg-ch]'), next = $<HTMLButtonElement>('[data-dlg-next]');
+  // ---------- dialog / sheet / toast / caption ----------
+  type Line = { who: string; text: string; mood?: string };
+  function dialog(lines: Line[]): Promise<void> {
+    const box = $('[data-dlg]'), face = $('[data-dlg-face]'), nameEl = $('[data-dlg-name]'), text = $('[data-dlg-text]'), next = $<HTMLButtonElement>('[data-dlg-next]');
     box.hidden = false;
     return new Promise((res) => {
       let i = 0;
       const show = () => {
         const l = lines[i];
-        if (l.who === 'me') { face.className = 'tg-dlg-face'; face.innerHTML = ''; paint(face, MOOD[l.mood || 'smile'] || 'face0'); }
-        else if (NPCFACE[l.who]) { face.className = 'tg-dlg-face'; face.innerHTML = npcImg(l.who, NPCFACE[l.who][l.mood || 'smile'] || 'face0'); }
+        if (l.who === 'me') { face.className = 'tg-dlg-face'; face.innerHTML = ''; paint(face, 'face0'); }
         else { face.className = 'tg-dlg-face npc'; face.innerHTML = `<span>${NPC[l.who] || '💬'}</span>`; }
-        nameEl.textContent = l.who === 'me' && S ? S.name : T.npc[l.who] || '';
-        text.textContent = l.text;
-        ch.innerHTML = ''; next.hidden = !!l.choices;
-        if (l.choices) for (const c of l.choices) {
-          const b = document.createElement('button'); b.type = 'button'; b.innerHTML = `<b>${esc(c.label)}</b>${c.sub ? `<small>${esc(c.sub)}</small>` : ''}`;
-          b.onclick = () => { box.hidden = true; res(c.val); }; ch.append(b);
-        }
-        else next.focus({ preventScroll: true });
+        nameEl.textContent = l.who === 'me' && S ? me().name : T.npc[l.who] || '';
+        text.textContent = l.text; next.focus({ preventScroll: true });
       };
-      next.onclick = () => { i++; if (i >= lines.length) { box.hidden = true; res(null); } else show(); };
+      next.onclick = () => { i++; if (i >= lines.length) { box.hidden = true; res(); } else show(); };
       show();
     });
   }
-
-  // ---------- sheet (overlay) ----------
   const ov = $('[data-ov]'), sheet = $('[data-sheet]');
   function openSheet(html: string) { sheet.classList.remove('wide'); sheet.innerHTML = `<button type="button" class="tg-x" data-x aria-label="${T.close}">✕</button>${html}`; ov.hidden = false; document.body.classList.add('tg-lock'); $('[data-x]', sheet).onclick = closeSheet; }
   let capNext = '';
@@ -409,345 +290,233 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
     clearTimeout(capT); capT = window.setTimeout(() => { c.hidden = true; }, 3200);
     if (S) { S.meme = key; save(); }
   }
-  let bubbleT = 0;
-  function bubble(msg: string, ms = 2600) { const b = $('[data-bubble]'); b.textContent = msg; b.hidden = false; clearTimeout(bubbleT); bubbleT = window.setTimeout(() => { b.hidden = true; }, ms); }
 
   // ---------- main screen ----------
-  const AURA = ['', 'r1', 'r2', 'r3'];
+  const AURA = ['', 'r2', 'r3'];
   function render() {
     if (!S) return;
-    tickStamina(); day();
-    const hero = $('[data-hero]'); hero.className = 'tg-hero'; paint(hero, 'front0');
-    $('[data-aura]').className = `tg-aura ${AURA[Math.min(3, S.rank)]}`; // B sparkles, A glow, debut team stage lights
-    const fr = friendToday(), hb = $('[data-hana]'); hb.innerHTML = npcImg(fr, 'front0'); hb.setAttribute('aria-label', T.npc[fr]); hb.classList.toggle('gift', S.friendDay !== today());
-    // fans with light sticks gather as the trainee levels up: 1 → 3 → 10
-    const lv = S.lv || 1, n = lv >= 10 ? 10 : lv >= 6 ? 3 : lv >= 3 ? 1 : 0;
-    $('[data-fanspr]').innerHTML = Array.from({ length: n }, (_, i) => `<span class="f${i}" style="--d:${(i * 0.37) % 1}s">${npcImg('fan', 'front3')}<em></em></span>`).join('');
-    $('[data-fanspr]').className = `tg-fanspr n${n}`;
-    const need = xpNeed(S.lv!);
-    $('[data-lv]').textContent = `Lv.${S.lv}`;
-    $('[data-xp]').style.width = Math.min(100, (S.xp! / need) * 100) + '%';
-    $('[data-xp-t]').textContent = `${S.xp}/${need}`;
-    $('[data-day]').textContent = fmt(T.dayN, { d: S.days || 1 });
-    renderHud(); renderStats(); renderGoal(); renderMissions();
-  }
-  function renderHud() {
-    if (!S) return;
-    $('[data-hud-name]').textContent = S.name;
-    $('[data-hud-rank]').textContent = nm(RANKS[S.rank]);
-    $('[data-hud-st]').textContent = '❤️'.repeat(S.stamina) + '🤍'.repeat(STAMINA_MAX - S.stamina);
-    $('[data-hud-coins]').textContent = String(S.coins);
+    const m = me(), gr = grade(m), need = xpNeed(m.lv);
+    $('[data-lv]').textContent = `Lv.${m.lv}`;
+    $('[data-xp]').style.width = Math.min(100, (m.xp / need) * 100) + '%';
+    $('[data-xp-t]').textContent = `${m.xp}/${need}`;
+    $('[data-coins]').textContent = S.coins.toLocaleString();
     $('[data-snd]').textContent = S.muted ? '🔇' : '🔊';
-    const nx = $('[data-hud-next]');
-    if (S.stamina >= STAMINA_MAX) nx.textContent = '';
-    else { const left = Math.max(0, REGEN - (Date.now() - S.stAt)); nx.textContent = fmt(T.nextIn, { m: Math.floor(left / 60000), s: String(Math.floor(left / 1000) % 60).padStart(2, '0') }); }
-    const rl = Math.max(0, RESTMS - (Date.now() - (S.restAt || 0)));
-    $('[data-rest-t]').textContent = rl ? fmt(T.restIn, { m: Math.ceil(rl / 60000) }) : T.restOk;
-    const nb = ITEMS.filter((i) => (!i.g || i.g === S!.g) && i.price && !S!.owned.includes(i.id) && itemLevel(i) <= S!.lv! && i.price <= S!.coins).length;
-    $('[data-dress-t]').textContent = nb ? `🆕 ${nb}` : `✨ ${visual()}`;
-  }
-  function renderStats() {
-    if (!S) return;
-    const vis = visual(), ev = EVALS[S.rank], cap = ev ? ev.skill : 200;
-    for (const [k, v, max] of [['vocal', S.vocal, cap / 2], ['dance', S.dance, cap / 2], ['visual', vis, ev ? ev.visual : 32]] as [string, number, number][]) {
-      $(`[data-bar="${k}"]`).style.width = Math.min(100, (v / max) * 100) + '%';
-      $(`[data-val="${k}"]`).textContent = String(v);
-    }
-    $('[data-val="fans"]').textContent = S.fans.toLocaleString();
-  }
-  function renderGoal() {
-    if (!S) return;
-    const box = $('[data-goalcard]'), ev = EVALS[S.rank];
-    if (!ev) {
-      box.innerHTML = S.debut ? `<b>🌟 ${esc(T.debutCard)}: ${esc(pathName(S.debut))}</b><p>${esc(T.chapterSoon)}</p>` : `<button type="button" class="tg-cta sm" data-goal>${esc(T.goalReady)}</button>`;
-      box.querySelector<HTMLElement>('[data-goal]')?.addEventListener('click', () => debutTalk());
-      return;
-    }
-    const vis = visual(), sk = S.vocal + S.dance, ok = sk >= ev.skill && vis >= ev.visual;
-    const pct = (v: number, m: number) => Math.min(100, Math.round((v / m) * 100));
-    box.innerHTML = `<b>🏆 ${esc(fmt(T.goalEval, { r: nm(RANKS[S.rank + 1]) }))}</b>
-      <div class="tg-gp"><span>🎤+💃 ${sk}/${ev.skill}</span><i><b style="width:${pct(sk, ev.skill)}%"></b></i></div>
-      <div class="tg-gp"><span>✨ ${vis}/${ev.visual}</span><i><b style="width:${pct(vis, ev.visual)}%"></b></i></div>
-      <button type="button" class="tg-cta sm" data-goal ${ok ? '' : 'disabled'}>${esc(ok ? T.goalReady : T.goalNot)}</button>`;
-    if (ok) box.querySelector<HTMLElement>('[data-goal]')!.onclick = () => evalInfo();
-  }
-  // 3 missions a day, picked from the date so everyone gets the same set
-  const MPOOL: { id: string; done: (d: Day) => boolean }[] = [
-    { id: 'play3', done: (d) => d.plays >= 3 }, { id: 'vocal2', done: (d) => d.vocal >= 2 }, { id: 'dance2', done: (d) => d.dance >= 2 },
-    { id: 'gradeA', done: (d) => d.gradeA >= 1 }, { id: 'rest1', done: (d) => d.rest >= 1 }, { id: 'dress1', done: (d) => d.dress >= 1 }, { id: 'play5', done: (d) => d.plays >= 5 },
-  ];
-  function todaysMissions() {
-    const seed = today().split('-').reduce((a, x) => a * 31 + Number(x), 7);
-    const pool = [...MPOOL]; const out: typeof MPOOL = [];
-    let r = seed; while (out.length < 3) { r = (r * 1103515245 + 12345) % 2147483648; out.push(pool.splice(r % pool.length, 1)[0]); }
-    return out;
-  }
-  const M_COINS = 40, M_XP = 25, M_BONUS = 60;
-  function renderMissions() {
-    if (!S) return;
-    const d = day(), ms = todaysMissions();
-    $('[data-missions]').innerHTML = ms.map((m) => {
-      const ok = m.done(d), got = d.claimed.includes(m.id);
-      return `<li class="${got ? 'got' : ok ? 'ok' : ''}"><span>${got ? '✅' : ok ? '🎁' : '⬜'} ${esc(T.missions[m.id])}</span><small>${esc(fmt(T.mReward, { c: M_COINS, x: M_XP }))}</small>${ok && !got ? `<button type="button" data-claim="${m.id}">${esc(T.claim)}</button>` : got ? `<em>${esc(T.claimed)}</em>` : ''}</li>`;
-    }).join('');
-    document.querySelectorAll<HTMLElement>('[data-claim]').forEach((b) => b.onclick = () => {
-      const d2 = day(); if (d2.claimed.includes(b.dataset.claim!)) return;
-      d2.claimed.push(b.dataset.claim!); S!.coins += M_COINS; sfx('mission'); toast(`🎁 +${M_COINS} 🪙 · +${M_XP} XP`);
-      if (d2.claimed.length >= 3 && !d2.bonus) { d2.bonus = true; S!.coins += M_BONUS; setTimeout(() => toast(fmt(T.allDone, { c: M_BONUS })), 900); }
-      save(); addXp(M_XP); render();
+    $('[data-stage]').dataset.room = String(gr); // basement → practice room → stage
+    $('[data-tag]').textContent = `${T.grades[gr]} · ${m.name}`;
+    $('[data-aura]').className = `tg-aura ${AURA[gr]}`;
+    const hero = $('[data-hero]'); hero.className = 'tg-hero'; paint(hero, 'front0');
+    // the other members stand around the active one; tap to switch
+    const crew = $('[data-crew]'); crew.innerHTML = '';
+    S.members.forEach((x, i) => {
+      if (i === S!.cur) return;
+      const b = document.createElement('button'); b.type = 'button'; b.className = `tg-mate p${crew.children.length}`; b.setAttribute('aria-label', `${x.name} Lv.${x.lv}`);
+      b.innerHTML = `<small>${esc(x.name)}</small>`; crew.append(b); paint(b, 'front0', x);
+      b.onclick = () => switchTo(i);
     });
+    const nb = shopItems().filter((i) => !owns(i) && unlockLv(i) <= m.lv && i.price <= S!.coins).length;
+    $('[data-shop-t]').textContent = nb ? `🆕 ${nb}` : '';
+    $('[data-mem-t]').textContent = canScout() ? '🆕 +1' : fmt(T.memberShort, { n: S.members.length, m: MAX_MEMBERS });
   }
-  async function addXp(x: number) {
-    if (!S) return;
-    S.xp! += x; const ups: number[] = [];
-    while (S.xp! >= xpNeed(S.lv!)) { S.xp! -= xpNeed(S.lv!); S.lv!++; ups.push(S.lv!); S.coins += LEVEL_COINS; S.stamina = Math.max(S.stamina, STAMINA_MAX); }
-    save(); render();
-    for (const lv of ups) {
-      const fresh = ITEMS.filter((i) => (!i.g || i.g === S!.g) && i.price && itemLevel(i) === lv).map((i) => nm(i));
-      sfx('level'); cap('level'); const hero = $('[data-hero]'); hero.classList.add('lvup'); paint(hero, 'act0'); setTimeout(() => { hero.classList.remove('lvup'); paint(hero, 'front0'); }, 1800);
-      await dialog([{ who: 'me', text: `🎉 ${fmt(T.levelUp, { n: lv })} ${fmt(T.levelGift, { c: LEVEL_COINS })}${fresh.length ? ' ' + fmt(T.unlocked, { x: fresh.slice(0, 3).join(', ') }) : ''}`, mood: 'happy' }]);
-    }
-  }
-  const pathName = (p: string) => p === 'group' ? (S?.g === 'm' ? T.paths.group_m : T.paths.group_f) : T.paths[p];
+  function switchTo(i: number) { if (!S || i === S.cur) return; S.cur = i; save(); sfx('pop'); render(); }
 
-  // ---------- practice = mini-game with the best song unlocked so far ----------
-  const songFor = (game: 'dance' | 'vocal') => SONGS.filter((s) => s.game === game && s.rank <= S!.rank).pop()!;
+  // ---------- practice: unlimited mini-games, EXP + coins by score ----------
+  const songFor = (game: 'dance' | 'vocal') => SONGS.filter((s) => s.game === game && s.rank <= grade()).pop()!;
+  const letter = (acc: number) => (acc >= 0.92 ? 'S' : acc >= 0.8 ? 'A' : acc >= 0.65 ? 'B' : 'C');
   async function practice(game: 'dance' | 'vocal') {
     if (!S) return;
     try { audio(); } catch {} // unlock sound inside the tap (iOS)
-    tickStamina(); if (S.stamina <= 0) { sfx('no'); cap('tired'); bubble(T.noStamina); paint($('[data-hero]'), 'front3'); setTimeout(() => paint($('[data-hero]'), 'front0'), 1500); return; }
     const song = songFor(game); cap(game);
-    const seen = Object.keys(S.best).some((id) => SONGS.find((x) => x.id === id)?.game === game);
-    if (!seen) await dialog([{ who: game, text: game === 'dance' ? T.coachDance : T.coachVocal }]);
-    play(song, false);
+    const seen = Object.keys(me().best).some((id) => SONGS.find((x) => x.id === id)?.game === game);
+    if (!seen && S.members.length === 1) await dialog([{ who: game, text: game === 'dance' ? T.coachDance : T.coachVocal }]);
+    play(song);
   }
-
   const DANCE: Frame[] = ['act2', 'act0', 'act1', 'act2', 'act3', 'front2'];
-  async function play(song: Song, evalMode: boolean) {
+  async function play(song: Song) {
     if (!S) return;
     try { audio(); } catch {}
-    if (!evalMode) { if (S.stamina >= STAMINA_MAX) S.stAt = Date.now(); S.stamina--; save(); }
+    const m = me();
     const playEl = $('[data-play]'), host = $('[data-play-host]'), avEl = $('[data-play-av]');
     avEl.innerHTML = ''; avEl.className = 'tg-play-av';
-    await Promise.all([...DANCE, 'front0', 'face1'].map((f) => sprite(f as Frame)));
-    paint(avEl, 'front0');
+    await Promise.all([...DANCE, 'front0'].map((f) => sprite(f as Frame, m)));
+    paint(avEl, 'front0', m);
     stopMusic(); playEl.hidden = false; document.body.classList.add('tg-lock');
-    const labels = { ...T, songName: nm(song) };
     let pi = 0;
     const onCombo = (c: number, j: string) => {
-      if (j === 'miss') { avEl.className = 'tg-play-av oops'; paint(avEl, 'front0'); return; }
+      if (j === 'miss') { avEl.className = 'tg-play-av oops'; paint(avEl, 'front0', m); return; }
       avEl.className = `tg-play-av hop${pi % 2}${c >= 10 ? ' fever' : ''}`;
-      paint(avEl, DANCE[pi++ % DANCE.length]);
+      paint(avEl, DANCE[pi++ % DANCE.length], m);
     };
-    const stat = song.game === 'dance' ? S.dance : S.vocal;
-    const res: GameResult = await (song.game === 'dance' ? runDance : runVocal)({ host, song, stat, muted: !!S.muted, labels, onCombo });
+    const res: GameResult = await (song.game === 'dance' ? runDance : runVocal)({ host, song, stat: m.lv * 4, muted: !!S.muted, labels: { ...T, songName: nm(song) }, onCombo });
     playEl.hidden = true; host.innerHTML = ''; document.body.classList.remove('tg-lock'); startMusic();
     if (res.quit) { render(); return; }
-    if (evalMode) return evalResult(res.acc);
-    const prevStars = stars(S.best[song.id] || 0);
-    const g = grade(res.acc);
-    const gain = { S: 6, A: 4, B: 3, C: 1 }[g]! + prevStars;
-    const coins = { S: 40, A: 30, B: 20, C: 10 }[g]! + song.level * 5;
-    const fans = Math.round(res.acc * 12 * song.level + (g === 'S' ? 10 : 0));
-    const xp = { S: 30, A: 22, B: 15, C: 8 }[g]!;
-    if (song.game === 'dance') S.dance += gain; else S.vocal += gain;
-    const hadFans = S.fans;
-    S.coins += coins; S.fans += fans; S.plays++;
-    const d = day(); d.plays++; d[song.game]++; if (g === 'S' || g === 'A') d.gradeA++;
-    const newBest = res.acc > (S.best[song.id] || 0);
-    if (newBest || !(song.id in S.best)) S.best[song.id] = Math.round(Math.max(res.acc, S.best[song.id] || 0) * 1000) / 1000;
-    const st = stars(S.best[song.id] || 0);
+    const g = letter(res.acc);
+    const xp = { S: 40, A: 30, B: 20, C: 10 }[g]! + song.level * 5;
+    const coins = { S: 40, A: 30, B: 20, C: 10 }[g]! + m.lv * 2;
+    S.coins += coins;
+    if (res.acc > (m.best[song.id] || 0)) m.best[song.id] = Math.round(res.acc * 1000) / 1000;
     save();
+    setTimeout(() => payBonuses(song.game), 1200); // place missions from articles pay after the matching practice
     openSheet(`<div class="tg-res">
       <div class="tg-res-av" data-res-av></div>
-      <div><p class="tg-grade g-${g}">${g}</p><p class="tg-mute">${esc(T.grades[g])}</p></div></div>
+      <div><p class="tg-grade g-${g}">${g}</p><p class="tg-mute">${esc(T.gradeLine[g])}</p></div></div>
       <ul class="tg-res-list">
-        <li>${song.game === 'dance' ? '💃' : '🎤'} ${esc(nm(song))} · ${esc(T.accuracy)} <b>${Math.round(res.acc * 100)}%</b>${newBest ? ' 🆕' : ''} · <b>${'★'.repeat(st)}${'☆'.repeat(3 - st)}</b></li>
-        <li class="up">${song.game === 'dance' ? '💃' : '🎤'} <b>${esc(fmt(T.gain, { n: gain, stat: song.game === 'dance' ? T.dance : T.vocal }))}</b>${prevStars ? ` <small>(${esc(fmt(T.masteryBonus, { n: prevStars }))})</small>` : ''} · <b>+${xp} XP</b></li>
-        <li class="up">🪙 <b>${esc(fmt(T.gainCoins, { n: coins }))}</b> · 💗 <b>${esc(fmt(T.gainFans, { n: fans }))}</b></li>
+        <li>${song.game === 'dance' ? '💃' : '🎤'} ${esc(nm(song))} · ${esc(T.accuracy)} <b>${Math.round(res.acc * 100)}%</b></li>
+        <li class="up big">⭐ <b>+${xp} EXP</b> · 🪙 <b>+${coins}</b></li>
       </ul>
-      <p class="tg-row"><button type="button" class="tg-cta sm" data-again>🔁 ${esc(T.again)} ❤️1</button><button type="button" data-ok>${esc(T.done)}</button></p>`);
-    paint($('[data-res-av]', sheet), g === 'S' || g === 'A' ? 'act1' : g === 'B' ? 'act0' : 'face1');
-    const after = async () => {
-      await addXp(xp);
-      if (!S!.fanMet && hadFans < 30 && S!.fans >= 30) { S!.fanMet = true; save(); render(); await dialog([{ who: 'fan', text: T.fanArrive, mood: 'happy' }, { who: 'me', text: T.me.pass, mood: 'happy' }]); }
-    };
-    $('[data-again]', sheet).onclick = async () => { closeSheet(); await after(); tickStamina(); if (S!.stamina <= 0) { bubble(T.noStamina); return; } play(song, false); };
-    $('[data-ok]', sheet).onclick = async () => { closeSheet(); await after(); };
+      <p class="tg-row"><button type="button" class="tg-cta sm" data-again>🔁 ${esc(T.again)}</button><button type="button" data-ok>${esc(T.done)}</button></p>`);
+    paint($('[data-res-av]', sheet), g === 'S' || g === 'A' ? 'act1' : g === 'B' ? 'act0' : 'face1', m);
+    $('[data-again]', sheet).onclick = async () => { closeSheet(); await addXp(xp); play(songFor(song.game)); };
+    $('[data-ok]', sheet).onclick = async () => { closeSheet(); await addXp(xp); };
     render();
   }
-
-  // ---------- rest ----------
-  function rest() {
-    if (!S) return; tickStamina();
-    const left = RESTMS - (Date.now() - (S.restAt || 0));
-    if (left <= 0) {
-      if (S.stamina >= STAMINA_MAX) { bubble(T.drinkFull); return; }
-      S.stamina = Math.min(STAMINA_MAX, S.stamina + REST_GAIN); S.restAt = Date.now(); day().rest++; save();
-      cap('rest'); const hero = $('[data-hero]'); hero.classList.add('nap'); paint(hero, 'front3'); // eyes closed
-      setTimeout(() => { hero.classList.remove('nap'); paint(hero, 'front0'); sfx('pop'); bubble(fmt(T.restDone, { n: REST_GAIN })); }, 1600);
-      render(); return;
+  async function addXp(x: number, m: Member = me()) {
+    if (!S) return;
+    const wk = isoWeek(); S.week = { w: wk, xp: weekXp() + x };
+    m.xp += x; const ups: number[] = [];
+    while (m.xp >= xpNeed(m.lv)) { m.xp -= xpNeed(m.lv); m.lv++; ups.push(m.lv); }
+    save(); render(); submitScore();
+    for (const lv of ups) {
+      const fresh = shopItems().filter((i) => i.price && unlockLv(i) === lv).map((i) => nm(i));
+      sfx('level'); cap('level'); const hero = $('[data-hero]'); hero.classList.add('lvup'); paint(hero, 'act0', m); setTimeout(() => { hero.classList.remove('lvup'); paint(hero, 'front0', m); }, 1800);
+      const lines: Line[] = [{ who: 'me', text: `🎉 ${fmt(T.levelUp, { n: lv })}${fresh.length ? ' ' + fmt(T.levelNew, { x: fresh.slice(0, 3).join(', ') + (fresh.length > 3 ? ' …' : '') }) : ''}` }];
+      const gi = GRADES.findIndex((gg) => gg.lv === lv);
+      if (gi > 0) lines.push({ who: 'ceo', text: fmt(T.gradeUp[gi], { n: m.name }) });
+      if (lv === NEW_MEMBER_LV && m === S.members[S.members.length - 1] && S.members.length < MAX_MEMBERS) lines.push({ who: 'ceo', text: T.memberOpen });
+      await dialog(lines);
     }
-    if (S.drinkDay !== today()) { S.drinkDay = today(); S.drinks = 0; }
-    const dl = DRINKS_PER_DAY - S.drinks;
-    openSheet(`<h3>😴 ${esc(T.actRest)}</h3><p>${esc(fmt(T.restWait, { m: Math.ceil(left / 60000), p: DRINK_PRICE, left: dl }))}</p>${dl > 0 ? `<p class="tg-row"><button type="button" class="tg-cta sm" data-drink>🥤 ${esc(T.drinkBuy)} (🪙 ${DRINK_PRICE})</button></p>` : `<p>${esc(T.drinkNone)}</p>`}`);
-    sheet.querySelector<HTMLElement>('[data-drink]')?.addEventListener('click', () => {
-      if (S!.stamina >= STAMINA_MAX) { toast(T.drinkFull); return; }
-      if (S!.coins < DRINK_PRICE) { toast(T.notEnough); return; }
-      S!.coins -= DRINK_PRICE; S!.stamina++; S!.drinks++; save(); closeSheet(); sfx('coin'); cap('drink'); toast('❤️ +1'); render();
-    });
   }
 
-  // ---------- wardrobe ----------
-  let wSlot: Slot = 'top';
-  function wardrobe() {
+  // ---------- closet / shop ----------
+  const shopItems = (g: G = me().g) => ITEMS.filter((i) => !i.g || i.g === g);
+  const owns = (i: Item) => i.price === 0 || S!.owned.includes(i.id);
+  let wSlot: Slot = 'set';
+  function shop() {
     if (!S) return;
+    const m = me();
     const render2 = () => {
-      const items = ITEMS.filter((i) => i.slot === wSlot && (!i.g || i.g === S!.g));
-      if (wSlot === 'set' && items.length < 2) wSlot = 'top';
+      const items = shopItems().filter((i) => i.slot === wSlot);
       sheet.querySelector('.tg-wd')?.remove();
       const wrap = document.createElement('div'); wrap.className = 'tg-wd';
-      const tabs = SLOTS.filter((s) => s !== 'set' || ITEMS.some((i) => i.slot === 'set' && i.g === S!.g));
-      wrap.innerHTML = `<h3>👗 ${esc(T.wardrobe)} <small>✨ ${esc(T.visual)} ${visual()} · 🪙 ${S!.coins} · Lv.${S!.lv}</small></h3>
-        <div class="tg-wd-stage"><div class="tg-wd-av" data-wd-av></div><div class="tg-wd-face" data-wd-face></div></div>
-        <div class="tg-tabs">${tabs.map((s) => `<button type="button" data-slot="${s}" class="${s === wSlot ? 'on' : ''}">${esc(T.slots[s])}</button>`).join('')}</div>
-        ${wSlot === 'hair' && !isBody(S!.outfit.set) ? `<p class="tg-hint">${esc(T.hairHint)}</p>` : ''}
-        <div class="tg-items">${items.map((it: Item) => {
-          const id = it.id.split(':')[1], need = itemLevel(it), lock = need > S!.lv!;
-          const own = it.price === 0 || S!.owned.includes(it.id); const on = it.slot === 'hair' ? hairOf() === id && isBody(S!.outfit.set) : S!.outfit[it.slot] === id && (it.slot === 'acc' || it.slot === 'set' || !hasSet());
-          return `<button type="button" class="tg-item${on ? ' on' : ''}${own ? '' : ' lock'}${lock ? ' lvlock' : ''}" data-item="${it.id}">
+      wrap.innerHTML = `<h3>👗 ${esc(T.closet)} <small>${esc(m.name)} · Lv.${m.lv} · 🪙 ${S!.coins.toLocaleString()}</small></h3>
+        <div class="tg-wd-stage" data-room="${grade(m)}"><div class="tg-wd-av" data-wd-av></div></div>
+        <div class="tg-tabs">${(['set', 'hair'] as Slot[]).map((s) => `<button type="button" data-slot="${s}" class="${s === wSlot ? 'on' : ''}">${esc(T.slots[s])}</button>`).join('')}</div>
+        <div class="tg-items">${items.map((it) => {
+          const id = it.id.split(':')[1], need = unlockLv(it), lock = need > m.lv, own = owns(it), on = m.outfit[it.slot] === id;
+          return `<button type="button" class="tg-item${on ? ' on' : ''}${own ? '' : ' lock'}${lock && !own ? ' lvlock' : ''}" data-item="${it.id}">
             <span class="tg-item-av" data-prev="${id}"></span><b>${esc(nm(it))}</b>
-            <small>${it.concept ? `${{ fresh: '🍋', hip: '🧢', glam: '💎' }[it.concept]} ` : ''}${esc(fmt(T.styleN, { n: it.style }))}</small>
-            <em>${on ? esc(T.wearing) : own ? esc(T.wear) : lock ? `🔒 Lv.${need}` : `🪙 ${it.price}`}</em></button>`;
+            <em>${on ? esc(T.wearing) : own ? esc(T.wear) : lock ? esc(fmt(T.lockLv, { n: need })) : `🪙 ${it.price}`}</em></button>`;
         }).join('')}</div>`;
       sheet.append(wrap);
-      paint($('[data-wd-av]', wrap), 'front0'); paint($('[data-wd-face]', wrap), 'face2');
-      wrap.querySelectorAll<HTMLElement>('[data-prev]').forEach((el) => paint(el, 'front0', { ...S!.outfit, [wSlot]: el.dataset.prev!, ...(['top', 'bottom', 'shoes'].includes(wSlot) ? { set: 'none' } : {}), ...(wSlot === 'hair' && !isBody(S!.outfit.set) ? { set: `${S!.g}b1` } : {}) }));
+      paint($('[data-wd-av]', wrap), 'front0', m);
+      wrap.querySelectorAll<HTMLElement>('[data-prev]').forEach((el) => paint(el, 'front0', m, { ...m.outfit, [wSlot]: el.dataset.prev! }));
       wrap.querySelectorAll<HTMLElement>('[data-slot]').forEach((b) => b.onclick = () => { wSlot = b.dataset.slot as Slot; render2(); });
       wrap.querySelectorAll<HTMLElement>('[data-item]').forEach((b) => b.onclick = () => {
-        const it = ITEMS.find((i) => i.id === b.dataset.item)!; const own = it.price === 0 || S!.owned.includes(it.id);
-        if (!own) {
-          if (itemLevel(it) > S!.lv!) { toast(`🔒 Lv.${itemLevel(it)}`); return; }
-          if (S!.coins < it.price) { toast(T.notEnough); return; }
-          S!.coins -= it.price; S!.owned.push(it.id); sfx('coin'); toast(`✨ ${nm(it)}`);
-        }
-        S!.outfit[it.slot] = it.id.split(':')[1];
-        if (['top', 'bottom', 'shoes'].includes(it.slot)) S!.outfit.set = 'none'; // picking a piece goes back to mix & match
-        if (it.slot === 'hair' && !isBody(S!.outfit.set)) S!.outfit.set = `${S!.g}b1`; // hair goes on the new (bald-base) outfits
-        day().dress++; capNext = 'dress'; save(); render2(); render();
+        const it = ITEMS.find((i) => i.id === b.dataset.item)!;
+        if (!owns(it)) {
+          if (unlockLv(it) > m.lv) { toast(fmt(T.lockMsg, { n: m.name, l: unlockLv(it) })); return; }
+          if (S!.coins < it.price) { toast(T.notEnough); sfx('no'); return; }
+          S!.coins -= it.price; S!.owned.push(it.id); sfx('coin'); toast(fmt(T.bought, { x: nm(it) }));
+        } else sfx('tap');
+        m.outfit[it.slot] = it.id.split(':')[1];
+        capNext = 'dress'; save(); render2(); render();
       });
     };
     openSheet(''); sheet.classList.add('wide'); render2();
   }
 
-  // ---------- Hana's tips + share ----------
-  let tipI = Math.floor(Math.random() * 3);
-  async function chat() {
+  // ---------- members ----------
+  function members() {
     if (!S) return;
-    const fr = friendToday(), tips: string[] = fr === 'hana' ? T.hanaTips : T.friendTips[fr];
-    const tip = tips[tipI++ % tips.length];
-    if (S.friendDay !== today()) {
-      S.friendDay = today(); S.coins += FRIEND_GIFT; save(); render();
-      sfx('gift'); toast(fmt(T.friendGift, { n: T.npc[fr].split(' ')[0], c: FRIEND_GIFT }));
-    }
-    cap('friend'); const hb = $('[data-hana]'); hb.innerHTML = npcImg(fr, 'front3'); setTimeout(() => { hb.innerHTML = npcImg(fr, 'front0'); }, 1400);
-    await dialog([{ who: fr, text: tip, mood: tipI % 2 ? 'smile' : 'happy' }]);
-  }
-  function cafe() {
-    if (!S) return;
-    openSheet(`<div class="tg-res"><div class="tg-res-av" data-res-av></div><div><h3>💗 ${esc(S.name)}</h3><p>${esc(T.cafe)}</p></div></div>
-      <p class="tg-row"><button type="button" class="tg-cta sm" data-sh>📤 ${esc(T.share)}</button><button type="button" data-img>🖼️ ${esc(T.saveImg)}</button></p>`);
-    paint($('[data-res-av]', sheet), 'act2');
-    const sh = $<HTMLButtonElement>('[data-sh]', sheet); sh.onclick = () => shareMe(sh);
+    const last = S.members[S.members.length - 1];
+    openSheet(`<h3>👥 ${esc(T.members)} <small>${S.members.length}/${MAX_MEMBERS} · ${esc(fmt(T.weekXp, { x: weekXp().toLocaleString() }))}</small></h3>
+      <div class="tg-mems">${S.members.map((x, i) => `<div class="tg-mem${i === S!.cur ? ' on' : ''}">
+        <span class="tg-mem-av" data-mem-av="${i}"></span>
+        <div><b>${esc(x.name)}</b><small>Lv.${x.lv} · ${esc(T.grades[grade(x)])}</small><i><b style="width:${Math.min(100, (x.xp / xpNeed(x.lv)) * 100)}%"></b></i></div>
+        ${i === S!.cur ? `<em>${esc(T.active)}</em>` : `<button type="button" data-pick="${i}">${esc(T.pick)}</button>`}</div>`).join('')}</div>
+      ${S.members.length >= MAX_MEMBERS ? `<p class="tg-mute">🎉 ${esc(T.full)}</p>` : canScout() ? `<p class="tg-row"><button type="button" class="tg-cta sm" data-scout>✨ ${esc(T.newMember)}</button></p>` : `<p class="tg-mute">${esc(fmt(T.newLocked, { n: last.name, l: NEW_MEMBER_LV }))}</p>`}
+      <p class="tg-row"><button type="button" class="tg-cta sm alt" data-rank>🏆 ${esc(T.ranking)}</button><button type="button" data-img>🖼️ ${esc(T.saveImg)}</button><button type="button" data-sh>📤 ${esc(T.share)}</button></p>
+      <p class="tg-row"><button type="button" class="tg-link" data-code>${esc(T.bonus.btn)}</button> <button type="button" class="tg-link" data-reset>${esc(T.reset)}</button></p>`);
+    S.members.forEach((x, i) => paint(sheet.querySelector<HTMLElement>(`[data-mem-av="${i}"]`), 'front0', x));
+    sheet.querySelectorAll<HTMLElement>('[data-pick]').forEach((b) => b.onclick = () => { switchTo(Number(b.dataset.pick)); closeSheet(); });
+    sheet.querySelector<HTMLElement>('[data-scout]')?.addEventListener('click', () => { closeSheet(); showSetup(true); });
+    $('[data-rank]', sheet).onclick = () => ranking();
     const im = $<HTMLButtonElement>('[data-img]', sheet); im.onclick = () => saveImage(im);
+    const sh = $<HTMLButtonElement>('[data-sh]', sheet); sh.onclick = () => shareMe(sh);
+    $('[data-code]', sheet).onclick = () => codeSheet();
+    let arm = 0; const rb = $<HTMLButtonElement>('[data-reset]', sheet);
+    rb.onclick = () => {
+      if (Date.now() - arm < 4000) { localStorage.removeItem(KEY); S = null; stopMusic(); closeSheet(); showSetup(false); return; }
+      arm = Date.now(); rb.textContent = T.resetSure;
+    };
   }
 
-  // ---------- evaluation ----------
-  function evalInfo() {
-    if (!S) return;
-    const ev = EVALS[S.rank];
-    if (!ev) return;
-    const cName = T.conceptName[ev.concept], icon = { fresh: '🍋', hip: '🧢', glam: '💎' }[ev.concept];
-    openSheet(`<h3>🏢 ${esc(T.evalTitle)} → ${esc(nm(RANKS[S.rank + 1]))}</h3>
-      <p>${icon} ${esc(fmt(T.evalConcept, { c: cName }))} <b>(+${conceptCount(ev.concept) * 3}%)</b></p>
-      <p class="tg-mute">${esc(T.evalStage)}</p>
-      <p class="tg-row"><button type="button" class="tg-cta sm" data-apply>💃 ${esc(T.evalApply)}</button><button type="button" data-dress>👗 ${esc(T.actDress)}</button></p>`);
-    $('[data-apply]', sheet).onclick = () => { closeSheet(); try { audio(); } catch {} play(songFor('dance'), true); };
-    $('[data-dress]', sheet).onclick = () => { closeSheet(); wardrobe(); };
+  // ---------- weekly ranking (api/KChingu.Api: /api/trainee) ----------
+  let lastSent = 0, myRank: { rank: number; total: number } | null = null;
+  async function submitScore(force = false) {
+    if (!S || !weekXp() || (!force && Date.now() - lastSent < 30000)) return;
+    lastSent = Date.now();
+    const lead = S.members[0];
+    try {
+      const r = await fetch('/api/trainee', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ id: S.pid, name: lead.name, g: lead.g, lv: topLv(), members: S.members.length, xp: weekXp(), week: isoWeek() }) });
+      if (r.ok) myRank = await r.json();
+    } catch {}
   }
-  async function evalResult(acc: number) {
+  async function ranking() {
     if (!S) return;
-    const ev = EVALS[S.rank]; const bonus = conceptCount(ev.concept) * 3;
-    const total = Math.round(acc * 100) + bonus;
-    if (total >= 70) {
-      S.rank++; S.fans += 50 * S.rank; S.coins += 100; save(); render();
-      await dialog([
-        { who: 'manager', text: fmt(T.evalScore, { a: Math.round(acc * 100), c: bonus, t: total }) },
-        { who: 'manager', text: fmt(T.evalPass[0], { r: nm(RANKS[S.rank]) }) },
-        { who: 'me', text: T.me.pass, mood: 'happy' },
-        ...(S.rank < 3 ? [{ who: 'manager', text: T.evalPass[1] }] : []),
-      ]);
-      await addXp(40);
-      if (S.rank >= 3) await debutTalk();
-    } else {
-      render();
-      await dialog([{ who: 'manager', text: fmt(T.evalScore, { a: Math.round(acc * 100), c: bonus, t: total }) }, { who: 'me', text: T.me.fail, mood: 'tired' }, { who: 'manager', text: fmt(T.evalFail, { t: total }) }]);
-    }
-  }
-  async function debutTalk() {
-    if (!S) return;
-    const choice = await dialog([
-      { who: 'ceo', text: fmt(T.ceo[0], { n: S.name }) },
-      { who: 'me', text: T.me.ceo, mood: 'wow' },
-      { who: 'ceo', text: T.ceo[1], choices: [
-        { label: S.g === 'm' ? T.paths.group_m : T.paths.group_f, sub: T.pathSub.group, val: 'group' },
-        { label: T.paths.coed, sub: T.pathSub.coed, val: 'coed' },
-        { label: T.paths.solo, sub: T.pathSub.solo, val: 'solo' },
-      ] },
-    ]);
-    if (!choice) return;
-    S.debut = choice as any; save(); render();
-    await dialog([{ who: 'ceo', text: fmt(T.ceoAfter, { p: pathName(choice) }) }]);
-    openSheet(`<div class="tg-res"><div class="tg-res-av" data-res-av></div><div><p class="tg-grade g-S">🌟</p><h3>${esc(T.debutCard)}</h3><p><b>${esc(S.name)}</b> · ${esc(pathName(choice))}</p></div></div>
-      <p>${esc(T.chapterSoon)}</p>
-      <p class="tg-row"><button type="button" class="tg-cta sm" data-sh>📤 ${esc(T.share)}</button><button type="button" data-img>🖼️ ${esc(T.saveImg)}</button></p>`);
-    paint($('[data-res-av]', sheet), 'act0');
-    const sh = $<HTMLButtonElement>('[data-sh]', sheet); sh.onclick = () => shareMe(sh);
-    const im = $<HTMLButtonElement>('[data-img]', sheet); im.onclick = () => saveImage(im);
+    openSheet(`<h3>🏆 ${esc(T.rankT)}</h3><div class="tg-rank" data-rank-box><p class="tg-mute">…</p></div><p class="tg-mute tg-small">${esc(T.rankHow)}</p>`);
+    await submitScore(true);
+    let data: { top: { n: string; g: string; lv: number; m: number; s: number }[]; me?: { rank: number; total: number } } | null = null;
+    try { const r = await fetch(`/api/trainee/top?id=${encodeURIComponent(S.pid)}`); if (r.ok) data = await r.json(); } catch {}
+    const box = sheet.querySelector<HTMLElement>('[data-rank-box]'); if (!box) return;
+    if (!data) { box.innerHTML = `<p>${esc(T.rankOff)}</p>`; return; }
+    if (data.me) myRank = data.me;
+    const medal = (i: number) => ['🥇', '🥈', '🥉'][i] || `${i + 1}`;
+    box.innerHTML = (data.me ? `<p class="tg-rank-me">${esc(fmt(T.rankMe, { n: data.me.rank, t: data.me.total }))} · ${weekXp().toLocaleString()} ${esc(T.pts)}</p>` : '') +
+      (data.top.length ? `<ol>${data.top.map((x, i) => `<li class="${data.me && data.me.rank === i + 1 ? 'me' : ''}"><span>${medal(i)}</span><b>${esc(x.n)}${x.m > 1 ? ` <small>+${x.m - 1}</small>` : ''}</b><small>Lv.${x.lv} · ${esc(T.grades[gradeOf(x.lv)])}</small><em>${x.s.toLocaleString()}</em></li>`).join('')}</ol>` : `<p>${esc(T.rankNone)}</p>`);
   }
 
   // ---------- share card ----------
-  const shareText = () => S ? fmt(T.shareText, { n: S.name, r: S.debut ? pathName(S.debut) : nm(RANKS[S.rank]) }) : '';
+  const groupName = () => S!.members.map((m) => m.name).join(' · ');
+  const shareText = () => {
+    if (!S) return '';
+    const v = { n: groupName(), l: topLv(), g: T.grades[gradeOf(topLv())] };
+    return myRank ? fmt(T.shareRank, { ...v, k: myRank.rank }) : fmt(T.shareText, v);
+  };
   async function shareMe(btn: HTMLButtonElement) {
     const url = location.origin + location.pathname;
     try { if (navigator.share) { await navigator.share({ text: shareText(), url }); return; } } catch { return; }
     try { await navigator.clipboard.writeText(`${shareText()} ${url}`); const o = btn.textContent; btn.textContent = '✅ ' + T.copied; setTimeout(() => btn.textContent = o, 1500); } catch {}
   }
   const loadImg = (src: string) => new Promise<HTMLImageElement>((r) => { const i = new Image(); i.onload = () => r(i); i.onerror = () => r(i); i.src = src; });
+  const ROOM = ['/game/trainee/basement.webp', '/game/trainee/practice2.webp', '/game/trainee/stage.webp'];
   async function cardImage(): Promise<Blob | null> {
     if (!S) return null;
     try { await document.fonts.ready; } catch {}
     const W = 1080, H = 1350, cv = document.createElement('canvas'); cv.width = W; cv.height = H;
     const x = cv.getContext('2d')!, font = getComputedStyle(document.body).fontFamily;
     const f = (w: number, px: number) => `${w} ${px}px ${font}`;
-    const bg = await loadImg('/game/trainee/practice2.webp');
+    const bg = await loadImg(ROOM[gradeOf(topLv())]);
     try { const sc = Math.max(W / bg.width, 900 / bg.height); x.drawImage(bg, (W - bg.width * sc) / 2, 60, bg.width * sc, bg.height * sc); } catch {}
-    const g = x.createLinearGradient(0, 0, 0, H); g.addColorStop(0, 'rgba(59,29,79,.55)'); g.addColorStop(0.62, 'rgba(59,29,79,.25)'); g.addColorStop(0.7, '#3b1d4f'); g.addColorStop(1, '#2a1238');
+    const g = x.createLinearGradient(0, 0, 0, H); g.addColorStop(0, 'rgba(59,29,79,.55)'); g.addColorStop(0.62, 'rgba(59,29,79,.2)'); g.addColorStop(0.7, '#3b1d4f'); g.addColorStop(1, '#2a1238');
     x.fillStyle = g; x.fillRect(0, 0, W, H);
-    x.textAlign = 'center'; x.fillStyle = '#ffd1e6'; x.font = f(900, 40); x.fillText('KCHINGU ENTERTAINMENT', W / 2, 90);
-    const sp = await loadImg(await sprite('act1'));
+    x.textAlign = 'center'; x.fillStyle = '#ffd1e6'; x.font = f(900, 40); x.fillText('KCHINGU ENTERTAINMENT · TRAINEE CARD', W / 2, 90);
+    if (myRank) { x.font = f(900, 38); const t = `🏆 #${myRank.rank} · ${weekXp().toLocaleString()} EXP`; const w = x.measureText(t).width + 44; x.fillStyle = 'rgba(42,18,56,.85)'; x.beginPath(); x.roundRect(W / 2 - w / 2, 118, w, 62, 31); x.fill(); x.fillStyle = '#ffe14d'; x.fillText(t, W / 2, 162); }
+    // the whole group side by side (active member in front)
     x.imageSmoothingEnabled = false;
-    const sc = 620 / sp.height; x.drawImage(sp, W / 2 - (sp.width * sc) / 2, 180, sp.width * sc, sp.height * sc);
-    x.fillStyle = '#fff'; let px = 100; x.font = f(900, px); while (x.measureText(S.name).width > W - 160 && px > 40) { px -= 4; x.font = f(900, px); }
-    x.fillText(S.name, W / 2, 1000);
+    const ms = S.members, n = ms.length, sw = n === 1 ? 640 : n === 2 ? 520 : n === 3 ? 440 : 380;
+    for (let i = 0; i < n; i++) {
+      const sp = await loadImg(await sprite('front0', ms[i]));
+      const sc = sw / sp.height, dw = sp.width * sc, cx = W / 2 + (i - (n - 1) / 2) * Math.min(260, 900 / n);
+      x.drawImage(sp, cx - dw / 2, 860 - sw, dw, sw);
+    }
+    x.fillStyle = '#fff'; let px = 84; const name = groupName(); x.font = f(900, px); while (x.measureText(name).width > W - 120 && px > 34) { px -= 4; x.font = f(900, px); }
+    x.fillText(name, W / 2, 1000);
     x.font = f(800, 46); x.fillStyle = '#ffb3d6';
-    x.fillText(`Lv.${S.lv} · ${S.debut ? fmt(T.imgDebut, { p: pathName(S.debut) }) : nm(RANKS[S.rank])}`, W / 2, 1075);
-    x.font = f(800, 40); x.fillStyle = '#fff';
-    x.fillText(`🎤 ${S.vocal}   💃 ${S.dance}   ✨ ${visual()}   💗 ${S.fans}`, W / 2, 1150);
+    x.fillText(`Lv.${topLv()} · ${T.grades[gradeOf(topLv())]} · 👥 ${n}`, W / 2, 1075);
     const mm = S.meme && T.meme[S.meme];
     if (mm) { // variety-show subtitle: yellow with a thick dark outline
       let mp = 50; x.font = f(900, mp); while (x.measureText(mm).width > W - 80 && mp > 26) { mp -= 2; x.font = f(900, mp); }
-      x.lineJoin = 'round'; x.lineWidth = mp / 5; x.strokeStyle = '#2a1238'; x.strokeText(mm, W / 2, 1228); x.fillStyle = '#ffe14d'; x.fillText(mm, W / 2, 1228);
+      x.lineJoin = 'round'; x.lineWidth = mp / 5; x.strokeStyle = '#2a1238'; x.strokeText(mm, W / 2, 1180); x.fillStyle = '#ffe14d'; x.fillText(mm, W / 2, 1180);
     }
     x.font = f(800, 36); x.fillStyle = '#ffd1e6'; x.fillText('kchingu.net/kpop-trainee', W / 2, H - 60);
     return new Promise((res) => cv.toBlob(res, 'image/png'));
@@ -760,50 +529,52 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
     setTimeout(() => URL.revokeObjectURL(a.href), 4000); const o = btn.textContent; btn.textContent = '✅'; setTimeout(() => btn.textContent = o, 1200);
   }
 
-  // ---------- daily attendance ----------
-  async function attendance() {
-    if (!S || S.giftDay === today()) return;
-    const first = !S.giftDay;
-    const yd = new Date(Date.now() - 864e5).toLocaleDateString('en-CA');
-    S.streak = S.giftDay === yd ? (S.streak || 1) + 1 : 1;
-    const gift = DAILY_GIFT + 10 * (Math.min(7, S.streak) - 1) + (S.streak % 7 === 0 ? 100 : 0); // grows for 7 days in a row, big bonus every 7th
-    S.giftDay = today(); if (!first) S.days = (S.days || 1) + 1; S.coins += gift; save(); render(); if (!first) sfx('gift');
-    if (!first) await dialog([{ who: 'manager', text: (S.streak > 1 ? fmt(T.streak, { s: S.streak }) + ' ' : '') + fmt(T.attend, { d: S.days || 1, c: gift }) }, { who: 'me', text: T.me.intro, mood: 'happy' }]);
-  }
-
-  // ---------- setup ----------
-  let pickG: 'f' | 'm' = 'f';
+  // ---------- setup: first trainee, or a new member ----------
+  let pickG: G = 'f', pickSet = 'h1', scouting = false;
+  const tmp = (g: G): Member => ({ id: '', g, name: '', lv: 1, xp: 0, outfit: { set: pickSet, hair: `${g}1` }, best: {} });
   function renderSetup() {
     document.querySelectorAll<HTMLElement>('[data-g]').forEach((b) => { const on = b.dataset.g === pickG; b.classList.toggle('on', on); b.setAttribute('aria-checked', String(on)); });
+    (['f', 'm'] as G[]).forEach((g) => paint(document.querySelector<HTMLElement>(`[data-pick-av="${g}"]`), 'front0', tmp(g)));
+    const box = $('[data-setup-outfit]'); box.hidden = !scouting;
+    if (scouting && S) {
+      const sets = ITEMS.filter((i) => i.slot === 'set' && /^set:h/.test(i.id) && owns(i));
+      $('[data-outfits]').innerHTML = sets.map((i) => `<button type="button" class="${i.id === 'set:' + pickSet ? 'on' : ''}" data-os="${i.id.split(':')[1]}">${esc(nm(i))}</button>`).join('');
+      document.querySelectorAll<HTMLElement>('[data-os]').forEach((b) => b.onclick = () => { pickSet = b.dataset.os!; renderSetup(); });
+    }
   }
-  document.querySelectorAll<HTMLElement>('[data-g]').forEach((b) => b.onclick = () => { pickG = b.dataset.g as any; renderSetup(); });
+  document.querySelectorAll<HTMLElement>('[data-g]').forEach((b) => b.onclick = () => { pickG = b.dataset.g as G; renderSetup(); });
   $('[data-create]').addEventListener('click', async () => {
     const name = $<HTMLInputElement>('[data-name]').value.replace(/[<>]/g, '').trim().slice(0, 14);
     if (!name) { $('[data-setup-warn]').textContent = T.nameNeeded; $<HTMLInputElement>('[data-name]').focus(); return; }
-    S = { v: 2, g: pickG, name, outfit: { ...START }, owned: [], coins: 100 + DAILY_GIFT, vocal: 0, dance: 0, fans: 0, rank: 0, stamina: STAMINA_MAX, stAt: Date.now(), drinkDay: '', drinks: 0, giftDay: today(), best: {}, plays: 0, lv: 1, xp: 0, days: 1, day: newDay() };
+    $<HTMLInputElement>('[data-name]').value = ''; $('[data-setup-warn]').textContent = '';
+    const m: Member = { id: rid(), g: pickG, name, lv: 1, xp: 0, outfit: { set: pickSet, hair: `${pickG}1` }, best: {} };
+    if (scouting && S) {
+      S.members.push(m); S.cur = S.members.length - 1; save(); showWorld(); sfx('level'); cap('member');
+      await dialog([{ who: 'ceo', text: fmt(T.joinLine, { n: name }) }, { who: 'me', text: T.meIntro }]);
+      return;
+    }
+    S = { v: 3, members: [m], cur: 0, coins: 50, owned: [], pid: rid() };
     save(); showWorld();
-    await dialog([
-      { who: 'manager', text: fmt(T.intro[0], { n: name }) },
-      { who: 'me', text: T.me.intro, mood: 'happy' },
-      ...T.intro.slice(1).map((t: string) => ({ who: 'manager', text: fmt(t, { n: name }) })),
-      { who: 'hana', text: T.hanaHi, mood: 'happy' },
-    ]);
+    await dialog([...T.intro.map((t: string) => ({ who: 'manager', text: fmt(t, { n: name }) })), { who: 'me', text: T.meIntro }]);
+    payBonuses('open');
   });
-
-  // now and then a fan comment floats over the stage (once there are fans)
-  setInterval(() => {
-    if (!S || S.fans < 10 || $('[data-world]').hidden || !ov.hidden || !$('[data-play]').hidden || !$('[data-dlg]').hidden || !$('[data-bubble]').hidden) return;
-    bubble(`💬 ${T.fanTalk[Math.floor(Math.random() * T.fanTalk.length)]}`, 3500);
-  }, 22000);
+  $('[data-setup-cancel]').addEventListener('click', () => showWorld());
   function showWorld() { $('[data-setup]').hidden = true; $('[data-world]').hidden = false; render(); }
-  function showSetup() { $('[data-world]').hidden = true; $('[data-setup]').hidden = false; renderSetup(); }
+  function showSetup(scout: boolean) {
+    scouting = scout && !!S; pickSet = 'h1';
+    $('[data-setup-title]').textContent = scouting ? T.setup.titleNew : T.setup.title;
+    $('[data-create]').textContent = scouting ? T.setup.join : T.setup.go;
+    $('[data-setup-cancel]').hidden = !scouting;
+    $('[data-world]').hidden = true; $('[data-setup]').hidden = false; renderSetup();
+    $('[data-app]').scrollIntoView({ block: 'start', behavior: 'smooth' });
+  }
 
+  // ---------- buttons ----------
   document.querySelectorAll<HTMLElement>('[data-act]').forEach((b) => b.onclick = () => {
-    sfx('tap'); const a = b.dataset.act; if (a === 'vocal' || a === 'dance') practice(a); else if (a === 'rest') rest(); else wardrobe();
+    sfx('tap'); const a = b.dataset.act; if (a === 'vocal' || a === 'dance') practice(a); else if (a === 'shop') shop(); else members();
   });
-  $('[data-hana]').addEventListener('click', chat);
   $('[data-hero]').addEventListener('click', () => { sfx('pop'); const h = $('[data-hero]'); paint(h, 'act0'); setTimeout(() => paint(h, 'front0'), 900); });
-  $('[data-snd]').addEventListener('click', () => { if (!S) return; S.muted = !S.muted; save(); setMuted(S.muted); if (!S.muted) { startMusic(); sfx('pop'); } renderHud(); });
+  $('[data-snd]').addEventListener('click', () => { if (!S) return; S.muted = !S.muted; save(); setMuted(S.muted); if (!S.muted) { startMusic(); sfx('pop'); } render(); });
   // BGM starts with the first tap on the game (browsers block sound before that) and pauses in the background
   const musicOk = () => !!S && !S.muted && $('[data-play]').hidden && !$('[data-world]').hidden;
   // click / touchend count as a real tap on iPhone (pointerdown doesn't, so audio stayed locked there)
@@ -814,29 +585,38 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
   document.addEventListener('visibilitychange', () => { if (document.hidden) stopMusic(); else if (musicOk() && (navigator as any).userActivation?.hasBeenActive) startMusic(); });
   // Optional rewarded ad (RewardedCoins.astro; hidden unless src/data/monetize.json sets a provider): coins only, sound off during the ad.
   window.addEventListener('kc:ad', (e) => { if ((e as CustomEvent).detail === 'start') stopMusic(); else if (musicOk()) startMusic(); });
-  window.addEventListener('kc:reward', (e) => { const n = Number((e as CustomEvent).detail?.coins) || 0; if (!S || n <= 0) return; S.coins += n; save(); sfx('coin'); toast(`🎬 +${n} 🪙`); renderHud(); });
-  $<HTMLButtonElement>('[data-share-me]').addEventListener('click', () => cafe());
-  let resetArm = 0;
-  const resetBtn = $<HTMLButtonElement>('[data-reset]');
-  resetBtn.addEventListener('click', () => {
-    if (Date.now() - resetArm < 4000) { localStorage.removeItem(KEY); S = null; stopMusic(); resetBtn.textContent = T.reset; showSetup(); return; }
-    resetArm = Date.now(); resetBtn.textContent = T.resetSure; setTimeout(() => { resetBtn.textContent = T.reset; }, 4000);
-  });
-  setInterval(() => { if (S && !$('[data-world]').hidden) { const before = S.stamina; tickStamina(); renderHud(); if (S.stamina !== before) render(); } }, 1000);
+  window.addEventListener('kc:reward', (e) => { const n = Number((e as CustomEvent).detail?.coins) || 0; if (!S || n <= 0) return; S.coins += n; save(); sfx('coin'); toast(`🎬 +${n} 🪙`); render(); });
   addEventListener('keydown', (e) => { if (e.key === 'Escape' && !ov.hidden) closeSheet(); });
 
-  async function awayXp() {
-    // the trainee keeps practising on their own while the player is away
-    if (!S?.seenAt) return;
-    const h = (Date.now() - S.seenAt) / 36e5;
-    if (h < AWAY_MIN_H) return;
-    const x = Math.min(AWAY_XP_MAX, Math.floor(h * AWAY_XP_H));
-    await dialog([{ who: friendToday(), text: fmt(T.away, { n: S.name, x }), mood: 'happy' }]);
-    await addXp(x);
+  // ---------- article bonuses (quiz coins, place missions, codes): src/lib/trainee/bonus.ts ----------
+  function payBonuses(ev: When) {
+    if (!S) return;
+    const got = takeBonuses(ev);
+    got.forEach((b, i) => {
+      S!.coins += b.coins;
+      if (b.item && ITEMS.some((it) => it.id === b.item) && !S!.owned.includes(b.item)) S!.owned.push(b.item);
+      setTimeout(() => { sfx('coin'); toast(fmt(T.bonus.paid, { m: nm(b), c: b.coins })); }, i * 1800);
+    });
+    if (got.length) { save(); render(); }
+    if (ev === 'open') { const m = pending()[0]; if (m) setTimeout(() => toast(fmt(T.bonus.mission, { m: nm(m), c: m.coins })), got.length * 1800 + 600); }
   }
+  function codeSheet() {
+    if (!S) return;
+    openSheet(`<h3>${esc(T.bonus.title)}</h3><p class="tg-mute">${esc(T.bonus.hint)}</p>
+      <input class="tg-codein" data-codein maxlength="14" autocomplete="off" autocapitalize="characters" placeholder="KC-XXXX-XXXX" />
+      <p class="tg-warn" data-codewarn></p><p class="tg-row"><button type="button" class="tg-cta sm" data-codeok>${esc(T.bonus.ok)}</button></p>`);
+    const inp = $<HTMLInputElement>('[data-codein]', sheet); inp.focus();
+    const go = () => {
+      const r = redeem(inp.value);
+      if (!r.ok) { $('[data-codewarn]', sheet).textContent = T.bonus[r.why]; return; }
+      S!.coins += r.coins; save(); closeSheet(); render(); sfx('coin'); toast(fmt(T.bonus.got, { c: r.coins }));
+    };
+    $('[data-codeok]', sheet).onclick = go; inp.onkeydown = (e) => { if (e.key === 'Enter') go(); };
+  }
+
   S = load();
   setMuted(!!S?.muted);
-  if (S) { const seen = S.seenAt; tickStamina(); showWorld(); (async () => { await attendance(); if (S) { S.seenAt = seen; await awayXp(); save(); } })(); } else showSetup();
+  if (S) { save(); showWorld(); submitScore(); payBonuses('open'); } else showSetup(false);
 </script>
 
 <style>
@@ -849,120 +629,110 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
   .tg-setup h2 { margin: 0 0 10px; text-align: center; }
   .tg-pick { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
   .tg-card { position: relative; padding: 0; border: 3px solid var(--line); border-radius: 18px; background: #f4f2ef; overflow: hidden; display: block; text-align: center; color: var(--text); }
-  .tg-card > img { display: block; width: 100%; height: auto; aspect-ratio: 390 / 516; object-fit: cover; transition: transform .3s; }
   .tg-card b { position: absolute; left: 0; right: 0; bottom: 0; padding: 26px 6px 9px; background: linear-gradient(transparent, rgba(40,20,50,.85)); color: #fff; font-size: 1rem; }
-  .tg-card-px { position: absolute; right: 6px; bottom: 36px; width: 26%; }
-  .tg-card-px img { display: block; width: 100%; height: auto; image-rendering: pixelated; filter: drop-shadow(0 2px 2px rgba(0,0,0,.35)); }
   .tg-card.on { border-color: #ff5fa2; box-shadow: 0 0 0 4px rgba(255,95,162,.25); }
-  .tg-card.on > img { transform: scale(1.03); }
   .tg-card:not(.on) { filter: saturate(.7) opacity(.85); }
   .tg-name { margin-bottom: 4px; }
   :global(img.px) { display: block; width: 100%; height: 100%; object-fit: contain; object-position: 50% 100%; }
   .tg-lbl { display: block; margin: 12px 0 5px; font-size: .82rem; font-weight: 800; color: var(--muted); }
   .tg-setup input { width: 100%; box-sizing: border-box; font: inherit; font-size: 1rem; padding: 10px 12px; border: 2px solid var(--line); border-radius: 12px; background: var(--panel); color: var(--text); }
-  .tg-sw { display: flex; flex-wrap: wrap; gap: 8px; }
-  .tg-sw :global(button) { width: 32px; height: 32px; border-radius: 50%; border: 3px solid #fff; box-shadow: 0 0 0 1px var(--line); padding: 0; }
-  .tg-sw :global(button.on) { box-shadow: 0 0 0 3px #ff5fa2; }
+  .tg-sheet :global(.tg-codein) { width: 100%; box-sizing: border-box; font: inherit; font-size: 1.1rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; padding: 10px 12px; border: 2px solid var(--line); border-radius: 12px; background: var(--panel); color: var(--text); }
   .tg-warn { color: #d12f5a; font-weight: 700; min-height: 1.2em; text-align: center; margin: 8px 0 0; }
   :global(.tg-cta) { display: block; margin: 6px auto 0; padding: 13px 30px; border: 0; border-radius: 999px; background: linear-gradient(135deg, #ff5fa2, #a46bff); color: #fff; font-weight: 900; font-size: 1.05rem; box-shadow: 0 6px 16px rgba(220, 70, 150, .3); }
   :global(.tg-cta.sm) { display: inline-block; margin: 0; padding: 10px 20px; font-size: .95rem; }
   :global(.tg-cta:disabled) { opacity: .45; box-shadow: none; cursor: default; }
   .tg-note { text-align: center; color: var(--muted); font-size: .8rem; margin: 10px 0 0; }
-  .tg-sheet :global(.tg-hint) { margin: 0 0 10px; padding: 8px 12px; border-radius: 12px; background: rgba(255,95,162,.12); color: var(--text); font-size: .82rem; }
 
   .tg-hud { display: flex; align-items: center; gap: 10px; padding: 9px 12px; background: linear-gradient(90deg, #3b1d4f, #6a2a74); color: #fff; font-size: .9rem; }
-  .tg-who { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .tg-who small { opacity: .8; font-weight: 700; }
-  .tg-st { letter-spacing: -1px; white-space: nowrap; }
-  .tg-st small { letter-spacing: 0; opacity: .75; font-size: .72rem; }
   .tg-coin { white-space: nowrap; }
   .tg-snd { border: 0; background: rgba(255,255,255,.15); color: #fff; border-radius: 8px; padding: 2px 6px; }
   /* main screen: one stage with the trainee in the middle */
   .tg-stage { position: relative; height: clamp(250px, 62vw, 340px); background: url(/game/trainee/practice2.webp) 50% 100% / cover; overflow: hidden; }
-  .tg-stage::after { content: ''; position: absolute; inset: 0; background: linear-gradient(rgba(255,255,255,.05) 40%, rgba(59,29,79,.35)); pointer-events: none; }
-  .tg-lvbox { position: absolute; z-index: 3; left: 10px; top: 10px; display: grid; grid-template-columns: auto 90px; grid-template-rows: auto auto; column-gap: 7px; align-items: center; padding: 6px 10px; border-radius: 14px; background: rgba(255,255,255,.92); box-shadow: 0 2px 8px rgba(0,0,0,.18); color: #3b1d4f; }
-  .tg-lvbox > b { grid-row: span 2; font-size: 1.15rem; font-weight: 900; color: #c2186f; }
-  .tg-lvbox i { height: 8px; border-radius: 99px; background: #f1e3ec; overflow: hidden; }
-  .tg-lvbox i b { display: block; height: 100%; width: 0; border-radius: 99px; background: linear-gradient(90deg, #ff8cc0, #a46bff); transition: width .6s; }
-  .tg-lvbox small { font-size: .66rem; font-weight: 800; opacity: .7; }
-  .tg-day { position: absolute; z-index: 3; right: 10px; top: 10px; padding: 5px 10px; border-radius: 999px; background: rgba(59,29,79,.82); color: #fff; font-weight: 900; font-size: .8rem; }
   .tg-hero { position: absolute; z-index: 2; left: 50%; bottom: 6%; height: 64%; aspect-ratio: 1 / 2; transform: translateX(-50%); cursor: pointer; filter: drop-shadow(0 5px 4px rgba(0,0,0,.3)); }
   .tg-hero :global(img) { animation: tg-idle 1.8s ease-in-out infinite; }
   @keyframes tg-idle { 50% { transform: translateY(-2.5%); } }
   .tg-hero::before { content: ''; position: absolute; left: -20%; right: -20%; bottom: -4%; height: 16%; border-radius: 50%; background: radial-gradient(rgba(0,0,0,.28), transparent 70%); z-index: -1; }
   .tg-hero.lvup { animation: tg-jump .45s ease-out 3; }
   @keyframes tg-jump { 40% { transform: translateX(-50%) translateY(-14%); } }
-  .tg-hero.nap { filter: grayscale(.25) brightness(.9); }
-  .tg-hero.nap::after { content: 'Zz'; position: absolute; right: -18%; top: 4%; font-weight: 900; color: #fff; text-shadow: 0 1px 3px #3b1d4f; animation: tg-idle 1s infinite; }
   .tg-aura { position: absolute; z-index: 1; left: 50%; bottom: 2%; width: 56%; height: 86%; transform: translateX(-50%); pointer-events: none; }
   .tg-aura i { position: absolute; display: none; }
-  /* B: sparkles */
-  .tg-aura.r1 i { display: block; width: 14px; height: 14px; background: radial-gradient(#fff 0 20%, rgba(150,220,255,.9) 30%, transparent 70%); clip-path: polygon(50% 0, 62% 38%, 100% 50%, 62% 62%, 50% 100%, 38% 62%, 0 50%, 38% 38%); animation: tg-twinkle 1.6s ease-in-out infinite; }
-  .tg-aura.r1 i:nth-child(1) { left: 22%; top: 30%; } .tg-aura.r1 i:nth-child(2) { right: 20%; top: 18%; animation-delay: .5s; } .tg-aura.r1 i:nth-child(3) { right: 26%; top: 58%; animation-delay: 1s; width: 10px; height: 10px; }
-  @keyframes tg-twinkle { 0%, 100% { transform: scale(.3); opacity: 0; } 50% { transform: scale(1.2); opacity: 1; } }
   /* A: soft pink glow */
   .tg-aura.r2::before { content: ''; position: absolute; inset: 10% 8% 0; border-radius: 50%; background: radial-gradient(rgba(255,170,215,.85), rgba(255,130,200,.35) 45%, transparent 70%); animation: tg-breathe 2.4s ease-in-out infinite; }
   .tg-aura.r2 i { display: block; width: 10px; height: 10px; border-radius: 50%; background: rgba(255,255,255,.9); box-shadow: 0 0 8px #ff8cc0; animation: tg-rise 2.6s linear infinite; }
   .tg-aura.r2 i:nth-child(1) { left: 25%; bottom: 10%; } .tg-aura.r2 i:nth-child(2) { left: 70%; bottom: 20%; animation-delay: .9s; } .tg-aura.r2 i:nth-child(3) { left: 48%; bottom: 0; animation-delay: 1.7s; }
   @keyframes tg-breathe { 50% { opacity: .55; transform: scale(.94); } }
   @keyframes tg-rise { from { transform: translateY(0); opacity: 0; } 20% { opacity: 1; } to { transform: translateY(-160px); opacity: 0; } }
-  /* debut team: stage lights from above */
   .tg-aura.r3 { width: 120%; height: 112%; bottom: 0; }
   .tg-aura.r3::before { content: ''; position: absolute; left: 30%; right: 30%; bottom: 0; height: 16%; border-radius: 50%; background: radial-gradient(rgba(255,240,170,.9), transparent 70%); }
   .tg-aura.r3 i { display: block; top: -10%; width: 34%; height: 115%; background: linear-gradient(rgba(255,245,190,.75), rgba(255,220,120,.05)); clip-path: polygon(44% 0, 56% 0, 100% 100%, 0 100%); transform-origin: 50% 0; animation: tg-sweep 3.2s ease-in-out infinite; mix-blend-mode: screen; }
   .tg-aura.r3 i:nth-child(1) { left: 8%; --r: 14deg; } .tg-aura.r3 i:nth-child(2) { left: 33%; --r: 0deg; animation-delay: .6s; background: linear-gradient(rgba(255,170,220,.7), rgba(255,120,200,.05)); } .tg-aura.r3 i:nth-child(3) { left: 58%; --r: -14deg; animation-delay: 1.2s; }
   @keyframes tg-sweep { 0%, 100% { transform: rotate(var(--r)); } 50% { transform: rotate(calc(var(--r) * -1)); } }
-  /* fans with light sticks: 1 → 3 → 10 (two rows) */
-  .tg-fanspr { position: absolute; z-index: 1; right: 3%; bottom: 7%; height: 40%; width: 38%; display: flex; flex-wrap: wrap-reverse; justify-content: flex-end; align-content: flex-start; pointer-events: none; }
-  .tg-fanspr.n10 { width: 47%; height: 44%; right: 1%; }
-  .tg-fanspr :global(span) { position: relative; flex: none; height: 100%; aspect-ratio: 71 / 115; filter: drop-shadow(0 3px 2px rgba(0,0,0,.25)); }
-  .tg-fanspr.n10 :global(span) { height: 58%; margin-left: -4%; }
-  .tg-fanspr.n10 :global(span:nth-child(n+6)) { height: 42%; filter: brightness(.88); }
-  .tg-fanspr :global(span:nth-child(4n+3) img) { filter: brightness(1.06) saturate(.85); }
-  .tg-fanspr :global(span:nth-child(even)) { transform: scaleX(-1); }
-  .tg-fanspr :global(em) { position: absolute; left: 3%; top: 6%; width: 9%; height: 30%; border-radius: 4px; background: linear-gradient(#fff 0 34%, #ff5fa2 34%); box-shadow: 0 0 8px #ff8cc0, 0 0 3px #fff; transform-origin: 50% 100%; animation: tg-wave .7s ease-in-out infinite alternate; animation-delay: var(--d); }
-  @keyframes tg-wave { from { transform: rotate(-22deg); } to { transform: rotate(22deg); } }
-  .tg-hana { position: absolute; z-index: 2; left: 6%; bottom: 8%; height: 46%; aspect-ratio: 1 / 2; padding: 0; border: 0; background: none; filter: drop-shadow(0 4px 3px rgba(0,0,0,.25)); }
-  .tg-hana.gift::after { content: "🎁"; position: absolute; right: -18%; top: 2%; font-size: 1.3rem; animation: tg-idle 1.2s ease-in-out infinite; }
   .tg-bubble { position: absolute; z-index: 4; left: 50%; top: 14%; transform: translateX(-50%); max-width: 78%; padding: 8px 12px; border-radius: 14px; background: #fff; color: #3b1d4f; font-weight: 800; font-size: .85rem; text-align: center; box-shadow: 0 3px 10px rgba(0,0,0,.25); }
   .tg-bubble[hidden] { display: none; }
   .tg-cap { position: absolute; z-index: 5; left: 50%; bottom: 4%; transform: translateX(-50%); width: max-content; max-width: 94%; padding: 0 6px; text-align: center; font-weight: 900; font-size: clamp(.95rem, 4.4vw, 1.25rem); line-height: 1.25; color: #ffe14d; -webkit-text-stroke: 5px #2a1238; paint-order: stroke fill; text-shadow: 0 3px 0 #2a1238; letter-spacing: -.02em; animation: tg-cap .35s cubic-bezier(.2,1.6,.4,1); pointer-events: none; }
   .tg-cap[hidden] { display: none; }
   @keyframes tg-cap { from { transform: translateX(-50%) scale(.4) rotate(-4deg); opacity: 0; } }
-  .tg-stats { padding: 10px 14px 2px; }
-  .tg-bar { display: grid; grid-template-columns: 5.8em 1fr 2.4em; align-items: center; gap: 6px; margin: 4px 0; font-size: .85rem; font-weight: 700; }
-  .tg-bar i { height: 10px; border-radius: 99px; background: var(--bg2, #eee); overflow: hidden; }
-  .tg-bar b { display: block; height: 100%; width: 0; border-radius: 99px; background: linear-gradient(90deg, #ff8cc0, #a46bff); transition: width .5s; }
-  .tg-bar em { font-style: normal; text-align: right; }
-  .tg-bar.st { grid-template-columns: 5.8em auto 1fr; }
-  .tg-bar.st small { text-align: right; color: var(--muted); font-size: .74rem; }
-  .tg-hearts { letter-spacing: 1px; font-size: .95rem; }
-  .tg-fans { margin: 6px 0 2px; font-size: .88rem; font-weight: 700; }
   .tg-big { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; padding: 10px 12px; }
   .tg-big button { display: grid; justify-items: center; gap: 1px; padding: 10px 2px 8px; border: 0; border-radius: 18px; background: linear-gradient(160deg, #fff0f6, #efe6ff); color: #3b1d4f; box-shadow: 0 4px 0 #e2c9dc; }
   .tg-big button:active { transform: translateY(3px); box-shadow: 0 1px 0 #e2c9dc; }
   .tg-big button span { font-size: 1.7rem; line-height: 1.1; }
   .tg-big button b { font-size: .84rem; white-space: nowrap; }
   .tg-big button small { font-size: .7rem; color: #a3175b; font-weight: 800; min-height: 1.1em; }
-  .tg-goalcard { margin: 2px 12px 10px; padding: 12px 14px; border-radius: 16px; background: linear-gradient(135deg, #3b1d4f, #6a2a74); color: #fff; text-align: center; }
-  .tg-goalcard :global(b) { display: block; font-size: .92rem; margin-bottom: 6px; }
-  .tg-goalcard :global(p) { margin: 4px 0 0; font-size: .82rem; opacity: .85; }
-  .tg-goalcard :global(.tg-gp) { display: grid; grid-template-columns: 7.5em 1fr; gap: 8px; align-items: center; margin: 4px 0; font-size: .8rem; font-weight: 700; text-align: left; }
-  .tg-goalcard :global(.tg-gp i) { height: 8px; border-radius: 99px; background: rgba(255,255,255,.2); overflow: hidden; }
-  .tg-goalcard :global(.tg-gp b) { height: 100%; margin: 0; border-radius: 99px; background: linear-gradient(90deg, #ffd166, #ff8cc0); }
-  .tg-goalcard :global(.tg-cta) { margin-top: 8px; }
-  .tg-missions { margin: 0 12px 6px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 16px; }
-  .tg-missions h3 { margin: 0 0 6px; font-size: .95rem; }
-  .tg-missions ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
-  .tg-missions :global(li) { display: grid; grid-template-columns: 1fr auto; grid-template-rows: auto auto; column-gap: 8px; align-items: center; padding: 7px 10px; border-radius: 12px; background: var(--bg2, #f6f4f8); font-size: .86rem; font-weight: 700; }
-  .tg-missions :global(li small) { grid-column: 1; font-size: .72rem; color: var(--muted); font-weight: 600; }
-  .tg-missions :global(li > button), .tg-missions :global(li > em) { grid-row: 1 / span 2; grid-column: 2; }
-  .tg-missions :global(li > button) { border: 0; border-radius: 999px; padding: 7px 14px; background: linear-gradient(135deg, #ff5fa2, #a46bff); color: #fff; font-weight: 900; animation: tg-pop 1s ease-in-out infinite; }
-  .tg-missions :global(li > em) { font-style: normal; font-size: .75rem; color: #1c8a52; }
-  .tg-missions :global(li.got) { opacity: .65; }
-  @keyframes tg-pop { 50% { transform: scale(1.07); } }
-  .tg-foot { display: flex; justify-content: space-between; margin: 0; padding: 6px 12px 10px; }
-  .tg-link { border: 0; background: none; color: var(--muted); font-size: .8rem; font-weight: 700; text-decoration: underline; padding: 4px; }
+
+  /* top bar: level, EXP bar, coins (nothing else) */
+  .tg-hud { gap: 10px; }
+  .tg-lvl { font-size: 1.15rem; font-weight: 900; color: #ffd1e6; white-space: nowrap; }
+  .tg-xpbar { position: relative; flex: 1; height: 18px; border-radius: 99px; background: rgba(255,255,255,.18); overflow: hidden; }
+  .tg-xpbar > b { display: block; height: 100%; width: 0; border-radius: 99px; background: linear-gradient(90deg, #ffd166, #ff8cc0, #a46bff); transition: width .6s; }
+  .tg-xpbar small { position: absolute; inset: 0; display: grid; place-items: center; font-size: .7rem; font-weight: 900; text-shadow: 0 1px 2px rgba(0,0,0,.5); }
+  .tg-coin { font-weight: 900; }
+  /* practice room by grade: semi-basement (Lv.1-4) → practice room (Lv.5-9) → stage (Lv.10+) */
+  .tg-stage { background-image: url(/game/trainee/basement.webp); }
+  .tg-stage[data-room="1"] { background-image: url(/game/trainee/practice2.webp); }
+  .tg-stage[data-room="2"] { background-image: url(/game/trainee/stage.webp); background-position: 50% 70%; }
+  .tg-stage::after { content: ''; position: absolute; inset: 0; background: linear-gradient(rgba(255,255,255,.04) 40%, rgba(59,29,79,.35)); pointer-events: none; }
+  .tg-stage[data-room="0"]::before { content: ''; position: absolute; z-index: 1; left: 20%; top: 0; width: 60%; height: 45%; background: radial-gradient(ellipse at 50% 10%, rgba(220,255,250,.35), transparent 70%); pointer-events: none; animation: tg-flicker 6s steps(1) infinite; }
+  @keyframes tg-flicker { 0%, 84%, 88%, 92%, 100% { opacity: 1; } 86%, 90% { opacity: 0; } }
+  .tg-tag { position: absolute; z-index: 3; left: 10px; top: 10px; max-width: 70%; padding: 5px 12px; border-radius: 999px; background: rgba(42,18,56,.82); color: #fff; font-weight: 900; font-size: .82rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  /* other members around the active one (tap to switch) */
+  .tg-crew { position: absolute; inset: 0; z-index: 1; pointer-events: none; }
+  :global(.tg-mate) { position: absolute; bottom: 9%; height: 46%; aspect-ratio: 1 / 2; padding: 0; border: 0; background: none; pointer-events: auto; cursor: pointer; filter: drop-shadow(0 4px 3px rgba(0,0,0,.3)) brightness(.92); }
+  :global(.tg-mate img) { animation: tg-idle 2.2s ease-in-out infinite; }
+  :global(.tg-mate.p0) { left: 9%; } :global(.tg-mate.p1) { right: 9%; } :global(.tg-mate.p2) { left: 25%; bottom: 13%; height: 40%; z-index: -1; }
+  :global(.tg-mate small) { position: absolute; left: 50%; bottom: -6px; transform: translateX(-50%); padding: 1px 7px; border-radius: 99px; background: rgba(255,255,255,.88); color: #3b1d4f; font-size: .66rem; font-weight: 900; white-space: nowrap; z-index: 1; }
+  .tg-big button small { min-height: 0; }
+  .tg-card { padding: 10px 0 0; background: linear-gradient(#ece6f3, #f8f3ee); }
+  .tg-card-av { display: block; height: 170px; margin: 0 auto 40px; aspect-ratio: 1 / 2; }
+  .tg-sw2 { display: flex; flex-wrap: wrap; gap: 6px; }
+  .tg-sw2 :global(button) { padding: 7px 12px; border: 2px solid var(--line); border-radius: 999px; background: var(--panel); color: var(--text); font-weight: 800; font-size: .82rem; }
+  .tg-sw2 :global(button.on) { border-color: #ff5fa2; background: #fff0f6; }
+  .tg-setup .tg-row { display: flex; gap: 10px; justify-content: center; align-items: center; margin: 6px 0 0; }
+  .tg-setup .tg-row .tg-cta { margin: 0; }
+  :global(.tg-cta.alt) { background: linear-gradient(135deg, #ffd23f, #ff8cc0); color: #3b1d4f; }
+  .tg-sheet :global(.tg-res-list li.big) { font-size: 1.1rem; }
+  .tg-sheet :global(.tg-wd-stage[data-room="0"]) { background-image: url(/game/trainee/basement.webp); image-rendering: auto; }
+  .tg-sheet :global(.tg-wd-stage[data-room="1"]) { background-image: url(/game/trainee/practice2.webp); }
+  .tg-sheet :global(.tg-wd-stage[data-room="2"]) { background-image: url(/game/trainee/stage.webp); image-rendering: auto; }
+  .tg-sheet :global(.tg-item.lvlock) { opacity: .6; }
+  .tg-sheet :global(.tg-mems) { display: grid; gap: 8px; margin: 8px 0; }
+  .tg-sheet :global(.tg-mem) { display: grid; grid-template-columns: 52px 1fr auto; gap: 10px; align-items: center; padding: 8px 10px; border: 2px solid var(--line); border-radius: 14px; }
+  .tg-sheet :global(.tg-mem.on) { border-color: #ff5fa2; background: #fff0f6; }
+  .tg-sheet :global(.tg-mem-av) { width: 52px; height: 80px; }
+  .tg-sheet :global(.tg-mem small) { display: block; color: var(--muted); font-size: .78rem; }
+  .tg-sheet :global(.tg-mem i) { display: block; height: 7px; margin-top: 5px; border-radius: 99px; background: #f1e3ec; overflow: hidden; }
+  .tg-sheet :global(.tg-mem i b) { display: block; height: 100%; border-radius: 99px; background: linear-gradient(90deg, #ff8cc0, #a46bff); }
+  .tg-sheet :global(.tg-mem em) { font-style: normal; font-weight: 900; font-size: .78rem; color: #c2186f; }
+  .tg-sheet :global(.tg-mem > button) { padding: 8px 12px; border: 0; border-radius: 999px; background: linear-gradient(135deg, #ff5fa2, #a46bff); color: #fff; font-weight: 900; font-size: .8rem; }
+  .tg-sheet :global(.tg-rank ol) { list-style: none; margin: 8px 0; padding: 0; }
+  .tg-sheet :global(.tg-rank li) { display: grid; grid-template-columns: 34px 1fr auto; grid-template-rows: auto auto; column-gap: 8px; align-items: center; padding: 8px 6px; border-bottom: 1px solid var(--line); }
+  .tg-sheet :global(.tg-rank li > span) { grid-row: span 2; font-weight: 900; text-align: center; }
+  .tg-sheet :global(.tg-rank li > small) { grid-column: 2; color: var(--muted); font-size: .75rem; }
+  .tg-sheet :global(.tg-rank li b small) { color: var(--muted); font-size: .72rem; }
+  .tg-sheet :global(.tg-rank li em) { grid-row: 1 / span 2; grid-column: 3; font-style: normal; font-weight: 900; color: #c2186f; }
+  .tg-sheet :global(.tg-rank li.me) { background: rgba(255,95,162,.12); border-radius: 10px; }
+  .tg-sheet :global(.tg-rank-me) { font-weight: 900; color: #c2186f; }
+  .tg-sheet :global(.tg-small) { font-size: .75rem; }
+  .tg-sheet :global(.tg-link), .tg-link { border: 0; background: none; color: var(--muted); font-size: .8rem; font-weight: 700; text-decoration: underline; padding: 4px; }
 
   /* overlays */
   :global(body.tg-lock) { overflow: hidden; }
@@ -979,13 +749,6 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
   .tg-sheet :global(.tg-mute) { color: var(--muted); font-size: .88rem; }
   .tg-sheet :global(.tg-row) { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; align-items: center; margin: 14px 0 0; }
   .tg-sheet :global(.tg-row > button:not(.tg-cta)) { padding: 10px 18px; border: 1px solid var(--line); border-radius: 999px; background: var(--panel); color: var(--text); font-weight: 800; }
-  .tg-sheet :global(.tg-songs) { display: grid; gap: 8px; }
-  .tg-sheet :global(.tg-song) { display: grid; grid-template-columns: auto 1fr auto; grid-template-rows: auto auto; column-gap: 10px; align-items: center; text-align: left; padding: 11px 14px; border: 1px solid var(--line); border-radius: 14px; background: var(--panel); color: var(--text); }
-  .tg-sheet :global(.tg-song:not(:disabled):hover) { border-color: #ff5fa2; }
-  .tg-sheet :global(.tg-song:disabled) { opacity: .5; cursor: default; }
-  .tg-sheet :global(.tg-song-i) { grid-row: span 2; font-size: 1.5rem; }
-  .tg-sheet :global(.tg-song small) { color: var(--muted); grid-column: 2; }
-  .tg-sheet :global(.tg-lv) { grid-row: 1 / span 2; grid-column: 3; color: #ff5fa2; font-size: .7rem; letter-spacing: 1px; }
   .tg-sheet :global(.tg-res) { display: flex; gap: 14px; align-items: center; }
   .tg-sheet :global(.tg-res-av) { width: 110px; height: 150px; flex: none; }
   .tg-sheet :global(.tg-grade) { margin: 0; font-size: 3.4rem; font-weight: 900; line-height: 1; }
@@ -997,7 +760,6 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
   .tg-sheet :global(.tg-wd-stage) { position: relative; height: 210px; border-radius: 18px; background: url(/game/trainee/lounge-px.webp) 50% 70% / cover; image-rendering: pixelated; overflow: hidden; }
   .tg-sheet :global(.tg-wd-stage::after) { content: ''; position: absolute; inset: 0; background: linear-gradient(rgba(255,255,255,.15), rgba(59,29,79,.25)); }
   .tg-sheet :global(.tg-wd-av) { position: absolute; z-index: 1; left: 50%; bottom: 8px; height: 88%; aspect-ratio: 1 / 2; transform: translateX(-50%); filter: drop-shadow(0 4px 4px rgba(0,0,0,.3)); }
-  .tg-sheet :global(.tg-wd-face) { position: absolute; z-index: 1; right: 10px; top: 10px; width: 82px; aspect-ratio: 1; border-radius: 14px; border: 3px solid #fff; background: #fffdf8; overflow: hidden; box-shadow: 0 3px 10px rgba(0,0,0,.25); }
   .tg-sheet :global(.tg-tabs) { display: flex; gap: 4px; overflow-x: auto; margin: 12px 0 10px; }
   .tg-sheet :global(.tg-tabs button) { flex: 1; padding: 8px 10px; border: 1px solid var(--line); border-radius: 999px; background: var(--panel); color: var(--text); font-weight: 800; font-size: .85rem; white-space: nowrap; }
   .tg-sheet :global(.tg-tabs button.on) { background: #ff5fa2; border-color: #ff5fa2; color: #fff; }
@@ -1009,9 +771,6 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
   .tg-sheet :global(.tg-item b) { font-size: .78rem; line-height: 1.2; }
   .tg-sheet :global(.tg-item small) { font-size: .68rem; color: var(--muted); }
   .tg-sheet :global(.tg-item em) { font-style: normal; font-size: .75rem; font-weight: 900; color: #c2186f; }
-  .tg-sheet :global(.tg-sw button) { width: 28px; height: 28px; border-radius: 50%; border: 3px solid #fff; box-shadow: 0 0 0 1px var(--line); padding: 0; }
-  .tg-sheet :global(.tg-sw button.on) { box-shadow: 0 0 0 3px #ff5fa2; }
-  .tg-sheet :global(.tg-sw) { display: flex; flex-wrap: wrap; gap: 6px; }
   .tg-sheet :global(.tg-lbl) { margin: 0 0 6px; font-size: .8rem; font-weight: 800; color: var(--muted); }
 
   .tg-play { position: fixed; inset: 0; z-index: 1001; background: radial-gradient(circle at 50% 0%, #6a2a74, #1d0f2a 70%); color: #fff; display: flex; flex-direction: column; align-items: center; padding: env(safe-area-inset-top) 0 env(safe-area-inset-bottom); touch-action: manipulation; user-select: none; -webkit-user-select: none; }
@@ -1041,16 +800,11 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
   .tg-dlg-body b { display: inline-block; background: #3b1d4f; color: #fff; padding: 1px 10px; border-radius: 8px; font-size: .82rem; }
   .tg-dlg-body p { margin: 8px 0; line-height: 1.5; font-size: .95rem; }
   .tg-dlg-next { float: right; border: 0; background: #ff5fa2; color: #fff; font: inherit; font-weight: 800; padding: 7px 14px; border-radius: 999px; cursor: pointer; }
-  .tg-dlg-ch { display: grid; gap: 6px; }
-  .tg-dlg-ch :global(button) { display: grid; text-align: left; gap: 2px; padding: 10px 12px; border: 2px solid #3b1d4f; border-radius: 12px; background: #fff; color: #2a1d2e; font: inherit; cursor: pointer; }
-  .tg-dlg-ch :global(button:hover) { background: #fff0f6; }
-  .tg-dlg-ch :global(b) { background: none !important; color: #a3175b !important; padding: 0 !important; font-size: 1rem !important; }
-  .tg-dlg-ch :global(small) { color: #6b5b70; font-size: .8rem; }
   :global(.tg-toast) { position: fixed; left: 50%; top: calc(76px + env(safe-area-inset-top)); transform: translateX(-50%); z-index: 1100; max-width: 90vw; background: rgba(30,15,40,.92); color: #fff; padding: 10px 16px; border-radius: 14px; font-weight: 700; font-size: .9rem; text-align: center; transition: opacity .4s; }
   :global(.tg-toast.out) { opacity: 0; }
 
   .tg-info, .tg-faq { margin-top: 26px; }
   .tg-faq details { border-bottom: 1px solid var(--line); padding: 8px 0; }
   .tg-faq summary { font-weight: 700; cursor: pointer; }
-  @media (prefers-reduced-motion: reduce) { .tg-hero :global(img), .tg-hana.gift::after, .tg-missions :global(li > button), .tg-hero.lvup, .tg-aura i, .tg-aura::before, .tg-fanspr :global(em), .tg-cap { animation: none; } }
+  @media (prefers-reduced-motion: reduce) { .tg-hero :global(img), :global(.tg-mate img), .tg-hero.lvup, .tg-aura i, .tg-aura::before, .tg-cap, .tg-stage[data-room="0"]::before { animation: none; } }
 </style>

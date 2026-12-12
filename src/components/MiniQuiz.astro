@@ -1,0 +1,87 @@
+---
+// One multiple-choice question after the article (travel, K-pop, learn posts; en + ko, where the trainee game exists).
+// Right answer → bonus coins for /kpop-trainee/: added to this device's game inbox at once, plus a code (KC-XXXX-XXXX)
+// to type in the game on another device. One answer per post per day (a wrong answer also uses it), DAILY_CAP a day.
+// Question data: src/data/trainee-bridge.json (place question for the post's city, else a category pool).
+import { mk } from '../i18n/tr';
+import { href, type Lang } from '../i18n/ui';
+import { quizFor, COINS } from '../lib/trainee/bridge';
+interface Props { lang: Lang; slug: string; category: string }
+const { lang, slug, category } = Astro.props; const tx = mk(lang); const ko = lang === 'ko';
+const qz = quizFor(slug, category);
+const q = qz ? (ko ? qz.ko : qz.en) : null;
+const T = {
+  right: tx('Correct! 🎉', '정답! 🎉'), wrong: tx('Not quite!', '아쉬워요!'),
+  code: tx(`+${COINS.quiz} coins are waiting in the trainee game on this device. Playing on another device? Enter this code there (valid 3 days):`, `이 기기의 연습생 게임에 코인 +${COINS.quiz}이 들어갔어요. 다른 기기에서 하나요? 거기서 이 코드를 입력하세요 (3일 유효):`),
+  copy: tx('Copy', '복사'), copied: tx('Copied', '복사됨'), play: tx('Use it in the game ▶', '게임에서 받기 ▶'),
+  tomorrow: tx('No coins this time. Try the quiz on another article, or come back here tomorrow.', '이번엔 코인이 없어요. 다른 글의 퀴즈에 도전하거나 내일 다시 와요.'),
+  today: tx('You already answered this quiz today. Try one on another article!', '오늘은 이미 이 퀴즈를 풀었어요. 다른 글의 퀴즈에 도전해 보세요!'),
+  cap: tx('You’ve collected today’s quiz bonus limit. More tomorrow!', '오늘 받을 수 있는 퀴즈 보너스를 다 받았어요. 내일 또 와요!'),
+};
+---
+{qz && q && (
+  <aside class="mq" data-mq data-src={`q:${slug}`} data-answer={qz.answer} data-coins={COINS.quiz}
+    data-t={JSON.stringify(T)} aria-labelledby={`mq-${slug}`}>
+    <p class="mq-h"><span>🧠 {tx('1-question quiz', '1문제 퀴즈')}</span> <em>🪙 +{COINS.quiz} {tx('game coins', '게임 코인')}</em></p>
+    <p class="mq-q" id={`mq-${slug}`}>{q.q}</p>
+    <div class="mq-o" role="group">
+      {q.o.map((o, i) => <button type="button" data-i={i}>{o}</button>)}
+    </div>
+    <div class="mq-res" data-mq-res aria-live="polite" hidden>
+      <p class="mq-verdict" data-mq-verdict></p>
+      <p class="mq-why">{q.why}</p>
+      <div class="mq-code" data-mq-code hidden>
+        <p data-mq-codet></p>
+        <p class="mq-coderow"><code data-mq-codev></code> <button type="button" data-mq-copy>{T.copy}</button></p>
+        <a class="mq-play" href={href(lang, 'kpop-trainee/') + '?from=quiz'}>{T.play}</a>
+      </div>
+      <p class="mq-note" data-mq-note hidden></p>
+    </div>
+  </aside>
+)}
+<script>
+  import { claim, claimedToday, markTried } from '../lib/trainee/bonus';
+  document.querySelectorAll<HTMLElement>('[data-mq]').forEach((box) => {
+    const d = box.dataset, T = JSON.parse(d.t!), ans = Number(d.answer);
+    const btns = [...box.querySelectorAll<HTMLButtonElement>('.mq-o button')];
+    const res = box.querySelector<HTMLElement>('[data-mq-res]')!, note = box.querySelector<HTMLElement>('[data-mq-note]')!;
+    const lock = () => btns.forEach((b) => (b.disabled = true));
+    if (claimedToday(d.src!)) { lock(); box.classList.add('used'); res.hidden = false; res.querySelector('.mq-why')!.remove(); note.textContent = T.today; note.hidden = false; return; }
+    btns.forEach((b) => b.addEventListener('click', () => {
+      const i = Number(b.dataset.i), ok = i === ans;
+      lock(); b.classList.add(ok ? 'ok' : 'no'); btns[ans].classList.add('ok');
+      const v = box.querySelector<HTMLElement>('[data-mq-verdict]')!; v.textContent = ok ? T.right : T.wrong; v.className = `mq-verdict ${ok ? 'ok' : 'no'}`;
+      res.hidden = false;
+      if (!ok) { markTried(d.src!); note.textContent = T.tomorrow; note.hidden = false; return; }
+      const r = claim(d.src!, { coins: Number(d.coins), en: '🧠 Article quiz bonus', ko: '🧠 글 퀴즈 보너스' });
+      if (!r.ok) { note.textContent = r.why === 'cap' ? T.cap : T.today; note.hidden = false; return; }
+      box.querySelector('[data-mq-codet]')!.textContent = T.code;
+      box.querySelector('[data-mq-codev]')!.textContent = r.code;
+      box.querySelector<HTMLElement>('[data-mq-code]')!.hidden = false;
+      const cp = box.querySelector<HTMLButtonElement>('[data-mq-copy]')!;
+      cp.onclick = () => { navigator.clipboard?.writeText(r.code).then(() => { cp.textContent = T.copied; }).catch(() => {}); };
+    }));
+  });
+</script>
+<style>
+  .mq { margin: 22px 0; padding: 14px 16px; border: 1px solid var(--line); border-radius: 16px; background: var(--panel, #fff); }
+  .mq-h { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin: 0 0 6px; font-size: .78rem; font-weight: 800; color: var(--muted); letter-spacing: .03em; }
+  .mq-h em { font-style: normal; color: #b7791f; background: #fff6df; padding: 2px 8px; border-radius: 999px; }
+  .mq-q { margin: 0 0 10px; font-weight: 800; font-size: 1.02rem; line-height: 1.4; }
+  .mq-o { display: grid; gap: 8px; }
+  .mq-o button { font: inherit; text-align: left; padding: 10px 14px; border-radius: 12px; border: 2px solid var(--line); background: var(--bg, #fafafa); color: var(--text); cursor: pointer; font-weight: 700; }
+  .mq-o button:hover:not(:disabled) { border-color: #c9a2ff; }
+  .mq-o button:disabled { cursor: default; opacity: .75; }
+  .mq-o button.ok { border-color: #2f9e62; background: #e8f7ee; opacity: 1; }
+  .mq-o button.no { border-color: #d12f5a; background: #fdecef; opacity: 1; }
+  .mq-res { margin-top: 10px; }
+  .mq-verdict { margin: 0; font-weight: 900; } .mq-verdict.ok { color: #2f9e62; } .mq-verdict.no { color: #d12f5a; }
+  .mq-why { margin: 4px 0 0; font-size: .88rem; color: var(--muted); }
+  .mq-code { margin-top: 10px; padding: 10px 12px; border-radius: 12px; background: linear-gradient(135deg, #fff0f7, #f1eaff); font-size: .85rem; }
+  .mq-code p { margin: 0 0 6px; }
+  .mq-coderow { display: flex; align-items: center; gap: 8px; }
+  .mq-coderow code { font-size: 1.05rem; font-weight: 900; letter-spacing: .08em; background: #fff; padding: 4px 10px; border-radius: 8px; border: 1px dashed #d79bc0; }
+  .mq-coderow button { font: inherit; font-size: .8rem; padding: 4px 10px; border-radius: 8px; border: 1px solid var(--line); background: #fff; cursor: pointer; }
+  .mq-play { display: inline-block; margin-top: 4px; padding: 8px 16px; border-radius: 999px; background: linear-gradient(135deg, #ff5fa2, #a46bff); color: #fff !important; font-weight: 900; text-decoration: none; }
+  .mq-note { margin: 8px 0 0; font-size: .82rem; color: var(--muted); }
+</style>

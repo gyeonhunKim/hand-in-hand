@@ -4,7 +4,7 @@ description: "방탄소년단 정국(전정국)을 외국인 친구에게 소개
 category: idols
 sticker: cat/party
 image: /photos/cc-star-jungkook.webp
-updatedDate: 2026-12-07T16:35:00Z
+updatedDate: 2026-12-12T18:30:00Z
 pubDate: 2026-12-05T10:30:00Z
 words: ["maknae", "choeae", "saranghae"]
 sources:
@@ -31,6 +31,8 @@ sources:
 
 ## 솔로
 2023년 **'Seven'**(feat. Latto) 빌보드 핫100 1위 데뷔, 첫 솔로 앨범 **GOLDEN**. 2026 스포티파이 랩드 K팝 아티스트 10위. 2026년 12월 코드쿤스트 정규 6집 더블 타이틀곡 **'Love is Blind'** 피처링: [나 혼자 산다 비하인드](/ko/posts/i-live-alone-code-kunst-jungkook-love-is-blind/)
+
+<figure class="photo"><img src="/photos/cc-bias-bts-jung-kook-2.webp" alt="2026년 2월의 정국" loading="lazy" /><figcaption>2026년 2월의 정국. 사진: K-POPIT 케이팝잇 / <a href="https://commons.wikimedia.org/wiki/File:Jung_Kook_of_BTS,_February_12,_2026_(1).png" rel="nofollow">위키미디어 공용</a>, <a href="https://creativecommons.org/licenses/by/4.0" rel="nofollow">CC BY 4.0</a></figcaption></figure>
 
 ## 군 복무와 2026년
 2025년 6월 전역. 2026년 방탄소년단 앨범 **'아리랑'**은 스포티파이 글로벌 앨범 2위, 'SWIM'은 곡 5위. 아리랑 월드투어 진행 중.

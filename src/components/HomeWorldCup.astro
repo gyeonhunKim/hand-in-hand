@@ -169,7 +169,9 @@ const T = { wins: tx('👑 {c}', '👑 {c}회'), win1: tx('👑 1', '👑 1회')
   }
   /* Desktop (owner 12-11: home looked oversized on PC): tighter box, smaller title and cards. Phones untouched. */
   @media (min-width: 901px) {
-    .hwc { padding: 16px 20px 18px; gap: 10px 20px; border-radius: 22px; box-shadow: 0 8px 22px rgba(90, 40, 160, .2); }
+    /* Owner 12-12: same box size, but a bigger ranking so the top-5 faces read. The board now spans the title row too (that corner was empty) and gets an equal column. */
+    .hwc { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-areas: 'head board' 'play board'; grid-template-rows: auto 1fr;
+      padding: 16px 20px 18px; gap: 10px 20px; border-radius: 22px; box-shadow: 0 8px 22px rgba(90, 40, 160, .2); }
     .hwc::after { font-size: 6rem; }
     .hwc h2 { font-size: 1.65rem; margin: 2px 0 2px; }
     .hwc-lead { font-size: .92rem; }
@@ -177,10 +179,12 @@ const T = { wins: tx('👑 {c}', '👑 {c}회'), win1: tx('👑 1', '👑 1회')
     .hwc-card { min-height: 0; aspect-ratio: 1 / 1; max-height: 200px; border-radius: 16px; padding-bottom: 16px; }
     .hwc-card :global(strong) { font-size: 1.05rem; }
     .hwc-go { padding: 9px 12px; border-radius: 12px; font-size: .92rem; }
-    .hwc-board { padding: 10px 14px; border-radius: 16px; }
-    .hwc-cols ol { gap: 5px; }
-    .hwc-cols :global(li) { padding: 4px 8px 4px 5px; border-radius: 12px; }
-    .hwc-cols :global(.av) { width: 32px; height: 32px; } .hwc-cols :global(li:first-child .av) { width: 36px; height: 36px; }
+    .hwc-board { position: relative; z-index: 1; padding: 10px 14px; border-radius: 16px; }
+    .hwc-bh { margin-bottom: 6px; } .hwc-ch { margin-bottom: 5px; }
+    .hwc-cols { gap: 10px; } .hwc-cols ol { gap: 5px; }
+    .hwc-cols :global(li) { gap: 9px; padding: 3px 8px 3px 4px; border-radius: 14px; }
+    .hwc-cols :global(.av) { width: 48px; height: 48px; } .hwc-cols :global(li:first-child .av) { width: 54px; height: 54px; box-shadow: 0 0 0 3px #ffd54a; }
+    .hwc-cols :global(.tx b) { font-size: .98rem; }
     .hwc-all { margin-top: 6px; }
   }
 </style>
