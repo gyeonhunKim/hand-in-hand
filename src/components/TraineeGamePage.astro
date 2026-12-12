@@ -46,9 +46,13 @@ const T = {
   slots: { set: tx('Outfits', '의상'), hair: tx('Hair', '헤어') },
   wear: tx('Wear', '입기'), wearing: tx('Wearing', '착용 중'),
   notEnough: tx('Not enough coins yet. One more song?', '코인이 모자라요. 한 곡 더?'),
-  lockLv: tx('🔒 Lv.{n}', '🔒 Lv.{n}'),
+  lockLv: tx('🔒 Lv.{n}', '🔒 Lv.{n}'), lockFrom: tx('🔒 From Lv.{n}', '🔒 Lv.{n}부터 구매 가능'),
   lockMsg: tx('{n} needs Lv.{l} for this one.', '{n} Lv.{l}부터 살 수 있어요.'),
   bought: tx('✨ {x}', '✨ {x}'),
+  buyAsk: tx('Buy “{x}” for {p} coins?', '‘{x}’을(를) {p}코인에 구매하시겠습니까?'),
+  buyYes: tx('Buy & wear', '구매하고 입기'), buyBtn: tx('Buy', '구매'), cancel: tx('Cancel', '취소'),
+  undo: tx('Back to my look', '원래대로'), trying: tx('Trying on', '미리 입어보는 중'),
+  tryHint: tx('Tap any item to try it on.', '아이템을 누르면 미리 입어볼 수 있어요.'),
   members: tx('Members', '멤버 관리'),
   pick: tx('Practise', '연습시키기'), active: tx('Practising', '연습 중'),
   newMember: tx('Scout a new member', '새 멤버 영입'),
@@ -385,34 +389,68 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
   function shop() {
     if (!S) return;
     const m = me();
+    let tryOn: Item | null = null; // item being tried on (preview only, not saved)
+    const idOf = (it: Item) => it.id.split(':')[1];
+    const wear = (it: Item) => { m.outfit[it.slot] = idOf(it); tryOn = null; capNext = 'dress'; save(); render2(); render(); };
+    const buy = (it: Item) => {
+      if (S!.coins < it.price) { toast(T.notEnough); sfx('no'); return; }
+      S!.coins -= it.price; S!.owned.push(it.id); sfx('coin'); toast(fmt(T.bought, { x: nm(it) })); wear(it);
+    };
+    // "Buy X for N coins?" popup inside the sheet
+    const ask = (it: Item) => {
+      sheet.querySelector('.tg-ask')?.remove();
+      const box = document.createElement('div'); box.className = 'tg-ask';
+      box.innerHTML = `<div><p>${esc(fmt(T.buyAsk, { x: nm(it), p: it.price }))}</p><small>🪙 ${S!.coins.toLocaleString()} → ${(S!.coins - it.price).toLocaleString()}</small>
+        <p class="tg-row"><button type="button" class="tg-cta sm" data-yes>${esc(T.buyYes)}</button><button type="button" data-no>${esc(T.cancel)}</button></p></div>`;
+      sheet.append(box); sfx('pop');
+      $('[data-yes]', box).onclick = () => { box.remove(); buy(it); };
+      $('[data-no]', box).onclick = () => box.remove();
+      box.onclick = (e) => { if (e.target === box) box.remove(); };
+    };
     const render2 = () => {
       const items = shopItems().filter((i) => i.slot === wSlot);
       sheet.querySelector('.tg-wd')?.remove();
+      const look = tryOn ? { ...m.outfit, [tryOn.slot]: idOf(tryOn) } : m.outfit;
+      // action under the preview: wear / buy / locked
+      let bar = '';
+      if (tryOn) {
+        const need = unlockLv(tryOn), own = owns(tryOn);
+        const btn = own ? `<button type="button" class="tg-cta sm" data-act-wear>${esc(T.wear)}</button>`
+          : need > m.lv ? `<button type="button" class="tg-cta sm" disabled>${esc(fmt(T.lockFrom, { n: need }))}</button>`
+          : `<button type="button" class="tg-cta sm" data-act-buy>🪙 ${it2p(tryOn)} ${esc(T.buyBtn)}</button>`;
+        bar = `<div class="tg-wd-bar"><b>👀 ${esc(nm(tryOn))}</b>${btn}<button type="button" class="tg-link" data-act-undo>${esc(T.undo)}</button></div>`;
+      } else bar = `<p class="tg-wd-hint">${esc(T.tryHint)}</p>`;
       const wrap = document.createElement('div'); wrap.className = 'tg-wd';
       wrap.innerHTML = `<h3>👗 ${esc(T.closet)} <small>${esc(m.name)} · Lv.${m.lv} · 🪙 ${S!.coins.toLocaleString()}</small></h3>
-        <div class="tg-wd-stage" data-room="${grade(m)}"><div class="tg-wd-av" data-wd-av></div></div>
+        <div class="tg-wd-stage" data-room="${grade(m)}"><div class="tg-wd-av" data-wd-av></div>${tryOn ? `<span class="tg-wd-try">${esc(T.trying)}</span>` : ''}</div>
+        ${bar}
         <div class="tg-tabs">${(['set', 'hair'] as Slot[]).map((s) => `<button type="button" data-slot="${s}" class="${s === wSlot ? 'on' : ''}">${esc(T.slots[s])}</button>`).join('')}</div>
         <div class="tg-items">${items.map((it) => {
-          const id = it.id.split(':')[1], need = unlockLv(it), lock = need > m.lv, own = owns(it), on = m.outfit[it.slot] === id;
-          return `<button type="button" class="tg-item${on ? ' on' : ''}${own ? '' : ' lock'}${lock && !own ? ' lvlock' : ''}" data-item="${it.id}">
+          const id = idOf(it), need = unlockLv(it), lock = need > m.lv, own = owns(it), on = m.outfit[it.slot] === id, tr = tryOn?.id === it.id;
+          return `<button type="button" class="tg-item${on ? ' on' : ''}${tr ? ' try' : ''}${own ? '' : ' lock'}${lock && !own ? ' lvlock' : ''}" data-item="${it.id}">
             <span class="tg-item-av" data-prev="${id}"></span><b>${esc(nm(it))}</b>
             <em>${on ? esc(T.wearing) : own ? esc(T.wear) : lock ? esc(fmt(T.lockLv, { n: need })) : `🪙 ${it.price}`}</em></button>`;
         }).join('')}</div>`;
       sheet.append(wrap);
-      paint($('[data-wd-av]', wrap), 'front0', m);
+      paint($('[data-wd-av]', wrap), 'front0', m, look);
       wrap.querySelectorAll<HTMLElement>('[data-prev]').forEach((el) => paint(el, 'front0', m, { ...m.outfit, [wSlot]: el.dataset.prev! }));
       wrap.querySelectorAll<HTMLElement>('[data-slot]').forEach((b) => b.onclick = () => { wSlot = b.dataset.slot as Slot; render2(); });
+      const t = tryOn;
+      if (t) {
+        wrap.querySelector<HTMLElement>('[data-act-wear]')?.addEventListener('click', () => { sfx('tap'); wear(t); });
+        wrap.querySelector<HTMLElement>('[data-act-buy]')?.addEventListener('click', () => ask(t));
+        $('[data-act-undo]', wrap).onclick = () => { tryOn = null; sfx('tap'); render2(); };
+      }
+      // tap = try on (any item, even locked); tap an owned item again = wear it
       wrap.querySelectorAll<HTMLElement>('[data-item]').forEach((b) => b.onclick = () => {
         const it = ITEMS.find((i) => i.id === b.dataset.item)!;
-        if (!owns(it)) {
-          if (unlockLv(it) > m.lv) { toast(fmt(T.lockMsg, { n: m.name, l: unlockLv(it) })); return; }
-          if (S!.coins < it.price) { toast(T.notEnough); sfx('no'); return; }
-          S!.coins -= it.price; S!.owned.push(it.id); sfx('coin'); toast(fmt(T.bought, { x: nm(it) }));
-        } else sfx('tap');
-        m.outfit[it.slot] = it.id.split(':')[1];
-        capNext = 'dress'; save(); render2(); render();
+        if (m.outfit[it.slot] === idOf(it)) { tryOn = null; sfx('tap'); render2(); return; }
+        if (owns(it) && tryOn?.id === it.id) { sfx('tap'); wear(it); return; }
+        tryOn = it; sfx('pop'); render2();
+        if (!owns(it) && unlockLv(it) <= m.lv) ask(it);
       });
     };
+    const it2p = (it: Item) => it.price.toLocaleString();
     openSheet(''); sheet.classList.add('wide'); render2();
   }
 
@@ -725,6 +763,17 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
   .tg-sheet :global(.tg-tabs button.on) { background: #ff5fa2; border-color: #ff5fa2; color: #fff; }
   .tg-sheet :global(.tg-items) { display: grid; grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: 8px; }
   .tg-sheet :global(.tg-item) { display: grid; justify-items: center; gap: 2px; padding: 8px 6px; border: 2px solid var(--line); border-radius: 14px; background: var(--panel); color: var(--text); text-align: center; }
+  .tg-sheet :global(.tg-item.try) { border-color: #a46bff; box-shadow: 0 0 0 3px rgba(164,107,255,.25); }
+  .tg-sheet :global(.tg-wd-try) { position: absolute; z-index: 2; left: 10px; top: 10px; padding: 4px 10px; border-radius: 999px; background: rgba(164,107,255,.9); color: #fff; font-weight: 900; font-size: .75rem; }
+  .tg-sheet :global(.tg-wd-bar) { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px; margin: 10px 0 4px; }
+  .tg-sheet :global(.tg-wd-bar > b) { font-size: .9rem; }
+  .tg-sheet :global(.tg-wd-bar .tg-cta[disabled]) { opacity: .55; cursor: default; }
+  .tg-sheet :global(.tg-wd-hint) { margin: 8px 0 2px; text-align: center; color: var(--muted); font-size: .8rem; }
+  .tg-sheet :global(.tg-ask) { position: fixed; inset: 0; z-index: 5; display: grid; place-items: center; padding: 20px; background: rgba(20,8,30,.45); }
+  .tg-sheet :global(.tg-ask > div) { width: min(320px, 100%); padding: 18px 16px 12px; border-radius: 18px; background: var(--panel); text-align: center; box-shadow: 0 10px 30px rgba(0,0,0,.3); animation: tg-up .18s ease-out; }
+  .tg-sheet :global(.tg-ask p:first-child) { margin: 0 0 6px; font-weight: 900; font-size: 1rem; }
+  .tg-sheet :global(.tg-ask small) { color: var(--muted); font-weight: 700; }
+  .tg-sheet :global(.tg-ask .tg-row button:not(.tg-cta)) { padding: 9px 16px; border: 2px solid var(--line); border-radius: 999px; background: var(--panel); color: var(--text); font-weight: 800; }
   .tg-sheet :global(.tg-item.on) { border-color: #ff5fa2; background: #fff0f6; }
   .tg-sheet :global(.tg-item.lock .tg-item-av) { opacity: .75; }
   .tg-sheet :global(.tg-item-av) { width: 54px; height: 96px; }
