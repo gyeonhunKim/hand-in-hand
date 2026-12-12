@@ -57,10 +57,12 @@ async function headInfo(img: HTMLImageElement) {
 }
 
 /** Returns a data URL of the frame wearing the outfit. colors: hex per slot from data.ts ('' = original). */
-export async function dressed(g: 'f' | 'm', frame: Frame, colors: { top: string; bottom: string; shoes: string }, acc: string): Promise<string> {
-  const key = `${g}|${frame}|${colors.top}|${colors.bottom}|${colors.shoes}|${acc}`;
+export async function dressed(g: 'f' | 'm', frame: Frame, colors: { top: string; bottom: string; shoes: string; set?: string }, acc: string): Promise<string> {
+  const set = colors.set && colors.set !== 'none' ? colors.set : '';
+  if (set) colors = { top: '', bottom: '', shoes: '', set }; // a drawn outfit set is used as it is
+  const key = `${g}|${set}|${frame}|${colors.top}|${colors.bottom}|${colors.shoes}|${acc}`;
   if (cache.has(key)) return cache.get(key)!;
-  const img = await loadImg(`${BASE}${g}-${frame}.png`);
+  const img = await loadImg(`${BASE}${g}-${set ? set + '-' : ''}${frame}.png`);
   const pad = 8;
   const c = document.createElement('canvas'); c.width = img.width + pad * 2; c.height = img.height + pad;
   const x = c.getContext('2d')!; x.imageSmoothingEnabled = false; x.drawImage(img, pad, pad);

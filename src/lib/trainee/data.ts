@@ -1,12 +1,16 @@
 // Game data for /kpop-trainee/ (K-pop trainee simulator v1): outfit items, songs, ranks.
 // Names are { en, ko }; other languages fall back to en. Song titles are our own, made up for the game (not real songs).
 
-export type Slot = 'top' | 'bottom' | 'shoes' | 'acc';
+export type Slot = 'set' | 'top' | 'bottom' | 'shoes' | 'acc';
 export type Concept = 'fresh' | 'hip' | 'glam';
 // color = recolour target on the owner's pixel character ('' = the original sheet colours). price 0 = owned from the start.
-export interface Item { id: string; slot: Slot; en: string; ko: string; price: number; style: number; color?: string; concept?: Concept }
+// slot 'set' = a full outfit drawn by the owner (own sprite frames: sprites/{g}-{id}-{frame}.png); it replaces jacket, pants and shoes. g = only for that trainee.
+export interface Item { id: string; slot: Slot; en: string; ko: string; price: number; style: number; color?: string; concept?: Concept; g?: 'f' | 'm' }
 
 export const ITEMS: Item[] = [
+  { id: 'set:none', slot: 'set', en: 'Mix & match', ko: '직접 코디', price: 0, style: 0 },
+  { id: 'set:school', slot: 'set', g: 'f', en: 'Navy varsity & pleated skirt', ko: '네이비 바시티 & 플리츠 스커트', price: 300, style: 17, concept: 'fresh' },
+
   { id: 'top:sky', slot: 'top', en: 'Sky varsity jacket', ko: '하늘색 바시티 재킷', price: 0, style: 3, color: '' },
   { id: 'top:white', slot: 'top', en: 'Milk white jacket', ko: '밀크 화이트 재킷', price: 60, style: 4, color: '#f3f1ee', concept: 'fresh' },
   { id: 'top:butter', slot: 'top', en: 'Butter yellow jacket', ko: '버터 옐로 재킷', price: 90, style: 5, color: '#f7d46b', concept: 'fresh' },
