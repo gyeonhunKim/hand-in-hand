@@ -1,0 +1,106 @@
+---
+// Top-of-post box on member profiles (who-is-<group>-<member>): this idol's live place in the fans' K-pop bias world cup
+// (owner 12-12: "순위권 인 사람들 who is 페이지 … 대우 좀 해주자"). Top 10 of their side (women / men) gets a gold
+// "#N" badge with wins and 1:1 win rate; everyone else gets a quiet "put them in a world cup" link.
+// Same ranking rule as the home box (HomeWorldCup.astro): wins this month, all-time when the month is thin; ties by 1:1 wins.
+// Reads /api/worldcup/stats only; never writes. Without JS or data the static link still works.
+import { mk } from '../i18n/tr';
+import memberData from '../data/artist-members.json';
+import stars from '../data/stars.json';
+import { ARTISTS } from '../lib/artists';
+import { biasSlug } from '../lib/biasgame';
+import { href, type Lang } from '../i18n/ui';
+interface Props { lang: Lang; slug: string }
+const { lang, slug } = Astro.props; const tx = mk(lang); const ko = lang === 'ko';
+const lineups = (memberData as any).groups as Record<string, { name: string; ko: string }[]>;
+const inGame = ARTISTS.filter((a) => (lineups[a.id]?.length ?? 0) >= 4);
+// id → 'g' | 'b' for every rankable item (group members + star sets), so the client can split the ranking by side.
+const kinds: Record<string, string> = {};
+inGame.forEach((a) => lineups[a.id].forEach((m) => { kinds[`${a.id}--${biasSlug(m.name)}`] = a.kind[0]; }));
+(['female-stars', 'male-stars'] as const).forEach((k) => ((stars as any)[k] as any[]).forEach((x) => { kinds[`star--${x.id}`] = k[0] === 'f' ? 'g' : 'b'; }));
+// Which member is this post about? who-is-<group>-<member>, where <member> may drop hyphens (jungkook, jhope) or a family name (wonyoung).
+let me: { id: string; name: string; kind: string } | undefined;
+if (slug.startsWith('who-is-')) {
+  for (const a of inGame) {
+    if (!slug.startsWith(`who-is-${a.id}-`)) continue;
+    const rest = slug.slice(`who-is-${a.id}-`.length);
+    const m = lineups[a.id].find((x) => { const s = biasSlug(x.name); return rest === s || rest === s.replace(/-/g, '') || rest === s.split('-').slice(-1)[0]; });
+    if (m) me = { id: `${a.id}--${biasSlug(m.name)}`, name: ko ? m.ko : m.name, kind: a.kind };
+  }
+}
+// The same person can also sit in the star sets (star--wonhee); the badge shows their better place.
+const ids = me ? [me.id, ...((['female-stars', 'male-stars'] as const).flatMap((k) => ((stars as any)[k] as any[])
+  .filter((x) => x.post === slug || slug.endsWith(`-${x.id}`) || slug.endsWith(`-${x.id.replace(/-/g, '')}`)).map((x) => `star--${x.id}`)))] : [];
+const game = href(lang, 'kpop-bias-game/');
+const play = me ? `${game}?g=mix-${me.kind}&n=16&play=1&with=${encodeURIComponent(me.id)}` : game;
+const T = me ? {
+  rank: tx('#{r} among {side}', '{side} {r}위'),
+  women: tx('women', '여자'), men: tx('men', '남자'),
+  month: tx('this month', '이번 달'), all: tx('all time', '전체 기간'),
+  wins: tx('👑 {w} wins', '👑 우승 {w}회'), win1: tx('👑 1 win', '👑 우승 1회'),
+  rate: tx('won {a} of {b} head-to-heads ({p}%)', '1:1 대결 {b}번 중 {a}번 승리 ({p}%)'),
+} : null;
+---
+{me && (
+  <aside class="bspot" data-bspot data-ids={ids.join(' ')} data-kind={me.kind[0]}>
+    <p class="bs-k">{tx('👑 FANS’ K-POP BIAS WORLD CUP', '👑 팬들이 뽑는 K팝 최애 월드컵')}</p>
+    <p class="bs-rank" data-bs-rank hidden></p>
+    <p class="bs-meta" data-bs-meta hidden></p>
+    <p class="bs-q" data-bs-q>{tx('Is {n} your bias? Put {n} in a world cup and see how far they go.', '{n} 최애라면? 월드컵에서 끝까지 올려 주세요.').replaceAll('{n}', me.name)}</p>
+    <div class="bs-btns">
+      <a class="bs-go" href={play}>{tx('💗 Vote for {n} →', '💗 {n} 응원 투표 →').replace('{n}', me.name)}</a>
+      <a class="bs-all" href={`${game}#ranking`}>{tx('🏆 Full ranking', '🏆 전체 랭킹')}</a>
+    </div>
+  </aside>
+)}
+{me && <script type="application/json" data-bspot-d set:html={JSON.stringify({ kinds, T })} />}
+<script>
+  type S = { wins?: Record<string, number>; matches?: Record<string, [number, number]> } | null;
+  const box = document.querySelector<HTMLElement>('[data-bspot]');
+  const D = JSON.parse(document.querySelector('[data-bspot-d]')?.textContent || 'null') as { kinds: Record<string, string>; T: Record<string, string> } | null;
+  if (box && D) {
+    const ids = (box.dataset.ids || '').split(' ').filter(Boolean); const side = box.dataset.kind || 'g';
+    const TOP = 10, N = 5;
+    // Ranked list of one side, sorted like the home box: wins, then 1:1 wins.
+    const ranked = (s: S, k: string) => Object.entries(s?.wins ?? {}).filter(([i, n]) => n > 0 && D.kinds[i] === k)
+      .sort((x, y) => y[1] - x[1] || (s?.matches?.[y[0]]?.[0] ?? 0) - (s?.matches?.[x[0]]?.[0] ?? 0));
+    const show = (s: S, when: string) => {
+      const list = ranked(s, side);
+      const hits = ids.map((i) => ({ i, r: list.findIndex(([x]) => x === i) + 1 })).filter((h) => h.r > 0).sort((a, b) => a.r - b.r);
+      const best = hits[0]; if (!best || best.r > TOP) return;
+      const w = s?.wins?.[best.i] ?? 0; const m = s?.matches?.[best.i];
+      const rank = box.querySelector<HTMLElement>('[data-bs-rank]')!, meta = box.querySelector<HTMLElement>('[data-bs-meta]')!;
+      rank.textContent = `${D.T.rank.replace('{r}', String(best.r)).replace('{side}', side === 'g' ? D.T.women : D.T.men)} · ${when}`;
+      const bits = [(w === 1 ? D.T.win1 : D.T.wins).replace('{w}', String(w))];
+      if (m && m[1] >= 3) bits.push(D.T.rate.replace('{a}', String(m[0])).replace('{b}', String(m[1])).replace('{p}', String(Math.round((100 * m[0]) / m[1]))));
+      meta.textContent = bits.join(' · ');
+      rank.hidden = false; meta.hidden = false; box.classList.add('top', `r${Math.min(best.r, 4)}`);
+    };
+    const get = (p: string): Promise<S> => fetch(`/api/worldcup/stats?period=${p}`).then((x) => (x.ok ? x.json() : null)).catch(() => null);
+    get('month').then(async (s) => {
+      // Thin month (fewer than 5 winners on either side): use all-time, as the home box does.
+      if (ranked(s, 'g').length >= N && ranked(s, 'b').length >= N) return show(s, D.T.month);
+      const all = await get('all'); show(all ?? s, all ? D.T.all : D.T.month);
+    });
+  }
+</script>
+<style>
+  .bspot { margin: 14px 0 18px; padding: 14px 16px; border-radius: 18px; background: linear-gradient(120deg, #fff0f6, #f3ecff); border: 1px solid #f1d6ea; }
+  .bspot p { margin: 0; }
+  .bs-k { font-size: .72rem; font-weight: 900; letter-spacing: .08em; color: #8a4fe0; }
+  .bs-q { margin-top: 4px !important; font-weight: 700; }
+  .bs-btns { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+  .bs-btns a { display: inline-block; padding: 8px 14px; border-radius: 999px; font-weight: 800; text-decoration: none; }
+  .bs-go { background: #e0407a; color: #fff; }
+  .bs-all { background: #fff; color: #5a3a9a; border: 1px solid #dccbf5; }
+  /* Top 10: gold card with the rank as the headline. */
+  .bspot.top { color: #fff; border: 0; background: radial-gradient(90% 140% at 0% 0%, #ff7aa8 0%, #8a4fe0 55%, #1d1530 100%); box-shadow: 0 10px 26px rgba(90, 40, 160, .25); position: relative; overflow: hidden; }
+  .bspot.top::after { content: '👑'; position: absolute; right: -6px; top: -16px; font-size: 5.5rem; opacity: .14; transform: rotate(14deg); pointer-events: none; }
+  .bspot.top .bs-k { color: #ffe08a; }
+  .bspot.top .bs-q { display: none; }
+  .bs-rank { margin-top: 4px !important; font-size: clamp(1.35rem, 4.6vw, 1.8rem); font-weight: 900; line-height: 1.15; }
+  .bspot.r1 .bs-rank::before { content: '🥇 '; } .bspot.r2 .bs-rank::before { content: '🥈 '; } .bspot.r3 .bs-rank::before { content: '🥉 '; }
+  .bs-meta { margin-top: 3px !important; opacity: .92; font-weight: 700; font-size: .92rem; }
+  .bspot.top .bs-go { background: #ffe08a; color: #3a2160; }
+  .bspot.top .bs-all { background: rgba(255, 255, 255, .14); color: #fff; border-color: rgba(255, 255, 255, .35); }
+</style>

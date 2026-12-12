@@ -11,6 +11,7 @@ import MiniCard from './MiniCard.astro';
 import Engagement from './Engagement.astro';
 import Support from './Support.astro';
 import FanBox from './FanBox.astro';
+import BiasSpotlight from './BiasSpotlight.astro';
 import seeAlso from '../data/see-also.json';
 import ShareBar from './ShareBar.astro';
 import KoreaMap from './KoreaMap.astro';
@@ -149,6 +150,8 @@ const favGroup = [...(idolGroups as any)['boy-groups'], ...(idolGroups as any)['
     {showHero && <img class:list={['hero-image', { wide: d.category === 'travel' }]} src={img} alt={d.title} />}
     {heroCredit && <p class="herocredit">{heroCredit.replace('Photos:', 'Photo:')}</p>}
     {lang === 'en' && <QuickAnswer slug={slug} part="summary" />}
+    {/* Member profiles: live place in the fans' bias world cup (gold badge for the top 10). */}
+    {d.category === 'idols' && <BiasSpotlight lang={lang} slug={slug} />}
     {toc.length >= 4 && (
       <details class="toc">
         <summary>{tx('In this guide', '목차')} <small>({toc.length})</small></summary>
