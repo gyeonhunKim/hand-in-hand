@@ -3,6 +3,7 @@ title: "Han (Stray Kids, Han Ji-sung): Profile, Age, Birthday 14 September, 3RAC
 description: "Stray Kids' Han (Han Ji-sung, 한지성) explained by a Korean: profile, birthday (14 September), 3RACHA producer trio, Stray Kids songs to start with, his 2026 solo single \"back to life\", and Korean fan phrases."
 category: idols
 sticker: cat/party
+image: /photos/cc-star-han.webp
 pubDate: 2026-12-05T12:20:00Z
 words: ["choeae", "saengil-cafe", "maknae"]
 sources:

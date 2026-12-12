@@ -3,6 +3,7 @@ import { ui, href, type Lang, locale, localCover } from '../i18n/ui';
 import { postSlug } from '../lib/posts';
 import { small } from '../lib/img';
 import { levelLabel, levelIcon } from '../lib/levels';
+import { thumbPhoto, hasPickedThumb } from '../lib/thumbs';
 import fs from 'node:fs';
 import path from 'node:path';
 interface Props { lang: Lang; post: any; badge?: string; seen?: Set<string> }
@@ -13,10 +14,14 @@ const gen = `covers/${slug}-${contentLang}-card.jpg`;
 const genUrl = fs.existsSync(path.join(process.cwd(), 'public', gen)) ? `${import.meta.env.BASE_URL}${gen}` : null;
 // KTO / own photos get the generated card (photo + title hook); key art and infographics are shown as they are.
 // Free-licensed celebrity photos (cc-*) are portraits: show the whole photo over a blurred copy, so faces are never cut off.
-// In a list (seen = shared Set), a photo that already appeared above is not repeated: that card falls back to its generated cover or sticker.
+// In a list (seen = shared Set), a photo that already appeared above is not repeated: that card falls back to its generated cover (hand-picked photo or pool illustration, see src/lib/thumbs.ts).
 const dup = !!(seen && d.image && seen.has(d.image)); if (seen && d.image) seen.add(d.image);
 const portrait = !dup && /^\/photos\/cc-/.test(d.image ?? '');
-const cover = dup ? genUrl : (/^\/photos\/(kto|kc)-/.test(d.image ?? '') && genUrl) || (localCover(d.image, lang) ?? genUrl);
+// Title key art is text only: a non-drama post with a hand-picked photo shows its photo card instead.
+// No generated cover (e.g. local dev without make_covers): the picked photo or a pool illustration, never an empty sticker card.
+const keyartOnly = /^\/covers\/title-/.test(d.image ?? '') && d.category !== 'dramas' && hasPickedThumb(slug);
+const fallback = thumbPhoto(slug, d.category, d.image);
+const cover = (dup || keyartOnly ? genUrl : (/^\/photos\/(kto|kc)-/.test(d.image ?? '') && genUrl) || (localCover(d.image, lang) ?? genUrl)) ?? fallback;
 const now = process.env.SITE_NOW ? new Date(process.env.SITE_NOW) : new Date();
 const isNew = now.getTime() - d.pubDate.getTime() < 3 * 86_400_000;
 const isUpdated = !isNew && !d.live && d.updatedDate && now.getTime() - d.updatedDate.getTime() < 7 * 86_400_000;

@@ -19,6 +19,8 @@ thumb: "안녕하세요 · 수고하셨습니다"
 | **안녕하세요** | *annyeonghaseyo* | polite | almost everyone: shops, hotels, new people |
 | **안녕하십니까** | *annyeonghasimnikka* | formal | speeches, the army, TV news, very formal work |
 
+👉 Why textbook Korean can sound stiff: [Textbook Korean vs real Korean](/posts/textbook-korean-vs-real-korean/)
+
 ## 10 everyday greetings
 
 | Korean | Pronunciation | Meaning | When |
