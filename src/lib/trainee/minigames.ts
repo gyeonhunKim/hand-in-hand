@@ -17,8 +17,26 @@ export interface GameOpts {
 let AC: AudioContext | null = null;
 export function audio(): AudioContext {
   if (!AC) AC = new (window.AudioContext || (window as any).webkitAudioContext)();
-  if (AC.state === 'suspended') AC.resume();
+  if (AC.state !== 'running') { AC.resume().catch(() => {}); unlockIOS(); }
   return AC;
+}
+// iPhone: Web Audio is silent while the ring/silent switch is on, and only starts inside a real tap (click/touchend).
+// Asking for the 'playback' audio session (Safari 17+) and playing a tiny silent <audio> in the tap makes the page
+// a media player, so the game is heard like a video would be. Called from audio(), i.e. from tap handlers.
+let silent: HTMLAudioElement | null = null;
+function unlockIOS() {
+  try { const as = (navigator as any).audioSession; if (as && as.type !== 'playback') as.type = 'playback'; } catch {}
+  try {
+    if (!silent) {
+      // 0.05 s of silence, 8 kHz mono WAV
+      const n = 400, b = new Uint8Array(44 + n), v = new DataView(b.buffer), w = (o: number, t: string) => [...t].forEach((c, i) => b[o + i] = c.charCodeAt(0));
+      w(0, 'RIFF'); v.setUint32(4, 36 + n, true); w(8, 'WAVEfmt '); v.setUint32(16, 16, true); v.setUint16(20, 1, true); v.setUint16(22, 1, true);
+      v.setUint32(24, 8000, true); v.setUint32(28, 8000, true); v.setUint16(32, 1, true); v.setUint16(34, 8, true); w(36, 'data'); v.setUint32(40, n, true); b.fill(128, 44);
+      silent = new Audio(URL.createObjectURL(new Blob([b], { type: 'audio/wav' })));
+      silent.setAttribute('playsinline', ''); silent.loop = false;
+    }
+    silent.play().catch(() => {});
+  } catch {}
 }
 
 function prng(seed: number) { // mulberry32

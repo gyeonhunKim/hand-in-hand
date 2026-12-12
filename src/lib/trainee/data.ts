@@ -11,7 +11,7 @@ export const ITEMS: Item[] = [
   { id: 'set:none', slot: 'set', en: 'Mix & match', ko: '직접 코디', price: 0, style: 0 },
   { id: 'set:school', slot: 'set', g: 'f', en: 'Navy varsity & pleated skirt', ko: '네이비 바시티 & 플리츠 스커트', price: 300, style: 17, concept: 'fresh' },
 
-  { id: 'top:sky', slot: 'top', en: 'Sky varsity jacket', ko: '하늘색 바시티 재킷', price: 0, style: 3, color: '' },
+  { id: 'top:sky', slot: 'top', en: 'Starter varsity jacket', ko: '기본 바시티 재킷', price: 0, style: 3, color: '' },
   { id: 'top:white', slot: 'top', en: 'Milk white jacket', ko: '밀크 화이트 재킷', price: 60, style: 4, color: '#f3f1ee', concept: 'fresh' },
   { id: 'top:butter', slot: 'top', en: 'Butter yellow jacket', ko: '버터 옐로 재킷', price: 90, style: 5, color: '#f7d46b', concept: 'fresh' },
   { id: 'top:mint', slot: 'top', en: 'Mint jacket', ko: '민트 재킷', price: 110, style: 5, color: '#8fe0c0', concept: 'fresh' },
@@ -23,7 +23,7 @@ export const ITEMS: Item[] = [
   { id: 'top:silver', slot: 'top', en: 'Silver stage jacket', ko: '실버 무대 재킷', price: 280, style: 9, color: '#c8cfdc', concept: 'glam' },
   { id: 'top:gold', slot: 'top', en: 'Gold stage jacket', ko: '골드 무대 재킷', price: 340, style: 10, color: '#e6b93c', concept: 'glam' },
 
-  { id: 'bottom:denim', slot: 'bottom', en: 'Blue jeans', ko: '청바지', price: 0, style: 2, color: '' },
+  { id: 'bottom:denim', slot: 'bottom', en: 'Starter cargo pants', ko: '기본 카고 팬츠', price: 0, style: 2, color: '' },
   { id: 'bottom:white', slot: 'bottom', en: 'White trousers', ko: '화이트 팬츠', price: 70, style: 3, color: '#ecebe8', concept: 'fresh' },
   { id: 'bottom:beige', slot: 'bottom', en: 'Beige chinos', ko: '베이지 면바지', price: 90, style: 4, color: '#cdb08a', concept: 'fresh' },
   { id: 'bottom:black', slot: 'bottom', en: 'Black cargo', ko: '블랙 카고', price: 120, style: 5, color: '#26252c', concept: 'hip' },

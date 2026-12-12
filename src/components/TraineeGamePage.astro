@@ -18,27 +18,27 @@ const desc = tx('Free K-pop idol trainee game in your browser. Create your train
 const T = {
   dance: tx('Dance', '댄스'), vocal: tx('Vocal', '보컬'), visual: tx('Visual', '비주얼'), fans: tx('Fans', '팬'),
   stamina: tx('Stamina', '체력'), coins: tx('Coins', '코인'),
-  actVocal: tx('Vocal', '보컬 연습'), actDance: tx('Dance', '댄스 연습'), actRest: tx('Rest', '휴식'), actDress: tx('Dress up', '꾸미기'),
-  noStamina: tx('Out of stamina. Tap Rest to recover.', '체력이 없어요. 휴식을 눌러 회복해요.'),
+  actVocal: tx('Vocal', '보컬 연습'), actDance: tx('Dance', '댄스 연습'), actRest: tx('Rest', '휴식'), actDress: tx('Styling', '스타일링'),
+  noStamina: tx('Zero stamina. Even idols need to lie on the floor for a bit. Tap Rest.', '체력 0. 아이돌도 가끔은 바닥이랑 한 몸이 돼야 해요. 휴식을 눌러요.'),
   nextIn: tx('+1 in {m}:{s}', '{m}:{s} 후 +1'),
   restOk: tx('Ready', '가능'), restIn: tx('{m} min', '{m}분'),
-  restDone: tx('Good nap! Stamina +{n}', '꿀잠! 체력 +{n}'),
-  restWait: tx('You just rested. Next nap in {m} min. Or have an energy drink: +1 stamina for {p} coins ({left} left today).', '방금 쉬었어요. {m}분 뒤에 또 쉴 수 있어요. 아니면 에너지 드링크: 코인 {p}개로 체력 +1 (오늘 {left}개 남음).'),
-  drinkBuy: tx('Drink it', '마시기'), drinkNone: tx('No more drinks today. Come back tomorrow!', '오늘 드링크는 다 마셨어요. 내일 또!'),
-  drinkFull: tx('Your stamina is already full.', '체력이 이미 가득이에요.'),
+  restDone: tx('Power nap complete. Stamina +{n}', '연습실 구석 10분 쪽잠 완료. 체력 +{n}'),
+  restWait: tx('You just napped. The manager is watching. Next nap in {m} min, or bribe yourself with an energy drink: +1 stamina for {p} coins ({left} left today).', '방금 잤잖아요. 실장님이 보고 있어요. {m}분 뒤에 또 잘 수 있어요. 아니면 에너지 드링크로 버티기: 코인 {p}개에 체력 +1 (오늘 {left}개 남음).'),
+  drinkBuy: tx('Drink it', '마시기'), drinkNone: tx('Three cans a day is the limit. Your heart says thank you. See you tomorrow.', '하루 세 캔이 한계예요. 심장이 고마워할 거예요. 내일 봐요.'),
+  drinkFull: tx('Stamina’s already full. Go practise, no excuses.', '체력 이미 꽉 찼어요. 핑계 대지 말고 연습하러 가요.'),
   levelUp: tx('Level up! Lv.{n}', '레벨 업! Lv.{n}'),
-  levelGift: tx('Stamina refilled and +{c} coins.', '체력 가득 + 코인 {c}개.'),
-  unlocked: tx('New in the wardrobe: {x}', '옷장에 새 옷: {x}'),
+  levelGift: tx('Stamina refilled, +{c} coins. The coach almost smiled.', '체력 풀충전, 코인 +{c}. 코치님이 웃을 뻔했어요.'),
+  unlocked: tx('The stylist unlocked: {x}', '스타일리스트 실장님이 풀어 준 옷: {x}'),
   missionsT: tx('Today’s missions', '오늘의 미션'),
-  missions: { play3: tx('Practise 3 times', '연습 3번 하기'), vocal2: tx('Vocal practice twice', '보컬 연습 2번'), dance2: tx('Dance practice twice', '댄스 연습 2번'), gradeA: tx('Get an A or S once', 'A 이상 받기'), rest1: tx('Take a rest', '휴식 1번'), dress1: tx('Change your outfit', '옷 갈아입기'), play5: tx('Practise 5 times', '연습 5번 하기') },
-  claim: tx('Claim', '받기'), claimed: tx('Done', '완료'), allDone: tx('All missions done! Bonus +{c} coins', '미션 올클! 보너스 코인 +{c}'),
+  missions: { play3: tx('Practise 3 times (the bare minimum)', '연습 3번 (최소한의 양심)'), vocal2: tx('2 vocal sessions, no lip-syncing', '보컬 연습 2번, 립싱크 금지'), dance2: tx('2 dance sessions', '댄스 연습 2번'), gradeA: tx('Get an A or S. Make the coach nod', 'A 이상 받기, 코치님 끄덕이게'), rest1: tx('Take a nap (it’s a mission, so it counts)', '낮잠 1번 (미션이니까 당당하게)'), dress1: tx('Change outfits for no reason', '이유 없이 옷 갈아입기'), play5: tx('Practise 5 times. Main character energy', '연습 5번, 주인공 서사 쌓기') },
+  claim: tx('Claim', '받기'), claimed: tx('Done', '완료'), allDone: tx('All three done. Overachiever bonus +{c} coins', '미션 올클. 갓생 보너스 코인 +{c}'),
   mReward: tx('+{c} coins · +{x} XP', '코인 +{c} · 경험치 +{x}'),
-  attend: tx('Day {d} of training! Here’s today’s gift: +{c} coins.', '연습생 {d}일째! 오늘의 출석 선물: 코인 +{c}.'),
+  attend: tx('Day {d} at the agency. Still here, still dreaming. Attendance bonus: +{c} coins.', '연습생 {d}일째. 아직 안 도망갔네요. 출석 보너스: 코인 +{c}.'),
   dayN: tx('Day {d}', 'D+{d}'),
   goalEval: tx('Next goal: monthly evaluation → {r}', '다음 목표: 월말 평가 → {r}'),
   goalReady: tx('Ready! Take the evaluation', '준비 완료! 평가 받기'),
-  goalNot: tx('Keep training', '계속 연습하기'),
-  fanArrive: tx('Your first fan came to the practice room! “I’ll always support you!”', '첫 팬이 연습실에 찾아왔어요! “항상 응원할게요!”'),
+  goalNot: tx('Not yet. The mirror is waiting', '아직이에요. 거울이 기다려요'),
+  fanArrive: tx('Someone made a fan account for you. 1 follower, 100% loyalty. “I saw you first, remember that.”', '누가 내 홈마 계정을 팠어요. 팔로워 1명, 충성도 100%. “내가 제일 먼저 알아본 거 잊지 마.”'),
   pickSong: tx('Pick a song', '곡 고르기'),
   locked: tx('Unlocks at {r}', '{r}부터'),
   best: tx('Best {n}%', '최고 {n}%'),
@@ -55,7 +55,7 @@ const T = {
   gain: tx('+{n} {stat}', '{stat} +{n}'), gainCoins: tx('+{n} coins', '코인 +{n}'), gainFans: tx('+{n} fans', '팬 +{n}'),
   mastery: tx('Song mastery', '곡 숙련도'), masteryBonus: tx('mastery bonus +{n}', '숙련 보너스 +{n}'),
   again: tx('Again', '한 번 더'), done: tx('Done', '확인'),
-  grades: { S: tx('Amazing! The coach is clapping.', '대박! 코치님이 박수 쳐요.'), A: tx('Great work. That was clean.', '잘했어요. 깔끔했어요.'), B: tx('Not bad. A few more tries and you’ve got it.', '나쁘지 않아요. 몇 번만 더 하면 돼요.'), C: tx('Keep practising, you’ll get there.', '계속 연습하면 늘어요.') },
+  grades: { S: tx('The coach put her phone down. That’s a first.', '코치님이 폰을 내려놨어요. 처음 있는 일이에요.'), A: tx('Clean. Someone is going to clip that.', '깔끔해요. 누가 이거 숏폼으로 따 가겠는데요.'), B: tx('Fine. “Fine” doesn’t debut, though.', '괜찮아요. 근데 괜찮은 걸로는 데뷔 못 해요.'), C: tx('We don’t talk about this take. Again.', '이 테이크는 없던 걸로 해요. 다시.') },
   wardrobe: tx('Wardrobe', '옷장'),
   slots: { set: tx('Outfit sets', '세트 의상'), top: tx('Jacket', '재킷'), bottom: tx('Pants', '바지'), shoes: tx('Shoes', '신발'), acc: tx('Accessory', '액세서리') },
   buy: tx('Buy {n}', '{n} 구매'), wear: tx('Wear', '입기'), wearing: tx('Wearing', '착용 중'), owned: tx('Owned', '보유'),
@@ -84,10 +84,10 @@ const T = {
   nameNeeded: tx('Pick a stage name first.', '예명을 먼저 정해 주세요.'),
   npc: { manager: tx('Manager Yoon', '윤 실장'), dance: tx('Coach Mina', '미나 코치'), vocal: tx('Coach Seo', '서 코치'), ceo: tx('CEO Park', '박 대표'), hana: tx('Hana (trainee)', '하나 (연습생)'), jun: tx('Jun (trainee, vocal)', '준 (동기 · 보컬)'), rio: tx('Rio (trainee, dance)', '리오 (동기 · 댄스)'), yuna: tx('Yuna (trainee, rap)', '유나 (동기 · 랩)'), fan: tx('Bomi (fan no. 1)', '보미 (팬 1호)') },
   intro: [
-    tx('Welcome to KChingu Entertainment, {n}! You passed the audition. I’m Manager Yoon.', 'KChingu 엔터테인먼트에 온 걸 환영해요, {n}! 오디션 합격이에요. 나는 윤 실장.'),
-    tx('From today you’re a trainee. Practise dance and vocals in the practice room. Every session costs a little stamina.', '오늘부터 연습생이에요. 연습실에서 댄스랑 보컬을 연습해요. 연습할 때마다 체력이 조금 들어요.'),
-    tx('Practice earns coins and XP. Level up to unlock outfits, and a good look raises your Visual.', '연습하면 코인과 경험치가 쌓여요. 레벨이 오르면 새 옷이 열리고, 예쁘게 입으면 비주얼이 올라가요.'),
-    tx('When you’re ready, take the monthly evaluation (the goal card below). Pass three and… we’ll talk about your debut. 😉', '준비되면 아래 목표 카드에서 월말 평가를 받아요. 세 번 통과하면… 데뷔 얘기를 해 봐요. 😉'),
+    tx('{n}? Welcome to KChingu Entertainment. You passed the audition, which 3,000 people didn’t. I’m Manager Yoon.', '{n} 씨? KChingu 엔터테인먼트에 온 걸 환영해요. 3,000명 떨어진 오디션 붙은 거예요. 나는 윤 실장.'),
+    tx('The rules: practise vocals and dance, every session costs stamina, and the monthly evaluation is not a suggestion.', '규칙: 보컬이랑 댄스 연습하고, 연습마다 체력 들고, 월말 평가는 선택이 아니에요.'),
+    tx('Practice pays in coins and XP. Level up and the stylist opens more of the closet. Looking good is part of the job.', '연습하면 코인이랑 경험치가 쌓여요. 레벨이 오르면 스타일리스트가 옷장을 더 열어 줘요. 잘 입는 것도 일이에요.'),
+    tx('Pass three evaluations and the CEO calls you in. Fail and… well, there’s always next month.', '평가 세 번 통과하면 대표님이 불러요. 떨어지면… 뭐, 다음 달도 있으니까요.'),
   ],
   coachDance: tx('Arrows fall on the beat. Tap when they touch the line. Same song, same steps: practise and you’ll remember them!', '박자에 맞춰 화살표가 떨어져요. 선에 닿을 때 눌러요. 같은 곡은 같은 안무라서 연습할수록 외워져요!'),
   coachVocal: tx('Hold to raise your voice, let go to lower it. Stay on the line and you’ll sound great.', '누르면 음이 올라가고 떼면 내려가요. 선 위에 머물면 노래가 예쁘게 나와요.'),
@@ -95,7 +95,7 @@ const T = {
     tx('Passed! From today you’re {r}. The judges loved your stage.', '합격! 오늘부터 {r}예요. 심사위원들이 무대를 마음에 들어 했어요.'),
     tx('New songs are open in the practice room. Keep it up!', '연습실에 새 곡이 열렸어요. 계속 힘내요!'),
   ],
-  evalFail: tx('{t}%… so close. You need 70%. Practise a bit more and try again, no stamina needed.', '{t}%… 아까워요. 70%가 필요해요. 조금 더 연습하고 다시 도전해요. 체력은 안 들어요.'),
+  evalFail: tx('{t}%. The judges said “hmm”. You need 70%. Retry any time, no stamina needed, no one has to know.', '{t}%. 심사위원들이 “음…” 했어요. 70%가 필요해요. 체력 없이 바로 재도전 가능, 아무도 몰라요.'),
   ceo: [
     tx('{n}, sit down. I watched your evaluation. You’re in the debut team.', '{n}, 앉아요. 평가 영상 봤어요. 데뷔조 확정이에요.'),
     tx('Before we plan your debut, tell me: what kind of artist do you want to be?', '데뷔 준비 전에 하나만 물을게요. 어떤 아티스트가 되고 싶어요?'),
@@ -105,7 +105,7 @@ const T = {
     tx('Psst, the same song always has the same steps. Practise one until you get 3 stars, then the mastery bonus kicks in.', '쉿, 같은 곡은 안무가 항상 똑같대. 별 3개 될 때까지 한 곡만 파면 숙련 보너스가 붙어.'),
     tx('The notice board says this month’s concept. Wear matching items for the evaluation, it adds points!', '게시판에 이번 달 콘셉트가 붙어 있어. 평가 때 콘셉트 맞는 옷 입으면 점수 더 받아!'),
     tx('Coach Mina says higher dance stats make the timing a little easier. Vocal stats work the same for pitch.', '미나 코치님이 그러는데 댄스 스탯이 높으면 타이밍 판정이 조금 넉넉해진대. 보컬도 음정 판정이 그렇고.'),
-    tx('Free coins at the convenience store every day. I never skip it. 🍙', '편의점에서 매일 코인 선물 줘. 나는 절대 안 빼먹어. 🍙'),
+    tx('Show up every day. The attendance bonus grows, and the manager notices who’s always here. 👀', '매일 출석해. 보너스도 커지고, 실장님이 누가 맨날 오는지 다 봐. 👀'),
     tx('I practised until 3 a.m. yesterday… Don’t be like me, stamina comes back on its own. 😴', '어제 새벽 3시까지 연습했어… 나처럼 하지 마. 체력은 알아서 차.'),
   ],
   me: { intro: tx('Thank you! I’ll work really hard!', '감사합니다! 정말 열심히 할게요!'), pass: tx('I did it!! Thank you!', '해냈다!! 감사합니다!'), fail: tx('Ah… I’ll practise more.', '아… 더 연습할게요.'), ceo: tx('Really?! Me?!', '정말요?! 제가요?!') },
@@ -126,6 +126,26 @@ const T = {
       tx('Let’s debut together. Promise! 🤙', '우리 같이 데뷔하자. 약속! 🤙'),
     ],
   },
+  // variety-show caption meme: "나는 이럴 때 이런 선택을 해버려" (in times like this, I just choose this)
+  meme: {
+    vocal: tx('Times like this? I choose… the high note. 🎤', '나는 이럴 때 고음을 선택해버려 🎤'),
+    dance: tx('Times like this? I choose… to dance it out. 💃', '나는 이럴 때 춤을 선택해버려 💃'),
+    rest: tx('Times like this? I choose… a nap instead of practice. 😴', '나는 이럴 때 연습 대신 낮잠을 선택해버려 😴'),
+    dress: tx('Times like this? I choose… shopping. 🛍️', '나는 이럴 때 쇼핑을 선택해버려 🛍️'),
+    drink: tx('Times like this? I choose… an energy drink. 🥤', '나는 이럴 때 에너지 드링크를 선택해버려 🥤'),
+    tired: tx('Out of stamina? I choose… to lie on the floor. 🫠', '체력이 없을 땐 바닥에 눕는 걸 선택해버려 🫠'),
+    friend: tx('Times like this? I choose… gossip with my friend. 💬', '나는 이럴 때 수다를 선택해버려 💬'),
+    level: tx('Level up? I choose… to show off. ✨', '레벨 업 하면 자랑을 선택해버려 ✨'),
+  },
+  fanTalk: [
+    tx('the 0:47 fancam lives rent free in my head', '직캠 0:47초 내 머릿속에 월세 안 내고 살아요'),
+    tx('agency, please promote my trainee properly', '소속사 일 안 하냐 우리 애 홍보 좀'),
+    tx('mom, I found my bias (they’re a trainee)', '엄마 나 최애 생겼어 (연습생임)'),
+    tx('debut when?? I’m begging', '데뷔 언제 해요 제발'),
+    tx('this visual can’t be real', '비주얼 실화냐 CG 아니냐'),
+    tx('practised until 2am again… please sleep', '또 새벽 2시까지 연습했대 제발 자'),
+  ],
+  memeCard: tx('my choice today', '오늘의 선택'),
   friendGift: tx('{n} dropped by! +{c} coins', '{n} 놀러 왔다! 코인 +{c}'),
   away: tx('While you were away, {n} kept practising on their own. +{x} XP', '자리 비운 동안 {n} 혼자 자습했어요. 경험치 +{x}'),
   streak: tx('{s} days in a row!', '{s}일 연속 출석!'),
@@ -202,6 +222,7 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
           <div class="tg-aura" data-aura aria-hidden="true"><i></i><i></i><i></i></div>
           <div class="tg-hero" data-hero></div>
           <div class="tg-bubble" data-bubble hidden></div>
+          <div class="tg-cap" data-cap hidden></div>
         </div>
         <div class="tg-stats">
           <div class="tg-bar"><span>🎤 {T.vocal}</span><i><b data-bar="vocal"></b></i><em data-val="vocal"></em></div>
@@ -281,7 +302,7 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
     coins: number; vocal: number; dance: number; fans: number; rank: number;
     stamina: number; stAt: number; drinkDay: string; drinks: number; giftDay: string;
     best: Record<string, number>; plays: number; debut?: 'group' | 'coed' | 'solo'; muted?: boolean;
-    lv?: number; xp?: number; days?: number; restAt?: number; day?: Day; fanMet?: boolean; streak?: number; seenAt?: number; friendDay?: string;
+    lv?: number; xp?: number; meme?: string; days?: number; restAt?: number; day?: Day; fanMet?: boolean; streak?: number; seenAt?: number; friendDay?: string;
   }
   let S: Save | null = null;
   const save = () => { try { if (S) { S.seenAt = Date.now(); localStorage.setItem(KEY, JSON.stringify(S)); } } catch {} };
@@ -321,7 +342,8 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
   }
   // NPC sprites: plain file first, swapped for the crisp 4x version once it's ready (same look as the player)
   const npcImg = (who: string, frame: string) => { const src = `/game/trainee/sprites/${who}-${frame}.png`; crisp(src).then((u) => document.querySelectorAll<HTMLImageElement>(`img[data-npc="${who}-${frame}"]`).forEach((i) => { i.src = u; })); return `<img class="px" data-npc="${who}-${frame}" src="${src}" alt="">`; };
-  const MOOD: Record<string, Frame> = { smile: 'face0', plain: 'face1', worried: 'face1', happy: 'face2', wow: 'face2', tired: 'face3' };
+  // face frames on the sheet: smile, serious, surprised, laughing
+  const MOOD: Record<string, Frame> = { smile: 'face0', plain: 'face1', worried: 'face1', tired: 'face1', wow: 'face2', happy: 'face3' };
   const NPC: Record<string, string> = { manager: '👔', dance: '💃', vocal: '🎙️', ceo: '🏢' };
   const FACES = { smile: 'face0', serious: 'face1', wow: 'face2', happy: 'face3' };
   const NPCFACE: Record<string, Record<string, string>> = { hana: FACES, fan: FACES, jun: FACES, rio: FACES, yuna: FACES };
@@ -368,11 +390,20 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
   // ---------- sheet (overlay) ----------
   const ov = $('[data-ov]'), sheet = $('[data-sheet]');
   function openSheet(html: string) { sheet.classList.remove('wide'); sheet.innerHTML = `<button type="button" class="tg-x" data-x aria-label="${T.close}">✕</button>${html}`; ov.hidden = false; document.body.classList.add('tg-lock'); $('[data-x]', sheet).onclick = closeSheet; }
-  function closeSheet() { ov.hidden = true; sheet.innerHTML = ''; document.body.classList.remove('tg-lock'); }
+  let capNext = '';
+  function closeSheet() { ov.hidden = true; sheet.innerHTML = ''; document.body.classList.remove('tg-lock'); if (capNext) { cap(capNext); capNext = ''; } }
   ov.addEventListener('click', (e) => { if (e.target === ov) closeSheet(); });
   function toast(msg: string) {
     const t = document.createElement('div'); t.className = 'tg-toast'; t.textContent = msg; document.body.append(t);
     setTimeout(() => t.classList.add('out'), 2200); setTimeout(() => t.remove(), 2700);
+  }
+  let capT = 0;
+  // variety-show style subtitle under the trainee (the 'I just choose this' meme); the last one goes on the share card
+  function cap(key: string) {
+    const c = $('[data-cap]'), t = T.meme[key]; if (!t) return;
+    c.hidden = true; void c.offsetWidth; c.textContent = t; c.hidden = false;
+    clearTimeout(capT); capT = window.setTimeout(() => { c.hidden = true; }, 3200);
+    if (S) { S.meme = key; save(); }
   }
   let bubbleT = 0;
   function bubble(msg: string, ms = 2600) { const b = $('[data-bubble]'); b.textContent = msg; b.hidden = false; clearTimeout(bubbleT); bubbleT = window.setTimeout(() => { b.hidden = true; }, ms); }
@@ -469,7 +500,7 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
     save(); render();
     for (const lv of ups) {
       const fresh = ITEMS.filter((i) => (!i.g || i.g === S!.g) && i.price && itemLevel(i) === lv).map((i) => nm(i));
-      sfx('level'); const hero = $('[data-hero]'); hero.classList.add('lvup'); paint(hero, 'act0'); setTimeout(() => { hero.classList.remove('lvup'); paint(hero, 'front0'); }, 1800);
+      sfx('level'); cap('level'); const hero = $('[data-hero]'); hero.classList.add('lvup'); paint(hero, 'act0'); setTimeout(() => { hero.classList.remove('lvup'); paint(hero, 'front0'); }, 1800);
       await dialog([{ who: 'me', text: `🎉 ${fmt(T.levelUp, { n: lv })} ${fmt(T.levelGift, { c: LEVEL_COINS })}${fresh.length ? ' ' + fmt(T.unlocked, { x: fresh.slice(0, 3).join(', ') }) : ''}`, mood: 'happy' }]);
     }
   }
@@ -480,14 +511,14 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
   async function practice(game: 'dance' | 'vocal') {
     if (!S) return;
     try { audio(); } catch {} // unlock sound inside the tap (iOS)
-    tickStamina(); if (S.stamina <= 0) { sfx('no'); bubble(T.noStamina); paint($('[data-hero]'), 'face3'); setTimeout(() => paint($('[data-hero]'), 'front0'), 1500); return; }
-    const song = songFor(game);
+    tickStamina(); if (S.stamina <= 0) { sfx('no'); cap('tired'); bubble(T.noStamina); paint($('[data-hero]'), 'front3'); setTimeout(() => paint($('[data-hero]'), 'front0'), 1500); return; }
+    const song = songFor(game); cap(game);
     const seen = Object.keys(S.best).some((id) => SONGS.find((x) => x.id === id)?.game === game);
     if (!seen) await dialog([{ who: game, text: game === 'dance' ? T.coachDance : T.coachVocal }]);
     play(song, false);
   }
 
-  const DANCE: Frame[] = ['act1', 'act0', 'front1', 'act1', 'act2', 'front3'];
+  const DANCE: Frame[] = ['act2', 'act0', 'act1', 'act2', 'act3', 'front2'];
   async function play(song: Song, evalMode: boolean) {
     if (!S) return;
     try { audio(); } catch {}
@@ -532,7 +563,7 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
         <li class="up">🪙 <b>${esc(fmt(T.gainCoins, { n: coins }))}</b> · 💗 <b>${esc(fmt(T.gainFans, { n: fans }))}</b></li>
       </ul>
       <p class="tg-row"><button type="button" class="tg-cta sm" data-again>🔁 ${esc(T.again)} ❤️1</button><button type="button" data-ok>${esc(T.done)}</button></p>`);
-    paint($('[data-res-av]', sheet), g === 'S' || g === 'A' ? 'act1' : g === 'B' ? 'act0' : 'face3');
+    paint($('[data-res-av]', sheet), g === 'S' || g === 'A' ? 'act1' : g === 'B' ? 'act0' : 'face1');
     const after = async () => {
       await addXp(xp);
       if (!S!.fanMet && hadFans < 30 && S!.fans >= 30) { S!.fanMet = true; save(); render(); await dialog([{ who: 'fan', text: T.fanArrive, mood: 'happy' }, { who: 'me', text: T.me.pass, mood: 'happy' }]); }
@@ -549,7 +580,7 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
     if (left <= 0) {
       if (S.stamina >= STAMINA_MAX) { bubble(T.drinkFull); return; }
       S.stamina = Math.min(STAMINA_MAX, S.stamina + REST_GAIN); S.restAt = Date.now(); day().rest++; save();
-      const hero = $('[data-hero]'); hero.classList.add('nap'); paint(hero, 'face3');
+      cap('rest'); const hero = $('[data-hero]'); hero.classList.add('nap'); paint(hero, 'front3'); // eyes closed
       setTimeout(() => { hero.classList.remove('nap'); paint(hero, 'front0'); sfx('pop'); bubble(fmt(T.restDone, { n: REST_GAIN })); }, 1600);
       render(); return;
     }
@@ -559,7 +590,7 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
     sheet.querySelector<HTMLElement>('[data-drink]')?.addEventListener('click', () => {
       if (S!.stamina >= STAMINA_MAX) { toast(T.drinkFull); return; }
       if (S!.coins < DRINK_PRICE) { toast(T.notEnough); return; }
-      S!.coins -= DRINK_PRICE; S!.stamina++; S!.drinks++; save(); closeSheet(); sfx('coin'); toast('❤️ +1'); render();
+      S!.coins -= DRINK_PRICE; S!.stamina++; S!.drinks++; save(); closeSheet(); sfx('coin'); cap('drink'); toast('❤️ +1'); render();
     });
   }
 
@@ -597,7 +628,7 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
         }
         S!.outfit[it.slot] = it.id.split(':')[1];
         if (['top', 'bottom', 'shoes'].includes(it.slot)) S!.outfit.set = 'none'; // picking a piece goes back to mix & match
-        day().dress++; save(); render2(); render();
+        day().dress++; capNext = 'dress'; save(); render2(); render();
       });
     };
     openSheet(''); sheet.classList.add('wide'); render2();
@@ -613,7 +644,7 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
       S.friendDay = today(); S.coins += FRIEND_GIFT; save(); render();
       sfx('gift'); toast(fmt(T.friendGift, { n: T.npc[fr].split(' ')[0], c: FRIEND_GIFT }));
     }
-    const hb = $('[data-hana]'); hb.innerHTML = npcImg(fr, 'front3'); setTimeout(() => { hb.innerHTML = npcImg(fr, 'front0'); }, 1400);
+    cap('friend'); const hb = $('[data-hana]'); hb.innerHTML = npcImg(fr, 'front3'); setTimeout(() => { hb.innerHTML = npcImg(fr, 'front0'); }, 1400);
     await dialog([{ who: fr, text: tip, mood: tipI % 2 ? 'smile' : 'happy' }]);
   }
   function cafe() {
@@ -693,7 +724,7 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
     const W = 1080, H = 1350, cv = document.createElement('canvas'); cv.width = W; cv.height = H;
     const x = cv.getContext('2d')!, font = getComputedStyle(document.body).fontFamily;
     const f = (w: number, px: number) => `${w} ${px}px ${font}`;
-    const bg = await loadImg('/game/trainee/practice.webp');
+    const bg = await loadImg('/game/trainee/practice2.webp');
     try { const sc = Math.max(W / bg.width, 900 / bg.height); x.drawImage(bg, (W - bg.width * sc) / 2, 60, bg.width * sc, bg.height * sc); } catch {}
     const g = x.createLinearGradient(0, 0, 0, H); g.addColorStop(0, 'rgba(59,29,79,.55)'); g.addColorStop(0.62, 'rgba(59,29,79,.25)'); g.addColorStop(0.7, '#3b1d4f'); g.addColorStop(1, '#2a1238');
     x.fillStyle = g; x.fillRect(0, 0, W, H);
@@ -707,6 +738,11 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
     x.fillText(`Lv.${S.lv} · ${S.debut ? fmt(T.imgDebut, { p: pathName(S.debut) }) : nm(RANKS[S.rank])}`, W / 2, 1075);
     x.font = f(800, 40); x.fillStyle = '#fff';
     x.fillText(`🎤 ${S.vocal}   💃 ${S.dance}   ✨ ${visual()}   💗 ${S.fans}`, W / 2, 1150);
+    const mm = S.meme && T.meme[S.meme];
+    if (mm) { // variety-show subtitle: yellow with a thick dark outline
+      let mp = 50; x.font = f(900, mp); while (x.measureText(mm).width > W - 80 && mp > 26) { mp -= 2; x.font = f(900, mp); }
+      x.lineJoin = 'round'; x.lineWidth = mp / 5; x.strokeStyle = '#2a1238'; x.strokeText(mm, W / 2, 1228); x.fillStyle = '#ffe14d'; x.fillText(mm, W / 2, 1228);
+    }
     x.font = f(800, 36); x.fillStyle = '#ffd1e6'; x.fillText('kchingu.net/kpop-trainee', W / 2, H - 60);
     return new Promise((res) => cv.toBlob(res, 'image/png'));
   }
@@ -748,6 +784,11 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
     ]);
   });
 
+  // now and then a fan comment floats over the stage (once there are fans)
+  setInterval(() => {
+    if (!S || S.fans < 10 || $('[data-world]').hidden || !ov.hidden || !$('[data-play]').hidden || !$('[data-dlg]').hidden || !$('[data-bubble]').hidden) return;
+    bubble(`💬 ${T.fanTalk[Math.floor(Math.random() * T.fanTalk.length)]}`, 3500);
+  }, 22000);
   function showWorld() { $('[data-setup]').hidden = true; $('[data-world]').hidden = false; render(); }
   function showSetup() { $('[data-world]').hidden = true; $('[data-setup]').hidden = false; renderSetup(); }
 
@@ -759,8 +800,11 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
   $('[data-snd]').addEventListener('click', () => { if (!S) return; S.muted = !S.muted; save(); setMuted(S.muted); if (!S.muted) { startMusic(); sfx('pop'); } renderHud(); });
   // BGM starts with the first tap on the game (browsers block sound before that) and pauses in the background
   const musicOk = () => !!S && !S.muted && $('[data-play]').hidden && !$('[data-world]').hidden;
-  $('[data-world]').addEventListener('pointerdown', () => { if (musicOk()) startMusic(); });
-  $('[data-dlg]').addEventListener('pointerdown', () => { if (musicOk()) startMusic(); });
+  // click / touchend count as a real tap on iPhone (pointerdown doesn't, so audio stayed locked there)
+  for (const ev of ['click', 'touchend'] as const) {
+    $('[data-world]').addEventListener(ev, () => { if (musicOk()) startMusic(); }, { passive: true });
+    $('[data-dlg]').addEventListener(ev, () => { if (musicOk()) startMusic(); }, { passive: true });
+  }
   document.addEventListener('visibilitychange', () => { if (document.hidden) stopMusic(); else if (musicOk() && (navigator as any).userActivation?.hasBeenActive) startMusic(); });
   $<HTMLButtonElement>('[data-share-me]').addEventListener('click', () => cafe());
   let resetArm = 0;
@@ -824,7 +868,7 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
   .tg-coin { white-space: nowrap; }
   .tg-snd { border: 0; background: rgba(255,255,255,.15); color: #fff; border-radius: 8px; padding: 2px 6px; }
   /* main screen: one stage with the trainee in the middle */
-  .tg-stage { position: relative; height: clamp(250px, 62vw, 340px); background: url(/game/trainee/practice-px.webp) 50% 60% / cover; image-rendering: pixelated; overflow: hidden; }
+  .tg-stage { position: relative; height: clamp(250px, 62vw, 340px); background: url(/game/trainee/practice2.webp) 50% 100% / cover; overflow: hidden; }
   .tg-stage::after { content: ''; position: absolute; inset: 0; background: linear-gradient(rgba(255,255,255,.05) 40%, rgba(59,29,79,.35)); pointer-events: none; }
   .tg-lvbox { position: absolute; z-index: 3; left: 10px; top: 10px; display: grid; grid-template-columns: auto 90px; grid-template-rows: auto auto; column-gap: 7px; align-items: center; padding: 6px 10px; border-radius: 14px; background: rgba(255,255,255,.92); box-shadow: 0 2px 8px rgba(0,0,0,.18); color: #3b1d4f; }
   .tg-lvbox > b { grid-row: span 2; font-size: 1.15rem; font-weight: 900; color: #c2186f; }
@@ -872,6 +916,9 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
   .tg-hana.gift::after { content: "🎁"; position: absolute; right: -18%; top: 2%; font-size: 1.3rem; animation: tg-idle 1.2s ease-in-out infinite; }
   .tg-bubble { position: absolute; z-index: 4; left: 50%; top: 14%; transform: translateX(-50%); max-width: 78%; padding: 8px 12px; border-radius: 14px; background: #fff; color: #3b1d4f; font-weight: 800; font-size: .85rem; text-align: center; box-shadow: 0 3px 10px rgba(0,0,0,.25); }
   .tg-bubble[hidden] { display: none; }
+  .tg-cap { position: absolute; z-index: 5; left: 50%; bottom: 4%; transform: translateX(-50%); width: max-content; max-width: 94%; padding: 0 6px; text-align: center; font-weight: 900; font-size: clamp(.95rem, 4.4vw, 1.25rem); line-height: 1.25; color: #ffe14d; -webkit-text-stroke: 5px #2a1238; paint-order: stroke fill; text-shadow: 0 3px 0 #2a1238; letter-spacing: -.02em; animation: tg-cap .35s cubic-bezier(.2,1.6,.4,1); pointer-events: none; }
+  .tg-cap[hidden] { display: none; }
+  @keyframes tg-cap { from { transform: translateX(-50%) scale(.4) rotate(-4deg); opacity: 0; } }
   .tg-stats { padding: 10px 14px 2px; }
   .tg-bar { display: grid; grid-template-columns: 5.8em 1fr 2.4em; align-items: center; gap: 6px; margin: 4px 0; font-size: .85rem; font-weight: 700; }
   .tg-bar i { height: 10px; border-radius: 99px; background: var(--bg2, #eee); overflow: hidden; }
@@ -995,5 +1042,5 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
   .tg-info, .tg-faq { margin-top: 26px; }
   .tg-faq details { border-bottom: 1px solid var(--line); padding: 8px 0; }
   .tg-faq summary { font-weight: 700; cursor: pointer; }
-  @media (prefers-reduced-motion: reduce) { .tg-hero :global(img), .tg-hana.gift::after, .tg-missions :global(li > button), .tg-hero.lvup, .tg-aura i, .tg-aura::before, .tg-fanspr :global(em) { animation: none; } }
+  @media (prefers-reduced-motion: reduce) { .tg-hero :global(img), .tg-hana.gift::after, .tg-missions :global(li > button), .tg-hero.lvup, .tg-aura i, .tg-aura::before, .tg-fanspr :global(em), .tg-cap { animation: none; } }
 </style>
