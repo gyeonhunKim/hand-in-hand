@@ -1,15 +1,53 @@
 // Game data for /kpop-trainee/ (K-pop trainee simulator v1): outfit items, songs, ranks.
 // Names are { en, ko }; other languages fall back to en. Song titles are our own, made up for the game (not real songs).
 
-export type Slot = 'set' | 'top' | 'bottom' | 'shoes' | 'acc';
+export type Slot = 'set' | 'hair' | 'top' | 'bottom' | 'shoes' | 'acc';
 export type Concept = 'fresh' | 'hip' | 'glam';
 // color = recolour target on the owner's pixel character ('' = the original sheet colours). price 0 = owned from the start.
+// slot 'set' with id fbN / mbN = new-style outfit: a bald body (sprites/{g}-bN.png) that wears a hairstyle from slot 'hair' (sprites/{g}-hairN.png).
 // slot 'set' = a full outfit drawn by the owner (own sprite frames: sprites/{g}-{id}-{frame}.png); it replaces jacket, pants and shoes. g = only for that trainee.
 export interface Item { id: string; slot: Slot; en: string; ko: string; price: number; style: number; color?: string; concept?: Concept; g?: 'f' | 'm' }
 
 export const ITEMS: Item[] = [
   { id: 'set:none', slot: 'set', en: 'Mix & match', ko: '직접 코디', price: 0, style: 0 },
   { id: 'set:school', slot: 'set', g: 'f', en: 'Navy varsity & pleated skirt', ko: '네이비 바시티 & 플리츠 스커트', price: 300, style: 17, concept: 'fresh' },
+  { id: 'set:fb1', slot: 'set', g: 'f', en: 'White crop top & black skirt', ko: '화이트 크롭 & 블랙 스커트', price: 0, style: 6, concept: 'fresh' },
+  { id: 'set:fb2', slot: 'set', g: 'f', en: 'Black crop & wristbands', ko: '블랙 크롭 & 손목밴드', price: 120, style: 8, concept: 'hip' },
+  { id: 'set:fb3', slot: 'set', g: 'f', en: 'Black crop & pink skirt', ko: '블랙 크롭 & 핑크 스커트', price: 150, style: 9, concept: 'fresh' },
+  { id: 'set:fb4', slot: 'set', g: 'f', en: 'Black tee & pleated skirt', ko: '블랙 티 & 플리츠 스커트', price: 160, style: 9, concept: 'hip' },
+  { id: 'set:fb5', slot: 'set', g: 'f', en: 'White crop & pink skirt', ko: '화이트 크롭 & 핑크 스커트', price: 120, style: 8, concept: 'fresh' },
+  { id: 'set:fb6', slot: 'set', g: 'f', en: 'Logo crop & navy skirt', ko: '로고 크롭 & 네이비 스커트', price: 180, style: 10, concept: 'fresh' },
+  { id: 'set:fb7', slot: 'set', g: 'f', en: 'White tee & black skirt', ko: '화이트 티 & 블랙 스커트', price: 100, style: 7, concept: 'fresh' },
+  { id: 'set:fb8', slot: 'set', g: 'f', en: 'Black crop & knee socks', ko: '블랙 크롭 & 니삭스', price: 200, style: 11, concept: 'hip' },
+  { id: 'set:fb9', slot: 'set', g: 'f', en: 'Pink pinafore', ko: '핑크 멜빵 원피스', price: 260, style: 13, concept: 'glam' },
+  { id: 'set:fb10', slot: 'set', g: 'f', en: 'Heart tee & black skirt', ko: '하트 티 & 블랙 스커트', price: 240, style: 12, concept: 'glam' },
+  { id: 'set:fb11', slot: 'set', g: 'f', en: 'White vest set', ko: '화이트 베스트 세트', price: 300, style: 14, concept: 'glam' },
+  { id: 'set:fb12', slot: 'set', g: 'f', en: 'Pink layers & knee socks', ko: '핑크 레이어드 & 니삭스', price: 340, style: 15, concept: 'glam' },
+  { id: 'set:mb1', slot: 'set', g: 'm', en: 'White tee & black shorts', ko: '화이트 티 & 블랙 반바지', price: 0, style: 6, concept: 'fresh' },
+  { id: 'set:mb2', slot: 'set', g: 'm', en: 'White tee & track pants', ko: '화이트 티 & 트랙 팬츠', price: 100, style: 7, concept: 'fresh' },
+  { id: 'set:mb3', slot: 'set', g: 'm', en: 'Pink tracksuit', ko: '핑크 트레이닝복', price: 160, style: 9, concept: 'fresh' },
+  { id: 'set:mb4', slot: 'set', g: 'm', en: 'Black tee & shorts', ko: '블랙 티 & 반바지', price: 120, style: 8, concept: 'hip' },
+  { id: 'set:mb5', slot: 'set', g: 'm', en: 'Ringer tee & shorts', ko: '링거 티 & 반바지', price: 120, style: 8, concept: 'fresh' },
+  { id: 'set:mb6', slot: 'set', g: 'm', en: 'Black varsity & track pants', ko: '블랙 바시티 & 트랙 팬츠', price: 300, style: 14, concept: 'glam' },
+  { id: 'set:mb7', slot: 'set', g: 'm', en: 'White crop & track pants', ko: '화이트 크롭 & 트랙 팬츠', price: 180, style: 10, concept: 'hip' },
+  { id: 'set:mb8', slot: 'set', g: 'm', en: 'Black tee & grey sweats', ko: '블랙 티 & 회색 트레이닝 바지', price: 150, style: 9, concept: 'hip' },
+  { id: 'set:mb9', slot: 'set', g: 'm', en: 'Pink hoodie', ko: '핑크 후디', price: 200, style: 11, concept: 'fresh' },
+  { id: 'set:mb10', slot: 'set', g: 'm', en: 'Black sports tee & shorts', ko: '블랙 스포츠 티 & 반바지', price: 160, style: 9, concept: 'hip' },
+  { id: 'set:mb11', slot: 'set', g: 'm', en: 'Raglan crop & cargo', ko: '래글런 크롭 & 카고', price: 240, style: 12, concept: 'hip' },
+  { id: 'set:mb12', slot: 'set', g: 'm', en: 'Black jersey & track pants', ko: '블랙 저지 & 트랙 팬츠', price: 340, style: 15, concept: 'glam' },
+
+  { id: 'hair:f1', slot: 'hair', g: 'f', en: 'Long black hair with bangs', ko: '앞머리 긴 생머리', price: 0, style: 2 },
+  { id: 'hair:f2', slot: 'hair', g: 'f', en: 'Brown ponytail', ko: '갈색 포니테일', price: 80, style: 3, concept: 'fresh' },
+  { id: 'hair:f3', slot: 'hair', g: 'f', en: 'Brown bob', ko: '갈색 단발', price: 60, style: 3, concept: 'fresh' },
+  { id: 'hair:f4', slot: 'hair', g: 'f', en: 'Pink space buns', ko: '핑크 똥머리', price: 180, style: 5, concept: 'glam' },
+  { id: 'hair:f5', slot: 'hair', g: 'f', en: 'Silver wolf cut', ko: '실버 울프컷', price: 200, style: 5, concept: 'hip' },
+  { id: 'hair:f6', slot: 'hair', g: 'f', en: 'Blonde waves', ko: '금발 웨이브', price: 240, style: 6, concept: 'glam' },
+  { id: 'hair:m1', slot: 'hair', g: 'm', en: 'Black side part', ko: '흑발 가르마', price: 0, style: 2 },
+  { id: 'hair:m2', slot: 'hair', g: 'm', en: 'Brown fluffy hair', ko: '갈색 펌', price: 80, style: 3, concept: 'fresh' },
+  { id: 'hair:m3', slot: 'hair', g: 'm', en: 'Dark shaggy cut', ko: '다크 샤기컷', price: 100, style: 4, concept: 'hip' },
+  { id: 'hair:m4', slot: 'hair', g: 'm', en: 'Blonde curtain hair', ko: '금발 가르마', price: 200, style: 5, concept: 'glam' },
+  { id: 'hair:m5', slot: 'hair', g: 'm', en: 'Black spiky hair', ko: '흑발 투블럭', price: 140, style: 4, concept: 'hip' },
+  { id: 'hair:m6', slot: 'hair', g: 'm', en: 'Man bun', ko: '남자 묶음머리', price: 220, style: 6, concept: 'glam' },
 
   { id: 'top:sky', slot: 'top', en: 'Starter varsity jacket', ko: '기본 바시티 재킷', price: 0, style: 3, color: '' },
   { id: 'top:white', slot: 'top', en: 'Milk white jacket', ko: '밀크 화이트 재킷', price: 60, style: 4, color: '#f3f1ee', concept: 'fresh' },

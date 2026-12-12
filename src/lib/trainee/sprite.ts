@@ -9,6 +9,9 @@ export interface Outfit { top: string; bottom: string; shoes: string; acc: strin
 export type Frame = 'front0' | 'front1' | 'front2' | 'front3' | 'act0' | 'act1' | 'act2' | 'act3' | 'face0' | 'face1' | 'face2' | 'face3';
 
 export const BASE = '/game/trainee/sprites/';
+import HAIR from './hair.json';
+/** new-style outfits ('fb3' = sprites/f-b3.png): one bald body per outfit, hair (sprites/{g}-hair{n}.png) drawn on top */
+export const isBody = (set?: string) => !!set && /^[fm]b\d+$/.test(set);
 const imgs = new Map<string, Promise<HTMLImageElement>>();
 const cache = new Map<string, string>();
 
@@ -45,7 +48,7 @@ const ACC: Record<string, { rows: string[]; at: 'top' | 'side' | 'ears' | 'aura'
   aura: { at: 'aura', rows: [] },
 };
 
-async function headInfo(img: HTMLImageElement) {
+async function headInfo(img: HTMLImageElement | HTMLCanvasElement) {
   const c = document.createElement('canvas'); c.width = img.width; c.height = img.height;
   const x = c.getContext('2d')!; x.drawImage(img, 0, 0);
   const d = x.getImageData(0, 0, c.width, c.height).data;
@@ -57,7 +60,8 @@ async function headInfo(img: HTMLImageElement) {
 }
 
 /** Returns a data URL of the frame wearing the outfit. colors: hex per slot from data.ts ('' = original). */
-export async function dressed(g: 'f' | 'm', frame: Frame, colors: { top: string; bottom: string; shoes: string; set?: string }, acc: string): Promise<string> {
+export async function dressed(g: 'f' | 'm', frame: Frame, colors: { top: string; bottom: string; shoes: string; set?: string; hair?: string }, acc: string): Promise<string> {
+  if (isBody(colors.set)) return body(g, frame, colors.set!, colors.hair || `${g}1`, acc);
   const set = colors.set && colors.set !== 'none' ? colors.set : '';
   if (set) colors = { top: '', bottom: '', shoes: '', set }; // a drawn outfit set is used as it is
   const key = `${g}|${set}|${frame}|${colors.top}|${colors.bottom}|${colors.shoes}|${acc}`;
@@ -92,7 +96,14 @@ export async function dressed(g: 'f' | 'm', frame: Frame, colors: { top: string;
     const [r, g2, b] = hslRgb(t[0], t[1], nl); d[p] = r; d[p + 1] = g2; d[p + 2] = b;
   }
   x.putImageData(id, 0, 0);
-  // accessory
+  await drawAcc(x, img, pad, acc, frame, c);
+  const url = up(c);
+  cache.set(key, url);
+  return url;
+}
+
+
+async function drawAcc(x: CanvasRenderingContext2D, img: HTMLImageElement | HTMLCanvasElement, pad: number, acc: string, frame: string, c: HTMLCanvasElement) {
   const a = ACC[acc];
   if (a && !frame.startsWith('back')) {
     const hi = await headInfo(img);
@@ -111,7 +122,32 @@ export async function dressed(g: 'f' | 'm', frame: Frame, colors: { top: string;
       spots.forEach(([fx, fy], k) => draw(k % 2 ? ['.s.', 'sws', '.s.'] : ['..l..', '..s..', 'lswsl', '..s..', '..l..'], fx * c.width - px, fy * c.height));
     }
   }
-  const url = up(c);
+}
+
+/** new-style outfit: bald body + hair layer, aligned on the head (offsets measured when the sheets were cut: hair.json) */
+async function body(g: 'f' | 'm', frame: Frame, set: string, hair: string, acc: string): Promise<string> {
+  const face = frame.startsWith('face');
+  const key = `B|${set}|${hair}|${acc}|${face ? 'face' : ''}`;
+  if (cache.has(key)) return cache.get(key)!;
+  const id = `${set[0]}-${set.slice(1)}`;
+  const h = (HAIR.hair as Record<string, { dx: number; y: number }>)[hair] ? hair : `${g}1`;
+  const [img, hi] = await Promise.all([loadImg(`${BASE}${id}.png`), loadImg(`${BASE}${h[0]}-hair${h.slice(1)}.png`)]);
+  const off = (HAIR.hair as Record<string, { dx: number; y: number }>)[h], cx = (HAIR.bodies as Record<string, number>)[id] ?? img.width / 2;
+  const pad = Math.round(img.height / 14) + 6;
+  const c = document.createElement('canvas'); c.width = img.width + pad * 2; c.height = img.height + pad;
+  const x = c.getContext('2d')!; x.imageSmoothingEnabled = false;
+  x.drawImage(img, pad, pad);
+  x.drawImage(hi, Math.round(pad + cx + off.dx), pad + off.y);
+  // accessories sit on the hair: find the head on the finished picture (it starts at 'pad' like the old frames)
+  const flat = document.createElement('canvas'); flat.width = c.width - pad; flat.height = c.height - pad;
+  flat.getContext('2d')!.drawImage(c, -pad, -pad);
+  await drawAcc(x, flat, pad, acc, frame, c);
+  let out: HTMLCanvasElement = c;
+  if (face) { // close-up: head and shoulders
+    const fh = Math.round(c.height * 0.52); out = document.createElement('canvas'); out.width = c.width; out.height = fh;
+    out.getContext('2d')!.drawImage(c, 0, 0);
+  }
+  const url = up(out);
   cache.set(key, url);
   return url;
 }
