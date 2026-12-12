@@ -3,12 +3,15 @@
 import { ui, href, type Lang, localCover } from '../i18n/ui';
 import { postSlug } from '../lib/posts';
 import { small } from '../lib/img';
+import { thumbPhoto, hasPickedThumb } from '../lib/thumbs';
 interface Props { lang: Lang; post: any }
 const { lang, post } = Astro.props; const d = post.data; const t = ui[lang];
 const slug = postSlug(post.id);
-const raw = /^\/photos\/(kto|kc|art)-/.test(d.image ?? '') ? d.image : null;
-// Generated text covers crop badly at this size: use the photo or key art, else the sticker.
-const cover = raw || localCover(d.image, lang) || null;
+// Generated text covers crop badly at this size: use the post's own photo (key art only for dramas or when nothing is hand-picked),
+// else the hand-picked photo or a pool illustration from thumb-photos.json, so the row never shows an empty sticker.
+const keyart = /^\/covers\/title-/.test(d.image ?? '');
+const own = keyart ? (d.category === 'dramas' || !hasPickedThumb(slug) ? localCover(d.image, lang) : null) : (d.image ?? null);
+const cover = own || thumbPhoto(slug, d.category, d.image);
 ---
 <a class="mini" href={href(lang, `posts/${slug}/`)}>
   <span class="mimg">{cover ? <img src={small(cover)} alt="" loading="lazy" decoding="async" /> : <img class="stk" src={`${import.meta.env.BASE_URL}stickers/${d.sticker}.webp`} alt="" loading="lazy" />}</span>

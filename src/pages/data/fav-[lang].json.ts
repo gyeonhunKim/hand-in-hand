@@ -6,6 +6,7 @@ import live from '../../data/kpop-korea-live.json';
 import { LANGS, href, type Lang } from '../../i18n/ui';
 import { getPosts, postSlug } from '../../lib/posts';
 import { small } from '../../lib/img';
+import { thumbPhoto } from '../../lib/thumbs';
 import { groupNews, groupLinks } from '../../lib/group-news';
 import { hubArtists } from '../../lib/artists';
 
@@ -27,7 +28,7 @@ export const GET: APIRoute = async ({ params }) => {
     const slugRe = new RegExp(`(^|-)${esc(g.id)}(-|$)`);
     const ps = posts.filter((p: any) => re.test(p.data.title) || slugRe.test(postSlug(p.id))).slice(0, 4).map((p: any) => ({
       t: p.data.title, u: href(lang, `posts/${postSlug(p.id)}/`),
-      i: p.data.image && /^\/photos\/(kto|kc|art|us)-/.test(p.data.image) ? small(p.data.image) : `/stickers/${p.data.sticker}.webp`,
+      i: small(p.data.image && /^\/photos\/(kto|kc|art|us)-/.test(p.data.image) ? p.data.image : thumbPhoto(postSlug(p.id), p.data.category, p.data.image) ?? `/stickers/${p.data.sticker}.webp`),
     }));
     const b = (live as any).birthdays.filter((x: any) => isMine(x.group)).map((x: any) => ({ d: x.d, n: ko ? x.ko : x.name }));
     const ev = (live as any).events.filter((x: any) => re.test(x.who) || isMine(x.who)).map((x: any) => ({ s: x.start, e: x.end ?? x.start, t: ko ? x.ko : x.en, p: x.place }));

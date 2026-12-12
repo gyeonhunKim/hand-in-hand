@@ -467,7 +467,332 @@ def phone_battery():
     save(im, 'art-phone-battery')
 
 
+# ---- 12-12: more card illustrations, so every post card has a picture (learn / beauty / travel topics) ----
+FONT = pathlib.Path(__file__).resolve().parent.parent / 'node_modules/pretendard/dist/public/static/alternative/Pretendard-Black.ttf'
+def kfont(size):
+    from PIL import ImageFont
+    return ImageFont.truetype(str(FONT), size)
+
+
+def shadow_box(d, box, radius, fill, off=10, sh=(0, 0, 0, 0)):
+    x0, y0, x1, y1 = box
+    d.rounded_rectangle([x0 + off, y0 + off, x1 + off, y1 + off], radius=radius, fill=sh)
+    d.rounded_rectangle(box, radius=radius, fill=fill)
+
+
+def hangul_tiles():
+    """Wooden letter tiles spelling Korean letters and syllables (our own drawing)."""
+    r = random.Random(51); im = grad((255, 244, 230), (250, 228, 206)); d = ImageDraw.Draw(im)
+    tiles = [('ㄱ', 150, 140), ('ㄴ', 330, 110), ('ㄷ', 510, 150), ('ㅏ', 700, 120), ('ㅗ', 880, 160),
+             ('한', 250, 360), ('글', 450, 380), ('사', 690, 360), ('랑', 890, 390), ('ㅎ', 120, 580), ('ㅣ', 390, 600), ('안', 620, 590), ('녕', 830, 610)]
+    cols = [(255, 214, 160), (250, 200, 140), (255, 224, 180)]
+    for ch, x, y in tiles:
+        a = r.uniform(-8, 8); t = Image.new('RGBA', (190, 190), (0, 0, 0, 0)); td = ImageDraw.Draw(t)
+        td.rounded_rectangle([12, 16, 182, 186], 26, fill=(200, 150, 100, 255)); td.rounded_rectangle([6, 6, 176, 176], 26, fill=r.choice(cols) + (255,))
+        td.text((91, 88), ch, font=kfont(104), fill=(90, 50, 30), anchor='mm')
+        t = t.rotate(a, resample=Image.BICUBIC, expand=True); im.paste(t, (x, y), t)
+    save(im, 'art-hangul-tiles')
+
+
+def number_blocks():
+    """Toy blocks with numbers and their Korean words (하나 둘 셋 / 일 이 삼)."""
+    im = grad((228, 242, 255), (206, 228, 250)); d = ImageDraw.Draw(im)
+    blocks = [('1', '하나', 130, (255, 120, 150)), ('2', '둘', 470, (255, 196, 70)), ('3', '셋', 810, (110, 200, 160))]
+    for n, w, x, c in blocks:
+        d.polygon([(x, 300), (x + 260, 300), (x + 320, 240), (x + 60, 240)], fill=tuple(min(255, v + 40) for v in c))
+        d.polygon([(x + 260, 300), (x + 320, 240), (x + 320, 500), (x + 260, 560)], fill=tuple(int(v * .78) for v in c))
+        d.rectangle([x, 300, x + 260, 560], fill=c); d.text((x + 130, 420), n, font=kfont(190), fill=(255, 255, 255), anchor='mm')
+        d.rounded_rectangle([x + 20, 610, x + 240, 720], 30, fill=(255, 255, 255)); d.text((x + 130, 664), w, font=kfont(66), fill=(60, 60, 80), anchor='mm')
+    for x, y, ch in [(80, 90, '일'), (560, 70, '이'), (1060, 110, '삼')]:
+        d.text((x, y), ch, font=kfont(80), fill=(150, 180, 230))
+    save(im, 'art-number-blocks')
+
+
+def birthday_cake():
+    """Birthday cake with candles, balloons and confetti."""
+    r = random.Random(52); im = grad((255, 236, 244), (250, 218, 232)); d = ImageDraw.Draw(im)
+    for _ in range(80):
+        x, y = r.randint(0, W), r.randint(0, H); d.rectangle([x, y, x + 12, y + 6], fill=r.choice([(255, 150, 180), (255, 210, 90), (130, 200, 255), (150, 220, 170)]))
+    for bx, by, c in [(170, 170, (255, 120, 150)), (1010, 140, (130, 170, 255)), (1090, 300, (255, 200, 80))]:
+        d.line([(bx, by + 110), (bx + 20, by + 330)], fill=(180, 160, 170), width=3); d.ellipse([bx - 75, by - 95, bx + 75, by + 110], fill=c)
+    d.ellipse([300, 600, 900, 700], fill=(255, 255, 255))
+    d.rounded_rectangle([360, 470, 840, 650], 30, fill=(255, 170, 190)); d.rounded_rectangle([420, 330, 780, 490], 30, fill=(255, 240, 230))
+    for x in range(380, 830, 60): d.ellipse([x, 455, x + 50, 505], fill=(255, 255, 255))
+    for x in range(440, 770, 55): d.ellipse([x, 318, x + 40, 352], fill=(255, 150, 170))
+    for i, x in enumerate((480, 560, 640, 720)):
+        d.rounded_rectangle([x, 230, x + 22, 330], 6, fill=[(130, 170, 255), (255, 200, 80), (150, 220, 170), (255, 130, 160)][i])
+        d.ellipse([x - 4, 186, x + 26, 236], fill=(255, 180, 60)); d.ellipse([x + 4, 200, x + 18, 228], fill=(255, 240, 160))
+    save(im, 'art-birthday-cake')
+
+
+def love_letter():
+    """An envelope with a heart seal, a folded letter and small flowers."""
+    r = random.Random(53); im = grad((255, 240, 236), (250, 222, 220)); d = ImageDraw.Draw(im)
+    d.rounded_rectangle([330, 150, 870, 470], 14, fill=(255, 255, 255))
+    for y in range(210, 440, 44): d.line([(380, y), (820, y)], fill=(240, 200, 210), width=6)
+    d.polygon([(260, 330), (940, 330), (940, 700), (260, 700)], fill=(255, 196, 200))
+    d.polygon([(260, 330), (600, 560), (940, 330), (940, 700), (260, 700)], fill=(255, 176, 186))
+    d.polygon([(260, 700), (600, 480), (940, 700)], fill=(255, 160, 172))
+    def heart(x, y, s, c):
+        d.ellipse([x - s, y - s, x, y], fill=c); d.ellipse([x, y - s, x + s, y], fill=c); d.polygon([(x - s, y - s / 2 + 2), (x + s, y - s / 2 + 2), (x, y + s)], fill=c)
+    heart(600, 560, 60, (220, 50, 80))
+    for x, y in [(120, 160), (1080, 220), (140, 600), (1060, 620), (1000, 90)]:
+        for k in range(5):
+            a = k * 2 * math.pi / 5; d.ellipse([x + 34 * math.cos(a) - 26, y + 34 * math.sin(a) - 26, x + 34 * math.cos(a) + 26, y + 34 * math.sin(a) + 26], fill=(255, 255, 255))
+        d.ellipse([x - 18, y - 18, x + 18, y + 18], fill=(255, 200, 80))
+    for _ in range(14): heart(r.randint(60, 1140), r.randint(40, 760), r.randint(10, 22), (255, 140, 170))
+    save(im, 'art-love-letter')
+
+
+def wedding_envelope():
+    """A white cash-gift envelope with a red seal circle, two rings and petals (wedding guest mood)."""
+    r = random.Random(54); im = grad((246, 242, 236), (232, 226, 218)); d = ImageDraw.Draw(im)
+    for _ in range(40):
+        x, y = r.randint(0, W), r.randint(0, H); d.ellipse([x, y, x + 22, y + 14], fill=(255, 200, 210))
+    d.rounded_rectangle([180, 200, 640, 680], 10, fill=(214, 206, 196)); d.rounded_rectangle([170, 190, 630, 670], 10, fill=(255, 255, 255))
+    d.polygon([(170, 190), (630, 190), (400, 330)], fill=(244, 240, 234))
+    d.ellipse([340, 400, 460, 520], fill=(210, 40, 50)); d.text((400, 458), '축', font=kfont(72), fill=(255, 255, 255), anchor='mm')
+    for cx, cy in [(800, 420), (900, 470)]:
+        d.ellipse([cx - 110, cy - 110, cx + 110, cy + 110], outline=(220, 180, 90), width=26)
+    d.polygon([(800, 290), (770, 320), (800, 350), (830, 320)], fill=(200, 230, 255))
+    save(im, 'art-wedding-envelope')
+
+
+def christmas_tree():
+    """A Christmas tree with ornaments, presents and falling snow over a night street glow."""
+    r = random.Random(55); im = grad((24, 40, 80), (40, 60, 110)); d = ImageDraw.Draw(im)
+    d.rectangle([0, 640, W, H], fill=(236, 240, 250))
+    for i, (y0, y1, w) in enumerate([(140, 340, 170), (260, 480, 240), (380, 640, 320)]):
+        d.polygon([(600, y0), (600 - w, y1), (600 + w, y1)], fill=(40, 140, 90) if i % 2 == 0 else (30, 120, 80))
+    d.rectangle([570, 640, 630, 700], fill=(120, 80, 50))
+    sx, sy = 600, 120
+    d.polygon([(sx + 50 * math.cos(math.pi / 2 + k * math.pi / 5) * (1 if k % 2 == 0 else .45), sy - 50 * math.sin(math.pi / 2 + k * math.pi / 5) * (1 if k % 2 == 0 else .45)) for k in range(10)], fill=(255, 210, 70))
+    for _ in range(26):
+        y = r.randint(220, 620); half = (y - 140) * .5; x = r.randint(int(600 - half * .9), int(600 + half * .9))
+        d.ellipse([x - 16, y - 16, x + 16, y + 16], fill=r.choice([(255, 90, 100), (255, 210, 70), (120, 180, 255), (255, 255, 255)]))
+    for x, w, c, rib in [(330, 160, (240, 80, 90), (255, 220, 120)), (790, 140, (110, 160, 255), (255, 255, 255)), (930, 110, (255, 200, 70), (230, 70, 80))]:
+        d.rectangle([x, 700 - w * .8, x + w, 760], fill=c); d.rectangle([x + w / 2 - 10, 700 - w * .8, x + w / 2 + 10, 760], fill=rib)
+    for _ in range(120):
+        x, y, s = r.randint(0, W), r.randint(0, 640), r.randint(3, 8); d.ellipse([x, y, x + s, y + s], fill=(255, 255, 255))
+    save(im, 'art-christmas-tree')
+
+
+def moon_night():
+    """A crescent moon over sleeping rooftops, stars and one warm window (good-night mood)."""
+    r = random.Random(56); im = grad((20, 24, 60), (60, 50, 110)); d = ImageDraw.Draw(im)
+    for _ in range(90):
+        x, y, s = r.randint(0, W), r.randint(0, 520), r.choice([2, 3, 4, 6]); d.ellipse([x, y, x + s, y + s], fill=(255, 250, 220))
+    im = glow(im, lambda g: g.ellipse([760, 90, 1000, 330], fill=(120, 110, 70)), 60)
+    d = ImageDraw.Draw(im); d.ellipse([780, 110, 980, 310], fill=(255, 240, 180)); d.ellipse([840, 80, 1040, 280], fill=(34, 34, 76))
+    for x, w, h in [(0, 260, 220), (240, 220, 300), (440, 260, 240), (680, 240, 330), (900, 300, 260)]:
+        d.rectangle([x, H - h, x + w, H], fill=(28, 30, 64))
+        for wx in range(x + 30, x + w - 40, 70):
+            for wy in range(H - h + 40, H - 40, 80): d.rectangle([wx, wy, wx + 30, wy + 40], fill=(44, 48, 90))
+    d.rectangle([520, 620, 560, 670], fill=(255, 210, 110))
+    d.text((300, 160), 'Z', font=kfont(60), fill=(200, 200, 255)); d.text((350, 110), 'z', font=kfont(44), fill=(200, 200, 255)); d.text((390, 70), 'z', font=kfont(32), fill=(200, 200, 255))
+    save(im, 'art-moon-night')
+
+
+def bullet_train():
+    """A sleek high-speed train (generic, no livery or logo) running past mountains."""
+    im = grad((200, 230, 255), (236, 246, 255)); d = ImageDraw.Draw(im)
+    d.polygon([(0, 520), (220, 300), (420, 480), (640, 260), (900, 470), (1060, 330), (1200, 450), (1200, 560), (0, 560)], fill=(150, 200, 170))
+    d.polygon([(560, 330), (640, 260), (720, 330)], fill=(255, 255, 255))
+    d.rectangle([0, 560, W, H], fill=(200, 210, 200)); d.rectangle([0, 640, W, 660], fill=(110, 110, 120))
+    for x in range(0, W, 60): d.rectangle([x, 660, x + 30, 680], fill=(150, 130, 110))
+    d.rounded_rectangle([60, 480, 980, 640], 40, fill=(250, 250, 252))
+    d.polygon([(980, 480), (1150, 600), (1150, 640), (980, 640)], fill=(250, 250, 252)); d.polygon([(980, 480), (1080, 540), (980, 540)], fill=(60, 80, 120))
+    d.rectangle([60, 590, 1150, 610], fill=(40, 90, 200))
+    for x in range(110, 940, 110): d.rounded_rectangle([x, 510, x + 80, 560], 12, fill=(60, 80, 120))
+    for x, l in [(30, 300), (10, 180), (40, 240)]: d.line([(x - l, 520 + l % 7 * 10), (x, 520 + l % 7 * 10)], fill=(255, 255, 255), width=6)
+    save(im, 'art-bullet-train')
+
+
+def sauna_eggs():
+    """Jjimjilbang snack set: baked eggs in a basket, a cup of rice punch, a towel rolled into a 'sheep hat'."""
+    im = grad((255, 236, 210), (246, 214, 180)); d = ImageDraw.Draw(im)
+    for y in range(80, H, 120): d.line([(0, y), (W, y)], fill=(236, 200, 160), width=6)
+    d.ellipse([140, 330, 620, 700], fill=(180, 120, 70)); d.ellipse([170, 340, 590, 520], fill=(140, 90, 50))
+    for x, y in [(230, 380), (330, 350), (430, 370), (280, 440), (390, 450), (490, 420)]:
+        d.ellipse([x, y, x + 90, y + 115], fill=(170, 110, 70)); d.ellipse([x + 15, y + 12, x + 45, y + 45], fill=(200, 140, 95))
+    d.polygon([(700, 360), (860, 360), (840, 650), (720, 650)], fill=(255, 255, 255)); d.polygon([(708, 420), (852, 420), (838, 640), (722, 640)], fill=(240, 220, 170))
+    for x, y in [(740, 520), (780, 560), (810, 500)]: d.ellipse([x, y, x + 16, y + 10], fill=(255, 250, 230))
+    d.ellipse([880, 160, 1120, 330], fill=(255, 190, 200))
+    d.ellipse([860, 200, 960, 300], fill=(255, 210, 215)); d.ellipse([1040, 200, 1140, 300], fill=(255, 210, 215))
+    for k in range(3): d.arc([890 + k * 20, 140, 1110 - k * 20, 300], 200, 340, fill=(255, 255, 255), width=6)
+    for x in (300, 380, 460):
+        d.arc([x - 30, 160, x + 30, 260], 90, 270, fill=(255, 255, 255), width=8); d.arc([x - 30, 60, x + 30, 160], 270, 90, fill=(255, 255, 255), width=8)
+    save(im, 'art-sauna-eggs')
+
+
+def pc_gaming():
+    """A gaming desk at night: glowing monitor, RGB keyboard, headset and a cup of instant noodles."""
+    r = random.Random(57); im = grad((18, 16, 40), (30, 24, 60))
+    im = glow(im, lambda g: g.rectangle([330, 110, 870, 450], fill=(70, 90, 200)), 60)
+    d = ImageDraw.Draw(im)
+    d.rounded_rectangle([320, 100, 880, 460], 18, fill=(20, 20, 30)); d.rectangle([340, 120, 860, 440], fill=(40, 60, 140))
+    for _ in range(18):
+        x, y = r.randint(360, 820), r.randint(140, 410); d.rectangle([x, y, x + r.randint(30, 90), y + 14], fill=r.choice([(255, 120, 200), (120, 220, 255), (255, 220, 100), (140, 255, 170)]))
+    d.rectangle([570, 460, 630, 540], fill=(30, 30, 40)); d.rounded_rectangle([480, 530, 720, 560], 10, fill=(30, 30, 40))
+    d.rectangle([0, 580, W, H], fill=(40, 34, 70))
+    d.rounded_rectangle([250, 620, 850, 730], 16, fill=(24, 24, 34))
+    for i in range(14):
+        for j in range(3):
+            c = [(255, 90, 160), (255, 180, 80), (120, 230, 140), (90, 180, 255), (180, 120, 255)][(i + j) % 5]
+            d.rounded_rectangle([270 + i * 41, 636 + j * 30, 300 + i * 41, 660 + j * 30], 5, fill=c)
+    d.ellipse([890, 600, 1020, 720], fill=(240, 240, 248)); d.rectangle([900, 640, 1010, 760], fill=(240, 240, 248)); d.ellipse([900, 610, 1010, 670], fill=(230, 80, 60))
+    d.arc([60, 420, 240, 620], 180, 360, fill=(60, 60, 80), width=22); d.ellipse([50, 520, 110, 640], fill=(255, 90, 160)); d.ellipse([190, 520, 250, 640], fill=(255, 90, 160))
+    save(im, 'art-pc-gaming')
+
+
+def cafe_cups():
+    """Café counter: iced americano, a latte with heart art, and a slice of cake (no logos)."""
+    im = grad((240, 228, 214), (226, 208, 190)); d = ImageDraw.Draw(im)
+    d.rectangle([0, 600, W, H], fill=(170, 120, 84))
+    d.polygon([(200, 200), (420, 200), (395, 640), (225, 640)], fill=(235, 240, 248)); d.polygon([(212, 300), (408, 300), (395, 630), (225, 630)], fill=(80, 46, 26))
+    for x, y in [(240, 330), (310, 360), (260, 420), (340, 300)]: d.rounded_rectangle([x, y, x + 50, y + 50], 8, fill=(200, 220, 240))
+    d.rectangle([330, 90, 350, 330], fill=(255, 120, 150))
+    d.ellipse([540, 520, 880, 650], fill=(255, 255, 255)); d.polygon([(560, 380), (860, 380), (830, 600), (590, 600)], fill=(255, 255, 255))
+    d.ellipse([570, 360, 850, 420], fill=(200, 150, 100))
+    d.ellipse([672, 372, 712, 404], fill=(250, 240, 228)); d.ellipse([706, 372, 746, 404], fill=(250, 240, 228)); d.polygon([(674, 392), (744, 392), (709, 414)], fill=(250, 240, 228))
+    d.arc([840, 420, 920, 520], 270, 90, fill=(255, 255, 255), width=16)
+    d.polygon([(940, 640), (1140, 640), (1140, 520)], fill=(255, 240, 220)); d.polygon([(940, 640), (1140, 520), (1140, 490), (940, 610)], fill=(255, 180, 200))
+    d.ellipse([1100, 470, 1140, 510], fill=(220, 40, 60))
+    save(im, 'art-cafe-cups')
+
+
+def ski_slope():
+    """Snowy mountains, a ski lift and ski tracks (generic, not a real resort)."""
+    r = random.Random(58); im = grad((150, 200, 250), (220, 238, 255)); d = ImageDraw.Draw(im)
+    d.polygon([(0, 500), (300, 180), (520, 420), (780, 120), (1200, 520), (1200, H), (0, H)], fill=(250, 252, 255))
+    d.polygon([(300, 180), (240, 250), (300, 240), (360, 260)], fill=(220, 230, 245)); d.polygon([(780, 120), (700, 210), (790, 190), (870, 220)], fill=(220, 230, 245))
+    for x in range(40, 1200, 90):
+        y = 560 + (x % 180) / 3
+        d.polygon([(x, y - 70), (x - 30, y), (x + 30, y)], fill=(40, 120, 90)); d.rectangle([x - 5, y, x + 5, y + 16], fill=(110, 80, 60))
+    d.line([(120, 700), (1080, 160)], fill=(60, 60, 70), width=5)
+    for t in (.25, .5, .75):
+        x, y = 120 + 960 * t, 700 - 540 * t
+        d.line([(x, y), (x, y + 50)], fill=(60, 60, 70), width=4); d.rounded_rectangle([x - 34, y + 50, x + 34, y + 90], 8, fill=(240, 80, 80))
+    for k in range(3): d.arc([300 + k * 30, 420, 900 + k * 30, 900], 200, 280, fill=(200, 215, 235), width=5)
+    save(im, 'art-ski-slope')
+
+
+def makeup_palette():
+    """Eyeshadow palette, lipsticks and a brush (no brands)."""
+    im = grad((255, 234, 236), (246, 214, 222)); d = ImageDraw.Draw(im)
+    d.rounded_rectangle([150, 180, 700, 620], 30, fill=(50, 44, 50)); d.rounded_rectangle([170, 200, 680, 600], 22, fill=(70, 62, 70))
+    shades = [(250, 210, 200), (240, 170, 160), (210, 120, 120), (180, 90, 100), (250, 200, 170), (230, 150, 120), (200, 110, 90), (150, 80, 70), (255, 220, 230)]
+    for i, c in enumerate(shades):
+        x, y = 200 + (i % 3) * 160, 225 + (i // 3) * 122; d.rounded_rectangle([x, y, x + 140, y + 100], 18, fill=c)
+    for i, (x, c) in enumerate([(780, (220, 40, 70)), (880, (240, 120, 130)), (980, (200, 80, 90))]):
+        d.rectangle([x, 420, x + 70, 640], fill=(40, 40, 46)); d.rectangle([x + 8, 330, x + 62, 425], fill=(220, 200, 150))
+        d.polygon([(x + 14, 330), (x + 56, 330), (x + 56, 250 + i * 10), (x + 14, 290 + i * 10)], fill=c)
+    d.polygon([(230, 690), (640, 650), (645, 672), (232, 712)], fill=(60, 50, 60)); d.ellipse([620, 630, 720, 690], fill=(240, 200, 190))
+    save(im, 'art-makeup-palette')
+
+
+def sun_cream():
+    """A sunscreen tube and a bright sun over a soft sky (no brands, no text)."""
+    im = grad((190, 230, 255), (255, 236, 210))
+    im = glow(im, lambda g: g.ellipse([780, 60, 1060, 340], fill=(140, 110, 20)), 70)
+    d = ImageDraw.Draw(im); d.ellipse([830, 110, 1010, 290], fill=(255, 210, 70))
+    for k in range(12):
+        a = k * math.pi / 6; d.line([(920 + 120 * math.cos(a), 200 + 120 * math.sin(a)), (920 + 160 * math.cos(a), 200 + 160 * math.sin(a))], fill=(255, 200, 70), width=12)
+    d.polygon([(330, 200), (590, 200), (560, 610), (360, 610)], fill=(255, 255, 255)); d.rounded_rectangle([370, 600, 550, 700], 18, fill=(255, 150, 120))
+    d.rounded_rectangle([370, 300, 550, 420], 20, fill=(255, 200, 80)); d.ellipse([425, 325, 495, 395], fill=(255, 255, 255))
+    d.ellipse([620, 560, 760, 640], fill=(255, 255, 255)); d.ellipse([700, 590, 840, 660], fill=(255, 250, 245))
+    save(im, 'art-sun-cream')
+
+
+def pharmacy_shelf():
+    """Pharmacy mood: a green cross sign, medicine boxes, patches and a bottle (no brands)."""
+    im = grad((232, 248, 240), (210, 236, 224)); d = ImageDraw.Draw(im)
+    d.rounded_rectangle([510, 60, 690, 240], 30, fill=(40, 170, 110)); d.rectangle([570, 90, 630, 210], fill=(255, 255, 255)); d.rectangle([540, 120, 660, 180], fill=(255, 255, 255))
+    for y in (420, 650): d.rectangle([60, y, 1140, y + 20], fill=(255, 255, 255))
+    for i, (x, w, h, c) in enumerate([(100, 160, 120, (255, 160, 150)), (290, 120, 160, (130, 180, 255)), (440, 180, 110, (255, 210, 110)), (660, 140, 150, (170, 220, 180)), (830, 200, 120, (240, 170, 220)), (1060, 60, 140, (255, 255, 255))]):
+        d.rectangle([x, 420 - h, x + w, 420], fill=c); d.rectangle([x + 10, 420 - h + 20, x + w - 10, 420 - h + 46], fill=(255, 255, 255))
+    for x in (120, 280, 440):
+        d.rounded_rectangle([x, 560, x + 130, 650], 30, fill=(250, 220, 190))
+        for k in range(3): d.ellipse([x + 30 + k * 30, 595, x + 42 + k * 30, 607], fill=(230, 190, 160))
+    d.rounded_rectangle([660, 470, 780, 650], 20, fill=(200, 120, 70)); d.rectangle([680, 440, 760, 480], fill=(255, 255, 255))
+    for x, y, c in [(860, 600, (255, 255, 255)), (930, 610, (255, 120, 120)), (1000, 600, (255, 255, 255))]: d.ellipse([x, y, x + 50, y + 30], fill=c)
+    save(im, 'art-pharmacy-shelf')
+
+
+def money_cards():
+    """Payment flat lay: a transit card, a bank card, coins and notes (no numbers, no logos)."""
+    r = random.Random(59); im = grad((236, 240, 255), (214, 222, 248)); d = ImageDraw.Draw(im)
+    for i, c in enumerate([(150, 200, 160), (130, 180, 140)]):
+        d.rotated = None; d.polygon([(140 + i * 40, 420 + i * 40), (640 + i * 40, 360 + i * 40), (680 + i * 40, 620 + i * 40), (180 + i * 40, 680 + i * 40)], fill=c)
+    d.ellipse([360, 470, 480, 590], outline=(100, 150, 110), width=8)
+    d.rounded_rectangle([600, 140, 1000, 390], 26, fill=(90, 110, 230)); d.rectangle([600, 200, 1000, 240], fill=(40, 40, 60)); d.rounded_rectangle([640, 280, 720, 340], 8, fill=(240, 200, 100))
+    d.rounded_rectangle([140, 120, 520, 360], 26, fill=(255, 140, 170)); d.ellipse([420, 160, 490, 230], fill=(255, 255, 255)); d.rounded_rectangle([170, 290, 360, 320], 10, fill=(255, 255, 255))
+    for _ in range(9):
+        x, y, s = r.randint(760, 1100), r.randint(470, 700), r.randint(46, 70); d.ellipse([x - s, y - s, x + s, y + s], fill=(200, 160, 80)); d.ellipse([x - s + 10, y - s + 10, x + s - 10, y + s - 10], outline=(230, 200, 120), width=5)
+    save(im, 'art-money-cards')
+
+
+def sim_signal():
+    """A phone, a SIM card and wifi / signal waves (getting online)."""
+    im = grad((226, 236, 255), (204, 220, 250)); d = ImageDraw.Draw(im)
+    d.rounded_rectangle([200, 140, 520, 720], 50, fill=(40, 42, 56)); d.rounded_rectangle([222, 162, 498, 698], 36, fill=(250, 250, 252))
+    for k, h in enumerate((40, 80, 120, 160)): d.rounded_rectangle([270 + k * 50, 450 - h, 300 + k * 50, 450], 6, fill=(60, 130, 240))
+    d.polygon([(640, 260), (900, 260), (960, 320), (960, 620), (640, 620)], fill=(255, 210, 100)); d.rounded_rectangle([700, 340, 900, 540], 16, fill=(230, 180, 70))
+    for x in (750, 800, 850): d.line([(x, 340), (x, 540)], fill=(210, 160, 60), width=5)
+    for y in (410, 470): d.line([(700, y), (900, y)], fill=(210, 160, 60), width=5)
+    for k in range(3): d.arc([980 - k * 70 - 60, 180 - k * 70 - 60, 1080 + k * 70 + 60, 280 + k * 70 + 60], 200, 340, fill=(90, 160, 250), width=18)
+    save(im, 'art-sim-signal')
+
+
+def versus_split():
+    """Two halves, pink and blue, with a big 'VS' badge in the middle (food debate posts)."""
+    im = Image.new('RGB', (W, H)); d = ImageDraw.Draw(im)
+    d.polygon([(0, 0), (680, 0), (520, H), (0, H)], fill=(255, 140, 170)); d.polygon([(680, 0), (W, 0), (W, H), (520, H)], fill=(110, 170, 255))
+    r = random.Random(60)
+    for _ in range(26):
+        x, y = r.randint(0, 520), r.randint(0, H); d.ellipse([x, y, x + 26, y + 26], fill=(255, 190, 210))
+        x, y = r.randint(680, W), r.randint(0, H); d.ellipse([x, y, x + 26, y + 26], fill=(170, 210, 255))
+    d.ellipse([460, 260, 740, 540], fill=(255, 255, 255)); d.text((600, 400), 'VS', font=kfont(150), fill=(40, 40, 60), anchor='mm')
+    d.text((250, 400), '찬성', font=kfont(110), fill=(255, 255, 255), anchor='mm'); d.text((950, 400), '반대', font=kfont(110), fill=(255, 255, 255), anchor='mm')
+    save(im, 'art-versus-split')
+
+
+def color_swatches():
+    """A fan of colour swatches and a round mirror (personal colour analysis mood)."""
+    im = grad((252, 244, 238), (240, 228, 222)); d = ImageDraw.Draw(im)
+    cols = [(255, 190, 160), (250, 150, 120), (220, 110, 90), (250, 214, 120), (190, 210, 140), (150, 190, 230), (170, 150, 220), (230, 150, 200), (240, 120, 150)]
+    for i, c in enumerate(cols):
+        a = math.radians(200 + i * 16); x1, y1 = 420 + 360 * math.cos(a), 640 + 360 * math.sin(a); x2, y2 = 420 + 360 * math.cos(a + .25), 640 + 360 * math.sin(a + .25)
+        d.polygon([(420, 640), (x1, y1), (x2, y2)], fill=c)
+    d.ellipse([380, 600, 460, 680], fill=(255, 255, 255))
+    d.ellipse([760, 170, 1100, 510], fill=(220, 200, 190)); d.ellipse([785, 195, 1075, 485], fill=(236, 246, 252)); d.rectangle([905, 500, 955, 680], fill=(220, 200, 190))
+    d.line([(840, 260), (900, 220)], fill=(255, 255, 255), width=12)
+    save(im, 'art-color-swatches')
+
+
+def tree_lane():
+    """A straight lane between tall trees towards a river (island day-trip mood, not a real place)."""
+    im = grad((210, 236, 255), (240, 248, 236)); d = ImageDraw.Draw(im)
+    d.rectangle([0, 470, W, 520], fill=(150, 200, 230))
+    d.polygon([(520, 480), (680, 480), (1000, H), (200, H)], fill=(220, 190, 150)); d.rectangle([0, 520, W, H], fill=(140, 190, 120)); d.polygon([(520, 520), (680, 520), (1000, H), (200, H)], fill=(225, 196, 156))
+    for k in range(7):
+        t = k / 6; sc = .35 + t * 1.2; y = 470 + t * 300
+        for side in (-1, 1):
+            x = 600 + side * (110 + 330 * t ** 1.2)
+            d.rectangle([x - 8 * sc, y - 60 * sc, x + 8 * sc, y], fill=(120, 80, 50))
+            d.polygon([(x, y - 330 * sc), (x - 55 * sc, y - 50 * sc), (x + 55 * sc, y - 50 * sc)], fill=(60, 140, 80) if k % 2 else (80, 160, 90))
+    save(im, 'art-tree-lane')
+
+
+NEW_1212 = (hangul_tiles, number_blocks, birthday_cake, love_letter, wedding_envelope, christmas_tree, moon_night, bullet_train, sauna_eggs, pc_gaming,
+            cafe_cups, ski_slope, makeup_palette, sun_cream, pharmacy_shelf, money_cards, sim_signal, versus_split, color_swatches, tree_lane)
+
+
 if __name__ == '__main__':
+    import sys
+    if len(sys.argv) > 1:  # draw only the named ones: python3 tools/make_art.py hangul_tiles birthday_cake (or: new)
+        for fn in (NEW_1212 if sys.argv[1:] == ['new'] else [globals()[n] for n in sys.argv[1:]]): fn()
+        raise SystemExit
     for fn in (lightstick_ocean, music_stage, seoul_rooftop, convenience_store, han_river, noraebang, photocards, rain_umbrella,
                confetti_stage, album_stack, hearts, calendar, dance_floor, talk_show, film_reel, snack_shelf, snack_table, study_desk, speech_bubbles, skincare_shelf, subway_map, suitcase_trip, korean_table, gadget_desk, phone_battery): fn()
     tickets('art-tickets-blue', (16, 24, 60), (30, 50, 110), (120, 170, 255), 21)

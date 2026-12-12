@@ -3,6 +3,7 @@ title: "민규(세븐틴, 김민규) 프로필: 나이·생일 4월 6일·힙합
 description: "세븐틴 민규(김민규)를 외국인 친구에게 소개하는 프로필. 생일, 힙합팀, 세븐틴 입문곡, 플레디스가 발표한 2026년 9월 사회복무요원 대체복무."
 category: idols
 sticker: cat/party
+image: /photos/cc-star-mingyu.webp
 pubDate: 2026-12-05T12:20:00Z
 words: ["choeae", "saengil-cafe", "maknae"]
 sources:
@@ -11,6 +12,8 @@ sources:
 ---
 
 **민규**(본명 김민규)는 세븐틴의 장신 래퍼예요. 패션으로 사랑받고, 요리 잘하는 멤버로도 유명해요.
+
+<figure class="photo"><img src="/photos/cc-star-mingyu.webp" alt="민규" loading="eager" /><figcaption>민규, 2024. 사진: SEVENTEEN / <a href="https://commons.wikimedia.org/wiki/File:Mingyu_Bvlgari.png" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>
 
 ## 한눈에 보기
 
