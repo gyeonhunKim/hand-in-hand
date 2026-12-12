@@ -1,26 +1,54 @@
 ---
 // Home entry for the K-pop trainee game (/kpop-trainee/): a banner under the bias world cup, using the owner's own
 // character art (pixel trainees + illustrated portraits) on the practice-room map.
+// Returning players (localStorage 'kc-trainee') see their own dressed trainee, level and today's gift instead.
 import { mk } from '../i18n/tr';
 import { href, type Lang } from '../i18n/ui';
 interface Props { lang: Lang }
 const { lang } = Astro.props; const tx = mk(lang);
 ---
-<a class="htr" href={href(lang, 'kpop-trainee/')}>
+<a class="htr" href={href(lang, 'kpop-trainee/')} data-htr data-lang={lang === 'ko' ? 'ko' : 'en'}
+  data-t-cont={tx('Continue ▶', '이어하기 ▶')} data-t-gift={tx('🎁 Today’s gift is waiting', '🎁 오늘의 출석 선물 도착')}
+  data-t-small={tx('MY TRAINEE', '내 연습생')} data-t-sub={tx('Your trainee is waiting in the practice room', '연습실에서 기다리고 있어요')}>
   <span class="htr-bg" aria-hidden="true"></span>
   <span class="htr-text">
-    <small>🎤 {tx('NEW GAME', '새 게임')}</small>
-    <b>{tx('Become a K-pop trainee', 'K팝 연습생 키우기')}</b>
-    <span>{tx('Dress up your trainee, dance, sing and debut', '내 연습생 꾸미고, 춤추고, 노래해서 데뷔까지')}</span>
-    <em>{tx('Play now ▶', '지금 시작 ▶')}</em>
+    <small data-htr-small>🎤 {tx('NEW GAME', '새 게임')}</small>
+    <b data-htr-title>{tx('Become a K-pop trainee', 'K팝 연습생 키우기')}</b>
+    <span data-htr-sub>{tx('Create your own trainee, raise them and debut', '나만의 연습생을 만들어 키우고 데뷔까지')}</span>
+    <em data-htr-cta>{tx('Create my trainee ▶', '연습생 만들기 ▶')}</em>
   </span>
   <span class="htr-cast" aria-hidden="true">
     <img class="htr-photo" src="/game/trainee/sprites/f-photo.webp" alt="" width="390" height="516" loading="lazy" decoding="async" />
     <img class="htr-photo m" src="/game/trainee/sprites/m-photo.webp" alt="" width="390" height="516" loading="lazy" decoding="async" />
     <img class="htr-px" src="/game/trainee/sprites/f-act1.png" alt="" width="91" height="115" loading="lazy" />
     <img class="htr-px m" src="/game/trainee/sprites/m-act0.png" alt="" width="74" height="116" loading="lazy" />
+    <span class="htr-me" data-htr-me hidden></span>
   </span>
 </a>
+<script>
+  import { dressed } from '../lib/trainee/sprite';
+  import { ITEMS, RANKS } from '../lib/trainee/data';
+  // show the visitor's own trainee (saved by the game in this browser)
+  const el = document.querySelector<HTMLElement>('[data-htr]');
+  let s: any = null;
+  try { s = JSON.parse(localStorage.getItem('kc-trainee') || 'null'); } catch {}
+  if (el && s && s.v === 2 && s.outfit && s.name) {
+    const d = el.dataset, ko = d.lang === 'ko';
+    const q = (k: string) => el.querySelector<HTMLElement>(`[data-htr-${k}]`)!;
+    const today = new Date().toLocaleDateString('en-CA');
+    const rank = RANKS[Math.min(RANKS.length - 1, s.rank || 0)];
+    q('small').textContent = `🎤 ${d.tSmall}`;
+    q('title').textContent = `${s.name} · Lv.${s.lv || 1}`;
+    q('sub').textContent = `${ko ? rank.ko : rank.en} · 💗 ${s.fans || 0}` + (s.giftDay !== today ? ` · ${d.tGift}` : ` · ${d.tSub}`);
+    q('cta').textContent = d.tCont || '';
+    el.classList.add('mine');
+    const color = (slot: string, id: string) => ITEMS.find((i) => i.id === `${slot}:${id}`)?.color || '';
+    const o = s.outfit, me = q('me');
+    dressed(s.g === 'm' ? 'm' : 'f', 'act1', { set: o.set, top: color('top', o.top), bottom: color('bottom', o.bottom), shoes: color('shoes', o.shoes) }, o.acc || 'none')
+      .then((url) => { const img = new Image(); img.src = url; img.alt = ''; me.append(img); me.hidden = false; })
+      .catch(() => {});
+  }
+</script>
 <style>
   .htr { position: relative; display: flex; align-items: stretch; min-height: 150px; margin: 14px 0 6px; border-radius: 20px; overflow: hidden; text-decoration: none; color: #fff; background: #3b1d4f; box-shadow: var(--shadow); }
   .htr-bg { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(59,29,79,.96) 0 38%, rgba(59,29,79,.35) 75%, rgba(59,29,79,.2)), url(/game/trainee/practice.webp) 60% 60% / cover; }
@@ -37,5 +65,11 @@ const { lang } = Astro.props; const tx = mk(lang);
   .htr:hover .htr-text em { filter: brightness(1.1); }
   .htr:hover .htr-px { animation: htr-hop .5s ease-in-out infinite alternate; }
   @keyframes htr-hop { to { transform: translateY(-6px); } }
+  .htr-me { position: absolute; z-index: 2; left: 50%; bottom: 4px; height: 88%; aspect-ratio: 1 / 2; transform: translateX(-50%); filter: drop-shadow(0 4px 4px rgba(0,0,0,.45)) drop-shadow(0 0 10px rgba(255,140,200,.6)); }
+  .htr-me[hidden] { display: none; }
+  .htr-me img { display: block; width: 100%; height: 100%; object-fit: contain; object-position: 50% 100%; image-rendering: pixelated; animation: htr-hop .9s ease-in-out infinite alternate; }
+  .htr.mine .htr-photo, .htr.mine .htr-px { opacity: 0; }
+  .htr.mine .htr-cast::before { content: ''; position: absolute; left: 15%; right: 15%; bottom: 0; height: 22%; border-radius: 50%; background: radial-gradient(rgba(255,200,230,.7), transparent 70%); }
+  @media (prefers-reduced-motion: reduce) { .htr-me img { animation: none; } }
   @media (max-width: 520px) { .htr-text b { font-size: 1.12rem; } .htr-text span { font-size: .8rem; } .htr-px { height: 40%; } }
 </style>

@@ -75,6 +75,13 @@ export const CONCEPTS: Record<Concept, { en: string; ko: string; icon: string }>
   glam: { en: 'Glam stage', ko: '화려한 무대', icon: '💎' },
 };
 
+/** level needed to buy an item (pricier items unlock later, so levelling up keeps opening the wardrobe) */
+export const itemLevel = (i: Item) => (i.price === 0 ? 1 : Math.min(8, 1 + Math.ceil(i.price / 60)));
+export const xpNeed = (lv: number) => 40 + lv * 20;
+export const REST_MIN = 20;        // a nap gives stamina, once every 20 minutes
+export const REST_GAIN = 2;
+export const LEVEL_COINS = 50;
+
 export const STAMINA_MAX = 5;
 export const STAMINA_REGEN_MIN = 12;   // 1 stamina every 12 minutes
 export const DRINK_PRICE = 25;
