@@ -1,10 +1,10 @@
 ---
 // /kpop-trainee/: K-pop trainee simulator, v1 (trainee stage).
-// Create a trainee (girl/boy, stage name, skin, hair colour) → practise in the practice room (dance + vocal mini-games,
-// src/lib/trainee/minigames.ts) → earn coins → dress the SD avatar in the lounge lockers (layered SVG, src/lib/trainee/avatar.ts)
+// Simple raising game on one screen: the owner's pixel trainee in the middle, four big buttons (vocal, dance, rest, dress up).
+// Practice (mini-games in src/lib/trainee/minigames.ts) gives XP + coins → levels unlock outfits (sprite recolour, src/lib/trainee/sprite.ts)
 // → pass the monthly evaluation at the agency (stats + outfit concept + one stage) → C → B → A → debut team →
 // debut counselling: girl/boy group, co-ed or solo (saved; the storylines come in a later version).
-// Light grind: 5 stamina, +1 every 12 min, drinks, daily gift. Everything is saved in localStorage only (no sign-up).
+// Come-back hooks: stamina refill, daily missions, attendance streak, a trainee friend (hana/jun/rio/yuna) with a daily gift, XP while away. Everything is saved in localStorage only (no sign-up).
 // Backgrounds: the owner's own illustrations (public/game/trainee/*.webp). Songs are made up and synthesised in the browser.
 import { mk } from '../i18n/tr';
 import Base from '../layouts/Base.astro';
@@ -18,16 +18,27 @@ const desc = tx('Free K-pop idol trainee game in your browser. Create your train
 const T = {
   dance: tx('Dance', '댄스'), vocal: tx('Vocal', '보컬'), visual: tx('Visual', '비주얼'), fans: tx('Fans', '팬'),
   stamina: tx('Stamina', '체력'), coins: tx('Coins', '코인'),
-  rooms: { practice: tx('Practice room', '연습실'), lounge: tx('Lounge', '라운지'), street: tx('Street', '거리') },
-  spot: {
-    mirror: tx('Dance practice', '댄스 연습'), speakers: tx('Vocal practice', '보컬 연습'), board: tx('Evaluation notice', '평가 공지'),
-    toLounge: tx('To the lounge', '라운지로'), toPractice: tx('To the practice room', '연습실로'), toStreet: tx('Go outside', '밖으로'),
-    lockers: tx('Wardrobe', '옷장'), vending: tx('Energy drink', '에너지 드링크'), sofa: tx('Chat with Hana', '하나랑 수다'),
-    agency: tx('Agency office', '기획사 사무실'), store: tx('Convenience store', '편의점'), cafe: tx('Fan café', '팬카페'),
-  },
-  noStamina: tx('Out of stamina. Rest a little (+1 every 12 min) or grab an energy drink in the lounge.', '체력이 없어요. 조금 쉬거나(12분마다 +1) 라운지에서 에너지 드링크를 마셔요.'),
+  actVocal: tx('Vocal', '보컬 연습'), actDance: tx('Dance', '댄스 연습'), actRest: tx('Rest', '휴식'), actDress: tx('Dress up', '꾸미기'),
+  noStamina: tx('Out of stamina. Tap Rest to recover.', '체력이 없어요. 휴식을 눌러 회복해요.'),
   nextIn: tx('+1 in {m}:{s}', '{m}:{s} 후 +1'),
-  full: tx('Full', '가득'),
+  restOk: tx('Ready', '가능'), restIn: tx('{m} min', '{m}분'),
+  restDone: tx('Good nap! Stamina +{n}', '꿀잠! 체력 +{n}'),
+  restWait: tx('You just rested. Next nap in {m} min. Or have an energy drink: +1 stamina for {p} coins ({left} left today).', '방금 쉬었어요. {m}분 뒤에 또 쉴 수 있어요. 아니면 에너지 드링크: 코인 {p}개로 체력 +1 (오늘 {left}개 남음).'),
+  drinkBuy: tx('Drink it', '마시기'), drinkNone: tx('No more drinks today. Come back tomorrow!', '오늘 드링크는 다 마셨어요. 내일 또!'),
+  drinkFull: tx('Your stamina is already full.', '체력이 이미 가득이에요.'),
+  levelUp: tx('Level up! Lv.{n}', '레벨 업! Lv.{n}'),
+  levelGift: tx('Stamina refilled and +{c} coins.', '체력 가득 + 코인 {c}개.'),
+  unlocked: tx('New in the wardrobe: {x}', '옷장에 새 옷: {x}'),
+  missionsT: tx('Today’s missions', '오늘의 미션'),
+  missions: { play3: tx('Practise 3 times', '연습 3번 하기'), vocal2: tx('Vocal practice twice', '보컬 연습 2번'), dance2: tx('Dance practice twice', '댄스 연습 2번'), gradeA: tx('Get an A or S once', 'A 이상 받기'), rest1: tx('Take a rest', '휴식 1번'), dress1: tx('Change your outfit', '옷 갈아입기'), play5: tx('Practise 5 times', '연습 5번 하기') },
+  claim: tx('Claim', '받기'), claimed: tx('Done', '완료'), allDone: tx('All missions done! Bonus +{c} coins', '미션 올클! 보너스 코인 +{c}'),
+  mReward: tx('+{c} coins · +{x} XP', '코인 +{c} · 경험치 +{x}'),
+  attend: tx('Day {d} of training! Here’s today’s gift: +{c} coins.', '연습생 {d}일째! 오늘의 출석 선물: 코인 +{c}.'),
+  dayN: tx('Day {d}', 'D+{d}'),
+  goalEval: tx('Next goal: monthly evaluation → {r}', '다음 목표: 월말 평가 → {r}'),
+  goalReady: tx('Ready! Take the evaluation', '준비 완료! 평가 받기'),
+  goalNot: tx('Keep training', '계속 연습하기'),
+  fanArrive: tx('Your first fan came to the practice room! “I’ll always support you!”', '첫 팬이 연습실에 찾아왔어요! “항상 응원할게요!”'),
   pickSong: tx('Pick a song', '곡 고르기'),
   locked: tx('Unlocks at {r}', '{r}부터'),
   best: tx('Best {n}%', '최고 {n}%'),
@@ -46,14 +57,11 @@ const T = {
   again: tx('Again', '한 번 더'), done: tx('Done', '확인'),
   grades: { S: tx('Amazing! The coach is clapping.', '대박! 코치님이 박수 쳐요.'), A: tx('Great work. That was clean.', '잘했어요. 깔끔했어요.'), B: tx('Not bad. A few more tries and you’ve got it.', '나쁘지 않아요. 몇 번만 더 하면 돼요.'), C: tx('Keep practising, you’ll get there.', '계속 연습하면 늘어요.') },
   wardrobe: tx('Wardrobe', '옷장'),
-  slots: { hair: tx('Hair', '헤어'), top: tx('Top', '상의'), bottom: tx('Bottom', '하의'), shoes: tx('Shoes', '신발'), acc: tx('Accessory', '액세서리') },
-  hairColor: tx('Hair colour', '머리색'), skin: tx('Skin', '피부'),
+  slots: { set: tx('Outfit sets', '세트 의상'), top: tx('Jacket', '재킷'), bottom: tx('Pants', '바지'), shoes: tx('Shoes', '신발'), acc: tx('Accessory', '액세서리') },
   buy: tx('Buy {n}', '{n} 구매'), wear: tx('Wear', '입기'), wearing: tx('Wearing', '착용 중'), owned: tx('Owned', '보유'),
   notEnough: tx('Not enough coins yet.', '코인이 부족해요.'),
   styleN: tx('Style +{n}', '스타일 +{n}'),
   drinkAsk: tx('Energy drink: +1 stamina for {p} coins ({left} left today).', '에너지 드링크: 코인 {p}개로 체력 +1 (오늘 {left}개 남음).'),
-  drinkBuy: tx('Drink it', '마시기'), drinkNone: tx('The machine is empty for today. Come back tomorrow!', '오늘은 다 팔렸어요. 내일 다시 와요!'),
-  drinkFull: tx('Your stamina is already full.', '체력이 이미 가득이에요.'),
   gift: tx('Daily gift: +{n} coins! See you tomorrow.', '오늘의 출석 선물: 코인 +{n}! 내일 또 와요.'),
   giftDone: tx('You already got today’s gift. Come back tomorrow.', '오늘 선물은 이미 받았어요. 내일 또 와요.'),
   evalTitle: tx('Monthly evaluation', '월말 평가'),
@@ -74,12 +82,12 @@ const T = {
   chapterSoon: tx('Your debut story starts in the next update. Your trainee is saved, and you can keep training and dressing up until then.', '데뷔 스토리는 다음 업데이트에서 시작돼요. 연습생은 저장돼 있고, 그때까지 계속 연습하고 꾸밀 수 있어요.'),
   debutCard: tx('Debut confirmed', '데뷔 확정'),
   nameNeeded: tx('Pick a stage name first.', '예명을 먼저 정해 주세요.'),
-  npc: { manager: tx('Manager Yoon', '윤 실장'), dance: tx('Coach Mina', '미나 코치'), vocal: tx('Coach Jun', '준 코치'), ceo: tx('CEO Park', '박 대표'), hana: tx('Hana (trainee)', '하나 (연습생)') },
+  npc: { manager: tx('Manager Yoon', '윤 실장'), dance: tx('Coach Mina', '미나 코치'), vocal: tx('Coach Seo', '서 코치'), ceo: tx('CEO Park', '박 대표'), hana: tx('Hana (trainee)', '하나 (연습생)'), jun: tx('Jun (trainee, vocal)', '준 (동기 · 보컬)'), rio: tx('Rio (trainee, dance)', '리오 (동기 · 댄스)'), yuna: tx('Yuna (trainee, rap)', '유나 (동기 · 랩)'), fan: tx('Bomi (fan no. 1)', '보미 (팬 1호)') },
   intro: [
     tx('Welcome to KChingu Entertainment, {n}! You passed the audition. I’m Manager Yoon.', 'KChingu 엔터테인먼트에 온 걸 환영해요, {n}! 오디션 합격이에요. 나는 윤 실장.'),
     tx('From today you’re a trainee. Practise dance and vocals in the practice room. Every session costs a little stamina.', '오늘부터 연습생이에요. 연습실에서 댄스랑 보컬을 연습해요. 연습할 때마다 체력이 조금 들어요.'),
-    tx('Practice earns coins. Spend them on outfits in the lounge wardrobe. A good look raises your Visual.', '연습하면 코인이 생겨요. 라운지 옷장에서 옷을 사 입으면 비주얼이 올라가요.'),
-    tx('When you’re ready, apply for the monthly evaluation at the agency office outside. Pass three and… we’ll talk about your debut. 😉', '준비되면 밖에 있는 기획사 사무실에서 월말 평가를 신청해요. 세 번 통과하면… 데뷔 얘기를 해 봐요. 😉'),
+    tx('Practice earns coins and XP. Level up to unlock outfits, and a good look raises your Visual.', '연습하면 코인과 경험치가 쌓여요. 레벨이 오르면 새 옷이 열리고, 예쁘게 입으면 비주얼이 올라가요.'),
+    tx('When you’re ready, take the monthly evaluation (the goal card below). Pass three and… we’ll talk about your debut. 😉', '준비되면 아래 목표 카드에서 월말 평가를 받아요. 세 번 통과하면… 데뷔 얘기를 해 봐요. 😉'),
   ],
   coachDance: tx('Arrows fall on the beat. Tap when they touch the line. Same song, same steps: practise and you’ll remember them!', '박자에 맞춰 화살표가 떨어져요. 선에 닿을 때 눌러요. 같은 곡은 같은 안무라서 연습할수록 외워져요!'),
   coachVocal: tx('Hold to raise your voice, let go to lower it. Stay on the line and you’ll sound great.', '누르면 음이 올라가고 떼면 내려가요. 선 위에 머물면 노래가 예쁘게 나와요.'),
@@ -100,7 +108,29 @@ const T = {
     tx('Free coins at the convenience store every day. I never skip it. 🍙', '편의점에서 매일 코인 선물 줘. 나는 절대 안 빼먹어. 🍙'),
     tx('I practised until 3 a.m. yesterday… Don’t be like me, stamina comes back on its own. 😴', '어제 새벽 3시까지 연습했어… 나처럼 하지 마. 체력은 알아서 차.'),
   ],
-  cafe: tx('Your fan café has {f} members. Share your trainee card and grow it!', '내 팬카페 회원 {f}명. 연습생 카드를 공유해서 키워 봐요!'),
+  me: { intro: tx('Thank you! I’ll work really hard!', '감사합니다! 정말 열심히 할게요!'), pass: tx('I did it!! Thank you!', '해냈다!! 감사합니다!'), fail: tx('Ah… I’ll practise more.', '아… 더 연습할게요.'), ceo: tx('Really?! Me?!', '정말요?! 제가요?!') },
+  friendTips: {
+    jun: [
+      tx('Before vocal practice I hum for one minute. Try holding the note in the middle of the band, not the edge.', '보컬 연습 전에 1분 허밍해. 음정 띠 가장자리 말고 한가운데를 노려 봐.'),
+      tx('Hey! Want to practise together later? I always do my missions first.', '야! 이따 같이 연습할래? 나는 미션부터 깨고 시작해.'),
+      tx('I left you something by the mirror. Don’t tell the manager. 🍫', '거울 옆에 뭐 놔뒀어. 실장님한테는 비밀. 🍫'),
+    ],
+    rio: [
+      tx('Watch the lanes, not the floor. Your eyes are faster than you think.', '바닥 말고 레인을 봐. 눈이 생각보다 빨라.'),
+      tx('…You were good today. Don’t get cocky.', '…오늘 괜찮더라. 그렇다고 방심하진 마.'),
+      tx('Black looks good on a stage. Just saying.', '무대엔 블랙이 잘 받아. 그냥 그렇다고.'),
+    ],
+    yuna: [
+      tx('Outfits matter in evaluations! Check the concept before you go in.', '평가 땐 옷도 점수야! 들어가기 전에 콘셉트 꼭 확인해.'),
+      tx('Come back tomorrow too, okay? The attendance gift gets bigger every day in a row.', '내일도 와야 돼? 출석 선물은 연속으로 올수록 커져.'),
+      tx('Let’s debut together. Promise! 🤙', '우리 같이 데뷔하자. 약속! 🤙'),
+    ],
+  },
+  friendGift: tx('{n} dropped by! +{c} coins', '{n} 놀러 왔다! 코인 +{c}'),
+  away: tx('While you were away, {n} kept practising on their own. +{x} XP', '자리 비운 동안 {n} 혼자 자습했어요. 경험치 +{x}'),
+  streak: tx('{s} days in a row!', '{s}일 연속 출석!'),
+  hanaHi: tx('Hi, I’m Hana, I joined last month! Tap me any time and I’ll tell you a trick.', '안녕, 난 하나! 지난달에 들어왔어. 나 누르면 꿀팁 알려 줄게.'),
+  cafe: tx('Your trainee card: share it and grow your fandom!', '내 연습생 카드: 공유해서 팬을 늘려 봐요!'),
   setup: {
     title: tx('Create your trainee', '연습생 만들기'), girl: tx('Girl', '여자'), boy: tx('Boy', '남자'),
     name: tx('Stage name', '예명'), namePh: tx('e.g. Luna, Jay, Mochi', '예: 루나, 제이, 모찌'),
@@ -110,8 +140,8 @@ const T = {
 };
 const faq = [
   [tx('How do I play the K-pop trainee game?', 'K팝 연습생 키우기는 어떻게 하나요?'),
-   tx('Create a trainee, practise in the practice room (dance and vocal mini-games), earn coins, buy and wear outfits in the lounge wardrobe and apply for the monthly evaluation at the agency. Pass three evaluations to join the debut team and choose your debut path.',
-      '연습생을 만들고, 연습실에서 댄스·보컬 미니게임으로 연습해 코인을 모으고, 라운지 옷장에서 옷을 사 입은 뒤 기획사에서 월말 평가를 신청해요. 평가 세 번을 통과하면 데뷔조가 되고 데뷔 방향을 골라요.')],
+   tx('Create a trainee and tap the big buttons: vocal and dance practice (short mini-games) give XP and coins, rest refills stamina, and dress up changes the outfit. Level up, clear the daily missions and pass three monthly evaluations to join the debut team.',
+      '연습생을 만들고 큰 버튼만 누르면 돼요. 보컬·댄스 연습(짧은 미니게임)으로 경험치와 코인을 모으고, 휴식으로 체력을 채우고, 꾸미기로 옷을 갈아입어요. 레벨을 올리고 오늘의 미션을 깨고 월말 평가 세 번을 통과하면 데뷔조가 돼요.')],
   [tx('Do I need an account?', '가입해야 하나요?'),
    tx('No. Your trainee is saved in this browser on this device. If you clear the browser data or switch phones, the trainee starts over.',
       '아니요. 연습생은 이 기기의 브라우저에 저장돼요. 브라우저 데이터를 지우거나 기기를 바꾸면 처음부터 시작해요.')],
@@ -138,19 +168,20 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
       <!-- create -->
       <section class="tg-setup" data-setup hidden>
         <h2>{T.setup.title}</h2>
-        <div class="tg-setup-row">
-          <div class="tg-setup-av" data-setup-av></div>
-          <div class="tg-setup-form">
-            <div class="tg-seg" role="radiogroup" aria-label={T.setup.title}>
-              <button type="button" data-g="f" role="radio">👧 {T.setup.girl}</button>
-              <button type="button" data-g="m" role="radio">👦 {T.setup.boy}</button>
-            </div>
-            <label class="tg-lbl" for="tg-name">{T.setup.name}</label>
-            <input id="tg-name" data-name maxlength="14" autocomplete="off" placeholder={T.setup.namePh} />
-            <p class="tg-lbl">{T.skin}</p><div class="tg-sw" data-skins></div>
-            <p class="tg-lbl">{T.hairColor}</p><div class="tg-sw" data-hcs></div>
-          </div>
+        <div class="tg-pick" role="radiogroup" aria-label={T.setup.title}>
+          <button type="button" class="tg-card" data-g="f" role="radio">
+            <img src="/game/trainee/sprites/f-photo.webp" alt={T.setup.girl} width="390" height="516" loading="eager" />
+            <span class="tg-card-px"><img src="/game/trainee/sprites/f-front0.png" alt="" width="64" height="115" /></span>
+            <b>👧 {T.setup.girl}</b>
+          </button>
+          <button type="button" class="tg-card" data-g="m" role="radio">
+            <img src="/game/trainee/sprites/m-photo.webp" alt={T.setup.boy} width="390" height="516" loading="eager" />
+            <span class="tg-card-px"><img src="/game/trainee/sprites/m-front0.png" alt="" width="60" height="117" /></span>
+            <b>👦 {T.setup.boy}</b>
+          </button>
         </div>
+        <label class="tg-lbl" for="tg-name">{T.setup.name}</label>
+        <input id="tg-name" class="tg-name" data-name maxlength="14" autocomplete="off" placeholder={T.setup.namePh} />
         <p class="tg-warn" data-setup-warn></p>
         <button type="button" class="tg-cta" data-create>{T.setup.go}</button>
         <p class="tg-note">{T.setup.saved}</p>
@@ -160,27 +191,33 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
       <section class="tg-world" data-world hidden>
         <div class="tg-hud">
           <span class="tg-who"><b data-hud-name></b> <small data-hud-rank></small></span>
-          <span class="tg-st" title={T.stamina}><span data-hud-st></span><small data-hud-next></small></span>
           <span class="tg-coin" title={T.coins}>🪙 <b data-hud-coins></b></span>
           <button type="button" class="tg-snd" data-snd aria-label={T.sound}>🔊</button>
         </div>
-        <div class="tg-scene" data-scene>
-          <img data-bg alt="" width="822" height="348" decoding="async" />
-          <div class="tg-mini" data-mini aria-hidden="true"></div>
-          <div data-spots></div>
+        <div class="tg-stage" data-stage>
+          <div class="tg-lvbox"><b data-lv></b><i><b data-xp></b></i><small data-xp-t></small></div>
+          <div class="tg-day" data-day></div>
+          <button type="button" class="tg-hana" data-hana aria-label={T.npc.hana}></button>
+          <div class="tg-fanspr" data-fanspr aria-hidden="true"></div>
+          <div class="tg-aura" data-aura aria-hidden="true"><i></i><i></i><i></i></div>
+          <div class="tg-hero" data-hero></div>
+          <div class="tg-bubble" data-bubble hidden></div>
         </div>
-        <div class="tg-me">
-          <div class="tg-me-av" data-me-av></div>
-          <div class="tg-me-stats">
-            <div class="tg-bar"><span>🎤 {T.vocal}</span><i><b data-bar="vocal"></b></i><em data-val="vocal"></em></div>
-            <div class="tg-bar"><span>💃 {T.dance}</span><i><b data-bar="dance"></b></i><em data-val="dance"></em></div>
-            <div class="tg-bar"><span>✨ {T.visual}</span><i><b data-bar="visual"></b></i><em data-val="visual"></em></div>
-            <p class="tg-fans">💗 {T.fans} <b data-val="fans"></b></p>
-            <p class="tg-goal" data-goal></p>
-          </div>
+        <div class="tg-stats">
+          <div class="tg-bar"><span>🎤 {T.vocal}</span><i><b data-bar="vocal"></b></i><em data-val="vocal"></em></div>
+          <div class="tg-bar"><span>💃 {T.dance}</span><i><b data-bar="dance"></b></i><em data-val="dance"></em></div>
+          <div class="tg-bar"><span>✨ {T.visual}</span><i><b data-bar="visual"></b></i><em data-val="visual"></em></div>
+          <div class="tg-bar st"><span>⚡ {T.stamina}</span><span class="tg-hearts" data-hud-st></span><small data-hud-next></small></div>
+          <p class="tg-fans">💗 {T.fans} <b data-val="fans"></b></p>
         </div>
-        <div class="tg-acts" data-acts></div>
-        <nav class="tg-rooms" data-rooms></nav>
+        <div class="tg-big">
+          <button type="button" data-act="vocal"><span>🎤</span><b>{T.actVocal}</b><small>⚡1</small></button>
+          <button type="button" data-act="dance"><span>💃</span><b>{T.actDance}</b><small>⚡1</small></button>
+          <button type="button" data-act="rest"><span>😴</span><b>{T.actRest}</b><small data-rest-t></small></button>
+          <button type="button" data-act="dress"><span>👗</span><b>{T.actDress}</b><small data-dress-t></small></button>
+        </div>
+        <div class="tg-goalcard" data-goalcard></div>
+        <div class="tg-missions"><h3>📅 {T.missionsT}</h3><ul data-missions></ul></div>
         <p class="tg-foot"><button type="button" class="tg-link" data-share-me>📤 {T.share}</button> <button type="button" class="tg-link" data-reset>{T.reset}</button></p>
       </section>
     </div>
@@ -203,10 +240,11 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
     <section class="tg-info">
       <h2>{tx('How to play', '하는 법')}</h2>
       <ol>
-        <li>{tx('Create your trainee: girl or boy, stage name, skin and hair colour.', '연습생 만들기: 여자/남자, 예명, 피부와 머리색.')}</li>
-        <li>{tx('Practice room: the mirror is dance (tap arrows on the beat), the speakers are vocal (hold to follow the pitch line). Each session uses 1 stamina; stamina refills over time.', '연습실: 거울은 댄스(박자에 맞춰 화살표), 스피커는 보컬(누르고 떼며 음정 선 따라가기). 한 번에 체력 1, 시간이 지나면 다시 차요.')}</li>
-        <li>{tx('Lounge: buy and wear outfits in the lockers. Outfits raise Visual, and matching this month’s concept helps at the evaluation.', '라운지: 옷장에서 옷을 사서 입어요. 옷은 비주얼을 올리고, 이번 달 콘셉트에 맞추면 평가에 유리해요.')}</li>
-        <li>{tx('Street: daily gift at the convenience store, then apply for the monthly evaluation at the agency. Pass C → B → A → debut team, and the CEO asks about your debut.', '거리: 편의점 출석 선물을 받고, 기획사에서 월말 평가를 신청해요. C → B → A → 데뷔조가 되면 대표님이 데뷔 상담을 해요.')}</li>
+        <li>{tx('Create your trainee: girl or boy and a stage name.', '연습생 만들기: 여자/남자를 고르고 예명을 정해요.')}</li>
+        <li>{tx('Tap Vocal or Dance: a 30-second mini-game (hold to follow the pitch line, or tap arrows on the beat). Each one uses 1 heart of stamina, and stamina refills over time or with Rest.', '보컬이나 댄스를 눌러요: 30초 미니게임(누르고 떼며 음정 선 따라가기, 또는 박자에 맞춰 화살표). 한 번에 하트 1개, 하트는 시간이 지나거나 휴식하면 다시 차요.')}</li>
+        <li>{tx('Level up with XP: every level refills stamina, gives coins and opens new outfits in Dress up.', '경험치로 레벨 업: 레벨이 오를 때마다 체력이 차고 코인을 받고, 꾸미기에 새 옷이 열려요.')}</li>
+        <li>{tx('Come back every day: attendance gift (bigger every day in a row), three daily missions, a trainee friend with a small gift, and XP your trainee earns while you’re away.', '매일 들러요: 출석 선물(연속일수록 커져요), 오늘의 미션 3개, 놀러 온 동기의 작은 선물, 자리 비운 동안 쌓인 자습 경험치.')}</li>
+        <li>{tx('When the goal card is full, take the monthly evaluation: C → B → A → debut team, and the CEO asks about your debut.', '목표 카드가 다 차면 월말 평가를 받아요. C → B → A → 데뷔조가 되면 대표님이 데뷔 상담을 해요.')}</li>
       </ol>
     </section>
     <section class="tg-faq">
@@ -218,8 +256,8 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
 </Base>
 
 <script>
-  import { avatarSvg, type Look } from '../lib/trainee/avatar';
-  import { ITEMS, SONGS, RANKS, EVALS, HAIR_COLORS, SKINS, STAMINA_MAX, STAMINA_REGEN_MIN, DRINK_PRICE, DRINKS_PER_DAY, DAILY_GIFT, type Item, type Slot, type Song } from '../lib/trainee/data';
+  import { dressed, type Frame } from '../lib/trainee/sprite';
+  import { ITEMS, SONGS, RANKS, EVALS, STAMINA_MAX, STAMINA_REGEN_MIN, DRINK_PRICE, DRINKS_PER_DAY, DAILY_GIFT, REST_MIN, REST_GAIN, LEVEL_COINS, itemLevel, xpNeed, type Slot, type Song, type Item } from '../lib/trainee/data';
   import { runDance, runVocal, audio, type GameResult } from '../lib/trainee/minigames';
 
   const T = JSON.parse(document.querySelector('[data-tg-t]')!.textContent || '{}');
@@ -229,35 +267,66 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
   const esc = (s: string) => s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]!));
   const fmt = (s: string, v: Record<string, string | number>) => s.replace(/\{(\w+)\}/g, (_, k) => String(v[k] ?? ''));
   const KEY = 'kc-trainee';
-  const REGEN = STAMINA_REGEN_MIN * 60000;
+  const REGEN = STAMINA_REGEN_MIN * 60000, RESTMS = REST_MIN * 60000;
   const today = () => new Date().toLocaleDateString('en-CA');
+  const SLOTS: Slot[] = ['set', 'top', 'bottom', 'shoes', 'acc'];
+  type Outfit = Record<Slot, string>;
+  const START: Outfit = { set: 'none', top: 'sky', bottom: 'denim', shoes: 'white', acc: 'none' };
+  type Day = { date: string; plays: number; vocal: number; dance: number; gradeA: number; rest: number; dress: number; claimed: string[]; bonus?: boolean };
+  const newDay = (): Day => ({ date: today(), plays: 0, vocal: 0, dance: 0, gradeA: 0, rest: 0, dress: 0, claimed: [] });
 
   interface Save {
-    v: 1; g: 'f' | 'm'; name: string; look: Look; owned: string[];
+    v: 2; g: 'f' | 'm'; name: string; outfit: Outfit; owned: string[];
     coins: number; vocal: number; dance: number; fans: number; rank: number;
     stamina: number; stAt: number; drinkDay: string; drinks: number; giftDay: string;
     best: Record<string, number>; plays: number; debut?: 'group' | 'coed' | 'solo'; muted?: boolean;
+    lv?: number; xp?: number; days?: number; restAt?: number; day?: Day; fanMet?: boolean; streak?: number; seenAt?: number; friendDay?: string;
   }
   let S: Save | null = null;
-  let room: 'practice' | 'lounge' | 'street' = 'practice';
-  const save = () => { try { if (S) localStorage.setItem(KEY, JSON.stringify(S)); } catch {} };
-  const load = (): Save | null => { try { const s = JSON.parse(localStorage.getItem(KEY) || 'null'); return s && s.v === 1 && s.look ? s : null; } catch { return null; } };
+  const save = () => { try { if (S) { S.seenAt = Date.now(); localStorage.setItem(KEY, JSON.stringify(S)); } } catch {} };
+  const load = (): Save | null => {
+    try {
+      const s = JSON.parse(localStorage.getItem(KEY) || 'null');
+      if (!s) return null;
+      if (s.v === 1) { s.v = 2; s.outfit = { ...START }; s.owned = []; delete s.look; s.coins += 200; } // v1 trainees keep stats; old SD clothes are refunded as coins
+      if (s.outfit && !s.outfit.set) s.outfit.set = 'none';
+      if (!s.lv) { s.lv = 1 + Math.floor(((s.vocal || 0) + (s.dance || 0)) / 12); s.xp = 0; s.days = s.days || 1; }
+      return s.v === 2 && s.outfit ? s : null;
+    } catch { return null; }
+  };
 
-  const item = (id: string) => ITEMS.find((i) => i.id === id);
-  const lookIds = (l: Look) => (['hair', 'top', 'bottom', 'shoes', 'acc'] as Slot[]).map((s) => `${s}:${(l as any)[s]}`);
-  const visual = () => S ? lookIds(S.look).reduce((a, id) => a + (item(id)?.style || 0), 0) : 0;
-  const conceptCount = (c: string) => S ? lookIds(S.look).filter((id) => item(id)?.concept === c).length : 0;
+  const item = (slot: Slot, id: string) => ITEMS.find((i) => i.id === `${slot}:${id}`);
+  const hasSet = () => !!S && S.outfit.set !== 'none';
+  const worn = (): Slot[] => hasSet() ? ['set', 'acc'] : ['top', 'bottom', 'shoes', 'acc']; // a set replaces jacket, pants and shoes
+  const visual = () => S ? worn().reduce((a, sl) => a + (item(sl, S!.outfit[sl])?.style || 0), 0) : 0;
+  const conceptCount = (c: string) => S ? worn().filter((sl) => item(sl, S!.outfit[sl])?.concept === c).length + (hasSet() && item('set', S!.outfit.set)?.concept === c ? 2 : 0) : 0;
   const stars = (acc: number) => (acc >= 0.92 ? 3 : acc >= 0.8 ? 2 : acc >= 0.6 ? 1 : 0);
   const grade = (acc: number) => (acc >= 0.92 ? 'S' : acc >= 0.8 ? 'A' : acc >= 0.65 ? 'B' : 'C');
+  const day = () => { if (!S!.day || S!.day.date !== today()) S!.day = newDay(); return S!.day; };
 
-  // ---------- NPC looks ----------
-  const NPC: Record<string, Look> = {
-    manager: { skin: '#f7d7c4', hairColor: '#2b2222', hair: 'short', top: 'blazer', bottom: 'jeans', shoes: 'loafers', acc: 'glasses' },
-    dance: { skin: '#e9b896', hairColor: '#1a1a1a', hair: 'pony', top: 'crop', bottom: 'cargo', shoes: 'hightops', acc: 'cap' },
-    vocal: { skin: '#f7d7c4', hairColor: '#5a3a2a', hair: 'wolf', top: 'knit', bottom: 'jeans', shoes: 'boots', acc: 'mic' },
-    ceo: { skin: '#f7d7c4', hairColor: '#9a9aa6', hair: 'short', top: 'blazer', bottom: 'leather', shoes: 'loafers', acc: 'none' },
-    hana: { skin: '#fbe3d3', hairColor: '#5a3a2a', hair: 'bob', top: 'hoodie', bottom: 'pleated', shoes: 'sneakers', acc: 'pin' },
-  };
+  // ---------- the owner's pixel character, wearing the outfit ----------
+  const colors = (o: Outfit) => ({ set: o.set, top: item('top', o.top)?.color || '', bottom: item('bottom', o.bottom)?.color || '', shoes: item('shoes', o.shoes)?.color || '' });
+  function sprite(frame: Frame, o?: Outfit, g?: 'f' | 'm') {
+    const out = o || S?.outfit || START, gg = g || S?.g || 'f';
+    return dressed(gg, frame, colors(out), out.acc);
+  }
+  async function paint(el: HTMLElement | null, frame: Frame, o?: Outfit, g?: 'f' | 'm') {
+    if (!el) return;
+    let img = el.querySelector('img');
+    if (!img) { img = document.createElement('img'); img.alt = S?.name || ''; img.className = 'px'; el.append(img); }
+    const tag = `${frame}|${JSON.stringify(o || S?.outfit)}|${g || S?.g}`; img.dataset.tag = tag;
+    const url = await sprite(frame, o, g);
+    if (img.dataset.tag === tag) img.src = url;
+  }
+  const npcImg = (who: string, frame: string) => `<img class="px" src="/game/trainee/sprites/${who}-${frame}.png" alt="">`;
+  const MOOD: Record<string, Frame> = { smile: 'face0', plain: 'face1', worried: 'face1', happy: 'face2', wow: 'face2', tired: 'face3' };
+  const NPC: Record<string, string> = { manager: '👔', dance: '💃', vocal: '🎙️', ceo: '🏢' };
+  const FACES = { smile: 'face0', serious: 'face1', wow: 'face2', happy: 'face3' };
+  const NPCFACE: Record<string, Record<string, string>> = { hana: FACES, fan: FACES, jun: FACES, rio: FACES, yuna: FACES };
+  // one trainee friend drops by each day (2 boys + 2 girls), picked from the date
+  const FRIENDS = ['hana', 'jun', 'rio', 'yuna'] as const;
+  const friendToday = () => { const d = today(); let h = 0; for (const c of d) h = (h * 31 + c.charCodeAt(0)) >>> 0; return FRIENDS[h % FRIENDS.length]; };
+  const FRIEND_GIFT = 15, AWAY_MIN_H = 2, AWAY_XP_H = 4, AWAY_XP_MAX = 40;
 
   // ---------- stamina ----------
   function tickStamina() {
@@ -269,7 +338,7 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
   }
 
   // ---------- dialog ----------
-  type Line = { who: string; text: string; mood?: any; choices?: { label: string; sub?: string; val: string }[] };
+  type Line = { who: string; text: string; mood?: string; choices?: { label: string; sub?: string; val: string }[] };
   function dialog(lines: Line[]): Promise<string | null> {
     const box = $('[data-dlg]'), face = $('[data-dlg-face]'), nameEl = $('[data-dlg-name]'), text = $('[data-dlg-text]'), ch = $('[data-dlg-ch]'), next = $<HTMLButtonElement>('[data-dlg-next]');
     box.hidden = false;
@@ -277,8 +346,9 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
       let i = 0;
       const show = () => {
         const l = lines[i];
-        const look = l.who === 'me' && S ? S.look : NPC[l.who];
-        face.innerHTML = look ? avatarSvg(look, { mood: l.mood || 'smile' }) : '';
+        if (l.who === 'me') { face.className = 'tg-dlg-face'; face.innerHTML = ''; paint(face, MOOD[l.mood || 'smile'] || 'face0'); }
+        else if (NPCFACE[l.who]) { face.className = 'tg-dlg-face'; face.innerHTML = npcImg(l.who, NPCFACE[l.who][l.mood || 'smile'] || 'face0'); }
+        else { face.className = 'tg-dlg-face npc'; face.innerHTML = `<span>${NPC[l.who] || '💬'}</span>`; }
         nameEl.textContent = l.who === 'me' && S ? S.name : T.npc[l.who] || '';
         text.textContent = l.text;
         ch.innerHTML = ''; next.hidden = !!l.choices;
@@ -295,222 +365,260 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
 
   // ---------- sheet (overlay) ----------
   const ov = $('[data-ov]'), sheet = $('[data-sheet]');
-  function openSheet(html: string) { sheet.innerHTML = `<button type="button" class="tg-x" data-x aria-label="${T.close}">✕</button>${html}`; ov.hidden = false; document.body.classList.add('tg-lock'); $('[data-x]', sheet).onclick = closeSheet; }
+  function openSheet(html: string) { sheet.classList.remove('wide'); sheet.innerHTML = `<button type="button" class="tg-x" data-x aria-label="${T.close}">✕</button>${html}`; ov.hidden = false; document.body.classList.add('tg-lock'); $('[data-x]', sheet).onclick = closeSheet; }
   function closeSheet() { ov.hidden = true; sheet.innerHTML = ''; document.body.classList.remove('tg-lock'); }
   ov.addEventListener('click', (e) => { if (e.target === ov) closeSheet(); });
   function toast(msg: string) {
     const t = document.createElement('div'); t.className = 'tg-toast'; t.textContent = msg; document.body.append(t);
     setTimeout(() => t.classList.add('out'), 2200); setTimeout(() => t.remove(), 2700);
   }
+  let bubbleT = 0;
+  function bubble(msg: string, ms = 2600) { const b = $('[data-bubble]'); b.textContent = msg; b.hidden = false; clearTimeout(bubbleT); bubbleT = window.setTimeout(() => { b.hidden = true; }, ms); }
 
-  // ---------- rooms ----------
-  type Spot = { id: string; x: number; y: number; icon: string; act: () => void };
-  const ROOMS: Record<string, { bg: string; w: number; h: number; spots: Spot[]; mini: [number, number] }> = {
-    practice: { bg: '/game/trainee/practice.webp', w: 822, h: 348, mini: [46, 88], spots: [
-      { id: 'mirror', x: 50, y: 26, icon: '💃', act: () => songPicker('dance') },
-      { id: 'speakers', x: 21, y: 34, icon: '🎤', act: () => songPicker('vocal') },
-      { id: 'board', x: 6, y: 62, icon: '📋', act: () => evalInfo() },
-      { id: 'toLounge', x: 95, y: 60, icon: '🚪', act: () => go('lounge') },
-    ] },
-    lounge: { bg: '/game/trainee/lounge.webp', w: 640, h: 404, mini: [46, 90], spots: [
-      { id: 'lockers', x: 79, y: 22, icon: '👗', act: () => wardrobe() },
-      { id: 'vending', x: 64, y: 24, icon: '🥤', act: () => drink() },
-      { id: 'sofa', x: 42, y: 52, icon: '💬', act: () => chat() },
-      { id: 'board', x: 41, y: 14, icon: '📋', act: () => evalInfo() },
-      { id: 'toPractice', x: 7, y: 60, icon: '🚪', act: () => go('practice') },
-      { id: 'toStreet', x: 93, y: 62, icon: '🌆', act: () => go('street') },
-    ] },
-    street: { bg: '/game/trainee/street.webp', w: 1008, h: 630, mini: [62, 74], spots: [
-      { id: 'agency', x: 37, y: 44, icon: '🏢', act: () => evalInfo() },
-      { id: 'store', x: 74, y: 38, icon: '🍙', act: () => gift() },
-      { id: 'cafe', x: 93, y: 36, icon: '💗', act: () => cafe() },
-      { id: 'toLounge', x: 8, y: 70, icon: '🚪', act: () => go('lounge') },
-    ] },
-  };
-  function go(r: typeof room) { room = r; renderWorld(); }
-
-  // ---------- render ----------
-  function renderWorld() {
+  // ---------- main screen ----------
+  const AURA = ['', 'r1', 'r2', 'r3'];
+  function render() {
     if (!S) return;
-    tickStamina();
-    const R = ROOMS[room];
-    const bg = $<HTMLImageElement>('[data-bg]');
-    if (bg.getAttribute('src') !== R.bg) { bg.src = R.bg; bg.width = R.w; bg.height = R.h; }
-    $('[data-scene]').style.aspectRatio = `${R.w} / ${R.h}`;
-    const mini = $('[data-mini]'); mini.innerHTML = avatarSvg(S.look, { mood: 'smile' }); mini.style.left = R.mini[0] + '%'; mini.style.top = R.mini[1] + '%';
-    $('[data-spots]').innerHTML = R.spots.map((s) => `<button type="button" class="tg-spot" style="left:${s.x}%;top:${s.y}%" data-spot="${s.id}"><span>${s.icon}</span><em>${esc(T.spot[s.id])}</em></button>`).join('');
-    $('[data-acts]').innerHTML = R.spots.filter((s) => !s.id.startsWith('to')).map((s) => `<button type="button" data-spot="${s.id}">${s.icon} ${esc(T.spot[s.id])}</button>`).join('');
-    $('[data-rooms]').innerHTML = (['practice', 'lounge', 'street'] as const).map((r) => `<button type="button" data-room="${r}" class="${r === room ? 'on' : ''}"${r === room ? ' aria-current="true"' : ''}>${{ practice: '🪞', lounge: '🛋️', street: '🌆' }[r]} ${esc(T.rooms[r])}</button>`).join('');
-    document.querySelectorAll<HTMLElement>('[data-spot]').forEach((b) => b.onclick = () => R.spots.find((s) => s.id === b.dataset.spot)!.act());
-    document.querySelectorAll<HTMLElement>('[data-room]').forEach((b) => b.onclick = () => go(b.dataset.room as any));
-    renderHud(); renderMe();
+    tickStamina(); day();
+    const hero = $('[data-hero]'); hero.className = 'tg-hero'; paint(hero, 'front0');
+    $('[data-aura]').className = `tg-aura ${AURA[Math.min(3, S.rank)]}`; // B sparkles, A glow, debut team stage lights
+    const fr = friendToday(), hb = $('[data-hana]'); hb.innerHTML = npcImg(fr, 'front0'); hb.setAttribute('aria-label', T.npc[fr]); hb.classList.toggle('gift', S.friendDay !== today());
+    // fans with light sticks gather as the trainee levels up: 1 → 3 → 10
+    const lv = S.lv || 1, n = lv >= 10 ? 10 : lv >= 6 ? 3 : lv >= 3 ? 1 : 0;
+    $('[data-fanspr]').innerHTML = Array.from({ length: n }, (_, i) => `<span class="f${i}" style="--d:${(i * 0.37) % 1}s">${npcImg('fan', 'front3')}<em></em></span>`).join('');
+    $('[data-fanspr]').className = `tg-fanspr n${n}`;
+    const need = xpNeed(S.lv!);
+    $('[data-lv]').textContent = `Lv.${S.lv}`;
+    $('[data-xp]').style.width = Math.min(100, (S.xp! / need) * 100) + '%';
+    $('[data-xp-t]').textContent = `${S.xp}/${need}`;
+    $('[data-day]').textContent = fmt(T.dayN, { d: S.days || 1 });
+    renderHud(); renderStats(); renderGoal(); renderMissions();
   }
   function renderHud() {
     if (!S) return;
     $('[data-hud-name]').textContent = S.name;
     $('[data-hud-rank]').textContent = nm(RANKS[S.rank]);
-    $('[data-hud-st]').textContent = '⚡'.repeat(S.stamina) + '·'.repeat(STAMINA_MAX - S.stamina);
+    $('[data-hud-st]').textContent = '❤️'.repeat(S.stamina) + '🤍'.repeat(STAMINA_MAX - S.stamina);
     $('[data-hud-coins]').textContent = String(S.coins);
     $('[data-snd]').textContent = S.muted ? '🔇' : '🔊';
     const nx = $('[data-hud-next]');
     if (S.stamina >= STAMINA_MAX) nx.textContent = '';
-    else { const left = Math.max(0, REGEN - (Date.now() - S.stAt)); nx.textContent = ' ' + fmt(T.nextIn, { m: Math.floor(left / 60000), s: String(Math.floor(left / 1000) % 60).padStart(2, '0') }); }
+    else { const left = Math.max(0, REGEN - (Date.now() - S.stAt)); nx.textContent = fmt(T.nextIn, { m: Math.floor(left / 60000), s: String(Math.floor(left / 1000) % 60).padStart(2, '0') }); }
+    const rl = Math.max(0, RESTMS - (Date.now() - (S.restAt || 0)));
+    $('[data-rest-t]').textContent = rl ? fmt(T.restIn, { m: Math.ceil(rl / 60000) }) : T.restOk;
+    const nb = ITEMS.filter((i) => (!i.g || i.g === S!.g) && i.price && !S!.owned.includes(i.id) && itemLevel(i) <= S!.lv! && i.price <= S!.coins).length;
+    $('[data-dress-t]').textContent = nb ? `🆕 ${nb}` : `✨ ${visual()}`;
   }
-  function renderMe() {
+  function renderStats() {
     if (!S) return;
-    $('[data-me-av]').innerHTML = avatarSvg(S.look, { mood: S.stamina ? 'smile' : 'tired' });
-    const vis = visual();
-    const ev = EVALS[S.rank];
-    const cap = ev ? ev.skill : 200;
-    for (const [k, v, max] of [['vocal', S.vocal, cap / 2], ['dance', S.dance, cap / 2], ['visual', vis, ev ? ev.visual : 44]] as [string, number, number][]) {
+    const vis = visual(), ev = EVALS[S.rank], cap = ev ? ev.skill : 200;
+    for (const [k, v, max] of [['vocal', S.vocal, cap / 2], ['dance', S.dance, cap / 2], ['visual', vis, ev ? ev.visual : 32]] as [string, number, number][]) {
       $(`[data-bar="${k}"]`).style.width = Math.min(100, (v / max) * 100) + '%';
       $(`[data-val="${k}"]`).textContent = String(v);
     }
     $('[data-val="fans"]').textContent = S.fans.toLocaleString();
-    const goal = $('[data-goal]');
-    if (ev) {
-      const ok = S.vocal + S.dance >= ev.skill && vis >= ev.visual;
-      goal.innerHTML = ok ? `🏢 <b>${esc(fmt(T.evalNeed, { r: nm(RANKS[S.rank + 1]) }).replace(/:$/, ''))}</b> ✅` :
-        `🎯 ${esc(nm(RANKS[S.rank + 1]))}: ${esc(fmt(T.evalSkill, { n: `${S.vocal + S.dance}/${ev.skill}` }))} · ${esc(fmt(T.evalVisual, { n: `${vis}/${ev.visual}` }))}`;
-      goal.classList.toggle('ok', ok);
-    } else goal.innerHTML = S.debut ? `🌟 ${esc(T.debutCard)}: <b>${esc(pathName(S.debut))}</b>` : '';
+  }
+  function renderGoal() {
+    if (!S) return;
+    const box = $('[data-goalcard]'), ev = EVALS[S.rank];
+    if (!ev) {
+      box.innerHTML = S.debut ? `<b>🌟 ${esc(T.debutCard)}: ${esc(pathName(S.debut))}</b><p>${esc(T.chapterSoon)}</p>` : `<button type="button" class="tg-cta sm" data-goal>${esc(T.goalReady)}</button>`;
+      box.querySelector<HTMLElement>('[data-goal]')?.addEventListener('click', () => debutTalk());
+      return;
+    }
+    const vis = visual(), sk = S.vocal + S.dance, ok = sk >= ev.skill && vis >= ev.visual;
+    const pct = (v: number, m: number) => Math.min(100, Math.round((v / m) * 100));
+    box.innerHTML = `<b>🏆 ${esc(fmt(T.goalEval, { r: nm(RANKS[S.rank + 1]) }))}</b>
+      <div class="tg-gp"><span>🎤+💃 ${sk}/${ev.skill}</span><i><b style="width:${pct(sk, ev.skill)}%"></b></i></div>
+      <div class="tg-gp"><span>✨ ${vis}/${ev.visual}</span><i><b style="width:${pct(vis, ev.visual)}%"></b></i></div>
+      <button type="button" class="tg-cta sm" data-goal ${ok ? '' : 'disabled'}>${esc(ok ? T.goalReady : T.goalNot)}</button>`;
+    if (ok) box.querySelector<HTMLElement>('[data-goal]')!.onclick = () => evalInfo();
+  }
+  // 3 missions a day, picked from the date so everyone gets the same set
+  const MPOOL: { id: string; done: (d: Day) => boolean }[] = [
+    { id: 'play3', done: (d) => d.plays >= 3 }, { id: 'vocal2', done: (d) => d.vocal >= 2 }, { id: 'dance2', done: (d) => d.dance >= 2 },
+    { id: 'gradeA', done: (d) => d.gradeA >= 1 }, { id: 'rest1', done: (d) => d.rest >= 1 }, { id: 'dress1', done: (d) => d.dress >= 1 }, { id: 'play5', done: (d) => d.plays >= 5 },
+  ];
+  function todaysMissions() {
+    const seed = today().split('-').reduce((a, x) => a * 31 + Number(x), 7);
+    const pool = [...MPOOL]; const out: typeof MPOOL = [];
+    let r = seed; while (out.length < 3) { r = (r * 1103515245 + 12345) % 2147483648; out.push(pool.splice(r % pool.length, 1)[0]); }
+    return out;
+  }
+  const M_COINS = 40, M_XP = 25, M_BONUS = 60;
+  function renderMissions() {
+    if (!S) return;
+    const d = day(), ms = todaysMissions();
+    $('[data-missions]').innerHTML = ms.map((m) => {
+      const ok = m.done(d), got = d.claimed.includes(m.id);
+      return `<li class="${got ? 'got' : ok ? 'ok' : ''}"><span>${got ? '✅' : ok ? '🎁' : '⬜'} ${esc(T.missions[m.id])}</span><small>${esc(fmt(T.mReward, { c: M_COINS, x: M_XP }))}</small>${ok && !got ? `<button type="button" data-claim="${m.id}">${esc(T.claim)}</button>` : got ? `<em>${esc(T.claimed)}</em>` : ''}</li>`;
+    }).join('');
+    document.querySelectorAll<HTMLElement>('[data-claim]').forEach((b) => b.onclick = () => {
+      const d2 = day(); if (d2.claimed.includes(b.dataset.claim!)) return;
+      d2.claimed.push(b.dataset.claim!); S!.coins += M_COINS; toast(`🎁 +${M_COINS} 🪙 · +${M_XP} XP`);
+      if (d2.claimed.length >= 3 && !d2.bonus) { d2.bonus = true; S!.coins += M_BONUS; setTimeout(() => toast(fmt(T.allDone, { c: M_BONUS })), 900); }
+      save(); addXp(M_XP); render();
+    });
+  }
+  async function addXp(x: number) {
+    if (!S) return;
+    S.xp! += x; const ups: number[] = [];
+    while (S.xp! >= xpNeed(S.lv!)) { S.xp! -= xpNeed(S.lv!); S.lv!++; ups.push(S.lv!); S.coins += LEVEL_COINS; S.stamina = Math.max(S.stamina, STAMINA_MAX); }
+    save(); render();
+    for (const lv of ups) {
+      const fresh = ITEMS.filter((i) => (!i.g || i.g === S!.g) && i.price && itemLevel(i) === lv).map((i) => nm(i));
+      const hero = $('[data-hero]'); hero.classList.add('lvup'); paint(hero, 'act0'); setTimeout(() => { hero.classList.remove('lvup'); paint(hero, 'front0'); }, 1800);
+      await dialog([{ who: 'me', text: `🎉 ${fmt(T.levelUp, { n: lv })} ${fmt(T.levelGift, { c: LEVEL_COINS })}${fresh.length ? ' ' + fmt(T.unlocked, { x: fresh.slice(0, 3).join(', ') }) : ''}`, mood: 'happy' }]);
+    }
   }
   const pathName = (p: string) => p === 'group' ? (S?.g === 'm' ? T.paths.group_m : T.paths.group_f) : T.paths[p];
 
-  // ---------- song picker + mini-games ----------
-  function songPicker(game: 'dance' | 'vocal', evalMode = false) {
+  // ---------- practice = mini-game with the best song unlocked so far ----------
+  const songFor = (game: 'dance' | 'vocal') => SONGS.filter((s) => s.game === game && s.rank <= S!.rank).pop()!;
+  async function practice(game: 'dance' | 'vocal') {
     if (!S) return;
-    const list = SONGS.filter((s) => s.game === game || (evalMode && true));
-    const songs = evalMode ? SONGS.filter((s) => s.rank <= S!.rank) : list;
-    const rows = songs.map((s) => {
-      const open = s.rank <= S!.rank, b = S!.best[s.id] || 0, st = stars(b);
-      return `<button type="button" class="tg-song" data-song="${s.id}" ${open ? '' : 'disabled'}>
-        <span class="tg-song-i">${s.game === 'dance' ? '💃' : '🎤'}</span><b>${esc(nm(s))}</b>
-        <small>${open ? `${'★'.repeat(st)}${'☆'.repeat(3 - st)} · ${b ? fmt(T.best, { n: Math.round(b * 100) }) : `${s.bpm} BPM`}` : '🔒 ' + esc(fmt(T.locked, { r: nm(RANKS[s.rank]) }))}</small>
-        <span class="tg-lv">${'●'.repeat(s.level)}${'○'.repeat(3 - s.level)}</span></button>`;
-    }).join('');
-    openSheet(`<h3>${evalMode ? T.evalPick : T.pickSong} ${evalMode ? '' : `· ${game === 'dance' ? T.dance : T.vocal}`}</h3>
-      <p class="tg-mute">${evalMode ? esc(T.evalStage) : `⚡ ${esc(T.cost)}`}</p><div class="tg-songs">${rows}</div>`);
-    sheet.querySelectorAll<HTMLButtonElement>('[data-song]').forEach((b) => b.onclick = async () => {
-      const song = SONGS.find((s) => s.id === b.dataset.song)!;
-      try { audio(); } catch {} // unlock sound inside the tap (iOS)
-      if (!evalMode) { tickStamina(); if (S!.stamina <= 0) { toast(T.noStamina); return; } }
-      closeSheet();
-      if (!evalMode && !S!.plays) await dialog([{ who: song.game === 'dance' ? 'dance' : 'vocal', text: song.game === 'dance' ? T.coachDance : T.coachVocal }]);
-      if (!evalMode && S!.plays === 1 && song.game === 'vocal' && !S!.best.river) await dialog([{ who: 'vocal', text: T.coachVocal }]);
-      play(song, evalMode);
-    });
+    try { audio(); } catch {} // unlock sound inside the tap (iOS)
+    tickStamina(); if (S.stamina <= 0) { bubble(T.noStamina); paint($('[data-hero]'), 'face3'); setTimeout(() => paint($('[data-hero]'), 'front0'), 1500); return; }
+    const song = songFor(game);
+    const seen = Object.keys(S.best).some((id) => SONGS.find((x) => x.id === id)?.game === game);
+    if (!seen) await dialog([{ who: game, text: game === 'dance' ? T.coachDance : T.coachVocal }]);
+    play(song, false);
   }
 
-  const POSES = ['p1', 'p2', 'p3', 'p4'];
+  const DANCE: Frame[] = ['act1', 'act0', 'front1', 'act1', 'act2', 'front3'];
   async function play(song: Song, evalMode: boolean) {
     if (!S) return;
     try { audio(); } catch {}
     if (!evalMode) { if (S.stamina >= STAMINA_MAX) S.stAt = Date.now(); S.stamina--; save(); }
     const playEl = $('[data-play]'), host = $('[data-play-host]'), avEl = $('[data-play-av]');
-    avEl.innerHTML = avatarSvg(S.look, { mood: 'smile' });
+    avEl.innerHTML = ''; avEl.className = 'tg-play-av';
+    await Promise.all([...DANCE, 'front0', 'face1'].map((f) => sprite(f as Frame)));
+    paint(avEl, 'front0');
     playEl.hidden = false; document.body.classList.add('tg-lock');
     const labels = { ...T, songName: nm(song) };
     let pi = 0;
     const onCombo = (c: number, j: string) => {
-      const svg = avEl.querySelector('svg'); if (!svg) return;
-      if (j === 'miss') { svg.setAttribute('class', 'av oops'); return; }
-      svg.setAttribute('class', `av ${POSES[pi++ % 4]}${c >= 10 ? ' fever' : ''}`);
+      if (j === 'miss') { avEl.className = 'tg-play-av oops'; paint(avEl, 'front0'); return; }
+      avEl.className = `tg-play-av hop${pi % 2}${c >= 10 ? ' fever' : ''}`;
+      paint(avEl, DANCE[pi++ % DANCE.length]);
     };
     const stat = song.game === 'dance' ? S.dance : S.vocal;
     const res: GameResult = await (song.game === 'dance' ? runDance : runVocal)({ host, song, stat, muted: !!S.muted, labels, onCombo });
     playEl.hidden = true; host.innerHTML = ''; document.body.classList.remove('tg-lock');
-    if (res.quit) { renderWorld(); return; }
+    if (res.quit) { render(); return; }
     if (evalMode) return evalResult(res.acc);
-    // rewards
     const prevStars = stars(S.best[song.id] || 0);
     const g = grade(res.acc);
     const gain = { S: 6, A: 4, B: 3, C: 1 }[g]! + prevStars;
     const coins = { S: 40, A: 30, B: 20, C: 10 }[g]! + song.level * 5;
     const fans = Math.round(res.acc * 12 * song.level + (g === 'S' ? 10 : 0));
+    const xp = { S: 30, A: 22, B: 15, C: 8 }[g]!;
     if (song.game === 'dance') S.dance += gain; else S.vocal += gain;
+    const hadFans = S.fans;
     S.coins += coins; S.fans += fans; S.plays++;
+    const d = day(); d.plays++; d[song.game]++; if (g === 'S' || g === 'A') d.gradeA++;
     const newBest = res.acc > (S.best[song.id] || 0);
-    if (newBest) S.best[song.id] = Math.round(res.acc * 1000) / 1000;
+    if (newBest || !(song.id in S.best)) S.best[song.id] = Math.round(Math.max(res.acc, S.best[song.id] || 0) * 1000) / 1000;
     const st = stars(S.best[song.id] || 0);
     save();
     openSheet(`<div class="tg-res">
-      <div class="tg-res-av">${avatarSvg(S.look, { mood: g === 'C' ? 'plain' : g === 'S' ? 'happy' : 'smile' })}</div>
+      <div class="tg-res-av" data-res-av></div>
       <div><p class="tg-grade g-${g}">${g}</p><p class="tg-mute">${esc(T.grades[g])}</p></div></div>
       <ul class="tg-res-list">
-        <li>${esc(T.accuracy)} <b>${Math.round(res.acc * 100)}%</b>${newBest ? ' 🆕' : ''}</li>
-        ${song.game === 'dance' ? `<li>${esc(T.maxCombo)} <b>${res.maxCombo}</b></li>` : ''}
-        <li>${esc(T.mastery)} <b>${'★'.repeat(st)}${'☆'.repeat(3 - st)}</b></li>
-        <li class="up">${song.game === 'dance' ? '💃' : '🎤'} <b>${esc(fmt(T.gain, { n: gain, stat: song.game === 'dance' ? T.dance : T.vocal }))}</b>${prevStars ? ` <small>(${esc(fmt(T.masteryBonus, { n: prevStars }))})</small>` : ''}</li>
+        <li>${song.game === 'dance' ? '💃' : '🎤'} ${esc(nm(song))} · ${esc(T.accuracy)} <b>${Math.round(res.acc * 100)}%</b>${newBest ? ' 🆕' : ''} · <b>${'★'.repeat(st)}${'☆'.repeat(3 - st)}</b></li>
+        <li class="up">${song.game === 'dance' ? '💃' : '🎤'} <b>${esc(fmt(T.gain, { n: gain, stat: song.game === 'dance' ? T.dance : T.vocal }))}</b>${prevStars ? ` <small>(${esc(fmt(T.masteryBonus, { n: prevStars }))})</small>` : ''} · <b>+${xp} XP</b></li>
         <li class="up">🪙 <b>${esc(fmt(T.gainCoins, { n: coins }))}</b> · 💗 <b>${esc(fmt(T.gainFans, { n: fans }))}</b></li>
       </ul>
-      <p class="tg-row"><button type="button" class="tg-cta sm" data-again>🔁 ${esc(T.again)} ⚡1</button><button type="button" data-ok>${esc(T.done)}</button></p>`);
-    $('[data-again]', sheet).onclick = () => { tickStamina(); if (S!.stamina <= 0) { toast(T.noStamina); return; } closeSheet(); play(song, false); };
-    $('[data-ok]', sheet).onclick = () => { closeSheet(); renderWorld(); };
-    renderWorld();
+      <p class="tg-row"><button type="button" class="tg-cta sm" data-again>🔁 ${esc(T.again)} ❤️1</button><button type="button" data-ok>${esc(T.done)}</button></p>`);
+    paint($('[data-res-av]', sheet), g === 'S' || g === 'A' ? 'act1' : g === 'B' ? 'act0' : 'face3');
+    const after = async () => {
+      await addXp(xp);
+      if (!S!.fanMet && hadFans < 30 && S!.fans >= 30) { S!.fanMet = true; save(); render(); await dialog([{ who: 'fan', text: T.fanArrive, mood: 'happy' }, { who: 'me', text: T.me.pass, mood: 'happy' }]); }
+    };
+    $('[data-again]', sheet).onclick = async () => { closeSheet(); await after(); tickStamina(); if (S!.stamina <= 0) { bubble(T.noStamina); return; } play(song, false); };
+    $('[data-ok]', sheet).onclick = async () => { closeSheet(); await after(); };
+    render();
+  }
+
+  // ---------- rest ----------
+  function rest() {
+    if (!S) return; tickStamina();
+    const left = RESTMS - (Date.now() - (S.restAt || 0));
+    if (left <= 0) {
+      if (S.stamina >= STAMINA_MAX) { bubble(T.drinkFull); return; }
+      S.stamina = Math.min(STAMINA_MAX, S.stamina + REST_GAIN); S.restAt = Date.now(); day().rest++; save();
+      const hero = $('[data-hero]'); hero.classList.add('nap'); paint(hero, 'face3');
+      setTimeout(() => { hero.classList.remove('nap'); paint(hero, 'front0'); bubble(fmt(T.restDone, { n: REST_GAIN })); }, 1600);
+      render(); return;
+    }
+    if (S.drinkDay !== today()) { S.drinkDay = today(); S.drinks = 0; }
+    const dl = DRINKS_PER_DAY - S.drinks;
+    openSheet(`<h3>😴 ${esc(T.actRest)}</h3><p>${esc(fmt(T.restWait, { m: Math.ceil(left / 60000), p: DRINK_PRICE, left: dl }))}</p>${dl > 0 ? `<p class="tg-row"><button type="button" class="tg-cta sm" data-drink>🥤 ${esc(T.drinkBuy)} (🪙 ${DRINK_PRICE})</button></p>` : `<p>${esc(T.drinkNone)}</p>`}`);
+    sheet.querySelector<HTMLElement>('[data-drink]')?.addEventListener('click', () => {
+      if (S!.stamina >= STAMINA_MAX) { toast(T.drinkFull); return; }
+      if (S!.coins < DRINK_PRICE) { toast(T.notEnough); return; }
+      S!.coins -= DRINK_PRICE; S!.stamina++; S!.drinks++; save(); closeSheet(); toast('❤️ +1'); render();
+    });
   }
 
   // ---------- wardrobe ----------
   let wSlot: Slot = 'top';
   function wardrobe() {
     if (!S) return;
-    const slots: Slot[] = ['hair', 'top', 'bottom', 'shoes', 'acc'];
-    const render = () => {
-      const items = ITEMS.filter((i) => i.slot === wSlot);
+    const render2 = () => {
+      const items = ITEMS.filter((i) => i.slot === wSlot && (!i.g || i.g === S!.g));
+      if (wSlot === 'set' && items.length < 2) wSlot = 'top';
       sheet.querySelector('.tg-wd')?.remove();
       const wrap = document.createElement('div'); wrap.className = 'tg-wd';
-      wrap.innerHTML = `<h3>👗 ${esc(T.wardrobe)} <small>✨ ${esc(T.visual)} ${visual()} · 🪙 ${S!.coins}</small></h3>
-        <div class="tg-wd-top"><div class="tg-wd-av">${avatarSvg(S!.look, { mood: 'happy' })}</div>
-        <div class="tg-wd-colors"><p class="tg-lbl">${esc(T.hairColor)}</p><div class="tg-sw">${HAIR_COLORS.map((c) => `<button type="button" data-hc="${c}" style="background:${c}" class="${S!.look.hairColor === c ? 'on' : ''}" aria-label="${c}"></button>`).join('')}</div></div></div>
-        <div class="tg-tabs">${slots.map((s) => `<button type="button" data-slot="${s}" class="${s === wSlot ? 'on' : ''}">${esc(T.slots[s])}</button>`).join('')}</div>
-        <div class="tg-items">${items.map((it) => {
-          const own = it.price === 0 || S!.owned.includes(it.id); const on = (S!.look as any)[it.slot] === it.id.split(':')[1];
-          const preview: Look = { ...S!.look, [it.slot]: it.id.split(':')[1] } as Look;
-          return `<button type="button" class="tg-item${on ? ' on' : ''}${own ? '' : ' lock'}" data-item="${it.id}">
-            <span class="tg-item-av">${avatarSvg(preview, {})}</span><b>${esc(nm(it))}</b>
+      const tabs = SLOTS.filter((s) => s !== 'set' || ITEMS.some((i) => i.slot === 'set' && i.g === S!.g));
+      wrap.innerHTML = `<h3>👗 ${esc(T.wardrobe)} <small>✨ ${esc(T.visual)} ${visual()} · 🪙 ${S!.coins} · Lv.${S!.lv}</small></h3>
+        <div class="tg-wd-stage"><div class="tg-wd-av" data-wd-av></div><div class="tg-wd-face" data-wd-face></div></div>
+        <div class="tg-tabs">${tabs.map((s) => `<button type="button" data-slot="${s}" class="${s === wSlot ? 'on' : ''}">${esc(T.slots[s])}</button>`).join('')}</div>
+        <div class="tg-items">${items.map((it: Item) => {
+          const id = it.id.split(':')[1], need = itemLevel(it), lock = need > S!.lv!;
+          const own = it.price === 0 || S!.owned.includes(it.id); const on = S!.outfit[it.slot] === id && (it.slot === 'acc' || it.slot === 'set' || !hasSet());
+          return `<button type="button" class="tg-item${on ? ' on' : ''}${own ? '' : ' lock'}${lock ? ' lvlock' : ''}" data-item="${it.id}">
+            <span class="tg-item-av" data-prev="${id}"></span><b>${esc(nm(it))}</b>
             <small>${it.concept ? `${{ fresh: '🍋', hip: '🧢', glam: '💎' }[it.concept]} ` : ''}${esc(fmt(T.styleN, { n: it.style }))}</small>
-            <em>${on ? esc(T.wearing) : own ? esc(T.wear) : `🪙 ${it.price}`}</em></button>`;
+            <em>${on ? esc(T.wearing) : own ? esc(T.wear) : lock ? `🔒 Lv.${need}` : `🪙 ${it.price}`}</em></button>`;
         }).join('')}</div>`;
       sheet.append(wrap);
-      wrap.querySelectorAll<HTMLElement>('[data-slot]').forEach((b) => b.onclick = () => { wSlot = b.dataset.slot as Slot; render(); });
-      wrap.querySelectorAll<HTMLElement>('[data-hc]').forEach((b) => b.onclick = () => { S!.look.hairColor = b.dataset.hc!; save(); render(); renderWorld(); });
+      paint($('[data-wd-av]', wrap), 'front0'); paint($('[data-wd-face]', wrap), 'face2');
+      wrap.querySelectorAll<HTMLElement>('[data-prev]').forEach((el) => paint(el, 'front0', { ...S!.outfit, [wSlot]: el.dataset.prev!, ...(['top', 'bottom', 'shoes'].includes(wSlot) ? { set: 'none' } : {}) }));
+      wrap.querySelectorAll<HTMLElement>('[data-slot]').forEach((b) => b.onclick = () => { wSlot = b.dataset.slot as Slot; render2(); });
       wrap.querySelectorAll<HTMLElement>('[data-item]').forEach((b) => b.onclick = () => {
-        const it = item(b.dataset.item!)!; const own = it.price === 0 || S!.owned.includes(it.id);
+        const it = ITEMS.find((i) => i.id === b.dataset.item)!; const own = it.price === 0 || S!.owned.includes(it.id);
         if (!own) {
+          if (itemLevel(it) > S!.lv!) { toast(`🔒 Lv.${itemLevel(it)}`); return; }
           if (S!.coins < it.price) { toast(T.notEnough); return; }
           S!.coins -= it.price; S!.owned.push(it.id); toast(`✨ ${nm(it)}`);
         }
-        (S!.look as any)[it.slot] = it.id.split(':')[1]; save(); render(); renderWorld();
+        S!.outfit[it.slot] = it.id.split(':')[1];
+        if (['top', 'bottom', 'shoes'].includes(it.slot)) S!.outfit.set = 'none'; // picking a piece goes back to mix & match
+        day().dress++; save(); render2(); render();
       });
     };
-    openSheet(''); sheet.classList.add('wide'); render();
-    const obs = new MutationObserver(() => { if (ov.hidden) { sheet.classList.remove('wide'); obs.disconnect(); } }); obs.observe(ov, { attributes: true });
+    openSheet(''); sheet.classList.add('wide'); render2();
   }
 
-  // ---------- lounge / street actions ----------
-  function drink() {
-    if (!S) return; tickStamina();
-    if (S.drinkDay !== today()) { S.drinkDay = today(); S.drinks = 0; }
-    const left = DRINKS_PER_DAY - S.drinks;
-    if (left <= 0) { toast(T.drinkNone); return; }
-    openSheet(`<h3>🥤 ${esc(T.spot.vending)}</h3><p>${esc(fmt(T.drinkAsk, { p: DRINK_PRICE, left }))}</p><p class="tg-row"><button type="button" class="tg-cta sm" data-drink>${esc(T.drinkBuy)} (🪙 ${DRINK_PRICE})</button></p>`);
-    $('[data-drink]', sheet).onclick = () => {
-      if (S!.stamina >= STAMINA_MAX) { toast(T.drinkFull); return; }
-      if (S!.coins < DRINK_PRICE) { toast(T.notEnough); return; }
-      S!.coins -= DRINK_PRICE; S!.stamina++; S!.drinks++; save(); closeSheet(); toast('⚡ +1'); renderWorld();
-    };
-  }
-  function gift() {
+  // ---------- Hana's tips + share ----------
+  let tipI = Math.floor(Math.random() * 3);
+  async function chat() {
     if (!S) return;
-    if (S.giftDay === today()) { toast(T.giftDone); return; }
-    S.giftDay = today(); S.coins += DAILY_GIFT; save(); toast(fmt(T.gift, { n: DAILY_GIFT })); renderWorld();
+    const fr = friendToday(), tips: string[] = fr === 'hana' ? T.hanaTips : T.friendTips[fr];
+    const tip = tips[tipI++ % tips.length];
+    if (S.friendDay !== today()) {
+      S.friendDay = today(); S.coins += FRIEND_GIFT; save(); render();
+      toast(fmt(T.friendGift, { n: T.npc[fr].split(' ')[0], c: FRIEND_GIFT }));
+    }
+    const hb = $('[data-hana]'); hb.innerHTML = npcImg(fr, 'front3'); setTimeout(() => { hb.innerHTML = npcImg(fr, 'front0'); }, 1400);
+    await dialog([{ who: fr, text: tip, mood: tipI % 2 ? 'smile' : 'happy' }]);
   }
-  let tipI = 0;
-  function chat() { dialog([{ who: 'hana', text: T.hanaTips[tipI++ % T.hanaTips.length], mood: 'happy' }]); }
   function cafe() {
     if (!S) return;
-    openSheet(`<h3>💗 ${esc(T.spot.cafe)}</h3><p>${esc(fmt(T.cafe, { f: S.fans.toLocaleString() }))}</p>
+    openSheet(`<div class="tg-res"><div class="tg-res-av" data-res-av></div><div><h3>💗 ${esc(S.name)}</h3><p>${esc(T.cafe)}</p></div></div>
       <p class="tg-row"><button type="button" class="tg-cta sm" data-sh>📤 ${esc(T.share)}</button><button type="button" data-img>🖼️ ${esc(T.saveImg)}</button></p>`);
+    paint($('[data-res-av]', sheet), 'act2');
     const sh = $<HTMLButtonElement>('[data-sh]', sheet); sh.onclick = () => shareMe(sh);
     const im = $<HTMLButtonElement>('[data-img]', sheet); im.onclick = () => saveImage(im);
   }
@@ -519,38 +627,39 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
   function evalInfo() {
     if (!S) return;
     const ev = EVALS[S.rank];
-    if (!ev) { if (!S.debut) return debutTalk(); openSheet(`<h3>🌟 ${esc(T.debutCard)}: ${esc(pathName(S.debut))}</h3><p>${esc(T.chapterSoon)}</p>`); return; }
-    const vis = visual(), sk = S.vocal + S.dance, ok = sk >= ev.skill && vis >= ev.visual;
+    if (!ev) return;
     const cName = T.conceptName[ev.concept], icon = { fresh: '🍋', hip: '🧢', glam: '💎' }[ev.concept];
     openSheet(`<h3>🏢 ${esc(T.evalTitle)} → ${esc(nm(RANKS[S.rank + 1]))}</h3>
-      <p>${esc(fmt(T.evalNeed, { r: nm(RANKS[S.rank + 1]) }))}</p>
-      <ul class="tg-res-list"><li>${sk >= ev.skill ? '✅' : '⬜'} ${esc(fmt(T.evalSkill, { n: `${sk} / ${ev.skill}` }))}</li><li>${vis >= ev.visual ? '✅' : '⬜'} ${esc(fmt(T.evalVisual, { n: `${vis} / ${ev.visual}` }))}</li>
-      <li>${icon} ${esc(fmt(T.evalConcept, { c: cName }))} <b>(${conceptCount(ev.concept)} → +${conceptCount(ev.concept) * 3}%)</b></li></ul>
+      <p>${icon} ${esc(fmt(T.evalConcept, { c: cName }))} <b>(+${conceptCount(ev.concept) * 3}%)</b></p>
       <p class="tg-mute">${esc(T.evalStage)}</p>
-      <p class="tg-row"><button type="button" class="tg-cta sm" data-apply ${ok ? '' : 'disabled'}>${esc(ok ? T.evalApply : T.evalNotYet)}</button></p>`);
-    if (ok) $('[data-apply]', sheet).onclick = () => { closeSheet(); songPicker('dance', true); };
+      <p class="tg-row"><button type="button" class="tg-cta sm" data-apply>💃 ${esc(T.evalApply)}</button><button type="button" data-dress>👗 ${esc(T.actDress)}</button></p>`);
+    $('[data-apply]', sheet).onclick = () => { closeSheet(); try { audio(); } catch {} play(songFor('dance'), true); };
+    $('[data-dress]', sheet).onclick = () => { closeSheet(); wardrobe(); };
   }
   async function evalResult(acc: number) {
     if (!S) return;
     const ev = EVALS[S.rank]; const bonus = conceptCount(ev.concept) * 3;
     const total = Math.round(acc * 100) + bonus;
     if (total >= 70) {
-      S.rank++; S.fans += 50 * S.rank; S.coins += 100; save(); renderWorld();
+      S.rank++; S.fans += 50 * S.rank; S.coins += 100; save(); render();
       await dialog([
-        { who: 'manager', text: fmt(T.evalScore, { a: Math.round(acc * 100), c: bonus, t: total }), mood: 'wow' },
-        { who: 'manager', text: fmt(T.evalPass[0], { r: nm(RANKS[S.rank]) }), mood: 'happy' },
+        { who: 'manager', text: fmt(T.evalScore, { a: Math.round(acc * 100), c: bonus, t: total }) },
+        { who: 'manager', text: fmt(T.evalPass[0], { r: nm(RANKS[S.rank]) }) },
+        { who: 'me', text: T.me.pass, mood: 'happy' },
         ...(S.rank < 3 ? [{ who: 'manager', text: T.evalPass[1] }] : []),
       ]);
+      await addXp(40);
       if (S.rank >= 3) await debutTalk();
     } else {
-      renderWorld();
-      await dialog([{ who: 'manager', text: fmt(T.evalScore, { a: Math.round(acc * 100), c: bonus, t: total }), mood: 'plain' }, { who: 'manager', text: fmt(T.evalFail, { t: total }) }]);
+      render();
+      await dialog([{ who: 'manager', text: fmt(T.evalScore, { a: Math.round(acc * 100), c: bonus, t: total }) }, { who: 'me', text: T.me.fail, mood: 'tired' }, { who: 'manager', text: fmt(T.evalFail, { t: total }) }]);
     }
   }
   async function debutTalk() {
     if (!S) return;
     const choice = await dialog([
-      { who: 'ceo', text: fmt(T.ceo[0], { n: S.name }), mood: 'smile' },
+      { who: 'ceo', text: fmt(T.ceo[0], { n: S.name }) },
+      { who: 'me', text: T.me.ceo, mood: 'wow' },
       { who: 'ceo', text: T.ceo[1], choices: [
         { label: S.g === 'm' ? T.paths.group_m : T.paths.group_f, sub: T.pathSub.group, val: 'group' },
         { label: T.paths.coed, sub: T.pathSub.coed, val: 'coed' },
@@ -558,11 +667,12 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
       ] },
     ]);
     if (!choice) return;
-    S.debut = choice as any; save(); renderWorld();
-    await dialog([{ who: 'ceo', text: fmt(T.ceoAfter, { p: pathName(choice) }), mood: 'happy' }]);
-    openSheet(`<div class="tg-res"><div class="tg-res-av">${avatarSvg(S.look, { mood: 'happy' })}</div><div><p class="tg-grade g-S">🌟</p><h3>${esc(T.debutCard)}</h3><p><b>${esc(S.name)}</b> · ${esc(pathName(choice))}</p></div></div>
+    S.debut = choice as any; save(); render();
+    await dialog([{ who: 'ceo', text: fmt(T.ceoAfter, { p: pathName(choice) }) }]);
+    openSheet(`<div class="tg-res"><div class="tg-res-av" data-res-av></div><div><p class="tg-grade g-S">🌟</p><h3>${esc(T.debutCard)}</h3><p><b>${esc(S.name)}</b> · ${esc(pathName(choice))}</p></div></div>
       <p>${esc(T.chapterSoon)}</p>
       <p class="tg-row"><button type="button" class="tg-cta sm" data-sh>📤 ${esc(T.share)}</button><button type="button" data-img>🖼️ ${esc(T.saveImg)}</button></p>`);
+    paint($('[data-res-av]', sheet), 'act0');
     const sh = $<HTMLButtonElement>('[data-sh]', sheet); sh.onclick = () => shareMe(sh);
     const im = $<HTMLButtonElement>('[data-img]', sheet); im.onclick = () => saveImage(im);
   }
@@ -574,28 +684,28 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
     try { if (navigator.share) { await navigator.share({ text: shareText(), url }); return; } } catch { return; }
     try { await navigator.clipboard.writeText(`${shareText()} ${url}`); const o = btn.textContent; btn.textContent = '✅ ' + T.copied; setTimeout(() => btn.textContent = o, 1500); } catch {}
   }
+  const loadImg = (src: string) => new Promise<HTMLImageElement>((r) => { const i = new Image(); i.onload = () => r(i); i.onerror = () => r(i); i.src = src; });
   async function cardImage(): Promise<Blob | null> {
     if (!S) return null;
     try { await document.fonts.ready; } catch {}
     const W = 1080, H = 1350, cv = document.createElement('canvas'); cv.width = W; cv.height = H;
     const x = cv.getContext('2d')!, font = getComputedStyle(document.body).fontFamily;
     const f = (w: number, px: number) => `${w} ${px}px ${font}`;
-    const g = x.createLinearGradient(0, 0, W, H); g.addColorStop(0, '#ffd1e6'); g.addColorStop(1, '#c9b8ff'); x.fillStyle = g; x.fillRect(0, 0, W, H);
-    for (let i = 0; i < 40; i++) { x.fillStyle = `rgba(255,255,255,${0.15 + (i % 4) * 0.08})`; x.font = f(400, 22 + (i * 7) % 30); x.fillText('✦', (i * 263) % W, (i * 151) % H); }
-    x.textAlign = 'center'; x.fillStyle = '#5b2a6e'; x.font = f(900, 40); x.fillText('KCHINGU ENTERTAINMENT', W / 2, 90);
-    x.fillStyle = 'rgba(255,255,255,.75)'; if ((x as any).roundRect) { x.beginPath(); (x as any).roundRect(160, 130, W - 320, 820, 60); x.fill(); } else x.fillRect(160, 130, W - 320, 820);
-    const svg = avatarSvg(S.look, { mood: 'happy' });
-    const img = new Image(); const url = URL.createObjectURL(new Blob([svg], { type: 'image/svg+xml' }));
-    await new Promise((r) => { img.onload = r; img.onerror = r; img.src = url; });
-    try { x.drawImage(img, W / 2 - 280, 160, 560, 812); } catch {}
-    URL.revokeObjectURL(url);
-    x.fillStyle = '#2a1636'; let px = 96; x.font = f(900, px); while (x.measureText(S.name).width > W - 160 && px > 40) { px -= 4; x.font = f(900, px); }
-    x.fillText(S.name, W / 2, 1060);
-    x.font = f(800, 46); x.fillStyle = '#8a2f6b';
-    x.fillText(S.debut ? fmt(T.imgDebut, { p: pathName(S.debut) }) : nm(RANKS[S.rank]), W / 2, 1130);
-    x.font = f(800, 40); x.fillStyle = '#3a2a4a';
-    x.fillText(`🎤 ${S.vocal}   💃 ${S.dance}   ✨ ${visual()}   💗 ${S.fans}`, W / 2, 1200);
-    x.font = f(800, 36); x.fillStyle = '#5b2a6e'; x.fillText('kchingu.net/kpop-trainee', W / 2, H - 60);
+    const bg = await loadImg('/game/trainee/practice.webp');
+    try { const sc = Math.max(W / bg.width, 900 / bg.height); x.drawImage(bg, (W - bg.width * sc) / 2, 60, bg.width * sc, bg.height * sc); } catch {}
+    const g = x.createLinearGradient(0, 0, 0, H); g.addColorStop(0, 'rgba(59,29,79,.55)'); g.addColorStop(0.62, 'rgba(59,29,79,.25)'); g.addColorStop(0.7, '#3b1d4f'); g.addColorStop(1, '#2a1238');
+    x.fillStyle = g; x.fillRect(0, 0, W, H);
+    x.textAlign = 'center'; x.fillStyle = '#ffd1e6'; x.font = f(900, 40); x.fillText('KCHINGU ENTERTAINMENT', W / 2, 90);
+    const sp = await loadImg(await sprite('act1'));
+    x.imageSmoothingEnabled = false;
+    const sc = 620 / sp.height; x.drawImage(sp, W / 2 - (sp.width * sc) / 2, 180, sp.width * sc, sp.height * sc);
+    x.fillStyle = '#fff'; let px = 100; x.font = f(900, px); while (x.measureText(S.name).width > W - 160 && px > 40) { px -= 4; x.font = f(900, px); }
+    x.fillText(S.name, W / 2, 1000);
+    x.font = f(800, 46); x.fillStyle = '#ffb3d6';
+    x.fillText(`Lv.${S.lv} · ${S.debut ? fmt(T.imgDebut, { p: pathName(S.debut) }) : nm(RANKS[S.rank])}`, W / 2, 1075);
+    x.font = f(800, 40); x.fillStyle = '#fff';
+    x.fillText(`🎤 ${S.vocal}   💃 ${S.dance}   ✨ ${visual()}   💗 ${S.fans}`, W / 2, 1150);
+    x.font = f(800, 36); x.fillStyle = '#ffd1e6'; x.fillText('kchingu.net/kpop-trainee', W / 2, H - 60);
     return new Promise((res) => cv.toBlob(res, 'image/png'));
   }
   async function saveImage(btn: HTMLButtonElement) {
@@ -606,42 +716,67 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
     setTimeout(() => URL.revokeObjectURL(a.href), 4000); const o = btn.textContent; btn.textContent = '✅'; setTimeout(() => btn.textContent = o, 1200);
   }
 
-  // ---------- setup ----------
-  const setup = { g: 'f' as 'f' | 'm', skin: SKINS[1], hc: HAIR_COLORS[0] };
-  const starterLook = (): Look => ({ skin: setup.skin, hairColor: setup.hc, hair: setup.g === 'f' ? 'long' : 'short', top: 'varsity', bottom: 'jeans', shoes: 'sneakers', acc: 'none' });
-  function renderSetup() {
-    $('[data-setup-av]').innerHTML = avatarSvg(starterLook(), { mood: 'happy' });
-    document.querySelectorAll<HTMLElement>('[data-g]').forEach((b) => { const on = b.dataset.g === setup.g; b.classList.toggle('on', on); b.setAttribute('aria-checked', String(on)); });
-    $('[data-skins]').innerHTML = SKINS.map((c) => `<button type="button" data-sk="${c}" style="background:${c}" class="${c === setup.skin ? 'on' : ''}" aria-label="${c}"></button>`).join('');
-    $('[data-hcs]').innerHTML = HAIR_COLORS.map((c) => `<button type="button" data-hc0="${c}" style="background:${c}" class="${c === setup.hc ? 'on' : ''}" aria-label="${c}"></button>`).join('');
-    document.querySelectorAll<HTMLElement>('[data-sk]').forEach((b) => b.onclick = () => { setup.skin = b.dataset.sk!; renderSetup(); });
-    document.querySelectorAll<HTMLElement>('[data-hc0]').forEach((b) => b.onclick = () => { setup.hc = b.dataset.hc0!; renderSetup(); });
+  // ---------- daily attendance ----------
+  async function attendance() {
+    if (!S || S.giftDay === today()) return;
+    const first = !S.giftDay;
+    const yd = new Date(Date.now() - 864e5).toLocaleDateString('en-CA');
+    S.streak = S.giftDay === yd ? (S.streak || 1) + 1 : 1;
+    const gift = DAILY_GIFT + 10 * (Math.min(7, S.streak) - 1) + (S.streak % 7 === 0 ? 100 : 0); // grows for 7 days in a row, big bonus every 7th
+    S.giftDay = today(); if (!first) S.days = (S.days || 1) + 1; S.coins += gift; save(); render();
+    if (!first) await dialog([{ who: 'manager', text: (S.streak > 1 ? fmt(T.streak, { s: S.streak }) + ' ' : '') + fmt(T.attend, { d: S.days || 1, c: gift }) }, { who: 'me', text: T.me.intro, mood: 'happy' }]);
   }
-  document.querySelectorAll<HTMLElement>('[data-g]').forEach((b) => b.onclick = () => { setup.g = b.dataset.g as any; renderSetup(); });
+
+  // ---------- setup ----------
+  let pickG: 'f' | 'm' = 'f';
+  function renderSetup() {
+    document.querySelectorAll<HTMLElement>('[data-g]').forEach((b) => { const on = b.dataset.g === pickG; b.classList.toggle('on', on); b.setAttribute('aria-checked', String(on)); });
+  }
+  document.querySelectorAll<HTMLElement>('[data-g]').forEach((b) => b.onclick = () => { pickG = b.dataset.g as any; renderSetup(); });
   $('[data-create]').addEventListener('click', async () => {
     const name = $<HTMLInputElement>('[data-name]').value.replace(/[<>]/g, '').trim().slice(0, 14);
     if (!name) { $('[data-setup-warn]').textContent = T.nameNeeded; $<HTMLInputElement>('[data-name]').focus(); return; }
-    S = { v: 1, g: setup.g, name, look: starterLook(), owned: [], coins: 100, vocal: 0, dance: 0, fans: 0, rank: 0, stamina: STAMINA_MAX, stAt: Date.now(), drinkDay: '', drinks: 0, giftDay: '', best: {}, plays: 0 };
+    S = { v: 2, g: pickG, name, outfit: { ...START }, owned: [], coins: 100 + DAILY_GIFT, vocal: 0, dance: 0, fans: 0, rank: 0, stamina: STAMINA_MAX, stAt: Date.now(), drinkDay: '', drinks: 0, giftDay: today(), best: {}, plays: 0, lv: 1, xp: 0, days: 1, day: newDay() };
     save(); showWorld();
-    await dialog(T.intro.map((t: string, i: number) => ({ who: 'manager', text: fmt(t, { n: name }), mood: i === 3 ? 'happy' : 'smile' })));
+    await dialog([
+      { who: 'manager', text: fmt(T.intro[0], { n: name }) },
+      { who: 'me', text: T.me.intro, mood: 'happy' },
+      ...T.intro.slice(1).map((t: string) => ({ who: 'manager', text: fmt(t, { n: name }) })),
+      { who: 'hana', text: T.hanaHi, mood: 'happy' },
+    ]);
   });
 
-  function showWorld() { $('[data-setup]').hidden = true; $('[data-world]').hidden = false; room = 'practice'; renderWorld(); }
+  function showWorld() { $('[data-setup]').hidden = true; $('[data-world]').hidden = false; render(); }
   function showSetup() { $('[data-world]').hidden = true; $('[data-setup]').hidden = false; renderSetup(); }
 
+  document.querySelectorAll<HTMLElement>('[data-act]').forEach((b) => b.onclick = () => {
+    const a = b.dataset.act; if (a === 'vocal' || a === 'dance') practice(a); else if (a === 'rest') rest(); else wardrobe();
+  });
+  $('[data-hana]').addEventListener('click', chat);
+  $('[data-hero]').addEventListener('click', () => { const h = $('[data-hero]'); paint(h, 'act0'); setTimeout(() => paint(h, 'front0'), 900); });
   $('[data-snd]').addEventListener('click', () => { if (!S) return; S.muted = !S.muted; save(); renderHud(); });
-  const shareBtn = $<HTMLButtonElement>('[data-share-me]'); shareBtn.addEventListener('click', () => cafe());
+  $<HTMLButtonElement>('[data-share-me]').addEventListener('click', () => cafe());
   let resetArm = 0;
   const resetBtn = $<HTMLButtonElement>('[data-reset]');
   resetBtn.addEventListener('click', () => {
     if (Date.now() - resetArm < 4000) { localStorage.removeItem(KEY); S = null; resetBtn.textContent = T.reset; showSetup(); return; }
     resetArm = Date.now(); resetBtn.textContent = T.resetSure; setTimeout(() => { resetBtn.textContent = T.reset; }, 4000);
   });
-  setInterval(() => { if (S && !$('[data-world]').hidden) { const before = S.stamina; tickStamina(); renderHud(); if (S.stamina !== before) renderMe(); } }, 1000);
+  setInterval(() => { if (S && !$('[data-world]').hidden) { const before = S.stamina; tickStamina(); renderHud(); if (S.stamina !== before) render(); } }, 1000);
   addEventListener('keydown', (e) => { if (e.key === 'Escape' && !ov.hidden) closeSheet(); });
 
   S = load();
-  if (S) { tickStamina(); showWorld(); } else showSetup();
+  async function awayXp() {
+    // the trainee keeps practising on their own while the player is away
+    if (!S?.seenAt) return;
+    const h = (Date.now() - S.seenAt) / 36e5;
+    if (h < AWAY_MIN_H) return;
+    const x = Math.min(AWAY_XP_MAX, Math.floor(h * AWAY_XP_H));
+    await dialog([{ who: friendToday(), text: fmt(T.away, { n: S.name, x }), mood: 'happy' }]);
+    await addXp(x);
+  }
+  S = load();
+  if (S) { const seen = S.seenAt; tickStamina(); showWorld(); (async () => { await attendance(); if (S) { S.seenAt = seen; await awayXp(); save(); } })(); } else showSetup();
 </script>
 
 <style>
@@ -652,13 +787,17 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
   .tg-app button { font: inherit; cursor: pointer; }
   .tg-setup { padding: 18px; }
   .tg-setup h2 { margin: 0 0 10px; text-align: center; }
-  .tg-setup-row { display: flex; gap: 16px; align-items: center; }
-  .tg-setup-av { flex: none; width: 42%; max-width: 220px; background: radial-gradient(circle at 50% 60%, #ffe3f0, transparent 70%); }
-  .tg-setup-av :global(svg), .tg-me-av :global(svg), .tg-wd-av :global(svg), .tg-res-av :global(svg) { display: block; width: 100%; height: auto; }
-  .tg-setup-form { flex: 1; min-width: 0; }
-  .tg-seg { display: flex; gap: 6px; }
-  .tg-seg button { flex: 1; padding: 10px 6px; border: 2px solid var(--line); border-radius: 12px; background: var(--bg2, #f6f6fa); color: var(--text); font-weight: 800; }
-  .tg-seg button.on { border-color: #ff5fa2; background: #ffe3f0; color: #a3175b; }
+  .tg-pick { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .tg-card { position: relative; padding: 0; border: 3px solid var(--line); border-radius: 18px; background: #f4f2ef; overflow: hidden; display: block; text-align: center; color: var(--text); }
+  .tg-card > img { display: block; width: 100%; height: auto; aspect-ratio: 390 / 516; object-fit: cover; transition: transform .3s; }
+  .tg-card b { position: absolute; left: 0; right: 0; bottom: 0; padding: 26px 6px 9px; background: linear-gradient(transparent, rgba(40,20,50,.85)); color: #fff; font-size: 1rem; }
+  .tg-card-px { position: absolute; right: 6px; bottom: 36px; width: 26%; }
+  .tg-card-px img { display: block; width: 100%; height: auto; image-rendering: pixelated; filter: drop-shadow(0 2px 2px rgba(0,0,0,.35)); }
+  .tg-card.on { border-color: #ff5fa2; box-shadow: 0 0 0 4px rgba(255,95,162,.25); }
+  .tg-card.on > img { transform: scale(1.03); }
+  .tg-card:not(.on) { filter: saturate(.7) opacity(.85); }
+  .tg-name { margin-bottom: 4px; }
+  :global(img.px) { display: block; width: 100%; height: 100%; object-fit: contain; object-position: 50% 100%; image-rendering: pixelated; }
   .tg-lbl { display: block; margin: 12px 0 5px; font-size: .82rem; font-weight: 800; color: var(--muted); }
   .tg-setup input { width: 100%; box-sizing: border-box; font: inherit; font-size: 1rem; padding: 10px 12px; border: 2px solid var(--line); border-radius: 12px; background: var(--panel); color: var(--text); }
   .tg-sw { display: flex; flex-wrap: wrap; gap: 8px; }
@@ -677,34 +816,87 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
   .tg-st small { letter-spacing: 0; opacity: .75; font-size: .72rem; }
   .tg-coin { white-space: nowrap; }
   .tg-snd { border: 0; background: rgba(255,255,255,.15); color: #fff; border-radius: 8px; padding: 2px 6px; }
-  .tg-scene { position: relative; width: 100%; background: #f4ece0; }
-  .tg-scene img { display: block; width: 100%; height: 100%; object-fit: cover; }
-  .tg-mini { position: absolute; width: 13%; max-width: 74px; transform: translate(-50%, -100%); pointer-events: none; filter: drop-shadow(0 3px 2px rgba(0,0,0,.2)); }
-  .tg-mini :global(svg) { display: block; width: 100%; height: auto; animation: tg-idle 1.6s ease-in-out infinite; }
-  @keyframes tg-idle { 50% { transform: translateY(-3%); } }
-  .tg-scene :global(.tg-spot) { position: absolute; transform: translate(-50%, -50%); border: 0; background: none; padding: 0; display: grid; justify-items: center; gap: 1px; }
-  .tg-scene :global(.tg-spot span) { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; background: rgba(255,255,255,.92); box-shadow: 0 2px 8px rgba(0,0,0,.25), 0 0 0 3px rgba(255,95,162,.55); font-size: 1.15rem; animation: tg-pulse 2s ease-in-out infinite; }
-  .tg-scene :global(.tg-spot em) { font-style: normal; font-size: .66rem; font-weight: 800; background: rgba(40,20,50,.78); color: #fff; padding: 1px 6px; border-radius: 6px; white-space: nowrap; }
-  .tg-scene :global(.tg-spot:hover span) { transform: scale(1.1); }
-  @keyframes tg-pulse { 50% { box-shadow: 0 2px 8px rgba(0,0,0,.25), 0 0 0 6px rgba(255,95,162,.25); } }
-  @media (max-width: 520px) { .tg-scene :global(.tg-spot em) { display: none; } .tg-scene :global(.tg-spot span) { width: 32px; height: 32px; font-size: 1rem; } }
-
-  .tg-me { display: flex; gap: 12px; align-items: center; padding: 12px 14px 4px; }
-  .tg-me-av { flex: none; width: 30%; max-width: 150px; background: radial-gradient(circle at 50% 62%, #ffe3f0, transparent 70%); }
-  .tg-me-stats { flex: 1; min-width: 0; }
-  .tg-bar { display: grid; grid-template-columns: 5.6em 1fr 2.2em; align-items: center; gap: 6px; margin: 4px 0; font-size: .85rem; font-weight: 700; }
+  /* main screen: one stage with the trainee in the middle */
+  .tg-stage { position: relative; height: clamp(250px, 62vw, 340px); background: url(/game/trainee/practice.webp) 50% 60% / cover; overflow: hidden; }
+  .tg-stage::after { content: ''; position: absolute; inset: 0; background: linear-gradient(rgba(255,255,255,.05) 40%, rgba(59,29,79,.35)); pointer-events: none; }
+  .tg-lvbox { position: absolute; z-index: 3; left: 10px; top: 10px; display: grid; grid-template-columns: auto 90px; grid-template-rows: auto auto; column-gap: 7px; align-items: center; padding: 6px 10px; border-radius: 14px; background: rgba(255,255,255,.92); box-shadow: 0 2px 8px rgba(0,0,0,.18); color: #3b1d4f; }
+  .tg-lvbox > b { grid-row: span 2; font-size: 1.15rem; font-weight: 900; color: #c2186f; }
+  .tg-lvbox i { height: 8px; border-radius: 99px; background: #f1e3ec; overflow: hidden; }
+  .tg-lvbox i b { display: block; height: 100%; width: 0; border-radius: 99px; background: linear-gradient(90deg, #ff8cc0, #a46bff); transition: width .6s; }
+  .tg-lvbox small { font-size: .66rem; font-weight: 800; opacity: .7; }
+  .tg-day { position: absolute; z-index: 3; right: 10px; top: 10px; padding: 5px 10px; border-radius: 999px; background: rgba(59,29,79,.82); color: #fff; font-weight: 900; font-size: .8rem; }
+  .tg-hero { position: absolute; z-index: 2; left: 50%; bottom: 6%; height: 64%; aspect-ratio: 1 / 2; transform: translateX(-50%); cursor: pointer; filter: drop-shadow(0 5px 4px rgba(0,0,0,.3)); }
+  .tg-hero :global(img) { animation: tg-idle 1.8s ease-in-out infinite; }
+  @keyframes tg-idle { 50% { transform: translateY(-2.5%); } }
+  .tg-hero::before { content: ''; position: absolute; left: -20%; right: -20%; bottom: -4%; height: 16%; border-radius: 50%; background: radial-gradient(rgba(0,0,0,.28), transparent 70%); z-index: -1; }
+  .tg-hero.lvup { animation: tg-jump .45s ease-out 3; }
+  @keyframes tg-jump { 40% { transform: translateX(-50%) translateY(-14%); } }
+  .tg-hero.nap { filter: grayscale(.25) brightness(.9); }
+  .tg-hero.nap::after { content: 'Zz'; position: absolute; right: -18%; top: 4%; font-weight: 900; color: #fff; text-shadow: 0 1px 3px #3b1d4f; animation: tg-idle 1s infinite; }
+  .tg-aura { position: absolute; z-index: 1; left: 50%; bottom: 2%; width: 56%; height: 86%; transform: translateX(-50%); pointer-events: none; }
+  .tg-aura i { position: absolute; display: none; }
+  /* B: sparkles */
+  .tg-aura.r1 i { display: block; width: 14px; height: 14px; background: radial-gradient(#fff 0 20%, rgba(150,220,255,.9) 30%, transparent 70%); clip-path: polygon(50% 0, 62% 38%, 100% 50%, 62% 62%, 50% 100%, 38% 62%, 0 50%, 38% 38%); animation: tg-twinkle 1.6s ease-in-out infinite; }
+  .tg-aura.r1 i:nth-child(1) { left: 22%; top: 30%; } .tg-aura.r1 i:nth-child(2) { right: 20%; top: 18%; animation-delay: .5s; } .tg-aura.r1 i:nth-child(3) { right: 26%; top: 58%; animation-delay: 1s; width: 10px; height: 10px; }
+  @keyframes tg-twinkle { 0%, 100% { transform: scale(.3); opacity: 0; } 50% { transform: scale(1.2); opacity: 1; } }
+  /* A: soft pink glow */
+  .tg-aura.r2::before { content: ''; position: absolute; inset: 10% 8% 0; border-radius: 50%; background: radial-gradient(rgba(255,170,215,.85), rgba(255,130,200,.35) 45%, transparent 70%); animation: tg-breathe 2.4s ease-in-out infinite; }
+  .tg-aura.r2 i { display: block; width: 10px; height: 10px; border-radius: 50%; background: rgba(255,255,255,.9); box-shadow: 0 0 8px #ff8cc0; animation: tg-rise 2.6s linear infinite; }
+  .tg-aura.r2 i:nth-child(1) { left: 25%; bottom: 10%; } .tg-aura.r2 i:nth-child(2) { left: 70%; bottom: 20%; animation-delay: .9s; } .tg-aura.r2 i:nth-child(3) { left: 48%; bottom: 0; animation-delay: 1.7s; }
+  @keyframes tg-breathe { 50% { opacity: .55; transform: scale(.94); } }
+  @keyframes tg-rise { from { transform: translateY(0); opacity: 0; } 20% { opacity: 1; } to { transform: translateY(-160px); opacity: 0; } }
+  /* debut team: stage lights from above */
+  .tg-aura.r3 { width: 120%; height: 112%; bottom: 0; }
+  .tg-aura.r3::before { content: ''; position: absolute; left: 30%; right: 30%; bottom: 0; height: 16%; border-radius: 50%; background: radial-gradient(rgba(255,240,170,.9), transparent 70%); }
+  .tg-aura.r3 i { display: block; top: -10%; width: 34%; height: 115%; background: linear-gradient(rgba(255,245,190,.75), rgba(255,220,120,.05)); clip-path: polygon(44% 0, 56% 0, 100% 100%, 0 100%); transform-origin: 50% 0; animation: tg-sweep 3.2s ease-in-out infinite; mix-blend-mode: screen; }
+  .tg-aura.r3 i:nth-child(1) { left: 8%; --r: 14deg; } .tg-aura.r3 i:nth-child(2) { left: 33%; --r: 0deg; animation-delay: .6s; background: linear-gradient(rgba(255,170,220,.7), rgba(255,120,200,.05)); } .tg-aura.r3 i:nth-child(3) { left: 58%; --r: -14deg; animation-delay: 1.2s; }
+  @keyframes tg-sweep { 0%, 100% { transform: rotate(var(--r)); } 50% { transform: rotate(calc(var(--r) * -1)); } }
+  /* fans with light sticks: 1 → 3 → 10 (two rows) */
+  .tg-fanspr { position: absolute; z-index: 1; right: 3%; bottom: 7%; height: 40%; width: 38%; display: flex; flex-wrap: wrap-reverse; justify-content: flex-end; align-content: flex-start; pointer-events: none; }
+  .tg-fanspr.n10 { width: 47%; height: 44%; right: 1%; }
+  .tg-fanspr :global(span) { position: relative; flex: none; height: 100%; aspect-ratio: 71 / 115; filter: drop-shadow(0 3px 2px rgba(0,0,0,.25)); }
+  .tg-fanspr.n10 :global(span) { height: 58%; margin-left: -4%; }
+  .tg-fanspr.n10 :global(span:nth-child(n+6)) { height: 42%; filter: brightness(.88); }
+  .tg-fanspr :global(span:nth-child(4n+3) img) { filter: brightness(1.06) saturate(.85); }
+  .tg-fanspr :global(span:nth-child(even)) { transform: scaleX(-1); }
+  .tg-fanspr :global(em) { position: absolute; left: 3%; top: 6%; width: 9%; height: 30%; border-radius: 4px; background: linear-gradient(#fff 0 34%, #ff5fa2 34%); box-shadow: 0 0 8px #ff8cc0, 0 0 3px #fff; transform-origin: 50% 100%; animation: tg-wave .7s ease-in-out infinite alternate; animation-delay: var(--d); }
+  @keyframes tg-wave { from { transform: rotate(-22deg); } to { transform: rotate(22deg); } }
+  .tg-hana { position: absolute; z-index: 2; left: 6%; bottom: 8%; height: 46%; aspect-ratio: 1 / 2; padding: 0; border: 0; background: none; filter: drop-shadow(0 4px 3px rgba(0,0,0,.25)); }
+  .tg-hana.gift::after { content: "🎁"; position: absolute; right: -18%; top: 2%; font-size: 1.3rem; animation: tg-idle 1.2s ease-in-out infinite; }
+  .tg-bubble { position: absolute; z-index: 4; left: 50%; top: 14%; transform: translateX(-50%); max-width: 78%; padding: 8px 12px; border-radius: 14px; background: #fff; color: #3b1d4f; font-weight: 800; font-size: .85rem; text-align: center; box-shadow: 0 3px 10px rgba(0,0,0,.25); }
+  .tg-bubble[hidden] { display: none; }
+  .tg-stats { padding: 10px 14px 2px; }
+  .tg-bar { display: grid; grid-template-columns: 5.8em 1fr 2.4em; align-items: center; gap: 6px; margin: 4px 0; font-size: .85rem; font-weight: 700; }
   .tg-bar i { height: 10px; border-radius: 99px; background: var(--bg2, #eee); overflow: hidden; }
   .tg-bar b { display: block; height: 100%; width: 0; border-radius: 99px; background: linear-gradient(90deg, #ff8cc0, #a46bff); transition: width .5s; }
   .tg-bar em { font-style: normal; text-align: right; }
+  .tg-bar.st { grid-template-columns: 5.8em auto 1fr; }
+  .tg-bar.st small { text-align: right; color: var(--muted); font-size: .74rem; }
+  .tg-hearts { letter-spacing: 1px; font-size: .95rem; }
   .tg-fans { margin: 6px 0 2px; font-size: .88rem; font-weight: 700; }
-  .tg-goal { margin: 4px 0 0; font-size: .78rem; color: var(--muted); line-height: 1.35; }
-  .tg-goal.ok { color: #1c8a52; font-weight: 700; }
-  .tg-acts { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; padding: 8px 12px; }
-  .tg-acts :global(button) { padding: 9px 14px; border: 1px solid var(--line); border-radius: 999px; background: var(--panel); color: var(--text); font-weight: 800; font-size: .9rem; }
-  .tg-acts :global(button:hover) { border-color: #ff5fa2; }
-  .tg-rooms { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--line); }
-  .tg-rooms :global(button) { padding: 11px 4px; border: 0; background: none; color: var(--muted); font-weight: 800; font-size: .88rem; }
-  .tg-rooms :global(button.on) { color: #c2186f; box-shadow: inset 0 -3px 0 #ff5fa2; background: rgba(255,95,162,.07); }
+  .tg-big { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; padding: 10px 12px; }
+  .tg-big button { display: grid; justify-items: center; gap: 1px; padding: 10px 2px 8px; border: 0; border-radius: 18px; background: linear-gradient(160deg, #fff0f6, #efe6ff); color: #3b1d4f; box-shadow: 0 4px 0 #e2c9dc; }
+  .tg-big button:active { transform: translateY(3px); box-shadow: 0 1px 0 #e2c9dc; }
+  .tg-big button span { font-size: 1.7rem; line-height: 1.1; }
+  .tg-big button b { font-size: .84rem; white-space: nowrap; }
+  .tg-big button small { font-size: .7rem; color: #a3175b; font-weight: 800; min-height: 1.1em; }
+  .tg-goalcard { margin: 2px 12px 10px; padding: 12px 14px; border-radius: 16px; background: linear-gradient(135deg, #3b1d4f, #6a2a74); color: #fff; text-align: center; }
+  .tg-goalcard :global(b) { display: block; font-size: .92rem; margin-bottom: 6px; }
+  .tg-goalcard :global(p) { margin: 4px 0 0; font-size: .82rem; opacity: .85; }
+  .tg-goalcard :global(.tg-gp) { display: grid; grid-template-columns: 7.5em 1fr; gap: 8px; align-items: center; margin: 4px 0; font-size: .8rem; font-weight: 700; text-align: left; }
+  .tg-goalcard :global(.tg-gp i) { height: 8px; border-radius: 99px; background: rgba(255,255,255,.2); overflow: hidden; }
+  .tg-goalcard :global(.tg-gp b) { height: 100%; margin: 0; border-radius: 99px; background: linear-gradient(90deg, #ffd166, #ff8cc0); }
+  .tg-goalcard :global(.tg-cta) { margin-top: 8px; }
+  .tg-missions { margin: 0 12px 6px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 16px; }
+  .tg-missions h3 { margin: 0 0 6px; font-size: .95rem; }
+  .tg-missions ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+  .tg-missions :global(li) { display: grid; grid-template-columns: 1fr auto; grid-template-rows: auto auto; column-gap: 8px; align-items: center; padding: 7px 10px; border-radius: 12px; background: var(--bg2, #f6f4f8); font-size: .86rem; font-weight: 700; }
+  .tg-missions :global(li small) { grid-column: 1; font-size: .72rem; color: var(--muted); font-weight: 600; }
+  .tg-missions :global(li > button), .tg-missions :global(li > em) { grid-row: 1 / span 2; grid-column: 2; }
+  .tg-missions :global(li > button) { border: 0; border-radius: 999px; padding: 7px 14px; background: linear-gradient(135deg, #ff5fa2, #a46bff); color: #fff; font-weight: 900; animation: tg-pop 1s ease-in-out infinite; }
+  .tg-missions :global(li > em) { font-style: normal; font-size: .75rem; color: #1c8a52; }
+  .tg-missions :global(li.got) { opacity: .65; }
+  @keyframes tg-pop { 50% { transform: scale(1.07); } }
   .tg-foot { display: flex; justify-content: space-between; margin: 0; padding: 6px 12px 10px; }
   .tg-link { border: 0; background: none; color: var(--muted); font-size: .8rem; font-weight: 700; text-decoration: underline; padding: 4px; }
 
@@ -731,15 +923,17 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
   .tg-sheet :global(.tg-song small) { color: var(--muted); grid-column: 2; }
   .tg-sheet :global(.tg-lv) { grid-row: 1 / span 2; grid-column: 3; color: #ff5fa2; font-size: .7rem; letter-spacing: 1px; }
   .tg-sheet :global(.tg-res) { display: flex; gap: 14px; align-items: center; }
-  .tg-sheet :global(.tg-res-av) { width: 110px; flex: none; }
+  .tg-sheet :global(.tg-res-av) { width: 110px; height: 150px; flex: none; }
   .tg-sheet :global(.tg-grade) { margin: 0; font-size: 3.4rem; font-weight: 900; line-height: 1; }
   .tg-sheet :global(.g-S) { color: #ff3f8e; text-shadow: 0 0 18px rgba(255,63,142,.4); }
   .tg-sheet :global(.g-A) { color: #8b5cf6; } .tg-sheet :global(.g-B) { color: #2f9be0; } .tg-sheet :global(.g-C) { color: #8a8fa3; }
   .tg-sheet :global(.tg-res-list) { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 6px; }
   .tg-sheet :global(.tg-res-list li) { padding: 8px 12px; border-radius: 12px; background: var(--bg2, #f5f5f8); font-size: .92rem; }
   .tg-sheet :global(.tg-res-list li.up) { background: #fff0f6; color: #8a1752; }
-  .tg-sheet :global(.tg-wd-top) { display: flex; gap: 12px; align-items: center; }
-  .tg-sheet :global(.tg-wd-av) { width: 120px; flex: none; background: radial-gradient(circle at 50% 62%, #ffe3f0, transparent 70%); }
+  .tg-sheet :global(.tg-wd-stage) { position: relative; height: 210px; border-radius: 18px; background: url(/game/trainee/lounge.webp) 50% 70% / cover; overflow: hidden; }
+  .tg-sheet :global(.tg-wd-stage::after) { content: ''; position: absolute; inset: 0; background: linear-gradient(rgba(255,255,255,.15), rgba(59,29,79,.25)); }
+  .tg-sheet :global(.tg-wd-av) { position: absolute; z-index: 1; left: 50%; bottom: 8px; height: 88%; aspect-ratio: 1 / 2; transform: translateX(-50%); filter: drop-shadow(0 4px 4px rgba(0,0,0,.3)); }
+  .tg-sheet :global(.tg-wd-face) { position: absolute; z-index: 1; right: 10px; top: 10px; width: 82px; aspect-ratio: 1; border-radius: 14px; border: 3px solid #fff; background: #fffdf8; overflow: hidden; box-shadow: 0 3px 10px rgba(0,0,0,.25); }
   .tg-sheet :global(.tg-tabs) { display: flex; gap: 4px; overflow-x: auto; margin: 12px 0 10px; }
   .tg-sheet :global(.tg-tabs button) { flex: 1; padding: 8px 10px; border: 1px solid var(--line); border-radius: 999px; background: var(--panel); color: var(--text); font-weight: 800; font-size: .85rem; white-space: nowrap; }
   .tg-sheet :global(.tg-tabs button.on) { background: #ff5fa2; border-color: #ff5fa2; color: #fff; }
@@ -747,8 +941,7 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
   .tg-sheet :global(.tg-item) { display: grid; justify-items: center; gap: 2px; padding: 8px 6px; border: 2px solid var(--line); border-radius: 14px; background: var(--panel); color: var(--text); text-align: center; }
   .tg-sheet :global(.tg-item.on) { border-color: #ff5fa2; background: #fff0f6; }
   .tg-sheet :global(.tg-item.lock .tg-item-av) { opacity: .75; }
-  .tg-sheet :global(.tg-item-av) { width: 64px; }
-  .tg-sheet :global(.tg-item-av svg) { width: 100%; height: auto; display: block; }
+  .tg-sheet :global(.tg-item-av) { width: 54px; height: 96px; }
   .tg-sheet :global(.tg-item b) { font-size: .78rem; line-height: 1.2; }
   .tg-sheet :global(.tg-item small) { font-size: .68rem; color: var(--muted); }
   .tg-sheet :global(.tg-item em) { font-style: normal; font-size: .75rem; font-weight: 900; color: #c2186f; }
@@ -758,21 +951,11 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
   .tg-sheet :global(.tg-lbl) { margin: 0 0 6px; font-size: .8rem; font-weight: 800; color: var(--muted); }
 
   .tg-play { position: fixed; inset: 0; z-index: 1001; background: radial-gradient(circle at 50% 0%, #6a2a74, #1d0f2a 70%); color: #fff; display: flex; flex-direction: column; align-items: center; padding: env(safe-area-inset-top) 0 env(safe-area-inset-bottom); touch-action: manipulation; user-select: none; -webkit-user-select: none; }
-  .tg-play-av { width: 92px; margin-top: 8px; flex: none; }
-  .tg-play-av :global(svg) { display: block; width: 100%; height: auto; transition: transform .12s; }
-  .tg-play-av :global(svg .arm) { transition: transform .12s; }
-  .tg-play-av :global(svg.p1 .arm-l) { transform: rotate(150deg); }
-  .tg-play-av :global(svg.p1) { transform: translateY(-6px) rotate(-4deg); }
-  .tg-play-av :global(svg.p2 .arm-r) { transform: rotate(-150deg); }
-  .tg-play-av :global(svg.p2) { transform: translateY(-6px) rotate(4deg); }
-  .tg-play-av :global(svg.p3 .arm-l) { transform: rotate(60deg); }
-  .tg-play-av :global(svg.p3 .arm-r) { transform: rotate(-60deg); }
-  .tg-play-av :global(svg.p3) { transform: translateY(-10px); }
-  .tg-play-av :global(svg.p4 .arm-l) { transform: rotate(160deg); }
-  .tg-play-av :global(svg.p4 .arm-r) { transform: rotate(-160deg); }
-  .tg-play-av :global(svg.p4) { transform: scale(1.04); }
-  .tg-play-av :global(svg.fever) { filter: drop-shadow(0 0 10px #ffe066) drop-shadow(0 0 3px #ff5fa2); }
-  .tg-play-av :global(svg.oops) { transform: rotate(-6deg) translateX(-3px); }
+  .tg-play-av { width: 110px; height: 150px; margin-top: 6px; flex: none; transition: transform .1s; background: radial-gradient(ellipse at 50% 92%, rgba(255,95,162,.45) 0 25%, transparent 60%); }
+  .tg-play-av.hop0 { transform: translateY(-8px) rotate(-3deg); }
+  .tg-play-av.hop1 { transform: translateY(-8px) rotate(3deg); }
+  .tg-play-av.fever { filter: drop-shadow(0 0 10px #ffe066) drop-shadow(0 0 4px #ff5fa2); }
+  .tg-play-av.oops { transform: rotate(-5deg) translateX(-3px); filter: grayscale(.4); }
   .tg-play-host { width: 100%; max-width: 520px; flex: 1; display: flex; flex-direction: column; min-height: 0; padding: 0 10px; box-sizing: border-box; }
   .tg-play-host :global(.mg-top) { display: flex; justify-content: space-between; align-items: center; padding: 6px 2px; font-weight: 800; }
   .tg-play-host :global(.mg-quit) { width: 34px; height: 34px; border-radius: 50%; border: 0; background: rgba(255,255,255,.15); color: #fff; font-size: 1rem; cursor: pointer; }
@@ -786,8 +969,10 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
 
   .tg-dlg { position: fixed; inset: 0; z-index: 1002; background: rgba(20,10,30,.35); display: flex; align-items: flex-end; justify-content: center; padding: 0 8px calc(12px + env(safe-area-inset-bottom)); }
   .tg-dlg-box { width: 100%; max-width: 560px; display: flex; align-items: flex-end; gap: 6px; animation: tg-up .2s ease-out; }
-  .tg-dlg-face { width: 30%; max-width: 150px; flex: none; margin-bottom: -6px; filter: drop-shadow(0 4px 6px rgba(0,0,0,.3)); }
-  .tg-dlg-face :global(svg) { display: block; width: 100%; height: auto; }
+  .tg-dlg-face { width: 28%; max-width: 140px; aspect-ratio: 1; flex: none; margin-bottom: 4px; border-radius: 18px; background: #fffdf8; border: 3px solid #3b1d4f; overflow: hidden; box-shadow: 0 6px 16px rgba(0,0,0,.3); }
+  .tg-dlg-face :global(img.px) { object-position: 50% 100%; }
+  .tg-dlg-face.npc { display: grid; place-items: center; background: linear-gradient(135deg, #ffe3f0, #e6dcff); }
+  .tg-dlg-face.npc :global(span) { font-size: 3rem; }
   .tg-dlg-body { flex: 1; min-width: 0; background: #fffdf8; color: #2a1d2e; border: 3px solid #3b1d4f; border-radius: 18px; padding: 12px 14px; box-shadow: 0 6px 20px rgba(0,0,0,.3); }
   .tg-dlg-body b { display: inline-block; background: #3b1d4f; color: #fff; padding: 1px 10px; border-radius: 8px; font-size: .82rem; }
   .tg-dlg-body p { margin: 8px 0; line-height: 1.5; font-size: .95rem; }
@@ -797,11 +982,11 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
   .tg-dlg-ch :global(button:hover) { background: #fff0f6; }
   .tg-dlg-ch :global(b) { background: none !important; color: #a3175b !important; padding: 0 !important; font-size: 1rem !important; }
   .tg-dlg-ch :global(small) { color: #6b5b70; font-size: .8rem; }
-  :global(.tg-toast) { position: fixed; left: 50%; bottom: calc(90px + env(safe-area-inset-bottom)); transform: translateX(-50%); z-index: 1100; max-width: 90vw; background: rgba(30,15,40,.92); color: #fff; padding: 10px 16px; border-radius: 14px; font-weight: 700; font-size: .9rem; text-align: center; transition: opacity .4s; }
+  :global(.tg-toast) { position: fixed; left: 50%; top: calc(76px + env(safe-area-inset-top)); transform: translateX(-50%); z-index: 1100; max-width: 90vw; background: rgba(30,15,40,.92); color: #fff; padding: 10px 16px; border-radius: 14px; font-weight: 700; font-size: .9rem; text-align: center; transition: opacity .4s; }
   :global(.tg-toast.out) { opacity: 0; }
 
   .tg-info, .tg-faq { margin-top: 26px; }
   .tg-faq details { border-bottom: 1px solid var(--line); padding: 8px 0; }
   .tg-faq summary { font-weight: 700; cursor: pointer; }
-  @media (prefers-reduced-motion: reduce) { .tg-mini :global(svg), .tg-scene :global(.tg-spot span) { animation: none; } }
+  @media (prefers-reduced-motion: reduce) { .tg-hero :global(img), .tg-hana.gift::after, .tg-missions :global(li > button), .tg-hero.lvup, .tg-aura i, .tg-aura::before, .tg-fanspr :global(em) { animation: none; } }
 </style>
