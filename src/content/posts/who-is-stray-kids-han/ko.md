@@ -3,6 +3,7 @@ title: "한(스트레이 키즈, 한지성) 프로필: 나이·생일 9월 14일
 description: "스트레이 키즈 한(한지성)을 외국인 친구에게 소개하는 프로필. 생일, 프로듀싱 팀 쓰리라차, 스키즈 입문곡, 2026년 솔로 싱글 'back to life'."
 category: idols
 sticker: cat/party
+image: /photos/cc-star-han.webp
 pubDate: 2026-12-05T12:20:00Z
 words: ["choeae", "saengil-cafe", "maknae"]
 sources:

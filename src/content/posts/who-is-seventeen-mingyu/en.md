@@ -3,6 +3,7 @@ title: "Mingyu (SEVENTEEN, Kim Min-gyu): Profile, Age, Birthday 6 April, Hip-Hop
 description: "SEVENTEEN's Mingyu (Kim Min-gyu, 김민규) explained by a Korean: profile, birthday (6 April), the hip-hop unit, SEVENTEEN songs to start with, and his alternative military service from September 2026 as PLEDIS announced it."
 category: idols
 sticker: cat/party
+image: /photos/cc-star-mingyu.webp
 pubDate: 2026-12-05T12:20:00Z
 words: ["choeae", "saengil-cafe", "maknae"]
 sources:
@@ -12,6 +13,8 @@ sources:
 ---
 
 **Mingyu** (민규, real name **Kim Min-gyu** 김민규) is SEVENTEEN's tall rapper, a fashion favourite and famous among fans for his cooking. Here's the profile, from a Korean.
+
+<figure class="photo"><img src="/photos/cc-star-mingyu.webp" alt="Mingyu" loading="eager" /><figcaption>Mingyu, 2024. Photo: SEVENTEEN / <a href="https://commons.wikimedia.org/wiki/File:Mingyu_Bvlgari.png" rel="nofollow">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" rel="nofollow">CC BY 3.0</a></figcaption></figure>
 
 ## The quick profile
 

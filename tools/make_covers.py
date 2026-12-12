@@ -34,11 +34,21 @@ def short_title(fm, lang):
     if '?' in t: t = t[:t.index('?') + 1]
     return t.strip(' ,.')
 
+def pool_pick(slug, cat, avoid=''):
+    """Illustration for a post with no photo: picked from its category's pool by slug (same hash as src/lib/thumbs.ts)."""
+    pool = [k for k in THUMB_PHOTOS['_pool'].get(cat, THUMB_PHOTOS['_pool']['travel']) if k != avoid]
+    h = 0
+    for c in slug: h = (h * 31 + ord(c)) % 4294967296
+    return pool[h % len(pool)] if pool and slug else None
+
 def photo_for(fm, slug):
-    """A licensed photo for the card: the post's own KTO/kc photo image, else the hand-picked one."""
+    """A licensed photo for the card: the post's own KTO/kc photo image, else the hand-picked one, else a pool illustration."""
     img = fm.get('image', '')
     key = re.match(r'/photos/((?:kto|kc)-[a-z0-9-]+)\.webp$', img)
     key = key.group(1) if key else THUMB_PHOTOS.get(slug)
+    if not key or not (ROOT / 'public/photos' / f'{key}.webp').exists():
+        own = re.match(r'/photos/([a-z0-9-]+)\.webp$', img)
+        key = pool_pick(slug, fm.get('category', 'learn'), own.group(1) if own else '')
     p = ROOT / 'public/photos' / f'{key}.webp' if key else None
     return (p, key) if p and p.exists() else (None, None)
 
