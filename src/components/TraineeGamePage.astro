@@ -75,6 +75,10 @@ const T = {
   evalScore: tx('Stage {a}% + concept {c}% = {t}%', '무대 {a}% + 콘셉트 {c}% = {t}%'),
   share: tx('Share my trainee', '내 연습생 공유'), saveImg: tx('Save image', '이미지 저장'), copied: tx('Copied!', '복사했어요!'),
   sound: tx('Sound', '소리'),
+  // article → game bonuses (src/lib/trainee/bonus.ts)
+  bonus: { btn: tx('🎟️ Bonus code', '🎟️ 보너스 코드'), title: tx('Enter a bonus code', '보너스 코드 입력'), hint: tx('Got a KC-XXXX-XXXX code from an article quiz? Enter it here (valid 3 days, once per code).', '글 퀴즈에서 받은 KC-XXXX-XXXX 코드를 입력하세요 (3일 유효, 코드당 1번).'),
+    ok: tx('Get coins', '코인 받기'), bad: tx('That code doesn’t work (typo or older than 3 days).', '쓸 수 없는 코드예요 (오타 또는 3일 지남).'), used: tx('This code was already used.', '이미 쓴 코드예요.'), cap: tx('That’s today’s bonus limit. Try tomorrow.', '오늘 받을 수 있는 보너스를 다 받았어요. 내일 또 해요.'),
+    got: tx('Bonus code: +{c} coins!', '보너스 코드: 코인 +{c}!'), mission: tx('Mission from an article: {m} → +{c} coins', '글에서 받은 미션: {m} → 코인 +{c}'), paid: tx('{m}: +{c} coins!', '{m}: 코인 +{c}!') },
   reset: tx('Start over', '처음부터'), resetSure: tx('Tap again to delete this trainee', '한 번 더 누르면 연습생이 삭제돼요'),
   shareText: tx('My K-pop trainee {n} ({r}) on KChingu', 'KChingu에서 키우는 내 연습생 {n} ({r})'),
   imgDebut: tx('DEBUT: {p}', '데뷔: {p}'),
@@ -240,7 +244,7 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
         </div>
         <div class="tg-goalcard" data-goalcard></div>
         <div class="tg-missions"><h3>📅 {T.missionsT}</h3><ul data-missions></ul></div>
-        <p class="tg-foot"><button type="button" class="tg-link" data-share-me>📤 {T.share}</button> <button type="button" class="tg-link" data-reset>{T.reset}</button></p>
+        <p class="tg-foot"><button type="button" class="tg-link" data-share-me>📤 {T.share}</button> <button type="button" class="tg-link" data-code>{T.bonus.btn}</button> <button type="button" class="tg-link" data-reset>{T.reset}</button></p>
       </section>
     </div>
 
@@ -282,6 +286,7 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
   import { ITEMS, SONGS, RANKS, EVALS, STAMINA_MAX, STAMINA_REGEN_MIN, DRINK_PRICE, DRINKS_PER_DAY, DAILY_GIFT, REST_MIN, REST_GAIN, LEVEL_COINS, itemLevel, xpNeed, type Slot, type Song, type Item } from '../lib/trainee/data';
   import { runDance, runVocal, audio, type GameResult } from '../lib/trainee/minigames';
   import { sfx, startMusic, stopMusic, setMuted } from '../lib/trainee/sfx';
+  import { takeBonuses, pending, redeem, type When } from '../lib/trainee/bonus';
 
   const T = JSON.parse(document.querySelector('[data-tg-t]')!.textContent || '{}');
   const LANG = (document.querySelector('[data-lang]') as HTMLElement).dataset.lang || 'en';
@@ -556,6 +561,7 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
     if (newBest || !(song.id in S.best)) S.best[song.id] = Math.round(Math.max(res.acc, S.best[song.id] || 0) * 1000) / 1000;
     const st = stars(S.best[song.id] || 0);
     save();
+    setTimeout(() => payBonuses(song.game), 1200); // place missions from articles pay after the matching practice
     openSheet(`<div class="tg-res">
       <div class="tg-res-av" data-res-av></div>
       <div><p class="tg-grade g-${g}">${g}</p><p class="tg-mute">${esc(T.grades[g])}</p></div></div>
@@ -786,6 +792,7 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
       ...T.intro.slice(1).map((t: string) => ({ who: 'manager', text: fmt(t, { n: name }) })),
       { who: 'hana', text: T.hanaHi, mood: 'happy' },
     ]);
+    payBonuses('open');
   });
 
   // now and then a fan comment floats over the stage (once there are fans)
@@ -829,9 +836,35 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
     await dialog([{ who: friendToday(), text: fmt(T.away, { n: S.name, x }), mood: 'happy' }]);
     await addXp(x);
   }
+  // ---------- article bonuses (quiz coins, place missions, codes): src/lib/trainee/bonus.ts ----------
+  function payBonuses(ev: When) {
+    if (!S) return;
+    const got = takeBonuses(ev);
+    got.forEach((b, i) => {
+      S!.coins += b.coins;
+      if (b.item && ITEMS.some((it) => it.id === b.item) && !S!.owned.includes(b.item)) S!.owned.push(b.item);
+      setTimeout(() => { sfx('gift'); toast(fmt(T.bonus.paid, { m: nm(b), c: b.coins })); }, i * 1800);
+    });
+    if (got.length) { save(); render(); }
+    if (ev === 'open') { const m = pending()[0]; if (m) setTimeout(() => bubble(fmt(T.bonus.mission, { m: nm(m), c: m.coins }), 6000), got.length * 1800 + 600); }
+  }
+  $('[data-code]').addEventListener('click', () => {
+    if (!S) return;
+    openSheet(`<h3>${esc(T.bonus.title)}</h3><p class="tg-hint">${esc(T.bonus.hint)}</p>
+      <input class="tg-codein" data-codein maxlength="14" autocomplete="off" autocapitalize="characters" placeholder="KC-XXXX-XXXX" />
+      <p class="tg-warn" data-codewarn></p><p class="tg-row"><button type="button" class="tg-cta sm" data-codeok>${esc(T.bonus.ok)}</button></p>`);
+    const inp = $<HTMLInputElement>('[data-codein]', sheet); inp.focus();
+    const go = () => {
+      const r = redeem(inp.value);
+      if (!r.ok) { $('[data-codewarn]', sheet).textContent = T.bonus[r.why]; sfx('pop'); return; }
+      S!.coins += r.coins; save(); closeSheet(); render(); sfx('gift'); toast(fmt(T.bonus.got, { c: r.coins }));
+    };
+    $('[data-codeok]', sheet).onclick = go; inp.onkeydown = (e) => { if (e.key === 'Enter') go(); };
+  });
+
   S = load();
   setMuted(!!S?.muted);
-  if (S) { const seen = S.seenAt; tickStamina(); showWorld(); (async () => { await attendance(); if (S) { S.seenAt = seen; await awayXp(); save(); } })(); } else showSetup();
+  if (S) { const seen = S.seenAt; tickStamina(); showWorld(); (async () => { await attendance(); if (S) { S.seenAt = seen; await awayXp(); save(); payBonuses('open'); } })(); } else showSetup();
 </script>
 
 <style>
@@ -862,6 +895,7 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
   :global(.tg-cta) { display: block; margin: 6px auto 0; padding: 13px 30px; border: 0; border-radius: 999px; background: linear-gradient(135deg, #ff5fa2, #a46bff); color: #fff; font-weight: 900; font-size: 1.05rem; box-shadow: 0 6px 16px rgba(220, 70, 150, .3); }
   :global(.tg-cta.sm) { display: inline-block; margin: 0; padding: 10px 20px; font-size: .95rem; }
   :global(.tg-cta:disabled) { opacity: .45; box-shadow: none; cursor: default; }
+  .tg-sheet :global(.tg-codein) { width: 100%; box-sizing: border-box; font: inherit; font-size: 1.1rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; padding: 10px 12px; border: 2px solid var(--line); border-radius: 12px; background: var(--panel); color: var(--text); }
   .tg-note { text-align: center; color: var(--muted); font-size: .8rem; margin: 10px 0 0; }
   .tg-sheet :global(.tg-hint) { margin: 0 0 10px; padding: 8px 12px; border-radius: 12px; background: rgba(255,95,162,.12); color: var(--text); font-size: .82rem; }
 
