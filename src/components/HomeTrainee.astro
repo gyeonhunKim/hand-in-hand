@@ -1,0 +1,41 @@
+---
+// Home entry for the K-pop trainee game (/kpop-trainee/): a banner under the bias world cup, using the owner's own
+// character art (pixel trainees + illustrated portraits) on the practice-room map.
+import { mk } from '../i18n/tr';
+import { href, type Lang } from '../i18n/ui';
+interface Props { lang: Lang }
+const { lang } = Astro.props; const tx = mk(lang);
+---
+<a class="htr" href={href(lang, 'kpop-trainee/')}>
+  <span class="htr-bg" aria-hidden="true"></span>
+  <span class="htr-text">
+    <small>🎤 {tx('NEW GAME', '새 게임')}</small>
+    <b>{tx('Become a K-pop trainee', 'K팝 연습생 키우기')}</b>
+    <span>{tx('Dress up your trainee, dance, sing and debut', '내 연습생 꾸미고, 춤추고, 노래해서 데뷔까지')}</span>
+    <em>{tx('Play now ▶', '지금 시작 ▶')}</em>
+  </span>
+  <span class="htr-cast" aria-hidden="true">
+    <img class="htr-photo" src="/game/trainee/sprites/f-photo.webp" alt="" width="390" height="516" loading="lazy" decoding="async" />
+    <img class="htr-photo m" src="/game/trainee/sprites/m-photo.webp" alt="" width="390" height="516" loading="lazy" decoding="async" />
+    <img class="htr-px" src="/game/trainee/sprites/f-act1.png" alt="" width="91" height="115" loading="lazy" />
+    <img class="htr-px m" src="/game/trainee/sprites/m-act0.png" alt="" width="74" height="116" loading="lazy" />
+  </span>
+</a>
+<style>
+  .htr { position: relative; display: flex; align-items: stretch; min-height: 150px; margin: 14px 0 6px; border-radius: 20px; overflow: hidden; text-decoration: none; color: #fff; background: #3b1d4f; box-shadow: var(--shadow); }
+  .htr-bg { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(59,29,79,.96) 0 38%, rgba(59,29,79,.35) 75%, rgba(59,29,79,.2)), url(/game/trainee/practice.webp) 60% 60% / cover; }
+  .htr-text { position: relative; z-index: 1; display: grid; align-content: center; gap: 3px; padding: 16px 18px; flex: 1 1 55%; min-width: 0; }
+  .htr-text small { font-weight: 900; letter-spacing: .06em; color: #ffb3d6; font-size: .72rem; }
+  .htr-text b { font-size: 1.35rem; line-height: 1.15; }
+  .htr-text span { font-size: .88rem; opacity: .9; }
+  .htr-text em { justify-self: start; margin-top: 8px; font-style: normal; font-weight: 900; font-size: .88rem; padding: 7px 16px; border-radius: 999px; background: linear-gradient(135deg, #ff5fa2, #a46bff); box-shadow: 0 4px 12px rgba(255,95,162,.35); }
+  .htr-cast { position: relative; z-index: 1; flex: 0 0 45%; min-width: 150px; }
+  .htr-photo { position: absolute; top: 0; bottom: 0; left: 0; width: 50%; height: 100%; object-fit: cover; object-position: 50% 12%; mask-image: linear-gradient(90deg, transparent, #000 25%); -webkit-mask-image: linear-gradient(90deg, transparent, #000 25%); }
+  .htr-photo.m { left: 50%; mask-image: none; -webkit-mask-image: none; }
+  .htr-px { position: absolute; bottom: 6px; height: 46%; width: auto; image-rendering: pixelated; filter: drop-shadow(0 3px 3px rgba(0,0,0,.4)); left: 0; }
+  .htr-px.m { left: auto; right: 2%; }
+  .htr:hover .htr-text em { filter: brightness(1.1); }
+  .htr:hover .htr-px { animation: htr-hop .5s ease-in-out infinite alternate; }
+  @keyframes htr-hop { to { transform: translateY(-6px); } }
+  @media (max-width: 520px) { .htr-text b { font-size: 1.12rem; } .htr-text span { font-size: .8rem; } .htr-px { height: 40%; } }
+</style>

@@ -46,8 +46,7 @@ const T = {
   again: tx('Again', '한 번 더'), done: tx('Done', '확인'),
   grades: { S: tx('Amazing! The coach is clapping.', '대박! 코치님이 박수 쳐요.'), A: tx('Great work. That was clean.', '잘했어요. 깔끔했어요.'), B: tx('Not bad. A few more tries and you’ve got it.', '나쁘지 않아요. 몇 번만 더 하면 돼요.'), C: tx('Keep practising, you’ll get there.', '계속 연습하면 늘어요.') },
   wardrobe: tx('Wardrobe', '옷장'),
-  slots: { hair: tx('Hair', '헤어'), top: tx('Top', '상의'), bottom: tx('Bottom', '하의'), shoes: tx('Shoes', '신발'), acc: tx('Accessory', '액세서리') },
-  hairColor: tx('Hair colour', '머리색'), skin: tx('Skin', '피부'),
+  slots: { top: tx('Jacket', '재킷'), bottom: tx('Pants', '바지'), shoes: tx('Shoes', '신발'), acc: tx('Accessory', '액세서리') },
   buy: tx('Buy {n}', '{n} 구매'), wear: tx('Wear', '입기'), wearing: tx('Wearing', '착용 중'), owned: tx('Owned', '보유'),
   notEnough: tx('Not enough coins yet.', '코인이 부족해요.'),
   styleN: tx('Style +{n}', '스타일 +{n}'),
@@ -100,6 +99,7 @@ const T = {
     tx('Free coins at the convenience store every day. I never skip it. 🍙', '편의점에서 매일 코인 선물 줘. 나는 절대 안 빼먹어. 🍙'),
     tx('I practised until 3 a.m. yesterday… Don’t be like me, stamina comes back on its own. 😴', '어제 새벽 3시까지 연습했어… 나처럼 하지 마. 체력은 알아서 차.'),
   ],
+  me: { intro: tx('Thank you! I’ll work really hard!', '감사합니다! 정말 열심히 할게요!'), pass: tx('I did it!! Thank you!', '해냈다!! 감사합니다!'), fail: tx('Ah… I’ll practise more.', '아… 더 연습할게요.'), ceo: tx('Really?! Me?!', '정말요?! 제가요?!') },
   cafe: tx('Your fan café has {f} members. Share your trainee card and grow it!', '내 팬카페 회원 {f}명. 연습생 카드를 공유해서 키워 봐요!'),
   setup: {
     title: tx('Create your trainee', '연습생 만들기'), girl: tx('Girl', '여자'), boy: tx('Boy', '남자'),
@@ -138,19 +138,20 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
       <!-- create -->
       <section class="tg-setup" data-setup hidden>
         <h2>{T.setup.title}</h2>
-        <div class="tg-setup-row">
-          <div class="tg-setup-av" data-setup-av></div>
-          <div class="tg-setup-form">
-            <div class="tg-seg" role="radiogroup" aria-label={T.setup.title}>
-              <button type="button" data-g="f" role="radio">👧 {T.setup.girl}</button>
-              <button type="button" data-g="m" role="radio">👦 {T.setup.boy}</button>
-            </div>
-            <label class="tg-lbl" for="tg-name">{T.setup.name}</label>
-            <input id="tg-name" data-name maxlength="14" autocomplete="off" placeholder={T.setup.namePh} />
-            <p class="tg-lbl">{T.skin}</p><div class="tg-sw" data-skins></div>
-            <p class="tg-lbl">{T.hairColor}</p><div class="tg-sw" data-hcs></div>
-          </div>
+        <div class="tg-pick" role="radiogroup" aria-label={T.setup.title}>
+          <button type="button" class="tg-card" data-g="f" role="radio">
+            <img src="/game/trainee/sprites/f-photo.webp" alt={T.setup.girl} width="390" height="516" loading="eager" />
+            <span class="tg-card-px"><img src="/game/trainee/sprites/f-front0.png" alt="" width="64" height="115" /></span>
+            <b>👧 {T.setup.girl}</b>
+          </button>
+          <button type="button" class="tg-card" data-g="m" role="radio">
+            <img src="/game/trainee/sprites/m-photo.webp" alt={T.setup.boy} width="390" height="516" loading="eager" />
+            <span class="tg-card-px"><img src="/game/trainee/sprites/m-front0.png" alt="" width="60" height="117" /></span>
+            <b>👦 {T.setup.boy}</b>
+          </button>
         </div>
+        <label class="tg-lbl" for="tg-name">{T.setup.name}</label>
+        <input id="tg-name" class="tg-name" data-name maxlength="14" autocomplete="off" placeholder={T.setup.namePh} />
         <p class="tg-warn" data-setup-warn></p>
         <button type="button" class="tg-cta" data-create>{T.setup.go}</button>
         <p class="tg-note">{T.setup.saved}</p>
@@ -203,7 +204,7 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
     <section class="tg-info">
       <h2>{tx('How to play', '하는 법')}</h2>
       <ol>
-        <li>{tx('Create your trainee: girl or boy, stage name, skin and hair colour.', '연습생 만들기: 여자/남자, 예명, 피부와 머리색.')}</li>
+        <li>{tx('Create your trainee: girl or boy and a stage name.', '연습생 만들기: 여자/남자를 고르고 예명을 정해요.')}</li>
         <li>{tx('Practice room: the mirror is dance (tap arrows on the beat), the speakers are vocal (hold to follow the pitch line). Each session uses 1 stamina; stamina refills over time.', '연습실: 거울은 댄스(박자에 맞춰 화살표), 스피커는 보컬(누르고 떼며 음정 선 따라가기). 한 번에 체력 1, 시간이 지나면 다시 차요.')}</li>
         <li>{tx('Lounge: buy and wear outfits in the lockers. Outfits raise Visual, and matching this month’s concept helps at the evaluation.', '라운지: 옷장에서 옷을 사서 입어요. 옷은 비주얼을 올리고, 이번 달 콘셉트에 맞추면 평가에 유리해요.')}</li>
         <li>{tx('Street: daily gift at the convenience store, then apply for the monthly evaluation at the agency. Pass C → B → A → debut team, and the CEO asks about your debut.', '거리: 편의점 출석 선물을 받고, 기획사에서 월말 평가를 신청해요. C → B → A → 데뷔조가 되면 대표님이 데뷔 상담을 해요.')}</li>
@@ -218,8 +219,8 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
 </Base>
 
 <script>
-  import { avatarSvg, type Look } from '../lib/trainee/avatar';
-  import { ITEMS, SONGS, RANKS, EVALS, HAIR_COLORS, SKINS, STAMINA_MAX, STAMINA_REGEN_MIN, DRINK_PRICE, DRINKS_PER_DAY, DAILY_GIFT, type Item, type Slot, type Song } from '../lib/trainee/data';
+  import { dressed, type Frame } from '../lib/trainee/sprite';
+  import { ITEMS, SONGS, RANKS, EVALS, STAMINA_MAX, STAMINA_REGEN_MIN, DRINK_PRICE, DRINKS_PER_DAY, DAILY_GIFT, type Slot, type Song } from '../lib/trainee/data';
   import { runDance, runVocal, audio, type GameResult } from '../lib/trainee/minigames';
 
   const T = JSON.parse(document.querySelector('[data-tg-t]')!.textContent || '{}');
@@ -231,9 +232,12 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
   const KEY = 'kc-trainee';
   const REGEN = STAMINA_REGEN_MIN * 60000;
   const today = () => new Date().toLocaleDateString('en-CA');
+  const SLOTS: Slot[] = ['top', 'bottom', 'shoes', 'acc'];
+  type Outfit = Record<Slot, string>;
+  const START: Outfit = { top: 'sky', bottom: 'denim', shoes: 'white', acc: 'none' };
 
   interface Save {
-    v: 1; g: 'f' | 'm'; name: string; look: Look; owned: string[];
+    v: 2; g: 'f' | 'm'; name: string; outfit: Outfit; owned: string[];
     coins: number; vocal: number; dance: number; fans: number; rank: number;
     stamina: number; stAt: number; drinkDay: string; drinks: number; giftDay: string;
     best: Record<string, number>; plays: number; debut?: 'group' | 'coed' | 'solo'; muted?: boolean;
@@ -241,23 +245,38 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
   let S: Save | null = null;
   let room: 'practice' | 'lounge' | 'street' = 'practice';
   const save = () => { try { if (S) localStorage.setItem(KEY, JSON.stringify(S)); } catch {} };
-  const load = (): Save | null => { try { const s = JSON.parse(localStorage.getItem(KEY) || 'null'); return s && s.v === 1 && s.look ? s : null; } catch { return null; } };
+  const load = (): Save | null => {
+    try {
+      const s = JSON.parse(localStorage.getItem(KEY) || 'null');
+      if (!s) return null;
+      if (s.v === 1) { s.v = 2; s.outfit = { ...START }; s.owned = []; delete s.look; s.coins += 200; } // v1 trainees keep stats; old SD clothes are refunded as coins
+      return s.v === 2 && s.outfit ? s : null;
+    } catch { return null; }
+  };
 
-  const item = (id: string) => ITEMS.find((i) => i.id === id);
-  const lookIds = (l: Look) => (['hair', 'top', 'bottom', 'shoes', 'acc'] as Slot[]).map((s) => `${s}:${(l as any)[s]}`);
-  const visual = () => S ? lookIds(S.look).reduce((a, id) => a + (item(id)?.style || 0), 0) : 0;
-  const conceptCount = (c: string) => S ? lookIds(S.look).filter((id) => item(id)?.concept === c).length : 0;
+  const item = (slot: Slot, id: string) => ITEMS.find((i) => i.id === `${slot}:${id}`);
+  const visual = () => S ? SLOTS.reduce((a, sl) => a + (item(sl, S!.outfit[sl])?.style || 0), 0) : 0;
+  const conceptCount = (c: string) => S ? SLOTS.filter((sl) => item(sl, S!.outfit[sl])?.concept === c).length : 0;
   const stars = (acc: number) => (acc >= 0.92 ? 3 : acc >= 0.8 ? 2 : acc >= 0.6 ? 1 : 0);
   const grade = (acc: number) => (acc >= 0.92 ? 'S' : acc >= 0.8 ? 'A' : acc >= 0.65 ? 'B' : 'C');
 
-  // ---------- NPC looks ----------
-  const NPC: Record<string, Look> = {
-    manager: { skin: '#f7d7c4', hairColor: '#2b2222', hair: 'short', top: 'blazer', bottom: 'jeans', shoes: 'loafers', acc: 'glasses' },
-    dance: { skin: '#e9b896', hairColor: '#1a1a1a', hair: 'pony', top: 'crop', bottom: 'cargo', shoes: 'hightops', acc: 'cap' },
-    vocal: { skin: '#f7d7c4', hairColor: '#5a3a2a', hair: 'wolf', top: 'knit', bottom: 'jeans', shoes: 'boots', acc: 'mic' },
-    ceo: { skin: '#f7d7c4', hairColor: '#9a9aa6', hair: 'short', top: 'blazer', bottom: 'leather', shoes: 'loafers', acc: 'none' },
-    hana: { skin: '#fbe3d3', hairColor: '#5a3a2a', hair: 'bob', top: 'hoodie', bottom: 'pleated', shoes: 'sneakers', acc: 'pin' },
-  };
+  // ---------- the owner's pixel character, wearing the outfit ----------
+  const colors = (o: Outfit) => ({ top: item('top', o.top)?.color || '', bottom: item('bottom', o.bottom)?.color || '', shoes: item('shoes', o.shoes)?.color || '' });
+  function sprite(frame: Frame, o?: Outfit, g?: 'f' | 'm') {
+    const out = o || S?.outfit || START, gg = g || S?.g || 'f';
+    return dressed(gg, frame, colors(out), out.acc);
+  }
+  /** fills el with an <img> of the frame (keeps one img per element, swaps src) */
+  async function paint(el: HTMLElement | null, frame: Frame, o?: Outfit, g?: 'f' | 'm') {
+    if (!el) return;
+    let img = el.querySelector('img');
+    if (!img) { img = document.createElement('img'); img.alt = S?.name || ''; img.className = 'px'; el.append(img); }
+    const tag = `${frame}|${JSON.stringify(o || S?.outfit)}|${g || S?.g}`; img.dataset.tag = tag;
+    const url = await sprite(frame, o, g);
+    if (img.dataset.tag === tag) img.src = url;
+  }
+  const MOOD: Record<string, Frame> = { smile: 'face0', plain: 'face1', worried: 'face1', happy: 'face2', wow: 'face2', tired: 'face3' };
+  const NPC: Record<string, string> = { manager: '👔', dance: '💃', vocal: '🎙️', ceo: '🏢', hana: '🐰' };
 
   // ---------- stamina ----------
   function tickStamina() {
@@ -269,7 +288,7 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
   }
 
   // ---------- dialog ----------
-  type Line = { who: string; text: string; mood?: any; choices?: { label: string; sub?: string; val: string }[] };
+  type Line = { who: string; text: string; mood?: string; choices?: { label: string; sub?: string; val: string }[] };
   function dialog(lines: Line[]): Promise<string | null> {
     const box = $('[data-dlg]'), face = $('[data-dlg-face]'), nameEl = $('[data-dlg-name]'), text = $('[data-dlg-text]'), ch = $('[data-dlg-ch]'), next = $<HTMLButtonElement>('[data-dlg-next]');
     box.hidden = false;
@@ -277,8 +296,8 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
       let i = 0;
       const show = () => {
         const l = lines[i];
-        const look = l.who === 'me' && S ? S.look : NPC[l.who];
-        face.innerHTML = look ? avatarSvg(look, { mood: l.mood || 'smile' }) : '';
+        if (l.who === 'me') { face.className = 'tg-dlg-face'; face.innerHTML = ''; paint(face, MOOD[l.mood || 'smile'] || 'face0'); }
+        else { face.className = 'tg-dlg-face npc'; face.innerHTML = `<span>${NPC[l.who] || '💬'}</span>`; }
         nameEl.textContent = l.who === 'me' && S ? S.name : T.npc[l.who] || '';
         text.textContent = l.text;
         ch.innerHTML = ''; next.hidden = !!l.choices;
@@ -295,7 +314,7 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
 
   // ---------- sheet (overlay) ----------
   const ov = $('[data-ov]'), sheet = $('[data-sheet]');
-  function openSheet(html: string) { sheet.innerHTML = `<button type="button" class="tg-x" data-x aria-label="${T.close}">✕</button>${html}`; ov.hidden = false; document.body.classList.add('tg-lock'); $('[data-x]', sheet).onclick = closeSheet; }
+  function openSheet(html: string) { sheet.classList.remove('wide'); sheet.innerHTML = `<button type="button" class="tg-x" data-x aria-label="${T.close}">✕</button>${html}`; ov.hidden = false; document.body.classList.add('tg-lock'); $('[data-x]', sheet).onclick = closeSheet; }
   function closeSheet() { ov.hidden = true; sheet.innerHTML = ''; document.body.classList.remove('tg-lock'); }
   ov.addEventListener('click', (e) => { if (e.target === ov) closeSheet(); });
   function toast(msg: string) {
@@ -306,13 +325,13 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
   // ---------- rooms ----------
   type Spot = { id: string; x: number; y: number; icon: string; act: () => void };
   const ROOMS: Record<string, { bg: string; w: number; h: number; spots: Spot[]; mini: [number, number] }> = {
-    practice: { bg: '/game/trainee/practice.webp', w: 822, h: 348, mini: [46, 88], spots: [
+    practice: { bg: '/game/trainee/practice.webp', w: 822, h: 348, mini: [47, 90], spots: [
       { id: 'mirror', x: 50, y: 26, icon: '💃', act: () => songPicker('dance') },
       { id: 'speakers', x: 21, y: 34, icon: '🎤', act: () => songPicker('vocal') },
       { id: 'board', x: 6, y: 62, icon: '📋', act: () => evalInfo() },
       { id: 'toLounge', x: 95, y: 60, icon: '🚪', act: () => go('lounge') },
     ] },
-    lounge: { bg: '/game/trainee/lounge.webp', w: 640, h: 404, mini: [46, 90], spots: [
+    lounge: { bg: '/game/trainee/lounge.webp', w: 640, h: 404, mini: [50, 92], spots: [
       { id: 'lockers', x: 79, y: 22, icon: '👗', act: () => wardrobe() },
       { id: 'vending', x: 64, y: 24, icon: '🥤', act: () => drink() },
       { id: 'sofa', x: 42, y: 52, icon: '💬', act: () => chat() },
@@ -320,7 +339,7 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
       { id: 'toPractice', x: 7, y: 60, icon: '🚪', act: () => go('practice') },
       { id: 'toStreet', x: 93, y: 62, icon: '🌆', act: () => go('street') },
     ] },
-    street: { bg: '/game/trainee/street.webp', w: 1008, h: 630, mini: [62, 74], spots: [
+    street: { bg: '/game/trainee/street.webp', w: 1008, h: 630, mini: [60, 76], spots: [
       { id: 'agency', x: 37, y: 44, icon: '🏢', act: () => evalInfo() },
       { id: 'store', x: 74, y: 38, icon: '🍙', act: () => gift() },
       { id: 'cafe', x: 93, y: 36, icon: '💗', act: () => cafe() },
@@ -337,7 +356,7 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
     const bg = $<HTMLImageElement>('[data-bg]');
     if (bg.getAttribute('src') !== R.bg) { bg.src = R.bg; bg.width = R.w; bg.height = R.h; }
     $('[data-scene]').style.aspectRatio = `${R.w} / ${R.h}`;
-    const mini = $('[data-mini]'); mini.innerHTML = avatarSvg(S.look, { mood: 'smile' }); mini.style.left = R.mini[0] + '%'; mini.style.top = R.mini[1] + '%';
+    const mini = $('[data-mini]'); paint(mini, 'front0'); mini.style.left = R.mini[0] + '%'; mini.style.top = R.mini[1] + '%';
     $('[data-spots]').innerHTML = R.spots.map((s) => `<button type="button" class="tg-spot" style="left:${s.x}%;top:${s.y}%" data-spot="${s.id}"><span>${s.icon}</span><em>${esc(T.spot[s.id])}</em></button>`).join('');
     $('[data-acts]').innerHTML = R.spots.filter((s) => !s.id.startsWith('to')).map((s) => `<button type="button" data-spot="${s.id}">${s.icon} ${esc(T.spot[s.id])}</button>`).join('');
     $('[data-rooms]').innerHTML = (['practice', 'lounge', 'street'] as const).map((r) => `<button type="button" data-room="${r}" class="${r === room ? 'on' : ''}"${r === room ? ' aria-current="true"' : ''}>${{ practice: '🪞', lounge: '🛋️', street: '🌆' }[r]} ${esc(T.rooms[r])}</button>`).join('');
@@ -358,11 +377,11 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
   }
   function renderMe() {
     if (!S) return;
-    $('[data-me-av]').innerHTML = avatarSvg(S.look, { mood: S.stamina ? 'smile' : 'tired' });
+    paint($('[data-me-av]'), 'front0');
     const vis = visual();
     const ev = EVALS[S.rank];
     const cap = ev ? ev.skill : 200;
-    for (const [k, v, max] of [['vocal', S.vocal, cap / 2], ['dance', S.dance, cap / 2], ['visual', vis, ev ? ev.visual : 44]] as [string, number, number][]) {
+    for (const [k, v, max] of [['vocal', S.vocal, cap / 2], ['dance', S.dance, cap / 2], ['visual', vis, ev ? ev.visual : 32]] as [string, number, number][]) {
       $(`[data-bar="${k}"]`).style.width = Math.min(100, (v / max) * 100) + '%';
       $(`[data-val="${k}"]`).textContent = String(v);
     }
@@ -380,8 +399,7 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
   // ---------- song picker + mini-games ----------
   function songPicker(game: 'dance' | 'vocal', evalMode = false) {
     if (!S) return;
-    const list = SONGS.filter((s) => s.game === game || (evalMode && true));
-    const songs = evalMode ? SONGS.filter((s) => s.rank <= S!.rank) : list;
+    const songs = evalMode ? SONGS.filter((s) => s.rank <= S!.rank) : SONGS.filter((s) => s.game === game);
     const rows = songs.map((s) => {
       const open = s.rank <= S!.rank, b = S!.best[s.id] || 0, st = stars(b);
       return `<button type="button" class="tg-song" data-song="${s.id}" ${open ? '' : 'disabled'}>
@@ -396,33 +414,35 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
       try { audio(); } catch {} // unlock sound inside the tap (iOS)
       if (!evalMode) { tickStamina(); if (S!.stamina <= 0) { toast(T.noStamina); return; } }
       closeSheet();
-      if (!evalMode && !S!.plays) await dialog([{ who: song.game === 'dance' ? 'dance' : 'vocal', text: song.game === 'dance' ? T.coachDance : T.coachVocal }]);
-      if (!evalMode && S!.plays === 1 && song.game === 'vocal' && !S!.best.river) await dialog([{ who: 'vocal', text: T.coachVocal }]);
+      const seen = Object.keys(S!.best).some((id) => SONGS.find((x) => x.id === id)?.game === song.game);
+      if (!evalMode && !seen) await dialog([{ who: song.game === 'dance' ? 'dance' : 'vocal', text: song.game === 'dance' ? T.coachDance : T.coachVocal }]);
       play(song, evalMode);
     });
   }
 
-  const POSES = ['p1', 'p2', 'p3', 'p4'];
+  const DANCE: Frame[] = ['act1', 'act0', 'front1', 'act1', 'act2', 'front3'];
   async function play(song: Song, evalMode: boolean) {
     if (!S) return;
     try { audio(); } catch {}
     if (!evalMode) { if (S.stamina >= STAMINA_MAX) S.stAt = Date.now(); S.stamina--; save(); }
     const playEl = $('[data-play]'), host = $('[data-play-host]'), avEl = $('[data-play-av]');
-    avEl.innerHTML = avatarSvg(S.look, { mood: 'smile' });
+    avEl.innerHTML = ''; avEl.className = 'tg-play-av';
+    // warm the frame cache so poses swap instantly
+    await Promise.all([...DANCE, 'front0', 'face1'].map((f) => sprite(f as Frame)));
+    paint(avEl, 'front0');
     playEl.hidden = false; document.body.classList.add('tg-lock');
     const labels = { ...T, songName: nm(song) };
     let pi = 0;
     const onCombo = (c: number, j: string) => {
-      const svg = avEl.querySelector('svg'); if (!svg) return;
-      if (j === 'miss') { svg.setAttribute('class', 'av oops'); return; }
-      svg.setAttribute('class', `av ${POSES[pi++ % 4]}${c >= 10 ? ' fever' : ''}`);
+      if (j === 'miss') { avEl.className = 'tg-play-av oops'; paint(avEl, 'front0'); return; }
+      avEl.className = `tg-play-av hop${pi % 2}${c >= 10 ? ' fever' : ''}`;
+      paint(avEl, DANCE[pi++ % DANCE.length]);
     };
     const stat = song.game === 'dance' ? S.dance : S.vocal;
     const res: GameResult = await (song.game === 'dance' ? runDance : runVocal)({ host, song, stat, muted: !!S.muted, labels, onCombo });
     playEl.hidden = true; host.innerHTML = ''; document.body.classList.remove('tg-lock');
     if (res.quit) { renderWorld(); return; }
     if (evalMode) return evalResult(res.acc);
-    // rewards
     const prevStars = stars(S.best[song.id] || 0);
     const g = grade(res.acc);
     const gain = { S: 6, A: 4, B: 3, C: 1 }[g]! + prevStars;
@@ -431,11 +451,11 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
     if (song.game === 'dance') S.dance += gain; else S.vocal += gain;
     S.coins += coins; S.fans += fans; S.plays++;
     const newBest = res.acc > (S.best[song.id] || 0);
-    if (newBest) S.best[song.id] = Math.round(res.acc * 1000) / 1000;
+    if (newBest || !(song.id in S.best)) S.best[song.id] = Math.round(Math.max(res.acc, S.best[song.id] || 0) * 1000) / 1000;
     const st = stars(S.best[song.id] || 0);
     save();
     openSheet(`<div class="tg-res">
-      <div class="tg-res-av">${avatarSvg(S.look, { mood: g === 'C' ? 'plain' : g === 'S' ? 'happy' : 'smile' })}</div>
+      <div class="tg-res-av" data-res-av></div>
       <div><p class="tg-grade g-${g}">${g}</p><p class="tg-mute">${esc(T.grades[g])}</p></div></div>
       <ul class="tg-res-list">
         <li>${esc(T.accuracy)} <b>${Math.round(res.acc * 100)}%</b>${newBest ? ' 🆕' : ''}</li>
@@ -445,6 +465,7 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
         <li class="up">🪙 <b>${esc(fmt(T.gainCoins, { n: coins }))}</b> · 💗 <b>${esc(fmt(T.gainFans, { n: fans }))}</b></li>
       </ul>
       <p class="tg-row"><button type="button" class="tg-cta sm" data-again>🔁 ${esc(T.again)} ⚡1</button><button type="button" data-ok>${esc(T.done)}</button></p>`);
+    paint($('[data-res-av]', sheet), g === 'S' || g === 'A' ? 'act1' : g === 'B' ? 'act0' : 'face3');
     $('[data-again]', sheet).onclick = () => { tickStamina(); if (S!.stamina <= 0) { toast(T.noStamina); return; } closeSheet(); play(song, false); };
     $('[data-ok]', sheet).onclick = () => { closeSheet(); renderWorld(); };
     renderWorld();
@@ -454,37 +475,35 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
   let wSlot: Slot = 'top';
   function wardrobe() {
     if (!S) return;
-    const slots: Slot[] = ['hair', 'top', 'bottom', 'shoes', 'acc'];
     const render = () => {
       const items = ITEMS.filter((i) => i.slot === wSlot);
       sheet.querySelector('.tg-wd')?.remove();
       const wrap = document.createElement('div'); wrap.className = 'tg-wd';
       wrap.innerHTML = `<h3>👗 ${esc(T.wardrobe)} <small>✨ ${esc(T.visual)} ${visual()} · 🪙 ${S!.coins}</small></h3>
-        <div class="tg-wd-top"><div class="tg-wd-av">${avatarSvg(S!.look, { mood: 'happy' })}</div>
-        <div class="tg-wd-colors"><p class="tg-lbl">${esc(T.hairColor)}</p><div class="tg-sw">${HAIR_COLORS.map((c) => `<button type="button" data-hc="${c}" style="background:${c}" class="${S!.look.hairColor === c ? 'on' : ''}" aria-label="${c}"></button>`).join('')}</div></div></div>
-        <div class="tg-tabs">${slots.map((s) => `<button type="button" data-slot="${s}" class="${s === wSlot ? 'on' : ''}">${esc(T.slots[s])}</button>`).join('')}</div>
+        <div class="tg-wd-stage"><div class="tg-wd-av" data-wd-av></div><div class="tg-wd-face" data-wd-face></div></div>
+        <div class="tg-tabs">${SLOTS.map((s) => `<button type="button" data-slot="${s}" class="${s === wSlot ? 'on' : ''}">${esc(T.slots[s])}</button>`).join('')}</div>
         <div class="tg-items">${items.map((it) => {
-          const own = it.price === 0 || S!.owned.includes(it.id); const on = (S!.look as any)[it.slot] === it.id.split(':')[1];
-          const preview: Look = { ...S!.look, [it.slot]: it.id.split(':')[1] } as Look;
+          const id = it.id.split(':')[1];
+          const own = it.price === 0 || S!.owned.includes(it.id); const on = S!.outfit[it.slot] === id;
           return `<button type="button" class="tg-item${on ? ' on' : ''}${own ? '' : ' lock'}" data-item="${it.id}">
-            <span class="tg-item-av">${avatarSvg(preview, {})}</span><b>${esc(nm(it))}</b>
+            <span class="tg-item-av" data-prev="${id}"></span><b>${esc(nm(it))}</b>
             <small>${it.concept ? `${{ fresh: '🍋', hip: '🧢', glam: '💎' }[it.concept]} ` : ''}${esc(fmt(T.styleN, { n: it.style }))}</small>
             <em>${on ? esc(T.wearing) : own ? esc(T.wear) : `🪙 ${it.price}`}</em></button>`;
         }).join('')}</div>`;
       sheet.append(wrap);
+      paint($('[data-wd-av]', wrap), 'front0'); paint($('[data-wd-face]', wrap), 'face2');
+      wrap.querySelectorAll<HTMLElement>('[data-prev]').forEach((el) => paint(el, 'front0', { ...S!.outfit, [wSlot]: el.dataset.prev! }));
       wrap.querySelectorAll<HTMLElement>('[data-slot]').forEach((b) => b.onclick = () => { wSlot = b.dataset.slot as Slot; render(); });
-      wrap.querySelectorAll<HTMLElement>('[data-hc]').forEach((b) => b.onclick = () => { S!.look.hairColor = b.dataset.hc!; save(); render(); renderWorld(); });
       wrap.querySelectorAll<HTMLElement>('[data-item]').forEach((b) => b.onclick = () => {
-        const it = item(b.dataset.item!)!; const own = it.price === 0 || S!.owned.includes(it.id);
+        const it = ITEMS.find((i) => i.id === b.dataset.item)!; const own = it.price === 0 || S!.owned.includes(it.id);
         if (!own) {
           if (S!.coins < it.price) { toast(T.notEnough); return; }
           S!.coins -= it.price; S!.owned.push(it.id); toast(`✨ ${nm(it)}`);
         }
-        (S!.look as any)[it.slot] = it.id.split(':')[1]; save(); render(); renderWorld();
+        S!.outfit[it.slot] = it.id.split(':')[1]; save(); render(); renderWorld();
       });
     };
     openSheet(''); sheet.classList.add('wide'); render();
-    const obs = new MutationObserver(() => { if (ov.hidden) { sheet.classList.remove('wide'); obs.disconnect(); } }); obs.observe(ov, { attributes: true });
   }
 
   // ---------- lounge / street actions ----------
@@ -506,11 +525,12 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
     S.giftDay = today(); S.coins += DAILY_GIFT; save(); toast(fmt(T.gift, { n: DAILY_GIFT })); renderWorld();
   }
   let tipI = 0;
-  function chat() { dialog([{ who: 'hana', text: T.hanaTips[tipI++ % T.hanaTips.length], mood: 'happy' }]); }
+  function chat() { dialog([{ who: 'hana', text: T.hanaTips[tipI++ % T.hanaTips.length] }]); }
   function cafe() {
     if (!S) return;
-    openSheet(`<h3>💗 ${esc(T.spot.cafe)}</h3><p>${esc(fmt(T.cafe, { f: S.fans.toLocaleString() }))}</p>
+    openSheet(`<div class="tg-res"><div class="tg-res-av" data-res-av></div><div><h3>💗 ${esc(T.spot.cafe)}</h3><p>${esc(fmt(T.cafe, { f: S.fans.toLocaleString() }))}</p></div></div>
       <p class="tg-row"><button type="button" class="tg-cta sm" data-sh>📤 ${esc(T.share)}</button><button type="button" data-img>🖼️ ${esc(T.saveImg)}</button></p>`);
+    paint($('[data-res-av]', sheet), 'act2');
     const sh = $<HTMLButtonElement>('[data-sh]', sheet); sh.onclick = () => shareMe(sh);
     const im = $<HTMLButtonElement>('[data-img]', sheet); im.onclick = () => saveImage(im);
   }
@@ -519,7 +539,7 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
   function evalInfo() {
     if (!S) return;
     const ev = EVALS[S.rank];
-    if (!ev) { if (!S.debut) return debutTalk(); openSheet(`<h3>🌟 ${esc(T.debutCard)}: ${esc(pathName(S.debut))}</h3><p>${esc(T.chapterSoon)}</p>`); return; }
+    if (!ev) { if (!S.debut) { debutTalk(); return; } openSheet(`<h3>🌟 ${esc(T.debutCard)}: ${esc(pathName(S.debut))}</h3><p>${esc(T.chapterSoon)}</p>`); return; }
     const vis = visual(), sk = S.vocal + S.dance, ok = sk >= ev.skill && vis >= ev.visual;
     const cName = T.conceptName[ev.concept], icon = { fresh: '🍋', hip: '🧢', glam: '💎' }[ev.concept];
     openSheet(`<h3>🏢 ${esc(T.evalTitle)} → ${esc(nm(RANKS[S.rank + 1]))}</h3>
@@ -537,20 +557,22 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
     if (total >= 70) {
       S.rank++; S.fans += 50 * S.rank; S.coins += 100; save(); renderWorld();
       await dialog([
-        { who: 'manager', text: fmt(T.evalScore, { a: Math.round(acc * 100), c: bonus, t: total }), mood: 'wow' },
-        { who: 'manager', text: fmt(T.evalPass[0], { r: nm(RANKS[S.rank]) }), mood: 'happy' },
+        { who: 'manager', text: fmt(T.evalScore, { a: Math.round(acc * 100), c: bonus, t: total }) },
+        { who: 'manager', text: fmt(T.evalPass[0], { r: nm(RANKS[S.rank]) }) },
+        { who: 'me', text: T.me.pass, mood: 'happy' },
         ...(S.rank < 3 ? [{ who: 'manager', text: T.evalPass[1] }] : []),
       ]);
       if (S.rank >= 3) await debutTalk();
     } else {
       renderWorld();
-      await dialog([{ who: 'manager', text: fmt(T.evalScore, { a: Math.round(acc * 100), c: bonus, t: total }), mood: 'plain' }, { who: 'manager', text: fmt(T.evalFail, { t: total }) }]);
+      await dialog([{ who: 'manager', text: fmt(T.evalScore, { a: Math.round(acc * 100), c: bonus, t: total }) }, { who: 'me', text: T.me.fail, mood: 'tired' }, { who: 'manager', text: fmt(T.evalFail, { t: total }) }]);
     }
   }
   async function debutTalk() {
     if (!S) return;
     const choice = await dialog([
-      { who: 'ceo', text: fmt(T.ceo[0], { n: S.name }), mood: 'smile' },
+      { who: 'ceo', text: fmt(T.ceo[0], { n: S.name }) },
+      { who: 'me', text: T.me.ceo, mood: 'wow' },
       { who: 'ceo', text: T.ceo[1], choices: [
         { label: S.g === 'm' ? T.paths.group_m : T.paths.group_f, sub: T.pathSub.group, val: 'group' },
         { label: T.paths.coed, sub: T.pathSub.coed, val: 'coed' },
@@ -559,10 +581,11 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
     ]);
     if (!choice) return;
     S.debut = choice as any; save(); renderWorld();
-    await dialog([{ who: 'ceo', text: fmt(T.ceoAfter, { p: pathName(choice) }), mood: 'happy' }]);
-    openSheet(`<div class="tg-res"><div class="tg-res-av">${avatarSvg(S.look, { mood: 'happy' })}</div><div><p class="tg-grade g-S">🌟</p><h3>${esc(T.debutCard)}</h3><p><b>${esc(S.name)}</b> · ${esc(pathName(choice))}</p></div></div>
+    await dialog([{ who: 'ceo', text: fmt(T.ceoAfter, { p: pathName(choice) }) }]);
+    openSheet(`<div class="tg-res"><div class="tg-res-av" data-res-av></div><div><p class="tg-grade g-S">🌟</p><h3>${esc(T.debutCard)}</h3><p><b>${esc(S.name)}</b> · ${esc(pathName(choice))}</p></div></div>
       <p>${esc(T.chapterSoon)}</p>
       <p class="tg-row"><button type="button" class="tg-cta sm" data-sh>📤 ${esc(T.share)}</button><button type="button" data-img>🖼️ ${esc(T.saveImg)}</button></p>`);
+    paint($('[data-res-av]', sheet), 'act0');
     const sh = $<HTMLButtonElement>('[data-sh]', sheet); sh.onclick = () => shareMe(sh);
     const im = $<HTMLButtonElement>('[data-img]', sheet); im.onclick = () => saveImage(im);
   }
@@ -574,28 +597,28 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
     try { if (navigator.share) { await navigator.share({ text: shareText(), url }); return; } } catch { return; }
     try { await navigator.clipboard.writeText(`${shareText()} ${url}`); const o = btn.textContent; btn.textContent = '✅ ' + T.copied; setTimeout(() => btn.textContent = o, 1500); } catch {}
   }
+  const loadImg = (src: string) => new Promise<HTMLImageElement>((r) => { const i = new Image(); i.onload = () => r(i); i.onerror = () => r(i); i.src = src; });
   async function cardImage(): Promise<Blob | null> {
     if (!S) return null;
     try { await document.fonts.ready; } catch {}
     const W = 1080, H = 1350, cv = document.createElement('canvas'); cv.width = W; cv.height = H;
     const x = cv.getContext('2d')!, font = getComputedStyle(document.body).fontFamily;
     const f = (w: number, px: number) => `${w} ${px}px ${font}`;
-    const g = x.createLinearGradient(0, 0, W, H); g.addColorStop(0, '#ffd1e6'); g.addColorStop(1, '#c9b8ff'); x.fillStyle = g; x.fillRect(0, 0, W, H);
-    for (let i = 0; i < 40; i++) { x.fillStyle = `rgba(255,255,255,${0.15 + (i % 4) * 0.08})`; x.font = f(400, 22 + (i * 7) % 30); x.fillText('✦', (i * 263) % W, (i * 151) % H); }
-    x.textAlign = 'center'; x.fillStyle = '#5b2a6e'; x.font = f(900, 40); x.fillText('KCHINGU ENTERTAINMENT', W / 2, 90);
-    x.fillStyle = 'rgba(255,255,255,.75)'; if ((x as any).roundRect) { x.beginPath(); (x as any).roundRect(160, 130, W - 320, 820, 60); x.fill(); } else x.fillRect(160, 130, W - 320, 820);
-    const svg = avatarSvg(S.look, { mood: 'happy' });
-    const img = new Image(); const url = URL.createObjectURL(new Blob([svg], { type: 'image/svg+xml' }));
-    await new Promise((r) => { img.onload = r; img.onerror = r; img.src = url; });
-    try { x.drawImage(img, W / 2 - 280, 160, 560, 812); } catch {}
-    URL.revokeObjectURL(url);
-    x.fillStyle = '#2a1636'; let px = 96; x.font = f(900, px); while (x.measureText(S.name).width > W - 160 && px > 40) { px -= 4; x.font = f(900, px); }
-    x.fillText(S.name, W / 2, 1060);
-    x.font = f(800, 46); x.fillStyle = '#8a2f6b';
-    x.fillText(S.debut ? fmt(T.imgDebut, { p: pathName(S.debut) }) : nm(RANKS[S.rank]), W / 2, 1130);
-    x.font = f(800, 40); x.fillStyle = '#3a2a4a';
-    x.fillText(`🎤 ${S.vocal}   💃 ${S.dance}   ✨ ${visual()}   💗 ${S.fans}`, W / 2, 1200);
-    x.font = f(800, 36); x.fillStyle = '#5b2a6e'; x.fillText('kchingu.net/kpop-trainee', W / 2, H - 60);
+    const bg = await loadImg('/game/trainee/practice.webp');
+    try { const sc = Math.max(W / bg.width, 900 / bg.height); x.drawImage(bg, (W - bg.width * sc) / 2, 60, bg.width * sc, bg.height * sc); } catch {}
+    const g = x.createLinearGradient(0, 0, 0, H); g.addColorStop(0, 'rgba(59,29,79,.55)'); g.addColorStop(0.62, 'rgba(59,29,79,.25)'); g.addColorStop(0.7, '#3b1d4f'); g.addColorStop(1, '#2a1238');
+    x.fillStyle = g; x.fillRect(0, 0, W, H);
+    x.textAlign = 'center'; x.fillStyle = '#ffd1e6'; x.font = f(900, 40); x.fillText('KCHINGU ENTERTAINMENT', W / 2, 90);
+    const sp = await loadImg(await sprite('act1'));
+    x.imageSmoothingEnabled = false;
+    const sc = 620 / sp.height; x.drawImage(sp, W / 2 - (sp.width * sc) / 2, 180, sp.width * sc, sp.height * sc);
+    x.fillStyle = '#fff'; let px = 100; x.font = f(900, px); while (x.measureText(S.name).width > W - 160 && px > 40) { px -= 4; x.font = f(900, px); }
+    x.fillText(S.name, W / 2, 1000);
+    x.font = f(800, 46); x.fillStyle = '#ffb3d6';
+    x.fillText(S.debut ? fmt(T.imgDebut, { p: pathName(S.debut) }) : nm(RANKS[S.rank]), W / 2, 1075);
+    x.font = f(800, 40); x.fillStyle = '#fff';
+    x.fillText(`🎤 ${S.vocal}   💃 ${S.dance}   ✨ ${visual()}   💗 ${S.fans}`, W / 2, 1150);
+    x.font = f(800, 36); x.fillStyle = '#ffd1e6'; x.fillText('kchingu.net/kpop-trainee', W / 2, H - 60);
     return new Promise((res) => cv.toBlob(res, 'image/png'));
   }
   async function saveImage(btn: HTMLButtonElement) {
@@ -607,30 +630,28 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
   }
 
   // ---------- setup ----------
-  const setup = { g: 'f' as 'f' | 'm', skin: SKINS[1], hc: HAIR_COLORS[0] };
-  const starterLook = (): Look => ({ skin: setup.skin, hairColor: setup.hc, hair: setup.g === 'f' ? 'long' : 'short', top: 'varsity', bottom: 'jeans', shoes: 'sneakers', acc: 'none' });
+  let pickG: 'f' | 'm' = 'f';
   function renderSetup() {
-    $('[data-setup-av]').innerHTML = avatarSvg(starterLook(), { mood: 'happy' });
-    document.querySelectorAll<HTMLElement>('[data-g]').forEach((b) => { const on = b.dataset.g === setup.g; b.classList.toggle('on', on); b.setAttribute('aria-checked', String(on)); });
-    $('[data-skins]').innerHTML = SKINS.map((c) => `<button type="button" data-sk="${c}" style="background:${c}" class="${c === setup.skin ? 'on' : ''}" aria-label="${c}"></button>`).join('');
-    $('[data-hcs]').innerHTML = HAIR_COLORS.map((c) => `<button type="button" data-hc0="${c}" style="background:${c}" class="${c === setup.hc ? 'on' : ''}" aria-label="${c}"></button>`).join('');
-    document.querySelectorAll<HTMLElement>('[data-sk]').forEach((b) => b.onclick = () => { setup.skin = b.dataset.sk!; renderSetup(); });
-    document.querySelectorAll<HTMLElement>('[data-hc0]').forEach((b) => b.onclick = () => { setup.hc = b.dataset.hc0!; renderSetup(); });
+    document.querySelectorAll<HTMLElement>('[data-g]').forEach((b) => { const on = b.dataset.g === pickG; b.classList.toggle('on', on); b.setAttribute('aria-checked', String(on)); });
   }
-  document.querySelectorAll<HTMLElement>('[data-g]').forEach((b) => b.onclick = () => { setup.g = b.dataset.g as any; renderSetup(); });
+  document.querySelectorAll<HTMLElement>('[data-g]').forEach((b) => b.onclick = () => { pickG = b.dataset.g as any; renderSetup(); });
   $('[data-create]').addEventListener('click', async () => {
     const name = $<HTMLInputElement>('[data-name]').value.replace(/[<>]/g, '').trim().slice(0, 14);
     if (!name) { $('[data-setup-warn]').textContent = T.nameNeeded; $<HTMLInputElement>('[data-name]').focus(); return; }
-    S = { v: 1, g: setup.g, name, look: starterLook(), owned: [], coins: 100, vocal: 0, dance: 0, fans: 0, rank: 0, stamina: STAMINA_MAX, stAt: Date.now(), drinkDay: '', drinks: 0, giftDay: '', best: {}, plays: 0 };
+    S = { v: 2, g: pickG, name, outfit: { ...START }, owned: [], coins: 100, vocal: 0, dance: 0, fans: 0, rank: 0, stamina: STAMINA_MAX, stAt: Date.now(), drinkDay: '', drinks: 0, giftDay: '', best: {}, plays: 0 };
     save(); showWorld();
-    await dialog(T.intro.map((t: string, i: number) => ({ who: 'manager', text: fmt(t, { n: name }), mood: i === 3 ? 'happy' : 'smile' })));
+    await dialog([
+      { who: 'manager', text: fmt(T.intro[0], { n: name }) },
+      { who: 'me', text: T.me.intro, mood: 'happy' },
+      ...T.intro.slice(1).map((t: string) => ({ who: 'manager', text: fmt(t, { n: name }) })),
+    ]);
   });
 
   function showWorld() { $('[data-setup]').hidden = true; $('[data-world]').hidden = false; room = 'practice'; renderWorld(); }
   function showSetup() { $('[data-world]').hidden = true; $('[data-setup]').hidden = false; renderSetup(); }
 
   $('[data-snd]').addEventListener('click', () => { if (!S) return; S.muted = !S.muted; save(); renderHud(); });
-  const shareBtn = $<HTMLButtonElement>('[data-share-me]'); shareBtn.addEventListener('click', () => cafe());
+  $<HTMLButtonElement>('[data-share-me]').addEventListener('click', () => cafe());
   let resetArm = 0;
   const resetBtn = $<HTMLButtonElement>('[data-reset]');
   resetBtn.addEventListener('click', () => {
@@ -641,7 +662,7 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
   addEventListener('keydown', (e) => { if (e.key === 'Escape' && !ov.hidden) closeSheet(); });
 
   S = load();
-  if (S) { tickStamina(); showWorld(); } else showSetup();
+  if (S) { save(); tickStamina(); showWorld(); } else showSetup();
 </script>
 
 <style>
@@ -652,13 +673,17 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
   .tg-app button { font: inherit; cursor: pointer; }
   .tg-setup { padding: 18px; }
   .tg-setup h2 { margin: 0 0 10px; text-align: center; }
-  .tg-setup-row { display: flex; gap: 16px; align-items: center; }
-  .tg-setup-av { flex: none; width: 42%; max-width: 220px; background: radial-gradient(circle at 50% 60%, #ffe3f0, transparent 70%); }
-  .tg-setup-av :global(svg), .tg-me-av :global(svg), .tg-wd-av :global(svg), .tg-res-av :global(svg) { display: block; width: 100%; height: auto; }
-  .tg-setup-form { flex: 1; min-width: 0; }
-  .tg-seg { display: flex; gap: 6px; }
-  .tg-seg button { flex: 1; padding: 10px 6px; border: 2px solid var(--line); border-radius: 12px; background: var(--bg2, #f6f6fa); color: var(--text); font-weight: 800; }
-  .tg-seg button.on { border-color: #ff5fa2; background: #ffe3f0; color: #a3175b; }
+  .tg-pick { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .tg-card { position: relative; padding: 0; border: 3px solid var(--line); border-radius: 18px; background: #f4f2ef; overflow: hidden; display: block; text-align: center; color: var(--text); }
+  .tg-card > img { display: block; width: 100%; height: auto; aspect-ratio: 390 / 516; object-fit: cover; transition: transform .3s; }
+  .tg-card b { position: absolute; left: 0; right: 0; bottom: 0; padding: 26px 6px 9px; background: linear-gradient(transparent, rgba(40,20,50,.85)); color: #fff; font-size: 1rem; }
+  .tg-card-px { position: absolute; right: 6px; bottom: 36px; width: 26%; }
+  .tg-card-px img { display: block; width: 100%; height: auto; image-rendering: pixelated; filter: drop-shadow(0 2px 2px rgba(0,0,0,.35)); }
+  .tg-card.on { border-color: #ff5fa2; box-shadow: 0 0 0 4px rgba(255,95,162,.25); }
+  .tg-card.on > img { transform: scale(1.03); }
+  .tg-card:not(.on) { filter: saturate(.7) opacity(.85); }
+  .tg-name { margin-bottom: 4px; }
+  :global(img.px) { display: block; width: 100%; height: 100%; object-fit: contain; object-position: 50% 100%; image-rendering: pixelated; }
   .tg-lbl { display: block; margin: 12px 0 5px; font-size: .82rem; font-weight: 800; color: var(--muted); }
   .tg-setup input { width: 100%; box-sizing: border-box; font: inherit; font-size: 1rem; padding: 10px 12px; border: 2px solid var(--line); border-radius: 12px; background: var(--panel); color: var(--text); }
   .tg-sw { display: flex; flex-wrap: wrap; gap: 8px; }
@@ -679,8 +704,8 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
   .tg-snd { border: 0; background: rgba(255,255,255,.15); color: #fff; border-radius: 8px; padding: 2px 6px; }
   .tg-scene { position: relative; width: 100%; background: #f4ece0; }
   .tg-scene img { display: block; width: 100%; height: 100%; object-fit: cover; }
-  .tg-mini { position: absolute; width: 13%; max-width: 74px; transform: translate(-50%, -100%); pointer-events: none; filter: drop-shadow(0 3px 2px rgba(0,0,0,.2)); }
-  .tg-mini :global(svg) { display: block; width: 100%; height: auto; animation: tg-idle 1.6s ease-in-out infinite; }
+  .tg-mini { position: absolute; width: 7.5%; min-width: 30px; max-width: 56px; aspect-ratio: 1 / 2; transform: translate(-50%, -100%); pointer-events: none; filter: drop-shadow(0 3px 2px rgba(0,0,0,.25)); }
+  .tg-mini :global(img) { animation: tg-idle 1.6s ease-in-out infinite; }
   @keyframes tg-idle { 50% { transform: translateY(-3%); } }
   .tg-scene :global(.tg-spot) { position: absolute; transform: translate(-50%, -50%); border: 0; background: none; padding: 0; display: grid; justify-items: center; gap: 1px; }
   .tg-scene :global(.tg-spot span) { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; background: rgba(255,255,255,.92); box-shadow: 0 2px 8px rgba(0,0,0,.25), 0 0 0 3px rgba(255,95,162,.55); font-size: 1.15rem; animation: tg-pulse 2s ease-in-out infinite; }
@@ -690,7 +715,7 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
   @media (max-width: 520px) { .tg-scene :global(.tg-spot em) { display: none; } .tg-scene :global(.tg-spot span) { width: 32px; height: 32px; font-size: 1rem; } }
 
   .tg-me { display: flex; gap: 12px; align-items: center; padding: 12px 14px 4px; }
-  .tg-me-av { flex: none; width: 30%; max-width: 150px; background: radial-gradient(circle at 50% 62%, #ffe3f0, transparent 70%); }
+  .tg-me-av { flex: none; width: 30%; max-width: 150px; aspect-ratio: 3 / 4; background: radial-gradient(ellipse at 50% 85%, #ffd1e6 0 30%, transparent 62%); }
   .tg-me-stats { flex: 1; min-width: 0; }
   .tg-bar { display: grid; grid-template-columns: 5.6em 1fr 2.2em; align-items: center; gap: 6px; margin: 4px 0; font-size: .85rem; font-weight: 700; }
   .tg-bar i { height: 10px; border-radius: 99px; background: var(--bg2, #eee); overflow: hidden; }
@@ -731,15 +756,17 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
   .tg-sheet :global(.tg-song small) { color: var(--muted); grid-column: 2; }
   .tg-sheet :global(.tg-lv) { grid-row: 1 / span 2; grid-column: 3; color: #ff5fa2; font-size: .7rem; letter-spacing: 1px; }
   .tg-sheet :global(.tg-res) { display: flex; gap: 14px; align-items: center; }
-  .tg-sheet :global(.tg-res-av) { width: 110px; flex: none; }
+  .tg-sheet :global(.tg-res-av) { width: 110px; height: 150px; flex: none; }
   .tg-sheet :global(.tg-grade) { margin: 0; font-size: 3.4rem; font-weight: 900; line-height: 1; }
   .tg-sheet :global(.g-S) { color: #ff3f8e; text-shadow: 0 0 18px rgba(255,63,142,.4); }
   .tg-sheet :global(.g-A) { color: #8b5cf6; } .tg-sheet :global(.g-B) { color: #2f9be0; } .tg-sheet :global(.g-C) { color: #8a8fa3; }
   .tg-sheet :global(.tg-res-list) { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 6px; }
   .tg-sheet :global(.tg-res-list li) { padding: 8px 12px; border-radius: 12px; background: var(--bg2, #f5f5f8); font-size: .92rem; }
   .tg-sheet :global(.tg-res-list li.up) { background: #fff0f6; color: #8a1752; }
-  .tg-sheet :global(.tg-wd-top) { display: flex; gap: 12px; align-items: center; }
-  .tg-sheet :global(.tg-wd-av) { width: 120px; flex: none; background: radial-gradient(circle at 50% 62%, #ffe3f0, transparent 70%); }
+  .tg-sheet :global(.tg-wd-stage) { position: relative; height: 210px; border-radius: 18px; background: url(/game/trainee/lounge.webp) 50% 70% / cover; overflow: hidden; }
+  .tg-sheet :global(.tg-wd-stage::after) { content: ''; position: absolute; inset: 0; background: linear-gradient(rgba(255,255,255,.15), rgba(59,29,79,.25)); }
+  .tg-sheet :global(.tg-wd-av) { position: absolute; z-index: 1; left: 50%; bottom: 8px; height: 88%; aspect-ratio: 1 / 2; transform: translateX(-50%); filter: drop-shadow(0 4px 4px rgba(0,0,0,.3)); }
+  .tg-sheet :global(.tg-wd-face) { position: absolute; z-index: 1; right: 10px; top: 10px; width: 82px; aspect-ratio: 1; border-radius: 14px; border: 3px solid #fff; background: #fffdf8; overflow: hidden; box-shadow: 0 3px 10px rgba(0,0,0,.25); }
   .tg-sheet :global(.tg-tabs) { display: flex; gap: 4px; overflow-x: auto; margin: 12px 0 10px; }
   .tg-sheet :global(.tg-tabs button) { flex: 1; padding: 8px 10px; border: 1px solid var(--line); border-radius: 999px; background: var(--panel); color: var(--text); font-weight: 800; font-size: .85rem; white-space: nowrap; }
   .tg-sheet :global(.tg-tabs button.on) { background: #ff5fa2; border-color: #ff5fa2; color: #fff; }
@@ -747,8 +774,7 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
   .tg-sheet :global(.tg-item) { display: grid; justify-items: center; gap: 2px; padding: 8px 6px; border: 2px solid var(--line); border-radius: 14px; background: var(--panel); color: var(--text); text-align: center; }
   .tg-sheet :global(.tg-item.on) { border-color: #ff5fa2; background: #fff0f6; }
   .tg-sheet :global(.tg-item.lock .tg-item-av) { opacity: .75; }
-  .tg-sheet :global(.tg-item-av) { width: 64px; }
-  .tg-sheet :global(.tg-item-av svg) { width: 100%; height: auto; display: block; }
+  .tg-sheet :global(.tg-item-av) { width: 54px; height: 96px; }
   .tg-sheet :global(.tg-item b) { font-size: .78rem; line-height: 1.2; }
   .tg-sheet :global(.tg-item small) { font-size: .68rem; color: var(--muted); }
   .tg-sheet :global(.tg-item em) { font-style: normal; font-size: .75rem; font-weight: 900; color: #c2186f; }
@@ -758,21 +784,11 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
   .tg-sheet :global(.tg-lbl) { margin: 0 0 6px; font-size: .8rem; font-weight: 800; color: var(--muted); }
 
   .tg-play { position: fixed; inset: 0; z-index: 1001; background: radial-gradient(circle at 50% 0%, #6a2a74, #1d0f2a 70%); color: #fff; display: flex; flex-direction: column; align-items: center; padding: env(safe-area-inset-top) 0 env(safe-area-inset-bottom); touch-action: manipulation; user-select: none; -webkit-user-select: none; }
-  .tg-play-av { width: 92px; margin-top: 8px; flex: none; }
-  .tg-play-av :global(svg) { display: block; width: 100%; height: auto; transition: transform .12s; }
-  .tg-play-av :global(svg .arm) { transition: transform .12s; }
-  .tg-play-av :global(svg.p1 .arm-l) { transform: rotate(150deg); }
-  .tg-play-av :global(svg.p1) { transform: translateY(-6px) rotate(-4deg); }
-  .tg-play-av :global(svg.p2 .arm-r) { transform: rotate(-150deg); }
-  .tg-play-av :global(svg.p2) { transform: translateY(-6px) rotate(4deg); }
-  .tg-play-av :global(svg.p3 .arm-l) { transform: rotate(60deg); }
-  .tg-play-av :global(svg.p3 .arm-r) { transform: rotate(-60deg); }
-  .tg-play-av :global(svg.p3) { transform: translateY(-10px); }
-  .tg-play-av :global(svg.p4 .arm-l) { transform: rotate(160deg); }
-  .tg-play-av :global(svg.p4 .arm-r) { transform: rotate(-160deg); }
-  .tg-play-av :global(svg.p4) { transform: scale(1.04); }
-  .tg-play-av :global(svg.fever) { filter: drop-shadow(0 0 10px #ffe066) drop-shadow(0 0 3px #ff5fa2); }
-  .tg-play-av :global(svg.oops) { transform: rotate(-6deg) translateX(-3px); }
+  .tg-play-av { width: 110px; height: 150px; margin-top: 6px; flex: none; transition: transform .1s; background: radial-gradient(ellipse at 50% 92%, rgba(255,95,162,.45) 0 25%, transparent 60%); }
+  .tg-play-av.hop0 { transform: translateY(-8px) rotate(-3deg); }
+  .tg-play-av.hop1 { transform: translateY(-8px) rotate(3deg); }
+  .tg-play-av.fever { filter: drop-shadow(0 0 10px #ffe066) drop-shadow(0 0 4px #ff5fa2); }
+  .tg-play-av.oops { transform: rotate(-5deg) translateX(-3px); filter: grayscale(.4); }
   .tg-play-host { width: 100%; max-width: 520px; flex: 1; display: flex; flex-direction: column; min-height: 0; padding: 0 10px; box-sizing: border-box; }
   .tg-play-host :global(.mg-top) { display: flex; justify-content: space-between; align-items: center; padding: 6px 2px; font-weight: 800; }
   .tg-play-host :global(.mg-quit) { width: 34px; height: 34px; border-radius: 50%; border: 0; background: rgba(255,255,255,.15); color: #fff; font-size: 1rem; cursor: pointer; }
@@ -786,8 +802,10 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
 
   .tg-dlg { position: fixed; inset: 0; z-index: 1002; background: rgba(20,10,30,.35); display: flex; align-items: flex-end; justify-content: center; padding: 0 8px calc(12px + env(safe-area-inset-bottom)); }
   .tg-dlg-box { width: 100%; max-width: 560px; display: flex; align-items: flex-end; gap: 6px; animation: tg-up .2s ease-out; }
-  .tg-dlg-face { width: 30%; max-width: 150px; flex: none; margin-bottom: -6px; filter: drop-shadow(0 4px 6px rgba(0,0,0,.3)); }
-  .tg-dlg-face :global(svg) { display: block; width: 100%; height: auto; }
+  .tg-dlg-face { width: 28%; max-width: 140px; aspect-ratio: 1; flex: none; margin-bottom: 4px; border-radius: 18px; background: #fffdf8; border: 3px solid #3b1d4f; overflow: hidden; box-shadow: 0 6px 16px rgba(0,0,0,.3); }
+  .tg-dlg-face :global(img.px) { object-position: 50% 100%; }
+  .tg-dlg-face.npc { display: grid; place-items: center; background: linear-gradient(135deg, #ffe3f0, #e6dcff); }
+  .tg-dlg-face.npc :global(span) { font-size: 3rem; }
   .tg-dlg-body { flex: 1; min-width: 0; background: #fffdf8; color: #2a1d2e; border: 3px solid #3b1d4f; border-radius: 18px; padding: 12px 14px; box-shadow: 0 6px 20px rgba(0,0,0,.3); }
   .tg-dlg-body b { display: inline-block; background: #3b1d4f; color: #fff; padding: 1px 10px; border-radius: 8px; font-size: .82rem; }
   .tg-dlg-body p { margin: 8px 0; line-height: 1.5; font-size: .95rem; }
@@ -803,5 +821,5 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
   .tg-info, .tg-faq { margin-top: 26px; }
   .tg-faq details { border-bottom: 1px solid var(--line); padding: 8px 0; }
   .tg-faq summary { font-weight: 700; cursor: pointer; }
-  @media (prefers-reduced-motion: reduce) { .tg-mini :global(svg), .tg-scene :global(.tg-spot span) { animation: none; } }
+  @media (prefers-reduced-motion: reduce) { .tg-mini :global(img), .tg-scene :global(.tg-spot span) { animation: none; } }
 </style>
