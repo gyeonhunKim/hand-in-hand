@@ -1,6 +1,8 @@
 ---
 title: "Lisa (BLACKPINK, Lalisa Manobal): Profile, Age, Birthday 27 March, Solo Songs & The White Lotus"
 description: "BLACKPINK's Lisa (리사) explained by a Korean: profile, birthday (27 March), from a Thai audition to K-pop's top dancer, solo songs from LALISA and MONEY to Alter Ego and PRESS PLAY, The White Lotus, Busan International Film Festival, her 2026 Las Vegas residency, FAQ."
+seoTitle: "Lisa (BLACKPINK, Lalisa Manobal): Age & Profile"
+seoDescription: "Lisa of BLACKPINK, real name Lalisa Manobal, born 27 March 1997 in Thailand. Solo songs from LALISA to Alter Ego, The White Lotus and FAQ."
 category: idols
 sticker: flag
 image: /photos/cc-star-lisa.webp

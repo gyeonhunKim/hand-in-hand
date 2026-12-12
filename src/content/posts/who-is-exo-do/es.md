@@ -1,6 +1,8 @@
 ---
 title: "¿Quién es D.O. de EXO (Doh Kyung-soo)? Cantante, actor y cumpleaños el 12 de enero"
 description: "D.O. de EXO (도경수) explicado por un coreano: perfil, cumpleaños (12 de enero), sus dramas y películas (100 Days My Prince, Swing Kids, Bad Prosecutor, The Moon, The Manipulated) y sus álbumes en solitario Bliss y DOPAMINE."
+seoTitle: "D.O. de EXO (Doh Kyung-soo): edad y dramas"
+seoDescription: "D.O. de EXO (도경수, Doh Kyung-soo) nació el 12 de enero de 1993. Sus dramas y películas, de 100 Days My Prince a Bad Prosecutor, y sus álbumes."
 category: idols
 sticker: cat/party
 image: /photos/cc-grp-exo.webp

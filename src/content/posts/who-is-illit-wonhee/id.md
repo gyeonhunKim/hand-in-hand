@@ -1,6 +1,8 @@
 ---
 title: "Siapa Wonhee ILLIT? Anggota Kelahiran Busan yang Klipnya Selalu Viral"
 description: "Wonhee ILLIT (원희) dijelaskan orang Korea: profilnya, debut ILLIT dengan 'Magnetic', mini album BREAK EVEN, encore PRESS START♥ di Jepang, No Prepare, kampung halamannya Busan, dan kata-kata fans Korea yang perlu kamu tahu."
+seoTitle: "Wonhee ILLIT: Umur, Ulang Tahun & Profil"
+seoDescription: "Wonhee ILLIT (원희) lahir 26 Juni 2007 di Busan. Profil, debut ILLIT dengan Magnetic, BREAK EVEN, No Prepare dan kenapa klipnya viral."
 category: idols
 sticker: cat/party
 image: /photos/cc-star-wonhee.webp

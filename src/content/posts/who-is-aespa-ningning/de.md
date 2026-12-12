@@ -1,6 +1,8 @@
 ---
 title: "Wer ist aespas Ningning? Die Main Vocalist und Maknae, erklärt von einem Koreaner"
 description: "aespas Ningning (닝닝, Ning Yizhuo) erklärt von einem Koreaner: ihr Profil, ihre Rolle als Main Vocal und jüngstes Mitglied von aespa, ihre Solo-Bühne 2026 auf der SYNK: COMPLæXITY-Tour, Gucci, No Prepare und die koreanischen Fan-Wörter, die du kennen solltest."
+seoTitle: "Ningning (aespa, Ning Yizhuo): Alter & Profil"
+seoDescription: "aespas Ningning (닝닝), echter Name Ning Yizhuo: geboren am 23. Oktober 2002, Main Vocal und Maknae. Profil, Solo-Bühne 2026, Songs und FAQ."
 category: idols
 sticker: cat/party
 pubDate: 2026-12-03T12:20:00Z

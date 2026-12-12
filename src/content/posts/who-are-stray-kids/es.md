@@ -1,6 +1,8 @@
 ---
 title: "¿Quiénes son Stray Kids? Miembros, fandom STAY y la gira RUN IT (guía 2026)"
 description: "Stray Kids explicado por un coreano: los 8 miembros, el nombre del fandom STAY, 3RACHA, el álbum de 2026 THIS & THAT, la gira mundial RUN IT y qué MVs ver primero."
+seoTitle: "Stray Kids: miembros, fandom STAY y gira RUN IT"
+seoDescription: "Los 8 miembros de Stray Kids con su perfil, el fandom STAY, 3RACHA, el álbum THIS & THAT, la gira RUN IT y qué MVs ver primero."
 category: idols
 sticker: cat/party
 pubDate: 2026-12-03T01:00:00Z

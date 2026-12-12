@@ -1,6 +1,8 @@
 ---
 title: "¿Quién es Jisoo de BLACKPINK (Kim Ji-soo)? Perfil, cumpleaños el 3 de enero, canciones en solitario, dramas y BLACKPINK en 2026"
 description: "Jisoo (지수) de BLACKPINK explicada por un coreano: perfil, cumpleaños (3 de enero), sus canciones en solitario Flower y Earthquake, sus dramas Snowdrop, Newtopia y Boyfriend on Demand de Netflix, y su propio sello BLISSOO."
+seoTitle: "Jisoo (BLACKPINK, Kim Ji-soo): edad y perfil"
+seoDescription: "Jisoo de BLACKPINK (Kim Ji-soo) nació el 3 de enero de 1995. Sus canciones Flower y Earthquake, sus dramas y BLACKPINK en 2026."
 category: idols
 sticker: cat/party
 image: /photos/cc-star-jisoo.webp

@@ -1,6 +1,8 @@
 ---
 title: "K-pop Agencies Explained: SM, YG, JYP and HYBE (and Why They're Building Global Groups)"
 description: "A Korean explains the big four K-pop agencies: who founded SM, YG, JYP and HYBE, each one's style and groups, how the trainee system works, and the new global groups from NiziU to KATSEYE."
+seoTitle: "K-pop Agencies Explained: SM, YG, JYP & HYBE"
+seoDescription: "The big four K-pop agencies: who founded SM, YG, JYP and HYBE, each one's groups and style, the trainee system and global groups from NiziU to KATSEYE."
 category: idols
 sticker: tower
 image: /photos/cc-grp-katseye.webp

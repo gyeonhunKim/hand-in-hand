@@ -1,6 +1,8 @@
 ---
 title: "Who Are ENHYPEN? Members, Birthdays, Fandom ENGENE, I-LAND, Best Songs & ENHYPEN in 2026"
 description: "ENHYPEN (엔하이픈) explained by a Korean: the six members Jungwon, Jay, Jake, Sunghoon, Sunoo and Ni-ki with birthdays, how they formed on I-LAND, fandom ENGENE, the vampire concept, songs to start with, and their 2026: THE SIN albums and the BLOOD SAGA tour."
+seoTitle: "ENHYPEN Members, Birthdays & Fandom ENGENE"
+seoDescription: "ENHYPEN's 6 members (Jungwon, Jay, Jake, Sunghoon, Sunoo, Ni-ki) with birthdays, who the leader is, fandom ENGENE, I-LAND and songs to start with."
 category: idols
 sticker: hanguk
 image: /photos/cc-grp-enhypen.webp

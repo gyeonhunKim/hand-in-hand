@@ -1,6 +1,8 @@
 ---
 title: "Mingyu SEVENTEEN: Wajib Militer, Kapan Kembali, dan Tontonan untuk Menemani Penantianmu"
 description: "Seorang Korea menjelaskan tentang Mingyu (민규) SEVENTEEN: wajib militernya sebagai petugas layanan sosial mulai 10 September 2026, perkiraan kapan ia kembali, unit S.COUPS X MINGYU, kondisi SEVENTEEN saat ini, dan cara fans mendukung member yang sedang menjalani wajib militer."
+seoTitle: "Kapan Mingyu Pulang Wamil? Jadwal Wamil SEVENTEEN"
+seoDescription: "Mingyu SEVENTEEN mulai wamil sebagai petugas layanan sosial pada 10 September 2026 (sekitar 21 bulan, perkiraan pulang pertengahan 2028). Penjelasan lengkap."
 category: idols
 sticker: cat/party
 image: /photos/cc-star-mingyu.webp

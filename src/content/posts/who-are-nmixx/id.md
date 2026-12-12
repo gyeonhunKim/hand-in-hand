@@ -1,6 +1,8 @@
 ---
 title: "Siapa Itu NMIXX? Member, Fandom NSWER, 'MIXX POP' & Tur Dunia Pertama Mereka (Panduan 2026)"
 description: "NMIXX dijelaskan oleh seorang Korea: 6 member, nama fandom NSWER, arti 'MIXX POP', lagu yang cocok untuk mulai (O.O, DASH, Blue Valentine), tur dunia pertama, dan debut Jepang pada Desember 2026."
+seoTitle: "Nama Fandom NMIXX: NSWER + Member & Agensi"
+seoDescription: "Nama fandom NMIXX adalah NSWER. 6 member NMIXX (JYP Entertainment), arti MIXX POP, lagu untuk mulai (O.O, DASH) dan tur dunia pertama."
 category: idols
 sticker: cat/party
 pubDate: 2026-12-04T07:50:00Z

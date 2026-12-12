@@ -1,6 +1,8 @@
 ---
 title: "Tantara en Netflix: todo lo que debes saber (Song Hye-kyo, Gong Yoo, Seolhyun) + la historia real detrás"
 description: "Tantara de Netflix, explicada por un coreano: fecha de estreno (11 de diciembre de 2026), reparto con Seolhyun, exmiembro de AOA, la historia del mundo del espectáculo coreano de los años 60 a los 80, la guionista Noh Hee-kyung y la historia real de la música pop coreana que hay detrás."
+seoTitle: "Tantara en Netflix: reparto, estreno y historia"
+seoDescription: "Tantara (Netflix, 11 de diciembre de 2026) con Song Hye-kyo, Gong Yoo y Seolhyun: reparto, de qué trata y la historia real del pop coreano detrás."
 category: dramas
 sticker: tiger
 image: /photos/art-film-reel.webp

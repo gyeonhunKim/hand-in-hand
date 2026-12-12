@@ -1,6 +1,8 @@
 ---
 title: "Jung Kook (BTS, Jeon Jung-kook): Profile, Age, Birthday 1 September, Seven, GOLDEN & 2026"
 description: "BTS's Jung Kook (정국, Jeon Jung-kook) explained by a Korean: profile, birthday (1 September), why he's the 'golden maknae', his solo album GOLDEN and US No. 1 \"Seven\", military service, BTS's 2026 album ARIRANG and world tour, and Korean fan phrases."
+seoTitle: "Jung Kook (BTS, Jeon Jung-kook): Age & Profile"
+seoDescription: "How old is Jung Kook? BTS's maknae Jeon Jung-kook (정국) was born 1 September 1997 in Busan. GOLDEN, Seven, military service and BTS in 2026."
 category: idols
 sticker: cat/party
 image: /photos/cc-star-jungkook.webp

@@ -1,6 +1,8 @@
 ---
 title: "Tantara di Netflix: Semua yang Perlu Kamu Tahu (Song Hye-kyo, Gong Yoo, Seolhyun) + Sejarah di Baliknya"
 description: "Tantara dari Netflix, dijelaskan oleh seorang Korea: tanggal rilis (11 Desember 2026), para pemeran termasuk Seolhyun mantan anggota AOA, kisah dunia hiburan Korea tahun 1960-an hingga 80-an, penulis Noh Hee-kyung, dan sejarah nyata musik pop Korea di baliknya."
+seoTitle: "Tantara Netflix: Tentang Apa, Pemeran & Jadwal"
+seoDescription: "Tantara tentang apa? Drama Netflix (11 Desember 2026) dengan Song Hye-kyo, Gong Yoo dan Seolhyun: pemeran, cerita dan sejarah nyata di baliknya."
 category: dramas
 sticker: tiger
 image: /photos/art-film-reel.webp
