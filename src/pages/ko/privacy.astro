@@ -1,8 +1,8 @@
 ---
 import Base from '../../layouts/Base.astro';
-import { SITE_NAME, CONTACT_EMAIL } from '../../i18n/ui';
+import { SITE_NAME, CONTACT_EMAIL, href } from '../../i18n/ui';
 const lang = 'ko';
-const updated = '4 December 2026';
+const updated = '12 December 2026';
 ---
 <Base lang={lang} title={lang !== 'ko' ? 'Privacy policy' : '개인정보처리방침'} altPath="privacy/">
   {lang !== 'ko' ? (
@@ -17,11 +17,12 @@ const updated = '4 December 2026';
       <p>We show ads from Google AdSense to keep the site free. Google and its partners may use cookies or similar technologies to show ads and measure them, and, if you agree, to personalise them based on your visits to this and other websites.</p>
       <ul>
         <li>Visitors in the EU, EEA, UK and Switzerland are asked for consent through Google's consent message before personalised ads are used. You can change your choice at any time from that message.</li>
+        <li>Some games may offer an optional "watch an ad for coins" button (Google's rewarded ads). The ad is shown by Google under the same rules; we only receive a signal that it finished, and the coins are added in your browser.</li>
         <li>You can manage personalised ads in <a href="https://adssettings.google.com" rel="noopener" target="_blank">Google's Ad Settings</a>.</li>
         <li>How Google uses data: <a href="https://policies.google.com/technologies/partner-sites" rel="noopener" target="_blank">How Google uses information from sites that use its services</a>.</li>
       </ul>
       <h2>Things stored in your browser by us</h2>
-      <p>We remember the country you pick for "where to watch" in your browser's local storage, so you don't have to choose it again. It never leaves your device.</p>
+      <p>We remember the country you pick for "where to watch" in your browser's local storage, so you don't have to choose it again. Game progress (for example your K-pop trainee, coins and outfits) and settings like sound are saved there too. None of it leaves your device, and clearing your browser's site data deletes it.</p>
       <h2>Hosting</h2>
       <p>The site is hosted on a server in Germany (EU). Like any web server, it technically receives your IP address to deliver pages; we don't use it to identify you.</p>
       <h2>Your rights</h2>
@@ -30,7 +31,7 @@ const updated = '4 December 2026';
   ) : (
     <article class="doc">
       <h1>개인정보처리방침</h1>
-      <p class="muted">최종 수정: 2026년 11월 30일</p>
+      <p class="muted">최종 수정: 2026년 12월 12일</p>
       <h2>운영자</h2>
       <p>{SITE_NAME}(kchingu.net)은 EU에 거주하는 개인이 운영합니다. 연락처: <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a></p>
       <h2>선택형 계정 (내 KChingu)</h2>
@@ -43,17 +44,20 @@ const updated = '4 December 2026';
       <p>일부 페이지에는 숙소·투어 예약 사이트 등의 제휴 링크가 있을 수 있으며, 항상 광고로 표시합니다. 이 링크로 예약하면 추가 비용 없이 사이트에 소정의 수수료가 지급될 수 있고, 예약 사이트는 자체 개인정보처리방침에 따라 쿠키를 사용할 수 있습니다.</p>
       <h2>댓글과 공감</h2>
       <p>댓글을 남기면 입력한 이름(선택)과 댓글 내용을 저장하고 해당 페이지에 공개합니다. 댓글이나 공감을 남길 때는 스팸을 막고 공감을 한 번만 세기 위해, IP 주소와 브라우저 정보로 만든 되돌릴 수 없는 코드를 저장해요. IP 주소 자체는 저장하지 않습니다. 댓글은 삭제를 요청하거나 규칙을 어겨 삭제될 때까지 보관돼요. 삭제를 원하시면 페이지와 작성 시간을 이메일로 알려 주세요.</p>
+      <h2>제휴 링크와 후원</h2>
+      <p>일부 페이지에는 제휴 링크(Travelpayouts 네트워크를 통한 Klook·Airalo, 올리브영 글로벌)가 있고, 항상 광고로 표시해요. 누르면 네트워크의 중계 주소(예: tp.media)를 거쳐 쇼핑몰로 가며, 네트워크와 쇼핑몰은 예약을 저희 몫으로 기록하기 위해 자체 개인정보처리방침에 따라 쿠키를 쓸 수 있어요. 예약·구매하면 추가 비용 없이 소정의 수수료를 받을 수 있지만, 이름·주문·결제 정보는 저희가 받지 않아요. 자세히: <a href={href(lang, 'affiliate-disclosure/')}>제휴 마케팅 고지</a>. 💝 후원하기 링크는 Ko-fi 사이트로 연결되며, 후원하면 Ko-fi와 결제사가 각자의 방침에 따라 정보를 처리해요.</p>
       <h2>광고와 쿠키 (구글 애드센스)</h2>
       <p>사이트를 무료로 운영하기 위해 구글 애드센스 광고를 보여 줍니다. 구글과 파트너는 광고 표시와 측정을 위해 쿠키 등을 사용할 수 있고, 동의한 경우 방문 기록을 바탕으로 맞춤 광고를 보여 줄 수 있어요.</p>
       <ul>
         <li>EU, EEA, 영국, 스위스 방문자에게는 맞춤 광고 전에 구글의 동의 메시지가 표시되며, 언제든 선택을 바꿀 수 있어요.</li>
+        <li>일부 게임에는 선택형 "광고 보고 코인 받기" 버튼(구글 보상형 광고)이 있을 수 있어요. 광고는 같은 규칙으로 구글이 보여 주고, 저희는 시청이 끝났다는 신호만 받아 브라우저 안에서 코인을 더해요.</li>
         <li>맞춤 광고 설정: <a href="https://adssettings.google.com" rel="noopener" target="_blank">구글 광고 설정</a></li>
         <li>구글의 데이터 사용 방식: <a href="https://policies.google.com/technologies/partner-sites" rel="noopener" target="_blank">구글 서비스를 사용하는 사이트의 정보 이용</a></li>
       </ul>
       <h2>방문 통계</h2>
       <p>어떤 글이 유용한지 알기 위해 페이지 조회 수를 셉니다. 쿠키를 쓰지 않고 IP 주소도 저장하지 않아요. 하루 방문자 수를 세기 위해 매일 바뀌는 되돌릴 수 없는 코드를 쓰고, 이틀 뒤 삭제하기 때문에 방문자를 날짜를 넘어 추적할 수 없어요. 어느 사이트(구글, 인스타그램 등)에서 왔는지는 기록하지만 전체 주소는 저장하지 않아요.</p>
       <h2>브라우저에 저장하는 것</h2>
-      <p>"어디서 보나"에서 고른 나라를 브라우저에 저장해, 다음에 다시 고르지 않아도 되게 해요. 이 정보는 기기 밖으로 나가지 않아요.</p>
+      <p>"어디서 보나"에서 고른 나라를 브라우저에 저장해, 다음에 다시 고르지 않아도 되게 해요. 게임 진행(예: K팝 연습생, 코인, 옷)과 소리 같은 설정도 여기에 저장돼요. 어느 것도 기기 밖으로 나가지 않고, 브라우저의 사이트 데이터를 지우면 함께 지워져요.</p>
       <h2>서버</h2>
       <p>사이트는 독일(EU) 서버에서 운영돼요. 페이지를 보내기 위해 서버가 IP 주소를 기술적으로 받지만, 개인을 식별하는 데 사용하지 않아요.</p>
       <h2>권리</h2>

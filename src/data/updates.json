@@ -1,6 +1,7 @@
 {
  "_note": "Reader-facing site updates (newest first). Shown in the footer (latest one) and on /updates/. en + ko required; other languages optional (fall back to en). link = path without language prefix.",
  "items": [
+  {"date": "2026-12-12", "link": "contact/", "en": "New contact page, terms of use and affiliate disclosure, linked at the bottom of every page with the privacy policy", "ko": "문의하기, 이용약관, 제휴 마케팅 고지 페이지를 새로 만들고 개인정보처리방침과 함께 모든 페이지 하단에 모았어요"},
   {"date": "2026-12-12", "link": "kpop-trainee/", "en": "K-pop trainee game: new hairstyles and 12 new outfits for each trainee. Pick a hair look (long, ponytail, bob, space buns, wolf cut, waves…) in the wardrobe", "ko": "K팝 연습생 키우기: 헤어스타일과 새 의상 12벌 추가. 옷장에서 생머리, 포니테일, 단발, 똥머리, 울프컷, 웨이브 등 헤어를 골라 보세요"},
   {"date": "2026-12-12", "link": "posts/korea-travel-deals-december-2026/", "en": "New monthly list: Korea travel deals for December. Klook promo codes we checked ourselves, Korea Grand Sale 2027 dates (23 Dec – 13 Feb) and the cheapest months to fly from Europe", "ko": "새 월간 정리: 12월 한국 여행 할인 모음. 직접 확인한 클룩 프로모 코드, 2027 코리아그랜드세일 기간(12/23~2/13), 유럽발 항공권이 싼 시기"},
   {"date": "2026-12-12", "link": "kpop-trainee/", "en": "K-pop trainee game, version 2: one simple screen to raise your trainee, levels that unlock outfits, daily missions, attendance streak gifts, trainee friends who drop by, and fans with light sticks as you grow. Your trainee now waits for you on the home page", "ko": "K팝 연습생 키우기 2차: 한 화면에서 간단하게 키우기, 레벨 오르면 새 옷, 오늘의 미션, 연속 출석 선물, 놀러 오는 동기들, 클수록 늘어나는 응원봉 팬. 홈 화면에서 내 연습생이 기다려요"},

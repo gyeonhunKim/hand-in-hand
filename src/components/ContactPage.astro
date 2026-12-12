@@ -1,0 +1,48 @@
+---
+// Contact page (en + ko): one email address (Cloudflare routing → owner), grouped by what people usually write about.
+// No form: nothing to store, nothing to spam. Owner name stays off the site.
+import Base from '../layouts/Base.astro';
+import { SITE_NAME, CONTACT_EMAIL, href, type Lang } from '../i18n/ui';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const ko = lang === 'ko';
+const mail = (subject: string) => `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(subject)}`;
+const rows = ko ? [
+  ['✏️', '틀린 정보 고치기', '어느 글의 어느 부분인지 알려 주세요. 글 아래 댓글로 남겨도 돼요.', '[KChingu] 정보 수정'],
+  ['🛡️', '사진·글 삭제 요청 (권리자·당사자)', '페이지 주소와 해당 부분을 보내 주세요. 확인되는 대로 빠르게 고치거나 내려요.', '[KChingu] 삭제 요청'],
+  ['🔒', '개인정보 요청', '내 데이터 열람·삭제 요청. 계정이 있다면 내 KChingu에서 직접 내려받거나 삭제할 수도 있어요.', '[KChingu] 개인정보'],
+  ['🤝', '제휴·광고·협업', '브랜드·여행사·미디어 제안. 협찬 글은 항상 협찬이라고 밝혀요.', '[KChingu] 제휴 제안'],
+  ['💡', '아이디어·버그 제보', '보고 싶은 글, 게임 버그, 뭐든 좋아요.', '[KChingu] 의견'],
+] : [
+  ['✏️', 'Fix a mistake', 'Tell us the page and what is wrong. A comment under the guide works too.', '[KChingu] Correction'],
+  ['🛡️', 'Removal request (rights holders, people we write about)', 'Send the page address and the photo or sentence. We fix or remove it promptly once checked.', '[KChingu] Removal request'],
+  ['🔒', 'Privacy request', 'Ask what data we have or have it deleted. With an account you can also download or delete everything yourself in My KChingu.', '[KChingu] Privacy'],
+  ['🤝', 'Partnerships and ads', 'Brands, travel companies and media. Sponsored content is always labelled as sponsored.', '[KChingu] Partnership'],
+  ['💡', 'Ideas and bug reports', 'A guide you want, a game bug, anything.', '[KChingu] Feedback'],
+];
+---
+<Base lang={lang} title={ko ? '문의하기' : 'Contact'} description={ko ? `${SITE_NAME} 문의: 정보 수정, 삭제 요청, 개인정보, 제휴 제안. ${CONTACT_EMAIL}` : `Contact ${SITE_NAME}: corrections, removal requests, privacy, partnerships. ${CONTACT_EMAIL}`} altPath="contact/">
+  <article class="doc">
+    <h1>{ko ? '문의하기' : 'Contact'}</h1>
+    <p>{ko ? `${SITE_NAME}은 헝가리에 사는 한국인 한 명이 운영해요. 이메일 하나로 모든 문의를 받아요.` : `${SITE_NAME} is run by one Korean living in Hungary. One email address for everything:`}</p>
+    <p class="addr"><a href={`mailto:${CONTACT_EMAIL}`}>✉️ {CONTACT_EMAIL}</a></p>
+    <p class="muted">{ko ? '모든 메일을 직접 읽어요. 답장에만 사용하고 다른 곳에 쓰지 않아요.' : 'Every email is read by a person. We use your message only to reply.'}</p>
+    <h2>{ko ? '무엇을 도와드릴까요?' : 'What is it about?'}</h2>
+    <ul class="topics">
+      {rows.map(([ic, t, d, s]) => <li><a href={mail(s)}><span class="ic">{ic}</span><span><b>{t}</b><small>{d}</small></span></a></li>)}
+    </ul>
+    <h2>{ko ? '한국에 대해 궁금한 게 있다면' : 'Questions about Korea?'}</h2>
+    <p>{ko ? '여행·한국어·K팝 질문은 메일보다 관련 글 아래 댓글로 남겨 주시면 더 빨라요. 답변이 다른 분들께도 도움이 되거든요.' : 'Travel, Korean or K-pop questions get answered faster as a comment under the guide they are about, where the answer helps other readers too.'}</p>
+    <p class="links"><a href={href(lang, 'about/')}>{ko ? '소개' : 'About'}</a> · <a href={href(lang, 'privacy/')}>{ko ? '개인정보처리방침' : 'Privacy policy'}</a> · <a href={href(lang, 'terms/')}>{ko ? '이용약관' : 'Terms of use'}</a> · <a href={href(lang, 'affiliate-disclosure/')}>{ko ? '제휴 마케팅 고지' : 'Affiliate disclosure'}</a></p>
+  </article>
+</Base>
+<style>
+  .doc { max-width: 760px; font-size: 1.02rem; }
+  .addr { font-size: 1.25rem; font-weight: 800; margin: 14px 0 4px; }
+  .topics { list-style: none; padding: 0; display: grid; gap: 10px; }
+  .topics a { display: flex; gap: 12px; align-items: flex-start; padding: 12px 14px; border: 1px solid var(--line); border-radius: 14px; background: var(--panel); color: var(--text); text-decoration: none; }
+  .topics a:hover { border-color: var(--accent); }
+  .topics .ic { font-size: 1.4rem; line-height: 1.2; }
+  .topics b { display: block; } .topics small { color: var(--muted); }
+  .links { margin-top: 24px; font-size: .9rem; }
+</style>

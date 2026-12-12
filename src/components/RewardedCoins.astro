@@ -1,0 +1,61 @@
+---
+// Opt-in rewarded video ad button ("watch an ad, get N coins") for the browser games.
+// OFF until src/data/monetize.json → rewarded.provider is set (renders nothing now). Provider 'adsense-h5' = Google AdSense
+// H5 Games Ads (Ad Placement API: adBreak({ type: 'reward' })) on the AdSense script Base.astro already loads; the site
+// must be approved for the H5 Games Ads beta first. The button only appears when Google says an ad is ready (beforeReward),
+// so readers never see a button that does nothing. Daily limit per browser (localStorage kc-reward).
+// The page gets window events: 'kc:ad' (detail 'start' | 'end', to pause game sound) and 'kc:reward' (detail { coins, game }).
+import { mk } from '../i18n/tr';
+import monetize from '../data/monetize.json';
+import type { Lang } from '../i18n/ui';
+interface Props { lang: Lang; game: string }
+const { lang, game } = Astro.props; const tx = mk(lang);
+const R = monetize.rewarded;
+const on = R.provider === 'adsense-h5' && import.meta.env.PROD;
+---
+{on && (
+  <div class="rw" data-rw data-game={game} data-coins={R.coins} data-per={R.perDay} hidden>
+    <button type="button" class="rwb" data-rw-go>🎬 {tx('Watch a short ad: +{n} coins', '짧은 광고 보고 코인 +{n}').replace('{n}', String(R.coins))}</button>
+    <small data-rw-left data-t={tx('{n} left today · optional', '오늘 {n}번 남음 · 선택 사항')}></small>
+  </div>
+)}
+<script>
+    const box = document.querySelector<HTMLElement>('[data-rw]');
+    if (box) {
+      const w = window as any;
+      w.adsbygoogle = w.adsbygoogle || [];
+      const adBreak = (o: object) => w.adsbygoogle.push(o);
+      if (!w.__kcAdCfg) { w.__kcAdCfg = true; adBreak({ preloadAdBreaks: 'on', sound: 'on' }); }
+      const game = box.dataset.game || 'game', coins = Number(box.dataset.coins) || 0, per = Number(box.dataset.per) || 0;
+      const KEY = 'kc-reward', today = () => new Date().toLocaleDateString('en-CA');
+      const used = () => { try { const v = JSON.parse(localStorage.getItem(KEY) || '{}'); return v.d === today() ? v.n | 0 : 0; } catch { return 0; } };
+      const bump = () => { try { localStorage.setItem(KEY, JSON.stringify({ d: today(), n: used() + 1 })); } catch {} };
+      const left = () => Math.max(0, per - used());
+      const leftEl = box.querySelector<HTMLElement>('[data-rw-left]')!;
+      const btn = box.querySelector<HTMLButtonElement>('[data-rw-go]')!;
+      let show: null | (() => void) = null;
+      const ev = (name: string, detail: unknown) => window.dispatchEvent(new CustomEvent(name, { detail }));
+      function arm() {
+        box!.hidden = true; show = null;
+        if (left() <= 0) return;
+        adBreak({
+          type: 'reward', name: `${game}-coins`,
+          beforeAd: () => ev('kc:ad', 'start'),
+          afterAd: () => ev('kc:ad', 'end'),
+          beforeReward: (showAdFn: () => void) => { show = showAdFn; leftEl.textContent = (leftEl.dataset.t || '').replace('{n}', String(left())); box!.hidden = false; },
+          adDismissed: () => {},
+          adViewed: () => { bump(); ev('kc:reward', { coins, game }); },
+          // Always called, also when no ad was available: try again a bit later.
+          adBreakDone: () => { box!.hidden = true; show = null; setTimeout(arm, 45000); },
+        });
+      }
+      btn.addEventListener('click', () => { if (show) { const f = show; show = null; btn.disabled = true; f(); setTimeout(() => { btn.disabled = false; }, 1500); } });
+      arm();
+    }
+</script>
+<style>
+  .rw { display: flex; align-items: center; gap: 6px 10px; flex-wrap: wrap; margin: 8px 12px; }
+  .rwb { padding: 8px 14px; border-radius: 999px; border: 1px solid var(--line); background: var(--panel, #fff); color: var(--text); font-weight: 800; cursor: pointer; }
+  .rwb:hover { border-color: var(--accent); }
+  .rw small { color: var(--muted); font-size: .75rem; }
+</style>
