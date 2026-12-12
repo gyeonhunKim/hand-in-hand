@@ -256,9 +256,10 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
 </Base>
 
 <script>
-  import { dressed, type Frame } from '../lib/trainee/sprite';
+  import { dressed, crisp, type Frame } from '../lib/trainee/sprite';
   import { ITEMS, SONGS, RANKS, EVALS, STAMINA_MAX, STAMINA_REGEN_MIN, DRINK_PRICE, DRINKS_PER_DAY, DAILY_GIFT, REST_MIN, REST_GAIN, LEVEL_COINS, itemLevel, xpNeed, type Slot, type Song, type Item } from '../lib/trainee/data';
   import { runDance, runVocal, audio, type GameResult } from '../lib/trainee/minigames';
+  import { sfx, startMusic, stopMusic, setMuted } from '../lib/trainee/sfx';
 
   const T = JSON.parse(document.querySelector('[data-tg-t]')!.textContent || '{}');
   const LANG = (document.querySelector('[data-lang]') as HTMLElement).dataset.lang || 'en';
@@ -318,7 +319,8 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
     const url = await sprite(frame, o, g);
     if (img.dataset.tag === tag) img.src = url;
   }
-  const npcImg = (who: string, frame: string) => `<img class="px" src="/game/trainee/sprites/${who}-${frame}.png" alt="">`;
+  // NPC sprites: plain file first, swapped for the crisp 4x version once it's ready (same look as the player)
+  const npcImg = (who: string, frame: string) => { const src = `/game/trainee/sprites/${who}-${frame}.png`; crisp(src).then((u) => document.querySelectorAll<HTMLImageElement>(`img[data-npc="${who}-${frame}"]`).forEach((i) => { i.src = u; })); return `<img class="px" data-npc="${who}-${frame}" src="${src}" alt="">`; };
   const MOOD: Record<string, Frame> = { smile: 'face0', plain: 'face1', worried: 'face1', happy: 'face2', wow: 'face2', tired: 'face3' };
   const NPC: Record<string, string> = { manager: '👔', dance: '💃', vocal: '🎙️', ceo: '🏢' };
   const FACES = { smile: 'face0', serious: 'face1', wow: 'face2', happy: 'face3' };
@@ -455,7 +457,7 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
     }).join('');
     document.querySelectorAll<HTMLElement>('[data-claim]').forEach((b) => b.onclick = () => {
       const d2 = day(); if (d2.claimed.includes(b.dataset.claim!)) return;
-      d2.claimed.push(b.dataset.claim!); S!.coins += M_COINS; toast(`🎁 +${M_COINS} 🪙 · +${M_XP} XP`);
+      d2.claimed.push(b.dataset.claim!); S!.coins += M_COINS; sfx('mission'); toast(`🎁 +${M_COINS} 🪙 · +${M_XP} XP`);
       if (d2.claimed.length >= 3 && !d2.bonus) { d2.bonus = true; S!.coins += M_BONUS; setTimeout(() => toast(fmt(T.allDone, { c: M_BONUS })), 900); }
       save(); addXp(M_XP); render();
     });
@@ -467,7 +469,7 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
     save(); render();
     for (const lv of ups) {
       const fresh = ITEMS.filter((i) => (!i.g || i.g === S!.g) && i.price && itemLevel(i) === lv).map((i) => nm(i));
-      const hero = $('[data-hero]'); hero.classList.add('lvup'); paint(hero, 'act0'); setTimeout(() => { hero.classList.remove('lvup'); paint(hero, 'front0'); }, 1800);
+      sfx('level'); const hero = $('[data-hero]'); hero.classList.add('lvup'); paint(hero, 'act0'); setTimeout(() => { hero.classList.remove('lvup'); paint(hero, 'front0'); }, 1800);
       await dialog([{ who: 'me', text: `🎉 ${fmt(T.levelUp, { n: lv })} ${fmt(T.levelGift, { c: LEVEL_COINS })}${fresh.length ? ' ' + fmt(T.unlocked, { x: fresh.slice(0, 3).join(', ') }) : ''}`, mood: 'happy' }]);
     }
   }
@@ -478,7 +480,7 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
   async function practice(game: 'dance' | 'vocal') {
     if (!S) return;
     try { audio(); } catch {} // unlock sound inside the tap (iOS)
-    tickStamina(); if (S.stamina <= 0) { bubble(T.noStamina); paint($('[data-hero]'), 'face3'); setTimeout(() => paint($('[data-hero]'), 'front0'), 1500); return; }
+    tickStamina(); if (S.stamina <= 0) { sfx('no'); bubble(T.noStamina); paint($('[data-hero]'), 'face3'); setTimeout(() => paint($('[data-hero]'), 'front0'), 1500); return; }
     const song = songFor(game);
     const seen = Object.keys(S.best).some((id) => SONGS.find((x) => x.id === id)?.game === game);
     if (!seen) await dialog([{ who: game, text: game === 'dance' ? T.coachDance : T.coachVocal }]);
@@ -494,7 +496,7 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
     avEl.innerHTML = ''; avEl.className = 'tg-play-av';
     await Promise.all([...DANCE, 'front0', 'face1'].map((f) => sprite(f as Frame)));
     paint(avEl, 'front0');
-    playEl.hidden = false; document.body.classList.add('tg-lock');
+    stopMusic(); playEl.hidden = false; document.body.classList.add('tg-lock');
     const labels = { ...T, songName: nm(song) };
     let pi = 0;
     const onCombo = (c: number, j: string) => {
@@ -504,7 +506,7 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
     };
     const stat = song.game === 'dance' ? S.dance : S.vocal;
     const res: GameResult = await (song.game === 'dance' ? runDance : runVocal)({ host, song, stat, muted: !!S.muted, labels, onCombo });
-    playEl.hidden = true; host.innerHTML = ''; document.body.classList.remove('tg-lock');
+    playEl.hidden = true; host.innerHTML = ''; document.body.classList.remove('tg-lock'); startMusic();
     if (res.quit) { render(); return; }
     if (evalMode) return evalResult(res.acc);
     const prevStars = stars(S.best[song.id] || 0);
@@ -548,7 +550,7 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
       if (S.stamina >= STAMINA_MAX) { bubble(T.drinkFull); return; }
       S.stamina = Math.min(STAMINA_MAX, S.stamina + REST_GAIN); S.restAt = Date.now(); day().rest++; save();
       const hero = $('[data-hero]'); hero.classList.add('nap'); paint(hero, 'face3');
-      setTimeout(() => { hero.classList.remove('nap'); paint(hero, 'front0'); bubble(fmt(T.restDone, { n: REST_GAIN })); }, 1600);
+      setTimeout(() => { hero.classList.remove('nap'); paint(hero, 'front0'); sfx('pop'); bubble(fmt(T.restDone, { n: REST_GAIN })); }, 1600);
       render(); return;
     }
     if (S.drinkDay !== today()) { S.drinkDay = today(); S.drinks = 0; }
@@ -557,7 +559,7 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
     sheet.querySelector<HTMLElement>('[data-drink]')?.addEventListener('click', () => {
       if (S!.stamina >= STAMINA_MAX) { toast(T.drinkFull); return; }
       if (S!.coins < DRINK_PRICE) { toast(T.notEnough); return; }
-      S!.coins -= DRINK_PRICE; S!.stamina++; S!.drinks++; save(); closeSheet(); toast('❤️ +1'); render();
+      S!.coins -= DRINK_PRICE; S!.stamina++; S!.drinks++; save(); closeSheet(); sfx('coin'); toast('❤️ +1'); render();
     });
   }
 
@@ -591,7 +593,7 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
         if (!own) {
           if (itemLevel(it) > S!.lv!) { toast(`🔒 Lv.${itemLevel(it)}`); return; }
           if (S!.coins < it.price) { toast(T.notEnough); return; }
-          S!.coins -= it.price; S!.owned.push(it.id); toast(`✨ ${nm(it)}`);
+          S!.coins -= it.price; S!.owned.push(it.id); sfx('coin'); toast(`✨ ${nm(it)}`);
         }
         S!.outfit[it.slot] = it.id.split(':')[1];
         if (['top', 'bottom', 'shoes'].includes(it.slot)) S!.outfit.set = 'none'; // picking a piece goes back to mix & match
@@ -609,7 +611,7 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
     const tip = tips[tipI++ % tips.length];
     if (S.friendDay !== today()) {
       S.friendDay = today(); S.coins += FRIEND_GIFT; save(); render();
-      toast(fmt(T.friendGift, { n: T.npc[fr].split(' ')[0], c: FRIEND_GIFT }));
+      sfx('gift'); toast(fmt(T.friendGift, { n: T.npc[fr].split(' ')[0], c: FRIEND_GIFT }));
     }
     const hb = $('[data-hana]'); hb.innerHTML = npcImg(fr, 'front3'); setTimeout(() => { hb.innerHTML = npcImg(fr, 'front0'); }, 1400);
     await dialog([{ who: fr, text: tip, mood: tipI % 2 ? 'smile' : 'happy' }]);
@@ -723,7 +725,7 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
     const yd = new Date(Date.now() - 864e5).toLocaleDateString('en-CA');
     S.streak = S.giftDay === yd ? (S.streak || 1) + 1 : 1;
     const gift = DAILY_GIFT + 10 * (Math.min(7, S.streak) - 1) + (S.streak % 7 === 0 ? 100 : 0); // grows for 7 days in a row, big bonus every 7th
-    S.giftDay = today(); if (!first) S.days = (S.days || 1) + 1; S.coins += gift; save(); render();
+    S.giftDay = today(); if (!first) S.days = (S.days || 1) + 1; S.coins += gift; save(); render(); if (!first) sfx('gift');
     if (!first) await dialog([{ who: 'manager', text: (S.streak > 1 ? fmt(T.streak, { s: S.streak }) + ' ' : '') + fmt(T.attend, { d: S.days || 1, c: gift }) }, { who: 'me', text: T.me.intro, mood: 'happy' }]);
   }
 
@@ -750,22 +752,26 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
   function showSetup() { $('[data-world]').hidden = true; $('[data-setup]').hidden = false; renderSetup(); }
 
   document.querySelectorAll<HTMLElement>('[data-act]').forEach((b) => b.onclick = () => {
-    const a = b.dataset.act; if (a === 'vocal' || a === 'dance') practice(a); else if (a === 'rest') rest(); else wardrobe();
+    sfx('tap'); const a = b.dataset.act; if (a === 'vocal' || a === 'dance') practice(a); else if (a === 'rest') rest(); else wardrobe();
   });
   $('[data-hana]').addEventListener('click', chat);
-  $('[data-hero]').addEventListener('click', () => { const h = $('[data-hero]'); paint(h, 'act0'); setTimeout(() => paint(h, 'front0'), 900); });
-  $('[data-snd]').addEventListener('click', () => { if (!S) return; S.muted = !S.muted; save(); renderHud(); });
+  $('[data-hero]').addEventListener('click', () => { sfx('pop'); const h = $('[data-hero]'); paint(h, 'act0'); setTimeout(() => paint(h, 'front0'), 900); });
+  $('[data-snd]').addEventListener('click', () => { if (!S) return; S.muted = !S.muted; save(); setMuted(S.muted); if (!S.muted) { startMusic(); sfx('pop'); } renderHud(); });
+  // BGM starts with the first tap on the game (browsers block sound before that) and pauses in the background
+  const musicOk = () => !!S && !S.muted && $('[data-play]').hidden && !$('[data-world]').hidden;
+  $('[data-world]').addEventListener('pointerdown', () => { if (musicOk()) startMusic(); });
+  $('[data-dlg]').addEventListener('pointerdown', () => { if (musicOk()) startMusic(); });
+  document.addEventListener('visibilitychange', () => { if (document.hidden) stopMusic(); else if (musicOk() && (navigator as any).userActivation?.hasBeenActive) startMusic(); });
   $<HTMLButtonElement>('[data-share-me]').addEventListener('click', () => cafe());
   let resetArm = 0;
   const resetBtn = $<HTMLButtonElement>('[data-reset]');
   resetBtn.addEventListener('click', () => {
-    if (Date.now() - resetArm < 4000) { localStorage.removeItem(KEY); S = null; resetBtn.textContent = T.reset; showSetup(); return; }
+    if (Date.now() - resetArm < 4000) { localStorage.removeItem(KEY); S = null; stopMusic(); resetBtn.textContent = T.reset; showSetup(); return; }
     resetArm = Date.now(); resetBtn.textContent = T.resetSure; setTimeout(() => { resetBtn.textContent = T.reset; }, 4000);
   });
   setInterval(() => { if (S && !$('[data-world]').hidden) { const before = S.stamina; tickStamina(); renderHud(); if (S.stamina !== before) render(); } }, 1000);
   addEventListener('keydown', (e) => { if (e.key === 'Escape' && !ov.hidden) closeSheet(); });
 
-  S = load();
   async function awayXp() {
     // the trainee keeps practising on their own while the player is away
     if (!S?.seenAt) return;
@@ -776,6 +782,7 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
     await addXp(x);
   }
   S = load();
+  setMuted(!!S?.muted);
   if (S) { const seen = S.seenAt; tickStamina(); showWorld(); (async () => { await attendance(); if (S) { S.seenAt = seen; await awayXp(); save(); } })(); } else showSetup();
 </script>
 
@@ -797,7 +804,7 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
   .tg-card.on > img { transform: scale(1.03); }
   .tg-card:not(.on) { filter: saturate(.7) opacity(.85); }
   .tg-name { margin-bottom: 4px; }
-  :global(img.px) { display: block; width: 100%; height: 100%; object-fit: contain; object-position: 50% 100%; image-rendering: pixelated; }
+  :global(img.px) { display: block; width: 100%; height: 100%; object-fit: contain; object-position: 50% 100%; }
   .tg-lbl { display: block; margin: 12px 0 5px; font-size: .82rem; font-weight: 800; color: var(--muted); }
   .tg-setup input { width: 100%; box-sizing: border-box; font: inherit; font-size: 1rem; padding: 10px 12px; border: 2px solid var(--line); border-radius: 12px; background: var(--panel); color: var(--text); }
   .tg-sw { display: flex; flex-wrap: wrap; gap: 8px; }
@@ -817,7 +824,7 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
   .tg-coin { white-space: nowrap; }
   .tg-snd { border: 0; background: rgba(255,255,255,.15); color: #fff; border-radius: 8px; padding: 2px 6px; }
   /* main screen: one stage with the trainee in the middle */
-  .tg-stage { position: relative; height: clamp(250px, 62vw, 340px); background: url(/game/trainee/practice.webp) 50% 60% / cover; overflow: hidden; }
+  .tg-stage { position: relative; height: clamp(250px, 62vw, 340px); background: url(/game/trainee/practice-px.webp) 50% 60% / cover; image-rendering: pixelated; overflow: hidden; }
   .tg-stage::after { content: ''; position: absolute; inset: 0; background: linear-gradient(rgba(255,255,255,.05) 40%, rgba(59,29,79,.35)); pointer-events: none; }
   .tg-lvbox { position: absolute; z-index: 3; left: 10px; top: 10px; display: grid; grid-template-columns: auto 90px; grid-template-rows: auto auto; column-gap: 7px; align-items: center; padding: 6px 10px; border-radius: 14px; background: rgba(255,255,255,.92); box-shadow: 0 2px 8px rgba(0,0,0,.18); color: #3b1d4f; }
   .tg-lvbox > b { grid-row: span 2; font-size: 1.15rem; font-weight: 900; color: #c2186f; }
@@ -930,7 +937,7 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
   .tg-sheet :global(.tg-res-list) { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 6px; }
   .tg-sheet :global(.tg-res-list li) { padding: 8px 12px; border-radius: 12px; background: var(--bg2, #f5f5f8); font-size: .92rem; }
   .tg-sheet :global(.tg-res-list li.up) { background: #fff0f6; color: #8a1752; }
-  .tg-sheet :global(.tg-wd-stage) { position: relative; height: 210px; border-radius: 18px; background: url(/game/trainee/lounge.webp) 50% 70% / cover; overflow: hidden; }
+  .tg-sheet :global(.tg-wd-stage) { position: relative; height: 210px; border-radius: 18px; background: url(/game/trainee/lounge-px.webp) 50% 70% / cover; image-rendering: pixelated; overflow: hidden; }
   .tg-sheet :global(.tg-wd-stage::after) { content: ''; position: absolute; inset: 0; background: linear-gradient(rgba(255,255,255,.15), rgba(59,29,79,.25)); }
   .tg-sheet :global(.tg-wd-av) { position: absolute; z-index: 1; left: 50%; bottom: 8px; height: 88%; aspect-ratio: 1 / 2; transform: translateX(-50%); filter: drop-shadow(0 4px 4px rgba(0,0,0,.3)); }
   .tg-sheet :global(.tg-wd-face) { position: absolute; z-index: 1; right: 10px; top: 10px; width: 82px; aspect-ratio: 1; border-radius: 14px; border: 3px solid #fff; background: #fffdf8; overflow: hidden; box-shadow: 0 3px 10px rgba(0,0,0,.25); }

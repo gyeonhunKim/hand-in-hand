@@ -102,7 +102,23 @@ export async function dressed(g: 'f' | 'm', frame: Frame, colors: { top: string;
       spots.forEach(([fx, fy], k) => draw(k % 2 ? ['.s.', 'sws', '.s.'] : ['..l..', '..s..', 'lswsl', '..s..', '..l..'], fx * c.width - px, fy * c.height));
     }
   }
-  const url = c.toDataURL('image/png');
+  const url = up(c);
   cache.set(key, url);
   return url;
+}
+
+// Pixel sprites are blown up 4x with hard edges here and the browser then scales them DOWN smoothly.
+// That keeps every pixel the same size on screen (pixelated up-scaling at odd zoom levels makes some pixels
+// wider than others, which looked mushy next to the background).
+const UP = 4;
+function up(src: HTMLCanvasElement | HTMLImageElement) {
+  const c = document.createElement('canvas'); c.width = src.width * UP; c.height = src.height * UP;
+  const x = c.getContext('2d')!; x.imageSmoothingEnabled = false; x.drawImage(src, 0, 0, c.width, c.height);
+  return c.toDataURL('image/png');
+}
+const crispCache = new Map<string, Promise<string>>();
+/** a static sprite file (NPCs), blown up the same way as the player's sprite */
+export function crisp(src: string): Promise<string> {
+  if (!crispCache.has(src)) crispCache.set(src, loadImg(src).then(up).catch(() => src));
+  return crispCache.get(src)!;
 }
