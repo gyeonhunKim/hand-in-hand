@@ -147,6 +147,7 @@ app.MapPost("/api/out", (OutIn input, HttpContext http) =>
     return Results.NoContent();
 });
 
+app.MapGet("/api/admin/now", (HttpRequest req) => IsAdmin(req) ? Results.Ok(db.NowStats()) : Results.Unauthorized());
 app.MapGet("/api/admin/stats", (HttpRequest req, int? days) => IsAdmin(req) ? Results.Ok(db.Stats(Math.Clamp(days ?? 30, 1, 400))) : Results.Unauthorized());
 
 // Fan polls (/vote/): one vote per person, item and day; totals are public. Rankings run per calendar month (UTC):
@@ -200,6 +201,31 @@ app.MapGet("/api/worldcup/stats", (string? period) =>
     var since = p switch { "week" => DateTime.UtcNow.AddDays(-6).ToString("yyyy-MM-dd"), "all" => "0000", _ => DateTime.UtcNow.ToString("yyyy-MM-01") };
     var data = db.WorldCupStats(since);
     wcCache[p] = (DateTime.UtcNow, data);
+    return Results.Ok(data);
+});
+
+// K-pop dream group maker (/kpop-dream-group/): one row per finished line-up and one per role pick, so the site can show how
+// many fans put a member in a role (month / all time). The group name stays in the browser. Same voter hash and limits as the world cup.
+var dgCache = new ConcurrentDictionary<string, (DateTime At, object Data)>();
+app.MapPost("/api/dreamgroup", (DreamGroupIn input, HttpContext http) =>
+{
+    var p = input.Picks;
+    if (input.Kind is not ("girl" or "boy" or "mix") || p is null || p.Length != Rules.DreamRoles.Length) return Results.BadRequest();
+    if (p.Any(x => x is null || x.Length != 2 || !Rules.ItemPattern.IsMatch(x[1] ?? ""))) return Results.BadRequest();
+    // Every role exactly once, five different members.
+    if (!p.Select(x => x[0]).OrderBy(x => x).SequenceEqual(Rules.DreamRoles.OrderBy(x => x)) || p.Select(x => x[1]).Distinct().Count() != p.Length) return Results.BadRequest();
+    var voter = Voter4Votes(http); var ip = IpKey(http);
+    if (db.DreamGroupsToday(voter, ip) is var (mine, net) && (mine >= 30 || net >= 150)) return Results.StatusCode(429);
+    db.AddDreamGroup(input.Kind!, p.Select(x => (x[0], x[1])).ToList(), voter, ip);
+    dgCache.Clear();
+    return Results.Ok(new { ok = true });
+});
+app.MapGet("/api/dreamgroup/stats", (string? period) =>
+{
+    var p = period == "all" ? "all" : "month";
+    if (dgCache.TryGetValue(p, out var c) && DateTime.UtcNow - c.At < TimeSpan.FromSeconds(60)) return Results.Ok(c.Data);
+    var data = db.DreamGroupStats(p == "all" ? "0000" : DateTime.UtcNow.ToString("yyyy-MM-01"));
+    dgCache[p] = (DateTime.UtcNow, data);
     return Results.Ok(data);
 });
 
@@ -366,6 +392,7 @@ app.Run();
 record ReactionIn(string Page, string Kind);
 record VoteIn(string Board, string? Item);
 record WorldCupIn(string? Set, string[][]? Matches);
+record DreamGroupIn(string? Kind, string[][]? Picks);
 record HitIn(string? Path, string? Ref, string? Utm, string? Tz, bool? Wd);
 record OutIn(string? Path, string? Host, string? Box);
 record CommentIn(string Page, string? Name, string? Text, string? Website, string? Password);
@@ -396,6 +423,7 @@ static class Passwords
 static class Rules
 {
     public static readonly HashSet<string> Boards = ["boy-groups", "girl-groups", "male-stars", "female-stars", "worldcup"]; // worldcup: winners of /kpop-bias-game/ (item = <group>--<member>)
+    public static readonly string[] DreamRoles = ["leader", "vocal", "dance", "rap", "visual"]; // /kpop-dream-group/ roles (DreamGroupPage.astro)
     public static readonly Regex ItemPattern = new(@"^[a-z0-9-]{1,40}$", RegexOptions.Compiled);
     public static readonly HashSet<string> Kinds = ["heart", "laugh", "useful", "vote-a", "vote-b", "vote-c", "vote-d"]; // vote-a..d: one-click polls in posts (2-4 options)
     static readonly Regex PagePattern = new(@"^/((ko|es|id|vi)/)?(posts|title)/[a-z0-9-]{1,80}/$", RegexOptions.Compiled);
@@ -440,6 +468,10 @@ sealed class Db
             CREATE INDEX IF NOT EXISTS ix_wc_games_day ON wc_games(day);
             CREATE TABLE IF NOT EXISTS wc_matches (game INTEGER NOT NULL, day TEXT NOT NULL, winner TEXT NOT NULL, loser TEXT NOT NULL);
             CREATE INDEX IF NOT EXISTS ix_wc_matches_day ON wc_matches(day);
+            CREATE TABLE IF NOT EXISTS dg_teams (id INTEGER PRIMARY KEY AUTOINCREMENT, day TEXT NOT NULL, kind TEXT NOT NULL, voter TEXT NOT NULL, ip TEXT NOT NULL);
+            CREATE INDEX IF NOT EXISTS ix_dg_teams_day ON dg_teams(day);
+            CREATE TABLE IF NOT EXISTS dg_picks (team INTEGER NOT NULL, day TEXT NOT NULL, kind TEXT NOT NULL, role TEXT NOT NULL, item TEXT NOT NULL);
+            CREATE INDEX IF NOT EXISTS ix_dg_picks_day ON dg_picks(day);
             """);
         var cols = Query("PRAGMA table_info(comments)", r => r.GetString(1)).ToHashSet();
         if (!cols.Contains("pw_hash")) Exec("ALTER TABLE comments ADD COLUMN pw_hash TEXT");
@@ -447,6 +479,8 @@ sealed class Db
         if (!cols.Contains("user_id")) Exec("ALTER TABLE comments ADD COLUMN user_id TEXT");
         // Page views per visitor code (today only) and views dropped from heavy visitors (likely bots).
         if (!Query("PRAGMA table_info(visitors)", r => r.GetString(1)).Contains("views")) Exec("ALTER TABLE visitors ADD COLUMN views INTEGER NOT NULL DEFAULT 0");
+        // Minute of the UTC day of a visitor's first view, for "yesterday by this time" on the owner's home counter.
+        if (!Query("PRAGMA table_info(visitors)", r => r.GetString(1)).Contains("first_min")) Exec("ALTER TABLE visitors ADD COLUMN first_min INTEGER");
         var dailyCols = Query("PRAGMA table_info(daily)", r => r.GetString(1)).ToHashSet();
         if (!dailyCols.Contains("dropped")) Exec("ALTER TABLE daily ADD COLUMN dropped INTEGER NOT NULL DEFAULT 0");
         // Page views skipped as bots (bot user agent, missing browser headers, or an automated browser).
@@ -531,6 +565,34 @@ sealed class Db
         var matches = won.Keys.Union(lost.Keys).ToDictionary(k => k, k => new[] { won.GetValueOrDefault(k), won.GetValueOrDefault(k) + lost.GetValueOrDefault(k) });
         return new { since, games, wins, matches };
     }
+    public (long Mine, long Net) DreamGroupsToday(string voter, string ip) =>
+        Query("SELECT COALESCE(SUM(voter=$v),0), COUNT(*) FROM dg_teams WHERE day=$d AND (voter=$v OR ip=$i)", r => (r.GetInt64(0), r.GetInt64(1)), ("$v", voter), ("$i", ip), ("$d", Today()))[0];
+    public void AddDreamGroup(string kind, List<(string Role, string Item)> picks, string voter, string ip)
+    {
+        using var c = Open(); using var tx = c.BeginTransaction();
+        using var g = c.CreateCommand(); g.Transaction = tx;
+        g.CommandText = "INSERT INTO dg_teams(day, kind, voter, ip) VALUES($d,$k,$v,$i) RETURNING id";
+        g.Parameters.AddWithValue("$d", Today()); g.Parameters.AddWithValue("$k", kind); g.Parameters.AddWithValue("$v", voter); g.Parameters.AddWithValue("$i", ip);
+        var id = (long)g.ExecuteScalar()!;
+        using var m = c.CreateCommand(); m.Transaction = tx;
+        m.CommandText = "INSERT INTO dg_picks(team, day, kind, role, item) VALUES($t,$d,$k,$r,$x)";
+        m.Parameters.AddWithValue("$t", id); m.Parameters.AddWithValue("$d", Today()); m.Parameters.AddWithValue("$k", kind);
+        var pr = m.Parameters.Add("$r", SqliteType.Text); var px = m.Parameters.Add("$x", SqliteType.Text);
+        foreach (var (role, item) in picks) { pr.Value = role; px.Value = item; m.ExecuteNonQuery(); }
+        tx.Commit();
+    }
+    /// <summary>Dream group totals since a day: line-ups per kind, and picks per "kind:role" -> item -> count.</summary>
+    public object DreamGroupStats(string since)
+    {
+        var teams = Query("SELECT kind, COUNT(*) FROM dg_teams WHERE day >= $s GROUP BY kind", r => (r.GetString(0), r.GetInt64(1)), ("$s", since)).ToDictionary(x => x.Item1, x => x.Item2);
+        var picks = new Dictionary<string, Dictionary<string, long>>();
+        foreach (var (k, item, n) in Query("SELECT kind || ':' || role, item, COUNT(*) FROM dg_picks WHERE day >= $s GROUP BY kind, role, item", r => (r.GetString(0), r.GetString(1), r.GetInt64(2)), ("$s", since)))
+        {
+            if (!picks.TryGetValue(k, out var d)) picks[k] = d = new();
+            d[item] = n;
+        }
+        return new { since, teams, picks };
+    }
     public void AddVote(string board, string item, string voter, string ip) =>
         Exec("INSERT OR IGNORE INTO votes(board, item, voter, ip, day) VALUES($b,$i,$v,$ip,$d)", ("$b", board), ("$i", item), ("$v", voter), ("$ip", ip), ("$d", Today()));
 
@@ -592,7 +654,9 @@ sealed class Db
 
     public void AddHit(string day, string path, string? refHost, string visitor)
     {
-        Exec("INSERT INTO visitors(day, visitor, views) VALUES($d,$v,1) ON CONFLICT(day, visitor) DO UPDATE SET views = views + 1", ("$d", day), ("$v", visitor));
+        var now = DateTime.UtcNow;
+        Exec("INSERT INTO visitors(day, visitor, views, first_min) VALUES($d,$v,1,$m) ON CONFLICT(day, visitor) DO UPDATE SET views = views + 1",
+            ("$d", day), ("$v", visitor), ("$m", now.Hour * 60 + now.Minute));
         var seen = Query("SELECT views FROM visitors WHERE day=$d AND visitor=$v", r => r.GetInt64(0), ("$d", day), ("$v", visitor)).FirstOrDefault();
         if (seen > HeavyVisitorCap)
         {
@@ -620,6 +684,29 @@ sealed class Db
 
     public void AddTz(string day, string tz) =>
         Exec("INSERT INTO tzs(day, tz, views) VALUES($d,$t,1) ON CONFLICT(day, tz) DO UPDATE SET views = views + 1", ("$d", day), ("$t", tz));
+
+    // Owner's home counter: today so far vs. yesterday by the same time of day, plus new visitors per hour (UTC) for both days.
+    // Uses the visitor codes kept for two days; yesterday's "by now" is null until a full day has first_min recorded.
+    public object NowStats()
+    {
+        var utc = DateTime.UtcNow;
+        string d0 = utc.ToString("yyyy-MM-dd"), d1 = utc.AddDays(-1).ToString("yyyy-MM-dd");
+        var min = utc.Hour * 60 + utc.Minute;
+        long Scalar(string sql, params (string, object)[] ps) => Query(sql, r => r.IsDBNull(0) ? 0 : r.GetInt64(0), ps).FirstOrDefault();
+        var todayVisitors = Scalar("SELECT visitors FROM daily WHERE day=$d", ("$d", d0));
+        var todayViews = Scalar("SELECT SUM(views) FROM hits WHERE day=$d", ("$d", d0));
+        var yesterdayVisitors = Scalar("SELECT visitors FROM daily WHERE day=$d", ("$d", d1));
+        var yesterdayViews = Scalar("SELECT SUM(views) FROM hits WHERE day=$d", ("$d", d1));
+        // Only trust "by now" when yesterday's visitors all have a first-view time (i.e. the whole day ran on this version).
+        var yUntimed = Scalar("SELECT COUNT(*) FROM visitors WHERE day=$d AND first_min IS NULL", ("$d", d1));
+        long? yesterdayByNow = yUntimed > 0 ? null
+            : Scalar("SELECT COUNT(*) FROM visitors WHERE day=$d AND views <= $cap AND first_min <= $m", ("$d", d1), ("$cap", HeavyVisitorCap), ("$m", min));
+        var today = new long[24]; var yesterday = new long[24];
+        foreach (var (day, h, n) in Query("SELECT day, first_min / 60, COUNT(*) FROM visitors WHERE day IN ($a,$b) AND views <= $cap AND first_min IS NOT NULL GROUP BY day, first_min / 60",
+            r => (r.GetString(0), r.GetInt32(1), r.GetInt64(2)), ("$a", d0), ("$b", d1), ("$cap", HeavyVisitorCap)))
+            if (h is >= 0 and < 24) (day == d0 ? today : yesterday)[h] = n;
+        return new { now = utc, minute = min, todayVisitors, todayViews, yesterdayVisitors, yesterdayViews, yesterdayByNow, hours = new { today, yesterday, yesterdayComplete = yUntimed == 0 } };
+    }
 
     public object Stats(int days)
     {

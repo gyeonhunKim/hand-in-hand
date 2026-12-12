@@ -70,6 +70,7 @@ What I tell friends coming in winter:
 ## Plan your trip
 - Best season overall? [When to visit Korea](/posts/best-time-to-visit-korea/)
 - First time? [Korea trip planning guide](/posts/korea-trip-planning-guide/)
+- Live it like a local: [How Koreans actually do winter](/posts/how-koreans-do-winter/)
 
 <div class="kcorner">
 

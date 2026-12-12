@@ -51,4 +51,4 @@ image: /photos/kto-hotteok.webp
 - **얼마예요?**
 - **현금만 돼요?**
 
-더 보기: [1월 한국 여행](/ko/posts/korea-in-january-guide/) · [외국인이 좋아하는 한국 음식](/ko/posts/korean-foods-foreigners-love/) · [카페 문화](/ko/posts/korean-cafe-culture/)
+더 보기: [한국인의 겨울나기](/ko/posts/how-koreans-do-winter/) · [1월 한국 여행](/ko/posts/korea-in-january-guide/) · [외국인이 좋아하는 한국 음식](/ko/posts/korean-foods-foreigners-love/) · [카페 문화](/ko/posts/korean-cafe-culture/)

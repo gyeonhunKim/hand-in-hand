@@ -12,7 +12,7 @@ Korea travel site for foreigners, EN + KO. Core: **K-drama filming locations**, 
 - K-pop in Korea now: `/kpop-korea-now/` (last 7 days + next 14) from `src/data/kpop-korea-live.json` + KR rows of `concerts.json`; maintained by hand in Claude sessions (no API cost); `tools/update_korea_live.py` exists but its schedule is off.
 - Home 'Korea now' box (mobile: in place of the mascot): `src/data/home-now.json`, by hand (P): K-pop dates, dramas & comebacks, trip ideas for this month + next; past items drop out automatically. Refresh at each month change and bump `updated`.
 - Festivals: `/festivals/` from KTO TourAPI via `tools/fetch_festivals.py` (CI secrets `TOURAPI_KEY` (KO) and `TOURAPI_EN_KEY` (EN)). Festival photos are mostly KOGL **Type 3** (no changes): show only inside an opened card, scaled, never cropped or used as thumbnails, credited with their type.
-- What's new: add a reader-facing line (en+ko, other langs optional) to `src/data/updates.json` (newest first) for each notable new page/feature/post batch; footer shows the latest, `/updates/` lists all.
+- What's new: add a reader-facing line (en+ko, other langs optional) to `src/data/updates.json` (newest first) for each notable new page/feature/post batch; footer links to `/updates/`, which lists all.
 - Pages: `/filming-locations/`, `/trip-planner/`, `/seoul|busan|jeju/`, `/from-europe/`, `/admin/` (token).
 
 ## Rules

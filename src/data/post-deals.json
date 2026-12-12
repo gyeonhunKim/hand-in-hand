@@ -1509,6 +1509,26 @@
    "link": "https://www.airalo.com/south-korea-esim"
   }
  ],
+ "how-koreans-do-winter": [
+  {
+   "icon": "🎣",
+   "en": "Gangwon winter tours (ice festivals, ski, snow)",
+   "ko": "강원도 겨울 투어 (얼음축제·스키·눈)",
+   "link": "https://www.klook.com/en-US/destination/c156-gangwon-do/"
+  },
+  {
+   "icon": "💳",
+   "en": "WOWPASS: prepaid card + T-money for transport",
+   "ko": "WOWPASS 선불카드 (교통카드 겸용)",
+   "link": "https://www.klook.com/en-US/activity/86208-wowpass-card-seoul/"
+  },
+  {
+   "icon": "📶",
+   "en": "Korea eSIM (Airalo)",
+   "ko": "한국 eSIM (Airalo)",
+   "link": "https://www.airalo.com/south-korea-esim"
+  }
+ ],
  "korean-winter-street-food": [
   {
    "icon": "🎟️",
@@ -2393,6 +2413,32 @@
    "en": "KTX & Korail tickets / KORAIL PASS",
    "ko": "KTX·코레일 승차권 / 코레일 패스",
    "link": "https://www.klook.com/korea-rail/"
+  }
+ ],
+ "kpop-2026-year-in-review": [
+  {
+   "icon": "🚄",
+   "en": "KTX Seoul ↔ Busan tickets",
+   "ko": "KTX 서울 ↔ 부산 승차권",
+   "link": "https://www.klook.com/korea-rail/13-seoul/46-busan/"
+  },
+  {
+   "icon": "🌊",
+   "en": "Visit Busan Pass",
+   "ko": "비짓부산패스",
+   "link": "https://www.klook.com/activity/81576-visit-busan-pass/"
+  },
+  {
+   "icon": "🏨",
+   "en": "Hotels in Busan",
+   "ko": "부산 숙소 보기",
+   "link": "https://www.klook.com/en-US/destination/c46-busan/3-hotel/"
+  },
+  {
+   "icon": "📶",
+   "en": "Korea eSIM (mobile data for maps and translation)",
+   "ko": "한국 eSIM (지도·번역용 데이터)",
+   "link": "https://www.airalo.com/south-korea-esim"
   }
  ]
 }
