@@ -686,7 +686,7 @@ sealed class Db
         Exec("INSERT INTO tzs(day, tz, views) VALUES($d,$t,1) ON CONFLICT(day, tz) DO UPDATE SET views = views + 1", ("$d", day), ("$t", tz));
 
     // Owner's home counter: today so far vs. yesterday by the same time of day, plus new visitors per hour (UTC) for both days.
-    // Uses the visitor codes kept for two days; yesterday's "by now" is null until a full day has first_min recorded.
+    // Uses the visitor codes kept for two days.
     public object NowStats()
     {
         var utc = DateTime.UtcNow;
@@ -697,14 +697,19 @@ sealed class Db
         var todayViews = Scalar("SELECT SUM(views) FROM hits WHERE day=$d", ("$d", d0));
         var yesterdayVisitors = Scalar("SELECT visitors FROM daily WHERE day=$d", ("$d", d1));
         var yesterdayViews = Scalar("SELECT SUM(views) FROM hits WHERE day=$d", ("$d", d1));
-        // Only trust "by now" when yesterday's visitors all have a first-view time (i.e. the whole day ran on this version).
-        var yUntimed = Scalar("SELECT COUNT(*) FROM visitors WHERE day=$d AND first_min IS NULL", ("$d", d1));
-        long? yesterdayByNow = yUntimed > 0 ? null
-            : Scalar("SELECT COUNT(*) FROM visitors WHERE day=$d AND views <= $cap AND first_min <= $m", ("$d", d1), ("$cap", HeavyVisitorCap), ("$m", min));
+        // Visitors without a first-view time came before first_min existed (the morning the column was added),
+        // so they all arrived before the earliest timed visitor that day: count them from that point on.
+        // Before that point we can't tell, so "by now" stays null.
+        var yUntimed = Scalar("SELECT COUNT(*) FROM visitors WHERE day=$d AND first_min IS NULL AND views <= $cap", ("$d", d1), ("$cap", HeavyVisitorCap));
+        var yFirstTimed = Query("SELECT MIN(first_min) FROM visitors WHERE day=$d AND first_min IS NOT NULL", r => r.IsDBNull(0) ? (long?)null : r.GetInt64(0), ("$d", d1)).FirstOrDefault();
+        long? yesterdayByNow = yUntimed > 0 && (yFirstTimed is null || min < yFirstTimed) ? null
+            : yUntimed + Scalar("SELECT COUNT(*) FROM visitors WHERE day=$d AND views <= $cap AND first_min <= $m", ("$d", d1), ("$cap", HeavyVisitorCap), ("$m", min));
         var today = new long[24]; var yesterday = new long[24];
         foreach (var (day, h, n) in Query("SELECT day, first_min / 60, COUNT(*) FROM visitors WHERE day IN ($a,$b) AND views <= $cap AND first_min IS NOT NULL GROUP BY day, first_min / 60",
             r => (r.GetString(0), r.GetInt32(1), r.GetInt64(2)), ("$a", d0), ("$b", d1), ("$cap", HeavyVisitorCap)))
             if (h is >= 0 and < 24) (day == d0 ? today : yesterday)[h] = n;
+        // Untimed visitors go in the hour before the first timed one, so the cumulative line is right from then on.
+        if (yUntimed > 0 && yFirstTimed is long ft) yesterday[Math.Max(0, (int)(ft / 60) - 1)] += yUntimed;
         return new { now = utc, minute = min, todayVisitors, todayViews, yesterdayVisitors, yesterdayViews, yesterdayByNow, hours = new { today, yesterday, yesterdayComplete = yUntimed == 0 } };
     }
 
