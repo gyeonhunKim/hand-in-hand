@@ -41,7 +41,8 @@ const T = {
     const d = box.dataset, go = box.querySelector<HTMLAnchorElement>('[data-gm-go]')!, note = box.querySelector<HTMLElement>('[data-gm-note]')!;
     const done = (msg: string) => { box.classList.add('taken'); go.textContent = d.tPlay!; note.textContent = msg; note.hidden = false; };
     try {
-      const s = JSON.parse(localStorage.getItem('kc-trainee') || 'null');
+      const raw = JSON.parse(localStorage.getItem('kc-trainee') || 'null');
+      const s = raw?.members ? raw.members[raw.cur || 0] : raw; // v3 = a group, show the active member
       if (s?.name) {
         const me = box.querySelector<HTMLElement>('[data-gm-me]')!;
         me.textContent = d.tMe!.replace('{n}', s.name).replace('{l}', String(s.lv || 1)); me.hidden = false;
